@@ -81,6 +81,26 @@ th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;verti
 th{background:#f8f2e7;font-size:12.5px;color:var(--ink2);font-weight:700}
 tr:last-child td{border-bottom:none}
 td.c,th.c{text-align:center;white-space:nowrap}
+/* Narrow phones: the fare tables scroll inside their own box instead of
+   widening the page (320px iPhone SE / Galaxy Fold cover screen). */
+.tblwrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 10px;border-radius:10px}
+.tblwrap>table{margin:0}
+/* The two fare tables read as stacked rows on a 320px screen: the four
+   columns kept as columns would squeeze every header into two or three
+   lines, so the header row drops out and each row becomes one line of
+   facts plus the note under it. */
+@media(max-width:400px){
+  .tblwrap>table.tstack-x{font-size:13.5px}
+  .tblwrap>table.tstack-x thead{display:none}
+  .tblwrap>table.tstack-x tbody tr{display:block;padding:10px 12px;border-bottom:1px solid var(--line)}
+  .tblwrap>table.tstack-x tbody tr:last-child{border-bottom:0}
+  .tblwrap>table.tstack-x tbody td{display:inline;padding:0;border:0}
+  .tblwrap>table.tstack-x tbody td+td::before{content:'· ';color:#b3a696;font-weight:400}
+  .tblwrap>table.tstack-x tbody td:first-child{font-weight:800}
+  .tblwrap>table.tstack-x tbody td.num{font-weight:800;letter-spacing:0}
+  .tblwrap>table.tstack-x tbody td:last-child{display:block;margin-top:5px;font-size:13px;line-height:1.6;color:var(--ink2)}
+  .tblwrap>table.tstack-x tbody td.c{text-align:left}
+}
 td.num{font-family:var(--mono);white-space:nowrap}
 .note{font-size:13px;color:var(--ink2);background:#fff;border-left:3px solid var(--brand2);padding:9px 11px;border-radius:0 8px 8px 0;margin:10px 0}
 .warn{background:var(--warnbg);border-left:3px solid var(--warn);color:#6d2f10;padding:10px 12px;border-radius:0 8px 8px 0;margin:10px 0;font-size:14px}
@@ -144,12 +164,15 @@ footer a{color:var(--brand)}
 .ktb-affiliate-disclosure{font-size:11.5px;line-height:1.45;color:#6b6257;margin:10px 0 0}
 .ktb-body-alternatives{font-size:12.5px;line-height:1.5;color:#5c5348;margin:8px 0 10px}
 .ktb-body-alternatives a{color:#3f6b55;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-.ktb-paid-packs{margin-top:24px}
-.ktb-paid-packs .ktb-paid-list{display:grid;gap:10px}
-.ktb-paid-packs .ktb-paid-card{display:block;background:#fff;border:1px solid #ece3d7;border-radius:11px;padding:12px 13px;color:inherit;text-decoration:none;box-shadow:0 1px 2px rgba(43,38,32,.05)}
-.ktb-paid-packs .ktb-paid-name{display:block;font-weight:800;color:#3f6b55;font-size:14.5px}
-.ktb-paid-packs .ktb-paid-price{display:block;margin-top:5px;font-size:13px;color:#2b2620}
-.ktb-paid-packs .ktb-paid-go{display:block;margin-top:7px;color:#3f6b55;font-size:12px;font-weight:800}
+/* One slim paid summary at the foot of the page; the two cards with the
+   previews live in #trip-prep, moment 3. */
+.ktb-paid-slim{margin:22px 0 0;padding:12px 13px;border:1px solid #eadfcf;border-radius:11px;background:#fffdf6}
+.ktb-paid-slim p{margin:0}
+.ktb-paid-slim .ktb-ps-t{font-size:12.5px;line-height:1.55;color:#5c5348}
+.ktb-paid-slim .ktb-ps-a{margin-top:7px;font-size:13px;line-height:1.9}
+.ktb-paid-slim .ktb-ps-a a{color:#3f6b55;font-weight:800;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.ktb-paid-slim .ktb-ps-f{margin-top:6px;font-size:11px;line-height:1.5;color:#6b6257}
+.ktb-anchor{display:block;height:0;overflow:hidden}
 @media(min-width:700px){.ktb-affiliate-qr{display:flex}}
 @media(max-width:620px){.ktb-affiliate-grid{grid-template-columns:1fr}.ktb-affiliate-card{padding:9px}.ktb-affiliate-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.ktb-affiliate-link{font-size:12px;min-height:44px}}
 @media(max-width:360px){.ktb-affiliate-actions{grid-template-columns:1fr}.ktb-affiliate-link{min-height:42px}}
@@ -451,17 +474,17 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   <p class="lead">仁川距離市區 50 公里。走哪一扇門，決定你第一個小時順不順；其中一扇是初訪一定會踩的坑。</p>
 
   <h3>AREX 同一條線，兩種車</h3>
-  <table>
+  <div class="tblwrap"><table class="tstack-x">
     <thead><tr><th>車種</th><th class="c">票價</th><th class="c">T1↔首爾站</th><th>內容</th></tr></thead>
     <tbody>
       <tr><td><b>直達車</b></td><td class="c num">₩13,000</td><td class="c">43 分</td><td>直達不停、對號座、有行李架，可免費使用首爾站都心機場航站。每 20～40 分鐘一班，櫃檯、售票機、線上都能買。</td></tr>
       <tr><td><b>普通車</b></td><td class="c num">₩4,750<br><span class="small">T2 ₩5,350</span></td><td class="c">59 分</td><td>與地鐵同一閘門、13 站。刷 T-money／WOWPASS，或買單程票（多 ₩100，₩500 押金出站退）。</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p class="note">₩8,250 買到的是 16 分鐘和一個保證的座位。有行李、住首爾站或弘大附近，直達車值得；住明洞，普通車到首爾站再叫一趟短程計程車，通常比「直達車＋計程車」便宜。</p>
 
   <h3>機場巴士 — 不用 App、不用韓國門號</h3>
-  <table>
+  <div class="tblwrap"><table class="tstack-x">
     <thead><tr><th>路線</th><th class="c">票價</th><th>主要停靠</th></tr></thead>
     <tbody>
       <tr><td>6001 / 6015</td><td class="c num">₩17,000</td><td>明洞、首爾站、孔德、市廳</td></tr>
@@ -469,7 +492,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
       <tr><td>N6000 / N6002（深夜）</td><td class="c num">₩17,000</td><td>深夜抵達；N 開頭夜車開到約 04:00</td></tr>
       <tr><td>N6701 / N6703（深夜）</td><td class="c num">₩18,000</td><td>同上（市廳側）</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p>在入境大廳的櫃檯或售票機買票。不用預約、不用 App、不用韓國門號——手機沒電、eSIM 還沒開通的時候，就走這扇門。</p>
   <p class="small">深夜抵達的話，四條深夜巴士的每一班時刻、票價與空窗時段整理在<a href="/tw/incheon-midnight-transport-2026/">仁川機場深夜抵達 2026</a>。</p>
 
@@ -707,13 +730,12 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   
 </section>
 
-  <section id="ktb-week20" aria-label="完整套組 7 天限定折扣碼" style="margin:18px 0 0;padding:15px 16px;border:1px solid #e3d2b4;border-left:6px solid #8f6a1f;border-radius:12px;background:#fffdf6">
-    <p style="margin:0 0 6px;font-size:11px;font-weight:800;letter-spacing:.07em;color:#8f6a1f">7 天限定折扣碼 · 2026/12/6（日）09:00 首爾時間截止</p>
-    <p style="margin:0 0 6px;font-size:17px;font-weight:800;line-height:1.35;color:#2b2620">完整套組 — <span style="color:#8f6a1f">$12.99 → $10.40</span></p>
-    <p style="margin:0 0 12px;font-size:13px;line-height:1.6;color:#5c5348">連結已帶折扣碼 <b style="font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em;color:#2b2620">KTBWEEK20</b>，結帳頁直接顯示下方的折扣價（8 折・含稅・2026/12/6 09:00 KST 截止）：含 72 小時行程的 55 頁指南＋109 個地點一鍵地圖（首爾 66・釜山 20・濟州 23）。</p>
-    <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored" style="display:block;box-sizing:border-box;width:100%;max-width:420px;margin:0 0 10px;padding:13px 16px;border-radius:10px;background:#8f6a1f;color:#fff;text-align:center;text-decoration:none;font-size:15px;font-weight:800;line-height:1.35">開啟完整套組 — 用折扣碼 $10.40</a>
-    <p style="margin:0;font-size:11.5px;line-height:1.55;color:#6b6257">上面的一頁 PDF 永久免費（不用折扣碼、不用 Email、不用註冊）。數位商品下載後不退；結帳由 Creem 提供。折扣碼截止 2026-12-06 09:00 KST。</p>
-  </section>
+  <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
+<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
+  <p class="ktb-ps-t"><b>付費下載只有兩項：</b>109 處地圖包 <b>$4.00</b> · 55 頁指南＋同一份地圖 <b>$10.40</b>。折扣碼 <b>KTBWEEK20</b> 已寫進每條連結（原價 $4.99 · $12.99），含稅，至 2026-12-06 09:00（首爾時間）。</p>
+  <p class="ktb-ps-a"><a href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">地圖包 — $4.00&nbsp;↗</a> · <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">指南＋地圖 — $10.40&nbsp;↗</a> · <a href="#trip-prep">在行程裡看這兩項&nbsp;↑</a></p>
+  <p class="ktb-ps-f">結帳由 Creem 處理；數位商品下載後不退。上面的免費 PDF 不用折扣碼、不用信箱、不用註冊。</p>
+</section>
 
 <section>
   <h2><span class="n">＋</span>這頁怎麼用</h2>
@@ -724,14 +746,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   </ol>
 </section>
 
-<section id="paid-packs" class="ktb-paid-packs" aria-label="兩種付費選擇 · 一次付款">
-  <h2>兩種付費選擇 · 一次付款</h2>
-  <div class="ktb-paid-list">
-    <a class="ktb-paid-card" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><span class="ktb-paid-name">Korea 1-Tap Map Pack 2026</span><span class="ktb-paid-price">$4.99 定價 · 折扣碼 KTBWEEK20 已含在連結（結帳顯示 $4.00）· 12/6 09:00 KST 截止 · 含稅</span><span class="ktb-paid-go">取得 109 地點地圖包 — $4.00&nbsp;↗</span></a>
-    <a class="ktb-paid-card" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><span class="ktb-paid-name">Complete Korea Local Kit 2026</span><span class="ktb-paid-price">$12.99 定價 · 折扣碼 KTBWEEK20 已含在連結（結帳顯示 $10.40）· 12/6 09:00 KST 截止 · 含稅</span><span class="ktb-paid-go">取得 55 頁指南＋地圖 — $10.40&nbsp;↗</span></a>
-  </div>
-  <p class="aff">數位商品由 Creem 提供結帳與交付。標示價格含稅，實際金額以商品頁結帳顯示為準；數位商品售出後不退。連結直達商品頁，本站不提供代訂、代購或導遊服務。</p>
-</section>
+
 <footer>
   <p class="ktb-foot-aff"><b>關於聯盟連結：</b>透過本頁部分連結完成預訂時，您支付的價格與官網相同，我們可能取得少量佣金。</p>
   <p><b>Korea Travel Bible</b> — 由長住首爾的編輯撰寫。<b>姓名與所屬不公開。</b>本頁不轉載評論內容、評分或地圖圖像，只使用數字與連結。</p>

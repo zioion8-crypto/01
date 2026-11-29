@@ -81,6 +81,26 @@ th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;verti
 th{background:#f8f2e7;font-size:12.5px;color:var(--ink2);font-weight:700}
 tr:last-child td{border-bottom:none}
 td.c,th.c{text-align:center;white-space:nowrap}
+/* Narrow phones: the fare tables scroll inside their own box instead of
+   widening the page (320px iPhone SE / Galaxy Fold cover screen). */
+.tblwrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 10px;border-radius:10px}
+.tblwrap>table{margin:0}
+/* The two fare tables read as stacked rows on a 320px screen: the four
+   columns kept as columns would squeeze every header into two or three
+   lines, so the header row drops out and each row becomes one line of
+   facts plus the note under it. */
+@media(max-width:400px){
+  .tblwrap>table.tstack-x{font-size:13.5px}
+  .tblwrap>table.tstack-x thead{display:none}
+  .tblwrap>table.tstack-x tbody tr{display:block;padding:10px 12px;border-bottom:1px solid var(--line)}
+  .tblwrap>table.tstack-x tbody tr:last-child{border-bottom:0}
+  .tblwrap>table.tstack-x tbody td{display:inline;padding:0;border:0}
+  .tblwrap>table.tstack-x tbody td+td::before{content:'· ';color:#b3a696;font-weight:400}
+  .tblwrap>table.tstack-x tbody td:first-child{font-weight:800}
+  .tblwrap>table.tstack-x tbody td.num{font-weight:800;letter-spacing:0}
+  .tblwrap>table.tstack-x tbody td:last-child{display:block;margin-top:5px;font-size:13px;line-height:1.6;color:var(--ink2)}
+  .tblwrap>table.tstack-x tbody td.c{text-align:left}
+}
 td.num{font-family:var(--mono);white-space:nowrap}
 .note{font-size:13px;color:var(--ink2);background:#fff;border-left:3px solid var(--brand2);padding:9px 11px;border-radius:0 8px 8px 0;margin:10px 0}
 .warn{background:var(--warnbg);border-left:3px solid var(--warn);color:#6d2f10;padding:10px 12px;border-radius:0 8px 8px 0;margin:10px 0;font-size:14px}
@@ -144,12 +164,15 @@ footer a{color:var(--brand)}
 .ktb-affiliate-disclosure{font-size:11.5px;line-height:1.45;color:#6b6257;margin:10px 0 0}
 .ktb-body-alternatives{font-size:12.5px;line-height:1.5;color:#5c5348;margin:8px 0 10px}
 .ktb-body-alternatives a{color:#3f6b55;font-weight:700;text-decoration:underline;text-underline-offset:2px}
-.ktb-paid-packs{margin-top:24px}
-.ktb-paid-packs .ktb-paid-list{display:grid;gap:10px}
-.ktb-paid-packs .ktb-paid-card{display:block;background:#fff;border:1px solid #ece3d7;border-radius:11px;padding:12px 13px;color:inherit;text-decoration:none;box-shadow:0 1px 2px rgba(43,38,32,.05)}
-.ktb-paid-packs .ktb-paid-name{display:block;font-weight:800;color:#3f6b55;font-size:14.5px}
-.ktb-paid-packs .ktb-paid-price{display:block;margin-top:5px;font-size:13px;color:#2b2620}
-.ktb-paid-packs .ktb-paid-go{display:block;margin-top:7px;color:#3f6b55;font-size:12px;font-weight:800}
+/* One slim paid summary at the foot of the page; the two cards with the
+   previews live in #trip-prep, moment 3. */
+.ktb-paid-slim{margin:22px 0 0;padding:12px 13px;border:1px solid #eadfcf;border-radius:11px;background:#fffdf6}
+.ktb-paid-slim p{margin:0}
+.ktb-paid-slim .ktb-ps-t{font-size:12.5px;line-height:1.55;color:#5c5348}
+.ktb-paid-slim .ktb-ps-a{margin-top:7px;font-size:13px;line-height:1.9}
+.ktb-paid-slim .ktb-ps-a a{color:#3f6b55;font-weight:800;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.ktb-paid-slim .ktb-ps-f{margin-top:6px;font-size:11px;line-height:1.5;color:#6b6257}
+.ktb-anchor{display:block;height:0;overflow:hidden}
 @media(min-width:700px){.ktb-affiliate-qr{display:flex}}
 @media(max-width:620px){.ktb-affiliate-grid{grid-template-columns:1fr}.ktb-affiliate-card{padding:9px}.ktb-affiliate-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.ktb-affiliate-link{font-size:12px;min-height:44px}}
 @media(max-width:360px){.ktb-affiliate-actions{grid-template-columns:1fr}.ktb-affiliate-link{min-height:42px}}
@@ -453,17 +476,17 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   <p class="lead">仁川は市内から50km。どのドアを選ぶかで最初の1時間が決まり、そのうち1つは初見で必ず引っかかる罠です。</p>
 
   <h3>AREX は同じ路線に2種類の列車がある</h3>
-  <table>
+  <div class="tblwrap"><table class="tstack-x">
     <thead><tr><th>列車</th><th class="c">運賃</th><th class="c">T1↔ソウル駅</th><th>中身</th></tr></thead>
     <tbody>
       <tr><td><b>直通</b></td><td class="c num">₩13,000</td><td class="c">43分</td><td>ノンストップ・指定席・荷物棚あり。ソウル駅都心空港ターミナルで先にチェックインできます。20〜40分間隔。窓口・券売機・オンラインで購入可。</td></tr>
       <tr><td><b>各駅停車</b></td><td class="c num">₩4,750<br><span class="small">T2 ₩5,350</span></td><td class="c">59分</td><td>地下鉄と同じ改札、13駅。T-money/WOWPASSをタッチするか、1回券（₩100増、₩500の保証金は出庫時に返却）。</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p class="note">差額₩8,250で買うのは16分と座席の確実さ。荷物があり、宿がソウル駅か弘大なら直通は元が取れます。明洞泊なら「各駅停車でソウル駅＋タクシー1回」のほうが安く着きます。</p>
 
   <h3>空港リムジン — アプリも韓国番号も要らない</h3>
-  <table>
+  <div class="tblwrap"><table class="tstack-x">
     <thead><tr><th>系統</th><th class="c">運賃</th><th>主な経由</th></tr></thead>
     <tbody>
       <tr><td>6001 / 6015</td><td class="c num">₩17,000</td><td>明洞・ソウル駅・孔徳・市庁</td></tr>
@@ -471,7 +494,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
       <tr><td>N6000 / N6002（深夜）</td><td class="c num">₩17,000</td><td>深夜着向け。Nバスは4時頃まで</td></tr>
       <tr><td>N6701 / N6703（深夜）</td><td class="c num">₩18,000</td><td>同上（市庁側）</td></tr>
     </tbody>
-  </table>
+  </table></div>
   <p>到着ロビーの窓口か券売機で購入。予約不要・アプリ不要・韓国番号不要。スマホの充電が切れている、eSIMがまだ繋がらない——そういう時に使うドアです。</p>
 
   <div class="warn"><b>罠：</b>気候同行カードで仁川T1・T2から<b>乗ることはできません</b>。あの駅はソウル市のネットワークの外にあります。対象は空港鉄道の<b>金浦空港〜ソウル駅</b>の区間だけで、市内から乗ってT1・T2で<b>降りる</b>ことは可能ですが、空港から始めるならAREXかバスで市内へ出てから、券をチャージしてください。</div>
@@ -696,13 +719,12 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   
 </section>
 
-  <section id="ktb-week20" aria-label="フルセット 7日限定コード" style="margin:18px 0 0;padding:15px 16px;border:1px solid #e3d2b4;border-left:6px solid #8f6a1f;border-radius:12px;background:#fffdf6">
-    <p style="margin:0 0 6px;font-size:11px;font-weight:800;letter-spacing:.07em;color:#8f6a1f">7日限定コード · 2026年12月6日(日) 09:00 ソウル時間まで</p>
-    <p style="margin:0 0 6px;font-size:17px;font-weight:800;line-height:1.35;color:#2b2620">フルセット — <span style="color:#8f6a1f">$12.99 → $10.40</span></p>
-    <p style="margin:0 0 12px;font-size:13px;line-height:1.6;color:#5c5348">リンクにはすでにコード <b style="font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.04em;color:#2b2620">KTBWEEK20</b> が含まれていて、決済画面には下の割引価格が出ます（20%オフ・税込・2026年12月6日 09:00 KST まで）：72時間プラン付きの55ページガイド＋109地点マップパック（ソウル66・釜山20・済州23）。</p>
-    <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored" style="display:block;box-sizing:border-box;width:100%;max-width:420px;margin:0 0 10px;padding:13px 16px;border-radius:10px;background:#8f6a1f;color:#fff;text-align:center;text-decoration:none;font-size:15px;font-weight:800;line-height:1.35">フルセットを開く — コードで $10.40</a>
-    <p style="margin:0;font-size:11.5px;line-height:1.55;color:#6b6257">上の1枚PDFはこれからも無料です（コード・メール・登録は不要）。デジタル商品のためダウンロード後の返品はできません。決済はCreem。コード期限 2026-12-06 09:00 KST。</p>
-  </section>
+  <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
+<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
+  <p class="ktb-ps-t"><b>有料ダウンロードは2つだけ：</b>109地点マップパック <b>$4.00</b> · 55ページガイド＋同じマップ <b>$10.40</b>。コード <b>KTBWEEK20</b> は各リンクに含まれています（通常 $4.99 · $12.99）。税込・2026年12月6日 09:00（ソウル時間）まで。</p>
+  <p class="ktb-ps-a"><a href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">マップパック — $4.00&nbsp;↗</a> · <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">ガイド＋マップ — $10.40&nbsp;↗</a> · <a href="#trip-prep">旅の流れの中で見る&nbsp;↑</a></p>
+  <p class="ktb-ps-f">決済は Creem。デジタル商品のためダウンロード後の返金はありません。上の無料PDFはコードもメールもアカウントも不要です。</p>
+</section>
 
 <section>
   <h2><span class="n">＋</span>この1枚の使い方</h2>
@@ -713,14 +735,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   </ol>
 </section>
 
-<section id="paid-packs" class="ktb-paid-packs" aria-label="2つの有料オプション · 買い切り">
-  <h2>2つの有料オプション · 買い切り</h2>
-  <div class="ktb-paid-list">
-    <a class="ktb-paid-card" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><span class="ktb-paid-name">Korea 1-Tap Map Pack 2026</span><span class="ktb-paid-price">$4.99 定価 · コード KTBWEEK20 はこのリンクに含まれています（決済画面に $4.00）· 12/6 09:00 KST まで · 税込</span><span class="ktb-paid-go">109地点マップパックを見る — $4.00&nbsp;↗</span></a>
-    <a class="ktb-paid-card" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><span class="ktb-paid-name">Complete Korea Local Kit 2026</span><span class="ktb-paid-price">$12.99 定価 · コード KTBWEEK20 はこのリンクに含まれています（決済画面に $10.40）· 12/6 09:00 KST まで · 税込</span><span class="ktb-paid-go">55ページガイド＋地図を見る — $10.40&nbsp;↗</span></a>
-  </div>
-  <p class="aff">デジタル商品はCreemが販売・決済します。表示価格は税込み。コード KTBWEEK20 を使うとオールインワンは $10.40、地図パックは $4.00（2026年12月6日 09:00 KST まで）、使わない場合は決済額が商品ページの表示額と同じです。デジタル商品は購入後の返品不可です。リンクは商品ページへの直リンクで、予約代行は行いません。</p>
-</section>
+
 <footer>
   <p class="ktb-foot-aff"><b>アフィリエイトについて：</b>このページの一部のリンクから予約すると、お支払い額は各社サイトと同じままで、少額の紹介料が入ることがあります。</p>
   <p><b>Korea Travel Bible</b> — ソウル在住者による編集。<b>氏名・所属は非公開</b>です。レビュー本文・評価・地図画像の転載はせず、数字とリンクのみを扱っています。</p>
