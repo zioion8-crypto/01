@@ -9,8 +9,8 @@
 
   /* The two confirmed Creem products; each dynamic paid module stays after the free tool content. */
   var PRODUCTS = {
-    map: { price: '$4.99', url: 'https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t' },
-    kit: { price: '$12.99', url: 'https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout' },
+    map: { price: '$4.00', url: 'https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20' },
+    kit: { price: '$10.40', url: 'https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20' },
   };
 
   var FREE = {
