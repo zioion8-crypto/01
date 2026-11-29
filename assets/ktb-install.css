@@ -1,0 +1,24 @@
+/* KTB — "put it on your home screen" button (one pill under the hero).
+   Shows on phones (and Chromium desktops that fire beforeinstallprompt);
+   the script hides it when the app is already installed or running
+   standalone. Labels follow the page language. */
+.ktb-install{margin:2px 0 14px;display:flex;flex-direction:column;align-items:center;gap:7px}
+.ktb-install[hidden]{display:none!important}
+.ktb-install-b{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:0;
+  padding:10px 18px;border:1.5px solid #166b45;border-radius:999px;background:#fffdfa;
+  color:#14563a;font-family:inherit;font-size:14px;font-weight:700;line-height:1.2;
+  letter-spacing:-.01em;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  box-shadow:0 1px 2px rgba(43,38,32,.06)}
+.ktb-install-b .ktb-install-i{font-size:17px;line-height:1}
+.ktb-install-b:active{background:#eef5ef}
+.ktb-install-h{margin:0;max-width:340px;font-size:12.5px;line-height:1.5;color:#4a4137;text-align:center}
+.ktb-install-h b{color:#14563a}
+.ktb-install-h[hidden]{display:none}
+@media(max-width:400px){
+  .ktb-install-b{font-size:13.5px;padding:9px 15px}
+}
+@media(prefers-color-scheme:dark){
+  .ktb-install-b{background:#221e19;border-color:#7fc0a0;color:#c8e8d6}
+  .ktb-install-h{color:#c9bfae}
+  .ktb-install-h b{color:#a9dcc0}
+}
