@@ -56,6 +56,25 @@
 .ktb-jn-warn{margin:9px 0 0;padding:8px 10px;border:1px solid #f0d3c2;border-radius:10px;
   background:#fbeee6;font-size:11.5px;line-height:1.5;color:#6d2f10}
 .ktb-jn-fine{margin:8px 0 0;font-size:11.4px;line-height:1.5;color:#7a6f60}
+/* paid downloads: badge, real-page previews, contents, paying line (2nd QA 2026-11-30) */
+.ktb-jn-paid{display:inline-block;margin-right:5px;padding:0 5px;border:1px solid #c9a96a;border-radius:4px;
+  background:#fff;color:#7a5613;font-size:9.5px;font-weight:900;line-height:1.55;letter-spacing:.06em;text-transform:uppercase;vertical-align:1px}
+.ktb-jn-b.map .ktb-jn-paid,.ktb-jn-b.map2 .ktb-jn-paid{background:#fff8e6;color:#6b4a0c}
+.nwu{white-space:nowrap}
+.ktb-jn-paidblk{margin:11px 0 0;padding:11px 10px 10px;border:1px solid #e3d3b6;border-radius:13px;background:#fffaf0}
+.ktb-jn-paidhd{margin:0 0 8px;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#8a5a12;line-height:1.4}
+.ktb-jn-shots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}
+.ktb-jn-shots figure{margin:0;min-width:0}
+.ktb-jn-shots img{display:block;width:100%;height:auto;border:1px solid #eadfc9;border-radius:8px;background:#fff}
+.ktb-jn-shots figcaption{margin:4px 0 0;font-size:10px;line-height:1.35;color:#7a6a52}
+.ktb-jn-toc{list-style:none;margin:9px 0 0;padding:0;display:grid;gap:4px}
+.ktb-jn-toc li{position:relative;padding-left:11px;font-size:11.5px;line-height:1.45;color:#5c5348}
+.ktb-jn-toc li:before{content:"·";position:absolute;left:2px;font-weight:900;color:#a9512c}
+.ktb-jn-toc b{color:#2b2620}
+.ktb-jn-pay{margin:10px 0 0;padding:8px 10px;border:1px dashed #d9c39c;border-radius:10px;
+  background:#fff;font-size:11.5px;line-height:1.5;color:#4a4034}
+.ktb-jn-pay b{color:#2b2620}
+
 
 /* trip.com hotel search box */
 .ktb-tp-widget{margin:11px 0 0;padding:5px;border:1px solid #eadfcf;border-radius:14px;background:#fff;
