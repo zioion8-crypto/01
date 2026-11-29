@@ -30,12 +30,16 @@
 .ktb-tp-btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:9px 0 0}
 .ktb-tp-btns.one{grid-template-columns:1fr}
 .ktb-tp-btns .ktb-tp-b.wide{grid-column:1/-1}
-.ktb-tp-b{display:flex;align-items:center;justify-content:center;gap:5px;min-height:46px;padding:9px 10px;
+.ktb-tp-b{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:46px;padding:9px 10px;
   border:1px solid #cfd8cb;border-radius:11px;background:#fff;color:#315844;text-decoration:none;
   font-size:12.8px;font-weight:800;line-height:1.25;text-align:center}
 .ktb-tp-b.primary{background:#3f6b55;border-color:#3f6b55;color:#fff}
 .ktb-tp-b.free{background:#fff7ec;border-color:#e6c5a1;color:#8d4420}
 .ktb-tp-b:active{transform:scale(.99)}
+/* 2026-11-29 P1 — a partner button now carries its price/what-you-get line, so the
+   three logos are no longer the only difference between them. */
+.ktb-tp-b .ktb-tp-bk{display:block;font-weight:800}
+.ktb-tp-b .ktb-tp-bv{display:block;margin-top:0;font-size:10.6px;font-weight:700;line-height:1.3;opacity:.93}
 
 /* trip.com hotel search box */
 .ktb-tp-widget{margin:10px 0 0;padding:5px;border:1px solid #eadfcf;border-radius:14px;background:#fff;
@@ -60,6 +64,18 @@
 .ktb-tp-qr a{display:flex;flex-direction:column;align-items:center;gap:3px;color:#6b6257;text-decoration:none;font-size:10px;line-height:1.2}
 .ktb-tp-qr img{width:62px;height:62px;border:1px solid #ece3d7;border-radius:6px;background:#fff}
 
+/* 2026-11-29 P1 — one slim paid card where the free step 4 ends (free → paid, same screen) */
+.ktb-tp-paid{margin:14px 0 0;padding:12px 13px 13px;border:1px solid #e3cda6;border-left:5px solid #8f6a1f;border-radius:14px;background:#fffdf6}
+.ktb-tp-paid-k{margin:0 0 3px;font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#8f6a1f}
+.ktb-tp-paid-t{margin:0;font-size:13.5px;font-weight:800;line-height:1.4;color:#2b2620}
+.ktb-tp-paid-s{margin:4px 0 0;font-size:11.8px;line-height:1.5;color:#5c5348}
+.ktb-tp-paid-btns{margin:9px 0 0;display:grid;gap:7px}
+.ktb-tp-paid-b{display:block;padding:11px 12px;border-radius:11px;background:#8f6a1f;border:1px solid #8f6a1f;color:#fff;
+  text-decoration:none;text-align:center;font-size:12.8px;font-weight:800;line-height:1.3}
+.ktb-tp-paid-b.alt{background:#fff;border-color:#d9bb85;color:#7a5613}
+.ktb-tp-paid-b:active{transform:scale(.99)}
+.ktb-tp-paid-n{margin:8px 0 0;font-size:10.8px;line-height:1.45;color:#7a6f60}
+
 /* free tools */
 .ktb-tp-tools{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .ktb-tp-tools a{display:block;padding:10px 12px;border:1px solid #dfe8e0;border-radius:12px;background:#fbfdfa;color:#2b2620;text-decoration:none}
@@ -77,6 +93,7 @@
   .ktb-tp-qr{display:flex}
   .ktb-tp-items{grid-template-columns:repeat(3,minmax(0,1fr))}
   .ktb-tp-tools{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ktb-tp-paid-btns{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 /* 320–420px: give the 320px widget every pixel the card can spare */
 @media(max-width:430px){

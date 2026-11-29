@@ -652,8 +652,10 @@ window.KTB_I18N = {
       'u.bundle.inc': 'The 55-page guide and the 109-pin map pack, together · PDF in English',
       'u.kj.inc': '35-page PDF · a 10–14 day route through both countries · ferries, flights, booking order · PDF in English',
       'u.get': 'Open the instant checkout ↗',
+      'u.getMap': 'Get the 109-spot map pack — $4.00 ↗',
+      'u.getKit': 'Get the 55-page guide + map — $10.40 ↗',
       'u.note': 'Digital goods sold by Creem. Prices include tax. The file downloads straight after payment; sales are final.',
-      'u.week20': 'Code <b>KTBWEEK20</b> at checkout takes 20% off — until 6 Dec 2026, 09:00 KST · tax included',
+      'u.week20': 'Code <b>KTBWEEK20</b> is already in the link — checkout shows the price above · until 6 Dec 2026, 09:00 KST · tax included',
       'p.kj.name': 'Korea + Japan 10–14 Day Dual-Trip Pack 2026/27',
       'p.kj.sub': 'Two countries, one booking sheet — 35-page PDF'
     },
@@ -679,8 +681,10 @@ window.KTB_I18N = {
       'u.bundle.inc': '55ページガイド＋109ピン地図パックのセット · PDFは英語',
       'u.kj.inc': '35ページPDF · 2か国10〜14日のルート · フェリー・航空券・予約順 · PDFは英語',
       'u.get': 'すぐに決済ページへ ↗',
+      'u.getMap': '109地点マップパックを見る — $4.00 ↗',
+      'u.getKit': '55ページガイド＋地図を見る — $10.40 ↗',
       'u.note': 'Creem が販売するデジタル商品です。表示価格は税込。支払い後すぐにダウンロードでき、返品はできません。',
-      'u.week20': '決済時にコード <b>KTBWEEK20</b> で20%オフ — 2026年12月6日（日）09:00 KST まで · 税込',
+      'u.week20': 'コード <b>KTBWEEK20</b> はこのリンクに含まれています（決済画面に上の価格）· 2026年12月6日（日）09:00 KST まで · 税込',
       'p.kj.name': '韓国＋日本 10〜14日 デュアルトリップパック 2026/27',
       'p.kj.sub': '2か国を1枚の予約表で — 35ページPDF'
     },
@@ -706,8 +710,10 @@ window.KTB_I18N = {
       'u.bundle.inc': '55 頁指南＋109 個地點地圖包 · PDF 為英文',
       'u.kj.inc': '35 頁 PDF · 韓日 10–14 天路線 · 渡輪、航班、訂票順序 · PDF 為英文',
       'u.get': '前往結帳 ↗',
+      'u.getMap': '取得 109 地點地圖包 — $4.00 ↗',
+      'u.getKit': '取得 55 頁指南＋地圖 — $10.40 ↗',
       'u.note': '由 Creem 販售的數位商品。價格已含稅，付款後立即下載，售出後不可退。',
-      'u.week20': '結帳時輸入折扣碼 <b>KTBWEEK20</b> 即折 20% — 至 2026-12-06 09:00 KST · 含稅',
+      'u.week20': '折扣碼 <b>KTBWEEK20</b> 已含在連結中（結帳頁顯示上方價格）· 至 2026-12-06 09:00 KST · 含稅',
       'p.kj.name': '韓國＋日本 10–14 天雙國套票 2026/27',
       'p.kj.sub': '兩個國家、一張預訂表 — 35 頁 PDF'
     },
@@ -733,8 +739,10 @@ window.KTB_I18N = {
       'u.bundle.inc': '55 页指南＋109 个地点地图包 · PDF 为英文',
       'u.kj.inc': '35 页 PDF · 韩日 10–14 天路线 · 渡轮、航班、订票顺序 · PDF 为英文',
       'u.get': '前往结账 ↗',
+      'u.getMap': '打开 109 处地图包 — $4.00 ↗',
+      'u.getKit': '打开 55 页指南＋地图 — $10.40 ↗',
       'u.note': '由 Creem 销售的电子商品。价格已含税，付款后立即下载，售出后不可退。',
-      'u.week20': '结账时输入折扣码 <b>KTBWEEK20</b> 即打 8 折 — 至 2026-12-06 09:00 KST · 含税',
+      'u.week20': '折扣码 <b>KTBWEEK20</b> 已含在链接中（结账页显示上方价格）· 至 2026-12-06 09:00 KST · 含税',
       'p.kj.name': '韩国＋日本 10–14 天双国套票 2026/27',
       'p.kj.sub': '两个国家、一张预订表 — 35 页 PDF'
     }

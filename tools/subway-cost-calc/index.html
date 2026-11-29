@@ -146,6 +146,15 @@ footer a{color:var(--brand);font-weight:600}
 .exitb a:last-child{margin:0}
 .exitb b{display:block;font-size:13px;font-weight:700;color:var(--brand);line-height:1.35}
 .exitb span{display:block;font-size:11px;color:#7a6f60;margin-top:1px;line-height:1.4}
+/* 2026-11-29 — the AREX booking exit sits right under the fare comparison */
+.arexb{margin:12px 0 0;padding:11px 12px;border:1px solid #e3cda6;border-left:5px solid var(--brand);border-radius:12px;background:#fffdf6}
+.arexb-t{margin:0 0 2px;font-size:12.5px;font-weight:800;color:var(--ink);line-height:1.35}
+.arexb-d{margin:0 0 8px;font-size:11.5px;color:var(--ink2);line-height:1.45}
+.arexb a{display:block;text-decoration:none;color:inherit;border:1px solid #d9bb85;border-radius:9px;padding:9px 10px;margin:0 0 6px;background:#fff}
+.arexb a:last-of-type{margin:0}
+.arexb b{display:block;font-size:13px;font-weight:800;color:#7a5613;line-height:1.35}
+.arexb span{display:block;font-size:11px;color:#7a6f60;margin-top:1px;line-height:1.4}
+.arexb-n{margin:7px 0 0;font-size:10.5px;color:#9a9184;line-height:1.45}
 </style>
 </head>
 <body>
@@ -228,6 +237,19 @@ footer a{color:var(--brand);font-weight:600}
       </tbody>
     </table>
     <p class="hint" data-i18n="allNote">From Terminal 2 the all-stop train is ₩5,350. A single-ticket AREX ride costs ₩100 more, with a ₩500 deposit refunded at the exit gate.</p>
+    <div class="arexb">
+      <p class="arexb-t" data-i18n="bkxT">Riding the AREX? Take the ticket with you</p>
+      <p class="arexb-d" data-i18n="bkxD">Same ticket, same price as the counter — book online and skip the machine queue at the airport. Worth it if you land in a rush or after midnight.</p>
+      <a href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener noreferrer sponsored">
+        <b data-i18n="bkxK">Klook — from US$8.65 ↗</b>
+        <span data-i18n="bkxKS">AREX Express · 4.8★ · 81.9K reviews · instant confirmation</span>
+      </a>
+      <a href="https://www.kkday.com/en/product/2878?cid=28329" target="_blank" rel="noopener noreferrer sponsored">
+        <b data-i18n="bkxD2">KKday — AREX ticket ↗</b>
+        <span data-i18n="bkxDS">English checkout · same AREX ticket</span>
+      </a>
+      <p class="arexb-n" data-i18n="bkxN">Affiliate links: we may earn a small commission, and you pay the same price as on the operator's own page.</p>
+    </div>
   </section>
 
   <section class="exitb">
@@ -311,6 +333,11 @@ exitK:"Next step",exitT:"Three ways to take it with you",
 exitD:"The one-page cheat sheet is free; the 109-spot map pack opens each place in Naver Map with one tap.",
 exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"PDF · one page · free download",
 exitPaidT:"$4.99 → $4.00 · 1-Tap 109-Spot Naver Map Pack",exitPaidS:"109 spots · one-tap Naver Map links and Google Maps files · code KTBWEEK20 until 6 Dec 2026, 09:00 KST",
+bkxT:"Riding the AREX? Take the ticket with you",
+bkxD:"Same ticket, same price as the counter — booked online, so you skip the machine queue at the airport. Worth it if you land in a rush or after midnight.",
+bkxK:"Klook — from US$8.65 ↗",bkxKS:"AREX Express · 4.8★ · 81.9K reviews · instant confirmation",
+bkxD2:"KKday — AREX ticket ↗",bkxDS:"English checkout · same AREX ticket",
+bkxN:"Affiliate links: we may earn a small commission, and you pay the same price as on the operator's own page.",
 legal:"Korea Travel Bible · independent page, not affiliated with any operator or government body. Fares read from the operators' pages, last check 2026-11-28; they change by announcement and the operator's page is the final word. No ads. Google Analytics 4 counts visits anonymously; no other third-party scripts."
 },
 es:{
@@ -347,6 +374,11 @@ exitK:"Siguiente paso",exitT:"Tres formas de llevártelo",
 exitD:"La hoja de una página es gratis; el paquete de 109 sitios abre cada lugar en Naver Map con un toque.",
 exitFreeT:"$0 Hoja de Corea gratis de 1 página",exitFreeS:"PDF · una página · descarga gratis",
 exitPaidT:"$4.99 → $4.00 · 109 sitios en Naver Map en 1 toque (English)",exitPaidS:"109 sitios · enlaces a Naver Map y archivos de Google Maps · texto en inglés · código KTBWEEK20 hasta el 6 dic 2026, 09:00 KST",
+bkxT:"¿Vas en AREX? Llévate el billete",
+bkxD:"El mismo billete y el mismo precio que en la taquilla, comprado online: te salta la cola de las máquinas del aeropuerto. Merece la pena si aterrizas con prisa o de madrugada.",
+bkxK:"Klook — desde US$8,65 ↗",bkxKS:"AREX Express · 4,8★ · 81,9 mil reseñas · confirmación inmediata",
+bkxD2:"KKday — billete AREX ↗",bkxDS:"Pago en inglés · el mismo billete AREX",
+bkxN:"Enlaces de afiliado: podemos recibir una comisión pequeña y tú pagas el mismo precio que en la página del operador.",
 legal:"Korea Travel Bible · página independiente, sin relación con ningún operador ni organismo público. Tarifas leídas en las páginas de los operadores, última revisión 2026-11-28; cambian por anuncio y la página del operador es la última palabra. Sin anuncios. Google Analytics 4 cuenta las visitas de forma anónima; sin otros scripts de terceros."
 }};
 

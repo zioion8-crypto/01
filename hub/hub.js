@@ -77,6 +77,43 @@
         lo[q].hidden = lo[q].getAttribute('data-lang-only').split(/\s+/).indexOf(l) === -1;
       }
 
+      /* 2026-11-29 — KKday links and QR codes on the hub follow the chosen language:
+         /en/, /ja/, /zh-tw/, /zh-cn/. The Simplified Chinese eSIM is product 116704;
+         the others share 931247. No other component of the page is touched. */
+      var KK_LOC = { en: 'en', ja: 'ja', zh: 'zh-tw', cn: 'zh-cn' };
+      var KK_ID = {
+        arex: '2878',
+        esim: { en: '931247', ja: '931247', zh: '931247', cn: '116704' },
+        tower: '2768-n-seoul-tower-observatory-ticket-south-korea'
+      };
+      var KK_IMG = { arex: 'arex', esim: 'esim', tower: 'n-seoul-tower' };
+      var kkLoc = KK_LOC[l] || 'en';
+      function kkUrl(prod) {
+        var id = KK_ID[prod];
+        if (id && typeof id === 'object') id = id[l] || id.en;
+        return id ? 'https://www.kkday.com/' + kkLoc + '/product/' + id + '?cid=28329' : null;
+      }
+      var kkA = document.querySelectorAll('a[data-kkday]');
+      for (var ka = 0; ka < kkA.length; ka++) {
+        var kkU = kkUrl(kkA[ka].getAttribute('data-kkday'));
+        if (kkU) kkA[ka].setAttribute('href', kkU);
+      }
+      var kkQ = document.querySelectorAll('a[data-kkday-qr]');
+      for (var kq = 0; kq < kkQ.length; kq++) {
+        var kkProd = kkQ[kq].getAttribute('data-kkday-qr');
+        var kkQU = kkUrl(kkProd);
+        if (!kkQU) continue;
+        kkQ[kq].setAttribute('href', kkQU);
+        var kkImg = kkQ[kq].querySelector('img');
+        if (kkImg && KK_IMG[kkProd]) {
+          kkImg.setAttribute('src', 'assets/affiliate-qr/' + (
+            l === 'cn' ? '2026-11-29_제휴QR_kkday-' + KK_IMG[kkProd] + '-cn.png' :
+            l === 'ja' ? '2026-11-28_제휴QR_kkday-' + KK_IMG[kkProd] + '-ja.png' :
+            l === 'zh' ? '2026-11-26_제휴QR_kkday-' + KK_IMG[kkProd] + '.png' :
+                         '2026-11-29_제휴QR_kkday-' + KK_IMG[kkProd] + '-en.png'));
+        }
+      }
+
       var tk = document.documentElement.getAttribute('data-title-key');
       if (tk) document.title = self.t(tk);
 
