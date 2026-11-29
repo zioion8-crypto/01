@@ -1,10 +1,13 @@
-/* KTB — ✈️ Trip prep section (all languages).
-   One warm card, four steps: flights & bed → airport/SIM/tours → tables → arrival & free tools.
-   Static, no external fonts. Built for 390px first, then desktop. */
+/* KTB — Trip prep, rebuilt as a customer journey (2026-11-30).
+   Three moments a traveller actually stands in: booking, landing, in Seoul.
+   Replaces the four seller steps (flights → tickets → tables → tools).
+   Identifier = the moment, not the vendor: a button's big line is what the
+   traveller gets, the small line is price / perk / platform.
+   Static, no external fonts. 390px first, desktop from 700px. */
 
 .ktb-tp{
   margin:0 0 18px;
-  padding:16px 14px 14px;
+  padding:16px 14px 8px;
   border:1px solid #e7d6bd;
   border-radius:20px;
   background:linear-gradient(180deg,#fffdf9 0%,#fdf5ea 100%);
@@ -15,96 +18,78 @@
 .ktb-tp-t{margin:0 0 7px;font-size:19.5px;line-height:1.3;letter-spacing:-.01em;font-weight:800;color:#2b2620}
 .ktb-tp-s{margin:0;font-size:13px;line-height:1.6;color:#5c5348}
 
-.ktb-tp-steps{list-style:none;margin:8px 0 0;padding:0}
-.ktb-tp-step{margin:0;padding:14px 0 2px;border-top:1px solid #f1e3d1}
-.ktb-tp-step:first-child{border-top:0}
+/* ---- the three moments ---- */
+.ktb-jn{list-style:none;margin:14px 0 0;padding:0}
+.ktb-jn-stage{position:relative;margin:0;padding:0 0 15px}
+.ktb-jn-stage+.ktb-jn-stage{border-top:1px solid #f1e3d1;padding-top:16px}
+.ktb-jn-when{margin:0;display:inline-block;padding:4px 11px;border-radius:100px;
+  background:#2b2620;color:#fff8ef;font-size:11.5px;font-weight:800;line-height:1.35;letter-spacing:.01em}
+.ktb-jn-h{margin:9px 0 0;font-size:17.5px;line-height:1.32;font-weight:800;color:#2b2620;letter-spacing:-.005em}
+.ktb-jn-sub{margin:4px 0 0;font-size:12.8px;line-height:1.55;color:#5c5348}
 
-.ktb-tp-hd{display:flex;gap:10px;align-items:flex-start;margin:0 0 8px}
-.ktb-tp-n{flex:0 0 27px;width:27px;height:27px;border-radius:50%;display:flex;align-items:center;justify-content:center;
-  font-size:13px;font-weight:800;color:#8d4420;background:#fbe5d2;border:1px solid #f2d2b6;line-height:1}
-.ktb-tp-hb{min-width:0}
-.ktb-tp-ht{margin:0;font-size:15.5px;line-height:1.35;font-weight:800;color:#2b2620}
-.ktb-tp-hs{margin:3px 0 0;font-size:12.5px;line-height:1.5;color:#5c5348}
+.ktb-jn-cards{list-style:none;margin:11px 0 0;padding:0;display:grid;gap:9px}
+.ktb-jn-card{min-width:0;padding:12px 12px 13px;border:1px solid #f0e4d4;border-radius:14px;
+  background:#fff;box-shadow:0 1px 2px rgba(43,38,32,.04)}
+.ktb-jn-ct{margin:0;font-size:14.8px;font-weight:800;line-height:1.34;color:#2b2620;letter-spacing:-.005em}
+.ktb-jn-cs{margin:3px 0 0;font-size:12.8px;line-height:1.52;color:#5c5348}
 
-/* buttons */
-.ktb-tp-btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:9px 0 0}
-.ktb-tp-btns.one{grid-template-columns:1fr}
-.ktb-tp-btns .ktb-tp-b.wide{grid-column:1/-1}
-.ktb-tp-b{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:46px;padding:9px 10px;
-  border:1px solid #cfd8cb;border-radius:11px;background:#fff;color:#315844;text-decoration:none;
-  font-size:12.8px;font-weight:800;line-height:1.25;text-align:center}
-.ktb-tp-b.primary{background:#3f6b55;border-color:#3f6b55;color:#fff}
-.ktb-tp-b.free{background:#fff7ec;border-color:#e6c5a1;color:#8d4420}
-.ktb-tp-b:active{transform:scale(.99)}
-/* 2026-11-29 P1 — a partner button now carries its price/what-you-get line, so the
-   three logos are no longer the only difference between them. */
-.ktb-tp-b .ktb-tp-bk{display:block;font-weight:800}
-.ktb-tp-b .ktb-tp-bv{display:block;margin-top:0;font-size:10.6px;font-weight:700;line-height:1.3;opacity:.93}
+/* buttons: line 1 = what you get, line 2 = price / perk / platform */
+.ktb-jn-btns{display:grid;gap:7px;margin:10px 0 0}
+.ktb-jn-b{display:block;padding:11px 12px;border:1px solid #cfd8cb;border-radius:12px;
+  background:#fff;color:#315844;text-decoration:none;text-align:center}
+.ktb-jn-b:active{transform:scale(.995)}
+.ktb-jn-l{display:block;font-size:14.3px;font-weight:800;line-height:1.3}
+.ktb-jn-v{display:block;margin-top:2px;font-size:12.2px;font-weight:700;line-height:1.35;opacity:.92}
+.ktb-jn-b.primary{background:#3f6b55;border-color:#3f6b55;color:#fff}
+.ktb-jn-b.free{background:#fff7ec;border-color:#e6c5a1;color:#8d4420}
+.ktb-jn-b.map{background:#8f6a1f;border-color:#8f6a1f;color:#fff}
+.ktb-jn-b.map2{background:#fffdf6;border-color:#d9bb85;color:#7a5613}
+
+/* free tool row (same shape as a card, green accent) */
+.ktb-jn-tool{display:block;margin:9px 0 0;padding:10px 12px;border:1px solid #dfe8e0;border-radius:12px;
+  background:#fbfdfa;color:#2b2620;text-decoration:none}
+.ktb-jn-tool b{display:block;font-size:13.8px;font-weight:800;line-height:1.34;color:#315844}
+.ktb-jn-tool span{display:block;margin-top:2px;font-size:12px;line-height:1.45;color:#5c5348}
+.ktb-jn-more{margin:10px 0 0;font-size:12px;line-height:1.55;color:#5c5348}
+.ktb-jn-more a{color:#3f6b55;font-weight:800;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.ktb-jn-more .ktb-tp-sep{white-space:nowrap}
+.ktb-jn-warn{margin:9px 0 0;padding:8px 10px;border:1px solid #f0d3c2;border-radius:10px;
+  background:#fbeee6;font-size:11.5px;line-height:1.5;color:#6d2f10}
+.ktb-jn-fine{margin:8px 0 0;font-size:11.4px;line-height:1.5;color:#7a6f60}
 
 /* trip.com hotel search box */
-.ktb-tp-widget{margin:10px 0 0;padding:5px;border:1px solid #eadfcf;border-radius:14px;background:#fff;
+.ktb-tp-widget{margin:11px 0 0;padding:5px;border:1px solid #eadfcf;border-radius:14px;background:#fff;
   display:flex;flex-direction:column;align-items:center;gap:3px}
 .ktb-tp-wl{margin:2px 0 0;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a7a5d;text-align:center}
 .ktb-tp-widget iframe{display:block;width:320px;height:320px;max-width:100%;border:0;border-radius:10px;background:#fff}
 
-.ktb-tp-x{margin:9px 0 0;font-size:12px;line-height:1.5;color:#5c5348}
-.ktb-tp-x a{color:#3f6b55;font-weight:700;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
-.ktb-tp-x .ktb-tp-sep{white-space:nowrap}
-
-/* partner product list */
-.ktb-tp-items{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.ktb-tp-item{border:1px solid #f0e4d4;border-radius:12px;background:#fffdfa;padding:10px 11px;min-width:0}
-.ktb-tp-in{margin:0;font-size:13.5px;font-weight:800;line-height:1.35;color:#2b2620}
-.ktb-tp-in span{display:block;margin-top:2px;font-size:12px;font-weight:500;line-height:1.45;color:#5c5348}
-.ktb-tp-warn{margin:8px 0 0;padding:7px 9px;border:1px solid #f0d3c2;border-radius:9px;background:#fbeee6;
-  font-size:11.5px;line-height:1.45;color:#6d2f10}
-
-/* desktop QR hand-off (kept from the previous essentials strip) */
-.ktb-tp-qr{display:none;flex-wrap:wrap;justify-content:center;gap:14px;margin:12px 0 0}
+/* desktop QR hand-off (the label shows only where the codes do) */
+.ktb-jn-qr-l{display:none;margin:14px 0 0;font-size:11.5px;line-height:1.45;color:#6b6257;text-align:center}
+.ktb-tp-qr{display:none;flex-wrap:wrap;justify-content:center;gap:14px;margin:10px 0 0}
 .ktb-tp-qr a{display:flex;flex-direction:column;align-items:center;gap:3px;color:#6b6257;text-decoration:none;font-size:10px;line-height:1.2}
 .ktb-tp-qr img{width:62px;height:62px;border:1px solid #ece3d7;border-radius:6px;background:#fff}
 
-/* 2026-11-29 P1 — one slim paid card where the free step 4 ends (free → paid, same screen) */
-.ktb-tp-paid{margin:14px 0 0;padding:12px 13px 13px;border:1px solid #e3cda6;border-left:5px solid #8f6a1f;border-radius:14px;background:#fffdf6}
-.ktb-tp-paid-k{margin:0 0 3px;font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#8f6a1f}
-.ktb-tp-paid-t{margin:0;font-size:13.5px;font-weight:800;line-height:1.4;color:#2b2620}
-.ktb-tp-paid-s{margin:4px 0 0;font-size:11.8px;line-height:1.5;color:#5c5348}
-.ktb-tp-paid-btns{margin:9px 0 0;display:grid;gap:7px}
-.ktb-tp-paid-b{display:block;padding:11px 12px;border-radius:11px;background:#8f6a1f;border:1px solid #8f6a1f;color:#fff;
-  text-decoration:none;text-align:center;font-size:12.8px;font-weight:800;line-height:1.3}
-.ktb-tp-paid-b.alt{background:#fff;border-color:#d9bb85;color:#7a5613}
-.ktb-tp-paid-b:active{transform:scale(.99)}
-.ktb-tp-paid-n{margin:8px 0 0;font-size:10.8px;line-height:1.45;color:#7a6f60}
-
-/* free tools */
-.ktb-tp-tools{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.ktb-tp-tools a{display:block;padding:10px 12px;border:1px solid #dfe8e0;border-radius:12px;background:#fbfdfa;color:#2b2620;text-decoration:none}
-.ktb-tp-tools b{display:block;font-size:13.5px;font-weight:800;color:#315844;line-height:1.35}
-.ktb-tp-tools span{display:block;margin-top:2px;font-size:12px;line-height:1.45;color:#5c5348}
-
-.ktb-tp-note{margin:13px 0 0;padding-top:10px;border-top:1px dashed #e6d6c2;font-size:11.5px;line-height:1.5;color:#6b6257}
-.ktb-tp-note b{color:#5c5348}
-
 @media(min-width:700px){
-  .ktb-tp{padding:20px 20px 16px}
-  .ktb-tp-widget{width:-moz-fit-content;width:fit-content;margin-left:auto;margin-right:auto}
+  .ktb-tp{padding:22px 22px 12px}
   .ktb-tp-t{font-size:22px}
   .ktb-tp-s{font-size:13.5px}
+  .ktb-jn-h{font-size:19px}
+  /* cards keep their own height, and a button stays one line long enough to read */
+  .ktb-jn-cards{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .ktb-jn-card.wide{grid-column:1/-1}
+  .ktb-jn-card.wide .ktb-jn-btns{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ktb-jn-card.wide .ktb-jn-btns.one{grid-template-columns:1fr}
+  .ktb-jn-btns .ktb-jn-b.wide{grid-column:1/-1}
+  .ktb-tp-widget{width:-moz-fit-content;width:fit-content;margin-left:auto;margin-right:auto}
   .ktb-tp-qr{display:flex}
-  .ktb-tp-items{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .ktb-tp-tools{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .ktb-tp-paid-btns{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ktb-jn-qr-l{display:block}
 }
-/* 320–420px: give the 320px widget every pixel the card can spare */
 @media(max-width:430px){
-  .ktb-tp{padding:14px 12px 12px}
+  .ktb-tp{padding:14px 12px 6px}
   .ktb-tp-widget{padding:0;border:0;background:transparent}
   .ktb-tp-widget iframe{border-radius:12px}
-  .ktb-tp-b{font-size:12.5px;min-height:48px}
+  .ktb-jn-b{padding:12px 12px}
 }
 @media(max-width:359px){
   .ktb-tp-widget{display:none}
-}
-@media(max-width:345px){
-  .ktb-tp-btns{grid-template-columns:1fr}
 }
