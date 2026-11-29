@@ -1,0 +1,141 @@
+/* KTB — fixed bottom app bar for phones (≤768px). Five tabs, the five things
+   a traveller reaches for: home, booking, the 109-place map, the fare
+   calculator, the order card. Labels follow the page language; hub.js
+   switching <html lang> re-renders the bar. Desktop never shows it, and the
+   tab for the page you are on carries aria-current="page". */
+(function () {
+  if (window.__ktbTabbar) return;
+  window.__ktbTabbar = true;
+
+  var LANGS = {
+    en: 'en', ja: 'ja', ko: 'en', es: 'es',
+    'zh-hant': 'tw', 'zh-tw': 'tw', 'zh-hans': 'cn', 'zh-cn': 'cn'
+  };
+
+  /* icon, short label, full name (screen readers + tooltip) */
+  var TABS = {
+    en: [
+      ['🏠', 'Home', 'KTB home'],
+      ['✈️', 'Booking', 'Book the flight, the bed, the table'],
+      ['📍', '109 map', '109 checked places near you'],
+      ['🚇', 'Fares', 'Airport and subway fare calculator'],
+      ['🗣️', 'Order', 'Korean order card to show the staff']
+    ],
+    ja: [
+      ['🏠', 'ホーム', 'KTB ホーム'],
+      ['✈️', '予約', '航空券・宿・席の予約'],
+      ['📍', '109地図', '近くの109地点マップ'],
+      ['🚇', '運賃計算', '空港・地下鉄の運賃計算'],
+      ['🗣️', '注文', '見せる韓国語オーダーカード']
+    ],
+    tw: [
+      ['🏠', '首頁', 'KTB 首頁'],
+      ['✈️', '預約', '機票・住宿・候位'],
+      ['📍', '109地圖', '附近的 109 處地點'],
+      ['🚇', '票價計算', '機場・地鐵票價計算'],
+      ['🗣️', '點餐', '給店員看的韓語點餐卡']
+    ],
+    cn: [
+      ['🏠', '首页', 'KTB 首页'],
+      ['✈️', '预订', '机票・住宿・候位'],
+      ['📍', '109地图', '附近的 109 处地点'],
+      ['🚇', '票价计算', '机场・地铁票价计算'],
+      ['🗣️', '点餐', '给店员看的韩语点餐卡']
+    ],
+    es: [
+      ['🏠', 'Inicio', 'Inicio de KTB'],
+      ['✈️', 'Reservas', 'Vuelo, hotel y mesa'],
+      ['📍', 'Mapa 109', '109 lugares cerca de ti'],
+      ['🚇', 'Tarifas', 'Calculadora de tarifas de aeropuerto y metro'],
+      ['🗣️', 'Pedir', 'Tarjeta coreana para pedir']
+    ]
+  };
+
+  var ARIA = {
+    en: 'KTB quick links', ja: 'KTB クイックリンク',
+    tw: 'KTB 快速連結', cn: 'KTB 快速链接', es: 'Accesos rápidos de KTB'
+  };
+
+  var PATHS = {
+    map: '/hub/nearby/',
+    fare: '/tools/subway-cost-calc/',
+    order: '/tools/order-card/'
+  };
+
+  var nav = null;
+
+  function lang() {
+    var l = (document.documentElement.getAttribute('lang') || '').toLowerCase();
+    if (LANGS[l]) return LANGS[l];
+    var m = document.location.pathname.match(/^\/(en|ja|tw|cn|es)(?:\/|$)/i);
+    return m ? m[1].toLowerCase() : 'en';
+  }
+
+  function hrefs(L) {
+    var p = document.location.pathname.replace(/\/index\.html$/, '/');
+    var onHub = (p === '/' || p === '/hub/' || /^\/hub\/(around|speak)\/$/.test(p));
+    return [
+      '/',
+      onHub ? '/#trip-prep' : '/' + L + '/#trip-prep',
+      PATHS.map,
+      PATHS.fare,
+      PATHS.order
+    ];
+  }
+
+  function render() {
+    var L = lang();
+    var tabs = TABS[L] || TABS.en;
+    var links = hrefs(L);
+    if (!nav) {
+      nav = document.createElement('nav');
+      nav.className = 'ktb-tabbar';
+      document.body.appendChild(nav);
+    }
+    nav.setAttribute('aria-label', ARIA[L] || ARIA.en);
+    var html = '';
+    for (var i = 0; i < tabs.length; i++) {
+      html += '<a href="' + links[i] + '" title="' + tabs[i][2] + '" aria-label="' + tabs[i][2] + '">' +
+        '<span class="ktb-tb-i" aria-hidden="true">' + tabs[i][0] + '</span>' +
+        '<span class="ktb-tb-l">' + tabs[i][1] + '</span></a>';
+    }
+    nav.innerHTML = html;
+    mark();
+  }
+
+  function mark() {
+    if (!nav) return;
+    var p = document.location.pathname.replace(/\/index\.html$/, '/');
+    var h = document.location.hash;
+    var idx = -1;
+    if (p === '/') idx = 0;
+    else if (p === '/hub/nearby/') idx = 2;
+    else if (p === '/tools/subway-cost-calc/') idx = 3;
+    else if (p === '/tools/order-card/') idx = 4;
+    else if (h === '#trip-prep') idx = 1;
+
+    var as = nav.getElementsByTagName('a');
+    for (var i = 0; i < as.length; i++) {
+      if (i === idx) as[i].setAttribute('aria-current', 'page');
+      else as[i].removeAttribute('aria-current');
+    }
+  }
+
+  function boot() {
+    render();
+    window.addEventListener('hashchange', mark);
+    window.addEventListener('pageshow', mark);
+    if (window.MutationObserver) {
+      new MutationObserver(function () { render(); })
+        .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', boot);
+  } else {
+    boot();
+  }
+
+  window.KTB_TABBAR = { render: render, mark: mark };
+})();

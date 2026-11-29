@@ -1,0 +1,36 @@
+/* KTB — fixed bottom app bar for phones (≤768px).
+   Five tabs: home, booking, the 109-place map, the fare calculator, the
+   order card. Labels follow the page language; the bar re-renders when
+   hub.js changes <html lang>. Nothing here runs on desktop. */
+.ktb-tabbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;
+  background:#fffdfa;border-top:1px solid #e8dbc9;
+  box-shadow:0 -6px 18px rgba(43,38,32,.07);
+  padding-bottom:env(safe-area-inset-bottom);
+  -webkit-text-size-adjust:100%}
+.ktb-tabbar a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:2px;min-width:0;padding:8px 2px 7px;color:#6b6257;text-decoration:none;
+  font-size:10px;font-weight:700;line-height:1.15;letter-spacing:-.01em;
+  white-space:nowrap;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.ktb-tabbar a .ktb-tb-i{font-size:16px;line-height:1}
+.ktb-tabbar a .ktb-tb-l{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.ktb-tabbar a[aria-current="page"]{color:#3f6b55}
+.ktb-tabbar a[aria-current="page"]::before{content:"";position:absolute;top:0;left:16%;right:16%;
+  height:2px;border-radius:0 0 2px 2px;background:#3f6b55}
+.ktb-tabbar a:active{background:#f7f0e4}
+@media(max-width:768px){
+  .ktb-tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))!important}
+  /* the share toast used to sit 22px off the bottom floor; lift it above the bar */
+  body .kts-toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+}
+@media print{.ktb-tabbar{display:none!important}}
+@media(max-width:360px){
+  .ktb-tabbar a{font-size:9px;padding:7px 1px 6px}
+  .ktb-tabbar a .ktb-tb-i{font-size:15px}
+}
+@media(prefers-color-scheme:dark){
+  .ktb-tabbar{background:#1c1915;border-top-color:#3a332a}
+  .ktb-tabbar a{color:#b9b0a2}
+  .ktb-tabbar a[aria-current="page"]{color:#e2d8c6}
+  .ktb-tabbar a[aria-current="page"]::before{background:#e2d8c6}
+}
