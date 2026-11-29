@@ -653,6 +653,7 @@ window.KTB_I18N = {
       'u.kj.inc': '35-page PDF · a 10–14 day route through both countries · ferries, flights, booking order · PDF in English',
       'u.get': 'Open the instant checkout ↗',
       'u.note': 'Digital goods sold by Creem. Prices include tax. The file downloads straight after payment; sales are final.',
+      'u.week20': 'Code <b>KTBWEEK20</b> at checkout takes 20% off — until 6 Dec 2026, 09:00 KST · tax included',
       'p.kj.name': 'Korea + Japan 10–14 Day Dual-Trip Pack 2026/27',
       'p.kj.sub': 'Two countries, one booking sheet — 35-page PDF'
     },
@@ -679,6 +680,7 @@ window.KTB_I18N = {
       'u.kj.inc': '35ページPDF · 2か国10〜14日のルート · フェリー・航空券・予約順 · PDFは英語',
       'u.get': 'すぐに決済ページへ ↗',
       'u.note': 'Creem が販売するデジタル商品です。表示価格は税込。支払い後すぐにダウンロードでき、返品はできません。',
+      'u.week20': '決済時にコード <b>KTBWEEK20</b> で20%オフ — 2026年12月6日（日）09:00 KST まで · 税込',
       'p.kj.name': '韓国＋日本 10〜14日 デュアルトリップパック 2026/27',
       'p.kj.sub': '2か国を1枚の予約表で — 35ページPDF'
     },
@@ -705,6 +707,7 @@ window.KTB_I18N = {
       'u.kj.inc': '35 頁 PDF · 韓日 10–14 天路線 · 渡輪、航班、訂票順序 · PDF 為英文',
       'u.get': '前往結帳 ↗',
       'u.note': '由 Creem 販售的數位商品。價格已含稅，付款後立即下載，售出後不可退。',
+      'u.week20': '結帳時輸入折扣碼 <b>KTBWEEK20</b> 即折 20% — 至 2026-12-06 09:00 KST · 含稅',
       'p.kj.name': '韓國＋日本 10–14 天雙國套票 2026/27',
       'p.kj.sub': '兩個國家、一張預訂表 — 35 頁 PDF'
     },
@@ -731,6 +734,7 @@ window.KTB_I18N = {
       'u.kj.inc': '35 页 PDF · 韩日 10–14 天路线 · 渡轮、航班、订票顺序 · PDF 为英文',
       'u.get': '前往结账 ↗',
       'u.note': '由 Creem 销售的电子商品。价格已含税，付款后立即下载，售出后不可退。',
+      'u.week20': '结账时输入折扣码 <b>KTBWEEK20</b> 即打 8 折 — 至 2026-12-06 09:00 KST · 含税',
       'p.kj.name': '韩国＋日本 10–14 天双国套票 2026/27',
       'p.kj.sub': '两个国家、一张预订表 — 35 页 PDF'
     }
