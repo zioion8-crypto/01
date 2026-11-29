@@ -128,11 +128,14 @@
     langBar: function () {
       var bars = document.querySelectorAll('[data-langbar]');
       for (var i = 0; i < bars.length; i++) {
+        /* The four buttons switch this screen in place; Español is a link to
+           the Spanish edition, which lives on its own page (/es/). */
         bars[i].innerHTML =
           '<button type="button" data-lang="en">EN</button>' +
           '<button type="button" data-lang="ja">日本語</button>' +
           '<button type="button" data-lang="zh">繁體</button>' +
-          '<button type="button" data-lang="cn">简体</button>';
+          '<button type="button" data-lang="cn">简体</button>' +
+          '<a href="/es/" hreflang="es" lang="es">Español</a>';
         bars[i].addEventListener('click', function (e) {
           var b = e.target.closest('button[data-lang]');
           if (!b) return;

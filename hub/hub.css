@@ -28,6 +28,12 @@ header.top .h{max-width:720px;margin:0 auto}
   overflow:hidden;background:#fffdfa;margin-left:auto}
 .langbar button{background:transparent;border:0;color:var(--ink2);font-family:inherit;font-size:12px;font-weight:800;
   letter-spacing:.02em;padding:0 11px;min-height:34px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.langbar a{display:inline-flex;align-items:center;background:transparent;border:0;color:var(--ink2);font-family:inherit;
+  font-size:12px;font-weight:800;letter-spacing:.02em;padding:0 11px;min-height:34px;text-decoration:none;
+  -webkit-tap-highlight-color:transparent}
+.langbar a:hover{color:var(--brand)}
+.langbar a:active{background:#f5ebdc;color:var(--brand)}
+@media(max-width:359px){.langbar button,.langbar a{padding:0 7px;font-size:11px}}
 .langbar button[aria-pressed=true]{background:var(--brand);color:#fff}
 .langbar button:active{background:#f5ebdc;color:var(--brand)}
 .crumb:active{background:#f8efe1}
