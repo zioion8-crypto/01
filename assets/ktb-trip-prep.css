@@ -69,6 +69,7 @@
 
 @media(min-width:700px){
   .ktb-tp{padding:20px 20px 16px}
+  .ktb-tp-widget{width:-moz-fit-content;width:fit-content;margin-left:auto;margin-right:auto}
   .ktb-tp-t{font-size:22px}
   .ktb-tp-s{font-size:13.5px}
   .ktb-tp-qr{display:flex}
