@@ -1,12 +1,106 @@
-/* KTB — free PDF download measure (GA4 event: free_pdf_download).
+/* KTB — shared click measures for the static pages (GA4 events:
+   free_pdf_download, affiliate_click, begin_checkout).
+
    This file never loads a tag and never sends anything by itself. The site
    tag (gtag.js, G-LZJCQWM2YS) in each page <head> has already sent the
-   page_view and owns the cookie; this script only passes the event to it.
+   page_view and owns the cookie; this script only passes events to it.
+   Nothing here cancels, delays or redirects a click: the listener runs in the
+   capture phase, records, and gets out of the way.
+
+     free_pdf_download — a click on a same-site .pdf download
+     affiliate_click   — a click on a partner booking link
+                         (Klook, KKday, Trip.com, GetYourGuide, CatchTable)
+     begin_checkout    — a click on a Creem product page (the paid PDFs)
+
+   Event params: partner, section (id of the block the link sits in), lang,
+                 link_url (absolute target).
+
    If no gtag is present the event is queued in window.dataLayer only when
    that array already exists. */
 (function () {
-  if (window.__ktbPdfTrack) return;
-  window.__ktbPdfTrack = true;
+  if (window.__ktbEventTrack) return;
+  window.__ktbEventTrack = true;
+
+  /* Partner hosts → the name reported in GA4. First match wins. */
+  var PARTNERS = [
+    ['klook.com', 'klook'],
+    ['kkday.com', 'kkday'],
+    ['trip.com', 'trip'],
+    ['getyourguide.com', 'getyourguide'],
+    ['catchtable.net', 'catchtable'],
+    ['creem.io', 'creem']
+  ];
+
+  /* <html lang> → the short code the site uses for each edition. */
+  var LANGS = {
+    en: 'en', ja: 'ja', ko: 'ko', es: 'es',
+    'zh-hant': 'tw', 'zh-tw': 'tw', 'zh-hans': 'cn', 'zh-cn': 'cn'
+  };
+
+  function anchorFrom(ev) {
+    var el = ev.target;
+    while (el && el !== document && !(el.tagName && el.tagName.toLowerCase() === 'a')) {
+      el = el.parentNode;
+    }
+    if (!el || el === document || !el.getAttribute) return null;
+    return el;
+  }
+
+  function absolute(a) {
+    try { return new URL(a.getAttribute('href') || '', document.location.href).href; }
+    catch (e) { return ''; }
+  }
+
+  function hostOf(a) {
+    try { return new URL(a.href || a.getAttribute('href') || '', document.location.href).hostname.toLowerCase(); }
+    catch (e) { return ''; }
+  }
+
+  function partnerOf(host) {
+    if (!host) return '';
+    for (var i = 0; i < PARTNERS.length; i++) {
+      var d = PARTNERS[i][0];
+      if (host === d || host.slice(-(d.length + 1)) === '.' + d) return PARTNERS[i][1];
+    }
+    return '';
+  }
+
+  function langOf() {
+    var l = (document.documentElement.getAttribute('lang') || '').toLowerCase();
+    if (LANGS[l]) return LANGS[l];
+    var m = document.location.pathname.match(/^\/(en|ja|tw|cn|es|ko)(?:\/|$)/i);
+    if (m) return m[1].toLowerCase();
+    return l || 'unknown';
+  }
+
+  /* The nearest <section id> the clicked link sits in; failing that the
+     nearest element with an id. GA4 reads this as "which block was clicked". */
+  function sectionOf(a) {
+    var n = a.parentNode;
+    var anyId = '';
+    while (n && n !== document) {
+      if (n.id) {
+        if (n.tagName && n.tagName.toLowerCase() === 'section') return n.id;
+        if (!anyId) anyId = n.id;
+      }
+      n = n.parentNode;
+    }
+    return anyId || 'page';
+  }
+
+  function send(name, params) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', name, params);
+      return;
+    }
+    if (Object.prototype.toString.call(window.dataLayer) === '[object Array]') {
+      var row = { event: name };
+      for (var k in params) {
+        if (Object.prototype.hasOwnProperty.call(params, k)) row[k] = params[k];
+      }
+      window.dataLayer.push(row);
+    }
+  }
 
   function fileName(href) {
     try {
@@ -19,36 +113,38 @@
     }
   }
 
-  function send(name) {
-    var lang = document.documentElement.lang || '';
-    var path = document.location.pathname;
-    if (typeof window.gtag === 'function') {
-      window.gtag('event', 'free_pdf_download', {
-        file_name: name,
-        page_path: path,
-        content_language: lang
-      });
-      return;
-    }
-    if (Object.prototype.toString.call(window.dataLayer) === '[object Array]') {
-      window.dataLayer.push({
-        event: 'free_pdf_download',
-        file_name: name,
-        page_path: path,
-        content_language: lang
-      });
-    }
-  }
-
   document.addEventListener('click', function (ev) {
-    var el = ev.target;
-    while (el && el !== document && !(el.tagName && el.tagName.toLowerCase() === 'a')) {
-      el = el.parentNode;
+    try {
+      var a = anchorFrom(ev);
+      if (!a) return;
+      var raw = a.getAttribute('href') || '';
+      if (!raw || raw.charAt(0) === '#') return;
+
+      var path = document.location.pathname;
+
+      /* 1. Free PDF on this site. */
+      if (/\.pdf(?:[?#]|$)/i.test(raw)) {
+        var name = fileName(a.href || raw);
+        if (!name) return;
+        send('free_pdf_download', {
+          file_name: name,
+          page_path: path,
+          content_language: document.documentElement.lang || ''
+        });
+        return;
+      }
+
+      /* 2. Partner booking link / Creem product page. */
+      var partner = partnerOf(hostOf(a));
+      if (!partner) return;
+      send(partner === 'creem' ? 'begin_checkout' : 'affiliate_click', {
+        partner: partner,
+        section: sectionOf(a),
+        lang: langOf(),
+        link_url: absolute(a)
+      });
+    } catch (e) {
+      /* A measure must never break the page. */
     }
-    if (!el || el === document || !el.getAttribute) return;
-    var raw = el.getAttribute('href') || '';
-    if (!/\.pdf(?:[?#]|$)/i.test(raw)) return;
-    var name = fileName(el.href || raw);
-    if (name) send(name);
   }, true);
 })();
