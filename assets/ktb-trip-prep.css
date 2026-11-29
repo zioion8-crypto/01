@@ -44,6 +44,7 @@
 
 .ktb-tp-x{margin:9px 0 0;font-size:12px;line-height:1.5;color:#5c5348}
 .ktb-tp-x a{color:#3f6b55;font-weight:700;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.ktb-tp-x .ktb-tp-sep{white-space:nowrap}
 
 /* partner product list */
 .ktb-tp-items{list-style:none;margin:0;padding:0;display:grid;gap:9px}
