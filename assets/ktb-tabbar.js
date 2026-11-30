@@ -74,12 +74,18 @@
   function hrefs(L) {
     var p = document.location.pathname.replace(/\/index\.html$/, '/');
     var onHub = (p === '/' || p === '/hub/' || /^\/hub\/(around|speak)\/$/.test(p));
+    /* 2026-11-30 — the tab links carry the language of the page they sit on, so a
+       tap from /ja/ opens the tool in Japanese instead of whatever this browser
+       picked earlier. Each tool only takes the languages it really has. */
+    function withLang(path, ok) {
+      return path + '?lang=' + (ok.indexOf(L) === -1 ? 'en' : L);
+    }
     return [
       '/',
       onHub ? '/#trip-prep' : '/' + L + '/#trip-prep',
-      PATHS.map,
-      PATHS.fare,
-      PATHS.order
+      withLang(PATHS.map, ['en', 'ja', 'tw', 'cn', 'es']),
+      withLang(PATHS.fare, ['en', 'es']),
+      withLang(PATHS.order, ['en', 'ja', 'tw', 'cn', 'es'])
     ];
   }
 
