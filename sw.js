@@ -7,8 +7,8 @@
  * (manifest.json) has a worker, and so this file can grow a cache strategy
  * later without changing the pages.
  *
- * The KTB web app on seoultravelinsider.blogspot.com is a different origin and
- * cannot use this worker — it relies on Chrome's one-tap install instead.
+ * The legacy Blogger web app that used to sit on another origin was retired from
+ * this site's links; every link here now stays on koreatravelbible.com.
  */
 const KTB_SW_VERSION = 'ktb-sw-2026-11-28a';
 

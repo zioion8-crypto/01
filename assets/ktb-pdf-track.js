@@ -9,7 +9,7 @@
 
      free_pdf_download — a click on a same-site .pdf download
      affiliate_click   — a click on a partner booking link
-                         (Klook, KKday, Trip.com, GetYourGuide, CatchTable)
+                         (Klook, KKday, Trip.com, GetYourGuide, CatchTable, Creatrip)
      begin_checkout    — a click on a Creem product page (the paid PDFs)
 
    Event params: partner, section (id of the block the link sits in), lang,
@@ -28,6 +28,7 @@
     ['trip.com', 'trip'],
     ['getyourguide.com', 'getyourguide'],
     ['catchtable.net', 'catchtable'],
+    ['creatrip.com', 'creatrip'],
     ['creem.io', 'creem']
   ];
 
