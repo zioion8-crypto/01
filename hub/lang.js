@@ -13,13 +13,13 @@ window.KTB_I18N = {
     'c.priceNote': 'Prices checked 30 Nov 2026; tax is included in every price. The free tools stay free.',
     'c.freeBtnNote': 'Free · no sign-up · opens in this site',
 
-    'm.diff.nearby': '30 of the 109 places are free here · Unlock all 109 (Seoul · Busan · Jeju) + the offline KML — $4.00',
+    'm.diff.nearby': 'Free: all 109 places on this page · Paid: the same 109 pins saved in your own Google Maps or Apple Maps, offline, plus the full KML — $4.00 with KTBWEEK20',
     'm.diff.around': 'Free: this fare table · Paid: the Complete Korea Local Kit, 55-page guide + 109-pin map pack — $10.40',
     'm.diff.speak': 'Free: these 39 lines · Paid: the Complete Korea Local Kit, 55-page guide + 109-pin map pack — $10.40',
 
-    'free.nearby.name': 'Free Seoul 30-Pin Map',
-    'free.nearby.sub': '30 of the 109 places, Seoul only — the free sample (30/109).',
-    'free.nearby.btn': 'Get the free 30-pin map',
+    'free.nearby.name': 'All 109 places are free here',
+    'free.nearby.sub': 'The list above is the whole set — Seoul 66 · Busan 20 · Jeju 23, no account, nothing to install. Want the pins as a file? The 30-pin Seoul KML sample is free too.',
+    'free.nearby.btn': 'Get the free 30-pin KML sample',
     'free.around.name': 'Airport to City & Daily Transit Cost',
     'free.around.sub': 'The free calculator behind these fares — your days, your rides, 2026 prices.',
     'free.around.btn': 'Open the free calculator',
@@ -28,7 +28,7 @@ window.KTB_I18N = {
     'free.speak.btn': 'Open the free order card',
 
     'p.map.name': 'Korea 1-Tap Map Pack 2026',
-    'p.map.sub': 'Seoul, Busan & Jeju — 109 daily-checked places, map + KML file',
+    'p.map.sub': 'All 109 daily-checked pins into your own Google Maps or Apple Maps, offline — plus the KML file',
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': '55-page guide + the 109-place map, together',
 
@@ -168,13 +168,13 @@ window.KTB_I18N = {
     'c.priceNote': '価格は2026年11月30日に確認。表示価格に税金が含まれています。上の無料ツールは無料のままです。',
     'c.freeBtnNote': '無料・登録不要・このサイト内で開きます',
 
-    'm.diff.nearby': 'ここで無料で見られるのは109か所中30か所 · 全109か所（ソウル・プサン・チェジュ）＋オフラインKMLを解放 — $4.00',
+    'm.diff.nearby': '無料：このページで全109か所を閲覧 · 有料：同じ109ピンを自分のGoogleマップ／Appleマップにオフライン保存＋全109か所のKML — $4.00（コード KTBWEEK20）',
     'm.diff.around': '無料：この運賃表 · 有料：55ページガイド＋109か所マップのセット — $10.40',
     'm.diff.speak': '無料：この39フレーズ · 有料：55ページガイド＋109か所マップのセット — $10.40',
 
-    'free.nearby.name': '無料ソウル30ピンマップ',
-    'free.nearby.sub': '109か所のうち30か所（ソウル限定）の無料サンプル。',
-    'free.nearby.btn': '無料30ピンマップを受け取る',
+    'free.nearby.name': '全109か所はここで無料',
+    'free.nearby.sub': '上の一覧がそのまま全109か所（ソウル66・プサン20・チェジュ23）。登録もインストールも不要です。ピンをファイルで持ちたい方には、ソウル30ピンの無料KMLサンプルもあります。',
+    'free.nearby.btn': '無料の30ピンKMLサンプルを入手',
     'free.around.name': '空港→市内＆毎日の交通費計算',
     'free.around.sub': 'この運賃表の元になった無料計算機。日数と乗車回数を入れるだけ、2026年運賃。',
     'free.around.btn': '無料計算機を開く',
@@ -183,7 +183,7 @@ window.KTB_I18N = {
     'free.speak.btn': '無料の注文カードを開く',
 
     'p.map.name': 'Korea 1-Tap Map Pack 2026',
-    'p.map.sub': 'ソウル・プサン・チェジュ109か所（毎日確認）＋地図とKMLファイル · PDFは英語',
+    'p.map.sub': '全109ピンを自分のGoogleマップ／Appleマップにオフライン保存＋KMLファイル（毎日確認）· PDFは英語',
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': '55ページのガイド＋109か所の地図セット · PDFは英語',
 
@@ -323,13 +323,13 @@ window.KTB_I18N = {
     'c.priceNote': '價格於 2026 年 11 月 30 日確認。所有價格已含稅。上方免費工具維持免費。',
     'c.freeBtnNote': '免費・免註冊・在本站開啟',
 
-    'm.diff.nearby': '這裡免費提供 109 處中的 30 處 · 解鎖全部 109 處（首爾・釜山・濟州）＋離線 KML — $4.00',
+    'm.diff.nearby': '免費：這一頁可看全部 109 處 · 付費：把同一批 109 個地點存進你自己的 Google 地圖／Apple 地圖離線使用＋全部 109 處的 KML — $4.00（折扣碼 KTBWEEK20）',
     'm.diff.around': '免費：這張票價表 · 付費：55 頁指南＋109 處地圖套裝 — $10.40',
     'm.diff.speak': '免費：這 39 句 · 付費：55 頁指南＋109 處地圖套裝 — $10.40',
 
-    'free.nearby.name': '免費首爾 30 點地圖',
-    'free.nearby.sub': '109 處中的 30 處（僅首爾）— 免費樣本。',
-    'free.nearby.btn': '取得免費 30 點地圖',
+    'free.nearby.name': '全部 109 處在這裡免費',
+    'free.nearby.sub': '上方清單就是全部（首爾 66・釜山 20・濟州 23），免註冊、免安裝。想把地點存成檔案，另有免費的 30 點首爾 KML 樣本。',
+    'free.nearby.btn': '取得免費 30 點 KML 樣本',
     'free.around.name': '機場到市區＆每日交通費計算',
     'free.around.sub': '這張票價表背後的免費計算機：你的天數、你的搭乘次數、2026 票價。',
     'free.around.btn': '開啟免費計算機',
@@ -338,7 +338,7 @@ window.KTB_I18N = {
     'free.speak.btn': '開啟免費點餐卡',
 
     'p.map.name': '韓國一鍵地圖包 2026（Korea 1-Tap Map Pack）',
-    'p.map.sub': '首爾・釜山・濟州 109 處（每日核對）＋地圖與 KML 檔 · 英文 PDF',
+    'p.map.sub': '把全部 109 個地點存進你的 Google 地圖／Apple 地圖離線使用＋KML 檔（每日核對）· 英文 PDF',
     'p.kit.name': '韓國在地全套組合 2026（Complete Local Kit）',
     'p.kit.sub': '55 頁指南＋109 處地圖，一次帶走 · 英文 PDF',
 
@@ -478,13 +478,13 @@ window.KTB_I18N = {
     'c.priceNote': '价格于 2026 年 11 月 30 日确认。所有价格已含税。上方免费工具维持免费。',
     'c.freeBtnNote': '免费、不用注册、在本站打开',
 
-    'm.diff.nearby': '这里免费提供 109 处中的 30 处 · 解锁全部 109 处（首尔・釜山・济州）＋离线 KML — $4.00',
+    'm.diff.nearby': '免费：这一页可看全部 109 处 · 付费：把同一批 109 个地点存进你自己的 Google 地图／Apple 地图离线使用＋全部 109 处的 KML — $4.00（折扣码 KTBWEEK20）',
     'm.diff.around': '免费：这张票价表 · 付费：55 页指南＋109 处地图套装 — $10.40',
     'm.diff.speak': '免费：这 39 句 · 付费：55 页指南＋109 处地图套装 — $10.40',
 
-    'free.nearby.name': '免费首尔 30 个地点地图',
-    'free.nearby.sub': '109 处中的 30 处（仅首尔）— 免费样本。',
-    'free.nearby.btn': '获取免费 30 个地点地图',
+    'free.nearby.name': '全部 109 处在这里免费',
+    'free.nearby.sub': '上面的列表就是全部（首尔 66・釜山 20・济州 23），免注册、免安装。想把地点存成文件，另有免费的 30 点首尔 KML 样本。',
+    'free.nearby.btn': '获取免费 30 点 KML 样本',
     'free.around.name': '机场到市区＆每日交通费计算',
     'free.around.sub': '这张票价表背后的免费计算器：你的天数、你的搭乘次数、2026 票价。',
     'free.around.btn': '打开免费计算器',
@@ -493,7 +493,7 @@ window.KTB_I18N = {
     'free.speak.btn': '打开免费点餐卡',
 
     'p.map.name': '韩国一键地图包 2026（Korea 1-Tap Map Pack）',
-    'p.map.sub': '首尔・釜山・济州 109 处（每日核对）＋地图与 KML 文件 · 英文 PDF',
+    'p.map.sub': '把全部 109 个地点存进你的 Google 地图／Apple 地图离线使用＋KML 档（每日核对）· 英文 PDF',
     'p.kit.name': '韩国本地全套组合 2026（Complete Local Kit）',
     'p.kit.sub': '55 页指南＋109 处地图，一次带走 · 英文 PDF',
 

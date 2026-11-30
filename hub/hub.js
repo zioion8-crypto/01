@@ -49,7 +49,7 @@
     applyLang: function () {
       var l = this._lang;
       var self = this;
-      document.documentElement.lang = (l === 'zh' ? 'zh-Hant' : (l === 'cn' ? 'zh-Hans' : (l === 'ja' ? 'ja' : 'en')));
+      document.documentElement.lang = (l === 'zh' ? 'zh-Hant' : (l === 'cn' ? 'zh-Hans' : (l === 'ja' ? 'ja' : (l === 'es' ? 'es' : 'en'))));
 
       var nodes = document.querySelectorAll('[data-i18n]');
       for (var i = 0; i < nodes.length; i++) {
@@ -123,6 +123,30 @@
       }
       var lbl = document.querySelectorAll('[data-langbar]');
       for (var c = 0; c < lbl.length; c++) lbl[c].setAttribute('aria-label', self.t('c.langLabel'));
+
+      this.linkLang();
+    },
+
+    /* ---------- language inheritance ----------
+       2026-11-30 — a tool opened from /ja/ must open in Japanese, not in whatever
+       language this browser picked on another screen. Every in-site tool link
+       (/hub/, /tools/, /cheat-sheet/) carries the language of the screen it sits
+       on, so ?lang= is always present and always beats the stored choice. */
+    linkLang: function () {
+      var l = this._lang;
+      var links = document.querySelectorAll('a[href]');
+      for (var i = 0; i < links.length; i++) {
+        var a = links[i];
+        var href = a.getAttribute('href');
+        if (!href || href.charAt(0) === '#' || href.indexOf('//') > -1) continue;
+        var u;
+        try { u = new URL(href, location.href); } catch (e) { continue; }
+        if (u.origin !== location.origin) continue;
+        if (!/^\/(hub|tools|cheat-sheet)\//.test(u.pathname)) continue;
+        if (u.pathname === '/hub/') continue;
+        u.searchParams.set('lang', l);
+        a.setAttribute('href', u.pathname + u.search + u.hash);
+      }
     },
 
     langBar: function () {
@@ -198,6 +222,7 @@
 
       html += '<p class="price-note">' + self.t('c.priceNote') + '</p></div></div>';
       host.innerHTML = html;
+      self.linkLang();
       var paid = host.querySelector('.paid');
       if (paid && host.__unlocked) paid.classList.add('on');
     },
@@ -294,10 +319,16 @@
     var edition = { ja: '/ja/', zh: '/tw/', cn: '/cn/', es: '/es/' }[qp];
     if (edition) { location.replace(edition); return; }
     HUB._lang = fixed;
+  } else if (qp) {
+    /* ?lang= wins over the language this browser picked earlier (a link from /ja/
+       opens in Japanese even if 繁體 was chosen on another screen). An unknown
+       code falls back to English; 'es' is kept so tool links still carry Spanish
+       to the pages that have it, while these screens show their English text. */
+    HUB._lang = (I18N[qp] || qp === 'es') ? qp : 'en';
   } else {
-    HUB._lang = I18N[qp] ? qp : HUB.get(KEY_LANG, 'en');
+    HUB._lang = HUB.get(KEY_LANG, 'en');
   }
-  if (!I18N[HUB._lang]) HUB._lang = 'en';
+  if (!I18N[HUB._lang] && HUB._lang !== 'es') HUB._lang = 'en';
   HUB.langBar();
   HUB.safety(document.getElementById('locSafe'));
   HUB.applyLang();
