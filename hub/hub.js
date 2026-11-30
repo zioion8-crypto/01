@@ -49,7 +49,9 @@
     applyLang: function () {
       var l = this._lang;
       var self = this;
-      document.documentElement.lang = (l === 'zh' ? 'zh-Hant' : (l === 'cn' ? 'zh-Hans' : (l === 'ja' ? 'ja' : (l === 'es' ? 'es' : 'en'))));
+      /* The Spanish edition has no strings of its own on these screens, so the page
+         renders in English and says so; only the links keep ?lang=es. */
+      document.documentElement.lang = (l === 'zh' ? 'zh-Hant' : (l === 'cn' ? 'zh-Hans' : (l === 'ja' ? 'ja' : 'en')));
 
       var nodes = document.querySelectorAll('[data-i18n]');
       for (var i = 0; i < nodes.length; i++) {

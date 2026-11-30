@@ -65,6 +65,10 @@
   var nav = null;
 
   function lang() {
+    /* ?lang= on the URL wins (the hub screens keep the Spanish link language there
+       while showing their English text), then <html lang>, then the path. */
+    var q = (document.location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/) || [])[1];
+    if (q) return q.toLowerCase();
     var l = (document.documentElement.getAttribute('lang') || '').toLowerCase();
     if (LANGS[l]) return LANGS[l];
     var m = document.location.pathname.match(/^\/(en|ja|tw|cn|es)(?:\/|$)/i);
