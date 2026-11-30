@@ -32,7 +32,7 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': '55-page guide + the 109-place map, together',
 
-    'title.home': 'KTB Hub (首尔攻略 KTB) — Korea travel tools, free',
+    'title.home': 'KTB Hub — free Korea travel tools: places, routes, Korean lines',
     'title.nearby': 'Find nearby — 109 checked places in Seoul, Busan & Jeju (free) | KTB Hub',
     'title.around': 'Get around Korea — airport fares & point-to-point directions (free) | KTB Hub',
     'title.speak': 'Speak & Show — Korean lines in big type to show staff (free) | KTB Hub',
@@ -48,11 +48,11 @@ window.KTB_I18N = {
     'home.t3d': 'Korean lines in big type — turn the screen around and let them read it',
     'home.open': 'Open →',
     'home.note': 'Works in the browser. Nothing to install.',
-    'home.sheet': '<a href="cheat-sheet/">1-page cheat sheet — Seoul QR pay, subway &amp; tax refund (简体中文)</a>',
+    'home.sheet': '<a href="cheat-sheet/">1-page cheat sheet — Seoul subway, QR pay &amp; tax refund (Simplified Chinese)</a>',
     'home.f1': '<b>Privacy:</b> visits are counted with Google Analytics 4 (aggregate only — no names, no accounts, no ads; GA4 may set its own cookies, _ga and _ga_*). Your location is only read after you press the location button, used on the device for straight-line distance, and never saved to the browser or the link. Your saved places and last filters stay in this browser — with a button that clears them. <a href="/privacy.html">Privacy policy</a>.',
     'home.f2': '<b>Places:</b> 109 pins last verified 2026-11-28. Hours and prices change; check the operator or the map link before you go.',
     'home.f3': 'More from Korea Travel Bible: <a href="../free/">Free Seoul 30-pin map</a> · <a href="../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../tools/order-card/">Korean order &amp; allergy card</a> · <a href="../en/">Transit, tax &amp; payment cheat sheet</a>',
-    'home.brand': 'KTB Hub is also on Xiaohongshu (小红书) as <b lang="zh-Hans">首尔攻略 KTB</b>, where the same checked places are written in Simplified Chinese. <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">Xiaohongshu profile ↗</a> · <a href="./?lang=cn">简体中文版 →</a>',
+    'home.brand': 'KTB Hub also runs a Simplified Chinese edition on Xiaohongshu, with the same checked places. <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">Xiaohongshu profile ↗</a> · <a href="/cn/">Simplified Chinese edition →</a>',
     'home.f4': '© 2026 Korea Travel Bible. Written by a long-term Seoul resident; name and affiliation are not published.',
 
     'nb.kicker': 'KTB Hub · Find nearby',

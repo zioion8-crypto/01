@@ -128,6 +128,26 @@
     langBar: function () {
       var bars = document.querySelectorAll('[data-langbar]');
       for (var i = 0; i < bars.length; i++) {
+        /* A screen that is one language only (the site root since 2026-11-30) gets
+           links to the language editions instead of in-place buttons; the others
+           keep the four buttons and the Spanish link. */
+        if (bars[i].getAttribute('data-langbar-mode') === 'links') {
+          var cur = this._lang;
+          var eds = [
+            ['en', '/', 'EN'],
+            ['ja', '/ja/', '日本語'],
+            ['zh-Hant', '/tw/', '繁體'],
+            ['zh-Hans', '/cn/', '简体'],
+            ['es', '/es/', 'Español']
+          ];
+          var html = '';
+          for (var e = 0; e < eds.length; e++) {
+            html += '<a href="' + eds[e][1] + '" hreflang="' + eds[e][0] + '" lang="' + eds[e][0] + '"' +
+              (cur === 'en' && eds[e][0] === 'en' ? ' aria-current="page"' : '') + '>' + eds[e][2] + '</a>';
+          }
+          bars[i].innerHTML = html;
+          continue;
+        }
         /* The four buttons switch this screen in place; Español is a link to
            the Spanish edition, which lives on its own page (/es/). */
         bars[i].innerHTML =
@@ -265,7 +285,18 @@
   var qp = (new URLSearchParams(location.search).get('lang') || '').toLowerCase().replace(/_/g, '-');
   if (qp === 'zh-hans' || qp === 'zh-cn' || qp === 'zh-sg' || qp === 'cn') qp = 'cn';
   if (qp === 'zh-hant' || qp === 'zh-tw' || qp === 'zh-hk' || qp === 'tw' || qp === 'zh') qp = 'zh';
-  HUB._lang = I18N[qp] ? qp : HUB.get(KEY_LANG, 'en');
+
+  /* Since 2026-11-30 the site root is the English hub and no longer switches
+     language in place. Old inbound links (?lang=cn and friends, /hub/?lang=ja)
+     are sent to the edition that now holds that language, so no arrival is lost. */
+  var fixed = document.documentElement.getAttribute('data-lang-fixed');
+  if (fixed) {
+    var edition = { ja: '/ja/', zh: '/tw/', cn: '/cn/', es: '/es/' }[qp];
+    if (edition) { location.replace(edition); return; }
+    HUB._lang = fixed;
+  } else {
+    HUB._lang = I18N[qp] ? qp : HUB.get(KEY_LANG, 'en');
+  }
   if (!I18N[HUB._lang]) HUB._lang = 'en';
   HUB.langBar();
   HUB.safety(document.getElementById('locSafe'));

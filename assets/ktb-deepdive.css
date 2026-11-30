@@ -1,0 +1,24 @@
+/* KTB — "Deep-Dive Guides" block (one per language page).
+   Card grid in the brand's ivory / sage palette; every card is a link to a page
+   that already exists on the site, so there is nothing to 404. */
+.ktb-dd{margin:34px 0 10px;padding:0}
+.ktb-dd-eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#3f6b55;margin:0 0 6px}
+.ktb-dd-title{font-size:22px;line-height:1.3;margin:0 0 6px;color:#2b2620;letter-spacing:-.01em}
+.ktb-dd-sub{font-size:14px;line-height:1.55;color:#5c5348;margin:0 0 14px}
+.ktb-dd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.ktb-dd-grid li{min-width:0}
+.ktb-dd-grid a{display:flex;flex-direction:column;gap:4px;height:100%;background:#fff;border:1px solid #ece3d7;
+  border-radius:14px;padding:13px 14px;text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(43,38,32,.05);
+  -webkit-tap-highlight-color:transparent}
+.ktb-dd-grid a:hover{border-color:#cfdccf;box-shadow:0 2px 10px rgba(63,107,85,.10)}
+.ktb-dd-grid a:active{background:#f7f4ee}
+.ktb-dd-niche{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#a9512c;margin:0}
+.ktb-dd-name{font-size:15.5px;font-weight:800;line-height:1.35;color:#2b2620;margin:0}
+.ktb-dd-desc{font-size:13px;line-height:1.5;color:#5c5348;margin:0}
+.ktb-dd-tag{font-size:11.5px;font-weight:700;color:#3f6b55;margin-top:2px}
+.ktb-dd-note{font-size:12px;line-height:1.5;color:#6b6257;margin:12px 0 0}
+@media(max-width:420px){
+  .ktb-dd-title{font-size:20px}
+  .ktb-dd-grid{grid-template-columns:1fr}
+  .ktb-dd-grid a{padding:12px 13px}
+}

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!-- Site root = KTB Hub. This file is the single source for the hub screen;
      the three tools keep their own URLs under /hub/, and /hub/ itself only forwards here. -->
-<html lang="en" data-title-key="title.home">
+<html lang="en" data-lang-fixed="en">
 <head>
 <meta charset="utf-8">
 <!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->
@@ -15,26 +15,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>KTB Hub · 首尔攻略 KTB — Korea travel tools, free · Korea Travel Bible</title>
-<meta name="description" content="KTB Hub · 首尔攻略 KTB — 109 checked Seoul places nearby, 2026 airport fares, A-to-B routes and Korean lines to show staff. Free, no login. 韩国旅行免费工具。">
-<meta name="keywords" content="首尔攻略 KTB, KTB Hub, 韩国旅行工具, 首尔自由行, 首尔周边景点">
+<title>KTB Hub — free Korea travel tools: places, routes, Korean lines</title>
+<meta name="description" content="KTB Hub: 109 checked places in Seoul, Busan and Jeju, 2026 airport fares, A-to-B routes and Korean lines in large type to show staff. Free, no login, in the browser.">
+<meta name="keywords" content="Korea travel tools, Seoul places nearby, Incheon airport fares, KTB Hub, Korea Travel Bible">
 <link rel="canonical" href="https://koreatravelbible.com/">
 <meta name="author" content="Korea Travel Bible">
-<link rel="alternate" hreflang="en" href="https://koreatravelbible.com/en/">
-<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/">
-<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/">
-<link rel="alternate" hreflang="zh-Hans" href="https://koreatravelbible.com/cn/">
-<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/">
+<!-- Root is the English hub and its own page: en + x-default point here. The language
+     editions (/en/, /ja/, /tw/, /cn/, /es/) form their own cluster and declare it
+     from their own pages, so the root is not claimed as their English twin. -->
+<link rel="alternate" hreflang="en" href="https://koreatravelbible.com/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/">
-<meta property="og:title" content="KTB Hub (首尔攻略 KTB) — nearby, around, and what to say">
+<meta property="og:title" content="KTB Hub — free Korea travel tools: places, routes, Korean lines">
 <meta property="og:description" content="109 daily-checked places near you, directions from the airport or anywhere, and Korean lines in big type to show staff. Free, no login.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/">
-<meta property="og:site_name" content="Korea Travel Bible · 首尔攻略 KTB">
+<meta property="og:site_name" content="Korea Travel Bible · KTB Hub">
 <meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="zh_CN">
-<meta property="og:locale:alternate" content="zh_TW">
-<meta property="og:locale:alternate" content="ja_JP">
 <!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
@@ -42,28 +38,29 @@
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
 <link rel="stylesheet" href="hub/hub.css?v=20261130c">
+<link rel="stylesheet" href="/assets/ktb-deepdive.css?v=20261130a">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
   "name": "KTB Hub",
-  "alternateName": ["首尔攻略 KTB", "首尔攻略", "KTB Hub 首尔攻略", "Korea Travel Bible"],
+  "alternateName": ["KTB Hub", "Korea Travel Bible Hub"],
   "url": "https://koreatravelbible.com/",
   "areaServed": {"@type": "Country", "name": "South Korea"},
   "description": "Three free browser tools for travellers in Korea: find a verified place nearby (109 daily-checked pins, with a manual neighbourhood picker), plan the airport leg or a point-to-point route, and show a checked Korean line in large type to staff or a driver.",
   "applicationCategory": "TravelApplication",
   "operatingSystem": "Any (web browser)",
-  "inLanguage": ["en", "ja", "zh-Hant", "zh-Hans", "ko"],
+  "inLanguage": ["en"],
   "isAccessibleForFree": true,
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
   "featureList": [
     "Find nearby: 109 places with category, area and distance filters",
     "Get around: airport fares and point-to-point map links",
     "Speak & show: Korean lines in full-screen large type",
-    "Interface in English, Japanese, Traditional Chinese and Simplified Chinese",
+    "Interface in English; Japanese, Traditional Chinese, Simplified Chinese and Spanish editions on their own pages",
     "No account; your location is never stored"
   ],
-  "publisher": {"@type": "Organization", "name": "Korea Travel Bible", "alternateName": ["首尔攻略 KTB"]}
+  "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}
 }
 </script>
 <script type="application/ld+json">
@@ -71,9 +68,9 @@
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "Korea Travel Bible",
-  "alternateName": ["首尔攻略 KTB", "KTB Hub"],
+  "alternateName": ["KTB Hub"],
   "url": "https://koreatravelbible.com/",
-  "inLanguage": ["en", "ja", "zh-Hant", "zh-Hans", "ko"]
+  "inLanguage": ["en"]
 }
 </script>
 
@@ -123,9 +120,9 @@
   <div class="h">
     <div class="h-top">
       <p class="kicker" data-i18n="home.kicker">Korea Travel Bible · KTB Hub</p>
-      <div class="langbar" data-langbar role="group" aria-label="Language"></div>
+      <div class="langbar" data-langbar data-langbar-mode="links" role="group" aria-label="Language"><a href="/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/tw/" hreflang="zh-Hant" lang="zh-Hant">繁體</a><a href="/cn/" hreflang="zh-Hans" lang="zh-Hans">简体</a><a href="/es/" hreflang="es" lang="es">Español</a></div>
     </div>
-    <p class="ktb-free-badge"><span data-lang-only="en">100% FREE · no sign-up</span><span data-lang-only="ja" hidden>100% 無料 · 登録不要</span><span data-lang-only="zh" hidden>100% 免費 · 免註冊</span><span data-lang-only="cn" hidden>100% 免费 · 免注册</span></p>
+    <p class="ktb-free-badge">100% FREE · no sign-up</p>
     <h1 data-i18n="home.h1">Three things you actually need in Korea</h1>
     <p class="sub" data-i18n="home.sub">What is <b>near you</b>, how to <b>get there</b>, and how to <b>say it</b>. Free, no account, and your location is read only when you tap.</p>
   </div>
@@ -134,144 +131,153 @@
 <main class="wrap">
 <div class="ktb-top-actions" id="ktb-top-actions">
   <section class="ktb-free-entry" aria-label="Free one-page guide">
-    <p class="ktb-eyebrow"><span data-lang-only="en">100% FREE · ONE-PAGE GUIDE · NO SIGN-UP</span><span data-lang-only="ja" hidden>100% 無料 · 1枚ガイド · 登録不要</span><span data-lang-only="zh" hidden>100% 免費 · 一頁式指南 · 免註冊</span><span data-lang-only="cn" hidden>100% 免费 · 一页指南 · 免注册</span></p>
-    <a class="ktb-free-button" data-lang-only="en" href="/free/en-1pager.pdf" target="_blank" rel="noopener">Download the 100% free one-page guide (PDF)</a>
-    <a class="ktb-free-button" data-lang-only="ja" hidden href="/free/ja-1pager.pdf" target="_blank" rel="noopener">100% 無料の1枚ガイドを見る（PDF）</a>
-    <a class="ktb-free-button" data-lang-only="zh" hidden href="/free/tw-1pager.pdf" target="_blank" rel="noopener">100% 免費下載韓國旅遊一頁式指南（PDF）</a>
-    <a class="ktb-free-button" data-lang-only="cn" hidden href="/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf" target="_blank" rel="noopener">打开 100% 免费一页指南（PDF）</a>
-    <p class="ktb-pending"><span data-lang-only="en">Opens as a PDF on this site · no email, no sign-up.</span><span data-lang-only="ja" hidden>中身は「韓国入国・K-ETA 1枚チェック」。PDFがその場で開きます。メール・登録は不要です。</span><span data-lang-only="zh" hidden>免費一頁式指南 PDF 直接開啟，免信箱、免註冊。</span><span data-lang-only="cn" hidden>站内直接打开，无需邮箱或登录。</span></p>
-    <p class="ktb-free-more"><a href="/free/"><span data-lang-only="en">Also free: the 30-pin Seoul map</span><span data-lang-only="ja" hidden>無料のソウル30地点マップもあります</span><span data-lang-only="zh" hidden>還有免費的首爾 30 個地點地圖</span><span data-lang-only="cn" hidden>还有免费的首尔 30 处地点地图</span></a></p>
+    <p class="ktb-eyebrow">100% FREE · ONE-PAGE GUIDE · NO SIGN-UP</p>
+    <a class="ktb-free-button" href="/free/en-1pager.pdf" target="_blank" rel="noopener">Download the 100% free one-page guide (PDF)</a>
+    <p class="ktb-pending">Opens as a PDF on this site · no email, no sign-up.</p>
+    <p class="ktb-free-more"><a href="/free/">Also free: the 30-pin Seoul map</a></p>
   </section>
   
+<!-- KTB-TRIP-MONEY:START -->
 <!-- KTB-TRIP-PREP:START -->
 <section class="ktb-tp" id="trip-prep" aria-labelledby="tripPrepTitle">
-  <p class="ktb-tp-eyebrow"><span data-lang-only="en">✈️ Your trip, in three moments · every tool here is free</span><span data-lang-only="ja" hidden>✈️ 旅は3つの場面で · ツールはすべて無料</span><span data-lang-only="zh" hidden>✈️ 旅行分成三個時刻 · 工具全部免費</span><span data-lang-only="cn" hidden>✈️ 旅行分三个时刻 · 工具全部免费</span></p>
-  <h2 class="ktb-tp-t" id="tripPrepTitle"><span data-lang-only="en">Before the flight, the hour you land, your days in Seoul</span><span data-lang-only="ja" hidden>飛行機を取るとき、降りたその瞬間、ソウルを歩く日々</span><span data-lang-only="zh" hidden>訂機票時、落地那一刻、在首爾走跳的日子</span><span data-lang-only="cn" hidden>订机票时、落地那一刻、在首尔逛的日子</span></h2>
-  <p class="ktb-tp-s"><span data-lang-only="en">You do not need the whole page at once. Moment 1 while you are still booking, moment 2 with your bag on the belt, moment 3 standing in a queue with your phone in one hand.</span><span data-lang-only="ja" hidden>全部を一度に読む必要はありません。予約中に場面1、手荷物を預けたら場面2、行列の前に立ったら場面3を開いてください。</span><span data-lang-only="zh" hidden>不需要一次讀完整頁。訂票時看時刻 1，行李託運後看時刻 2，站在隊伍前看時刻 3。</span><span data-lang-only="cn" hidden>不用一次读完。订票时看时刻 1，托运行李后看时刻 2，站在队伍前看时刻 3。</span></p>
-  <p class="ktb-tp-aff"><span data-lang-only="en">Partner links in this section: we may earn a small commission, and you pay the same price as on the partner's own site.</span><span data-lang-only="ja" hidden>このセクションのリンクはアフィリエイトです。少額の紹介料が入る場合がありますが、お支払い額は各社サイトと同じです。</span><span data-lang-only="zh" hidden>本區塊含聯盟連結：我們可能取得少量佣金，您支付的價格與平台官網相同。</span><span data-lang-only="cn" hidden>本区块含联盟链接：我们可能获得少量佣金，您支付的价格与平台官网相同。</span></p>
+  <p class="ktb-tp-eyebrow">✈️ Your trip, in three moments · every tool here is free</p>
+  <h2 class="ktb-tp-t" id="tripPrepTitle">Before the flight, the hour you land, your days in Seoul</h2>
+  <p class="ktb-tp-s">You do not need the whole page at once. Moment 1 while you are still booking, moment 2 with your bag on the belt, moment 3 standing in a queue with your phone in one hand.</p>
+  <p class="ktb-tp-aff">Partner links in this section: we may earn a small commission, and you pay the same price as on the partner's own site.</p>
 
   <ol class="ktb-jn">
     <li class="ktb-jn-stage">
-      <p class="ktb-jn-when"><span data-lang-only="en">1 · Before you fly</span><span data-lang-only="ja" hidden>1・飛ぶ前に</span><span data-lang-only="zh" hidden>1・出發前</span><span data-lang-only="cn" hidden>1・出发前</span></p>
-      <h3 class="ktb-jn-h"><span data-lang-only="en">Sort the flight and the bed</span><span data-lang-only="ja" hidden>飛行機と宿を先に決める</span><span data-lang-only="zh" hidden>機票和住宿先搞定</span><span data-lang-only="cn" hidden>机票和住处先定下来</span></h3>
-      <p class="ktb-jn-sub"><span data-lang-only="en">The two costs that decide everything else. Compare here, finish on the airline's or the hotel's own page.</span><span data-lang-only="ja" hidden>旅の費用の大半はこの2つ。ここで比べて、最後は航空会社・ホテルのページで手続きを。</span><span data-lang-only="zh" hidden>旅費最大的兩筆。在這裡比價，最後回到航空公司、飯店官網完成。</span><span data-lang-only="cn" hidden>旅费最大的两笔。先在这里比，最后回到航空公司、酒店官网下单。</span></p>
+      <p class="ktb-jn-when">1 · Before you fly</p>
+      <h3 class="ktb-jn-h">Sort the flight and the bed</h3>
+      <p class="ktb-jn-sub">The two costs that decide everything else. Compare here, finish on the airline's or the hotel's own page.</p>
       <ul class="ktb-jn-cards">
         <li class="ktb-jn-card">
-          <p class="ktb-jn-ct"><span data-lang-only="en">A flight that lands before noon</span><span data-lang-only="ja" hidden>昼前に着く飛行機</span><span data-lang-only="zh" hidden>中午前落地的班機</span><span data-lang-only="cn" hidden>中午前落地的航班</span></p>
-          <p class="ktb-jn-cs"><span data-lang-only="en">An early landing gives you the whole first day. A 9 p.m. one gives you a hotel lobby.</span><span data-lang-only="ja" hidden>朝着けば初日がまるごと使えます。21時着だと、手に入るのはホテルのロビーだけ。</span><span data-lang-only="zh" hidden>早班落地，第一天就是完整的；晚上九點落地，換來的只有飯店大廳。</span><span data-lang-only="cn" hidden>早班落地，第一天就是完整的；晚上九点落地，等到的只有酒店大堂。</span></p>
+          <p class="ktb-jn-ct">A flight that lands before noon</p>
+          <p class="ktb-jn-cs">An early landing gives you the whole first day. A 9 p.m. one gives you a hotel lobby.</p>
           <div class="ktb-jn-btns one">
-            <a class="ktb-jn-b primary" href="https://www.trip.com/flights/?Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-flights&amp;trip_sub3=D21608246" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span data-lang-only="en">Find a flight to Korea&nbsp;↗</span><span data-lang-only="ja" hidden>韓国行きの航空券を探す&nbsp;↗</span><span data-lang-only="zh" hidden>找飛韓國的機票&nbsp;↗</span><span data-lang-only="cn" hidden>找飞韩国的机票&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">every airline in one search · Trip.com</span><span data-lang-only="ja" hidden>すべての航空会社を一度に検索 · Trip.com</span><span data-lang-only="zh" hidden>一次比完所有航空公司 · Trip.com</span><span data-lang-only="cn" hidden>一次比完所有航司 · Trip.com</span></span></a>
+            <a class="ktb-jn-b primary" href="https://www.trip.com/flights/?Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-flights&amp;trip_sub3=D21608246" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Find a flight to Korea&nbsp;↗</b><span class="ktb-jn-v">every airline in one search · Trip.com</span></a>
           </div>
         </li>
         <li class="ktb-jn-card">
-          <p class="ktb-jn-ct"><span data-lang-only="en">A bed a short walk from the subway</span><span data-lang-only="ja" hidden>地下鉄から歩ける宿</span><span data-lang-only="zh" hidden>走得到地鐵的住宿</span><span data-lang-only="cn" hidden>走得到地铁的住处</span></p>
-          <p class="ktb-jn-cs"><span data-lang-only="en">Line 2 or Line 4 will do more for your trip than a cheaper room two buses away.</span><span data-lang-only="ja" hidden>バスを2本乗り継ぐ安い部屋より、2号線か4号線沿いのほうが旅はずっと楽になります。</span><span data-lang-only="zh" hidden>沿著 2 號線或 4 號線，比便宜但要多轉兩趟公車的房間更值得。</span><span data-lang-only="cn" hidden>沿 2 号线或 4 号线，比便宜但要多坐两趟公交的房间更划算。</span></p>
+          <p class="ktb-jn-ct">A bed a short walk from the subway</p>
+          <p class="ktb-jn-cs">Line 2 or Line 4 will do more for your trip than a cheaper room two buses away.</p>
           <div class="ktb-jn-btns one">
-            <a class="ktb-jn-b primary" href="https://www.trip.com/hotels/list?city=274&amp;Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-seoul-hotels&amp;trip_sub3=D21608155" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span data-lang-only="en">Seoul hotels for your dates&nbsp;↗</span><span data-lang-only="ja" hidden>日程でソウルのホテルを見る&nbsp;↗</span><span data-lang-only="zh" hidden>看你的日期有哪些首爾住宿&nbsp;↗</span><span data-lang-only="cn" hidden>按你的日期看首尔住宿&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">price and map on one screen · Trip.com</span><span data-lang-only="ja" hidden>料金と地図を同じ画面で · Trip.com</span><span data-lang-only="zh" hidden>價格和地圖同一畫面 · Trip.com</span><span data-lang-only="cn" hidden>价格和地图同屏 · Trip.com</span></span></a>
+            <a class="ktb-jn-b primary" href="https://www.trip.com/hotels/list?city=274&amp;Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-seoul-hotels&amp;trip_sub3=D21608155" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Seoul hotels for your dates&nbsp;↗</b><span class="ktb-jn-v">price and map on one screen · Trip.com</span></a>
           </div>
         </li>
       </ul>
-      <p class="ktb-jn-more"><span data-lang-only="en">Going on by train afterwards: </span><span data-lang-only="ja" hidden>そのあと列車で移動するなら：</span><span data-lang-only="zh" hidden>之後要搭火車：</span><span data-lang-only="cn" hidden>之后要坐火车：</span> <a href="https://www.trip.com/trains/tt-common/ttlist?departurecitycode=KR000116779&amp;arrivalcitycode=KR001057911&amp;Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-arex&amp;trip_sub3=D21608218" target="_blank" rel="noopener sponsored"><span data-lang-only="en">Incheon Airport → Seoul</span><span data-lang-only="ja" hidden>仁川空港 → ソウル</span><span data-lang-only="zh" hidden>仁川機場 → 首爾</span><span data-lang-only="cn" hidden>仁川机场 → 首尔</span></a> <span class="ktb-tp-sep">· <a href="https://www.trip.com/trains/tt-common/ttlist?departurecitycode=KR0001&amp;arrivalcitycode=KR0020&amp;Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-ktx&amp;trip_sub3=D21608274" target="_blank" rel="noopener sponsored"><span data-lang-only="en">Seoul → Busan (KTX)</span><span data-lang-only="ja" hidden>ソウル → 釜山（KTX）</span><span data-lang-only="zh" hidden>首爾 → 釜山（KTX）</span><span data-lang-only="cn" hidden>首尔 → 釜山（KTX）</span></a></span></p>
-      <a class="ktb-jn-tool" href="/tools/arrival-checklist/"><b><span data-lang-only="en">Do I even need a K-ETA?</span><span data-lang-only="ja" hidden>K-ETA は必要？</span><span data-lang-only="zh" hidden>我需要 K-ETA 嗎？</span><span data-lang-only="cn" hidden>我需要 K-ETA 吗？</span></b><span><span data-lang-only="en">Two-minute answer for your passport · the e-Arrival Card is filed no earlier than 3 days before you land</span><span data-lang-only="ja" hidden>パスポートごとに2分で判定 · e-Arrival Card は到着の3日以内に提出</span><span data-lang-only="zh" hidden>依護照 2 分鐘給答案 · 電子入境卡最早在落地前 3 天填寫</span><span data-lang-only="cn" hidden>按护照 2 分钟给答案 · 电子入境卡最早在落地前 3 天填写</span></span></a>
+      <p class="ktb-jn-more">Going on by train afterwards:  <a href="https://www.trip.com/trains/tt-common/ttlist?departurecitycode=KR000116779&amp;arrivalcitycode=KR001057911&amp;Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-arex&amp;trip_sub3=D21608218" target="_blank" rel="noopener sponsored">Incheon Airport → Seoul</a> <span class="ktb-tp-sep">· <a href="https://www.trip.com/trains/tt-common/ttlist?departurecitycode=KR0020&amp;arrivalcitycode=KR0001&amp;Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-ktx-bs&amp;trip_sub3=D21608274" target="_blank" rel="noopener sponsored">Busan → Seoul (KTX)</a></span></p>
+      <div class="ktb-jn-btns" id="ktb-trip-money"><a class="ktb-jn-b primary" href="https://www.trip.com/trains/tt-common/ttlist?departurecitycode=KR0001&amp;arrivalcitycode=KR0020&amp;Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-ktx-sb&amp;trip_sub3=D21608274" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Seoul ↔ Busan KTX tickets&nbsp;↗</b><span class="ktb-jn-v">2h 40m · e-ticket · Trip.com</span></a><a class="ktb-jn-b" href="https://www.trip.com/airport-transfers/airport-icn/?Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-icn-pickup" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Incheon Airport pickup, door to door&nbsp;↗</b><span class="ktb-jn-v">fixed price · flight tracked · Trip.com</span></a></div>
+      <a class="ktb-jn-tool" href="/tools/arrival-checklist/"><b>Do I even need a K-ETA?</b><span>Two-minute answer for your passport · the e-Arrival Card is filed no earlier than 3 days before you land</span></a>
     </li>
 
     <li class="ktb-jn-stage">
-      <p class="ktb-jn-when"><span data-lang-only="en">2 · The moment you land</span><span data-lang-only="ja" hidden>2・着いた瞬間</span><span data-lang-only="zh" hidden>2・落地那一刻</span><span data-lang-only="cn" hidden>2・落地那一刻</span></p>
-      <h3 class="ktb-jn-h"><span data-lang-only="en">Off the plane, into the city, online</span><span data-lang-only="ja" hidden>空港を出て、都心へ、通信も同時に</span><span data-lang-only="zh" hidden>出關、進市區、同時有網路</span><span data-lang-only="cn" hidden>出关、进城、同时有网</span></h3>
-      <p class="ktb-jn-sub"><span data-lang-only="en">Buy these before you fly and the airport turns into a corridor: walk to the train, switch the phone on, go.</span><span data-lang-only="ja" hidden>飛ぶ前に買っておけば、空港は通路になります。電車へ歩いて、端末をオンにして、出発。</span><span data-lang-only="zh" hidden>起飛前買好，機場就只剩一條通道：走到月台、打開手機、出發。</span><span data-lang-only="cn" hidden>起飞前买好，机场就只剩一条通道：走到月台、打开手机、出发。</span></p>
+      <p class="ktb-jn-when">2 · The moment you land</p>
+      <h3 class="ktb-jn-h">Off the plane, into the city, online</h3>
+      <p class="ktb-jn-sub">Buy these before you fly and the airport turns into a corridor: walk to the train, switch the phone on, go.</p>
       <ul class="ktb-jn-cards">
         <li class="ktb-jn-card">
-          <p class="ktb-jn-ct"><span data-lang-only="en">Seoul Station, non-stop, 43 minutes</span><span data-lang-only="ja" hidden>ソウル駅まで直通43分</span><span data-lang-only="zh" hidden>直達首爾站 43 分鐘</span><span data-lang-only="cn" hidden>直达首尔站 43 分钟</span></p>
-          <p class="ktb-jn-cs"><span data-lang-only="en">Incheon T1 or T2 → Seoul Station: 43 min from T1, 51 min from T2. The all-stop is ₩4,750 and takes 59 minutes; the express buys a seat and the rest of the time.</span><span data-lang-only="ja" hidden>仁川T1・T2 → ソウル駅。直通はT1から43分・T2から51分。各駅停車は₩4,750で59分、直通は座席と時間を買う選択です。</span><span data-lang-only="zh" hidden>仁川 T1・T2 → 首爾站。直達車 T1 出發 43 分鐘、T2 出發 51 分鐘；普通車 ₩4,750、59 分鐘。</span><span data-lang-only="cn" hidden>仁川 T1・T2 → 首尔站。直达车 T1 出发 43 分钟、T2 出发 51 分钟；普通车 ₩4,750、59 分钟。</span></p>
+          <p class="ktb-jn-ct">Seoul Station, non-stop, 43 minutes</p>
+          <p class="ktb-jn-cs">Incheon T1 or T2 → Seoul Station: 43 min from T1, 51 min from T2. The all-stop is ₩4,750 and takes 59 minutes; the express buys a seat and the rest of the time.</p>
           <div class="ktb-jn-btns">
-            <a class="ktb-jn-b primary" href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span data-lang-only="en">Seoul Station in 43 min, non-stop&nbsp;↗</span><span data-lang-only="ja" hidden>43分でソウル駅へ直通&nbsp;↗</span><span data-lang-only="zh" hidden>43 分鐘直達首爾站&nbsp;↗</span><span data-lang-only="cn" hidden>43 分钟直达首尔站&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">from $8.65 · 4.8★ · Klook</span><span data-lang-only="ja" hidden>$8.65〜 · 4.8★ · Klook</span><span data-lang-only="zh" hidden>US$8.65 起 · 4.8★ · Klook</span><span data-lang-only="cn" hidden>$8.65 起 · 4.8★ · Klook</span></span></a>
-            <a class="ktb-jn-b" data-kkday="arex" href="https://www.kkday.com/en/product/2878?cid=28329" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span data-lang-only="en">Same AREX ticket&nbsp;↗</span><span data-lang-only="ja" hidden>同じAREXのチケット&nbsp;↗</span><span data-lang-only="zh" hidden>同一張 AREX 車票&nbsp;↗</span><span data-lang-only="cn" hidden>同一张 AREX 车票&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">from $8.60 · 4.8★ · KKday</span><span data-lang-only="ja" hidden>$8.60〜 · 4.8★ · KKday</span><span data-lang-only="zh" hidden>US$8.60 起 · 4.8★ · KKday</span><span data-lang-only="cn" hidden>$8.60 起 · 4.8★ · KKday</span></span></a>
+            <a class="ktb-jn-b primary" href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Seoul Station in 43 min, non-stop&nbsp;↗</b><span class="ktb-jn-v">from $8.65 · 4.8★ · Klook</span></a>
+            <a class="ktb-jn-b" data-kkday="arex" href="https://www.kkday.com/en/product/2878?cid=28329" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Same AREX ticket&nbsp;↗</b><span class="ktb-jn-v">from $8.60 · 4.8★ · KKday</span></a>
+            <a class="ktb-jn-b" href="https://www.trip.com/things-to-do/detail/50095890/?Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-arex" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Same AREX ticket on Trip.com&nbsp;↗</b><span class="ktb-jn-v">from $8.63 · 4.8★ · Trip.com</span></a>
           </div>
         </li>
         <li class="ktb-jn-card">
-          <p class="ktb-jn-ct"><span data-lang-only="en">Data on before you leave the gate</span><span data-lang-only="ja" hidden>ゲートを出る前に通信オン</span><span data-lang-only="zh" hidden>出閘前就有網路</span><span data-lang-only="cn" hidden>出闸前就有网</span></p>
-          <p class="ktb-jn-cs"><span data-lang-only="en">No SIM shop, no queue. Klook's $1.59 plan is data only; KKday's $4.16 plan adds a Korean 010 number for SMS and restaurant queues.</span><span data-lang-only="ja" hidden>SIMショップにも行列にも寄りません。Klook の $1.59 はデータ専用、KKday の $4.16 は SMS と飲食店の順番待ちに使える 010 番号付きです。</span><span data-lang-only="zh" hidden>不用找 SIM 卡店、不用排隊。Klook 的 $1.59 是純流量；KKday 的 $4.16 含韓國 010 門號，可收簡訊、訂餐廳候位。</span><span data-lang-only="cn" hidden>不用找 SIM 卡店、不用排队。Klook 的 $1.59 是纯流量；KKday 的 $4.14 也是纯流量，同一页另有含 010 号码的方案（$11.47 起）。</span></p>
+          <p class="ktb-jn-ct">Data on before you leave the gate</p>
+          <p class="ktb-jn-cs">No SIM shop, no queue. Klook's $1.59 plan is data only; KKday's $4.16 plan adds a Korean 010 number for SMS and restaurant queues.</p>
           <div class="ktb-jn-btns">
-            <a class="ktb-jn-b primary" href="https://www.klook.com/activity/109354/?aid=143459" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span data-lang-only="en">Data on at the gate&nbsp;↗</span><span data-lang-only="ja" hidden>ゲートで通信オン&nbsp;↗</span><span data-lang-only="zh" hidden>出閘就有網路&nbsp;↗</span><span data-lang-only="cn" hidden>出闸就有网&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">from $1.59 · data only · Klook</span><span data-lang-only="ja" hidden>$1.59〜 · データ専用 · Klook</span><span data-lang-only="zh" hidden>US$1.59 起 · 純流量 · Klook</span><span data-lang-only="cn" hidden>$1.59 起 · 纯流量 · Klook</span></span></a>
-            <a class="ktb-jn-b" data-kkday="esim" href="https://www.kkday.com/en/product/931247?cid=28329" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span data-lang-only="en">Cheaper data, live on landing&nbsp;↗</span><span data-lang-only="ja" hidden>着陸と同時に安いデータ&nbsp;↗</span><span data-lang-only="zh" hidden>落地就開通的便宜流量&nbsp;↗</span><span data-lang-only="cn" hidden>落地就开的便宜流量&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">from $4.16 · with 010 number · 20% OFF · KKday</span><span data-lang-only="ja" hidden>$4.16〜 · 010番号付き · 20%OFF · KKday</span><span data-lang-only="zh" hidden>US$4.16 起 · 含 010 門號 · 8 折 · KKday</span><span data-lang-only="cn" hidden>85 折 · $4.14 起 · 纯流量 · KKday</span></span></a>
+            <a class="ktb-jn-b primary" href="https://www.klook.com/activity/109354/?aid=143459" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Data on at the gate&nbsp;↗</b><span class="ktb-jn-v">from $1.59 · data only · Klook</span></a>
+            <a class="ktb-jn-b" data-kkday="esim" href="https://www.kkday.com/en/product/931247?cid=28329" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Cheaper data, live on landing&nbsp;↗</b><span class="ktb-jn-v">from $4.16 · with 010 number · 20% OFF · KKday</span></a>
           </div>
         </li>
         <li class="ktb-jn-card wide">
-          <p class="ktb-jn-ct"><span data-lang-only="en">What the ride to your hotel actually costs</span><span data-lang-only="ja" hidden>ホテルまでの運賃はいくらか</span><span data-lang-only="zh" hidden>到飯店到底多少錢</span><span data-lang-only="cn" hidden>到酒店到底多少钱</span></p>
-          <p class="ktb-jn-cs"><span data-lang-only="en">Check the fare before you tap: AREX express or all-stop to your station, plus the T-money total for the days you are here.</span><span data-lang-only="ja" hidden>タッチする前に運賃を確認：直通か各駅停車か、滞在日数ぶんのT-money合計まで。</span><span data-lang-only="zh" hidden>刷卡前先算：直達或普通車到你的站，加上這幾天 T-money 的總額。</span><span data-lang-only="cn" hidden>刷卡前先算：直达还是普通车到你的站，再加上这几天 T-money 的总额。</span></p>
-          <a class="ktb-jn-tool" href="/tools/subway-cost-calc/"><b><span data-lang-only="en">Airport → your hotel: time and fare&nbsp;↗</span><span data-lang-only="ja" hidden>空港 → ホテル：時間と運賃&nbsp;↗</span><span data-lang-only="zh" hidden>機場 → 你的飯店：時間與票價&nbsp;↗</span><span data-lang-only="cn" hidden>机场 → 你的酒店：时间与票价&nbsp;↗</span></b><span><span data-lang-only="en">Free calculator · no account, no app</span><span data-lang-only="ja" hidden>無料の計算ツール · 登録もアプリも要りません</span><span data-lang-only="zh" hidden>免費計算工具 · 免註冊、免安裝</span><span data-lang-only="cn" hidden>免费计算工具 · 免注册、免安装</span></span></a>
+          <p class="ktb-jn-ct">What the ride to your hotel actually costs</p>
+          <p class="ktb-jn-cs">Check the fare before you tap: AREX express or all-stop to your station, plus the T-money total for the days you are here.</p>
+          <a class="ktb-jn-tool" href="/tools/subway-cost-calc/"><b>Airport → your hotel: time and fare&nbsp;↗</b><span>Free calculator · no account, no app</span></a>
         </li>
       </ul>
     </li>
 
     <li class="ktb-jn-stage">
-      <p class="ktb-jn-when"><span data-lang-only="en">3 · Once you are in Seoul</span><span data-lang-only="ja" hidden>3・ソウルにいる間</span><span data-lang-only="zh" hidden>3・在首爾的時候</span><span data-lang-only="cn" hidden>3・在首尔的时候</span></p>
-      <h3 class="ktb-jn-h"><span data-lang-only="en">Eat well, skip the guesswork, see the view</span><span data-lang-only="ja" hidden>食べて、迷わず、景色を見る</span><span data-lang-only="zh" hidden>吃得好、不用猜、看到夜景</span><span data-lang-only="cn" hidden>吃得好、不用猜、看夜景</span></h3>
-      <p class="ktb-jn-sub"><span data-lang-only="en">All of it opens on a street corner, one hand on the phone.</span><span data-lang-only="ja" hidden>街角で、片手にスマホのまま開くものだけを置いています。</span><span data-lang-only="zh" hidden>全部都是站在街角、一手拿手機時會打開的東西。</span><span data-lang-only="cn" hidden>全都是站在街角、一只手拿手机时会打开的东西。</span></p>
+      <p class="ktb-jn-when">3 · Once you are in Seoul</p>
+      <h3 class="ktb-jn-h">Eat well, skip the guesswork, see the view</h3>
+      <p class="ktb-jn-sub">All of it opens on a street corner, one hand on the phone.</p>
       <ul class="ktb-jn-cards">
         <li class="ktb-jn-card wide">
-          <p class="ktb-jn-ct"><span data-lang-only="en">109 checked places: eat, walk, and stop guessing</span><span data-lang-only="ja" hidden>実地確認109地点：食べて、歩いて、迷わない</span><span data-lang-only="zh" hidden>109 個實地核對地點：吃、走、不用猜</span><span data-lang-only="cn" hidden>109 处实地核对地点：吃、走、不用猜</span></p>
-          <p class="ktb-jn-cs"><span data-lang-only="en">Tonight's dinner only? The free map tool below sorts all 109 by food, cafés, markets and area — no sign-up. The paid pack takes all 109 pins into the map app you already use.</span><span data-lang-only="ja" hidden>今夜の店だけなら、下の無料マップツールで109地点を料理・カフェ・市場・エリアで絞れます（登録不要）。有料パックは109地点すべてをいつもの地図アプリに持ち込むためのものです。</span><span data-lang-only="zh" hidden>只想知道今晚吃什麼，用下面的免費地圖工具，把 109 個點按餐飲、咖啡、市場、區域篩選（免註冊）。付費地圖包是給想把 109 個點全部放進自己地圖 App 的人。</span><span data-lang-only="cn" hidden>只想知道今晚吃什么，用下面的免费地图工具，把 109 个点按餐饮、咖啡、市场、区域筛选（免注册）。付费地图包是给想把 109 个点全部放进自己地图 App 的人。</span></p>
+          <p class="ktb-jn-ct">109 checked places: eat, walk, and stop guessing</p>
+          <p class="ktb-jn-cs">Tonight's dinner only? The free map tool below sorts all 109 by food, cafés, markets and area — no sign-up. The paid pack takes all 109 pins into the map app you already use.</p>
           <div class="ktb-jn-btns">
-            <a class="ktb-jn-b" href="/hub/nearby/"><b class="ktb-jn-l"><span data-lang-only="en">109 places near me, right now&nbsp;↗</span><span data-lang-only="ja" hidden>近くの109地点をいま見る&nbsp;↗</span><span data-lang-only="zh" hidden>現在看附近的 109 個地點&nbsp;↗</span><span data-lang-only="cn" hidden>现在看附近的 109 处&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">free map tool · checked 2026-11-28</span><span data-lang-only="ja" hidden>無料マップ · 2026-11-28 確認</span><span data-lang-only="zh" hidden>免費地圖工具 · 2026-11-28 核對</span><span data-lang-only="cn" hidden>免费地图工具 · 2026-11-28 核对</span></span></a>
-            <a class="ktb-jn-b free" href="/free/en-1pager.pdf" target="_blank" rel="noopener"><b class="ktb-jn-l"><span data-lang-only="en">The 1-page cheat sheet, free&nbsp;↗</span><span data-lang-only="ja" hidden>1枚チートシート（無料）&nbsp;↗</span><span data-lang-only="zh" hidden>一頁速查表，免費&nbsp;↗</span><span data-lang-only="cn" hidden>一页速查表，免费&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">transit · entry · tax refund · payment · PDF</span><span data-lang-only="ja" hidden>交通・入国・免税・支払い · PDF</span><span data-lang-only="zh" hidden>交通・入境・退稅・付款 · PDF</span><span data-lang-only="cn" hidden>交通・入境・退税・付款 · PDF</span></span></a>
+            <a class="ktb-jn-b" href="/hub/nearby/"><b class="ktb-jn-l">109 places near me, right now&nbsp;↗</b><span class="ktb-jn-v">free map tool · checked 2026-11-28</span></a>
+            <a class="ktb-jn-b free" href="/free/en-1pager.pdf" target="_blank" rel="noopener"><b class="ktb-jn-l">The 1-page cheat sheet, free&nbsp;↗</b><span class="ktb-jn-v">transit · entry · tax refund · payment · PDF</span></a>
           </div>
           <div class="ktb-jn-paidblk">
-            <p class="ktb-jn-paidhd"><span data-lang-only="en">Paid downloads · real pages from the PDFs, not mockups</span><span data-lang-only="ja" hidden>有料ダウンロード · 販売中 PDF の実ページ（イメージ図ではありません）</span><span data-lang-only="zh" hidden>付費下載 · 販售中 PDF 的真實頁面（不是模擬圖）</span><span data-lang-only="cn" hidden>付费下载 · 售卖中 PDF 的真实页面（不是模拟图）</span></p>
+            <p class="ktb-jn-paidhd">Paid downloads · real pages from the PDFs, not mockups</p>
             <div class="ktb-jn-shots">
-              <figure><img src="/hub/img/prev-map.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 109-pin map pack"><figcaption><span data-lang-only="en">Map pack · page 3 · Seoul 66 / Busan 20 / Jeju 23</span><span data-lang-only="ja" hidden>マップパック · 3ページ目（ソウル66・釜山20・済州23）</span><span data-lang-only="zh" hidden>地圖包 · 第 3 頁（首爾 66・釜山 20・濟州 23）</span><span data-lang-only="cn" hidden>地图包 · 第 3 页（首尔 66・釜山 20・济州 23）</span></figcaption></figure>
-              <figure><img src="/hub/img/prev-guide.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 55-page Seoul guide"><figcaption><span data-lang-only="en">55-page guide · page 23, as sold</span><span data-lang-only="ja" hidden>55ページガイド · 23ページ目</span><span data-lang-only="zh" hidden>55 頁指南 · 第 23 頁</span><span data-lang-only="cn" hidden>55 页指南 · 第 23 页</span></figcaption></figure>
+              <figure><img src="/hub/img/prev-map.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 109-pin map pack"><figcaption>Map pack · page 3 · Seoul 66 / Busan 20 / Jeju 23</figcaption></figure>
+              <figure><img src="/hub/img/prev-guide.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 55-page Seoul guide"><figcaption>55-page guide · page 23, as sold</figcaption></figure>
             </div>
             <div class="ktb-jn-btns">
-              <a class="ktb-jn-b map" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid"><span data-lang-only="en">Paid</span><span data-lang-only="ja" hidden>有料</span><span data-lang-only="zh" hidden>付費</span><span data-lang-only="cn" hidden>付费</span></span><span data-lang-only="en">109 pins + offline KML for your map app</span><span data-lang-only="ja" hidden>109地点＋オフラインKMLを地図アプリへ</span><span data-lang-only="zh" hidden>109 個點＋離線 KML 放進地圖 App</span><span data-lang-only="cn" hidden>109 个点＋离线 KML 放进地图 App</span><span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">$4.00 · code KTBWEEK20 in the link · Creem</span><span data-lang-only="ja" hidden>$4.00 · KTBWEEK20 はリンク内 · Creem</span><span data-lang-only="zh" hidden>$4.00 · 折扣碼已在連結裡 · Creem</span><span data-lang-only="cn" hidden>$4.00 · 折扣码已在链接里 · Creem</span></span></a>
-              <a class="ktb-jn-b map2" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid"><span data-lang-only="en">Paid</span><span data-lang-only="ja" hidden>有料</span><span data-lang-only="zh" hidden>付費</span><span data-lang-only="cn" hidden>付费</span></span><span data-lang-only="en">55-page route + that map, one download</span><span data-lang-only="ja" hidden>55ページの動線＋同じ地図をまとめて</span><span data-lang-only="zh" hidden>55 頁動線＋同一份地圖，一次下載</span><span data-lang-only="cn" hidden>55 页动线＋同一份地图，一次下载</span><span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">$10.40 · code KTBWEEK20 in the link · Creem</span><span data-lang-only="ja" hidden>$10.40 · KTBWEEK20 はリンク内 · Creem</span><span data-lang-only="zh" hidden>$10.40 · 折扣碼已在連結裡 · Creem</span><span data-lang-only="cn" hidden>$10.40 · 折扣码已在链接里 · Creem</span></span></a>
+              <a class="ktb-jn-b map" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>109 pins + offline KML for your map app<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$4.00 · code KTBWEEK20 in the link · Creem</span></a>
+              <a class="ktb-jn-b map2" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>55-page route + that map, one download<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$10.40 · code KTBWEEK20 in the link · Creem</span></a>
             </div>
             <ul class="ktb-jn-toc">
-              <li><span data-lang-only="en"><b>72-hour plan</b> — the first three days, decided</span><span data-lang-only="ja" hidden><b>72時間プラン</b> — 最初の3日を決めておく</span><span data-lang-only="zh" hidden><b>72 小時行程</b> — 前三天的順序先排好</span><span data-lang-only="cn" hidden><b>72 小时行程</b> — 前三天先排好</span></li>
-              <li><span data-lang-only="en"><b>T-money · Climate Card · WOWPASS</b> — which one is cheaper for your dates</span><span data-lang-only="ja" hidden><b>T-money・Climate Card・WOWPASS</b> — 日程でどれが安いか</span><span data-lang-only="zh" hidden><b>T-money・Climate Card・WOWPASS</b> — 依你的日期哪個更便宜</span><span data-lang-only="cn" hidden><b>T-money、Climate Card、WOWPASS</b> — 按你的日期哪个更划算</span></li>
-              <li><span data-lang-only="en"><b>A table without a Korean 010 number</b> — CatchTable and friends</span><span data-lang-only="ja" hidden><b>010番号なしで席を取る</b> — CatchTable など</span><span data-lang-only="zh" hidden><b>沒有 010 也能訂位</b> — CatchTable 等</span><span data-lang-only="cn" hidden><b>没有 010 号码也能订位</b> — CatchTable 等</span></li>
+              <li><b>72-hour plan</b> — the first three days, decided</li>
+              <li><b>T-money · Climate Card · WOWPASS</b> — which one is cheaper for your dates</li>
+              <li><b>A table without a Korean 010 number</b> — CatchTable and friends</li>
             </ul>
-            <p class="ktb-jn-pay"><span data-lang-only="en"><b>Paying:</b> card · Apple Pay · Google Pay · Alipay (Creem)<br>About ₩5,300 / ¥640 / NT$130 · charged in USD, tax included<br>Download link by email right after payment — no account</span><span data-lang-only="ja" hidden><b>支払い：</b>カード · Apple Pay · Google Pay · Alipay（Creem）<br>約 ₩5,300 / ¥640（USD 請求・税込）<br>支払い直後にメールでダウンロードリンク — アカウント不要</span><span data-lang-only="zh" hidden><b>付款：</b>信用卡 · Apple Pay · Google Pay · 支付寶（Creem）<br>約 ₩5,300 / NT$130（以 USD 計價，含稅）<br>付款後立刻把下載連結寄到信箱 — 不用註冊</span><span data-lang-only="cn" hidden><b>支付：</b>信用卡 · Apple Pay · Google Pay · 支付宝（Creem）<br>约 ₩5,300 / 27 元（按 USD 计价，含税）<br>付款后马上把下载链接发到邮箱 — 不用注册</span></p>
+            <p class="ktb-jn-pay"><b>Paying:</b> card · Apple Pay · Google Pay · Alipay (Creem)<br>About ₩5,300 / ¥640 / NT$130 · charged in USD, tax included<br>Download link by email right after payment — no account</p>
           </div>
-          <p class="ktb-jn-fine"><span data-lang-only="en">Those two prices already have the code applied: KTBWEEK20 is in the link, tax included, until Sun 6 Dec 2026, 09:00 KST. Digital download through Creem, no refund after download; without the code, $4.99 / $12.99.</span><span data-lang-only="ja" hidden>表示価格はコード適用後です。KTBWEEK20 はリンクに含まれ、税込、2026年12月6日（日）09:00 KST まで。Creem のデジタル商品で、ダウンロード後の返金はありません。コードなしは $4.99 / $12.99。</span><span data-lang-only="zh" hidden>以上價格都已套用折扣碼：KTBWEEK20 已含在連結裡、含稅，至 2026/12/6（週日）09:00 KST 止。Creem 數位商品，下載後不退；沒有折扣碼為 $4.99 / $12.99。</span><span data-lang-only="cn" hidden>上面两个价格都已带折扣码：KTBWEEK20 已含在链接里、含税，至 2026-12-06（周日）09:00 KST 截止。Creem 数字商品，下载后不退；不带折扣码为 $4.99 / $12.99。</span></p>
+          <p class="ktb-jn-fine">Those two prices already have the code applied: KTBWEEK20 is in the link, tax included, until Sun 6 Dec 2026, 09:00 KST. Digital download through Creem, no refund after download; without the code, $4.99 / $12.99.</p>
         </li>
         <li class="ktb-jn-card">
-          <p class="ktb-jn-ct"><span data-lang-only="en">Order and queue without speaking Korean</span><span data-lang-only="ja" hidden>韓国語なしで注文と順番待ち</span><span data-lang-only="zh" hidden>不會韓語也能點餐、排隊</span><span data-lang-only="cn" hidden>不会韩语也能点餐、排队</span></p>
-          <p class="ktb-jn-cs"><span data-lang-only="en">Point at the card and let them read it; join the queue from your phone instead of standing in it.</span><span data-lang-only="ja" hidden>カードを指させて読んでもらう。行列は立って待たず、スマホから受付へ。</span><span data-lang-only="zh" hidden>把卡片指給店員看；隊伍不用站，用手機排。</span><span data-lang-only="cn" hidden>把卡片指给店员看；队不用站着排，用手机排。</span></p>
+          <p class="ktb-jn-ct">Order and queue without speaking Korean</p>
+          <p class="ktb-jn-cs">Point at the card and let them read it; join the queue from your phone instead of standing in it.</p>
           <div class="ktb-jn-btns one">
-            <a class="ktb-jn-b free" href="/tools/order-card/"><b class="ktb-jn-l"><span data-lang-only="en">Show the card, they read it&nbsp;↗</span><span data-lang-only="ja" hidden>カードを見せて読んでもらう&nbsp;↗</span><span data-lang-only="zh" hidden>出示卡片，讓對方讀&nbsp;↗</span><span data-lang-only="cn" hidden>出示卡片，让对方读&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">free Korean order card · no sign-up</span><span data-lang-only="ja" hidden>無料の注文カード · 登録不要</span><span data-lang-only="zh" hidden>免費韓語點餐卡 · 免註冊</span><span data-lang-only="cn" hidden>免费韩语点餐卡 · 免注册</span></span></a>
-            <a class="ktb-jn-b" href="https://www.catchtable.net/" target="_blank" rel="noopener"><b class="ktb-jn-l"><span data-lang-only="en">Join the queue from your phone&nbsp;↗</span><span data-lang-only="ja" hidden>スマホから順番待ち&nbsp;↗</span><span data-lang-only="zh" hidden>用手機排隊候位&nbsp;↗</span><span data-lang-only="cn" hidden>用手机排队候位&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">English global site · CatchTable</span><span data-lang-only="ja" hidden>英語の国際版 · CatchTable</span><span data-lang-only="zh" hidden>英文國際版 · CatchTable</span><span data-lang-only="cn" hidden>英文国际版 · CatchTable</span></span></a>
+            <a class="ktb-jn-b free" href="/tools/order-card/"><b class="ktb-jn-l">Show the card, they read it&nbsp;↗</b><span class="ktb-jn-v">free Korean order card · no sign-up</span></a>
+            <a class="ktb-jn-b" href="https://www.catchtable.net/" target="_blank" rel="noopener"><b class="ktb-jn-l">Join the queue from your phone&nbsp;↗</b><span class="ktb-jn-v">English global site · CatchTable</span></a>
           </div>
         </li>
         <li class="ktb-jn-card">
-          <p class="ktb-jn-ct"><span data-lang-only="en">The night view, and a whole day out</span><span data-lang-only="ja" hidden>夜景と、一日まるごとのツアー</span><span data-lang-only="zh" hidden>夜景，和整天的行程</span><span data-lang-only="cn" hidden>夜景，和整天的行程</span></p>
-          <p class="ktb-jn-cs"><span data-lang-only="en">Observatory ticket on three platforms — KKday is the cheapest today, $15.53 against $16.59 on Klook (prices checked 2026-11-30).</span><span data-lang-only="ja" hidden>展望台のチケットは3つのサイトで。今日は KKday が最安です（$15.53、Klook は $16.59・2026-11-30 確認）。</span><span data-lang-only="zh" hidden>觀景台門票三個平台都有，今天 KKday 最便宜（US$15.53，Klook US$16.59，2026-11-30 核對）。</span><span data-lang-only="cn" hidden>观景台门票三个平台都有，今天 KKday 最低价（$15.53，Klook $16.59，2026-11-30 核对）。</span></p>
+          <p class="ktb-jn-ct">The night view, and a whole day out</p>
+          <p class="ktb-jn-cs">Observatory ticket on three platforms — KKday is the cheapest today, $15.53 against $16.59 on Klook (prices checked 2026-11-30).</p>
           <div class="ktb-jn-btns one">
-            <a class="ktb-jn-b primary" href="https://www.klook.com/activity/412/?aid=143459" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span data-lang-only="en">N Seoul Tower observatory&nbsp;↗</span><span data-lang-only="ja" hidden>Nソウルタワー展望台&nbsp;↗</span><span data-lang-only="zh" hidden>N 首爾塔觀景台&nbsp;↗</span><span data-lang-only="cn" hidden>N 首尔塔观景台&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">from $16.59 · 4.6★ · Klook</span><span data-lang-only="ja" hidden>$16.59〜 · 4.6★ · Klook</span><span data-lang-only="zh" hidden>US$16.59 起 · 4.6★ · Klook</span><span data-lang-only="cn" hidden>$16.59 起 · 4.6★ · Klook</span></span></a>
-            <a class="ktb-jn-b" data-kkday="tower" href="https://www.kkday.com/en/product/2768-n-seoul-tower-observatory-ticket-south-korea?cid=28329" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span data-lang-only="en">Same observatory ticket&nbsp;↗</span><span data-lang-only="ja" hidden>同じ展望台チケット&nbsp;↗</span><span data-lang-only="zh" hidden>同一張觀景台門票&nbsp;↗</span><span data-lang-only="cn" hidden>同一张观景台门票&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">from $15.53 · cheapest · KKday</span><span data-lang-only="ja" hidden>$15.53〜 · 最安 · KKday</span><span data-lang-only="zh" hidden>US$15.53 起 · 最便宜 · KKday</span><span data-lang-only="cn" hidden>$15.53 起 · 最低价 · KKday</span></span></a>
-            <a class="ktb-jn-b wide" href="https://www.getyourguide.com/seoul-l197/seoul-n-seoul-tower-observatory-ticket-t1210829/?partner_id=LG89NEJ&amp;utm_medium=online_publisher" target="_blank" rel="noopener noreferrer sponsored"><b class="ktb-jn-l"><span data-lang-only="en">Another way to book it&nbsp;↗</span><span data-lang-only="ja" hidden>別のサイトで予約する&nbsp;↗</span><span data-lang-only="zh" hidden>換個平台訂&nbsp;↗</span><span data-lang-only="cn" hidden>换个平台订&nbsp;↗</span></b><span class="ktb-jn-v"><span data-lang-only="en">from $22 · 4.4★ · GetYourGuide</span><span data-lang-only="ja" hidden>$22〜 · 4.4★ · GetYourGuide</span><span data-lang-only="zh" hidden>US$22 起 · 4.4★ · GetYourGuide</span><span data-lang-only="cn" hidden>$22 起 · 4.4★ · GetYourGuide</span></span></a>
+            <a class="ktb-jn-b primary" href="https://www.klook.com/activity/412/?aid=143459" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">N Seoul Tower observatory&nbsp;↗</b><span class="ktb-jn-v">from $16.59 · 4.6★ · Klook</span></a>
+            <a class="ktb-jn-b" data-kkday="tower" href="https://www.kkday.com/en/product/2768-n-seoul-tower-observatory-ticket-south-korea?cid=28329" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Same observatory ticket&nbsp;↗</b><span class="ktb-jn-v">from $15.53 · cheapest · KKday</span></a>
+            <a class="ktb-jn-b wide" href="https://www.getyourguide.com/seoul-l197/seoul-n-seoul-tower-observatory-ticket-t1210829/?partner_id=LG89NEJ&amp;utm_medium=online_publisher" target="_blank" rel="noopener noreferrer sponsored"><b class="ktb-jn-l">Another way to book it&nbsp;↗</b><span class="ktb-jn-v">from $22 · 4.4★ · GetYourGuide</span></a>
+            <a class="ktb-jn-b" href="https://www.trip.com/things-to-do/experiences/seoul/?Allianceid=11519138&amp;SID=337186711&amp;trip_sub1=ktb-seoul-todo" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Seoul tickets &amp; tours on Trip.com&nbsp;↗</b><span class="ktb-jn-v">N Seoul Tower · day tours · Trip.com</span></a>
           </div>
-          <p class="ktb-jn-warn"><span data-lang-only="en"><b>Observatory closed 1 Jan – 31 Mar 2027.</b> The observatory is closed for renovation from 1 January to 31 March 2027 — the exact dates on the Klook listing (the tower's own notice says January–March and will announce the reopening later). The cable car and the lock terrace are outside that notice, and platform tickets are usually non-refundable — check the date before you buy.</span><span data-lang-only="ja" hidden><b>展望台は2027年1月1日〜3月31日に休止。</b>改装のため展望台は2027年1月1日〜3月31日に休止です（Klookの商品ページが「展望台利用不可：2027年1月1日〜3月31日」と明記。タワー側の告知は1〜3月で、再開日は後日発表）。ケーブルカーと恋の鍵テラスは対象外ですが、各社のチケットは払い戻し不可が多く、購入前に日付と条件をご確認ください。</span><span data-lang-only="zh" hidden><b>觀景台 2027 年 1 月 1 日至 3 月 31 日暫停開放。</b>觀景台因改裝於 2027 年 1 月 1 日至 3 月 31 日暫停開放（Klook 商品頁標明「觀景台不可用：2027 年 1 月 1 日–3 月 31 日」；塔方公告為 1–3 月、重開日另行公布）。纜車與愛情鎖平台不在公告範圍，但各平台票券多為不可退款，購買前請確認日期與條款。</span><span data-lang-only="cn" hidden><b>观景台 2027 年 1 月 1 日至 3 月 31 日暂停开放。</b>观景台因改造于 2027 年 1 月 1 日至 3 月 31 日暂停开放（Klook 商品页标明「观景台不可用：2027 年 1 月 1 日 - 3 月 31 日」；塔方公告为 1–3 月、重开日另行公布）。缆车与爱情锁平台不在公告范围，但各平台票券大多不可退款，购买前请确认日期与条款。</span></p>
-          <p class="ktb-jn-more"><span data-lang-only="en">Or hand the day over: </span><span data-lang-only="ja" hidden>一日まるごと任せるなら：</span><span data-lang-only="zh" hidden>想整天交給別人安排：</span><span data-lang-only="cn" hidden>想整天交给别人安排：</span><a href="https://www.getyourguide.com/seoul-l197/?partner_id=LG89NEJ&amp;utm_medium=online_publisher" target="_blank" rel="noopener noreferrer sponsored"><span data-lang-only="en">Seoul day tours&nbsp;↗</span><span data-lang-only="ja" hidden>ソウルの日帰りツアー&nbsp;↗</span><span data-lang-only="zh" hidden>首爾一日遊&nbsp;↗</span><span data-lang-only="cn" hidden>首尔一日游&nbsp;↗</span></a></p>
+          <p class="ktb-jn-warn"><b>Observatory closed 1 Jan – 31 Mar 2027.</b> The observatory is closed for renovation from 1 January to 31 March 2027 — the exact dates on the Klook listing (the tower's own notice says January–March and will announce the reopening later). The cable car and the lock terrace are outside that notice, and platform tickets are usually non-refundable — check the date before you buy.</p>
+          <p class="ktb-jn-more">Or hand the day over: <a href="https://www.getyourguide.com/seoul-l197/?partner_id=LG89NEJ&amp;utm_medium=online_publisher" target="_blank" rel="noopener noreferrer sponsored">Seoul day tours&nbsp;↗</a></p>
         </li>
       </ul>
-      <p class="ktb-jn-qr-l"><span data-lang-only="en">On a laptop? Scan one and keep the ticket on the phone you will actually carry.</span><span data-lang-only="ja" hidden>PCで見ていますか。読み取って、当日持つスマホにチケットを。</span><span data-lang-only="zh" hidden>在電腦上看嗎？掃一個，把票留在當天會帶出門的手機上。</span><span data-lang-only="cn" hidden>在电脑上看？扫一个，把票留在当天会带出门的手机上。</span></p>
+      <p class="ktb-jn-qr-l">On a laptop? Scan one and keep the ticket on the phone you will actually carry.</p>
       <div class="ktb-tp-qr" aria-label="Desktop QR codes"><a href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener sponsored"><img src="assets/affiliate-qr/2026-11-26_제휴QR_klook-arex.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: AREX ticket on Klook"><span>AREX · Klook</span></a><a data-kkday-qr="arex" href="https://www.kkday.com/en/product/2878?cid=28329" target="_blank" rel="noopener sponsored"><img src="assets/affiliate-qr/2026-11-29_제휴QR_kkday-arex-en.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: AREX ticket on KKday"><span>AREX · KKday</span></a><a href="https://www.klook.com/activity/109354/?aid=143459" target="_blank" rel="noopener sponsored"><img src="assets/affiliate-qr/2026-11-26_제휴QR_klook-esim.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: eSIM ticket on Klook"><span>eSIM · Klook</span></a><a data-kkday-qr="esim" href="https://www.kkday.com/en/product/931247?cid=28329" target="_blank" rel="noopener sponsored"><img src="assets/affiliate-qr/2026-11-29_제휴QR_kkday-esim-en.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: eSIM ticket on KKday"><span>eSIM · KKday</span></a><a href="https://www.klook.com/activity/412/?aid=143459" target="_blank" rel="noopener sponsored"><img src="assets/affiliate-qr/2026-11-26_제휴QR_klook-n-seoul-tower.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: Tower ticket on Klook"><span>Tower · Klook</span></a><a data-kkday-qr="tower" href="https://www.kkday.com/en/product/2768-n-seoul-tower-observatory-ticket-south-korea?cid=28329" target="_blank" rel="noopener sponsored"><img src="assets/affiliate-qr/2026-11-29_제휴QR_kkday-n-seoul-tower-en.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: Tower ticket on KKday"><span>Tower · KKday</span></a></div>
     </li>
   </ol>
 </section>
 <!-- KTB-TRIP-PREP:END -->
+<!-- KTB-DEEPDIVE:START -->
+<section class="ktb-dd" id="deep-dive-guides" aria-labelledby="ddTitle">
+  <p class="ktb-dd-eyebrow">Deep-Dive Guides</p>
+  <h2 class="ktb-dd-title" id="ddTitle">Six free guides, one for each thing that actually trips people up</h2>
+  <p class="ktb-dd-sub">Every card opens a page on this site. No sign-up, no app.</p>
+  <ul class="ktb-dd-grid">
+    <li><a href="/tools/arrival-checklist/"><span class="ktb-dd-niche">Entry</span><span class="ktb-dd-name">K-ETA &amp; e-Arrival Card check</span><span class="ktb-dd-desc">Two minutes with your passport: whether you need K-ETA, and when the e-Arrival Card opens.</span><span class="ktb-dd-tag">Free interactive tool&nbsp;↗</span></a></li>
+    <li><a href="/tools/seoul-transit-map/"><span class="ktb-dd-niche">Transit</span><span class="ktb-dd-name">Seoul transit map for tourists</span><span class="ktb-dd-desc">AREX, subway lines 2·3·4·5·6, the airport and night buses, on one map with fares.</span><span class="ktb-dd-tag">Free map&nbsp;↗</span></a></li>
+    <li><a href="/tools/subway-cost-calc/"><span class="ktb-dd-niche">Fares</span><span class="ktb-dd-name">Airport → your hotel, and what your days cost</span><span class="ktb-dd-desc">AREX express or all-stop to your station, plus the T-money total for the days you are here.</span><span class="ktb-dd-tag">Free calculator&nbsp;↗</span></a></li>
+    <li><a href="/tools/order-card/"><span class="ktb-dd-niche">Ordering</span><span class="ktb-dd-name">Korean order &amp; allergy card</span><span class="ktb-dd-desc">Pick the dish, turn the screen around; the Korean line is already checked.</span><span class="ktb-dd-tag">Free, no login&nbsp;↗</span></a></li>
+    <li><a href="/free/"><span class="ktb-dd-niche">Places</span><span class="ktb-dd-name">Free Seoul 30-pin map</span><span class="ktb-dd-desc">30 of the 109 checked places, with the KML file for the map app you already use.</span><span class="ktb-dd-tag">Free sample&nbsp;↗</span></a></li>
+    <li><a href="/korea-japan/"><span class="ktb-dd-niche">Two countries</span><span class="ktb-dd-name">Korea + Japan in one trip</span><span class="ktb-dd-desc">10–14 days across both: flights vs ferry, the cards that work in each, tax refunds.</span><span class="ktb-dd-tag">Free A4 one-pager&nbsp;↗</span></a></li>
+  </ul>
+  <p class="ktb-dd-note">The long-form English guide — airport rail, T-money vs the Climate Card, the tax-refund threshold, what to do when a card fails: <a href="/en/">Korea Travel &amp; Seoul Travel 2026 →</a></p>
+</section>
+<!-- KTB-DEEPDIVE:END -->
 
 </div>
-  <aside class="cn-pains" data-lang-only="cn" hidden>
-    <p class="cn-brand"><span lang="zh-Hans">首尔攻略 <b>KTB</b></span> · 韩国落地三件事，免费，不用注册</p>
-    <p class="cn-t">落地前先弄明白这三件</p>
-    <ul>
-      <li><b>支付</b> 便利店现金、支付宝、微信都行；<b>地铁 1–8 号线售票机支付宝不行</b>，微信尚未确认；<b>出租车不收微信</b> — 最稳是先在便利店买 T-money 并充值。<a href="../cn/alipay-wechat-korea-2026/">扫码失败怎么救 →</a></li>
-      <li><b>签证</b> K-ETA 临时免签不含中国大陆护照，须单独办旅游签证（团体签证手续费豁免≠个人免签）。</li>
-      <li><b>退税</b> 单张收据满 ₩15,000 可在店里当场退（明洞 Olive Young 等），不能拆单 — <a href="../cn/seoul-tax-refund-myeongdong-seongsu-2026/">怎么拿 →</a></li>
-    </ul>
-  </aside>
+  
 
   <nav class="hub-grid" id="free-tools" data-i18n-aria="c.toolsAria" aria-label="KTB Hub tools">
     <a class="tile" href="hub/nearby/">
@@ -310,31 +316,21 @@
 
   <!-- Paid packs: real pages from the PDFs on sale (rendered from the delivered files).
        Four live Creem checkouts, prices include tax. -->
-  
-
-  <section class="cn-jp" data-lang-only="cn" hidden aria-labelledby="cnJpTitle">
-    <p class="cn-brand"><span lang="zh-Hans">韩国＋日本</span> · 10–14 天一起走</p>
-    <p class="cn-jp-t" id="cnJpTitle">下一站：这一页的免费与付费</p>
-    <ul>
-      <li><a href="/korea-japan/?lang=cn"><b>$0 免费 A4 一页通</b></a> — 韩国＋日本 10–14 天路线、跨境船与航班、订票顺序，简体中文 PDF，不用邮箱。</li>
-    </ul>
-  </section>
 
 
-  <p class="home-sheet" data-i18n="home.sheet"><a href="cheat-sheet/">1-page cheat sheet — 首尔地铁・扫码・退税 一页通 (简体中文)</a></p>
+  <p class="home-sheet" data-i18n="home.sheet"><a href="cheat-sheet/">1-page cheat sheet — Seoul subway, QR pay &amp; tax refund (Simplified Chinese)</a></p>
   <p class="home-note" data-i18n="home.note">Works in the browser. Nothing to install.</p>
 
   <noscript>
-    <section class="noscript-cn" lang="zh-Hans">
-      <h2>首尔攻略 KTB — 韩国旅行三件免费工具</h2>
-      <p>首尔攻略 KTB（KTB Hub）是韩国旅行的三个免费网页工具：找附近、怎么去、说与出示。109 处地点最后核对：2026-11-28，免费、免注册，位置只在你按下按钮时读取。不需要安装 App，简体中文界面在 <a href="./?lang=cn">?lang=cn</a>。</p>
+    <section class="noscript-en">
+      <h2>KTB Hub — three free tools for Korea</h2>
+      <p>KTB Hub is three free browser tools: find a checked place nearby, plan the airport leg or any route between two points, and show a checked Korean line in large type. 109 places, last verified 2026-11-28. Free, no sign-up; your location is read only when you press the button.</p>
       <ul>
-        <li><a href="hub/nearby/">找附近</a> — 首尔・釜山・济州 109 处，按餐饮、咖啡、市场、区域筛选</li>
-        <li><a href="hub/around/">怎么去</a> — 机场票价（AREX 直通 ₩13,000／普通 ₩4,750）与 A 点到 B 点路线</li>
-        <li><a href="hub/speak/">说与出示</a> — 39 句核对过的韩语，大字显示给对方看</li>
-        <li><a href="../free/">免费首尔 30 地地图</a> · <a href="../cn/">简体中文韩国旅行指南</a></li>
+        <li><a href="/hub/nearby/">Find nearby</a> — 109 places in Seoul, Busan and Jeju, filtered by food, cafés, markets and area</li>
+        <li><a href="/hub/around/">Get around</a> — airport fares (AREX express ₩13,000 / all-stop ₩4,750) and point-to-point routes</li>
+        <li><a href="/hub/speak/">Speak &amp; Show</a> — 39 checked Korean lines in large type to show staff</li>
+        <li><a href="/free/">Free Seoul 30-pin map</a> · <a href="/en/">The English Korea travel guide</a> · <a href="/tools/arrival-checklist/">K-ETA &amp; e-Arrival Card check</a></li>
       </ul>
-      <p>小红书同名账号：<b>首尔攻略 KTB</b> <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">→ 打开小红书</a>。</p>
     </section>
   </noscript>
 
@@ -379,19 +375,14 @@
     </a>
 
     <p class="prev-note" data-i18n="u.note">Digital goods sold by Creem. Prices include tax. The file downloads straight after payment; sales are final.</p>
-
-    <div class="prev-qr" data-lang-only="cn" hidden>
-      <img src="/cn/qr-creem-bundle.png" alt="二维码：Creem 结账页（套装 $12.99 → $10.40，已带折扣码 KTBWEEK20，含税）" width="92" height="92" loading="lazy" decoding="async">
-      <p>支付宝 / 微信 / Visa・Mastercard / Apple Pay（价格含税）。手机相机或支付宝「扫一扫」→ 直接到套装结账页（已带折扣码 KTBWEEK20，结账价 $10.40）。上方三个免费工具永久免费，不用注册；付费是数字商品，下载后不可退。</p>
-    </div>
   </section>
 
 <footer class="bot">
-    <p class="ktb-foot-aff"><span data-lang-only="en"><b>Affiliate links:</b> booking through some of the links on this page can earn us a small commission, and the price you pay stays the same as on the operator's own site.</span><span data-lang-only="ja" hidden><b>アフィリエイトについて：</b>このページの一部のリンクから予約すると、お支払い額は各社サイトと同じままで、少額の紹介料が入ることがあります。</span><span data-lang-only="zh" hidden><b>關於聯盟連結：</b>透過本頁部分連結完成預訂時，您支付的價格與官網相同，我們可能取得少量佣金。</span><span data-lang-only="cn" hidden><b>关于联盟链接：</b>通过本页部分链接完成预订时，您支付的价格与官网相同，我们可能获得少量佣金。</span></p>
+    <p class="ktb-foot-aff"><b>Affiliate links:</b> booking through some of the links on this page can earn us a small commission, and the price you pay stays the same as on the operator's own site.</p>
     <p data-i18n="home.f1"><b>Privacy:</b> visits are counted with Google Analytics 4 (aggregate only — no names, no accounts, no ads; GA4 may set its own cookies, _ga and _ga_*). Your location is only read after you press the location button, used on the device for straight-line distance, and never saved to the browser or the link. Your saved places and last filters stay in this browser — with a button that clears them. <a href="/privacy.html">Privacy policy</a>.</p>
     <p data-i18n="home.f2"><b>Places:</b> 109 pins last verified 2026-11-28. Hours and prices change; check the operator or the map link before you go.</p>
     <p data-i18n="home.f3">More from Korea Travel Bible: <a href="../free/">Free Seoul 30-pin map</a> · <a href="../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../tools/order-card/">Korean order &amp; allergy card</a> · <a href="../en/">Transit, tax &amp; payment cheat sheet</a></p>
-    <p class="brandline" data-i18n="home.brand">KTB Hub is also on Xiaohongshu (小红书) as <b lang="zh-Hans">首尔攻略 KTB</b> — the same checked places, written in Simplified Chinese. <a href="./?lang=cn">简体中文版 →</a></p>
+    <p class="brandline" data-i18n="home.brand">KTB Hub also runs a Simplified Chinese edition on Xiaohongshu, with the same checked places. <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">Xiaohongshu profile ↗</a> · <a href="/cn/">Simplified Chinese edition →</a></p>
     <p data-i18n="home.f4">© 2026 Korea Travel Bible. Written by a long-term Seoul resident; name and affiliation are not published.</p>
   </footer>
 </main>
