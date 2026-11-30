@@ -18,6 +18,7 @@
    beside the language switch and the tagline drops to the next line whole — so the
    pills never wrap mid-word and never sit on top of the mark. */
 @media (max-width:560px){
+  .h-top{justify-content:flex-start}
   .h-top>.langbar{order:2;margin-left:auto}
   .h-top>.kicker{order:3;flex:1 0 100%}
 }
