@@ -1,0 +1,24 @@
+/* KTB · Seori, the tiger mascot, as the brand mark in the top-left of the app screens.
+   2026-11-30 — one 30px face disc + the page's own tagline; nothing else moves. */
+.ktb-seori{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;
+  text-decoration:none;color:inherit;vertical-align:middle;-webkit-tap-highlight-color:transparent}
+.ktb-seori img{display:block;width:30px;height:30px;border-radius:50%;background:#fcfaf7;
+  border:1px solid #eadbc7;box-shadow:0 1px 2px rgba(43,38,32,.10)}
+.ktb-seori:active img{transform:scale(.96)}
+.ktb-seori-nm{font-size:12.5px;font-weight:800;letter-spacing:.02em;color:#3f6b55;line-height:1.1;white-space:nowrap}
+
+/* A brand row: the face and the page tagline on one line. */
+.ktb-brandrow{display:flex;align-items:center;gap:9px;min-width:0}
+.ktb-brandrow>.kicker{min-width:0;margin:0}
+/* A brand line: the face and the brand name above the page's own badge. */
+.ktb-brandline{display:flex;align-items:center;gap:9px;margin:0 0 10px}
+
+/* Hub screens (/, /hub/nearby/, /hub/around/, /hub/speak/): the face, the language
+   switch and the tagline share the top row. Under 560px the face keeps the top-left
+   beside the language switch and the tagline drops to the next line whole — so the
+   pills never wrap mid-word and never sit on top of the mark. */
+@media (max-width:560px){
+  .h-top>.ktb-seori{order:1}
+  .h-top>.langbar{order:2;margin-left:auto}
+  .h-top>.kicker{order:3;flex:1 0 100%}
+}
