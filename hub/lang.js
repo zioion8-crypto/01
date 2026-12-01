@@ -9,6 +9,7 @@ window.KTB_I18N = {
     'c.toolsAria': 'KTB Hub tools',
     'c.paidLb': 'Paid packs — optional',
     'c.paidTag': 'Paid product',
+    'c.noRefund': 'Digital file: no refund after download. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.',
     'c.buy': 'Get it ↗',
     'c.priceNote': 'Prices checked 1 Dec 2026; the code KTBWEEK20 takes 20% off until 6 Dec 2026, 09:00 KST, and tax is included in every price. The free tools stay free.',
     'c.freeBtnNote': 'Free · no sign-up · opens in this site',
@@ -28,9 +29,9 @@ window.KTB_I18N = {
     'free.speak.btn': 'Open the free order card',
 
     'p.map.name': 'Korea 1-Tap Map Pack 2026',
-    'p.map.sub': 'All 109 daily-checked pins into your own Google Maps or Apple Maps, offline — plus the KML file',
+    'p.map.sub': '20-page PDF with 36 spots · all 109 daily-checked pins as a KML for your own Google or Apple Maps, offline · 13 phrase cards',
     'p.kit.name': 'Complete Korea Local Kit 2026',
-    'p.kit.sub': '55-page guide + the 109-place map, together',
+    'p.kit.sub': '55-page guide + the map pack (PDF 36 spots · KML 109 pins), together',
 
     'title.home': 'KTB Hub — free Korea travel tools: places, routes, Korean lines',
     'title.nearby': 'Find nearby — 109 checked places in Seoul, Busan & Jeju (free) | KTB Hub',
@@ -39,7 +40,7 @@ window.KTB_I18N = {
 
     'home.kicker': 'Korea Travel Bible · KTB Hub',
     'home.h1': 'Three things you actually need in Korea',
-    'home.sub': '<b>100% free, no account.</b> What is <b>near you</b> · how to <b>get there</b> · how to <b>say it</b>. Your location is read only when you tap.',
+    'home.sub': '<b>Free core tools, no account.</b> What is <b>near you</b> · how to <b>get there</b> · how to <b>say it</b>. The paid guide and map pack are optional; your location is read only when you tap.',
     'home.t1': 'Find Nearby', 'home.t1k': '주변 찾기',
     'home.t1d': '109 checked places · filter by food, cafes, markets, area',
     'home.t2': 'Get Around', 'home.t2k': '이동하기',
@@ -165,6 +166,7 @@ window.KTB_I18N = {
     'c.toolsAria': 'KTB Hub のツール',
     'c.paidLb': '有料パック — 任意',
     'c.paidTag': '有料商品',
+    'c.noRefund': 'デジタルファイルのため、ダウンロード後の返金はできません。ファイル破損・二重決済は例外です（<a href="/terms.html#refund">返金規定</a>）。',
     'c.buy': '入手する ↗',
     'c.priceNote': '価格は2026年12月1日に確認。コード KTBWEEK20 で20%オフ（2026年12月6日 09:00 KSTまで）。表示価格に税金が含まれています。上の無料ツールは無料のままです。',
     'c.freeBtnNote': '無料・登録不要・このサイト内で開きます',
@@ -184,9 +186,9 @@ window.KTB_I18N = {
     'free.speak.btn': '無料の注文カードを開く',
 
     'p.map.name': 'Korea 1-Tap Map Pack 2026',
-    'p.map.sub': '全109ピンを自分のGoogleマップ／Appleマップにオフライン保存＋KMLファイル（毎日確認）· PDFは英語',
+    'p.map.sub': '36か所の20ページPDF・全109ピンのKMLを自分のGoogle/Appleマップにオフライン保存 · フレーズカード13枚 · PDFは英語',
     'p.kit.name': 'Complete Korea Local Kit 2026',
-    'p.kit.sub': '55ページのガイド＋109か所の地図セット · PDFは英語',
+    'p.kit.sub': '55ページガイド＋地図パック（PDF 36か所・KML 109ピン）· PDFは英語',
 
     'title.home': 'KTB Hub（首尔攻略 KTB）— 韓国旅行の無料ツール',
     'title.nearby': '近くを探す — ソウル・プサン・チェジュ109か所（無料）| KTB Hub',
@@ -195,7 +197,7 @@ window.KTB_I18N = {
 
     'home.kicker': 'Korea Travel Bible · KTB Hub',
     'home.h1': '韓国で本当に必要な3つ',
-    'home.sub': '<b>100% 無料・登録不要。</b><b>近くに何があるか</b> · <b>どう行くか</b> · <b>どう言うか</b>。位置情報はボタンを押したときだけ読みます。',
+    'home.sub': '<b>基本ツールは無料・登録不要。</b><b>近くに何があるか</b> · <b>どう行くか</b> · <b>どう言うか</b>。有料のガイドと地図パックは任意です。位置情報はボタンを押したときだけ読みます。',
     'home.t1': '近くを探す', 'home.t1k': '주변 찾기',
     'home.t1d': '確認済み109か所・食事・カフェ・市場・エリアで絞り込み',
     'home.t2': '移動する', 'home.t2k': '이동하기',
@@ -321,6 +323,7 @@ window.KTB_I18N = {
     'c.toolsAria': 'KTB Hub 工具',
     'c.paidLb': '付費組合 — 自由選購',
     'c.paidTag': '付費商品',
+    'c.noRefund': '數位檔案下載後恕不退款。檔案損毀或重複扣款屬例外（<a href="/terms.html#refund">退款條款</a>）。',
     'c.buy': '取得 ↗',
     'c.priceNote': '價格於 2026 年 12 月 1 日確認。折扣碼 KTBWEEK20 再打 8 折（至 2026 年 12 月 6 日 09:00 KST）。所有價格已含稅。上方免費工具維持免費。',
     'c.freeBtnNote': '免費・免註冊・在本站開啟',
@@ -340,9 +343,9 @@ window.KTB_I18N = {
     'free.speak.btn': '開啟免費點餐卡',
 
     'p.map.name': '韓國一鍵地圖包 2026（Korea 1-Tap Map Pack）',
-    'p.map.sub': '把全部 109 個地點存進你的 Google 地圖／Apple 地圖離線使用＋KML 檔（每日核對）· 英文 PDF',
+    'p.map.sub': '20 頁 PDF 收錄 36 處・全部 109 處的 KML 可離線載入 Google／Apple 地圖 · 13 張句子卡 · 英文 PDF',
     'p.kit.name': '韓國在地全套組合 2026（Complete Local Kit）',
-    'p.kit.sub': '55 頁指南＋109 處地圖，一次帶走 · 英文 PDF',
+    'p.kit.sub': '55 頁指南＋地圖包（PDF 36 處・KML 109 處）· 英文 PDF',
 
     'title.home': 'KTB Hub（首尔攻略 KTB）— 韓國旅行免費工具',
     'title.nearby': '找附近 — 首爾・釜山・濟州 109 處（免費）| KTB Hub',
@@ -351,7 +354,7 @@ window.KTB_I18N = {
 
     'home.kicker': 'Korea Travel Bible · KTB Hub',
     'home.h1': '在韓國真的用得到的三件事',
-    'home.sub': '<b>100% 免費、免註冊。</b><b>附近有什麼</b> · <b>怎麼去</b> · <b>怎麼說</b>，位置只在你按下按鈕時讀取。',
+    'home.sub': '<b>核心工具免費、免註冊。</b><b>附近有什麼</b> · <b>怎麼去</b> · <b>怎麼說</b>。付費指南與地圖包為選購，位置只在你按下按鈕時讀取。',
     'home.t1': '找附近', 'home.t1k': '주변 찾기',
     'home.t1d': '109 處已核對地點・依餐飲、咖啡、市場、區域篩選',
     'home.t2': '怎麼去', 'home.t2k': '이동하기',
@@ -477,6 +480,7 @@ window.KTB_I18N = {
     'c.toolsAria': 'KTB Hub 工具',
     'c.paidLb': '付费组合 — 自由选购',
     'c.paidTag': '付费商品',
+    'c.noRefund': '数字文件下载后不支持退款。文件损坏或重复扣款属例外（<a href="/terms.html#refund">退款条款</a>）。',
     'c.buy': '获取 ↗',
     'c.priceNote': '价格于 2026 年 12 月 1 日确认。优惠码 KTBWEEK20 再打 8 折（至 2026 年 12 月 6 日 09:00 KST）。所有价格已含税。上方免费工具维持免费。',
     'c.freeBtnNote': '免费、不用注册、在本站打开',
@@ -496,9 +500,9 @@ window.KTB_I18N = {
     'free.speak.btn': '打开免费点餐卡',
 
     'p.map.name': '韩国一键地图包 2026（Korea 1-Tap Map Pack）',
-    'p.map.sub': '把全部 109 个地点存进你的 Google 地图／Apple 地图离线使用＋KML 档（每日核对）· 英文 PDF',
+    'p.map.sub': '20 页 PDF 收录 36 处・全部 109 处的 KML 可离线载入 Google／Apple 地图 · 13 张句子卡 · 英文 PDF',
     'p.kit.name': '韩国本地全套组合 2026（Complete Local Kit）',
-    'p.kit.sub': '55 页指南＋109 处地图，一次带走 · 英文 PDF',
+    'p.kit.sub': '55 页指南＋地图包（PDF 36 处・KML 109 处）· 英文 PDF',
 
     'title.home': '首尔攻略 KTB — 韩国旅行三件免费工具',
     'title.nearby': '找附近 — 首尔・釜山・济州 109 处（免费）| 首尔攻略 KTB',
@@ -507,7 +511,7 @@ window.KTB_I18N = {
 
     'home.kicker': '首尔攻略 KTB · Korea Travel Bible',
     'home.h1': '在韩国真的用得到的三件事',
-    'home.sub': '<b>100% 免费、免注册。</b><b>附近有什么</b> · <b>怎么去</b> · <b>怎么说</b>，位置只在你按下按钮时读取。',
+    'home.sub': '<b>核心工具免费、免注册。</b><b>附近有什么</b> · <b>怎么去</b> · <b>怎么说</b>。付费指南与地图包为可选，位置只在你按下按钮时读取。',
     'home.t1': '找附近', 'home.t1k': '주변 찾기',
     'home.t1d': '109 处已核对地点・按餐饮、咖啡、市场、区域筛选',
     'home.t2': '怎么去', 'home.t2k': '이동하기',
@@ -638,7 +642,7 @@ window.KTB_I18N = {
     en: {
       'home.kicker': 'Korea Travel Bible · checked on the ground in Seoul',
       'home.h1': 'The three things that get you unstuck in Korea',
-      'home.sub': '<b>100% free, no sign-up.</b> What is <b>near you</b>, how to <b>get there</b>, and how to <b>say it</b> — we read your location only when you tap, and only to show distance.',
+      'home.sub': '<b>Free core tools, no sign-up.</b> What is <b>near you</b>, how to <b>get there</b>, and how to <b>say it</b> — the paid guide and map pack are optional, and we read your location only when you tap.',
 
       'safe.t': 'No location sharing needed',
       'safe.b': 'Pick your city and neighbourhood and the list opens at once — no permission pop-up. If you do tap <b>find near me</b>, the coordinates are read once on this device, used only for straight-line distance, and never saved to the browser or to a link.',
@@ -653,7 +657,7 @@ window.KTB_I18N = {
       'up.h3': 'Two paid options · one-time payment',
       'u.map.inc': '20-page PDF with 36 spots · KML with all 109 pins · 13 phrase cards · PDF in English',
       'u.guide.inc': '55-page A5 PDF · 2026 winter edition · landing, cards, tables, refunds, 47 places · PDF in English',
-      'u.bundle.inc': 'The 55-page guide and the 109-pin map pack, together · PDF in English',
+      'u.bundle.inc': '55-page guide + the map pack (20-page PDF with 36 spots · KML of all 109 pins) · PDF in English',
       'u.kj.inc': '35-page PDF · a 10–14 day route through both countries · ferries, flights, booking order · PDF in English',
       'u.get': 'Open the instant checkout ↗',
       'u.getMap': 'Get the 109-spot map pack — $4.00 ↗',
@@ -667,7 +671,7 @@ window.KTB_I18N = {
     ja: {
       'home.kicker': 'Korea Travel Bible · ソウルで現地確認',
       'home.h1': '韓国で困った瞬間に、必要なものだけすぐ',
-      'home.sub': '<b>100% 無料・登録不要。</b><b>近くに何があるか</b>、<b>どう行くか</b>、<b>どう言うか</b>。位置情報はボタンを押したときだけ、距離を出すために読みます。',
+      'home.sub': '<b>基本ツールは無料・登録不要。</b><b>近くに何があるか</b>、<b>どう行くか</b>、<b>どう言うか</b>。有料のガイドと地図パックは任意です。位置情報はボタンを押したときだけ、距離を出すために読みます。',
 
       'safe.t': '位置情報を共有しなくても使えます',
       'safe.b': '都市とエリアを選べば、その場で一覧が開きます — 許可のポップアップは出ません。<b>近くを探す</b>を押した場合も、座標はこの端末で一度読むだけで、直線距離の計算にだけ使い、ブラウザにもリンクにも保存しません。',
@@ -682,7 +686,7 @@ window.KTB_I18N = {
       'up.h3': '2つの有料オプション · 買い切り',
       'u.map.inc': '36か所を載せた20ページPDF · 全109ピンのKML · フレーズカード13枚 · PDFは英語',
       'u.guide.inc': '55ページA5 PDF · 2026冬版 · 入国書類・カード・席・免税・47か所 · PDFは英語',
-      'u.bundle.inc': '55ページガイド＋109ピン地図パックのセット · PDFは英語',
+      'u.bundle.inc': '55ページガイド＋地図パック（36か所の20ページPDF・全109ピンのKML）· PDFは英語',
       'u.kj.inc': '35ページPDF · 2か国10〜14日のルート · フェリー・航空券・予約順 · PDFは英語',
       'u.get': 'すぐに決済ページへ ↗',
       'u.getMap': '109地点マップパックを見る — $4.00 ↗',
@@ -696,7 +700,7 @@ window.KTB_I18N = {
     zh: {
       'home.kicker': 'Korea Travel Bible · 在首爾實地核對',
       'home.h1': '在韓國卡住的那一刻，這裡剛好有你需要的',
-      'home.sub': '<b>100% 免費、免註冊。</b><b>附近有什麼</b>、<b>怎麼過去</b>、<b>怎麼開口</b>。位置只在你按下按鈕時讀取，也只拿來算距離。',
+      'home.sub': '<b>核心工具免費、免註冊。</b><b>附近有什麼</b>、<b>怎麼過去</b>、<b>怎麼開口</b>。付費指南與地圖包為選購。位置只在你按下按鈕時讀取，也只拿來算距離。',
 
       'safe.t': '不用開定位也能用',
       'safe.b': '直接選城市和區域，清單馬上打開 — 不會跳出權限視窗。就算按下<b>找附近</b>，座標也只在這台裝置上讀一次，只用來算直線距離，不會存進瀏覽器或連結。',
@@ -711,7 +715,7 @@ window.KTB_I18N = {
       'up.h3': '兩種付費選擇 · 一次付款',
       'u.map.inc': '20 頁 PDF（36 個地點）· 全部 109 個地點的 KML · 13 張句子卡 · PDF 為英文',
       'u.guide.inc': '55 頁 A5 PDF · 2026 冬季版 · 入境文件、交通卡、訂位、退稅、47 個地點 · PDF 為英文',
-      'u.bundle.inc': '55 頁指南＋109 個地點地圖包 · PDF 為英文',
+      'u.bundle.inc': '55 頁指南＋地圖包（36 個地點的 20 頁 PDF・全部 109 個地點的 KML）· PDF 為英文',
       'u.kj.inc': '35 頁 PDF · 韓日 10–14 天路線 · 渡輪、航班、訂票順序 · PDF 為英文',
       'u.get': '前往結帳 ↗',
       'u.getMap': '取得 109 地點地圖包 — $4.00 ↗',
@@ -725,7 +729,7 @@ window.KTB_I18N = {
     cn: {
       'home.kicker': 'Korea Travel Bible · 在首尔实地核对',
       'home.h1': '在韩国卡住的那一刻，这里刚好有你需要的',
-      'home.sub': '<b>100% 免费、免注册。</b><b>附近有什么</b>、<b>怎么过去</b>、<b>怎么开口</b>。位置只在你按下按钮时读取，也只用来算距离。',
+      'home.sub': '<b>核心工具免费、免注册。</b><b>附近有什么</b>、<b>怎么过去</b>、<b>怎么开口</b>。付费指南与地图包为可选。位置只在你按下按钮时读取，也只用来算距离。',
 
       'safe.t': '不用开定位也能用',
       'safe.b': '直接选城市和区域，列表马上打开 — 不会弹出权限窗口。就算按下<b>找附近</b>，坐标也只在这台设备上读一次，只用来算直线距离，不会存进浏览器或链接。',
@@ -740,7 +744,7 @@ window.KTB_I18N = {
       'up.h3': '两种付费选择 · 一次付款',
       'u.map.inc': '20 页 PDF（36 个地点）· 全部 109 个地点的 KML · 13 张句子卡 · PDF 为英文',
       'u.guide.inc': '55 页 A5 PDF · 2026 冬季版 · 入境文件、交通卡、订位、退税、47 个地点 · PDF 为英文',
-      'u.bundle.inc': '55 页指南＋109 个地点地图包 · PDF 为英文',
+      'u.bundle.inc': '55 页指南＋地图包（36 个地点的 20 页 PDF・全部 109 个地点的 KML）· PDF 为英文',
       'u.kj.inc': '35 页 PDF · 韩日 10–14 天路线 · 渡轮、航班、订票顺序 · PDF 为英文',
       'u.get': '前往结账 ↗',
       'u.getMap': '打开 109 处地图包 — $4.00 ↗',

@@ -216,7 +216,8 @@
         '<span>' + self.t('c.freeBtnNote') + '</span></a>' +
         '</div>' +
         '<div class="paid">' +
-        '<p class="lb">' + self.t('c.paidLb') + '</p>';
+        '<p class="lb">' + self.t('c.paidLb') + '</p>' +
+        '<p class="nr">' + self.t('c.noRefund') + '</p>';
 
       list.forEach(function (key) {
         var p = PRODUCTS[key];
