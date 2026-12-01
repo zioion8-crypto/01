@@ -13,8 +13,8 @@
     city: '', grp: '', cat: '', q: '',
     sort: 'market', savedOnly: false, shown: 12,
     dist: null, ready: false, located: false,
-    picks: null, market: null, pickIdx: {}, pickBy: {}, pickOpen: false,
-    msg: null
+    picks: null, market: null, pickIdx: {}, pickBy: {}, steadyOpen: false, winterOpen: false,
+    badgeC: '', badgeL: '', msg: null
   };
 
   /* which market the visitor belongs to: cn / tw / ja / en / es */
@@ -32,8 +32,13 @@
     locate: $('#btnLocate'), areaBtn: $('#btnArea'),
     msgOk: $('#msgOk'), msgWarn: $('#msgWarn'), msgInfo: $('#msgInfo'),
     picks: $('#picks'), pkKicker: $('#pkKicker'), pkH: $('#picksH'), pkLede: $('#pkLede'),
-    pkSrc: $('#pkSrc'), pkList: $('#pkList'), pkMore: $('#pkMore'), pkLegend: $('#pkLegend'),
-    pkFoot: $('#pkFoot'), optMarket: $('#optMarket')
+    optMarket: $('#optMarket'),
+    stLabel: $('#pkSteadyLabel'), stSub: $('#pkSteadySub'), stNote: $('#pkSteadyNote'),
+    stSrc: $('#pkSteadySrc'), stList: $('#pkSteadyList'), stMore: $('#pkSteadyMore'),
+    stLegend: $('#pkSteadyLegend'), stFoot: $('#pkSteadyFoot'),
+    wLabel: $('#pkWinterLabel'), wSub: $('#pkWinterSub'), wNote: $('#pkWinterNote'),
+    wSrc: $('#pkWinterSrc'), wList: $('#pkWinterList'), wMore: $('#pkWinterMore'),
+    wLegend: $('#pkWinterLegend'), wIndep: $('#pkWinterIndep'), wFoot: $('#pkWinterFoot')
   };
 
   function T(k, v) { return H.t(k, v); }
@@ -94,7 +99,7 @@
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
-    fetch('../data/regional-picks.json?v=20261201b')
+    fetch('../data/regional-picks.json?v=20261201c')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.picks = d && d.markets ? d.markets : null;
@@ -111,54 +116,130 @@
       });
   }
 
+  /* Two groups inside the block: the all-season list, and the winter list.
+     A winter card either points at one of the 109 spots ("no") or carries its own
+     name / place / hours, so a place outside the 109 renders as a plain card
+     instead of breaking the list. */
   function paintPicks() {
     var m = st.picks && st.picks[marketKey()];
+    var steady = m && m.steady, winter = m && m.winter;
+    var hasSteady = !!(steady && steady.picks && steady.picks.length);
+    var hasWinter = !!(winter && winter.sets && winter.sets.length);
     st.market = m || null;
     st.pickBy = {};
     st.pickIdx = {};
-    if (!m || !m.picks || !m.picks.length) {
+    if (!m || (!hasSteady && !hasWinter)) {
       el.picks.hidden = true;
       if (el.optMarket) el.optMarket.hidden = true;
       if (st.sort === 'market') st.sort = 'area';
       return;
     }
-    m.picks.forEach(function (p, i) { st.pickBy[p.no] = p.kind; st.pickIdx[p.no] = i; });
+    st.badgeC = (steady && steady.badgeC) || '';
+    st.badgeL = (steady && steady.badgeL) || '';
     el.pkKicker.textContent = m.kicker || '';
     el.pkH.textContent = m.h2 || '';
     el.pkLede.textContent = m.lede || '';
-    el.pkSrc.textContent = m.srcLine || '';
-    el.pkLegend.textContent = m.legend || '';
-    el.pkFoot.textContent = m.foot || '';
-    paintPickList();
+    if (hasSteady) {
+      steady.picks.forEach(function (p, i) { if (p.no) { st.pickBy[p.no] = p.kind; st.pickIdx[p.no] = i; } });
+      el.stLabel.textContent = steady.label || '';
+      el.stSub.textContent = steady.sub || '';
+      el.stNote.textContent = steady.note || '';
+      el.stSrc.textContent = steady.srcLine || '';
+      el.stLegend.textContent = steady.legend || '';
+      el.stFoot.textContent = steady.foot || '';
+    }
+    if (hasWinter) {
+      if (winter.badgeC) st.badgeCW = winter.badgeC;
+      el.wLabel.textContent = winter.label || '';
+      el.wSub.textContent = winter.sub || '';
+      el.wNote.textContent = winter.note || '';
+      el.wSrc.textContent = winter.srcLine || '';
+      el.wLegend.textContent = winter.legend || '';
+      el.wIndep.textContent = winter.independence || '';
+      el.wFoot.textContent = winter.foot || '';
+    }
+    $('#pkSteady').hidden = !hasSteady;
+    $('#pkWinter').hidden = !hasWinter;
+    paintSteadyList();
+    paintWinterList();
     if (el.optMarket) {
-      el.optMarket.hidden = false;
+      el.optMarket.hidden = !hasSteady || !m.sortLabel;
       el.optMarket.textContent = m.sortLabel || '';
     }
     el.picks.hidden = false;
   }
 
+  /* ---------- all-season cards ---------- */
   var PK_SHOW = 3;
-  function paintPickList() {
-    var m = st.market;
-    if (!m) { el.pkList.innerHTML = ''; return; }
-    var items = st.pickOpen ? m.picks : m.picks.slice(0, PK_SHOW);
-    el.pkList.innerHTML = items.map(function (p) {
+  function paintSteadyList() {
+    var m = st.market, g = m && m.steady;
+    if (!g || !g.picks) { el.stList.innerHTML = ''; return; }
+    var items = st.steadyOpen ? g.picks : g.picks.slice(0, PK_SHOW);
+    el.stList.innerHTML = items.map(function (p) {
       var s = byNo(p.no);
       if (!s) return '';
       var local = p.kind === 'l';
       return '<li class="pk ' + (local ? 'local' : 'comm') + '">' +
-        '<span class="pk-b">' + H.esc(local ? m.badgeL : m.badgeC) + '</span>' +
+        '<span class="pk-b">' + H.esc(local ? g.badgeL : g.badgeC) + '</span>' +
         '<h3><a href="' + H.esc(s.google) + '" target="_blank" rel="noopener">' + H.esc(nameOf(s)) + '</a> ' +
         '<span class="pk-kr" lang="ko">' + H.esc(s.kr) + '</span></h3>' +
-        '<p class="pk-why">' + H.esc(p.why) + '</p></li>';
+        '<p class="pk-why">' + H.esc(p.why) + '</p>' +
+        (p.src ? '<p class="pk-ref">' + H.esc(p.src) + '</p>' : '') + '</li>';
     }).join('');
-    var left = m.picks.length - PK_SHOW;
-    el.pkMore.hidden = left <= 0;
-    if (left > 0) {
-      el.pkMore.textContent = st.pickOpen ? (m.showLess || 'Show less')
-        : (m.showAll || 'Show {n} more').replace('{n}', left);
-      el.pkMore.setAttribute('aria-expanded', st.pickOpen ? 'true' : 'false');
-    }
+    more(el.stMore, g.picks.length, PK_SHOW, g, st.steadyOpen);
+  }
+
+  /* ---------- winter cards, grouped by set ---------- */
+  var WINTER_SHOW = 2;
+  function paintWinterList() {
+    var g = st.market && st.market.winter;
+    if (!g || !g.sets) { el.wList.innerHTML = ''; return; }
+    var sets = st.winterOpen ? g.sets : g.sets.slice(0, WINTER_SHOW);
+    el.wList.innerHTML = sets.map(function (set) {
+      var cards = (set.picks || []).map(function (p) {
+        return winterCard(p, g);
+      }).join('');
+      return '<li class="pkset">' +
+        (set.theme ? '<p class="pkst">' + H.esc(set.theme) + '</p>' : '') +
+        '<ol class="pk-sub">' + cards + '</ol></li>';
+    }).join('');
+    var shown = sets.reduce(function (n, s) { return n + (s.picks || []).length; }, 0);
+    var total = g.sets.reduce(function (n, s) { return n + (s.picks || []).length; }, 0);
+    more(el.wMore, total, shown, g, st.winterOpen);
+  }
+
+  function winterCard(p, g) {
+    var s = p.no ? byNo(p.no) : null;
+    if (p.no && !s) return '';
+    var local = p.kind === 'l';
+    var name = s ? nameOf(s) : (p.name || '');
+    var kr = s ? s.kr : (p.kr || '');
+    if (!name) return '';
+    var href = s ? s.google : mapSearch(p.addr || p.loc || name);
+    var loc = p.loc || (s ? (grpName(s.grp) + ' · ' + cityName(s.city)) : '');
+    var addr = p.addr || (s ? addrOf(s) : '');
+    return '<li class="pk ' + (local ? 'local' : 'comm') + '">' +
+      '<span class="pk-b">' + H.esc(local ? (g.badgeL || '') : (g.badgeC || '')) + '</span>' +
+      '<h3><a href="' + H.esc(href) + '" target="_blank" rel="noopener">' + H.esc(name) + '</a> ' +
+      (kr ? '<span class="pk-kr" lang="ko">' + H.esc(kr) + '</span>' : '') + '</h3>' +
+      (loc ? '<p class="pk-loc">' + H.esc(loc) + '</p>' : '') +
+      (addr ? '<p class="pk-addr">' + H.esc(addr) + '</p>' : '') +
+      (p.hours ? '<p class="pk-hours">' + H.esc(p.hours) + '</p>' : '') +
+      '<p class="pk-why">' + H.esc(p.why) + '</p>' +
+      (p.src ? '<p class="pk-ref">' + H.esc(p.src) + '</p>' : '') + '</li>';
+  }
+
+  function mapSearch(q) {
+    return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q || '');
+  }
+
+  function more(btn, total, shownCount, g, open) {
+    var left = total - shownCount;
+    btn.hidden = left <= 0;
+    if (left <= 0) return;
+    btn.textContent = open ? (g.showLess || 'Show less')
+      : (g.showAll || 'Show {n} more').replace('{n}', left);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
 
   function byNo(no) {
@@ -292,9 +373,13 @@
     });
 
     el.more.addEventListener('click', function () { st.shown += 12; render(); });
-    if (el.pkMore) el.pkMore.addEventListener('click', function () {
-      st.pickOpen = !st.pickOpen;
-      paintPickList();
+    if (el.stMore) el.stMore.addEventListener('click', function () {
+      st.steadyOpen = !st.steadyOpen;
+      paintSteadyList();
+    });
+    if (el.wMore) el.wMore.addEventListener('click', function () {
+      st.winterOpen = !st.winterOpen;
+      paintWinterList();
     });
     el.locate.addEventListener('click', locate);
     el.areaBtn.addEventListener('click', function () {
@@ -466,9 +551,9 @@
     var d = st.dist && st.dist[s.no];
     var pk = st.pickBy[s.no];
     var pkTag = '';
-    if (pk && st.market) {
+    if (pk) {
       pkTag = '<span class="pk-flag ' + (pk === 'l' ? 'local' : 'comm') + '">' +
-        H.esc(pk === 'l' ? st.market.badgeL : st.market.badgeC) + '</span>';
+        H.esc(pk === 'l' ? st.badgeL : st.badgeC) + '</span>';
     }
     return '<li class="spot">' +
       '<div class="top">' +

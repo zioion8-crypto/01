@@ -1,233 +1,858 @@
 {
   "meta": {
-    "title": "KTB Hub nearby — per-market mixed picks (self-market community picks + Korean local picks)",
+    "title": "KTB Hub nearby — per-market picks: all-season classics + winter picks (Dec–Feb)",
     "built": "2026-12-01",
-    "source": "global/strategy/expert-intersection/courses_v6_mixed.csv (stops verified 2026-11-20/24) + courses_v6_mixed.md (2026-11-20) + hub/data/spots.json",
+    "source": "All-season: global/strategy/expert-intersection/courses_v6_mixed.csv (stops verified 2026-11-20/24) + hub/data/spots.json. Winter: 해피 winter regional research 2026-12-01 (CN/JA/EN), cross-checked against the 109-spot master list.",
     "rule": "GUIDE_CONSENSUS = the place is named by 2+ sources in that market and passed a Korean local check. LOCAL_PICK = a place Koreans go that the market sources do not list; it never gets a 'N sources' number.",
     "renewal": "Seasonal. Picks are renewed once a quarter (Mar / Jun / Sep / Dec). Between renewals only hours / closed-day changes on the 109 places are re-checked daily.",
     "renewalNext": "2027-03",
-    "note": "The Spanish course also lists Jogyesa and Changdeokgung, which are outside the 109 checked places (hours unverified), so they are not shown here."
+    "winterScope": "Winter picks run 2026-12-01 – 2027-02-28 and are replaced at the 2027-03 renewal.",
+    "winterExcluded": "Three winter sets were dropped before publishing because the winter evidence was not specific to that market: the Myeongdong set (no winter-specific source), the Gangneung set (Korean Tourism Organization page in Japanese, not Japanese press) and the Hwagyesa set (the English guide's temple-stay example is another temple).",
+    "twNote": "Traditional Chinese reuses the Chinese-language community sources (Ctrip / Mafengwo); no Taiwan-native winter list exists yet and none was invented.",
+    "esNote": "Spanish has no winter sources of its own yet; its winter set reuses the four best-evidenced spots and every card names the outlet it leans on.",
+    "attribution": "Outlets are named in small reference text only, as independent curation. No logos, no ratings, no review counts, nothing copied from the sources.",
+    "note": "The Spanish all-season course also lists Jogyesa and Changdeokgung, which are outside the 109 checked places (hours unverified), so they are not shown here."
   },
   "markets": {
     "cn": {
       "tag": "CN · 简体",
       "kicker": "中国游客先看这里",
-      "h2": "经典路线 ＋ 首尔人私藏",
-      "lede": "左边是中文旅行记里 3 篇共同收录的经典路线，右边是韩国人平时真的会去的店。一半一半，才不会只剩景点，也不会全是听都没听过的小店。",
-      "srcLine": "知乎专栏「首大国际返点」 · 去哪儿「旅行算法师」 · 去哪儿「爱旅行的萌卿酱」 → 中文旅行记 3 篇共同收录 ＋ 韩国当地验证",
-      "badgeC": "📖 中文旅行记 3 篇",
-      "badgeL": "🔥 首尔人私藏",
-      "legend": "🔥 首尔人私藏 ＝ Korean Local Pick：韩国人平时去的地方，中文旅行记里没有收录。",
+      "h2": "四季常青 ＋ 冬季限定",
+      "lede": "分两层看。📌 四季常青是任何季节都值得去的点位；❄️ 冬季限定是 12–2 月这段时间特别值得跑一趟的点位。两层都是“中国人常看的中文游记”和“韩国人自己去的地方”一半一半地混在一起。",
       "sortLabel": "中国游客推荐先看",
-      "showAll": "再看 {n} 处",
-      "showLess": "收起",
-      "picks": [
-        {
-          "no": 14,
-          "kind": "c",
-          "why": "09:00–18:00 · 周二休 · 3,000韩元（穿韩服免费）· 中文旅行记 3 篇的第 1 站"
-        },
-        {
-          "no": 6,
-          "kind": "l",
-          "why": "小巷里 20 席左右的小院，17 点后点灯才是本来的样子；从北村下来顺路，中文旅行记里没有"
-        },
-        {
-          "no": 12,
-          "kind": "c",
-          "why": "10:00–17:00 · 免费 · 居民区，请安静；10–16 点旅游大巴最多"
-        },
-        {
-          "no": 44,
-          "kind": "l",
-          "why": "06:00–21:00 · 雪浓汤 12,000韩元 · 只有一种菜单的 06 点老店，上班前韩国人来喝汤；就在明洞旁边"
-        },
-        {
-          "no": 9,
-          "kind": "c",
-          "why": "24 小时街道 · Olive Young 明洞Town 10:00–22:30 · 即时退税 15,000韩元起"
-        },
-        {
-          "no": 16,
-          "kind": "c",
-          "why": "10:00–22:30（周末 23:00）· 观景台收费，爱情锁露台免费 · 日落时段去"
-        },
-        {
-          "no": 13,
-          "kind": "c",
-          "why": "10:00–20:00 · 外观和广场免费 · 夜市以周末为主"
-        }
-      ],
-      "foot": "来源：courses_v6_mixed.csv（各站验证 2026-11-20·24）· 这份推荐每季换一次（3·6·9·12 月），营业时间和休息日每天再确认。"
+      "steady": {
+        "label": "📌 四季常青",
+        "sub": "All-Season Classics",
+        "note": "与季节无关、什么时候去都稳的点位。左半是中文游记共同收录的路线，右半是韩国人平时真的会去的地方。",
+        "badgeC": "📖 中文游记 3 篇",
+        "badgeL": "🔥 首尔人私藏",
+        "srcLine": "参考：知乎专栏 1 篇（首大国际返点）＋ 去哪儿游记 2 篇（旅行算法师、爱旅行的萌卿酱），3 篇共同收录；韩国现地验证。",
+        "legend": "🔥 首尔人私藏 ＝ 韩国人平时去的地方，中文游记里没有收录，所以不标来源篇数。",
+        "showAll": "再看 {n} 处",
+        "showLess": "收起",
+        "foot": "各站营业时间与休息日验证于 2026-11-20·24，之后每天复核。这份名单每季换一次（3·6·9·12 月）。",
+        "localSrc": "109 处实地核对（2026-11-28）",
+        "commSrc": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱",
+        "picks": [
+          {
+            "no": 14,
+            "kind": "c",
+            "why": "09:00–18:00 · 周二休 · 3,000 韩元（穿韩服免费）· 中文游记 3 篇的第 1 站",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          },
+          {
+            "no": 6,
+            "kind": "l",
+            "why": "巷子里 20 席左右的小院，17 点后点灯才是本来的样子；从北村下来顺路",
+            "src": "109 处实地核对（2026-11-28）"
+          },
+          {
+            "no": 12,
+            "kind": "c",
+            "why": "10:00–17:00 · 免费 · 居民区，请安静；10–16 点旅游大巴最多",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          },
+          {
+            "no": 44,
+            "kind": "l",
+            "why": "06:00–21:00 · 雪浓汤 12,000 韩元 · 只有一种菜单的 06 点老店，上班前韩国人来喝汤；就在明洞旁边",
+            "src": "109 处实地核对（2026-11-28）"
+          },
+          {
+            "no": 9,
+            "kind": "c",
+            "why": "24 小时街道 · Olive Young 明洞Town 10:00–22:30 · 即时退税 15,000 韩元起",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          },
+          {
+            "no": 16,
+            "kind": "c",
+            "why": "10:00–22:30（周末 23:00）· 观景台收费，爱情锁露台免费 · 日落时段去",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          },
+          {
+            "no": 13,
+            "kind": "c",
+            "why": "10:00–20:00 · 外观和广场免费 · 夜市以周末为主",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          }
+        ]
+      },
+      "winter": {
+        "label": "❄️ 冬季限定",
+        "sub": "Winter Picks · 12–2月",
+        "note": "12 月到 2 月这三个月特别值得跑一趟的点位：中文游记和社区里的冬景，配上韩国人冬天真的会去的店，一对一对排好。",
+        "srcLine": "参考：中文游记与旅行社区（2024–2025）＋ 韩国官方、在地媒体的开放时间资料，2026-12-01 逐条打开确认。",
+        "legend": "🔥 韩国人冬天真的会去的地方。每张卡片下面写明参考了哪一家。",
+        "independence": "独立整理，与所列媒体、平台没有任何官方合作或认证关系。",
+        "showAll": "再看 {n} 处",
+        "showLess": "收起",
+        "foot": "营业时间、费用为 2026-12-01 确认的值，出发当天请在官方渠道再确认一次；冬季天气可能导致临时关闭。",
+        "badgeC": "🇨🇳 中文旅行社区精选",
+        "badgeL": "🔥 韩国人常去",
+        "locSrcSuffix": "韩国人常去的地方",
+        "sets": [
+          {
+            "theme": "冬天先钻韩屋小巷，再躲进咖啡馆",
+            "picks": [
+              {
+                "kind": "l",
+                "name": "伦敦贝果博物馆 安国店",
+                "kr": "런던베이글뮤지엄 안국",
+                "loc": "首尔 钟路 · 安国站 307m",
+                "addr": "20 Bukchon-ro 4-gil, Jongno-gu, Seoul",
+                "hours": "07:00–18:00 · 现场取号 06:30 起 · 远程排队 08:30–18:00",
+                "why": "益善洞的窄胡同就是 📌 四季常青 里的那一个：风小、店都在屋里，冬天照样能逛 30–40 分钟。先在这里用手机远程排号，逛完北村回来正好叫号（叫号后 10 分钟没到会自动取消）。",
+                "src": "CatchTable 门店页 · Naver 博客实测"
+              }
+            ]
+          },
+          {
+            "theme": "下雪最好看：小岛 ＋ 湖",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "南怡岛",
+                "kr": "남이섬",
+                "loc": "江原 春川 · 加平码头乘船",
+                "addr": "1 Namiseom-gil, Namsan-myeon, Chuncheon-si, Gangwon-do",
+                "hours": "入场 19,000 韩元（含往返普通船）· 12–3 月 18:01 后买票 13,000 韩元 · 船 08:00–21:00 · 全年无休",
+                "why": "水杉路压在雪下的时候最好看；冬天只开普通船，人比秋天少很多。",
+                "src": "携程 问答 · 马蜂窝 当地游"
+              },
+              {
+                "kind": "l",
+                "name": "春川 明洞 铁板鸡胡同",
+                "kr": "춘천 명동 닭갈비골목",
+                "loc": "江原 春川 · 中央路一带",
+                "addr": "4 Geumgang-ro 62beon-gil, Chuncheon-si, Gangwon-do",
+                "hours": "约 09:30–20:30（材料卖完提前收）",
+                "why": "从南怡岛回来正好在春川市区吃铁板鸡收尾，最后加一份炒饭；开门后一小时最空。",
+                "src": "食神 主题报道 · Naver 博客"
+              }
+            ]
+          },
+          {
+            "theme": "上山：滑雪 ＋ 五日集市",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "High1 度假村 滑雪场",
+                "kr": "하이원리조트 스키장",
+                "loc": "江原 旌善 · 古汗",
+                "addr": "424 High1-gil, Gohan-eup, Jeongseon-gun, Gangwon-do",
+                "hours": "2026-27 季 11/24 开业 · 白天 09:00–16:00 · 缆车全天票 111,000 韩元（线上约 72,100）· 16–18 时为压雪时间，不开放滑雪",
+                "why": "雪道长、初中高级道分开，开业比原计划早 3 天；上午雪况最好。",
+                "src": "携程攻略 滑雪场报道（2025-01）· 韩国通讯社 开板报道（2026-11）"
+              },
+              {
+                "kind": "l",
+                "name": "旌善 阿里郎市场（五日集）",
+                "kr": "정선 아리랑시장",
+                "loc": "江原 旌善邑 · 旌善站附近",
+                "addr": "1357-1 Jeongseon-ro, Jeongseon-eup, Jeongseon-gun, Gangwon-do",
+                "hours": "逢 2·7·12·17·22·27 日 ＋ 每周六 09:00–18:00 · 免费",
+                "why": "滑完雪下山 30–40 分钟就到。山野菜拌饭、荞麦煎饼是这里的冬天味道；不是集日只剩常设市场。",
+                "src": "旌善郡 官方旅游（集市日期）"
+              }
+            ]
+          },
+          {
+            "theme": "寒潮天：汗蒸幕 ＋ 凌晨的胡同",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "SPAREX 东大门 汗蒸幕",
+                "kr": "스파렉스 동대문",
+                "loc": "首尔 中区 · 东大门历史文化公园站 14 号出口（Good Morning City B3）",
+                "addr": "247 Jangchungdan-ro, Jung-gu, Seoul",
+                "hours": "24 小时全年无休 · 白天(05–19时) 15,000 韩元 / 夜间(19–05时) 18,000 韩元（2026-12-01 起）· 大件寄存另收 20,000",
+                "why": "寒潮、航班延误那天把它放最后最稳：24 小时、能寄行李、楼里有餐厅。男汤 00:30、女汤 03:00 清扫，出场后不能再进。",
+                "src": "KKday 中文博客 · Creatrip 中文预约页"
+              },
+              {
+                "no": 37,
+                "kind": "l",
+                "hours": "12:00–03:00 · 露天座位晚间开始",
+                "why": "从东大门走 15–20 分钟或地铁 2 站。冬天坐屋里，烤明太鱼配生啤收尾。",
+                "src": "地域杂志 alleymag · 博客 6 篇营业时间对照"
+              }
+            ]
+          }
+        ]
+      }
     },
     "tw": {
       "tag": "TW · 繁體",
       "kicker": "台灣·香港旅客先看這裡",
-      "h2": "經典路線 ＋ 韓國人私藏",
-      "lede": "左邊是中文來源共同收錄的經典路線，右邊是韓國人平常真的會去的地方。各取一半，不會只剩觀光景點，也不會全是聽都沒聽過的店。",
-      "srcLine": "Alina 愛琳娜 · MoneyHero Hong Kong → 中文來源 2 處共同收錄 ＋ 韓國當地驗證",
-      "badgeC": "📖 中文來源 2 處",
-      "badgeL": "🔥 韓國人私藏",
-      "legend": "🔥 韓國人私藏 ＝ Korean Local Pick：韓國人平常去的地方，中文來源裡沒有收錄。",
+      "h2": "四季常青 ＋ 冬季限定",
+      "lede": "分兩層看。📌 四季常青是任何季節都值得去的點位；❄️ 冬季限定是 12–2 月特別值得跑一趟的地方。兩層都把「中文遊記路線」和「韓國人自己去的地方」各放一半。",
       "sortLabel": "台灣·香港旅客推薦先看",
-      "showAll": "再看 {n} 處",
-      "showLess": "收起",
-      "picks": [
-        {
-          "no": 14,
-          "kind": "c",
-          "why": "09:30 出發 · 09:00–18:00 · 週二休 · 3,000韓元（穿韓服免費）"
-        },
-        {
-          "no": 62,
-          "kind": "l",
-          "why": "銅錢 10 枚 5,000韓元 · 便當咖啡 11:00–15:00（週末 16:00）· 銅錢 15:00 停售；週二休市說法不一，確認前避開週二"
-        },
-        {
-          "no": 12,
-          "kind": "c",
-          "why": "10:00–17:00 · 免費 · 住宅區請輕聲 · 從景福宮步行 20 分"
-        },
-        {
-          "no": 43,
-          "kind": "l",
-          "why": "24 小時開放 · 免費 · 橋下 5 公尺的水道，21 點後鐘路一段最安靜；從北村搭公車 2 站"
-        },
-        {
-          "no": 16,
-          "kind": "c",
-          "why": "18:30 日落·夜景 · 10:00–22:30（週末 23:00）· 觀景台收費，愛情鎖露台免費"
-        }
-      ],
-      "foot": "來源：courses_v6_mixed.csv（各站驗證 2026-11-20·24）· 這份推薦每季換一次（3·6·9·12 月），營業時間與公休每天再確認。"
+      "steady": {
+        "label": "📌 四季常青",
+        "sub": "All-Season Classics",
+        "note": "與季節無關、什麼時候去都穩的點位。左半是中文遊記共同收錄的路線，右半是韓國人平時真的會去的地方。",
+        "badgeC": "📖 中文來源 2 處",
+        "badgeL": "🔥 韓國人私藏",
+        "srcLine": "參考：Alina 愛琳娜 ＋ MoneyHero Hong Kong（2 處共同收錄）；冬季名單沿用中文社群來源。",
+        "legend": "🔥 首尔人私藏 ＝ 韩国人平时去的地方，中文游记里没有收录，所以不标来源篇数。",
+        "showAll": "再看 {n} 處",
+        "showLess": "收起",
+        "foot": "各站營業時間與休息日驗證於 2026-11-20·24，之後每天複核。這份名單每季換一次（3·6·9·12 月）。",
+        "localSrc": "109 处实地核对（2026-11-28）",
+        "commSrc": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱",
+        "picks": [
+          {
+            "no": 14,
+            "kind": "c",
+            "why": "09:00–18:00 · 周二休 · 3,000 韩元（穿韩服免费）· 中文游记 3 篇的第 1 站",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          },
+          {
+            "no": 6,
+            "kind": "l",
+            "why": "巷子里 20 席左右的小院，17 点后点灯才是本来的样子；从北村下来顺路",
+            "src": "109 处实地核对（2026-11-28）"
+          },
+          {
+            "no": 12,
+            "kind": "c",
+            "why": "10:00–17:00 · 免费 · 居民区，请安静；10–16 点旅游大巴最多",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          },
+          {
+            "no": 44,
+            "kind": "l",
+            "why": "06:00–21:00 · 雪浓汤 12,000 韩元 · 只有一种菜单的 06 点老店，上班前韩国人来喝汤；就在明洞旁边",
+            "src": "109 处实地核对（2026-11-28）"
+          },
+          {
+            "no": 9,
+            "kind": "c",
+            "why": "24 小时街道 · Olive Young 明洞Town 10:00–22:30 · 即时退税 15,000 韩元起",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          },
+          {
+            "no": 16,
+            "kind": "c",
+            "why": "10:00–22:30（周末 23:00）· 观景台收费，爱情锁露台免费 · 日落时段去",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          },
+          {
+            "no": 13,
+            "kind": "c",
+            "why": "10:00–20:00 · 外观和广场免费 · 夜市以周末为主",
+            "src": "知乎专栏·首大国际返点 ／ 去哪儿游记·旅行算法师·爱旅行的萌卿酱"
+          }
+        ]
+      },
+      "winter": {
+        "label": "❄️ 冬季限定",
+        "sub": "Winter Picks · 12–2月",
+        "note": "冬季名單目前沿用中文旅遊社群的冬季內容，還沒有台灣本地來源的冬季名單，第二輪補上。",
+        "srcLine": "參考：中文遊記與旅遊社群（2024–2025）＋ 韓國官方、在地媒體的營業時間資料，2026-12-01 逐條開啟確認。",
+        "legend": "🔥 韓國人冬天真的會去的地方。每張卡片下方註明參考了哪一家。",
+        "independence": "獨立整理，與所列媒體、平台沒有任何官方合作或認證關係。",
+        "showAll": "再看 {n} 處",
+        "showLess": "收起",
+        "foot": "營業時間、費用為 2026-12-01 確認的值，出發當天請在官方管道再確認一次；冬季天氣可能臨時關閉。",
+        "badgeC": "📖 中文旅遊社群精選",
+        "badgeL": "🔥 韓國人常去",
+        "locSrcSuffix": "韩国人常去的地方",
+        "sets": [
+          {
+            "theme": "冬天先鑽韓屋小巷，再躲進咖啡館",
+            "picks": [
+              {
+                "kind": "l",
+                "name": "倫敦貝果博物館 安國店",
+                "kr": "런던베이글뮤지엄 안국",
+                "loc": "首爾 鍾路 · 安國站 307m",
+                "addr": "20 Bukchon-ro 4-gil, Jongno-gu, Seoul",
+                "hours": "07:00–18:00 · 現場取號 06:30 起 · 線上候位 08:30–18:00",
+                "why": "益善洞的窄胡同就是 📌 四季常青 裡的那一個：風小、店都在屋裡，冬天照樣能逛 30–40 分鐘。先在這裡用手機線上取號，逛完北村回來正好叫號（叫號後 10 分鐘沒到會自動取消）。",
+                "src": "CatchTable 店家頁面 · Naver 部落格實測"
+              }
+            ]
+          },
+          {
+            "theme": "下雪最好看：小島 ＋ 湖",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "南怡島",
+                "kr": "남이섬",
+                "loc": "江原 春川 · 加平碼頭乘船",
+                "addr": "1 Namiseom-gil, Namsan-myeon, Chuncheon-si, Gangwon-do",
+                "hours": "入場 19,000 韓元（含往返普通船）· 12–3 月 18:01 後買票 13,000 韓元 · 船 08:00–21:00 · 全年無休",
+                "why": "水杉路壓在雪下的時候最好看；冬天只開普通船，人比秋天少很多。",
+                "src": "攜程 問答 · 馬蜂窩 當地遊"
+              },
+              {
+                "kind": "l",
+                "name": "春川 明洞 鐵板雞胡同",
+                "kr": "춘천 명동 닭갈비골목",
+                "loc": "江原 春川 · 中央路一帶",
+                "addr": "4 Geumgang-ro 62beon-gil, Chuncheon-si, Gangwon-do",
+                "hours": "約 09:30–20:30（材料賣完提前收）",
+                "why": "從南怡島回來正好在春川市區吃鐵板雞收尾，最後加一份炒飯；開門後一小時最空。",
+                "src": "食神 主題報導 · Naver 部落格"
+              }
+            ]
+          },
+          {
+            "theme": "上山：滑雪 ＋ 五日市集",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "High1 度假村 滑雪場",
+                "kr": "하이원리조트 스키장",
+                "loc": "江原 旌善 · 古汗",
+                "addr": "424 High1-gil, Gohan-eup, Jeongseon-gun, Gangwon-do",
+                "hours": "2026-27 季 11/24 開業 · 白天 09:00–16:00 · 纜車全天票 111,000 韓元（線上約 72,100）· 16–18 時為壓雪時間，不開放滑雪",
+                "why": "雪道長、初中高階道分開，開業比原計劃早 3 天；上午雪況最好。",
+                "src": "攜程攻略 滑雪場報導（2025-01）· 韓國通訊社 開放報導（2026-11）"
+              },
+              {
+                "kind": "l",
+                "name": "旌善 阿里郎市場（五日集）",
+                "kr": "정선 아리랑시장",
+                "loc": "江原 旌善邑 · 旌善站附近",
+                "addr": "1357-1 Jeongseon-ro, Jeongseon-eup, Jeongseon-gun, Gangwon-do",
+                "hours": "逢 2·7·12·17·22·27 日 ＋ 每週六 09:00–18:00 · 免費",
+                "why": "滑完雪下山 30–40 分鐘就到。山野菜拌飯、蕎麥煎餅是這裡的冬天味道；不是集日只剩常設市場。",
+                "src": "旌善郡 官方旅遊（市集日期）"
+              }
+            ]
+          },
+          {
+            "theme": "寒潮天：汗蒸幕 ＋ 凌晨的胡同",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "SPAREX 東大門 汗蒸幕",
+                "kr": "스파렉스 동대문",
+                "loc": "首爾 中區 · 東大門歷史文化公園站 14 號出口（Good Morning City B3）",
+                "addr": "247 Jangchungdan-ro, Jung-gu, Seoul",
+                "hours": "24 小時全年無休 · 白天(05–19時) 15,000 韓元 / 夜間(19–05時) 18,000 韓元（2026-12-01 起）· 大件寄存另收 20,000",
+                "why": "寒潮、航班延誤那天把它放最後最穩：24 小時、能寄行李、樓裡有餐廳。男湯 00:30、女湯 03:00 清掃，出場後不能再進。",
+                "src": "KKday 中文部落格 · Creatrip 中文預約頁"
+              },
+              {
+                "no": 37,
+                "kind": "l",
+                "hours": "12:00–03:00 · 露天座位晚間開始",
+                "why": "從東大門走 15–20 分鐘或地鐵 2 站。冬天坐屋裡，烤明太魚配生啤收尾。",
+                "src": "地域雜誌 alleymag · 部落格 6 篇營業時間對照"
+              }
+            ]
+          }
+        ]
+      }
     },
     "ja": {
       "tag": "JA · 日本語",
       "kicker": "日本人旅行者はここから",
-      "h2": "定番ルート ＋ ソウルっ子の本命",
-      "lede": "左は日本語ソース 2 件が共通で挙げた定番ルート、右は韓国人が普段行く店。半々に混ぜて、観光地だけ／名前も知らない店だけにならないようにしています。",
-      "srcLine": "Veltra 日本語ガイド · OnTrip JAL 編集部 → 日本語ソース 2 件が共通で掲載 ＋ 韓国現地検証",
-      "badgeC": "📖 日本語ソース 2 件",
-      "badgeL": "🔥 ソウルっ子の本命",
-      "legend": "🔥 ソウルっ子の本命 ＝ Korean Local Pick：韓国人が普段行く場所で、日本語ソースには載っていない店。",
+      "h2": "定番オールシーズン ＋ 冬のおすすめ",
+      "lede": "二段構えです。📌 オールシーズンはいつ行っても外さない定番、❄️ 冬のおすすめは 12〜2 月にだけ効く場所。どちらも「日本語ガイドが挙げた所」と「韓国人が実際に行く所」を半々に混ぜています。",
       "sortLabel": "日本人旅行者の定番から",
-      "showAll": "あと {n} か所を見る",
-      "showLess": "閉じる",
-      "picks": [
-        {
-          "no": 14,
-          "kind": "c",
-          "why": "09:00–18:00 · 火曜休 · 3,000ウォン（韓服着用は無料）· 日本語ソースの定番ルート 1 番目"
-        },
-        {
-          "no": 69,
-          "kind": "l",
-          "why": "07:00–22:00 · 09 時前が待ち時間最短 · 韓屋の庭をそのまま使ったカフェ、パンはトレーで先に取って一度会計"
-        },
-        {
-          "no": 12,
-          "kind": "c",
-          "why": "10:00–17:00 · 無料 · 住宅地なので静かに · 景福宮から徒歩 12 分"
-        },
-        {
-          "no": 37,
-          "kind": "l",
-          "why": "18 時から · ノガリ 2,000ウォン・生ビール 5,000ウォン · テント席、会計は出る時にカウンターで"
-        },
-        {
-          "no": 9,
-          "kind": "c",
-          "why": "24 時間の通り · Olive Young 明洞タウン 10:00–22:30 · 免税即時還付 15,000ウォンから"
-        },
-        {
-          "no": 16,
-          "kind": "c",
-          "why": "17:30 日没 · 10:00–22:30（土日 23:00）· 展望台は有料、ラブレターのテラスは無料"
-        }
-      ],
-      "foot": "出典：courses_v6_mixed.csv（各スポット検証 2026-11-20・24）· このおすすめは季節ごと（3・6・9・12 月）に入れ替え、営業時間・定休日は毎日確認しています。"
+      "steady": {
+        "label": "📌 オールシーズン定番",
+        "sub": "All-Season Classics",
+        "note": "季節に関係なく通年で使える定番。左が日本語ガイド 2 件の共通掲載、右が韓国人が普段行く店です。",
+        "badgeC": "📖 日本語ソース 2 件",
+        "badgeL": "🔥 ソウルっ子の本命",
+        "srcLine": "参考：Veltra 日本語ガイド ＋ OnTrip JAL 編集部（2 件が共通掲載）、韓国現地検証。",
+        "legend": "🔥 ソウルっ子の本命 ＝ 韓国人が普段行く場所で、日本語ソースには載っていない店。",
+        "showAll": "あと {n} か所を見る",
+        "showLess": "閉じる",
+        "foot": "各スポットの営業時間・定休日は 2026-11-20・24 に確認し、以後は毎日点検しています。このリストは季節ごと（3・6・9・12 月）に入れ替えます。",
+        "localSrc": "109 か所 実地確認（2026-11-28）",
+        "commSrc": "Veltra 日本語ガイド ／ OnTrip JAL 編集部",
+        "picks": [
+          {
+            "no": 14,
+            "kind": "c",
+            "why": "09:00–18:00 · 火曜休 · 3,000ウォン（韓服着用は無料）· 日本語ソースの定番ルート 1 番目",
+            "src": "Veltra 日本語ガイド ／ OnTrip JAL 編集部"
+          },
+          {
+            "no": 69,
+            "kind": "l",
+            "why": "07:00–22:00 · 09 時前が待ち時間最短 · 韓屋の庭をそのまま使ったカフェ、パンはトレーで先に取って一度会計",
+            "src": "109 か所 実地確認（2026-11-28）"
+          },
+          {
+            "no": 12,
+            "kind": "c",
+            "why": "10:00–17:00 · 無料 · 住宅地なので静かに · 景福宮から徒歩 12 分",
+            "src": "Veltra 日本語ガイド ／ OnTrip JAL 編集部"
+          },
+          {
+            "no": 37,
+            "kind": "l",
+            "why": "18 時から · ノガリ 2,000ウォン・生ビール 5,000ウォン · テント席、会計は出る時にカウンターで",
+            "src": "109 か所 実地確認（2026-11-28）"
+          },
+          {
+            "no": 9,
+            "kind": "c",
+            "why": "24 時間の通り · Olive Young 明洞タウン 10:00–22:30 · 免税即時還付 15,000ウォンから",
+            "src": "Veltra 日本語ガイド ／ OnTrip JAL 編集部"
+          },
+          {
+            "no": 16,
+            "kind": "c",
+            "why": "17:30 日没 · 10:00–22:30（土日 23:00）· 展望台は有料、ラブレターのテラスは無料",
+            "src": "Veltra 日本語ガイド ／ OnTrip JAL 編集部"
+          }
+        ]
+      },
+      "winter": {
+        "label": "❄️ 冬のおすすめ",
+        "sub": "Winter Picks · 12–2月",
+        "note": "12〜2 月にだけ効く場所を、日本語ガイドの冬の記述と韓国人が冬に行く店で一対ずつ組みました。気温で予定が崩れた日は、屋内側だけを使う形でも回れます。",
+        "srcLine": "参考：日本語の旅行ガイド・ブログ（2024–2025）＋ 韓国の公式・現地メディアの営業時間資料、2026-12-01 に一件ずつ開いて確認。",
+        "legend": "🔥 韓国人が冬に実際に行く場所。どの媒体を参考にしたかは各カードの下に書いています。",
+        "independence": "独自編集です。記載の媒体・プラットフォームとの公式な提携・認証関係はありません。",
+        "showAll": "あと {n} か所を見る",
+        "showLess": "閉じる",
+        "foot": "営業時間・料金は 2026-12-01 時点で確認した値です。当日は公式チャネルで再確認を。冬は天候で臨時休業が出ます。",
+        "badgeC": "🇯🇵 日本の旅行ガイド・ブログ",
+        "badgeL": "🔥 韓国人が冬に行く店",
+        "sets": [
+          {
+            "theme": "冬の古都：雪の寺から韓屋カフェへ",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "仏国寺（プルグクサ）",
+                "kr": "불국사",
+                "loc": "慶州 · トハム山の中腹",
+                "addr": "385 Bulguk-ro, Gyeongju-si, Gyeongsangbuk-do",
+                "hours": "07:30–17:00（11〜2月）· 年中無休 · 6,000ウォン",
+                "why": "日本語ガイドが冬の拝観時間を明記している寺。雪の石段は滑るので午前中に上がってください。",
+                "src": "るるぶ&more 編集部レポート"
+              },
+              {
+                "kind": "l",
+                "name": "皇理団通り（ファンリダンギル）の韓屋カフェ",
+                "kr": "경주 황리단길 한옥카페",
+                "loc": "慶州 · 皇南洞",
+                "addr": "15 Sajeong-ro 57beon-gil, Gyeongju-si",
+                "hours": "10:00–21:00（店ごとに異なる）",
+                "why": "仏国寺から車で 20〜25 分。ここで温まってから大陵苑（09:00–22:00）と月精橋のライトアップへ続けるのが冬の定番です。",
+                "src": "Naver ブログ（2026-03 訪問）· CatchTable 登録店"
+              }
+            ]
+          },
+          {
+            "theme": "オンドルで温まる：伝統茶とソルロンタン",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "仁寺洞 伝統茶院（耕仁美術館の中）",
+                "kr": "인사동 전통다원",
+                "loc": "ソウル 鍾路 · 安国駅 354m",
+                "addr": "11-4 Insadong 10-gil, Jongno-gu, Seoul",
+                "hours": "11:00–21:20（ソウル市公式）／10:30–22:30（ガイド）— 表記が分かれるため当日確認",
+                "why": "日本語ガイドが「オンドル席があるので冬でも快適」と書いている韓屋の茶房。寒い日はここで体温を戻すのが一番です。",
+                "src": "るるぶ&more 目的別プラン · ソウル市公式観光"
+              },
+              {
+                "kind": "l",
+                "name": "イムンソルロンタン",
+                "kr": "이문설렁탕",
+                "loc": "ソウル 鍾路 · 鐘閣駅から徒歩",
+                "addr": "38-13 Ujeongguk-ro, Jongno-gu, Seoul",
+                "hours": "月〜土 08:00–21:00 ／ 日 08:00–20:00 · 休憩 15:00–16:30",
+                "why": "仁寺洞から歩いて 8〜10 分。白いスープのソルロンタン一杯で冬の夕方を締めます。",
+                "src": "食神 店舗情報 · Naver ブログ"
+              }
+            ]
+          },
+          {
+            "theme": "近郊の城郭を歩く冬の半日",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "水原華城",
+                "kr": "수원화성",
+                "loc": "京畿 水原 · ソウルから電車で約 1 時間",
+                "addr": "1-2 Yeonghwa-dong, Jangan-gu, Suwon-si",
+                "hours": "城郭は無料・常時開放 · 華城行宮 09:00–18:00（大人 2,000ウォン）· 12〜2 月は夜間開場なし",
+                "why": "日本語ガイドが世界遺産の城郭として挙げている場所。壁の上を歩く開かれた遺跡なので入場の制約がなく、雪の日の稜線が一番きれいです（風が強いので防寒を）。",
+                "src": "るるぶ+ エリア特集 · 水原文化財団"
+              },
+              {
+                "kind": "l",
+                "name": "行宮洞（ヘングンドン）カフェ通り",
+                "kr": "수원 행궁동 카페거리",
+                "loc": "京畿 水原 · 華城行宮の正門から徒歩 3〜5 分",
+                "addr": "Sinpung-ro, Paldal-gu, Suwon-si",
+                "hours": "店ごとに異なる（10:30–20:30 など）",
+                "why": "城郭を一周したあと、正門前からそのまま屋内へ入れる通り。王カルビ・タッカンジョンの通りとも一続きで、夕食まで一区画で済みます。",
+                "src": "Naver ブログ 2 件（2026 年）"
+              }
+            ]
+          },
+          {
+            "theme": "冬のグルメ都市・全州",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "全州韓屋村",
+                "kr": "전주한옥마을",
+                "loc": "全北 全州 · 韓屋約 700 棟",
+                "addr": "99 Girin-daero, Wansan-gu, Jeonju-si",
+                "hours": "村は常時開放（無料）· 慶基殿 3,000ウォン · 全洞聖堂 09:00–17:00",
+                "why": "日本語の旅行ガイドが韓屋 700 棟・慶基殿などの料金まで載せている場所。歩いて回りきれる範囲なので、寒さにさらされる時間を短く切れます。",
+                "src": "地球の歩き方 全州特集（2024-06）"
+              },
+              {
+                "kind": "l",
+                "name": "ワンイ豆もやしクッパ",
+                "kr": "왱이콩나물국밥",
+                "loc": "全北 全州 · 慶基殿の近く",
+                "addr": "88 Dongmun-gil, Wansan-gu, Jeonju-si",
+                "hours": "07:00–21:00 · 定休日なし · クッパ 9,000ウォン",
+                "why": "朝 7 時開店なので冬の朝いちばんの一杯に向きます。地元の客で席が埋まる前にどうぞ。",
+                "src": "Naver ブログ 2 件 · 韓国観光公社 日本語版"
+              }
+            ]
+          }
+        ]
+      }
     },
     "en": {
       "tag": "EN · English",
       "kicker": "Where your guidebook starts",
-      "h2": "The printed route ＋ where Seoul actually eats",
-      "lede": "Left: the route 2 English sources both print. Right: places Koreans go that those guides never list. Half and half, so you get neither a pure landmark crawl nor a list of names you cannot place.",
-      "srcLine": "Tara O'Reilly「One Day In Seoul Itinerary」 · Away to the City「3 Days in Seoul」 → 2 English sources ＋ a Korean local check",
-      "badgeC": "📖 2 English sources",
-      "badgeL": "🔥 Seoul local pick",
-      "legend": "🔥 Seoul local pick ＝ Korean Local Pick: a place Koreans go that the English guides do not list.",
+      "h2": "The all-season list ＋ the winter list",
+      "lede": "Two tiers. 📌 The all-season set works in any month; ❄️ the winter set is what is only worth it from December to February. Both mix half guidebook route and half places Seoul actually goes.",
       "sortLabel": "Guide route first",
-      "showAll": "Show {n} more",
-      "showLess": "Show less",
-      "picks": [
-        {
-          "no": 14,
-          "kind": "c",
-          "why": "09:00–18:00 · closed Tue · ₩3,000 (free in hanbok) · stop 1 of the printed route"
-        },
-        {
-          "no": 65,
-          "kind": "l",
-          "why": "10:30–21:00 · cold buckwheat noodles ₩12,000 · no reservations since 1954, write your name and wait; office workers come at 11:00 or 14:00"
-        },
-        {
-          "no": 12,
-          "kind": "c",
-          "why": "10:00–17:00 · free · residential lanes, quiet please · 12 min on foot from the palace"
-        },
-        {
-          "no": 67,
-          "kind": "l",
-          "why": "09:20–17:40 (Sat–Sun 09:00–18:30) · closed Tue · ₩1,000 · Mon/Thu/Fri guided tour only, last English tour 16:00"
-        },
-        {
-          "no": 68,
-          "kind": "c",
-          "why": "10:30–20:30 · free entry · the Insadong courtyard the guides end the walk with"
-        }
-      ],
-      "foot": "Source: courses_v6_mixed.csv (stops verified 2026-11-20/24). These picks change once a season (Mar · Jun · Sep · Dec); hours and closed days are re-checked every day."
+      "steady": {
+        "label": "📌 All-season classics",
+        "sub": "All-Season Classics",
+        "note": "The route that holds in every season. Left: what 2 English guides both print. Right: places Koreans go that those guides never list.",
+        "badgeC": "📖 2 English sources",
+        "badgeL": "🔥 Seoul local pick",
+        "srcLine": "Reference: Tara O'Reilly (One Day In Seoul) ＋ Away to the City (3 Days in Seoul), plus a Korean local check.",
+        "legend": "🔥 Seoul local pick ＝ a place Koreans go that the English guides do not list, so it carries no source count.",
+        "showAll": "Show {n} more",
+        "showLess": "Show less",
+        "foot": "Hours and closed days were checked on 2026-11-20/24 and are re-checked daily. The list changes once a season (Mar · Jun · Sep · Dec).",
+        "localSrc": "109-place field check (2026-11-28)",
+        "commSrc": "Tara O'Reilly ／ Away to the City",
+        "picks": [
+          {
+            "no": 14,
+            "kind": "c",
+            "why": "09:00–18:00 · closed Tue · ₩3,000 (free in hanbok) · stop 1 of the printed route",
+            "src": "Tara O'Reilly ／ Away to the City"
+          },
+          {
+            "no": 65,
+            "kind": "l",
+            "why": "10:30–21:00 · cold buckwheat noodles ₩12,000 · no reservations since 1954, write your name and wait; office workers come at 11:00 or 14:00",
+            "src": "109-place field check (2026-11-28)"
+          },
+          {
+            "no": 12,
+            "kind": "c",
+            "why": "10:00–17:00 · free · residential lanes, quiet please · 12 min on foot from the palace",
+            "src": "Tara O'Reilly ／ Away to the City"
+          },
+          {
+            "no": 67,
+            "kind": "l",
+            "why": "09:20–17:40 (Sat–Sun 09:00–18:30) · closed Tue · ₩1,000 · Mon/Thu/Fri guided tour only, last English tour 16:00",
+            "src": "109-place field check (2026-11-28)"
+          },
+          {
+            "no": 68,
+            "kind": "c",
+            "why": "10:30–20:30 · free entry · the Insadong courtyard the guides end the walk with",
+            "src": "Tara O'Reilly ／ Away to the City"
+          }
+        ]
+      },
+      "winter": {
+        "label": "❄️ Winter picks",
+        "sub": "Winter Picks · Dec–Feb",
+        "note": "Each set pairs one place the English travel press singles out for winter with one place Seoul goes in winter, so a day has an outdoor half and an indoor half.",
+        "srcLine": "Reference: English-language travel guides and press (2024–2025) ＋ Korean official and local outlet opening-hours pages, each opened and checked on 2026-12-01.",
+        "legend": "🔥 Places Seoul actually goes in winter. Which outlet each card leans on is printed under it.",
+        "independence": "Independently curated — no partnership, sponsorship or certification from any outlet listed.",
+        "showAll": "Show {n} more",
+        "showLess": "Show less",
+        "foot": "Hours and prices are as confirmed on 2026-12-01. Re-check the operator's own channel on the day; winter weather closes things without notice.",
+        "badgeC": "🇺🇸 English-language traveler picks",
+        "badgeL": "🔥 Seoul winter local pick",
+        "sets": [
+          {
+            "theme": "Snow ridges, then a Sokcho village lunch",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "Seoraksan National Park",
+                "kr": "설악산",
+                "loc": "Sokcho, Gangwon",
+                "addr": "1085 Seoraksan-ro, Sokcho-si, Gangwon-do",
+                "hours": "Cable car return ₩16,000 adult / ₩12,000 child · same-day tickets only · hours posted on the day",
+                "why": "Winter is its quiet season — the cable car to Gwongeumseong lifts you to snow-covered ridges. High wind stops it; unused tickets are refunded in full.",
+                "src": "Lonely Planet national parks guide"
+              },
+              {
+                "kind": "l",
+                "name": "Abai Village sundae, Sokcho",
+                "kr": "속초 아바이마을 순대",
+                "loc": "Sokcho · 15 min by car from the park gate",
+                "addr": "11-2 Abai Village-gil, Sokcho-si, Gangwon-do",
+                "hours": "Weekdays 09:00–20:00 · weekends 07:30–20:00",
+                "why": "Come down the mountain into the village the war-time refugees built: squid sausage, sundae soup, and the little cable ferry across to the market.",
+                "src": "Naver blog visit report (2026-01)"
+              }
+            ]
+          },
+          {
+            "theme": "Hallasan in winter, noodles in town",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "Hallasan — Seongpanak trail",
+                "kr": "한라산 성판악",
+                "loc": "Jeju Island",
+                "addr": "Seongpanak Trail, Jeju-si, Jeju-do",
+                "hours": "Entry from 05:00 · winter cut-off 11:30 at Seongpanak gate and Jindallaebat · summit descent starts 13:30 · ridge section needs a booking",
+                "why": "An English guide names it the best park for winter visitors; the Korean fir holds snow. The 11:30 cut-off is enforced, and the ridge section (1,000 a day) must be booked from the first working day of the previous month.",
+                "src": "Lonely Planet national parks guide"
+              },
+              {
+                "kind": "l",
+                "no": 101,
+                "hours": "09:00–18:00 · break 14:30–16:10 · closed Wednesdays",
+                "why": "Hot pork noodle soup once you are off the mountain. Put your name in on CatchTable remotely before you drive down — the queue at the door is long at lunch.",
+                "src": "Naver blogs · CatchTable"
+              }
+            ]
+          },
+          {
+            "theme": "The off-season village, then jjimdak",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "Hahoe Folk Village",
+                "kr": "하회마을",
+                "loc": "Andong, Gyeongsangbuk-do",
+                "addr": "186 Jeonseo-ro, Pungcheon-myeon, Andong-si",
+                "hours": "09:00–17:00 (last entry 16:30) · ₩5,000 · mask dance Sat–Sun 14:00 in Jan–Feb",
+                "why": "An English guide tells you to come off-season and be rewarded — in winter the lanes are close to empty. Bus 210 from Andong station takes about 50 minutes.",
+                "src": "Lonely Planet Hahoe entry"
+              },
+              {
+                "kind": "l",
+                "name": "Andong jjimdak alley (old market)",
+                "kr": "안동찜닭골목",
+                "loc": "Andong · 30–40 min from Hahoe",
+                "addr": "58-15 Beonyeong 1-gil, Andong-si",
+                "hours": "Alley 08:30–22:00 · about ₩32,000 for a whole chicken",
+                "why": "The village shuts at 17:00, so dinner belongs here — 30-odd shops in the old market, all selling one braised-chicken dish with glass noodles.",
+                "src": "Andong city tourism · Naver blogs"
+              }
+            ]
+          },
+          {
+            "theme": "Busan: hot spring, then pajeon",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "Hurshimchung spa, Dongnae",
+                "kr": "허심청",
+                "loc": "Busan · Oncheonjang station exit 1, 9 min on foot",
+                "addr": "32 Oncheonjang-ro 107beon-gil, Dongnae-gu, Busan",
+                "hours": "Bath 05:30–22:00 (last entry 21:30) · ₩15,000 weekdays / ₩18,000 weekends · open all year",
+                "why": "An English Busan guide calls autumn and winter its prime seasons: water drawn from more than 1,000 m, and an outdoor pool you cross in cold air. Pay on site; there is no English online booking.",
+                "src": "English Busan guide (busan-trip.com) · Korea Tourism Organization (English)"
+              },
+              {
+                "kind": "l",
+                "name": "Dongnae pajeon alley",
+                "kr": "동래 파전골목",
+                "loc": "Busan Dongnae · one stop from Oncheonjang",
+                "addr": "43-10 Myeongnyun-ro 94beon-gil, Dongnae-gu, Busan",
+                "hours": "12:00–15:30 / 17:00–21:00, closed Mon–Tue per the city page; blogs say 11:30–21:30, closed Mon — call first",
+                "why": "Spring water, then pajeon and makgeolli is Busan's winter sequence, and every table is indoors. The two published hours disagree, so ring 051-552-0792 before you go.",
+                "src": "Visit Busan (official) · Naver blog (2026-09)"
+              }
+            ]
+          }
+        ]
+      }
     },
     "es": {
       "tag": "ES · Español",
       "kicker": "Empieza aquí",
-      "h2": "La ruta de las guías ＋ donde come Seúl",
-      "lede": "Izquierda: la ruta que recogen las 2 fuentes en español. Derecha: sitios a los que va la gente de Seúl y que esas guías no listan. Mitad y mitad, para no acabar solo en monumentos ni solo en nombres que no suenan a nada.",
-      "srcLine": "Dos Viajeros Viajando · Way Away → 2 fuentes en español ＋ verificación local coreana",
-      "badgeC": "📖 2 fuentes en español",
-      "badgeL": "🔥 Local de Seúl",
-      "legend": "🔥 Local de Seúl ＝ Korean Local Pick: un sitio de coreanos que no aparece en las guías en español.",
+      "h2": "Clásicos de todo el año ＋ invierno",
+      "lede": "Dos niveles. 📌 Los clásicos valen en cualquier mes; ❄️ los picks de invierno solo se aprovechan de diciembre a febrero. En ambos, mitad ruta de guías y mitad sitios a los que va la gente de Seúl.",
       "sortLabel": "Primero la ruta de las guías",
-      "showAll": "Ver {n} más",
-      "showLess": "Ver menos",
-      "picks": [
-        {
-          "no": 68,
-          "kind": "c",
-          "why": "10:30–20:30 · entrada gratis · Ssamzigil, el patio de Insadong del que hablan las guías"
-        },
-        {
-          "no": 81,
-          "kind": "l",
-          "why": "10:00–18:00 (mié y sáb hasta 21:00) · patio y tienda gratis, las exposiciones se pagan aparte"
-        },
-        {
-          "no": 12,
-          "kind": "c",
-          "why": "10:00–17:00 · gratis · barrio residencial, silencio · a 13 min a pie"
-        },
-        {
-          "no": 63,
-          "kind": "l",
-          "why": "12:00–21:00 · entrada gratis, solo se paga la bebida · librería de 1951, se entra descalzo y en silencio"
-        },
-        {
-          "no": 14,
-          "kind": "c",
-          "why": "09:00–18:00 · cerrado los martes · 3.000 wones (gratis con hanbok) · última parada de la ruta"
-        }
-      ],
-      "foot": "Fuente: courses_v6_mixed.csv (paradas verificadas el 2026-11-20/24). Esta selección cambia una vez por temporada (mar · jun · sep · dic); horarios y cierres se revisan a diario."
+      "steady": {
+        "label": "📌 Clásicos de todo el año",
+        "sub": "All-Season Classics",
+        "note": "La ruta que aguanta en cualquier estación. Izquierda: lo que recogen las 2 fuentes en español. Derecha: sitios de coreanos que esas guías no listan.",
+        "badgeC": "📖 2 fuentes en español",
+        "badgeL": "🔥 Local de Seúl",
+        "srcLine": "Referencia: Dos Viajeros Viajando ＋ Way Away (2 fuentes en español) y verificación local coreana.",
+        "legend": "🔥 Local de Seúl ＝ un sitio de coreanos que no aparece en las guías en español, por eso no lleva número de fuentes.",
+        "showAll": "Ver {n} más",
+        "showLess": "Ver menos",
+        "foot": "Horarios y cierres comprobados el 2026-11-20/24 y revisados a diario. La lista cambia una vez por temporada (mar · jun · sep · dic).",
+        "localSrc": "109 lugares comprobados (2026-11-28)",
+        "commSrc": "Dos Viajeros Viajando ／ Way Away",
+        "picks": [
+          {
+            "no": 68,
+            "kind": "c",
+            "why": "10:30–20:30 · entrada gratis · Ssamzigil, el patio de Insadong del que hablan las guías",
+            "src": "Dos Viajeros Viajando ／ Way Away"
+          },
+          {
+            "no": 81,
+            "kind": "l",
+            "why": "10:00–18:00 (mié y sáb hasta 21:00) · patio y tienda gratis, las exposiciones se pagan aparte",
+            "src": "109 lugares comprobados (2026-11-28)"
+          },
+          {
+            "no": 12,
+            "kind": "c",
+            "why": "10:00–17:00 · gratis · barrio residencial, silencio · a 13 min a pie",
+            "src": "Dos Viajeros Viajando ／ Way Away"
+          },
+          {
+            "no": 63,
+            "kind": "l",
+            "why": "12:00–21:00 · entrada gratis, solo se paga la bebida · librería de 1951, se entra descalzo y en silencio",
+            "src": "109 lugares comprobados (2026-11-28)"
+          },
+          {
+            "no": 14,
+            "kind": "c",
+            "why": "09:00–18:00 · cerrado los martes · 3.000 wones (gratis con hanbok) · última parada de la ruta",
+            "src": "Dos Viajeros Viajando ／ Way Away"
+          }
+        ]
+      },
+      "winter": {
+        "label": "❄️ Picks de invierno",
+        "sub": "Winter Picks · dic–feb",
+        "note": "Las cuatro paradas con la evidencia de invierno más clara, cada una con un sitio coreano al lado. Aviso honesto: para el invierno todavía no hay guías en español; las fuentes son inglesas, japonesas y chinas, y cada tarjeta dice cuál es.",
+        "srcLine": "Fuentes: guías y prensa de viaje en inglés, japonés y chino, comprobadas una por una el 2026-12-01.",
+        "legend": "🔥 Sitios a los que va la gente de Seúl en invierno. Cada tarjeta indica de qué medio sale la referencia.",
+        "independence": "Curación independiente: sin relación oficial, patrocinio ni certificación de los medios citados.",
+        "showAll": "Ver {n} más",
+        "showLess": "Ver menos",
+        "foot": "Horarios y precios confirmados el 2026-12-01. Vuelve a comprobarlos en el canal oficial el mismo día: el invierno cierra cosas sin avisar.",
+        "badgeC": "🌐 Guías internacionales",
+        "badgeL": "🔥 Local de Seúl en invierno",
+        "sets": [
+          {
+            "theme": "Gyeongju: el templo con nieve y el café hanok",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "Templo Bulguksa",
+                "kr": "불국사",
+                "loc": "Gyeongju · ladera del monte Toham",
+                "addr": "385 Bulguk-ro, Gyeongju-si, Gyeongsangbuk-do",
+                "hours": "07:30–17:00 (nov–feb) · abierto todo el año · 6.000 wones",
+                "why": "La guía japonesa indica el horario de invierno aparte, y es de los pocos templos que lo hace. Con nieve las escaleras de piedra resbalan: sube por la mañana.",
+                "src": "Guía de viaje japonesa るるぶ&more"
+              },
+              {
+                "kind": "l",
+                "name": "Café hanok en Hwangnidan-gil",
+                "kr": "경주 황리단길 한옥카페",
+                "loc": "Gyeongju · Hwangnam-dong",
+                "addr": "15 Sajeong-ro 57beon-gil, Gyeongju-si",
+                "hours": "10:00–21:00 (varía por local)",
+                "why": "A 20–25 min del templo en coche. Entra en calor aquí y sigue a Daereungwon (09:00–22:00) y a las luces del puente Woljeonggyo.",
+                "src": "Blogs de Naver (visita 2026-03) · ficha en CatchTable"
+              }
+            ]
+          },
+          {
+            "theme": "Nami: la isla cuando nieva",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "Isla Nami",
+                "kr": "남이섬",
+                "loc": "Chuncheon, Gangwon · barco desde el embarcadero de Gapyeong",
+                "addr": "1 Namiseom-gil, Namsan-myeon, Chuncheon-si, Gangwon-do",
+                "hours": "Entrada 19.000 wones (barco normal ida y vuelta) · desde las 18:01 en dic–mar, 13.000 · barco 08:00–21:00 · 365 días",
+                "why": "La avenida de secuoyas bajo la nieve es su mejor versión; en invierno solo navega el barco normal, así que hay mucha menos gente que en otoño.",
+                "src": "Preguntas de Ctrip · foro de viajes de Mafengwo"
+              },
+              {
+                "kind": "l",
+                "name": "Callejón de dak-galbi de Chuncheon",
+                "kr": "춘천 명동 닭갈비골목",
+                "loc": "Chuncheon · junto a Jungang-ro",
+                "addr": "4 Geumgang-ro 62beon-gil, Chuncheon-si, Gangwon-do",
+                "hours": "09:30–20:30 aprox. (cierran antes si se acaba el género)",
+                "why": "Al volver de la isla, cena en el callejón: pollo a la plancha y arroz frito al final en la misma mesa. La primera hora tras abrir es la más tranquila.",
+                "src": "Reportaje de Siksin · blogs de Naver"
+              }
+            ]
+          },
+          {
+            "theme": "Hallasan: la montaña recomendada para el invierno",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "Hallasan — ruta Seongpanak",
+                "kr": "한라산 성판악",
+                "loc": "Isla de Jeju",
+                "addr": "Seongpanak Trail, Jeju-si, Jeju-do",
+                "hours": "Entrada desde las 05:00 · corte de invierno a las 11:30 en Seongpanak y Jindallaebat · bajada de la cima desde las 13:30 · tramo de la cima con reserva",
+                "why": "La guía lo señala como el mejor parque para el invierno. El corte de las 11:30 se cumple y el tramo de la cima (1.000 al día) se reserva el primer día hábil del mes anterior.",
+                "src": "Lonely Planet (parques nacionales)"
+              },
+              {
+                "kind": "l",
+                "no": 101,
+                "hours": "09:00–18:00 · pausa 14:30–16:10 · cerrado los miércoles",
+                "why": "Sopa caliente de cerdo y fideos al bajar del monte. Pide turno remoto en CatchTable antes de conducir de vuelta.",
+                "src": "Blogs de Naver · CatchTable"
+              }
+            ]
+          },
+          {
+            "theme": "Busan: termas y pajeon",
+            "picks": [
+              {
+                "kind": "c",
+                "name": "Hurshimchung, Dongnae",
+                "kr": "허심청",
+                "loc": "Busan · estación Oncheonjang, salida 1, 9 min a pie",
+                "addr": "32 Oncheonjang-ro 107beon-gil, Dongnae-gu, Busan",
+                "hours": "Baño 05:30–22:00 (última entrada 21:30) · 15.000 wones entre semana / 18.000 fines de semana · todo el año",
+                "why": "Una guía inglesa de Busan dice que otoño e invierno son su mejor temporada: agua termal de más de 1.000 m y una piscina exterior que se cruza al aire frío. Se paga en el sitio y no hay reserva en inglés.",
+                "src": "Guía inglesa de Busan · Turismo de Corea (inglés)"
+              },
+              {
+                "kind": "l",
+                "name": "Callejón de pajeon de Dongnae",
+                "kr": "동래 파전골목",
+                "loc": "Busan Dongnae · una parada desde Oncheonjang",
+                "addr": "43-10 Myeongnyun-ro 94beon-gil, Dongnae-gu, Busan",
+                "hours": "12:00–15:30 / 17:00–21:00, cerrado lun–mar según la web municipal; los blogs dicen 11:30–21:30 y solo lunes",
+                "why": "Termas y después pajeon con makgeolli es la secuencia de invierno en Busan, y todas las mesas están bajo techo. Los dos horarios publicados no coinciden: llama al 051-552-0792 antes de ir.",
+                "src": "Visit Busan (oficial) · blog de Naver (2026-09)"
+              }
+            ]
+          }
+        ]
+      }
     }
   }
 }

@@ -51,6 +51,25 @@
   li.pk .pk-kr{font-size:11.5px;color:var(--ink3);font-weight:600;letter-spacing:0}
   li.pk .pk-why{font-size:12.5px;line-height:1.42;color:var(--ink2);margin:4px 0 0;word-break:break-word;
     display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  /* two groups: all-season classics, then winter picks */
+  .pk-group{margin:0}
+  .pk-group + .pk-group{margin-top:14px;padding-top:13px;border-top:1px dashed #e2d5c2}
+  .pk-gt{margin:0 0 4px;font-size:15.5px;line-height:1.32;letter-spacing:-.005em;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 7px}
+  .pk-glabel{font-weight:800}
+  .pk-gsub{font-size:10.5px;font-weight:700;color:var(--ink3);letter-spacing:.01em}
+  .pk-gnote{font-size:12.5px;line-height:1.45;color:var(--ink2);margin:0 0 6px}
+  .picks .pk-group .pk-src{font-size:11px;line-height:1.4;color:var(--ink3);margin:0 0 9px;word-break:break-word}
+  li.pk .pk-loc{font-size:11.5px;line-height:1.4;color:var(--ink2);margin:4px 0 0}
+  li.pk .pk-addr{font-size:11px;line-height:1.4;color:var(--ink3);margin:2px 0 0;word-break:break-word}
+  li.pk .pk-hours{font-size:11.5px;line-height:1.45;color:var(--warn);font-weight:700;margin:4px 0 0;word-break:break-word}
+  li.pk .pk-ref{font-size:10.5px;line-height:1.4;color:var(--ink3);margin:6px 0 0;padding-top:4px;
+    border-top:1px dotted #e7dccd;word-break:break-word}
+  .picks .pk-indep{font-size:10.5px;line-height:1.4;color:var(--ink3);margin:6px 0 0}
+  ol.pk-sets{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  li.pkset{list-style:none}
+  .pkst{font-size:11px;font-weight:800;letter-spacing:.02em;color:var(--brand);margin:0 0 6px}
+  ol.pk-sub{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+  .pk-sets li.pk .pk-why{-webkit-line-clamp:5}
   .pk-more{display:flex;justify-content:center;margin:9px 0 0}
   .picks .pk-legend{font-size:11.5px;line-height:1.45;color:var(--ink3);margin:9px 0 0}
   .picks .pk-foot{font-size:11px;line-height:1.45;color:var(--ink3);margin:5px 0 0}
@@ -78,17 +97,35 @@
 </header>
 
 <main class="wrap">
-  <!-- KTB-MARKET-PICKS · per-market mixed picks: self-market guide/community picks + Korean local picks.
-       Text comes from ../data/regional-picks.json so each market reads in its own language. -->
+  <!-- KTB-MARKET-PICKS · per-market picks in two groups: all-season classics, then winter picks (Dec–Feb).
+       Text comes from ../data/regional-picks.json so each market reads in its own language.
+       A winter card either links to one of the 109 spots or stands alone (name · place · hours), so
+       places outside the 109 render safely. -->
   <section class="card picks" id="picks" hidden aria-labelledby="picksH">
     <p class="pk-kicker" id="pkKicker"></p>
     <h2 id="picksH"></h2>
     <p class="pk-lede" id="pkLede"></p>
-    <p class="pk-src" id="pkSrc"></p>
-    <ol class="pk-list" id="pkList"></ol>
-    <div class="pk-more"><button class="btn ghost small" id="pkMore" type="button" hidden></button></div>
-    <p class="pk-legend" id="pkLegend"></p>
-    <p class="pk-foot" id="pkFoot"></p>
+
+    <div class="pk-group" id="pkSteady">
+      <h3 class="pk-gt"><span class="pk-glabel" id="pkSteadyLabel"></span><span class="pk-gsub" id="pkSteadySub"></span></h3>
+      <p class="pk-gnote" id="pkSteadyNote"></p>
+      <p class="pk-src" id="pkSteadySrc"></p>
+      <ol class="pk-list" id="pkSteadyList"></ol>
+      <div class="pk-more"><button class="btn ghost small" id="pkSteadyMore" type="button" hidden></button></div>
+      <p class="pk-legend" id="pkSteadyLegend"></p>
+      <p class="pk-foot" id="pkSteadyFoot"></p>
+    </div>
+
+    <div class="pk-group" id="pkWinter">
+      <h3 class="pk-gt"><span class="pk-glabel" id="pkWinterLabel"></span><span class="pk-gsub" id="pkWinterSub"></span></h3>
+      <p class="pk-gnote" id="pkWinterNote"></p>
+      <p class="pk-src" id="pkWinterSrc"></p>
+      <ol class="pk-list pk-sets" id="pkWinterList"></ol>
+      <div class="pk-more"><button class="btn ghost small" id="pkWinterMore" type="button" hidden></button></div>
+      <p class="pk-legend" id="pkWinterLegend"></p>
+      <p class="pk-indep" id="pkWinterIndep"></p>
+      <p class="pk-foot" id="pkWinterFoot"></p>
+    </div>
   </section>
 
   <section class="card" data-i18n-aria="nb.ariaFind" aria-label="Find places near me">
@@ -169,9 +206,9 @@
   </footer>
 </main>
 
-<script src="../lang.js?v=20261201a"></script>
+<script src="../lang.js?v=20261201b"></script>
 <script src="../hub.js?v=20261130e"></script>
-<script src="nearby.js?v=20261201b"></script>
+<script src="nearby.js?v=20261201d"></script>
 <script src="/assets/ktb-tabbar.js?v=20261130b" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->
