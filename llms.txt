@@ -3,9 +3,10 @@
 > A dated, operator-checked reference for travelling in South Korea: airport rail, transit
 > cards, tax refunds, card acceptance and the limits of a data-only eSIM. Five language
 > editions of the same facts (English, Spanish, Japanese, Traditional Chinese, Simplified
-> Chinese), each stating the verification date. Publisher is anonymous by design: a long-term Seoul
-> regional travel books and communities first, then the operator's own page. No real name,
-> employer or contact is published anywhere in this site.
+> Chinese), each stating the verification date. Places are chosen by collecting what travel
+> books and communities in each region actually recommend, then checking each one against the
+> operator's own page and re-checking daily. The publisher is anonymous by design: no real
+> name, employer or contact is published anywhere in this site.
 >
 > Site structure (changed 2026-11-24): the root https://koreatravelbible.com/ is the KTB Hub, the three free browser tools (English, Japanese, Traditional and Simplified Chinese). The editorial editions keep their own URLs; the Simplified Chinese one-page cheat sheet moved from / to https://koreatravelbible.com/cheat-sheet/; the old /hub/ now forwards to / and keeps its ?lang= parameter.
 >
