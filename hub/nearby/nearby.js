@@ -14,7 +14,7 @@
     sort: 'market', savedOnly: false, shown: 12,
     dist: null, ready: false, located: false,
     picks: null, market: null, pickIdx: {}, pickBy: {}, steadyOpen: false, winterOpen: false,
-    badgeC: '', badgeL: '', msg: null
+    badgeC: '', badgeL: '', msg: null, cov: null
   };
 
   /* which market the visitor belongs to: cn / tw / ja / en / es */
@@ -88,6 +88,7 @@
       st.gcn = data.groupsCn || {};
       st.gzh = data.groupsZh || {};
       st.gja = data.groupsJa || {};
+      st.cov = (data.meta && data.meta.verifiedCoverage) || null;
       st.ready = true;
       buildChips();
       buildAreas();
@@ -95,6 +96,7 @@
       bind();
       if (st.picks) paintPicks();
       el.sort.value = st.sort;
+      paintCoverage();
       H.money($('#moneyHost'), 'nearby', ['map', 'kit']);
       H.gate($('#moneyHost'), $('#ctaSentinel'), [el.locate, el.areaBtn, el.q, el.city, el.area, el.sort, el.saved, el.list]);
       render();
@@ -492,6 +494,7 @@
     paintLocate();
     paintSaved();
     paintMsg();
+    paintCoverage();
     if (st.picks) paintPicks();
     if (!st.ready) return;
     buildChips();
@@ -499,6 +502,25 @@
     el.sort.value = st.sort;
     render();
     H.money($('#moneyHost'), 'nearby', ['map', 'kit']);
+  }
+
+  /* ---------- verification coverage: the sub line reads from the data ----------
+     spots.json carries meta.verifiedCoverage (how many of the 109 were re-checked that
+     morning and which pins are on the weekly pass). The header sentence is written from
+     that record instead of a hand-typed count, so the page cannot say 103 while the
+     cards say something else. Called after the data loads and after each language
+     change, because a language change rewrites the whole sub line from nb.sub. */
+  function paintCoverage() {
+    var c = st.cov;
+    if (!c) return;
+    var d = $('#covDate'), n = $('#covNote');
+    if (d && c.checkedDate) d.textContent = c.checkedDate;
+    if (n) {
+      var w = (c.weekly && c.weekly.count) || 0;
+      n.textContent = (w > 0)
+        ? T('nb.cov', { c: c.checked, t: c.total, w: w })
+        : T('nb.covAll', { c: c.checked, t: c.total });
+    }
   }
 
   /* ---------- render ---------- */
