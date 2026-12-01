@@ -84,7 +84,7 @@
   loadPicks();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
-  fetch(DATA + 'spots.json?v=20261202a')
+  fetch(DATA + 'spots.json?v=20261202c')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       st.all = data.spots || [];
@@ -117,7 +117,7 @@
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
-    fetch(DATA + 'regional-picks.json?v=20261202a')
+    fetch(DATA + 'regional-picks.json?v=20261202c')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.picks = d && d.markets ? d.markets : null;
