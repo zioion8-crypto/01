@@ -11,17 +11,29 @@
   var st = {
     all: [], groups: {}, gcn: {}, gzh: {}, favs: {},
     city: '', grp: '', cat: '', q: '',
-    sort: 'area', savedOnly: false, shown: 12,
+    sort: 'market', savedOnly: false, shown: 12,
     dist: null, ready: false, located: false,
+    picks: null, market: null, pickIdx: {}, pickBy: {}, pickOpen: false,
     msg: null
   };
+
+  /* which market the visitor belongs to: cn / tw / ja / en / es */
+  function marketKey() {
+    var l = H.lang();
+    if (l === 'zh') return 'tw';
+    if (l === 'cn' || l === 'ja' || l === 'es') return l;
+    return 'en';
+  }
 
   var el = {
     list: $('#list'), count: $('#count'), sorted: $('#sorted'), empty: $('#empty'),
     more: $('#btnMore'), q: $('#q'), chips: $('#catChips'), city: $('#selCity'),
     area: $('#selArea'), sort: $('#selSort'), saved: $('#btnSaved'), clear: $('#btnClear'),
     locate: $('#btnLocate'), areaBtn: $('#btnArea'),
-    msgOk: $('#msgOk'), msgWarn: $('#msgWarn'), msgInfo: $('#msgInfo')
+    msgOk: $('#msgOk'), msgWarn: $('#msgWarn'), msgInfo: $('#msgInfo'),
+    picks: $('#picks'), pkKicker: $('#pkKicker'), pkH: $('#picksH'), pkLede: $('#pkLede'),
+    pkSrc: $('#pkSrc'), pkList: $('#pkList'), pkMore: $('#pkMore'), pkLegend: $('#pkLegend'),
+    pkFoot: $('#pkFoot'), optMarket: $('#optMarket')
   };
 
   function T(k, v) { return H.t(k, v); }
@@ -55,6 +67,7 @@
   loadFavs();
   H.onLangChange = onLangChange;
   paintLocate();
+  loadPicks();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
   fetch('../data/spots.json?v=20261124c')
@@ -69,6 +82,8 @@
       buildAreas();
       restoreFilters();
       bind();
+      if (st.picks) paintPicks();
+      el.sort.value = st.sort;
       H.money($('#moneyHost'), 'nearby', ['map', 'kit']);
       H.gate($('#moneyHost'), $('#ctaSentinel'), [el.locate, el.areaBtn, el.q, el.city, el.area, el.sort, el.saved, el.list]);
       render();
@@ -76,6 +91,80 @@
     .catch(function (e) {
       el.list.innerHTML = '<li class="empty">' + H.esc(e.message) + ' — <a href="https://koreatravelbible.com/free/">free sample</a></li>';
     });
+
+  /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
+  function loadPicks() {
+    fetch('../data/regional-picks.json?v=20261201a')
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) {
+        st.picks = d && d.markets ? d.markets : null;
+        paintPicks();
+        if (st.ready) render();
+      })
+      .catch(function () {
+        /* no picks file: the page still works, and the sort falls back to city & area */
+        st.picks = null;
+        if (st.sort === 'market') st.sort = 'area';
+        if (el.optMarket) el.optMarket.hidden = true;
+        el.picks.hidden = true;
+        if (st.ready) render();
+      });
+  }
+
+  function paintPicks() {
+    var m = st.picks && st.picks[marketKey()];
+    st.market = m || null;
+    st.pickBy = {};
+    st.pickIdx = {};
+    if (!m || !m.picks || !m.picks.length) {
+      el.picks.hidden = true;
+      if (el.optMarket) el.optMarket.hidden = true;
+      if (st.sort === 'market') st.sort = 'area';
+      return;
+    }
+    m.picks.forEach(function (p, i) { st.pickBy[p.no] = p.kind; st.pickIdx[p.no] = i; });
+    el.pkKicker.textContent = m.kicker || '';
+    el.pkH.textContent = m.h2 || '';
+    el.pkLede.textContent = m.lede || '';
+    el.pkSrc.textContent = m.srcLine || '';
+    el.pkLegend.textContent = m.legend || '';
+    el.pkFoot.textContent = m.foot || '';
+    paintPickList();
+    if (el.optMarket) {
+      el.optMarket.hidden = false;
+      el.optMarket.textContent = m.sortLabel || '';
+    }
+    el.picks.hidden = false;
+  }
+
+  var PK_SHOW = 3;
+  function paintPickList() {
+    var m = st.market;
+    if (!m) { el.pkList.innerHTML = ''; return; }
+    var items = st.pickOpen ? m.picks : m.picks.slice(0, PK_SHOW);
+    el.pkList.innerHTML = items.map(function (p) {
+      var s = byNo(p.no);
+      if (!s) return '';
+      var local = p.kind === 'l';
+      return '<li class="pk ' + (local ? 'local' : 'comm') + '">' +
+        '<span class="pk-b">' + H.esc(local ? m.badgeL : m.badgeC) + '</span>' +
+        '<h3><a href="' + H.esc(s.google) + '" target="_blank" rel="noopener">' + H.esc(nameOf(s)) + '</a> ' +
+        '<span class="pk-kr" lang="ko">' + H.esc(s.kr) + '</span></h3>' +
+        '<p class="pk-why">' + H.esc(p.why) + '</p></li>';
+    }).join('');
+    var left = m.picks.length - PK_SHOW;
+    el.pkMore.hidden = left <= 0;
+    if (left > 0) {
+      el.pkMore.textContent = st.pickOpen ? (m.showLess || 'Show less')
+        : (m.showAll || 'Show {n} more').replace('{n}', left);
+      el.pkMore.setAttribute('aria-expanded', st.pickOpen ? 'true' : 'false');
+    }
+  }
+
+  function byNo(no) {
+    for (var i = 0; i < st.all.length; i++) { if (st.all[i].no === no) return st.all[i]; }
+    return null;
+  }
 
   /* ---------- favourites (ids only) ---------- */
   function loadFavs() {
@@ -203,6 +292,10 @@
     });
 
     el.more.addEventListener('click', function () { st.shown += 12; render(); });
+    if (el.pkMore) el.pkMore.addEventListener('click', function () {
+      st.pickOpen = !st.pickOpen;
+      paintPickList();
+    });
     el.locate.addEventListener('click', locate);
     el.areaBtn.addEventListener('click', function () {
       el.city.focus();
@@ -303,9 +396,11 @@
     paintLocate();
     paintSaved();
     paintMsg();
+    if (st.picks) paintPicks();
     if (!st.ready) return;
     buildChips();
     buildAreas();
+    el.sort.value = st.sort;
     render();
     H.money($('#moneyHost'), 'nearby', ['map', 'kit']);
   }
@@ -329,6 +424,14 @@
 
     if (st.sort === 'near' && st.dist) {
       rows.sort(function (a, b) { return st.dist[a.no] - st.dist[b.no]; });
+    } else if (st.sort === 'market' && st.market) {
+      /* this market's mixed picks first (in pick order), then everything else by city & area */
+      rows.sort(function (a, b) {
+        var ia = st.pickIdx.hasOwnProperty(a.no) ? st.pickIdx[a.no] : 9999;
+        var ib = st.pickIdx.hasOwnProperty(b.no) ? st.pickIdx[b.no] : 9999;
+        if (ia !== ib) return ia - ib;
+        return (CITYORDER[a.city] - CITYORDER[b.city]) || a.grp.localeCompare(b.grp) || a.en.localeCompare(b.en);
+      });
     } else if (st.sort === 'az') {
       var loc = chinese() === 'cn' ? 'zh-Hans' : (chinese() === 'zh' ? 'zh-Hant' : 'en');
       rows.sort(function (a, b) { return nameOf(a).localeCompare(nameOf(b), loc); });
@@ -340,7 +443,15 @@
 
     el.count.innerHTML = T(rows.length === 1 ? 'nb.countOne' : 'nb.count', { n: rows.length }) +
       (rows.length !== st.all.length ? T('nb.countOf', { t: st.all.length }) : '');
-    el.sorted.textContent = st.sort === 'near' ? T('nb.sortedNear') : (st.sort === 'az' ? T('nb.sortedAz') : T('nb.sortedArea'));
+    el.sorted.textContent = st.sort === 'near' ? T('nb.sortedNear')
+      : (st.sort === 'az' ? T('nb.sortedAz')
+      : (st.sort === 'market' && st.market ? (st.market.sortLabel || T('nb.sortedArea')) : T('nb.sortedArea')));
+
+    /* the pick block is a recommendation, not a filter result: hide it while a filter is on */
+    if (el.picks) {
+      var filtering = !!(st.city || st.grp || st.cat || st.q || st.savedOnly);
+      el.picks.hidden = !st.market || filtering;
+    }
 
     el.list.innerHTML = rows.slice(0, st.shown).map(card).join('');
     el.empty.hidden = rows.length !== 0;
@@ -353,9 +464,16 @@
 
   function card(s) {
     var d = st.dist && st.dist[s.no];
+    var pk = st.pickBy[s.no];
+    var pkTag = '';
+    if (pk && st.market) {
+      pkTag = '<span class="pk-flag ' + (pk === 'l' ? 'local' : 'comm') + '">' +
+        H.esc(pk === 'l' ? st.market.badgeL : st.market.badgeC) + '</span>';
+    }
     return '<li class="spot">' +
       '<div class="top">' +
       '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
+      pkTag +
       (d != null ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
       '<button class="fav" type="button" data-no="' + s.no + '" aria-pressed="' + (st.favs[s.no] ? 'true' : 'false') +
       '" aria-label="' + H.esc(T('nb.save', { name: nameOf(s) })) + '">★</button>' +

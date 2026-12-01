@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "title": "KTB Hub nearby — per-market mixed picks (self-market community picks + Korean local picks)",
+    "built": "2026-12-01",
+    "source": "global/strategy/expert-intersection/courses_v6_mixed.csv (stops verified 2026-11-20/24) + courses_v6_mixed.md (2026-11-20) + hub/data/spots.json",
+    "rule": "GUIDE_CONSENSUS = the place is named by 2+ sources in that market and passed a Korean local check. LOCAL_PICK = a place Koreans go that the market sources do not list; it never gets a 'N sources' number.",
+    "renewal": "Seasonal. Picks are renewed once a quarter (Mar / Jun / Sep / Dec). Between renewals only hours / closed-day changes on the 109 places are re-checked daily.",
+    "renewalNext": "2027-03",
+    "note": "The Spanish course also lists Jogyesa and Changdeokgung, which are outside the 109 checked places (hours unverified), so they are not shown here."
+  },
+  "markets": {
+    "cn": {
+      "tag": "CN · 简体",
+      "kicker": "中国游客先看这里",
+      "h2": "经典路线 ＋ 首尔人私藏",
+      "lede": "左边是中文旅行记里 3 篇共同收录的经典路线，右边是韩国人平时真的会去的店。一半一半，才不会只剩景点，也不会全是听都没听过的小店。",
+      "srcLine": "知乎专栏「首大国际返点」 · 去哪儿「旅行算法师」 · 去哪儿「爱旅行的萌卿酱」 → 中文旅行记 3 篇共同收录 ＋ 韩国当地验证",
+      "badgeC": "中文旅行记 3 篇",
+      "badgeL": "🔥 首尔人私藏",
+      "legend": "🔥 首尔人私藏 ＝ Korean Local Pick：韩国人平时去的地方，中文旅行记里没有收录。",
+      "sortLabel": "中国游客推荐先看",
+      "showAll": "再看 {n} 处",
+      "showLess": "收起",
+      "picks": [
+        {
+          "no": 14,
+          "kind": "c",
+          "why": "09:00–18:00 · 周二休 · 3,000韩元（穿韩服免费）· 中文旅行记 3 篇的第 1 站"
+        },
+        {
+          "no": 6,
+          "kind": "l",
+          "why": "小巷里 20 席左右的小院，17 点后点灯才是本来的样子；从北村下来顺路，中文旅行记里没有"
+        },
+        {
+          "no": 12,
+          "kind": "c",
+          "why": "10:00–17:00 · 免费 · 居民区，请安静；10–16 点旅游大巴最多"
+        },
+        {
+          "no": 44,
+          "kind": "l",
+          "why": "06:00–21:00 · 雪浓汤 12,000韩元 · 只有一种菜单的 06 点老店，上班前韩国人来喝汤；就在明洞旁边"
+        },
+        {
+          "no": 9,
+          "kind": "c",
+          "why": "24 小时街道 · Olive Young 明洞Town 10:00–22:30 · 即时退税 15,000韩元起"
+        },
+        {
+          "no": 16,
+          "kind": "c",
+          "why": "10:00–22:30（周末 23:00）· 观景台收费，爱情锁露台免费 · 日落时段去"
+        },
+        {
+          "no": 13,
+          "kind": "c",
+          "why": "10:00–20:00 · 外观和广场免费 · 夜市以周末为主"
+        }
+      ],
+      "foot": "来源：courses_v6_mixed.csv（各站验证 2026-11-20·24）· 这份推荐每季换一次（3·6·9·12 月），营业时间和休息日每天再确认。"
+    },
+    "tw": {
+      "tag": "TW · 繁體",
+      "kicker": "台灣·香港旅客先看這裡",
+      "h2": "經典路線 ＋ 韓國人私藏",
+      "lede": "左邊是中文來源共同收錄的經典路線，右邊是韓國人平常真的會去的地方。各取一半，不會只剩觀光景點，也不會全是聽都沒聽過的店。",
+      "srcLine": "Alina 愛琳娜 · MoneyHero Hong Kong → 中文來源 2 處共同收錄 ＋ 韓國當地驗證",
+      "badgeC": "中文來源 2 處",
+      "badgeL": "🔥 韓國人私藏",
+      "legend": "🔥 韓國人私藏 ＝ Korean Local Pick：韓國人平常去的地方，中文來源裡沒有收錄。",
+      "sortLabel": "台灣·香港旅客推薦先看",
+      "showAll": "再看 {n} 處",
+      "showLess": "收起",
+      "picks": [
+        {
+          "no": 14,
+          "kind": "c",
+          "why": "09:30 出發 · 09:00–18:00 · 週二休 · 3,000韓元（穿韓服免費）"
+        },
+        {
+          "no": 62,
+          "kind": "l",
+          "why": "銅錢 10 枚 5,000韓元 · 便當咖啡 11:00–15:00（週末 16:00）· 銅錢 15:00 停售；週二休市說法不一，確認前避開週二"
+        },
+        {
+          "no": 12,
+          "kind": "c",
+          "why": "10:00–17:00 · 免費 · 住宅區請輕聲 · 從景福宮步行 20 分"
+        },
+        {
+          "no": 43,
+          "kind": "l",
+          "why": "24 小時開放 · 免費 · 橋下 5 公尺的水道，21 點後鐘路一段最安靜；從北村搭公車 2 站"
+        },
+        {
+          "no": 16,
+          "kind": "c",
+          "why": "18:30 日落·夜景 · 10:00–22:30（週末 23:00）· 觀景台收費，愛情鎖露台免費"
+        }
+      ],
+      "foot": "來源：courses_v6_mixed.csv（各站驗證 2026-11-20·24）· 這份推薦每季換一次（3·6·9·12 月），營業時間與公休每天再確認。"
+    },
+    "ja": {
+      "tag": "JA · 日本語",
+      "kicker": "日本人旅行者はここから",
+      "h2": "定番ルート ＋ ソウルっ子の本命",
+      "lede": "左は日本語ソース 2 件が共通で挙げた定番ルート、右は韓国人が普段行く店。半々に混ぜて、観光地だけ／名前も知らない店だけにならないようにしています。",
+      "srcLine": "Veltra 日本語ガイド · OnTrip JAL 編集部 → 日本語ソース 2 件が共通で掲載 ＋ 韓国現地検証",
+      "badgeC": "日本語ソース 2 件",
+      "badgeL": "🔥 ソウルっ子の本命",
+      "legend": "🔥 ソウルっ子の本命 ＝ Korean Local Pick：韓国人が普段行く場所で、日本語ソースには載っていない店。",
+      "sortLabel": "日本人旅行者の定番から",
+      "showAll": "あと {n} か所を見る",
+      "showLess": "閉じる",
+      "picks": [
+        {
+          "no": 14,
+          "kind": "c",
+          "why": "09:00–18:00 · 火曜休 · 3,000ウォン（韓服着用は無料）· 日本語ソースの定番ルート 1 番目"
+        },
+        {
+          "no": 69,
+          "kind": "l",
+          "why": "07:00–22:00 · 09 時前が待ち時間最短 · 韓屋の庭をそのまま使ったカフェ、パンはトレーで先に取って一度会計"
+        },
+        {
+          "no": 12,
+          "kind": "c",
+          "why": "10:00–17:00 · 無料 · 住宅地なので静かに · 景福宮から徒歩 12 分"
+        },
+        {
+          "no": 37,
+          "kind": "l",
+          "why": "18 時から · ノガリ 2,000ウォン・生ビール 5,000ウォン · テント席、会計は出る時にカウンターで"
+        },
+        {
+          "no": 9,
+          "kind": "c",
+          "why": "24 時間の通り · Olive Young 明洞タウン 10:00–22:30 · 免税即時還付 15,000ウォンから"
+        },
+        {
+          "no": 16,
+          "kind": "c",
+          "why": "17:30 日没 · 10:00–22:30（土日 23:00）· 展望台は有料、ラブレターのテラスは無料"
+        }
+      ],
+      "foot": "出典：courses_v6_mixed.csv（各スポット検証 2026-11-20・24）· このおすすめは季節ごと（3・6・9・12 月）に入れ替え、営業時間・定休日は毎日確認しています。"
+    },
+    "en": {
+      "tag": "EN · English",
+      "kicker": "Where your guidebook starts",
+      "h2": "The printed route ＋ where Seoul actually eats",
+      "lede": "Left: the route 2 English sources both print. Right: places Koreans go that those guides never list. Half and half, so you get neither a pure landmark crawl nor a list of names you cannot place.",
+      "srcLine": "Tara O'Reilly「One Day In Seoul Itinerary」 · Away to the City「3 Days in Seoul」 → 2 English sources ＋ a Korean local check",
+      "badgeC": "2 English sources",
+      "badgeL": "🔥 Seoul local pick",
+      "legend": "🔥 Seoul local pick ＝ Korean Local Pick: a place Koreans go that the English guides do not list.",
+      "sortLabel": "Guide route first",
+      "showAll": "Show {n} more",
+      "showLess": "Show less",
+      "picks": [
+        {
+          "no": 14,
+          "kind": "c",
+          "why": "09:00–18:00 · closed Tue · ₩3,000 (free in hanbok) · stop 1 of the printed route"
+        },
+        {
+          "no": 65,
+          "kind": "l",
+          "why": "10:30–21:00 · cold buckwheat noodles ₩12,000 · no reservations since 1954, write your name and wait; office workers come at 11:00 or 14:00"
+        },
+        {
+          "no": 12,
+          "kind": "c",
+          "why": "10:00–17:00 · free · residential lanes, quiet please · 12 min on foot from the palace"
+        },
+        {
+          "no": 67,
+          "kind": "l",
+          "why": "09:20–17:40 (Sat–Sun 09:00–18:30) · closed Tue · ₩1,000 · Mon/Thu/Fri guided tour only, last English tour 16:00"
+        },
+        {
+          "no": 68,
+          "kind": "c",
+          "why": "10:30–20:30 · free entry · the Insadong courtyard the guides end the walk with"
+        }
+      ],
+      "foot": "Source: courses_v6_mixed.csv (stops verified 2026-11-20/24). These picks change once a season (Mar · Jun · Sep · Dec); hours and closed days are re-checked every day."
+    },
+    "es": {
+      "tag": "ES · Español",
+      "kicker": "Empieza aquí",
+      "h2": "La ruta de las guías ＋ donde come Seúl",
+      "lede": "Izquierda: la ruta que recogen las 2 fuentes en español. Derecha: sitios a los que va la gente de Seúl y que esas guías no listan. Mitad y mitad, para no acabar solo en monumentos ni solo en nombres que no suenan a nada.",
+      "srcLine": "Dos Viajeros Viajando · Way Away → 2 fuentes en español ＋ verificación local coreana",
+      "badgeC": "2 fuentes en español",
+      "badgeL": "🔥 Local de Seúl",
+      "legend": "🔥 Local de Seúl ＝ Korean Local Pick: un sitio de coreanos que no aparece en las guías en español.",
+      "sortLabel": "Primero la ruta de las guías",
+      "showAll": "Ver {n} más",
+      "showLess": "Ver menos",
+      "picks": [
+        {
+          "no": 68,
+          "kind": "c",
+          "why": "10:30–20:30 · entrada gratis · Ssamzigil, el patio de Insadong del que hablan las guías"
+        },
+        {
+          "no": 81,
+          "kind": "l",
+          "why": "10:00–18:00 (mié y sáb hasta 21:00) · patio y tienda gratis, las exposiciones se pagan aparte"
+        },
+        {
+          "no": 12,
+          "kind": "c",
+          "why": "10:00–17:00 · gratis · barrio residencial, silencio · a 13 min a pie"
+        },
+        {
+          "no": 63,
+          "kind": "l",
+          "why": "12:00–21:00 · entrada gratis, solo se paga la bebida · librería de 1951, se entra descalzo y en silencio"
+        },
+        {
+          "no": 14,
+          "kind": "c",
+          "why": "09:00–18:00 · cerrado los martes · 3.000 wones (gratis con hanbok) · última parada de la ruta"
+        }
+      ],
+      "foot": "Fuente: courses_v6_mixed.csv (paradas verificadas el 2026-11-20/24). Esta selección cambia una vez por temporada (mar · jun · sep · dic); horarios y cierres se revisan a diario."
+    }
+  }
+}
