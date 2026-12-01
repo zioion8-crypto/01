@@ -1,4 +1,4 @@
-/* KTB — "add to home screen" pill under the hero.
+/* KTB — "add to home screen" pill at the top of the first screen.
  *
  * One button, three behaviours:
  *   - Chromium with a captured beforeinstallprompt → the system install sheet.
@@ -79,16 +79,18 @@
     }
   }
 
-  /* Under the hero, above the free-guide card. The hub and the ja/tw pages
-     carry #ktb-top-actions; /en/, /cn/ and /es/ do not, so there the pill goes
-     straight after the page header. */
+  /* First screen, directly above the three free tools ("Start here · three free
+     tools" / "1·2·3 도구"). The hub keeps the tools inside <main>, so the pill
+     opens main; /en/, /cn/, /ja/, /tw/ and /es/ have no <main> and the tools sit
+     right under the page header, so there the pill goes after the header. */
   function place() {
-    var top = document.querySelector('#ktb-top-actions');
-    if (top && top.parentNode) { top.parentNode.insertBefore(box, top); return; }
+    var lead = document.querySelector('.fs-lead');
+    if (lead && lead.parentNode) { lead.parentNode.insertBefore(box, lead); return; }
+    var main = document.querySelector('main');
+    if (main) { main.insertBefore(box, main.firstChild); return; }
     var hero = document.querySelector('header');
     if (hero && hero.parentNode) { hero.parentNode.insertBefore(box, hero.nextSibling); return; }
-    var host = document.querySelector('main') || document.body;
-    host.insertBefore(box, host.firstChild);
+    if (document.body) document.body.insertBefore(box, document.body.firstChild);
   }
 
   function build() {
