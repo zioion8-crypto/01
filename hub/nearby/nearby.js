@@ -93,8 +93,13 @@
       H.gate($('#moneyHost'), $('#ctaSentinel'), [el.locate, el.areaBtn, el.q, el.city, el.area, el.sort, el.saved, el.list]);
       render();
     })
-    .catch(function (e) {
-      el.list.innerHTML = '<li class="empty">' + H.esc(e.message) + ' — <a href="https://koreatravelbible.com/free/">free sample</a></li>';
+    .catch(function () {
+      /* The data file did not arrive (a blocked request, an offline moment, an in-app
+         browser that stops async loading). Never show the raw error: say what happened
+         and point at the free sample, which carries the same kind of places. */
+      el.list.innerHTML = '<li class="empty">' + H.t('nb.loadFail') + '</li>';
+      if (el.count) el.count.textContent = '';
+      if (el.more) el.more.hidden = true;
     });
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */

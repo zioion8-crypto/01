@@ -37,7 +37,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="hub/hub.css?v=20261130c">
+<link rel="stylesheet" href="hub/hub.css?v=20261201a">
 <link rel="stylesheet" href="/assets/ktb-deepdive.css?v=20261130a">
 <script type="application/ld+json">
 {
@@ -110,6 +110,56 @@
 @media(max-width:360px){.ktb-affiliate-actions{grid-template-columns:1fr}.ktb-affiliate-link{min-height:42px}}
 </style>
 
+<style id="ktb-firstscreen-css">
+/* KTB first screen (2026-12-01): hero -> three free tools -> two free rows -> three
+   partner links -> two folded sections. Everything here is 390px first. */
+header.top{padding-bottom:18px;margin-bottom:14px}
+.wrap>.hub-grid{margin:0 0 14px}
+.fs-lead{margin:0 0 8px;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#a9512c}
+.ktb-free-rows{display:grid;gap:0;background:#fff;border:1px solid #e6ded2;border-left:5px solid #3f6b55;border-radius:14px;padding:4px 12px;box-shadow:0 2px 10px rgba(43,38,32,.05)}
+.kfr{display:flex;align-items:center;gap:10px;min-height:52px;padding:9px 2px;text-decoration:none;color:#2b2620;border-top:1px solid #f2eade;-webkit-tap-highlight-color:transparent}
+.kfr:first-child{border-top:0}
+.kfr:active{background:#fbf7f1}
+.kfr-ic{flex:0 0 auto;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:#fdeee1;border:1px solid #f6ddc7;font-size:17px;line-height:1}
+.kfr-tx{flex:1 1 auto;min-width:0}
+.kfr-tx b{display:block;font-size:14.4px;font-weight:800;line-height:1.3}
+.kfr-tx small{display:block;margin-top:2px;font-size:12.1px;line-height:1.4;color:#5c5348}
+.kfr-go{flex:0 0 auto;font-size:16px;font-weight:800;color:#3f6b55}
+
+.ktb-partners{background:#fffaf2;border:1px solid #ead8bb;border-radius:14px;padding:13px 13px 12px;box-shadow:0 2px 10px rgba(43,38,32,.05)}
+.ktb-partners .kp-t{margin:0!important;border:0!important;padding:0!important;font-size:16.5px!important;line-height:1.35!important;color:#2b2620;letter-spacing:-.01em}
+.kp-sub{margin:4px 0 0;font-size:12.3px;line-height:1.45;color:#5c5348}
+.kp-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px}
+.kp-list li{min-width:0}
+.kpi{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 11px;border:1px solid #eadfcf;border-radius:11px;background:#fff;text-decoration:none;color:#2b2620;-webkit-tap-highlight-color:transparent}
+.kpi:active{background:#fdf7ee}
+.kpi-ic{flex:0 0 auto;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:9px;background:#f7f1e6;font-size:16px;line-height:1}
+.kpi-tx{flex:1 1 auto;min-width:0}
+.kpi-tx b{display:block;font-size:13.9px;font-weight:800;line-height:1.3}
+.kpi-tx small{display:block;margin-top:1px;font-size:11.9px;line-height:1.35;color:#5c5348}
+.kpi-go{flex:0 0 auto;color:#3f6b55;font-weight:800;font-size:13px}
+.kp-note{margin:9px 0 0;font-size:11.3px;line-height:1.45;color:#6b6257}
+
+.ktb-fold{border:1px solid #e6ded2;border-radius:16px;background:#fff;box-shadow:0 2px 10px rgba(43,38,32,.05);overflow:hidden}
+.ktb-fold>summary{display:flex;align-items:center;gap:11px;padding:13px 13px;min-height:62px;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.ktb-fold>summary::-webkit-details-marker{display:none}
+.ktb-fold>summary::marker{content:''}
+.ktb-fold>summary:active{background:#fbf7f1}
+.kf-ic{flex:0 0 auto;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border-radius:11px;background:#eef4ec;border:1px solid #dbe8db;font-size:18px;line-height:1}
+.kf-tx{flex:1 1 auto;min-width:0}
+.kf-tx b{display:block;font-size:14.6px;font-weight:800;line-height:1.3;color:#2b2620;letter-spacing:-.005em}
+.kf-tx small{display:block;margin-top:3px;font-size:12.1px;line-height:1.4;color:#5c5348}
+.kf-x{flex:0 0 auto;width:26px;text-align:center;font-size:19px;font-weight:700;color:#3f6b55;line-height:1;transition:transform .16s ease}
+.ktb-fold[open]>summary{border-bottom:1px solid #f0e6d9;background:#fffdf9}
+.ktb-fold[open] .kf-x{transform:rotate(45deg)}
+.ktb-fold>.ktb-tp,.ktb-fold>.ktb-dd{margin:12px;box-shadow:none}
+.ktb-fold.ktb-shots>.shots{margin:12px}
+@media(max-width:360px){.kf-tx b{font-size:13.9px}.kpi-tx b{font-size:13.3px}}
+@media(max-width:420px){.wrap>.hub-grid a.tile{min-height:142px;padding:14px}
+  .wrap>.hub-grid a.tile.wide{min-height:126px}
+  .wrap>.hub-grid .tile .ico{width:42px;height:42px;font-size:24px}}
+</style>
+
 <link rel="stylesheet" href="/assets/ktb-free-affiliate.css">
 <link rel="stylesheet" href="/assets/ktb-trip-prep.css?v=20261130b">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261130c">
@@ -134,19 +184,91 @@
 </header>
 
 <main class="wrap">
-<div class="ktb-top-actions" id="ktb-top-actions">
-  <section class="ktb-free-entry" aria-label="Free one-page guide">
-    <p class="ktb-eyebrow">100% FREE · ONE-PAGE GUIDE · NO SIGN-UP</p>
-    <a class="ktb-free-button" href="/free/en-1pager.pdf" target="_blank" rel="noopener">Download the 100% free one-page guide (PDF)</a>
-    <p class="ktb-pending">Opens as a PDF on this site · no email, no sign-up.</p>
-    <p class="ktb-free-more"><a href="/free/">Also free: the 30-pin Seoul map</a></p>
-  </section>
-  
+
+  <!-- KTB-FIRSTSCREEN-V1 · the three free tools sit directly under the hero: they are
+       the reason the page exists. Everything else is a row, a fold or a link below. -->
+  <p class="fs-lead">Start here · three free tools · no sign-up</p>
+<nav class="hub-grid" id="free-tools" data-i18n-aria="c.toolsAria" aria-label="KTB Hub tools">
+    <a class="tile" href="hub/nearby/">
+      <span class="ico" aria-hidden="true">📍</span>
+      <span class="txt">
+        <span class="tt" data-i18n="home.t1">Find Nearby</span>
+        <span class="tk" data-i18n="home.t1k">주변 찾기</span>
+        <span class="td" data-i18n="home.t1d">109 checked places · filter by food, cafes, markets, area</span>
+      </span>
+      <span class="go" data-i18n="home.open">Open →</span>
+    </a>
+
+    <a class="tile" href="hub/around/">
+      <span class="ico" aria-hidden="true">🚇</span>
+      <span class="txt">
+        <span class="tt" data-i18n="home.t2">Get Around</span>
+        <span class="tk" data-i18n="home.t2k">이동하기</span>
+        <span class="td" data-i18n="home.t2d">Airport fares · point A to point B</span>
+      </span>
+      <span class="go" data-i18n="home.open">Open →</span>
+    </a>
+
+    <a class="tile wide" href="hub/speak/">
+      <span class="ico" aria-hidden="true">💬</span>
+      <span class="txt">
+        <span class="tt" data-i18n="home.t3">Speak &amp; Show</span>
+        <span class="tk" data-i18n="home.t3k">언어 도움</span>
+        <span class="td" data-i18n="home.t3d">Korean lines in big type — turn the screen around and let them read it</span>
+      </span>
+      <span class="go" data-i18n="home.open">Open →</span>
+    </a>
+  </nav>
+
+  <div class="ktb-top-actions" id="ktb-top-actions">
+
+    <!-- free files: one row each, nothing to unfold -->
+    <section class="ktb-free-rows" aria-label="Free downloads">
+      <a class="kfr" href="/free/en-1pager.pdf" target="_blank" rel="noopener">
+        <span class="kfr-ic" aria-hidden="true">📄</span>
+        <span class="kfr-tx"><b>Free one-page guide (PDF)</b><small>Transit · entry · tax refund · payment — no email, no sign-up</small></span>
+        <span class="kfr-go" aria-hidden="true">↓</span>
+      </a>
+      <a class="kfr" href="/free/">
+        <span class="kfr-ic" aria-hidden="true">🗺️</span>
+        <span class="kfr-tx"><b>Free 30-pin Seoul map</b><small>A sample of the 109 checked places · KML for your own map app</small></span>
+        <span class="kfr-go" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <!-- the three partner bookings that actually move a trip -->
+    <section class="ktb-partners" aria-labelledby="partnersT">
+      <h2 class="kp-t" id="partnersT">Three bookings that make the trip work</h2>
+      <p class="kp-sub">Buy them at home, walk through the airport and the first dinner without a queue.</p>
+      <ul class="kp-list">
+        <li><a class="kpi" href="https://www.klook.com/activity/109354/?aid=143459" target="_blank" rel="noopener sponsored">
+          <span class="kpi-ic" aria-hidden="true">📶</span>
+          <span class="kpi-tx"><b>Data / eSIM before you fly</b><small>from $1.59 · data only · Klook</small></span>
+          <span class="kpi-go" aria-hidden="true">↗</span></a></li>
+        <li><a class="kpi" href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener sponsored">
+          <span class="kpi-ic" aria-hidden="true">🚄</span>
+          <span class="kpi-tx"><b>Incheon → Seoul Station, 43 min</b><small>AREX express · from $8.65 · Klook</small></span>
+          <span class="kpi-go" aria-hidden="true">↗</span></a></li>
+        <li><a class="kpi" href="https://creatrip.com/en/spot/list?page=1&amp;category=352&amp;middleCategory=3081&amp;order=MOST_VIEWED_IN_A_MONTH&amp;direction=DESC&amp;utm_source=AFF-2yll1an&amp;aff_id=AFF-2yll1an" target="_blank" rel="noopener sponsored">
+          <span class="kpi-ic" aria-hidden="true">👘</span>
+          <span class="kpi-tx"><b>Hanbok, hair &amp; K-beauty</b><small>English booking, price known before you go · Creatrip</small></span>
+          <span class="kpi-go" aria-hidden="true">↗</span></a></li>
+      </ul>
+      <p class="kp-note">Partner links: we may earn a small commission, and you pay the same price as on the partner's own site.</p>
+    </section>
+
+    <!-- everything long, folded until asked for -->
+    <details class="ktb-fold" id="trip-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">✈️</span>
+        <span class="kf-tx"><b>Before the flight → the hour you land → your days in Seoul</b><small>Flights, hotels, AREX and the night buses, eSIM, T-money, food, the night view</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
 <!-- KTB-TRIP-MONEY:START -->
 <!-- KTB-TRIP-PREP:START -->
 <section class="ktb-tp" id="trip-prep" aria-labelledby="tripPrepTitle">
   <p class="ktb-tp-eyebrow">✈️ Your trip, in three moments · every tool here is free</p>
-  <h2 class="ktb-tp-t" id="tripPrepTitle">Before the flight, the hour you land, your days in Seoul</h2>
+  <h2 class="ktb-tp-t" id="tripPrepTitle">Nine picks, in the order you actually need them</h2>
   <p class="ktb-tp-s">You do not need the whole page at once. Moment 1 while you are still booking, moment 2 with your bag on the belt, moment 3 standing in a queue with your phone in one hand.</p>
   <p class="ktb-tp-aff">Partner links in this section: we may earn a small commission, and you pay the same price as on the partner's own site.</p>
 
@@ -218,23 +340,7 @@
             <a class="ktb-jn-b" href="/hub/nearby/?lang=en"><b class="ktb-jn-l">109 places near me, right now&nbsp;↗</b><span class="ktb-jn-v">free map tool · checked 2026-12-01</span></a>
             <a class="ktb-jn-b free" href="/free/en-1pager.pdf" target="_blank" rel="noopener"><b class="ktb-jn-l">The 1-page cheat sheet, free&nbsp;↗</b><span class="ktb-jn-v">transit · entry · tax refund · payment · PDF</span></a>
           </div>
-          <div class="ktb-jn-paidblk">
-            <p class="ktb-jn-paidhd">Paid downloads · real pages from the PDFs, not mockups</p>
-            <div class="ktb-jn-shots">
-              <figure><img src="/hub/img/prev-map.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 109-pin map pack"><figcaption>Map pack · page 3 · Seoul 66 / Busan 20 / Jeju 23</figcaption></figure>
-              <figure><img src="/hub/img/prev-guide.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 55-page Seoul guide"><figcaption>55-page guide · page 23, as sold</figcaption></figure>
-            </div>
-            <div class="ktb-jn-btns">
-              <a class="ktb-jn-b map" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>109 pins + offline KML for your map app<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$4.00 · code KTBWEEK20 in the link · Creem</span></a>
-              <a class="ktb-jn-b map2" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>55-page route + that map, one download<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$10.40 · code KTBWEEK20 in the link · Creem</span></a>
-            </div>
-            <ul class="ktb-jn-toc">
-              <li><b>72-hour plan</b> — the first three days, decided</li>
-              <li><b>T-money · Climate Card · WOWPASS</b> — which one is cheaper for your dates</li>
-              <li><b>A table without a Korean 010 number</b> — CatchTable and friends</li>
-            </ul>
-            <p class="ktb-jn-pay"><b>Paying:</b> card · Apple Pay · Google Pay · Alipay (Creem)<br>About ₩5,300 / ¥640 / NT$130 · charged in USD, tax included<br>Download link by email right after payment — no account</p>
-          </div>
+          <p class="ktb-jn-more"><b>Two paid downloads, both optional:</b> the 109-pin map pack <b>$4.00</b>, or the 55-page guide with the same map <b>$10.40</b> — <a href="#paid-packs">the real pages and the paying details</a>.</p>
           <p class="ktb-jn-fine">Those two prices already have the code applied: KTBWEEK20 is in the link, tax included, until Sun 6 Dec 2026, 09:00 KST. Digital download through Creem, no refund after download; without the code, $4.99 / $12.99.</p>
         </li>
         <li class="ktb-jn-card">
@@ -272,6 +378,14 @@
   </ol>
 </section>
 <!-- KTB-TRIP-PREP:END -->
+    </details>
+
+    <details class="ktb-fold" id="guides-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">📚</span>
+        <span class="kf-tx"><b>Six free guides: entry, transit, fares, ordering, places, Korea + Japan</b><small>Each opens its own page on this site · no sign-up, no app</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
 <!-- KTB-DEEPDIVE:START -->
 <section class="ktb-dd" id="deep-dive-guides" aria-labelledby="ddTitle">
   <p class="ktb-dd-eyebrow">Deep-Dive Guides</p>
@@ -288,41 +402,9 @@
   <p class="ktb-dd-note">The long-form English guide — airport rail, T-money vs the Climate Card, the tax-refund threshold, what to do when a card fails: <a href="/en/">Korea Travel &amp; Seoul Travel 2026 →</a></p>
 </section>
 <!-- KTB-DEEPDIVE:END -->
+    </details>
 
-</div>
-  
-
-  <nav class="hub-grid" id="free-tools" data-i18n-aria="c.toolsAria" aria-label="KTB Hub tools">
-    <a class="tile" href="hub/nearby/">
-      <span class="ico" aria-hidden="true">📍</span>
-      <span class="txt">
-        <span class="tt" data-i18n="home.t1">Find Nearby</span>
-        <span class="tk" data-i18n="home.t1k">주변 찾기</span>
-        <span class="td" data-i18n="home.t1d">109 checked places · filter by food, cafes, markets, area</span>
-      </span>
-      <span class="go" data-i18n="home.open">Open →</span>
-    </a>
-
-    <a class="tile" href="hub/around/">
-      <span class="ico" aria-hidden="true">🚇</span>
-      <span class="txt">
-        <span class="tt" data-i18n="home.t2">Get Around</span>
-        <span class="tk" data-i18n="home.t2k">이동하기</span>
-        <span class="td" data-i18n="home.t2d">Airport fares · point A to point B</span>
-      </span>
-      <span class="go" data-i18n="home.open">Open →</span>
-    </a>
-
-    <a class="tile wide" href="hub/speak/">
-      <span class="ico" aria-hidden="true">💬</span>
-      <span class="txt">
-        <span class="tt" data-i18n="home.t3">Speak &amp; Show</span>
-        <span class="tk" data-i18n="home.t3k">언어 도움</span>
-        <span class="td" data-i18n="home.t3d">Korean lines in big type — turn the screen around and let them read it</span>
-      </span>
-      <span class="go" data-i18n="home.open">Open →</span>
-    </a>
-  </nav>
+  </div>
 
   <!-- Location-safety note, filled by HUB.safety() in hub.js so / and /hub/nearby/ share one wording. -->
   <div id="locSafe"></div>
@@ -347,12 +429,18 @@
     </section>
   </noscript>
 
-  <section class="prev" aria-labelledby="prevTitle">
+  <section class="prev" id="paid-packs" aria-labelledby="prevTitle">
     <p class="prev-eyebrow" data-i18n="prev.eyebrow">What you get</p>
     <h2 id="prevTitle" data-i18n="prev.h2">The paid packs, opened up</h2>
     <p class="prev-sub" data-i18n="prev.sub">These are actual pages from the PDFs on sale — not mockups. The three tools above stay free, always.</p>
 
-    <div class="shots">
+    <details class="ktb-fold ktb-fold-lite ktb-shots">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">📄</span>
+        <span class="kf-tx"><b>See the actual pages inside the two PDFs</b><small>Page 3 of the map pack · page 23 of the guide — as sold, not mockups</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
+      <div class="shots">
       <figure class="shot">
         <img src="hub/img/prev-guide.jpg" width="640" height="800" decoding="async"
              data-i18n-alt="prev.altGuide" alt="A real page from the 55-page Seoul guide">
@@ -364,6 +452,7 @@
         <figcaption data-i18n="prev.capMap">109-pin map pack · page 3, as sold</figcaption>
       </figure>
     </div>
+    </details>
 
     <h3 data-i18n="up.h3">Two paid options · one-time payment</h3>
 
@@ -400,8 +489,23 @@
   </footer>
 </main>
 
-<script src="hub/lang.js?v=20261201a"></script>
-<script src="hub/hub.js?v=20261130c"></script>
+<script>/* KTB-FIRSTSCREEN-V1 — a link into a folded section (#trip-prep from the tab bar)
+   opens that fold before the browser scrolls, in every browser. */
+(function(){
+  function openHash(){
+    var h=location.hash; if(!h||h.length<2) return;
+    var el=document.getElementById(h.slice(1)); if(!el) return;
+    var n=el;
+    while(n){ if(n.tagName==='DETAILS'){ n.open=true; } n=n.parentElement; }
+    if(el.scrollIntoView){ try{ el.scrollIntoView(); }catch(e){} }
+  }
+  window.addEventListener('hashchange',openHash);
+  window.addEventListener('load',openHash);
+  if(location.hash) openHash();
+})();
+</script>
+<script src="hub/lang.js?v=20261201c"></script>
+<script src="hub/hub.js?v=20261201a"></script>
 <script src="/assets/ktb-pdf-track.js" defer></script>
 <script>/* KTB service worker: installable app + never a stale cache (see /sw.js) */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}

@@ -8,9 +8,12 @@
   var KEY_LANG = 'ktbhub.lang.v1';
 
   /* The two confirmed Creem products; each dynamic paid module stays after the free tool content. */
+  /* Prices verified on the Creem checkout on 2026-12-01: $4.99 -> $4.00 and
+     $12.99 -> $10.40 with KTBWEEK20 in the link (tax included, until 6 Dec 2026).
+     The list price is shown struck through, exactly as on the home page. */
   var PRODUCTS = {
-    map: { price: '$4.00', url: 'https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20' },
-    kit: { price: '$10.40', url: 'https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20' },
+    map: { price: '$4.00', was: '$4.99', url: 'https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20' },
+    kit: { price: '$10.40', was: '$12.99', url: 'https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20' },
   };
 
   var FREE = {
@@ -217,7 +220,7 @@
           '<div class="r1"><div>' +
           '<p class="nm">' + self.t('p.' + labelKey + '.name') + '</p>' +
           '<p class="ds">' + self.t('p.' + labelKey + '.sub') + '</p>' +
-          '</div><div class="pr"><span class="amt">' + p.price + '</span>' +
+          '</div><div class="pr">' + (p.was ? '<s class="was">' + p.was + '</s>' : '') + '<span class="amt">' + p.price + '</span>' +
           '<span class="tag">' + self.t('c.paidTag') + '</span></div></div>' +
           '<span class="go">' + self.t('c.buy') + '</span></a>';
       });
