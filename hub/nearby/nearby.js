@@ -2,6 +2,10 @@
 (function () {
   'use strict';
   var H = window.HUB, $ = H.qs;
+  /* The data files sit beside this script (hub/data/), whatever depth the page
+     serves from — /hub/nearby/ today, /hub/nearby/cn/ for the language entries. */
+  var SELF = (document.currentScript && document.currentScript.src) || '';
+  var DATA = /nearby\.js/.test(SELF) ? SELF.replace(/nearby\.js(\?.*)?$/, '../data/') : '../data/';
   var KEY_FAV = 'ktbhub.favs.v1';
   var KEY_FIL = 'ktbhub.filters.nearby.v1';
 
@@ -80,7 +84,7 @@
   loadPicks();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
-  fetch('../data/spots.json?v=20261201b')
+  fetch(DATA + 'spots.json?v=20261202a')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       st.all = data.spots || [];
@@ -105,6 +109,7 @@
       /* The data file did not arrive (a blocked request, an offline moment, an in-app
          browser that stops async loading). Never show the raw error: say what happened
          and point at the free sample, which carries the same kind of places. */
+      if (el.list && el.list.children.length) return;   /* prerendered cards stay readable */
       el.list.innerHTML = '<li class="empty">' + H.t('nb.loadFail') + '</li>';
       if (el.count) el.count.textContent = '';
       if (el.more) el.more.hidden = true;
@@ -112,7 +117,7 @@
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
-    fetch('../data/regional-picks.json?v=20261201d')
+    fetch(DATA + 'regional-picks.json?v=20261202a')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.picks = d && d.markets ? d.markets : null;
@@ -120,11 +125,13 @@
         if (st.ready) render();
       })
       .catch(function () {
-        /* no picks file: the page still works, and the sort falls back to city & area */
+        /* no picks file: the page still works, and the sort falls back to city & area.
+           A language entry (/hub/nearby/cn/) already carries this block in its HTML,
+           so it stays as it was prerendered instead of disappearing. */
         st.picks = null;
         if (st.sort === 'market') st.sort = 'area';
         if (el.optMarket) el.optMarket.hidden = true;
-        el.picks.hidden = true;
+        if (!el.stList || !el.stList.children.length) el.picks.hidden = true;
         if (st.ready) render();
       });
   }
@@ -569,7 +576,10 @@
     /* the pick block is a recommendation, not a filter result: hide it while a filter is on */
     if (el.picks) {
       var filtering = !!(st.city || st.grp || st.cat || st.q || st.savedOnly);
-      el.picks.hidden = !st.market || filtering;
+      /* a language entry keeps its prerendered cards even if the picks file is
+         the one request that failed; the base page has none to keep */
+      var keep = !!(el.stList && el.stList.children.length);
+      el.picks.hidden = filtering || (!st.market && !keep);
     }
 
     el.list.innerHTML = rows.slice(0, st.shown).map(card).join('');

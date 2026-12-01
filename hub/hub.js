@@ -148,6 +148,10 @@
         var a = links[i];
         var href = a.getAttribute('href');
         if (!href || href.charAt(0) === '#' || href.indexOf('//') > -1) continue;
+        /* a language-bar link already names its language in the path
+           (/hub/nearby/cn/), so ?lang= would only make a second URL */
+        if (a.getAttribute('data-nolang') !== null) continue;
+        if (a.closest && a.closest('[data-langbar]')) continue;
         var u;
         try { u = new URL(href, location.href); } catch (e) { continue; }
         if (u.origin !== location.origin) continue;
@@ -179,6 +183,27 @@
               (cur === 'en' && eds[e][0] === 'en' ? ' aria-current="page"' : '') + '>' + eds[e][2] + '</a>';
           }
           bars[i].innerHTML = html;
+          continue;
+        }
+        /* A screen that has its own address per language (/hub/nearby/) links to
+           the sibling paths instead of switching in place, so each language has
+           one indexable URL with its own canonical. */
+        if (bars[i].getAttribute('data-langbar-mode') === 'paths') {
+          var cur2 = this._lang;
+          var base = bars[i].getAttribute('data-path-base') || '/hub/nearby/';
+          var edsP = [
+            ['en', base, 'EN', 'en'],
+            ['ja', base + 'ja/', '日本語', 'ja'],
+            ['zh', base + 'tw/', '繁體', 'zh-Hant'],
+            ['cn', base + 'cn/', '简体', 'zh-Hans'],
+            ['es', base + 'es/', 'Español', 'es']
+          ];
+          var htmlP = '';
+          for (var ep = 0; ep < edsP.length; ep++) {
+            htmlP += '<a href="' + edsP[ep][1] + '" hreflang="' + edsP[ep][3] + '" lang="' + edsP[ep][3] + '"' +
+              (cur2 === edsP[ep][0] ? ' aria-current="page"' : '') + ' data-nolang>' + edsP[ep][2] + '</a>';
+          }
+          bars[i].innerHTML = htmlP;
           continue;
         }
         /* All five switch this screen in place. Español used to be a link to the
@@ -326,8 +351,17 @@
   /* Since 2026-11-30 the site root is the English hub and no longer switches
      language in place. Old inbound links (?lang=cn and friends, /hub/?lang=ja)
      are sent to the edition that now holds that language, so no arrival is lost. */
+  /* A language path (/hub/nearby/cn/) is one language only: the URL says which,
+     and the page around the app is prerendered in it, so the path wins over both
+     ?lang= and the language this browser picked earlier. */
+  var lock = document.documentElement.getAttribute('data-lang-lock');
   var fixed = document.documentElement.getAttribute('data-lang-fixed');
-  if (fixed) {
+  if (lock) {
+    var lk = lock.toLowerCase().replace(/_/g, '-');
+    if (lk === 'zh-hant' || lk === 'tw' || lk === 'zh') lk = 'zh';
+    if (lk === 'zh-hans' || lk === 'cn') lk = 'cn';
+    if (I18N[lk] || lk === 'es') { HUB._lang = lk; }
+  } else if (fixed) {
     var edition = { ja: '/ja/', zh: '/tw/', cn: '/cn/', es: '/es/' }[qp];
     if (edition) { location.replace(edition); return; }
     HUB._lang = fixed;
