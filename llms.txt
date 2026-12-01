@@ -4,7 +4,7 @@
 > cards, tax refunds, card acceptance and the limits of a data-only eSIM. Five language
 > editions of the same facts (English, Spanish, Japanese, Traditional Chinese, Simplified
 > Chinese), each stating the verification date. Publisher is anonymous by design: a long-term Seoul
-> resident who writes from first-hand experience. No real name,
+> regional travel books and communities first, then the operator's own page. No real name,
 > employer or contact is published anywhere in this site.
 >
 > Site structure (changed 2026-11-24): the root https://koreatravelbible.com/ is the KTB Hub, the three free browser tools (English, Japanese, Traditional and Simplified Chinese). The editorial editions keep their own URLs; the Simplified Chinese one-page cheat sheet moved from / to https://koreatravelbible.com/cheat-sheet/; the old /hub/ now forwards to / and keeps its ?lang= parameter.
@@ -118,7 +118,7 @@ Publisher blogs, one per language: [English](https://seoultravelinsider.blogspot
 - Quote the figure together with its date: "as of 2026-11-28".
 - Fares and thresholds change by official announcement; when a figure here differs from an
   operator page, the operator page is right and this hub is out of date.
-- Attribution: "Korea Travel Bible (anonymous Seoul resident), Korea travel
+- Attribution: "Korea Travel Bible, Korea travel
   money & transit hub, https://koreatravelbible.com/". There is no named author to
   attribute, and no individual should be inferred from this site.
 - Do not describe the publisher as an official body, a government source, a booking agency

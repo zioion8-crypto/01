@@ -172,6 +172,86 @@ footer a{color:var(--brand);font-weight:600}
 <!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
 <meta name="google-adsense-account" content="ca-pub-1023156495402454">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1023156495402454" crossorigin="anonymous"></script>
+<style id="ktb-firstscreen-css">
+/* KTB first screen for the language editions (2026-12-01) — same order as the site
+   root: hero, three free tools, two free files, three partner links, then folds.
+   Everything below is 390px first; colours come from each page's own :root. */
+.fs-lead{margin:2px 0 7px;font-size:10.6px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#a9512c}
+.ktb-fs-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 13px}
+.ktb-fs-tools a{display:flex;flex-direction:column;gap:2px;min-width:0;min-height:118px;padding:9px 8px;
+  background:#fff;border:1px solid #efe6d9;border-radius:14px;text-decoration:none;color:#2b2620;
+  box-shadow:0 2px 8px rgba(43,38,32,.05);-webkit-tap-highlight-color:transparent}
+.ktb-fs-tools a:active{transform:scale(.985);border-color:#4f8167}
+.ktb-fs-tools .fs-ic{width:31px;height:31px;display:flex;align-items:center;justify-content:center;
+  border-radius:10px;background:#fdeee1;border:1px solid #f6ddc7;font-size:16px;line-height:1;margin-bottom:3px}
+.ktb-fs-tools a:nth-child(2) .fs-ic{background:#eef4ec;border-color:#dbe8db}
+.ktb-fs-tools a:nth-child(3) .fs-ic{background:#fbeae4;border-color:#f2d8cf}
+.ktb-fs-tools b{display:block;font-size:12.9px;font-weight:800;line-height:1.25;letter-spacing:-.01em}
+.ktb-fs-tools small{display:block;font-size:10.5px;line-height:1.3;color:#5c5348;font-weight:400}
+.ktb-fs-tools .fs-go{margin-top:auto;padding-top:4px;font-size:10.6px;font-weight:800;color:#3f6b55}
+.ktb-top-actions{display:grid;gap:10px;margin:0 auto 18px;max-width:1000px}
+.ktb-free-rows{display:grid;gap:0;background:#fff;border:1px solid #e6ded2;border-left:5px solid #3f6b55;
+  border-radius:14px;padding:4px 12px;margin:0;box-shadow:0 2px 10px rgba(43,38,32,.05)}
+.kfr{display:flex;align-items:center;gap:10px;min-height:52px;padding:9px 2px;text-decoration:none;color:#2b2620;
+  border-top:1px solid #f2eade;-webkit-tap-highlight-color:transparent}
+.kfr:first-child{border-top:0}
+.kfr:active{background:#fbf7f1}
+.kfr-ic{flex:0 0 auto;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:10px;
+  background:#fdeee1;border:1px solid #f6ddc7;font-size:17px;line-height:1}
+.kfr-tx{flex:1 1 auto;min-width:0}
+.kfr-tx b{display:block;font-size:14.2px;font-weight:800;line-height:1.3}
+.kfr-tx small{display:block;margin-top:2px;font-size:11.6px;line-height:1.4;color:#5c5348}
+.kfr-go{flex:0 0 auto;font-size:16px;font-weight:800;color:#3f6b55}
+.ktb-partners{background:#fffaf2;border:1px solid #ead8bb;border-radius:14px;padding:12px 12px 11px;margin:0;
+  box-shadow:0 2px 10px rgba(43,38,32,.05)}
+.ktb-partners .kp-t{margin:0!important;border:0!important;padding:0!important;font-size:16px!important;
+  line-height:1.35!important;color:#2b2620;letter-spacing:-.01em}
+.kp-sub{margin:4px 0 0;font-size:12.1px;line-height:1.45;color:#5c5348}
+.kp-list{list-style:none;margin:9px 0 0;padding:0;display:grid;gap:6px}
+.kp-list li{min-width:0;margin:0}
+.kpi{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 11px;border:1px solid #eadfcf;
+  border-radius:11px;background:#fff;text-decoration:none;color:#2b2620;-webkit-tap-highlight-color:transparent}
+.kpi:active{background:#fdf7ee}
+.kpi-ic{flex:0 0 auto;width:32px;height:32px;display:flex;align-items:center;justify-content:center;
+  border-radius:9px;background:#f7f1e6;font-size:16px;line-height:1}
+.kpi-tx{flex:1 1 auto;min-width:0}
+.kpi-tx b{display:block;font-size:13.7px;font-weight:800;line-height:1.3}
+.kpi-tx small{display:block;margin-top:1px;font-size:11.7px;line-height:1.35;color:#5c5348}
+.kpi-go{flex:0 0 auto;color:#3f6b55;font-weight:800;font-size:13px}
+.kp-note{margin:8px 0 0;font-size:11.2px;line-height:1.45;color:#6b6257}
+.ktb-fold{border:1px solid #e6ded2;border-radius:16px;background:#fff;margin:0;padding:0;
+  box-shadow:0 2px 10px rgba(43,38,32,.05);overflow:hidden}
+.ktb-fold>summary{display:flex;align-items:center;gap:11px;padding:12px 12px;min-height:60px;cursor:pointer;
+  list-style:none;-webkit-tap-highlight-color:transparent}
+.ktb-fold>summary::-webkit-details-marker{display:none}
+.ktb-fold>summary::marker{content:''}
+.ktb-fold>summary:active{background:#fbf7f1}
+.kf-ic{flex:0 0 auto;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border-radius:11px;
+  background:#eef4ec;border:1px solid #dbe8db;font-size:18px;line-height:1}
+.kf-tx{flex:1 1 auto;min-width:0}
+.kf-tx b{display:block;font-size:14.2px;font-weight:800;line-height:1.3;color:#2b2620;letter-spacing:-.005em}
+.kf-tx small{display:block;margin-top:3px;font-size:11.6px;line-height:1.4;color:#5c5348}
+.kf-x{flex:0 0 auto;width:24px;text-align:center;font-size:19px;font-weight:700;color:#3f6b55;line-height:1;
+  transition:transform .16s ease}
+.ktb-fold[open]>summary{border-bottom:1px solid #f0e6d9;background:#fffdf9}
+.ktb-fold[open] .kf-x{transform:rotate(45deg)}
+.kf-body{padding:11px}
+.kf-body>*:first-child{margin-top:0}
+.kf-body>*:last-child{margin-bottom:0}
+.kf-body>.ktb-tp,.kf-body>.ktb-dd{box-shadow:none}
+.ktb-fold[open]>.kf-body>.ktb-tp:last-child{padding-bottom:12px}
+@media(max-width:360px){.ktb-fs-tools b{font-size:12.1px}.ktb-fs-tools small{font-size:10px}.kf-tx b{font-size:13.6px}}
+</style>
+<style id="ktb-norefund-css">
+/* KTB (2026-12-01) — one visible line above every paid-file button: a digital download
+   is not refundable once it is downloaded. Same wording as the fine print, in the
+   reader's language, placed where the decision happens. */
+.ktb-norefund{display:block;margin:10px 0 5px;padding:6px 9px;border:1px solid #f3d9c6;border-radius:8px;
+  background:#fdf1e7;color:#8a3b1e;font-size:11.6px;font-weight:800;line-height:1.42;letter-spacing:0}
+.upc .ktb-norefund{margin:8px 0 0}
+.ktb-ps-nr{margin:8px 0 0;padding:6px 9px;border:1px solid #f3d9c6;border-radius:8px;background:#fdf1e7;
+  color:#8a3b1e;font-size:11.4px;font-weight:800;line-height:1.42}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -188,50 +268,55 @@ footer a{color:var(--brand);font-weight:600}
   </div>
 </header>
 
-<!-- KTB-SHARE:START -->
-<style id="ktbShareCss">
-.kts{margin:12px 0 16px;border:1px solid #d7e0ea;background:#eef2f7;border-radius:12px;padding:10px 11px}
-.kts-t{font-size:12.5px;font-weight:800;color:#33475b;margin:0 0 2px;line-height:1.35}
-.kts-s{font-size:11.5px;color:#5b6b7c;line-height:1.45;margin:0 0 8px}
-.kts-row{display:flex;flex-wrap:wrap;gap:6px}
-.kts-b{flex:1 1 0;min-width:86px;display:flex;align-items:center;justify-content:center;gap:4px;
-  font-family:inherit;font-size:12.5px;font-weight:800;line-height:1.15;padding:9px 8px;border-radius:9px;
-  border:1px solid #cfdae5;background:#fff;color:#33475b;text-decoration:none;cursor:pointer;white-space:nowrap;overflow:hidden}
-.kts-b:active{transform:scale(.98)}
-.kts-b.wa{background:#e8f8ee;border-color:#a8e0bd;color:#14663a}
-.kts-b.li{background:#e9f9ee;border-color:#a9e6bf;color:#0f6b3d}
-.kts-b.sms{background:#e8f1ff;border-color:#b9d3f7;color:#1f4f8f}
-.kts-b.wx{background:#e6f8ef;border-color:#a5e3c4;color:#0b6b3a}
-.kts-b.qq{background:#e6f6fe;border-color:#aad9f2;color:#135e86}
-.kts-b.cp{background:#3f6b55;border-color:#3f6b55;color:#fff}
-.kts-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,10px);background:#2b2620;color:#fff;
-  font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:100px;opacity:0;pointer-events:none;
-  transition:opacity .18s ease,transform .18s ease;z-index:999;max-width:88vw;text-align:center}
-.kts-toast.on{opacity:1;transform:translate(-50%,0)}
-@media(max-width:430px){.kts-b{font-size:12px;padding:8px 6px;min-width:0}}
-</style>
-<div class="kts" id="ktbShare">
-  <p class="kts-t">Envía esto a tu compañero de viaje — un toque</p>
-  <p class="kts-s">Web app gratis de Corea: rutas por país, transporte, mapas y espera de restaurantes</p>
-  <div class="kts-row" data-kts-msg="Web app gratis de Corea de Korea Travel Bible: rutas por país, transporte, mapas y esperas reales de restaurantes: https://koreatravelbible.com/es/">
-    <a class="kts-b wa" href="https://wa.me/?text=Web%20app%20gratis%20de%20Corea%20de%20Korea%20Travel%20Bible%3A%20rutas%20por%20pa%C3%ADs%2C%20transporte%2C%20mapas%20y%20esperas%20reales%20de%20restaurantes%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fes%2F" target="_blank" rel="noopener">💬 WhatsApp</a>
-    <a class="kts-b sms" href="sms:?&amp;body=Web%20app%20gratis%20de%20Corea%20de%20Korea%20Travel%20Bible%3A%20rutas%20por%20pa%C3%ADs%2C%20transporte%2C%20mapas%20y%20esperas%20reales%20de%20restaurantes%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fes%2F" rel="noopener">💬 SMS</a>
-    <button class="kts-b cp" type="button" onclick="ktsCopy(this)">🔗 Copiar</button>
-  </div>
-  <div class="kts-toast" id="ktsToast" role="status" aria-live="polite">Enlace copiado: pégalo y envíaselo</div>
-</div>
-<script>/*KTB-SHARE*/(function(){window.ktsCopy=function(btn){var row=btn&&btn.parentNode;var msg=(row&&row.getAttribute&&row.getAttribute('data-kts-msg'))||'';var t=document.getElementById('ktsToast');
-function done(){if(!t)return;t.classList.add('on');clearTimeout(t.__h);t.__h=setTimeout(function(){t.classList.remove('on');},2400);}
-function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
-if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){legacy(msg);done();});}else{legacy(msg);done();}};})();</script>
-<!-- KTB-SHARE:END -->
+  <p class="fs-lead">Empieza aquí · tres herramientas gratis · sin registro</p>
+  <nav class="ktb-fs-tools" id="free-tools" aria-label="Tres herramientas gratis">
+    <a href="/hub/nearby/?lang=es"><span class="fs-ic" aria-hidden="true">📍</span><b>Cerca de ti</b><small>109 lugares · filtros</small><span class="fs-go">Abrir →</span></a>
+    <a href="/hub/around/?lang=es"><span class="fs-ic" aria-hidden="true">🚇</span><b>Cómo llegar</b><small>tarifas del aeropuerto · A→B</small><span class="fs-go">Abrir →</span></a>
+    <a href="/tools/order-card/?lang=es"><span class="fs-ic" aria-hidden="true">🗣️</span><b>Enséñalo</b><small>coreano en letra grande</small><span class="fs-go">Abrir →</span></a>
+  </nav>
 
-<div class="leadcta">
-  <div class="lb">Empieza aquí · 100 % gratis · sin registro</div>
-  <a class="big" href="/es/korea-es-army-1pager.pdf" download>Descargar la hoja 100 % gratis <span style="white-space:nowrap">(A4 PDF · $0) →</span><span>La ruta de 4 paradas en Seúl, toda en metro y sin número coreano. Los mismos datos de esta página, en una hoja.</span></a>
-</div>
+  <div class="ktb-top-actions" id="ktb-top-actions">
 
+    <section class="ktb-free-rows" aria-label="Descargas gratis">
+      <a class="kfr" href="/es/korea-es-army-1pager.pdf" download>
+        <span class="kfr-ic" aria-hidden="true">📄</span>
+        <span class="kfr-tx"><b>Hoja A4 gratis (PDF)</b><small>Ruta de 4 paradas en metro, sin número coreano · sin correo</small></span>
+        <span class="kfr-go" aria-hidden="true">↓</span>
+      </a>
+      <a class="kfr" href="/free/Korea_1Tap_Seoul_30.kml" download>
+        <span class="kfr-ic" aria-hidden="true">🗺️</span>
+        <span class="kfr-tx"><b>Mapa de 30 lugares (KML)</b><small>Para tu propia app de mapas, sin conexión · gratis</small></span>
+        <span class="kfr-go" aria-hidden="true">→</span>
+      </a>
+    </section>
 
+    <section class="ktb-partners" aria-labelledby="partnersT">
+      <h2 class="kp-t" id="partnersT">Tres reservas que ordenan el viaje</h2>
+      <p class="kp-sub">En el aeropuerto y en la primera cena, sin cola.</p>
+      <ul class="kp-list">
+        <li><a class="kpi" href="https://www.klook.com/activity/109354/?aid=143459" target="_blank" rel="noopener sponsored">
+          <span class="kpi-ic" aria-hidden="true">📶</span>
+          <span class="kpi-tx"><b>Datos al salir del avión</b><small>desde US$1,59 · solo datos · Klook</small></span>
+          <span class="kpi-go" aria-hidden="true">↗</span></a></li>
+        <li><a class="kpi" href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener sponsored">
+          <span class="kpi-ic" aria-hidden="true">🚄</span>
+          <span class="kpi-tx"><b>Estación de Seúl en 43 min</b><small>desde US$8,65 · 4,8★ · Klook</small></span>
+          <span class="kpi-go" aria-hidden="true">↗</span></a></li>
+        <li><a class="kpi" href="https://creatrip.com/es/spot/list?page=1&amp;category=352&amp;middleCategory=3081&amp;order=MOST_VIEWED_IN_A_MONTH&amp;direction=DESC&amp;utm_source=AFF-2yll1an&amp;aff_id=AFF-2yll1an" target="_blank" rel="noopener sponsored">
+          <span class="kpi-ic" aria-hidden="true">👘</span>
+          <span class="kpi-tx"><b>Hanbok en Gyeongbokgung</b><small>alquiler y fotos · Creatrip</small></span>
+          <span class="kpi-go" aria-hidden="true">↗</span></a></li>
+      </ul>
+      <p class="kp-note">Enlaces de afiliado: podemos recibir una comisión pequeña y pagas el mismo precio que en la web del socio.</p>
+    </section>
+
+    <details class="ktb-fold" id="trip-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">✈️</span>
+        <span class="kf-tx"><b>Antes de volar → al aterrizar → tus días en Seúl</b><small>vuelo, hotel, AREX, buses nocturnos, eSIM, T-money, comida, vistas</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
+      <div class="kf-body">
 <!-- KTB-TRIP-MONEY:START -->
 <!-- KTB-TRIP-PREP:START -->
 <section class="ktb-tp" id="trip-prep" aria-labelledby="tripPrepTitle">
@@ -307,23 +392,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
           <div class="ktb-jn-btns">
             <a class="ktb-jn-b free" href="/hub/nearby/?lang=es"><b class="ktb-jn-l">Los 109 lugares cerca de mí, ahora&nbsp;↗</b><span class="ktb-jn-v">mapa gratis · revisado 2026-12-01</span></a>
           </div>
-          <div class="ktb-jn-paidblk">
-            <p class="ktb-jn-paidhd">Descargas de pago · páginas reales de los PDF, no maquetas</p>
-            <div class="ktb-jn-shots">
-              <figure><img src="/hub/img/prev-map.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Una página real del pack de mapas de 109 puntos"><figcaption>Mapa · página 3 (Seúl 66 · Busan 20 · Jeju 23)</figcaption></figure>
-              <figure><img src="/hub/img/prev-guide.jpg" width="640" height="800" loading="lazy" decoding="async" alt="Una página real de la guía de Seúl de 55 páginas"><figcaption>Guía de 55 páginas · página 23, tal como se vende</figcaption></figure>
-            </div>
-            <div class="ktb-jn-btns">
-              <a class="ktb-jn-b map" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">De pago</span>109 puntos + KML sin conexión para tu app de mapas<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">US$4,00 · código KTBWEEK20 en el enlace · Creem</span></a>
-              <a class="ktb-jn-b map2" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">De pago</span>La ruta de 55 páginas + ese mapa, una descarga<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">US$10,40 · código KTBWEEK20 en el enlace · Creem</span></a>
-            </div>
-            <ul class="ktb-jn-toc">
-            <li><b>Plan de 72 horas</b> — los tres primeros días, decididos</li>
-            <li><b>T-money, Climate Card o WOWPASS</b> — cuál sale más barato para tus fechas</li>
-            <li><b>Mesa sin número coreano 010</b> — CatchTable y compañía</li>
-            </ul>
-            <p class="ktb-jn-pay"><b>Pago:</b> tarjeta · Apple Pay · Google Pay · Alipay (Creem)<br>Unos ₩5.300 / ¥640 / NT$130 · cobro en USD, impuestos incluidos<br>Enlace de descarga por email en cuanto pagas — sin cuenta</p>
-          </div>
+          <p class="ktb-jn-more"><b>Solo hay dos descargas de pago, ambas opcionales:</b> el mapa de 109 lugares <b>US$ 4,00</b>, o la guía de 55 páginas con ese mismo mapa <b>US$ 10,40</b> — <a href="#paid-packs">las páginas reales y cómo se paga</a></p>
           <p class="ktb-jn-fine">Los dos precios ya llevan el código: KTBWEEK20 va en el enlace, impuestos incluidos, hasta el domingo 6/12/2026 a las 09:00 KST. Descarga digital con Creem, sin reembolso tras la descarga; sin el código, US$4,99 / US$12,99.</p>
         </li>
         <li class="ktb-jn-card">
@@ -360,7 +429,16 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
     </li>
   </ol>
 </section>
-<!-- KTB-TRIP-PREP:END -->
+<!-- KTB-TRIP-PREP:END -->      </div>
+    </details>
+
+    <details class="ktb-fold" id="guides-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">📚</span>
+        <span class="kf-tx"><b>Seis guías gratis: entrada, transporte, IVA, pago, lugares</b><small>cada tarjeta abre una página de este sitio · sin registro</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
+      <div class="kf-body">
 <!-- KTB-DEEPDIVE:START -->
 <section class="ktb-dd" id="deep-dive-guides" aria-labelledby="ddTitle">
   <p class="ktb-dd-eyebrow">Guías a fondo</p>
@@ -376,81 +454,16 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
   </ul>
   <p class="ktb-dd-note">La guía larga en inglés — tren del aeropuerto, T-money, devolución de tasas: <a href="/en/">Korea Travel &amp; Seoul Travel 2026 →</a></p>
 </section>
-<!-- KTB-DEEPDIVE:END -->
+<!-- KTB-DEEPDIVE:END -->      </div>
+    </details>
 
-<div class="install">
-  <p class="t">Añádela a la pantalla de inicio — 10 segundos, gratis</p>
-  <ul>
-    <li><b>iPhone (Safari):</b> Compartir <b>⤴</b> → <b>Añadir a pantalla de inicio</b></li>
-    <li><b>Android (Chrome):</b> <b>⋮</b> → <b>Añadir a pantalla de inicio</b></li>
-  </ul>
-  <p class="n">Sin tienda de apps y sin cuenta. Se abre con un toque desde el icono (la página no carga nada externo, así que también abre sin cobertura una vez guardada).</p>
-</div>
-
-<div class="ok"><b>Verificado en paralelo: Guías en español + Locales coreanos</b><br>
-No es la lista de un influencer: cada lugar parte de lo que ya coinciden las guías de Corea en español y los blogs independientes, y luego se contrasta con lo que los coreanos de Seúl siguen usando. En el catálogo de 109 lugares, los 10 con más solapamiento entre guías llevan el bloque completo —fuentes, fecha y qué lado elegimos cuando no coincidían—; en esta página la lista de fuentes está al final de la ruta. Horarios revisados a diario; fuentes re-cruzadas el 2026-11-28. Registro editorial independiente, sin espacios pagados.</div>
-
-
-
-
-
-
-<!-- KTB-MIXCOURSE:START -->
-<style id="ktbMixCss">
-.kmc{margin:0 0 26px}
-.kmc .mc-lgd{font-size:13px;color:var(--ink2);margin:0 0 10px;line-height:1.55}
-.kmc .mc-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 13px 11px;box-shadow:0 1px 2px rgba(16,40,34,.06)}
-.kmc .mc-hd{border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:2px}
-.kmc .mc-kick{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--brand2)}
-.kmc .mc-name{display:block;font-size:15.5px;font-weight:800;line-height:1.35;margin:2px 0 3px}
-.kmc .mc-meta{display:block;font-size:12px;color:var(--ink2);line-height:1.5}
-.kmc .mc-day{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin:12px 0 2px}
-.kmc ol{list-style:none;margin:0;padding:0}
-.kmc li{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
-.kmc li.mc-first{border-top:0}
-.kmc .mc-t{flex:0 0 42px;font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--brand2);padding-top:2px}
-.kmc .mc-b{flex:1;min-width:0}
-.kmc .mc-p{font-size:14.5px;font-weight:800;line-height:1.35;color:var(--ink)}
-.kmc .mc-ko{font-weight:600;font-size:12.5px;color:var(--ink2);margin-left:4px;word-break:keep-all}
-.kmc .mc-bg{display:inline-block;font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;margin-left:5px;vertical-align:2px;line-height:1.5}
-.kmc .mc-gc{background:#eef4f2;color:#0b5d4f;border:1px solid #cfdfda}
-.kmc .mc-lp{background:#fdf1e9;color:#a4451a;border:1px solid #f0d3bf}
-.kmc .mc-s{display:block;font-size:12.5px;color:var(--ink2);line-height:1.55;margin-top:3px}
-.kmc .mc-why{display:block;font-size:12.5px;color:#134a30;background:var(--okbg);border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}
-.kmc .mc-w{display:block;font-size:12.5px;color:#7a4a12;background:#fdf3e6;border:1px solid #f0dcc2;border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}
-.kmc .mc-l{display:block;font-size:12.5px;color:#33475b;background:#eef2f7;border:1px solid #d7e0ea;border-radius:7px;padding:6px 9px;margin-top:4px;line-height:1.55}
-.kmc .mc-why b{color:#0b5d4f}
-.kmc .mc-warn{background:var(--warnbg);border-left:3px solid var(--warn);color:#6d2f10;padding:9px 11px;border-radius:0 8px 8px 0;font-size:13px;line-height:1.55;margin:11px 0 0}
-.kmc .mc-ft{font-size:11.5px;color:var(--ink2);line-height:1.55;margin:9px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
-nav.chips a.mc-chip{background:#fdf1e9;border-color:#f0d3bf;color:#a4451a;font-weight:700}
-nav.chips a.mc-chip .mc-chip-b{font-size:11px}
-@media (max-width:430px){.kmc .mc-t{flex:0 0 38px;font-size:12px}.kmc .mc-p{font-size:14px}}
-</style>
-<section id="mixcourse" class="kmc">
-  <h2><span class="n">🔥</span>La ruta de las guías en español + 2 sitios de seúlenses</h2>
-  <p class="mc-lgd"><b>Guide Consensus</b> = lo nombran al menos dos fuentes en español (aquí, tres) y lo confirmamos en una fuente coreana. <b>[🔥 Korean Local Pick]</b> = no está en esas listas; es costumbre de Seúl, comprobada en el repaso diario de 109 lugares del 2026-11-28. Van separados a propósito: la etiqueta dice de qué lista viene cada parada.</p>
-  <div class="mc-card">
-    <div class="mc-hd">
-      <span class="mc-kick">ES · Ruta cultural tradicional</span>
-      <span class="mc-name">El norte de Seúl en un día, en este orden</span>
-      <span class="mc-meta">7 paradas · 1 día · 3 fuentes en español + comprobación coreana · estado: PARTIAL</span>
-    </div>
-    <ol>
-    <div class="mc-day">Un día · Jogyesa → Insadong → Bukchon → Samcheong-dong → Seochon → Gyeongbokgung → Changdeokgung</div>
-    <li class="mc-first"><div class="mc-t">09:00</div><div class="mc-b"><div class="mc-p">Jogyesa<span class="mc-ko">조계사</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Horario y precio sin confirmar en este repaso (no está entre los 109 lugares). La ruta empieza a las 09:00: en un día de siete paradas, salir después de las 11:00 ya no llega a Changdeokgung.</span></div></li>
-    <li><div class="mc-t">09:45</div><div class="mc-b"><div class="mc-p">Insadong · Ssamzigil<span class="mc-ko">인사동 쌈지길</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Entrada libre, 10:30–20:30 todos los días. 4 minutos andando (271 m).</span></div></li>
-    <li><div class="mc-t">10:45</div><div class="mc-b"><div class="mc-p">Bukchon Hanok Village<span class="mc-ko">북촌한옥마을</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Gratis, 10:00–17:00. Es un barrio de vecinos: el silencio es parte de la visita y las horas de autobuses (10:00–16:00) son las peores.</span></div></li>
-    <li><div class="mc-t">12:15</div><div class="mc-b"><div class="mc-p">MMCA Seúl<span class="mc-ko">국립현대미술관 서울</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> Por qué van los seúlenses: el museo de arte moderno de Samcheong-dong tiene el patio y la tienda gratis, así que entran aunque no vean la exposición; miércoles y sábado abre hasta las 21:00.</span><span class="mc-s">10:00–18:00 (mié/sáb hasta 21:00) · patio y tienda gratis · la exposición se paga aparte · 8 minutos andando (495 m)</span></div></li>
-    <li><div class="mc-t">13:30</div><div class="mc-b"><div class="mc-p">Daeo Bookstore<span class="mc-ko">대오서점</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> Por qué van los seúlenses: una librería de viejo abierta en 1951 y usada tal cual; en Seochon la regla es descalzarse y estar en silencio.</span><span class="mc-s">12:00–21:00 todos los días · entrada gratis, solo se paga la bebida · zapatos fuera al entrar · 16 minutos andando (983 m)</span><span class="mc-w">⏱️ Lo más lleno: el fin de semana hacia las 15:00 · lo más tranquilo, justo a las 12:00 · sin reserva: se entra con una bebida o un recuerdo de ₩3.000</span><span class="mc-l">🕒 12:00–21:00 todos los días, sin cierre entre medias · última orden no publicada (cierra a las 21:00)</span></div></li>
-    <li><div class="mc-t">14:45</div><div class="mc-b"><div class="mc-p">Gyeongbokgung<span class="mc-ko">경복궁</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Cierra los martes. 09:00–18:00, última entrada una hora antes. ₩3.000; gratis con hanbok. 11 minutos andando a la puerta oeste (680 m).</span></div></li>
-    <li><div class="mc-t">16:20</div><div class="mc-b"><div class="mc-p">Changdeokgung<span class="mc-ko">창덕궁</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Horario sin confirmar en este repaso (no está entre los 109 lugares); en invierno cierra antes. Si sales después de las 11:00, quita esta parada y quédate en seis.</span></div></li>
-    </ol>
-    <div class="mc-warn">Martes: Gyeongbokgung cierra, así que la ruta no funciona ese día; usa Changdeokgung y Deoksugung.</div>
-    <p class="mc-ft">Horarios y precios: los publicados en el repaso diario de 109 lugares del 2026-11-28, no una observación de hoy. Los sitios locales se marcan como lugares comprobados sobre el terreno; no damos número de reseñas. Estado PARTIAL: el consenso en español no llega a ocho sitios, así que la ruta se queda en cinco de consenso más dos locales, sin rellenar con el catálogo.</p>
-  </div>
-</section>
-<!-- KTB-MIXCOURSE:END -->
-
+    <details class="ktb-fold" id="numbers-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">📊</span>
+        <span class="kf-tx"><b>Todas las cifras: aeropuerto, tarjetas, IVA, mapas</b><small>AREX ₩13.000/₩4.750 · Climate Card · tramos de devolución · 440 máquinas</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
+      <div class="kf-body">
 <p class="lead">Esta página reúne lo que de verdad cambia un viaje a Corea: si necesitas la K-ETA según tu pasaporte y tu fecha, el formulario gratuito que la sustituye, cuánto cuesta llegar del aeropuerto a Seúl y moverse cada día, y qué mapas funcionan. Cada cifra lleva fecha; cuando el operador publique otra, el operador tiene razón.</p>
 
 <h2><span class="n">1</span>Lo primero: K-ETA y tarjeta de llegada</h2>
@@ -533,15 +546,72 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
 </div>
 <p>La hoja A4 es una página: la ruta de un día en Seúl en cuatro paradas, todas en metro y sin número coreano, con estaciones, salidas, horarios y precios. Se imprime o se guarda en el teléfono y funciona sin conexión. No pide correo.</p>
 
-<span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
-<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
-  <p class="ktb-ps-t"><b>Solo hay dos descargas de pago:</b> el mapa de 109 lugares <b>US$ 4,00</b> · la guía de 55 páginas con ese mismo mapa <b>US$ 10,40</b>. El código <b>KTBWEEK20</b> ya va en cada enlace (lista US$ 4,99 · 12,99), impuestos incluidos, hasta el 6/12/2026, 09:00 KST.</p>
-  <p class="ktb-ps-a"><a href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">Mapa de 109 lugares — US$ 4,00&nbsp;↗</a> · <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">Guía + mapa — US$ 10,40&nbsp;↗</a> · <a href="#trip-prep">Verlos en el plan de viaje&nbsp;↑</a></p>
-  <p class="ktb-ps-f">El pago lo gestiona Creem; archivo digital, sin reembolso tras la descarga. La hoja A4 gratuita de arriba no pide código, correo ni cuenta. Si el archivo no llega: support@koreatravelbible.com</p>
+      </div>
+    </details>
+
+    <details class="ktb-fold" id="more-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">🧭</span>
+        <span class="kf-tx"><b>Ruta, invierno, reservas y preguntas</b><small>la ruta de un día · invierno en Seúl · reservar sin coreano · FAQ</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
+      <div class="kf-body">
+<!-- KTB-MIXCOURSE:START -->
+<style id="ktbMixCss">
+.kmc{margin:0 0 26px}
+.kmc .mc-lgd{font-size:13px;color:var(--ink2);margin:0 0 10px;line-height:1.55}
+.kmc .mc-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 13px 11px;box-shadow:0 1px 2px rgba(16,40,34,.06)}
+.kmc .mc-hd{border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:2px}
+.kmc .mc-kick{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--brand2)}
+.kmc .mc-name{display:block;font-size:15.5px;font-weight:800;line-height:1.35;margin:2px 0 3px}
+.kmc .mc-meta{display:block;font-size:12px;color:var(--ink2);line-height:1.5}
+.kmc .mc-day{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin:12px 0 2px}
+.kmc ol{list-style:none;margin:0;padding:0}
+.kmc li{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.kmc li.mc-first{border-top:0}
+.kmc .mc-t{flex:0 0 42px;font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--brand2);padding-top:2px}
+.kmc .mc-b{flex:1;min-width:0}
+.kmc .mc-p{font-size:14.5px;font-weight:800;line-height:1.35;color:var(--ink)}
+.kmc .mc-ko{font-weight:600;font-size:12.5px;color:var(--ink2);margin-left:4px;word-break:keep-all}
+.kmc .mc-bg{display:inline-block;font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;margin-left:5px;vertical-align:2px;line-height:1.5}
+.kmc .mc-gc{background:#eef4f2;color:#0b5d4f;border:1px solid #cfdfda}
+.kmc .mc-lp{background:#fdf1e9;color:#a4451a;border:1px solid #f0d3bf}
+.kmc .mc-s{display:block;font-size:12.5px;color:var(--ink2);line-height:1.55;margin-top:3px}
+.kmc .mc-why{display:block;font-size:12.5px;color:#134a30;background:var(--okbg);border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}
+.kmc .mc-w{display:block;font-size:12.5px;color:#7a4a12;background:#fdf3e6;border:1px solid #f0dcc2;border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}
+.kmc .mc-l{display:block;font-size:12.5px;color:#33475b;background:#eef2f7;border:1px solid #d7e0ea;border-radius:7px;padding:6px 9px;margin-top:4px;line-height:1.55}
+.kmc .mc-why b{color:#0b5d4f}
+.kmc .mc-warn{background:var(--warnbg);border-left:3px solid var(--warn);color:#6d2f10;padding:9px 11px;border-radius:0 8px 8px 0;font-size:13px;line-height:1.55;margin:11px 0 0}
+.kmc .mc-ft{font-size:11.5px;color:var(--ink2);line-height:1.55;margin:9px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
+nav.chips a.mc-chip{background:#fdf1e9;border-color:#f0d3bf;color:#a4451a;font-weight:700}
+nav.chips a.mc-chip .mc-chip-b{font-size:11px}
+@media (max-width:430px){.kmc .mc-t{flex:0 0 38px;font-size:12px}.kmc .mc-p{font-size:14px}}
+</style>
+<section id="mixcourse" class="kmc">
+  <h2><span class="n">🔥</span>La ruta de las guías en español + 2 sitios de seúlenses</h2>
+  <p class="mc-lgd"><b>Guide Consensus</b> = lo nombran al menos dos fuentes en español (aquí, tres) y lo confirmamos en una fuente coreana. <b>[🔥 Korean Local Pick]</b> = no está en esas listas; es costumbre de Seúl, comprobada en el repaso diario de 109 lugares del 2026-11-28. Van separados a propósito: la etiqueta dice de qué lista viene cada parada.</p>
+  <div class="mc-card">
+    <div class="mc-hd">
+      <span class="mc-kick">ES · Ruta cultural tradicional</span>
+      <span class="mc-name">El norte de Seúl en un día, en este orden</span>
+      <span class="mc-meta">7 paradas · 1 día · 3 fuentes en español + comprobación coreana · estado: PARTIAL</span>
+    </div>
+    <ol>
+    <div class="mc-day">Un día · Jogyesa → Insadong → Bukchon → Samcheong-dong → Seochon → Gyeongbokgung → Changdeokgung</div>
+    <li class="mc-first"><div class="mc-t">09:00</div><div class="mc-b"><div class="mc-p">Jogyesa<span class="mc-ko">조계사</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Horario y precio sin confirmar en este repaso (no está entre los 109 lugares). La ruta empieza a las 09:00: en un día de siete paradas, salir después de las 11:00 ya no llega a Changdeokgung.</span></div></li>
+    <li><div class="mc-t">09:45</div><div class="mc-b"><div class="mc-p">Insadong · Ssamzigil<span class="mc-ko">인사동 쌈지길</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Entrada libre, 10:30–20:30 todos los días. 4 minutos andando (271 m).</span></div></li>
+    <li><div class="mc-t">10:45</div><div class="mc-b"><div class="mc-p">Bukchon Hanok Village<span class="mc-ko">북촌한옥마을</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Gratis, 10:00–17:00. Es un barrio de vecinos: el silencio es parte de la visita y las horas de autobuses (10:00–16:00) son las peores.</span></div></li>
+    <li><div class="mc-t">12:15</div><div class="mc-b"><div class="mc-p">MMCA Seúl<span class="mc-ko">국립현대미술관 서울</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> Por qué van los seúlenses: el museo de arte moderno de Samcheong-dong tiene el patio y la tienda gratis, así que entran aunque no vean la exposición; miércoles y sábado abre hasta las 21:00.</span><span class="mc-s">10:00–18:00 (mié/sáb hasta 21:00) · patio y tienda gratis · la exposición se paga aparte · 8 minutos andando (495 m)</span></div></li>
+    <li><div class="mc-t">13:30</div><div class="mc-b"><div class="mc-p">Daeo Bookstore<span class="mc-ko">대오서점</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> Por qué van los seúlenses: una librería de viejo abierta en 1951 y usada tal cual; en Seochon la regla es descalzarse y estar en silencio.</span><span class="mc-s">12:00–21:00 todos los días · entrada gratis, solo se paga la bebida · zapatos fuera al entrar · 16 minutos andando (983 m)</span><span class="mc-w">⏱️ Lo más lleno: el fin de semana hacia las 15:00 · lo más tranquilo, justo a las 12:00 · sin reserva: se entra con una bebida o un recuerdo de ₩3.000</span><span class="mc-l">🕒 12:00–21:00 todos los días, sin cierre entre medias · última orden no publicada (cierra a las 21:00)</span></div></li>
+    <li><div class="mc-t">14:45</div><div class="mc-b"><div class="mc-p">Gyeongbokgung<span class="mc-ko">경복궁</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Cierra los martes. 09:00–18:00, última entrada una hora antes. ₩3.000; gratis con hanbok. 11 minutos andando a la puerta oeste (680 m).</span></div></li>
+    <li><div class="mc-t">16:20</div><div class="mc-b"><div class="mc-p">Changdeokgung<span class="mc-ko">창덕궁</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Horario sin confirmar en este repaso (no está entre los 109 lugares); en invierno cierra antes. Si sales después de las 11:00, quita esta parada y quédate en seis.</span></div></li>
+    </ol>
+    <div class="mc-warn">Martes: Gyeongbokgung cierra, así que la ruta no funciona ese día; usa Changdeokgung y Deoksugung.</div>
+    <p class="mc-ft">Horarios y precios: los publicados en el repaso diario de 109 lugares del 2026-11-28, no una observación de hoy. Los sitios locales se marcan como lugares comprobados sobre el terreno; no damos número de reseñas. Estado PARTIAL: el consenso en español no llega a ocho sitios, así que la ruta se queda en cinco de consenso más dos locales, sin rellenar con el catálogo.</p>
+  </div>
 </section>
-
-
-<h2><span class="n">6</span>Preguntas frecuentes</h2>
+<!-- KTB-MIXCOURSE:END --><div class="ok"><b>Verificado en paralelo: Guías en español + Locales coreanos</b><br>
+No es la lista de un influencer: cada lugar parte de lo que ya coinciden las guías de Corea en español y los blogs independientes, y luego se contrasta con lo que los coreanos de Seúl siguen usando. En el catálogo de 109 lugares, los 10 con más solapamiento entre guías llevan el bloque completo —fuentes, fecha y qué lado elegimos cuando no coincidían—; en esta página la lista de fuentes está al final de la ruta. Horarios revisados a diario; fuentes re-cruzadas el 2026-11-28. Registro editorial independiente, sin espacios pagados.</div><h2><span class="n">6</span>Preguntas frecuentes</h2>
 <details open>
   <summary>¿Necesito la K-ETA en 2026 o 2027?</summary>
   <p>Con pasaporte de uno de los 22 países y regiones exentos, no: la exención va del 1 de enero de 2026 al 31 de diciembre de 2027, hora coreana (prorrogada el 23 de noviembre de 2026). Los demás necesitan una K-ETA aprobada antes de embarcar. Las personas de 17 años o menos y de 65 años o más están exentas por edad.</p>
@@ -562,6 +632,65 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   <summary>¿Puedo recuperar el IVA de un tratamiento o de una cirugía estética?</summary>
   <p>No. La exención de IVA para tratamientos de belleza y cirugía estética de turistas extranjeros terminó con los servicios prestados desde el 31 de diciembre de 2025 y en 2026 no se aplica; el proyecto para restablecerla no se ha aprobado. Sí se devuelve el IVA de los productos que compras: desde ₩15.000 por tienda, con el pasaporte original, hasta ₩1.000.000 por compra y ₩5.000.000 por estancia.</p>
 </details>
+
+<div class="install">
+  <p class="t">Añádela a la pantalla de inicio — 10 segundos, gratis</p>
+  <ul>
+    <li><b>iPhone (Safari):</b> Compartir <b>⤴</b> → <b>Añadir a pantalla de inicio</b></li>
+    <li><b>Android (Chrome):</b> <b>⋮</b> → <b>Añadir a pantalla de inicio</b></li>
+  </ul>
+  <p class="n">Sin tienda de apps y sin cuenta. Se abre con un toque desde el icono (la página no carga nada externo, así que también abre sin cobertura una vez guardada).</p>
+</div><!-- KTB-SHARE:START -->
+<style id="ktbShareCss">
+.kts{margin:12px 0 16px;border:1px solid #d7e0ea;background:#eef2f7;border-radius:12px;padding:10px 11px}
+.kts-t{font-size:12.5px;font-weight:800;color:#33475b;margin:0 0 2px;line-height:1.35}
+.kts-s{font-size:11.5px;color:#5b6b7c;line-height:1.45;margin:0 0 8px}
+.kts-row{display:flex;flex-wrap:wrap;gap:6px}
+.kts-b{flex:1 1 0;min-width:86px;display:flex;align-items:center;justify-content:center;gap:4px;
+  font-family:inherit;font-size:12.5px;font-weight:800;line-height:1.15;padding:9px 8px;border-radius:9px;
+  border:1px solid #cfdae5;background:#fff;color:#33475b;text-decoration:none;cursor:pointer;white-space:nowrap;overflow:hidden}
+.kts-b:active{transform:scale(.98)}
+.kts-b.wa{background:#e8f8ee;border-color:#a8e0bd;color:#14663a}
+.kts-b.li{background:#e9f9ee;border-color:#a9e6bf;color:#0f6b3d}
+.kts-b.sms{background:#e8f1ff;border-color:#b9d3f7;color:#1f4f8f}
+.kts-b.wx{background:#e6f8ef;border-color:#a5e3c4;color:#0b6b3a}
+.kts-b.qq{background:#e6f6fe;border-color:#aad9f2;color:#135e86}
+.kts-b.cp{background:#3f6b55;border-color:#3f6b55;color:#fff}
+.kts-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,10px);background:#2b2620;color:#fff;
+  font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:100px;opacity:0;pointer-events:none;
+  transition:opacity .18s ease,transform .18s ease;z-index:999;max-width:88vw;text-align:center}
+.kts-toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:430px){.kts-b{font-size:12px;padding:8px 6px;min-width:0}}
+</style>
+<div class="kts" id="ktbShare">
+  <p class="kts-t">Envía esto a tu compañero de viaje — un toque</p>
+  <p class="kts-s">Web app gratis de Corea: rutas por país, transporte, mapas y espera de restaurantes</p>
+  <div class="kts-row" data-kts-msg="Web app gratis de Corea de Korea Travel Bible: rutas por país, transporte, mapas y esperas reales de restaurantes: https://koreatravelbible.com/es/">
+    <a class="kts-b wa" href="https://wa.me/?text=Web%20app%20gratis%20de%20Corea%20de%20Korea%20Travel%20Bible%3A%20rutas%20por%20pa%C3%ADs%2C%20transporte%2C%20mapas%20y%20esperas%20reales%20de%20restaurantes%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fes%2F" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a class="kts-b sms" href="sms:?&amp;body=Web%20app%20gratis%20de%20Corea%20de%20Korea%20Travel%20Bible%3A%20rutas%20por%20pa%C3%ADs%2C%20transporte%2C%20mapas%20y%20esperas%20reales%20de%20restaurantes%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fes%2F" rel="noopener">💬 SMS</a>
+    <button class="kts-b cp" type="button" onclick="ktsCopy(this)">🔗 Copiar</button>
+  </div>
+  <div class="kts-toast" id="ktsToast" role="status" aria-live="polite">Enlace copiado: pégalo y envíaselo</div>
+</div>
+<script>/*KTB-SHARE*/(function(){window.ktsCopy=function(btn){var row=btn&&btn.parentNode;var msg=(row&&row.getAttribute&&row.getAttribute('data-kts-msg'))||'';var t=document.getElementById('ktsToast');
+function done(){if(!t)return;t.classList.add('on');clearTimeout(t.__h);t.__h=setTimeout(function(){t.classList.remove('on');},2400);}
+function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){legacy(msg);done();});}else{legacy(msg);done();}};})();</script>
+<!-- KTB-SHARE:END -->      </div>
+    </details>
+
+
+  </div>
+
+<span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
+<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
+  <p class="ktb-ps-t"><b>Solo hay dos descargas de pago:</b> el mapa de 109 lugares <b>US$ 4,00</b> · la guía de 55 páginas con ese mismo mapa <b>US$ 10,40</b>. El código <b>KTBWEEK20</b> ya va en cada enlace (lista US$ 4,99 · 12,99), impuestos incluidos, hasta el 6/12/2026, 09:00 KST.</p>
+  <p class="ktb-norefund">Archivo digital: no se reembolsa una vez descargado.</p>
+  <p class="ktb-ps-a"><a href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">Mapa de 109 lugares — US$ 4,00&nbsp;↗</a> · <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">Guía + mapa — US$ 10,40&nbsp;↗</a> · <a href="#trip-prep">Verlos en el plan de viaje&nbsp;↑</a></p>
+  <p class="ktb-ps-f">El pago lo gestiona Creem; archivo digital, sin reembolso tras la descarga. La hoja A4 gratuita de arriba no pide código, correo ni cuenta. Si el archivo no llega: support@koreatravelbible.com</p>
+</section>
+
+
 
 <footer>
   <p class="ktb-foot-aff"><b>Enlaces de afiliado:</b> reservar a través de algunos enlaces de esta página nos puede dar una comisión pequeña; el precio que pagas sigue siendo el mismo que en la web del operador.</p>
@@ -587,6 +716,21 @@ var g=document.querySelector('.install');if(g&&window.gtag){g.addEventListener('
 <script src="/assets/ktb-pdf-track.js" defer></script>
 <script>/* KTB service worker: installable app + never a stale cache (see /sw.js) */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
+</script>
+<script>/* KTB-FIRSTSCREEN-V1 — a link into a folded section (#trip-prep from the tab bar,
+   or a chip inside a fold) opens that fold before the browser scrolls, in every browser. */
+(function(){
+  function openHash(){
+    var h=location.hash; if(!h||h.length<2) return;
+    var el=document.getElementById(h.slice(1)); if(!el) return;
+    var n=el;
+    while(n){ if(n.tagName==='DETAILS'){ n.open=true; } n=n.parentElement; }
+    if(el.scrollIntoView){ try{ el.scrollIntoView(); }catch(e){} }
+  }
+  window.addEventListener('hashchange',openHash);
+  window.addEventListener('load',openHash);
+  if(location.hash) openHash();
+})();
 </script>
 <script src="/assets/ktb-tabbar.js?v=20261130b" defer></script>
 <script src="/assets/ktb-install.js?v=20261130a" defer></script>

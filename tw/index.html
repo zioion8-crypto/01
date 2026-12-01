@@ -187,6 +187,86 @@ footer a{color:var(--brand)}
 <!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
 <meta name="google-adsense-account" content="ca-pub-1023156495402454">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1023156495402454" crossorigin="anonymous"></script>
+<style id="ktb-firstscreen-css">
+/* KTB first screen for the language editions (2026-12-01) — same order as the site
+   root: hero, three free tools, two free files, three partner links, then folds.
+   Everything below is 390px first; colours come from each page's own :root. */
+.fs-lead{margin:2px 0 7px;font-size:10.6px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#a9512c}
+.ktb-fs-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 13px}
+.ktb-fs-tools a{display:flex;flex-direction:column;gap:2px;min-width:0;min-height:118px;padding:9px 8px;
+  background:#fff;border:1px solid #efe6d9;border-radius:14px;text-decoration:none;color:#2b2620;
+  box-shadow:0 2px 8px rgba(43,38,32,.05);-webkit-tap-highlight-color:transparent}
+.ktb-fs-tools a:active{transform:scale(.985);border-color:#4f8167}
+.ktb-fs-tools .fs-ic{width:31px;height:31px;display:flex;align-items:center;justify-content:center;
+  border-radius:10px;background:#fdeee1;border:1px solid #f6ddc7;font-size:16px;line-height:1;margin-bottom:3px}
+.ktb-fs-tools a:nth-child(2) .fs-ic{background:#eef4ec;border-color:#dbe8db}
+.ktb-fs-tools a:nth-child(3) .fs-ic{background:#fbeae4;border-color:#f2d8cf}
+.ktb-fs-tools b{display:block;font-size:12.9px;font-weight:800;line-height:1.25;letter-spacing:-.01em}
+.ktb-fs-tools small{display:block;font-size:10.5px;line-height:1.3;color:#5c5348;font-weight:400}
+.ktb-fs-tools .fs-go{margin-top:auto;padding-top:4px;font-size:10.6px;font-weight:800;color:#3f6b55}
+.ktb-top-actions{display:grid;gap:10px;margin:0 auto 18px;max-width:1000px}
+.ktb-free-rows{display:grid;gap:0;background:#fff;border:1px solid #e6ded2;border-left:5px solid #3f6b55;
+  border-radius:14px;padding:4px 12px;margin:0;box-shadow:0 2px 10px rgba(43,38,32,.05)}
+.kfr{display:flex;align-items:center;gap:10px;min-height:52px;padding:9px 2px;text-decoration:none;color:#2b2620;
+  border-top:1px solid #f2eade;-webkit-tap-highlight-color:transparent}
+.kfr:first-child{border-top:0}
+.kfr:active{background:#fbf7f1}
+.kfr-ic{flex:0 0 auto;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:10px;
+  background:#fdeee1;border:1px solid #f6ddc7;font-size:17px;line-height:1}
+.kfr-tx{flex:1 1 auto;min-width:0}
+.kfr-tx b{display:block;font-size:14.2px;font-weight:800;line-height:1.3}
+.kfr-tx small{display:block;margin-top:2px;font-size:11.6px;line-height:1.4;color:#5c5348}
+.kfr-go{flex:0 0 auto;font-size:16px;font-weight:800;color:#3f6b55}
+.ktb-partners{background:#fffaf2;border:1px solid #ead8bb;border-radius:14px;padding:12px 12px 11px;margin:0;
+  box-shadow:0 2px 10px rgba(43,38,32,.05)}
+.ktb-partners .kp-t{margin:0!important;border:0!important;padding:0!important;font-size:16px!important;
+  line-height:1.35!important;color:#2b2620;letter-spacing:-.01em}
+.kp-sub{margin:4px 0 0;font-size:12.1px;line-height:1.45;color:#5c5348}
+.kp-list{list-style:none;margin:9px 0 0;padding:0;display:grid;gap:6px}
+.kp-list li{min-width:0;margin:0}
+.kpi{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 11px;border:1px solid #eadfcf;
+  border-radius:11px;background:#fff;text-decoration:none;color:#2b2620;-webkit-tap-highlight-color:transparent}
+.kpi:active{background:#fdf7ee}
+.kpi-ic{flex:0 0 auto;width:32px;height:32px;display:flex;align-items:center;justify-content:center;
+  border-radius:9px;background:#f7f1e6;font-size:16px;line-height:1}
+.kpi-tx{flex:1 1 auto;min-width:0}
+.kpi-tx b{display:block;font-size:13.7px;font-weight:800;line-height:1.3}
+.kpi-tx small{display:block;margin-top:1px;font-size:11.7px;line-height:1.35;color:#5c5348}
+.kpi-go{flex:0 0 auto;color:#3f6b55;font-weight:800;font-size:13px}
+.kp-note{margin:8px 0 0;font-size:11.2px;line-height:1.45;color:#6b6257}
+.ktb-fold{border:1px solid #e6ded2;border-radius:16px;background:#fff;margin:0;padding:0;
+  box-shadow:0 2px 10px rgba(43,38,32,.05);overflow:hidden}
+.ktb-fold>summary{display:flex;align-items:center;gap:11px;padding:12px 12px;min-height:60px;cursor:pointer;
+  list-style:none;-webkit-tap-highlight-color:transparent}
+.ktb-fold>summary::-webkit-details-marker{display:none}
+.ktb-fold>summary::marker{content:''}
+.ktb-fold>summary:active{background:#fbf7f1}
+.kf-ic{flex:0 0 auto;width:38px;height:38px;display:flex;align-items:center;justify-content:center;border-radius:11px;
+  background:#eef4ec;border:1px solid #dbe8db;font-size:18px;line-height:1}
+.kf-tx{flex:1 1 auto;min-width:0}
+.kf-tx b{display:block;font-size:14.2px;font-weight:800;line-height:1.3;color:#2b2620;letter-spacing:-.005em}
+.kf-tx small{display:block;margin-top:3px;font-size:11.6px;line-height:1.4;color:#5c5348}
+.kf-x{flex:0 0 auto;width:24px;text-align:center;font-size:19px;font-weight:700;color:#3f6b55;line-height:1;
+  transition:transform .16s ease}
+.ktb-fold[open]>summary{border-bottom:1px solid #f0e6d9;background:#fffdf9}
+.ktb-fold[open] .kf-x{transform:rotate(45deg)}
+.kf-body{padding:11px}
+.kf-body>*:first-child{margin-top:0}
+.kf-body>*:last-child{margin-bottom:0}
+.kf-body>.ktb-tp,.kf-body>.ktb-dd{box-shadow:none}
+.ktb-fold[open]>.kf-body>.ktb-tp:last-child{padding-bottom:12px}
+@media(max-width:360px){.ktb-fs-tools b{font-size:12.1px}.ktb-fs-tools small{font-size:10px}.kf-tx b{font-size:13.6px}}
+</style>
+<style id="ktb-norefund-css">
+/* KTB (2026-12-01) — one visible line above every paid-file button: a digital download
+   is not refundable once it is downloaded. Same wording as the fine print, in the
+   reader's language, placed where the decision happens. */
+.ktb-norefund{display:block;margin:10px 0 5px;padding:6px 9px;border:1px solid #f3d9c6;border-radius:8px;
+  background:#fdf1e7;color:#8a3b1e;font-size:11.6px;font-weight:800;line-height:1.42;letter-spacing:0}
+.upc .ktb-norefund{margin:8px 0 0}
+.ktb-ps-nr{margin:8px 0 0;padding:6px 9px;border:1px solid #f3d9c6;border-radius:8px;background:#fdf1e7;
+  color:#8a3b1e;font-size:11.4px;font-weight:800;line-height:1.42}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -200,14 +280,55 @@ footer a{color:var(--brand)}
   </div>
 </header>
 
-<div class="ktb-top-actions" id="ktb-top-actions">
-  <section class="ktb-free-entry" aria-label="Free one-page guide">
-    <p class="ktb-eyebrow">100% 免費 · 一頁式指南 · 免註冊</p>
-    <a class="ktb-free-button" href="/free/tw-1pager.pdf" target="_blank" rel="noopener">100% 免費下載韓國旅遊一頁式指南（PDF）</a>
-    <p class="ktb-pending">PDF 直接開啟，免信箱、免註冊。</p>
-    <p class="ktb-free-more"><a href="/free/">還有免費的首爾 30 個地點地圖</a></p>
-  </section>
-  
+  <p class="fs-lead">從這裡開始 · 三款免費工具 · 免註冊</p>
+  <nav class="ktb-fs-tools" id="free-tools" aria-label="三款免費工具">
+    <a href="/hub/nearby/?lang=tw"><span class="fs-ic" aria-hidden="true">📍</span><b>附近 109 處</b><small>餐飲・咖啡・區域篩選</small><span class="fs-go">打開 →</span></a>
+    <a href="/hub/around/?lang=tw"><span class="fs-ic" aria-hidden="true">🚇</span><b>怎麼去</b><small>機場票價・點到點路線</small><span class="fs-go">打開 →</span></a>
+    <a href="/tools/order-card/?lang=tw"><span class="fs-ic" aria-hidden="true">🗣️</span><b>給他看</b><small>大字韓語・點餐與過敏</small><span class="fs-go">打開 →</span></a>
+  </nav>
+
+  <div class="ktb-top-actions" id="ktb-top-actions">
+
+    <section class="ktb-free-rows" aria-label="免費下載">
+      <a class="kfr" href="/free/tw-1pager.pdf" target="_blank" rel="noopener">
+        <span class="kfr-ic" aria-hidden="true">📄</span>
+        <span class="kfr-tx"><b>免費一頁式指南（PDF）</b><small>交通・入境・退稅・付款 · 不用信箱、不用註冊</small></span>
+        <span class="kfr-go" aria-hidden="true">↓</span>
+      </a>
+      <a class="kfr" href="/free/Korea_1Tap_Seoul_30.kml" download>
+        <span class="kfr-ic" aria-hidden="true">🗺️</span>
+        <span class="kfr-tx"><b>首爾 30 處地圖（KML・免費）</b><small>匯入 Google 我的地圖，沒訊號也開得起來</small></span>
+        <span class="kfr-go" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <section class="ktb-partners" aria-labelledby="partnersT">
+      <h2 class="kp-t" id="partnersT">出發前先訂好這三樣</h2>
+      <p class="kp-sub">機場和第一頓飯都不用排隊。</p>
+      <ul class="kp-list">
+        <li><a class="kpi" href="https://www.klook.com/activity/109354/?aid=143459" target="_blank" rel="noopener sponsored">
+          <span class="kpi-ic" aria-hidden="true">📶</span>
+          <span class="kpi-tx"><b>出閘就有網路</b><small>US$1.59 起 · 純流量 · Klook</small></span>
+          <span class="kpi-go" aria-hidden="true">↗</span></a></li>
+        <li><a class="kpi" href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener sponsored">
+          <span class="kpi-ic" aria-hidden="true">🚄</span>
+          <span class="kpi-tx"><b>43 分鐘直達首爾站</b><small>US$8.65 起 · 4.8★ · Klook</small></span>
+          <span class="kpi-go" aria-hidden="true">↗</span></a></li>
+        <li><a class="kpi" href="https://creatrip.com/zh-TW/spot/list?page=1&amp;category=352&amp;middleCategory=3081&amp;order=MOST_VIEWED_IN_A_MONTH&amp;direction=DESC&amp;utm_source=AFF-2yll1an&amp;aff_id=AFF-2yll1an" target="_blank" rel="noopener sponsored">
+          <span class="kpi-ic" aria-hidden="true">👘</span>
+          <span class="kpi-tx"><b>景福宮韓服租借</b><small>租借・韓服拍攝 · Creatrip</small></span>
+          <span class="kpi-go" aria-hidden="true">↗</span></a></li>
+      </ul>
+      <p class="kp-note">聯盟連結：我們可能取得少量佣金，您支付的價格與平台官網相同。</p>
+    </section>
+
+    <details class="ktb-fold" id="trip-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">✈️</span>
+        <span class="kf-tx"><b>訂機票時 → 落地那一刻 → 在首爾走跳的日子</b><small>機票・住宿・AREX・深夜巴士・eSIM・T-money・吃飯・夜景</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
+      <div class="kf-body">
 <!-- KTB-TRIP-MONEY:START -->
 <!-- KTB-TRIP-PREP:START -->
 <section class="ktb-tp" id="trip-prep" aria-labelledby="tripPrepTitle">
@@ -288,23 +409,7 @@ footer a{color:var(--brand)}
             <a class="ktb-jn-b" href="/hub/nearby/?lang=tw"><b class="ktb-jn-l">現在看附近的 109 個地點&nbsp;↗</b><span class="ktb-jn-v">免費地圖工具 · 2026-12-01 核對</span></a>
             <a class="ktb-jn-b free" href="/free/tw-1pager.pdf" target="_blank" rel="noopener"><b class="ktb-jn-l">一頁速查表，免費&nbsp;↗</b><span class="ktb-jn-v">交通・入境・退稅・付款 · PDF</span></a>
           </div>
-          <div class="ktb-jn-paidblk">
-            <p class="ktb-jn-paidhd">付費下載 · 販售中 PDF 的真實頁面（不是模擬圖）</p>
-            <div class="ktb-jn-shots">
-              <figure><img src="/hub/img/prev-map.jpg" width="640" height="800" loading="lazy" decoding="async" alt="109 個點地圖包的真實頁面"><figcaption>地圖包 · 第 3 頁（首爾 66・釜山 20・濟州 23）</figcaption></figure>
-              <figure><img src="/hub/img/prev-guide.jpg" width="640" height="800" loading="lazy" decoding="async" alt="55 頁首爾指南的真實頁面"><figcaption>55 頁指南 · 第 23 頁</figcaption></figure>
-            </div>
-            <div class="ktb-jn-btns">
-              <a class="ktb-jn-b map" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">付費</span>109 個點＋離線 KML 放進你的地圖 App<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$4.00 · 折扣碼已在連結裡 · Creem</span></a>
-              <a class="ktb-jn-b map2" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">付費</span>55 頁動線＋同一份地圖，一次下載<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$10.40 · 折扣碼已在連結裡 · Creem</span></a>
-            </div>
-            <ul class="ktb-jn-toc">
-            <li><b>72 小時行程</b> — 前三天的順序先排好</li>
-            <li><b>T-money・Climate Card・WOWPASS</b> — 依你的日期哪個更便宜</li>
-            <li><b>沒有 010 也能訂位</b> — CatchTable 等</li>
-            </ul>
-            <p class="ktb-jn-pay"><b>付款：</b>信用卡 · Apple Pay · Google Pay · 支付寶（Creem）<br>約 ₩5,300 / NT$130（以 USD 計價，含稅）<br>付款後立刻把下載連結寄到信箱 — 不用註冊</p>
-          </div>
+          <p class="ktb-jn-more"><b>付費下載只有兩項，都可以不買：</b>109 處地圖包 <b>$4.00</b>，或含同一份地圖的 55 頁指南 <b>$10.40</b> — <a href="#paid-packs">真實頁面與結帳方式</a>。</p>
           <p class="ktb-jn-fine">以上價格都已套用折扣碼：KTBWEEK20 已含在連結裡、含稅，至 2026/12/6（週日）09:00 KST 止。Creem 數位商品，下載後不退；沒有折扣碼為 $4.99 / $12.99。</p>
         </li>
         <li class="ktb-jn-card">
@@ -341,7 +446,16 @@ footer a{color:var(--brand)}
     </li>
   </ol>
 </section>
-<!-- KTB-TRIP-PREP:END -->
+<!-- KTB-TRIP-PREP:END -->      </div>
+    </details>
+
+    <details class="ktb-fold" id="guides-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">📚</span>
+        <span class="kf-tx"><b>六篇免費攻略：入境・交通・退稅・掃碼・地點</b><small>每篇都開本站頁面 · 免註冊、免安裝</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
+      <div class="kf-body">
 <!-- KTB-DEEPDIVE:START -->
 <section class="ktb-dd" id="deep-dive-guides" aria-labelledby="ddTitle">
   <p class="ktb-dd-eyebrow">深度攻略</p>
@@ -356,119 +470,16 @@ footer a{color:var(--brand)}
     <li><a href="/free/tw-1pager.pdf"><span class="ktb-dd-niche">帶著走</span><span class="ktb-dd-name">免費一頁式指南（PDF）</span><span class="ktb-dd-desc">交通・入境・退稅・付款一頁。</span><span class="ktb-dd-tag">PDF&nbsp;↗</span></a></li>
   </ul>
 </section>
-<!-- KTB-DEEPDIVE:END -->
+<!-- KTB-DEEPDIVE:END -->      </div>
+    </details>
 
-</div>
-<!-- KTB-SHARE:START -->
-<style id="ktbShareCss">
-.kts{margin:12px 0 16px;border:1px solid #d7e0ea;background:#eef2f7;border-radius:12px;padding:10px 11px}
-.kts-t{font-size:12.5px;font-weight:800;color:#33475b;margin:0 0 2px;line-height:1.35}
-.kts-s{font-size:11.5px;color:#5b6b7c;line-height:1.45;margin:0 0 8px}
-.kts-row{display:flex;flex-wrap:wrap;gap:6px}
-.kts-b{flex:1 1 0;min-width:86px;display:flex;align-items:center;justify-content:center;gap:4px;
-  font-family:inherit;font-size:12.5px;font-weight:800;line-height:1.15;padding:9px 8px;border-radius:9px;
-  border:1px solid #cfdae5;background:#fff;color:#33475b;text-decoration:none;cursor:pointer;white-space:nowrap;overflow:hidden}
-.kts-b:active{transform:scale(.98)}
-.kts-b.wa{background:#e8f8ee;border-color:#a8e0bd;color:#14663a}
-.kts-b.li{background:#e9f9ee;border-color:#a9e6bf;color:#0f6b3d}
-.kts-b.sms{background:#e8f1ff;border-color:#b9d3f7;color:#1f4f8f}
-.kts-b.wx{background:#e6f8ef;border-color:#a5e3c4;color:#0b6b3a}
-.kts-b.qq{background:#e6f6fe;border-color:#aad9f2;color:#135e86}
-.kts-b.cp{background:#3f6b55;border-color:#3f6b55;color:#fff}
-.kts-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,10px);background:#2b2620;color:#fff;
-  font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:100px;opacity:0;pointer-events:none;
-  transition:opacity .18s ease,transform .18s ease;z-index:999;max-width:88vw;text-align:center}
-.kts-toast.on{opacity:1;transform:translate(-50%,0)}
-@media(max-width:430px){.kts-b{font-size:12px;padding:8px 6px;min-width:0}}
-</style>
-<div class="kts" id="ktbShare">
-  <p class="kts-t">傳給同行的旅伴 — 一鍵分享</p>
-  <p class="kts-s">免費韓國旅行網頁App：各路線、交通、地圖、餐廳候位時間</p>
-  <div class="kts-row" data-kts-msg="我在用的免費韓國旅行網頁App（Korea Travel Bible）：各路線、交通、地圖、餐廳實際候位時間都在裡面: https://koreatravelbible.com/tw/">
-    <a class="kts-b li" href="https://line.me/R/msg/text/?%E6%88%91%E5%9C%A8%E7%94%A8%E7%9A%84%E5%85%8D%E8%B2%BB%E9%9F%93%E5%9C%8B%E6%97%85%E8%A1%8C%E7%B6%B2%E9%A0%81App%EF%BC%88Korea%20Travel%20Bible%EF%BC%89%EF%BC%9A%E5%90%84%E8%B7%AF%E7%B7%9A%E3%80%81%E4%BA%A4%E9%80%9A%E3%80%81%E5%9C%B0%E5%9C%96%E3%80%81%E9%A4%90%E5%BB%B3%E5%AF%A6%E9%9A%9B%E5%80%99%E4%BD%8D%E6%99%82%E9%96%93%E9%83%BD%E5%9C%A8%E8%A3%A1%E9%9D%A2%3A%20https%3A%2F%2Fkoreatravelbible.com%2Ftw%2F" target="_blank" rel="noopener">LINE</a>
-    <button class="kts-b cp" type="button" onclick="ktsCopy(this)">🔗 複製</button>
-  </div>
-  <div class="kts-toast" id="ktsToast" role="status" aria-live="polite">已複製連結，直接貼給旅伴即可</div>
-</div>
-<script>/*KTB-SHARE*/(function(){window.ktsCopy=function(btn){var row=btn&&btn.parentNode;var msg=(row&&row.getAttribute&&row.getAttribute('data-kts-msg'))||'';var t=document.getElementById('ktsToast');
-function done(){if(!t)return;t.classList.add('on');clearTimeout(t.__h);t.__h=setTimeout(function(){t.classList.remove('on');},2400);}
-function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
-if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){legacy(msg);done();});}else{legacy(msg);done();}};})();</script>
-<!-- KTB-SHARE:END -->
-
-
-
-<div class="install">
-  <p class="t">加到主畫面 — 10 秒，免費</p>
-  <ul>
-    <li><b>iPhone（Safari）:</b> 分享 <b>⤴</b> → <b>加入主畫面</b></li>
-    <li><b>Android（Chrome）:</b> <b>⋮</b> → <b>加到主畫面</b></li>
-  </ul>
-  <p class="n">不用 App Store、不用註冊。從主畫面圖示一點就開（除了 Google 的統計與廣告代碼，不載入其他外部資源；存過一次就能離線開）。</p>
-</div>
-
-<div class="ok"><b>台灣/香港旅遊指南・部落客 × 韓國在地人 交叉驗證</b><br>
-不是網紅清單：先看繁中韓國旅遊指南、部落客與 PTT・Dcard 是否指向同一處，再確認韓國在地人現在還會去。109處中有10處附完整依據：出處、查核日期，以及說法衝突時我們選了哪一邊。營業時間每日複核，出處 2026-11-28 重新交叉比對。入選與排序不含付費位。</div>
-
-
-
-
-
-
-<!-- KTB-MIXCOURSE:START -->
-<style id="ktbMixCss">
-.kmc{margin:0 0 26px}
-.kmc .mc-lgd{font-size:13px;color:var(--ink2);margin:0 0 10px;line-height:1.55}
-.kmc .mc-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 13px 11px;box-shadow:0 1px 2px rgba(16,40,34,.06)}
-.kmc .mc-hd{border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:2px}
-.kmc .mc-kick{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--brand2)}
-.kmc .mc-name{display:block;font-size:15.5px;font-weight:800;line-height:1.35;margin:2px 0 3px}
-.kmc .mc-meta{display:block;font-size:12px;color:var(--ink2);line-height:1.5}
-.kmc .mc-day{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin:12px 0 2px}
-.kmc ol{list-style:none;margin:0;padding:0}
-.kmc li{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
-.kmc li.mc-first{border-top:0}
-.kmc .mc-t{flex:0 0 42px;font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--brand2);padding-top:2px}
-.kmc .mc-b{flex:1;min-width:0}
-.kmc .mc-p{font-size:14.5px;font-weight:800;line-height:1.35;color:var(--ink)}
-.kmc .mc-ko{font-weight:600;font-size:12.5px;color:var(--ink2);margin-left:4px;word-break:keep-all}
-.kmc .mc-bg{display:inline-block;font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;margin-left:5px;vertical-align:2px;line-height:1.5}
-.kmc .mc-gc{background:#eef4f2;color:#0b5d4f;border:1px solid #cfdfda}
-.kmc .mc-lp{background:#fdf1e9;color:#a4451a;border:1px solid #f0d3bf}
-.kmc .mc-s{display:block;font-size:12.5px;color:var(--ink2);line-height:1.55;margin-top:3px}
-.kmc .mc-why{display:block;font-size:12.5px;color:#134a30;background:var(--okbg);border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}
-.kmc .mc-w{display:block;font-size:12.5px;color:#7a4a12;background:#fdf3e6;border:1px solid #f0dcc2;border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}
-.kmc .mc-l{display:block;font-size:12.5px;color:#33475b;background:#eef2f7;border:1px solid #d7e0ea;border-radius:7px;padding:6px 9px;margin-top:4px;line-height:1.55}
-.kmc .mc-why b{color:#0b5d4f}
-.kmc .mc-warn{background:var(--warnbg);border-left:3px solid var(--warn);color:#6d2f10;padding:9px 11px;border-radius:0 8px 8px 0;font-size:13px;line-height:1.55;margin:11px 0 0}
-.kmc .mc-ft{font-size:11.5px;color:var(--ink2);line-height:1.55;margin:9px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
-nav.chips a.mc-chip{background:#fdf1e9;border-color:#f0d3bf;color:#a4451a;font-weight:700}
-nav.chips a.mc-chip .mc-chip-b{font-size:11px}
-@media (max-width:430px){.kmc .mc-t{flex:0 0 38px;font-size:12px}.kmc .mc-p{font-size:14px}}
-</style>
-<section id="mixcourse" class="kmc">
-  <h2><span class="n">🔥</span>不會韓文怎麼點餐？首爾哪裡吃不用排很久？</h2>
-  <p class="mc-lgd"><b>Guide Consensus</b>＝這個語言至少有2份資料共同點名（這裡是2份），並經韓國資料確認。<b>[🔥 Korean Local Pick]</b>＝不在那些清單裡、首爾人自己在用的地方（2026-11-28的109處每日檢查確認營業）。兩者刻意分開標示，看標籤就知道每個點來自哪一份清單。</p>
-  <div class="mc-card">
-    <div class="mc-hd">
-      <span class="mc-kick">TW · 景福宮・北村韓屋村・N首爾塔</span>
-      <span class="mc-name">一天：景福宮 → 通仁市場 → 北村 → 清溪川 → N首爾塔</span>
-      <span class="mc-meta">5個點 · 1天 · 繁體中文來源2份 + 韓國現地確認 · 狀態: PARTIAL</span>
-    </div>
-    <ol>
-    <div class="mc-day">第一天 · 景福宮 → 通仁市場 → 北村 → 清溪川 → N首爾塔</div>
-    <li class="mc-first"><div class="mc-t">09:30</div><div class="mc-b"><div class="mc-p">景福宮<span class="mc-ko">경복궁</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">週二休。09:00–18:00，閉園前1小時停止入場。3,000韓元，穿韓服免費。走到通仁市場約9分鐘（575m，西門外）。</span></div></li>
-    <li><div class="mc-t">11:00</div><div class="mc-b"><div class="mc-p">通仁市場<span class="mc-ko">통인시장</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> 為什麼在地人來：先買500韓元的銅板，再到貼著標記的店換成便當菜；首爾人帶小孩在下午3點前來（平日15:00、週末16:00停售銅板）。</span><span class="mc-s">市場07:00–21:00 · 便當咖啡館11:00–15:00（週末16:00）· 銅板10個5,000韓元 · 週一與每月第三個週日休（2026-04-01起·Google仍標週二休）</span><span class="mc-w">⏱️ 12:00–14:00最擠（團體客與午餐客最多）· 11:00開門或平日11:30前最順 · 不接受預約，現場排隊（團體先詢問）</span><span class="mc-l">🕒 便當咖啡館11:00–15:00（週末16:00），沒有午休 · 銅板在關門前1小時停售（平日15:00、週末16:00）· 顧客中心施工（2026-09-29~2027-01-30）：銅板改在對面臨時店販售、用餐為戶外座位 — 當天以現場公告為準</span></div></li>
-    <li><div class="mc-t">13:30</div><div class="mc-b"><div class="mc-p">北村韓屋村<span class="mc-ko">북촌한옥마을</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">免費，10:00–17:00。這裡是住宅巷弄，安靜是重點；觀光巴士時段10:00–16:00最擠。</span></div></li>
-    <li><div class="mc-t">16:30</div><div class="mc-b"><div class="mc-p">清溪川<span class="mc-ko">청계천</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> 為什麼在地人來：在車道下5公尺、全長5.8公里的水圳，每座橋都有下樓的階梯；21點以後鐘路段最安靜，首爾人下班後把它當散步道。</span><span class="mc-s">24小時開放 · 免費 · 推車請走廣場一側的緩坡 · 從北村1.5公里，可搭2站公車</span></div></li>
-    <li><div class="mc-t">18:30</div><div class="mc-b"><div class="mc-p">N首爾塔<span class="mc-ko">N서울타워</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">10:00–22:30（週末23:00）。觀景台付費、愛情鎖平台免費。清溪川→明洞轉地鐵，再上南山。<b>2027 年 1 月 1 日至 3 月 31 日觀景台因改裝暫停開放（Klook 商品頁日期），購票前請先確認日期。</b></span></div></li>
-    </ol>
-    <div class="mc-warn">週二景福宮休，這條路線週二不成立；那天改用昌德宮、德壽宮。</div>
-    <p class="mc-ft">營業時間與價格取自2026-11-28的109處每日檢查所記錄的公開值（今天沒有重新觀測）。在地點位只標示為現地確認過的地點，不寫評論件數。狀態PARTIAL：這兩份繁體中文來源的共同項不到8個，我們沒有用庫存補滿，就停在5個。</p>
-  </div>
-</section>
-<!-- KTB-MIXCOURSE:END -->
-
+    <details class="ktb-fold" id="numbers-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">📊</span>
+        <span class="kf-tx"><b>全部數字：機場・交通卡・退稅・付款・地圖</b><small>AREX 13,000／4,750 韓元・氣候同行卡・退稅級距・440 台售票機</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
+      <div class="kf-body">
 <nav class="chips">
   <a class="mc-chip" href="#mixcourse"><span class="mc-chip-b">🔥</span> <span>路線＋在地點</span></a>
   <a href="#answer">K-ETA 2027</a>
@@ -481,9 +492,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   <a href="#maps">⑥ 地圖</a>
   <a href="#book">⑦ 訂位與排隊</a>
   <a href="#winter">⑧ 冬天去首爾</a>
-</nav>
-
-<section id="answer">
+</nav><section id="answer">
   <h2><span class="n">✓</span>2027 去韓國還要 K-ETA 嗎？跟 e-Arrival Card 差在哪？</h2>
   <p class="lead">先看入境文件的答案，下面是票價與卡片。</p>
   <table>
@@ -666,7 +675,69 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   <p class="small">小技巧：這串韓文也是給計程車司機看的字。截圖 Naver 的釘點，比英文地址好用。</p>
 </section>
 
-<section id="book">
+      </div>
+    </details>
+
+    <details class="ktb-fold" id="more-fold">
+      <summary>
+        <span class="kf-ic" aria-hidden="true">🧭</span>
+        <span class="kf-tx"><b>路線・冬天・預約・深挖攻略・分享</b><small>一日路線・冬天室內走法・免韓語訂位・四篇深頁・加到主畫面</small></span>
+        <span class="kf-x" aria-hidden="true">＋</span>
+      </summary>
+      <div class="kf-body">
+<!-- KTB-MIXCOURSE:START -->
+<style id="ktbMixCss">
+.kmc{margin:0 0 26px}
+.kmc .mc-lgd{font-size:13px;color:var(--ink2);margin:0 0 10px;line-height:1.55}
+.kmc .mc-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 13px 11px;box-shadow:0 1px 2px rgba(16,40,34,.06)}
+.kmc .mc-hd{border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:2px}
+.kmc .mc-kick{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--brand2)}
+.kmc .mc-name{display:block;font-size:15.5px;font-weight:800;line-height:1.35;margin:2px 0 3px}
+.kmc .mc-meta{display:block;font-size:12px;color:var(--ink2);line-height:1.5}
+.kmc .mc-day{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin:12px 0 2px}
+.kmc ol{list-style:none;margin:0;padding:0}
+.kmc li{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.kmc li.mc-first{border-top:0}
+.kmc .mc-t{flex:0 0 42px;font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--brand2);padding-top:2px}
+.kmc .mc-b{flex:1;min-width:0}
+.kmc .mc-p{font-size:14.5px;font-weight:800;line-height:1.35;color:var(--ink)}
+.kmc .mc-ko{font-weight:600;font-size:12.5px;color:var(--ink2);margin-left:4px;word-break:keep-all}
+.kmc .mc-bg{display:inline-block;font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;margin-left:5px;vertical-align:2px;line-height:1.5}
+.kmc .mc-gc{background:#eef4f2;color:#0b5d4f;border:1px solid #cfdfda}
+.kmc .mc-lp{background:#fdf1e9;color:#a4451a;border:1px solid #f0d3bf}
+.kmc .mc-s{display:block;font-size:12.5px;color:var(--ink2);line-height:1.55;margin-top:3px}
+.kmc .mc-why{display:block;font-size:12.5px;color:#134a30;background:var(--okbg);border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}
+.kmc .mc-w{display:block;font-size:12.5px;color:#7a4a12;background:#fdf3e6;border:1px solid #f0dcc2;border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}
+.kmc .mc-l{display:block;font-size:12.5px;color:#33475b;background:#eef2f7;border:1px solid #d7e0ea;border-radius:7px;padding:6px 9px;margin-top:4px;line-height:1.55}
+.kmc .mc-why b{color:#0b5d4f}
+.kmc .mc-warn{background:var(--warnbg);border-left:3px solid var(--warn);color:#6d2f10;padding:9px 11px;border-radius:0 8px 8px 0;font-size:13px;line-height:1.55;margin:11px 0 0}
+.kmc .mc-ft{font-size:11.5px;color:var(--ink2);line-height:1.55;margin:9px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
+nav.chips a.mc-chip{background:#fdf1e9;border-color:#f0d3bf;color:#a4451a;font-weight:700}
+nav.chips a.mc-chip .mc-chip-b{font-size:11px}
+@media (max-width:430px){.kmc .mc-t{flex:0 0 38px;font-size:12px}.kmc .mc-p{font-size:14px}}
+</style>
+<section id="mixcourse" class="kmc">
+  <h2><span class="n">🔥</span>不會韓文怎麼點餐？首爾哪裡吃不用排很久？</h2>
+  <p class="mc-lgd"><b>Guide Consensus</b>＝這個語言至少有2份資料共同點名（這裡是2份），並經韓國資料確認。<b>[🔥 Korean Local Pick]</b>＝不在那些清單裡、首爾人自己在用的地方（2026-11-28的109處每日檢查確認營業）。兩者刻意分開標示，看標籤就知道每個點來自哪一份清單。</p>
+  <div class="mc-card">
+    <div class="mc-hd">
+      <span class="mc-kick">TW · 景福宮・北村韓屋村・N首爾塔</span>
+      <span class="mc-name">一天：景福宮 → 通仁市場 → 北村 → 清溪川 → N首爾塔</span>
+      <span class="mc-meta">5個點 · 1天 · 繁體中文來源2份 + 韓國現地確認 · 狀態: PARTIAL</span>
+    </div>
+    <ol>
+    <div class="mc-day">第一天 · 景福宮 → 通仁市場 → 北村 → 清溪川 → N首爾塔</div>
+    <li class="mc-first"><div class="mc-t">09:30</div><div class="mc-b"><div class="mc-p">景福宮<span class="mc-ko">경복궁</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">週二休。09:00–18:00，閉園前1小時停止入場。3,000韓元，穿韓服免費。走到通仁市場約9分鐘（575m，西門外）。</span></div></li>
+    <li><div class="mc-t">11:00</div><div class="mc-b"><div class="mc-p">通仁市場<span class="mc-ko">통인시장</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> 為什麼在地人來：先買500韓元的銅板，再到貼著標記的店換成便當菜；首爾人帶小孩在下午3點前來（平日15:00、週末16:00停售銅板）。</span><span class="mc-s">市場07:00–21:00 · 便當咖啡館11:00–15:00（週末16:00）· 銅板10個5,000韓元 · 週一與每月第三個週日休（2026-04-01起·Google仍標週二休）</span><span class="mc-w">⏱️ 12:00–14:00最擠（團體客與午餐客最多）· 11:00開門或平日11:30前最順 · 不接受預約，現場排隊（團體先詢問）</span><span class="mc-l">🕒 便當咖啡館11:00–15:00（週末16:00），沒有午休 · 銅板在關門前1小時停售（平日15:00、週末16:00）· 顧客中心施工（2026-09-29~2027-01-30）：銅板改在對面臨時店販售、用餐為戶外座位 — 當天以現場公告為準</span></div></li>
+    <li><div class="mc-t">13:30</div><div class="mc-b"><div class="mc-p">北村韓屋村<span class="mc-ko">북촌한옥마을</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">免費，10:00–17:00。這裡是住宅巷弄，安靜是重點；觀光巴士時段10:00–16:00最擠。</span></div></li>
+    <li><div class="mc-t">16:30</div><div class="mc-b"><div class="mc-p">清溪川<span class="mc-ko">청계천</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> 為什麼在地人來：在車道下5公尺、全長5.8公里的水圳，每座橋都有下樓的階梯；21點以後鐘路段最安靜，首爾人下班後把它當散步道。</span><span class="mc-s">24小時開放 · 免費 · 推車請走廣場一側的緩坡 · 從北村1.5公里，可搭2站公車</span></div></li>
+    <li><div class="mc-t">18:30</div><div class="mc-b"><div class="mc-p">N首爾塔<span class="mc-ko">N서울타워</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">10:00–22:30（週末23:00）。觀景台付費、愛情鎖平台免費。清溪川→明洞轉地鐵，再上南山。<b>2027 年 1 月 1 日至 3 月 31 日觀景台因改裝暫停開放（Klook 商品頁日期），購票前請先確認日期。</b></span></div></li>
+    </ol>
+    <div class="mc-warn">週二景福宮休，這條路線週二不成立；那天改用昌德宮、德壽宮。</div>
+    <p class="mc-ft">營業時間與價格取自2026-11-28的109處每日檢查所記錄的公開值（今天沒有重新觀測）。在地點位只標示為現地確認過的地點，不寫評論件數。狀態PARTIAL：這兩份繁體中文來源的共同項不到8個，我們沒有用庫存補滿，就停在5個。</p>
+  </div>
+</section>
+<!-- KTB-MIXCOURSE:END --><section id="book">
   <h2><span class="n">7</span>沒有韓國門號，要怎麼訂位、怎麼排隊？</h2>
   <p class="lead">兩個是省掉排隊，一個是趁機場 Wi-Fi 還在你手上的資料交接。先說順序：不用韓國門號也能完成的預約是這兩種。</p>
   <p><b>火車：</b>Korail 英文訂票網站收海外卡，不會問韓國門號；首爾–釜山票價與開賣日整理在<a href="/cn/ktx-korail-booking-2026/">KTX 這一頁</a>（簡體中文，但票價表與日期可以直接讀）。<b>餐廳：</b><b>Catchtable GLOBAL</b> 用 Google／Apple／Email 登入，訂金收海外卡；<b>Tableling</b> 候位在店內機台抽，不用 App 也不用門號。店家若放紙本名單，寫上羅馬拼音的名字，並待在聽得到的地方。</p>
@@ -764,14 +835,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   
 </section>
 
-  <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
-<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
-  <p class="ktb-ps-t"><b>付費下載只有兩項：</b>109 處地圖包 <b>$4.00</b> · 55 頁指南＋同一份地圖 <b>$10.40</b>。折扣碼 <b>KTBWEEK20</b> 已寫進每條連結（原價 $4.99 · $12.99），含稅，至 2026-12-06 09:00（首爾時間）。</p>
-  <p class="ktb-ps-a"><a href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">地圖包 — $4.00&nbsp;↗</a> · <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">指南＋地圖 — $10.40&nbsp;↗</a> · <a href="#trip-prep">在行程裡看這兩項&nbsp;↑</a></p>
-  <p class="ktb-ps-f">結帳由 Creem 處理；數位商品下載後不退。上面的免費 PDF 不用折扣碼、不用信箱、不用註冊。</p>
-</section>
-
-<section>
+  <section>
   <h2><span class="n">＋</span>這頁怎麼用</h2>
   <ol class="steps">
     <li><b>離線存起來</b>：瀏覽器選單 → 儲存頁面，或直接截圖。這頁除了 Google 的統計與廣告代碼外不載入其他外部資源，沒有訊號也開得起來。</li>
@@ -781,9 +845,67 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
 </section>
 
 
+<div class="ok"><b>台灣/香港旅遊指南・部落客 × 韓國在地人 交叉驗證</b><br>
+不是網紅清單：先看繁中韓國旅遊指南、部落客與 PTT・Dcard 是否指向同一處，再確認韓國在地人現在還會去。109處中有10處附完整依據：出處、查核日期，以及說法衝突時我們選了哪一邊。營業時間每日複核，出處 2026-11-28 重新交叉比對。入選與排序不含付費位。</div><div class="install">
+  <p class="t">加到主畫面 — 10 秒，免費</p>
+  <ul>
+    <li><b>iPhone（Safari）:</b> 分享 <b>⤴</b> → <b>加入主畫面</b></li>
+    <li><b>Android（Chrome）:</b> <b>⋮</b> → <b>加到主畫面</b></li>
+  </ul>
+  <p class="n">不用 App Store、不用註冊。從主畫面圖示一點就開（除了 Google 的統計與廣告代碼，不載入其他外部資源；存過一次就能離線開）。</p>
+</div><!-- KTB-SHARE:START -->
+<style id="ktbShareCss">
+.kts{margin:12px 0 16px;border:1px solid #d7e0ea;background:#eef2f7;border-radius:12px;padding:10px 11px}
+.kts-t{font-size:12.5px;font-weight:800;color:#33475b;margin:0 0 2px;line-height:1.35}
+.kts-s{font-size:11.5px;color:#5b6b7c;line-height:1.45;margin:0 0 8px}
+.kts-row{display:flex;flex-wrap:wrap;gap:6px}
+.kts-b{flex:1 1 0;min-width:86px;display:flex;align-items:center;justify-content:center;gap:4px;
+  font-family:inherit;font-size:12.5px;font-weight:800;line-height:1.15;padding:9px 8px;border-radius:9px;
+  border:1px solid #cfdae5;background:#fff;color:#33475b;text-decoration:none;cursor:pointer;white-space:nowrap;overflow:hidden}
+.kts-b:active{transform:scale(.98)}
+.kts-b.wa{background:#e8f8ee;border-color:#a8e0bd;color:#14663a}
+.kts-b.li{background:#e9f9ee;border-color:#a9e6bf;color:#0f6b3d}
+.kts-b.sms{background:#e8f1ff;border-color:#b9d3f7;color:#1f4f8f}
+.kts-b.wx{background:#e6f8ef;border-color:#a5e3c4;color:#0b6b3a}
+.kts-b.qq{background:#e6f6fe;border-color:#aad9f2;color:#135e86}
+.kts-b.cp{background:#3f6b55;border-color:#3f6b55;color:#fff}
+.kts-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,10px);background:#2b2620;color:#fff;
+  font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:100px;opacity:0;pointer-events:none;
+  transition:opacity .18s ease,transform .18s ease;z-index:999;max-width:88vw;text-align:center}
+.kts-toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:430px){.kts-b{font-size:12px;padding:8px 6px;min-width:0}}
+</style>
+<div class="kts" id="ktbShare">
+  <p class="kts-t">傳給同行的旅伴 — 一鍵分享</p>
+  <p class="kts-s">免費韓國旅行網頁App：各路線、交通、地圖、餐廳候位時間</p>
+  <div class="kts-row" data-kts-msg="我在用的免費韓國旅行網頁App（Korea Travel Bible）：各路線、交通、地圖、餐廳實際候位時間都在裡面: https://koreatravelbible.com/tw/">
+    <a class="kts-b li" href="https://line.me/R/msg/text/?%E6%88%91%E5%9C%A8%E7%94%A8%E7%9A%84%E5%85%8D%E8%B2%BB%E9%9F%93%E5%9C%8B%E6%97%85%E8%A1%8C%E7%B6%B2%E9%A0%81App%EF%BC%88Korea%20Travel%20Bible%EF%BC%89%EF%BC%9A%E5%90%84%E8%B7%AF%E7%B7%9A%E3%80%81%E4%BA%A4%E9%80%9A%E3%80%81%E5%9C%B0%E5%9C%96%E3%80%81%E9%A4%90%E5%BB%B3%E5%AF%A6%E9%9A%9B%E5%80%99%E4%BD%8D%E6%99%82%E9%96%93%E9%83%BD%E5%9C%A8%E8%A3%A1%E9%9D%A2%3A%20https%3A%2F%2Fkoreatravelbible.com%2Ftw%2F" target="_blank" rel="noopener">LINE</a>
+    <button class="kts-b cp" type="button" onclick="ktsCopy(this)">🔗 複製</button>
+  </div>
+  <div class="kts-toast" id="ktsToast" role="status" aria-live="polite">已複製連結，直接貼給旅伴即可</div>
+</div>
+<script>/*KTB-SHARE*/(function(){window.ktsCopy=function(btn){var row=btn&&btn.parentNode;var msg=(row&&row.getAttribute&&row.getAttribute('data-kts-msg'))||'';var t=document.getElementById('ktsToast');
+function done(){if(!t)return;t.classList.add('on');clearTimeout(t.__h);t.__h=setTimeout(function(){t.classList.remove('on');},2400);}
+function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){legacy(msg);done();});}else{legacy(msg);done();}};})();</script>
+<!-- KTB-SHARE:END -->      </div>
+    </details>
+
+
+  </div>
+
+<span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
+<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
+  <p class="ktb-ps-t"><b>付費下載只有兩項：</b>109 處地圖包 <b>$4.00</b> · 55 頁指南＋同一份地圖 <b>$10.40</b>。折扣碼 <b>KTBWEEK20</b> 已寫進每條連結（原價 $4.99 · $12.99），含稅，至 2026-12-06 09:00（首爾時間）。</p>
+  <p class="ktb-norefund">數位檔案：下載後恕不退款。</p>
+  <p class="ktb-ps-a"><a href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">地圖包 — $4.00&nbsp;↗</a> · <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">指南＋地圖 — $10.40&nbsp;↗</a> · <a href="#trip-prep">在行程裡看這兩項&nbsp;↑</a></p>
+  <p class="ktb-ps-f">結帳由 Creem 處理；數位商品下載後不退。上面的免費 PDF 不用折扣碼、不用信箱、不用註冊。</p>
+</section>
+
+
 <footer>
   <p class="ktb-foot-aff"><b>關於聯盟連結：</b>透過本頁部分連結完成預訂時，您支付的價格與官網相同，我們可能取得少量佣金。</p>
-  <p><b>Korea Travel Bible</b> — 由長住首爾的編輯撰寫。<b>姓名與所屬不公開。</b>本頁不轉載評論內容、評分或地圖圖像，只使用數字與連結。</p>
+  <p><b>Korea Travel Bible</b> — 地點選取：先收集中文・日文・英文旅遊書與社群真的推薦的地方，再到韓國官方與營運頁面核對營業時間・公休日・票價，每天複核。上榜不收費。本頁不轉載評論內容、評分或地圖圖像，只使用數字與連結。</p>
   <p><b>最後複核 2026-11-30。</b>來源：AREX 票價與時刻頁、首爾市與首爾交通公社的氣候同行卡公告、韓國關稅廳與 VisitKorea 退稅說明、仁川機場巴士票價、WOWPASS 與 T-money 營運方頁面。價格、時間與制度隨時會變，修正會先更新在本頁。購買當天的實際條件，請以各節的官方連結為準。</p>
   <p><b>不是旅遊建議，也不是代訂服務。</b>不提供訂位、代購、導遊，也不提供醫療或法律建議。聯盟連結均已標示，內文與其獨立。</p>
   <p><b>隱私：</b>本頁來自其他網域的腳本有兩個：Google Analytics 4（googletagmanager.com 的 gtag.js，以彙總方式統計瀏覽次數與免費 PDF 下載，並可能設置 Cookie：_ga、_ga_*）與投放廣告的 Google AdSense（廣告 Cookie 可在 adssettings.google.com 關閉）。不收集姓名、不需帳號，兩者都不指名或識別任何個人。詳見<a href="/privacy.html">隱私權政策</a>。</p>
@@ -831,6 +953,21 @@ var g=document.querySelector('.install');if(g&&window.gtag){g.addEventListener('
 <script src="/assets/ktb-pdf-track.js" defer></script>
 <script>/* KTB service worker: installable app + never a stale cache (see /sw.js) */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
+</script>
+<script>/* KTB-FIRSTSCREEN-V1 — a link into a folded section (#trip-prep from the tab bar,
+   or a chip inside a fold) opens that fold before the browser scrolls, in every browser. */
+(function(){
+  function openHash(){
+    var h=location.hash; if(!h||h.length<2) return;
+    var el=document.getElementById(h.slice(1)); if(!el) return;
+    var n=el;
+    while(n){ if(n.tagName==='DETAILS'){ n.open=true; } n=n.parentElement; }
+    if(el.scrollIntoView){ try{ el.scrollIntoView(); }catch(e){} }
+  }
+  window.addEventListener('hashchange',openHash);
+  window.addEventListener('load',openHash);
+  if(location.hash) openHash();
+})();
 </script>
 <script src="/assets/ktb-tabbar.js?v=20261130b" defer></script>
 <script src="/assets/ktb-install.js?v=20261130a" defer></script>

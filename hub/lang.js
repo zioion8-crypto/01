@@ -53,7 +53,7 @@ window.KTB_I18N = {
     'home.f2': '<b>Places:</b> 109 pins — 103 re-checked 2026-12-01, the 6 street-level anchors weekly. Hours and prices change; check the operator or the map link before you go.',
     'home.f3': 'More from Korea Travel Bible: <a href="../free/">Free Seoul 30-pin map</a> · <a href="../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../tools/order-card/">Korean order &amp; allergy card</a> · <a href="../en/">Transit, tax &amp; payment cheat sheet</a>',
     'home.brand': 'KTB Hub also runs a Simplified Chinese edition on Xiaohongshu, with the same checked places. <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">Xiaohongshu profile ↗</a> · <a href="/cn/">Simplified Chinese edition →</a>',
-    'home.f4': '© 2026 Korea Travel Bible. Written by a long-term Seoul resident; name and affiliation are not published.',
+    'home.f4': '© 2026 Korea Travel Bible. Places are chosen by first collecting what travel books and communities in each region (Chinese, Japanese, English, Spanish) actually recommend, then checking each one against the operator\'s official page — hours, closing days, fares — and re-checking daily. No place pays to be listed.',
 
     'nb.kicker': 'KTB Hub · Find nearby',
     'city.Seoul': 'Seoul', 'city.Busan': 'Busan', 'city.Jeju': 'Jeju',
@@ -209,7 +209,7 @@ window.KTB_I18N = {
     'home.f2': '<b>場所：</b>109ピンは2026-12-01に103か所を再確認（残り6か所の通り単位スポットは週1回）。営業時間や価格は変わります。出かける前に営業元か地図リンクで確認してください。',
     'home.f3': 'Korea Travel Bible のほかのツール：<a href="../free/">無料ソウル30ピンマップ</a> · <a href="../tools/subway-cost-calc/">交通費計算機</a> · <a href="../tools/order-card/">韓国語 注文・アレルギーカード</a> · <a href="../ja/">交通・免税・支払いの一覧表</a>',
     'home.brand': 'KTB Hub は Xiaohongshu（小红书）でも <b lang="zh-Hans">首尔攻略 KTB</b> として、同じ内容を簡体字中国語で出しています。 <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">小红书のプロフィール ↗</a> · <a href="./?lang=cn">简体中文版 →</a>',
-    'home.f4': '© 2026 Korea Travel Bible. ソウルに長く住む編集者による匿名編集（氏名・所属は非公開）。',
+    'home.f4': '© 2026 Korea Travel Bible. 掲載地点は「中国語・日本語・英語の旅行書とコミュニティで実際に挙がっている場所 → 韓国の公式・運営ページで営業時間・定休日・運賃を照合 → 毎日更新」の順で選んでいます。掲載にお金はかかりません。',
 
     'nb.kicker': 'KTB Hub · 近くを探す',
     'city.Seoul': 'ソウル', 'city.Busan': 'プサン', 'city.Jeju': 'チェジュ',
@@ -365,7 +365,7 @@ window.KTB_I18N = {
     'home.f2': '<b>景點：</b>109 個定位點於 2026-12-01 重新核對 103 處（其餘 6 處街區型地點每週核對）。營業時間與價格會變，出發前請看店家或地圖連結。',
     'home.f3': 'Korea Travel Bible 的其他工具：<a href="../free/">免費首爾 30 點地圖</a> · <a href="../tools/subway-cost-calc/">交通費計算機</a> · <a href="../tools/order-card/">韓語點餐・過敏卡</a> · <a href="../tw/">交通、退稅、付款總表</a>',
     'home.brand': 'KTB Hub 在小紅書（小红书）也叫做「<b lang="zh-Hans">首尔攻略 KTB</b>」，簡體中文版內容相同。 <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">小紅書主頁 ↗</a> · <a href="./?lang=cn">简体中文版 →</a>',
-    'home.f4': '© 2026 Korea Travel Bible. 由長住首爾的編輯匿名撰寫，姓名與所屬不公開。',
+    'home.f4': '© 2026 Korea Travel Bible. 地點選取：先收集中文・日文・英文旅遊書與社群真的推薦的地方，再到韓國官方與營運頁面核對營業時間・公休日・票價，每天複核。上榜不收費。',
 
     'nb.kicker': 'KTB Hub · 找附近',
     'city.Seoul': '首爾', 'city.Busan': '釜山', 'city.Jeju': '濟州',
@@ -521,7 +521,7 @@ window.KTB_I18N = {
     'home.f2': '<b>景点：</b>109 个地点于 2026-12-01 重新核对 103 处（其余 6 处街区型地点每周核对）。营业时间与价格会变，出发前请看店家或地图链接。',
     'home.f3': 'Korea Travel Bible 的其他工具：<a href="../free/">免费首尔 30 个地点地图</a> · <a href="../tools/subway-cost-calc/">交通费计算器</a> · <a href="../tools/order-card/">韩语点餐・过敏卡</a> · <a href="../cn/">交通、退税、付款总表</a>',
     'home.brand': '小红书同名账号：<b>首尔攻略 KTB</b> <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">→ 打开小红书</a>（小编现场核对 109 处，简体中文）。这里的简体中文版内容相同。',
-    'home.f4': '© 2026 Korea Travel Bible. 由长住首尔的编辑匿名撰写，姓名与所属不公开。',
+    'home.f4': '© 2026 Korea Travel Bible. 地点选取：先收集中文・日文・英文旅行书与社区真的推荐的地方，再到韩国官方与运营方页面核对营业时间・休息日・票价，每天复核。上榜不收费。',
 
     'nb.kicker': 'KTB Hub · 找附近',
     'city.Seoul': '首尔', 'city.Busan': '釜山', 'city.Jeju': '济州',
