@@ -9,7 +9,7 @@
   var CITYORDER = { Seoul: 1, Busan: 2, Jeju: 3 };
 
   var st = {
-    all: [], groups: {}, gcn: {}, gzh: {}, favs: {},
+    all: [], groups: {}, gcn: {}, gzh: {}, gja: {}, favs: {},
     city: '', grp: '', cat: '', q: '',
     sort: 'market', savedOnly: false, shown: 12,
     dist: null, ready: false, located: false,
@@ -45,14 +45,19 @@
   function catName(c) { return T('cat.' + c); }
   function cityName(c) { return T('city.' + c); }
 
-  /* ---------- Chinese place names (the list must read as Chinese on ?lang=cn / ?lang=zh) ---------- */
+  /* ---------- place names by market: cn (简体) / zh (繁體) / ja (日本語)
+     The list, the filters and the pick cards must read in the screen's language;
+     English stays only where the master list has no name in that language. ---------- */
   function chinese() {
     var l = H.lang();
     return l === 'cn' ? 'cn' : (l === 'zh' ? 'zh' : null);
   }
   function nameOf(s) {
-    var l = chinese();
-    return (l && s[l]) || s.en;
+    var l = H.lang();
+    if (l === 'cn') return s.cn || s.en;
+    if (l === 'zh') return s.zh || s.en;
+    if (l === 'ja') return s.ja || s.en;
+    return s.en;
   }
   function addrOf(s) {
     var l = chinese();
@@ -61,8 +66,8 @@
     return s.addr;
   }
   function grpName(g) {
-    var l = chinese();
-    var tab = l === 'cn' ? st.gcn : (l === 'zh' ? st.gzh : null);
+    var l = H.lang();
+    var tab = l === 'cn' ? st.gcn : (l === 'zh' ? st.gzh : (l === 'ja' ? st.gja : null));
     if (!tab) return g;
     for (var c in tab) { if (tab[c] && tab[c][g]) return tab[c][g]; }
     return g;
@@ -75,13 +80,14 @@
   loadPicks();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
-  fetch('../data/spots.json?v=20261124c')
+  fetch('../data/spots.json?v=20261201a')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       st.all = data.spots || [];
       st.groups = data.groups || {};
       st.gcn = data.groupsCn || {};
       st.gzh = data.groupsZh || {};
+      st.gja = data.groupsJa || {};
       st.ready = true;
       buildChips();
       buildAreas();
@@ -104,7 +110,7 @@
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
-    fetch('../data/regional-picks.json?v=20261201c')
+    fetch('../data/regional-picks.json?v=20261201d')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.picks = d && d.markets ? d.markets : null;
@@ -505,7 +511,7 @@
       if (st.savedOnly && !st.favs[s.no]) return false;
       if (q) {
         var hay = (s.en + ' ' + s.kr + ' ' + s.area + ' ' + s.grp + ' ' + grpName(s.grp) + ' ' +
-          cityName(s.city) + ' ' + s.addr + ' ' + (s.cn || '') + ' ' + (s.zh || '') + ' ' +
+          cityName(s.city) + ' ' + s.addr + ' ' + (s.cn || '') + ' ' + (s.zh || '') + ' ' + (s.ja || '') + ' ' +
           (s.addrCn || '') + ' ' + (s.addrZh || '') + ' ' + catName(s.cat)).toLowerCase();
         if (hay.indexOf(q) === -1) return false;
       }
@@ -523,7 +529,8 @@
         return (CITYORDER[a.city] - CITYORDER[b.city]) || a.grp.localeCompare(b.grp) || a.en.localeCompare(b.en);
       });
     } else if (st.sort === 'az') {
-      var loc = chinese() === 'cn' ? 'zh-Hans' : (chinese() === 'zh' ? 'zh-Hant' : 'en');
+      var loc = H.lang() === 'cn' ? 'zh-Hans' : (H.lang() === 'zh' ? 'zh-Hant'
+        : (H.lang() === 'ja' ? 'ja' : 'en'));
       rows.sort(function (a, b) { return nameOf(a).localeCompare(nameOf(b), loc); });
     } else {
       rows.sort(function (a, b) {

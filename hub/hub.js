@@ -42,7 +42,9 @@
     },
 
     setLang: function (l) {
-      if (!I18N[l]) l = 'en';
+      /* 'es' has no interface strings of its own yet (the Spanish text lives in the
+         data, e.g. the per-market picks), so it is kept instead of falling back. */
+      if (!I18N[l] && l !== 'es') l = 'en';
       this._lang = l;
       this.set(KEY_LANG, l);
       this.applyLang();
@@ -52,9 +54,11 @@
     applyLang: function () {
       var l = this._lang;
       var self = this;
-      /* The Spanish edition has no strings of its own on these screens, so the page
-         renders in English and says so; only the links keep ?lang=es. */
-      document.documentElement.lang = (l === 'zh' ? 'zh-Hant' : (l === 'cn' ? 'zh-Hans' : (l === 'ja' ? 'ja' : 'en')));
+      /* Spanish has no interface strings of its own on these screens yet: the page
+         chrome renders in English while the Spanish content (the per-market picks on
+         /hub/nearby/) is Spanish, so the document says es rather than en. */
+      document.documentElement.lang = (l === 'zh' ? 'zh-Hant' : (l === 'cn' ? 'zh-Hans'
+        : (l === 'ja' ? 'ja' : (l === 'es' ? 'es' : 'en'))));
 
       var nodes = document.querySelectorAll('[data-i18n]');
       for (var i = 0; i < nodes.length; i++) {
@@ -177,14 +181,16 @@
           bars[i].innerHTML = html;
           continue;
         }
-        /* The four buttons switch this screen in place; Español is a link to
-           the Spanish edition, which lives on its own page (/es/). */
+        /* All five switch this screen in place. Español used to be a link to the
+           /es/ edition, which left a Spanish reader on /hub/nearby/ with no way to
+           pick Spanish there (the picks are already Spanish), so it is a button now
+           and shows as the current language like the others. */
         bars[i].innerHTML =
           '<button type="button" data-lang="en">EN</button>' +
-          '<button type="button" data-lang="ja">日本語</button>' +
-          '<button type="button" data-lang="zh">繁體</button>' +
-          '<button type="button" data-lang="cn">简体</button>' +
-          '<a href="/es/" hreflang="es" lang="es">Español</a>';
+          '<button type="button" data-lang="ja" lang="ja">日本語</button>' +
+          '<button type="button" data-lang="zh" lang="zh-Hant">繁體</button>' +
+          '<button type="button" data-lang="cn" lang="zh-Hans">简体</button>' +
+          '<button type="button" data-lang="es" lang="es">Español</button>';
         bars[i].addEventListener('click', function (e) {
           var b = e.target.closest('button[data-lang]');
           if (!b) return;
