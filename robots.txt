@@ -44,3 +44,4 @@ User-agent: 360Spider
 Allow: /
 
 Sitemap: https://koreatravelbible.com/sitemap.xml
+Sitemap: https://cn.koreatravelbible.com/sitemap.xml

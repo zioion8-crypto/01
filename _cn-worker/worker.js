@@ -1,0 +1,264 @@
+/**
+ * cn.koreatravelbible.com — Simplified-Chinese-only edge mirror
+ *
+ * Serves the existing https://koreatravelbible.com/cn/ content at the root of
+ * the cn subdomain for Baidu indexing, without touching the main site.
+ *
+ * - "/"                 -> origin /cn/  (the Simplified Chinese home)
+ * - "/hub/...", "/tools/...", "/free/...", "/assets/...", etc. -> origin same path
+ * - anything else       -> origin /cn/<path>  (deep Chinese pages, the CN PDF)
+ * - /cn/* on this host   -> 301 to the same path without /cn (one URL per page)
+ * - HTML               -> <html lang="zh-CN">, self-referencing canonical/og:url,
+ *                         "/cn/..." links made root-relative, relative links on
+ *                         the root page resolved against /cn/
+ * - /robots.txt        -> Chinese/Baidu-friendly robots
+ * - /sitemap.xml       -> the Simplified Chinese entries of the main sitemap
+ *
+ * The origin is the live main site, so every `git push` shows up here with no
+ * build or deploy step. Free plan only (no paid features, no KV/D1).
+ *
+ * Source of truth for the Cloudflare Worker "ktb-cn" (account Zioion8@gmail.com,
+ * zone koreatravelbible.com, custom domain cn.koreatravelbible.com).
+ * Deploy after editing (see _cn-worker/README.md); nothing here is served by
+ * GitHub Pages — this folder starts with "_" so Pages skips it.
+ */
+
+const ORIGIN = 'https://koreatravelbible.com';
+const SITE = 'https://cn.koreatravelbible.com';
+
+const ROOT_DIRS = ['/hub/', '/tools/', '/free/', '/cheat-sheet/', '/assets/', '/icons/', '/img/'];
+const ROOT_FILES = new Set([
+  '/favicon.ico', '/manifest.json', '/sw.js', '/ads.txt', '/llms.txt', '/index.html',
+  '/privacy.html', '/about.html', '/contact.html', '/terms.html',
+  '/googlec7c51f87847ef511.html', '/naverc8c1fc36b23c8080ca20fee0a0c26d1a.html',
+  '/a4f3eb934b7145b34a871b73105bc968.txt',
+]);
+
+const ROBOTS = `# cn.koreatravelbible.com — 韩国自由行攻略（简体中文）
+# Korea Travel Bible, Simplified Chinese edition. No accounts, no personal data.
+
+User-agent: *
+Allow: /
+
+# 百度 / 中国搜索引擎与 AI 爬虫
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Baiduspider-image
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+# AI assistants
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: ${SITE}/sitemap.xml
+`;
+
+function isRootPath(p) {
+  if (ROOT_FILES.has(p)) return true;
+  return ROOT_DIRS.some((d) => p.startsWith(d));
+}
+
+function originCandidates(p) {
+  if (p === '/' || p === '/index.html') return ['/cn/'];
+  if (isRootPath(p)) return [p, '/cn' + p];
+  return ['/cn' + p, p];
+}
+
+function canonFor(p) {
+  let s = p === '/index.html' ? '/' : p;
+  if (s === '/cn' || s === '/cn/') s = '/';
+  else if (s.startsWith('/cn/')) s = s.slice(3);
+  return SITE + s;
+}
+
+// Rewrite one href/src value for this host; null means "leave it alone".
+function rewriteRef(value, originPath, isRootPage) {
+  if (!value) return null;
+  const t = value.trim();
+  if (!t || t[0] === '#' || t.startsWith('//')) return null;
+  if (/^(mailto:|tel:|data:|javascript:|sms:)/i.test(t)) return null;
+
+  if (/^[a-z][a-z0-9+.-]*:/i.test(t)) {
+    // absolute URL: only the main site's /cn/ tree comes home to this host
+    const cnBase = ORIGIN + '/cn/';
+    if (t.startsWith(cnBase)) return '/' + t.slice(cnBase.length);
+    return null;
+  }
+
+  if (t[0] === '/') {
+    return t.startsWith('/cn/') ? t.slice(3) || '/' : null;
+  }
+
+  // relative: only the root page is served away from its origin path (/cn/)
+  if (!isRootPage) return null;
+  try {
+    const abs = new URL(t, ORIGIN + originPath);
+    const out = (abs.pathname.startsWith('/cn/') ? abs.pathname.slice(3) : abs.pathname) + abs.search + abs.hash;
+    return out;
+  } catch (e) {
+    return null;
+  }
+}
+
+class HeadRewriter {
+  constructor(originPath, isRootPage) {
+    this.originPath = originPath;
+    this.isRootPage = isRootPage;
+    this.canon = canonFor(originPath);
+  }
+  element(el) {
+    const name = el.tagName;
+    if (name === 'html') {
+      el.setAttribute('lang', 'zh-CN');
+      return;
+    }
+    if (name === 'link') {
+      const rel = (el.getAttribute('rel') || '').toLowerCase();
+      if (rel === 'canonical') {
+        el.setAttribute('href', this.canon);
+        return;
+      }
+      if (rel === 'alternate') {
+        const hl = (el.getAttribute('hreflang') || '').toLowerCase();
+        if (hl === 'zh-hans') el.setAttribute('href', this.canon);
+      }
+    }
+    if (name === 'meta') {
+      const prop = (el.getAttribute('property') || '').toLowerCase();
+      if (prop === 'og:url') {
+        el.setAttribute('content', this.canon);
+        return;
+      }
+    }
+    for (const attr of ['href', 'src']) {
+      const v = el.getAttribute(attr);
+      if (v === null || v === undefined) continue;
+      const next = rewriteRef(v, this.originPath, this.isRootPage);
+      if (next !== null) el.setAttribute(attr, next);
+    }
+  }
+}
+
+async function fetchOrigin(path, request) {
+  const url = ORIGIN + path;
+  const init = {
+    method: request.method,
+    headers: {
+      'user-agent': request.headers.get('user-agent') || 'Mozilla/5.0 (compatible; KTB-cn/1.0)',
+      'accept-language': 'zh-CN,zh;q=0.9',
+    },
+    redirect: 'follow',
+    cf: { cacheTtl: 300 },
+  };
+  const res = await fetch(url, init);
+  return res;
+}
+
+async function proxy(request, url) {
+  const p = url.pathname;
+  const candidates = originCandidates(p);
+  let res = null;
+  for (const c of candidates) {
+    res = await fetchOrigin(c, request);
+    if (res.status !== 404) break;
+  }
+  if (!res) return new Response('Bad gateway', { status: 502 });
+
+  const type = (res.headers.get('content-type') || '').toLowerCase();
+  if (res.status === 200 && type.includes('text/html')) {
+    const isRootPage = p === '/' || p === '/index.html';
+    const rewriter = new HTMLRewriter().on('*', new HeadRewriter(candidates[0], isRootPage));
+    const out = rewriter.transform(res);
+    out.headers.set('x-ktb-cn', 'proxy');
+    if (url.hostname !== 'cn.koreatravelbible.com') out.headers.set('x-robots-tag', 'noindex');
+    return out;
+  }
+  return res;
+}
+
+let sitemapCache = { at: 0, body: '' };
+
+async function sitemap() {
+  const now = Date.now();
+  if (sitemapCache.body && now - sitemapCache.at < 1800 * 1000) {
+    return new Response(sitemapCache.body, {
+      headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=1800' },
+    });
+  }
+  const res = await fetch(ORIGIN + '/sitemap.xml', { cf: { cacheTtl: 1800 } });
+  const xml = await res.text();
+  const blocks = xml.match(/<url>[\s\S]*?<\/url>/g) || [];
+  const keep = blocks.filter((b) => {
+    const m = b.match(/<loc>([^<]+)<\/loc>/);
+    return m && m[1].includes('/cn/');
+  });
+  const body =
+    '<?xml version="1.0" encoding="UTF-8"?>\n' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n' +
+    '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
+    keep
+      .map((b) =>
+        b
+          .replaceAll(ORIGIN + '/hub/nearby/cn/', SITE + '/hub/nearby/cn/')
+          .replaceAll(ORIGIN + '/cn/', SITE + '/')
+      )
+      .join('\n') +
+    '\n</urlset>\n';
+  sitemapCache = { at: now, body };
+  return new Response(body, {
+    headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=1800' },
+  });
+}
+
+const NOT_FOUND = `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>页面不存在 | 首尔攻略 KTB</title>
+<style>body{margin:0;background:#fcfaf7;color:#2b2620;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+main{max-width:560px;margin:0 auto;padding:56px 18px}h1{font-size:22px;margin:0 0 10px}p{color:#5c5348;font-size:15px}
+a{display:inline-block;margin-top:18px;background:#3f6b55;color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:600}</style>
+</head><body><main><h1>这个页面不在</h1><p>链接可能已经换位置了。回到首页即可找到机场交通、地铁、退税和扫码支付的简体中文攻略。</p><a href="/">回到首页</a></main></body></html>`;
+
+export default {
+  async fetch(request) {
+    const url = new URL(request.url);
+    const p = url.pathname;
+    if (request.method !== 'GET' && request.method !== 'HEAD') {
+      return new Response('Method not allowed', { status: 405, headers: { allow: 'GET, HEAD' } });
+    }
+    if (p === '/robots.txt') {
+      return new Response(ROBOTS, {
+        headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=3600' },
+      });
+    }
+    if (p === '/sitemap.xml') return sitemap();
+    if (p.startsWith('/cn/') || p === '/cn') {
+      const rest = p.slice(3) || '/';
+      return Response.redirect(SITE + rest + url.search, 301);
+    }
+    const res = await proxy(request, url);
+    if (res.status === 404 && p !== '/') {
+      return new Response(NOT_FOUND, { status: 404, headers: { 'content-type': 'text/html; charset=utf-8' } });
+    }
+    return res;
+  },
+};
