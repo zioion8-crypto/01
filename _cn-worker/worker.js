@@ -8,11 +8,17 @@
  * - "/hub/...", "/tools/...", "/free/...", "/assets/...", etc. -> origin same path
  * - anything else       -> origin /cn/<path>  (deep Chinese pages, the CN PDF)
  * - /cn/* on this host   -> 301 to the same path without /cn (one URL per page)
- * - HTML               -> <html lang="zh-CN">, self-referencing canonical/og:url,
- *                         "/cn/..." links made root-relative, relative links on
- *                         the root page resolved against /cn/
+ * - HTML on a /cn/ page -> <html lang="zh-CN">, self-referencing canonical/og:url
+ *                         (this host is the canonical home of the Chinese edition),
+ *                         zh-Hans hreflang -> this host, "/cn/..." links made
+ *                         root-relative, relative links on the root page resolved
+ *                         against /cn/
+ * - HTML on a shared page (/tools/, /free/, /hub/nearby/...) -> head left as the
+ *                         origin has it: canonical and alternates still point at
+ *                         koreatravelbible.com, so the two hosts never claim the
+ *                         same non-Chinese page
  * - /robots.txt        -> Chinese/Baidu-friendly robots
- * - /sitemap.xml       -> the Simplified Chinese entries of the main sitemap
+ * - /sitemap.xml       -> CN_PAGES below (the canonical list for this edition)
  *
  * The origin is the live main site, so every `git push` shows up here with no
  * build or deploy step. Free plan only (no paid features, no KV/D1).
@@ -119,33 +125,54 @@ function rewriteRef(value, originPath, isRootPage) {
   }
 }
 
+/*
+ * One URL, one canonical.
+ *
+ * Since 2026-12-02 this host is the canonical home of the Simplified Chinese
+ * edition (chairman's call), while https://koreatravelbible.com/cn/... stays
+ * 200 as the mirror. So only the pages that ARE the Chinese edition claim this
+ * host as canonical:
+ *
+ *   origin /cn/...            -> Chinese page  -> canonical = this host, lang zh-CN,
+ *                                                 hreflang zh-Hans = this host
+ *   origin /hub/nearby/...    -> shared app page (EN/JA/TW/ES) -> its own canonical
+ *                               (the main site) is left untouched, and its zh-Hans
+ *                               alternate already points at cn.../hub/nearby/cn/
+ *                               in the origin HTML.
+ *   origin /tools/, /free/... -> shared, language-switched by ?lang= -> left untouched.
+ *
+ * Leaving the shared pages alone is what keeps the two hosts from both claiming
+ * the same non-Chinese page, and it keeps the language bar working on this host
+ * (a CN visitor pressing EN still lands on the English nearby page).
+ */
 class HeadRewriter {
   constructor(originPath, isRootPage) {
     this.originPath = originPath;
     this.isRootPage = isRootPage;
+    this.isCn = /^\/cn(\/|$)/.test(originPath) || /^\/hub\/nearby\/cn(\/|$)/.test(originPath);
     this.canon = canonFor(originPath);
   }
   element(el) {
     const name = el.tagName;
     if (name === 'html') {
-      el.setAttribute('lang', 'zh-CN');
+      if (this.isCn) el.setAttribute('lang', 'zh-CN');
       return;
     }
     if (name === 'link') {
       const rel = (el.getAttribute('rel') || '').toLowerCase();
       if (rel === 'canonical') {
-        el.setAttribute('href', this.canon);
+        if (this.isCn) el.setAttribute('href', this.canon);
         return;
       }
       if (rel === 'alternate') {
         const hl = (el.getAttribute('hreflang') || '').toLowerCase();
-        if (hl === 'zh-hans') el.setAttribute('href', this.canon);
+        if (this.isCn && hl === 'zh-hans') el.setAttribute('href', this.canon);
       }
     }
     if (name === 'meta') {
       const prop = (el.getAttribute('property') || '').toLowerCase();
       if (prop === 'og:url') {
-        el.setAttribute('content', this.canon);
+        if (this.isCn) el.setAttribute('content', this.canon);
         return;
       }
     }
@@ -195,35 +222,60 @@ async function proxy(request, url) {
   return res;
 }
 
-let sitemapCache = { at: 0, body: '' };
+/*
+ * The Chinese sitemap is the canonical one for this edition, so it cannot be
+ * derived from the main sitemap any more: since 2026-12-02 the main
+ * koreatravelbible.com/sitemap.xml no longer carries the duplicated /cn/ URLs
+ * (their <link rel="canonical"> points here instead). This list is the source.
+ * Add a line when a Chinese page is added, and bump its lastmod when the page
+ * changes — the main sitemap keeps the other languages.
+ */
+const CN_PAGES = [
+  { path: '/', lastmod: '2026-12-02', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/incheon-midnight-bus-2026/', lastmod: '2026-12-02', priority: '0.85' },
+  { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-02', priority: '0.85' },
+  { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-02', priority: '0.85' },
+  { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-02', priority: '0.85' },
+  { path: '/hub/nearby/cn/', lastmod: '2026-12-02', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+];
 
-async function sitemap() {
-  const now = Date.now();
-  if (sitemapCache.body && now - sitemapCache.at < 1800 * 1000) {
-    return new Response(sitemapCache.body, {
-      headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=1800' },
-    });
-  }
-  const res = await fetch(ORIGIN + '/sitemap.xml', { cf: { cacheTtl: 1800 } });
-  const xml = await res.text();
-  const blocks = xml.match(/<url>[\s\S]*?<\/url>/g) || [];
-  const keep = blocks.filter((b) => {
-    const m = b.match(/<loc>([^<]+)<\/loc>/);
-    return m && m[1].includes('/cn/');
+const LANG_PATH = {
+  '/': { en: '/en/', ja: '/ja/', 'zh-Hant': '/tw/', 'zh-Hans': '/', es: '/es/' },
+  '/hub/nearby/cn/': {
+    en: '/hub/nearby/',
+    ja: '/hub/nearby/ja/',
+    'zh-Hant': '/hub/nearby/tw/',
+    'zh-Hans': '/hub/nearby/cn/',
+    es: '/hub/nearby/es/',
+  },
+};
+
+function sitemap() {
+  const urls = CN_PAGES.map((p) => {
+    const lines = [
+      `  <url>`,
+      `    <loc>${SITE}${p.path}</loc>`,
+      `    <lastmod>${p.lastmod}</lastmod>`,
+      `    <changefreq>weekly</changefreq>`,
+      `    <priority>${p.priority}</priority>`,
+    ];
+    const map = p.langs ? LANG_PATH[p.path] : null;
+    if (map) {
+      for (const l of p.langs) {
+        const href = l === 'zh-Hans' ? SITE + map[l] : ORIGIN + map[l];
+        lines.push(`    <xhtml:link rel="alternate" hreflang="${l}" href="${href}"/>`);
+      }
+      lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${map.en}"/>`);
+    }
+    lines.push(`  </url>`);
+    return lines.join('\n');
   });
   const body =
     '<?xml version="1.0" encoding="UTF-8"?>\n' +
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n' +
     '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
-    keep
-      .map((b) =>
-        b
-          .replaceAll(ORIGIN + '/hub/nearby/cn/', SITE + '/hub/nearby/cn/')
-          .replaceAll(ORIGIN + '/cn/', SITE + '/')
-      )
-      .join('\n') +
+    urls.join('\n') +
     '\n</urlset>\n';
-  sitemapCache = { at: now, body };
   return new Response(body, {
     headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=1800' },
   });
