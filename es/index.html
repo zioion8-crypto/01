@@ -62,28 +62,43 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "¿Necesito la K-ETA para viajar a Corea en 2026 o 2027?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Si tu pasaporte es de uno de los 22 países y regiones exentos —entre ellos España, Francia, Alemania, Italia, Países Bajos, Polonia, Suecia, Finlandia, Noruega, Bélgica, Dinamarca, Austria, Reino Unido, Estados Unidos, Canadá, Japón, Taiwán, Hong Kong, Macao, Singapur, Australia y Nueva Zelanda— no la necesitas: la exención temporal va del 1 de enero de 2026 al 31 de diciembre de 2027, hora coreana (el Ministerio de Justicia la prorrogó el 23 de noviembre de 2026). Para 2028 no hay decisión publicada: mira el tablón de k-eta.go.kr."}
+          "name": "¿Necesito la K-ETA en 2026 o 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con pasaporte de uno de los 22 países y regiones exentos, no: la exención va del 1 de enero de 2026 al 31 de diciembre de 2027, hora coreana (prorrogada el 23 de noviembre de 2026). Los demás necesitan una K-ETA aprobada antes de embarcar. Las personas de 17 años o menos y de 65 años o más están exentas por edad."
+          }
         },
         {
           "@type": "Question",
-          "name": "¿Cuánto cuesta la K-ETA y cuánto tarda?",
-          "acceptedAnswer": {"@type": "Answer", "text": "₩10.000 más un 3% de comisión de pago en línea, es decir ₩10.300, en k-eta.go.kr o en la app oficial. El trámite suele tardar 72 horas y no existe servicio exprés. La autorización vale 3 años, o hasta que caduque el pasaporte, con entradas múltiples."}
+          "name": "¿Cuándo envío la tarjeta de llegada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Como muy pronto 3 días antes de llegar, gratis, en e-arrivalcard.go.kr. No hay que imprimirla y no la envía quien tiene K-ETA válida o tarjeta de residencia."
+          }
         },
         {
           "@type": "Question",
-          "name": "¿Qué es la tarjeta de llegada electrónica y cuándo se envía?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Es gratis en e-arrivalcard.go.kr y desde el 1 de enero de 2026 sustituye a la tarjeta de papel que daban en el avión. Se puede enviar como muy pronto 3 días antes de la llegada, no hay que imprimir nada y no la necesitan quienes tienen una K-ETA válida ni los residentes registrados. Hay webs parecidas que cobran por el mismo formulario gratuito."}
+          "name": "¿Climate Card o T-money?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Climate Card si haces cuatro o más trayectos al día dentro de Seúl; T-money si te mueves poco o sales de la ciudad. El trayecto al aeropuerto se paga aparte en los dos casos."
+          }
         },
         {
           "@type": "Question",
-          "name": "¿Climate Card o T-money para moverse por Seúl?",
-          "acceptedAnswer": {"@type": "Answer", "text": "La Climate Card de corta duración (1 día ₩5.000, 2 días ₩8.000, 3 días ₩10.000, 5 días ₩15.000, 7 días ₩20.000, más ₩3.000 de la tarjeta) da metro y autobuses urbanos de Seúl sin límite, pero no cubre GTX A/B/C, la línea Shinbundang, los autobuses rojos interurbanos ni los de aeropuerto, y en Incheon T1/T2 solo permite bajar si subiste dentro de Seúl, no subir. La T-money cuesta ₩3.000 y cada trayecto ₩1.550, con transbordos gratis dentro de 30 minutos: sale mejor con pocos trayectos al día."}
+          "name": "¿Hace falta efectivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, algo. El saldo de una T-money se recarga solo en efectivo (tiendas de conveniencia y máquinas de las estaciones). Las 440 máquinas de las líneas 1–8 aceptan Visa o Mastercard extranjeras con un recargo medio del 3,7%, pero solo sirven para el billete sencillo, comprar la Climate Card de ₩3.000 y cargar su pase de 1/2/3/5/7 días: no recargan T-money. En Corea no se deja propina."
+          }
         },
         {
           "@type": "Question",
-          "name": "¿Funciona Google Maps en Corea?",
-          "acceptedAnswer": {"@type": "Answer", "text": "En noviembre de 2026 Google Maps sigue sin rutas a pie ni en coche dentro de Corea del Sur. Lo que funciona es Naver Map con el nombre coreano del lugar, y Papago para traducir. Los taxis encuentran la dirección si les enseñas el nombre coreano."}
+          "name": "¿Puedo recuperar el IVA de un tratamiento o de una cirugía estética?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La exención de IVA para tratamientos de belleza y cirugía estética de turistas extranjeros terminó con los servicios prestados desde el 31 de diciembre de 2025 y en 2026 no se aplica; el proyecto para restablecerla no se ha aprobado. Sí se devuelve el IVA de los productos que compras: desde ₩15.000 por tienda, con el pasaporte original, hasta ₩1.000.000 por compra y ₩5.000.000 por estancia."
+          }
         }
       ]
     }
@@ -392,7 +407,7 @@ footer a{color:var(--brand);font-weight:600}
           <p class="ktb-jn-ct">109 lugares comprobados: comer, caminar, no adivinar</p>
           <p class="ktb-jn-cs">Si solo quieres cenar esta noche, el mapa gratis de esta página te basta. Si prefieres seguir la ruta entera, los 109 puntos van a la app de mapas que ya usas.</p>
           <div class="ktb-jn-btns">
-            <a class="ktb-jn-b free" href="/hub/nearby/?lang=es"><b class="ktb-jn-l">Los 109 lugares cerca de mí, ahora&nbsp;↗</b><span class="ktb-jn-v">mapa gratis · revisado 2026-12-01</span></a>
+            <a class="ktb-jn-b free" href="/hub/nearby/?lang=es"><b class="ktb-jn-l">Los 109 lugares cerca de mí, ahora&nbsp;↗</b><span class="ktb-jn-v">mapa gratis · revisado 2026-12-03</span></a>
           </div>
           <p class="ktb-jn-more"><b>Solo hay dos descargas de pago, ambas opcionales:</b> el mapa de 109 lugares <b>US$ 4,00</b>, o la guía de 55 páginas con ese mismo mapa <b>US$ 10,40</b> — <a href="#paid-packs">las páginas reales y cómo se paga</a></p>
           <p class="ktb-jn-fine">Los dos precios ya llevan el código: KTBWEEK20 va en el enlace, impuestos incluidos, hasta el domingo 6/12/2026 a las 09:00 KST. Descarga digital con Creem, sin reembolso tras la descarga; sin el código, US$4,99 / US$12,99.</p>
@@ -427,7 +442,7 @@ footer a{color:var(--brand);font-weight:600}
         </li>
       </ul>
       <p class="ktb-jn-qr-l">¿Desde un portátil? Escanea uno y lleva la entrada en el móvil que vas a usar.</p>
-      <div class="ktb-tp-qr" aria-label="Desktop QR codes"><a href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener sponsored"><img src="../assets/affiliate-qr/2026-11-26_제휴QR_klook-arex.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: AREX ticket on Klook"><span>AREX · Klook</span></a><a href="https://www.klook.com/activity/109354/?aid=143459" target="_blank" rel="noopener sponsored"><img src="../assets/affiliate-qr/2026-11-26_제휴QR_klook-esim.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: eSIM ticket on Klook"><span>eSIM · Klook</span></a><a href="https://www.klook.com/activity/412/?aid=143459" target="_blank" rel="noopener sponsored"><img src="../assets/affiliate-qr/2026-11-26_제휴QR_klook-n-seoul-tower.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: Tower ticket on Klook"><span>Tower · Klook</span></a></div>
+      <div class="ktb-tp-qr" aria-label="Desktop QR codes"><a href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener sponsored"><img src="../assets/affiliate-qr/2026-11-26_affiliateQR_klook-arex.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: AREX ticket on Klook"><span>AREX · Klook</span></a><a href="https://www.klook.com/activity/109354/?aid=143459" target="_blank" rel="noopener sponsored"><img src="../assets/affiliate-qr/2026-11-26_affiliateQR_klook-esim.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: eSIM ticket on Klook"><span>eSIM · Klook</span></a><a href="https://www.klook.com/activity/412/?aid=143459" target="_blank" rel="noopener sponsored"><img src="../assets/affiliate-qr/2026-11-26_affiliateQR_klook-n-seoul-tower.png" width="62" height="62" loading="lazy" decoding="async" alt="QR code: Tower ticket on Klook"><span>Tower · Klook</span></a></div>
     </li>
   </ol>
 </section>

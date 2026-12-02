@@ -116,10 +116,10 @@
         var kkImg = kkQ[kq].querySelector('img');
         if (kkImg && KK_IMG[kkProd]) {
           kkImg.setAttribute('src', 'assets/affiliate-qr/' + (
-            l === 'cn' ? '2026-11-29_제휴QR_kkday-' + KK_IMG[kkProd] + '-cn.png' :
-            l === 'ja' ? '2026-11-28_제휴QR_kkday-' + KK_IMG[kkProd] + '-ja.png' :
-            l === 'zh' ? '2026-11-26_제휴QR_kkday-' + KK_IMG[kkProd] + '.png' :
-                         '2026-11-29_제휴QR_kkday-' + KK_IMG[kkProd] + '-en.png'));
+            l === 'cn' ? '2026-11-29_affiliateQR_kkday-' + KK_IMG[kkProd] + '-cn.png' :
+            l === 'ja' ? '2026-11-28_affiliateQR_kkday-' + KK_IMG[kkProd] + '-ja.png' :
+            l === 'zh' ? '2026-11-26_affiliateQR_kkday-' + KK_IMG[kkProd] + '.png' :
+                         '2026-11-29_affiliateQR_kkday-' + KK_IMG[kkProd] + '-en.png'));
         }
       }
 
