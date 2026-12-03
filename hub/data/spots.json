@@ -21,7 +21,8 @@
     ],
     "note": "Street-level anchors with no single operator: re-checked weekly, so their own date stays behind the daily stamp."
    }
-  }
+  },
+  "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack."
  },
  "cats": {
   "food": "Eat & Drink (Local Tables)",
@@ -309,7 +310,18 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 瑞草区 新盘浦路11街 40 盘浦汉江公园",
-   "addrZh": "首爾 瑞草區 新盤浦路11街 40 盤浦漢江公園"
+   "addrZh": "首爾 瑞草區 新盤浦路11街 40 盤浦漢江公園",
+   "notice": {
+    "kind": "season-ended",
+    "to": "2026-10-31",
+    "asOf": "2026-12-04",
+    "en": "No fountain shows in winter: the 2026 season ended 31 Oct and it restarts in spring 2027 after maintenance (date not announced). The park opens 24 h.",
+    "ja": "冬は噴水の運転がありません。2026年の運転は10月31日に終了、整備後に来春再開（日程は未発表）。公園は24時間開放。",
+    "zh": "冬季沒有噴泉表演：2026 年演出已於 10 月 31 日結束，冬季保養後明年春天重開（日期未公布）。公園 24 小時開放。",
+    "cn": "冬季没有喷泉表演：2026 年演出已于 10 月 31 日结束，冬季保养后明年春天重开（日期未公布）。公园 24 小时开放。",
+    "es": "En invierno no hay espectáculo de fuente: la temporada 2026 terminó el 31 de octubre y vuelve en primavera de 2027 tras el mantenimiento (fecha sin anunciar). El parque abre 24 h.",
+    "kr": "동절기 분수 미가동: 2026 시즌 10/31 종료, 내년 봄 재개(날짜 미정). 공원은 24시간 개방"
+   }
   },
   {
    "no": 12,
@@ -1871,7 +1883,18 @@
    "night": false,
    "rain": false,
    "addrCn": "釜山 影岛区 展望路 24",
-   "addrZh": "釜山 影島區 展望路 24"
+   "addrZh": "釜山 影島區 展望路 24",
+   "notice": {
+    "kind": "service-change",
+    "from": "2026-07-03",
+    "asOf": "2026-12-04",
+    "en": "Danubi train is suspended (safety inspection). Free shuttle: Wed–Sun 09:30–17:30, ticket from 09:10 at the booth; no shuttle Mon–Tue or in bad weather.",
+    "ja": "タヌビ列車は安全点検のため運休中。無料シャトルバスは水〜日9:30〜17:30（券売所で9:10から発券）。月・火と悪天候は運休。",
+    "zh": "Danubi 列車因安全檢查停駛。免費接駁巴士：週三–週日 09:30–17:30（售票處 09:10 起發券）；週一、週二與天候不佳時停駛。",
+    "cn": "Danubi 列车因安全检查停驶。免费接驳巴士：周三–周日 09:30–17:30（售票处 09:10 起发券）；周一、周二与天气不佳时停驶。",
+    "es": "El tren Danubi está suspendido (inspección de seguridad). Lanzadera gratuita: miércoles–domingo 09:30–17:30, billete desde las 09:10 en la taquilla; sin servicio lunes, martes ni con mal tiempo.",
+    "kr": "다누비열차 안전점검으로 운행 중단 → 무료 순환버스 수~일 09:30~17:30(매표 09:10~), 월·화·악천후 운행 없음"
+   }
   },
   {
    "no": 83,
@@ -2179,7 +2202,20 @@
    "night": false,
    "rain": true,
    "addrCn": "济州 济州市 旧左邑 万丈窟路 182",
-   "addrZh": "濟州 濟州市 舊左邑 萬丈窟路 182"
+   "addrZh": "濟州 濟州市 舊左邑 萬丈窟路 182",
+   "notice": {
+    "kind": "closure",
+    "from": "2026-12-01",
+    "to": "2026-12-04",
+    "reopen": "2026-12-05",
+    "asOf": "2026-12-04",
+    "en": "Shut 1–4 Dec 2026 for walkway repairs; reopens 5 Dec. Check again on the day you go.",
+    "ja": "2026年12月1〜4日は遊歩道の補修で休館。12月5日から再開。当日の情報をご確認ください。",
+    "zh": "2026 年 12 月 1–4 日因步道維修休園，12 月 5 日重新開放；出發當天請再確認。",
+    "cn": "2026 年 12 月 1–4 日因步道维修闭园，12 月 5 日重新开放；出发当天请再确认。",
+    "es": "Cerrado del 1 al 4 de diciembre de 2026 por obras en el sendero; reabre el 5 de diciembre. Confirma el mismo día.",
+    "kr": "12/1~12/4 보행로 보수로 임시휴관, 12/5 재개(당일 재확인)"
+   }
   },
   {
    "no": 97,

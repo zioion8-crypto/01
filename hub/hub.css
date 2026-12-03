@@ -153,6 +153,11 @@ li.spot{background:var(--card);border:1px solid var(--line);border-radius:13px;p
 .spot .kr{font-size:13px;color:var(--ink2);margin:0 0 5px}
 .spot .meta{font-size:12.5px;color:var(--ink3);margin:0 0 4px}
 .spot .addr{font-size:12.5px;color:var(--ink2);margin:0 0 8px;word-break:break-word}
+/* a live operational alert on a place card (data: spots.json "notice") — a closure,
+   a suspended service, a season that has ended. Sits above the map links, wraps, never
+   widens the card. */
+.spot .ntc{font-size:12px;line-height:1.45;font-weight:700;color:var(--warn);background:var(--warnbg);
+  border:1px solid #f0d3c2;border-radius:9px;padding:6px 8px;margin:0 0 8px;word-break:break-word}
 .spot .links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0}
 .spot .links a{font-size:12.5px;font-weight:700;text-decoration:none;border:1px solid var(--line);border-radius:9px;
   padding:6px 10px;background:#fffdf8;min-height:34px;display:inline-flex;align-items:center}

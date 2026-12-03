@@ -69,6 +69,19 @@
     if (l === 'zh') return s.addrZh || s.addr;
     return s.addr;
   }
+  /* A dated alert on the place (a closure, a suspended service, a season that has
+     ended) reads in the screen's language, and stays out of the card when the data
+     file has none. The record itself lives in spots.json under "notice". */
+  function noticeOf(s) {
+    var n = s.notice;
+    if (!n) return '';
+    var l = H.lang();
+    if (l === 'cn') return n.cn || n.en;
+    if (l === 'zh') return n.zh || n.en;
+    if (l === 'ja') return n.ja || n.en;
+    if (l === 'es') return n.es || n.en;
+    return n.en;
+  }
   function grpName(g) {
     var l = H.lang();
     var tab = l === 'cn' ? st.gcn : (l === 'zh' ? st.gzh : (l === 'ja' ? st.gja : null));
@@ -84,7 +97,7 @@
   loadPicks();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
-  fetch(DATA + 'spots.json?v=20261202c')
+  fetch(DATA + 'spots.json?v=20261204a')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       st.all = data.spots || [];
@@ -611,6 +624,7 @@
       '<p class="kr" lang="ko">' + H.esc(s.kr) + '</p>' +
       '<p class="meta">' + H.esc(grpName(s.grp)) + ' · ' + H.esc(cityName(s.city)) + '</p>' +
       '<p class="addr">' + H.esc(addrOf(s)) + '</p>' +
+      (s.notice ? '<p class="ntc">' + H.esc(noticeOf(s)) + '</p>' : '') +
       '<p class="links">' +
       '<a href="' + H.esc(s.naver) + '" target="_blank" rel="noopener">' + T('nb.naver') + '</a>' +
       '<a href="' + H.esc(s.google) + '" target="_blank" rel="noopener">' + T('nb.google') + '</a>' +
