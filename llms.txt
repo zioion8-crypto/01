@@ -10,7 +10,7 @@
 >
 > Site structure (changed 2026-11-24): the root https://koreatravelbible.com/ is the KTB Hub, the three free browser tools (English, Japanese, Traditional and Simplified Chinese). The editorial editions keep their own URLs; the Simplified Chinese one-page cheat sheet moved from / to https://koreatravelbible.com/cheat-sheet/; the old /hub/ now forwards to / and keeps its ?lang= parameter.
 >
-> Last verified: 2026-12-03 for the place dataset (107 of the 109 pins re-checked that day, the 2 street-level anchors weekly) and for the affiliate prices quoted on the hub; 2026-11-28 for airport transport, night buses and transit cards (AREX, Incheon Airport, Seoul city pages); 2026-11-28 for the rest of the editorial pages; the free tools and the Spanish hub were added on 2026-11-28 and carry that date. Prices are in Korean won (KRW) unless marked.
+> Last verified: 2026-12-04 for the place dataset (107 of the 109 pins re-checked that day, the 2 street-level anchors weekly) and for the affiliate prices quoted on the hub; 2026-11-28 for airport transport, night buses and transit cards (AREX, Incheon Airport, Seoul city pages); 2026-11-28 for the rest of the editorial pages; the free tools and the Spanish hub were added on 2026-11-28 and carry that date. Prices are in Korean won (KRW) unless marked.
 >
 > Money, in one line: the site is free and pays for itself with Google AdSense (publisher ca-pub-1023156495402454) and affiliate links to Klook, KKday, Trip.com, GetYourGuide and Creatrip, all marked rel="sponsored". /privacy.html (effective 2026-12-01) is the full record of what is collected and how ads and cookies work; /about.html and /contact.html are the other two legal pages.
 
