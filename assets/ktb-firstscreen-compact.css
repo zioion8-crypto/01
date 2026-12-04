@@ -1,0 +1,75 @@
+/* KTB · first screen, compact (2026-12-04)
+   The five language landings (/, /en/, /ja/, /tw/, /es/) had a hero, three free
+   tools and a four-line + Plus paragraph stacked tall enough that the paid
+   buttons fell under the fold on a 390x844 phone. This file tightens the same
+   blocks — nothing is removed, the type stays high-contrast and readable — so
+   that at scroll 0 the hero, the 1·2·3 tools and both + Plus buttons ($1.99 and
+   $4.00) sit above the five-tab app bar (844 - 67 = 777px).
+   Loaded last in <head>; every rule is scoped to body.ktb-landing so /cn/ and the
+   /hub/ screens keep their own spacing. */
+
+/* ---------- 1 · hero ---------- */
+body.ktb-landing header,
+body.ktb-landing header.top{padding:9px 14px 10px;margin:0 0 8px}
+body.ktb-landing header.top{margin:0 0 8px}
+body.ktb-landing .h-top{margin:0 0 6px;gap:8px}
+body.ktb-landing .ktb-seori img{width:26px;height:26px}
+body.ktb-landing .kicker{font-size:10.6px;line-height:1.3;letter-spacing:.06em}
+body.ktb-landing .langbar a,
+body.ktb-landing .langbar button{min-height:28px;padding:0 9px;font-size:11px}
+body.ktb-landing .ktb-free-badge{margin:0 0 5px;padding:3px 9px;font-size:11px;gap:5px}
+body.ktb-landing .ktb-free-badge::before{font-size:10px}
+body.ktb-landing h1{font-size:21px;line-height:1.22;margin:4px 0 4px;letter-spacing:-.01em}
+body.ktb-landing header .sub,
+body.ktb-landing header.top .sub,
+body.ktb-landing .sub{font-size:12.2px;line-height:1.55;margin:0}
+/* the highlighted <b> runs: the old 3px glow box reached into the line above once
+   the type got tight, so the highlight is a plain padded box on its own line. */
+body.ktb-landing header .sub b{white-space:normal;box-shadow:none;background:#fff3e2;
+  padding:0 4px;border-radius:5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* /es/ carries one extra hero button ("Las tres herramientas gratis") that repeats
+   the 1·2·3 strip directly below it; on the compact first screen it only eats the
+   height the + Plus buttons need, so it is hidden here. The tools stay one tap away. */
+body.ktb-landing header .cta{display:none}
+
+/* ---------- 2 · the three free tools ---------- */
+body.ktb-landing .fs-lead{margin:0 0 6px;font-size:10px;letter-spacing:.06em}
+
+/* root: the 2-column tall hub tiles become the same 3-across strip the other
+   four landings already use. */
+body.ktb-landing .hub-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 9px}
+body.ktb-landing .hub-grid a.tile{min-height:0;padding:8px 8px 7px;gap:4px;border-radius:13px;
+  justify-content:flex-start;box-shadow:0 1px 4px rgba(43,38,32,.06)}
+body.ktb-landing .hub-grid a.tile.wide{grid-column:span 1;min-height:0;flex-direction:column;align-items:stretch}
+body.ktb-landing .tile .ico{width:28px;height:28px;font-size:15px;border-radius:9px}
+body.ktb-landing .tile .tt-row{gap:3px}
+body.ktb-landing .tile .tt{font-size:12px;line-height:1.24}
+body.ktb-landing .tile .td{font-size:11.2px;line-height:1.32;margin-top:2px}
+body.ktb-landing .tile .go{font-size:10.2px;margin-top:auto;padding-top:3px;gap:2px}
+
+/* en / ja / tw / es: the same strip, one notch shorter */
+body.ktb-landing .ktb-fs-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 9px}
+body.ktb-landing .ktb-fs-tools a{min-height:0;padding:8px 8px 7px;gap:3px;border-radius:13px;box-shadow:0 1px 4px rgba(43,38,32,.06)}
+body.ktb-landing .ktb-fs-tools .fs-ic{width:28px;height:28px;font-size:15px;border-radius:9px;margin-bottom:1px}
+body.ktb-landing .ktb-fs-tools b{font-size:12px;line-height:1.24}
+body.ktb-landing .ktb-fs-tools small{font-size:11.2px;line-height:1.32}
+body.ktb-landing .ktb-fs-tools .fs-go{margin-top:auto;padding-top:3px;font-size:10.2px}
+
+/* the free-file block that follows the first screen: same look, one notch tighter */
+body.ktb-landing .ktb-free-entry{padding:10px 11px}
+body.ktb-landing .ktb-free-button{min-height:40px;padding:9px 12px;font-size:13.6px}
+
+/* ---------- 3 · + Plus ---------- */
+body.ktb-landing .ktb-plus{margin:0 0 0;padding:8px 10px 9px;border-radius:12px}
+body.ktb-landing .ktb-plus-h{margin:0 0 3px;font-size:10.6px;gap:6px;line-height:1.3}
+body.ktb-landing .ktb-plus-tag{font-size:10px;padding:2px 8px;letter-spacing:.04em}
+body.ktb-landing .ktb-plus-b{font-size:11.8px;line-height:1.45}
+body.ktb-landing .ktb-plus-rows{margin-top:6px;gap:6px;flex-wrap:nowrap}
+body.ktb-landing .ktb-plus-rows a{flex:1 1 0;min-width:0;padding:6px 8px;border-radius:9px;
+  font-size:11.7px;line-height:1.25}
+body.ktb-landing .ktb-plus-rows a span{margin-top:1px;font-size:10.3px;line-height:1.28}
+@media(max-width:430px){
+  body.ktb-landing .ktb-plus-rows{flex-wrap:nowrap}
+  body.ktb-landing .ktb-plus-rows a{flex:1 1 0}
+}
