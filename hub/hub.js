@@ -248,7 +248,7 @@
         var p = PRODUCTS[key];
         if (!p) return;
         var labelKey = p.i18n || key;
-        html += '<a class="pcard" href="' + p.url + '" target="_blank" rel="noopener">' +
+        html += '<a class="pcard" href="' + p.url + '" target="_blank" rel="noopener sponsored">' +
           '<div class="r1"><div>' +
           '<p class="nm">' + self.t('p.' + labelKey + '.name') + '</p>' +
           '<p class="ds">' + self.t('p.' + labelKey + '.sub') + '</p>' +
