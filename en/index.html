@@ -258,9 +258,30 @@ footer a{color:var(--brand)}
   <a href="/hub/nearby/?lang=en"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>Find Nearby</b><small>109 checked places · food, cafés, area</small><span class="fs-go">Open →</span></a>
   <a href="/hub/around/?lang=en"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>Get Around</b><small>airport fares · point A to point B</small><span class="fs-go">Open →</span></a>
   <a href="/tools/order-card/?lang=en"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>Order &amp; Speak</b><small>Korean order &amp; allergy card · big type</small><span class="fs-go">Open →</span></a>
-</nav>
+  </nav>
 
-<div class="ktb-top-actions" id="ktb-top-actions">
+<style>
+/* KTB-PLUS-ROW (2026-12-04) — the paid option as one quiet row under the free 1·2·3,
+   so the numbers 1·2·3 stay the free tools. Nothing here blocks the page. */
+.ktb-plus{margin:10px 0 2px;padding:12px 14px;border:1px solid #e7d3c4;border-radius:14px;background:#fffdf9}
+.ktb-plus-h{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:11.6px;font-weight:800;color:#8a7a63}
+.ktb-plus-tag{font-size:11px;font-weight:900;letter-spacing:.06em;color:#fff;background:#a9512c;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.ktb-plus-b{margin:0;font-size:12.4px;line-height:1.5;color:#4e423c}
+.ktb-plus-rows{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+.ktb-plus-rows a{flex:1 1 150px;display:block;text-decoration:none;border:1px solid #dfcabc;border-radius:10px;padding:8px 10px;background:#fff;color:#2b2620;font-size:12px;font-weight:800;line-height:1.35}
+.ktb-plus-rows a span{display:block;margin-top:2px;font-size:10.6px;font-weight:600;color:#8a7a63}
+@media(max-width:430px){.ktb-plus-rows a{flex:1 1 100%}}
+</style>
+<section class="ktb-plus" id="ktb-plus" aria-label="Optional: the checked places in your own map">
+  <p class="ktb-plus-h"><span class="ktb-plus-tag">+ Plus</span>Optional — no subscription</p>
+  <p class="ktb-plus-b">If looking each place up every time gets old, save the checked spots in your own Google Maps once: start with <b>25 spots for $1.99</b> or take all 109 for <b>$4.00</b>. The three tools above stay free either way.</p>
+  <div class="ktb-plus-rows">
+    <a href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener">Start with 25 spots — $1.99<span>Myeongdong · Hongdae · Seongsu · Hannam · PDF + KML · no code</span></a>
+    <a href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">All 109 spots — $4.00<span>with KTBWEEK20 · one-time · tax included · Creem</span></a>
+  </div>
+</section>
+
+  <div class="ktb-top-actions" id="ktb-top-actions">
   <section class="ktb-free-entry" aria-label="Free one-page guide">
     <p class="ktb-eyebrow">FREE ONE-PAGE GUIDE · NO SIGN-UP</p>
     <a class="ktb-free-button" href="/free/en-1pager.pdf" target="_blank" rel="noopener">Download the free one-page guide (PDF)</a>
@@ -382,6 +403,7 @@ footer a{color:var(--brand)}
               <p class="ktb-norefund">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.</p>
               <a class="ktb-jn-b map" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>109 pins + offline KML for your map app<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$4.00 · code KTBWEEK20 in the link · Creem</span></a>
               <a class="ktb-jn-b map2" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>55-page route + that map, one download<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$10.40 · code KTBWEEK20 in the link · Creem</span></a>
+              <a class="ktb-jn-b map" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>Start small: 25 spots — Myeongdong · Hongdae · Seongsu · Hannam<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$1.99 · 6-page PDF + KML · no code needed · Creem</span></a>
             </div>
             <ul class="ktb-jn-toc">
             <li><b>72-hour plan</b> — the first three days, decided</li>
@@ -814,9 +836,9 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
 
   <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
 <section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
-  <p class="ktb-ps-t"><b>The two paid downloads:</b> the 109-pin map pack <b>$4.00</b> · the 55-page guide with that map <b>$10.40</b>. Code <b>KTBWEEK20</b> is already in each link (list $4.99 · $12.99), tax included, until Sun 6 Dec 2026, 09:00 KST.</p>
+  <p class="ktb-ps-t"><b>The paid downloads, smallest first:</b> the 25-spot starter map <b>$1.99</b> (Myeongdong · Hongdae · Seongsu · Hannam · 6-page PDF + KML, no code needed) · the 109-pin map pack <b>$4.00</b> · the 55-page guide with that map <b>$10.40</b>. Code <b>KTBWEEK20</b> is already in the two links that take it (list $4.99 · $12.99), tax included, until Sun 6 Dec 2026, 09:00 KST.</p>
   <p class="ktb-norefund">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.</p>
-  <p class="ktb-ps-a"><a href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">Map pack — $4.00&nbsp;↗</a> · <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">Guide + map — $10.40&nbsp;↗</a> · <a href="#trip-prep">See both in the trip plan&nbsp;↑</a></p>
+  <p class="ktb-ps-a"><a href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener">Starter map, 25 spots — $1.99&nbsp;↗</a> · <a href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">Map pack — $4.00&nbsp;↗</a> · <a href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">Guide + map — $10.40&nbsp;↗</a> · <a href="#trip-prep">See both in the trip plan&nbsp;↑</a></p>
   <p class="ktb-ps-f">Creem runs the checkout; digital download, no refund after download. The free PDFs above need no code, email or account.</p>
 </section>
 

@@ -339,6 +339,8 @@ footer.bot a{color:var(--brand)}
 .mp .mp-btn.free{background:#fff;border:1px solid var(--ok);color:#2f5744}
 .mp .mp-btn.paid{background:var(--brand);border:1px solid var(--brand);color:#fff}
 .mp .mp-btn.paid span{display:block;font-size:10.8px;font-weight:600;opacity:.92;margin-top:2px}
+.mp .mp-btn.starter{background:#fffdf9;border:1px solid #c9846a;color:#8f3f1e}
+.mp .mp-btn.starter span{display:block;font-size:10.8px;font-weight:600;opacity:.92;margin-top:2px;color:#8f3f1e}
 .mp .mp-ref{font-size:10.6px;line-height:1.5;color:var(--ink3);margin:9px 0 0;word-break:break-word}
 .mp .mp-ref a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .nbc{margin:12px 0 0;border-color:#dfe7e2;background:#fbfdfb}
