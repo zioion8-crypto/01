@@ -23,6 +23,7 @@
 <link rel="manifest" href="../../manifest.json">
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/subway-cost-calc/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/subway-cost-calc/">
+<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=es">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/subway-cost-calc/">
 <meta property="og:title" content="Seoul airport bus ₩17,000 vs AREX ₩13,000 — 2026 fares">
 <meta property="og:description" content="Bus, express train and all-stop train from Incheon, and whether the Climate Card pass beats T-money for your days. 2026 fares, free.">
@@ -63,12 +64,12 @@
         {
           "@type": "Question",
           "name": "Do the numbers include the airport leg in the pass?",
-          "acceptedAnswer": {"@type": "Answer", "text": "No. The pass cannot be used to board at Incheon T1 or T2, so the airport leg is always paid separately, whatever the daily plan. The totals add it: all-stop train by default, or the express or limousine if that plan says so."}
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The pass cannot be used to board at Incheon T1 or T2, so the airport leg is always paid separately, whatever the daily plan. The totals add it: the all-stop train by default, or the express or limousine where that plan says so."}
         },
         {
           "@type": "Question",
           "name": "What is not in the total?",
-          "acceptedAnswer": {"@type": "Answer", "text": "Taxis, the KTX, GTX, the Shinbundang Line, red intercity buses and anything outside Seoul's city limits. A data-only eSIM and food are separate too. Airport buses and taxis take a T-money card; GTX and the Shinbundang Line take a card but not the Seoul pass."}
+          "acceptedAnswer": {"@type": "Answer", "text": "Taxis, the KTX, GTX, the Shinbundang Line, red intercity buses and anything outside Seoul's city limits. Food and a data eSIM are separate too. Taxis and airport buses take a T-money card; GTX and the Shinbundang Line take a card but not the Seoul pass."}
         }
       ]
     }
@@ -150,6 +151,25 @@ footer a{color:var(--brand);font-weight:600}
 .arexb b{display:block;font-size:13px;font-weight:800;color:#7a5613;line-height:1.35}
 .arexb span{display:block;font-size:11px;color:#7a6f60;margin-top:1px;line-height:1.4}
 .arexb-n{margin:7px 0 0;font-size:10.5px;color:#9a9184;line-height:1.45}
+/* 2026-12-04 — the direct answer above the calculator (featured-snippet / AI-summary target).
+   Two columns, 12.5px, so it reads whole at 390px and leaves the calculator where it was. */
+.qa{padding:12px 11px 10px}
+.qa-h{font-size:14px;margin:0 0 8px;line-height:1.32;color:var(--ink);display:block}
+table.qt{font-size:12.5px;margin:0}
+table.qt th{padding:5px 6px;font-size:10px;letter-spacing:.04em}
+table.qt td{padding:7px 6px;line-height:1.34;border-bottom:1px solid #eef3f0}
+table.qt td b{display:block;font-size:12.8px;font-weight:700;line-height:1.3;color:var(--ink)}
+table.qt td small{display:block;font-size:10.8px;font-weight:400;color:#7a6f60;margin-top:2px;line-height:1.35;white-space:normal}
+table.qt td.num{white-space:normal;text-align:right;font-size:12.5px;vertical-align:top}
+table.qt td.num span{display:block;white-space:nowrap}
+table.qt a.qk{display:block;margin-top:2px;font-size:10.5px;font-weight:700;color:#7a5613;text-decoration:none;font-family:inherit;white-space:nowrap}
+table.qt tr.qcard td{background:#fffaf0}
+.qa-n{margin:8px 0 0;font-size:11.2px;color:#7a6f60;line-height:1.45}
+.rel{margin:12px 0 0;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;
+font-size:12px;color:var(--ink2);line-height:1.5}
+.rel b{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#9a9184;display:block;margin:0 0 5px}
+.rel a{color:var(--brand);font-weight:700;text-decoration:none}
+.rel a:hover{text-decoration:underline}
 </style>
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261130c">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261130c">
@@ -164,6 +184,10 @@ footer a{color:var(--brand);font-weight:600}
   background:#fdf1e7;color:#8a3b1e;font-size:11.6px;font-weight:800;line-height:1.42;letter-spacing:0}
 .upc .ktb-norefund{margin:8px 0 0}
 .ktb-norefund a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+/* 2026-12-04 — the refund-terms link sits inside .exitb, where a{display:block;border…}
+   turned that one inline link into a second button box at 390px. Keep it inline. */
+.exitb .ktb-norefund a{display:inline;border:0;padding:0;margin:0;border-radius:0;background:none;
+  font-weight:inherit;color:inherit;text-decoration:underline;text-underline-offset:2px}
 .ktb-ps-nr{margin:8px 0 0;padding:6px 9px;border:1px solid #f3d9c6;border-radius:8px;background:#fdf1e7;
   color:#8a3b1e;font-size:11.4px;font-weight:800;line-height:1.42}
 </style>
@@ -179,6 +203,33 @@ footer a{color:var(--brand);font-weight:600}
 </header>
 
 <main class="wrap">
+  <!-- 2026-12-04 · direct answer: the first block under the H1, ahead of the calculator
+       (featured-snippet / AI-summary target for "Seoul airport bus vs AREX price") -->
+  <section class="panel qa" id="quick-price" aria-labelledby="qaH">
+    <h2 class="qa-h" id="qaH"><span data-i18n="qaH">Seoul airport bus vs AREX: 2026 quick prices</span></h2>
+    <table class="qt">
+      <thead><tr><th data-i18n="qaTh1">Incheon T1 → Seoul</th><th class="num" data-i18n="qaTh2">One-way</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><b data-i18n="qaBus">Airport limousine bus</b><small data-i18n="qaBusS">6001/6015 · 6701 ₩18,000</small></td>
+          <td class="num"><span data-i18n="qaBusV">₩17,000–18,000</span></td>
+        </tr>
+        <tr>
+          <td><b data-i18n="qaExp">AREX Express train</b><small data-i18n="qaExpS">non-stop, 43 min, seat assigned</small></td>
+          <td class="num"><span data-i18n="qaExpV">₩13,000</span><a class="qk" href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener noreferrer sponsored" data-i18n="qaExpK">Klook $8.69 ↗</a></td>
+        </tr>
+        <tr>
+          <td><b data-i18n="qaAll">AREX all-stop train</b><small data-i18n="qaAllS">59 min, T-money accepted</small></td>
+          <td class="num"><span data-i18n="qaAllV">₩4,750</span><small data-i18n="qaAllV2">T2 ₩5,350</small></td>
+        </tr>
+        <tr class="qcard">
+          <td><b data-i18n="qaCard">Climate Card or T-money?</b><small data-i18n="qaCardS">A 5-day pass pays off at 10 rides (2 a day); under that, T-money</small></td>
+          <td class="num"><span data-i18n="qaCardV">₩15,000 · 5 days</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="qa-n" data-i18n="qaNote">Fares read from the operators on 4 December 2026: the AREX Express ₩13,000 is the discounted fare (standard ₩18,500), the all-stop is ₩4,750 from T1 and ₩5,350 from T2, and a single-ticket card adds ₩100. The Climate Card pass is ₩5,000–20,000 plus a ₩3,000 card.</p>
+  </section>
   <div class="big">
     <div class="k" data-i18n="cheapest">Cheapest for your trip</div>
     <div class="v" id="bigVal">—</div>
@@ -261,6 +312,7 @@ footer a{color:var(--brand);font-weight:600}
       </a>
       <p class="arexb-n" data-i18n="bkxN">Affiliate links: we may earn a small commission, and you pay the same price as on the operator's own page.</p>
     </div>
+    <p class="rel"><b data-i18n="relT">More on the same trip</b><a href="/en/" data-i18n="relEn">transit, tax refund and payment on one page</a> · <a href="/es/" hreflang="es" lang="es" data-i18n="relEs">guía completa en español</a> · <a href="/tools/seoul-transit-map/" data-i18n="relMap">Seoul transit map with fares</a></p>
   </section>
 
   <section class="exitb">
@@ -300,10 +352,12 @@ footer a{color:var(--brand);font-weight:600}
       <a href="/tools/" data-i18n="allTools">All three free tools</a>
       <a href="/tools/arrival-checklist/" data-i18n="t2">Arrival checklist</a>
       <a href="/tools/order-card/" data-i18n="t1">Order &amp; allergy card</a>
+      <a href="/en/" data-i18n="enHub">Transit, tax refund &amp; payment — one page</a>
       <a href="/es/" hreflang="es" data-i18n="esHub">Guía en español</a>
+      <a href="/cheat-sheet/" data-i18n="cheatSheet">简体中文版 (Chinese)</a>
       <a href="/free/" data-i18n="freeSheet">Free 30-spot map (A4)</a>
     </div>
-    <p data-i18n="legal">Korea Travel Bible · independent page, not affiliated with any operator or government body. Fares read from the operators' pages, last check 2026-11-28; they change by announcement and the operator's page is the final word. Ads are served by Google AdSense (turn personalised ads off at adssettings.google.com). Google Analytics 4 counts visits anonymously; no other third-party scripts.</p>
+    <p data-i18n="legal">Korea Travel Bible · independent page, not affiliated with any operator or government body. Fares read from the operators' pages, last check 2026-12-04; they change by announcement and the operator's page is the final word. Ads are served by Google AdSense (turn personalised ads off at adssettings.google.com). Google Analytics 4 counts visits anonymously; no other third-party scripts.</p>
   </footer>
 </main>
 
@@ -350,7 +404,15 @@ bkxD:"₩13,000 at the counter, from $8.60 online (12% off the walk-up price) �
 bkxK:"Klook — from US$8.69 ↗",bkxKS:"AREX Express · 4.8★ · 81.9K reviews · instant confirmation",
 bkxD2:"KKday — from US$8.60 ↗",bkxDS:"Same AREX ticket · 4.8★ · 12% OFF · English checkout",
 bkxN:"Affiliate links: we may earn a small commission, and you pay the same price as on the operator's own page.",
-legal:"Korea Travel Bible · independent page, not affiliated with any operator or government body. Fares read from the operators' pages, last check 2026-11-28; they change by announcement and the operator's page is the final word. Ads are served by Google AdSense (turn personalised ads off at adssettings.google.com). Google Analytics 4 counts visits anonymously; no other third-party scripts."
+qaH:"Seoul airport bus vs AREX: 2026 quick prices",qaTh1:"Incheon T1 → Seoul",qaTh2:"One-way",
+qaBus:"Airport limousine bus",qaBusS:"6001/6015 · 6701 ₩18,000",qaBusV:"₩17,000–18,000",
+qaExp:"AREX Express train",qaExpS:"non-stop, 43 min, seat assigned",qaExpV:"₩13,000",qaExpK:"Klook $8.69 ↗",
+qaAll:"AREX all-stop train",qaAllS:"59 min, T-money accepted",qaAllV:"₩4,750",qaAllV2:"T2 ₩5,350",
+qaCard:"Climate Card or T-money?",qaCardS:"A 5-day pass pays off at 10 rides (2 a day); under that, T-money",qaCardV:"₩15,000 · 5 days",
+qaNote:"Fares read from the operators on 4 December 2026: the AREX Express ₩13,000 is the discounted fare (standard ₩18,500), the all-stop is ₩4,750 from T1 and ₩5,350 from T2, and a single-ticket card adds ₩100. T-money is ₩1,550 a ride; the Climate Card pass runs ₩5,000–20,000 plus a ₩3,000 card.",
+relT:"More on the same trip",relEn:"transit, tax refund and payment on one page",relEs:"guía completa en español",relMap:"Seoul transit map with fares",
+enHub:"Transit, tax refund & payment — one page",cheatSheet:"简体中文版 (Chinese)",
+legal:"Korea Travel Bible · independent page, not affiliated with any operator or government body. Fares read from the operators' pages, last check 2026-12-04; they change by announcement and the operator's page is the final word. Ads are served by Google AdSense (turn personalised ads off at adssettings.google.com). Google Analytics 4 counts visits anonymously; no other third-party scripts."
 },
 es:{
 kicker:"Korea Travel Bible · herramienta gratis",h1:"Aeropuerto a la ciudad y coste diario de transporte",
@@ -391,7 +453,15 @@ bkxD:"₩13.000 en la taquilla, desde US$8,60 online (12% menos que en ventanill
 bkxK:"Klook — desde US$8,69 ↗",bkxKS:"AREX Express · 4,8★ · 81,9 mil reseñas · confirmación inmediata",
 bkxD2:"KKday — desde US$8,60 ↗",bkxDS:"El mismo billete AREX · 4,8★ · 12% off · pago en inglés",
 bkxN:"Enlaces de afiliado: podemos recibir una comisión pequeña y tú pagas el mismo precio que en la página del operador.",
-legal:"Korea Travel Bible · página independiente, sin relación con ningún operador ni organismo público. Tarifas leídas en las páginas de los operadores, última revisión 2026-11-28; cambian por anuncio y la página del operador es la última palabra. Los anuncios los sirve Google AdSense (puedes desactivarlos en adssettings.google.com). Google Analytics 4 cuenta las visitas de forma anónima; no hay otros scripts de terceros."
+qaH:"Bus del aeropuerto vs AREX: precios 2026 de un vistazo",qaTh1:"Incheon T1 → Seúl",qaTh2:"Ida",
+qaBus:"Bus limusina del aeropuerto",qaBusS:"6001/6015 · 6701 ₩18.000",qaBusV:"₩17.000–18.000",
+qaExp:"AREX exprés",qaExpS:"sin paradas, 43 min, asiento asignado",qaExpV:"₩13.000",qaExpK:"Klook US$8,69 ↗",
+qaAll:"AREX con paradas",qaAllS:"59 min, acepta T-money",qaAllV:"₩4.750",qaAllV2:"T2 ₩5.350",
+qaCard:"¿Climate Card o T-money?",qaCardS:"El pase de 5 días sale a cuenta con 10 trayectos (2 al día); por debajo, T-money",qaCardV:"₩15.000 · 5 días",
+qaNote:"Tarifas leídas en las páginas de los operadores el 4 de diciembre de 2026: el AREX exprés de ₩13.000 es la tarifa con descuento (normal ₩18.500), el tren con paradas cuesta ₩4.750 desde T1 y ₩5.350 desde T2, y el billete sencillo suma ₩100. La T-money cuesta ₩1.550 por trayecto; el pase Climate Card va de ₩5.000 a ₩20.000 más una tarjeta de ₩3.000.",
+relT:"Más sobre el mismo viaje",relEn:"transporte, devolución del IVA y pagos en una página",relEs:"la guía completa en español",relMap:"mapa de transporte de Seúl con tarifas",
+enHub:"Transporte, IVA y pagos — una página",cheatSheet:"Versión en chino",
+legal:"Korea Travel Bible · página independiente, sin relación con ningún operador ni organismo público. Tarifas leídas en las páginas de los operadores, última revisión 2026-12-04; cambian por anuncio y la página del operador es la última palabra. Los anuncios los sirve Google AdSense (puedes desactivarlos en adssettings.google.com). Google Analytics 4 cuenta las visitas de forma anónima; no hay otros scripts de terceros."
 }};
 
 var lang="en";
