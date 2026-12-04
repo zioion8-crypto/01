@@ -73,3 +73,23 @@ body.ktb-landing .ktb-plus-rows a span{margin-top:1px;font-size:10.3px;line-heig
   body.ktb-landing .ktb-plus-rows{flex-wrap:nowrap}
   body.ktb-landing .ktb-plus-rows a{flex:1 1 0}
 }
+
+/* ---------- 4 · desktops get their old, roomier type back ----------
+   The compaction above is what the phone needs; on a wide screen there is no
+   fold to fit, so the sizes the page had before 2026-12-04 return. */
+@media(min-width:601px){
+  body.ktb-landing h1{font-size:25px;line-height:1.28}
+  body.ktb-landing header .sub,
+  body.ktb-landing header.top .sub,
+  body.ktb-landing .sub{font-size:13.5px;line-height:1.6}
+  body.ktb-landing .tile .tt,
+  body.ktb-landing .ktb-fs-tools b{font-size:13.5px}
+  body.ktb-landing .tile .td,
+  body.ktb-landing .ktb-fs-tools small{font-size:12px}
+  body.ktb-landing .ktb-plus-b{font-size:12.4px}
+  body.ktb-landing .ktb-plus-rows a{font-size:12.6px;padding:8px 10px}
+  body.ktb-landing .ktb-plus-rows a span{font-size:11px}
+  body.ktb-landing .hub-grid a.tile{padding:12px 12px 11px}
+  body.ktb-landing .ktb-fs-tools a{padding:12px 12px 11px}
+  body.ktb-landing .ktb-free-button{min-height:46px;font-size:15px}
+}
