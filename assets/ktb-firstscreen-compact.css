@@ -74,6 +74,17 @@ body.ktb-landing .ktb-plus-rows a span{margin-top:1px;font-size:10.3px;line-heig
   body.ktb-landing .ktb-plus-rows a{flex:1 1 0}
 }
 
+/* ---------- 5 · tap areas on a phone ----------
+   The language switch (28px) and the Korean-name copy buttons (27–29px) were
+   below the 44px a thumb needs. The visible type stays the same size; only the
+   box around it grows, into the header's own breathing room — the five landings
+   still keep the + Plus row above the tab bar at 390x844 (re-measured). */
+@media(max-width:600px){
+  body.ktb-landing .langbar a,
+  body.ktb-landing .langbar button{min-height:44px;min-width:44px;padding:0 10px;font-size:11.5px}
+  body.ktb-landing .kr button{min-height:44px;min-width:44px;padding:6px 10px;font-size:12px}
+}
+
 /* ---------- 4 · desktops get their old, roomier type back ----------
    The compaction above is what the phone needs; on a wide screen there is no
    fold to fit, so the sizes the page had before 2026-12-04 return. */
