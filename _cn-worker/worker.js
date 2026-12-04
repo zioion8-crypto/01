@@ -238,7 +238,7 @@ const CN_PAGES = [
   { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-04', priority: '0.85' },
   { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-04', priority: '0.85' },
   { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-04', priority: '0.85' },
-  { path: '/hub/nearby/cn/', lastmod: '2026-12-02', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/hub/nearby/cn/', lastmod: '2026-12-04', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
 
 const LANG_PATH = {
