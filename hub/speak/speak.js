@@ -122,11 +122,11 @@
       el.rom.textContent = st.cur.rom;
       el.copy.textContent = T('sp.copy');
     }
-    H.money($('#moneyHost'), 'speak', ['map', 'kit']);
+    H.money($('#moneyHost'), 'speak', ['starter', 'map', 'kit']);
   };
 
   buildChips();
   render();
-  H.money($('#moneyHost'), 'speak', ['map', 'kit']);
+  H.money($('#moneyHost'), 'speak', ['starter', 'map', 'kit']);
   H.gate($('#moneyHost'), $('#ctaSentinel'), [el.list, el.chips]);
 })();

@@ -7,11 +7,12 @@
   var I18N = window.KTB_I18N || { en: {} };
   var KEY_LANG = 'ktbhub.lang.v1';
 
-  /* The two confirmed Creem products; each dynamic paid module stays after the free tool content. */
+  /* The three confirmed Creem products; each dynamic paid module stays after the free tool content. */
   /* Prices verified on the Creem checkout on 2026-12-01: $4.99 -> $4.00 and
      $12.99 -> $10.40 with KTBWEEK20 in the link (tax included, until 6 Dec 2026).
-     The list price is shown struck through, exactly as on the home page. */
+     The $1.99 starter (25 spots, no code) was added 2026-12-04. */
   var PRODUCTS = {
+    starter: { price: '$1.99', url: 'https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf' },
     map: { price: '$4.00', was: '$4.99', url: 'https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20' },
     kit: { price: '$10.40', was: '$12.99', url: 'https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20' },
   };

@@ -15,8 +15,8 @@ window.KTB_I18N = {
     'c.freeBtnNote': 'Free · no sign-up · opens in this site',
 
     'm.diff.nearby': 'Free: all 109 places on this page · Paid: the same 109 pins saved in your own Google Maps or Apple Maps, offline, plus the full KML — $4.00 with KTBWEEK20',
-    'm.diff.around': 'Free: this fare table · Paid: the Complete Korea Local Kit, 55-page guide + 109-pin map pack — $10.40',
-    'm.diff.speak': 'Free: these 39 lines · Paid: the Complete Korea Local Kit, 55-page guide + 109-pin map pack — $10.40',
+    'm.diff.around': 'Free: this fare table · Paid from $1.99: the 25-spot starter, or the Complete Korea Local Kit (55-page guide + 109-pin map pack) — $10.40',
+    'm.diff.speak': 'Free: these 39 lines · Paid from $1.99: the 25-spot starter, or the Complete Korea Local Kit (55-page guide + 109-pin map pack) — $10.40',
 
     'free.nearby.name': 'All 109 places are free here',
     'free.nearby.sub': 'The list above is the whole set — Seoul 66 · Busan 20 · Jeju 23, no account, nothing to install. Want the pins as a file? The 30-pin Seoul KML sample is free too.',
@@ -28,6 +28,8 @@ window.KTB_I18N = {
     'free.speak.sub': 'Build an order or an allergy line and show the Korean — free, no login.',
     'free.speak.btn': 'Open the free order card',
 
+    'p.starter.name': 'Seoul 25-Spot Starter Map 2026',
+    'p.starter.sub': '6-page PDF with 25 spots in Myeongdong · Hongdae · Seongsu · Hannam, plus a KML to save in your own map app · English PDF',
     'p.map.name': 'Korea 1-Tap Map Pack 2026',
     'p.map.sub': '20-page PDF with 36 spots · all 109 daily-checked pins as a KML for your own Google or Apple Maps, offline · 13 phrase cards',
     'p.kit.name': 'Complete Korea Local Kit 2026',
@@ -194,8 +196,8 @@ window.KTB_I18N = {
     'c.freeBtnNote': '無料・登録不要・このサイト内で開きます',
 
     'm.diff.nearby': '無料：このページで全109か所を閲覧 · 有料：同じ109ピンを自分のGoogleマップ／Appleマップにオフライン保存＋全109か所のKML — $4.00（コード KTBWEEK20）',
-    'm.diff.around': '無料：この運賃表 · 有料：55ページガイド＋109か所マップのセット — $10.40',
-    'm.diff.speak': '無料：この39フレーズ · 有料：55ページガイド＋109か所マップのセット — $10.40',
+    'm.diff.around': '無料：この運賃表 · 有料は$1.99から：25か所のスターター、または55ページガイド＋109か所マップのセット — $10.40',
+    'm.diff.speak': '無料：この39フレーズ · 有料は$1.99から：25か所のスターター、または55ページガイド＋109か所マップのセット — $10.40',
 
     'free.nearby.name': '全109か所はここで無料',
     'free.nearby.sub': '上の一覧がそのまま全109か所（ソウル66・プサン20・チェジュ23）。登録もインストールも不要です。ピンをファイルで持ちたい方には、ソウル30ピンの無料KMLサンプルもあります。',
@@ -207,6 +209,8 @@ window.KTB_I18N = {
     'free.speak.sub': '注文やアレルギーの文を組み立てて、韓国語をそのまま見せる。無料・ログイン不要。',
     'free.speak.btn': '無料の注文カードを開く',
 
+    'p.starter.name': 'ソウル25か所スターターマップ 2026',
+    'p.starter.sub': '明洞・弘大・聖水・漢南の25か所を載せた6ページPDF＋自分の地図アプリに保存できるKML · PDFは英語',
     'p.map.name': 'Korea 1-Tap Map Pack 2026',
     'p.map.sub': '36か所の20ページPDF・全109ピンのKMLを自分のGoogle/Appleマップにオフライン保存 · フレーズカード13枚 · PDFは英語',
     'p.kit.name': 'Complete Korea Local Kit 2026',
@@ -373,8 +377,8 @@ window.KTB_I18N = {
     'c.freeBtnNote': '免費・免註冊・在本站開啟',
 
     'm.diff.nearby': '免費：這一頁可看全部 109 處 · 付費：把同一批 109 個地點存進你自己的 Google 地圖／Apple 地圖離線使用＋全部 109 處的 KML — $4.00（折扣碼 KTBWEEK20）',
-    'm.diff.around': '免費：這張票價表 · 付費：55 頁指南＋109 處地圖套裝 — $10.40',
-    'm.diff.speak': '免費：這 39 句 · 付費：55 頁指南＋109 處地圖套裝 — $10.40',
+    'm.diff.around': '免費：這張票價表 · 付費 $1.99 起：25 處入門地圖，或 55 頁指南＋109 處地圖套裝 — $10.40',
+    'm.diff.speak': '免費：這 39 句 · 付費 $1.99 起：25 處入門地圖，或 55 頁指南＋109 處地圖套裝 — $10.40',
 
     'free.nearby.name': '全部 109 處在這裡免費',
     'free.nearby.sub': '上方清單就是全部（首爾 66・釜山 20・濟州 23），免註冊、免安裝。想把地點存成檔案，另有免費的 30 點首爾 KML 樣本。',
@@ -386,6 +390,8 @@ window.KTB_I18N = {
     'free.speak.sub': '組出點餐或過敏需求，把韓語直接給對方看。免費、免登入。',
     'free.speak.btn': '開啟免費點餐卡',
 
+    'p.starter.name': '首爾 25 處入門地圖 2026',
+    'p.starter.sub': '明洞・弘大・聖水・漢南 25 處的 6 頁 PDF＋可存進自己地圖 App 的 KML · 英文 PDF',
     'p.map.name': '韓國一鍵地圖包 2026（Korea 1-Tap Map Pack）',
     'p.map.sub': '20 頁 PDF 收錄 36 處・全部 109 處的 KML 可離線載入 Google／Apple 地圖 · 13 張句子卡 · 英文 PDF',
     'p.kit.name': '韓國在地全套組合 2026（Complete Local Kit）',
@@ -552,8 +558,8 @@ window.KTB_I18N = {
     'c.freeBtnNote': '免费、不用注册、在本站打开',
 
     'm.diff.nearby': '免费：这一页可看全部 109 处 · 付费：把同一批 109 个地点存进你自己的 Google 地图／Apple 地图离线使用＋全部 109 处的 KML — $4.00（折扣码 KTBWEEK20）',
-    'm.diff.around': '免费：这张票价表 · 付费：55 页指南＋109 处地图套装 — $10.40',
-    'm.diff.speak': '免费：这 39 句 · 付费：55 页指南＋109 处地图套装 — $10.40',
+    'm.diff.around': '免费：这张票价表 · 付费 $1.99 起：25 处入门地图，或 55 页指南＋109 处地图套装 — $10.40',
+    'm.diff.speak': '免费：这 39 句 · 付费 $1.99 起：25 处入门地图，或 55 页指南＋109 处地图套装 — $10.40',
 
     'free.nearby.name': '全部 109 处在这里免费',
     'free.nearby.sub': '上面的列表就是全部（首尔 66・釜山 20・济州 23），免注册、免安装。想把地点存成文件，另有免费的 30 点首尔 KML 样本。',
@@ -565,6 +571,8 @@ window.KTB_I18N = {
     'free.speak.sub': '组出点餐或过敏需求，把韩语直接给对方看。免费、免登录。',
     'free.speak.btn': '打开免费点餐卡',
 
+    'p.starter.name': '首尔 25 处入门地图 2026',
+    'p.starter.sub': '明洞・弘大・圣水・汉南 25 处的 6 页 PDF＋可存进自己地图 App 的 KML · 英文 PDF',
     'p.map.name': '韩国一键地图包 2026（Korea 1-Tap Map Pack）',
     'p.map.sub': '20 页 PDF 收录 36 处・全部 109 处的 KML 可离线载入 Google／Apple 地图 · 13 张句子卡 · 英文 PDF',
     'p.kit.name': '韩国本地全套组合 2026（Complete Local Kit）',
@@ -737,6 +745,8 @@ window.KTB_I18N = {
     'free.nearby.name': 'Los 109 lugares son gratis aquí',
     'free.nearby.sub': 'La lista de arriba es el conjunto completo — Seúl 66 · Busan 20 · Jeju 23, sin cuenta y sin instalar nada. ¿Quieres los puntos como archivo? La muestra KML gratuita de 30 puntos de Seúl también lo es.',
     'free.nearby.btn': 'Descargar la muestra KML gratuita de 30 puntos',
+    'p.starter.name': 'Mapa inicial de Seúl — 25 lugares 2026',
+    'p.starter.sub': 'PDF de 6 páginas con 25 lugares en Myeongdong · Hongdae · Seongsu · Hannam, más un KML para guardar en tu propia app de mapas · PDF en inglés',
     'p.map.name': 'Korea 1-Tap Map Pack 2026',
     'p.map.sub': 'PDF de 20 páginas con 36 lugares · los 109 puntos verificados a diario como KML para tu Google o Apple Maps, sin conexión · 13 tarjetas de frases · PDF en inglés',
     'p.kit.name': 'Complete Korea Local Kit 2026',
@@ -844,7 +854,7 @@ window.KTB_I18N = {
       'prev.altGuide': 'A real page from the 55-page Seoul guide, “Getting a table without a number”, with a comparison table of two booking apps.',
       'prev.capMap': '109-pin map pack · page 3, as sold — the pages inside are in English',
       'prev.altMap': 'A real page from the 109-pin map pack: three Seoul places, each with its Korean name and Naver Map and Google Maps buttons.',
-      'up.h3': 'Two paid options · one-time payment',
+      'up.h3': 'Three paid options · one-time payment',
       'u.map.inc': '20-page PDF with 36 spots · KML with all 109 pins · 13 phrase cards · PDF in English',
       'u.guide.inc': '55-page A5 PDF · 2026 winter edition · landing, cards, tables, refunds, 47 places · PDF in English',
       'u.bundle.inc': '55-page guide + the map pack (20-page PDF with 36 spots · KML of all 109 pins) · PDF in English',
@@ -873,7 +883,7 @@ window.KTB_I18N = {
       'prev.altGuide': '55ページのソウルガイドの実際のページ「番号なしで席を取る」。予約アプリ2つの比較表つき。',
       'prev.capMap': '109ピンの地図パック · 販売中の3ページ目（中身は英語）',
       'prev.altMap': '109ピン地図パックの実際のページ。ソウルの3か所を、韓国語名とNaverマップ・Googleマップのボタン付きで掲載。',
-      'up.h3': '2つの有料オプション · 買い切り',
+      'up.h3': '3つの有料オプション · 買い切り',
       'u.map.inc': '36か所を載せた20ページPDF · 全109ピンのKML · フレーズカード13枚 · PDFは英語',
       'u.guide.inc': '55ページA5 PDF · 2026冬版 · 入国書類・カード・席・免税・47か所 · PDFは英語',
       'u.bundle.inc': '55ページガイド＋地図パック（36か所の20ページPDF・全109ピンのKML）· PDFは英語',
@@ -902,7 +912,7 @@ window.KTB_I18N = {
       'prev.altGuide': '55 頁首爾指南的真實頁面「沒有電話號碼也能訂位」，附兩個訂位 App 的比較表。',
       'prev.capMap': '109 個地點地圖包 · 販售版第 3 頁（英文內頁）',
       'prev.altMap': '109 個地點地圖包的真實頁面：首爾三個地點，含韓文名與 Naver 地圖、Google 地圖按鈕。',
-      'up.h3': '兩種付費選擇 · 一次付款',
+      'up.h3': '三種付費選擇 · 一次付款',
       'u.map.inc': '20 頁 PDF（36 個地點）· 全部 109 個地點的 KML · 13 張句子卡 · PDF 為英文',
       'u.guide.inc': '55 頁 A5 PDF · 2026 冬季版 · 入境文件、交通卡、訂位、退稅、47 個地點 · PDF 為英文',
       'u.bundle.inc': '55 頁指南＋地圖包（36 個地點的 20 頁 PDF・全部 109 個地點的 KML）· PDF 為英文',
@@ -931,7 +941,7 @@ window.KTB_I18N = {
       'prev.altGuide': '55 页首尔指南的真实页面「没有电话号码也能订位」，附两个订位 App 的对比表。',
       'prev.capMap': '109 个地点地图包 · 售卖版第 3 页（英文内页）',
       'prev.altMap': '109 个地点地图包的真实页面：首尔三个地点，含韩文名与 Naver 地图、Google 地图按钮。',
-      'up.h3': '两种付费选择 · 一次付款',
+      'up.h3': '三种付费选择 · 一次付款',
       'u.map.inc': '20 页 PDF（36 个地点）· 全部 109 个地点的 KML · 13 张句子卡 · PDF 为英文',
       'u.guide.inc': '55 页 A5 PDF · 2026 冬季版 · 入境文件、交通卡、订位、退税、47 个地点 · PDF 为英文',
       'u.bundle.inc': '55 页指南＋地图包（36 个地点的 20 页 PDF・全部 109 个地点的 KML）· PDF 为英文',
