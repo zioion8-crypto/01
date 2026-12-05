@@ -45,6 +45,9 @@
 .ktb-jn-b.free{background:#fff7ec;border-color:#e6c5a1;color:#8d4420}
 .ktb-jn-b.map{background:#8f6a1f;border-color:#8f6a1f;color:#fff}
 .ktb-jn-b.map2{background:#fffdf6;border-color:#d9bb85;color:#7a5613}
+/* the Korea+Japan dual-trip pack: one rung above the guide+map, kept visually apart */
+.ktb-jn-b.dual{background:#eef2fb;border-color:#b9c8e4;color:#243b6b}
+.ktb-jn-b.dual .ktb-jn-paid{background:#fff;border-color:#9fb3d9;color:#243b6b}
 
 /* free tool row (same shape as a card, green accent) */
 .ktb-jn-tool{display:block;margin:9px 0 0;padding:10px 12px;border:1px solid #dfe8e0;border-radius:12px;

@@ -1,5 +1,5 @@
 /* KTB — shared click measures for the static pages (GA4 events:
-   free_pdf_download, affiliate_click, begin_checkout).
+   free_pdf_download, affiliate_click).
 
    This file never loads a tag and never sends anything by itself. The site
    tag (gtag.js, G-LZJCQWM2YS) in each page <head> has already sent the
@@ -10,7 +10,12 @@
      free_pdf_download — a click on a same-site .pdf download
      affiliate_click   — a click on a partner booking link
                          (Klook, KKday, Trip.com, GetYourGuide, CatchTable, Creatrip)
-     begin_checkout    — a click on a Creem product page (the paid PDFs)
+
+   Creem links are NOT measured here (2026-12-06): the same click was landing
+   twice, as begin_checkout from this file and as starter_click /
+   paid_pack_click from ktb-track.js. ktb-track.js is now the one listener for
+   Creem, so one click sends exactly one event, with placement, tool and
+   product_id attached.
 
    Event params: partner, section (id of the block the link sits in), lang,
                  link_url (absolute target).
@@ -28,8 +33,7 @@
     ['trip.com', 'trip'],
     ['getyourguide.com', 'getyourguide'],
     ['catchtable.net', 'catchtable'],
-    ['creatrip.com', 'creatrip'],
-    ['creem.io', 'creem']
+    ['creatrip.com', 'creatrip']
   ];
 
   /* <html lang> → the short code the site uses for each edition. */
@@ -135,10 +139,10 @@
         return;
       }
 
-      /* 2. Partner booking link / Creem product page. */
+      /* 2. Partner booking link. (Creem is measured in ktb-track.js.) */
       var partner = partnerOf(hostOf(a));
       if (!partner) return;
-      send(partner === 'creem' ? 'begin_checkout' : 'affiliate_click', {
+      send('affiliate_click', {
         partner: partner,
         section: sectionOf(a),
         lang: langOf(),

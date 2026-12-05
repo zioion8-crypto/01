@@ -60,6 +60,11 @@ h1{font-size:26px;line-height:1.25;margin:0 0 8px}
 .multilang b{color:var(--ink)}
 .upsell{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin:16px 0 6px}
 .upsell a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 13px}
+.upsell a.dual{grid-column:1/-1;border-color:#b9c8e4;background:#f6f8fd}
+.upsell a.dual .p{color:#243b6b}
+.upsell a.dual .v{color:#243b6b}
+/* the China+Taiwan editions of this page do not carry the Korea+Japan pack (지시 #80132) */
+html[lang="zh-Hans"] .upsell a.dual,html[lang="zh-Hant"] .upsell a.dual{display:none}
 .upsell .p{font-weight:800;color:var(--ink)}
 .upsell .t{font-size:12.5px;color:var(--ink2);margin-top:3px}
 .upsell .v{font-size:19px;font-weight:800;color:var(--gold);margin-top:8px}
@@ -193,6 +198,11 @@ html[lang="zh-Hans"] .multilang div:not(.m-cn){display:none}
         <div class="t">The 55-page guide (with a 72-hour plan) + the map pack (20-page PDF with 36 spots · KML of all 109) · code KTBWEEK20 until 13 Dec, 09:00 KST</div>
         <div class="v">$12.99 → $10.40</div>
       </a>
+      <a class="dual" data-ktb-placement="card" href="https://www.creem.io/product/prod_7c1BYTueW3C6459n4Tb92v" target="_blank" rel="noopener sponsored">
+        <div class="p">Visiting Japan too? Korea+Japan Dual-Trip Pack</div>
+        <div class="t">For a trip that adds Japan: 35 pages, 10–14 days, two countries — three day-by-day routes, the crossing priced, the ferry step by step, both transit cards, both tax-refund systems (English PDF). List price is $2 above the $12.99 guide + map.</div>
+        <div class="v">$14.99</div>
+      </a>
     </div>
     <div style="display:flex;gap:12px;align-items:center;margin-top:12px;padding:11px 12px;border:1px solid #e3ded6;border-radius:12px;background:#fff">
       <img src="/free/qr-creem-mappack.png" alt="QR code: Creem checkout for the 109-pin map pack, $4.99, or $4.00 with code KTBWEEK20" width="96" height="96" style="flex:0 0 auto;border:1px solid #eee;border-radius:8px;background:#fff">
@@ -220,7 +230,7 @@ html[lang="zh-Hans"] .multilang div:not(.m-cn){display:none}
   }
 })();
 </script>
-<script src="/assets/ktb-pdf-track.js" defer></script>
+<script src="/assets/ktb-pdf-track.js?v=20261206b" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->
 <style>
