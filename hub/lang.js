@@ -35,13 +35,13 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': '55-page guide + the map pack (PDF 36 spots · KML 109 pins), together',
 
-    'title.home': 'KTB Hub — free Korea travel tools: places, routes, Korean lines',
-    'title.nearby': 'Find nearby — 109 checked places in Seoul, Busan & Jeju (free) | KTB Hub',
-    'title.around': 'Get around Korea — airport fares & point-to-point directions (free) | KTB Hub',
-    'title.speak': 'Speak & Show — Korean lines in big type to show staff (free) | KTB Hub',
+    'title.home': 'KTB Hub — free previews, verified Korea places, fares, Korean lines',
+    'title.nearby': 'Find nearby — 18 free previews of 109 checked places | KTB Hub',
+    'title.around': 'Get around Korea — AREX free, limousine & night bus in the pack | KTB Hub',
+    'title.speak': 'Speak & Show — 6 Korean lines free, 39 with the pack | KTB Hub',
 
     'home.kicker': 'Korea Travel Bible · KTB Hub',
-    'home.h1': 'Free Previews · Unlock Full Korea Packs',
+    'home.h1': 'Free Previews<br>Unlock Full Korea Packs',
     'home.sub': 'Arrival check, transit calc and one place per area are free — the full verified spots and the phrase set unlock with a pack.',
     'home.t1': 'Find Nearby',
     'home.t1d': '18 free previews · 109 checked',
@@ -228,13 +228,13 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': '55ページガイド＋地図パック（PDF 36か所・KML 109ピン）· PDFは英語',
 
-    'title.home': 'KTB Hub（首尔攻略 KTB）— 韓国旅行の無料ツール',
-    'title.nearby': '近くを探す — ソウル・プサン・チェジュ109か所（無料）| KTB Hub',
-    'title.around': '移動する — 空港運賃とA地点→B地点のルート（無料）| KTB Hub',
-    'title.speak': '見せて話す — 大きな文字の韓国語（無料）| KTB Hub',
+    'title.home': 'KTB Hub（首尔攻略 KTB）— 韓国旅行の無料プレビュー',
+    'title.nearby': '近くを探す — 109か所・エリアごとに1か所無料 | KTB Hub',
+    'title.around': '移動する — AREX無料・リムジンと深夜バスはパック | KTB Hub',
+    'title.speak': '見せて話す — 39フレーズのうち6つ無料 | KTB Hub',
 
     'home.kicker': 'Korea Travel Bible · KTB Hub',
-    'home.h1': '基本ツール無料 · 全パック解除',
+    'home.h1': '基本ツール無料<br>全パック解除',
     'home.sub': '入国チェック・交通費計算・エリアごとの1か所は無料。毎日確認している全スポットとフレーズ集はパックで解放。',
     'home.t1': '近くを探す',
     'home.t1d': '無料18か所・確認済み109か所',
@@ -421,13 +421,13 @@ window.KTB_I18N = {
     'p.kit.name': '韓國在地全套組合 2026（Complete Local Kit）',
     'p.kit.sub': '55 頁指南＋地圖包（PDF 36 處・KML 109 處）· 英文 PDF',
 
-    'title.home': 'KTB Hub（首尔攻略 KTB）— 韓國旅行免費工具',
-    'title.nearby': '找附近 — 首爾・釜山・濟州 109 處（免費）| KTB Hub',
-    'title.around': '怎麼去 — 機場票價與 A 點到 B 點（免費）| KTB Hub',
-    'title.speak': '說與出示 — 大字韓語給對方看（免費）| KTB Hub',
+    'title.home': 'KTB Hub（首尔攻略 KTB）— 韓國旅行免費預覽',
+    'title.nearby': '找附近 — 109 處・每個區域 1 處免費 | KTB Hub',
+    'title.around': '怎麼去 — AREX 免費・機場巴士與深夜巴士在付費組合 | KTB Hub',
+    'title.speak': '說與出示 — 39 句中有 6 句免費 | KTB Hub',
 
     'home.kicker': 'Korea Travel Bible · KTB Hub',
-    'home.h1': '核心免費預覽 · 解鎖完整韓國攻略',
+    'home.h1': '核心免費預覽<br>解鎖完整韓國攻略',
     'home.sub': '入境檢查・交通費計算・每個區域 1 處免費，每天核對的全部地點與句型組用付費組合解鎖。',
     'home.t1': '找附近',
     'home.t1d': '免費 18 處・已核對 109 處',
@@ -614,13 +614,13 @@ window.KTB_I18N = {
     'p.kit.name': '韩国本地全套组合 2026（Complete Local Kit）',
     'p.kit.sub': '55 页指南＋地图包（PDF 36 处・KML 109 处）· 英文 PDF',
 
-    'title.home': '首尔攻略 KTB — 韩国旅行三件免费工具',
-    'title.nearby': '找附近 — 首尔・釜山・济州 109 处（免费）| 首尔攻略 KTB',
-    'title.around': '怎么去 — 机场票价与 A 点到 B 点（免费）| 首尔攻略 KTB',
-    'title.speak': '说与出示 — 大字韩语给对方看（免费）| 首尔攻略 KTB',
+    'title.home': '首尔攻略 KTB — 韩国旅行免费预览',
+    'title.nearby': '找附近 — 109 处・每个区域 1 处免费 | 首尔攻略 KTB',
+    'title.around': '怎么去 — AREX 免费・机场巴士与深夜巴士在付费组合 | 首尔攻略 KTB',
+    'title.speak': '说与出示 — 39 句中有 6 句免费 | 首尔攻略 KTB',
 
     'home.kicker': '首尔攻略 KTB · Korea Travel Bible',
-    'home.h1': '核心免费预览 · 解锁完整韩国攻略',
+    'home.h1': '核心免费预览<br>解锁完整韩国攻略',
     'home.sub': '入境检查・交通费计算・每个区域 1 处免费，每天核对的全部地点和句型组用付费组合解锁。',
     'home.t1': '找附近',
     'home.t1d': '免费 18 处・已核对 109 处',
@@ -800,7 +800,7 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': 'Guía de 55 páginas + el paquete de mapas (PDF 36 lugares · KML 109 puntos), juntos · PDF en inglés',
 
-    'title.nearby': 'Busca cerca de ti — 109 lugares de Seúl, Busan y Jeju (gratis) | KTB Hub',
+    'title.nearby': 'Busca cerca de ti — 18 gratis, uno por zona, de 109 lugares | KTB Hub',
     'nb.kicker': 'KTB Hub · Busca cerca',
     'lk.k': 'Vista previa bloqueada',
     'lk.hint': '🔒 {c} · revisado {d}',
@@ -900,7 +900,7 @@ window.KTB_I18N = {
 
     en: {
       'home.kicker': 'Korea Travel Bible · checked on the ground in Seoul',
-      'home.h1': 'Free Previews · Unlock Full Korea Packs',
+      'home.h1': 'Free Previews<br>Unlock Full Korea Packs',
       'home.sub': 'Arrival check, transit calc and one place per area are free — the full verified spots and the phrase set unlock with a pack.',
 
       'safe.t': 'No location sharing needed',
@@ -929,7 +929,7 @@ window.KTB_I18N = {
 
     ja: {
       'home.kicker': 'Korea Travel Bible · ソウルで現地確認',
-      'home.h1': '基本ツール無料 · 全パック解除',
+      'home.h1': '基本ツール無料<br>全パック解除',
       'home.sub': '入国チェック・交通費計算・エリアごとの1か所は無料。毎日確認している全スポットとフレーズ集はパックで解放。',
 
       'safe.t': '位置情報を共有しなくても使えます',
@@ -958,7 +958,7 @@ window.KTB_I18N = {
 
     zh: {
       'home.kicker': 'Korea Travel Bible · 在首爾實地核對',
-      'home.h1': '核心免費預覽 · 解鎖完整韓國攻略',
+      'home.h1': '核心免費預覽<br>解鎖完整韓國攻略',
       'home.sub': '入境檢查・交通費計算・每個區域 1 處免費，每天核對的全部地點與句型組用付費組合解鎖。',
 
       'safe.t': '不用開定位也能用',
@@ -987,7 +987,7 @@ window.KTB_I18N = {
 
     cn: {
       'home.kicker': 'Korea Travel Bible · 在首尔实地核对',
-      'home.h1': '核心免费预览 · 解锁完整韩国攻略',
+      'home.h1': '核心免费预览<br>解锁完整韩国攻略',
       'home.sub': '入境检查・交通费计算・每个区域 1 处免费，每天核对的全部地点和句型组用付费组合解锁。',
 
       'safe.t': '不用开定位也能用',
