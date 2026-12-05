@@ -645,9 +645,19 @@
       '</div>' +
       '<h3 class="lk-name">' + H.esc(grpName(s.grp)) + '</h3>' +
       '<p class="lk-hint">' + T('lk.hint', { a: H.esc(grpName(s.grp)), c: H.esc(catName(s.cat)), d: H.esc(s.verified) }) + '</p>' +
+      /* a dated operational notice stays visible as a hint — season over, service
+         suspended — without the name it belongs to: travellers should not walk to a
+         place whose fountain or shuttle stopped for the winter. */
+      (s.notice ? '<p class="lk-ntc">' + T(noticeHintKey(s.notice)) + '</p>' : '') +
       '<p class="lk-open"><button class="btn ghost small lkbtn" type="button" data-lk="' + s.no + '">' +
       T('nb.lockBtn') + '</button></p>' +
       '</li>';
+  }
+
+  function noticeHintKey(n) {
+    if (n.kind === 'season-ended') return 'ntc.season';
+    if (n.kind === 'service-change' || n.kind === 'closure') return 'ntc.service';
+    return 'ntc.generic';
   }
 
   function unlockPanel(s) {

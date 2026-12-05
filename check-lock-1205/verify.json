@@ -1,0 +1,114 @@
+{
+ "nearby-en": {
+  "errors": [],
+  "title": "Find nearby — 18 free previews of 109 checked places | KTB Hub",
+  "spots": 109,
+  "locked": 91,
+  "free": 18,
+  "lockedHasLinks": 0,
+  "lockedHasKr": 0,
+  "lockNote": "Free preview: 18 of 109 places, one per area. The rest open with a pack.",
+  "freeFirstCard": "Bukchon Hanok Village",
+  "panel": "🔒 LOCKED PREVIEW\n\nUnlock 5 more in Bukchon & Samcheong\n\nOne place per area is free — 18 of the 109. The other 5 here come with the packs: the name, the address and both map links, checked 2026-12-05.\n\nSeoul 25-Spot Starter Map 2026\n$1.99\nGet it ↗\nKorea 1-Tap Map Pack 2026\n$4.99\n$4.00\nGet it ↗\n\nOne-time purchase · tax included · no subscription. Digital file: no refund after download. A corrupted file or a duplicate charge is the exception — refund terms.",
+  "panelCards": 2
+ },
+ "nearby-busan": {
+  "spots": 12,
+  "locked": 10,
+  "panelCards": 1,
+  "panel": "🔒 LOCKED PREVIEW\n\nUnlock 1 more in Bumin\n\nOne place per area is free — 18 of the 109. The other 1 here come with the packs: the name, the address and both map links, checked 2026-12-05.\n\nKorea 1-Tap Map Pack 2026\n$4.99\n$4.00\nGet it ↗\n\nOne-time purchase · tax included · no subscription. Digital file: no refund after download. A corrupted file or a duplicate charge is the exception — refund terms.",
+  "errors": []
+ },
+ "nearby-cn": {
+  "errors": [],
+  "locked": 10,
+  "panel": "🔒 锁定中的预览\n\n富民 其余 1 处解锁\n\n每个区域只开放 1 处免费（109 处中的 18 处）。这里其余 1 处的店名、地址和两个地图链接都在付费组合里（2026-12-05 核对）。\n\n韩国一键地图包 2026（Korea 1-Tap Map Pack）\n$4.99\n$4.00\n获取 ↗\n\n一次购买・含税・无订阅。 数字文件下载后不支持退款。文件损坏或重复扣款属例外（退款条款）。"
+ },
+ "speak": {
+  "cards": 39,
+  "locked": 33,
+  "free": 6,
+  "panel": "🔒 LOCKED PREVIEW\n\nUnlock the other 33 lines\n\nSix lines stay free — help, the police, one of this, a nut allergy, the taxi address and the card. The rest of the set is in the Complete Korea Local Kit: the 55-page guide, its phrase cards and the 109-pin map pack.\n\nComplete Korea Local Kit 2026\n$12.99\n$10.40\nGet it ↗\n\nOne-time purchase · tax included · no subscription. Digital file: no refund after download. A corrupted file or a duplicate charge is the exception — refund terms.",
+  "errors": []
+ },
+ "around": {
+  "lockedRows": 3,
+  "freeRows": 3,
+  "panelCards": 2,
+  "errors": [
+   "Permissions policy violation: unload is not allowed in this document."
+  ]
+ },
+ "home": {
+  "h1": {
+   "text": "Free Previews\nUnlock Full Korea Packs",
+   "lines": 2,
+   "h": 51,
+   "fs": "21px"
+  },
+  "title": "Korea travel: free previews, 109 verified places, fares, Korean lines | KTB Hub",
+  "errors": []
+ },
+ "en": {
+  "h1": {
+   "text": "Free Previews\nUnlock Full Korea Packs",
+   "lines": 2,
+   "h": 51,
+   "fs": "21px"
+  },
+  "title": "Seoul travel 2026: Incheon Airport, T-money, tax refund | Korea Travel Bible",
+  "errors": []
+ },
+ "ja": {
+  "h1": {
+   "text": "基本ツール無料\n全パック解除",
+   "lines": 2,
+   "h": 51,
+   "fs": "21px"
+  },
+  "title": "韓国旅行・ソウル旅行 2026｜空港からソウル、T-money、免税を1ページに｜Korea Travel Bible",
+  "errors": [
+   "Permissions policy violation: unload is not allowed in this document."
+  ]
+ },
+ "tw": {
+  "h1": {
+   "text": "核心免費預覽\n解鎖完整韓國攻略",
+   "lines": 2,
+   "h": 51,
+   "fs": "21px"
+  },
+  "title": "韓國自由行・首爾自由行攻略 2026｜機場到首爾、T-money、退稅一頁搞定｜Korea Travel Bible",
+  "errors": []
+ },
+ "cn": {
+  "h1": {
+   "text": "核心免费预览\n解锁完整韩国攻略",
+   "lines": 2,
+   "h": 60,
+   "fs": "23px"
+  },
+  "title": "韩国自由行・首尔自由行攻略 2026｜仁川机场到首尔、T-money、退税一页看懂｜首尔攻略KTB",
+  "errors": []
+ },
+ "es": {
+  "h1": {
+   "text": "Vistas previas gratis\ndesbloquea los packs",
+   "lines": 2,
+   "h": 51,
+   "fs": "21px"
+  },
+  "title": "¿Cómo viajar a Corea del Sur gratis? Guía 2026 (K-ETA, Seúl)",
+  "errors": []
+ },
+ "free": {
+  "h1": {
+   "text": "Free Preview Map — One Place per Area",
+   "lines": 2,
+   "h": 65,
+   "fs": "26px"
+  },
+  "title": "Free Preview Map — 18 Verified Places, One per Area | Korea Travel Bible",
+  "errors": []
+ }
+}

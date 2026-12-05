@@ -392,3 +392,4 @@ table.fare tr.locked .num{color:var(--ink3);font-weight:700}
 table.fare tr.locked{cursor:pointer}
 table.fare tr.locked:active td{background:#fbf3e7}
 .lk-note{margin:8px 0 0;font-size:11.5px;line-height:1.45;color:var(--ink3)}
+li.spot.locked .lk-ntc{font-size:12px;line-height:1.42;font-weight:700;color:var(--warn);margin:5px 0 0}
