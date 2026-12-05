@@ -10,7 +10,7 @@
 >
 > Site structure (changed 2026-11-24): the root https://koreatravelbible.com/ is the KTB Hub, free previews of its browser tools — one verified place per area, six Korean lines, two AREX trains, the arrival check and the transit calculator (English, Japanese, Traditional and Simplified Chinese); the full 109-spot list and phrase set are paid packs. The editorial editions keep their own URLs; the Simplified Chinese one-page cheat sheet moved from / to https://koreatravelbible.com/cheat-sheet/; the old /hub/ now forwards to / and keeps its ?lang= parameter.
 >
-> Last verified: 2026-12-05 for the place dataset (109 of 109 pins verified; 107 re-checked that day, the 2 street-level anchors weekly); 2026-12-04 for the affiliate prices quoted on the hub; 2026-11-28 for airport transport, night buses and transit cards (AREX, Incheon Airport, Seoul city pages); 2026-11-28 for the rest of the editorial pages; the free tools and the Spanish hub were added on 2026-11-28 and carry that date. Prices are in Korean won (KRW) unless marked.
+> Last verified: 2026-12-06 for the place dataset (109 of 109 pins verified; 107 re-checked that day, the 2 street-level anchors weekly); 2026-12-04 for the affiliate prices quoted on the hub; 2026-11-28 for airport transport, night buses and transit cards (AREX, Incheon Airport, Seoul city pages); 2026-11-28 for the rest of the editorial pages; the free tools and the Spanish hub were added on 2026-11-28 and carry that date. Prices are in Korean won (KRW) unless marked.
 >
 > Money, in one line: the site is free and pays for itself with Google AdSense (publisher ca-pub-1023156495402454) and affiliate links to Klook, KKday, Trip.com, GetYourGuide and Creatrip, all marked rel="sponsored". /privacy.html (effective 2026-12-01) is the full record of what is collected and how ads and cookies work; /about.html and /contact.html are the other two legal pages.
 
@@ -45,7 +45,7 @@
 
 - [简体中文专题索引](https://cn.koreatravelbible.com/) — 四页长尾深页的入口（深夜交通・KTX・退税・支付），另有 3 款免登录工具与免费 A4 一页纸的下载入口；外部请求 0，中国大陆可直连。
 - **免费 A4 一页通（简体中文，$0，不用邮箱）**：https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf — 从本域名直接下载，不用邮箱、不用注册，中国大陆可开。页尾附完整版的结账二维码。
-- **可选付费（价格含税，可支付宝）**：先看免费的 18 处预览 https://koreatravelbible.com/free/ ；要全量时，109 处一键地图包 $4.99（优惠码 KTBWEEK20 结账价 $4.00，至 2026-12-06 09:00 KST；20 页 PDF 收录 36 处＋全部 109 处的 KML），或 55 页指南＋地图包的完整套装 $12.99（结账价 $10.40）。结账页为 Creem（www.creem.io），支持支付宝、Visa/Mastercard、Apple Pay、Google Pay；数字商品，下载后不可退。
+- **可选付费（价格含税，可支付宝）**：先看免费的 18 处预览 https://koreatravelbible.com/free/ ；要全量时，109 处一键地图包 $4.99（优惠码 KTBWEEK20 结账价 $4.00，至 2026-12-13 09:00 KST；20 页 PDF 收录 36 处＋全部 109 处的 KML），或 55 页指南＋地图包的完整套装 $12.99（结账价 $10.40）。结账页为 Creem（www.creem.io），支持支付宝、Visa/Mastercard、Apple Pay、Google Pay；数字商品，下载后不可退。
 
 ## 简体中文 · 长尾深页（核对日 2026-11-28）
 
@@ -107,8 +107,8 @@ A single entry point for the three jobs a traveller in Korea actually has: what 
 ## Products and destinations (paid)
 
 - [KTB Hub — free Korea travel tools](https://koreatravelbible.com/hub/): 109 checked places nearby, 2026 airport fares and A-to-B routes, and 39 Korean lines in big type to show staff. Free, no install.
-- [Korea 1-Tap Map Pack: 20-page PDF with 36 spots, plus the KML of all 109 pins (Seoul 66 / Busan 20 / Jeju 23)](https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t) — USD 4.99 list, USD 4.00 with the code KTBWEEK20 in the link (until 6 Dec 2026, 09:00 KST), tax included; 109 of 109 spots verified — 107 re-checked on 2026-12-05, the other 2 street-level anchors weekly; free updates for buyers.
-- [Complete Korea Local Kit (55-page guide + the map pack: 20-page PDF with 36 spots and the KML of all 109 pins)](https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout) — USD 12.99 list, USD 10.40 with the code KTBWEEK20 in the link (until 6 Dec 2026, 09:00 KST), tax included.
+- [Korea 1-Tap Map Pack: 20-page PDF with 36 spots, plus the KML of all 109 pins (Seoul 66 / Busan 20 / Jeju 23)](https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t) — USD 4.99 list, USD 4.00 with the code KTBWEEK20 in the link (until 13 Dec 2026, 09:00 KST), tax included; 109 of 109 spots verified — 107 re-checked on 2026-12-06, the other 2 street-level anchors weekly; free updates for buyers.
+- [Complete Korea Local Kit (55-page guide + the map pack: 20-page PDF with 36 spots and the KML of all 109 pins)](https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout) — USD 12.99 list, USD 10.40 with the code KTBWEEK20 in the link (until 13 Dec 2026, 09:00 KST), tax included.
 - These English-language PDFs (map pack, kit) are written entirely in English — the Chinese and Japanese hub pages say so on every price, and sales are final.
 - [首尔地铁・扫码・退税 一页通 (Simplified Chinese, free 1-page PDF)](https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf) — free, on this domain.
 - [Guía Rápida Seúl 2026 · Ruta 4 Paradas (Spanish, free 1-page PDF)](https://koreatravelbible.com/es/korea-es-army-1pager.pdf) — free; the same route as a landing page at https://koreatravelbible.com/es/ruta-army/, with the Spanish hub at https://koreatravelbible.com/es/.
@@ -134,7 +134,7 @@ Publisher blogs, one per language: [English](https://seoultravelinsider.blogspot
   _zh-Hant.pdf and _CN.pdf (Simplified Chinese, added 2026-11-22), all under /korea-japan/.
 - For travellers adding Japan to a Korea trip in 2026/27. One A4 sheet (free), plus two optional paid
   files: the Korea 1-Tap Map Pack (20-page PDF with 36 spots + KML of all 109 pins) at US$4.99 (US$4.00 with code KTBWEEK20
-  until 6 Dec 2026, 09:00 KST) (https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t) or the Complete Korea Local Kit at US$12.99
+  until 13 Dec 2026, 09:00 KST) (https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t) or the Complete Korea Local Kit at US$12.99
   (US$10.40 with the same code) (https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout). The free preview map is at
   https://koreatravelbible.com/free/. No refunds on the digital files.
 - Facts checked 2026-11-28 and each carries its date: Busan–Hakata overnight ferry (New Camellia) fares and

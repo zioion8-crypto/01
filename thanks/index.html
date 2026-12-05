@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Payment received — Korea Travel Bible</title>
+<meta name="description" content="Thank you. Your Korea Travel Bible download is on its way.">
+<!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LZJCQWM2YS');
+</script>
+<style>
+:root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:26px 18px 60px}
+.brand{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);font-weight:700;margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px}
+h1{font-size:22px;line-height:1.3;margin:0 0 10px}
+p{margin:0 0 12px;color:var(--ink2)}
+p b{color:var(--ink)}
+.ok{display:inline-block;background:#eaf3ec;color:var(--brand);border-radius:999px;padding:5px 11px;font-size:12.5px;font-weight:700;margin:0 0 14px}
+.order{font:600 13px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:#f8f2e7;border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin:14px 0 0;word-break:break-all}
+.order span{color:var(--ink2);font-weight:500}
+.links{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-block;text-decoration:none;font-weight:700;font-size:14px;border-radius:999px;padding:10px 16px;border:1px solid #e6d8c6;background:#fffdfa;color:var(--brand)}
+.links a.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.note{font-size:12.5px;color:var(--ink2);margin:18px 0 0;line-height:1.6}
+footer{margin:26px 0 0;font-size:12px;color:var(--ink2)}
+footer a{color:var(--brand2)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="brand">Korea Travel Bible</p>
+  <div class="card">
+    <p class="ok">Payment received</p>
+    <h1>Thank you — your files are on the way</h1>
+    <p><b>Creem emails the download link to the address you paid with</b>, usually within a minute. Nothing else is needed from you.</p>
+    <p>The link stays valid, so keep that email. Files are digital: no shipping, no app, no sign-in.</p>
+    <p class="order" id="orderLine"><span>Order</span> <span id="orderId">—</span></p>
+    <div class="links">
+      <a class="primary" href="/">Open the free tools</a>
+      <a href="/free/">Free 18-place preview map</a>
+    </div>
+    <p class="note">If the email does not arrive, check the spam folder first — then reply to any Korea Travel Bible mail and we will resend it. Questions about the files or a refund: see the <a href="/terms.html#refund">refund terms</a>.</p>
+  </div>
+  <footer>Korea Travel Bible · independent, not affiliated with any operator or government body.</footer>
+</main>
+<script>
+/* purchase_complete — one event per order, sent once, from Creem's Return URL.
+   Creem appends checkout_id, order_id, customer_id, product_id and signature.
+   The signature needs an API key to verify, so this page is analytics only:
+   the sale itself is confirmed in the Creem dashboard. No personal data
+   (customer_id, email) is sent to GA4. */
+(function () {
+  var q = new URLSearchParams(location.search);
+  var o = q.get('order_id');
+  var id = q.get('product_id');
+  var line = document.getElementById('orderId');
+  if (o && line) line.textContent = o;
+  if (!o || !id || typeof gtag !== 'function') return;
+
+  var key = 'ktb_order_' + o;
+  try {
+    if (localStorage.getItem(key)) return;
+    localStorage.setItem(key, '1');
+  } catch (e) {}
+
+  /* list price / KTBWEEK20 price / no-code price where a pack differs */
+  var P = {
+    prod_Mb7RZtXxGHncjGZPhhvjf: 1.99,
+    prod_ZWD2PZT3J2OKTTsO6ba7t: 4.99,
+    prod_6Djyg7VKiPQwMbplXauout: 12.99
+  };
+  var c = {};
+  try {
+    c = JSON.parse(localStorage.getItem('ktb_last_click') || '{}');
+    if (Date.now() - (c.ts || 0) > 86400000) c = {};
+  } catch (e) {}
+
+  var v = (c.product_id === id && c.value) ? c.value : (P[id] || 0);
+  var p = {
+    product_id: id,
+    transaction_id: o,
+    value: v,
+    currency: 'USD',
+    lang: c.lang || 'unknown',
+    placement: c.placement || 'unknown',
+    tool: c.tool || 'unknown',
+    page_path: c.page_path || 'unknown'
+  };
+  gtag('event', 'purchase_complete', p);
+  gtag('event', 'purchase', {
+    transaction_id: o,
+    value: v,
+    currency: 'USD',
+    items: [{ item_id: id, item_name: id, price: v, quantity: 1 }]
+  });
+})();
+</script>
+</body>
+</html>

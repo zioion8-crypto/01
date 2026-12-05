@@ -125,6 +125,10 @@ tr:last-child td{border-bottom:0}
 .big .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
 .big .v{font-size:30px;font-weight:800;line-height:1.15;margin:4px 0 2px;font-family:var(--mono)}
 .big .s{font-size:13px;color:#cfeee5}
+/* 2026-12-06 — the $1.99 starter upsell sits under the result box (data-ktb-placement=tool_result) */
+.tr-up{margin:-4px 0 14px;font-size:12.5px;line-height:1.5}
+.tr-up a{display:block;text-decoration:none;color:var(--ink);background:#fffdfa;border:1px solid #e6d8c6;border-radius:10px;padding:10px 12px}
+.tr-up b{color:var(--brand)}
 .note{font-size:12.5px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-left:3px solid var(--brand);
 border-radius:8px;padding:10px 11px;margin:12px 0 0}
 details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:13.5px}
@@ -236,6 +240,8 @@ font-size:12px;color:var(--ink2);line-height:1.5}
     <div class="s" id="bigSub"></div>
   </div>
 
+  <p class="tr-up"><a id="exitStarter" data-ktb-placement="tool_result" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored" data-i18n="trUp"><b>$1.99 · Starter map — 25 spots</b> in Myeongdong · Hongdae · Seongsu · Hannam · 6-page PDF + KML, no code needed ↗</a></p>
+
   <section class="panel">
     <h2><span class="n">1</span><span data-i18n="s1">Your trip</span></h2>
     <div class="seg" id="port" role="group">
@@ -324,13 +330,13 @@ font-size:12px;color:var(--ink2);line-height:1.5}
       <span data-i18n="exitFreeS">PDF · one page · free download</span>
     </a>
     <p class="ktb-norefund">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.</p>
-    <a id="exitPaid" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?utm_source=ktb_tools&amp;utm_medium=banner&amp;utm_campaign=tool_to_creem&amp;discount_code=KTBWEEK20" rel="noopener" target="_blank">
+    <a data-ktb-placement="tool_result" id="exitPaid" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?utm_source=ktb_tools&amp;utm_medium=banner&amp;utm_campaign=tool_to_creem&amp;discount_code=KTBWEEK20" rel="noopener" target="_blank">
       <b data-i18n="exitPaidT">$4.99 → $4.00 · 1-Tap 109-Spot Naver Map Pack</b>
       <span data-i18n="exitPaidS">109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them</span>
     </a>
-    <a id="exitFull" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?utm_source=ktb_tools&amp;utm_medium=banner&amp;utm_campaign=tool_to_creem&amp;discount_code=KTBWEEK20" rel="noopener" target="_blank">
+    <a data-ktb-placement="tool_result" id="exitFull" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?utm_source=ktb_tools&amp;utm_medium=banner&amp;utm_campaign=tool_to_creem&amp;discount_code=KTBWEEK20" rel="noopener" target="_blank">
       <b>$12.99 → $10.40 · Complete Korea Local Kit 2026</b>
-      <span>55-page guide with a 72-hour plan + the map pack (PDF 36 spots · KML 109 pins) · tax included · code KTBWEEK20 until 6 Dec 2026, 09:00 KST</span>
+      <span>55-page guide with a 72-hour plan + the map pack (PDF 36 spots · KML 109 pins) · tax included · code KTBWEEK20 until 13 Dec 2026, 09:00 KST</span>
     </a>
   </section>
 
@@ -389,6 +395,7 @@ optLim:"Airport limousine + T-money",optLimS:"no changes, no stairs",
 optPass:"Climate Card + airport leg",optPassS:"unlimited rides inside Seoul",
 optPassS0:"unlimited rides, but you have no rides",
 rideSing:"ride",ridesN:"rides",daysN:"days",daySing:"day",perDay:"a day",
+trUp:"$1.99 · Starter map — 25 spots in Myeongdong · Hongdae · Seongsu · Hannam · 6-page PDF + KML, no code needed ↗",
 bigSub:"for {d} and {r} a day — {x} against the next option",
 bigSub0:"no paid rides entered: the airport leg alone",
 f1q:"Why is the Climate Card not always the answer?",f1a:"The pass buys unlimited rides, so it only wins when the rides you would otherwise pay for cost more than the pass. Two rides a day for four days is ₩12,400 on T-money, less than the 5-day pass at ₩15,000 — the pass loses. Four rides a day for four days is ₩24,800, and the pass wins by ₩9,800. The table above does this sum for your numbers.",
@@ -398,7 +405,7 @@ allTools:"All free tools",t1:"Order & allergy card",t2:"Arrival checklist",freeS
 exitK:"Next step",exitT:"Three ways to take it with you",
 exitD:"The one-page cheat sheet is free; the 109-spot map pack opens each place in Naver Map with one tap.",
 exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"PDF · one page · free download",
-exitPaidT:"$4.99 → $4.00 · 1-Tap 109-Spot Naver Map Pack",exitPaidS:"109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them · code KTBWEEK20 until 6 Dec 2026, 09:00 KST",
+exitPaidT:"$4.99 → $4.00 · 1-Tap 109-Spot Naver Map Pack",exitPaidS:"109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them · code KTBWEEK20 until 13 Dec 2026, 09:00 KST",
 bkxT:"Riding the AREX? Take the ticket with you",
 bkxD:"₩13,000 at the counter, from $8.60 online (12% off the walk-up price) — booked online, so you skip the machine queue at the airport. Worth it if you land in a rush or after midnight.",
 bkxK:"Klook — from US$8.69 ↗",bkxKS:"AREX Express · 4.8★ · 81.9K reviews · instant confirmation",
@@ -438,6 +445,7 @@ optLim:"Bus limusina + T-money",optLimS:"sin transbordos ni escaleras",
 optPass:"Climate Card + trayecto al aeropuerto",optPassS:"trayectos sin límite dentro de Seúl",
 optPassS0:"trayectos sin límite, pero no has puesto ninguno",
 rideSing:"trayecto",ridesN:"trayectos",daysN:"días",daySing:"día",perDay:"al día",
+trUp:"US$ 1,99 · Mapa inicial — 25 lugares en Myeongdong · Hongdae · Seongsu · Hannam · PDF de 6 páginas + KML, sin código ↗",
 bigSub:"para {d} y {r} al día: {x} menos que la siguiente opción",
 bigSub0:"sin trayectos de pago: solo el trayecto al aeropuerto",
 f1q:"¿Por qué la Climate Card no siempre es la respuesta?",f1a:"El pase compra trayectos sin límite, así que solo gana cuando los trayectos que pagarías cuestan más que el pase. Dos trayectos al día durante cuatro días son ₩12.400 con T-money, menos que el pase de 5 días de ₩15.000: pierde el pase. Cuatro trayectos al día durante cuatro días son ₩24.800 y el pase gana por ₩9.800. La tabla de arriba hace esta suma con tus números.",
@@ -447,7 +455,7 @@ allTools:"Las vistas previas gratis",t1:"Pedir y alergias",t2:"Lista de llegada"
 exitK:"Siguiente paso",exitT:"Tres formas de llevártelo",
 exitD:"La hoja de una página es gratis; el paquete de 109 sitios abre cada lugar en Naver Map con un toque.",
 exitFreeT:"$0 Hoja de Corea gratis de 1 página",exitFreeS:"PDF · una página · descarga gratis",
-exitPaidT:"$4.99 → $4.00 · 109 sitios en Naver Map en 1 toque (English)",exitPaidS:"109 sitios · enlaces a Naver Map + archivos de Google Maps · el PDF detalla 36 · texto en inglés · código KTBWEEK20 hasta el 6 dic 2026, 09:00 KST",
+exitPaidT:"$4.99 → $4.00 · 109 sitios en Naver Map en 1 toque (English)",exitPaidS:"109 sitios · enlaces a Naver Map + archivos de Google Maps · el PDF detalla 36 · texto en inglés · código KTBWEEK20 hasta el 13 dic 2026, 09:00 KST",
 bkxT:"¿Vas en AREX? Llévate el billete",
 bkxD:"₩13.000 en la taquilla, desde US$8,60 online (12% menos que en ventanilla): comprado online te salta la cola de las máquinas del aeropuerto. Merece la pena si aterrizas con prisa o de madrugada.",
 bkxK:"Klook — desde US$8,69 ↗",bkxKS:"AREX Express · 4,8★ · 81,9 mil reseñas · confirmación inmediata",
@@ -632,5 +640,6 @@ i18nPaint();
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and map packs are sold through Creem.</p>
   <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
+<script src="/assets/ktb-track.js?v=20261206a" defer></script>
 </body>
 </html>
