@@ -10,6 +10,10 @@
     ov: $('#ov'), kr: $('#ovKr'), mean: $('#ovMean'), rom: $('#ovRom'),
     close: $('#ovClose'), copy: $('#ovCopy'), note: $('#ovNote')
   };
+  /* 2026-12-05 — six lines are free (phrases.js carries free: 1 on them); the other
+     33 render as a 🔒 card that names the situation only, and open the unlock panel
+     instead of the sentence. */
+  var FREE_N = P.filter(function (p) { return p.free; }).length;
   var st = { g: '', cur: null, lastFocus: null };
 
   function T(k, v) { return H.t(k, v); }
@@ -39,6 +43,13 @@
       .filter(function (r) { return !st.g || r.p.g === st.g; });
     el.list.innerHTML = rows.map(function (r) {
       var p = r.p;
+      if (FREE_N && !p.free) {
+        return '<li class="ph locked"><button type="button" data-lk="' + r.i + '">' +
+          '<span class="lk-badge" aria-hidden="true">🔒</span>' +
+          '<p class="lk-sit">' + H.esc(T('sp.g.' + p.g)) + '</p>' +
+          '<p class="lk-sub">' + T('sp.lockSub', { f: FREE_N, t: P.length }) + '</p>' +
+          '</button></li>';
+      }
       return '<li class="ph"><button type="button" data-i="' + r.i + '">' +
         '<span class="hint">' + T('sp.hint') + '</span>' +
         '<p class="k" lang="ko">' + H.esc(p.kr) + '</p>' +
@@ -57,6 +68,15 @@
   });
 
   el.list.addEventListener('click', function (e) {
+    var lock = e.target.closest('button[data-lk]');
+    if (lock) {
+      var li = lock.closest('li.ph');
+      if (li.querySelector('.lk')) { var o = li.querySelector('.lk'); o.parentNode.removeChild(o); return; }
+      H.qsa('.lk', el.list).forEach(function (n) { n.parentNode.removeChild(n); });
+      li.insertAdjacentHTML('beforeend', H.unlock('speak', { n: P.length - FREE_N, total: P.length }));
+      H.track('lock_open', { tool: 'speak', situation: P[Number(lock.getAttribute('data-lk'))].g });
+      return;
+    }
     var b = e.target.closest('button[data-i]');
     if (!b) return;
     open(Number(b.getAttribute('data-i')), b);

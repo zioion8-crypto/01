@@ -22,7 +22,33 @@
         "note": "Street-level anchors with no single operator: re-checked weekly, so their own date stays behind the daily stamp."
       }
     },
-    "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack."
+    "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack.",
+    "freePreview": {
+      "rule": "One representative per grp with two or more spots, plus the Incheon Airport gateway: 18 free, 91 locked.",
+      "checked": "2026-12-05",
+      "count": 18,
+      "locked": 91,
+      "free": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        12,
+        15,
+        16,
+        18,
+        20,
+        22,
+        23,
+        24,
+        27,
+        29,
+        31,
+        95
+      ]
+    }
   },
   "cats": {
     "food": "Eat & Drink (Local Tables)",

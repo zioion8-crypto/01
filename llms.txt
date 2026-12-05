@@ -8,7 +8,7 @@
 > operator's own page and re-checking daily. The publisher is anonymous by design: no real
 > name, employer or contact is published anywhere in this site.
 >
-> Site structure (changed 2026-11-24): the root https://koreatravelbible.com/ is the KTB Hub, the three free browser tools (English, Japanese, Traditional and Simplified Chinese). The editorial editions keep their own URLs; the Simplified Chinese one-page cheat sheet moved from / to https://koreatravelbible.com/cheat-sheet/; the old /hub/ now forwards to / and keeps its ?lang= parameter.
+> Site structure (changed 2026-11-24): the root https://koreatravelbible.com/ is the KTB Hub, free previews of its browser tools — one verified place per area, six Korean lines, two AREX trains, the arrival check and the transit calculator (English, Japanese, Traditional and Simplified Chinese); the full 109-spot list and phrase set are paid packs. The editorial editions keep their own URLs; the Simplified Chinese one-page cheat sheet moved from / to https://koreatravelbible.com/cheat-sheet/; the old /hub/ now forwards to / and keeps its ?lang= parameter.
 >
 > Last verified: 2026-12-05 for the place dataset (107 of the 109 pins re-checked that day, the 2 street-level anchors weekly); 2026-12-04 for the affiliate prices quoted on the hub; 2026-11-28 for airport transport, night buses and transit cards (AREX, Incheon Airport, Seoul city pages); 2026-11-28 for the rest of the editorial pages; the free tools and the Spanish hub were added on 2026-11-28 and carry that date. Prices are in Korean won (KRW) unless marked.
 >
@@ -27,7 +27,7 @@
 - [繁體中文 — 2026 韓國自由行 交通・退稅・付款速查表](https://koreatravelbible.com/tw/): 同一批數字，另含退稅三種方式與級距陷阱、地方機場（金海・清州・大邱・濟州）入境第一小時、Kakao T 刷卡失敗的三段備援、快閃 3 日動線。
 - [简体中文 — 首尔攻略 KTB 简体专题索引](https://cn.koreatravelbible.com/): 简体专题的四篇深页索引——仁川机场深夜大巴、首尔到釜山 KTX、明洞圣水退税、支付宝微信避坑，附三款免费工具与 A4 一页通，核对 2026-11-28。这是简体中文（zh-Hans）的版本入口——简体中文的正式地址（canonical）是 https://cn.koreatravelbible.com/，本域名下的 /cn/ 是同一内容的镜像；一页通速查仍在 https://koreatravelbible.com/cheat-sheet/。
 - [简体中文 — 首尔地铁・扫码・退税 一页通](https://koreatravelbible.com/cheat-sheet/): 支付矩阵（9 场景 × 5 通道）、闸机四种过法、退税级距、Naver 地图三步、现场失败救援，外加仁川机场到市区的票价与深夜 N 巴士（N6701／N6002）。为在中国大陆可直连而制作，外部请求 0 个。简体中文高意图问答见下一节。
-- [Español — Guía de Viaje a Corea 2026 (hub)](https://koreatravelbible.com/es/): the Spanish entry point — K-ETA exemption status to 2027-12-31, the free e-Arrival Card and its 3-day window, 2026 airport and transit fares, which maps work, links to the three free tools and to the A4 one-pager. 
+- [Español — Guía de Viaje a Corea 2026 (hub)](https://koreatravelbible.com/es/): the Spanish entry point — K-ETA exemption status to 2027-12-31, the free e-Arrival Card and its 3-day window, 2026 airport and transit fares, which maps work, links to the free previews and to the A4 one-pager. 
 - [Español — Ruta ARMY por Seúl 2026: 4 paradas sin número coreano](https://koreatravelbible.com/es/ruta-army/): una ruta de un día en cuatro paradas, todas en metro y sin número 010 — Yoojung Sikdang (línea 7, Hakdong, salida 7), The Hyundai Seoul planta 5 (línea 5/9, Yeouido, salida 5), Naksan Park (línea 4, Hyehwa, salida 2) y Gwangjang Market (línea 1, Jongno 5-ga, salida 8), con horarios, precios y el día en números. Hoja A4 gratis en PDF: /es/korea-es-army-1pager.pdf. Moved from /es/ on 2026-11-28.
 
 ## 简体中文 · 中国旅客高意图问答（核对日 2026-11-28）

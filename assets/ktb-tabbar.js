@@ -1,5 +1,5 @@
 /* KTB — fixed bottom app bar for phones (≤768px). Five tabs, the five things
-   a traveller reaches for: home, booking, the 109-place map, the fare
+   a traveller reaches for: home, booking, the nearby map, the fare
    calculator, the order card. Labels follow the page language; hub.js
    switching <html lang> re-renders the bar. Desktop never shows it, and the
    tab for the page you are on carries aria-current="page". */
@@ -17,35 +17,35 @@
     en: [
       ['🏠', 'Home', 'KTB home'],
       ['✈️', 'Booking', 'Book the flight, the bed, the table'],
-      ['📍', '109 map', '109 checked places near you'],
+      ['📍', 'Map', 'One free place per area — 109 in the packs'],
       ['🚇', 'Fares', 'Airport and subway fare calculator'],
       ['🗣️', 'Order', 'Korean order card to show the staff']
     ],
     ja: [
       ['🏠', 'ホーム', 'KTB ホーム'],
       ['✈️', '予約', '航空券・宿・席の予約'],
-      ['📍', '109地図', '近くの109地点マップ'],
+      ['📍', '地図', 'エリアごとに1か所無料・109か所はパック'],
       ['🚇', '運賃計算', '空港・地下鉄の運賃計算'],
       ['🗣️', '注文', '見せる韓国語オーダーカード']
     ],
     tw: [
       ['🏠', '首頁', 'KTB 首頁'],
       ['✈️', '預約', '機票・住宿・候位'],
-      ['📍', '109地圖', '附近的 109 處地點'],
+      ['📍', '地圖', '每個區域 1 處免費・109 處在付費組合'],
       ['🚇', '票價計算', '機場・地鐵票價計算'],
       ['🗣️', '點餐', '給店員看的韓語點餐卡']
     ],
     cn: [
       ['🏠', '首页', 'KTB 首页'],
       ['✈️', '预订', '机票・住宿・候位'],
-      ['📍', '109地图', '附近的 109 处地点'],
+      ['📍', '地图', '每个区域 1 处免费・109 处在付费组合'],
       ['🚇', '票价计算', '机场・地铁票价计算'],
       ['🗣️', '点餐', '给店员看的韩语点餐卡']
     ],
     es: [
       ['🏠', 'Inicio', 'Inicio de KTB'],
       ['✈️', 'Reservas', 'Vuelo, hotel y mesa'],
-      ['📍', 'Mapa 109', '109 lugares cerca de ti'],
+      ['📍', 'Mapa', 'Uno gratis por zona · 109 en los packs'],
       ['🚇', 'Tarifas', 'Calculadora de tarifas de aeropuerto y metro'],
       ['🗣️', 'Pedir', 'Tarjeta coreana para pedir']
     ]

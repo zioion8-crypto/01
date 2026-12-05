@@ -18,7 +18,12 @@
     sort: 'market', savedOnly: false, shown: 12,
     dist: null, ready: false, located: false,
     picks: null, market: null, pickIdx: {}, pickBy: {}, steadyOpen: false, winterOpen: false,
-    badgeC: '', badgeL: '', msg: null, cov: null
+    badgeC: '', badgeL: '', msg: null, cov: null,
+    /* 2026-12-05 — one place per area is free to open; the rest render as a 🔒
+       card that shows the area, the category and the day it was checked, and
+       opens the unlock panel instead of the place. The free set lives in
+       spots.json meta.freePreview so the data and the page cannot drift. */
+    free: {}, freeN: 0, lockedN: 0, lockOpen: null
   };
 
   /* which market the visitor belongs to: cn / tw / ja / en / es */
@@ -31,7 +36,7 @@
 
   var el = {
     list: $('#list'), count: $('#count'), sorted: $('#sorted'), empty: $('#empty'),
-    more: $('#btnMore'), q: $('#q'), chips: $('#catChips'), city: $('#selCity'),
+    more: $('#btnMore'), q: $('#q'), chips: $('#catChips'), city: $('#selCity'), lockNote: $('#lockNote'),
     area: $('#selArea'), sort: $('#selSort'), saved: $('#btnSaved'), clear: $('#btnClear'),
     locate: $('#btnLocate'), areaBtn: $('#btnArea'),
     msgOk: $('#msgOk'), msgWarn: $('#msgWarn'), msgInfo: $('#msgInfo'),
@@ -97,7 +102,7 @@
   loadPicks();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
-  fetch(DATA + 'spots.json?v=20261204a')
+  fetch(DATA + 'spots.json?v=20261205b')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       st.all = data.spots || [];
@@ -106,6 +111,13 @@
       st.gzh = data.groupsZh || {};
       st.gja = data.groupsJa || {};
       st.cov = (data.meta && data.meta.verifiedCoverage) || null;
+      var fp = (data.meta && data.meta.freePreview) || null;
+      if (fp && fp.free) {
+        st.free = {};
+        fp.free.forEach(function (n) { st.free[n] = true; });
+        st.freeN = fp.count || fp.free.length;
+        st.lockedN = (data.spots || []).length - fp.free.length;
+      }
       st.ready = true;
       buildChips();
       buildAreas();
@@ -432,6 +444,18 @@
     });
 
     el.list.addEventListener('click', function (e) {
+      var lock = e.target.closest('[data-lk]');
+      if (lock) {
+        var li = lock.closest('li.spot');
+        var s = byNo(Number(lock.getAttribute('data-lk')));
+        if (!s) return;
+        var open = li.querySelector('.lk');
+        if (open) { open.parentNode.removeChild(open); return; }
+        H.qsa('.lk', el.list).forEach(function (n) { n.parentNode.removeChild(n); });
+        li.insertAdjacentHTML('beforeend', unlockPanel(s));
+        H.track('lock_open', { tool: 'nearby', city: s.city, area: s.grp });
+        return;
+      }
       var fav = e.target.closest('.fav');
       if (!fav) return;
       var no = Number(fav.getAttribute('data-no'));
@@ -582,6 +606,9 @@
 
     el.count.innerHTML = T(rows.length === 1 ? 'nb.countOne' : 'nb.count', { n: rows.length }) +
       (rows.length !== st.all.length ? T('nb.countOf', { t: st.all.length }) : '');
+    if (el.lockNote && st.freeN) {
+      el.lockNote.textContent = T('nb.lockNote', { f: st.freeN, t: st.all.length });
+    }
     el.sorted.textContent = st.sort === 'near' ? T('nb.sortedNear')
       : (st.sort === 'az' ? T('nb.sortedAz')
       : (st.sort === 'market' && st.market ? (st.market.sortLabel || T('nb.sortedArea')) : T('nb.sortedArea')));
@@ -604,7 +631,36 @@
     paintSaved();
   }
 
+  /* ---------- the locked card ----------
+     Area, category, distance and the verification date stay readable: that is the
+     preview. The name, the Korean name, the address and both map links are what
+     the packs carry, so they never reach the DOM here. */
+  function lockedCard(s) {
+    var d = st.dist && st.dist[s.no];
+    return '<li class="spot locked" data-no="' + s.no + '">' +
+      '<div class="top">' +
+      '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
+      '<span class="lk-badge" aria-hidden="true">🔒</span>' +
+      (d != null ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
+      '</div>' +
+      '<h3 class="lk-name">' + H.esc(grpName(s.grp)) + '</h3>' +
+      '<p class="lk-hint">' + T('lk.hint', { a: H.esc(grpName(s.grp)), c: H.esc(catName(s.cat)), d: H.esc(s.verified) }) + '</p>' +
+      '<p class="lk-open"><button class="btn ghost small lkbtn" type="button" data-lk="' + s.no + '">' +
+      T('nb.lockBtn') + '</button></p>' +
+      '</li>';
+  }
+
+  function unlockPanel(s) {
+    var n = 0;
+    st.all.forEach(function (x) { if (x.grp === s.grp && !st.free[x.no]) n++; });
+    return H.unlock('nearby', {
+      city: s.city, area: grpName(s.grp), n: n,
+      free: st.freeN, total: st.all.length, d: s.verified
+    });
+  }
+
   function card(s) {
+    if (st.freeN && !st.free[s.no]) return lockedCard(s);
     var d = st.dist && st.dist[s.no];
     var pk = st.pickBy[s.no];
     var pkTag = '';

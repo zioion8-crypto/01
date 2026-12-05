@@ -265,6 +265,53 @@
       if (paid && host.__unlocked) paid.classList.add('on');
     },
 
+    /* ---------- locked preview (2026-12-05) ----------
+       The free side of every tool is a taste: one place per area on /hub/nearby/,
+       six lines on /hub/speak/, two trains and the A→B tool on /hub/around/. The
+       rest of each screen is rendered as a 🔒 card that opens this panel instead of
+       the place or the line. One renderer keeps the three screens, the five
+       languages and the Creem prices in one place; the 09:05 price restore only
+       has to touch PRODUCTS. */
+    unlock: function (kind, o) {
+      o = o || {};
+      var self = this;
+      var sets = {
+        nearby: o.city === 'Seoul' ? ['starter', 'map'] : ['map'],
+        speak: ['kit'],
+        around: ['map', 'kit']
+      };
+      var keys = sets[kind] || ['map'];
+      var titleKey = kind === 'speak' ? 'lk.speakTitle' : (kind === 'around' ? 'lk.aroundTitle' : 'lk.nearbyTitle');
+      var bodyKey = kind === 'speak' ? 'lk.speakBody' : (kind === 'around' ? 'lk.aroundBody' : 'lk.nearbyBody');
+      var vars = {
+        n: o.n || 0, a: self.esc(o.area || ''), f: o.free || '', t: o.total || '', d: o.d || ''
+      };
+
+      var html = '<div class="lk" role="region" aria-label="' + self.esc(self.t('lk.k')) + '">' +
+        '<p class="lk-k"><span aria-hidden="true">🔒</span> ' + self.t('lk.k') + '</p>' +
+        '<h4 class="lk-h">' + self.t(titleKey, vars) + '</h4>' +
+        '<p class="lk-b">' + self.t(bodyKey, vars) + '</p>' +
+        '<div class="lk-cards">';
+      keys.forEach(function (key) {
+        var p = PRODUCTS[key];
+        if (!p) return;
+        html += '<a class="lk-card" href="' + p.url + '" target="_blank" rel="noopener sponsored">' +
+          '<span class="lk-nm">' + self.t('p.' + key + '.name') + '</span>' +
+          '<span class="lk-pr">' + (p.was ? '<s>' + p.was + '</s> ' : '') + p.price + '</span>' +
+          '<span class="lk-go">' + self.t('c.buy') + '</span></a>';
+      });
+      html += '</div><p class="lk-f">' + self.t('lk.note') + ' ' + self.t('c.noRefund') + '</p></div>';
+      return html;
+    },
+
+    /* One GA4 event per unlock panel opening: which tool, which area, which side
+       of the lock the visitor pressed. Silent when the tag is blocked. */
+    track: function (name, params) {
+      try {
+        if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+      } catch (e) {}
+    },
+
     /* The paid cards appear once the free results have been read or the page has been used. */
     gate: function (host, sentinel, extraUnlock) {
       if (!host || host.__gated) return;

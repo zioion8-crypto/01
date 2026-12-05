@@ -1,10 +1,13 @@
 /* Speak & Show — fixed, reviewed Korean lines. No translation API, no network calls.
    Each line: Korean, romanisation, meaning in en / ja / zh-Hant (zh) / zh-Hans (cn).
-   cn was added 2026-11-24: before that a Simplified-Chinese reader saw the English line. */
+   cn was added 2026-11-24: before that a Simplified-Chinese reader saw the English line.
+   2026-12-05: six lines carry free: 1 — the ones a traveller may need first (help and
+   the police, ordering one of this, a nut allergy, the taxi address, paying by card).
+   speak.js renders every other line as a 🔒 card that opens the unlock panel. */
 window.KTB_PHRASES = [
   /* ---------- restaurant ---------- */
   { g: 'restaurant',
-    kr: '이거 하나 주세요.', rom: 'I-geo ha-na ju-se-yo.',
+    free: 1, kr: '이거 하나 주세요.', rom: 'I-geo ha-na ju-se-yo.',
     en: 'One of this, please. (point at it)',
     ja: 'これを1つください。（指さして）',
     zh: '這個請給我一個。（指給對方看）',
@@ -54,7 +57,7 @@ window.KTB_PHRASES = [
     zh: '這個有花生嗎？',
     cn: '这个有花生吗？' },
   { g: 'allergy',
-    kr: '저는 견과류 알레르기가 있어요.', rom: 'Jeo-neun gyeon-gwa-ryu al-le-reu-gi-ga iss-eo-yo.',
+    free: 1, kr: '저는 견과류 알레르기가 있어요.', rom: 'Jeo-neun gyeon-gwa-ryu al-le-reu-gi-ga iss-eo-yo.',
     en: 'I am allergic to nuts.',
     ja: '私はナッツアレルギーがあります。',
     zh: '我對堅果過敏。',
@@ -98,7 +101,7 @@ window.KTB_PHRASES = [
 
   /* ---------- taxi ---------- */
   { g: 'taxi',
-    kr: '여기로 가 주세요.', rom: 'Yeo-gi-ro ga ju-se-yo.',
+    free: 1, kr: '여기로 가 주세요.', rom: 'Yeo-gi-ro ga ju-se-yo.',
     en: 'Please take me to this address. (show it)',
     ja: 'この住所までお願いします。（見せて）',
     zh: '請載我到這個地址。（給對方看）',
@@ -200,7 +203,7 @@ window.KTB_PHRASES = [
 
   /* ---------- pay & shop ---------- */
   { g: 'pay',
-    kr: '카드 돼요?', rom: 'Ka-deu dwae-yo?',
+    free: 1, kr: '카드 돼요?', rom: 'Ka-deu dwae-yo?',
     en: 'Do you take cards?',
     ja: 'カードは使えますか？',
     zh: '可以刷卡嗎？',
@@ -226,13 +229,13 @@ window.KTB_PHRASES = [
 
   /* ---------- emergency & help ---------- */
   { g: 'emergency',
-    kr: '도와주세요.', rom: 'Do-wa-ju-se-yo.',
+    free: 1, kr: '도와주세요.', rom: 'Do-wa-ju-se-yo.',
     en: 'Please help me.',
     ja: '助けてください。',
     zh: '請幫幫我。',
     cn: '请帮帮我。' },
   { g: 'emergency',
-    kr: '경찰에 신고해 주세요.', rom: 'Gyeong-chal-e sin-go-hae ju-se-yo.',
+    free: 1, kr: '경찰에 신고해 주세요.', rom: 'Gyeong-chal-e sin-go-hae ju-se-yo.',
     en: 'Please call the police.',
     ja: '警察に通報してください。',
     zh: '請報警。',

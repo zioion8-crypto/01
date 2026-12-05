@@ -24,6 +24,25 @@
   H.money($('#moneyHost'), 'around', ['starter', 'map', 'kit']);
   H.gate($('#moneyHost'), $('#ctaSentinel'), [el.chAirport, el.chRoute, el.from, el.to, el.mode, el.go, el.myLoc, el.g]);
 
+  /* ---------- locked fare rows (2026-12-05) ----------
+     The two AREX trains and the A→B tool stay free. The limousine rows, the
+     late-night bus and the after-01:40 note open the unlock panel instead of a
+     fare: the numbers are what the packs carry, so they are not in the page. */
+  var LOCK_HOST = $('#lockHost');
+  function openLock() {
+    if (!LOCK_HOST) return;
+    if (LOCK_HOST.firstChild) { LOCK_HOST.innerHTML = ''; return; }
+    LOCK_HOST.innerHTML = H.unlock('around', {});
+    H.track('lock_open', { tool: 'around' });
+    LOCK_HOST.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  }
+  document.querySelectorAll('#pAirport [data-lk]').forEach(function (n) {
+    n.addEventListener('click', openLock);
+    n.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLock(); }
+    });
+  });
+
   /* ---------- choice ---------- */
   function choose(which) {
     var air = which === 'air';
