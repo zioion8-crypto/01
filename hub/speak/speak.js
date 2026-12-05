@@ -41,12 +41,18 @@
   function render() {
     var rows = P.map(function (p, i) { return { p: p, i: i }; })
       .filter(function (r) { return !st.g || r.p.g === st.g; });
+    /* locked cards are titled by situation, so two restaurant cards would read the
+       same; the position inside the situation (2/7) tells them apart without
+       giving the line away. */
+    var tot = {}, seen = {};
+    P.forEach(function (p) { tot[p.g] = (tot[p.g] || 0) + 1; });
     el.list.innerHTML = rows.map(function (r) {
       var p = r.p;
       if (FREE_N && !p.free) {
+        seen[p.g] = (seen[p.g] || 0) + 1;
         return '<li class="ph locked"><button type="button" data-lk="' + r.i + '">' +
           '<span class="lk-badge" aria-hidden="true">🔒</span>' +
-          '<p class="lk-sit">' + H.esc(T('sp.g.' + p.g)) + '</p>' +
+          '<p class="lk-sit">' + H.esc(T('sp.g.' + p.g)) + ' · ' + seen[p.g] + '/' + tot[p.g] + '</p>' +
           '<p class="lk-sub">' + T('sp.lockSub', { f: FREE_N, t: P.length }) + '</p>' +
           '</button></li>';
       }

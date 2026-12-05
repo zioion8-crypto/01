@@ -60,7 +60,7 @@ window.KTB_I18N = {
 
     'nb.kicker': 'KTB Hub · Find nearby',
     'lk.k': 'Locked preview',
-    'lk.hint': '🔒 {c} · checked {d}',
+    'lk.hint': '🔒 checked {d}',
     'lk.nearbyTitle': 'Unlock {n} more in {a}',
     'lk.nearbyBody': 'One place per area is free — {f} of the {t}. The other {n} here come with the packs: the name, the address and both map links, checked {d}.',
     'lk.speakTitle': 'Unlock the other {n} lines',
@@ -256,7 +256,7 @@ window.KTB_I18N = {
 
     'nb.kicker': 'KTB Hub · 近くを探す',
     'lk.k': 'ロック中のプレビュー',
-    'lk.hint': '🔒 {c}・{d} 確認',
+    'lk.hint': '🔒 {d} 確認',
     'lk.nearbyTitle': '{a}の残り{n}か所を解放',
     'lk.nearbyBody': 'エリアごとに1か所だけ無料で開いています（全{t}か所のうち{f}か所）。ここでの残り{n}か所は、名前・住所・2つの地図リンクがパックに含まれます（{d}確認）。',
     'lk.speakTitle': '残り{n}フレーズを解放',
@@ -452,7 +452,7 @@ window.KTB_I18N = {
 
     'nb.kicker': 'KTB Hub · 找附近',
     'lk.k': '鎖定中的預覽',
-    'lk.hint': '🔒 {c}・{d} 營業確認',
+    'lk.hint': '🔒 {d} 營業確認',
     'lk.nearbyTitle': '{a} 其餘 {n} 處解鎖',
     'lk.nearbyBody': '每個區域只開放 1 處免費（{t} 處中的 {f} 處）。這裡其餘 {n} 處的店名、地址與兩個地圖連結都在付費組合裡（{d} 核對）。',
     'lk.speakTitle': '其餘 {n} 句解鎖',
@@ -648,7 +648,7 @@ window.KTB_I18N = {
 
     'nb.kicker': 'KTB Hub · 找附近',
     'lk.k': '锁定中的预览',
-    'lk.hint': '🔒 {c}・{d} 营业确认',
+    'lk.hint': '🔒 {d} 营业确认',
     'lk.nearbyTitle': '{a} 其余 {n} 处解锁',
     'lk.nearbyBody': '每个区域只开放 1 处免费（{t} 处中的 {f} 处）。这里其余 {n} 处的店名、地址和两个地图链接都在付费组合里（{d} 核对）。',
     'lk.speakTitle': '其余 {n} 句解锁',
@@ -815,7 +815,7 @@ window.KTB_I18N = {
     'title.nearby': 'Busca cerca de ti — 18 gratis, uno por zona, de 109 lugares | KTB Hub',
     'nb.kicker': 'KTB Hub · Busca cerca',
     'lk.k': 'Vista previa bloqueada',
-    'lk.hint': '🔒 {c} · revisado {d}',
+    'lk.hint': '🔒 revisado {d}',
     'lk.nearbyTitle': 'Desbloquea {n} más en {a}',
     'lk.nearbyBody': 'Uno por zona es gratis: {f} de {t}. Los otros {n} de aquí vienen con los packs: nombre, dirección y los dos enlaces de mapa, revisados el {d}.',
     'lk.speakTitle': 'Desbloquea las otras {n} frases',
