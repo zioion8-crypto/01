@@ -101,8 +101,8 @@ PAGES = [
                     'A data-only plan gives you no Korean phone number. Some restaurant queues and taxi '
                     'apps ask for one, so a plan with a 010 number is worth the difference if you will '
                     'book tables or call a car.',
-                    'The airport counters work, but the queue at 07:00 is real, and the price is the same '
-                    'as buying online.',
+                    'The airport counters work, but the queue at 07:00 is real. If you land early, '
+                    'having done it at home is the difference between a queue and a train.',
                 ],
             },
             {
@@ -226,7 +226,7 @@ PAGES = [
                     'データ専用プランには韓国の電話番号（010）が付きません。レストランの順番待ちや'
                     'タクシーのアプリは番号を尋ねることがあるので、席の予約や配車をするなら番号付きの'
                     'プランが安心です。',
-                    '空港カウンターでも買えますが、朝7時の列は本当に長く、値段はオンラインと同じです。',
+                    '空港カウンターでも買えますが、朝7時の列は本当に長い。早朝着なら、家で済ませたかどうかが列と電車の差になります。',
                 ],
             },
             {
@@ -343,7 +343,7 @@ PAGES = [
                     'eSIM 在出發前買好，在家用 Wi-Fi 先裝：掃 QR 碼本身就需要連線。',
                     '純上網的方案沒有韓國電話號碼（010）。有些餐廳候位系統和叫車 App 會要號碼，'
                     '如果要排隊吃飯或叫車，多一點錢選有號碼的方案比較省事。',
-                    '機場櫃檯也買得到，但早上 7 點的隊伍是真的，價格和線上差不多。',
+                    '機場櫃檯也買得到，但早上 7 點的隊伍是真的。早班機抵達的話，在家先辦好就是排隊和上車的差別。',
                 ],
             },
             {
@@ -459,7 +459,7 @@ PAGES = [
                     'eSIM 在出发前买好，在家用 Wi-Fi 先装：扫二维码本身就需要联网。',
                     '纯流量套餐没有韩国电话号码（010）。有些餐厅排号和打车 App 会要号码，如果要排队'
                     '吃饭或叫车，多花一点选带号码的套餐更省事。',
-                    '机场柜台也买得到，但早上 7 点的队伍是真的，价格和线上差不多。',
+                    '机场柜台也买得到，但早上 7 点的队伍是真的。早班机抵达的话，在家先办好就是排队和上车的差别。',
                 ],
             },
             {
@@ -580,8 +580,8 @@ PAGES = [
                     'Un plan solo de datos no trae número coreano. Algunas listas de espera de restaurantes '
                     'y apps de taxi lo piden, así que si vas a reservar mesa o pedir coche, un plan con '
                     'número 010 merece la diferencia.',
-                    'En el aeropuerto también se compra, pero la cola de las 07:00 es real y el precio es '
-                    'el mismo que online.',
+                    'En el aeropuerto también se compra, pero la cola de las 07:00 es real. Si aterrizas '
+                    'temprano, haberlo hecho en casa es la diferencia entre una cola y un tren.',
                 ],
             },
             {
