@@ -656,7 +656,10 @@
 
   function noticeHintKey(n) {
     if (n.kind === 'season-ended') return 'ntc.season';
-    if (n.kind === 'service-change' || n.kind === 'closure') return 'ntc.service';
+    /* a closure is not a service change: nothing runs in its place, so the hint
+       says the place is shut on that date rather than 'a substitute runs'. */
+    if (n.kind === 'closure') return 'ntc.closure';
+    if (n.kind === 'service-change') return 'ntc.service';
     return 'ntc.generic';
   }
 
