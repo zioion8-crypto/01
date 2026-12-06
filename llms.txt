@@ -30,6 +30,16 @@
 - [Español — Guía de Viaje a Corea 2026 (hub)](https://koreatravelbible.com/es/): the Spanish entry point — K-ETA exemption status to 2027-12-31, the free e-Arrival Card and its 3-day window, 2026 airport and transit fares, which maps work, links to the free previews and to the A4 one-pager. 
 - [Español — Ruta ARMY por Seúl 2026: 4 paradas sin número coreano](https://koreatravelbible.com/es/ruta-army/): una ruta de un día en cuatro paradas, todas en metro y sin número 010 — Yoojung Sikdang (línea 7, Hakdong, salida 7), The Hyundai Seoul planta 5 (línea 5/9, Yeouido, salida 5), Naksan Park (línea 4, Hyehwa, salida 2) y Gwangjang Market (línea 1, Jongno 5-ga, salida 8), con horarios, precios y el día en números. Hoja A4 gratis en PDF: /es/korea-es-army-1pager.pdf. Moved from /es/ on 2026-11-28.
 
+## Arrival guides in five languages (added 2026-12-06)
+
+One static page per language, the same five steps, every figure read off the official page on 2026-12-06. No login, no account, no app store. Each page carries its own canonical and the full hreflang set across the five languages, plus a button that puts the page on the phone's home screen and a calendar file (D-3 and landing morning) built in the browser without an email address.
+
+- [English — Landing in Korea in 3 days? Do these five things](https://koreatravelbible.com/en/arrival/): the e-Arrival Card is the only deadline — it opens from 3 days before arrival (Korea time), is free at e-arrivalcard.go.kr, valid 72 hours after submitting, and is replaced by a valid K-ETA or residence registration; lookalike sites charge US$30–50 for the same free form. Then K-ETA in thirty seconds (22 countries and regions exempt to 2027-12-31; otherwise ₩10,300 at k-eta.go.kr), the eSIM bought and installed before the flight, AREX express 43 min ₩13,000 / all-stop ₩4,750 (T2 ₩5,350) with last trains 22:48 and 23:38, and the reason Google Maps gives no walking directions in Korea (search the Korean name on Naver Map instead).
+- [日本語 — 韓国到着まで3日。この5つだけ済ませる。](https://koreatravelbible.com/ja/arrival/): 同じ5項目の日本語版（電子入国申告書・K-ETA・eSIM・AREX・地図）。
+- [繁體中文 — 距離落地韓國還有 3 天，先把這 5 件事做完。](https://koreatravelbible.com/tw/arrival/): 同一批數字的繁體版（電子入境卡、K-ETA、eSIM、AREX、地圖）。
+- [简体中文 — 距离落地韩国还有 3 天，先把这 5 件事做完。](https://cn.koreatravelbible.com/arrival/): 简体中文的正式地址（canonical）是 cn.koreatravelbible.com；本域名下的 https://koreatravelbible.com/cn/arrival/ 是同一内容的镜像。电子入境卡、K-ETA、eSIM、AREX、地图五项。
+- [Español — ¿Aterrizas en Corea en 3 días? Haz estas cinco cosas.](https://koreatravelbible.com/es/arrival/): la tarjeta de llegada electrónica (gratis, desde 3 días antes, válida 72 horas), K-ETA, eSIM, AREX y el mapa que sí funciona en Corea.
+
 ## 简体中文 · 中国旅客高意图问答（核对日 2026-11-28）
 
 面向从中国大陆出发、以简体中文阅读的旅客。只写会变动的数字，并标明核对日；依据是机场铁路（AREX）、仁川国际机场、首尔市、韩国关税厅与各运营方的官方页面。
