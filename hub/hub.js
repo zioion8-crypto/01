@@ -1,4 +1,4 @@
-/* KTB Hub — shared engine: language, paid/free module, storage, distance.
+/* Korea Travel Bible Hub — shared engine: language, paid/free module, storage, distance.
    No external requests of its own and no storage beyond this browser; the
    site-wide Google Analytics 4 tag in <head> counts visits in aggregate. */
 (function () {

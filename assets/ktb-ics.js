@@ -111,7 +111,7 @@
     var lines = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//Korea Travel Bible//KTB arrival reminders//EN',
+      'PRODID:-//Korea Travel Bible//arrival reminders//EN',
       'CALSCALE:GREGORIAN',
       'METHOD:PUBLISH',
       'X-WR-CALNAME:' + esc(t.cal)

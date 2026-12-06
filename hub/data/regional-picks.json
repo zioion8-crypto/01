@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "KTB Hub nearby — per-market picks: all-season classics + winter picks (Dec–Feb)",
+    "title": "Korea Travel Bible Hub nearby — per-market picks: all-season classics + winter picks (Dec–Feb)",
     "built": "2026-12-01",
     "source": "All-season: global/strategy/expert-intersection/courses_v6_mixed.csv (stops verified 2026-11-20/24) + hub/data/spots.json. Winter: 해피 winter regional research 2026-12-01 (CN/JA/EN), cross-checked against the 109-spot master list.",
     "rule": "GUIDE_CONSENSUS = the place is named by 2+ sources in that market and passed a Korean local check. LOCAL_PICK = a place Koreans go that the market sources do not list; it never gets a 'N sources' number.",

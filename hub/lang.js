@@ -1,12 +1,12 @@
-/* KTB Hub — interface strings. en / ja (日本語) / zh (繁體中文) / cn (简体中文). Static text only. */
+/* Korea Travel Bible Hub — interface strings. en / ja (日本語) / zh (繁體中文) / cn (简体中文). Static text only. */
 window.KTB_I18N = {
 
   /* ============================== ENGLISH ============================== */
   en: {
-    'c.back': '← KTB Hub',
+    'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': 'Language',
     'c.freeLb': 'Free — next step',
-    'c.toolsAria': 'KTB Hub tools',
+    'c.toolsAria': 'Korea Travel Bible Hub tools',
     'c.paidLb': 'Paid packs — optional',
     'c.paidTag': 'Paid product',
     'c.noRefund': 'Digital file: no refund after download. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.',
@@ -35,12 +35,12 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': '55-page guide + the map pack (PDF 36 spots · KML 109 pins), together',
 
-    'title.home': 'KTB Hub — free previews, verified Korea places, fares, Korean lines',
-    'title.nearby': 'Find nearby — 18 free previews of 109 checked places | KTB Hub',
-    'title.around': 'Get around Korea — AREX free, limousine & night bus in the pack | KTB Hub',
-    'title.speak': 'Speak & Show — 6 Korean lines free, 39 with the pack | KTB Hub',
+    'title.home': 'Korea Travel Bible Hub — free previews, verified Korea places, fares, Korean lines',
+    'title.nearby': 'Find nearby — 18 free previews of 109 checked places | Korea Travel Bible Hub',
+    'title.around': 'Get around Korea — AREX free, limousine & night bus in the pack | Korea Travel Bible Hub',
+    'title.speak': 'Speak & Show — 6 Korean lines free, 39 with the pack | Korea Travel Bible Hub',
 
-    'home.kicker': 'Korea Travel Bible · KTB Hub',
+    'home.kicker': 'Korea Travel Bible',
     'home.h1': 'Free Previews<br>Unlock Full Korea Packs',
     'home.sub': 'Arrival check, transit calc and one place per area are free — the full verified spots and the phrase set unlock with a pack.',
     'home.t1': 'Find Nearby',
@@ -55,10 +55,10 @@ window.KTB_I18N = {
     'home.f1': '<b>Privacy:</b> visits are counted with Google Analytics 4 (aggregate only — no names, no accounts; GA4 may set its own cookies, _ga and _ga_*, and ads are served by Google AdSense, which may set advertising cookies — turn personalised ads off at adssettings.google.com). Your location is only read after you press the location button, used on the device for straight-line distance, and never saved to the browser or the link. Your saved places and last filters stay in this browser — with a button that clears them. <a href="/privacy.html">Privacy policy</a>.',
     'home.f2': '<b>Places:</b> 109 of 109 pins verified — 107 re-checked 2026-12-06, the 2 street-level anchors weekly. Hours and prices change; check the operator or the map link before you go.',
     'home.f3': 'More from Korea Travel Bible: <a href="../free/">Free preview map</a> · <a href="../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../tools/order-card/">Korean order &amp; allergy card</a> · <a href="../en/">Transit, tax &amp; payment cheat sheet</a> · <a href="https://seoultravelinsider.blogspot.com/" target="_blank" rel="noopener">The weekly English blog ↗</a>',
-    'home.brand': 'KTB Hub also runs a Simplified Chinese edition on Xiaohongshu, with the same checked places. <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">Xiaohongshu profile ↗</a> · <a href="/cn/">Simplified Chinese edition →</a>',
+    'home.brand': 'Korea Travel Bible Hub also runs a Simplified Chinese edition on Xiaohongshu, with the same checked places. <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">Xiaohongshu profile ↗</a> · <a href="/cn/">Simplified Chinese edition →</a>',
     'home.f4': '© 2026 Korea Travel Bible. Places are chosen by first collecting what travel books and communities in each region (Chinese, Japanese, English, Spanish) actually recommend, then checking each one against the operator\'s official page — hours, closing days, fares — and re-checking daily. No place pays to be listed.',
 
-    'nb.kicker': 'KTB Hub · Find nearby',
+    'nb.kicker': 'Korea Travel Bible Hub · Find nearby',
     'lk.k': 'Locked preview',
     'lk.hint': '🔒 checked {d}',
     'lk.nearbyTitle': 'Unlock {n} more in {a}',
@@ -135,12 +135,12 @@ window.KTB_I18N = {
     'nb.cnE2r': 'Airport Railroad (AREX) press release, 21 Oct 2026 · fare on arex.or.kr · r/koreatravel (25 Nov 2026): comfortable with luggage · Klook price checked 2026-12-04.',
     'nb.cnRef': 'Affiliate links (Klook): the price you pay is the same.',
     'nb.f3': '<b>Distance</b> is a straight line (“as the crow flies”), not a walking route — a river or a hill can make it longer.',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../free/">Free preview map</a> · <a href="../../tools/subway-cost-calc/">Transit calculator</a>',
+    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../free/">Free preview map</a> · <a href="../../tools/subway-cost-calc/">Transit calculator</a>',
 
     'cat.all': 'All', 'cat.food': 'Eat & Drink', 'cat.cafe': 'Cafes', 'cat.market': 'Markets',
     'cat.culture': 'Culture', 'cat.indoor': 'Rain-proof', 'cat.beauty': 'Beauty', 'cat.kpop': 'K-Pop', 'cat.transit': 'Transit',
 
-    'ar.kicker': 'KTB Hub · Get around',
+    'ar.kicker': 'Korea Travel Bible Hub · Get around',
     'ar.h1': 'Get around',
     'ar.sub': 'The airport leg with real 2026 fares, or any two points on the map. The two AREX trains and the A→B tool are free; the limousine and late-night rows open with the packs. Every fare carries the date it was checked.',
     'ar.ch1': 'Airport → Seoul', 'ar.ch1s': 'Train, bus and the late-night option',
@@ -177,9 +177,9 @@ window.KTB_I18N = {
     'ar.noteNaverSearch': 'Naver Map opens with a search for this destination; tap 길찾기 (Directions) there.',
     'ar.f1': '<b>What this page does not do.</b> No route calculation, no live vehicle positions, no ticket sales. The route buttons hand your two place names to Google Maps or Naver Map, which do the routing.',
     'ar.f2': '<b>Privacy.</b> Visits are counted with Google Analytics 4 (aggregate only, no names). Location is read only when you press a location button, is used on the device, and is never saved to the browser or added to a link. <a href="/privacy.html">Privacy policy</a>.',
-    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../../tools/arrival-checklist/">Arrival checklist</a>',
+    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../../tools/arrival-checklist/">Arrival checklist</a>',
 
-    'sp.kicker': 'KTB Hub · Speak & show',
+    'sp.kicker': 'Korea Travel Bible Hub · Speak & show',
     'sp.h1': 'Speak & Show',
     'sp.ariaGroups': 'Situation',
     'sp.sub': 'Checked Korean lines by situation. Six of the 39 are free — the ones you may need first. Tap one and the screen becomes one sentence in big type — turn the phone around and let them read it.',
@@ -193,17 +193,17 @@ window.KTB_I18N = {
     'sp.meanLabel': 'Meaning',
     'sp.f1': '<b>Not a translation service.</b> These are fixed, reviewed lines — there is no machine translation here. For anything outside them, the free order card builds more sentences.',
     'sp.f2': '<b>A card lowers the risk of a misunderstanding; it does not remove it.</b> For a serious allergy, show the line before you order, and use a translation app for anything medical.',
-    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../tools/order-card/">Korean order &amp; allergy card</a>',
+    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">Korean order &amp; allergy card</a>',
     'sp.g.restaurant': 'Restaurant', 'sp.g.allergy': 'Allergy & diet', 'sp.g.taxi': 'Taxi', 'sp.g.hotel': 'Hotel',
     'sp.g.pharmacy': 'Pharmacy & health', 'sp.g.pay': 'Pay & shop', 'sp.g.emergency': 'Emergency & help'
   },
 
   /* ============================== 日本語 ============================== */
   ja: {
-    'c.back': '← KTB Hub',
+    'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': '言語',
     'c.freeLb': '無料 — 次の一歩',
-    'c.toolsAria': 'KTB Hub のツール',
+    'c.toolsAria': 'Korea Travel Bible Hub のツール',
     'c.paidLb': '有料パック — 任意',
     'c.paidTag': '有料商品',
     'c.noRefund': 'デジタルファイルのため、ダウンロード後の返金はできません。ファイル破損・二重決済は例外です（<a href="/terms.html#refund">返金規定</a>）。',
@@ -232,12 +232,12 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': '55ページガイド＋地図パック（PDF 36か所・KML 109ピン）· PDFは英語',
 
-    'title.home': 'KTB Hub（首尔攻略 KTB）— 韓国旅行の無料プレビュー',
-    'title.nearby': '近くを探す — 109か所・エリアごとに1か所無料 | KTB Hub',
-    'title.around': '移動する — AREX無料・リムジンと深夜バスはパック | KTB Hub',
-    'title.speak': '見せて話す — 39フレーズのうち6つ無料 | KTB Hub',
+    'title.home': 'Korea Travel Bible Hub（首尔攻略）— 韓国旅行の無料プレビュー',
+    'title.nearby': '近くを探す — 109か所・エリアごとに1か所無料 | Korea Travel Bible Hub',
+    'title.around': '移動する — AREX無料・リムジンと深夜バスはパック | Korea Travel Bible Hub',
+    'title.speak': '見せて話す — 39フレーズのうち6つ無料 | Korea Travel Bible Hub',
 
-    'home.kicker': 'Korea Travel Bible · KTB Hub',
+    'home.kicker': 'Korea Travel Bible',
     'home.h1': '基本ツール無料<br>全パック解除',
     'home.sub': '入国チェック・交通費計算・エリアごとの1か所は無料。毎日確認している全スポットとフレーズ集はパックで解放。',
     'home.t1': '近くを探す',
@@ -252,10 +252,10 @@ window.KTB_I18N = {
     'home.f1': '<b>プライバシー：</b>訪問数は Google Analytics 4 で集計します（氏名・アカウントなし。GA4 は自社 Cookie（_ga、_ga_*）を置くことがあり、広告は Google AdSense が配信します（広告 Cookie は adssettings.google.com で解除できます））。位置情報は位置ボタンを押したときだけ読み、端末内で直線距離の計算に使い、ブラウザにもリンクにも保存しません。このブラウザに残るのは保存した場所と最後の絞り込みだけで、消去ボタンがあります。<a href="/privacy.html">プライバシーポリシー</a>。',
     'home.f2': '<b>場所：</b>109ピンは109/109確認済み（2026-12-06に107か所を再確認、残り2か所の通り単位スポットは週1回）。営業時間や価格は変わります。出かける前に営業元か地図リンクで確認してください。',
     'home.f3': 'Korea Travel Bible のほかのツール：<a href="../free/">無料プレビューマップ</a> · <a href="../tools/subway-cost-calc/">交通費計算機</a> · <a href="../tools/order-card/">韓国語 注文・アレルギーカード</a> · <a href="../ja/">交通・免税・支払いの一覧表</a>',
-    'home.brand': 'KTB Hub は Xiaohongshu（小红书）でも <b lang="zh-Hans">首尔攻略 KTB</b> として、同じ内容を簡体字中国語で出しています。 <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">小红书のプロフィール ↗</a> · <a href="./?lang=cn">简体中文版 →</a>',
+    'home.brand': 'Korea Travel Bible Hub は Xiaohongshu（小红书）でも <b lang="zh-Hans">首尔攻略</b> として、同じ内容を簡体字中国語で出しています。 <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">小红书のプロフィール ↗</a> · <a href="./?lang=cn">简体中文版 →</a>',
     'home.f4': '© 2026 Korea Travel Bible. 掲載地点は「中国語・日本語・英語の旅行書とコミュニティで実際に挙がっている場所 → 韓国の公式・運営ページで営業時間・定休日・運賃を照合 → 毎日更新」の順で選んでいます。掲載にお金はかかりません。',
 
-    'nb.kicker': 'KTB Hub · 近くを探す',
+    'nb.kicker': 'Korea Travel Bible Hub · 近くを探す',
     'lk.k': 'ロック中のプレビュー',
     'lk.hint': '🔒 {d} 確認',
     'lk.nearbyTitle': '{a}の残り{n}か所を解放',
@@ -332,12 +332,12 @@ window.KTB_I18N = {
     'nb.cnE2r': '空港鉄道（AREX）お知らせ 2026-10-21 · 運賃はarex.or.kr · r/koreatravel（2026-11-25）：荷物があっても快適 · Klook価格 2026-12-04確認。',
     'nb.cnRef': 'アフィリエイトリンク（Klook）：支払額は変わりません。',
     'nb.f3': '<b>距離</b>は直線距離で、徒歩ルートではありません。川や坂があると実際はもっと遠くなります。',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../free/">無料プレビューマップ</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a>',
+    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../free/">無料プレビューマップ</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a>',
 
     'cat.all': 'すべて', 'cat.food': '食事', 'cat.cafe': 'カフェ', 'cat.market': '市場',
     'cat.culture': '文化', 'cat.indoor': '雨の日', 'cat.beauty': 'コスメ', 'cat.kpop': 'K-POP', 'cat.transit': '交通',
 
-    'ar.kicker': 'KTB Hub · 移動',
+    'ar.kicker': 'Korea Travel Bible Hub · 移動',
     'ar.h1': '移動する',
     'ar.sub': '空港からの足を2026年の実際の運賃で。またはA地点からB地点へ。AREX2本とA→B検索は無料、リムジンと深夜バスはパックで開きます。運賃には確認日を添えています。',
     'ar.ch1': '空港 → ソウル', 'ar.ch1s': '電車・バス・深夜の選択肢',
@@ -374,9 +374,9 @@ window.KTB_I18N = {
     'ar.noteNaverSearch': 'Naverマップはこの目的地の検索で開きます。そこで「길찾기（経路案内）」を押してください。',
     'ar.f1': '<b>このページがしないこと。</b>ルート計算・リアルタイムの運行情報・切符の販売はしません。ボタンは2つの地名をGoogleマップかNaverマップに渡し、経路はそちらが計算します。',
     'ar.f2': '<b>プライバシー。</b>訪問数は Google Analytics 4 で集計します（集計のみ、氏名なし）。位置情報は位置ボタンを押したときだけ読み、端末内で使い、ブラウザにもリンクにも残しません。<a href="/privacy.html">プライバシーポリシー</a>。',
-    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a> · <a href="../../tools/arrival-checklist/">入国チェックリスト</a>',
+    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a> · <a href="../../tools/arrival-checklist/">入国チェックリスト</a>',
 
-    'sp.kicker': 'KTB Hub · 言葉',
+    'sp.kicker': 'Korea Travel Bible Hub · 言葉',
     'sp.h1': '見せて話す',
     'sp.ariaGroups': '場面',
     'sp.sub': '場面ごとに確認済みの韓国語。39フレーズのうち6つは無料 — まず必要になる6つです。タップすると画面が大きな1文になります — スマホを相手に向けて読んでもらってください。',
@@ -390,17 +390,17 @@ window.KTB_I18N = {
     'sp.meanLabel': '意味',
     'sp.f1': '<b>翻訳サービスではありません。</b>固定の確認済みフレーズのみで、機械翻訳は使いません。ここにない用件は、無料の注文カードで文を組み立てられます。',
     'sp.f2': '<b>カードは誤解のリスクを下げますが、なくしはしません。</b>重いアレルギーなら注文前に見せ、医療の話は翻訳アプリも併用してください。',
-    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../tools/order-card/">韓国語 注文・アレルギーカード</a>',
+    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韓国語 注文・アレルギーカード</a>',
     'sp.g.restaurant': 'レストラン', 'sp.g.allergy': 'アレルギー・食事制限', 'sp.g.taxi': 'タクシー', 'sp.g.hotel': 'ホテル',
     'sp.g.pharmacy': '薬局・体調', 'sp.g.pay': '支払い・買い物', 'sp.g.emergency': '緊急・助け'
   },
 
   /* ============================ 繁體中文 ============================ */
   zh: {
-    'c.back': '← KTB Hub',
+    'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': '語言',
     'c.freeLb': '免費 · 下一步',
-    'c.toolsAria': 'KTB Hub 工具',
+    'c.toolsAria': 'Korea Travel Bible Hub 工具',
     'c.paidLb': '付費組合 — 自由選購',
     'c.paidTag': '付費商品',
     'c.noRefund': '數位檔案下載後恕不退款。檔案損毀或重複扣款屬例外（<a href="/terms.html#refund">退款條款</a>）。',
@@ -429,12 +429,12 @@ window.KTB_I18N = {
     'p.kit.name': '韓國在地全套組合 2026（Complete Local Kit）',
     'p.kit.sub': '55 頁指南＋地圖包（PDF 36 處・KML 109 處）· 英文 PDF',
 
-    'title.home': 'KTB Hub（首尔攻略 KTB）— 韓國旅行免費預覽',
-    'title.nearby': '找附近 — 109 處・每個區域 1 處免費 | KTB Hub',
-    'title.around': '怎麼去 — AREX 免費・機場巴士與深夜巴士在付費組合 | KTB Hub',
-    'title.speak': '說與出示 — 39 句中有 6 句免費 | KTB Hub',
+    'title.home': 'Korea Travel Bible Hub（首尔攻略）— 韓國旅行免費預覽',
+    'title.nearby': '找附近 — 109 處・每個區域 1 處免費 | Korea Travel Bible Hub',
+    'title.around': '怎麼去 — AREX 免費・機場巴士與深夜巴士在付費組合 | Korea Travel Bible Hub',
+    'title.speak': '說與出示 — 39 句中有 6 句免費 | Korea Travel Bible Hub',
 
-    'home.kicker': 'Korea Travel Bible · KTB Hub',
+    'home.kicker': 'Korea Travel Bible',
     'home.h1': '核心免費預覽<br>解鎖完整韓國攻略',
     'home.sub': '入境檢查・交通費計算・每個區域 1 處免費，每天核對的全部地點與句型組用付費組合解鎖。',
     'home.t1': '找附近',
@@ -449,10 +449,10 @@ window.KTB_I18N = {
     'home.f1': '<b>隱私：</b>瀏覽次數以 Google Analytics 4 統計（不收集姓名與帳號；GA4 可能設置 Cookie（_ga、_ga_*），廣告由 Google AdSense 投放，廣告 Cookie 可在 adssettings.google.com 關閉）。位置只在你按下位置按鈕後讀取，在裝置上計算直線距離，不會存進瀏覽器或連結。這個瀏覽器只保留你存的景點與上次的篩選，並有清除按鈕。<a href="/privacy.html">隱私權政策</a>。',
     'home.f2': '<b>景點：</b>109 個定位點全部核對完成（109/109）：2026-12-06 重新核對 107 處，其餘 2 處街區型地點每週核對。營業時間與價格會變，出發前請看店家或地圖連結。',
     'home.f3': 'Korea Travel Bible 的其他工具：<a href="../free/">免費預覽地圖</a> · <a href="../tools/subway-cost-calc/">交通費計算機</a> · <a href="../tools/order-card/">韓語點餐・過敏卡</a> · <a href="../tw/">交通、退稅、付款總表</a>',
-    'home.brand': 'KTB Hub 在小紅書（小红书）也叫做「<b lang="zh-Hans">首尔攻略 KTB</b>」，簡體中文版內容相同。 <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">小紅書主頁 ↗</a> · <a href="./?lang=cn">简体中文版 →</a>',
+    'home.brand': 'Korea Travel Bible Hub 在小紅書（小红书）也叫做「<b lang="zh-Hans">首尔攻略</b>」，簡體中文版內容相同。 <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">小紅書主頁 ↗</a> · <a href="./?lang=cn">简体中文版 →</a>',
     'home.f4': '© 2026 Korea Travel Bible. 地點選取：先收集中文・日文・英文旅遊書與社群真的推薦的地方，再到韓國官方與營運頁面核對營業時間・公休日・票價，每天複核。上榜不收費。',
 
-    'nb.kicker': 'KTB Hub · 找附近',
+    'nb.kicker': 'Korea Travel Bible Hub · 找附近',
     'lk.k': '鎖定中的預覽',
     'lk.hint': '🔒 {d} 營業確認',
     'lk.nearbyTitle': '{a} 其餘 {n} 處解鎖',
@@ -529,12 +529,12 @@ window.KTB_I18N = {
     'nb.cnE2r': '機場鐵道（AREX）新聞稿 2026-10-21 · 票價見 arex.or.kr · r/koreatravel（2026-11-25）：帶行李也舒適 · Klook 價格 2026-12-04 核對。',
     'nb.cnRef': '聯盟連結（Klook）：你付的價格不變。',
     'nb.f3': '<b>距離</b>是直線距離，不是步行路線 — 有河或坡地時實際會更遠。',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../free/">免費預覽地圖</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a>',
+    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../free/">免費預覽地圖</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a>',
 
     'cat.all': '全部', 'cat.food': '餐飲', 'cat.cafe': '咖啡', 'cat.market': '市場',
     'cat.culture': '文化', 'cat.indoor': '雨天', 'cat.beauty': '美妝', 'cat.kpop': 'K-POP', 'cat.transit': '交通',
 
-    'ar.kicker': 'KTB Hub · 怎麼去',
+    'ar.kicker': 'Korea Travel Bible Hub · 怎麼去',
     'ar.h1': '怎麼去',
     'ar.sub': '機場到市區用 2026 年實際票價，或任何兩點之間。AREX 兩種列車與 A→B 工具免費，機場巴士與深夜巴士在付費組合裡。每張票價都標了核對日。',
     'ar.ch1': '機場 → 首爾', 'ar.ch1s': '電車、巴士與深夜選項',
@@ -571,9 +571,9 @@ window.KTB_I18N = {
     'ar.noteNaverSearch': 'Naver 地圖會以這個目的地搜尋開啟，請在該頁按下「길찾기（路線）」',
     'ar.f1': '<b>本頁不做的事。</b>不計算路線、不提供即時車況、不售票。按鈕只是把兩個地名交給 Google 地圖或 Naver 地圖，路線由它們計算。',
     'ar.f2': '<b>隱私。</b>瀏覽次數以 Google Analytics 4 統計（僅彙總、不含姓名）。位置只在你按下位置按鈕時讀取、在裝置上使用，不會存進瀏覽器，也不會加進連結。<a href="/privacy.html">隱私權政策</a>。',
-    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a> · <a href="../../tools/arrival-checklist/">入境檢查表</a>',
+    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a> · <a href="../../tools/arrival-checklist/">入境檢查表</a>',
 
-    'sp.kicker': 'KTB Hub · 說與出示',
+    'sp.kicker': 'Korea Travel Bible Hub · 說與出示',
     'sp.h1': '說與出示',
     'sp.ariaGroups': '情境',
     'sp.sub': '依情境整理、已核對的韓語。39 句中 6 句免費 — 最先派得上用場的 6 句。點一句，螢幕就變成一行大字 — 把手機轉過去讓對方讀。',
@@ -587,17 +587,17 @@ window.KTB_I18N = {
     'sp.meanLabel': '意思',
     'sp.f1': '<b>這不是翻譯服務。</b>只有固定的審過句子，沒有機器翻譯。這些以外的需求，可用免費點餐卡組句。',
     'sp.f2': '<b>卡片能降低誤解的風險，但不能消除。</b>嚴重過敏請在點餐前出示；醫療問題請搭配翻譯 App。',
-    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../tools/order-card/">韓語點餐・過敏卡</a>',
+    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韓語點餐・過敏卡</a>',
     'sp.g.restaurant': '餐廳', 'sp.g.allergy': '過敏・飲食限制', 'sp.g.taxi': '計程車', 'sp.g.hotel': '飯店',
     'sp.g.pharmacy': '藥局・身體', 'sp.g.pay': '付款・購物', 'sp.g.emergency': '緊急・求助'
   },
 
   /* ============================ 简体中文 ============================ */
   cn: {
-    'c.back': '← KTB Hub',
+    'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': '语言',
     'c.freeLb': '免费 · 下一步',
-    'c.toolsAria': 'KTB Hub 工具',
+    'c.toolsAria': 'Korea Travel Bible Hub 工具',
     'c.paidLb': '付费组合 — 自由选购',
     'c.paidTag': '付费商品',
     'c.noRefund': '数字文件下载后不支持退款。文件损坏或重复扣款属例外（<a href="/terms.html#refund">退款条款</a>）。',
@@ -626,12 +626,12 @@ window.KTB_I18N = {
     'p.kit.name': '韩国本地全套组合 2026（Complete Local Kit）',
     'p.kit.sub': '55 页指南＋地图包（PDF 36 处・KML 109 处）· 英文 PDF',
 
-    'title.home': '首尔攻略 KTB — 韩国旅行免费预览',
-    'title.nearby': '找附近 — 109 处・每个区域 1 处免费 | 首尔攻略 KTB',
-    'title.around': '怎么去 — AREX 免费・机场巴士与深夜巴士在付费组合 | 首尔攻略 KTB',
-    'title.speak': '说与出示 — 39 句中有 6 句免费 | 首尔攻略 KTB',
+    'title.home': '首尔攻略 — 韩国旅行免费预览',
+    'title.nearby': '找附近 — 109 处・每个区域 1 处免费 | 首尔攻略',
+    'title.around': '怎么去 — AREX 免费・机场巴士与深夜巴士在付费组合 | 首尔攻略',
+    'title.speak': '说与出示 — 39 句中有 6 句免费 | 首尔攻略',
 
-    'home.kicker': '首尔攻略 KTB · Korea Travel Bible',
+    'home.kicker': '首尔攻略 · Korea Travel Bible',
     'home.h1': '核心免费预览<br>解锁完整韩国攻略',
     'home.sub': '入境检查・交通费计算・每个区域 1 处免费，每天核对的全部地点和句型组用付费组合解锁。',
     'home.t1': '找附近',
@@ -646,10 +646,10 @@ window.KTB_I18N = {
     'home.f1': '<b>隐私：</b>浏览次数用 Google Analytics 4 统计（不收集姓名与账号；GA4 可能设置 Cookie（_ga、_ga_*），广告由 Google AdSense 投放，广告 Cookie 可在 adssettings.google.com 关闭）。位置只在你按下位置按钮后读取，在设备上计算直线距离，不会存进浏览器或链接。这个浏览器只保留你存的景点与上次的筛选，并有清除按钮。<a href="/privacy.html">隐私政策</a>。',
     'home.f2': '<b>景点：</b>109 个地点全部核对完成（109/109）：2026-12-06 重新核对 107 处，其余 2 处街区型地点每周核对。营业时间与价格会变，出发前请看店家或地图链接。',
     'home.f3': 'Korea Travel Bible 的其他工具：<a href="../free/">免费预览地图</a> · <a href="../tools/subway-cost-calc/">交通费计算器</a> · <a href="../tools/order-card/">韩语点餐・过敏卡</a> · <a href="../cn/">交通、退税、付款总表</a>',
-    'home.brand': '小红书同名账号：<b>首尔攻略 KTB</b> <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">→ 打开小红书</a>（小编现场核对 109 处，简体中文）。这里的简体中文版内容相同。',
+    'home.brand': '小红书同名账号：<b>首尔攻略</b> <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">→ 打开小红书</a>（小编现场核对 109 处，简体中文）。这里的简体中文版内容相同。',
     'home.f4': '© 2026 Korea Travel Bible. 地点选取：先收集中文・日文・英文旅行书与社区真的推荐的地方，再到韩国官方与运营方页面核对营业时间・休息日・票价，每天复核。上榜不收费。',
 
-    'nb.kicker': 'KTB Hub · 找附近',
+    'nb.kicker': 'Korea Travel Bible Hub · 找附近',
     'lk.k': '锁定中的预览',
     'lk.hint': '🔒 {d} 营业确认',
     'lk.nearbyTitle': '{a} 其余 {n} 处解锁',
@@ -726,12 +726,12 @@ window.KTB_I18N = {
     'nb.cnE2r': '机场铁道（AREX）新闻稿 2026-10-21 · 票价见 arex.or.kr · r/koreatravel（2026-11-25）：带行李也舒适 · Klook 价格 2026-12-04 核对。',
     'nb.cnRef': '联盟链接（Klook）：你付的价格不变。',
     'nb.f3': '<b>距离</b>是直线距离，不是步行路线 — 有河或坡地时实际会更远。',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../free/">免费预览地图</a> · <a href="../../tools/subway-cost-calc/">交通费计算器</a>',
+    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../free/">免费预览地图</a> · <a href="../../tools/subway-cost-calc/">交通费计算器</a>',
 
     'cat.all': '全部', 'cat.food': '餐饮', 'cat.cafe': '咖啡', 'cat.market': '市场',
     'cat.culture': '文化', 'cat.indoor': '雨天', 'cat.beauty': '美妆', 'cat.kpop': 'K-POP', 'cat.transit': '交通',
 
-    'ar.kicker': 'KTB Hub · 怎么去',
+    'ar.kicker': 'Korea Travel Bible Hub · 怎么去',
     'ar.h1': '怎么去',
     'ar.sub': '机场到市区用 2026 年实际票价，或任何两点之间。AREX 两种列车与 A→B 工具免费，机场巴士与深夜巴士在付费组合里。每张票价都标了核对日。',
     'ar.ch1': '机场 → 首尔', 'ar.ch1s': '机场铁路、大巴与深夜选项',
@@ -768,9 +768,9 @@ window.KTB_I18N = {
     'ar.noteNaverSearch': 'Naver 地图会以这个目的地搜索打开，请在该页按下「길찾기（路线）」',
     'ar.f1': '<b>本页不做的事。</b>不计算路线、不提供实时车况、不售票。按钮只是把两个地名交给 Google 地图或 Naver 地图，路线由它们计算。',
     'ar.f2': '<b>隐私。</b>浏览次数用 Google Analytics 4 统计（仅汇总、不含姓名）。位置只在你按下位置按钮时读取、在设备上使用，不会存进浏览器，也不会加进链接。<a href="/privacy.html">隐私政策</a>。',
-    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../tools/subway-cost-calc/">交通费计算器</a> · <a href="../../tools/arrival-checklist/">入境检查表</a>',
+    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">交通费计算器</a> · <a href="../../tools/arrival-checklist/">入境检查表</a>',
 
-    'sp.kicker': 'KTB Hub · 说与出示',
+    'sp.kicker': 'Korea Travel Bible Hub · 说与出示',
     'sp.h1': '说与出示',
     'sp.ariaGroups': '场景',
     'sp.sub': '按场景整理、已核对的韩语。39 句中 6 句免费 — 最先派得上用场的 6 句。点一句，屏幕就变成一行大字 — 把手机转过去让对方读。',
@@ -784,7 +784,7 @@ window.KTB_I18N = {
     'sp.meanLabel': '意思',
     'sp.f1': '<b>这不是翻译服务。</b>只有固定、审核过的句子，没有机器翻译。这些以外的需求，可用免费点餐卡组句。',
     'sp.f2': '<b>卡片能降低误解的风险，但不能消除。</b>严重过敏请在点餐前出示；医疗问题请搭配翻译 App。',
-    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../tools/order-card/">韩语点餐・过敏卡</a>',
+    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韩语点餐・过敏卡</a>',
     'sp.g.restaurant': '餐厅', 'sp.g.allergy': '过敏・饮食限制', 'sp.g.taxi': '出租车', 'sp.g.hotel': '酒店',
     'sp.g.pharmacy': '药店・身体不适', 'sp.g.pay': '付款・购物', 'sp.g.emergency': '紧急・求助'
   },
@@ -795,7 +795,7 @@ window.KTB_I18N = {
      other hub screens keep falling back to English, as before.
      ===================================================================== */
   es: {
-    'c.back': '← KTB Hub',
+    'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': 'Idioma',
     'c.freeLb': 'Gratis — siguiente paso',
     'c.paidLb': 'Paquetes de pago — opcionales',
@@ -816,8 +816,8 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': 'Guía de 55 páginas + el paquete de mapas (PDF 36 lugares · KML 109 puntos), juntos · PDF en inglés',
 
-    'title.nearby': 'Busca cerca de ti — 18 gratis, uno por zona, de 109 lugares | KTB Hub',
-    'nb.kicker': 'KTB Hub · Busca cerca',
+    'title.nearby': 'Busca cerca de ti — 18 gratis, uno por zona, de 109 lugares | Korea Travel Bible Hub',
+    'nb.kicker': 'Korea Travel Bible Hub · Busca cerca',
     'lk.k': 'Vista previa bloqueada',
     'lk.hint': '🔒 revisado {d}',
     'lk.nearbyTitle': 'Desbloquea {n} más en {a}',
@@ -898,7 +898,7 @@ window.KTB_I18N = {
     'nb.cnE2r': 'Nota de prensa de Airport Railroad (AREX), 21 oct 2026 · tarifa en arex.or.kr · r/koreatravel (25 nov 2026): cómodo con equipaje · precio Klook comprobado el 2026-12-04.',
     'nb.cnRef': 'Enlaces de afiliado (Klook): pagas el mismo precio.',
     'nb.f3': '<b>La distancia</b> es en línea recta, no una ruta a pie: un río o una colina pueden alargarla.',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">KTB Hub</a> · <a href="../../free/">Mapa de vista previa</a> · <a href="../../tools/subway-cost-calc/">Calculadora de tarifas</a>',
+    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../free/">Mapa de vista previa</a> · <a href="../../tools/subway-cost-calc/">Calculadora de tarifas</a>',
 
     'cat.all': 'Todos', 'cat.food': 'Comer y beber', 'cat.cafe': 'Cafeterías', 'cat.market': 'Mercados',
     'cat.culture': 'Cultura', 'cat.indoor': 'Con lluvia', 'cat.beauty': 'Belleza', 'cat.kpop': 'K-Pop', 'cat.transit': 'Transporte',

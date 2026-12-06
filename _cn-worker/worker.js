@@ -294,7 +294,7 @@ function sitemap() {
 const NOT_FOUND = `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>页面不存在 | 首尔攻略 KTB</title>
+<title>页面不存在 | 首尔攻略</title>
 <style>body{margin:0;background:#fcfaf7;color:#2b2620;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
 main{max-width:560px;margin:0 auto;padding:56px 18px}h1{font-size:22px;margin:0 0 10px}p{color:#5c5348;font-size:15px}
 a{display:inline-block;margin-top:18px;background:#3f6b55;color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:600}</style>
