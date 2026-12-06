@@ -88,7 +88,7 @@ PAGES = [
                     'temporary exemption now runs to <b>31 December 2027</b> (Ministry of Justice, '
                     '23 November 2026).',
                     'If your passport is not on that list, a K-ETA costs ₩10,300 at <b>k-eta.go.kr</b> and is '
-                    'valid two years — apply at least 72 hours before you board. Mainland China, India and '
+                    'valid three years — apply at least 72 hours before you board. Mainland China, India and '
                     'the Philippines need a Korean visa instead, and cannot use the K-ETA.',
                 ],
                 'link': ('/tools/arrival-checklist/?lang=en', 'Check your own passport — free, two minutes ↗'),
@@ -213,7 +213,7 @@ PAGES = [
                     '対象外の22か国・地域なら不要です。日本、台湾、香港、マカオ、シンガポール、米国、'
                     'カナダ、英国、EU の大部分が入っています。暫定免除は <b>2027年12月31日</b> まで'
                     '延長されました（法務部、2026年11月23日）。',
-                    'リストにないパスポートは <b>k-eta.go.kr</b> で ₩10,300、有効期間2年。搭乗の'
+                    'リストにないパスポートは <b>k-eta.go.kr</b> で ₩10,300、有効期間3年。搭乗の'
                     '72時間前までに申請してください。中国本土・インド・フィリピンはビザが必要で、'
                     'K-ETA は使えません。',
                 ],
@@ -332,7 +332,7 @@ PAGES = [
                     '22 個國家・地區不用申請：日本、台灣、香港、澳門、新加坡、美國、加拿大、英國，'
                     '以及大部分歐盟國家。臨時免除已延長到 <b>2027 年 12 月 31 日</b>'
                     '（法務部，2026 年 11 月 23 日）。',
-                    '護照不在名單上的話，在 <b>k-eta.go.kr</b> 申請要 ₩10,300、效期兩年，'
+                    '護照不在名單上的話，在 <b>k-eta.go.kr</b> 申請要 ₩10,300、效期三年，'
                     '最晚登機前 72 小時送出。中國大陸、印度、菲律賓要辦簽證，不能用 K-ETA。',
                 ],
                 'link': ('/tools/arrival-checklist/?lang=en', '用你的護照查一次（免費・2 分鐘）↗'),
@@ -449,7 +449,7 @@ PAGES = [
                     '以及大部分欧盟国家。临时免除已延长到 <b>2027 年 12 月 31 日</b>'
                     '（法务部，2026 年 11 月 23 日）。',
                     '<b>中国大陆护照不在名单里</b>，需要办韩国签证，不能用 K-ETA。其他名单外的护照在 '
-                    '<b>k-eta.go.kr</b> 申请要 ₩10,300、有效期两年，最晚登机前 72 小时提交。',
+                    '<b>k-eta.go.kr</b> 申请要 ₩10,300、有效期三年，最晚登机前 72 小时提交。',
                 ],
                 'link': ('/tools/arrival-checklist/?lang=en', '用你的护照查一次（免费・2 分钟）↗'),
             },
@@ -567,7 +567,7 @@ PAGES = [
                     'temporal llega ahora al <b>31 de diciembre de 2027</b> (Ministerio de Justicia, '
                     '23 de noviembre de 2026).',
                     'Si tu pasaporte no está en la lista, la K-ETA cuesta ₩10.300 en <b>k-eta.go.kr</b> y '
-                    'dura dos años: pídela al menos 72 horas antes de embarcar. China continental, India y '
+                    'dura tres años: pídela al menos 72 horas antes de embarcar. China continental, India y '
                     'Filipinas necesitan visado y no pueden usar la K-ETA.',
                 ],
                 'link': ('/tools/arrival-checklist/?lang=es', 'Comprueba tu pasaporte — gratis, dos minutos ↗'),
