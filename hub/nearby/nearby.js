@@ -142,7 +142,7 @@
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
-    fetch(DATA + 'regional-picks.json?v=20261202c')
+    fetch(DATA + 'regional-picks.json?v=20261206f')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.picks = d && d.markets ? d.markets : null;
