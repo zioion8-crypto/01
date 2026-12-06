@@ -98,7 +98,7 @@
  ]
 }
 </script>
-<link rel="stylesheet" href="../../assets/ktb-install.css?v=20261206e">
+<link rel="stylesheet" href="../../assets/ktb-install.css?v=20261206g">
 <style>
 :root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;
 --brand:#3f6b55;--brand2:#4f8167;--amber:#8a5a12;--amberbg:#fdf6e6;--hot:#b8421b;--hotbg:#fdf0ea}
@@ -193,7 +193,7 @@ font-size:11px;font-weight:800}
   <p class="isub">En la cinta de equipajes, un toque en un icono gana a buscar una pestaña con una mano.</p>
   <div id="ktb-install-slot" data-force="1" data-label="Añadir a inicio"></div>
   <p class="steplead">iPhone / iPad, tres toques</p>
-  <ol class="staticsteps"><li><span class="sn">1</span><span class="si" aria-hidden="true">⤴</span><span>Toca <b>Compartir</b> en la barra de abajo de Safari.</span></li><li><span class="sn">2</span><span class="si" aria-hidden="true">⬇</span><span>Baja por la lista y toca <b>Añadir a inicio</b>.</span></li><li><span class="sn">3</span><span class="si" aria-hidden="true">⊕</span><span>Toca <b>Añadir</b>: el icono queda junto a tus apps.</span></li></ol>
+  <ol class="staticsteps"><li><span class="sn">1</span><span class="si" aria-hidden="true">⤴</span><span>Toca <b>Compartir</b> en la barra de abajo del navegador.</span></li><li><span class="sn">2</span><span class="si" aria-hidden="true">⬇</span><span>Baja por la lista y toca <b>Añadir a inicio</b>.</span></li><li><span class="sn">3</span><span class="si" aria-hidden="true">⊕</span><span>Toca <b>Añadir</b>: el icono queda junto a tus apps.</span></li></ol>
   <p class="andr">En Android, Chrome ofrece instalarla (o <b>⋮</b> → <b>Añadir a pantalla de inicio</b>).</p>
   <p class="inote">Sin tienda de apps, sin cuenta y sin descarga: la misma página, abierta desde el icono.</p>
 </section>
@@ -251,8 +251,10 @@ font-size:11px;font-weight:800}
 </section>
 <div class="more"><a href="/es/">La guía de Corea en español</a><a href="/tools/">Todas las herramientas gratis</a><a href="/free/">Mapa gratis de 18 sitios</a><a href="/hub/nearby/?lang=es">Cerca: 109 sitios</a></div>
 </main>
-<script src="../../assets/ktb-install.js?v=20261206e" defer></script>
+<script src="../../assets/ktb-install.js?v=20261206g" defer></script>
 <script src="../../assets/ktb-ics.js?v=20261206e" defer></script>
 <script src="../../assets/ktb-track.js?v=20261206e" defer></script>
+
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
 </body>
 </html>

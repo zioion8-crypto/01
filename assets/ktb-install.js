@@ -1,19 +1,31 @@
 /* KTB — "add to home screen" pill at the top of the first screen.
  *
- * One button, three behaviours:
+ * One button, four behaviours:
  *   - Chromium with a captured beforeinstallprompt → the system install sheet.
- *   - iPhone / iPad Safari → three numbered steps (Share ⤴ → Add to Home Screen → Add),
- *     because there is no prompt to fire and one line of text was not enough.
+ *   - iPhone / iPad Safari (or Chrome on iOS) → three numbered steps
+ *     (Share ⤴ → Add to Home Screen → Add), because there is no prompt to fire.
  *   - Android without a captured prompt → the ⋮ menu in two steps.
+ *   - Opened inside another app's browser (Instagram, TikTok, Facebook, LINE,
+ *     KakaoTalk, NAVER, WeChat, Xiaohongshu, Bilibili, Zhihu, Pinterest) → no
+ *     install path exists in there at all, so the pill first gets the reader out
+ *     to Safari / Chrome, then add it there. YouTube and some others ship a
+ *     stock browser string we cannot see, so every set of steps also carries a
+ *     one-line fallback for that case.
  * Already installed, or running from the home screen (standalone) → no button.
  *
  * A page can hand the pill a place and its own words:
  *   <div id="ktb-install-slot" data-label="…" data-force="1"></div>
  * data-label replaces the default label, data-force keeps the pill on screen even
  * where no install path exists (the arrival page's above-the-fold button).
+ * In a slot the page prints its own three steps, so the pill points at them and
+ * highlights them instead of printing a second copy.
  *
  * The label follows the page language, and re-renders when hub.js swaps
  * <html lang> from the language pills.
+ *
+ * Two events, so the funnel can be read per environment:
+ *   install_button_tap   {prompt_available, env, placement}
+ *   install_howto_shown  {env, prompt_available}
  */
 (function () {
   if (window.__ktbInstall) return;
@@ -27,60 +39,103 @@
   var T = {
     en: {
       label: 'Add to Home Screen',
-      lead: 'iPhone / iPad · Safari',
+      lead: 'iPhone / iPad',
       steps: [
-        ['⤴', 'Tap <b>Share</b> in the bar at the bottom of Safari.'],
+        ['⤴', 'Tap <b>Share</b> in the bottom bar of your browser.'],
         ['⬇', 'Scroll down the list and tap <b>Add to Home Screen</b>.'],
         ['⊕', 'Tap <b>Add</b>. The icon lands next to your apps.']
       ],
       and: ['⋮', 'Open the <b>⋮</b> menu in Chrome, then <b>Add to Home screen</b> → <b>Add</b>.'],
-      desktop: 'Click the <b>install icon</b> at the right of the address bar.'
+      desktop: 'Click the <b>install icon</b> at the right of the address bar.',
+      inappLead: 'Opened inside another app',
+      inapp: [
+        ['↗', 'Tap <b>⋯</b> or the <b>share icon</b> at the top of this screen.'],
+        ['🌐', 'Choose <b>Open in Safari</b> — on Android, <b>Open in Chrome</b>.'],
+        ['⊕', 'On the page that opens, tap <b>Add to Home Screen</b> again.']
+      ],
+      foot: 'No <b>Add to Home Screen</b> in that menu? Open this page in Safari or Chrome first, then add it there.',
+      slotIos: 'Three taps — the steps are just below.'
     },
     ja: {
       label: 'ホーム画面に追加',
-      lead: 'iPhone / iPad · Safari',
+      lead: 'iPhone / iPad',
       steps: [
-        ['⤴', 'Safari の下のバーで<b>共有</b>をタップ。'],
+        ['⤴', 'ブラウザ下のバーで<b>共有</b>をタップ。'],
         ['⬇', '一覧を下にスクロールして<b>ホーム画面に追加</b>をタップ。'],
         ['⊕', '<b>追加</b>をタップ。アプリの並びにアイコンが入ります。']
       ],
       and: ['⋮', 'Chrome の <b>⋮</b> メニューから<b>ホーム画面に追加</b>→<b>追加</b>。'],
-      desktop: 'アドレスバー右の<b>インストールアイコン</b>をクリック。'
+      desktop: 'アドレスバー右の<b>インストールアイコン</b>をクリック。',
+      inappLead: 'アプリ内ブラウザで開いています',
+      inapp: [
+        ['↗', '画面上の<b>⋯</b>または<b>共有アイコン</b>をタップ。'],
+        ['🌐', '<b>Safari で開く</b>を選択（Android は<b>Chrome で開く</b>）。'],
+        ['⊕', '開いたページで<b>ホーム画面に追加</b>をもう一度タップ。']
+      ],
+      foot: 'メニューに<b>ホーム画面に追加</b>がないときは、Safari か Chrome でこのページを開いてから追加してください。',
+      slotIos: '3タップで完了。手順はすぐ下にあります。'
     },
     tw: {
       label: '加到主畫面',
-      lead: 'iPhone / iPad · Safari',
+      lead: 'iPhone / iPad',
       steps: [
-        ['⤴', '點 Safari 下方的<b>分享</b>。'],
+        ['⤴', '點瀏覽器下方的<b>分享</b>。'],
         ['⬇', '把清單往下滑，選<b>加入主畫面</b>。'],
         ['⊕', '點<b>加入</b>，圖示就會出現在 App 旁邊。']
       ],
       and: ['⋮', 'Chrome 右上 <b>⋮</b> →<b>加到主畫面</b>→<b>新增</b>。'],
-      desktop: '點網址列右側的<b>安裝圖示</b>。'
+      desktop: '點網址列右側的<b>安裝圖示</b>。',
+      inappLead: '在其他 App 的瀏覽器開啟',
+      inapp: [
+        ['↗', '點畫面右上角的 <b>⋯</b> 或<b>分享圖示</b>。'],
+        ['🌐', '選<b>用 Safari 開啟</b>（Android 選<b>用 Chrome 開啟</b>）。'],
+        ['⊕', '在新頁面再點一次<b>加入主畫面</b>。']
+      ],
+      foot: '選單裡沒有「加入主畫面」時，請先用 Safari 或 Chrome 開這個頁面再加入。',
+      slotIos: 'iPhone 三步完成，步驟就在下方。'
     },
     cn: {
       label: '添加到主屏幕',
-      lead: 'iPhone / iPad · Safari',
+      lead: 'iPhone / iPad',
       steps: [
-        ['⤴', '点 Safari 下方的<b>分享</b>。'],
+        ['⤴', '点浏览器下方的<b>分享</b>。'],
         ['⬇', '把列表往下滑，选<b>添加到主屏幕</b>。'],
         ['⊕', '点<b>添加</b>，图标就会出现在 App 旁边。']
       ],
       and: ['⋮', 'Chrome 右上 <b>⋮</b> →<b>添加到主屏幕</b>→<b>添加</b>。'],
-      desktop: '点地址栏右侧的<b>安装图标</b>。'
+      desktop: '点地址栏右侧的<b>安装图标</b>。',
+      inappLead: '在 App 内置浏览器中打开',
+      inapp: [
+        ['↗', '点右上角的 <b>⋯</b> 或<b>分享图标</b>。'],
+        ['🌐', '选<b>用 Safari 打开</b>（Android 选<b>用 Chrome 打开</b>）。'],
+        ['⊕', '在新页面再点一次<b>添加到主屏幕</b>。']
+      ],
+      foot: '菜单里没有“添加到主屏幕”时，请先用 Safari 或 Chrome 打开本页再添加。',
+      slotIos: 'iPhone 三步完成，步骤就在下方。'
     },
     es: {
       label: 'Añadir a inicio',
-      lead: 'iPhone / iPad · Safari',
+      lead: 'iPhone / iPad',
       steps: [
-        ['⤴', 'Toca <b>Compartir</b> en la barra de abajo de Safari.'],
+        ['⤴', 'Toca <b>Compartir</b> en la barra de abajo del navegador.'],
         ['⬇', 'Baja por la lista y toca <b>Añadir a inicio</b>.'],
         ['⊕', 'Toca <b>Añadir</b>. El icono queda junto a tus apps.']
       ],
       and: ['⋮', 'Abre el menú <b>⋮</b> de Chrome y elige <b>Añadir a pantalla de inicio</b> → <b>Añadir</b>.'],
-      desktop: 'Haz clic en el <b>icono de instalar</b> a la derecha de la barra de direcciones.'
+      desktop: 'Haz clic en el <b>icono de instalar</b> a la derecha de la barra de direcciones.',
+      inappLead: 'Abierto dentro de otra app',
+      inapp: [
+        ['↗', 'Toca <b>⋯</b> o el <b>icono de compartir</b> arriba en esta pantalla.'],
+        ['🌐', 'Elige <b>Abrir en Safari</b> (en Android, <b>Abrir en Chrome</b>).'],
+        ['⊕', 'En la página que se abre, toca <b>Añadir a inicio</b> otra vez.']
+      ],
+      foot: '¿No aparece «Añadir a inicio» en el menú? Abre esta página en Safari o Chrome y añádela allí.',
+      slotIos: 'Tres toques en iPhone: los pasos están justo debajo.'
     }
   };
+
+  /* Browsers that are really another app's webview: no way to install from them. */
+  var INAPP = /Instagram|FBAN|FBAV|FB_IAB|FB4A|Line\/|KAKAOTALK|NAVER\(|TikTok|BytedanceWebview|musical_ly|XHS|xiaohongshu|BiliApp|bilibili|Zhihu|Mafengwo|Pinterest|MicroMessenger|WeChat|Snapchat|LinkedInApp|Twitter for/i;
 
   var ua = navigator.userAgent || '';
   var deferred = null;
@@ -102,6 +157,14 @@
   function isStandalone() {
     return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) ||
       navigator.standalone === true;
+  }
+  /* Where the reader actually is. The install path differs by all of these, and
+     only some of them can finish the job at all. */
+  function env() {
+    if (INAPP.test(ua)) return isIOS() ? 'ios-inapp' : (isAndroid() ? 'android-inapp' : 'inapp');
+    if (isIOS()) return 'ios';
+    if (isAndroid()) return 'android';
+    return 'desktop';
   }
   function capable() { return !installed && !isStandalone() && (!!deferred || isIOS() || isAndroid()); }
   function track(name, extra) {
@@ -156,12 +219,29 @@
     else box.setAttribute('hidden', '');
   }
 
+  function stepsHtml(list, one) {
+    var html = '<ol class="ktb-steps' + (one ? ' one' : '') + '">';
+    for (var i = 0; i < list.length; i++) {
+      var n = one ? '<span class="ktb-step-i" aria-hidden="true">' + list[i][0] + '</span>'
+                  : '<span class="ktb-step-n" aria-hidden="true">' + (i + 1) + '</span>' +
+                    '<span class="ktb-step-i" aria-hidden="true">' + list[i][0] + '</span>';
+      html += '<li class="ktb-step">' + n +
+        '<span class="ktb-step-t">' + list[i][1] + '</span></li>';
+    }
+    return html + '</ol>';
+  }
+
   function tap() {
-    track('install_button_tap', { prompt_available: !!deferred });
+    var e = env();
+    track('install_button_tap', {
+      prompt_available: !!deferred,
+      env: e,
+      placement: slot ? 'slot' : 'pill'
+    });
     if (deferred && deferred.prompt) {
       var d = deferred;
       deferred = null;
-      try { d.prompt(); } catch (e) {
+      try { d.prompt(); } catch (err) {
         showSteps(isIOS() ? 'ios' : (isAndroid() ? 'android' : 'desktop'));
         return;
       }
@@ -177,27 +257,44 @@
     showSteps(isIOS() ? 'ios' : (isAndroid() ? 'android' : 'desktop'));
   }
 
+  /* The tap must always answer with something the reader can act on. Inside a
+     page's own slot the three steps are already printed next to the button, so
+     there the pill highlights them rather than repeating them. */
   function showSteps(kind) {
-    /* A page with its own slot already prints the three steps next to the button
-       (the arrival page does), so the pill adds no second copy of them. */
-    if (slot) return;
     var L = t();
-    if (kind === 'ios') {
-      var html = '<p class="ktb-install-l">' + L.lead + '</p><ol class="ktb-steps">';
-      for (var i = 0; i < L.steps.length; i++) {
-        html += '<li class="ktb-step"><span class="ktb-step-n" aria-hidden="true">' +
-          (i + 1) + '</span><span class="ktb-step-i" aria-hidden="true">' +
-          L.steps[i][0] + '</span><span class="ktb-step-t">' + L.steps[i][1] + '</span></li>';
+    var e = env();
+    var html = '';
+    if (e === 'ios-inapp' || e === 'android-inapp' || e === 'inapp') {
+      html = '<p class="ktb-install-l">' + L.inappLead + '</p>' + stepsHtml(L.inapp) +
+        '<p class="ktb-install-f">' + L.foot + '</p>';
+    } else if (kind === 'ios') {
+      if (slot && highlightStatic()) {
+        html = '<p class="ktb-install-f">' + L.slotIos + '</p>';
+      } else {
+        html = '<p class="ktb-install-l">' + L.lead + '</p>' + stepsHtml(L.steps) +
+          '<p class="ktb-install-f">' + L.foot + '</p>';
       }
-      hint.innerHTML = html + '</ol>';
     } else if (kind === 'android') {
-      hint.innerHTML = '<ol class="ktb-steps one"><li class="ktb-step">' +
-        '<span class="ktb-step-i" aria-hidden="true">' + L.and[0] + '</span>' +
-        '<span class="ktb-step-t">' + L.and[1] + '</span></li></ol>';
+      html = stepsHtml([L.and], true) + '<p class="ktb-install-f">' + L.foot + '</p>';
     } else {
-      hint.innerHTML = '<p class="ktb-install-l">' + L.desktop + '</p>';
+      html = '<p class="ktb-install-l">' + L.desktop + '</p>';
     }
+    hint.innerHTML = html;
     hint.removeAttribute('hidden');
+    track('install_howto_shown', { env: e, prompt_available: !!deferred });
+  }
+
+  function highlightStatic() {
+    var list = document.querySelector('.staticsteps');
+    if (!list) return false;
+    list.classList.remove('ktb-hl');
+    void list.offsetWidth;
+    list.classList.add('ktb-hl');
+    setTimeout(function () { list.classList.remove('ktb-hl'); }, 3200);
+    if (list.scrollIntoView) {
+      try { list.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (err) { list.scrollIntoView(); }
+    }
+    return true;
   }
 
   function hide() {

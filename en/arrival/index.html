@@ -98,7 +98,7 @@
  ]
 }
 </script>
-<link rel="stylesheet" href="../../assets/ktb-install.css?v=20261206e">
+<link rel="stylesheet" href="../../assets/ktb-install.css?v=20261206g">
 <style>
 :root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;
 --brand:#3f6b55;--brand2:#4f8167;--amber:#8a5a12;--amberbg:#fdf6e6;--hot:#b8421b;--hotbg:#fdf0ea}
@@ -193,7 +193,7 @@ font-size:11px;font-weight:800}
   <p class="isub">At the baggage belt, one tap on an icon beats finding a browser tab with one hand.</p>
   <div id="ktb-install-slot" data-force="1" data-label="Add to Home Screen"></div>
   <p class="steplead">iPhone / iPad, three taps</p>
-  <ol class="staticsteps"><li><span class="sn">1</span><span class="si" aria-hidden="true">⤴</span><span>Tap <b>Share</b> in the bar at the bottom of Safari.</span></li><li><span class="sn">2</span><span class="si" aria-hidden="true">⬇</span><span>Scroll down the list and tap <b>Add to Home Screen</b>.</span></li><li><span class="sn">3</span><span class="si" aria-hidden="true">⊕</span><span>Tap <b>Add</b> — the icon lands next to your apps.</span></li></ol>
+  <ol class="staticsteps"><li><span class="sn">1</span><span class="si" aria-hidden="true">⤴</span><span>Tap <b>Share</b> in the bottom bar of your browser.</span></li><li><span class="sn">2</span><span class="si" aria-hidden="true">⬇</span><span>Scroll down the list and tap <b>Add to Home Screen</b>.</span></li><li><span class="sn">3</span><span class="si" aria-hidden="true">⊕</span><span>Tap <b>Add</b> — the icon lands next to your apps.</span></li></ol>
   <p class="andr">On Android, Chrome offers to install it (or use <b>⋮</b> → <b>Add to Home screen</b>).</p>
   <p class="inote">No app store, no account, no download — the same page, opened from your home screen.</p>
 </section>
@@ -251,8 +251,10 @@ font-size:11px;font-weight:800}
 </section>
 <div class="more"><a href="/en/">The Korea travel guide</a><a href="/tools/">All free tools</a><a href="/free/">Free 18-place map</a><a href="/hub/nearby/?lang=en">Nearby: 109 places</a></div>
 </main>
-<script src="../../assets/ktb-install.js?v=20261206e" defer></script>
+<script src="../../assets/ktb-install.js?v=20261206g" defer></script>
 <script src="../../assets/ktb-ics.js?v=20261206e" defer></script>
 <script src="../../assets/ktb-track.js?v=20261206e" defer></script>
+
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
 </body>
 </html>
