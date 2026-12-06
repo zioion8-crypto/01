@@ -239,6 +239,7 @@ const CN_PAGES = [
   { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-04', priority: '0.85' },
   { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-04', priority: '0.85' },
   { path: '/hub/nearby/cn/', lastmod: '2026-12-06', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/arrival/', lastmod: '2026-12-06', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
 
 const LANG_PATH = {
@@ -249,6 +250,13 @@ const LANG_PATH = {
     'zh-Hant': '/hub/nearby/tw/',
     'zh-Hans': '/hub/nearby/cn/',
     es: '/hub/nearby/es/',
+  },
+  '/arrival/': {
+    en: '/en/arrival/',
+    ja: '/ja/arrival/',
+    'zh-Hant': '/tw/arrival/',
+    'zh-Hans': '/arrival/',
+    es: '/es/arrival/',
   },
 };
 

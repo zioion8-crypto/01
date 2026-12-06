@@ -12,14 +12,27 @@
   box-shadow:0 1px 2px rgba(43,38,32,.06)}
 .ktb-install-b .ktb-install-i{font-size:17px;line-height:1}
 .ktb-install-b:active{background:#eef5ef}
-.ktb-install-h{margin:0;max-width:340px;font-size:12.5px;line-height:1.5;color:#4a4137;text-align:center}
+.ktb-install-h{margin:0;max-width:360px;width:100%;font-size:12.5px;line-height:1.5;color:#4a4137;text-align:left}
 .ktb-install-h b{color:#14563a}
 .ktb-install-h[hidden]{display:none}
+.ktb-install-l{margin:0 0 6px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8a5a12}
+.ktb-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.ktb-step{display:grid;grid-template-columns:18px 20px minmax(0,1fr);align-items:start;gap:6px;
+  padding:7px 9px;border:1px solid #e6d8c6;border-radius:10px;background:#fffdfa}
+.ktb-step-n{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;
+  border-radius:50%;background:#166b45;color:#fff;font-size:11px;font-weight:800;line-height:1}
+.ktb-step-i{font-size:14px;line-height:1.3;text-align:center}
+.ktb-step-t{font-size:12.5px;line-height:1.45;color:#3d362e}
+.ktb-steps.one .ktb-step{grid-template-columns:20px minmax(0,1fr)}
 @media(max-width:400px){
   .ktb-install-b{font-size:13.5px;padding:9px 15px}
+  .ktb-step-t{font-size:12px}
 }
 @media(prefers-color-scheme:dark){
   .ktb-install-b{background:#221e19;border-color:#7fc0a0;color:#c8e8d6}
   .ktb-install-h{color:#c9bfae}
   .ktb-install-h b{color:#a9dcc0}
+  .ktb-step{background:#221e19;border-color:#3a332b}
+  .ktb-step-t{color:#d8cec0}
+  .ktb-step-n{background:#7fc0a0;color:#14261c}
 }

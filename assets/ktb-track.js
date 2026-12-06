@@ -6,6 +6,7 @@
 
      starter_click    $1.99 starter map   (prod_Mb7RZtXxGHncjGZPhhvjf)
      paid_pack_click  $4.99 map pack, $12.99 guide+map, any other pack id
+     ktb_standalone_open  the page was opened from the home screen (once per session)
 
      params: lang, page_path, placement, tool, product_id, value, currency
      placement = data-ktb-placement on the anchor: hero | card | inline | footer | tool_result
@@ -77,4 +78,31 @@
     try { localStorage.setItem('ktb_last_click', JSON.stringify(Object.assign({ ts: Date.now() }, d))); } catch (e) {}
     try { gtag('event', id === STARTER ? 'starter_click' : 'paid_pack_click', d); } catch (e) {}
   }, true);
+
+  /* ktb_standalone_open — the page is running from the home screen, not from a tab.
+     That is the one number the install button is judged by: prompt taps say how many
+     tried, this says how many came back through the icon. Once per session, so a
+     reader who moves between pages is not counted twice; first_open marks the first
+     time this browser ever opened standalone. */
+  (function () {
+    var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) ||
+      navigator.standalone === true;
+    if (!standalone) return;
+    var first = false;
+    try {
+      if (sessionStorage.getItem('ktb_standalone_seen')) return;
+      sessionStorage.setItem('ktb_standalone_seen', '1');
+      var n = Number(localStorage.getItem('ktb_standalone_opens') || 0) + 1;
+      localStorage.setItem('ktb_standalone_opens', String(n));
+      first = n === 1;
+    } catch (e) {}
+    if (!window.gtag) return;
+    try {
+      gtag('event', 'ktb_standalone_open', {
+        lang: document.documentElement.getAttribute('lang') || 'unknown',
+        page_path: location.pathname,
+        first_open: first
+      });
+    } catch (e) {}
+  })();
 })();
