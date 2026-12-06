@@ -14,12 +14,12 @@
    "total": 109,
    "weekly": {
     "count": 2,
-    "lastChecked": "2026-11-30",
+    "lastChecked": "2026-12-06",
     "spots": [
      23,
      29
     ],
-    "note": "Street-level anchors with no single operator: re-checked weekly, so their own date stays behind the daily stamp."
+    "note": "Street-level anchors with no single operator: re-checked from public listings and recent visits. Both carry today's date because they were checked again on 2026-12-06 (10:35 KST)."
    }
   },
   "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack.",
@@ -607,7 +607,7 @@
    "lng": 129.061913,
    "naver": "https://map.naver.com/p/search/%EC%84%9C%EB%A9%B4%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%EA%B3%A8%EB%AA%A9",
    "google": "https://www.google.com/maps/search/?api=1&query=35.141510,129.061913",
-   "verified": "2026-11-30",
+   "verified": "2026-12-06",
    "night": false,
    "rain": false,
    "addrCn": "釜山 釜山镇区 西面 猪肉汤饭巷",
@@ -633,7 +633,18 @@
    "night": false,
    "rain": false,
    "addrCn": "釜山 影岛区 瀛仙洞4街 1043",
-   "addrZh": "釜山 影島區 瀛仙洞4街 1043"
+   "addrZh": "釜山 影島區 瀛仙洞4街 1043",
+   "notice": {
+    "kind": "service-change",
+    "from": "2026-01-15",
+    "asOf": "2026-12-06",
+    "en": "The coastal tunnel is closed for slope repairs and the walk stops mid-tunnel. From the village the shore path is open only from Kkomak Stairs to the tunnel mouth, 09:00-16:00 daily; you cannot walk on to Taejongdae along the coast. The village lanes and cafes above are open as usual.",
+    "ja": "海岸トンネルは法面補強工事のため通行止め（トンネル中央で行き止まり）。村側からはコマク階段〜トンネル入口のみ毎日9:00〜16:00に開放され、海岸沿いに太宗台（テジョンデ）まで歩くことはできません。上の村の路地とカフェは通常どおりです。",
+    "zh": "海邊隧道因邊坡補強工程封閉，步道在隧道中段止步。由村莊一側僅開放蛤蜊階梯至隧道口，每日 09:00–16:00；無法沿海岸步行前往太宗臺。上方村內巷弄與咖啡店照常營業。",
+    "cn": "海边隧道因边坡加固工程封闭，步道在隧道中段止步。从村庄一侧仅开放蛤蜊台阶至隧道口，每日 09:00–16:00；无法沿海岸步行前往太宗台。上方村内巷弄与咖啡店照常营业。",
+    "es": "El túnel costero está cerrado por obras de refuerzo del talud y el paseo termina a mitad del túnel. Desde el pueblo solo está abierto el tramo de las escaleras Kkomak a la boca del túnel, 09:00-16:00 todos los días; no se puede seguir por la costa hasta Taejongdae. Las callejuelas y cafés del pueblo, arriba, siguen abiertos.",
+    "kr": "해안터널은 급경사지 정비공사로 통행 불가(터널 중간에서 막힘). 절영해안산책로는 꼬막계단~터널 입구만 09:00~16:00 개방, 태종대 방면 해안 연결은 불가. 위쪽 마을 골목·카페는 정상 영업."
+   }
   },
   {
    "no": 25,
@@ -739,7 +750,7 @@
    "lng": 126.526857,
    "naver": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%9D%91%EB%8F%BC%EC%A7%80",
    "google": "https://www.google.com/maps/search/?api=1&query=33.515425,126.526857",
-   "verified": "2026-11-30",
+   "verified": "2026-12-06",
    "night": false,
    "rain": false,
    "addrCn": "济州 济州市 一徒1洞",
@@ -1469,7 +1480,19 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 钟路区 紫霞门路15街 18",
-   "addrZh": "首爾 鍾路區 紫霞門路15街 18"
+   "addrZh": "首爾 鍾路區 紫霞門路15街 18",
+   "notice": {
+    "kind": "service-change",
+    "from": "2026-09-29",
+    "to": "2027-01-30",
+    "asOf": "2026-12-06",
+    "en": "Lunchbox cafe closed Mondays and Sunday 20 Dec (third Sunday). The customer centre is being rebuilt to 30 Jan 2027: coins are sold at a temporary counter, the indoor 2nd-3rd-floor seating is shut and you eat at the outdoor tables. Coins 11:00-15:00 weekdays, 11:00-16:00 weekends.",
+    "ja": "お弁当カフェは月曜と12月20日（日・第3日曜）が休み。顧客センターは2027年1月30日まで改修工事中で、葉銭（ヨプチョン）は臨時カウンター販売、2〜3階の屋内席は閉鎖、屋外テーブルで食べます。葉銭は平日11:00〜15:00、週末11:00〜16:00。",
+    "zh": "便當咖啡館週一及 12 月 20 日（週日，第三個週日）休息。顧客中心整修至 2027 年 1 月 30 日：銅錢改在臨時櫃檯販售，2–3 樓室內座位關閉，改在戶外桌用餐。銅錢平日 11:00–15:00、週末 11:00–16:00。",
+    "cn": "便当咖啡馆周一及 12 月 20 日（周日，第三个周日）休息。顾客中心整修至 2027 年 1 月 30 日：铜钱改在临时柜台售卖，2–3 楼室内座位关闭，改在户外桌用餐。铜钱平日 11:00–15:00、周末 11:00–16:00。",
+    "es": "La cafetería del lunchbox cierra los lunes y el domingo 20 de diciembre (tercer domingo). El centro de visitantes está en obras hasta el 30 de enero de 2027: las monedas se venden en un mostrador provisional, el comedor interior de las plantas 2 y 3 está cerrado y se come en las mesas de fuera. Monedas: 11:00-15:00 entre semana, 11:00-16:00 fines de semana.",
+    "kr": "도시락카페 월요일·12/20(일, 셋째 일요일) 휴무. 고객센터 2027-01-30까지 공사로 엽전은 임시 판매대, 2·3층 실내식사 폐쇄, 야외 테이블 이용. 엽전 평일 11:00~15:00·주말 11:00~16:00."
+   }
   },
   {
    "no": 63,
@@ -1557,7 +1580,19 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 龙山区 西冰库路 137",
-   "addrZh": "首爾 龍山區 西冰庫路 137"
+   "addrZh": "首爾 龍山區 西冰庫路 137",
+   "notice": {
+    "kind": "closure",
+    "from": "2026-12-07",
+    "to": "2026-12-07",
+    "asOf": "2026-12-06",
+    "en": "Closed Monday 7 Dec for the quarterly first-Monday closure of the galleries (March, June, September, December). The outdoor gardens stay open; normal hours resume Tuesday 8 Dec, 09:30-17:30.",
+    "ja": "12月7日（月）は四半期ごとの第1月曜休館（3・6・9・12月）で展示室が休みです。屋外庭園は開放、8日（火）から通常どおり9:30〜17:30。",
+    "zh": "12 月 7 日（週一）為每季第一個週一的定期休館（3、6、9、12 月），展廳不開放；戶外庭園照常開放。12 月 8 日（週二）起恢復 09:30–17:30。",
+    "cn": "12 月 7 日（周一）为每季第一个周一的定期闭馆（3、6、9、12 月），展厅不开放；户外庭园照常开放。12 月 8 日（周二）起恢复 09:30–17:30。",
+    "es": "Cerrado el lunes 7 de diciembre por el cierre trimestral del primer lunes (marzo, junio, septiembre y diciembre). Los jardines exteriores siguen abiertos; el horario normal vuelve el martes 8, 09:30-17:30.",
+    "kr": "12/7(월)은 분기 첫 월요일 정기휴실(3·6·9·12월)로 전시관 휴관. 야외정원은 개방, 12/8(화)부터 정상 09:30~17:30."
+   }
   },
   {
    "no": 67,
@@ -1942,7 +1977,18 @@
    "night": true,
    "rain": false,
    "addrCn": "釜山 影岛区 瀛仙洞4街 186-84",
-   "addrZh": "釜山 影島區 瀛仙洞4街 186-84"
+   "addrZh": "釜山 影島區 瀛仙洞4街 186-84",
+   "notice": {
+    "kind": "service-change",
+    "from": "2026-01-15",
+    "asOf": "2026-12-06",
+    "en": "Open only in part: the walk is accessible from Kkomak Stairs to the Huinnyeoul tunnel mouth, 09:00-16:00 daily. The section beyond the tunnel is closed for slope repairs (Yeongdo district office), so the full 3 km route to Taejongdae is not walkable.",
+    "ja": "一部のみ開放：コマク階段からヒンニョル海岸トンネル入口までが毎日9:00〜16:00。トンネルより先は法面補強工事のため通行止め（影島（ヨンド）区庁公告）で、太宗台までの3kmを歩き通すことはできません。",
+    "zh": "僅部分開放：蛤蜊階梯至白淺灘海岸隧道口每日 09:00–16:00。隧道之後路段因邊坡補強工程封閉（影島區廳公告），無法全程走完 3 公里至太宗臺。",
+    "cn": "仅部分开放：蛤蜊台阶至白浅滩海岸隧道口每日 09:00–16:00。隧道之后路段因边坡加固工程封闭（影岛区厅公告），无法全程走完 3 公里至太宗台。",
+    "es": "Solo una parte está abierta: del tramo de las escaleras Kkomak a la boca del túnel de Huinnyeoul, 09:00-16:00 todos los días. El tramo tras el túnel está cerrado por obras de refuerzo (aviso del distrito de Yeongdo), así que no se pueden recorrer los 3 km hasta Taejongdae.",
+    "kr": "부분 개방: 꼬막계단~흰여울 해안터널 입구만 매일 09:00~16:00. 터널 뒤 구간은 급경사지 정비공사로 차단(영도구청 공지)되어 태종대까지 3km 완주 불가."
+   }
   },
   {
    "no": 84,
