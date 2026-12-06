@@ -683,7 +683,7 @@ HEAD = '''<!DOCTYPE html>
 <script type="application/ld+json">
 {jsonld}
 </script>
-<link rel="stylesheet" href="{root}assets/ktb-install.css?v=20261206d">
+<link rel="stylesheet" href="{root}assets/ktb-install.css?v=20261206e">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;
 --brand:#3f6b55;--brand2:#4f8167;--amber:#8a5a12;--amberbg:#fdf6e6;--hot:#b8421b;--hotbg:#fdf0ea}}
@@ -891,9 +891,9 @@ def render(p):
     html += '<div class="kicker">%s</div></div>\n' % p['kicker']
     html += '  <h1>%s</h1>\n  <p>%s</p>\n</div></header>\n' % (p['h1'], p['sub'].format(stamp=STAMP))
     html += '<main class="wrap">\n' + '\n'.join(body) + '\n</main>\n'
-    html += ('<script src="%sassets/ktb-install.js?v=20261206d" defer></script>\n'
-             '<script src="%sassets/ktb-ics.js?v=20261206d" defer></script>\n'
-             '<script src="%sassets/ktb-track.js?v=20261206d" defer></script>\n'
+    html += ('<script src="%sassets/ktb-install.js?v=20261206e" defer></script>\n'
+             '<script src="%sassets/ktb-ics.js?v=20261206e" defer></script>\n'
+             '<script src="%sassets/ktb-track.js?v=20261206e" defer></script>\n'
              '</body>\n</html>\n') % (root, root, root)
     return html
 

@@ -178,6 +178,9 @@
   }
 
   function showSteps(kind) {
+    /* A page with its own slot already prints the three steps next to the button
+       (the arrival page does), so the pill adds no second copy of them. */
+    if (slot) return;
     var L = t();
     if (kind === 'ios') {
       var html = '<p class="ktb-install-l">' + L.lead + '</p><ol class="ktb-steps">';
