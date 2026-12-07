@@ -315,8 +315,10 @@ footer a{color:var(--brand)}
   </nav>
 
 <style>
-/* KTB-PLUS-ROW (2026-12-04) — the paid option as one quiet row under the free 1·2·3,
-   so the numbers 1·2·3 stay the free tools. Nothing here blocks the page. */
+/* KTB-PLUS-ROW (2026-12-04, /cn/ parity 2026-12-07) — the paid option as one quiet row
+   under the free 1·2·3, so the numbers 1·2·3 stay the free tools. The 2026-12-07 pass
+   gives /tw/ the /cn/ shape: the two rows stack full-width on a phone (48px tap each)
+   and the sentence says what the $1.99 saves. */
 .ktb-plus{margin:10px 0 2px;padding:12px 14px;border:1px solid #e7d3c4;border-radius:14px;background:#fffdf9}
 .ktb-plus-h{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:11.6px;font-weight:800;color:#8a7a63}
 .ktb-plus-tag{font-size:11px;font-weight:900;letter-spacing:.06em;color:#fff;background:#a9512c;border-radius:999px;padding:3px 9px;white-space:nowrap}
@@ -324,14 +326,24 @@ footer a{color:var(--brand)}
 .ktb-plus-rows{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
 .ktb-plus-rows a{flex:1 1 150px;display:block;text-decoration:none;border:1px solid #dfcabc;border-radius:10px;padding:8px 10px;background:#fff;color:#2b2620;font-size:12px;font-weight:800;line-height:1.35}
 .ktb-plus-rows a span{display:block;margin-top:2px;font-size:10.6px;font-weight:600;color:#8a7a63}
-@media(max-width:430px){.ktb-plus-rows a{flex:1 1 100%}}
+@media(max-width:430px){
+  body.ktb-landing .ktb-plus-rows{flex-wrap:wrap}
+  body.ktb-landing .ktb-plus-rows a{flex:1 1 100%;min-height:48px;padding:9px 11px}
+}
+@media (prefers-color-scheme:dark){
+  body.ktb-landing .ktb-plus{background:#1c1915;border-color:#3a332a}
+  body.ktb-landing .ktb-plus-h{color:#b9b0a2}
+  body.ktb-landing .ktb-plus-b{color:#d8cfc2}
+  body.ktb-landing .ktb-plus-rows a{background:#1c1915;border-color:#3a332a;color:#efe9df}
+  body.ktb-landing .ktb-plus-rows a span{color:#b9b0a2}
+}
 </style>
 <section class="ktb-plus" id="ktb-plus" aria-label="選購：把核對過的地點存進自己的地圖">
-  <p class="ktb-plus-h"><span class="ktb-plus-tag">+ Plus</span>選購</p>
-  <p class="ktb-plus-b">把核對過的地點一次存進 Google 地圖，不用訂閱。</p>
+  <p class="ktb-plus-h"><span class="ktb-plus-tag">+ Plus</span>選購 · 不用訂閱</p>
+  <p class="ktb-plus-b">如果不想每次都重新搜尋，可以把核對過的地點一次存進自己的 Google 地圖：先從 <b>25 處 $1.99</b> 開始（明洞・弘大・聖水・漢南），或把 <b>109 處全部帶走 $4.00</b>。上面三款免費工具不受影響。</p>
   <div class="ktb-plus-rows">
-    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">先 25 處 — $1.99<span>明洞・弘大・聖水・漢南</span></a>
-    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">全部 109 處 — $4.00<span>KTBWEEK20・含稅</span></a>
+    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">先從 25 處開始 — $1.99<span>明洞・弘大・聖水・漢南 · 6 頁 PDF＋KML · 免折扣碼</span></a>
+    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">109 處全部 — $4.00<span>8 折碼已含在連結 · 含稅 · Creem</span></a>
   </div>
 </section>
 
