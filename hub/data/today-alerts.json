@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "title": "Korea Travel Bible — today's live changes in Seoul",
+    "updated": "2026-12-07",
+    "checkedBy": "Korea Travel Bible daily check (06:32 KST)",
+    "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
+    "rules": [
+      "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
+      "The summary line joins the briefs of the two most urgent live items (lowest priority number first); the panel lists up to three.",
+      "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
+    ]
+  },
+  "freshness": {
+    "id": "checked",
+    "priority": 90,
+    "when": {
+      "en": "Checked today",
+      "ja": "本日確認",
+      "tw": "今天核對",
+      "cn": "今天核对",
+      "es": "Comprobado hoy"
+    },
+    "brief": {
+      "en": "all 109 places re-checked today",
+      "ja": "109か所きょう再確認",
+      "tw": "109 處今天重新核對",
+      "cn": "109 处今天重新核对",
+      "es": "los 109 lugares revisados hoy"
+    },
+    "href": {
+      "en": "/hub/nearby/?lang=en",
+      "ja": "/hub/nearby/ja/",
+      "tw": "/hub/nearby/tw/",
+      "cn": "/hub/nearby/cn/",
+      "es": "/hub/nearby/es/"
+    },
+    "linkText": {
+      "en": "the 109 places",
+      "ja": "109か所の一覧",
+      "tw": "109 處清單",
+      "cn": "109 处清单",
+      "es": "los 109 lugares"
+    },
+    "source": "hub/data/spots.json — meta.verifiedDate + meta.verifiedCoverage",
+    "text": {
+      "en": "All 109 places were re-checked on {date} ({n} of 109 re-read that morning); the winter hours in the packs follow that pass.",
+      "ja": "109か所は{date}に再確認（当日朝に{n}か所を再読）。パックの冬時間はその確認に沿っています。",
+      "tw": "109 處已於 {date} 重新核對（當天上午重讀 {n} 處）；組合包內的冬季時間依此次核對更新。",
+      "cn": "109 处已于 {date} 重新核对（当天上午重读 {n} 处）；组合包内的冬季时间依此次核对更新。",
+      "es": "Los 109 lugares se revisaron el {date} ({n} de 109 releídos esa mañana); los horarios de invierno de los packs siguen esa pasada."
+    }
+  },
+  "alerts": [
+    {
+      "id": "museum-closure",
+      "priority": 1,
+      "from": "2026-12-07",
+      "to": "2026-12-07",
+      "source": "spot #66 notice, checked 2026-12-06 — quarterly first-Monday closure (Mar/Jun/Sep/Dec)",
+      "when": {
+        "en": "Today, 7 Dec",
+        "ja": "本日12/7",
+        "tw": "今天 12/7",
+        "cn": "今天 12/7",
+        "es": "Hoy, 7 dic"
+      },
+      "brief": {
+        "en": "Museum closed today",
+        "ja": "国立中央博物館 本日休館",
+        "tw": "國立中央博物館今休館",
+        "cn": "国立中央博物馆今闭馆",
+        "es": "Museo Nacional cerrado hoy"
+      },
+      "title": {
+        "en": "The National Museum of Korea is closed today",
+        "ja": "国立中央博物館は本日休館",
+        "tw": "國立中央博物館今天休館",
+        "cn": "国立中央博物馆今天闭馆",
+        "es": "El Museo Nacional de Corea está cerrado hoy"
+      },
+      "text": {
+        "en": "Galleries closed for the quarterly first-Monday closure; the outdoor gardens stay open. Normal hours 09:30–17:30 return Tuesday 8 Dec — a good rain-or-cold plan for tomorrow.",
+        "ja": "四半期ごとの第1月曜休館で展示室は休み。屋外庭園は開放しています。通常どおり 09:30〜17:30 に戻るのは 12/8（火）— 雨や寒さの日の明日の候補に。",
+        "tw": "因每季第一個週一定期休館，展廳不開放；戶外庭園照常開放。12/8（週二）起恢復 09:30–17:30，是明天雨天或寒冷時的好去處。",
+        "cn": "因每季第一个周一定期闭馆，展厅不开放；户外庭园照常开放。12/8（周二）起恢复 09:30–17:30，适合明天雨天或寒冷时安排。",
+        "es": "Galerías cerradas por el cierre trimestral del primer lunes; los jardines exteriores siguen abiertos. El horario normal 09:30–17:30 vuelve el martes 8, buen plan para un día de frío o lluvia."
+      }
+    },
+    {
+      "id": "korail-strike-notice",
+      "priority": 2,
+      "from": "2026-12-05",
+      "to": "2026-12-10",
+      "href": {
+        "en": "/en/arrival/",
+        "ja": "/ja/arrival/",
+        "tw": "/tw/arrival/",
+        "cn": "/cn/arrival/",
+        "es": "/es/arrival/"
+      },
+      "linkText": {
+        "en": "the arrival guide",
+        "ja": "入国ガイド",
+        "tw": "入境指南",
+        "cn": "入境指南",
+        "es": "la guía de llegada"
+      },
+      "source": "KORAIL union notice reported 2026-12-04~06; 5th negotiation 2026-12-08 — status: notice, not confirmed",
+      "when": {
+        "en": "8–10 Dec",
+        "ja": "12/8〜10",
+        "tw": "12/8–10",
+        "cn": "12/8–10",
+        "es": "8–10 dic"
+      },
+      "brief": {
+        "en": "rail strike notice 12/10",
+        "ja": "12/10 鉄道スト予告",
+        "tw": "12/10 鐵路罷工預告",
+        "cn": "12/10 铁路罢工预警",
+        "es": "aviso de huelga 12/10"
+      },
+      "title": {
+        "en": "Rail strike notice for 10 Dec — what it would change",
+        "ja": "12/10 鉄道スト予告 — 変わること",
+        "tw": "12/10 鐵路罷工預告 — 會影響什麼",
+        "cn": "12/10 铁路罢工预警 — 会影响什么",
+        "es": "Aviso de huelga ferroviaria el 10 dic — qué cambiaría"
+      },
+      "text": {
+        "en": "Still a notice, not a strike: a fifth negotiation is set for Tuesday 8 Dec, and if it fails an indefinite strike starts Thursday 10 Dec at 09:00. KTX and metro lines 1, 3 and 4 may run fewer trains; AREX and lines 2, 5–9 are run by other operators and are expected to keep normal service. Build 20–30 minutes into any fixed train or flight.",
+        "ja": "まだ「予告」で実施は未確定：12/8（火）に5回目の本交渉、決裂なら12/10（木）09:00から無期限スト。KTXと地下鉄1・3・4号線は減便の可能性、空港鉄道（AREX）と2・5〜9号線は別運営で平常どおりの見込み。固定の列車・飛行機には20〜30分の余裕を。",
+        "tw": "目前仍是預告、尚未確定：12/8（週二）進行第 5 次協商，若破局則 12/10（週四）09:00 起無限期罷工。KTX 與地鐵 1、3、4 號線可能減班；機場鐵道（AREX）與 2、5–9 號線由其他公司營運，預計照常。有固定車次或航班請多留 20–30 分鐘。",
+        "cn": "目前仍是预警、尚未确定：12/8（周二）进行第 5 次协商，若破裂则 12/10（周四）09:00 起无限期罢工。KTX 与地铁 1、3、4 号线可能减班；机场铁道（AREX）与 2、5–9 号线由其他公司运营，预计照常。有固定车次或航班请多留 20–30 分钟。",
+        "es": "Sigue siendo un aviso, no una huelga: la quinta negociación es el martes 8 y, si fracasa, la huelga indefinida empieza el jueves 10 a las 09:00. KTX y las líneas 1, 3 y 4 pueden salir con menos trenes; AREX y las líneas 2 y 5–9 son de otras operadoras y deberían mantener el servicio normal. Suma 20–30 minutos si tienes tren o vuelo fijo."
+      }
+    }
+  ]
+}
