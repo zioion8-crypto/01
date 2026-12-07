@@ -13,8 +13,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>Korean Restaurant Order &amp; Allergy Card — Free, No Login (2026)</title>
-<meta name="description" content="A free one-screen Korean order card for restaurants: tap the dishes, spice level, no-pork, no-seafood or allergy lines and show the Korean text, copy it or play it aloud. Works on a phone, no account, no app.">
+<title>Korean Cards to Show: Taxi, Pharmacy &amp; Olive Young — Free (2026)</title>
+<meta name="description" content="Free cards to show in Korea: taxi lines for the driver, pharmacy lines by symptom, Olive Young and tax-refund lines, plus the restaurant order and allergy card. Korean in large type, no account.">
 <!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
@@ -24,8 +24,8 @@
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/order-card/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/order-card/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/order-card/">
-<meta property="og:title" content="Korean Restaurant Order &amp; Allergy Card — free web tool">
-<meta property="og:description" content="Tap what you need, show the Korean line: dishes, spice level, no pork, no seafood, allergies, the bill. Free, no login, works on a phone.">
+<meta property="og:title" content="Korean cards to show: taxi, pharmacy, Olive Young — free web tool">
+<meta property="og:description" content="Tap what you need and show the Korean line: your address to the taxi driver, a symptom at the pharmacy, a product at Olive Young, or the dish, spice level and allergy at a restaurant.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/tools/order-card/">
 <meta property="og:locale" content="en_US">
@@ -36,9 +36,9 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "name": "Korean Restaurant Order & Allergy Card",
+      "name": "Korean Cards to Show — Taxi, Pharmacy, Olive Young, Restaurant Order",
       "url": "https://koreatravelbible.com/tools/order-card/",
-      "description": "Client-side Korean order and allergy card for restaurants in Korea. Tap dishes, spice level, no-pork, no-seafood, allergy or bill lines; the page prints the Korean sentence in large type, copies it to the clipboard and can read it aloud with the device voice. English, Spanish, Japanese, Traditional and Simplified Chinese interface.",
+      "description": "Client-side cards a visitor holds up in Korea. Four tabs: restaurant order and allergy lines, taxi lines for the driver (destination, stop here, trunk, foreign card, T-money, tolls), pharmacy lines by symptom, and Olive Young product and tax-refund lines. The page prints the Korean sentence in large type, copies it to the clipboard and can read it aloud with the device voice. English, Spanish, Japanese, Traditional and Simplified Chinese interface.",
       "applicationCategory": "TravelApplication",
       "operatingSystem": "Any (web browser)",
       "inLanguage": ["en", "es", "ja", "zh-Hant", "zh-Hans", "ko"],
@@ -46,6 +46,9 @@
       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
       "featureList": [
         "Tap-to-build Korean sentences for ordering",
+        "Taxi cards: paste your Korean address and show it to the driver",
+        "Pharmacy cards by symptom, with 'not pregnant' and 'not drowsy' lines",
+        "Olive Young product lines and the tax-refund passport line",
         "Allergy lines shown first, in large Korean type",
         "One-tap copy and text-to-speech (ko-KR)",
         "English, Spanish, Japanese, Traditional and Simplified Chinese interface",
@@ -73,6 +76,11 @@
         },
         {
           "@type": "Question",
+          "name": "Can I show these cards to a taxi driver and at a pharmacy?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. The taxi tab is written for the driver — your destination in large type, stop here, open the trunk, foreign card, T-money, highway toll — and the pharmacy tab names the symptom and the medicine in plain Korean. The Olive Young tab covers patches, calming cream, sunscreen, sheet masks, the tax refund and the tester. Point at the screen rather than reading it out."}
+        },
+        {
+          "@type": "Question",
           "name": "Is this an official Korean government or restaurant service?",
           "acceptedAnswer": {"@type": "Answer", "text": "No. It is an independent page by Korea Travel Bible, not affiliated with any restaurant, operator or government body. The Korean phrases are standard restaurant Korean, not a translation service."}
         }
@@ -91,8 +99,8 @@ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","
 .wrap{max-width:600px;margin:0 auto;padding:0 14px}
 header{background:linear-gradient(168deg,#fdf9f3 0%,#faf1e5 58%,#f6e9d8 100%);color:var(--ink);border-bottom:1px solid #f0e4d3;padding:18px 0 14px}
 .kicker{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a9512c;font-weight:700}
-h1{font-size:22px;line-height:1.3;margin:5px 0 6px}
-header p{margin:0;font-size:13px;color:var(--ink2)}
+h1{font-size:22px;line-height:1.3;margin:5px 0 6px;word-break:auto-phrase}
+header p{margin:0;font-size:13px;color:var(--ink2);word-break:auto-phrase}
 .langs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
 .langs button{font:600 12.5px/1 inherit;padding:7px 11px;border-radius:999px;border:1px solid #e6d8c6;
 background:#fffdfa;color:var(--ink2);cursor:pointer}
@@ -161,6 +169,28 @@ footer a{color:var(--brand);font-weight:600}
 .nsb-a.local{border-color:#cfe0d6;background:#f7fbf8}
 .nsb-src{font-size:10.5px;line-height:1.5;color:#9a9184;margin:8px 0 0;word-break:break-word}
 .nsb-src a{color:#7a6f60;text-decoration:underline;text-underline-offset:2px}
+/* KTB 2026-12-07 — four card tabs: food order, taxi, pharmacy, Olive Young */
+.tabwrap{position:sticky;top:0;z-index:30;background:#fffdf9;border-bottom:1px solid #efe2d1;
+  padding:8px 0 7px;box-shadow:0 1px 0 rgba(240,228,211,.65)}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.tabs button{font:700 11.9px/1.18 inherit;padding:8px 3px;border-radius:10px;border:1px solid #e6d8c6;
+  background:#fff;color:var(--ink2);cursor:pointer;min-height:44px;letter-spacing:0;word-break:keep-all;
+  display:flex;align-items:center;justify-content:center;text-align:center}
+.tabs button[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tabs button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+[hidden]{display:none!important}
+.dest{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px 12px;margin:0 0 16px}
+.dest label{display:block;font-size:12.4px;font-weight:800;color:var(--brand);margin:0 0 6px}
+.dest input{width:100%;font:600 16px/1.35 inherit;color:var(--ink);padding:11px 12px;border:1px solid #e2d5c3;
+  border-radius:10px;background:#fffdfa;-webkit-appearance:none;appearance:none}
+.dest input:focus{outline:2px solid var(--brand);outline-offset:0;border-color:var(--brand)}
+.dest input::placeholder{color:#a89c8c;font-weight:500}
+.dest-hint{font-size:11.8px;line-height:1.5;color:#7a6f60;margin:7px 0 0}
+.destline{padding:4px 0 11px;border-bottom:1px solid #f0f4f2;margin:0 0 4px}
+.destline .lab{font-size:12.5px;font-weight:800;color:var(--brand);letter-spacing:.01em}
+.destline .addr{font-size:25px;font-weight:800;line-height:1.26;letter-spacing:-.02em;margin-top:4px;overflow-wrap:anywhere}
+.destline .tr{font-size:12.5px;color:var(--ink2);margin-top:4px}
+@media (max-width:359px){.tabs button{font-size:11px}}
 </style>
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261130c">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261130c">
@@ -183,15 +213,24 @@ footer a{color:var(--brand);font-weight:600}
 <header>
   <div class="wrap">
     <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="30" height="30" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tool</div></div>
-    <h1 data-i18n="h1">Korean restaurant order &amp; allergy card</h1>
-    <p data-i18n="sub">Tap what you need. The page writes it in Korean, large enough to show across the table.</p>
+    <h1 data-i18n="h1">Korean cards to show: taxi, pharmacy, Olive Young</h1>
+    <p data-i18n="sub">Tap what you need and hold up the phone. The Korean line is large enough for the driver, the pharmacist or the counter to read from a step away.</p>
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
 </header>
 
+<div class="tabwrap">
+  <nav class="tabs wrap" id="tabs" role="tablist" aria-label="Card type">
+    <button type="button" role="tab" id="tab-food" data-tab="food" aria-selected="true" aria-controls="panel-food" data-i18n="tabFood">Food</button>
+    <button type="button" role="tab" id="tab-taxi" data-tab="taxi" aria-selected="false" aria-controls="panel-taxi" data-i18n="tabTaxi">Taxi</button>
+    <button type="button" role="tab" id="tab-pharm" data-tab="pharm" aria-selected="false" aria-controls="panel-pharm" data-i18n="tabPharm">Pharmacy</button>
+    <button type="button" role="tab" id="tab-shop" data-tab="shop" aria-selected="false" aria-controls="panel-shop" data-i18n="tabShop">Olive Young</button>
+  </nav>
+</div>
+
 <main class="wrap">
   <section class="card" aria-live="polite">
-    <div class="cardhead"><span data-i18n="cardLabel">Show this to the staff</span><span id="count"></span></div>
+    <div class="cardhead"><span data-i18n="cardLabel" id="cardLabel">Show this to the staff</span><span id="count"></span></div>
     <div class="cardbody" id="card"></div>
     <div class="cardbtns">
       <button type="button" id="btnCopy" data-i18n="copy">Copy Korean</button>
@@ -200,6 +239,60 @@ footer a{color:var(--brand);font-weight:600}
     </div>
     <p class="hint" data-i18n="hint">Copy puts the plain Korean text on your clipboard; play reads it with the phone's Korean voice. No account, nothing leaves the phone.</p>
   </section>
+
+  <div class="panel" id="panel-food" role="tabpanel" aria-labelledby="tab-food">
+  <h2><span class="n">1</span><span data-i18n="s1">What are you ordering?</span></h2>
+  <div class="grid" id="g-dish"></div>
+
+  <h2><span class="n">2</span><span data-i18n="s2">Spice and seasoning</span></h2>
+  <div class="grid" id="g-taste"></div>
+
+  <h2><span class="n">3</span><span data-i18n="s3">Leave this out</span></h2>
+  <div class="grid" id="g-avoid"></div>
+
+  <h2 class="hot"><span class="n">!</span><span data-i18n="s4">Allergy — shown first, in the largest type</span></h2>
+  <div class="grid" id="g-allergy"></div>
+  <p class="note hot" data-i18n="allergyNote">Show the screen before ordering. A written line lowers the risk of a misunderstanding, it does not remove it: a kitchen may not separate utensils, frying oil or stock. For a serious allergy, also ask at the door whether the kitchen can handle it.</p>
+
+  <h2><span class="n">4</span><span data-i18n="s5">The rest of the table</span></h2>
+  <div class="grid" id="g-extra"></div>
+
+  <p class="note" data-i18n="note">Phrases are standard restaurant Korean, the wording staff hear every day. Fares, opening hours and rules change; this card is information, not a booking or translation service.</p>
+  </div>
+
+  <div class="panel" id="panel-taxi" role="tabpanel" aria-labelledby="tab-taxi" hidden>
+  <h2><span class="n">1</span><span data-i18n="t1">Where to?</span></h2>
+  <div class="dest">
+    <label for="dest" data-i18n="destLabel">Paste the Korean address or place name</label>
+    <input id="dest" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="예: 서울 성동구 연무장길 12" data-i18n-ph="destPh">
+    <p class="dest-hint" data-i18n="destHint">Copy the Korean name from Naver Map or your booking and paste it here. The card prints it in large type, so the driver does not have to read your screen. The text stays on your phone.</p>
+  </div>
+
+  <h2><span class="n">2</span><span data-i18n="t2">Say it to the driver</span></h2>
+  <div class="grid" id="g-taxi"></div>
+
+  <p class="note" data-i18n="taxiNote">The fare runs on the meter, and a highway toll is usually paid on top of it. Most Seoul taxis take a foreign Visa or Mastercard; an older car outside the city may ask for cash. The address you paste never leaves the phone.</p>
+  </div>
+
+  <div class="panel" id="panel-pharm" role="tabpanel" aria-labelledby="tab-pharm" hidden>
+  <h2><span class="n">1</span><span data-i18n="p1">What do you need?</span></h2>
+  <div class="grid one" id="g-pharm"></div>
+
+  <h2><span class="n">2</span><span data-i18n="p2">Say this too</span></h2>
+  <div class="grid one" id="g-pharmopt"></div>
+
+  <p class="note" data-i18n="pharmNote">A Korean pharmacy sells everyday medicine without a prescription — painkillers, cold and stomach medicine, allergy tablets — and the pharmacist hands it over and explains the dose. If a symptom is strong or lasts for days, ask the pharmacist whether a clinic is the better stop.</p>
+  </div>
+
+  <div class="panel" id="panel-shop" role="tabpanel" aria-labelledby="tab-shop" hidden>
+  <h2><span class="n">1</span><span data-i18n="b1">Skin and products</span></h2>
+  <div class="grid one" id="g-beauty"></div>
+
+  <h2><span class="n">2</span><span data-i18n="b2">At the counter</span></h2>
+  <div class="grid one" id="g-beautyopt"></div>
+
+  <p class="note" data-i18n="shopNote">Olive Young is the drugstore-cosmetics chain on almost every shopping street, and the staff will walk you to the shelf. For the tax refund, show your passport at the counter before you pay — the minimum spend and the refund desk differ from store to store.</p>
+  </div>
 
   <section class="nsb" id="nextstep" aria-labelledby="nsT">
     <p class="nsb-k" data-i18n="nsK">For the rest of the day</p>
@@ -222,24 +315,6 @@ footer a{color:var(--brand);font-weight:600}
     </a>
     <p class="nsb-src"><span data-i18n="nsSrc">Sources</span>: <a href="https://www.arex.or.kr" target="_blank" rel="noopener">AREX</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1y5mhwc/" target="_blank" rel="noopener">r/koreatravel 25 Nov 2026</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1xvbfb0/" target="_blank" rel="noopener">r/koreatravel 13 Nov 2026</a></p>
   </section>
-
-  <h2><span class="n">1</span><span data-i18n="s1">What are you ordering?</span></h2>
-  <div class="grid" id="g-dish"></div>
-
-  <h2><span class="n">2</span><span data-i18n="s2">Spice and seasoning</span></h2>
-  <div class="grid" id="g-taste"></div>
-
-  <h2><span class="n">3</span><span data-i18n="s3">Leave this out</span></h2>
-  <div class="grid" id="g-avoid"></div>
-
-  <h2 class="hot"><span class="n">!</span><span data-i18n="s4">Allergy — shown first, in the largest type</span></h2>
-  <div class="grid" id="g-allergy"></div>
-  <p class="note hot" data-i18n="allergyNote">Show the screen before ordering. A written line lowers the risk of a misunderstanding, it does not remove it: a kitchen may not separate utensils, frying oil or stock. For a serious allergy, also ask at the door whether the kitchen can handle it.</p>
-
-  <h2><span class="n">4</span><span data-i18n="s5">The rest of the table</span></h2>
-  <div class="grid" id="g-extra"></div>
-
-  <p class="note" data-i18n="note">Phrases are standard restaurant Korean, the wording staff hear every day. Fares, opening hours and rules change; this card is information, not a booking or translation service.</p>
 
   <section class="exitb">
     <p class="exitb-k" data-i18n="exitK">Next step</p>
@@ -275,6 +350,10 @@ footer a{color:var(--brand);font-weight:600}
   <details>
     <summary data-i18n="faq3q">Will the staff understand it?</summary>
     <p data-i18n="faq3a">The Korean is plain and current. Staff may not speak English, so show the screen instead of reading it out, and keep the allergy lines at the top.</p>
+  </details>
+  <details>
+    <summary data-i18n="faq4q">Can I use these cards with a taxi driver and at a pharmacy?</summary>
+    <p data-i18n="faq4a">Yes. The taxi tab is written for the driver — your address in large type, stop here, the trunk, a foreign card, T-money, the highway toll — and the pharmacy tab names the symptom and the medicine in plain Korean. Point at the screen rather than reading it out; the Korean line is what the other person reads.</p>
   </details>
 
   <footer>
@@ -342,12 +421,52 @@ var P=[
 {id:"card",g:"extra",ko:"카드로 계산할게요",en:"I'll pay by card",es:"Pago con tarjeta",ja:"カードで払います",tw:"我要刷卡",cn:"我要刷卡"},
 {id:"togo",g:"extra",ko:"포장해 주세요",en:"A box to take away, please",es:"Para llevar, por favor",ja:"お持ち帰りにしてください",tw:"請幫我打包",cn:"请帮我打包"},
 {id:"two",g:"extra",ko:"두 명이요",en:"A table for two",es:"Mesa para dos",ja:"2人です",tw:"兩位",cn:"两位"},
-{id:"toilet",g:"extra",ko:"화장실 어디예요?",en:"Where is the toilet?",es:"¿Dónde está el baño?",ja:"トイレはどこですか？",tw:"廁所在哪裡？",cn:"厕所在哪里？"}
+{id:"toilet",g:"extra",ko:"화장실 어디예요?",en:"Where is the toilet?",es:"¿Dónde está el baño?",ja:"トイレはどこですか？",tw:"廁所在哪裡？",cn:"厕所在哪里？"},
+// taxi — shown to the driver
+{id:"taddr",g:"taxi",ko:"이 주소로 가 주세요",en:"To this address, please",es:"A esta dirección, por favor",ja:"この住所までお願いします",tw:"請到這個地址",cn:"请到这个地址"},
+{id:"tstop",g:"taxi",ko:"여기서 세워 주세요",en:"Stop here, please",es:"Pare aquí, por favor",ja:"ここで止めてください",tw:"請在這裡停車",cn:"请在这里停车"},
+{id:"ttrunk",g:"taxi",ko:"트렁크 좀 열어 주세요",en:"Could you open the trunk?",es:"¿Puede abrir el maletero?",ja:"トランクを開けてもらえますか",tw:"請幫我開後車廂",cn:"请帮我开后备箱"},
+{id:"tcard",g:"taxi",ko:"해외 카드(비자·마스터)로 결제되나요?",en:"Can I pay with a foreign Visa or Mastercard?",es:"¿Puedo pagar con una Visa o Mastercard extranjera?",ja:"海外のVisa・Mastercardで払えますか",tw:"可以用國外 Visa／Mastercard 付款嗎？",cn:"可以用国外 Visa／Mastercard 付款吗？"},
+{id:"ttmoney",g:"taxi",ko:"티머니(교통카드)로 결제되나요?",en:"Can I pay with a T-money card?",es:"¿Puedo pagar con tarjeta T-money?",ja:"T-money（交通カード）で払えますか",tw:"可以用 T-money 付款嗎？",cn:"可以用 T-money 付款吗？"},
+{id:"ttoll",g:"taxi",ko:"고속도로 통행료는 따로 내나요?",en:"Is the highway toll extra?",es:"¿El peaje de autopista va aparte?",ja:"高速の通行料は別ですか",tw:"高速公路通行費要另外付嗎？",cn:"高速公路通行费要另外付吗？"},
+// pharmacy — shown at the counter
+{id:"pdig",g:"pharm",ko:"속이 더부룩하고 소화가 안 됩니다. 소화제 주세요.",en:"Indigestion — a stomach medicine, please",es:"Tengo indigestión; deme un digestivo, por favor",ja:"胃がもたれて消化が悪いです。胃腸薬をください",tw:"胃脹、消化不良。請給我胃藥",cn:"胃胀、消化不良。请给我胃药"},
+{id:"pcold",g:"pharm",ko:"감기 기운이 있고 열이 납니다. 감기약과 해열진통제 주세요.",en:"I have a cold and a fever — cold medicine and a fever reliever, please",es:"Estoy resfriado y tengo fiebre; deme un antigripal y un antifebril, por favor",ja:"風邪気味で熱があります。風邪薬と解熱鎮痛剤をください",tw:"有感冒症狀、發燒。請給我感冒藥和退燒止痛藥",cn:"有感冒症状、发烧。请给我感冒药和退烧止痛药"},
+{id:"pperiod",g:"pharm",ko:"생리통이 심합니다. 진통제 주세요.",en:"Bad period pain — a painkiller, please",es:"Dolor menstrual fuerte; deme un analgésico, por favor",ja:"生理痛がひどいです。鎮痛剤をください",tw:"經痛很嚴重。請給我止痛藥",cn:"痛经很严重。请给我止痛药"},
+{id:"pallergy",g:"pharm",ko:"두드러기가 나고 가렵습니다. 알레르기약 주세요.",en:"Hives and itching — an allergy medicine, please",es:"Ronchas y picor; deme un antihistamínico, por favor",ja:"じんましんが出てかゆいです。アレルギー薬をください",tw:"起認麻疹、很癢。請給我抗過敏藥",cn:"起荨麻疹、很痒。请给我抗过敏药"},
+{id:"ppain",g:"pharm",ko:"어꺠와 허리가 뭉치고 아픕니다. 파스 주세요.",en:"Stiff, sore shoulders and back — a pain-relief patch, please",es:"Hombros y espalda cargados; deme un parche analgésico, por favor",ja:"肩と腰が張って痛いです。湿布をください",tw:"肩頸和腰痠痛。請給我貼布",cn:"肩颈和腰酸痛。请给我贴布"},
+{id:"pwound",g:"pharm",ko:"상처가 났습니다. 연고와 밴드 주세요.",en:"I have a cut — ointment and a bandage, please",es:"Me he cortado; deme una pomada y una tirita, por favor",ja:"傷をしました。軟膏とばんそうこうをください",tw:"有傷口。請給我藥膏和 OK 繃",cn:"有伤口。请给我药膏和创可贴"},
+{id:"pnotpreg",g:"pharmopt",ko:"임신 중이 아닙니다.",en:"I am not pregnant",es:"No estoy embarazada",ja:"妊娠していません",tw:"我沒有懷孕",cn:"我没有怀孕"},
+{id:"pnodrowsy",g:"pharmopt",ko:"졸리지 않는 약으로 주세요.",en:"Something that will not make me drowsy, please",es:"Algo que no dé sueño, por favor",ja:"眠くならない薬にしてください",tw:"請給我吃了不會想睡的藥",cn:"请给我吃了不会犯困的药"},
+{id:"pnores",g:"pharmopt",ko:"처방전 없이 살 수 있는 약으로 주세요.",en:"Something I can buy without a prescription, please",es:"Algo que se venda sin receta, por favor",ja:"処方せんなしで買える薬でお願いします",tw:"請給我不用處方就能買的藥",cn:"请给我不用处方就能买的药"},
+// Olive Young — shown at the counter
+{id:"bacne",g:"beauty",ko:"여드름 패치 주세요.",en:"Acne patches, please",es:"Parches para el acné, por favor",ja:"ニキビパッチをください",tw:"請給我痘痘貼",cn:"请给我痘痘贴"},
+{id:"bcica",g:"beauty",ko:"피부가 붉고 예민해졌어요. 시카(진정) 크림 추천해 주세요.",en:"My skin is red and sensitive — a cica calming cream, please",es:"Tengo la piel roja y sensible; una crema calmante de cica, por favor",ja:"肌が赤く敏感になっています。シカ（鎮静）クリームを勧めてください",tw:"皮膚泛紅、變敏感了。請推薦積雪草（舒緩）乳霜",cn:"皮肤泛红、变敏感了。请推荐积雪草（舒缓）面霜"},
+{id:"bampoule",g:"beauty",ko:"수분 앱플(세럼) 추천해 주세요. 건성 피부입니다.",en:"A hydrating ampoule or serum, please — my skin is dry",es:"Una ampolla o sérum hidratante, por favor; tengo la piel seca",ja:"保湿アンプル（セラム）を勧めてください。乾燥肌です",tw:"請推薦保濕安瓶（精華）。我是乾性肌",cn:"请推荐保湿安瓶（精华）。我是干性肌"},
+{id:"bsun",g:"beauty",ko:"백탁 없는 선크림 주세요. SPF 50이면 좋습니다.",en:"A sunscreen with no white cast, SPF 50 if you have it",es:"Un protector solar sin residuo blanco; SPF 50 si hay",ja:"白浮きしない日焼け止めをください。SPF50だと助かります",tw:"請給我不泛白的防曬。SPF50 更好",cn:"请给我不泛白的防晒。SPF50 更好"},
+{id:"bmask",g:"beauty",ko:"수분 마스크팩 주세요. 10장짜리로 주세요.",en:"Hydrating sheet masks — a pack of 10, please",es:"Mascarillas de hidratación; un pack de 10, por favor",ja:"保湿シートマスクをください。10枚入りでお願いします",tw:"請給我保濕面膜，10 片裝的",cn:"请给我保湿面膜，10 片装的"},
+{id:"btax",g:"beautyopt",ko:"세금 환급(Tax Refund) 받을 수 있나요? 여권 여기 있습니다.",en:"Can I get the tax refund? Here is my passport",es:"¿Puedo pedir la devolución de impuestos? Aquí tiene mi pasaporte",ja:"免税（タックスリファンド）はできますか。パスポートはこちらです",tw:"可以辦理退稅嗎？護照在這裡",cn:"可以办理退税吗？护照在这里"},
+{id:"btester",g:"beautyopt",ko:"테스터 써 봐도 되나요?",en:"May I try the tester?",es:"¿Puedo probar el tester?",ja:"テスターを使ってもいいですか",tw:"可以試用試用品嗎？",cn:"可以试用试用装吗？"},
+{id:"bmini",g:"beautyopt",ko:"여행용 미니 사이즈 있나요?",en:"Do you have a travel-size one?",es:"¿Tiene un tamaño de viaje?",ja:"トラベルサイズはありますか",tw:"有旅行用的小包裝嗎？",cn:"有旅行用的小包装吗？"}
 ];
 
 var T={
-en:{kicker:"Korea Travel Bible · free tool",h1:"Korean restaurant order & allergy card",
-sub:"Tap what you need. The page writes it in Korean, large enough to show across the table.",
+en:{kicker:"Korea Travel Bible · free tool",h1:"Korean cards to show: taxi, pharmacy, Olive Young",
+sub:"Tap what you need and hold up the phone. The Korean line is large enough for the driver, the pharmacist or the counter to read from a step away.",
+tabFood:"Food",tabTaxi:"Taxi",tabPharm:"Pharmacy",tabShop:"Olive Young",
+cardLabelTaxi:"Show this to the driver",cardLabelPharm:"Show this at the pharmacy counter",cardLabelShop:"Show this at the Olive Young counter",
+tabsLabel:"Card type",destCardSub:"Take me to this address",
+t1:"Where to?",t2:"Say it to the driver",p1:"What do you need?",p2:"Say this too",b1:"Skin and products",b2:"At the counter",
+destLabel:"Paste the Korean address or place name",destPh:"서울 성동구 연무장길 12",
+destHint:"Copy the Korean name from Naver Map or your booking and paste it here. The card prints it in large type, so the driver does not have to lean in to read your screen. The text stays on your phone.",
+emptyTaxi:"Nothing picked yet. Paste an address above, or tap what you want to say.",
+emptyPharm:"Nothing picked yet. Tap the symptom that matches.",
+emptyShop:"Nothing picked yet. Tap what you are looking for.",
+taxiNote:"The fare runs on the meter, and a highway toll is usually paid on top of it. Most Seoul taxis take a foreign Visa or Mastercard; an older car outside the city may ask for cash. The address you paste never leaves the phone.",
+pharmNote:"A Korean pharmacy sells everyday medicine without a prescription — painkillers, cold and stomach medicine, allergy tablets — and the pharmacist hands it over and explains the dose. If a symptom is strong or lasts for days, ask the pharmacist whether a clinic is the better stop.",
+shopNote:"Olive Young is the drugstore-cosmetics chain on almost every shopping street, and the staff will walk you to the shelf. For the tax refund, show your passport at the counter before you pay — the minimum spend and the refund desk differ from store to store.",
+faq4q:"Can I use these cards with a taxi driver and at a pharmacy?",
+faq4a:"Yes. The taxi tab is written for the driver — your address in large type, stop here, the trunk, a foreign card, T-money, the highway toll — and the pharmacy tab names the symptom and the medicine in plain Korean. Point at the screen rather than reading it out; the Korean line is what the other person reads.",
 cardLabel:"Show this to the staff",copy:"Copy Korean",speak:"Play Korean",clear:"Clear",
 hint:"Copy puts the plain Korean text on your clipboard; play reads it with the phone's Korean voice. No account, nothing leaves the phone.",
 s1:"What are you ordering?",s2:"Spice and seasoning",s3:"Leave this out",s4:"Allergy — shown first, in the largest type",s5:"The rest of the table",
@@ -381,8 +500,22 @@ nsSrc:"Sources",
 langLabel:"Interface language",
 legal:"Korea Travel Bible · independent page, not affiliated with any restaurant, operator or government body. Ads are served by Google AdSense (turn personalised ads off at adssettings.google.com). Google Analytics 4 counts visits anonymously; no other third-party scripts. Phrases checked 2026-11-28.",
 picked:"picked",picked1:"picked",pickedN:"picked",countLabel:"lines"},
-es:{kicker:"Korea Travel Bible · herramienta gratis",h1:"Tarjeta coreana para pedir y para alergias",
-sub:"Toca lo que necesitas. La página lo escribe en coreano, en letra grande para enseñarlo desde el otro lado de la mesa.",
+es:{kicker:"Korea Travel Bible · herramienta gratis",h1:"Tarjetas para enseñar en coreano: taxi, farmacia, Olive Young",
+sub:"Toca lo que necesitas y enseña el teléfono. El coreano sale en grande para que lo lea el taxista, el farmacéutico o el mostrador.",
+tabFood:"Comida",tabTaxi:"Taxi",tabPharm:"Farmacia",tabShop:"Olive Young",
+cardLabelTaxi:"Enseña esto al taxista",cardLabelPharm:"Enseña esto en la farmacia",cardLabelShop:"Enseña esto en el mostrador de Olive Young",
+tabsLabel:"Tipo de tarjeta",destCardSub:"Lléveme a esta dirección",
+t1:"¿A dónde vamos?",t2:"Díselo al taxista",p1:"¿Qué necesitas?",p2:"Di esto también",b1:"Piel y productos",b2:"En el mostrador",
+destLabel:"Pega la dirección o el nombre en coreano",destPh:"서울 성동구 연무장길 12",
+destHint:"Copia el nombre en coreano de Naver Map o de tu reserva y pégalo aquí: la tarjeta lo muestra en letra grande, así el taxista no tiene que acercarse a tu pantalla. El texto se queda en tu teléfono.",
+emptyTaxi:"Nada elegido. Pega una dirección arriba o toca lo que quieres decir.",
+emptyPharm:"Nada elegido. Toca el síntoma que corresponde.",
+emptyShop:"Nada elegido. Toca lo que buscas.",
+taxiNote:"La tarifa va por taxímetro y el peaje de autopista se paga aparte. Casi todos los taxis de Seúl aceptan Visa o Mastercard extranjeras; un coche antiguo fuera de la ciudad puede pedir efectivo. La dirección que pegas no sale del teléfono.",
+pharmNote:"En una farmacia coreana se compra sin receta lo de cada día — analgésicos, medicamentos para el resfriado y el estómago, antihistamínicos — y el farmacéutico te lo entrega y explica la dosis. Si el síntoma es fuerte o dura días, pregúntale si conviene ir a una clínica.",
+shopNote:"Olive Young es la cadena de cosmética y droguería de casi todas las calles comerciales; el personal te lleva al estante. Para la devolución de impuestos, enseña el pasaporte en el mostrador antes de pagar: el mínimo de compra y el punto de devolución cambian según la tienda.",
+faq4q:"¿Sirven estas tarjetas con un taxista y en una farmacia?",
+faq4a:"Sí. La pestaña de taxi está escrita para el conductor —dirección en grande, pare aquí, maletero, tarjeta extranjera, T-money, peaje— y la de farmacia nombra el síntoma y el medicamento en coreano llano. Señala la pantalla en vez de leerla: lo que la otra persona lee es el coreano.",
 cardLabel:"Enseña esto al personal",copy:"Copiar en coreano",speak:"Leer en voz alta",clear:"Borrar",
 hint:"Copiar deja el texto coreano en el portapapeles; leer lo pronuncia con la voz coreana del teléfono. Sin cuenta y nada sale del teléfono.",
 s1:"¿Qué vas a pedir?",s2:"Picante y condimento",s3:"Quita esto",s4:"Alergia: va primero y en la letra más grande",s5:"Lo demás de la mesa",
@@ -416,8 +549,22 @@ nsSrc:"Fuentes",
 langLabel:"Idioma de la interfaz",
 legal:"Korea Travel Bible · página independiente, sin relación con ningún restaurante, operador ni organismo público. Los anuncios los sirve Google AdSense (puedes desactivarlos en adssettings.google.com). Google Analytics 4 cuenta las visitas de forma anónima; no hay otros scripts de terceros. Frases revisadas el 2026-11-28.",
 picked:"elegidas",picked1:"elegida",pickedN:"elegidas",countLabel:"líneas"},
-ja:{kicker:"Korea Travel Bible · 無料ツール",h1:"韓国レストラン 注文・アレルギーカード",
-sub:"必要なものをタップすると、テーブル越しに見せられる大きさで韓国語が出ます。",
+ja:{kicker:"Korea Travel Bible · 無料ツール",h1:"見せる韓国語カード：タクシー・薬局・オリーブヤング",
+sub:"必要なものをタップして画面を見せるだけ。運転手・薬剤師・レジが1歩離れても読める大きさで韓国語が出ます。",
+tabFood:"食事",tabTaxi:"タクシー",tabPharm:"薬局",tabShop:"オリヤン",
+cardLabelTaxi:"運転手に見せてください",cardLabelPharm:"薬局のカウンターで見せてください",cardLabelShop:"オリーブヤングのレジで見せてください",
+tabsLabel:"カードの種類",destCardSub:"この住所までお願いします",
+t1:"どこまで行きますか",t2:"運転手に伝える",p1:"何が必要ですか",p2:"これも伝える",b1:"肌・商品",b2:"レジで",
+destLabel:"韓国語の住所・店名を貼り付け",destPh:"서울 성동구 연무장길 12",
+destHint:"Naver Map や予約画面の韓国語の名前をコピーしてここに貼ると、カードに大きく出ます。運転手があなたの画面を覗き込まなくて済みます。入力した文字は端末の外に出ません。",
+emptyTaxi:"まだ何も選ばれていません。上に住所を貼るか、伝えたい項目をタップしてください。",
+emptyPharm:"まだ何も選ばれていません。当てはまる症状をタップしてください。",
+emptyShop:"まだ何も選ばれていません。探しているものをタップしてください。",
+taxiNote:"料金はメーター制で、高速の通行料は通常メーターとは別に払います。ソウルのタクシーは海外のVisa・Mastercardが使えることがほとんどですが、地方の古い車は現金を言われることがあります。貼り付けた住所は端末の外に出ません。",
+pharmNote:"韓国の薬局では、鎮痛剤・風邪薬・胃腸薬・アレルギー薬などの日常薬が処方せんなしで買えます。薬剤師が渡して飲み方を説明してくれます。症状が強い・長引くときは、病院に行くべきか薬剤師に聞いてください。",
+shopNote:"オリーブヤングは繁華街にほぼ必ずあるドラッグストア系コスメ店で、店員が棚まで案内してくれます。免税（タックスリファンド）は支払い前にレジでパスポートを見せてください。最低購入額と手続きは店舗によって違います。",
+faq4q:"タクシーや薬局でもこのカードは使えますか。",
+faq4a:"はい。タクシーのタブは運転手向け（住所を大きく・ここで停車・トランク・海外カード・T-money・通行料）、薬局のタブは症状と薬を平易な韓国語で書いています。読み上げずに画面を指してください。相手が読むのは韓国語の行です。",
 cardLabel:"店員に見せてください",copy:"コピー",speak:"読み上げ",clear:"消す",
 hint:"コピーで韓国語のテキストがクリップボードに入ります。読み上げは端末の韓国語音声を使います。アカウント不要で、作った文は端末の外に出ません。",
 s1:"何を注文しますか",s2:"辛さ・味付け",s3:"これを抜いてください",s4:"アレルギー（先頭・最大文字）",s5:"そのほか",
@@ -451,8 +598,22 @@ nsSrc:"出典",
 langLabel:"表示言語",
 legal:"Korea Travel Bible · 独立したページで、どの飲食店・事業者・公的機関とも関係ありません。広告は Google AdSense が配信します（パーソナライズは adssettings.google.com で解除できます）。訪問数は Google Analytics 4 が匿名で集計します（他の外部スクリプトはありません）。文言確認日 2026-11-28。",
 picked:"件選択",picked1:"件選択",pickedN:"件選択",countLabel:"行"},
-tw:{kicker:"Korea Travel Bible · 免費工具",h1:"韓國餐廳點餐・過敏卡",
-sub:"點選你需要的，頁面會用大字寫出韓文，隔著桌子也能給店員看。",
+tw:{kicker:"Korea Travel Bible · 免費工具",h1:"給韓國人看的韓語卡：計程車、藥局、Olive Young",
+sub:"點選需要的項目，把手機給對方看。韓文字大到司機、藥師、店員站一步外也讀得到。",
+tabFood:"餐點",tabTaxi:"計程車",tabPharm:"藥局",tabShop:"Olive Young",
+cardLabelTaxi:"給計程車司機看",cardLabelPharm:"在藥局櫃檯給藥師看",cardLabelShop:"在 Olive Young 櫃檯給店員看",
+tabsLabel:"卡片種類",destCardSub:"請到這個地址",
+t1:"要去哪裡",t2:"跟司機說",p1:"需要什麼",p2:"也一起說",b1:"肌膚·商品",b2:"結帳時",
+destLabel:"貼上韓文地址或店名",destPh:"서울 성동구 연무장길 12",
+destHint:"從 Naver Map 或訂房畫面複製韓文名稱貼在這裡，卡片就會用大字顯示，司機不必湊近看你的螢幕。輸入的文字不會離開手機。",
+emptyTaxi:"還沒選任何項目。在上面貼上地址，或點選要說的話。",
+emptyPharm:"還沒選任何項目。點選符合的症狀。",
+emptyShop:"還沒選任何項目。點選你在找的東西。",
+taxiNote:"車資按跳表計算，高速公路通行費通常另付。首爾的計程車大多可刷國外 Visa／Mastercard，郊區較舊的車可能只收現金。貼上的地址不會離開手機。",
+pharmNote:"韓國藥局可直接買到日常成藥——止痛藥、感冒藥、腸胃藥、抗過敏藥，藥師會拿給你並說明用法。症狀嚴重或持續，請問藥師是否該去醫院。",
+shopNote:"Olive Young 是幾乎每條商圈街都有的藥妝連鎖，店員會帶你到貨架。退稅請在結帳前於櫃檯出示護照；最低消費金額與退稅方式依門市而異。",
+faq4q:"這些卡可以給計程車司機、也可以在藥局用嗎？",
+faq4a:"可以。計程車分頁是寫給司機看的（地址大字、在這裡停車、後車廂、國外卡、T-money、通行費），藥局分頁用平實的韓文寫出症狀和藥品。請直接指螢幕，對方讀的是韓文那行。",
 cardLabel:"給店員看這張",copy:"複製韓文",speak:"唸出韓文",clear:"清除",
 hint:"複製會把韓文放到剪貼簿；唸出使用手機的韓文語音。不需帳號，資料不會離開手機。",
 s1:"要點什麼",s2:"辣度與調味",s3:"這些不要",s4:"過敏（排在最前、字最大）",s5:"其他",
@@ -486,8 +647,22 @@ nsSrc:"出處",
 langLabel:"介面語言",
 legal:"Korea Travel Bible · 獨立頁面，與任何餐廳、業者或政府機關無關。廣告由 Google AdSense 投放（個人化廣告可在 adssettings.google.com 關閉）。Google Analytics 4 以匿名方式統計瀏覽次數；沒有其他外部腳本。用語確認日 2026-11-28。",
 picked:"已選",picked1:"已選",pickedN:"已選",countLabel:"行"},
-cn:{kicker:"Korea Travel Bible · 免费工具",h1:"韩国餐厅点餐·过敏卡",
-sub:"点选你需要的，页面会用大字写出韩文，隔着桌子也能给店员看。",
+cn:{kicker:"Korea Travel Bible · 免费工具",h1:"给韩国人看的韩语卡：出租车、药局、Olive Young",
+sub:"点选需要的项，把手机给对方看。韩文字大到司机、药师、店员站一步外也能读到。",
+tabFood:"餐点",tabTaxi:"出租车",tabPharm:"药局",tabShop:"Olive Young",
+cardLabelTaxi:"给出租车司机看",cardLabelPharm:"在药局柜台给药师看",cardLabelShop:"在 Olive Young 柜台给店员看",
+tabsLabel:"卡片类型",destCardSub:"请到这个地址",
+t1:"要去哪里",t2:"跟司机说",p1:"需要什么",p2:"也一起说",b1:"肌肤·商品",b2:"结账时",
+destLabel:"粘贴韩文地址或店名",destPh:"서울 성동구 연무장길 12",
+destHint:"从 Naver Map 或订单页面复制韩文名称粘贴到这里，卡片就会用大字显示，司机不必凑近看你的屏幕。输入的文字不会离开手机。",
+emptyTaxi:"还没选任何项目。在上面粘贴地址，或点选要说的话。",
+emptyPharm:"还没选任何项目。点选符合的症状。",
+emptyShop:"还没选任何项目。点选你在找的东西。",
+taxiNote:"车费按计价器计算，高速公路通行费通常另付。首尔的出租车大多可刷国外 Visa／Mastercard，郊区较旧的车可能只收现金。粘贴的地址不会离开手机。",
+pharmNote:"韩国药局可直接买到日常成药——止痛药、感冒药、肠胃药、抗过敏药，药师会拿给你并说明用法。症状严重或持续，请问药师是否该去医院。",
+shopNote:"Olive Young 是几乎每条商圈街都有的药妆连锁，店员会带你去货架。退税请在结账前在柜台出示护照；最低消费金额和退税方式因门店而异。",
+faq4q:"这些卡可以给出租车司机、也可以在药局用吗？",
+faq4a:"可以。出租车分页是写给司机看的（地址大字、在这里停车、后备箱、国外卡、T-money、通行费），药局分页用平实的韩文写出症状和药品。请直接指屏幕，对方读的是韩文那行。",
 cardLabel:"给店员看这张",copy:"复制韩文",speak:"朗读韩文",clear:"清除",
 hint:"复制会把韩文放进剪贴板；朗读使用手机里的韩文语音。无需账号，数据不会离开手机。",
 s1:"要点什么",s2:"辣度与调味",s3:"这些不要",s4:"过敏（排在最前、字最大）",s5:"其他",
@@ -524,8 +699,14 @@ picked:"已选",picked1:"已选",pickedN:"已选",countLabel:"行"}
 };
 
 var LANGS=[["en","EN"],["es","ES"],["ja","日本語"],["tw","繁中"],["cn","简体"]];
-var ORDER=["allergy","avoid","taste","dish","extra"];
-var lang="en";
+var TABS=["food","taxi","pharm","shop"];
+var GROUPS={dish:"g-dish",taste:"g-taste",avoid:"g-avoid",allergy:"g-allergy",extra:"g-extra",
+taxi:"g-taxi",pharm:"g-pharm",pharmopt:"g-pharmopt",beauty:"g-beauty",beautyopt:"g-beautyopt"};
+var ORDER={food:["allergy","avoid","taste","dish","extra"],taxi:["taxi"],pharm:["pharm","pharmopt"],shop:["beauty","beautyopt"]};
+var TAB_OF={dish:"food",taste:"food",avoid:"food",allergy:"food",extra:"food",taxi:"taxi",pharm:"pharm",pharmopt:"pharm",beauty:"shop",beautyopt:"shop"};
+var TAB_CARD={food:"cardLabel",taxi:"cardLabelTaxi",pharm:"cardLabelPharm",shop:"cardLabelShop"};
+var TAB_EMPTY={food:"empty",taxi:"emptyTaxi",pharm:"emptyPharm",shop:"emptyShop"};
+var lang="en",tab="food",destSent=false;
 try{var q=(location.search.match(/[?&]lang=(en|es|ja|tw|cn)\b/)||[])[1];
 if(q){lang=q;}else{var n=(navigator.language||"en").toLowerCase();
 if(n.indexOf("es")===0)lang="es";else if(n.indexOf("ja")===0)lang="ja";
@@ -534,39 +715,51 @@ else if(n.indexOf("zh")===0)lang=(n.indexOf("hant")>-1||n.indexOf("tw")>-1||n.in
 var sel={};
 var cardEl=document.getElementById("card");
 var countEl=document.getElementById("count");
+var cardLabelEl=document.getElementById("cardLabel");
+var tabsEl=document.getElementById("tabs");
+var destEl=document.getElementById("dest");
 var btnCopy=document.getElementById("btnCopy");
 var btnSpeak=document.getElementById("btnSpeak");
 var btnClear=document.getElementById("btnClear");
+
+function ga(name,params){
+  try{
+    if(!window.gtag)return;
+    var d={page_path:location.pathname,lang:lang,tool:"order-card"};
+    for(var k in params){if(params.hasOwnProperty(k))d[k]=params[k];}
+    gtag("event",name,d);
+  }catch(e){}
+}
 
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
 
 function t(k){return (T[lang]&&T[lang][k])||T.en[k]||"";}
 
 var META={
-en:{title:"Korean Restaurant Order & Allergy Card — Free, No Login (2026)",
-desc:"A free one-screen Korean order card for restaurants: tap the dishes, spice level, no-pork, no-seafood or allergy lines and show the Korean text, copy it or play it aloud. Works on a phone, no account, no app.",
-ogTitle:"Korean Restaurant Order & Allergy Card — free web tool",
-ogDesc:"Tap what you need, show the Korean line: dishes, spice level, no pork, no seafood, allergies, the bill. Free, no login, works on a phone.",
+en:{title:"Korean Cards to Show: Taxi, Pharmacy & Olive Young — Free (2026)",
+desc:"Free cards to show in Korea: taxi lines for the driver, pharmacy lines by symptom, Olive Young and tax-refund lines, plus the restaurant order and allergy card. Korean in large type, no account.",
+ogTitle:"Korean cards to show: taxi, pharmacy, Olive Young — free web tool",
+ogDesc:"Tap what you need and show the Korean line: your address to the taxi driver, a symptom at the pharmacy, a product at Olive Young, or a dish and an allergy at a restaurant.",
 locale:"en_US"},
-es:{title:"Tarjeta coreana para pedir y para alergias — gratis, sin registro (2026)",
-desc:"Tarjeta coreana de una pantalla para restaurantes: marca los platos, el picante, sin cerdo, sin marisco o las alergias y enseña el texto en coreano, cópialo o léelo en voz alta. Funciona en el móvil, sin cuenta y sin app.",
-ogTitle:"Tarjeta coreana para pedir y para alergias — herramienta gratis",
-ogDesc:"Marca lo que necesitas y enseña la frase en coreano: platos, picante, sin cerdo, sin marisco, alergias y la cuenta. Gratis, sin registro, en el móvil.",
+es:{title:"Tarjetas para enseñar en Corea: taxi, farmacia y Olive Young — gratis (2026)",
+desc:"Tarjetas gratis para enseñar en Corea: taxi para el conductor, farmacia por síntoma, Olive Young y la devolución de impuestos, más la tarjeta de pedir y alergias. Coreano en letra grande, sin cuenta.",
+ogTitle:"Tarjetas para enseñar en Corea: taxi, farmacia, Olive Young — gratis",
+ogDesc:"Toca lo que necesitas y enseña la frase en coreano: la dirección al taxista, un síntoma en la farmacia, un producto en Olive Young o un plato y una alergia en el restaurante.",
 locale:"es_ES"},
-ja:{title:"韓国レストラン 注文・アレルギーカード｜無料・ログイン不要（2026）",
-desc:"韓国レストランで使う無料の1画面注文カード。料理・辛さ・豚肉なし・魚介なし・アレルギーの行をタップすると、韓国語の文が大きく出ます。コピーも読み上げもでき、スマホで動き、アカウントもアプリも要りません。",
-ogTitle:"韓国レストラン 注文・アレルギーカード｜無料ツール",
-ogDesc:"必要なものをタップして韓国語の行を見せるだけ：料理・辛さ・豚肉なし・魚介なし・アレルギー・会計。無料、ログイン不要、スマホで動きます。",
+ja:{title:"韓国で見せるカード：タクシー・薬局・オリーブヤング｜無料（2026）",
+desc:"韓国で見せる無料カード。タクシー（住所・停車・トランク・カード・通行料）、症状別の薬局、オリーブヤングと免税、レストランの注文・アレルギーも。韓国語を大きく表示、アカウント不要。",
+ogTitle:"韓国で見せるカード：タクシー・薬局・オリーブヤング｜無料ツール",
+ogDesc:"必要なものをタップして韓国語の行を見せるだけ：運転手への住所、薬局での症状、オリーブヤングの商品、レストランの料理とアレルギー。無料、スマホで動きます。",
 locale:"ja_JP"},
-tw:{title:"韓國餐廳點餐・過敏卡 — 免費、免登入（2026）",
-desc:"韓國餐廳用的免費單頁點餐卡：點選餐點、辣度、不要豬肉、不要海鮮或過敏句，就會出現大字韓文，可複製也可唸出。手機可用，不需帳號，不用安裝。",
-ogTitle:"韓國餐廳點餐・過敏卡 — 免費工具",
-ogDesc:"點選需要的項目，直接把韓文那行給店員看：餐點、辣度、不要豬肉、不要海鮮、過敏、結帳。免費、免登入，手機可用。",
+tw:{title:"在韓國給對方看的韓語卡：計程車、藥局、Olive Young — 免費（2026）",
+desc:"在韓國給對方看的免費卡片：計程車（地址・停車・後車廂・刷卡・通行費）、依症狀的藥局、Olive Young 與退稅，還有餐廳點餐與過敏卡。大字韓文、免帳號。",
+ogTitle:"在韓國給對方看的韓語卡：計程車、藥局、Olive Young — 免費工具",
+ogDesc:"點選需要的項目，直接把韓文那行給對方看：給司機的地址、藥局的症狀、Olive Young 的商品、餐廳的餐點與過敏。",
 locale:"zh_TW"},
-cn:{title:"韩国餐厅点餐・过敏卡 — 免费、无需登录（2026）",
-desc:"韩国餐厅用的免费单页点餐卡：点选菜品、辣度、不要猪肉、不要海鲜或过敏句，就能看到大字韩文，可复制也可朗读。手机可用，无需账号，不用安装。",
-ogTitle:"韩国餐厅点餐・过敏卡 — 免费工具",
-ogDesc:"点选需要的项，直接把韩文那行给店员看：菜品、辣度、不要猪肉、不要海鲜、过敏、结账。免费，无需登录，手机可用。",
+cn:{title:"在韩国给对方看的韩语卡：出租车、药局、Olive Young — 免费（2026）",
+desc:"在韩国给对方看的免费卡片：出租车（地址・停车・后备箱・刷卡・通行费）、按症状的药局、Olive Young 与退税，还有餐厅点餐与过敏卡。大字韩文、免账号。",
+ogTitle:"在韩国给对方看的韩语卡：出租车、药局、Olive Young — 免费工具",
+ogDesc:"点选需要的项，直接把韩文那行给对方看：给司机的地址、药局的症状、Olive Young 的商品、餐厅的餐点与过敏。",
 locale:"zh_CN"}};
 
 function applyMeta(){
@@ -589,11 +782,45 @@ function paintI18n(){
     var k=els[i].getAttribute("data-i18n");
     if(T[lang]&&T[lang][k]!=null)els[i].textContent=T[lang][k];
   }
+  var qs=document.querySelectorAll("[data-i18n-ph]");
+  for(var q2=0;q2<qs.length;q2++){
+    var pk=qs[q2].getAttribute("data-i18n-ph");
+    if(T[lang]&&T[lang][pk]!=null)qs[q2].setAttribute("placeholder",T[lang][pk]);
+  }
   btnCopy.textContent=t("copy");btnSpeak.textContent=t("speak");btnClear.textContent=t("clear");
   var lb=document.getElementById("langs");if(lb)lb.setAttribute("aria-label",t("langLabel"));
   var labs=document.getElementById("langs").children;
   for(var j=0;j<labs.length;j++)labs[j].setAttribute("aria-pressed",labs[j].getAttribute("data-l")===lang?"true":"false");
+  syncTabs();
   exitLinks();
+}
+
+function syncTabs(){
+  if(!tabsEl)return;
+  tabsEl.setAttribute("aria-label",t("tabsLabel"));
+  var bs=tabsEl.children;
+  for(var i=0;i<bs.length;i++){
+    var on=bs[i].getAttribute("data-tab")===tab;
+    bs[i].setAttribute("aria-selected",on?"true":"false");
+    bs[i].setAttribute("tabindex",on?"0":"-1");
+  }
+  for(var j=0;j<TABS.length;j++){
+    var pn=document.getElementById("panel-"+TABS[j]);
+    if(!pn)continue;
+    if(TABS[j]===tab)pn.removeAttribute("hidden");else pn.setAttribute("hidden","");
+  }
+  if(cardLabelEl)cardLabelEl.textContent=t(TAB_CARD[tab]);
+}
+
+function setTab(id,opts){
+  if(TABS.indexOf(id)<0)id="food";
+  if(id!==tab)ga("order_card_tab",{tab:id});
+  tab=id;
+  syncTabs();
+  render();
+  if(opts&&opts.hash&&location.hash!=="#"+id){
+    try{history.replaceState(null,"",location.pathname+location.search+"#"+id);}catch(e){location.hash=id;}
+  }
 }
 
 var FREE_PAGER={en:"/free/en-1pager.pdf",es:"/es/korea-es-army-1pager.pdf",ja:"/free/ja-1pager.pdf",tw:"/free/tw-1pager.pdf",cn:"/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf"};
@@ -608,8 +835,9 @@ function exitLinks(){
 }
 
 function buildChips(){
-  var groups={dish:"g-dish",taste:"g-taste",avoid:"g-avoid",allergy:"g-allergy",extra:"g-extra"};
   P.forEach(function(p){
+    var host=document.getElementById(GROUPS[p.g]);
+    if(!host)return;
     var b=document.createElement("button");
     b.type="button";b.className="chip"+(p.g==="allergy"?" alert":"");
     b.setAttribute("aria-pressed","false");
@@ -618,42 +846,52 @@ function buildChips(){
     b.addEventListener("click",function(){
       if(sel[p.id]){delete sel[p.id];b.setAttribute("aria-pressed","false");}
       else{sel[p.id]=true;b.setAttribute("aria-pressed","true");}
+      ga("order_card_select",{item_id:p.id,group:p.g,tab:TAB_OF[p.g],picked:!!sel[p.id]});
       render();
     });
-    document.getElementById(groups[p.g]).appendChild(b);
+    host.appendChild(b);
   });
 }
 
 function byId(id){for(var i=0;i<P.length;i++){if(P[i].id===id)return P[i];}return null;}
 
 function selectedList(){
-  var out=[];
-  ORDER.forEach(function(g){
+  var out=[],gs=ORDER[tab]||[];
+  gs.forEach(function(g){
     P.forEach(function(p){if(p.g===g&&sel[p.id])out.push(p);});
   });
   return out;
 }
 
+function destText(){return (tab==="taxi"&&destEl)?destEl.value.trim():"";}
+
 function render(){
-  var list=selectedList();
-  if(!list.length){
-    cardEl.innerHTML='<p class="empty">'+esc(t("empty"))+"</p>";
+  var list=selectedList(),dt=destText(),n=list.length+(dt?1:0);
+  if(!n){
+    cardEl.innerHTML='<p class="empty">'+esc(t(TAB_EMPTY[tab]))+"</p>";
     countEl.textContent="";
     btnCopy.disabled=true;btnSpeak.disabled=true;btnClear.disabled=true;
     return;
   }
   var html="";
+  if(dt){
+    html+='<div class="destline"><div class="lab">이 주소로 가 주세요</div><div class="addr">'+esc(dt)+
+    '</div><div class="tr">'+esc(t("destCardSub"))+"</div></div>";
+  }
   list.forEach(function(p){
     html+='<div class="line'+(p.g==="allergy"?" hot":"")+'"><div class="ko">'+esc(p.ko)+
     '</div><div class="tr">'+esc(p[lang]||p.en)+"</div></div>";
   });
   cardEl.innerHTML=html;
-  countEl.textContent=list.length+" "+t(list.length===1?"picked1":"pickedN");
+  countEl.textContent=n+" "+t(n===1?"picked1":"pickedN");
   btnCopy.disabled=false;btnSpeak.disabled=false;btnClear.disabled=false;
 }
 
 function plainText(){
-  return selectedList().map(function(p){return p.ko;}).join("\n");
+  var out=[],dt=destText();
+  if(dt)out.push("이 주소로 가 주세요\n"+dt);
+  selectedList().forEach(function(p){out.push(p.ko);});
+  return out.join("\n");
 }
 
 function flash(btn,msg){
@@ -701,10 +939,37 @@ function speak(){
 btnCopy.addEventListener("click",function(){copyText(plainText());});
 btnSpeak.addEventListener("click",function(){speak();});
 btnClear.addEventListener("click",function(){
-  sel={};var cs=document.querySelectorAll(".chip");
+  selectedList().forEach(function(p){delete sel[p.id];});
+  var cs=document.querySelectorAll("#panel-"+tab+" .chip");
   for(var i=0;i<cs.length;i++)cs[i].setAttribute("aria-pressed","false");
+  if(tab==="taxi"&&destEl)destEl.value="";
   render();
 });
+
+if(destEl){
+  destEl.addEventListener("input",function(){
+    if(!destSent&&destEl.value.trim()){destSent=true;ga("order_card_dest",{has_dest:true});}
+    render();
+  });
+}
+
+(function(){
+  if(!tabsEl)return;
+  var bs=tabsEl.children;
+  for(var i=0;i<bs.length;i++){
+    (function(b){
+      b.addEventListener("click",function(){setTab(b.getAttribute("data-tab"),{hash:true});});
+      b.addEventListener("keydown",function(ev){
+        var d=ev.key==="ArrowRight"?1:(ev.key==="ArrowLeft"?-1:0);
+        if(!d)return;
+        ev.preventDefault();
+        var j=(TABS.indexOf(tab)+d+TABS.length)%TABS.length;
+        setTab(TABS[j],{hash:true});
+        tabsEl.children[j].focus();
+      });
+    })(bs[i]);
+  }
+})();
 
 (function(){
   var box=document.getElementById("langs");
@@ -726,7 +991,15 @@ btnClear.addEventListener("click",function(){
 
 paintI18n();
 buildChips();
-render();
+(function(){
+  var hp=(location.hash||"").replace("#","");
+  var qp=(location.search.match(/[?&]tab=(food|taxi|pharm|shop)\b/)||[])[1];
+  setTab(TABS.indexOf(hp)>-1?hp:(qp||"food"));
+})();
+window.addEventListener("hashchange",function(){
+  var h=(location.hash||"").replace("#","");
+  if(TABS.indexOf(h)>-1&&h!==tab)setTab(h);
+});
 })();
 </script>
 <script src="/assets/ktb-pdf-track.js?v=20261206b" defer></script>
