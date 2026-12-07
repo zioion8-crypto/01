@@ -909,6 +909,14 @@
       });
     }
 
+    /* with a date chosen, the shut places come first: the line under the filter then
+       counts exactly what the reader sees at the top of the list */
+    if (st.day) {
+      rows = rows.map(function (s, i) { return { s: s, i: i, shut: closureOf(s, st.day) ? 0 : 1 }; })
+        .sort(function (a, b) { return a.shut - b.shut || a.i - b.i; })
+        .map(function (x) { return x.s; });
+    }
+
     el.count.innerHTML = T(rows.length === 1 ? 'nb.countOne' : 'nb.count', { n: rows.length }) +
       (rows.length !== st.all.length ? T('nb.countOf', { t: st.all.length }) : '');
 
@@ -923,7 +931,7 @@
       else {
         el.daySum.hidden = false;
         var hol = holidayOf(st.day);
-        el.daySum.innerHTML = T(shut ? 'nb.daySum' : 'nb.daySumNone', { d: H.esc(fmtDay(st.day)), n: shut }) +
+        el.daySum.innerHTML = T(shut ? (shut === 1 ? 'nb.daySumOne' : 'nb.daySum') : 'nb.daySumNone', { d: H.esc(fmtDay(st.day)), n: shut }) +
           (hol ? ' <span class="day-hol">' + H.esc(T('nb.dayHol', { h: holidayName(hol) })) + '</span>' : '');
       }
     }
