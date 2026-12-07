@@ -13,8 +13,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>Korean Cards to Show: Taxi, Pharmacy &amp; Olive Young — Free (2026)</title>
-<meta name="description" content="Free cards to show in Korea: taxi lines for the driver, pharmacy lines by symptom, Olive Young and tax-refund lines, plus the restaurant order and allergy card. Korean in large type, no account.">
+<title>Korean Cards to Show: Taxi, Bus, Pharmacy &amp; Olive Young — Free (2026)</title>
+<meta name="description" content="Free cards to show in Korea: taxi lines for the driver, bus lines — does this bus go to Seoul Station, tell me when to get off — and the T-money top-up line for the counter, plus pharmacy lines by symptom, Olive Young and the restaurant order card. Korean in large type, no account.">
 <!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
@@ -24,8 +24,8 @@
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/order-card/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/order-card/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/order-card/">
-<meta property="og:title" content="Korean cards to show: taxi, pharmacy, Olive Young — free web tool">
-<meta property="og:description" content="Tap what you need and show the Korean line: your address to the taxi driver, a symptom at the pharmacy, a product at Olive Young, or the dish, spice level and allergy at a restaurant.">
+<meta property="og:title" content="Korean cards to show: taxi, bus, pharmacy, Olive Young — free web tool">
+<meta property="og:description" content="Tap what you need and show the Korean line: your address to the taxi driver, your stop to the bus driver, a top-up request at the counter, a symptom at the pharmacy, a product at Olive Young, or a dish and an allergy at a restaurant.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/tools/order-card/">
 <meta property="og:locale" content="en_US">
@@ -36,9 +36,9 @@
   "@graph": [
     {
       "@type": "WebApplication",
-      "name": "Korean Cards to Show — Taxi, Pharmacy, Olive Young, Restaurant Order",
+      "name": "Korean Cards to Show — Taxi, Bus, Pharmacy, Olive Young, Restaurant Order",
       "url": "https://koreatravelbible.com/tools/order-card/",
-      "description": "Client-side cards a visitor holds up in Korea. Four tabs: restaurant order and allergy lines, taxi lines for the driver (destination, stop here, trunk, foreign card, T-money, tolls), pharmacy lines by symptom, and Olive Young product and tax-refund lines. The page prints the Korean sentence in large type, copies it to the clipboard and can read it aloud with the device voice. English, Spanish, Japanese, Traditional and Simplified Chinese interface.",
+      "description": "Client-side cards a visitor holds up in Korea. Five tabs: restaurant order and allergy lines, taxi lines for the driver (destination, stop here, trunk, foreign card, T-money, tolls), bus lines (does this bus go to Seoul Station — tell me when to get off) with the T-money top-up request for a convenience-store or station counter, pharmacy lines by symptom, and Olive Young product and tax-refund lines. The page prints the Korean sentence in large type, copies it to the clipboard and can read it aloud with the device voice. English, Spanish, Japanese, Traditional and Simplified Chinese interface.",
       "applicationCategory": "TravelApplication",
       "operatingSystem": "Any (web browser)",
       "inLanguage": ["en", "es", "ja", "zh-Hant", "zh-Hans", "ko"],
@@ -47,6 +47,7 @@
       "featureList": [
         "Tap-to-build Korean sentences for ordering",
         "Taxi cards: paste your Korean address and show it to the driver",
+        "Bus cards: ask whether the bus goes to your stop and to say when to get off, plus the cash top-up line for the counter",
         "Pharmacy cards by symptom, with 'not pregnant' and 'not drowsy' lines",
         "Olive Young product lines and the tax-refund passport line",
         "Allergy lines shown first, in large Korean type",
@@ -81,6 +82,11 @@
         },
         {
           "@type": "Question",
+          "name": "Can I pay the Seoul bus fare in cash, and how do I ask the driver to tell me when to get off?",
+          "acceptedAnswer": {"@type": "Answer", "text": "On many Seoul routes no: 183 of the 396 city bus routes take no cash at all (Seoul Metropolitan Government list, January 2026), and the reader takes a T-money card, not an overseas Visa or Mastercard. Charge the card first, then show the bus tab — 이 버스 서울역 가나요? 내릴 때 알려주세요 (does this bus go to Seoul Station — please tell me when to get off). Tap on at the front door and tap off at the back door, because the transfer discount only applies when you tap off."}
+        },
+        {
+          "@type": "Question",
           "name": "Is this an official Korean government or restaurant service?",
           "acceptedAnswer": {"@type": "Answer", "text": "No. It is an independent page by Korea Travel Bible, not affiliated with any restaurant, operator or government body. The Korean phrases are standard restaurant Korean, not a translation service."}
         }
@@ -111,9 +117,10 @@ box-shadow:0 2px 10px rgba(63,107,85,.09)}
 .cardhead{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px;
 letter-spacing:.1em;text-transform:uppercase;color:var(--brand);font-weight:700;padding-bottom:8px;border-bottom:1px dashed var(--line)}
 .cardbody{min-height:96px;padding:8px 0 4px}
+.cardhead #count{white-space:nowrap}
 .line{padding:7px 0;border-bottom:1px solid #f0f4f2}
 .line:last-child{border-bottom:0}
-.line .ko{font-size:22px;font-weight:800;line-height:1.35;letter-spacing:-.01em;overflow-wrap:anywhere}
+.line .ko{font-size:22px;font-weight:800;line-height:1.35;letter-spacing:-.01em;overflow-wrap:anywhere;word-break:keep-all}
 .line .tr{font-size:12.5px;color:var(--ink2);margin-top:2px}
 .line.hot .ko{color:var(--hot)}
 .line.hot .tr{color:#8d4a2c}
@@ -172,8 +179,8 @@ footer a{color:var(--brand);font-weight:600}
 /* KTB 2026-12-07 — four card tabs: food order, taxi, pharmacy, Olive Young */
 .tabwrap{position:sticky;top:0;z-index:30;background:#fffdf9;border-bottom:1px solid #efe2d1;
   padding:8px 0 7px;box-shadow:0 1px 0 rgba(240,228,211,.65)}
-.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
-.tabs button{font:700 11.9px/1.18 inherit;padding:8px 3px;border-radius:10px;border:1px solid #e6d8c6;
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.tabs button{font:700 11.2px/1.18 inherit;padding:7px 2px;border-radius:10px;border:1px solid #e6d8c6;
   background:#fff;color:var(--ink2);cursor:pointer;min-height:44px;letter-spacing:0;word-break:keep-all;
   display:flex;align-items:center;justify-content:center;text-align:center}
 .tabs button[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
@@ -188,9 +195,13 @@ footer a{color:var(--brand);font-weight:600}
 .dest-hint{font-size:11.8px;line-height:1.5;color:#7a6f60;margin:7px 0 0}
 .destline{padding:4px 0 11px;border-bottom:1px solid #f0f4f2;margin:0 0 4px}
 .destline .lab{font-size:12.5px;font-weight:800;color:var(--brand);letter-spacing:.01em}
-.destline .addr{font-size:25px;font-weight:800;line-height:1.26;letter-spacing:-.02em;margin-top:4px;overflow-wrap:anywhere}
+.destline .addr{font-size:25px;font-weight:800;line-height:1.26;letter-spacing:-.02em;margin-top:4px;overflow-wrap:anywhere;word-break:keep-all}
 .destline .tr{font-size:12.5px;color:var(--ink2);margin-top:4px}
-@media (max-width:359px){.tabs button{font-size:11px}}
+/* KTB 2026-12-08 — the bus tab: one line on the tap-on / tap-off rule, above the chips */
+.bustip{background:#f2f8f4;border:1px solid #cfe3d7;border-radius:12px;padding:10px 12px;margin:0 0 14px}
+.bustip b{display:block;font-size:13.4px;font-weight:800;color:#2f5745;line-height:1.35}
+.bustip span{display:block;font-size:12.4px;color:#4f6b5c;margin-top:3px;line-height:1.45}
+@media (max-width:359px){.tabs button{font-size:10.4px}}
 </style>
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261130c">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261130c">
@@ -225,6 +236,7 @@ footer a{color:var(--brand);font-weight:600}
   <nav class="tabs wrap" id="tabs" role="tablist" aria-label="Card type">
     <button type="button" role="tab" id="tab-food" data-tab="food" aria-selected="true" aria-controls="panel-food" data-i18n="tabFood">Food</button>
     <button type="button" role="tab" id="tab-taxi" data-tab="taxi" aria-selected="false" aria-controls="panel-taxi" data-i18n="tabTaxi">Taxi</button>
+    <button type="button" role="tab" id="tab-bus" data-tab="bus" aria-selected="false" aria-controls="panel-bus" data-i18n="tabBus">Bus</button>
     <button type="button" role="tab" id="tab-pharm" data-tab="pharm" aria-selected="false" aria-controls="panel-pharm" data-i18n="tabPharm">Pharmacy</button>
     <button type="button" role="tab" id="tab-shop" data-tab="shop" aria-selected="false" aria-controls="panel-shop" data-i18n="tabShop">Olive Young</button>
   </nav>
@@ -274,6 +286,21 @@ footer a{color:var(--brand);font-weight:600}
   <div class="grid" id="g-taxi"></div>
 
   <p class="note" data-i18n="taxiNote">The fare runs on the meter, and a highway toll is usually paid on top of it. Most Seoul taxis take a foreign Visa or Mastercard; an older car outside the city may ask for cash. The address you paste never leaves the phone.</p>
+  </div>
+
+  <div class="panel" id="panel-bus" role="tabpanel" aria-labelledby="tab-bus" hidden>
+  <p class="bustip"><b data-i18n="busTipB">Tap on at the front door, tap off at the back door</b><span>탈 때 앞문 태그 · 내릴 때 뒷문 태그</span></p>
+
+  <h2><span class="n">1</span><span data-i18n="z1">Which stop are you getting off at?</span></h2>
+  <div class="grid" id="g-busstop"></div>
+
+  <h2><span class="n">2</span><span data-i18n="z2">Say it on the bus</span></h2>
+  <div class="grid one" id="g-bus"></div>
+
+  <h2><span class="n">3</span><span data-i18n="z3">Top up the card at the counter</span></h2>
+  <div class="grid one" id="g-topup"></div>
+
+  <p class="note" data-i18n="busNote">A blue or green bus is ₩1,500 a ride with a card, and 183 of Seoul's 396 city bus routes no longer take cash at all — charge the card before you board. Cash and card cost the same for one ride; the transfer discount only works when you also tap off.</p>
   </div>
 
   <div class="panel" id="panel-pharm" role="tabpanel" aria-labelledby="tab-pharm" hidden>
@@ -357,6 +384,10 @@ footer a{color:var(--brand);font-weight:600}
     <summary data-i18n="faq4q">Can I use these cards with a taxi driver and at a pharmacy?</summary>
     <p data-i18n="faq4a">Yes. The taxi tab is written for the driver — your address in large type, stop here, the trunk, a foreign card, T-money, the highway toll — and the pharmacy tab names the symptom and the medicine in plain Korean. Point at the screen rather than reading it out; the Korean line is what the other person reads.</p>
   </details>
+  <details>
+    <summary data-i18n="faq5q">Can I pay the bus fare in cash, and how do I ask the driver to tell me when to get off?</summary>
+    <p data-i18n="faq5a">On many Seoul routes, no — 183 of the 396 city bus routes take no cash at all. Charge the card first, then show the bus tab: 이 버스 서울역 가나요? 내릴 때 알려주세요 (does this bus go to Seoul Station — please tell me when to get off). Tap on at the front door and tap off at the back door, because the transfer discount only applies when you tap off.</p>
+  </details>
 
   <footer>
     <div class="links">
@@ -431,6 +462,30 @@ var P=[
 {id:"tcard",g:"taxi",ko:"해외 카드(비자·마스터)로 결제되나요?",en:"Can I pay with a foreign Visa or Mastercard?",es:"¿Puedo pagar con una Visa o Mastercard extranjera?",ja:"海外のVisa・Mastercardで払えますか",tw:"可以用國外 Visa／Mastercard 付款嗎？",cn:"可以用国外 Visa／Mastercard 付款吗？"},
 {id:"ttmoney",g:"taxi",ko:"티머니(교통카드)로 결제되나요?",en:"Can I pay with a T-money card?",es:"¿Puedo pagar con tarjeta T-money?",ja:"T-money（交通カード）で払えますか",tw:"可以用 T-money 付款嗎？",cn:"可以用 T-money 付款吗？"},
 {id:"ttoll",g:"taxi",ko:"고속도로 통행료는 따로 내나요?",en:"Is the highway toll extra?",es:"¿El peaje de autopista va aparte?",ja:"高速の通行料は別ですか",tw:"高速公路通行費要另外付嗎？",cn:"高速公路通行费要另外付吗？"},
+// bus — the stop you want, shown to the driver
+{id:"bst_seoul",g:"busstop",ko:"이 버스 서울역 가나요? 내릴 때 알려주세요.",en:"Seoul Station",es:"Estación de Seúl",ja:"ソウル駅",tw:"首爾站",cn:"首尔站"},
+{id:"bst_myeong",g:"busstop",ko:"이 버스 명동 가나요? 내릴 때 알려주세요.",en:"Myeongdong",es:"Myeongdong",ja:"明洞",tw:"明洞",cn:"明洞"},
+{id:"bst_gwang",g:"busstop",ko:"이 버스 광화문 가나요? 내릴 때 알려주세요.",en:"Gwanghwamun",es:"Gwanghwamun",ja:"光化門",tw:"光化門",cn:"光化门"},
+{id:"bst_gyeong",g:"busstop",ko:"이 버스 경복궁 가나요? 내릴 때 알려주세요.",en:"Gyeongbokgung",es:"Gyeongbokgung",ja:"景福宮",tw:"景福宮",cn:"景福宫"},
+{id:"bst_hong",g:"busstop",ko:"이 버스 홍대입구역 가나요? 내릴 때 알려주세요.",en:"Hongdae",es:"Hongdae",ja:"弘大入口駅",tw:"弘大入口站",cn:"弘大入口站"},
+{id:"bst_gangnam",g:"busstop",ko:"이 버스 강남역 가나요? 내릴 때 알려주세요.",en:"Gangnam Station",es:"Estación de Gangnam",ja:"江南駅",tw:"江南站",cn:"江南站"},
+{id:"bst_ddp",g:"busstop",ko:"이 버스 동대문역사문화공원(DDP) 가나요? 내릴 때 알려주세요.",en:"Dongdaemun DDP",es:"Dongdaemun DDP",ja:"東大門DDP",tw:"東大門DDP",cn:"东大门DDP"},
+{id:"bst_itaewon",g:"busstop",ko:"이 버스 이태원 가나요? 내릴 때 알려주세요.",en:"Itaewon",es:"Itaewon",ja:"梨泰院",tw:"梨泰院",cn:"梨泰院"},
+{id:"bst_jamsil",g:"busstop",ko:"이 버스 잠실역 가나요? 내릴 때 알려주세요.",en:"Jamsil Station",es:"Estación de Jamsil",ja:"蚕室駅",tw:"蠶室站",cn:"蚕室站"},
+{id:"bst_seongsu",g:"busstop",ko:"이 버스 성수 가나요? 내릴 때 알려주세요.",en:"Seongsu",es:"Seongsu",ja:"聖水",tw:"聖水",cn:"圣水"},
+// bus — said on the bus
+{id:"bnext",g:"bus",ko:"다음 정류장에서 내릴게요",en:"I'll get off at the next stop",es:"Me bajo en la próxima parada",ja:"次の停留所で降ります",tw:"我在下一站下車",cn:"我在下一站下车"},
+{id:"bhere",g:"bus",ko:"여기서 내릴게요",en:"I'll get off here",es:"Me bajo aquí",ja:"ここで降ります",tw:"我在這裡下車",cn:"我在这里下车"},
+{id:"bstops",g:"bus",ko:"몇 정거장 남았어요?",en:"How many stops are left?",es:"¿Cuántas paradas faltan?",ja:"あと何停留所ですか",tw:"還有幾站？",cn:"还有几站？"},
+{id:"bnumber",g:"bus",ko:"서울역에 가려면 몇 번 버스를 타야 해요?",en:"Which bus number goes to Seoul Station?",es:"¿Qué autobús va a la Estación de Seúl?",ja:"ソウル駅へは何番のバスですか",tw:"去首爾站要搭幾號公車？",cn:"去首尔站要坐几路公交？"},
+{id:"btapoff",g:"bus",ko:"내릴 때 카드 다시 태그해야 하나요?",en:"Do I tap my card again when I get off?",es:"¿Tengo que marcar la tarjeta otra vez al bajar?",ja:"降りるときにもう一度タッチが必要ですか",tw:"下車時還要再刷一次卡嗎？",cn:"下车时还要再刷一次卡吗？"},
+// top-up — shown at the convenience-store or station counter
+{id:"ucash",g:"topup",ko:"교통카드 현금으로 충전해 주세요.",en:"Please top up this transit card — cash",es:"Recargue esta tarjeta de transporte, en efectivo",ja:"交通カードを現金でチャージしてください",tw:"請用現金幫這張交通卡儲值",cn:"请用现金帮我给这张交通卡充值"},
+{id:"u10",g:"topup",ko:"교통카드에 만 원 충전해 주세요.",en:"₩10,000 on this card, please",es:"₩10.000 en esta tarjeta, por favor",ja:"このカードに1万ウォン入れてください",tw:"這張卡儲值一萬韓元",cn:"这张卡充一万韩元"},
+{id:"u20",g:"topup",ko:"교통카드에 이만 원 충전해 주세요.",en:"₩20,000 on this card, please",es:"₩20.000 en esta tarjeta, por favor",ja:"このカードに2万ウォン入れてください",tw:"這張卡儲值兩萬韓元",cn:"这张卡充两万韩元"},
+{id:"uatm",g:"topup",ko:"가까운 ATM이 어디에 있나요?",en:"Where is the nearest ATM?",es:"¿Dónde está el cajero más cercano?",ja:"一番近いATMはどこですか",tw:"最近的 ATM 在哪裡？",cn:"最近的 ATM 在哪里？"},
+{id:"ucard",g:"topup",ko:"티머니 카드 한 장 주세요.",en:"One T-money card, please",es:"Una tarjeta T-money, por favor",ja:"T-moneyカードを1枚ください",tw:"請給我一張 T-money 卡",cn:"请给我一张 T-money 卡"},
+{id:"uhere",g:"topup",ko:"여기서 교통카드 충전할 수 있나요?",en:"Can I top up a card here?",es:"¿Puedo recargar una tarjeta aquí?",ja:"ここで交通カードをチャージできますか",tw:"這裡可以儲值交通卡嗎？",cn:"这里可以给交通卡充值吗？"},
 // pharmacy — shown at the counter
 {id:"pdig",g:"pharm",ko:"속이 더부룩하고 소화가 안 됩니다. 소화제 주세요.",en:"Indigestion — a stomach medicine, please",es:"Tengo indigestión; deme un digestivo, por favor",ja:"胃がもたれて消化が悪いです。胃腸薬をください",tw:"胃脹、消化不良。請給我胃藥",cn:"胃胀、消化不良。请给我胃药"},
 {id:"pcold",g:"pharm",ko:"감기 기운이 있고 열이 납니다. 감기약과 해열진통제 주세요.",en:"I have a cold and a fever — cold medicine and a fever reliever, please",es:"Estoy resfriado y tengo fiebre; deme un antigripal y un antifebril, por favor",ja:"風邪気味で熱があります。風邪薬と解熱鎮痛剤をください",tw:"有感冒症狀、發燒。請給我感冒藥和退燒止痛藥",cn:"有感冒症状、发烧。请给我感冒药和退烧止痛药"},
@@ -453,10 +508,14 @@ var P=[
 ];
 
 var T={
-en:{kicker:"Korea Travel Bible · free tool",h1:"Korean cards to show: taxi, pharmacy, Olive Young",
+en:{kicker:"Korea Travel Bible · free tool",h1:"Korean cards to show: taxi, bus, pharmacy, Olive Young",
 sub:"Tap what you need and hold up the phone. The Korean line is large enough for the driver, the pharmacist or the counter to read from a step away.",
-tabFood:"Food",tabTaxi:"Taxi",tabPharm:"Pharmacy",tabShop:"Olive Young",
-cardLabelTaxi:"Show this to the driver",cardLabelPharm:"Show this at the pharmacy counter",cardLabelShop:"Show this at the Olive Young counter",
+tabFood:"Food",tabTaxi:"Taxi",tabBus:"Bus",tabPharm:"Pharmacy",tabShop:"Olive Young",
+cardLabelTaxi:"Show this to the driver",cardLabelBus:"Show this to the driver or counter",cardLabelPharm:"Show this at the pharmacy counter",cardLabelShop:"Show this at the Olive Young counter",
+z1:"Which stop are you getting off at?",z2:"Say it on the bus",z3:"Top up the card at the counter",
+busTipB:"Tap on at the front door, tap off at the back door",
+emptyBus:"Nothing picked yet. Choose your stop, a line for the driver, or the top-up line for the counter.",
+busNote:"A blue or green bus is ₩1,500 a ride with a card, and 183 of Seoul's 396 city bus routes no longer take cash at all — charge the card before you board. Cash and card cost the same for one ride; the transfer discount only works when you also tap off.",
 tabsLabel:"Card type",destCardSub:"Take me to this address",
 t1:"Where to?",t2:"Say it to the driver",p1:"What do you need?",p2:"Say this too",b1:"Skin and products",b2:"At the counter",
 destLabel:"Paste the Korean address or place name",destPh:"서울 성동구 연무장길 12",
@@ -469,6 +528,8 @@ pharmNote:"A Korean pharmacy sells everyday medicine without a prescription — 
 shopNote:"Olive Young is the drugstore-cosmetics chain on almost every shopping street, and the staff will walk you to the shelf. For the tax refund, show your passport at the counter before you pay — the minimum spend and the refund desk differ from store to store.",
 faq4q:"Can I use these cards with a taxi driver and at a pharmacy?",
 faq4a:"Yes. The taxi tab is written for the driver — your address in large type, stop here, the trunk, a foreign card, T-money, the highway toll — and the pharmacy tab names the symptom and the medicine in plain Korean. Point at the screen rather than reading it out; the Korean line is what the other person reads.",
+faq5q:"Can I pay the bus fare in cash, and how do I ask the driver to tell me when to get off?",
+faq5a:"On many Seoul routes, no — 183 of the 396 city bus routes take no cash at all. Charge the card first, then show the bus tab: 이 버스 서울역 가나요? 내릴 때 알려주세요 (does this bus go to Seoul Station — please tell me when to get off). Tap on at the front door and tap off at the back door, because the transfer discount only applies when you tap off.",
 cardLabel:"Show this to the staff",copy:"Copy Korean",speak:"Play Korean",clear:"Clear",
 hint:"Copy puts the plain Korean text on your clipboard; play reads it with the phone's Korean voice. No account, nothing leaves the phone.",
 s1:"What are you ordering?",s2:"Spice and seasoning",s3:"Leave this out",s4:"Allergy — shown first, in the largest type",s5:"The rest of the table",
@@ -502,10 +563,14 @@ nsSrc:"Sources",
 langLabel:"Interface language",
 legal:"Korea Travel Bible · independent page, not affiliated with any restaurant, operator or government body. Ads are served by Google AdSense (turn personalised ads off at adssettings.google.com). Google Analytics 4 counts visits anonymously; a site-wide partner-link script (see /privacy.html) reports the clicks on the affiliate links we build by hand (its automatic link switching is off, so no link on the page is rewritten); nothing you type into this tool is stored or sent anywhere. Phrases checked 2026-11-28.",
 picked:"picked",picked1:"picked",pickedN:"picked",countLabel:"lines"},
-es:{kicker:"Korea Travel Bible · herramienta gratis",h1:"Tarjetas para enseñar en coreano: taxi, farmacia, Olive Young",
-sub:"Toca lo que necesitas y enseña el teléfono. El coreano sale en grande para que lo lea el taxista, el farmacéutico o el mostrador.",
-tabFood:"Comida",tabTaxi:"Taxi",tabPharm:"Farmacia",tabShop:"Olive Young",
-cardLabelTaxi:"Enseña esto al taxista",cardLabelPharm:"Enseña esto en la farmacia",cardLabelShop:"Enseña esto en el mostrador de Olive Young",
+es:{kicker:"Korea Travel Bible · herramienta gratis",h1:"Tarjetas para enseñar en coreano: taxi, bus, farmacia, Olive Young",
+sub:"Toca lo que necesitas y enseña el teléfono. El coreano sale en grande para que lo lea el taxista, el conductor del bus, el farmacéutico o el mostrador.",
+tabFood:"Comida",tabTaxi:"Taxi",tabBus:"Bus",tabPharm:"Farmacia",tabShop:"Olive Young",
+cardLabelTaxi:"Enseña esto al taxista",cardLabelBus:"Enseña esto al conductor o en el mostrador",cardLabelPharm:"Enseña esto en la farmacia",cardLabelShop:"Enseña esto en el mostrador de Olive Young",
+z1:"¿En qué parada te bajas?",z2:"Dilo en el autobús",z3:"Recarga la tarjeta en el mostrador",
+busTipB:"Marca al subir por la puerta delantera y al bajar por la trasera",
+emptyBus:"Nada elegido todavía. Elige tu parada, una frase para el conductor o la de recarga para el mostrador.",
+busNote:"El bus azul o verde cuesta ₩1.500 por viaje con tarjeta, y 183 de las 396 líneas urbanas de Seúl ya no aceptan efectivo: lleva la tarjeta cargada antes de subir. Efectivo y tarjeta cuestan lo mismo en un viaje; el descuento por transbordo solo funciona si también marcas al bajar.",
 tabsLabel:"Tipo de tarjeta",destCardSub:"Lléveme a esta dirección",
 t1:"¿A dónde vamos?",t2:"Díselo al taxista",p1:"¿Qué necesitas?",p2:"Di esto también",b1:"Piel y productos",b2:"En el mostrador",
 destLabel:"Pega la dirección o el nombre en coreano",destPh:"서울 성동구 연무장길 12",
@@ -518,6 +583,8 @@ pharmNote:"En una farmacia coreana se compra sin receta lo de cada día — anal
 shopNote:"Olive Young es la cadena de cosmética y droguería de casi todas las calles comerciales; el personal te lleva al estante. Para la devolución de impuestos, enseña el pasaporte en el mostrador antes de pagar: el mínimo de compra y el punto de devolución cambian según la tienda.",
 faq4q:"¿Sirven estas tarjetas con un taxista y en una farmacia?",
 faq4a:"Sí. La pestaña de taxi está escrita para el conductor —dirección en grande, pare aquí, maletero, tarjeta extranjera, T-money, peaje— y la de farmacia nombra el síntoma y el medicamento en coreano llano. Señala la pantalla en vez de leerla: lo que la otra persona lee es el coreano.",
+faq5q:"¿Puedo pagar el bus en efectivo y cómo pido al conductor que me avise para bajarme?",
+faq5a:"En muchas líneas de Seúl no: 183 de las 396 son sin efectivo. Carga la tarjeta primero y enseña la pestaña del bus: 이 버스 서울역 가나요? 내릴 때 알려주세요 (¿va este bus a la Estación de Seúl? avíseme cuándo bajarme). Marca al subir por delante y al bajar por detrás, porque el descuento por transbordo solo cuenta si marcas al bajar.",
 cardLabel:"Enseña esto al personal",copy:"Copiar en coreano",speak:"Leer en voz alta",clear:"Borrar",
 hint:"Copiar deja el texto coreano en el portapapeles; leer lo pronuncia con la voz coreana del teléfono. Sin cuenta y nada sale del teléfono.",
 s1:"¿Qué vas a pedir?",s2:"Picante y condimento",s3:"Quita esto",s4:"Alergia: va primero y en la letra más grande",s5:"Lo demás de la mesa",
@@ -551,10 +618,14 @@ nsSrc:"Fuentes",
 langLabel:"Idioma de la interfaz",
 legal:"Korea Travel Bible · página independiente, sin relación con ningún restaurante, operador ni organismo público. Los anuncios los sirve Google AdSense (puedes desactivarlos en adssettings.google.com). Google Analytics 4 cuenta las visitas de forma anónima y un script del sitio mide los clics de los enlaces de afiliado que creamos a mano (la sustitución automática está desactivada, así que no se reescribe ningún enlace) (ver /privacy.html); nada de lo que escribes aquí se guarda ni se envía. Frases revisadas el 2026-11-28.",
 picked:"elegidas",picked1:"elegida",pickedN:"elegidas",countLabel:"líneas"},
-ja:{kicker:"Korea Travel Bible · 無料ツール",h1:"見せる韓国語カード：タクシー・薬局・オリーブヤング",
+ja:{kicker:"Korea Travel Bible · 無料ツール",h1:"見せる韓国語カード：タクシー・バス・薬局・オリーブヤング",
 sub:"必要なものをタップして画面を見せるだけ。運転手・薬剤師・レジが1歩離れても読める大きさで韓国語が出ます。",
-tabFood:"食事",tabTaxi:"タクシー",tabPharm:"薬局",tabShop:"オリヤン",
-cardLabelTaxi:"運転手に見せてください",cardLabelPharm:"薬局のカウンターで見せてください",cardLabelShop:"オリーブヤングのレジで見せてください",
+tabFood:"食事",tabTaxi:"タクシー",tabBus:"バス",tabPharm:"薬局",tabShop:"オリヤン",
+cardLabelTaxi:"運転手に見せてください",cardLabelBus:"運転手・レジで見せてください",cardLabelPharm:"薬局のカウンターで見せてください",cardLabelShop:"オリーブヤングのレジで見せてください",
+z1:"どの停留所で降りますか",z2:"バスの中で伝える",z3:"カードをチャージする",
+busTipB:"乗るときは前の扉、降りるときは後ろの扉でタッチ",
+emptyBus:"まだ何も選ばれていません。降りる停留所、運転手に伝える一言、チャージの一言から選んでください。",
+busNote:"青・緑のバスは交通カードで₩1,500。ソウル市内396路線のうち183路線は現金を一切受け付けません。乗る前にカードをチャージしておいてください。1回の運賃は現金もカードも同じですが、乗り継ぎ割引は降りるときのタッチが必要です。",
 tabsLabel:"カードの種類",destCardSub:"この住所までお願いします",
 t1:"どこまで行きますか",t2:"運転手に伝える",p1:"何が必要ですか",p2:"これも伝える",b1:"肌・商品",b2:"レジで",
 destLabel:"韓国語の住所・店名を貼り付け",destPh:"서울 성동구 연무장길 12",
@@ -567,6 +638,8 @@ pharmNote:"韓国の薬局では、鎮痛剤・風邪薬・胃腸薬・アレル
 shopNote:"オリーブヤングは繁華街にほぼ必ずあるドラッグストア系コスメ店で、店員が棚まで案内してくれます。免税（タックスリファンド）は支払い前にレジでパスポートを見せてください。最低購入額と手続きは店舗によって違います。",
 faq4q:"タクシーや薬局でもこのカードは使えますか。",
 faq4a:"はい。タクシーのタブは運転手向け（住所を大きく・ここで停車・トランク・海外カード・T-money・通行料）、薬局のタブは症状と薬を平易な韓国語で書いています。読み上げずに画面を指してください。相手が読むのは韓国語の行です。",
+faq5q:"バスの運賃は現金で払えますか。降りる場所を運転手に伝えるには？",
+faq5a:"ソウルの多くの路線では払えません（396路線中183路線が現金不可）。先にカードへチャージし、バスのタブを見せてください：이 버스 서울역 가나요? 내릴 때 알려주세요（このバスはソウル駅に行きますか、降りるときに教えてください）。前の扉で乗車タッチ、後ろの扉で降車タッチをすると乗り継ぎ割引が効きます。",
 cardLabel:"店員に見せてください",copy:"コピー",speak:"読み上げ",clear:"消す",
 hint:"コピーで韓国語のテキストがクリップボードに入ります。読み上げは端末の韓国語音声を使います。アカウント不要で、作った文は端末の外に出ません。",
 s1:"何を注文しますか",s2:"辛さ・味付け",s3:"これを抜いてください",s4:"アレルギー（先頭・最大文字）",s5:"そのほか",
@@ -600,10 +673,14 @@ nsSrc:"出典",
 langLabel:"表示言語",
 legal:"Korea Travel Bible · 独立したページで、どの飲食店・事業者・公的機関とも関係ありません。広告は Google AdSense が配信します（パーソナライズは adssettings.google.com で解除できます）。訪問数は Google Analytics 4 が匿名で集計し、サイト共通の提携リンクのスクリプトが予約リンクをアフィリエイトリンクに書き換えます（詳細は /privacy.html）。入力した内容は保存も送信もされません。文言確認日 2026-11-28。",
 picked:"件選択",picked1:"件選択",pickedN:"件選択",countLabel:"行"},
-tw:{kicker:"Korea Travel Bible · 免費工具",h1:"給韓國人看的韓語卡：計程車、藥局、Olive Young",
+tw:{kicker:"Korea Travel Bible · 免費工具",h1:"給韓國人看的韓語卡：計程車、公車、藥局、Olive Young",
 sub:"點選需要的項目，把手機給對方看。韓文字大到司機、藥師、店員站一步外也讀得到。",
-tabFood:"餐點",tabTaxi:"計程車",tabPharm:"藥局",tabShop:"Olive Young",
-cardLabelTaxi:"給計程車司機看",cardLabelPharm:"在藥局櫃檯給藥師看",cardLabelShop:"在 Olive Young 櫃檯給店員看",
+tabFood:"餐點",tabTaxi:"計程車",tabBus:"公車",tabPharm:"藥局",tabShop:"Olive Young",
+cardLabelTaxi:"給計程車司機看",cardLabelBus:"給司機或櫃檯看",cardLabelPharm:"在藥局櫃檯給藥師看",cardLabelShop:"在 Olive Young 櫃檯給店員看",
+z1:"要在哪一站下車？",z2:"在公車上說",z3:"到櫃檯儲值",
+busTipB:"上車刷前門、下車刷後門",
+emptyBus:"還沒選任何項目。選下車的站、要跟司機說的話，或櫃檯儲值那句。",
+busNote:"藍色、綠色公車用交通卡一趟₩1,500；首爾396條市區公車路線中有183條完全不收現金——上車前先儲好卡。單趟現金和卡片同價，但轉乘優惠要在下車時也刷卡才算。",
 tabsLabel:"卡片種類",destCardSub:"請到這個地址",
 t1:"要去哪裡",t2:"跟司機說",p1:"需要什麼",p2:"也一起說",b1:"肌膚·商品",b2:"結帳時",
 destLabel:"貼上韓文地址或店名",destPh:"서울 성동구 연무장길 12",
@@ -616,6 +693,8 @@ pharmNote:"韓國藥局可直接買到日常成藥——止痛藥、感冒藥、
 shopNote:"Olive Young 是幾乎每條商圈街都有的藥妝連鎖，店員會帶你到貨架。退稅請在結帳前於櫃檯出示護照；最低消費金額與退稅方式依門市而異。",
 faq4q:"這些卡可以給計程車司機、也可以在藥局用嗎？",
 faq4a:"可以。計程車分頁是寫給司機看的（地址大字、在這裡停車、後車廂、國外卡、T-money、通行費），藥局分頁用平實的韓文寫出症狀和藥品。請直接指螢幕，對方讀的是韓文那行。",
+faq5q:"公車可以用現金嗎？要怎麼請司機到站時叫我？",
+faq5a:"首爾多數路線不行——396條中有183條不收現金。先儲值，再切到公車分頁給司機看：이 버스 서울역 가나요? 내릴 때 알려주세요（這班公車到首爾站嗎？請告訴我什麼時候下車）。上車刷前門、下車刷後門，轉乘優惠才算。",
 cardLabel:"給店員看這張",copy:"複製韓文",speak:"唸出韓文",clear:"清除",
 hint:"複製會把韓文放到剪貼簿；唸出使用手機的韓文語音。不需帳號，資料不會離開手機。",
 s1:"要點什麼",s2:"辣度與調味",s3:"這些不要",s4:"過敏（排在最前、字最大）",s5:"其他",
@@ -649,10 +728,14 @@ nsSrc:"出處",
 langLabel:"介面語言",
 legal:"Korea Travel Bible · 獨立頁面，與任何餐廳、業者或政府機關無關。廣告由 Google AdSense 投放（個人化廣告可在 adssettings.google.com 關閉）。Google Analytics 4 以匿名方式統計瀏覽次數；全站合作連結腳本會把訂位連結換成聯盟連結（詳見 /privacy.html）；你在這裡輸入的內容不會被儲存或傳送。用語確認日 2026-11-28。",
 picked:"已選",picked1:"已選",pickedN:"已選",countLabel:"行"},
-cn:{kicker:"Korea Travel Bible · 免费工具",h1:"给韩国人看的韩语卡：出租车、药局、Olive Young",
+cn:{kicker:"Korea Travel Bible · 免费工具",h1:"给韩国人看的韩语卡：出租车、公交、药局、Olive Young",
 sub:"点选需要的项，把手机给对方看。韩文字大到司机、药师、店员站一步外也能读到。",
-tabFood:"餐点",tabTaxi:"出租车",tabPharm:"药局",tabShop:"Olive Young",
-cardLabelTaxi:"给出租车司机看",cardLabelPharm:"在药局柜台给药师看",cardLabelShop:"在 Olive Young 柜台给店员看",
+tabFood:"餐点",tabTaxi:"出租车",tabBus:"公交",tabPharm:"药局",tabShop:"Olive Young",
+cardLabelTaxi:"给出租车司机看",cardLabelBus:"给司机或柜台看",cardLabelPharm:"在药局柜台给药师看",cardLabelShop:"在 Olive Young 柜台给店员看",
+z1:"要在哪一站下车？",z2:"在公交上说",z3:"到柜台充值",
+busTipB:"上车刷前门、下车刷后门",
+emptyBus:"还没选任何项目。选下车站、要对司机说的话，或柜台充值那句。",
+busNote:"蓝色、绿色公交刷交通卡一趟₩1,500；首尔396条市区公交线路中有183条完全不收现金——上车前先充好卡。单趟现金和卡片同价，但换乘优惠要在下车时也刷卡才算。",
 tabsLabel:"卡片类型",destCardSub:"请到这个地址",
 t1:"要去哪里",t2:"跟司机说",p1:"需要什么",p2:"也一起说",b1:"肌肤·商品",b2:"结账时",
 destLabel:"粘贴韩文地址或店名",destPh:"서울 성동구 연무장길 12",
@@ -665,6 +748,8 @@ pharmNote:"韩国药局可直接买到日常成药——止痛药、感冒药、
 shopNote:"Olive Young 是几乎每条商圈街都有的药妆连锁，店员会带你去货架。退税请在结账前在柜台出示护照；最低消费金额和退税方式因门店而异。",
 faq4q:"这些卡可以给出租车司机、也可以在药局用吗？",
 faq4a:"可以。出租车分页是写给司机看的（地址大字、在这里停车、后备箱、国外卡、T-money、通行费），药局分页用平实的韩文写出症状和药品。请直接指屏幕，对方读的是韩文那行。",
+faq5q:"公交可以付现金吗？怎么请司机到站时叫我？",
+faq5a:"首尔多数线路不行——396条中有183条不收现金。先充值，再切到公交分页给司机看：이 버스 서울역 가나요? 내릴 때 알려주세요（这班公交到首尔站吗？请告诉我什么时候下车）。上车刷前门、下车刷后门，换乘优惠才算。",
 cardLabel:"给店员看这张",copy:"复制韩文",speak:"朗读韩文",clear:"清除",
 hint:"复制会把韩文放进剪贴板；朗读使用手机里的韩文语音。无需账号，数据不会离开手机。",
 s1:"要点什么",s2:"辣度与调味",s3:"这些不要",s4:"过敏（排在最前、字最大）",s5:"其他",
@@ -701,13 +786,15 @@ picked:"已选",picked1:"已选",pickedN:"已选",countLabel:"行"}
 };
 
 var LANGS=[["en","EN"],["es","ES"],["ja","日本語"],["tw","繁中"],["cn","简体"]];
-var TABS=["food","taxi","pharm","shop"];
+var TABS=["food","taxi","bus","pharm","shop"];
 var GROUPS={dish:"g-dish",taste:"g-taste",avoid:"g-avoid",allergy:"g-allergy",extra:"g-extra",
-taxi:"g-taxi",pharm:"g-pharm",pharmopt:"g-pharmopt",beauty:"g-beauty",beautyopt:"g-beautyopt"};
-var ORDER={food:["allergy","avoid","taste","dish","extra"],taxi:["taxi"],pharm:["pharm","pharmopt"],shop:["beauty","beautyopt"]};
-var TAB_OF={dish:"food",taste:"food",avoid:"food",allergy:"food",extra:"food",taxi:"taxi",pharm:"pharm",pharmopt:"pharm",beauty:"shop",beautyopt:"shop"};
-var TAB_CARD={food:"cardLabel",taxi:"cardLabelTaxi",pharm:"cardLabelPharm",shop:"cardLabelShop"};
-var TAB_EMPTY={food:"empty",taxi:"emptyTaxi",pharm:"emptyPharm",shop:"emptyShop"};
+taxi:"g-taxi",busstop:"g-busstop",bus:"g-bus",topup:"g-topup",pharm:"g-pharm",pharmopt:"g-pharmopt",beauty:"g-beauty",beautyopt:"g-beautyopt"};
+var ORDER={food:["allergy","avoid","taste","dish","extra"],taxi:["taxi"],bus:["busstop","bus","topup"],pharm:["pharm","pharmopt"],shop:["beauty","beautyopt"]};
+var TAB_OF={dish:"food",taste:"food",avoid:"food",allergy:"food",extra:"food",taxi:"taxi",busstop:"bus",bus:"bus",topup:"bus",pharm:"pharm",pharmopt:"pharm",beauty:"shop",beautyopt:"shop"};
+var TAB_CARD={food:"cardLabel",taxi:"cardLabelTaxi",bus:"cardLabelBus",pharm:"cardLabelPharm",shop:"cardLabelShop"};
+var TAB_EMPTY={food:"empty",taxi:"emptyTaxi",bus:"emptyBus",pharm:"emptyPharm",shop:"emptyShop"};
+// only one stop at a time — the card is shown to one driver for one ride
+var SINGLE={busstop:true};
 var lang="en",tab="food",destSent=false;
 try{var q=(location.search.match(/[?&]lang=(en|es|ja|tw|cn)\b/)||[])[1];
 if(q){lang=q;}else{var n=(navigator.language||"en").toLowerCase();
@@ -738,30 +825,30 @@ function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g
 function t(k){return (T[lang]&&T[lang][k])||T.en[k]||"";}
 
 var META={
-en:{title:"Korean Cards to Show: Taxi, Pharmacy & Olive Young — Free (2026)",
-desc:"Free cards to show in Korea: taxi lines for the driver, pharmacy lines by symptom, Olive Young and tax-refund lines, plus the restaurant order and allergy card. Korean in large type, no account.",
-ogTitle:"Korean cards to show: taxi, pharmacy, Olive Young — free web tool",
-ogDesc:"Tap what you need and show the Korean line: your address to the taxi driver, a symptom at the pharmacy, a product at Olive Young, or a dish and an allergy at a restaurant.",
+en:{title:"Korean Cards to Show: Taxi, Bus, Pharmacy & Olive Young — Free (2026)",
+desc:"Free cards to show in Korea: taxi lines for the driver, bus lines — does this bus go to Seoul Station, tell me when to get off — and the T-money top-up line for the counter, plus pharmacy lines by symptom, Olive Young and the restaurant order card. Korean in large type, no account.",
+ogTitle:"Korean cards to show: taxi, bus, pharmacy, Olive Young — free web tool",
+ogDesc:"Tap what you need and show the Korean line: your address to the taxi driver, your stop to the bus driver, a top-up request at the counter, a symptom at the pharmacy, a product at Olive Young, or a dish and an allergy at a restaurant.",
 locale:"en_US"},
-es:{title:"Tarjetas para enseñar en Corea: taxi, farmacia y Olive Young — gratis (2026)",
-desc:"Tarjetas gratis para enseñar en Corea: taxi para el conductor, farmacia por síntoma, Olive Young y la devolución de impuestos, más la tarjeta de pedir y alergias. Coreano en letra grande, sin cuenta.",
-ogTitle:"Tarjetas para enseñar en Corea: taxi, farmacia, Olive Young — gratis",
-ogDesc:"Toca lo que necesitas y enseña la frase en coreano: la dirección al taxista, un síntoma en la farmacia, un producto en Olive Young o un plato y una alergia en el restaurante.",
+es:{title:"Tarjetas para enseñar en Corea: taxi, bus, farmacia y Olive Young — gratis (2026)",
+desc:"Tarjetas gratis para enseñar en Corea: taxi para el conductor, bus (¿va a la Estación de Seúl? avíseme cuándo bajarme) y la frase de recarga de T-money para el mostrador, más farmacia por síntoma, Olive Young y la tarjeta de pedir y alergias. Coreano en letra grande, sin cuenta.",
+ogTitle:"Tarjetas para enseñar en Corea: taxi, bus, farmacia, Olive Young — gratis",
+ogDesc:"Toca lo que necesitas y enseña la frase en coreano: la dirección al taxista, tu parada al conductor del bus, una recarga en el mostrador, un síntoma en la farmacia, un producto en Olive Young o un plato y una alergia en el restaurante.",
 locale:"es_ES"},
-ja:{title:"韓国で見せるカード：タクシー・薬局・オリーブヤング｜無料（2026）",
-desc:"韓国で見せる無料カード。タクシー（住所・停車・トランク・カード・通行料）、症状別の薬局、オリーブヤングと免税、レストランの注文・アレルギーも。韓国語を大きく表示、アカウント不要。",
-ogTitle:"韓国で見せるカード：タクシー・薬局・オリーブヤング｜無料ツール",
-ogDesc:"必要なものをタップして韓国語の行を見せるだけ：運転手への住所、薬局での症状、オリーブヤングの商品、レストランの料理とアレルギー。無料、スマホで動きます。",
+ja:{title:"韓国で見せるカード：タクシー・バス・薬局・オリーブヤング｜無料（2026）",
+desc:"韓国で見せる無料カード。タクシー（住所・停車・トランク・カード・通行料）、バス（このバスはソウル駅に行きますか、降りるときに教えてください）とチャージの一言、症状別の薬局、オリーブヤングと免税、レストランの注文・アレルギーも。韓国語を大きく表示、アカウント不要。",
+ogTitle:"韓国で見せるカード：タクシー・バス・薬局・オリーブヤング｜無料ツール",
+ogDesc:"必要なものをタップして韓国語の行を見せるだけ：運転手への住所、バスの運転手への停留所、レジでのチャージ、薬局での症状、オリーブヤングの商品、レストランの料理とアレルギー。無料、スマホで動きます。",
 locale:"ja_JP"},
-tw:{title:"在韓國給對方看的韓語卡：計程車、藥局、Olive Young — 免費（2026）",
-desc:"在韓國給對方看的免費卡片：計程車（地址・停車・後車廂・刷卡・通行費）、依症狀的藥局、Olive Young 與退稅，還有餐廳點餐與過敏卡。大字韓文、免帳號。",
-ogTitle:"在韓國給對方看的韓語卡：計程車、藥局、Olive Young — 免費工具",
-ogDesc:"點選需要的項目，直接把韓文那行給對方看：給司機的地址、藥局的症狀、Olive Young 的商品、餐廳的餐點與過敏。",
+tw:{title:"在韓國給對方看的韓語卡：計程車、公車、藥局、Olive Young — 免費（2026）",
+desc:"在韓國給對方看的免費卡片：計程車（地址・停車・後車廂・刷卡・通行費）、公車（這班到首爾站嗎、請告訴我什麼時候下車）與儲值那句，依症狀的藥局、Olive Young 與退稅，還有餐廳點餐與過敏卡。大字韓文、免帳號。",
+ogTitle:"在韓國給對方看的韓語卡：計程車、公車、藥局、Olive Young — 免費工具",
+ogDesc:"點選需要的項目，直接把韓文那行給對方看：給司機的地址、給公車司機的下車站、櫃檯儲值、藥局的症狀、Olive Young 的商品、餐廳的餐點與過敏。",
 locale:"zh_TW"},
-cn:{title:"在韩国给对方看的韩语卡：出租车、药局、Olive Young — 免费（2026）",
-desc:"在韩国给对方看的免费卡片：出租车（地址・停车・后备箱・刷卡・通行费）、按症状的药局、Olive Young 与退税，还有餐厅点餐与过敏卡。大字韩文、免账号。",
-ogTitle:"在韩国给对方看的韩语卡：出租车、药局、Olive Young — 免费工具",
-ogDesc:"点选需要的项，直接把韩文那行给对方看：给司机的地址、药局的症状、Olive Young 的商品、餐厅的餐点与过敏。",
+cn:{title:"在韩国给对方看的韩语卡：出租车、公交、药局、Olive Young — 免费（2026）",
+desc:"在韩国给对方看的免费卡片：出租车（地址・停车・后备箱・刷卡・通行费）、公交（这班到首尔站吗、请告诉我什么时候下车）与充值那句，按症状的药局、Olive Young 与退税，还有餐厅点餐与过敏卡。大字韩文、免账号。",
+ogTitle:"在韩国给对方看的韩语卡：出租车、公交、药局、Olive Young — 免费工具",
+ogDesc:"点选需要的项，直接把韩文那行给对方看：给司机的地址、给公交司机的下车站、柜台充值、药局的症状、Olive Young 的商品、餐厅的餐点与过敏。",
 locale:"zh_CN"}};
 
 function applyMeta(){
@@ -846,6 +933,13 @@ function buildChips(){
     b.setAttribute("data-id",p.id);
     b.innerHTML='<span class="dot" aria-hidden="true"></span><span>'+esc(p[lang]||p.en)+"</span>";
     b.addEventListener("click",function(){
+      if(!sel[p.id]&&SINGLE[p.g]){
+        var sibs=document.getElementById(GROUPS[p.g]).children;
+        for(var si=0;si<sibs.length;si++){
+          var sid=sibs[si].getAttribute("data-id");
+          if(sid!==p.id&&sel[sid]){delete sel[sid];sibs[si].setAttribute("aria-pressed","false");}
+        }
+      }
       if(sel[p.id]){delete sel[p.id];b.setAttribute("aria-pressed","false");}
       else{sel[p.id]=true;b.setAttribute("aria-pressed","true");}
       ga("order_card_select",{item_id:p.id,group:p.g,tab:TAB_OF[p.g],picked:!!sel[p.id]});
@@ -995,7 +1089,7 @@ paintI18n();
 buildChips();
 (function(){
   var hp=(location.hash||"").replace("#","");
-  var qp=(location.search.match(/[?&]tab=(food|taxi|pharm|shop)\b/)||[])[1];
+  var qp=(location.search.match(/[?&]tab=(food|taxi|bus|pharm|shop)\b/)||[])[1];
   setTab(TABS.indexOf(hp)>-1?hp:(qp||"food"));
 })();
 window.addEventListener("hashchange",function(){

@@ -55,6 +55,7 @@
       "featureList": [
         "Airport leg compared across AREX Express, all-stop and limousine",
         "Climate Card short-term pass against per-ride fares",
+        "Cash-only T-money top-up explained, with the four routes that take a foreign card",
         "Break-even rides shown for each pass length",
         "English, Japanese, Chinese (traditional and simplified) and Spanish, no login, no account"
       ],
@@ -63,6 +64,11 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I buy or top up a T-money card with a credit card?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No — a T-money card is bought and charged in won cash at a convenience store or station machine, and a Korean credit card is refused as well. An overseas Visa or Mastercard works at a WOWPASS machine, at the new Seoul Metro ticket machines (273 stations on lines 1–8, since 17 March 2026) for a Climate Card short-term pass or a single ticket, and for topping up T-money in Apple Wallet through the Mobile Tmoney app's Foreigner mode. Tapping a foreign card straight on a gate or bus reader starts on Seoul city buses in 2027."}
+        },
         {
           "@type": "Question",
           "name": "Why is the Climate Card not always the answer?",
@@ -199,6 +205,23 @@ font-size:12px;color:var(--ink2);line-height:1.5}
 .rel b{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#9a9184;display:block;margin:0 0 5px}
 .rel a{color:var(--brand);font-weight:700;text-decoration:none}
 .rel a:hover{text-decoration:underline}
+/* 2026-12-08 — the cash-only top-up box (section 2). Amber, not green: it is the box a
+   traveller hits before the fare decision, and it sits above the break-even tables. */
+.paybox{background:#fffaf0;border:1px solid #ecd6b2;border-left:5px solid #c98a2e;border-radius:12px;
+  padding:12px 13px 11px;margin:16px 0 0}
+.pay-k{font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:#9a6a1e;font-weight:800;margin:0}
+.pay-h{font-size:14.6px;font-weight:800;line-height:1.32;margin:4px 0 6px;display:block;color:var(--ink)}
+.pay-p{font-size:12.5px;line-height:1.5;color:var(--ink2);margin:0 0 10px}
+.payl{list-style:none;margin:0;padding:0;counter-reset:pay}
+.payl li{position:relative;padding:0 0 0 25px;margin:0 0 10px;font-size:12.3px;line-height:1.46;color:var(--ink2)}
+.payl li:last-child{margin-bottom:0}
+.payl li b{display:block;font-size:12.9px;font-weight:800;color:var(--brand);line-height:1.35;margin:0 0 2px}
+.payl li span{display:block}
+.payl li::before{counter-increment:pay;content:counter(pay);position:absolute;left:0;top:1px;width:18px;height:18px;
+  border-radius:50%;background:#c98a2e;color:#fff;font-size:11px;font-weight:800;line-height:18px;text-align:center}
+.pay-more{margin:10px 0 0;font-size:12.4px;font-weight:700}
+.pay-more a{color:var(--brand);text-decoration:underline;text-underline-offset:2px}
+.pay-src{margin:8px 0 0;font-size:10.4px;line-height:1.45;color:#9a9184}
 /* 2026-12-07 — night buses and big lockers (section 5). Three narrow columns so the
    tables still read whole at 390 px. */
 .nb5 .subh{font-size:13px;font-weight:800;margin:12px 0 6px;color:var(--brand);display:block}
@@ -345,6 +368,22 @@ font-size:12px;color:var(--ink2);line-height:1.5}
       <tbody id="rows"></tbody>
     </table>
     <p class="hint" data-i18n="hint">Totals include the ₩3,000 transit card unless you already own one, and the airport leg in both directions if you asked for the return.</p>
+  </section>
+
+  <!-- KTB 2026-12-08 — the card-payment trap: T-money is bought and charged in cash only.
+       Four routes that do work, above the break-even tables where the money decision is made. -->
+  <section class="paybox" id="pay" aria-labelledby="payH">
+    <p class="pay-k" data-i18n="payK">Before you buy the card</p>
+    <h2 class="pay-h" id="payH" data-i18n="payH">T-money is bought and topped up in cash — four ways that work</h2>
+    <p class="pay-p" data-i18n="payP">At a convenience store, or an older machine at the station, a T-money card is bought and charged in won cash: a Korean credit card is refused too, and an overseas one outright. Tapping a foreign Visa or Mastercard straight on a gate or bus reader was agreed with Visa, Mastercard, UnionPay, JCB and Hana Card in September 2026 — it begins on Seoul city buses in 2027, and no subway date has been announced.</p>
+    <ol class="payl">
+      <li><b data-i18n="payA1">Won cash at any convenience store</b><span data-i18n="payA1d">The simplest one. ₩10,000–30,000 in notes covers a week of rides; the card itself is ₩3,000–4,000 and a charge runs ₩1,000–90,000. Out of cash? Most stores have an ATM that takes a foreign card — draw first, then charge at the counter.</span></li>
+      <li><b data-i18n="payA2">WOWPASS machine — a foreign card works here</b><span data-i18n="payA2d">A prepaid card with a T-money pocket, issued at a machine with your passport: ₩6,000, or ₩5,500 pre-booked, ₩500 to move money in, and the balance cashed out before your flight (₩1,000, up to ₩100,000). Foreign passports only.</span></li>
+      <li><b data-i18n="payA3">Climate Card short-term pass at the new ticket machines</b><span data-i18n="payA3d">1, 2, 3, 5 or 7 days for ₩5,000 / 8,000 / 10,000 / 15,000 / 20,000 plus a ₩3,000 card, unlimited subway and city buses inside Seoul. Since 17 March 2026 the new machines at 273 stations on lines 1–8 take an overseas Visa or Mastercard for this pass and single tickets, with a service fee of about 3.7% — the one machine where a foreign card works. It cannot be used to board at Incheon T1 or T2.</span></li>
+      <li><b data-i18n="payA4">iPhone: T-money in Apple Wallet</b><span data-i18n="payA4d">Apple Pay T-money has run nationwide since 22 July 2025. Top it up in the Mobile Tmoney app's Foreigner mode with an overseas Mastercard, Amex or UnionPay (Visa not yet). Android phones: the Mobile Tmoney app. Set it up once on airport wifi.</span></li>
+    </ol>
+    <p class="pay-more"><a href="/tools/order-card/#bus" data-i18n="payMore">Ask for the top-up in Korean — the card to show at the counter</a></p>
+    <p class="pay-src" data-i18n="paySrc">Sources: T-money's EMV agreement with Visa, Mastercard, UnionPay, JCB and Hana Card (17 Sep 2026) · Seoul Metropolitan Government open-loop plan (24 Oct 2025) · Seoul Metro's new ticket machines (17 Mar 2026) · the Apple Pay T-money launch (22 Jul 2025). The cash-only counter was checked on 8 December 2026.</p>
   </section>
 
   <section class="panel">
@@ -502,6 +541,18 @@ font-size:12px;color:var(--ink2);line-height:1.5}
 "use strict";
 var T={
 en:{
+payK:"Before you buy the card",payH:"T-money is bought and topped up in cash — four ways that work",
+payP:"At a convenience store, or an older machine at the station, a T-money card is bought and charged in won cash: a Korean credit card is refused too, and an overseas one outright. Tapping a foreign Visa or Mastercard straight on a gate or bus reader was agreed with Visa, Mastercard, UnionPay, JCB and Hana Card in September 2026 — it begins on Seoul city buses in 2027, and no subway date has been announced.",
+payA1:"Won cash at any convenience store",
+payA1d:"The simplest one. ₩10,000–30,000 in notes covers a week of rides; the card itself is ₩3,000–4,000 and a charge runs ₩1,000–90,000. Out of cash? Most stores have an ATM that takes a foreign card — draw first, then charge at the counter.",
+payA2:"WOWPASS machine — a foreign card works here",
+payA2d:"A prepaid card with a T-money pocket, issued at a machine with your passport: ₩6,000, or ₩5,500 pre-booked, ₩500 to move money in, and the balance cashed out before your flight (₩1,000, up to ₩100,000). Foreign passports only.",
+payA3:"Climate Card short-term pass at the new ticket machines",
+payA3d:"1, 2, 3, 5 or 7 days for ₩5,000 / 8,000 / 10,000 / 15,000 / 20,000 plus a ₩3,000 card, unlimited subway and city buses inside Seoul. Since 17 March 2026 the new machines at 273 stations on lines 1–8 take an overseas Visa or Mastercard for this pass and single tickets, with a service fee of about 3.7% — the one machine where a foreign card works. It cannot be used to board at Incheon T1 or T2.",
+payA4:"iPhone: T-money in Apple Wallet",
+payA4d:"Apple Pay T-money has run nationwide since 22 July 2025. Top it up in the Mobile Tmoney app's Foreigner mode with an overseas Mastercard, Amex or UnionPay (Visa not yet). Android phones: the Mobile Tmoney app. Set it up once on airport wifi.",
+payMore:"Ask for the top-up in Korean — the card to show at the counter",
+paySrc:"Sources: T-money's EMV agreement with Visa, Mastercard, UnionPay, JCB and Hana Card (17 Sep 2026) · Seoul Metropolitan Government open-loop plan (24 Oct 2025) · Seoul Metro's new ticket machines (17 Mar 2026) · the Apple Pay T-money launch (22 Jul 2025). The cash-only counter was checked on 8 December 2026.",
 nb5Banks:"banks",nb5Large:"large",
 nb5H:"After midnight, and where the suitcase goes",
 nb5Lede:"The metro's last train leaves around midnight. Two things keep working after that, and one place each big case can go while you walk the city empty-handed.",
@@ -601,6 +652,18 @@ enHub:"Transit, tax refund & payment — one page",cheatSheet:"简体中文版 (
 legal:"Korea Travel Bible · independent page, not affiliated with any operator or government body. Fares read from the operators' pages, last check 2026-12-04; they change by announcement and the operator's page is the final word. Ads are served by Google AdSense (turn personalised ads off at adssettings.google.com). Google Analytics 4 counts visits anonymously; a site-wide partner-link script (see /privacy.html) reports the clicks on the affiliate links we build by hand (its automatic link switching is off, so no link on the page is rewritten); nothing you type into this tool is stored or sent anywhere."
 },
 es:{
+payK:"Antes de comprar la tarjeta",payH:"La T-money se compra y se recarga en efectivo: cuatro formas que funcionan",
+payP:"En una tienda de conveniencia, o en una máquina antigua de la estación, la tarjeta T-money se compra y se recarga con wones en efectivo: tampoco aceptan una tarjeta coreana, y una extranjera menos. El pago acercando directamente una Visa o Mastercard extranjera al torno o al lector del bus se acordó con Visa, Mastercard, UnionPay, JCB y Hana Card en septiembre de 2026: empieza en los buses urbanos de Seúl en 2027 y para el metro no hay fecha anunciada.",
+payA1:"Efectivo en wones en cualquier tienda de conveniencia",
+payA1d:"Lo más simple. Con ₩10.000–30.000 en billetes hay para una semana; la tarjeta cuesta ₩3.000–4.000 y una recarga va de ₩1.000 a ₩90.000. ¿Sin efectivo? Casi todas las tiendas tienen un cajero que acepta tarjeta extranjera: saca primero y recarga en el mostrador.",
+payA2:"Máquina WOWPASS: aquí sí funciona una tarjeta extranjera",
+payA2d:"Una tarjeta prepago con bolsillo T-money, emitida en la máquina con el pasaporte: ₩6.000, o ₩5.500 si la reservas, ₩500 por meter dinero y devolución del saldo antes del vuelo (₩1.000, hasta ₩100.000). Solo pasaportes extranjeros.",
+payA3:"Pase corto de Climate Card en las nuevas máquinas",
+payA3d:"1, 2, 3, 5 o 7 días por ₩5.000 / 8.000 / 10.000 / 15.000 / 20.000 más una tarjeta de ₩3.000; metro y buses urbanos sin límite dentro de Seúl. Desde el 17 de marzo de 2026 las máquinas nuevas de 273 estaciones de las líneas 1–8 aceptan Visa o Mastercard extranjeras para este pase y para billetes sencillos, con una comisión de servicio de un 3,7%: la única máquina donde funciona una tarjeta extranjera. No sirve para subir en Incheon T1 ni T2.",
+payA4:"iPhone: T-money en Apple Wallet",
+payA4d:"El T-money de Apple Pay funciona en todo el país desde el 22 de julio de 2025. Se recarga en el modo Foreigner de la app Mobile Tmoney con una Mastercard, Amex o UnionPay extranjera (Visa aún no). Android: la app Mobile Tmoney. Configúralo una vez con el wifi del aeropuerto.",
+payMore:"Pide la recarga en coreano: la tarjeta para enseñar en el mostrador",
+paySrc:"Fuentes: acuerdo EMV de T-money con Visa, Mastercard, UnionPay, JCB y Hana Card (17 sep 2026) · plan de pago abierto del Ayuntamiento de Seúl (24 oct 2025) · nuevas máquinas de Metro de Seúl (17 mar 2026) · lanzamiento del T-money en Apple Pay (22 jul 2025). La recarga en tienda es solo en efectivo, comprobado el 8 dic 2026.",
 nb5Banks:"puntos",nb5Large:"grandes",
 nb5H:"Después de medianoche, y dónde duerme la maleta",
 nb5Lede:"El último metro sale cerca de la medianoche. Después siguen dos cosas funcionando, y hay un sitio donde dejar la maleta grande para caminar la ciudad con las manos libres.",
@@ -700,6 +763,18 @@ enHub:"Transporte, IVA y pagos — una página",cheatSheet:"Versión en chino",
 legal:"Korea Travel Bible · página independiente, sin relación con ningún operador ni organismo público. Tarifas leídas en las páginas de los operadores, última revisión 2026-12-04; cambian por anuncio y la página del operador es la última palabra. Los anuncios los sirve Google AdSense (puedes desactivarlos en adssettings.google.com). Google Analytics 4 cuenta las visitas de forma anónima y un script del sitio mide los clics de los enlaces de afiliado que creamos a mano (la sustitución automática está desactivada, así que no se reescribe ningún enlace) (ver /privacy.html); nada de lo que escribes aquí se guarda ni se envía."
 },
 ja:{
+payK:"カードを買う前に",payH:"T-moneyは現金で買って現金でチャージ——使える４つの方法",
+payP:"コンビニや駅の旧式の機械では、T-moneyカードの購入もチャージもウォン現金だけです。韓国のクレジットカードも断られ、海外カードはなおさらです。海外のVisa・Mastercardを改札やバスの読み取り機に直接タッチする決済は、2026年9月にVisa・Mastercard・UnionPay・JCB・ハナカードと合意されました。2027年にソウル市内バスから始まり、地下鉄の時期はまだ発表されていません。",
+payA1:"どのコンビニでもウォン現金で",
+payA1d:"いちばん簡単。₩10,000〜30,000の紙幣があれば１週間分になります。カード自体は₩3,000〜4,000、チャージは₩1,000〜90,000。現金がないときは、海外カードが使えるATMが店内にあることが多いので、先に下ろしてからレジでチャージ。",
+payA2:"WOWPASSの機械——海外カードが使える",
+payA2d:"T-money機能付きのプリペイドカード。パスポートで機械から発行します。₩6,000（事前予約で₩5,500）、入金手数料₩500、帰国前に残高を現金化（₩1,000、最大₩100,000）。海外パスポート限定。",
+payA3:"新型券売機のClimate Card短期券",
+payA3d:"1・2・3・5・7日で₩5,000／8,000／10,000／15,000／20,000＋カード₩3,000。ソウル市内の地下鉄と市内バスが乗り放題。2026年3月17日から、1〜8号線273駅の新型券売機で海外発行のVisa・Mastercardがこの券と１回券に使えます（手数料約3.7%）。海外カードが使える唯一の機械です。仁川T1・T2からの乗車には使えません。",
+payA4:"iPhone：AppleウォレットのT-money",
+payA4d:"Apple PayのT-moneyは2025年7月22日から全国で利用できます。モバイルティマニーのiOSアプリのForeignerモードで、海外発行のMastercard・Amex・UnionPayからチャージ（Visaは未対応）。Androidはモバイルティマニーアプリ。空港のWi-Fiで一度設定しておくと安心です。",
+payMore:"チャージを韓国語で頼む——レジで見せるカード",
+paySrc:"出典：T-moneyとVisa・Mastercard・UnionPay・JCB・ハナカードのEMV協約（2026年9月17日）／ソウル市のオープンループ計画（2025年10月24日）／ソウル交通公社の新型券売機（2026年3月17日）／Apple Pay T-money開始（2025年7月22日）。コンビニのチャージが現金のみであることは2026年12月8日に確認。",
 nb5Banks:"か所",nb5Large:"大型",
 nb5H:"深夜0時以降と、スーツケースの置き場所",
 nb5Lede:"地下鉄の終電は0時前後に出ます。そのあとも動いているものが二つ、そして大きな荷物を預けて手ぶらで歩ける場所が一つ。",
@@ -797,6 +872,18 @@ enHub:"交通・免税・支払い — 1ページ",cheatSheet:"簡体字版（�
 legal:"Korea Travel Bible · 独立したページで、どの運営者・行政機関とも関係ありません。運賃は運営者のページで確認、最終確認 2026-12-04。変更は告知で行われ、運営者のページが最終的な答えです。広告はGoogle AdSense（adssettings.google.comでパーソナライズを解除できます）。Google Analytics 4は訪問を匿名で数えます。他の第三者スクリプトはありません。"
 },
 tw:{
+payK:"買卡之前",payH:"T-money 只能用現金買、用現金儲值——四種可行做法",
+payP:"在便利商店或車站舊式機器，T-money 卡的購買和儲值都只收韓元現金：韓國信用卡也不收，國外卡更不用說。用國外 Visa、Mastercard 直接在閘門或公車讀卡機感應扣款，是 2026 年 9 月與 Visa、Mastercard、UnionPay、JCB、hana卡簽的協議；2027 年先從首爾市區公車開始，地鐵還沒有公布時間。",
+payA1:"在任何便利商店用韓元現金",
+payA1d:"最簡單。帶 ₩10,000–30,000 紙鈔就夠一週；卡片本身 ₩3,000–4,000，一次儲值 ₩1,000–90,000。沒現金？多數店內有可刷國外卡的 ATM，先領錢再到櫃檯儲值。",
+payA2:"WOWPASS 機器——國外卡可用",
+payA2d:"附 T-money 錢包的預付卡，用護照在機器發卡：₩6,000（預約 ₩5,500）、入金手續費 ₩500，回國前把餘額換回現金（₩1,000，上限 ₩100,000）。僅限外國護照。",
+payA3:"新型售票機買氣候同行卡短期券",
+payA3d:"1、2、3、5、7 日券 ₩5,000／8,000／10,000／15,000／20,000，加卡片 ₩3,000，首爾市內地鐵與市區公車無限搭乘。2026 年 3 月 17 日起，1～8 號線 273 個站的新型售票機可用國外 Visa、Mastercard 買這張券和單程票，服務費約 3.7%——唯一能用國外卡的機器。不能從仁川 T1、T2 上車。",
+payA4:"iPhone：Apple 錢包裡的 T-money",
+payA4d:"Apple Pay T-money 自 2025 年 7 月 22 日起全國可用。在 Mobile Tmoney iOS App 的 Foreigner 模式，用國外 Mastercard、Amex、UnionPay 儲值（Visa 尚未支援）。Android 用 Mobile Tmoney App。在機場 Wi-Fi 先設定一次。",
+payMore:"用韓文請人儲值——在櫃檯給對方看的卡",
+paySrc:"出處：T-money 與 Visa、Mastercard、UnionPay、JCB、hana卡的 EMV 協議（2026-09-17）／首爾市開放式支付計畫（2025-10-24）／首爾交通公社新型售票機（2026-03-17）／Apple Pay T-money 上路（2025-07-22）。便利商店儲值僅收現金，2026-12-08 確認。",
 nb5Banks:"處",nb5Large:"大格",
 nb5H:"凌晨 0 時之後，行李放哪裡",
 nb5Lede:"地鐵末班車約在午夜開出。之後還有兩種車在跑，還有一個地方能讓大行李睡一覺，讓你空手逛城市。",
@@ -894,6 +981,18 @@ enHub:"交通、退稅與付款 — 一頁",cheatSheet:"簡體中文版",
 legal:"Korea Travel Bible · 獨立頁面，與任何營運商或政府機關無關。票價取自營運商頁面，最後核對 2026-12-04；票價以公告調整，營運商頁面為最終依據。廣告由 Google AdSense 提供（可在 adssettings.google.com 關閉個人化）。Google Analytics 4 匿名統計流量；沒有其他第三方腳本。"
 },
 cn:{
+payK:"买卡之前",payH:"T-money 只能用现金买、用现金充值——四种可行做法",
+payP:"在便利店或车站的老式机器，T-money 卡的购买和充值都只收韩元现金：韩国信用卡也不收，国外卡更不用说。用国外 Visa、Mastercard 直接在闸机或公交读卡器感应扣款，是 2026 年 9 月与 Visa、Mastercard、UnionPay、JCB、hana卡签的协议；2027 年先从首尔市区公交开始，地铁还没有公布时间。",
+payA1:"在任何便利店用韩元现金",
+payA1d:"最简单。带 ₩10,000–30,000 纸币就够一周；卡片本身 ₩3,000–4,000，一次充值 ₩1,000–90,000。没现金？多数店内 ATM 可刷国外卡，先取钱再到柜台充值。",
+payA2:"WOWPASS 机器——国外卡可用",
+payA2d:"带 T-money 钱包的预付卡，用护照在机器发卡：₩6,000（预约 ₩5,500）、入金手续费 ₩500，回国前把余额换回现金（₩1,000，上限 ₩100,000）。仅限外国护照。",
+payA3:"新型售票机买气候同行卡短期券",
+payA3d:"1、2、3、5、7 日券 ₩5,000／8,000／10,000／15,000／20,000，加卡片 ₩3,000，首尔市内地铁与市区公交无限搭乘。2026 年 3 月 17 日起，1～8 号线 273 个站的新型售票机可用国外 Visa、Mastercard 买这张券和单程票，服务费约 3.7%——唯一能用国外卡的机器。不能从仁川 T1、T2 上车。",
+payA4:"iPhone：Apple 钱包里的 T-money",
+payA4d:"Apple Pay T-money 自 2025 年 7 月 22 日起全国可用。在 Mobile Tmoney iOS App 的 Foreigner 模式，用国外 Mastercard、Amex、UnionPay 充值（Visa 尚未支持）。Android 用 Mobile Tmoney App。在机场 Wi-Fi 先设置一次。",
+payMore:"用韩语请人充值——在柜台给对方看的卡",
+paySrc:"出处：T-money 与 Visa、Mastercard、UnionPay、JCB、hana卡的 EMV 协议（2026-09-17）／首尔市开放式支付计划（2025-10-24）／首尔交通公社新型售票机（2026-03-17）／Apple Pay T-money 上路（2025-07-22）。便利店充值仅收现金，2026-12-08 确认。",
 nb5Banks:"处",nb5Large:"大格",
 nb5H:"凌晨 0 点之后，行李放哪里",
 nb5Lede:"地铁末班车约在午夜开出。之后还有两种车在跑，还有一个地方能让大行李存一觉，让你空手逛城市。",
