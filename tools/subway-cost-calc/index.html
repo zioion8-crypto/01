@@ -13,8 +13,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>How much is the Seoul airport bus? 2026: ₩17,000 vs ₩13,000 AREX</title>
-<meta name="description" content="Seoul airport: bus ₩17,000–18,000, AREX ₩13,000, all-stop train ₩4,750 — plus whether the Climate Card beats T-money for your days. 2026 fares, free, no login.">
+<title>Seoul Subway &amp; Airport Bus Fare Calculator (2026) — Climate Card or T-money?</title>
+<meta name="description" content="How much is the Seoul airport bus or subway in 2026? Bus ₩17,000–18,000, AREX ₩13,000, subway ₩1,550 — and is the Climate Card worth it for your days? Pick your days, rides and airport trip: the cheaper total in one second. Free, no login.">
 <!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
@@ -23,13 +23,19 @@
 <link rel="manifest" href="../../manifest.json">
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/subway-cost-calc/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/subway-cost-calc/">
+<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=ja">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=tw">
+<link rel="alternate" hreflang="zh-Hans" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=cn">
 <link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=es">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/subway-cost-calc/">
-<meta property="og:title" content="Seoul airport bus ₩17,000 vs AREX ₩13,000 — 2026 fares">
-<meta property="og:description" content="Bus, express train and all-stop train from Incheon, and whether the Climate Card pass beats T-money for your days. 2026 fares, free.">
+<meta property="og:title" content="Seoul subway &amp; airport bus fare calculator (2026) — Climate Card or T-money?">
+<meta property="og:description" content="Bus ₩17,000–18,000, AREX ₩13,000, subway ₩1,550. Pick your days and rides: the cheaper plan, in one second. 2026 fares, free.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/tools/subway-cost-calc/">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="es_ES">
 <script type="application/ld+json">
 {
@@ -42,14 +48,14 @@
       "description": "Client-side calculator comparing the airport leg (AREX Express ₩13,000, AREX all-stop ₩4,750 from Incheon T1 and ₩5,350 from T2, airport limousine ₩17,000–18,000) and daily Seoul transit (T-money at ₩1,550 a ride against the Climate Card 1/2/3/5/7-day pass) for a chosen number of days and rides. 2026 fares, no login; the numbers you enter stay in the browser.",
       "applicationCategory": "TravelApplication",
       "operatingSystem": "Any (web browser)",
-      "inLanguage": ["en", "es"],
+      "inLanguage": ["en", "ja", "tw", "cn", "es"],
       "isAccessibleForFree": true,
       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
       "featureList": [
         "Airport leg compared across AREX Express, all-stop and limousine",
         "Climate Card short-term pass against per-ride fares",
         "Break-even rides shown for each pass length",
-        "English and Spanish, no login, no account"
+        "English, Japanese, Chinese (traditional and simplified) and Spanish, no login, no account"
       ],
       "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}
     },
@@ -112,6 +118,11 @@ font:800 18px/1 inherit;cursor:pointer}
 .sw{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #eef3f0;font-size:13.5px;font-weight:600}
 .sw:last-child{border-bottom:0}
 .sw input{width:20px;height:20px;accent-color:#3f6b55}
+/* a segmented choice inside a .sw row needs the same two-line label as .row */
+.sw .lb small{display:block;margin-top:2px;font-weight:400;color:#7a6f60;font-size:11.5px;line-height:1.4}
+/* the live one-line restatement inside panel 1: the number follows the + / − you just pressed */
+.mini{margin:0 0 10px;padding:8px 10px;border:1px solid #d6e5da;border-radius:9px;background:#eef4ec;color:#33594a;font-size:12.5px;font-weight:700;line-height:1.35}
+.mini b{font-size:14.5px;font-weight:800}
 table{width:100%;border-collapse:collapse;font-size:13px;margin:0}
 th,td{padding:8px 5px;border-bottom:1px solid #eef3f0;text-align:left;vertical-align:top}
 th{font-size:11px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em;background:#f8f2e7}
@@ -121,14 +132,27 @@ tr.best td.num{color:var(--ok)}
 tr:last-child td{border-bottom:0}
 .opt b{display:block;font-size:13px}
 .opt small{color:#7a6f60;font-size:11.5px;display:block;margin-top:2px}
-.big{background:linear-gradient(160deg,#3f6b55,#4f8167);color:#fff;border-radius:14px;padding:14px;margin:0 0 14px}
-.big .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
-.big .v{font-size:30px;font-weight:800;line-height:1.15;margin:4px 0 2px;font-family:var(--mono)}
-.big .s{font-size:13px;color:#cfeee5}
-/* 2026-12-06 — the $1.99 starter upsell sits under the result box (data-ktb-placement=tool_result) */
-.tr-up{margin:-4px 0 14px;font-size:12.5px;line-height:1.5}
-.tr-up a{display:block;text-decoration:none;color:var(--ink);background:#fffdfa;border:1px solid #e6d8c6;border-radius:10px;padding:10px 12px}
-.tr-up b{color:var(--brand)}
+.big{background:linear-gradient(160deg,#3f6b55,#4f8167);color:#fff;border-radius:16px;padding:15px 15px 14px;margin:0 0 12px;box-shadow:0 6px 18px rgba(63,107,85,.18)}
+.big .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.9;font-weight:800}
+.big .v{font-size:34px;font-weight:800;line-height:1.05;margin:6px 0 3px;font-family:inherit;letter-spacing:-.015em}
+.big .n{font-size:14.5px;font-weight:800;line-height:1.3}
+.big .s{font-size:12.8px;color:#d8f0e7;line-height:1.45;margin-top:5px}
+.big .w{font-size:11.2px;color:#c3e3d4;margin-top:7px;border-top:1px solid rgba(255,255,255,.2);padding-top:6px;line-height:1.4}
+/* 2026-12-07 — under the verdict: the free day-1 route, the $1.99 starter, the AREX ticket.
+   The starter link keeps data-ktb-placement=tool_result, so starter_click stays attributed
+   to this tool and this spot. */
+.spend{margin:0 0 14px}
+.spend-k{margin:0 0 8px;font-size:12.6px;line-height:1.45;color:var(--ink2);font-weight:700}
+.spend a{display:flex;gap:9px;align-items:flex-start;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:11px;padding:9px 11px;margin:0 0 7px;background:#fff}
+.spend a.d1{border-color:#cfe2d6;background:#f8fcf9}
+.spend a.starter{border-color:#e6d8c6;background:#fffdfa}
+.spend .sp-i{flex:0 0 auto;font-size:16px;line-height:1.3}
+.spend b{display:block;font-size:13px;font-weight:800;line-height:1.35;color:var(--brand)}
+.spend a.starter b{color:#7a5613}
+.spend small{display:block;font-size:11.2px;color:#7a6f60;margin-top:2px;line-height:1.4}
+/* the airport leg is a 3-way choice at 390 px: keep each button on one line of two words */
+#airport{gap:5px}
+#airport button{flex:1 1 30%;min-width:0;font-size:12.2px;padding:9px 4px;line-height:1.3}
 .note{font-size:12.5px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-left:3px solid var(--brand);
 border-radius:8px;padding:10px 11px;margin:12px 0 0}
 details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:13.5px}
@@ -234,16 +258,33 @@ font-size:12px;color:var(--ink2);line-height:1.5}
     </table>
     <p class="qa-n" data-i18n="qaNote">Fares read from the operators on 4 December 2026: the AREX Express ₩13,000 is the discounted fare (standard ₩18,500), the all-stop is ₩4,750 from T1 and ₩5,350 from T2, and a single-ticket card adds ₩100. The Climate Card pass is ₩5,000–20,000 plus a ₩3,000 card.</p>
   </section>
-  <div class="big">
+  <div class="big" id="verdict">
     <div class="k" data-i18n="cheapest">Cheapest for your trip</div>
     <div class="v" id="bigVal">—</div>
+    <div class="n" id="bigName">—</div>
     <div class="s" id="bigSub"></div>
+    <div class="w" id="bigWhere"></div>
   </div>
 
-  <p class="tr-up"><a id="exitStarter" data-ktb-placement="tool_result" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored" data-i18n="trUp"><b>$1.99 · Starter map — 25 spots</b> in Myeongdong · Hongdae · Seongsu · Hannam · 6-page PDF + KML, no code needed ↗</a></p>
+  <section class="spend" id="spend" aria-labelledby="spendK">
+    <p class="spend-k" id="spendK" data-i18n="spendK">Cheaper than the next plan — put the difference into the first evening.</p>
+    <a class="d1" href="/hub/nearby/?course=day1#day1">
+      <span class="sp-i" aria-hidden="true">🗺️</span>
+      <span><b data-i18n="spendD1T">Free day-1 route: Myeongdong → Hongdae, 7 stops</b><small data-i18n="spendD1S">Hours, prices and the walk between them · free, no sign-up</small></span>
+    </a>
+    <a class="starter" id="exitStarter" data-ktb-placement="tool_result" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">
+      <span class="sp-i" aria-hidden="true">📍</span>
+      <span><b data-i18n="spend25T">$1.99 · the 25 spots on those routes, one tap each</b><small data-i18n="spend25S">Myeongdong · Hongdae · Seongsu · Hannam · 6-page PDF + KML · no code</small></span>
+    </a>
+    <a class="arex" href="https://www.klook.com/activity/1163/?aid=143459" target="_blank" rel="noopener noreferrer sponsored">
+      <span class="sp-i" aria-hidden="true">🚄</span>
+      <span><b data-i18n="spendArexT">AREX Express from US$8.69 — the same ₩13,000 ride</b><small data-i18n="spendArexS">Skip the ticket-machine queue · 4.8★ · instant confirmation</small></span>
+    </a>
+  </section>
 
   <section class="panel">
     <h2><span class="n">1</span><span data-i18n="s1">Your trip</span></h2>
+    <p class="mini"><span data-i18n="cheapest">Cheapest for your trip</span>: <b id="miniVal">—</b> <span id="miniName"></span></p>
     <div class="seg" id="port" role="group">
       <button type="button" data-p="T1" aria-pressed="true">Incheon T1</button>
       <button type="button" data-p="T2" aria-pressed="false">Incheon T2</button>
@@ -264,8 +305,15 @@ font-size:12px;color:var(--ink2);line-height:1.5}
         <button type="button" data-d="1" data-t="rides" aria-label="plus">+</button>
       </div>
     </div>
-    <label class="sw"><span data-i18n="lReturn">Return to the airport at the end</span><input type="checkbox" id="ret" checked></label>
     <label class="sw"><span data-i18n="lOwn">I already own a T-money card</span><input type="checkbox" id="own"></label>
+    <div class="sw" style="display:block">
+      <div class="lb"><span data-i18n="lAir">Airport leg</span><small data-i18n="lAirS">the pass cannot be used at Incheon — this is always paid separately</small></div>
+      <div class="seg" id="airport" role="group" style="margin-top:8px">
+        <button type="button" data-a="rt" aria-pressed="true" data-i18n="airRT">Round trip</button>
+        <button type="button" data-a="ow" aria-pressed="false" data-i18n="airOW">One way</button>
+        <button type="button" data-a="none" aria-pressed="false" data-i18n="airNone">No airport</button>
+      </div>
+    </div>
     <div class="sw" style="display:block">
       <div class="lb" data-i18n="lPassCard">Climate Card: the card itself</div>
       <div class="seg" id="passcard" role="group" style="margin-top:8px">
@@ -318,7 +366,7 @@ font-size:12px;color:var(--ink2);line-height:1.5}
       </a>
       <p class="arexb-n" data-i18n="bkxN">Affiliate links: we may earn a small commission, and you pay the same price as on the operator's own page.</p>
     </div>
-    <p class="rel"><b data-i18n="relT">More on the same trip</b><a href="/en/" data-i18n="relEn">transit, tax refund and payment on one page</a> · <a href="/es/" hreflang="es" lang="es" data-i18n="relEs">guía completa en español</a> · <a href="/tools/seoul-transit-map/" data-i18n="relMap">Seoul transit map with fares</a></p>
+    <p class="rel"><b data-i18n="relT">More on the same trip</b><a href="/en/" data-i18n="relEn">transit, tax refund and payment on one page</a> · <a href="/es/" hreflang="es" lang="es" data-i18n="relEs">guía completa en español</a> · <a href="/tools/seoul-transit-map/" data-i18n="relMap">Seoul transit map with fares</a> · <a id="relAround" href="/hub/around/" data-i18n="relAr">airport → hotel, A→B</a></p>
   </section>
 
   <section class="exitb">
@@ -378,9 +426,11 @@ cheapest:"Cheapest for your trip",s1:"Your trip",
 lDays:"Days in Seoul",lDaysS:"a park day with no rides still counts as a day",
 lRides:"Paid rides per day",lRidesS:"one ride = one paid trip; transfers within 30 min are free",
 lReturn:"Return to the airport at the end",lOwn:"I already own a T-money card",
+lAir:"Airport leg",lAirS:"the pass cannot be used at Incheon — this is always paid separately",
+airRT:"Round trip",airOW:"One way",airNone:"No airport",
 lPassCard:"Climate Card: the card itself",pcPhysical:"Physical card · ₩3,000",pcAndroid:"Android phone · ₩0",
 s2:"What each plan costs",thOpt:"Option",thCost:"Total",
-hint:"Totals include the ₩3,000 T-money card unless you already own one, the ₩3,000 Climate Card for the pass, and the airport leg in both directions if you asked for the return.",
+hint:"Totals include the ₩3,000 T-money card unless you already own one, the ₩3,000 Climate Card for the pass, and the airport leg in both directions if you chose the round trip.",
 s3:"Break-even lines",thPass:"Pass",thPrice:"Price",thBe:"Pays off at",
 beCardNote:"These lines follow the card choices you set above: the pass fare plus the ₩3,000 physical Climate Card, against a T-money card (₩3,000 unless you already own one) at ₩1,550 a ride. An Android phone with the mobile Climate Card pays ₩0 for the card in the pass, but a T-money card you already own adds about two rides to every line.",
 beNote:"A single ride is ₩1,550 with a card (₩1,650 with a paper ticket). The pass starts on the day it is loaded, cannot be pre-loaded, and cannot be used to board at Incheon T1 or T2 — those are exit only for it. It does not cover GTX A/B/C, the Shinbundang Line or red intercity buses leaving Seoul.",
@@ -396,7 +446,16 @@ optPass:"Climate Card + airport leg",optPassS:"unlimited rides inside Seoul",
 optPassS0:"unlimited rides, but you have no rides",
 rideSing:"ride",ridesN:"rides",daysN:"days",daySing:"day",perDay:"a day",
 trUp:"$1.99 · Starter map — 25 spots in Myeongdong · Hongdae · Seongsu · Hannam · 6-page PDF + KML, no code needed ↗",
-bigSub:"for {d} and {r} a day — {x} against the next option",
+bigWhere:"{d} · {r} · {a}",
+spendK:"{x} cheaper than the next plan — put it into the first evening",
+spendK0:"The airport leg is priced — the first evening is free to plan",
+spendD1T:"Free day-1 route: Myeongdong → Hongdae, 7 stops",
+spendD1S:"Hours, prices and the walk between them · free, no sign-up",
+spend25T:"$1.99 · the 25 spots on those routes, one tap each",
+spend25S:"Myeongdong · Hongdae · Seongsu · Hannam · 6-page PDF + KML · no code",
+spendArexT:"AREX Express from US$8.69 — the same ₩13,000 ride",
+spendArexS:"Skip the ticket-machine queue · 4.8★ · instant confirmation",
+bigSub:"{next} would be {y} — you keep {x}.",
 bigSub0:"no paid rides entered: the airport leg alone",
 f1q:"Why is the Climate Card not always the answer?",f1a:"The pass buys unlimited rides, so it only wins when the rides you would otherwise pay for cost more than the pass. Two rides a day for four days is ₩12,400 on T-money, less than the 5-day pass at ₩15,000 — the pass loses. Four rides a day for four days is ₩24,800, and the pass wins by ₩9,800. The table above does this sum for your numbers.",
 f2q:"Do the numbers include the airport leg in the pass?",f2a:"No. The pass cannot be used to board at Incheon T1 or T2, so the airport leg is always paid separately, whatever the daily plan. The totals add it: the all-stop train by default, or the express or limousine where that plan says so.",
@@ -417,7 +476,7 @@ qaExp:"AREX Express train",qaExpS:"non-stop, 43 min, seat assigned",qaExpV:"₩1
 qaAll:"AREX all-stop train",qaAllS:"59 min, T-money accepted",qaAllV:"₩4,750",qaAllV2:"T2 ₩5,350",
 qaCard:"Climate Card or T-money?",qaCardS:"1-day pass: 4 rides that day · 5-day pass: 10 rides (2 a day); under that, T-money",qaCardV:"₩15,000 · 5 days",
 qaNote:"Fares read from the operators on 4 December 2026: the AREX Express ₩13,000 is the discounted fare (standard ₩18,500), the all-stop is ₩4,750 from T1 and ₩5,350 from T2, and a single-ticket card adds ₩100. T-money is ₩1,550 a ride; the Climate Card pass runs ₩5,000–20,000 plus a ₩3,000 card.",
-relT:"More on the same trip",relEn:"transit, tax refund and payment on one page",relEs:"guía completa en español",relMap:"Seoul transit map with fares",
+relT:"More on the same trip",relEn:"transit, tax refund and payment on one page",relEs:"guía completa en español",relMap:"Seoul transit map with fares",relAr:"airport → hotel, A→B routes",
 enHub:"Transit, tax refund & payment — one page",cheatSheet:"简体中文版 (Chinese)",
 legal:"Korea Travel Bible · independent page, not affiliated with any operator or government body. Fares read from the operators' pages, last check 2026-12-04; they change by announcement and the operator's page is the final word. Ads are served by Google AdSense (turn personalised ads off at adssettings.google.com). Google Analytics 4 counts visits anonymously; no other third-party scripts."
 },
@@ -428,9 +487,11 @@ cheapest:"Lo más barato para tu viaje",s1:"Tu viaje",
 lDays:"Días en Seúl",lDaysS:"un día de parque sin trayectos también cuenta",
 lRides:"Trayectos de pago al día",lRidesS:"un trayecto = un viaje pagado; los transbordos dentro de 30 min son gratis",
 lReturn:"Vuelvo al aeropuerto al final",lOwn:"Ya tengo una tarjeta T-money",
+lAir:"Trayecto al aeropuerto",lAirS:"el pase no sirve en Incheon: se paga siempre aparte",
+airRT:"Ida y vuelta",airOW:"Solo ida",airNone:"Sin aeropuerto",
 lPassCard:"Climate Card: la tarjeta en sí",pcPhysical:"Tarjeta física · ₩3.000",pcAndroid:"Móvil Android · ₩0",
 s2:"Lo que cuesta cada plan",thOpt:"Opción",thCost:"Total",
-hint:"Los totales incluyen la tarjeta T-money de ₩3.000 salvo que ya la tengas, la tarjeta de la Climate Card de ₩3.000 para el pase, y el trayecto al aeropuerto en los dos sentidos si pediste la vuelta.",
+hint:"Los totales incluyen la tarjeta T-money de ₩3.000 salvo que ya la tengas, la tarjeta de la Climate Card de ₩3.000 para el pase, y el trayecto al aeropuerto en los dos sentidos si elegiste ida y vuelta.",
 s3:"Puntos de equilibrio",thPass:"Pase",thPrice:"Precio",thBe:"Sale a cuenta con",
 beCardNote:"Estas líneas siguen las tarjetas que elijas arriba: la tarifa del pase más la tarjeta física Climate Card de ₩3.000, frente a una T-money (₩3.000 salvo que ya la tengas) a ₩1.550 por trayecto. Con un móvil Android y la tarjeta móvil Climate Card esa tarjeta cuesta ₩0, pero una T-money que ya tengas sube cada línea unos dos trayectos.",
 beNote:"Un trayecto cuesta ₩1.550 con tarjeta (₩1.650 con billete). El pase empieza el día que lo cargas, no se puede cargar por adelantado y no sirve para entrar en Incheon T1 ni T2: allí solo se sale. No cubre GTX A/B/C, la línea Shinbundang ni los autobuses rojos interurbanos que salen de Seúl.",
@@ -446,8 +507,17 @@ optPass:"Climate Card + trayecto al aeropuerto",optPassS:"trayectos sin límite 
 optPassS0:"trayectos sin límite, pero no has puesto ninguno",
 rideSing:"trayecto",ridesN:"trayectos",daysN:"días",daySing:"día",perDay:"al día",
 trUp:"US$ 1,99 · Mapa inicial — 25 lugares en Myeongdong · Hongdae · Seongsu · Hannam · PDF de 6 páginas + KML, sin código ↗",
-bigSub:"para {d} y {r} al día: {x} menos que la siguiente opción",
+bigSub:"{next} saldría {y}: te quedas {x}.",
 bigSub0:"sin trayectos de pago: solo el trayecto al aeropuerto",
+bigWhere:"{d} · {r} · {a}",
+spendK:"{x} menos que el siguiente plan: para la primera noche",
+spendK0:"El aeropuerto ya está calculado: la primera noche es gratis de planear",
+spendD1T:"Ruta gratis del día 1: Myeongdong → Hongdae, 7 paradas",
+spendD1S:"Horarios, precios y el paseo entre ellas · gratis, sin registro",
+spend25T:"US$ 1,99 · esos 25 lugares, un toque en Naver Map",
+spend25S:"Myeongdong · Hongdae · Seongsu · Hannam · PDF de 6 páginas + KML · sin código",
+spendArexT:"AREX exprés desde US$8,69: el mismo viaje de ₩13.000",
+spendArexS:"Sin cola en la máquina · 4,8★ · confirmación inmediata",
 f1q:"¿Por qué la Climate Card no siempre es la respuesta?",f1a:"El pase compra trayectos sin límite, así que solo gana cuando los trayectos que pagarías cuestan más que el pase. Dos trayectos al día durante cuatro días son ₩12.400 con T-money, menos que el pase de 5 días de ₩15.000: pierde el pase. Cuatro trayectos al día durante cuatro días son ₩24.800 y el pase gana por ₩9.800. La tabla de arriba hace esta suma con tus números.",
 f2q:"¿Los totales incluyen el trayecto al aeropuerto en el pase?",f2a:"No. El pase no sirve para entrar en Incheon T1 ni T2, así que el trayecto al aeropuerto se paga siempre aparte, sea cual sea el plan diario. Los totales lo suman: el tren con paradas por defecto, o el exprés o la limusina cuando ese plan lo indica.",
 f3q:"¿Qué no está en el total?",f3a:"Taxis, KTX, GTX, la línea Shinbundang, los autobuses rojos interurbanos y todo lo que salga de los límites de Seúl. La comida y la eSIM también van aparte. Los taxis y los buses del aeropuerto aceptan T-money; GTX y la línea Shinbundang aceptan tarjeta pero no el pase de Seúl.",
@@ -467,31 +537,227 @@ qaExp:"AREX exprés",qaExpS:"sin paradas, 43 min, asiento asignado",qaExpV:"₩1
 qaAll:"AREX con paradas",qaAllS:"59 min, acepta T-money",qaAllV:"₩4.750",qaAllV2:"T2 ₩5.350",
 qaCard:"¿Climate Card o T-money?",qaCardS:"1 día: 4 trayectos ese día · 5 días: 10 trayectos (2 al día); por debajo, T-money",qaCardV:"₩15.000 · 5 días",
 qaNote:"Tarifas leídas en las páginas de los operadores el 4 de diciembre de 2026: el AREX exprés de ₩13.000 es la tarifa con descuento (normal ₩18.500), el tren con paradas cuesta ₩4.750 desde T1 y ₩5.350 desde T2, y el billete sencillo suma ₩100. La T-money cuesta ₩1.550 por trayecto; el pase Climate Card va de ₩5.000 a ₩20.000 más una tarjeta de ₩3.000.",
-relT:"Más sobre el mismo viaje",relEn:"transporte, devolución del IVA y pagos en una página",relEs:"la guía completa en español",relMap:"mapa de transporte de Seúl con tarifas",
+relT:"Más sobre el mismo viaje",relEn:"transporte, devolución del IVA y pagos en una página",relEs:"la guía completa en español",relMap:"mapa de transporte de Seúl con tarifas",relAr:"aeropuerto → hotel, ruta A→B",
 enHub:"Transporte, IVA y pagos — una página",cheatSheet:"Versión en chino",
 legal:"Korea Travel Bible · página independiente, sin relación con ningún operador ni organismo público. Tarifas leídas en las páginas de los operadores, última revisión 2026-12-04; cambian por anuncio y la página del operador es la última palabra. Los anuncios los sirve Google AdSense (puedes desactivarlos en adssettings.google.com). Google Analytics 4 cuenta las visitas de forma anónima; no hay otros scripts de terceros."
-}};
+},
+ja:{
+kicker:"Korea Travel Bible · 無料ツール",h1:"空港から市内へ・1日の交通費",
+sub:"仁川からの4つの行き方と、気候同行カード vs T-money。運賃は推測ではなく計算に入れています。",
+cheapest:"あなたの旅程で一番安いのは",s1:"旅程",
+lDays:"ソウル滞在日数",lDaysS:"乗らない日も1日と数えます",
+lRides:"1日の有料乗車回数",lRidesS:"1回＝支払い1回。30分以内の乗り換えは無料",
+lOwn:"T-moneyカードを持っている",
+lAir:"空港アクセス",lAirS:"気候同行カードは仁川では使えません。必ず別払い",
+airRT:"往復",airOW:"片道",airNone:"空港なし",
+lPassCard:"気候同行カード本体",pcPhysical:"実物カード · ₩3,000",pcAndroid:"Android端末 · ₩0",
+s2:"プラン別の合計",thOpt:"プラン",thCost:"合計",
+hint:"合計にはT-moneyカード₩3,000（持っている場合は0）、気候同行カード本体₩3,000、往復を選んだ場合は空港アクセスの往復運賃を含みます。",
+s3:"元が取れる乗車数",thPass:"券種",thPrice:"料金",thBe:"元が取れる乗車数",
+beCardNote:"この行は上で選んだカード設定に従います。気候同行カードの料金＋実物カード₩3,000を、T-moneyカード（持っていなければ₩3,000）1乗車₩1,550と比べます。Androidのモバイル気候同行カードならカード代は₩0、T-moneyを既に持っていれば各行が約2乗車ぶん有利になります。",
+beNote:"1乗車は₩1,550（紙の切符は₩1,650）。気候同行カードはチャージした日から始まり、事前チャージはできず、仁川T1・T2では入れません（降りるだけ）。GTX A/B/C、新盆唐線、ソウルを出る赤い市外バスは対象外です。",
+s4:"空港アクセスの内訳",thWay:"行き方",thTime:"所要",thFare:"運賃",
+oExp:"ノンストップ・座席指定・別チケット",tExp:"43分",tExp2:"51分",oAllName:"AREX各駅停車",
+oAll:"地下鉄と同じ扱い・T-money可",tAll:"59分",tAll2:"66分",
+oLim:"空港リムジンバス",oLimS:"6001/6015 · 6701は₩18,000 · 深夜バス₩17,000–18,000",tLim:"バス・ドアtoドア",
+allNote:"第2ターミナルからは各駅停車₩5,350・66分（直通は51分）。1回券は₩100増し、₩500のデポジットは出口の改札で戻ります。",
+optAll:"AREX各駅停車 + T-money",optAllS:"一番安い入り方、{m}",
+optExp:"AREX直通 + T-money",optExpS:"一番速い、{m}、座席指定",
+optLim:"空港リムジン + T-money",optLimS:"乗り換えなし・階段なし",
+optPass:"気候同行カード + 空港アクセス",optPassS:"ソウル市内は乗り放題",
+optPassS0:"乗り放題ですが、有料乗車が0回です",
+rideSing:"回",ridesN:"回",daysN:"日",daySing:"日",perDay:"／日",
+trUp:"$1.99 · スターターマップ — 明洞・弘大・聖水・漢南の25か所 · 6ページPDF + KML ↗",
+bigSub:"次に安い{next}は{y}。差額{x}が手元に残ります。",
+bigSub0:"有料乗車がありません：空港アクセスだけの計算です",
+bigWhere:"{d} · {r} · {a}",
+spendK:"次のプランより{x}安い。初日の夜に回しましょう",
+spendK0:"空港アクセスは計算済み。初日の夜は無料で組めます",
+spendD1T:"無料の初日コース：明洞 → 弘大、7か所",
+spendD1S:"営業時間・価格・歩く順番 · 登録なしで無料",
+spend25T:"$1.99 · その25か所をNaver Mapで1タップ",
+spend25S:"明洞・弘大・聖水・漢南 · 6ページPDF + KML · コード不要",
+spendArexT:"AREX直通 US$8.69から：同じ₩13,000の列車",
+spendArexS:"券売機の列を飛ばす · 4.8★ · 即時確定",
+f1q:"気候同行カードがいつも得とは限らないのはなぜ？",f1a:"乗り放題を買う券なので、支払うはずの運賃の合計が券より高いときだけ得です。1日2回×4日はT-moneyで₩12,400、5日券₩15,000より安いので券は負けます。1日4回×4日は₩24,800で券が₩9,800勝ちます。上の表があなたの数字で計算します。",
+f2q:"合計に空港アクセスは入っていますか？",f2a:"気候同行カードは仁川T1・T2では入れないので、空港アクセスは日中のプランに関係なく必ず別払いです。合計には加算しています（既定は各駅停車、そのプランが指定する場合は直通やリムジン）。",
+f3q:"合計に入っていないものは？",f3a:"タクシー、KTX、GTX、新盆唐線、赤い市外バス、ソウル市外のすべて。食事とデータeSIMも別です。タクシーと空港バスはT-moneyで払えます。GTXと新盆唐線はカードは使えますがソウルの券は使えません。",
+allTools:"無料ツール一覧",t1:"注文・アレルギーのカード",t2:"入国の持ち物リスト",freeSheet:"無料プレビューマップ（A4）",esHub:"スペイン語ガイド",
+exitK:"次の一歩",exitT:"持ち帰り方は3つ",exitD:"1ページの速查表は無料。109か所のマップパックはNaver Mapで1タップで開きます。",
+exitFreeT:"$0 無料1ページ韓国チートシート",exitFreeS:"PDF · 1ページ · 無料ダウンロード",
+exitPaidT:"$4.99 → $4.00 · Naver Map 109か所ワンタップパック",exitPaidS:"109か所 · Naver Mapリンク + Googleマップファイル · PDFは36か所 · コードKTBWEEK20（2026年12月13日09:00 KSTまで）",
+bkxT:"AREXに乗るなら、切符を先に",bkxD:"窓口₩13,000、オンラインはUS$8.60から（窓口価格の12%引き）。オンラインなら空港の券売機の列を飛ばせます。急ぐ到着や深夜便なら特に。",
+bkxK:"Klook — US$8.69から ↗",bkxKS:"AREX直通 · 4.8★ · 8.19万件のレビュー · 即時確定",
+bkxD2:"KKday — US$8.60から ↗",bkxDS:"同じAREX切符 · 4.8★ · 12% OFF · 英語で決済",
+bkxN:"アフィリエイトリンクです。少額の手数料を受け取ることがありますが、支払う価格は運営者のページと同じです。",
+qaH:"ソウル 空港バス vs AREX：2026年の早見表",qaTh1:"仁川T1 → ソウル",qaTh2:"片道",
+qaBus:"空港リムジンバス",qaBusS:"6001/6015 · 6701 ₩18,000",qaBusV:"₩17,000–18,000",
+qaExp:"AREX直通",qaExpS:"ノンストップ・43分・座席指定",qaExpV:"₩13,000",qaExpK:"Klook US$8.69 ↗",
+qaAll:"AREX各駅停車",qaAllS:"59分・T-money可",qaAllV:"₩4,750",qaAllV2:"T2 ₩5,350",
+qaCard:"気候同行カードかT-moneyか",qaCardS:"1日券はその日4回・5日券は10回（1日2回）。それ未満はT-money",qaCardV:"₩15,000 · 5日",
+qaNote:"運賃は2026年12月4日に運営者のページで確認：AREX直通₩13,000は割引運賃（通常₩18,500）、各駅停車はT1 ₩4,750・T2 ₩5,350、1回券は₩100増し。T-moneyは1乗車₩1,550、気候同行カードは₩5,000〜20,000＋カード₩3,000。",
+relT:"同じ旅の続き",relEn:"交通・免税・支払いを1ページに",relEs:"スペイン語の完全ガイド",relMap:"運賃つきソウル交通マップ",relAr:"空港 → ホテル・A→Bルート",
+enHub:"交通・免税・支払い — 1ページ",cheatSheet:"簡体字版（中国語）",
+legal:"Korea Travel Bible · 独立したページで、どの運営者・行政機関とも関係ありません。運賃は運営者のページで確認、最終確認 2026-12-04。変更は告知で行われ、運営者のページが最終的な答えです。広告はGoogle AdSense（adssettings.google.comでパーソナライズを解除できます）。Google Analytics 4は訪問を匿名で数えます。他の第三者スクリプトはありません。"
+},
+tw:{
+kicker:"Korea Travel Bible · 免費工具",h1:"機場到市區・每日交通費",
+sub:"從仁川進市區的四種方式，以及氣候同行卡與 T-money 的比較：票價放進計算，不靠猜。",
+cheapest:"你的行程最省的是",s1:"你的行程",
+lDays:"首爾停留天數",lDaysS:"不搭車的休息日也算一天",
+lRides:"每日付費搭乘次數",lRidesS:"一趟＝一次付費；30 分鐘內轉乘免費",
+lOwn:"我已經有 T-money 卡",
+lAir:"機場交通",lAirS:"氣候同行卡在仁川不能用，這一段永遠另外付",
+airRT:"來回",airOW:"單程",airNone:"不含機場",
+lPassCard:"氣候同行卡本身",pcPhysical:"實體卡 · ₩3,000",pcAndroid:"Android 手機 · ₩0",
+s2:"各方案總額",thOpt:"方案",thCost:"總額",
+hint:"總額包含 T-money 卡 ₩3,000（已有卡則 0）、氣候同行卡本身的 ₩3,000，以及選來回時的機場來回票價。",
+s3:"回本門檻",thPass:"票種",thPrice:"價格",thBe:"搭幾次回本",
+beCardNote:"這幾行依你上面選的卡片計算：通行證票價＋實體氣候同行卡 ₩3,000，對上 T-money 卡（沒有卡是 ₩3,000）每趟 ₩1,550。Android 手機版氣候同行卡卡片費 ₩0；已有 T-money 卡時每行大約多兩趟才回本。",
+beNote:"單趟 ₩1,550（紙本單程票 ₩1,650）。氣候同行卡從加值當天起算、不能預先加值，也不能在仁川 T1・T2 進站（只能出站）。GTX A/B/C、新盆唐線、離開首爾的紅色市外巴士都不含。",
+s4:"機場段完整票價",thWay:"進城方式",thTime:"時間",thFare:"票價",
+oExp:"直達・指定座・另購票",tExp:"43 分",tExp2:"51 分",oAllName:"AREX 普通車",
+oAll:"與地鐵同規則・可刷 T-money",tAll:"59 分",tAll2:"66 分",
+oLim:"機場巴士（利木津）",oLimS:"6001/6015 · 6701 為 ₩18,000 · 深夜巴士 ₩17,000–18,000",tLim:"巴士・門到門",
+allNote:"從第 2 航廈普通車 ₩5,350、66 分（直達 51 分）。單程票多 ₩100，₩500 押金在出口閘門退還。",
+optAll:"AREX 普通車 + T-money",optAllS:"最便宜的進城方式，{m}",
+optExp:"AREX 直達 + T-money",optExpS:"最快，{m}，指定座",
+optLim:"機場巴士 + T-money",optLimS:"免轉乘、免爬樓梯",
+optPass:"氣候同行卡 + 機場段",optPassS:"首爾市內無限搭乘",
+optPassS0:"無限搭乘，但你沒有付費搭乘",
+rideSing:"趟",ridesN:"趟",daysN:"天",daySing:"天",perDay:"／天",
+trUp:"$1.99 · 入門地圖 — 明洞・弘大・聖水・漢南 25 處 · 6 頁 PDF + KML ↗",
+bigSub:"第二省的 {next} 是 {y}，你省下 {x}。",
+bigSub0:"沒有付費搭乘：只計算機場段",
+bigWhere:"{d} · {r} · {a}",
+spendK:"比第二方案省 {x}，留給第一晚",
+spendK0:"機場段已算好，第一晚可以免費規劃",
+spendD1T:"免費第一天路線：明洞 → 弘大，7 站",
+spendD1S:"營業時間、價格、走路順序 · 免費、免註冊",
+spend25T:"$1.99 · 那 25 處，Naver Map 一鍵開啟",
+spend25S:"明洞・弘大・聖水・漢南 · 6 頁 PDF + KML · 不用寫程式",
+spendArexT:"AREX 直達 US$8.69 起：同一班 ₩13,000",
+spendArexS:"免排售票機 · 4.8★ · 即時確認",
+f1q:"為什麼氣候同行卡不是永遠划算？",f1a:"它是無限搭乘的票，只有當你原本要付的車資總額高於票價時才划算。一天兩趟、四天是 T-money ₩12,400，低於五日券 ₩15,000，票就輸了。一天四趟、四天是 ₩24,800，票贏 ₩9,800。上面的表就是用你的數字算。",
+f2q:"總額有把機場段算進通行證嗎？",f2a:"沒有。氣候同行卡不能在仁川 T1・T2 進站，所以機場段不論怎麼安排都另外付。總額會加進去：預設普通車，方案指定時則是直達或巴士。",
+f3q:"什麼沒算進總額？",f3a:"計程車、KTX、GTX、新盆唐線、紅色市外巴士與首爾市外的一切。餐費與數據 eSIM 也另計。計程車與機場巴士可刷 T-money；GTX 與新盆唐線可刷卡但首爾通行證不適用。",
+allTools:"全部免費工具",t1:"點餐與過敏卡",t2:"入境檢查清單",freeSheet:"免費預覽地圖（A4）",esHub:"西班牙語指南",
+exitK:"下一步",exitT:"帶走的三種方式",exitD:"一頁速查表免費；109 處地圖包在 Naver Map 一鍵開啟每個地點。",
+exitFreeT:"$0 免費一頁韓國速查表",exitFreeS:"PDF · 一頁 · 免費下載",
+exitPaidT:"$4.99 → $4.00 · Naver Map 109 處一鍵包",exitPaidS:"109 處 · Naver Map 連結 + Google 地圖檔 · PDF 列出 36 處 · 折扣碼 KTBWEEK20 至 2026-12-13 09:00 KST",
+bkxT:"要搭 AREX？先把票買好",bkxD:"櫃檯 ₩13,000，線上 US$8.60 起（比現場價便宜 12%）：線上買就跳過機場售票機的排隊。趕時間或深夜抵達特別值得。",
+bkxK:"Klook — US$8.69 起 ↗",bkxKS:"AREX 直達 · 4.8★ · 8.19 萬則評價 · 即時確認",
+bkxD2:"KKday — US$8.60 起 ↗",bkxDS:"同一張 AREX 票 · 4.8★ · 12% OFF · 英文結帳",
+bkxN:"聯盟連結：我們可能收取小額佣金，你付的價格與營運商官網相同。",
+qaH:"首爾機場巴士 vs AREX：2026 快查價",qaTh1:"仁川 T1 → 首爾",qaTh2:"單程",
+qaBus:"機場巴士（利木津）",qaBusS:"6001/6015 · 6701 ₩18,000",qaBusV:"₩17,000–18,000",
+qaExp:"AREX 直達",qaExpS:"直達、43 分、指定座",qaExpV:"₩13,000",qaExpK:"Klook US$8.69 ↗",
+qaAll:"AREX 普通車",qaAllS:"59 分、可刷 T-money",qaAllV:"₩4,750",qaAllV2:"T2 ₩5,350",
+qaCard:"氣候同行卡還是 T-money？",qaCardS:"一日券＝當天 4 趟 · 五日券＝10 趟（一天 2 趟）；低於此用 T-money",qaCardV:"₩15,000 · 5 天",
+qaNote:"票價於 2026-12-04 在各營運商頁面核對：AREX 直達 ₩13,000 是折扣價（原價 ₩18,500），普通車 T1 ₩4,750・T2 ₩5,350，單程票多 ₩100。T-money 每趟 ₩1,550；氣候同行卡 ₩5,000–20,000，另加卡片 ₩3,000。",
+relT:"同一趟旅程",relEn:"交通、退稅、付款一頁看",relEs:"西班牙語完整指南",relMap:"附票價的首爾交通地圖",relAr:"機場 → 飯店・A→B 路線",
+enHub:"交通、退稅與付款 — 一頁",cheatSheet:"簡體中文版",
+legal:"Korea Travel Bible · 獨立頁面，與任何營運商或政府機關無關。票價取自營運商頁面，最後核對 2026-12-04；票價以公告調整，營運商頁面為最終依據。廣告由 Google AdSense 提供（可在 adssettings.google.com 關閉個人化）。Google Analytics 4 匿名統計流量；沒有其他第三方腳本。"
+},
+cn:{
+kicker:"Korea Travel Bible · 免费工具",h1:"机场到市区・每天交通费",
+sub:"从仁川进市区的四种方式，以及气候同行卡与 T-money 的对比：把票价算进去，不靠猜。",
+cheapest:"你的行程最省的是",s1:"你的行程",
+lDays:"首尔停留天数",lDaysS:"不坐车的休息日也算一天",
+lRides:"每天付费乘坐次数",lRidesS:"一次＝一次付费；30 分钟内换乘免费",
+lOwn:"我已有 T-money 卡",
+lAir:"机场交通",lAirS:"气候同行卡在仁川不能用，这一段永远另付",
+airRT:"往返",airOW:"单程",airNone:"不含机场",
+lPassCard:"气候同行卡本身",pcPhysical:"实体卡 · ₩3,000",pcAndroid:"安卓手机 · ₩0",
+s2:"各方案总额",thOpt:"方案",thCost:"总额",
+hint:"总额含 T-money 卡 ₩3,000（已有卡则为 0）、气候同行卡本身的 ₩3,000，以及选往返时的机场往返票价。",
+s3:"回本门槛",thPass:"票种",thPrice:"价格",thBe:"坐几次回本",
+beCardNote:"这几行按你上面选的卡计算：通行证票价＋实体气候同行卡 ₩3,000，对比 T-money 卡（没有卡为 ₩3,000）每趟 ₩1,550。安卓手机版气候同行卡卡费 ₩0；已有 T-money 卡时每行大约多两趟才回本。",
+beNote:"单趟 ₩1,550（纸质单程票 ₩1,650）。气候同行卡从充值当天起算、不能预先充值，也不能在仁川 T1・T2 进站（只能出站）。GTX A/B/C、新盆唐线、离开首尔的红色市外巴士都不含。",
+s4:"机场段完整票价",thWay:"进城方式",thTime:"时间",thFare:"票价",
+oExp:"直达・指定座・另购票",tExp:"43 分",tExp2:"51 分",oAllName:"AREX 普通车",
+oAll:"与地铁同规则・可刷 T-money",tAll:"59 分",tAll2:"66 分",
+oLim:"机场大巴（利木津）",oLimS:"6001/6015 · 6701 为 ₩18,000 · 深夜大巴 ₩17,000–18,000",tLim:"大巴・门到门",
+allNote:"从第 2 航站楼普通车 ₩5,350、66 分（直达 51 分）。单程票多 ₩100，₩500 押金在出口闸机退还。",
+optAll:"AREX 普通车 + T-money",optAllS:"最便宜的进城方式，{m}",
+optExp:"AREX 直达 + T-money",optExpS:"最快，{m}，指定座",
+optLim:"机场大巴 + T-money",optLimS:"免换乘、免爬楼",
+optPass:"气候同行卡 + 机场段",optPassS:"首尔市内无限乘坐",
+optPassS0:"无限乘坐，但你没有付费乘坐",
+rideSing:"趟",ridesN:"趟",daysN:"天",daySing:"天",perDay:"／天",
+trUp:"$1.99 · 入门地图 — 明洞・弘大・圣水・汉南 25 处 · 6 页 PDF + KML ↗",
+bigSub:"第二省的 {next} 是 {y}，你省下 {x}。",
+bigSub0:"没有付费乘坐：只算机场段",
+bigWhere:"{d} · {r} · {a}",
+spendK:"比第二方案省 {x}，留给第一晚",
+spendK0:"机场段已经算好，第一晚可以免费规划",
+spendD1T:"免费第一天路线：明洞 → 弘大，7 站",
+spendD1S:"营业时间、价格、走路顺序 · 免费、免注册",
+spend25T:"$1.99 · 那 25 处，Naver Map 一键打开",
+spend25S:"明洞・弘大・圣水・汉南 · 6 页 PDF + KML · 不用写代码",
+spendArexT:"AREX 直达 US$8.69 起：同一班 ₩13,000",
+spendArexS:"免排售票机 · 4.8★ · 即时确认",
+f1q:"为什么气候同行卡不是永远划算？",f1a:"它是无限乘坐的票，只有当你原本要付的车费总额高于票价时才划算。一天两趟、四天是 T-money ₩12,400，低于五日券 ₩15,000，票就输了。一天四趟、四天是 ₩24,800，票赢 ₩9,800。上面的表就是用你的数字算的。",
+f2q:"总额有没有把机场段算进通行证？",f2a:"没有。气候同行卡不能在仁川 T1・T2 进站，所以机场段无论怎么安排都另付。总额会加进去：默认普通车，方案指定时则是直达或大巴。",
+f3q:"什么没算进总额？",f3a:"出租车、KTX、GTX、新盆唐线、红色市外巴士与首尔以外的一切。餐费和流量 eSIM 也另算。出租车和机场大巴可刷 T-money；GTX 与新盆唐线可刷卡但首尔通行证不适用。",
+allTools:"全部免费工具",t1:"点餐与过敏卡",t2:"入境清单",freeSheet:"免费预览地图（A4）",esHub:"西班牙语指南",
+exitK:"下一步",exitT:"带走的三种方式",exitD:"一页速查表免费；109 处地图包在 Naver Map 一键打开每个地点。",
+exitFreeT:"$0 免费一页韩国速查表",exitFreeS:"PDF · 一页 · 免费下载",
+exitPaidT:"$4.99 → $4.00 · Naver Map 109 处一键包",exitPaidS:"109 处 · Naver Map 链接 + Google 地图文件 · PDF 列出 36 处 · 折扣码 KTBWEEK20 至 2026-12-13 09:00 KST",
+bkxT:"要坐 AREX？先把票买好",bkxD:"柜台 ₩13,000，线上 US$8.60 起（比现场价便宜 12%）：线上买就跳过机场售票机的排队。赶时间或深夜到达特别值得。",
+bkxK:"Klook — US$8.69 起 ↗",bkxKS:"AREX 直达 · 4.8★ · 8.19 万条评价 · 即时确认",
+bkxD2:"KKday — US$8.60 起 ↗",bkxDS:"同一张 AREX 票 · 4.8★ · 12% OFF · 英文结账",
+bkxN:"联盟链接：我们可能收取小额佣金，你付的价格与运营商官网相同。",
+qaH:"首尔机场大巴 vs AREX：2026 快查价",qaTh1:"仁川 T1 → 首尔",qaTh2:"单程",
+qaBus:"机场大巴（利木津）",qaBusS:"6001/6015 · 6701 ₩18,000",qaBusV:"₩17,000–18,000",
+qaExp:"AREX 直达",qaExpS:"直达、43 分、指定座",qaExpV:"₩13,000",qaExpK:"Klook US$8.69 ↗",
+qaAll:"AREX 普通车",qaAllS:"59 分、可刷 T-money",qaAllV:"₩4,750",qaAllV2:"T2 ₩5,350",
+qaCard:"气候同行卡还是 T-money？",qaCardS:"一日券＝当天 4 趟 · 五日券＝10 趟（一天 2 趟）；低于此用 T-money",qaCardV:"₩15,000 · 5 天",
+qaNote:"票价于 2026-12-04 在各运营商页面核对：AREX 直达 ₩13,000 是折扣价（原价 ₩18,500），普通车 T1 ₩4,750・T2 ₩5,350，单程票多 ₩100。T-money 每趟 ₩1,550；气候同行卡 ₩5,000–20,000，另加卡片 ₩3,000。",
+relT:"同一趟旅程",relEn:"交通、退税、付款一页看",relEs:"西班牙语完整指南",relMap:"带票价的首尔交通地图",relAr:"机场 → 酒店・A→B 路线",
+enHub:"交通、退税与付款 — 一页",cheatSheet:"繁体中文版",
+legal:"Korea Travel Bible · 独立页面，与任何运营商或政府机关无关。票价取自运营商页面，最后核对 2026-12-04；票价按公告调整，运营商页面为最终依据。广告由 Google AdSense 提供（可在 adssettings.google.com 关闭个性化）。Google Analytics 4 匿名统计流量；没有其他第三方脚本。"
+}
+};
 
 var lang="en";
-try{var q=(location.search.match(/[?&]lang=(en|es)\b/)||[])[1];
-if(q)lang=q;else if((navigator.language||"").toLowerCase().indexOf("es")===0)lang="es";}catch(e){}
+try{var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1];
+var nl=(navigator.language||"").toLowerCase();
+if(q)lang=q;else if(nl.indexOf("ja")===0)lang="ja";
+else if(nl.indexOf("zh")===0)lang=(nl.indexOf("tw")>0||nl.indexOf("hk")>0||nl.indexOf("hant")>0)?"tw":"cn";
+else if(nl.indexOf("es")===0)lang="es";}catch(e){}
 function t(k){return (T[lang]&&T[lang][k])||T.en[k]||"";}
 
 var F={base:1550,ticket:1650,card:3000,all1:4750,all2:5350,express:13000,limo:17000,
 passes:[[1,5000],[2,8000],[3,10000],[5,15000],[7,20000]]};
-var state={port:"T1",days:4,rides:3,ret:true,own:false,pcMobile:false};
+var state={port:"T1",days:4,rides:3,air:"rt",own:false,pcMobile:false};
 
 var META={
-en:{title:"How much is the Seoul airport bus? 2026: ₩17,000 vs ₩13,000 AREX",
-desc:"Seoul airport: bus ₩17,000–18,000, AREX ₩13,000, all-stop train ₩4,750 — plus whether the Climate Card beats T-money for your days. 2026 fares, free, no login.",
-ogTitle:"Seoul airport bus ₩17,000 vs AREX ₩13,000 — 2026 fares",
-ogDesc:"Bus, express train and all-stop train from Incheon, and whether the Climate Card pass beats T-money for your days. 2026 fares, free.",
+en:{title:"Seoul Subway & Airport Bus Fare Calculator (2026) — Climate Card or T-money?",
+desc:"How much is the Seoul airport bus or subway in 2026? Bus ₩17,000–18,000, AREX ₩13,000, subway ₩1,550 — and is the Climate Card worth it for your days? Pick your days, rides and airport trip: the cheaper total in one second. Free, no login.",
+ogTitle:"Seoul subway & airport bus fare calculator (2026) — Climate Card or T-money?",
+ogDesc:"Bus ₩17,000–18,000, AREX ₩13,000, subway ₩1,550. Pick your days and rides: the cheaper plan, in one second. 2026 fares, free.",
 locale:"en_US"},
-es:{title:"¿Cuánto cuesta el bus del aeropuerto de Seúl? 2026: ₩17.000 vs ₩13.000 AREX",
-desc:"Bus del aeropuerto ₩17.000–18.000, AREX exprés ₩13.000, tren con paradas ₩4.750 — y si el pase Climate Card sale mejor que la T-money para tus días. Tarifas 2026, gratis, sin registro.",
-ogTitle:"Bus del aeropuerto de Seúl vs AREX — tarifas 2026",
-ogDesc:"Bus, exprés y tren con paradas desde Incheon, y si la Climate Card sale mejor que la T-money. Tarifas 2026, gratis.",
-locale:"es_ES"}};
+es:{title:"Calculadora de tarifas del metro y bus del aeropuerto de Seúl (2026) — ¿Climate Card o T-money?",
+desc:"¿Cuánto cuesta el bus o el metro desde el aeropuerto de Seúl en 2026? Bus ₩17.000–18.000, AREX ₩13.000, metro ₩1.550 — ¿y la Climate Card vale la pena para tus días? Elige días, trayectos y aeropuerto: el total más barato en un segundo. Gratis, sin registro.",
+ogTitle:"Metro y bus del aeropuerto de Seúl: calculadora 2026 — ¿Climate Card o T-money?",
+ogDesc:"Bus ₩17.000–18.000, AREX ₩13.000, metro ₩1.550. Con tus días y trayectos, el plan más barato en un segundo. Tarifas 2026, gratis.",
+locale:"es_ES"},
+ja:{title:"ソウル地下鉄・空港バス料金計算機（2026）— 気候同行カードとT-moneyどっちが得？",
+desc:"ソウル空港バスはいくら？2026年の運賃：リムジン₩17,000–18,000、AREX直通₩13,000、地下鉄₩1,550。気候同行カードはあなたの日程で得か？日数・乗車回数・空港往復を選ぶと1秒で安い方が出ます。無料・ログイン不要。",
+ogTitle:"ソウル地下鉄・空港バスの料金計算機（2026）— 気候同行カード or T-money",
+ogDesc:"リムジン₩17,000–18,000、AREX₩13,000、地下鉄₩1,550。日数と乗車回数を入れると1秒で安い方。2026年運賃・無料。",
+locale:"ja_JP"},
+tw:{title:"首爾地鐵・機場巴士票價計算機（2026）— 氣候同行卡還是 T-money 划算？",
+desc:"首爾機場巴士多少錢？2026 票價：巴士 ₩17,000–18,000、AREX 直達 ₩13,000、地鐵 ₩1,550。氣候同行卡對你的天數划算嗎？選天數、趟數與機場來回，1 秒算出便宜的方案。免費、免登入。",
+ogTitle:"首爾地鐵・機場巴士票價計算機（2026）— 氣候同行卡或 T-money",
+ogDesc:"巴士 ₩17,000–18,000、AREX ₩13,000、地鐵 ₩1,550。輸入天數與趟數，1 秒判定。2026 票價、免費。",
+locale:"zh_TW"},
+cn:{title:"首尔地铁・机场巴士票价计算器（2026）— 气候同行卡还是 T-money 划算？",
+desc:"首尔机场大巴多少钱？2026 票价：大巴 ₩17,000–18,000、AREX 直达 ₩13,000、地铁 ₩1,550。气候同行卡对你的天数划算吗？选天数、趟数和机场往返，1 秒算出便宜的方案。免费、免登录。",
+ogTitle:"首尔地铁・机场大巴票价计算器（2026）— 气候同行卡或 T-money",
+ogDesc:"大巴 ₩17,000–18,000、AREX ₩13,000、地铁 ₩1,550。输入天数和趟数，1 秒判定。2026 票价、免费。",
+locale:"zh_CN"}};
 
 function applyMeta(){
   var m=META[lang]||META.en;
@@ -510,14 +776,14 @@ function n(x){return "₩"+(lang==="es"?grp(x):x.toLocaleString("en-US"));}
 
 function safePass(days){for(var i=0;i<F.passes.length;i++){if(F.passes[i][0]>=days)return F.passes[i];}return F.passes[F.passes.length-1];}
 
-function airportLeg(price){return price*(state.ret?2:1);}
+function airportLegs(){return state.air==="rt"?2:(state.air==="ow"?1:0);}
+function airportLeg(price){return price*airportLegs();}
 
 function plans(){
   var tmCard=state.own?0:F.card;
   var passCard=state.pcMobile?0:F.card;
   var all=state.port==="T2"?F.all2:F.all1;
   var ridesTotal=state.days*state.rides*F.base;
-  var legs=state.ret?2:1;
   var mAll=t(state.port==="T2"?"tAll2":"tAll");
   var mExp=t(state.port==="T2"?"tExp2":"tExp");
   var out=[];
@@ -525,7 +791,7 @@ function plans(){
   out.push({k:"optExp",cost:tmCard+airportLeg(F.express)+ridesTotal,note:t("optExpS").replace("{m}",mExp)});
   out.push({k:"optLim",cost:tmCard+airportLeg(F.limo)+ridesTotal,note:t("optLimS")});
   var p=safePass(state.days);
-  out.push({k:"optPass",cost:passCard+p[1]+airportLeg(all),note:(state.rides?t("optPassS"):t("optPassS0"))+" · "+p[0]+"d "+n(p[1])});
+  out.push({k:"optPass",cost:passCard+p[1]+airportLeg(all),note:(state.rides?t("optPassS"):t("optPassS0"))+" · "+p[0]+" "+(p[0]===1?t("daySing"):t("daysN"))+" "+n(p[1])});
   return out;
 }
 
@@ -541,6 +807,8 @@ function render(){
   for(var i=0;i<btns.length;i++)btns[i].setAttribute("aria-pressed",btns[i].getAttribute("data-p")===state.port?"true":"false");
   var pcs=document.querySelectorAll("#passcard button");
   for(var q=0;q<pcs.length;q++)pcs[q].setAttribute("aria-pressed",(pcs[q].getAttribute("data-pc")==="1")===state.pcMobile?"true":"false");
+  var abs=document.querySelectorAll("#airport button");
+  for(var a=0;a<abs.length;a++)abs[a].setAttribute("aria-pressed",abs[a].getAttribute("data-a")===state.air?"true":"false");
 
   var list=plans().slice().sort(function(a,b){return a.cost-b.cost;});
   var min=list[0].cost;
@@ -551,13 +819,22 @@ function render(){
   document.getElementById("rows").innerHTML=html;
 
   document.getElementById("bigVal").textContent=n(min);
-  var diff=list[1]?list[1].cost-min:0;
+  document.getElementById("bigName").textContent=t(list[0].k);
+  document.getElementById("miniVal").textContent=n(min);
+  document.getElementById("miniName").textContent=t(list[0].k);
+  var next=list[1]?list[1].cost:min;
+  var diff=next-min;
   var dw=(state.days+" "+(state.days===1?t("daySing"):t("daysN")));
   var rw=(state.rides+" "+(state.rides===1?t("rideSing"):t("ridesN")));
+  var air=t(state.air==="rt"?"airRT":(state.air==="ow"?"airOW":"airNone"));
   var sub=(state.rides>0)
-    ? t("bigSub").replace("{d}",dw).replace("{r}",rw).replace("{x}",n(diff))
+    ? t("bigSub").replace("{next}",t(list[1]?list[1].k:list[0].k)).replace("{y}",n(next)).replace("{x}",n(diff))
     : t("bigSub0");
-  document.getElementById("bigSub").textContent=t(list[0].k)+" — "+sub;
+  document.getElementById("bigSub").textContent=sub;
+  document.getElementById("bigWhere").textContent=t("bigWhere").replace("{d}",dw).replace("{r}",rw).replace("{a}",air);
+  document.getElementById("spendK").textContent=(state.rides>0&&diff>0)
+    ? t("spendK").replace("{x}",n(diff))
+    : t("spendK0");
 
   var be="";
   var cardDelta=(state.pcMobile?0:F.card)-(state.own?0:F.card);
@@ -586,13 +863,16 @@ function i18nPaint(){
 function exitLinks(){
   var u="?utm_source=ktb_tools&utm_medium=banner&utm_campaign=tool_to_creem&discount_code=KTBWEEK20";
   var f=document.getElementById("exitFree"),p=document.getElementById("exitPaid");
-  if(f)f.setAttribute("href",lang==="es"?"/es/korea-es-army-1pager.pdf":"/free/en-1pager.pdf");
+  var PDF={en:"/free/en-1pager.pdf",es:"/es/korea-es-army-1pager.pdf",ja:"/free/ja-1pager.pdf",tw:"/free/tw-1pager.pdf",cn:"/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf"};
+  if(f)f.setAttribute("href",PDF[lang]||PDF.en);
+  var ra=document.getElementById("relAround");
+  if(ra)ra.setAttribute("href","/hub/around/?lang="+(lang==="en"?"en":lang));
   if(p)p.setAttribute("href","https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t"+u);
 }
 
 (function(){
   var box=document.getElementById("langs");
-  [["en","EN"],["es","ES"]].forEach(function(p){
+  [["en","EN"],["es","ES"],["ja","日本語"],["tw","繁中"],["cn","简中"]].forEach(function(p){
     var b=document.createElement("button");b.type="button";b.textContent=p[1];b.setAttribute("data-l",p[0]);
     b.addEventListener("click",function(){lang=p[0];i18nPaint();});
     box.appendChild(b);
@@ -611,8 +891,11 @@ document.querySelectorAll(".step button").forEach(function(b){
     render();
   });
 });
-document.getElementById("ret").addEventListener("change",function(){state.ret=this.checked;render();});
 document.getElementById("own").addEventListener("change",function(){state.own=this.checked;render();});
+document.getElementById("airport").addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  state.air=b.getAttribute("data-a");render();
+});
 document.getElementById("passcard").addEventListener("click",function(e){
   var b=e.target.closest("button");if(!b)return;
   state.pcMobile=b.getAttribute("data-pc")==="1";render();
@@ -622,7 +905,7 @@ i18nPaint();
 })();
 </script>
 <script src="/assets/ktb-pdf-track.js?v=20261206b" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261206c" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261207a" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->
 <style>

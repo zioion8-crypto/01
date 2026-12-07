@@ -174,10 +174,13 @@
 
   <url>
     <loc>https://koreatravelbible.com/tools/subway-cost-calc/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/subway-cost-calc/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=tw"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=cn"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/subway-cost-calc/"/>
   </url>

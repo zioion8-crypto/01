@@ -88,7 +88,7 @@
       '/',
       onHub ? '/#trip-prep' : '/' + L + '/#trip-prep',
       withLang(PATHS.map, ['en', 'ja', 'tw', 'cn', 'es']),
-      withLang(PATHS.fare, ['en', 'es']),
+      withLang(PATHS.fare, ['en', 'ja', 'tw', 'cn', 'es']),
       withLang(PATHS.order, ['en', 'ja', 'tw', 'cn', 'es'])
     ];
   }
