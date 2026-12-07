@@ -446,6 +446,7 @@ function $(s){ return document.querySelector(s); }
 function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 function fill(s, o){ return s.replace(/\{(\w+)\}/g, function(m, k){ return o[k] != null ? o[k] : m; }); }
 function nm(id){ var a = AN[id]; return a ? (a.n[lang] || a.n.en) : ''; }
+function nmShort(id){ var a = AN[id]; return a ? ((a.s && (a.s[lang] || a.s.en)) || a.n[lang] || a.n.en) : ''; }
 function hav(a, b){
   var R = 6371, r = Math.PI / 180;
   var dLa = (b.lat - a.lat) * r, dLo = (b.lng - a.lng) * r;
@@ -476,7 +477,7 @@ function spotCount(n){ return n === 1 ? t('oneStop') : fill(t('stopsS'), {n: n})
 function minTxt(n){ return (lang === 'en' || lang === 'es') ? n + ' ' + t('minS') : n + t('minS'); }
 function linePill(ln){
   var c = D.lcol[ln] || '#3f6b55';
-  var txt = (ln === 'A') ? 'A' : (ln === 'GJ' ? 'GJ' : (ln === 'B' ? 'B' : ln));
+  var txt = (ln === 'A') ? 'AREX' : (ln === 'GJ' ? 'GJ' : (ln === 'B' ? 'B' : ln));
   return '<i class="lnp" style="background:' + c + '">' + esc(txt) + '</i>';
 }
 
@@ -715,7 +716,7 @@ function setMeta(){
 function chipHTML(a){
   var on = S.sel.indexOf(a.id) > -1;
   return '<button type="button" data-id="' + a.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
-    '<span class="em" aria-hidden="true">' + a.em + '</span><span class="nm">' + esc(a.n[lang] || a.n.en) +
+    '<span class="em" aria-hidden="true">' + a.em + '</span><span class="nm">' + esc(nmShort(a.id)) +
     '</span><span class="ck" aria-hidden="true">✓</span></button>';
 }
 function paintPick(){
@@ -724,7 +725,7 @@ function paintPick(){
     grid.hidden = true;
     picked.hidden = false;
     picked.innerHTML = S.sel.map(function(id){
-      return '<span class="pc"><span aria-hidden="true">' + AN[id].em + '</span>' + esc(nm(id)) +
+      return '<span class="pc"><span aria-hidden="true">' + AN[id].em + '</span>' + esc(nmShort(id)) +
         '<i role="button" tabindex="0" data-rm="' + id + '" aria-label="' + esc(nm(id)) + '">×</i></span>';
     }).join('') + '<button type="button" class="chg" id="chgBtn">＋ ' + esc(t('s1')) + '</button>';
     var cb = $('#chgBtn');
@@ -756,7 +757,7 @@ function paintStay(){
   var box = $('#staychips');
   box.innerHTML = D.anchors.map(function(a){
     return '<button type="button" data-stay="' + a.id + '" aria-pressed="' + (S.stay === a.id ? 'true' : 'false') + '">' +
-      '<span class="em" aria-hidden="true">' + a.em + '</span>' + esc(a.n[lang] || a.n.en) + '</button>';
+      '<span class="em" aria-hidden="true">' + a.em + '</span>' + esc(nmShort(a.id)) + '</button>';
   }).join('');
   $('#rainBtn').setAttribute('aria-pressed', S.rain ? 'true' : 'false');
 }

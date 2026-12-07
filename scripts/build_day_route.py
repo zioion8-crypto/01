@@ -69,6 +69,8 @@ BUS = {
     '401': ['seoul-station', 'myeongdong', 'coex'],
 }
 
+SHORT = {'seoul-station': ('Seoul Station', 'ソウル駅', '首爾站', '首尔站', 'Seúl'), 'namdaemun': ('Namdaemun', '南大門', '南大門', '南大门', 'Namdaemun'), 'myeongdong': ('Myeongdong', '明洞', '明洞', '明洞', 'Myeongdong'), 'namsan': ('Namsan', '南山', '南山', '南山', 'Namsan'), 'gyeongbokgung': ('Gyeongbokgung', '景福宮', '景福宮', '景福宫', 'Gyeongbokgung'), 'bukchon': ('Bukchon', '北村', '北村', '北村', 'Bukchon'), 'insadong': ('Insadong', '仁寺洞', '仁寺洞', '仁寺洞', 'Insadong'), 'gwangjang': ('Gwangjang', '広蔵市場', '廣藏市場', '广藏市场', 'Gwangjang'), 'ikseondong': ('Ikseondong', '益善洞', '益善洞', '益善洞', 'Ikseondong'), 'hongdae': ('Hongdae', '弘大', '弘大', '弘大', 'Hongdae'), 'yeonnam': ('Yeonnam', '延南', '延南', '延南', 'Yeonnam'), 'seongsu': ('Seongsu', '聖水', '聖水', '圣水', 'Seongsu'), 'hannam': ('Hannam', '漢南', '漢南', '汉南', 'Hannam'), 'itaewon': ('Itaewon', '梨泰院', '梨泰院', '梨泰院', 'Itaewon'), 'gangnam': ('Gangnam', '江南', '江南', '江南', 'Gangnam'), 'coex': ('COEX', 'COEX', 'COEX', 'COEX', 'COEX'), 'jamsil': ('Jamsil', '蚕室', '蠶室', '蚕室', 'Jamsil'), 'yeouido': ('Yeouido', '汝矣島', '汝矣島', '汝矣岛', 'Yeouido')}
+
 # ---------------------------------------------------------------- subway
 SEQ = {
     '1': ['서울역', '시청', '종각', '종로3가', '종로5가', '동대문', '동묘앞', '신설동', '제기동', '청량리', '회기'],
@@ -259,7 +261,8 @@ def write(adj, ids):
         'anchors': [
             {'id': a[0], 'lat': a[1], 'lng': a[2], 'em': a[4],
              'st': [list(x) for x in a[3]], 'bus': [r for r, s in BUS.items() if a[0] in s],
-             'n': dict(zip(('en', 'ja', 'tw', 'cn', 'es'), a[5]))}
+             'n': dict(zip(('en', 'ja', 'tw', 'cn', 'es'), a[5])),
+             's': dict(zip(('en', 'ja', 'tw', 'cn', 'es'), SHORT[a[0]]))}
             for a in ANCHORS],
         'lines': SEQ, 'gj': [list(e) for e in GJ], 'lmin': LMIN, 'wait': WAIT,
         'transfer': TRANSFER, 'lcol': LINE_COLOR, 'stn': STN, 'spots': lean,
