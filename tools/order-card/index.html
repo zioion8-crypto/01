@@ -201,6 +201,7 @@ footer a{color:var(--brand);font-weight:600}
 .bustip{background:#f2f8f4;border:1px solid #cfe3d7;border-radius:12px;padding:10px 12px;margin:0 0 14px}
 .bustip b{display:block;font-size:13.4px;font-weight:800;color:#2f5745;line-height:1.35}
 .bustip span{display:block;font-size:12.4px;color:#4f6b5c;margin-top:3px;line-height:1.45}
+.busmore a{color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:359px){.tabs button{font-size:10.4px}}
 </style>
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261130c">
@@ -301,6 +302,7 @@ footer a{color:var(--brand);font-weight:600}
   <div class="grid one" id="g-topup"></div>
 
   <p class="note" data-i18n="busNote">A blue or green bus is ₩1,500 a ride with a card, and 183 of Seoul's 396 city bus routes no longer take cash at all — charge the card before you board. Cash and card cost the same for one ride; the transfer discount only works when you also tap off.</p>
+  <p class="hint busmore"><a href="/tools/subway-cost-calc/" data-i18n="busMore">Top up: cash only — what works with a foreign card</a></p>
   </div>
 
   <div class="panel" id="panel-pharm" role="tabpanel" aria-labelledby="tab-pharm" hidden>
@@ -515,7 +517,7 @@ cardLabelTaxi:"Show this to the driver",cardLabelBus:"Show this to the driver or
 z1:"Which stop are you getting off at?",z2:"Say it on the bus",z3:"Top up the card at the counter",
 busTipB:"Tap on at the front door, tap off at the back door",
 emptyBus:"Nothing picked yet. Choose your stop, a line for the driver, or the top-up line for the counter.",
-busNote:"A blue or green bus is ₩1,500 a ride with a card, and 183 of Seoul's 396 city bus routes no longer take cash at all — charge the card before you board. Cash and card cost the same for one ride; the transfer discount only works when you also tap off.",
+busNote:"A blue or green bus is ₩1,500 a ride with a card, and 183 of Seoul's 396 city bus routes no longer take cash at all — charge the card before you board. Cash and card cost the same for one ride; the transfer discount only works when you also tap off.",busMore:"Top up: cash only — what works with a foreign card",
 tabsLabel:"Card type",destCardSub:"Take me to this address",
 t1:"Where to?",t2:"Say it to the driver",p1:"What do you need?",p2:"Say this too",b1:"Skin and products",b2:"At the counter",
 destLabel:"Paste the Korean address or place name",destPh:"서울 성동구 연무장길 12",
@@ -570,7 +572,7 @@ cardLabelTaxi:"Enseña esto al taxista",cardLabelBus:"Enseña esto al conductor 
 z1:"¿En qué parada te bajas?",z2:"Dilo en el autobús",z3:"Recarga la tarjeta en el mostrador",
 busTipB:"Marca al subir por la puerta delantera y al bajar por la trasera",
 emptyBus:"Nada elegido todavía. Elige tu parada, una frase para el conductor o la de recarga para el mostrador.",
-busNote:"El bus azul o verde cuesta ₩1.500 por viaje con tarjeta, y 183 de las 396 líneas urbanas de Seúl ya no aceptan efectivo: lleva la tarjeta cargada antes de subir. Efectivo y tarjeta cuestan lo mismo en un viaje; el descuento por transbordo solo funciona si también marcas al bajar.",
+busNote:"El bus azul o verde cuesta ₩1.500 por viaje con tarjeta, y 183 de las 396 líneas urbanas de Seúl ya no aceptan efectivo: lleva la tarjeta cargada antes de subir. Efectivo y tarjeta cuestan lo mismo en un viaje; el descuento por transbordo solo funciona si también marcas al bajar.",busMore:"Recargar: solo efectivo — qué funciona con una tarjeta extranjera",
 tabsLabel:"Tipo de tarjeta",destCardSub:"Lléveme a esta dirección",
 t1:"¿A dónde vamos?",t2:"Díselo al taxista",p1:"¿Qué necesitas?",p2:"Di esto también",b1:"Piel y productos",b2:"En el mostrador",
 destLabel:"Pega la dirección o el nombre en coreano",destPh:"서울 성동구 연무장길 12",
@@ -625,7 +627,7 @@ cardLabelTaxi:"運転手に見せてください",cardLabelBus:"運転手・レ�
 z1:"どの停留所で降りますか",z2:"バスの中で伝える",z3:"カードをチャージする",
 busTipB:"乗るときは前の扉、降りるときは後ろの扉でタッチ",
 emptyBus:"まだ何も選ばれていません。降りる停留所、運転手に伝える一言、チャージの一言から選んでください。",
-busNote:"青・緑のバスは交通カードで₩1,500。ソウル市内396路線のうち183路線は現金を一切受け付けません。乗る前にカードをチャージしておいてください。1回の運賃は現金もカードも同じですが、乗り継ぎ割引は降りるときのタッチが必要です。",
+busNote:"青・緑のバスは交通カードで₩1,500。ソウル市内396路線のうち183路線は現金を一切受け付けません。乗る前にカードをチャージしておいてください。1回の運賃は現金もカードも同じですが、乗り継ぎ割引は降りるときのタッチが必要です。",busMore:"チャージは現金のみ——海外カードで使える方法",
 tabsLabel:"カードの種類",destCardSub:"この住所までお願いします",
 t1:"どこまで行きますか",t2:"運転手に伝える",p1:"何が必要ですか",p2:"これも伝える",b1:"肌・商品",b2:"レジで",
 destLabel:"韓国語の住所・店名を貼り付け",destPh:"서울 성동구 연무장길 12",
@@ -680,7 +682,7 @@ cardLabelTaxi:"給計程車司機看",cardLabelBus:"給司機或櫃檯看",cardL
 z1:"要在哪一站下車？",z2:"在公車上說",z3:"到櫃檯儲值",
 busTipB:"上車刷前門、下車刷後門",
 emptyBus:"還沒選任何項目。選下車的站、要跟司機說的話，或櫃檯儲值那句。",
-busNote:"藍色、綠色公車用交通卡一趟₩1,500；首爾396條市區公車路線中有183條完全不收現金——上車前先儲好卡。單趟現金和卡片同價，但轉乘優惠要在下車時也刷卡才算。",
+busNote:"藍色、綠色公車用交通卡一趟₩1,500；首爾396條市區公車路線中有183條完全不收現金——上車前先儲好卡。單趟現金和卡片同價，但轉乘優惠要在下車時也刷卡才算。",busMore:"儲值只收現金——國外卡能用的方式",
 tabsLabel:"卡片種類",destCardSub:"請到這個地址",
 t1:"要去哪裡",t2:"跟司機說",p1:"需要什麼",p2:"也一起說",b1:"肌膚·商品",b2:"結帳時",
 destLabel:"貼上韓文地址或店名",destPh:"서울 성동구 연무장길 12",
@@ -735,7 +737,7 @@ cardLabelTaxi:"给出租车司机看",cardLabelBus:"给司机或柜台看",cardL
 z1:"要在哪一站下车？",z2:"在公交上说",z3:"到柜台充值",
 busTipB:"上车刷前门、下车刷后门",
 emptyBus:"还没选任何项目。选下车站、要对司机说的话，或柜台充值那句。",
-busNote:"蓝色、绿色公交刷交通卡一趟₩1,500；首尔396条市区公交线路中有183条完全不收现金——上车前先充好卡。单趟现金和卡片同价，但换乘优惠要在下车时也刷卡才算。",
+busNote:"蓝色、绿色公交刷交通卡一趟₩1,500；首尔396条市区公交线路中有183条完全不收现金——上车前先充好卡。单趟现金和卡片同价，但换乘优惠要在下车时也刷卡才算。",busMore:"充值只收现金——国外卡能用的方式",
 tabsLabel:"卡片类型",destCardSub:"请到这个地址",
 t1:"要去哪里",t2:"跟司机说",p1:"需要什么",p2:"也一起说",b1:"肌肤·商品",b2:"结账时",
 destLabel:"粘贴韩文地址或店名",destPh:"서울 성동구 연무장길 12",
