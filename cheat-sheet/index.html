@@ -2,13 +2,35 @@
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
-<!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
+<!-- KTB /cheat-sheet/ 2026-12-08 — mainland China first, same rule as /cn/ and
+     /hub/nearby/cn/: nothing on the render path waits for a blocked domain. GA4
+     (G-LZJCQWM2YS) stays for visitors who can reach Google, but gtag.js is requested only
+     after the page has loaded and gone idle. No AdSense, no affiliate script on this page
+     (/privacy.html §5–6). -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-LZJCQWM2YS');
+  (function(){
+    function fetchTag(){
+      try{
+        if (window.__ktbGtagLoaded) return;
+        if (navigator.connection && navigator.connection.saveData) return;
+        window.__ktbGtagLoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS';
+        document.head.appendChild(s);
+      }catch(e){}
+    }
+    function whenIdle(){
+      if (window.requestIdleCallback) requestIdleCallback(fetchTag, {timeout: 2500});
+      else setTimeout(fetchTag, 800);
+    }
+    if (document.readyState === 'complete') whenIdle();
+    else window.addEventListener('load', whenIdle, {once: true});
+  })();
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
@@ -32,7 +54,7 @@
 <!--
   Korea Travel Bible 简体中文轻量镜像 / Korea Travel Bible
   设计约束（중국 본토 접속 대비）:
-  - 外部请求只有 Google 统计与广告代码：无 CDN、无 Google Fonts、无 Google Maps、无外部图片
+  - 外部请求只有 Google 统计代码（页面载入完后才请求）：无 CDN、无 Google Fonts、无 Google Maps、无外部图片
   - 只用系统字体 + 内联 CSS + 极少量内联 JS
   - 地图一律用 Naver 深링크(map.naver.com / nmap://)，不依赖 Google
   内容 기준일: 2026-11-28 / 机场交通 및 深夜巴士 2026-11-28 复核
@@ -203,9 +225,9 @@ details p{margin:7px 0 0;color:var(--ink2)}
   ]
 }
 </script>
-<!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
-<meta name="google-adsense-account" content="ca-pub-1023156495402454">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1023156495402454" crossorigin="anonymous"></script>
+<!-- No AdSense and no affiliate script on the Simplified Chinese pages (2026-12-08): the
+     ad and affiliate domains are both on the mainland block list, and /privacy.html §5–6
+     tells readers these pages carry neither. Only GA4, deferred past load, stays. -->
 <style id="ktb-norefund-css">
 /* KTB (2026-12-01) — one visible line above every paid-file button: a digital download
    is not refundable once it is downloaded. Same wording as the fine print, in the
@@ -217,8 +239,6 @@ details p{margin:7px 0 0;color:var(--ink2)}
 .ktb-ps-nr{margin:8px 0 0;padding:6px 9px;border:1px solid #f3d9c6;border-radius:8px;background:#fdf1e7;
   color:#8a3b1e;font-size:11.4px;font-weight:800;line-height:1.42}
 </style>
-<!-- Travelpayouts Drive (affiliate link automation, account 613450) -->
-<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjEzNDUw.js?t=613450'; document.head.appendChild(script); })(); </script>
 </head>
 <body>
 <div class="wrap">
@@ -629,7 +649,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
 <footer>
   <p><b>Korea Travel Bible</b> · 选点方式：先收集中文・日文・英文各语种旅行书与社区真的推荐的地方，再到韩国官方与运营方页面核对营业时间・休息日・票价，每天复核。上榜不收费。</p>
   <p>信息以当日官方公告为准。<b>最后核对 2026-11-28</b>：机场交通、深夜巴士、交通卡、支付通道与退税条款都在这一天依运营方官网再核一遍。价格、营业时间、政策随时会变，变化处会在下一页更新。</p>
-  <p>本页为轻量镜像：不加载外部字体或地图接口，只为在中国大陆能打开；外部脚本只有 Google 的统计与广告代码，以及站内通用的合作链接脚本（把订票链接换成联盟链接，详见 /privacy.html）。完整版（40+ 家本地门店的通道与预约、5 天动线、三阶备份）另售；本页不含任何代订服务。</p>
+  <p>本页为轻量镜像：不加载外部字体或地图接口，只为在中国大陆能打开；外部脚本只有 Google 统计代码，且页面载入完后才请求；没有广告代码，也没有联盟脚本（详见 /privacy.html）。完整版（40+ 家本地门店的通道与预约、5 天动线、三阶备份）另售；本页不含任何代订服务。</p>
   <p><a href="/?lang=cn">完整版：Korea Travel Bible Hub（附近・交通・韩语）</a> · <a href="https://koreatravelbible.com/free/">免费 22 处地点地图</a> · <a href="/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf">免费一页通 PDF（$0）</a></p>
   <p><a href="/">🧭 Korea Travel Bible Hub（附近・交通・韩语）</a> · <a href="/tools/">免费工具 3 种</a> · <a href="https://map.naver.com" rel="noopener">Naver 地图</a> · <a href="https://www.klook.com/zh-CN/?aid=143459" rel="noopener sponsored">Klook 韩国</a>（联盟链接）</p>
   <p><b>首尔攻略</b>（小红书同名账号 <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">→ 打开小红书</a>）· <a href="/?lang=cn">韩国旅行三件免费工具：找附近・怎么去・说与出示</a></p>
@@ -691,7 +711,7 @@ var g=document.querySelector('.install');if(g&&window.gtag){g.addEventListener('
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a> · <a href="/about.html">关于本站</a> · <a href="/contact.html">联系我们</a></nav>
   <p><b>联盟链接说明：</b>本页部分预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）为联盟链接，通过它们预订，您支付的价格不变，我们可能获得少量佣金。数字商品与地图包由 Creem 销售。</p>
-  <p><b>广告与 Cookie：</b>本站免费，并显示 Google AdSense 广告；Google 及其合作伙伴会使用 Cookie 投放并统计广告。可在 <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> 或 <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a> 关闭个性化广告。详见<a href="/privacy.html">隐私政策</a>。</p>
+  <p><b>广告与 Cookie：</b>本站的英文·日文·繁体中文页面免费，并显示 Google AdSense 广告；<b>本简体页面不显示广告，只加载 Google 统计</b>。Google 及其合作伙伴会在有广告的页面用 Cookie 投放并统计广告。可在 <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> 或 <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a> 关闭个性化广告。详见<a href="/privacy.html">隐私政策</a>。</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261206e" defer></script>
 </body>

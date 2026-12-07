@@ -2,14 +2,36 @@
 <html lang="zh-Hans" data-lang-lock="cn">
 <head>
 <meta charset="utf-8">
-<!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
+<!-- KTB /hub/nearby/cn/ 2026-12-08 — mainland China first, same rule as /cn/: nothing on
+     the render path waits for a blocked domain. GA4 (G-LZJCQWM2YS) stays for visitors who
+     can reach Google, but gtag.js is requested only after the page has loaded and gone idle,
+     so googletagmanager.com (blocked in the mainland) can never delay the first paint or the
+     load event. This page carries no AdSense and no affiliate script (/privacy.html §5–6). -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   /* ?qa=1 — a test load (390 px checks, screenshots) must not land in GA4 */
   if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
+  (function(){
+    function fetchTag(){
+      try{
+        if (window.__ktbGtagLoaded) return;
+        if (navigator.connection && navigator.connection.saveData) return;
+        window.__ktbGtagLoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS';
+        document.head.appendChild(s);
+      }catch(e){}
+    }
+    function whenIdle(){
+      if (window.requestIdleCallback) requestIdleCallback(fetchTag, {timeout: 2500});
+      else setTimeout(fetchTag, 800);
+    }
+    if (document.readyState === 'complete') whenIdle();
+    else window.addEventListener('load', whenIdle, {once: true});
+  })();
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
@@ -103,9 +125,9 @@
   .cl-hint{color:var(--warn);font-weight:700}
 </style>
 
-<!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
-<meta name="google-adsense-account" content="ca-pub-1023156495402454">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1023156495402454" crossorigin="anonymous"></script>
+<!-- No AdSense on the Simplified Chinese pages (2026-12-08): the ad domain is on the
+     mainland block list, and /privacy.html §5–6 tells readers these pages carry no
+     advertising or affiliate script. Only GA4, deferred past load, stays. -->
 </head>
 <body>
 <header class="top">
@@ -436,7 +458,7 @@
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and map packs are sold through Creem.</p>
-  <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p><b>Ads and cookies:</b> this site is free; the English, Japanese and Traditional Chinese pages carry Google AdSense ads, while <b>this Simplified Chinese page carries none</b>. Only Google Analytics 4 is loaded here, and only after the page has gone idle. Details in the <a href="/privacy.html">Privacy Policy</a> (§4–6).</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261206e" defer></script>
 </body>
