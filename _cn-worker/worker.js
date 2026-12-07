@@ -233,12 +233,12 @@ async function proxy(request, url) {
 const CN_PAGES = [
   /* 2026-12-04: AdSense dropped from /cn/, GA4 deferred past load, and every Chinese
      page now links the other Chinese pages, the free tools and the hub map. */
-  { path: '/', lastmod: '2026-12-07', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/', lastmod: '2026-12-08', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/incheon-midnight-bus-2026/', lastmod: '2026-12-07', priority: '0.85' },
   { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-07', priority: '0.85' },
   { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-07', priority: '0.85' },
   { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-07', priority: '0.85' },
-  { path: '/hub/nearby/cn/', lastmod: '2026-12-07', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/hub/nearby/cn/', lastmod: '2026-12-08', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/arrival/', lastmod: '2026-12-07', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
 
