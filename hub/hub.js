@@ -308,6 +308,9 @@
        of the lock the visitor pressed. Silent when the tag is blocked. */
     track: function (name, params) {
       try {
+        /* a QA load (?qa=1) or a page that opted out must not reach GA4 */
+        if (window.__KTB_NOGA) return;
+        if (/(?:^|[?&])qa=1(?:&|$)/.test(location.search)) return;
         if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
       } catch (e) {}
     },

@@ -8,6 +8,7 @@
   var DATA = /nearby\.js/.test(SELF) ? SELF.replace(/nearby\.js(\?.*)?$/, '../data/') : '../data/';
   var KEY_FAV = 'ktbhub.favs.v1';
   var KEY_FIL = 'ktbhub.filters.nearby.v1';
+  var KEY_DAY = 'ktbhub.day.nearby.v1';
 
   var CATORDER = ['food', 'cafe', 'market', 'culture', 'indoor', 'beauty', 'kpop', 'transit'];
   var CITYORDER = { Seoul: 1, Busan: 2, Jeju: 3 };
@@ -19,6 +20,10 @@
     dist: null, ready: false, located: false,
     picks: null, market: null, pickIdx: {}, pickBy: {}, steadyOpen: false, winterOpen: false,
     badgeC: '', badgeL: '', msg: null, cov: null,
+    /* 2026-12-07 — the closing-day filter. "clos" is the operator-checked file
+       (hub/data/spot-closures.json); "day" is the date the reader picked (YYYY-MM-DD)
+       or null for "any day". Nothing is dimmed until a date is chosen. */
+    clos: null, day: null, closedN: 0, pickOpen: false,
     /* 2026-12-05 — one place per area is free to open; the rest render as a 🔒
        card that shows the area, the category and the day it was checked, and
        opens the unlock panel instead of the place. The free set lives in
@@ -40,6 +45,7 @@
     area: $('#selArea'), sort: $('#selSort'), saved: $('#btnSaved'), clear: $('#btnClear'),
     locate: $('#btnLocate'), areaBtn: $('#btnArea'),
     msgOk: $('#msgOk'), msgWarn: $('#msgWarn'), msgInfo: $('#msgInfo'),
+    dayChips: $('#dayChips'), dayInput: $('#dayInput'), daySum: $('#daySum'), dayNote: $('#dayNote'),
     picks: $('#picks'), pkKicker: $('#pkKicker'), pkH: $('#picksH'), pkLede: $('#pkLede'),
     optMarket: $('#optMarket'),
     stLabel: $('#pkSteadyLabel'), stSub: $('#pkSteadySub'), stNote: $('#pkSteadyNote'),
@@ -195,6 +201,8 @@
   H.onLangChange = onLangChange;
   paintLocate();
   loadPicks();
+  loadClosures();
+  restoreDay();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
   fetch(DATA + 'spots.json?v=20261206d')
@@ -234,6 +242,28 @@
       if (el.count) el.count.textContent = '';
       if (el.more) el.more.hidden = true;
     });
+
+  /* ---------- closing days: the operator-checked file behind the date filter ----------
+     Only a day an operator writes down lives in hub/data/spot-closures.json. A place
+     without an entry is left unmarked: the card says nothing rather than guess, and the
+     note under the filter says how many of the 109 carry a checked closing day. */
+  function loadClosures() {
+    fetch(DATA + 'spot-closures.json?v=20261207a')
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) {
+        st.clos = d || null;
+        paintDay();
+        if (st.ready) render();
+      })
+      .catch(function () {
+        /* No closing-day file: the list works as it did before, and the filter card
+           says so instead of marking anything. */
+        st.clos = null;
+        if (el.dayChips) el.dayChips.hidden = true;
+        if (el.dayNote) { el.dayNote.textContent = T('nb.dayNone'); el.dayNote.hidden = false; }
+        if (st.ready) render();
+      });
+  }
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
@@ -521,6 +551,38 @@
       st.winterOpen = !st.winterOpen;
       paintWinterList();
     });
+    /* date filter: today / tomorrow / a picked day; pressing the active chip again clears it */
+    if (el.dayChips) {
+      el.dayChips.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-day]');
+        if (!b) return;
+        var v = b.getAttribute('data-day');
+        if (v === 'pick') {
+          if (st.pickOpen) { setDay('clear'); return; }
+          st.pickOpen = true;
+          paintDay();
+          try { if (el.dayInput.showPicker) el.dayInput.showPicker(); } catch (err) {}
+          el.dayInput.focus();
+          return;
+        }
+        var t1 = ymd(today()), t2 = ymd(shiftDay(today(), 1));
+        var already = (v === 'today' && st.day === t1) || (v === 'tomorrow' && st.day === t2);
+        setDay(already ? 'clear' : v);
+      });
+      if (el.dayInput) {
+        el.dayInput.addEventListener('change', function () {
+          var v = el.dayInput.value;
+          if (!parseYmd(v)) return;
+          st.day = v;
+          H.set(KEY_DAY, v);
+          st.shown = 12;
+          paintDay();
+          render();
+          H.track('day_filter', { day: st.day, lang: H.lang(), page_path: location.pathname });
+        });
+      }
+    }
+
     el.locate.addEventListener('click', locate);
     el.areaBtn.addEventListener('click', function () {
       el.city.focus();
@@ -634,6 +696,7 @@
     paintSaved();
     paintMsg();
     paintCoverage();
+    paintDay();
     if (st.picks) paintPicks();
     if (!st.ready) return;
     buildChips();
@@ -659,6 +722,153 @@
       n.textContent = (w > 0)
         ? T('nb.cov', { c: c.checked, t: c.total, w: w })
         : T('nb.covAll', { c: c.checked, t: c.total });
+    }
+  }
+
+  /* ---------- the closing-day filter (2026-12-07) ----------
+     Today / tomorrow / a picked date. A place the operator closes on that date is
+     dimmed and badged; everything else reads as usual. Palaces follow their own rule —
+     a closing day that lands on a public holiday opens the palace and moves the
+     closure to the next non-holiday — so a holiday Monday at Deoksugung reads as open. */
+  function p2(n) { return (n < 10 ? '0' : '') + n; }
+  function ymd(d) { return d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()); }
+  function shiftDay(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  function parseYmd(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+    return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+  }
+  function today() { var n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
+  function nthOfMonth(d) { return Math.floor((d.getDate() - 1) / 7) + 1; }
+
+  function holidayOf(s) {
+    var a = (st.clos && st.clos.holidays) || [];
+    for (var i = 0; i < a.length; i++) { if (a[i].date === s) return a[i]; }
+    return null;
+  }
+  function holidayName(h) { var l = H.lang(); return (h && h.n && (h.n[l] || h.n.en)) || ''; }
+  function holMatch(list, h) {
+    if (!list || !h) return false;
+    for (var i = 0; i < list.length; i++) {
+      var k = list[i];
+      if (k === 'ph') return true;
+      if (k === 'lunar' && h.kind.indexOf('lunar') === 0) return true;
+      if (k === h.kind) return true;
+    }
+    return false;
+  }
+  function spotClos(s) { return (st.clos && st.clos.spots && st.clos.spots[s.no]) || null; }
+
+  /* a closure the operator announced for exact dates (spots.json "notice") */
+  function noticeClosed(s, ds) {
+    var n = s.notice;
+    return !!(n && n.kind === 'closure' && n.from && ds >= n.from && (!n.to || ds <= n.to));
+  }
+
+  /* was a palace's closing day pushed onto this date by a public holiday? */
+  function shiftedTo(c, d) {
+    if (!c.w) return false;
+    for (var k = 1; k <= 6; k++) {
+      var h = shiftDay(d, -k);
+      if (!holidayOf(ymd(h))) continue;
+      if (c.w.indexOf(h.getDay()) === -1) continue;
+      var all = true;
+      for (var j = 1; j < k; j++) { if (!holidayOf(ymd(shiftDay(d, -j)))) { all = false; break; } }
+      return all;
+    }
+    return false;
+  }
+
+  /* null when the place is open — or when nothing is known — else why it is shut */
+  function closureOf(s, ds) {
+    if (noticeClosed(s, ds)) return { k: 'notice' };
+    var c = spotClos(s);
+    if (!c) return null;
+    var d = parseYmd(ds);
+    if (!d) return null;
+    var wd = d.getDay(), h = holidayOf(ds);
+    if (h && holMatch(c.hol, h)) return { k: 'hol', h: h };
+    if (c.w && c.w.indexOf(wd) !== -1 && (!c.nth || c.nth.indexOf(nthOfMonth(d)) !== -1)) {
+      if (c.shift && h) return null;   /* the palace rule: open on the holiday */
+      return { k: 'wk', wd: wd };
+    }
+    if (c.shift && !h && shiftedTo(c, d)) return { k: 'wk', wd: wd, moved: true };
+    return null;
+  }
+
+  function wdName(i) { return T('wd.' + i); }
+  function nthList(arr) {
+    var l = H.lang();
+    return arr.map(function (n) {
+      if (l === 'ja' || l === 'cn' || l === 'zh') return '第' + n;
+      if (l === 'es') return n + '.º';
+      return n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th');
+    }).join(T('nb.and'));
+  }
+  /* the closing day a card carries even before a date is picked */
+  function weeklyHint(s) {
+    var c = spotClos(s);
+    if (!c) return '';
+    if (c.w && c.w.length) {
+      var d = c.w.map(wdName).join(T('nb.and'));
+      return c.nth ? T('nb.hintNth', { n: nthList(c.nth), d: d }) : T('nb.hintWk', { d: d });
+    }
+    if (c.hol) return T('nb.hintHol');
+    return '';
+  }
+  function closureLabel(cl) {
+    if (!cl) return '';
+    if (cl.k === 'notice') return T('nb.closedNotice');
+    if (cl.k === 'hol') return T('nb.closedHol', { h: holidayName(cl.h) });
+    return T('nb.closedWk', { d: wdName(cl.wd) });
+  }
+  function dayLocale() {
+    var l = H.lang();
+    return l === 'ja' ? 'ja-JP' : l === 'cn' ? 'zh-Hans-CN' : l === 'zh' ? 'zh-Hant-TW' : l === 'es' ? 'es-ES' : 'en-GB';
+  }
+  function fmtDay(ds) {
+    var d = parseYmd(ds);
+    if (!d) return '';
+    try { return d.toLocaleDateString(dayLocale(), { weekday: 'short', day: 'numeric', month: 'short' }); }
+    catch (e) { return ds; }
+  }
+
+  function restoreDay() {
+    var v = H.get(KEY_DAY, null);
+    if (typeof v === 'string' && parseYmd(v)) st.day = v;
+    paintDay();
+  }
+
+  function setDay(mode) {
+    if (mode === 'today') st.day = ymd(today());
+    else if (mode === 'tomorrow') st.day = ymd(shiftDay(today(), 1));
+    else if (mode === 'clear') st.day = null;
+    if (mode === 'clear' || mode === 'today' || mode === 'tomorrow') st.pickOpen = false;
+    if (st.day) H.set(KEY_DAY, st.day); else H.del(KEY_DAY);
+    st.shown = 12;
+    paintDay();
+    render();
+    H.track('day_filter', { day: st.day || 'any', lang: H.lang(), page_path: location.pathname });
+  }
+
+  function paintDay() {
+    if (!el.dayChips) return;
+    var t1 = ymd(today()), t2 = ymd(shiftDay(today(), 1));
+    var mode = !st.day ? 'any' : st.day === t1 ? 'today' : st.day === t2 ? 'tomorrow' : 'pick';
+    H.qsa('button[data-day]', el.dayChips).forEach(function (b) {
+      var v = b.getAttribute('data-day');
+      var on = v === mode || (v === 'pick' && st.pickOpen);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.classList.toggle('on', on);
+    });
+    if (el.dayInput) {
+      el.dayInput.min = t1;
+      el.dayInput.max = ymd(shiftDay(today(), 90));
+      el.dayInput.value = st.day || '';
+      el.dayInput.hidden = !(mode === 'pick' || st.pickOpen);
+      el.dayInput.setAttribute('aria-label', T('nb.dayPick'));
+    }
+    if (el.dayNote && st.clos) {
+      el.dayNote.textContent = T('nb.dayNote', { c: Object.keys((st.clos && st.clos.spots) || {}).length });
     }
   }
 
@@ -701,6 +911,22 @@
 
     el.count.innerHTML = T(rows.length === 1 ? 'nb.countOne' : 'nb.count', { n: rows.length }) +
       (rows.length !== st.all.length ? T('nb.countOf', { t: st.all.length }) : '');
+
+    /* the date filter's line: how many places the operator shuts on that day */
+    var shut = 0;
+    if (st.day) {
+      rows.forEach(function (s) { if (closureOf(s, st.day)) shut++; });
+    }
+    st.closedN = shut;
+    if (el.daySum) {
+      if (!st.day) { el.daySum.hidden = true; el.daySum.textContent = ''; }
+      else {
+        el.daySum.hidden = false;
+        var hol = holidayOf(st.day);
+        el.daySum.innerHTML = T(shut ? 'nb.daySum' : 'nb.daySumNone', { d: H.esc(fmtDay(st.day)), n: shut }) +
+          (hol ? ' <span class="day-hol">' + H.esc(T('nb.dayHol', { h: holidayName(hol) })) + '</span>' : '');
+      }
+    }
     if (el.lockNote && st.freeN) {
       el.lockNote.textContent = T('nb.lockNote', { f: st.freeN, t: st.all.length });
     }
@@ -776,17 +1002,22 @@
       pkTag = '<span class="pk-flag ' + (pk === 'l' ? 'local' : 'comm') + '">' +
         H.esc(pk === 'l' ? st.badgeL : st.badgeC) + '</span>';
     }
-    return '<li class="spot">' +
+    /* shut on the chosen date → dimmed, badged, still readable and saveable */
+    var cl = st.day ? closureOf(s, st.day) : null;
+    var hint = (!st.day && !cl) ? weeklyHint(s) : '';
+    return '<li class="spot' + (cl ? ' shut' : '') + '">' +
       '<div class="top">' +
       '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
       pkTag +
+      (cl ? '<span class="cl-badge">' + H.esc(closureLabel(cl)) + '</span>' : '') +
       (d != null ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
       '<button class="fav" type="button" data-no="' + s.no + '" aria-pressed="' + (st.favs[s.no] ? 'true' : 'false') +
       '" aria-label="' + H.esc(T('nb.save', { name: nameOf(s) })) + '">★</button>' +
       '</div>' +
       '<h3>' + H.esc(nameOf(s)) + '</h3>' +
       '<p class="kr" lang="ko">' + H.esc(s.kr) + '</p>' +
-      '<p class="meta">' + H.esc(grpName(s.grp)) + ' · ' + H.esc(cityName(s.city)) + '</p>' +
+      '<p class="meta">' + H.esc(grpName(s.grp)) + ' · ' + H.esc(cityName(s.city)) +
+        (hint ? ' · <span class="cl-hint">' + H.esc(hint) + '</span>' : '') + '</p>' +
       '<p class="addr">' + H.esc(addrOf(s)) + '</p>' +
       (s.notice ? '<p class="ntc">' + H.esc(noticeOf(s)) + '</p>' : '') +
       '<p class="links">' +
