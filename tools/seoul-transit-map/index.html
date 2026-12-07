@@ -157,6 +157,25 @@ border-radius:8px;padding:9px 11px;margin:11px 0 0;line-height:1.5}
 .note.warn{border-left-color:#c08a2e;background:#fffaf0}
 h3{font-size:12.5px;margin:12px 0 6px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em}
 h3:first-of-type{margin-top:0}
+/* ---- bus one-minute guide (2026-12-08) ---- */
+.bcol{border:1px solid var(--line);border-radius:11px;overflow:hidden;margin:0 0 4px;background:#fdfbf8}
+.brow{display:flex;gap:9px;align-items:flex-start;padding:8px 10px;border-bottom:1px solid #f4eee5}
+.brow:last-child{border-bottom:0}
+.bsw{flex:0 0 auto;width:23px;height:23px;border-radius:7px;margin-top:1px}
+.brow b{display:block;font-size:13px;line-height:1.3}
+.brow small{display:block;font-size:11.5px;color:#7a6f60;line-height:1.4;margin-top:2px}
+.bsrow{border:1px solid var(--line);border-radius:11px;overflow:hidden;margin:0 0 4px;background:#fff}
+.bsrow div{display:flex;gap:8px;align-items:baseline;padding:7px 10px;border-bottom:1px solid #f4eee5}
+.bsrow div:last-child{border-bottom:0}
+.bsrow b{flex:0 0 60px;font-size:12px;font-weight:800;color:var(--ink);line-height:1.35}
+.bsrow span{font-size:11.5px;color:#7a6f60;line-height:1.4}
+table.busx{table-layout:fixed}
+table.busx th:nth-child(1),table.busx td:nth-child(1){width:25%}
+table.busx th:nth-child(2),table.busx td:nth-child(2){width:75%}
+.bl{display:inline-block;border-radius:7px;padding:4px 6px;font:800 11.5px/1.15 var(--mono);text-align:center;letter-spacing:-.2px}
+.bd{display:block;font-size:11.5px;color:var(--ink);line-height:1.4;margin:0 0 3px}
+.bs{display:block;font-size:11px;color:#7a6f60;line-height:1.5}
+.blk{color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:2px}
 /* ---- exits ---- */
 .exitb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin:0 0 14px}
 .exitb-k{font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:#9a9184;margin:0;font-weight:700}
@@ -272,7 +291,49 @@ footer a{color:var(--brand);font-weight:600}
     <p class="arexb-n" data-i18n="bkxN">Affiliate links: we may earn a small commission, and you pay the same price as on the operator's own page.</p>
   </div>
 
-  <h2><span class="n">4</span><span data-i18n="s4">Take it with you</span></h2>
+  <h2><span class="n">4</span><span data-i18n="s5">Buses in one minute</span></h2>
+  <p class="lead" data-i18n="s5lead">Seoul's city buses are simpler than they look: the paint says what the bus does, the board at the stop says how long you wait, and two taps of one card cover the ride.</p>
+  <div class="panel">
+    <h3 data-i18n="bcolH">The colour tells you the job</h3>
+    <div class="bcol">
+      <div class="brow"><span class="bsw" style="background:#3d5bab"></span><div><b data-i18n="bBlue">Blue — trunk</b><small data-i18n="bBlueD">Long runs straight across the city, 10–20 km. ₩1,500 with a card.</small></div></div>
+      <div class="brow"><span class="bsw" style="background:#5aa82f"></span><div><b data-i18n="bGreen">Green — branch</b><small data-i18n="bGreenD">A subway station to the neighbourhood around it, short and frequent. ₩1,500.</small></div></div>
+      <div class="brow"><span class="bsw" style="background:#d8352a"></span><div><b data-i18n="bRed">Red — metropolitan</b><small data-i18n="bRedD">Out to Gyeonggi or Incheon and back. ₩3,000, not a city fare.</small></div></div>
+      <div class="brow"><span class="bsw" style="background:#f5c518"></span><div><b data-i18n="bYellow">Yellow — circular</b><small data-i18n="bYellowD">The two loops around Namsan, 01A and 01B. ₩1,400.</small></div></div>
+    </div>
+    <p class="note" data-i18n-html="bTap"><b>Two taps, every ride.</b> Tap on at the front door and tap off at the back door — the transfer is worked out when you tap off, so skipping it charges the next ride in full. A ride inside 30 minutes of tapping off (one hour between 21:00 and 07:00) costs nothing extra up to 10 km. Cash: 183 of Seoul's 396 city bus routes take no cash at all, so buy and charge a T-money card before you board.</p>
+
+    <h3 data-i18n="bstopH">Reading the board at the stop</h3>
+    <div class="bsrow">
+      <div><b>곧 도착</b><span data-i18n="bStop1d">arriving now — it is at your stop or the one before it</span></div>
+      <div><b>3분 후</b><span data-i18n="bStop2d">minutes, counting down: the bus is on its way</span></div>
+      <div><b>전 정류장</b><span data-i18n="bStop3d">the touch panel that lists every stop of the route in order — count your ride here</span></div>
+    </div>
+
+    <h3 data-i18n="bcheatH">Seven routes a visitor actually uses</h3>
+    <p class="lead" style="margin-bottom:8px" data-i18n="bcheatLead">Korean stop name first, English after: copy one onto a card or point at the line. Checked against the Seoul bus API stop lists on 8 December 2026.</p>
+    <table class="busx">
+      <thead><tr><th data-i18n="thBus">Bus</th><th data-i18n="thBStops">Main stops</th></tr></thead>
+      <tbody id="busx"></tbody>
+    </table>
+    <p class="note warn" data-i18n-html="bSplit"><b>402 and 405 both touch Seoul Station and Namsan, then split:</b> 402 turns east through Itaewon and Hannam to Gangnam, 405 goes south through Seobinggo and Banpo to Yangjae. Read the destination on the front of the bus, not only the number.</p>
+  </div>
+
+  <div class="exitb">
+    <p class="exitb-k" data-i18n="bGoK">Before you board</p>
+    <p class="exitb-t" data-i18n="bGoT">Two pages to keep open</p>
+    <p class="exitb-d" data-i18n="bGoD">The bus asks for two things a visitor does not have: the Korean words, and a charged card.</p>
+    <a href="/tools/order-card/#bus" id="exitBus">
+      <b data-i18n="bGoCard">Ask the driver in Korean — free</b>
+      <span data-i18n="bGoCardD">Does this bus go to…, tell me when to get off, which door to tap.</span>
+    </a>
+    <a href="/tools/subway-cost-calc/#pay" id="exitPay">
+      <b data-i18n="bGoPay">Charging a T-money card without cash trouble</b>
+      <span data-i18n="bGoPayD">The card is bought and charged in won cash — four ways that work with a foreign card.</span>
+    </a>
+  </div>
+
+  <h2><span class="n">5</span><span data-i18n="s4">Take it with you</span></h2>
   <p class="lead" data-i18n="s4lead">Three ways to keep this next to your ticket — one free, one a calculator, one a map pack for the stops above.</p>
   <div class="exitb" style="margin-bottom:14px">
     <a href="/tools/subway-cost-calc/" id="exitCalc">
@@ -580,6 +641,116 @@ ogT:"Mapa de transporte de Seúl para turistas",ogD:"AREX, el bucle de la línea
 loc:"es_ES"}
 };
 
+/* ---------- section 4: the city bus in one minute (strings added 2026-12-08) ---------- */
+var TB={
+en:{s5:"Buses in one minute",
+s5lead:"Seoul's city buses are simpler than they look: the paint says what the bus does, the board at the stop says how long you wait, and two taps of one card cover the ride.",
+bcolH:"The colour tells you the job",
+bBlue:"Blue — trunk",bBlueD:"Long runs straight across the city, 10–20 km. ₩1,500 with a card.",
+bGreen:"Green — branch",bGreenD:"A subway station to the neighbourhood around it, short and frequent. ₩1,500.",
+bRed:"Red — metropolitan",bRedD:"Out to Gyeonggi or Incheon and back. ₩3,000, not a city fare.",
+bYellow:"Yellow — circular",bYellowD:"The two loops around Namsan, 01A and 01B. ₩1,400.",
+bstopH:"Reading the board at the stop",
+bStop1d:"arriving now — it is at your stop or the one before it",
+bStop2d:"minutes, counting down: the bus is on its way",
+bStop3d:"the touch panel that lists every stop of the route in order — count your ride here",
+bTap:"<b>Two taps, every ride.</b> Tap on at the front door and tap off at the back door — the transfer is worked out when you tap off, so skipping it charges the next ride in full. A ride inside 30 minutes of tapping off (one hour between 21:00 and 07:00) costs nothing extra up to 10 km. Cash: 183 of Seoul's 396 city bus routes take no cash at all, so buy and charge a T-money card before you board.",
+bcheatH:"Seven routes a visitor actually uses",
+bcheatLead:"Korean stop name first, English after: copy one onto a card or point at the line. Checked against the Seoul bus API stop lists on 8 December 2026.",
+thBus:"Bus",thBStops:"Main stops",
+bSplit:"<b>402 and 405 both touch Seoul Station and Namsan, then split:</b> 402 turns east through Itaewon and Hannam to Gangnam, 405 goes south through Seobinggo and Banpo to Yangjae. Read the destination on the front of the bus, not only the number.",
+bNightLink:"times in section 3",
+bGoK:"Before you board",bGoT:"Two pages to keep open",
+bGoD:"The bus asks for two things a visitor does not have: the Korean words, and a charged card.",
+bGoCard:"Ask the driver in Korean — free",bGoCardD:"Does this bus go to…, tell me when to get off, which door to tap.",
+bGoPay:"Charging a T-money card without cash trouble",bGoPayD:"The card is bought and charged in won cash — four ways that work with a foreign card."},
+ja:{s5:"バスを1分で",
+s5lead:"ソウルの市内バスは見た目より簡単です。色が役割、停留所の電光掲示板が待ち時間、カードの2回タッチで1回分が済みます。",
+bcolH:"色でわかる役割",
+bBlue:"青 — 幹線",bBlueD:"都心を10〜20km一直線に横断します。カードで₩1,500。",
+bGreen:"緑 — 支線",bGreenD:"地下鉄駅とその周辺の町を結ぶ短い路線。₩1,500。",
+bRed:"赤 — 広域",bRedD:"京畿道・仁川へ。₩3,000で、ソウル市内の料金ではありません。",
+bYellow:"黄 — 循環",bYellowD:"南山を回る01A・01Bの2本。₩1,400。",
+bstopH:"停留所の表示の読み方",
+bStop1d:"まもなく到着 — この停留所かその一つ前",
+bStop2d:"分単位のカウントダウン。バスは向かっています",
+bStop3d:"路線のすべての停留所を順番に並べるタッチパネル。ここで乗る数を確認",
+bTap:"<b>乗るときは前のドア、降りるときは後ろのドアでタッチ。</b>乗換は降車タッチのときに計算されるので、忘れると次は全額になります。降りてから30分以内（21:00〜07:00は1時間以内）の乗車は10kmまで追加なし。現金は、ソウル市内396路線のうち183路線がまったく受け付けません。乗る前にT-moneyを買ってチャージしてください。",
+bcheatH:"観光客が実際に使う7路線",
+bcheatLead:"停留所は韓国語のあとに英語。カードに写すか、運転手にこの行を見せてください。2026年12月8日にソウル市バスAPIの停留所リストと照合しました。",
+thBus:"系統",thBStops:"主な停留所",
+bSplit:"<b>402と405はソウル駅と南山をどちらも通りますが、南山で分かれます：</b>402は梨泰院・漢南を経て江南へ、405は西氷庫・盤浦を経て良才へ。番号だけでなく、前の行き先表示を見てください。",
+bNightLink:"時刻は3番の表",
+bGoK:"乗る前に",bGoT:"開いておく2ページ",
+bGoD:"バスが求めるのは、観光客が持っていない2つです。韓国語と、チャージ済みのカード。",
+bGoCard:"運転手に韓国語で聞く（無料）",bGoCardD:"このバスは〜に行きますか、降りるときに教えて、どちらのドアでタッチするか。",
+bGoPay:"現金で困らないT-moneyのチャージ",bGoPayD:"カードは現金で買ってチャージします。海外カードで使える4つの方法。"},
+tw:{s5:"一分鐘看懂首爾公車",
+s5lead:"首爾市區公車比看起來簡單：顏色代表任務、站牌告訴你等多久、同一張卡刷兩次就走完一段。",
+bcolH:"顏色代表任務",
+bBlue:"藍 — 幹線",bBlueD:"橫貫市區的長路線，10–20 公里。刷卡 ₩1,500。",
+bGreen:"綠 — 支線",bGreenD:"地鐵站到周邊街區，短而班次密。₩1,500。",
+bRed:"紅 — 廣域",bRedD:"往京畿道、仁川。₩3,000，不是首爾市區票價。",
+bYellow:"黃 — 循環",bYellowD:"繞南山的 01A、01B。₩1,400。",
+bstopH:"站牌怎麼看",
+bStop1d:"即將到站——就在你這一站或前一站",
+bStop2d:"以分鐘倒數，車正在過來",
+bStop3d:"可點的路線表，依序列出整條路線的每一站——在這裡數要坐幾站",
+bTap:"<b>上車在前門刷卡，下車在後門再刷一次。</b>轉乘折扣是下車刷卡時計算的，漏刷下一段就收全額。下車後 30 分鐘內（21:00–07:00 為一小時）再搭，10 公里內不加價。現金：首爾 396 條市區公車路線中有 183 條完全不收現金，上車前先買好並加值 T-money。",
+bcheatH:"觀光客真正會用到的 7 條路線",
+bcheatLead:"站名韓文在前、英文在後，可抄到卡片上，或直接把這一行給司機看。2026 年 12 月 8 日與首爾市公車 API 站點清單核對。",
+thBus:"路線",thBStops:"主要站點",
+bSplit:"<b>402 與 405 都會經過首爾站與南山，然後分開：</b>402 往東經梨泰院、漢南到江南，405 往南經西氷庫、盤浦到良才。請看車前的目的地，不要只看號碼。",
+bNightLink:"時刻見第 3 節",
+bGoK:"上車前",bGoT:"先開好這兩頁",
+bGoD:"公車要的是觀光客沒有的兩樣東西：韓文，以及已加值的卡片。",
+bGoCard:"用韓文問司機（免費）",bGoCardD:"這班車到⋯嗎、下車前請告訴我、在哪個門刷卡。",
+bGoPay:"不用現金也能加值 T-money",bGoPayD:"卡片要用韓元現金買與加值——四種海外卡可行的方式。"},
+cn:{s5:"一分钟看懂首尔公交",
+s5lead:"首尔市区公交比看上去简单：颜色说明任务、站牌告诉你等多久、同一张卡刷两次就走完一段。",
+bcolH:"颜色说明任务",
+bBlue:"蓝 — 干线",bBlueD:"横穿市区的长线路，10–20 公里。刷卡 ₩1,500。",
+bGreen:"绿 — 支线",bGreenD:"地铁站到周边街区，短而班次密。₩1,500。",
+bRed:"红 — 广域",bRedD:"开往京畿道、仁川。₩3,000，不是首尔市区票价。",
+bYellow:"黄 — 循环",bYellowD:"绕南山的 01A、01B。₩1,400。",
+bstopH:"站牌怎么看",
+bStop1d:"即将到站——就在你这一站或前一站",
+bStop2d:"按分钟倒数，车正在开过来",
+bStop3d:"可点的路线表，按顺序列出整条线路的每一站——在这里数要坐几站",
+bTap:"<b>上车在前门刷卡，下车在后门再刷一次。</b>换乘折扣在下车刷卡时计算，漏刷下一段按全额收费。下车后 30 分钟内（21:00–07:00 为一小时）再坐，10 公里内不加价。现金：首尔 396 条市区公交线路中有 183 条完全不收现金，上车前先买好并充值 T-money。",
+bcheatH:"游客真正会用到的 7 条线路",
+bcheatLead:"站名韩文在前、英文在后，可以抄到卡片上，或直接把这一行给司机看。2026 年 12 月 8 日与首尔市公交 API 站点清单核对。",
+thBus:"线路",thBStops:"主要站点",
+bSplit:"<b>402 和 405 都经过首尔站与南山，然后分开：</b>402 往东经梨泰院、汉南到江南，405 往南经西冰库、盘浦到良才。请看车前的终点，不要只看号码。",
+bNightLink:"时刻见第 3 节",
+bGoK:"上车前",bGoT:"先打开这两页",
+bGoD:"公交要的是游客没有的两样东西：韩语，以及已充值的卡片。",
+bGoCard:"用韩语问司机（免费）",bGoCardD:"这趟车到⋯吗、下车前请告诉我、在哪个门刷卡。",
+bGoPay:"不用现金也能充值 T-money",bGoPayD:"卡片要用韩元现金购买和充值——四种海外卡可用的办法。"},
+es:{s5:"Los buses en un minuto",
+s5lead:"Los buses urbanos de Seúl son más sencillos de lo que parecen: el color dice qué hace el bus, el panel de la parada dice cuánto esperas y dos toques de una tarjeta cubren el trayecto.",
+bcolH:"El color dice para qué sirve",
+bBlue:"Azul — troncal",bBlueD:"Cruza la ciudad de punta a punta, 10–20 km. ₩1.500 con tarjeta.",
+bGreen:"Verde — alimentador",bGreenD:"De la estación de metro al barrio, corto y frecuente. ₩1.500.",
+bRed:"Rojo — metropolitano",bRedD:"Va a Gyeonggi o Incheon y vuelve. ₩3.000, no es tarifa urbana.",
+bYellow:"Amarillo — circular",bYellowD:"Las dos vueltas a Namsan, 01A y 01B. ₩1.400.",
+bstopH:"Cómo leer el panel de la parada",
+bStop1d:"llega ya: está en tu parada o en la anterior",
+bStop2d:"minutos en cuenta atrás: el bus viene en camino",
+bStop3d:"el panel táctil que lista todas las paradas de la ruta en orden: cuenta aquí tu trayecto",
+bTap:"<b>Dos toques en cada viaje.</b> Marca al subir por la puerta delantera y otra vez al bajar por la trasera: el transbordo se calcula al marcar al bajar, así que si lo omites el siguiente trayecto se cobra entero. Un viaje dentro de 30 minutos después de bajar (una hora entre las 21:00 y las 07:00) no cuesta más hasta 10 km. Efectivo: 183 de las 396 rutas urbanas de Seúl no aceptan efectivo, así que compra y carga una T-money antes de subir.",
+bcheatH:"Siete rutas que un visitante sí usa",
+bcheatLead:"Parada en coreano y luego en inglés: puedes copiarla en una tarjeta o señalar la línea. Verificado con las listas de paradas de la API de buses de Seúl el 8 de diciembre de 2026.",
+thBus:"Bus",thBStops:"Paradas principales",
+bSplit:"<b>El 402 y el 405 pasan por la Estación de Seúl y Namsan y ahí se separan:</b> el 402 gira al este por Itaewon y Hannam hasta Gangnam, el 405 va al sur por Seobinggo y Banpo hasta Yangjae. Mira el destino en el frontal del bus, no solo el número.",
+bNightLink:"horas en la sección 3",
+bGoK:"Antes de subir",bGoT:"Dos páginas para llevar abiertas",
+bGoD:"El bus pide dos cosas que un visitante no trae: las palabras en coreano y una tarjeta con saldo.",
+bGoCard:"Pregunta al conductor en coreano — gratis",bGoCardD:"¿Este bus va a…?, avíseme cuando bajar, en qué puerta marco.",
+bGoPay:"Cargar la T-money sin líos de efectivo",bGoPayD:"La tarjeta se compra y se carga en efectivo en wones: cuatro formas que funcionan con una tarjeta extranjera."}
+};
+for(var lk in TB){if(T[lk]){for(var kk in TB[lk])T[lk][kk]=TB[lk][kk];}}
+
 var LANGS=[["en","EN"],["ja","日本語"],["tw","繁體"],["cn","简体"],["es","ES"]];
 var lang="en";
 try{
@@ -687,6 +858,31 @@ var BUSNIGHT=[
  {r:"N6703",stops:{en:"Seorae · COEX 65 min · Jamsil 70 · Gangbyeon · Gwangnaru 85",ja:"ソレマウル・COEX65分・蚕室70・江辺・広渡口85",cn:"瑞来·COEX 65 分·蚕室 70·江边·广渡口 85",tw:"瑞來·COEX 65 分·蠶室 70·江邊·廣渡口 85",es:"Seorae · COEX 65 min · Jamsil 70 · Gangbyeon · Gwangnaru 85"},t1:"23:40 00:20 01:05 01:45 03:50 04:50",t2:"23:20 00:00 00:45 01:25 03:30 04:30",f:"₩18,000"}
 ];
 
+/* ---------- the seven routes a visitor uses (stops checked 2026-12-08, Seoul bus API lists) ---------- */
+var BUSX=[
+ {r:"01A",c:"#f5c518",tc:"#3d3200",
+  d:{en:"Namsan the long way round — the tower first, then the palaces, Insadong and Myeongdong.",ja:"南山を大きく一周。まずタワー、そのあと古宮・仁寺洞・明洞。",cn:"绕南山的大圈：先到塔，再经过宫殿、仁寺洞、明洞。",tw:"繞南山的長圈：先到塔，再經過宮殿、仁寺洞、明洞。",es:"La vuelta larga a Namsan: la torre primero y luego los palacios, Insadong y Myeongdong."},
+  s:"충무로역 Chungmuro · 남산서울타워 N Seoul Tower · 백범광장 Baekbeom Sq. · 남대문시장 Namdaemun Mkt · 광화문 Gwanghwamun · 경복궁 Gyeongbokgung · 인사동 Insadong · 명동 Myeongdong"},
+ {r:"01B",c:"#f5c518",tc:"#3d3200",
+  d:{en:"Chungmuro to N Seoul Tower in three stops, then it loops back down.",ja:"忠武路から3停留所でNソウルタワー、そのあと一周して戻ります。",cn:"从忠武路三站到 N 首尔塔，然后绕一圈回来。",tw:"從忠武路三站到 N 首爾塔，然後繞一圈回來。",es:"De Chungmuro a N Seoul Tower en tres paradas, y luego da la vuelta de regreso."},
+  s:"충무로역 Chungmuro · 동대입구역 Dongguk Univ. · 남산서울타워 N Seoul Tower · 남산케이블카 Namsan Cable Car"},
+ {r:"402",c:"#3d5bab",tc:"#fff",
+  d:{en:"Seoul Station over Namsan, then Itaewon and Hannam down to Gangnam.",ja:"ソウル駅から南山を越え、梨泰院・漢南を通って江南へ。",cn:"从首尔站越南山，经梨泰院、汉南到江南。",tw:"從首爾站越南山，經梨泰院、漢南到江南。",es:"De la Estación de Seúl por Namsan y luego Itaewon y Hannam hasta Gangnam."},
+  s:"서울역 Seoul Stn · 남대문시장 Namdaemun Mkt · 남산 Namsan · 이태원 Itaewon · 한남 Hannam · 신사 Sinsa · 논현 Nonhyeon · 강남역 Gangnam Stn"},
+ {r:"405",c:"#3d5bab",tc:"#fff",
+  d:{en:"The same Namsan crossing, then south through Seobinggo and Banpo park to Yangjae.",ja:"同じく南山を越え、西氷庫・盤浦公園を経て良才へ。",cn:"同样越南山，再经西冰库、盘浦公园到良才。",tw:"同樣越南山，再經西氷庫、盤浦公園到良才。",es:"El mismo cruce de Namsan y luego al sur por Seobinggo y el parque de Banpo hasta Yangjae."},
+  s:"서울역 Seoul Stn · 남산 Namsan · 이태원 Itaewon · 한강진 Hangangjin · 서빙고 Seobinggo · 반포한강공원 Banpo Hangang Park · 양재역 Yangjae Stn"},
+ {r:"143",c:"#3d5bab",tc:"#fff",
+  d:{en:"Jongno over Namsan Tunnel 3 to the Express Bus Terminal, Apgujeong and Samseong.",ja:"鐘路から南山3号トンネルを越えて高速ターミナル・狎鴎亭・三成へ。",cn:"从钟路穿南山3号隧道，到高速客运站、狎鸥亭、三成。",tw:"從鐘路過南山3號隧道，到高速巴士客運站、狎鷗亭、三成。",es:"De Jongno por el túnel 3 de Namsan hasta la terminal de buses, Apgujeong y Samseong."},
+  s:"종로3가 Jongno 3-ga · 남산3호터널 Namsan Tunnel 3 · 해방촌 Haebangchon · 고속터미널 Express Bus Terminal · 압구정로데오 Apgujeong Rodeo · 삼성역 Samseong Stn · 개포동 Gaepo-dong"},
+ {r:"401",c:"#3d5bab",tc:"#fff",
+  d:{en:"Seoul Station and Gwanghwamun at one end, Myeongdong and Gangnam at the other — the full diagonal.",ja:"片側がソウル駅と光化門、反対側が明洞と江南という斜めの一本。",cn:"一头是首尔站与光化门，另一头是明洞与江南，整条斜线。",tw:"一頭是首爾站與光化門，另一頭是明洞與江南，整條斜線。",es:"Estación de Seúl y Gwanghwamun de un lado, Myeongdong y Gangnam del otro: la diagonal completa."},
+  s:"서울역 Seoul Stn · 시청 City Hall · 광화문(세종문화회관) Gwanghwamun · 명동 Myeongdong · 남산3호터널 Namsan Tunnel 3 · 용산구청 Yongsan-gu Office · 고속터미널 Express Bus Terminal · 논현 Nonhyeon · 삼성역 Samseong Stn"},
+ {r:"N",c:"#2b2620",tc:"#fff",
+  d:{en:"N6000 · N6002 · N6701 · N6703 — after the last train, Incheon Airport to Gangnam, Hongdae, Seoul Station and COEX. ₩2,500.",ja:"N6000・N6002・N6701・N6703。終電後、仁川空港 ↔ 江南・弘大・ソウル駅・COEX。₩2,500。",cn:"N6000·N6002·N6701·N6703——末班车之后，仁川机场 ↔ 江南、弘大、首尔站、COEX。₩2,500。",tw:"N6000·N6002·N6701·N6703——末班車之後，仁川機場 ↔ 江南、弘大、首爾站、COEX。₩2,500。",es:"N6000 · N6002 · N6701 · N6703: después del último tren, aeropuerto de Incheon a Gangnam, Hongdae, Estación de Seúl y COEX. ₩2.500."},
+  s:"N6000 · N6002 · N6701 · N6703",l:"/tools/subway-cost-calc/"}
+];
+
 /* ---------- render ---------- */
 function paint(){
   document.documentElement.lang=(lang==="tw")?"zh-Hant":(lang==="cn")?"zh-Hans":lang;
@@ -735,6 +931,15 @@ function paint(){
       +'<div class="nb-t"><i>T2</i><em>'+n.t2+'</em></div></div>';
   }
   document.getElementById("busnight").innerHTML=bn;
+
+  var bx="";
+  for(var x=0;x<BUSX.length;x++){
+    var q=BUSX[x];
+    bx+='<tr><td><span class="bl" style="background:'+q.c+';color:'+q.tc+'">'+esc(q.r)+'</span></td>'
+      +'<td><span class="bd">'+esc(q.d[lang]||q.d.en)+'</span><span class="bs">'+esc(q.s)
+      +(q.l?(' · <a class="blk" href="'+q.l+'">'+esc(t("bNightLink"))+'</a>'):'')+'</span></td></tr>';
+  }
+  document.getElementById("busx").innerHTML=bx;
 
   var btns=document.getElementById("langs").children;
   for(var f=0;f<btns.length;f++)btns[f].setAttribute("aria-pressed",btns[f].getAttribute("data-l")===lang?"true":"false");
