@@ -958,9 +958,12 @@
      the packs carry, so they never reach the DOM here. */
   function lockedCard(s) {
     var d = st.dist && st.dist[s.no];
-    return '<li class="spot locked" data-no="' + s.no + '">' +
+    /* the lock hides the name, not the fact that its gate is shut on the chosen day */
+    var cl = st.day ? closureOf(s, st.day) : null;
+    return '<li class="spot locked' + (cl ? ' shut' : '') + '" data-no="' + s.no + '">' +
       '<div class="top">' +
       '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
+      (cl ? '<span class="cl-badge">' + H.esc(closureLabel(cl)) + '</span>' : '') +
       '<span class="lk-badge" aria-hidden="true">🔒</span>' +
       (d != null ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
       '</div>' +
