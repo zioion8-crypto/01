@@ -14,18 +14,18 @@
     "id": "checked",
     "priority": 90,
     "when": {
-      "en": "Checked today",
-      "ja": "本日確認",
-      "tw": "今天核對",
-      "cn": "今天核对",
-      "es": "Comprobado hoy"
+      "en": "Checked",
+      "ja": "確認",
+      "tw": "核對",
+      "cn": "核对",
+      "es": "Comprobado"
     },
     "brief": {
-      "en": "all 109 places re-checked today",
-      "ja": "109か所きょう再確認",
-      "tw": "109 處今天重新核對",
-      "cn": "109 处今天重新核对",
-      "es": "los 109 lugares revisados hoy"
+      "en": "109 places checked, winter hours",
+      "ja": "109か所確認済み・冬時間",
+      "tw": "109 處已核對・冬季時間",
+      "cn": "109 处已核对 · 冬季时间",
+      "es": "109 lugares y horarios de invierno"
     },
     "href": {
       "en": "/hub/nearby/?lang=en",
