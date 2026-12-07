@@ -343,10 +343,23 @@ footer a{color:var(--brand);font-weight:600}
 
   <p class="fs-lead">Empieza aquí · vistas previas gratis + Plus</p>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="Vistas previas gratis">
-    <a href="/hub/nearby/?lang=es"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>Cerca de ti</b><small>18 gratis · 109 lugares</small><span class="fs-go">Abrir →</span></a>
+    <a href="/hub/nearby/?lang=es"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>Cerca de ti</b><small>22 gratis · ruta del día 1</small><span class="fs-go">Abrir →</span></a>
     <a href="/hub/around/?lang=es"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>Cómo llegar</b><small>tarifas · A→B</small><span class="fs-go">Abrir →</span></a>
     <a href="/tools/order-card/?lang=es"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>Enséñalo</b><small>coreano en letra grande</small><span class="fs-go">Abrir →</span></a>
   </nav>
+
+<style id="ktb-day1-row-css">
+/* KTB-DAY1-ROW (2026-12-07, stage 4) — one line under the free 1·2·3 that opens the
+   day-1 route on the nearby page, so the free layer is visible from the home screen. */
+.ktb-d1row{display:flex;gap:10px;align-items:flex-start;margin:10px 0 0;padding:11px 13px;
+  border:1px solid #e2d6c3;border-radius:14px;background:linear-gradient(180deg,#fffdfa,#fdf6ec);
+  text-decoration:none;color:#2b2620;-webkit-tap-highlight-color:transparent}
+.ktb-d1row:active{background:#fbf1e3}
+.ktb-d1row .ic{font-size:19px;line-height:1.2;flex:0 0 auto}
+.ktb-d1row b{display:block;font-size:14px;line-height:1.35;letter-spacing:-.005em}
+.ktb-d1row small{display:block;margin-top:3px;font-size:12px;line-height:1.45;color:#5c5348}
+</style>
+<a class="ktb-d1row" href="/hub/nearby/es/#day1"><span class="ic" aria-hidden="true">🗺️</span><span><b>Ruta del día 1 en Seúl — 7 paradas con horarios y precios, gratis</b><small>Namdaemun → Myeongdong → Namsan → Hongdae · un botón y se la mandas a quien viaje contigo →</small></span></a>
 
 <style>
 /* KTB-PLUS-ROW (2026-12-04, /cn/ parity 2026-12-07) — the paid option as one quiet row

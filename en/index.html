@@ -311,10 +311,23 @@ footer a{color:var(--brand)}
 
 <p class="fs-lead">Start here · free previews + Plus</p>
 <nav class="ktb-fs-tools" id="free-tools" aria-label="Free previews">
-  <a href="/hub/nearby/?lang=en"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>Find Nearby</b><small>18 free · 109 checked</small><span class="fs-go">Open →</span></a>
+  <a href="/hub/nearby/?lang=en"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>Find Nearby</b><small>22 free · day-1 route</small><span class="fs-go">Open →</span></a>
   <a href="/hub/around/?lang=en"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>Get Around</b><small>AREX free · fares &amp; A→B</small><span class="fs-go">Open →</span></a>
   <a href="/tools/order-card/?lang=en"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>Order &amp; Speak</b><small>6 free lines · big type</small><span class="fs-go">Open →</span></a>
   </nav>
+
+<style id="ktb-day1-row-css">
+/* KTB-DAY1-ROW (2026-12-07, stage 4) — one line under the free 1·2·3 that opens the
+   day-1 route on the nearby page, so the free layer is visible from the home screen. */
+.ktb-d1row{display:flex;gap:10px;align-items:flex-start;margin:10px 0 0;padding:11px 13px;
+  border:1px solid #e2d6c3;border-radius:14px;background:linear-gradient(180deg,#fffdfa,#fdf6ec);
+  text-decoration:none;color:#2b2620;-webkit-tap-highlight-color:transparent}
+.ktb-d1row:active{background:#fbf1e3}
+.ktb-d1row .ic{font-size:19px;line-height:1.2;flex:0 0 auto}
+.ktb-d1row b{display:block;font-size:14px;line-height:1.35;letter-spacing:-.005em}
+.ktb-d1row small{display:block;margin-top:3px;font-size:12px;line-height:1.45;color:#5c5348}
+</style>
+<a class="ktb-d1row" href="/hub/nearby/#day1"><span class="ic" aria-hidden="true">🗺️</span><span><b>Seoul day-1 route — 7 stops, hours &amp; prices, all open</b><small>Namdaemun → Myeongdong → Namsan → Hongdae · one button sends it to whoever travels with you →</small></span></a>
 
 <style>
 /* KTB-PLUS-ROW (2026-12-04, /cn/ parity 2026-12-07) — the paid option as one quiet row

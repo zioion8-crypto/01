@@ -95,6 +95,101 @@
     return g;
   }
 
+  /* ---------- Day-1 route: share sheet + deep link (stage 4, 2026-12-07) ----------
+     The section itself is static HTML (scripts/build_day1_course.py), so it reads with
+     JavaScript off. Here: navigator.share when the phone has it, the clipboard when it
+     does not, and the URL box under the button as the last fallback (it is selectable
+     with no script at all). One GA4 event per share, never in a QA run. */
+  (function initDay1() {
+    var sec = $('#day1');
+    if (!sec) return;
+
+    function track(method) {
+      try {
+        if (window.__KTB_NOGA) return;
+        /* a QA pass must not arrive in GA4 as a real share */
+        if (/(?:^|[?&])qa=1(?:&|$)/.test(location.search)) return;
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'course_share_click', {
+            course: 'day1', method: method, lang: H.lang(), page_path: location.pathname
+          });
+        }
+      } catch (e) {}
+    }
+
+    function note(btn, bad) {
+      var box = btn.parentNode.querySelector('.d1-cp');
+      if (!box) return;
+      box.hidden = false;
+      box.className = 'd1-cp' + (bad ? ' bad' : '');
+      box.textContent = bad ? (box.getAttribute('data-bad') || '') : (box.getAttribute('data-ok') || '');
+    }
+
+    function copyFallback(btn, url) {
+      var box = btn.parentNode.querySelector('.d1-urld');
+      var input = btn.parentNode.querySelector('.d1-urld input');
+      var done = false;
+      try {
+        if (box && !box.open) box.open = true;   /* show the link the reader has to copy */
+        if (input) {
+          input.focus();
+          input.select();
+          input.setSelectionRange(0, url.length);
+        }
+        done = document.execCommand && document.execCommand('copy');
+      } catch (e) { done = false; }
+      note(btn, !done);
+      track(done ? 'copy' : 'copy_manual');
+    }
+
+    function share(btn) {
+      var url = btn.getAttribute('data-d1-url') || location.href;
+      var text = btn.getAttribute('data-d1-text') || url;
+      if (navigator.share) {
+        navigator.share({ title: document.title, text: text, url: url }).then(function () {
+          track('share_sheet');
+        }).catch(function (err) {
+          if (err && err.name === 'AbortError') return;   /* the reader closed the sheet */
+          copyFallback(btn, url);
+        });
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          note(btn); track('clipboard');
+        }).catch(function () { copyFallback(btn, url); });
+        return;
+      }
+      copyFallback(btn, url);
+    }
+
+    var btns = sec.querySelectorAll('[data-d1-share]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function () { share(this); });
+    }
+    var boxes = sec.querySelectorAll('.d1-urld input');
+    for (var j = 0; j < boxes.length; j++) {
+      boxes[j].addEventListener('focus', function () { this.select(); });
+      boxes[j].addEventListener('click', function () { this.select(); });
+    }
+
+    /* ?course=day1 (the link the share button hands out) opens this route; a #d1-N
+       fragment highlights the one stop somebody sent you. */
+    function jump() {
+      if (/[?&]course=day1(?:&|$)/.test(location.search)) {
+        setTimeout(function () { sec.scrollIntoView({ block: 'start' }); }, 60);
+        return;
+      }
+      var m = /^#d1-(\d+)$/.exec(location.hash || '');
+      if (m) {
+        var stop = document.getElementById('d1-' + m[1]);
+        if (stop) { stop.classList.add('d1-hi'); setTimeout(function () { stop.classList.remove('d1-hi'); }, 2600); }
+      }
+    }
+    jump();
+    window.addEventListener('hashchange', jump);
+  })();
+
   /* ---------- boot ---------- */
   loadFavs();
   H.onLangChange = onLangChange;

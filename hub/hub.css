@@ -393,3 +393,74 @@ table.fare tr.locked{cursor:pointer}
 table.fare tr.locked:active td{background:#fbf3e7}
 .lk-note{margin:8px 0 0;font-size:11.5px;line-height:1.45;color:var(--ink3)}
 li.spot.locked .lk-ntc{font-size:12px;line-height:1.42;font-weight:700;color:var(--warn);margin:5px 0 0}
+
+/* ---------- KTB-DAY1 (2026-12-07, stage 4) ----------
+   The Seoul day-1 route on /hub/nearby/: seven stops, every field open, and the
+   share button that sends the route to whoever is walking with you. Prerendered
+   by scripts/build_day1_course.py — the HTML is static, nearby.js only adds the
+   share sheet, the copy fallback and the ?course=day1 jump. */
+.d1{border-color:#e2d6c3;background:linear-gradient(180deg,#fffdfa 0%,#fdf6ec 100%);
+  padding:18px 16px 16px;margin:0 0 16px}
+.d1-k{margin:0 0 5px;font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--warn)}
+.d1-h{font-size:19px;line-height:1.3;margin:0 0 8px;letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
+.d1-lede{margin:0 0 12px;font-size:13.5px;line-height:1.58;color:var(--ink2);word-break:keep-all}
+@media(max-width:420px){.d1{padding:16px 13px 14px}.d1-h{font-size:17.5px}.d1-lede{font-size:13px}}
+
+.d1-share{margin:0 0 14px}
+.d1-share-bot{margin:16px 0 12px;padding-top:14px;border-top:1px dashed #e2d5c2}
+.d1 .d1-sb{width:100%;font-weight:800;background:var(--brand);color:#fff;border:0;border-radius:12px;
+  padding:12px 14px;font-size:14.5px;line-height:1.3;min-height:46px;font-family:inherit;cursor:pointer;
+  -webkit-tap-highlight-color:transparent}
+.d1 .d1-sb:active{background:#345b48}
+.d1-cp{margin:8px 0 0;font-size:12.5px;line-height:1.45;font-weight:700;color:var(--ok);
+  background:var(--okbg);border:1px solid #cfe0d6;border-radius:9px;padding:7px 10px}
+.d1-cp.bad{color:var(--warn);background:var(--warnbg);border-color:#f0c9ae}
+.d1-urld{margin:8px 0 0}
+.d1-urld summary{font-size:11px;font-weight:700;color:var(--ink3);cursor:pointer;list-style:none;padding:2px 0}
+.d1-urld summary::-webkit-details-marker{display:none}
+.d1-urld summary::before{content:"🔗 ";font-size:10.5px}
+.d1-urld summary:active{color:var(--warn)}
+.d1-urld input{display:block;width:100%;box-sizing:border-box;margin:5px 0 0;font-family:var(--mono);
+  font-size:11.5px;color:var(--ink2);background:#fff;border:1px solid #e6dbc9;border-radius:9px;
+  padding:8px 9px;min-height:38px;-webkit-appearance:none;appearance:none}
+
+.d1-list{list-style:none;margin:0;padding:0;display:grid;gap:11px;counter-reset:d1}
+.d1-stop{position:relative;background:#fff;border:1px solid #ece1d1;border-radius:14px;padding:12px 12px 11px;
+  box-shadow:0 1px 1px rgba(35,30,24,.03)}
+.d1-stop:target,.d1-stop.d1-hi{border-color:var(--brand2);box-shadow:0 0 0 2px #d8e6db}
+.d1-t{margin:0 0 3px;font-size:12px;line-height:1.4;color:var(--warn);font-weight:700;
+  display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.d1-n{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:20px;height:20px;border-radius:999px;
+  background:var(--brand);color:#fff;font-size:11px;font-weight:800;line-height:1}
+.d1-t b{color:var(--ink);font-weight:800;letter-spacing:.01em}
+.d1-stop h3{margin:0 0 3px;font-size:16px;line-height:1.32;letter-spacing:-.005em;color:var(--ink)}
+.d1-kr{font-size:12px;font-weight:600;color:var(--ink3);letter-spacing:0;word-break:keep-all}
+.d1-ad{margin:0 0 8px;font-size:11.5px;line-height:1.4;color:var(--ink3);word-break:break-word}
+.d1-f{display:grid;grid-template-columns:auto 1fr;gap:4px 8px;margin:0 0 8px;font-size:12.5px;line-height:1.5}
+.d1-f dt{font-weight:800;color:var(--brand);font-size:11.5px;letter-spacing:.01em;padding-top:1px;white-space:nowrap}
+.d1-f dd{margin:0;color:var(--ink2);word-break:keep-all}
+.d1-tip{margin:0 0 8px;font-size:12.5px;line-height:1.52;color:var(--ink2);background:#fdf6ec;
+  border-left:3px solid #e8c9a8;border-radius:0 8px 8px 0;padding:7px 9px;word-break:keep-all}
+.d1-tip b{color:var(--warn);font-weight:800}
+.d1-lk{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;font-size:12px}
+.d1-lk a{font-weight:800;text-decoration:none;border-bottom:1px solid #cfe0d6;padding-bottom:1px}
+.d1-ck{margin-left:auto;font-size:10.5px;color:var(--ink3);font-weight:600}
+.d1-warn{margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#6d2f10;background:var(--warnbg);
+  border-left:3px solid var(--warn);border-radius:0 8px 8px 0;padding:8px 10px;word-break:keep-all}
+.d1-up{margin:10px 0 0;font-size:12.5px;line-height:1.5;color:var(--ink2)}
+.d1-up a{font-weight:800;text-decoration:none;border-bottom:1px solid #cfe0d6}
+.d1-foot{margin:9px 0 0;padding-top:8px;border-top:1px dashed #e2d5c2;font-size:11px;line-height:1.5;color:var(--ink3);
+  word-break:keep-all}
+/* any 390px phone: no child may widen the card (a long source URL in the footer
+   or a CJK run with keep-all used to push the list 27px past the screen) */
+.d1,.d1-list,.d1-stop,.d1-f,.d1-t,.d1-lk{min-width:0}
+.d1-stop h3,.d1-ad,.d1-f dd,.d1-tip,.d1-t,.d1-warn,.d1-foot,.d1-up,.d1-lede{overflow-wrap:anywhere;-webkit-hyphens:auto}
+
+/* Japanese and Chinese wrap between characters; keep-all (right for Korean) makes
+   the CJK route text break only at punctuation, which reads as ragged columns. */
+html[lang^="ja"] .d1-lede,html[lang^="ja"] .d1-tip,html[lang^="ja"] .d1-warn,html[lang^="ja"] .d1-foot,
+html[lang^="ja"] .d1-f dd,html[lang^="ja"] .d1-up,html[lang^="ja"] .d1-ad,
+html[lang="zh-Hans"] .d1-lede,html[lang="zh-Hans"] .d1-tip,html[lang="zh-Hans"] .d1-warn,html[lang="zh-Hans"] .d1-foot,
+html[lang="zh-Hans"] .d1-f dd,html[lang="zh-Hans"] .d1-up,html[lang="zh-Hans"] .d1-ad,
+html[lang="zh-Hant"] .d1-lede,html[lang="zh-Hant"] .d1-tip,html[lang="zh-Hant"] .d1-warn,html[lang="zh-Hant"] .d1-foot,
+html[lang="zh-Hant"] .d1-f dd,html[lang="zh-Hant"] .d1-up,html[lang="zh-Hant"] .d1-ad{word-break:normal;line-break:strict}

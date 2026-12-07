@@ -24,10 +24,10 @@
   },
   "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack.",
   "freePreview": {
-   "rule": "One representative per grp with two or more spots, plus the Incheon Airport gateway: 18 free, 91 locked.",
-   "checked": "2026-12-05",
-   "count": 18,
-   "locked": 91,
+   "rule": "One representative per grp with two or more spots, plus the Incheon Airport gateway, plus the seven stops of the Seoul day-1 route (2026-12-07 stage 4): 22 free, 87 locked.",
+   "checked": "2026-12-07",
+   "count": 22,
+   "locked": 87,
    "free": [
     1,
     2,
@@ -35,6 +35,8 @@
     4,
     5,
     8,
+    9,
+    10,
     12,
     15,
     16,
@@ -46,8 +48,24 @@
     27,
     29,
     31,
+    70,
+    74,
     95
-   ]
+   ],
+   "day1": {
+    "route": "Seoul day 1",
+    "stops": [
+     10,
+     4,
+     9,
+     16,
+     74,
+     15,
+     70
+    ],
+    "file": "/hub/data/day1-course.json",
+    "note": "Open in full on /hub/nearby/ and its four language entries: address, hours, price, tip and both map links, no pack."
+   }
   }
  },
  "cats": {
