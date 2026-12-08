@@ -1,47 +1,38 @@
 # Korea Travel Bible — Korea travel money & transit hub (koreatravelbible.com)
 # Publisher is anonymous by design. No personal data and no accounts on any page; visits are counted in aggregate with Google Analytics 4, and ads are served by Google AdSense (see /privacy.html).
+#
+# One URL, one page: ?lang=, ?course=, ?utm_… and ?discount_code= only change how a
+# page is shown. Every page carries <link rel="canonical"> to the same URL without
+# the query, so crawlers are asked to fetch that canonical URL only (2026-12-08).
 
 User-agent: *
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?course=
+Disallow: /*?utm_
+Disallow: /*?discount_code=
 
 # AI assistants and search crawlers are welcome to read and cite the pages.
 # Canonical facts with the verification date are in /llms.txt.
+# Chinese search and AI crawlers (Baidu, ByteDance/Doubao, Sogou, 360) are welcome too.
+# One group, so every agent below reads the same rules as " * ".
 User-agent: GPTBot
-Allow: /
-
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
-
 User-agent: Google-Extended
-Allow: /
-
 User-agent: Bingbot
-Allow: /
-
 User-agent: Yeti
-Allow: /
-
-# Chinese search and AI crawlers (Baidu, ByteDance/Doubao, Sogou, 360)
 User-agent: Baiduspider
-Allow: /
-
 User-agent: Bytespider
-Allow: /
-
 User-agent: Sogou web spider
-Allow: /
-
 User-agent: 360Spider
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?course=
+Disallow: /*?utm_
+Disallow: /*?discount_code=
 
 Sitemap: https://koreatravelbible.com/sitemap.xml
 Sitemap: https://cn.koreatravelbible.com/sitemap.xml

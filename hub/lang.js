@@ -36,10 +36,10 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': '55-page guide + the map pack (PDF 36 spots · KML 109 pins), together',
 
-    'title.home': 'Korea Travel Bible Hub — free previews, verified Korea places, fares, Korean lines',
-    'title.nearby': 'Find nearby — 109 checked places, 22 open free incl. the Day-1 route | Korea Travel Bible Hub',
-    'title.around': 'Get around Korea — AREX free, limousine & night bus in the pack | Korea Travel Bible Hub',
-    'title.speak': 'Speak & Show — 6 Korean lines free, 39 with the pack | Korea Travel Bible Hub',
+    'title.home': 'Korea Travel Bible Hub: 109 places, fares, Korean lines',
+    'title.nearby': 'Find nearby: 109 checked places, 22 free, Day-1 route | KTB',
+    'title.around': 'Get around Korea: AREX free, limousine & night bus | KTB',
+    'title.speak': 'Korean lines to speak & show: 39 phrases, 6 free | KTB',
 
     'home.kicker': 'Korea Travel Bible',
     'home.h1': 'Free Previews<br>Unlock Full Korea Packs',
@@ -251,10 +251,10 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': '55ページガイド＋地図パック（PDF 36か所・KML 109ピン）· PDFは英語',
 
-    'title.home': 'Korea Travel Bible Hub（首尔攻略）— 韓国旅行の無料プレビュー',
-    'title.nearby': '近くを探す — 109か所・1日目ルート7か所とエリアごとに1か所が無料 | Korea Travel Bible Hub',
-    'title.around': '移動する — AREX無料・リムジンと深夜バスはパック | Korea Travel Bible Hub',
-    'title.speak': '見せて話す — 39フレーズのうち6つ無料 | Korea Travel Bible Hub',
+    'title.home': 'Korea Travel Bible Hub｜韓国旅行の無料プレビュー',
+    'title.nearby': '近くを探す｜109か所・1日目7か所無料',
+    'title.around': '移動する｜AREX無料・深夜バスはパック',
+    'title.speak': '見せて話す｜39フレーズ中6つ無料',
 
     'home.kicker': 'Korea Travel Bible',
     'home.h1': '基本ツール無料<br>全パック解除',
@@ -465,10 +465,10 @@ window.KTB_I18N = {
     'p.kit.name': '韓國在地全套組合 2026（Complete Local Kit）',
     'p.kit.sub': '55 頁指南＋地圖包（PDF 36 處・KML 109 處）· 英文 PDF',
 
-    'title.home': 'Korea Travel Bible Hub（首尔攻略）— 韓國旅行免費預覽',
-    'title.nearby': '找附近 — 109 處・第一天路線 7 處＋每個區域 1 處免費 | Korea Travel Bible Hub',
-    'title.around': '怎麼去 — AREX 免費・機場巴士與深夜巴士在付費組合 | Korea Travel Bible Hub',
-    'title.speak': '說與出示 — 39 句中有 6 句免費 | Korea Travel Bible Hub',
+    'title.home': 'Korea Travel Bible Hub｜韓國旅行免費預覽',
+    'title.nearby': '找附近｜109處・第一天路線7處免費',
+    'title.around': '怎麼去｜AREX免費・深夜巴士在付費組合',
+    'title.speak': '說與出示｜39句中有6句免費',
 
     'home.kicker': 'Korea Travel Bible',
     'home.h1': '核心免費預覽<br>解鎖完整韓國攻略',
@@ -679,10 +679,10 @@ window.KTB_I18N = {
     'p.kit.name': '韩国本地全套组合 2026（Complete Local Kit）',
     'p.kit.sub': '55 页指南＋地图包（PDF 36 处・KML 109 处）· 英文 PDF',
 
-    'title.home': '首尔攻略 — 韩国旅行免费预览',
-    'title.nearby': '找附近 — 109 处・第一天路线 7 处＋每个区域 1 处免费 | 首尔攻略',
-    'title.around': '怎么去 — AREX 免费・机场巴士与深夜巴士在付费组合 | 首尔攻略',
-    'title.speak': '说与出示 — 39 句中有 6 句免费 | 首尔攻略',
+    'title.home': '首尔攻略｜韩国旅行免费预览',
+    'title.nearby': '找附近｜109处・第一天路线7处免费',
+    'title.around': '怎么去｜AREX免费・深夜巴士在付费组合',
+    'title.speak': '说与出示｜39句中有6句免费',
 
     'home.kicker': '首尔攻略 · Korea Travel Bible',
     'home.h1': '核心免费预览<br>解锁完整韩国攻略',
@@ -886,7 +886,7 @@ window.KTB_I18N = {
     'p.kit.name': 'Complete Korea Local Kit 2026',
     'p.kit.sub': 'Guía de 55 páginas + el paquete de mapas (PDF 36 lugares · KML 109 puntos), juntos · PDF en inglés',
 
-    'title.nearby': 'Busca cerca de ti — de 109 lugares, 22 gratis con la ruta del día 1 | Korea Travel Bible Hub',
+    'title.nearby': 'Busca cerca: 109 lugares, 22 gratis, ruta día 1',
     'nb.kicker': 'Korea Travel Bible Hub · Busca cerca',
     'lk.k': 'Vista previa bloqueada',
     'lk.hint': '🔒 revisado {d}',

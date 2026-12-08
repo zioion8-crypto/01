@@ -42,38 +42,34 @@ const ROOT_FILES = new Set([
 
 const ROBOTS = `# cn.koreatravelbible.com — 韩国自由行攻略（简体中文）
 # Korea Travel Bible, Simplified Chinese edition. No accounts, no personal data.
+#
+# ?lang= / ?course= / ?utm_… / ?discount_code= 只改变页面的显示方式，同一页面的
+# 规范地址不带参数（<link rel="canonical"> 已指向无参数地址），因此请只抓取规范地址。
+# Every agent below shares one group, so all of them read the rules the same way.
 
 User-agent: *
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?course=
+Disallow: /*?utm_
+Disallow: /*?discount_code=
 
 # 百度 / 中国搜索引擎与 AI 爬虫
 User-agent: Baiduspider
-Allow: /
-
 User-agent: Baiduspider-image
-Allow: /
-
 User-agent: Bytespider
-Allow: /
-
 User-agent: Sogou web spider
-Allow: /
-
 User-agent: 360Spider
-Allow: /
-
 User-agent: YisouSpider
-Allow: /
-
-# AI assistants
 User-agent: GPTBot
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: ClaudeBot
+User-agent: Bingbot
 Allow: /
+Disallow: /*?lang=
+Disallow: /*?course=
+Disallow: /*?utm_
+Disallow: /*?discount_code=
 
 Sitemap: ${SITE}/sitemap.xml
 `;
@@ -256,14 +252,16 @@ async function proxy(request, url) {
  */
 const CN_PAGES = [
   /* 2026-12-04: AdSense dropped from /cn/, GA4 deferred past load, and every Chinese
-     page now links the other Chinese pages, the free tools and the hub map. */
+     page now links the other Chinese pages, the free tools and the hub map.
+     2026-12-08: every title cut to 70 bytes or less for the Bing site scan, so all
+     seven pages changed that day and carry that lastmod. */
   { path: '/', lastmod: '2026-12-08', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/incheon-midnight-bus-2026/', lastmod: '2026-12-07', priority: '0.85' },
-  { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-07', priority: '0.85' },
-  { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-07', priority: '0.85' },
-  { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-07', priority: '0.85' },
+  { path: '/incheon-midnight-bus-2026/', lastmod: '2026-12-08', priority: '0.85' },
+  { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-08', priority: '0.85' },
+  { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-08', priority: '0.85' },
+  { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-08', priority: '0.85' },
   { path: '/hub/nearby/cn/', lastmod: '2026-12-08', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/arrival/', lastmod: '2026-12-07', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/arrival/', lastmod: '2026-12-08', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
 
 const LANG_PATH = {

@@ -14,8 +14,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>Seoul route planner (2026): pick 2–5 places — the order, the ride and the way home</title>
-<meta name="description" content="Pick 2 to 5 places in Seoul — Myeongdong, Gyeongbokgung, Seongsu, Hongdae — and this free tool orders them, shows the subway line, bus number, time and fare between each, the free spot to eat or see at every stop, and the way back to your hotel. No login.">
+<title>Seoul route planner 2026: pick 2–5 places, ride & way home</title>
+<meta name="description" content="Pick 2 to 5 places in Seoul and this free tool orders them: subway line, bus number, minutes and fare between stops, a free place at each, the way home.">
 <!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
@@ -700,16 +700,16 @@ function paintStatic(){
   setMeta();
 }
 var META = {
-  en:{title:"Seoul route planner (2026): pick 2–5 places — the order, the ride and the way home",
-      desc:"Pick 2 to 5 places in Seoul and this free tool orders them: the subway line and stops or the 402/405/401/01A bus, the minutes, one free place at each stop and the way back to your hotel. No login."},
-  ja:{title:"ソウル順路プランナー（2026）— 行きたい場所を2〜5か所選ぶと順番・移動・帰り道が出る",
+  en:{title:"Seoul route planner 2026: pick 2–5 places, ride & way home",
+      desc:"Pick 2 to 5 places in Seoul and this free tool orders them: subway line, bus number, minutes and fare between stops, a free place at each, the way home."},
+  ja:{title:"ソウル順路プランナー2026｜行きたい場所2〜5か所",
       desc:"ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。"},
-  tw:{title:"首爾路線規劃（2026）— 選 2〜5 個地方，排出順序、交通與回程",
+  tw:{title:"首爾路線規劃2026｜選2〜5個地方排順序",
       desc:"選 2〜5 個首爾景點，免費排出順序：地鐵路線與站數、公車、所需時間、每一站的免費 1 處，還有回飯店的路。不用登入。"},
-  cn:{title:"首尔路线规划（2026）— 选 2〜5 个地方，排出顺序、交通与回程",
+  cn:{title:"首尔路线规划2026｜选2〜5个地方排顺序",
       desc:"选 2〜5 个首尔景点，免费排出顺序：地铁路线与站数、公交、所需时间、每一站的免费 1 处，还有回酒店的路。不用登录。"},
-  es:{title:"Planificador de rutas por Seúl (2026): elige 2–5 lugares y salen el orden, el transporte y la vuelta",
-      desc:"Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: línea de metro y paradas o el bus 402/405/401/01A, los minutos, un sitio gratis en cada parada y la vuelta al hotel. Sin registro."}
+  es:{title:"Planificador de rutas por Seúl 2026: orden y transporte",
+      desc:"Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta."}
 };
 function setMeta(){
   var m = META[lang] || META.en;
