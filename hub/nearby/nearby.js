@@ -205,7 +205,7 @@
   restoreDay();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
-  fetch(DATA + 'spots.json?v=20261206d')
+  fetch(DATA + 'spots.json?v=20261208a')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       st.all = data.spots || [];
@@ -248,7 +248,7 @@
      without an entry is left unmarked: the card says nothing rather than guess, and the
      note under the filter says how many of the 109 carry a checked closing day. */
   function loadClosures() {
-    fetch(DATA + 'spot-closures.json?v=20261207a')
+    fetch(DATA + 'spot-closures.json?v=20261208a')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.clos = d || null;
@@ -267,7 +267,7 @@
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
-    fetch(DATA + 'regional-picks.json?v=20261206f')
+    fetch(DATA + 'regional-picks.json?v=20261208a')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.picks = d && d.markets ? d.markets : null;
