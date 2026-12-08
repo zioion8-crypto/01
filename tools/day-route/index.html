@@ -284,7 +284,7 @@ en:{kicker:"Korea Travel Bible · free tool",h1:"Today's Seoul route, in one tap
 sub:"Pick 2 to 5 places. Get the order, the rides between them and the way back to your bed.",
 s1:"Where today?",s1hint:"Tap 2 to 5 places.",s2:"Where do you sleep?",
 s2hint:"Pick one area — the way back is added to the route.",rain:"Rainy day",done:"Show my route",
-p1:"First day",p2:"Cafés & shopping",p3:"Palaces & market",
+p1:"First day",changePlaces:"Change places",p2:"Cafés & shopping",p3:"Palaces & market",
 empty:"Tap two places and the route shows up here.",
 sum:"{n} stops · {t} moving",sumSub:"door to door, waits included",
 share:"Share this route",copied:"Link copied — send it to whoever you are with.",
@@ -315,7 +315,7 @@ ja:{kicker:"Korea Travel Bible・無料ツール",h1:"今日のソウル、ワ�
 sub:"行きたい場所を2〜5か所。順番、移動手段、宿までの帰り道まで出ます。",
 s1:"今日はどこへ？",s1hint:"2〜5か所をタップ。",s2:"泊まるのはどこ？",
 s2hint:"エリアを1つ選ぶと帰り道が付きます。",rain:"雨の日",done:"順路を見る",
-p1:"初日",p2:"カフェと買い物",p3:"宮殿と市場",
+p1:"初日",changePlaces:"場所を変える",p2:"カフェと買い物",p3:"宮殿と市場",
 empty:"2か所タップすると順路が出ます。",
 sum:"{n}か所・移動{t}",sumSub:"ドアtoドア、待ち時間込み",
 share:"この順路を共有",copied:"リンクをコピーしました。一緒に行く人に送ってください。",
@@ -345,7 +345,7 @@ tw:{kicker:"Korea Travel Bible・免費工具",h1:"今天的首爾路線，一�
 sub:"挑 2〜5 個地方，順序、交通、回飯店的路都幫你排好。",
 s1:"今天去哪？",s1hint:"點 2〜5 個地方。",s2:"住哪裡？",
 s2hint:"選一個區域，回程自動加上。",rain:"下雨天",done:"看我的路線",
-p1:"第一天",p2:"咖啡與購物",p3:"宮殿與市場",
+p1:"第一天",changePlaces:"更改地點",p2:"咖啡與購物",p3:"宮殿與市場",
 empty:"點兩個地方，路線就出現在這裡。",
 sum:"{n} 站・移動 {t}",sumSub:"門到門，含等車",
 share:"分享這條路線",copied:"已複製連結，傳給同行的人。",
@@ -375,7 +375,7 @@ cn:{kicker:"Korea Travel Bible·免费工具",h1:"今天的首尔路线，一键
 sub:"挑 2〜5 个地方，顺序、交通、回酒店的路都排好。",
 s1:"今天去哪？",s1hint:"点 2〜5 个地方。",s2:"住哪里？",
 s2hint:"选一个区域，回程自动加上。",rain:"下雨天",done:"看我的路线",
-p1:"第一天",p2:"咖啡与购物",p3:"宫殿与市场",
+p1:"第一天",changePlaces:"更换地点",p2:"咖啡与购物",p3:"宫殿与市场",
 empty:"点两个地方，路线就出现在这里。",
 sum:"{n} 站·移动 {t}",sumSub:"门到门，含等车",
 share:"分享这条路线",copied:"已复制链接，发给同行的人。",
@@ -405,7 +405,7 @@ es:{kicker:"Korea Travel Bible · herramienta gratis",h1:"La ruta de hoy por Se�
 sub:"Elige de 2 a 5 lugares. Te damos el orden, los trayectos y la vuelta al hotel.",
 s1:"¿Adónde hoy?",s1hint:"Toca de 2 a 5 lugares.",s2:"¿Dónde duermes?",
 s2hint:"Elige una zona: añadimos la vuelta.",rain:"Día de lluvia",done:"Ver mi ruta",
-p1:"Primer día",p2:"Cafés y compras",p3:"Palacios y mercado",
+p1:"Primer día",changePlaces:"Cambiar sitios",p2:"Cafés y compras",p3:"Palacios y mercado",
 empty:"Toca dos lugares y aquí aparece la ruta.",
 sum:"{n} paradas · {t} en movimiento",sumSub:"puerta a puerta, con la espera",
 share:"Compartir la ruta",copied:"Enlace copiado: mándalo a quien viaje contigo.",
@@ -734,7 +734,7 @@ function paintPick(){
     picked.innerHTML = S.sel.map(function(id){
       return '<span class="pc"><span aria-hidden="true">' + AN[id].em + '</span>' + esc(nmShort(id)) +
         '<i role="button" tabindex="0" data-rm="' + id + '" aria-label="' + esc(nm(id)) + '">×</i></span>';
-    }).join('') + '<button type="button" class="chg" id="chgBtn">＋ ' + esc(t('s1')) + '</button>';
+    }).join('') + '<button type="button" class="chg" id="chgBtn">＋ ' + esc(t('changePlaces')) + '</button>';
     var cb = $('#chgBtn');
     if (cb) cb.addEventListener('click', function(){ S.pickOpen = true; paintPick(); });
     picked.querySelectorAll('[data-rm]').forEach(function(el){
