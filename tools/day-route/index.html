@@ -299,7 +299,7 @@ lastTrain:"Last trains leave central Seoul between about 23:30 and 00:30 — rea
 taxi:"Taxi, meter estimate",taxis:"about {fare}, {t} min",
 walk:"Walk",subway:"Subway",bus:"Bus",order:"Order food",shop:"Olive Young",taxiCard:"Taxi",busCard:"Bus",pharm:"Pharmacy",
 tapCard:"The card opens in Korean to show the staff.",
-prep:"Before you go",prepT:"T-money card — charge it with cash; ₩20,000 covers a day",prepT2:"how",
+prep:"Before you go",prepT:"T-money card — charge it with cash; ₩20,000 covers a day",prepT2:"how to top up",
 prepC:"Climate Card — cheaper if you ride 4 or more times a day",prepD:"Data eSIM switched on before you leave the hotel",
 prepP:"Passport — Olive Young asks for it for the tax refund",prepB:"Power bank — maps and translation eat the battery",
 prepU:"Umbrella or a rain jacket — the rain plan is inside each stop",
@@ -923,7 +923,7 @@ function paintPrep(){
                ['prepD', '', ''],
                ['prepP', '', ''],
                ['prepB', '', '']];
-  if (S.rain) items.unshift(['prepU', '/tools/seoul-transit-map/', 'navMap']);
+  if (S.rain) items.unshift(['prepU', '', '']);
   $('#prepList').innerHTML = items.map(function(it){
     return '<li><label><input type="checkbox"><span>' + esc(t(it[0])) + '</span></label>' +
       (it[1] ? '<a href="' + it[1] + '">' + esc(t(it[2] || 'prepT2')) + '</a>' : '') + '</li>';
