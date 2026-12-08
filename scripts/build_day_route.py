@@ -256,7 +256,7 @@ def write(adj, ids):
              'kr': s['kr'], 'lat': s['lat'], 'lng': s['lng'], 'naver': s['naver'],
              'rain': 1 if s['rain'] else 0, 'cat': s['cat']} for s in keep]
     data = {
-        'v': '2026-12-08a',
+        'v': '2026-12-08b',
         'spotsVerified': json.load(open(os.path.join(ROOT, 'hub/data/spots.json'), encoding='utf-8'))['meta'].get('verifiedDate'),
         'anchors': [
             {'id': a[0], 'lat': a[1], 'lng': a[2], 'em': a[4],
