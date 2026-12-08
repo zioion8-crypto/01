@@ -1,11 +1,17 @@
 /* KTB · Seori, the tiger mascot, as the brand mark in the top-left of the app screens.
-   2026-11-30 — one 30px face disc + the page's own tagline; nothing else moves. */
+   2026-11-30 — one face disc + the page's own tagline; nothing else moves.
+   2026-12-08 — the 30px disc read as a speck beside the 44px language pills on a
+   390px phone, so the mark is 54px on every screen that carries it (the same size
+   on desktop, the five language landings and the shared header pages). 54 is the
+   ceiling: the mark's box then sits inside the pill bar's own height, and at 390px
+   the face (14→68px) still clears the right-aligned pill bar (left edge 122px) by
+   54px, so the switch never wraps or pushes the page sideways. */
 .ktb-seori{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;
   text-decoration:none;color:inherit;vertical-align:middle;-webkit-tap-highlight-color:transparent}
-.ktb-seori img{display:block;width:30px;height:30px;border-radius:50%;background:#fcfaf7;
+.ktb-seori img{display:block;width:54px;height:54px;border-radius:50%;background:#fcfaf7;
   border:1px solid #eadbc7;box-shadow:0 1px 2px rgba(43,38,32,.10)}
 .ktb-seori:active img{transform:scale(.96)}
-.ktb-seori-nm{font-size:12.5px;font-weight:800;letter-spacing:.02em;color:#3f6b55;line-height:1.1;white-space:nowrap}
+.ktb-seori-nm{font-size:15px;font-weight:800;letter-spacing:.02em;color:#3f6b55;line-height:1.1;white-space:nowrap}
 
 /* A brand row: the face and the page tagline on one line. */
 .ktb-brandrow{display:flex;align-items:center;gap:9px;min-width:0}
@@ -21,4 +27,11 @@
   .h-top{justify-content:flex-start}
   .h-top>.langbar{order:2;margin-left:auto}
   .h-top>.kicker{order:3;flex:1 0 100%}
+}
+/* Narrow phones (iPhone SE 1st gen, 320px): the five pills alone need ~254px, so the
+   mark steps down to 44px and the pills tighten their side padding to keep 8px of
+   clear space between them instead of letting the row overflow. */
+@media (max-width:359px){
+  .ktb-seori img{width:44px;height:44px}
+  .h-top .langbar a,.h-top .langbar button{padding:0 7px}
 }
