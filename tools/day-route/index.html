@@ -629,20 +629,27 @@ function spotsNear(id){
   var near = spotsIn(id, 0.9);
   return near.length ? near : spotsIn(id, 1.6);
 }
-/* the shop and the locker are not why anyone comes to an area; a spot already
-   shown at an earlier stop of the same day is skipped, widening the radius
-   only as far as it has to go. */
+/* the shop and the locker are not why anyone comes to an area, and a spot that
+   carries the same name as the area tells the reader nothing; a spot already
+   shown at an earlier stop of the same day is skipped. The radius widens only
+   as far as it has to go. */
 function freePick(id, used){
-  var ladder = [[0.9, 1], [0.9, 0], [1.6, 1], [1.6, 0], [4, 1], [4, 0], [9, 0]], i, j, list, s;
+  var ladder = [0.9, 1.6, 4, 9], i, j, list, s;
   used = used || {};
+  var area = AN[id].n.en;
+  var passes = [
+    function(s){ return s.cat !== 'beauty' && s.cat !== 'transit'; },
+    function(){ return true; }
+  ];
   for (i = 0; i < ladder.length; i++){
-    list = spotsIn(id, ladder[i][0]);
-    for (j = 0; j < list.length; j++){
-      s = list[j].s;
-      if (ladder[i][1] && (s.cat === 'beauty' || s.cat === 'transit')) continue;
-      if (used[s.n]) continue;
-      used[s.n] = 1;
-      return s;
+    for (var p = 0; p < passes.length; p++){
+      list = spotsIn(id, ladder[i]);
+      for (j = 0; j < list.length; j++){
+        s = list[j].s;
+        if (!passes[p](s) || used[s.n]) continue;
+        used[s.n] = 1;
+        return s;
+      }
     }
   }
   list = spotsIn(id, 1.2);
