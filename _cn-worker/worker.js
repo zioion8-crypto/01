@@ -202,6 +202,7 @@ async function fetchOrigin(path, request) {
 
 async function proxy(request, url) {
   const p = url.pathname;
+  const isHead = request.method === 'HEAD';
   const candidates = originCandidates(p);
   let res = null;
   for (const c of candidates) {
@@ -211,7 +212,30 @@ async function proxy(request, url) {
   if (!res) return new Response('Bad gateway', { status: 502 });
 
   const type = (res.headers.get('content-type') || '').toLowerCase();
-  if (res.status === 200 && type.includes('text/html')) {
+  const isHtml = res.status === 200 && type.includes('text/html');
+
+  /*
+   * HEAD gets the origin's status and headers, and never a body.
+   *
+   * HTMLRewriter.transform() needs a body to work on, and a HEAD response has
+   * none, so the rewriter threw on every HEAD and the whole domain answered 500
+   * to a HEAD-only client (crawler, uptime check, link checker) while GET stayed
+   * 200 (2026-12-08, P3-HD1). The body of an HTML page is rewritten, so its
+   * content-length, content-encoding and ETag no longer describe what GET sends
+   * — those three are dropped rather than advertised wrong. Everything else
+   * (content-type, cache headers, redirects, 404s) is exactly the origin's.
+   */
+  if (isHead) {
+    const headers = new Headers(res.headers);
+    headers.set('x-ktb-cn', 'proxy');
+    if (url.hostname !== 'cn.koreatravelbible.com') headers.set('x-robots-tag', 'noindex');
+    if (isHtml) {
+      for (const h of ['content-length', 'content-encoding', 'etag']) headers.delete(h);
+    }
+    return new Response(null, { status: res.status, headers });
+  }
+
+  if (isHtml) {
     const isRootPage = p === '/' || p === '/index.html';
     const rewriter = new HTMLRewriter().on('*', new HeadRewriter(candidates[0], isRootPage));
     const out = rewriter.transform(res);
@@ -319,6 +343,12 @@ export default {
     }
     const res = await proxy(request, url);
     if (res.status === 404 && p !== '/') {
+      if (request.method === 'HEAD') {
+        return new Response(null, {
+          status: 404,
+          headers: { 'content-type': 'text/html; charset=utf-8' },
+        });
+      }
       return new Response(NOT_FOUND, { status: 404, headers: { 'content-type': 'text/html; charset=utf-8' } });
     }
     return res;
