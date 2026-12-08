@@ -540,4 +540,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/near/seoul/seoul-open-seollal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/near/seoul/seoul-open-seollal/"/>
   </url>
+  <url>
+    <loc>https://cn.koreatravelbible.com/airport-transfer/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/airport-transfer/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/airport-transfer/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/airport-transfer/?lang=tw"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/airport-transfer/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/airport-transfer/"/>
+  </url>
 </urlset>

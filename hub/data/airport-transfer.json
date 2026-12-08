@@ -1,0 +1,369 @@
+{
+  "meta": {
+    "checked": "2026-12-09",
+    "note": "Fares are the operators' published adult fares, read on 2026-12-09. Taxi meter rates are Seoul Metropolitan Government's published tariff (in force since 2023-02-01, page last edited 2026-10-14). Road distances are TMAP driving routes from Incheon T1, measured 2026-12-09.",
+    "sources": [
+      {
+        "name": "AREX (Airport Railroad)",
+        "url": "https://www.airportrailroad.com/train/express/introduce",
+        "what": "Express ₩13,000 (standard ₩18,500/19,100), 43 min from T1, 51 min from T2; all-stop ₩4,750 (T1) / ₩5,350 (T2) to Seoul Station"
+      },
+      {
+        "name": "Airport Limousine (공항리무진)",
+        "url": "https://airportlimousine.co.kr/sub/sub02_01.php",
+        "what": "Seoul ↔ Incheon direct ₩17,000 adult, ₩12,000 child; via Gimpo ₩16,000"
+      },
+      {
+        "name": "Incheon Airport bus route data (public data)",
+        "url": "https://delay119.co.kr/airport/icn/bus",
+        "what": "Route numbers, stops and fares for 6001/6002/6006/6007/6015/6701/6702/6703/6705 — data dated 2026-12-08"
+      },
+      {
+        "name": "Seoul Metropolitan Government — taxi fares",
+        "url": "https://news.seoul.go.kr/traffic/archives/1659",
+        "what": "Mid-size meter 4,800 (1.6 km), ₩100/131 m, ₩100/30 s; night +20%/+40%; deluxe 7,000 (3 km), ₩200/151 m; airport ↔ Seoul fixed zone fares A–E"
+      },
+      {
+        "name": "Seoul price information — taxi",
+        "url": "https://sftc.seoul.go.kr/seoul/mulga/main/contents.do?menuNo=200023",
+        "what": "Same tariff and the A–E fixed zone table (mid-size 70,000–95,000; deluxe 100,000–140,000)"
+      },
+      {
+        "name": "TMAP driving routes",
+        "url": "https://tmap.co.kr",
+        "what": "Road distance from Incheon T1 to each hotel area, measured 2026-12-09"
+      }
+    ]
+  },
+  "arex": {
+    "express": {
+      "adult": 13000,
+      "child": 9500,
+      "standard": 18500,
+      "standard_t2": 19100,
+      "t1_min": 43,
+      "t2_min": 51
+    },
+    "allstop": {
+      "t1_seoul": 4750,
+      "t2_seoul": 5350,
+      "t1_hongdae": 4650,
+      "t2_hongdae": 5250,
+      "t1_min": 59,
+      "t2_min": 66,
+      "single_ticket_extra": 100,
+      "deposit": 500
+    },
+    "last": {
+      "express_t1": "22:48",
+      "express_t2": "22:40",
+      "allstop_t1": "23:38",
+      "allstop_t2": "23:32"
+    }
+  },
+  "limousine": {
+    "seoul_direct": 17000,
+    "child": 12000,
+    "via_gimpo": 16000,
+    "k_limousine": 18000,
+    "night": {
+      "N6002": 17000,
+      "N6701": 18000,
+      "N6700": 17000,
+      "N6703": 18000
+    }
+  },
+  "subway": {
+    "base": 1550
+  },
+  "taxi": {
+    "mid": {
+      "base": 4800,
+      "base_km": 1.6,
+      "per_m": 131,
+      "per_won": 100,
+      "time_sec": 30,
+      "time_won": 100,
+      "night1_base": 5800,
+      "night1_per_won": 120,
+      "night2_base": 6700,
+      "night2_per_won": 140
+    },
+    "deluxe": {
+      "base": 7000,
+      "base_km": 3.0,
+      "per_m": 151,
+      "per_won": 200,
+      "time_sec": 36,
+      "time_won": 200,
+      "night_base": 8400,
+      "night_per_won": 240
+    },
+    "zones": {
+      "A": {
+        "mid": 70000,
+        "deluxe": 100000,
+        "districts": "Gangseo"
+      },
+      "B": {
+        "mid": 75000,
+        "deluxe": 110000,
+        "districts": "Mapo, Yangcheon, Guro, Yeongdeungpo, Eunpyeong, Seodaemun"
+      },
+      "C": {
+        "mid": 85000,
+        "deluxe": 120000,
+        "districts": "Jung, Jongno, Yongsan, Dongjak, Geumcheon, Gwanak"
+      },
+      "D": {
+        "mid": 90000,
+        "deluxe": 130000,
+        "districts": "Gangnam, Seocho, Seongdong, Dongdaemun, Seongbuk, Gangbuk"
+      },
+      "E": {
+        "mid": 95000,
+        "deluxe": 140000,
+        "districts": "Songpa, Gangdong, Gwangjin, Jungnang, Nowon, Dobong"
+      }
+    },
+    "slow_min_low": 20,
+    "slow_min_high": 55,
+    "toll_note": "Airport expressway toll is paid on top of the meter (about ₩3,200 by car)"
+  },
+  "areas": [
+    {
+      "id": "myeongdong",
+      "zone": "C",
+      "km": 63.0,
+      "drive_min": "60–90",
+      "arex": {
+        "station": "Seoul Station",
+        "extra": 1550,
+        "extra_min": 10
+      },
+      "bus": [
+        {
+          "no": "6015",
+          "fare": 17000,
+          "stop": "Myeongdong Station (명동역)",
+          "min": "80"
+        },
+        {
+          "no": "6001",
+          "fare": 17000,
+          "stop": "Myeongdong Station (명동역)",
+          "min": "75"
+        },
+        {
+          "no": "6701",
+          "fare": 18000,
+          "stop": "Myeongdong (Haeun Center, 해운센터)",
+          "min": "80"
+        }
+      ],
+      "tip": "6015 is the shortest walk: it stops at Myeongdong Station itself. From Seoul Station, Myeongdong is two subway stops on line 4 (or a 15-minute walk)."
+    },
+    {
+      "id": "seoul-station",
+      "zone": "C",
+      "km": 60.1,
+      "drive_min": "60–85",
+      "arex": {
+        "station": "Seoul Station",
+        "extra": 0,
+        "extra_min": 0
+      },
+      "bus": [
+        {
+          "no": "6702",
+          "fare": 18000,
+          "stop": "Seoul Station (서울역)",
+          "min": "80"
+        },
+        {
+          "no": "6001",
+          "fare": 17000,
+          "stop": "Seoul Station Bus Transfer Center, platform 3 (서울역 환승센터 3번 승강장)",
+          "min": "75"
+        }
+      ],
+      "tip": "The AREX Express ends inside Seoul Station, so a hotel here needs no transfer. The 6001 bus stop moved to the station's bus transfer centre (platform 3) on 23 November 2026 — not the old exit-3 stop."
+    },
+    {
+      "id": "hongdae",
+      "zone": "B",
+      "km": 54.7,
+      "drive_min": "50–75",
+      "arex": {
+        "station": "Hongik University Station",
+        "extra": 0,
+        "extra_min": 0
+      },
+      "bus": [
+        {
+          "no": "6002",
+          "fare": 17000,
+          "stop": "Hongik University Station (홍대입구역)",
+          "min": "90"
+        }
+      ],
+      "tip": "The all-stop AREX train stops at Hongdae on the way in — usually the fastest and always the cheapest way to this area."
+    },
+    {
+      "id": "gwanghwamun",
+      "zone": "C",
+      "km": 60.8,
+      "drive_min": "60–85",
+      "arex": {
+        "station": "Seoul Station",
+        "extra": 1550,
+        "extra_min": 18
+      },
+      "bus": [
+        {
+          "no": "6701",
+          "fare": 18000,
+          "stop": "Gwanghwamun, Koreana Hotel (광화문 코리아나호텔)",
+          "min": "80"
+        },
+        {
+          "no": "6002",
+          "fare": 17000,
+          "stop": "Gwanghwamun, Four Seasons (광화문 포시즌스)",
+          "min": "90"
+        }
+      ],
+      "tip": "6701 is the K-limousine: fewer stops and a seat guarantee, ₩1,000 more than the standard limousine."
+    },
+    {
+      "id": "dongdaemun",
+      "zone": "C",
+      "km": 65.4,
+      "drive_min": "65–90",
+      "arex": {
+        "station": "Seoul Station",
+        "extra": 1550,
+        "extra_min": 12
+      },
+      "bus": [
+        {
+          "no": "6001",
+          "fare": 17000,
+          "stop": "Dongdaemun DDP (동대문 DDP)",
+          "min": "80"
+        },
+        {
+          "no": "6702",
+          "fare": 18000,
+          "stop": "Dongdaemun DDP (동대문 DDP)",
+          "min": "90"
+        },
+        {
+          "no": "6002",
+          "fare": 17000,
+          "stop": "Dongdaemun Station (동대문역)",
+          "min": "90"
+        }
+      ],
+      "tip": "Both 6001 and 6702 set you down at DDP. The night bus N6701 also stops at DDP after the trains stop."
+    },
+    {
+      "id": "gangnam",
+      "zone": "D",
+      "km": 65.4,
+      "drive_min": "65–95",
+      "arex": {
+        "station": "Seoul Station",
+        "extra": 1550,
+        "extra_min": 30
+      },
+      "bus": [
+        {
+          "no": "6703",
+          "fare": 18000,
+          "stop": "Gangnam / COEX (강남·코엑스)",
+          "min": "75"
+        },
+        {
+          "no": "6006",
+          "fare": 17000,
+          "stop": "COEX, Samseong Station (코엑스·삼성역)",
+          "min": "85"
+        },
+        {
+          "no": "6020",
+          "fare": 17000,
+          "stop": "Gangnam Station (강남역)",
+          "min": "85"
+        }
+      ],
+      "tip": "Gangnam is far from the AREX line: the limousine is faster than the train plus a transfer, and 6703 drops at the big COEX hotels."
+    },
+    {
+      "id": "jamsil",
+      "zone": "E",
+      "km": 72.6,
+      "drive_min": "70–100",
+      "arex": {
+        "station": "Seoul Station",
+        "extra": 1550,
+        "extra_min": 35
+      },
+      "bus": [
+        {
+          "no": "6705A",
+          "fare": 18000,
+          "stop": "Jamsil Lotte World (잠실 롯데월드)",
+          "min": "90"
+        },
+        {
+          "no": "6006",
+          "fare": 17000,
+          "stop": "Jamsil Saenae Station (잠실새내역)",
+          "min": "90"
+        }
+      ],
+      "tip": "6705A is the only limousine that stops at Lotte World Tower; 6006 stops on the Jamsil Station side."
+    },
+    {
+      "id": "itaewon",
+      "zone": "C",
+      "km": 61.7,
+      "drive_min": "60–85",
+      "arex": {
+        "station": "Seoul Station",
+        "extra": 1550,
+        "extra_min": 15
+      },
+      "bus": [
+        {
+          "no": "6702",
+          "fare": 18000,
+          "stop": "Itaewon 2-dong / Grand Hyatt (이태원2동·그랜드하얏트)",
+          "min": "90"
+        }
+      ],
+      "tip": "6702 is the only airport limousine that runs through Itaewon; it also stops at the Millennium Hilton on Namsan."
+    },
+    {
+      "id": "yeouido",
+      "zone": "B",
+      "km": 55.3,
+      "drive_min": "55–75",
+      "arex": {
+        "station": "Hongik University Station",
+        "extra": 1550,
+        "extra_min": 20
+      },
+      "bus": [
+        {
+          "no": "6007",
+          "fare": 17000,
+          "stop": "Yeouido, IFC / Conrad (여의도 IFC·콘래드)",
+          "min": "80"
+        }
+      ],
+      "tip": "6007 runs down Yeouido's hotel strip; the all-stop AREX to Hongdae plus one subway change is the cheaper way."
+    }
+  ]
+}

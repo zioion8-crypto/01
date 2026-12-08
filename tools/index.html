@@ -13,8 +13,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>Free Korea travel tools 2026: cards, checklist, fares | KTB</title>
-<meta name="description" content="Five free Korea travel tools in the browser, no login: cards to show, a K-ETA and e-Arrival checklist, transit costs, a Seoul day-route builder, a transit map.">
+<title>Free Korea travel tools 2026: fares, cards, checklist</title>
+<meta name="description" content="Six free Korea travel tools in the browser, no login: airport-to-hotel fares, cards to show, a K-ETA and e-Arrival checklist, transit costs, a day-route builder, a transit map.">
 <!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32x32.png">
@@ -36,7 +36,7 @@
   "@type": "CollectionPage",
   "name": "Free Korea travel tools (2026)",
   "url": "https://koreatravelbible.com/tools/",
-  "description": "Four core free, login-free browser tools for travelling in Korea in 2026 — a Korean restaurant order and allergy card, a K-ETA and e-Arrival Card checklist, an airport and daily transit cost calculator, and a Seoul day-route builder for 2–5 places — plus a Seoul transit map for tourists.",
+  "description": "Free, login-free browser tools for travelling in Korea in 2026 — airport-to-hotel fares by area, a Korean restaurant order and allergy card, a K-ETA and e-Arrival Card checklist, an airport and daily transit cost calculator, and a Seoul day-route builder for 2–5 places — plus a Seoul transit map for tourists.",
   "inLanguage": ["en", "es"],
   "isPartOf": {"@type": "WebSite", "name": "Korea Travel Bible", "url": "https://koreatravelbible.com/"},
   "publisher": {"@type": "Organization", "name": "Korea Travel Bible"},
@@ -47,7 +47,8 @@
       {"@type": "ListItem", "position": 2, "name": "Korea Arrival Checklist 2026–2027 — K-ETA and e-Arrival Card", "url": "https://koreatravelbible.com/tools/arrival-checklist/"},
       {"@type": "ListItem", "position": 3, "name": "Seoul Airport to City & Daily Transit Cost Calculator", "url": "https://koreatravelbible.com/tools/subway-cost-calc/"},
       {"@type": "ListItem", "position": 4, "name": "Today's Seoul Route Builder — pick 2–5 places, the order, the ride and the way home", "url": "https://koreatravelbible.com/tools/day-route/"},
-      {"@type": "ListItem", "position": 5, "name": "Seoul Transit Map for Tourists — AREX, lines 2·3·4·5·6 and airport buses", "url": "https://koreatravelbible.com/tools/seoul-transit-map/"}
+      {"@type": "ListItem", "position": 5, "name": "Seoul Transit Map for Tourists — AREX, lines 2·3·4·5·6 and airport buses", "url": "https://koreatravelbible.com/tools/seoul-transit-map/"},
+      {"@type": "ListItem", "position": 6, "name": "Incheon Airport to hotel transfer cost — AREX, limousine and taxi by area (2026)", "url": "https://koreatravelbible.com/tools/airport-transfer/"}
     ]
   }
 }
@@ -109,7 +110,7 @@ footer a{color:var(--brand);font-weight:600}
 <header>
   <div class="wrap">
     <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tools</div></div>
-    <h1 data-i18n="h1">Four core free tools for a Korea trip — plus the Seoul transit map</h1>
+    <h1 data-i18n="h1">Six free tools for a Korea trip — plus the Seoul transit map</h1>
     <p data-i18n="sub">No login, no app. They run in the browser and compute everything on the phone.</p>
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
@@ -138,6 +139,12 @@ footer a{color:var(--brand);font-weight:600}
     <p data-i18n="desc5">Tap the places you want today — Myeongdong, Gyeongbokgung, Seongsu, Hongdae — and the page orders them: the subway line or the 01A/402 bus, the minutes for each hop, one free place to see at every stop, the T-money checklist, and the way back to your hotel with the last-train warning. One link sends the whole route to whoever you are travelling with.</p>
     <span class="go" data-i18n="go5">Build today's route</span>
     <div class="meta" data-i18n="meta5">EN · 日本語 · 繁中 · 简体 · ES · 18 areas · shareable link</div>
+  </a>
+  <a class="tool" href="/tools/airport-transfer/" id="t6">
+    <h2 data-i18n="title6">5 · Incheon Airport to your hotel: what it costs</h2>
+    <p data-i18n="desc6">Pick your hotel area — Myeongdong, Seoul Station, Hongdae, Gangnam, Jamsil and four more — and see the AREX Express and all-stop trains, the airport limousine (route number and stop) and the taxi (Seoul's fixed airport zone fare, or the official meter) side by side, per person and for your group, day or night. Includes a free iframe widget for blogs.</p>
+    <span class="go" data-i18n="go6">Open the fare calculator</span>
+    <div class="meta" data-i18n="meta6">EN · 日本語 · 繁中 · 简体 · ES · 9 hotel areas · fares checked 2026-12-09</div>
   </a>
   <a class="tool" href="/tools/seoul-transit-map/" id="t4">
     <h2 data-i18n="title4">＋ Seoul transit map for tourists</h2>
@@ -178,7 +185,7 @@ footer a{color:var(--brand);font-weight:600}
 (function(){
 "use strict";
 var T={
-en:{kicker:"Korea Travel Bible · free tools",h1:"Four core free tools for a Korea trip — plus the Seoul transit map",
+en:{kicker:"Korea Travel Bible · free tools",h1:"Six free tools for a Korea trip — plus the Seoul transit map",
 sub:"No login, no app. They run in the browser and compute everything on the phone.",
 title1:"1 · Korean cards to show: taxi, bus, pharmacy, Olive Young",
 desc1:"Five tabs on one screen: the taxi card for the driver (your address in large type, stop here, the trunk, a foreign card, T-money, the toll), the bus card — does this bus go to Seoul Station, tell me when to get off — with the cash top-up line for a convenience-store counter, pharmacy lines by symptom, Olive Young product and tax-refund lines, and the restaurant order and allergy card. Korean large enough to hold up, with copy and read-aloud.",
@@ -189,6 +196,9 @@ go2:"Open the checklist",meta2:"EN · ES · 22 exempt countries checked against 
 title3:"3 · Seoul airport bus, subway & Climate Card calculator",
 desc3:"AREX Express, AREX all-stop, the airport limousine and the Climate Card passes, priced for your own days and rides — with the break-even line for each pass.",
 go3:"Open the calculator",meta3:"EN · 日本語 · 繁中 · 简体 · ES · fares checked 2026-12-04",
+title6:"5 · Incheon Airport to your hotel: what it costs",
+desc6:"Pick your hotel area and compare the AREX trains, the airport limousine (route number and stop) and the taxi — Seoul's fixed airport zone fare or the official meter — per person and for your group. Free iframe widget for blogs.",
+go6:"Open the fare calculator",meta6:"EN · 日本語 · 繁中 · 简体 · ES · 9 hotel areas · fares checked 2026-12-09",
 title4:"＋ Seoul transit map for tourists",
 desc4:"One schematic with the lines a visitor actually rides: AREX from Incheon, the Line 2 loop, the palace and Myeongdong axis on Lines 3 and 4, and 5 and 6 — plus the 6001, 6002 and 6015 airport limousines and the N night buses with their departure times.",
 go4:"Open the transit map",meta4:"EN · ES · 日本語 · 繁中 · 简体 · every station in four scripts",
@@ -213,6 +223,9 @@ go2:"Abrir la lista",meta2:"EN · ES · 22 países exentos comprobados en k-eta.
 title3:"3 · Calculadora del bus, metro y Climate Card de Seúl",
 desc3:"AREX exprés, AREX con paradas, el bus limusina y los pases Climate Card, con el precio para tus días y tus trayectos, y el punto en que cada pase sale a cuenta.",
 go3:"Abrir la calculadora",meta3:"EN · 日本語 · 繁中 · 简体 · ES · tarifas revisadas el 2026-12-04",
+title6:"5 · Del aeropuerto de Incheon a tu hotel: cuánto cuesta",
+desc6:"Elige la zona de tu hotel y compara los trenes AREX, el bus limusina (número de línea y parada) y el taxi —tarifa fija por zona del aeropuerto u oficial con taxímetro— por persona y para tu grupo. Widget iframe gratis para blogs.",
+go6:"Abrir la calculadora",meta6:"EN · 日本語 · 繁中 · 简体 · ES · 9 zonas · tarifas comprobadas 2026-12-09",
 title4:"＋ Mapa de transporte de Seúl para turistas",
 desc4:"Un solo esquema con las líneas que un visitante de verdad usa: AREX desde Incheon, la línea 2, el eje de palacios y Myeongdong de las líneas 3 y 4, y las líneas 5 y 6, más los buses 6001, 6002 y 6015 y los nocturnos N con sus horas de salida.",
 go4:"Abrir el mapa",meta4:"EN · ES · 日本語 · 繁中 · 简体 · cada estación en cuatro escrituras",
@@ -229,10 +242,10 @@ foot:"Korea Travel Bible · © 2026. Datos fechados el 2026-11-28."}
 };
 
 var META={
-en:{title:"Free Korea travel tools 2026: cards, checklist, fares | KTB",
-desc:"Five free Korea travel tools in the browser, no login: cards to show, a K-ETA and e-Arrival checklist, transit costs, a Seoul day-route builder, a transit map.",
+en:{title:"Free Korea travel tools 2026: fares, cards, checklist",
+desc:"Six free Korea travel tools in the browser, no login: airport-to-hotel fares, cards to show, a K-ETA and e-Arrival checklist, transit costs, a day-route builder, a transit map.",
 ogTitle:"Free Korea travel tools — show cards, arrival checklist, transit cost, day route, transit map",
-ogDesc:"Four core browser tools plus a Seoul transit map, no login: Korean cards to show (taxi, pharmacy, Olive Young, restaurant order), 2026 K-ETA and e-Arrival Card checklist, airport and daily transit cost, and a Seoul day-route builder for 2–5 places.",
+ogDesc:"Five browser tools plus a Seoul transit map, no login: Korean cards to show (taxi, pharmacy, Olive Young, restaurant order), 2026 K-ETA and e-Arrival Card checklist, airport and daily transit cost, and a Seoul day-route builder for 2–5 places.",
 locale:"en_US"},
 es:{title:"Herramientas gratis para viajar a Corea 2026",
 desc:"Cinco herramientas gratis en el navegador, sin registro: tarjetas para mostrar, lista de K-ETA y llegada, coste del transporte, ruta del día y mapa de Seúl.",
