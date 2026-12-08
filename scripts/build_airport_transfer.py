@@ -131,7 +131,7 @@ T = {
  "calcH": "How this is calculated",
  "calc1": "AREX: the operator's fares — Express ₩13,000 (standard ₩18,500 from T1, ₩19,100 from T2), all-stop ₩4,750 from T1 and ₩5,350 from T2 to Seoul Station, ₩4,650 / ₩5,250 to Hongdae. A single-ticket card adds ₩100.",
  "calc2": "Limousine: ₩17,000 adult on the Seoul direct routes (6001, 6002, 6006, 6007, 6015 and others), ₩18,000 on the K-limousine routes (6701, 6702, 6703, 6705); child ₩12,000.",
- "calc3": "Taxi, fixed: Seoul's airport ↔ Seoul zone table — mid-size ₩70,000 (zone A) to ₩95,000 (zone E), deluxe ₩100,000–140,000, tolls included. A mid-size taxi seats up to 3 passengers, so 4 travellers need 2 cars.",
+ "calc3": "Taxi, fixed: Seoul's airport ↔ Seoul zone table — mid-size ₩70,000 (zone A) to ₩95,000 (zone E), deluxe ₩100,000–140,000, tolls included. A mid-size taxi is a 5-seater: up to 4 passengers. With four large suitcases, two cars are more comfortable, and the international-taxi fixed product is sold for up to 3.",
  "calc4": "Taxi, meter: ₩4,800 for the first 1.6 km, then ₩100 every 131 m, plus ₩100 every 30 s below 15.72 km/h. The range is that meter over the {km} km TMAP road distance with 20–55 minutes of slow traffic; night adds 20% (22–23, 02–04) or 40% (23–02). Tolls are extra.",
  "calc5": "Subway: the ₩1,550 adult base fare is added only where the AREX does not reach your area. A T-money transfer discount can make that leg cheaper.",
  "calc6": "Nothing else is added — no booking fee, no tip expected. Fares change; the operator's page is the final word.",
@@ -169,7 +169,7 @@ T = {
  "calcH": "この数字の出し方",
  "calc1": "AREX：運営者の公示運賃。直通₩13,000（正規₩18,500／T2₩19,100）、一般列車はソウル駅までT1 ₩4,750・T2 ₩5,350、弘大入口まで₩4,650／₩5,250。1回用きっぷは₩100増し。",
  "calc2": "リムジン：ソウル直通の一般路線（6001・6002・6006・6007・6015など）は大人₩17,000、Kリムジン（6701・6702・6703・6705）は₩18,000、子供₩12,000。",
- "calc3": "タクシー定額：ソウル市の空港↔ソウル区間運賃表。中型はA地区₩70,000〜E地区₩95,000、大型・模範は₩100,000〜140,000、通行料込み。中型は3人までなので4人なら2台です。",
+ "calc3": "タクシー定額：ソウル市の空港↔ソウル区間運賃表。中型はA地区₩70,000〜E地区₩95,000、大型・模範は₩100,000〜140,000、通行料込み。中型は5人乗りで最大4人まで。大きなスーツケース4個なら2台が楽で、インターナショナルタクシーの定額商品は3人までです。",
  "calc4": "タクシーのメーター：初乗り1.6kmまで₩4,800、以降131mごとに₩100、時速15.72km未満は30秒ごとに₩100。ここではTMAPの道路距離{km}kmに、渋滞20〜55分を足して範囲を出しています。夜間は20%（22–23・02–04）または40%（23–02）増し、通行料は別。",
  "calc5": "地下鉄：AREXが通らないエリアに限り、大人の初乗り₩1,550を足しています。T-moneyの乗り継ぎ割引でこの区間は安くなることがあります。",
  "calc6": "ほかの費用は足していません。予約手数料なし、チップも不要です。運賃は変わります。最終的な数字は運営者のページが基準です。",
@@ -207,7 +207,7 @@ T = {
  "calcH": "這些數字怎麼算的",
  "calc1": "AREX：營運方公告票價。直達 ₩13,000（原價 T1 ₩18,500／T2 ₩19,100），普通車到首爾站 T1 ₩4,750、T2 ₩5,350，到弘大 ₩4,650／₩5,250。單程票卡加 ₩100。",
  "calc2": "機場巴士：首爾直達的一般路線（6001、6002、6006、6007、6015 等）成人 ₩17,000，K 巴士（6701、6702、6703、6705）₩18,000，兒童 ₩12,000。",
- "calc3": "計程車定額：首爾市機場↔首爾區間表。中型 A 區 ₩70,000 至 E 區 ₩95,000，大型・模範 ₩100,000–140,000，含通行費。中型車最多 3 人，4 人需 2 台。",
+ "calc3": "計程車定額：首爾市機場↔首爾區間表。中型 A 區 ₩70,000 至 E 區 ₩95,000，大型・模範 ₩100,000–140,000，含通行費。中型車為 5 人座，最多 4 位乘客；4 個大行李箱時 2 台較輕鬆，國際計程車定額商品以 3 人為限。",
  "calc4": "計程車跳表：1.6 公里內 ₩4,800，之後每 131 公尺 ₩100，時速低於 15.72 公里時每 30 秒 ₩100。本頁用 TMAP 道路距離 {km} 公里，加上 20–55 分鐘慢速行駛計算範圍；夜間加 20%（22–23、02–04）或 40%（23–02），通行費另計。",
  "calc5": "地鐵：只有 AREX 未直達的區域，才加上成人基本票價 ₩1,550。T-money 轉乘優惠可能讓這一段更便宜。",
  "calc6": "沒有其他費用了：不收訂位費，也不用給小費。票價會調整，最終以營運方頁面為準。",
@@ -245,7 +245,7 @@ T = {
  "calcH": "这些数字怎么算的",
  "calc1": "AREX：运营方公布票价。直达 ₩13,000（原价 T1 ₩18,500／T2 ₩19,100），普通车到首尔站 T1 ₩4,750、T2 ₩5,350，到弘大 ₩4,650／₩5,250。单程票卡加 ₩100。",
  "calc2": "机场大巴：首尔直通的一般线路（6001、6002、6006、6007、6015 等）成人 ₩17,000，K 大巴（6701、6702、6703、6705）₩18,000，儿童 ₩12,000。",
- "calc3": "出租车定额：首尔市机场↔首尔区间表。中型 A 区 ₩70,000 至 E 区 ₩95,000，大型・模范 ₩100,000–140,000，含通行费。中型车最多 3 人，4 人需 2 辆。",
+ "calc3": "出租车定额：首尔市机场↔首尔区间表。中型 A 区 ₩70,000 至 E 区 ₩95,000，大型・模范 ₩100,000–140,000，含通行费。中型车为 5 人座，最多 4 位乘客；4 个大行李箱时 2 辆更轻松，国际出租车定额商品以 3 人为限。",
  "calc4": "出租车打表：1.6 公里内 ₩4,800，之后每 131 米 ₩100，时速低于 15.72 公里时每 30 秒 ₩100。本页用 TMAP 道路距离 {km} 公里，加上 20–55 分钟慢速行驶得出范围；夜间加 20%（22–23、02–04）或 40%（23–02），通行费另计。",
  "calc5": "地铁：只有 AREX 未直达的区域，才加上成人基本票价 ₩1,550。T-money 换乘优惠可能让这一段更便宜。",
  "calc6": "没有其他费用：不收订位费，也不用给小费。票价会调整，最终以运营方页面为准。",
@@ -283,7 +283,7 @@ T = {
  "calcH": "Cómo se calcula",
  "calc1": "AREX: tarifas del operador — Express ₩13.000 (normal ₩18.500 desde T1, ₩19.100 desde T2), tren parando ₩4.750 desde T1 y ₩5.350 desde T2 a Seúl, ₩4.650 / ₩5.250 a Hongdae. El billete sencillo cuesta ₩100 más.",
  "calc2": "Limusina: ₩17.000 por adulto en las rutas directas a Seúl (6001, 6002, 6006, 6007, 6015 y otras), ₩18.000 en las rutas K-limousine (6701, 6702, 6703, 6705); niño ₩12.000.",
- "calc3": "Taxi fijo: tabla oficial aeropuerto ↔ Seúl — normal de ₩70.000 (zona A) a ₩95.000 (zona E), gran taxi ₩100.000–140.000, peajes incluidos. Un taxi normal lleva hasta 3 pasajeros: 4 viajeros necesitan 2 coches.",
+ "calc3": "Taxi fijo: tabla oficial aeropuerto ↔ Seúl — normal de ₩70.000 (zona A) a ₩95.000 (zona E), gran taxi ₩100.000–140.000, peajes incluidos. Un taxi normal es un 5 plazas: hasta 4 pasajeros. Con cuatro maletas grandes, dos coches son más cómodos; el producto de tarifa fija del taxi internacional admite 3.",
  "calc4": "Taxi con taxímetro: ₩4.800 por los primeros 1,6 km, luego ₩100 cada 131 m y ₩100 cada 30 s por debajo de 15,72 km/h. El rango aplica ese taxímetro a los {km} km de ruta TMAP con 20–55 minutos de tráfico lento; de noche suma 20% (22–23, 02–04) o 40% (23–02). Los peajes van aparte.",
  "calc5": "Metro: la tarifa base de ₩1.550 solo se suma donde el AREX no llega a tu zona. El descuento de transbordo con T-money puede rebajarla.",
  "calc6": "No se añade nada más: sin comisión de reserva y sin propina. Las tarifas cambian; la página del operador manda.",
@@ -603,7 +603,7 @@ function t(k){{return (T[lang]&&T[lang][k])||T.en[k]||"";}}
 function rep(s,o){{return s.replace(/\\{{(\\w+)\\}}/g,function(m,k){{return o[k]!==undefined?o[k]:m;}});}}
 function won(v){{return "₩"+v.toLocaleString(lang==="es"?"es-ES":"en-US");}}
 function area(){{for(var i=0;i<D.areas.length;i++)if(D.areas[i].id===state.area)return D.areas[i];return D.areas[0];}}
-function cars(){{return Math.ceil(state.n/3);}}
+function cars(){{return Math.ceil(state.n/4);}}
 function meter(km,night){{
   var x=D.taxi.mid, base=x.base, unit=x.per_won;
   if(night==="n2"){{base=x.night2_base;unit=x.night2_per_won;}}
@@ -883,7 +883,7 @@ footer{{margin-top:22px;font-size:.76rem;color:var(--ink2);border-top:1px solid 
 <div class="acgrid">
 {''.join(cards)}
 </div>
-<p class="tip">注：AREX・大巴为每人票价（上表按 T1 计，T2 普通车加 ₩600）；出租车为每车价格，中型车最多 3 人，4 人需 2 辆。出租车定额含通行费，打表另加通行费；夜间（22–23、02–04）加 20%，23–02 加 40%。</p>
+<p class="tip">注：AREX・大巴为每人票价（上表按 T1 计，T2 普通车加 ₩600）；出租车为每车价格，中型车为 5 人座，最多 4 位乘客；4 个大行李箱时 2 辆更轻松，国际出租车定额商品以 3 人为限。出租车定额含通行费，打表另加通行费；夜间（22–23、02–04）加 20%，23–02 加 40%。</p>
 <a class="cta" href="{BASE}{TOOL}?lang=cn">按人数和到达时间计算 → 互动版</a>
 </div>
 
