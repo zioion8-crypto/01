@@ -29,6 +29,7 @@ import argparse
 import datetime
 import html
 import json
+import math
 import os
 import re
 import shutil
@@ -270,6 +271,285 @@ STR = {
 GRPNAME = {"cn": "groupsCn", "tw": "groupsZh", "ja": "groupsJa"}
 E = html.escape
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+CLOSURES = os.path.join(HERE, "..", "hub", "data", "spot-closures.json")
+CLOSURE_INDEX = os.path.join(HERE, "..", "hub", "data", "closure-pages.json")
+
+# The shared sheet style. /near/ area pages and the closing-day pages wear the
+# same one, so the two read as one set of pages on a 390px phone.
+CSS_BASE = ('body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;'
+            'max-width:720px;margin:auto;padding:16px;color:#2B2120;background:#FAF7F2;'
+            'overflow-wrap:anywhere;line-height:1.55}h1{font-size:1.35rem;line-height:1.3;margin:18px 0 8px}'
+            'li{list-style:none;border-bottom:1px solid #e5ded3;padding:12px 0}h2{font-size:1.05rem;margin:0 0 2px}'
+            '.ad{margin:0;color:#5c5348;font-size:.95rem}.mt{margin:6px 0 0;font-size:.9rem}'
+            'a{color:#3f6b55}.n{color:#a9512c;font-size:.9rem;margin:6px 0 0}'
+            '.cta{display:block;background:#3f6b55;color:#fff;padding:13px;border-radius:10px;'
+            'text-align:center;text-decoration:none;margin:14px 0;font-weight:600}'
+            '.crumb{font-size:.85rem;margin:0}.crumb a{text-decoration:none}.lead{margin:8px 0 0}'
+            '.sib{font-size:.9rem;margin:16px 0}.sib p{margin:4px 0}.pack{margin:20px 0 40px}')
+
+# ---------------------------------------------------------------------------
+# Closing-day pages — "Gyeongbokgung closed Tuesday, what to do instead"
+#
+# Input   hub/data/spot-closures.json, the same file the /hub/nearby/ date
+#         filter reads: a closing day exists only where the operator writes one
+#         down. Nothing here is guessed, and a place with no entry is never
+#         called open or closed.
+# Output  /near/{city}/{place}-closed-{weekday}/ in five languages and
+#         hub/data/closure-pages.json, the index the hub's link block reads.
+#
+# A page is written only when MIN_ALTS places in the same city are open on that
+# weekday and inside ALT_KM — the thin-page rule the area pages already keep.
+# The place itself and every place that shares its closing day are left out of
+# the list, so the page cannot send a reader to a second locked door.
+# ---------------------------------------------------------------------------
+MIN_ALTS = 3
+ALT_N = 6
+ALT_KM = 3.5
+
+DAY = {
+    "en": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "ja": ["日曜日", "月曜日", "火曜日", "水曜日", "木曜日", "金曜日", "土曜日"],
+    "tw": ["週日", "週一", "週二", "週三", "週四", "週五", "週六"],
+    "cn": ["周日", "周一", "周二", "周三", "周四", "周五", "周六"],
+    "es": ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"],
+}
+DAYS = {  # the plural the copy uses ("closed on Tuesdays")
+    "en": [d + "s" for d in DAY["en"]],
+    "ja": DAY["ja"], "tw": DAY["tw"], "cn": DAY["cn"],
+    "es": ["los domingos", "los lunes", "los martes", "los miércoles", "los jueves",
+           "los viernes", "los sábados"],
+}
+MONTH = {    "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+           "septiembre", "octubre", "noviembre", "diciembre"],
+}
+
+# Place no -> (slug base, short name per language). The short name is what a
+# title can hold: spots.json keeps the long form with its parentheses.
+CLOSE_SPOTS = {
+    10: ("namdaemun-market", {
+        "en": "Namdaemun Market", "ja": "南大門市場", "tw": "南大門市場",
+        "cn": "南大门市场", "es": "Mercado de Namdaemun"}),
+    14: ("gyeongbokgung", {
+        "en": "Gyeongbokgung Palace", "ja": "景福宮", "tw": "景福宮",
+        "cn": "景福宫", "es": "Palacio Gyeongbokgung"}),
+    61: ("deoksugung", {
+        "en": "Deoksugung Palace", "ja": "徳寿宮", "tw": "德壽宮",
+        "cn": "德寿宫", "es": "Palacio Deoksugung"}),
+    67: ("jongmyo", {
+        "en": "Jongmyo Royal Shrine", "ja": "宗廟", "tw": "宗廟",
+        "cn": "宗庙", "es": "Santuario Jongmyo"}),
+    78: ("leeum-museum", {
+        "en": "Leeum Museum of Art", "ja": "リウム美術館", "tw": "Leeum 美術館",
+        "cn": "Leeum 美术馆", "es": "Museo Leeum"}),
+}
+# The one place worth naming when the reader wanted this kind of place: a palace
+# for a palace, a museum for a museum, a market for a market. It must itself be
+# open that weekday or the line is dropped (checked below).
+KINDRED = {14: 61, 61: 14, 67: 61, 78: 81, 10: 2}
+# Places with a closing day the weekly entry cannot express, so they never appear
+# as an alternative on that weekday: the National Museum of Korea shuts its
+# permanent galleries on the first Monday of March, June, September and December
+# (museum.go.kr, checked 2026-12-09).
+WEEKDAY_CAVEAT = {66: (1,)}
+# A closing note that belongs on the page but is not a weekly rule.
+CLOSE_NOTE = {
+    78: {"en": "It also closes on 1 January, Seollal day and Chuseok day.",
+         "ja": "1月1日・旧正月・秋夕（チュソク）当日も休館です。",
+         "tw": "1月1日、舊正月與秋夕當天也休館。",
+         "cn": "1月1日、旧正月和秋夕当天也闭馆。",
+         "es": "También cierra el 1 de enero y los días de Seollal y Chuseok."},
+}
+CCOPY = {
+    "en": dict(
+        h1="{place} is closed on {days} — {n} places open that day",
+        title="{place} closed {days}: {n} open places nearby",
+        title_short="{place} closed {days} · {n} nearby",
+        desc="{place} shuts every {day}. {n} places nearby stay open that day, checked on {d}: name, address, map. Hours and prices: paid Map Pack.",
+        lead="{place} is shut every {day}. These {n} places within {km} stay open, each checked against its operator's public listing on {d}. Tap Map to open the pin.",
+        rule="Palace rule: when a public holiday lands on a {day}, the palace opens that day and the next non-holiday becomes its closing day.",
+        hol="{date} ({hname}) falls on a {day}, so {place} opens that day and closes on {next} instead.",
+        kind="For the same kind of place on a {day}: {name}, {km} away.",
+        alts="Open on {days} near {place}",
+        about="The place itself",
+        area="Every checked place in {area}",
+        others="Other closing days",
+        faqh="Quick answers",
+        q1="Is {place} open on {days}?",
+        a1="No. {place} keeps {day} as its weekly closing day.",
+        a1b="No. {place} keeps {day} as its weekly closing day, unless a public holiday falls on it.",
+        q2="What is open nearby on a {day}?",
+        a2="{names} — the {n} places above, all within {km}, each checked on {d}.",
+    ),
+    "ja": dict(
+        h1="{place}は{days}休館 — その日に開いている近くの{n}か所",
+        title="{place}{day}休館：近くの代替{n}選",
+        title_short="{place}{day}休館・近くの代替{n}選",
+        desc="{place}は毎週{day}が休館日です。その日も開いている近くの{n}か所を{d}に運営者の公開情報と照合しました。名称・住所・地図リンクのみで、営業時間・料金は有料マップパックに収録しています。",
+        lead="{place}は毎週{day}が休館日です。代わりに使える{n}か所（{km}以内）を{d}に照合しました。ピンをタップすると地図が開きます。",
+        rule="宮殿のルール：{day}が祝日と重なる場合は開館し、そのあとの最初の平日が休館日になります。",
+        hol="{date}（{hname}）は{day}の祝日のため{place}は開館し、代わりに{next}が休館日になります。",
+        kind="同じ系統でよければ{name}（{km}）が{day}も開いています。",
+        alts="{place}の近くで{days}に開いている場所",
+        about="この場所について",
+        area="{area}の確認済みスポット一覧",
+        others="ほかの休館日",
+        faqh="よくある質問",
+        q1="{place}は{days}に開いていますか？",
+        a1="いいえ。{place}は毎週{day}が休館日です。",
+        a1b="いいえ。{place}は毎週{day}が休館日です（祝日と重なる場合を除く）。",
+        q2="{day}の近くで開いているのは？",
+        a2="{names}など、上の{n}か所です。すべて{km}以内で、{d}に照合済みです。",
+    ),
+    "tw": dict(
+        h1="{place}{days}休館 — 當天有開的附近{n}處",
+        title="{place}{day}休館：附近{n}個替代去處",
+        title_short="{place}{day}休館・附近{n}個替代",
+        desc="{place}{day}休館。以下{n}處當天照常開放，已於{d}對照業者公開資訊查證；只列名稱、地址與地圖連結，營業時間與價格在付費地圖包。",
+        lead="{place}{day}休館。以下{n}處（{km}以內）當天照常開放，已於{d}查證；點選地圖即可開啟座標。",
+        rule="宮殿規則：若{day}遇到國定假日則照常開放，並以之後第一個非假日為休館日。",
+        hol="{date}（{hname}）是{day}的國定假日，{place}當天開放，改以{next}為休館日。",
+        kind="想要同類型的地方，{name}（{km}）{day}也有開。",
+        alts="{place}附近{days}有開的地點",
+        about="關於這個地方",
+        area="{area}已查證景點一覽",
+        others="其他休館日",
+        faqh="常見問題",
+        q1="{place}{days}有開嗎？",
+        a1="沒有。{place}{day}休館。",
+        a1b="沒有。{place}{day}休館（遇國定假日例外）。",
+        q2="{day}附近有什麼有開？",
+        a2="{names}等，就是上面{n}處；全部在{km}以內，已於{d}查證。",
+    ),
+    "cn": dict(
+        h1="{place}{days}闭馆 — 当天开放的附近{n}个地点",
+        title="{place}{day}闭馆：附近{n}个替代去处",
+        title_short="{place}{day}闭馆・附近{n}个替代",
+        desc="{place}{day}闭馆。以下{n}处当天照常开放，已于{d}对照运营方公开信息核实；只列名称、地址和地图链接，营业时间与价格在付费地图包。",
+        lead="{place}{day}闭馆。以下{n}处（{km}以内）当天照常开放，已于{d}核实；点击“Naver地图”即可打开。",
+        rule="宫殿规则：如{day}遇公休日则照常开放，并以之后第一个非公休日为闭馆日。",
+        hol="{date}（{hname}）是{day}的公休日，{place}当天开放，改以{next}为闭馆日。",
+        kind="想要同类地点，{name}（{km}）{day}也开放。",
+        alts="{place}附近{days}开放的地点",
+        about="关于这个地点",
+        area="{area}已核实地点一览",
+        others="其他闭馆日",
+        faqh="常见问题",
+        q1="{place}{days}开放吗？",
+        a1="不开放。{place}{day}闭馆。",
+        a1b="不开放。{place}{day}闭馆（遇公休日例外）。",
+        q2="{day}附近有哪些开放的地点？",
+        a2="{names}等，即上面{n}处；全部在{km}以内，已于{d}核实。",
+    ),
+    "es": dict(
+        h1="El {place} cierra {days} — {n} lugares abiertos ese día",
+        title="{place} cerrado {days}: {n} planes cerca",
+        title_short="{place} cerrado {days} · {n} cerca",
+        desc="El {place} cierra {days}. {n} lugares cerca abren ese día, comprobados el {d}: nombre, dirección y mapa. Horarios y precios: Map Pack.",
+        lead="El {place} no abre {days}. Estos {n} lugares a menos de {km} sí abren ese día, comprobados con su ficha oficial el {d}. Toca Mapa para abrir el pin.",
+        rule="Regla de los palacios: si un festivo cae un {day}, el palacio abre ese día y el primer día no festivo siguiente pasa a ser su cierre.",
+        hol="El {date} ({hname}) cae un {day} y es festivo: el {place} abre y cierra el {next} en su lugar.",
+        kind="Para lo mismo un {day}: {name}, a {km}.",
+        alts="Abierto {days} cerca del {place}",
+        about="El lugar",
+        area="Todos los lugares comprobados de {area}",
+        others="Otros días de cierre",
+        faqh="Respuestas rápidas",
+        q1="¿El {place} abre {days}?",
+        a1="No. El {place} cierra todos {days}.",
+        a1b="No. El {place} cierra todos {days}, salvo que caiga un festivo.",
+        q2="¿Qué hay abierto cerca un {day}?",
+        a2="{names}: los {n} lugares de arriba, todos a menos de {km}, comprobados el {d}.",
+    ),
+}
+STR_EXTRA = {
+    "en": {"near": "Nearby", "dist_km": "{v} km", "dist_m": "{v} m",
+           "closedq": "Closed on a weekday?"},
+    "ja": {"near": "近くのスポット", "dist_km": "{v}km", "dist_m": "{v}m",
+           "closedq": "週に1日の休館日は？"},
+    "tw": {"near": "附近景點", "dist_km": "{v}km", "dist_m": "{v}m",
+           "closedq": "每週有休館日嗎？"},
+    "cn": {"near": "附近地点", "dist_km": "{v}km", "dist_m": "{v}m",
+           "closedq": "每周有闭馆日吗？"},
+    "es": {"near": "Cerca de ti", "dist_km": "{v} km", "dist_m": "{v} m",
+           "closedq": "¿Cierra algún día a la semana?"},
+}
+
+
+def haversine(lat1, lng1, lat2, lng2):
+    r = 6371.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp, dl = p2 - p1, math.radians(lng2 - lng1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(a))
+
+
+def py_wd(wd):
+    """The file numbers weekdays 0=Sunday; datetime uses 0=Monday."""
+    return (wd - 1) % 7
+
+
+def closes_on(entry, wd):
+    """True when the operator's closing day can fall on weekday `wd`.
+
+    An entry narrowed by `nth` (1st/3rd/5th) still counts: the page must not
+    recommend a place that is shut on some of that weekday's visits.
+    """
+    return bool(entry) and wd in (entry.get("w") or [])
+
+
+def dist_label(lang, km):
+    s = STR_EXTRA[lang]
+    return s["dist_km"].format(v=("%.1f" % km)) if km >= 1 else s["dist_m"].format(v=int(round(km * 1000)))
+
+
+def dist_span(lang, km):
+    """The radius a page's list covers, rounded up to the next half kilometre."""
+    return STR_EXTRA[lang]["dist_km"].format(v=("%g" % (math.ceil(km * 2) / 2.0)))
+
+
+def fmt_date(lang, dt):
+    if lang == "en":
+        return "%d %s %d" % (dt.day, MONTH["en"][dt.month - 1], dt.year)
+    if lang == "es":
+        return "%d de %s de %d" % (dt.day, MONTH["es"][dt.month - 1], dt.year)
+    return "%d年%d月%d日" % (dt.year, dt.month, dt.day)
+
+
+SHORTDAY = {"ja": ["日", "月", "火", "水", "木", "金", "土"]}
+
+
+def fmt_dateday(lang, dt):
+    """A date with its weekday, in the bracket each language closes it with."""
+    wd = (dt.weekday() + 1) % 7
+    if lang == "ja":
+        return "%s（%s）" % (fmt_date(lang, dt), SHORTDAY["ja"][wd])
+    if lang in ("tw", "cn"):
+        return "%s（%s）" % (fmt_date(lang, dt), DAY[lang][wd])
+    return "%s (%s)" % (fmt_date(lang, dt), DAY[lang][wd])
+
+
+def holiday_bends(clos, wd, lang):
+    """Public holidays that land on this closing weekday and the day it moves to.
+
+    The palace rule the operator writes down: it opens on the holiday, and the
+    first non-holiday after it becomes the closing day instead. Only dates in
+    the file's holidayWindow are known, so the page says nothing outside it.
+    """
+    hol = {h["date"]: h for h in (clos.get("holidays") or [])}
+    key = "zh" if lang == "tw" else lang
+    out = []
+    for iso, h in sorted(hol.items()):
+        dt = datetime.date.fromisoformat(iso)
+        if dt.weekday() != py_wd(wd):
+            continue
+        nxt = dt + datetime.timedelta(days=1)
+        while nxt.isoformat() in hol:
+            nxt += datetime.timedelta(days=1)
+        out.append((dt, nxt, (h.get("n") or {}).get(key) or (h.get("n") or {}).get("en", "")))
+    return out
+
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
@@ -298,7 +578,205 @@ def fit_title(cands):
     return min(cands, key=lambda s: len(s.encode("utf-8")))
 
 
-def page(lang, path, spots, data, kinds, siblings):
+def closure_defs(data, clos):
+    """One entry per place whose weekly closing day the operator writes down.
+
+    Returns ({path: (params, [(km, spot), ...])}, skipped). A place is skipped
+    when fewer than MIN_ALTS places in its city are open that weekday inside
+    ALT_KM, or when its closing day is not a plain weekday (an `nth` narrowing
+    would make "closed every Tuesday" false on most Tuesdays).
+    """
+    by_no = {s["no"]: s for s in data["spots"]}
+    entries = clos.get("spots") or {}
+    out, skipped = {}, []
+    for no in sorted(CLOSE_SPOTS):
+        base, names = CLOSE_SPOTS[no]
+        s, entry = by_no.get(no), entries.get(str(no))
+        if not s or not entry:
+            continue
+        w = entry.get("w") or []
+        if len(w) != 1 or entry.get("nth"):
+            skipped.append({"no": no, "why": "closing day is conditional (nth)"})
+            continue
+        wd = w[0]
+        kin = by_no.get(KINDRED.get(no, -1))
+        if kin is not None and (kin["city"] != s["city"] or closes_on(entries.get(str(kin["no"])), wd)
+                                or wd in WEEKDAY_CAVEAT.get(kin["no"], ())):
+            kin = None
+        alts = []
+        for t in data["spots"]:
+            if t["no"] == no or t["city"] != s["city"]:
+                continue
+            if t["cat"] == "transit":       # a locker is not a plan for the day
+                continue
+            if kin is not None and t["no"] == kin["no"]:
+                continue                       # named in its own line instead
+            if wd in WEEKDAY_CAVEAT.get(t["no"], ()):
+                continue
+            if closes_on(entries.get(str(t["no"])), wd):
+                continue
+            km = haversine(s["lat"], s["lng"], t["lat"], t["lng"])
+            if km <= ALT_KM:
+                alts.append((km, t))
+        alts.sort(key=lambda x: x[0])
+        alts = alts[:ALT_N]
+        if len(alts) < MIN_ALTS:
+            skipped.append({"no": no, "why": "only %d open places within %.1f km" % (len(alts), ALT_KM)})
+            continue
+        path = "/near/%s/%s-closed-%s/" % (slug(s["city"]), base, DAY["en"][wd].lower())
+        params = dict(c=s["city"], g=s["grp"], no=no, wd=wd, base=base, names=names,
+                      place=s, kin=kin, entry=entry, clos=clos,
+                      kin_names=(CLOSE_SPOTS.get(kin["no"], (None, None))[1] if kin is not None else None),
+                      kin_km=(haversine(s["lat"], s["lng"], kin["lat"], kin["lng"])
+                              if kin is not None else None))
+        out[path] = (params, alts)
+    return out, skipped
+
+
+def closure_page(lang, path, p, alts, data, all_closure):
+    """One closing-day page, in one language.
+
+    Paid boundary kept: the day it closes is the operator's public notice, but the
+    hours, prices and tips of every place stay in the Map Pack.
+    """
+    place = p["place"]
+    name = p["names"][lang]
+    n = len(alts)
+    d = data["meta"].get("verifiedDate", "")
+    t, c, x = STR[lang], CCOPY[lang], STR_EXTRA[lang]
+    day, days = DAY[lang][p["wd"]], DAYS[lang][p["wd"]]
+    url = BASE[lang] + path
+    km_label = dist_span(lang, max(k for k, _ in alts))
+    area = grp_label(data, lang, place["grp"])
+    fill = dict(place=name, day=day, days=days, n=n, d=d, km=km_label, area=area)
+    kin_name = ""
+    if p["kin"] is not None:
+        kin_name = (p.get("kin_names") or {}).get(lang) or p["kin"].get(NAMEKEY[lang]) or p["kin"]["en"]
+
+    head = c["h1"].format(**fill)
+    t_full = c["title"].format(**fill)
+    t_short = c["title_short"].format(**fill)
+    title = fit_title([t_full + "｜" + BRAND[lang], t_full,
+                       t_short + "｜" + BRAND[lang], t_short])
+    desc = c["desc"].format(**fill)
+
+    notes = []
+    entry = (p.get("entry") or {})
+    if entry.get("shift"):
+        notes.append(c["rule"].format(**fill))
+        for hd, nxt, hn in holiday_bends(p.get("clos") or {}, p["wd"], lang):
+            notes.append(c["hol"].format(date=fmt_date(lang, hd), hname=hn,
+                                          next=fmt_dateday(lang, nxt), **fill))
+    if p["no"] in CLOSE_NOTE:
+        notes.append(CLOSE_NOTE[p["no"]][lang])
+    if p["kin"] is not None:
+        notes.append(c["kind"].format(name=kin_name, km=dist_label(lang, p["kin_km"]), day=day))
+
+    items = []
+    for km, s in alts:
+        nm = s.get(NAMEKEY[lang]) or s["en"]
+        note = ""
+        for nt in (s.get("notices") or []):
+            msg = nt.get(lang) or nt.get("en") or ""
+            if msg:
+                note = '<p class="n">%s: %s</p>' % (E(t["notice"]), E(msg))
+        items.append(
+            '<li><h2>%s</h2><p class="ad">%s</p>%s'
+            '<p class="mt"><a href="%s" rel="nofollow noopener">%s</a> · %s · %s %s</p></li>'
+            % (E(nm), E(s.get(ADDRKEY[lang]) or s["addr"]), note,
+               E(s[MAPKEY[lang]]), E(t["map"]), E(dist_label(lang, km)),
+               E(t["checked"]), E(s.get("verified") or d)))
+
+    names3 = ("、" if lang in ("ja", "tw", "cn") else ", ").join(
+        (s.get(NAMEKEY[lang]) or s["en"]) for _km, s in alts[:3])
+    faqs = [(c["q1"].format(**fill),
+             (c["a1b"] if entry.get("shift") else c["a1"]).format(**fill)),
+            (c["q2"].format(**fill), c["a2"].format(names=names3, **fill))]
+    faq_html = "".join('<p class="q">%s</p><p class="a">%s</p>' % (E(q), E(a)) for q, a in faqs)
+
+    alts_nav = [(BASE[lang] + ap, ep["names"][lang] + " · " + DAY[lang][ep["wd"]])
+                for ap, (ep, _a) in sorted(all_closure.items()) if ap != path]
+    area_path = "/near/%s/%s/" % (slug(p["c"]), slug(p["g"]))
+    sib = ('<nav class="sib"><p><a href="%s">%s</a></p><p><a href="%s">%s</a></p>'
+           % (E(BASE[lang] + area_path), E(c["area"].format(area=area)),
+              E(HUB[lang]), E(x["near"])))
+    if alts_nav:
+        sib += '<p>%s</p><p>%s</p>' % (E(c["others"]), " · ".join(
+            '<a href="%s">%s</a>' % (E(u), E(lbl)) for u, lbl in alts_nav))
+    sib += "</nav>"
+
+    alts_line = "".join('<link rel="alternate" hreflang="%s" href="%s%s">'
+                        % (HREFLANG[l], BASE[l], path) for l in LANGS)
+    alts_line += '<link rel="alternate" hreflang="x-default" href="%s%s">' % (BASE["en"], path)
+    og = ('<meta property="og:type" content="article">'
+          '<meta property="og:title" content="%s">'
+          '<meta property="og:description" content="%s">'
+          '<meta property="og:url" content="%s">'
+          '<meta property="og:site_name" content="%s">'
+          % (E(title), E(desc), E(url), E(BRAND[lang])))
+
+    ld = ""
+    if lang != "cn":  # a mainland browser must not parse a single script
+        ld = ('<script type="application/ld+json">%s</script>' % json.dumps({
+            "@context": "https://schema.org",
+            "@graph": [
+                {"@type": "BreadcrumbList", "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": BRAND[lang], "item": HOME[lang]},
+                    {"@type": "ListItem", "position": 2, "name": x["near"], "item": HUB[lang]},
+                    {"@type": "ListItem", "position": 3, "name": name, "item": url}]},
+                {"@type": "ItemList", "name": head, "url": url, "dateModified": d,
+                 "numberOfItems": n,
+                 "itemListElement": [
+                     {"@type": "ListItem", "position": i + 1,
+                      "item": {"@type": "Place",
+                               "name": s.get(NAMEKEY[lang]) or s["en"],
+                               "address": s.get(ADDRKEY[lang]) or s["addr"],
+                               "geo": {"@type": "GeoCoordinates",
+                                       "latitude": s["lat"], "longitude": s["lng"]}}}
+                     for i, (_km, s) in enumerate(alts)]},
+                {"@type": "FAQPage", "mainEntity": [
+                    {"@type": "Question", "name": q,
+                     "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
+            ]}, ensure_ascii=False))
+
+    css = CSS_BASE + ('.rule{background:#fff;border:1px solid #e5ded3;border-radius:10px;padding:10px 12px;'
+                      'font-size:.92rem;margin:10px 0}.sec{font-size:1.1rem;margin:22px 0 6px}'
+                      '.faq .q{margin:10px 0 0;font-weight:700}.faq .a{margin:2px 0 0;color:#5c5348;'
+                      'font-size:.95rem}.about{border-top:1px solid #e5ded3;margin:18px 0 0;padding-top:10px}'
+                      '.d{font-size:.85rem;color:#7a6f61;margin:0 0 4px}')
+    notes_html = "".join('<p class="rule">%s</p>' % E(s) for s in notes)
+
+    return """<!doctype html><html lang="%s"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf7f2">
+<title>%s</title>
+<meta name="description" content="%s">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="%s">%s
+%s%s
+<style>%s</style>
+</head><body><p class="crumb"><a href="%s">%s</a> › <a href="%s">%s</a></p>
+<h1>%s</h1><p class="lead">%s</p>
+%s
+<a class="cta" href="%s">%s</a>
+<h2 class="sec">%s</h2><ul>%s</ul>
+<div class="about"><h2>%s</h2><p class="ad">%s</p><p class="mt"><a href="%s" rel="nofollow noopener">%s</a> · %s %s</p></div>
+<h2 class="sec">%s</h2><div class="faq">%s</div>
+%s
+<a class="cta" href="%s">%s</a>
+<p class="pack"><a href="%s">%s</a></p></body></html>""" % (
+        HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, css,
+        E(HOME[lang]), E(BRAND[lang]), E(HUB[lang]), E(x["near"]),
+        E(head), E(c["lead"].format(**fill)), notes_html,
+        E(HUB[lang]), E(t["cta"]),
+        E(c["alts"].format(**fill)), "".join(items),
+        E(c["about"]), E(place.get(ADDRKEY[lang]) or place["addr"]),
+        E(place[MAPKEY[lang]]), E(t["map"]), E(t["checked"]), E(place.get("verified") or d),
+        E(c["faqh"]), faq_html, sib,
+        E(HUB[lang]), E(t["cta2"]), E(PACK[lang]), E(t["pack"]))
+
+
+def page(lang, path, spots, data, kinds, siblings, closed=None):
     n = len(spots)
     d = data["meta"].get("verifiedDate", "")
     t = STR[lang]
@@ -358,8 +836,13 @@ def page(lang, path, spots, data, kinds, siblings):
     sib = ""
     if siblings:
         links = " · ".join('<a href="%s">%s</a>' % (E(u), E(lbl)) for u, lbl in siblings)
-        sib = '<nav class="sib"><p>%s</p><p>%s</p></nav>' % (
+        sib = '<nav class="sib"><p>%s</p><p>%s</p>' % (
             E(t["more"].format(c=CITY[lang][p["c"]])), links)
+        if closed:
+            sib += '<p>%s</p><p>%s</p>' % (
+                E(STR_EXTRA[lang]["closedq"]),
+                " · ".join('<a href="%s">%s</a>' % (E(u), E(lbl)) for u, lbl in closed))
+        sib += "</nav>"
 
     og = ('<meta property="og:type" content="article">'
           '<meta property="og:title" content="%s">'
@@ -376,14 +859,14 @@ def page(lang, path, spots, data, kinds, siblings):
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="%s">%s
 %s%s
-<style>body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:720px;margin:auto;padding:16px;color:#2B2120;background:#FAF7F2;overflow-wrap:anywhere;line-height:1.55}h1{font-size:1.35rem;line-height:1.3;margin:18px 0 8px}li{list-style:none;border-bottom:1px solid #e5ded3;padding:12px 0}h2{font-size:1.05rem;margin:0 0 2px}.ad{margin:0;color:#5c5348;font-size:.95rem}.mt{margin:6px 0 0;font-size:.9rem}a{color:#3f6b55}.n{color:#a9512c;font-size:.9rem;margin:6px 0 0}.cta{display:block;background:#3f6b55;color:#fff;padding:13px;border-radius:10px;text-align:center;text-decoration:none;margin:14px 0;font-weight:600}.crumb{font-size:.85rem;margin:0}.crumb a{text-decoration:none}.lead{margin:8px 0 0}.sib{font-size:.9rem;margin:16px 0}.sib p{margin:4px 0}.pack{margin:20px 0 40px}</style>
+<style>%s</style>
 </head><body><p class="crumb"><a href="%s">%s</a></p>
 <h1>%s</h1><p class="lead">%s</p>
 <a class="cta" href="%s">%s</a><ul>%s</ul>
 %s
 <a class="cta" href="%s">%s</a>
 <p class="pack"><a href="%s">%s</a></p></body></html>""" % (
-        HREFLANG[lang], E(title), E(desc), url, alts, og, ld,
+        HREFLANG[lang], E(title), E(desc), url, alts, og, ld, CSS_BASE,
         E(HOME[lang]), E(BRAND[lang]), E(head), E(lead),
         E(HUB[lang]), E(t["cta"]), "".join(items), sib,
         E(HUB[lang]), E(t["cta2"]), E(PACK[lang]), E(t["pack"]))
@@ -439,6 +922,17 @@ def main():
         if len(L) >= MIN_SPOTS:
             defs["/near/%s/night/" % slug(c)] = ("night", dict(c=c), L)
 
+    # Closing-day pages: "Gyeongbokgung closed Tuesday, what to do instead".
+    clos = json.load(open(CLOSURES, encoding="utf-8")) if os.path.exists(CLOSURES) else {}
+    close_defs, close_skipped = closure_defs(data, clos)
+    for path, (params, alts) in close_defs.items():
+        defs[path] = ("closure", params, alts)
+    # An area page that holds a closing-day place links to its page, and the page
+    # links back to the area list, so neither is a dead end.
+    close_by_grp = defaultdict(list)
+    for path, (params, _alts) in close_defs.items():
+        close_by_grp[(params["c"], params["g"])].append(path)
+
     today = datetime.date.today().isoformat()
     lastmod = data["meta"].get("updated") or today
     written, removed, urls, produced = [], [], [], set()
@@ -455,7 +949,14 @@ def main():
             fp = os.path.join(out_root, LANGDIR[lang], path.strip("/"), "index.html")
             rel = os.path.relpath(fp, out_root).replace(os.sep, "/")
             produced.add(rel)
-            html_out = page(lang, path, L, data, dict(kind=kind, params=params), sibs)
+            if kind == "closure":
+                html_out = closure_page(lang, path, params, L, data, close_defs)
+            else:
+                close_links = [(BASE[lang] + cp, "%s · %s" % (close_defs[cp][0]["names"][lang],
+                                                              DAY[lang][close_defs[cp][0]["wd"]]))
+                               for cp in sorted(close_by_grp.get((params.get("c"), params.get("g")), []))]
+                html_out = page(lang, path, L, data, dict(kind=kind, params=params), sibs,
+                                closed=close_links)
             per_lang[lang] += 1
             urls.append((BASE[lang] + path, [(HREFLANG[l], BASE[l] + path) for l in LANGS]
                          + [("x-default", BASE["en"] + path)]))
@@ -492,7 +993,8 @@ def main():
     rep = {"generated": today, "verifiedDate": data["meta"].get("verifiedDate"),
            "page_types": len(defs), "pages_total": len(urls),
            "by_kind": {k: sum(1 for v in defs.values() if v[0] == k)
-                       for k in ("area", "areacat", "rain", "night")},
+                       for k in ("area", "areacat", "rain", "night", "closure")},
+           "closure_pages": len(close_defs), "closure_skipped": close_skipped,
            "by_lang": per_lang,
            "written": len(written), "removed": removed,
            "sitemap_pseo_urls": len(main_urls), "cn_sitemap_urls": len(cn_urls)}
@@ -502,6 +1004,19 @@ def main():
         os.makedirs(os.path.join(out_root, "cn"), exist_ok=True)
         open(os.path.join(out_root, "cn", "sitemap-pseo.xml"), "w", encoding="utf-8").write(
             sitemap(cn_urls, lastmod))
+        # The index the hub's link block reads: which closing-day pages are live,
+        # what they are called and which sitemap path they sit at. Written from the
+        # same run that writes the pages, so the two cannot disagree.
+        idx = {"generated": today, "verifiedDate": data["meta"].get("verifiedDate"),
+               "pages": [{"path": path, "no": params["no"], "city": params["c"],
+                          "weekday": DAY["en"][params["wd"]], "wd": params["wd"],
+                          "alt_count": len(alts),
+                          "label": {l: "%s · %s" % (params["names"][l], DAY[l][params["wd"]])
+                                    for l in LANGS}}
+                         for path, (params, alts) in sorted(close_defs.items())]}
+        os.makedirs(os.path.join(out_root, "hub", "data"), exist_ok=True)
+        open(os.path.join(out_root, "hub", "data", "closure-pages.json"), "w",
+             encoding="utf-8").write(json.dumps(idx, ensure_ascii=False, indent=1) + "\n")
     print(json.dumps(rep, ensure_ascii=False))
     return 0
 

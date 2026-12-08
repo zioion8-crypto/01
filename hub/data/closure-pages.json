@@ -1,0 +1,81 @@
+{
+ "generated": "2026-12-09",
+ "verifiedDate": "2026-12-08",
+ "pages": [
+  {
+   "path": "/near/seoul/deoksugung-closed-monday/",
+   "no": 61,
+   "city": "Seoul",
+   "weekday": "Monday",
+   "wd": 1,
+   "alt_count": 6,
+   "label": {
+    "en": "Deoksugung Palace · Monday",
+    "ja": "徳寿宮 · 月曜日",
+    "tw": "德壽宮 · 週一",
+    "cn": "德寿宫 · 周一",
+    "es": "Palacio Deoksugung · lunes"
+   }
+  },
+  {
+   "path": "/near/seoul/gyeongbokgung-closed-tuesday/",
+   "no": 14,
+   "city": "Seoul",
+   "weekday": "Tuesday",
+   "wd": 2,
+   "alt_count": 6,
+   "label": {
+    "en": "Gyeongbokgung Palace · Tuesday",
+    "ja": "景福宮 · 火曜日",
+    "tw": "景福宮 · 週二",
+    "cn": "景福宫 · 周二",
+    "es": "Palacio Gyeongbokgung · martes"
+   }
+  },
+  {
+   "path": "/near/seoul/jongmyo-closed-tuesday/",
+   "no": 67,
+   "city": "Seoul",
+   "weekday": "Tuesday",
+   "wd": 2,
+   "alt_count": 6,
+   "label": {
+    "en": "Jongmyo Royal Shrine · Tuesday",
+    "ja": "宗廟 · 火曜日",
+    "tw": "宗廟 · 週二",
+    "cn": "宗庙 · 周二",
+    "es": "Santuario Jongmyo · martes"
+   }
+  },
+  {
+   "path": "/near/seoul/leeum-museum-closed-monday/",
+   "no": 78,
+   "city": "Seoul",
+   "weekday": "Monday",
+   "wd": 1,
+   "alt_count": 6,
+   "label": {
+    "en": "Leeum Museum of Art · Monday",
+    "ja": "リウム美術館 · 月曜日",
+    "tw": "Leeum 美術館 · 週一",
+    "cn": "Leeum 美术馆 · 周一",
+    "es": "Museo Leeum · lunes"
+   }
+  },
+  {
+   "path": "/near/seoul/namdaemun-market-closed-sunday/",
+   "no": 10,
+   "city": "Seoul",
+   "weekday": "Sunday",
+   "wd": 0,
+   "alt_count": 6,
+   "label": {
+    "en": "Namdaemun Market · Sunday",
+    "ja": "南大門市場 · 日曜日",
+    "tw": "南大門市場 · 週日",
+    "cn": "南大门市场 · 周日",
+    "es": "Mercado de Namdaemun · domingo"
+   }
+  }
+ ]
+}
