@@ -1006,17 +1006,21 @@ def main():
             sitemap(cn_urls, lastmod))
         # The index the hub's link block reads: which closing-day pages are live,
         # what they are called and which sitemap path they sit at. Written from the
-        # same run that writes the pages, so the two cannot disagree.
-        idx = {"generated": today, "verifiedDate": data["meta"].get("verifiedDate"),
+        # same run that writes the pages, so the two cannot disagree. No build date
+        # in it, and rewritten only when the set actually moves, so a quiet morning
+        # leaves the file (and git) as it was.
+        idx = {"verifiedDate": data["meta"].get("verifiedDate"),
                "pages": [{"path": path, "no": params["no"], "city": params["c"],
                           "weekday": DAY["en"][params["wd"]], "wd": params["wd"],
                           "alt_count": len(alts),
                           "label": {l: "%s · %s" % (params["names"][l], DAY[l][params["wd"]])
                                     for l in LANGS}}
                          for path, (params, alts) in sorted(close_defs.items())]}
-        os.makedirs(os.path.join(out_root, "hub", "data"), exist_ok=True)
-        open(os.path.join(out_root, "hub", "data", "closure-pages.json"), "w",
-             encoding="utf-8").write(json.dumps(idx, ensure_ascii=False, indent=1) + "\n")
+        idx_path = os.path.join(out_root, "hub", "data", "closure-pages.json")
+        idx_out = json.dumps(idx, ensure_ascii=False, indent=1) + "\n"
+        os.makedirs(os.path.dirname(idx_path), exist_ok=True)
+        if not os.path.exists(idx_path) or open(idx_path, encoding="utf-8").read() != idx_out:
+            open(idx_path, "w", encoding="utf-8").write(idx_out)
     print(json.dumps(rep, ensure_ascii=False))
     return 0
 
