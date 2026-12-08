@@ -201,7 +201,10 @@ def render(text, new):
         j = text.find(END, i)
         if j == -1:
             raise SystemExit('marker start without end')
-        return text[:i] + new + text[j + len(END) + 1:]
+        tail = text[j + len(END):]
+        if tail.startswith('\n'):
+            tail = tail[1:]
+        return text[:i] + new + tail
     k = text.find(ANCHOR)
     if k == -1:
         raise SystemExit('no #connect anchor to insert before')
