@@ -292,7 +292,7 @@ share:"Share this route",copied:"Link copied — send it to whoever you are with
 copyLbl:"Or copy this link:",
 shareText:"My Seoul day: {stops}. Back to {stay}. Opens as the full route: {url}",
 shareTextNoStay:"My Seoul day: {stops}. Opens as the full route: {url}",
-from:"From {name}",start:"Start of the day",change:"Change at {name}",
+from:"From {name}",start:"Start of the day",change:"Change at {name}",walkEnds:"{n} min on foot at the two ends",
 free:"Free pick",more:"{n} more here",spotsN:"{n} spots",spotN:"1 spot",
 starter:"$1.99 · 25 spots",all:"$4.99 · all 109",rainPlan:"Rain plan",rainSame:"this pick is indoors, so it works in the rain",
 home:"Back to {name}",homePick:"Where you sleep",homeHint:"Pick where you sleep above and the way back is added here.",
@@ -323,7 +323,7 @@ share:"この順路を共有",copied:"リンクをコピーしました。一緒
 copyLbl:"このリンクをコピー：",
 shareText:"私のソウルの一日：{stops}。{stay}へ戻る。リンクでそのまま開きます：{url}",
 shareTextNoStay:"私のソウルの一日：{stops}。リンクでそのまま開きます：{url}",
-from:"{name}から",start:"一日の始まり",change:"{name}で乗り換え",
+from:"{name}から",start:"一日の始まり",change:"{name}で乗り換え",walkEnds:"両端の徒歩{n}分込み",
 free:"無料1か所",more:"この周辺はあと{n}か所",spotsN:"{n}か所",spotN:"1か所",
 starter:"$1.99・25か所",all:"$4.99・全109か所",rainPlan:"雨の日プラン",rainSame:"この1か所は屋内なので雨でも大丈夫",
 home:"{name}へ戻る",homePick:"泊まるエリア",homeHint:"上で泊まるエリアを選ぶと、帰り道がここに出ます。",
@@ -353,7 +353,7 @@ share:"分享這條路線",copied:"已複製連結，傳給同行的人。",
 copyLbl:"或複製這個連結：",
 shareText:"我的首爾一日：{stops}，回{stay}。點連結就開完整行程：{url}",
 shareTextNoStay:"我的首爾一日：{stops}。點連結就開完整行程：{url}",
-from:"從{name}",start:"一天的開始",change:"在{name}轉乘",
+from:"從{name}",start:"一天的開始",change:"在{name}轉乘",walkEnds:"含兩端步行 {n} 分鐘",
 free:"免費 1 處",more:"這一區還有 {n} 處",spotsN:"{n} 處",spotN:"1 處",
 starter:"$1.99・25 處",all:"$4.99・全 109 處",rainPlan:"雨天方案",rainSame:"這處在室內，下雨也能去",
 home:"回到{name}",homePick:"住宿區域",homeHint:"在上面選住宿區域，回程就會出現在這裡。",
@@ -383,7 +383,7 @@ share:"分享这条路线",copied:"已复制链接，发给同行的人。",
 copyLbl:"或复制这个链接：",
 shareText:"我的首尔一日：{stops}，回{stay}。点链接打开完整行程：{url}",
 shareTextNoStay:"我的首尔一日：{stops}。点链接打开完整行程：{url}",
-from:"从{name}",start:"一天的开始",change:"在{name}换乘",
+from:"从{name}",start:"一天的开始",change:"在{name}换乘",walkEnds:"含两端步行 {n} 分钟",
 free:"免费 1 处",more:"这一区还有 {n} 处",spotsN:"{n} 处",spotN:"1 处",
 starter:"$1.99·25 处",all:"$4.99·全 109 处",rainPlan:"雨天方案",rainSame:"这处在室内，下雨也能去",
 home:"回到{name}",homePick:"住宿区域",homeHint:"在上面选住宿区域，回程就会出现在这里。",
@@ -413,7 +413,7 @@ share:"Compartir la ruta",copied:"Enlace copiado: mándalo a quien viaje contigo
 copyLbl:"O copia este enlace:",
 shareText:"Mi día en Seúl: {stops}. Vuelta a {stay}. Se abre entera aquí: {url}",
 shareTextNoStay:"Mi día en Seúl: {stops}. Se abre entera aquí: {url}",
-from:"Desde {name}",start:"Empieza el día",change:"Cambio en {name}",
+from:"Desde {name}",start:"Empieza el día",change:"Cambio en {name}",walkEnds:"incluye {n} min a pie en los dos extremos",
 free:"Gratis",more:"Aquí hay {n} más",spotsN:"{n} sitios",spotN:"1 sitio",
 starter:"$1.99 · 25 sitios",all:"$4.99 · los 109",rainPlan:"Plan de lluvia",rainSame:"este sitio es interior, así que sirve con lluvia",
 home:"Vuelta a {name}",homePick:"Dónde duermes",homeHint:"Elige arriba dónde duermes y la vuelta se añade aquí.",
@@ -548,7 +548,7 @@ function legOptions(aId, bId){
   var out = [], d = walkKm(aId, bId);
   if (d <= 1.8) out.push({m: 'walk', t: Math.max(3, Math.round(d / 0.078))});
   var s = subwayLegs(aId, bId);
-  if (s) out.push({m: 'sub', t: Math.round(s.total), legs: s.legs});
+  if (s) out.push({m: 'sub', t: Math.round(s.total), legs: s.legs, walk: s.access});
   var bs = busNos(aId, bId);
   if (bs.length && d > 0.8) out.push({m: 'bus', t: Math.round(d / 0.22 + 6), nos: bs});
   if (d >= 1) out.push({m: 'taxi', t: Math.round(d / 0.30 + 4), fare: fareOf(d)});
@@ -788,13 +788,13 @@ function rideBox(fromId, toId, prevName){
     head = (cur.legs.length === 1
       ? lineLabel(first.line) + ' · ' + spotCount(first.stops)
       : lineLabel(first.line) + ' → ' + lineLabel(lastL.line)) + ' · ' + fmtDur(cur.t);
-    sub = fill(t('from'), {name: prevName});
+    sub = fill(t('from'), {name: prevName}) + (cur.walk ? ' · ' + fill(t('walkEnds'), {n: cur.walk}) : '');
   }
   else if (cur.m === 'bus'){ ic = '🚌'; head = t('bus') + ' ' + cur.nos.join(' / ') + ' · ' + fmtDur(cur.t); sub = fill(t('from'), {name: prevName}); }
   else { ic = '🚕'; head = fill(t('taxis'), {fare: won(cur.fare), t: cur.t}); sub = fill(t('from'), {name: prevName}); }
 
   var legsHTML = '';
-  if (cur.m === 'sub'){
+  if (cur.m === 'sub' && cur.legs.length > 1){
     legsHTML = '<div class="legs">';
     cur.legs.forEach(function(l, i){
       if (i > 0) legsHTML += '<div class="chg">↳ ' + esc(fill(t('change'), {name: (D.stn[l.from] || l.from) + ' (' + l.from + ')'})) + '</div>';
