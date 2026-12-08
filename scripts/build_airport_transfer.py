@@ -34,13 +34,7 @@ CHECKED = "2026-12-09"
 
 AREA_NAMES = {
     "myeongdong": ["Myeongdong", "明洞", "明洞", "明洞", "Myeongdong"],
-    "seoul-station": [
-        "The AREX Express ends inside Seoul Station, so a hotel here needs no transfer. From 23 November 2026 the 6001 bus stop is the station's bus transfer centre (platform 3), not the old exit-3 stop.",
-        "AREX直通はソウル駅構内が終点なので乗り換えゼロ。6001のバス停は2026年11月23日から駅のバス乗換センター3番のりばに移りました（3番出口の旧停留所は閉鎖）。",
-        "AREX 直達終點就在首爾站內，完全免轉乘。6001 巴士站自 2026 年 11 月 23 日起改到車站巴士轉運中心 3 號月台（3 號出口舊站牌已關閉）。",
-        "AREX 直达终点就在首尔站内，完全免换乘。6001 大巴站自 2026 年 11 月 23 日起改到车站巴士换乘中心 3 号站台（3 号出口旧站牌已关闭）。",
-        "El AREX Express termina dentro de la estación: cero transbordos. Desde el 23-11-2026 la parada del 6001 es el centro de autobuses de la estación (andén 3), no la antigua salida 3.",
-    ],
+    "seoul-station": ["Seoul Station", "ソウル駅", "首爾站", "首尔站", "Estación de Seúl"],
     "hongdae": ["Hongdae", "弘大", "弘大", "弘大", "Hongdae"],
     "gwanghwamun": ["Gwanghwamun · Insadong", "光化門・仁寺洞", "光化門・仁寺洞", "光化门・仁寺洞", "Gwanghwamun · Insadong"],
     "dongdaemun": ["Dongdaemun · DDP", "東大門・DDP", "東大門・DDP", "东大门・DDP", "Dongdaemun · DDP"],
@@ -58,11 +52,11 @@ AREA_TIP = {
         "El 6015 para en la propia estación de Myeongdong. Desde Seúl, dos paradas de la línea 4 o 15 minutos a pie.",
     ],
     "seoul-station": [
-        "The AREX Express ends inside Seoul Station, so a hotel here needs no transfer at all. If your hotel is on the station's west side, the station exit is closer than the bus stop.",
-        "AREX直通はソウル駅構内が終点なので乗り換えゼロ。駅西側のホテルならバス停より駅出口が近いです。",
-        "AREX 直達終點就在首爾站內，完全免轉乘。飯店在車站西側時，走站內出口比巴士站更近。",
-        "AREX 直达终点就在首尔站内，完全免换乘。酒店在车站西侧时，走站内出口比大巴站更近。",
-        "El AREX Express termina dentro de la estación: cero transbordos. Si tu hotel está al oeste, la salida queda más cerca que la parada del bus.",
+        "The AREX Express ends inside Seoul Station, so a hotel here needs no transfer. From 23 November 2026 the 6001 bus stop is the station's bus transfer centre (platform 3), not the old exit-3 stop.",
+        "AREX直通はソウル駅構内が終点なので乗り換えゼロ。6001のバス停は2026年11月23日から駅のバス乗換センター3番のりばに移りました（3番出口の旧停留所は閉鎖）。",
+        "AREX 直達終點就在首爾站內，完全免轉乘。6001 巴士站自 2026 年 11 月 23 日起改到車站巴士轉運中心 3 號月台（3 號出口舊站牌已關閉）。",
+        "AREX 直达终点就在首尔站内，完全免换乘。6001 大巴站自 2026 年 11 月 23 日起改到车站巴士换乘中心 3 号站台（3 号出口旧站牌已关闭）。",
+        "El AREX Express termina dentro de la estación: cero transbordos. Desde el 23-11-2026 la parada del 6001 es el centro de autobuses de la estación (andén 3), no la antigua salida 3.",
     ],
     "hongdae": [
         "The all-stop AREX train stops at Hongdae on the way in — usually the fastest and always the cheapest way to this area.",
