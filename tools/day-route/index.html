@@ -192,11 +192,11 @@ details.prep summary::-webkit-details-marker{display:none}
 details.prep summary .chev{margin-left:auto;color:#9a9184;font-size:11px;transition:transform .15s}
 details.prep[open] summary .chev{transform:rotate(180deg)}
 details.prep ul{list-style:none;margin:0;padding:0 13px 10px}
-details.prep li{border-top:1px solid #f4efe6;padding:0}
-details.prep label{display:flex;gap:10px;align-items:flex-start;padding:10px 0;font-size:13.5px;line-height:1.4;cursor:pointer}
+details.prep li{border-top:1px solid #f4efe6;padding:0;display:flex;align-items:center;gap:8px}
+details.prep label{display:flex;gap:10px;align-items:flex-start;padding:10px 0;font-size:13.5px;line-height:1.4;cursor:pointer;flex:1;min-width:0}
 details.prep input{width:21px;height:21px;margin:0;flex:0 0 auto;accent-color:#3f6b55}
-details.prep li a{color:var(--brand);font-weight:700;white-space:nowrap}
-details.prep li.sel span{color:#9a9184;text-decoration:line-through}
+details.prep li a{color:var(--brand);font-weight:700;white-space:nowrap;font-size:12.5px;padding:8px 4px}
+details.prep label.sel span{color:#9a9184;text-decoration:line-through}
 .fine{font-size:11.8px;line-height:1.5;color:#7a6f60;margin:14px 0 0}
 .mini{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 0 0;font-size:12.5px;font-weight:700}
 .mini a{color:var(--brand);text-decoration:underline;text-underline-offset:2px}
@@ -660,13 +660,14 @@ function spotName(s){
   if (lang === 'cn') return s.cn || s.en;
   return s.en;
 }
-function rainSpot(id){
+function rainSpot(id, used){
   var a = AN[id], best = null;
   SPOTS.forEach(function(s){
-    if (!s.rain) return;
+    if (!s.rain || (used && used[s.n])) return;
     var d = hav(a, s);
     if (d <= 1.6 && (!best || d < best.d)) best = {s: s, d: d};
   });
+  if (best && used) used[best.s.n] = 1;
   return best ? best.s : null;
 }
 
@@ -815,7 +816,7 @@ function rideBox(fromId, toId, prevName){
     legsHTML + alts + '</div>';
 }
 
-function spotBlock(id, free){
+function spotBlock(id, free, usedRain){
   var near = spotsNear(id);
   if (!free) return '';
   var more = Math.max(0, near.length - 1), out = '';  out += '<div class="spot"><span class="tx"><span class="cat">' + esc(t('cat_' + free.cat) || free.cat) + ' · ' + esc(t('free')) + '</span>' +
@@ -824,9 +825,9 @@ function spotBlock(id, free){
   out += '<div class="lock">' + (more > 0 ? '<span>' + esc(fill(t('more'), {n: more})) + '</span>' : '') +
     '<a class="p" data-ktb-placement="inline" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf?utm_source=ktb_day_route&utm_medium=inline&utm_campaign=route_to_creem">' + esc(t('starter')) + '</a>' +
     '<a data-ktb-placement="inline" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?utm_source=ktb_day_route&amp;utm_medium=inline&amp;utm_campaign=route_to_creem&amp;discount_code=KTBWEEK20">' + esc(t('all')) + '</a></div>';
-  var r = rainSpot(id);
+  var r = rainSpot(id, usedRain);
   if (S.rain){
-    out += '<div class="rain"><b>☔ ' + esc(t('rainPlan')) + '</b> ' +
+    out += '<div class="rain"><b>☔ ' + esc(t('rainPlan')) + '</b> · ' +
       (r && r.n === free.n ? esc(t('rainSame')) : (r ? esc(spotName(r)) : esc(t('rainSame')))) + '</div>';
   }
   out += '<div class="oc">' +
@@ -874,7 +875,7 @@ function render(){
   $('#sumLine').textContent = fill(t('sum'), {n: S.sel.length, t: fmtDur(total)});
   $('#sumSub').textContent = t('sumSub');
 
-  var usedSpots = {};
+  var usedSpots = {}, usedRain = {};
 
   var html = '';
   rows.forEach(function(r, idx){
@@ -903,7 +904,7 @@ function render(){
       '<span class="chev" aria-hidden="true">▾</span></button>' +
       '<div class="body"' + (open2 ? '' : ' hidden') + '>' +
       (r.fromId ? rideBox(r.fromId, r.id, nm(r.fromId)) : '') +
-      spotBlock(r.id, freeS) +
+      spotBlock(r.id, freeS, usedRain) +
       '</div></div></li>';
   });
   if (!S.stay){
@@ -924,9 +925,8 @@ function paintPrep(){
                ['prepB', '', '']];
   if (S.rain) items.unshift(['prepU', '/tools/seoul-transit-map/', 'navMap']);
   $('#prepList').innerHTML = items.map(function(it){
-    var label = esc(t(it[0]));
-    if (it[1]) label += ' <a href="' + it[1] + '">' + esc(t(it[2] || 'prepT2')) + '</a>';
-    return '<li><label><input type="checkbox"><span>' + label + '</span></label></li>';
+    return '<li><label><input type="checkbox"><span>' + esc(t(it[0])) + '</span></label>' +
+      (it[1] ? '<a href="' + it[1] + '">' + esc(t(it[2] || 'prepT2')) + '</a>' : '') + '</li>';
   }).join('');
   $('#prepList').querySelectorAll('input').forEach(function(b){
     b.addEventListener('change', function(){ b.parentNode.classList.toggle('sel', b.checked); });
