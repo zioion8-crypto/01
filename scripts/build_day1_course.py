@@ -9,9 +9,14 @@ Writes:
 The block is static HTML: it reads with JavaScript off, and nearby.js only adds the
 share button (navigator.share → clipboard) and the ?course=day1 jump.
 
-Every fact below was read off the operator's own page or the operator-run listing on
-2026-12-07; the source is named per stop and repeated in the section footer.
+Every fact below was read off the operator's own page or the operator-run listing; the
+source is named per stop and repeated in the section footer. Nothing here carries a date
+of its own: the route's verification date is read from hub/data/spots.json — the day the
+daily 109-spot pass last put on those seven pins (see _route_verified) — so the course
+moves with the same record as the rest of /hub/nearby/ and no hand edit can leave the
+block on yesterday.
 """
+import argparse
 import json
 import os
 import re
@@ -20,8 +25,30 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SPOTS = json.load(open(os.path.join(ROOT, "hub/data/spots.json"), encoding="utf-8"))
 BY_NO = {s["no"]: s for s in SPOTS["spots"]}
 
-VERIFIED = "2026-12-07"
 ROUTE = [10, 4, 9, 16, 74, 15, 70]
+
+
+def _route_verified():
+    """The day the day-1 route was last read off its operators, from spots.json.
+
+    The dataset's own verifiedDate is the morning pass's stamp, which is the same
+    sentence the page header makes about all 109 places; the per-stop dates stay
+    on the per-stop cards (a pin that could not be observed keeps its own older
+    date — that is the honest value). Falling back to the newest pin date keeps a
+    build working on a spots.json that has no meta. Inventing a date does not:
+    this exits instead.
+    """
+    meta = SPOTS.get("meta") or {}
+    if meta.get("verifiedDate"):
+        return meta["verifiedDate"]
+    dates = [BY_NO[n].get("verified") for n in ROUTE
+             if (BY_NO.get(n) or {}).get("verified")]
+    if dates:
+        return max(dates)
+    raise SystemExit("hub/data/spots.json carries no verified date for the day-1 route")
+
+
+VERIFIED = _route_verified()
 
 PAGES = [
     ("hub/nearby/index.html", "en", "https://koreatravelbible.com/hub/nearby/"),
@@ -49,7 +76,7 @@ COPY = {
         "jump": "The shared link opens this route.",
         "up": "The other 87 of the 109 places come with a pack: 25 spots for $1.99, or all 109 as a KML for $4.00.",
         "upLink": "Compare the packs ↗",
-        "foot": "Hours and prices were read off the operator's own page or the operator-run listing on 2026-12-07: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). A holiday can move a closing day — open the map link before you go.",
+        "foot": "Hours and prices were read off the operator's own page or the operator-run listing on {d}: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). A holiday can move a closing day — open the map link before you go.",
         "warn": "Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day.",
         "stops": {
             10: {"name": "Namdaemun Market", "area": "Jung / Namdaemun",
@@ -113,7 +140,7 @@ COPY = {
         "jump": "共有リンクはこのルートを開きます。",
         "up": "残り87か所はパックで開きます：25か所 $1.99、全109か所のKML $4.00。",
         "upLink": "パックを比べる ↗",
-        "foot": "営業時間と料金は 2026-12-07 に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
+        "foot": "営業時間と料金は {d} に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
         "warn": "南大門市場の店は日曜が休み、明洞餃子が休むのは旧正月と秋夕の当日だけ、Nソウルタワー展望台は年中無休です。",
         "stops": {
             10: {"name": "南大門市場", "area": "中区 / 南大門",
@@ -177,7 +204,7 @@ COPY = {
         "jump": "分享連結會直接打開這條路線。",
         "up": "其餘 87 處在地圖包裡：25 處 $1.99，全部 109 處的 KML $4.00。",
         "upLink": "比較方案 ↗",
-        "foot": "營業時間與價格於 2026-12-07 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能調整公休日，出發前請點開地圖連結確認。",
+        "foot": "營業時間與價格於 {d} 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能調整公休日，出發前請點開地圖連結確認。",
         "warn": "南大門市場的店週日休息；明洞餃子只在農曆新年與中秋當天休息；N首爾塔觀景台全年無休。",
         "stops": {
             10: {"name": "南大門市場", "area": "中區 / 南大門",
@@ -241,7 +268,7 @@ COPY = {
         "jump": "分享链接会直接打开这条路线。",
         "up": "其余 87 处在地图包里：25 处 $1.99，全部 109 处的 KML $4.00。",
         "upLink": "比较方案 ↗",
-        "foot": "营业时间与价格于 2026-12-07 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能调整公休日，出发前请点开地图链接确认。",
+        "foot": "营业时间与价格于 {d} 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能调整公休日，出发前请点开地图链接确认。",
         "warn": "南大门市场的店周日休息；明洞饺子只在春节与中秋当天休息；N首尔塔观景台全年无休。",
         "stops": {
             10: {"name": "南大门市场", "area": "中区 / 南大门",
@@ -305,7 +332,7 @@ COPY = {
         "jump": "El enlace compartido abre esta ruta.",
         "up": "Los otros 87 de los 109 lugares van en los paquetes: 25 sitios por $1.99 o los 109 en un KML por $4.00.",
         "upLink": "Comparar los paquetes ↗",
-        "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el 2026-12-07: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
+        "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el {d}: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
         "warn": "Las tiendas de Namdaemun cierran los domingos; Myeongdong Kyoja solo cierra el día de Año Nuevo lunar y el de Chuseok; el mirador de N Seoul Tower abre todos los días.",
         "stops": {
             10: {"name": "Mercado de Namdaemun", "area": "Jung / Namdaemun",
@@ -380,7 +407,9 @@ def build_json():
         "param": "day1",
         "note": ("The seven stops of the Seoul day-1 route, open in full: address, hours, "
                  "price and tip per stop, with both map links. Written by "
-                 "scripts/build_day1_course.py from hub/data/spots.json."),
+                 "scripts/build_day1_course.py from hub/data/spots.json; meta.verified is "
+                 "the date that file's daily pass carries for these stops, so the route "
+                 "rolls over with the same record as /hub/nearby/."),
     }, "markets": {}}
     for lang in ("en", "ja", "tw", "cn", "es"):
         c = COPY[lang]
@@ -392,7 +421,7 @@ def build_json():
                        "copyFail": c["copyFail"], "urlLabel": c["urlLabel"],
                        "text": c["shareText"], "jump": c["jump"]},
              "warn": c["warn"], "upsell": c["up"], "upsellLink": c["upLink"],
-             "foot": c["foot"], "stops": []}
+             "foot": c["foot"].replace("{d}", VERIFIED), "stops": []}
         for st in ROUTE:
             s = BY_NO[st]
             d = c["stops"][st]
@@ -460,34 +489,67 @@ def section_html(lang, base_url):
     share_block("bot")
     A('  <p class="d1-warn">⚠️ ' + esc(c["warn"]) + '</p>')
     A('  <p class="d1-up">' + esc(c["up"]) + ' <a href="#mappack">' + esc(c["upLink"]) + '</a></p>')
-    A('  <p class="d1-foot">' + esc(c["foot"]) + '</p>')
+    A('  <p class="d1-foot">' + esc(c["foot"].replace("{d}", VERIFIED)) + '</p>')
     A('</section>')
     A("<!-- KTB-DAY1:END -->")
     return "\n".join(L)
 
 
-def inject():
+def inject(dry=False):
+    """Put the block in each edition; return the files whose bytes actually moved.
+
+    A run on a day that changed nothing writes nothing, so the caller (the daily
+    sync) can tell a real change from a re-render of the same block and stamp the
+    sitemap only for the pages that changed.
+    """
+    changed = []
     for rel, lang, base in PAGES:
         path = os.path.join(ROOT, rel)
         html = open(path, encoding="utf-8").read()
         block = section_html(lang, base)
         pat = re.compile(r"<!-- KTB-DAY1:START.*?<!-- KTB-DAY1:END -->", re.S)
         if pat.search(html):
-            html = pat.sub(block, html, count=1)
+            new = pat.sub(block, html, count=1)
         else:
             anchor = '<main class="wrap">'
             if anchor not in html:
                 raise SystemExit("no <main> anchor in " + rel)
-            html = html.replace(anchor, anchor + "\n" + block + "\n", 1)
-        open(path, "w", encoding="utf-8").write(html)
-        print("injected", rel, len(block))
+            new = html.replace(anchor, anchor + "\n" + block + "\n", 1)
+        moved = new != html
+        print(("injected %s %d %s" % (rel, len(block), "changed" if moved else "unchanged")))
+        if moved:
+            changed.append(rel)
+            if not dry:
+                open(path, "w", encoding="utf-8").write(new)
+    return changed
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true",
+                    help="report what would change; write nothing")
+    ap.add_argument("--verified", default=None,
+                    help="override the route date (default: spots.json meta.verifiedDate)")
+    a = ap.parse_args()
+    global VERIFIED
+    if a.verified:
+        VERIFIED = a.verified
+
+    data = build_json()
+    p = os.path.join(ROOT, "hub/data/day1-course.json")
+    body = json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+    old = open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+    json_moved = body != old
+    print(("json %s verified %s %s" % (p, VERIFIED,
+                                      "changed" if json_moved else "unchanged")))
+    if json_moved and not a.dry_run:
+        with open(p, "w", encoding="utf-8") as fh:
+            fh.write(body)
+    changed = inject(a.dry_run)
+    if a.dry_run:
+        print("dry run — no file written")
+    print("changed: json=%s pages=%s" % (json_moved, changed))
 
 
 if __name__ == "__main__":
-    data = build_json()
-    p = os.path.join(ROOT, "hub/data/day1-course.json")
-    with open(p, "w", encoding="utf-8") as fh:
-        json.dump(data, fh, ensure_ascii=False, indent=1)
-        fh.write("\n")
-    print("wrote", p, os.path.getsize(p), "bytes")
-    inject()
+    main()

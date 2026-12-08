@@ -10,9 +10,9 @@
    15,
    70
   ],
-  "verified": "2026-12-07",
+  "verified": "2026-12-08",
   "param": "day1",
-  "note": "The seven stops of the Seoul day-1 route, open in full: address, hours, price and tip per stop, with both map links. Written by scripts/build_day1_course.py from hub/data/spots.json."
+  "note": "The seven stops of the Seoul day-1 route, open in full: address, hours, price and tip per stop, with both map links. Written by scripts/build_day1_course.py from hub/data/spots.json; meta.verified is the date that file's daily pass carries for these stops, so the route rolls over with the same record as /hub/nearby/."
  },
  "markets": {
   "en": {
@@ -40,7 +40,7 @@
    "warn": "Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day.",
    "upsell": "The other 87 of the 109 places come with a pack: 25 spots for $1.99, or all 109 as a KML for $4.00.",
    "upsellLink": "Compare the packs ↗",
-   "foot": "Hours and prices were read off the operator's own page or the operator-run listing on 2026-12-07: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). A holiday can move a closing day — open the map link before you go.",
+   "foot": "Hours and prices were read off the operator's own page or the operator-run listing on 2026-12-08: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). A holiday can move a closing day — open the map link before you go.",
    "stops": [
     {
      "no": 10,
@@ -56,7 +56,7 @@
      "tip": "Change your cash here rather than at the airport: several booths stand within 100 m of each other and each posts its rate at the window. Show the note you have and take the count in front of the counter.",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 4,
@@ -72,7 +72,7 @@
      "tip": "The queue clears in about 10 minutes; if it reaches the street, come back after 14:00. The kimchi is garlicky and genuinely hot — take only what you will eat, refills are self-service. Reservations only for weekday groups of 30 or more.",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 9,
@@ -88,7 +88,7 @@
      "tip": "Bring the actual passport — a photo does not count. Floor 2 has the GTF tax-free desk and the global service lounge, and it also handles receipts from other GTF shops. There is no luggage storage: carry your bags.",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 16,
@@ -104,7 +104,7 @@
      "tip": "Go up an hour before dark and you see the city in daylight and again lit up. If the cable car queue is long, walking up takes about 30 minutes. The observatory ticket is optional — the terrace view is already the postcard.",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 74,
@@ -120,7 +120,7 @@
      "tip": "Skirt meat is the cut Seoul people grill when they want something cheap and beefy; it cooks in a minute, so order two portions at a time. The egg custard that comes with it is why locals come. Reservations are taken.",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 15,
@@ -136,7 +136,7 @@
      "tip": "The busking happens on the closed-off stretch, not on the main road. Buskers sell their own CDs — bring a little cash.",
      "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 70,
@@ -152,7 +152,7 @@
      "tip": "An old railway line turned into a park: walk north from Hongdae and the bars give way to dog walkers and late coffee. The quietest way to end the day without getting on another train.",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     }
    ]
   },
@@ -181,7 +181,7 @@
    "warn": "南大門市場の店は日曜が休み、明洞餃子が休むのは旧正月と秋夕の当日だけ、Nソウルタワー展望台は年中無休です。",
    "upsell": "残り87か所はパックで開きます：25か所 $1.99、全109か所のKML $4.00。",
    "upsellLink": "パックを比べる ↗",
-   "foot": "営業時間と料金は 2026-12-07 に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
+   "foot": "営業時間と料金は 2026-12-08 に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
    "stops": [
     {
      "no": 10,
@@ -197,7 +197,7 @@
      "tip": "空港ではなくここで現金を替えましょう。100mの間に両替所が何軒も並び、窓口にレートを掲示しています。出す札を見せ、数はカウンターの前で数えてもらいましょう。",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 4,
@@ -213,7 +213,7 @@
      "tip": "行列は10分ほどで進みます。通りまで伸びていたら14時以降に。キムチはニンニクが効いて本当に辛いので、食べる分だけ取ってください（おかわりはセルフ）。予約は平日30名以上の団体のみ。",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 9,
@@ -229,7 +229,7 @@
      "tip": "パスポートは現物が必要です（写真は不可）。2階にGTF免税デスクとグローバルサービスラウンジがあり、他のGTF店のレシートも扱えます。荷物预かりはありません——手荷物は持ち歩きで。",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 16,
@@ -245,7 +245,7 @@
      "tip": "暗くなる1時間前に上がると、日中の街と夜景の両方が見られます。ケーブルカーの行列が長ければ、歩いて約30分。展望台の券は任意——テラスの眺めだけでも絵葉書になります。",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 74,
@@ -261,7 +261,7 @@
      "tip": "カルメギサルは、安くて牛肉らしい味を食べたいときにソウルで焼く部位。1分で焼けるので2人前ずつ注文を。一緒に出る茶碗蒸しが地元の人が通う理由です。予約可。",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 15,
@@ -277,7 +277,7 @@
      "tip": "路上ライブは車止めのある区間で行われ、大通りではありません。演奏者が自分のCDを売っています——小銭を少し持って。",
      "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 70,
@@ -293,7 +293,7 @@
      "tip": "昔の鉄道跡を公園にした道。弘大から北へ歩くと、バーの並びが犬の散歩と夜遅いコーヒーに変わります。もう一本電車に乗らずに一日を終える、いちばん静かな締め方です。",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     }
    ]
   },
@@ -322,7 +322,7 @@
    "warn": "南大門市場的店週日休息；明洞餃子只在農曆新年與中秋當天休息；N首爾塔觀景台全年無休。",
    "upsell": "其餘 87 處在地圖包裡：25 處 $1.99，全部 109 處的 KML $4.00。",
    "upsellLink": "比較方案 ↗",
-   "foot": "營業時間與價格於 2026-12-07 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能調整公休日，出發前請點開地圖連結確認。",
+   "foot": "營業時間與價格於 2026-12-08 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能調整公休日，出發前請點開地圖連結確認。",
    "stops": [
     {
      "no": 10,
@@ -338,7 +338,7 @@
      "tip": "現金在這裡換，不要在機場換：100 公尺內好幾家，匯率都貼在窗口。把要換的鈔票拿給對方看，數鈔請在櫃檯前數完。",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 4,
@@ -354,7 +354,7 @@
      "tip": "排隊大約 10 分鐘就前進。若排到街上，14 點以後再回來。泡菜蒜味重、真的很辣——只拿吃得完的量，續加是自助。訂位只收平日 30 人以上團體。",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 9,
@@ -370,7 +370,7 @@
      "tip": "護照要正本（照片不行）。2 樓有 GTF 退稅櫃檯與全球服務休息區，其他 GTF 店的收據也能辦。沒有寄物服務——行李自己提。",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 16,
@@ -386,7 +386,7 @@
      "tip": "天黑前一小時上去，白天與點燈後的城市都看得到。纜車排隊太長時，走上去約 30 分鐘。觀景台票可省——露台的景就是明信片。",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 74,
@@ -402,7 +402,7 @@
      "tip": "裙邊肉是首爾人想吃便宜又有牛味的燒肉時點的部位，一分鐘就熟，建議一次點兩人份。附的蒸蛋是當地人來的理由。可訂位。",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 15,
@@ -418,7 +418,7 @@
      "tip": "街頭表演在禁行車輛的那一段，不在大馬路上。表演者會賣自己的 CD——帶一點現金。",
      "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 70,
@@ -434,7 +434,7 @@
      "tip": "把舊鐵道改成公園的步道：從弘大往北走，酒吧慢慢變成遛狗的人和深夜咖啡。不必再搭一趟車，最安靜的收尾。",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     }
    ]
   },
@@ -463,7 +463,7 @@
    "warn": "南大门市场的店周日休息；明洞饺子只在春节与中秋当天休息；N首尔塔观景台全年无休。",
    "upsell": "其余 87 处在地图包里：25 处 $1.99，全部 109 处的 KML $4.00。",
    "upsellLink": "比较方案 ↗",
-   "foot": "营业时间与价格于 2026-12-07 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能调整公休日，出发前请点开地图链接确认。",
+   "foot": "营业时间与价格于 2026-12-08 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能调整公休日，出发前请点开地图链接确认。",
    "stops": [
     {
      "no": 10,
@@ -479,7 +479,7 @@
      "tip": "现金在这里换，不要在机场换：100 米内好几家，汇率都贴在窗口。把要换的钞票给对方看，数钞请在柜台前数完。",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 4,
@@ -495,7 +495,7 @@
      "tip": "排队大约 10 分钟就往前挪。若排到街上，14 点以后再来。泡菜蒜味重、真的很辣——只拿吃得完的量，续加自助。订位只收平日 30 人以上团体。",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 9,
@@ -511,7 +511,7 @@
      "tip": "护照要原件（照片不行）。2 楼有 GTF 退税柜台和全球服务休息区，别的 GTF 店的收据也能办。没有寄存服务——行李自己提。",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 16,
@@ -527,7 +527,7 @@
      "tip": "天黑前一小时上去，白天与亮灯后的城市都看得到。缆车队伍太长时，走上去约 30 分钟。观景台票可以省——露台的景就是明信片。",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 74,
@@ -543,7 +543,7 @@
      "tip": "裙边肉是首尔人想吃便宜又有牛味的烤肉时点的部位，一分钟就熟，建议一次点两人份。附的蒸蛋是当地人来的理由。可订位。",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 15,
@@ -559,7 +559,7 @@
      "tip": "街头表演在禁止车辆通行的那一段，不在大马路上。表演者会卖自己的 CD——带一点现金。",
      "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 70,
@@ -575,7 +575,7 @@
      "tip": "把旧铁道改成公园的步道：从弘大往北走，酒吧慢慢变成遛狗的人和深夜咖啡。不必再搭一趟车，最安静的收尾。",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     }
    ]
   },
@@ -604,7 +604,7 @@
    "warn": "Las tiendas de Namdaemun cierran los domingos; Myeongdong Kyoja solo cierra el día de Año Nuevo lunar y el de Chuseok; el mirador de N Seoul Tower abre todos los días.",
    "upsell": "Los otros 87 de los 109 lugares van en los paquetes: 25 sitios por $1.99 o los 109 en un KML por $4.00.",
    "upsellLink": "Comparar los paquetes ↗",
-   "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el 2026-12-07: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
+   "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el 2026-12-08: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
    "stops": [
     {
      "no": 10,
@@ -620,7 +620,7 @@
      "tip": "Cambia el efectivo aquí y no en el aeropuerto: hay varias casas a menos de 100 m y cada una pone su tipo en la ventanilla. Muestra el billete que llevas y cuenta el dinero delante del mostrador.",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 4,
@@ -636,7 +636,7 @@
      "tip": "La cola avanza en unos 10 minutos; si llega a la calle, vuelve después de las 14:00. El kimchi lleva mucho ajo y pica de verdad: toma solo lo que vayas a comer, repetir es autoservicio. Reservan solo grupos de 30 o más en días de semana.",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 9,
@@ -652,7 +652,7 @@
      "tip": "Lleva el pasaporte real: una foto no sirve. La planta 2 tiene el mostrador GTF y la sala de servicio global, y también tramita recibos de otras tiendas GTF. No guardan equipaje: carga con tus bolsas.",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 16,
@@ -668,7 +668,7 @@
      "tip": "Sube una hora antes de que oscurezca y ves la ciudad de día y otra vez iluminada. Si la cola del teleférico es larga, subir caminando son unos 30 minutos. El billete del mirador es opcional: la vista de la terraza ya es la postal.",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 74,
@@ -684,7 +684,7 @@
      "tip": "El galmaegi-sal es el corte que en Seúl se asa cuando se quiere algo barato con sabor a carne de res; se hace en un minuto, así que pide de dos en dos raciones. El flan de huevo que lo acompaña es la razón por la que van los locales. Aceptan reservas.",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 15,
@@ -700,7 +700,7 @@
      "tip": "Las actuaciones son en el tramo cerrado al tráfico, no en la avenida. Los músicos venden sus propios CD: lleva algo de efectivo.",
      "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     },
     {
      "no": 70,
@@ -716,7 +716,7 @@
      "tip": "Una antigua vía de tren convertida en parque: camina hacia el norte desde Hongdae y los bares dejan paso a gente paseando perros y café a medianoche. La manera más tranquila de terminar el día sin coger otro tren.",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-07"
+     "verified": "2026-12-08"
     }
    ]
   }
