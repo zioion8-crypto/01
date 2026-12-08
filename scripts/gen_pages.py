@@ -477,6 +477,459 @@ STR_EXTRA = {
 }
 
 
+# ---------------------------------------------------------------------------
+# Holiday pages — "Seoul on Christmas Day: 12 places open"
+#
+# Input   hub/data/holiday-open.json: per spot and per holiday, the status its
+#         operator publishes ('open all year', holiday hours, an explicit closing
+#         list that leaves the date out, the palace rule, or an explicit closure).
+#         Dates and holiday kinds come from spot-closures.json 'holidays', so the
+#         page rolls to next year's date when that file does — the URL does not.
+# Output  /near/{city}/{city}-open-{christmas|new-years-day|seollal}/ in five
+#         languages and hub/data/holiday-pages.json, the index the hub reads.
+#
+# Nothing is inferred: a place with no published status is not on the page, and a
+# status that contradicts the operator's closing-day entry in spot-closures.json
+# drops the place rather than the fact. Hours, prices and tips stay in the pack.
+# ---------------------------------------------------------------------------
+MAX_OPEN = 12
+HOLIDAYS = os.path.join(HERE, "..", "hub", "data", "holiday-open.json")
+HOL_SLUG = {"christmas": "christmas", "newyear": "new-years-day", "seollal": "seollal"}
+# The kind a closure entry uses for each holiday (spot-closures.json 'hol').
+HOL_CLOSE_KIND = {"newyear": "newyear", "seollal": "lunar_day", "christmas": "xmas"}
+HPUB = {"en": "Public holidays", "ja": "祝日の営業", "tw": "國定假日",
+        "cn": "公休日", "es": "Festivos"}
+
+HCOPY = {
+    "en": dict(
+        h1="{c} on {hol} ({date}): {n} places open",
+        title="{c} on {hol}: {n} places open",
+        title_short="{c} · {hol}: {n} open",
+        desc="{n} places in {c} whose operator publishes them open on {hol}, {date}, checked {d} — and the ones closed that day.",
+        lead="Each place below is open that day on its operator's own word — the palace rule for the palaces, the operator's own notice for everything else. {closed_lead}",
+        closed_lead="{k} places in the same checked list publish {date} as a closed day; they are at the end.",
+        closed_lead_none="No place in the same checked list publishes {date} as a closed day.",
+        open_h="Open on {date}", closed_h="Closed on {date}",
+        why={"palace": "Palace rule: opens on public holidays",
+             "always": "Operator: open all year",
+             "holiday_hours": "Operator publishes holiday hours",
+             "not_closing_day": "Not one of its closing days",
+             "published": "Operator publishes it closed"},
+        src="Source", faqh="Quick answers",
+        q_open="What is open in {c} on {hol}?",
+        a_open="{names} — {n} places in all, each checked against its operator's page on {d}.",
+        q_palace="Are the palaces open on {hol}?",
+        a_palace="{palaces}. The palace rule opens them on a public holiday even when it lands on their weekly closing day.",
+        q_closed="What is closed in {c} on {date}?",
+        a_closed="{names}.",
+        a_closed_none="Nothing in this checked list publishes {date} as a closing day.",
+        others_hol="Other holidays in {c}",
+        others_city="{hol} in the other cities",
+        sources_h="What this page rests on",
+        period="Seollal runs {a} to {b}; the day itself is {day}.",
+        palace_seollal="At the last Seollal the palace office opened the four palaces and Jongmyo free for the five-day holiday (14–18 Feb 2026); the notice for this one is published closer to the date.",
+        shift="{place} would close on {wd}, which is a holiday: it opens that day and takes {next} as its closing day instead.",
+        back="All checked places in {c}",
+    ),
+    "ja": dict(
+        h1="{c}・{hol}（{date}）に開いている{n}か所",
+        title="{c}・{hol}に開いている{n}か所",
+        title_short="{c}・{hol}・{n}か所",
+        desc="{c}で{hol}（{date}）に開いていると運営者が公表している{n}か所を{d}に確認。当日休みの場所も併記。名称・住所・地図のみ。",
+        lead="以下はすべて、その日に開くと運営者自身が公表している場所です。王宮は宮殿ルール、それ以外は各運営者の告知に従います。{closed_lead}",
+        closed_lead="同じ確認済みリストのうち{k}か所が{date}を休みと公表しており、末尾に載せています。",
+        closed_lead_none="同じリストに{date}を休みとする場所はありません。",
+        open_h="{date}に開いている場所", closed_h="{date}に休みの場所",
+        why={"palace": "宮殿ルール：祝日は開館",
+             "always": "年中無休（運営者）",
+             "holiday_hours": "祝日も通常営業（運営者）",
+             "not_closing_day": "休館日に該当せず",
+             "published": "運営者が休みと公表"},
+        src="出典", faqh="よくある質問",
+        q_open="{c}の{hol}に開いているのは？",
+        a_open="{names}など{n}か所。すべて{d}に運営者のページと照合済みです。",
+        q_palace="{hol}に王宮は開いていますか？",
+        a_palace="{palaces}。宮殿ルールにより、定休日と重なる祝日も開館します。",
+        q_closed="{c}で{date}に休みなのは？",
+        a_closed="{names}。",
+        a_closed_none="この確認済みリストに{date}を休みとする場所はありません。",
+        others_hol="{c}のほかの祝日",
+        others_city="ほかの都市の{hol}",
+        sources_h="このページの根拠",
+        period="旧正月の連休は{a}から{b}まで、当日は{day}です。",
+        palace_seollal="前回の旧正月（2026年）は、宮殿当局が4大宮と宗廟を5日間無料開放しました。今回の告知は近づいてから出ます。",
+        shift="{place}の定休日{wd}が祝日に重なるため、その日は開館し、代わりに{next}が休館日になります。",
+        back="{c}の確認済みスポット一覧",
+    ),
+    "tw": dict(
+        h1="{c}・{hol}（{date}）當天開放的{n}處",
+        title="{c}・{hol}當天開放{n}處",
+        title_short="{c}・{hol}・{n}處",
+        desc="{c}在{hol}（{date}）由業者公告照常開放的{n}處，已於{d}核對，並列出當天休息的地點。只列名稱、地址與地圖。",
+        lead="以下每一處都是業者自己公告當天開放：宮殿依宮殿規則開門，其餘依各業者的公告。{closed_lead}",
+        closed_lead="同一份已查證清單中有{k}處公告{date}休息，列在最後。",
+        closed_lead_none="同一份清單裡沒有地點把{date}列為休息日。",
+        open_h="{date}開放的地點", closed_h="{date}休息的地點",
+        why={"palace": "宮殿規則：國定假日開門",
+             "always": "業者：全年無休",
+             "holiday_hours": "業者公告假日營業",
+             "not_closing_day": "不在其休館日",
+             "published": "業者公告休息"},
+        src="來源", faqh="常見問題",
+        q_open="{c}在{hol}有什麼開放？",
+        a_open="{names}等{n}處，全部於{d}對照業者頁面查證。",
+        q_palace="{hol}宮殿有開嗎？",
+        a_palace="{palaces}。依宮殿規則，即使國定假日落在每週休館日也照常開放。",
+        q_closed="{c}在{date}哪裡休息？",
+        a_closed="{names}。",
+        a_closed_none="這份已查證清單裡，沒有地點把{date}列為休館日。",
+        others_hol="{c}的其他節日",
+        others_city="其他城市的{hol}",
+        sources_h="本頁依據",
+        period="舊正月連假為{a}至{b}，當天是{day}。",
+        palace_seollal="上一次舊正月（2026年）宮殿當局開放四大宮與宗廟五天免費參觀；這次的公告會在接近時發布。",
+        shift="{place}的每週休館日{wd}遇上假日，當天開放，改以{next}為休館日。",
+        back="{c}已查證景點一覽",
+    ),
+    "cn": dict(
+        h1="{c}・{hol}（{date}）当天开放的{n}个地点",
+        title="{c}・{hol}当天开放{n}个",
+        title_short="{c}・{hol}・{n}个",
+        desc="{c}在{hol}（{date}）由运营方公告照常开放的{n}个地点，已于{d}核实，并列出当天闭馆的地方。只列名称、地址和地图。",
+        lead="以下每个地点都是运营方自己公告当天开放：宫殿按宫殿规则开门，其余按各运营方的公告。{closed_lead}",
+        closed_lead="同一份已核实清单中有{k}个公告{date}闭馆，列在最后。",
+        closed_lead_none="同一份清单里没有地点把{date}列为闭馆日。",
+        open_h="{date}开放的地点", closed_h="{date}闭馆的地点",
+        why={"palace": "宫殿规则：公休日开门",
+             "always": "运营方：全年无休",
+             "holiday_hours": "运营方公告假日营业",
+             "not_closing_day": "不在其闭馆日",
+             "published": "运营方公告闭馆"},
+        src="来源", faqh="常见问题",
+        q_open="{c}在{hol}有哪些地方开放？",
+        a_open="{names}等{n}个，全部于{d}对照运营方页面核实。",
+        q_palace="{hol}宫殿开放吗？",
+        a_palace="{palaces}。按宫殿规则，即使公休日落在每周闭馆日也照常开放。",
+        q_closed="{c}在{date}哪里闭馆？",
+        a_closed="{names}。",
+        a_closed_none="这份已核实清单里，没有地点把{date}列为闭馆日。",
+        others_hol="{c}的其他节日",
+        others_city="其他城市的{hol}",
+        sources_h="本页依据",
+        period="旧正月连假为{a}至{b}，当天是{day}。",
+        palace_seollal="上一次旧正月（2026年）宫殿当局开放四大宫和宗庙五天免费参观；这次的公告会在临近时发布。",
+        shift="{place}的每周闭馆日{wd}遇上假日，当天开放，改以{next}为闭馆日。",
+        back="{c}已核实地点一览",
+    ),
+    "es": dict(
+        h1="{c} en {hol}: {n} lugares abiertos el {date}",
+        title="{c} en {hol}: {n} lugares abiertos",
+        title_short="{c} · {hol}: {n} abiertos",
+        desc="{n} lugares de {c} que su operador publica abiertos el {hol} ({date}), comprobados el {d}, y los que cierran ese día.",
+        lead="Cada lugar de la lista está abierto ese día según su propio operador: la regla palaciega para los palacios y el aviso del operador para el resto. {closed_lead}",
+        closed_lead="{k} lugares de la misma lista publican el {date} como cierre; están al final.",
+        closed_lead_none="Ningún lugar de la misma lista publica el {date} como cierre.",
+        open_h="Abierto el {date}", closed_h="Cerrado el {date}",
+        why={"palace": "Regla palaciega: abre en festivo",
+             "always": "Operador: abre todo el año",
+             "holiday_hours": "Operador publica horario de festivo",
+             "not_closing_day": "No es día de cierre",
+             "published": "El operador lo publica cerrado"},
+        src="Fuente", faqh="Respuestas rápidas",
+        q_open="¿Qué abre en {c} el {hol}?",
+        a_open="{names}: {n} lugares, cada uno comprobado con su operador el {d}.",
+        q_palace="¿Abren los palacios el {hol}?",
+        a_palace="{palaces}. La regla palaciega los abre en festivo aunque caiga en su día de cierre semanal.",
+        q_closed="¿Qué cierra en {c} el {date}?",
+        a_closed="{names}.",
+        a_closed_none="Ningún lugar de esta lista publica el {date} como día de cierre.",
+        others_hol="Otros festivos en {c}",
+        others_city="{hol} en las otras ciudades",
+        sources_h="En qué se basa esta página",
+        period="Seollal va del {a} al {b}; el día propio es el {day}.",
+        palace_seollal="En el Seollal de 2026 la oficina de palacios abrió gratis los cuatro palacios y Jongmyo durante los cinco días de fiesta; el aviso de este año se publica más cerca de la fecha.",
+        shift="{place} cerraría el {wd}, que es festivo: abre ese día y pasa su cierre al {next}.",
+        back="Todos los lugares comprobados de {c}",
+    ),
+}
+HOLNAME = {  # fallback names when the holidays file carries none in that language
+    "en": {"christmas": "Christmas Day", "newyear": "New Year's Day", "seollal": "Seollal"},
+    "ja": {"christmas": "クリスマス", "newyear": "元日", "seollal": "旧正月"},
+    "tw": {"christmas": "聖誕節", "newyear": "元旦", "seollal": "舊正月"},
+    "cn": {"christmas": "圣诞节", "newyear": "元旦", "seollal": "旧正月"},
+    "es": {"christmas": "Navidad", "newyear": "Año Nuevo", "seollal": "Seollal"},
+}
+
+
+def holiday_windows(clos, order):
+    """{key: {day, first, last, names}} from the holiday list spot-closures.json holds."""
+    hs = clos.get("holidays") or []
+    kinds = (clos.get("holidayKinds") or {})
+    out = {}
+    for key in order:
+        ks = kinds.get(key) or {"christmas": ["xmas"], "newyear": ["newyear"],
+                                 "seollal": ["lunar", "lunar_day", "lunar_sub"]}[key]
+        hits = [h for h in hs if h.get("kind") in ks]
+        if not hits:
+            continue
+        dates = sorted(datetime.date.fromisoformat(h["date"]) for h in hits)
+        single = next((h for h in hits if h.get("kind") == (kinds.get("singleDay") or {}).get(key)), None)
+        if single is None:
+            single = next((h for h in hits if h.get("kind") == {
+                "christmas": "xmas", "newyear": "newyear", "seollal": "lunar_day"}[key]), hits[0])
+        out[key] = {"day": datetime.date.fromisoformat(single["date"]),
+                    "first": dates[0], "last": dates[-1],
+                    "names": single.get("n") or {}}
+    return out
+
+
+def holiday_defs(data, clos, hopen):
+    """{path: params} for every city x holiday that has MIN_SPOTS published-open places.
+
+    A status that contradicts the operator's own closing-day entry (a weekly day
+    that closes without the palace shift, or a listed holiday closure) drops the
+    place from the page and is reported, so the page never argues with the data.
+    """
+    by_no = {s["no"]: s for s in data["spots"]}
+    entries = hopen.get("spots") or {}
+    meta = hopen.get("meta") or {}
+    order = [k for k in (meta.get("order") or ["christmas", "newyear", "seollal"])]
+    wins = holiday_windows(clos, order)
+    close_entries = clos.get("spots") or {}
+    out, skipped = {}, []
+    for key in order:
+        win = wins.get(key)
+        if not win:
+            continue
+        wd = (win["day"].weekday() + 1) % 7
+        per_city = defaultdict(lambda: {"open": [], "closed": []})
+        for no_s, e in entries.items():
+            try:
+                no = int(no_s)
+            except ValueError:
+                continue
+            st = (e.get("h") or {}).get(key)
+            s = by_no.get(no)
+            if not st or s is None:
+                continue
+            ce = close_entries.get(str(no)) or {}
+            weekly = wd in (ce.get("w") or [])
+            holiday_closed = HOL_CLOSE_KIND.get(key) in (ce.get("hol") or [])
+            if st["st"] == "open" and ((weekly and not ce.get("shift")) or holiday_closed):
+                skipped.append({"no": no, "holiday": key,
+                                "why": "holiday-open.json says open, spot-closures.json says closed"})
+                continue
+            if st["st"] == "closed" and not (weekly or holiday_closed):
+                skipped.append({"no": no, "holiday": key,
+                                "why": "says closed but no closing entry backs it"})
+                continue
+            bucket = "open" if st["st"] == "open" else "closed"
+            per_city[s["city"]][bucket].append((e.get("rank", 99), s, st, e))
+        for city, lists in per_city.items():
+            opens = sorted(lists["open"], key=lambda t: (t[0], t[1]["no"]))[:MAX_OPEN]
+            closeds = sorted(lists["closed"], key=lambda t: (t[0], t[1]["no"]))
+            if len(opens) < MIN_SPOTS:
+                skipped.append({"city": city, "holiday": key,
+                                "why": "only %d published-open places" % len(opens)})
+                continue
+            path = "/near/%s/%s-open-%s/" % (slug(city), slug(city), HOL_SLUG[key])
+            out[path] = dict(key=key, city=city, win=win, wd=wd, opens=opens, closeds=closeds)
+    return out, skipped, wins
+
+
+def short_src(name):
+    """'Visit Seoul — Gwangjang Market (updated 2026-11-20)' -> 'Visit Seoul'."""
+    return re.split(r"\s+—\s+|\s+\(", name, 1)[0].strip()
+
+
+def holiday_page(lang, path, p, data, clos, all_hol, hopen):
+    c = HCOPY[lang]
+    key, city = p["key"], p["city"]
+    win = p["win"]
+    d = data["meta"].get("verifiedDate", "")
+    n, k = len(p["opens"]), len(p["closeds"])
+    date, datewd = fmt_date(lang, win["day"]), fmt_dateday(lang, win["day"])
+    hol = hol_name(lang, p)
+    fill = dict(c=CITY[lang][city], hol=hol, date=date, datewd=datewd, n=n, k=k, d=d)
+    url = BASE[lang] + path
+    t_full = c["title"].format(**fill)
+    t_short = c["title_short"].format(**fill)
+    title = fit_title([t_full + "｜" + BRAND[lang], t_full,
+                       t_short + "｜" + BRAND[lang], t_short])
+    desc = c["desc"].format(**fill)
+    lead = c["lead"].format(closed_lead=(c["closed_lead"] if k else c["closed_lead_none"]).format(**fill))
+
+    def src_of(e):
+        return ((hopen.get("meta") or {}).get("sources") or {}).get(e.get("src"), {}).get("name") or e.get("src")
+
+    data_sources = (hopen.get("meta") or {}).get("sources") or {}
+
+    def item(s, st, e, is_closed=False):
+        nm = s.get(NAMEKEY[lang]) or s["en"]
+        srckey = e.get("src")
+        src = data_sources.get(srckey) or {}
+        why = c["why"][st.get("why", "published")]
+        src_url = src.get("url") or ""
+        src_name = short_src(src.get("name") or srckey or "")
+        link = ('<a href="%s" rel="nofollow noopener">%s</a>' % (E(src_url), E(src_name))
+                if src_url else E(src_name))
+        return ('<li%s><h2>%s</h2><p class="ad">%s</p>'
+                '<p class="why">%s</p>'
+                '<p class="mt"><a href="%s" rel="nofollow noopener">%s</a> · %s · %s %s</p></li>'
+                % (' class="off"' if is_closed else "", E(nm),
+                   E(s.get(ADDRKEY[lang]) or s["addr"]), E(why),
+                   E(s[MAPKEY[lang]]), E(STR[lang]["map"]), link,
+                   E(STR[lang]["checked"]), E(src.get("checked") or d)))
+
+    opens_html = "".join(item(s, st, e) for _r, s, st, e in p["opens"])
+    closed_html = "".join(item(s, st, e, True) for _r, s, st, e in p["closeds"])
+
+    palaces = [(s.get(NAMEKEY[lang]) or s["en"]) for _r, s, st, _e in p["opens"]
+               if st.get("why") == "palace"]
+
+    # facts that belong to this holiday only
+    notes = []
+    if key == "seollal":
+        notes.append(c["period"].format(a=fmt_date(lang, win["first"]),
+                                        b=fmt_date(lang, win["last"]),
+                                        day=datewd))
+        for _r, s, st, e in p["opens"]:
+            ce = (clos.get("spots") or {}).get(str(s["no"])) or {}
+            if not ce.get("shift"):
+                continue
+            pw = (ce.get("w") or [None])[0]
+            for hd, nxt, hn in holiday_bends(clos, pw, lang):
+                if not (win["first"] <= hd <= win["last"]):
+                    continue
+                notes.append(c["shift"].format(place=(s.get(NAMEKEY[lang]) or s["en"]),
+                                                wd=DAY[lang][pw], next=fmt_dateday(lang, nxt)))
+        if palaces:
+            notes.append(c["palace_seollal"])
+    notes_html = "".join('<p class="rule">%s</p>' % E(x) for x in notes)
+
+    # FAQ: what opens, the palace rule where palaces are on the page, what closes
+    names_open = ("、" if lang in ("ja", "tw", "cn") else ", ").join(
+        (s.get(NAMEKEY[lang]) or s["en"]) for _r, s, _st, _e in p["opens"][:4])
+    names_closed = ("、" if lang in ("ja", "tw", "cn") else ", ").join(
+        (s.get(NAMEKEY[lang]) or s["en"]) for _r, s, _st, _e in p["closeds"][:5])
+    faqs = [(c["q_open"].format(**fill), c["a_open"].format(names=names_open, **fill))]
+    if palaces:
+        faqs.append((c["q_palace"].format(**fill),
+                     c["a_palace"].format(palaces=("、" if lang in ("ja", "tw", "cn") else ", ").join(palaces), **fill)))
+    faqs.append((c["q_closed"].format(**fill),
+                 c["a_closed"].format(names=names_closed, **fill) if k
+                 else c["a_closed_none"].format(**fill)))
+    faq_html = "".join('<p class="q">%s</p><p class="a">%s</p>' % (E(q), E(a)) for q, a in faqs)
+
+    # sources actually used on this page, once each
+    used = []
+    for _r, _s, _st, e in p["opens"] + p["closeds"]:
+        if e.get("src") and e["src"] not in [u for u, _x in used]:
+            used.append((e["src"], data_sources.get(e["src"]) or {}))
+    srcs_html = "".join('<li><a href="%s" rel="nofollow noopener">%s</a> — %s</li>'
+                        % (E(x.get("url") or ""), E(x.get("name") or u),
+                           E(x.get("checked") or d))
+                        for u, x in used)
+
+    nav = []
+    for ap, q in sorted(all_hol.items()):
+        if ap == path:
+            continue
+        if q["city"] == city:
+            nav.append((BASE[lang] + ap, "%s · %s" % (hol_name(lang, q), len(q["opens"]))))
+    city_nav = [(BASE[lang] + ap, hol_name(lang, q) + " · " + CITY[lang][q["city"]])
+                for ap, q in sorted(all_hol.items())
+                if ap != path and q["city"] != city and q["key"] == key]
+    sib = '<nav class="sib">'
+    if nav:
+        sib += '<p>%s</p><p>%s</p>' % (E(c["others_hol"].format(c=CITY[lang][city])),
+                                       " · ".join('<a href="%s">%s</a>' % (E(u), E(t)) for u, t in nav))
+    if city_nav:
+        sib += '<p>%s</p><p>%s</p>' % (E(c["others_city"].format(hol=hol)),
+                                       " · ".join('<a href="%s">%s</a>' % (E(u), E(t)) for u, t in city_nav))
+    sib += '<p><a href="%s">%s</a></p><p><a href="%s">%s</a></p></nav>' % (
+        E(HUB[lang]), E(c["back"].format(c=CITY[lang][city])), E(HUB[lang]), E(STR_EXTRA[lang]["near"]))
+
+    alts_line = "".join('<link rel="alternate" hreflang="%s" href="%s%s">'
+                        % (HREFLANG[l], BASE[l], path) for l in LANGS)
+    alts_line += '<link rel="alternate" hreflang="x-default" href="%s%s">' % (BASE["en"], path)
+    og = ('<meta property="og:type" content="article">'
+          '<meta property="og:title" content="%s">'
+          '<meta property="og:description" content="%s">'
+          '<meta property="og:url" content="%s">'
+          '<meta property="og:site_name" content="%s">'
+          % (E(title), E(desc), E(url), E(BRAND[lang])))
+
+    ld = ""
+    if lang != "cn":  # a mainland browser must not parse a single script
+        ld = ('<script type="application/ld+json">%s</script>' % json.dumps({
+            "@context": "https://schema.org",
+            "@graph": [
+                {"@type": "BreadcrumbList", "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": BRAND[lang], "item": HOME[lang]},
+                    {"@type": "ListItem", "position": 2, "name": STR_EXTRA[lang]["near"], "item": HUB[lang]},
+                    {"@type": "ListItem", "position": 3, "name": c["h1"].format(**fill), "item": url}]},
+                {"@type": "ItemList", "name": c["open_h"].format(**fill), "url": url,
+                 "dateModified": d, "numberOfItems": n,
+                 "itemListElement": [
+                     {"@type": "ListItem", "position": i + 1,
+                      "item": {"@type": "Place",
+                               "name": s.get(NAMEKEY[lang]) or s["en"],
+                               "address": s.get(ADDRKEY[lang]) or s["addr"],
+                               "geo": {"@type": "GeoCoordinates",
+                                       "latitude": s["lat"], "longitude": s["lng"]}}}
+                     for i, (_r, s, _st, _e) in enumerate(p["opens"])]},
+                {"@type": "FAQPage", "mainEntity": [
+                    {"@type": "Question", "name": q,
+                     "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
+            ]}, ensure_ascii=False))
+
+    css = CSS_BASE + ('.rule{background:#fff;border:1px solid #e5ded3;border-radius:10px;padding:10px 12px;'
+                      'font-size:.92rem;margin:10px 0}.sec{font-size:1.1rem;margin:22px 0 6px}'
+                      '.faq .q{margin:10px 0 0;font-weight:700}.faq .a{margin:2px 0 0;color:#5c5348;'
+                      'font-size:.95rem}.why{margin:4px 0 0;font-size:.88rem;color:#3f6b55;font-weight:600}'
+                      'li.off .why{color:#a9512c}.srcs{font-size:.85rem;color:#5c5348;margin:6px 0 0}'
+                      '.srcs li{border:0;padding:3px 0}')
+    return """<!doctype html><html lang="%s"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf7f2">
+<title>%s</title>
+<meta name="description" content="%s">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="%s">%s
+%s%s
+<style>%s</style>
+</head><body><p class="crumb"><a href="%s">%s</a> › <a href="%s">%s</a></p>
+<h1>%s</h1><p class="lead">%s</p>
+%s
+<a class="cta" href="%s">%s</a>
+<h2 class="sec">%s</h2><ul>%s</ul>
+%s
+<h2 class="sec">%s</h2><div class="faq">%s</div>
+%s
+<h2 class="sec">%s</h2><ul class="srcs">%s</ul>
+<a class="cta" href="%s">%s</a>
+<p class="pack"><a href="%s">%s</a></p></body></html>""" % (
+        HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, css,
+        E(HOME[lang]), E(BRAND[lang]), E(HUB[lang]), E(STR_EXTRA[lang]["near"]),
+        E(c["h1"].format(**fill)), E(lead), notes_html,
+        E(HUB[lang]), E(STR[lang]["cta"]),
+        E(c["open_h"].format(**fill)), opens_html,
+        ('<h2 class="sec">%s</h2><ul>%s</ul>' % (E(c["closed_h"].format(**fill)), closed_html)) if k else "",
+        E(c["faqh"]), faq_html, sib,
+        E(c["sources_h"]), srcs_html,
+        E(HUB[lang]), E(STR[lang]["cta2"]), E(PACK[lang]), E(STR[lang]["pack"]))
+
+
+def hol_name(lang, q):
+    """The holiday's own name in this language — Seollal keeps one spelling everywhere."""
+    if q["key"] == "seollal":
+        return HOLNAME[lang]["seollal"]
+    key = "zh" if lang == "tw" else lang
+    return (q["win"]["names"].get(key) or q["win"]["names"].get("en")
+            or HOLNAME[lang][q["key"]])
+
+
 def haversine(lat1, lng1, lat2, lng2):
     r = 6371.0
     p1, p2 = math.radians(lat1), math.radians(lat2)
@@ -776,7 +1229,7 @@ def closure_page(lang, path, p, alts, data, all_closure):
         E(HUB[lang]), E(t["cta2"]), E(PACK[lang]), E(t["pack"]))
 
 
-def page(lang, path, spots, data, kinds, siblings, closed=None):
+def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None):
     n = len(spots)
     d = data["meta"].get("verifiedDate", "")
     t = STR[lang]
@@ -842,6 +1295,10 @@ def page(lang, path, spots, data, kinds, siblings, closed=None):
             sib += '<p>%s</p><p>%s</p>' % (
                 E(STR_EXTRA[lang]["closedq"]),
                 " · ".join('<a href="%s">%s</a>' % (E(u), E(lbl)) for u, lbl in closed))
+        if hol:
+            sib += '<p>%s</p><p>%s</p>' % (
+                E(HPUB[lang]),
+                " · ".join('<a href="%s">%s</a>' % (E(u), E(lbl)) for u, lbl in hol))
         sib += "</nav>"
 
     og = ('<meta property="og:type" content="article">'
@@ -927,6 +1384,9 @@ def main():
     close_defs, close_skipped = closure_defs(data, clos)
     for path, (params, alts) in close_defs.items():
         defs[path] = ("closure", params, alts)
+    # Holiday pages: "Seoul on Christmas Day — the places the operator publishes open".
+    hopen = json.load(open(HOLIDAYS, encoding="utf-8")) if os.path.exists(HOLIDAYS) else {}
+    hol_defs, hol_skipped, hol_wins = holiday_defs(data, clos, hopen)
     # An area page that holds a closing-day place links to its page, and the page
     # links back to the area list, so neither is a dead end.
     close_by_grp = defaultdict(list)
@@ -955,8 +1415,31 @@ def main():
                 close_links = [(BASE[lang] + cp, "%s · %s" % (close_defs[cp][0]["names"][lang],
                                                               DAY[lang][close_defs[cp][0]["wd"]]))
                                for cp in sorted(close_by_grp.get((params.get("c"), params.get("g")), []))]
+                hol_links = [(BASE[lang] + hp, "%s · %s" % (hol_name(lang, hq), len(hq["opens"])))
+                             for hp, hq in sorted(hol_defs.items()) if hq["city"] == params.get("c")]
                 html_out = page(lang, path, L, data, dict(kind=kind, params=params), sibs,
-                                closed=close_links)
+                                closed=close_links, hol=hol_links)
+            per_lang[lang] += 1
+            urls.append((BASE[lang] + path, [(HREFLANG[l], BASE[l] + path) for l in LANGS]
+                         + [("x-default", BASE["en"] + path)]))
+            if a.dry_run:
+                written.append(rel)
+                continue
+            os.makedirs(os.path.dirname(fp), exist_ok=True)
+            old = open(fp, encoding="utf-8").read() if os.path.exists(fp) else None
+            if old != html_out:
+                open(fp, "w", encoding="utf-8").write(html_out)
+                written.append(rel)
+
+    # Holiday pages get their own pass: they list places rather than alternatives,
+    # so they do not share the area loop's sibling and count bookkeeping.
+    for path in sorted(hol_defs):
+        q = hol_defs[path]
+        for lang in LANGS:
+            fp = os.path.join(out_root, LANGDIR[lang], path.strip("/"), "index.html")
+            rel = os.path.relpath(fp, out_root).replace(os.sep, "/")
+            produced.add(rel)
+            html_out = holiday_page(lang, path, q, data, clos, hol_defs, hopen)
             per_lang[lang] += 1
             urls.append((BASE[lang] + path, [(HREFLANG[l], BASE[l] + path) for l in LANGS]
                          + [("x-default", BASE["en"] + path)]))
@@ -995,6 +1478,11 @@ def main():
            "by_kind": {k: sum(1 for v in defs.values() if v[0] == k)
                        for k in ("area", "areacat", "rain", "night", "closure")},
            "closure_pages": len(close_defs), "closure_skipped": close_skipped,
+           "holiday_pages": len(hol_defs), "holiday_skipped": hol_skipped,
+           "holiday_dates": {"%s" % k: {"day": v["day"].isoformat(),
+                                         "first": v["first"].isoformat(),
+                                         "last": v["last"].isoformat()}
+                             for k, v in sorted(hol_wins.items())},
            "by_lang": per_lang,
            "written": len(written), "removed": removed,
            "sitemap_pseo_urls": len(main_urls), "cn_sitemap_urls": len(cn_urls)}
@@ -1021,6 +1509,18 @@ def main():
         os.makedirs(os.path.dirname(idx_path), exist_ok=True)
         if not os.path.exists(idx_path) or open(idx_path, encoding="utf-8").read() != idx_out:
             open(idx_path, "w", encoding="utf-8").write(idx_out)
+        # The same index for the holiday pages, read by build_nearby_links.py.
+        hidx = {"verifiedDate": data["meta"].get("verifiedDate"),
+                "pages": [{"path": path, "city": q["city"], "holiday": q["key"],
+                           "date": q["win"]["day"].isoformat(),
+                           "open_count": len(q["opens"]), "closed_count": len(q["closeds"]),
+                           "label": {l: "%s · %s" % (hol_name(l, q), q["win"]["day"].isoformat())
+                                     for l in LANGS}}
+                          for path, q in sorted(hol_defs.items())]}
+        hidx_path = os.path.join(out_root, "hub", "data", "holiday-pages.json")
+        hidx_out = json.dumps(hidx, ensure_ascii=False, indent=1) + "\n"
+        if not os.path.exists(hidx_path) or open(hidx_path, encoding="utf-8").read() != hidx_out:
+            open(hidx_path, "w", encoding="utf-8").write(hidx_out)
     print(json.dumps(rep, ensure_ascii=False))
     return 0
 

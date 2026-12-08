@@ -1,47 +1,198 @@
 {
-  "meta": {
-    "asOf": "2026-12-07",
-    "title": "Closing days the operator publishes — the input to the /hub/nearby/ date filter",
-    "rule": "Only a day the operator itself writes down goes in this file. A place with no entry keeps its hours in the pack, and the card says nothing rather than guessing. 'w' is the weekday the place closes (0 Sunday … 6 Saturday), 'nth' narrows that to the 1st/3rd/5th weekday of the month, 'hol' lists the holidays it closes on ('ph' = any public holiday), 'shift' follows the palace rule: when the closing day falls on a public holiday the palace opens and the next non-holiday becomes the closing day.",
-    "sources": {
-      "palaces": "Royal Palaces and Tombs Center (royal.khs.go.kr), viewing hours, checked 2026-12-07",
-      "leeum": "Leeum Museum of Art, visit page (leeumhoam.org), checked 2026-12-07",
-      "mmca": "MMCA Seoul, viewing information (mmca.go.kr), checked 2026-12-07",
-      "nmok": "National Museum of Korea closure notice carried in spots.json #66, checked 2026-12-06",
-      "manjanggul": "Jeju Special Self-Governing Province, World Heritage Division (jeju.go.kr), checked 2026-12-07",
-      "jagalchi": "Busan Facilities Corporation / Visit Busan market detail, checked 2026-12-07",
-      "namdaemun": "Visit Seoul market page (updated 2026-11-20), carried on the day-1 route",
-      "kyoja": "Visit Seoul listing (updated 2026-04-30), carried on the day-1 route",
-      "holidays": "Public holidays: 관공서의 공휴일에 관한 규정 (Presidential Decree 36290) and the 2027 calendar released by the Korea AeroSpace Administration, 2026-06-29"
-    },
-    "holidayWindow": "2026-12-07 ~ 2027-03-07 (the range the date picker offers)"
+ "meta": {
+  "asOf": "2026-12-07",
+  "title": "Closing days the operator publishes — the input to the /hub/nearby/ date filter",
+  "rule": "Only a day the operator itself writes down goes in this file. A place with no entry keeps its hours in the pack, and the card says nothing rather than guessing. 'w' is the weekday the place closes (0 Sunday … 6 Saturday), 'nth' narrows that to the 1st/3rd/5th weekday of the month, 'hol' lists the holidays it closes on ('ph' = any public holiday), 'shift' follows the palace rule: when the closing day falls on a public holiday the palace opens and the next non-holiday becomes the closing day.",
+  "sources": {
+   "palaces": "Royal Palaces and Tombs Center (royal.khs.go.kr), viewing hours, checked 2026-12-07",
+   "leeum": "Leeum Museum of Art, visit page (leeumhoam.org), checked 2026-12-07",
+   "mmca": "MMCA Seoul, viewing information (mmca.go.kr), checked 2026-12-07",
+   "nmok": "National Museum of Korea closure notice carried in spots.json #66, checked 2026-12-06",
+   "manjanggul": "Jeju Special Self-Governing Province, World Heritage Division (jeju.go.kr), checked 2026-12-07",
+   "jagalchi": "Busan Facilities Corporation / Visit Busan market detail, checked 2026-12-07",
+   "namdaemun": "Visit Seoul market page (updated 2026-11-20), carried on the day-1 route",
+   "kyoja": "Visit Seoul listing (updated 2026-04-30), carried on the day-1 route",
+   "holidays": "Public holidays: 관공서의 공휴일에 관한 규정 (Presidential Decree 36290) and the 2027 calendar released by the Korea AeroSpace Administration, 2026-06-29",
+   "ddp": "Dongdaemun Design Plaza operating information (ddp.or.kr), checked 2026-12-09",
+   "kyobo": "Visit Seoul listing (updated 2026-10-31) and store.kyobobook.co.kr, checked 2026-12-09"
   },
-  "holidays": [
-    { "date": "2026-12-25", "kind": "xmas",
-      "n": { "en": "Christmas Day", "ja": "クリスマス", "zh": "聖誕節", "cn": "圣诞节", "es": "Navidad" } },
-    { "date": "2027-01-01", "kind": "newyear",
-      "n": { "en": "New Year's Day", "ja": "元日", "zh": "元旦", "cn": "元旦", "es": "Año Nuevo" } },
-    { "date": "2027-02-06", "kind": "lunar",
-      "n": { "en": "Seollal holiday", "ja": "旧正月の連休", "zh": "舊正月連假", "cn": "旧正连假", "es": "vacaciones de Seollal" } },
-    { "date": "2027-02-07", "kind": "lunar_day",
-      "n": { "en": "Seollal (Lunar New Year)", "ja": "旧正月", "zh": "舊正月", "cn": "旧正", "es": "Seollal (Año Nuevo lunar)" } },
-    { "date": "2027-02-08", "kind": "lunar",
-      "n": { "en": "Seollal holiday", "ja": "旧正月の連休", "zh": "舊正月連假", "cn": "旧正连假", "es": "vacaciones de Seollal" } },
-    { "date": "2027-02-09", "kind": "lunar_sub",
-      "n": { "en": "Seollal substitute holiday", "ja": "旧正月の振替休日", "zh": "舊正月補假", "cn": "旧正补假", "es": "festivo sustitutorio de Seollal" } },
-    { "date": "2027-03-01", "kind": "indep",
-      "n": { "en": "Independence Movement Day", "ja": "三・一節", "zh": "三一節", "cn": "三一节", "es": "Día del Movimiento por la Independencia" } }
-  ],
-  "spots": {
-    "4": { "hol": ["lunar_day", "chuseok_day"], "src": "kyoja" },
-    "10": { "w": [0], "src": "namdaemun" },
-    "14": { "w": [2], "shift": true, "src": "palaces" },
-    "22": { "w": [2], "nth": [1, 3, 5], "src": "jagalchi" },
-    "61": { "w": [1], "shift": true, "src": "palaces" },
-    "66": { "hol": ["newyear", "lunar_day", "chuseok_day"], "src": "nmok" },
-    "67": { "w": [2], "shift": true, "src": "palaces" },
-    "78": { "w": [1], "hol": ["newyear", "lunar_day", "chuseok_day"], "src": "leeum" },
-    "81": { "hol": ["newyear", "lunar_day", "chuseok_day"], "src": "mmca" },
-    "96": { "w": [3], "nth": [1], "src": "manjanggul" }
+  "holidayWindow": "2026-12-07 ~ 2027-03-07 (the range the date picker offers)"
+ },
+ "holidays": [
+  {
+   "date": "2026-12-25",
+   "kind": "xmas",
+   "n": {
+    "en": "Christmas Day",
+    "ja": "クリスマス",
+    "zh": "聖誕節",
+    "cn": "圣诞节",
+    "es": "Navidad"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "newyear",
+   "n": {
+    "en": "New Year's Day",
+    "ja": "元日",
+    "zh": "元旦",
+    "cn": "元旦",
+    "es": "Año Nuevo"
+   }
+  },
+  {
+   "date": "2027-02-06",
+   "kind": "lunar",
+   "n": {
+    "en": "Seollal holiday",
+    "ja": "旧正月の連休",
+    "zh": "舊正月連假",
+    "cn": "旧正连假",
+    "es": "vacaciones de Seollal"
+   }
+  },
+  {
+   "date": "2027-02-07",
+   "kind": "lunar_day",
+   "n": {
+    "en": "Seollal (Lunar New Year)",
+    "ja": "旧正月",
+    "zh": "舊正月",
+    "cn": "旧正",
+    "es": "Seollal (Año Nuevo lunar)"
+   }
+  },
+  {
+   "date": "2027-02-08",
+   "kind": "lunar",
+   "n": {
+    "en": "Seollal holiday",
+    "ja": "旧正月の連休",
+    "zh": "舊正月連假",
+    "cn": "旧正连假",
+    "es": "vacaciones de Seollal"
+   }
+  },
+  {
+   "date": "2027-02-09",
+   "kind": "lunar_sub",
+   "n": {
+    "en": "Seollal substitute holiday",
+    "ja": "旧正月の振替休日",
+    "zh": "舊正月補假",
+    "cn": "旧正补假",
+    "es": "festivo sustitutorio de Seollal"
+   }
+  },
+  {
+   "date": "2027-03-01",
+   "kind": "indep",
+   "n": {
+    "en": "Independence Movement Day",
+    "ja": "三・一節",
+    "zh": "三一節",
+    "cn": "三一节",
+    "es": "Día del Movimiento por la Independencia"
+   }
   }
+ ],
+ "spots": {
+  "4": {
+   "hol": [
+    "lunar_day",
+    "chuseok_day"
+   ],
+   "src": "kyoja"
+  },
+  "10": {
+   "w": [
+    0
+   ],
+   "src": "namdaemun"
+  },
+  "13": {
+   "hol": [
+    "newyear",
+    "lunar_day",
+    "chuseok_day"
+   ],
+   "src": "ddp"
+  },
+  "14": {
+   "w": [
+    2
+   ],
+   "shift": true,
+   "src": "palaces"
+  },
+  "22": {
+   "w": [
+    2
+   ],
+   "nth": [
+    1,
+    3,
+    5
+   ],
+   "src": "jagalchi"
+  },
+  "60": {
+   "hol": [
+    "lunar_day",
+    "chuseok_day"
+   ],
+   "src": "kyobo"
+  },
+  "61": {
+   "w": [
+    1
+   ],
+   "shift": true,
+   "src": "palaces"
+  },
+  "66": {
+   "hol": [
+    "newyear",
+    "lunar_day",
+    "chuseok_day"
+   ],
+   "src": "nmok"
+  },
+  "67": {
+   "w": [
+    2
+   ],
+   "shift": true,
+   "src": "palaces"
+  },
+  "78": {
+   "w": [
+    1
+   ],
+   "hol": [
+    "newyear",
+    "lunar_day",
+    "chuseok_day"
+   ],
+   "src": "leeum"
+  },
+  "81": {
+   "hol": [
+    "newyear",
+    "lunar_day",
+    "chuseok_day"
+   ],
+   "src": "mmca"
+  },
+  "96": {
+   "w": [
+    3
+   ],
+   "nth": [
+    1
+   ],
+   "src": "manjanggul"
+  }
+ }
 }

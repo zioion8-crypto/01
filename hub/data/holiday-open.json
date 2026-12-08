@@ -1,0 +1,240 @@
+{
+ "meta": {
+  "asOf": "2026-12-09",
+  "title": "Holiday opening status the operator publishes — the input to the /near/ holiday pages",
+  "rule": "A place appears on a holiday page only when its operator publishes the status: 'open all year', published holiday hours, an explicit closing-day list that does not include the date, or the palace rule (a closing day that falls on a public holiday opens, and the first non-holiday after it closes instead). Holiday dates and kinds come from spot-closures.json 'holidays'; a place with no entry here is on no holiday page and is never called open or closed. Hours and prices are not reproduced — those stay in the paid Map Pack.",
+  "order": ["christmas", "newyear", "seollal"],
+  "kinds": {
+   "christmas": ["xmas"],
+   "newyear": ["newyear"],
+   "seollal": ["lunar", "lunar_day", "lunar_sub"]
+  },
+  "singleDay": {
+   "christmas": "xmas",
+   "newyear": "newyear",
+   "seollal": "lunar_day"
+  },
+  "sources": {
+   "palaces": {
+    "name": "Royal Palaces and Tombs Center (royal.khs.go.kr)",
+    "url": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do/",
+    "checked": "2026-12-09",
+    "say": "Weekly closing day: Monday for Changdeokgung, Deoksugung, Changgyeonggung, the royal tombs and Sungnyemun; Tuesday for Gyeongbokgung, Jongmyo and Chilgung. Where a closing day falls on a public or substitute holiday the palace opens, and the first non-holiday after it becomes the closing day."
+   },
+   "palace_seollal": {
+    "name": "Royal Palaces and Tombs Center notice, 2026-01-20",
+    "url": "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?id=20260120071501326594",
+    "checked": "2026-12-09",
+    "say": "Seollal 2026: the four palaces, Jongmyo, the Sejong sites and the royal tombs opened free for the five-day holiday (14–18 Feb 2026) and took 19 Feb as the joint closing day. The same notice is published for each year's Seollal."
+   },
+   "gwangjang": {
+    "name": "Visit Seoul — Gwangjang Market (updated 2026-11-20)",
+    "url": "https://korean.visitseoul.net/shopping-list/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5/KOP000286",
+    "checked": "2026-12-09",
+    "say": "Closed Sundays; the food alley (먹자골목) is open all year, 09:00–23:00."
+   },
+   "namdaemun": {
+    "name": "Visit Seoul — Namdaemun Market (updated 2026-11-20)",
+    "url": "https://korean.visitseoul.net/shopping/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5/KOP000085",
+    "checked": "2026-12-09",
+    "say": "Closed Sundays (Monday–Saturday only); outward-facing shops may trade on their own on the official site's notice."
+   },
+   "starfield": {
+    "name": "Visit Seoul — Starfield Library (updated 2026-09-21); starfield.co.kr",
+    "url": "https://korean.visitseoul.net/attractions/%EB%B3%84%EB%A7%88%EB%8B%B9-%EB%8F%84%EC%84%9C%EA%B4%80/KOP026558",
+    "checked": "2026-12-09",
+    "say": "No closing day: open all year, free entry."
+   },
+   "nseoultower": {
+    "name": "N Seoul Tower — FAQ (nseoultower.co.kr); namsancablecar.com",
+    "url": "https://www.nseoultower.co.kr/global/customer/faq.asp?sch_type=01",
+    "checked": "2026-12-09",
+    "say": "Open 365 days a year, holidays included; the Namsan cable car runs 365 days a year."
+   },
+   "seoulsky": {
+    "name": "Visit Seoul — Seoul Sky (updated 2026-10-16); Korea Tourism Organization",
+    "url": "https://korean.visitseoul.net/attractions/SeoulSky/KOPowtoyc",
+    "checked": "2026-12-09",
+    "say": "No closing day (open all year)."
+   },
+   "coexaqua": {
+    "name": "SEA LIFE Coex Aquarium — opening hours (visitsealife.com)",
+    "url": "https://www.visitsealife.com/coex-seoul/plan-your-visit/before-you-visit/opening-hours/",
+    "checked": "2026-12-09",
+    "say": "Open 365 days a year, no closing day."
+   },
+   "kyobo": {
+    "name": "Visit Seoul — Kyobo Book Centre Gwanghwamun (updated 2026-10-31); store.kyobobook.co.kr",
+    "url": "https://korean.visitseoul.net/area/%EA%B5%90%EB%B3%B4%EB%AC%B8%EA%B3%A0-%EA%B4%91%ED%99%94%EB%AC%B8%EC%A0%90/KOP040172",
+    "checked": "2026-12-09",
+    "say": "Open every day; the only closing days are Seollal day and Chuseok day."
+   },
+   "kyoja": {
+    "name": "Myeongdong Kyoja — restaurant page (mdkj.co.kr)",
+    "url": "http://www.mdkj.co.kr/restaurant/head.php",
+    "checked": "2026-12-09",
+    "say": "Closed only on Seollal day and Chuseok day."
+   },
+   "oliveyoung": {
+    "name": "Olive Young Myeongdong Town — official store page (myeongdongtown.oliveyoung.com)",
+    "url": "https://myeongdongtown.oliveyoung.com/ko/",
+    "checked": "2026-12-09",
+    "say": "Holiday hours are published the same as weekdays; the chain notes hours can change by store."
+   },
+   "nmok": {
+    "name": "National Museum of Korea — closure notice (carried in spot-closures.json #66, checked 2026-12-06)",
+    "url": "https://www.museum.go.kr/",
+    "checked": "2026-12-06",
+    "say": "Closed 1 January, Seollal day and Chuseok day."
+   },
+   "leeum": {
+    "name": "Leeum Museum of Art — visit page (leeumhoam.org), carried in spot-closures.json #78",
+    "url": "https://www.leeumhoam.org/",
+    "checked": "2026-12-07",
+    "say": "Closed Mondays, 1 January, Seollal day and Chuseok day."
+   },
+   "mmca": {
+    "name": "MMCA Seoul — viewing information (mmca.go.kr), carried in spot-closures.json #81",
+    "url": "https://www.mmca.go.kr/",
+    "checked": "2026-12-07",
+    "say": "Closed 1 January, Seollal day and Chuseok day."
+   },
+   "ddp": {
+    "name": "Dongdaemun Design Plaza — operating information (ddp.or.kr)",
+    "url": "http://www.ddp.or.kr/",
+    "checked": "2026-12-09",
+    "say": "Open daily; closed 1 January, Seollal day and Chuseok day (some spaces differ)."
+   },
+   "tongin": {
+    "name": "Visit Seoul — Tongin Market (updated 2026-11-20)",
+    "url": "https://korean.visitseoul.net/attractions/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5/KOP000281",
+    "checked": "2026-12-09",
+    "say": "Open daily; the whole market closes on the third Sunday of each month, and the coin lunchbox cafe closes Mondays. Stalls set their own days."
+   },
+   "mangwon": {
+    "name": "Seoul Metropolitan Government — Mangwon Market guide (mediahub.seoul.go.kr, 2024-03-15)",
+    "url": "https://mediahub.seoul.go.kr/archives/2010536",
+    "checked": "2026-12-09",
+    "say": "No closing day (연중무휴); each stall keeps its own hours and holidays."
+   },
+   "gamcheon": {
+    "name": "Visit Busan — Gamcheon Culture Village",
+    "url": "https://visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=365",
+    "checked": "2026-12-09",
+    "say": "No closing day (연중무휴)."
+   },
+   "taejongdae": {
+    "name": "Korea Tourism Organization — Taejongdae Park; Busan Facilities Corporation (bisco.or.kr)",
+    "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=9c2a4f06-d7b8-4e2c-b26d-d0a445b44f1f",
+    "checked": "2026-12-09",
+    "say": "No closing day (연중무휴)."
+   },
+   "huinnyeoul": {
+    "name": "Korea Tourism Organization — Huinnyeoul Culture Village; Yeongdo-gu (yeongdo.go.kr)",
+    "url": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112750",
+    "checked": "2026-12-09",
+    "say": "Always open, no closing day; the information centre closes 1 January, Seollal day and Chuseok day."
+   },
+   "songdo": {
+    "name": "Visit Busan — Songdo Marine Cable Car; busanaircruise.co.kr",
+    "url": "https://www.busanaircruise.co.kr/info/time",
+    "checked": "2026-12-09",
+    "say": "No closing day (연중무휴); weather can suspend service."
+   },
+   "blueline": {
+    "name": "Korea Tourism Organization — Haeundae Blueline Park; bluelinepark.com",
+    "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=d06338b8-a18e-4332-b683-7728800a094b",
+    "checked": "2026-12-09",
+    "say": "No closing day (연중무휴)."
+   },
+   "dongmun": {
+    "name": "Visit Jeju — Dongmun Market (visitjeju.net, read 2026-12-09)",
+    "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500745",
+    "checked": "2026-12-09",
+    "say": "Open all year including the holidays (명절포함); the night market too. Stalls differ."
+   },
+   "olle": {
+    "name": "Visit Jeju — Seogwipo Maeil Olle Market",
+    "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500731",
+    "checked": "2026-12-09",
+    "say": "No closing day (연중무휴); stalls differ."
+   },
+   "osulloc": {
+    "name": "Korea Tourism Organization — Osulloc Tea Museum; osulloc.com",
+    "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=3e07cb00-c88a-4df0-bfa7-42beb1421807",
+    "checked": "2026-12-09",
+    "say": "No closing day (연중무휴)."
+   },
+   "seongsan": {
+    "name": "Korea Tourism Organization — Seongsan Ilchulbong",
+    "url": "https://access.visitkorea.or.kr/ms/detail.do?cotId=2c7347c4-c36e-4575-8096-04a4df7c0953",
+    "checked": "2026-12-09",
+    "say": "Closed the first Monday of each month; when that Monday is a public holiday it opens and the next day closes instead."
+   },
+   "manjanggul": {
+    "name": "Jeju World Heritage Division — Manjanggul, carried in spot-closures.json #96",
+    "url": "https://www.jeju.go.kr/",
+    "checked": "2026-12-07",
+    "say": "Closed the first and third Wednesday of each month."
+   }
+  }
+ },
+ "spots": {
+  "14": {"rank": 1, "src": "palaces",
+         "h": {"christmas": {"st": "open", "why": "palace"}, "newyear": {"st": "open", "why": "palace"}, "seollal": {"st": "open", "why": "palace"}}},
+  "67": {"rank": 2, "src": "palaces",
+         "h": {"christmas": {"st": "open", "why": "palace"}, "newyear": {"st": "open", "why": "palace"}, "seollal": {"st": "open", "why": "palace"}}},
+  "61": {"rank": 3, "src": "palaces",
+         "h": {"christmas": {"st": "open", "why": "palace"}, "newyear": {"st": "open", "why": "palace"}, "seollal": {"st": "open", "why": "palace"}}},
+  "2": {"rank": 4, "src": "gwangjang",
+        "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "10": {"rank": 5, "src": "namdaemun",
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "closed", "why": "published"}}},
+  "8": {"rank": 6, "src": "starfield",
+        "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "16": {"rank": 7, "src": "nseoultower",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "79": {"rank": 8, "src": "seoulsky",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "80": {"rank": 9, "src": "coexaqua",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "66": {"rank": 10, "src": "nmok",
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "closed", "why": "published"}, "seollal": {"st": "closed", "why": "published"}}},
+  "78": {"rank": 11, "src": "leeum",
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "closed", "why": "published"}, "seollal": {"st": "closed", "why": "published"}}},
+  "81": {"rank": 12, "src": "mmca",
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "closed", "why": "published"}, "seollal": {"st": "closed", "why": "published"}}},
+  "13": {"rank": 13, "src": "ddp",
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "closed", "why": "published"}, "seollal": {"st": "closed", "why": "published"}}},
+  "4": {"rank": 14, "src": "kyoja",
+        "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "closed", "why": "published"}}},
+  "60": {"rank": 15, "src": "kyobo",
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "closed", "why": "published"}}},
+  "9": {"rank": 16, "src": "oliveyoung",
+        "h": {"christmas": {"st": "open", "why": "holiday_hours"}, "newyear": {"st": "open", "why": "holiday_hours"}, "seollal": {"st": "open", "why": "holiday_hours"}}},
+  "62": {"rank": 17, "src": "tongin",
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}}},
+  "71": {"rank": 18, "src": "mangwon",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}}},
+  "26": {"rank": 1, "src": "gamcheon",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "82": {"rank": 2, "src": "taejongdae",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "24": {"rank": 3, "src": "huinnyeoul",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "84": {"rank": 4, "src": "songdo",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "28": {"rank": 5, "src": "blueline",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "33": {"rank": 1, "src": "dongmun",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "99": {"rank": 2, "src": "olle",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "31": {"rank": 3, "src": "osulloc",
+         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
+  "35": {"rank": 4, "src": "seongsan",
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "open", "why": "not_closing_day"}}},
+  "96": {"rank": 5, "src": "manjanggul",
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "open", "why": "not_closing_day"}}}
+ }
+}

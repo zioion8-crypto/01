@@ -1,0 +1,140 @@
+{
+ "verifiedDate": "2026-12-09",
+ "pages": [
+  {
+   "path": "/near/busan/busan-open-christmas/",
+   "city": "Busan",
+   "holiday": "christmas",
+   "date": "2026-12-25",
+   "open_count": 5,
+   "closed_count": 0,
+   "label": {
+    "en": "Christmas Day · 2026-12-25",
+    "ja": "クリスマス · 2026-12-25",
+    "tw": "聖誕節 · 2026-12-25",
+    "cn": "圣诞节 · 2026-12-25",
+    "es": "Navidad · 2026-12-25"
+   }
+  },
+  {
+   "path": "/near/busan/busan-open-new-years-day/",
+   "city": "Busan",
+   "holiday": "newyear",
+   "date": "2027-01-01",
+   "open_count": 5,
+   "closed_count": 0,
+   "label": {
+    "en": "New Year's Day · 2027-01-01",
+    "ja": "元日 · 2027-01-01",
+    "tw": "元旦 · 2027-01-01",
+    "cn": "元旦 · 2027-01-01",
+    "es": "Año Nuevo · 2027-01-01"
+   }
+  },
+  {
+   "path": "/near/busan/busan-open-seollal/",
+   "city": "Busan",
+   "holiday": "seollal",
+   "date": "2027-02-07",
+   "open_count": 5,
+   "closed_count": 0,
+   "label": {
+    "en": "Seollal · 2027-02-07",
+    "ja": "旧正月 · 2027-02-07",
+    "tw": "舊正月 · 2027-02-07",
+    "cn": "旧正月 · 2027-02-07",
+    "es": "Seollal · 2027-02-07"
+   }
+  },
+  {
+   "path": "/near/jeju/jeju-open-christmas/",
+   "city": "Jeju",
+   "holiday": "christmas",
+   "date": "2026-12-25",
+   "open_count": 5,
+   "closed_count": 0,
+   "label": {
+    "en": "Christmas Day · 2026-12-25",
+    "ja": "クリスマス · 2026-12-25",
+    "tw": "聖誕節 · 2026-12-25",
+    "cn": "圣诞节 · 2026-12-25",
+    "es": "Navidad · 2026-12-25"
+   }
+  },
+  {
+   "path": "/near/jeju/jeju-open-new-years-day/",
+   "city": "Jeju",
+   "holiday": "newyear",
+   "date": "2027-01-01",
+   "open_count": 5,
+   "closed_count": 0,
+   "label": {
+    "en": "New Year's Day · 2027-01-01",
+    "ja": "元日 · 2027-01-01",
+    "tw": "元旦 · 2027-01-01",
+    "cn": "元旦 · 2027-01-01",
+    "es": "Año Nuevo · 2027-01-01"
+   }
+  },
+  {
+   "path": "/near/jeju/jeju-open-seollal/",
+   "city": "Jeju",
+   "holiday": "seollal",
+   "date": "2027-02-07",
+   "open_count": 5,
+   "closed_count": 0,
+   "label": {
+    "en": "Seollal · 2027-02-07",
+    "ja": "旧正月 · 2027-02-07",
+    "tw": "舊正月 · 2027-02-07",
+    "cn": "旧正月 · 2027-02-07",
+    "es": "Seollal · 2027-02-07"
+   }
+  },
+  {
+   "path": "/near/seoul/seoul-open-christmas/",
+   "city": "Seoul",
+   "holiday": "christmas",
+   "date": "2026-12-25",
+   "open_count": 12,
+   "closed_count": 0,
+   "label": {
+    "en": "Christmas Day · 2026-12-25",
+    "ja": "クリスマス · 2026-12-25",
+    "tw": "聖誕節 · 2026-12-25",
+    "cn": "圣诞节 · 2026-12-25",
+    "es": "Navidad · 2026-12-25"
+   }
+  },
+  {
+   "path": "/near/seoul/seoul-open-new-years-day/",
+   "city": "Seoul",
+   "holiday": "newyear",
+   "date": "2027-01-01",
+   "open_count": 12,
+   "closed_count": 4,
+   "label": {
+    "en": "New Year's Day · 2027-01-01",
+    "ja": "元日 · 2027-01-01",
+    "tw": "元旦 · 2027-01-01",
+    "cn": "元旦 · 2027-01-01",
+    "es": "Año Nuevo · 2027-01-01"
+   }
+  },
+  {
+   "path": "/near/seoul/seoul-open-seollal/",
+   "city": "Seoul",
+   "holiday": "seollal",
+   "date": "2027-02-07",
+   "open_count": 9,
+   "closed_count": 7,
+   "label": {
+    "en": "Seollal · 2027-02-07",
+    "ja": "旧正月 · 2027-02-07",
+    "tw": "舊正月 · 2027-02-07",
+    "cn": "旧正月 · 2027-02-07",
+    "es": "Seollal · 2027-02-07"
+   }
+  }
+ ]
+}
