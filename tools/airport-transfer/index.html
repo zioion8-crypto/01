@@ -224,7 +224,7 @@ function build(){
   var m=meter(a.km,state.night);
   var carN=cars();
   var rows=[
-    {id:"exp",k:"mExp",ks:"mExpS",each:expFare,total:expFare*state.n,time:"≈"+expMin+"′",door:"Seoul Station"+(expToStation?(a.arex.extra?rep(t("plusSubway"),{p:won(a.arex.extra)}):" · "+t("noTransfer")):rep(t("plusSubway"),{p:won(expExtra)})),sub:""},
+    {id:"exp",k:"mExp",ks:"mExpS",each:expFare,total:expFare*state.n,time:"≈"+expMin+"′",door:"Seoul Station "+(expToStation?(a.arex.extra?rep(t("plusSubway"),{p:won(a.arex.extra)}):" · "+t("noTransfer")):rep(t("plusSubway"),{p:won(expExtra)})),sub:""},
     {id:"all",k:"mAll",ks:"mAllS",each:allFare,total:allFare*state.n,time:"≈"+allMin+"′",door:a.arex.station+(a.arex.extra?rep(t("plusSubway"),{p:won(a.arex.extra)}):" · "+t("noTransfer")),sub:a.arex.extra?'<span class="tiny">'+rep(t("plusSubway"),{p:won(a.arex.extra)})+'</span>':""},
     {id:"bus",k:"mLim",ks:"mLimS",each:bus.fare,total:bus.fare*state.n,time:"≈"+bus.min+"′",door:bus.stop+" · "+bus.no,sub:""},
     {id:"fix",k:"mFix",ks:"mFixS",each:D.taxi.zones[z].mid,total:D.taxi.zones[z].mid*carN,time:"≈"+a.drive+"′",door:t("perCar")+(carN>1?" · "+rep(t("cars"),{n:carN}):""),sub:""},
