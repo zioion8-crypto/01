@@ -72,6 +72,7 @@ Disallow: /*?utm_
 Disallow: /*?discount_code=
 
 Sitemap: ${SITE}/sitemap.xml
+Sitemap: ${SITE}/sitemap-pseo.xml
 `;
 
 function isRootPath(p) {

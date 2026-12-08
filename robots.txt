@@ -35,4 +35,9 @@ Disallow: /*?utm_
 Disallow: /*?discount_code=
 
 Sitemap: https://koreatravelbible.com/sitemap.xml
+Sitemap: https://koreatravelbible.com/sitemap-pseo.xml
 Sitemap: https://cn.koreatravelbible.com/sitemap.xml
+
+# /near/... — the per-area long-tail pages (175 pages, five languages). They are
+# generated from /hub/data/spots.json every morning and listed in sitemap-pseo.xml;
+# the Chinese edition's own copy is https://cn.koreatravelbible.com/sitemap-pseo.xml.
