@@ -17,9 +17,10 @@
 - [首尔支付宝微信 2026：扫码失败救援・即时退税](https://cn.koreatravelbible.com/alipay-wechat-korea-2026/) — 支付宝（Alipay+）／微信／银联三条独立通道、失败后的三阶处理、地铁闸机不收付款码、Olive Young 即时退税与级距陷阱。
 - [2026 首尔退税：明洞・圣水・Olive Young 现场退](https://cn.koreatravelbible.com/seoul-tax-refund-myeongdong-seongsu-2026/) — 明洞市内退税窗口与营业时间、圣水 Olive Young 柜台退税、级距表、行李寄存格数与价格。
 - [落地前 3 天要做的 5 件事](https://cn.koreatravelbible.com/arrival/) — 电子入境卡（免费、落地前 3 天开放、72 小时有效）、K-ETA、eSIM、AREX、在韩国真能用的地图。
+- [109 处已核实地点地图（简体界面）](https://cn.koreatravelbible.com/hub/nearby/cn/) — 首尔 66・釜山 20・济州 23，按地区与类型筛选；只列名称、地址与 Naver／Google 地图链接，最近核对日写在卡片上；营业时间・价格・本地提示在付费地图包内。第一天路线（7 站）无需付费即可打开。
 - [12 月 10 日韩国铁路罢工：会变与不变](https://cn.koreatravelbible.com/alerts/) — 每日 06:30 重写的即时页，接运营方原公告；危机页不带任何联盟链接。
 - 免费 A4 一页通 PDF（简体，不用邮箱）：https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf
-- 页面索引：https://cn.koreatravelbible.com/sitemap.xml（本版 9 个 URL）・https://cn.koreatravelbible.com/sitemap-pseo.xml（长尾 50 个 URL）
+- 页面索引：https://cn.koreatravelbible.com/sitemap.xml · https://cn.koreatravelbible.com/sitemap-pseo.xml（长尾 50 个 URL）
 
 ## 长尾页（全站 245 张，五语言；简体版是同一路径）
 
