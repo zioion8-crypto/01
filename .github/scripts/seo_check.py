@@ -7,7 +7,20 @@ Runs on every push and fails the run when the signals Google reads drift apart:
   2. that page's <link rel="canonical"> is the page's own URL
   3. no unintended noindex  (/hub/ is exempt: the hub entry stub is noindex by design)
   4. hreflang alternates resolve to a real page, are declared back by their target,
-     and the six language roots carry one identical set in both the HTML and the sitemap
+     and the language roots carry one identical set in both the HTML and the sitemap
+
+Two hosts, two clusters (2026-12-02 onwards):
+
+  * the apex root / is the English hub page and its own single-language group
+    (en + x-default point at itself), so / and /en/ never compete as two English twins
+  * /en/, /ja/, /tw/ and /es/, with the cn. host as their zh-Hans member, are the
+    five-language edition cluster; https://cn.koreatravelbible.com/ is the canonical
+    home of the Chinese edition and the cluster's x-default is /en/
+
+A URL on cn.koreatravelbible.com is not a separate file tree: the Cloudflare Worker
+serves the Chinese pages from /cn/ on the origin, and serves a shared path (/hub/,
+/tools/, /free/, …) from the same file as the apex. A cn URL therefore resolves to the
+first of its two candidates that exists in the checkout.
 
 No network access and no third-party packages: the check is done against the
 files in the checkout, so it runs in a couple of seconds on the free runner.
@@ -19,6 +32,7 @@ Exit:   0 = clean (warnings allowed), 1 = at least one error
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
@@ -26,17 +40,34 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 SITE = "https://koreatravelbible.com"
+CN = "https://cn.koreatravelbible.com"
 
-# The one hreflang cluster every language root must declare, in both HTML and sitemap.
-ROOT_LANGS = {
-    "en": "/en/",
-    "ja": "/ja/",
-    "zh-Hant": "/tw/",
-    "zh-Hans": "/cn/",
-    "es": "/es/",
-    "x-default": "/",
+# The five-language edition cluster: every one of these roots declares the same set,
+# in both its HTML and its sitemap entry. zh-Hans lives on its own host, the canonical
+# home of the Chinese edition, so the apex /cn/ directory is never the zh-Hans URL.
+LANG_ROOT_SET = {
+    "en": SITE + "/en/",
+    "ja": SITE + "/ja/",
+    "zh-Hant": SITE + "/tw/",
+    "zh-Hans": CN + "/",
+    "es": SITE + "/es/",
+    "x-default": SITE + "/en/",
 }
-ROOT_URLS = ["/", "/en/", "/ja/", "/tw/", "/cn/", "/es/"]
+
+# The apex root is the English hub page and not the English twin of /en/ (the
+# 2026-11-30 GSC conflict): it declares itself and nothing else.
+APEX_ROOT_SET = {
+    "en": SITE + "/",
+    "x-default": SITE + "/",
+}
+
+CLUSTERS = {SITE + path: LANG_ROOT_SET for path in ("/en/", "/ja/", "/tw/", "/es/")}
+CLUSTERS[CN + "/"] = LANG_ROOT_SET
+CLUSTERS[SITE + "/"] = APEX_ROOT_SET
+
+# Paths the cn. host serves from the same file as the apex (worker ROOT_DIRS).
+CN_SHARED_PREFIXES = ("/hub/", "/tools/", "/free/", "/cheat-sheet/", "/assets/",
+                      "/icons/", "/img/")
 
 # Paths allowed to carry <meta name="robots" content="noindex">: the hub stub at /hub/
 # redirects to a language home with JS, so it is deliberately kept out of the index.
@@ -81,30 +112,79 @@ class HeadParser(HTMLParser):
                 self.robots.append(a["content"].lower())
 
 
-def to_path(url: str) -> str:
-    """URL -> site-relative path as served ('/' -> 'index.html', '/en/' -> 'en/index.html')."""
-    parts = urlsplit(url)
+def to_paths(url: str) -> list[str]:
+    """URL -> the repo paths that can serve it, best candidate first.
+
+    '/' -> ['index.html'], '/en/' -> ['en/index.html'], and a cn. URL -> the /cn/ file,
+    or the apex file when the path is one the worker shares between the two hosts.
+    """
+    parts = urlsplit(url.strip())
+    host = parts.netloc.lower()
     path = parts.path
     if path == "" or path.endswith("/"):
         path += "index.html"
-    return path.lstrip("/")
+    rel = path.lstrip("/")
+    if host in ("", "koreatravelbible.com", "www.koreatravelbible.com"):
+        return [rel]
+    if host == "cn.koreatravelbible.com":
+        if rel == "index.html":
+            return ["cn/index.html"]
+        if path.startswith(CN_SHARED_PREFIXES):
+            return [rel, "cn/" + rel]
+        return ["cn/" + rel, rel]
+    return [rel]
+
+
+def to_path(url: str) -> str:
+    """The first repo path for a URL, as shown in messages."""
+    return to_paths(url)[0]
 
 
 def page_file(root: Path, url: str) -> Path:
-    return root / to_path(url)
+    """The file that serves this URL: the first candidate that exists."""
+    candidates = [root / p for p in to_paths(url)]
+    for f in candidates:
+        if f.is_file():
+            return f
+    return candidates[0]
 
 
 def norm_url(url: str) -> str:
-    """Site-absolute URL of a href, without query or fragment."""
+    """Site-absolute URL of a href, without query or fragment, host kept.
+
+    The host is part of the identity: https://cn.koreatravelbible.com/arrival/ and
+    https://koreatravelbible.com/arrival/ are different pages. Collapsing them onto the
+    apex is what made this checker call every cn. alternate a missing page.
+    """
     parts = urlsplit(url.strip())
+    host = (parts.netloc or "").lower()
+    if host in ("", "www.koreatravelbible.com"):
+        host = "koreatravelbible.com"
     path = parts.path or "/"
     if not path.startswith("/"):
         path = "/" + path
-    return SITE + path
+    return "https://" + host + path
 
 
 def has_query(url: str) -> bool:
     return bool(urlsplit(url.strip()).query)
+
+
+def cn_worker_paths(root: Path) -> set[str] | None:
+    """The paths the cn. host's own sitemap lists (worker CN_PAGES), or None.
+
+    cn.koreatravelbible.com/sitemap.xml is generated by the Worker, so its pages are not
+    in the apex sitemap.xml. Reading the list here keeps "is this alternate listed?"
+    honest instead of warning about every Chinese page once a day.
+    """
+    f = root / "_cn-worker" / "worker.js"
+    if not f.is_file():
+        return None
+    m = re.search(r"const CN_PAGES = \[(.*?)\n\];",
+                  f.read_text(encoding="utf-8", errors="replace"), re.S)
+    if not m:
+        return None
+    return set(re.findall(r"path:\s*'([^']+)'", m.group(1)))
 
 
 def parse_page(path: Path) -> HeadParser:
@@ -112,6 +192,12 @@ def parse_page(path: Path) -> HeadParser:
     p.feed(path.read_text(encoding="utf-8", errors="replace"))
     p.close()
     return p
+
+
+def describe_diff(have: dict[str, str], want: dict[str, str]) -> str:
+    missing = {k: v for k, v in want.items() if have.get(k) != v}
+    extra = {k: v for k, v in have.items() if want.get(k) != v}
+    return f"missing/wrong: {missing or {}} extra: {extra or {}}"
 
 
 def main() -> int:
@@ -200,6 +286,17 @@ def main() -> int:
 
     # 4) hreflang: exists, declared back, roots identical in HTML and sitemap
     sitemap_alts = dict(entries)
+    cn_paths = cn_worker_paths(root)
+
+    def listed(url: str) -> bool:
+        """Is this alternate target in a sitemap of its own host?"""
+        if url in sitemap_alts:
+            return True
+        if cn_paths is not None and url.startswith(CN + "/"):
+            return (url[len(CN):] or "/") in cn_paths
+        return url == SITE + "/"
+
+    checked_clusters: set[str] = set()
     for loc, alts in entries:
         if loc not in pages:
             continue
@@ -225,20 +322,17 @@ def main() -> int:
             err(f"[hreflang] {rel} must stay out of the hreflang cluster "
                 f"(HTML {len(html_alts)} / sitemap {len(alts)} alternates)")
 
-        # the six language roots must agree exactly, page <-> sitemap
-        if rel in ROOT_URLS:
-            want = {lang: SITE + path for lang, path in ROOT_LANGS.items()}
+        # the language roots must agree exactly, page <-> sitemap
+        want = CLUSTERS.get(norm_url(loc))
+        if want is not None:
+            checked_clusters.add(norm_url(loc))
             if html_map != want:
-                missing = {k: v for k, v in want.items() if html_map.get(k) != v}
-                extra = {k: v for k, v in html_map.items() if want.get(k) != v}
-                err(f"[hreflang] {loc} HTML set != the language-root set (differs: "
-                    f"{missing or {}} extra/wrong: {extra or {}})")
+                err(f"[hreflang] {loc} HTML set != its cluster "
+                    f"({describe_diff(html_map, want)})")
             sm_map = {lang: norm_url(href) for lang, href in alts}
             if sm_map != want:
-                missing = {k: v for k, v in want.items() if sm_map.get(k) != v}
-                extra = {k: v for k, v in sm_map.items() if want.get(k) != v}
-                err(f"[hreflang] {loc} sitemap set != the language-root set (differs: "
-                    f"{missing or {}} extra/wrong: {extra or {}})")
+                err(f"[hreflang] {loc} sitemap set != its cluster "
+                    f"({describe_diff(sm_map, want)})")
         elif html_map and alts:
             sm_map = {lang: norm_url(href) for lang, href in alts}
             if sm_map != html_map:
@@ -250,14 +344,15 @@ def main() -> int:
             target = norm_url(href)
             target_path = page_file(root, target)
             if not target_path.is_file():
-                err(f"[hreflang] {loc} -> {href} ({lang}) does not exist")
+                err(f"[hreflang] {loc} -> {href} ({lang}) does not exist "
+                    f"({to_path(target)})")
                 continue
             if target_path == file_of.get(loc):
                 continue
             if target not in pages:
                 pages[target] = parse_page(target_path)
                 file_of[target] = target_path
-                if target.removeprefix(SITE) not in sitemap_alts:
+                if not listed(target):
                     warn(f"[hreflang] {loc} -> {target} is not listed in sitemap.xml")
             back = {norm_url(h) for _l, h in pages[target].alternates}
             if loc not in back:
@@ -265,6 +360,23 @@ def main() -> int:
                     f"[hreflang] one-way: {loc} declares {lang} -> {target} "
                     f"but {target} does not declare {loc} back"
                 )
+
+    # Cluster roots that no sitemap lists (the cn. home) are checked from the file.
+    for cluster_url, want in CLUSTERS.items():
+        if cluster_url in checked_clusters:
+            continue
+        f = page_file(root, cluster_url)
+        if not f.is_file():
+            err(f"[file] {cluster_url} -> {to_path(cluster_url)} not found in the repo")
+            continue
+        head = pages.get(cluster_url) or parse_page(f)
+        pages[cluster_url] = head
+        html_map = {lang: norm_url(href) for lang, href in head.alternates}
+        if html_map != want:
+            err(f"[hreflang] {cluster_url} HTML set != its cluster "
+                f"({describe_diff(html_map, want)})")
+        if head.canonical and norm_url(head.canonical[0]) != cluster_url:
+            err(f"[canonical] {cluster_url} declares {head.canonical[0]}")
 
     for w in dict.fromkeys(warnings):
         print(f"WARN  {w}")

@@ -13,9 +13,15 @@ hand-written short version. Run from the repository root:
 
     python3 scripts/build_llms_full.py            # writes llms-full.txt
     python3 scripts/build_llms_full.py --check    # exits 1 if the file is stale
+    python3 scripts/build_llms_full.py --dry-run  # builds, reports, writes nothing
+
+It is also the last step of the morning chain (global/digital-products/map-pack/
+sync_hub_spots.py, run by the 06:30 mappack action): the sitemap <lastmod> values are
+final by then, so the file this writes carries the day's dates.
 """
 
 import html
+import json
 import os
 import re
 import sys
@@ -268,19 +274,32 @@ def build():
 
 def main():
     body = build()
+    old = ""
+    if os.path.isfile(OUT):
+        with open(OUT, encoding="utf-8") as fh:
+            old = fh.read()
+    changed = old != body
     if "--check" in sys.argv:
-        old = ""
-        if os.path.isfile(OUT):
-            with open(OUT, encoding="utf-8") as fh:
-                old = fh.read()
-        if old != body:
+        if changed:
             print("llms-full.txt is stale — run python3 scripts/build_llms_full.py")
             return 1
         print("llms-full.txt is current")
         return 0
-    with open(OUT, "w", encoding="utf-8") as fh:
-        fh.write(body)
-    print("wrote llms-full.txt: %d bytes, %d lines" % (len(body.encode()), body.count("\n")))
+    wrote = changed and "--dry-run" not in sys.argv
+    if wrote:
+        with open(OUT, "w", encoding="utf-8") as fh:
+            fh.write(body)
+    action = "written" if wrote else ("unchanged" if not changed else "would-write")
+    urls = sum(1 for line in body.splitlines() if line.startswith("- ["))
+    print("llms-full.txt %s: %d bytes, %d URLs" % (action, len(body.encode()), urls))
+    if wrote or "--dry-run" in sys.argv:
+        for line in body.splitlines()[2:5]:
+            if "written on" in line:
+                print("  " + line)
+                break
+    if "--json" in sys.argv:
+        print(json.dumps({"llms_full": action, "changed": changed, "bytes": len(body.encode()),
+                          "urls": urls}, ensure_ascii=False))
     return 0
 
 
