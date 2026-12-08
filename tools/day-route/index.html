@@ -896,7 +896,7 @@ function render(){
     var a = AN[r.id], near = spotsNear(r.id);
     var freeS = freePick(r.id, usedSpots), free = freeS ? spotName(freeS) : '';
     var meta = r.pick ? rideSummary(r.pick) : t('start');
-    if (free) meta += ' · ' + free;
+    if (free && free !== nm(r.id)) meta += ' · ' + free;   /* no name twice in one line */
     var open2 = S.open === idx;
     html += '<li><span class="dot" aria-hidden="true">' + (r.i + 1) + '</span><span class="bar" aria-hidden="true"></span>' +
       '<div class="card"><button type="button" class="head" data-i="' + idx + '" aria-expanded="' + (open2 ? 'true' : 'false') + '">' +
