@@ -18,6 +18,8 @@
  *                         koreatravelbible.com, so the two hosts never claim the
  *                         same non-Chinese page
  * - /robots.txt        -> Chinese/Baidu-friendly robots
+ * - /llms.txt          -> the Simplified Chinese llms summary (origin /cn/llms.txt),
+ *                         falling back to the main site's /llms.txt if it is missing
  * - /sitemap.xml       -> CN_PAGES below (the canonical list for this edition)
  *
  * The origin is the live main site, so every `git push` shows up here with no
@@ -55,6 +57,8 @@ Disallow: /*?utm_
 Disallow: /*?discount_code=
 
 # 百度 / 中国搜索引擎与 AI 爬虫
+# 下列代理与 " * " 同一组规则；名单只是让各家自己的审计看到自己被允许，
+# 没列出来的代理读 " * " 也照样允许。机器可读摘要见 /llms.txt（2026-12-09 起为简体中文版）。
 User-agent: Baiduspider
 User-agent: Baiduspider-image
 User-agent: Bytespider
@@ -62,8 +66,16 @@ User-agent: Sogou web spider
 User-agent: 360Spider
 User-agent: YisouSpider
 User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
 User-agent: PerplexityBot
+User-agent: Perplexity-User
 User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: Claude-Web
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 User-agent: Bingbot
 Allow: /
 Disallow: /*?lang=
@@ -197,6 +209,29 @@ async function fetchOrigin(path, request) {
   return res;
 }
 
+/*
+ * /llms.txt — the Simplified Chinese llms summary (2026-12-09).
+ *
+ * The file itself lives in the repository as /cn/llms.txt, next to the pages it
+ * describes, so keeping it current is an ordinary `git push` and no worker edit.
+ * This route only decides which file this host answers with: since 2026-12-09 the
+ * Chinese host answers with the Chinese summary, and the main domain keeps the
+ * English /llms.txt for itself. If /cn/llms.txt is ever missing, the main site's
+ * file is proxied instead of returning 404 — an assistant asking for /llms.txt
+ * should always get one.
+ */
+async function cnLlms(request) {
+  const res = await fetchOrigin('/cn/llms.txt', request);
+  if (res.status === 404) return proxy(request, new URL(SITE + '/llms.txt'));
+  const headers = new Headers({
+    'content-type': 'text/plain; charset=utf-8',
+    'cache-control': 'public, max-age=1800',
+    'x-ktb-cn': 'llms',
+  });
+  if (request.method === 'HEAD') return new Response(null, { status: 200, headers });
+  return new Response(await res.text(), { status: 200, headers });
+}
+
 async function proxy(request, url) {
   const p = url.pathname;
   const isHead = request.method === 'HEAD';
@@ -267,6 +302,10 @@ const CN_PAGES = [
      for 10 December). A crisis page: no affiliate link, and the Chinese edition carries
      no script at all, so it needs nothing of the worker beyond this entry. */
   { path: '/alerts/', lastmod: '2026-12-09', priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-09: the airport-to-hotel fare table (A-plan #1), static and script-free.
+     Its Simplified Chinese edition is the canonical one for zh-Hans, so it belongs
+     in this list; the English page it mirrors is on the main domain. */
+  { path: '/airport-transfer/', lastmod: '2026-12-09', priority: '0.85' },
 ];
 
 const LANG_PATH = {
@@ -347,6 +386,7 @@ export default {
       });
     }
     if (p === '/sitemap.xml') return sitemap();
+    if (p === '/llms.txt') return cnLlms(request);
     if (p.startsWith('/cn/') || p === '/cn') {
       const rest = p.slice(3) || '/';
       return Response.redirect(SITE + rest + url.search, 301);

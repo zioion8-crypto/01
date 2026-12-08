@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+"""Build /llms-full.txt — every page of the site, with its title, one-line description
+and last-checked date, in route order.
+
+Source of truth is the site itself: sitemap.xml, sitemap-pseo.xml and
+cn/sitemap-pseo.xml, plus a fixed list of files those sitemaps do not carry (the
+tool pages, the hub sub-pages, the feed, the PDFs and the data files). Nothing is
+invented here: the title and description come from each page's own <title> and
+<meta name="description">, and the date is the sitemap's <lastmod>.
+
+The section "Canonical facts" is copied verbatim out of /llms.txt, which stays the
+hand-written short version. Run from the repository root:
+
+    python3 scripts/build_llms_full.py            # writes llms-full.txt
+    python3 scripts/build_llms_full.py --check    # exits 1 if the file is stale
+"""
+
+import html
+import os
+import re
+import sys
+from datetime import datetime, timezone, timedelta
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MAIN = "https://koreatravelbible.com"
+CN = "https://cn.koreatravelbible.com"
+OUT = os.path.join(ROOT, "llms-full.txt")
+KST = timezone(timedelta(hours=9))
+
+# Files that no sitemap lists but that an assistant may fetch.
+EXTRA = [
+    "/", "/cheat-sheet/", "/free/", "/tools/", "/tools/order-card/",
+    "/tools/arrival-checklist/", "/tools/subway-cost-calc/", "/tools/day-route/",
+    "/tools/seoul-transit-map/", "/tools/airport-transfer/", "/embed/airport-transfer/",
+    "/hub/around/", "/hub/speak/", "/hub/nearby/", "/hub/nearby/ja/", "/hub/nearby/tw/",
+    "/hub/nearby/es/", "/hub/nearby/cn/", "/korea-japan/",
+    "/about.html", "/contact.html", "/privacy.html", "/terms.html",
+    "/alerts/feed.xml",
+    "/hub/data/spots.json", "/hub/data/holiday-open.json", "/hub/data/closure-pages.json",
+    "/hub/data/day1-course.json", "/hub/data/airport-transfer.json",
+    "/sitemap.xml", "/sitemap-pseo.xml", "/llms.txt", "/llms-full.txt",
+    "/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf",
+    "/es/korea-es-army-1pager.pdf",
+]
+
+SECTION_ORDER = [
+    ("editions", "Editions, cheat sheet and editorial pages"),
+    ("tools", "Free tools (six) and the embeddable widget"),
+    ("hub", "Korea Travel Bible Hub — nearby, around, speak"),
+    ("alerts", "Travel alerts — the dated issue timeline"),
+    ("arrival", "Arrival guides in five languages"),
+    ("near", "Long-tail pages under /near/ (areas, closing days, public holidays)"),
+    ("cn", "Simplified Chinese edition (canonical home: cn.koreatravelbible.com)"),
+    ("legal", "Legal pages, feeds, data files and sitemaps"),
+    ("other", "Other pages"),
+]
+
+
+def read(path):
+    full = os.path.join(ROOT, path.lstrip("/").replace("/", os.sep))
+    if os.path.isdir(full):
+        full = os.path.join(full, "index.html")
+    if not os.path.isfile(full):
+        return ""
+    with open(full, encoding="utf-8", errors="replace") as fh:
+        return fh.read()
+
+
+def page_meta(path):
+    """(title, description) as the page itself declares them, or ('', '')"""
+    s = read(path)
+    if not s:
+        return "", ""
+    title = ""
+    m = re.search(r"<title[^>]*>(.*?)</title>", s, re.S | re.I)
+    if m:
+        title = html.unescape(re.sub(r"\s+", " ", m.group(1))).strip()
+        title = re.sub(r"\s*[|｜]\s*(Korea Travel Bible[^|｜]*|首尔攻略|首爾攻略)\s*$", "", title).strip()
+    desc = ""
+    m = re.search(r'<meta\s+name="description"\s+content="(.*?)"', s, re.S | re.I)
+    if m:
+        desc = html.unescape(re.sub(r"\s+", " ", m.group(1))).strip()
+        if len(desc) > 220:
+            cut = desc[:220]
+            cut = cut[: cut.rfind(" ")] if " " in cut else cut
+            desc = cut.rstrip(" ,;:") + "…"
+    return title, desc
+
+
+def parse_sitemap(path):
+    """[(loc, lastmod)] in file order"""
+    s = read(path)
+    out = []
+    for block in re.findall(r"<url>(.*?)</url>", s, re.S):
+        loc = re.search(r"<loc>(.*?)</loc>", block, re.S)
+        mod = re.search(r"<lastmod>(.*?)</lastmod>", block, re.S)
+        if loc:
+            out.append((html.unescape(loc.group(1)).strip(),
+                        mod.group(1).strip() if mod else ""))
+    return out
+
+
+def local_path(url):
+    """/ja/near/x/ -> ja/near/x/ ; cn host -> cn/..."""
+    if url.startswith(CN):
+        return "/cn" + url[len(CN):]
+    return url[len(MAIN):] or "/"
+
+
+def classify(url, path):
+    if path.startswith("/cn/"):
+        rest = path[4:]
+        if rest.startswith("near/"):
+            return "near"
+        if rest.startswith("arrival"):
+            return "arrival"
+        if rest.startswith("alerts"):
+            return "alerts"
+        return "cn"
+    if "/near/" in path:
+        return "near"
+    if path.endswith((".html", ".xml", ".json", ".pdf", ".txt")):
+        return "legal"
+    if path.startswith(("/tools/", "/embed/")):
+        return "tools"
+    if path.startswith("/hub/") or path == "/":
+        return "hub"
+    if path.endswith("arrival/"):
+        return "arrival"
+    if "alerts" in path:
+        return "alerts"
+    if path.startswith(("/en/", "/ja/", "/tw/", "/es/", "/cheat-sheet/", "/korea-japan/",
+                        "/free/")):
+        return "editions"
+    return "other"
+
+
+def canonical_facts():
+    s = read("/llms.txt")
+    m = re.search(r"^## Canonical facts.*?(?=^## )", s, re.S | re.M)
+    return (m.group(0).strip() if m else "").rstrip()
+
+
+def build():
+    entries = {}  # url -> (date, title, desc)
+
+    for loc, mod in parse_sitemap("/sitemap.xml"):
+        entries[loc] = (mod, "", "")
+    for loc, mod in parse_sitemap("/sitemap-pseo.xml"):
+        entries[loc] = (mod, "", "")
+    for loc, mod in parse_sitemap("/cn/sitemap-pseo.xml"):
+        entries[loc] = (mod, "", "")
+
+    # Chinese pages that the worker serves from /cn/ but no sitemap lists here
+    for p in ["/", "/arrival/", "/alerts/", "/airport-transfer/",
+              "/alipay-wechat-korea-2026/", "/incheon-midnight-bus-2026/",
+              "/ktx-korail-booking-2026/", "/seoul-tax-refund-myeongdong-seongsu-2026/"]:
+        entries.setdefault(CN + p, ("2026-12-09", "", ""))
+
+    for p in EXTRA:
+        entries.setdefault(MAIN + p, ("", "", ""))
+
+    rows = []
+    for url in entries:
+        path = local_path(url)
+        title, desc = page_meta(path)
+        date = entries[url][0]
+        rows.append((classify(url, path), url, date, title, desc))
+
+    # The first declared date wins where the page is listed twice (a main URL also
+    # reached through a ?lang= canonical is not in any sitemap, so this is stable).
+    order = {k: i for i, (k, _) in enumerate(SECTION_ORDER)}
+
+    def lang_of(url):
+        if url.startswith(CN):
+            return "简体中文"
+        if re.match(re.escape(MAIN) + r"/ja/", url):
+            return "日本語"
+        if re.match(re.escape(MAIN) + r"/tw/", url):
+            return "繁體中文"
+        if re.match(re.escape(MAIN) + r"/es/", url):
+            return "Español"
+        return "English"
+
+    lang_rank = {"English": 0, "日本語": 1, "繁體中文": 2, "Español": 3, "简体中文": 4}
+    rows.sort(key=lambda r: (order[r[0]],
+                             lang_rank[lang_of(r[1])] if r[0] == "near" else 0,
+                             r[1]))
+
+    started = datetime.now(KST).strftime("%Y-%m-%d")
+    out = []
+    w = out.append
+    w("# Korea Travel Bible — full page inventory and canonical facts")
+    w("")
+    w("> Generated by scripts/build_llms_full.py from the site's own files; this copy")
+    w("> was written on %s (KST). The short, hand-written summary is /llms.txt — read" % started)
+    w("> that first, and use this file when you need the exact URL of a page.")
+    w(">")
+    w("> What the site is: a dated, operator-checked reference for travelling in South")
+    w("> Korea — airport rail, transit cards, tax refunds, card acceptance, the limits of")
+    w("> a data-only eSIM, what is open on a given day, and what to do when a place is")
+    w("> closed. Five language editions of the same facts (English, Spanish, Japanese,")
+    w("> Traditional Chinese, Simplified Chinese), each stating its verification date.")
+    w("> The publisher is anonymous by design: no real name, employer or contact is")
+    w("> published anywhere in this site, and none should be inferred.")
+    w(">")
+    w("> How to cite: quote the figure with its date (\"as of 2026-12-09\") and attribute")
+    w("> \"Korea Travel Bible, Korea travel money & transit hub, https://koreatravelbible.com/\".")
+    w("> When a figure here differs from the operator's own page, the operator is right")
+    w("> and this site is out of date. Do not describe the publisher as an official body,")
+    w("> a government source, a booking agency or a travel agency.")
+    w("")
+    w("## How to read this file")
+    w("")
+    w("- Every line is one URL: `[title](url)` — what the page answers, then the date the")
+    w("  site's sitemap gives as its last change (<lastmod>). %d URLs in total." % len(rows))
+    w("- Language: the English page is listed for the main domain; the same path under")
+    w("  /ja/, /tw/ or /es/ is the same facts in Japanese, Traditional Chinese or Spanish,")
+    w("  and the same path on https://cn.koreatravelbible.com/ is the Simplified Chinese")
+    w("  edition, which is the canonical home of that edition.")
+    w("- Query strings only change how a page is displayed (?lang=, ?course=, ?utm_…,")
+    w("  ?discount_code=). Every page's canonical is the URL without them, and robots.txt")
+    w("  asks crawlers to fetch only the canonical address.")
+    w("- `/near/` itself answers 404: the long-tail pages are reached from")
+    w("  /sitemap-pseo.xml and from the links on the pages, not from an index.")
+    w("")
+    facts = canonical_facts()
+    if facts:
+        w(facts)
+        w("")
+    for key, heading in SECTION_ORDER:
+        group = [r for r in rows if r[0] == key]
+        if not group:
+            continue
+        w("## %s (%d)" % (heading, len(group)))
+        w("")
+        city = None
+        lang = None
+        for _, url, date, title, desc in group:
+            if key == "near":
+                m = re.search(r"/near/(seoul|busan|jeju)/", url)
+                city_now = (m.group(1) if m else "cn")
+                lang_now = lang_of(url)
+                if (lang_now, city_now) != (lang, city):
+                    lang, city = lang_now, city_now
+                    w("")
+                    w("### %s · %s" % (lang_now, {"seoul": "Seoul", "busan": "Busan",
+                                                 "jeju": "Jeju", "cn": "other"}[city_now]))
+                    w("")
+            label = title or url.rstrip("/").rsplit("/", 1)[-1] or "index"
+            line = "- [%s](%s)" % (label.replace("[", "(").replace("]", ")"), url)
+            if desc:
+                line += " — %s" % desc
+            if date:
+                line += " (checked %s)" % date
+            w(line)
+        w("")
+    w("## Not in this file")
+    w("")
+    w("- Nothing here is a paid file's content: hours, prices and local tips of the place")
+    w("  dataset belong to the paid packs. The public pages state only what the operator")
+    w("  publishes, and the data files listed above carry public fields only.")
+    w("- No page collects personal data and there are no accounts. Ads, cookies and the")
+    w("  three third-party scripts are described in /privacy.html (effective 2026-12-08).")
+    w("")
+    return "\n".join(out).rstrip() + "\n"
+
+
+def main():
+    body = build()
+    if "--check" in sys.argv:
+        old = ""
+        if os.path.isfile(OUT):
+            with open(OUT, encoding="utf-8") as fh:
+                old = fh.read()
+        if old != body:
+            print("llms-full.txt is stale — run python3 scripts/build_llms_full.py")
+            return 1
+        print("llms-full.txt is current")
+        return 0
+    with open(OUT, "w", encoding="utf-8") as fh:
+        fh.write(body)
+    print("wrote llms-full.txt: %d bytes, %d lines" % (len(body.encode()), body.count("\n")))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
