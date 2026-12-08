@@ -36,6 +36,18 @@
     ['creatrip.com', 'creatrip']
   ];
 
+  /* 2026-12-08: Klook and KKday now go out as Travelpayouts tracking links
+     (<brand>.tp.st), so the click's host is no longer the partner's own
+     domain. The sub-domain of a *.tp.st link names the brand; a bare tp.st
+     link carries data-ktb-partner on the anchor instead. */
+  var TPST = {
+    klook: 'klook', kkday: 'kkday', airalo: 'airalo', saily: 'saily',
+    yesim: 'yesim', gigsky: 'gigsky', tiqets: 'tiqets', gocity: 'go-city',
+    radicalstorage: 'radical-storage', welcomepickups: 'welcome-pickups',
+    gettransfer: 'gettransfer', kiwitaxi: 'kiwitaxi', intui: 'intui',
+    wegotrip: 'wegotrip', aviasales: 'aviasales', kiwi: 'kiwi'
+  };
+
   /* <html lang> → the short code the site uses for each edition. */
   var LANGS = {
     en: 'en', ja: 'ja', ko: 'ko', es: 'es',
@@ -61,8 +73,14 @@
     catch (e) { return ''; }
   }
 
-  function partnerOf(host) {
+  function partnerOf(a, host) {
+    var explicit = (a && a.getAttribute && (a.getAttribute('data-ktb-partner') || '')) || '';
+    if (explicit) return explicit;
     if (!host) return '';
+    if (host === 'tp.st' || host.slice(-6) === '.tp.st') {
+      var label = host === 'tp.st' ? '' : host.slice(0, -6);
+      return TPST[label] || label;
+    }
     for (var i = 0; i < PARTNERS.length; i++) {
       var d = PARTNERS[i][0];
       if (host === d || host.slice(-(d.length + 1)) === '.' + d) return PARTNERS[i][1];
@@ -140,7 +158,7 @@
       }
 
       /* 2. Partner booking link. (Creem is measured in ktb-track.js.) */
-      var partner = partnerOf(hostOf(a));
+      var partner = partnerOf(a, hostOf(a));
       if (!partner) return;
       send('affiliate_click', {
         partner: partner,

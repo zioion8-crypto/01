@@ -12,7 +12,7 @@
 >
 > Last verified: 2026-12-08 for the place dataset (109 of 109 pins verified; 107 re-checked that day, the 2 street-level anchors weekly); 2026-12-04 for the affiliate prices quoted on the hub; 2026-11-28 for airport transport, night buses and transit cards (AREX, Incheon Airport, Seoul city pages); 2026-11-28 for the rest of the editorial pages; the free tools and the Spanish hub were added on 2026-11-28 and carry that date; the five arrival guides were added on 2026-12-06 and carry that date. Prices are in Korean won (KRW) unless marked.
 >
-> Money, in one line: the site is free and pays for itself with Google AdSense (publisher ca-pub-1023156495402454) and affiliate links to Klook, KKday, Trip.com, GetYourGuide and Creatrip, all marked rel="sponsored", together with a Travelpayouts partner-link script (tp-em.com, account 613450) on the main-domain pages, kept for the affiliate links we build by hand and for click measurement — its automatic link switching, banners, targeted offers and smart previews are all switched off, and no Booking.com, Agoda, Viator or Airalo link is placed on the site today. /privacy.html (effective 2026-12-08) is the full record of what is collected and how ads and cookies work; /about.html and /contact.html are the other two legal pages.
+> Money, in one line: the site is free and pays for itself with Google AdSense (publisher ca-pub-1023156495402454) and affiliate links to Klook, KKday, Trip.com, GetYourGuide, Creatrip, Airalo, Welcome Pickups and Radical Storage, all marked rel="sponsored", together with a Travelpayouts partner-link script (tp-em.com, account 613450) on the main-domain pages, kept for the affiliate links we build by hand and for click measurement — its automatic link switching, banners, targeted offers and smart previews are all switched off, and no Booking.com, Agoda or Viator link is placed on the site today (the Klook, KKday, Airalo, Welcome Pickups and Radical Storage links are hand-built Travelpayouts links). /privacy.html (effective 2026-12-08) is the full record of what is collected and how ads and cookies work; /about.html and /contact.html are the other two legal pages.
 
 ## Brand names
 
@@ -155,7 +155,7 @@ Publisher blogs, one per language: [English](https://seoultravelinsider.blogspot
   diverged on 2026-11-01 (Korea at the till, Japan refund method at departure).
 - The Queen Beetle fast ferry is not coming back: JR Kyushu left the ferry business in December 2024. Any
   page quoting its timetable is wrong.
-- One affiliate link exists (Klook eSIM, ID 143459), marked on the page. No venue paid to appear.
+- Affiliate links are marked on the page: Klook and KKday go through Travelpayouts tracking links (publisher 818623), as do Airalo, Welcome Pickups and Radical Storage. No venue paid to appear.
 
 ## Copyright and licence
 
