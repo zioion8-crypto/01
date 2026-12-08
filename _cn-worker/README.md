@@ -28,6 +28,11 @@
 | `/robots.txt` | Baiduspider·Bytespider·Sogou·360 허용 + 이 사이트맵 |
 | `/sitemap.xml` | `worker.js` 의 `CN_PAGES`(중국어 6 URL)로 직접 생성 |
 
+`HEAD` 요청은 `GET` 과 **같은 상태·같은 헤더로 본문 없이** 응답합니다(2026-12-08 `P3-HD1`).
+HTMLRewriter 는 본문이 없는 응답을 변환하지 못해 HEAD 가 전 경로 500 이던 것을 `proxy()` 가
+HEAD 를 따로 분기해 고쳤습니다. 페이지 본문을 런타임에 다시 쓰므로, 그런 HTML 응답에서는
+`content-length`·`content-encoding`·`ETag` 를 싣지 않습니다(원본 값이 GET 본문과 맞지 않으므로).
+
 ## 정본(canonical) 방침 — 2026-12-02 확정
 
 **`https://cn.koreatravelbible.com/` 이 중국어 정본입니다.** 메인 `koreatravelbible.com/cn/…` 은
@@ -58,7 +63,7 @@ Cloudflare 대시보드 → Workers & Pages → `ktb-cn` → Edit code 에 이 �
 ```bash
 curl -X PUT "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers/scripts/ktb-cn" \
   -H "Authorization: Bearer $CF_API_TOKEN" \
-  -F 'metadata={"main_module":"worker.js"};type=application/json' \
+  -F 'metadata={"main_module":"worker.js","compatibility_date":"2024-01-01"};type=application/json' \
   -F 'worker.js=@_cn-worker/worker.js;filename=worker.js;type=application/javascript+module'
 ```
 
