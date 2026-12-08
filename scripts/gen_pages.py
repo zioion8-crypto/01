@@ -492,7 +492,7 @@ STR_EXTRA = {
 # status that contradicts the operator's closing-day entry in spot-closures.json
 # drops the place rather than the fact. Hours, prices and tips stay in the pack.
 # ---------------------------------------------------------------------------
-MAX_OPEN = 12
+MAX_OPEN = 20
 HOLIDAYS = os.path.join(HERE, "..", "hub", "data", "holiday-open.json")
 HOL_SLUG = {"christmas": "christmas", "newyear": "new-years-day", "seollal": "seollal"}
 # The kind a closure entry uses for each holiday (spot-closures.json 'hol').

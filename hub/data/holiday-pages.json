@@ -96,7 +96,7 @@
    "city": "Seoul",
    "holiday": "christmas",
    "date": "2026-12-25",
-   "open_count": 12,
+   "open_count": 18,
    "closed_count": 0,
    "label": {
     "en": "Christmas Day · 2026-12-25",
@@ -111,7 +111,7 @@
    "city": "Seoul",
    "holiday": "newyear",
    "date": "2027-01-01",
-   "open_count": 12,
+   "open_count": 14,
    "closed_count": 4,
    "label": {
     "en": "New Year's Day · 2027-01-01",
