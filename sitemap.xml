@@ -356,4 +356,52 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/arrival/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/en/arrival/"/>
   </url>
+  <url>
+    <loc>https://koreatravelbible.com/en/alerts/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/en/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/en/alerts/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/ja/alerts/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/en/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/en/alerts/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/tw/alerts/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/en/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/en/alerts/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/es/alerts/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/en/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/alerts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/en/alerts/"/>
+  </url>
 </urlset>

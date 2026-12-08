@@ -26,7 +26,7 @@
 | 그 밖의 경로(예: `/alipay-wechat-korea-2026/`) | `/cn` + 경로 |
 | `/cn/…` | 301 → 접두어 제거 (한 페이지 = 한 URL) |
 | `/robots.txt` | Baiduspider·Bytespider·Sogou·360 허용 + `?lang=`·`?course=`·`?utm_`·`?discount_code=` 는 Disallow(정본은 파라미터 없는 URL) + 이 사이트맵 |
-| `/sitemap.xml` | `worker.js` 의 `CN_PAGES`(중국어 7 URL)로 직접 생성 |
+| `/sitemap.xml` | `worker.js` 의 `CN_PAGES`(중국어 8 URL)로 직접 생성 |
 
 `HEAD` 요청은 `GET` 과 **같은 상태·같은 헤더로 본문 없이** 응답합니다(2026-12-08 `P3-HD1`).
 HTMLRewriter 는 본문이 없는 응답을 변환하지 못해 HEAD 가 전 경로 500 이던 것을 `proxy()` 가
@@ -53,7 +53,7 @@ HTTP 200 을 그대로 유지하되, `<link rel="canonical">`·`og:url`·JSON-LD
 
 `/sitemap.xml` 은 원본 사이트맵에서 더 이상 파생하지 않습니다 — 2026-12-02 부터 **메인
 `sitemap.xml` 에서 `/cn/` URL 6건을 뺐기** 때문입니다. 정본 목록은 `worker.js` 의 `CN_PAGES`
-배열이며(중국어 7 URL, lastmod 포함), 중국어 페이지를 추가하면 그 배열에 한 줄 추가합니다.
+배열이며(중국어 8 URL, lastmod 포함), 중국어 페이지를 추가하면 그 배열에 한 줄 추가합니다.
 `?lang=`·`?course=`·`?utm_`·`?discount_code=` 는 표시만 바꾸는 같은 페이지라 robots 에서
 Disallow 하고, canonical 은 언제나 파라미터 없는 URL 을 가리킵니다(2026-12-08).
 

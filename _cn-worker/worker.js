@@ -263,6 +263,10 @@ const CN_PAGES = [
   { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-08', priority: '0.85' },
   { path: '/hub/nearby/cn/', lastmod: '2026-12-09', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/arrival/', lastmod: '2026-12-08', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-09: the issue-timeline alert page (/cn/alerts/, the KORAIL strike notice
+     for 10 December). A crisis page: no affiliate link, and the Chinese edition carries
+     no script at all, so it needs nothing of the worker beyond this entry. */
+  { path: '/alerts/', lastmod: '2026-12-09', priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
 
 const LANG_PATH = {
@@ -280,6 +284,13 @@ const LANG_PATH = {
     'zh-Hant': '/tw/arrival/',
     'zh-Hans': '/arrival/',
     es: '/es/arrival/',
+  },
+  '/alerts/': {
+    en: '/en/alerts/',
+    ja: '/ja/alerts/',
+    'zh-Hant': '/tw/alerts/',
+    'zh-Hans': '/alerts/',
+    es: '/es/alerts/',
   },
 };
 

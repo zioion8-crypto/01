@@ -40,6 +40,12 @@ One static page per language, the same five steps, every figure read off the off
 - [简体中文 — 距离落地韩国还有 3 天，先把这 5 件事做完。](https://cn.koreatravelbible.com/arrival/): 简体中文的正式地址（canonical）是 cn.koreatravelbible.com；本域名下的 https://koreatravelbible.com/cn/arrival/ 是同一内容的镜像。电子入境卡、K-ETA、eSIM、AREX、地图五项。
 - [Español — ¿Aterrizas en Corea en 3 días? Haz estas cinco cosas.](https://koreatravelbible.com/es/arrival/): la tarjeta de llegada electrónica (gratis, desde 3 días antes, válida 72 horas), K-ETA, eSIM, AREX y el mapa que sí funciona en Corea.
 
+## Travel alerts — issue timeline (opened 2026-12-09)
+
+One page per language for a change that is live on a given day, rewritten at 06:30 KST each morning, with the check time in the header and a date on every line. First issue: the KORAIL strike announced for 09:00 on 10 December 2026 — as of 06:40 on 9 December still a notice, with the union's deadline at 21:00 that night. The page separates what can change (KTX, SRT, conventional trains, the KORAIL-run sections of Lines 1, 3 and 4, and the Gyeongui–Jungang, Gyeongchun, Suin–Bundang and Gyeonggang lines) from what runs normally (AREX, Seoul Metro Lines 1–8, Line 9, Incheon Lines 1–2, city and airport buses), gives the three cases a traveller actually faces (a flight out of Incheon, a KTX ticket, being in Seoul on the day), lists the free tools and the verified 109-place map as alternatives, and links the operator's own notice. Crisis pages carry no affiliate link, and the Chinese edition carries no script at all.
+
+- [English — Korea rail strike on 10 December](https://koreatravelbible.com/en/alerts/) · [日本語](https://koreatravelbible.com/ja/alerts/) · [繁體中文](https://koreatravelbible.com/tw/alerts/) · [简体中文](https://cn.koreatravelbible.com/alerts/) · [Español](https://koreatravelbible.com/es/alerts/) · [RSS](https://koreatravelbible.com/alerts/feed.xml)
+
 ## 简体中文 · 中国旅客高意图问答（核对日 2026-11-28）
 
 面向从中国大陆出发、以简体中文阅读的旅客。只写会变动的数字，并标明核对日；依据是机场铁路（AREX）、仁川国际机场、首尔市、韩国关税厅与各运营方的官方页面。
