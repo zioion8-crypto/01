@@ -21,7 +21,7 @@
 ## How to read this file
 
 - Every line is one URL: `[title](url)` — what the page answers, then the date the
-  site's sitemap gives as its last change (<lastmod>). 307 URLs in total.
+  site's sitemap gives as its last change (<lastmod>). 308 URLs in total.
 - Language: the English page is listed for the main domain; the same path under
   /ja/, /tw/ or /es/ is the same facts in Japanese, Traditional Chinese or Spanish,
   and the same path on https://cn.koreatravelbible.com/ is the Simplified Chinese
@@ -68,13 +68,14 @@
 - [2026 韓國即時退稅：Olive Young・E-mart 櫃台](https://koreatravelbible.com/tw/tax-refund-emart-oliveyoung-2026/) — Olive Young 在結帳台、E-mart 與 Lotte Mart 是先結帳再到顧客服務中心。單店滿 ₩15,000、單筆未滿 ₩100 萬、整趟 ₩500 萬以內、護照正本、3 個月內帶出境。退稅級距表、為什麼食品退得少、三個最常見的失敗。核對日 2026-11-28。 (checked 2026-12-08)
 - [2026 韓國掃碼付款：TWQR・LINE Pay 哪裡能付](https://koreatravelbible.com/tw/twqr-linepay-korea-2026/) — 韓國店家的 QR 有三條軌道：TWQR（台灣Pay・悠遊付・icash Pay 走 Paybooc）、ZeroPay／HIVEX（全支付主掃）、LINE Pay 合作店。三個錢包各自認哪張貼紙、手續費、綁定與切換國家、刷不過的 5 個原因與 30 秒處置、現金與 WOWPASS 保底。核對日 2026-11-28。 (checked 2026-12-08)
 
-## Free tools (six) and the embeddable widget (8)
+## Free tools (seven) and the embeddable widget (9)
 
 - [Incheon Airport to hotel fare — embeddable — Korea Travel Bible](https://koreatravelbible.com/embed/airport-transfer/)
-- [Free Korea travel tools 2026: fares, cards, checklist](https://koreatravelbible.com/tools/) — Six free Korea travel tools, no login: airport-to-hotel fares, cards to show, a K-ETA checklist, transit costs, a day route and a transit map. (checked 2026-12-09)
+- [Free Korea travel tools 2026: fares, cards, checklist](https://koreatravelbible.com/tools/) — Seven free Korea travel tools, no login: airport-to-hotel fares, cards to show, a K-ETA checklist, transit costs, a day route, a transit map and the night-arrival plan. (checked 2026-12-09)
 - [Incheon Airport to hotel: taxi, bus, AREX fares 2026](https://koreatravelbible.com/tools/airport-transfer/) — Incheon Airport to Myeongdong, Hongdae, Gangnam and 6 more hotel areas: AREX ₩13,000, limousine ₩17,000, taxi from ₩70,000 fixed. Per person and group totals. (checked 2026-12-09)
 - [Korea arrival checklist 2026: K-ETA & e-Arrival Card, free](https://koreatravelbible.com/tools/arrival-checklist/) — Pick your nationality and arrival date: whether the K-ETA exemption covers the trip (to 31 Dec 2027), when to file the free e-Arrival Card, which transit card. (checked 2026-12-08)
 - [Seoul route planner 2026: pick 2–5 places, ride & way home](https://koreatravelbible.com/tools/day-route/) — Pick 2 to 5 places in Seoul and this free tool orders them: subway line, bus number, minutes and fare between stops, a free place at each, the way home. (checked 2026-12-08)
+- [Incheon Airport after the last train: night bus and taxi 2026](https://koreatravelbible.com/tools/night-arrival/) — Last AREX train from Incheon Airport: 22:48 T1 / 22:40 T2, all-stop to Seoul Station 23:38 / 23:32. After that: night buses N6701 N6002 N6000 N6703 (₩17,000–18,000) until 01:45, a gap until 03:20, then taxi. Times… (checked 2026-12-09)
 - [Korean cards to show: taxi, bus, pharmacy, Olive Young (2026)](https://koreatravelbible.com/tools/order-card/) — Free cards to show in Korea: taxi and bus lines, the T-money top-up line, pharmacy lines by symptom, Olive Young and the restaurant order card. No account. (checked 2026-12-09)
 - [Seoul transit map 2026: Airport Railroad, Lines 2–6, airport buses](https://koreatravelbible.com/tools/seoul-transit-map/) — A phone map of the Seoul lines visitors use — AREX from Incheon, the Line 2 loop, 3·4 for palaces and Myeongdong, 5·6 — plus the airport and night buses. (checked 2026-12-08)
 - [Seoul fare calculator 2026: subway & airport bus — Climate Card?](https://koreatravelbible.com/tools/subway-cost-calc/) — Seoul fares 2026: airport bus ₩17,000–18,000, AREX ₩13,000, subway ₩1,550. Pick your days, rides and airport trip — the cheaper total in a second. Free. (checked 2026-12-08)

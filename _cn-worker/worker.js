@@ -306,6 +306,10 @@ const CN_PAGES = [
      Its Simplified Chinese edition is the canonical one for zh-Hans, so it belongs
      in this list; the English page it mirrors is on the main domain. */
   { path: '/airport-transfer/', lastmod: '2026-12-09', priority: '0.85' },
+  /* 2026-12-09: the after-last-train page (A-plan Top 1), static and script-free.
+     Its Simplified Chinese edition is the canonical zh-Hans page; the interactive
+     five-language tool it mirrors is /tools/night-arrival/ on the main domain. */
+  { path: '/night-arrival/', lastmod: '2026-12-09', priority: '0.9' },
 ];
 
 const LANG_PATH = {
