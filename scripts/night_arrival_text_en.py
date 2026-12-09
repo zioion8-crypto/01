@@ -142,9 +142,9 @@ TEXT["en"] = {
 
     "rel_h": "Keep going",
     "rel1": "Airport to hotel: every area's fare, AREX, bus and taxi",
-    "rel2": "Incheon Airport late arrival: the long guide (taxi ranks, ticket kiosks, the 02:00–04:00 gap)",
+    "rel2": "The e-Arrival Card: file it up to 3 days before you land (free)",
     "rel3": "Today's transport alerts — strikes, closures, weather",
-    "rel4": "What is open near you right now",
+    "rel4": "Euljiro and Myeongdong: what is open right now",
     "rel5": "The 109-pin Seoul map",
 
     "z_seoulstation": "Seoul Station",

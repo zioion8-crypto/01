@@ -138,9 +138,9 @@ TEXT["ja"] = {
 
     "rel_h": "この続き",
     "rel1": "空港→ホテル：エリア別の運賃（AREX・バス・タクシー）",
-    "rel2": "仁川空港 深夜到着の詳しい案内（乗り場・券売機・02:00〜04:00の空白）",
+    "rel2": "電子入国申告書：着陸3日前から無料で提出",
     "rel3": "今日の交通情報 — ストライキ・運休・天気",
-    "rel4": "いま近くで開いている場所",
+    "rel4": "乙支路・明洞で今開いている場所",
     "rel5": "ソウル109か所の地図",
 
     "z_seoulstation": "ソウル駅",
@@ -299,9 +299,9 @@ TEXT["tw"] = {
 
     "rel_h": "接著看",
     "rel1": "機場到飯店：各區票價（AREX、巴士、計程車）",
-    "rel2": "仁川機場深夜抵達完整指南（乘車點、售票機、02:00–04:00 空檔）",
+    "rel2": "電子入境卡：最晚落地前 3 天免費提交",
     "rel3": "今日交通提醒 — 罷工、封閉、天氣",
-    "rel4": "你附近現在開著的地方",
+    "rel4": "乙支路・明洞現在開著的地方",
     "rel5": "首爾 109 個地點地圖",
 
     "z_seoulstation": "首爾站",
@@ -458,9 +458,9 @@ TEXT["cn"] = {
 
     "rel_h": "接着看",
     "rel1": "机场到酒店：各区域票价（AREX、大巴、出租车）",
-    "rel2": "仁川机场深夜到达完整指南（乘车点、售票机、02:00–04:00 空档）",
+    "rel2": "电子入境卡：落地前 3 天内免费提交",
     "rel3": "今日交通提醒 — 罢工、封闭、天气",
-    "rel4": "你附近现在开着的地方",
+    "rel4": "乙支路・明洞现在开着的地方",
     "rel5": "首尔 109 个地点地图",
 
     "z_seoulstation": "首尔站",
@@ -617,9 +617,9 @@ TEXT["es"] = {
 
     "rel_h": "Sigue por aquí",
     "rel1": "Aeropuerto → hotel: tarifas por zona, AREX, bus y taxi",
-    "rel2": "Llegada nocturna al aeropuerto de Incheon: la guía larga (paradas de taxi, máquinas, el hueco de 02:00 a 04:00)",
+    "rel2": "La tarjeta de llegada electrónica: se envía hasta 3 días antes (gratis)",
     "rel3": "Avisos de transporte de hoy — huelgas, cierres, tiempo",
-    "rel4": "Qué está abierto ahora cerca de ti",
+    "rel4": "Euljiro y Myeongdong: qué está abierto ahora",
     "rel5": "El mapa de Seúl con 109 puntos",
 
     "z_seoulstation": "Estación de Seúl",

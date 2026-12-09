@@ -275,9 +275,9 @@ def body_en():
     P.append('<section class="panel" id="related">')
     P.append('<h2 data-k="rel_h">%s</h2><div class="rel">' % t["rel_h"])
     P.append('<a href="/tools/airport-transfer/" data-k="rel1">%s</a>' % t["rel1"])
-    P.append('<a href="/en/incheon-midnight-transport-2026/" data-k="rel2">%s</a>' % t["rel2"])
+    P.append('<a href="/en/arrival/" data-lh="arrival" data-k="rel2">%s</a>' % t["rel2"])
     P.append('<a href="/alerts/" data-k="rel3">%s</a>' % t["rel3"])
-    P.append('<a href="/near/" data-k="rel4">%s</a>' % t["rel4"])
+    P.append('<a href="/near/seoul/euljiro/" data-lh="near" data-k="rel4">%s</a>' % t["rel4"])
     P.append('<a href="/hub/nearby/" data-k="rel5">%s</a>' % t["rel5"])
     P.append("</div></section>")
     return "\n".join(P)
@@ -531,6 +531,14 @@ function paint(){
   /* the destination list carries proper nouns too */
   var dest=document.getElementById('dest');
   if(dest){for(var d=0;d<dest.options.length;d++){dest.options[d].text=T('z_'+dest.options[d].value);}dest.value=st.zone;}
+  /* the related pages exist in every edition: point the link at this language */
+  var LH={arrival:{en:'/en/arrival/',ja:'/ja/arrival/',tw:'/tw/arrival/',cn:'https://cn.koreatravelbible.com/arrival/',es:'/es/arrival/'},
+          near:{en:'/near/seoul/euljiro/',ja:'/ja/near/seoul/euljiro/',tw:'/tw/near/seoul/euljiro/',cn:'https://cn.koreatravelbible.com/near/seoul/euljiro/',es:'/es/near/seoul/euljiro/'}};
+  var lh=document.querySelectorAll('[data-lh]');
+  for(var h=0;h<lh.length;h++){
+    var set=LH[lh[h].getAttribute('data-lh')];
+    if(set&&set[LANG])lh[h].setAttribute('href',set[LANG]);
+  }
   var m=META[LANG]||META.en;
   document.title=m.title;
   var d1=document.querySelector('meta[name=description]');if(d1)d1.setAttribute('content',m.desc);
