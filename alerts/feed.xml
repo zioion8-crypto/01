@@ -6,14 +6,14 @@
   <atom:link href="https://koreatravelbible.com/alerts/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Announced strikes, closures and same-day changes that affect a trip to Korea. Checked each morning at 06:30 KST; the newest check is the newest item.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 09 Dec 2026 21:45:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 04:10:00 +0900</lastBuildDate>
   <item>
-    <title>Korea rail strike on 10 December: what changes, what doesn't</title>
+    <title>Korea rail strike on 10 December called off: trains run normally</title>
     <link>https://koreatravelbible.com/en/alerts/</link>
     <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>
-    <pubDate>Wed, 09 Dec 2026 21:45:00 +0900</pubDate>
+    <pubDate>Thu, 10 Dec 2026 04:10:00 +0900</pubDate>
     <category>rail</category>
-    <description>A KORAIL general strike is announced for 09:00 on 10 December, still a notice at 21:45 on 9 December: the fourth main negotiation resumed at 20:50 and the union's 21:00 deadline passed with both sides still at the table, no deal and no breakdown announced. Seoul City has published its fallback — 18 extra trains a day on lines 1, 3 and 4, five train sets on standby, and rush-hour bus frequencies an hour longer on 344 routes — and the government's joint emergency HQ opened at 09:00. KTX and conventional trains and KORAIL-run sections of Lines 1, 3 and 4 can run reduced; AREX and Seoul Metro's own lines are not part of it.</description>
+    <description>The KORAIL general strike that was set for 09:00 on 10 December was suspended at 23:55 on 9 December, when the two sides reached a tentative agreement after nine hours of talks. KORAIL says every train runs to its normal timetable on 10 December — KTX, SRT, conventional trains and the Seoul metropolitan lines it operates — and the union cancelled the launch rallies. One step is left: the agreement is final only when union members vote for it. If they reject it, the union can call the strike again. The page keeps the operator's strike-day figures (KTX 77.1%, metro 75.4%, Seoul's 18 extra trains and 344 bus routes) labelled as a plan that is not in use.</description>
   </item>
 </channel>
 </rss>
