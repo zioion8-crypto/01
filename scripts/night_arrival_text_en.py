@@ -146,6 +146,7 @@ TEXT["en"] = {
     "rel3": "Today's transport alerts — strikes, closures, weather",
     "rel4": "Euljiro and Myeongdong: what is open right now",
     "rel5": "The 109-pin Seoul map",
+    "rel6": "Will your suitcase fit the subway locker?",
 
     "z_seoulstation": "Seoul Station",
     "z_myeongdong": "Myeongdong · Euljiro",

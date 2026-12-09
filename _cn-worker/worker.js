@@ -310,6 +310,10 @@ const CN_PAGES = [
      Its Simplified Chinese edition is the canonical zh-Hans page; the interactive
      five-language tool it mirrors is /tools/night-arrival/ on the main domain. */
   { path: '/night-arrival/', lastmod: '2026-12-09', priority: '0.9' },
+  /* 2026-12-09: the suitcase-to-locker size page (A-plan Top 2), static and
+     script-free. Its Simplified Chinese edition is the canonical zh-Hans page;
+     the interactive five-language tool is /tools/locker-fit/ on the main domain. */
+  { path: '/locker-fit/', lastmod: '2026-12-09', priority: '0.9' },
 ];
 
 const LANG_PATH = {

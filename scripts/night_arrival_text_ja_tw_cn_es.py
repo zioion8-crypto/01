@@ -141,7 +141,7 @@ TEXT["ja"] = {
     "rel2": "電子入国申告書：着陸3日前から無料で提出",
     "rel3": "今日の交通情報 — ストライキ・運休・天気",
     "rel4": "乙支路・明洞で今開いている場所",
-    "rel5": "ソウル109か所の地図",
+    "rel5": "ソウル109か所の地図", "rel6": "スーツケースはロッカーに入る？",
 
     "z_seoulstation": "ソウル駅",
     "z_myeongdong": "明洞・乙支路",
@@ -302,7 +302,7 @@ TEXT["tw"] = {
     "rel2": "電子入境卡：最晚落地前 3 天免費提交",
     "rel3": "今日交通提醒 — 罷工、封閉、天氣",
     "rel4": "乙支路・明洞現在開著的地方",
-    "rel5": "首爾 109 個地點地圖",
+    "rel5": "首爾 109 個地點地圖", "rel6": "行李箱放得進置物櫃嗎？",
 
     "z_seoulstation": "首爾站",
     "z_myeongdong": "明洞・乙支路",
@@ -461,7 +461,7 @@ TEXT["cn"] = {
     "rel2": "电子入境卡：落地前 3 天内免费提交",
     "rel3": "今日交通提醒 — 罢工、封闭、天气",
     "rel4": "乙支路・明洞现在开着的地方",
-    "rel5": "首尔 109 个地点地图",
+    "rel5": "首尔 109 个地点地图", "rel6": "行李箱放得进储物柜吗？",
 
     "z_seoulstation": "首尔站",
     "z_myeongdong": "明洞・乙支路",
@@ -620,7 +620,7 @@ TEXT["es"] = {
     "rel2": "La tarjeta de llegada electrónica: se envía hasta 3 días antes (gratis)",
     "rel3": "Avisos de transporte de hoy — huelgas, cierres, tiempo",
     "rel4": "Euljiro y Myeongdong: qué está abierto ahora",
-    "rel5": "El mapa de Seúl con 109 puntos",
+    "rel5": "El mapa de Seúl con 109 puntos", "rel6": "¿Cabe tu maleta en la taquilla del metro?",
 
     "z_seoulstation": "Estación de Seúl",
     "z_myeongdong": "Myeongdong · Euljiro",

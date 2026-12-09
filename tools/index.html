@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <title>Free Korea travel tools 2026: fares, cards, checklist</title>
-<meta name="description" content="Seven free Korea travel tools, no login: airport-to-hotel fares, cards to show, a K-ETA checklist, transit costs, a day route, a transit map and the night-arrival plan.">
+<meta name="description" content="Eight free Korea travel tools, no login: airport-to-hotel fares, cards to show, a K-ETA checklist, transit costs, a day route, a transit map, the night-arrival plan and a locker size check.">
 <!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32x32.png">
@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/">
 <meta property="og:title" content="Free Korea travel tools — show cards, arrival checklist, transit cost, day route, transit map">
-<meta property="og:description" content="Seven browser tools, no login: airport-to-hotel fares, Korean cards to show, the 2026 K-ETA checklist, transit costs, a Seoul day route, the transit map and the night-arrival plan.">
+<meta property="og:description" content="Eight browser tools, no login: airport-to-hotel fares, Korean cards to show, the 2026 K-ETA checklist, transit costs, a Seoul day route, the transit map, the night-arrival plan and the locker check.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/tools/">
 <meta property="og:locale" content="en_US">
@@ -49,7 +49,8 @@
       {"@type": "ListItem", "position": 4, "name": "Today's Seoul Route Builder — pick 2–5 places, the order, the ride and the way home", "url": "https://koreatravelbible.com/tools/day-route/"},
       {"@type": "ListItem", "position": 5, "name": "Seoul Transit Map for Tourists — AREX, lines 2·3·4·5·6 and airport buses", "url": "https://koreatravelbible.com/tools/seoul-transit-map/"},
       {"@type": "ListItem", "position": 6, "name": "Incheon Airport to hotel transfer cost — AREX, limousine and taxi by area (2026)", "url": "https://koreatravelbible.com/tools/airport-transfer/"},
-      {"@type": "ListItem", "position": 7, "name": "Incheon Airport after the last train — night buses, taxi and the first train (2026)", "url": "https://koreatravelbible.com/tools/night-arrival/"}
+      {"@type": "ListItem", "position": 7, "name": "Incheon Airport after the last train — night buses, taxi and the first train (2026)", "url": "https://koreatravelbible.com/tools/night-arrival/"},
+      {"@type": "ListItem", "position": 8, "name": "Seoul subway locker size check — does your suitcase fit? (2026)", "url": "https://koreatravelbible.com/tools/locker-fit/"}
     ]
   }
 }
@@ -111,7 +112,7 @@ footer a{color:var(--brand);font-weight:600}
 <header>
   <div class="wrap">
     <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tools</div></div>
-    <h1 data-i18n="h1">Seven free tools for a Korea trip — cards, fares, a checklist, transit, a route, a map and the last train</h1>
+    <h1 data-i18n="h1">Eight free tools for a Korea trip — cards, fares, a checklist, transit, a route, a map, the last train and the locker check</h1>
     <p data-i18n="sub">No login, no app. They run in the browser and compute everything on the phone.</p>
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
@@ -153,6 +154,12 @@ footer a{color:var(--brand);font-weight:600}
     <span class="go" data-i18n="go7">Open the night-arrival tool</span>
     <div class="meta" data-i18n="meta7">EN · 日本語 · 繁中 · 简体 · ES · times checked 2026-12-09</div>
   </a>
+  <a class="tool" href="/tools/locker-fit/" id="t8">
+    <h2 data-i18n="title8">7 · Will your suitcase fit the subway locker? S, M or L</h2>
+    <p data-i18n="desc8">Seoul Metro's T-Locker is 50 cm wide and 60 cm high in all three sizes — only the depth differs (30, 45, 90 cm). Pick a 20, 24, 28 or 32-inch case, or type its three sides: the page says which box takes it, how it goes in, the price for your hours (₩2,200 / 3,300 / 4,400 for four hours on a weekday) and when the staffed counter or a luggage shop is the better answer.</p>
+    <span class="go" data-i18n="go8">Check your case</span>
+    <div class="meta" data-i18n="meta8">EN · 日本語 · 繁中 · 简体 · ES · sizes and fares checked 2026-12-09</div>
+  </a>
   <a class="tool" href="/tools/seoul-transit-map/" id="t4">
     <h2 data-i18n="title4">＋ Seoul transit map for tourists</h2>
     <p data-i18n="desc4">One schematic with the lines a visitor actually rides: AREX from Incheon, the Line 2 loop, the palace and Myeongdong axis on Lines 3 and 4, and 5 and 6 — plus the 6001, 6002 and 6015 airport limousines and the N night buses with their departure times.</p>
@@ -192,7 +199,7 @@ footer a{color:var(--brand);font-weight:600}
 (function(){
 "use strict";
 var T={
-en:{kicker:"Korea Travel Bible · free tools",h1:"Seven free tools for a Korea trip — cards, fares, a checklist, transit, a route, a map and the last train",
+en:{kicker:"Korea Travel Bible · free tools",h1:"Eight free tools for a Korea trip — cards, fares, a checklist, transit, a route, a map, the last train and the locker check",
 sub:"No login, no app. They run in the browser and compute everything on the phone.",
 title1:"1 · Korean cards to show: taxi, bus, pharmacy, Olive Young",
 desc1:"Five tabs on one screen: the taxi card for the driver (your address in large type, stop here, the trunk, a foreign card, T-money, the toll), the bus card — does this bus go to Seoul Station, tell me when to get off — with the cash top-up line for a convenience-store counter, pharmacy lines by symptom, Olive Young product and tax-refund lines, and the restaurant order and allergy card. Korean large enough to hold up, with copy and read-aloud.",
@@ -204,7 +211,7 @@ title3:"3 · Seoul airport bus, subway & Climate Card calculator",
 desc3:"AREX Express, AREX all-stop, the airport limousine and the Climate Card passes, priced for your own days and rides — with the break-even line for each pass.",
 go3:"Open the calculator",meta3:"EN · 日本語 · 繁中 · 简体 · ES · fares checked 2026-12-04",
 title6:"5 · Incheon Airport to your hotel: what it costs",
-title7:"6 · Incheon Airport after the last train: night bus, taxi or 05:08",desc7:"Landing after 21:00? Enter the terminal, the landing time and the area of Seoul: the last AREX train, the four night buses N6701, N6002, N6703 and N6000 with every departure (₩17,000–18,000), the two empty hours between 01:45 and 03:20, and the fixed taxi fare — all from the operators' own 2026 timetables.",go7:"Open the night-arrival tool",meta7:"EN · 日本語 · 繁中 · 简体 · ES · times checked 2026-12-09",
+title7:"6 · Incheon Airport after the last train: night bus, taxi or 05:08",title8:"7 · Will your suitcase fit the subway locker? S, M or L",desc8:"All three T-Locker boxes are 50 cm wide and 60 cm high; only the depth changes (30, 45, 90 cm). Pick a case or type its three sides: the box, the way in, the price for your hours and the staffed-counter alternative.",go8:"Check your case",meta8:"EN · 日本語 · 繁中 · 简体 · ES · sizes and fares checked 2026-12-09",desc7:"Landing after 21:00? Enter the terminal, the landing time and the area of Seoul: the last AREX train, the four night buses N6701, N6002, N6703 and N6000 with every departure (₩17,000–18,000), the two empty hours between 01:45 and 03:20, and the fixed taxi fare — all from the operators' own 2026 timetables.",go7:"Open the night-arrival tool",meta7:"EN · 日本語 · 繁中 · 简体 · ES · times checked 2026-12-09",
 desc6:"Pick your hotel area and compare the AREX trains, the airport limousine (route number and stop) and the taxi — Seoul's fixed airport zone fare or the official meter — per person and for your group. Free iframe widget for blogs.",
 go6:"Open the fare calculator",meta6:"EN · 日本語 · 繁中 · 简体 · ES · 9 hotel areas · fares checked 2026-12-09",
 title4:"＋ Seoul transit map for tourists",
@@ -220,7 +227,7 @@ exitD:"The one-page cheat sheet is free; the 109-spot map pack opens each place 
 exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"PDF · one page · free download",
 exitPaidT:"$4.99 → $4.00 · 1-Tap 109-Spot Naver Map Pack",exitPaidS:"109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them · code KTBWEEK20 until 13 Dec 2026, 09:00 KST",
 foot:"Korea Travel Bible · © 2026. Facts dated 2026-11-28."},
-es:{kicker:"Korea Travel Bible · herramientas gratis",h1:"Siete herramientas gratis para tu viaje a Corea: tarjetas, lista, transporte, ruta, aeropuerto, mapa y el último tren",
+es:{kicker:"Korea Travel Bible · herramientas gratis",h1:"Ocho herramientas gratis para tu viaje a Corea: tarjetas, lista, transporte, ruta, aeropuerto, mapa, el último tren y la taquilla",
 sub:"Sin registro y sin app. Funcionan en el navegador y calculan todo en el teléfono.",
 title1:"1 · Tarjetas para enseñar en coreano: taxi, bus, farmacia, Olive Young",
 desc1:"Cinco pestañas en una pantalla: la tarjeta de taxi para el conductor (tu dirección en grande, pare aquí, maletero, tarjeta extranjera, T-money, peaje), la de bus —¿va este bus a la Estación de Seúl? avíseme cuándo bajarme— con la frase de recarga en efectivo para el mostrador, las líneas de farmacia por síntoma, las de Olive Young y la devolución de impuestos, y la tarjeta de pedir y alergias del restaurante. Coreano en grande para enseñarlo, con copiar y leer en voz alta.",
@@ -232,7 +239,7 @@ title3:"3 · Calculadora del bus, metro y Climate Card de Seúl",
 desc3:"AREX exprés, AREX con paradas, el bus limusina y los pases Climate Card, con el precio para tus días y tus trayectos, y el punto en que cada pase sale a cuenta.",
 go3:"Abrir la calculadora",meta3:"EN · 日本語 · 繁中 · 简体 · ES · tarifas revisadas el 2026-12-04",
 title6:"5 · Del aeropuerto de Incheon a tu hotel: cuánto cuesta",
-title7:"6 · Aeropuerto de Incheon después del último tren: bus, taxi o el de las 05:08",desc7:"¿Aterrizas después de las 21:00? Elige terminal, hora de llegada y zona de Seúl: el último tren AREX, los cuatro buses nocturnos N6701, N6002, N6703 y N6000 con todas sus salidas (₩17.000–18.000), las dos horas vacías entre las 01:45 y las 03:20 y la tarifa fija del taxi, con los horarios oficiales de 2026.",go7:"Abrir la herramienta nocturna",meta7:"EN · 日本語 · 繁中 · 简体 · ES · horarios comprobados 2026-12-09",
+title7:"6 · Aeropuerto de Incheon después del último tren: bus, taxi o el de las 05:08",title8:"7 · ¿Cabe tu maleta en la taquilla del metro? S, M o L",desc8:"Las tres taquillas T-Locker miden 50 cm de ancho y 60 de alto; solo cambia el fondo (30, 45, 90 cm). Elige una maleta o escribe sus tres lados: la taquilla, cómo entra, el precio según tus horas y la alternativa del mostrador atendido.",go8:"Comprobar mi maleta",meta8:"EN · 日本語 · 繁中 · 简体 · ES · tamaños y tarifas comprobados 2026-12-09",desc7:"¿Aterrizas después de las 21:00? Elige terminal, hora de llegada y zona de Seúl: el último tren AREX, los cuatro buses nocturnos N6701, N6002, N6703 y N6000 con todas sus salidas (₩17.000–18.000), las dos horas vacías entre las 01:45 y las 03:20 y la tarifa fija del taxi, con los horarios oficiales de 2026.",go7:"Abrir la herramienta nocturna",meta7:"EN · 日本語 · 繁中 · 简体 · ES · horarios comprobados 2026-12-09",
 desc6:"Elige la zona de tu hotel y compara los trenes AREX, el bus limusina (número de línea y parada) y el taxi —tarifa fija por zona del aeropuerto u oficial con taxímetro— por persona y para tu grupo. Widget iframe gratis para blogs.",
 go6:"Abrir la calculadora",meta6:"EN · 日本語 · 繁中 · 简体 · ES · 9 zonas · tarifas comprobadas 2026-12-09",
 title4:"＋ Mapa de transporte de Seúl para turistas",
@@ -257,9 +264,9 @@ ogTitle:"Free Korea travel tools — show cards, arrival checklist, transit cost
 ogDesc:"Seven browser tools, no login: airport-to-hotel fares, Korean cards to show, the 2026 K-ETA checklist, transit costs, a Seoul day route, the transit map and the after-last-train plan.",
 locale:"en_US"},
 es:{title:"Herramientas gratis para viajar a Corea 2026",
-desc:"Siete herramientas gratis, sin registro: tarjetas para mostrar, lista de K-ETA, coste del transporte, ruta del día, traslado del aeropuerto, mapa de Seúl y el plan tras el último tren.",
+desc:"Ocho herramientas gratis, sin registro: tarjetas para mostrar, lista de K-ETA, coste del transporte, ruta del día, traslado del aeropuerto, mapa de Seúl, el plan tras el último tren y la taquilla.",
 ogTitle:"Herramientas gratis para viajar a Corea — tarjetas para enseñar, lista de llegada, coste, ruta del día y mapa de Seúl",
-ogDesc:"Siete herramientas en el navegador y sin registro: pedir y alergias en coreano, K-ETA y tarjeta de llegada, el coste del transporte, la ruta del día, el traslado del aeropuerto, el mapa de Seúl y el plan tras el último tren.",
+ogDesc:"Ocho herramientas en el navegador y sin registro: pedir y alergias en coreano, K-ETA y tarjeta de llegada, el coste del transporte, la ruta del día, el traslado del aeropuerto, el mapa de Seúl, el plan tras el último tren y la taquilla.",
 locale:"es_ES"}};
 
 var lang="en";

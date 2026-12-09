@@ -38,7 +38,7 @@ EXTRA = [
     "/", "/cheat-sheet/", "/free/", "/tools/", "/tools/order-card/",
     "/tools/arrival-checklist/", "/tools/subway-cost-calc/", "/tools/day-route/",
     "/tools/seoul-transit-map/", "/tools/airport-transfer/", "/embed/airport-transfer/",
-    "/tools/night-arrival/",
+    "/tools/night-arrival/", "/tools/locker-fit/",
     "/hub/around/", "/hub/speak/", "/hub/nearby/", "/hub/nearby/ja/", "/hub/nearby/tw/",
     "/hub/nearby/es/", "/hub/nearby/cn/", "/korea-japan/",
     "/about.html", "/contact.html", "/privacy.html", "/terms.html",
@@ -52,7 +52,7 @@ EXTRA = [
 
 SECTION_ORDER = [
     ("editions", "Editions, cheat sheet and editorial pages"),
-    ("tools", "Free tools (seven) and the embeddable widget"),
+    ("tools", "Free tools (eight) and the embeddable widget"),
     ("hub", "Korea Travel Bible Hub — nearby, around, speak"),
     ("alerts", "Travel alerts — the dated issue timeline"),
     ("arrival", "Arrival guides in five languages"),

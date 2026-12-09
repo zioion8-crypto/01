@@ -280,6 +280,7 @@ def body_en():
     P.append('<a href="/alerts/" data-k="rel3">%s</a>' % t["rel3"])
     P.append('<a href="/near/seoul/euljiro/" data-lh="near" data-k="rel4">%s</a>' % t["rel4"])
     P.append('<a href="/hub/nearby/" data-k="rel5">%s</a>' % t["rel5"])
+    P.append('<a href="/tools/locker-fit/" data-k="rel6">%s</a>' % t["rel6"])
     P.append("</div></section>")
     return "\n".join(P)
 
