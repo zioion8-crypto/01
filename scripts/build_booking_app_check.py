@@ -452,14 +452,14 @@ def build_cn():
         ("Naver Map", "店家有 Naver 订位",
          "护照认证后可订", "在 Naver 用护照照片加人脸识别认证一次，之后在 Naver Map 里订位、点单、付款。姓名和出生日期要与账号一致。"),
         ("Tabling", "门口有候位平板",
-         "手机排不了，到店登记", "Tabling 的App要韩国号码加 PASS／KCB 认证。到店用门口平板或请店员手动登记，有些平板收外国号码。开开店时或午后去。"),
+         "手机排不了，到店登记", "Tabling 的App要韩国号码加 PASS／KCB 认证。到店用门口平板或请店员手动登记，有些平板收外国号码。开店时或午后去。"),
         ("KakaoTalk・KakaoMap", "店家页有订位按钮",
          "免费订位可行", "付款走 KakaoPay，需要韩国账户和卡。要收订金的，问店家能否换方式，或改用 CATCHTABLE Global。"),
         ("电话・Instagram 私信", "没有以上任何入口",
          "打电话最稳", "政府调查中 95% 的餐厅用电话接订位。14:00–17:00 打，依序说日期、时间、人数。私信只作书面记录。"),
     ]
-    route_html = "\n".join('<tr><td><b>%s</b><span class="dim">%s</span></td><td class="v-ok">%s</td><td>%s</td></tr>'
-                           % (a, b, d, e) for a, b, d, e in route_rows)
+    route_html = "\n".join('<tr><td><b>%s</b><span class="v-ok">%s</span><span class="dim">%s</span></td><td>%s</td></tr>'
+                           % (a, d, b, e) for a, b, d, e in route_rows)
     dep_items = "\n".join("<li>%s</li>" % c["dep%d" % i] for i in range(1, 7))
     cl_items = "\n".join("<li>%s</li>" % c["cl%d" % i] for i in range(1, 7))
     ask_items = "\n".join("<li>%s</li>" % c["ask%d" % i] for i in range(1, 6))
@@ -500,13 +500,15 @@ h1{{font-size:1.36rem;line-height:1.3;margin:.35em 0 .4em}}
 .panel{{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 13px;margin:0 0 13px}}
 h2{{font-size:1rem;margin:0 0 8px}}
 p.lead{{font-size:.84rem;color:var(--ink2);margin:0 0 9px}}
-table{{width:100%;border-collapse:collapse;font-size:.76rem;margin:4px 0 0}}
+table{{width:100%;border-collapse:collapse;font-size:.76rem;margin:4px 0 0;table-layout:fixed}}
 th,td{{text-align:left;padding:7px 5px;border-bottom:1px solid var(--line);vertical-align:top}}
 th{{background:#f8f2e7;color:var(--ink2);font-size:.7rem;font-weight:700}}
 td b{{color:var(--brand);display:block;font-size:.78rem}}
 td .dim{{display:block;color:var(--ink2);font-size:.7rem;line-height:1.4;margin-top:2px}}
 td .dim2{{display:block;color:#8a7f70;font-size:.66rem;line-height:1.4;margin-top:1px}}
-td.v-ok{{color:var(--ok);font-weight:700}}
+td.v-ok, span.v-ok{{color:var(--ok);font-weight:700}}
+td span.v-ok{{display:block;font-size:.74rem;margin-top:2px}}
+td span.dim{{display:block;color:var(--ink2);font-size:.7rem;line-height:1.4;margin-top:2px}}
 .band{{border:1px solid var(--line);border-radius:11px;padding:10px;margin:0 0 8px;background:#fffdfa}}
 .band .bt{{font-weight:800;font-size:.9rem;color:var(--brand)}}
 .band p{{margin:3px 0 0;font-size:.82rem;color:var(--ink2)}}
@@ -539,6 +541,7 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 <h2>{c["tab_h"]}</h2>
 <p class="lead">{c["tab_lead"]}</p>
 <table>
+<colgroup><col style="width:40%"><col style="width:17%"><col style="width:21%"><col style="width:22%"></colgroup>
 <thead><tr><th>{c["th_app"]}</th><th>{c["th_num"]}</th><th>{c["th_card"]}</th><th>{c["th_dep"]}</th></tr></thead>
 <tbody>
 {''.join(rows)}
@@ -551,7 +554,8 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 <h2>你的餐厅用哪个入口（本页没有脚本，下表是固定对照）</h2>
 <p class="lead">在门口看到的标识或按钮，决定你能不能自己订。</p>
 <table>
-<thead><tr><th>入口</th><th>结果</th><th>怎么做</th></tr></thead>
+<colgroup><col style="width:40%"><col style="width:60%"></colgroup>
+<thead><tr><th>入口</th><th>怎么做</th></tr></thead>
 <tbody>
 {route_html}
 </tbody>
