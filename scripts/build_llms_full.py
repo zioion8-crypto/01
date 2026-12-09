@@ -30,6 +30,7 @@ from datetime import datetime, timezone, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAIN = "https://koreatravelbible.com"
 CN = "https://cn.koreatravelbible.com"
+ALERTS_DATE = '2026-12-10'   # set with the edition; the build_alerts_pages.py stamp is the source
 OUT = os.path.join(ROOT, "llms-full.txt")
 KST = timezone(timedelta(hours=9))
 
@@ -163,6 +164,8 @@ def build():
               "/alipay-wechat-korea-2026/", "/incheon-midnight-bus-2026/",
               "/ktx-korail-booking-2026/", "/seoul-tax-refund-myeongdong-seongsu-2026/"]:
         entries.setdefault(CN + p, ("2026-12-09", "", ""))
+    # the Chinese alerts page is rebuilt with the other four editions, so it follows that date
+    entries[CN + "/alerts/"] = (ALERTS_DATE, "", "")
 
     for p in EXTRA:
         entries.setdefault(MAIN + p, ("", "", ""))

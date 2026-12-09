@@ -1312,6 +1312,9 @@ def update_main_sitemap():
     for lang in ('en', 'ja', 'tw', 'es'):
         loc = f'{BASE}/{lang}/alerts/'
         if f'<loc>{loc}</loc>' in xml:
+            # an existing entry keeps its URL; only the lastmod is re-stamped
+            xml = re.sub(r'(<loc>' + re.escape(loc) + r'</loc>\s*<lastmod>)[^<]*(</lastmod>)',
+                         lambda m: m.group(1) + STAMP_DATE + m.group(2), xml, count=1)
             continue
         block = SITEMAP_BLOCK.format(loc=loc, mod=STAMP_DATE, xalts=sitemap_xalts())
         xml = xml.replace('</urlset>', block + '</urlset>')
