@@ -1478,17 +1478,12 @@ def main():
 
     main_urls = [(u, al) for u, al in urls if CN_HOST not in u]
     cn_urls = [(u, al) for u, al in urls if CN_HOST in u]
-    # Hand-built pages on the cn host that the /near/ generator does not produce
-    # (scripts/build_airport_transfer.py writes it): keep them in the cn sitemap
-    # across every daily regeneration.
-    cn_urls = cn_urls + [
-        ("https://cn.koreatravelbible.com/airport-transfer/",
-         [("zh-Hans", "https://cn.koreatravelbible.com/airport-transfer/"),
-          ("en", "https://koreatravelbible.com/tools/airport-transfer/"),
-          ("ja", "https://koreatravelbible.com/tools/airport-transfer/?lang=ja"),
-          ("zh-Hant", "https://koreatravelbible.com/tools/airport-transfer/?lang=tw"),
-          ("es", "https://koreatravelbible.com/tools/airport-transfer/?lang=es"),
-          ("x-default", "https://koreatravelbible.com/tools/airport-transfer/")])]
+    # Hand-built pages on the cn host (scripts/build_airport_transfer.py writes
+    # /airport-transfer/) are NOT added here: since 2026-12-09 they live in the
+    # worker's CN_PAGES list, which is the canonical Chinese sitemap at
+    # cn.koreatravelbible.com/sitemap.xml. Listing one there and here listed the
+    # same URL in two sitemaps of the same host (P3-SM1), so this list carries
+    # only the pages the /near/ generator itself renders.
     rep = {"generated": today, "verifiedDate": data["meta"].get("verifiedDate"),
            "page_types": len(defs), "pages_total": len(urls),
            "by_kind": {k: sum(1 for v in defs.values() if v[0] == k)
