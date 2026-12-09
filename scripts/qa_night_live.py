@@ -76,6 +76,7 @@ def main():
             pg.goto("https://koreatravelbible.com/tools/night-arrival/?lang=%s" % lg, wait_until="load")
             pg.wait_for_timeout(900)
             print(lg.upper(), json.dumps(pg.evaluate(PROBE), ensure_ascii=False))
+            print("  related:", pg.eval_on_selector_all("#related a", "els=>els.map(e=>e.getAttribute('href'))"))
             pg.screenshot(path=OUT+"/live-night-arrival-390-%s.png" % name, full_page=True)
 
         pg.goto("https://cn.koreatravelbible.com/night-arrival/", wait_until="load")
