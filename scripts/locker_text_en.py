@@ -10,7 +10,7 @@ TEXT = {}
 
 TEXT["en"] = {
     "title": "Seoul locker size check: does your suitcase fit? (2026)",
-    "desc": "T-Locker sizes S 50x30x60, M 50x45x60, L 50x90x60 cm; ₩2,200 / 3,300 / 4,400 for four hours on a weekday. Enter your case: which box takes it, how it goes in, what it costs for your hours, and when the staffed counter is the better answer. Checked 9 December 2026.",
+    "desc": "T-Locker S/M/L sizes and ₩2,200–4,400 for four hours: enter your case and see which box fits, how it goes in and the cost. Checked 2026-12-09.",
     "og": "Will your suitcase fit a Seoul subway locker? Sizes and prices, 2026",
     "kick": "Seoul subway lockers · T-Locker sizes and 2026 prices · checked 9 December 2026",
     "h1": "Will your suitcase fit the Seoul subway locker? Three sizes, one answer",

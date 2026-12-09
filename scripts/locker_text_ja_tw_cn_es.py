@@ -480,7 +480,7 @@ TEXT["cn"] = {
 
 TEXT["es"] = {
     "title": "Taquillas del metro de Seúl: ¿cabe tu maleta? (2026)",
-    "desc": "T-Locker: S 50×30×60, M 50×45×60, L 50×90×60 cm; ₩2.200 / 3.300 / 4.400 por cuatro horas en día laborable. Escribe tu maleta: qué taquilla la admite, cómo entra, cuánto cuesta según tus horas y cuándo conviene el mostrador atendido. Comprobado el 9 de diciembre de 2026.",
+    "desc": "Taquillas T-Locker S/M/L, ₩2.200–4.400 por cuatro horas: elige tu maleta y mira qué taquilla entra, cómo y cuánto cuesta. Revisado 2026-12-09.",
     "og": "¿Cabe tu maleta en una taquilla del metro de Seúl? Tamaños y precios 2026",
     "kick": "Taquillas del metro de Seúl · tamaños y precios 2026 de T-Locker · comprobado el 9 de diciembre de 2026",
     "h1": "¿Cabe tu maleta en la taquilla del metro de Seúl? Tres tamaños, una respuesta",

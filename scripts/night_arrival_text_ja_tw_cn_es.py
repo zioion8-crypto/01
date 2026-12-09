@@ -485,7 +485,7 @@ TEXT["cn"] = {
 # ---------------------------------------------------------------- Spanish
 TEXT["es"] = {
     "title": "Llegada de noche a Incheon: último tren, bus y taxi (2026)",
-    "desc": "Último tren del aeropuerto de Incheon: 22:48 en T1 y 22:40 en T2; el tren que para en todas a la estación de Seúl, 23:38 y 23:32. Después, buses nocturnos N6701, N6002, N6000 y N6703 (₩17.000–18.000) hasta las 01:45, un hueco hasta las 03:20 y luego taxi. Datos comprobados el 9-12-2026.",
+    "desc": "Último AREX 22:48 T1 / 22:40 T2; buses nocturnos N6701–N6703 hasta 01:45, corte hasta 03:20 y taxi por zona. Revisado el 2026-12-09.",
     "og": "Aeropuerto de Incheon de noche: último tren, bus nocturno y taxi (2026)",
     "kick": "Aeropuerto de Incheon después del último tren · horarios y tarifas 2026 · leídos en las webs de los operadores el 9 de diciembre de 2026",
     "h1": "Aeropuerto de Incheon después del último tren: bus nocturno, taxi o el tren de las 05:08",
