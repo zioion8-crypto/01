@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <title>Free Korea travel tools 2026: fares, cards, checklist</title>
-<meta name="description" content="Six free Korea travel tools in the browser, no login: airport-to-hotel fares, cards to show, a K-ETA and e-Arrival checklist, transit costs, a day-route builder, a transit map.">
+<meta name="description" content="Six free Korea travel tools, no login: airport-to-hotel fares, cards to show, a K-ETA checklist, transit costs, a day route and a transit map.">
 <!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32x32.png">
@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/">
 <meta property="og:title" content="Free Korea travel tools — show cards, arrival checklist, transit cost, day route, transit map">
-<meta property="og:description" content="Four core browser tools plus a Seoul transit map, no login: Korean cards to show (taxi, pharmacy, Olive Young, restaurant order), 2026 K-ETA and e-Arrival Card checklist, airport and daily transit cost, and a Seoul day-route builder for 2–5 places.">
+<meta property="og:description" content="Six browser tools, no login: airport-to-hotel fares, Korean cards to show, the 2026 K-ETA checklist, transit costs, a Seoul day route and the transit map.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/tools/">
 <meta property="og:locale" content="en_US">
@@ -110,7 +110,7 @@ footer a{color:var(--brand);font-weight:600}
 <header>
   <div class="wrap">
     <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tools</div></div>
-    <h1 data-i18n="h1">Six free tools for a Korea trip — plus the Seoul transit map</h1>
+    <h1 data-i18n="h1">Six free tools for a Korea trip — cards, fares, a checklist, transit, a route and a map</h1>
     <p data-i18n="sub">No login, no app. They run in the browser and compute everything on the phone.</p>
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
@@ -185,7 +185,7 @@ footer a{color:var(--brand);font-weight:600}
 (function(){
 "use strict";
 var T={
-en:{kicker:"Korea Travel Bible · free tools",h1:"Six free tools for a Korea trip — plus the Seoul transit map",
+en:{kicker:"Korea Travel Bible · free tools",h1:"Six free tools for a Korea trip — cards, fares, a checklist, transit, a route and a map",
 sub:"No login, no app. They run in the browser and compute everything on the phone.",
 title1:"1 · Korean cards to show: taxi, bus, pharmacy, Olive Young",
 desc1:"Five tabs on one screen: the taxi card for the driver (your address in large type, stop here, the trunk, a foreign card, T-money, the toll), the bus card — does this bus go to Seoul Station, tell me when to get off — with the cash top-up line for a convenience-store counter, pharmacy lines by symptom, Olive Young product and tax-refund lines, and the restaurant order and allergy card. Korean large enough to hold up, with copy and read-aloud.",
@@ -212,7 +212,7 @@ exitD:"The one-page cheat sheet is free; the 109-spot map pack opens each place 
 exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"PDF · one page · free download",
 exitPaidT:"$4.99 → $4.00 · 1-Tap 109-Spot Naver Map Pack",exitPaidS:"109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them · code KTBWEEK20 until 13 Dec 2026, 09:00 KST",
 foot:"Korea Travel Bible · © 2026. Facts dated 2026-11-28."},
-es:{kicker:"Korea Travel Bible · herramientas gratis",h1:"Cuatro herramientas básicas gratis para tu viaje a Corea — y el mapa de transporte de Seúl",
+es:{kicker:"Korea Travel Bible · herramientas gratis",h1:"Seis herramientas gratis para tu viaje a Corea: tarjetas, lista, transporte, ruta, aeropuerto y mapa",
 sub:"Sin registro y sin app. Funcionan en el navegador y calculan todo en el teléfono.",
 title1:"1 · Tarjetas para enseñar en coreano: taxi, bus, farmacia, Olive Young",
 desc1:"Cinco pestañas en una pantalla: la tarjeta de taxi para el conductor (tu dirección en grande, pare aquí, maletero, tarjeta extranjera, T-money, peaje), la de bus —¿va este bus a la Estación de Seúl? avíseme cuándo bajarme— con la frase de recarga en efectivo para el mostrador, las líneas de farmacia por síntoma, las de Olive Young y la devolución de impuestos, y la tarjeta de pedir y alergias del restaurante. Coreano en grande para enseñarlo, con copiar y leer en voz alta.",
@@ -243,14 +243,14 @@ foot:"Korea Travel Bible · © 2026. Datos fechados el 2026-11-28."}
 
 var META={
 en:{title:"Free Korea travel tools 2026: fares, cards, checklist",
-desc:"Six free Korea travel tools in the browser, no login: airport-to-hotel fares, cards to show, a K-ETA and e-Arrival checklist, transit costs, a day-route builder, a transit map.",
+desc:"Six free Korea travel tools, no login: airport-to-hotel fares, cards to show, a K-ETA checklist, transit costs, a day route and a transit map.",
 ogTitle:"Free Korea travel tools — show cards, arrival checklist, transit cost, day route, transit map",
-ogDesc:"Five browser tools plus a Seoul transit map, no login: Korean cards to show (taxi, pharmacy, Olive Young, restaurant order), 2026 K-ETA and e-Arrival Card checklist, airport and daily transit cost, and a Seoul day-route builder for 2–5 places.",
+ogDesc:"Six browser tools, no login: airport-to-hotel fares, Korean cards to show, the 2026 K-ETA checklist, transit costs, a Seoul day route and the transit map.",
 locale:"en_US"},
 es:{title:"Herramientas gratis para viajar a Corea 2026",
-desc:"Cinco herramientas gratis en el navegador, sin registro: tarjetas para mostrar, lista de K-ETA y llegada, coste del transporte, ruta del día y mapa de Seúl.",
+desc:"Seis herramientas gratis, sin registro: tarjetas para mostrar, lista de K-ETA, coste del transporte, ruta del día, traslado del aeropuerto y mapa de Seúl.",
 ogTitle:"Herramientas gratis para viajar a Corea — tarjetas para enseñar, lista de llegada, coste, ruta del día y mapa de Seúl",
-ogDesc:"Cuatro herramientas básicas y el mapa de transporte de Seúl, en el navegador y sin registro: pedir y alergias en coreano, K-ETA y tarjeta de llegada, el coste del transporte y la ruta del día.",
+ogDesc:"Seis herramientas en el navegador y sin registro: pedir y alergias en coreano, K-ETA y tarjeta de llegada, el coste del transporte, la ruta del día, el traslado del aeropuerto y el mapa de Seúl.",
 locale:"es_ES"}};
 
 var lang="en";

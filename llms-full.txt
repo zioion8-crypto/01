@@ -71,7 +71,7 @@
 ## Free tools (six) and the embeddable widget (8)
 
 - [Incheon Airport to hotel fare — embeddable — Korea Travel Bible](https://koreatravelbible.com/embed/airport-transfer/)
-- [Free Korea travel tools 2026: fares, cards, checklist](https://koreatravelbible.com/tools/) — Six free Korea travel tools in the browser, no login: airport-to-hotel fares, cards to show, a K-ETA and e-Arrival checklist, transit costs, a day-route builder, a transit map. (checked 2026-12-08)
+- [Free Korea travel tools 2026: fares, cards, checklist](https://koreatravelbible.com/tools/) — Six free Korea travel tools, no login: airport-to-hotel fares, cards to show, a K-ETA checklist, transit costs, a day route and a transit map. (checked 2026-12-09)
 - [Incheon Airport to hotel: taxi, bus, AREX fares 2026](https://koreatravelbible.com/tools/airport-transfer/) — Incheon Airport to Myeongdong, Hongdae, Gangnam and 6 more hotel areas: AREX ₩13,000, limousine ₩17,000, taxi from ₩70,000 fixed. Per person and group totals. (checked 2026-12-09)
 - [Korea arrival checklist 2026: K-ETA & e-Arrival Card, free](https://koreatravelbible.com/tools/arrival-checklist/) — Pick your nationality and arrival date: whether the K-ETA exemption covers the trip (to 31 Dec 2027), when to file the free e-Arrival Card, which transit card. (checked 2026-12-08)
 - [Seoul route planner 2026: pick 2–5 places, ride & way home](https://koreatravelbible.com/tools/day-route/) — Pick 2 to 5 places in Seoul and this free tool orders them: subway line, bus number, minutes and fare between stops, a free place at each, the way home. (checked 2026-12-08)

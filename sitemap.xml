@@ -147,7 +147,7 @@
 
   <url>
     <loc>https://koreatravelbible.com/tools/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/"/>
@@ -190,6 +190,7 @@
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/airport-transfer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/airport-transfer/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/airport-transfer/?lang=ja"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/airport-transfer/?lang=tw"/>
