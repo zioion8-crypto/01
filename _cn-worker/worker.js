@@ -291,12 +291,12 @@ const CN_PAGES = [
      page now links the other Chinese pages, the free tools and the hub map.
      2026-12-08: every title cut to 70 bytes or less for the Bing site scan, so all
      seven pages changed that day and carry that lastmod. */
-  { path: '/', lastmod: '2026-12-09', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/', lastmod: '2026-12-10', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/incheon-midnight-bus-2026/', lastmod: '2026-12-08', priority: '0.85' },
   { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-08', priority: '0.85' },
   { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-08', priority: '0.85' },
   { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-08', priority: '0.85' },
-  { path: '/hub/nearby/cn/', lastmod: '2026-12-09', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/hub/nearby/cn/', lastmod: '2026-12-10', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/arrival/', lastmod: '2026-12-08', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-09: the issue-timeline alert page (/cn/alerts/, the KORAIL strike notice
      for 10 December). A crisis page: no affiliate link, and the Chinese edition carries
