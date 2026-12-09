@@ -75,9 +75,10 @@
     return s.en;
   }
   function addrOf(s) {
-    var l = chinese();
+    var l = H.lang();
     if (l === 'cn') return s.addrCn || s.addr;
     if (l === 'zh') return s.addrZh || s.addr;
+    if (l === 'ja') return s.addrJa || s.addr;
     return s.addr;
   }
   /* A dated alert on the place (a closure, a suspended service, a season that has
@@ -883,7 +884,7 @@
       if (q) {
         var hay = (s.en + ' ' + s.kr + ' ' + s.area + ' ' + s.grp + ' ' + grpName(s.grp) + ' ' +
           cityName(s.city) + ' ' + s.addr + ' ' + (s.cn || '') + ' ' + (s.zh || '') + ' ' + (s.ja || '') + ' ' +
-          (s.addrCn || '') + ' ' + (s.addrZh || '') + ' ' + catName(s.cat)).toLowerCase();
+          (s.addrCn || '') + ' ' + (s.addrZh || '') + ' ' + (s.addrJa || '') + ' ' + catName(s.cat)).toLowerCase();
         if (hay.indexOf(q) === -1) return false;
       }
       return true;

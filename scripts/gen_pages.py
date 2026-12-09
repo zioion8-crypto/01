@@ -55,7 +55,7 @@ HREFLANG = {"en": "en", "ja": "ja", "tw": "zh-Hant", "cn": "zh-Hans", "es": "es"
 LANGS = ["en", "ja", "tw", "cn", "es"]
 
 NAMEKEY = {"en": "en", "ja": "ja", "tw": "zh", "cn": "cn", "es": "en"}
-ADDRKEY = {"en": "addr", "ja": "addr", "tw": "addrZh", "cn": "addrCn", "es": "addr"}
+ADDRKEY = {"en": "addr", "ja": "addrJa", "tw": "addrZh", "cn": "addrCn", "es": "addr"}
 MAPKEY = {"en": "google", "ja": "google", "tw": "google", "cn": "naver", "es": "google"}
 
 # The live entry of each language's nearby hub (verified 200 on 2026-12-08).
