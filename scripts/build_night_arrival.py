@@ -142,6 +142,39 @@ def body_en():
     for i in (1, 2, 3):
         P.append('<div class="band b%d"><div class="bt" data-k="s%dt">%s</div>'
                  '<p data-k="s%db">%s</p></div>' % (i, i, t["s%dt" % i], i, t["s%db" % i]))
+    P.append('<p class="jump"><a href="#calc" data-k="calc_h">%s</a></p>' % t["calc_h"])
+    P.append("</div></section>")
+
+    # master table
+    P.append('<section class="panel" id="table">')
+    P.append('<h2 data-k="tab_h">%s</h2>' % t["tab_h"])
+    P.append('<div class="tscroll"><table class="mt"><thead><tr>'
+             '<th data-k="th_mode">%s</th><th data-k="th_t1">%s</th><th data-k="th_t2">%s</th>'
+             '<th data-k="th_fare">%s</th><th data-k="th_to">%s</th></tr></thead><tbody>'
+             % (t["th_mode"], t["th_t1"], t["th_t2"], t["th_fare"], t["th_to"]))
+    for kind, namek, subk, t1, t2, fare, to, attrs in master_rows():
+        no = attrs.get("no", "")
+        b = '<b data-k="%s"%s>%s</b>' % (namek, (' data-no="%s"' % no) if no else "",
+                                         t[namek].replace("{no}", no))
+        small = ('<small data-k="%s">%s</small>' % (subk, t[subk])) if subk else ""
+        P.append('<tr class="k-%s"><td data-lk="th_mode" data-l="%s"><span class="v">%s%s</span></td>'
+                 '<td data-lk="th_t1" data-l="%s"><span class="v">%s</span></td>'
+                 '<td data-lk="th_t2" data-l="%s"><span class="v">%s</span></td>'
+                 '<td data-lk="th_fare" data-l="%s"><span class="v">%s</span></td>'
+                 '<td data-lk="th_to" data-l="%s"><span class="v">%s</span></td></tr>'
+                 % (kind, t["th_mode"], b, small, t["th_t1"], t1, t["th_t2"], t2,
+                    t["th_fare"], fare, t["th_to"], to))
+    P.append("</tbody></table></div>")
+    P.append('<p class="foot" data-k="tab_note">%s</p>' % t["tab_note"])
+    P.append("</section>")
+
+    # checklist
+    P.append('<section class="panel" id="checklist">')
+    P.append('<h2 data-k="chk_h">%s</h2><div class="chk">' % t["chk_h"])
+    for i in range(1, 6):
+        P.append('<div class="ci"><div class="cn">%d</div><div><b data-k="chk%dt">%s</b>'
+                 '<p data-k="chk%db">%s</p></div></div>'
+                 % (i, i, t["chk%dt" % i], i, t["chk%db" % i]))
     P.append("</div></section>")
 
     # calculator
@@ -168,29 +201,6 @@ def body_en():
     P.append('<select id="dest">%s</select>' % opts)
     P.append('<div class="out" id="out" aria-live="polite"></div>')
     P.append('<p class="foot" data-k="calc_foot">%s</p>' % t["calc_foot"])
-    P.append("</section>")
-
-    # master table
-    P.append('<section class="panel" id="table">')
-    P.append('<h2 data-k="tab_h">%s</h2>' % t["tab_h"])
-    P.append('<div class="tscroll"><table class="mt"><thead><tr>'
-             '<th data-k="th_mode">%s</th><th data-k="th_t1">%s</th><th data-k="th_t2">%s</th>'
-             '<th data-k="th_fare">%s</th><th data-k="th_to">%s</th></tr></thead><tbody>'
-             % (t["th_mode"], t["th_t1"], t["th_t2"], t["th_fare"], t["th_to"]))
-    for kind, namek, subk, t1, t2, fare, to, attrs in master_rows():
-        no = attrs.get("no", "")
-        b = '<b data-k="%s"%s>%s</b>' % (namek, (' data-no="%s"' % no) if no else "",
-                                         t[namek].replace("{no}", no))
-        small = ('<small data-k="%s">%s</small>' % (subk, t[subk])) if subk else ""
-        P.append('<tr class="k-%s"><td data-lk="th_mode" data-l="%s"><span class="v">%s%s</span></td>'
-                 '<td data-lk="th_t1" data-l="%s"><span class="v">%s</span></td>'
-                 '<td data-lk="th_t2" data-l="%s"><span class="v">%s</span></td>'
-                 '<td data-lk="th_fare" data-l="%s"><span class="v">%s</span></td>'
-                 '<td data-lk="th_to" data-l="%s"><span class="v">%s</span></td></tr>'
-                 % (kind, t["th_mode"], b, small, t["th_t1"], t1, t["th_t2"], t2,
-                    t["th_fare"], fare, t["th_to"], to))
-    P.append("</tbody></table></div>")
-    P.append('<p class="foot" data-k="tab_note">%s</p>' % t["tab_note"])
     P.append("</section>")
 
     # per terminal
@@ -247,15 +257,6 @@ def body_en():
              % (t["cta_label"], t["cta_title"], t["cta_sub"], t["cta_note"]))
     P.append("</section>")
 
-    # checklist
-    P.append('<section class="panel" id="checklist">')
-    P.append('<h2 data-k="chk_h">%s</h2><div class="chk">' % t["chk_h"])
-    for i in range(1, 6):
-        P.append('<div class="ci"><div class="cn">%d</div><div><b data-k="chk%dt">%s</b>'
-                 '<p data-k="chk%db">%s</p></div></div>'
-                 % (i, i, t["chk%dt" % i], i, t["chk%db" % i]))
-    P.append("</div></section>")
-
     # faq
     P.append('<section class="panel" id="faq">')
     P.append('<h2 data-k="faq_h">%s</h2>' % t["faq_h"])
@@ -300,6 +301,8 @@ h3{font-size:.9rem;margin:14px 0 6px;color:var(--brand)}
 .langs button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 13px 15px;margin:0 0 13px}
 .bands{display:grid;gap:8px}
+.jump{margin:10px 0 0}
+.jump a{display:inline-block;font-size:.84rem;font-weight:700;color:var(--brand);text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:8px 11px;background:#fffdfa}
 .band{border:1px solid var(--line);border-radius:11px;padding:10px 11px;background:#fffdfa}
 .band .bt{font-weight:800;font-size:.92rem;color:var(--brand)}
 .band.b3 .bt{color:var(--warn)}

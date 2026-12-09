@@ -55,6 +55,8 @@ h3{font-size:.9rem;margin:14px 0 6px;color:var(--brand)}
 .langs button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 13px 15px;margin:0 0 13px}
 .bands{display:grid;gap:8px}
+.jump{margin:10px 0 0}
+.jump a{display:inline-block;font-size:.84rem;font-weight:700;color:var(--brand);text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:8px 11px;background:#fffdfa}
 .band{border:1px solid var(--line);border-radius:11px;padding:10px 11px;background:#fffdfa}
 .band .bt{font-weight:800;font-size:.92rem;color:var(--brand)}
 .band.b3 .bt{color:var(--warn)}
@@ -157,20 +159,8 @@ footer{font-size:.74rem;color:var(--ink2);line-height:1.55;padding:4px 2px 0}
 <div class="band b1"><div class="bt" data-k="s1t">Landed by 21:45</div><p data-k="s1b">The AREX Express is still there: 22:48 from T1, 22:40 from T2, ₩13,000, 43 minutes to Seoul Station. The all-stop train is the cheaper plan (₩4,750 from T1).</p></div>
 <div class="band b2"><div class="bt" data-k="s2t">Landed 21:45 – 23:15</div><p data-k="s2b">The Express is gone. The all-stop train to Seoul Station runs to 23:38 (T1) and 23:32 (T2). If you are slower than that, the night bus is next.</p></div>
 <div class="band b3"><div class="bt" data-k="s3t">Landed after 23:15</div><p data-k="s3b">No train to Seoul Station. Night buses leave until 01:40–02:10 (₩17,000–18,000), then nothing until 03:20–03:50. In that gap: taxi (₩75,000–95,000 fixed) or wait at the airport for the 05:08 train.</p></div>
+<p class="jump"><a href="#calc" data-k="calc_h">Will your landing time make it?</a></p>
 </div></section>
-<section class="panel calc" id="calc">
-<h2 data-k="calc_h">Will your landing time make it?</h2><p class="lead" data-k="calc_note">Landing time is not the time you can board: immigration and baggage take 40–60 minutes on a busy evening.</p>
-<span class="lbl" data-k="l_term">Where you land</span>
-<div class="seg" id="term" role="group"><button type="button" data-term="t1" aria-pressed="true">Incheon T1</button><button type="button" data-term="t2" aria-pressed="false">Incheon T2</button></div>
-<div class="two">
-<div><label class="lbl" for="land" data-k="l_land">Landing time</label><input id="land" type="time" value="22:30" step="300"></div>
-<div><label class="lbl" for="clear" data-k="l_clear">Immigration + baggage</label><select id="clear"><option value="30" data-k="c30">30 min (fast)</option><option value="45" selected data-k="c45">45 min (normal)</option><option value="60" data-k="c60">60 min (busy)</option></select></div>
-</div>
-<label class="lbl" for="dest" data-k="l_dest">Where you sleep</label>
-<select id="dest"><option value="seoulstation">Seoul Station</option><option value="myeongdong" selected>Myeongdong · Euljiro</option><option value="hongdae">Hongdae</option><option value="gwanghwamun">Gwanghwamun · Insadong</option><option value="dongdaemun">Dongdaemun · DDP</option><option value="gangnam">Gangnam · Express Bus Terminal</option><option value="coex">COEX · Samseong</option><option value="jamsil">Jamsil · Gangbyeon · Gwangnaru</option><option value="mapo">Mapo · Gongdeok</option><option value="cheongnyangni">Cheongnyangni · Heunginjimun</option><option value="itaewon">Itaewon · Yongsan</option><option value="yeouido">Yeouido</option><option value="other">Somewhere else in Seoul</option></select>
-<div class="out" id="out" aria-live="polite"></div>
-<p class="foot" data-k="calc_foot">Night bus times are the airport's own departure tables; a departure is only counted if you reach the stop five minutes before it. Traffic and queues move these numbers; the board at the stop is final.</p>
-</section>
 <section class="panel" id="table">
 <h2 data-k="tab_h">Every way into Seoul, last departure first</h2>
 <div class="tscroll"><table class="mt"><thead><tr><th data-k="th_mode">Way in</th><th data-k="th_t1">Last from T1</th><th data-k="th_t2">Last from T2</th><th data-k="th_fare">Fare</th><th data-k="th_to">To the city</th></tr></thead><tbody>
@@ -185,6 +175,27 @@ footer{font-size:.74rem;color:var(--ink2);line-height:1.55;padding:4px 2px 0}
 <tr class="k-taximeter"><td data-lk="th_mode" data-l="Way in"><span class="v"><b data-k="m_taxi_meter">Taxi, meter</b></span></td><td data-lk="th_t1" data-l="Last from T1"><span class="v">24 h</span></td><td data-lk="th_t2" data-l="Last from T2"><span class="v">24 h</span></td><td data-lk="th_fare" data-l="Fare"><span class="v">+20% / +40%</span></td><td data-lk="th_to" data-l="To the city"><span class="v">40–70 <span data-k="min">min</span></span></td></tr>
 </tbody></table></div>
 <p class="foot" data-k="tab_note">Fares are adult, one way. Night bus child fares: ₩10,000 on N6000 and N6002, ₩12,000 on N6701 and N6703. The fixed taxi fare includes the expressway toll and carries up to four passengers.</p>
+</section>
+<section class="panel" id="checklist">
+<h2 data-k="chk_h">Five things to do before you land</h2><div class="chk">
+<div class="ci"><div class="cn">1</div><div><b data-k="chk1t">Fill the arrival card on the plane</b><p data-k="chk1b">Or submit the e-Arrival Card within three days of landing. The form queue is what makes people miss the 23:38.</p></div></div>
+<div class="ci"><div class="cn">2</div><div><b data-k="chk2t">Expect 40–60 minutes to the platform</b><p data-k="chk2b">Immigration plus baggage on a 21:00–23:00 arrival; the airport's own guidance is 1–2 hours to the bus or train.</p></div></div>
+<div class="ci"><div class="cn">3</div><div><b data-k="chk3t">Buy a T-money card in arrivals</b><p data-k="chk3b">₩3,000 at any convenience store, top up with cash. The all-stop train and the subway need it; the Express does not take it.</p></div></div>
+<div class="ci"><div class="cn">4</div><div><b data-k="chk4t">Know your night bus number</b><p data-k="chk4b">N6701 for Seoul Station, Euljiro and DDP; N6002 for Hongdae, Gwanghwamun and Cheongnyangni; N6703 for COEX, Jamsil and Gangbyeon; N6000 for Gangnam.</p></div></div>
+<div class="ci"><div class="cn">5</div><div><b data-k="chk5t">Keep some cash for the taxi</b><p data-k="chk5b">A foreign card works in most cabs, but not all, and never at every terminal after midnight. The official rank is on 1F: T1 exits 5C, 6C, 6D; T2 exit 7C.</p></div></div>
+</div></section>
+<section class="panel calc" id="calc">
+<h2 data-k="calc_h">Will your landing time make it?</h2><p class="lead" data-k="calc_note">Landing time is not the time you can board: immigration and baggage take 40–60 minutes on a busy evening.</p>
+<span class="lbl" data-k="l_term">Where you land</span>
+<div class="seg" id="term" role="group"><button type="button" data-term="t1" aria-pressed="true">Incheon T1</button><button type="button" data-term="t2" aria-pressed="false">Incheon T2</button></div>
+<div class="two">
+<div><label class="lbl" for="land" data-k="l_land">Landing time</label><input id="land" type="time" value="22:30" step="300"></div>
+<div><label class="lbl" for="clear" data-k="l_clear">Immigration + baggage</label><select id="clear"><option value="30" data-k="c30">30 min (fast)</option><option value="45" selected data-k="c45">45 min (normal)</option><option value="60" data-k="c60">60 min (busy)</option></select></div>
+</div>
+<label class="lbl" for="dest" data-k="l_dest">Where you sleep</label>
+<select id="dest"><option value="seoulstation">Seoul Station</option><option value="myeongdong" selected>Myeongdong · Euljiro</option><option value="hongdae">Hongdae</option><option value="gwanghwamun">Gwanghwamun · Insadong</option><option value="dongdaemun">Dongdaemun · DDP</option><option value="gangnam">Gangnam · Express Bus Terminal</option><option value="coex">COEX · Samseong</option><option value="jamsil">Jamsil · Gangbyeon · Gwangnaru</option><option value="mapo">Mapo · Gongdeok</option><option value="cheongnyangni">Cheongnyangni · Heunginjimun</option><option value="itaewon">Itaewon · Yongsan</option><option value="yeouido">Yeouido</option><option value="other">Somewhere else in Seoul</option></select>
+<div class="out" id="out" aria-live="polite"></div>
+<p class="foot" data-k="calc_foot">Night bus times are the airport's own departure tables; a departure is only counted if you reach the stop five minutes before it. Traffic and queues move these numbers; the board at the stop is final.</p>
 </section>
 <section class="panel" id="terminal-1">
 <h2 data-k="t1_h">Terminal 1: your last train to Seoul Station is 23:38</h2><ul class="bul">
@@ -224,14 +235,6 @@ footer{font-size:.74rem;color:var(--ink2);line-height:1.55;padding:4px 2px 0}
 </div>
 <div class="cta"><div class="lab" data-k="cta_label">Book it before you fly</div><a class="cta-a" href="https://tp.st/UGLqaGLU" target="_blank" rel="noopener sponsored" data-ktb-partner="welcome-pickups"><b data-k="cta_title">Airport pickup at the taxi price, booked in advance ↗</b><span data-k="cta_sub">flat prepaid fare, English-speaking driver · Welcome Pickups</span></a><p data-k="cta_note">A paid booking, not a free tool: if the flight slips, the driver waits with your name. The night bus and the taxi rank above stay the cheaper options.</p></div>
 </section>
-<section class="panel" id="checklist">
-<h2 data-k="chk_h">Five things to do before you land</h2><div class="chk">
-<div class="ci"><div class="cn">1</div><div><b data-k="chk1t">Fill the arrival card on the plane</b><p data-k="chk1b">Or submit the e-Arrival Card within three days of landing. The form queue is what makes people miss the 23:38.</p></div></div>
-<div class="ci"><div class="cn">2</div><div><b data-k="chk2t">Expect 40–60 minutes to the platform</b><p data-k="chk2b">Immigration plus baggage on a 21:00–23:00 arrival; the airport's own guidance is 1–2 hours to the bus or train.</p></div></div>
-<div class="ci"><div class="cn">3</div><div><b data-k="chk3t">Buy a T-money card in arrivals</b><p data-k="chk3b">₩3,000 at any convenience store, top up with cash. The all-stop train and the subway need it; the Express does not take it.</p></div></div>
-<div class="ci"><div class="cn">4</div><div><b data-k="chk4t">Know your night bus number</b><p data-k="chk4b">N6701 for Seoul Station, Euljiro and DDP; N6002 for Hongdae, Gwanghwamun and Cheongnyangni; N6703 for COEX, Jamsil and Gangbyeon; N6000 for Gangnam.</p></div></div>
-<div class="ci"><div class="cn">5</div><div><b data-k="chk5t">Keep some cash for the taxi</b><p data-k="chk5b">A foreign card works in most cabs, but not all, and never at every terminal after midnight. The official rank is on 1F: T1 exits 5C, 6C, 6D; T2 exit 7C.</p></div></div>
-</div></section>
 <section class="panel" id="faq">
 <h2 data-k="faq_h">Questions people ask at the gate</h2>
 <details><summary data-k="q1">Does a night bus go to Myeongdong?</summary><p data-k="a1">No. N6001 was merged into N6002 on 1 August 2025 and the route no longer passes Myeongdong. Take N6701 to Euljiro 1-ga (65 minutes) and walk 10 minutes, or a taxi.</p></details>
