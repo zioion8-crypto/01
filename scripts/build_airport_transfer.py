@@ -485,6 +485,7 @@ def tool_page(data, lang="en"):
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="canonical" id="canonical" href="{BASE}{TOOL}">
+<link rel="alternate" hreflang="zh-Hans" href="{CN_BASE}{CNPAGE}">
 <link rel="alternate" hreflang="en" href="{BASE}{TOOL}">
 <link rel="alternate" hreflang="ja" href="{BASE}{TOOL}?lang=ja">
 <link rel="alternate" hreflang="zh-Hant" href="{BASE}{TOOL}?lang=tw">
