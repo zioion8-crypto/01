@@ -314,6 +314,11 @@ const CN_PAGES = [
      script-free. Its Simplified Chinese edition is the canonical zh-Hans page;
      the interactive five-language tool is /tools/locker-fit/ on the main domain. */
   { path: '/locker-fit/', lastmod: '2026-12-09', priority: '0.9' },
+  /* 2026-12-09: the restaurant booking-app page (A-plan Top 3), static and
+     script-free in its Chinese edition. Which app books a Korean table without
+     a Korean phone number; the interactive five-language checker is
+     /tools/booking-app-check/ on the main domain. */
+  { path: '/booking-app-check/', lastmod: '2026-12-09', priority: '0.9' },
 ];
 
 const LANG_PATH = {
