@@ -14,6 +14,10 @@ The one editorial rule: this is a crisis page, so it carries NO affiliate link,
 button or script — no Klook, KKday, Airalo, no Travelpayouts. It links only the
 free tools and the verified place map.
 
+Re-stamped at 11:20 KST on 9 December with Seoul City's 10:36 transport plan
+(Yonhap AKR20261209068600004): 18 extra trains a day on lines 1, 3 and 4, 344
+bus routes with an hour longer rush hour, and the government's 09:00 joint HQ.
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
 
@@ -31,9 +35,9 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 BASE = 'https://koreatravelbible.com'
 CN_HOST = 'https://cn.koreatravelbible.com'
 STAMP_DATE = '2026-12-09'
-STAMP_TIME = '06:40'
+STAMP_TIME = '11:20'
 NEXT_CHECK = '10 Dec 06:30 KST'
-RSS_DATE = 'Wed, 09 Dec 2026 06:40:00 +0900'
+RSS_DATE = 'Wed, 09 Dec 2026 11:20:00 +0900'
 
 WX_ATTR = ('Forecast: Apple Weather — '
            '<a href="https://developer.apple.com/weatherkit/data-source-attribution/" '
@@ -80,6 +84,8 @@ SRC = {
     'newsis': 'https://www.newsis.com/view/NISX20261208_0003900535',
     'mt': 'https://www.mt.co.kr/estate/2026/12/09/2026120819390429381',
     'seoulpn': 'https://go.seoul.co.kr/news/newsView.php?id=20261209019006',
+    'yonhap_seoul': 'https://www.yna.co.kr/view/AKR20261209068600004',
+    'fnnews': 'https://www.fnnews.com/news/202612091029575434',
 }
 
 # ------------------------------------------------------------------- the copy
@@ -95,8 +101,9 @@ PAGES['en'] = {
              'Which trains change, which run normally, and the free way around it.'),
     'kicker': 'Korea Travel Bible · travel alerts',
     'h1': "Korea rail strike on 10 December: what changes, what doesn't",
-    'sub': ('Checked Wednesday 9 December 2026, 06:40 KST. Announced, not confirmed — '
-            "the union's deadline is tonight at 21:00."),
+    'sub': ('Checked Wednesday 9 December 2026, 11:20 KST. Announced, not confirmed — '
+            "the union's deadline is tonight at 21:00. Seoul City has already published "
+            'what it will add.'),
     'badge': 'STILL A NOTICE, NOT A STRIKE',
     'status_b': ('The KORAIL rail union has announced an indefinite general strike from 09:00 '
                  'on Thursday 10 December. It starts unless the company brings an offer the union '
@@ -105,6 +112,8 @@ PAGES['en'] = {
         ('Announced', 'indefinite strike, 09:00 Thursday 10 Dec'),
         ('Union deadline', '21:00 tonight, Wednesday 9 Dec, Korea time'),
         ('Last talks', 'the fourth main negotiation, 8 Dec — suspended after two hours, no deal'),
+        ('Seoul\'s plan', '18 extra trains a day on lines 1, 3 and 4; rush-hour buses an hour longer'),
+        ('Government', 'joint emergency transport HQ running since 09:00 today'),
         ('If it is settled', "nothing on this page applies. The page is rewritten at 06:30 KST "
                              "each morning, so tomorrow's edition is the one to read."),
     ],
@@ -114,6 +123,11 @@ PAGES['en'] = {
                            '4 December and timetables have been normal since 5 December.'),
         ('8 Dec, 13:00–15:00', "Fourth main negotiation at KORAIL's Seoul head office. It broke "
                                'up after two hours: safety staffing and promotion rules are still apart.'),
+        ('9 Dec, 09:00', "The government's joint emergency transport headquarters opens, with the "
+                          'land ministry and both rail operators, for as long as the strike lasts.'),
+        ('9 Dec, 10:36', 'Seoul City publishes its fallback: 18 extra trains a day on lines 1, 3 '
+                          'and 4, five more train sets on standby, and room for about 36,000 '
+                          'more passengers a day.'),
         ('9 Dec, 21:00', "The union's final deadline — tonight. No improved offer by then, no "
                          'further talks.'),
         ('10 Dec, 09:00', 'The strike would begin, with no end date. Rail is an essential service '
@@ -153,10 +167,28 @@ PAGES['en'] = {
                                   "trains are KORAIL's, as above."),
         ('Line 9, Incheon lines 1 and 2', 'no strike announced. Normal service, extra trains if '
                                           'it gets crowded.'),
-        ('City buses and airport buses', 'no strike announced in Seoul or Busan. Gyeonggi and '
+        ('City buses and airport buses', 'no strike announced in Seoul or Busan. Seoul City '
+                                         'runs 344 bus routes with their rush-hour frequencies an '
+                                         'hour longer on 10 December (details below); Gyeonggi and '
                                          'Incheon open emergency desks on 9 December, add buses, '
                                          'and add trams on the Gimpo Goldline, Uijeongbu and '
                                          'Yongin lines.'),
+    ],
+    'city_h': 'What Seoul is adding',
+    'city_lead': 'Announced by Seoul City at 10:36 on 9 December. It applies only if the strike '
+                 'goes ahead.',
+    'city': [
+        ('Lines 1, 3 and 4', '18 extra trains a day on the three lines KORAIL shares with Seoul '
+                             'Metro: 8 on line 1 between Seoul Station and Cheongnyangni, 6 on '
+                             'line 3 between Gupabal and Ogeum, 4 on line 4 between Bulamsan '
+                             '(Danggogae until 2024) and Sadang. Five more train sets stand ready, '
+                             'and the city counts about 36,000 extra riders a day.'),
+        ('City buses', '344 routes run their rush-hour frequencies an hour longer: 06:00–09:00 '
+                       'in the morning (from 07:00) and 17:00–20:00 in the evening (from 19:00).'),
+        ('Live information', 'Bus-stop signs, road signs and the city traffic site '
+                             'topis.seoul.go.kr show the real-time position.'),
+        ('Normal either way', "Seoul Metro's own sections, Line 9, the Sillim Line and the "
+                              'Ui-Sinseol Line run as usual.'),
     ],
     'wx_h': 'And it rains on the same day',
     'wx_b': '10 December in Seoul: drizzle all day, 3–6 °C, a 96% chance of precipitation. '
@@ -197,17 +229,27 @@ PAGES['en'] = {
     ],
     'faq_h': 'Questions we get',
     'faq': [
-        ('Is there a strike right now?', 'No. At 06:40 on 9 December it is an announced strike '
+        ('Is there a strike right now?', 'No. At 11:20 on 9 December it is an announced strike '
                                          'that would start at 09:00 on 10 December. A deal tonight '
                                          'cancels it.'),
         ('Will the airport train still run?', 'Yes. AREX is run by a separate company and is not '
                                               'part of this dispute.'),
         ('My KTX is on 10 December. Should I cancel?', 'No. Keep it and check the train number the '
-                                                       'evening before. The trains that do not run '
-                                                       'are the ones the operator announces; the '
-                                                       'rest keep their times.'),
+                                                       'evening before. KORAIL has not yet posted '
+                                                       'the 10 December timetable or any '
+                                                       'cancellation-fee waiver; when it does, it '
+                                                       'appears on letskorail.com. The trains that do '
+                                                       'not run are the ones the operator announces; '
+                                                       'the rest keep their times.'),
         ('Do the city buses stop too?', 'No strike has been announced for Seoul or Busan city '
-                                        'buses, or for the airport limousine buses.'),
+                                        'buses, or for the airport limousine buses. Seoul is doing '
+                                        'the opposite: 344 routes run their rush-hour frequencies '
+                                        'an hour longer on 10 December.'),
+        ('What is Seoul doing about it?', 'At 10:36 on 9 December the city said it will add 18 '
+                                          'trains a day on lines 1, 3 and 4, keep five train sets '
+                                          'on standby, and run rush-hour bus frequencies an hour '
+                                          'longer on 344 routes. Seoul Metro\'s own lines run '
+                                          'normally.'),
     ],
     'src_h': 'Where this comes from',
     'src': [
@@ -218,6 +260,12 @@ PAGES['en'] = {
          "the ministry's 9 December meeting, the 75% target, 75.2%, and 2024's 66.8%"),
         ('9 Dec, 00:57', 'Seoul Shinmun', SRC['seoulpn'],
          'Gyeonggi and Incheon buses and trams; which sections KORAIL runs'),
+        ('9 Dec, 10:36', 'Yonhap', SRC['yonhap_seoul'],
+         "Seoul City's emergency transport plan: 18 extra trains, 344 bus routes, about "
+         '36,000 more passengers a day'),
+        ('9 Dec, 10:29', 'Financial News (Yonhap)', SRC['fnnews'],
+         'the issues still open — staffing, promotion rules and crew rooms — and the door left '
+         'open for a late deal'),
         ('9 Dec, 06:40', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
          'the Seoul forecast for 9 and 10 December'),
@@ -233,7 +281,8 @@ PAGES['ja'] = {
              '空港鉄道・ソウル交通公社・バスで平常どおりのもの、無料の代替案をまとめました。'),
     'kicker': 'Korea Travel Bible · 韓国交通アラート',
     'h1': '12月10日の韓国鉄道スト：変わること、変わらないこと',
-    'sub': '2026年12月9日 06:40（韓国時間）確認。予告であって実施は未確定 — 労組の最終期限は今夜21:00です。',
+    'sub': '2026年12月9日 11:20（韓国時間）確認。予告であって実施は未確定 — 労組の最終期限は今夜21:00です。'
+           'ソウル市はすでに増便の内容を発表しています。',
     'badge': '予告の段階で、ストはまだ始まっていません',
     'status_b': '韓国鉄道公社（KORAIL）の労組が、12月10日（木）09:00からの無期限ストを予告しました。'
                 '今夜12月9日（水）21:00までに会社側が労組の受け入れられる案を出さなければ実施されます。',
@@ -241,12 +290,17 @@ PAGES['ja'] = {
         ('予告内容', '12/10（木）09:00〜 無期限スト'),
         ('労組の期限', '今夜 12/9（水）21:00 韓国時間'),
         ('直前の交渉', '12/8の第4回本交渉は2時間で中断、合意なし'),
+        ('ソウル市の対策', '1・3・4号線を1日18回増発、バスは朝夕の集中配車を1時間延長'),
+        ('政府', '本日09:00から政府合同非常対策本部'),
         ('決着した場合', '本ページの内容は適用されません。毎朝06:30に書き換えるので、明日は12/10版をご覧ください。'),
     ],
     'tl_h': 'ここまでの2週間',
     'tl': [
         ('11/26〜12/4', '同じ労組による順法闘争。列車は走ったものの遅れた。12/4に終わり、12/5から平常ダイヤ。'),
         ('12/8 13:00〜15:00', 'コレイルのソウル本部で第4回本交渉。2時間で中断し、安全人員と昇進制度で隔たりが残る。'),
+        ('12/9 09:00', '政府合同の非常対策本部が発足。国土部と鉄道の営業者も入り、スト期間中は運営を続けます。'),
+        ('12/9 10:36', 'ソウル市が代替輸送策を発表。コレイル連係の1・3・4号線を1日18回増発し、'
+                         '電車5編成を待機、1日約3万6千人の追加輸送を見込みます。'),
         ('12/9 21:00', '労組の最終期限 — 今夜。改善案が出なければ追加交渉はない。'),
         ('12/10 09:00', 'ストが始まる場合、終わりの期限はない。鉄道は公益事業のため、減便しながら運行は続く。'),
         ('12/10 14:00', '出陣式：光化門（東和免税店の前）、釜山駅広場、大田駅東広場。'),
@@ -271,8 +325,22 @@ PAGES['ja'] = {
         ('ソウル交通公社 1〜8号線', '11月25日のストは中止されました。今回の影響はありません。ただし1・3・4号線には'
                                     'コレイルの列車も走ります。'),
         ('9号線・仁川1・2号線', 'スト予告はありません。平常運行で、混雑時は臨時列車が出ます。'),
-        ('市内バス・空港バス', 'ソウル・釜山ともスト予告はありません。京畿道と仁川市は12/9から非常輸送対策室を開き、'
+        ('市内バス・空港バス', 'ソウル・釜山ともスト予告はありません。ソウル市は10日、344路線のバスの'
+                               '集中配車を1時間延長します（下の欄）。京畿道と仁川市は12/9から非常輸送対策室を開き、'
                                'バスを増便。金浦ゴールドライン、議政府・龍仁の軽電鉄も増発します。'),
+    ],
+    'city_h': 'ソウル市が増やすもの',
+    'city_lead': 'ソウル市が12月9日10:36に発表した内容です。ストが実施された場合に適用されます。',
+    'city': [
+        ('1・3・4号線', 'コレイルとソウル交通公社が分け合って運行する3路線で1日18回の増発。'
+                        '1号線 ソウル駅〜清凉里が8回、3号線 旧把撥〜梧琴が6回、4号線 仏岩山'
+                        '（2024年までタンゴゲ）〜舎堂が4回です。電車5編成を追加で待機させ、'
+                        '1日約3万6千人の追加輸送を見込みます。'),
+        ('市内バス', '344路線の集中配車時間を朝夕それぞれ1時間延長します。朝は06:00〜09:00'
+                      '（従来07:00〜09:00）、夕は17:00〜20:00（従来17:00〜19:00）です。'),
+        ('リアルタイム情報', 'バス停の案内表示、道路の電光掲示、ソウル市交通情報システム'
+                             '（topis.seoul.go.kr）で確認できます。'),
+        ('これまでどおり', 'ソウル交通公社が運行する区間、9号線、新林線、牛耳新設線は平常どおりです。'),
     ],
     'wx_h': '同じ日に雨も降ります',
     'wx_b': '12月10日のソウル：一日じゅう霧雨、3〜6℃、降水確率96%。12月9日も霧雨で5〜7℃。'
@@ -304,12 +372,18 @@ PAGES['ja'] = {
     ],
     'faq_h': 'よくある質問',
     'faq': [
-        ('いまストをしていますか？', 'いいえ。12/9 06:40の時点では予告の段階で、実施は12/10 09:00から。'
+        ('いまストをしていますか？', 'いいえ。12/9 11:20の時点では予告の段階で、実施は12/10 09:00から。'
                                      '今夜合意すれば中止されます。'),
         ('空港鉄道は動きますか？', '動きます。AREXは別会社で、今回の労使紛争の対象外です。'),
         ('12/10のKTXはキャンセルすべき？', 'そのまま持っていてください。前日の夜に列車番号を確認します。'
+                                           'コレイルはまだ12/10の減便ダイヤも、運休時の払い戻し・違約金免除の'
+                                           '案内も出していません（出れば letskorail.com に載ります）。'
                                            '運休は事業者が発表し、それ以外は時刻どおりです。'),
-        ('市内バスも止まりますか？', 'ソウル・釜山の市内バスと空港リムジンバスにスト予告はありません。'),
+        ('市内バスも止まりますか？', 'ソウル・釜山の市内バスと空港リムジンバスにスト予告はありません。'
+                                     'ソウル市は逆に、10日は344路線のバスを朝夕1時間延長して増便します。'),
+        ('ソウル市は何をしていますか？', '12/9 10:36、市は1・3・4号線を1日18回増発し、電車5編成を待機、'
+                                          '344路線のバスの集中配車を1時間延長すると発表しました。'
+                                          'ソウル交通公社の路線は平常どおりです。'),
     ],
     'src_h': '情報の出どころ',
     'src': [
@@ -317,6 +391,10 @@ PAGES['ja'] = {
         ('12/8 15:47', 'ニューシス', SRC['newsis'], '同じ内容を労組の表現で'),
         ('12/9 03:00', 'マネートゥデイ', SRC['mt'], '12/9の国土部会議、75%目標、75.2%、2024年の66.8%'),
         ('12/9 00:57', 'ソウル新聞', SRC['seoulpn'], '京畿道・仁川市のバスと軽電鉄、コレイル運行区間'),
+        ('12/9 10:36', '聯合ニュース', SRC['yonhap_seoul'],
+         'ソウル市の非常輸送対策：18回の増発、344路線のバス、1日約3万6千人の追加輸送'),
+        ('12/9 10:29', 'ファイナンシャルニュース（聯合）', SRC['fnnews'],
+         '残る争点（人員・昇進制度・宿舎）と、土壇場の妥結の余地'),
         ('12/9 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
          '12/9・12/10のソウル予報'),
     ],
@@ -331,7 +409,8 @@ PAGES['tw'] = {
              '機場鐵道、首爾地鐵、巴士為何照常，以及免費的替代方式。'),
     'kicker': 'Korea Travel Bible · 韓國交通提醒',
     'h1': '12月10日韓國鐵路罷工：會變與不變',
-    'sub': '2026年12月9日 06:40（韓國時間）核對。仍是預告、尚未確定 — 工會的最後期限是今晚 21:00。',
+    'sub': '2026年12月9日 11:20（韓國時間）核對。仍是預告、尚未確定 — 工會的最後期限是今晚 21:00。'
+           '首爾市已先公布加班車內容。',
     'badge': '仍是預告，還不是罷工',
     'status_b': '韓國鐵道公社（KORAIL）工會預告自12月10日（週四）09:00起無限期罷工。'
                 '若今晚12月9日（週三）21:00前公司未提出工會可接受的方案，罷工就會開始。',
@@ -339,12 +418,17 @@ PAGES['tw'] = {
         ('預告內容', '12/10（週四）09:00 起無限期罷工'),
         ('工會期限', '今晚 12/9（週三）21:00 韓國時間'),
         ('最近一次協商', '12/8 第4次本協商進行兩小時即中斷，未達共識'),
+        ('首爾市方案', '1・3・4號線每日增開18班；巴士尖峰集中發車各延長1小時'),
+        ('政府', '今日 09:00 起政府聯合非常對策本部'),
         ('若今晚談成', '本頁內容全部不適用。本頁每天 06:30 更新，明天請看 12/10 版。'),
     ],
     'tl_h': '走到今天的兩週',
     'tl': [
         ('11/26–12/4', '同一工會的遵法鬥爭：列車照開但誤點。12/4 結束，12/5 起恢復正常時刻表。'),
         ('12/8 13:00–15:00', '第4次本協商於 KORAIL 首爾本部舉行，兩小時後中斷；安全人力與升遷制度仍無交集。'),
+        ('12/9 09:00', '政府聯合非常對策本部啟動，國土部與鐵道營運方進駐，罷工期間持續運作。'),
+        ('12/9 10:36', '首爾市公布替代運輸方案：與 KORAIL 連營的1・3・4號線每日增開18班、'
+                         '電車5編成待命，預計每天多載約3萬6千人。'),
         ('12/9 21:00', '工會的最後期限 — 今晚。沒有更好的方案，就沒有下一輪協商。'),
         ('12/10 09:00', '若開始罷工，沒有結束日期。鐵路屬公益事業，仍維持減班行駛。'),
         ('12/10 14:00', '出陣式：光化門（東和免稅店前）、釜山站廣場、大田站東廣場。'),
@@ -369,8 +453,20 @@ PAGES['tw'] = {
         ('首爾地鐵 1〜8號線', '首爾交通公社 11月25日的罷工已取消，這次不受影響。'
                               '但1・3・4號線上也有 KORAIL 的列車。'),
         ('9號線・仁川1・2號線', '沒有罷工預告，照常行駛，擁擠時加開。'),
-        ('市內巴士・機場巴士', '首爾、釜山都沒有罷工預告。京畿道與仁川市自 12/9 開設非常運輸對策室，加開巴士；'
+        ('市內巴士・機場巴士', '首爾、釜山都沒有罷工預告。首爾市10日把344條路線的尖峰集中發車各延長1小時'
+                               '（見下欄）；京畿道與仁川市自 12/9 開設非常運輸對策室，加開巴士；'
                                '金浦金線、議政府與龍仁輕軌也加開。'),
+    ],
+    'city_h': '首爾市加開的部分',
+    'city_lead': '首爾市於12月9日10:36公布。只在罷工真的開始時適用。',
+    'city': [
+        ('1・3・4號線', 'KORAIL 與首爾交通公社共同營運的三條線，每日增開18班：1號線首爾站–清涼里8班、'
+                        '3號線舊把撥–梧琴6班、4號線佛巖山（2024年前稱堂嶺）–舍堂4班。'
+                        '另有電車5編成待命，預計每天多載約3萬6千人。'),
+        ('市內巴士', '344條路線的尖峰集中發車各延長1小時：上午06:00–09:00（原07:00–09:00）、'
+                      '下午17:00–20:00（原17:00–19:00）。'),
+        ('即時資訊', '公車站牌、道路電子看板與首爾市交通資訊系統（topis.seoul.go.kr）可查即時位置。'),
+        ('照常不變', '首爾交通公社自行營運的區間、9號線、新林線、牛耳新設線照常行駛。'),
     ],
     'wx_h': '同一天還下雨',
     'wx_b': '12月10日首爾：整日小雨，3〜6°C，降雨機率 96%。12月9日也是小雨，5〜7°C。'
@@ -402,10 +498,15 @@ PAGES['tw'] = {
     ],
     'faq_h': '常見問題',
     'faq': [
-        ('現在正在罷工嗎？', '沒有。截至 12/9 06:40 仍是預告，12/10 09:00 才可能開始；今晚談成即取消。'),
+        ('現在正在罷工嗎？', '沒有。截至 12/9 11:20 仍是預告，12/10 09:00 才可能開始；今晚談成即取消。'),
         ('機場鐵道會開嗎？', '會。AREX 是另一家公司，不屬於這次爭議。'),
-        ('12/10 的 KTX 要退嗎？', '不用。留著，前一晚確認車次；停駛的班次由營運方公告，其餘照原定時間。'),
-        ('市內巴士也會停嗎？', '首爾、釜山市內巴士與機場巴士都沒有罷工預告。'),
+        ('12/10 的 KTX 要退嗎？', '不用。留著，前一晚確認車次。KORAIL 還沒公布12/10的減班時刻表，'
+                                   '也沒有停駛退費或違約金減免的公告；一公布會放在 letskorail.com。'
+                                   '停駛的班次由營運方公告，其餘照原定時間。'),
+        ('市內巴士也會停嗎？', '首爾、釜山市內巴士與機場巴士都沒有罷工預告。首爾市反而在10日把'
+                                 '344條路線的尖峰集中發車各延長1小時。'),
+        ('首爾市做了什麼？', '12/9 10:36，市府表示1・3・4號線每日增開18班、5編成電車待命，'
+                               '344條巴士路線的尖峰集中發車各延長1小時。首爾交通公社的路線照常行駛。'),
     ],
     'src_h': '資料來源',
     'src': [
@@ -413,6 +514,10 @@ PAGES['tw'] = {
         ('12/8 15:47', 'Newsis', SRC['newsis'], '同一內容，以工會的說法'),
         ('12/9 03:00', 'Money Today', SRC['mt'], '12/9 國土部會議、75% 目標、75.2%、2024 年的 66.8%'),
         ('12/9 00:57', '首爾新聞', SRC['seoulpn'], '京畿道與仁川的巴士與輕軌、KORAIL 營運區間'),
+        ('12/9 10:36', '韓聯社', SRC['yonhap_seoul'],
+         '首爾市非常運輸對策：增開18班、344條巴士路線、每天多載約3萬6千人'),
+        ('12/9 10:29', '財經新聞（韓聯社）', SRC['fnnews'],
+         '仍未解的爭點（人力、升遷制度、宿舍）與最後一刻談成的可能'),
         ('12/9 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
          '12/9–12/10 首爾預報'),
     ],
@@ -427,7 +532,8 @@ PAGES['cn'] = {
              '机场铁道、首尔地铁、巴士为何照常，以及免费的替代方式。'),
     'kicker': 'Korea Travel Bible · 韩国交通提醒',
     'h1': '12月10日韩国铁路罢工：会变与不变',
-    'sub': '2026年12月9日 06:40（韩国时间）核对。仍是预告、尚未确定 — 工会的最后期限是今晚 21:00。',
+    'sub': '2026年12月9日 11:20（韩国时间）核对。仍是预告、尚未确定 — 工会的最后期限是今晚 21:00。'
+           '首尔市已先公布加班车内容。',
     'badge': '仍是预告，还不是罢工',
     'status_b': '韩国铁道公社（KORAIL）工会预告自12月10日（周四）09:00起无限期罢工。'
                 '若今晚12月9日（周三）21:00前公司未提出工会可接受的方案，罢工就会开始。',
@@ -435,12 +541,17 @@ PAGES['cn'] = {
         ('预告内容', '12/10（周四）09:00 起无限期罢工'),
         ('工会期限', '今晚 12/9（周三）21:00 韩国时间'),
         ('最近一次协商', '12/8 第4次本协商进行两小时即中断，未达成共识'),
+        ('首尔市方案', '1・3・4号线每日增开18班；巴士高峰集中发车各延长1小时'),
+        ('政府', '今日 09:00 起政府联合非常对策本部'),
         ('若今晚谈成', '本页内容全部不适用。本页每天 06:30 更新，明天请读 12/10 版。'),
     ],
     'tl_h': '走到今天的这两周',
     'tl': [
         ('11/26–12/4', '同一工会的遵法斗争：列车照开但晚点。12/4 结束，12/5 起恢复正常时刻表。'),
         ('12/8 13:00–15:00', '第4次本协商在 KORAIL 首尔本部举行，两小时后中断；安全人力与晋升制度仍无交集。'),
+        ('12/9 09:00', '政府联合非常对策本部启动，国土部与铁道运营方进驻，罢工期间持续运作。'),
+        ('12/9 10:36', '首尔市公布替代运输方案：与 KORAIL 连营的1・3・4号线每日增开18班、'
+                         '电车5编组待命，预计每天多载约3万6千人。'),
         ('12/9 21:00', '工会的最后期限 — 今晚。没有更好的方案，就没有下一轮协商。'),
         ('12/10 09:00', '若开始罢工，没有结束日期。铁路属公益事业，仍维持减班运行。'),
         ('12/10 14:00', '出阵式：光化门（东和免税店前）、釜山站广场、大田站东广场。'),
@@ -465,8 +576,20 @@ PAGES['cn'] = {
         ('首尔地铁 1〜8号线', '首尔交通公社 11月25日的罢工已取消，这次不受影响。'
                               '但1・3・4号线上也有 KORAIL 的列车。'),
         ('9号线・仁川1・2号线', '没有罢工预告，照常运行，拥挤时加开。'),
-        ('市内巴士・机场巴士', '首尔、釜山都没有罢工预告。京畿道与仁川市自 12/9 开设非常运输对策室，加开巴士；'
+        ('市内巴士・机场巴士', '首尔、釜山都没有罢工预告。首尔市10日把344条路线的高峰集中发车各延长1小时'
+                               '（见下栏）；京畿道与仁川市自 12/9 开设非常运输对策室，加开巴士；'
                                '金浦金线、议政府与龙仁轻轨也加开。'),
+    ],
+    'city_h': '首尔市加开的部分',
+    'city_lead': '首尔市于12月9日10:36公布。只在罢工真的开始时适用。',
+    'city': [
+        ('1・3・4号线', 'KORAIL 与首尔交通公社共同运营的三条线，每日增开18班：1号线首尔站–清淉里8班、'
+                        '3号线旧把拨–梧琴6班、4号线佛岩山（2024年前称堂岭）–舍堂4班。'
+                        '另有电车5编组待命，预计每天多载约3万6千人。'),
+        ('市内巴士', '344条路线的高峰集中发车各延长1小时：上午06:00–09:00（原07:00–09:00）、'
+                      '下午17:00–20:00（原17:00–19:00）。'),
+        ('实时信息', '公交站牌、道路电子屏与首尔市交通信息系统（topis.seoul.go.kr）可查实时位置。'),
+        ('照常不变', '首尔交通公社自行运营的区段、9号线、新林线、牛耳新设线照常运行。'),
     ],
     'wx_h': '同一天还下雨',
     'wx_b': '12月10日首尔：整日小雨，3〜6°C，降雨概率 96%。12月9日也是小雨，5〜7°C。'
@@ -498,10 +621,15 @@ PAGES['cn'] = {
     ],
     'faq_h': '常见问题',
     'faq': [
-        ('现在正在罢工吗？', '没有。截至 12/9 06:40 仍是预告，12/10 09:00 才可能开始；今晚谈成即取消。'),
+        ('现在正在罢工吗？', '没有。截至 12/9 11:20 仍是预告，12/10 09:00 才可能开始；今晚谈成即取消。'),
         ('机场铁道会开吗？', '会。AREX 是另一家公司，不属于这次争议。'),
-        ('12/10 的 KTX 要退吗？', '不用。留着，前一晚确认车次；停运的班次由运营方公告，其余按原定时间。'),
-        ('市内巴士也会停吗？', '首尔、釜山市内巴士和机场巴士都没有罢工预告。'),
+        ('12/10 的 KTX 要退吗？', '不用。留着，前一晚确认车次。KORAIL 还没公布12/10的减班时刻表，'
+                                   '也没有停运退费或违约金减免的公告；一公布会放在 letskorail.com。'
+                                   '停运的班次由运营方公告，其余按原定时间。'),
+        ('市内巴士也会停吗？', '首尔、釜山市内巴士和机场巴士都没有罢工预告。首尔市反而在10日把'
+                                 '344条路线的高峰集中发车各延长1小时。'),
+        ('首尔市做了什么？', '12/9 10:36，市政府表示1・3・4号线每日增开18班、5编组电车待命，'
+                               '344条巴士路线的高峰集中发车各延长1小时。首尔交通公社的路线照常运行。'),
     ],
     'src_h': '资料来源',
     'src': [
@@ -509,6 +637,10 @@ PAGES['cn'] = {
         ('12/8 15:47', 'Newsis', SRC['newsis'], '同一内容，以工会的说法'),
         ('12/9 03:00', 'Money Today', SRC['mt'], '12/9 国土部会议、75% 目标、75.2%、2024 年的 66.8%'),
         ('12/9 00:57', '首尔新闻', SRC['seoulpn'], '京畿道与仁川的巴士与轻轨、KORAIL 运营区段'),
+        ('12/9 10:36', '韩联社', SRC['yonhap_seoul'],
+         '首尔市非常运输对策：增开18班、344条巴士路线、每天多载约3万6千人'),
+        ('12/9 10:29', '财经新闻（韩联社）', SRC['fnnews'],
+         '仍未解决的争点（人力、晋升制度、宿舍）与最后一刻谈成的可能'),
         ('12/9 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
          '12/9–12/10 首尔预报'),
     ],
@@ -523,8 +655,8 @@ PAGES['es'] = {
              'cambia en KTX y cercanías, qué sigue normal y cómo desplazarse gratis.'),
     'kicker': 'Korea Travel Bible · avisos de viaje',
     'h1': 'Huelga de trenes en Corea el 10 de diciembre: qué cambia y qué no',
-    'sub': 'Revisado el miércoles 9 de diciembre de 2026, 06:40 KST. Anunciada, no confirmada: '
-           'el plazo del sindicato vence esta noche a las 21:00.',
+    'sub': 'Revisado el miércoles 9 de diciembre de 2026, 11:20 KST. Anunciada, no confirmada: '
+           'el plazo del sindicato vence esta noche a las 21:00. Seúl ya ha publicado su plan de refuerzo.',
     'badge': 'SIGUE SIENDO UN AVISO, NO UNA HUELGA',
     'status_b': 'El sindicato de ferroviarios de KORAIL ha anunciado una huelga general indefinida '
                 'desde las 09:00 del jueves 10 de diciembre. Empieza salvo que la empresa presente '
@@ -533,6 +665,8 @@ PAGES['es'] = {
         ('Anuncio', 'huelga indefinida, 10 dic a las 09:00'),
         ('Plazo del sindicato', 'hoy a las 21:00, 9 dic, hora de Corea'),
         ('Última negociación', 'la cuarta ronda, el 8 dic: se suspendió a las dos horas sin acuerdo'),
+        ('Plan de Seúl', '18 trenes más al día en las líneas 1, 3 y 4; hora punta de autobús una hora más larga'),
+        ('Gobierno', 'centro conjunto de emergencia desde las 09:00 de hoy'),
         ('Si se resuelve', 'nada de esta página se aplica. Se reescribe cada mañana a las 06:30 KST; '
                            'mañana toca la edición del 10 dic.'),
     ],
@@ -542,6 +676,11 @@ PAGES['es'] = {
                            'Terminó el 4 dic y desde el 5 dic los horarios son normales.'),
         ('8 dic, 13:00–15:00', 'Cuarta negociación en la sede de KORAIL en Seúl. Se rompió a las dos '
                                'horas: siguen lejos en personal de seguridad y ascensos.'),
+        ('9 dic, 09:00', 'Abre el centro conjunto de emergencia del Gobierno, con el ministerio y los '
+                          'dos operadores ferroviarios, mientras dure la huelga.'),
+        ('9 dic, 10:36', 'El Ayuntamiento de Seúl anuncia su plan: 18 trenes más al día en las líneas '
+                          '1, 3 y 4, cinco trenes en reserva y capacidad para unos 36.000 viajeros '
+                          'más al día.'),
         ('9 dic, 21:00', 'El plazo final del sindicato, esta noche. Sin oferta mejor, no hay más reuniones.'),
         ('10 dic, 09:00', 'Empezaría la huelga, sin fecha de fin. El tren es servicio esencial en '
                           'Corea, así que sigue circulando con menos trenes.'),
@@ -579,10 +718,29 @@ PAGES['es'] = {
                                       '1, 3 y 4 algunos trenes son de KORAIL.'),
         ('Línea 9, líneas 1 y 2 de Incheon', 'sin huelga anunciada. Servicio normal y trenes extra '
                                              'si se llena.'),
-        ('Autobuses urbanos y del aeropuerto', 'sin huelga anunciada en Seúl ni en Busan. Gyeonggi e '
-                                               'Incheon abren su centro de emergencia el 9 de '
-                                               'diciembre, suman autobuses y refuerzan el Gimpo '
-                                               'Goldline y los trenes ligeros de Uijeongbu y Yongin.'),
+        ('Autobuses urbanos y del aeropuerto', 'sin huelga anunciada en Seúl ni en Busan. Seúl alarga '
+                                               'una hora la hora punta de 344 rutas de autobús el '
+                                               '10 de diciembre (abajo); Gyeonggi e Incheon abren su '
+                                               'centro de emergencia el 9 de diciembre, suman '
+                                               'autobuses y refuerzan el Gimpo Goldline y los trenes '
+                                               'ligeros de Uijeongbu y Yongin.'),
+    ],
+    'city_h': 'Lo que añade Seúl',
+    'city_lead': 'El Ayuntamiento lo anunció el 9 de diciembre a las 10:36. Solo se aplica si la '
+                 'huelga sigue adelante.',
+    'city': [
+        ('Líneas 1, 3 y 4', '18 trenes más al día en las tres líneas que KORAIL comparte con Seoul '
+                            'Metro: 8 en la línea 1 entre Seoul Station y Cheongnyangni, 6 en la '
+                            'línea 3 entre Gupabal y Ogeum, 4 en la línea 4 entre Bulamsan '
+                            '(Danggogae hasta 2024) y Sadang. Cinco trenes más quedan en reserva y '
+                            'la ciudad calcula unos 36.000 viajeros adicionales al día.'),
+        ('Autobuses urbanos', '344 rutas alargan una hora su frecuencia de hora punta: de 06:00 a '
+                              '09:00 por la mañana (antes desde las 07:00) y de 17:00 a 20:00 por '
+                              'la tarde (antes hasta las 19:00).'),
+        ('Información en vivo', 'Las marquesinas de las paradas, los paneles de carretera y la web '
+                                 'de tráfico municipal topis.seoul.go.kr dan la posición real.'),
+        ('Siempre normal', 'Los tramos de Seoul Metro, la línea 9, la línea Sillim y la línea '
+                            'Ui-Sinseol circulan con normalidad.'),
     ],
     'wx_h': 'Y ese día llueve',
     'wx_b': '10 de diciembre en Seúl: llovizna todo el día, 3–6 °C, un 96% de probabilidad de lluvia. '
@@ -626,15 +784,25 @@ PAGES['es'] = {
     ],
     'faq_h': 'Preguntas frecuentes',
     'faq': [
-        ('¿Hay huelga ahora mismo?', 'No. A las 06:40 del 9 de diciembre es una huelga anunciada '
+        ('¿Hay huelga ahora mismo?', 'No. A las 11:20 del 9 de diciembre es una huelga anunciada '
                                      'que empezaría el 10 a las 09:00. Un acuerdo esta noche la cancela.'),
         ('¿Circula el tren del aeropuerto?', 'Sí. AREX es otra empresa y no está en este conflicto.'),
         ('Tengo un KTX el 10 de diciembre, ¿lo cancelo?', 'No. Guárdalo y mira el número de tren la '
-                                                         'noche anterior. Los trenes que no circulan '
-                                                         'son los que anuncia la operadora; el resto '
-                                                         'mantiene su hora.'),
+                                                         'noche anterior. KORAIL aún no ha publicado '
+                                                         'el horario del 10 de diciembre ni ninguna '
+                                                         'exención de la comisión de cancelación; '
+                                                         'cuando lo haga, estará en letskorail.com. Los '
+                                                         'trenes que no circulan son los que anuncia la '
+                                                         'operadora; el resto mantiene su hora.'),
         ('¿También paran los autobuses urbanos?', 'No hay huelga anunciada para los autobuses de '
-                                                 'Seúl o Busan, ni para los autobuses del aeropuerto.'),
+                                                 'Seúl o Busan, ni para los del aeropuerto. Seúl '
+                                                 'hace lo contrario: el 10 de diciembre alarga una '
+                                                 'hora la hora punta de 344 rutas.'),
+        ('¿Qué hace Seúl al respecto?', 'El 9 de diciembre, a las 10:36, el ayuntamiento dijo que '
+                                        'añadirá 18 trenes al día en las líneas 1, 3 y 4, '
+                                        'mantendrá cinco trenes en reserva y alargará una hora la '
+                                        'hora punta de 344 rutas de autobús. Las líneas de Seoul '
+                                        'Metro van con normalidad.'),
     ],
     'src_h': 'De dónde sale esto',
     'src': [
@@ -645,6 +813,12 @@ PAGES['es'] = {
          'la reunión del ministerio del 9 de diciembre, el objetivo del 75%, el 75,2% y el 66,8% de 2024'),
         ('9 dic, 00:57', 'Seoul Shinmun', SRC['seoulpn'],
          'autobuses y trenes ligeros de Gyeonggi e Incheon; qué tramos opera KORAIL'),
+        ('9 dic, 10:36', 'Yonhap', SRC['yonhap_seoul'],
+         'el plan de transporte de emergencia de Seúl: 18 trenes más, 344 rutas de autobús y unos '
+         '36.000 viajeros más al día'),
+        ('9 dic, 10:29', 'Financial News (Yonhap)', SRC['fnnews'],
+         'los puntos aún abiertos (personal, ascensos y alojamiento) y la puerta abierta a un '
+         'acuerdo de última hora'),
         ('9 dic, 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
          'la previsión de Seúl para el 9 y el 10 de diciembre'),
     ],
@@ -866,6 +1040,18 @@ def build_page(lang):
     b.append('  </div>')
     b.append('</section>')
 
+    # what the city adds
+    b.append('<section>')
+    b.append(f'  <h2>🏙 {esc(p["city_h"])}</h2>')
+    b.append('  <div class="card">')
+    b.append(f'    <p class="lead">{plain(p["city_lead"])}</p>')
+    b.append('    <ul class="list ok">')
+    for nm, tx in p['city']:
+        b.append(f'      <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
+    b.append('    </ul>')
+    b.append('  </div>')
+    b.append('</section>')
+
     # weather
     b.append('<section class="wx">')
     b.append(f'  <h2>☔ {esc(p["wx_h"])}</h2>')
@@ -988,7 +1174,7 @@ FEED = """<?xml version="1.0" encoding="UTF-8"?>
     <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>
     <pubDate>{rss_date}</pubDate>
     <category>rail</category>
-    <description>A KORAIL general strike is announced for 09:00 on 10 December, still a notice at 06:40 on 9 December: the union's deadline is 21:00 that night. KTX and conventional trains and KORAIL-run sections of Lines 1, 3 and 4 can run reduced; AREX, Seoul Metro, Line 9, Incheon lines 1 and 2 and city buses are not part of it. Seoul also has drizzle all day on 10 December, 3–6 °C.</description>
+    <description>A KORAIL general strike is announced for 09:00 on 10 December, still a notice at 11:20 on 9 December: the union's deadline is 21:00 that night. Seoul City has published its fallback — 18 extra trains a day on lines 1, 3 and 4, five train sets on standby, and rush-hour bus frequencies an hour longer on 344 routes — and the government's joint emergency HQ opened at 09:00. KTX and conventional trains and KORAIL-run sections of Lines 1, 3 and 4 can run reduced; AREX and Seoul Metro's own lines are not part of it.</description>
   </item>
 </channel>
 </rss>

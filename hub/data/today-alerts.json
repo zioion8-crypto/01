@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
-    "updated": "2026-12-07",
-    "checkedBy": "Korea Travel Bible daily check (06:32 KST)",
+    "updated": "2026-12-09",
+    "checkedBy": "Korea Travel Bible daily check (06:32 KST) · Seoul City plan added 11:20 KST",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -106,7 +106,7 @@
         "cn": "罢工时间轴",
         "es": "la cronología de la huelga"
       },
-      "source": "KORAIL union notice reported 2026-12-04~08; 4th main negotiation 2026-12-08 broke up; union deadline 21:00 KST 2026-12-09 (Yonhap 2026-12-08 17:06, Newsis 2026-12-08 15:47) — status: notice, not confirmed",
+      "source": "KORAIL union notice reported 2026-12-04~08; 4th main negotiation 2026-12-08 broke up; union deadline 21:00 KST 2026-12-09; Seoul City emergency transport plan 10:36 KST 2026-12-09 (Yonhap AKR20261209068600004); government joint HQ from 09:00 KST 2026-12-09 — status: notice, not confirmed",
       "when": {
         "en": "9–10 Dec",
         "ja": "12/9〜10",
@@ -115,11 +115,11 @@
         "es": "9–10 dic"
       },
       "brief": {
-        "en": "rail strike notice 12/10",
-        "ja": "12/10 鉄道スト予告",
-        "tw": "12/10 鐵路罷工預告",
-        "cn": "12/10 铁路罢工预警",
-        "es": "aviso de huelga 12/10"
+        "en": "strike notice 12/10 · Seoul adds trains",
+        "ja": "12/10 スト予告・ソウルが増便",
+        "tw": "12/10 罷工預告・首爾增班",
+        "cn": "12/10 罢工预警 · 首尔增班",
+        "es": "aviso huelga 12/10 · Seúl suma trenes"
       },
       "title": {
         "en": "Rail strike notice for 10 Dec — what it would change",
@@ -129,11 +129,11 @@
         "es": "Aviso de huelga ferroviaria el 10 dic — qué cambiaría"
       },
       "text": {
-        "en": "Still a notice, not a strike: the fourth negotiation broke up on 8 Dec and the union gives the company until 21:00 tonight, 9 Dec, before an indefinite strike from 09:00 on 10 Dec. KTX and the KORAIL-run sections of lines 1, 3 and 4 may run fewer trains; AREX, Seoul Metro and lines 2, 5–9 are other operators and expected to keep normal service.",
-        "ja": "まだ「予告」で実施は未確定：12/8の第4回本交渉は決裂し、労組は今夜12/9 21:00を最終期限に、12/10 09:00からの無期限ストを示しています。KTXと地下鉄1・3・4号線のコレイル区間は減便の可能性、空港鉄道（AREX）とソウル交通公社の2・5〜9号線は別運営で平常どおりの見込み。",
-        "tw": "目前仍是預告、尚未確定：12/8 第4次協商破局，工會把 12/9 21:00 定為最後期限，否則 12/10 09:00 起無限期罷工。KTX 與地鐵 1、3、4 號線的 KORAIL 區間可能減班；機場鐵道（AREX）與 2、5–9 號線屬其他營運方，預計照常。",
-        "cn": "目前仍是预警、尚未确定：12/8 第4次协商破裂，工会把 12/9 21:00 定为最后期限，否则 12/10 09:00 起无限期罢工。KTX 与地铁 1、3、4 号线的 KORAIL 区段可能减班；机场铁道（AREX）与 2、5–9 号线属其他运营方，预计照常。",
-        "es": "Sigue siendo un aviso, no una huelga: la cuarta negociación se rompió el 8 dic y el sindicato da a la empresa hasta las 21:00 de hoy, 9 dic, antes de una huelga indefinida desde las 09:00 del 10 dic. KTX y los tramos de KORAIL de las líneas 1, 3 y 4 pueden salir con menos trenes; AREX, Seoul Metro y las líneas 2 y 5–9 son otras operadoras y deberían mantener el servicio normal."
+        "en": "Still a notice, not a strike: the fourth negotiation broke up on 8 Dec and the union gives the company until 21:00 tonight, 9 Dec, before an indefinite strike from 09:00 on 10 Dec. On 9 Dec the government opened its joint emergency transport HQ at 09:00 and Seoul City announced at 10:36 that it will add 18 trains a day on lines 1, 3 and 4, keep five train sets on standby and run rush-hour buses an hour longer on 344 routes. KTX and the KORAIL-run sections of lines 1, 3 and 4 may run fewer trains; AREX, Seoul Metro and lines 2, 5–9 are other operators and expected to keep normal service.",
+        "ja": "まだ「予告」で実施は未確定：12/8の第4回本交渉は決裂し、労組は今夜12/9 21:00を最終期限に、12/10 09:00からの無期限ストを示しています。12/9は09:00に政府合同非常対策本部が発足し、ソウル市は10:36、1・3・4号線を1日18回増発、電車5編成を待機、344路線のバスの集中配車を1時間延長すると発表しました。KTXと地下鉄1・3・4号線のコレイル区間は減便の可能性、空港鉄道（AREX）とソウル交通公社の2・5〜9号線は別運営で平常どおりの見込み。",
+        "tw": "目前仍是預告、尚未確定：12/8 第4次協商破局，工會把 12/9 21:00 定為最後期限，否則 12/10 09:00 起無限期罷工。12/9 政府於 09:00 啟動聯合非常對策本部，首爾市在 10:36 宣布 1・3・4號線每日增開18班、5編成電車待命，344條巴士路線的尖峰集中發車各延長1小時。KTX 與地鐵 1、3、4 號線的 KORAIL 區間可能減班；機場鐵道（AREX）與 2、5–9 號線屬其他營運方，預計照常。",
+        "cn": "目前仍是预警、尚未确定：12/8 第4次协商破裂，工会把 12/9 21:00 定为最后期限，否则 12/10 09:00 起无限期罢工。12/9 政府于 09:00 启动联合非常对策本部，首尔市在 10:36 宣布 1・3・4号线每日增开18班、5编组电车待命，344条巴士路线的高峰集中发车各延长1小时。KTX 与地铁 1、3、4 号线的 KORAIL 区段可能减班；机场铁道（AREX）与 2、5–9 号线属其他运营方，预计照常。",
+        "es": "Sigue siendo un aviso, no una huelga: la cuarta negociación se rompió el 8 dic y el sindicato da a la empresa hasta las 21:00 de hoy, 9 dic, antes de una huelga indefinida desde las 09:00 del 10 dic. El 9 dic el Gobierno abrió su centro conjunto de emergencia a las 09:00 y el Ayuntamiento de Seúl anunció a las 10:36 que añadirá 18 trenes al día en las líneas 1, 3 y 4, mantendrá cinco trenes en reserva y alargará una hora la hora punta de 344 rutas de autobús. KTX y los tramos de KORAIL de las líneas 1, 3 y 4 pueden salir con menos trenes; AREX, Seoul Metro y las líneas 2 y 5–9 son otras operadoras y deberían mantener el servicio normal."
       }
     }
   ],
