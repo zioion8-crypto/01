@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Korea Travel Bible Hub nearby — per-market picks: all-season classics + winter picks (Dec–Feb)",
-    "built": "2026-12-01",
-    "source": "All-season: global/strategy/expert-intersection/courses_v6_mixed.csv (stops verified 2026-11-20/24) + hub/data/spots.json. Winter: 해피 winter regional research 2026-12-01 (CN/JA/EN), cross-checked against the 109-spot master list.",
+    "built": "2026-12-09",
+    "source": "All-season: global/strategy/expert-intersection/courses_v6_mixed.csv (stops verified 2026-11-20/24) + hub/data/spots.json. Winter: 해피 winter regional research 2026-12-01 (CN/JA/EN), cross-checked against the 109-spot master list. Four card facts corrected 2026-12-09 after the Hark cross-audit (Jongmyo November–January hours, Onion Anguk weekend hours, Euljiro nogari alley street seating/hours, LOCAL_PICK source counts removed).",
     "rule": "GUIDE_CONSENSUS = the place is named by 2+ sources in that market and passed a Korean local check. LOCAL_PICK = a place Koreans go that the market sources do not list; it never gets a 'N sources' number.",
     "renewal": "Seasonal. Picks are renewed once a quarter (Mar / Jun / Sep / Dec). Between renewals only hours / closed-day changes on the 109 places are re-checked daily.",
     "renewalNext": "2027-03",
@@ -173,9 +173,9 @@
               {
                 "no": 37,
                 "kind": "l",
-                "hours": "12:00–03:00 · 露天座位晚间开始",
+                "hours": "12:00–03:00 · 座位在 1–2 层室内和 3 层屋顶",
                 "why": "从东大门走 15–20 分钟或地铁 2 站。冬天坐屋里，烤明太鱼配生啤收尾。",
-                "src": "地域杂志 alleymag · 博客 6 篇营业时间对照"
+                "src": "地域杂志 alleymag · 博客营业时间对照"
               }
             ]
           }
@@ -329,9 +329,9 @@
               {
                 "no": 37,
                 "kind": "l",
-                "hours": "12:00–03:00 · 露天座位晚間開始",
+                "hours": "12:00–03:00 · 座位在 1–2 樓室內與 3 樓頂樓",
                 "why": "從東大門走 15–20 分鐘或地鐵 2 站。冬天坐屋裡，烤明太魚配生啤收尾。",
-                "src": "地域雜誌 alleymag · 部落格 6 篇營業時間對照"
+                "src": "地域雜誌 alleymag · 部落格營業時間對照"
               }
             ]
           }
@@ -367,7 +367,7 @@
           {
             "no": 69,
             "kind": "l",
-            "why": "07:00–22:00 · 09 時前が待ち時間最短 · 韓屋の庭をそのまま使ったカフェ、パンはトレーで先に取って一度会計",
+            "why": "月〜金 07:00–22:00 ／ 土日 09:00–22:00 · 平日の 09 時前が待ち時間最短 · 韓屋の庭をそのまま使ったカフェ、パンはトレーで先に取って一度会計",
             "src": "109 か所 実地確認（2026-12-01）"
           },
           {
@@ -379,7 +379,7 @@
           {
             "no": 37,
             "kind": "l",
-            "why": "18 時から · ノガリ 2,000ウォン・生ビール 5,000ウォン · テント席、会計は出る時にカウンターで",
+            "why": "12:00 開店（翌 3:00 まで）· ノガリ 2,000ウォン・生ビール 5,000ウォン · 路上のテント席は 2022-11 に廃止、いまは 3 階ルーフトップか店内 · 会計は出る時にカウンターで",
             "src": "109 か所 実地確認（2026-12-01）"
           },
           {
@@ -480,7 +480,7 @@
                 "addr": "Sinpung-ro, Paldal-gu, Suwon-si",
                 "hours": "店ごとに異なる（10:30–20:30 など）",
                 "why": "城郭を一周したあと、正門前からそのまま屋内へ入れる通り。王カルビ・タッカンジョンの通りとも一続きで、夕食まで一区画で済みます。",
-                "src": "Naver ブログ 2 件（2026 年）"
+                "src": "Naver ブログ（2026 年）"
               }
             ]
           },
@@ -505,7 +505,7 @@
                 "addr": "88 Dongmun-gil, Wansan-gu, Jeonju-si",
                 "hours": "07:00–21:00 · 定休日なし · クッパ 9,000ウォン",
                 "why": "朝 7 時開店なので冬の朝いちばんの一杯に向きます。地元の客で席が埋まる前にどうぞ。",
-                "src": "Naver ブログ 2 件 · 韓国観光公社 日本語版"
+                "src": "Naver ブログ · 韓国観光公社 日本語版"
               }
             ]
           }
@@ -553,7 +553,7 @@
           {
             "no": 67,
             "kind": "l",
-            "why": "09:20–17:40 (Sat–Sun 09:00–18:30) · closed Tue · ₩1,000 · Mon/Thu/Fri guided tour only, last English tour 16:00",
+            "why": "09:00–17:30, last entry 16:30 (Nov–Jan; 18:00 Feb–May/Sep–Oct, 18:30 Jun–Aug) · closed Tue · ₩1,000 · Mon/Thu/Fri guided tour only, last English tour 16:00",
             "src": "109-place field check (2026-12-01)"
           },
           {
