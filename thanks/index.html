@@ -70,8 +70,8 @@ footer a{color:var(--brand2)}
    dashboard. No personal data (customer_id, email) is sent to GA4. */
 (function () {
   var LIVE = { 'koreatravelbible.com': 1, 'www.koreatravelbible.com': 1, 'cn.koreatravelbible.com': 1 };
-  var ORDER = /^ord_[A-Za-z0-9]{6,40}$/;
-  var PRODUCT = /^prod_[A-Za-z0-9]{6,40}$/;
+  var ORDER = /^ord_[A-Za-z0-9_-]{6,64}$/;
+  var PRODUCT = /^prod_[A-Za-z0-9_-]{6,64}$/;
 
   var q = new URLSearchParams(location.search);
   var o = (q.get('order_id') || '').trim();
