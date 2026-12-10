@@ -17,6 +17,12 @@
  *                         origin has it: canonical and alternates still point at
  *                         koreatravelbible.com, so the two hosts never claim the
  *                         same non-Chinese page
+ * - HTML on a path that exists only on the origin (/es/…, /tw/…, /ja/near/…) ->
+ *                         served as the origin page it is, and its head is left
+ *                         as the origin has it (same rule as a shared page):
+ *                         this host is the canonical home of the Chinese
+ *                         edition only, never of English, Japanese, Spanish or
+ *                         Traditional Chinese content (2026-12-10).
  * - /robots.txt        -> Chinese/Baidu-friendly robots
  * - /llms.txt          -> the Simplified Chinese llms summary (origin /cn/llms.txt),
  *                         falling back to the main site's /llms.txt if it is missing
@@ -237,9 +243,27 @@ async function proxy(request, url) {
   const isHead = request.method === 'HEAD';
   const candidates = originCandidates(p);
   let res = null;
+  /*
+   * The path that actually answered is what the head rewrite must judge.
+   *
+   * originCandidates() tries '/cn/<path>' first and falls back to the plain
+   * path when that 404s, so a deep non-Chinese page (e.g. /es/ruta-army/,
+   * /tw/…, /ja/near/…) is served here as the origin page it is, not as a
+   * Chinese edition. Passing candidates[0] made HeadRewriter treat every
+   * fallback page as 'the Chinese edition' and stamp it with this host's
+   * canonical, lang="zh-CN" and a self-referential zh-Hans alternate — which
+   * is exactly what Google reported on 2026-12-10 (중복 페이지, Google에서
+   * 사용자와 다른 표준을 선택함) for cn.koreatravelbible.com/es/ruta-army/,
+   * /tw/korea-mobile-payment-2026/ and /tw/twqr-linepay-korea-2026/.
+   * With the served path, only a genuine /cn/ page claims this host.
+   */
+  let servedPath = candidates[0];
   for (const c of candidates) {
     res = await fetchOrigin(c, request);
-    if (res.status !== 404) break;
+    if (res.status !== 404) {
+      servedPath = c;
+      break;
+    }
   }
   if (!res) return new Response('Bad gateway', { status: 502 });
 
@@ -269,7 +293,7 @@ async function proxy(request, url) {
 
   if (isHtml) {
     const isRootPage = p === '/' || p === '/index.html';
-    const rewriter = new HTMLRewriter().on('*', new HeadRewriter(candidates[0], isRootPage));
+    const rewriter = new HTMLRewriter().on('*', new HeadRewriter(servedPath, isRootPage));
     const out = rewriter.transform(res);
     out.headers.set('x-ktb-cn', 'proxy');
     if (url.hostname !== 'cn.koreatravelbible.com') out.headers.set('x-robots-tag', 'noindex');

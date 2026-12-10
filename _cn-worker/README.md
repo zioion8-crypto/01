@@ -47,6 +47,7 @@ HTTP 200 을 그대로 유지하되, `<link rel="canonical">`·`og:url`·JSON-LD
 | `/hub/nearby/cn/` | 같은 경로 | 자기 호스트(정적 값 그대로) | 중국어 nearby |
 | `/hub/nearby/` (영문 페이지) | `/hub/nearby/` | **원본 그대로**(canonical = 메인 영문, `zh-Hans` = `cn…/hub/nearby/cn/`) | 양쪽이 같은 영문 페이지를 정본으로 주장하지 않음. 언어 바의 EN 이 그대로 동작 |
 | `/tools/`, `/free/`, `/hub/around/` 등 공용 페이지 | 같은 경로 | **원본 그대로**(canonical = 메인) | `?lang=` 로 언어가 바뀌는 공용 URL — 한 URL 에 정본 하나 |
+| `/es/…`, `/tw/…`, `/ja/near/…` 처럼 원본에만 있는 깊은 경로 | 원본 같은 경로(폴백) | **원본 그대로**(canonical = 메인, `lang`·hreflang 도 손대지 않음) | 2026-12-10: 이 호스트는 **중국어판의 정본**일 뿐, 스페인어·일본어·번체중문 페이지의 정본이 아니다. 예전에는 이 경로들이 `candidates[0]`(`/cn/…`, 404) 을 기준으로 판정돼 자기 호스트 canonical·`lang="zh-CN"`·자기 자신을 가리키는 `zh-Hans` 가 붙었고, GSC 가 `중복 페이지, Google에서 사용자와 다른 표준을 선택함` 3건으로 잡았다 |
 
 `workers.dev` 미리보기 주소로 들어온 응답에는 `X-Robots-Tag: noindex` 가 붙습니다.
 
