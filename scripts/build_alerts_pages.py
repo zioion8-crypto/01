@@ -113,9 +113,9 @@ PAGES['en'] = {
     'h1': 'Korea rail strike on 10 December: called off, trains run normally',
     'sub': ('Checked Friday 11 December 2026, 07:00 KST. The strike is off and the timetable is '
             'normal: KORAIL and the union reached a tentative agreement at 23:55 on 9 December, '
-            '10 December, the day the strike was set for, ran with every train on time, and 11 '
-            'December is the same. One step is left — the members\' vote, which the union plans '
-            'about a week after the deal.'),
+            '10 December, the day the strike was set for, ran with every train on time, and no '
+            'notice is in effect for 11 December either. One step is left — the members\' vote, '
+            'which the union plans about a week after the deal.'),
     'badge': 'STRIKE CALLED OFF — NORMAL SERVICE',
     'calm': True,
     'status_b': ('KORAIL and the rail union reached a tentative agreement at 23:55 on 9 December, '
@@ -162,9 +162,9 @@ PAGES['en'] = {
         ('10 Dec, 09:00', 'The hour the strike would have started. It did not: the trains ran '
                           'normally.'),
         ('10 Dec, 14:00', 'The launch rallies in Gwanghwamun, Busan and Daejeon were cancelled.'),
-        ('11 Dec, 06:30', 'A second morning with the notice off: every train normal, and the '
-                          'members\' vote still to come — about a week after the deal, the union '
-                          'says, with no date fixed yet.'),
+        ('11 Dec, 06:30', 'A second morning with the notice off and no disruption announced. The '
+                          'members\' vote is still to come — about a week after the deal, the '
+                          'union says, with no date fixed yet.'),
     ],
     'aff_h': 'What a strike day would have been',
     'aff_lead': 'None of this applies: the strike was suspended before it began. These are '
@@ -331,7 +331,7 @@ PAGES['ja'] = {
     'h1': '12月10日の韓国鉄道スト：中止 — 全列車が平常運転',
     'sub': '2026年12月11日 07:00（韓国時間）確認。ストは見送られ、ダイヤは平常のままです。'
            'コレイルと労組は12月9日23:55に暫定合意し、ストが予定されていた12月10日も全列車が平常どおり運転されました。'
-           '11日も同じです。残るのは組合員の投票で、労組は合意から約1週間後に実施するとしています。',
+           '11日も新たな予告は出ていません。残るのは組合員の投票で、労組は合意から約1週間後に実施するとしています。',
     'badge': 'スト中止 — 平常運転',
     'calm': True,
     'status_b': 'コレイルと鉄道労組は12月9日23:55、最後の交渉開始から約9時間で暫定合意に達し、12月10日09:00に'
@@ -361,8 +361,8 @@ PAGES['ja'] = {
         ('12/10 04:10', '本ページをここで書き換え。ストはなく、平常ダイヤ。残るのは組合員の投票だけです。'),
         ('12/10 09:00', 'ストが始まるはずだった時刻。実施されず、列車は平常どおり運転されました。'),
         ('12/10 14:00', '光化門・釜山駅・大田駅で予定されていた出陣式は中止されました。'),
-        ('12/11 06:30', '2日目の朝も予告は下りたまま、全列車が平常。組合員の投票は合意から約1週間後とされ、'
-                         '日程はまだ出ていません。'),
+        ('12/11 06:30', '予告は下りたまま2日目の朝、運休の発表もありません。組合員の投票は合意から'
+                         '約1週間後とされ、日程はまだ出ていません。'),
     ],
     'aff_h': 'ストが実施されていたら',
     'aff_lead': 'いずれも適用されません。ストは始まる前に見送られました。以下は事業者が公表していた'
@@ -480,7 +480,7 @@ PAGES['tw'] = {
     'kicker': 'Korea Travel Bible · 韓國交通提醒',
     'h1': '12月10日韓國鐵路罷工：取消 — 列車照常行駛',
     'sub': '2026年12月11日 07:00（韓國時間）核對。罷工已取消，時刻表維持正常。KORAIL 與工會於12月9日23:55達成暫定協議，'
-           '罷工原定的12月10日全線照常行駛，11日也一樣；剩下工會會員投票，工會表示約在協議後一週舉行。',
+           '罷工原定的12月10日全線照常行駛，11日也沒有新的預告；剩下工會會員投票，工會表示約在協議後一週舉行。',
     'badge': '罷工取消 — 照常行駛',
     'calm': True,
     'status_b': 'KORAIL 與鐵道工會於12月9日23:55、最後一輪協商開始約9小時後達成暫定協議，原訂12月10日09:00開始的'
@@ -509,7 +509,7 @@ PAGES['tw'] = {
         ('12/10 04:10', '本頁在此改寫：沒有罷工，正常時刻表，只剩會員投票。'),
         ('12/10 09:00', '原本罷工開始的時刻。並未發生，列車照常行駛。'),
         ('12/10 14:00', '光化門、釜山站、大田站原訂的出陣式已取消。'),
-        ('12/11 06:30', '第二天早上預告仍然撤下，全線照常行駛。會員投票約在協議後一週，日期尚未公布。'),
+        ('12/11 06:30', '預告撤下後的第二天早上，也沒有停駛公告。會員投票約在協議後一週，日期尚未公布。'),
     ],
     'aff_h': '如果罷工真的開始',
     'aff_lead': '以下都不適用：罷工在開始前就取消了。這些是營運方公布的罷工時計畫，'
@@ -620,7 +620,7 @@ PAGES['cn'] = {
     'kicker': 'Korea Travel Bible · 韩国交通提醒',
     'h1': '12月10日韩国铁路罢工：取消 — 列车照常运行',
     'sub': '2026年12月11日 07:00（韩国时间）核对。罢工已取消，时刻表维持正常。KORAIL 与工会于12月9日23:55达成临时协议，'
-           '罢工原定的12月10日全线照常运行，11日也一样；剩下工会会员投票，工会表示约在协议后一周举行。',
+           '罢工原定的12月10日全线照常运行，11日也没有新的预告；剩下工会会员投票，工会表示约在协议后一周举行。',
     'badge': '罢工取消 — 照常运行',
     'calm': True,
     'status_b': 'KORAIL 与铁道工会于12月9日23:55、最后一轮协商开始约9小时后达成临时协议，原定12月10日09:00开始的'
@@ -649,7 +649,7 @@ PAGES['cn'] = {
         ('12/10 04:10', '本页在此改写：没有罢工，正常时刻表，只剩会员投票。'),
         ('12/10 09:00', '原本罢工开始的时刻。并未发生，列车照常运行。'),
         ('12/10 14:00', '光化门、釜山站、大田站原定的出阵式已取消。'),
-        ('12/11 06:30', '第二天早上预告仍然撤下，全线照常运行。会员投票约在协议后一周，日期尚未公布。'),
+        ('12/11 06:30', '预告撤下后的第二天早上，也没有停运公告。会员投票约在协议后一周，日期尚未公布。'),
     ],
     'aff_h': '如果罢工真的开始',
     'aff_lead': '以下都不适用：罢工在开始前就取消了。这些是运营方公布的罢工时计划，'
@@ -762,8 +762,9 @@ PAGES['es'] = {
     'sub': 'Revisado el viernes 11 de diciembre de 2026, 07:00 KST. La huelga está desconvocada y el '
            'horario es normal: KORAIL y el sindicato llegaron a un acuerdo provisional a las 23:55 del '
            '9 de diciembre; el 10 de diciembre, el día para el que estaba convocada, circularon todos '
-           'los trenes con normalidad, y el 11 es igual. Queda un paso: la votación de los afiliados, '
-           'que el sindicato prevé para alrededor de una semana después del acuerdo.',
+           'los trenes con normalidad, y no hay ningún aviso vigente para el 11. Queda un paso: la '
+           'votación de los afiliados, que el sindicato prevé para alrededor de una semana después '
+           'del acuerdo.',
     'badge': 'HUELGA SUSPENDIDA — SERVICIO NORMAL',
     'calm': True,
     'status_b': 'KORAIL y el sindicato ferroviario alcanzaron un acuerdo provisional a las 23:55 '
@@ -810,9 +811,9 @@ PAGES['es'] = {
                           'con normalidad.'),
         ('10 dic, 14:00', 'Se cancelaron los actos de Gwanghwamun, la estación de Busan y la de '
                           'Daejeon.'),
-        ('11 dic, 06:30', 'Segunda mañana sin aviso y con todo normal. La votación de los afiliados '
-                          'se prevé para alrededor de una semana después del acuerdo; aún no hay '
-                          'fecha.'),
+        ('11 dic, 06:30', 'Segunda mañana sin aviso y sin ninguna alteración anunciada. La votación '
+                          'de los afiliados se prevé para alrededor de una semana después del '
+                          'acuerdo; aún no hay fecha.'),
     ],
     'aff_h': 'Lo que habría sido un día de huelga',
     'aff_lead': 'Nada de esto se aplica: la huelga se suspendió antes de empezar. Son las cifras '
