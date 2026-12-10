@@ -326,8 +326,10 @@ const CN_PAGES = [
      for 10 December). A crisis page: no affiliate link, and the Chinese edition carries
      no script at all, so it needs nothing of the worker beyond this entry.
      2026-12-10: the strike was called off and the page was rewritten at 04:10 KST, so
-     its lastmod moves with the body. */
-  { path: '/alerts/', lastmod: '2026-12-10', priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+     its lastmod moves with the body.
+     2026-12-11: the page was rewritten again — 10 December ran normally and the issue
+     is closed except for the members' vote — so the lastmod moves with it once more. */
+  { path: '/alerts/', lastmod: '2026-12-11', priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-09: the airport-to-hotel fare table (A-plan #1), static and script-free.
      Its Simplified Chinese edition is the canonical one for zh-Hans, so it belongs
      in this list; the English page it mirrors is on the main domain. */

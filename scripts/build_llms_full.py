@@ -30,7 +30,7 @@ from datetime import datetime, timezone, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAIN = "https://koreatravelbible.com"
 CN = "https://cn.koreatravelbible.com"
-ALERTS_DATE = '2026-12-10'   # set with the edition; the build_alerts_pages.py stamp is the source
+ALERTS_DATE = '2026-12-11'   # set with the edition; the build_alerts_pages.py stamp is the source
 OUT = os.path.join(ROOT, "llms-full.txt")
 KST = timezone(timedelta(hours=9))
 

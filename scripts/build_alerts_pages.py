@@ -14,10 +14,12 @@ The one editorial rule: this is a crisis page, so it carries NO affiliate link,
 button or script — no Klook, KKday, Airalo, no Travelpayouts. It links only the
 free tools and the verified place map.
 
-Re-stamped at 04:10 KST on 10 December: the two sides reached a tentative
-agreement at 23:55 on 9 December (Yonhap 00:54, YTN 03:52), the union suspended
-the strike and cancelled the launch rallies, and KORAIL says every train runs to
-its normal timetable on 10 December. The members' vote is still to come.
+Re-stamped at 07:00 KST on 11 December: 10 December, the day the strike was set
+for, ran to KORAIL's normal timetable (Money Today 15:57 on 10 December, YTN
+03:52), and the timetable is normal again today. The only open item is the
+members' vote: the union plans it about a week after the 9 December deal, with
+the date not yet fixed. A page that says "today" must say which day it was
+checked, so every date-bound line carries one.
 
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
@@ -35,10 +37,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 BASE = 'https://koreatravelbible.com'
 CN_HOST = 'https://cn.koreatravelbible.com'
-STAMP_DATE = '2026-12-10'
-STAMP_TIME = '04:10'
-NEXT_CHECK = '10 Dec 12:00 KST'
-RSS_DATE = 'Thu, 10 Dec 2026 04:10:00 +0900'
+STAMP_DATE = '2026-12-11'   # the check on the page, the sitemap lastmod, dateModified
+PUB_DATE = '2026-12-10'     # the day the issue page was first published
+STAMP_TIME = '07:00'
+NEXT_CHECK = '11 Dec 18:00 KST'
+RSS_DATE = 'Fri, 11 Dec 2026 07:00:00 +0900'
 
 WX_ATTR = ('Forecast: Apple Weather — '
            '<a href="https://developer.apple.com/weatherkit/data-source-attribution/" '
@@ -84,6 +87,7 @@ SRC = {
     'yonhap': 'https://www.yna.co.kr/view/AKR20261208148351063',
     'newsis': 'https://www.newsis.com/view/NISX20261208_0003900535',
     'mt': 'https://www.mt.co.kr/estate/2026/12/09/2026120819390429381',
+    'mt_vote': 'https://www.mt.co.kr/estate/2026/12/10/2026121015434645803',
     'seoulpn': 'https://go.seoul.co.kr/news/newsView.php?id=20261209019006',
     'yonhap_seoul': 'https://www.yna.co.kr/view/AKR20261209068600004',
     'fnnews': 'https://www.fnnews.com/news/202612091029575434',
@@ -102,30 +106,34 @@ PAGES = {}
 
 PAGES['en'] = {
     'path': 'en/alerts/index.html', 'lang_attr': 'en', 'locale': 'en_US',
-    'title': 'Korea rail strike 10 Dec: called off, trains normal today',
+    'title': 'Korea rail strike 10 Dec: called off, trains running normally',
     'desc': ('The 10 Dec KORAIL strike was called off by a tentative deal late on 9 Dec. '
-             'KTX, SRT, conventional trains and Seoul Metro run normally today.'),
+             'KTX, SRT, conventional trains and Seoul Metro ran normally, and still do.'),
     'kicker': 'Korea Travel Bible · travel alerts',
-    'h1': 'Korea rail strike on 10 December: called off, trains run normally today',
-    'sub': ('Checked Thursday 10 December 2026, 04:10 KST. The strike is off: KORAIL and the '
-            'union reached a tentative agreement at 23:55 last night and suspended the general '
-            'strike due at 09:00 today. KTX, SRT, conventional trains and the Seoul metro lines '
-            'run to their normal timetable.'),
-    'badge': 'STRIKE CALLED OFF — NORMAL SERVICE TODAY',
+    'h1': 'Korea rail strike on 10 December: called off, trains run normally',
+    'sub': ('Checked Friday 11 December 2026, 07:00 KST. The strike is off and the timetable is '
+            'normal: KORAIL and the union reached a tentative agreement at 23:55 on 9 December, '
+            '10 December, the day the strike was set for, ran with every train on time, and 11 '
+            'December is the same. One step is left — the members\' vote, which the union plans '
+            'about a week after the deal.'),
+    'badge': 'STRIKE CALLED OFF — NORMAL SERVICE',
     'calm': True,
     'status_b': ('KORAIL and the rail union reached a tentative agreement at 23:55 on 9 December, '
                  'nine hours after the final round of talks began, and the union suspended the '
-                 'general strike that would have started at 09:00 today. KORAIL says every train '
-                 'runs to its normal timetable on 10 December — KTX, SRT, conventional trains and '
-                 'the metropolitan lines it operates. One step is left: the deal becomes final '
-                 'when union members vote for it.'),
+                 'general strike that would have started at 09:00 on 10 December. Every train ran '
+                 'to the normal timetable that day — KTX, SRT, conventional trains and the '
+                 'metropolitan lines KORAIL operates — and it stays normal. One step is left: the '
+                 'deal becomes final when union members vote for it, a vote the union plans for '
+                 'about a week after the agreement.'),
     'status_rows': [
-        ('Strike', 'suspended — the 09:00 start today was called off'),
+        ('Strike', 'suspended — the 09:00 start on 10 December was called off'),
         ('Agreement', 'tentative deal at 23:55 on 9 Dec, after talks that began at 15:00'),
         ('What was agreed', 'safety staffing, promotion rules, the two-to-a-room rule withdrawn, '
                             'crew rooms'),
-        ('Today\'s trains', 'normal timetable on every line: KTX, SRT, conventional, Seoul metro'),
-        ('Still ahead', 'a vote of union members; the deal is final only when they approve it'),
+        ('Trains, 10 and 11 Dec', 'normal timetable on every line, both days: KTX, SRT, '
+                                  'conventional, Seoul metro'),
+        ('Still ahead', 'a vote of union members, planned about a week after the deal; the date is '
+                        'not fixed yet'),
         ('If they reject it', 'the union can call the strike again, and this page is rewritten the '
                               'day it does'),
     ],
@@ -148,15 +156,18 @@ PAGES['en'] = {
                          'stay at the table.'),
         ('9 Dec, 23:55', 'A tentative agreement: safety staffing, promotion rules, withdrawal of '
                           'the two-to-a-room accommodation rule and better crew rooms. The union '
-                          'suspends the strike and cancels the launch rallies set for today.'),
+                          'suspends the strike and cancels the launch rallies set for 10 December.'),
         ('10 Dec, 04:10', 'This page is rewritten here: no strike, normal timetable, and one step '
                           'left — the members\' vote.'),
-        ('10 Dec, 09:00', 'The hour the strike would have started. It does not: the trains run '
+        ('10 Dec, 09:00', 'The hour the strike would have started. It did not: the trains ran '
                           'normally.'),
-        ('10 Dec, 14:00', 'The launch rallies in Gwanghwamun, Busan and Daejeon are cancelled.'),
+        ('10 Dec, 14:00', 'The launch rallies in Gwanghwamun, Busan and Daejeon were cancelled.'),
+        ('11 Dec, 06:30', 'A second morning with the notice off: every train normal, and the '
+                          'members\' vote still to come — about a week after the deal, the union '
+                          'says, with no date fixed yet.'),
     ],
     'aff_h': 'What a strike day would have been',
-    'aff_lead': 'None of this applies today: the strike was suspended before it began. These are '
+    'aff_lead': 'None of this applies: the strike was suspended before it began. These are '
                 "the operator's own strike-day figures, kept so the page is still right if the "
                 'members vote the deal down.',
     'aff': [
@@ -206,23 +217,24 @@ PAGES['en'] = {
         ('Normal either way', "Seoul Metro's own sections, Line 9, the Sillim Line and the "
                               'Ui-Sinseol Line run as usual.'),
     ],
-    'wx_h': 'And 10 December is a wet day',
-    'wx_b': '10 December in Seoul: drizzle all day, 3–6 °C, a 96% chance of precipitation. '
-            'With every train running normally, the rain is the only thing left to plan around: '
-            'one line, or somewhere indoors.',
+    'wx_h': '10 December was wet; 11 December is drier',
+    'wx_b': '10 December in Seoul was drizzle almost all day, 3–6 °C, a 96% chance of '
+            'precipitation. 11 December is drier but not dry: partly cloudy, 3–8 °C, with a small '
+            'chance of light drizzle. With every train on its normal timetable, the weather is the '
+            'only thing left to plan around: one line, or somewhere indoors.',
     'act_h': 'Three cases — how they stand now',
     'act': [
-        ('Flying out of Incheon on 10–12 Dec', 'go as planned: AREX and the airport buses run, and '
+        ('Flying out of Incheon on 11–13 Dec', 'go as planned: AREX and the airport buses run, and '
                                               'so do the KORAIL trains to Seoul Station. Leave '
-                                              'the usual margin for the rain.'),
-        ('A KTX or SRT ticket on 10 Dec or later', 'travel as booked. There is no reduced '
+                                              'the usual margin for the weather.'),
+        ('A KTX or SRT ticket on 11 Dec or later', 'travel as booked. There is no reduced '
                                                    'timetable and no cancellation question: '
-                                                   'KORAIL is running its normal schedule. Check '
-                                                   'the train number the evening before, as you '
-                                                   'always would.'),
-        ('In Seoul on 10–12 Dec', 'every line and every bus runs normally, and the 14:00 rally at '
-                                  'Gwanghwamun is cancelled, so there is no square to avoid. The '
-                                  'rain plan still applies.'),
+                                                   'KORAIL ran its normal schedule on 10 December '
+                                                   'and is running it now. Check the train number '
+                                                   'the evening before, as you always would.'),
+        ('In Seoul on 11–13 Dec', 'every line and every bus runs normally, and the 14:00 rally at '
+                                  'Gwanghwamun was cancelled, so there is no square to avoid. The '
+                                  'weather plan still applies.'),
     ],
     'free_h': 'Free ways around it',
     'free_lead': 'No account, no payment, nothing to install.',
@@ -248,15 +260,17 @@ PAGES['en'] = {
                                      'suspended after a tentative agreement at 23:55 on 9 '
                                      'December, and every train runs to its normal timetable '
                                      'today.'),
-        ('Is it over for good?', 'Not yet. Union members still vote on the tentative agreement. If '
-                               'they reject it the union can call the strike again, and KORAIL '
-                               'would publish a reduced timetable first; this page is rewritten '
-                               'the day that happens.'),
+        ('Is it over for good?', 'Not yet. Union members still vote on the tentative agreement — '
+                               'about a week after the deal, the union says, with no date fixed '
+                               'yet. If they reject it the union can call the strike again, and '
+                               'KORAIL would publish a reduced timetable first; this page is '
+                               'rewritten the day that happens.'),
         ('Will the airport train run?', 'Yes. AREX is run by a separate company and was never part '
                                         'of this dispute.'),
-        ('My KTX is on 10 December. Does it run?', 'Yes, at its normal time. No train was '
-                                                  'cancelled over this dispute, so there is '
-                                                  'nothing to rebook or refund.'),
+        ('My KTX is on 11 or 12 December. Does it run?', 'Yes, at its normal time. No train was '
+                                                        'cancelled over this dispute — 10 '
+                                                        'December ran normally too — so there is '
+                                                        'nothing to rebook or refund.'),
         ('Do the city buses change?', 'No. Seoul and Busan city buses and the airport '
                                        'limousine buses run their normal timetable today; the '
                                        '344-route rush-hour extension the city had ready was for '
@@ -297,9 +311,12 @@ PAGES['en'] = {
          'every train normal on 10 December'),
         ('10 Dec, 03:52', 'YTN', SRC['ytn_morning'],
          'the morning report: commuter trains running normally, the members\' vote still to come'),
+        ('10 Dec, 15:57', 'Money Today', SRC['mt_vote'],
+         "the union's plan for the members' vote about a week after the deal, with the date not "
+         'fixed yet'),
         ('9 Dec, 06:40', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         'the Seoul forecast for 9 and 10 December'),
+         'the Seoul forecast for 10 and 11 December'),
     ],
     'foot': ('Korea Travel Bible · free, no account, and no affiliate links on this page. '
              "If an operator's own notice disagrees with this page, the operator is right."),
@@ -309,22 +326,24 @@ PAGES['ja'] = {
     'path': 'ja/alerts/index.html', 'lang_attr': 'ja', 'locale': 'ja_JP',
     'title': '韓国鉄道スト12/10 中止｜全列車が平常運転',
     'desc': ('12/10 09:00予告のコレイル無期限ストは、12/9 23:55の暫定合意で見送り。'
-             'KTX・SRT・在来線・首都圏電鉄は本日、平常どおり運転します。'),
+             'KTX・SRT・在来線・首都圏電鉄は10日も平常どおり運転され、いまも平常ダイヤです。'),
     'kicker': 'Korea Travel Bible · 韓国交通アラート',
-    'h1': '12月10日の韓国鉄道スト：中止 — 本日は全列車が平常運転',
-    'sub': '2026年12月10日 04:10（韓国時間）確認。ストは見送られました。コレイルと労組は12月9日23:55に暫定合意に達し、'
-           '本日09:00に予定されていた無期限ストは中止されました。KTX・SRT・在来線・首都圏電鉄は平常ダイヤで運転します。',
-    'badge': 'スト中止 — 本日は平常運転',
+    'h1': '12月10日の韓国鉄道スト：中止 — 全列車が平常運転',
+    'sub': '2026年12月11日 07:00（韓国時間）確認。ストは見送られ、ダイヤは平常のままです。'
+           'コレイルと労組は12月9日23:55に暫定合意し、ストが予定されていた12月10日も全列車が平常どおり運転されました。'
+           '11日も同じです。残るのは組合員の投票で、労組は合意から約1週間後に実施するとしています。',
+    'badge': 'スト中止 — 平常運転',
     'calm': True,
-    'status_b': 'コレイルと鉄道労組は12月9日23:55、最後の交渉開始から約9時間で暫定合意に達し、本日09:00に予定していた'
-                '無期限ストを見送りました。コレイルは12月10日、KTX・SRT・在来線・自社運行の首都圏電鉄のすべてを'
-                '平常ダイヤで運転すると発表しています。残るのは組合員の投票で、承認されて初めて確定します。',
+    'status_b': 'コレイルと鉄道労組は12月9日23:55、最後の交渉開始から約9時間で暫定合意に達し、12月10日09:00に'
+                '予定していた無期限ストを見送りました。10日はKTX・SRT・在来線・自社運行の首都圏電鉄のすべてが'
+                '平常ダイヤで運転され、ダイヤはその後も平常のままです。残るのは組合員の投票で、'
+                '労組は合意から約1週間後に実施するとしています。',
     'status_rows': [
-        ('スト', '中止 — 本日09:00の開始は見送り'),
+        ('スト', '中止 — 12/10 09:00の開始は見送り'),
         ('合意', '12/9 23:55に暫定合意（15:00からの交渉で決着）'),
         ('合意内容', '安全人員の補充、昇進制度の改善、2人1室の指示撤回、宿舎・処所の改善'),
-        ('本日の列車', '全線平常ダイヤ：KTX・SRT・在来線・首都圏電鉄'),
-        ('これから', '組合員の投票。承認されて確定します'),
+        ('12/10・11の列車', '両日とも全線平常ダイヤ：KTX・SRT・在来線・首都圏電鉄'),
+        ('これから', '組合員の投票。労組は合意から約1週間後としており、日程は未定'),
         ('否決された場合', '労組はストを再び予告できます。その場合は当日中に本ページを書き換えます'),
     ],
     'tl_h': 'ここまでの2週間',
@@ -338,13 +357,15 @@ PAGES['ja'] = {
         ('12/9 20:50', '第4回本交渉がコレイルで再開。中断から1日。会社側の申し入れで再開したと労組。'),
         ('12/9 21:00', '期限が来ても合意も決裂もなく、双方が席を離れない。'),
         ('12/9 23:55', '暫定合意。安全人員の補充、昇進制度の改善、2人1室の指示撤回、宿舎・処所の改善で一致し、'
-                        '労組はストを見送り、本日の出陣式も取りやめました。'),
+                        '労組はストを見送り、12/10の出陣式も取りやめました。'),
         ('12/10 04:10', '本ページをここで書き換え。ストはなく、平常ダイヤ。残るのは組合員の投票だけです。'),
-        ('12/10 09:00', 'ストが始まるはずだった時刻。実施されず、列車は平常どおり運転します。'),
+        ('12/10 09:00', 'ストが始まるはずだった時刻。実施されず、列車は平常どおり運転されました。'),
         ('12/10 14:00', '光化門・釜山駅・大田駅で予定されていた出陣式は中止されました。'),
+        ('12/11 06:30', '2日目の朝も予告は下りたまま、全列車が平常。組合員の投票は合意から約1週間後とされ、'
+                         '日程はまだ出ていません。'),
     ],
     'aff_h': 'ストが実施されていたら',
-    'aff_lead': 'いずれも本日は適用されません。ストは始まる前に見送られました。以下は事業者が公表していた'
+    'aff_lead': 'いずれも適用されません。ストは始まる前に見送られました。以下は事業者が公表していた'
                 'スト時の計画で、組合員の投票で否決された場合に備えて残しています。',
     'aff': [
         ('KTX・SRT', '高速列車が減便。コレイルのスト時計画はKTX 77.1%、自社運行の首都圏電鉄75.4%、'
@@ -379,16 +400,18 @@ PAGES['ja'] = {
                              '（topis.seoul.go.kr）で確認できます。'),
         ('これまでどおり', 'ソウル交通公社が運行する区間、9号線、新林線、牛耳新設線は平常どおりです。'),
     ],
-    'wx_h': 'その12月10日は雨',
-    'wx_b': '12月10日のソウル：一日じゅう霧雨、3〜6℃、降水確率96%。列車は平常どおりなので、'
-            '考えるのは雨のことだけ。1路線で完結させるか、屋内で過ごす日です。',
+    'wx_h': '12月10日は雨、11日は降ったりやんだり',
+    'wx_b': '12月10日のソウルは一日じゅう霧雨、3〜6℃、降水確率96%。11日は少し乾きますが、晴れではありません。'
+            '曇り時々晴れた3〜8℃、にわか雨の予報が出ています。列車は平常ダイヤなので、考えるのは天気のことだけ。'
+            '1路線で完結させるか、屋内で過ごす日です。',
     'act_h': '3つの場合 — いまの状況',
     'act': [
-        ('12/10〜12に仁川空港から出国する', '予定どおりで大丈夫です。空港鉄道も空港バスも動き、'
-                                            'ソウル駅までのコレイルの列車も平常どおり。雨の分だけ余裕を。'),
-        ('12/10以降のKTX・SRTの切符がある', '切符のまま乗れます。減便ダイヤも払い戻しの話もありません。'
-                                            '前日の夜に列車番号を確認する、いつもの習慣だけで十分です。'),
-        ('12/10〜12にソウルにいる', '全路線・全バスが平常どおりで、光化門の14:00の出陣式も中止。'
+        ('12/11〜13に仁川空港から出国する', '予定どおりで大丈夫です。空港鉄道も空港バスも動き、'
+                                            'ソウル駅までのコレイルの列車も平常どおり。天気の分だけ余裕を。'),
+        ('12/11以降のKTX・SRTの切符がある', '切符のまま乗れます。減便ダイヤも払い戻しの話もありません。'
+                                            '10日も平常どおり運転されました。前日の夜に列車番号を確認する、'
+                                            'いつもの習慣だけで十分です。'),
+        ('12/11〜13にソウルにいる', '全路線・全バスが平常どおりで、光化門の14:00の出陣式も中止されました。'
                                     '避ける広場はありません。雨の日の計画だけ立てておけば大丈夫です。'),
     ],
     'free_h': '無料の代替案',
@@ -412,9 +435,11 @@ PAGES['ja'] = {
         ('いまストをしていますか？', 'いいえ。12/10 09:00開始予定のストは、12/9 23:55の暫定合意で見送られました。'
                                      '本日は全列車が平常ダイヤです。'),
         ('空港鉄道は動きますか？', '動きます。AREXは別会社で、今回の労使紛争の対象外でした。'),
-        ('12/10のKTXは動きますか？', '動きます。平常どおりの時刻です。運休はないので、変更も払い戻しも要りません。'),
-        ('これで終わりですか？', 'まだです。暫定合意は組合員の投票にかけられます。否決されれば労組は再びストを'
-                                  '予告でき、その場合はコレイルが減便ダイヤを先に公表します。その日は本ページも書き換えます。'),
+        ('12/11・12のKTXは動きますか？', '動きます。平常どおりの時刻です。今回の紛争で運休はなく、10日も'
+                                       '平常どおりでした。変更も払い戻しも要りません。'),
+        ('これで終わりですか？', 'まだです。暫定合意は組合員の投票にかけられます。労組は合意から約1週間後としており、'
+                                  '日程はまだ決まっていません。否決されれば労組は再びストを予告でき、その場合は'
+                                  'コレイルが減便ダイヤを先に公表します。その日は本ページも書き換えます。'),
         ('何に合意したのですか？', '労組によれば、安全人員の補充、昇進制度の改善、2人1室の宿舎指示の撤回、'
                                   '宿舎・処所の改善です。'),
         ('12月後半の旅行への影響は？', 'いまはありません。予告は取り下げられ、ダイヤは平常です。'
@@ -438,8 +463,10 @@ PAGES['ja'] = {
         ('12/10 00:54', '聯合ニュース', SRC['yonhap_deal'],
          '9時間の交渉の末、23:55に暫定合意。スト見送り、10日は全列車が平常運転'),
         ('12/10 03:52', 'YTN', SRC['ytn_morning'], '朝の報道：通勤列車は平常運転、残るのは組合員投票'),
+        ('12/10 15:57', 'マネートゥデイ', SRC['mt_vote'],
+         '労組は組合員投票を合意から約1週間後とし、日程は未定'),
         ('12/9 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '12/9・12/10のソウル予報'),
+         '12/10・12/11のソウル予報'),
     ],
     'foot': 'Korea Travel Bible · 無料・登録不要。このページにアフィリエイトリンクはありません。'
             '事業者の公式発表と食い違う場合は、公式発表が優先です。',
@@ -449,22 +476,22 @@ PAGES['tw'] = {
     'path': 'tw/alerts/index.html', 'lang_attr': 'zh-Hant', 'locale': 'zh_TW',
     'title': '韓國鐵路罷工12/10 取消｜列車照常行駛',
     'desc': ('原訂 12/10 09:00 的 KORAIL 無限期罷工，因 12/9 23:55 達成暫定協議而取消。'
-             'KTX、SRT、一般列車與首都圈電鐵今天照常行駛。'),
+             'KTX、SRT、一般列車與首都圈電鐵12/10也照常行駛，現在仍是正常時刻表。'),
     'kicker': 'Korea Travel Bible · 韓國交通提醒',
-    'h1': '12月10日韓國鐵路罷工：取消 — 今天列車照常行駛',
-    'sub': '2026年12月10日 04:10（韓國時間）核對。罷工已取消。KORAIL 與工會於12月9日23:55達成暫定協議，'
-           '原訂今天09:00開始的無限期罷工因此取消；KTX、SRT、一般列車與首都圈電鐵今天依正常時刻表行駛。',
-    'badge': '罷工取消 — 今天照常行駛',
+    'h1': '12月10日韓國鐵路罷工：取消 — 列車照常行駛',
+    'sub': '2026年12月11日 07:00（韓國時間）核對。罷工已取消，時刻表維持正常。KORAIL 與工會於12月9日23:55達成暫定協議，'
+           '罷工原定的12月10日全線照常行駛，11日也一樣；剩下工會會員投票，工會表示約在協議後一週舉行。',
+    'badge': '罷工取消 — 照常行駛',
     'calm': True,
-    'status_b': 'KORAIL 與鐵道工會於12月9日23:55、最後一輪協商開始約9小時後達成暫定協議，原訂今天09:00開始的'
-                '無限期罷工因此取消。KORAIL 表示12月10日 KTX、SRT、一般列車與其自行營運的首都圈電鐵全部依正常時刻表行駛。'
-                '剩下一步是工會會員投票，通過後才最終確定。',
+    'status_b': 'KORAIL 與鐵道工會於12月9日23:55、最後一輪協商開始約9小時後達成暫定協議，原訂12月10日09:00開始的'
+                '無限期罷工因此取消。當天 KTX、SRT、一般列車與其自行營運的首都圈電鐵全部依正常時刻表行駛，'
+                '之後也維持正常。剩下一步是工會會員投票，工會表示約在協議後一週舉行。',
     'status_rows': [
-        ('罷工', '取消 — 今天09:00的開始已取消'),
+        ('罷工', '取消 — 12/10 09:00 的開始已取消'),
         ('協議', '12/9 23:55 達成暫定協議（15:00 起的協商）'),
         ('協議內容', '安全人力補充、升遷制度改革、撤銷2人1房規定、宿舍與值勤處改善'),
-        ('今天的列車', '全線正常時刻表：KTX、SRT、一般列車、首都圈電鐵'),
-        ('接下來', '工會會員投票，通過後確定'),
+        ('12/10・11 的列車', '兩天全線正常時刻表：KTX、SRT、一般列車、首都圈電鐵'),
+        ('接下來', '工會會員投票，工會表示約在協議後一週，日期未定'),
         ('若被否決', '工會可再次預告罷工；若發生，本頁當天改寫'),
     ],
     'tl_h': '走到今天的兩週',
@@ -478,13 +505,14 @@ PAGES['tw'] = {
         ('12/9 20:50', '第4次本協商在 KORAIL 重啟，距中斷一天。工會表示是資方要求重啟。'),
         ('12/9 21:00', '期限到了，既沒共識也沒破局，雙方都留在桌前。'),
         ('12/9 23:55', '達成暫定協議：安全人力補充、升遷制度改革、撤銷2人1房規定、改善宿舍與值勤處。'
-                        '工會取消罷工，今天的出陣式也一併取消。'),
+                        '工會取消罷工，12/10的出陣式也一併取消。'),
         ('12/10 04:10', '本頁在此改寫：沒有罷工，正常時刻表，只剩會員投票。'),
         ('12/10 09:00', '原本罷工開始的時刻。並未發生，列車照常行駛。'),
         ('12/10 14:00', '光化門、釜山站、大田站原訂的出陣式已取消。'),
+        ('12/11 06:30', '第二天早上預告仍然撤下，全線照常行駛。會員投票約在協議後一週，日期尚未公布。'),
     ],
     'aff_h': '如果罷工真的開始',
-    'aff_lead': '以下今天都不適用：罷工在開始前就取消了。這些是營運方公布的罷工時計畫，'
+    'aff_lead': '以下都不適用：罷工在開始前就取消了。這些是營運方公布的罷工時計畫，'
                 '保留在頁面上，以備會員投票否決時使用。',
     'aff': [
         ('KTX・SRT', '高速列車減班。KORAIL 的罷工時計畫為 KTX 77.1%、自行營運的首都圈電鐵 75.4%、'
@@ -517,16 +545,16 @@ PAGES['tw'] = {
         ('即時資訊', '公車站牌、道路電子看板與首爾市交通資訊系統（topis.seoul.go.kr）可查即時位置。'),
         ('照常不變', '首爾交通公社自行營運的區間、9號線、新林線、牛耳新設線照常行駛。'),
     ],
-    'wx_h': '而12月10日下雨',
-    'wx_b': '12月10日首爾：整日小雨，3〜6°C，降雨機率 96%。列車照常，所以只需要考慮雨：'
-            '待在一條線上，或待在室內。',
+    'wx_h': '12月10日下雨，11日較乾',
+    'wx_b': '12月10日首爾整日小雨，3〜6°C，降雨機率 96%。11日比較乾，但不算晴：多雲時晴，3〜8°C，'
+            '預報有零星小雨。列車照常，所以只需要考慮天氣：待在一條線上，或待在室內。',
     'act_h': '三種情況 — 現在的狀況',
     'act': [
-        ('12/10–12 從仁川機場出境', '照原訂計畫即可。機場鐵道與機場巴士都行駛，到首爾站的 KORAIL 列車也照常。'
-                                    '多留一點雨天的時間就好。'),
-        ('手上有 12/10 以後的 KTX・SRT 車票', '照車票搭乘。沒有減班時刻表，也沒有退票問題。'
-                                              '前一晚確認車次，跟平常一樣就好。'),
-        ('12/10–12 待在首爾', '所有路線與巴士都照常，光化門14:00的出陣式也取消了，沒有需要避開的廣場。'
+        ('12/11–13 從仁川機場出境', '照原訂計畫即可。機場鐵道與機場巴士都行駛，到首爾站的 KORAIL 列車也照常。'
+                                    '多留一點天氣的餘裕就好。'),
+        ('手上有 12/11 以後的 KTX・SRT 車票', '照車票搭乘。沒有減班時刻表，也沒有退票問題。'
+                                              '10日也照常行駛。前一晚確認車次，跟平常一樣就好。'),
+        ('12/11–13 待在首爾', '所有路線與巴士都照常，光化門14:00的出陣式也取消了，沒有需要避開的廣場。'
                               '照雨天計畫走就好。'),
     ],
     'free_h': '免費的替代方式',
@@ -550,9 +578,9 @@ PAGES['tw'] = {
         ('現在正在罷工嗎？', '沒有。原訂12/10 09:00開始的罷工，因12/9 23:55達成暫定協議而取消，'
                               '今天全線依正常時刻表行駛。'),
         ('機場鐵道會開嗎？', '會。AREX 是另一家公司，本來就不屬於這次爭議。'),
-        ('12/10 的 KTX 會開嗎？', '會，依原本時刻行駛。沒有停駛，所以不需要改票或退票。'),
-        ('這樣就確定了嗎？', '還沒。暫定協議還要經工會會員投票。若被否決，工會可以再次預告罷工，'
-                               '屆時 KORAIL 會先公布減班時刻表；本頁也會在當天改寫。'),
+        ('12/11・12 的 KTX 會開嗎？', '會，依原本時刻行駛。這次爭議沒有停駛，10日也照常。不需要改票或退票。'),
+        ('這樣就確定了嗎？', '還沒。暫定協議還要經工會會員投票，工會表示約在協議後一週，日期未定。'
+                               '若被否決，工會可以再次預告罷工，屆時 KORAIL 會先公布減班時刻表；本頁也會在當天改寫。'),
         ('談成了什麼？', '據工會說明，包括安全人力補充、升遷制度改革、撤銷2人1房規定，'
                            '以及改善宿舍與值勤處。'),
         ('對12月下半的行程有影響嗎？', '目前沒有。預告已撤下、時刻表正常。若投票否決，可能出現新的預告，'
@@ -576,8 +604,9 @@ PAGES['tw'] = {
         ('12/10 00:54', '韓聯社', SRC['yonhap_deal'],
          '9小時協商後於23:55達成暫定協議；罷工取消，10日全線照常'),
         ('12/10 03:52', 'YTN', SRC['ytn_morning'], '晨間報導：通勤列車照常，待會員投票'),
+        ('12/10 15:57', 'Money Today', SRC['mt_vote'], '工會表示會員投票約在協議後一週，日期未定'),
         ('12/9 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '12/9–12/10 首爾預報'),
+         '12/10–12/11 首爾預報'),
     ],
     'foot': 'Korea Travel Bible · 免費、免註冊，本頁沒有任何聯盟行銷連結。'
             '若與營運方公告不同，以營運方為準。',
@@ -587,22 +616,22 @@ PAGES['cn'] = {
     'path': 'cn/alerts/index.html', 'lang_attr': 'zh-CN', 'locale': 'zh_CN',
     'title': '韩国铁路罢工12/10 取消｜列车照常运行',
     'desc': ('原定 12/10 09:00 的 KORAIL 无限期罢工，因 12/9 23:55 达成临时协议而取消。'
-             'KTX、SRT、普通列车与首都圈电铁今天照常运行。'),
+             'KTX、SRT、普通列车与首都圈电铁12/10也照常运行，现在仍是正常时刻表。'),
     'kicker': 'Korea Travel Bible · 韩国交通提醒',
-    'h1': '12月10日韩国铁路罢工：取消 — 今天列车照常运行',
-    'sub': '2026年12月10日 04:10（韩国时间）核对。罢工已取消。KORAIL 与工会于12月9日23:55达成临时协议，'
-           '原定今天09:00开始的无限期罢工因此取消；KTX、SRT、普通列车与首都圈电铁今天按正常时刻表运行。',
-    'badge': '罢工取消 — 今天照常运行',
+    'h1': '12月10日韩国铁路罢工：取消 — 列车照常运行',
+    'sub': '2026年12月11日 07:00（韩国时间）核对。罢工已取消，时刻表维持正常。KORAIL 与工会于12月9日23:55达成临时协议，'
+           '罢工原定的12月10日全线照常运行，11日也一样；剩下工会会员投票，工会表示约在协议后一周举行。',
+    'badge': '罢工取消 — 照常运行',
     'calm': True,
-    'status_b': 'KORAIL 与铁道工会于12月9日23:55、最后一轮协商开始约9小时后达成临时协议，原定今天09:00开始的'
-                '无限期罢工因此取消。KORAIL 表示12月10日 KTX、SRT、普通列车与其自行运营的首都圈电铁全部按正常时刻表运行。'
-                '还剩一步：工会会员投票，通过后才最终确定。',
+    'status_b': 'KORAIL 与铁道工会于12月9日23:55、最后一轮协商开始约9小时后达成临时协议，原定12月10日09:00开始的'
+                '无限期罢工因此取消。当天 KTX、SRT、普通列车与其自行运营的首都圈电铁全部按正常时刻表运行，'
+                '之后也维持正常。还剩一步：工会会员投票，工会表示约在协议后一周举行。',
     'status_rows': [
-        ('罢工', '取消 — 今天09:00的启动已取消'),
+        ('罢工', '取消 — 12/10 09:00 的启动已取消'),
         ('协议', '12/9 23:55 达成临时协议（15:00 起的协商）'),
         ('协议内容', '安全人力补充、晋升制度改革、撤销2人1房规定、宿舍与值勤处改善'),
-        ('今天的列车', '全线正常时刻表：KTX、SRT、普通列车、首都圈电铁'),
-        ('接下来', '工会会员投票，通过后确定'),
+        ('12/10・11 的列车', '两天全线正常时刻表：KTX、SRT、普通列车、首都圈电铁'),
+        ('接下来', '工会会员投票，工会表示约在协议后一周，日期未定'),
         ('若被否决', '工会可再次预告罢工；若发生，本页当天改写'),
     ],
     'tl_h': '走到今天的这两周',
@@ -616,13 +645,14 @@ PAGES['cn'] = {
         ('12/9 20:50', '第4次本协商在 KORAIL 重启，距中断一天。工会表示是资方要求重启。'),
         ('12/9 21:00', '期限到了，既没共识也没破裂，双方都留在桌前。'),
         ('12/9 23:55', '达成临时协议：安全人力补充、晋升制度改革、撤销2人1房规定、改善宿舍与值勤处。'
-                        '工会取消罢工，今天的出阵式也一并取消。'),
+                        '工会取消罢工，12/10的出阵式也一并取消。'),
         ('12/10 04:10', '本页在此改写：没有罢工，正常时刻表，只剩会员投票。'),
         ('12/10 09:00', '原本罢工开始的时刻。并未发生，列车照常运行。'),
         ('12/10 14:00', '光化门、釜山站、大田站原定的出阵式已取消。'),
+        ('12/11 06:30', '第二天早上预告仍然撤下，全线照常运行。会员投票约在协议后一周，日期尚未公布。'),
     ],
     'aff_h': '如果罢工真的开始',
-    'aff_lead': '以下今天都不适用：罢工在开始前就取消了。这些是运营方公布的罢工时计划，'
+    'aff_lead': '以下都不适用：罢工在开始前就取消了。这些是运营方公布的罢工时计划，'
                 '保留在页面上，以备会员投票否决时使用。',
     'aff': [
         ('KTX・SRT', '高速列车减班。KORAIL 的罢工时计划为 KTX 77.1%、自行运营的首都圈电铁 75.4%、'
@@ -655,16 +685,16 @@ PAGES['cn'] = {
         ('实时信息', '公交站牌、道路电子屏与首尔市交通信息系统（topis.seoul.go.kr）可查实时位置。'),
         ('照常不变', '首尔交通公社自行运营的区段、9号线、新林线、牛耳新设线照常运行。'),
     ],
-    'wx_h': '而12月10日下雨',
-    'wx_b': '12月10日首尔：整日小雨，3〜6°C，降雨概率 96%。列车照常，所以只需要考虑雨：'
-            '待在一条线上，或待在室内。',
+    'wx_h': '12月10日下雨，11日较干',
+    'wx_b': '12月10日首尔整日小雨，3〜6°C，降雨概率 96%。11日比较干，但不算晴：多云时晴，3〜8°C，'
+            '预报有零星小雨。列车照常，所以只需要考虑天气：待在一条线上，或待在室内。',
     'act_h': '三种情况 — 现在的状况',
     'act': [
-        ('12/10–12 从仁川机场出境', '照原定计划即可。机场铁道与机场巴士都运行，到首尔站的 KORAIL 列车也照常。'
-                                    '多留一点雨天的时间就好。'),
-        ('手上有 12/10 以后的 KTX・SRT 车票', '照车票搭乘。没有减班时刻表，也没有退票问题。'
-                                              '前一晚确认车次，跟平常一样就好。'),
-        ('12/10–12 待在首尔', '所有线路与巴士都照常，光化门14:00的出阵式也取消了，没有需要避开的广场。'
+        ('12/11–13 从仁川机场出境', '照原定计划即可。机场铁道与机场巴士都运行，到首尔站的 KORAIL 列车也照常。'
+                                    '多留一点天气的余裕就好。'),
+        ('手上有 12/11 以后的 KTX・SRT 车票', '照车票搭乘。没有减班时刻表，也没有退票问题。'
+                                              '10日也照常运行。前一晚确认车次，跟平常一样就好。'),
+        ('12/11–13 待在首尔', '所有线路与巴士都照常，光化门14:00的出阵式也取消了，没有需要避开的广场。'
                               '照雨天计划走就好。'),
     ],
     'free_h': '免费的替代方式',
@@ -688,9 +718,9 @@ PAGES['cn'] = {
         ('现在正在罢工吗？', '没有。原定12/10 09:00开始的罢工，因12/9 23:55达成临时协议而取消，'
                               '今天全线按正常时刻表运行。'),
         ('机场铁道会开吗？', '会。AREX 是另一家公司，本来就不属于这次争议。'),
-        ('12/10 的 KTX 会开吗？', '会，按原本时刻运行。没有停运，所以不需要改票或退票。'),
-        ('这样就确定了吗？', '还没。临时协议还要经工会会员投票。若被否决，工会可以再次预告罢工，'
-                               '届时 KORAIL 会先公布减班时刻表；本页也会在当天改写。'),
+        ('12/11・12 的 KTX 会开吗？', '会，按原本时刻运行。这次争议没有停运，10日也照常。不需要改票或退票。'),
+        ('这样就确定了吗？', '还没。临时协议还要经工会会员投票，工会表示约在协议后一周，日期未定。'
+                               '若被否决，工会可以再次预告罢工，届时 KORAIL 会先公布减班时刻表；本页也会在当天改写。'),
         ('谈成了什么？', '据工会说明，包括安全人力补充、晋升制度改革、撤销2人1房规定，'
                            '以及改善宿舍与值勤处。'),
         ('对12月下半的行程有影响吗？', '目前没有。预告已撤下、时刻表正常。若投票否决，可能出现新的预告，'
@@ -714,8 +744,9 @@ PAGES['cn'] = {
         ('12/10 00:54', '韩联社', SRC['yonhap_deal'],
          '9小时协商后于23:55达成临时协议；罢工取消，10日全线照常'),
         ('12/10 03:52', 'YTN', SRC['ytn_morning'], '晨间报道：通勤列车照常，待会员投票'),
+        ('12/10 15:57', 'Money Today', SRC['mt_vote'], '工会表示会员投票约在协议后一周，日期未定'),
         ('12/9 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '12/9–12/10 首尔预报'),
+         '12/10–12/11 首尔预报'),
     ],
     'foot': 'Korea Travel Bible · 免费、免注册，本页没有任何联盟推广链接。'
             '若与运营方公告不同，以运营方为准。',
@@ -724,29 +755,33 @@ PAGES['cn'] = {
 PAGES['es'] = {
     'path': 'es/alerts/index.html', 'lang_attr': 'es', 'locale': 'es_ES',
     'title': 'Huelga de trenes en Corea cancelada: KTX y metro normales',
-    'desc': ('La huelga de KORAIL del 10 dic se desconvocó tras un acuerdo provisional el 9 dic. '
-             'KTX, SRT, trenes convencionales y metro de Seúl circulan hoy con normalidad.'),
+    'desc': ('La huelga de KORAIL del 10 dic se desconvocó con un acuerdo provisional el 9 dic. '
+             'KTX, SRT, trenes convencionales y metro de Seúl circulan con normalidad.'),
     'kicker': 'Korea Travel Bible · avisos de viaje',
-    'h1': 'Huelga de trenes en Corea el 10 de diciembre: desconvocada, hoy todo circula con normalidad',
-    'sub': 'Revisado el jueves 10 de diciembre de 2026, 04:10 KST. La huelga se ha desconvocado: '
-           'KORAIL y el sindicato llegaron a un acuerdo provisional a las 23:55 del 9 de diciembre y '
-           'el sindicato suspendió la huelga general que debía empezar hoy a las 09:00. KTX, SRT, '
-           'trenes convencionales y las líneas de metro que opera KORAIL circulan con su horario normal.',
-    'badge': 'HUELGA SUSPENDIDA — HOY SERVICIO NORMAL',
+    'h1': 'Huelga de trenes en Corea el 10 de diciembre: desconvocada, todo circula con normalidad',
+    'sub': 'Revisado el viernes 11 de diciembre de 2026, 07:00 KST. La huelga está desconvocada y el '
+           'horario es normal: KORAIL y el sindicato llegaron a un acuerdo provisional a las 23:55 del '
+           '9 de diciembre; el 10 de diciembre, el día para el que estaba convocada, circularon todos '
+           'los trenes con normalidad, y el 11 es igual. Queda un paso: la votación de los afiliados, '
+           'que el sindicato prevé para alrededor de una semana después del acuerdo.',
+    'badge': 'HUELGA SUSPENDIDA — SERVICIO NORMAL',
     'calm': True,
     'status_b': 'KORAIL y el sindicato ferroviario alcanzaron un acuerdo provisional a las 23:55 '
                 'del 9 de diciembre, nueve horas después de empezar la última ronda, y el sindicato '
-                'suspendió la huelga general que habría empezado hoy a las 09:00. KORAIL dice que '
-                'todos los trenes circulan hoy con su horario normal: KTX, SRT, convencionales y las '
-                'líneas metropolitanas que opera. Queda un paso: el acuerdo será definitivo cuando lo '
-                'aprueben los afiliados en votación.',
+                'suspendió la huelga general que habría empezado el 10 de diciembre a las 09:00. Ese '
+                'día todos los trenes circularon con el horario normal —KTX, SRT, convencionales y '
+                'las líneas metropolitanas que opera KORAIL— y el horario sigue normal. Queda un '
+                'paso: el acuerdo será definitivo cuando lo aprueben los afiliados en votación, que '
+                'el sindicato prevé para alrededor de una semana después del acuerdo.',
     'status_rows': [
-        ('Huelga', 'suspendida: el inicio de hoy a las 09:00 se desconvocó'),
+        ('Huelga', 'suspendida: el inicio del 10 de diciembre a las 09:00 se desconvocó'),
         ('Acuerdo', 'provisional, a las 23:55 del 9 dic, tras negociar desde las 15:00'),
         ('Qué se acordó', 'personal de seguridad, ascensos, retirada de la norma de dos por '
                           'habitación, alojamientos'),
-        ('Trenes de hoy', 'horario normal en todas las líneas: KTX, SRT, convencionales, metro'),
-        ('Pendiente', 'la votación de los afiliados; el acuerdo es definitivo si la aprueban'),
+        ('Trenes, 10 y 11 dic', 'horario normal en todas las líneas, ambos días: KTX, SRT, '
+                                'convencionales, metro'),
+        ('Pendiente', 'la votación de los afiliados, prevista para alrededor de una semana después; '
+                      'la fecha no está fijada'),
         ('Si la rechazan', 'el sindicato puede convocar la huelga otra vez; ese día se reescribe esta '
                            'página'),
     ],
@@ -768,16 +803,19 @@ PAGES['es'] = {
         ('9 dic, 21:00', 'Llega el plazo sin acuerdo ni ruptura: los dos siguen en la mesa.'),
         ('9 dic, 23:55', 'Acuerdo provisional: personal de seguridad, ascensos, retirada de la norma '
                          'de dos por habitación y mejores alojamientos. El sindicato suspende la '
-                         'huelga y cancela los actos de hoy.'),
+                         'huelga y cancela los actos del 10 de diciembre.'),
         ('10 dic, 04:10', 'Aquí se reescribe la página: sin huelga, horario normal y solo queda la '
                           'votación de los afiliados.'),
-        ('10 dic, 09:00', 'A esta hora habría empezado la huelga. No empieza: los trenes circulan '
+        ('10 dic, 09:00', 'A esta hora habría empezado la huelga. No empezó: los trenes circularon '
                           'con normalidad.'),
-        ('10 dic, 14:00', 'Se cancelan los actos de Gwanghwamun, la estación de Busan y la de '
+        ('10 dic, 14:00', 'Se cancelaron los actos de Gwanghwamun, la estación de Busan y la de '
                           'Daejeon.'),
+        ('11 dic, 06:30', 'Segunda mañana sin aviso y con todo normal. La votación de los afiliados '
+                          'se prevé para alrededor de una semana después del acuerdo; aún no hay '
+                          'fecha.'),
     ],
     'aff_h': 'Lo que habría sido un día de huelga',
-    'aff_lead': 'Nada de esto se aplica hoy: la huelga se suspendió antes de empezar. Son las cifras '
+    'aff_lead': 'Nada de esto se aplica: la huelga se suspendió antes de empezar. Son las cifras '
                 'que la operadora tenía para un día de huelga, y se quedan aquí por si los afiliados '
                 'rechazan el acuerdo.',
     'aff': [
@@ -827,24 +865,26 @@ PAGES['es'] = {
         ('Siempre normal', 'Los tramos de Seoul Metro, la línea 9, la línea Sillim y la línea '
                             'Ui-Sinseol circulan con normalidad.'),
     ],
-    'wx_h': 'Y el 10 de diciembre llueve',
-    'wx_b': '10 de diciembre en Seúl: llovizna todo el día, 3–6 °C, un 96% de probabilidad de lluvia. '
-            'Con los trenes normales, lo único que hay que planear es la lluvia: una sola línea, o '
-            'algo bajo techo.',
+    'wx_h': 'El 10 de diciembre llovió; el 11 está más seco',
+    'wx_b': 'El 10 de diciembre en Seúl hubo llovizna casi todo el día, 3–6 °C y un 96% de '
+            'probabilidad de lluvia. El 11 está más seco pero no seco: parcialmente nublado, 3–8 °C y '
+            'alguna llovizna en la previsión. Con los trenes en horario normal, el tiempo es lo único '
+            'que hay que planear: una sola línea, o algo bajo techo.',
     'act_h': 'Tres casos: cómo están ahora',
     'act': [
-        ('Vuelas desde Incheon el 10–12 dic', 've como tenías previsto: AREX y los autobuses del '
+        ('Vuelas desde Incheon el 11–13 dic', 've como tenías previsto: AREX y los autobuses del '
                                               'aeropuerto funcionan, y los trenes de KORAIL a la '
                                               'estación de Seúl también. Deja el margen de siempre '
-                                              'por la lluvia.'),
-        ('Tienes billete de KTX o SRT para el 10 dic o después', 'viaja con tu billete: no hay '
+                                              'por el tiempo.'),
+        ('Tienes billete de KTX o SRT para el 11 dic o después', 'viaja con tu billete: no hay '
                                                                  'horario reducido ni duda sobre la '
-                                                                 'cancelación. Mira el número de '
-                                                                 'tren la noche anterior, como '
+                                                                 'cancelación. El 10 también circuló '
+                                                                 'todo con normalidad. Mira el número '
+                                                                 'de tren la noche anterior, como '
                                                                  'siempre.'),
-        ('Estás en Seúl del 10 al 12 dic', 'todas las líneas y autobuses van con normalidad y el '
-                                           'acto de las 14:00 en Gwanghwamun se ha cancelado, así '
-                                           'que no hay plaza que evitar. El plan de lluvia sigue '
+        ('Estás en Seúl del 11 al 13 dic', 'todas las líneas y autobuses van con normalidad y el '
+                                           'acto de las 14:00 en Gwanghwamun se canceló, así que '
+                                           'no hay plaza que evitar. El plan para el tiempo sigue '
                                            'igual.'),
     ],
     'free_h': 'Cómo moverse gratis',
@@ -873,13 +913,15 @@ PAGES['es'] = {
                                      'su horario normal.'),
         ('¿Circula el tren del aeropuerto?', 'Sí. AREX es otra empresa y nunca estuvo en este '
                                             'conflicto.'),
-        ('¿Mi KTX del 10 de diciembre circula?', 'Sí, a su hora normal. No se ha cancelado ningún '
-                                                 'tren por este conflicto, así que no hay que '
-                                                 'cambiar ni pedir reembolso.'),
-        ('¿Ya es definitivo?', 'Todavía no. Los afiliados votan el acuerdo provisional. Si lo '
-                               'rechazan, el sindicato puede convocar la huelga de nuevo y KORAIL '
-                               'tendría que publicar antes un horario reducido; ese día se '
-                               'reescribe esta página.'),
+        ('¿Mi KTX del 11 o el 12 de diciembre circula?', 'Sí, a su hora normal. No se canceló '
+                                                        'ningún tren por este conflicto —el 10 '
+                                                        'también fue normal—, así que no hay que '
+                                                        'cambiar ni pedir reembolso.'),
+        ('¿Ya es definitivo?', 'Todavía no. Los afiliados votan el acuerdo provisional, según el '
+                               'sindicato alrededor de una semana después del acuerdo y aún sin '
+                               'fecha. Si lo rechazan, el sindicato puede convocar la huelga de '
+                               'nuevo y KORAIL tendría que publicar antes un horario reducido; ese '
+                               'día se reescribe esta página.'),
         ('¿Qué han acordado?', 'Según el sindicato: personal de seguridad, cambios en el sistema de '
                                'ascensos, retirada de la norma de dos por habitación y mejoras en '
                                'los alojamientos.'),
@@ -917,8 +959,11 @@ PAGES['es'] = {
          'todos los trenes normales el 10 de diciembre'),
         ('10 dic, 03:52', 'YTN', SRC['ytn_morning'],
          'el parte de la mañana: trenes de cercanías normales, la votación de los afiliados por llegar'),
+        ('10 dic, 15:57', 'Money Today', SRC['mt_vote'],
+         'el sindicato prevé la votación de los afiliados alrededor de una semana después del '
+         'acuerdo, aún sin fecha'),
         ('9 dic, 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
-         'la previsión de Seúl para el 9 y el 10 de diciembre'),
+         'la previsión de Seúl para el 10 y el 11 de diciembre'),
     ],
     'foot': 'Korea Travel Bible · gratis, sin cuenta y sin enlaces de afiliado en esta página. '
             'Si el aviso de la operadora dice otra cosa, manda la operadora.',
@@ -1071,7 +1116,7 @@ def build_page(lang):
             '@graph': [
                 {'@type': 'WebPage', 'name': p['title'], 'url': canon,
                  'description': p['desc'], 'inLanguage': p['lang_attr'],
-                 'datePublished': STAMP_DATE, 'dateModified': STAMP_DATE,
+                 'datePublished': PUB_DATE, 'dateModified': STAMP_DATE,
                  'isAccessibleForFree': True,
                  'publisher': {'@type': 'Organization', 'name': 'Korea Travel Bible'},
                  'about': ['KORAIL strike', 'Seoul transport', 'Incheon Airport Railroad']},
@@ -1269,12 +1314,12 @@ FEED = """<?xml version="1.0" encoding="UTF-8"?>
   <language>en</language>
   <lastBuildDate>{rss_date}</lastBuildDate>
   <item>
-    <title>Korea rail strike on 10 December called off: trains run normally</title>
+    <title>Korea rail strike on 10 December called off: trains ran normally, and still do</title>
     <link>https://koreatravelbible.com/en/alerts/</link>
     <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>
-    <pubDate>{rss_date}</pubDate>
+    <pubDate>Thu, 10 Dec 2026 04:10:00 +0900</pubDate>
     <category>rail</category>
-    <description>The KORAIL general strike that was set for 09:00 on 10 December was suspended at 23:55 on 9 December, when the two sides reached a tentative agreement after nine hours of talks. KORAIL says every train runs to its normal timetable on 10 December — KTX, SRT, conventional trains and the Seoul metropolitan lines it operates — and the union cancelled the launch rallies. One step is left: the agreement is final only when union members vote for it. If they reject it, the union can call the strike again. The page keeps the operator's strike-day figures (KTX 77.1%, metro 75.4%, Seoul's 18 extra trains and 344 bus routes) labelled as a plan that is not in use.</description>
+    <description>The KORAIL general strike that was set for 09:00 on 10 December was suspended at 23:55 on 9 December, when the two sides reached a tentative agreement after nine hours of talks. 10 December ran to the normal timetable — KTX, SRT, conventional trains and the Seoul metropolitan lines KORAIL operates — and 11 December is normal too; the union cancelled the launch rallies. One step is left: the agreement is final only when union members vote for it, a vote the union plans about a week after the deal, with the date not fixed yet. If they reject it, the union can call the strike again. The page keeps the operator's strike-day figures (KTX 77.1%, metro 75.4%, Seoul's 18 extra trains and 344 bus routes) labelled as a plan that is not in use.</description>
   </item>
 </channel>
 </rss>
@@ -1308,7 +1353,7 @@ def update_main_sitemap():
     path = os.path.join(ROOT, 'sitemap.xml')
     with open(path, encoding='utf-8') as f:
         xml = f.read()
-    changed = False
+    before = xml
     for lang in ('en', 'ja', 'tw', 'es'):
         loc = f'{BASE}/{lang}/alerts/'
         if f'<loc>{loc}</loc>' in xml:
@@ -1318,11 +1363,13 @@ def update_main_sitemap():
             continue
         block = SITEMAP_BLOCK.format(loc=loc, mod=STAMP_DATE, xalts=sitemap_xalts())
         xml = xml.replace('</urlset>', block + '</urlset>')
-        changed = True
-    if changed:
+    # A stale lastmod is the bug this guards against: re-stamping alone changes the
+    # file, so compare the text rather than tracking only added blocks.
+    if xml != before:
         with open(path, 'w', encoding='utf-8') as f:
             f.write(xml)
-    return changed
+        return True
+    return False
 
 
 def check(lang, html):
@@ -1377,9 +1424,9 @@ def main():
         write('alerts/feed.xml', FEED)
         print('wrote alerts/feed.xml')
         if update_main_sitemap():
-            print('updated sitemap.xml')
+            print('sitemap.xml lastmod re-stamped for the alert URLs')
         else:
-            print('sitemap.xml already carries the four alert URLs')
+            print('sitemap.xml unchanged — the alert URLs already carry ' + STAMP_DATE)
 
     if errs:
         print('\n'.join('FAIL ' + e for e in errs))

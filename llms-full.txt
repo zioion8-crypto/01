@@ -95,11 +95,11 @@
 
 ## Travel alerts — the dated issue timeline (5)
 
-- [韩国铁路罢工12/10 取消｜列车照常运行](https://cn.koreatravelbible.com/alerts/) — 原定 12/10 09:00 的 KORAIL 无限期罢工，因 12/9 23:55 达成临时协议而取消。KTX、SRT、普通列车与首都圈电铁今天照常运行。 (checked 2026-12-10)
-- [Korea rail strike 10 Dec: called off, trains normal today](https://koreatravelbible.com/en/alerts/) — The 10 Dec KORAIL strike was called off by a tentative deal late on 9 Dec. KTX, SRT, conventional trains and Seoul Metro run normally today. (checked 2026-12-10)
-- [Huelga de trenes en Corea cancelada: KTX y metro normales](https://koreatravelbible.com/es/alerts/) — La huelga de KORAIL del 10 dic se desconvocó tras un acuerdo provisional el 9 dic. KTX, SRT, trenes convencionales y metro de Seúl circulan hoy con normalidad. (checked 2026-12-10)
-- [韓国鉄道スト12/10 中止｜全列車が平常運転](https://koreatravelbible.com/ja/alerts/) — 12/10 09:00予告のコレイル無期限ストは、12/9 23:55の暫定合意で見送り。KTX・SRT・在来線・首都圏電鉄は本日、平常どおり運転します。 (checked 2026-12-10)
-- [韓國鐵路罷工12/10 取消｜列車照常行駛](https://koreatravelbible.com/tw/alerts/) — 原訂 12/10 09:00 的 KORAIL 無限期罷工，因 12/9 23:55 達成暫定協議而取消。KTX、SRT、一般列車與首都圈電鐵今天照常行駛。 (checked 2026-12-10)
+- [韩国铁路罢工12/10 取消｜列车照常运行](https://cn.koreatravelbible.com/alerts/) — 原定 12/10 09:00 的 KORAIL 无限期罢工，因 12/9 23:55 达成临时协议而取消。KTX、SRT、普通列车与首都圈电铁12/10也照常运行，现在仍是正常时刻表。 (checked 2026-12-11)
+- [Korea rail strike 10 Dec: called off, trains running normally](https://koreatravelbible.com/en/alerts/) — The 10 Dec KORAIL strike was called off by a tentative deal late on 9 Dec. KTX, SRT, conventional trains and Seoul Metro ran normally, and still do. (checked 2026-12-11)
+- [Huelga de trenes en Corea cancelada: KTX y metro normales](https://koreatravelbible.com/es/alerts/) — La huelga de KORAIL del 10 dic se desconvocó con un acuerdo provisional el 9 dic. KTX, SRT, trenes convencionales y metro de Seúl circulan con normalidad. (checked 2026-12-11)
+- [韓国鉄道スト12/10 中止｜全列車が平常運転](https://koreatravelbible.com/ja/alerts/) — 12/10 09:00予告のコレイル無期限ストは、12/9 23:55の暫定合意で見送り。KTX・SRT・在来線・首都圏電鉄は10日も平常どおり運転され、いまも平常ダイヤです。 (checked 2026-12-11)
+- [韓國鐵路罷工12/10 取消｜列車照常行駛](https://koreatravelbible.com/tw/alerts/) — 原訂 12/10 09:00 的 KORAIL 無限期罷工，因 12/9 23:55 達成暫定協議而取消。KTX、SRT、一般列車與首都圈電鐵12/10也照常行駛，現在仍是正常時刻表。 (checked 2026-12-11)
 
 ## Arrival guides in five languages (5)
 
