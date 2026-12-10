@@ -26,7 +26,10 @@
  * - /robots.txt        -> Chinese/Baidu-friendly robots
  * - /llms.txt          -> the Simplified Chinese llms summary (origin /cn/llms.txt),
  *                         falling back to the main site's /llms.txt if it is missing
- * - /sitemap.xml       -> CN_PAGES below (the canonical list for this edition)
+ * - /sitemap.xml       -> CN_PAGES below (the canonical list for this edition);
+ *                         the entries marked `daily` take their lastmod live from
+ *                         /hub/data/spots.json's meta.verifiedDate, so the daily
+ *                         spot pass shows up here with no Worker deploy (2026-12-11)
  *
  * The origin is the live main site, so every `git push` shows up here with no
  * build or deploy step. Free plan only (no paid features, no KV/D1).
@@ -309,18 +312,22 @@ async function proxy(request, url) {
  * (their <link rel="canonical"> points here instead). This list is the source.
  * Add a line when a Chinese page is added, and bump its lastmod when the page
  * changes — the main sitemap keeps the other languages.
+ *
+ * `daily: true` marks a page whose lastmod is the day the 109-spot pass checked
+ * it (see liveVerifiedDate below). Its literal lastmod is only the fallback used
+ * when that fetch fails, so a morning's pass no longer needs a Worker deploy.
  */
 const CN_PAGES = [
   /* 2026-12-04: AdSense dropped from /cn/, GA4 deferred past load, and every Chinese
      page now links the other Chinese pages, the free tools and the hub map.
      2026-12-08: every title cut to 70 bytes or less for the Bing site scan, so all
      seven pages changed that day and carry that lastmod. */
-  { path: '/', lastmod: '2026-12-11', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/', lastmod: '2026-12-11', daily: true, priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/incheon-midnight-bus-2026/', lastmod: '2026-12-08', priority: '0.85' },
   { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-08', priority: '0.85' },
   { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-08', priority: '0.85' },
   { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-08', priority: '0.85' },
-  { path: '/hub/nearby/cn/', lastmod: '2026-12-11', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/hub/nearby/cn/', lastmod: '2026-12-11', daily: true, priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/arrival/', lastmod: '2026-12-08', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-09: the issue-timeline alert page (/cn/alerts/, the KORAIL strike notice
      for 10 December). A crisis page: no affiliate link, and the Chinese edition carries
@@ -328,8 +335,11 @@ const CN_PAGES = [
      2026-12-10: the strike was called off and the page was rewritten at 04:10 KST, so
      its lastmod moves with the body.
      2026-12-11: the page was rewritten again — 10 December ran normally and the issue
-     is closed except for the members' vote — so the lastmod moves with it once more. */
-  { path: '/alerts/', lastmod: '2026-12-11', priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+     is closed except for the members' vote — so the lastmod moves with it once more.
+     From 2026-12-11 the entry is `daily: true`: the page is rewritten every morning
+     with that morning's check, so its lastmod is the same live date as the spot pass
+     and the alert rewrite needs no deploy either. */
+  { path: '/alerts/', lastmod: '2026-12-11', daily: true, priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-09: the airport-to-hotel fare table (A-plan #1), static and script-free.
      Its Simplified Chinese edition is the canonical one for zh-Hans, so it belongs
      in this list; the English page it mirrors is on the main domain. */
@@ -374,12 +384,65 @@ const LANG_PATH = {
   },
 };
 
-function sitemap() {
+/*
+ * The sitemap's daily date comes from the data, not from this file (2026-12-11).
+ *
+ * Every page whose lastmod means "the day the 109-spot pass checked it" used to
+ * carry a literal date in CN_PAGES, which sync_hub_spots.py rewrote each morning —
+ * but a Worker edit only goes live when the Worker is deployed, so this sitemap
+ * kept claiming yesterday until someone deployed by hand. The same pass publishes
+ * its date with every `git push` at /hub/data/spots.json (meta.verifiedDate), so a
+ * sitemap request reads it here and stamps the `daily` entries with it.
+ *
+ * The literal stays as the fallback for the moment the fetch fails, and the newer
+ * of the two is used, so a cached or lagging copy can never move a date backwards.
+ * Only a date is taken, it is checked before use, and a value more than a day ahead
+ * of Korea time is refused as a broken copy.
+ */
+const VERIFIED_SOURCE = ORIGIN + '/hub/data/spots.json';
+const VERIFIED_TIMEOUT_MS = 1600;
+const VERIFIED_MEMO_MS = 10 * 60 * 1000; // per isolate; the response itself is cached 30 min
+let verifiedMemo = { date: null, at: 0 };
+
+function kstDatePlus(days) {
+  return new Date(Date.now() + (9 * 3600 + days * 86400) * 1000).toISOString().slice(0, 10);
+}
+
+function usableDate(v) {
+  return typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v)
+    && v >= '2026-01-01' && v <= kstDatePlus(1);
+}
+
+async function liveVerifiedDate() {
+  const now = Date.now();
+  if (verifiedMemo.at && now - verifiedMemo.at < VERIFIED_MEMO_MS) return verifiedMemo.date;
+  let date = null;
+  try {
+    const res = await fetch(VERIFIED_SOURCE, {
+      headers: { accept: 'application/json' },
+      signal: AbortSignal.timeout(VERIFIED_TIMEOUT_MS),
+      cf: { cacheTtl: 600, cacheEverything: true },
+    });
+    if (res.ok) {
+      // Only the date is read out of the 100 KB file: CPU time on the free plan is
+      // 10 ms per request, so this does not parse the whole JSON.
+      const m = (await res.text()).match(/"verifiedDate"\s*:\s*"(\d{4}-\d{2}-\d{2})"/);
+      if (m && usableDate(m[1])) date = m[1];
+    }
+  } catch (e) {
+    date = null;
+  }
+  verifiedMemo = { date, at: now };
+  return date;
+}
+
+function sitemapXml(live) {
   const urls = CN_PAGES.map((p) => {
+    const lastmod = p.daily && live && live > p.lastmod ? live : p.lastmod;
     const lines = [
       `  <url>`,
       `    <loc>${SITE}${p.path}</loc>`,
-      `    <lastmod>${p.lastmod}</lastmod>`,
+      `    <lastmod>${lastmod}</lastmod>`,
       `    <changefreq>weekly</changefreq>`,
       `    <priority>${p.priority}</priority>`,
     ];
@@ -400,9 +463,20 @@ function sitemap() {
     '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
     urls.join('\n') +
     '\n</urlset>\n';
-  return new Response(body, {
-    headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=1800' },
-  });
+  return body;
+}
+
+async function sitemap(request) {
+  const live = await liveVerifiedDate();
+  const body = sitemapXml(live);
+  const headers = {
+    'content-type': 'application/xml; charset=utf-8',
+    'cache-control': 'public, max-age=1800',
+    // which date the `daily` entries carry, and whether it came from the data
+    'x-ktb-cn-sitemap': live ? 'live ' + live : 'fallback',
+  };
+  if (request.method === 'HEAD') return new Response(null, { status: 200, headers });
+  return new Response(body, { status: 200, headers });
 }
 
 const NOT_FOUND = `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
@@ -426,7 +500,7 @@ export default {
         headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=3600' },
       });
     }
-    if (p === '/sitemap.xml') return sitemap();
+    if (p === '/sitemap.xml') return sitemap(request);
     if (p === '/llms.txt') return cnLlms(request);
     if (p.startsWith('/cn/') || p === '/cn') {
       const rest = p.slice(3) || '/';
