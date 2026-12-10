@@ -55,24 +55,39 @@ footer a{color:var(--brand2)}
   <footer>Korea Travel Bible · independent, not affiliated with any operator or government body.</footer>
 </main>
 <script>
-/* purchase_complete — one event per order, sent once, from Creem's Return URL.
-   Creem appends checkout_id, order_id, customer_id, product_id and signature.
-   The signature needs an API key to verify, so this page is analytics only:
-   the sale itself is confirmed in the Creem dashboard. No personal data
-   (customer_id, email) is sent to GA4. */
+/* purchase_complete — guarded 2026-12-12 after the GA4/Creem mismatch audit.
+   One event per order, sent once, from Creem's Return URL, and only when all
+   three of these hold:
+     1. the page is served from the live domain (koreatravelbible.com, www., cn.),
+     2. the URL carries Creem-shaped callback parameters (order_id ord_…,
+        product_id prod_…), so a hand-typed or empty address sends nothing,
+     3. this browser has not already sent that order_id.
+   A plain visit, a reload, a bookmark, a *.pages.dev preview or localhost is
+   therefore silent. Creem appends checkout_id, order_id, customer_id,
+   product_id, request_id and signature; the signature needs an API key to
+   verify, so this page cannot prove a payment — it only refuses to report one
+   it has no reason to trust. The sale itself is confirmed in the Creem
+   dashboard. No personal data (customer_id, email) is sent to GA4. */
 (function () {
+  var LIVE = { 'koreatravelbible.com': 1, 'www.koreatravelbible.com': 1, 'cn.koreatravelbible.com': 1 };
+  var ORDER = /^ord_[A-Za-z0-9]{6,40}$/;
+  var PRODUCT = /^prod_[A-Za-z0-9]{6,40}$/;
+
   var q = new URLSearchParams(location.search);
-  var o = q.get('order_id');
-  var id = q.get('product_id');
+  var o = (q.get('order_id') || '').trim();
+  var id = (q.get('product_id') || '').trim();
   var line = document.getElementById('orderId');
-  if (o && line) line.textContent = o;
-  if (!o || !id || typeof gtag !== 'function') return;
+  if (line && ORDER.test(o)) line.textContent = o;
+
+  if (!LIVE[String(location.hostname).toLowerCase()]) return;   /* preview / localhost / workers.dev */
+  if (!ORDER.test(o) || !PRODUCT.test(id)) return;              /* no callback, or test strings */
+  if (typeof gtag !== 'function') return;
 
   var key = 'ktb_order_' + o;
   try {
     if (localStorage.getItem(key)) return;
     localStorage.setItem(key, '1');
-  } catch (e) {}
+  } catch (e) { return; }   /* no storage, no de-dupe: stay silent rather than double-count */
 
   /* list price / KTBWEEK20 price / no-code price where a pack differs */
   var P = {
@@ -88,7 +103,8 @@ footer a{color:var(--brand2)}
     if (Date.now() - (c.ts || 0) > 86400000) c = {};
   } catch (e) {}
 
-  var v = (c.product_id === id && c.value) ? c.value : (P[id] || 0);
+  var v = Number((c.product_id === id && c.value) ? c.value : (P[id] || 0));
+  if (!(v > 0 && v < 1000)) v = P[id] || 0;
   var p = {
     product_id: id,
     transaction_id: o,

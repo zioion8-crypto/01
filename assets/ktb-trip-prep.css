@@ -116,3 +116,16 @@
 @media(max-width:359px){
   .ktb-tp-widget{display:none}
 }
+
+/* Checkout microcopy (2026-12-12) — the three lines a buyer reads right before the paid
+   buttons: what each price buys · what they are not signing up for · free vs locked.
+   Plain text, no script; one idea per row with a hairline between. */
+.ktb-cmp{margin:12px 0 0;padding:12px 13px;border:1px solid #dcc9a8;border-radius:13px;background:#fff}
+.ktb-cmp-k{margin:0;font-size:10.6px;font-weight:800;letter-spacing:.05em;line-height:1.4;color:#8a5a12}
+.ktb-cmp-r{margin:3px 0 0;font-size:12.6px;line-height:1.58;color:#3f362c;overflow-wrap:anywhere}
+.ktb-cmp-r b{color:#2b2620;font-weight:800}
+.ktb-cmp-r+.ktb-cmp-k{margin-top:10px;padding-top:10px;border-top:1px solid #f0e4d4}
+@media(min-width:700px){
+  .ktb-cmp{padding:14px 16px}
+  .ktb-cmp-r{font-size:13px;line-height:1.6}
+}
