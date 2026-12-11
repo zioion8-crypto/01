@@ -148,7 +148,7 @@ PAGES['en'] = {
         ('Tonight, free', 'no ticket, no booking, no app — the square is open to anyone'),
         ('Taxi tonight', 'temporary stands 23:30–01:00 at Seoul Station, Yongsan, Gangnam, Suseo'),
         ('Last bus', '01:00 on 87 routes from 17 Dec — not Sundays or public holidays'),
-        ('Trains', 'normal: the 10 Dec rail strike is still off, the union vote is pending'),
+        ('Trains', 'normal — the 10 Dec rail strike is still off, the union vote is pending'),
     ],
     'tl_h': 'Tonight, hour by hour',
     'tl': [
@@ -234,9 +234,10 @@ PAGES['en'] = {
                          'for standing.'),
     ],
     'wx_h': 'Tonight in Seoul: dry, 3–6 °C',
-    'wx_b': 'No rain tonight: partly cloudy from 18:00 to 23:00, 6 °C at the first show and 3 °C by '
-            '23:00, no precipitation in the forecast. Saturday is colder and clearer, −2 to 5 °C. '
-            'Sunset is 17:13, so the first show already plays against a dark sky.',
+    'wx_b': 'Partly cloudy from 18:00 to 23:00, 6 °C at the first show and 3 °C by 23:00, with '
+            'no precipitation in the forecast after a damp morning. Saturday is colder and '
+            'clearer, −2 to 5 °C. Sunset is 17:13, so the first show already plays against a '
+            'dark sky.',
     'act_h': 'Three cases — how they stand now',
     'act': [
         ('In Seoul tonight', 'Go at 18:00 for the first facade show, or after 20:00 on a weeknight '
@@ -425,9 +426,9 @@ PAGES['ja'] = {
                  '暖かい上着、手袋、立ち歩き用の靴を。'),
     ],
     'wx_h': '今夜のソウル：雨なし、3〜6℃',
-    'wx_b': '今夜は雨の予報がありません。18:00〜23:00は晴れ時々くもり、開幕時6℃、23:00に3℃、'
-            '降水確率0%。土曜はさらに寒く澄んで、−2〜5℃。日の入りは17:13なので、初回上映の時点で'
-            'もう暗い空に光が映えます。',
+    'wx_b': '今日の午前の小雨のあとは、18:00〜23:00は晴れ時々くもり、開幕時6℃、23:00に3℃で降水の予報は'
+            'ありません。土曜はさらに寒く澄んで、−2〜5℃。日の入りは17:13なので、初回上映の時点でもう暗い'
+            '空に光が映えます。',
     'act_h': '3つの場合 — いまの状況',
     'act': [
         ('今夜ソウルにいる', '18:00の初回上映に合わせて出かけるか、平日なら20:00以降に。5号線光化門駅で。'
@@ -550,7 +551,7 @@ PAGES['tw'] = {
     'aff_lead': '一個節慶、7 個場地，12月11日–1月31日。其中 5 處在廣場步行 20 分鐘內。',
     'aff': [
         ('首爾光化門燈光節', '光化門與廣場北側，12/11–1/10，18:00–23:00。依門的屋頂與門扇造型製作、'
-                             '由國內外藝術家創作的 6 件媒體立面作品，加上光雕展。主題「允瑟：時間的'
+                             '由國內外藝術家創作的 6 件媒體立面作品，加上光雕展。主題「Yunseul：時間的'
                              '水面」— 映在水上的光。'),
         ('光化門市集', '廣場南側與世宗路公園一帶，12/11–1/10，17:30–22:00（週五、六到 22:30）。'
                        '繞著巨大聖誕樹的聖誕村：小店手作雜貨、季節美食、拍照區。'),
@@ -589,7 +590,7 @@ PAGES['tw'] = {
                  '好站的鞋。'),
     ],
     'wx_h': '今晚首爾：無雨，3–6°C',
-    'wx_b': '今晚沒有降雨預報：18:00–23:00 多雲時晴，開幕時 6°C、23:00 降到 3°C，降水機率 0%。'
+    'wx_b': '上午的小雨過後，18:00–23:00 多雲時晴，開幕時 6°C、23:00 降到 3°C，沒有降雨預報。'
             '週六更冷更晴，−2 至 5°C。日落 17:13，所以第一場演出時天已全暗，燈光直接映在夜空裡。',
     'act_h': '三種情況 — 現在怎麼看',
     'act': [
@@ -704,7 +705,7 @@ PAGES['cn'] = {
     'aff_lead': '一个节庆、7 个场地，12月11日–1月31日。其中 5 处在广场步行 20 分钟内。',
     'aff': [
         ('首尔光化门灯光节', '光化门与广场北侧，12/11–1/10，18:00–23:00。按门的屋顶与门扇造型制作、'
-                             '由国内外艺术家创作的 6 件媒体立面作品，加上光雕展。主题「允瑟：时间的'
+                             '由国内外艺术家创作的 6 件媒体立面作品，加上光雕展。主题「Yunseul：时间的'
                              '水面」— 映在水上的光。'),
         ('光化门市集', '广场南侧与世宗路公园一带，12/11–1/10，17:30–22:00（周五、六到 22:30）。'
                        '围着巨大圣诞树的圣诞村：小店手作杂货、季节美食、拍照区。'),
@@ -743,7 +744,7 @@ PAGES['cn'] = {
                  '好站的鞋。'),
     ],
     'wx_h': '今晚首尔：无雨，3–6°C',
-    'wx_b': '今晚没有降雨预报：18:00–23:00 多云间晴，开幕时 6°C、23:00 降到 3°C，降水概率 0%。'
+    'wx_b': '上午的小雨过后，18:00–23:00 多云间晴，开幕时 6°C、23:00 降到 3°C，没有降雨预报。'
             '周六更冷更晴，−2 至 5°C。日落 17:13，所以第一场演出时天已全暗，灯光直接映在夜空里。',
     'act_h': '三种情况 — 现在怎么看',
     'act': [
@@ -926,9 +927,9 @@ PAGES['es'] = {
                         'calzado para estar de pie.'),
     ],
     'wx_h': 'Esta noche en Seúl: sin lluvia, 3–6 °C',
-    'wx_b': 'No hay lluvia prevista: nubes y claros de 18:00 a 23:00, 6 °C al abrir y 3 °C a las '
-            '23:00, 0% de probabilidad. El sábado será más frío y despejado, de −2 a 5 °C. El sol se '
-            'pone a las 17:13, así que el primer pase ya cae sobre un cielo negro.',
+    'wx_b': 'Tras la llovizna de la mañana, nubes y claros de 18:00 a 23:00, 6 °C al abrir y 3 °C a las '
+            '23:00, sin precipitación prevista. El sábado será más frío y despejado, de −2 a 5 °C. El '
+            'sol se pone a las 17:13, así que el primer pase ya cae sobre un cielo negro.',
     'act_h': 'Tres casos — cómo están ahora',
     'act': [
         ('Esta noche en Seúl', 'Vaya a las 18:00 al primer pase, o después de las 20:00 si es entre '
