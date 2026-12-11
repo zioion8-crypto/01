@@ -512,10 +512,19 @@
   var CJK = /[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/;
   function weight(k) { return (CJK.test(k) ? 1.6 : 1) * Math.min(k.length, 8); }
   /* a Latin keyword matches whole words only — 'clima' must not fire on 'climate card';
-     a CJK keyword matches anywhere, because those scripts have no word breaks. */
+     a CJK keyword matches anywhere, because those scripts have no word breaks.
+     A Latin word also starts and ends where CJK starts: 'T-moneyはどこ' has no
+     space to lean on, and this is how a Japanese or Chinese visitor types it. */
   function hasKw(q, k) {
     if (CJK.test(k)) return q.indexOf(k) !== -1;
-    return (' ' + q + ' ').indexOf(' ' + k + ' ') !== -1;
+    var i = q.indexOf(k);
+    while (i !== -1) {
+      var before = i === 0 ? ' ' : q.charAt(i - 1);
+      var after = q.charAt(i + k.length) || ' ';
+      if ((before === ' ' || CJK.test(before)) && (after === ' ' || CJK.test(after))) return true;
+      i = q.indexOf(k, i + 1);
+    }
+    return false;
   }
   function score(q, list) {
     var s = 0;
