@@ -899,7 +899,7 @@
     var al = activeAlerts();
     if (S.alerts && S.alerts.meta) paras.push(t('today') + ': ' + (S.alerts.meta.updated || '') + ' · ' + al.length + ' ' + t('items'));
     if (!paras.length) paras.push(t('liveoff'));
-    return card({ lede: t('today'), paras: paras, btns: [ctaButton('places', 'fresh'), todayBtn()] });
+    return card({ paras: paras, btns: [ctaButton('places', 'fresh'), todayBtn()] });
   }
   function aKb(kb) {
     var l = L();
