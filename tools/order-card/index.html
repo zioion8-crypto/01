@@ -209,6 +209,15 @@ footer a{color:var(--brand);font-weight:600}
 <!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
 <meta name="google-adsense-account" content="ca-pub-1023156495402454">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1023156495402454" crossorigin="anonymous"></script>
+<style id="ktb-affline-css">
+/* KTB 2026-12-12 — one muted affiliate line under the card. The review path
+   (home → calculator or order card) never reached the affiliate block, which sits
+   after all five tab panels; this line uses the two links that block already
+   carries (Klook eSIM, Klook AREX) and keeps the free card itself untouched. */
+.ktb-affline{margin:10px 0 0;font-size:12.6px;line-height:1.55;color:var(--ink2,#5a6472)}
+.ktb-affline a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:.5px;font-weight:600}
+.ktb-affdis{opacity:.8}
+</style>
 <style id="ktb-norefund-css">
 /* KTB (2026-12-01) — one visible line above every paid-file button: a digital download
    is not refundable once it is downloaded. Same wording as the fine print, in the
@@ -253,6 +262,7 @@ footer a{color:var(--brand);font-weight:600}
       <button type="button" id="btnClear" data-i18n="clear">Clear</button>
     </div>
     <p class="hint" data-i18n="hint">Copy puts the plain Korean text on your clipboard; play reads it with the phone's Korean voice. No account, nothing leaves the phone.</p>
+    <p class="ktb-affline"><span data-i18n="affLine">Before you fly:</span> <a data-ktb-placement="card_footer" href="https://klook.tp.st/6tnZ3KWJ" target="_blank" rel="sponsored noopener" data-i18n="affEsim">eSIM from $1.59 ↗</a> · <a data-ktb-placement="card_footer" href="https://klook.tp.st/Sk58hvPT" target="_blank" rel="sponsored noopener" data-i18n="affArex">AREX Express $8.69 ↗</a> <span class="ktb-affdis" data-i18n="affDis">(affiliate — you pay the same)</span></p>
   </section>
 
   <div class="panel" id="panel-food" role="tabpanel" aria-labelledby="tab-food">
@@ -550,6 +560,7 @@ exitStartT:"$1.99 · Starter map — 25 spots",exitStartS:"Myeongdong · Hongdae
 exitPaidT:"$4.99 → $4.00 · 1-Tap 109-Spot Naver Map Pack",exitPaidS:"109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them · code KTBWEEK20 until 13 Dec 2026, 09:00 KST",
 exitFullT:"$12.99 → $10.40 · Complete Korea Local Kit 2026",exitFullS:"55-page guide with a 72-hour plan + the map pack (PDF 36 spots · KML 109 pins) · tax included · code KTBWEEK20 until 13 Dec 2026, 09:00 KST",
 nrA:"Digital download: as the checkout says, all sales are final once the file is delivered. A broken file or a duplicate charge is the exception — we replace or refund it within 7 days, under the ",nrB:"refund terms",nrC:".",
+    affLine:"Before you fly:",affEsim:"eSIM from $1.59 ↗",affArex:"AREX Express $8.69 ↗",affDis:"(affiliate — you pay the same)",
 nsK:"For the rest of the day",nsT:"Two things that help at the next stop",
 nsD:"Nothing to buy now. These are the two places travellers actually get stuck after eating — the queue at the next restaurant, and the ride back to the airport — so I would rather you had them ready.",
 nsE1:"Korean data eSIM — from $1.59 · Klook",
@@ -605,6 +616,7 @@ exitStartT:"US$ 1,99 · Mapa inicial — 25 lugares",exitStartS:"Myeongdong · H
 exitPaidT:"$4.99 → $4.00 · 109 sitios en Naver Map en 1 toque (English)",exitPaidS:"109 sitios · enlaces a Naver Map + archivos de Google Maps · el PDF detalla 36 · texto en inglés · código KTBWEEK20 hasta el 13 dic 2026, 09:00 KST",
 exitFullT:"$12.99 → $10.40 · Kit completo de Corea 2026",exitFullS:"Guía de 55 páginas con plan de 72 horas + el paquete de mapas (PDF 36 sitios · KML 109 puntos) · impuestos incluidos · código KTBWEEK20 hasta el 13 dic 2026, 09:00 KST",
 nrA:"Descarga digital: como dice la pantalla de pago, la venta es definitiva una vez entregado el archivo. Un archivo dañado o un cargo duplicado son la excepción: lo reponemos o lo devolvemos en 7 días, según las ",nrB:"condiciones de reembolso",nrC:".",
+    affLine:"Antes de volar:",affEsim:"eSIM desde US$1,59 ↗",affArex:"AREX Express US$8,69 ↗",affDis:"(afiliado: pagas lo mismo)",
 nsK:"Para el resto del día",nsT:"Dos cosas que te sirven en la siguiente parada",
 nsD:"No hace falta comprar nada ahora. Después de comer hay dos momentos en los que la gente se atasca: la cola del siguiente sitio y la vuelta al aeropuerto. Mejor tenerlos listos.",
 nsE1:"eSIM de datos para Corea — desde US$1,59 · Klook",
@@ -660,6 +672,7 @@ exitStartT:"$1.99 · スターターマップ — 25か所",exitStartS:"明洞�
 exitPaidT:"$4.99 → $4.00 · 109スポット ワンタップ地図パック（英語）",exitPaidS:"109スポット・Naver Mapリンク＋Googleマップファイル · PDFは36か所を掲載 · コード KTBWEEK20 で20%オフ（12/13 09:00 KSTまで）",
 exitFullT:"$12.99 → $10.40 · 韓国ローカル完全キット 2026",exitFullS:"55ページガイド（72時間プラン付き）＋地図パック（PDF 36か所・KML 109ピン）· 税込 · コード KTBWEEK20（2026年12月13日 09:00 KSTまで）",
 nrA:"デジタル商品：決済画面のとおり、ファイル受け取り後の返金はできません。ファイル破損や二重請求は例外で、7日以内に差し替えまたは返金します（",nrB:"返金規定",nrC:"）",
+    affLine:"出発前に：",affEsim:"eSIM $1.59から ↗",affArex:"AREX直通 $8.69 ↗",affDis:"（アフィリエイト・支払う価格は同じ）",
 nsK:"このあとの移動のために",nsT:"次の場所で役に立つ2つ",
 nsD:"いま買う必要はありません。食事のあと実際につまずくのは、次の店の順番待ちと空港への移動の2つです。先に用意しておくと安心なので、ここに置いておきます。",
 nsE1:"韓国データeSIM — $1.59から · Klook",
@@ -715,6 +728,7 @@ exitStartT:"$1.99 · 入門地圖 — 25 處",exitStartS:"明洞・弘大・聖�
 exitPaidT:"$4.99 → $4.00 · 109 地點一鍵地圖包（英語）",exitPaidS:"109 地點・Naver Map 連結＋Google 地圖檔案 · PDF 收錄其中 36 處 · 折扣碼 KTBWEEK20 折 20%（至 12/13 09:00 KST）",
 exitFullT:"$12.99 → $10.40 · 韓國在地完整套裝 2026",exitFullS:"55 頁指南（含 72 小時行程）＋地圖包（PDF 36 處・KML 109 個點）· 含稅 · 折扣碼 KTBWEEK20（至 12/13 09:00 KST）",
 nrA:"數位商品：如結帳頁所寫，檔案交付後恕不退款。檔案損壞或重複扣款屬例外，7 天內為你補檔或退款（",nrB:"退款條款",nrC:"）",
+    affLine:"出發前先備好：",affEsim:"eSIM $1.59 起 ↗",affArex:"AREX 直達 $8.69 ↗",affDis:"（聯盟連結，你付的價格不變）",
 nsK:"接下來一整天",nsT:"下一站用得到的兩件事",
 nsD:"現在不用買。吃完飯真正會卡住的是兩件事——下一家店的候位，還有回機場的交通，先準備好會安心一些。",
 nsE1:"韓國上網 eSIM — $1.59 起 · Klook",
@@ -770,6 +784,7 @@ exitStartT:"$1.99 · 入门地图 — 25 处",exitStartS:"明洞・弘大・圣�
 exitPaidT:"$4.99 → $4.00 · 109 地点一键地图包（英语）",exitPaidS:"109 个地点・Naver Map 链接＋Google 地图文件 · PDF 收录其中 36 处 · 折扣码 KTBWEEK20 打 8 折（至 12/13 09:00 KST）",
 exitFullT:"$12.99 → $10.40 · 韩国本地完整套装 2026",exitFullS:"55 页指南（含 72 小时行程）＋地图包（PDF 36 处・KML 109 个点）· 含税 · 折扣码 KTBWEEK20（至 12/13 09:00 KST）",
 nrA:"数字商品：如结账页所写，文件交付后不支持退款。文件损坏或重复扣款属例外，7 天内为你补档或退款（",nrB:"退款条款",nrC:"）",
+    affLine:"出发前先备好：",affEsim:"eSIM $1.59 起 ↗",affArex:"AREX 直达 $8.69 ↗",affDis:"（联盟链接，你付的价格不变）",
 nsK:"接下来一整天",nsT:"下一站用得上的两件事",
 nsD:"现在不用买。吃完饭后真正会卡住的是两件事——下一家店的排队，还有回机场的交通，先准备好会安心些。",
 nsE1:"韩国上网 eSIM — $1.59 起 · Klook",
