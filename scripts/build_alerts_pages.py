@@ -168,7 +168,7 @@ PAGES['en'] = {
         ('22:30', 'The last show starts and the market closes (Friday, Saturday).'),
         ('23:00', 'Lights off. The metro is still running; last trains are around midnight.'),
         ('23:30–01:00', 'Temporary taxi stands at Seoul Station, Yongsan, Gangnam and Suseo, with '
-                        'staff on the spot. Also on 17, 18 and 24 December.'),
+                        'staff on the spot — on 11, 17, 18 and 24 December only.'),
         ('00:00–02:00', 'Owl buses (N routes, Tuesday to Saturday) run all night; from 17 December '
                         '28 more of them, in the 01:00–02:00 hour.'),
         ('17–31 Dec', 'Last city bus to 01:00 on 87 routes through 11 hubs, Sundays and public '
@@ -241,8 +241,9 @@ PAGES['en'] = {
     'act_h': 'Three cases — how they stand now',
     'act': [
         ('In Seoul tonight', 'Go at 18:00 for the first facade show, or after 20:00 on a weeknight '
-                             'for fewer people. Take line 5 to Gwanghwamun; past 23:00, walk to '
-                             'the taxi stand at Seoul Station or take an owl bus.'),
+                             'for fewer people. Take line 5 to Gwanghwamun; past 23:00 take an owl '
+                             'bus (Tuesday to Saturday) — the taxi stands run only on 11, 17, 18 and '
+                             '24 December.'),
         ('A KTX, SRT or flight on 11–13 Dec', 'Nothing here affects it. Trains and AREX run their '
                                               'normal timetable: the 10 December rail strike was '
                                               'called off and only the union vote is left.'),
@@ -375,7 +376,7 @@ PAGES['ja'] = {
         ('22:30', '最終上映が始まり、マーケットは閉場（金・土）。'),
         ('23:00', '消灯。地下鉄はまだ動いており、終電は0時前後です。'),
         ('23:30〜01:00', 'ソウル駅・龍山駅・江南駅・水西駅に臨時タクシー乗り場。係員が列を整えます。'
-                         '12/17・18・24も実施。'),
+                         '実施は12/11・17・18・24の4日だけです。'),
         ('00:00〜02:00', '夜猫バス（N路線、火〜土）が終夜運行。12/17からは28台増え、01:00〜02:00台に'
                          '集中します。'),
         ('12/17〜31', '11か所を通る87路線の最終バスが01:00まで（日曜・祝日を除く）。'),
@@ -431,7 +432,7 @@ PAGES['ja'] = {
     'act_h': '3つの場合 — いまの状況',
     'act': [
         ('今夜ソウルにいる', '18:00の初回上映に合わせて出かけるか、平日なら20:00以降に。5号線光化門駅で。'
-                             '23:00を過ぎるならソウル駅のタクシー乗り場か夜猫バスへ。'),
+                             '23:00を過ぎるなら夜猫バス（火〜土）へ。タクシー乗り場は12/11・17・18・24だけです。'),
         ('12/11〜13にKTX・SRT・飛行機', '影響はありません。列車も空港鉄道も平常ダイヤです。12/10の'
                                         '鉄道ストは中止され、残るのは組合員投票だけです。'),
         ('12/17〜31に夜遅くまで', '87路線の最終バスが01:00まで（日曜・祝日除く）、夜猫バスは火〜土に'
@@ -540,8 +541,7 @@ PAGES['tw'] = {
                         '有專用電梯。'),
         ('22:30', '最後一場開演，市集收攤（週五、六）。'),
         ('23:00', '熄燈。地鐵還在行駛，末班車約在午夜前後。'),
-        ('23:30–01:00', '首爾站、龍山站、江南站、水西站設臨時計程車站，有人員引導。12/17、18、24 '
-                        '也比照。'),
+        ('23:30–01:00', '首爾站、龍山站、江南站、水西站設臨時計程車站，有人員引導，僅 12/11、17、18、24 四晚。'),
         ('00:00–02:00', '貓頭鷹公車（N 字路線，週二至週六）整夜行駛；12/17 起增 28 輛，集中在 '
                         '01:00–02:00。'),
         ('12/17–31', '行經 11 個據點的 87 條路線末班公車到 01:00（週日、公休日不延長）。'),
@@ -594,7 +594,7 @@ PAGES['tw'] = {
     'act_h': '三種情況 — 現在怎麼看',
     'act': [
         ('今晚在首爾', '18:00 第一場演出去，或平日 20:00 後人少些。搭 5 號線到光化門站；若待到 '
-                       '23:00 之後，走到首爾站的計程車站或搭貓頭鷹公車。'),
+                       '23:00 之後搭貓頭鷹公車（週二–六）；計程車站只有 12/11、17、18、24 四晚。'),
         ('12/11–13 有 KTX、SRT 或航班', '不受影響。列車與機場鐵道都照正常時刻行駛，12/10 的鐵路罷工'
                                         '已取消，只剩工會會員投票。'),
         ('12/17–31 會晚歸', '87 條路線末班公車到 01:00（週日、公休日除外），貓頭鷹公車週二–六有 168 '
@@ -693,8 +693,7 @@ PAGES['cn'] = {
                         '有专用电梯。'),
         ('22:30', '最后一场开演，市集收摊（周五、六）。'),
         ('23:00', '熄灯。地铁还在运行，末班车约在午夜前后。'),
-        ('23:30–01:00', '首尔站、龙山站、江南站、水西站设临时出租车候车点，有人引导。12/17、18、24 '
-                        '同样运营。'),
+        ('23:30–01:00', '首尔站、龙山站、江南站、水西站设临时出租车候车点，有人引导，仅 12/11、17、18、24 四晚。'),
         ('00:00–02:00', '夜猫子公交（N 字线路，周二至周六）整夜运行；12/17 起增 28 辆，集中在 '
                         '01:00–02:00。'),
         ('12/17–31', '经过 11 个据点的 87 条线路末班公交到 01:00（周日、公休日不延长）。'),
@@ -747,7 +746,7 @@ PAGES['cn'] = {
     'act_h': '三种情况 — 现在怎么看',
     'act': [
         ('今晚在首尔', '18:00 第一场演出去，或平日 20:00 后人少些。乘 5 号线到光化门站；若待到 '
-                       '23:00 之后，走到首尔站的出租车点或乘夜猫子公交。'),
+                       '23:00 之后乘夜猫子公交（周二–六）；出租车点只有 12/11、17、18、24 四晚。'),
         ('12/11–13 有 KTX、SRT 或航班', '不受影响。列车与机场铁路都按正常时刻运行，12/10 的铁路罢工'
                                         '已取消，只剩工会会员投票。'),
         ('12/17–31 会晚归', '87 条线路末班公交到 01:00（周日、公休日除外），夜猫子公交周二–六有 168 '
@@ -857,7 +856,7 @@ PAGES['es'] = {
         ('22:30', 'Empieza el último pase y cierra el mercado (viernes y sábado).'),
         ('23:00', 'Se apagan las luces. El metro sigue: últimos trenes hacia medianoche.'),
         ('23:30–01:00', 'Paradas de taxi en Seúl, Yongsan, Gangnam y Suseo, con personal en el sitio. '
-                        'También el 17, 18 y 24 de diciembre.'),
+                        'solo los días 11, 17, 18 y 24 de diciembre.'),
         ('00:00–02:00', 'Autobuses búho (rutas N, de martes a sábado) toda la noche; desde el 17 de '
                         'diciembre, 28 más entre la 01:00 y las 02:00.'),
         ('17–31 dic', 'Último autobús a la 01:00 en 87 rutas por 11 puntos, salvo domingos y festivos.'),
@@ -931,9 +930,9 @@ PAGES['es'] = {
     'act_h': 'Tres casos — cómo están ahora',
     'act': [
         ('Esta noche en Seúl', 'Vaya a las 18:00 al primer pase, o después de las 20:00 si es entre '
-                               'semana. Línea 5 hasta Gwanghwamun; si se queda después de las 23:00, '
-                               'acerquesé a la parada de taxi de la estación de Seúl o tome un bus '
-                               'búho.'),
+                               'semana. Línea 5 hasta Gwanghwamun; si se queda después de las 23:00, tome un bus '
+                               'búho (martes a sábado): las paradas de taxi son solo los días 11, 17, '
+                               '18 y 24.'),
         ('Un KTX, SRT o vuelo del 11 al 13 de diciembre', 'No le afecta. Trenes y AREX van con su '
                                                           'horario normal: la huelga del 10 de '
                                                           'diciembre se desconvocó y solo falta el '
