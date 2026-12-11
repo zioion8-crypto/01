@@ -811,7 +811,7 @@ PAGES['cn'] = {
 
 PAGES['es'] = {
     'path': 'es/alerts/index.html', 'lang_attr': 'es', 'locale': 'es_ES',
-    'title': 'Seúl: luces de Gwanghwamun gratis cada noche hasta el 10 de enero',
+    'title': 'Seúl: luces de Gwanghwamun gratis hasta el 10 de enero',
     'desc': ('Las luces de Gwanghwamun y su mercado, cada noche de 18:00 a 23:00 del 11 dic al '
              '10 de enero, gratis. Autobuses y taxis nocturnos hasta fin de año.'),
     'kicker': 'Korea Travel Bible · avisos de viaje',
