@@ -129,3 +129,14 @@
   .ktb-cmp{padding:14px 16px}
   .ktb-cmp-r{font-size:13px;line-height:1.6}
 }
+
+/* 2026-12-12 — the one product that opens all three locks (nearby + speak + around),
+   said in one line next to the price ladder on every landing. */
+.ktb-cmp-rec{margin:9px 0 0;padding:8px 11px;border:1px solid #cfe0d6;border-radius:10px;
+  background:#f4faf6;color:#26443a;font-size:12.6px;line-height:1.56;overflow-wrap:anywhere}
+.ktb-cmp-rec b{color:#1f3b30;font-weight:800}
+.ktb-paid-slim .ktb-cmp-rec{margin:0 0 9px}
+@media(max-width:360px){.ktb-cmp-rec{font-size:12.2px;padding:7px 9px}}
+.ktb-paid-slim .ktb-ps-a a.rec{background:#eef6f1;border:1px solid #cfe0d6;border-radius:999px;
+  padding:1px 7px;color:#26443a}
+.ktb-jn-b.map2 .ktb-jn-paid.rec{background:#3f6b55;border-color:#3f6b55;color:#fff}

@@ -14,7 +14,10 @@
   var PRODUCTS = {
     starter: { price: '$1.99', url: 'https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf' },
     map: { price: '$4.00', was: '$4.99', url: 'https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20' },
-    kit: { price: '$10.40', was: '$12.99', url: 'https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20' },
+    /* 2026-12-12 — the kit is the site's only product that opens all three locks
+       (nearby 109 · speak 39 · around the 72-hour route), so every locked card on
+       every screen shows it, marked. */
+    kit: { price: '$10.40', was: '$12.99', rec: true, url: 'https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20' },
   };
 
   var FREE = {
@@ -255,7 +258,8 @@
         var p = PRODUCTS[key];
         if (!p) return;
         var labelKey = p.i18n || key;
-        html += '<a class="pcard" href="' + p.url + '" target="_blank" rel="noopener sponsored">' +
+        html += '<a class="pcard' + (p.rec ? ' rec' : '') + '" href="' + p.url + '" target="_blank" rel="noopener sponsored">' +
+          (p.rec ? '<span class="pc-rec">★ ' + self.t('c.rec') + '</span>' : '') +
           '<div class="r1"><div>' +
           '<p class="nm">' + self.t('p.' + labelKey + '.name') + '</p>' +
           '<p class="ds">' + self.t('p.' + labelKey + '.sub') + '</p>' +
@@ -282,11 +286,16 @@
       o = o || {};
       var self = this;
       var sets = {
-        nearby: o.city === 'Seoul' ? ['starter', 'map'] : ['map'],
+        /* 2026-12-12 — a reader who only wanted the 109 pins can now take the kit
+           from this panel too: it is the one purchase that opens all three locks. */
+        nearby: o.city === 'Seoul' ? ['starter', 'map', 'kit'] : ['map', 'kit'],
         speak: ['kit'],
         around: ['map', 'kit']
       };
-      var keys = sets[kind] || ['map'];
+      /* the recommended product leads the panel, whatever order the set lists it in */
+      var keys = (sets[kind] || ['map']).slice().sort(function (a, b) {
+        return ((PRODUCTS[b] || {}).rec ? 1 : 0) - ((PRODUCTS[a] || {}).rec ? 1 : 0);
+      });
       var titleKey = kind === 'speak' ? 'lk.speakTitle' : (kind === 'around' ? 'lk.aroundTitle' : 'lk.nearbyTitle');
       var bodyKey = kind === 'speak' ? 'lk.speakBody' : (kind === 'around' ? 'lk.aroundBody' : 'lk.nearbyBody');
       var vars = {
@@ -301,7 +310,8 @@
       keys.forEach(function (key) {
         var p = PRODUCTS[key];
         if (!p) return;
-        html += '<a class="lk-card" href="' + p.url + '" target="_blank" rel="noopener sponsored">' +
+        html += '<a class="lk-card' + (p.rec ? ' rec' : '') + '" href="' + p.url + '" target="_blank" rel="noopener sponsored">' +
+          (p.rec ? '<span class="lk-rec">★ ' + self.t('c.rec') + '</span>' : '') +
           '<span class="lk-nm">' + self.t('p.' + key + '.name') + '</span>' +
           '<span class="lk-pr">' + (p.was ? '<s>' + p.was + '</s> ' : '') + p.price + '</span>' +
           '<span class="lk-go">' + self.t('c.buy') + '</span></a>';
