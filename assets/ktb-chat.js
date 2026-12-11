@@ -810,12 +810,12 @@
       paras.push('• ' + (when ? when + ' — ' : '') + brief);
     }
     var meta = t('ok') + ' ' + ((S.alerts.meta && S.alerts.meta.updated) || '') + ' · ' + list.length + ' ' + t('items');
-    var btns = [];
+    var btns = [], more = todayBtn();
     if (list[0]) {
-      var lbl = alertText(list[0], 'linkText');
-      if (lbl) btns.push({ label: lbl, href: alertHref(list[0]) });
+      var lbl = alertText(list[0], 'linkText'), h = alertHref(list[0]);
+      if (lbl && h !== more.href) btns.push({ label: lbl, href: h });
     }
-    btns.push(todayBtn());
+    btns.push(more);
     return card({ lede: t('today'), paras: paras, meta: meta, btns: btns });
   }
   function holName(h) { var l = L(); return (h && h.n && (h.n[l] || h.n.en)) || ''; }
