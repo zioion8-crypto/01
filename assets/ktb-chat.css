@@ -104,13 +104,15 @@ body.kc-open .kc-fab{visibility:hidden;opacity:0;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.kc-typing i{animation:none}.kc-fab{transition:none}}
 
 /* the five questions */
-.kc-chips{flex:0 0 auto;display:flex;gap:6px;flex-wrap:wrap;padding:9px 12px 0;
-  border-top:1px solid #f1e7d9;background:#fdfaf5}
+.kc-chips{flex:0 0 auto;display:flex;gap:6px;flex-wrap:nowrap;padding:9px 12px 0;
+  border-top:1px solid #f1e7d9;background:#fdfaf5;
+  overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.kc-chips::-webkit-scrollbar{display:none}
 .kc-chips[hidden]{display:none}
-.kc-chip{display:inline-flex;align-items:center;max-width:100%;
-  padding:6px 10px;border:1px solid #e4d6c2;border-radius:999px;background:#fffdfa;
+.kc-chip{display:inline-flex;align-items:center;flex:0 0 auto;
+  padding:6px 11px;border:1px solid #e4d6c2;border-radius:999px;background:#fffdfa;
   color:#3f6b55;font-family:inherit;font-size:12.2px;font-weight:700;line-height:1.3;
-  letter-spacing:-.01em;cursor:pointer;text-align:left;overflow-wrap:anywhere;
+  letter-spacing:-.01em;cursor:pointer;text-align:left;white-space:nowrap;
   -webkit-tap-highlight-color:transparent}
 .kc-chip:active{background:#f2f8f4;border-color:#cfe0d4}
 

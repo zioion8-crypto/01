@@ -117,7 +117,7 @@
   /* ---------- the five questions on the panel ---------- */
   var CHIPS = {
     en: [['tmoney', 'Top up T-money with my card?'], ['airport', 'Airport → Seoul at midnight'],
-      ['climate', 'Is the Climate Card worth it?'], ['whatson', 'What’s on in Seoul today?'],
+      ['climate', 'Is the Climate Card worth it?'], ['whatson', "What's on in Seoul today?"],
       ['stay', 'Which area should I stay in?']],
     ja: [['tmoney', 'T-moneyはカードでチャージできる？'], ['airport', '深夜に空港からソウルへ'],
       ['climate', '気候同行カードは得？'], ['whatson', '今日のソウルは？'],
@@ -181,22 +181,24 @@
       kw: {
         en: ['t-money', 'tmoney', 'top up', 'top-up', 'recharge', 'reload', 'charge the card', 'charge my card',
           'foreign card', 'overseas card', 'credit card', 'debit card', 'apple pay', 'wowpass', 'namane',
-          'cash only', 'ticket machine', 'convenience store', '7 eleven', 'visa card'],
+          'cash only', 'ticket machine', 'convenience store', '7 eleven', 'visa card', 'on the bus',
+          'on the subway', 'pay with', 'pay by', 'tap', 'contactless'],
         ja: ['チャージ', 'tマネー', '交通カード', 'クレジットカード', '海外カード', '現金', 'コンビニ', 'アップルペイ',
-          'wowpass', 'チャージ機', '入金'],
+          'wowpass', 'チャージ機', '入金', 'バス', '地下鉄', 'タッチ'],
         tw: ['加值', '儲值', 't-money', '交通卡', '信用卡', '海外卡', '現金', '便利商店', '蘋果pay', 'apple pay',
-          'wowpass', '加值機'],
+          'wowpass', '加值機', '公車', '地鐵', '刷卡'],
         cn: ['充值', '储值', 't-money', '交通卡', '信用卡', '海外卡', '现金', '便利店', '苹果pay', 'apple pay',
-          'wowpass', '充值机'],
+          'wowpass', '充值机', '公交', '地铁', '刷卡'],
         es: ['recargar', 'recarga', 'tarjeta de transporte', 'tarjeta extranjera', 'tarjeta de credito',
-          'efectivo', 'tienda de conveniencia', 'apple pay', 'wowpass', 'maquina']
+          'efectivo', 'tienda de conveniencia', 'apple pay', 'wowpass', 'maquina', 'en el bus',
+          'en el metro', 'pagar con']
       },
       a: {
-        en: 'The unmanned recharge machines in stations take cash only — a foreign card will not work there. Three ways that do: top up with won at any convenience-store counter (most stores have an ATM that takes your card), use a WOWPASS machine at the airport or in Myeongdong (foreign passports only), or ride on an iPhone with T-money in Apple Wallet (top up with Mastercard, Amex or UnionPay; Visa not yet).',
-        ja: '駅の無人チャージ機は現金のみで、海外カードは使えません。使えるのは3つです。コンビニのレジでウォン現金チャージ（多くは海外カード対応ATMあり）、空港や明洞のWOWPASS端末（海外パスポートのみ）、iPhoneならApple WalletのT-money（Mastercard・Amex・UnionPayでチャージ、Visaは未対応）。',
-        tw: '車站的無人加值機只收現金，海外卡片刷不過。能用的有三種：在便利商店櫃檯用韓元現金加值（多數店內有可刷海外卡的 ATM）、機場或明洞的 WOWPASS 機台（僅限外國護照）、iPhone 可用 Apple Wallet 的 T-money（以 Mastercard、Amex、UnionPay 加值，Visa 尚未支援）。',
-        cn: '车站的无人充值机只收现金，海外卡片刷不了。能用的有三种：在便利店柜台用韩元现金充值（多数店内有可刷海外卡的 ATM）、机场或明洞的 WOWPASS 机台（仅限外国护照）、iPhone 可用 Apple Wallet 的 T-money（用 Mastercard、Amex、UnionPay 充值，Visa 暂不支持）。',
-        es: 'Las máquinas de recarga sin personal solo aceptan efectivo: tu tarjeta extranjera no funciona ahí. Tres caminos que sí: recarga en wones en la caja de cualquier tienda de conveniencia (casi todas tienen un cajero que acepta tu tarjeta), una máquina WOWPASS en el aeropuerto o en Myeongdong (solo pasaportes extranjeros) o un iPhone con T-money en Apple Wallet (recarga con Mastercard, Amex o UnionPay; Visa todavía no).'
+        en: 'The unmanned recharge machines in stations take cash only — a foreign card will not work there. Top up with won at any convenience-store counter (most have an ATM that takes your card), use a WOWPASS machine at the airport or in Myeongdong (foreign passports only), or ride on an iPhone with T-money in Apple Wallet (Mastercard, Amex or UnionPay; Visa not yet).',
+        ja: '駅の無人チャージ機は現金のみで、海外カードは使えません。コンビニのレジでウォン現金チャージ（多くは海外カード対応ATMあり）か、空港・明洞のWOWPASS端末（海外パスポートのみ）、iPhoneならApple WalletのT-money（Mastercard・Amex・UnionPay、Visaは未対応）を使ってください。',
+        tw: '車站的無人加值機只收現金，海外卡片刷不過。改用在便利商店櫃檯以韓元現金加值（多數店內有可刷海外卡的 ATM）、機場或明洞的 WOWPASS 機台（僅限外國護照），或 iPhone 用 Apple Wallet 的 T-money（Mastercard、Amex、UnionPay；Visa 尚未支援）。',
+        cn: '车站的无人充值机只收现金，海外卡片刷不了。改用在便利店柜台以韩元现金充值（多数店内有可刷海外卡的 ATM）、机场或明洞的 WOWPASS 机台（仅限外国护照），或 iPhone 用 Apple Wallet 的 T-money（Mastercard、Amex、UnionPay；Visa 暂不支持）。',
+        es: 'Las máquinas de recarga sin personal solo aceptan efectivo: tu tarjeta extranjera no funciona ahí. Recarga en wones en la caja de cualquier tienda de conveniencia (casi todas tienen un cajero que acepta tu tarjeta), usa una máquina WOWPASS en el aeropuerto o en Myeongdong (solo pasaportes extranjeros) o un iPhone con T-money en Apple Wallet (Mastercard, Amex o UnionPay; Visa todavía no).'
       },
       cta: ['cards', 'arrival']
     },
@@ -204,11 +206,14 @@
       id: 'climate', m: '2026-12-04',
       kw: {
         en: ['climate card', 'climate pass', 'day pass', 'travel pass', 'unlimited rides', 'unlimited',
-          'break even', 'worth it', '3-day pass', 'three day pass', '7-day', 'subway pass'],
-        ja: ['気候同行', '気候同行カード', '1日券', 'フリーパス', '乗り放題', '元が取れる', '定期券', '地下鉄券'],
-        tw: ['氣候同行', '氣候卡', '日票', '無限次', '回本', '划算', '地鐵券', '定期票'],
-        cn: ['气候同行', '气候卡', '日票', '无限次', '回本', '划算', '地铁票', '定期票'],
-        es: ['climate card', 'abono', 'pase', 'ilimitado', 'vale la pena', 'rentable']
+          'break even', 'worth it', '3-day pass', 'three day pass', '7-day', 'subway pass', 'subway fare',
+          'subway cost', 'single ride', 'fare', 'fares', 'how much', 'price', 'ticket price'],
+        ja: ['気候同行', '気候同行カード', '1日券', 'フリーパス', '乗り放題', '元が取れる', '定期券', '地下鉄券',
+          '運賃', 'いくら', '料金'],
+        tw: ['氣候同行', '氣候卡', '日票', '無限次', '回本', '划算', '地鐵券', '定期票', '票價', '多少錢', '費用'],
+        cn: ['气候同行', '气候卡', '日票', '无限次', '回本', '划算', '地铁票', '定期票', '票价', '多少钱', '费用'],
+        es: ['climate card', 'abono', 'pase', 'ilimitado', 'vale la pena', 'rentable', 'tarifa', 'precio',
+          'cuanto cuesta', 'cuanto']
       },
       a: {
         en: 'The 3-day Climate Card is ₩10,000 plus a ₩3,000 card, so 13,000 in total; a single subway ride is ₩1,550, which makes 9 rides the break-even. More than 9 rides in three days and the pass wins, fewer and T-money is cheaper. It covers subway and city buses inside Seoul only — not the airport line to Incheon.',
@@ -223,19 +228,19 @@
       id: 'airport', m: '2026-12-09',
       kw: {
         en: ['airport', 'arex', 'incheon', 'icn', 'late night', 'midnight', 'after midnight', 'airport bus',
-          'limousine', 'pickup', 'pick up', 'transfer to seoul', 'seoul station', 'last train', 'from the airport'],
-        ja: ['空港', '仁川', '深夜', '終電', 'リムジン', '送迎', 'ソウル駅', 'エアポート'],
-        tw: ['機場', '仁川', '深夜', '末班', '機場巴士', '接送', '首爾站', 'airport'],
-        cn: ['机场', '仁川', '深夜', '末班', '机场大巴', '接送', '首尔站', 'airport'],
+          'limousine', 'pickup', 'pick up', 'transfer to seoul', 'last train', 'from the airport'],
+        ja: ['空港', '仁川', '深夜', '終電', 'リムジン', '送迎', 'エアポート'],
+        tw: ['機場', '仁川', '深夜', '末班', '機場巴士', '接送', 'airport'],
+        cn: ['机场', '仁川', '深夜', '末班', '机场大巴', '接送', 'airport'],
         es: ['aeropuerto', 'incheon', 'medianoche', 'nocturno', 'autobus', 'traslado', 'estacion de seoul',
           'ultimo tren', 'arex']
       },
       a: {
-        en: 'By day the AREX Express is the easy one: 43 minutes from Terminal 1 to Seoul Station, ₩13,000 at the counter (about $8.60 booked ahead). After midnight the express stops — the late-night airport buses keep running to the main districts, and a door-to-door pickup is the only option that ends at your hotel door. From 17 December the last buses on 87 routes run later for the year-end nights.',
-        ja: '日中ならAREX直通が一番簡単です。第1ターミナルからソウル駅まで43分、窓口で13,000ウォン（事前購入なら約8.60ドル）。深夜は直通が止まり、深夜空港バスが主要エリアへ走ります。ホテルのドアまで行くなら送迎車だけです。12月17日からは年末の夜に87系統の最終バスが延長されます。',
-        tw: '白天最簡單的是 AREX 直達車：從第 1 航廈到首爾站 43 分鐘，窗口價 13,000 韓元（事先購買約 8.60 美元）。午夜後直達車停駛，深夜機場巴士仍開往主要區域，要直接到飯店門口只有接送專車。12 月 17 日起年末夜間 87 條路線的末班車延長。',
-        cn: '白天最省事的是 AREX 直达列车：从第 1 航站楼到首尔站 43 分钟，窗口价 13,000 韩元（提前购买约 8.60 美元）。午夜后直达列车停运，深夜机场巴士仍开往主要区域，要直接到酒店门口只有接送专车。12 月 17 日起年末夜间 87 条线路的末班车延长。',
-        es: 'De día lo más sencillo es el AREX Express: 43 minutos de la Terminal 1 a la estación de Seúl, 13.000 wones en taquilla (unos 8,60 dólares si lo compras antes). Pasada la medianoche el exprés no circula: los buses nocturnos de aeropuerto siguen yendo a los distritos principales y para llegar a la puerta del hotel la única opción es un traslado puerta a puerta. Desde el 17 de diciembre los últimos buses de 87 rutas salen más tarde por las noches de fin de año.'
+        en: 'By day the AREX Express is the easy one: 43 minutes from Terminal 1 to Seoul Station, ₩13,000 at the counter (about $8.60 booked ahead). After midnight it stops — the late-night airport buses keep running to the main districts, and a door-to-door pickup is the only option that ends at your hotel door.',
+        ja: '日中ならAREX直通が一番簡単です。第1ターミナルからソウル駅まで43分、窓口で13,000ウォン（事前購入なら約8.60ドル）。深夜は直通が止まるので、深夜空港バスで主要エリアへ、ホテルのドアまで行くなら送迎車だけです。',
+        tw: '白天最簡單的是 AREX 直達車：從第 1 航廈到首爾站 43 分鐘，窗口價 13,000 韓元（事先購買約 8.60 美元）。午夜後直達車停駛，深夜機場巴士仍開往主要區域，要直接到飯店門口只有接送專車。',
+        cn: '白天最省事的是 AREX 直达列车：从第 1 航站楼到首尔站 43 分钟，窗口价 13,000 韩元（提前购买约 8.60 美元）。午夜后直达列车停运，深夜机场巴士仍开往主要区域，要直接到酒店门口只有接送专车。',
+        es: 'De día lo más sencillo es el AREX Express: 43 minutos de la Terminal 1 a la estación de Seúl, 13.000 wones en taquilla (unos 8,60 dólares si lo compras antes). Pasada la medianoche el exprés no circula: los buses nocturnos siguen yendo a los distritos principales y para llegar a la puerta del hotel la única opción es un traslado puerta a puerta.'
       },
       cta: ['airport', 'klookArex']
     },
@@ -287,7 +292,8 @@
         ja: ['宿', 'ホテル', 'どのエリア', '泊まる', 'ホステル', '宿泊'],
         tw: ['住宿', '飯店', '住哪', '哪一區', '旅館', '住哪裡'],
         cn: ['住宿', '酒店', '住哪', '哪个区', '旅馆', '住哪里'],
-        es: ['donde alojarse', 'que zona', 'zona para alojarse', 'hotel', 'hostal', 'alojamiento', 'donde dormir']
+        es: ['donde alojarse', 'que zona', 'zona para alojarse', 'hotel', 'hostal', 'alojamiento', 'donde dormir',
+          'donde me alojo', 'alojarme', 'donde quedarme', 'me alojo']
       },
       a: {
         en: 'First trip: Myeongdong — walkable to the palaces and the markets, and every airport bus stops there. Hongdae for the night and cheap food, Seongsu for cafés and photos, Hannam for a quiet design-led stay, Gangnam for shopping and the beauty clinics. Pick the area first, then a room with free cancellation; the 109 verified places are grouped by exactly these areas.',
@@ -336,7 +342,7 @@
       'huelga', 'retraso', 'cancelado'],
     closed: ['open today', 'open now', 'is it open', 'still open', 'opening hours', 'hours today',
       'closed', 'close today', 'closed today', 'shut', 'holiday', 'public holiday',
-      '今日は休み', '営業', '開いてる', '閉館', '休館', '祝日',
+      '今日は休み', '営業', '開いてる', '閉館', '休館', '祝日', '休み', '休業',
       '今天開', '今天开', '營業', '营业', '閉館', '闭馆', '公休', '休息日', '假日',
       'abierto', 'cerrado', 'abre hoy', 'cierra', 'festivo'],
     fresh: ['verified', 'verification', 'how often', 'updated', 'up to date', 'up-to-date', 'the latest',
@@ -357,15 +363,21 @@
     try { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) {}
     s = s.replace(/[\u2018\u2019\u02bc\u00b4]/g, "'").replace(/[\u201c\u201d]/g, '"');
     s = s.replace(/[^0-9a-z\u00c0-\u024f\u3040-\u30ff\u4e00-\u9fff' ]+/g, ' ');
-    return s.replace(/\s+/g, ' ').trim();
+    return s.replace(/'/g, '').replace(/\s+/g, ' ').trim();
   }
   var CJK = /[\u3040-\u30ff\u4e00-\u9fff]/;
   function weight(k) { return (CJK.test(k) ? 1.6 : 1) * Math.min(k.length, 8); }
+  /* a Latin keyword matches whole words only — 'clima' must not fire on 'climate card';
+     a CJK keyword matches anywhere, because those scripts have no word breaks. */
+  function hasKw(q, k) {
+    if (CJK.test(k)) return q.indexOf(k) !== -1;
+    return (' ' + q + ' ').indexOf(' ' + k + ' ') !== -1;
+  }
   function score(q, list) {
     var s = 0;
     for (var i = 0; i < list.length; i++) {
       var k = norm(list[i]);
-      if (k && q.indexOf(k) !== -1) s += weight(k);
+      if (k && hasKw(q, k)) s += weight(k);
     }
     return s;
   }
@@ -430,7 +442,21 @@
     var v = tab && tab[city] && tab[city][g];
     return v || g;
   }
+  /* the short category labels /hub/nearby/ shows, so a Chinese card never
+     falls back to the English cats table in spots.json */
+  var CAT = {
+    food: { en: 'Eat & Drink', ja: '食事', tw: '餐飲', cn: '餐饮', es: 'Comer y beber' },
+    cafe: { en: 'Cafes', ja: 'カフェ', tw: '咖啡', cn: '咖啡', es: 'Cafeterías' },
+    market: { en: 'Markets', ja: '市場', tw: '市場', cn: '市场', es: 'Mercados' },
+    culture: { en: 'Culture', ja: '文化', tw: '文化', cn: '文化', es: 'Cultura' },
+    indoor: { en: 'Rain-proof', ja: '雨の日', tw: '雨天', cn: '雨天', es: 'Con lluvia' },
+    beauty: { en: 'Beauty', ja: 'コスメ', tw: '美妝', cn: '美妆', es: 'Belleza' },
+    kpop: { en: 'K-Pop', ja: 'K-POP', tw: 'K-POP', cn: 'K-POP', es: 'K-Pop' },
+    transit: { en: 'Transit', ja: '交通', tw: '交通', cn: '交通', es: 'Transporte' }
+  };
   function catName(c) {
+    var l = L(), m = CAT[c];
+    if (m) return m[l] || m.en;
     var cats = (S.spots && S.spots.cats) || {};
     return cats[c] || c;
   }
@@ -519,7 +545,8 @@
     var STOP = {};
     ('the and of park market museum station alley street palace temple tower cafe coffee hotel center centre ' +
       'square bridge village beach island hall garden store bookstore restaurant food house gate river ' +
-      'mountain district seoul busan jeju incheon south north korea').split(' ').forEach(function (w) { STOP[w] = 1; });
+      'mountain district seoul busan jeju incheon south north korea subway coin level ' +
+      'floor free handmade best').split(' ').forEach(function (w) { STOP[w] = 1; });
     var idx = [];
     function push(tok, s) {
       tok = norm(tok);
@@ -533,7 +560,7 @@
       [s.en, s.cn, s.zh, s.ja].forEach(function (n) {
         if (!n) return;
         push(n, s);
-        n.split(/[\s,&()\/\u00b7\u30fb]+/).forEach(function (w) { push(w, s); });
+        n.split(/[\s,&()\/\u00b7\u30fb\uff08\uff09\u3010\u3011\u300c\u300d\u3001\uff0c\u3002\uff0f\uff06]+/).forEach(function (w) { push(w, s); });
       });
     }
     S.spotIdx = idx;
@@ -548,20 +575,50 @@
         var toks = [];
         names.forEach(function (n) {
           toks.push(norm(n));
-          norm(n).split(/[\s&\u00b7\u30fb]+/).forEach(function (w) { if (w) toks.push(w); });
+          norm(n).split(/[\s&\u00b7\u30fb\uff08\uff09\u3001\uff0c]+/).forEach(function (w) { if (w) toks.push(w); });
         });
         areas.push({ city: city, grp: g, toks: toks, n: groups[city][g] });
       });
     });
     S.areaIdx = areas;
   }
+  /* the three cities of the pack, in the five spellings a visitor may type */
+  var CITY_TOK = {
+    Seoul: ['seoul', 'soul', 'seul', '\u9996\u5c14', '\u9996\u723e', '\u30bd\u30a6\u30eb'],
+    Busan: ['busan', 'pusan', '\u65a7\u5c71', '\u30d7\u30b5\u30f3'],
+    Jeju: ['jeju', 'cheju', '\u6d4e\u5dde', '\u6fdf\u5dde', '\u6e08\u5dde', '\u30c1\u30a7\u30b8\u30e5']
+  };
+  var CITY_NAME = {
+    Seoul: { en: 'Seoul', ja: '\u30bd\u30a6\u30eb', tw: '\u9996\u723e', cn: '\u9996\u5c14', es: 'Se\u00fal' },
+    Busan: { en: 'Busan', ja: '\u30d7\u30b5\u30f3', tw: '\u65a7\u5c71', cn: '\u65a7\u5c71', es: 'Busan' },
+    Jeju: { en: 'Jeju', ja: '\u6e08\u5dde', tw: '\u6fdf\u5dde', cn: '\u6d4e\u5dde', es: 'Jeju' }
+  };
+  var CITIES = ['seoul', 'busan', 'jeju', 'incheon', 'korea', 'seul', 'pusan', 'cheju',
+    '\u9996\u5c14', '\u9996\u723e', '\u30bd\u30a6\u30eb', '\u65a7\u5c71', '\u30d7\u30b5\u30f3',
+    '\u6d4e\u5dde', '\u6fdf\u5dde', '\u6e08\u5dde', '\u30c1\u30a7\u30b8\u30e5'];
+  function findCity(q) {
+    var groups = (S.spots && S.spots.groups) || {};
+    for (var c in CITY_TOK) {
+      var toks = CITY_TOK[c];
+      for (var i = 0; i < toks.length; i++) {
+        if (!groups[c]) continue;
+        if (hasKw(q, toks[i])) {
+          var n = 0, areas = 0;
+          for (var g in groups[c]) { n += groups[c][g]; areas++; }
+          return { city: c, n: n, areas: areas };
+        }
+      }
+    }
+    return null;
+  }
+
   function findSpot(q) {
     if (!S.spotIdx) return null;
     var best = null, bl = 0;
     for (var i = 0; i < S.spotIdx.length; i++) {
       var e = S.spotIdx[i];
       if (e.t.length <= bl) continue;
-      if (q.indexOf(e.t) !== -1) { best = e.s; bl = e.t.length; }
+      if (hasKw(q, e.t)) { best = { s: e.s, len: e.t.length, tok: e.t }; bl = e.t.length; }
     }
     return best;
   }
@@ -574,7 +631,8 @@
         var tok = a.toks[j];
         if (tok.length < 2) continue;
         if (!CJK.test(tok) && tok.length < 5) continue;  /* 'seoul'/'busan' are not areas */
-        if (tok.length > bl && q.indexOf(tok) !== -1) { best = a; bl = tok.length; }
+        if (CITIES.indexOf(tok) !== -1) continue;
+        if (tok.length > bl && hasKw(q, tok)) { best = { a: a, len: tok.length, tok: tok }; bl = tok.length; }
       }
     }
     return best;
@@ -613,8 +671,8 @@
     if (score(n, KW.weather) >= 3) return { k: 'weather' };
     if (score(n, KW.whatson) >= 3) return { k: 'whatson' };
     var asksClosed = score(n, KW.closed) >= 3;
-    var sp = findSpot(n);
-    if (asksClosed) return sp ? { k: 'spotopen', s: sp } : { k: 'closed' };
+    var sp = findSpot(n), ar = findArea(n);
+    if (asksClosed) return sp ? { k: 'spotopen', s: sp.s } : { k: 'closed' };
     var best = null, bs = 0, l = L();
     for (var i = 0; i < KB.length; i++) {
       var mine = score(n, KB[i].kw[l] || []);
@@ -624,9 +682,13 @@
       if (s2 > bs) { bs = s2; best = KB[i]; }
     }
     if (best && bs >= 3) return { k: 'kb', kb: best };
-    if (sp) return { k: 'spot', s: sp };
-    var ar = findArea(n);
-    if (ar) return { k: 'area', a: ar };
+    /* 'Myeongdong' alone lists the district; 'Onion Seongsu' opens the place;
+       '\u9996\u5c14\u7ad9\u50a8\u7269\u67dc' names the locker card, not the station area */
+    if (sp && ar) return (ar.a.toks.indexOf(sp.tok) !== -1) ? { k: 'area', a: ar.a } : { k: 'spot', s: sp.s };
+    if (sp) return { k: 'spot', s: sp.s };
+    if (ar) return { k: 'area', a: ar.a };
+    var ct = findCity(n);
+    if (ct) return { k: 'city', c: ct };
     if (score(n, KW.fresh) >= 3) return { k: 'fresh' };
     return { k: 'none' };
   }
@@ -655,7 +717,6 @@
         a.target = '_blank';
       }
       a.appendChild(document.createTextNode(b.label));
-      if (b.tag) { var tg = make('span', 'kc-tag'); tg.textContent = b.tag; a.appendChild(tg); }
       var ar = make('span', 'kc-ar'); ar.textContent = '↗'; a.appendChild(ar);
       if (b.topic) a.setAttribute('data-topic', b.topic);
       wrap.appendChild(a);
@@ -749,7 +810,13 @@
       paras.push('• ' + (when ? when + ' — ' : '') + brief);
     }
     var meta = t('ok') + ' ' + ((S.alerts.meta && S.alerts.meta.updated) || '') + ' · ' + list.length + ' ' + t('items');
-    return card({ lede: t('today'), paras: paras, meta: meta, btns: [todayBtn()] });
+    var btns = [];
+    if (list[0]) {
+      var lbl = alertText(list[0], 'linkText');
+      if (lbl) btns.push({ label: lbl, href: alertHref(list[0]) });
+    }
+    btns.push(todayBtn());
+    return card({ lede: t('today'), paras: paras, meta: meta, btns: btns });
   }
   function holName(h) { var l = L(); return (h && h.n && (h.n[l] || h.n.en)) || ''; }
   /* what the closure file says about this spot, or null when the file has no entry */
@@ -812,6 +879,17 @@
       meta: t('ok') + ' ' + verifiedDate(), btns: [ctaButton('places', 'area')]
     });
   }
+  function aCity(ct) {
+    var groups = (S.spots && S.spots.groups) || {}, list = [], l = L();
+    for (var g in groups[ct.city]) list.push([grpName(ct.city, g), groups[ct.city][g]]);
+    list.sort(function (x, y) { return y[1] - x[1]; });
+    var top = list.slice(0, 4).map(function (x) { return x[0] + ' (' + x[1] + ')'; }).join(' · ');
+    return card({
+      lede: t('area'), name: ((CITY_NAME[ct.city] || {})[l] || ct.city),
+      nameSub: ct.n + ' ' + t('placesN'), paras: [top],
+      meta: t('ok') + ' ' + verifiedDate(), btns: [ctaButton('places', 'city')]
+    });
+  }
   function aFresh() {
     var meta = (S.spots && S.spots.meta) || {}, cov = meta.verifiedCoverage || null;
     var paras = [];
@@ -834,7 +912,7 @@
 
   /* turn a pick into a node, fetching the live files when the answer needs one */
   function render(choice) {
-    var live = ['whatson', 'weather', 'closed', 'spotopen', 'spot', 'area', 'fresh'].indexOf(choice.k) !== -1;
+    var live = ['whatson', 'weather', 'closed', 'spotopen', 'spot', 'area', 'city', 'fresh'].indexOf(choice.k) !== -1;
     if (live && !S.loaded && !S.failed) {
       return { node: typing(), ready: loadLive().then(function () { return renderNow(choice); }) };
     }
@@ -848,6 +926,7 @@
       case 'spotopen': return aSpotOpen(choice.s);
       case 'spot': return aSpot(choice.s);
       case 'area': return aArea(choice.a);
+      case 'city': return aCity(choice.c);
       case 'fresh': return aFresh();
       case 'kb': return aKb(choice.kb);
       default: return aNone();
@@ -864,6 +943,7 @@
       case 'spotopen': return 'spot-open';
       case 'spot': return 'spot';
       case 'area': return 'area';
+      case 'city': return 'city';
       case 'fresh': return 'freshness';
       default: return 'none';
     }
