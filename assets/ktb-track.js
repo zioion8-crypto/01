@@ -26,7 +26,6 @@
     prod_Mb7RZtXxGHncjGZPhhvjf: { list: 1.99 },
     prod_ZWD2PZT3J2OKTTsO6ba7t: { list: 4.99, disc: 4.00 },
     prod_6Djyg7VKiPQwMbplXauout: { list: 12.99, disc: 10.40 },
-    prod_7rXnDal9fK81tIc7LWyXc: { list: 9.99 },
     prod_7c1BYTueW3C6459n4Tb92v: { list: 14.99 }
   };
   var STARTER = 'prod_Mb7RZtXxGHncjGZPhhvjf';
