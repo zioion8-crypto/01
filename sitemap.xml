@@ -178,10 +178,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/subway-cost-calc/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=tw"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=cn"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/subway-cost-calc/"/>
   </url>
 
@@ -192,9 +188,6 @@
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/airport-transfer/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/airport-transfer/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/airport-transfer/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/airport-transfer/?lang=tw"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/airport-transfer/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/airport-transfer/"/>
   </url>
 
@@ -205,9 +198,6 @@
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/night-arrival/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/night-arrival/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/night-arrival/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/night-arrival/?lang=tw"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/night-arrival/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/night-arrival/"/>
   </url>
 
@@ -218,9 +208,6 @@
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/locker-fit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/locker-fit/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/locker-fit/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/locker-fit/?lang=tw"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/locker-fit/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/locker-fit/"/>
   </url>
 
@@ -231,9 +218,6 @@
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/booking-app-check/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/booking-app-check/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/booking-app-check/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/booking-app-check/?lang=tw"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/booking-app-check/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/booking-app-check/"/>
   </url>
 
@@ -243,10 +227,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/seoul-transit-map/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/seoul-transit-map/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/seoul-transit-map/?lang=tw"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatravelbible.com/tools/seoul-transit-map/?lang=cn"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/seoul-transit-map/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/seoul-transit-map/"/>
   </url>
 
@@ -256,10 +236,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/day-route/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/day-route/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/day-route/?lang=tw"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://koreatravelbible.com/tools/day-route/?lang=cn"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/day-route/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/day-route/"/>
   </url>
 

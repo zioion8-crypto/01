@@ -3,7 +3,7 @@
 
 Input   hub/data/spots.json (public fields only: name, area, category, address,
         map link, verified date, night/rain flags, notices)
-Output  {lang}/near/{city}/{group}/[cat/]index.html for en ja tw es, cn/near/... for
+Output  {lang}/near/{c}/{group}/[cat/]index.html for en ja tw es, cn/near/... for
         Simplified Chinese, sitemap-pseo.xml (main host) and cn/sitemap-pseo.xml,
         report.json
 
@@ -268,6 +268,209 @@ STR = {
            "cta2": "Abrir el mapa cercano gratis", "pack": "Horarios, precios y consejos de los 109 lugares: Map Pack",
            "more": "Más zonas de {c}", "notice": "Aviso", "label": "lugares verificados"},
 }
+# ---------------------------------------------------------------------------
+# Depth on the list pages (2026-12-11, GSC 'crawled - not indexed' 182)
+#
+# The 175 list pages were a name/address/map row per place and nothing else, so
+# Google crawled them and kept them out of the index. Every line added below is
+# computed from the same rows the list itself renders — the category mix, the
+# widest pair, how many pins share one 800 m cluster, a nearest-neighbour order,
+# and the rain/night flags — so no two areas read the same and no page can drift
+# from its data. Nothing editorial is written here, and hours, prices and tips
+# stay in the paid Map Pack.
+# ---------------------------------------------------------------------------
+CLUSTER_KM = 0.8
+
+MIX_LABEL = {
+    "en": {"food": "local food spots", "cafe": "cafés", "beauty": "K-beauty stops",
+           "transit": "transit points", "culture": "palaces and views",
+           "kpop": "K-pop spots", "market": "markets", "indoor": "indoor spots"},
+    "ja": CAT_SHORT["ja"], "tw": CAT_SHORT["tw"], "cn": CAT_SHORT["cn"],
+    "es": {"food": "lugares de comida local", "cafe": "cafeterías",
+           "beauty": "paradas de K-beauty", "transit": "puntos de transporte",
+           "culture": "palacios y vistas", "kpop": "lugares de K-pop",
+           "market": "mercados", "indoor": "planes bajo techo"},
+}
+
+AREACOPY = {
+    "en": dict(
+        idx="Area guides",
+        brief_h="What this list covers",
+        head_k="{n} places in {k} categories: {mix}.",
+        head_one="{n} places, all in one category: {mix}.",
+        tail="{tight} of them sit within 800 m of a single pin; the two farthest are {span} apart.",
+        tail_all="All of them sit within 800 m of one pin, so the list is a single walk.",
+        walk_h="One order that works",
+        walk="Start at {a}, then {b} ({d1} straight-line), then {c} ({d2} from {b}).",
+        faq_h="Quick answers",
+        q1="When was this list last checked?",
+        a1="Each place was checked against its operator's public listing on {d}.",
+        q2="How far apart are the places?",
+        a2_loop="The widest pair is {span} apart, so the list holds together as one walk.",
+        a2_cluster="{tight} of the {n} sit within 800 m of one pin; the widest pair is {span}, so one short ride covers the rest.",
+        a2_spread="The list spreads over about {span}, in clusters of up to {tight} pins within 800 m — plan two or three stops, not one loop.",
+        q3="What happens if it rains?",
+        a3_ok="{r} of the {n} are indoors or keep working in rain; the {c} rain list has {rn} verified places.",
+        a3_few="Only {r} of the {n} are indoor; the {c} rain list has {rn} verified places.",
+        a3_solo="{r} of the {n} are indoors or keep working in rain.",
+        q4="Can I go in the evening?",
+        a4="{nt} of the {n} are flagged for the evening; the {c} night list has {nn} places that run late.",
+        a4_solo="{nt} of the {n} are flagged for the evening.",
+        rainq="Rainy days", nightq="Evenings", also="Also in {c}",
+    ),
+    "ja": dict(
+        idx="エリア一覧",
+        brief_h="このリストの中身",
+        head_k="{n}か所・{k}種類：{mix}。",
+        head_one="{n}か所、すべて同じ種類：{mix}。",
+        tail="うち{tight}か所は同じピンから800m以内にあり、最も離れた2か所は{span}です。",
+        tail_all="すべてが同じピンから800m以内にまとまっているので、1回の散歩で回れます。",
+        walk_h="回る順番の例",
+        walk="{a}から{b}へ（直線{d1}）、そこから{c}へ（{b}から{d2}）。",
+        faq_h="よくある質問",
+        q1="このリストはいつ確認されましたか？",
+        a1="各地点は{d}に運営者の公開情報と照合しています。",
+        q2="地点どうしはどれくらい離れていますか？",
+        a2_loop="最も離れた2か所でも{span}なので、1回の散歩でまとまります。",
+        a2_cluster="{n}か所のうち{tight}か所は同じピンから800m以内。最も離れた2か所は{span}なので、残りは短い移動1回で足ります。",
+        a2_spread="全体は約{span}に広がり、800m以内のかたまりが最大{tight}か所。1本の散歩ではなく2〜3か所の立ち寄りとして組んでください。",
+        q3="雨の日はどうですか？",
+        a3_ok="{n}か所のうち{r}か所は屋内か雨でも使えます。{c}の雨の日リストには{rn}か所あります。",
+        a3_few="屋内は{n}か所中{r}か所。{c}の雨の日リストには{rn}か所あります。",
+        a3_solo="{n}か所のうち{r}か所は屋内か雨でも使えます。",
+        q4="夜でも行けますか？",
+        a4="{n}か所のうち{nt}か所は夜向け。{c}の夜リストには{nn}か所あります。",
+        a4_solo="{n}か所のうち{nt}か所は夜向けです。",
+        rainq="雨の日", nightq="夜", also="{c}のほか",
+    ),
+    "tw": dict(
+        idx="區域清單",
+        brief_h="這份清單包含什麼",
+        head_k="{n}處、{k}種類：{mix}。",
+        head_one="{n}處，全部同一類型：{mix}。",
+        tail="其中{tight}處距同一個座標不到800公尺；最遠的兩處相距{span}。",
+        tail_all="全部都在同一座標800公尺內，走一趟就能看完。",
+        walk_h="一種走法",
+        walk="從{a}出發，接著{b}（直線{d1}），再往前{c}（距{b}{d2}）。",
+        faq_h="常見問題",
+        q1="這份清單什麼時候查證的？",
+        a1="每一處都在{d}對照業者公開資訊查證。",
+        q2="各點之間有多遠？",
+        a2_loop="最遠的兩處相距{span}，一趟走完即可。",
+        a2_cluster="{n}處中有{tight}處距同一座標不到800公尺；最遠兩處相距{span}，其餘搭一趟短程車即可。",
+        a2_spread="整份清單分布約{span}，800公尺內最多{tight}處一群——請安排2到3個停留點，而不是一條環線。",
+        q3="下雨天怎麼辦？",
+        a3_ok="{n}處中有{r}處在室內或雨天仍可用；{c}雨天清單另有{rn}處。",
+        a3_few="室內只有{r}處（共{n}處）；{c}雨天清單另有{rn}處。",
+        a3_solo="{n}處中有{r}處在室內或雨天仍可用。",
+        q4="晚上可以去嗎？",
+        a4="{n}處中有{nt}處適合晚上；{c}夜間清單另有{nn}處。",
+        a4_solo="{n}處中有{nt}處適合晚上。",
+        rainq="雨天", nightq="夜間", also="{c}其他",
+    ),
+    "cn": dict(
+        idx="区域清单",
+        brief_h="这份清单包含什么",
+        head_k="{n}个、{k}种类别：{mix}。",
+        head_one="{n}个，全部同一类别：{mix}。",
+        tail="其中{tight}处距同一坐标不到800米；最远的两处相距{span}。",
+        tail_all="全部都在同一坐标800米内，走一趟就能看完。",
+        walk_h="一种走法",
+        walk="从{a}出发，接着{b}（直线{d1}），再往前{c}（距{b}{d2}）。",
+        faq_h="常见问题",
+        q1="这份清单什么时候核实的？",
+        a1="每一处都在{d}对照运营方公开信息核实。",
+        q2="各点之间有多远？",
+        a2_loop="最远的两处相距{span}，一趟走完即可。",
+        a2_cluster="{n}个中有{tight}个距同一坐标不到800米；最远两处相距{span}，其余搭一趟短途车即可。",
+        a2_spread="整份清单分布约{span}，800米内最多{tight}个一群——请安排2到3个停留点，而不是一条环线。",
+        q3="下雨天怎么办？",
+        a3_ok="{n}个中有{r}个在室内或雨天仍可用；{c}雨天清单另有{rn}个。",
+        a3_few="室内只有{r}个（共{n}个）；{c}雨天清单另有{rn}个。",
+        a3_solo="{n}个中有{r}个在室内或雨天仍可用。",
+        q4="晚上可以去吗？",
+        a4="{n}个中有{nt}个适合晚上；{c}夜间清单另有{nn}个。",
+        a4_solo="{n}个中有{nt}个适合晚上。",
+        rainq="雨天", nightq="夜间", also="{c}其他",
+    ),
+    "es": dict(
+        idx="Guías por zona",
+        brief_h="Qué cubre esta lista",
+        head_k="{n} lugares de {k} categorías: {mix}.",
+        head_one="{n} lugares, todos de la misma categoría: {mix}.",
+        tail="{tight} están a menos de 800 m de un mismo punto y los dos más alejados quedan a {span}.",
+        tail_all="Todos caben dentro de 800 m de un punto, así que la lista se recorre a pie de una vez.",
+        walk_h="Un orden que funciona",
+        walk="Empieza en {a}, sigue {b} (a {d1} en línea recta) y luego {c} ({d2} desde {b}).",
+        faq_h="Respuestas rápidas",
+        q1="¿Cuándo se revisó esta lista?",
+        a1="Cada lugar se comprobó con su ficha oficial el {d}.",
+        q2="¿A qué distancia están los lugares?",
+        a2_loop="El par más separado queda a {span}, así que la lista se hace en una sola caminata.",
+        a2_cluster="{tight} de {n} están a menos de 800 m de un punto; el par más separado queda a {span}, así que un trayecto corto cubre el resto.",
+        a2_spread="La lista se extiende unos {span}, en grupos de hasta {tight} puntos a menos de 800 m: plantea dos o tres paradas, no un solo circuito.",
+        q3="¿Y si llueve?",
+        a3_ok="{r} de {n} son interiores o funcionan con lluvia; la lista de lluvia de {c} tiene {rn} lugares.",
+        a3_few="Solo {r} de {n} son interiores; la lista de lluvia de {c} tiene {rn} lugares.",
+        a3_solo="{r} de {n} son interiores o funcionan con lluvia.",
+        q4="¿Se puede ir de noche?",
+        a4="{nt} de {n} están marcados para la noche; la lista nocturna de {c} tiene {nn} lugares.",
+        a4_solo="{nt} de {n} están marcados para la noche.",
+        rainq="Días de lluvia", nightq="Noche", also="También en {c}",
+    ),
+}
+
+
+def list_facts(spots):
+    """The numbers a list page can state about itself, from its own rows."""
+    n = len(spots)
+    counts = defaultdict(int)
+    for s in spots:
+        counts[s["cat"]] += 1
+    span = 0.0
+    for i, a in enumerate(spots):
+        for b in spots[i + 1:]:
+            span = max(span, haversine(a["lat"], a["lng"], b["lat"], b["lng"]))
+    core, core_n = None, -1
+    for a in spots:
+        cnt = sum(1 for b in spots if b["no"] != a["no"]
+                  and haversine(a["lat"], a["lng"], b["lat"], b["lng"]) <= CLUSTER_KM)
+        if cnt > core_n:
+            core, core_n = a, cnt
+    chain = []
+    if core is not None:
+        chain = [core]
+        left = [s for s in spots if s["no"] != core["no"]]
+        while left and len(chain) < 3:
+            last = chain[-1]
+            nxt = min(left, key=lambda s: haversine(last["lat"], last["lng"], s["lat"], s["lng"]))
+            chain.append(nxt)
+            left.remove(nxt)
+    return dict(n=n, k=len(counts),
+                order=sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])),
+                span=span, tight=max(core_n + 1, 1), chain=chain,
+                rain=sum(1 for s in spots if s.get("rain") or s["cat"] == "indoor"),
+                night=sum(1 for s in spots if s.get("night") or s["cat"] == "market"))
+
+
+def mix_line(lang, order):
+    """'4 cafés, 3 local food spots and 2 markets' from the list's own counts."""
+    parts = []
+    for cat, k in order[:4]:
+        lbl = MIX_LABEL[lang].get(cat) or CAT_SHORT[lang].get(cat, cat)
+        parts.append(("%d %s" % (k, lbl)) if lang in ("en", "es") else ("%s%d" % (lbl, k)))
+    if not parts:
+        return ""
+    if len(parts) == 1:
+        return parts[0]
+    last = parts.pop()
+    if lang == "en":
+        return ", ".join(parts) + " and " + last
+    if lang == "es":
+        return ", ".join(parts) + " y " + last
+    return "、".join(parts) + "、" + last
+
+
 GRPNAME = {"cn": "groupsCn", "tw": "groupsZh", "ja": "groupsJa"}
 E = html.escape
 
@@ -286,7 +489,13 @@ CSS_BASE = ('body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft Y
             '.cta{display:block;background:#3f6b55;color:#fff;padding:13px;border-radius:10px;'
             'text-align:center;text-decoration:none;margin:14px 0;font-weight:600}'
             '.crumb{font-size:.85rem;margin:0}.crumb a{text-decoration:none}.lead{margin:8px 0 0}'
-            '.sib{font-size:.9rem;margin:16px 0}.sib p{margin:4px 0}.pack{margin:20px 0 40px}')
+            '.sib{font-size:.9rem;margin:16px 0}.sib p{margin:4px 0}.pack{margin:20px 0 40px}'
+            '.br{margin:16px 0}.br h2{font-size:1rem;margin:0 0 4px}.br p{margin:0}'
+            '.qa{margin:18px 0}.qa h2{font-size:1rem;margin:0 0 4px}'
+            '.qa dl{margin:0}.qa dt{font-weight:600;font-size:.95rem;margin:10px 0 2px}'
+            '.qa dd{margin:0;font-size:.95rem;color:#3a322d}'
+            '.idx{margin:16px 0}.idx h2{font-size:1.1rem;margin:22px 0 6px}'
+            '.idx ul{margin:0;padding:0}.idx li{padding:9px 0}.idx .n{font-size:.9rem}')
 
 # ---------------------------------------------------------------------------
 # Closing-day pages — "Gyeongbokgung closed Tuesday, what to do instead"
@@ -295,7 +504,7 @@ CSS_BASE = ('body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft Y
 #         filter reads: a closing day exists only where the operator writes one
 #         down. Nothing here is guessed, and a place with no entry is never
 #         called open or closed.
-# Output  /near/{city}/{place}-closed-{weekday}/ in five languages and
+# Output  /near/{c}/{place}-closed-{weekday}/ in five languages and
 #         hub/data/closure-pages.json, the index the hub's link block reads.
 #
 # A page is written only when MIN_ALTS places in the same city are open on that
@@ -485,7 +694,7 @@ STR_EXTRA = {
 #         list that leaves the date out, the palace rule, or an explicit closure).
 #         Dates and holiday kinds come from spot-closures.json 'holidays', so the
 #         page rolls to next year's date when that file does — the URL does not.
-# Output  /near/{city}/{city}-open-{christmas|new-years-day|seollal}/ in five
+# Output  /near/{c}/{c}-open-{christmas|new-years-day|seollal}/ in five
 #         languages and hub/data/holiday-pages.json, the index the hub reads.
 #
 # Nothing is inferred: a place with no published status is not on the page, and a
@@ -1234,7 +1443,7 @@ def closure_page(lang, path, p, alts, data, all_closure):
         E(HUB[lang]), E(t["cta2"]), E(PACK[lang]), E(t["pack"]))
 
 
-def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None):
+def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=None):
     n = len(spots)
     d = data["meta"].get("verifiedDate", "")
     t = STR[lang]
@@ -1252,6 +1461,60 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None):
                        t_short + "｜" + BRAND[lang], t_short])
     desc = DESC[lang][k].format(**fill)
     lead = LEAD[lang][k].format(**fill)
+
+    # Depth, computed from this page's own rows (2026-12-11): what the list
+    # covers, one nearest-neighbour order, and four answers. Same data the list
+    # below renders, so the page cannot describe itself wrongly.
+    ac = AREACOPY[lang]
+    fx = list_facts(spots)
+    span_lbl = dist_label(lang, fx["span"])
+    mix = mix_line(lang, fx["order"])
+    if fx["k"] == 1:                      # "3 places … 3 local food spots" reads twice
+        mix = MIX_LABEL[lang].get(fx["order"][0][0]) or CAT_SHORT[lang].get(fx["order"][0][0], "")
+    bhead = (ac["head_one"] if fx["k"] == 1 else ac["head_k"]).format(
+        n=fx["n"], k=fx["k"], mix=mix)
+    if fx["tight"] >= fx["n"] and fx["n"] >= 3:
+        brief = bhead + ("" if lang in ("ja", "tw", "cn") else " ") + ac["tail_all"]
+    else:
+        brief = bhead + ("" if lang in ("ja", "tw", "cn") else " ") + ac["tail"].format(tight=fx["tight"], span=span_lbl)
+
+    def nm(s):
+        return s.get(NAMEKEY[lang]) or s["en"]
+
+    walk = ""
+    if len(fx["chain"]) >= 3:
+        a, b, c = fx["chain"][:3]
+        walk = ac["walk"].format(
+            a=E(nm(a)), b=E(nm(b)), c=E(nm(c)),
+            d1=dist_label(lang, haversine(a["lat"], a["lng"], b["lat"], b["lng"])),
+            d2=dist_label(lang, haversine(b["lat"], b["lng"], c["lat"], c["lng"])))
+
+    cityname = CITY[lang][p["c"]]
+    if fx["tight"] >= fx["n"] or fx["span"] <= 1.2:
+        ans2 = ac["a2_loop"].format(span=span_lbl)
+    elif fx["tight"] >= 3:
+        ans2 = ac["a2_cluster"].format(tight=fx["tight"], n=fx["n"], span=span_lbl)
+    else:
+        ans2 = ac["a2_spread"].format(span=span_lbl, tight=fx["tight"])
+    rain_n = ((near or {}).get("rain") or (None, None))[1]
+    if rain_n:
+        ans3 = (ac["a3_ok"] if fx["rain"] >= 3 else ac["a3_few"]).format(
+            r=fx["rain"], n=fx["n"], c=cityname, rn=rain_n)
+    else:
+        ans3 = ac["a3_solo"].format(r=fx["rain"], n=fx["n"])
+    night_n = ((near or {}).get("night") or (None, None))[1]
+    if night_n:
+        ans4 = ac["a4"].format(nt=fx["night"], n=fx["n"], c=cityname, nn=night_n)
+    else:
+        ans4 = ac["a4_solo"].format(nt=fx["night"], n=fx["n"])
+    qa = [(ac["q1"], ac["a1"].format(d=d)), (ac["q2"], ans2),
+          (ac["q3"], ans3), (ac["q4"], ans4)]
+    brief_html = '<section class="br"><h2>%s</h2><p>%s</p></section>' % (E(ac["brief_h"]), E(brief))
+    walk_html = ('<section class="br"><h2>%s</h2><p>%s</p></section>'
+                 % (E(ac["walk_h"]), walk)) if walk else ""
+    qa_html = '<section class="qa"><h2>%s</h2><dl>%s</dl></section>' % (
+        E(ac["faq_h"]),
+        "".join("<dt>%s</dt><dd>%s</dd>" % (E(q), E(a)) for q, a in qa))
 
     items = []
     for s in spots:
@@ -1290,6 +1553,12 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None):
                                 "geo": {"@type": "GeoCoordinates",
                                         "latitude": s["lat"], "longitude": s["lng"]}}}
                       for i, s in enumerate(spots)]}, ensure_ascii=False))
+        ld += ('<script type="application/ld+json">%s</script>'
+               % json.dumps({
+                   "@context": "https://schema.org", "@type": "FAQPage",
+                   "mainEntity": [{"@type": "Question", "name": q,
+                                   "acceptedAnswer": {"@type": "Answer", "text": a}}
+                                  for q, a in qa]}, ensure_ascii=False))
 
     sib = ""
     if siblings:
@@ -1304,6 +1573,16 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None):
             sib += '<p>%s</p><p>%s</p>' % (
                 E(HPUB[lang]),
                 " · ".join('<a href="%s">%s</a>' % (E(u), E(lbl)) for u, lbl in hol))
+        also = []
+        if near:
+            if near.get("rain"):
+                also.append('<a href="%s">%s · %d</a>'
+                            % (E(near["rain"][0]), E(ac["rainq"]), near["rain"][1]))
+            if near.get("night"):
+                also.append('<a href="%s">%s · %d</a>'
+                            % (E(near["night"][0]), E(ac["nightq"]), near["night"][1]))
+        if also:
+            sib += '<p>%s</p><p>%s</p>' % (E(ac["also"].format(c=cityname)), " · ".join(also))
         sib += "</nav>"
 
     og = ('<meta property="og:type" content="article">'
@@ -1322,16 +1601,163 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None):
 <link rel="canonical" href="%s">%s
 %s%s
 <style>%s</style>
-</head><body><p class="crumb"><a href="%s">%s</a></p>
+</head><body><p class="crumb"><a href="%s">%s</a> › <a href="%s">%s</a></p>
 <h1>%s</h1><p class="lead">%s</p>
+%s
 <a class="cta" href="%s">%s</a><ul>%s</ul>
+%s
+%s
 %s
 <a class="cta" href="%s">%s</a>
 <p class="pack"><a href="%s">%s</a></p></body></html>""" % (
         HREFLANG[lang], E(title), E(desc), url, alts, og, ld, CSS_BASE,
-        E(HOME[lang]), E(BRAND[lang]), E(head), E(lead),
-        E(HUB[lang]), E(t["cta"]), "".join(items), sib,
+        E(HOME[lang]), E(BRAND[lang]), E(BASE[lang] + "/near/"), E(ac["idx"]),
+        E(head), E(lead), brief_html,
+        E(HUB[lang]), E(t["cta"]), "".join(items), walk_html, qa_html, sib,
         E(HUB[lang]), E(t["cta2"]), E(PACK[lang]), E(t["pack"]))
+
+
+# The tools index is one English page; the query-string per-language view is
+# Disallow-ed in robots.txt, so every language links the plain /tools/.
+TOOLS = {"en": ORIGIN + "/tools/", "ja": ORIGIN + "/tools/", "tw": ORIGIN + "/tools/",
+         "cn": CN_HOST + "/tools/", "es": ORIGIN + "/tools/"}
+
+IDXCOPY = {
+    "en": dict(
+        title="Area guides: Seoul, Busan, Jeju｜Korea Travel Bible",
+        h1="Verified place lists for Seoul, Busan and Jeju",
+        lead="{np} lists and {n} places, each re-checked on {d}. Pick a city, an area, or the plan for a rainy day, an evening or a public holiday — every entry carries its map pin and the date it was checked.",
+        desc="{np} verified place lists for Seoul, Busan and Jeju, re-checked on {d}: areas, rainy-day and evening plans, public holidays and weekly closing days.",
+        weather="Weather and time of day", bycat="By category",
+        hol="Public holidays", clos="Weekly closing days",
+        map="Open the free nearby map", tools="Free tools",
+    ),
+    "ja": dict(
+        title="エリア別リスト：ソウル・釜山・済州｜Korea Travel Bible",
+        h1="ソウル・釜山・済州の確認済みスポット一覧",
+        lead="{np}本のリスト、{n}か所。すべて{d}に運営者の公開情報と照合しています。街・エリア・雨の日・夜・祝日のリストから選べ、各項目に地図ピンと確認日があります。",
+        desc="{np}本の確認済みリスト（{d}時点）。エリア別、雨の日・夜、祝日の営業、定休日をソウル・釜山・済州でまとめています。",
+        weather="天気・時間帯別", bycat="カテゴリ別",
+        hol="祝日の営業", clos="定休日",
+        map="無料の近くマップを開く", tools="無料ツール",
+    ),
+    "tw": dict(
+        title="分區清單：首爾・釜山・濟州｜Korea Travel Bible",
+        h1="首爾・釜山・濟州已查證景點清單",
+        lead="{np}份清單、{n}處地點，全部於{d}對照業者公開資訊查證。可依城市、分區、雨天、夜間或國定假日挑選，每一項都有地圖座標與查證日。",
+        desc="{np}份已查證清單（{d}）：分區、雨天與夜間、國定假日營業、每週公休，涵蓋首爾・釜山・濟州。",
+        weather="天氣與時段", bycat="分類",
+        hol="國定假日", clos="每週公休",
+        map="開啟免費附近地圖", tools="免費工具",
+    ),
+    "cn": dict(
+        title="分区清单：首尔・釜山・济州｜Korea Travel Bible",
+        h1="首尔・釜山・济州已核实地点清单",
+        lead="{np}份清单、{n}个地点，全部于{d}对照运营方公开信息核实。可按城市、分区、雨天、夜间或公休日挑选，每一项都有地图坐标和核实日。",
+        desc="{np}份已核实清单（{d}）：分区、雨天与夜间、公休日营业、每周闭馆，覆盖首尔・釜山・济州。",
+        weather="天气与时段", bycat="类别",
+        hol="公休日", clos="每周闭馆",
+        map="打开免费附近地图", tools="免费工具",
+    ),
+    "es": dict(
+        title="Guías por zona: Seúl, Busan y Jeju｜Korea Travel Bible",
+        h1="Listas de lugares verificados: Seúl, Busan y Jeju",
+        lead="{np} listas y {n} lugares, todos revisados el {d}. Elige una ciudad, una zona, o el plan para un día de lluvia, una noche o un festivo: cada ficha trae el pin y la fecha en que se comprobó.",
+        desc="{np} listas de lugares verificados en Seúl, Busan y Jeju, revisadas el {d}: zonas, lluvia y noche, festivos y cierres semanales.",
+        weather="Clima y hora", bycat="Por categoría",
+        hol="Festivos", clos="Cierre semanal",
+        map="Abrir el mapa cercano gratis", tools="Herramientas gratis",
+    ),
+}
+
+
+def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
+    """The /near/ index: every list in this language, one click from the home page.
+
+    It exists because the 175 list pages were reachable only from each other and
+    from /hub/nearby/ — two or three clicks from the pages that hold the site's
+    links. One index per language gives every list a single inlink from a page the
+    language home now links to.
+    """
+    t = IDXCOPY[lang]
+    ac = AREACOPY[lang]
+    url = BASE[lang] + "/near/"
+    alts = "".join('<link rel="alternate" hreflang="%s" href="%s/near/">'
+                   % (HREFLANG[l], BASE[l]) for l in LANGS)
+    alts += '<link rel="alternate" hreflang="x-default" href="%s/near/">' % BASE["en"]
+
+    def sib_row(label, items):
+        if not items:
+            return ""
+        parts = []
+        for p, lbl, n in items:
+            cnt = ' <span class="n">(%d)</span>' % n if n is not None else ""
+            parts.append('<a href="%s">%s</a>%s' % (E(BASE[lang] + p), E(lbl), cnt))
+        return '<p class="sib"><b>%s</b> %s</p>' % (E(label), " · ".join(parts))
+
+    secs = []
+    for c in ("Seoul", "Busan", "Jeju"):
+        area, areacat, rain, night, hols, clos = [], [], None, None, [], []
+        for path, (kind, params, L) in sorted(defs.items()):
+            if params.get("c") != c:
+                continue
+            if kind == "area":
+                area.append((path, grp_label(data, lang, params["g"]), len(L)))
+            elif kind == "areacat":
+                areacat.append((path, "%s · %s" % (grp_label(data, lang, params["g"]),
+                                                   CAT_SHORT[lang].get(params["cat"], params["cat"])),
+                                len(L)))
+            elif kind == "rain":
+                rain = (path, ac["rainq"], len(L))
+            elif kind == "night":
+                night = (path, ac["nightq"], len(L))
+            elif kind == "closure":
+                clos.append((path, "%s · %s" % (params["names"][lang], DAY[lang][params["wd"]]), None))
+        for path, q in sorted(hol_defs.items()):
+            if q["city"] == c:
+                hols.append((path, hol_name(lang, q), len(q["opens"])))
+        if not area:
+            continue
+        area.sort(key=lambda x: (-x[2], x[1]))
+        areacat.sort(key=lambda x: x[1])
+        clos.sort(key=lambda x: x[1])
+        rows = "".join('<li><a href="%s">%s</a> <span class="n">· %d</span></li>'
+                       % (E(BASE[lang] + p), E(lbl), n) for p, lbl, n in area)
+        weather = [x for x in (rain, night) if x]
+        secs.append('<section class="idx"><h2>%s</h2><ul>%s</ul>%s%s%s%s</section>' % (
+            E(CITY[lang][c]), rows,
+            sib_row(t["weather"], weather),
+            sib_row(t["bycat"], areacat),
+            sib_row(t["hol"], hols),
+            sib_row(t["clos"], clos)))
+
+    bottom = ('<p class="sib"><a href="%s">%s</a> · <a href="%s">%s</a></p>'
+              % (E(HUB[lang]), E(t["map"]), E(TOOLS[lang]), E(t["tools"])))
+    ld = ""
+    if lang != "cn":
+        ld = ('<script type="application/ld+json">%s</script>'
+              % json.dumps({"@context": "https://schema.org", "@type": "CollectionPage",
+                            "name": t["h1"], "url": url, "dateModified": d},
+                           ensure_ascii=False))
+    return """<!doctype html><html lang="%s"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf7f2">
+<title>%s</title>
+<meta name="description" content="%s">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="%s">%s
+%s
+<style>%s</style>
+</head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
+<h1>%s</h1><p class="lead">%s</p>
+%s
+%s
+</body></html>""" % (
+        HREFLANG[lang], E(t["title"]),
+        E(t["desc"].format(np=npages, n=n_places, d=d)), url, alts, ld, CSS_BASE,
+        E(HOME[lang]), E(BRAND[lang]), E(ac["idx"]), E(t["h1"]),
+        E(t["lead"].format(np=npages, n=n_places, d=d)),
+        "".join(secs), bottom)
 
 
 def sitemap(urls, lastmod):
@@ -1422,8 +1848,15 @@ def main():
                                for cp in sorted(close_by_grp.get((params.get("c"), params.get("g")), []))]
                 hol_links = [(BASE[lang] + hp, "%s · %s" % (hol_name(lang, hq), len(hq["opens"])))
                              for hp, hq in sorted(hol_defs.items()) if hq["city"] == params.get("c")]
+                # The city's rain and night lists, so the four answers on the page
+                # can send a reader to the list that covers the day it turns.
+                near = {}
+                for kk, seg in (("rain", "rainy-day"), ("night", "night")):
+                    rp = "/near/%s/%s/" % (slug(params.get("c", "")), seg)
+                    if rp != path and rp in defs and defs[rp][0] == kk:
+                        near[kk] = (BASE[lang] + rp, len(defs[rp][2]))
                 html_out = page(lang, path, L, data, dict(kind=kind, params=params), sibs,
-                                closed=close_links, hol=hol_links)
+                                closed=close_links, hol=hol_links, near=near)
             per_lang[lang] += 1
             urls.append((BASE[lang] + path, [(HREFLANG[l], BASE[l] + path) for l in LANGS]
                          + [("x-default", BASE["en"] + path)]))
@@ -1457,7 +1890,26 @@ def main():
                 open(fp, "w", encoding="utf-8").write(html_out)
                 written.append(rel)
 
-    # prune pages this generator owns but no longer produces (an area that fell
+    # /near/ index per language: the page that gives every list above one inlink
+    # and gives a reader a way in by city, by category, by weather and by date.
+    for lang in LANGS:
+        fp = os.path.join(out_root, LANGDIR[lang], "near", "index.html")
+        rel = os.path.relpath(fp, out_root).replace(os.sep, "/")
+        produced.add(rel)
+        html_out = idx_page(lang, defs, hol_defs, len(defs) + len(hol_defs), lastmod,
+                            data["meta"].get("count", 0), data)
+        per_lang[lang] += 1
+        urls.append((BASE[lang] + "/near/", [(HREFLANG[l], BASE[l] + "/near/") for l in LANGS]
+                     + [("x-default", BASE["en"] + "/near/")]))
+        if a.dry_run:
+            written.append(rel)
+            continue
+        os.makedirs(os.path.dirname(fp), exist_ok=True)
+        old = open(fp, encoding="utf-8").read() if os.path.exists(fp) else None
+        if old != html_out:
+            open(fp, "w", encoding="utf-8").write(html_out)
+            written.append(rel)
+
     # under MIN_SPOTS, a group renamed) — only inside the near/ trees, never
     # anything else in the repo.
     if not a.dry_run:
