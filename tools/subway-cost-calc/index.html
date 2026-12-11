@@ -234,6 +234,16 @@ font-size:12px;color:var(--ink2);line-height:1.5}
 .nb5 table.nt td.num small{font-family:inherit;font-weight:600;color:#4a4238}
 .nb5 .cnt{display:block;font-style:normal;font-size:10.4px;font-weight:700;color:#7a6f60;margin-top:2px}
 .nb5 .src{font-size:10.6px;color:#9a9184;line-height:1.45;margin:6px 0 0}
+/* 2026-12-11 — the city's year-end late-night plan. It changes a number in the
+   owl-bus table below and moves the last bus on 87 routes, so it is read first,
+   and it is dated: on 11 December only the taxi stands are running. */
+.nb5nt{background:#fffaf0;border:1px solid #ecd6b2;border-left:5px solid #c98a2e;border-radius:12px;
+  padding:11px 13px 10px;margin:0 0 12px}
+.nb5nt p{margin:0 0 6px;font-size:12.4px;line-height:1.46;color:#5c5348}
+.nb5nt p:last-child{margin-bottom:0}
+.nb5nt .nn-k{font-size:10.4px;letter-spacing:.12em;text-transform:uppercase;color:#9a6a1e;
+  font-weight:800;margin:0 0 5px}
+.nb5nt .nn-s{font-size:10.3px;color:#9a9184;line-height:1.4}
 </style>
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261211a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261211a">
@@ -432,6 +442,13 @@ font-size:12px;color:var(--ink2);line-height:1.5}
     <h2><span class="n">5</span><span data-i18n="nb5H">After midnight, and where the suitcase goes</span></h2>
     <p class="hint" data-i18n="nb5Lede" style="margin:0 0 10px;font-size:12.2px">The metro's last train leaves around midnight. Two things keep working after that, and one place each big case can go while you walk the city empty-handed.</p>
 
+    <div class="nb5nt">
+      <p class="nn-k" data-i18n="nb5NtK">Year-end late nights · 11–31 December</p>
+      <p data-i18n="nb5Nt1">From 17 December the last bus on 87 routes through 11 hubs — Hongdae, Gangnam Station, Jongno 2-ga, Yeongdeungpo, Sinchon, Yeoksam, Yeouido, Konkuk University Station, Seoul Station, Myeongdong, Guro Station — runs to 01:00, except on Sundays and public holidays. Owl buses go from 140 to 168 a night, Tuesday to Saturday, the extra ones in the 01:00–02:00 hour.</p>
+      <p data-i18n="nb5Nt2">Tonight, 11 December, only the taxi part is running: temporary stands at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00, again on 17, 18 and 24 December, with 1,000 more taxis in the city. Pay the meter — the city is fining overcharging and refusals until 26 December.</p>
+      <p class="nn-s" data-i18n="nb5NtS">Seoul Metropolitan Government, 10 December 2026 · bus and taxi arrival times on TOPIS</p>
+    </div>
+
     <p class="subh" data-i18n="nb5SubA">Night buses, 00:00–05:00</p>
     <p data-i18n="nb5A1" style="margin:0 0 8px;font-size:12.4px;line-height:1.45;color:#5c5348">Seoul keeps 14 owl buses (an N in front of the number) running 23:00–06:00 across the city, roughly every 10–40 minutes, at ₩2,500 with a transit card. Incheon Airport's own night coaches leave for the city centre between 23:40 and 04:50, seat reserved.</p>
     <table class="nt">
@@ -557,6 +574,10 @@ paySrc:"Sources: T-money's EMV agreement with Visa, Mastercard, UnionPay, JCB an
 nb5Banks:"banks",nb5Large:"large",
 nb5H:"After midnight, and where the suitcase goes",
 nb5Lede:"The metro's last train leaves around midnight. Two things keep working after that, and one place each big case can go while you walk the city empty-handed.",
+nb5NtK:"Year-end late nights · 11–31 December",
+nb5Nt1:"From 17 December the last bus on 87 routes through 11 hubs — Hongdae, Gangnam Station, Jongno 2-ga, Yeongdeungpo, Sinchon, Yeoksam, Yeouido, Konkuk University Station, Seoul Station, Myeongdong, Guro Station — runs to 01:00, except on Sundays and public holidays. Owl buses go from 140 to 168 a night, Tuesday to Saturday, the extra ones in the 01:00–02:00 hour.",
+nb5Nt2:"Tonight, 11 December, only the taxi part is running: temporary stands at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00, again on 17, 18 and 24 December, with 1,000 more taxis in the city. Pay the meter — the city is fining overcharging and refusals until 26 December.",
+nb5NtS:"Seoul Metropolitan Government, 10 December 2026 · bus and taxi arrivals on TOPIS",
 nb5SubA:"Night buses, 00:00–05:00",
 nb5A1:"Seoul keeps 14 owl buses (an N in front of the number) running 23:00–06:00 across the city, roughly every 10–40 minutes, at ₩2,500 with a transit card. Incheon Airport's own night coaches leave for the city centre between 23:40 and 04:50, seat reserved.",
 nb5A1b:"Times are departures from the terminus, so your stop comes later. Search the route number in Naver Map or Kakao Map for the next one at your stop; the other nine routes run the same night window.",
@@ -669,6 +690,10 @@ paySrc:"Fuentes: acuerdo EMV de T-money con Visa, Mastercard, UnionPay, JCB y Ha
 nb5Banks:"puntos",nb5Large:"grandes",
 nb5H:"Después de medianoche, y dónde duerme la maleta",
 nb5Lede:"El último metro sale cerca de la medianoche. Después siguen dos cosas funcionando, y hay un sitio donde dejar la maleta grande para caminar la ciudad con las manos libres.",
+nb5NtK:"Noches de fin de año · 11–31 de diciembre",
+nb5Nt1:"Desde el 17 de diciembre el último bus de 87 rutas que pasan por 11 puntos — Hongdae, estación de Gangnam, Jongno 2-ga, Yeongdeungpo, Sinchon, Yeoksam, Yeouido, estación de Konkuk, estación de Seúl, Myeongdong y estación de Guro — sale a la 01:00, salvo domingos y festivos. Los autobuses búho pasan de 140 a 168 por noche, de martes a sábado, los extra entre la 01:00 y las 02:00.",
+nb5Nt2:"Hoy, 11 de diciembre, solo funciona la parte de taxis: paradas temporales en Seúl, Yongsan, Gangnam y Suseo, 23:30–01:00, y otra vez los días 17, 18 y 24 de diciembre, con 1.000 taxis más en la ciudad. Pague el taxímetro: la ciudad multa el cobro abusivo y las negativas hasta el 26 de diciembre.",
+nb5NtS:"Ayuntamiento de Seúl, 10 de diciembre de 2026 · llegadas de bus y taxi en TOPIS",
 nb5SubA:"Buses nocturnos, 00:00–05:00",
 nb5A1:"Seúl mantiene 14 buses búho (una N delante del número) que recorren la ciudad de 23:00 a 06:00, cada 10–40 minutos, por ₩2,500 con tarjeta de transporte. Los autocares nocturnos del aeropuerto de Incheon salen hacia el centro entre las 23:40 y las 04:50, con asiento reservado.",
 nb5A1b:"Las horas son salidas desde la cabecera, así que tu parada llega más tarde. Busca el número de línea en Naver Map o Kakao Map para ver el próximo bus en tu parada; las otras nueve líneas funcionan en la misma franja nocturna.",
@@ -781,6 +806,10 @@ paySrc:"出典：T-moneyとVisa・Mastercard・UnionPay・JCB・ハナカード�
 nb5Banks:"か所",nb5Large:"大型",
 nb5H:"深夜0時以降と、スーツケースの置き場所",
 nb5Lede:"地下鉄の終電は0時前後に出ます。そのあとも動いているものが二つ、そして大きな荷物を預けて手ぶらで歩ける場所が一つ。",
+nb5NtK:"年末の深夜運行 · 12月11日〜31日",
+nb5Nt1:"12月17日から、11か所（弘大入口・江南駅・鍾路2街・永登浦・新村・駅三・汝矣島・建大入口・ソウル駅・明洞・九老駅）を通る87路線の最終バスが01:00まで延長されます（日曜・祝日を除く）。夜猫バスは12/17から1晩140台が168台に増え、増えた分は01:00〜02:00台に走ります（火〜土）。",
+nb5Nt2:"今日12月11日はタクシーだけ先行します。ソウル駅・龍山駅・江南駅・水西駅に23:30〜01:00の臨時乗り場（12/17・18・24も）、市はタクシー1,000台を追加。料金はメーターどおりに。メーター以上の請求や乗車拒否は12/26まで取り締まり中です。",
+nb5NtS:"ソウル特別市 2026年12月10日発表 · バス・タクシーの到着はTOPISで",
 nb5SubA:"深夜バス（0:00〜5:00）",
 nb5A1:"ソウルには「N」がつく深夜バス（フクロウバス）が14路線あり、23:00〜6:00に市内を走ります。10〜40分間隔、交通カードで₩2,500。仁川空港発の深夜リムジンは23:40〜4:50に都心へ出て、座席は予約制です。",
 nb5A1b:"時刻は起点の出発時刻なので、途中の停留所はもっと遅くなります。自分の停留所の次発はNaverマップかKakaoマップで路線番号を検索してください。残り9路線も同じ夜間帯に走っています。",
@@ -891,6 +920,10 @@ paySrc:"出處：T-money 與 Visa、Mastercard、UnionPay、JCB、hana卡的 EMV
 nb5Banks:"處",nb5Large:"大格",
 nb5H:"凌晨 0 時之後，行李放哪裡",
 nb5Lede:"地鐵末班車約在午夜開出。之後還有兩種車在跑，還有一個地方能讓大行李睡一覺，讓你空手逛城市。",
+nb5NtK:"歲末深夜運輸 · 12/11–31",
+nb5Nt1:"12/17 起，行經 11 個據點（弘大入口、江南站、鍾路2街、永登浦、新村、驛三、汝矣島、建大入口、首爾站、明洞、九老站）的 87 條路線末班公車延到 01:00（週日、公休日除外）。貓頭鷹公車每晚由 140 輛增為 168 輛，多出的班次跑 01:00–02:00（週二–六）。",
+nb5Nt2:"今天 12/11 只有計程車先上路：首爾站、龍山站、江南站、水西站 23:30–01:00 臨時站（12/17、18、24 也比照），全市增 1,000 輛計程車。請照錶付費 — 超收與拒載取締到 12/26。",
+nb5NtS:"首爾市政府 2026 年 12 月 10 日發布 · 公車與計程車到站資訊見 TOPIS",
 nb5SubA:"深夜巴士（00:00–05:00）",
 nb5A1:"首爾有 14 條「N」字頭的深夜巴士（貓頭鷹巴士），23:00–06:00 跑遍市區，約每 10–40 分鐘一班，交通卡 ₩2,500。仁川機場的深夜巴士在 23:40–04:50 開往市中心，座位需預訂。",
 nb5A1b:"時刻是起點站發車，中途站會更晚。查自己那一站的下一班，請在地圖 App（Naver Map、Kakao Map）搜尋路線號碼；另外九條路線也在同一夜間時段行駛。",
@@ -1001,6 +1034,10 @@ paySrc:"出处：T-money 与 Visa、Mastercard、UnionPay、JCB、hana卡的 EMV
 nb5Banks:"处",nb5Large:"大格",
 nb5H:"凌晨 0 点之后，行李放哪里",
 nb5Lede:"地铁末班车约在午夜开出。之后还有两种车在跑，还有一个地方能让大行李存一觉，让你空手逛城市。",
+nb5NtK:"岁末深夜运输 · 12/11–31",
+nb5Nt1:"12/17 起，经过 11 个据点（弘大入口、江南站、钟路2街、永登浦、新村、驿三、汝矣岛、建大入口、首尔站、明洞、九老站）的 87 条线路末班公交延到 01:00（周日、公休日除外）。夜猫子公交每晚由 140 辆增为 168 辆，多出的班次跑 01:00–02:00（周二–六）。",
+nb5Nt2:"今天 12/11 只有出租车先上路：首尔站、龙山站、江南站、水西站 23:30–01:00 临时点（12/17、18、24 同样），全市增 1,000 辆出租车。请按表付费 — 超收与拒载查处到 12/26。",
+nb5NtS:"首尔市政府 2026 年 12 月 10 日发布 · 公交与出租车到站信息见 TOPIS",
 nb5SubA:"深夜巴士（00:00–05:00）",
 nb5A1:"首尔有 14 条「N」字头深夜巴士（猫头鹰巴士），23:00–06:00 跑遍市区，约每 10–40 分钟一班，交通卡 ₩2,500。仁川机场的深夜巴士在 23:40–04:50 开往市中心，座位需预订。",
 nb5A1b:"时刻是起点站发车，中途站会更晚。查自己那一站的下一班，请在地图 App（Naver Map、Kakao Map）搜索线路号；另外九条线路也在同一夜间时段运行。",

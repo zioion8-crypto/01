@@ -22,7 +22,7 @@
     "note": "Street-level anchors with no single operator: re-checked from public listings and recent visits. Both carry today's date because they were checked again on 2026-12-06 (10:35 KST)."
    }
   },
-  "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack.",
+  "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack. A festival a place hosts uses kind 'event': the card says the festival is on and the reader gets the dates, not a closure warning (Seoul Light Gwanghwamun, spot 59, from 2026-12-11).",
   "freePreview": {
    "rule": "One representative per grp with two or more spots, plus the Incheon Airport gateway, plus the seven stops of the Seoul day-1 route (2026-12-07 stage 4): 22 free, 87 locked.",
    "checked": "2026-12-11",
@@ -1433,7 +1433,19 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 钟路区 世宗大路 172",
-   "addrZh": "首爾 鍾路區 世宗大路 172"
+   "addrZh": "首爾 鍾路區 世宗大路 172",
+   "notice": {
+    "kind": "event",
+    "from": "2026-12-11",
+    "to": "2027-01-10",
+    "asOf": "2026-12-11",
+    "en": "Seoul Light Gwanghwamun and the Gwanghwamun Market are on here every night to 10 January: lights 18:00-23:00, free; the media facade on the gate every 30 minutes from 18:00, the last show at 22:30, and only to 3 January; the market on the south side to 22:00, 22:30 on Friday and Saturday. Evenings are crowded and the square stays open.",
+    "ja": "ソウルライト光化門と光化門マーケットが1月10日まで毎晩開催。点灯18:00〜23:00・無料、光化門のメディアファサードは18:00から30分ごと（最終22:30、1/3まで）、南側のマーケットは22:00まで（金・土は22:30）。夜は混みますが広場は開放されています。",
+    "zh": "首爾光化門燈光節與光化門市集每晚舉行至 1 月 10 日：點燈 18:00–23:00、免費；光化門媒體立面每 30 分鐘一場、最後 22:30（僅到 1/3）；南側市集到 22:00（週五、六 22:30）。晚上人潮多，廣場照常開放。",
+    "cn": "首尔光化门灯光节与光化门市集每晚举行至 1 月 10 日：亮灯 18:00–23:00、免费；光化门媒体立面每 30 分钟一场、最后 22:30（仅到 1/3）；南侧市集到 22:00（周五、六 22:30）。晚上人潮多，广场照常开放。",
+    "es": "Seoul Light Gwanghwamun y el mercado de Gwanghwamun se celebran aquí cada noche hasta el 10 de enero: luces de 18:00 a 23:00, gratis; la fachada de la puerta cada 30 minutos desde las 18:00, último pase a las 22:30 y solo hasta el 3 de enero; el mercado en el lado sur hasta las 22:00, 22:30 viernes y sábado. Las noches se llenan y la plaza sigue abierta.",
+    "kr": "서울라이트 광화문·광화문마켓 1/10까지 매일 저녁 개최: 점등 18:00~23:00 무료, 광화문 미디어파사드 18:00부터 30분 간격(마지막 22:30, 1/3까지), 남측 마켓 22:00(금·토 22:30)까지. 저녁은 혼잡하나 광장은 개방."
+   }
   },
   {
    "no": 60,

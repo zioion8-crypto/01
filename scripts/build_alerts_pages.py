@@ -3,23 +3,28 @@
 """Build the issue-timeline alert pages: /en/alerts/, /ja/alerts/, /tw/alerts/,
 /cn/alerts/ and /es/alerts/ — plus the /alerts/ entry redirect and /alerts/feed.xml.
 
-Why this page exists: on 9 December 2026 a KORAIL strike was announced for
-09:00 on 10 December. It was suspended that night at 23:55 with a tentative
-agreement, so the page's job today is the three answers a visitor needs — is it
-still happening, does my train run, and what is left to watch (the members'
-vote). Every line is dated, and anything that belongs to a strike day that did
-not happen is labelled as such.
+Why this page exists: it is the one page a visitor opens to know what is
+different about Korea today. On 9–10 December that was a KORAIL strike, which
+was called off at 23:55 on 9 December. On 11 December it is two dated things
+that start that evening: Seoul Light Gwanghwamun opens on Gwanghwamun Square and
+runs every night to 10 January (free, 18:00–23:00), and the city's year-end
+late-night plan begins, with temporary taxi stands at four stations, 87 bus
+routes whose last bus moves to 01:00 from 17 December, and 28 more owl buses.
+The strike keeps one row in the status box and one question in the FAQ, because
+a reader who comes for it still needs the answer.
 
 The one editorial rule: this is a crisis page, so it carries NO affiliate link,
 button or script — no Klook, KKday, Airalo, no Travelpayouts. It links only the
 free tools and the verified place map.
 
-Re-stamped at 07:00 KST on 11 December: 10 December, the day the strike was set
-for, ran to KORAIL's normal timetable (Money Today 15:57 on 10 December, YTN
-03:52), and the timetable is normal again today. The only open item is the
-members' vote: the union plans it about a week after the 9 December deal, with
-the date not yet fixed. A page that says "today" must say which day it was
-checked, so every date-bound line carries one.
+Re-stamped at 09:30 KST on 11 December against the city's own two releases of
+10 December (16:44 and 16:08) and the festival's programme page. Note the one
+disagreement between the sources: the city release and the festival programme
+page both give 18:00–23:00 for the lights, while the English winter-festival
+summary page still shows 17:30–21:30 — the two primary sources win, and the
+media-facade times (every 30 minutes from 18:00, last at 22:30) fit 18:00–23:00
+and not the summary. A page that says "today" must say which day it was checked,
+so every date-bound line carries one.
 
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
@@ -38,10 +43,13 @@ ROOT = os.path.abspath(os.path.join(HERE, '..'))
 BASE = 'https://koreatravelbible.com'
 CN_HOST = 'https://cn.koreatravelbible.com'
 STAMP_DATE = '2026-12-11'   # the check on the page, the sitemap lastmod, dateModified
-PUB_DATE = '2026-12-10'     # the day the issue page was first published
-STAMP_TIME = '07:00'
+# The URL first carried an alert on 10 December, when it was the rail-strike page.
+# The subject changed on 11 December but the URL did not, so datePublished keeps the
+# day the page appeared and dateModified moves with the stamp.
+PUB_DATE = '2026-12-10'
+STAMP_TIME = '09:30'
 NEXT_CHECK = '11 Dec 18:00 KST'
-RSS_DATE = 'Fri, 11 Dec 2026 07:00:00 +0900'
+RSS_DATE = 'Fri, 11 Dec 2026 09:30:00 +0900'
 
 WX_ATTR = ('Forecast: Apple Weather — '
            '<a href="https://developer.apple.com/weatherkit/data-source-attribution/" '
@@ -66,6 +74,10 @@ def L(lang, kind):
         return {'en': '/near/seoul/rainy-day/', 'ja': '/ja/near/seoul/rainy-day/',
                 'tw': '/tw/near/seoul/rainy-day/', 'cn': '/cn/near/seoul/rainy-day/',
                 'es': '/es/near/seoul/rainy-day/'}[lang]
+    if kind == 'night':
+        return {'en': '/near/seoul/night/', 'ja': '/ja/near/seoul/night/',
+                'tw': '/tw/near/seoul/night/', 'cn': '/cn/near/seoul/night/',
+                'es': '/es/near/seoul/night/'}[lang]
     if kind == 'nearby':
         return {'en': '/hub/nearby/', 'ja': '/hub/nearby/ja/', 'tw': '/hub/nearby/tw/',
                 'cn': '/hub/nearby/cn/', 'es': '/hub/nearby/es/'}[lang]
@@ -83,894 +95,936 @@ HREFLANG = [
     ('x-default', BASE + '/en/alerts/'),
 ]
 
+# Two city releases on 10 December and the festival's own programme page: the
+# late-night plan and the light festival are both 서울시 announcements, so the city's
+# own media hub is the primary source and the festival site settles the hours.
 SRC = {
-    'yonhap': 'https://www.yna.co.kr/view/AKR20261208148351063',
-    'newsis': 'https://www.newsis.com/view/NISX20261208_0003900535',
-    'mt': 'https://www.mt.co.kr/estate/2026/12/09/2026120819390429381',
-    'mt_vote': 'https://www.mt.co.kr/estate/2026/12/10/2026121015434645803',
-    'seoulpn': 'https://go.seoul.co.kr/news/newsView.php?id=20261209019006',
-    'yonhap_seoul': 'https://www.yna.co.kr/view/AKR20261209068600004',
-    'fnnews': 'https://www.fnnews.com/news/202612091029575434',
-    'khan': 'https://www.khan.co.kr/article/202612092107001',
-    'ytn': 'https://www.ytn.co.kr/_ln/0102_202612092143558018',
-    'yonhap_deal': 'https://www.yna.co.kr/view/AKR20261210000251063',
-    'chosun': 'https://www.chosun.com/national/transport-environment/2026/12/10/TEMVY4NASVCMLE2PEU4GXKEVQU/',
-    'ytn_morning': 'https://www.ytn.co.kr/_ln/0102_202612100352189169',
+    'seoul_light': 'https://mediahub.seoul.go.kr/archives/2020319',
+    'seoul_night': 'https://mediahub.seoul.go.kr/archives/2020321',
+    'festival': 'https://english.seoul.go.kr/2026-seoul-winter-festival/',
+    'festival_prog': 'https://winterfestival.co.kr/en/program-festivals',
 }
 
 # ------------------------------------------------------------------- the copy
 # Each page is written in its own language. No Korean text on a non-Korean page
-# (the build fails on Hangul), which is why station and company names are given
-# in the language of the page only.
+# (the build fails on Hangul), which is why place and line names are given in the
+# language of the page only.
+#
+# Re-stamped at 09:30 KST on 11 December 2026 for a different day: the rail strike
+# is off and stays off, and what changes a trip today is the light festival that
+# opens at 18:00 on Gwanghwamun Square and the city's year-end late-night plan,
+# which starts tonight with taxi stands at four stations. The strike keeps one row
+# in the status box and one question in the FAQ so a reader who came for it is not
+# left without an answer.
 PAGES = {}
 
 PAGES['en'] = {
     'path': 'en/alerts/index.html', 'lang_attr': 'en', 'locale': 'en_US',
-    'title': 'Korea rail strike 10 Dec: called off, trains running normally',
-    'desc': ('The 10 Dec KORAIL strike was called off by a tentative deal late on 9 Dec. '
-             'KTX, SRT, conventional trains and Seoul Metro ran normally, and still do.'),
+    'title': 'Seoul: Gwanghwamun lights open tonight, free',
+    'desc': ('Seoul Light Gwanghwamun and the Gwanghwamun Market open tonight, free, '
+             '18:00-23:00 to 10 Jan. Late-night buses, owl buses and taxi stands to year-end.'),
     'kicker': 'Korea Travel Bible · travel alerts',
-    'h1': 'Korea rail strike on 10 December: called off, trains run normally',
-    'sub': ('Checked Friday 11 December 2026, 07:00 KST. The strike is off and the timetable is '
-            'normal: KORAIL and the union reached a tentative agreement at 23:55 on 9 December, '
-            '10 December, the day the strike was set for, ran with every train on time, and no '
-            'notice is in effect for 11 December either. One step is left — the members\' vote, '
-            'which the union plans about a week after the deal.'),
-    'badge': 'STRIKE CALLED OFF — NORMAL SERVICE',
+    'h1': 'Seoul, 11 December: the Gwanghwamun lights open tonight',
+    'sub': ('Checked Friday 11 December 2026, 09:30 KST. Two things change for a trip to '
+            'Seoul today. Seoul Light Gwanghwamun opens at 18:00 on Gwanghwamun Square and '
+            'runs every night to 10 January, free and with no ticket; the Gwanghwamun Market '
+            'fills the south side of the square until 22:30 tonight. And the city\'s year-end '
+            'late-night plan starts tonight too: taxi stands at four stations from 23:30, the '
+            'last bus to 01:00 on 87 routes from 17 December, and 28 more owl buses. The rail '
+            'strike stays off.'),
+    'badge': 'OPEN TONIGHT — FREE ENTRY',
     'calm': True,
-    'status_b': ('KORAIL and the rail union reached a tentative agreement at 23:55 on 9 December, '
-                 'nine hours after the final round of talks began, and the union suspended the '
-                 'general strike that would have started at 09:00 on 10 December. Every train ran '
-                 'to the normal timetable that day — KTX, SRT, conventional trains and the '
-                 'metropolitan lines KORAIL operates — and it stays normal. One step is left: the '
-                 'deal becomes final when union members vote for it, a vote the union plans for '
-                 'about a week after the agreement.'),
+    'status_b': ('The fifth Seoul Light Gwanghwamun opens at 18:00 tonight on Gwanghwamun gate '
+                 'and the north side of the square: six media-facade works made for the gate '
+                 'itself, light sculptures across the square, and a Christmas market village on '
+                 'the south side. Nothing needs a ticket or a booking, and the lights run every '
+                 'night to 10 January. Getting home changed with it — the city\'s year-end plan '
+                 'puts taxi stands at four stations tonight, and from 17 December the last city '
+                 'bus runs to 01:00 on 87 routes.'),
     'status_rows': [
-        ('Strike', 'suspended — the 09:00 start on 10 December was called off'),
-        ('Agreement', 'tentative deal at 23:55 on 9 Dec, after talks that began at 15:00'),
-        ('What was agreed', 'safety staffing, promotion rules, the two-to-a-room rule withdrawn, '
-                            'crew rooms'),
-        ('Trains, 10 and 11 Dec', 'normal timetable on every line, both days: KTX, SRT, '
-                                  'conventional, Seoul metro'),
-        ('Still ahead', 'a vote of union members, planned about a week after the deal; the date is '
-                        'not fixed yet'),
-        ('If they reject it', 'the union can call the strike again, and this page is rewritten the '
-                              'day it does'),
+        ('Lights', '11 Dec – 10 Jan, every night 18:00–23:00, free'),
+        ('Media facade', 'on the gate, every 30 min from 18:00, 10 shows, last 22:30 — to 3 Jan only'),
+        ('Market', 'south side of the square, to 22:00 (Fri–Sat 22:30), to 10 Jan'),
+        ('Tonight, free', 'no ticket, no booking, no app — the square is open to anyone'),
+        ('Taxi tonight', 'temporary stands 23:30–01:00 at Seoul Station, Yongsan, Gangnam, Suseo'),
+        ('Last bus', '01:00 on 87 routes from 17 Dec — not Sundays or public holidays'),
+        ('Trains', 'normal: the 10 Dec rail strike is still off, the union vote is pending'),
     ],
-    'tl_h': 'The two weeks that led here',
+    'tl_h': 'Tonight, hour by hour',
     'tl': [
-        ('26 Nov – 4 Dec', 'Work-to-rule by the same union: trains ran, but late. It ended on '
-                           '4 December and timetables have been normal since 5 December.'),
-        ('8 Dec, 13:00–15:00', "Fourth main negotiation at KORAIL's Seoul head office. It broke "
-                               'up after two hours: safety staffing and promotion rules are still apart.'),
-        ('9 Dec, 09:00', "The government's joint emergency transport headquarters opens, with the "
-                          'land ministry and both rail operators, for as long as the strike lasts.'),
-        ('9 Dec, 10:36', 'Seoul City publishes its fallback: 18 extra trains a day on lines 1, 3 '
-                          'and 4, five more train sets on standby, and room for about 36,000 '
-                          'more passengers a day.'),
-        ('9 Dec, 15:00', 'Working-level talks by job type begin. The union says promotion rules '
-                          'moved a little; safety staffing did not move at all.'),
-        ('9 Dec, 20:50', 'The fourth main negotiation resumes at KORAIL, a day after it broke off '
-                          '— the company asked for it, the union says.'),
-        ('9 Dec, 21:00', "The union's deadline arrives with no deal and no breakdown: both sides "
-                         'stay at the table.'),
-        ('9 Dec, 23:55', 'A tentative agreement: safety staffing, promotion rules, withdrawal of '
-                          'the two-to-a-room accommodation rule and better crew rooms. The union '
-                          'suspends the strike and cancels the launch rallies set for 10 December.'),
-        ('10 Dec, 04:10', 'This page is rewritten here: no strike, normal timetable, and one step '
-                          'left — the members\' vote.'),
-        ('10 Dec, 09:00', 'The hour the strike would have started. It did not: the trains ran '
-                          'normally.'),
-        ('10 Dec, 14:00', 'The launch rallies in Gwanghwamun, Busan and Daejeon were cancelled.'),
-        ('11 Dec, 06:30', 'A second morning with the notice off and no disruption announced. The '
-                          'members\' vote is still to come — about a week after the deal, the '
-                          'union says, with no date fixed yet.'),
+        ('17:13', 'Sunset. The market and the shop windows already light the square; the gate '
+                  'lights at 18:00.'),
+        ('17:30', 'The Gwanghwamun Market opens on the south side: the giant Christmas tree, '
+                  'crafts and food. On Friday and Saturday it runs to 22:30.'),
+        ('18:00', 'Seoul Light Gwanghwamun opens — the first media-facade show on the gate, and '
+                  'the light sculptures switch on.'),
+        ('18:00–22:30', 'A show every 30 minutes, ten a night, the last starting 22:30. The '
+                        'facade runs only to 3 January.'),
+        ('21:00–22:00', 'The City Hall sky observatory, 8th and 9th floor: free, no booking, open '
+                        'to 22:00 on Friday and Saturday, lift beside the robot cafe on the '
+                        'ground floor.'),
+        ('22:30', 'The last show starts and the market closes (Friday, Saturday).'),
+        ('23:00', 'Lights off. The metro is still running; last trains are around midnight.'),
+        ('23:30–01:00', 'Temporary taxi stands at Seoul Station, Yongsan, Gangnam and Suseo, with '
+                        'staff on the spot. Also on 17, 18 and 24 December.'),
+        ('00:00–02:00', 'Owl buses (N routes, Tuesday to Saturday) run all night; from 17 December '
+                        '28 more of them, in the 01:00–02:00 hour.'),
+        ('17–31 Dec', 'Last city bus to 01:00 on 87 routes through 11 hubs, Sundays and public '
+                      'holidays excepted.'),
     ],
-    'aff_h': 'What a strike day would have been',
-    'aff_lead': 'None of this applies: the strike was suspended before it began. These are '
-                "the operator's own strike-day figures, kept so the page is still right if the "
-                'members vote the deal down.',
+    'aff_h': 'What is on, and where',
+    'aff_lead': 'One festival, seven venues, 11 December to 31 January. These five are within a '
+                '20-minute walk of the square.',
     'aff': [
-        ('KTX and SRT', "fewer high-speed trains. KORAIL's plan for a strike day is 77.1% of "
-                        'KTX trains and 75.4% on the metro lines it runs, with Saemaeul at 59.1% '
-                        'and Mugunghwa at 62.5%; in the 2024 strike KTX ran at 66.8%.'),
-        ('Saemaeul, Mugunghwa, Nuri-ro, ITX-Maum', 'conventional trains run on a reduced timetable.'),
-        ('Lines 1, 3 and 4', 'these lines carry both Seoul Metro trains and KORAIL trains. The '
-                             'KORAIL sections — the outer part of Line 1 and the KORAIL stretch of '
-                             "Lines 3 and 4 — can lose trains, so a line can be half-normal while "
-                             "Seoul Metro's own service is untouched."),
-        ('Gyeongui–Jungang, Gyeongchun, Suin–Bundang, Gyeonggang', 'KORAIL-run suburban lines, '
-                                                                   'with fewer trains. In 2024 '
-                                                                   'Gyeongui–Jungang ran 90% at '
-                                                                   'rush hour and about 60% the '
-                                                                   'rest of the day.'),
-        ('Nationwide', 'fewer long-distance seats in the week before Christmas — the same days '
-                       'families travel.'),
+        ('Seoul Light Gwanghwamun', 'Gwanghwamun gate and the north side of the square, 11 Dec – '
+                                    '10 Jan, 18:00–23:00. Six media-facade works made for the '
+                                    'gate\'s own roof and doors by Korean and international '
+                                    'artists, plus a light sculpture exhibition. The theme is '
+                                    '"Yunseul, the surface of time" — light on water.'),
+        ('Gwanghwamun Market', 'The south side of the square and the Sejongno park strip, 11 Dec – '
+                               '10 Jan, 17:30–22:00, to 22:30 on Friday and Saturday. A Santa '
+                               'village round a giant Christmas tree: handmade crafts from small '
+                               'makers, seasonal food, photo zones.'),
+        ('City Hall sky observatory', '8th and 9th floor of City Hall, free and no booking: to '
+                                      '21:00 Monday–Thursday, to 22:00 Friday–Saturday, and open '
+                                      'on Sundays 10:00–21:00 until 9 February. The lights seen '
+                                      'from above.'),
+        ('Seoul Lantern Festival', 'Cheonggyecheon stream, 11 Dec – 31 Jan, 18:00–23:00, free. '
+                                   'Hanji paper lanterns and light sculptures along the water, a '
+                                   '10-minute walk east of the square.'),
+        ('Seoul Plaza ice rink', 'Seoul Plaza, 18 December to 9 February, ₩1,000 with skates and '
+                                 'helmet; 10:00–21:30 Sunday–Thursday, to 00:30 Friday–Saturday. '
+                                 'It opens a week after the lights.'),
     ],
-    'ok_h': 'What runs normally today',
+    'ok_h': 'Getting home after 23:00',
     'ok': [
-        ('AREX, the airport railroad', 'a different company (Airport Railroad Co.). Its own '
-                                        'dispute was settled on 13 November, so it was never part '
-                                        'of this one: express and all-stop trains run to Incheon '
-                                        'Airport as normal.'),
-        ('Seoul Metro lines 1–8', "Seoul Metro's 25 November strike was called off, and the lines "
-                                  'it runs are on their normal timetable today; the KORAIL trains '
-                                  'on lines 1, 3 and 4 are running too.'),
-        ('Line 9, Incheon lines 1 and 2', 'no strike at any point: normal service.'),
-        ('City buses and airport buses', 'normal service. Seoul had 344 routes ready to run their '
-                                         'rush-hour frequencies an hour longer for a strike day; '
-                                         'today they keep their usual timetable.'),
+        ('Taxi stands tonight', 'Seoul Station, Yongsan, Gangnam and Suseo stations, 23:30–01:00 on '
+                                '11, 17, 18 and 24 December. City and taxi staff keep the queue '
+                                'moving, and the stands run in rain or snow.'),
+        ('More taxis', 'The city adds 1,000 taxis for the year-end nights and lifts the Thursday '
+                       'and Friday hourly average between 22:00 and 02:00 from 23,200 in November '
+                       'to 24,200.'),
+        ('Last bus 01:00', '87 city bus routes through 11 hubs — Hongdae, Gangnam Station, Jongno '
+                           '2-ga, Yeongdeungpo, Sinchon, Yeoksam, Yeouido, Konkuk University '
+                           'Station, Seoul Station, Myeongdong and Guro Station — from 17 to 31 '
+                           'December. No extension on Sundays or public holidays.'),
+        ('Owl buses', '14 night routes go from 140 buses a night to 168 on 17 December, Tuesday to '
+                      'Saturday. The extra 28 run in the 01:00–02:00 hour, after the last normal '
+                      'bus.'),
+        ('Pay the meter', 'The city is cracking down on overcharging, refusals and roof lights '
+                          'switched off to pick passengers, 15:00–01:00 through 26 December in 17 '
+                          'spots across Myeongdong, Hongdae and Gangnam, Sundays excepted. Ask '
+                          'for the receipt; 120, the city call centre, takes a report in English.'),
     ],
-    'city_h': 'What Seoul had ready',
-    'city_lead': 'Announced by Seoul City at 10:36 on 9 December for a strike that did not '
-                 'happen. None of it is in use today.',
+    'city_h': 'Before you go tonight',
+    'city_lead': 'Four things worth knowing about the square itself.',
     'city': [
-        ('Lines 1, 3 and 4', '18 extra trains a day on the three lines KORAIL shares with Seoul '
-                             'Metro: 8 on line 1 between Seoul Station and Cheongnyangni, 6 on '
-                             'line 3 between Gupabal and Ogeum, 4 on line 4 between Bulamsan '
-                             '(Danggogae until 2024) and Sadang. Five more train sets stand ready, '
-                             'and the city counts about 36,000 extra riders a day.'),
-        ('City buses', '344 routes run their rush-hour frequencies an hour longer: 06:00–09:00 '
-                       'in the morning (from 07:00) and 17:00–20:00 in the evening (from 19:00).'),
-        ('Live information', 'Bus-stop signs, road signs and the city traffic site '
-                             'topis.seoul.go.kr show the real-time position.'),
-        ('Normal either way', "Seoul Metro's own sections, Line 9, the Sillim Line and the "
-                              'Ui-Sinseol Line run as usual.'),
+        ('It is free', 'No ticket and no booking for the lights or the market. The ice rink is the '
+                       'only thing that costs money, ₩1,000 from 18 December.'),
+        ('How to get there', 'Gwanghwamun Station (line 5): exit 9 comes up at the square and exit 7 '
+                             'at its south end, and the Haechi Madang passage runs under the road, '
+                             'which matters on a cold night. Gwanghwamun (line 3) and City Hall '
+                             '(lines 1 and 2) are one stop away. The 109 verified places around it '
+                             'are on one map.'),
+        ('How busy', 'Opening night and weekend evenings are the busiest; weeknights after 20:00 '
+                     'are calmer. Seoul publishes live crowd levels for Gwanghwamun and '
+                     'Deoksugung on its data portal.'),
+        ('What to wear', '3–6 °C through the evening, dry, partly cloudy. The square is open sky '
+                         'and the wind comes down Sejong-daero: a warm layer, gloves, and shoes '
+                         'for standing.'),
     ],
-    'wx_h': '10 December was wet; 11 December is drier',
-    'wx_b': '10 December in Seoul was drizzle almost all day, 3–6 °C, a 96% chance of '
-            'precipitation. 11 December is drier but not dry: partly cloudy, 3–8 °C, with a small '
-            'chance of light drizzle. With every train on its normal timetable, the weather is the '
-            'only thing left to plan around: one line, or somewhere indoors.',
+    'wx_h': 'Tonight in Seoul: dry, 3–6 °C',
+    'wx_b': 'No rain tonight: partly cloudy from 18:00 to 23:00, 6 °C at the first show and 3 °C by '
+            '23:00, no precipitation in the forecast. Saturday is colder and clearer, −2 to 5 °C. '
+            'Sunset is 17:13, so the first show already plays against a dark sky.',
     'act_h': 'Three cases — how they stand now',
     'act': [
-        ('Flying out of Incheon on 11–13 Dec', 'go as planned: AREX and the airport buses run, and '
-                                              'so do the KORAIL trains to Seoul Station. Leave '
-                                              'the usual margin for the weather.'),
-        ('A KTX or SRT ticket on 11 Dec or later', 'travel as booked. There is no reduced '
-                                                   'timetable and no cancellation question: '
-                                                   'KORAIL ran its normal schedule on 10 December '
-                                                   'and is running it now. Check the train number '
-                                                   'the evening before, as you always would.'),
-        ('In Seoul on 11–13 Dec', 'every line and every bus runs normally, and the 14:00 rally at '
-                                  'Gwanghwamun was cancelled, so there is no square to avoid. The '
-                                  'weather plan still applies.'),
+        ('In Seoul tonight', 'Go at 18:00 for the first facade show, or after 20:00 on a weeknight '
+                             'for fewer people. Take line 5 to Gwanghwamun; past 23:00, walk to '
+                             'the taxi stand at Seoul Station or take an owl bus.'),
+        ('A KTX, SRT or flight on 11–13 Dec', 'Nothing here affects it. Trains and AREX run their '
+                                              'normal timetable: the 10 December rail strike was '
+                                              'called off and only the union vote is left.'),
+        ('A late night out, 17–31 Dec', 'The last bus runs to 01:00 on 87 routes, Sundays and '
+                                        'holidays excepted, and 168 owl buses run Tuesday to '
+                                        'Saturday, so a 01:00 finish is workable. The taxi stands '
+                                        'cover four nights only.'),
     ],
-    'free_h': 'Free ways around it',
+    'free_h': 'Free ways to plan the night',
     'free_lead': 'No account, no payment, nothing to install.',
     'free': [
-        ("Build today's route, stop by stop", L('en', 'dayroute')),
-        ('The whole subway and airport rail map', L('en', 'transit')),
+        ("Tonight's route, stop by stop", L('en', 'dayroute')),
+        ('The subway map with fares', L('en', 'transit')),
         ('Airport to your hotel: time and fare', L('en', 'calc')),
-        ('23 places in Seoul that work in the rain', L('en', 'rain')),
+        ('Where Seoul stays open at night', L('en', 'night')),
         ('What is open near you now — 109 verified places', L('en', 'nearby')),
     ],
     'chk_h': 'Check it yourself',
     'chk': [
-        ('KORAIL', 'https://www.letskorail.com',
-         'train-by-train cancellations and the reduced timetable, plus the KORAIL Talk app.'),
-        ('Airport Railroad (AREX)', 'https://www.arex.or.kr', 'airport train notices.'),
-        ('Seoul Metro', 'https://www.seoulmetro.co.kr', 'line-by-line service notices.'),
-        ('Ministry of Land, Infrastructure and Transport', 'https://www.molit.go.kr',
-         "the government's emergency transport measures."),
+        ('Seoul Winter Festival', 'https://winterfestival.co.kr/en/',
+         "the official programme and each venue's hours."),
+        ('Seoul Light Gwanghwamun', 'https://www.seoullightgwanghwamun.com/en',
+         "the festival's own site: the works and the show times."),
+        ('Live crowd levels', 'https://data.seoul.go.kr/SeoulRtd/map',
+         "Seoul's real-time crowd map for Gwanghwamun and Deoksugung."),
+        ('TOPIS', 'https://topis.seoul.go.kr/',
+         'bus arrivals, owl-bus routes and traffic, from the city traffic centre.'),
+        ('Seoul city, in English', 'https://english.seoul.go.kr/',
+         'the city\'s own announcements; call centre 120 answers in English, tourist line 1330 '
+         'runs 24 hours.'),
     ],
     'faq_h': 'Questions we get',
     'faq': [
-        ('Is there a strike today?', 'No. The strike due to start at 09:00 on 10 December was '
-                                     'suspended after a tentative agreement at 23:55 on 9 '
-                                     'December, and every train runs to its normal timetable '
-                                     'today.'),
-        ('Is it over for good?', 'Not yet. Union members still vote on the tentative agreement — '
-                               'about a week after the deal, the union says, with no date fixed '
-                               'yet. If they reject it the union can call the strike again, and '
-                               'KORAIL would publish a reduced timetable first; this page is '
-                               'rewritten the day that happens.'),
-        ('Will the airport train run?', 'Yes. AREX is run by a separate company and was never part '
-                                        'of this dispute.'),
-        ('My KTX is on 11 or 12 December. Does it run?', 'Yes, at its normal time. No train was '
-                                                        'cancelled over this dispute — 10 '
-                                                        'December ran normally too — so there is '
-                                                        'nothing to rebook or refund.'),
-        ('Do the city buses change?', 'No. Seoul and Busan city buses and the airport '
-                                       'limousine buses run their normal timetable today; the '
-                                       '344-route rush-hour extension the city had ready was for '
-                                       'a strike day.'),
-        ('What was agreed?', 'The union says the deal covers safety staffing, changes to the '
-                             'promotion system, withdrawal of the two-to-a-room accommodation '
-                             'rule, and improvements to crew rooms and lodging.'),
-        ('Does this change a trip later in December?', 'Not for now: the notice is off and the '
-                                                     'timetable is normal. A rejection in the '
-                                                     'members\' vote could bring a new notice, '
-                                                     'which this page would carry.'),
+        ('Do I need a ticket for the lights?', 'No. Seoul Light Gwanghwamun and the Gwanghwamun '
+                                               'Market are free and need no booking — you walk '
+                                               'onto the square. Only the ice rink at Seoul Plaza '
+                                               'charges, ₩1,000, and that one takes reservations.'),
+        ('What time should I go?', '18:00 for the first facade show, when the gate lights up. '
+                                   'Weeknights after 20:00 are the quietest; Friday and Saturday '
+                                   'evenings are the busiest and the market stays open to 22:30.'),
+        ('Is the media facade on every night?', 'Every night from 18:00, every 30 minutes, ten '
+                                                'shows with the last starting 22:30 — but only to '
+                                                '3 January. From 4 to 10 January the light '
+                                                'sculptures and the market carry on without it.'),
+        ('How do I get home after the lights?', 'The metro runs to about midnight. After that, a '
+                                                'taxi from the temporary stand — 23:30–01:00 on 11, '
+                                                '17, 18 and 24 December at Seoul Station, Yongsan, '
+                                                'Gangnam and Suseo — or an owl bus, Tuesday to '
+                                                'Saturday.'),
+        ('Are the buses really running to 01:00?', 'From 17 to 31 December, yes: on the 87 routes '
+                                                   'that pass 11 hubs, the last bus reaches the '
+                                                   'hub stop by 01:00. Not on Sundays or public '
+                                                   'holidays — and the extension starts on the '
+                                                   '17th, not tonight.'),
+        ('Can I pay the taxi with a card?', 'Almost every Seoul taxi takes a card and the meter is '
+                                            'the price. A flat fare, or more than the meter, is '
+                                            'what the city is fining through 26 December: note '
+                                            'the plate and call 120.'),
+        ('Is the rail strike still on?', 'No. The strike set for 10 December was called off at '
+                                         '23:55 on 9 December and every train has run to its '
+                                         'normal timetable since. Union members still vote on the '
+                                         'deal, so a new notice is possible; this page would '
+                                         'carry it.'),
+        ('What if it rains or snows?', 'The lights stay on, and the city runs the taxi stands in '
+                                       'rain and snow too. The market is outdoors; the arcades '
+                                       'along Cheonggyecheon and the City Hall observatory are '
+                                       'the dry options.'),
     ],
     'src_h': 'Where this comes from',
     'src': [
-        ('8 Dec, 17:06', 'Yonhap', SRC['yonhap'],
-         'the fourth negotiation broke up; the union sets 21:00 on 9 December'),
-        ('8 Dec, 15:47', 'Newsis', SRC['newsis'], "the same, in the union's wording"),
-        ('9 Dec, 03:00', 'Money Today', SRC['mt'],
-         "the ministry's 9 December meeting, the 75% target and 2024's 66.8%"),
-        ('9 Dec, 00:57', 'Seoul Shinmun', SRC['seoulpn'],
-         'Gyeonggi and Incheon buses and trams; which sections KORAIL runs'),
-        ('9 Dec, 10:36', 'Yonhap', SRC['yonhap_seoul'],
-         "Seoul City's emergency transport plan: 18 extra trains, 344 bus routes, about "
-         '36,000 more passengers a day'),
-        ('9 Dec, 10:29', 'Financial News (Yonhap)', SRC['fnnews'],
-         'the issues still open — staffing, promotion rules and crew rooms — and the door left '
-         'open for a late deal'),
-        ('9 Dec, 21:07', 'Kyunghyang Shinmun', SRC['khan'],
-         'the main negotiation resumed at 20:50: promotion rules edged closer, safety staffing did '
-         "not; KORAIL's strike-day plan, KTX 77.1% and metro 75.4%"),
-        ('9 Dec, 21:43', 'YTN', SRC['ytn'],
-         'from KORAIL\'s Seoul head office at 21:43: five hours of working-level talks, the main '
-         'table back at 20:50, staffing and some promotions still open, no deadline set for tonight'),
-        ('10 Dec, 00:02', 'Chosun Ilbo', SRC['chosun'],
-         'the settlement, which this paper times at 23:50: strike withdrawn, trains normal'),
-        ('10 Dec, 00:54', 'Yonhap', SRC['yonhap_deal'],
-         'the tentative agreement at 23:55 after nine hours of talks, the strike suspended, '
-         'every train normal on 10 December'),
-        ('10 Dec, 03:52', 'YTN', SRC['ytn_morning'],
-         'the morning report: commuter trains running normally, the members\' vote still to come'),
-        ('10 Dec, 15:57', 'Money Today', SRC['mt_vote'],
-         "the union's plan for the members' vote about a week after the deal, with the date not "
-         'fixed yet'),
-        ('9 Dec, 06:40', 'Apple Weather',
+        ('10 Dec, 16:44', 'Seoul City — naesohnan', SRC['seoul_light'],
+         'Seoul Light Gwanghwamun 11 Dec – 10 Jan, 18:00–23:00; facade every 30 minutes from '
+         '18:00, ten shows, last at 22:30, to 3 Jan; City Hall observatory night hours 11 Dec – '
+         '9 Feb, Sundays included'),
+        ('10 Dec, 16:08', 'Seoul City — naesohnan', SRC['seoul_night'],
+         'the year-end late-night plan: 1,000 extra taxis, temporary stands at four stations '
+         '23:30–01:00 on 11, 17, 18 and 24 Dec, 87 bus routes to 01:00 on 17–31 Dec, owl buses '
+         '140 to 168, the overcharge crackdown 7–26 Dec'),
+        ('10 Dec', 'Seoul Winter Festival', SRC['festival'],
+         'the seven venues and their dates; Gwanghwamun Market 17:30–22:00, to 22:30 Friday and '
+         'Saturday'),
+        ('10 Dec', 'Seoul Winter Festival — programmes', SRC['festival_prog'],
+         "each venue's official hours (18:00–23:00 for the lights) and the ice rink's ₩1,000 "
+         'admission'),
+        ('11 Dec, 09:00', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         'the Seoul forecast for 10 and 11 December'),
+         'the Seoul forecast for tonight: partly cloudy, 3–6 °C, no precipitation'),
     ],
     'foot': ('Korea Travel Bible · free, no account, and no affiliate links on this page. '
-             "If an operator's own notice disagrees with this page, the operator is right."),
+             'If the city or the organiser says otherwise, they are right.'),
 }
 
 PAGES['ja'] = {
     'path': 'ja/alerts/index.html', 'lang_attr': 'ja', 'locale': 'ja_JP',
-    'title': '韓国鉄道スト12/10 中止｜全列車が平常運転',
-    'desc': ('12/10 09:00予告のコレイル無期限ストは、12/9 23:55の暫定合意で見送り。'
-             'KTX・SRT・在来線・首都圏電鉄は10日も平常どおり運転され、いまも平常ダイヤです。'),
+    'title': 'ソウル光化門ライトが今夜開幕、入場無料',
+    'desc': ('ソウル光化門のライトフェスティバルと光化門マーケットが今夜開幕。入場無料、1/10まで毎晩'
+             '18:00〜23:00。深夜バス・タクシー乗り場も年末まで延長。'),
     'kicker': 'Korea Travel Bible · 韓国交通アラート',
-    'h1': '12月10日の韓国鉄道スト：中止 — 全列車が平常運転',
-    'sub': '2026年12月11日 07:00（韓国時間）確認。ストは見送られ、ダイヤは平常のままです。'
-           'コレイルと労組は12月9日23:55に暫定合意し、ストが予定されていた12月10日も全列車が平常どおり運転されました。'
-           '11日も新たな予告は出ていません。残るのは組合員の投票で、労組は合意から約1週間後に実施するとしています。',
-    'badge': 'スト中止 — 平常運転',
+    'h1': '12月11日ソウル：光化門の光の祭典が今夜開幕',
+    'sub': '2026年12月11日 09:30（韓国時間）確認。今日からソウルの旅が2つ変わります。光化門広場の'
+           '「ソウルライト光化門」が18:00に開幕し、1月10日まで毎晩18:00〜23:00、入場無料でチケットも'
+           '予約も不要。広場の南側では光化門マーケットが今夜22:30まで開きます。ソウル市の年末深夜交通'
+           '対策も今夜から：4駅の臨時タクシー乗り場が23:30から、12月17日からは87路線の最終バスが'
+           '01:00まで、夜猫（オルベミ）バスも28台増えます。鉄道ストは引き続き見送り中です。',
+    'badge': '今夜開幕 — 入場無料',
     'calm': True,
-    'status_b': 'コレイルと鉄道労組は12月9日23:55、最後の交渉開始から約9時間で暫定合意に達し、12月10日09:00に'
-                '予定していた無期限ストを見送りました。10日はKTX・SRT・在来線・自社運行の首都圏電鉄のすべてが'
-                '平常ダイヤで運転され、ダイヤはその後も平常のままです。残るのは組合員の投票で、'
-                '労組は合意から約1週間後に実施するとしています。',
+    'status_b': '第5回「ソウルライト光化門」が今夜18:00、光化門と光化門広場の北側で開幕します。門その'
+                'ものに映すメディアファサード6作品、広場いっぱいの光の彫刻、南側のクリスマスマーケット'
+                '村。チケットも予約も要らず、1月10日まで毎晩点灯します。帰りの足も変わります。ソウル市の'
+                '年末対策で今夜は4駅に臨時タクシー乗り場が立ち、12月17日からは87路線の最終バスが'
+                '01:00まで走ります。',
     'status_rows': [
-        ('スト', '中止 — 12/10 09:00の開始は見送り'),
-        ('合意', '12/9 23:55に暫定合意（15:00からの交渉で決着）'),
-        ('合意内容', '安全人員の補充、昇進制度の改善、2人1室の指示撤回、宿舎・処所の改善'),
-        ('12/10・11の列車', '両日とも全線平常ダイヤ：KTX・SRT・在来線・首都圏電鉄'),
-        ('これから', '組合員の投票。労組は合意から約1週間後としており、日程は未定'),
-        ('否決された場合', '労組はストを再び予告できます。その場合は当日中に本ページを書き換えます'),
+        ('点灯', '12/11〜1/10 毎晩18:00〜23:00、無料'),
+        ('メディアファサード', '光化門に30分間隔・18:00から1日10回、最終22:30 — 1/3まで'),
+        ('マーケット', '広場の南側、22:00まで（金・土は22:30）、1/10まで'),
+        ('今夜は無料', 'チケット・予約・アプリ不要。広場は誰でも入れます'),
+        ('今夜のタクシー', '23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅に臨時乗り場'),
+        ('最終バス', '12/17から87路線が01:00まで（日曜・祝日は除く）'),
+        ('列車', '平常運転。12/10の鉄道ストは中止のまま、組合員投票はこれから'),
     ],
-    'tl_h': 'ここまでの2週間',
+    'tl_h': '今夜の時間割',
     'tl': [
-        ('11/26〜12/4', '同じ労組による順法闘争。列車は走ったものの遅れた。12/4に終わり、12/5から平常ダイヤ。'),
-        ('12/8 13:00〜15:00', 'コレイルのソウル本部で第4回本交渉。2時間で中断し、安全人員と昇進制度で隔たりが残る。'),
-        ('12/9 09:00', '政府合同の非常対策本部が発足。国土部と鉄道の営業者も入り、スト期間中は運営を続けます。'),
-        ('12/9 10:36', 'ソウル市が代替輸送策を発表。コレイル連係の1・3・4号線を1日18回増発し、'
-                         '電車5編成を待機、1日約3万6千人の追加輸送を見込みます。'),
-        ('12/9 15:00', '職種別の実務交渉が始まる。労組によれば昇進制度はやや前進、安全人員はまったく進まず。'),
-        ('12/9 20:50', '第4回本交渉がコレイルで再開。中断から1日。会社側の申し入れで再開したと労組。'),
-        ('12/9 21:00', '期限が来ても合意も決裂もなく、双方が席を離れない。'),
-        ('12/9 23:55', '暫定合意。安全人員の補充、昇進制度の改善、2人1室の指示撤回、宿舎・処所の改善で一致し、'
-                        '労組はストを見送り、12/10の出陣式も取りやめました。'),
-        ('12/10 04:10', '本ページをここで書き換え。ストはなく、平常ダイヤ。残るのは組合員の投票だけです。'),
-        ('12/10 09:00', 'ストが始まるはずだった時刻。実施されず、列車は平常どおり運転されました。'),
-        ('12/10 14:00', '光化門・釜山駅・大田駅で予定されていた出陣式は中止されました。'),
-        ('12/11 06:30', '予告は下りたまま2日目の朝、運休の発表もありません。組合員の投票は合意から'
-                         '約1週間後とされ、日程はまだ出ていません。'),
+        ('17:13', '日の入り。広場はマーケットと店の明かりで色づき、光化門は18:00に点灯します。'),
+        ('17:30', '光化門マーケットが南側で開場。巨大なクリスマスツリー、手づくり雑貨、フード。'
+                  '金・土は22:30まで。'),
+        ('18:00', 'ソウルライト光化門が開幕。光化門の最初のメディアファサード上映と、光の彫刻の点灯。'),
+        ('18:00〜22:30', '30分ごとに上映、1日10回、最終回は22:30開始。この上映は1/3までの限定です。'),
+        ('21:00〜22:00', '市庁舎のハヌル展望台（8〜9階）は金・土22:00まで。無料・予約不要、1階の'
+                         'ロボットカフェ横の専用エレベーターで。'),
+        ('22:30', '最終上映が始まり、マーケットは閉場（金・土）。'),
+        ('23:00', '消灯。地下鉄はまだ動いており、終電は0時前後です。'),
+        ('23:30〜01:00', 'ソウル駅・龍山駅・江南駅・水西駅に臨時タクシー乗り場。係員が列を整えます。'
+                         '12/17・18・24も実施。'),
+        ('00:00〜02:00', '夜猫バス（N路線、火〜土）が終夜運行。12/17からは28台増え、01:00〜02:00台に'
+                         '集中します。'),
+        ('12/17〜31', '11か所を通る87路線の最終バスが01:00まで（日曜・祝日を除く）。'),
     ],
-    'aff_h': 'ストが実施されていたら',
-    'aff_lead': 'いずれも適用されません。ストは始まる前に見送られました。以下は事業者が公表していた'
-                'スト時の計画で、組合員の投票で否決された場合に備えて残しています。',
+    'aff_h': '何が、どこで',
+    'aff_lead': 'ひとつの祭典、7つの会場、12月11日〜1月31日。そのうち5か所は広場から徒歩20分圏内です。',
     'aff': [
-        ('KTX・SRT', '高速列車が減便。コレイルのスト時計画はKTX 77.1%、自社運行の首都圏電鉄75.4%、'
-                     'セマウル59.1%、ムグンファ62.5%。2024年のストではKTXは66.8%でした。'),
-        ('セマウル・ムグンファ・ヌリロ・ITX-マウム', '在来線も減便ダイヤでの運行になります。'),
-        ('1・3・4号線', 'この3路線はソウル交通公社とコレイルの列車が混在しています。コレイル区間'
-                        '（1号線の郊外部分、3・4号線のコレイル区間）は減便になり得ます。公社の列車はストの対象外です。'),
-        ('京義中央線・京春線・水仁盆唐線・京江線', 'コレイルが運行する広域路線で減便。2024年は京義中央線が'
-                                                    'ラッシュ時90%、それ以外は約60%でした。'),
-        ('全国', 'クリスマス前の週、家族が移動する同じ日に長距離の座席が減ります。'),
+        ('ソウルライト光化門', '光化門と広場の北側、12/11〜1/10、18:00〜23:00。門の屋根や扉の形に'
+                               '合わせて国内・海外の作家が制作したメディアファサード6作品と、光の彫刻展。'
+                               'テーマは「ユンスル：時間の水面」— 水に映る光。'),
+        ('光化門マーケット', '広場の南側と世宗路公園の一帯、12/11〜1/10、17:30〜22:00（金・土は22:30'
+                             'まで）。巨大ツリーを囲むサンタの村。小規模事業者の手づくり雑貨、季節の'
+                             'フード、フォトゾーン。'),
+        ('市庁舎ハヌル展望台', '市庁舎8〜9階、無料・予約不要。月〜木は21:00まで、金・土は22:00まで、'
+                               '日曜も10:00〜21:00に開館（2/9まで）。光の祭典を上から見下ろせます。'),
+        ('ソウルランタン祭り', '清渓川、12/11〜1/31、18:00〜23:00、無料。韓紙のランタンと光の彫刻が'
+                               '川沿いに並びます。広場から東へ徒歩10分。'),
+        ('ソウル広場スケートリンク', 'ソウル広場、12/18〜2/9、₩1,000（スケート靴・ヘルメット込み）。'
+                                     '日〜木10:00〜21:30、金・土は翌0:30まで。点灯開始の1週間後です。'),
     ],
-    'ok_h': '本日、平常どおりのもの',
+    'ok_h': '23時以降の帰り方',
     'ok': [
-        ('空港鉄道（AREX）', '別会社（空港鉄道株式会社）。11月13日に労使が妥結し、今回のストの対象外でした。'
-                             '仁川空港行きの直通・一般列車は平常どおりです。'),
-        ('ソウル交通公社 1〜8号線', '11月25日のストは中止され、公社の路線は本日平常ダイヤです。'
-                                    '1・3・4号線を走るコレイルの列車も運転しています。'),
-        ('9号線・仁川1・2号線', 'スト予告はなく、平常運行です。'),
-        ('市内バス・空港バス', '平常運行です。ソウル市はスト時に備えて344路線の集中配車を1時間延長する'
-                               '用意をしていましたが、本日は通常のダイヤです。'),
+        ('今夜のタクシー乗り場', 'ソウル駅・龍山駅・江南駅・水西駅で、12/11・17・18・24の23:30〜'
+                                 '01:00。市とタクシー業界の係員が列を整えます。雨や雪でも支障のない範囲で'
+                                 '運営します。'),
+        ('タクシーを増車', '年末の夜に向けて1,000台を追加。木・金の22:00〜02:00は1時間あたり平均'
+                           '2万3,200台（11月）から2万4,200台へ増やす計画です。'),
+        ('最終バス01:00', '11か所（弘大入口・江南駅・鍾路2街・永登浦・新村・駅三・汝矣島・建大入口・'
+                          'ソウル駅・明洞・九老駅）を通る87路線が12/17〜31に延長。日曜・祝日は延長なし、'
+                          '平常の最終時刻です。'),
+        ('夜猫バス', '深夜バス14路線が12/17から1晩140台→168台（火〜土）。増えた28台は01:00〜02:00台に'
+                     '集中投入され、通常バスの最終後に動きます。'),
+        ('メーターどおりに', 'ソウル市は12/7〜26、明洞・弘大・江南など6区間17か所で15:00〜01:00'
+                             '（日曜を除く）取り締まり。外国人にメーターと違う金額を請求する行為も重点'
+                             '対象です。領収書をもらい、困ったら120（英語可）へ。'),
     ],
-    'city_h': 'ソウル市が用意していたもの',
-    'city_lead': '実施されなかったストに備えて、ソウル市が12月9日10:36に発表した内容です。本日は適用されません。',
+    'city_h': '今夜出かける前に',
+    'city_lead': '広場そのものについて知っておきたい4点。',
     'city': [
-        ('1・3・4号線', 'コレイルとソウル交通公社が分け合って運行する3路線で1日18回の増発。'
-                        '1号線 ソウル駅〜清凉里が8回、3号線 旧把撥〜梧琴が6回、4号線 仏岩山'
-                        '（2024年までタンゴゲ）〜舎堂が4回です。電車5編成を追加で待機させ、'
-                        '1日約3万6千人の追加輸送を見込みます。'),
-        ('市内バス', '344路線の集中配車時間を朝夕それぞれ1時間延長します。朝は06:00〜09:00'
-                      '（従来07:00〜09:00）、夕は17:00〜20:00（従来17:00〜19:00）です。'),
-        ('リアルタイム情報', 'バス停の案内表示、道路の電光掲示、ソウル市交通情報システム'
-                             '（topis.seoul.go.kr）で確認できます。'),
-        ('これまでどおり', 'ソウル交通公社が運行する区間、9号線、新林線、牛耳新設線は平常どおりです。'),
+        ('無料です', '光の祭典もマーケットもチケット・予約不要。有料なのは12/18からのソウル広場'
+                     'スケートリンク₩1,000だけです。'),
+        ('行き方', '5号線 光化門駅は9番出口が広場、7番出口が広場の南端。駅のヘチマダン連絡通路は道の下を'
+                   '通るので寒い夜は便利です。3号線 景福宮駅、1・2号線 市庁駅もそれぞれ1駅。近くの検証済み'
+                   '109か所は一枚の地図に。'),
+        ('混雑', '初日と週末の夜が最も混みます。平日20:00以降は落ち着きます。ソウル市は光化門・徳寿宮の'
+                 'リアルタイム混雑度をデータポータルで公開しています。'),
+        ('服装', '夜は3〜6℃、雨なし・晴れ時々くもり。広場は屋根がなく世宗大路の風が吹き抜けます。'
+                 '暖かい上着、手袋、立ち歩き用の靴を。'),
     ],
-    'wx_h': '12月10日は雨、11日は降ったりやんだり',
-    'wx_b': '12月10日のソウルは一日じゅう霧雨、3〜6℃、降水確率96%。11日は少し乾きますが、晴れではありません。'
-            '曇り時々晴れた3〜8℃、にわか雨の予報が出ています。列車は平常ダイヤなので、考えるのは天気のことだけ。'
-            '1路線で完結させるか、屋内で過ごす日です。',
+    'wx_h': '今夜のソウル：雨なし、3〜6℃',
+    'wx_b': '今夜は雨の予報がありません。18:00〜23:00は晴れ時々くもり、開幕時6℃、23:00に3℃、'
+            '降水確率0%。土曜はさらに寒く澄んで、−2〜5℃。日の入りは17:13なので、初回上映の時点で'
+            'もう暗い空に光が映えます。',
     'act_h': '3つの場合 — いまの状況',
     'act': [
-        ('12/11〜13に仁川空港から出国する', '予定どおりで大丈夫です。空港鉄道も空港バスも動き、'
-                                            'ソウル駅までのコレイルの列車も平常どおり。天気の分だけ余裕を。'),
-        ('12/11以降のKTX・SRTの切符がある', '切符のまま乗れます。減便ダイヤも払い戻しの話もありません。'
-                                            '10日も平常どおり運転されました。前日の夜に列車番号を確認する、'
-                                            'いつもの習慣だけで十分です。'),
-        ('12/11〜13にソウルにいる', '全路線・全バスが平常どおりで、光化門の14:00の出陣式も中止されました。'
-                                    '避ける広場はありません。雨の日の計画だけ立てておけば大丈夫です。'),
+        ('今夜ソウルにいる', '18:00の初回上映に合わせて出かけるか、平日なら20:00以降に。5号線光化門駅で。'
+                             '23:00を過ぎるならソウル駅のタクシー乗り場か夜猫バスへ。'),
+        ('12/11〜13にKTX・SRT・飛行機', '影響はありません。列車も空港鉄道も平常ダイヤです。12/10の'
+                                        '鉄道ストは中止され、残るのは組合員投票だけです。'),
+        ('12/17〜31に夜遅くまで', '87路線の最終バスが01:00まで（日曜・祝日除く）、夜猫バスは火〜土に'
+                                  '168台。01:00上がりでも帰れます。タクシー乗り場は4日だけなので、'
+                                  'それ以外はアプリか列に。'),
     ],
-    'free_h': '無料の代替案',
+    'free_h': '無料で夜の計画を',
     'free_lead': '登録も支払いもインストールも要りません。',
     'free': [
-        ('今日のルートを駅ごとに組み立てる', L('ja', 'dayroute')),
-        ('地下鉄・空港鉄道の全路線図', L('ja', 'transit')),
+        ('今夜のルートを駅ごとに組み立てる', L('ja', 'dayroute')),
+        ('運賃つき地下鉄路線図', L('ja', 'transit')),
         ('空港からホテルまで：時間と運賃', L('ja', 'calc')),
-        ('雨の日でも開いているソウル23か所', L('ja', 'rain')),
+        ('ソウルで夜も開いている場所', L('ja', 'night')),
         ('いま近くで開いている場所 — 検証済み109か所', L('ja', 'nearby')),
     ],
     'chk_h': '自分で確認する',
     'chk': [
-        ('KORAIL', 'https://www.letskorail.com', '列車ごとの運休と減便ダイヤ、KORAIL Talk アプリ。'),
-        ('空港鉄道（AREX）', 'https://www.arex.or.kr', '空港鉄道のお知らせ。'),
-        ('ソウル交通公社', 'https://www.seoulmetro.co.kr', '路線ごとの運行情報。'),
-        ('国土交通部', 'https://www.molit.go.kr', '政府の非常輸送対策。'),
+        ('ソウルウィンターフェスティバル', 'https://winterfestival.co.kr/en/',
+         '公式プログラムと会場ごとの時間。'),
+        ('ソウルライト光化門', 'https://www.seoullightgwanghwamun.com/en',
+         '祭典公式サイト：作品と上映時間。'),
+        ('リアルタイム混雑度', 'https://data.seoul.go.kr/SeoulRtd/map',
+         '光化門・徳寿宮のソウル市混雑マップ。'),
+        ('TOPIS', 'https://topis.seoul.go.kr/',
+         'バスの到着、夜猫バスの路線、交通状況（市交通情報センター）。'),
+        ('ソウル市（英語）', 'https://english.seoul.go.kr/',
+         '市の発表。ダサンコールセンター120は英語対応、観光案内1330は24時間。'),
     ],
     'faq_h': 'よくある質問',
     'faq': [
-        ('いまストをしていますか？', 'いいえ。12/10 09:00開始予定のストは、12/9 23:55の暫定合意で見送られました。'
-                                     '本日は全列車が平常ダイヤです。'),
-        ('空港鉄道は動きますか？', '動きます。AREXは別会社で、今回の労使紛争の対象外でした。'),
-        ('12/11・12のKTXは動きますか？', '動きます。平常どおりの時刻です。今回の紛争で運休はなく、10日も'
-                                       '平常どおりでした。変更も払い戻しも要りません。'),
-        ('これで終わりですか？', 'まだです。暫定合意は組合員の投票にかけられます。労組は合意から約1週間後としており、'
-                                  '日程はまだ決まっていません。否決されれば労組は再びストを予告でき、その場合は'
-                                  'コレイルが減便ダイヤを先に公表します。その日は本ページも書き換えます。'),
-        ('何に合意したのですか？', '労組によれば、安全人員の補充、昇進制度の改善、2人1室の宿舎指示の撤回、'
-                                  '宿舎・処所の改善です。'),
-        ('12月後半の旅行への影響は？', 'いまはありません。予告は取り下げられ、ダイヤは平常です。'
-                                        '投票で否決されれば新しい予告が出る可能性があり、そのときは本ページに反映します。'),
+        ('チケットは必要ですか？', '不要です。ソウルライト光化門も光化門マーケットも無料・予約不要で、'
+                                   '広場に入れば見られます。有料はソウル広場スケートリンクの₩1,000だけで、'
+                                   'こちらは予約もできます。'),
+        ('何時に行くのがいい？', '光化門が点灯する18:00の初回が狙い目です。平日の20:00以降が最も空き、'
+                                 '金・土の夜が最も混みます（マーケットは22:30まで）。'),
+        ('メディアファサードは毎晩やっていますか？', '毎晩18:00から30分ごと、1日10回、最終回は22:30'
+                                                     '開始です。ただし1/3まで。1/4〜10は光の彫刻と'
+                                                     'マーケットだけが続きます。'),
+        ('帰りはどうすれば？', '地下鉄は0時前後まで。その後は臨時タクシー乗り場（12/11・17・18・24の'
+                               '23:30〜01:00、ソウル駅・龍山・江南・水西）か、火〜土に走る夜猫バスです。'),
+        ('バスは本当に01:00まで？', '12/17〜31は、11か所を通る87路線の最終バスが主要停留所に01:00までに'
+                                    '来ます。日曜・祝日は延長なし。延長は17日からで、今夜ではありません。'),
+        ('タクシーはカードで払えますか？', 'ソウルのタクシーはほぼカード可で、料金はメーターです。定額や'
+                                          'メーター以上の金額を言われたら、それは市が12/26まで取り締まって'
+                                          'いる行為です。ナンバーを控えて120へ。'),
+        ('鉄道ストはまだ続いていますか？', 'いいえ。12/10のストは12/9 23:55に中止され、以降すべて平常'
+                                           'ダイヤです。組合員投票が残っているため新しい予告の可能性はあり、'
+                                           'その場合は本ページに載せます。'),
+        ('雨や雪なら？', '光の祭典は雨天でも点灯し、タクシー乗り場も雨雪の中で運営されます。マーケットは'
+                         '屋外なので、清渓川沿いのアーケードや市庁舎展望台が雨をしのげる選択肢です。'),
     ],
     'src_h': '情報の出どころ',
     'src': [
-        ('12/8 17:06', '聯合ニュース', SRC['yonhap'], '第4回本交渉の中断と、12/9 21:00の労組期限'),
-        ('12/8 15:47', 'ニューシス', SRC['newsis'], '同じ内容を労組の表現で'),
-        ('12/9 03:00', 'マネートゥデイ', SRC['mt'], '12/9の国土部会議、75%目標、2024年の66.8%'),
-        ('12/9 00:57', 'ソウル新聞', SRC['seoulpn'], '京畿道・仁川市のバスと軽電鉄、コレイル運行区間'),
-        ('12/9 10:36', '聯合ニュース', SRC['yonhap_seoul'],
-         'ソウル市の非常輸送対策：18回の増発、344路線のバス、1日約3万6千人の追加輸送'),
-        ('12/9 10:29', 'ファイナンシャルニュース（聯合）', SRC['fnnews'],
-         '残る争点（人員・昇進制度・宿舎）と、土壇場の妥結の余地'),
-        ('12/9 21:07', '京郷新聞', SRC['khan'], '本交渉が20:50に再開。昇進制度はやや接近、安全人員は未解決。'
-                                                 'コレイルのスト時計画（KTX 77.1%、首都圏電鉄75.4%）'),
-        ('12/9 21:43', 'YTN', SRC['ytn'], 'コレイル本社から21:43の時点：実務交渉は5時間超、21:00に本交渉が再開、'
-                                            '人員と一部昇進が未解決、今夜の期限は未設定'),
-        ('12/10 00:02', '朝鮮日報', SRC['chosun'], '同じ合意を23:50と表記。ストは取り下げられ、列車は平常運転'),
-        ('12/10 00:54', '聯合ニュース', SRC['yonhap_deal'],
-         '9時間の交渉の末、23:55に暫定合意。スト見送り、10日は全列車が平常運転'),
-        ('12/10 03:52', 'YTN', SRC['ytn_morning'], '朝の報道：通勤列車は平常運転、残るのは組合員投票'),
-        ('12/10 15:57', 'マネートゥデイ', SRC['mt_vote'],
-         '労組は組合員投票を合意から約1週間後とし、日程は未定'),
-        ('12/9 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '12/10・12/11のソウル予報'),
+        ('12/10 16:44', 'ソウル市 — ネソンナン', SRC['seoul_light'],
+         'ソウルライト光化門 12/11〜1/10、18:00〜23:00。ファサードは18:00から30分ごと1日10回・最終'
+         '22:30、1/3まで。市庁舎展望台の夜間開館は12/11〜2/9、日曜も開館'),
+        ('12/10 16:08', 'ソウル市 — ネソンナン', SRC['seoul_night'],
+         '年末深夜交通対策：タクシー1,000台追加、4駅の臨時乗り場12/11・17・18・24の23:30〜01:00、'
+         '87路線の最終バス12/17〜31に01:00まで、夜猫バス140→168台、不正営業の取り締まり12/7〜26'),
+        ('12/10', 'ソウルウィンターフェスティバル', SRC['festival'],
+         '7つの会場と期間。光化門マーケットは17:30〜22:00、金・土は22:30まで'),
+        ('12/10', 'ソウルウィンターフェスティバル — プログラム', SRC['festival_prog'],
+         '会場ごとの公式時間（ライトは18:00〜23:00）とスケートリンクの入場料₩1,000'),
+        ('12/11 9:00', 'Apple Weather',
+         'https://developer.apple.com/weatherkit/data-source-attribution/',
+         '今夜のソウル予報：晴れ時々くもり、3〜6℃、降水なし'),
     ],
-    'foot': 'Korea Travel Bible · 無料・登録不要。このページにアフィリエイトリンクはありません。'
-            '事業者の公式発表と食い違う場合は、公式発表が優先です。',
+    'foot': ('Korea Travel Bible · 無料・登録不要。このページにアフィリエイトリンクはありません。'
+             '市や主催者の公式発表と食い違う場合は、公式発表が優先です。'),
 }
 
 PAGES['tw'] = {
     'path': 'tw/alerts/index.html', 'lang_attr': 'zh-Hant', 'locale': 'zh_TW',
-    'title': '韓國鐵路罷工12/10 取消｜列車照常行駛',
-    'desc': ('原訂 12/10 09:00 的 KORAIL 無限期罷工，因 12/9 23:55 達成暫定協議而取消。'
-             'KTX、SRT、一般列車與首都圈電鐵12/10也照常行駛，現在仍是正常時刻表。'),
+    'title': '首爾光化門燈光節今晚開幕，免費入場',
+    'desc': ('首爾光化門燈光節與光化門市集今晚開幕，免費、免預約，1/10 前每晚 18:00–23:00。'
+             '歲末深夜公車、貓頭鷹公車與計程車站同步上路。'),
     'kicker': 'Korea Travel Bible · 韓國交通提醒',
-    'h1': '12月10日韓國鐵路罷工：取消 — 列車照常行駛',
-    'sub': '2026年12月11日 07:00（韓國時間）核對。罷工已取消，時刻表維持正常。KORAIL 與工會於12月9日23:55達成暫定協議，'
-           '罷工原定的12月10日全線照常行駛，11日也沒有新的預告；剩下工會會員投票，工會表示約在協議後一週舉行。',
-    'badge': '罷工取消 — 照常行駛',
+    'h1': '12月11日首爾：光化門燈光節今晚開幕',
+    'sub': '2026年12月11日 09:30（韓國時間）核對。今天起首爾的行程有兩件事改變。光化門廣場的「首爾'
+           '光化門燈光節」18:00 開幕，1月10日前每晚 18:00–23:00，免費、免門票免預約；廣場南側的'
+           '光化門市集今晚開到 22:30。首爾市的歲末深夜交通方案今晚同步啟動：4 個車站 23:30 起設臨時'
+           '計程車站，12月17日起 87 條公車路線末班車延到 01:00，貓頭鷹公車也增 28 輛。鐵路罷工仍'
+           '維持取消。',
+    'badge': '今晚開幕 — 免費入場',
     'calm': True,
-    'status_b': 'KORAIL 與鐵道工會於12月9日23:55、最後一輪協商開始約9小時後達成暫定協議，原訂12月10日09:00開始的'
-                '無限期罷工因此取消。當天 KTX、SRT、一般列車與其自行營運的首都圈電鐵全部依正常時刻表行駛，'
-                '之後也維持正常。剩下一步是工會會員投票，工會表示約在協議後一週舉行。',
+    'status_b': '第五屆「首爾光化門燈光節」今晚 18:00 在光化門與廣場北側開幕：映在門體上的 6 件媒體'
+                '立面作品、廣場上的光雕展，以及南側的聖誕市集村。不必門票、不必預約，1月10日前每晚'
+                '點燈。回家的方式也跟著改變：首爾市歲末方案今晚在 4 個車站設臨時計程車站，12月17日起'
+                ' 87 條路線末班公車開到 01:00。',
     'status_rows': [
-        ('罷工', '取消 — 12/10 09:00 的開始已取消'),
-        ('協議', '12/9 23:55 達成暫定協議（15:00 起的協商）'),
-        ('協議內容', '安全人力補充、升遷制度改革、撤銷2人1房規定、宿舍與值勤處改善'),
-        ('12/10・11 的列車', '兩天全線正常時刻表：KTX、SRT、一般列車、首都圈電鐵'),
-        ('接下來', '工會會員投票，工會表示約在協議後一週，日期未定'),
-        ('若被否決', '工會可再次預告罷工；若發生，本頁當天改寫'),
+        ('點燈', '12/11–1/10 每晚 18:00–23:00，免費'),
+        ('媒體立面', '光化門上每 30 分鐘、18:00 起每晚 10 場，最後一場 22:30 — 僅到 1/3'),
+        ('市集', '廣場南側，開到 22:00（週五、六 22:30），至 1/10'),
+        ('今晚免費', '免門票、免預約、免 App，廣場任何人都能進'),
+        ('今晚計程車', '23:30–01:00，首爾站、龍山站、江南站、水西站臨時站'),
+        ('末班公車', '12/17 起 87 條路線延到 01:00（週日、公休日除外）'),
+        ('列車', '正常行駛。12/10 鐵路罷工仍取消，工會會員投票尚未舉行'),
     ],
-    'tl_h': '走到今天的兩週',
+    'tl_h': '今晚時間表',
     'tl': [
-        ('11/26–12/4', '同一工會的遵法鬥爭：列車照開但誤點。12/4 結束，12/5 起恢復正常時刻表。'),
-        ('12/8 13:00–15:00', '第4次本協商於 KORAIL 首爾本部舉行，兩小時後中斷；安全人力與升遷制度仍無交集。'),
-        ('12/9 09:00', '政府聯合非常對策本部啟動，國土部與鐵道營運方進駐，罷工期間持續運作。'),
-        ('12/9 10:36', '首爾市公布替代運輸方案：與 KORAIL 連營的1・3・4號線每日增開18班、'
-                         '電車5編成待命，預計每天多載約3萬6千人。'),
-        ('12/9 15:00', '按職種的實務協商開始。工會表示升遷制度略有進展，安全人力完全沒有。'),
-        ('12/9 20:50', '第4次本協商在 KORAIL 重啟，距中斷一天。工會表示是資方要求重啟。'),
-        ('12/9 21:00', '期限到了，既沒共識也沒破局，雙方都留在桌前。'),
-        ('12/9 23:55', '達成暫定協議：安全人力補充、升遷制度改革、撤銷2人1房規定、改善宿舍與值勤處。'
-                        '工會取消罷工，12/10的出陣式也一併取消。'),
-        ('12/10 04:10', '本頁在此改寫：沒有罷工，正常時刻表，只剩會員投票。'),
-        ('12/10 09:00', '原本罷工開始的時刻。並未發生，列車照常行駛。'),
-        ('12/10 14:00', '光化門、釜山站、大田站原訂的出陣式已取消。'),
-        ('12/11 06:30', '預告撤下後的第二天早上，也沒有停駛公告。會員投票約在協議後一週，日期尚未公布。'),
+        ('17:13', '日落。廣場已被市集與店家燈光點亮，光化門 18:00 點燈。'),
+        ('17:30', '光化門市集在南側開場：巨大聖誕樹、手作雜貨、美食。週五、六開到 22:30。'),
+        ('18:00', '首爾光化門燈光節開幕：光化門第一場媒體立面演出，光雕同步點亮。'),
+        ('18:00–22:30', '每 30 分鐘一場，每晚 10 場，最後一場 22:30 開始。此演出只到 1/3。'),
+        ('21:00–22:00', '市廳天空觀景台（8–9 樓）週五、六開到 22:00，免費免預約，一樓機器人咖啡旁'
+                        '有專用電梯。'),
+        ('22:30', '最後一場開演，市集收攤（週五、六）。'),
+        ('23:00', '熄燈。地鐵還在行駛，末班車約在午夜前後。'),
+        ('23:30–01:00', '首爾站、龍山站、江南站、水西站設臨時計程車站，有人員引導。12/17、18、24 '
+                        '也比照。'),
+        ('00:00–02:00', '貓頭鷹公車（N 字路線，週二至週六）整夜行駛；12/17 起增 28 輛，集中在 '
+                        '01:00–02:00。'),
+        ('12/17–31', '行經 11 個據點的 87 條路線末班公車到 01:00（週日、公休日不延長）。'),
     ],
-    'aff_h': '如果罷工真的開始',
-    'aff_lead': '以下都不適用：罷工在開始前就取消了。這些是營運方公布的罷工時計畫，'
-                '保留在頁面上，以備會員投票否決時使用。',
+    'aff_h': '有什麼、在哪裡',
+    'aff_lead': '一個節慶、7 個場地，12月11日–1月31日。其中 5 處在廣場步行 20 分鐘內。',
     'aff': [
-        ('KTX・SRT', '高速列車減班。KORAIL 的罷工時計畫為 KTX 77.1%、自行營運的首都圈電鐵 75.4%、'
-                     '新村號 59.1%、無窮花號 62.5%；2024 年罷工時 KTX 為 66.8%。'),
-        ('新村號・無窮花號・Nuri-ro・ITX-Maum', '一般列車以減班時刻表行駛。'),
-        ('1・3・4號線', '這三條線同時有首爾交通公社與 KORAIL 的列車。KORAIL 區間（1號線郊區段、'
-                        '3・4號線的 KORAIL 區間）可能減班；公社自己的列車不受影響。'),
-        ('京義中央線・京春線・水仁盆唐線・京江線', 'KORAIL 營運的廣域路線減班。2024 年京義中央線尖峰維持 90%，'
-                                                    '其餘時段約 60%。'),
-        ('全國', '聖誕節前一週、家人返鄉的同一批日子，長途座位會變少。'),
+        ('首爾光化門燈光節', '光化門與廣場北側，12/11–1/10，18:00–23:00。依門的屋頂與門扇造型製作、'
+                             '由國內外藝術家創作的 6 件媒體立面作品，加上光雕展。主題「允瑟：時間的'
+                             '水面」— 映在水上的光。'),
+        ('光化門市集', '廣場南側與世宗路公園一帶，12/11–1/10，17:30–22:00（週五、六到 22:30）。'
+                       '繞著巨大聖誕樹的聖誕村：小店手作雜貨、季節美食、拍照區。'),
+        ('市廳天空觀景台', '市廳 8–9 樓，免費免預約：週一–四到 21:00，週五、六到 22:00，週日也開放 '
+                           '10:00–21:00（至 2/9）。可以從上往下看整片燈海。'),
+        ('首爾燈籠節', '清溪川，12/11–1/31，18:00–23:00，免費。韓紙燈籠與光雕沿水岸排列，從廣場往東'
+                       '走 10 分鐘。'),
+        ('首爾廣場溜冰場', '首爾廣場，12/18–2/9，₩1,000（含冰鞋與頭盔）。週日–四 10:00–21:30，'
+                           '週五、六到 00:30。比點燈晚一週開始。'),
     ],
-    'ok_h': '今天照常運行的部分',
+    'ok_h': '23:00 之後怎麼回家',
     'ok': [
-        ('機場鐵道 AREX', '另一家公司（機場鐵道株式會社）。11月13日勞資已談成，本來就不屬於這次罷工；'
-                          '往仁川機場的直達車與一般車照常行駛。'),
-        ('首爾地鐵 1〜8號線', '首爾交通公社11月25日的罷工已取消，公社營運的路線今天依正常時刻表；'
-                              '1・3・4號線上的 KORAIL 列車也照常行駛。'),
-        ('9號線・仁川1・2號線', '沒有罷工，照常行駛。'),
-        ('市內巴士・機場巴士', '照常行駛。首爾市原本為罷工準備了344條路線延長尖峰1小時的方案，'
-                               '今天照正常時刻表。'),
+        ('今晚的計程車站', '首爾站、龍山站、江南站、水西站，12/11、17、18、24 的 23:30–01:00。市府與'
+                           '車隊人員在場維持排隊秩序，下雨下雪也在不影響行車的範圍內運作。'),
+        ('計程車增量', '歲末夜晚追加 1,000 輛。週四、週五 22:00–02:00 的每小時平均從 11 月的 23,200 '
+                       '輛提高到 24,200 輛。'),
+        ('末班公車 01:00', '行經 11 個據點（弘大入口、江南站、鍾路2街、永登浦、新村、驛三、汝矣島、'
+                           '建大入口、首爾站、明洞、九老站）的 87 條路線，12/17–31 延長。週日與公休日'
+                           '不延長，照平常時刻。'),
+        ('貓頭鷹公車', '深夜公車 14 條路線，12/17 起每晚 140 輛增為 168 輛（週二–六）。多出的 28 輛'
+                       '集中在 01:00–02:00，一般公車末班之後仍有車。'),
+        ('照錶收費', '首爾市 12/7–26 在明洞、弘大、江南等 6 個區段 17 處，15:00–01:00（週日除外）'
+                     '加強取締。向外國旅客收取與跳錶不同的金額是重點項目。請索取收據，有問題打 120'
+                     '（可英語）。'),
     ],
-    'city_h': '首爾市原本準備的',
-    'city_lead': '為一場沒有發生的罷工，首爾市在12月9日10:36公布。今天不適用。',
+    'city_h': '今晚出發前',
+    'city_lead': '關於廣場本身，四件值得知道的事。',
     'city': [
-        ('1・3・4號線', 'KORAIL 與首爾交通公社共同營運的三條線，每日增開18班：1號線首爾站–清涼里8班、'
-                        '3號線舊把撥–梧琴6班、4號線佛巖山（2024年前稱堂嶺）–舍堂4班。'
-                        '另有電車5編成待命，預計每天多載約3萬6千人。'),
-        ('市內巴士', '344條路線的尖峰集中發車各延長1小時：上午06:00–09:00（原07:00–09:00）、'
-                      '下午17:00–20:00（原17:00–19:00）。'),
-        ('即時資訊', '公車站牌、道路電子看板與首爾市交通資訊系統（topis.seoul.go.kr）可查即時位置。'),
-        ('照常不變', '首爾交通公社自行營運的區間、9號線、新林線、牛耳新設線照常行駛。'),
+        ('免費', '燈光節與市集都免門票、免預約。唯一收費的是 12/18 起的首爾廣場溜冰場 ₩1,000。'),
+        ('怎麼去', '5 號線光化門站 9 號出口就在廣場，7 號出口在廣場南端；站內的獬豸庭園連通道從馬路下方'
+                   '穿過，冷天很好用。3 號線景福宮站、1、2 號線市廳站各一站。附近 109 處已核對地點都在'
+                   '同一張地圖上。'),
+        ('人潮', '開幕夜與週末晚上最擠，平日 20:00 後比較鬆。首爾市在資料入口網站公開光化門・德壽宮'
+                 '的即時擁擠度。'),
+        ('穿著', '晚上 3–6°C，無雨、多雲時晴。廣場沒有遮蔽，世宗大路的風會灌進來：保暖外套、手套、'
+                 '好站的鞋。'),
     ],
-    'wx_h': '12月10日下雨，11日較乾',
-    'wx_b': '12月10日首爾整日小雨，3〜6°C，降雨機率 96%。11日比較乾，但不算晴：多雲時晴，3〜8°C，'
-            '預報有零星小雨。列車照常，所以只需要考慮天氣：待在一條線上，或待在室內。',
-    'act_h': '三種情況 — 現在的狀況',
+    'wx_h': '今晚首爾：無雨，3–6°C',
+    'wx_b': '今晚沒有降雨預報：18:00–23:00 多雲時晴，開幕時 6°C、23:00 降到 3°C，降水機率 0%。'
+            '週六更冷更晴，−2 至 5°C。日落 17:13，所以第一場演出時天已全暗，燈光直接映在夜空裡。',
+    'act_h': '三種情況 — 現在怎麼看',
     'act': [
-        ('12/11–13 從仁川機場出境', '照原訂計畫即可。機場鐵道與機場巴士都行駛，到首爾站的 KORAIL 列車也照常。'
-                                    '多留一點天氣的餘裕就好。'),
-        ('手上有 12/11 以後的 KTX・SRT 車票', '照車票搭乘。沒有減班時刻表，也沒有退票問題。'
-                                              '10日也照常行駛。前一晚確認車次，跟平常一樣就好。'),
-        ('12/11–13 待在首爾', '所有路線與巴士都照常，光化門14:00的出陣式也取消了，沒有需要避開的廣場。'
-                              '照雨天計畫走就好。'),
+        ('今晚在首爾', '18:00 第一場演出去，或平日 20:00 後人少些。搭 5 號線到光化門站；若待到 '
+                       '23:00 之後，走到首爾站的計程車站或搭貓頭鷹公車。'),
+        ('12/11–13 有 KTX、SRT 或航班', '不受影響。列車與機場鐵道都照正常時刻行駛，12/10 的鐵路罷工'
+                                        '已取消，只剩工會會員投票。'),
+        ('12/17–31 會晚歸', '87 條路線末班公車到 01:00（週日、公休日除外），貓頭鷹公車週二–六有 168 '
+                            '輛，01:00 結束也回得去。計程車站只有四個晚上，其餘靠 App 或排隊。'),
     ],
-    'free_h': '免費的替代方式',
-    'free_lead': '不用註冊、不用付款、不用安裝。',
+    'free_h': '免費規劃今晚',
+    'free_lead': '免註冊、免付費、免安裝。',
     'free': [
-        ('把今天路線排到每一站', L('tw', 'dayroute')),
-        ('地鐵與機場鐵道全線圖', L('tw', 'transit')),
+        ('按站排出今晚的路線', L('tw', 'dayroute')),
+        ('含票價的地鐵路線圖', L('tw', 'transit')),
         ('機場到飯店：時間與票價', L('tw', 'calc')),
-        ('雨天也能去的首爾 23 處', L('tw', 'rain')),
-        ('你附近現在有開的 — 109 處已核對', L('tw', 'nearby')),
+        ('首爾夜裡還開著的地方', L('tw', 'night')),
+        ('你附近現在有開的 — 已核對 109 處', L('tw', 'nearby')),
     ],
     'chk_h': '自己確認',
     'chk': [
-        ('KORAIL', 'https://www.letskorail.com', '逐班次的停駛與減班時刻表，以及 KORAIL Talk App。'),
-        ('機場鐵道（AREX）', 'https://www.arex.or.kr', '機場鐵道公告。'),
-        ('首爾交通公社', 'https://www.seoulmetro.co.kr', '各路線行駛資訊。'),
-        ('國土交通部', 'https://www.molit.go.kr', '政府的非常運輸對策。'),
+        ('首爾冬季慶典', 'https://winterfestival.co.kr/en/', '官方節目表與各場地時間。'),
+        ('首爾光化門燈光節', 'https://www.seoullightgwanghwamun.com/en', '活動官網：作品與演出時間。'),
+        ('即時擁擠度', 'https://data.seoul.go.kr/SeoulRtd/map', '首爾市光化門・德壽宮即時人潮地圖。'),
+        ('TOPIS', 'https://topis.seoul.go.kr/', '公車到站、貓頭鷹公車路線與路況（市交通資訊中心）。'),
+        ('首爾市（英文）', 'https://english.seoul.go.kr/',
+         '市府公告。120 茶山客服可英語應對，1330 觀光熱線 24 小時。'),
     ],
     'faq_h': '常見問題',
     'faq': [
-        ('現在正在罷工嗎？', '沒有。原訂12/10 09:00開始的罷工，因12/9 23:55達成暫定協議而取消，'
-                              '今天全線依正常時刻表行駛。'),
-        ('機場鐵道會開嗎？', '會。AREX 是另一家公司，本來就不屬於這次爭議。'),
-        ('12/11・12 的 KTX 會開嗎？', '會，依原本時刻行駛。這次爭議沒有停駛，10日也照常。不需要改票或退票。'),
-        ('這樣就確定了嗎？', '還沒。暫定協議還要經工會會員投票，工會表示約在協議後一週，日期未定。'
-                               '若被否決，工會可以再次預告罷工，屆時 KORAIL 會先公布減班時刻表；本頁也會在當天改寫。'),
-        ('談成了什麼？', '據工會說明，包括安全人力補充、升遷制度改革、撤銷2人1房規定，'
-                           '以及改善宿舍與值勤處。'),
-        ('對12月下半的行程有影響嗎？', '目前沒有。預告已撤下、時刻表正常。若投票否決，可能出現新的預告，'
-                                        '屆時本頁會反映。'),
+        ('看燈需要門票嗎？', '不用。首爾光化門燈光節與光化門市集都免費、免預約，走進廣場就看得到。'
+                             '唯一收費的是首爾廣場溜冰場 ₩1,000，那個可以預約。'),
+        ('幾點去比較好？', '18:00 第一場，光化門正好點燈。平日 20:00 後最鬆，週五、六晚上最擠'
+                           '（市集開到 22:30）。'),
+        ('媒體立面每晚都有嗎？', '每晚 18:00 起每 30 分鐘一場，一晚 10 場，最後一場 22:30 開始，'
+                                 '但只到 1/3。1/4–10 只剩光雕與市集，沒有立面演出。'),
+        ('看完燈怎麼回家？', '地鐵開到接近午夜。之後可以到臨時計程車站（12/11、17、18、24 的 '
+                             '23:30–01:00，首爾站、龍山、江南、水西）或搭貓頭鷹公車（週二–六）。'),
+        ('公車真的開到 01:00 嗎？', '12/17–31 是：行經 11 個據點的 87 條路線，末班車 01:00 前抵達'
+                                    '據點站。週日與公休日不延長，而且延長是 17 日才開始，不是今晚。'),
+        ('計程車可以刷卡嗎？', '首爾計程車幾乎都能刷卡，價錢就是跳錶金額。若被要求固定價或高於跳錶，'
+                               '那正是市府取締到 12/26 的行為：記下車號打 120。'),
+        ('鐵路罷工還在嗎？', '沒有。12/10 的罷工在 12/9 23:55 取消，之後所有列車照正常時刻行駛。'
+                             '工會會員投票還沒舉行，仍可能有新預告，屆時本頁會更新。'),
+        ('下雨或下雪怎麼辦？', '燈光節照常點燈，計程車站也在雨雪中運作。市集在戶外，清溪川沿線的'
+                               '遮雨步道與市廳觀景台是躲雨的選擇。'),
     ],
     'src_h': '資料來源',
     'src': [
-        ('12/8 17:06', '聯合ニュース', SRC['yonhap'], '第4次協商中斷與 12/9 21:00 的工會期限'),
-        ('12/8 15:47', 'Newsis', SRC['newsis'], '同一內容，以工會的說法'),
-        ('12/9 03:00', 'Money Today', SRC['mt'], '12/9 國土部會議、75% 目標、2024 年的 66.8%'),
-        ('12/9 00:57', '首爾新聞', SRC['seoulpn'], '京畿道與仁川的巴士與輕軌、KORAIL 營運區間'),
-        ('12/9 10:36', '韓聯社', SRC['yonhap_seoul'],
-         '首爾市非常運輸對策：增開18班、344條巴士路線、每天多載約3萬6千人'),
-        ('12/9 10:29', '財經新聞（韓聯社）', SRC['fnnews'],
-         '仍未解的爭點（人力、升遷制度、宿舍）與最後一刻談成的可能'),
-        ('12/9 21:07', '京鄉新聞', SRC['khan'], '本協商20:50重啟；升遷制度略有接近、安全人力未解；'
-                                              'KORAIL 罷工時計畫（KTX 77.1%、首都圈電鐵 75.4%）'),
-        ('12/9 21:43', 'YTN', SRC['ytn'], '21:43 於 KORAIL 首爾本部：實務協商超過5小時、21:00 本協商重啟、'
-                                            '人力與部分升遷未解、今晚未設期限'),
-        ('12/10 00:02', '朝鮮日報', SRC['chosun'], '同一協議，該報記為23:50；罷工取消、列車照常'),
-        ('12/10 00:54', '韓聯社', SRC['yonhap_deal'],
-         '9小時協商後於23:55達成暫定協議；罷工取消，10日全線照常'),
-        ('12/10 03:52', 'YTN', SRC['ytn_morning'], '晨間報導：通勤列車照常，待會員投票'),
-        ('12/10 15:57', 'Money Today', SRC['mt_vote'], '工會表示會員投票約在協議後一週，日期未定'),
-        ('12/9 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '12/10–12/11 首爾預報'),
+        ('12/10 16:44', '首爾市 — 內孫安', SRC['seoul_light'],
+         '首爾光化門燈光節 12/11–1/10、18:00–23:00；立面 18:00 起每 30 分鐘一晚 10 場、最後 22:30，'
+         '至 1/3；市廳觀景台夜間開放 12/11–2/9，週日也開'),
+        ('12/10 16:08', '首爾市 — 內孫安', SRC['seoul_night'],
+         '歲末深夜交通方案：計程車增 1,000 輛、4 站臨時站 12/11・17・18・24 的 23:30–01:00、87 條'
+         '路線末班車 12/17–31 延到 01:00、貓頭鷹公車 140→168 輛、取締 12/7–26'),
+        ('12/10', '首爾冬季慶典', SRC['festival'],
+         '7 個場地與期間；光化門市集 17:30–22:00，週五、六到 22:30'),
+        ('12/10', '首爾冬季慶典 — 節目', SRC['festival_prog'],
+         '各場地官方時間（燈光 18:00–23:00）與溜冰場入場費 ₩1,000'),
+        ('12/11 9:00', 'Apple Weather',
+         'https://developer.apple.com/weatherkit/data-source-attribution/',
+         '今晚首爾預報：多雲時晴、3–6°C、無降水'),
     ],
-    'foot': 'Korea Travel Bible · 免費、免註冊，本頁沒有任何聯盟行銷連結。'
-            '若與營運方公告不同，以營運方為準。',
+    'foot': ('Korea Travel Bible · 免費、免註冊，本頁沒有任何聯盟行銷連結。'
+             '若與市府或主辦單位的公告不同，以他們為準。'),
 }
 
 PAGES['cn'] = {
     'path': 'cn/alerts/index.html', 'lang_attr': 'zh-CN', 'locale': 'zh_CN',
-    'title': '韩国铁路罢工12/10 取消｜列车照常运行',
-    'desc': ('原定 12/10 09:00 的 KORAIL 无限期罢工，因 12/9 23:55 达成临时协议而取消。'
-             'KTX、SRT、普通列车与首都圈电铁12/10也照常运行，现在仍是正常时刻表。'),
+    'title': '首尔光化门灯光节今晚开幕，免费入场',
+    'desc': ('首尔光化门灯光节与光化门市集今晚开幕，免费、免预约，1/10 前每晚 18:00–23:00。'
+             '岁末深夜公交、夜猫子公交与出租车候车点同步启动。'),
     'kicker': 'Korea Travel Bible · 韩国交通提醒',
-    'h1': '12月10日韩国铁路罢工：取消 — 列车照常运行',
-    'sub': '2026年12月11日 07:00（韩国时间）核对。罢工已取消，时刻表维持正常。KORAIL 与工会于12月9日23:55达成临时协议，'
-           '罢工原定的12月10日全线照常运行，11日也没有新的预告；剩下工会会员投票，工会表示约在协议后一周举行。',
-    'badge': '罢工取消 — 照常运行',
+    'h1': '12月11日首尔：光化门灯光节今晚开幕',
+    'sub': '2026年12月11日 09:30（韩国时间）核对。今天起首尔的行程有两件事改变。光化门广场的「首尔'
+           '光化门灯光节」18:00 开幕，1月10日前每晚 18:00–23:00，免费、免门票免预约；广场南侧的光化门'
+           '市集今晚开到 22:30。首尔市的岁末深夜交通方案今晚同步启动：4 个车站 23:30 起设临时出租车'
+           '候车点，12月17日起 87 条公交线路末班车延到 01:00，夜猫子公交也增 28 辆。铁路罢工仍维持'
+           '取消。',
+    'badge': '今晚开幕 — 免费入场',
     'calm': True,
-    'status_b': 'KORAIL 与铁道工会于12月9日23:55、最后一轮协商开始约9小时后达成临时协议，原定12月10日09:00开始的'
-                '无限期罢工因此取消。当天 KTX、SRT、普通列车与其自行运营的首都圈电铁全部按正常时刻表运行，'
-                '之后也维持正常。还剩一步：工会会员投票，工会表示约在协议后一周举行。',
+    'status_b': '第五届「首尔光化门灯光节」今晚 18:00 在光化门与广场北侧开幕：投在门体上的 6 件媒体'
+                '立面作品、广场上的光雕展，以及南侧的圣诞市集村。不必门票、不必预约，1月10日前每晚'
+                '亮灯。回家的方式也跟着改变：首尔市岁末方案今晚在 4 个车站设临时出租车候车点，12月17日'
+                '起 87 条线路末班公交开到 01:00。',
     'status_rows': [
-        ('罢工', '取消 — 12/10 09:00 的启动已取消'),
-        ('协议', '12/9 23:55 达成临时协议（15:00 起的协商）'),
-        ('协议内容', '安全人力补充、晋升制度改革、撤销2人1房规定、宿舍与值勤处改善'),
-        ('12/10・11 的列车', '两天全线正常时刻表：KTX、SRT、普通列车、首都圈电铁'),
-        ('接下来', '工会会员投票，工会表示约在协议后一周，日期未定'),
-        ('若被否决', '工会可再次预告罢工；若发生，本页当天改写'),
+        ('亮灯', '12/11–1/10 每晚 18:00–23:00，免费'),
+        ('媒体立面', '光化门上每 30 分钟、18:00 起每晚 10 场，最后一场 22:30 — 仅到 1/3'),
+        ('市集', '广场南侧，开到 22:00（周五、六 22:30），至 1/10'),
+        ('今晚免费', '免门票、免预约、免 App，广场任何人都能进'),
+        ('今晚出租车', '23:30–01:00，首尔站、龙山站、江南站、水西站临时候车点'),
+        ('末班公交', '12/17 起 87 条线路延到 01:00（周日、公休日除外）'),
+        ('列车', '正常运行。12/10 铁路罢工仍取消，工会会员投票尚未举行'),
     ],
-    'tl_h': '走到今天的这两周',
+    'tl_h': '今晚时间表',
     'tl': [
-        ('11/26–12/4', '同一工会的遵法斗争：列车照开但晚点。12/4 结束，12/5 起恢复正常时刻表。'),
-        ('12/8 13:00–15:00', '第4次本协商在 KORAIL 首尔本部举行，两小时后中断；安全人力与晋升制度仍无交集。'),
-        ('12/9 09:00', '政府联合非常对策本部启动，国土部与铁道运营方进驻，罢工期间持续运作。'),
-        ('12/9 10:36', '首尔市公布替代运输方案：与 KORAIL 连营的1・3・4号线每日增开18班、'
-                         '电车5编组待命，预计每天多载约3万6千人。'),
-        ('12/9 15:00', '按工种的实务协商开始。工会表示晋升制度略有进展，安全人力完全没有。'),
-        ('12/9 20:50', '第4次本协商在 KORAIL 重启，距中断一天。工会表示是资方要求重启。'),
-        ('12/9 21:00', '期限到了，既没共识也没破裂，双方都留在桌前。'),
-        ('12/9 23:55', '达成临时协议：安全人力补充、晋升制度改革、撤销2人1房规定、改善宿舍与值勤处。'
-                        '工会取消罢工，12/10的出阵式也一并取消。'),
-        ('12/10 04:10', '本页在此改写：没有罢工，正常时刻表，只剩会员投票。'),
-        ('12/10 09:00', '原本罢工开始的时刻。并未发生，列车照常运行。'),
-        ('12/10 14:00', '光化门、釜山站、大田站原定的出阵式已取消。'),
-        ('12/11 06:30', '预告撤下后的第二天早上，也没有停运公告。会员投票约在协议后一周，日期尚未公布。'),
+        ('17:13', '日落。广场已被市集与店家灯光点亮，光化门 18:00 亮灯。'),
+        ('17:30', '光化门市集在南侧开场：巨大圣诞树、手作杂货、美食。周五、六开到 22:30。'),
+        ('18:00', '首尔光化门灯光节开幕：光化门第一场媒体立面演出，光雕同时点亮。'),
+        ('18:00–22:30', '每 30 分钟一场，每晚 10 场，最后一场 22:30 开始。此演出只到 1/3。'),
+        ('21:00–22:00', '市厅天空观景台（8–9 层）周五、六开到 22:00，免费免预约，一层机器人咖啡旁'
+                        '有专用电梯。'),
+        ('22:30', '最后一场开演，市集收摊（周五、六）。'),
+        ('23:00', '熄灯。地铁还在运行，末班车约在午夜前后。'),
+        ('23:30–01:00', '首尔站、龙山站、江南站、水西站设临时出租车候车点，有人引导。12/17、18、24 '
+                        '同样运营。'),
+        ('00:00–02:00', '夜猫子公交（N 字线路，周二至周六）整夜运行；12/17 起增 28 辆，集中在 '
+                        '01:00–02:00。'),
+        ('12/17–31', '经过 11 个据点的 87 条线路末班公交到 01:00（周日、公休日不延长）。'),
     ],
-    'aff_h': '如果罢工真的开始',
-    'aff_lead': '以下都不适用：罢工在开始前就取消了。这些是运营方公布的罢工时计划，'
-                '保留在页面上，以备会员投票否决时使用。',
+    'aff_h': '有什么、在哪里',
+    'aff_lead': '一个节庆、7 个场地，12月11日–1月31日。其中 5 处在广场步行 20 分钟内。',
     'aff': [
-        ('KTX・SRT', '高速列车减班。KORAIL 的罢工时计划为 KTX 77.1%、自行运营的首都圈电铁 75.4%、'
-                     '新村号 59.1%、无穷花号 62.5%；2024 年罢工时 KTX 为 66.8%。'),
-        ('新村号・无穷花号・Nuri-ro・ITX-Maum', '普通列车按减班时刻表运行。'),
-        ('1・3・4号线', '这三条线同时有首尔交通公社和 KORAIL 的列车。KORAIL 区段（1号线郊区段、'
-                        '3・4号线的 KORAIL 区段）可能减班；公社自己的列车不受影响。'),
-        ('京义中央线・京春线・水仁盆唐线・京江线', 'KORAIL 运营的广域线路减班。2024 年京义中央线高峰维持 90%，'
-                                                    '其余时段约 60%。'),
-        ('全国', '圣诞节前一周、家人返乡的同一批日子，长途座位会变少。'),
+        ('首尔光化门灯光节', '光化门与广场北侧，12/11–1/10，18:00–23:00。按门的屋顶与门扇造型制作、'
+                             '由国内外艺术家创作的 6 件媒体立面作品，加上光雕展。主题「允瑟：时间的'
+                             '水面」— 映在水上的光。'),
+        ('光化门市集', '广场南侧与世宗路公园一带，12/11–1/10，17:30–22:00（周五、六到 22:30）。'
+                       '围着巨大圣诞树的圣诞村：小店手作杂货、季节美食、拍照区。'),
+        ('市厅天空观景台', '市厅 8–9 层，免费免预约：周一–四到 21:00，周五、六到 22:00，周日也开放 '
+                           '10:00–21:00（至 2/9）。可以从上往下看整片灯海。'),
+        ('首尔灯笼节', '清溪川，12/11–1/31，18:00–23:00，免费。韩纸灯笼与光雕沿水岸排列，从广场往东'
+                       '走 10 分钟。'),
+        ('首尔广场溜冰场', '首尔广场，12/18–2/9，₩1,000（含冰鞋与头盔）。周日–四 10:00–21:30，'
+                           '周五、六到 00:30。比亮灯晚一周开始。'),
     ],
-    'ok_h': '今天照常运行的部分',
+    'ok_h': '23:00 之后怎么回家',
     'ok': [
-        ('机场铁道 AREX', '另一家公司（机场铁道株式会社）。11月13日劳资已谈成，本来就不属于这次罢工；'
-                          '开往仁川机场的直达车与普通车照常运行。'),
-        ('首尔地铁 1〜8号线', '首尔交通公社11月25日的罢工已取消，公社运营的线路今天按正常时刻表；'
-                              '1・3・4号线上的 KORAIL 列车也照常运行。'),
-        ('9号线・仁川1・2号线', '没有罢工，照常运行。'),
-        ('市内巴士・机场巴士', '照常运行。首尔市原本为罢工准备了344条路线延长高峰1小时的方案，'
-                               '今天按正常时刻表。'),
+        ('今晚的出租车点', '首尔站、龙山站、江南站、水西站，12/11、17、18、24 的 23:30–01:00。市政府与'
+                           '车队人员在现场维持排队秩序，下雨下雪也在不影响行车的范围内运营。'),
+        ('出租车增量', '岁末夜晚追加 1,000 辆。周四、周五 22:00–02:00 的每小时平均从 11 月的 23,200 '
+                       '辆提高到 24,200 辆。'),
+        ('末班公交 01:00', '经过 11 个据点（弘大入口、江南站、钟路2街、永登浦、新村、驿三、汝矣岛、'
+                           '建大入口、首尔站、明洞、九老站）的 87 条线路，12/17–31 延长。周日与公休日'
+                           '不延长，照平常时刻。'),
+        ('夜猫子公交', '深夜公交 14 条线路，12/17 起每晚 140 辆增为 168 辆（周二–六）。多出的 28 辆'
+                       '集中在 01:00–02:00，普通公交末班之后仍有车。'),
+        ('按表收费', '首尔市 12/7–26 在明洞、弘大、江南等 6 个路段 17 处，15:00–01:00（周日除外）'
+                     '加强查处。向外籍乘客收取与计价器不符的金额是重点。请索取收据，有问题打 120'
+                     '（可英语）。'),
     ],
-    'city_h': '首尔市原本准备的',
-    'city_lead': '为一场没有发生的罢工，首尔市在12月9日10:36公布。今天不适用。',
+    'city_h': '今晚出发前',
+    'city_lead': '关于广场本身，四件值得知道的事。',
     'city': [
-        ('1・3・4号线', 'KORAIL 与首尔交通公社共同运营的三条线，每日增开18班：1号线首尔站–清凉里8班、'
-                        '3号线旧把拨–梧琴6班、4号线佛岩山（2024年前称堂岭）–舍堂4班。'
-                        '另有电车5编组待命，预计每天多载约3万6千人。'),
-        ('市内巴士', '344条路线的高峰集中发车各延长1小时：上午06:00–09:00（原07:00–09:00）、'
-                      '下午17:00–20:00（原17:00–19:00）。'),
-        ('实时信息', '公交站牌、道路电子屏与首尔市交通信息系统（topis.seoul.go.kr）可查实时位置。'),
-        ('照常不变', '首尔交通公社自行运营的区段、9号线、新林线、牛耳新设线照常运行。'),
+        ('免费', '灯光节与市集都免门票、免预约。唯一收费的是 12/18 起的首尔广场溜冰场 ₩1,000。'),
+        ('怎么去', '5 号线光化门站 9 号出口就在广场，7 号出口在广场南端；站内的獬豸庭园连通道从马路下方'
+                   '穿过，冷天很好用。3 号线景福宫站、1、2 号线市厅站各一站。附近 109 处已核对地点都在'
+                   '同一张地图上。'),
+        ('人潮', '开幕夜与周末晚上最挤，平日 20:00 后比较松。首尔市在数据门户公开光化门・德寿宫的'
+                 '实时拥挤度。'),
+        ('穿着', '晚上 3–6°C，无雨、多云间晴。广场没有遮挡，世宗大路的风会灌进来：保暖外套、手套、'
+                 '好站的鞋。'),
     ],
-    'wx_h': '12月10日下雨，11日较干',
-    'wx_b': '12月10日首尔整日小雨，3〜6°C，降雨概率 96%。11日比较干，但不算晴：多云时晴，3〜8°C，'
-            '预报有零星小雨。列车照常，所以只需要考虑天气：待在一条线上，或待在室内。',
-    'act_h': '三种情况 — 现在的状况',
+    'wx_h': '今晚首尔：无雨，3–6°C',
+    'wx_b': '今晚没有降雨预报：18:00–23:00 多云间晴，开幕时 6°C、23:00 降到 3°C，降水概率 0%。'
+            '周六更冷更晴，−2 至 5°C。日落 17:13，所以第一场演出时天已全暗，灯光直接映在夜空里。',
+    'act_h': '三种情况 — 现在怎么看',
     'act': [
-        ('12/11–13 从仁川机场出境', '照原定计划即可。机场铁道与机场巴士都运行，到首尔站的 KORAIL 列车也照常。'
-                                    '多留一点天气的余裕就好。'),
-        ('手上有 12/11 以后的 KTX・SRT 车票', '照车票搭乘。没有减班时刻表，也没有退票问题。'
-                                              '10日也照常运行。前一晚确认车次，跟平常一样就好。'),
-        ('12/11–13 待在首尔', '所有线路与巴士都照常，光化门14:00的出阵式也取消了，没有需要避开的广场。'
-                              '照雨天计划走就好。'),
+        ('今晚在首尔', '18:00 第一场演出去，或平日 20:00 后人少些。乘 5 号线到光化门站；若待到 '
+                       '23:00 之后，走到首尔站的出租车点或乘夜猫子公交。'),
+        ('12/11–13 有 KTX、SRT 或航班', '不受影响。列车与机场铁路都按正常时刻运行，12/10 的铁路罢工'
+                                        '已取消，只剩工会会员投票。'),
+        ('12/17–31 会晚归', '87 条线路末班公交到 01:00（周日、公休日除外），夜猫子公交周二–六有 168 '
+                            '辆，01:00 结束也回得去。出租车点只有四个晚上，其余靠 App 或排队。'),
     ],
-    'free_h': '免费的替代方式',
-    'free_lead': '不用注册、不用付款、不用安装。',
+    'free_h': '免费规划今晚',
+    'free_lead': '免注册、免付费、免安装。',
     'free': [
-        ('把今天路线排到每一站', L('cn', 'dayroute')),
-        ('地铁与机场铁道全线图', L('cn', 'transit')),
+        ('按站排出今晚的路线', L('cn', 'dayroute')),
+        ('含票价的地铁路线图', L('cn', 'transit')),
         ('机场到酒店：时间与票价', L('cn', 'calc')),
-        ('雨天也能去的首尔 23 处', L('cn', 'rain')),
-        ('你附近现在开着的 — 109 处已核对', L('cn', 'nearby')),
+        ('首尔夜里还开着的地方', L('cn', 'night')),
+        ('你附近现在有开的 — 已核对 109 处', L('cn', 'nearby')),
     ],
     'chk_h': '自己确认',
     'chk': [
-        ('KORAIL', 'https://www.letskorail.com', '逐班次的停运与减班时刻表，以及 KORAIL Talk App。'),
-        ('机场铁道（AREX）', 'https://www.arex.or.kr', '机场铁道公告。'),
-        ('首尔交通公社', 'https://www.seoulmetro.co.kr', '各线路运行信息。'),
-        ('国土交通部', 'https://www.molit.go.kr', '政府的非常运输对策。'),
+        ('首尔冬季庆典', 'https://winterfestival.co.kr/en/', '官方节目表与各场地时间。'),
+        ('首尔光化门灯光节', 'https://www.seoullightgwanghwamun.com/en', '活动官网：作品与演出时间。'),
+        ('实时拥挤度', 'https://data.seoul.go.kr/SeoulRtd/map', '首尔市光化门・德寿宫实时人潮地图。'),
+        ('TOPIS', 'https://topis.seoul.go.kr/', '公交到站、夜猫子公交路线与路况（市交通信息中心）。'),
+        ('首尔市（英文）', 'https://english.seoul.go.kr/',
+         '市府公告。120 茶山客服可英语应对，1330 观光热线 24 小时。'),
     ],
     'faq_h': '常见问题',
     'faq': [
-        ('现在正在罢工吗？', '没有。原定12/10 09:00开始的罢工，因12/9 23:55达成临时协议而取消，'
-                              '今天全线按正常时刻表运行。'),
-        ('机场铁道会开吗？', '会。AREX 是另一家公司，本来就不属于这次争议。'),
-        ('12/11・12 的 KTX 会开吗？', '会，按原本时刻运行。这次争议没有停运，10日也照常。不需要改票或退票。'),
-        ('这样就确定了吗？', '还没。临时协议还要经工会会员投票，工会表示约在协议后一周，日期未定。'
-                               '若被否决，工会可以再次预告罢工，届时 KORAIL 会先公布减班时刻表；本页也会在当天改写。'),
-        ('谈成了什么？', '据工会说明，包括安全人力补充、晋升制度改革、撤销2人1房规定，'
-                           '以及改善宿舍与值勤处。'),
-        ('对12月下半的行程有影响吗？', '目前没有。预告已撤下、时刻表正常。若投票否决，可能出现新的预告，'
-                                        '届时本页会反映。'),
+        ('看灯需要门票吗？', '不用。首尔光化门灯光节与光化门市集都免费、免预约，走进广场就看得到。'
+                             '唯一收费的是首尔广场溜冰场 ₩1,000，那个可以预约。'),
+        ('几点去比较好？', '18:00 第一场，光化门正好亮灯。平日 20:00 后最松，周五、六晚上最挤'
+                           '（市集开到 22:30）。'),
+        ('媒体立面每晚都有吗？', '每晚 18:00 起每 30 分钟一场，一晚 10 场，最后一场 22:30 开始，'
+                                 '但只到 1/3。1/4–10 只剩光雕与市集，没有立面演出。'),
+        ('看完灯怎么回家？', '地铁开到接近午夜。之后可以到临时出租车点（12/11、17、18、24 的 '
+                             '23:30–01:00，首尔站、龙山、江南、水西）或乘夜猫子公交（周二–六）。'),
+        ('公交真的开到 01:00 吗？', '12/17–31 是：经过 11 个据点的 87 条线路，末班车 01:00 前到达'
+                                    '据点站。周日与公休日不延长，而且延长是 17 日才开始，不是今晚。'),
+        ('出租车可以刷卡吗？', '首尔出租车几乎都能刷卡，价钱就是计价器金额。若被要求固定价或高于计价器，'
+                               '那正是市府查处到 12/26 的行为：记下车号打 120。'),
+        ('铁路罢工还在吗？', '没有。12/10 的罢工在 12/9 23:55 取消，之后所有列车按正常时刻运行。'
+                             '工会会员投票还没举行，仍可能有新预告，届时本页会更新。'),
+        ('下雨或下雪怎么办？', '灯光节照常亮灯，出租车点也在雨雪中运营。市集在户外，清溪川沿线的'
+                               '遮雨步道与市厅观景台是躲雨的选择。'),
     ],
     'src_h': '资料来源',
     'src': [
-        ('12/8 17:06', '韩联社', SRC['yonhap'], '第4次协商中断与 12/9 21:00 的工会期限'),
-        ('12/8 15:47', 'Newsis', SRC['newsis'], '同一内容，以工会的说法'),
-        ('12/9 03:00', 'Money Today', SRC['mt'], '12/9 国土部会议、75% 目标、2024 年的 66.8%'),
-        ('12/9 00:57', '首尔新闻', SRC['seoulpn'], '京畿道与仁川的巴士与轻轨、KORAIL 运营区段'),
-        ('12/9 10:36', '韩联社', SRC['yonhap_seoul'],
-         '首尔市非常运输对策：增开18班、344条巴士路线、每天多载约3万6千人'),
-        ('12/9 10:29', '财经新闻（韩联社）', SRC['fnnews'],
-         '仍未解决的争点（人力、晋升制度、宿舍）与最后一刻谈成的可能'),
-        ('12/9 21:07', '京乡新闻', SRC['khan'], '本协商20:50重启；晋升制度略有接近、安全人力未解；'
-                                              'KORAIL 罢工时计划（KTX 77.1%、首都圈电铁 75.4%）'),
-        ('12/9 21:43', 'YTN', SRC['ytn'], '21:43 在 KORAIL 首尔本部：实务协商超过5小时、21:00 本协商重启、'
-                                            '人力与部分晋升未解、今晚未设期限'),
-        ('12/10 00:02', '朝鲜日报', SRC['chosun'], '同一协议，该报记为23:50；罢工取消、列车照常'),
-        ('12/10 00:54', '韩联社', SRC['yonhap_deal'],
-         '9小时协商后于23:55达成临时协议；罢工取消，10日全线照常'),
-        ('12/10 03:52', 'YTN', SRC['ytn_morning'], '晨间报道：通勤列车照常，待会员投票'),
-        ('12/10 15:57', 'Money Today', SRC['mt_vote'], '工会表示会员投票约在协议后一周，日期未定'),
-        ('12/9 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '12/10–12/11 首尔预报'),
+        ('12/10 16:44', '首尔市 — 内孙安', SRC['seoul_light'],
+         '首尔光化门灯光节 12/11–1/10、18:00–23:00；立面 18:00 起每 30 分钟一晚 10 场、最后 22:30，'
+         '至 1/3；市厅观景台夜间开放 12/11–2/9，周日也开'),
+        ('12/10 16:08', '首尔市 — 内孙安', SRC['seoul_night'],
+         '岁末深夜交通方案：出租车增 1,000 辆、4 站临时点 12/11・17・18・24 的 23:30–01:00、87 条'
+         '线路末班车 12/17–31 延到 01:00、夜猫子公交 140→168 辆、查处 12/7–26'),
+        ('12/10', '首尔冬季庆典', SRC['festival'],
+         '7 个场地与期间；光化门市集 17:30–22:00，周五、六到 22:30'),
+        ('12/10', '首尔冬季庆典 — 节目', SRC['festival_prog'],
+         '各场地官方时间（灯光 18:00–23:00）与溜冰场入场费 ₩1,000'),
+        ('12/11 9:00', 'Apple Weather',
+         'https://developer.apple.com/weatherkit/data-source-attribution/',
+         '今晚首尔预报：多云间晴、3–6°C、无降水'),
     ],
-    'foot': 'Korea Travel Bible · 免费、免注册，本页没有任何联盟推广链接。'
-            '若与运营方公告不同，以运营方为准。',
+    'foot': ('Korea Travel Bible · 免费、免注册，本页没有任何联盟推广链接。'
+             '若与市府或主办方的公告不同，以他们为准。'),
 }
 
 PAGES['es'] = {
     'path': 'es/alerts/index.html', 'lang_attr': 'es', 'locale': 'es_ES',
-    'title': 'Huelga de trenes en Corea cancelada: KTX y metro normales',
-    'desc': ('La huelga de KORAIL del 10 dic se desconvocó con un acuerdo provisional el 9 dic. '
-             'KTX, SRT, trenes convencionales y metro de Seúl circulan con normalidad.'),
+    'title': 'Seúl: luces de Gwanghwamun gratis desde hoy',
+    'desc': ('Las luces de Gwanghwamun y su mercado abren hoy, gratis, de 18:00 a 23:00 hasta el '
+             '10 de enero. Autobuses y taxis nocturnos hasta fin de año.'),
     'kicker': 'Korea Travel Bible · avisos de viaje',
-    'h1': 'Huelga de trenes en Corea el 10 de diciembre: desconvocada, todo circula con normalidad',
-    'sub': 'Revisado el viernes 11 de diciembre de 2026, 07:00 KST. La huelga está desconvocada y el '
-           'horario es normal: KORAIL y el sindicato llegaron a un acuerdo provisional a las 23:55 del '
-           '9 de diciembre; el 10 de diciembre, el día para el que estaba convocada, circularon todos '
-           'los trenes con normalidad, y no hay ningún aviso vigente para el 11. Queda un paso: la '
-           'votación de los afiliados, que el sindicato prevé para alrededor de una semana después '
-           'del acuerdo.',
-    'badge': 'HUELGA SUSPENDIDA — SERVICIO NORMAL',
+    'h1': 'Seúl, 11 de diciembre: las luces de Gwanghwamun se encienden esta noche',
+    'sub': 'Revisado el viernes 11 de diciembre de 2026, 09:30 KST. Hoy cambian dos cosas para un '
+           'viaje a Seúl. El festival de luz de Gwanghwamun abre a las 18:00 en la plaza y se repite '
+           'cada noche hasta el 10 de enero, gratis y sin entrada; el mercado de Gwanghwamun ocupa el '
+           'lado sur de la plaza hasta las 22:30. Y esta noche arranca el plan de transporte nocturno '
+           'de fin de año: paradas de taxi en cuatro estaciones desde las 23:30, el último autobús a '
+           'la 01:00 en 87 rutas desde el 17 de diciembre y 28 autobuses búho más. La huelga de '
+           'trenes sigue desconvocada.',
+    'badge': 'ABIERTO HOY — GRATIS',
     'calm': True,
-    'status_b': 'KORAIL y el sindicato ferroviario alcanzaron un acuerdo provisional a las 23:55 '
-                'del 9 de diciembre, nueve horas después de empezar la última ronda, y el sindicato '
-                'suspendió la huelga general que habría empezado el 10 de diciembre a las 09:00. Ese '
-                'día todos los trenes circularon con el horario normal —KTX, SRT, convencionales y '
-                'las líneas metropolitanas que opera KORAIL— y el horario sigue normal. Queda un '
-                'paso: el acuerdo será definitivo cuando lo aprueben los afiliados en votación, que '
-                'el sindicato prevé para alrededor de una semana después del acuerdo.',
+    'status_b': 'La quinta edición de Seoul Light Gwanghwamun abre a las 18:00 en la puerta de '
+                'Gwanghwamun y el lado norte de la plaza: seis obras de fachada hechas para la propia '
+                'puerta, esculturas de luz por la plaza y un mercadillo navideño en el lado sur. No '
+                'hace falta entrada ni reserva y las luces se encienden cada noche hasta el 10 de '
+                'enero. La vuelta a casa también cambia: el plan de fin de año pone paradas de taxi '
+                'en cuatro estaciones esta noche y, desde el 17 de diciembre, el último autobús de 87 '
+                'rutas llega a la 01:00.',
     'status_rows': [
-        ('Huelga', 'suspendida: el inicio del 10 de diciembre a las 09:00 se desconvocó'),
-        ('Acuerdo', 'provisional, a las 23:55 del 9 dic, tras negociar desde las 15:00'),
-        ('Qué se acordó', 'personal de seguridad, ascensos, retirada de la norma de dos por '
-                          'habitación, alojamientos'),
-        ('Trenes, 10 y 11 dic', 'horario normal en todas las líneas, ambos días: KTX, SRT, '
-                                'convencionales, metro'),
-        ('Pendiente', 'la votación de los afiliados, prevista para alrededor de una semana después; '
-                      'la fecha no está fijada'),
-        ('Si la rechazan', 'el sindicato puede convocar la huelga otra vez; ese día se reescribe esta '
-                           'página'),
+        ('Luces', '11 dic – 10 ene, cada noche 18:00–23:00, gratis'),
+        ('Fachada', 'en la puerta, cada 30 min desde las 18:00, 10 pases, último 22:30 — solo hasta el 3 de enero'),
+        ('Mercado', 'lado sur de la plaza, hasta 22:00 (vie–sáb 22:30), hasta el 10 de enero'),
+        ('Hoy, gratis', 'sin entrada, sin reserva y sin app: la plaza es de todos'),
+        ('Taxi hoy', 'paradas temporales 23:30–01:00 en Seúl, Yongsan, Gangnam y Suseo'),
+        ('Último bus', 'a la 01:00 en 87 rutas desde el 17 dic, salvo domingos y festivos'),
+        ('Trenes', 'normal: la huelga del 10 dic sigue desconvocada, el voto sigue pendiente'),
     ],
-    'tl_h': 'Las dos semanas que trajeron hasta aquí',
+    'tl_h': 'Esta noche, hora a hora',
     'tl': [
-        ('26 nov – 4 dic', 'Huelga de celo del mismo sindicato: los trenes salían, con retraso. '
-                           'Terminó el 4 dic y desde el 5 dic los horarios son normales.'),
-        ('8 dic, 13:00–15:00', 'Cuarta negociación en la sede de KORAIL en Seúl. Se rompió a las dos '
-                               'horas: siguen lejos en personal de seguridad y ascensos.'),
-        ('9 dic, 09:00', 'Abre el centro conjunto de emergencia del Gobierno, con el ministerio y los '
-                          'dos operadores ferroviarios, mientras dure la huelga.'),
-        ('9 dic, 10:36', 'El Ayuntamiento de Seúl anuncia su plan: 18 trenes más al día en las líneas '
-                          '1, 3 y 4, cinco trenes en reserva y capacidad para unos 36.000 viajeros '
-                          'más al día.'),
-        ('9 dic, 15:00', 'Empiezan las negociaciones técnicas por categoría. El sindicato dice que '
-                         'los ascensos se acercaron algo y el personal de seguridad nada.'),
-        ('9 dic, 20:50', 'Se reanuda la cuarta negociación principal en KORAIL, un día después de '
-                         'romperse; según el sindicato, la pidió la empresa.'),
-        ('9 dic, 21:00', 'Llega el plazo sin acuerdo ni ruptura: los dos siguen en la mesa.'),
-        ('9 dic, 23:55', 'Acuerdo provisional: personal de seguridad, ascensos, retirada de la norma '
-                         'de dos por habitación y mejores alojamientos. El sindicato suspende la '
-                         'huelga y cancela los actos del 10 de diciembre.'),
-        ('10 dic, 04:10', 'Aquí se reescribe la página: sin huelga, horario normal y solo queda la '
-                          'votación de los afiliados.'),
-        ('10 dic, 09:00', 'A esta hora habría empezado la huelga. No empezó: los trenes circularon '
-                          'con normalidad.'),
-        ('10 dic, 14:00', 'Se cancelaron los actos de Gwanghwamun, la estación de Busan y la de '
-                          'Daejeon.'),
-        ('11 dic, 06:30', 'Segunda mañana sin aviso y sin ninguna alteración anunciada. La votación '
-                          'de los afiliados se prevé para alrededor de una semana después del '
-                          'acuerdo; aún no hay fecha.'),
+        ('17:13', 'Atardecer. El mercado y los escaparates ya iluminan la plaza; la puerta se enciende '
+                  'a las 18:00.'),
+        ('17:30', 'Abre el mercado en el lado sur: el árbol gigante, artesanía y comida. Viernes y '
+                  'sábado hasta las 22:30.'),
+        ('18:00', 'Abre Seoul Light Gwanghwamun: primer pase de fachada sobre la puerta y encendido de '
+                  'las esculturas de luz.'),
+        ('18:00–22:30', 'Un pase cada 30 minutos, diez por noche, el último a las 22:30. Solo hasta el '
+                        '3 de enero.'),
+        ('21:00–22:00', 'El mirador del Ayuntamiento (plantas 8 y 9) abre hasta las 22:00 viernes y '
+                        'sábado, gratis y sin reserva, ascensor junto a la cafetería de robots.'),
+        ('22:30', 'Empieza el último pase y cierra el mercado (viernes y sábado).'),
+        ('23:00', 'Se apagan las luces. El metro sigue: últimos trenes hacia medianoche.'),
+        ('23:30–01:00', 'Paradas de taxi en Seúl, Yongsan, Gangnam y Suseo, con personal en el sitio. '
+                        'También el 17, 18 y 24 de diciembre.'),
+        ('00:00–02:00', 'Autobuses búho (rutas N, de martes a sábado) toda la noche; desde el 17 de '
+                        'diciembre, 28 más entre la 01:00 y las 02:00.'),
+        ('17–31 dic', 'Último autobús a la 01:00 en 87 rutas por 11 puntos, salvo domingos y festivos.'),
     ],
-    'aff_h': 'Lo que habría sido un día de huelga',
-    'aff_lead': 'Nada de esto se aplica: la huelga se suspendió antes de empezar. Son las cifras '
-                'que la operadora tenía para un día de huelga, y se quedan aquí por si los afiliados '
-                'rechazan el acuerdo.',
+    'aff_h': 'Qué hay y dónde',
+    'aff_lead': 'Un festival, siete sedes, del 11 de diciembre al 31 de enero. Estas cinco están a '
+                'menos de 20 minutos a pie de la plaza.',
     'aff': [
-        ('KTX y SRT', 'menos trenes de alta velocidad. El plan de KORAIL para un día de huelga es '
-                      'el 77,1% de los KTX y el 75,4% del metro que opera, con Saemaeul al 59,1% y '
-                      'Mugunghwa al 62,5%; en la huelga de 2024, KTX circuló al 66,8%.'),
-        ('Saemaeul, Mugunghwa, Nuri-ro, ITX-Maum', 'trenes convencionales con horario reducido.'),
-        ('Líneas 1, 3 y 4', 'en estas líneas circulan trenes de Seoul Metro y de KORAIL. Los tramos '
-                            'de KORAIL (la parte exterior de la línea 1 y los tramos de KORAIL de '
-                            'las líneas 3 y 4) pueden perder trenes; los de Seoul Metro no están en huelga.'),
-        ('Gyeongui–Jungang, Gyeongchun, Suin–Bundang, Gyeonggang', 'líneas de cercanías de KORAIL, '
-                                                                   'con menos trenes. En 2024, '
-                                                                   'Gyeongui–Jungang mantuvo el 90% '
-                                                                   'en hora punta y cerca del 60% el '
-                                                                   'resto del día.'),
-        ('Todo el país', 'menos plazas de largo recorrido en la semana antes de Navidad, justo '
-                         'cuando viajan las familias.'),
+        ('Seoul Light Gwanghwamun', 'La puerta de Gwanghwamun y el lado norte de la plaza, 11 dic – '
+                                    '10 ene, 18:00–23:00. Seis obras de fachada creadas para el '
+                                    'tejado y las puertas del monumento por artistas coreanos e '
+                                    'internacionales, y una exposición de esculturas de luz. Tema: '
+                                    '«Yunseul, la superficie del tiempo», luz sobre el agua.'),
+        ('Mercado de Gwanghwamun', 'Lado sur de la plaza y la franja del parque Sejongno, 11 dic – '
+                                   '10 ene, 17:30–22:00, hasta las 22:30 viernes y sábado. Un pueblo '
+                                   'de Papá Noel en torno a un árbol gigante: artesanía de pequeños '
+                                   'talleres, comida de temporada y zonas para fotos.'),
+        ('Mirador del Ayuntamiento', 'Plantas 8 y 9 del Ayuntamiento, gratis y sin reserva: hasta las '
+                                     '21:00 de lunes a jueves, hasta las 22:00 viernes y sábado, y '
+                                     'abierto los domingos de 10:00 a 21:00 hasta el 9 de febrero. '
+                                     'Las luces se ven desde arriba.'),
+        ('Festival de farolillos', 'Arroyo Cheonggyecheon, 11 dic – 31 ene, 18:00–23:00, gratis. '
+                                   'Farolillos de papel hanji y esculturas de luz junto al agua, a '
+                                   'diez minutos a pie hacia el este.'),
+        ('Pista de hielo de Seoul Plaza', 'Seoul Plaza, del 18 de diciembre al 9 de febrero, ₩1.000 '
+                                          'con patines y casco; de 10:00 a 21:30 de domingo a jueves, '
+                                          'hasta las 00:30 viernes y sábado. Abre una semana después '
+                                          'de las luces.'),
     ],
-    'ok_h': 'Qué circula hoy con normalidad',
+    'ok_h': 'Volver a casa después de las 23:00',
     'ok': [
-        ('AREX, el tren del aeropuerto', 'es otra empresa (Airport Railroad Co.). Su conflicto se '
-                                         'cerró el 13 de noviembre y nunca entró en esta huelga: los '
-                                         'trenes exprés y los que paran en todas las estaciones van '
-                                         'a Incheon con normalidad.'),
-        ('Líneas 1–8 de Seoul Metro', 'la huelga del 25 de noviembre se desconvocó y sus líneas van '
-                                      'hoy con horario normal; los trenes de KORAIL de las líneas '
-                                      '1, 3 y 4 también circulan.'),
-        ('Línea 9, líneas 1 y 2 de Incheon', 'sin huelga: servicio normal.'),
-        ('Autobuses urbanos y del aeropuerto', 'servicio normal. Seúl tenía preparado alargar una '
-                                               'hora la hora punta de 344 rutas para un día de '
-                                               'huelga; hoy van con su horario habitual.'),
+        ('Paradas de taxi esta noche', 'Estaciones de Seúl, Yongsan, Gangnam y Suseo, de 23:30 a 01:00 '
+                                       'los días 11, 17, 18 y 24 de diciembre. Personal del '
+                                       'ayuntamiento y del sector ordena la cola, y la parada funciona '
+                                       'aunque llueva o nieve.'),
+        ('Más taxis', 'La ciudad suma 1.000 taxis para las noches de fin de año y sube la media por '
+                      'hora de los jueves y viernes entre las 22:00 y las 02:00 de 23.200 en noviembre '
+                      'a 24.200.'),
+        ('Último bus a la 01:00', '87 rutas de autobús por 11 puntos — Hongdae, estación de Gangnam, '
+                                  'Jongno 2-ga, Yeongdeungpo, Sinchon, Yeoksam, Yeouido, estación de '
+                                  'Konkuk, estación de Seúl, Myeongdong y estación de Guro — del 17 '
+                                  'al 31 de diciembre. Sin prórroga los domingos ni festivos.'),
+        ('Autobuses búho', '14 rutas nocturnas, de 140 a 168 autobuses por noche desde el 17 de '
+                           'diciembre, de martes a sábado. Los 28 extra circulan entre la 01:00 y las '
+                           '02:00, cuando ya no hay bus normal.'),
+        ('Paguen el taxímetro', 'La ciudad multa el cobro abusivo, la negativa y la luz apagada para '
+                                'elegir pasajeros de 15:00 a 01:00 hasta el 26 de diciembre en 17 '
+                                'puntos de Myeongdong, Hongdae y Gangnam, salvo domingos. Pida el '
+                                'recibo; el 120 atiende en inglés.'),
     ],
-    'city_h': 'Lo que Seúl tenía preparado',
-    'city_lead': 'El Ayuntamiento lo anunció el 9 de diciembre a las 10:36 para una huelga que no '
-                 'llegó. Hoy no se aplica.',
+    'city_h': 'Antes de ir esta noche',
+    'city_lead': 'Cuatro cosas sobre la plaza.',
     'city': [
-        ('Líneas 1, 3 y 4', '18 trenes más al día en las tres líneas que KORAIL comparte con Seoul '
-                            'Metro: 8 en la línea 1 entre Seoul Station y Cheongnyangni, 6 en la '
-                            'línea 3 entre Gupabal y Ogeum, 4 en la línea 4 entre Bulamsan '
-                            '(Danggogae hasta 2024) y Sadang. Cinco trenes más quedan en reserva y '
-                            'la ciudad calcula unos 36.000 viajeros adicionales al día.'),
-        ('Autobuses urbanos', '344 rutas alargan una hora su frecuencia de hora punta: de 06:00 a '
-                              '09:00 por la mañana (antes desde las 07:00) y de 17:00 a 20:00 por '
-                              'la tarde (antes hasta las 19:00).'),
-        ('Información en vivo', 'Las marquesinas de las paradas, los paneles de carretera y la web '
-                                 'de tráfico municipal topis.seoul.go.kr dan la posición real.'),
-        ('Siempre normal', 'Los tramos de Seoul Metro, la línea 9, la línea Sillim y la línea '
-                            'Ui-Sinseol circulan con normalidad.'),
+        ('Es gratis', 'Ni entrada ni reserva para las luces o el mercado. Lo único que cuesta dinero '
+                      'es la pista de hielo, ₩1.000 desde el 18 de diciembre.'),
+        ('Cómo llegar', 'La estación de Gwanghwamun (línea 5): la salida 9 da a la plaza y la 7 a su '
+                        'extremo sur, y el pasaje Haechi Madang cruza bajo la calle, algo que se '
+                        'agradece una noche fría. Gwanghwamun (línea 3) y City Hall (líneas 1 y 2) '
+                        'quedan a una parada. Los 109 lugares verificados están en un solo mapa.'),
+        ('Cuánta gente', 'La noche de apertura y los fines de semana son lo más lleno; entre semana '
+                         'después de las 20:00 hay menos gente. Seúl publica la ocupación en directo '
+                         'de Gwanghwamun y Deoksugung en su portal de datos.'),
+        ('Qué ponerse', 'De 3 a 6 °C durante la noche, sin lluvia y con nubes y claros. La plaza está '
+                        'a cielo abierto y el viento baja por Sejong-daero: capa de abrigo, guantes y '
+                        'calzado para estar de pie.'),
     ],
-    'wx_h': 'El 10 de diciembre llovió; el 11 está más seco',
-    'wx_b': 'El 10 de diciembre en Seúl hubo llovizna casi todo el día, 3–6 °C y un 96% de '
-            'probabilidad de lluvia. El 11 está más seco pero no seco: parcialmente nublado, 3–8 °C y '
-            'alguna llovizna en la previsión. Con los trenes en horario normal, el tiempo es lo único '
-            'que hay que planear: una sola línea, o algo bajo techo.',
-    'act_h': 'Tres casos: cómo están ahora',
+    'wx_h': 'Esta noche en Seúl: sin lluvia, 3–6 °C',
+    'wx_b': 'No hay lluvia prevista: nubes y claros de 18:00 a 23:00, 6 °C al abrir y 3 °C a las '
+            '23:00, 0% de probabilidad. El sábado será más frío y despejado, de −2 a 5 °C. El sol se '
+            'pone a las 17:13, así que el primer pase ya cae sobre un cielo negro.',
+    'act_h': 'Tres casos — cómo están ahora',
     'act': [
-        ('Vuelas desde Incheon el 11–13 dic', 've como tenías previsto: AREX y los autobuses del '
-                                              'aeropuerto funcionan, y los trenes de KORAIL a la '
-                                              'estación de Seúl también. Deja el margen de siempre '
-                                              'por el tiempo.'),
-        ('Tienes billete de KTX o SRT para el 11 dic o después', 'viaja con tu billete: no hay '
-                                                                 'horario reducido ni duda sobre la '
-                                                                 'cancelación. El 10 también circuló '
-                                                                 'todo con normalidad. Mira el número '
-                                                                 'de tren la noche anterior, como '
-                                                                 'siempre.'),
-        ('Estás en Seúl del 11 al 13 dic', 'todas las líneas y autobuses van con normalidad y el '
-                                           'acto de las 14:00 en Gwanghwamun se canceló, así que '
-                                           'no hay plaza que evitar. El plan para el tiempo sigue '
-                                           'igual.'),
+        ('Esta noche en Seúl', 'Vaya a las 18:00 al primer pase, o después de las 20:00 si es entre '
+                               'semana. Línea 5 hasta Gwanghwamun; si se queda después de las 23:00, '
+                               'acerquesé a la parada de taxi de la estación de Seúl o tome un bus '
+                               'búho.'),
+        ('Un KTX, SRT o vuelo del 11 al 13 de diciembre', 'No le afecta. Trenes y AREX van con su '
+                                                          'horario normal: la huelga del 10 de '
+                                                          'diciembre se desconvocó y solo falta el '
+                                                          'voto de los afiliados.'),
+        ('Una noche larga del 17 al 31 de diciembre', 'El último bus sale a la 01:00 en 87 rutas, salvo '
+                                                     'domingos y festivos, y hay 168 autobuses búho de '
+                                                     'martes a sábado, así que terminar a la 01:00 es '
+                                                     'viable. Las paradas de taxi son solo cuatro '
+                                                     'noches.'),
     ],
-    'free_h': 'Cómo moverse gratis',
-    'free_lead': 'Sin cuenta, sin pagos, sin instalar nada.',
+    'free_h': 'Planear la noche gratis',
+    'free_lead': 'Sin cuenta, sin pago y sin instalar nada.',
     'free': [
-        ('Arma la ruta de hoy, parada por parada', L('es', 'dayroute')),
-        ('El mapa completo del metro y del tren del aeropuerto', L('es', 'transit')),
-        ('Del aeropuerto a tu hotel: tiempo y tarifa', L('es', 'calc')),
-        ('23 lugares de Seúl que funcionan con lluvia', L('es', 'rain')),
-        ('Qué está abierto cerca de ti: 109 lugares comprobados', L('es', 'nearby')),
+        ('La ruta de esta noche, parada a parada', L('es', 'dayroute')),
+        ('El mapa del metro con tarifas', L('es', 'transit')),
+        ('Del aeropuerto al hotel: tiempo y tarifa', L('es', 'calc')),
+        ('Dónde sigue abierto de noche en Seúl', L('es', 'night')),
+        ('Qué está abierto cerca de ti — 109 lugares verificados', L('es', 'nearby')),
     ],
-    'chk_h': 'Compruébalo tú',
+    'chk_h': 'Compruébelo usted',
     'chk': [
-        ('KORAIL', 'https://www.letskorail.com',
-         'cancelaciones tren por tren y el horario reducido, más la app KORAIL Talk.'),
-        ('Airport Railroad (AREX)', 'https://www.arex.or.kr', 'avisos del tren del aeropuerto.'),
-        ('Seoul Metro', 'https://www.seoulmetro.co.kr', 'avisos línea por línea.'),
-        ('Ministerio de Tierra, Infraestructura y Transporte', 'https://www.molit.go.kr',
-         'las medidas de transporte de emergencia del gobierno.'),
+        ('Seoul Winter Festival', 'https://winterfestival.co.kr/en/',
+         'el programa oficial y el horario de cada sede.'),
+        ('Seoul Light Gwanghwamun', 'https://www.seoullightgwanghwamun.com/en',
+         'la web del festival: las obras y los pases.'),
+        ('Ocupación en directo', 'https://data.seoul.go.kr/SeoulRtd/map',
+         'el mapa de gente en tiempo real de Gwanghwamun y Deoksugung.'),
+        ('TOPIS', 'https://topis.seoul.go.kr/',
+         'llegadas de bus, rutas búho y tráfico, del centro de tráfico municipal.'),
+        ('Ayuntamiento de Seúl (inglés)', 'https://english.seoul.go.kr/',
+         'los anuncios de la ciudad; el teléfono 120 atiende en inglés y el 1330, 24 horas.'),
     ],
     'faq_h': 'Preguntas frecuentes',
     'faq': [
-        ('¿Hay huelga ahora mismo?', 'No. La huelga que debía empezar a las 09:00 del 10 de '
-                                     'diciembre se suspendió tras un acuerdo provisional a las '
-                                     '23:55 del 9 de diciembre. Hoy todos los trenes circulan con '
-                                     'su horario normal.'),
-        ('¿Circula el tren del aeropuerto?', 'Sí. AREX es otra empresa y nunca estuvo en este '
-                                            'conflicto.'),
-        ('¿Mi KTX del 11 o el 12 de diciembre circula?', 'Sí, a su hora normal. No se canceló '
-                                                        'ningún tren por este conflicto —el 10 '
-                                                        'también fue normal—, así que no hay que '
-                                                        'cambiar ni pedir reembolso.'),
-        ('¿Ya es definitivo?', 'Todavía no. Los afiliados votan el acuerdo provisional, según el '
-                               'sindicato alrededor de una semana después del acuerdo y aún sin '
-                               'fecha. Si lo rechazan, el sindicato puede convocar la huelga de '
-                               'nuevo y KORAIL tendría que publicar antes un horario reducido; ese '
-                               'día se reescribe esta página.'),
-        ('¿Qué han acordado?', 'Según el sindicato: personal de seguridad, cambios en el sistema de '
-                               'ascensos, retirada de la norma de dos por habitación y mejoras en '
-                               'los alojamientos.'),
-        ('¿Afecta a un viaje a finales de diciembre?', 'Por ahora no: el aviso está retirado y el '
-                                                      'horario es normal. Si la votación lo rechaza '
-                                                      'puede haber un aviso nuevo, y esta página lo '
-                                                      'recogería.'),
+        ('¿Hace falta entrada para las luces?', 'No. Seoul Light Gwanghwamun y el mercado son gratis y '
+                                                'sin reserva: se entra andando a la plaza. Solo cobra '
+                                                'la pista de hielo de Seoul Plaza, ₩1.000, y esa sí '
+                                                'admite reserva.'),
+        ('¿A qué hora conviene ir?', 'A las 18:00, al primer pase, cuando se enciende la puerta. Entre '
+                                     'semana después de las 20:00 es lo más tranquilo; viernes y '
+                                     'sábado es lo más lleno y el mercado aguanta hasta las 22:30.'),
+        ('¿La fachada es todas las noches?', 'Todas las noches desde las 18:00, cada 30 minutos, diez '
+                                             'pases con el último a las 22:30, pero solo hasta el 3 de '
+                                             'enero. Del 4 al 10 de enero siguen las esculturas y el '
+                                             'mercado, sin fachada.'),
+        ('¿Cómo vuelvo después de las luces?', 'El metro circula hasta cerca de medianoche. Después: '
+                                               'taxi en la parada temporal (23:30–01:00 los días 11, '
+                                               '17, 18 y 24 de diciembre, en Seúl, Yongsan, Gangnam y '
+                                               'Suseo) o un bus búho, de martes a sábado.'),
+        ('¿De verdad hay buses hasta la 01:00?', 'Del 17 al 31 de diciembre, sí: en las 87 rutas que '
+                                                 'pasan por 11 puntos, el último bus llega al punto '
+                                                 'antes de la 01:00. No los domingos ni festivos, y la '
+                                                 'prórroga empieza el 17, no esta noche.'),
+        ('¿Puedo pagar el taxi con tarjeta?', 'Casi todos los taxis de Seúl aceptan tarjeta y el precio '
+                                              'es el del taxímetro. Si le piden una tarifa fija o más '
+                                              'que el taxímetro, es justo lo que la ciudad multa hasta '
+                                              'el 26 de diciembre: apunte la matrícula y llame al 120.'),
+        ('¿Sigue la huelga de trenes?', 'No. La huelga prevista para el 10 de diciembre se desconvocó a '
+                                        'las 23:55 del día 9 y desde entonces todo circula con '
+                                        'normalidad. Los afiliados aún votan el acuerdo, así que un '
+                                        'nuevo preaviso es posible; esta página lo recogería.'),
+        ('¿Y si llueve o nieva?', 'Las luces se mantienen y las paradas de taxi funcionan también con '
+                                  'lluvia o nieve. El mercado es al aire libre: las arcadas del '
+                                  'Cheonggyecheon y el mirador del Ayuntamiento son los planes secos.'),
     ],
-    'src_h': 'De dónde sale esto',
+    'src_h': 'De dónde viene',
     'src': [
-        ('8 dic, 17:06', 'Yonhap', SRC['yonhap'],
-         'la cuarta negociación se rompió; el sindicato fija las 21:00 del 9 de diciembre'),
-        ('8 dic, 15:47', 'Newsis', SRC['newsis'], 'lo mismo, con las palabras del sindicato'),
-        ('9 dic, 03:00', 'Money Today', SRC['mt'],
-         'la reunión del ministerio del 9 de diciembre, el objetivo del 75% y el 66,8% de 2024'),
-        ('9 dic, 00:57', 'Seoul Shinmun', SRC['seoulpn'],
-         'autobuses y trenes ligeros de Gyeonggi e Incheon; qué tramos opera KORAIL'),
-        ('9 dic, 10:36', 'Yonhap', SRC['yonhap_seoul'],
-         'el plan de transporte de emergencia de Seúl: 18 trenes más, 344 rutas de autobús y unos '
-         '36.000 viajeros más al día'),
-        ('9 dic, 10:29', 'Financial News (Yonhap)', SRC['fnnews'],
-         'los puntos aún abiertos (personal, ascensos y alojamiento) y la puerta abierta a un '
-         'acuerdo de última hora'),
-        ('9 dic, 21:07', 'Kyunghyang Shinmun', SRC['khan'],
-         'la negociación principal se reanudó a las 20:50: ascensos algo más cerca, personal de '
-         'seguridad sin avance; y el plan de KORAIL para el día de huelga, KTX 77,1% y metro 75,4%'),
-        ('9 dic, 21:43', 'YTN', SRC['ytn'],
-         'desde la sede de KORAIL en Seúl a las 21:43: más de cinco horas de negociación técnica, la '
-         'mesa principal de nuevo a las 20:50, personal y parte de los ascensos abiertos, sin plazo '
-         'nuevo para esta noche'),
-        ('10 dic, 00:02', 'Chosun Ilbo', SRC['chosun'],
-         'el mismo acuerdo, que este diario sitúa a las 23:50: huelga retirada, trenes normales'),
-        ('10 dic, 00:54', 'Yonhap', SRC['yonhap_deal'],
-         'el acuerdo provisional a las 23:55 tras nueve horas de negociación, la huelga suspendida, '
-         'todos los trenes normales el 10 de diciembre'),
-        ('10 dic, 03:52', 'YTN', SRC['ytn_morning'],
-         'el parte de la mañana: trenes de cercanías normales, la votación de los afiliados por llegar'),
-        ('10 dic, 15:57', 'Money Today', SRC['mt_vote'],
-         'el sindicato prevé la votación de los afiliados alrededor de una semana después del '
-         'acuerdo, aún sin fecha'),
-        ('9 dic, 06:40', 'Apple Weather', 'https://developer.apple.com/weatherkit/data-source-attribution/',
-         'la previsión de Seúl para el 10 y el 11 de diciembre'),
+        ('10 dic, 16:44', 'Ayuntamiento de Seúl — naesohnan', SRC['seoul_light'],
+         'Seoul Light Gwanghwamun 11 dic – 10 ene, 18:00–23:00; fachada cada 30 minutos desde las '
+         '18:00, diez pases, último a las 22:30, hasta el 3 de enero; mirador del Ayuntamiento 11 dic – '
+         '9 feb, domingos incluidos'),
+        ('10 dic, 16:08', 'Ayuntamiento de Seúl — naesohnan', SRC['seoul_night'],
+         'el plan nocturno de fin de año: 1.000 taxis más, paradas temporales en cuatro estaciones '
+         '23:30–01:00 los días 11, 17, 18 y 24 de diciembre, 87 rutas de bus hasta la 01:00 del 17 al '
+         '31 de diciembre, autobuses búho de 140 a 168, la campaña contra el cobro abusivo del 7 al 26 '
+         'de diciembre'),
+        ('10 dic', 'Seoul Winter Festival', SRC['festival'],
+         'las siete sedes y sus fechas; el mercado de Gwanghwamun 17:30–22:00, hasta las 22:30 viernes '
+         'y sábado'),
+        ('10 dic', 'Seoul Winter Festival — programas', SRC['festival_prog'],
+         'el horario oficial de cada sede (18:00–23:00 para las luces) y la entrada de ₩1.000 de la '
+         'pista de hielo'),
+        ('11 dic, 09:00', 'Apple Weather',
+         'https://developer.apple.com/weatherkit/data-source-attribution/',
+         'el pronóstico de Seúl para esta noche: nubes y claros, 3–6 °C, sin precipitación'),
     ],
-    'foot': 'Korea Travel Bible · gratis, sin cuenta y sin enlaces de afiliado en esta página. '
-            'Si el aviso de la operadora dice otra cosa, manda la operadora.',
+    'foot': ('Korea Travel Bible · gratis, sin cuenta y sin enlaces de afiliado en esta página. '
+             'Si el ayuntamiento o el organizador dicen otra cosa, mandan ellos.'),
 }
 
-# --------------------------------------------------------------------- the HTML
 CSS = """
 :root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;
 --brand:#3f6b55;--amber:#8a5a12;--amberbg:#fdf6e6;--hot:#b8421b;--hotbg:#fdf0ea;--ok:#14563a;--okbg:#eef4ec}
@@ -1120,7 +1174,8 @@ def build_page(lang):
                  'datePublished': PUB_DATE, 'dateModified': STAMP_DATE,
                  'isAccessibleForFree': True,
                  'publisher': {'@type': 'Organization', 'name': 'Korea Travel Bible'},
-                 'about': ['KORAIL strike', 'Seoul transport', 'Incheon Airport Railroad']},
+                 'about': ['Seoul Light Gwanghwamun', 'Gwanghwamun Market',
+                           'Seoul late-night buses and taxis']},
                 {'@type': 'FAQPage', 'inLanguage': p['lang_attr'],
                  'mainEntity': [{'@type': 'Question', 'name': q,
                                  'acceptedAnswer': {'@type': 'Answer', 'text': a}}
@@ -1311,16 +1366,16 @@ FEED = """<?xml version="1.0" encoding="UTF-8"?>
   <title>Korea Travel Bible — travel alerts</title>
   <link>https://koreatravelbible.com/en/alerts/</link>
   <atom:link href="https://koreatravelbible.com/alerts/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Announced strikes, closures and same-day changes that affect a trip to Korea. Checked each morning at 06:30 KST; the newest check is the newest item.</description>
+  <description>Announced strikes, closures, festivals and same-day changes that affect a trip to Korea. Checked each morning at 06:30 KST; the newest check is the newest item.</description>
   <language>en</language>
   <lastBuildDate>{rss_date}</lastBuildDate>
   <item>
-    <title>Korea rail strike on 10 December called off: trains ran normally, and still do</title>
+    <title>Seoul Light Gwanghwamun opens tonight, free — and the year-end late-night plan starts</title>
     <link>https://koreatravelbible.com/en/alerts/</link>
     <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>
-    <pubDate>Thu, 10 Dec 2026 04:10:00 +0900</pubDate>
-    <category>rail</category>
-    <description>The KORAIL general strike that was set for 09:00 on 10 December was suspended at 23:55 on 9 December, when the two sides reached a tentative agreement after nine hours of talks. 10 December ran to the normal timetable — KTX, SRT, conventional trains and the Seoul metropolitan lines KORAIL operates — and 11 December is normal too; the union cancelled the launch rallies. One step is left: the agreement is final only when union members vote for it, a vote the union plans about a week after the deal, with the date not fixed yet. If they reject it, the union can call the strike again. The page keeps the operator's strike-day figures (KTX 77.1%, metro 75.4%, Seoul's 18 extra trains and 344 bus routes) labelled as a plan that is not in use.</description>
+    <pubDate>Fri, 11 Dec 2026 09:30:00 +0900</pubDate>
+    <category>seoul</category>
+    <description>Seoul Light Gwanghwamun opens at 18:00 on 11 December on Gwanghwamun Square and runs every night to 10 January, 18:00–23:00, free and with no booking; the Gwanghwamun Market fills the south side of the square to 22:00 (22:30 on Friday and Saturday) over the same dates. The media facade on the gate plays every 30 minutes from 18:00, ten shows a night, the last starting 22:30, and only until 3 January. The City Hall sky observatory keeps night hours to 9 February, Sundays included. From the same evening Seoul runs its year-end late-night plan: temporary taxi stands at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00 on 11, 17, 18 and 24 December; from 17 to 31 December the last bus on 87 routes through 11 hubs moves to 01:00, Sundays and public holidays excepted; and owl buses go from 140 to 168 a night, Tuesday to Saturday. The rail strike set for 10 December stays called off, with the union's vote still pending.</description>
   </item>
 </channel>
 </rss>
