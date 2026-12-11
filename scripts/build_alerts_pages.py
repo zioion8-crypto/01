@@ -5,19 +5,21 @@
 
 Why this page exists: it is the one page a visitor opens to know what is
 different about Korea today. On 9–10 December that was a KORAIL strike, which
-was called off at 23:55 on 9 December. On 11 December it is two dated things
-that start that evening: Seoul Light Gwanghwamun opens on Gwanghwamun Square and
-runs every night to 10 January (free, 18:00–23:00), and the city's year-end
-late-night plan begins, with temporary taxi stands at four stations, 87 bus
-routes whose last bus moves to 01:00 from 17 December, and 28 more owl buses.
-The strike keeps one row in the status box and one question in the FAQ, because
-a reader who comes for it still needs the answer.
+was called off at 23:55 on 9 December. Since 11 December it is two dated things
+that are on, not one night's opening: Seoul Light Gwanghwamun lights
+Gwanghwamun Square every night to 10 January (free, 18:00–23:00), and the
+city's year-end late-night plan runs alongside it, with temporary taxi stands
+at four stations on set dates, 87 bus routes whose last bus moves to 01:00 from
+17 December, and 28 more owl buses. The strike keeps one row in the status box
+and one question in the FAQ, because a reader who comes for it still needs the
+answer. Every date-bound line says its date rather than "tonight", so the page
+stays true on the morning after the opening as well as on the evening itself.
 
 The one editorial rule: this is a crisis page, so it carries NO affiliate link,
 button or script — no Klook, KKday, Airalo, no Travelpayouts. It links only the
 free tools and the verified place map.
 
-Re-stamped at 09:30 KST on 11 December against the city's own two releases of
+Re-stamped at 06:30 KST on 12 December against the city's own two releases of
 10 December (16:44 and 16:08) and the festival's programme page. Note the one
 disagreement between the sources: the city release and the festival programme
 page both give 18:00–23:00 for the lights, while the English winter-festival
@@ -42,14 +44,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 BASE = 'https://koreatravelbible.com'
 CN_HOST = 'https://cn.koreatravelbible.com'
-STAMP_DATE = '2026-12-11'   # the check on the page, the sitemap lastmod, dateModified
+STAMP_DATE = '2026-12-12'   # the check on the page, the sitemap lastmod, dateModified
 # The URL first carried an alert on 10 December, when it was the rail-strike page.
 # The subject changed on 11 December but the URL did not, so datePublished keeps the
 # day the page appeared and dateModified moves with the stamp.
 PUB_DATE = '2026-12-10'
-STAMP_TIME = '09:30'
-NEXT_CHECK = '11 Dec 18:00 KST'
-RSS_DATE = 'Fri, 11 Dec 2026 09:30:00 +0900'
+STAMP_TIME = '06:30'        # the morning pass every surface quotes (feed, JSON, llms)
+NEXT_CHECK = '12 Dec 18:00 KST'
+RSS_DATE = 'Sat, 12 Dec 2026 06:30:00 +0900'
 
 WX_ATTR = ('Forecast: Apple Weather — '
            '<a href="https://developer.apple.com/weatherkit/data-source-attribution/" '
@@ -110,54 +112,54 @@ SRC = {
 # (the build fails on Hangul), which is why place and line names are given in the
 # language of the page only.
 #
-# Re-stamped at 09:30 KST on 11 December 2026 for a different day: the rail strike
-# is off and stays off, and what changes a trip today is the light festival that
-# opens at 18:00 on Gwanghwamun Square and the city's year-end late-night plan,
-# which starts tonight with taxi stands at four stations. The strike keeps one row
-# in the status box and one question in the FAQ so a reader who came for it is not
-# left without an answer.
+# Re-stamped at 06:30 KST on 12 December 2026 for the day after the opening: the
+# rail strike is off and stays off, and what changes a trip today is the light
+# festival that has lit Gwanghwamun Square every night since 11 December, plus the
+# city's year-end late-night plan, whose taxi stands run on 11, 17, 18 and 24
+# December. The strike keeps one row in the status box and one question in the FAQ
+# so a reader who came for it is not left without an answer.
 PAGES = {}
 
 PAGES['en'] = {
     'path': 'en/alerts/index.html', 'lang_attr': 'en', 'locale': 'en_US',
-    'title': 'Seoul: Gwanghwamun lights open tonight, free',
-    'desc': ('Seoul Light Gwanghwamun and the Gwanghwamun Market open tonight, free, '
-             '18:00-23:00 to 10 Jan. Late-night buses, owl buses and taxi stands to year-end.'),
+    'title': 'Seoul: the Gwanghwamun lights, free every night to 10 Jan',
+    'desc': ('Seoul Light Gwanghwamun and the Gwanghwamun Market run nightly, free, '
+             '18:00-23:00, 11 Dec-10 Jan. Late-night buses, owl buses and taxi stands to year-end.'),
     'kicker': 'Korea Travel Bible · travel alerts',
-    'h1': 'Seoul, 11 December: the Gwanghwamun lights open tonight',
-    'sub': ('Checked Friday 11 December 2026, 09:30 KST. Two things change for a trip to '
-            'Seoul today. Seoul Light Gwanghwamun opens at 18:00 on Gwanghwamun Square and '
-            'runs every night to 10 January, free and with no ticket; the Gwanghwamun Market '
-            'fills the south side of the square until 22:30 tonight. And the city\'s year-end '
-            'late-night plan starts tonight too: taxi stands at four stations from 23:30, the '
-            'last bus to 01:00 on 87 routes from 17 December, and 28 more owl buses. The rail '
-            'strike stays off.'),
-    'badge': 'OPEN TONIGHT — FREE ENTRY',
+    'h1': 'Seoul, 12 December: the Gwanghwamun lights are on every night to 10 January',
+    'sub': ('Checked Saturday 12 December 2026, 06:30 KST. The Gwanghwamun lights opened on '
+            '11 December and run every night 18:00–23:00 to 10 January, free and with no ticket; '
+            'the Gwanghwamun Market fills the south side of the square until 22:00, 22:30 on Friday '
+            'and Saturday. The city\'s year-end late-night plan runs alongside it: taxi stands at '
+            'four stations on 17, 18 and 24 December after the opening night of 11 December, the last '
+            'bus to 01:00 on 87 routes from 17 December, and 28 more owl buses. The rail strike '
+            'stays off.'),
+    'badge': 'ON EVERY NIGHT — FREE ENTRY',
     'calm': True,
-    'status_b': ('The fifth Seoul Light Gwanghwamun opens at 18:00 tonight on Gwanghwamun gate '
-                 'and the north side of the square: six media-facade works made for the gate '
-                 'itself, light sculptures across the square, and a Christmas market village on '
-                 'the south side. Nothing needs a ticket or a booking, and the lights run every '
-                 'night to 10 January. Getting home changed with it — the city\'s year-end plan '
-                 'puts taxi stands at four stations tonight, and from 17 December the last city '
-                 'bus runs to 01:00 on 87 routes.'),
+    'status_b': ('The fifth Seoul Light Gwanghwamun opened on 11 December and lights Gwanghwamun '
+                 'gate and the north side of the square every night to 10 January: six '
+                 'media-facade works made for the gate itself, light sculptures across the square, '
+                 'and a Christmas market village on the south side. Nothing needs a ticket or a '
+                 'booking. Getting home changed with it — the city\'s year-end plan puts temporary '
+                 'taxi stands at four stations on 17, 18 and 24 December, and from 17 December the '
+                 'last city bus runs to 01:00 on 87 routes.'),
     'status_rows': [
         ('Lights', '11 Dec – 10 Jan, every night 18:00–23:00, free'),
         ('Media facade', 'on the gate, every 30 min from 18:00, 10 shows, last 22:30 — to 3 Jan only'),
         ('Market', 'south side of the square, to 22:00 (Fri–Sat 22:30), to 10 Jan'),
-        ('Tonight, free', 'no ticket, no booking, no app — the square is open to anyone'),
-        ('Taxi tonight', 'temporary stands 23:30–01:00 at Seoul Station, Yongsan, Gangnam, Suseo'),
+        ('Free entry', 'no ticket, no booking, no app — the square is open to anyone'),
+        ('Taxi stands', '23:30–01:00 at Seoul Station, Yongsan, Gangnam, Suseo — 11, 17, 18, 24 Dec'),
         ('Last bus', '01:00 on 87 routes from 17 Dec — not Sundays or public holidays'),
         ('Trains', 'normal — the 10 Dec rail strike is still off, the union vote is pending'),
     ],
-    'tl_h': 'Tonight, hour by hour',
+    'tl_h': 'Every night, hour by hour',
     'tl': [
         ('17:13', 'Sunset. The market and the shop windows already light the square; the gate '
                   'lights at 18:00.'),
         ('17:30', 'The Gwanghwamun Market opens on the south side: the giant Christmas tree, '
                   'crafts and food. On Friday and Saturday it runs to 22:30.'),
-        ('18:00', 'Seoul Light Gwanghwamun opens — the first media-facade show on the gate, and '
-                  'the light sculptures switch on.'),
+        ('18:00', 'The lights come on: the first media-facade show on the gate, and the light '
+                  'sculptures switch on.'),
         ('18:00–22:30', 'A show every 30 minutes, ten a night, the last starting 22:30. The '
                         'facade runs only to 3 January.'),
         ('21:00–22:00', 'The City Hall sky observatory, 8th and 9th floor: free, no booking, open '
@@ -198,8 +200,8 @@ PAGES['en'] = {
     ],
     'ok_h': 'Getting home after 23:00',
     'ok': [
-        ('Taxi stands tonight', 'Seoul Station, Yongsan, Gangnam and Suseo stations, 23:30–01:00 on '
-                                '11, 17, 18 and 24 December. City and taxi staff keep the queue '
+        ('Taxi stands', 'Seoul Station, Yongsan, Gangnam and Suseo stations, 23:30–01:00 on '
+                        '11, 17, 18 and 24 December. City and taxi staff keep the queue '
                                 'moving, and the stands run in rain or snow.'),
         ('More taxis', 'The city adds 1,000 taxis for the year-end nights and lifts the Thursday '
                        'and Friday hourly average between 22:00 and 02:00 from 23,200 in November '
@@ -216,7 +218,7 @@ PAGES['en'] = {
                           'spots across Myeongdong, Hongdae and Gangnam, Sundays excepted. Ask '
                           'for the receipt; 120, the city call centre, takes a report in English.'),
     ],
-    'city_h': 'Before you go tonight',
+    'city_h': 'Before you go',
     'city_lead': 'Four things worth knowing about the square itself.',
     'city': [
         ('It is free', 'No ticket and no booking for the lights or the market. The ice rink is the '
@@ -226,18 +228,16 @@ PAGES['en'] = {
                              'which matters on a cold night. Gwanghwamun (line 3) and City Hall '
                              '(lines 1 and 2) are one stop away. The 109 verified places around it '
                              'are on one map.'),
-        ('How busy', 'Opening night and weekend evenings are the busiest; weeknights after 20:00 '
-                     'are calmer. Seoul publishes live crowd levels for Gwanghwamun and '
-                     'Deoksugung on its data portal.'),
-        ('What to wear', '3–6 °C through the evening, dry, partly cloudy. The square is open sky '
+        ('How busy', 'Weekend evenings are the busiest; weeknights after 20:00 are calmer. Seoul '
+                     'publishes live crowd levels for Gwanghwamun and Deoksugung on its data portal.'),
+        ('What to wear', '2–4 °C through the evening, dry, mostly cloudy. The square is open sky '
                          'and the wind comes down Sejong-daero: a warm layer, gloves, and shoes '
                          'for standing.'),
     ],
-    'wx_h': 'Tonight in Seoul: dry, 3–6 °C',
-    'wx_b': 'Partly cloudy from 18:00 to 23:00, 6 °C at the first show and 3 °C by 23:00, with '
-            'no precipitation in the forecast after a damp morning. Saturday is colder and '
-            'clearer, −2 to 5 °C. Sunset is 17:13, so the first show already plays against a '
-            'dark sky.',
+    'wx_h': 'Tonight in Seoul: dry, 2–4 °C',
+    'wx_b': 'Mostly cloudy from 18:00 to 23:00, 4 °C at the first show and 2 °C by 23:00, with no '
+            'precipitation in the forecast. Sunday is cloudier and milder, 1 to 8 °C. Sunset is '
+            '17:13, so the first show already plays against a dark sky.',
     'act_h': 'Three cases — how they stand now',
     'act': [
         ('In Seoul tonight', 'Go at 18:00 for the first facade show, or after 20:00 on a weeknight '
@@ -296,7 +296,7 @@ PAGES['en'] = {
                                                    'that pass 11 hubs, the last bus reaches the '
                                                    'hub stop by 01:00. Not on Sundays or public '
                                                    'holidays — and the extension starts on the '
-                                                   '17th, not tonight.'),
+                                                   '17th, not before.'),
         ('Can I pay the taxi with a card?', 'Almost every Seoul taxi takes a card and the meter is '
                                             'the price. A flat fare, or more than the meter, is '
                                             'what the city is fining through 26 December: note '
@@ -327,9 +327,9 @@ PAGES['en'] = {
         ('10 Dec', 'Seoul Winter Festival — programmes', SRC['festival_prog'],
          "each venue's official hours (18:00–23:00 for the lights) and the ice rink's ₩1,000 "
          'admission'),
-        ('11 Dec, 09:00', 'Apple Weather',
+        ('12 Dec, 06:30', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         'the Seoul forecast for tonight: partly cloudy, 3–6 °C, no precipitation'),
+         'the Seoul forecast for tonight: mostly cloudy, 2–4 °C, no precipitation'),
     ],
     'foot': ('Korea Travel Bible · free, no account, and no affiliate links on this page. '
              'If the city or the organiser says otherwise, they are right.'),
@@ -337,38 +337,38 @@ PAGES['en'] = {
 
 PAGES['ja'] = {
     'path': 'ja/alerts/index.html', 'lang_attr': 'ja', 'locale': 'ja_JP',
-    'title': 'ソウル光化門ライトが今夜開幕、入場無料',
-    'desc': ('ソウル光化門のライトフェスティバルと光化門マーケットが今夜開幕。入場無料、1/10まで毎晩'
-             '18:00〜23:00。深夜バス・タクシー乗り場も年末まで延長。'),
+    'title': 'ソウル光化門ライト、1/10まで毎夜点灯・入場無料',
+    'desc': ('ソウル光化門のライトフェスティバルと光化門マーケットは12/11〜1/10の毎晩18:00〜23:00、入場無料。'
+             '深夜バス・タクシー乗り場も年末まで延長。'),
     'kicker': 'Korea Travel Bible · 韓国交通アラート',
-    'h1': '12月11日ソウル：光化門の光の祭典が今夜開幕',
-    'sub': '2026年12月11日 09:30（韓国時間）確認。今日からソウルの旅が2つ変わります。光化門広場の'
-           '「ソウルライト光化門」が18:00に開幕し、1月10日まで毎晩18:00〜23:00、入場無料でチケットも'
-           '予約も不要。広場の南側では光化門マーケットが今夜22:30まで開きます。ソウル市の年末深夜交通'
-           '対策も今夜から：4駅の臨時タクシー乗り場が23:30から、12月17日からは87路線の最終バスが'
-           '01:00まで、夜猫（オルベミ）バスも28台増えます。鉄道ストは引き続き見送り中です。',
-    'badge': '今夜開幕 — 入場無料',
+    'h1': '12月12日ソウル：光化門の光の祭典は1月10日まで毎夜点灯',
+    'sub': '2026年12月12日 06:30（韓国時間）確認。光化門の光の祭典は12月11日に開幕し、1月10日まで'
+           '毎晩18:00〜23:00、入場無料でチケットも予約も不要です。広場の南側では光化門マーケットが'
+           '毎日22:00まで（金・土は22:30まで）開きます。ソウル市の年末深夜交通対策も並行して続きます：'
+           '17・18・24日は4駅に臨時タクシー乗り場（開幕夜の11日は終了）、12月17日からは87路線の最終'
+           'バスが01:00まで、夜猫（オルベミ）バスも28台増えます。鉄道ストは引き続き見送り中です。',
+    'badge': '1/10まで毎夜点灯 — 入場無料',
     'calm': True,
-    'status_b': '第5回「ソウルライト光化門」が今夜18:00、光化門と光化門広場の北側で開幕します。門その'
-                'ものに映すメディアファサード6作品、広場いっぱいの光の彫刻、南側のクリスマスマーケット'
-                '村。チケットも予約も要らず、1月10日まで毎晩点灯します。帰りの足も変わります。ソウル市の'
-                '年末対策で今夜は4駅に臨時タクシー乗り場が立ち、12月17日からは87路線の最終バスが'
+    'status_b': '第5回「ソウルライト光化門」は12月11日に開幕し、1月10日まで毎晩18:00に光化門と広場の北側'
+                'を照らします。門そのものに映すメディアファサード6作品、広場いっぱいの光の彫刻、南側の'
+                'クリスマスマーケット村。チケットも予約も要りません。帰りの足も変わりました。ソウル市の年末'
+                '対策で17・18・24日は4駅に臨時タクシー乗り場が立ち、12月17日からは87路線の最終バスが'
                 '01:00まで走ります。',
     'status_rows': [
         ('点灯', '12/11〜1/10 毎晩18:00〜23:00、無料'),
         ('メディアファサード', '光化門に30分間隔・18:00から1日10回、最終22:30 — 1/3まで'),
         ('マーケット', '広場の南側、22:00まで（金・土は22:30）、1/10まで'),
-        ('今夜は無料', 'チケット・予約・アプリ不要。広場は誰でも入れます'),
-        ('今夜のタクシー', '23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅に臨時乗り場'),
+        ('入場無料', 'チケット・予約・アプリ不要。広場は誰でも入れます'),
+        ('タクシー乗り場', '23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅 — 12/11・17・18・24'),
         ('最終バス', '12/17から87路線が01:00まで（日曜・祝日は除く）'),
         ('列車', '平常運転。12/10の鉄道ストは中止のまま、組合員投票はこれから'),
     ],
-    'tl_h': '今夜の時間割',
+    'tl_h': '毎夜の時間割',
     'tl': [
         ('17:13', '日の入り。広場はマーケットと店の明かりで色づき、光化門は18:00に点灯します。'),
         ('17:30', '光化門マーケットが南側で開場。巨大なクリスマスツリー、手づくり雑貨、フード。'
                   '金・土は22:30まで。'),
-        ('18:00', 'ソウルライト光化門が開幕。光化門の最初のメディアファサード上映と、光の彫刻の点灯。'),
+        ('18:00', '光化門ライトが点灯。門の最初のメディアファサード上映と、光の彫刻の点灯。'),
         ('18:00〜22:30', '30分ごとに上映、1日10回、最終回は22:30開始。この上映は1/3までの限定です。'),
         ('21:00〜22:00', '市庁舎のハヌル展望台（8〜9階）は金・土22:00まで。無料・予約不要、1階の'
                          'ロボットカフェ横の専用エレベーターで。'),
@@ -398,7 +398,7 @@ PAGES['ja'] = {
     ],
     'ok_h': '23時以降の帰り方',
     'ok': [
-        ('今夜のタクシー乗り場', 'ソウル駅・龍山駅・江南駅・水西駅で、12/11・17・18・24の23:30〜'
+        ('タクシー乗り場', 'ソウル駅・龍山駅・江南駅・水西駅で、12/11・17・18・24の23:30〜'
                                  '01:00。市とタクシー業界の係員が列を整えます。雨や雪でも支障のない範囲で'
                                  '運営します。'),
         ('タクシーを増車', '年末の夜に向けて1,000台を追加。木・金の22:00〜02:00は1時間あたり平均'
@@ -412,7 +412,7 @@ PAGES['ja'] = {
                              '（日曜を除く）取り締まり。外国人にメーターと違う金額を請求する行為も重点'
                              '対象です。領収書をもらい、困ったら120（英語可）へ。'),
     ],
-    'city_h': '今夜出かける前に',
+    'city_h': '出かける前に',
     'city_lead': '広場そのものについて知っておきたい4点。',
     'city': [
         ('無料です', '光の祭典もマーケットもチケット・予約不要。有料なのは12/18からのソウル広場'
@@ -420,15 +420,14 @@ PAGES['ja'] = {
         ('行き方', '5号線 光化門駅は9番出口が広場、7番出口が広場の南端。駅のヘチマダン連絡通路は道の下を'
                    '通るので寒い夜は便利です。3号線 景福宮駅、1・2号線 市庁駅もそれぞれ1駅。近くの検証済み'
                    '109か所は一枚の地図に。'),
-        ('混雑', '初日と週末の夜が最も混みます。平日20:00以降は落ち着きます。ソウル市は光化門・徳寿宮の'
+        ('混雑', '週末の夜が最も混みます。平日20:00以降は落ち着きます。ソウル市は光化門・徳寿宮の'
                  'リアルタイム混雑度をデータポータルで公開しています。'),
-        ('服装', '夜は3〜6℃、雨なし・晴れ時々くもり。広場は屋根がなく世宗大路の風が吹き抜けます。'
+        ('服装', '夜は2〜4℃、雨なし・おおむね曇り。広場は屋根がなく世宗大路の風が吹き抜けます。'
                  '暖かい上着、手袋、立ち歩き用の靴を。'),
     ],
-    'wx_h': '今夜のソウル：雨なし、3〜6℃',
-    'wx_b': '今日の午前の小雨のあとは、18:00〜23:00は晴れ時々くもり、開幕時6℃、23:00に3℃で降水の予報は'
-            'ありません。土曜はさらに寒く澄んで、−2〜5℃。日の入りは17:13なので、初回上映の時点でもう暗い'
-            '空に光が映えます。',
+    'wx_h': '今夜のソウル：雨なし、2〜4℃',
+    'wx_b': '18:00〜23:00はおおむね曇り、上映開始時4℃、23:00に2℃、降水の予報はありません。日曜はさらに'
+            '曇りで1〜8℃。日の入りは17:13なので、初回上映の時点でもう暗い空に光が映えます。',
     'act_h': '3つの場合 — いまの状況',
     'act': [
         ('今夜ソウルにいる', '18:00の初回上映に合わせて出かけるか、平日なら20:00以降に。5号線光化門駅で。'
@@ -474,7 +473,7 @@ PAGES['ja'] = {
         ('帰りはどうすれば？', '地下鉄は0時前後まで。その後は臨時タクシー乗り場（12/11・17・18・24の'
                                '23:30〜01:00、ソウル駅・龍山・江南・水西）か、火〜土に走る夜猫バスです。'),
         ('バスは本当に01:00まで？', '12/17〜31は、11か所を通る87路線の最終バスが主要停留所に01:00までに'
-                                    '来ます。日曜・祝日は延長なし。延長は17日からで、今夜ではありません。'),
+                                    '来ます。日曜・祝日は延長なし。延長は17日からで、それ以前はありません。'),
         ('タクシーはカードで払えますか？', 'ソウルのタクシーはほぼカード可で、料金はメーターです。定額や'
                                           'メーター以上の金額を言われたら、それは市が12/26まで取り締まって'
                                           'いる行為です。ナンバーを控えて120へ。'),
@@ -496,9 +495,9 @@ PAGES['ja'] = {
          '7つの会場と期間。光化門マーケットは17:30〜22:00、金・土は22:30まで'),
         ('12/10', 'ソウルウィンターフェスティバル — プログラム', SRC['festival_prog'],
          '会場ごとの公式時間（ライトは18:00〜23:00）とスケートリンクの入場料₩1,000'),
-        ('12/11 9:00', 'Apple Weather',
+        ('12/12 06:30', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '今夜のソウル予報：晴れ時々くもり、3〜6℃、降水なし'),
+         '今夜のソウル予報：おおむね曇り、2〜4℃、降水なし'),
     ],
     'foot': ('Korea Travel Bible · 無料・登録不要。このページにアフィリエイトリンクはありません。'
              '市や主催者の公式発表と食い違う場合は、公式発表が優先です。'),
@@ -506,36 +505,36 @@ PAGES['ja'] = {
 
 PAGES['tw'] = {
     'path': 'tw/alerts/index.html', 'lang_attr': 'zh-Hant', 'locale': 'zh_TW',
-    'title': '首爾光化門燈光節今晚開幕，免費入場',
-    'desc': ('首爾光化門燈光節與光化門市集今晚開幕，免費、免預約，1/10 前每晚 18:00–23:00。'
+    'title': '首爾光化門燈光節 1/10 前每晚點燈，免費入場',
+    'desc': ('首爾光化門燈光節與光化門市集 12/11–1/10 每晚 18:00–23:00，免費、免預約。'
              '歲末深夜公車、貓頭鷹公車與計程車站同步上路。'),
     'kicker': 'Korea Travel Bible · 韓國交通提醒',
-    'h1': '12月11日首爾：光化門燈光節今晚開幕',
-    'sub': '2026年12月11日 09:30（韓國時間）核對。今天起首爾的行程有兩件事改變。光化門廣場的「首爾'
-           '光化門燈光節」18:00 開幕，1月10日前每晚 18:00–23:00，免費、免門票免預約；廣場南側的'
-           '光化門市集今晚開到 22:30。首爾市的歲末深夜交通方案今晚同步啟動：4 個車站 23:30 起設臨時'
-           '計程車站，12月17日起 87 條公車路線末班車延到 01:00，貓頭鷹公車也增 28 輛。鐵路罷工仍'
-           '維持取消。',
-    'badge': '今晚開幕 — 免費入場',
+    'h1': '12月12日首爾：光化門燈光節每晚點燈到 1/10',
+    'sub': '2026年12月12日 06:30（韓國時間）核對。光化門燈光節於 12月11日開幕，1月10日前每晚'
+           '18:00–23:00，免費、免門票免預約；廣場南側的光化門市集每天開到 22:00（週五、六 22:30）。'
+           '首爾市的歲末深夜交通方案同步進行：17、18、24 日在 4 個車站設臨時計程車站（開幕夜 11 日已過），'
+           '12月17日起 87 條公車路線末班車延到 01:00，貓頭鷹公車也增 28 輛。鐵路罷工仍維持取消。',
+           
+    'badge': '每晚點燈 — 免費入場',
     'calm': True,
-    'status_b': '第五屆「首爾光化門燈光節」今晚 18:00 在光化門與廣場北側開幕：映在門體上的 6 件媒體'
-                '立面作品、廣場上的光雕展，以及南側的聖誕市集村。不必門票、不必預約，1月10日前每晚'
-                '點燈。回家的方式也跟著改變：首爾市歲末方案今晚在 4 個車站設臨時計程車站，12月17日起'
+    'status_b': '第五屆「首爾光化門燈光節」於 12月11日開幕，1月10日前每晚 18:00 點亮光化門與廣場北側：映在'
+                '門體上的 6 件媒體立面作品、廣場上的光雕展，以及南側的聖誕市集村。不必門票、不必預約。'
+                '回家的方式也跟著改變：首爾市歲末方案在 17、18、24 日在 4 個車站設臨時計程車站，12月17日起'
                 ' 87 條路線末班公車開到 01:00。',
     'status_rows': [
         ('點燈', '12/11–1/10 每晚 18:00–23:00，免費'),
         ('媒體立面', '光化門上每 30 分鐘、18:00 起每晚 10 場，最後一場 22:30 — 僅到 1/3'),
         ('市集', '廣場南側，開到 22:00（週五、六 22:30），至 1/10'),
-        ('今晚免費', '免門票、免預約、免 App，廣場任何人都能進'),
-        ('今晚計程車', '23:30–01:00，首爾站、龍山站、江南站、水西站臨時站'),
+        ('免費入場', '免門票、免預約、免 App，廣場任何人都能進'),
+        ('計程車站', '23:30–01:00，首爾站、龍山站、江南站、水西站 — 12/11、17、18、24'),
         ('末班公車', '12/17 起 87 條路線延到 01:00（週日、公休日除外）'),
         ('列車', '正常行駛。12/10 鐵路罷工仍取消，工會會員投票尚未舉行'),
     ],
-    'tl_h': '今晚時間表',
+    'tl_h': '每晚時間表',
     'tl': [
         ('17:13', '日落。廣場已被市集與店家燈光點亮，光化門 18:00 點燈。'),
         ('17:30', '光化門市集在南側開場：巨大聖誕樹、手作雜貨、美食。週五、六開到 22:30。'),
-        ('18:00', '首爾光化門燈光節開幕：光化門第一場媒體立面演出，光雕同步點亮。'),
+        ('18:00', '光化門燈光節點燈：光化門第一場媒體立面演出，光雕同步點亮。'),
         ('18:00–22:30', '每 30 分鐘一場，每晚 10 場，最後一場 22:30 開始。此演出只到 1/3。'),
         ('21:00–22:00', '市廳天空觀景台（8–9 樓）週五、六開到 22:00，免費免預約，一樓機器人咖啡旁'
                         '有專用電梯。'),
@@ -564,7 +563,7 @@ PAGES['tw'] = {
     ],
     'ok_h': '23:00 之後怎麼回家',
     'ok': [
-        ('今晚的計程車站', '首爾站、龍山站、江南站、水西站，12/11、17、18、24 的 23:30–01:00。市府與'
+        ('計程車站', '首爾站、龍山站、江南站、水西站，12/11、17、18、24 的 23:30–01:00。市府與'
                            '車隊人員在場維持排隊秩序，下雨下雪也在不影響行車的範圍內運作。'),
         ('計程車增量', '歲末夜晚追加 1,000 輛。週四、週五 22:00–02:00 的每小時平均從 11 月的 23,200 '
                        '輛提高到 24,200 輛。'),
@@ -577,21 +576,21 @@ PAGES['tw'] = {
                      '加強取締。向外國旅客收取與跳錶不同的金額是重點項目。請索取收據，有問題打 120'
                      '（可英語）。'),
     ],
-    'city_h': '今晚出發前',
+    'city_h': '出發前',
     'city_lead': '關於廣場本身，四件值得知道的事。',
     'city': [
         ('免費', '燈光節與市集都免門票、免預約。唯一收費的是 12/18 起的首爾廣場溜冰場 ₩1,000。'),
         ('怎麼去', '5 號線光化門站 9 號出口就在廣場，7 號出口在廣場南端；站內的獬豸庭園連通道從馬路下方'
                    '穿過，冷天很好用。3 號線景福宮站、1、2 號線市廳站各一站。附近 109 處已核對地點都在'
                    '同一張地圖上。'),
-        ('人潮', '開幕夜與週末晚上最擠，平日 20:00 後比較鬆。首爾市在資料入口網站公開光化門・德壽宮'
+        ('人潮', '週末晚上最擠，平日 20:00 後比較鬆。首爾市在資料入口網站公開光化門・德壽宮'
                  '的即時擁擠度。'),
-        ('穿著', '晚上 3–6°C，無雨、多雲時晴。廣場沒有遮蔽，世宗大路的風會灌進來：保暖外套、手套、'
+        ('穿著', '晚上 2–4°C，無雨、大致多雲。廣場沒有遮蔽，世宗大路的風會灌進來：保暖外套、手套、'
                  '好站的鞋。'),
     ],
-    'wx_h': '今晚首爾：無雨，3–6°C',
-    'wx_b': '上午的小雨過後，18:00–23:00 多雲時晴，開幕時 6°C、23:00 降到 3°C，沒有降雨預報。'
-            '週六更冷更晴，−2 至 5°C。日落 17:13，所以第一場演出時天已全暗，燈光直接映在夜空裡。',
+    'wx_h': '今晚首爾：無雨，2–4°C',
+    'wx_b': '18:00–23:00 大致多雲，第一場時 4°C、23:00 降到 2°C，沒有降雨預報。週日更陰、1 至 8°C。'
+            '日落 17:13，所以第一場演出時天已全暗，燈光直接映在夜空裡。',
     'act_h': '三種情況 — 現在怎麼看',
     'act': [
         ('今晚在首爾', '18:00 第一場演出去，或平日 20:00 後人少些。搭 5 號線到光化門站；若待到 '
@@ -630,7 +629,7 @@ PAGES['tw'] = {
         ('看完燈怎麼回家？', '地鐵開到接近午夜。之後可以到臨時計程車站（12/11、17、18、24 的 '
                              '23:30–01:00，首爾站、龍山、江南、水西）或搭貓頭鷹公車（週二–六）。'),
         ('公車真的開到 01:00 嗎？', '12/17–31 是：行經 11 個據點的 87 條路線，末班車 01:00 前抵達'
-                                    '據點站。週日與公休日不延長，而且延長是 17 日才開始，不是今晚。'),
+                                    '據點站。週日與公休日不延長，而且延長是 17 日才開始，之前沒有。'),
         ('計程車可以刷卡嗎？', '首爾計程車幾乎都能刷卡，價錢就是跳錶金額。若被要求固定價或高於跳錶，'
                                '那正是市府取締到 12/26 的行為：記下車號打 120。'),
         ('鐵路罷工還在嗎？', '沒有。12/10 的罷工在 12/9 23:55 取消，之後所有列車照正常時刻行駛。'
@@ -650,9 +649,9 @@ PAGES['tw'] = {
          '7 個場地與期間；光化門市集 17:30–22:00，週五、六到 22:30'),
         ('12/10', '首爾冬季慶典 — 節目', SRC['festival_prog'],
          '各場地官方時間（燈光 18:00–23:00）與溜冰場入場費 ₩1,000'),
-        ('12/11 9:00', 'Apple Weather',
+        ('12/12 06:30', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '今晚首爾預報：多雲時晴、3–6°C、無降水'),
+         '今晚首爾預報：多雲、2–4°C、無降水'),
     ],
     'foot': ('Korea Travel Bible · 免費、免註冊，本頁沒有任何聯盟行銷連結。'
              '若與市府或主辦單位的公告不同，以他們為準。'),
@@ -660,36 +659,35 @@ PAGES['tw'] = {
 
 PAGES['cn'] = {
     'path': 'cn/alerts/index.html', 'lang_attr': 'zh-CN', 'locale': 'zh_CN',
-    'title': '首尔光化门灯光节今晚开幕，免费入场',
-    'desc': ('首尔光化门灯光节与光化门市集今晚开幕，免费、免预约，1/10 前每晚 18:00–23:00。'
+    'title': '首尔光化门灯光节 1/10 前每晚亮灯，免费入场',
+    'desc': ('首尔光化门灯光节与光化门市集 12/11–1/10 每晚 18:00–23:00，免费、免预约。'
              '岁末深夜公交、夜猫子公交与出租车候车点同步启动。'),
     'kicker': 'Korea Travel Bible · 韩国交通提醒',
-    'h1': '12月11日首尔：光化门灯光节今晚开幕',
-    'sub': '2026年12月11日 09:30（韩国时间）核对。今天起首尔的行程有两件事改变。光化门广场的「首尔'
-           '光化门灯光节」18:00 开幕，1月10日前每晚 18:00–23:00，免费、免门票免预约；广场南侧的光化门'
-           '市集今晚开到 22:30。首尔市的岁末深夜交通方案今晚同步启动：4 个车站 23:30 起设临时出租车'
-           '候车点，12月17日起 87 条公交线路末班车延到 01:00，夜猫子公交也增 28 辆。铁路罢工仍维持'
-           '取消。',
-    'badge': '今晚开幕 — 免费入场',
+    'h1': '12月12日首尔：光化门灯光节每晚亮灯到 1/10',
+    'sub': '2026年12月12日 06:30（韩国时间）核对。光化门灯光节于 12月11日开幕，1月10日前每晚'
+           '18:00–23:00，免费、免门票免预约；广场南侧的光化门市集每天开到 22:00（周五、六 22:30）。'
+           '首尔市的岁末深夜交通方案同步进行：17、18、24 日在 4 个车站设临时出租车候车点（开幕夜 11 日已过），'
+           '12月17日起 87 条公交线路末班车延到 01:00，夜猫子公交也增 28 辆。铁路罢工仍维持取消。',
+           'badge': '每晚亮灯 — 免费入场',
     'calm': True,
-    'status_b': '第五届「首尔光化门灯光节」今晚 18:00 在光化门与广场北侧开幕：投在门体上的 6 件媒体'
-                '立面作品、广场上的光雕展，以及南侧的圣诞市集村。不必门票、不必预约，1月10日前每晚'
-                '亮灯。回家的方式也跟着改变：首尔市岁末方案今晚在 4 个车站设临时出租车候车点，12月17日'
+    'status_b': '第五届「首尔光化门灯光节」于 12月11日开幕，1月10日前每晚 18:00 点亮光化门与广场北侧：投在'
+                '门体上的 6 件媒体立面作品、广场上的光雕展，以及南侧的圣诞市集村。不必门票、不必预约。'
+                '回家的方式也跟着改变：首尔市岁末方案在 17、18、24 日在 4 个车站设临时出租车候车点，12月17日'
                 '起 87 条线路末班公交开到 01:00。',
     'status_rows': [
         ('亮灯', '12/11–1/10 每晚 18:00–23:00，免费'),
         ('媒体立面', '光化门上每 30 分钟、18:00 起每晚 10 场，最后一场 22:30 — 仅到 1/3'),
         ('市集', '广场南侧，开到 22:00（周五、六 22:30），至 1/10'),
-        ('今晚免费', '免门票、免预约、免 App，广场任何人都能进'),
-        ('今晚出租车', '23:30–01:00，首尔站、龙山站、江南站、水西站临时候车点'),
+        ('免费入场', '免门票、免预约、免 App，广场任何人都能进'),
+        ('出租车点', '23:30–01:00，首尔站、龙山站、江南站、水西站 — 12/11、17、18、24'),
         ('末班公交', '12/17 起 87 条线路延到 01:00（周日、公休日除外）'),
         ('列车', '正常运行。12/10 铁路罢工仍取消，工会会员投票尚未举行'),
     ],
-    'tl_h': '今晚时间表',
+    'tl_h': '每晚时间表',
     'tl': [
         ('17:13', '日落。广场已被市集与店家灯光点亮，光化门 18:00 亮灯。'),
         ('17:30', '光化门市集在南侧开场：巨大圣诞树、手作杂货、美食。周五、六开到 22:30。'),
-        ('18:00', '首尔光化门灯光节开幕：光化门第一场媒体立面演出，光雕同时点亮。'),
+        ('18:00', '光化门灯光节亮灯：光化门第一场媒体立面演出，光雕同时点亮。'),
         ('18:00–22:30', '每 30 分钟一场，每晚 10 场，最后一场 22:30 开始。此演出只到 1/3。'),
         ('21:00–22:00', '市厅天空观景台（8–9 层）周五、六开到 22:00，免费免预约，一层机器人咖啡旁'
                         '有专用电梯。'),
@@ -718,7 +716,7 @@ PAGES['cn'] = {
     ],
     'ok_h': '23:00 之后怎么回家',
     'ok': [
-        ('今晚的出租车点', '首尔站、龙山站、江南站、水西站，12/11、17、18、24 的 23:30–01:00。市政府与'
+        ('出租车点', '首尔站、龙山站、江南站、水西站，12/11、17、18、24 的 23:30–01:00。市政府与'
                            '车队人员在现场维持排队秩序，下雨下雪也在不影响行车的范围内运营。'),
         ('出租车增量', '岁末夜晚追加 1,000 辆。周四、周五 22:00–02:00 的每小时平均从 11 月的 23,200 '
                        '辆提高到 24,200 辆。'),
@@ -731,21 +729,21 @@ PAGES['cn'] = {
                      '加强查处。向外籍乘客收取与计价器不符的金额是重点。请索取收据，有问题打 120'
                      '（可英语）。'),
     ],
-    'city_h': '今晚出发前',
+    'city_h': '出发前',
     'city_lead': '关于广场本身，四件值得知道的事。',
     'city': [
         ('免费', '灯光节与市集都免门票、免预约。唯一收费的是 12/18 起的首尔广场溜冰场 ₩1,000。'),
         ('怎么去', '5 号线光化门站 9 号出口就在广场，7 号出口在广场南端；站内的獬豸庭园连通道从马路下方'
                    '穿过，冷天很好用。3 号线景福宫站、1、2 号线市厅站各一站。附近 109 处已核对地点都在'
                    '同一张地图上。'),
-        ('人潮', '开幕夜与周末晚上最挤，平日 20:00 后比较松。首尔市在数据门户公开光化门・德寿宫的'
+        ('人潮', '周末晚上最挤，平日 20:00 后比较松。首尔市在数据门户公开光化门・德寿宫的'
                  '实时拥挤度。'),
-        ('穿着', '晚上 3–6°C，无雨、多云间晴。广场没有遮挡，世宗大路的风会灌进来：保暖外套、手套、'
+        ('穿着', '晚上 2–4°C，无雨、大致多云。广场没有遮挡，世宗大路的风会灌进来：保暖外套、手套、'
                  '好站的鞋。'),
     ],
-    'wx_h': '今晚首尔：无雨，3–6°C',
-    'wx_b': '上午的小雨过后，18:00–23:00 多云间晴，开幕时 6°C、23:00 降到 3°C，没有降雨预报。'
-            '周六更冷更晴，−2 至 5°C。日落 17:13，所以第一场演出时天已全暗，灯光直接映在夜空里。',
+    'wx_h': '今晚首尔：无雨，2–4°C',
+    'wx_b': '18:00–23:00 大致多云，第一场时 4°C、23:00 降到 2°C，没有降雨预报。周日更阴、1 至 8°C。'
+            '日落 17:13，所以第一场演出时天已全暗，灯光直接映在夜空里。',
     'act_h': '三种情况 — 现在怎么看',
     'act': [
         ('今晚在首尔', '18:00 第一场演出去，或平日 20:00 后人少些。乘 5 号线到光化门站；若待到 '
@@ -784,7 +782,7 @@ PAGES['cn'] = {
         ('看完灯怎么回家？', '地铁开到接近午夜。之后可以到临时出租车点（12/11、17、18、24 的 '
                              '23:30–01:00，首尔站、龙山、江南、水西）或乘夜猫子公交（周二–六）。'),
         ('公交真的开到 01:00 吗？', '12/17–31 是：经过 11 个据点的 87 条线路，末班车 01:00 前到达'
-                                    '据点站。周日与公休日不延长，而且延长是 17 日才开始，不是今晚。'),
+                                    '据点站。周日与公休日不延长，而且延长是 17 日才开始，之前没有。'),
         ('出租车可以刷卡吗？', '首尔出租车几乎都能刷卡，价钱就是计价器金额。若被要求固定价或高于计价器，'
                                '那正是市府查处到 12/26 的行为：记下车号打 120。'),
         ('铁路罢工还在吗？', '没有。12/10 的罢工在 12/9 23:55 取消，之后所有列车按正常时刻运行。'
@@ -804,9 +802,9 @@ PAGES['cn'] = {
          '7 个场地与期间；光化门市集 17:30–22:00，周五、六到 22:30'),
         ('12/10', '首尔冬季庆典 — 节目', SRC['festival_prog'],
          '各场地官方时间（灯光 18:00–23:00）与溜冰场入场费 ₩1,000'),
-        ('12/11 9:00', 'Apple Weather',
+        ('12/12 06:30', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '今晚首尔预报：多云间晴、3–6°C、无降水'),
+         '今晚首尔预报：多云、2–4°C、无降水'),
     ],
     'foot': ('Korea Travel Bible · 免费、免注册，本页没有任何联盟推广链接。'
              '若与市府或主办方的公告不同，以他们为准。'),
@@ -814,44 +812,44 @@ PAGES['cn'] = {
 
 PAGES['es'] = {
     'path': 'es/alerts/index.html', 'lang_attr': 'es', 'locale': 'es_ES',
-    'title': 'Seúl: luces de Gwanghwamun gratis desde hoy',
-    'desc': ('Las luces de Gwanghwamun y su mercado abren hoy, gratis, de 18:00 a 23:00 hasta el '
-             '10 de enero. Autobuses y taxis nocturnos hasta fin de año.'),
+    'title': 'Seúl: luces de Gwanghwamun gratis cada noche hasta el 10 de enero',
+    'desc': ('Las luces de Gwanghwamun y su mercado, cada noche de 18:00 a 23:00 del 11 dic al '
+             '10 de enero, gratis. Autobuses y taxis nocturnos hasta fin de año.'),
     'kicker': 'Korea Travel Bible · avisos de viaje',
-    'h1': 'Seúl, 11 de diciembre: las luces de Gwanghwamun se encienden esta noche',
-    'sub': 'Revisado el viernes 11 de diciembre de 2026, 09:30 KST. Hoy cambian dos cosas para un '
-           'viaje a Seúl. El festival de luz de Gwanghwamun abre a las 18:00 en la plaza y se repite '
-           'cada noche hasta el 10 de enero, gratis y sin entrada; el mercado de Gwanghwamun ocupa el '
-           'lado sur de la plaza hasta las 22:30. Y esta noche arranca el plan de transporte nocturno '
-           'de fin de año: paradas de taxi en cuatro estaciones desde las 23:30, el último autobús a '
-           'la 01:00 en 87 rutas desde el 17 de diciembre y 28 autobuses búho más. La huelga de '
-           'trenes sigue desconvocada.',
-    'badge': 'ABIERTO HOY — GRATIS',
+    'h1': 'Seúl, 12 de diciembre: las luces se encienden cada noche hasta el 10 de enero',
+    'sub': 'Revisado el sábado 12 de diciembre de 2026, 06:30 KST. Las luces de Gwanghwamun se '
+           'encendieron el 11 de diciembre y siguen cada noche de 18:00 a 23:00 hasta el 10 de '
+           'enero, gratis y sin entrada; el mercado ocupa el lado sur de la plaza hasta las 22:00 '
+           '(22:30 viernes y sábado). El plan nocturno de fin de año sigue en paralelo: paradas de '
+           'taxi en cuatro estaciones los días 17, 18 y 24 de diciembre (la noche de apertura fue '
+           'el 11), el último autobús a la 01:00 en 87 rutas desde el 17 de diciembre y 28 '
+           'autobuses búho más. La huelga de trenes sigue desconvocada.',
+    'badge': 'CADA NOCHE — GRATIS',
     'calm': True,
-    'status_b': 'La quinta edición de Seoul Light Gwanghwamun abre a las 18:00 en la puerta de '
-                'Gwanghwamun y el lado norte de la plaza: seis obras de fachada hechas para la propia '
-                'puerta, esculturas de luz por la plaza y un mercadillo navideño en el lado sur. No '
-                'hace falta entrada ni reserva y las luces se encienden cada noche hasta el 10 de '
-                'enero. La vuelta a casa también cambia: el plan de fin de año pone paradas de taxi '
-                'en cuatro estaciones esta noche y, desde el 17 de diciembre, el último autobús de 87 '
-                'rutas llega a la 01:00.',
+    'status_b': 'La quinta edición de Seoul Light Gwanghwamun se encendió el 11 de diciembre y '
+                'ilumina la puerta y el lado norte de la plaza cada noche hasta el 10 de enero: seis '
+                'obras de fachada hechas para la propia puerta, esculturas de luz por la plaza y un '
+                'mercadillo navideño en el lado sur. No hace falta entrada ni reserva. La vuelta a '
+                'casa también cambió: el plan de fin de año pone paradas de taxi en cuatro '
+                'estaciones los días 17, 18 y 24 de diciembre y, desde el 17 de diciembre, el último '
+                'autobús de 87 rutas llega a la 01:00.',
     'status_rows': [
         ('Luces', '11 dic – 10 ene, cada noche 18:00–23:00, gratis'),
         ('Fachada', 'en la puerta, cada 30 min desde las 18:00, 10 pases, último 22:30 — solo hasta el 3 de enero'),
         ('Mercado', 'lado sur de la plaza, hasta 22:00 (vie–sáb 22:30), hasta el 10 de enero'),
-        ('Hoy, gratis', 'sin entrada, sin reserva y sin app: la plaza es de todos'),
-        ('Taxi hoy', 'paradas temporales 23:30–01:00 en Seúl, Yongsan, Gangnam y Suseo'),
+        ('Gratis', 'sin entrada, sin reserva y sin app: la plaza es de todos'),
+        ('Parada de taxi', '23:30–01:00 en Seúl, Yongsan, Gangnam y Suseo — 11, 17, 18 y 24 dic'),
         ('Último bus', 'a la 01:00 en 87 rutas desde el 17 dic, salvo domingos y festivos'),
         ('Trenes', 'normal: la huelga del 10 dic sigue desconvocada, el voto sigue pendiente'),
     ],
-    'tl_h': 'Esta noche, hora a hora',
+    'tl_h': 'Cada noche, hora a hora',
     'tl': [
         ('17:13', 'Atardecer. El mercado y los escaparates ya iluminan la plaza; la puerta se enciende '
                   'a las 18:00.'),
         ('17:30', 'Abre el mercado en el lado sur: el árbol gigante, artesanía y comida. Viernes y '
                   'sábado hasta las 22:30.'),
-        ('18:00', 'Abre Seoul Light Gwanghwamun: primer pase de fachada sobre la puerta y encendido de '
-                  'las esculturas de luz.'),
+        ('18:00', 'Se encienden las luces: primer pase de fachada sobre la puerta y encendido de las '
+                  'esculturas.'),
         ('18:00–22:30', 'Un pase cada 30 minutos, diez por noche, el último a las 22:30. Solo hasta el '
                         '3 de enero.'),
         ('21:00–22:00', 'El mirador del Ayuntamiento (plantas 8 y 9) abre hasta las 22:00 viernes y '
@@ -891,7 +889,7 @@ PAGES['es'] = {
     ],
     'ok_h': 'Volver a casa después de las 23:00',
     'ok': [
-        ('Paradas de taxi esta noche', 'Estaciones de Seúl, Yongsan, Gangnam y Suseo, de 23:30 a 01:00 '
+        ('Paradas de taxi', 'Estaciones de Seúl, Yongsan, Gangnam y Suseo, de 23:30 a 01:00 '
                                        'los días 11, 17, 18 y 24 de diciembre. Personal del '
                                        'ayuntamiento y del sector ordena la cola, y la parada funciona '
                                        'aunque llueva o nieve.'),
@@ -910,7 +908,7 @@ PAGES['es'] = {
                                 'puntos de Myeongdong, Hongdae y Gangnam, salvo domingos. Pida el '
                                 'recibo; el 120 atiende en inglés.'),
     ],
-    'city_h': 'Antes de ir esta noche',
+    'city_h': 'Antes de ir',
     'city_lead': 'Cuatro cosas sobre la plaza.',
     'city': [
         ('Es gratis', 'Ni entrada ni reserva para las luces o el mercado. Lo único que cuesta dinero '
@@ -919,17 +917,17 @@ PAGES['es'] = {
                         'extremo sur, y el pasaje Haechi Madang cruza bajo la calle, algo que se '
                         'agradece una noche fría. Gwanghwamun (línea 3) y City Hall (líneas 1 y 2) '
                         'quedan a una parada. Los 109 lugares verificados están en un solo mapa.'),
-        ('Cuánta gente', 'La noche de apertura y los fines de semana son lo más lleno; entre semana '
+        ('Cuánta gente', 'Los fines de semana son lo más lleno; entre semana '
                          'después de las 20:00 hay menos gente. Seúl publica la ocupación en directo '
                          'de Gwanghwamun y Deoksugung en su portal de datos.'),
-        ('Qué ponerse', 'De 3 a 6 °C durante la noche, sin lluvia y con nubes y claros. La plaza está '
+        ('Qué ponerse', 'De 2 a 4 °C durante la noche, sin lluvia y con nubes. La plaza está '
                         'a cielo abierto y el viento baja por Sejong-daero: capa de abrigo, guantes y '
                         'calzado para estar de pie.'),
     ],
-    'wx_h': 'Esta noche en Seúl: sin lluvia, 3–6 °C',
-    'wx_b': 'Tras la llovizna de la mañana, nubes y claros de 18:00 a 23:00, 6 °C al abrir y 3 °C a las '
-            '23:00, sin precipitación prevista. El sábado será más frío y despejado, de −2 a 5 °C. El '
-            'sol se pone a las 17:13, así que el primer pase ya cae sobre un cielo negro.',
+    'wx_h': 'Esta noche en Seúl: sin lluvia, 2–4 °C',
+    'wx_b': 'Nubes de 18:00 a 23:00, 4 °C en el primer pase y 2 °C a las 23:00, sin precipitación '
+            'prevista. El domingo será más nublado y suave, de 1 a 8 °C. El sol se pone a las 17:13, '
+            'así que el primer pase ya cae sobre un cielo negro.',
     'act_h': 'Tres casos — cómo están ahora',
     'act': [
         ('Esta noche en Seúl', 'Vaya a las 18:00 al primer pase, o después de las 20:00 si es entre '
@@ -988,7 +986,7 @@ PAGES['es'] = {
         ('¿De verdad hay buses hasta la 01:00?', 'Del 17 al 31 de diciembre, sí: en las 87 rutas que '
                                                  'pasan por 11 puntos, el último bus llega al punto '
                                                  'antes de la 01:00. No los domingos ni festivos, y la '
-                                                 'prórroga empieza el 17, no esta noche.'),
+                                                 'prórroga empieza el 17, no antes.'),
         ('¿Puedo pagar el taxi con tarjeta?', 'Casi todos los taxis de Seúl aceptan tarjeta y el precio '
                                               'es el del taxímetro. Si le piden una tarifa fija o más '
                                               'que el taxímetro, es justo lo que la ciudad multa hasta '
@@ -1018,9 +1016,9 @@ PAGES['es'] = {
         ('10 dic', 'Seoul Winter Festival — programas', SRC['festival_prog'],
          'el horario oficial de cada sede (18:00–23:00 para las luces) y la entrada de ₩1.000 de la '
          'pista de hielo'),
-        ('11 dic, 09:00', 'Apple Weather',
+        ('12 dic, 06:30', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         'el pronóstico de Seúl para esta noche: nubes y claros, 3–6 °C, sin precipitación'),
+         'el pronóstico de Seúl para esta noche: nubes, 2–4 °C, sin precipitación'),
     ],
     'foot': ('Korea Travel Bible · gratis, sin cuenta y sin enlaces de afiliado en esta página. '
              'Si el ayuntamiento o el organizador dicen otra cosa, mandan ellos.'),
@@ -1371,12 +1369,12 @@ FEED = """<?xml version="1.0" encoding="UTF-8"?>
   <language>en</language>
   <lastBuildDate>{rss_date}</lastBuildDate>
   <item>
-    <title>Seoul Light Gwanghwamun opens tonight, free — and the year-end late-night plan starts</title>
+    <title>Seoul Light Gwanghwamun is on every night to 10 January, free — and the year-end late-night plan runs on</title>
     <link>https://koreatravelbible.com/en/alerts/</link>
     <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>
-    <pubDate>Fri, 11 Dec 2026 09:30:00 +0900</pubDate>
+    <pubDate>{rss_date}</pubDate>
     <category>seoul</category>
-    <description>Seoul Light Gwanghwamun opens at 18:00 on 11 December on Gwanghwamun Square and runs every night to 10 January, 18:00–23:00, free and with no booking; the Gwanghwamun Market fills the south side of the square to 22:00 (22:30 on Friday and Saturday) over the same dates. The media facade on the gate plays every 30 minutes from 18:00, ten shows a night, the last starting 22:30, and only until 3 January. The City Hall sky observatory keeps night hours to 9 February, Sundays included. From the same evening Seoul runs its year-end late-night plan: temporary taxi stands at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00 on 11, 17, 18 and 24 December; from 17 to 31 December the last bus on 87 routes through 11 hubs moves to 01:00, Sundays and public holidays excepted; and owl buses go from 140 to 168 a night, Tuesday to Saturday. The rail strike set for 10 December stays called off, with the union's vote still pending.</description>
+    <description>Seoul Light Gwanghwamun opened at 18:00 on 11 December on Gwanghwamun Square and runs every night to 10 January, 18:00–23:00, free and with no booking; the Gwanghwamun Market fills the south side of the square to 22:00 (22:30 on Friday and Saturday) over the same dates. The media facade on the gate plays every 30 minutes from 18:00, ten shows a night, the last starting 22:30, and only until 3 January. The City Hall sky observatory keeps night hours to 9 February, Sundays included. From the same evening Seoul runs its year-end late-night plan: temporary taxi stands at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00 on 11, 17, 18 and 24 December; from 17 to 31 December the last bus on 87 routes through 11 hubs moves to 01:00, Sundays and public holidays excepted; and owl buses go from 140 to 168 a night, Tuesday to Saturday. The rail strike set for 10 December stays called off, with the union's vote still pending.</description>
   </item>
 </channel>
 </rss>

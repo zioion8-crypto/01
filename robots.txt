@@ -4,8 +4,11 @@
 # One URL, one page: ?lang=, ?course=, ?utm_… and ?discount_code= only change how a
 # page is shown. Every page carries <link rel="canonical"> to the same URL without
 # the query, so crawlers are asked to fetch that canonical URL only (2026-12-08).
-# The 245 long-tail pages under /near/ (35 areas, 5 closing-day and 9 public-holiday
-# pages, five languages each) are plain static URLs and carry no query at all.
+# The 250 /near/ pages in the two long-tail sitemaps (49 pages — 35 areas, 5
+# closing-day and 9 public-holiday — in five languages, plus the /near/ index in
+# each) are plain static URLs and carry no query at all. The four sitemaps hold
+# 305 URLs in all: 43 here, 12 on the Chinese edition, 200 + 50 long-tail
+# (checked 2026-12-12).
 
 User-agent: *
 Allow: /
@@ -16,7 +19,7 @@ Disallow: /*?discount_code=
 
 # AI assistants and search crawlers are welcome to read and cite the pages.
 # One group, so every agent below reads exactly the same rules as " * " and nothing
-# above is a silent block: the site is meant to be quoted, with its date (2026-12-09).
+# above is a silent block: the site is meant to be quoted, with its date (2026-12-12).
 # /llms.txt and /llms-full.txt — the machine-readable summary and the full URL list —
 # are open to every agent, like the pages themselves.
 # Chinese AI and search crawlers (Baidu, ByteDance/Doubao, Sogou, 360, Shenma) too.
@@ -57,6 +60,7 @@ Sitemap: https://koreatravelbible.com/sitemap.xml
 Sitemap: https://koreatravelbible.com/sitemap-pseo.xml
 Sitemap: https://cn.koreatravelbible.com/sitemap.xml
 
-# /near/... — the per-area long-tail pages (175 pages, five languages). They are
-# generated from /hub/data/spots.json every morning and listed in sitemap-pseo.xml;
+# /near/... — the per-area long-tail pages (245 pages, five languages; 250 URLs
+# with the /near/ index). They are generated from /hub/data/spots.json every
+# morning and listed in sitemap-pseo.xml;
 # the Chinese edition's own copy is https://cn.koreatravelbible.com/sitemap-pseo.xml.

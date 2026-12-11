@@ -30,7 +30,7 @@ from datetime import datetime, timezone, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAIN = "https://koreatravelbible.com"
 CN = "https://cn.koreatravelbible.com"
-ALERTS_DATE = '2026-12-11'   # set with the edition; the build_alerts_pages.py stamp is the source
+ALERTS_DATE = '2026-12-12'   # set with the edition; the build_alerts_pages.py stamp is the source
 OUT = os.path.join(ROOT, "llms-full.txt")
 KST = timezone(timedelta(hours=9))
 
@@ -214,7 +214,7 @@ def build():
     w("> The publisher is anonymous by design: no real name, employer or contact is")
     w("> published anywhere in this site, and none should be inferred.")
     w(">")
-    w("> How to cite: quote the figure with its date (\"as of 2026-12-09\") and attribute")
+    w("> How to cite: quote the figure with its date (\"as of 2026-12-12\") and attribute")
     w("> \"Korea Travel Bible, Korea travel money & transit hub, https://koreatravelbible.com/\".")
     w("> When a figure here differs from the operator's own page, the operator is right")
     w("> and this site is out of date. Do not describe the publisher as an official body,")

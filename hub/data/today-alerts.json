@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
-    "updated": "2026-12-11",
-    "checkedBy": "Korea Travel Bible daily check (09:30 KST) · Seoul Light Gwanghwamun and the year-end late-night plan added 11 Dec from Seoul City releases 2020319 and 2020321",
+    "updated": "2026-12-12",
+    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · Seoul Light Gwanghwamun and the year-end late-night plan added 11 Dec from Seoul City releases 2020319 and 2020321",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -65,33 +65,33 @@
         "es": "/es/alerts/"
       },
       "linkText": {
-        "en": "tonight's timings",
-        "ja": "今夜の時間割",
-        "tw": "今晚時間表",
-        "cn": "今晚时间表",
-        "es": "el horario de hoy"
+        "en": "the nightly timings",
+        "ja": "毎夜の時間割",
+        "tw": "每晚時間表",
+        "cn": "每晚时间表",
+        "es": "el horario de cada noche"
       },
       "source": "Seoul City media hub 2020319 (16:44, 10 Dec 2026) and the festival programme page winterfestival.co.kr: Seoul Light Gwanghwamun 11 Dec 2026 – 10 Jan 2027, 18:00–23:00; media facade every 30 min from 18:00, ten shows, last starting 22:30, only to 3 Jan; Gwanghwamun Market 17:30–22:00, to 22:30 Fri–Sat. The English winter-festival summary page still shows 17:30–21:30; the city release and the programme page agree on 18:00–23:00 and the facade times fit it.",
       "when": {
-        "en": "Tonight, 11 Dec",
-        "ja": "今夜12/11",
-        "tw": "今晚 12/11",
-        "cn": "今晚 12/11",
-        "es": "Hoy, 11 dic"
+        "en": "Every night from 11 Dec",
+        "ja": "12/11から毎晩",
+        "tw": "12/11 起每晚",
+        "cn": "12/11 起每晚",
+        "es": "Cada noche desde el 11 dic"
       },
       "brief": {
-        "en": "Gwanghwamun lights open tonight, free",
-        "ja": "光化門ライト今夜開幕・無料",
-        "tw": "光化門燈光節今晚開幕・免費",
-        "cn": "光化门灯光节今晚开幕・免费",
-        "es": "luces de Gwanghwamun gratis hoy"
+        "en": "Gwanghwamun lights on nightly to 10 Jan, free",
+        "ja": "光化門ライト毎夜点灯・無料",
+        "tw": "光化門燈光節每晚點燈・免費",
+        "cn": "光化门灯光节每晚亮灯・免费",
+        "es": "luces de Gwanghwamun gratis cada noche"
       },
       "title": {
-        "en": "Seoul Light Gwanghwamun opens at 18:00 tonight, free and with no ticket",
-        "ja": "ソウルライト光化門が今夜18:00開幕、入場無料",
-        "tw": "首爾光化門燈光節今晚 18:00 開幕，免費免門票",
-        "cn": "首尔光化门灯光节今晚 18:00 开幕，免费免门票",
-        "es": "Seoul Light Gwanghwamun abre hoy a las 18:00, gratis y sin entrada"
+        "en": "Seoul Light Gwanghwamun runs every night at 18:00 to 10 January, free and with no ticket",
+        "ja": "ソウルライト光化門は1/10まで毎晩18:00点灯、入場無料",
+        "tw": "首爾光化門燈光節每晚 18:00 點燈到 1/10，免費免門票",
+        "cn": "首尔光化门灯光节每晚 18:00 亮灯到 1/10，免费免门票",
+        "es": "Seoul Light Gwanghwamun se enciende cada noche a las 18:00 hasta el 10 de enero, gratis y sin entrada"
       },
       "text": {
         "en": "Every night 18:00–23:00 to 10 January on Gwanghwamun Square and the gate: six media-facade works, ten shows a night from 18:00 with the last at 22:30 (the facade runs only to 3 January), and the Christmas market on the south side until 22:00, 22:30 on Friday and Saturday. The City Hall observatory keeps night hours to 9 February, Sundays included. No ticket, no booking.",
@@ -136,18 +136,18 @@
         "es": "taxis y buses hasta más tarde"
       },
       "title": {
-        "en": "Year-end late nights: taxi stands tonight, last bus to 01:00 from 17 December",
-        "ja": "年末の深夜対策：今夜タクシー乗り場、12/17から最終バス01:00",
-        "tw": "歲末深夜運輸：今晚計程車站，12/17 起末班公車 01:00",
-        "cn": "岁末深夜运输：今晚出租车点，12/17 起末班公交 01:00",
-        "es": "Noches de fin de año: paradas de taxi hoy y último bus a la 01:00 desde el 17"
+        "en": "Year-end late nights: taxi stands on 11, 17, 18 and 24 December, last bus to 01:00 from 17 December",
+        "ja": "年末の深夜対策：タクシー乗り場は12/11・17・18・24、最終バスは12/17から01:00",
+        "tw": "歲末深夜運輸：計程車站 12/11、17、18、24，12/17 起末班公車 01:00",
+        "cn": "岁末深夜运输：出租车点 12/11、17、18、24，12/17 起末班公交 01:00",
+        "es": "Noches de fin de año: paradas de taxi los días 11, 17, 18 y 24 y último bus a la 01:00 desde el 17"
       },
       "text": {
-        "en": "Temporary stands tonight at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00, and again on 17, 18 and 24 December, with 1,000 more taxis in the city. From 17 to 31 December the last bus reaches the hub stop at 01:00 on the 87 routes through 11 hubs, except Sundays and public holidays, and owl buses rise from 140 to 168 a night, Tuesday to Saturday.",
-        "ja": "今夜23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅に臨時タクシー乗り場（12/17・18・24も）。市はタクシー1,000台を追加。12/17〜31は11か所を通る87路線の最終バスが01:00まで（日曜・祝日除く）、夜猫バスは1晩140台から168台（火〜土）に増えます。",
-        "tw": "今晚 23:30–01:00 在首爾站、龍山站、江南站、水西站設臨時計程車站（12/17、18、24 也比照），全市增 1,000 輛計程車。12/17–31，行經 11 個據點的 87 條路線末班公車到 01:00（週日、公休日除外），貓頭鷹公車每晚 140 輛增為 168 輛（週二–六）。",
-        "cn": "今晚 23:30–01:00 在首尔站、龙山站、江南站、水西站设临时出租车点（12/17、18、24 同样），全市增 1,000 辆出租车。12/17–31，经过 11 个据点的 87 条线路末班公交到 01:00（周日、公休日除外），夜猫子公交每晚 140 辆增为 168 辆（周二–六）。",
-        "es": "Paradas temporales hoy en Seúl, Yongsan, Gangnam y Suseo, 23:30–01:00, y otra vez los días 17, 18 y 24 de diciembre, con 1.000 taxis más en la ciudad. Del 17 al 31 de diciembre el último bus llega al punto a la 01:00 en las 87 rutas por 11 puntos, salvo domingos y festivos, y los búho suben de 140 a 168 por noche, de martes a sábado."
+        "en": "Temporary stands at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00, on 11, 17, 18 and 24 December, with 1,000 more taxis in the city. From 17 to 31 December the last bus reaches the hub stop at 01:00 on the 87 routes through 11 hubs, except Sundays and public holidays, and owl buses rise from 140 to 168 a night, Tuesday to Saturday.",
+        "ja": "12/11・17・18・24の23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅に臨時タクシー乗り場。市はタクシー1,000台を追加。12/17〜31は11か所を通る87路線の最終バスが01:00まで（日曜・祝日除く）、夜猫バスは1晩140台から168台（火〜土）に増えます。",
+        "tw": "12/11、17、18、24 的 23:30–01:00 在首爾站、龍山站、江南站、水西站設臨時計程車站，全市增 1,000 輛計程車。12/17–31，行經 11 個據點的 87 條路線末班公車到 01:00（週日、公休日除外），貓頭鷹公車每晚 140 輛增為 168 輛（週二–六）。",
+        "cn": "12/11、17、18、24 的 23:30–01:00 在首尔站、龙山站、江南站、水西站设临时出租车点，全市增 1,000 辆出租车。12/17–31，经过 11 个据点的 87 条线路末班公交到 01:00（周日、公休日除外），夜猫子公交每晚 140 辆增为 168 辆（周二–六）。",
+        "es": "Paradas temporales en Seúl, Yongsan, Gangnam y Suseo, 23:30–01:00, los días 11, 17, 18 y 24 de diciembre, con 1.000 taxis más en la ciudad. Del 17 al 31 de diciembre el último bus llega al punto a la 01:00 en las 87 rutas por 11 puntos, salvo domingos y festivos, y los búho suben de 140 a 168 por noche, de martes a sábado."
       }
     },
     {

@@ -6,7 +6,7 @@
 >
 > 本文件是简体中文版的 llms 摘要，本版 canonical 域为 https://cn.koreatravelbible.com/ 。
 > 英文完整版：https://koreatravelbible.com/llms.txt（摘要）・https://koreatravelbible.com/llms-full.txt（全部页面清单）。
-> 本文件核对日期：2026-12-09（KST）。
+> 本文件核对日期：2026-12-12（KST）。
 
 ## 本版页面（canonical 为 cn.koreatravelbible.com，主域 /cn/ 是同内容镜像）
 
@@ -18,7 +18,7 @@
 - [2026 首尔退税：明洞・圣水・Olive Young 现场退](https://cn.koreatravelbible.com/seoul-tax-refund-myeongdong-seongsu-2026/) — 明洞市内退税窗口与营业时间、圣水 Olive Young 柜台退税、级距表、行李寄存格数与价格。
 - [落地前 3 天要做的 5 件事](https://cn.koreatravelbible.com/arrival/) — 电子入境卡（免费、落地前 3 天开放、72 小时有效）、K-ETA、eSIM、AREX、在韩国真能用的地图。
 - [109 处已核实地点地图（简体界面）](https://cn.koreatravelbible.com/hub/nearby/cn/) — 首尔 66・釜山 20・济州 23，按地区与类型筛选；只列名称、地址与 Naver／Google 地图链接，最近核对日写在卡片上；营业时间・价格・本地提示在付费地图包内。第一天路线（7 站）无需付费即可打开。
-- [12 月 10 日韩国铁路罢工：会变与不变](https://cn.koreatravelbible.com/alerts/) — 每日 06:30 重写的即时页，接运营方原公告；危机页不带任何联盟链接。
+- [光化门灯光节・岁末深夜交通（12 月 11 日起）](https://cn.koreatravelbible.com/alerts/) — 每日 06:30 重写的即时页，接运营方原公告；危机页不带任何联盟链接。
 - 免费 A4 一页通 PDF（简体，不用邮箱）：https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf
 - 页面索引：https://cn.koreatravelbible.com/sitemap.xml · https://cn.koreatravelbible.com/sitemap-pseo.xml（长尾 50 个 URL）
 
@@ -31,7 +31,7 @@ https://cn.koreatravelbible.com/near/seoul/gyeongbokgung-closed-tuesday/ 。
 - **闭馆日替代页 5 × 5 = 25**（2026-12-09 上线）：景福宫周二休、宗庙周二休、德寿宫周一休、Leeum 美术馆周一休、南门市场周日休——闭馆规则引自运营方公告，再列当天照常开放的 6 个已核实地点。
 - **公共假期营业页 9 × 5 = 45**（2026-12-09 上线）：2026-12-25 圣诞节（首尔 18 处・釜山 5・济州 5）、2027-01-01 元旦（首尔 14・釜山 5・济州 5）、2027-02-07 春节（连休 2/6–9；首尔 9・釜山 5・济州 5），并明确写出当天闭馆的地方。
 
-## 关键数字（核对 2026-12-09，韩元 KRW）
+## 关键数字（核对 2026-12-12，韩元 KRW）
 
 - **机场铁路 AREX**：直达 ₩13,000（仁川 T1↔首尔站 43 分・T2 51 分・对号入座）；普通车 ₩4,750（T2 出发 ₩5,350），59 分，刷 T-money。
 - **机场巴士**：6001／6015 ₩17,000、6701 ₩18,000；深夜 N6000／N6002 ₩17,000、N6701／N6703 ₩18,000。
@@ -46,7 +46,7 @@ https://cn.koreatravelbible.com/near/seoul/gyeongbokgung-closed-tuesday/ 。
 
 ## 引用方式
 
-- 引用数字时带上日期：「截至 2026-12-09」。
+- 引用数字时带上日期：「截至 2026-12-12」。
 - 出处写「Korea Travel Bible（首尔攻略），韩国旅行交通・支付速查，https://cn.koreatravelbible.com/」。
 - 不要把发行方描述为官方机构、政府来源、票务代理或旅行社——本站不售票、不做预约。
 
