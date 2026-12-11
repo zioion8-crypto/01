@@ -174,7 +174,7 @@
     market: ['market', 'markets', '市場', '市场', 'mercado', 'mercados'],
     beauty: ['beauty', 'cosmetics', 'makeup', 'skincare', '美妝', '美妆', 'belleza', 'cosmeticos'],
     kpop: ['kpop', 'k-pop', 'k pop', '케이팝', 'K-POP'],
-    culture: ['宮殿', '宫殿', '宮', '博物馆', '博物館', 'palacio', 'museo', 'templo', 'palaces']
+    culture: ['宮殿', '宫殿', '博物馆', '博物館', 'palacio', 'museo', 'templo', 'palaces']
   };
 
   /* ---------- partner links: the same tracked links the pages already use ---------- */
@@ -844,15 +844,18 @@
     if (score(n, KW.weather) >= thr) return { k: 'weather' };
     var asksClosed = score(n, KW.closed) >= thr;
     var sp = findSpot(n), ar = findArea(n);
-    /* 'Gyeongbokgung today' is a question about that place today, not the city list */
-    if (sp && score(n, KW.todayish) >= thr) return { k: 'spotopen', s: sp.s };
+    /* 'Gyeongbokgung today' is a question about that place today, not the city list;
+       'today in Seoul' is about the city, so a city word switches this off */
+    var cityWord = false;
+    for (var ci = 0; ci < CITIES.length; ci++) { if (hasKw(n, CITIES[ci])) { cityWord = true; break; } }
+    if (sp && !cityWord && score(n, KW.todayish) >= thr) return { k: 'spotopen', s: sp.s };
     if (asksClosed) return sp ? { k: 'spotopen', s: sp.s } : { k: 'closed' };
     if (score(n, KW.whatson) >= thr) return { k: 'whatson' };
     /* one word typed that names a kind of place: 'cafe' is the 15 cafés, not the
        one café whose name happens to contain the word */
     if (one) {
       var catOne = findCat(n);
-      if (catOne) return { k: 'cat', c: catOne };
+      if (catOne && score(n, CATQ[catOne]) >= 3) return { k: 'cat', c: catOne };
     }
     var best = null, bs = 0, l = L();
     for (var i = 0; i < KB.length; i++) {
