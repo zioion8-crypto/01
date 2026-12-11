@@ -235,7 +235,7 @@
           'foreign card', 'overseas card', 'credit card', 'debit card', 'apple pay', 'wowpass', 'namane',
           'cash only', 'ticket machine', 'convenience store', '7 eleven', 'visa card', 'on the bus',
           'on the subway', 'pay with', 'pay by', 'tap', 'contactless'],
-        ja: ['チャージ', 'tマネー', '交通カード', 'クレジットカード', '海外カード', '現金', 'コンビニ', 'アップルペイ',
+        ja: ['チャージ', 'tマネー', 't-money', 'tmoney', '交通カード', 'クレジットカード', '海外カード', '現金', 'コンビニ', 'アップルペイ',
           'wowpass', 'チャージ機', '入金', 'バス', '地下鉄', 'タッチ'],
         tw: ['加值', '儲值', 't-money', '交通卡', '信用卡', '海外卡', '現金', '便利商店', '蘋果pay', 'apple pay',
           'wowpass', '加值機', '公車', '地鐵', '刷卡'],
@@ -476,7 +476,22 @@
     fresh: ['verified', 'verification', 'how often', 'updated', 'up to date', 'up-to-date', 'the latest',
       'how fresh', 'when was this', 'last checked', 'how many places',
       '最新', '更新', '検証', '確認', '多久', '更新', '驗證', '验证', '多久更新',
-      'actualizado', 'al dia', 'cuando se actualizo', 'cuantas veces']
+      'actualizado', 'al dia', 'cuando se actualizo', 'cuantas veces'],
+    /* 'is Seongsu worth it' names a place and asks what I think of it — that should
+       land on the area or the spot, not on whichever fare card happens to share a word */
+    opinion: ['worth it', 'worthwhile', 'worth', 'recommend', 'recommended', 'should i go', 'is it good',
+      'good for', 'popular',
+      'おすすめ', 'お勧め', '行く価値', '人気',
+      '值得', '推薦', '推荐', '好玩', '必去', '熱門', '热门',
+      'vale la pena', 'recomiendas', 'recomendable', 'merece la pena'],
+    /* how much is the airport: the fare answer, not the transit-card comparison */
+    airportish: ['airport', 'incheon', 'arex', 'aeropuerto', '空港', '仁川', '机场', '機場', '공항'],    money: ['cost', 'costs', 'price', 'prices', 'how much', 'fare', 'fares', 'ticket price',
+      'cuanto', 'cuánto', 'cuesta', 'precio', 'tarifa',
+      '料金', 'いくら', '運賃', '价格', '價格', '多少钱', '多少錢', '費用', '요금', '비용'],
+    /* a location question about a named place */
+    where: ['where', 'where is', 'how do i get to', 'directions', 'address of', 'which exit',
+      'どこ', '行き方', '住所', '어디', '어떻게 가', '哪里', '在哪', '怎麼去', '怎么去', '地址',
+      'donde', 'como llegar', 'direccion']
   };
 
   /* ---------- state ---------- */
@@ -728,16 +743,16 @@
   /* the three cities of the pack, in the five spellings a visitor may type */
   var CITY_TOK = {
     Seoul: ['seoul', 'soul', 'seul', '\u9996\u5c14', '\u9996\u723e', '\u30bd\u30a6\u30eb'],
-    Busan: ['busan', 'pusan', '\u65a7\u5c71', '\u30d7\u30b5\u30f3'],
+    Busan: ['busan', 'pusan', '\u91dc\u5c71', '\u30d7\u30b5\u30f3'],
     Jeju: ['jeju', 'cheju', '\u6d4e\u5dde', '\u6fdf\u5dde', '\u6e08\u5dde', '\u30c1\u30a7\u30b8\u30e5']
   };
   var CITY_NAME = {
     Seoul: { en: 'Seoul', ja: '\u30bd\u30a6\u30eb', tw: '\u9996\u723e', cn: '\u9996\u5c14', es: 'Se\u00fal' },
-    Busan: { en: 'Busan', ja: '\u30d7\u30b5\u30f3', tw: '\u65a7\u5c71', cn: '\u65a7\u5c71', es: 'Busan' },
+    Busan: { en: 'Busan', ja: '\u30d7\u30b5\u30f3', tw: '\u91dc\u5c71', cn: '\u91dc\u5c71', es: 'Busan' },
     Jeju: { en: 'Jeju', ja: '\u6e08\u5dde', tw: '\u6fdf\u5dde', cn: '\u6d4e\u5dde', es: 'Jeju' }
   };
   var CITIES = ['seoul', 'busan', 'jeju', 'incheon', 'korea', 'seul', 'pusan', 'cheju',
-    '\u9996\u5c14', '\u9996\u723e', '\u30bd\u30a6\u30eb', '\u65a7\u5c71', '\u30d7\u30b5\u30f3',
+    '\u9996\u5c14', '\u9996\u723e', '\u30bd\u30a6\u30eb', '\u91dc\u5c71', '\u30d7\u30b5\u30f3',
     '\u6d4e\u5dde', '\u6fdf\u5dde', '\u6e08\u5dde', '\u30c1\u30a7\u30b8\u30e5'];
   /* words that are a place kind rather than a name: 'palace' should find the two
      palaces, 'station' should not find every station in every name */
@@ -856,6 +871,19 @@
     if (one) {
       var catOne = findCat(n);
       if (catOne && score(n, CATQ[catOne]) >= 3) return { k: 'cat', c: catOne };
+    }
+    /* an area or a place named together with an opinion word belongs to that place */
+    if ((sp || ar) && score(n, KW.opinion) >= thr) {
+      if (sp && ar) return (ar.a.toks.indexOf(sp.tok) !== -1) ? { k: 'area', a: ar.a } : { k: 'spot', s: sp.s };
+      return sp ? { k: 'spot', s: sp.s } : { k: 'area', a: ar.a };
+    }
+    /* 'where is Olive Young' asks for the shop, not the phrase card that shares its name */
+    if (sp && score(n, KW.where) >= thr) {
+      if (!ar || ar.a.toks.indexOf(sp.tok) === -1) return { k: 'spot', s: sp.s };
+    }
+    /* 'how much is the airport' is the airport fare, not the Climate Card */
+    if (KB_ID.airport && score(n, KW.airportish) >= thr && score(n, KW.money) >= thr) {
+      return { k: 'kb', kb: KB_ID.airport };
     }
     var best = null, bs = 0, l = L();
     for (var i = 0; i < KB.length; i++) {

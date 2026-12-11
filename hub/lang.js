@@ -43,8 +43,8 @@ window.KTB_I18N = {
     'title.speak': 'Korean lines to speak & show: 39 phrases, 6 free | KTB',
 
     'home.kicker': 'Korea Travel Bible',
-    'home.h1': 'Free Previews<br>Unlock Full Korea Packs',
-    'home.sub': 'Arrival check, transit calc and one place per area are free — the full verified spots and the phrase set unlock with a pack.',
+    'home.h1': 'Seoul,<br>without the guesswork',
+    'home.sub': 'Airport to city, which transit card pays off, the tax refund and 109 places re-checked every day (last: 11 Dec). Seoul travel, solved on one page — free to start, no sign-up.',
     'home.t1': 'Find Nearby',
     'home.t1d': '22 open free · 109 checked',
     'home.t2': 'Get Around',
@@ -269,8 +269,8 @@ window.KTB_I18N = {
     'title.speak': '見せて話す｜39フレーズ中6つ無料',
 
     'home.kicker': 'Korea Travel Bible',
-    'home.h1': '基本ツール無料<br>全パック解除',
-    'home.sub': '入国チェック・交通費計算・エリアごとの1か所は無料。毎日確認している全スポットとフレーズ集はパックで解放。',
+    'home.h1': 'ソウル、<br>着いた日から一人で動ける',
+    'home.sub': '仁川から市内への行き方、交通カードの選び方、免税の手続き、毎日確認している109か所（最終 12-11）。ソウル旅行で迷いやすいところを、1ページに。まずは無料から、登録なしで。',
     'home.t1': '近くを探す',
     'home.t1d': '無料22か所・確認済み109か所',
     'home.t2': '移動する',
@@ -494,8 +494,8 @@ window.KTB_I18N = {
     'title.speak': '說與出示｜39句中有6句免費',
 
     'home.kicker': 'Korea Travel Bible',
-    'home.h1': '核心免費預覽<br>解鎖完整韓國攻略',
-    'home.sub': '入境檢查・交通費計算・每個區域 1 處免費，每天核對的全部地點與句型組用付費組合解鎖。',
+    'home.h1': '首爾，<br>落地就能自己走',
+    'home.sub': '仁川到市區、交通卡買哪張、退稅怎麼辦、每天核對的 109 處（最近 12-11）。首爾旅遊最容易卡住的幾件事，一頁講清楚——先免費看，不用註冊。',
     'home.t1': '找附近',
     'home.t1d': '免費 22 處・已核對 109 處',
     'home.t2': '怎麼去',
@@ -719,8 +719,8 @@ window.KTB_I18N = {
     'title.speak': '说与出示｜39句中有6句免费',
 
     'home.kicker': '首尔攻略 · Korea Travel Bible',
-    'home.h1': '核心免费预览<br>解锁完整韩国攻略',
-    'home.sub': '入境检查・交通费计算・每个区域 1 处免费，每天核对的全部地点和句型组用付费组合解锁。',
+    'home.h1': '首尔，<br>落地就能自己走',
+    'home.sub': '仁川到市区、交通卡买哪个、退税怎么办、每天核对的 109 处（最近 12-11）。首尔旅行最容易卡住的几件事，一页讲清楚——先免费看，不用注册。',
     'home.t1': '找附近',
     'home.t1d': '免费 22 处・已核对 109 处',
     'home.t2': '怎么去',
@@ -1062,8 +1062,8 @@ window.KTB_I18N = {
 
     en: {
       'home.kicker': 'Korea Travel Bible · checked on the ground in Seoul',
-      'home.h1': 'Free Previews<br>Unlock Full Korea Packs',
-      'home.sub': 'Arrival check, transit calc and one place per area are free — the full verified spots and the phrase set unlock with a pack.',
+      'home.h1': 'Seoul,<br>without the guesswork',
+      'home.sub': 'Airport to city, which transit card pays off, the tax refund and 109 places re-checked every day (last: 11 Dec). Seoul travel, solved on one page — free to start, no sign-up.',
 
       'safe.t': 'No location sharing needed',
       'safe.b': 'Pick your city and neighbourhood and the list opens at once — no permission pop-up. If you do tap <b>find near me</b>, the coordinates are read once on this device, used only for straight-line distance, and never saved to the browser or to a link.',
@@ -1091,8 +1091,8 @@ window.KTB_I18N = {
 
     ja: {
       'home.kicker': 'Korea Travel Bible · ソウルで現地確認',
-      'home.h1': '基本ツール無料<br>全パック解除',
-      'home.sub': '入国チェック・交通費計算・エリアごとの1か所は無料。毎日確認している全スポットとフレーズ集はパックで解放。',
+      'home.h1': 'ソウル、<br>着いた日から一人で動ける',
+      'home.sub': '仁川から市内への行き方、交通カードの選び方、免税の手続き、毎日確認している109か所（最終 12-11）。ソウル旅行で迷いやすいところを、1ページに。まずは無料から、登録なしで。',
 
       'safe.t': '位置情報を共有しなくても使えます',
       'safe.b': '都市とエリアを選べば、その場で一覧が開きます — 許可のポップアップは出ません。<b>近くを探す</b>を押した場合も、座標はこの端末で一度読むだけで、直線距離の計算にだけ使い、ブラウザにもリンクにも保存しません。',
@@ -1120,8 +1120,8 @@ window.KTB_I18N = {
 
     zh: {
       'home.kicker': 'Korea Travel Bible · 在首爾實地核對',
-      'home.h1': '核心免費預覽<br>解鎖完整韓國攻略',
-      'home.sub': '入境檢查・交通費計算・每個區域 1 處免費，每天核對的全部地點與句型組用付費組合解鎖。',
+      'home.h1': '首爾，<br>落地就能自己走',
+      'home.sub': '仁川到市區、交通卡買哪張、退稅怎麼辦、每天核對的 109 處（最近 12-11）。首爾旅遊最容易卡住的幾件事，一頁講清楚——先免費看，不用註冊。',
 
       'safe.t': '不用開定位也能用',
       'safe.b': '直接選城市和區域，清單馬上打開 — 不會跳出權限視窗。就算按下<b>找附近</b>，座標也只在這台裝置上讀一次，只用來算直線距離，不會存進瀏覽器或連結。',
@@ -1149,8 +1149,8 @@ window.KTB_I18N = {
 
     cn: {
       'home.kicker': 'Korea Travel Bible · 在首尔实地核对',
-      'home.h1': '核心免费预览<br>解锁完整韩国攻略',
-      'home.sub': '入境检查・交通费计算・每个区域 1 处免费，每天核对的全部地点和句型组用付费组合解锁。',
+      'home.h1': '首尔，<br>落地就能自己走',
+      'home.sub': '仁川到市区、交通卡买哪个、退税怎么办、每天核对的 109 处（最近 12-11）。首尔旅行最容易卡住的几件事，一页讲清楚——先免费看，不用注册。',
 
       'safe.t': '不用开定位也能用',
       'safe.b': '直接选城市和区域，列表马上打开 — 不会弹出权限窗口。就算按下<b>找附近</b>，坐标也只在这台设备上读一次，只用来算直线距离，不会存进浏览器或链接。',
