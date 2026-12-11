@@ -204,6 +204,20 @@ details.prep label.sel span{color:#9a9184;text-decoration:line-through}
 background:#2b2620;color:#fff;font:700 13px/1.3 inherit;padding:10px 14px;border-radius:10px;opacity:0;
 pointer-events:none;transition:opacity .18s,transform .18s;z-index:60;max-width:90vw;text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+/* ---- trip.com booking card, page bottom (2026-12-11) ---- */
+section.book{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px;margin:18px 0 0}
+section.book h2{margin:0 0 5px}
+.bhint{margin:0 0 10px;font-size:12.8px;line-height:1.45;color:#7a6f60}
+.bk{display:flex;align-items:center;gap:10px;min-height:58px;padding:10px 12px;margin:0 0 8px;
+border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);text-decoration:none}
+.bk:last-of-type{margin-bottom:0}
+.bk .em{font-size:19px;line-height:1;flex:0 0 auto}
+.bk .tx{flex:1;min-width:0}
+.bk b{display:block;font-size:14px;line-height:1.3;letter-spacing:-.01em}
+.bk small{display:block;font-size:11.8px;line-height:1.35;color:#7a6f60;margin-top:2px}
+.bk .go{flex:0 0 auto;color:var(--brand);font-weight:800;font-size:13px}
+.bk:active{background:#f8f2e9}
+.bfine{margin:9px 0 0;font-size:11.5px;line-height:1.45;color:#8a7f70}
 @media(max-width:360px){
   h1{font-size:20px}
   .chips button{font-size:13px;min-height:52px;padding:7px 8px}
@@ -271,6 +285,28 @@ pointer-events:none;transition:opacity .18s,transform .18s;z-index:60;max-width:
       <a href="/hub/nearby/" data-t="navPlaces">The 109 places</a>
     </div>
   </section>
+
+  <!-- KTB-TRIPBOOK · Trip.com booking cards (CJ Affiliate, CID 8140918) for the route's bed and next leg — 2026-12-11 -->
+  <section class="book" id="book">
+    <h2><span aria-hidden="true">🛏️</span><span data-t="bookH">The bed, and the next leg, booked</span></h2>
+    <p class="bhint" data-t="bookP">The route above ends at your bed. These book the same things ahead on Trip.com: the room near these stops, a Seoul tour for tomorrow, the train south.</p>
+    <a class="bk" data-ktb-partner="trip" href="https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-seoul-hotels&amp;url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274" target="_blank" rel="sponsored noopener">
+      <span class="em" aria-hidden="true">🏨</span>
+      <span class="tx"><b data-t="book1">Hotels near these stops — Trip.com</b><small data-t="book1d">Seoul rooms by area, the cancellable ones first</small></span>
+      <span class="go" aria-hidden="true">↗</span>
+    </a>
+    <a class="bk" data-ktb-partner="trip" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-seoul-todo&amp;url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fexperiences%2Fseoul%2F" target="_blank" rel="sponsored noopener">
+      <span class="em" aria-hidden="true">🎟️</span>
+      <span class="tx"><b data-t="book2">Seoul tours and tickets — Trip.com</b><small data-t="book2d">Palaces, the DMZ, a hanbok day: timed entry, no queue</small></span>
+      <span class="go" aria-hidden="true">↗</span>
+    </a>
+    <a class="bk" data-ktb-partner="trip" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-ktx-sb&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020" target="_blank" rel="sponsored noopener">
+      <span class="em" aria-hidden="true">🚄</span>
+      <span class="tx"><b data-t="book3">KTX Seoul → Busan — Trip.com</b><small data-t="book3d">The train south for another day of the trip: times and seats in one place</small></span>
+      <span class="go" aria-hidden="true">↗</span>
+    </a>
+    <p class="bfine" data-t="bookRef">Affiliate links (Trip.com): the price you pay is the same, and we may earn a small commission.</p>
+  </section>
 </main>
 
 <script src="route-data.js?v=20261211a"></script>
@@ -310,6 +346,12 @@ lnA:"AREX",lnG:"Gyeongui–Jungang",lnB:"Suin–Bundang",minS:"min",stopsS:"{n} 
 cat_food:"Eat",cat_cafe:"Café",cat_beauty:"Beauty",cat_transit:"Transit",cat_culture:"Culture",cat_kpop:"K-pop",cat_market:"Market",cat_indoor:"Indoors",
 yours:"Start with",free0:"Nothing in the packs? Free picks are open.",
 lastTrainLbl:"Last train",nightLbl:"After that",
+bookH:"The bed, and the next leg, booked",
+bookP:"The route above ends at your bed. These book the same things ahead on Trip.com: the room near these stops, a Seoul tour for tomorrow, the train south.",
+book1:"Hotels near these stops — Trip.com",book1d:"Seoul rooms by area, the cancellable ones first",
+book2:"Seoul tours and tickets — Trip.com",book2d:"Palaces, the DMZ, a hanbok day: timed entry, no queue",
+book3:"KTX Seoul → Busan — Trip.com",book3d:"The train south for another day of the trip: times and seats in one place",
+bookRef:"Affiliate links (Trip.com): the price you pay is the same, and we may earn a small commission.",
 },
 ja:{kicker:"Korea Travel Bible・無料ツール",h1:"今日のソウル、ワンタップで順路",
 sub:"行きたい場所を2〜5か所。順番、移動手段、宿までの帰り道まで出ます。",
@@ -340,6 +382,12 @@ up5:"5か所までです。",needTwo:"あと1か所選ぶと順路が出ます�
 lnA:"空港鉄道",lnG:"京義・中央線",lnB:"水仁・盆唐線",minS:"分",stopsS:"{n}駅",oneStop:"1駅",
 cat_food:"食事",cat_cafe:"カフェ",cat_beauty:"コスメ",cat_transit:"交通",cat_culture:"文化",cat_kpop:"K-POP",cat_market:"市場",cat_indoor:"屋内",
 yours:"例から選ぶ",free0:"",lastTrainLbl:"終電",nightLbl:"その後",
+bookH:"宿と次の移動も、先に予約",
+bookP:"上の順路は宿で終わります。下は同じものをTrip.comで先に押さえるもので、この周辺の部屋・明日のソウルのツアー・南へ向かう列車です。",
+book1:"この周辺のホテル — Trip.com",book1d:"ソウルをエリア別に。無料キャンセル可から",
+book2:"ソウルのツアー・チケット — Trip.com",book2d:"宮殿・DMZ・韓服の一日。時間指定で並ばず入れます",
+book3:"KTX ソウル→釜山 — Trip.com",book3d:"旅のもう一日に。時刻と座席をまとめて",
+bookRef:"アフィリエイトリンク（Trip.com）：支払額は変わりません。",
 },
 tw:{kicker:"Korea Travel Bible・免費工具",h1:"今天的首爾路線，一鍵排好",
 sub:"挑 2〜5 個地方，順序、交通、回飯店的路都幫你排好。",
@@ -370,6 +418,12 @@ up5:"最多 5 個地方。",needTwo:"再點一個地方，路線就出現。",
 lnA:"機場鐵道",lnG:"京義・中央線",lnB:"水仁・盆唐線",minS:"分",stopsS:"{n} 站",oneStop:"1 站",
 cat_food:"吃",cat_cafe:"咖啡",cat_beauty:"美妝",cat_transit:"交通",cat_culture:"文化",cat_kpop:"K-POP",cat_market:"市場",cat_indoor:"室內",
 yours:"從範例開始",free0:"",lastTrainLbl:"末班車",nightLbl:"之後",
+bookH:"住宿和下一段路，先訂好",
+bookP:"上面的路線以住宿收尾。下面把同樣的東西先在 Trip.com 訂好：這一帶的房間、明天的首爾行程、南下的列車。",
+book1:"這一帶的飯店 — Trip.com",book1d:"首爾分區房型，先看可免費取消的",
+book2:"首爾行程與票券 — Trip.com",book2d:"宮殿、DMZ、韓服一日：指定時段，免排隊",
+book3:"KTX 首爾→釜山 — Trip.com",book3d:"留給旅程的另一天：班次與座位一次看",
+bookRef:"聯盟連結（Trip.com）：你付的價格不變。",
 },
 cn:{kicker:"Korea Travel Bible·免费工具",h1:"今天的首尔路线，一键排好",
 sub:"挑 2〜5 个地方，顺序、交通、回酒店的路都排好。",
@@ -400,6 +454,12 @@ up5:"最多 5 个地方。",needTwo:"再点一个地方，路线就出现。",
 lnA:"机场铁路",lnG:"京义·中央线",lnB:"水仁·盆唐线",minS:"分钟",stopsS:"{n} 站",oneStop:"1 站",
 cat_food:"吃",cat_cafe:"咖啡",cat_beauty:"美妆",cat_transit:"交通",cat_culture:"文化",cat_kpop:"K-POP",cat_market:"市场",cat_indoor:"室内",
 yours:"从示例开始",free0:"",lastTrainLbl:"末班车",nightLbl:"之后",
+bookH:"住宿和下一段路，先订好",
+bookP:"上面的路线以住宿收尾。下面把同样的东西先在 Trip.com 订好：这一带的房间、明天的首尔行程、南下的列车。",
+book1:"这一带的酒店 — Trip.com",book1d:"首尔分区房型，先看可免费取消的",
+book2:"首尔行程与门票 — Trip.com",book2d:"宫殿、DMZ、韩服一日：指定时段，免排队",
+book3:"KTX 首尔→釜山 — Trip.com",book3d:"留给旅程的另一天：班次和座位一次看",
+bookRef:"联盟链接（Trip.com）：你付的价格不变。",
 },
 es:{kicker:"Korea Travel Bible · herramienta gratis",h1:"La ruta de hoy por Seúl, en un toque",
 sub:"Elige de 2 a 5 lugares. Te damos el orden, los trayectos y la vuelta al hotel.",
@@ -430,6 +490,12 @@ up5:"Máximo 5 lugares.",needTwo:"Elige un lugar más y sale la ruta.",
 lnA:"AREX",lnG:"Gyeongui–Jungang",lnB:"Suin–Bundang",minS:"min",stopsS:"{n} paradas",oneStop:"1 parada",
 cat_food:"Comer",cat_cafe:"Café",cat_beauty:"Belleza",cat_transit:"Transporte",cat_culture:"Cultura",cat_kpop:"K-pop",cat_market:"Mercado",cat_indoor:"Interior",
 yours:"Empieza con",free0:"",lastTrainLbl:"Último tren",nightLbl:"Después",
+bookH:"La cama y el siguiente tramo, reservados",
+bookP:"La ruta de arriba termina en tu cama. Aquí reservas lo mismo por adelantado en Trip.com: la habitación cerca de estas paradas, un tour por Seúl para mañana y el tren hacia el sur.",
+book1:"Hoteles cerca de estas paradas — Trip.com",book1d:"Habitaciones en Seúl por zona, primero las de cancelación gratis",
+book2:"Tours y entradas de Seúl — Trip.com",book2d:"Palacios, la DMZ, un día de hanbok: hora fija, sin cola",
+book3:"KTX Seúl → Busan — Trip.com",book3d:"El tren del sur para otro día del viaje: horarios y asientos en un sitio",
+bookRef:"Enlaces de afiliado (Trip.com): el precio que pagas es el mismo.",
 }
 };
 
