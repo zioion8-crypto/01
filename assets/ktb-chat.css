@@ -104,7 +104,6 @@ body.kc-open .kc-fab{visibility:hidden;opacity:0;pointer-events:none}
   color:#2f5540;font-family:inherit;font-size:12.2px;font-weight:800;line-height:1.25;
   letter-spacing:-.01em;text-align:left;cursor:pointer;overflow-wrap:anywhere;
   -webkit-tap-highlight-color:transparent}
-.kc-f::before{content:'+' ;margin-right:4px;font-weight:800;opacity:.6}
 .kc-f:active{background:#e6f1e9;border-color:#bcd3c6}
 .kc-typing{display:flex;align-items:center;gap:4px;padding:13px 14px}
 .kc-typing i{width:6px;height:6px;border-radius:50%;background:#b9ad9c;animation:kc-dot 1s infinite}

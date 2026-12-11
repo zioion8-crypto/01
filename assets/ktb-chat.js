@@ -963,8 +963,8 @@
       m.appendChild(document.createTextNode(' ' + opts.meta));
       wrap.appendChild(m);
     }
-    addFollow(wrap, opts.follow);
     addBtns(wrap, opts.btns);
+    addFollow(wrap, opts.follow);
     return wrap;
   }
 
