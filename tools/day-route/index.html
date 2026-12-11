@@ -38,6 +38,10 @@
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="es_ES">
+<meta property="og:site_name" content="Korea Travel Bible">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Seoul route planner — pick 2–5 places, get the order, the ride and the way home">
+<meta name="twitter:description" content="The order, the subway or bus for each hop, the free spot at every stop and the way back to your hotel. Free, no login, five languages.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -862,6 +866,8 @@ function setMeta(){
   set('meta[name="description"]', 'content', m.desc);
   set('meta[property="og:title"]', 'content', m.title);
   set('meta[property="og:description"]', 'content', m.desc);
+  set('meta[name="twitter:title"]', 'content', m.title);
+  set('meta[name="twitter:description"]', 'content', m.desc);
 }
 
 function chipHTML(a){

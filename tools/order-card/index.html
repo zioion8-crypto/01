@@ -30,6 +30,10 @@
 <meta property="og:url" content="https://koreatravelbible.com/tools/order-card/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
+<meta property="og:site_name" content="Korea Travel Bible">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Korean cards to show: taxi, bus, pharmacy, Olive Young — free web tool">
+<meta name="twitter:description" content="Tap what you need and show the Korean line: your address to the taxi driver, your stop to the bus driver, a top-up request at the counter, a symptom at the pharmacy, a product at Olive Young, or a dish and an allergy at a restaurant.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -876,6 +880,8 @@ function applyMeta(){
   set('meta[name="description"]',"content",m.desc);
   set('meta[property="og:title"]',"content",m.ogTitle);
   set('meta[property="og:description"]',"content",m.ogDesc);
+  set('meta[name="twitter:title"]',"content",m.ogTitle);
+  set('meta[name="twitter:description"]',"content",m.ogDesc);
   set('meta[property="og:locale"]',"content",m.locale);
   set('link[rel="canonical"]',"href",base);
 }

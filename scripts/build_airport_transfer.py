@@ -500,6 +500,9 @@ def tool_page(data, lang="en"):
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{META["en"]["og"]}">
+<meta name="twitter:description" content="{META["en"]["desc"]}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style>
 </head>
@@ -684,6 +687,8 @@ function paint(){{
   var d=document.querySelector('meta[name="description"]');if(d)d.setAttribute("content",m.desc);
   var ot=document.querySelector('meta[property="og:title"]');if(ot)ot.setAttribute("content",m.og);
   var od=document.querySelector('meta[property="og:description"]');if(od)od.setAttribute("content",m.desc);
+  var tt=document.querySelector('meta[name="twitter:title"]');if(tt)tt.setAttribute("content",m.og);
+  var td=document.querySelector('meta[name="twitter:description"]');if(td)td.setAttribute("content",m.desc);
   var ol=document.querySelector('meta[property="og:locale"]');if(ol)ol.setAttribute("content",m.locale);
   var els=document.querySelectorAll("[data-i18n]");
   for(var i=0;i<els.length;i++){{var k=els[i].getAttribute("data-i18n");if(T[lang]&&T[lang][k]!=null)els[i].textContent=T[lang][k];}}
@@ -842,6 +847,9 @@ def cn_page(data):
 <meta property="og:description" content="9 个住宿区 × AREX・机场大巴・出租车，票价来自运营方 2026 年公布价格，另附计算方式。">
 <meta property="og:url" content="{CN_BASE}{CNPAGE}">
 <meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="仁川机场到酒店 交通费对照（2026）">
+<meta name="twitter:description" content="9 个住宿区 × AREX・机场大巴・出租车，票价来自运营方 2026 年公布价格，另附计算方式。">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--gold:#a9791c}}
 *{{box-sizing:border-box}}html{{-webkit-text-size-adjust:100%}}
