@@ -148,7 +148,7 @@
       for (var i = 0; i < links.length; i++) {
         var a = links[i];
         var href = a.getAttribute('href');
-        if (!href || href.charAt(0) === '#' || href.indexOf('//') > -1) continue;
+        if (!href || href.charAt(0) === '#') continue;
         /* a language-bar link already names its language in the path
            (/hub/nearby/cn/), so ?lang= would only make a second URL */
         if (a.getAttribute('data-nolang') !== null) continue;
@@ -232,13 +232,19 @@
       var f = FREE[kind] || {};
       var list = order.slice();
 
+      /* 2026-12-12 — the free-tool button is the one link a reader presses to leave
+         this screen, and it is absolute, so linkLang() never reached it: from
+         /hub/around/?lang=ja the calculator opened in English. The tool pages read
+         ?lang= themselves, so the language of this screen is carried in the URL. */
+      var freeUrl = f.url ? (f.url + (f.url.indexOf('?') > -1 ? '&' : '?') + 'lang=' + self._lang) : '';
+
       var html = '<div class="money">' +
         '<p class="diff"><span aria-hidden="true">🔓</span> ' + self.t('m.diff.' + kind) + '</p>' +
         '<div class="free">' +
         '<p class="lb">' + self.t('c.freeLb') + '</p>' +
         '<h3>' + self.t('free.' + kind + '.name') + '</h3>' +
         '<p>' + self.t('free.' + kind + '.sub') + '</p>' +
-        '<a class="big" href="' + f.url + '">' + self.t('free.' + kind + '.btn') +
+        '<a class="big" href="' + freeUrl + '">' + self.t('free.' + kind + '.btn') +
         '<span>' + self.t('c.freeBtnNote') + '</span></a>' +
         '</div>' +
         '<div class="paid">' +
@@ -426,6 +432,27 @@
     HUB._lang = HUB.get(KEY_LANG, 'en');
   }
   if (!I18N[HUB._lang] && HUB._lang !== 'es') HUB._lang = 'en';
+
+  /* 2026-12-12 — a screen that keeps one address per language (/hub/nearby/)
+     sends a non-English arrival to that address. Without this, ?lang=es (or a
+     Spanish choice stored on another screen) swapped the interface strings but
+     left the prerendered day-1 route in English: a Spanish reader saw “Your first
+     day in Seoul” and “Hours / Price / Getting there” under a Spanish header. The
+     address wins over in-place switching, so the whole page arrives in one language. */
+  if (!lock) {
+    var pb = document.querySelector('[data-langbar-mode="paths"]');
+    var pbBase = pb && pb.getAttribute('data-path-base');
+    var pbLang = HUB._lang === 'zh' ? 'tw' : HUB._lang;
+    if (pbBase && pbLang !== 'en') {
+      try {
+        var keep = new URLSearchParams(location.search);
+        keep.delete('lang');
+        var rest = keep.toString();
+        location.replace(pbBase + pbLang + '/' + (rest ? '?' + rest : '') + location.hash);
+        return;
+      } catch (e) {}
+    }
+  }
   HUB.langBar();
   HUB.safety(document.getElementById('locSafe'));
   HUB.applyLang();

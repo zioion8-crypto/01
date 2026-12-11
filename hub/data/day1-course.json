@@ -37,10 +37,10 @@
     "text": "My Seoul day-1 route, seven stops with hours and prices, free to read: {url}",
     "jump": "The shared link opens this route."
    },
-   "warn": "Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day.",
+   "warn": "Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day, but it is closed for renovation from January to March 2027 — the tower's own notice, and the cable car and the lock terrace are not part of it.",
    "upsell": "The other 87 of the 109 places come with a pack: 25 spots for $1.99, or all 109 as a KML for $4.00.",
    "upsellLink": "Compare the packs ↗",
-   "foot": "Hours and prices were read off the operator's own page or the operator-run listing on 2026-12-11: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). A holiday can move a closing day — open the map link before you go.",
+   "foot": "Hours and prices were read off the operator's own page or the operator-run listing on 2026-12-11: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). The observatory's January–March 2027 closure is YTN's notice of 2026-12-03. A holiday can move a closing day — open the map link before you go.",
    "stops": [
     {
      "no": 10,
@@ -98,7 +98,7 @@
      "en": "N Seoul Tower (Namsan Cable Car & Locks)",
      "area": "Namsan Mountain",
      "addr": "105 Namsangongwon-gil, Yongsan-gu, Seoul",
-     "hours": "Cable car 10:00–23:00 every day, last ticket 30 minutes before closing. Observatory 10:00–22:30 on weekdays and to 23:00 on weekends and holidays, last entry 30 minutes before.",
+     "hours": "Cable car 10:00–23:00 every day, last ticket 30 minutes before closing. Observatory 10:00–22:30 on weekdays and to 23:00 on weekends and holidays, last entry 30 minutes before — closed for renovation from January to March 2027, with the reopening date announced by the tower.",
      "price": "Cable car adult ₩15,000 round trip / ₩12,000 one way, child ₩11,500 / ₩9,000. Observatory adult ₩29,000, child and 65+ ₩23,000. The terrace and the love locks are free.",
      "walk": "10 minutes on foot from Myeongdong Station exit 3 to the cable car station, then 3 minutes in the car.",
      "tip": "Go up an hour before dark and you see the city in daylight and again lit up. If the cable car queue is long, walking up takes about 30 minutes. The observatory ticket is optional — the terrace view is already the postcard.",
@@ -178,10 +178,10 @@
     "text": "ソウル1日目のルート（7か所・営業時間と料金つき、無料）— Korea Travel Bible {url}",
     "jump": "共有リンクはこのルートを開きます。"
    },
-   "warn": "南大門市場の店は日曜が休み、明洞餃子が休むのは旧正月と秋夕の当日だけ、Nソウルタワー展望台は年中無休です。",
+   "warn": "南大門市場の店は日曜が休み、明洞餃子が休むのは旧正月と秋夕の当日だけ、Nソウルタワー展望台は年中無休です。ただし2027年1〜3月はリニューアル工事のため休館します（タワー運営者の発表。ケーブルカーと愛の鍵テラスは対象外）。",
    "upsell": "残り87か所はパックで開きます：25か所 $1.99、全109か所のKML $4.00。",
    "upsellLink": "パックを比べる ↗",
-   "foot": "営業時間と料金は 2026-12-11 に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
+   "foot": "営業時間と料金は 2026-12-11 に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。展望台の2027年1〜3月の休館は YTN の2026-12-03発表によります。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
    "stops": [
     {
      "no": 10,
@@ -239,7 +239,7 @@
      "en": "N Seoul Tower (Namsan Cable Car & Locks)",
      "area": "南山",
      "addr": "ソウル 龍山区 南山公園キル 105",
-     "hours": "ケーブルカー 毎日 10:00〜23:00、券売は終了30分前まで。展望台は平日 10:00〜22:30、土日祝 23:00まで、入場は終了30分前まで。",
+     "hours": "ケーブルカー 毎日 10:00〜23:00、券売は終了30分前まで。展望台は平日 10:00〜22:30、土日祝 23:00まで、入場は終了30分前まで。2027年1〜3月はリニューアル工事のため休館（再開日は運営者が別途発表。ケーブルカーとテラスは営業）。",
      "price": "ケーブルカー 大人 往復₩15,000／片道₩12,000、子ども ₩11,500／₩9,000。展望台 大人₩29,000、子ども・65歳以上₩23,000。テラスと愛の鍵は無料。",
      "walk": "明洞駅3番出口からケーブルカー乗り場まで徒歩10分、乗車3分。",
      "tip": "暗くなる1時間前に上がると、日中の街と夜景の両方が見られます。ケーブルカーの行列が長ければ、歩いて約30分。展望台の券は任意——テラスの眺めだけでも絵葉書になります。",
@@ -319,10 +319,10 @@
     "text": "首爾第一天路線（7 處・含營業時間與價格，免費）— Korea Travel Bible {url}",
     "jump": "分享連結會直接打開這條路線。"
    },
-   "warn": "南大門市場的店週日休息；明洞餃子只在農曆新年與中秋當天休息；N首爾塔觀景台全年無休。",
+   "warn": "南大門市場的店週日休息；明洞餃子只在農曆新年與中秋當天休息；N首爾塔觀景台全年無休，但 2027 年 1～3 月因整修暫停開放（塔方公告；纜車與愛情鎖露台不在範圍內）。",
    "upsell": "其餘 87 處在地圖包裡：25 處 $1.99，全部 109 處的 KML $4.00。",
    "upsellLink": "比較方案 ↗",
-   "foot": "營業時間與價格於 2026-12-11 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能調整公休日，出發前請點開地圖連結確認。",
+   "foot": "營業時間與價格於 2026-12-11 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。觀景台 2027 年 1～3 月休館依 YTN 2026-12-03 公告。假日可能調整公休日，出發前請點開地圖連結確認。",
    "stops": [
     {
      "no": 10,
@@ -380,7 +380,7 @@
      "en": "N Seoul Tower (Namsan Cable Car & Locks)",
      "area": "南山",
      "addr": "首爾 龍山區 南山公園路 105",
-     "hours": "纜車每天 10:00～23:00，售票到收班前 30 分鐘。觀景台平日 10:00～22:30、週末與假日到 23:00，入場到關閉前 30 分鐘。",
+     "hours": "纜車每天 10:00～23:00，售票到收班前 30 分鐘。觀景台平日 10:00～22:30、週末與假日到 23:00，入場到關閉前 30 分鐘。2027 年 1～3 月因整修休館，重新開放日由塔方另行公告；纜車與露台照常。",
      "price": "纜車成人來回 ₩15,000／單程 ₩12,000，兒童 ₩11,500／₩9,000。觀景台成人 ₩29,000、兒童與 65 歲以上 ₩23,000。露台與愛情鎖免費。",
      "walk": "明洞站 3 號出口到纜車站徒步 10 分鐘，搭車 3 分鐘。",
      "tip": "天黑前一小時上去，白天與點燈後的城市都看得到。纜車排隊太長時，走上去約 30 分鐘。觀景台票可省——露台的景就是明信片。",
@@ -460,10 +460,10 @@
     "text": "首尔第一天路线（7 处・含营业时间与价格，免费）— Korea Travel Bible {url}",
     "jump": "分享链接会直接打开这条路线。"
    },
-   "warn": "南大门市场的店周日休息；明洞饺子只在春节与中秋当天休息；N首尔塔观景台全年无休。",
+   "warn": "南大门市场的店周日休息；明洞饺子只在春节与中秋当天休息；N首尔塔观景台全年无休，但 2027 年 1～3 月因整修暂停开放（塔方公告；缆车与爱情锁露台不受影响）。",
    "upsell": "其余 87 处在地图包里：25 处 $1.99，全部 109 处的 KML $4.00。",
    "upsellLink": "比较方案 ↗",
-   "foot": "营业时间与价格于 2026-12-11 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。假日可能调整公休日，出发前请点开地图链接确认。",
+   "foot": "营业时间与价格于 2026-12-11 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。观景台 2027 年 1～3 月休馆依据 YTN 2026-12-03 公告。假日可能调整公休日，出发前请点开地图链接确认。",
    "stops": [
     {
      "no": 10,
@@ -521,7 +521,7 @@
      "en": "N Seoul Tower (Namsan Cable Car & Locks)",
      "area": "南山",
      "addr": "首尔 龙山区 南山公园路 105",
-     "hours": "缆车每天 10:00～23:00，售票到收班前 30 分钟。观景台平日 10:00～22:30、周末与假日到 23:00，入场到关闭前 30 分钟。",
+     "hours": "缆车每天 10:00～23:00，售票到收班前 30 分钟。观景台平日 10:00～22:30、周末与假日到 23:00，入场到关闭前 30 分钟。2027 年 1～3 月因整修休馆，重新开放日由塔方另行公告；缆车与露台照常。",
      "price": "缆车成人往返 ₩15,000／单程 ₩12,000，儿童 ₩11,500／₩9,000。观景台成人 ₩29,000、儿童与 65 岁以上 ₩23,000。露台与爱情锁免费。",
      "walk": "明洞站 3 号出口到缆车站步行 10 分钟，坐车 3 分钟。",
      "tip": "天黑前一小时上去，白天与亮灯后的城市都看得到。缆车队伍太长时，走上去约 30 分钟。观景台票可以省——露台的景就是明信片。",
@@ -601,10 +601,10 @@
     "text": "Mi ruta del día 1 en Seúl, siete paradas con horarios y precios, gratis en Korea Travel Bible: {url}",
     "jump": "El enlace compartido abre esta ruta."
    },
-   "warn": "Las tiendas de Namdaemun cierran los domingos; Myeongdong Kyoja solo cierra el día de Año Nuevo lunar y el de Chuseok; el mirador de N Seoul Tower abre todos los días.",
+   "warn": "Las tiendas de Namdaemun cierran los domingos; Myeongdong Kyoja solo cierra el día de Año Nuevo lunar y el de Chuseok; el mirador de N Seoul Tower abre todos los días, pero cierra por reforma de enero a marzo de 2027 (aviso de la propia torre; el teleférico y la terraza de los candados no entran en él).",
    "upsell": "Los otros 87 de los 109 lugares van en los paquetes: 25 sitios por $1.99 o los 109 en un KML por $4.00.",
    "upsellLink": "Comparar los paquetes ↗",
-   "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el 2026-12-11: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
+   "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el 2026-12-11: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). El cierre del mirador de enero a marzo de 2027 procede del aviso de YTN del 2026-12-03. Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
    "stops": [
     {
      "no": 10,
@@ -662,7 +662,7 @@
      "en": "N Seoul Tower (Namsan Cable Car & Locks)",
      "area": "Monte Namsan",
      "addr": "105 Namsangongwon-gil, Yongsan-gu, Seúl",
-     "hours": "Teleférico todos los días 10:00–23:00, último billete 30 minutos antes. Mirador 10:00–22:30 entre semana y hasta las 23:00 sábados, Domingos y festivos, última entrada 30 minutos antes.",
+     "hours": "Teleférico todos los días 10:00–23:00, último billete 30 minutos antes. Mirador 10:00–22:30 entre semana y hasta las 23:00 sábados, domingos y festivos, última entrada 30 minutos antes. Cerrado por reforma de enero a marzo de 2027; la fecha de reapertura la anunciará la torre.",
      "price": "Teleférico adulto ₩15.000 ida y vuelta / ₩12.000 solo ida, niño ₩11.500 / ₩9.000. Mirador adulto ₩29.000, niño y mayores de 65 ₩23.000. La terraza y los candados son gratis.",
      "walk": "10 minutos a pie desde la salida 3 de Myeongdong hasta la estación del teleférico y 3 minutos de viaje.",
      "tip": "Sube una hora antes de que oscurezca y ves la ciudad de día y otra vez iluminada. Si la cola del teleférico es larga, subir caminando son unos 30 minutos. El billete del mirador es opcional: la vista de la terraza ya es la postal.",
