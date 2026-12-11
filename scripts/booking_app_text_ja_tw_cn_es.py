@@ -195,7 +195,7 @@ TEXT["ja"] = {
     "cta_label": "無料、次に必要なもの",
     "cta_title": "$0 · 韓国1ページ早見表（PDF）",
     "cta_sub": "運賃・カード・見せる一言を1ページに。スマホ用。",
-    "cta_note": "メール不要。PDFなので機内でも開けます。",
+    "cta_note": "無料（$0）：メールアドレスだけ・カード不要。PDFのリンクがメールに届きます。",
 
     "foot": "Korea Travel Bible · 無料ツール · 各条件は2026年12月9日に各社のストア表記・規約・ヘルプで確認。予約・代理サービスは行いません。このページは条件を判定するだけで、予約は取りません。",
 }
@@ -390,7 +390,7 @@ TEXT["tw"] = {
     "cta_label": "免費，也是你下一步需要的",
     "cta_title": "$0 · 韓國一頁速查表（PDF）",
     "cta_sub": "車資、卡片、要給人看的句子，一頁放進手機。",
-    "cta_note": "不用信箱。PDF 檔，飛機上也能開。",
+    "cta_note": "免費（$0）：只要信箱、不用信用卡，PDF 連結寄到信箱。",
 
     "foot": "Korea Travel Bible · 免費工具 · 各項條件於 2026 年 12 月 9 日依各官方商店說明、條款與說明中心查核。不提供訂位或代理服務：這頁只判斷條件，不代訂。",
 }
@@ -780,7 +780,7 @@ TEXT["es"] = {
     "cta_label": "Gratis, y es lo siguiente que necesitas",
     "cta_title": "$0 · Hoja de Corea de una página (PDF)",
     "cta_sub": "Tarifas, tarjetas y las frases que mostrar, en una página para el móvil.",
-    "cta_note": "Sin correo. Es un PDF, así que se abre también en el avión.",
+    "cta_note": "Gratis ($0): solo tu correo, sin tarjeta; el enlace del PDF llega ahí.",
 
     "foot": "Korea Travel Bible · herramienta gratis · cada condición leída de la ficha, los términos o el centro de ayuda del operador el 9 de diciembre de 2026. Sin servicio de reservas ni agencia: esta página comprueba condiciones, no toma reservas.",
 }

@@ -178,9 +178,9 @@ footer a{color:var(--brand);font-weight:600}
     <p class="exitb-k" data-i18n="exitK">Next step</p>
     <p class="exitb-t" data-i18n="exitT">Three ways to take it with you</p>
     <p class="exitb-d" data-i18n="exitD">The one-page cheat sheet is free; the 109-spot map pack opens each place in Naver Map with one tap.</p>
-    <a id="exitFree" href="/free/en-1pager.pdf" rel="noopener" target="_blank">
+    <a data-ktb-placement="tool_result" id="exitFree" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" rel="noopener" target="_blank">
       <b data-i18n="exitFreeT">$0 Free 1-Page Korea Cheat Sheet</b>
-      <span data-i18n="exitFreeS">PDF · one page · free download</span>
+      <span data-i18n="exitFreeS">$0 · email only, no card · the PDF link comes by email</span>
     </a>
     <p class="ktb-norefund">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.</p>
     <a data-ktb-placement="tool_result" id="exitPaid" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?utm_source=ktb_tools&amp;utm_medium=banner&amp;utm_campaign=tool_to_creem&amp;discount_code=KTBWEEK20" rel="noopener" target="_blank">
@@ -232,7 +232,7 @@ note:"These pages are independent: no booking or agency service. The third-party
 bible:"Korea Travel Bible",freeMap:"Free preview map (A4)",esHub:"Guía en español",kj:"Korea + Japan dual trip",
 exitK:"Next step",exitT:"Three ways to take it with you",
 exitD:"The one-page cheat sheet is free; the 109-spot map pack opens each place in Naver Map with one tap.",
-exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"PDF · one page · free download",
+exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"$0 · email only, no card · the PDF link comes by email",
 exitPaidT:"$4.99 → $4.00 · 1-Tap 109-Spot Naver Map Pack",exitPaidS:"109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them · code KTBWEEK20 until 13 Dec 2026, 09:00 KST",
 foot:"Korea Travel Bible · © 2026. Facts dated 2026-11-28."},
 es:{kicker:"Korea Travel Bible · herramientas gratis",h1:"Nueve herramientas gratis para tu viaje a Corea: tarjetas, lista, transporte, ruta, aeropuerto, mapa, el último tren, la taquilla y las reservas",
@@ -261,7 +261,7 @@ note:"Estas páginas son independientes: sin servicio de reservas ni agencia. Lo
 bible:"Korea Travel Bible",freeMap:"Mapa de vista previa (A4)",esHub:"Guía en español",kj:"Corea + Japón en un viaje",
 exitK:"Siguiente paso",exitT:"Tres formas de llevártelo",
 exitD:"La hoja de una página es gratis; el paquete de 109 sitios abre cada lugar en Naver Map con un toque.",
-exitFreeT:"$0 Hoja de Corea gratis de 1 página",exitFreeS:"PDF · una página · descarga gratis",
+exitFreeT:"$0 Hoja de Corea gratis de 1 página",exitFreeS:"$0 · solo tu correo, sin tarjeta · el enlace del PDF llega por email",
 exitPaidT:"$4.99 → $4.00 · 109 sitios en Naver Map en 1 toque (English)",exitPaidS:"109 sitios · enlaces a Naver Map + archivos de Google Maps · el PDF detalla 36 · texto en inglés · código KTBWEEK20 hasta el 13 dic 2026, 09:00 KST",
 foot:"Korea Travel Bible · © 2026. Datos fechados el 2026-11-28."}
 };
@@ -316,7 +316,7 @@ function paint(){
 function exitLinks(){
   var u="?utm_source=ktb_tools&utm_medium=banner&utm_campaign=tool_to_creem&discount_code=KTBWEEK20";
   var f=document.getElementById("exitFree"),p=document.getElementById("exitPaid");
-  if(f)f.setAttribute("href",lang==="es"?"/es/korea-es-army-1pager.pdf":"/free/en-1pager.pdf");
+  if(f)f.setAttribute("href",location.hostname.indexOf("cn.")===0?"/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf":"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y");
   if(p)p.setAttribute("href","https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t"+u);
 }
 
@@ -350,6 +350,6 @@ paint();
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and map packs are sold through Creem.</p>
   <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
-<script src="/assets/ktb-track.js?v=20261211a" defer></script>
+<script src="/assets/ktb-track.js?v=20261211b" defer></script>
 </body>
 </html>

@@ -380,9 +380,9 @@ footer a{color:var(--brand)}
 
   <div class="ktb-top-actions" id="ktb-top-actions">
   <section class="ktb-free-entry" aria-label="Free one-page guide">
-    <p class="ktb-eyebrow">FREE ONE-PAGE GUIDE · NO SIGN-UP</p>
-    <a class="ktb-free-button" href="/free/en-1pager.pdf" target="_blank" rel="noopener">Download the free one-page guide (PDF)</a>
-    <p class="ktb-pending">Opens as a PDF on this site · no email, no sign-up.</p>
+    <p class="ktb-eyebrow">FREE ONE-PAGE GUIDE · $0 · NO CARD</p>
+    <a class="ktb-free-button" data-ktb-placement="hero" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" target="_blank" rel="noopener">Get the free one-page guide (PDF) — $0</a>
+    <p class="ktb-pending">Opens the Creem checkout: your email, no card, no charge. The PDF link arrives at that address. English · 日本語 · 繁體中文 · Español.</p>
     <p class="ktb-free-more"><a href="/free/">Also free: the preview map — 22 places open free</a></p>
   </section>
   
@@ -467,7 +467,7 @@ footer a{color:var(--brand)}
           <p class="ktb-jn-cs">Tonight's dinner only? The free map tool below opens one checked place per area (22 of the 109, the day-1 route included) by food, cafés, markets and area — no sign-up. The paid pack takes all 109 pins into the map app you already use.</p>
           <div class="ktb-jn-btns">
             <a class="ktb-jn-b" href="/hub/nearby/?lang=en"><b class="ktb-jn-l">22 free places — one per area + the day-1 route&nbsp;↗</b><span class="ktb-jn-v">109 in the packs · checked 2026-12-11</span></a>
-            <a class="ktb-jn-b free" href="/free/en-1pager.pdf" target="_blank" rel="noopener"><b class="ktb-jn-l">The 1-page cheat sheet, free&nbsp;↗</b><span class="ktb-jn-v">transit · entry · tax refund · payment · PDF</span></a>
+            <a class="ktb-jn-b free" data-ktb-placement="card" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" target="_blank" rel="noopener"><b class="ktb-jn-l">The 1-page cheat sheet, free&nbsp;↗</b><span class="ktb-jn-v">transit · entry · tax refund · payment · $0, email only, no card</span></a>
           </div>
           <div class="ktb-jn-paidblk">
             <p class="ktb-jn-paidhd">Paid downloads · real pages from the PDFs, not mockups</p>
@@ -916,17 +916,17 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
 
 <section id="guides">
   <p class="grp">Free: preview map + one-page PDF</p>
-  <p class="lead">Both downloads need no account, and neither do the two free guides below.</p>
+  <p class="lead">The preview map needs no account. The one-page PDF is $0 as well — its checkout asks only for your email, no card — and the four language editions arrive together.</p>
   <div class="deals">
     <a class="deal" href="/free/">
       <div class="t">Preview map · 22 places free, day-1 route included</div>
       <div class="m">One checked place per area with the Korean name and a one-tap Naver link. The 109-pin KML for your own map app is in the paid pack.</div>
       <div class="p">free · no email, no sign-up</div>
     </a>
-    <a class="deal" href="/free/en-1pager.pdf" target="_blank" rel="noopener">
+    <a class="deal" data-ktb-placement="card" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" target="_blank" rel="noopener">
       <div class="t">One-page PDF · this whole sheet on A4</div>
-      <div class="m">The numbers on this page, printable, no signal needed.</div>
-      <div class="p">free · opens as a PDF on this site</div>
+      <div class="m">The numbers on this page, printable, no signal needed. English · 日本語 · 繁體中文 · Español.</div>
+      <div class="p">free · $0 · email only, no card</div>
     </a>
 
     <a class="deal" href="/hub/nearby/?lang=en" rel="noopener">
@@ -1015,7 +1015,7 @@ if(window.gtag){gtag('event','app_open',{display_mode:m?'standalone':'browser',l
 var g=document.querySelector('.install');if(g&&window.gtag){g.addEventListener('click',function(){gtag('event','install_guide_tap',{language:document.documentElement.lang});});}})();
 </script>
 <script src="/assets/ktb-pdf-track.js?v=20261211a" defer></script>
-<script src="/assets/ktb-track.js?v=20261211a" defer></script>
+<script src="/assets/ktb-track.js?v=20261211b" defer></script>
 <script>/* KTB service worker: installable app + never a stale cache (see /sw.js) */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
 </script>

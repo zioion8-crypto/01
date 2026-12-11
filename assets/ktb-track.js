@@ -5,6 +5,8 @@
    capture phase, nothing is cancelled, delayed or redirected.
 
      starter_click    $1.99 starter map   (prod_Mb7RZtXxGHncjGZPhhvjf)
+     free_pager_click the $0 one-page guide by email (prod_1ltGybaOzA2WB4Ci7QuL5y)
+                      measured apart from the paid packs so the email list has its own number
      paid_pack_click  $4.99 map pack, $12.99 guide+map, any other pack id
      ktb_standalone_open  the page was opened from the home screen (once per session)
 
@@ -26,9 +28,11 @@
     prod_Mb7RZtXxGHncjGZPhhvjf: { list: 1.99 },
     prod_ZWD2PZT3J2OKTTsO6ba7t: { list: 4.99, disc: 4.00 },
     prod_6Djyg7VKiPQwMbplXauout: { list: 12.99, disc: 10.40 },
-    prod_7c1BYTueW3C6459n4Tb92v: { list: 14.99 }
+    prod_7c1BYTueW3C6459n4Tb92v: { list: 14.99 },
+    prod_1ltGybaOzA2WB4Ci7QuL5y: { list: 0 }
   };
   var STARTER = 'prod_Mb7RZtXxGHncjGZPhhvjf';
+  var FREE_PAGER = 'prod_1ltGybaOzA2WB4Ci7QuL5y';
 
   function tool() {
     var p = location.pathname;
@@ -74,8 +78,12 @@
       value: (price.disc && /discount_code=/.test(a.href)) ? price.disc : price.list,
       currency: 'USD'
     };
-    try { localStorage.setItem('ktb_last_click', JSON.stringify(Object.assign({ ts: Date.now() }, d))); } catch (e) {}
-    try { gtag('event', id === STARTER ? 'starter_click' : 'paid_pack_click', d); } catch (e) {}
+    /* A $0 download must not overwrite the click that /thanks/ attributes a paid
+       purchase to, so the free guide is measured but not stored. */
+    if (id !== FREE_PAGER) {
+      try { localStorage.setItem('ktb_last_click', JSON.stringify(Object.assign({ ts: Date.now() }, d))); } catch (e) {}
+    }
+    try { gtag('event', id === STARTER ? 'starter_click' : (id === FREE_PAGER ? 'free_pager_click' : 'paid_pack_click'), d); } catch (e) {}
   }, true);
 
   /* ktb_standalone_open — the page is running from the home screen, not from a tab.

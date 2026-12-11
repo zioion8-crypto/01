@@ -170,7 +170,7 @@ def body_en():
     # one CTA, and it is the free internal one: no affiliate link on this page
     P.append('<section class="panel gap" id="next">')
     P.append('<div class="cta"><div class="lab" data-k="cta_label">%s</div>'
-             '<a class="cta-a" href="/free/en-1pager.pdf" target="_blank" rel="noopener">'
+             '<a class="cta-a" data-ktb-placement="tool_result" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" target="_blank" rel="noopener">'
              '<b data-k="cta_title">%s</b><span data-k="cta_sub">%s</span></a>'
              '<p data-k="cta_note">%s</p></div>'
              % (t["cta_label"], t["cta_title"], t["cta_sub"], t["cta_note"]))
@@ -423,7 +423,8 @@ def build_global():
 {body_en()}
 <footer data-k="foot">{t["foot"]}</footer>
 </div>
-<script src="/assets/ktb-pdf-track.js?v=20261209a"></script>
+<script src="/assets/ktb-pdf-track.js?v=20261211a"></script>
+<script src="/assets/ktb-track.js?v=20261211b" defer></script>
 <script>{js}</script>
 </body>
 </html>
@@ -602,7 +603,7 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 
 <div class="panel">
 <h2>{c["cta_label"]}</h2>
-<a class="cta" href="https://koreatravelbible.com/free/en-1pager.pdf" target="_blank" rel="noopener"><b>{c["cta_title"]}</b><span>{c["cta_sub"]}</span></a>
+<a class="cta" href="https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf" target="_blank" rel="noopener"><b>{c["cta_title"]}</b><span>{c["cta_sub"]}</span></a>
 <p class="tip">{c["cta_note"]}</p>
 </div>
 

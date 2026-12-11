@@ -297,9 +297,9 @@ li{margin:4px 0}
     <p class="exitb-k" data-i18n="exitK">Next step</p>
     <p class="exitb-t" data-i18n="exitT">Free first, then two paid shortcuts</p>
     <p class="exitb-d" data-i18n="exitD">The preview map and the one-page sheet cost nothing. The 109-spot pack and the full kit are the same data, finished and clickable.</p>
-    <a id="exitFree" href="/free/en-1pager.pdf" rel="noopener" target="_blank">
+    <a data-ktb-placement="tool_result" id="exitFree" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" rel="noopener" target="_blank">
       <b data-i18n="exitFreeT">$0 Free 1-Page Korea Cheat Sheet</b>
-      <span data-i18n="exitFreeS">PDF · one page · free download</span>
+      <span data-i18n="exitFreeS">$0 · email only, no card · the PDF link comes by email</span>
     </a>
     <p class="ktb-norefund">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.</p>
     <a data-ktb-placement="tool_result" id="exitPaid" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?utm_source=ktb_tools&amp;utm_medium=banner&amp;utm_campaign=tool_to_creem&amp;discount_code=KTBWEEK20" rel="noopener" target="_blank">
@@ -398,7 +398,7 @@ book2:"AREX Express ticket — Trip.com",book2d:"43 min from T1, 51 min from T2 
 book3:"Seoul hotels — Trip.com",book3d:"Rooms by area, the cancellable ones first",
 bookRef:"Affiliate links (Trip.com): the price you pay is the same, and we may earn a small commission.",
 exitK:"Next step",exitT:"Free first, then two paid shortcuts",
-exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"PDF · one page · free download",
+exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"$0 · email only, no card · the PDF link comes by email",
 exitPaidT:"$4.99 → $4.00 · 1-Tap 109-Spot Naver Map Pack",exitPaidS:"109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them · code KTBWEEK20 until 13 Dec 2026, 09:00 KST",
 exitD:"The preview map and the one-page sheet cost nothing. The 109-spot pack and the full kit are the same data, finished and clickable.",
 exitMapT:"$0 Free Preview Map",exitMapS:"22 places free — day-1 route included · no sign-up",
@@ -460,7 +460,7 @@ book2:"Billete del AREX Express — Trip.com",book2d:"43 min desde T1 y 51 min d
 book3:"Hoteles en Seúl — Trip.com",book3d:"Habitaciones por zona, primero las de cancelación gratis",
 bookRef:"Enlaces de afiliado (Trip.com): el precio que pagas es el mismo.",
 exitK:"Siguiente paso",exitT:"Primero gratis, luego dos atajos de pago",
-exitFreeT:"$0 Hoja de Corea gratis de 1 página",exitFreeS:"PDF · una página · descarga gratis",
+exitFreeT:"$0 Hoja de Corea gratis de 1 página",exitFreeS:"$0 · solo tu correo, sin tarjeta · el enlace del PDF llega por email",
 exitPaidT:"$4.99 → $4.00 · 109 sitios en Naver Map en 1 toque (English)",exitPaidS:"109 sitios · enlaces a Naver Map + archivos de Google Maps · el PDF detalla 36 · texto en inglés · código KTBWEEK20 hasta el 13 dic 2026, 09:00 KST",
 exitD:"El mapa de vista previa y la hoja de una página son gratis. El paquete de 109 sitios y el kit completo son los mismos datos, terminados y con enlaces.",
 exitMapT:"$0 Mapa de vista previa",exitMapS:"22 lugares gratis, ruta del día 1 incluida · sin registro",
@@ -503,7 +503,7 @@ function applyMeta(){
 function exitLinks(){
   var u="?utm_source=ktb_tools&utm_medium=banner&utm_campaign=tool_to_creem&discount_code=KTBWEEK20";
   var f=document.getElementById("exitFree"),p=document.getElementById("exitPaid");
-  if(f)f.setAttribute("href",lang==="es"?"/es/korea-es-army-1pager.pdf":"/free/en-1pager.pdf");
+  if(f)f.setAttribute("href",location.hostname.indexOf("cn.")===0?"/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf":"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y");
   if(p)p.setAttribute("href","https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t"+u);
 }
 
@@ -677,7 +677,7 @@ updateCount();
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and map packs are sold through Creem.</p>
   <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
-<script src="/assets/ktb-track.js?v=20261211a" defer></script>
+<script src="/assets/ktb-track.js?v=20261211b" defer></script>
 <script src="/assets/ktb-chat.js?v=20261211j" defer></script>
 </body>
 </html>

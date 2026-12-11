@@ -196,7 +196,7 @@ TEXT = {
         "cta_label": "Free, and the next thing you need",
         "cta_title": "$0 · One-page Korea cheat sheet (PDF)",
         "cta_sub": "Fares, cards and the phrases to show — one page for the phone.",
-        "cta_note": "No email needed. It is a PDF, so it opens on the plane too.",
+        "cta_note": "Free, $0: enter your email at checkout, no card, and the PDF link arrives there.",
 
         "foot": "Korea Travel Bible · free tool · each condition read from the operator's own listing, terms or help centre on 9 December 2026. No booking or agency service: this page checks conditions, it does not take reservations.",
     }
