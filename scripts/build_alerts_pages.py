@@ -855,7 +855,7 @@ PAGES['es'] = {
                         'sábado, gratis y sin reserva, ascensor junto a la cafetería de robots.'),
         ('22:30', 'Empieza el último pase y cierra el mercado (viernes y sábado).'),
         ('23:00', 'Se apagan las luces. El metro sigue: últimos trenes hacia medianoche.'),
-        ('23:30–01:00', 'Paradas de taxi en Seúl, Yongsan, Gangnam y Suseo, con personal en el sitio. '
+        ('23:30–01:00', 'Paradas de taxi en Seúl, Yongsan, Gangnam y Suseo, con personal en el sitio — '
                         'solo los días 11, 17, 18 y 24 de diciembre.'),
         ('00:00–02:00', 'Autobuses búho (rutas N, de martes a sábado) toda la noche; desde el 17 de '
                         'diciembre, 28 más entre la 01:00 y las 02:00.'),
