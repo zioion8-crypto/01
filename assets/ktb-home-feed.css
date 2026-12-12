@@ -26,6 +26,10 @@
 .ktb-fcard-media{position:relative;aspect-ratio:4/5;background:var(--ktb-placeholder,linear-gradient(150deg,#ffe3d3,#ffc9ae));display:flex;align-items:center;justify-content:center;font-size:44px}
 .ktb-feed[data-cols="1"] .ktb-fcard-media{font-size:58px;max-height:66vh}
 .ktb-fcard-media .ktb-fcard-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* 2026-12-12: two cards carry a photo that is not a photo of that exact branch/shop
+   (Olive Young, Mapo Galmaegi). The line says so in the reader's language, bottom-left
+   so it never sits under the save button. */
+.ktb-fcard-credit{position:absolute;left:8px;bottom:8px;z-index:2;max-width:calc(100% - 16px);padding:3px 7px;border-radius:999px;background:rgba(32,26,23,.62);color:#fff;font-size:10.5px;font-weight:700;line-height:1.25;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ktb-fcard-body{padding:9px 10px 10px;display:flex;flex-direction:column;gap:3px}
 .ktb-fcard-name{font-size:14px;font-weight:750;line-height:1.32;color:var(--ktb-text,#201a17);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .ktb-feed[data-cols="1"] .ktb-fcard-name{font-size:16px}

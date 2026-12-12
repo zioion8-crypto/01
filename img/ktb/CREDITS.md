@@ -14,3 +14,17 @@ All images are Wikimedia Commons files, cropped to 2:1 and converted to WebP (qu
 | noryangjin-market.webp | Noryangjin Fish Market | Clément Chevallier | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Noryangjin_Fish_Market.jpg |
 | the-hyundai-seoul.webp | The Hyundai Seoul, Yeouido | kallerna | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:The_Hyundai_Seoul_Yeoui-dong_3.jpg |
 | gwanghwamun-mijin-memil-guksu.webp | Korean buckwheat noodles in chilled soy broth (memil guksu) — used as a representative photo on the Gwanghwamun Mijin card, not a photo of the restaurant | jetohs (Flickr) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_buckwheat_noodles-Memil_guksu-01.jpg |
+
+## Home feed — free 7 cards (2026-12-12)
+
+4:5 cards (720x900 WebP, quality 76) cropped from Wikimedia Commons originals. Files with CC BY-SA are distributed under the same licence; the crop is a derivative, so the author, licence and source page above must stay with the image. Cards 9 and 74 say "Representative photo" because the image is not a confirmed photo of that exact branch/shop.
+
+| file | place | author | license | source |
+|---|---|---|---|---|
+| spot-4-myeongdong-kyoja.webp | Myeongdong Kyoja — the kalguksu served there | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kalguksu_20230430_002.jpg |
+| spot-9-olive-young-storefront.webp | Olive Young storefront sign (branch not stated, not confirmed as Myeongdong Town) — representative photo | Pkccccj | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:OliveYoung_store.png |
+| spot-10-namdaemun-market.webp | Namdaemun Market | Adbar | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Alley.jpg |
+| spot-15-hongdae-walking-street.webp | Hongdae street at night — neon signs and K-pop merchandise stalls | lumoplank | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg |
+| spot-16-n-seoul-tower-night.webp | N Seoul Tower and the Namsan pavilion at night | lumoplank | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Namsan_Tower,_Seoul_-_Namsan2299.jpg |
+| spot-70-gyeongui-line-forest-park.webp | Gyeongui Line Forest Park (Yeonnam) — Yeontral Park | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yeontral_Park,_Hongdae.png |
+| spot-74-mapo-galmaegi.webp | Charcoal pork galbi — representative dish, not a photo of the restaurant | egg (Hong, Yun Seon) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_barbecue-Dwaeji_galbi-01.jpg |
