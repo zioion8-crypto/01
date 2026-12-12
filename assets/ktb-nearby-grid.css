@@ -31,6 +31,11 @@ ul.spots#list > li.spot .lk-badge{font-size:14px;margin-left:auto}
 ul.spots#list > li.spot .lk-hint{font-size:12px;line-height:1.4;margin:2px 0 0;
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 ul.spots#list > li.spot .lk-open{margin-top:auto;padding-top:8px}
+/* 2026-12-12 #100825: a home card links a place as #spot-N — the card that arrives is
+   ringed in coral for a moment, and the top strip of it stays clear of a sticky bar. */
+ul.spots#list > li.spot{scroll-margin-top:96px}
+ul.spots#list > li.spot.hl{border-color:var(--ktb-action,#f0643c);box-shadow:0 0 0 2px rgba(240,100,60,.38)}
+@media(prefers-reduced-motion:no-preference){ul.spots#list > li.spot{transition:box-shadow .18s ease,border-color .18s ease}}
 ul.spots#list > li.spot .lk-open .lkbtn{width:100%;min-height:44px}
 /* save = first-class action, top-right 36px circle (contract unchanged) */
 ul.spots#list > li.spot .fav{position:absolute;top:8px;right:8px;width:36px;height:36px;min-height:36px;

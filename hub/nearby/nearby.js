@@ -250,6 +250,8 @@
       H.money($('#moneyHost'), 'nearby', ['map', 'kit']);
       H.gate($('#moneyHost'), $('#ctaSentinel'), [el.locate, el.areaBtn, el.q, el.city, el.area, el.sort, el.saved, el.list]);
       render();
+      jumpSpot();
+      window.addEventListener('hashchange', jumpSpot);
     })
     .catch(function () {
       /* The data file did not arrive (a blocked request, an offline moment, an in-app
@@ -1077,6 +1079,21 @@
       city: s.city, area: grpName(s.grp), n: n,
       free: st.freeN, total: st.all.length, d: s.verified || (st.cov && (st.cov.date || st.cov.checkedDate)) || ''
     });
+  }
+
+  /* 2026-12-12 #100825: the home card feed links a place as /hub/nearby/#spot-4.
+     The first twelve cards hold the free seven, so the target is already painted; put it
+     in the middle of the screen and ring it for a moment so the jump lands on something
+     the reader can see. */
+  function jumpSpot() {
+    var m = /^#spot-(\d+)$/.exec(location.hash || '');
+    if (!m) return;
+    var btn = el.list && el.list.querySelector('.fav[data-no="' + m[1] + '"]');
+    var li = btn && btn.closest('li.spot');
+    if (!li) return;
+    li.classList.add('hl');
+    li.scrollIntoView({ block: 'center' });
+    setTimeout(function () { li.classList.remove('hl'); }, 3200);
   }
 
   function card(s) {
