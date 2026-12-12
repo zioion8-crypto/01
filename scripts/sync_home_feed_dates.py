@@ -119,6 +119,16 @@ DATE_RULES = [
     ('cn/index.html', r'(核对 )\d{4}-\d{2}-\d{2}(。)', r'\g<1>{d}\g<2>'),
 ]
 
+# The no-JS fallbacks of the coverage sentence carry the morning's count and no date,
+# so no date rule ever reached them: on 2026-12-13 the home footer still said 107
+# re-checked while /en/, /ja/ and llms.txt said 108, and an AI crawler reading the raw
+# HTML saw the stale one. Each entry is (file, pattern with the count in group 1); the
+# count comes from hub/data/spots.public.json meta.verifiedCoverage.checked.
+COVERAGE_RULES = [
+    ('index.html', r'(\d+)( re-checked against the operator)'),
+    ('hub/nearby/index.html', r'(\d+)( re-checked that morning)'),
+]
+
 
 def fmt_date(lang, iso):
     y, m, d = (int(x) for x in iso.split("-"))
@@ -144,6 +154,18 @@ def data_numbers():
             return (meta.get("count"), fp["count"], fp.get("locked"),
                     meta["verifiedDate"], name)
     raise SystemExit("REFUSED: no spots data with a verifiedDate and a free count")
+
+
+def coverage_numbers():
+    """(checked, total) from the spot data's verifiedCoverage, or (None, None)."""
+    for name in ("spots.public.json", "spots.json"):
+        p = REPO / "hub" / "data" / name
+        if not p.exists():
+            continue
+        cov = (json.loads(p.read_text(encoding="utf-8")).get("meta") or {}).get("verifiedCoverage") or {}
+        if cov.get("checked") and cov.get("total"):
+            return cov["checked"], cov["total"]
+    return None, None
 
 
 def main():
@@ -204,6 +226,26 @@ def main():
         if not args.dry_run:
             p.write_text(new, encoding="utf-8")
         print(f"  {rel}: {n} stamp(s) -> {iso}")
+
+    # the coverage count in the no-JS fallbacks (see COVERAGE_RULES)
+    checked = coverage_numbers()[0]
+    if checked:
+        for rel, pat in COVERAGE_RULES:
+            p = REPO / rel
+            if not p.exists():
+                print(f"  {rel}: MISSING (skipped)")
+                continue
+            text = p.read_text(encoding="utf-8")
+            new, n = re.subn(pat, lambda m: str(checked) + m.group(2), text)
+            if n == 0:
+                print(f"  {rel}: no coverage count matched (left as is)")
+                continue
+            if new == text:
+                print(f"  {rel}: {n} coverage count(s) already {checked}")
+                continue
+            if not args.dry_run:
+                p.write_text(new, encoding="utf-8")
+            print(f"  {rel}: {n} coverage count(s) -> {checked}")
 
     if bad:
         for rel, why in bad:
