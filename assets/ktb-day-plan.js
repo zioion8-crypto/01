@@ -376,11 +376,7 @@
     if (lang === 'cn') return s.cn || s.en;
     return s.en;
   }
-  function grpName(g) {
-    if (g.seoul) return g.grp;
-    var s = g.spots[0];
-    return (s.city ? s.city + ' · ' : '') + g.grp;
-  }
+  function grpName(g) { return g.grp; }
 
   /* ---------------------------------------------------------------- plan */
   function groups(spots) {
@@ -688,7 +684,7 @@
       dlist.forEach(function (g) { dspots = dspots.concat(g.spots); });
       dspots = orderSpots(dspots, dlist[0] || null);
       var areas = dlist.length ? dlist.map(grpName).join(' · ') : (pass ? t('freeDay') : t('moreAreas'));
-      var area = city ? (multi ? cityName(city) + ' · ' + areas : areas) : areas;
+      var area = (city && (multi || city !== 'Seoul')) ? cityName(city) + ' · ' + areas : areas;
       var prevCity = null;
       for (var bk = di - 1; bk >= 0; bk--) { if (dayPlan[bk].city) { prevCity = dayPlan[bk].city; break; } }
       var hop = city && prevCity && prevCity !== city ? transfer(prevCity, city) : null;
@@ -711,10 +707,7 @@
 
       if (hop) {
         /* the city changes on this day: the leg comes before anything else */
-        step(steps, {
-          t: mm(tm), ic: hop.ic, ti: esc(hop.ti),
-          sub: esc(hop.sub) + ' · ' + esc(t('est', { m: dur(hop.m) })), aff: hop.aff
-        });
+        step(steps, { t: mm(tm), ic: hop.ic, ti: esc(hop.ti), sub: esc(hop.sub), aff: hop.aff });
         tm += hop.m + 40;
       }
 
