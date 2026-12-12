@@ -1032,7 +1032,7 @@
       '' +
       '</div>' +
       '<h3 class="lk-name">' + H.esc(grpName(s.grp)) + '</h3>' +
-      '<p class="lk-hint">' + T('lk.hint', { a: H.esc(grpName(s.grp)), c: H.esc(catName(s.cat)), d: H.esc(s.verified || (st.cov && st.cov.date) || '') }) + '</p>' +
+      '<p class="lk-hint">' + T('lk.hint', { a: H.esc(grpName(s.grp)), c: H.esc(catName(s.cat)), d: H.esc(s.verified || (st.cov && (st.cov.date || st.cov.checkedDate)) || '') }) + '</p>' +
       /* a dated operational notice stays visible as a hint — season over, service
          suspended — without the name it belongs to: travellers should not walk to a
          place whose fountain or shuttle stopped for the winter. */
@@ -1059,7 +1059,7 @@
     st.all.forEach(function (x) { if (x.grp === s.grp && !st.free[x.no]) n++; });
     return H.unlock('nearby', {
       city: s.city, area: grpName(s.grp), n: n,
-      free: st.freeN, total: st.all.length, d: s.verified || (st.cov && st.cov.date) || ''
+      free: st.freeN, total: st.all.length, d: s.verified || (st.cov && (st.cov.date || st.cov.checkedDate)) || ''
     });
   }
 
