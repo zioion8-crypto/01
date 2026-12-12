@@ -242,9 +242,11 @@ footer a{color:#4d6b64}
 <link rel="stylesheet" href="/assets/ktb-free-affiliate.css">
 <link rel="stylesheet" href="/assets/ktb-trip-prep.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-deepdive.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-home-search.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212d">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
 <!-- KTB-ADSENSE — deliberately absent on /cn/ (2026-12-04). The Chinese edition is
@@ -418,6 +420,18 @@ footer a{color:#4d6b64}
   </div>
 </header>
 
+<form class="ktb-searchbar" action="/hub/nearby/cn/" method="get" role="search">
+  <input type="search" name="q" id="ktbQ" placeholder="今天想去哪里？" aria-label="今天想去哪里？" autocomplete="off">
+  <button type="submit" aria-label="搜索">🔍</button>
+</form>
+<nav class="ktb-sitchips" aria-label="选择情境">
+  <a href="/hub/nearby/cn/?flag=rain">雨天</a>
+  <a href="/hub/nearby/cn/?flag=night">营业到深夜</a>
+  <a href="/hub/nearby/cn/?cat=food">餐饮</a>
+  <a href="/hub/nearby/cn/?cat=cafe">咖啡</a>
+  <a href="/hub/nearby/cn/?cat=market">市场</a>
+  <a href="/hub/nearby/cn/?cat=kpop">K-POP</a>
+</nav>
   <p class="fs-lead">从这里开始 · 免费预览 · 免注册</p>
 <div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="免费预览">
@@ -800,8 +814,8 @@ footer a{color:#4d6b64}
 <div data-ktb-pass-trial></div>
 <div data-ktb-pass-spots></div>
 </section>
-<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code">
-  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>想一次解锁整个网站就选这款：</b>7 日通行证 <b>$6.99</b> 一次打开本站三道锁——<b>附近</b>（全部 109 处）・<b>会话</b>（39 句韩语）・<b>行程</b>（72 小时路线），7 天内不限次打开。</p>
+<section id="paid-packs" class="ktb-paid-slim" aria-label="Pass options">
+  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>想一次解锁整个网站就选这款：</b>72 小时通行证 <b>$4.99</b> 一次打开本站三道锁——<b>附近</b>（全部 109 处）・<b>会话</b>（39 句韩语）・<b>行程</b>（72 小时路线），72 小时内不限次打开。</p>
   <p class="ktb-ps-t"><b>期间通行证（从小到大）：</b>24 小时 <b>$2.99</b> · 72 小时 <b>$4.99</b> · 7 日 <b>$6.99</b> · 无期限 <b>$19.99</b> — 全部 109 处・会话・路线，含税。按下「开始使用」才开始计时，7 处保持免费。</p>
   <div class="ktb-cmp" role="note" aria-label="付款前">
     <p class="ktb-cmp-k">各价格包含什么</p>
@@ -865,7 +879,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 })();
 </script>
 <script src="/assets/ktb-pass-config.js?v=20261212a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261212a" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261212d" defer></script>
 <script src="/assets/ktb-install.js?v=20261212a" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->

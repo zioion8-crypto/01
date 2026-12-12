@@ -192,9 +192,11 @@ footer a{color:var(--brand);font-weight:600}
 <link rel="stylesheet" href="/assets/ktb-free-affiliate.css">
 <link rel="stylesheet" href="/assets/ktb-trip-prep.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-deepdive.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-home-search.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212d">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
 <!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
@@ -372,6 +374,18 @@ footer a{color:var(--brand);font-weight:600}
   </div>
 </header>
 
+<form class="ktb-searchbar" action="/hub/nearby/es/" method="get" role="search">
+  <input type="search" name="q" id="ktbQ" placeholder="¿Adónde vamos hoy?" aria-label="¿Adónde vamos hoy?" autocomplete="off">
+  <button type="submit" aria-label="Buscar">🔍</button>
+</form>
+<nav class="ktb-sitchips" aria-label="Elige una situación">
+  <a href="/hub/nearby/es/?flag=rain">Con lluvia</a>
+  <a href="/hub/nearby/es/?flag=night">Abierto hasta tarde</a>
+  <a href="/hub/nearby/es/?cat=food">Comer y beber</a>
+  <a href="/hub/nearby/es/?cat=cafe">Cafeterías</a>
+  <a href="/hub/nearby/es/?cat=market">Mercados</a>
+  <a href="/hub/nearby/es/?cat=kpop">K-Pop</a>
+</nav>
   <p class="fs-lead">Empieza aquí · vistas previas gratis + Plus</p>
 <div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="Vistas previas gratis">
@@ -880,10 +894,10 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
       <span class="nref">109 de 109 puntos comprobados: 107 revisados el 2026-12-12 en la página del operador y los 2 puntos de calle, cada semana · Naver Map lo usa el 56,2% de los visitantes extranjeros para orientarse (MCST · KTO, 2024) · precios comprobados el 2026-12-04</span>
     </div>
 
-  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>Si quieres la web entera desbloqueada, este:</b> el pase de 7 días a <b>$6.99</b> abre las tres cerraduras del sitio — <b>cerca</b> (los 109 lugares), <b>hablar</b> (39 frases) y <b>la ruta del día 1</b> — sin límite durante 7 días. Pases más cortos: 24 h $2.99 · 72 h $4.99.</p>
+  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>Si quieres la web entera desbloqueada, este:</b> el pase de 72 horas a <b>$4.99</b> abre las tres cerraduras del sitio — <b>cerca</b> (los 109 lugares), <b>hablar</b> (39 frases) y <b>la ruta del día 1</b> — sin límite durante 72 horas. Pases más cortos: 24 h $2.99.</p>
   <p class="ktb-ps-t"><b>Pases por tiempo, de menor a mayor:</b> 24 h <b>$2.99</b> · 72 h <b>$4.99</b> · 7 días <b>$6.99</b> · de por vida <b>$19.99</b> — los 109 lugares, frases y rutas, impuestos incluidos. El tiempo empieza al tocar «Empezar» y 7 lugares siguen gratis.</p>
   <p class="ktb-norefund">Pase digital: no se reembolsa una vez usado. Un cobro duplicado sí se reembolsa — <a href="/terms.html#refund">condiciones</a>.</p>
-  <p class="ktb-ps-a"><a data-ktb-placement="footer" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Pase de 24 horas — $2.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" target="_blank" rel="noopener sponsored">72 h — $4.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" target="_blank" rel="noopener sponsored" class="rec">★ 7 días — $6.99&nbsp;↗</a> · <a data-ktb-placement="inline" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Corea + Japón — $19.99&nbsp;↗</a> · <a href="#trip-prep">Verlos en el plan de viaje&nbsp;↑</a></p>
+  <p class="ktb-ps-a"><a data-ktb-placement="footer" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Pase de 24 horas — $2.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" target="_blank" rel="noopener sponsored">72 h — $4.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" target="_blank" rel="noopener sponsored" class="rec">★ 7 días — $6.99&nbsp;↗</a> · <a data-ktb-placement="inline" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Pase sin caducidad — $19.99&nbsp;↗</a> · <a href="#trip-prep">Verlos en el plan de viaje&nbsp;↑</a></p>
   <a data-ktb-placement="card" class="ktb-ps-dual" href="/#ktb-pass" target="_blank" rel="noopener sponsored">
     <b>¿Vas a volver? Lifetime pass — $19.99</b>
     <span>Los 109 lugares para siempre: horarios, precios y enlaces de mapa, en cada viaje que hagas · Creem ↗</span>
@@ -942,7 +956,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 })();
 </script>
 <script src="/assets/ktb-pass-config.js?v=20261212a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261212a" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261212d" defer></script>
 <script src="/assets/ktb-install.js?v=20261212a" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->

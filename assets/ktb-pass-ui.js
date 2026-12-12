@@ -233,7 +233,7 @@
   /* ---------------- picker ----------------------------------------------- */
   function renderPicker(el) {
     var L = lang(), s = S[L] || S.en, c = api.config();
-    var selected = '7d';
+    var selected = '72h';
     el.classList.add('ktb-pass');
     el.id = el.id || 'ktb-pass';
     var html = '<h2>' + esc(s.title) + '</h2><div class="ktb-pass-tiers" role="radiogroup" aria-label="' +

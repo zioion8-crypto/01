@@ -1,0 +1,57 @@
+/* 2097 · nearby 2열 세로 카드 (지피 지시 2026-12-12). 인라인 미디어쿼리 금지, 이 파일만.
+   Scoped to ul.spots#list so hub/hub.css consumers (home, speak, around)
+   are untouched. Card text stays in the DOM for indexing; CSS clamps only
+   the visual length. No photo box: spots carry no photos. */
+@media (min-width:360px){
+  ul.spots#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+}
+ul.spots#list > li.spot{position:relative;border-radius:20px;padding:12px;
+  box-shadow:var(--ktb-shadow-card,0 2px 12px rgba(32,26,23,.06));background:#fff;
+  border:1px solid var(--ktb-border,#ede4d6);display:flex;flex-direction:column;gap:2px;min-width:0}
+ul.spots#list > li.spot .top{display:flex;align-items:center;gap:4px;flex-wrap:nowrap;
+  padding-right:40px;/* 저장 버튼 자리 */min-height:24px;margin:0}
+ul.spots#list > li.spot h3{font-size:15px;font-weight:700;line-height:1.32;margin:2px 0 0;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ul.spots#list > li.spot .kr{font-size:12px;line-height:1.35;color:var(--ktb-text-sub,#6b6259);margin:2px 0 0;
+  display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+ul.spots#list > li.spot .meta{font-size:13px;line-height:1.35;margin:4px 0 0;
+  display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+ul.spots#list > li.spot .addr{font-size:12px;line-height:1.35;color:var(--ktb-text-sub,#6b6259);margin:2px 0 0;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+ul.spots#list > li.spot .ntc,ul.spots#list > li.spot .lk-ntc{font-size:12px;line-height:1.4;margin:4px 0 0;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ul.spots#list > li.spot .links{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:2px 10px;font-size:13px}
+ul.spots#list > li.spot .links a{font-size:13px;min-height:44px;padding:6px 8px}
+ul.spots#list > li.spot .links .v{font-size:12px;color:var(--ktb-status-open,#166b45);font-weight:700;margin-left:0}
+ul.spots#list > li.spot .cat,ul.spots#list > li.spot .pk-flag,ul.spots#list > li.spot .cl-badge{
+  font-size:12px;padding:2px 8px;border-radius:999px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+ul.spots#list > li.spot .dist{font-size:12px;font-weight:700;margin-left:auto}
+/* locked card: same skeleton, hint clamped, full-width 44px open button */
+ul.spots#list > li.spot .lk-badge{font-size:14px;margin-left:auto}
+ul.spots#list > li.spot .lk-hint{font-size:12px;line-height:1.4;margin:2px 0 0;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ul.spots#list > li.spot .lk-open{margin-top:auto;padding-top:8px}
+ul.spots#list > li.spot .lk-open .lkbtn{width:100%;min-height:44px}
+/* save = first-class action, top-right 36px circle (contract unchanged) */
+ul.spots#list > li.spot .fav{position:absolute;top:8px;right:8px;width:36px;height:36px;min-height:36px;
+  margin:0;padding:0;border:1px solid var(--ktb-border,#ede4d6);border-radius:999px;
+  background:rgba(255,255,255,.94);color:var(--ktb-text-sub,#6b6259);font-size:17px;line-height:34px;
+  text-align:center;cursor:pointer;z-index:2}
+ul.spots#list > li.spot .fav[aria-pressed="true"]{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+/* empty state and the more button never split the 2-column grid */
+ul.spots#list > li.empty{grid-column:1/-1}
+#btnMore{grid-column:1/-1}
+/* active ?flag= filter chip (2097 C), removable, 44px target */
+.ktb-flagchip{display:flex;align-items:center;gap:8px;margin:8px 0 0}
+.ktb-flagchip[hidden]{display:none}
+.ktb-flagchip .ktb-flagchip-label{display:inline-flex;align-items:center;height:36px;padding:0 14px;
+  border:1px solid var(--ktb-action,#f0643c);border-radius:999px;background:var(--ktb-action,#f0643c);
+  color:#fff;font-size:14px;font-weight:700;white-space:nowrap}
+.ktb-flagchip button{min-width:44px;min-height:44px;border:1px solid var(--ktb-border,#ede4d6);
+  border-radius:999px;background:#fff;color:var(--ktb-text,#201a17);font-size:16px;cursor:pointer}
+@media(prefers-color-scheme:dark){
+  ul.spots#list > li.spot{background:#1c1915;border-color:#3a332a}
+  ul.spots#list > li.spot .fav{background:rgba(28,25,21,.94);border-color:#3a332a}
+  ul.spots#list > li.spot .fav[aria-pressed="true"]{background:#ff8a66;border-color:#ff8a66;color:#1c1915}
+  .ktb-flagchip button{background:#1c1915;border-color:#3a332a;color:#efe6d9}
+}

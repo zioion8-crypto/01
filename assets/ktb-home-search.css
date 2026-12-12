@@ -1,0 +1,21 @@
+/* 2097 · 홈 최상단 검색바 + 상황 칩 (지피 지시 2026-12-12). 390px 기준. */
+.ktb-searchbar{display:flex;align-items:center;gap:8px;margin:4px 0 0;padding:0 4px 0 16px;
+  min-height:48px;border:1px solid var(--ktb-border,#ede4d6);border-radius:999px;background:#fff;
+  box-shadow:var(--ktb-shadow-card,0 2px 12px rgba(32,26,23,.06))}
+.ktb-searchbar input[type="search"]{flex:1;min-width:0;min-height:46px;border:0;background:transparent;
+  font:600 16px/1.3 inherit;color:var(--ktb-text,#201a17);-webkit-appearance:none}
+.ktb-searchbar input::placeholder{color:var(--ktb-text-sub,#6b6259);font-weight:500}
+.ktb-searchbar button{flex:none;width:40px;height:40px;border:0;border-radius:999px;background:var(--ktb-action,#f0643c);
+  color:#fff;font-size:16px;line-height:1;cursor:pointer}
+.ktb-sitchips{display:flex;gap:8px;margin:10px 0 0;padding:0 0 2px;overflow-x:auto;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none}
+.ktb-sitchips::-webkit-scrollbar{display:none}
+.ktb-sitchips a{flex:0 0 auto;display:inline-flex;align-items:center;height:36px;padding:0 14px;
+  border:1px solid var(--ktb-border,#ede4d6);border-radius:999px;background:#fff;color:var(--ktb-text,#201a17);
+  font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+.ktb-sitchips a:active{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+@media(prefers-color-scheme:dark){
+  .ktb-searchbar,.ktb-sitchips a{background:#1c1915;border-color:#3a332a;color:#efe6d9}
+  .ktb-searchbar input[type="search"]{color:#efe6d9}
+  .ktb-searchbar button{background:#ff8a66;color:#1c1915}
+}

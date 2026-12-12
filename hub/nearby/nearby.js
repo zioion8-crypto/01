@@ -15,7 +15,7 @@
 
   var st = {
     all: [], groups: {}, gcn: {}, gzh: {}, gja: {}, favs: {},
-    city: '', grp: '', cat: '', q: '',
+    city: '', grp: '', cat: '', q: '', flag: '',
     sort: 'market', savedOnly: false, shown: 12,
     dist: null, ready: false, located: false,
     picks: null, market: null, pickIdx: {}, pickBy: {}, steadyOpen: false, winterOpen: false,
@@ -239,6 +239,7 @@
       buildChips();
       buildAreas();
       restoreFilters();
+      applyUrlParams();
       bind();
       if (st.picks) paintPicks();
       el.sort.value = st.sort;
@@ -508,6 +509,40 @@
     H.set(KEY_FIL, { city: st.city, grp: st.grp, cat: st.cat, q: st.q });
   }
 
+  /* 2097 C: home search bar / situation chips land here with URL params.
+     They win over the saved filters for this one visit; touching a filter
+     afterwards saves as usual. The URL is left intact (share/back). */
+  function applyUrlParams() {
+    var p;
+    try { p = new URLSearchParams(location.search); } catch (e) { return; }
+    var cat = p.get('cat');
+    if (cat && CATORDER.indexOf(cat) !== -1) { st.cat = cat; buildChips(); }
+    var flag = p.get('flag');
+    if (flag === 'rain' || flag === 'night') st.flag = flag;
+    if (p.get('saved') === '1') { st.savedOnly = true; paintSaved(); }
+    var q = p.get('q');
+    if (q) { st.q = q.trim().toLowerCase(); el.q.value = q; }
+    paintFlag();
+  }
+  /* the active flag filter, named and removable (44px) */
+  function paintFlag() {
+    var host = document.getElementById('flagChip');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'flagChip';
+      host.className = 'ktb-flagchip';
+      if (el.chips && el.chips.parentNode) el.chips.parentNode.insertBefore(host, el.chips.nextSibling);
+    }
+    if (!st.flag) { host.hidden = true; host.innerHTML = ''; return; }
+    host.hidden = false;
+    host.innerHTML = '<span class="ktb-flagchip-label">' +
+      H.esc(T(st.flag === 'rain' ? 'nb.flagRain' : 'nb.flagNight')) + '</span>' +
+      '<button type="button" id="flagClear" aria-label="' + H.esc(T('nb.clear')) + '">✕</button>';
+    document.getElementById('flagClear').addEventListener('click', function () {
+      st.flag = ''; st.shown = 12; paintFlag(); render();
+    });
+  }
+
   /* ---------- events ---------- */
   function bind() {
     el.chips.addEventListener('click', function (e) {
@@ -606,7 +641,7 @@
 
     el.clear.addEventListener('click', function () {
       H.del(KEY_FAV); H.del(KEY_FIL);
-      st.favs = {}; st.city = ''; st.grp = ''; st.cat = ''; st.q = '';
+      st.favs = {}; st.city = ''; st.grp = ''; st.cat = ''; st.q = ''; st.flag = ''; paintFlag();
       el.q.value = ''; el.city.value = '';
       buildAreas(); buildChips(); paintSaved();
       st.savedOnly = false; st.shown = 12;
@@ -894,6 +929,7 @@
       if (st.city && s.city !== st.city) return false;
       if (st.grp && s.grp !== st.grp) return false;
       if (st.cat && s.cat !== st.cat) return false;
+      if (st.flag && !s[st.flag]) return false;
       if (st.savedOnly && !st.favs[s.no]) return false;
       if (q) {
         var hay = [s.en, s.kr, s.area, s.grp, grpName(s.grp), cityName(s.city), s.addr,
@@ -964,7 +1000,7 @@
 
     /* the pick block is a recommendation, not a filter result: hide it while a filter is on */
     if (el.picks) {
-      var filtering = !!(st.city || st.grp || st.cat || st.q || st.savedOnly);
+      var filtering = !!(st.city || st.grp || st.cat || st.q || st.savedOnly || st.flag);
       /* a language entry keeps its prerendered cards even if the picks file is
          the one request that failed; the base page has none to keep */
       var keep = !!(el.stList && el.stList.children.length);
@@ -1046,7 +1082,7 @@
       (cl ? '<span class="cl-badge">' + H.esc(closureLabel(cl)) + '</span>' : '') +
       (d != null && isFinite(d) ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
       '<button class="fav" type="button" data-no="' + s.no + '" aria-pressed="' + (st.favs[s.no] ? 'true' : 'false') +
-      '" aria-label="' + H.esc(T('nb.save', { name: nameOf(s) })) + '">★</button>' +
+      '" aria-label="' + H.esc(T('nb.save', { name: nameOf(s) })) + '">🔖</button>' +
       '</div>' +
       '<h3>' + H.esc(nameOf(s)) + '</h3>' +
       '<p class="kr" lang="ko">' + H.esc(s.kr) + '</p>' +

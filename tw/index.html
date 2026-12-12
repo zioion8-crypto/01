@@ -216,9 +216,11 @@ footer a{color:var(--brand)}
 <link rel="stylesheet" href="/assets/ktb-free-affiliate.css">
 <link rel="stylesheet" href="/assets/ktb-trip-prep.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-deepdive.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-home-search.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212d">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
 <!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
@@ -393,6 +395,18 @@ footer a{color:var(--brand)}
   </div>
 </header>
 
+<form class="ktb-searchbar" action="/hub/nearby/tw/" method="get" role="search">
+  <input type="search" name="q" id="ktbQ" placeholder="今天想去哪裡？" aria-label="今天想去哪裡？" autocomplete="off">
+  <button type="submit" aria-label="搜尋">🔍</button>
+</form>
+<nav class="ktb-sitchips" aria-label="選擇情境">
+  <a href="/hub/nearby/tw/?flag=rain">雨天</a>
+  <a href="/hub/nearby/tw/?flag=night">營業到深夜</a>
+  <a href="/hub/nearby/tw/?cat=food">餐飲</a>
+  <a href="/hub/nearby/tw/?cat=cafe">咖啡</a>
+  <a href="/hub/nearby/tw/?cat=market">市場</a>
+  <a href="/hub/nearby/tw/?cat=kpop">K-POP</a>
+</nav>
   <p class="fs-lead">從這裡開始 · 免費預覽＋Plus</p>
 <div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="免費預覽">
@@ -1101,7 +1115,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
       <span class="nref">109 處全部核對完成（109/109）— 107 處於 2026-12-12 以營運者頁面重新核對，其餘 2 處每週 · 用 Naver Map 找路的訪韓外國旅客占 56.2%（文化體育觀光部・韓國觀光公社 2024）· 價格 2026-12-04 核對</span>
     </div>
 
-  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>想一次解鎖整個網站就選這款：</b>7 日通行證 <b>$6.99</b>，本站三道鎖——<b>附近</b>（全部 109 處）・<b>會話</b>（39 句韓語）・<b>行程</b>（72 小時路線）——7 天內不限次打開。較短的通行證：24 小時 $2.99・72 小時 $4.99。</p>
+  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>想一次解鎖整個網站就選這款：</b>72 小時通行證 <b>$4.99</b>，本站三道鎖——<b>附近</b>（全部 109 處）・<b>會話</b>（39 句韓語）・<b>行程</b>（72 小時路線）——72 小時內不限次打開。較短的通行證：24 小時 $2.99。</p>
   <p class="ktb-ps-t"><b>期間通行證（由小到大）：</b>24 小時 <b>$2.99</b> · 72 小時 <b>$4.99</b> · 7 日 <b>$6.99</b> · 無期限 <b>$19.99</b> — 全部 109 處・會話・路線，含稅。按下「開始使用」才開始計時，7 處維持免費。</p>
   <div class="ktb-cmp" role="note" aria-label="付款前">
     <p class="ktb-cmp-k">各價格包含什麼</p>
@@ -1187,7 +1201,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 })();
 </script>
 <script src="/assets/ktb-pass-config.js?v=20261212a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261212a" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261212d" defer></script>
 <script src="/assets/ktb-install.js?v=20261212a" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->

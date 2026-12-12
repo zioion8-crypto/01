@@ -1,0 +1,65 @@
+/* KTB design tokens v1 — adopted 2026-12-12 (instruction 2097).
+   Unadopted from the draft, on purpose:
+   - --ktb-tabbar-height stays a draft value only; the live bottom tab bar
+     keeps its real-device-checked 66px height (assets/ktb-tabbar.css).
+   - --ktb-card-aspect (3/4 image card) is not used yet: spots have no
+     photos, so nearby cards are a text skeleton with no image box.
+   - No "open now / closing soon" badge: opening hours are not public
+     data on nearby; green is used only for the verified-date mark.
+   - --ktb-title-size 22px applies to the pass picker h2 only; page h1s
+     are untouched for index stability.
+   Benchmark: Xiaohongshu, Lemon8, Pinterest, Instagram, Olive Young, 29CM,
+   CatchTable, Klook, KKday. */
+
+:root {
+  /* Color: UI chrome stays neutral, one action color, green = status only */
+  --ktb-bg: #fffbf6;
+  --ktb-surface: #ffffff;
+  --ktb-text: #201a17;
+  --ktb-text-sub: #6b6259;
+  --ktb-border: #ede4d6;
+  --ktb-action: #f0643c;        /* CTA, price, selected state only */
+  --ktb-action-pressed: #d94f2b;
+  --ktb-on-action: #ffffff;
+  --ktb-status-open: #166b45;   /* open now / verified */
+  --ktb-status-soon: #b7791f;   /* closing soon */
+  --ktb-status-closed: #9a9189; /* closed */
+
+  /* Typography: title / card title / body / meta(numbers only) */
+  --ktb-font: -apple-system, "Segoe UI", "PingFang SC", "PingFang TC",
+    "Hiragino Sans", "Noto Sans KR", "Microsoft YaHei", sans-serif;
+  --ktb-title-size: 22px;
+  --ktb-title-weight: 800;
+  --ktb-card-title-size: 15px;
+  --ktb-card-title-weight: 700;
+  --ktb-body-size: 16px;
+  --ktb-meta-size: 13px; /* price/distance numbers only, never body text */
+  --ktb-line-height: 1.5;
+
+  /* Spacing (4px base) and grid */
+  --ktb-space-1: 4px;
+  --ktb-space-2: 8px;
+  --ktb-space-3: 12px;
+  --ktb-space-4: 16px;
+  --ktb-space-6: 24px;
+  --ktb-grid-gap: 12px;
+  --ktb-page-padding: 16px;
+
+  /* Radius and shadow: one soft shadow level only */
+  --ktb-radius-card-image: 20px;
+  --ktb-radius-card: 16px;
+  --ktb-radius-button: 16px;
+  --ktb-radius-pill: 999px;
+  --ktb-shadow-card: 0 2px 12px rgba(32, 26, 23, 0.06);
+
+  /* Components */
+  --ktb-touch-min: 44px;
+  --ktb-button-height: 52px;
+  --ktb-button-sub-height: 48px;
+  --ktb-chip-height: 36px;
+  --ktb-search-height: 48px;
+  --ktb-save-button-size: 36px;
+  --ktb-tabbar-height: 56px;
+  --ktb-pass-banner-height: 44px;
+  --ktb-card-aspect: 3 / 4; /* vertical place card, 2-column grid */
+}

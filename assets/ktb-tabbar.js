@@ -152,17 +152,22 @@
   function mark() {
     if (!nav) return;
     var p = document.location.pathname.replace(/\/index\.html$/, '/');
+    /* 2097: /en/, /ja/, /tw/ and /es/ mirror the root pages, so the tab that
+       matches is read from the path without the language prefix. */
+    var q = p.replace(/^\/(en|ja|tw|cn|es)(\/|$)/, '/');
+    var near = /^\/hub\/nearby(\/(cn|ja|tw|es))?\/?$/.test(q);
+    var tools = q.indexOf('/tools/') === 0;
     var h = document.location.hash;
     var idx = -1;
     if (passOn()) {
       if (h === '#ktb-pass') idx = 3;
-      else if (p === '/hub/nearby/') idx = 1;
-      else if (p.indexOf('/tools/') === 0) idx = 2;
-      else if (p === '/') idx = 0;
-    } else if (p === '/') idx = 0;
-    else if (p === '/hub/nearby/') idx = 2;
-    else if (p === '/tools/subway-cost-calc/') idx = 3;
-    else if (p === '/tools/order-card/') idx = 4;
+      else if (near) idx = 1;
+      else if (tools) idx = 2;
+      else if (q === '/') idx = 0;
+    } else if (q === '/') idx = 0;
+    else if (near) idx = 2;
+    else if (q === '/tools/subway-cost-calc/') idx = 3;
+    else if (q === '/tools/order-card/') idx = 4;
     else if (h === '#trip-prep') idx = 1;
 
     var as = nav.getElementsByTagName('a');

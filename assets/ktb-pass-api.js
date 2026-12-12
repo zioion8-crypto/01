@@ -25,8 +25,8 @@
 
   var TIERS = [
     { id: '24h', hours: 24, price: '$2.99' },
-    { id: '72h', hours: 72, price: '$4.99' },
-    { id: '7d', hours: 168, price: '$6.99', recommended: true },
+    { id: '72h', hours: 72, price: '$4.99', recommended: true },
+    { id: '7d', hours: 168, price: '$6.99' },
     { id: 'lifetime', hours: 0, price: '$19.99' }
   ];
   var TOKEN_KEY = 'ktb_pass_token';

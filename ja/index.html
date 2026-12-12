@@ -224,9 +224,11 @@ footer a{color:var(--brand)}
 <link rel="stylesheet" href="/assets/ktb-free-affiliate.css">
 <link rel="stylesheet" href="/assets/ktb-trip-prep.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-deepdive.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212a">
-<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-home-search.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212d">
+<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212d">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
 <!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
@@ -401,6 +403,18 @@ footer a{color:var(--brand)}
   </div>
 </header>
 
+<form class="ktb-searchbar" action="/hub/nearby/ja/" method="get" role="search">
+  <input type="search" name="q" id="ktbQ" placeholder="今日はどこへ行きますか？" aria-label="今日はどこへ行きますか？" autocomplete="off">
+  <button type="submit" aria-label="検索">🔍</button>
+</form>
+<nav class="ktb-sitchips" aria-label="状況を選ぶ">
+  <a href="/hub/nearby/ja/?flag=rain">雨の日</a>
+  <a href="/hub/nearby/ja/?flag=night">夜遅くまで</a>
+  <a href="/hub/nearby/ja/?cat=food">食事</a>
+  <a href="/hub/nearby/ja/?cat=cafe">カフェ</a>
+  <a href="/hub/nearby/ja/?cat=market">市場</a>
+  <a href="/hub/nearby/ja/?cat=kpop">K-POP</a>
+</nav>
   <p class="fs-lead">ここから · 無料プレビュー＋プラス</p>
 <div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="無料プレビュー">
@@ -1103,7 +1117,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
       <span class="nref">109か所すべて確認済み（109/109）— 107か所は2026-12-12に運営者ページで再確認、残り2か所は週1回 · 道案内にNaver Mapを使う訪韓外国人は56.2%（文化体育観光部・韓国観光公社 2024）· 価格は2026-12-04確認</span>
     </div>
 
-  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>サイト全体をまとめて解放するならこれ：</b>7日パス <b>$6.99</b> なら、このサイトの3つのロック——<b>近く</b>（109か所すべて）・<b>会話</b>（韓国語39フレーズ）・<b>順路</b>（72時間ルート）——が7日間いつでも開きます。短いパスは 24時間 $2.99・72時間 $4.99。</p>
+  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>サイト全体をまとめて解放するならこれ：</b>72時間パス <b>$4.99</b> なら、このサイトの3つのロック——<b>近く</b>（109か所すべて）・<b>会話</b>（韓国語39フレーズ）・<b>順路</b>（72時間ルート）——が72時間いつでも開きます。短いパスは 24時間 $2.99。</p>
   <p class="ktb-ps-t"><b>期間パス（小さい順）：</b>24時間 <b>$2.99</b> · 72時間 <b>$4.99</b> · 7日 <b>$6.99</b> · 無期限 <b>$19.99</b> — 全109か所・会話・順路、税込。時間は「使用開始」を押してから進み、7か所は無料のままです。</p>
   <div class="ktb-cmp" role="note" aria-label="お支払いの前に">
     <p class="ktb-cmp-k">値段ごとに何が付くか</p>
@@ -1189,7 +1203,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 })();
 </script>
 <script src="/assets/ktb-pass-config.js?v=20261212a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261212a" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261212d" defer></script>
 <script src="/assets/ktb-install.js?v=20261212a" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->
