@@ -15,14 +15,16 @@
 .kc-fab{position:fixed;right:8px;bottom:80px;z-index:60;
   display:flex;align-items:center;justify-content:center;
   width:48px;height:48px;padding:0;border:0;border-radius:50%;
-  background:linear-gradient(158deg,#4f8167 0%,#3f6b55 62%,#35604c 100%);
+  /* 2026-12-12 (2097 · #100206 ⑤): one action colour — the green gradient was the
+     brand colour, not a status, so the button that starts a conversation is coral. */
+  background:var(--ktb-action,#f0643c);
   color:#fff;font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;
   box-shadow:0 12px 24px -10px rgba(43,38,32,.62),0 2px 6px rgba(43,38,32,.14);
   transition:transform .16s ease,box-shadow .16s ease}
-.kc-fab:active{transform:scale(.94)}
+.kc-fab:active{transform:scale(.94);background:var(--ktb-action-pressed,#d94f2b)}
 .kc-fab-i{font-size:21px;line-height:1;transform:translateY(-1px)}
 .kc-fab-n{position:absolute;top:-4px;right:-4px;min-width:17px;height:17px;padding:0 4px;
-  border:2px solid #fcfaf7;border-radius:9px;background:#a9512c;color:#fff;
+  border:2px solid #fcfaf7;border-radius:9px;background:#201a17;color:#fff;
   font-size:10px;font-weight:800;line-height:13px;text-align:center;letter-spacing:-.01em}
 .kc-fab-n[hidden]{display:none!important}
 body.kc-open .kc-fab{visibility:hidden;opacity:0;pointer-events:none}

@@ -49,6 +49,29 @@ ul.spots#list > li.empty{grid-column:1/-1}
   color:#fff;font-size:14px;font-weight:700;white-space:nowrap}
 .ktb-flagchip button{min-width:44px;min-height:44px;border:1px solid var(--ktb-border,#ede4d6);
   border-radius:999px;background:#fff;color:var(--ktb-text,#201a17);font-size:16px;cursor:pointer}
+/* ---------- 2097 coral discipline (2026-12-12, #100206 ⑤) ----------
+   The directive keeps one action colour: coral for a primary action and for the
+   selected state, deep green only for the "Checked" status mark. hub.css still
+   paints .btn / .chip / .btn.ghost with the old brand green, and that file is shared
+   with /hub/speak/ and /hub/around/, so the swap lives here — this file is loaded
+   only by the five /hub/nearby/ pages. Unselected chips drop to plain ink so the
+   coral selection reads as the only colour on the row. */
+.chip{color:var(--ktb-text,#201a17)}
+.chip .n{color:var(--ktb-text-sub,#6b6259)}
+.chip[aria-pressed="true"],.chip.on{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+.chip[aria-pressed="true"] .n,.chip.on .n{color:#fff;opacity:.85}
+.btn{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+.btn:active{background:var(--ktb-action-pressed,#d94f2b);border-color:var(--ktb-action-pressed,#d94f2b)}
+.btn.ghost{background:#fff;color:var(--ktb-text,#201a17);border-color:var(--ktb-border,#ede4d6)}
+.btn.ghost:active{background:#fdf3ee}
+.btn[aria-pressed="true"],.btn.on{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+.btn.ghost[aria-pressed="true"],.btn.ghost.on{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+/* the locked card's only action */
+ul.spots#list > li.spot .lkbtn{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+ul.spots#list > li.spot .lkbtn:active{background:var(--ktb-action-pressed,#d94f2b);border-color:var(--ktb-action-pressed,#d94f2b)}
+/* the one line of copy that belongs to the unlocked card keeps its neutral ink */
+ul.spots#list .lk-hint,ul.spots#list .lk-note{color:var(--ktb-text-sub,#6b6259)}
+
 @media(prefers-color-scheme:dark){
   ul.spots#list > li.spot{background:#1c1915;border-color:#3a332a}
   ul.spots#list > li.spot .fav{background:rgba(28,25,21,.94);border-color:#3a332a}
