@@ -1,0 +1,16 @@
+/* 2098 lead magnet — coral only on the core CTA */
+.ktb-checklist{max-width:640px;margin:0 auto;padding:24px 18px 48px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#2B2120;background:#FAF7F2;line-height:1.55}
+body{background:#FAF7F2}
+.ktb-crumb a{color:#5c5348;text-decoration:none;font-weight:700;font-size:.9rem}
+.ktb-checklist h1{font-size:1.7rem;line-height:1.25;margin:14px 0 10px}
+.ktb-lead-p{font-size:1.05rem;color:#3a322d}
+.ktb-items{font-size:1.02rem;padding-left:1.4em}
+.ktb-items li{margin:7px 0}
+.ktb-lead{margin:22px 0;padding:18px;border:1px solid #e5ded3;border-radius:14px;background:#fff8f1}
+.ktb-lead-email{display:block;font-weight:700;margin-bottom:12px}
+.ktb-lead-email input{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:14px;font-size:1.05rem;border:1.5px solid #cbb9a8;border-radius:10px;background:#fff;color:#2B2120}
+.ktb-lead-consent{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;color:#3a322d;margin-bottom:14px}
+.ktb-lead-consent input{width:20px;height:20px;flex:0 0 auto;margin-top:2px}
+.ktb-lead button{display:block;width:100%;padding:16px;font-size:1.05rem;font-weight:800;border:0;border-radius:12px;background:#F0643C;color:#fff;cursor:pointer}
+.ktb-lead-note{font-size:.86rem;color:#5c5348;margin:10px 0 0}
+.ktb-lead-inline{max-width:640px;margin:24px auto}
