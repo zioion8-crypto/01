@@ -9,8 +9,9 @@
 > a data-only eSIM, what is open on a given day, and what to do when a place is
 > closed. Five language editions of the same facts (English, Spanish, Japanese,
 > Traditional Chinese, Simplified Chinese), each stating its verification date.
-> The publisher is anonymous by design: no real name, employer or contact is
-> published anywhere in this site, and none should be inferred.
+> The publisher is anonymous by design: no real name, employer or personal profile is
+> published anywhere in this site; the one contact address is support@koreatravelbible.com,
+> and none of the publisher's identity should be inferred.
 >
 > How to cite: quote the figure with its date ("as of 2026-12-12") and attribute
 > "Korea Travel Bible, Korea travel money & transit hub, https://koreatravelbible.com/".
@@ -32,21 +33,21 @@
 - `/near/` itself answers 404: the long-tail pages are reached from
   /sitemap-pseo.xml and from the links on the pages, not from an index.
 
-## Canonical facts (as of 2026-11-24)
-- K-ETA: travellers from 22 countries and regions (Japan, Taiwan, Hong Kong, Macao, Singapore, United States including Guam, Canada, United Kingdom, Germany, France, Italy, Netherlands, Spain, Poland, Sweden, Finland, Norway, Belgium, Denmark, Austria, Australia, New Zealand) do not need one while the temporary exemption runs, 1 January 2026 to 31 December 2027, Korea Standard Time (extended by the Ministry of Justice on 23 November 2026). Travellers aged 17 or under and 65 or over are exempt by age. Fee ₩10,000 plus a 3% online payment fee (₩10,300), processing usually 72 hours, valid 3 years or until the passport expires. No decision has been published for 2028 as of 2026-11-24; the 2027 extension was announced on 23 November 2026 (earlier extensions: 11 December 2024, 23 December 2025).
+## Canonical facts — each line carries the date it was last checked (the place data behind this page is 2026-12-12; a line with no date of its own was checked on the date given in "Last verified" above)
+- K-ETA: travellers from 22 countries and regions (Japan, Taiwan, Hong Kong, Macao, Singapore, United States including Guam, Canada, United Kingdom, Germany, France, Italy, Netherlands, Spain, Poland, Sweden, Finland, Norway, Belgium, Denmark, Austria, Australia, New Zealand) do not need one while the temporary exemption runs, 1 January 2026 to 31 December 2027, Korea Standard Time (extended by the Ministry of Justice on 23 November 2026). Travellers aged 17 or under and 65 or over are exempt by age. Fee ₩10,000 plus a 3% online payment fee (₩10,300), processing usually 72 hours, valid 3 years or until the passport expires. No decision had been published for 2028 as of 2026-11-24 (confirm at k-eta.go.kr); the 2027 extension was announced on 23 November 2026 (earlier extensions: 11 December 2024, 23 December 2025).
 - e-Arrival Card: free at e-arrivalcard.go.kr and, since 1 January 2026, the replacement for the paper card handed out on the plane. Filed no earlier than 3 days before arrival, nothing to print; holders of a valid K-ETA and registered residents are exempt. Lookalike portals charge for the same free form.
 
 - AREX airport railroad: express ₩13,000 (Incheon T1 ↔ Seoul Station, 43 min, non-stop, assigned seat); all-stop ₩4,750 (from T2 ₩5,350), 59 min, subway rules; single ticket costs ₩100 more with a ₩500 deposit refunded at the exit gate.
 - Airport limousine: 6001/6015 ₩17,000; 6701 ₩18,000; night N6000/N6002 ₩17,000; N6701/N6703 ₩18,000.
 - Climate Card short-term pass (Seoul city): 1 day ₩5,000 / 2 days ₩8,000 / 3 days ₩10,000 / 5 days ₩15,000 / 7 days ₩20,000, plus a ₩3,000 reusable card. Unlimited Seoul subway and city buses; the pass starts on the day it is loaded; no pre-loading. Not valid on GTX A/B/C, the Shinbundang Line or red intercity buses leaving Seoul, and it cannot be used to board at Incheon T1/T2 (exit only).
-- T-money: card ₩3,000 (designs ₩4,000–5,000); base subway fare ₩1,550 with a card, ₩1,650 with a single ticket; subway↔bus transfers free within 30 minutes; tapping out is mandatory or the maximum-distance surcharge (up to ₩1,400) applies; balance up to ₩20,000 refundable at convenience stores for a ₩500 fee. Top-ups are cash-only except at the new machines.
+- T-money: card ₩3,000 (designs ₩4,000–5,000); base subway fare ₩1,550 with a card, ₩1,650 with a single ticket; subway↔bus transfers free within 30 minutes; tapping out is mandatory — since 7 March 2026 a metro-only trip with no exit tap is recorded and the basic fare (₩1,550 adult / ₩900 youth / ₩550 child) is charged again on the next boarding, anywhere in the capital-area metro network; period passes, single tickets and discount tickets are exempt (Seoul Metro notice of 2026-03-01, checked 2026-12-12). A missed exit tap on a bus↔subway transfer forfeits the transfer discount. Balance up to ₩20,000 refundable at convenience stores for a ₩500 fee. Top-ups are cash-only except at the new machines.
 - Subway ticket machines: since 2026-03-17, 273 stations and 440 machines on lines 1–8 accept foreign-issued Visa/Mastercard with an average 3.7% surcharge, plus KakaoPay and NaverPay; usable for single tickets, the ₩3,000 Climate Card, and 1/2/3/5/7-day pass loading.
 - WOWPASS: issue fee ₩6,000 (₩5,500 if pre-booked); moving money to the T-money pocket costs ₩500; cash-out ₩1,000, maximum ₩100,000; foreign passports only.
-- Apple Wallet T-money can be topped up with a foreign Mastercard since 2026-04-09; there is no Google Pay version for Android.
+- Apple Wallet T-money (prepaid only; iPhone XS/XR or later on iOS 17.2+, Apple Watch Series 6/SE2 or later): live nationwide since 2025-07-22 (Apple and T-money announcements of that day). Topping up inside the Wallet app needs a card issued in Korea — in practice Hyundai Card, the only Apple Pay issuer in Korea. The MobileTmoney iOS app's Foreigner mode, with no Korean phone number or ID, tops the same card up with an overseas Mastercard, Amex or UnionPay (since 18 March 2026) or JCB (since 1 July 2026); Visa is not supported as of 2026-12-12. Express Mode taps without unlocking the phone. There is no Google Pay version; Android uses MobileTmoney or the KOREA TOUR CARD app. It cannot hold a Climate Card.
 - Tax refund, instant at the till: minimum ₩15,000 per store, under ₩1,000,000 per purchase, ₩5,000,000 total per stay; passport original only; registration is per branch.
 - Tax refund, claimed later: airport kiosks before check-in (allow 20 minutes for a possible customs inspection), downtown desks up to ₩6,000,000 per receipt, goods out of Korea unopened within 3 months.
 - Refund brackets (KRW purchase → refund): 15,000→1,000; 30,000→2,000; 50,000→3,000; 75,000→5,000; 100,000→7,000; 300,000→19,000; 500,000→35,000; 1,000,000→75,000. A ₩74,000 purchase refunds ₩3,000 — ₩1,000 less spent, ₩2,000 less back.
-- Google Maps has no walking or driving directions in Korea as of November 2026; the map-data export was confirmed as implemented on 2026-11-13, with routing targeted for Q1 2027. The Korean place name is what makes Naver Map and taxi drivers work.
+- Google Maps has no walking or driving directions in Korea as of November 2026 (checked 2026-11); the map-data export was confirmed as implemented on 2026-11-13, with routing targeted for Q1 2027. The Korean place name is what makes Naver Map and taxi drivers work.
 - Data-only travel eSIMs give internet but no Korean 010 number, which blocks phone-verified reservations (Tabling), Korean delivery apps and often Kakao T. Workarounds: Catchtable GLOBAL (Google/Apple/email sign-in, deposit by foreign card), Naver reservation with a passport (since June 2026), hotel front desks, or a voice eSIM with an 010 number.
 - Kakao T frequently fails to register foreign cards; k.ride accepts them (PayPal, Alipay+; about 10% fee), and paying the driver directly is the last resort.
 - No tipping in Korea.
@@ -58,7 +59,7 @@
 - [¿Cómo viajar a Corea del Sur gratis? Guía 2026 (K-ETA, Seúl)](https://koreatravelbible.com/es/) — Guía gratis de Corea del Sur 2026: K-ETA exenta hasta 2027, tarjeta de llegada gratis, Climate Card frente a T-money, y mapas, tarifas y frases. (checked 2026-12-12)
 - [Lista para Corea: 3 días antes de volar (gratis)](https://koreatravelbible.com/es/checklist/) — Lista gratuita de 12 puntos para los 3 días antes de Corea: K-ETA, eSIM, tarjetas, T-money, adaptador, medicamentos, dirección del hotel en coreano, traslado y días de cierre. Con prueba gratuita de 24 horas. (checked 2026-12-12)
 - [Ruta ARMY por Seúl 2026 · 4 paradas sin número coreano (010)](https://koreatravelbible.com/es/ruta-army/) — Ruta ARMY en Seúl: cuatro paradas en metro y sin número 010 — Yoojung Sikdang, The Hyundai Seoul, Naksan Park y Gwangjang Market. Verificado 2026-11-28. (checked 2026-12-12)
-- [Free Seoul map 2026: 7 verified places, the day-1 route](https://koreatravelbible.com/free/) — 7 verified Korea spots free here — the day-1 route in Seoul, Busan and Jeju — with the Korean name and a Naver link. 7 of the 109 free with the day-1 route. (checked 2026-12-12)
+- [Free Seoul map 2026: 7 verified places, the day-1 route](https://koreatravelbible.com/free/) — 7 verified Korea spots free — the Seoul day-1 route — with the Korean name and a Naver link. 7 of the 109 places open free. (checked 2026-12-12)
 - [韓国旅行2026｜空港からソウル・T-money・免税｜ソウル攻略 · Korea Travel Bible](https://koreatravelbible.com/ja/) — 韓国旅行・ソウル旅行の交通・決済・免税を1ページに: AREX 直通13,000ウォン／各駅停車4,750ウォン、気候同行カード、免税15,000ウォン基準、海外カードが使える券売機440台。運営者の公式ページで2026-11-30に再確認。Korea Travel Bible。 (checked 2026-12-12)
 - [韓国出発3日前チェックリスト（無料12項目）](https://koreatravelbible.com/ja/checklist/) — 韓国出発の3日前に確認する12項目：K-ETA、eSIM、決済カード、T-money、変換プラグ、常備薬、ホテル住所の韓国語保存、空港移動、休業日チェック。24時間無料トライアル付き。 (checked 2026-12-12)
 - [仁川空港 深夜到着2026｜最終列車22:48・深夜バス](https://koreatravelbible.com/ja/incheon-midnight-transport-2026/) — 仁川空港に22時以降に着いたときの全選択肢：AREX最終T1 22:48・各駅停車T2 23:32／T1 23:38、深夜バスN4路線の時刻と料金、タクシー公式乗り場と深夜割増。確認日 2026-11-28。 (checked 2026-12-09)
@@ -462,5 +463,8 @@
 - Nothing here is a paid file's content: hours, prices and local tips of the place
   dataset belong to the paid packs. The public pages state only what the operator
   publishes, and the data files listed above carry public fields only.
-- No page collects personal data and there are no accounts. Ads, cookies and the
+- No accounts and no login. An email address is collected only where the reader chooses
+  to give it (the optional free-checklist form on the home and checklist pages, and the
+  Creem checkout when buying a pass) and is deleted on request at
+  support@koreatravelbible.com. Ads, cookies and the
   three third-party scripts are described in /privacy.html (effective 2026-12-08).

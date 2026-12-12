@@ -124,7 +124,7 @@ PAGES = [
                     'subway exit and the map are the same word in Korean. Copy it from the place card, '
                     'and the last 300 metres stop being a guess.',
                 ],
-                'link': ('/hub/nearby/?lang=en', '18 free places, one per area, with the Korean name ↗'),
+                'link': ('/hub/nearby/?lang=en', '7 free places — the day-1 route, with the Korean name ↗'),
             },
         ],
         'cal': {
@@ -248,7 +248,7 @@ PAGES = [
                     '地図の文字が同じ言葉になります。場所カードからコピーすれば、最後の300mが'
                     '当てずっぽうでなくなります。',
                 ],
-                'link': ('/hub/nearby/?lang=ja', 'エリアごとに1か所・無料18か所（韓国語名つき）↗'),
+                'link': ('/hub/nearby/?lang=ja', '無料7か所・第一天ルート（韓国語名つき）↗'),
             },
         ],
         'cal': {
@@ -285,7 +285,7 @@ PAGES = [
                 'immigration.go.kr と e-arrivalcard.go.kr です。このページに広告はありません。訪問数は '
                 'Google Analytics 4 が匿名で数え、カレンダー欄に入力した日付は端末の外に出ません。',
         'nav': [('/ja/', '韓国旅行ガイド'), ('/tools/', '無料ツール一覧'),
-                ('/free/', '無料18か所の地図'), ('/hub/nearby/?lang=ja', '近くの109か所')],
+                ('/free/', '無料7か所の地図'), ('/hub/nearby/?lang=ja', '近くの109か所')],
         'tools_link': ('/tools/arrival-checklist/?lang=en', '操作できる入国チェックリスト ↗'),
     },
     # ------------------------------------------------------------------ 繁體中文
@@ -480,7 +480,7 @@ PAGES = [
                     '用<b>韩文店名</b>搜索，不是英文名。招牌、地铁出口和地图上是同一个词。从地点卡'
                     '复制韩文名，最后 300 米就不用猜。',
                 ],
-                'link': ('/hub/nearby/cn/', '每个区域 1 处・免费 18 处（附韩文名）↗'),
+                'link': ('/hub/nearby/cn/', '免费 7 处（第一天路线，附韩文名）↗'),
             },
         ],
         'cal': {
@@ -517,7 +517,7 @@ PAGES = [
                 'e-arrivalcard.go.kr 为准。本页没有广告；Google Analytics 4 匿名统计浏览，'
                 '日历栏输入的日期不会离开你的手机。',
         'nav': [('/cn/', '韩国自由行攻略'), ('/tools/', '免费工具一览'),
-                ('/free/', '免费 18 处地图'), ('/hub/nearby/cn/', '附近的 109 处')],
+                ('/free/', '免费 7 处地图'), ('/hub/nearby/cn/', '附近的 109 处')],
         'tools_link': ('/tools/arrival-checklist/?lang=en', '可以操作的入境检查清单 ↗'),
     },
     # ------------------------------------------------------------------ Español
@@ -645,7 +645,7 @@ PAGES = [
                 'última palabra. Esta página no lleva anuncios; Google Analytics 4 cuenta las visitas de '
                 'forma anónima y la fecha que escribes en el calendario no sale de tu teléfono.',
         'nav': [('/es/', 'La guía de Corea en español'), ('/tools/', 'Todas las herramientas gratis'),
-                ('/free/', 'Mapa gratis de 18 sitios'), ('/hub/nearby/?lang=es', 'Cerca: 109 sitios')],
+                ('/free/', 'Mapa gratis de 7 sitios'), ('/hub/nearby/?lang=es', 'Cerca: 109 sitios')],
         'tools_link': ('/tools/arrival-checklist/?lang=es', 'La lista de llegada interactiva ↗'),
     },
 ]
