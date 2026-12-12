@@ -588,6 +588,18 @@
       '<a class="ktb-pass-secondary" href="#ktb-pass">' + esc(s.viewPass) + '</a></div>';
   }
 
+  /* 2026-12-13: the /near/ pages link straight to #ktb-pass-trial. The block is
+     folded by default, so a link that promises the free trial would otherwise land
+     on a closed box; the hash opens it, and the picker link shows as expanded. */
+  function openTrialFromHash() {
+    if (location.hash !== '#ktb-pass-trial') return;
+    var box = document.getElementById('ktb-pass-trial');
+    if (!box || !box.hidden) return;
+    box.hidden = false;
+    var link = document.querySelector('.ktb-pass-trial-link');
+    if (link) link.setAttribute('aria-expanded', 'true');
+  }
+
   function init() {
     api.captureOrder(); /* G2: local only, safe in every mode */
     if (api.config().mode === 'off') return; /* mounts stay empty, no fetch */
@@ -595,6 +607,8 @@
     document.querySelectorAll('[data-ktb-pass-trial]').forEach(renderTrial);
     document.querySelectorAll('[data-ktb-pass-kml]').forEach(function (el) { paintKml(el, null); });
     wireTrialToggle();
+    openTrialFromHash();
+    window.addEventListener('hashchange', openTrialFromHash);
     refreshBanners();
     /* one-minute tick for the remaining time; seconds are never shown */
     setInterval(function () {
