@@ -8,16 +8,16 @@
   var KEY_LANG = 'ktbhub.lang.v1';
 
   /* The three confirmed Creem products; each dynamic paid module stays after the free tool content. */
-  /* Prices verified on the Creem checkout on 2026-12-01: $4.99 -> $4.00 and
-     $12.99 -> $10.40 with KTBWEEK20 in the link (tax included, until 13 Dec 2026).
-     The $1.99 starter (25 spots, no code) was added 2026-12-04. */
+  /* Prices verified on the Creem checkout on 2026-12-01: $4.99 -> $4.99 and
+     $6.99 -> $6.99 in the link (tax included, until 13 Dec 2026).
+     The $2.99 starter (25 spots, no code) was added 2026-12-04. */
   var PRODUCTS = {
-    starter: { price: '$1.99', url: 'https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf' },
-    map: { price: '$4.00', was: '$4.99', url: 'https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20' },
+    starter: { price: '$2.99', url: '/#ktb-pass' },
+    map: { price: '$4.99', was: '$4.99', url: '/#ktb-pass' },
     /* 2026-12-12 — the kit is the site's only product that opens all three locks
        (nearby 109 · speak 39 · around the 72-hour route), so every locked card on
        every screen shows it, marked. */
-    kit: { price: '$10.40', was: '$12.99', rec: true, url: 'https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20' },
+    kit: { price: '$6.99', was: '$6.99', rec: true, url: '/#ktb-pass' },
   };
 
   var FREE = {

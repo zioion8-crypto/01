@@ -225,6 +225,8 @@ footer a{color:var(--brand)}
 <link rel="stylesheet" href="/assets/ktb-trip-prep.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-deepdive.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
 <!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
@@ -326,7 +328,7 @@ footer a{color:var(--brand)}
 /* KTB-ALERTS (2026-12-07) — one row, 36 px on a phone, above the hero.
    The line is static HTML: no script, no fetch (cn. is served without either).
    Tap opens the same three items in place; closed by default so the + Plus
-   $1.99 row stays on the first screen at 390x844. */
+   $2.99 row stays on the first screen at 390x844. */
 .ktb-alerts{max-width:760px;margin:6px auto 0;padding:0 14px;font-size:12px}
 /* reset: /cn/ and /es/ style their FAQ <details> with padding and margin */
 .ktb-alerts details{margin:0;padding:0;border:1px solid #ecd4c1;border-radius:10px;background:#fff7ee}
@@ -400,8 +402,9 @@ footer a{color:var(--brand)}
 </header>
 
   <p class="fs-lead">ここから · 無料プレビュー＋プラス</p>
+<div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="無料プレビュー">
-    <a href="/hub/nearby/?lang=ja"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>近くの109地点</b><small>無料22か所・109か所</small><span class="fs-go">開く →</span></a>
+    <a href="/hub/nearby/?lang=ja"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>近くの109地点</b><small>無料7か所・109か所</small><span class="fs-go">開く →</span></a>
     <a href="/hub/around/?lang=ja"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>行き方</b><small>AREX無料・運賃とA→B</small><span class="fs-go">開く →</span></a>
     <a href="/tools/order-card/?lang=ja"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>見せる韓国語</b><small>無料6フレーズ・大きな字</small><span class="fs-go">開く →</span></a>
   </nav>
@@ -423,7 +426,7 @@ footer a{color:var(--brand)}
 /* KTB-PLUS-ROW (2026-12-04, /cn/ parity 2026-12-07) — the paid option as one quiet row
    under the free 1·2·3, so the numbers 1·2·3 stay the free tools. The 2026-12-07 pass
    gives /ja/ the /cn/ shape: the two rows stack full-width on a phone (48px tap each)
-   and the sentence says what the $1.99 saves. */
+   and the sentence says what the $2.99 saves. */
 .ktb-plus{margin:10px 0 2px;padding:12px 14px;border:1px solid #e7d3c4;border-radius:14px;background:#fffdf9}
 .ktb-plus-h{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:11.6px;font-weight:800;color:#8a7a63}
 .ktb-plus-tag{font-size:11px;font-weight:900;letter-spacing:.06em;color:#fff;background:#a9512c;border-radius:999px;padding:3px 9px;white-space:nowrap}
@@ -449,9 +452,9 @@ footer a{color:var(--brand)}
   <p class="ktb-plus-h"><span class="ktb-plus-tag">+ Plus</span>任意 · サブスクなし</p>
   <p class="ktb-plus-b">上の3つはこのまま無料。ここから先は、同じ場所を検索し直さずに済ませたい人のためのセットです。</p>
   <div class="ktb-plus-rows">
-    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">まず25か所から — $1.99<span>明洞・弘大・聖水・漢南 · 6ページPDF＋KML · コード不要</span></a>
-    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">109か所すべて — $4.00<span>36か所を解説した20ページPDF・全109ピンのKML・フレーズカード13枚 · 通常$4.99、コードはリンクに込み · 税込（PDFは英語）</span></a>
-    <a class="rec" data-ktb-placement="hero" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">★ 近く＋会話＋順路をまとめて — $10.40<span>55ページガイド＋マップパック：109か所・39フレーズ・72時間ルート · 通常$12.99、コード KTBWEEK20 · 税込（PDFは英語）</span></a>
+    <a data-ktb-placement="hero" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">まず25か所から — $2.99<span>明洞・弘大・聖水・漢南 · 6ページPDF＋KML · コード不要</span></a>
+    <a data-ktb-placement="hero" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" target="_blank" rel="noopener sponsored">109か所すべて — $4.99<span>36か所を解説した20ページPDF・全109ピンのKML・フレーズカード13枚 · 通常$4.99、コードはリンクに込み · 税込（PDFは英語）</span></a>
+    <a class="rec" data-ktb-placement="hero" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" target="_blank" rel="noopener sponsored">★ 近く＋会話＋順路をまとめて — $6.99<span>7日パス＋72時間パス：109か所・39フレーズ・72時間ルート · 通常$6.99、 · 税込（PDFは英語）</span></a>
   </div>
 </section>
 
@@ -465,7 +468,7 @@ footer a{color:var(--brand)}
       </a>
       <a class="kfr" href="/free/">
         <span class="kfr-ic" aria-hidden="true">🗺️</span>
-        <span class="kfr-tx"><b>無料プレビューマップ（22か所）</b><small>1日目ルート＋エリアごとに1か所・韓国語名とNaverリンクつき</small></span>
+        <span class="kfr-tx"><b>無料プレビューマップ（7か所）</b><small>1日目ルート＋1日目ルート・韓国語名とNaverリンクつき</small></span>
         <span class="kfr-go" aria-hidden="true">→</span>
       </a>
     </section>
@@ -579,14 +582,14 @@ footer a{color:var(--brand)}
       <ul class="ktb-jn-cards">
         <li class="ktb-jn-card wide">
           <p class="ktb-jn-ct">実地確認109地点：食べて、歩いて、迷わない</p>
-          <p class="ktb-jn-cs">今夜の店だけなら、下の無料マップツールでエリアごとに1か所（1日目ルートを含めて全109か所中22か所）を料理・カフェ・市場・エリアで絞れます（登録不要）。有料パックは109か所すべてをいつもの地図アプリに持ち込むためのものです。</p>
+          <p class="ktb-jn-cs">今夜の店だけなら、下の無料マップツールで1日目ルート（1日目ルートを含めて全109か所中7か所）を料理・カフェ・市場・エリアで絞れます（登録不要）。有料パックは109か所すべてをいつもの地図アプリに持ち込むためのものです。</p>
           <div class="ktb-jn-btns">
-            <a class="ktb-jn-b" href="/hub/nearby/?lang=ja"><b class="ktb-jn-l">無料の22か所をいま見る&nbsp;↗</b><span class="ktb-jn-v">1日目ルート＋エリアごとに1か所 · 2026-12-12 確認</span></a>
+            <a class="ktb-jn-b" href="/hub/nearby/?lang=ja"><b class="ktb-jn-l">無料の7か所をいま見る&nbsp;↗</b><span class="ktb-jn-v">1日目ルート＋1日目ルート · 2026-12-12 確認</span></a>
             <a class="ktb-jn-b free" data-ktb-placement="card" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" target="_blank" rel="noopener"><b class="ktb-jn-l">1枚チートシート（無料）&nbsp;↗</b><span class="ktb-jn-v">交通・入国・免税・支払い · $0・メールだけ・カード不要</span></a>
-            <a data-ktb-placement="card" class="ktb-jn-b" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">まず小さく：明洞・弘大・聖水・漢南の25か所&nbsp;↗</b><span class="ktb-jn-v">$1.99 · 6ページPDF＋KML · コード不要 · Creem</span></a>
+            <a data-ktb-placement="card" class="ktb-jn-b" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">まず小さく：明洞・弘大・聖水・漢南の25か所&nbsp;↗</b><span class="ktb-jn-v">$2.99 · 6ページPDF＋KML · コード不要 · Creem</span></a>
           </div>
-          <p class="ktb-jn-more"><b>有料ダウンロードは3つ、どれも任意です：</b>まず小さく25か所のスターターマップ <b>$1.99</b>（明洞・弘大・聖水・漢南・6ページPDF＋KML）、109地点マップパック <b>$4.00</b>、または同じマップ入りの55ページガイド <b>$10.40</b> — <a href="#paid-packs">実物のページと支払い方法</a>。</p>
-          <p class="ktb-jn-fine">表示価格はコード適用後です。KTBWEEK20 はリンクに含まれ、税込、2026年12月13日（日）09:00 KST まで。Creem のデジタル商品で、ダウンロード後の返金はありません。コードなしは $4.99 / $12.99。</p>
+          <p class="ktb-jn-more"><b>有料ダウンロードは3つ、どれも任意です：</b>まず小さく24時間パスマップ <b>$2.99</b>（明洞・弘大・聖水・漢南・6ページPDF＋KML）、109地点72時間パス <b>$4.99</b>、または同じマップ入りの7日パス <b>$6.99</b> — <a href="#paid-packs">実物のページと支払い方法</a>。</p>
+          <p class="ktb-jn-fine">表示価格はコード適用後です。 はリンクに含まれ、税込、 まで。Creem のデジタル商品で、ダウンロード後の返金はありません。コードなしは $4.99 / $6.99。</p>
         </li>
         <li class="ktb-jn-card">
           <p class="ktb-jn-ct">韓国語なしで注文と順番待ち</p>
@@ -977,8 +980,8 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   <p class="lead">プレビューマップは登録不要。1枚ガイドは $0 で、メールアドレスだけ・カード不要（PDFのリンクが届きます。有料商品は最下部）。</p>
   <div class="deals">
     <a class="deal" href="/free/">
-      <div class="t">プレビューマップ · 22か所を無料公開</div>
-      <div class="m">エリアごとに1か所、韓国語名とNaverリンクつき。109ピンのKMLは有料パックにあります。</div>
+      <div class="t">プレビューマップ · 7か所を無料公開</div>
+      <div class="m">1日目ルート、韓国語名とNaverリンクつき。109ピンのKMLは有料パックにあります。</div>
       <div class="p">無料 · メール登録不要</div>
     </a>
     <a class="deal" data-ktb-placement="card" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" target="_blank" rel="noopener">
@@ -988,7 +991,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
     </a>
     <a class="deal" href="/hub/nearby/?lang=ja" rel="noopener">
       <div class="t">Korea Travel Bible Hub — 実地確認109地点・運賃・韓国語の表示カード</div>
-      <div class="m">入国チェック・交通費計算・エリアごとに1か所の無料プレビュー。毎日確認している全109地点と韓国語フレーズ集はパックで解放。登録もインストールも不要です。</div>
+      <div class="m">入国チェック・交通費計算・1日目ルートの無料プレビュー。毎日確認している全109地点と韓国語フレーズ集はパックで解放。登録もインストールも不要です。</div>
       <div class="p">無料 · このサイトで開けます</div>
     </a>
     <a class="deal" href="https://koreatravelbible.com/korea-japan/?lang=ja" rel="noopener">
@@ -1066,7 +1069,14 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
   </div>
 
 <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
-<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
+<!-- KTB pass mounts (2093/2094): empty while PASS_MODE='off' -->
+<section id="ktb-pass" class="ktb-pass-mounts">
+<div data-ktb-pass-banner></div>
+<div data-ktb-pass-picker></div>
+<div data-ktb-pass-trial></div>
+<div data-ktb-pass-spots></div>
+</section>
+<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code">
 <style>
 /* KTB-MAPPACK-NOTE (2026-12-04) — what the 109-pin file looks like once it is in your own map app */
 .ktb-mp-note{margin:12px 0 6px;padding:11px 12px;border:1px solid #e6d9c6;border-radius:12px;background:#fffdf9;
@@ -1088,23 +1098,23 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
 </style>
     <div class="ktb-mp-note" role="note">
     <div class="mprev" role="img" aria-label="109 pins in your own map app"><span class="g" aria-hidden="true"></span><span class="p " style="left:18%;top:30%"></span><span class="p " style="left:30%;top:52%"></span><span class="p b" style="left:44%;top:24%"></span><span class="p " style="left:52%;top:63%"></span><span class="p y" style="left:38%;top:74%"></span><span class="p " style="left:63%;top:34%"></span><span class="p " style="left:70%;top:55%"></span><span class="p " style="left:78%;top:26%"></span><span class="p b" style="left:84%;top:68%"></span><span class="p " style="left:60%;top:80%"></span><span class="p " style="left:26%;top:64%"></span><span class="p y" style="left:47%;top:44%"></span><span class="p " style="left:56%;top:18%"></span><span class="p " style="left:72%;top:78%"></span><span class="p " style="left:88%;top:44%"></span><span class="p " style="left:34%;top:40%"></span><span class="p " style="left:66%;top:66%"></span><span class="p " style="left:14%;top:72%"></span><span class="c" aria-hidden="true">109</span><span class="l" aria-hidden="true">Seoul 66 · Busan 20 · Jeju 23</span></div>
-      <p style="margin:0">スマホではこう見えます：KMLを入れると<b>109ピンが一度にご自分のGoogle／Appleマップに入り</b>、どれもNaver Mapで開きます（ソウル66・プサン20・チェジュ23）。先に試したい方は、無料の22か所からどうぞ。</p>
-      <a class="nfree" href="/free/">無料の22か所 ↗</a>
+      <p style="margin:0">スマホではこう見えます：KMLを入れると<b>109ピンが一度にご自分のGoogle／Appleマップに入り</b>、どれもNaver Mapで開きます（ソウル66・プサン20・チェジュ23）。先に試したい方は、無料の7か所からどうぞ。</p>
+      <a class="nfree" href="/free/">無料の7か所 ↗</a>
       <span class="nref">109か所すべて確認済み（109/109）— 107か所は2026-12-12に運営者ページで再確認、残り2か所は週1回 · 道案内にNaver Mapを使う訪韓外国人は56.2%（文化体育観光部・韓国観光公社 2024）· 価格は2026-12-04確認</span>
     </div>
 
-  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>サイト全体をまとめて解放するならこれ：</b>Complete Korea Local Kit <b>$10.40</b>（通常 <b>$12.99</b>）なら、このサイトの3つのロック——<b>近く</b>（109か所すべて）・<b>会話</b>（韓国語39フレーズ）・<b>順路</b>（72時間ルート）——が1回のダウンロードで開きます。</p>
-  <p class="ktb-ps-t"><b>有料ダウンロードは3つ、小さい順に：</b>25か所スターターマップ <b>$1.99</b>（明洞・弘大・聖水・漢南・6ページPDF＋KML、コード不要——無料はエリアごとに1か所、こちらは25か所をオフラインの一覧で）· マップパック <b>$4.00</b>（36か所を載せた20ページPDF・全109ピンのKML地図・フレーズカード13枚——無料の22か所に加えて残り87か所の店名・住所・地図リンク）· 55ページガイド＋同じマップパック <b>$10.40</b>。コード <b>KTBWEEK20</b> は対象の2つのリンクに含まれています（通常 $4.99 · $12.99）。税込・2026年12月13日 09:00（ソウル時間）まで。</p>
+  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>サイト全体をまとめて解放するならこれ：</b>Complete Korea Local Kit <b>$6.99</b>（通常 <b>$6.99</b>）なら、このサイトの3つのロック——<b>近く</b>（109か所すべて）・<b>会話</b>（韓国語39フレーズ）・<b>順路</b>（72時間ルート）——が1回のダウンロードで開きます。</p>
+  <p class="ktb-ps-t"><b>期間パス（小さい順）：</b>24時間 <b>$2.99</b> · 72時間 <b>$4.99</b> · 7日 <b>$6.99</b> · 無期限 <b>$19.99</b> — 全109か所・会話・順路、税込。時間は「使用開始」を押してから進み、7か所は無料のままです。</p>
   <div class="ktb-cmp" role="note" aria-label="お支払いの前に">
     <p class="ktb-cmp-k">値段ごとに何が付くか</p>
-    <p class="ktb-cmp-r">お支払い前に比較：6ページPDF＋KML・厳選25か所は<b>$1.99</b>、検証済み全109か所マップは<b>$4.99</b>（12/13 09:00 KSTまでコード KTBWEEK20 で<b>$4.00</b>）、55ページ完全ガイド＋109か所マップのセットは<b>$12.99</b>（コード適用で<b>$10.40</b>）です。</p>
+    
     <p class="ktb-cmp-k">登録も課金もなし</p>
     <p class="ktb-cmp-r">アカウント登録・定期課金なし、税込価格。購入後すぐにダウンロードでき、スマホですぐ開けます。</p>
     <p class="ktb-cmp-k">無料と有料の違い</p>
-    <p class="ktb-cmp-r">無料版で開けるのはお試し<b>22か所</b>のみ。アップグレードすると残りのロック中<b>87か所</b>（計109か所）と現地ルートが一気に解放されます。</p>
+    <p class="ktb-cmp-r">無料版で開けるのはお試し<b>7か所</b>のみ。アップグレードすると残りのロック中<b>102か所</b>（計109か所）と現地ルートが一気に解放されます。</p>
   </div>
   <p class="ktb-norefund">デジタルファイルのため、ダウンロード後の返金はできません。ファイル破損・二重決済は例外です（<a href="/terms.html#refund">返金規定</a>）。</p>
-  <p class="ktb-ps-a"><a data-ktb-placement="footer" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">スターターマップ25か所 — $1.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">マップパック — $4.00&nbsp;↗</a> · <a data-ktb-placement="footer" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored" class="rec">★ ガイド＋マップ — $10.40&nbsp;↗</a> · <a href="#trip-prep">旅の流れの中で見る&nbsp;↑</a></p>
+  <p class="ktb-ps-a"><a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">スターターマップ25か所 — $2.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" target="_blank" rel="noopener sponsored">72時間パス — $4.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" target="_blank" rel="noopener sponsored" class="rec">★ ガイド＋マップ — $6.99&nbsp;↗</a> · <a href="#trip-prep">旅の流れの中で見る&nbsp;↑</a></p>
   <p class="ktb-ps-f">決済は Creem。デジタル商品のためダウンロード後の返金はありません。1枚ガイドはメールのみ（無料・カード不要）、地図とツールは登録不要でそのまま使えます。</p>
 </section>
 
@@ -1178,6 +1188,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   if(location.hash) openHash();
 })();
 </script>
+<script src="/assets/ktb-pass-config.js?v=20261212a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261212a" defer></script>
 <script src="/assets/ktb-install.js?v=20261212a" defer></script>
 
@@ -1197,5 +1208,9 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   <p><b>広告と Cookie：</b>当サイトは無料で、Google AdSense の広告を掲載しています。Google と提携先は広告の配信・計測に Cookie を使用します。パーソナライズ広告は <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> または <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a> で無効にできます。詳しくは<a href="/privacy.html">プライバシーポリシー</a>。</p>
 </footer>
 <script src="/assets/ktb-chat.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-api.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-ui.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-spots.js?v=20261212a" defer></script>
+<script src="/assets/ktb-home-phases.js?v=20261212a" defer></script>
 </body>
 </html>

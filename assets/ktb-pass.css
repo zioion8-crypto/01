@@ -1,0 +1,82 @@
+/* KTB pass UI (2093 A-2/A-3 design tokens).
+   Background #FFFDF9, ink #1F1A17, muted #5C554D, primary #166B45,
+   pass/price accent #E86A4A, card #FFFFFF r16 border #EDE4D6.
+   Body 16px, secondary 14px, nothing under 14px in this file,
+   touch targets 44px+, primary button 52px, secondary 48px. */
+.ktb-pass{font-family:inherit;color:#1f1a17;font-size:16px;line-height:1.45}
+.ktb-pass *{box-sizing:border-box}
+.ktb-pass h2{font-size:24px;font-weight:800;line-height:1.25;margin:0 0 16px}
+.ktb-pass-tiers{display:grid;gap:8px;margin:0 0 16px}
+.ktb-pass-tier{display:flex;align-items:center;gap:8px;width:100%;min-height:64px;
+  padding:16px;background:#fff;border:1px solid #ede4d6;border-radius:16px;
+  font-size:16px;color:#1f1a17;text-align:left;cursor:pointer}
+.ktb-pass-tier[aria-checked="true"]{border-color:#166b45;box-shadow:inset 0 0 0 1px #166b45}
+.ktb-pass-tier .ktb-pt-time{font-weight:800;font-size:16px}
+.ktb-pass-tier .ktb-pt-desc{display:block;color:#5c554d;font-size:14px;font-weight:400}
+.ktb-pass-tier .ktb-pt-price{margin-left:auto;font-weight:800;color:#e86a4a;font-size:16px;white-space:nowrap}
+.ktb-pass-tier .ktb-pt-badge{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;
+  background:#166b45;color:#fff;font-size:14px;font-weight:700;vertical-align:middle}
+.ktb-pass-primary{display:block;width:100%;min-height:52px;padding:8px 16px;border:0;border-radius:16px;
+  background:#166b45;color:#fff;font-size:16px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none}
+.ktb-pass-primary[disabled]{background:#5c554d;cursor:default}
+.ktb-pass-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+  padding:8px 16px;border:1px solid #ede4d6;border-radius:16px;background:#fff;color:#1f1a17;
+  font-size:16px;font-weight:700;cursor:pointer;text-decoration:none}
+.ktb-pass-note{color:#5c554d;font-size:14px;margin:8px 0 0}
+/* Utilisation banner: one 44px line, remaining + KST end + extend only. */
+.ktb-pass-banner{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 16px;
+  background:#fff;border:1px solid #ede4d6;border-radius:16px;font-size:14px;color:#1f1a17}
+.ktb-pass-banner .ktb-pb-text{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ktb-pass-banner.is-expiring{border-color:#e86a4a;color:#e86a4a;font-weight:700}
+.ktb-pass-banner button,.ktb-pass-banner a{flex:none;min-height:44px;padding:4px 8px;border:0;background:none;
+  color:#166b45;font-size:14px;font-weight:700;cursor:pointer;text-decoration:none;
+  display:inline-flex;align-items:center}
+.ktb-pass-banner.is-expiring button,.ktb-pass-banner.is-expiring a{color:#e86a4a}
+/* Spanish is the longest copy: its banner may wrap to two lines, but the
+   extend action stays on the same line as the text block. */
+.ktb-pass-banner[lang="es"] .ktb-pb-text{white-space:normal}
+/* Locked card: area, category, distance and one line. Never a name,
+   an address or a map link — those are not in the DOM at all. */
+.ktb-pass-locked{background:#fff;border:1px solid #ede4d6;border-radius:16px;padding:16px}
+.ktb-pass-locked .ktb-pl-meta{color:#5c554d;font-size:14px;margin:0 0 8px}
+.ktb-pass-locked .ktb-pl-line{margin:0 0 16px;font-size:16px}
+/* Start modal */
+.ktb-pass-modal-back{position:fixed;inset:0;z-index:60;background:rgba(31,26,23,.45);
+  display:flex;align-items:flex-end;justify-content:center;padding:16px}
+.ktb-pass-modal{background:#fffdf9;border-radius:16px;padding:24px;width:100%;max-width:420px;color:#1f1a17}
+.ktb-pass-modal h2{font-size:24px;font-weight:800;margin:0 0 8px;line-height:1.25}
+.ktb-pass-modal p{margin:0 0 24px;font-size:16px;color:#5c554d}
+.ktb-pass-modal .ktb-pm-row{display:flex;gap:8px}
+.ktb-pass-modal .ktb-pm-row>*{flex:1}
+.ktb-pass-trial{display:flex;gap:8px;flex-wrap:wrap}
+.ktb-pass-trial input[type="email"]{flex:1;min-width:200px;min-height:52px;padding:8px 16px;
+  border:1px solid #ede4d6;border-radius:16px;font-size:16px;background:#fff;color:#1f1a17}
+.ktb-pass-trial button{flex:none;width:auto;padding-left:24px;padding-right:24px}
+@media(prefers-reduced-motion:reduce){.ktb-pass *{transition:none!important}}
+/* 2094 §4: 390px banner — text takes the full first line, actions sit
+   right-aligned on the second; remaining time is never ellipsised away.
+   One line returns at >=520px. */
+.ktb-pass-banner{flex-wrap:wrap;gap:4px 10px;padding:6px 16px}
+.ktb-pass-banner .ktb-pb-text{flex:1 1 100%;white-space:normal;overflow:visible;
+  text-overflow:clip;overflow-wrap:anywhere;line-height:1.35;font-size:14px}
+.ktb-pass-banner button,.ktb-pass-banner a{margin-left:auto;min-height:44px}
+.ktb-pass-banner button + a{margin-left:0}
+@media(min-width:520px){
+  .ktb-pass-banner{flex-wrap:nowrap}
+  .ktb-pass-banner .ktb-pb-text{flex:1 1 auto;white-space:nowrap;overflow:hidden;
+    text-overflow:ellipsis}
+  .ktb-pass-banner button,.ktb-pass-banner a{margin-left:0}
+}
+/* 2094 G11 trial status + G12 spots list */
+.ktb-pass-trial-status{color:#e86a4a;font-weight:700;font-size:16px;margin:8px 0 0}
+.ktb-ps-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.ktb-ps-chip{min-height:44px;padding:8px 16px;border:1px solid #ede4d6;border-radius:999px;
+  background:#fff;color:#1f1a17;font-size:14px;font-weight:700;cursor:pointer}
+.ktb-ps-chip[aria-pressed="true"]{background:#166b45;border-color:#166b45;color:#fff}
+.ktb-ps-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ktb-ps-item{background:#fff;border:1px solid #ede4d6;border-radius:16px;padding:16px}
+.ktb-ps-name{font-size:16px;font-weight:800;margin:0 0 4px}
+.ktb-ps-meta{color:#5c554d;font-size:14px;margin:0 0 4px;overflow-wrap:anywhere}
+.ktb-ps-links{display:flex;gap:16px;margin:8px 0 0}
+.ktb-ps-links a{color:#166b45;font-size:14px;font-weight:700;min-height:44px;
+  display:inline-flex;align-items:center}

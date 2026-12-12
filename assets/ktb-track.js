@@ -4,10 +4,10 @@
    Sends one event per click and gets out of the way: the click is read in the
    capture phase, nothing is cancelled, delayed or redirected.
 
-     starter_click    $1.99 starter map   (prod_Mb7RZtXxGHncjGZPhhvjf)
+     starter_click    $2.99 24-hour pass   (prod_Mb7RZtXxGHncjGZPhhvjf)
      free_pager_click the $0 one-page guide by email (prod_1ltGybaOzA2WB4Ci7QuL5y)
                       measured apart from the paid packs so the email list has its own number
-     paid_pack_click  $4.99 map pack, $12.99 guide+map, any other pack id
+     paid_pack_click  $4.99 72-hour pass, $6.99 guide+map, any other pack id
      ktb_standalone_open  the page was opened from the home screen (once per session)
 
      params: lang, page_path, placement, tool, product_id, value, currency
@@ -24,7 +24,7 @@
   if (window.__ktbTrack) return;
   window.__ktbTrack = true;
 
-  /* list price, and the price a KTBWEEK20 discount link shows at checkout */
+  /* list price, and the price a discount link shows at checkout */
   var P = {
     prod_Mb7RZtXxGHncjGZPhhvjf: { list: 1.99 },
     prod_ZWD2PZT3J2OKTTsO6ba7t: { list: 4.99, disc: 4.00 },

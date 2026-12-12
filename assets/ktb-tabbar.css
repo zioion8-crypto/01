@@ -25,6 +25,9 @@
 .ktb-tabbar a:active{background:#f7f0e4}
 @media(max-width:768px){
   .ktb-tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+  /* 2093 pass mode: four tabs, labels back up to the 14px floor */
+  .ktb-tabbar.ktb-tabbar-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .ktb-tabbar.ktb-tabbar-4 a{font-size:14px}
   body{padding-bottom:calc(82px + env(safe-area-inset-bottom))!important}
   /* the share toast used to sit 22px off the bottom floor; lift it above the bar */
   body .kts-toast{bottom:calc(96px + env(safe-area-inset-bottom))}

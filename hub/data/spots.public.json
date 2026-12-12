@@ -1,0 +1,1251 @@
+{
+ "meta": {
+  "title": "Korea Travel Bible Hub — public places (2093 split)",
+  "count": 109,
+  "freeCount": 7,
+  "lockedCount": 102,
+  "freeRule": "Seoul day-1 route, 7 places in full; the rest is metadata only until a pass unlocks it.",
+  "verifiedDate": "2026-12-12",
+  "verifiedCoverage": {
+   "checkedDate": "2026-12-12",
+   "checked": 107,
+   "total": 109,
+   "weekly": {
+    "count": 2,
+    "lastChecked": "2026-12-06",
+    "spots": [
+     23,
+     29
+    ],
+    "note": "Street-level anchors with no single operator: re-checked from public listings and recent visits. Both carry today's date because they were checked again on 2026-12-06 (10:35 KST)."
+   }
+  },
+  "updated": "2026-12-12"
+ },
+ "cats": {
+  "food": "Eat & Drink (Local Tables)",
+  "cafe": "Cafes & Aesthetic Spots",
+  "beauty": "Beauty, K-Beauty & Tax Refund",
+  "transit": "Transit, Lockers & Arrival",
+  "culture": "Palaces, Views & Culture",
+  "kpop": "K-Pop, Drama & Pop Culture",
+  "market": "Markets & Night Streets",
+  "indoor": "Rain-Proof Indoors"
+ },
+ "groups": {
+  "Seoul": {
+   "Bukchon & Samcheong": 6,
+   "Daehangno & Seongbuk": 2,
+   "Dongdaemun": 1,
+   "Euljiro": 8,
+   "Gangnam": 4,
+   "Hongdae & Mapo": 8,
+   "Incheon Airport": 1,
+   "Itaewon & Yongsan": 4,
+   "Jamsil": 1,
+   "Jongno & Gwanghwamun": 9,
+   "Myeongdong & Namdaemun": 4,
+   "Seongsu": 10,
+   "Seoul Station": 1,
+   "Yeouido": 7
+  },
+  "Busan": {
+   "Bumin": 1,
+   "Busan Station": 1,
+   "Gamcheon": 1,
+   "Gijang": 1,
+   "Haeundae & Suyeong": 4,
+   "Hwangryeong": 1,
+   "Nampo & Jung": 3,
+   "Seomyeon & Jeonpo": 3,
+   "Yeongdo": 5
+  },
+  "Jeju": {
+   "Aewol": 1,
+   "East Jeju": 8,
+   "Jeju City": 8,
+   "Seogwipo & Jungmun": 6
+  }
+ },
+ "groupsCn": {
+  "Seoul": {
+   "Bukchon & Samcheong": "北村・三清",
+   "Daehangno & Seongbuk": "大学路・城北",
+   "Dongdaemun": "东大门",
+   "Euljiro": "乙支路",
+   "Gangnam": "江南",
+   "Hongdae & Mapo": "弘大・麻浦",
+   "Incheon Airport": "仁川机场",
+   "Itaewon & Yongsan": "梨泰院・龙山",
+   "Jamsil": "蚕室",
+   "Jongno & Gwanghwamun": "钟路・光化门",
+   "Myeongdong & Namdaemun": "明洞・南大门",
+   "Seongsu": "圣水",
+   "Seoul Station": "首尔站",
+   "Yeouido": "汝矣岛"
+  },
+  "Busan": {
+   "Bumin": "富民",
+   "Busan Station": "釜山站",
+   "Gamcheon": "甘川",
+   "Gijang": "机张",
+   "Haeundae & Suyeong": "海云台・水营",
+   "Hwangryeong": "荒岭",
+   "Nampo & Jung": "南浦・中区",
+   "Seomyeon & Jeonpo": "西面・田浦",
+   "Yeongdo": "影岛"
+  },
+  "Jeju": {
+   "Aewol": "涯月",
+   "East Jeju": "济州东部",
+   "Jeju City": "济州市",
+   "Seogwipo & Jungmun": "西归浦・中文"
+  }
+ },
+ "groupsZh": {
+  "Seoul": {
+   "Bukchon & Samcheong": "北村・三清",
+   "Daehangno & Seongbuk": "大學路・城北",
+   "Dongdaemun": "東大門",
+   "Euljiro": "乙支路",
+   "Gangnam": "江南",
+   "Hongdae & Mapo": "弘大・麻浦",
+   "Incheon Airport": "仁川機場",
+   "Itaewon & Yongsan": "梨泰院・龍山",
+   "Jamsil": "蠶室",
+   "Jongno & Gwanghwamun": "鍾路・光化門",
+   "Myeongdong & Namdaemun": "明洞・南大門",
+   "Seongsu": "聖水",
+   "Seoul Station": "首爾站",
+   "Yeouido": "汝矣島"
+  },
+  "Busan": {
+   "Bumin": "富民",
+   "Busan Station": "釜山站",
+   "Gamcheon": "甘川",
+   "Gijang": "機張",
+   "Haeundae & Suyeong": "海雲臺・水營",
+   "Hwangryeong": "荒嶺",
+   "Nampo & Jung": "南浦・中區",
+   "Seomyeon & Jeonpo": "西面・田浦",
+   "Yeongdo": "影島"
+  },
+  "Jeju": {
+   "Aewol": "涯月",
+   "East Jeju": "濟州東部",
+   "Jeju City": "濟州市",
+   "Seogwipo & Jungmun": "西歸浦・中文"
+  }
+ },
+ "groupsJa": {
+  "Seoul": {
+   "Bukchon & Samcheong": "北村・三清",
+   "Daehangno & Seongbuk": "大学路・城北",
+   "Dongdaemun": "東大門",
+   "Euljiro": "乙支路（ウルジロ）",
+   "Gangnam": "江南",
+   "Hongdae & Mapo": "弘大・麻浦",
+   "Incheon Airport": "仁川空港",
+   "Itaewon & Yongsan": "梨泰院・龍山",
+   "Jamsil": "蚕室",
+   "Jongno & Gwanghwamun": "鍾路・光化門",
+   "Myeongdong & Namdaemun": "明洞・南大門",
+   "Seongsu": "聖水",
+   "Seoul Station": "ソウル駅",
+   "Yeouido": "汝矣島"
+  },
+  "Busan": {
+   "Bumin": "富民",
+   "Busan Station": "釜山駅",
+   "Gamcheon": "甘川",
+   "Gijang": "機張",
+   "Haeundae & Suyeong": "海雲台・水営",
+   "Hwangryeong": "荒嶺山",
+   "Nampo & Jung": "南浦・中区",
+   "Seomyeon & Jeonpo": "西面・田浦",
+   "Yeongdo": "影島"
+  },
+  "Jeju": {
+   "Aewol": "涯月",
+   "East Jeju": "済州東部",
+   "Jeju City": "済州市内",
+   "Seogwipo & Jungmun": "西帰浦・中文"
+  }
+ },
+ "free": [
+  {
+   "no": 4,
+   "city": "Seoul",
+   "area": "Myeongdong Main",
+   "grp": "Myeongdong & Namdaemun",
+   "cat": "food",
+   "en": "Myeongdong Kyoja (Handmade Kalguksu & Dumplings)",
+   "cn": "明洞饺子 本店（米其林必比登）",
+   "zh": "明洞餃子 本店（米其林必比登）",
+   "ja": "明洞餃子（ミョンドンギョジャ）本店",
+   "kr": "명동교자 본점 (미쉐린 빕구르망)",
+   "addr": "129 Toegye-ro, Jung District, Seoul, South Korea",
+   "lat": 37.561015,
+   "lng": 126.986083,
+   "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
+   "verified": "2026-12-12",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 中区 退溪路 129",
+   "addrZh": "首爾 中區 退溪路 129"
+  },
+  {
+   "no": 9,
+   "city": "Seoul",
+   "area": "Myeongdong",
+   "grp": "Myeongdong & Namdaemun",
+   "cat": "beauty",
+   "en": "Olive Young Myeongdong Town",
+   "cn": "Olive Young 明洞城 旗舰店",
+   "zh": "Olive Young 明洞城 旗艦店",
+   "ja": "オリーブヤング 明洞タウン店",
+   "kr": "올리브영 명동타운 플래그십",
+   "addr": "53 Myeongdong-gil, Jung District, Seoul, South Korea",
+   "lat": 37.563946,
+   "lng": 126.985162,
+   "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
+   "verified": "2026-12-12",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 中区 明洞街 53",
+   "addrZh": "首爾 中區 明洞街 53"
+  },
+  {
+   "no": 10,
+   "city": "Seoul",
+   "area": "Jung / Namdaemun",
+   "grp": "Myeongdong & Namdaemun",
+   "cat": "market",
+   "en": "Namdaemun Market",
+   "cn": "南大门市场",
+   "zh": "南大門市場",
+   "ja": "南大門市場",
+   "kr": "남대문시장",
+   "addr": "21 Namdaemunsijang 4-gil, Jung District, Seoul, South Korea",
+   "lat": 37.559277,
+   "lng": 126.977703,
+   "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
+   "verified": "2026-12-12",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 中区 南大门市场4街 21",
+   "addrZh": "首爾 中區 南大門市場4街 21"
+  },
+  {
+   "no": 15,
+   "city": "Seoul",
+   "area": "Hongdae",
+   "grp": "Hongdae & Mapo",
+   "cat": "culture",
+   "en": "Hongdae Walking Street & K-Pop Busking",
+   "cn": "弘大「想走的路」步行街 & 街头表演区",
+   "zh": "弘大「想走的路」步行街 & 街頭表演區",
+   "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
+   "kr": "홍대 걷고싶은거리 & 버스킹존",
+   "addr": "94 Wausan-ro, Mapo-gu, Seoul, South Korea",
+   "lat": 37.550756,
+   "lng": 126.92549,
+   "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
+   "verified": "2026-12-12",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 麻浦区 卧山路 94",
+   "addrZh": "首爾 麻浦區 臥山路 94"
+  },
+  {
+   "no": 16,
+   "city": "Seoul",
+   "area": "Namsan Mountain",
+   "grp": "Itaewon & Yongsan",
+   "cat": "culture",
+   "en": "N Seoul Tower (Namsan Cable Car & Locks)",
+   "cn": "N首尔塔 & 南山缆车 爱情锁",
+   "zh": "N首爾塔 & 南山纜車 愛情鎖",
+   "ja": "Nソウルタワー＆南山ケーブルカー",
+   "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
+   "addr": "105 Namsangongwon-gil, Yongsan District, Seoul, South Korea",
+   "lat": 37.551169,
+   "lng": 126.988227,
+   "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
+   "verified": "2026-12-12",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 龙山区 南山公园路 105",
+   "addrZh": "首爾 龍山區 南山公園路 105"
+  },
+  {
+   "no": 70,
+   "city": "Seoul",
+   "area": "Yeonnam",
+   "grp": "Hongdae & Mapo",
+   "cat": "culture",
+   "en": "Gyeongui Line Forest Park (Yeonnam)",
+   "cn": "京义线林荫道（延南洞）",
+   "zh": "京義線林蔭道（延南洞）",
+   "ja": "京義線（キョンウィソン）森の道",
+   "kr": "경의선숲길",
+   "addr": "80 Yeonnam-ro, 연남동 Mapo-gu, Seoul",
+   "lat": 37.566207,
+   "lng": 126.919236,
+   "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
+   "verified": "2026-12-12",
+   "night": true,
+   "rain": false,
+   "addrCn": "首尔 麻浦区 延南洞 延南洞路 80",
+   "addrZh": "首爾 麻浦區 延南洞 延南洞路 80"
+  },
+  {
+   "no": 74,
+   "city": "Seoul",
+   "area": "Mapo",
+   "grp": "Hongdae & Mapo",
+   "cat": "food",
+   "en": "Mapo Galmaegi (Skirt Meat on Charcoal)",
+   "cn": "麻浦烤肉（炭火裙边肉）",
+   "zh": "麻浦烤肉（炭火裙邊肉）",
+   "ja": "麻浦カルメギ（炭火のハラミ）",
+   "kr": "마포갈매기",
+   "addr": "48-21 Dohwa-gil, Mapo-gu, Seoul",
+   "lat": 37.541624,
+   "lng": 126.950885,
+   "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
+   "verified": "2026-12-12",
+   "night": true,
+   "rain": false,
+   "addrCn": "首尔 麻浦区 桃花街 48-21",
+   "addrZh": "首爾 麻浦區 桃花街 48-21"
+  }
+ ],
+ "locked": [
+  {
+   "no": 1,
+   "city": "Seoul",
+   "area": "Euljiro Hipjiro",
+   "grp": "Euljiro",
+   "cat": "food",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 2,
+   "city": "Seoul",
+   "area": "Jongno 5-ga",
+   "grp": "Jongno & Gwanghwamun",
+   "cat": "food",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 3,
+   "city": "Seoul",
+   "area": "Yeouido / Ttukseom",
+   "grp": "Yeouido",
+   "cat": "food",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 5,
+   "city": "Seoul",
+   "area": "Seongsu",
+   "grp": "Seongsu",
+   "cat": "cafe",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 6,
+   "city": "Seoul",
+   "area": "Jongno / Ikseon",
+   "grp": "Jongno & Gwanghwamun",
+   "cat": "cafe",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 7,
+   "city": "Seoul",
+   "area": "Seongdong / Seongsu",
+   "grp": "Seongsu",
+   "cat": "cafe",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 8,
+   "city": "Seoul",
+   "area": "Samseong Gangnam",
+   "grp": "Gangnam",
+   "cat": "cafe",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 11,
+   "city": "Seoul",
+   "area": "Seocho / Banpo",
+   "grp": "Gangnam",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 12,
+   "city": "Seoul",
+   "area": "Jongno / Bukchon",
+   "grp": "Bukchon & Samcheong",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 13,
+   "city": "Seoul",
+   "area": "Jung / Dongdaemun",
+   "grp": "Dongdaemun",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 14,
+   "city": "Seoul",
+   "area": "Jongno Bukchon",
+   "grp": "Bukchon & Samcheong",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 17,
+   "city": "Seoul",
+   "area": "Yeouido",
+   "grp": "Yeouido",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 18,
+   "city": "Seoul",
+   "area": "Daehangno / Naksan",
+   "grp": "Daehangno & Seongbuk",
+   "cat": "kpop",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 19,
+   "city": "Seoul",
+   "area": "Nonhyeon Gangnam",
+   "grp": "Gangnam",
+   "cat": "kpop",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 20,
+   "city": "Seoul",
+   "area": "Incheon / ICN T1",
+   "grp": "Incheon Airport",
+   "cat": "transit",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 21,
+   "city": "Seoul",
+   "area": "Jung / Seoul Station",
+   "grp": "Seoul Station",
+   "cat": "transit",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 22,
+   "city": "Busan",
+   "area": "Nampo Busan",
+   "grp": "Nampo & Jung",
+   "cat": "food",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 23,
+   "city": "Busan",
+   "area": "Seomyeon Busan",
+   "grp": "Seomyeon & Jeonpo",
+   "cat": "food",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 24,
+   "city": "Busan",
+   "area": "Yeongdo Busan",
+   "grp": "Yeongdo",
+   "cat": "cafe",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 25,
+   "city": "Busan",
+   "area": "Jung / Nampo",
+   "grp": "Nampo & Jung",
+   "cat": "market",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 26,
+   "city": "Busan",
+   "area": "Saha / Gamcheon",
+   "grp": "Gamcheon",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 27,
+   "city": "Busan",
+   "area": "Suyeong Busan",
+   "grp": "Haeundae & Suyeong",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 28,
+   "city": "Busan",
+   "area": "Haeundae Busan",
+   "grp": "Haeundae & Suyeong",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 29,
+   "city": "Jeju",
+   "area": "Jeju Island",
+   "grp": "Jeju City",
+   "cat": "food",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 30,
+   "city": "Jeju",
+   "area": "Aewol Jeju",
+   "grp": "Aewol",
+   "cat": "cafe",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 31,
+   "city": "Jeju",
+   "area": "Seogwipo / Andeok",
+   "grp": "Seogwipo & Jungmun",
+   "cat": "cafe",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 32,
+   "city": "Jeju",
+   "area": "Jungmun Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "cat": "beauty",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 33,
+   "city": "Jeju",
+   "area": "Jeju City",
+   "grp": "Jeju City",
+   "cat": "market",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 34,
+   "city": "Jeju",
+   "area": "Jeju City / Hallim",
+   "grp": "Jeju City",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 35,
+   "city": "Jeju",
+   "area": "Seogwipo Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 36,
+   "city": "Jeju",
+   "area": "Seogwipo / Seongsan",
+   "grp": "Seogwipo & Jungmun",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 37,
+   "city": "Seoul",
+   "area": "Euljiro",
+   "grp": "Euljiro",
+   "cat": "food",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 38,
+   "city": "Seoul",
+   "area": "Euljiro",
+   "grp": "Euljiro",
+   "cat": "food",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 39,
+   "city": "Seoul",
+   "area": "Euljiro",
+   "grp": "Euljiro",
+   "cat": "food",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 40,
+   "city": "Seoul",
+   "area": "Euljiro",
+   "grp": "Euljiro",
+   "cat": "cafe",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 41,
+   "city": "Seoul",
+   "area": "Euljiro",
+   "grp": "Euljiro",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 42,
+   "city": "Seoul",
+   "area": "Euljiro",
+   "grp": "Euljiro",
+   "cat": "market",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 43,
+   "city": "Seoul",
+   "area": "Euljiro",
+   "grp": "Euljiro",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 44,
+   "city": "Seoul",
+   "area": "Myeongdong",
+   "grp": "Myeongdong & Namdaemun",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 45,
+   "city": "Seoul",
+   "area": "Seongsu",
+   "grp": "Seongsu",
+   "cat": "cafe",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 46,
+   "city": "Seoul",
+   "area": "Seongsu",
+   "grp": "Seongsu",
+   "cat": "food",
+   "night": true,
+   "rain": true
+  },
+  {
+   "no": 47,
+   "city": "Seoul",
+   "area": "Seongsu",
+   "grp": "Seongsu",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 48,
+   "city": "Seoul",
+   "area": "Seongsu",
+   "grp": "Seongsu",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 49,
+   "city": "Seoul",
+   "area": "Seongsu",
+   "grp": "Seongsu",
+   "cat": "food",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 50,
+   "city": "Seoul",
+   "area": "Seongsu",
+   "grp": "Seongsu",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 51,
+   "city": "Seoul",
+   "area": "Seongsu",
+   "grp": "Seongsu",
+   "cat": "food",
+   "night": true,
+   "rain": true
+  },
+  {
+   "no": 52,
+   "city": "Seoul",
+   "area": "Seongsu",
+   "grp": "Seongsu",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 53,
+   "city": "Seoul",
+   "area": "Yeouido",
+   "grp": "Yeouido",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 54,
+   "city": "Seoul",
+   "area": "Yeouido",
+   "grp": "Yeouido",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 55,
+   "city": "Seoul",
+   "area": "Yeouido",
+   "grp": "Yeouido",
+   "cat": "indoor",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 56,
+   "city": "Seoul",
+   "area": "Bugaksan / Seongbuk",
+   "grp": "Daehangno & Seongbuk",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 57,
+   "city": "Seoul",
+   "area": "Yeouido",
+   "grp": "Yeouido",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 58,
+   "city": "Seoul",
+   "area": "Yeouido",
+   "grp": "Yeouido",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 59,
+   "city": "Seoul",
+   "area": "Gwanghwamun",
+   "grp": "Jongno & Gwanghwamun",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 60,
+   "city": "Seoul",
+   "area": "Gwanghwamun",
+   "grp": "Jongno & Gwanghwamun",
+   "cat": "indoor",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 61,
+   "city": "Seoul",
+   "area": "Gwanghwamun",
+   "grp": "Jongno & Gwanghwamun",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 62,
+   "city": "Seoul",
+   "area": "Seochon",
+   "grp": "Bukchon & Samcheong",
+   "cat": "market",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 63,
+   "city": "Seoul",
+   "area": "Seochon",
+   "grp": "Bukchon & Samcheong",
+   "cat": "cafe",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 64,
+   "city": "Seoul",
+   "area": "Gwanghwamun",
+   "grp": "Jongno & Gwanghwamun",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 65,
+   "city": "Seoul",
+   "area": "Gwanghwamun",
+   "grp": "Jongno & Gwanghwamun",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 66,
+   "city": "Seoul",
+   "area": "Yongsan",
+   "grp": "Itaewon & Yongsan",
+   "cat": "indoor",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 67,
+   "city": "Seoul",
+   "area": "Jongno",
+   "grp": "Jongno & Gwanghwamun",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 68,
+   "city": "Seoul",
+   "area": "Insadong",
+   "grp": "Jongno & Gwanghwamun",
+   "cat": "culture",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 69,
+   "city": "Seoul",
+   "area": "Bukchon",
+   "grp": "Bukchon & Samcheong",
+   "cat": "cafe",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 71,
+   "city": "Seoul",
+   "area": "Mangwon",
+   "grp": "Hongdae & Mapo",
+   "cat": "market",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 72,
+   "city": "Seoul",
+   "area": "Mangwon",
+   "grp": "Hongdae & Mapo",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 73,
+   "city": "Seoul",
+   "area": "Seogyo",
+   "grp": "Hongdae & Mapo",
+   "cat": "cafe",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 75,
+   "city": "Seoul",
+   "area": "World Cup",
+   "grp": "Hongdae & Mapo",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 76,
+   "city": "Seoul",
+   "area": "Sangsu",
+   "grp": "Hongdae & Mapo",
+   "cat": "cafe",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 77,
+   "city": "Seoul",
+   "area": "Itaewon",
+   "grp": "Itaewon & Yongsan",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 78,
+   "city": "Seoul",
+   "area": "Hannam",
+   "grp": "Itaewon & Yongsan",
+   "cat": "indoor",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 79,
+   "city": "Seoul",
+   "area": "Jamsil",
+   "grp": "Jamsil",
+   "cat": "indoor",
+   "night": true,
+   "rain": true
+  },
+  {
+   "no": 80,
+   "city": "Seoul",
+   "area": "Samseong",
+   "grp": "Gangnam",
+   "cat": "indoor",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 81,
+   "city": "Seoul",
+   "area": "Samcheong",
+   "grp": "Bukchon & Samcheong",
+   "cat": "indoor",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 82,
+   "city": "Busan",
+   "area": "Yeongdo",
+   "grp": "Yeongdo",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 83,
+   "city": "Busan",
+   "area": "Yeongdo",
+   "grp": "Yeongdo",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 84,
+   "city": "Busan",
+   "area": "Yeongdo",
+   "grp": "Yeongdo",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 85,
+   "city": "Busan",
+   "area": "Nampo",
+   "grp": "Nampo & Jung",
+   "cat": "food",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 86,
+   "city": "Busan",
+   "area": "Jeonpo",
+   "grp": "Seomyeon & Jeonpo",
+   "cat": "cafe",
+   "night": true,
+   "rain": true
+  },
+  {
+   "no": 87,
+   "city": "Busan",
+   "area": "Yeongdo",
+   "grp": "Yeongdo",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 88,
+   "city": "Busan",
+   "area": "Hwangryeong",
+   "grp": "Hwangryeong",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 89,
+   "city": "Busan",
+   "area": "Bumin",
+   "grp": "Bumin",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 90,
+   "city": "Busan",
+   "area": "Haeundae",
+   "grp": "Haeundae & Suyeong",
+   "cat": "market",
+   "night": true,
+   "rain": true
+  },
+  {
+   "no": 91,
+   "city": "Busan",
+   "area": "Haeundae",
+   "grp": "Haeundae & Suyeong",
+   "cat": "food",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 92,
+   "city": "Busan",
+   "area": "Busan Station",
+   "grp": "Busan Station",
+   "cat": "transit",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 93,
+   "city": "Busan",
+   "area": "Gijang",
+   "grp": "Gijang",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 94,
+   "city": "Busan",
+   "area": "Seomyeon",
+   "grp": "Seomyeon & Jeonpo",
+   "cat": "food",
+   "night": true,
+   "rain": true
+  },
+  {
+   "no": 95,
+   "city": "Jeju",
+   "area": "Hamdeok",
+   "grp": "East Jeju",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 96,
+   "city": "Jeju",
+   "area": "Gujwa",
+   "grp": "East Jeju",
+   "cat": "indoor",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 97,
+   "city": "Jeju",
+   "area": "Jeju City",
+   "grp": "Jeju City",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 98,
+   "city": "Jeju",
+   "area": "Gujwa",
+   "grp": "East Jeju",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 99,
+   "city": "Jeju",
+   "area": "Seogwipo",
+   "grp": "Seogwipo & Jungmun",
+   "cat": "market",
+   "night": true,
+   "rain": true
+  },
+  {
+   "no": 100,
+   "city": "Jeju",
+   "area": "Seogwipo",
+   "grp": "Seogwipo & Jungmun",
+   "cat": "culture",
+   "night": true,
+   "rain": false
+  },
+  {
+   "no": 101,
+   "city": "Jeju",
+   "area": "Jeju City",
+   "grp": "Jeju City",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 102,
+   "city": "Jeju",
+   "area": "Jeju City",
+   "grp": "Jeju City",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 103,
+   "city": "Jeju",
+   "area": "Jeju City",
+   "grp": "Jeju City",
+   "cat": "food",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 104,
+   "city": "Jeju",
+   "area": "Hamdeok",
+   "grp": "East Jeju",
+   "cat": "cafe",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 105,
+   "city": "Jeju",
+   "area": "Gujwa",
+   "grp": "East Jeju",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 106,
+   "city": "Jeju",
+   "area": "Jocheon",
+   "grp": "East Jeju",
+   "cat": "culture",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 107,
+   "city": "Jeju",
+   "area": "Jeju Airport",
+   "grp": "Jeju City",
+   "cat": "transit",
+   "night": false,
+   "rain": true
+  },
+  {
+   "no": 108,
+   "city": "Jeju",
+   "area": "Gujwa",
+   "grp": "East Jeju",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  },
+  {
+   "no": 109,
+   "city": "Jeju",
+   "area": "Pyoseon",
+   "grp": "East Jeju",
+   "cat": "culture",
+   "night": false,
+   "rain": false
+  }
+ ]
+}

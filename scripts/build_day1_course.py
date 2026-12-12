@@ -74,8 +74,8 @@ COPY = {
         "urlLabel": "Or copy this link:",
         "shareText": "My Seoul day-1 route, seven stops with hours and prices, free to read: {url}",
         "jump": "The shared link opens this route.",
-        "up": "The other 87 of the 109 places come with a pack: 25 spots for $1.99, or all 109 as a KML for $4.00.",
-        "upLink": "Compare the packs ↗",
+        "up": "The other 102 of the 109 places open with a pass: 24h $2.99 · 72h $4.99 · 7 days $6.99.",
+        "upLink": "See the passes ↗", "upHref": "/#ktb-pass",
         "foot": "Hours and prices were read off the operator's own page or the operator-run listing on {d}: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). The observatory's January–March 2027 closure is YTN's notice of 2026-12-03. A holiday can move a closing day — open the map link before you go.",
         "warn": "Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day, but it is closed for renovation from January to March 2027 — the tower's own notice, and the cable car and the lock terrace are not part of it.",
         "stops": {
@@ -138,8 +138,8 @@ COPY = {
         "urlLabel": "このリンクをコピーして送る：",
         "shareText": "ソウル1日目のルート（7か所・営業時間と料金つき、無料）— Korea Travel Bible {url}",
         "jump": "共有リンクはこのルートを開きます。",
-        "up": "残り87か所はパックで開きます：25か所 $1.99、全109か所のKML $4.00。",
-        "upLink": "パックを比べる ↗",
+        "up": "残り102か所はパスで開きます：24時間 $2.99・72時間 $4.99・7日間 $6.99。",
+        "upLink": "パスを比べる ↗", "upHref": "#mappack",
         "foot": "営業時間と料金は {d} に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。展望台の2027年1〜3月の休館は YTN の2026-12-03発表によります。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
         "warn": "南大門市場の店は日曜が休み、明洞餃子が休むのは旧正月と秋夕の当日だけ、Nソウルタワー展望台は年中無休です。ただし2027年1〜3月はリニューアル工事のため休館します（タワー運営者の発表。ケーブルカーと愛の鍵テラスは対象外）。",
         "stops": {
@@ -202,8 +202,8 @@ COPY = {
         "urlLabel": "複製這個連結傳送：",
         "shareText": "首爾第一天路線（7 處・含營業時間與價格，免費）— Korea Travel Bible {url}",
         "jump": "分享連結會直接打開這條路線。",
-        "up": "其餘 87 處在地圖包裡：25 處 $1.99，全部 109 處的 KML $4.00。",
-        "upLink": "比較方案 ↗",
+        "up": "其餘 102 處用通行證解鎖：24 小時 $2.99・72 小時 $4.99・7 天 $6.99。",
+        "upLink": "比較通行證 ↗", "upHref": "#mappack",
         "foot": "營業時間與價格於 {d} 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。觀景台 2027 年 1～3 月休館依 YTN 2026-12-03 公告。假日可能調整公休日，出發前請點開地圖連結確認。",
         "warn": "南大門市場的店週日休息；明洞餃子只在農曆新年與中秋當天休息；N首爾塔觀景台全年無休，但 2027 年 1～3 月因整修暫停開放（塔方公告；纜車與愛情鎖露台不在範圍內）。",
         "stops": {
@@ -266,8 +266,8 @@ COPY = {
         "urlLabel": "复制这个链接发送：",
         "shareText": "首尔第一天路线（7 处・含营业时间与价格，免费）— Korea Travel Bible {url}",
         "jump": "分享链接会直接打开这条路线。",
-        "up": "其余 87 处在地图包里：25 处 $1.99，全部 109 处的 KML $4.00。",
-        "upLink": "比较方案 ↗",
+        "up": "其余 102 处用通行证解锁：24 小时 $2.99・72 小时 $4.99・7 天 $6.99。",
+        "upLink": "比较通行证 ↗", "upHref": "#mappack",
         "foot": "营业时间与价格于 {d} 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。观景台 2027 年 1～3 月休馆依据 YTN 2026-12-03 公告。假日可能调整公休日，出发前请点开地图链接确认。",
         "warn": "南大门市场的店周日休息；明洞饺子只在春节与中秋当天休息；N首尔塔观景台全年无休，但 2027 年 1～3 月因整修暂停开放（塔方公告；缆车与爱情锁露台不受影响）。",
         "stops": {
@@ -330,8 +330,8 @@ COPY = {
         "urlLabel": "Copia este enlace y envíalo:",
         "shareText": "Mi ruta del día 1 en Seúl, siete paradas con horarios y precios, gratis en Korea Travel Bible: {url}",
         "jump": "El enlace compartido abre esta ruta.",
-        "up": "Los otros 87 de los 109 lugares van en los paquetes: 25 sitios por $1.99 o los 109 en un KML por $4.00.",
-        "upLink": "Comparar los paquetes ↗",
+        "up": "Los otros 102 de los 109 lugares se abren con un pase: 24 h $2.99 · 72 h $4.99 · 7 días $6.99.",
+        "upLink": "Comparar los pases ↗", "upHref": "#mappack",
         "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el {d}: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). El cierre del mirador de enero a marzo de 2027 procede del aviso de YTN del 2026-12-03. Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
         "warn": "Las tiendas de Namdaemun cierran los domingos; Myeongdong Kyoja solo cierra el día de Año Nuevo lunar y el de Chuseok; el mirador de N Seoul Tower abre todos los días, pero cierra por reforma de enero a marzo de 2027 (aviso de la propia torre; el teleférico y la terraza de los candados no entran en él).",
         "stops": {
@@ -488,7 +488,7 @@ def section_html(lang, base_url):
     A('  </ol>')
     share_block("bot")
     A('  <p class="d1-warn">⚠️ ' + esc(c["warn"]) + '</p>')
-    A('  <p class="d1-up">' + esc(c["up"]) + ' <a href="#mappack">' + esc(c["upLink"]) + '</a></p>')
+    A('  <p class="d1-up">' + esc(c["up"]) + ' <a href="' + esc(c["upHref"]) + '">' + esc(c["upLink"]) + '</a></p>')
     A('  <p class="d1-foot">' + esc(c["foot"].replace("{d}", VERIFIED)) + '</p>')
     A('</section>')
     A("<!-- KTB-DAY1:END -->")

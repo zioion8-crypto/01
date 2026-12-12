@@ -219,6 +219,8 @@ footer a{color:var(--brand)}
 <link rel="stylesheet" href="/assets/ktb-trip-prep.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-deepdive.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
 <!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
@@ -265,7 +267,7 @@ footer a{color:var(--brand)}
 /* KTB-ALERTS (2026-12-07) — one row, 36 px on a phone, above the hero.
    The line is static HTML: no script, no fetch (cn. is served without either).
    Tap opens the same three items in place; closed by default so the + Plus
-   $1.99 row stays on the first screen at 390x844. */
+   $2.99 row stays on the first screen at 390x844. */
 .ktb-alerts{max-width:760px;margin:6px auto 0;padding:0 14px;font-size:12px}
 /* reset: /cn/ and /es/ style their FAQ <details> with padding and margin */
 .ktb-alerts details{margin:0;padding:0;border:1px solid #ecd4c1;border-radius:10px;background:#fff7ee}
@@ -339,10 +341,11 @@ footer a{color:var(--brand)}
 </header>
 
 <p class="fs-lead">Start here · free previews + Plus</p>
+<div data-ktb-home-phases></div>
 <nav class="ktb-fs-tools" id="free-tools" aria-label="Free previews">
-  <a href="/hub/nearby/?lang=en"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>Find Nearby</b><small>22 free of 109 · day-1 route</small><span class="fs-go">Open →</span></a>
+  <a href="/hub/nearby/?lang=en"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>Find Nearby</b><small>7 free of 109 · day-1 route</small><span class="fs-go">Open →</span></a>
   <a href="/tools/subway-cost-calc/?lang=en"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>Get Around</b><small>AREX, cards and A→B fares</small><span class="fs-go">Open →</span></a>
-  <a href="/tools/order-card/?lang=en"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>Order &amp; Speak</b><small>6 free lines · big type</small><span class="fs-go">Open →</span></a>
+  <a href="/tools/order-card/?lang=en"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>Order &amp; Speak</b><small>3 free lines · big type</small><span class="fs-go">Open →</span></a>
   </nav>
 
 <style id="ktb-day1-row-css">
@@ -362,7 +365,7 @@ footer a{color:var(--brand)}
 /* KTB-PLUS-ROW (2026-12-04, /cn/ parity 2026-12-07) — the paid option as one quiet row
    under the free 1·2·3, so the numbers 1·2·3 stay the free tools. Nothing here blocks
    the page. The 2026-12-07 pass gives /en/ the /cn/ shape: the two rows stack full-width
-   on a phone (48px tap each) and the sentence says what the $1.99 actually saves. */
+   on a phone (48px tap each) and the sentence says what the $2.99 actually saves. */
 .ktb-plus{margin:10px 0 2px;padding:12px 14px;border:1px solid #e7d3c4;border-radius:14px;background:#fffdf9}
 .ktb-plus-h{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:11.6px;font-weight:800;color:#8a7a63}
 .ktb-plus-tag{font-size:11px;font-weight:900;letter-spacing:.06em;color:#fff;background:#a9512c;border-radius:999px;padding:3px 9px;white-space:nowrap}
@@ -388,9 +391,9 @@ footer a{color:var(--brand)}
   <p class="ktb-plus-h"><span class="ktb-plus-tag">+ Plus</span>Optional · no subscription</p>
   <p class="ktb-plus-b">Everything above stays free. These are the same places, already pinned and written down, for the days you would rather not search again.</p>
   <div class="ktb-plus-rows">
-    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">Start with 25 spots — $1.99<span>Myeongdong · Hongdae · Seongsu · Hannam · 6-page PDF + KML · no code</span></a>
-    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">All 109 spots — $4.00<span>20-page PDF on 36 spots · all 109 pins as KML · 13 phrase cards · was $4.99, code in the link · tax included</span></a>
-    <a class="rec" data-ktb-placement="hero" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">★ All three unlocks — $10.40<span>55-page guide + the map pack: 109 spots, 39 phrases, the 72-hour route · was $12.99, code KTBWEEK20 · tax included</span></a>
+    <a data-ktb-placement="hero" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">Start with 25 spots — $2.99<span>All 109 places · 24 hours</span></a>
+    <a data-ktb-placement="hero" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" target="_blank" rel="noopener sponsored">All 109 spots — $4.99<span>20-page PDF on 36 spots · all 109 pins as KML · 13 phrase cards · was $4.99, code in the link · tax included</span></a>
+    <a class="rec" data-ktb-placement="hero" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" target="_blank" rel="noopener sponsored">★ All three unlocks — $6.99<span>7-day pass + the 72-hour pass: 109 spots, 39 phrases, the 72-hour route · was $6.99, code · tax included</span></a>
   </div>
 </section>
 
@@ -399,7 +402,7 @@ footer a{color:var(--brand)}
     <p class="ktb-eyebrow">FREE ONE-PAGE GUIDE · $0 · NO CARD</p>
     <a class="ktb-free-button" data-ktb-placement="hero" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" target="_blank" rel="noopener">Get the free one-page guide (PDF) — $0</a>
     <p class="ktb-pending">Opens the Creem checkout: your email, no card, no charge. The PDF link arrives at that address. English · 日本語 · 繁體中文 · Español.</p>
-    <p class="ktb-free-more"><a href="/free/">Also free: the preview map — 22 places open free</a></p>
+    <p class="ktb-free-more"><a href="/free/">Also free: the preview map — 7 places open free</a></p>
   </section>
   
 <!-- KTB-TRIP-MONEY:START -->
@@ -480,16 +483,16 @@ footer a{color:var(--brand)}
       <ul class="ktb-jn-cards">
         <li class="ktb-jn-card wide">
           <p class="ktb-jn-ct">109 checked places: eat, walk, and stop guessing</p>
-          <p class="ktb-jn-cs">Tonight's dinner only? The free map tool below opens one checked place per area (22 of the 109, the day-1 route included) by food, cafés, markets and area — no sign-up. The paid pack takes all 109 pins into the map app you already use.</p>
+          <p class="ktb-jn-cs">Tonight's dinner only? The free map tool below opens one checked place per area (7 of the 109, the day-1 route included) by food, cafés, markets and area — no sign-up. The paid pack takes all 109 pins into the map app you already use.</p>
           <div class="ktb-jn-btns">
-            <a class="ktb-jn-b" href="/hub/nearby/?lang=en"><b class="ktb-jn-l">22 free places — one per area + the day-1 route&nbsp;↗</b><span class="ktb-jn-v">109 in the packs · checked 2026-12-12</span></a>
+            <a class="ktb-jn-b" href="/hub/nearby/?lang=en"><b class="ktb-jn-l">7 free places — the day-1 route&nbsp;↗</b><span class="ktb-jn-v">109 in the packs · checked 2026-12-12</span></a>
             <a class="ktb-jn-b free" data-ktb-placement="card" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" target="_blank" rel="noopener"><b class="ktb-jn-l">The 1-page cheat sheet, free&nbsp;↗</b><span class="ktb-jn-v">transit · entry · tax refund · payment · $0, email only, no card</span></a>
           </div>
           <div class="ktb-jn-paidblk">
             <p class="ktb-jn-paidhd">Paid downloads · real pages from the PDFs, not mockups</p>
             <div class="ktb-jn-shots">
-              <figure><img src="/hub/img/prev-map.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 109-pin map pack"><figcaption>Map pack · page 3 · Seoul 66 / Busan 20 / Jeju 23</figcaption></figure>
-              <figure><img src="/hub/img/prev-guide.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 55-page Seoul guide"><figcaption>55-page guide · page 23, as sold</figcaption></figure>
+              <figure><img src="/hub/img/prev-map.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 72-hour pass — all 109 places"><figcaption>Map pack · page 3 · Seoul 66 / Busan 20 / Jeju 23</figcaption></figure>
+              <figure><img src="/hub/img/prev-guide.jpg" width="640" height="800" loading="lazy" decoding="async" alt="A real page from the 55-page Seoul guide"><figcaption>7-day pass · page 23, as sold</figcaption></figure>
             </div>
 <style>
 /* KTB-MAPPACK-NOTE (2026-12-04) — what the 109-pin file looks like once it is in your own map app */
@@ -511,24 +514,24 @@ footer a{color:var(--brand)}
   border:1px solid #e6d9c6;border-radius:999px;padding:2px 8px;line-height:1.5}
 </style>
     <div class="ktb-mp-note" role="note">
-      <p style="margin:0">On your phone it lands like this: adding the KML drops <b>all 109 pins into your own Google or Apple Maps at once</b> — Seoul 66 · Busan 20 · Jeju 23 — and each one opens Naver Map. If you would rather try it first, the 22 free places are right here.</p>
-      <a class="nfree" href="/free/">The 22 free places ↗</a>
+      <p style="margin:0">On your phone it lands like this: adding the KML drops <b>all 109 pins into your own Google or Apple Maps at once</b> — Seoul 66 · Busan 20 · Jeju 23 — and each one opens Naver Map. If you would rather try it first, the 7 free places are right here.</p>
+      <a class="nfree" href="/free/">The 7 free places ↗</a>
       <span class="nref">109 of 109 pins verified — 107 re-checked on 2026-12-12 against the operator's own page, the 2 street-level anchors weekly · Naver Map is what 56.2% of foreign visitors use for directions (MCST · Korea Tourism Organization, 2024) · prices checked 2026-12-04</span>
     </div>
             <div class="ktb-cmp" role="note" aria-label="Before you pay">
               <p class="ktb-cmp-k">What each price buys</p>
-              <p class="ktb-cmp-r">Compare before you pay: <b>$1.99</b> gives you <b>25 core spots</b> (6-page PDF + KML), <b>$4.99</b> (<b>$4.00</b> with code KTBWEEK20 until 13 Dec 09:00 KST) unlocks all <b>109 verified spots</b>, and <b>$12.99</b> (<b>$10.40</b> with code) adds the full <b>55-page survival guide</b> plus the 109-spot map.</p>
+              
               <p class="ktb-cmp-k">What you are not signing up for</p>
               <p class="ktb-cmp-r">No account, no subscription, tax included — instant download that opens right on your phone.</p>
               <p class="ktb-cmp-k">Free preview vs paid</p>
-              <p class="ktb-cmp-r">Your free preview covers <b>22 starter spots</b>; upgrading unlocks the remaining <b>87 locked spots</b> (109 total) with exact pins, hours, and local backup routes.</p>
+              <p class="ktb-cmp-r">Your free preview covers <b>7 starter spots</b>; a pass unlocks the remaining <b>102 locked spots</b> (109 total) with exact pins, hours, and local backup routes.</p>
             </div>
             <div class="ktb-jn-btns">
               <p class="ktb-norefund">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.</p>
-              <a data-ktb-placement="card" class="ktb-jn-b map" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>109 pins + offline KML for your map app<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$4.00 · code KTBWEEK20 in the link · Creem</span></a>
-              <a data-ktb-placement="card" class="ktb-jn-b map2" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid rec">★ Recommended</span>55-page route + that map, one download<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$10.40 · code KTBWEEK20 in the link · Creem</span></a>
-              <a data-ktb-placement="card" class="ktb-jn-b dual" href="https://www.creem.io/product/prod_7c1BYTueW3C6459n4Tb92v" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>Visiting both Korea and Japan? Get the Korea + Japan Dual-Trip Pack for $14.99<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">A 35-page all-in-one PDF built for 10–14 day trips across both countries · Creem</span></a>
-              <a data-ktb-placement="card" class="ktb-jn-b map" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>Start small: 25 spots — Myeongdong · Hongdae · Seongsu · Hannam<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$1.99 · 6-page PDF + KML · no code needed · Creem</span></a>
+              <a data-ktb-placement="card" class="ktb-jn-b map" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>109 pins + offline KML for your map app<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$4.99 · code in the link · Creem</span></a>
+              <a data-ktb-placement="card" class="ktb-jn-b map2" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid rec">★ Recommended</span>55-page route + that map, one download<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$6.99 · code in the link · Creem</span></a>
+              <a data-ktb-placement="card" class="ktb-jn-b dual" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_7c1BYTueW3C6459n4Tb92v" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>Visiting both Korea and Japan? Get the Korea + Japan Dual-Trip Pack for $19.99<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">A 35-page all-in-one PDF built for 10–14 day trips across both countries · Creem</span></a>
+              <a data-ktb-placement="card" class="ktb-jn-b map" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>Start small: 25 spots — Myeongdong · Hongdae · Seongsu · Hannam<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$2.99 · 6-page PDF + KML · no code needed · Creem</span></a>
             </div>
             <ul class="ktb-jn-toc">
             <li><b>72-hour plan</b> — the first three days, decided</li>
@@ -537,7 +540,7 @@ footer a{color:var(--brand)}
             </ul>
             <p class="ktb-jn-pay"><b>Paying:</b> card · Apple Pay · Google Pay · Alipay (Creem)<br>About ₩5,300 / ¥640 / NT$130 · charged in USD, tax included<br>Download link by email right after payment — no account</p>
           </div>
-          <p class="ktb-jn-fine">Those two prices already have the code applied: KTBWEEK20 is in the link, tax included, until Sun 13 Dec 2026, 09:00 KST. Digital download through Creem, no refund after download; without the code, $4.99 / $12.99.</p>
+          <p class="ktb-jn-fine">Those two prices already have the code applied: is in the link, tax included, until Sun. Digital download through Creem, no refund after download; without the code, $4.99 / $6.99.</p>
         </li>
         <li class="ktb-jn-card">
           <p class="ktb-jn-ct">Order and queue without speaking Korean</p>
@@ -585,7 +588,7 @@ footer a{color:var(--brand)}
     <li><a href="/tools/seoul-transit-map/?lang=en"><span class="ktb-dd-niche">Transit</span><span class="ktb-dd-name">Seoul transit map for tourists</span><span class="ktb-dd-desc">AREX, subway lines 2·3·4·5·6, the airport and night buses, on one map with fares.</span><span class="ktb-dd-tag">Free map&nbsp;↗</span></a></li>
     <li><a href="/tools/subway-cost-calc/?lang=en"><span class="ktb-dd-niche">Fares</span><span class="ktb-dd-name">Airport → your hotel, and what your days cost</span><span class="ktb-dd-desc">AREX express or all-stop to your station, plus the T-money total for the days you are here.</span><span class="ktb-dd-tag">Free calculator&nbsp;↗</span></a></li>
     <li><a href="/tools/order-card/?lang=en"><span class="ktb-dd-niche">Ordering</span><span class="ktb-dd-name">Korean order &amp; allergy card</span><span class="ktb-dd-desc">Pick the dish, turn the screen around; the Korean line is already checked.</span><span class="ktb-dd-tag">Free, no login&nbsp;↗</span></a></li>
-    <li><a href="/free/"><span class="ktb-dd-niche">Places</span><span class="ktb-dd-name">Free preview map</span><span class="ktb-dd-desc">The day-1 route and one place per area, 22 in all, free to open — the other 87 pins come with the map pack.</span><span class="ktb-dd-tag">Free preview&nbsp;↗</span></a></li>
+    <li><a href="/free/"><span class="ktb-dd-niche">Places</span><span class="ktb-dd-name">Free preview map</span><span class="ktb-dd-desc">The day-1 route, 7 in all, free to open — the other 102 pins come with the pass.</span><span class="ktb-dd-tag">Free preview&nbsp;↗</span></a></li>
     <li><a href="/cn/ktx-korail-booking-2026/"><span class="ktb-dd-niche">Rail</span><span class="ktb-dd-name">Seoul ↔ Busan by KTX</span><span class="ktb-dd-desc">Times, seats and e-tickets for the 2h 40m run, booked on Trip.com. The walk-through is in Simplified Chinese; the fare table and dates read the same.</span><span class="ktb-dd-tag">Simplified Chinese guide&nbsp;↗</span></a></li>
   </ul>
 </section>
@@ -936,7 +939,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   <p class="lead">The preview map needs no account. The one-page PDF is $0 as well — its checkout asks only for your email, no card — and the four language editions arrive together.</p>
   <div class="deals">
     <a class="deal" href="/free/">
-      <div class="t">Preview map · 22 places free, day-1 route included</div>
+      <div class="t">Preview map · 7 places free, day-1 route included</div>
       <div class="m">One checked place per area with the Korean name and a one-tap Naver link. The 109-pin KML for your own map app is in the paid pack.</div>
       <div class="p">free preview map · no email, no sign-up</div>
     </a>
@@ -947,7 +950,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
     </a>
 
     <a class="deal" href="/hub/nearby/?lang=en" rel="noopener">
-      <div class="t">Korea Travel Bible Hub — 22 free places, 109 in the packs, fares, Korean lines</div>
+      <div class="t">Korea Travel Bible Hub — 7 free places, 109 in the packs, fares, Korean lines</div>
       <div class="m">One checked place per area free, the airport leg and what your days cost, and six Korean lines in large type to show staff. No sign-up, no install; the previews stay free.</div>
       <div class="p">free · opens on this site</div>
     </a>
@@ -966,11 +969,18 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
 </section>
 
   <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
-<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
-  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>Recommended if you want the whole site unlocked:</b> the Complete Korea Local Kit at <b>$10.40</b> (list <b>$12.99</b>) opens all three locks here in one download — <b>nearby</b> (all 109 places), <b>speak</b> (the 39 Korean lines) and <b>around</b> (the 72-hour route).</p>
-  <p class="ktb-ps-t"><b>The paid downloads, smallest first:</b> the 25-spot starter map <b>$1.99</b> (Myeongdong · Hongdae · Seongsu · Hannam · 6-page PDF + KML, no code needed — the free layer gives one place per area, this is all 25 as an offline list) · the 109-pin map pack <b>$4.00</b> (adds the other 87 to the 22 free ones: name, address and map links) · the 55-page guide with that map <b>$10.40</b> · and, if the trip adds Japan, the Korea+Japan Dual-Trip Pack <b>$14.99</b> (35 pages, 10–14 days, both countries). Code <b>KTBWEEK20</b> is already in the two links that take it (list $4.99 · $12.99), tax included, until Sun 13 Dec 2026, 09:00 KST.</p>
+<!-- KTB pass mounts (2093/2094): empty while PASS_MODE='off' -->
+<section id="ktb-pass" class="ktb-pass-mounts">
+<div data-ktb-pass-banner></div>
+<div data-ktb-pass-picker></div>
+<div data-ktb-pass-trial></div>
+<div data-ktb-pass-spots></div>
+</section>
+<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code">
+  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>Recommended if you want the whole site unlocked:</b> the Complete Korea Local Kit at <b>$6.99</b> (list <b>$6.99</b>) opens all three locks here in one download — <b>nearby</b> (all 109 places), <b>speak</b> (the 39 Korean lines) and <b>around</b> (the 72-hour route).</p>
+  <p class="ktb-ps-t"><b>Time passes, smallest first:</b> 24h <b>$2.99</b> · 72h <b>$4.99</b> · 7 days <b>$6.99</b> · lifetime <b>$19.99</b> — all 109 places, phrases and routes, tax included. The clock starts when you tap “Start using”, and 7 places stay free.</p>
   <p class="ktb-norefund">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.</p>
-  <p class="ktb-ps-a"><a data-ktb-placement="footer" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">Starter map, 25 spots — $1.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">Map pack — $4.00&nbsp;↗</a> · <a data-ktb-placement="footer" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored" class="rec">★ Guide + map — $10.40&nbsp;↗</a> · <a data-ktb-placement="footer" href="https://www.creem.io/product/prod_7c1BYTueW3C6459n4Tb92v" target="_blank" rel="noopener sponsored">Korea + Japan pack — $14.99&nbsp;↗</a> · <a href="#trip-prep">See both in the trip plan&nbsp;↑</a></p>
+  <p class="ktb-ps-a"><a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">Starter map, 25 spots — $2.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" target="_blank" rel="noopener sponsored">Map pack — $4.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" target="_blank" rel="noopener sponsored" class="rec">★ Guide + map — $6.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_7c1BYTueW3C6459n4Tb92v" target="_blank" rel="noopener sponsored">Korea + Japan pack — $19.99&nbsp;↗</a> · <a href="#trip-prep">See both in the trip plan&nbsp;↑</a></p>
   <p class="ktb-ps-f">Creem runs the checkout; digital download, no refund after download. The free preview map and the free tools above need no code, email or account; the $0 one-page PDF asks only for your email — no card.</p>
 </section>
 
@@ -1037,6 +1047,7 @@ var g=document.querySelector('.install');if(g&&window.gtag){g.addEventListener('
 <script>/* KTB service worker: installable app + never a stale cache (see /sw.js) */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
 </script>
+<script src="/assets/ktb-pass-config.js?v=20261212a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261212a" defer></script>
 <script src="/assets/ktb-install.js?v=20261212a" defer></script>
 
@@ -1056,5 +1067,9 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-chat.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-api.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-ui.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-spots.js?v=20261212a" defer></script>
+<script src="/assets/ktb-home-phases.js?v=20261212a" defer></script>
 </body>
 </html>

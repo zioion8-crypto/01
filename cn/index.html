@@ -243,6 +243,8 @@ footer a{color:#4d6b64}
 <link rel="stylesheet" href="/assets/ktb-trip-prep.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-deepdive.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212a">
+<link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
 <!-- KTB-ADSENSE — deliberately absent on /cn/ (2026-12-04). The Chinese edition is
@@ -342,7 +344,7 @@ footer a{color:#4d6b64}
 /* KTB-ALERTS (2026-12-07) — one row, 36 px on a phone, above the hero.
    The line is static HTML: no script, no fetch (cn. is served without either).
    Tap opens the same three items in place; closed by default so the + Plus
-   $1.99 row stays on the first screen at 390x844. */
+   $2.99 row stays on the first screen at 390x844. */
 .ktb-alerts{max-width:760px;margin:6px auto 0;padding:0 14px;font-size:12px}
 /* reset: /cn/ and /es/ style their FAQ <details> with padding and margin */
 .ktb-alerts details{margin:0;padding:0;border:1px solid #ecd4c1;border-radius:10px;background:#fff7ee}
@@ -417,8 +419,9 @@ footer a{color:#4d6b64}
 </header>
 
   <p class="fs-lead">从这里开始 · 免费预览 · 免注册</p>
+<div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="免费预览">
-    <a href="/hub/nearby/cn/"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>附近 109 处</b><small>免费 22 处・已核对 109 处</small><span class="fs-go">打开 →</span></a>
+    <a href="/hub/nearby/cn/"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>附近 109 处</b><small>免费 7 处・已核对 109 处</small><span class="fs-go">打开 →</span></a>
     <a href="/hub/around/?lang=cn"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>怎么去</b><small>AREX 免费・票价与 A→B</small><span class="fs-go">打开 →</span></a>
     <a href="/tools/order-card/?lang=cn"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>出示韩语卡</b><small>免费 6 句・大字</small><span class="fs-go">打开 →</span></a>
   </nav>
@@ -462,9 +465,9 @@ footer a{color:#4d6b64}
   <p class="ktb-plus-h"><span class="ktb-plus-tag">+ Plus</span>选填 · 不用订阅</p>
   <p class="ktb-plus-b">上面三款工具照旧免费。这里是同一批地点的整理版，给不想每次重搜的人。</p>
   <div class="ktb-plus-rows">
-    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">先从 25 处开始 — $1.99<span>明洞・弘大・圣水・汉南 · 6 页 PDF＋KML · 免折扣码</span></a>
-    <a data-ktb-placement="hero" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">109 处全部 — $4.00<span>36 处详解的 20 页 PDF・109 处 KML・13 张句型卡 · 原价 $4.99，折扣码已含 · 含税（PDF 内页英文）</span></a>
-    <a class="rec" data-ktb-placement="hero" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">★ 附近＋会话＋行程一起 — $10.40<span>55 页指南＋地图包：109 处・39 句・72 小时路线 · 原价 $12.99，折扣码 KTBWEEK20 · 含税（PDF 内页英文）</span></a>
+    <a data-ktb-placement="hero" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">先从 25 处开始 — $2.99<span>明洞・弘大・圣水・汉南 · 6 页 PDF＋KML · 免折扣码</span></a>
+    <a data-ktb-placement="hero" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" target="_blank" rel="noopener sponsored">109 处全部 — $4.99<span>36 处详解的 20 页 PDF・109 处 KML・13 张句型卡 · 原价 $4.99，折扣码已含 · 含税（PDF 内页英文）</span></a>
+    <a class="rec" data-ktb-placement="hero" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" target="_blank" rel="noopener sponsored">★ 附近＋会话＋行程一起 — $6.99<span>7 日通行证＋72 小时通行证：109 处・39 句・72 小时路线 · 原价 $6.99，折扣码 · 含税（PDF 内页英文）</span></a>
   </div>
 </section>
 
@@ -478,7 +481,7 @@ footer a{color:#4d6b64}
       </a>
       <a class="kfr" href="/free/">
         <span class="kfr-ic" aria-hidden="true">🗺️</span>
-        <span class="kfr-tx"><b>免费预览地图（22 处・页面为英文）</b><small>第一天路线＋每个区域 1 处・附韩文名和 Naver 链接</small></span>
+        <span class="kfr-tx"><b>免费预览地图（7 处・页面为英文）</b><small>第一天路线＋第一天路线・附韩文名和 Naver 链接</small></span>
         <span class="kfr-go" aria-hidden="true">→</span>
       </a>
     </section>
@@ -588,13 +591,13 @@ footer a{color:#4d6b64}
       <ul class="ktb-jn-cards">
         <li class="ktb-jn-card wide">
           <p class="ktb-jn-ct">109 处实地核对地点：吃、走、不用猜</p>
-          <p class="ktb-jn-cs">只想知道今晚吃什么，用下面的免费地图工具，把每个区域 1 处（加上第一天路线，109 处中的 22 处）按餐饮、咖啡、市场、区域筛选（免注册）。付费地图包是给想把 109 个点全部放进自己地图 App 的人。</p>
+          <p class="ktb-jn-cs">只想知道今晚吃什么，用下面的免费地图工具，把第一天路线（加上第一天路线，109 处中的 7 处）按餐饮、咖啡、市场、区域筛选（免注册）。付费72 小时通行证是给想把 109 个点全部放进自己地图 App 的人。</p>
           <div class="ktb-jn-btns">
-            <a class="ktb-jn-b" href="/hub/nearby/cn/"><b class="ktb-jn-l">现在看免费的 22 处&nbsp;↗</b><span class="ktb-jn-v">第一天路线＋每个区域 1 处 · 2026-12-12 核对</span></a>
+            <a class="ktb-jn-b" href="/hub/nearby/cn/"><b class="ktb-jn-l">现在看免费的 7 处&nbsp;↗</b><span class="ktb-jn-v">第一天路线＋第一天路线 · 2026-12-12 核对</span></a>
             <a class="ktb-jn-b free" href="/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf" target="_blank" rel="noopener"><b class="ktb-jn-l">一页速查表，免费&nbsp;↗</b><span class="ktb-jn-v">交通・入境・退税・付款 · PDF</span></a>
           </div>
-          <p class="ktb-jn-more"><b>付费下载共有三个，都可以不买：</b>25 处精选入门地图 <b>$1.99</b>（明洞・弘大・圣水・汉南・6 页 PDF＋KML，免折扣码）· 109 处地图包 <b>$4.00</b> · 含同一份地图的 55 页指南 <b>$10.40</b> — <a href="#paid-packs">真实页面与结账方式</a>。</p>
-          <p class="ktb-jn-fine">②③ 的价格都已带折扣码：KTBWEEK20 已含在链接里、含税，至 2026-12-13（周日）09:00 KST 截止（① 入门包 $1.99 不用折扣码）。Creem 数字商品，下载后不退；文件损坏或重复扣款，7 天内补档或退款。不带折扣码为 $4.99 / $12.99。</p>
+          <p class="ktb-jn-more"><b>付费下载共有三个，都可以不买：</b>25 处精选入门地图 <b>$2.99</b>（明洞・弘大・圣水・汉南・6 页 PDF＋KML，免折扣码）· 72 小时通行证（全部 109 处） <b>$4.99</b> · 含同一份地图的 7 日通行证 <b>$6.99</b> — <a href="#paid-packs">真实页面与结账方式</a>。</p>
+          <p class="ktb-jn-fine">②③ 的价格都已带折扣码： 已含在链接里、含税， 截止（① 入门包 $2.99 不用折扣码）。Creem 数字商品，下载后不退；文件损坏或重复扣款，7 天内补档或退款。不带折扣码为 $4.99 / $6.99。</p>
         </li>
         <li class="ktb-jn-card">
           <p class="ktb-jn-ct">不会韩语也能点餐、排队</p>
@@ -737,8 +740,8 @@ footer a{color:#4d6b64}
 
 <section id="free-map">
   <h2><span class="n">＋</span>韩国地图用哪个？Naver 地图怎么设中文？</h2>
-  <p class="lead">Google 地图在韩国没有步行／驾车路线（到 2026 年 11 月为止）。用 <b>Naver 地图</b>：设置里改成简体中文，然后搜<b>韩文店名</b>——用中文或英文会找到别家分店。下面先看 <b>22 处免费</b>（第一天路线＋每个区域 1 处），全部 109 处的 KML 在付费地图包里，导入后可离线看。</p>
-  <a class="tcard" href="/free/"><b>免费预览地图（每个区域 1 处・共 22 处免费）</b><span>不用邮箱、不用注册，中国大陆可直接打开。每处带韩文名与 Naver、谷歌地图链接；加上第一天路线共 22 处免费，其余 87 处在付费地图包里，可离线使用＋KML。</span></a>
+  <p class="lead">Google 地图在韩国没有步行／驾车路线（到 2026 年 11 月为止）。用 <b>Naver 地图</b>：设置里改成简体中文，然后搜<b>韩文店名</b>——用中文或英文会找到别家分店。下面先看 <b>7 处免费</b>（第一天路线＋第一天路线），全部 109 处的 KML 在付费72 小时通行证里，导入后可离线看。</p>
+  <a class="tcard" href="/free/"><b>免费预览地图（第一天路线・共 7 处免费）</b><span>不用邮箱、不用注册，中国大陆可直接打开。每处带韩文名与 Naver、谷歌地图链接；加上第一天路线共 7 处免费，其余 102 处在付费72 小时通行证里，可离线使用＋KML。</span></a>
   <p class="small" style="margin:6px 0 0">免费工具与全部免费下载都在 <a href="/free/?lang=cn">免费下载页（简体）</a>。</p>
 </section>
 
@@ -790,36 +793,43 @@ footer a{color:#4d6b64}
   </div>
 
 <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
-<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code KTBWEEK20">
-  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>想一次解锁整个网站就选这款：</b>Complete Korea Local Kit <b>$10.40</b>（原价 <b>$12.99</b>）一次下载就开本站三道锁——<b>附近</b>（全部 109 处）・<b>会话</b>（39 句韩语）・<b>行程</b>（72 小时路线）。</p>
-  <p class="ktb-ps-t"><b>付费下载共有三个，从小到大，都可以不买：</b><br>① <b>25 处精选入门地图 $1.99</b> — 明洞・弘大・圣水・汉南，6 页 PDF＋KML 地图，<b>含税、不用折扣码</b>，PDF 内页英文；免费层每个区域只给 1 处，这一份把 25 处做成离线清单。<br>② 109 处地图包 <b>$4.00</b> — 20 页 PDF 收录 36 处核心推荐 · 全部 109 处的 KML 地图 · 13 张韩语卡，PDF 内页英文；免费层是 22 处，这一份补上另外 87 处的店名・地址・地图链接。<br>③ 55 页指南＋同一份地图包 <b>$10.40</b>，PDF 内页英文。三款都是一次购买、无订阅、不会自动扣款。②③ 的折扣码 <b>KTBWEEK20</b> 已带在链接里（原价 $4.99 · $12.99），含税，2026-12-13 09:00（首尔时间）截止。</p>
+<!-- KTB pass mounts (2093/2094): empty while PASS_MODE='off' -->
+<section id="ktb-pass" class="ktb-pass-mounts">
+<div data-ktb-pass-banner></div>
+<div data-ktb-pass-picker></div>
+<div data-ktb-pass-trial></div>
+<div data-ktb-pass-spots></div>
+</section>
+<section id="paid-packs" class="ktb-paid-slim" aria-label="Paid downloads · code">
+  <p class="ktb-cmp-rec"><span aria-hidden="true">★</span> <b>想一次解锁整个网站就选这款：</b>Complete Korea Local Kit <b>$6.99</b>（原价 <b>$6.99</b>）一次下载就开本站三道锁——<b>附近</b>（全部 109 处）・<b>会话</b>（39 句韩语）・<b>行程</b>（72 小时路线）。</p>
+  <p class="ktb-ps-t"><b>期间通行证（从小到大）：</b>24 小时 <b>$2.99</b> · 72 小时 <b>$4.99</b> · 7 日 <b>$6.99</b> · 无期限 <b>$19.99</b> — 全部 109 处・会话・路线，含税。按下「开始使用」才开始计时，7 处保持免费。</p>
   <div class="ktb-cmp" role="note" aria-label="付款前">
     <p class="ktb-cmp-k">各价格包含什么</p>
-    <p class="ktb-cmp-r">付款前快速比较：<b>$1.99</b> 含 25 处精选点（6 页 PDF＋KML）；<b>$4.99</b>（12/13 09:00 KST 前输入 KTBWEEK20 享 <b>$4.00</b>）解锁全部 109 处实测地点；<b>$12.99</b>（折扣码后 <b>$10.40</b>）再加 55 页完整攻略与 109 处地图。</p>
+    
     <p class="ktb-cmp-k">不用注册、不会扣款</p>
     <p class="ktb-cmp-r">免注册账号、无订阅扣款、价格已含税——付款后立即下载，手机直接就能打开。</p>
     <p class="ktb-cmp-k">免费与付费的区别</p>
-    <p class="ktb-cmp-r">免费预览仅含 <b>22 处</b>入门地点；升级即可解锁剩余 <b>87 处</b>锁定地点（共 109 处）与完整路线。</p>
+    <p class="ktb-cmp-r">免费预览仅含 <b>7 处</b>入门地点；升级即可解锁剩余 <b>102 处</b>锁定地点（共 109 处）与完整路线。</p>
   </div>
   <p class="ktb-norefund">数字文件：下载后不支持退款。文件损坏或重复扣款属例外，见<a href="/terms.html#refund">退款条款</a>。</p>
-  <p class="ktb-ps-a"><a data-ktb-placement="footer" href="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">入门包 25 处 — $1.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored">地图包 — $4.00&nbsp;↗</a> · <a data-ktb-placement="footer" href="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout?discount_code=KTBWEEK20" target="_blank" rel="noopener sponsored" class="rec">★ 指南＋地图 — $10.40&nbsp;↗</a> · <a href="#trip-prep">在行程里看这三项&nbsp;↑</a></p>
-  <p class="ktb-ps-lang"><b>资料语言・中国大陆访问：</b>三份 PDF 内页都是英文，唯一的中文文件是上面免费的简体 A4 一页速查表。109 处的 KML 按产品说明可导入 Google／Apple 地图；Google 地图在中国大陆打不开（Apple 地图在中国可用），本页和 PDF 里的 Naver 地图链接在中国大陆可以打开（2026-12-10 测）。不装地图 App 也能用：先用免费的 22 处，再决定买不买。</p>
+  <p class="ktb-ps-a"><a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">入门包 25 处 — $2.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" target="_blank" rel="noopener sponsored">72 小时通行证 — $4.99&nbsp;↗</a> · <a data-ktb-placement="footer" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" target="_blank" rel="noopener sponsored" class="rec">★ 指南＋地图 — $6.99&nbsp;↗</a> · <a href="#trip-prep">在行程里看这三项&nbsp;↑</a></p>
+  <p class="ktb-ps-lang"><b>资料语言・中国大陆访问：</b>三份 PDF 内页都是英文，唯一的中文文件是上面免费的简体 A4 一页速查表。109 处的 KML 按产品说明可导入 Google／Apple 地图；Google 地图在中国大陆打不开（Apple 地图在中国可用），本页和 PDF 里的 Naver 地图链接在中国大陆可以打开（2026-12-10 测）。不装地图 App 也能用：先用免费的 7 处，再决定买不买。</p>
   <p class="ktb-ps-f">结账由 Creem 提供；数字商品下载后不退；文件损坏或重复扣款，7 天内补档或退款。上面的免费 PDF 不用码、不用邮箱、不用注册。</p>
   <details class="ktb-fold ktb-shots">
       <summary>
         <span class="kf-ic" aria-hidden="true">📄</span>
-        <span class="kf-tx"><b>看看两份 PDF 里的真实页面</b><small>地图包第 3 页 · 指南第 23 页 — 售卖中的原页，不是示意图</small></span>
+        <span class="kf-tx"><b>看看两份 PDF 里的真实页面</b><small>72 小时通行证第 3 页 · 指南第 23 页 — 售卖中的原页，不是示意图</small></span>
         <span class="kf-x" aria-hidden="true">＋</span>
       </summary>
       <div class="kf-body">
       <div class="ktb-jn-shots">
-              <figure><img src="/hub/img/prev-map.jpg" width="640" height="800" loading="lazy" decoding="async" alt="109 个点地图包的真实页面"><figcaption>地图包 · 第 3 页（首尔 66・釜山 20・济州 23）</figcaption></figure>
-              <figure><img src="/hub/img/prev-guide.jpg" width="640" height="800" loading="lazy" decoding="async" alt="55 页首尔指南的真实页面"><figcaption>55 页指南 · 第 23 页</figcaption></figure>
+              <figure><img src="/hub/img/prev-map.jpg" width="640" height="800" loading="lazy" decoding="async" alt="109 个点72 小时通行证的真实页面"><figcaption>72 小时通行证 · 第 3 页（首尔 66・釜山 20・济州 23）</figcaption></figure>
+              <figure><img src="/hub/img/prev-guide.jpg" width="640" height="800" loading="lazy" decoding="async" alt="55 页首尔指南的真实页面"><figcaption>7 日通行证 · 第 23 页</figcaption></figure>
             </div>
       </div>
     </details>
-<p class="small" style="margin:8px 0 2px">不用打字也行：手机相机或支付宝「扫一扫」下面这张码，直接到套装结账页（已带折扣码 KTBWEEK20，结账价 $10.40）。</p>
-  <img src="/cn/qr-creem-bundle.png" alt="二维码：Creem 结账页（套装 $12.99 → $10.40，已带折扣码，含税）" width="150" height="150" style="display:block;margin:6px 0 4px;border:1px solid var(--line);border-radius:10px;background:#fff">
+<p class="small" style="margin:8px 0 2px">不用打字也行：手机相机或支付宝「扫一扫」下面这张码，直接到套装结账页（已带折扣码，结账价 $6.99）。</p>
+  <img src="/cn/qr-creem-bundle.png" alt="二维码：Creem 结账页（套装 $6.99，已带折扣码，含税）" width="150" height="150" style="display:block;margin:6px 0 4px;border:1px solid var(--line);border-radius:10px;background:#fff">
   <p class="small" style="margin:0">creem.io/product/prod_6Djyg7VKiPQwMbplXauout · 数字商品，售出不退</p>
 </section>
 
@@ -830,7 +840,7 @@ footer a{color:#4d6b64}
   <p>信息以当日官方公告为准，各页均标注核对日（2026-12-12）。票价、时刻、退税门槛与店铺政策随时会变，出发前请再确认一次运营方页面。</p>
   <p>本页为轻量页：不加载外部字体、地图接口或广告脚本，首屏不等待任何外部请求，只为在中国大陆能打开。不含代订服务，也不收任何费用。</p>
   <p><b>博客：</b>本页的主题每周写成文章，每个数字都标了核对日期：<a href="https://seoultravelinsider-tw.blogspot.com/" target="_blank" rel="noopener">seoultravelinsider-tw.blogspot.com ↗</a></p>
-  <p><a href="/near/">区域清单：49 份（109 处）</a> · <a href="/cheat-sheet/">首尔地铁・扫码・退税 一页通</a> · <a href="/hub/nearby/cn/">附近 109 处（22 处免费）</a> · <a href="/hub/around/?lang=cn">机场 → 酒店 路线与票价</a> · <a href="/free/?lang=cn">免费下载</a> · <a href="/tools/?lang=en">免费工具 9 种</a> · <a href="/llms.txt">llms.txt</a></p>
+  <p><a href="/near/">区域清单：49 份（109 处）</a> · <a href="/cheat-sheet/">首尔地铁・扫码・退税 一页通</a> · <a href="/hub/nearby/cn/">附近 109 处（7 处免费）</a> · <a href="/hub/around/?lang=cn">机场 → 酒店 路线与票价</a> · <a href="/free/?lang=cn">免费下载</a> · <a href="/tools/?lang=en">免费工具 9 种</a> · <a href="/llms.txt">llms.txt</a></p>
   <!-- copyright-notice -->
   <p>© 2026 Korea Travel Bible 版权所有。未经授权不得转载、镜像或转售；引用请注明出处并附本页链接。</p>
 </footer>
@@ -855,6 +865,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   if(location.hash) openHash();
 })();
 </script>
+<script src="/assets/ktb-pass-config.js?v=20261212a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261212a" defer></script>
 <script src="/assets/ktb-install.js?v=20261212a" defer></script>
 
@@ -875,5 +886,9 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 </footer>
 <script src="/assets/ktb-track.js?v=20261212a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-api.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-ui.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-spots.js?v=20261212a" defer></script>
+<script src="/assets/ktb-home-phases.js?v=20261212a" defer></script>
 </body>
 </html>

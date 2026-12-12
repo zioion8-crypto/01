@@ -67,6 +67,8 @@
     var l = H.lang();
     return l === 'cn' ? 'cn' : (l === 'zh' ? 'zh' : null);
   }
+  function sortName(s) { return String(nameOf(s) || ''); }
+  function grpOf(s) { return String(s.grp || ''); }
   function nameOf(s) {
     var l = H.lang();
     if (l === 'cn') return s.cn || s.en;
@@ -206,15 +208,26 @@
   restoreDay();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
-  fetch(DATA + 'spots.json?v=20261212a')
+  fetch(DATA + ((window.KTB_PASS && (window.KTB_PASS.mode === 'mock' || window.KTB_PASS.mode === 'live'))
+      ? 'spots.public.json?v=20261212a' : 'spots.json?v=20261212a'))
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
+      /* 2094 C: spots.public.json splits free(7, full) / locked(102, meta
+         only). Normalize to the spots.json shape; locked rows carry no
+         name/address/map link, so locked cards stay name-free in the DOM. */
+      if (!data.spots && (data.free || data.locked)) {
+        data.spots = (data.free || []).concat(data.locked || []);
+        data.meta = data.meta || {};
+        data.meta.freePreview = { free: (data.free || []).map(function (x) { return x.no; }),
+          count: (data.free || []).length };
+      }
       st.all = data.spots || [];
       st.groups = data.groups || {};
       st.gcn = data.groupsCn || {};
       st.gzh = data.groupsZh || {};
       st.gja = data.groupsJa || {};
-      st.cov = (data.meta && data.meta.verifiedCoverage) || null;
+      st.cov = (data.meta && data.meta.verifiedCoverage) ||
+        (data.meta && data.meta.verifiedDate ? { date: data.meta.verifiedDate } : null);
       var fp = (data.meta && data.meta.freePreview) || null;
       if (fp && fp.free) {
         st.free = {};
@@ -648,7 +661,7 @@
     /* coordinates live in these locals only — nothing reaches localStorage, the URL or the DOM */
     var lat = p.coords.latitude, lng = p.coords.longitude;
     var d = {};
-    st.all.forEach(function (s) { d[s.no] = H.km(lat, lng, s.lat, s.lng); });
+    st.all.forEach(function (s) { if (s.lat != null && s.lng != null) d[s.no] = H.km(lat, lng, s.lat, s.lng); });
     lat = null; lng = null; p = null;
     st.dist = d;
     st.located = true;
@@ -718,12 +731,13 @@
     if (!c) return;
     var d = $('#covDate'), n = $('#covNote');
     if (d && c.checkedDate) d.textContent = c.checkedDate;
-    if (n) {
-      var w = (c.weekly && c.weekly.count) || 0;
-      n.textContent = (w > 0)
-        ? T('nb.cov', { c: c.checked, t: c.total, w: w })
-        : T('nb.covAll', { c: c.checked, t: c.total });
-    }
+    /* A record that carries only verifiedDate (or a count-less one) must not paint
+       "undefined of undefined": the hand-written sentence in nb.sub stays as it is. */
+    if (!n || c.checked == null || c.total == null) return;
+    var w = (c.weekly && c.weekly.count) || 0;
+    n.textContent = (w > 0)
+      ? T('nb.cov', { c: c.checked, t: c.total, w: w })
+      : T('nb.covAll', { c: c.checked, t: c.total });
   }
 
   /* ---------- the closing-day filter (2026-12-07) ----------
@@ -882,31 +896,36 @@
       if (st.cat && s.cat !== st.cat) return false;
       if (st.savedOnly && !st.favs[s.no]) return false;
       if (q) {
-        var hay = (s.en + ' ' + s.kr + ' ' + s.area + ' ' + s.grp + ' ' + grpName(s.grp) + ' ' +
-          cityName(s.city) + ' ' + s.addr + ' ' + (s.cn || '') + ' ' + (s.zh || '') + ' ' + (s.ja || '') + ' ' +
-          (s.addrCn || '') + ' ' + (s.addrZh || '') + ' ' + (s.addrJa || '') + ' ' + catName(s.cat)).toLowerCase();
+        var hay = [s.en, s.kr, s.area, s.grp, grpName(s.grp), cityName(s.city), s.addr,
+          s.cn, s.zh, s.ja, s.addrCn, s.addrZh, s.addrJa, catName(s.cat)]
+          .map(function (x) { return String(x || ''); }).join(' ').toLowerCase();
         if (hay.indexOf(q) === -1) return false;
       }
       return true;
     });
 
     if (st.sort === 'near' && st.dist) {
-      rows.sort(function (a, b) { return st.dist[a.no] - st.dist[b.no]; });
+      rows.sort(function (a, b) { var da = st.dist[a.no], db = st.dist[b.no];
+        return ((da == null ? Infinity : da) - (db == null ? Infinity : db)) || (a.no - b.no); });
     } else if (st.sort === 'market' && st.market) {
       /* this market's mixed picks first (in pick order), then everything else by city & area */
       rows.sort(function (a, b) {
         var ia = st.pickIdx.hasOwnProperty(a.no) ? st.pickIdx[a.no] : 9999;
         var ib = st.pickIdx.hasOwnProperty(b.no) ? st.pickIdx[b.no] : 9999;
         if (ia !== ib) return ia - ib;
-        return (CITYORDER[a.city] - CITYORDER[b.city]) || a.grp.localeCompare(b.grp) || a.en.localeCompare(b.en);
+        return ((CITYORDER[a.city] || 99) - (CITYORDER[b.city] || 99)) || grpOf(a).localeCompare(grpOf(b)) || sortName(a).localeCompare(sortName(b)) || (a.no - b.no);
       });
     } else if (st.sort === 'az') {
       var loc = H.lang() === 'cn' ? 'zh-Hans' : (H.lang() === 'zh' ? 'zh-Hant'
         : (H.lang() === 'ja' ? 'ja' : 'en'));
-      rows.sort(function (a, b) { return nameOf(a).localeCompare(nameOf(b), loc); });
+      rows.sort(function (a, b) { var na = sortName(a), nb = sortName(b);
+        if (!na && !nb) return a.no - b.no;
+        if (!na) return 1;
+        if (!nb) return -1;
+        return na.localeCompare(nb, loc) || (a.no - b.no); });
     } else {
       rows.sort(function (a, b) {
-        return (CITYORDER[a.city] - CITYORDER[b.city]) || a.grp.localeCompare(b.grp) || a.en.localeCompare(b.en);
+        return ((CITYORDER[a.city] || 99) - (CITYORDER[b.city] || 99)) || grpOf(a).localeCompare(grpOf(b)) || sortName(a).localeCompare(sortName(b)) || (a.no - b.no);
       });
     }
 
@@ -974,10 +993,10 @@
       '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
       (cl ? '<span class="cl-badge">' + H.esc(closureLabel(cl)) + '</span>' : '') +
       '<span class="lk-badge" aria-hidden="true">🔒</span>' +
-      (d != null ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
+      '' +
       '</div>' +
       '<h3 class="lk-name">' + H.esc(grpName(s.grp)) + '</h3>' +
-      '<p class="lk-hint">' + T('lk.hint', { a: H.esc(grpName(s.grp)), c: H.esc(catName(s.cat)), d: H.esc(s.verified) }) + '</p>' +
+      '<p class="lk-hint">' + T('lk.hint', { a: H.esc(grpName(s.grp)), c: H.esc(catName(s.cat)), d: H.esc(s.verified || (st.cov && st.cov.date) || '') }) + '</p>' +
       /* a dated operational notice stays visible as a hint — season over, service
          suspended — without the name it belongs to: travellers should not walk to a
          place whose fountain or shuttle stopped for the winter. */
@@ -1004,7 +1023,7 @@
     st.all.forEach(function (x) { if (x.grp === s.grp && !st.free[x.no]) n++; });
     return H.unlock('nearby', {
       city: s.city, area: grpName(s.grp), n: n,
-      free: st.freeN, total: st.all.length, d: s.verified
+      free: st.freeN, total: st.all.length, d: s.verified || (st.cov && st.cov.date) || ''
     });
   }
 
@@ -1025,7 +1044,7 @@
       '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
       pkTag +
       (cl ? '<span class="cl-badge">' + H.esc(closureLabel(cl)) + '</span>' : '') +
-      (d != null ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
+      (d != null && isFinite(d) ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
       '<button class="fav" type="button" data-no="' + s.no + '" aria-pressed="' + (st.favs[s.no] ? 'true' : 'false') +
       '" aria-label="' + H.esc(T('nb.save', { name: nameOf(s) })) + '">★</button>' +
       '</div>' +

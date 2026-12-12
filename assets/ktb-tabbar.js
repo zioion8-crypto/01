@@ -24,21 +24,21 @@
     ja: [
       ['🏠', 'ホーム', 'Korea Travel Bible ホーム'],
       ['✈️', '予約', '航空券・宿・席の予約'],
-      ['📍', '地図', 'エリアごとに1か所無料・109か所はパック'],
+      ['📍', '地図', '1日目ルート無料・109か所はパック'],
       ['🚇', '運賃計算', '空港・地下鉄の運賃計算'],
       ['🗣️', '注文', '見せる韓国語オーダーカード']
     ],
     tw: [
       ['🏠', '首頁', 'Korea Travel Bible 首頁'],
       ['✈️', '預約', '機票・住宿・候位'],
-      ['📍', '地圖', '每個區域 1 處免費・109 處在付費組合'],
+      ['📍', '地圖', '第一天路線免費・109 處在付費組合'],
       ['🚇', '票價計算', '機場・地鐵票價計算'],
       ['🗣️', '點餐', '給店員看的韓語點餐卡']
     ],
     cn: [
       ['🏠', '首页', 'Korea Travel Bible 首页'],
       ['✈️', '预订', '机票・住宿・候位'],
-      ['📍', '地图', '每个区域 1 处免费・109 处在付费组合'],
+      ['📍', '地图', '第一天路线免费・109 处在付费组合'],
       ['🚇', '票价计算', '机场・地铁票价计算'],
       ['🗣️', '点餐', '给店员看的韩语点餐卡']
     ],
@@ -55,6 +55,37 @@
     en: 'Korea Travel Bible quick links', ja: 'Korea Travel Bible クイックリンク',
     tw: 'Korea Travel Bible 快速連結', cn: 'Korea Travel Bible 快速链接', es: 'Accesos rápidos de Korea Travel Bible'
   };
+
+  /* 2093: with the pass switched on (mock/live) the bar shrinks to four
+     tabs — home, map, tools, pass — and booking/fares/order live under
+     tools. With mode 'off' (or no config loaded) the five tabs above
+     render exactly as today and the pass tab never appears. */
+  var TABS4 = {
+    en: [['🏠', 'Home', 'Korea Travel Bible home'],
+         ['📍', 'Map', 'The 109-place map'],
+         ['🧰', 'Tools', 'Booking, fares, order card and more'],
+         ['🎫', 'Pass', 'Korea Travel Bible Pass']],
+    ja: [['🏠', 'ホーム', 'Korea Travel Bible ホーム'],
+         ['📍', '地図', '109か所の地図'],
+         ['🧰', 'ツール', '予約・運賃・注文カードなど'],
+         ['🎫', 'パス', 'Korea Travel Bible パス']],
+    tw: [['🏠', '首頁', 'Korea Travel Bible 首頁'],
+         ['📍', '地圖', '109 處地圖'],
+         ['🧰', '工具', '預約、票價、點餐卡等'],
+         ['🎫', '通行證', 'Korea Travel Bible 通行證']],
+    cn: [['🏠', '首页', 'Korea Travel Bible 首页'],
+         ['📍', '地图', '109 处地图'],
+         ['🧰', '工具', '预订、票价、点餐卡等'],
+         ['🎫', '通行证', 'Korea Travel Bible 通行证']],
+    es: [['🏠', 'Inicio', 'Inicio de Korea Travel Bible'],
+         ['📍', 'Mapa', 'El pase de 72 horas — los 109 lugares'],
+         ['🧰', 'Herramientas', 'Reservas, tarifas, tarjeta para pedir y más'],
+         ['🎫', 'Pase', 'Pase Korea Travel Bible']]
+  };
+  function passOn() {
+    var c = window.KTB_PASS || {};
+    return c.mode === 'mock' || c.mode === 'live';
+  }
 
   var PATHS = {
     map: '/hub/nearby/',
@@ -84,6 +115,10 @@
     function withLang(path, ok) {
       return path + '?lang=' + (ok.indexOf(L) === -1 ? 'en' : L);
     }
+    if (passOn()) {
+      return ['/', withLang(PATHS.map, ['en', 'ja', 'tw', 'cn', 'es']),
+              withLang('/tools/', ['en', 'ja', 'tw', 'cn', 'es']), '/#ktb-pass'];
+    }
     return [
       '/',
       onHub ? '/#trip-prep' : '/' + L + '/#trip-prep',
@@ -95,13 +130,14 @@
 
   function render() {
     var L = lang();
-    var tabs = TABS[L] || TABS.en;
+    var tabs = passOn() ? (TABS4[L] || TABS4.en) : (TABS[L] || TABS.en);
     var links = hrefs(L);
     if (!nav) {
       nav = document.createElement('nav');
       nav.className = 'ktb-tabbar';
       document.body.appendChild(nav);
     }
+    nav.classList.toggle('ktb-tabbar-4', passOn());
     nav.setAttribute('aria-label', ARIA[L] || ARIA.en);
     var html = '';
     for (var i = 0; i < tabs.length; i++) {
@@ -118,7 +154,12 @@
     var p = document.location.pathname.replace(/\/index\.html$/, '/');
     var h = document.location.hash;
     var idx = -1;
-    if (p === '/') idx = 0;
+    if (passOn()) {
+      if (h === '#ktb-pass') idx = 3;
+      else if (p === '/hub/nearby/') idx = 1;
+      else if (p.indexOf('/tools/') === 0) idx = 2;
+      else if (p === '/') idx = 0;
+    } else if (p === '/') idx = 0;
     else if (p === '/hub/nearby/') idx = 2;
     else if (p === '/tools/subway-cost-calc/') idx = 3;
     else if (p === '/tools/order-card/') idx = 4;
