@@ -29,3 +29,11 @@ All images are Wikimedia Commons files, cropped to 2:1 and converted to WebP (qu
 | spot-16-n-seoul-tower.webp | N Seoul Tower and Namsan in autumn under a clear blue sky — 4:5 (720x900) crop, original photograph (Korea Travel Bible editorial archive); no third-party licence, no attribution required | Original photograph (Korea Travel Bible editorial archive) | Original photograph (© Korea Travel Bible) | — |
 | spot-70-gyeongui-line-forest-park.webp | Gyeongui Line Forest Park (Yeonnam) — Yeontral Park | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yeontral_Park,_Hongdae.png |
 | spot-74-mapo-galmaegi.webp | Charcoal pork galbi — representative dish, not a photo of the restaurant | egg (Hong, Yun Seon) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_barbecue-Dwaeji_galbi-01.jpg |
+
+## Editorial originals — archive set (2026-12-13)
+
+4:5 (720x900 WebP, quality 76) photographs shot for Korea Travel Bible's editorial archive. No third-party licence and no attribution obligation. EXIF/GPS stripped; pedestrians at a distance have their faces softened so nobody is identifiable. These do not replace the free home cards: the home feed keeps its 7 photos, and this set is the archive reserved for the paid detail sheet and the area pages.
+
+| file | place | author | license | source |
+|---|---|---|---|---|
+| seongsu-original.webp | Blue Elephant Seongsu — red steel-and-glass grid facade above the fountain plaza on a clear day, Seongsu-dong, Seoul | Original photograph (Korea Travel Bible editorial archive) | Original photograph (© Korea Travel Bible) | — |
