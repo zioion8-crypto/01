@@ -7,7 +7,7 @@
 .ktb-pass *{box-sizing:border-box}
 .ktb-pass h2{font-size:22px;font-weight:800;line-height:1.25;margin:0 0 12px}
 /* 2026-12-12 (#101704) — four tiers as a 2x2 board at 390px: time on top, the
-   "Most chosen" pill under it, one line of what it buys, and the coral price at
+   "Best for a weekend" pill under it, one line of what it buys, and the coral price at
    the foot. Same 18px card, cream/coral/charcoal palette as the home feed. */
 .ktb-pass-tiers{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 10px}
 .ktb-pass-tier{display:flex;flex-direction:column;align-items:flex-start;gap:0;width:100%;min-height:0;

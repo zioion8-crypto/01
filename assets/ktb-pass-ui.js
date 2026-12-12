@@ -14,8 +14,11 @@
   var api = window.KTBPassApi;
   if (!api) return;
 
+  /* 2026-12-12 — the 72h pill says why the tier suits a trip, not that it sold most:
+     with no sales behind it, "Most chosen" would be an unsupported advertising claim.
+     Best for a weekend / 週末にぴったり / 適合週末短旅 / 适合周末游 / Ideal para el finde. */
   var S = {
-    en: { title: 'Korea Travel Bible Pass', most: 'Most chosen', buy: 'Get this pass', trialLink: 'Try 24h free',
+    en: { title: 'Korea Travel Bible Pass', most: 'Best for a weekend', buy: 'Get this pass', trialLink: 'Try 24h free',
       soon: 'Checkout opens soon', start: 'Start using', extend: 'Extend', restart: 'Start again',
       cancel: 'Cancel', revert: 'Undo start', support: 'Contact support',
       desc: { '24h': 'One day — every entry + the map file', '72h': 'A long weekend: 3-day route',
@@ -48,7 +51,7 @@
       trialDown: "Can't start the trial right now. Try again in a moment.",
       revertShort: 'Undo', upgrade: 'Upgrade',
       leftH: '{h}h {m}m', leftD: '{d}d {h}h' },
-    ja: { title: 'Korea Travel Bible パス', most: '一番人気', buy: 'このパスを購入', trialLink: '24時間を無料で試す',
+    ja: { title: 'Korea Travel Bible パス', most: '週末にぴったり', buy: 'このパスを購入', trialLink: '24時間を無料で試す',
       soon: '購入はまもなく開始', start: '使用を開始', extend: '延長', restart: 'もう一度開始',
       cancel: 'キャンセル', revert: '開始を取り消す', support: 'サポートに連絡',
       desc: { '24h': '1日 — 全地点の記事＋地図ファイル', '72h': '長い週末 — 3日動線',
@@ -81,7 +84,7 @@
       trialDown: '今は体験を開始できません。少し待ってからもう一度お試しください。',
       revertShort: '取り消す', upgrade: 'アップグレード',
       leftH: '{h}時間{m}分', leftD: '{d}日{h}時間' },
-    tw: { title: 'Korea Travel Bible 通行證', most: '最多人選', buy: '購買此通行證', trialLink: '免費試用 24 小時',
+    tw: { title: 'Korea Travel Bible 通行證', most: '適合週末短旅', buy: '購買此通行證', trialLink: '免費試用 24 小時',
       soon: '結帳即將開放', start: '開始使用', extend: '延長', restart: '重新開始',
       cancel: '取消', revert: '撤銷開始', support: '聯絡客服',
       desc: { '24h': '一天 — 完整條目＋地圖檔', '72h': '長週末：3 天動線',
@@ -114,7 +117,7 @@
       trialDown: '目前無法開始體驗，請稍後再試。',
       revertShort: '取消', upgrade: '升級',
       leftH: '{h} 小時 {m} 分', leftD: '{d} 天 {h} 小時' },
-    cn: { title: 'Korea Travel Bible 通行证', most: '最多人选', buy: '购买此通行证', trialLink: '免费试用 24 小时',
+    cn: { title: 'Korea Travel Bible 通行证', most: '适合周末游', buy: '购买此通行证', trialLink: '免费试用 24 小时',
       soon: '结账即将开放', start: '开始使用', extend: '延长', restart: '重新开始',
       cancel: '取消', revert: '撤销开始', support: '联系客服',
       desc: { '24h': '一天 — 完整条目＋地图文件', '72h': '长周末：3 天动线',
@@ -147,7 +150,7 @@
       trialDown: '目前无法开始体验，请稍后再试。',
       revertShort: '取消', upgrade: '升级',
       leftH: '{h} 小时 {m} 分', leftD: '{d} 天 {h} 小时' },
-    es: { title: 'Pase Korea Travel Bible', most: 'El más elegido', buy: 'Comprar este pase', trialLink: 'Prueba 24 h gratis',
+    es: { title: 'Pase Korea Travel Bible', most: 'Ideal para el finde', buy: 'Comprar este pase', trialLink: 'Prueba 24 h gratis',
       soon: 'La compra abre pronto', start: 'Empezar a usar', extend: 'Ampliar', restart: 'Empezar de nuevo',
       cancel: 'Cancelar', revert: 'Deshacer inicio', support: 'Contactar soporte',
       desc: { '24h': 'Un día: fichas + mapa', '72h': 'Fin de semana: ruta de 3 días',

@@ -1,8 +1,15 @@
 /* Pass boundary for speak / day-route (2094 C, 2091 A-3).
-   Free minimum: speak 3 phrases, day-route 3 stops. Applies ONLY in
+   Free minimum: speak 6 phrases, day-route 3 stops. Applies ONLY in
    mock/live mode and only when no pass token is stored; mode 'off'
    leaves both pages exactly as today. Affiliate/share links are never
-   touched. The notice links to the pass picker on the home page. */
+   touched. The notice links to the pass picker on the home page.
+   2026-12-12 — the speak page is no longer count-gated here. speak.js already
+   keeps the six lines marked free: 1 open and renders the other 33 as 🔒 cards
+   with the unlock panel, and the page's title, intro and locked-card subtext all
+   say "6 free". Counting the first three cards on top of that hid four of the six
+   (the allergy, taxi, payment, help and police lines) and left 2 locked cards
+   above the notice, so a reader was promised 6 and shown 1. The list now keeps
+   speak.js's own 6-free boundary; only the day-route stops are count-gated. */
 (function () {
   'use strict';
   var cfg = window.KTB_PASS || {};
@@ -51,10 +58,10 @@
   }
 
   function apply() {
-    /* speak phrase cards, then day-route stop cards; first match wins.
+    /* day-route stop cards; speak.js enforces its own six free lines.
        Day-route cards are generated after input, so this re-runs on DOM
        changes (2096 P1-5); affiliate/share links are never touched. */
-    if (!gate('.ph', 3)) gate('.card', 3);
+    gate('.card', 3);
   }
   function init() {
     apply();

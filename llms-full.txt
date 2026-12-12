@@ -457,7 +457,7 @@ carries unless its own line says otherwise.
 - [Privacy Policy · Korea Travel Bible](https://koreatravelbible.com/privacy.html) — Privacy Policy for Korea Travel Bible: what a visit records, GA4, AdSense and ad cookies, how to turn personalised ads off, and the affiliate links used. (checked 2026-12-08)
 - [sitemap-pseo.xml](https://koreatravelbible.com/sitemap-pseo.xml)
 - [sitemap.xml](https://koreatravelbible.com/sitemap.xml)
-- [Terms of Service · Korea Travel Bible](https://koreatravelbible.com/terms.html) — Terms of Service and Refund Policy for Korea Travel Bible digital travel guides and 72-hour passes. (checked 2026-12-05)
+- [Terms of Service · Korea Travel Bible](https://koreatravelbible.com/terms.html) — Terms of Service and Refund Policy for Korea Travel Bible digital travel guides and the 24-hour, 72-hour, 7-day and Lifetime passes. (checked 2026-12-05)
 
 ## Other pages (1)
 
