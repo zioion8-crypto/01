@@ -129,6 +129,10 @@ footer a{color:var(--coral-ink);font-weight:700}
   background:#fdf1e7;color:#8a3b1e;font-size:11.6px;font-weight:800;line-height:1.42;letter-spacing:0}
 .upc .ktb-norefund{margin:8px 0 0}
 .ktb-norefund a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+/* the refund-terms link sits inside .exitb, where a{display:block;border…} would turn
+   that one inline link into a second button box at 390px. Keep it inline. */
+.exitb .ktb-norefund a{display:inline;border:0;padding:0;margin:0;border-radius:0;background:none;
+  font-weight:inherit;color:inherit;text-decoration:underline;text-underline-offset:2px}
 .ktb-ps-nr{margin:8px 0 0;padding:6px 9px;border:1px solid #f3d9c6;border-radius:8px;background:#fdf1e7;
   color:#8a3b1e;font-size:11.4px;font-weight:800;line-height:1.42}
 </style>
@@ -204,12 +208,8 @@ footer a{color:var(--coral-ink);font-weight:700}
   <p class="note"><span data-i18n="note">Independent pages: no booking or agency service. Google Analytics 4 counts visits anonymously, AdSense serves the ads, and one partner script counts clicks on the affiliate links we write by hand. Fares and rules change: the operator's own page is the final word. The full list is in the</span> <a href="/privacy.html" data-i18n="noteLink">privacy policy</a>.</p>
   <section class="exitb">
     <p class="exitb-k" data-i18n="exitK">Next step</p>
-    <p class="exitb-t" data-i18n="exitT">Three ways to take it with you</p>
-    <p class="exitb-d" data-i18n="exitD">The one-page sheet is free; the 72-hour pass opens all 109 places.</p>
-    <a data-ktb-placement="tool_result" id="exitFree" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" rel="noopener" target="_blank">
-      <b data-i18n="exitFreeT">$0 Free 1-Page Korea Cheat Sheet</b>
-      <span data-i18n="exitFreeS">$0 · email only, no card · the PDF link comes by email</span>
-    </a>
+    <p class="exitb-t" data-i18n="exitT">Two ways to take it with you</p>
+    <p class="exitb-d" data-i18n="exitD">The 72-hour pass opens all 109 places; the 7-day pass keeps them for a week — each place with both map links.</p>
     <p class="ktb-norefund"><span data-i18n="nrf">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception —</span> <a href="/terms.html#refund" data-i18n="nrfLink">refund terms</a>.</p>
     <a data-ktb-placement="tool_result" id="exitPaid" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" rel="noopener" target="_blank">
       <b data-i18n="exitPaidT">$4.99 · 72-hour pass — all 109 places</b>
@@ -248,8 +248,8 @@ t8:"Booking check",d8:"A table without a Korean number",
 t9:"Seoul transit map",d9:"AREX, lines 2–6, airport buses",
 note:"Independent pages: no booking or agency service. Google Analytics 4 counts visits anonymously, AdSense serves the ads, and one partner script counts clicks on the affiliate links we write by hand. Fares and rules change: the operator's own page is the final word. The full list is in the",noteLink:"privacy policy",
 nrf:"Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception —",nrfLink:"refund terms",
-exitK:"Next step",exitT:"Three ways to take it with you",
-exitD:"The one-page sheet is free; the 72-hour pass opens all 109 places.",
+exitK:"Next step",exitT:"Two ways to take it with you",
+exitD:"The 72-hour pass opens all 109 places; the 7-day pass keeps them for a week — each place with both map links.",
 exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"$0 · email only, no card · the PDF link comes by email",
 exitPaidT:"$4.99 · 72-hour pass — all 109 places",exitPaidS:"72 hours · hours, prices and both map links · tax included",
 exitFullT:"$6.99 · 7-day pass — all 109 places",exitFullS:"7 days · hours, prices and both map links · tax included",
@@ -269,8 +269,8 @@ t8:"¿Puedo reservar?",d8:"Mesa sin número coreano",
 t9:"Mapa de transporte",d9:"AREX, líneas 2–6 y buses del aeropuerto",
 note:"Páginas independientes: sin servicio de reservas ni agencia. Google Analytics 4 cuenta las visitas de forma anónima, AdSense sirve los anuncios y un script de socio cuenta los clics de los enlaces de afiliado que creamos a mano. Las tarifas y las normas cambian: la página del operador es la última palabra. La lista completa está en la",noteLink:"política de privacidad",
 nrf:"Archivo digital: al ser una descarga, no se reembolsa una vez que lo tienes. La excepción es un archivo dañado o un cobro duplicado —",nrfLink:"condiciones de reembolso",
-exitK:"Siguiente paso",exitT:"Tres formas de llevártelo",
-exitD:"La hoja de una página es gratis; el pase de 72 horas abre los 109 lugares.",
+exitK:"Siguiente paso",exitT:"Dos formas de llevártelo",
+exitD:"El pase de 72 horas abre los 109 lugares; el de 7 días los mantiene una semana — cada lugar con sus dos enlaces de mapa.",
 exitFreeT:"$0 Hoja de Corea gratis de 1 página",exitFreeS:"$0 · solo tu correo, sin tarjeta · el enlace del PDF llega por email",
 exitPaidT:"$4.99 · Pase de 72 horas — los 109 lugares",exitPaidS:"72 horas · horarios, precios y enlaces de mapa · IVA incluido",
 exitFullT:"$6.99 · Pase de 7 días — los 109 lugares",exitFullS:"7 días · horarios, precios y enlaces de mapa · IVA incluido",
@@ -290,8 +290,8 @@ t8:"予約できる？",d8:"韓国の番号なしでレストラン",
 t9:"路線図",d9:"AREX・2〜6号線・空港バス",
 note:"独立したページです（予約・代理店サービスはありません）。Google Analytics 4 は訪問を匿名で集計し、AdSense が広告を配信。提携スクリプトは手作りアフィリエイトリンクのクリックを数えます。運賃や規則は変わりますので、事業者のページが最終的な拠り所です。一覧は",noteLink:"プライバシーポリシー",
 nrf:"デジタルファイル：ダウンロード商品のため、受け取った後の返金はできません。ファイル破損や二重請求は例外です —",nrfLink:"返金規定",
-exitK:"次の一歩",exitT:"持ち帰り方は3通り",
-exitD:"1ページの無料シートは無料、72時間パスで109か所すべてが開きます。",
+exitK:"次の一歩",exitT:"持ち帰り方は2通り",
+exitD:"72時間パスで109か所すべて、7日パスなら1週間 — どの地点も地図リンク2つつき。",
 exitFreeT:"$0 韓国1ページ無料シート",exitFreeS:"$0 · メールだけ・カード不要 · PDFリンクをメールで",
 exitPaidT:"$4.99 · 72時間パス — 109か所すべて",exitPaidS:"72時間 · 営業時間・価格・地図リンク2種 · 税込",
 exitFullT:"$6.99 · 7日間パス — 109か所すべて",exitFullS:"7日間 · 営業時間・価格・地図リンク2種 · 税込",
@@ -311,8 +311,8 @@ t8:"可以訂位嗎？",d8:"沒有韓國門號訂餐廳",
 t9:"路線圖",d9:"AREX、2–6 號線、機場巴士",
 note:"獨立頁面，沒有訂位或代理服務。Google Analytics 4 以匿名方式統計流量，AdSense 放送廣告，合作腳本只計算我們手寫的聯盟連結點擊。票價與規定會變動，以營運單位的頁面為準。完整清單在",noteLink:"隱私權政策",
 nrf:"數位檔案：屬下載商品，取得後恕不退款。檔案損毀或重複扣款為例外 —",nrfLink:"退款條款",
-exitK:"下一步",exitT:"帶走的三種方式",
-exitD:"一頁免費表免費，72 小時通行證打開全部 109 處。",
+exitK:"下一步",exitT:"帶走的兩種方式",
+exitD:"72 小時通行證打開全部 109 處；7 天通行證可看一週 — 每處都附兩個地圖連結。",
 exitFreeT:"$0 韓國一頁免費表",exitFreeS:"$0 · 只要信箱、免信用卡 · PDF 連結寄到信箱",
 exitPaidT:"$4.99 · 72 小時通行證 — 全部 109 處",exitPaidS:"72 小時 · 營業時間、價格、兩種地圖連結 · 含稅",
 exitFullT:"$6.99 · 7 天通行證 — 全部 109 處",exitFullS:"7 天 · 營業時間、價格、兩種地圖連結 · 含稅",
@@ -332,8 +332,8 @@ t8:"可以订位吗？",d8:"没有韩国号码订餐厅",
 t9:"线路图",d9:"AREX、2–6 号线、机场巴士",
 note:"独立页面，没有订位或代理服务。Google Analytics 4 匿名统计流量，AdSense 投放广告，合作脚本只统计我们手写的联盟链接点击。票价与规定会变动，以运营方页面为准。完整清单在",noteLink:"隐私政策",
 nrf:"数字文件：属下载商品，取得后恕不退款。文件损坏或重复扣款为例外 —",nrfLink:"退款条款",
-exitK:"下一步",exitT:"带走的三种方式",
-exitD:"一页免费表免费，72 小时通行证打开全部 109 处。",
+exitK:"下一步",exitT:"带走的两种方式",
+exitD:"72 小时通行证打开全部 109 处；7 天通行证可看一周 — 每处都附两个地图链接。",
 exitFreeT:"$0 韩国一页免费表",exitFreeS:"$0 · 只要邮箱、免信用卡 · PDF 链接寄到邮箱",
 exitPaidT:"$4.99 · 72 小时通行证 — 全部 109 处",exitPaidS:"72 小时 · 营业时间、价格、两种地图链接 · 含税",
 exitFullT:"$6.99 · 7 天通行证 — 全部 109 处",exitFullS:"7 天 · 营业时间、价格、两种地图链接 · 含税",

@@ -4,7 +4,7 @@
    Phases: before departure -> just landed -> in the city, max 3 actions
    per phase (2091 A-5). Copy swap replaces the old free/paid wording
    (old free/locked counts and prices) with the pass wording
-   in the DOM text only; the free 1-page PDF wording is kept. */
+   in the DOM text only. */
 (function () {
   'use strict';
   var cfg = window.KTB_PASS || {};
@@ -21,27 +21,27 @@
   var T = {
     en: { phases: ['Before you fly', 'Just landed', 'In the city'],
       items: [
-        [['Arrival checklist', L + '/tools/arrival-checklist/'], ['Get the pass', '#ktb-pass'], ['Free 1-page PDF', '/free/']],
+        [['Arrival checklist', L + '/tools/arrival-checklist/'], ['Get the pass', '#ktb-pass']],
         [['Airport transfer', '/tools/airport-transfer/'], ['Subway cost calculator', '/tools/subway-cost-calc/'], ['Live alerts', '/alerts/']],
         [['109 verified places', '/hub/nearby/'], ['Day route builder', '/tools/day-route/'], ['Korean phrases', '/hub/speak/']]] },
     ja: { phases: ['出発前', '到着直後', 'ソウル市内'],
       items: [
-        [['到着チェックリスト', L + '/tools/arrival-checklist/'], ['パスを購入', '#ktb-pass'], ['無料1ページチェック表', '/free/']],
+        [['到着チェックリスト', L + '/tools/arrival-checklist/'], ['パスを購入', '#ktb-pass']],
         [['空港からの移動', '/tools/airport-transfer/'], ['地下鉄料金計算', '/tools/subway-cost-calc/'], ['リアルタイム情報', '/alerts/']],
         [['検証済み109スポット', '/hub/nearby/'], ['1日ルート作成', '/tools/day-route/'], ['韓国語フレーズ', '/hub/speak/']]] },
     tw: { phases: ['出發前', '抵達後', '首爾市區'],
       items: [
-        [['抵達清單', L + '/tools/arrival-checklist/'], ['購買通行證', '#ktb-pass'], ['免費一頁清單', '/free/']],
+        [['抵達清單', L + '/tools/arrival-checklist/'], ['購買通行證', '#ktb-pass']],
         [['機場交通', '/tools/airport-transfer/'], ['地鐵費用計算', '/tools/subway-cost-calc/'], ['即時通知', '/alerts/']],
         [['109個驗證地點', '/hub/nearby/'], ['一日路線規劃', '/tools/day-route/'], ['韓語會話', '/hub/speak/']]] },
     cn: { phases: ['出发前', '抵达后', '首尔市区'],
       items: [
-        [['抵达清单', L + '/tools/arrival-checklist/'], ['购买通行证', '#ktb-pass'], ['免费一页清单', '/free/']],
+        [['抵达清单', L + '/tools/arrival-checklist/'], ['购买通行证', '#ktb-pass']],
         [['机场交通', '/tools/airport-transfer/'], ['地铁费用计算', '/tools/subway-cost-calc/'], ['实时提醒', '/alerts/']],
         [['109个验证地点', '/hub/nearby/'], ['一日路线规划', '/tools/day-route/'], ['韩语会话', '/hub/speak/']]] },
     es: { phases: ['Antes de volar', 'Al aterrizar', 'En la ciudad'],
       items: [
-        [['Lista de llegada', L + '/tools/arrival-checklist/'], ['Comprar el pase', '#ktb-pass'], ['PDF gratuito de 1 página', '/free/']],
+        [['Lista de llegada', L + '/tools/arrival-checklist/'], ['Comprar el pase', '#ktb-pass']],
         [['Traslado del aeropuerto', '/tools/airport-transfer/'], ['Calculadora del metro', '/tools/subway-cost-calc/'], ['Alertas en vivo', '/alerts/']],
         [['109 lugares verificados', '/hub/nearby/'], ['Ruta de un día', '/tools/day-route/'], ['Frases en coreano', '/hub/speak/']]] }
   }[lang];
