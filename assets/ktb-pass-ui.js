@@ -15,7 +15,7 @@
   if (!api) return;
 
   var S = {
-    en: { title: 'Korea Travel Bible Pass', most: 'Most chosen', buy: 'Get this pass',
+    en: { title: 'Korea Travel Bible Pass', most: 'Most chosen', buy: 'Get this pass', trialLink: 'Try 24h free',
       soon: 'Checkout opens soon', start: 'Start using', extend: 'Extend', restart: 'Start again',
       cancel: 'Cancel', revert: 'Undo start', support: 'Contact support',
       desc: { '24h': 'One full day in the city', '72h': 'A long weekend, covered',
@@ -39,7 +39,7 @@
       trialDown: "Can't start the trial right now. Try again in a moment.",
       revertShort: 'Undo', upgrade: 'Upgrade',
       leftH: '{h}h {m}m', leftD: '{d}d {h}h' },
-    ja: { title: 'Korea Travel Bible パス', most: '一番人気', buy: 'このパスを購入',
+    ja: { title: 'Korea Travel Bible パス', most: '一番人気', buy: 'このパスを購入', trialLink: '24時間を無料で試す',
       soon: '購入はまもなく開始', start: '使用を開始', extend: '延長', restart: 'もう一度開始',
       cancel: 'キャンセル', revert: '開始を取り消す', support: 'サポートに連絡',
       desc: { '24h': '街で過ごす丸1日', '72h': '長い週末をまるごと', '7d': '時間を気にせず1週間',
@@ -63,7 +63,7 @@
       trialDown: '今は体験を開始できません。少し待ってからもう一度お試しください。',
       revertShort: '取り消す', upgrade: 'アップグレード',
       leftH: '{h}時間{m}分', leftD: '{d}日{h}時間' },
-    tw: { title: 'Korea Travel Bible 通行證', most: '最多人選', buy: '購買此通行證',
+    tw: { title: 'Korea Travel Bible 通行證', most: '最多人選', buy: '購買此通行證', trialLink: '免費試用 24 小時',
       soon: '結帳即將開放', start: '開始使用', extend: '延長', restart: '重新開始',
       cancel: '取消', revert: '撤銷開始', support: '聯絡客服',
       desc: { '24h': '在城市完整的一天', '72h': '長週末一次搞定', '7d': '一整週不用看時鐘',
@@ -87,7 +87,7 @@
       trialDown: '目前無法開始體驗，請稍後再試。',
       revertShort: '取消', upgrade: '升級',
       leftH: '{h} 小時 {m} 分', leftD: '{d} 天 {h} 小時' },
-    cn: { title: 'Korea Travel Bible 通行证', most: '最多人选', buy: '购买此通行证',
+    cn: { title: 'Korea Travel Bible 通行证', most: '最多人选', buy: '购买此通行证', trialLink: '免费试用 24 小时',
       soon: '结账即将开放', start: '开始使用', extend: '延长', restart: '重新开始',
       cancel: '取消', revert: '撤销开始', support: '联系客服',
       desc: { '24h': '在城市完整的一天', '72h': '长周末一次搞定', '7d': '一整周不用看时钟',
@@ -111,7 +111,7 @@
       trialDown: '目前无法开始体验，请稍后再试。',
       revertShort: '取消', upgrade: '升级',
       leftH: '{h} 小时 {m} 分', leftD: '{d} 天 {h} 小时' },
-    es: { title: 'Pase Korea Travel Bible', most: 'El más elegido', buy: 'Comprar este pase',
+    es: { title: 'Pase Korea Travel Bible', most: 'El más elegido', buy: 'Comprar este pase', trialLink: 'Prueba 24 h gratis',
       soon: 'La compra abre pronto', start: 'Empezar a usar', extend: 'Ampliar', restart: 'Empezar de nuevo',
       cancel: 'Cancelar', revert: 'Deshacer inicio', support: 'Contactar soporte',
       desc: { '24h': 'Un día completo en la ciudad', '72h': 'Un fin de semana largo, cubierto',
@@ -247,7 +247,11 @@
         '<span class="ktb-pt-price">' + esc(t.price) + '</span></button>';
     });
     html += '</div><button type="button" class="ktb-pass-primary" data-act="buy">' +
-      esc(s.buy) + '</button><p class="ktb-pass-note" data-note hidden></p>';
+      esc(s.buy) + '</button>' +
+      (document.getElementById('ktb-pass-trial')
+        ? '<a class="ktb-pass-trial-link" href="#ktb-pass-trial">' + esc(s.trialLink || 'Try 24h free') + '</a>'
+        : '') +
+      '<p class="ktb-pass-note" data-note hidden></p>';
     el.innerHTML = html;
     track('pass_view', selected, c.mode);
     var buyBtn = el.querySelector('[data-act="buy"]');

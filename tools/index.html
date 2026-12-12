@@ -11,7 +11,7 @@
   if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#fcfaf7">
+<meta name="theme-color" content="#fffbf6">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <title>Free Korea travel tools 2026: fares, cards, checklist</title>
 <meta name="description" content="Nine free Korea travel tools, no login: fares, night buses, lockers, cards to show, K-ETA, transit costs, a day route, a map and the booking check.">
@@ -24,16 +24,16 @@
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/">
-<meta property="og:title" content="Free Korea travel tools — show cards, arrival checklist, transit cost, day route, transit map">
-<meta property="og:description" content="Nine browser tools, no login: fares, Korean cards to show, the K-ETA checklist, transit costs, a Seoul day route, the transit map, the night-arrival plan, the locker check and which app books a Korean restaurant.">
+<meta property="og:title" content="Free Korea travel tools 2026: fares, cards, checklist">
+<meta property="og:description" content="Nine free Korea travel tools, no login: fares, night buses, lockers, cards to show, K-ETA, transit costs, a day route, a map and the booking check.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/tools/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Free Korea travel tools — show cards, arrival checklist, transit cost, day route, transit map">
-<meta name="twitter:description" content="Nine browser tools, no login: fares, Korean cards to show, the K-ETA checklist, transit costs, a Seoul day route, the transit map, the night-arrival plan, the locker check and which app books a Korean restaurant.">
+<meta name="twitter:title" content="Free Korea travel tools 2026: fares, cards, checklist">
+<meta name="twitter:description" content="Nine free Korea travel tools, no login: fares, night buses, lockers, cards to show, K-ETA, transit costs, a day route, a map and the booking check.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,7 +41,7 @@
   "name": "Free Korea travel tools (2026)",
   "url": "https://koreatravelbible.com/tools/",
   "description": "Free, login-free browser tools for travelling in Korea in 2026 — airport-to-hotel fares by area, a Korean restaurant order and allergy card, a K-ETA and e-Arrival Card checklist, an airport and daily transit cost calculator, and a Seoul day-route builder for 2–5 places — plus a Seoul transit map for tourists.",
-  "inLanguage": ["en", "es"],
+  "inLanguage": ["en", "es", "ja", "zh-Hant", "zh-Hans"],
   "isPartOf": {"@type": "WebSite", "name": "Korea Travel Bible", "url": "https://koreatravelbible.com/"},
   "publisher": {"@type": "Organization", "name": "Korea Travel Bible"},
   "mainEntity": {
@@ -61,39 +61,61 @@
 }
 </script>
 <style>
-:root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55}
+/* /tools/ index — 2026-12-12 (#101684·#101704·#101721): the same cream/coral/charcoal
+   palette, 18px cards, 10px gap and compact padding as the home feed and /hub/nearby/,
+   so the tools read as one board. Nine tools, 2 columns at 390px, the transit map
+   full-width to close the grid. Coral is the action colour only: the button and the
+   card border on the open state. */
+:root{--coral:#f0643c;--coral-ink:#b23a1f;--coral-soft:#fff1e8;--cream:#fffbf6;--card:#fff;
+--ink:#2b2320;--ink2:#756a62;--line:#efe5d8;--r:18px}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.55;
-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--cream);color:var(--ink);font-size:16px;line-height:1.5;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","PingFang SC","PingFang TC","Noto Sans KR","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
 .wrap{max-width:620px;margin:0 auto;padding:0 14px}
-header{background:linear-gradient(168deg,#fdf9f3 0%,#faf1e5 58%,#f6e9d8 100%);color:var(--ink);border-bottom:1px solid #f0e4d3;padding:20px 0 16px}
-.kicker{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a9512c;font-weight:700}
-h1{font-size:22px;line-height:1.3;margin:5px 0 6px}
-header p{margin:0;font-size:13px;color:var(--ink2)}
-.langs{display:flex;gap:6px;margin-top:12px}
-.langs button{font:600 12.5px/1 inherit;padding:7px 12px;border-radius:999px;border:1px solid #e6d8c6;
-background:#fffdfa;color:var(--ink2);cursor:pointer}
-.langs button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
-main{padding:16px 0 30px}
-a.tool{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;
-padding:14px;margin:0 0 11px;box-shadow:0 1px 2px rgba(43,38,32,.04)}
-a.tool h2{margin:0 0 5px;font-size:16.5px;color:var(--brand)}
-a.tool p{margin:0;font-size:13.5px;color:var(--ink2)}
-a.tool .go{display:inline-block;margin-top:9px;font:700 12.5px/1 inherit;color:#fff;background:var(--brand);padding:9px 12px;border-radius:9px}
-a.tool .meta{font-size:11.5px;color:#9a9184;margin-top:8px}
-.note{font-size:12.5px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;padding:10px 11px}
-footer{border-top:1px solid var(--line);margin-top:16px;padding:16px 0 26px;font-size:12px;color:#7a6f60}
-footer a{color:var(--brand);font-weight:600}
-.links{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0}
-.exitb{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin:0}
-.exitb-k{font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:#9a9184;margin:0;font-weight:700}
-.exitb-t{font-size:14px;font-weight:800;margin:3px 0 3px;color:var(--ink)}
+header{padding:12px 0 8px}
+header .ktb-brandrow{margin:0 0 6px}
+.kicker{font-size:10.6px;letter-spacing:.11em;text-transform:uppercase;color:var(--coral-ink);font-weight:800}
+h1{font-size:20px;line-height:1.26;margin:4px 0 4px;letter-spacing:-.01em;font-weight:800}
+header p{margin:0;font-size:12.8px;line-height:1.45;color:var(--ink2)}
+.langs{display:flex;gap:6px;margin-top:10px}
+.langs button{min-height:34px;font:800 12px/1 inherit;padding:0 12px;border-radius:999px;
+border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{padding:4px 0 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+a.tc{display:flex;flex-direction:column;gap:5px;min-width:0;background:var(--card);
+border:1px solid var(--line);border-radius:var(--r);padding:12px;text-decoration:none;color:inherit;
+box-shadow:0 2px 12px rgba(32,26,23,.07);-webkit-tap-highlight-color:transparent}
+a.tc:active{border-color:rgba(240,100,60,.55);transform:scale(.995)}
+a.tc:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+a.tc--wide{grid-column:1/-1}
+.tc-i{width:32px;height:32px;border-radius:10px;background:var(--coral-soft);
+display:flex;align-items:center;justify-content:center;font-size:17px;line-height:1}
+.tc-t{font-size:14px;font-weight:800;line-height:1.28;color:var(--ink);
+display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tc-d{font-size:11.8px;line-height:1.38;color:var(--ink2);
+display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tc-g{align-self:flex-start;margin-top:auto;padding:5px 10px;border-radius:999px;
+background:var(--coral);color:#fff;font-size:11px;font-weight:800;line-height:1.2;letter-spacing:.01em}
+@media(max-width:359px){.grid{grid-template-columns:1fr}a.tc--wide{grid-column:auto}}
+.note{margin:14px 0 0;padding:11px 12px;background:#fff;border:1px solid var(--line);
+border-left:3px solid var(--coral);border-radius:12px;font-size:11.8px;line-height:1.55;color:var(--ink2)}
+.note a{color:var(--coral-ink);font-weight:700}
+.exitb{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:13px;margin:14px 0 0}
+.exitb-k{font-size:10.4px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral-ink);margin:0;font-weight:800}
+.exitb-t{font-size:15px;font-weight:800;margin:3px 0 2px;color:var(--ink)}
 .exitb-d{font-size:12px;color:var(--ink2);margin:0 0 9px}
-.exitb a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:9px;padding:8px 10px;margin:0 0 6px}
-.exitb a:last-child{margin:0}
-.exitb b{display:block;font-size:13px;font-weight:700;color:var(--brand);line-height:1.35}
-.exitb span{display:block;font-size:11px;color:#7a6f60;margin-top:1px;line-height:1.4}
+.exitb>a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);
+border-radius:12px;padding:9px 11px;margin:0 0 6px}
+.exitb>a:last-child{margin:0}
+.exitb b{display:block;font-size:13px;font-weight:800;color:var(--ink);line-height:1.35}
+.exitb span{display:block;font-size:11px;color:var(--ink2);margin-top:1px;line-height:1.4}
+.exitb #exitPaid{border-color:rgba(240,100,60,.45);background:#fffaf6}
+.exitb #exitPaid b{color:var(--coral-ink)}
+footer{border-top:1px solid var(--line);margin-top:16px;padding:14px 0 24px;font-size:12px;color:var(--ink2)}
+footer a{color:var(--coral-ink);font-weight:700}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 8px}
 </style>
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
 <!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
@@ -116,84 +138,86 @@ footer a{color:var(--brand);font-weight:600}
 <body>
 <header>
   <div class="wrap">
-    <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tools</div></div>
-    <h1 data-i18n="h1">Nine free tools for a Korea trip — cards, fares, a checklist, transit, a route, a map, the last train, the locker and the booking check</h1>
-    <p data-i18n="sub">No login, no app. They run in the browser and compute everything on the phone.</p>
+    <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="44" height="44" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tools</div></div>
+    <h1 data-i18n="h1">Nine free Korea travel tools — fares, cards, routes</h1>
+    <p data-i18n="sub">No login, no app. Everything is computed on your phone.</p>
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
 </header>
 <main class="wrap">
-  <a class="tool" href="/tools/order-card/" id="t1">
-    <h2 data-i18n="title1">1 · Korean cards to show: taxi, bus, pharmacy, Olive Young</h2>
-    <p data-i18n="desc1">Five tabs, one screen: the taxi card for the driver (your address in large type, stop here, the trunk, a foreign card, T-money, the toll), the bus card — does this bus go to Seoul Station, tell me when to get off — with the cash top-up line for a convenience-store counter, pharmacy lines by symptom, Olive Young product and tax-refund lines, and the restaurant order and allergy card. Korean large enough to hold up, with copy and read-aloud.</p>
-    <span class="go" data-i18n="go1">Open the cards</span>
-    <div class="meta" data-i18n="meta1">EN · ES · 日本語 · 繁中 · 简体 · 5 tabs · 12 dishes, 8 allergy lines, 6 taxi, 10 bus stops, 9 pharmacy, 8 Olive Young</div>
-  </a>
-  <a class="tool" href="/tools/arrival-checklist/" id="t2">
-    <h2 data-i18n="title2">2 · Korea arrival checklist 2026–2027</h2>
-    <p data-i18n="desc2">Choose your nationality and arrival date: the K-ETA exemption is dated to 31 December 2027, and the free e-Arrival Card has its own three-day window. Plus the T-money, Climate Card and WOWPASS picker and twelve things to check before you fly.</p>
-    <span class="go" data-i18n="go2">Open the checklist</span>
-    <div class="meta" data-i18n="meta2">EN · ES · 22 exempt countries checked against k-eta.go.kr</div>
-  </a>
-  <a class="tool" href="/tools/subway-cost-calc/" id="t3">
-    <h2 data-i18n="title3">3 · Airport to city &amp; daily transit cost</h2>
-    <p data-i18n="desc3">AREX Express, AREX all-stop, the airport limousine and the Climate Card passes, priced for your own days and rides — with the break-even line for each pass.</p>
-    <span class="go" data-i18n="go3">Open the calculator</span>
-    <div class="meta" data-i18n="meta3">EN · 日本語 · 繁中 · 简体 · ES · fares checked 2026-12-04</div>
-  </a>
-  <a class="tool" href="/tools/day-route/" id="t5">
-    <h2 data-i18n="title5">4 · Today's Seoul route: pick 2–5 places</h2>
-    <p data-i18n="desc5">Tap the places you want today — Myeongdong, Gyeongbokgung, Seongsu, Hongdae — and the page orders them: the subway line or the 01A/402 bus, the minutes for each hop, one free place to see at every stop, the T-money checklist, and the way back to your hotel with the last-train warning. One link sends the whole route to whoever you are travelling with.</p>
-    <span class="go" data-i18n="go5">Build today's route</span>
-    <div class="meta" data-i18n="meta5">EN · 日本語 · 繁中 · 简体 · ES · 18 areas · shareable link</div>
-  </a>
-  <a class="tool" href="/tools/airport-transfer/" id="t6">
-    <h2 data-i18n="title6">5 · Incheon Airport to your hotel: what it costs</h2>
-    <p data-i18n="desc6">Pick your hotel area — Myeongdong, Seoul Station, Hongdae, Gangnam, Jamsil and four more — and see the AREX Express and all-stop trains, the airport limousine (route number and stop) and the taxi (Seoul's fixed airport zone fare, or the official meter) side by side, per person and for your group, day or night. Includes a free iframe widget for blogs.</p>
-    <span class="go" data-i18n="go6">Open the fare calculator</span>
-    <div class="meta" data-i18n="meta6">EN · 日本語 · 繁中 · 简体 · ES · 9 hotel areas · fares checked 2026-12-09</div>
-  </a>
-  <a class="tool" href="/tools/night-arrival/" id="t7">
-    <h2 data-i18n="title7">6 · Incheon Airport after the last train: night bus, taxi or 05:08</h2>
-    <p data-i18n="desc7">Landing after 21:00? Enter the terminal, the landing time and the area of Seoul: the last AREX train, the four night buses N6701, N6002, N6703 and N6000 (every departure, ₩17,000–18,000), the two empty hours at 01:45–03:20 and the fixed taxi fare, all dated from the operators' own timetables.</p>
-    <span class="go" data-i18n="go7">Open the night-arrival tool</span>
-    <div class="meta" data-i18n="meta7">EN · 日本語 · 繁中 · 简体 · ES · times checked 2026-12-09</div>
-  </a>
-  <a class="tool" href="/tools/locker-fit/" id="t8">
-    <h2 data-i18n="title8">7 · Will your suitcase fit the subway locker? S, M or L</h2>
-    <p data-i18n="desc8">Seoul Metro's T-Locker is 50 cm wide and 60 cm high in all three sizes — only the depth differs (30, 45, 90 cm). Pick a 20, 24, 28 or 32-inch case, or type its three sides: the page says which box takes it, how it goes in, the price for your hours (₩2,200 / 3,300 / 4,400 for four hours on a weekday) and when the staffed counter or a luggage shop is the better answer.</p>
-    <span class="go" data-i18n="go8">Check your case</span>
-    <div class="meta" data-i18n="meta8">EN · 日本語 · 繁中 · 简体 · ES · sizes and fares checked 2026-12-09</div>
-  </a>
-  <a class="tool" href="/tools/booking-app-check/" id="t9">
-    <h2 data-i18n="title9">8 · Restaurant booking without a Korean phone number</h2>
-    <p data-i18n="desc9">CATCHTABLE Global needs no Korean number, Naver Map takes a passport, while the Korean CatchTable app and Tabling sign members up with a Korean carrier number and a PASS/KCB identity check. Pick the app the restaurant uses: the page says whether you can book, queue or only walk in, with the deposit, cancellation and no-show rules in numbers.</p>
-    <span class="go" data-i18n="go9">Check your restaurant</span>
-    <div class="meta" data-i18n="meta9">EN · 日本語 · 繁中 · 简体 · ES · conditions checked 2026-12-09</div>
-  </a>
-  <a class="tool" href="/tools/seoul-transit-map/" id="t4">
-    <h2 data-i18n="title4">＋ Seoul transit map for tourists</h2>
-    <p data-i18n="desc4">One schematic with the lines a visitor actually rides: AREX from Incheon, the Line 2 loop, the palace and Myeongdong axis on Lines 3 and 4, and 5 and 6 — plus the 6001, 6002 and 6015 airport limousines and the N night buses with their departure times.</p>
-    <span class="go" data-i18n="go4">Open the transit map</span>
-    <div class="meta" data-i18n="meta4">EN · ES · 日本語 · 繁中 · 简体 · every station in four scripts</div>
-  </a>
-  <p class="note" data-i18n="note">These pages are independent: no booking or agency service. The third-party scripts are the site-wide Google Analytics 4 tag, which counts visits anonymously, Google AdSense, which serves the ads that keep the site free (turn personalised ads off at adssettings.google.com), and a partner-link script that reports the clicks on the affiliate links we build by hand (its automatic link switching is off, so no link on the page is rewritten) — /privacy.html has the full list. Fares and rules change by announcement, so the operator's own page is always the final word.</p>
+  <div class="grid">
+    <a class="tc" href="/tools/order-card/" data-tool="order-card">
+      <span class="tc-i" aria-hidden="true">🗣️</span>
+      <span class="tc-t" data-i18n="t1">Cards to show</span>
+      <span class="tc-d" data-i18n="d1">Taxi, bus, pharmacy, menu in Korean</span>
+      <span class="tc-g" data-i18n="open">Open</span>
+    </a>
+    <a class="tc" href="/tools/arrival-checklist/" data-tool="arrival-checklist">
+      <span class="tc-i" aria-hidden="true">🛂</span>
+      <span class="tc-t" data-i18n="t2">Arrival checklist</span>
+      <span class="tc-d" data-i18n="d2">K-ETA, e-Arrival Card, 12 checks</span>
+      <span class="tc-g" data-i18n="open">Open</span>
+    </a>
+    <a class="tc" href="/tools/subway-cost-calc/" data-tool="subway-cost-calc">
+      <span class="tc-i" aria-hidden="true">💳</span>
+      <span class="tc-t" data-i18n="t3">Transit cost</span>
+      <span class="tc-d" data-i18n="d3">Airport to city, Climate Card vs T-money</span>
+      <span class="tc-g" data-i18n="open">Open</span>
+    </a>
+    <a class="tc" href="/tools/day-route/" data-tool="day-route">
+      <span class="tc-i" aria-hidden="true">🧭</span>
+      <span class="tc-t" data-i18n="t4">Today's route</span>
+      <span class="tc-d" data-i18n="d4">Pick 2–5 places, get the order</span>
+      <span class="tc-g" data-i18n="open">Open</span>
+    </a>
+    <a class="tc" href="/tools/airport-transfer/" data-tool="airport-transfer">
+      <span class="tc-i" aria-hidden="true">🚕</span>
+      <span class="tc-t" data-i18n="t5">Airport → hotel</span>
+      <span class="tc-d" data-i18n="d5">AREX, limousine, taxi by area</span>
+      <span class="tc-g" data-i18n="open">Open</span>
+    </a>
+    <a class="tc" href="/tools/night-arrival/" data-tool="night-arrival">
+      <span class="tc-i" aria-hidden="true">🌙</span>
+      <span class="tc-t" data-i18n="t6">After the last train</span>
+      <span class="tc-d" data-i18n="d6">Night bus, taxi or the 05:08</span>
+      <span class="tc-g" data-i18n="open">Open</span>
+    </a>
+    <a class="tc" href="/tools/locker-fit/" data-tool="locker-fit">
+      <span class="tc-i" aria-hidden="true">🧳</span>
+      <span class="tc-t" data-i18n="t7">Locker fit</span>
+      <span class="tc-d" data-i18n="d7">Does your case fit S, M or L?</span>
+      <span class="tc-g" data-i18n="open">Open</span>
+    </a>
+    <a class="tc" href="/tools/booking-app-check/" data-tool="booking-app-check">
+      <span class="tc-i" aria-hidden="true">📅</span>
+      <span class="tc-t" data-i18n="t8">Booking check</span>
+      <span class="tc-d" data-i18n="d8">A table without a Korean number</span>
+      <span class="tc-g" data-i18n="open">Open</span>
+    </a>
+    <a class="tc tc--wide" href="/tools/seoul-transit-map/" data-tool="seoul-transit-map">
+      <span class="tc-i" aria-hidden="true">🚇</span>
+      <span class="tc-t" data-i18n="t9">Seoul transit map</span>
+      <span class="tc-d" data-i18n="d9">AREX, lines 2–6, airport buses</span>
+      <span class="tc-g" data-i18n="open">Open</span>
+    </a>
+  </div>
+  <p class="note"><span data-i18n="note">Independent pages: no booking or agency service. Google Analytics 4 counts visits anonymously, AdSense serves the ads, and one partner script counts clicks on the affiliate links we write by hand. Fares and rules change: the operator's own page is the final word. The full list is in the</span> <a href="/privacy.html" data-i18n="noteLink">privacy policy</a>.</p>
   <section class="exitb">
     <p class="exitb-k" data-i18n="exitK">Next step</p>
     <p class="exitb-t" data-i18n="exitT">Three ways to take it with you</p>
-    <p class="exitb-d" data-i18n="exitD">The one-page cheat sheet is free; the 72-hour pass — all 109 places opens each place in Naver Map with one tap.</p>
+    <p class="exitb-d" data-i18n="exitD">The one-page sheet is free; the 72-hour pass opens all 109 places.</p>
     <a data-ktb-placement="tool_result" id="exitFree" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" rel="noopener" target="_blank">
       <b data-i18n="exitFreeT">$0 Free 1-Page Korea Cheat Sheet</b>
       <span data-i18n="exitFreeS">$0 · email only, no card · the PDF link comes by email</span>
     </a>
-    <p class="ktb-norefund">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.</p>
+    <p class="ktb-norefund"><span data-i18n="nrf">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception —</span> <a href="/terms.html#refund" data-i18n="nrfLink">refund terms</a>.</p>
     <a data-ktb-placement="tool_result" id="exitPaid" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" rel="noopener" target="_blank">
-      <b data-i18n="exitPaidT">$4.99 · 1-Tap 109-Spot Naver 72-hour pass</b>
-      <span data-i18n="exitPaidS">109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them</span>
+      <b data-i18n="exitPaidT">$4.99 · 72-hour pass — all 109 places</b>
+      <span data-i18n="exitPaidS">72 hours · hours, prices and both map links · tax included</span>
     </a>
     <a data-ktb-placement="tool_result" id="exitFull" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" rel="noopener" target="_blank">
-      <b>$6.99 · Complete Korea Local Kit 2026</b>
-      <span>7-day pass with a 72-hour plan + the 72-hour pass (PDF 36 spots · KML 109 pins) · tax included</span>
+      <b data-i18n="exitFullT">$6.99 · 7-day pass — all 109 places</b>
+      <span data-i18n="exitFullS">7 days · hours, prices and both map links · tax included</span>
     </a>
   </section>
   <footer>
@@ -201,7 +225,7 @@ footer a{color:var(--brand);font-weight:600}
       <a href="/" rel="noopener" data-i18n="bible">Korea Travel Bible</a>
       <a href="/free/" data-i18n="freeMap">Free preview map (A4)</a>
       <a href="/es/" hreflang="es" data-i18n="esHub">Guía en español</a>
-      <a href="/korea-japan/" data-i18n="kj">Korea + Japan dual trip</a>
+      <a href="/korea-japan/" data-i18n="kj">Korea + Japan trip</a>
     </div>
     <p data-i18n="foot">Korea Travel Bible · © 2026. Facts dated 2026-11-28.</p>
   </footer>
@@ -210,98 +234,150 @@ footer a{color:var(--brand);font-weight:600}
 (function(){
 "use strict";
 var T={
-en:{kicker:"Korea Travel Bible · free tools",h1:"Nine free tools for a Korea trip — cards, fares, a checklist, transit, a route, a map, the last train, the locker and the booking check",
-sub:"No login, no app. They run in the browser and compute everything on the phone.",
-title1:"1 · Korean cards to show: taxi, bus, pharmacy, Olive Young",
-desc1:"Five tabs on one screen: the taxi card for the driver (your address in large type, stop here, the trunk, a foreign card, T-money, the toll), the bus card — does this bus go to Seoul Station, tell me when to get off — with the cash top-up line for a convenience-store counter, pharmacy lines by symptom, Olive Young product and tax-refund lines, and the restaurant order and allergy card. Korean large enough to hold up, with copy and read-aloud.",
-go1:"Open the cards",meta1:"EN · ES · 日本語 · 繁中 · 简体 · 5 tabs · dishes, allergies, taxi, bus, pharmacy, Olive Young",
-title2:"2 · Korea arrival checklist 2026–2027",
-desc2:"Choose your nationality and arrival date: the K-ETA exemption is dated to 31 December 2027, and the free e-Arrival Card has its own three-day window. Plus the T-money, Climate Card and WOWPASS picker and twelve things to check before you fly.",
-go2:"Open the checklist",meta2:"EN · ES · 22 exempt countries checked against k-eta.go.kr",
-title3:"3 · Seoul airport bus, subway & Climate Card calculator",
-desc3:"AREX Express, AREX all-stop, the airport limousine and the Climate Card passes, priced for your own days and rides — with the break-even line for each pass.",
-go3:"Open the calculator",meta3:"EN · 日本語 · 繁中 · 简体 · ES · fares checked 2026-12-04",
-title6:"5 · Incheon Airport to your hotel: what it costs",
-title7:"6 · Incheon Airport after the last train: night bus, taxi or 05:08",title8:"7 · Will your suitcase fit the subway locker? S, M or L",desc8:"All three T-Locker boxes are 50 cm wide and 60 cm high; only the depth changes (30, 45, 90 cm). Pick a case or type its three sides: the box, the way in, the price for your hours and the staffed-counter alternative.",go8:"Check your case",meta8:"EN · 日本語 · 繁中 · 简体 · ES · sizes and fares checked 2026-12-09",
-title9:"8 · Restaurant booking without a Korean phone number",desc9:"CATCHTABLE Global needs no Korean number, Naver Map takes a passport, while the Korean CatchTable app and Tabling sign members up with a Korean carrier number and a PASS/KCB identity check. Pick the app the restaurant uses: the page says whether you can book, queue or only walk in, with the deposit, cancellation and no-show rules in numbers.",go9:"Check your restaurant",meta9:"EN · 日本語 · 繁中 · 简体 · ES · conditions checked 2026-12-09",desc7:"Landing after 21:00? Enter the terminal, the landing time and the area of Seoul: the last AREX train, the four night buses N6701, N6002, N6703 and N6000 with every departure (₩17,000–18,000), the two empty hours between 01:45 and 03:20, and the fixed taxi fare — all from the operators' own 2026 timetables.",go7:"Open the night-arrival tool",meta7:"EN · 日本語 · 繁中 · 简体 · ES · times checked 2026-12-09",
-desc6:"Pick your hotel area and compare the AREX trains, the airport limousine (route number and stop) and the taxi — Seoul's fixed airport zone fare or the official meter — per person and for your group. Free iframe widget for blogs.",
-go6:"Open the fare calculator",meta6:"EN · 日本語 · 繁中 · 简体 · ES · 9 hotel areas · fares checked 2026-12-09",
-title4:"＋ Seoul transit map for tourists",
-desc4:"One schematic with the lines a visitor actually rides: AREX from Incheon, the Line 2 loop, the palace and Myeongdong axis on Lines 3 and 4, and 5 and 6 — plus the 6001, 6002 and 6015 airport limousines and the N night buses with their departure times.",
-go4:"Open the transit map",meta4:"EN · ES · 日本語 · 繁中 · 简体 · every station in four scripts",
-title5:"4 · Today's Seoul route: pick 2–5 places",
-desc5:"Tap the places you want today — Myeongdong, Gyeongbokgung, Seongsu, Hongdae — and the page orders them: the subway line or the 01A/402 bus, the minutes for each hop, one free place to see at every stop, the T-money checklist, and the way back to your hotel with the last-train warning. One link sends the whole route to whoever you are travelling with.",
-go5:"Build today's route",meta5:"EN · 日本語 · 繁中 · 简体 · ES · 18 areas · shareable link",
-note:"These pages are independent: no booking or agency service. The third-party scripts are the site-wide Google Analytics 4 tag, which counts visits anonymously, Google AdSense, which serves the ads that keep the site free (turn personalised ads off at adssettings.google.com), and a partner-link script that reports the clicks on the affiliate links we build by hand (its automatic link switching is off, so no link on the page is rewritten) — /privacy.html has the full list. Fares and rules change by announcement, so the operator's own page is always the final word.",
-bible:"Korea Travel Bible",freeMap:"Free preview map (A4)",esHub:"Guía en español",kj:"Korea + Japan dual trip",
+en:{kicker:"Korea Travel Bible · free tools",
+h1:"Nine free Korea travel tools — fares, cards, routes",
+sub:"No login, no app. Everything is computed on your phone.",open:"Open",
+t1:"Cards to show",d1:"Taxi, bus, pharmacy, menu in Korean",
+t2:"Arrival checklist",d2:"K-ETA, e-Arrival Card, 12 checks",
+t3:"Transit cost",d3:"Airport to city, Climate Card vs T-money",
+t4:"Today's route",d4:"Pick 2–5 places, get the order",
+t5:"Airport → hotel",d5:"AREX, limousine, taxi by area",
+t6:"After the last train",d6:"Night bus, taxi or the 05:08",
+t7:"Locker fit",d7:"Does your case fit S, M or L?",
+t8:"Booking check",d8:"A table without a Korean number",
+t9:"Seoul transit map",d9:"AREX, lines 2–6, airport buses",
+note:"Independent pages: no booking or agency service. Google Analytics 4 counts visits anonymously, AdSense serves the ads, and one partner script counts clicks on the affiliate links we write by hand. Fares and rules change: the operator's own page is the final word. The full list is in the",noteLink:"privacy policy",
+nrf:"Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception —",nrfLink:"refund terms",
 exitK:"Next step",exitT:"Three ways to take it with you",
-exitD:"The one-page cheat sheet is free; the 72-hour pass — all 109 places opens each place in Naver Map with one tap.",
+exitD:"The one-page sheet is free; the 72-hour pass opens all 109 places.",
 exitFreeT:"$0 Free 1-Page Korea Cheat Sheet",exitFreeS:"$0 · email only, no card · the PDF link comes by email",
-exitPaidT:"$4.99 · 1-Tap 109-Spot Naver 72-hour pass",exitPaidS:"109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them",
+exitPaidT:"$4.99 · 72-hour pass — all 109 places",exitPaidS:"72 hours · hours, prices and both map links · tax included",
+exitFullT:"$6.99 · 7-day pass — all 109 places",exitFullS:"7 days · hours, prices and both map links · tax included",
+bible:"Korea Travel Bible",freeMap:"Free preview map (A4)",esHub:"Guía en español",kj:"Korea + Japan trip",
 foot:"Korea Travel Bible · © 2026. Facts dated 2026-11-28."},
-es:{kicker:"Korea Travel Bible · herramientas gratis",h1:"Nueve herramientas gratis para tu viaje a Corea: tarjetas, lista, transporte, ruta, aeropuerto, mapa, el último tren, la taquilla y las reservas",
-sub:"Sin registro y sin app. Funcionan en el navegador y calculan todo en el teléfono.",
-title1:"1 · Tarjetas para enseñar en coreano: taxi, bus, farmacia, Olive Young",
-desc1:"Cinco pestañas en una pantalla: la tarjeta de taxi para el conductor (tu dirección en grande, pare aquí, maletero, tarjeta extranjera, T-money, peaje), la de bus —¿va este bus a la Estación de Seúl? avíseme cuándo bajarme— con la frase de recarga en efectivo para el mostrador, las líneas de farmacia por síntoma, las de Olive Young y la devolución de impuestos, y la tarjeta de pedir y alergias del restaurante. Coreano en grande para enseñarlo, con copiar y leer en voz alta.",
-go1:"Abrir las tarjetas",meta1:"EN · ES · 日本語 · 繁中 · 简体 · 5 pestañas · platos, alergias, taxi, bus, farmacia, Olive Young",
-title2:"2 · Lista de llegada a Corea 2026–2027",
-desc2:"Eliges nacionalidad y fecha de llegada: la exención de la K-ETA está fechada hasta el 31 de diciembre de 2027 y la tarjeta de llegada gratuita tiene su propia ventana de tres días. Además, el selector T-money, Climate Card y WOWPASS y doce puntos para repasar antes de volar.",
-go2:"Abrir la lista",meta2:"EN · ES · 22 países exentos comprobados en k-eta.go.kr",
-title3:"3 · Calculadora del bus, metro y Climate Card de Seúl",
-desc3:"AREX exprés, AREX con paradas, el bus limusina y los pases Climate Card, con el precio para tus días y tus trayectos, y el punto en que cada pase sale a cuenta.",
-go3:"Abrir la calculadora",meta3:"EN · 日本語 · 繁中 · 简体 · ES · tarifas revisadas el 2026-12-04",
-title6:"5 · Del aeropuerto de Incheon a tu hotel: cuánto cuesta",
-title7:"6 · Aeropuerto de Incheon después del último tren: bus, taxi o el de las 05:08",title8:"7 · ¿Cabe tu maleta en la taquilla del metro? S, M o L",desc8:"Las tres taquillas T-Locker miden 50 cm de ancho y 60 de alto; solo cambia el fondo (30, 45, 90 cm). Elige una maleta o escribe sus tres lados: la taquilla, cómo entra, el precio según tus horas y la alternativa del mostrador atendido.",go8:"Comprobar mi maleta",meta8:"EN · 日本語 · 繁中 · 简体 · ES · tamaños y tarifas comprobados 2026-12-09",
-title9:"8 · Reservar sin número de teléfono coreano",desc9:"CATCHTABLE Global no pide número coreano, Naver Map acepta el pasaporte y el CatchTable coreano y Tabling exigen un número de operador coreano con verificación PASS/KCB. Elige la app que usa el restaurante: la página dice si puedes reservar, hacer cola o solo presentarte, con las reglas del depósito, la cancelación y el no-show.",go9:"Comprobar mi restaurante",meta9:"EN · 日本語 · 繁中 · 简体 · ES · condiciones comprobadas 2026-12-09",desc7:"¿Aterrizas después de las 21:00? Elige terminal, hora de llegada y zona de Seúl: el último tren AREX, los cuatro buses nocturnos N6701, N6002, N6703 y N6000 con todas sus salidas (₩17.000–18.000), las dos horas vacías entre las 01:45 y las 03:20 y la tarifa fija del taxi, con los horarios oficiales de 2026.",go7:"Abrir la herramienta nocturna",meta7:"EN · 日本語 · 繁中 · 简体 · ES · horarios comprobados 2026-12-09",
-desc6:"Elige la zona de tu hotel y compara los trenes AREX, el bus limusina (número de línea y parada) y el taxi —tarifa fija por zona del aeropuerto u oficial con taxímetro— por persona y para tu grupo. Widget iframe gratis para blogs.",
-go6:"Abrir la calculadora",meta6:"EN · 日本語 · 繁中 · 简体 · ES · 9 zonas · tarifas comprobadas 2026-12-09",
-title4:"＋ Mapa de transporte de Seúl para turistas",
-desc4:"Un solo esquema con las líneas que un visitante de verdad usa: AREX desde Incheon, la línea 2, el eje de palacios y Myeongdong de las líneas 3 y 4, y las líneas 5 y 6, más los buses 6001, 6002 y 6015 y los nocturnos N con sus horas de salida.",
-go4:"Abrir el mapa",meta4:"EN · ES · 日本語 · 繁中 · 简体 · cada estación en cuatro escrituras",
-title5:"4 · La ruta de hoy por Seúl: elige 2–5 lugares",
-desc5:"Tocas los lugares de hoy —Myeongdong, Gyeongbokgung, Seongsu, Hongdae— y la página los ordena: la línea de metro o el bus 01A/402, los minutos de cada tramo, un sitio gratis que ver en cada parada, la lista de T-money y la vuelta al hotel con el aviso del último tren. Un enlace manda la ruta entera a quien viaje contigo.",
-go5:"Crear la ruta de hoy",meta5:"EN · 日本語 · 繁中 · 简体 · ES · 18 zonas · enlace compartible",
-note:"Estas páginas son independientes: sin servicio de reservas ni agencia. Los scripts de terceros son la etiqueta Google Analytics 4 del sitio, que cuenta las visitas de forma anónima, Google AdSense, que sirve los anuncios que mantienen el sitio gratis (puedes desactivar la personalización en adssettings.google.com), y un script que mide los clics de los enlaces de afiliado que creamos a mano (la sustitución automática está desactivada, así que no se reescribe ningún enlace) — /privacy.html tiene la lista completa. Las tarifas y las normas cambian por anuncio, así que la página del operador es siempre la última palabra.",
-bible:"Korea Travel Bible",freeMap:"Mapa de vista previa (A4)",esHub:"Guía en español",kj:"Corea + Japón en un viaje",
+es:{kicker:"Korea Travel Bible · herramientas gratis",
+h1:"Nueve herramientas gratis para tu viaje a Corea",
+sub:"Sin registro y sin app: todo se calcula en tu teléfono.",open:"Abrir",
+t1:"Tarjetas que enseñar",d1:"Taxi, bus, farmacia y menú en coreano",
+t2:"Lista de llegada",d2:"K-ETA, tarjeta de llegada, 12 puntos",
+t3:"Coste de transporte",d3:"Aeropuerto a la ciudad y tarifas diarias",
+t4:"Ruta de hoy",d4:"Elige 2–5 lugares y su orden",
+t5:"Aeropuerto → hotel",d5:"AREX, limusina y taxi por zona",
+t6:"Tras el último tren",d6:"Bus nocturno, taxi o el de las 05:08",
+t7:"¿Cabe en la taquilla?",d7:"Maleta de 20 a 32 pulgadas",
+t8:"¿Puedo reservar?",d8:"Mesa sin número coreano",
+t9:"Mapa de transporte",d9:"AREX, líneas 2–6 y buses del aeropuerto",
+note:"Páginas independientes: sin servicio de reservas ni agencia. Google Analytics 4 cuenta las visitas de forma anónima, AdSense sirve los anuncios y un script de socio cuenta los clics de los enlaces de afiliado que creamos a mano. Las tarifas y las normas cambian: la página del operador es la última palabra. La lista completa está en la",noteLink:"política de privacidad",
+nrf:"Archivo digital: al ser una descarga, no se reembolsa una vez que lo tienes. La excepción es un archivo dañado o un cobro duplicado —",nrfLink:"condiciones de reembolso",
 exitK:"Siguiente paso",exitT:"Tres formas de llevártelo",
-exitD:"La hoja de una página es gratis; el paquete de 109 sitios abre cada lugar en Naver Map con un toque.",
+exitD:"La hoja de una página es gratis; el pase de 72 horas abre los 109 lugares.",
 exitFreeT:"$0 Hoja de Corea gratis de 1 página",exitFreeS:"$0 · solo tu correo, sin tarjeta · el enlace del PDF llega por email",
-exitPaidT:"$4.99 · 109 sitios en Naver Map en 1 toque (English)",exitPaidS:"109 sitios · enlaces a Naver Map + archivos de Google Maps · el PDF detalla 36 · texto en inglés · código hasta el",
-foot:"Korea Travel Bible · © 2026. Datos fechados el 2026-11-28."}
+exitPaidT:"$4.99 · Pase de 72 horas — los 109 lugares",exitPaidS:"72 horas · horarios, precios y enlaces de mapa · IVA incluido",
+exitFullT:"$6.99 · Pase de 7 días — los 109 lugares",exitFullS:"7 días · horarios, precios y enlaces de mapa · IVA incluido",
+bible:"Korea Travel Bible",freeMap:"Mapa de vista previa (A4)",esHub:"Guía en español",kj:"Corea + Japón en un viaje",
+foot:"Korea Travel Bible · © 2026. Datos del 2026-11-28."},
+ja:{kicker:"Korea Travel Bible · 無料ツール",
+h1:"韓国旅行の無料ツール9つ",
+sub:"登録もアプリも不要。計算はすべて端末の中で。",open:"開く",
+t1:"見せる韓国語カード",d1:"タクシー・バス・薬局・注文",
+t2:"入国チェックリスト",d2:"K-ETA・e-Arrival Card・12項目",
+t3:"交通費計算機",d3:"空港から市内へ・1日の交通費",
+t4:"今日の順路",d4:"行きたい2〜5か所を順番に",
+t5:"空港→ホテル",d5:"AREX・リムジン・タクシーを比較",
+t6:"終電のあと",d6:"深夜バス・タクシー・始発05:08",
+t7:"ロッカーに入る？",d7:"スーツケース S・M・L 判定",
+t8:"予約できる？",d8:"韓国の番号なしでレストラン",
+t9:"路線図",d9:"AREX・2〜6号線・空港バス",
+note:"独立したページです（予約・代理店サービスはありません）。Google Analytics 4 は訪問を匿名で集計し、AdSense が広告を配信。提携スクリプトは手作りアフィリエイトリンクのクリックを数えます。運賃や規則は変わりますので、事業者のページが最終的な拠り所です。一覧は",noteLink:"プライバシーポリシー",
+nrf:"デジタルファイル：ダウンロード商品のため、受け取った後の返金はできません。ファイル破損や二重請求は例外です —",nrfLink:"返金規定",
+exitK:"次の一歩",exitT:"持ち帰り方は3通り",
+exitD:"1ページの無料シートは無料、72時間パスで109か所すべてが開きます。",
+exitFreeT:"$0 韓国1ページ無料シート",exitFreeS:"$0 · メールだけ・カード不要 · PDFリンクをメールで",
+exitPaidT:"$4.99 · 72時間パス — 109か所すべて",exitPaidS:"72時間 · 営業時間・価格・地図リンク2種 · 税込",
+exitFullT:"$6.99 · 7日間パス — 109か所すべて",exitFullS:"7日間 · 営業時間・価格・地図リンク2種 · 税込",
+bible:"Korea Travel Bible",freeMap:"無料プレビューマップ (A4)",esHub:"Guía en español",kj:"韓国＋日本 一つの旅",
+foot:"Korea Travel Bible · © 2026. 情報確認 2026-11-28"},
+tw:{kicker:"Korea Travel Bible · 免費工具",
+h1:"韓國旅行 9 個免費工具",
+sub:"免登錄、免 App，全部在手機上計算。",open:"開啟",
+t1:"給店家看的韓語卡",d1:"計程車、公車、藥局、點餐",
+t2:"入境檢查清單",d2:"K-ETA、電子入境卡、12 項",
+t3:"交通費計算機",d3:"機場到市區・氣候同行卡比較",
+t4:"今天路線",d4:"選 2–5 個地方排順序",
+t5:"機場→飯店",d5:"AREX、巴士、計程車比價",
+t6:"末班車之後",d6:"深夜巴士、計程車、05:08",
+t7:"置物櫃放得下？",d7:"行李箱 S・M・L 判定",
+t8:"可以訂位嗎？",d8:"沒有韓國門號訂餐廳",
+t9:"路線圖",d9:"AREX、2–6 號線、機場巴士",
+note:"獨立頁面，沒有訂位或代理服務。Google Analytics 4 以匿名方式統計流量，AdSense 放送廣告，合作腳本只計算我們手寫的聯盟連結點擊。票價與規定會變動，以營運單位的頁面為準。完整清單在",noteLink:"隱私權政策",
+nrf:"數位檔案：屬下載商品，取得後恕不退款。檔案損毀或重複扣款為例外 —",nrfLink:"退款條款",
+exitK:"下一步",exitT:"帶走的三種方式",
+exitD:"一頁免費表免費，72 小時通行證打開全部 109 處。",
+exitFreeT:"$0 韓國一頁免費表",exitFreeS:"$0 · 只要信箱、免信用卡 · PDF 連結寄到信箱",
+exitPaidT:"$4.99 · 72 小時通行證 — 全部 109 處",exitPaidS:"72 小時 · 營業時間、價格、兩種地圖連結 · 含稅",
+exitFullT:"$6.99 · 7 天通行證 — 全部 109 處",exitFullS:"7 天 · 營業時間、價格、兩種地圖連結 · 含稅",
+bible:"Korea Travel Bible",freeMap:"免費預覽地圖 (A4)",esHub:"Guía en español",kj:"韓日雙城一旅",
+foot:"Korea Travel Bible · © 2026. 資料核對 2026-11-28"},
+cn:{kicker:"Korea Travel Bible · 免费工具",
+h1:"韩国旅行 9 个免费工具",
+sub:"免登录、免 App，全部在手机上计算。",open:"打开",
+t1:"给店家看的韩语卡",d1:"出租车、公交、药局、点餐",
+t2:"入境检查清单",d2:"K-ETA、电子入境卡、12 项",
+t3:"交通费计算器",d3:"机场到市区 · 气候同行卡比较",
+t4:"今天的路线",d4:"选 2–5 个地方排顺序",
+t5:"机场→酒店",d5:"AREX、巴士、出租车比价",
+t6:"末班车之后",d6:"深夜公交、出租车、05:08",
+t7:"储物柜放得下？",d7:"行李箱 S/M/L 判定",
+t8:"可以订位吗？",d8:"没有韩国号码订餐厅",
+t9:"线路图",d9:"AREX、2–6 号线、机场巴士",
+note:"独立页面，没有订位或代理服务。Google Analytics 4 匿名统计流量，AdSense 投放广告，合作脚本只统计我们手写的联盟链接点击。票价与规定会变动，以运营方页面为准。完整清单在",noteLink:"隐私政策",
+nrf:"数字文件：属下载商品，取得后恕不退款。文件损坏或重复扣款为例外 —",nrfLink:"退款条款",
+exitK:"下一步",exitT:"带走的三种方式",
+exitD:"一页免费表免费，72 小时通行证打开全部 109 处。",
+exitFreeT:"$0 韩国一页免费表",exitFreeS:"$0 · 只要邮箱、免信用卡 · PDF 链接寄到邮箱",
+exitPaidT:"$4.99 · 72 小时通行证 — 全部 109 处",exitPaidS:"72 小时 · 营业时间、价格、两种地图链接 · 含税",
+exitFullT:"$6.99 · 7 天通行证 — 全部 109 处",exitFullS:"7 天 · 营业时间、价格、两种地图链接 · 含税",
+bible:"Korea Travel Bible",freeMap:"免费预览地图 (A4)",esHub:"Guía en español",kj:"韩日双城一旅",
+foot:"Korea Travel Bible · © 2026. 资料核对 2026-11-28"}
 };
 
 var META={
 en:{title:"Free Korea travel tools 2026: fares, cards, checklist",
-desc:"Nine free Korea travel tools, no login: fares, night buses, lockers, cards to show, K-ETA, transit costs, a day route, a map and the booking check.",
-ogTitle:"Free Korea travel tools — show cards, arrival checklist, transit cost, day route, transit map",
-ogDesc:"Nine browser tools, no login: fares, Korean cards to show, the K-ETA checklist, transit costs, a Seoul day route, the transit map, the after-last-train plan, the locker check and the restaurant booking-app check.",
-locale:"en_US"},
+desc:"Nine free Korea travel tools, no login: fares, night buses, lockers, cards to show, K-ETA, transit costs, a day route, a map and the booking check.",locale:"en_US",html:"en"},
 es:{title:"Herramientas gratis para viajar a Corea 2026",
-desc:"Nueve herramientas gratis, sin registro: tarifas, buses nocturnos, taquillas, tarjetas, K-ETA, coste del transporte, ruta del día, mapa y reservas.",
-ogTitle:"Herramientas gratis para viajar a Corea — tarjetas para enseñar, lista de llegada, coste, ruta del día y mapa de Seúl",
-ogDesc:"Nueve herramientas en el navegador y sin registro: pedir y alergias en coreano, K-ETA y tarjeta de llegada, el coste del transporte, la ruta del día, el traslado del aeropuerto, el mapa de Seúl, el plan tras el último tren, la taquilla y qué app reserva un restaurante.",
-locale:"es_ES"}};
+desc:"Nueve herramientas gratis, sin registro: tarifas, buses nocturnos, taquillas, tarjetas, K-ETA, coste del transporte, ruta del día, mapa y reservas.",locale:"es_ES",html:"es"},
+ja:{title:"韓国旅行の無料ツール2026｜運賃・韓国語カード・路線",
+desc:"ログイン不要の無料ツール9つ：運賃、深夜バス、ロッカー、見せる韓国語カード、K-ETA、交通費、今日の順路、路線図、予約の可否。",locale:"ja_JP",html:"ja"},
+tw:{title:"韓國旅行免費工具2026｜票價・韓語卡・路線",
+desc:"免登錄的免費工具 9 個：票價、深夜巴士、置物櫃、韓語卡、K-ETA、交通費、今天路線、路線圖、訂位檢查。",locale:"zh_TW",html:"zh-Hant"},
+cn:{title:"韩国旅行免费工具2026｜票价・韩语卡・路线",
+desc:"免登录的免费工具 9 个：票价、深夜公交、储物柜、韩语卡、K-ETA、交通费、今天路线、线路图、订位检查。",locale:"zh_CN",html:"zh-Hans"}
+};
+var TOOLPATH=["order-card","arrival-checklist","subway-cost-calc","day-route","airport-transfer","night-arrival","locker-fit","booking-app-check","seoul-transit-map"];
 
 var lang="en";
-try{var q=(location.search.match(/[?&]lang=(en|es)\b/)||[])[1];
-if(q)lang=q;else if((navigator.language||"").toLowerCase().indexOf("es")===0)lang="es";}catch(e){}
+try{var q=(location.search.match(/[?&]lang=(en|es|ja|tw|cn)\b/)||[])[1];
+if(q)lang=q;else{var nl=(navigator.language||"").toLowerCase();
+if(nl.indexOf("ja")===0)lang="ja";else if(nl.indexOf("zh")===0)lang=(nl.indexOf("tw")>-1||nl.indexOf("hant")>-1)?"tw":"cn";else if(nl.indexOf("es")===0)lang="es";}}catch(e){}
 
 function t(k){return (T[lang]&&T[lang][k])||T.en[k]||"";}
 
 function applyMeta(){
   var m=META[lang]||META.en;
-  var base="https://koreatravelbible.com/tools/";
   document.title=m.title;
   function set(sel,attr,val){var e=document.querySelector(sel);if(e)e.setAttribute(attr,val);}
   set('meta[name="description"]',"content",m.desc);
-  set('meta[property="og:title"]',"content",m.ogTitle);
-  set('meta[property="og:description"]',"content",m.ogDesc);
+  set('meta[property="og:title"]',"content",m.title);
+  set('meta[property="og:description"]',"content",m.desc);
   set('meta[property="og:locale"]',"content",m.locale);
-  set('link[rel="canonical"]',"href",base);
+  set('meta[name="twitter:title"]',"content",m.title);
+  set('meta[name="twitter:description"]',"content",m.desc);
+  set('link[rel="canonical"]',"href","https://koreatravelbible.com/tools/");
 }
 
 function paint(){
-  document.documentElement.lang=lang;
+  var m=META[lang]||META.en;
+  document.documentElement.lang=m.html;
   applyMeta();
   var els=document.querySelectorAll("[data-i18n]");
   for(var i=0;i<els.length;i++){
@@ -310,10 +386,11 @@ function paint(){
   }
   var ls=document.getElementById("langs").children;
   for(var j=0;j<ls.length;j++)ls[j].setAttribute("aria-pressed",ls[j].getAttribute("data-l")===lang?"true":"false");
-  ["1","2","3","4","5"].forEach(function(n){
-    var a=document.getElementById("t"+n);
-    if(a)a.setAttribute("href","/tools/"+["order-card","arrival-checklist","subway-cost-calc","day-route","seoul-transit-map"][Number(n)-1]+"/"+(lang==="es"?"?lang=es":""));
-  });
+  var cards=document.querySelectorAll("a.tc");
+  for(var c=0;c<cards.length;c++){
+    var tp=cards[c].getAttribute("data-tool");
+    if(tp)cards[c].setAttribute("href","/tools/"+tp+"/"+(lang==="en"?"":"?lang="+lang));
+  }
   exitLinks();
 }
 
@@ -326,7 +403,7 @@ function exitLinks(){
 
 (function(){
   var box=document.getElementById("langs");
-  [["en","EN"],["es","ES"]].forEach(function(p){
+  [["en","EN"],["es","ES"],["ja","日本語"],["tw","繁中"],["cn","简体"]].forEach(function(p){
     var b=document.createElement("button");b.type="button";b.textContent=p[1];b.setAttribute("data-l",p[0]);
     b.addEventListener("click",function(){lang=p[0];paint();});
     box.appendChild(b);
@@ -351,7 +428,7 @@ paint();
 
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
-  <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and 72-hour passs are sold through Creem.</p>
+  <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and 72-hour passes are sold through Creem.</p>
   <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261212a" defer></script>

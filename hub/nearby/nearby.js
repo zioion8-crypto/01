@@ -188,14 +188,16 @@
     /* ?course=day1 (the link the share button hands out) opens this route; a #d1-N
        fragment highlights the one stop somebody sent you. */
     function jump() {
+      var fold = sec.querySelector('.d1-fold');
       if (/[?&]course=day1(?:&|$)/.test(location.search)) {
+        if (fold) fold.open = true;   /* the shared link opens the folded route */
         setTimeout(function () { sec.scrollIntoView({ block: 'start' }); }, 60);
         return;
       }
       var m = /^#d1-(\d+)$/.exec(location.hash || '');
       if (m) {
         var stop = document.getElementById('d1-' + m[1]);
-        if (stop) { stop.classList.add('d1-hi'); setTimeout(function () { stop.classList.remove('d1-hi'); }, 2600); }
+        if (stop) { if (fold) fold.open = true; stop.classList.add('d1-hi'); setTimeout(function () { stop.classList.remove('d1-hi'); }, 2600); }
       }
     }
     jump();

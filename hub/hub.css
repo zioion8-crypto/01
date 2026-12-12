@@ -419,18 +419,32 @@ li.spot.locked .lk-ntc{font-size:12px;line-height:1.42;font-weight:700;color:var
    by scripts/build_day1_course.py — the HTML is static, nearby.js only adds the
    share sheet, the copy fallback and the ?course=day1 jump. */
 .d1{border-color:#e2d6c3;background:linear-gradient(180deg,#fffdfa 0%,#fdf6ec 100%);
-  padding:18px 16px 16px;margin:0 0 16px}
+  padding:0;margin:0 0 16px;overflow:hidden}
+/* 2026-12-12 (#101783): closed by default — one 52px line, the seven stops in order. */
+.d1-fold>summary{display:flex;align-items:center;gap:8px;padding:13px 14px;min-height:52px;
+  cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.d1-fold>summary::-webkit-details-marker{display:none}
+.d1-fold>summary:focus-visible{outline:2px solid var(--ktb-action,#f0643c);outline-offset:-2px}
+.d1-sum .d1-pick{flex:none;font-size:16px;line-height:1}
+.d1-sum .d1-sx{flex:1;min-width:0;font-size:13.2px;font-weight:800;line-height:1.35;color:var(--ink);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.d1-sum .d1-pm{flex:none;width:22px;height:22px;border-radius:999px;background:var(--ktb-action-soft,#fff1e8);
+  color:var(--ktb-action-ink,#b23a1f);font-size:13px;font-weight:800;line-height:22px;text-align:center}
+.d1-sum .d1-pm:before{content:"＋"}
+.d1-fold[open] .d1-sum .d1-pm:before{content:"−"}
+.d1-fold[open]>summary{background:#fffaf4;border-bottom:1px solid #f0e4d3}
+.d1-in{padding:12px 14px 14px}
 .d1-k{margin:0 0 5px;font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--warn)}
 .d1-h{font-size:19px;line-height:1.3;margin:0 0 8px;letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
 .d1-lede{margin:0 0 12px;font-size:13.5px;line-height:1.58;color:var(--ink2);word-break:keep-all}
-@media(max-width:420px){.d1{padding:16px 13px 14px}.d1-h{font-size:17.5px}.d1-lede{font-size:13px}}
+@media(max-width:420px){.d1-fold>summary{padding:12px 13px}.d1-in{padding:12px 13px 13px}.d1-h{font-size:17.5px}.d1-lede{font-size:13px}}
 
 .d1-share{margin:0 0 14px}
 .d1-share-bot{margin:16px 0 12px;padding-top:14px;border-top:1px dashed #e2d5c2}
-.d1 .d1-sb{width:100%;font-weight:800;background:var(--brand);color:#fff;border:0;border-radius:12px;
+.d1 .d1-sb{width:100%;font-weight:800;background:var(--ktb-action,#f0643c);color:#fff;border:0;border-radius:999px;
   padding:12px 14px;font-size:14.5px;line-height:1.3;min-height:46px;font-family:inherit;cursor:pointer;
   -webkit-tap-highlight-color:transparent}
-.d1 .d1-sb:active{background:#345b48}
+.d1 .d1-sb:active{background:var(--ktb-action-pressed,#d94f2b)}
 .d1-cp{margin:8px 0 0;font-size:12.5px;line-height:1.45;font-weight:700;color:var(--ok);
   background:var(--okbg);border:1px solid #cfe0d6;border-radius:9px;padding:7px 10px}
 .d1-cp.bad{color:var(--warn);background:var(--warnbg);border-color:#f0c9ae}

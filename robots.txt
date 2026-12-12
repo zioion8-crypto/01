@@ -7,8 +7,9 @@
 # The 250 /near/ pages in the two long-tail sitemaps (49 pages — 35 areas, 5
 # closing-day and 9 public-holiday — in five languages, plus the /near/ index in
 # each) are plain static URLs and carry no query at all. The four sitemaps hold
-# 305 URLs in all: 43 here, 12 on the Chinese edition, 200 + 50 long-tail
-# (checked 2026-12-12).
+# 310 URLs in all: 47 here, 13 on the Chinese edition, 200 + 50 long-tail
+# (counted from the files on 2026-12-12: sitemap.xml 47, cn/sitemap-pseo.xml 50,
+# sitemap-pseo.xml 200, and the 13 CN_PAGES the Chinese sitemap is built from).
 
 User-agent: *
 Allow: /

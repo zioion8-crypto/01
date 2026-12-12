@@ -2,7 +2,7 @@
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
     "updated": "2026-12-12",
-    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · Seoul Light Gwanghwamun and the year-end late-night plan added 11 Dec from Seoul City releases 2020319 and 2020321",
+    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · Seoul Winter Festival venue list added 12 Dec from winterfestival.co.kr (the festival opened 11 Dec; Seoul Light Gwanghwamun and the year-end late-night plan were added 11 Dec from Seoul City releases 2020319 and 2020321)",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -80,11 +80,11 @@
         "es": "Cada noche desde el 11 dic"
       },
       "brief": {
-        "en": "Gwanghwamun lights on nightly to 10 Jan, free",
-        "ja": "光化門ライト毎夜点灯・無料",
-        "tw": "光化門燈光節每晚點燈・免費",
-        "cn": "光化门灯光节每晚亮灯・免费",
-        "es": "luces de Gwanghwamun gratis cada noche"
+        "en": "Seoul Winter Festival · Gwanghwamun lights nightly to 10 Jan",
+        "ja": "ソウルウィンターフェス・光化門ライト毎夜点灯",
+        "tw": "首爾冬季慶典・光化門每晚點燈",
+        "cn": "首尔冬季庆典 · 光化门每晚亮灯",
+        "es": "Festival de Invierno · luces de Gwanghwamun cada noche"
       },
       "title": {
         "en": "Seoul Light Gwanghwamun runs every night at 18:00 to 10 January, free and with no ticket",
@@ -151,6 +151,55 @@
       }
     },
     {
+      "id": "seoul-winter-festival",
+      "priority": 3,
+      "from": "2026-12-11",
+      "to": "2027-01-31",
+      "href": {
+        "en": "/en/alerts/",
+        "ja": "/ja/alerts/",
+        "tw": "/tw/alerts/",
+        "cn": "/cn/alerts/",
+        "es": "/es/alerts/"
+      },
+      "linkText": {
+        "en": "the venue list",
+        "ja": "会場一覧",
+        "tw": "會場清單",
+        "cn": "会场清单",
+        "es": "la lista de sedes"
+      },
+      "source": "winterfestival.co.kr/en and /en/program-festivals (read 2026-12-12): 2026 Seoul Winter Festival 11 Dec 2026 – 31 Jan 2027, seven venues — Seoul Light Gwanghwamun and Gwanghwamun Market 11 Dec – 10 Jan, Seoul Lantern Festival and Seoul Light DDP 11 Dec – 31 Jan (DDP main facade 17–31 Dec), Seoul Plaza ice rink 18 Dec – 9 Feb (KRW 1,000), SEOULCon 29 Dec – 1 Jan, Bosingak bell-ringing 31 Dec – 1 Jan. Lights 18:00–23:00, DDP 18:00–22:00. The festival opened 11 Dec, not today; the Gwanghwamun item above keeps its own sourced hours.",
+      "when": {
+        "en": "Nightly, 11 Dec – 31 Jan",
+        "ja": "12/11〜1/31 毎晩",
+        "tw": "12/11–1/31 每晚",
+        "cn": "12/11–1/31 每晚",
+        "es": "Cada noche, 11 dic – 31 ene"
+      },
+      "brief": {
+        "en": "winter festival on · seven venues, lights 18:00",
+        "ja": "ウィンターフェス開催・7会場",
+        "tw": "冬季慶典登場・7 個會場",
+        "cn": "冬季庆典登场 · 7 个会场",
+        "es": "festival de invierno · siete sedes"
+      },
+      "title": {
+        "en": "The Seoul Winter Festival is on: seven venues from Gwanghwamun to DDP, to 31 January",
+        "ja": "ソウルウィンターフェスティバル開催中：光化門からDDPまで7会場、1/31まで",
+        "tw": "首爾冬季慶典登場：光化門到 DDP 共 7 個會場，到 1/31",
+        "cn": "首尔冬季庆典登场：光化门到 DDP 共 7 个会场，到 1/31",
+        "es": "El Festival de Invierno de Seúl está en marcha: siete sedes de Gwanghwamun a DDP, hasta el 31 de enero"
+      },
+      "text": {
+        "en": "Seven venues, 11 December to 31 January. Tonight the lights run 18:00–23:00 at Gwanghwamun (to 10 January) and along Cheonggyecheon (to 31 January), and DDP's facade 18:00–22:00, its main show from 17 December. The Gwanghwamun market opens 17:30–22:00, 22:30 on Friday and Saturday; the Seoul Plaza rink opens 18 December at ₩1,000; SEOULCon runs 29 December – 1 January and the Bosingak bell-ringing 31 December, 23:15–00:25. The lights need no ticket.",
+        "ja": "12月11日〜1月31日、7会場で開催中。今夜は光化門（1/10まで）と清渓川（1/31まで）が18:00〜23:00、DDPは18:00〜22:00（メインは12/17から）。光化門マーケットは17:30〜22:00（金・土は22:30）、ソウル広場のスケートリンクは12/18開幕で1,000ウォン、SEOULConは12/29〜1/1、普信閣の除夜の鐘は12/31 23:15〜00:25。ライトはチケット不要です。",
+        "tw": "12/11 至 1/31、7 個會場同步登場。今晚光化門（到 1/10）與清溪川（到 1/31）18:00–23:00 點燈，DDP 18:00–22:00（主秀 12/17 起）；光化門市集 17:30–22:00（週五、六 22:30），首爾廣場溜冰場 12/18 開幕、1,000 韓元，SEOULCon 12/29–1/1，普信閣跨年鐘聲 12/31 23:15–00:25。燈區免門票。",
+        "cn": "12/11 至 1/31、7 个会场同步登场。今晚光化门（到 1/10）与清溪川（到 1/31）18:00–23:00 亮灯，DDP 18:00–22:00（主秀 12/17 起）；光化门市集 17:30–22:00（周五、六 22:30），首尔广场溜冰场 12/18 开幕、1,000 韩元，SEOULCon 12/29–1/1，普信阁跨年钟声 12/31 23:15–00:25。灯区免门票。",
+        "es": "Siete sedes, del 11 de diciembre al 31 de enero. Esta noche las luces van de 18:00 a 23:00 en Gwanghwamun (hasta el 10 de enero) y en Cheonggyecheon (hasta el 31 de enero), y la fachada del DDP de 18:00 a 22:00, con su espectáculo principal desde el 17. El mercado de Gwanghwamun abre 17:30–22:00, 22:30 viernes y sábado; la pista de Seúl abre el 18 de diciembre por 1.000 wones; SEOULCon va del 29 de diciembre al 1 de enero y las campanadas de Bosingak el 31, de 23:15 a 00:25. Las luces no necesitan entrada."
+      }
+    },
+    {
       "id": "museum-closure",
       "priority": 1,
       "from": "2026-12-07",
@@ -189,7 +238,7 @@
       "id": "korail-strike-notice",
       "priority": 2,
       "from": "2026-12-05",
-      "to": "2026-12-10",
+      "to": "2026-12-23",
       "href": {
         "en": "/en/alerts/",
         "ja": "/ja/alerts/",
@@ -204,45 +253,84 @@
         "cn": "罢工时间轴",
         "es": "la cronología de la huelga"
       },
-      "source": "Yonhap AKR20261210000251063 (00:54 KST 10 Dec) and YTN (03:52 KST 10 Dec): tentative agreement at 23:55 on 9 Dec, strike suspended, all trains normal on 10 Dec; Chosun Ilbo times the deal at 23:50; members' vote still to come. Status: suspended, not yet ratified.",
+      "source": "Yonhap AKR20261210000251063 (00:54 KST 10 Dec) and YTN (03:52 KST 10 Dec): tentative agreement at 23:55 on 9 Dec, strike suspended, all trains normal on 10 Dec; Chosun Ilbo times the deal at 23:50. Status: suspended, not yet ratified. The ratification vote window (21–23 Dec) was added on 12 Dec from the desk's own KORAIL check; the strike stays off until a No vote is announced.",
       "when": {
-        "en": "10 Dec",
-        "ja": "12/10",
-        "tw": "12/10",
-        "cn": "12/10",
-        "es": "10 dic"
+        "en": "10–23 Dec",
+        "ja": "12/10〜23",
+        "tw": "12/10–23",
+        "cn": "12/10–23",
+        "es": "10–23 dic"
       },
       "brief": {
-        "en": "rail strike called off · normal trains",
-        "ja": "鉄道スト中止・平常運転",
-        "tw": "鐵路罷工取消・列車照常",
-        "cn": "铁路罢工取消・列车照常",
-        "es": "huelga desconvocada · trenes normales"
+        "en": "rail strike is off · union vote 21–23 Dec",
+        "ja": "鉄道スト中止・21〜23日に組合投票",
+        "tw": "鐵路罷工取消・12/21–23 工會投票",
+        "cn": "铁路罢工取消 · 12/21–23 工会投票",
+        "es": "huelga desconvocada · voto sindical 21–23 dic"
       },
       "title": {
-        "en": "The rail strike is off: every train runs normally today",
-        "ja": "鉄道ストは中止、本日は全列車が平常運転",
-        "tw": "鐵路罷工已取消，今天列車照常行駛",
-        "cn": "铁路罢工已取消，今天列车照常运行",
-        "es": "La huelga se ha desconvocado: hoy todo circula con normalidad"
+        "en": "Every train runs normally: the rail strike is suspended and the union votes on the deal from 21 to 23 December",
+        "ja": "全列車が平常運転：鉄道ストは中止、組合は12/21〜23に協定案を投票",
+        "tw": "列車全部照常：鐵路罷工已取消，工會 12/21–23 表決協議",
+        "cn": "列车全部照常：铁路罢工已取消，工会 12/21–23 表决协议",
+        "es": "Todo circula con normalidad: la huelga está desconvocada y el sindicato vota el acuerdo del 21 al 23 de diciembre"
       },
       "text": {
-        "en": "KORAIL and the union reached a tentative agreement at 23:55 last night, so the strike set for 09:00 today was suspended: KTX, SRT, conventional trains and the Seoul metro lines run to their normal timetable. Union members still vote on the deal; if they reject it, the union can call the strike again.",
-        "ja": "コレイルと労組が昨夜23:55に暫定合意し、本日09:00予定のストは見送られました。KTX・SRT・在来線・首都圏電鉄は平常ダイヤで運転します。残るのは組合員の投票で、否決されれば労組は再びストを予告できます。",
-        "tw": "KORAIL 與工會於昨夜23:55達成暫定協議，原訂今天09:00的罷工取消。KTX、SRT、一般列車與首都圈電鐵依正常時刻表行駛；接下來是工會會員投票，若否決，工會可再次預告罷工。",
-        "cn": "KORAIL 与工会于昨夜23:55达成临时协议，原定今天09:00的罢工取消。KTX、SRT、普通列车与首都圈电铁按正常时刻表运行；接下来是工会会员投票，若否决，工会可再次预告罢工。",
-        "es": "KORAIL y el sindicato alcanzaron un acuerdo provisional a las 23:55 de anoche, así que la huelga de hoy a las 09:00 quedó suspendida: KTX, SRT, trenes convencionales y el metro circulan con su horario normal. Los afiliados aún votan el acuerdo; si lo rechazan, el sindicato puede convocarla otra vez."
+        "en": "KORAIL and the union reached a tentative agreement at 23:55 on 9 December, so the strike set for 10 December was suspended: KTX, SRT, conventional trains and the Seoul metro lines run to their normal timetable. Union members vote on the agreement from 21 to 23 December. Until that vote is in, the strike is off but not finally settled — if it is rejected the union can call one again, so look at KORAIL's own notice the day before a long KTX trip.",
+        "ja": "コレイルと労組が12/9 23:55に暫定合意し、12/10予定のストは見送られました。KTX・SRT・在来線・首都圏電鉄は平常ダイヤで運転しています。組合員の投票は12/21〜23。否決されれば労組は再びストを予告できるため、KTXの長距離移動の前日にはコレイルの告知を見ておくと安心です。",
+        "tw": "KORAIL 與工會於 12/9 23:55 達成暫定協議，原訂 12/10 的罷工取消：KTX、SRT、一般列車與首都圈電鐵都依正常時刻表行駛。工會會員 12/21–23 投票表決協議；在結果出爐前，罷工是取消但尚未最終確定，若否決，工會可再次預告，長途 KTX 前一天請看 KORAIL 公告。",
+        "cn": "KORAIL 与工会于 12/9 23:55 达成临时协议，原定 12/10 的罢工取消：KTX、SRT、普通列车与首都圈电铁均按正常时刻表运行。工会会员 12/21–23 投票表决协议；结果出来前，罢工是取消但尚未最终确定，若否决，工会可再次预告，长途 KTX 前一天请看 KORAIL 公告。",
+        "es": "KORAIL y el sindicato alcanzaron un acuerdo provisional el 9 de diciembre a las 23:55, así que la huelga del 10 quedó suspendida: KTX, SRT, trenes convencionales y el metro de Seúl circulan con su horario normal. Los afiliados votan el acuerdo del 21 al 23 de diciembre. Hasta esa votación la huelga está desconvocada, pero no cerrada: si se rechaza, el sindicato puede convocarla otra vez, así que mira el aviso de KORAIL el día antes de un trayecto largo en KTX."
       }
     }
   ],
   "weather": {
     "cities": {
-      "Seoul": {"date": "2026-12-12", "condition": "Partly Cloudy", "icon": "⛅", "high": 6, "low": -1, "rain": 0,
-        "word": {"en": "partly cloudy", "ja": "晴れ時々くもり", "tw": "多雲時晴", "cn": "多云间晴", "es": "parcialmente nublado"}},
-      "Busan": {"date": "2026-12-12", "condition": "Mostly Clear", "icon": "🌤️", "high": 11, "low": 3, "rain": 0,
-        "word": {"en": "mostly clear", "ja": "おおむね晴れ", "tw": "大致晴朗", "cn": "大致晴朗", "es": "mayormente despejado"}},
-      "Jeju": {"date": "2026-12-12", "condition": "Partly Cloudy", "icon": "⛅", "high": 10, "low": 8, "rain": 0,
-        "word": {"en": "partly cloudy", "ja": "晴れ時々くもり", "tw": "多雲時晴", "cn": "多云间晴", "es": "parcialmente nublado"}}
+      "Seoul": {
+        "date": "2026-12-12",
+        "condition": "Partly Cloudy",
+        "icon": "⛅",
+        "high": 6,
+        "low": -1,
+        "rain": 0,
+        "word": {
+          "en": "partly cloudy",
+          "ja": "晴れ時々くもり",
+          "tw": "多雲時晴",
+          "cn": "多云间晴",
+          "es": "parcialmente nublado"
+        }
+      },
+      "Busan": {
+        "date": "2026-12-12",
+        "condition": "Mostly Clear",
+        "icon": "🌤️",
+        "high": 11,
+        "low": 3,
+        "rain": 0,
+        "word": {
+          "en": "mostly clear",
+          "ja": "おおむね晴れ",
+          "tw": "大致晴朗",
+          "cn": "大致晴朗",
+          "es": "mayormente despejado"
+        }
+      },
+      "Jeju": {
+        "date": "2026-12-12",
+        "condition": "Partly Cloudy",
+        "icon": "⛅",
+        "high": 10,
+        "low": 8,
+        "rain": 0,
+        "word": {
+          "en": "partly cloudy",
+          "ja": "晴れ時々くもり",
+          "tw": "多雲時晴",
+          "cn": "多云间晴",
+          "es": "parcialmente nublado"
+        }
+      }
     },
     "citiesSource": "weather CLI 'Seoul/Busan/Jeju, South Korea' — Apple Weather, fetched 2026-12-12T18:27+09:00",
     "for": "2026-12-12",

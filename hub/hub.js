@@ -8,13 +8,12 @@
   var KEY_LANG = 'ktbhub.lang.v1';
 
   /* The three confirmed Creem products; each dynamic paid module stays after the free tool content. */
-  /* Prices verified on the Creem checkout on 2026-12-01: $4.99 -> $4.99 and
-     $6.99 -> $6.99 in the link (tax included, until 13 Dec 2026).
-     The $2.99 starter (25 spots, no code) was added 2026-12-04. */
+  /* Time passes (2026-12-12): 24h $2.99 · 72h $4.99 · 7d $6.99 · lifetime $19.99,
+     tax included, no discount code; each opens all 109 places. */
   var PRODUCTS = {
     starter: { price: '$2.99', url: '/#ktb-pass' },
     map: { price: '$4.99', was: '$4.99', url: '/#ktb-pass' },
-    /* 2026-12-12 — the kit is the site's only product that opens all three locks
+    /* 2026-12-12 — the 7-day pass opens all three locks
        (nearby 109 · speak 39 · around the 72-hour route), so every locked card on
        every screen shows it, marked. */
     kit: { price: '$6.99', was: '$6.99', rec: true, url: '/#ktb-pass' },

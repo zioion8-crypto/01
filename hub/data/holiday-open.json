@@ -2,7 +2,7 @@
  "meta": {
   "asOf": "2026-12-09",
   "title": "Holiday opening status the operator publishes — the input to the /near/ holiday pages",
-  "rule": "A place appears on a holiday page only when its operator publishes the status: 'open all year', published holiday hours, an explicit closing-day list that does not include the date, or the palace rule (a closing day that falls on a public holiday opens, and the first non-holiday after it closes instead). Holiday dates and kinds come from spot-closures.json 'holidays'; a place with no entry here is on no holiday page and is never called open or closed. Hours and prices are not reproduced — those stay in the paid Map Pack.",
+  "rule": "A place appears on a holiday page only when its operator publishes the status: 'open all year', published holiday hours, an explicit closing-day list that does not include the date, or the palace rule (a closing day that falls on a public holiday opens, and the first non-holiday after it closes instead). Holiday dates and kinds come from spot-closures.json 'holidays'; a place with no entry here is on no holiday page and is never called open or closed. Hours and prices are not reproduced — those stay behind the paid pass.",
   "order": ["christmas", "newyear", "seollal"],
   "kinds": {
    "christmas": ["xmas"],

@@ -16,7 +16,7 @@ window.KTB_I18N = {
     'c.priceNote': 'Pass prices: 24h $2.99 · 72h $4.99 · 7 days $6.99 · lifetime $19.99, tax included. The clock starts when you tap “Start using”. The free tools stay free.',
     'c.freeBtnNote': 'Free · no sign-up · opens in this site',
 
-    'm.diff.nearby': 'Free: the day-1 route — 7 of 109 · Paid: all 109 pins in your own Google Maps or Apple Maps, offline, plus the full KML — $4.99',
+    'm.diff.nearby': 'Free: the day-1 route — 7 of 109 · Paid pass: all 109 places — hours, prices and both map links',
     'm.diff.around': 'Free: this fare table · Paid from $2.99: the 24-hour pass, or the 7-day pass (all 109 places) — $6.99',
     'm.diff.speak': 'Free: these 39 lines · Paid from $2.99: the 24-hour pass, or the 7-day pass (all 109 places) — $6.99',
 
@@ -30,10 +30,10 @@ window.KTB_I18N = {
     'free.speak.sub': 'Build an order or an allergy line and show the Korean — free, no login.',
     'free.speak.btn': 'Open the free order card',
 
-    'p.starter.name': 'Seoul 25-Spot Starter Map 2026',
-    'p.starter.sub': '6-page PDF with 25 spots in Myeongdong · Hongdae · Seongsu · Hannam, plus a KML to save in your own map app · English PDF',
-    'p.map.name': 'Korea 1-Tap 72-hour pass 2026',
-    'p.map.sub': '20-page PDF with 36 spots · all 109 daily-checked pins as a KML for your own Google or Apple Maps, offline · 13 phrase cards',
+    'p.starter.name': '24-hour pass — all 109 places',
+    'p.starter.sub': 'All 109 places unlocked for 24 hours — hours, prices and both map links',
+    'p.map.name': '72-hour pass — all 109 places',
+    'p.map.sub': 'All 109 places unlocked for 72 hours — hours, prices and both map links',
     'p.kit.name': '7-day pass — all 109 places',
     'p.kit.sub': 'All 109 places, unlocked for 7 days — hours, prices and both map links',
 
@@ -242,12 +242,12 @@ window.KTB_I18N = {
     'c.priceNote': 'パス価格：24時間 $2.99 · 72時間 $4.99 · 7日 $6.99 · 無期限 $19.99（税込）。時間は「使用開始」を押してから進みます。無料ツールは無料のままです。',
     'c.freeBtnNote': '無料・登録不要・このサイト内で開きます',
 
-    'm.diff.nearby': '無料：1日目ルート・109か所中7か所 · 有料：同じ109ピンを自分のGoogleマップ／Appleマップにオフライン保存 — $4.99',
+    'm.diff.nearby': '無料：1日目ルート・109か所中7か所 · 有料パス：全109か所 — 営業時間・料金・地図リンク',
     'm.diff.around': '無料：この運賃表 · 有料は$2.99から：24時間パス、または7日パス — $6.99',
     'm.diff.speak': '無料：この39フレーズ · 有料は$2.99から：24時間パス、または7日パス — $6.99',
 
     'free.nearby.name': '無料プレビュー — 1日目ルート・18か所',
-    'free.nearby.sub': 'ここ（18か所）は名前・住所・2つの地図リンクまで無料で開きます。1日目ルートを含めて109か所中7か所が無料です。残り102ピン（ソウル66・プサン20・チェジュ23）は地図パックに、オフラインで運転手に渡せる韓国語名つきで入っています。',
+    'free.nearby.sub': 'ここ（18か所）は名前・住所・2つの地図リンクまで無料で開きます。1日目ルートを含めて109か所中7か所が無料です。残り102か所（ソウル66・プサン20・チェジュ23）は期間パスで開きます。韓国語名つきです。',
     'free.nearby.btn': '無料の7か所を見る',
     'free.around.name': '空港→市内＆毎日の交通費計算',
     'free.around.sub': 'この運賃表の元になった無料計算機。日数と乗車回数を入れるだけ、2026年運賃。',
@@ -256,11 +256,11 @@ window.KTB_I18N = {
     'free.speak.sub': '注文やアレルギーの文を組み立てて、韓国語をそのまま見せる。無料・ログイン不要。',
     'free.speak.btn': '無料の注文カードを開く',
 
-    'p.starter.name': 'ソウル25か所スターターマップ 2026',
-    'p.starter.sub': '明洞・弘大・聖水・漢南の25か所を載せた6ページPDF＋自分の地図アプリに保存できるKML · PDFは英語',
-    'p.map.name': 'Korea 1-Tap 72-hour pass 2026',
-    'p.map.sub': '36か所の20ページPDF・全109ピンのKMLを自分のGoogle/Appleマップにオフライン保存 · フレーズカード13枚 · PDFは英語',
-    'p.kit.name': '7-day pass — all 109 places',
+    'p.starter.name': '24時間パス — 全109か所',
+    'p.starter.sub': '全109か所を24時間 — 営業時間・料金・地図リンクつき',
+    'p.map.name': '72-hour pass — all 109 places',
+    'p.map.sub': '全109か所を72時間 — 営業時間・料金・地図リンクつき',
+    'p.kit.name': '7日パス — 全109か所',
     'p.kit.sub': '全109か所を7日間 — 営業時間・料金・地図リンクつき',
 
     'title.home': 'Korea Travel Bible Hub｜韓国旅行の無料プレビュー',
@@ -467,7 +467,7 @@ window.KTB_I18N = {
     'c.priceNote': '通行證價格：24 小時 $2.99 · 72 小時 $4.99 · 7 日 $6.99 · 無期限 $19.99（含稅）。按下「開始使用」才開始計時。免費工具維持免費。',
     'c.freeBtnNote': '免費・免註冊・在本站開啟',
 
-    'm.diff.nearby': '免費：第一天路線・109 處中的 7 處 · 付費：同一批 109 個地點存進自己的 Google 地圖／Apple 地圖離線使用 — $4.99',
+    'm.diff.nearby': '免費：第一天路線・109 處中的 7 處 · 付費通行證：全部 109 處 — 營業時間、價格與地圖連結',
     'm.diff.around': '免費：這張票價表 · 付費 $2.99 起：24 小時通行證，或 7 日通行證 — $6.99',
     'm.diff.speak': '免費：這 39 句 · 付費 $2.99 起：24 小時通行證，或 7 日通行證 — $6.99',
 
@@ -481,10 +481,10 @@ window.KTB_I18N = {
     'free.speak.sub': '組出點餐或過敏需求，把韓語直接給對方看。免費、免登入。',
     'free.speak.btn': '開啟免費點餐卡',
 
-    'p.starter.name': '首爾 24 小時通行證 2026',
-    'p.starter.sub': '明洞・弘大・聖水・漢南 25 處的 6 頁 PDF＋可存進自己地圖 App 的 KML · 英文 PDF',
-    'p.map.name': '韓國一鍵72 小時通行證 2026（Korea 1-Tap 72-hour pass）',
-    'p.map.sub': '20 頁 PDF 收錄 36 處・全部 109 處的 KML 可離線載入 Google／Apple 地圖 · 13 張句子卡 · 英文 PDF',
+    'p.starter.name': '24 小時通行證 — 全部 109 處',
+    'p.starter.sub': '全部 109 處，24 小時內不限次打開 — 營業時間、價格與地圖連結',
+    'p.map.name': '72 小時通行證 — 全部 109 處',
+    'p.map.sub': '全部 109 處，72 小時內不限次打開 — 營業時間、價格與地圖連結',
     'p.kit.name': '7 日通行證 — 全部 109 處',
     'p.kit.sub': '全部 109 處，7 天內不限次打開 — 營業時間、價格與地圖連結',
 
@@ -692,7 +692,7 @@ window.KTB_I18N = {
     'c.priceNote': '通行证价格：24 小时 $2.99 · 72 小时 $4.99 · 7 日 $6.99 · 无期限 $19.99（含税）。按下「开始使用」才开始计时。免费工具维持免费。',
     'c.freeBtnNote': '免费、不用注册、在本站打开',
 
-    'm.diff.nearby': '免费：第一天路线・109 处中的 7 处 · 付费：同一批 109 个地点存进自己的 Google 地图／Apple 地图离线使用 — $4.99',
+    'm.diff.nearby': '免费：第一天路线・109 处中的 7 处 · 付费通行证：全部 109 处 — 营业时间、价格与地图链接',
     'm.diff.around': '免费：这张票价表 · 付费 $2.99 起：24 小时通行证，或 7 日通行证 — $6.99',
     'm.diff.speak': '免费：这 39 句 · 付费 $2.99 起：24 小时通行证，或 7 日通行证 — $6.99',
 
@@ -706,10 +706,10 @@ window.KTB_I18N = {
     'free.speak.sub': '组出点餐或过敏需求，把韩语直接给对方看。免费、免登录。',
     'free.speak.btn': '打开免费点餐卡',
 
-    'p.starter.name': '首尔 24 小时通行证 2026',
-    'p.starter.sub': '明洞・弘大・圣水・汉南 25 处的 6 页 PDF＋可存进自己地图 App 的 KML · 英文 PDF',
-    'p.map.name': '韩国一键72 小时通行证 2026（Korea 1-Tap 72-hour pass）',
-    'p.map.sub': '20 页 PDF 收录 36 处・全部 109 处的 KML 可离线载入 Google／Apple 地图 · 13 张句子卡 · 英文 PDF',
+    'p.starter.name': '24 小时通行证 — 全部 109 处',
+    'p.starter.sub': '全部 109 处，24 小时内不限次打开 — 营业时间、价格与地图链接',
+    'p.map.name': '72 小时通行证 — 全部 109 处',
+    'p.map.sub': '全部 109 处，72 小时内不限次打开 — 营业时间、价格与地图链接',
     'p.kit.name': '7 日通行证 — 全部 109 处',
     'p.kit.sub': '全部 109 处，7 天内不限次打开 — 营业时间、价格与地图链接',
 
@@ -920,15 +920,15 @@ window.KTB_I18N = {
     'c.priceNote': 'Pases: 24 h $2.99 · 72 h $4.99 · 7 días $6.99 · de por vida $19.99, impuestos incluidos. El tiempo empieza al tocar «Empezar». Las herramientas gratuitas siguen gratis.',
     'c.freeBtnNote': 'Gratis · sin registro · se abre en este sitio',
 
-    'm.diff.nearby': 'Gratis: la ruta del día 1 — 7 de 109 · De pago: los mismos 109 puntos en tu Google Maps o Apple Maps, sin conexión — $4.99',
+    'm.diff.nearby': 'Gratis: la ruta del día 1 — 7 de 109 · Pase de pago: los 109 lugares — horarios, precios y enlaces de mapa',
     'free.nearby.name': 'La vista previa gratuita — 18 lugares, la ruta del día 1',
-    'free.nearby.sub': 'Estas 18 tarjetas abren gratis con el nombre, la dirección y los dos enlaces de mapa — 7 de 109 en total con la ruta del día 1. Los otros 102 puntos (Seúl 66 · Busan 20 · Jeju 23) van en el pack, sin conexión y con el nombre coreano para el taxista.',
+    'free.nearby.sub': 'Estas 18 tarjetas abren gratis con el nombre, la dirección y los dos enlaces de mapa — 7 de 109 en total con la ruta del día 1. Los otros 102 lugares (Seúl 66 · Busan 20 · Jeju 23) se abren con el pase, con el nombre coreano para el taxista.',
     'free.nearby.btn': 'Ver los 7 gratuitos',
-    'p.starter.name': 'Mapa inicial de Seúl — 25 lugares 2026',
-    'p.starter.sub': 'PDF de 6 páginas con 25 lugares en Myeongdong · Hongdae · Seongsu · Hannam, más un KML para guardar en tu propia app de mapas · PDF en inglés',
-    'p.map.name': 'Korea 1-Tap 72-hour pass 2026',
-    'p.map.sub': 'PDF de 20 páginas con 36 lugares · los 109 puntos verificados a diario como KML para tu Google o Apple Maps, sin conexión · 13 tarjetas de frases · PDF en inglés',
-    'p.kit.name': '7-day pass — all 109 places',
+    'p.starter.name': 'Pase de 24 horas — los 109 lugares',
+    'p.starter.sub': 'Los 109 lugares durante 24 horas — horarios, precios y enlaces de mapa',
+    'p.map.name': '72-hour pass — all 109 places',
+    'p.map.sub': 'Los 109 lugares durante 72 horas — horarios, precios y enlaces de mapa',
+    'p.kit.name': 'Pase de 7 días — los 109 lugares',
     'p.kit.sub': 'Los 109 lugares, sin límite durante 7 días — horarios, precios y enlaces de mapa',
 
     'title.nearby': 'Busca cerca: 109 lugares, 7 gratis, ruta día 1',
