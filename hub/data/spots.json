@@ -143,7 +143,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 钟路区 清溪川路 88",
-   "addrZh": "首爾 鍾路區 清溪川路 88"
+   "addrZh": "首爾 鍾路區 清溪川路 88",
+   "photoUrl": "/img/ktb/gwangjang-original.webp",
+   "photoCredit": "Original photograph (Korea Travel Bible editorial archive)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "The arcade lane in front of the north-2 gate stall (Jongno 5-ga Exit 9): the arched roof, the yellow twist-doughnut sign and the queue fit in one frame from a few steps back in the lane.",
+    "ja": "北2門前の屋台（鍾路5街9番出口）のアーケード。黄色いクァベギの看板、行列、アーチ型の屋根が一画面に収まります。少し下がって撮るのがコツ。",
+    "tw": "北2門前攤位（鍾路5街9號出口）的拱頂長廊：黃色麻花甜甜圈招牌、排隊人潮與弧形屋頂可同框，往後退幾步拍最剛好。",
+    "cn": "北2门前摊位（钟路5街9号出口）的拱顶长廊：黄色麻花甜甜圈招牌、排队人群与弧形屋顶可同框，往后退几步拍最合适。",
+    "es": "El pasillo abovedado frente al puesto de la puerta norte 2 (salida 9 de Jongno 5-ga): la bóveda, el cartel amarillo del kkwabaegi y la cola caben en una foto si das unos pasos atrás."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "오픈 10:00 직후~11:00 (점심 대기 전)",
+     "en": "Just after the 10:00 opening, before the lunch queue builds",
+     "ja": "10:00の開店直後~11:00（昼の行列ができる前）",
+     "tw": "10:00 開店後到 11:00（午間排隊前）",
+     "cn": "10:00 开门后到 11:00（午间排队前）",
+     "es": "Justo después de abrir a las 10:00, antes de la cola del mediodía"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The stall opens at 10:00 and the lane is shoulder to shoulder by lunch. Standing a few steps behind the queue keeps the roof, the sign and the line in one frame.",
+     "ja": "10時に開店、昼になると通路は人で埋まります。行列の数歩後ろから撮ると屋根・看板・列が一枚に収まります。",
+     "tw": "10 點開店，中午後通道擠滿人。站在隊伍後方幾步，屋頂、招牌與人潮就能一起入鏡。",
+     "cn": "10 点开门，中午后通道挤满人。站在队伍后方几步，屋顶、招牌与人潮能一起入镜。",
+     "es": "Abre a las 10:00 y al mediodía el pasillo está lleno. Unos pasos detrás de la cola mantienen la bóveda, el cartel y la fila en la misma foto."
+    }
+   }
   },
   {
    "no": 3,
@@ -500,7 +528,37 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 城东区 圣水二路",
-   "addrZh": "首爾 城東區 聖水二路"
+   "addrZh": "首爾 城東區 聖水二路",
+   "photoUrl": "/img/ktb/seongsu-original.webp?v=20261213g",
+   "photoCredit": "Original photograph (Korea Travel Bible editorial archive)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "ko": "연무장길 53의 블루엘리펀트 스페이스 성수 — 붉은 철골 격자와 유리로 된 정면, 옥상의 BLUE ELEPHANT 간판, 앞 광장의 분수가 한 화면에 들어온다. 광장 건너편에서 한두 걸음 물러나 찍으면 간판과 분수가 함께 담긴다.",
+    "en": "Blue Elephant Space Seongsu (53 Yeonmujang-gil): the red steel-and-glass grid, the BLUE ELEPHANT sign on the roof and the fountain plaza at its foot in one frame — step back across the plaza so the sign and the fountains both fit.",
+    "ja": "練武場（ヨンムジャン）通り53番地のブルーエレファント・スペース聖水。赤い鉄骨の格子とガラスの正面、屋上のBLUE ELEPHANTの看板、足元の噴水広場が一枚に収まります。広場の反対側から一、二歩下がると看板と噴水が一緒に入ります。",
+    "tw": "練武場街53號的 Blue Elephant Space 聖水：紅色鋼架與玻璃立面、屋頂的 BLUE ELEPHANT 招牌、腳下廣場的噴泉可同框。從廣場對側退一兩步，招牌與噴泉就能一起入鏡。",
+    "cn": "练兵场街53号的 Blue Elephant Space 圣水：红色钢架与玻璃立面、屋顶的 BLUE ELEPHANT 招牌、脚下广场的喷泉可同框。从广场对侧后退一两步，招牌与喷泉就能一起入镜。",
+    "es": "Blue Elephant Space Seongsu (calle Yeonmujang 53): la retícula de acero rojo y vidrio, el cartel BLUE ELEPHANT en la azotea y la plaza con la fuente a sus pies en una sola foto; retrocede uno o dos pasos al otro lado de la plaza para que entren el cartel y las fuentes."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "평일 오전 10~11시 (주말 오후는 광장이 가장 붐빔)",
+     "en": "Weekday late morning, 10:00–11:00 (weekend afternoons fill the plaza)",
+     "ja": "平日の午前10:00~11:00（週末の午後は広場が最も混みます）",
+     "tw": "平日上午 10:00~11:00（週末午後廣場最擠）",
+     "cn": "平日上午 10:00~11:00（周末下午广场最挤）",
+     "es": "Media mañana de día de semana, 10:00–11:00 (las tardes de fin de semana llenan la plaza)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "ko": "분수대 앞은 사람이 크게 잡히니 광장 끝에서 낮게 잡는 편이 깔끔하다. 상업 시설 정면이라 안으로 들어가 찍지는 말고 광장에서만 찍는다.",
+     "en": "People loom large right at the fountain, so shoot low from the far edge of the plaza. It is a shop front: stay on the plaza rather than walking into the entrance to frame it.",
+     "ja": "噴水のすぐ前は人が大きく写るので、広場の端から低めに構えるとすっきりします。店舗の正面なので中に入らず、広場から撮ります。",
+     "tw": "噴泉正前方人物會拍得很大，站在廣場邊緣低角度取景較乾淨。這裡是店家正面，請留在廣場拍攝、不要走進入口取景。",
+     "cn": "喷泉正前方人物会拍得很大，站在广场边缘低角度取景更干净。这里是店铺正面，请留在广场拍摄、不要走进入口取景。",
+     "es": "Junto a la fuente la gente sale muy grande: dispara bajo desde el borde de la plaza. Es la fachada de un local, así que quédate en la plaza en vez de entrar al portal para encuadrar."
+    }
+   }
   },
   {
    "no": 8,
@@ -1087,7 +1145,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 钟路区 桂洞街",
-   "addrZh": "首爾 鍾路區 桂洞街"
+   "addrZh": "首爾 鍾路區 桂洞街",
+   "photoUrl": "/img/ktb/bukchon-original.webp",
+   "photoCredit": "Original photograph (Korea Travel Bible editorial archive)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "A hanok lane where the tiled eaves lean in from both sides, with a pine and a maple over the roofline — step back to the middle of the lane and wait for walkers to pass; weekday mid-morning is quietest.",
+    "ja": "瓦屋根が両側から迫る韓屋の路地。松と紅葉が軒線を縁取ります。路地の真ん中まで下がり、通行人が途切れるのを待つのがコツ。平日午前がいちばん静かです。",
+    "tw": "兩側瓦簷夾峙的韓屋巷弄，松樹與楓樹框住屋脊線。退到巷子中段、等行人走過再按快門；平日上午最清靜。",
+    "cn": "两侧瓦檐夹峙的韩屋巷子，松树与枫树框住屋脊线。退到巷子中段、等行人走过再按快门；平日上午最清静。",
+    "es": "Un callejón de hanok donde los aleros de teja se acercan por ambos lados, con un pino y un arce sobre la línea del tejado: retrocede al centro y espera a que pase la gente; a media mañana entre semana hay menos público."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "평일 오전 09:00~11:00",
+     "en": "Weekday mornings, 09:00–11:00",
+     "ja": "平日の午前9:00~11:00",
+     "tw": "平日上午 09:00~11:00",
+     "cn": "平日上午 09:00~11:00",
+     "es": "Mañanas de día de semana, 09:00–11:00"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "This is a lived-in neighbourhood: keep voices low and shoot from the lane rather than into doorways. Keep the camera level — tilting down flattens the roof line.",
+     "ja": "暮らしのある街並みです。声は控えめに、門の中ではなく路地から撮ります。カメラは水平に。下向きに傾けると軒線が潰れます。",
+     "tw": "這裡是有人居住的街區：放低音量，從巷子取景、不要朝門內拍。鏡頭保持水平，向下傾會壓扁屋脊線。",
+     "cn": "这里是有人居住的街区：放低音量，从巷子取景、不要朝门内拍。镜头保持水平，向下倾会压扁屋脊线。",
+     "es": "Es un barrio habitado: habla bajo y dispara desde el callejón, no hacia las puertas. Mantén la cámara nivelada; inclinarla hacia abajo aplana la línea del tejado."
+    }
+   }
   },
   {
    "no": 13,

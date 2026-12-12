@@ -32,8 +32,10 @@ All images are Wikimedia Commons files, cropped to 2:1 and converted to WebP (qu
 
 ## Editorial originals — archive set (2026-12-13)
 
-4:5 (720x900 WebP, quality 76) photographs shot for Korea Travel Bible's editorial archive. No third-party licence and no attribution obligation. EXIF/GPS stripped; pedestrians at a distance have their faces softened so nobody is identifiable. These do not replace the free home cards: the home feed keeps its 7 photos, and this set is the archive reserved for the paid detail sheet and the area pages.
+4:5 (720x900 WebP, quality 76) photographs shot for Korea Travel Bible's editorial archive. No third-party licence and no attribution obligation. EXIF/GPS stripped; pedestrians' faces (and one scooter number plate) are softened with a feathered blur so nobody is identifiable. These do not replace the free home cards: the home feed keeps its 7 photos, and this set is the archive reserved for the paid detail sheet and the area pages.
 
 | file | place | author | license | source |
 |---|---|---|---|---|
 | seongsu-original.webp | Blue Elephant Seongsu — red steel-and-glass grid facade above the fountain plaza on a clear day, Seongsu-dong, Seoul | Original photograph (Korea Travel Bible editorial archive) | Original photograph (© Korea Travel Bible) | — |
+| gwangjang-original.webp | Gwangjang Market — the arcade lane and the twist-doughnut (kkwabaegi) stall queue by the north-2 gate, Jongno 5-ga; paid detail of entry no. 2 | Original photograph (Korea Travel Bible editorial archive) | Original photograph (© Korea Travel Bible) | — |
+| bukchon-original.webp | Bukchon Hanok Village — a hanok lane where tiled eaves lean in from both sides under pines and a maple; paid detail of entry no. 12 | Original photograph (Korea Travel Bible editorial archive) | Original photograph (© Korea Travel Bible) | — |
