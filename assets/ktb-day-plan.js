@@ -277,7 +277,7 @@
   }
 
   /* ---------------------------------------------------------------- data */
-  var SPOTS = null, BYNO = {}, FREE = {}, ready = false, WX = null;
+  var SPOTS = null, BYNO = {}, FREE = {}, GRP = {}, ready = false, WX = null;
   function kstToday() {
     try { return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10); } catch (e) { return ''; }
   }
@@ -287,6 +287,7 @@
     var b = fetch('../../hub/data/spots.public.json?v=' + v).then(function (r) { return r.json(); }).catch(function () { return null; });
     Promise.all([a, b]).then(function (res) {
       var d = res[0] || {}, pub = res[1];
+      GRP = { ja: (d.groupsJa || {}), tw: (d.groupsZh || {}), cn: (d.groupsCn || {}) };
       SPOTS = (d.spots || []).map(function (s) {
         return { no: s.no, city: s.city, area: s.area, grp: s.grp, cat: s.cat, en: s.en, cn: s.cn, zh: s.zh,
           ja: s.ja, kr: s.kr, lat: s.lat, lng: s.lng, naver: s.naver, google: s.google, rain: s.rain ? 1 : 0, night: s.night ? 1 : 0 };
@@ -376,7 +377,14 @@
     if (lang === 'cn') return s.cn || s.en;
     return s.en;
   }
-  function grpName(g) { return g.grp; }
+  function grpName(g) {
+    var m = GRP[lang] && GRP[lang][g.city || 'Seoul'];
+    return (m && m[g.grp]) || g.grp;
+  }
+  function spotGrp(s) {
+    var m = GRP[lang] && GRP[lang][s.city || 'Seoul'];
+    return (m && m[s.grp]) || s.grp || s.area || '';
+  }
 
   /* ---------------------------------------------------------------- plan */
   function groups(spots) {
@@ -467,7 +475,7 @@
       aff.push({ l: t('affTickets') + ' · Trip.com', u: AFF.todo, p: 'trip' });
       aff.push({ l: t('affCreatrip'), u: creatrip(), p: 'creatrip' });
     }
-    var sub = '#' + esc(s.grp || s.area || '') + (travel ? ' · ' + esc(t('est', { m: dur(travel) })) : '') +
+    var sub = '#' + esc(spotGrp(s)) + (travel ? ' · ' + esc(t('est', { m: dur(travel) })) : '') +
       (FREE[s.no] ? ' · <span class="kdp-free">' + esc(t('free')) + '</span>' : '');
     return stepHTML({ t: mm(time), ic: '📍', ti: esc(name(s)), sub: sub, link: s.naver || s.google, aff: aff });
   }
