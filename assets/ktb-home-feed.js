@@ -23,9 +23,12 @@ if(locked.length && cards.length<12){
     grid.appendChild(c);
   }
 }
-/* 저장 버튼: 글리프를 span으로 감싸 눌림을 코랄 채움 + 흰 글리프로 선명하게 */
+/* 저장 버튼: 글리프는 인라인 SVG 하트 (2026-12-12 #100714). 안드로이드가 🔖 를
+   빨간 꼬리표로 그려 카드마다 다른 그림이 됐다 — 이제 OS 폰트와 무관한 같은 하트다.
+   HTML이 이미 하트를 들고 있으면 그대로 두고, 옛 글리프만 있으면 교체한다. */
+var HEART='<svg class="ic-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 1.4 0 2.8.7 3.7 1.9 1.1-1.2 2.4-1.9 3.8-1.9 2.5 0 4.5 2 4.5 4.6 0 3.8-3.8 7-7.8 10.3-.22.2-.5.3-.8.3z"/></svg>';
 feed.querySelectorAll('.ktb-fsave').forEach(function(btn){
-  if(!btn.querySelector('.ktb-fsave-g')){var g=document.createElement('span');g.className='ktb-fsave-g';g.setAttribute('aria-hidden','true');g.textContent=btn.textContent.trim();btn.textContent='';btn.appendChild(g)}
+  if(!btn.querySelector('.ktb-fsave-g')){var g=document.createElement('span');g.className='ktb-fsave-g';g.setAttribute('aria-hidden','true');g.innerHTML=HEART;btn.textContent='';btn.appendChild(g)}
 });
 var favs=get(FAV,[]);if(!Array.isArray(favs))favs=[];
 feed.querySelectorAll('.ktb-fsave').forEach(function(btn){var no=Number(btn.getAttribute('data-no'));
