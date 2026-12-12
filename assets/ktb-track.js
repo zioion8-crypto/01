@@ -20,6 +20,7 @@
 
    Without gtag (blocked, or AdBlock) the listener does nothing. */
 (function () {
+  if (/[?&]qa=1(?:&|$)/.test(location.search)) return; /* 2090 QA guard */
   if (window.__ktbTrack) return;
   window.__ktbTrack = true;
 

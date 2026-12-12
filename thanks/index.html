@@ -12,7 +12,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-LZJCQWM2YS');
+  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
 </script>
 <style>
 :root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167}
@@ -114,6 +114,11 @@ footer a{color:var(--brand2)}
     tool: c.tool || 'unknown',
     page_path: c.page_path || 'unknown'
   };
+  /* 2090: explicit test returns never count as revenue */
+  if (q.get('test') === '1' || q.get('qa') === '1') {
+    gtag('event', 'purchase_test', p);
+    return;
+  }
   gtag('event', 'purchase_complete', p);
   gtag('event', 'purchase', {
     transaction_id: o,

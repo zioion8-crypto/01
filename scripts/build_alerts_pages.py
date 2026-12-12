@@ -1120,7 +1120,7 @@ GA4 = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQW
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-LZJCQWM2YS');
+  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
 </script>"""
 
 
