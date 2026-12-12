@@ -146,9 +146,16 @@ li.spot{background:var(--card);border:1px solid var(--line);border-radius:13px;p
 .dist{margin-left:auto;font-size:12px;font-weight:800;color:var(--warn);background:var(--warnbg);border:1px solid #f0d3c2;
   border-radius:999px;padding:2px 8px;white-space:nowrap}
 .fav{margin-left:auto;border:1px solid var(--line);background:#fff;color:#9a9385;border-radius:10px;width:40px;height:38px;
-  font-size:17px;line-height:1;cursor:pointer;flex:0 0 auto;-webkit-tap-highlight-color:transparent}
+  line-height:1;cursor:pointer;flex:0 0 auto;-webkit-tap-highlight-color:transparent;
+  display:inline-flex;align-items:center;justify-content:center}
 .dist + .fav{margin-left:6px}
+/* 2026-12-12 #100714: the save mark is an inline SVG heart, not the 🔖 emoji that
+   renders differently on every OS. */
+.fav .fav-g{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.fav .ic-heart{width:18px;height:18px;display:block;fill:none;stroke:currentColor;
+  stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .fav[aria-pressed=true]{color:var(--gold);border-color:#e6d6a4;background:#fdf8e8}
+.fav[aria-pressed=true] .ic-heart{fill:currentColor}
 .spot h3{font-size:15.5px;line-height:1.3;margin:0 0 2px;letter-spacing:-.005em}
 .spot .kr{font-size:13px;color:var(--ink2);margin:0 0 5px}
 .spot .meta{font-size:12.5px;color:var(--ink3);margin:0 0 4px}

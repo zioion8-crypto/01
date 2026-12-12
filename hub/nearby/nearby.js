@@ -6,6 +6,9 @@
      serves from — /hub/nearby/ today, /hub/nearby/cn/ for the language entries. */
   var SELF = (document.currentScript && document.currentScript.src) || '';
   var DATA = /nearby\.js/.test(SELF) ? SELF.replace(/nearby\.js(\?.*)?$/, '../data/') : '../data/';
+  /* the save mark: one inline SVG heart, the same on every OS (2026-12-12 #100714).
+     The emoji drew as a red tag on Android and a bookmark on iOS. */
+  var HEART = '<span class="fav-g" aria-hidden="true"><svg class="ic-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 1.4 0 2.8.7 3.7 1.9 1.1-1.2 2.4-1.9 3.8-1.9 2.5 0 4.5 2 4.5 4.6 0 3.8-3.8 7-7.8 10.3-.22.2-.5.3-.8.3z"/></svg></span>';
   var KEY_FAV = 'ktbhub.favs.v1';
   var KEY_FIL = 'ktbhub.filters.nearby.v1';
   var KEY_DAY = 'ktbhub.day.nearby.v1';
@@ -1095,7 +1098,7 @@
       (cl ? '<span class="cl-badge">' + H.esc(closureLabel(cl)) + '</span>' : '') +
       (d != null && isFinite(d) ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
       '<button class="fav" type="button" data-no="' + s.no + '" aria-pressed="' + (st.favs[s.no] ? 'true' : 'false') +
-      '" aria-label="' + H.esc(T('nb.save', { name: nameOf(s) })) + '">🔖</button>' +
+      '" aria-label="' + H.esc(T('nb.save', { name: nameOf(s) })) + '">' + HEART + '</button>' +
       '</div>' +
       '<h3>' + H.esc(nameOf(s)) + '</h3>' +
       '<p class="kr" lang="ko">' + H.esc(s.kr) + '</p>' +
