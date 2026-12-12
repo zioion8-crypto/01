@@ -7,9 +7,11 @@
 # The 250 /near/ pages in the two long-tail sitemaps (49 pages — 35 areas, 5
 # closing-day and 9 public-holiday — in five languages, plus the /near/ index in
 # each) are plain static URLs and carry no query at all. The four sitemaps hold
-# 310 URLs in all: 47 here, 13 on the Chinese edition, 200 + 50 long-tail
-# (counted from the files on 2026-12-12: sitemap.xml 47, cn/sitemap-pseo.xml 50,
-# sitemap-pseo.xml 200, and the 13 CN_PAGES the Chinese sitemap is built from).
+# 309 URLs in all: 47 here, 200 + 50 long-tail, 12 on the Chinese edition
+# (counted from the files and the live sitemaps on 2026-12-12: sitemap.xml 47,
+# sitemap-pseo.xml 200, cn/sitemap-pseo.xml 50, and the 12 URLs
+# cn.koreatravelbible.com/sitemap.xml serves — the worker's CN_PAGES list holds
+# 13 entries and its 13th, /checklist/, joins the sitemap on the next deploy).
 
 User-agent: *
 Allow: /

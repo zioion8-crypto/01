@@ -246,8 +246,8 @@ window.KTB_I18N = {
     'm.diff.around': '無料：この運賃表 · 有料は$2.99から：24時間パス、または7日パス — $6.99',
     'm.diff.speak': '無料：この39フレーズ · 有料は$2.99から：24時間パス、または7日パス — $6.99',
 
-    'free.nearby.name': '無料プレビュー — 1日目ルート・18か所',
-    'free.nearby.sub': 'ここ（18か所）は名前・住所・2つの地図リンクまで無料で開きます。1日目ルートを含めて109か所中7か所が無料です。残り102か所（ソウル66・プサン20・チェジュ23）は期間パスで開きます。韓国語名つきです。',
+    'free.nearby.name': '無料プレビュー — 1日目ルート・7か所',
+    'free.nearby.sub': 'ここ（7か所）は名前・住所・2つの地図リンクまで無料で開きます。1日目ルートを含めて109か所中7か所が無料です。残り102か所（ソウル66・プサン20・チェジュ23）は期間パスで開きます。韓国語名つきです。',
     'free.nearby.btn': '無料の7か所を見る',
     'free.around.name': '空港→市内＆毎日の交通費計算',
     'free.around.sub': 'この運賃表の元になった無料計算機。日数と乗車回数を入れるだけ、2026年運賃。',
@@ -471,8 +471,8 @@ window.KTB_I18N = {
     'm.diff.around': '免費：這張票價表 · 付費 $2.99 起：24 小時通行證，或 7 日通行證 — $6.99',
     'm.diff.speak': '免費：這 39 句 · 付費 $2.99 起：24 小時通行證，或 7 日通行證 — $6.99',
 
-    'free.nearby.name': '免費預覽 — 第一天路線・共 18 處',
-    'free.nearby.sub': '這裡（18 處）可免費打開店名、地址與兩個地圖連結。加上第一天路線，109 處中共 7 處免費。其餘 102 個點（首爾 66・釜山 20・濟州 23）在72 小時通行證裡，離線可用，附司機看得懂的韓文名。',
+    'free.nearby.name': '免費預覽 — 第一天路線・共 7 處',
+    'free.nearby.sub': '這裡（7 處）可免費打開店名、地址與兩個地圖連結。加上第一天路線，109 處中共 7 處免費。其餘 102 個點（首爾 66・釜山 20・濟州 23）在72 小時通行證裡，離線可用，附司機看得懂的韓文名。',
     'free.nearby.btn': '看免費的 7 處',
     'free.around.name': '機場到市區＆每日交通費計算',
     'free.around.sub': '這張票價表背後的免費計算機：你的天數、你的搭乘次數、2026 票價。',
@@ -696,8 +696,8 @@ window.KTB_I18N = {
     'm.diff.around': '免费：这张票价表 · 付费 $2.99 起：24 小时通行证，或 7 日通行证 — $6.99',
     'm.diff.speak': '免费：这 39 句 · 付费 $2.99 起：24 小时通行证，或 7 日通行证 — $6.99',
 
-    'free.nearby.name': '免费预览 — 第一天路线・共 18 处',
-    'free.nearby.sub': '这里（18 处）可免费打开店名、地址和两个地图链接。加上第一天路线，109 处中共 7 处免费。其余 102 个点（首尔 66・釜山 20・济州 23）在72 小时通行证里，离线可用，附司机看得懂的韩文名。',
+    'free.nearby.name': '免费预览 — 第一天路线・共 7 处',
+    'free.nearby.sub': '这里（7 处）可免费打开店名、地址和两个地图链接。加上第一天路线，109 处中共 7 处免费。其余 102 个点（首尔 66・釜山 20・济州 23）在72 小时通行证里，离线可用，附司机看得懂的韩文名。',
     'free.nearby.btn': '看免费的 7 处',
     'free.around.name': '机场到市区＆每日交通费计算',
     'free.around.sub': '这张票价表背后的免费计算器：你的天数、你的搭乘次数、2026 票价。',
@@ -921,8 +921,8 @@ window.KTB_I18N = {
     'c.freeBtnNote': 'Gratis · sin registro · se abre en este sitio',
 
     'm.diff.nearby': 'Gratis: la ruta del día 1 — 7 de 109 · Pase de pago: los 109 lugares con su ficha, la ruta y el mapa',
-    'free.nearby.name': 'La vista previa gratuita — 18 lugares, la ruta del día 1',
-    'free.nearby.sub': 'Estas 18 tarjetas abren gratis con el nombre, la dirección y los dos enlaces de mapa — 7 de 109 en total con la ruta del día 1. Los otros 102 lugares (Seúl 66 · Busan 20 · Jeju 23) se abren con el pase, con el nombre coreano para el taxista.',
+    'free.nearby.name': 'La vista previa gratuita — 7 lugares, la ruta del día 1',
+    'free.nearby.sub': 'Estas 7 tarjetas abren gratis con el nombre, la dirección y los dos enlaces de mapa: 7 de 109 en total, con la ruta del día 1. Los otros 102 lugares (Seúl 66 · Busan 20 · Jeju 23) se abren con el pase, con el nombre coreano para el taxista.',
     'free.nearby.btn': 'Ver los 7 gratuitos',
     'p.starter.name': 'Pase de 24 horas — los 109 lugares',
     'p.starter.sub': 'Los 109 lugares durante 24 horas: cada ficha completa y el archivo de mapa con los 109 pines',

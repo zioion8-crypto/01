@@ -303,7 +303,7 @@
     },
     {
       /* what a visitor says or shows: the order card and the reviewed lines */
-      id: 'order', m: '2026-12-11',
+      id: 'order', m: '2026-12-12',
       kw: {
         en: ['order', 'order card', 'order food', 'ordering', 'order in korean', 'menu', 'speak', 'say',
           'how do i say', 'korean line', 'korean phrase', 'phrase', 'phrases', 'point', 'point at',
@@ -428,7 +428,7 @@
       cta: ['places', 'tripHotels']
     },
     {
-      id: 'whatson', m: '2026-12-11',
+      id: 'whatson', m: '2026-12-12',
       kw: {
         en: ['what’s on', 'what is on', 'anything on', 'happening', 'festival', 'festivals', 'lights',
           'tonight in seoul', 'today in seoul', 'this weekend', 'christmas market', 'seoul light'],
