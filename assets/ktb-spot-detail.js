@@ -11,7 +11,7 @@
   var L = {
     en: {
       close: 'Close', checked: 'Checked {d}', naver: 'Naver Map', google: 'Google Maps',
-      save: 'Save', saved: 'Saved', tip1: 'In one line', payHow: 'How to pay',
+      save: 'Save', saved: 'Saved', tip1: 'In one line', payHow: 'How to pay', brk: 'Break & last order',
       hours: 'Hours', closed: 'Closed', price: 'Price', subway: 'Subway',
       origin: 'Operator wording (Korean) shown as published.',
       payment: 'Payment', solo: 'Eating alone', peak: 'Busy times', photo: 'Photo spot',
@@ -27,7 +27,7 @@
     },
     ja: {
       close: '閉じる', checked: '確認済み {d}', naver: 'ネイバーマップ', google: 'Googleマップ',
-      save: '保存', saved: '保存済み', tip1: 'ひとことで', payHow: '支払い方法',
+      save: '保存', saved: '保存済み', tip1: 'ひとことで', payHow: '支払い方法', brk: '休憩・ラストオーダー',
       hours: '営業時間', closed: '休み', price: '価格', subway: '地下鉄',
       origin: '掲載元の韓国語原文をそのまま表示しています。',
       payment: '支払い', solo: 'おひとり様', peak: '混雑', photo: '撮影スポット',
@@ -43,7 +43,7 @@
     },
     zh: {
       close: '關閉', checked: '已確認 {d}', naver: 'Naver 地圖', google: 'Google 地圖',
-      save: '收藏', saved: '已收藏', tip1: '一句話', payHow: '付款方式',
+      save: '收藏', saved: '已收藏', tip1: '一句話', payHow: '付款方式', brk: '休息・最後點餐',
       hours: '營業時間', closed: '公休', price: '價格', subway: '地鐵',
       origin: '以下為業者公布的韓文原文，照原樣呈現。',
       payment: '付款', solo: '一人用餐', peak: '人潮', photo: '拍照點',
@@ -62,6 +62,7 @@
       save: '收藏', saved: '已收藏', tip1: '一句话', payHow: '付款方式',
       hours: '营业时间', closed: '休息日', price: '价格', subway: '地铁',
       origin: '以下为商家公布的韩文原文，按原样呈现。',
+      brk: '休息・最后点餐',
       payment: '付款', solo: '一人用餐', peak: '人潮', photo: '拍照点',
       hi: '亮点', how: '这样玩', local: '本地窍门', wait: '等位', uniq: '只有这里有',
       hist: '历史渊源', kcult: 'K-文化', good: '实用信息', walk: '步行路线',
@@ -75,7 +76,7 @@
     },
     es: {
       close: 'Cerrar', checked: 'Verificado {d}', naver: 'Mapa Naver', google: 'Google Maps',
-      save: 'Guardar', saved: 'Guardado', tip1: 'En una línea', payHow: 'Cómo pagar',
+      save: 'Guardar', saved: 'Guardado', tip1: 'En una línea', payHow: 'Cómo pagar', brk: 'Pausa y último pedido',
       hours: 'Horario', closed: 'Cierra', price: 'Precio', subway: 'Metro',
       origin: 'Texto del operador en coreano, tal como se publica.',
       payment: 'Pago', solo: 'Comer solo', peak: 'Afluencia', photo: 'Foto',
@@ -246,13 +247,12 @@
     /* quick facts — an odd one out takes the full width, so the grid never
        leaves a hole beside it */
     var fl = [['🕒', T('hours'), s.hours], ['📅', T('closed'), s.closed],
-              ['💰', T('price'), s.priceRange], ['🚇', T('subway'), s.subway]]
+              ['💰', T('price'), s.priceRange], ['🚇', T('subway'), s.subway],
+              ['⏸️', T('brk'), s.break]]
       .filter(function (x) { return String(x[2] || '').trim(); });
     var facts = '';
     fl.forEach(function (x, i) { facts += fact(x[0], x[1], x[2], fl.length % 2 === 1 && i === fl.length - 1); });
     if (facts) out += '<div class="ktb-sd-facts">' + facts + '</div>';
-    var brk = String(s.break || '').trim();
-    if (brk) out += '<p class="ktb-sd-orig">' + esc(brk) + '</p>';
     var anyHangul = [s.hours, s.closed, s.break, s.priceRange, s.subway].some(function (v) { return v && HANGUL.test(String(v)); });
     if (anyHangul && lg !== 'ko') out += '<p class="ktb-sd-orig">' + esc(T('origin')) + '</p>';
 
