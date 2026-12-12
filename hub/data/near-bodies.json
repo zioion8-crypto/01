@@ -1,0 +1,3404 @@
+{
+ "meta": {
+  "batch": "2107",
+  "baseMain": "5a5b08e",
+  "pages": 250,
+  "languages": [
+   "en",
+   "ja",
+   "tw",
+   "cn",
+   "es"
+  ],
+  "checkedAt": "2026-12-13",
+  "updatedAt": "2026-12-13 00:40 KST",
+  "nullCount": 0
+ },
+ "pages": [
+  {
+   "path": "/near/",
+   "family": "hub",
+   "lang": {
+    "en": {
+     "start": "Start by choosing the city you will actually sleep in, then narrow the lists by neighbourhood or by the kind of day you are having rather than scrolling every place at once.",
+     "exit": "Use subway stations and numbered exits in Seoul and Busan, but switch to bus stops and map pins in Jeju where distances between sights are much longer.",
+     "order": "Pick a city list first, then an area list near your lodging, and only then a rainy-day, evening or holiday list so the final shortlist stays walkable and realistic.",
+     "caution": "Always reopen the map pin and the checked date before you set out, because a place that looks close in a list can sit across a river, a hill or half an island.",
+     "alt": "If the weather or your energy changes, keep the same city and swap only the situation list instead of rebuilding the whole day from scratch.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.visitbusan.net/en/",
+      "https://www.visitjeju.net/en"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "まずは宿泊する都市を決めてから、エリアやその日の過ごし方に合うリストへ絞り込むと、たくさんの場所を一度に眺めるよりも選びやすくなります。",
+     "exit": "ソウルと釜山では地下鉄の駅と出口番号を目安にし、済州では見どころ同士の距離が長いためバス停と地図のピンを中心に確認してください。",
+     "order": "最初に都市のリスト、次に宿の近くのエリア、最後に雨の日や夜、祝日のリストを選ぶ順番にすると、無理のない候補に絞れます。",
+     "caution": "出発前には地図のピンと確認日をもう一度開いてください。リストでは近く見えても、川や丘、島の反対側にある場合があります。",
+     "alt": "天気や体調が変わった日は、都市はそのままにして状況別のリストだけを差し替えると、一日の組み立て直しが楽になります。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.visitbusan.net/en/",
+      "https://www.visitjeju.net/en"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "先選定實際住宿的城市，再依街區或當天的行程情境縮小清單，會比一次瀏覽所有地點更容易做出決定。",
+     "exit": "首爾與釜山可依地鐵站和出口編號判斷位置，濟州景點之間距離較長，則應改看公車站牌與地圖標記。",
+     "order": "建議先選城市清單，再選住宿附近的區域，最後才看雨天、夜晚或假日清單，候選名單會更符合步行範圍。",
+     "caution": "出發前務必重新打開地圖標記與查核日期，因為清單上看似接近的地點，可能隔著河流、山丘或半座島嶼。",
+     "alt": "若天氣或體力臨時改變，可以保留同一個城市，只更換情境清單，不必把整天行程全部重排。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.visitbusan.net/en/",
+      "https://www.visitjeju.net/en"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "先选定实际住宿的城市，再按街区或当天的行程情境缩小清单，会比一次浏览所有地点更容易做出决定。",
+     "exit": "首尔与釜山可按地铁站和出口编号判断位置，济州景点之间距离较长，则应改看公交站牌与地图标记。",
+     "order": "建议先选城市清单，再选住宿附近的区域，最后才看雨天、夜晚或假日清单，候选名单会更符合步行范围。",
+     "caution": "出发前务必重新打开地图标记与核查日期，因为清单上看似接近的地点，可能隔着河流、山丘或半座岛屿。",
+     "alt": "若天气或体力临时改变，可以保留同一个城市，只更换情境清单，不必把整天行程全部重排。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.visitbusan.net/en/",
+      "https://www.visitjeju.net/en"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Empieza por la ciudad donde vas a dormir y reduce después las listas por barrio o por el tipo de día que tienes, en lugar de recorrer todos los lugares a la vez.",
+     "exit": "En Seúl y Busan guíate por las estaciones de metro y sus salidas numeradas, pero en Jeju usa las paradas de autobús y los pines del mapa, porque las distancias son mayores.",
+     "order": "Elige primero una lista de ciudad, luego una zona cercana a tu alojamiento y solo después una lista de lluvia, noche o festivo para que la selección siga siendo realista.",
+     "caution": "Vuelve a abrir el pin del mapa y la fecha de comprobación antes de salir, porque un lugar que parece cercano en una lista puede estar al otro lado de un río o de la isla.",
+     "alt": "Si cambia el tiempo o tu energía, mantén la misma ciudad y cambia solo la lista de situación en vez de rehacer todo el día desde cero.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.visitbusan.net/en/",
+      "https://www.visitjeju.net/en"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/busan-open-christmas/",
+   "family": "holiday",
+   "lang": {
+    "en": {
+     "start": "On Christmas Day, pair Gamcheon's coloured lanes with Busan's quieter winter shoreline.",
+     "exit": "Leave Toseong Station on Line 1 by Exit 6 and ride the village bus uphill.",
+     "order": "Do Gamcheon Culture Village for colour, Huinnyeoul for sea views, then Songdo Beach at dusk.",
+     "caution": "Sea wind cuts through the coastal paths, so keep a warm layer within reach.",
+     "alt": "If the hills feel too cold, swap in Haeundae Blueline Park's Sky Capsule instead.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "クリスマスの釜山では、甘川の色鮮やかな路地と冬の静かな海岸を組み合わせるのがおすすめです。",
+     "exit": "地下鉄1号線の土城駅6番出口から、村行きのバスで坂を上ります。",
+     "order": "色彩の甘川文化村、海を望むヒンヨウル文化村、夕暮れの松島海水浴場の順に巡ります。",
+     "caution": "海岸の道は風が冷たく感じられるため、温かい上着を手元に用意してください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "坂道が寒すぎる場合は、海雲台ブルーラインパークのスカイカプセルに替えるのも手です。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "聖誕節在釜山，不妨把甘川的彩色巷弄與冬日較安靜的海岸排在同一天。",
+     "exit": "搭地鐵1號線到土城站，從6號出口轉乘上山前往村落的巴士。",
+     "order": "先看色彩豐富的甘川文化村，再到面海的白淺灘文化村，最後在松島海水浴場等暮色。",
+     "caution": "海岸步道風勢偏冷，建議隨身帶一件保暖外層以便隨時穿上。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若山坡太冷，可改搭海雲台藍線公園的天空膠囊，留在東側海岸。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "圣诞节在釜山，不妨把甘川的彩色巷弄与冬日较安静的海岸排在同一天。",
+     "exit": "搭地铁1号线到土城站，从6号出口转乘上山前往村落的巴士。",
+     "order": "先看色彩丰富的甘川文化村，再到面海的白浅滩文化村，最后在松岛海水浴场等暮色。",
+     "caution": "海岸步道风势偏冷，建议随身带一件保暖外层以便随时穿上。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若山坡太冷，可改搭海云台蓝线公园的天空胶囊，留在东侧海岸。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "En Navidad, combina las callejuelas de colores de Gamcheon con la costa invernal de Busán.",
+     "exit": "Sal por la salida 6 de Toseong, en la línea 1, y sube en el autobús del pueblo.",
+     "order": "Empieza en Gamcheon por el color, sigue en Huinnyeoul frente al mar y acaba en Songdo al atardecer.",
+     "caution": "El viento costero se nota mucho, así que lleva una capa de abrigo a mano.",
+     "alt": "Si el frío aprieta en las colinas, cambia a la Sky Capsule de Haeundae Blueline Park.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/busan-open-new-years-day/",
+   "family": "holiday",
+   "lang": {
+    "en": {
+     "start": "New Year's Day suits a slow coastal arc from Yeongdo's cliffs toward Songdo's open water.",
+     "exit": "Reach Taejongdae Park by bus from Busan Station, then walk the cliff-side paths from the entrance.",
+     "order": "Begin at Taejongdae for the cliffs, drift to Huinnyeoul's tunnel path, and end at Songdo Beach.",
+     "caution": "Paths near the cliffs can be slick in early January, so choose shoes with firm grip.",
+     "alt": "For an easier start, begin at Gamcheon Culture Village and save the cliffs for later light.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "元日の釜山は、影島の崖から松島の海へゆっくり進む海岸の弧が似合います。",
+     "exit": "太宗台公園へは釜山駅からバスで向かい、入口から崖沿いの道を歩きます。",
+     "order": "崖の太宗台、海岸トンネルのヒンヨウル、開けた松島海水浴場の順で進みます。",
+     "caution": "一月初めは崖近くの道が滑りやすいため、底のしっかりした靴を選んでください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "楽に始めたい場合は、甘川文化村を先にして崖は午後の光に回しましょう。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "元旦的釜山適合慢慢走一段海岸弧線，從影島懸崖一路往松島的開闊海面移動。",
+     "exit": "前往太宗台公園可從釜山站搭巴士，再由入口沿著崖邊步道步行。",
+     "order": "先走太宗台的懸崖，再接白淺灘的海岸隧道小徑，最後停在松島海水浴場。",
+     "caution": "一月初崖邊路面可能濕滑，建議穿抓地力較好的鞋子。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "想輕鬆開場，可先去甘川文化村，把懸崖留給稍晚的光線。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "元旦的釜山适合慢慢走一段海岸弧线，从影岛悬崖一路往松岛的开阔海面移动。",
+     "exit": "前往太宗台公园可从釜山站搭巴士，再由入口沿着崖边步道步行。",
+     "order": "先走太宗台的悬崖，再接白浅滩的海岸隧道小径，最后停在松岛海水浴场。",
+     "caution": "一月初崖边路面可能湿滑，建议穿抓地力较好的鞋子。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "想轻松开场，可先去甘川文化村，把悬崖留给稍晚的光线。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "El día de Año Nuevo pide un arco costero tranquilo, de los acantilados de Yeongdo a Songdo.",
+     "exit": "Llega al parque Taejongdae en autobús desde la estación de Busán y sigue los senderos del acantilado.",
+     "order": "Empieza en Taejongdae, continúa por el túnel costero de Huinnyeoul y termina en la playa de Songdo.",
+     "caution": "A principios de enero el suelo junto a los acantilados resbala, así que usa calzado con buen agarre.",
+     "alt": "Para empezar suave, visita primero Gamcheon y deja los acantilados para una luz más tardía.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/busan-open-seollal/",
+   "family": "holiday",
+   "lang": {
+    "en": {
+     "start": "During Seollal, keep Busan simple with one village, one beach, and plenty of breathing room.",
+     "exit": "Use Jagalchi Station on Line 1 and a short bus ride toward Songdo Beach and its cable car.",
+     "order": "Start at Songdo for the sea air, add Huinnyeoul's coastal tunnel, then finish among Gamcheon's lanes.",
+     "caution": "Holiday crowds gather at viewpoints, so leave extra space around narrow village alleys.",
+     "alt": "If the west side feels busy, head east to Haeundae Blueline Park for a different shoreline.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "旧正月の釜山では、村を一つ、海辺を一つに絞って余裕のある一日が過ごしやすいです。",
+     "exit": "地下鉄1号線のチャガルチ駅からバスに乗り、松島海水浴場と海上ケーブルカーへ向かいます。",
+     "order": "海風の松島、海岸トンネルのあるヒンヨウル、路地の甘川文化村の順に巡ります。",
+     "caution": "祝日は展望スポットに人が集まるため、細い路地では間隔を空けて歩いてください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "西側が混んでいたら、東の海雲台ブルーラインパークへ回って別の海岸を楽しみましょう。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "春節期間的釜山宜簡化行程，一座村落、一片海灘，再留足夠的喘息空間。",
+     "exit": "搭地鐵1號線到札嘎其站，再轉短程巴士前往松島海水浴場與海上纜車。",
+     "order": "先到松島吹海風，再走白淺灘的海岸隧道，最後逛甘川文化村的巷弄。",
+     "caution": "假日觀景點容易聚集人潮，行經狹窄村巷時請多留一點間距。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若西側太擁擠，可改往東邊的海雲台藍線公園，換一片海岸散步。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "春节期间的釜山宜简化行程，一座村落、一片海滩，再留足够的喘息空间。",
+     "exit": "搭地铁1号线到札嘎其站，再转短程巴士前往松岛海水浴场与海上缆车。",
+     "order": "先到松岛吹海风，再走白浅滩的海岸隧道，最后逛甘川文化村的巷弄。",
+     "caution": "假日观景点容易聚集人潮，行经狭窄村巷时请多留一点间距。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若西侧太拥挤，可改往东边的海云台蓝线公园，换一片海岸散步。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Durante el Seollal, mantén Busán sencillo con un pueblo, una playa y margen de sobra.",
+     "exit": "Usa la estación Jagalchi de la línea 1 y un autobús corto hacia Songdo y su teleférico marino.",
+     "order": "Empieza en Songdo, añade el túnel costero de Huinnyeoul y termina entre las calles de Gamcheon.",
+     "caution": "En festivo los miradores se llenan, así que deja espacio en los callejones estrechos del pueblo.",
+     "alt": "Si el lado oeste está concurrido, ve al este, a Haeundae Blueline Park y otra orilla.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/haeundae-suyeong/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Haeundae and Suyeong link Busan's best-known beach with Gwangalli's bridge view.",
+     "exit": "Leave Haeundae Station on Line 2 by Exit 3 and walk toward the beach and market lanes.",
+     "order": "Browse Haeundae Traditional Market first, ride toward Mipo for the Sky Capsule, then cross to Gwangalli Beach.",
+     "caution": "Beachfront paths get busy after dark, so agree on a meeting point before splitting up.",
+     "alt": "On a windy day, linger in the market lanes and save the Gwangalli waterfront for calmer weather.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://www.bluelinepark.com",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "海雲台と水営は、釜山を代表する海辺と広安里の橋の眺めをつなぐエリアです。",
+     "exit": "地下鉄2号線の海雲台駅3番出口から、海水浴場と市場の路地へ歩きます。",
+     "order": "海雲台伝統市場をのぞき、尾浦方面のスカイカプセルを経て、広安里海水浴場へ回ります。",
+     "caution": "夜の海辺の道は混み合うため、別行動の前に待ち合わせ場所を決めてください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "風の強い日は市場の路地でゆっくりし、広安里の水辺は穏やかな日に回しましょう。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://www.bluelinepark.com",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "海雲台與水營把釜山最知名的海灘，連到廣安里的大橋景色。",
+     "exit": "搭地鐵2號線到海雲台站，從3號出口步行前往海灘與市場巷弄。",
+     "order": "先逛海雲台傳統市場，再往尾浦搭天空膠囊，最後轉到廣安里海水浴場。",
+     "caution": "入夜後海濱步道人潮較多，分開行動前先約好集合地點。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "風大的日子可在市場巷弄多停留，把廣安里水岸留給天氣平穩時。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://www.bluelinepark.com",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "海云台与水营把釜山最知名的海滩，连到广安里的大桥景色。",
+     "exit": "搭地铁2号线到海云台站，从3号出口步行前往海滩与市场巷弄。",
+     "order": "先逛海云台传统市场，再往尾浦搭天空胶囊，最后转到广安里海水浴场。",
+     "caution": "入夜后海滨步道人潮较多，分开行动前先约好集合地点。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "风大的日子可在市场巷弄多停留，把广安里水岸留给天气平稳时。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://www.bluelinepark.com",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Haeundae y Suyeong unen la playa más conocida de Busán con la vista del puente de Gwangalli.",
+     "exit": "Sal por la salida 3 de Haeundae, en la línea 2, y camina hacia la playa y el mercado.",
+     "order": "Recorre primero el mercado tradicional de Haeundae, sigue hacia Mipo para la Sky Capsule y cruza a Gwangalli.",
+     "caution": "Al anochecer el paseo marítimo se llena, así que fija un punto de encuentro antes de separaros.",
+     "alt": "Con viento, quédate más en las calles del mercado y deja Gwangalli para un día más calmado.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://www.bluelinepark.com",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/nampo-jung/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Nampo and Jung put Busan's fish market, old shopping arcades, and film square in one walk.",
+     "exit": "Leave Jagalchi Station on Line 1 by Exit 10 for the fish market, or Exit 7 toward BIFF Square.",
+     "order": "Start at Jagalchi Fish Market Center, wander Gukje Market, and finish with seed hotteok at BIFF Square.",
+     "caution": "Market aisles narrow quickly around stalls, so keep bags close and move with the flow.",
+     "alt": "If the crowds tire you, step toward the harbour side and rejoin the arcades from a quieter street.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "南浦と中区では、魚市場と昔ながらの商店街、映画の広場を一つの散歩で回れます。",
+     "exit": "地下鉄1号線のチャガルチ駅10番出口は魚市場、7番出口はBIFF広場方面です。",
+     "order": "チャガルチ魚市場センター、国際市場、BIFF広場の種入りホットクの順に進みます。",
+     "caution": "市場の通路は屋台の前で細くなるため、荷物を体に寄せて流れに沿って歩いてください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "人混みに疲れたら港側へ抜けて、静かな通りから商店街に戻るのもおすすめです。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "南浦與中區把釜山的魚市場、老商店街和電影廣場串成一段步行路線。",
+     "exit": "地鐵1號線札嘎其站10號出口往魚市場，7號出口則往BIFF廣場。",
+     "order": "先到札嘎其魚市場中心，再逛國際市場，最後在BIFF廣場吃種子糖餅。",
+     "caution": "市場通道在攤位前容易變窄，請把包包靠身並順著人流前進。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若被人潮累著，可先往港邊走，再從較安靜的街道回到商店街。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "南浦与中区把釜山的鱼市场、老商店街和电影广场串成一段步行路线。",
+     "exit": "地铁1号线札嘎其站10号出口往鱼市场，7号出口则往BIFF广场。",
+     "order": "先到札嘎其鱼市场中心，再逛国际市场，最后在BIFF广场吃种子糖饼。",
+     "caution": "市场通道在摊位前容易变窄，请把包包靠身并顺着人流前进。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若被人潮累着，可先往港边走，再从较安静的街道回到商店街。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Nampo y Jung reúnen el mercado de pescado, las galerías antiguas y la plaza del cine en un paseo.",
+     "exit": "Usa la salida 10 de Jagalchi, en la línea 1, para el mercado, o la 7 hacia la plaza BIFF.",
+     "order": "Empieza en el centro del mercado Jagalchi, recorre el mercado Gukje y termina con hotteok en BIFF.",
+     "caution": "Los pasillos se estrechan junto a los puestos, así que lleva la bolsa pegada y sigue el flujo.",
+     "alt": "Si el gentío cansa, sal hacia el puerto y vuelve a las galerías por una calle más tranquila.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/night/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Busan after dark works best as one neighbourhood at a time, not a cross-city dash.",
+     "exit": "For the market side, leave Jagalchi Station on Line 1 by Exit 7 toward BIFF Square.",
+     "order": "Graze through Gukje and Bupyeong markets, pause at BIFF Square, then choose Jeonpo Cafe Street for a slower finish.",
+     "caution": "Check the last train direction before you settle in, especially if you cross between districts.",
+     "alt": "For a view instead of snacks, head uphill to Hwangnyeong Mountain Beacon with a taxi for the climb.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "夜の釜山は、街を横断するより一つのエリアに絞って楽しむほうが満足度が高いです。",
+     "exit": "市場側へは地下鉄1号線のチャガルチ駅7番出口からBIFF広場へ向かいます。",
+     "order": "国際市場と富平市場で食べ歩き、BIFF広場を経て、田浦カフェ通りでゆっくり締めます。",
+     "caution": "エリアを移る場合は、落ち着く前に終電の方向を確認しておいてください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "軽食より眺めを優先するなら、タクシーで荒嶺山烽燧台へ上がるのも選択肢です。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "入夜後的釜山適合一次專心玩一個街區，而不是匆忙跨越整座城市。",
+     "exit": "前往市場一帶，可從地鐵1號線札嘎其站7號出口走向BIFF廣場。",
+     "order": "先在國際市場與富平市場邊走邊吃，經過BIFF廣場，再到田浦咖啡街慢慢收尾。",
+     "caution": "若要跨區移動，安頓下來前先確認末班車的方向。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "想看夜景勝過吃小吃，可搭計程車上荒嶺山烽火台。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "入夜后的釜山适合一次专心玩一个街区，而不是匆忙跨越整座城市。",
+     "exit": "前往市场一带，可从地铁1号线札嘎其站7号出口走向BIFF广场。",
+     "order": "先在国际市场与富平市场边走边吃，经过BIFF广场，再到田浦咖啡街慢慢收尾。",
+     "caution": "若要跨区移动，安顿下来前先确认末班车的方向。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "想看夜景胜过吃小吃，可搭出租车上荒岭山烽火台。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Busán de noche funciona mejor barrio a barrio que cruzando la ciudad a toda prisa.",
+     "exit": "Para la zona de mercados, sal por la salida 7 de Jagalchi, en la línea 1, hacia la plaza BIFF.",
+     "order": "Pica algo en los mercados Gukje y Bupyeong, pasa por BIFF y cierra con calma en Jeonpo Cafe Street.",
+     "caution": "Antes de acomodarte, confirma la dirección del último tren si vas a cambiar de distrito.",
+     "alt": "Si prefieres vistas a bocados, sube en taxi al faro de la montaña Hwangnyeong.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/rainy-day/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "A rainy Busan day still works if you string together covered lanes and short station hops.",
+     "exit": "Start at Seomyeon Station, where Lines 1 and 2 meet, and surface toward Jeonpo's cafe blocks.",
+     "order": "Warm up on Jeonpo Cafe Street, eat milmyeon in Seomyeon, then use Busan Station for lockers and onward travel.",
+     "caution": "Wet pavements around market entrances get slippery, so slow down where crowds bunch together.",
+     "alt": "If the rain eases, add Haeundae Traditional Market for a covered lane with a sea breeze nearby.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "雨の釜山でも、屋根のある路地と駅近くの短い移動をつなげば十分に楽しめます。",
+     "exit": "1号線と2号線が交わる西面駅から地上へ出て、田浦のカフェ街区へ向かいます。",
+     "order": "田浦カフェ通りで温まり、西面でミルミョンを食べ、釜山駅で荷物と移動を整えます。",
+     "caution": "市場入口の濡れた路面は滑りやすいため、人が集まる場所では歩調を落としてください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "雨が弱まれば、海風の近い海雲台伝統市場の路地を加えるのもおすすめです。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "雨天的釜山只要串起有遮蔽的巷弄與短程車站移動，依然很好逛。",
+     "exit": "從1號線與2號線交會的西面站上到地面，前往田浦的咖啡街區。",
+     "order": "先在田浦咖啡街取暖，到西面吃小麥冷麵，再利用釜山站寄物與轉乘。",
+     "caution": "市場入口的濕地面容易打滑，人潮聚集處請放慢腳步。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若雨勢減弱，可加上海雲台傳統市場，在巷弄裡感受近海的風。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "雨天的釜山只要串起有遮蔽的巷弄与短程车站移动，依然很好逛。",
+     "exit": "从1号线与2号线交会的西面站上到地面，前往田浦的咖啡街区。",
+     "order": "先在田浦咖啡街取暖，到西面吃小麦冷面，再利用釜山站寄存与换乘。",
+     "caution": "市场入口的湿地面容易打滑，人潮聚集处请放慢脚步。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若雨势减弱，可加上海云台传统市场，在巷弄里感受近海的风。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Un día lluvioso en Busán funciona si enlazas calles cubiertas y trayectos cortos entre estaciones.",
+     "exit": "Empieza en Seomyeon, donde se cruzan las líneas 1 y 2, y sal hacia las manzanas de cafés de Jeonpo.",
+     "order": "Entra en calor en Jeonpo Cafe Street, come milmyeon en Seomyeon y usa la estación de Busán para consignas.",
+     "caution": "El pavimento mojado junto a los mercados resbala, así que afloja el paso donde se junta la gente.",
+     "alt": "Si la lluvia amaina, añade el mercado tradicional de Haeundae, con brisa marina cerca.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/seomyeon-jeonpo/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Seomyeon and Jeonpo mix Busan's busiest interchange with workshop lanes turned cafe streets.",
+     "exit": "Leave Jeonpo Station on Line 2 by Exit 7 and walk into the cafe blocks behind the main road.",
+     "order": "Start with dwaeji gukbap near Seomyeon, slow down on Jeonpo Cafe Street, and finish with cold milmyeon.",
+     "caution": "Side streets look alike after a few turns, so pin your station exit before wandering deeper.",
+     "alt": "If cafes feel full, loop back toward Seomyeon's main streets where choices spread out again.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "西面と田浦は、釜山有数の乗換駅と、工房の路地が変わったカフェ街が隣り合うエリアです。",
+     "exit": "地下鉄2号線の田浦駅7番出口から、大通りの裏手のカフェ街区へ歩きます。",
+     "order": "西面近くでテジクッパ、田浦カフェ通りで一息、最後に冷たいミルミョンという順です。",
+     "caution": "路地は数回曲がると似て見えるため、奥へ進む前に駅の出口を地図に留めてください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "カフェが混んでいたら、西面の大通り側へ戻ると選択肢が広がります。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "西面與田浦把釜山最忙的轉乘站，和由工坊巷弄變成的咖啡街放在一起。",
+     "exit": "搭地鐵2號線到田浦站，從7號出口走進大路後方的咖啡街區。",
+     "order": "先在西面附近吃豬肉湯飯，再到田浦咖啡街放慢步調，最後以小麥冷麵收尾。",
+     "caution": "巷弄轉幾次就容易長得相似，深入前先在地圖標記車站出口。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若咖啡店太滿，可繞回西面大路一帶，選擇會重新變多。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "西面与田浦把釜山最忙的换乘站，和由工坊巷弄变成的咖啡街放在一起。",
+     "exit": "搭地铁2号线到田浦站，从7号出口走进大路后方的咖啡街区。",
+     "order": "先在西面附近吃猪肉汤饭，再到田浦咖啡街放慢步调，最后以小麦冷面收尾。",
+     "caution": "巷弄转几次就容易长得相似，深入前先在地图标记车站出口。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若咖啡店太满，可绕回西面大路一带，选择会重新变多。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Seomyeon y Jeonpo mezclan el intercambiador más activo de Busán con antiguos talleres hoy cafés.",
+     "exit": "Sal por la salida 7 de Jeonpo, en la línea 2, y entra en las manzanas de cafés tras la avenida.",
+     "order": "Empieza con dwaeji gukbap cerca de Seomyeon, baja el ritmo en Jeonpo y termina con milmyeon frío.",
+     "caution": "Las callejuelas se parecen tras varios giros, así que marca la salida de la estación antes de alejarte.",
+     "alt": "Si los cafés están llenos, vuelve hacia las calles principales de Seomyeon, donde hay más opciones.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr",
+      "https://www.humetro.busan.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/yeongdo/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Yeongdo feels like Busan's island backyard, with village lanes above a working harbour.",
+     "exit": "Cross by bus from Nampo toward Huinnyeoul Culture Village, then continue along the island's coast.",
+     "order": "Begin in Huinnyeoul's lanes and tunnel, walk Jeoryeong's coast, and save Taejongdae's cliffs for last.",
+     "caution": "Island buses bunch up around village stops, so build slack into any onward connection.",
+     "alt": "For a gentler finish, swap the cliffs for Samjin Eomuk's flagship and a harbour-side stroll.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "影島は、働く港の上に村の路地が広がる、釜山の島の裏庭のような場所です。",
+     "exit": "南浦からバスでヒンヨウル文化村へ渡り、そのまま島の海岸沿いに進みます。",
+     "order": "ヒンヨウルの路地とトンネル、絶影の海岸、最後に太宗台の崖という順です。",
+     "caution": "島のバスは村の停留所で団子になりやすいため、乗り継ぎには余裕を持ってください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "穏やかに締めたい場合は、崖の代わりに三進オムク本店と港沿いの散歩を選びましょう。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "影島像是釜山的島嶼後院，村落巷弄就座落在忙碌港口的上方。",
+     "exit": "從南浦搭巴士跨到白淺灘文化村，再沿著島嶼海岸繼續前進。",
+     "order": "先逛白淺灘的巷弄與隧道，再走絕影海岸，最後把太宗台懸崖留到壓軸。",
+     "caution": "島上巴士常在村落站牌附近塞成一團，轉乘時請預留緩衝。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "想溫和收尾，可把懸崖換成三進魚糕旗艦店與港邊散步。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "影岛像是釜山的岛屿后院，村落巷弄就座落在忙碌港口的上方。",
+     "exit": "从南浦搭巴士跨到白浅滩文化村，再沿着岛屿海岸继续前进。",
+     "order": "先逛白浅滩的巷弄与隧道，再走绝影海岸，最后把太宗台悬崖留到压轴。",
+     "caution": "岛上巴士常在村落站牌附近挤成一团，换乘时请预留缓冲。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "想温和收尾，可把悬崖换成三进鱼糕旗舰店与港边散步。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Yeongdo se siente como el patio isleño de Busán, con callejuelas sobre un puerto activo.",
+     "exit": "Cruza en autobús desde Nampo hacia Huinnyeoul y continúa por la costa de la isla.",
+     "order": "Empieza en las calles y el túnel de Huinnyeoul, camina Jeoryeong y deja Taejongdae para el final.",
+     "caution": "Los autobuses de la isla se juntan en las paradas del pueblo, así que deja margen para enlazar.",
+     "alt": "Para un cierre suave, cambia los acantilados por la tienda insignia de Samjin Eomuk y el puerto.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/yeongdo/culture/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Yeongdo's cultural side is really about cliffs, coastal paths, and looking back at the harbour.",
+     "exit": "Buses from Nampo and Busan Station cross to Yeongdo, with stops near the Jeoryeong coastal path.",
+     "order": "Walk Jeoryeong Coastal Walk first, continue to Taejongdae's cliffs, then look across to Songdo Beach.",
+     "caution": "Cliff paths have exposed edges in places, so stay on the marked route when it is windy.",
+     "alt": "Short on time, choose Taejongdae alone and give the cliff loop your full attention.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "影島の文化的な魅力は、崖と海岸の道、そして港を振り返る眺めにあります。",
+     "exit": "南浦や釜山駅からのバスで影島へ渡り、絶影海岸散策路の近くの停留所で降ります。",
+     "order": "絶影海岸散策路を歩き、太宗台の崖へ進み、対岸の松島海水浴場を眺める順です。",
+     "caution": "崖の道には吹きさらしの場所があるため、風の日は標識のある道を外れないでください。地図のピンは出発前に保存しておくと、現地で通信が弱い場所でも順路を見失わずに済みます。",
+     "alt": "時間が短い場合は太宗台だけに絞り、崖の周回に集中するのがおすすめです。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "影島的文化面貌，其實是懸崖、海岸步道，以及回望港口的視角。",
+     "exit": "可從南浦或釜山站搭巴士跨到影島，在絕影海岸散步路附近下車。",
+     "order": "先走絕影海岸散步路，再前往太宗台懸崖，最後望向對岸的松島海水浴場。",
+     "caution": "崖邊步道有些路段較暴露，起風時請留在標示清楚的路線上。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "時間不多時，只選太宗台，把注意力完整留給懸崖環線。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "影岛的文化面貌，其实是悬崖、海岸步道，以及回望港口的视角。",
+     "exit": "可从南浦或釜山站搭巴士跨到影岛，在绝影海岸散步路附近下车。",
+     "order": "先走绝影海岸散步路，再前往太宗台悬崖，最后望向对岸的松岛海水浴场。",
+     "caution": "崖边步道有些路段较暴露，起风时请留在标示清楚的路线上。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "时间不多时，只选太宗台，把注意力完整留给悬崖环线。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "El lado cultural de Yeongdo son sus acantilados, senderos costeros y la vista del puerto.",
+     "exit": "Los autobuses desde Nampo y la estación de Busán cruzan a Yeongdo, cerca del sendero Jeoryeong.",
+     "order": "Camina primero por Jeoryeong, sigue hasta los acantilados de Taejongdae y mira hacia Songdo.",
+     "caution": "Algunos tramos del acantilado quedan expuestos, así que no salgas de la ruta marcada con viento.",
+     "alt": "Con poco tiempo, elige solo Taejongdae y dedica toda tu atención al circuito del acantilado.",
+     "sourceUrls": [
+      "https://www.visitbusan.net",
+      "https://english.visitkorea.or.kr"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/east-jeju/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "This wider East Jeju list mixes a lava tube, two beaches, a forest, oreum hills and an ocean-view cafe, so it works best split between coast and inland stops.",
+     "exit": "Coastal buses serve Hamdeok Beach and Gimnyeong Beach from Jeju City, whereas Manjanggul Lava Tube and Bijarim Forest need an inland turn from the main coastal road.",
+     "order": "Go underground first at Manjanggul Lava Tube, resurface for the sea at Hamdeok Beach, then slow down at Cafe Delmoondo where the ocean view does the work for you.",
+     "caution": "These eight places stretch from the north-east coast down toward Pyoseon Haevichi Beach, so trying to tick off every pin in one loop will leave mostly road time.",
+     "alt": "Keep Pyoseon Haevichi Beach for a separate south-east outing and let the northern beaches, cave and forest form one calmer day.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "済州東部のこのリストは溶岩洞窟、海水浴場、森、オルム、海の見えるカフェが混ざるため、海岸側と内陸側に分けて考えると回りやすくなります。",
+     "exit": "済州市内からの海岸沿いのバスは咸徳海水浴場や金寧海水浴場に便利ですが、万丈窟や榧子林へは海岸道路から内陸へ入る必要があります。",
+     "order": "最初に万丈窟で地下へ入り、次に咸徳海水浴場で海に戻り、最後は海の眺めが魅力のカフェ・デルムンドでゆっくりする流れがおすすめです。",
+     "caution": "八か所は北東の海岸から表善海水浴場まで広く分布しているため、一度に全部回ろうとすると移動ばかりの一日になってしまいます。",
+     "alt": "表善海水浴場は南東方面の別の一日に回し、北側の海と洞窟、森で落ち着いた一日を作る方が満足度が高くなります。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "這份較完整的濟州東部清單混合了熔岩洞、海灘、森林、火山丘與海景咖啡館，最好分成海岸與內陸兩部分來安排。",
+     "exit": "從濟州市出發的海岸公車可到咸德海水浴場與金寧海水浴場，萬丈窟和榧子林則需要從主要海岸道路轉往內陸。",
+     "order": "先進入萬丈窟的地下熔岩通道，再回到咸德海水浴場看海，最後到海景咖啡館 Cafe Delmoondo 放慢腳步欣賞海岸。",
+     "caution": "這八個地點從東北海岸延伸到表善海水浴場，若想在同一圈行程全部打卡，大部分時間都會花在路上。",
+     "alt": "把表善海水浴場留給另一趟東南行程，讓北部海灘、洞窟與森林組成較從容的一天會更合適。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "这份较完整的济州东部清单混合了熔岩洞、海滩、森林、火山丘与海景咖啡馆，最好分成海岸与内陆两部分来安排。",
+     "exit": "从济州市出发的海岸公交可到咸德海水浴场与金宁海水浴场，万丈窟和榧子林则需要从主要海岸道路转往内陆。",
+     "order": "先进入万丈窟的地下熔岩通道，再回到咸德海水浴场看海，最后到海景咖啡馆 Cafe Delmoondo 放慢脚步欣赏海岸。",
+     "caution": "这八个地点从东北海岸延伸到表善海水浴场，若想在同一圈行程全部打卡，大部分时间都会花在路上。",
+     "alt": "把表善海水浴场留给另一趟东南行程，让北部海滩、洞窟与森林组成较从容的一天会更合适。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Esta lista amplia del este de Jeju mezcla un tubo de lava, dos playas, un bosque, colinas oreum y un café con vistas al océano, así que funciona mejor dividida entre costa e interior.",
+     "exit": "Los autobuses costeros llegan a Hamdeok Beach y Gimnyeong Beach desde la ciudad de Jeju, mientras que Manjanggul Lava Tube y Bijarim Forest exigen desviarse hacia el interior.",
+     "order": "Baja primero a Manjanggul Lava Tube, vuelve a la superficie para ver el mar en Hamdeok Beach y termina sin prisa en Cafe Delmoondo, donde la vista hace el resto.",
+     "caution": "Los ocho lugares se extienden desde la costa noreste hasta Pyoseon Haevichi Beach, así que intentar marcarlos todos en un solo circuito dejará sobre todo tiempo de carretera.",
+     "alt": "Reserva Pyoseon Haevichi Beach para otra salida al sureste y deja que las playas del norte, la cueva y el bosque formen un día más tranquilo.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/east-jeju/culture/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "East Jeju culture here means emerald beaches, old forest and volcanic oreum hills in one loose coastal arc, so treat it as a landscape day rather than a museum day.",
+     "exit": "Buses from Jeju City follow the north-east coast toward Hamdeok Beach and Gimnyeong Beach, while Bijarim Forest and the oreum hills sit inland from those coastal stops.",
+     "order": "Begin at Hamdeok Beach for the clear water, continue to Gimnyeong Beach for a quieter shoreline, then turn inland to Bijarim Forest so the day ends under ancient nutmeg trees.",
+     "caution": "Oreum paths such as Yongnuni Oreum and Darangswi Oreum are exposed to wind and uneven ground, so wear shoes with grip and check the sky before climbing.",
+     "alt": "If the wind picks up, drop one oreum climb and give that time to Bijarim Forest or Pyoseon Haevichi Beach instead of forcing the full loop.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "済州東部の文化スポットは、エメラルド色の海と古い森、火山性のオルムが海岸沿いに連なる景観中心の一日として考えると組み立てやすくなります。",
+     "exit": "済州市内から北東の海岸へ向かうバスで咸徳海水浴場や金寧海水浴場へ向かい、榧子林やオルムは海岸の停留所から内陸側にあります。",
+     "order": "まず咸徳海水浴場の澄んだ海を見て、次に静かな金寧海水浴場へ進み、最後に内陸の榧子林で古い榧の木の下を歩く流れがおすすめです。",
+     "caution": "龍눈이オルムやタランシュイオルムの道は風を受けやすく足元も不安定なため、滑りにくい靴を履き、空模様を確認してから登ってください。",
+     "alt": "風が強くなった日はオルムを一つ減らし、その時間を榧子林や表善海水浴場に回すと、無理に一周するより快適です。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "濟州東部的文化景點以翡翠色海岸、古老森林與火山丘陵串成一條鬆散的弧線，適合安排成看風景的一天，而非博物館行程。",
+     "exit": "從濟州市出發的公車沿東北海岸前往咸德海水浴場與金寧海水浴場，榧子林和各座岳則位於海岸站牌的內陸方向。",
+     "order": "先在咸德海水浴場看清澈海水，再到較安靜的金寧海水浴場，最後轉往內陸的榧子林，在古老榧樹下結束這一天。",
+     "caution": "龍眼岳與月朗峰等丘陵步道容易受風吹且路面不平，請穿抓地力好的鞋子，並在攀登前先確認天氣變化。",
+     "alt": "若風勢變強，可以少爬一座岳，把時間留給榧子林或表善海水浴場，不必勉強走完完整路線。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "济州东部的文化景点以翡翠色海岸、古老森林与火山丘陵串成一条松散的弧线，适合安排成看风景的一天，而非博物馆行程。",
+     "exit": "从济州市出发的公交沿东北海岸前往咸德海水浴场与金宁海水浴场，榧子林和各座岳则位于海岸站牌的内陆方向。",
+     "order": "先在咸德海水浴场看清澈海水，再到较安静的金宁海水浴场，最后转往内陆的榧子林，在古老榧树下结束这一天。",
+     "caution": "龙眼岳与月朗峰等丘陵步道容易受风吹且路面不平，请穿抓地力好的鞋子，并在攀登前先确认天气变化。",
+     "alt": "若风势变强，可以少爬一座岳，把时间留给榧子林或表善海水浴场，不必勉强走完完整路线。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "La cultura del este de Jeju aquí son playas esmeralda, un bosque antiguo y colinas volcánicas oreum en un arco costero, así que plantéalo como un día de paisaje y no de museos.",
+     "exit": "Los autobuses desde la ciudad de Jeju siguen la costa noreste hacia Hamdeok Beach y Gimnyeong Beach, mientras que Bijarim Forest y los oreum quedan hacia el interior.",
+     "order": "Empieza en Hamdeok Beach por sus aguas claras, sigue a la orilla más tranquila de Gimnyeong Beach y entra después a Bijarim Forest para terminar bajo viejos árboles de nuez moscada.",
+     "caution": "Los senderos de Yongnuni Oreum y Darangswi Oreum están expuestos al viento y tienen suelo irregular, así que usa calzado con agarre y mira el cielo antes de subir.",
+     "alt": "Si el viento arrecia, renuncia a una subida oreum y dedica ese tiempo a Bijarim Forest o a Pyoseon Haevichi Beach en lugar de forzar el circuito completo.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/jeju-city/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Jeju City works as a base for markets and noodle soups, but this list also reaches out to a west-coast beach and a forest path, so read it as a hub rather than a walking route.",
+     "exit": "Jeju International Airport and the city bus network anchor the practical side, with Dongmun Night Market and the soup places reached by city buses or short taxi rides.",
+     "order": "Settle in around Dongmun Night Market and Sashimi Alley, eat at Jamae Guksu nearby in the city, then use the airport rental area only when you are ready to drive farther out.",
+     "caution": "Hyeopjae Beach and Saryeoni Forest Path are day-trip distances from the city core despite appearing on this list, so do not plan them as a quick stroll from your hotel.",
+     "alt": "Stay near Dongmun for food-focused days and add a rental car only for the beach and forest day, which keeps city time simple.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "済州市は市場や麺料理の拠点になりますが、このリストには西海岸の海水浴場や森の道も含まれるため、徒歩ルートではなく拠点の候補として読んでください。",
+     "exit": "済州国際空港と市内バスが実用的な軸となり、東門夜市やスープの店へは市内バスや短いタクシー移動で向かうのが便利です。",
+     "order": "まず東門夜市と刺身横丁の周辺に慣れ、市内のチャメグクスで食事をして、遠出する準備ができた時だけ空港のレンタカーエリアを使ってください。",
+     "caution": "狭才海水浴場や思連伊林道はこのリストにあっても市街地からは日帰り距離のため、ホテルからの短い散歩として計画しないでください。",
+     "alt": "食事中心の日は東門の近くに泊まり、海と森の日だけレンタカーを加えると、市内での移動がシンプルに保てます。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "濟州市適合作為市場與湯麵的據點，但這份清單也延伸到西海岸海灘與森林步道，因此應把它看成樞紐清單，而非步行路線。",
+     "exit": "濟州國際機場與市區公車網絡是實用核心，東門夜市與各家湯品店可搭市區公車或短程計程車前往。",
+     "order": "先熟悉東門夜市與生魚片巷周邊，在市區的 Jamae Guksu 用餐，等準備遠行時再使用機場租車區出發。",
+     "caution": "狹才海水浴場與思連伊林道雖然出現在清單上，距離市中心仍是日遊行程，不要把它們當成飯店旁的短程散步。",
+     "alt": "以美食為主的日子住在東門附近，只在海灘與森林那天租車，就能讓市區行程保持簡單。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "济州市适合作市场与汤面的据点，但这份清单也延伸到西海岸海滩与森林步道，因此应把它看成枢纽清单，而非步行路线。",
+     "exit": "济州国际机场与市区公交网络是实用核心，东门夜市与各家汤品店可乘市区公交或短程出租车前往。",
+     "order": "先熟悉东门夜市与生鱼片巷周边，在市区的 Jamae Guksu 用餐，等准备远行时再使用机场租车区出发。",
+     "caution": "狭才海水浴场与思连伊林道虽然出现在清单上，距离市中心仍是日游行程，不要把它们当成酒店旁的短程散步。",
+     "alt": "以美食为主的日子住在东门附近，只在海滩与森林那天租车，就能让市区行程保持简单。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "La ciudad de Jeju funciona como base para mercados y sopas de fideos, pero esta lista también llega a una playa de la costa oeste y a un sendero forestal, así que léela como un centro y no como ruta a pie.",
+     "exit": "El Aeropuerto Internacional de Jeju y la red de autobuses urbanos son el eje práctico, con Dongmun Night Market y las sopas accesibles en autobús urbano o taxi corto.",
+     "order": "Instálate alrededor de Dongmun Night Market and Sashimi Alley, come en Jamae Guksu dentro de la ciudad y usa la zona de alquiler del aeropuerto solo cuando vayas a conducir más lejos.",
+     "caution": "Hyeopjae Beach y Saryeoni Forest Path están a distancia de excursión desde el centro aunque aparezcan en esta lista, así que no los planees como un paseo rápido desde el hotel.",
+     "alt": "Quédate cerca de Dongmun para los días de comida y añade un coche de alquiler solo para el día de playa y bosque, manteniendo simple el tiempo en la ciudad.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/jeju-city/food/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Four Jeju City food stops let you taste the island through pork noodles, momguk soup, fern yukgaejang and black pork without leaving the urban side of Jeju.",
+     "exit": "City buses and short taxi rides around central Jeju City are the practical link here, so check each map pin against your lodging instead of looking for a single station exit.",
+     "order": "Start with Jamae Guksu for Jeju pork noodle soup, try Kim Hee-seon Jeju Momguk for a local soup you may not know, and save Jeju Authentic Black Pork for a slower shared meal.",
+     "caution": "Menu names such as momguk and fern yukgaejang may be unfamiliar, so look at photos and ingredient descriptions before ordering if you avoid certain foods.",
+     "alt": "If one stop does not suit your appetite that day, swap in Ujin Haejangguk nearby in spirit and keep the same Jeju City base.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "済州市内の四つの食スポットでは、豚肉麺やモムグク、ワラビのユッケジャン、黒豚まで、市街地を離れずに島の味を比べられます。",
+     "exit": "ここでは済州市中心部のバスや短いタクシー移動が実用的です。一つの駅出口を探すより、宿からの地図ピンの位置を確認してください。",
+     "order": "最初にチャメグクスで済州の豚肉麺を味わい、次にキム・ヒソン済州モムグクで地元のスープを知り、黒豚はゆっくり分け合う食事に回すのがおすすめです。",
+     "caution": "モムグクやワラビのユッケジャンのような名前は馴染みが薄い場合があるため、苦手な食材がある方は写真や説明を見てから注文してください。",
+     "alt": "その日の気分に合わない店があれば、同じ済州市内を拠点にウジン解腸スープへ差し替えても流れは崩れません。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "濟州市的四個美食地點讓你在不離開市區的情況下，品嘗豬肉麵、媽湯、蕨菜辣牛肉湯與黑豬肉等島嶼風味。",
+     "exit": "這裡以濟州市中心的公車與短程計程車最實用，不必尋找單一車站出口，應先對照住宿位置查看每個地圖標記。",
+     "order": "先到 Jamae Guksu 吃濟州豬肉麵，再試 Kim Hee-seon Jeju Momguk 的在地湯品，最後把濟州黑豬肉留給較悠閒的共享餐點。",
+     "caution": "媽湯與蕨菜辣牛肉湯等名稱可能較陌生，若有忌口食材，點餐前請先看照片與食材說明再決定。",
+     "alt": "若某一家不合當天胃口，可以改選 Ujin Haejangguk，仍以濟州市為據點完成這趟美食路線。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "济州市的四个美食地点让你在不离开市区的情况下，品尝猪肉面、妈汤、蕨菜辣牛肉汤与黑猪肉等岛屿风味。",
+     "exit": "这里以济州市中心的公交与短程出租车最实用，不必寻找单一车站出口，应先对照住宿位置查看每个地图标记。",
+     "order": "先到 Jamae Guksu 吃济州猪肉面，再试 Kim Hee-seon Jeju Momguk 的本地汤品，最后把济州黑猪肉留给较悠闲的共享餐点。",
+     "caution": "妈汤与蕨菜辣牛肉汤等名称可能较陌生，若有忌口食材，点餐前请先看照片与食材说明再决定。",
+     "alt": "若某一家不合当天胃口，可以改选 Ujin Haejangguk，仍以济州市为据点完成这趟美食路线。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Cuatro paradas de comida en la ciudad de Jeju permiten probar la isla a través de fideos con cerdo, sopa momguk, yukgaejang de helecho y cerdo negro sin salir de la zona urbana.",
+     "exit": "Los autobuses urbanos y los trayectos cortos en taxi por el centro de la ciudad de Jeju son el enlace práctico, así que compara cada pin con tu alojamiento en vez de buscar una salida de estación.",
+     "order": "Empieza con Jamae Guksu y su sopa de fideos con cerdo de Jeju, prueba la sopa local de Kim Hee-seon Jeju Momguk y guarda Jeju Authentic Black Pork para una comida compartida y tranquila.",
+     "caution": "Nombres como momguk o yukgaejang de helecho pueden resultar desconocidos, así que mira fotos y descripciones de ingredientes antes de pedir si evitas ciertos alimentos.",
+     "alt": "Si una parada no encaja con tu apetito ese día, cámbiala por Ujin Haejangguk y mantén la misma base en la ciudad de Jeju.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/jeju-open-christmas/",
+   "family": "holiday",
+   "lang": {
+    "en": {
+     "start": "Christmas Day in Jeju is best planned as one side of the island, because the listed markets, tea museum, sunrise peak and lava tube sit in very different corners.",
+     "exit": "Jeju City and Seogwipo are the two bus hubs to think from, with Dongmun Night Market on the north side and Seogwipo Maeil Olle Market anchoring the south.",
+     "order": "Choose an east-leaning day with Seongsan Ilchulbong Peak first and Manjanggul Lava Tube after, then finish back in Jeju City at Dongmun Night Market and Sashimi Alley.",
+     "caution": "Holiday travel can change how crowded roads and market alleys feel, so recheck each operator notice and your return bus stop before committing to a cross-island plan.",
+     "alt": "If you prefer the south, pair Seogwipo Maeil Olle Market with Osulloc Tea Museum and leave the eastern peak for another day.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "済州のクリスマスは、市場やお茶博物館、日の出の峰、溶岩洞窟が島の離れた場所にあるため、島の片側だけに絞って計画するのが賢明です。",
+     "exit": "済州市と西帰浦がバスの二つの拠点となり、北側には東門夜市、南側には西帰浦毎日オルレ市場があると考えると整理しやすくなります。",
+     "order": "東側中心の日なら、まず城山日出峰へ行き、次に万丈窟を回り、最後は済州市に戻って東門夜市と刺身横丁で締める流れがおすすめです。",
+     "caution": "祝日は道路や市場の混み具合が変わりやすいため、島を横断する計画を決める前に各運営者の案内と帰りのバス停を再確認してください。",
+     "alt": "南側を好む場合は西帰浦毎日オルレ市場とオソルロック茶博物館を組み合わせ、東側の峰は別の一日に残してください。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "濟州的聖誕節最好只選島的一側來安排，因為清單上的市場、茶博物館、日出峰與熔岩洞分布在相距很遠的角落。",
+     "exit": "濟州市與西歸浦是兩個主要公車樞紐，北側有東門夜市，南側則以西歸浦每日偶來市場為中心來思考。",
+     "order": "若走東側路線，先到城山日出峰，再去萬丈窟，最後返回濟州市的東門夜市與生魚片巷收尾。",
+     "caution": "假日出行可能改變道路與市場巷道的擁擠程度，決定跨島行程前，請重新確認各營運單位公告與回程公車站。",
+     "alt": "若偏好南側，可以把西歸浦每日偶來市場與 Osulloc 茶博物館配在一起，東側山峰留到另一天。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "济州的圣诞节最好只选岛的一侧来安排，因为清单上的市场、茶博物馆、日出峰与熔岩洞分布在相距很远的角落。",
+     "exit": "济州市与西归浦是两个主要公交枢纽，北侧有东门夜市，南侧则以西归浦每日偶来市场为中心来思考。",
+     "order": "若走东侧路线，先到城山日出峰，再去万丈窟，最后返回济州市的东门夜市与生鱼片巷收尾。",
+     "caution": "假日出行可能改变道路与市场巷道的拥挤程度，决定跨岛行程前，请重新确认各运营单位公告与回程公交站。",
+     "alt": "若偏好南侧，可以把西归浦每日偶来市场与 Osulloc 茶博物馆配在一起，东侧山峰留到另一天。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "El día de Navidad en Jeju se planea mejor como un solo lado de la isla, porque los mercados, el museo del té, el pico del amanecer y el tubo de lava están en rincones muy distintos.",
+     "exit": "La ciudad de Jeju y Seogwipo son los dos centros de autobús desde los que pensar, con Dongmun Night Market al norte y Seogwipo Maeil Olle Market como ancla del sur.",
+     "order": "Elige un día orientado al este con Seongsan Ilchulbong Peak primero y Manjanggul Lava Tube después, y termina de vuelta en la ciudad de Jeju en Dongmun Night Market and Sashimi Alley.",
+     "caution": "Viajar en festivo puede cambiar la sensación de multitud en carreteras y callejones de mercado, así que vuelve a comprobar cada aviso del operador y tu parada de regreso antes de cruzar la isla.",
+     "alt": "Si prefieres el sur, combina Seogwipo Maeil Olle Market con Osulloc Tea Museum y deja el pico del este para otro día.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/jeju-open-new-years-day/",
+   "family": "holiday",
+   "lang": {
+    "en": {
+     "start": "New Year's Day in Jeju invites a sunrise start, but the smarter plan keeps one market and one landscape stop so the first day of the year does not become only transport.",
+     "exit": "Think from your lodging hub first, Jeju City for Dongmun Night Market or Seogwipo for Seogwipo Maeil Olle Market, because Seongsan Ilchulbong Peak pulls you far to the east.",
+     "order": "Begin with the eastern light at Seongsan Ilchulbong Peak if weather allows, warm up later at Dongmun Night Market and Sashimi Alley, and keep Osulloc Tea Museum as the calmer second half.",
+     "caution": "Winter wind on the peak and New Year crowds can make exposed paths feel harsher than expected, so dress for standing still outdoors and check conditions before leaving.",
+     "alt": "If sunrise plans fall through, skip the peak without regret and build a slow market plus tea museum day from whichever city you are staying in.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "済州の元日は日の出から始めたくなりますが、市場一つと景観スポット一つに絞ると、年の初日が移動だけにならずに済みます。",
+     "exit": "まず宿の拠点から考えてください。済州市なら東門夜市、西帰浦なら西帰浦毎日オルレ市場が近く、城山日出峰は島の東端へ大きく移動します。",
+     "order": "天気が許せば城山日出峰で東の光を見て、後で東門夜市と刺身横丁で温まり、オソルロック茶博物館を落ち着いた後半に回す流れがおすすめです。",
+     "caution": "冬の峰は風が強く元日の人出も重なるため、外で立ち止まる前提の服装をし、出発前に天候と足元の状態を確認してください。",
+     "alt": "日の出の計画が崩れたら峰は無理せず諦め、宿泊する都市から市場と茶博物館をゆっくり回る一日に切り替えてください。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "濟州元旦很容易讓人想從日出開始，但更聰明的安排是保留一個市場與一個景觀點，讓新年第一天不只剩下交通移動。",
+     "exit": "先從住宿樞紐思考，濟州市對應東門夜市，西歸浦對應西歸浦每日偶來市場，因為城山日出峰會把行程拉到島的東端。",
+     "order": "天氣允許時先在城山日出峰看東邊晨光，之後到東門夜市與生魚片巷暖身，再把 Osulloc 茶博物館放在較平靜的後半天。",
+     "caution": "冬季山峰風勢加上元旦人潮，會讓暴露的步道比想像中更難受，請穿適合在戶外久站的衣物並在出發前確認狀況。",
+     "alt": "若日出計畫落空，就不必勉強登峰，改從住宿城市出發，安排市場加茶博物館的慢節奏一天。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "济州元旦很容易让人想从日出开始，但更聪明的安排是保留一个市场与一个景观地点，让新年第一天不只剩下交通移动。",
+     "exit": "先从住宿枢纽思考，济州市对应东门夜市，西归浦对应西归浦每日偶来市场，因为城山日出峰会把行程拉到岛的东端。",
+     "order": "天气允许时先在城山日出峰看东边晨光，之后到东门夜市与生鱼片巷暖身，再把 Osulloc 茶博物馆放在较平静的后半天。",
+     "caution": "冬季山峰风势加上元旦人潮，会让暴露的步道比想象中更难受，请穿适合在户外久站的衣物并在出发前确认状况。",
+     "alt": "若日出计划落空，就不必勉强登峰，改从住宿城市出发，安排市场加茶博物馆的慢节奏一天。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "El día de Año Nuevo en Jeju invita a empezar con el amanecer, pero el plan más sensato conserva un mercado y un lugar de paisaje para que el primer día del año no sea solo transporte.",
+     "exit": "Piensa primero desde tu centro de alojamiento, la ciudad de Jeju para Dongmun Night Market o Seogwipo para Seogwipo Maeil Olle Market, porque Seongsan Ilchulbong Peak te lleva muy al este.",
+     "order": "Comienza con la luz del este en Seongsan Ilchulbong Peak si el tiempo lo permite, entra en calor después en Dongmun Night Market and Sashimi Alley y deja Osulloc Tea Museum para la segunda mitad tranquila.",
+     "caution": "El viento invernal en el pico y la multitud de Año Nuevo pueden hacer los senderos expuestos más duros de lo esperado, así que vístete para estar quieto al aire libre y comprueba las condiciones antes de salir.",
+     "alt": "Si el plan del amanecer se cae, renuncia al pico sin pesar y construye un día lento de mercado y museo del té desde la ciudad donde te alojes.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/jeju-open-seollal/",
+   "family": "holiday",
+   "lang": {
+    "en": {
+     "start": "Seollal in Jeju rewards travellers who stay in one region, because family-holiday movement makes the island feel larger than the map suggests.",
+     "exit": "Base yourself clearly in either Jeju City or Seogwipo and use that city's bus hub, since Dongmun Night Market and Seogwipo Maeil Olle Market belong to opposite coasts.",
+     "order": "Start south at Seogwipo Maeil Olle Market for a market morning in spirit, continue to Osulloc Tea Museum for green tea fields, and only add Dongmun Night Market if you are already heading north.",
+     "caution": "Seollal is a major family holiday, so recheck operator notices and leave extra slack for buses and market alleys instead of chaining east, south and north in one day.",
+     "alt": "If you are based in the north, reverse the logic with Manjanggul Lava Tube and Dongmun Night Market and save the southern market for a non-holiday return.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "済州の旧正月は、一つの地域にとどまる旅行者に味方します。家族の移動が増える時期は、島が地図で見るより大きく感じられるためです。",
+     "exit": "済州市か西帰浦のどちらかに拠点を明確に置き、その都市のバス拠点を使ってください。東門夜市と西帰浦毎日オルレ市場は反対側の海岸にあります。",
+     "order": "南から始めるなら西帰浦毎日オルレ市場で市場の雰囲気を味わい、オソルロック茶博物館の茶畑へ進み、北へ向かう場合だけ東門夜市を加えてください。",
+     "caution": "旧正月は家族にとって大きな祝日のため、運営者の案内を再確認し、東と南と北を一日につなげずバスや市場に余裕を持たせてください。",
+     "alt": "北側に泊まる場合は万丈窟と東門夜市を軸に組み立て、南の市場は祝日でない日に戻ってくる楽しみに残してください。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "濟州春節適合留在單一區域的旅客，因為家庭假日移動會讓這座島感覺比地圖上顯示的更遙遠。",
+     "exit": "請明確選擇濟州市或西歸浦作為據點並使用該城市的公車樞紐，因為東門夜市與西歸浦每日偶來市場位於相對的海岸。",
+     "order": "若從南邊開始，先在西歸浦每日偶來市場感受市場氣氛，再前往 Osulloc 茶博物館看茶園，只有本來就要北上時才加入東門夜市。",
+     "caution": "春節是重要的家庭假日，請重新確認營運單位公告，並為公車與市場巷道預留額外緩衝，不要一天串連東、南、北三地。",
+     "alt": "若住在北側，就改以萬丈窟與東門夜市為主軸，把南部市場留到非假日時再回來造訪。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "济州春节适合留在单一区域的旅客，因为家庭假日移动会让这座岛感觉比地图上显示的更遥远。",
+     "exit": "请明确选择济州市或西归浦作为据点并使用该城市的公交枢纽，因为东门夜市与西归浦每日偶来市场位于相对的海岸。",
+     "order": "若从南边开始，先在西归浦每日偶来市场感受市场气氛，再前往 Osulloc 茶博物馆看茶园，只有本来就要北上时才加入东门夜市。",
+     "caution": "春节是重要的家庭假日，请重新确认运营单位公告，并为公交与市场巷道预留额外缓冲，不要一天串连东、南、北三地。",
+     "alt": "若住在北侧，就改以万丈窟与东门夜市为主轴，把南部市场留到非假日时再回来造访。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Seollal en Jeju premia a quien se queda en una sola región, porque los desplazamientos familiares del festivo hacen que la isla parezca más grande de lo que sugiere el mapa.",
+     "exit": "Establece tu base claramente en la ciudad de Jeju o en Seogwipo y usa el centro de autobuses de esa ciudad, ya que Dongmun Night Market y Seogwipo Maeil Olle Market pertenecen a costas opuestas.",
+     "order": "Empieza al sur en Seogwipo Maeil Olle Market para sentir el ambiente de mercado, continúa a Osulloc Tea Museum entre campos de té verde y añade Dongmun Night Market solo si ya vas hacia el norte.",
+     "caution": "Seollal es un festivo familiar importante, así que vuelve a comprobar los avisos de los operadores y deja margen extra para autobuses y callejones en lugar de encadenar este, sur y norte en un día.",
+     "alt": "Si tu base está al norte, invierte la lógica con Manjanggul Lava Tube y Dongmun Night Market y guarda el mercado del sur para volver en un día no festivo.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/night/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Jeju after dark splits cleanly by base city, with a night market in the north and a market plus waterfall walk paired in the south.",
+     "exit": "Dongmun Night Market belongs to Jeju City bus and taxi range, while Seogwipo Maeil Olle Market and Cheonjiyeon Waterfall are best reached from a Seogwipo base.",
+     "order": "If you sleep in Seogwipo, browse Seogwipo Maeil Olle Market first and then take the night walk at Cheonjiyeon Waterfall, keeping both stops in the same southern evening.",
+     "caution": "Plan your return transport before you go out and watch your footing near the waterfall, where damp paths and low light can combine after dark.",
+     "alt": "Staying in Jeju City instead means choosing Dongmun Night Market and Sashimi Alley alone rather than crossing the island for the southern pair.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "済州の夜は拠点の都市で綺麗に分かれます。北には夜市があり、南には市場と滝の散策が一組になっています。",
+     "exit": "東門夜市は済州市内のバスやタクシーの範囲にあり、西帰浦毎日オルレ市場と天帝淵瀑布は西帰浦を拠点にすると向かいやすくなります。",
+     "order": "西帰浦に泊まる場合は、まず西帰浦毎日オルレ市場を見てから天帝淵瀑布の夜の散策へ進むと、南側の夜を一つにまとめられます。",
+     "caution": "出かける前に帰りの交通を決めておき、滝の近くでは湿った道と暗さが重なるため足元に十分注意してください。",
+     "alt": "済州市に泊まる場合は、南側の二か所のために島を横断せず、東門夜市と刺身横丁だけを選ぶ方が無理がありません。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "濟州夜晚依住宿城市清楚分成兩邊，北部是夜市，南部則是市場加上瀑布夜間散步的組合。",
+     "exit": "東門夜市屬於濟州市公車與計程車可及範圍，西歸浦每日偶來市場與天帝淵瀑布則最適合從西歸浦據點出發。",
+     "order": "若住在西歸浦，先逛西歸浦每日偶來市場，再到天帝淵瀑布夜間散步，兩個地點就能組成同一個南部夜晚。",
+     "caution": "出門前先規劃回程交通，靠近瀑布時也要留意腳步，因為潮濕路面與昏暗光線在夜裡容易同時出現。",
+     "alt": "若改住濟州市，就只選東門夜市與生魚片巷，不要為了南部兩處而跨越整座島嶼。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "济州夜晚依住宿城市清楚分成两边，北部是夜市，南部则是市场加上瀑布夜间散步的组合。",
+     "exit": "东门夜市属于济州市公交与出租车可及范围，西归浦每日偶来市场与天帝渊瀑布则最适合从西归浦据点出发。",
+     "order": "若住在西归浦，先逛西归浦每日偶来市场，再到天帝渊瀑布夜间散步，两个地点就能组成同一个南部夜晚。",
+     "caution": "出门前先规划回程交通，靠近瀑布时也要留意脚步，因为潮湿路面与昏暗光线在夜里容易同时出现。",
+     "alt": "若改住济州市，就只选东门夜市与生鱼片巷，不要为了南部两处而跨越整座岛屿。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Jeju de noche se divide claramente según la ciudad base, con un mercado nocturno al norte y un mercado más un paseo a una cascada en el sur.",
+     "exit": "Dongmun Night Market queda dentro del alcance de autobús y taxi de la ciudad de Jeju, mientras que Seogwipo Maeil Olle Market y Cheonjiyeon Waterfall se alcanzan mejor desde una base en Seogwipo.",
+     "order": "Si duermes en Seogwipo, recorre primero Seogwipo Maeil Olle Market y haz después el paseo nocturno en Cheonjiyeon Waterfall, manteniendo ambas paradas en la misma noche sureña.",
+     "caution": "Planea tu transporte de vuelta antes de salir y vigila dónde pisas cerca de la cascada, donde los senderos húmedos y la poca luz pueden combinarse tras el anochecer.",
+     "alt": "Si te alojas en la ciudad de Jeju, elige solo Dongmun Night Market and Sashimi Alley en lugar de cruzar la isla por la pareja del sur.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/rainy-day/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Rain in Jeju does not cancel the day if you lean on a lava tube, covered market alleys and hot soup, but it does argue against exposed oreum climbs.",
+     "exit": "Jeju City soup stops are reachable by city bus or taxi, Manjanggul Lava Tube sits inland in the north-east, and Seogwipo Maeil Olle Market anchors a separate southern option.",
+     "order": "Warm up with Jamae Guksu or Ujin Haejangguk in Jeju City, head to Manjanggul Lava Tube for a roof made of rock, and use a market only if it lies on your side of the island.",
+     "caution": "Forest paths at Bijarim Forest and cave floors can stay damp and slippery in rain, so slow down, carry a compact umbrella and protect your shoes.",
+     "alt": "If rain turns heavy, stay urban with Kim Hee-seon Jeju Momguk and the airport area rather than driving across Jeju for one more pin.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "済州の雨は、溶岩洞窟や屋根のある市場の路地、温かいスープに頼れば一日を諦める理由にはなりませんが、風にさらされるオルム登りには向きません。",
+     "exit": "済州市内のスープ店へは市内バスやタクシーが使え、万丈窟は北東の内陸にあり、西帰浦毎日オルレ市場は南側の別候補として考えてください。",
+     "order": "済州市でチャメグクスやウジン解腸スープで温まり、岩の屋根がある万丈窟へ向かい、市場は自分のいる側にある場合だけ加えてください。",
+     "caution": "榧子林の森の道や洞窟の床は雨で湿って滑りやすくなるため、速度を落とし、折りたたみ傘を持ち、靴を守ってください。",
+     "alt": "雨が強くなったら、一つのピンのために済州を横断せず、キム・ヒソン済州モムグクと空港周辺で市街地中心に過ごしてください。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "濟州下雨不代表整天取消，只要善用熔岩洞、有遮蔽的市場巷道與熱湯即可，但確實不適合攀登暴露在風中的火山丘。",
+     "exit": "濟州市的湯品店可搭市區公車或計程車，萬丈窟位於東北內陸，西歸浦每日偶來市場則是南部另一個獨立選項。",
+     "order": "先在濟州市用 Jamae Guksu 或 Ujin Haejangguk 暖身，再前往有岩石屋頂的萬丈窟，市場只在位於你所在那一側時才加入。",
+     "caution": "榧子林的森林步道與洞窟地面在雨天容易潮濕打滑，請放慢速度、攜帶輕便雨傘並保護鞋子。",
+     "alt": "若雨勢變大，就留在市區享用 Kim Hee-seon Jeju Momguk 並活動於機場周邊，不要為了一個標記跨越濟州。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "济州下雨不代表整天取消，只要善用熔岩洞、有遮蔽的市场巷道与热汤即可，但确实不适合攀登暴露在风中的火山丘。",
+     "exit": "济州市的汤品店可乘市区公交或出租车，万丈窟位于东北内陆，西归浦每日偶来市场则是南部另一个独立选项。",
+     "order": "先在济州市用 Jamae Guksu 或 Ujin Haejangguk 暖身，再前往有岩石屋顶的万丈窟，市场只在位于你所在那一侧时才加入。",
+     "caution": "榧子林的森林步道与洞窟地面在雨天容易潮湿打滑，请放慢速度、携带轻便雨伞并保护鞋子。",
+     "alt": "若雨势变大，就留在市区享用 Kim Hee-seon Jeju Momguk 并活动于机场周边，不要为了一个标记跨越济州。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "La lluvia en Jeju no cancela el día si te apoyas en un tubo de lava, callejones de mercado cubiertos y sopa caliente, pero sí desaconseja las subidas oreum expuestas.",
+     "exit": "Las sopas de la ciudad de Jeju se alcanzan en autobús urbano o taxi, Manjanggul Lava Tube está en el interior del noreste y Seogwipo Maeil Olle Market es una opción sureña separada.",
+     "order": "Entra en calor con Jamae Guksu o Ujin Haejangguk en la ciudad de Jeju, dirígete a Manjanggul Lava Tube por su techo de roca y usa un mercado solo si queda en tu lado de la isla.",
+     "caution": "Los senderos de Bijarim Forest y los suelos de la cueva pueden seguir húmedos y resbaladizos con lluvia, así que reduce el ritmo, lleva un paraguas compacto y protege tu calzado.",
+     "alt": "Si la lluvia se vuelve fuerte, quédate en la ciudad con Kim Hee-seon Jeju Momguk y la zona del aeropuerto en lugar de conducir por Jeju por un pin más.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/seogwipo-jungmun/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Seogwipo and Jungmun work best as a southern base, with town sights on foot and the island's far corners reached by road.",
+     "exit": "Base yourself near Seogwipo Maeil Olle Market for buses toward Jungmun, and treat Seongsan and Osulloc as separate road trips.",
+     "order": "Walk Cheonjiyeon Waterfall and Seogwipo Maeil Olle Market together, then give Jungmun its own outing so the day stays unhurried.",
+     "caution": "Distances here are deceptive on a map, since Osulloc Tea Museum and Seopjikoji sit on opposite sides of the island.",
+     "alt": "If driving feels like too much, stay around Seogwipo town and Jungmun and save the east coast for another base.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "西帰浦と中文は島の南部の拠点として使うのがよく、市街の見どころは徒歩で、遠い場所は車で回ります。",
+     "exit": "中文行きのバスに乗りやすい西帰浦毎日オルレ市場付近に滞在し、城山とオソルロックは別々のドライブにしてください。",
+     "order": "天帝淵瀑布と西帰浦毎日オルレ市場を徒歩でつなぎ、中文は別の外出に分けると一日が慌ただしくなりません。",
+     "caution": "オソルロック茶博物館と渉地コジは島の反対側にあるため、地図上の距離感にだまされないよう注意してください。",
+     "alt": "運転が負担に感じる場合は西帰浦市街と中文周辺にとどまり、東海岸は別の拠点の日に回すとよいです。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "西歸浦與中文最適合當作濟州島南部的據點，市區景點步行可達，島上較遠的角落則靠公路移動。",
+     "exit": "住在西歸浦每日偶來市場附近方便搭往中文的巴士，城山與雪綠茶博物館則各排成一次開車行程。",
+     "order": "把天帝淵瀑布與西歸浦每日偶來市場步行串連，中文另外安排一次外出，整天就不會太趕。",
+     "caution": "雪綠茶博物館與涉地可支位在島的兩端，地圖上的距離很容易低估，請預留充足的移動時間。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若開車太累，就只待在西歸浦市區與中文一帶，把東海岸留給換據點的那一天。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "西归浦与中文最适合作为济州岛南部的据点，市区景点步行可达，岛上较远的角落则靠公路移动。",
+     "exit": "住在西归浦每日偶来市场附近方便乘坐前往中文的巴士，城山与雪绿茶博物馆则各安排一次自驾行程。",
+     "order": "把天帝渊瀑布与西归浦每日偶来市场步行串联，中文另外安排一次外出，整天就不会太赶。",
+     "caution": "雪绿茶博物馆与涉地可支位于岛的两端，地图上的距离很容易被低估，请预留充足的移动时间。",
+     "alt": "若开车太累，就只待在西归浦市区与中文一带，把东海岸留给更换据点的那一天。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Seogwipo y Jungmun funcionan mejor como base en el sur de la isla, con los lugares urbanos a pie y los rincones lejanos por carretera.",
+     "exit": "Alojaos cerca del mercado Seogwipo Maeil Olle para tomar autobuses hacia Jungmun, y tratad Seongsan y Osulloc como excursiones separadas en coche.",
+     "order": "Unid a pie la cascada Cheonjiyeon y el mercado Seogwipo Maeil Olle, y dedicad a Jungmun una salida propia para no ir con prisas.",
+     "caution": "Las distancias engañan en el mapa, porque el Museo del Té Osulloc y Seopjikoji están en lados opuestos de la isla.",
+     "alt": "Si conducir os resulta demasiado, quedaos por Seogwipo y Jungmun y guardad la costa este para otra base.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/seogwipo-jungmun/culture/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "This culture route links Jeju's east coast with Seogwipo town, pairing a crater rim and a cape before ending beside a waterfall.",
+     "exit": "There is no subway on Jeju, so use intercity buses or a rental car between Seongsan and Seogwipo rather than planning to walk.",
+     "order": "Start at Seopjikoji for its coastal path, continue to Seongsan Ilchulbong Peak for the crater view, then finish at Cheonjiyeon Waterfall in town.",
+     "caution": "Seongsan Ilchulbong involves a steep stepped climb, so wear firm shoes and keep the cape path for a calmer stretch.",
+     "alt": "If coastal wind makes the crater rim unpleasant, swap the climb for a longer Seopjikoji walk and keep Cheonjiyeon as the finish.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://www.jeju.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "この文化ルートは済州島の東海岸と西帰浦の市街を結び、火口の縁と岬を巡ってから滝のそばで締めくくります。",
+     "exit": "済州島には地下鉄がないため、城山と西帰浦の間は徒歩ではなく市外バスやレンタカーで移動してください。",
+     "order": "まず渉地コジの海岸道を歩き、次に城山日出峰で火口の眺めを楽しみ、最後に市街の天帝淵瀑布へ向かう順序がおすすめです。",
+     "caution": "城山日出峰は急な階段の登りがあるため、しっかりした靴を履き、岬の道はゆったり歩く区間にしてください。",
+     "alt": "海岸の風で火口の縁がつらい日は、登山を渉地コジの長い散策に替え、天帝淵瀑布を最後に残すとよいです。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://www.jeju.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "這條文化路線把濟州島東海岸與西歸浦市區串起來，先看火山口邊緣與海岬，最後停在瀑布旁收尾。",
+     "exit": "濟州島沒有地鐵，城山與西歸浦之間請搭城際巴士或租車移動，不要把這段排成步行行程。",
+     "order": "建議先走涉地可支的海岸步道，再登城山日出峰看火山口景色，最後回到市區的天帝淵瀑布。",
+     "caution": "城山日出峰有陡峭的階梯上坡，請穿抓地力好的鞋子，並把海岬步道留作較輕鬆的一段。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若海風讓火山口邊緣站不住，可把登頂換成涉地可支的長距離散步，仍以天帝淵瀑布作結。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://www.jeju.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "这条文化路线把济州岛东海岸与西归浦市区串联起来，先看火山口边缘与海岬，最后在瀑布旁收尾。",
+     "exit": "济州岛没有地铁，城山与西归浦之间请乘坐城际巴士或租车，不要把这一段安排成步行行程。",
+     "order": "建议先走涉地可支的海岸步道，再登城山日出峰看火山口景色，最后回到市区的天帝渊瀑布。",
+     "caution": "城山日出峰有陡峭的台阶上坡，请穿抓地力好的鞋子，并把海岬步道留作较为轻松的一段。",
+     "alt": "若海风让火山口边缘难以停留，可把登顶换成涉地可支的长距离散步，仍以天帝渊瀑布收尾。",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://www.jeju.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Esta ruta cultural une la costa este de Jeju con la ciudad de Seogwipo, combinando el borde de un cráter y un cabo antes de terminar junto a una cascada.",
+     "exit": "En Jeju no hay metro, así que entre Seongsan y Seogwipo conviene usar autobuses interurbanos o un coche de alquiler en lugar de ir a pie.",
+     "order": "Empezad en Seopjikoji por su sendero costero, seguid hacia el pico Seongsan Ilchulbong para ver el cráter y terminad en la cascada Cheonjiyeon, ya en la ciudad.",
+     "caution": "Seongsan Ilchulbong exige subir escalones empinados, así que llevad calzado firme y dejad el sendero del cabo como tramo más tranquilo.",
+     "alt": "Si el viento costero hace incómodo el borde del cráter, cambiad la subida por un paseo más largo en Seopjikoji y mantened Cheonjiyeon como cierre.",
+     "sourceUrls": [
+      "https://www.visitjeju.net/en",
+      "https://www.jeju.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/bukchon-samcheong/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Bukchon and Samcheong form a slow hillside loop between palace walls, hanok lanes and museum streets in northern Seoul.",
+     "exit": "Take Line 3 to Anguk Station and leave by Exit 2 for Bukchon Hanok Village, then drift west toward Samcheong on foot.",
+     "order": "Begin among Bukchon's lanes, continue to MMCA Seoul for a museum pause, and end at Onion Anguk inside its hanok setting.",
+     "caution": "Bukchon is a lived-in neighbourhood, so keep voices low in the residential alleys and respect signs on private gates.",
+     "alt": "If the lanes feel crowded, cross to Seochon for Daeo Bookstore and Tongin Market, which keep the same old-Seoul mood.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "北村と三清洞は、ソウル北部で宮殿の塀と韓屋の路地、美術館の通りをつなぐゆるやかな坂道の周遊路です。",
+     "exit": "3号線の安国駅で下車し、2番出口から北村韓屋村へ向かい、その後は徒歩で西の三清洞へ進んでください。",
+     "order": "まず北村の路地を歩き、次に国立現代美術館ソウル館で休憩し、最後に韓屋のOnion安国で締めるとよいです。",
+     "caution": "北村は実際に人が暮らす地区のため、住宅の路地では声を落とし、私有の門の案内表示を守ってください。",
+     "alt": "路地が混雑して感じたら西村へ渡り、同じ古いソウルの雰囲気を持つ大悟書店と通仁市場を回るとよいです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "北村與三清洞是首爾北部一條緩坡環線，串起宮牆、韓屋巷弄與美術館街道，適合慢慢走。",
+     "exit": "搭3號線到安國站，從2號出口前往北村韓屋村，之後步行向西慢慢走到三清洞一帶。",
+     "order": "先逛北村的巷弄，再到國立現代美術館首爾館停留，最後以韓屋裡的Onion安國作結。",
+     "caution": "北村是居民實際生活的社區，在住宅巷弄裡請放低音量，並留意私人門口的告示牌。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若巷弄太擁擠，可轉往西村的大悟書店與通仁市場，那裡保留著同樣的老首爾氛圍。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "北村与三清洞是首尔北部一条缓坡环线，串起宫墙、韩屋巷弄与美术馆街道，适合慢慢走。",
+     "exit": "乘坐3号线到安国站，从2号出口前往北村韩屋村，之后步行向西慢慢走到三清洞一带。",
+     "order": "先逛北村的巷弄，再到国立现代美术馆首尔馆停留，最后以韩屋里的Onion安国收尾。",
+     "caution": "北村是居民实际生活的社区，在住宅巷弄里请放低音量，并留意私人门口的告示牌。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若巷弄太拥挤，可转往西村的大悟书店与通仁市场，那里保留着同样的老首尔氛围。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Bukchon y Samcheong forman un circuito tranquilo de cuestas entre muros de palacio, callejones hanok y calles de museos en el norte de Seúl.",
+     "exit": "Tomad la línea 3 hasta la estación Anguk y salid por la salida 2 hacia la aldea hanok de Bukchon, para seguir a pie hacia Samcheong.",
+     "order": "Empezad entre los callejones de Bukchon, continuad en el MMCA Seoul para una pausa de museo y terminad en Onion Anguk, dentro de su hanok.",
+     "caution": "Bukchon es un barrio habitado, así que bajad la voz en los callejones residenciales y respetad los carteles de las puertas privadas.",
+     "alt": "Si los callejones están llenos, cruzad a Seochon para ver la librería Daeo y el mercado Tongin, con el mismo aire del Seúl antiguo.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/deoksugung-closed-monday/",
+   "family": "closing",
+   "lang": {
+    "en": {
+     "start": "A Monday with Deoksugung shut still works downtown, swapping palace grounds for a stream walk, a bookshop and market lanes.",
+     "exit": "Use City Hall Station on Lines 1 and 2, Exit 2, then walk north toward Gwanghwamun Square and the Cheonggyecheon Stream Walk.",
+     "order": "Start along Cheonggyecheon, browse Kyobo Book Centre Gwanghwamun next, and finish among the stalls of Namdaemun Market.",
+     "caution": "Downtown crossings are wide and busy, so use the marked crossings around Gwanghwamun Square instead of cutting across traffic.",
+     "alt": "For a palace on that same Monday, Gyeongbokgung normally opens while Deoksugung rests, and it is a short subway ride north.",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "徳寿宮が休みの月曜日でも都心は楽しめ、宮殿の代わりに川沿いの散策と書店、市場の路地を回れます。",
+     "exit": "1・2号線の市庁駅2番出口を使い、北へ歩いて光化門広場と清渓川の散策路へ向かってください。",
+     "order": "まず清渓川沿いを歩き、次に教保文庫光化門店をのぞき、最後に南大門市場の屋台通りで締めるとよいです。",
+     "caution": "都心の交差点は広く交通量も多いため、光化門広場周辺では横断歩道を使って渡ってください。",
+     "alt": "同じ月曜日に宮殿を見たい場合は、徳寿宮が休む日でも景福宮が通常開いており、地下鉄で北へすぐです。",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "德壽宮休館的星期一仍可玩首爾市中心，把宮殿換成溪畔散步、書店與市場巷弄一樣充實。",
+     "exit": "搭1、2號線到市廳站，從2號出口出站後向北步行，前往光化門廣場與清溪川散步道。",
+     "order": "先沿清溪川走走，再逛教保文庫光化門店，最後到南大門市場的攤位巷弄收尾。",
+     "caution": "市中心路口寬闊且車流多，在光化門廣場周邊請走標示清楚的斑馬線，不要穿越車陣。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若星期一仍想看宮殿，德壽宮休息時景福宮通常照常開放，搭地鐵向北很快就到。",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "德寿宫休馆的星期一仍可游首尔市中心，把宫殿换成溪畔散步、书店与市场巷弄一样充实。",
+     "exit": "乘坐1、2号线到市厅站，从2号出口出站后向北步行，前往光化门广场与清溪川散步道。",
+     "order": "先沿清溪川走走，再逛教保文库光化门店，最后到南大门市场的摊位巷弄收尾。",
+     "caution": "市中心路口宽阔且车流多，在光化门广场周边请走标示清楚的斑马线，不要穿越车流。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若星期一仍想看宫殿，德寿宫休息时景福宫通常照常开放，乘坐地铁向北很快就到。",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Un lunes con Deoksugung cerrado sigue funcionando en el centro, cambiando el palacio por un paseo junto al arroyo, una librería y calles de mercado.",
+     "exit": "Usad la estación City Hall, líneas 1 y 2, salida 2, y caminad hacia el norte hasta la plaza Gwanghwamun y el paseo del arroyo Cheonggyecheon.",
+     "order": "Empezad junto al Cheonggyecheon, entrad después en la librería Kyobo de Gwanghwamun y terminad entre los puestos del mercado Namdaemun.",
+     "caution": "Los cruces del centro son anchos y con mucho tráfico, así que usad los pasos señalizados alrededor de la plaza Gwanghwamun.",
+     "alt": "Para ver un palacio ese mismo lunes, Gyeongbokgung suele abrir mientras Deoksugung descansa, y está a un corto trayecto en metro hacia el norte.",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/euljiro/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Euljiro mixes printing workshops, market wholesalers and old drinking alleys into one compact walk east of downtown Seoul.",
+     "exit": "Start at Euljiro 4-ga Station on Lines 2 and 5, Exit 4, for Bangsan Market, then walk west through the workshop streets.",
+     "order": "Browse Bangsan Market first, take coffee at Coffee Hanyakbang in its old pharmacy building, and end by the Cheonggyecheon Stream Walk.",
+     "caution": "Workshop streets share space with forklifts and stacked paper, so watch your footing and do not block loading areas.",
+     "alt": "If you prefer eating to browsing, shift west to the Nogari Alley and Manseon Hof side of Euljiro instead.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "乙支路は印刷工房と市場の卸売り、古い飲み屋横丁が集まり、都心の東側をコンパクトに歩ける地区です。",
+     "exit": "2・5号線の乙支路4街駅4番出口から芳山市場へ向かい、その後は工房の通りを西へ歩いてください。",
+     "order": "まず芳山市場を見て回り、旧薬局の建物にあるCoffee韓薬房で休み、最後に清渓川沿いへ出るとよいです。",
+     "caution": "工房の通りではフォークリフトや積まれた紙と道を分け合うため、足元に注意し荷さばき場をふさがないでください。",
+     "alt": "買い物より食事を優先したい場合は、乙支路西側のノガリ横丁と萬船ホフ方面へ移るとよいです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "乙支路把印刷工坊、市場批發與老酒巷擠在同一區，是首爾市中心東側一條緊湊的步行路線。",
+     "exit": "從2、5號線乙支路4街站4號出口前往芳山市場，之後沿工坊街道向西步行即可。",
+     "order": "先逛芳山市場，再到舊藥房建築裡的 Coffee 韓藥房喝咖啡，最後走到清溪川散步道。",
+     "caution": "工坊街道常有堆高機與成疊紙張，請注意腳下，也不要擋住卸貨區域的通道。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若比起逛街更想吃東西，可改往乙支路西側的明太魚乾巷與萬船 Hof 一帶。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "乙支路把印刷工坊、市场批发与老酒巷挤在同一区，是首尔市中心东侧一条紧凑的步行路线。",
+     "exit": "从2、5号线乙支路4街站4号出口前往芳山市场，之后沿工坊街道向西步行即可。",
+     "order": "先逛芳山市场，再到旧药房建筑里的 Coffee 韩药房喝咖啡，最后走到清溪川散步道。",
+     "caution": "工坊街道常有叉车与成叠纸张，请注意脚下，也不要挡住卸货区域的通道。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若比起逛街更想吃东西，可改往乙支路西侧的明太鱼干巷与万船 Hof 一带。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Euljiro mezcla talleres de imprenta, mayoristas de mercado y viejos callejones de bares en un paseo compacto al este del centro de Seúl.",
+     "exit": "Empezad en la estación Euljiro 4-ga, líneas 2 y 5, salida 4, para el mercado Bangsan, y caminad hacia el oeste entre talleres.",
+     "order": "Recorred primero el mercado Bangsan, tomad un café en Coffee Hanyakbang, en su antiguo edificio de farmacia, y terminad junto al Cheonggyecheon.",
+     "caution": "Las calles de talleres comparten espacio con carretillas y papel apilado, así que mirad dónde pisáis y no bloqueéis las zonas de carga.",
+     "alt": "Si preferís comer a curiosear, desplazaos hacia el oeste, al callejón Nogari y Manseon Hof, en el otro lado de Euljiro.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/euljiro/food/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Euljiro's food alleys reward a grazing route, moving from grilled pork to dried pollack and finishing with raw beef nearby.",
+     "exit": "Leave Euljiro 3-ga Station on Lines 2 and 3 by Exit 4, which drops you close to the Nogari Alley side streets.",
+     "order": "Try the Euljiro Golden Pork Belly Alley first, pause at Manseon Hof for the pollack alley mood, then head to Yukhoe Jamaejip in Gwangjang.",
+     "caution": "Many of these alleys are narrow working lanes, so step aside for delivery carts and keep doorways clear while you choose.",
+     "alt": "If grilled meat feels heavy, make Yangdaejang the main stop instead and keep the other alleys for a lighter look around.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "乙支路の飲食路地は少しずつ味わう回り方が向いており、焼いた豚肉から干し鱈、近くのユッケへ進みます。",
+     "exit": "2・3号線の乙支路3街駅4番出口を出ると、ノガリ横丁側の路地に近い場所へ出られます。",
+     "order": "まず乙支路の豚バラ横丁を試し、萬船ホフで干し鱈横丁の雰囲気を味わい、最後に広蔵市場のユッケ店へ向かってください。",
+     "caution": "これらの路地は狭い作業用の通りが多いため、配送カートには道を譲り、店先をふさがないよう注意してください。",
+     "alt": "焼肉が重く感じる場合は楊大腸を中心に据え、ほかの路地は軽く見て回るだけにするとよいです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "乙支路的美食巷弄適合邊走邊嚐的路線，從烤五花肉走到明太魚乾巷，最後到附近吃生牛肉。",
+     "exit": "搭2、3號線到乙支路3街站，從4號出口出站，就接近明太魚乾巷一帶的街道。",
+     "order": "先試乙支路黃金五花肉巷，再到萬船 Hof 感受明太魚乾巷氣氛，最後前往廣藏市場的生牛肉店。",
+     "caution": "這些巷子多是狹窄的工作通道，遇到送貨推車請讓路，挑店時也不要堵住店門口。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若烤肉太沉重，可改以楊大腸為主站，其他巷弄輕鬆逛逛就好。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "乙支路的美食巷弄适合边走边尝的路线，从烤五花肉走到明太鱼干巷，最后到附近吃生牛肉。",
+     "exit": "乘坐2、3号线到乙支路3街站，从4号出口出站，就接近明太鱼干巷一带的街道。",
+     "order": "先试乙支路黄金五花肉巷，再到万船 Hof 感受明太鱼干巷气氛，最后前往广藏市场的生牛肉店。",
+     "caution": "这些巷子多是狭窄的工作通道，遇到送货推车请让路，挑店时也不要堵住店门口。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若烤肉太沉重，可改以杨大肠为主站，其他巷弄轻松逛逛就好。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Los callejones gastronómicos de Euljiro invitan a picar de sitio en sitio, del cerdo a la parrilla al abadejo seco y terminando con ternera cruda cerca.",
+     "exit": "Salid por la salida 4 de la estación Euljiro 3-ga, líneas 2 y 3, que os deja cerca de las calles laterales del callejón Nogari.",
+     "order": "Probad primero el callejón del tocino dorado de Euljiro, parad en Manseon Hof por el ambiente del abadejo y seguid hasta Yukhoe Jamaejip en Gwangjang.",
+     "caution": "Muchos de estos callejones son pasillos estrechos de trabajo, así que apartaos ante los carros de reparto y no bloqueéis las puertas.",
+     "alt": "Si la carne a la parrilla os resulta pesada, convertid Yangdaejang en la parada principal y dejad los demás callejones para mirar.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/gangnam/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "This Gangnam route pairs the COEX complex in Samseong with a riverside finish, treating them as two halves of one outing.",
+     "exit": "Use Samseong Station on Line 2, Exit 6, which connects toward COEX Mall and the Starfield Library inside it.",
+     "order": "Start at Starfield Library, add SEA LIFE Coex Aquarium while you are in the complex, then travel separately to Banpo Hangang Park.",
+     "caution": "Banpo Hangang Park is not a stroll from COEX, so plan a bus or taxi leg instead of assuming the river is next door.",
+     "alt": "If the river leg feels too far, stay in Samseong and swap Banpo for Yoojung Sikdang on the Nonhyeon side.",
+     "sourceUrls": [
+      "https://www.coex.co.kr/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "この江南ルートは三成のCOEX複合施設と川辺の締めくくりを、一つの外出の前半と後半として組み合わせます。",
+     "exit": "2号線の三成駅6番出口を使うと、COEXモールとその中にある星空図書館へつながります。",
+     "order": "まず星空図書館を訪れ、同じ施設内のSEA LIFE COEX水族館を加え、その後は別に移動して盤浦漢江公園へ向かってください。",
+     "caution": "盤浦漢江公園はCOEXから歩いて行ける距離ではないため、バスやタクシーでの移動を計画してください。",
+     "alt": "川辺までが遠く感じる場合は三成にとどまり、盤浦の代わりに論峴側の裕貞食堂へ回るとよいです。",
+     "sourceUrls": [
+      "https://www.coex.co.kr/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "這條江南路線把三成 COEX 綜合商場與漢江河畔收尾配在一起，視為同一次外出的前後兩段。",
+     "exit": "搭2號線到三成站，從6號出口前往 COEX Mall，以及位於其中的星空圖書館。",
+     "order": "先看星空圖書館，在同一商場加逛 SEA LIFE COEX 水族館，之後再另外移動到盤浦漢江公園。",
+     "caution": "盤浦漢江公園離 COEX 不是步行可達的距離，請規劃巴士或計程車路段，不要以為河就在旁邊。",
+     "alt": "若覺得河畔太遠，就留在三成一帶，把盤浦換成論峴側的裕貞食堂。",
+     "sourceUrls": [
+      "https://www.coex.co.kr/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "这条江南路线把三成 COEX 综合商场与汉江河畔收尾配在一起，视为同一次外出的前后两段。",
+     "exit": "乘坐2号线到三成站，从6号出口前往 COEX Mall，以及位于其中的星空图书馆。",
+     "order": "先看星空图书馆，在同一商场加逛 SEA LIFE COEX 水族馆，之后再另外移动到盘浦汉江公园。",
+     "caution": "盘浦汉江公园离 COEX 不是步行可达的距离，请规划巴士或出租车路段，不要以为河就在旁边。",
+     "alt": "若觉得河畔太远，就留在三成一带，把盘浦换成论岘侧的裕贞食堂。",
+     "sourceUrls": [
+      "https://www.coex.co.kr/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Esta ruta por Gangnam combina el complejo COEX de Samseong con un cierre junto al río, como dos mitades de una misma salida.",
+     "exit": "Usad la estación Samseong, línea 2, salida 6, que conecta con COEX Mall y con la biblioteca Starfield de su interior.",
+     "order": "Empezad en la biblioteca Starfield, añadid el acuario SEA LIFE Coex dentro del complejo y desplazaos después, por separado, al parque Banpo Hangang.",
+     "caution": "El parque Banpo Hangang no está a un paseo de COEX, así que planificad un tramo en autobús o taxi en lugar de suponer que el río está al lado.",
+     "alt": "Si el tramo del río os queda lejos, quedaos en Samseong y cambiad Banpo por Yoojung Sikdang, hacia el lado de Nonhyeon.",
+     "sourceUrls": [
+      "https://www.coex.co.kr/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/gyeongbokgung-closed-tuesday/",
+   "family": "closing",
+   "lang": {
+    "en": {
+     "start": "When Gyeongbokgung closes on Tuesday, the same neighbourhood still gives you a museum, a market lunch and hanok lanes.",
+     "exit": "Use Gyeongbokgung Station on Line 3, Exit 5, for the palace walls, or Anguk Station Exit 1 for MMCA Seoul nearby.",
+     "order": "Start at MMCA Seoul, walk to Tongin Market for its coin lunchbox lanes, and finish wandering Bukchon Hanok Village.",
+     "caution": "Bukchon's lanes are residential and steep in places, so keep noise down and watch for uneven stone underfoot.",
+     "alt": "For a palace that same Tuesday, Deoksugung and Changdeokgung normally open, reached from City Hall or Anguk stations.",
+     "sourceUrls": [
+      "https://www.royalpalace.go.kr/",
+      "https://www.mmca.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "景福宮が休みの火曜日でも、同じ地区で美術館と市場の昼食、韓屋の路地を楽しむことができます。",
+     "exit": "宮殿の塀へは3号線の景福宮駅5番出口、近くの国立現代美術館ソウル館へは安国駅1番出口が便利です。",
+     "order": "まず国立現代美術館ソウル館を訪れ、通仁市場のコイン弁当の通りへ歩き、最後に北村韓屋村を散策してください。",
+     "caution": "北村の路地は住宅地で急な場所もあるため、静かに歩き、足元の不ぞろいな石に注意してください。",
+     "alt": "同じ火曜日に宮殿を見たい場合は、徳寿宮と昌徳宮が通常開いており、市庁駅や安国駅から行けます。",
+     "sourceUrls": [
+      "https://www.royalpalace.go.kr/",
+      "https://www.mmca.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "景福宮星期二休館時，同一區仍有美術館、市場午餐與韓屋巷弄可以慢慢逛。",
+     "exit": "前往宮牆可用3號線景福宮站5號出口，去附近的國立現代美術館首爾館則用安國站1號出口。",
+     "order": "先逛國立現代美術館首爾館，再步行到通仁市場的銅板便當巷，最後漫步北村韓屋村。",
+     "caution": "北村巷弄是住宅區且有些路段陡峭，請放低音量，並留意腳下不平的石板路。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若星期二仍想看宮殿，德壽宮與昌德宮通常照常開放，可從市廳站或安國站前往。",
+     "sourceUrls": [
+      "https://www.royalpalace.go.kr/",
+      "https://www.mmca.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "景福宫星期二休馆时，同一区仍有美术馆、市场午餐与韩屋巷弄可以慢慢逛。",
+     "exit": "前往宫墙可用3号线景福宫站5号出口，去附近的国立现代美术馆首尔馆则用安国站1号出口。",
+     "order": "先逛国立现代美术馆首尔馆，再步行到通仁市场的铜板便当巷，最后漫步北村韩屋村。",
+     "caution": "北村巷弄是住宅区且有些路段陡峭，请放低音量，并留意脚下不平的石板路。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若星期二仍想看宫殿，德寿宫与昌德宫通常照常开放，可从市厅站或安国站前往。",
+     "sourceUrls": [
+      "https://www.royalpalace.go.kr/",
+      "https://www.mmca.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Cuando Gyeongbokgung cierra el martes, el mismo barrio aún ofrece un museo, un almuerzo de mercado y callejones hanok.",
+     "exit": "Usad la estación Gyeongbokgung, línea 3, salida 5, para los muros del palacio, o la salida 1 de Anguk para el MMCA Seoul cercano.",
+     "order": "Empezad en el MMCA Seoul, caminad al mercado Tongin por sus callejones de fiambreras con monedas y terminad paseando por la aldea hanok de Bukchon.",
+     "caution": "Los callejones de Bukchon son residenciales y con cuestas, así que mantened el ruido bajo y cuidado con la piedra irregular bajo los pies.",
+     "alt": "Para un palacio ese mismo martes, Deoksugung y Changdeokgung suelen abrir, y se llega desde las estaciones City Hall o Anguk.",
+     "sourceUrls": [
+      "https://www.royalpalace.go.kr/",
+      "https://www.mmca.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/hongdae-mapo/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "The wider Hongdae and Mapo loop strings cafe streets, a neighbourhood market and charcoal grills between two river parks.",
+     "exit": "Begin at Sangsu Station on Line 6, Exit 1, for Sangsu-dong Cafe Street, then walk north toward the Hongdae side streets.",
+     "order": "Start with coffee around Sangsu and Anthracite Coffee Seogyo, browse Mangwon Market next, and end at Mangwon Hangang Park.",
+     "caution": "Mangwon Market aisles are tight around stalls, so keep bags close and step out of the flow when you stop to look.",
+     "alt": "If markets are not your thing, swap Mangwon Market for Gyeongui Line Forest Park in Yeonnam and keep the river finish.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "弘大と麻浦の広い周遊路は、カフェ通りと地元の市場、炭火焼きの店を二つの川辺公園の間に結びます。",
+     "exit": "6号線の上水駅1番出口から上水洞カフェ通りへ出て、その後は北へ歩いて弘大側の路地へ向かってください。",
+     "order": "まず上水とAnthracite Coffee西橋でコーヒーを楽しみ、次に望遠市場を見て、最後に望遠漢江公園で締めるとよいです。",
+     "caution": "望遠市場の通路は屋台の周りが狭いため、荷物を体に寄せ、立ち止まる際は人の流れから外れてください。",
+     "alt": "市場が好みでない場合は、望遠市場を延南洞の京義線森公園に替え、川辺の締めくくりはそのままにするとよいです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "弘大與麻浦的完整環線，把咖啡街、在地市場與炭火烤肉店串在兩座河畔公園之間。",
+     "exit": "從6號線上水站1號出口前往上水洞咖啡街，之後向北步行到弘大一側的巷弄。",
+     "order": "先在上水與 Anthracite Coffee 西橋一帶喝咖啡，再逛望遠市場，最後到望遠漢江公園收尾。",
+     "caution": "望遠市場攤位旁的通道狹窄，請把包包靠身，停下來看東西時先退出人流。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若不喜歡逛市場，可把望遠市場換成延南洞的京義線森林公園，仍保留河畔收尾。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "弘大与麻浦的完整环线，把咖啡街、在地市场与炭火烤肉店串在两座河畔公园之间。",
+     "exit": "从6号线上水站1号出口前往上水洞咖啡街，之后向北步行到弘大一侧的巷弄。",
+     "order": "先在上水与 Anthracite Coffee 西桥一带喝咖啡，再逛望远市场，最后到望远汉江公园收尾。",
+     "caution": "望远市场摊位旁的通道狭窄，请把包包靠身，停下来看东西时先退出人流。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若不喜欢逛市场，可把望远市场换成延南洞的京义线森林公园，仍保留河畔收尾。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "El circuito amplio de Hongdae y Mapo enlaza calles de cafés, un mercado de barrio y parrillas de carbón entre dos parques junto al río.",
+     "exit": "Empezad en la estación Sangsu, línea 6, salida 1, para la calle de cafés de Sangsu-dong, y caminad hacia el norte, a las calles laterales de Hongdae.",
+     "order": "Empezad con café por Sangsu y Anthracite Coffee Seogyo, recorred después el mercado Mangwon y terminad en el parque Mangwon Hangang.",
+     "caution": "Los pasillos del mercado Mangwon son estrechos junto a los puestos, así que llevad las bolsas pegadas y apartaos del flujo al parar a mirar.",
+     "alt": "Si los mercados no son lo vuestro, cambiad el mercado Mangwon por el parque forestal de la línea Gyeongui en Yeonnam y mantened el cierre junto al río.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/hongdae-mapo/culture/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Hongdae and Mapo culture here means street performance, a former railway park and two wide river or hilltop green spaces.",
+     "exit": "Use Hongik University Station on Line 2, Exit 9, for Hongdae Walking Street, then return to the station for onward hops.",
+     "order": "Start with busking on Hongdae Walking Street, slow down in Gyeongui Line Forest Park, and finish at Mangwon Hangang Park by the river.",
+     "caution": "Haneul Park sits on a hill with many steps, so treat it as a separate climb rather than an easy add-on.",
+     "alt": "If the hill feels like too much, keep the day flat by swapping Haneul Park for a longer riverside stay at Mangwon.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "弘大と麻浦の文化は、路上パフォーマンスと旧鉄道跡の公園、そして川辺や丘の上の広い緑地を指します。",
+     "exit": "2号線の弘大入口駅9番出口から弘大歩行者天国へ出て、移動の際は再び駅へ戻ると便利です。",
+     "order": "まず弘大歩行者天国のバスキングを見て、京義線森公園でゆっくりし、最後に望遠漢江公園の川辺で締めてください。",
+     "caution": "ハヌル公園は丘の上にあり階段も多いため、気軽な追加ではなく別途の登りとして考えてください。",
+     "alt": "丘が負担に感じる場合はハヌル公園をやめ、望遠の川辺で長く過ごす平坦な一日にするとよいです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "弘大與麻浦的文化在這裡指的是街頭表演、舊鐵道改建的公園，以及河畔與山丘上的寬闊綠地。",
+     "exit": "搭2號線到弘大入口站，從9號出口前往弘大步行街，之後要移動時再回到車站即可。",
+     "order": "先看弘大步行街的街頭表演，在京義線森林公園放慢腳步，最後到望遠漢江公園的河畔收尾。",
+     "caution": "天空公園位在山丘上且階梯不少，請把它當作另外一段爬坡，不要視為輕鬆的順路景點。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若覺得山丘太累，可捨棄天空公園，改在望遠河畔久留，讓整天保持平坦好走。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "弘大与麻浦的文化在这里指的是街头表演、旧铁道改建的公园，以及河畔与山丘上的宽阔绿地。",
+     "exit": "乘坐2号线到弘大入口站，从9号出口前往弘大步行街，之后要移动时再回到车站即可。",
+     "order": "先看弘大步行街的街头表演，在京义线森林公园放慢脚步，最后到望远汉江公园的河畔收尾。",
+     "caution": "天空公园位于山丘上且台阶不少，请把它当作另外一段爬坡，不要视为轻松的顺路景点。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若觉得山丘太累，可舍弃天空公园，改在望远河畔久留，让整天保持平坦好走。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "La cultura de Hongdae y Mapo aquí significa actuación callejera, un parque sobre la antigua vía férrea y dos amplios espacios verdes, junto al río o en una colina.",
+     "exit": "Usad la estación Hongik University, línea 2, salida 9, para la calle peatonal de Hongdae, y volved a la estación para los siguientes saltos.",
+     "order": "Empezad con los músicos callejeros de Hongdae, bajad el ritmo en el parque forestal de la línea Gyeongui y terminad en el parque Mangwon Hangang, junto al río.",
+     "caution": "El parque Haneul está en una colina con muchos escalones, así que tratadlo como una subida aparte y no como un añadido fácil.",
+     "alt": "Si la colina os resulta demasiado, mantened el día llano cambiando Haneul por una estancia más larga junto al río en Mangwon.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/itaewon-yongsan/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Treat Itaewon and Yongsan as a museum-to-hillside arc rather than one flat neighbourhood stroll.",
+     "exit": "Use Ichon Station Exit 2 for the National Museum of Korea, then Hangangjin Station Exit 1 for Leeum Museum of Art.",
+     "order": "Start at the National Museum for its broad galleries, continue to Leeum for a smaller art stop, then climb Gyeongnidan-gil toward N Seoul Tower views.",
+     "caution": "The lanes between Hangangjin, Gyeongnidan-gil and Namsan rise steadily, so save the steepest walking for last.",
+     "alt": "If clouds hide the tower view, swap the summit for a longer Leeum visit and keep Gyeongnidan-gil as the evening street.",
+     "sourceUrls": [
+      "https://www.museum.go.kr/site/eng/home",
+      "https://www.leeumhoam.org/leeum",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "梨泰院と龍山は、平らな街歩きではなく博物館から丘へ上がる弧として組み立てると回りやすいです。",
+     "exit": "国立中央博物館へは二村駅2番出口、リウム美術館へは漢江鎮駅1番出口が分かりやすい入口です。",
+     "order": "まず国立中央博物館で大きな展示を見て、次にリウムで規模の違う美術に触れ、経理団キルを上がって南山の眺めへつなげます。",
+     "caution": "漢江鎮から経理団キル、南山へ向かう道は上りが続くため、急な区間は最後に回すのが無理がありません。",
+     "alt": "雲で塔からの眺めが望めない日は、頂上をやめてリウムを長めに見て、夕方は経理団キルに絞るとよいです。",
+     "sourceUrls": [
+      "https://www.museum.go.kr/site/eng/home",
+      "https://www.leeumhoam.org/leeum",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "把梨泰院和龍山想成一條從博物館走向山坡的弧線，會比當成平坦街區散步更容易安排。",
+     "exit": "前往國立中央博物館可走二村站2號出口，前往Leeum美術館則用漢江鎮站1號出口最清楚。",
+     "order": "先看國立中央博物館的大型展廳，再到Leeum換一種尺度的藝術，最後沿經理團街上行，接往南山首爾塔方向。",
+     "caution": "漢江鎮、經理團街到南山之間坡度不斷，較陡的路段最好留到行程後段再走。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若雲層遮住塔上視野，可把登塔改成長時間停留Leeum，傍晚只逛經理團街。",
+     "sourceUrls": [
+      "https://www.museum.go.kr/site/eng/home",
+      "https://www.leeumhoam.org/leeum",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "把梨泰院和龙山看成一条从博物馆走向山坡的弧线，会比当作平坦街区散步更容易安排。",
+     "exit": "前往国立中央博物馆可走二村站2号出口，前往Leeum美术馆则用汉江镇站1号出口最清楚。",
+     "order": "先看国立中央博物馆的大型展厅，再到Leeum换一种尺度的艺术，最后沿经理团街上行，接往南山首尔塔方向。",
+     "caution": "汉江镇、经理团街到南山之间坡度不断，较陡的路段最好留到行程后段再走。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若云层遮住塔上视野，可把登塔改成长时间停留Leeum，傍晚只逛经理团街。",
+     "sourceUrls": [
+      "https://www.museum.go.kr/site/eng/home",
+      "https://www.leeumhoam.org/leeum",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Piense Itaewon y Yongsan como un arco que va del museo a la ladera, no como un paseo llano de barrio.",
+     "exit": "Use la salida 2 de Ichon para el Museo Nacional de Corea y la salida 1 de Hangangjin para el Museo Leeum.",
+     "order": "Empiece en el Museo Nacional por sus salas amplias, siga en Leeum con arte a otra escala y suba Gyeongnidan-gil hacia las vistas de Namsan.",
+     "caution": "Las cuestas entre Hangangjin, Gyeongnidan-gil y Namsan se suceden, así que deje el tramo más empinado para el final.",
+     "alt": "Si las nubes tapan la torre, cambie la cima por más tiempo en Leeum y reserve Gyeongnidan-gil para el atardecer.",
+     "sourceUrls": [
+      "https://www.museum.go.kr/site/eng/home",
+      "https://www.leeumhoam.org/leeum",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/jongmyo-closed-tuesday/",
+   "family": "closing",
+   "lang": {
+    "en": {
+     "start": "On a Tuesday without Jongmyo, build the day around hanok lanes, craft shops and market food instead of shrine grounds.",
+     "exit": "Jongno 3-ga Station serves Ikseon-dong, Anguk Station Exit 6 leads into Insadong, and Jongno 5-ga Exit 8 reaches Gwangjang Market.",
+     "order": "Begin in Ikseon-dong's narrow lanes, cross to Ssamziegil for crafts, then finish with snacks inside Gwangjang Market.",
+     "caution": "Ikseon-dong is a lived-in neighbourhood and its alleys are tight, so keep voices low and bags close to your body.",
+     "alt": "For a royal-site substitute that day, walk north to Changdeokgung near Anguk rather than returning to Jongmyo's gate.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.heritage.go.kr/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "火曜日に宗廟へ入れない日は、祠堂の敷地ではなく韓屋の路地、工芸店、市場の味で一日を組み立てます。",
+     "exit": "益善洞へは鍾路3街駅、仁寺洞へは安国駅6番出口、広蔵市場へは鍾路5街駅8番出口が便利です。",
+     "order": "まず益善洞の細い路地を歩き、サムジキルで工芸品を見て、最後に広蔵市場で軽食を楽しむ順序が自然です。",
+     "caution": "益善洞は人が暮らす地区で路地も狭いため、声を落とし、荷物は体に寄せて歩いてください。",
+     "alt": "その日に王室ゆかりの場所を補うなら、宗廟の門へ戻らず、安国近くの昌徳宮へ北上するのがよいです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.heritage.go.kr/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "週二進不了宗廟時，不妨把一天改成韓屋巷弄、工藝小店與市場小吃的組合。",
+     "exit": "益善洞可用鍾路三街站，仁寺洞走安國站6號出口，廣藏市場則從鍾路五街站8號出口前往。",
+     "order": "先逛益善洞的窄巷，再到森吉街看工藝品，最後進廣藏市場吃小吃，節奏最順。",
+     "caution": "益善洞是有人居住的社區，巷子也窄，請放低音量並把包包貼近身體。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若想補一個王室景點，當天可往北去安國附近的昌德宮，不必再回到宗廟門口。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.heritage.go.kr/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "周二进不了宗庙时，不妨把一天改成韩屋巷弄、工艺小店与市场小吃的组合。",
+     "exit": "益善洞可用钟路三街站，仁寺洞走安国站6号出口，广藏市场则从钟路五街站8号出口前往。",
+     "order": "先逛益善洞的窄巷，再到森吉街看工艺品，最后进广藏市场吃小吃，节奏最顺。",
+     "caution": "益善洞是有人居住的社区，巷子也窄，请放低音量并把包包贴近身体。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若想补一个王室景点，当天可往北去安国附近的昌德宫，不必再回到宗庙门口。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.heritage.go.kr/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Un martes sin Jongmyo se aprovecha mejor con callejones hanok, artesanía y comida de mercado que esperando ante el santuario.",
+     "exit": "Jongno 3-ga sirve para Ikseon-dong, la salida 6 de Anguk entra en Insadong y la salida 8 de Jongno 5-ga llega al mercado Gwangjang.",
+     "order": "Empiece por las callejuelas de Ikseon-dong, pase a Ssamziegil por la artesanía y termine picando algo dentro de Gwangjang.",
+     "caution": "Ikseon-dong es un barrio habitado de pasos estrechos, así que baje la voz y lleve el bolso pegado al cuerpo.",
+     "alt": "Como sustituto palaciego ese día, camine al norte hacia Changdeokgung, junto a Anguk, en vez de volver a la puerta de Jongmyo.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.heritage.go.kr/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/jongno-gwanghwamun/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Nine Jongno and Gwanghwamun stops split naturally into a western palace half and an eastern market-and-alley half.",
+     "exit": "Anchor the west at Gwanghwamun and City Hall stations, then shift east to Anguk, Jongno 3-ga and Jongno 5-ga stations.",
+     "order": "Do Gwanghwamun Square with Kyobo Book Centre, walk Jeongdong-gil by Deoksugung, then cross to Ikseon-dong and Gwangjang Market.",
+     "caution": "Distances look short on the map but the full set crosses several station areas, so pick one half if your energy fades.",
+     "alt": "On a wet day, pair Kyobo Book Centre with Ssamziegil and let the palace and market wait for clearer weather.",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.kyobobook.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "鍾路と光化門の9か所は、西側の宮殿エリアと東側の市場・路地エリアに自然に分かれます。",
+     "exit": "西側は光化門駅と市庁駅を拠点にし、東へ移るにつれて安国駅、鍾路3街駅、鍾路5街駅を使います。",
+     "order": "光化門広場と教保文庫を見て、徳寿宮沿いの貞洞キルを歩き、益善洞と広蔵市場へ渡る順序がまとまります。",
+     "caution": "地図では近く見えても全体は複数の駅圏にまたがるため、疲れたら半分だけに絞る判断も大切です。",
+     "alt": "雨の日は教保文庫とサムジキルを組み合わせ、宮殿と市場は晴れた日に回すと無理がありません。",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.kyobobook.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "鍾路與光化門的九個地點，自然分成西邊宮殿半區和東邊市場巷弄半區。",
+     "exit": "西邊以光化門站與市廳站為據點，往東再改用安國站、鍾路三街站與鍾路五街站。",
+     "order": "先逛光化門廣場與教保文庫，沿德壽宮旁貞洞街散步，再跨到益善洞與廣藏市場。",
+     "caution": "地圖上看似不遠，實際橫跨好幾個站區，累了就只選一半走完。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "雨天可把教保文庫配森吉街，宮殿與市場留給天氣放晴時。回程也先確認好最近的車站位置，行程會順很多。",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.kyobobook.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "钟路与光化门的九个地点，自然分成西边宫殿半区和东边市场巷弄半区。",
+     "exit": "西边以光化门站与市厅站为据点，往东再改用安国站、钟路三街站与钟路五街站。",
+     "order": "先逛光化门广场与教保文库，沿德寿宫旁贞洞街散步，再跨到益善洞与广藏市场。",
+     "caution": "地图上看似不远，实际横跨好几个站区，累了就只选一半走完。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "雨天可把教保文库配森吉街，宫殿与市场留给天气放晴时。回程也先确认好最近的车站位置，行程会顺很多。",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.kyobobook.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Los nueve puntos de Jongno y Gwanghwamun se dividen en una mitad occidental de palacios y otra oriental de mercado y callejones.",
+     "exit": "Apóyese al oeste en Gwanghwamun y City Hall, y desplácese luego a Anguk, Jongno 3-ga y Jongno 5-ga.",
+     "order": "Vea la plaza Gwanghwamun con la librería Kyobo, camine Jeongdong-gil junto a Deoksugung y cruce después a Ikseon-dong y Gwangjang.",
+     "caution": "En el mapa todo parece cerca, pero el conjunto cruza varias zonas de estación; quédese con una mitad si flaquean las fuerzas.",
+     "alt": "Con lluvia, combine Kyobo con Ssamziegil y deje palacio y mercado para un día más despejado.",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.kyobobook.co.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/jongno-gwanghwamun/culture/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "This culture route links a civic square, a palace street and a craft courtyard across the old centre of Jongno.",
+     "exit": "Gwanghwamun Station reaches the square, City Hall Station Exit 2 faces Deoksugung, and Anguk Station Exit 6 opens Insadong.",
+     "order": "Start at Gwanghwamun Square and the King Sejong statue, walk Jeongdong-gil beside Deoksugung, then end among Ssamziegil's craft floors.",
+     "caution": "Palace courtyards use gravel and raised thresholds, so sturdy shoes matter more here than on the paved square.",
+     "alt": "If rain shortens the palace walk, replace the last outdoor stretch with Kyobo Book Centre near Gwanghwamun Station.",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "この文化ルートは、市民の広場、宮殿沿いの通り、工芸の中庭を鍾路の旧中心でつなぎます。",
+     "exit": "光化門広場へは光化門駅、徳寿宮へは市庁駅2番出口、仁寺洞へは安国駅6番出口が入口になります。",
+     "order": "光化門広場と世宗大王像から始め、徳寿宮沿いの貞洞キルを歩き、サムジキルの工芸フロアで締めます。",
+     "caution": "宮殿の庭は砂利や段差が多いため、舗装された広場よりも歩きやすい靴が大切です。",
+     "alt": "雨で宮殿歩きを短くするなら、最後の屋外区間を光化門駅近くの教保文庫に置き換えるとよいです。",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "這條文化路線把市民廣場、宮殿旁街道與工藝中庭，串在鍾路的舊中心一帶。",
+     "exit": "光化門廣場可用光化門站，德壽宮走市廳站2號出口，仁寺洞則從安國站6號出口進入。",
+     "order": "先看光化門廣場與世宗大王像，再沿德壽宮旁的貞洞街散步，最後到森吉街逛工藝樓層。",
+     "caution": "宮殿庭院多碎石與門檻，比鋪裝廣場更需要一雙好走的鞋。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若下雨縮短宮殿行程，可把最後一段戶外路改成光化門站附近的教保文庫。",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "这条文化路线把市民广场、宫殿旁街道与工艺中庭，串在钟路的旧中心一带。",
+     "exit": "光化门广场可用光化门站，德寿宫走市厅站2号出口，仁寺洞则从安国站6号出口进入。",
+     "order": "先看光化门广场与世宗大王像，再沿德寿宫旁的贞洞街散步，最后到森吉街逛工艺楼层。",
+     "caution": "宫殿庭院多碎石与门槛，比铺装广场更需要一双好走的鞋。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若下雨缩短宫殿行程，可把最后一段户外路改成光化门站附近的教保文库。",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Esta ruta cultural une una plaza cívica, una calle palaciega y un patio de artesanía en el viejo centro de Jongno.",
+     "exit": "La estación Gwanghwamun llega a la plaza, la salida 2 de City Hall mira a Deoksugung y la salida 6 de Anguk abre Insadong.",
+     "order": "Empiece en la plaza Gwanghwamun y la estatua del rey Sejong, recorra Jeongdong-gil junto a Deoksugung y acabe en las plantas artesanas de Ssamziegil.",
+     "caution": "Los patios palaciegos tienen grava y umbrales altos, así que un calzado firme importa más que en la plaza pavimentada.",
+     "alt": "Si la lluvia acorta el palacio, sustituya el último tramo exterior por la librería Kyobo, cerca de Gwanghwamun.",
+     "sourceUrls": [
+      "https://gwanghwamun.seoul.go.kr/",
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/jongno-gwanghwamun/food/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Jongno eating works best as three distinct stops: ginseng soup near the palace wall, buckwheat noodles, then market grazing.",
+     "exit": "Gyeongbokgung Station Exit 2 serves Tosokchon, the noodle stop sits between Gwanghwamun and Jonggak, and Jongno 5-ga Exit 8 enters Gwangjang.",
+     "order": "Eat Tosokchon first while you are hungry, take Mijin's noodles as the lighter middle, and save Gwangjang Market for small shared bites.",
+     "caution": "Market aisles at Gwangjang are narrow and steamy, so decide your stall before stopping in the flow of people.",
+     "alt": "For a quieter pause between meals, detour into Ikseon-dong's cafe lanes near Jongno 3-ga Station.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "鍾路の食事は、宮殿の壁近くの参鶏湯、そば麺、市場のつまみ食いという三つの味に分けると楽しめます。",
+     "exit": "土俗村へは景福宮駅2番出口、麺の店は光化門駅と鍾閣駅の間、広蔵市場へは鍾路5街駅8番出口です。",
+     "order": "空腹のうちに土俗村で食べ、美進の麺を軽めの中盤にし、広蔵市場は分け合う小皿のために残します。",
+     "caution": "広蔵市場の通路は狭く湯気も多いため、人波の中で止まる前に寄る店を決めておくと安心です。",
+     "alt": "食事の合間に静かに休むなら、鍾路3街駅近くの益善洞カフェ路地へ寄り道できます。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "鍾路的吃法適合分成三站：宮牆附近的參雞湯、蕎麥麵，再到市場邊走邊吃。",
+     "exit": "土俗村走景福宮站2號出口，麵店位於光化門站與鍾閣站之間，廣藏市場從鍾路五街站8號出口進入。",
+     "order": "趁肚子餓先吃土俗村，把美進的麵當作較輕的中段，廣藏市場留給分食的小點。",
+     "caution": "廣藏市場通道窄、蒸氣多，最好先決定攤位，再停下腳步。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若想在兩餐之間安靜休息，可繞去鍾路三街站附近的益善洞咖啡巷。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "钟路的吃法适合分成三站：宫墙附近的参鸡汤、荞麦面，再到市场边走边吃。",
+     "exit": "土俗村走景福宫站2号出口，面店位于光化门站与钟阁站之间，广藏市场从钟路五街站8号出口进入。",
+     "order": "趁肚子饿先吃土俗村，把美进的面当作较轻的中段，广藏市场留给分食的小点。",
+     "caution": "广藏市场通道窄、蒸气多，最好先决定摊位，再停下脚步。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若想在两餐之间安静休息，可绕去钟路三街站附近的益善洞咖啡巷。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Comer en Jongno funciona en tres registros: sopa de ginseng junto al muro palaciego, fideos de trigo sarraceno y picoteo de mercado.",
+     "exit": "La salida 2 de Gyeongbokgung sirve para Tosokchon, los fideos quedan entre Gwanghwamun y Jonggak y la salida 8 de Jongno 5-ga entra en Gwangjang.",
+     "order": "Coma primero en Tosokchon con hambre, deje los fideos de Mijin como pausa ligera y reserve Gwangjang para bocados compartidos.",
+     "caution": "Los pasillos de Gwangjang son estrechos y con vapor, así que elija puesto antes de detenerse en medio del flujo.",
+     "alt": "Para una pausa tranquila entre comidas, desvíese a los callejones de cafés de Ikseon-dong, junto a Jongno 3-ga.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/leeum-museum-closed-monday/",
+   "family": "closing",
+   "lang": {
+    "en": {
+     "start": "A Monday without Leeum can still run from Itaewon's backstreet over Namsan's shoulder to the river at Banpo.",
+     "exit": "Reach Gyeongnidan-gil from Noksapyeong or Hangangjin stations, Myeongdong from its namesake station, and Banpo Hangang Park from Express Bus Terminal Station.",
+     "order": "Start on Gyeongnidan-gil, cross to Myeongdong Kyoja and Namdaemun Market, then finish by the water at Banpo Hangang Park.",
+     "caution": "The Namsan crossing involves slopes and the riverside turns breezy, so carry a layer even if Itaewon felt warm.",
+     "alt": "For museum time instead, head to the National Museum of Korea at Ichon Station and keep Banpo for the end of the day.",
+     "sourceUrls": [
+      "https://www.leeumhoam.org/leeum",
+      "https://www.museum.go.kr/site/eng/home",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "月曜日にリウムへ入れなくても、梨泰院の裏通りから南山の肩を越えて盤浦の川辺までつなげられます。",
+     "exit": "経理団キルへは緑莎坪駅か漢江鎮駅、明洞へは明洞駅、盤浦漢江公園へは高速ターミナル駅が拠点です。",
+     "order": "経理団キルから始め、明洞餃子と南大門市場へ渡り、最後は盤浦漢江公園の水辺で締めます。",
+     "caution": "南山を越える区間には坂があり、川辺は風が強まるため、梨泰院が暖かくても羽織り物があると安心です。",
+     "alt": "美術館の時間を補うなら二村駅の国立中央博物館へ向かい、盤浦は一日の終わりに残すとよいです。",
+     "sourceUrls": [
+      "https://www.leeumhoam.org/leeum",
+      "https://www.museum.go.kr/site/eng/home",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "週一進不了Leeum，仍可從梨泰院後街翻過南山肩部，一路走到盤浦的河邊。",
+     "exit": "經理團街可用綠莎坪站或漢江鎮站，明洞用明洞站，盤浦漢江公園則從高速巴士客運站前往。",
+     "order": "先逛經理團街，再跨到明洞餃子與南大門市場，最後在盤浦漢江公園的水邊收尾。",
+     "caution": "翻越南山的路段有坡，河邊風也較大，即使梨泰院不冷也建議帶件外層衣物。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若想補回博物館時間，可去二村站的國立中央博物館，把盤浦留到一天最後。",
+     "sourceUrls": [
+      "https://www.leeumhoam.org/leeum",
+      "https://www.museum.go.kr/site/eng/home",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "周一进不了Leeum，仍可从梨泰院后街翻过南山肩部，一路走到盘浦的河边。",
+     "exit": "经理团街可用绿莎坪站或汉江镇站，明洞用明洞站，盘浦汉江公园则从高速巴士客运站前往。",
+     "order": "先逛经理团街，再跨到明洞饺子与南大门市场，最后在盘浦汉江公园的水边收尾。",
+     "caution": "翻越南山的路段有坡，河边风也较大，即使梨泰院不冷也建议带件外层衣物。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若想补回博物馆时间，可去二村站的国立中央博物馆，把盘浦留到一天最后。",
+     "sourceUrls": [
+      "https://www.leeumhoam.org/leeum",
+      "https://www.museum.go.kr/site/eng/home",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Un lunes sin Leeum aún puede ir de la calle trasera de Itaewon, por el hombro de Namsan, hasta el río en Banpo.",
+     "exit": "Llegue a Gyeongnidan-gil desde Noksapyeong o Hangangjin, a Myeongdong desde su estación homónima y al parque Banpo desde Express Bus Terminal.",
+     "order": "Empiece en Gyeongnidan-gil, cruce a Myeongdong Kyoja y al mercado Namdaemun, y termine junto al agua en Banpo Hangang.",
+     "caution": "El cruce de Namsan tiene cuestas y la ribera se vuelve ventosa, así que lleve una capa aunque Itaewon pareciera templado.",
+     "alt": "Para recuperar tiempo de museo, vaya al Museo Nacional de Corea en Ichon y deje Banpo para cerrar el día.",
+     "sourceUrls": [
+      "https://www.leeumhoam.org/leeum",
+      "https://www.museum.go.kr/site/eng/home",
+      "https://hangang.seoul.go.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/myeongdong-namdaemun/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Myeongdong and Namdaemun pair a market morning with shopping streets, all within a compact downtown loop.",
+     "exit": "Hoehyeon Station Exit 5 serves Namdaemun Market, while Myeongdong Station exits drop you into the shopping grid and noodle lanes.",
+     "order": "Browse Namdaemun Market first, eat at Myeongdong Kyoja or Miseong-og, then finish at Olive Young Myeongdong Town.",
+     "caution": "Market lanes and pedestrian shopping streets fill quickly, so keep purchases in one bag you can carry in front.",
+     "alt": "For a calmer ending, walk north to Cheonggyecheon Stream instead of retracing the busiest Myeongdong blocks.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "明洞と南大門は、市場の朝と買い物の通りを都心の小さな周回で組み合わせられる地区です。",
+     "exit": "南大門市場へは会賢駅5番出口、明洞駅の出口からは買い物の格子状の通りと麺の路地へ出られます。",
+     "order": "まず南大門市場を見て、明洞餃子か味成屋で食べ、最後にオリーブヤング明洞タウンへ回ります。",
+     "caution": "市場の通路も歩行者の買い物通りも混みやすいため、購入品は体の前で持てる袋にまとめると歩きやすいです。",
+     "alt": "静かに締めるなら、明洞の混んだ区画を戻らず、北へ歩いて清渓川へ出るのがよいです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "明洞與南大門把市場清晨和購物街道，收進一個緊湊的市中心迴圈。",
+     "exit": "南大門市場走會賢站5號出口，明洞站各出口則直接通往購物街區與麵食巷弄。",
+     "order": "先逛南大門市場，再吃明洞餃子或味成屋，最後到Olive Young明洞店收尾。",
+     "caution": "市場通道與行人購物街都容易擁擠，買的東西最好集中在一個能提在身前的袋子。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "想安靜收尾，可往北走到清溪川，不必原路穿回明洞最擠的街區。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "明洞与南大门把市场清晨和购物街道，收进一个紧凑的市中心回圈。",
+     "exit": "南大门市场走会贤站5号出口，明洞站各出口则直接通往购物街区与面食巷弄。",
+     "order": "先逛南大门市场，再吃明洞饺子或味成屋，最后到Olive Young明洞店收尾。",
+     "caution": "市场通道与行人购物街都容易拥挤，买的东西最好集中在一个能提在身前的袋子。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "想安静收尾，可往北走到清溪川，不必原路穿回明洞最挤的街区。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Myeongdong y Namdaemun combinan una mañana de mercado con calles comerciales en un circuito céntrico y compacto.",
+     "exit": "La salida 5 de Hoehyeon sirve al mercado Namdaemun, y las salidas de Myeongdong dejan en la cuadrícula comercial y los callejones de fideos.",
+     "order": "Recorra primero Namdaemun, coma en Myeongdong Kyoja o Miseong-og y termine en Olive Young Myeongdong Town.",
+     "caution": "Los pasillos del mercado y las calles peatonales se llenan pronto, así que junte las compras en una bolsa que pueda llevar delante.",
+     "alt": "Para cerrar con calma, camine al norte hasta el arroyo Cheonggyecheon en vez de desandar las manzanas más concurridas.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/namdaemun-market-closed-sunday/",
+   "family": "closing",
+   "lang": {
+    "en": {
+     "start": "A Sunday without Namdaemun Market shifts the day toward palace stone walls, a stream walk and Myeongdong's food lanes.",
+     "exit": "City Hall Station Exit 2 faces Deoksugung, Myeongdong Station serves the food and beauty stops, and Euljiro 3-ga suits Coffee Hanyakbang.",
+     "order": "Walk Deoksugung and Jeongdong-gil first, follow Cheonggyecheon east, then eat in Myeongdong before coffee at Coffee Hanyakbang.",
+     "caution": "Sunday crowds concentrate in Myeongdong while palace paths are gravel, so pace the two halves differently.",
+     "alt": "If rain arrives, trade the stream stretch for Kyobo Book Centre near Gwanghwamun and keep the coffee stop indoors.",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/",
+      "https://www.sisul.or.kr/open_content/cheonggye/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "日曜日に南大門市場が使えない日は、宮殿の石垣、川沿いの散歩、明洞の食の路地へ軸を移します。",
+     "exit": "徳寿宮へは市庁駅2番出口、明洞の食事と買い物へは明洞駅、コーヒー韓薬房へは乙支路3街駅が便利です。",
+     "order": "徳寿宮と貞洞キルを歩き、清渓川を東へ進み、明洞で食べてからコーヒー韓薬房で休みます。",
+     "caution": "日曜の人出は明洞に集まり、宮殿の道は砂利のため、前半と後半で歩く速さを変えると楽です。",
+     "alt": "雨が来たら川沿いの区間を光化門近くの教保文庫に替え、コーヒーは屋内で楽しむとよいです。",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/",
+      "https://www.sisul.or.kr/open_content/cheonggye/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "週日少了南大門市場，一天可改走宮殿石牆、溪邊步道與明洞美食巷。",
+     "exit": "德壽宮走市廳站2號出口，明洞的餐飲與購物用明洞站，咖啡韓藥房則適合乙支路三街站。",
+     "order": "先走德壽宮與貞洞街，沿清溪川往東，再到明洞吃東西，最後去咖啡韓藥房休息。",
+     "caution": "週日人潮集中在明洞，宮殿路面又是碎石，前後兩半最好用不同步調走。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若下雨，可把溪邊路段換成光化門附近的教保文庫，咖啡也留在室內喝。",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/",
+      "https://www.sisul.or.kr/open_content/cheonggye/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "周日少了南大门市场，一天可改走宫殿石墙、溪边步道与明洞美食巷。",
+     "exit": "德寿宫走市厅站2号出口，明洞的餐饮与购物用明洞站，咖啡韩药房则适合乙支路三街站。",
+     "order": "先走德寿宫与贞洞街，沿清溪川往东，再到明洞吃东西，最后去咖啡韩药房休息。",
+     "caution": "周日人潮集中在明洞，宫殿路面又是碎石，前后两半最好用不同步调走。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若下雨，可把溪边路段换成光化门附近的教保文库，咖啡也留在室内喝。",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/",
+      "https://www.sisul.or.kr/open_content/cheonggye/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Un domingo sin el mercado Namdaemun desplaza el día hacia los muros de palacio, un paseo junto al arroyo y los callejones de Myeongdong.",
+     "exit": "La salida 2 de City Hall mira a Deoksugung, Myeongdong sirve para comida y compras, y Euljiro 3-ga conviene para Coffee Hanyakbang.",
+     "order": "Recorra Deoksugung y Jeongdong-gil, siga Cheonggyecheon hacia el este, coma en Myeongdong y descanse en Coffee Hanyakbang.",
+     "caution": "El domingo la gente se concentra en Myeongdong y los senderos del palacio son de grava, así que ajuste el ritmo en cada mitad.",
+     "alt": "Si llega la lluvia, cambie el tramo del arroyo por la librería Kyobo junto a Gwanghwamun y tome el café bajo techo.",
+     "sourceUrls": [
+      "https://www.deoksugung.go.kr/eng/",
+      "https://english.visitseoul.net/",
+      "https://www.sisul.or.kr/open_content/cheonggye/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/night/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Seoul at night is easiest in clusters, and the Euljiro alleys keep food, beer and a stream walk within a few blocks.",
+     "exit": "Use Euljiro 3-ga or Jongno 3-ga stations for Manseon Hof and Nogari Alley, checking the last train before you settle in.",
+     "order": "Start with grilled fish and beer around Euljiro, drift to Cheonggyecheon for air, and only add Bugak Skyway by taxi or car.",
+     "caution": "Bugak's pavilion is a hilltop drive rather than a late walk, and old alley paving turns uneven after dark.",
+     "alt": "If you miss the last train, look for night buses on the main Jongno and Euljiro roads or a taxi rank near Jongno 3-ga Station.",
+     "sourceUrls": [
+      "https://topis.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "ソウルの夜は地区ごとにまとめるのが楽で、乙支路の路地なら食事、ビール、川沿いの散歩が数区画に収まります。",
+     "exit": "満船ホフとノガリ横丁へは乙支路3街駅か鍾路3街駅を使い、腰を落ち着ける前に終電を確認します。",
+     "order": "乙支路周辺で焼き魚とビールを楽しみ、清渓川で風に当たってから、北岳スカイウェイはタクシーか車で加えます。",
+     "caution": "北岳の八角亭は夜に歩いて登る場所ではなく、古い路地の舗装も暗くなると足元が不安定です。",
+     "alt": "終電を逃したら、鍾路と乙支路の大通りで深夜バスを探すか、鍾路3街駅近くのタクシー乗り場へ向かいます。",
+     "sourceUrls": [
+      "https://topis.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "首爾的夜晚適合按街區玩，乙支路巷弄把吃食、啤酒和溪邊散步收在幾個街區內。",
+     "exit": "萬船Hof與明太魚巷可用乙支路三街站或鍾路三街站，坐下前先確認末班車。",
+     "order": "先在乙支路一帶吃烤魚配啤酒，再去清溪川吹風，北岳Skyway只建議搭計程車或開車前往。",
+     "caution": "北岳八角亭是山頂車行景點，不適合深夜步行，老巷路面入夜後也不平整。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若錯過末班車，可在鍾路與乙支路大路上找深夜巴士，或去鍾路三街站附近的計程車招呼站。",
+     "sourceUrls": [
+      "https://topis.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "首尔的夜晚适合按街区玩，乙支路巷弄把吃食、啤酒和溪边散步收在几个街区内。",
+     "exit": "万船Hof与明太鱼巷可用乙支路三街站或钟路三街站，坐下前先确认末班车。",
+     "order": "先在乙支路一带吃烤鱼配啤酒，再去清溪川吹风，北岳Skyway只建议搭出租车或开车前往。",
+     "caution": "北岳八角亭是山顶车行景点，不适合深夜步行，老巷路面入夜后也不平整。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若错过末班车，可在钟路与乙支路大路上找深夜巴士，或去钟路三街站附近的出租车招呼站。",
+     "sourceUrls": [
+      "https://topis.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "La noche en Seúl funciona por zonas, y los callejones de Euljiro juntan comida, cerveza y paseo junto al arroyo en pocas manzanas.",
+     "exit": "Use Euljiro 3-ga o Jongno 3-ga para Manseon Hof y el callejón Nogari, comprobando el último tren antes de sentarse.",
+     "order": "Empiece con pescado a la parrilla y cerveza en Euljiro, respire en Cheonggyecheon y añada Bugak Skyway solo en taxi o coche.",
+     "caution": "El pabellón de Bugak es un mirador de carretera, no una subida nocturna a pie, y el pavimento viejo se vuelve irregular a oscuras.",
+     "alt": "Si pierde el último tren, busque autobuses nocturnos en las avenidas Jongno y Euljiro o una parada de taxis junto a Jongno 3-ga.",
+     "sourceUrls": [
+      "https://topis.seoul.go.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/rainy-day/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Rainy Seoul rewards a covered chain: a big bookshop, market roofs and a cafe hidden in an old pharmacy building.",
+     "exit": "Gwanghwamun Station serves Kyobo Book Centre, Jongno 5-ga Exit 8 reaches Gwangjang and Bangsan markets, and Euljiro 3-ga suits Coffee Hanyakbang.",
+     "order": "Browse Kyobo first, eat under Gwangjang Market's roof, then dry off at Coffee Hanyakbang rather than crossing the city wet.",
+     "caution": "Wet stone and market floors get slippery, and umbrellas snag in narrow aisles, so slow down and keep yours furled indoors.",
+     "alt": "If the rain turns heavy, switch the whole plan to IFC Mall in Yeouido, reached under cover from Yeouido Station.",
+     "sourceUrls": [
+      "https://www.kyobobook.co.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "雨のソウルでは、大きな書店、市場の屋根、古い薬局の建物に隠れたカフェを屋根伝いにつなぐのが得策です。",
+     "exit": "教保文庫へは光化門駅、広蔵市場と芳山市場へは鍾路5街駅8番出口、コーヒー韓薬房へは乙支路3街駅が便利です。",
+     "order": "まず教保文庫を見て、広蔵市場の屋根の下で食べ、濡れたまま市内を横切らずコーヒー韓薬房で乾かします。",
+     "caution": "濡れた石畳や市場の床は滑りやすく、狭い通路では傘も引っかかるため、速度を落として屋内では閉じてください。",
+     "alt": "雨が強くなったら計画全体を汝矣島のIFCモールへ替え、汝矣島駅から屋根の下を進むとよいです。",
+     "sourceUrls": [
+      "https://www.kyobobook.co.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "雨天的首爾適合走有遮蔽的串連：大型書店、市場屋頂，再到藏在老藥房建築裡的咖啡館。",
+     "exit": "教保文庫用光化門站，廣藏市場與芳山市場從鍾路五街站8號出口前往，咖啡韓藥房適合乙支路三街站。",
+     "order": "先逛教保文庫，在廣藏市場屋頂下吃東西，再去咖啡韓藥房弄乾衣服，不必淋雨橫越市區。",
+     "caution": "濕石板與市場地面容易打滑，窄通道裡雨傘也會勾到人，請放慢腳步並在室內收傘。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "若雨勢變大，可把整套計畫換成汝矣島IFC Mall，從汝矣島站走有遮蔽的通道前往。",
+     "sourceUrls": [
+      "https://www.kyobobook.co.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "雨天的首尔适合走有遮蔽的串连：大型书店、市场屋顶，再到藏在老药房建筑里的咖啡馆。",
+     "exit": "教保文库用光化门站，广藏市场与芳山市场从钟路五街站8号出口前往，咖啡韩药房适合乙支路三街站。",
+     "order": "先逛教保文库，在广藏市场屋顶下吃东西，再去咖啡韩药房弄干衣服，不必淋雨横越市区。",
+     "caution": "湿石板与市场地面容易打滑，窄通道里雨伞也会勾到人，请放慢脚步并在室内收伞。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "若雨势变大，可把整套计划换成汝矣岛IFC Mall，从汝矣岛站走有遮蔽的通道前往。",
+     "sourceUrls": [
+      "https://www.kyobobook.co.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Seúl con lluvia premia una cadena cubierta: una gran librería, techos de mercado y un café escondido en una antigua farmacia.",
+     "exit": "Gwanghwamun sirve para la librería Kyobo, la salida 8 de Jongno 5-ga llega a Gwangjang y Bangsan, y Euljiro 3-ga conviene para Coffee Hanyakbang.",
+     "order": "Hojeé primero en Kyobo, coma bajo el techo de Gwangjang y séquese en Coffee Hanyakbang en vez de cruzar la ciudad mojado.",
+     "caution": "La piedra mojada y los suelos de mercado resbalan, y el paraguas se engancha en pasillos estrechos, así que avance despacio y ciérrelo dentro.",
+     "alt": "Si la lluvia arrecia, cambie todo el plan por IFC Mall en Yeouido, al que se llega a cubierto desde la estación Yeouido.",
+     "sourceUrls": [
+      "https://www.kyobobook.co.kr/",
+      "https://english.visitseoul.net/",
+      "https://www.seoulmetro.co.kr/en/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/seongsu/",
+   "family": "hub",
+   "lang": {
+    "en": {
+     "start": "One Seongsu day mixes warehouse cafes, craft lanes, park paths and the river.",
+     "exit": "Start at Seongsu Station on Line 2 and end via Seoul Forest or Ttukseom Station.",
+     "order": "Cafe Street and Daelim Changgo, then Shoe Street and Yeonmujang-gil, then Seoul Forest to the Hangang.",
+     "caution": "The area spreads across station, park and river, so avoid zigzagging between ends.",
+     "alt": "Short on energy, split it into a cafe-food half and a park-river half.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "聖水の一日は、倉庫カフェと職人の通り、公園の小道と漢江の景色を一つの街でまとめて楽しめるコースです。",
+     "exit": "出発は2号線の聖水駅が便利で、帰りはソウルの森駅や纛島駅を使うと、戻らずに回り切ることができます。",
+     "order": "カフェ通りと大林倉庫から始め、手作り靴通りと延武場ギルを経て、ソウルの森公園から漢江へ抜ける順序です。",
+     "caution": "エリアは駅周辺から公園、川辺まで広がっているので、両端を行き来しない一方向の回り方が楽です。",
+     "alt": "体力が心配なときは、カフェと食事の前半と、公園と川辺の後半に分けて楽しむのもよい方法です。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "在聖水待上一天，可以把倉庫咖啡、手工鞋街、公園小徑與漢江景色，全部收進同一個街區行程裡。",
+     "exit": "出發用2號線聖水站最方便，結束時改從首爾林站或纛島站離開，就不必再走回頭路。",
+     "order": "先逛咖啡街與大林倉庫，再走手工鞋街和延武場街，最後從首爾林公園一路走到漢江水岸。",
+     "caution": "整個區域從車站延伸到公園與河岸，範圍不小，建議沿著一個方向走，避免來回折返耗費體力。",
+     "alt": "如果體力有限，可以拆成咖啡美食與公園河岸兩段，分開慢慢逛，反而更能享受聖水的氛圍。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "在圣水待上一天，可以把仓库咖啡、手工鞋街、公园小径与汉江景色，全部收进同一个街区行程里。",
+     "exit": "出发用2号线圣水站最方便，结束时改从首尔林站或纛岛站离开，就不必再走回头路。",
+     "order": "先逛咖啡街与大林仓库，再走手工鞋街和延武场街，最后从首尔林公园一路走到汉江水岸。",
+     "caution": "整个区域从车站延伸到公园与河岸，范围不小，建议沿着一个方向走，避免来回折返耗费体力。",
+     "alt": "如果体力有限，可以拆成咖啡美食与公园河岸两段，分开慢慢逛，反而更能享受圣水的氛围。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Un día en Seongsu mezcla cafés almacén, calles artesanas, parque y río.",
+     "exit": "Empieza en Seongsu, línea 2, y sal por Seoul Forest o Ttukseom sin retroceder.",
+     "order": "Cafe Street y Daelim Changgo, Shoe Street y Yeonmujang-gil, y del parque al Hangang.",
+     "caution": "La zona se extiende de la estación al río; evita ir y venir entre extremos.",
+     "alt": "Si falta energía, divídelo en mitad de cafés y comida y mitad de parque y río.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/seongsu/cafe/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Old factories turned cafes make Seongsu a slow design wander.",
+     "exit": "Line 2 to Seongsu Station, then walk to Yeonmujang-gil's cafe blocks.",
+     "order": "Daelim Changgo for scale, Cafe Street to browse, Onion Seongsu to finish.",
+     "caution": "Narrow alleys mix delivery bikes and photo stops; keep to the edges.",
+     "alt": "If lanes feel busy, detour to Seoul Forest Park and return later.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "聖水のカフェ巡りは、古い工場や倉庫の建物を生かした空間をゆっくり回りながら、街の空気そのものを味わう散歩です。",
+     "exit": "地下鉄2号線の聖水駅で降りて延武場ギルの方向へ歩くと、数ブロックの範囲にカフェが集まる通りが広がっています。",
+     "order": "まずギャラリーのような広さの大林倉庫を見て、聖水洞カフェ通りを巡り、最後に倉庫型ベーカリーのOnion聖水で締めくくります。",
+     "caution": "細い路地では配達のバイクや写真を撮る人とすれ違うことが多いので、道の端を歩き、交差点では周囲をよく確認してください。",
+     "alt": "カフェ通りが混み合って感じたら、ソウルの森公園のほうへ足を延ばし、落ち着いた頃に聖水洞へ戻るのもおすすめです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "聖水的咖啡路線，是在舊工廠與倉庫改建的空間之間慢慢散步，把整個街區的氛圍當作目的地來細細逛。",
+     "exit": "搭地鐵2號線到聖水站，朝延武場街方向步行，咖啡店集中的街道就在幾個街區的範圍內逐漸展開。",
+     "order": "先看藝廊般寬敞的大林倉庫，再逛聖水洞咖啡街慢慢挑選，最後到倉庫型烘焙坊Onion聖水感受不同的空間氛圍。",
+     "caution": "巷子狹窄，常會與外送機車和停下來拍照的人擦身而過，步行時請靠邊走，過路口時也要留意左右來車。",
+     "alt": "如果咖啡街的人潮讓你覺得擁擠，可以先往首爾林公園散步，等巷弄安靜一些之後再回聖水洞繼續逛。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "圣水的咖啡路线，是在旧工厂与仓库改建的空间之间慢慢散步，把整个街区的氛围当作目的地来细细逛。",
+     "exit": "坐地铁2号线到圣水站，朝延武场街方向步行，咖啡店集中的街道就在几个街区的范围内逐渐展开。",
+     "order": "先看画廊般宽敞的大林仓库，再逛圣水洞咖啡街慢慢挑选，最后到仓库型烘焙坊Onion圣水感受不同的空间氛围。",
+     "caution": "巷子狭窄，常会与外卖摩托和停下来拍照的人擦身而过，步行时请靠边走，过路口时也要留意左右来车。",
+     "alt": "如果咖啡街的人潮让你觉得拥挤，可以先往首尔林公园散步，等巷弄安静一些之后再回圣水洞继续逛。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Antiguas fábricas convertidas en cafés hacen de Seongsu un paseo de diseño.",
+     "exit": "Línea 2 hasta Seongsu y luego a pie hacia las manzanas de Yeonmujang-gil.",
+     "order": "Daelim Changgo por su escala, Cafe Street para curiosear y Onion Seongsu al final.",
+     "caution": "Los callejones estrechos mezclan motos de reparto y fotos; camina por el borde.",
+     "alt": "Si hay mucha gente, desvía el paseo a Seoul Forest Park y vuelve después.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/seongsu/culture/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Seongsu culture runs from shoemakers' lanes to park and river green.",
+     "exit": "Use Seoul Forest Station for the park, Seongsu or Ttukseom on Line 2 for lanes.",
+     "order": "Handmade Shoe Street, then Yeonmujang-gil, Seoul Forest Park and Ttukseom Hangang Park.",
+     "caution": "Park-to-river distances look shorter on maps than they feel on foot.",
+     "alt": "On a wet day, swap the riverbank for Yeonmujang-gil's indoor pop-ups.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "聖水の文化散歩は、職人の靴工房が並ぶ通りから、緑の公園と漢江の水辺へと景色が移り変わっていくコースです。",
+     "exit": "公園へは水仁・盆唐線のソウルの森駅、通りの散策には2号線の聖水駅や纛島駅を使うと回りやすくなります。",
+     "order": "手作り靴通りで工房の雰囲気を見て、延武場ギルを歩き、ソウルの森公園から纛島漢江公園へ抜ける順序がおすすめです。",
+     "caution": "公園から川辺までの距離は地図で見るより長く感じられるので、歩きやすい靴で無理のない計画にしてください。",
+     "alt": "雨の日は川辺の散歩を延武場ギルの屋内ポップアップ巡りに替えて、街なかの文化を楽しむのもよい方法です。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "聖水的文化散步，從手工鞋匠的巷弄一路走到公園與漢江水岸，景色在工業風與綠意之間慢慢轉換。",
+     "exit": "去公園可搭水仁盆唐線到首爾林站，逛街道則用2號線的聖水站或纛島站，兩邊銜接起來都很順。",
+     "order": "先看手工鞋街的工坊氛圍，再走延武場街，接著進首爾林公園，最後到纛島漢江公園看河景收尾。",
+     "caution": "從公園走到河岸的距離比地圖上看起來更長，建議穿好走的鞋，並預留充足的步行體力與時間。",
+     "alt": "下雨天可以把河岸散步換成延武場街的室內快閃店巡禮，同樣能感受到聖水的創意街區氛圍。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "圣水的文化散步，从手工鞋匠的巷弄一路走到公园与汉江水岸，景色在工业风与绿意之间慢慢转换。",
+     "exit": "去公园可坐水仁盆唐线到首尔林站，逛街道则用2号线的圣水站或纛岛站，两边衔接起来都很顺。",
+     "order": "先看手工鞋街的工坊氛围，再走延武场街，接着进首尔林公园，最后到纛岛汉江公园看河景收尾。",
+     "caution": "从公园走到河岸的距离比地图上看起来更长，建议穿好走的鞋，并预留充足的步行体力与时间。",
+     "alt": "下雨天可以把河岸散步换成延武场街的室内快闪店巡礼，同样能感受到圣水的创意街区氛围。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "La cultura de Seongsu va de los zapateros artesanos al parque y al río.",
+     "exit": "Seoul Forest Station sirve para el parque; Seongsu o Ttukseom, para las calles.",
+     "order": "Handmade Shoe Street, Yeonmujang-gil, Seoul Forest Park y Ttukseom Hangang Park.",
+     "caution": "Del parque al río hay más distancia a pie de la que sugiere el mapa.",
+     "alt": "Con lluvia, cambia la ribera por los pop-ups cubiertos de Yeonmujang-gil.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/seongsu/food/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Seongsu food means hearty local bowls and ribs near the station blocks.",
+     "exit": "Line 2 to Seongsu Station puts all three spots within a short walk.",
+     "order": "Choose Somunnan gamjatang or Daesong galbi as the main, then Seoul Brewery taproom.",
+     "caution": "Similar side streets make entrances easy to miss, so follow the map pin closely.",
+     "alt": "For a lighter finish, pair the meal with a cafe on Seongsu-dong Cafe Street.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "聖水のグルメは、駅周辺の路地に集まる、しっかり食べられる地元の名物料理を楽しむのが中心のコースです。",
+     "exit": "地下鉄2号線の聖水駅で降りれば、3つの店はいずれも駅から歩いて回れる範囲に集まっています。",
+     "order": "メインはソムンナン聖水カムジャタンの鍋か大松カルビの炭火焼きのどちらかを選び、仕上げにソウルブルワリー聖水へ寄ります。",
+     "caution": "似たような路地が続くため入口を見落としやすいので、地図のピンをこまめに確認しながら歩いてください。",
+     "alt": "軽く締めたいときは、食後に聖水洞カフェ通りのカフェへ寄って、街の雰囲気をゆっくり味わうのもおすすめです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "聖水的美食以車站周邊巷弄裡的在地名菜為主，分量實在，很適合想好好吃一頓韓式料理的旅人。",
+     "exit": "搭地鐵2號線到聖水站下車，三個地點都在步行可達的範圍內，不需要再轉乘其他交通工具。",
+     "order": "主菜在小文南聖水馬鈴薯排骨湯與大松炭火排骨之間選一間，最後再去首爾釀酒廠聖水店坐坐。",
+     "caution": "附近的巷子長得很像，店門口容易錯過，步行時請對照地圖上的標記，一步一步確認位置。",
+     "alt": "想輕鬆收尾的話，飯後可以到聖水洞咖啡街找間咖啡店，慢慢感受這個街區的悠閒氛圍。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "圣水的美食以车站周边巷弄里的在地名菜为主，分量实在，很适合想好好吃一顿韩式料理的旅人。",
+     "exit": "坐地铁2号线到圣水站下车，三个地点都在步行可达的范围内，不需要再换乘其他交通工具。",
+     "order": "主菜在小文南圣水土豆排骨汤与大松炭火排骨之间选一间，最后再去首尔酿酒厂圣水店坐坐。",
+     "caution": "附近的巷子长得很像，店门口容易错过，步行时请对照地图上的标记，一步一步确认位置。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "想轻松收尾的话，饭后可以到圣水洞咖啡街找间咖啡店，慢慢感受这个街区的悠闲氛围。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Comer en Seongsu es apostar por platos locales contundentes cerca de la estación.",
+     "exit": "Con la línea 2 hasta Seongsu, los tres sitios quedan a un paseo corto.",
+     "order": "Elige el gamjatang de Somunnan o el galbi de Daesong y cierra en Seoul Brewery.",
+     "caution": "Las calles laterales se parecen mucho; sigue el pin del mapa para no pasarte.",
+     "alt": "Para un final ligero, suma un café en Seongsu-dong Cafe Street tras la comida.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://english.visitkorea.or.kr/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/seoul-open-christmas/",
+   "family": "holiday",
+   "lang": {
+    "en": {
+     "start": "Christmas in Seoul pairs palace grounds with festive malls and tower views.",
+     "exit": "Gyeongbokgung or Anguk on Line 3 covers palaces; Samseong and Bongeunsa cover COEX.",
+     "order": "Gyeongbokgung and Deoksugung first, Gwangjang Market next, Starfield Library or N Seoul Tower to finish.",
+     "caution": "Christmas is a public holiday, so indoor landmarks draw crowds; favour palaces and markets earlier in the route.",
+     "alt": "In poor weather, keep to the COEX cluster of Starfield Library and SEA LIFE Aquarium.",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "ソウルのクリスマスは、宮殿の静かな庭園と、華やかなモールや展望台の景色を組み合わせて楽しむ一日です。",
+     "exit": "宮殿へは3号線の景福宮駅や安国駅が便利で、COEX方面へは三成駅や奉恩寺駅を使うと回りやすくなります。",
+     "order": "景福宮と徳寿宮を先に見て、広蔵市場で食事を楽しみ、最後は星空図書館かNソウルタワーで締めくくる順序です。",
+     "caution": "クリスマスは祝日のため屋内の名所に人が集まりやすいので、宮殿や市場を先に回す計画が落ち着いて楽しめます。",
+     "alt": "天気が悪い日は、星空図書館とSEA LIFE水族館が集まるCOEX周辺に絞ると、移動を少なくできます。",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "首爾的聖誕節，可以把宮殿庭園的寧靜，與商場和展望台的節慶氛圍，排進同一天的行程裡。",
+     "exit": "去宮殿搭3號線到景福宮站或安國站最方便，往COEX方向則用三成站或奉恩寺站銜接。",
+     "order": "先看景福宮與德壽宮，再到廣藏市場吃東西，最後用星空圖書館或N首爾塔的景色收尾。",
+     "caution": "聖誕節是公眾假期，室內地標容易聚集人潮，建議先逛宮殿與市場，把室內景點留到後段。",
+     "alt": "天氣不好的話，可以只逛COEX一帶的星空圖書館與SEA LIFE水族館，減少在戶外移動的距離。",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "首尔的圣诞节，可以把宫殿庭园的宁静，与商场和观景台的节庆氛围，排进同一天的行程里。",
+     "exit": "去宫殿坐3号线到景福宫站或安国站最方便，往COEX方向则用三成站或奉恩寺站衔接。",
+     "order": "先看景福宫与德寿宫，再到广藏市场吃东西，最后用星空图书馆或N首尔塔的景色收尾。",
+     "caution": "圣诞节是公众假期，室内地标容易聚集人潮，建议先逛宫殿与市场，把室内景点留到后段。",
+     "alt": "天气不好的话，可以只逛COEX一带的星空图书馆与SEA LIFE水族馆，减少在户外移动的距离。",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "La Navidad en Seúl combina palacios tranquilos con centros comerciales y miradores.",
+     "exit": "Gyeongbokgung o Anguk, línea 3, para los palacios; Samseong o Bongeunsa para COEX.",
+     "order": "Gyeongbokgung y Deoksugung, luego Gwangjang Market y cierre en Starfield Library o N Seoul Tower.",
+     "caution": "Al ser festivo, los lugares cubiertos se llenan; deja palacios y mercados para el inicio.",
+     "alt": "Con mal tiempo, quédate en COEX con Starfield Library y SEA LIFE Aquarium.",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/seoul-open-new-years-day/",
+   "family": "holiday",
+   "lang": {
+    "en": {
+     "start": "New Year's Day suits a calm palace-and-market start while some museums rest.",
+     "exit": "City Hall and Gyeongbokgung stations serve the palaces; Hoehyeon serves Namdaemun Market.",
+     "order": "Deoksugung and Jeongdong-gil first, Gwangjang or Namdaemun next, Starfield Library or Seoul Sky to finish.",
+     "caution": "Several national museums and bookshops close on 1 January, so build the day only around listed open places.",
+     "alt": "If the palace grounds feel too cold, switch to the indoor COEX library and aquarium cluster.",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "元日のソウルは、一部の博物館が休む分、宮殿と市場を中心に静かに新しい年を始めるのに向いた一日です。",
+     "exit": "宮殿へは市庁駅や景福宮駅が便利で、南大門市場へは会賢駅から歩くと回りやすい位置にあります。",
+     "order": "徳寿宮と貞洞ギルを先に歩き、広蔵市場か南大門市場で食事をして、星空図書館かソウルスカイで締めくくります。",
+     "caution": "国立の博物館や書店には元日に休むところがあるので、開いていると確認できた場所だけで計画を立ててください。",
+     "alt": "宮殿の庭園が寒く感じたら、屋内の星空図書館と水族館が集まるCOEX周辺へ切り替えるのもおすすめです。",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "元旦的首爾，適合以宮殿與市場為中心慢慢開始新的一年，因為部分博物館在這天會休息。",
+     "exit": "去宮殿可用市廳站或景福宮站，往南大門市場則從會賢站步行過去，位置都相當方便。",
+     "order": "先走德壽宮與貞洞街，再到廣藏市場或南大門市場吃東西，最後用星空圖書館或首爾天空收尾。",
+     "caution": "有些國立博物館與書店在1月1日休息，行程請只圍繞已確認當天開放的地點來安排。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "如果宮殿庭園太冷，可以改去COEX一帶的星空圖書館與水族館，在室內慢慢逛也不錯。",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "元旦的首尔，适合以宫殿与市场为中心慢慢开始新的一年，因为部分博物馆在这天会休息。",
+     "exit": "去宫殿可用市厅站或景福宫站，往南大门市场则从会贤站步行过去，位置都相当方便。",
+     "order": "先走德寿宫与贞洞街，再到广藏市场或南大门市场吃东西，最后用星空图书馆或首尔天空收尾。",
+     "caution": "有些国立博物馆与书店在1月1日休息，行程请只围绕已确认当天开放的地点来安排。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "如果宫殿庭园太冷，可以改去COEX一带的星空图书馆与水族馆，在室内慢慢逛也不错。",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "El Año Nuevo invita a empezar con palacios y mercados mientras algunos museos descansan.",
+     "exit": "City Hall y Gyeongbokgung sirven para los palacios; Hoehyeon, para Namdaemun Market.",
+     "order": "Deoksugung y Jeongdong-gil, luego Gwangjang o Namdaemun, y cierre en Starfield Library o Seoul Sky.",
+     "caution": "Varios museos nacionales y librerías cierran el 1 de enero; planifica solo con lugares confirmados.",
+     "alt": "Si el frío aprieta en los palacios, cambia al conjunto cubierto de COEX.",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/seoul-open-seollal/",
+   "family": "holiday",
+   "lang": {
+    "en": {
+     "start": "Seollal leaves Seoul calmer, with palaces as anchors while many small shops pause.",
+     "exit": "Anguk and Gyeongbokgung stations cover the palaces; Jongno 5-ga serves Gwangjang Market.",
+     "order": "Gyeongbokgung, Jongmyo and Deoksugung first, Gwangjang next, Starfield Library or N Seoul Tower to finish.",
+     "caution": "On Seollal day itself many markets and museums close, so trust only the places listed open here.",
+     "alt": "As a fallback, the COEX cluster and Olive Young Myeongdong Town stay on the open list.",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "旧正月のソウルは街が静かになり、小さな店が休む中でも、宮殿を中心に回る計画が立てやすい一日です。",
+     "exit": "宮殿へは安国駅や景福宮駅が便利で、広蔵市場へは鍾路5街駅から歩いて向かうことができます。",
+     "order": "景福宮と宗廟、徳寿宮を先に見て、広蔵市場で食事を楽しみ、星空図書館かNソウルタワーで締めくくります。",
+     "caution": "旧正月当日は休む市場や博物館が多いので、開いていると確認できた場所だけで一日の計画を立ててください。",
+     "alt": "代替案として、COEX周辺の施設やオリーブヤング明洞タウンは、開いている場所のリストに残っています。",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "農曆新年的首爾街道較為安靜，許多小店休息，但以宮殿為主軸來安排行程依然很順暢。",
+     "exit": "去宮殿可用安國站或景福宮站，往廣藏市場則從鍾路5街站步行過去，距離都不算遠。",
+     "order": "先看景福宮、宗廟與德壽宮，再到廣藏市場吃東西，最後用星空圖書館或N首爾塔收尾。",
+     "caution": "農曆新年當天休息的市場與博物館不少，行程請只圍繞已確認當天開放的地點來安排。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "作為備案，COEX一帶的設施與Olive Young明洞店，都還留在當天開放的名單之中。",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "农历新年的首尔街道较为安静，许多小店休息，但以宫殿为主轴来安排行程依然很顺畅。",
+     "exit": "去宫殿可用安国站或景福宫站，往广藏市场则从钟路5街站步行过去，距离都不算远。",
+     "order": "先看景福宫、宗庙与德寿宫，再到广藏市场吃东西，最后用星空图书馆或N首尔塔收尾。",
+     "caution": "农历新年当天休息的博物馆与市场不少，行程请只围绕已确认当天开放的地点来安排。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "作为备案，COEX一带的设施与Olive Young明洞店，都还留在当天开放的名单之中。",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "El Seollal deja Seúl más tranquila, con los palacios como eje y muchas tiendas en pausa.",
+     "exit": "Anguk y Gyeongbokgung cubren los palacios; Jongno 5-ga sirve para Gwangjang Market.",
+     "order": "Gyeongbokgung, Jongmyo y Deoksugung, luego Gwangjang y cierre en Starfield Library o N Seoul Tower.",
+     "caution": "El propio día de Seollal cierran muchos mercados y museos; fíate solo de los lugares confirmados.",
+     "alt": "Como alternativa, el conjunto de COEX y Olive Young Myeongdong Town siguen en la lista.",
+     "sourceUrls": [
+      "https://english.khs.go.kr/",
+      "https://english.visitseoul.net/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/yeouido/",
+   "family": "hub",
+   "lang": {
+    "en": {
+     "start": "A Yeouido loop links indoor gardens, noodle houses, eco paths and the riverbank.",
+     "exit": "Yeouido Station on Lines 5 and 9 is the hub; Yeouinaru and Saetgang cover the green ends.",
+     "order": "The Hyundai Seoul and IFC Mall, then Jinju-jip or Sohojeong, then Saetgang Eco Park or Yeouiseo-ro.",
+     "caution": "Island blocks are large and station exits sit far apart, so walk in one direction only.",
+     "alt": "Split it into an indoor mall-and-food half and an outdoor park-and-river half if needed.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "汝矣島の一周コースは、屋内庭園と麺の名店、生態公園の小道と漢江の水辺を一つの島で結ぶ散歩です。",
+     "exit": "中心は5号線と9号線の汝矣島駅で、汝矣渡口駅とセッカン駅を使うと緑のエリアの両端を回りやすくなります。",
+     "order": "ザ・現代ソウルとIFCモールから始め、晋州チプか素好亭で食事をして、セッカン生態公園か汝矣西路へ向かいます。",
+     "caution": "島の区画は大きく駅の出口も離れているので、戻らない一方向の回り方で計画すると歩きやすくなります。",
+     "alt": "必要なら、屋内のモールと食事の前半と、屋外の公園と川辺の後半に分けて楽しむのもよい方法です。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "汝矣島的一日路線，把室內花園、老字號麵店、生態公園小徑與漢江水岸，串在同一座島上。",
+     "exit": "中心是5號線與9號線交會的汝矣島站，汝矣渡口站與賽江站則負責綠意區域的兩端。",
+     "order": "先逛The Hyundai Seoul與IFC Mall，再到晉州家或素好亭吃麵，最後往賽江生態公園或汝矣西路走。",
+     "caution": "島上的街區很大，車站出口彼此距離不近，建議沿著一個方向走，避免來回折返。",
+     "alt": "如果時間或體力有限，可以拆成室內商場美食與戶外公園河岸兩段，分開慢慢逛。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "汝矣岛的一日路线，把室内花园、老字号面店、生态公园小径与汉江水岸，串在同一座岛上。",
+     "exit": "中心是5号线与9号线交会的汝矣岛站，汝矣渡口站与赛江站则负责绿意区域的两端。",
+     "order": "先逛The Hyundai Seoul与IFC Mall，再到晋州家或素好亭吃面，最后往赛江生态公园或汝矣西路走。",
+     "caution": "岛上的街区很大，车站出口彼此距离不近，建议沿着一个方向走，避免来回折返。",
+     "alt": "如果时间或体力有限，可以拆成室内商场美食与户外公园河岸两段，分开慢慢逛。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "El circuito de Yeouido une jardines cubiertos, fideos, senderos ecológicos y la ribera del Han.",
+     "exit": "Yeouido, líneas 5 y 9, es el centro; Yeouinaru y Saetgang cubren los extremos verdes.",
+     "order": "The Hyundai Seoul e IFC Mall, luego Jinju-jip o Sohojeong, y Saetgang Eco Park o Yeouiseo-ro.",
+     "caution": "Las manzanas de la isla son grandes y las salidas quedan lejos; camina en un solo sentido.",
+     "alt": "Si hace falta, divídelo en mitad cubierta de centros y comida y mitad de parque y río.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/yeouido/culture/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Yeouido culture softens a finance island with an indoor garden and river paths.",
+     "exit": "Yeouido Station on Lines 5 and 9 serves The Hyundai Seoul; Saetgang Station serves the eco park.",
+     "order": "Sounds Forest at The Hyundai Seoul, then Yeouiseo-ro, then Yeouido Saetgang Eco Park boardwalks.",
+     "caution": "Yeouiseo-ro is famed for cherry blossom, so outside that season expect a riverside walk instead.",
+     "alt": "In bad weather, keep the day indoors around The Hyundai Seoul and nearby IFC Mall.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "汝矣島の文化散歩は、金融街の島にありながら、屋内庭園と川辺の小道でほっとできる景色が続くコースです。",
+     "exit": "ザ・現代ソウルへは5号線と9号線の汝矣島駅、セッカン生態公園へは9号線のセッカン駅が便利です。",
+     "order": "ザ・現代ソウルのサウンズフォレストから始め、汝矣西路を歩き、最後に汝矣島セッカン生態公園の木道を巡ります。",
+     "caution": "汝矣西路は桜の名所として知られるため、その季節以外は川辺の散歩道として楽しむつもりで訪れてください。",
+     "alt": "天気が悪い日は、ザ・現代ソウルと近くのIFCモールを中心に、屋内で過ごす計画に切り替えるのもおすすめです。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "汝矣島的文化散步，在金融島的日常裡加入室內花園與河岸小徑，節奏比想像中更悠閒放鬆。",
+     "exit": "去The Hyundai Seoul可用5號線與9號線的汝矣島站，往賽江生態公園則搭9號線到賽江站。",
+     "order": "先逛The Hyundai Seoul的Sounds Forest，再走汝矣西路，最後到汝矣島賽江生態公園的木棧道散步。",
+     "caution": "汝矣西路以櫻花聞名，不在花季時請把它當作河岸散步道來欣賞，景色依然開闊舒服。",
+     "alt": "天氣不好時，可以把行程集中在The Hyundai Seoul與附近的IFC Mall，在室內慢慢逛。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "汝矣岛的文化散步，在金融岛的日常里加入室内花园与河岸小径，节奏比想象中更悠闲放松。",
+     "exit": "去The Hyundai Seoul可用5号线与9号线的汝矣岛站，往赛江生态公园则坐9号线到赛江站。",
+     "order": "先逛The Hyundai Seoul的Sounds Forest，再走汝矣西路，最后到汝矣岛赛江生态公园的木栈道散步。",
+     "caution": "汝矣西路以樱花闻名，不在花季时请把它当作河岸散步道来欣赏，景色依然开阔舒服。",
+     "alt": "天气不好时，可以把行程集中在The Hyundai Seoul与附近的IFC Mall，在室内慢慢逛。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "La cultura de Yeouido suaviza la isla financiera con un jardín cubierto y senderos fluviales.",
+     "exit": "Yeouido, líneas 5 y 9, sirve para The Hyundai Seoul; Saetgang, para el parque ecológico.",
+     "order": "Sounds Forest en The Hyundai Seoul, después Yeouiseo-ro y las pasarelas de Saetgang Eco Park.",
+     "caution": "Yeouiseo-ro es famosa por los cerezos; fuera de esa época es un paseo junto al río.",
+     "alt": "Con mal tiempo, quédate en interiores entre The Hyundai Seoul e IFC Mall.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/yeouido/food/",
+   "family": "area",
+   "lang": {
+    "en": {
+     "start": "Yeouido food pairs old office-district noodle houses with a Han River ritual.",
+     "exit": "Yeouido Station covers Jinju-jip and Sohojeong; Yeouinaru Station leads to the river park.",
+     "order": "Pick Jinju-jip kongguksu or Sohojeong guksi as the main, then try the Han River ramyeon cooker.",
+     "caution": "Basement and arcade entrances are easy to miss, so follow building signs from the station.",
+     "alt": "If rain settles in, the IFC Mall lunch court makes a sheltered backup near Yeouido Station.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "ja": {
+     "start": "汝矣島のグルメは、オフィス街で長く愛される麺の名店と、漢江辺でのラーメン体験を組み合わせる楽しみです。",
+     "exit": "晋州チプと素好亭へは汝矣島駅が便利で、川辺の公園へは5号線の汝矣渡口駅から歩いて向かえます。",
+     "order": "メインは晋州チプのコングクスか素好亭のククスのどちらかを選び、仕上げに漢江のインスタントラーメン調理を体験します。",
+     "caution": "地下やアーケードの中にある入口は見落としやすいので、駅から建物の案内表示を頼りに進んでください。",
+     "alt": "雨が降ってきたら、汝矣島駅近くのIFCモールの食事エリアが、屋内で過ごせる代替案になります。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "tw": {
+     "start": "汝矣島的美食，把辦公區裡的老字號麵店，與漢江邊煮泡麵的體驗，排進同一個行程裡。",
+     "exit": "晉州家與素好亭都靠近汝矣島站，往河岸公園則從5號線汝矣渡口站步行過去即可。",
+     "order": "主菜在晉州家的豆漿麵與素好亭的安東湯麵之間選一間，最後再去體驗漢江泡麵調理機。",
+     "caution": "地下室與商場裡的入口容易錯過，從車站出發時請跟著建築物的指示牌一步一步找。出發前先把地圖座標存下來，到了現場即使訊號較弱，也能照著順序走而不迷路。",
+     "alt": "如果下起雨來，汝矣島站附近的IFC Mall美食區，是可以在室內用餐的備案選擇。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "cn": {
+     "start": "汝矣岛的美食，把办公区里的老字号面店，与汉江边煮泡面的体验，排进同一个行程里。",
+     "exit": "晋州家与素好亭都靠近汝矣岛站，往河岸公园则从5号线汝矣渡口站步行过去即可。",
+     "order": "主菜在晋州家的豆浆面与素好亭的安东汤面之间选一间，最后再去体验汉江泡面调理机。",
+     "caution": "地下室与商场里的入口容易错过，从车站出发时请跟着建筑物的指示牌一步一步找。出发前先把地图坐标存下来，到了现场即使信号较弱，也能照着顺序走而不迷路。",
+     "alt": "如果下起雨来，汝矣岛站附近的IFC Mall美食区，是可以在室内用餐的备案选择。",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    },
+    "es": {
+     "start": "Comer en Yeouido une casas de fideos del distrito de oficinas con un ritual junto al Han.",
+     "exit": "Yeouido cubre Jinju-jip y Sohojeong; Yeouinaru lleva al parque del río.",
+     "order": "Elige el kongguksu de Jinju-jip o el guksi de Sohojeong y prueba luego el ramyeon del Han.",
+     "caution": "Las entradas en sótanos y galerías se pasan fácil; sigue la señalización desde la estación.",
+     "alt": "Si llueve, el patio de comidas de IFC Mall es una alternativa cubierta junto a Yeouido.",
+     "sourceUrls": [
+      "https://english.visitseoul.net/",
+      "https://hangang.seoul.go.kr/eng/"
+     ],
+     "checkedAt": "2026-12-13"
+    }
+   }
+  }
+ ]
+}

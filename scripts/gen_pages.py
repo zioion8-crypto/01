@@ -478,6 +478,24 @@ def mix_line(lang, order):
 GRPNAME = {"cn": "groupsCn", "tw": "groupsZh", "ja": "groupsJa"}
 E = html.escape
 
+# 2107: /near/ 페이지별 고유 본문(동선 요약 5문장). 데이터는 hub/data/near-bodies.json.
+_NEAR_BODIES = None
+def near_body_html(path, lang):
+    global _NEAR_BODIES
+    if _NEAR_BODIES is None:
+        _p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "hub", "data", "near-bodies.json")
+        try:
+            _d = json.load(open(_p, encoding="utf-8"))
+            _NEAR_BODIES = {e["path"]: e["lang"] for e in _d.get("pages", [])}
+        except Exception:
+            _NEAR_BODIES = {}
+    b = (_NEAR_BODIES.get(path) or {}).get(lang)
+    if not b:
+        return ""
+    parts = [b.get(k, "") for k in ("start", "exit", "order", "caution", "alt")]
+    return ('<section class="near-body">%s</section>'
+            % "".join("<p>%s</p>" % E(x) for x in parts if x))
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 CLOSURES = os.path.join(HERE, "..", "hub", "data", "spot-closures.json")
 CLOSURE_INDEX = os.path.join(HERE, "..", "hub", "data", "closure-pages.json")
@@ -498,6 +516,7 @@ CSS_BASE = ('body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft Y
             '.qa{margin:18px 0}.qa h2{font-size:1rem;margin:0 0 4px}'
             '.qa dl{margin:0}.qa dt{font-weight:600;font-size:.95rem;margin:10px 0 2px}'
             '.qa dd{margin:0;font-size:.95rem;color:#3a322d}'
+            '.near-body{margin:14px 0}.near-body p{margin:0 0 8px}'
             '.idx{margin:16px 0}.idx h2{font-size:1.1rem;margin:22px 0 6px}'
             '.idx ul{margin:0;padding:0}.idx li{padding:9px 0}.idx .n{font-size:.9rem}')
 
@@ -1023,7 +1042,7 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
                                                 wd=DAY[lang][pw], next=fmt_dateday(lang, nxt)))
         if palaces:
             notes.append(c["palace_seollal"])
-    notes_html = "".join('<p class="rule">%s</p>' % E(x) for x in notes)
+    notes_html = near_body_html(path, lang) + "".join('<p class="rule">%s</p>' % E(x) for x in notes)
 
     # FAQ: what opens, the palace rule where palaces are on the page, what closes
     names_open = ("、" if lang in ("ja", "tw", "cn") else ", ").join(
@@ -1415,7 +1434,7 @@ def closure_page(lang, path, p, alts, data, all_closure):
                       '.faq .q{margin:10px 0 0;font-weight:700}.faq .a{margin:2px 0 0;color:#5c5348;'
                       'font-size:.95rem}.about{border-top:1px solid #e5ded3;margin:18px 0 0;padding-top:10px}'
                       '.d{font-size:.85rem;color:#7a6f61;margin:0 0 4px}')
-    notes_html = "".join('<p class="rule">%s</p>' % E(s) for s in notes)
+    notes_html = near_body_html(path, lang) + "".join('<p class="rule">%s</p>' % E(s) for s in notes)
 
     return """<!doctype html><html lang="%s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -1513,7 +1532,7 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
         ans4 = ac["a4_solo"].format(nt=fx["night"], n=fx["n"])
     qa = [(ac["q1"], ac["a1"].format(d=d)), (ac["q2"], ans2),
           (ac["q3"], ans3), (ac["q4"], ans4)]
-    brief_html = '<section class="br"><h2>%s</h2><p>%s</p></section>' % (E(ac["brief_h"]), E(brief))
+    brief_html = near_body_html(path, lang) + '<section class="br"><h2>%s</h2><p>%s</p></section>' % (E(ac["brief_h"]), E(brief))
     walk_html = ('<section class="br"><h2>%s</h2><p>%s</p></section>'
                  % (E(ac["walk_h"]), walk)) if walk else ""
     qa_html = '<section class="qa"><h2>%s</h2><dl>%s</dl></section>' % (
@@ -1744,7 +1763,7 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
             sib_row(t["hol"], hols),
             sib_row(t["clos"], clos)))
 
-    top = ('<section class="idx">%s%s</section>'
+    top = near_body_html("/near/", lang) + ('<section class="idx">%s%s</section>'
            % (sib_row(t["hol"], top_hol), sib_row(t["clos"], top_clos))
            if top_hol or top_clos else "")
     bottom = ('<p class="sib"><a href="%s">%s</a> · <a href="%s">%s</a></p>'
