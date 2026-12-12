@@ -250,7 +250,6 @@
       H.money($('#moneyHost'), 'nearby', ['map', 'kit']);
       H.gate($('#moneyHost'), $('#ctaSentinel'), [el.locate, el.areaBtn, el.q, el.city, el.area, el.sort, el.saved, el.list]);
       render();
-      jumpSpot();
       window.addEventListener('hashchange', jumpSpot);
     })
     .catch(function () {
@@ -1032,6 +1031,7 @@
       el.more.textContent = T('nb.more', { n: Math.min(12, rows.length - st.shown), left: rows.length - st.shown });
     }
     paintSaved();
+    jumpSpot();
   }
 
   /* ---------- the locked card ----------
@@ -1091,9 +1091,12 @@
     var btn = el.list && el.list.querySelector('.fav[data-no="' + m[1] + '"]');
     var li = btn && btn.closest('li.spot');
     if (!li) return;
+    /* the picks file arrives after the places and repaints the list, so render() calls
+       this again; only the first call moves the page, every call re-rings the card. */
+    if (st.jumped !== m[1]) { st.jumped = m[1]; li.scrollIntoView({ block: 'center' }); }
     li.classList.add('hl');
-    li.scrollIntoView({ block: 'center' });
-    setTimeout(function () { li.classList.remove('hl'); }, 3200);
+    clearTimeout(st.hlT);
+    st.hlT = setTimeout(function () { li.classList.remove('hl'); }, 3400);
   }
 
   function card(s) {
