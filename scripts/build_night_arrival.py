@@ -637,7 +637,7 @@ def build_global():
             {"@type": "WebApplication",
              "name": "Incheon Airport after the last train: night bus, taxi and first train calculator (2026)",
              "url": "https://koreatravelbible.com/tools/night-arrival/",
-             "description": "Enter the terminal, the landing time and the area of Seoul: the page returns the last AREX train, night bus and taxi you can still take, with the operators' 2026 times and fares. AREX Express last 22:48 (T1) / 22:40 (T2); all-stop to Seoul Station 23:38 / 23:32; night buses N6701, N6002, N6703 and N6000 until 01:40-02:10, then a gap until 03:20-03:50.",
+             "description": "Enter the terminal, the landing time and the area of Seoul: the page returns the last AREX train, night bus and taxi you can still take, with the operators' 2026 times and fares. AREX Express last 22:48 (T1) / 22:40 (T2); all-stop to Seoul Station 23:38 / 23:32; night buses N6701, N6002, N6703 and N6000 until 02:10 (T1) / 01:50 (T2), then a gap until 03:40 (T1) / 03:20 (T2).",
              "applicationCategory": "TravelApplication",
              "operatingSystem": "Any (web browser)",
              "inLanguage": ["en", "ja", "tw", "cn", "es"],
@@ -645,7 +645,7 @@ def build_global():
              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
              "featureList": ["Landing time to last departure, per terminal",
                              "Night buses N6701, N6002, N6703 and N6000 with every departure",
-                             "The 01:45-03:20 gap, and what to do in it",
+                             "The 02:10-03:40 (T1) / 01:50-03:20 (T2) gap, and what to do in it",
                              "Fixed taxi zone fares and the night meter"]},
             {"@type": "BreadcrumbList",
              "itemListElement": [
@@ -687,9 +687,6 @@ def build_global():
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/night-arrival/">
 <link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/night-arrival/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/night-arrival/">
-<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/night-arrival/?lang=ja">
-<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/night-arrival/?lang=tw">
-<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/night-arrival/?lang=es">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/night-arrival/">
 <meta property="og:title" content="{t["og"]}">
 <meta property="og:description" content="{t["desc"]}">
@@ -742,7 +739,7 @@ def cn_bands():
         ("23:20–01:40", "4 条深夜大巴（01:40 之前都有班次）", "N6701 T1 01:40", "₩17,000–18,000"),
         ("01:40–%s" % DEAD["t1"][0], "只剩最后一两班（看线路）", "N6000 T1 %s" % DEAD["t1"][0], "₩17,000"),
         ("%s–%s" % DEAD["t1"], "空档：没有巴士也没有列车，只有出租车", "出租车 24 小时", "₩75,000–95,000"),
-        ("%s–05:08" % DEAD["t1"][1], "深夜大巴恢复（03:20–03:50 起），或等到首班", "N6000 T1 %s" % DEAD["t1"][1], "₩17,000"),
+        ("%s–05:08" % DEAD["t1"][1], "深夜大巴恢复（N6000 %s），或等到首班" % DEAD["t1"][1], "N6000 T1 %s" % DEAD["t1"][1], "₩17,000"),
         ("05:08 之后", "AREX 首班（T2 05:08／T1 05:14；直达 05:16／05:24）", "—", "₩4,750–13,000"),
     ]
 
@@ -773,14 +770,11 @@ def build_cn():
 <link rel="canonical" href="https://cn.koreatravelbible.com/night-arrival/">
 <link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/night-arrival/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/night-arrival/">
-<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/night-arrival/?lang=ja">
-<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/night-arrival/?lang=tw">
-<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/night-arrival/?lang=es">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/night-arrival/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Korea Travel Bible · 首尔攻略">
 <meta property="og:title" content="{c["og"]}">
-<meta property="og:description" content="末班车几点、赶不上怎么办、4 条深夜大巴在哪买票、01:45–03:20 的空档怎么过（2026 年 12 月 9 日核对）">
+<meta property="og:description" content="末班车几点、赶不上怎么办、4 条深夜大巴在哪买票、T1 02:10–03:40／T2 01:50–03:20 的空档怎么过（2026 年 12 月 9 日核对）">
 <meta property="og:url" content="https://cn.koreatravelbible.com/night-arrival/">
 <meta property="og:locale" content="zh_CN">
 <style>

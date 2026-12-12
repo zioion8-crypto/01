@@ -6,11 +6,11 @@ TEXT = {}
 # ---------------------------------------------------------------- Japanese
 TEXT["ja"] = {
     "title": "仁川空港 深夜到着 終電22:48・深夜バス4路線",
-    "desc": "仁川空港の終電はT1 22:48・T2 22:40、ソウル駅行き各駅停車は23:38・23:32。そのあとは深夜バスN6701・N6002・N6000・N6703（₩17,000〜18,000）が01:45まで、03:20まで空白、その後タクシー。2026年12月9日確認。",
+    "desc": "仁川空港の終電はT1 22:48・T2 22:40、ソウル駅行き各駅停車は23:38・23:32。そのあとの深夜バスはT1 02:10・T2 01:50まで、T1は03:40・T2は03:20まで空白、その後タクシー。2026年12月9日確認。",
     "og": "仁川空港 深夜到着：終電・深夜バス・タクシー（2026）",
     "kick": "仁川空港 終電後の移動 · 2026年の時刻と運賃 · 2026年12月9日に運営者の公式ページで確認",
     "h1": "仁川空港 終電後に到着したら：深夜バス・タクシー・朝5時8分の始発",
-    "sub": "AREXは22:48で終わり、深夜バスも1時45分ごろから3時20分ごろまで1本もありません。ターミナル・着陸時刻・ソウルのエリアを選ぶと、まだ間に合う最終便と運賃、終わったあとの選択肢が出ます。",
+    "sub": "AREXは22:48で終わり、深夜バスもT1は2時10分から3時40分まで、T2は1時50分から3時20分まで1本もありません。ターミナル・着陸時刻・ソウルのエリアを選ぶと、まだ間に合う最終便と運賃、終わったあとの選択肢が出ます。",
 
     "sum_h": "3行だけ読むなら",
     "s1t": "21:45までに着陸",
@@ -18,7 +18,7 @@ TEXT["ja"] = {
     "s2t": "21:45〜23:15に着陸",
     "s2b": "直通は終了。ソウル駅行き各駅停車がT1 23:38・T2 23:32まで。それより遅いと深夜バスになります。",
     "s3t": "23:15以降に着陸",
-    "s3b": "ソウル駅へ行く列車はありません。深夜バスが01:40〜02:10まで（₩17,000〜18,000）、その後03:20〜03:50まで空白。タクシー（定額₩75,000〜95,000）か、空港で始発05:08を待つかです。",
+    "s3b": "ソウル駅へ行く列車はありません。深夜バスはT1 02:10・T2 01:50まで（₩17,000〜18,000）、その後T1は03:40、T2は03:20まで空白。タクシー（定額₩75,000〜95,000）か、空港で始発05:08を待つかです。",
 
     "calc_h": "あなたの着陸時刻で間に合うか",
     "calc_note": "着陸時刻は乗れる時刻ではありません。入国審査と手荷物で40〜60分かかります。",
@@ -93,8 +93,8 @@ TEXT["ja"] = {
     "myeongdong_h": "N6001は廃止——明洞は深夜バスを失いました",
     "myeongdong_p": "ソウル駅行きだったN6001は2025年8月1日にN6002へ統合され、明洞ではなく弘大入口と光化門を通るようになりました。明洞ならN6701で乙支路入口まで（65分）＋徒歩10分、またはタクシーです。N6001を案内している情報は、その夏から走っていないバスです。",
 
-    "gap_h": "何もない時間帯：2時ごろから3時20分ごろまでバスなし",
-    "gap_p": "空白前の最終は01:40（N6701・N6002）か02:10（N6000）、空白後の最初は03:20〜03:50。この時間に空港を出る車はタクシーだけです。",
+    "gap_h": "何もない時間帯：T1は02:10〜03:40、T2は01:50〜03:20、バスなし",
+    "gap_p": "空白を作るのはN6000です。T1は02:10発の次が03:40発、T2は01:50発の次が03:20発。ほかの3路線はもっと早く終わります（T1は01:40か01:45、T2は01:20か01:25）。この時間に空港を出る車はタクシーだけです。",
     "gapa_h": "空港で寝る",
     "gapa_p": "T1地下1階東に24時間のサウナと仮眠室（予約不可・深夜前後は満員）、交通センターにカプセルホテル。コンビニと充電は開いています。始発はT2 05:08・T1 05:14。",
     "gapb_h": "タクシーで行く",
@@ -124,7 +124,7 @@ TEXT["ja"] = {
     "q3": "AREX直通の最終は何時ですか？",
     "a3": "T1 22:48・T2 22:40、ソウル駅23:31着。別料金（₩13,000）の指定席で、T-moneyは使えません。",
     "q4": "午前2時〜3時にバスはありますか？",
-    "a4": "ありません。空白前の最終が01:40か02:10、次が03:20〜03:50です。ターミナルで待つかタクシーです。",
+    "a4": "ありません。T1は02:10の次が03:40、T2は01:50の次が03:20です。ターミナルで待つかタクシーです。",
     "q5": "空港から気候同行カードは使えますか？",
     "a5": "使えません。仁川T1・T2は降車のみ。空港区間は単独の切符を買い、市内でチャージしてください。",
 
@@ -165,11 +165,11 @@ TEXT["ja"] = {
 # ---------------------------------------------------------------- Traditional Chinese
 TEXT["tw"] = {
     "title": "仁川機場深夜到首爾：末班車・深夜巴士・計程車2026",
-    "desc": "仁川機場末班車：T1 22:48、T2 22:40；往首爾站普通車 23:38、23:32。之後是深夜巴士 N6701、N6002、N6000、N6703（₩17,000–18,000）到 01:45，03:20 前空檔，再來只能計程車。2026 年 12 月 9 日確認。",
+    "desc": "仁川機場末班車：T1 22:48、T2 22:40；往首爾站普通車 23:38、23:32。之後深夜巴士開到 T1 02:10、T2 01:50，接著 T1 空到 03:40、T2 空到 03:20，再來只能計程車。2026 年 12 月 9 日確認。",
     "og": "仁川機場深夜抵達：末班車・深夜巴士・計程車（2026）",
     "kick": "仁川機場 末班車之後 · 2026 時刻與票價 · 2026 年 12 月 9 日查營運方官網",
     "h1": "仁川機場末班車之後：深夜巴士、計程車，或清晨 5:08 的首班車",
-    "sub": "AREX 22:48 就收班，深夜巴士在 01:45 到 03:20 之間一班都沒有。選好航廈、落地時間與首爾住宿區，下面會算出你還來得及的末班、票價，以及全部收班後的選擇。",
+    "sub": "AREX 22:48 就收班，深夜巴士在 T1 是 02:10 到 03:40、T2 是 01:50 到 03:20 之間一班都沒有。選好航廈、落地時間與首爾住宿區，下面會算出你還來得及的末班、票價，以及全部收班後的選擇。",
 
     "sum_h": "只讀三行就好",
     "s1t": "21:45 前落地",
@@ -177,7 +177,7 @@ TEXT["tw"] = {
     "s2t": "21:45–23:15 落地",
     "s2b": "直達已收班。往首爾站普通車開到 T1 23:38、T2 23:32；再晚就只能搭深夜巴士。",
     "s3t": "23:15 後落地",
-    "s3b": "往首爾站的列車全部收班。深夜巴士開到 01:40–02:10（₩17,000–18,000），接著空到 03:20–03:50。空檔只有計程車（定額 ₩75,000–95,000），或在機場等到 05:08 首班。",
+    "s3b": "往首爾站的列車全部收班。深夜巴士開到 T1 02:10、T2 01:50（₩17,000–18,000），接著 T1 空到 03:40、T2 空到 03:20。空檔只有計程車（定額 ₩75,000–95,000），或在機場等到 05:08 首班。",
 
     "calc_h": "你的落地時間來得及嗎",
     "calc_note": "落地時間不等於上車時間：入境審查與行李通常 40–60 分鐘。",
@@ -254,8 +254,8 @@ TEXT["tw"] = {
     "myeongdong_h": "N6001 已停駛——明洞沒有深夜巴士了",
     "myeongdong_p": "往首爾站的 N6001 於 2025 年 8 月 1 日併入 N6002，改走弘大與光化門，不再經明洞。要去明洞請搭 N6701 到乙支路入口（65 分）再走 10 分鐘，或搭計程車。還在寫 N6001 的資訊，指的是那年夏天起就沒開的車。",
 
-    "gap_h": "空檔時段：約 02:00 到 03:20 沒有任何巴士",
-    "gap_p": "空檔前最後一班是 01:40（N6701、N6002）或 02:10（N6000），空檔後第一班是 03:20–03:50。這段時間離開機場的只有計程車。",
+    "gap_h": "空檔時段：T1 02:10–03:40、T2 01:50–03:20，完全沒有巴士",
+    "gap_p": "撐起空檔的是 N6000：T1 02:10 發車、下一班 03:40；T2 01:50 發車、下一班 03:20。其他三條路線更早收班（T1 01:40 或 01:45、T2 01:20 或 01:25）。這段時間離開機場的只有計程車。",
     "gapa_h": "在機場睡",
     "gapa_p": "T1 地下一樓東側有 24 小時三溫暖與睡眠室（不可預約，午夜前後常滿），交通中心有膠囊旅館。便利商店與充電都開著；首班車 T2 05:08、T1 05:14。",
     "gapb_h": "搭計程車",
@@ -285,7 +285,7 @@ TEXT["tw"] = {
     "q3": "AREX 直達末班是幾點？",
     "a3": "T1 22:48、T2 22:40，23:31 到首爾站。需另購票（₩13,000）對號座，不能刷 T-money。",
     "q4": "凌晨 2 點到 3 點有巴士嗎？",
-    "a4": "沒有。空檔前最後一班是 01:40 或 02:10，下一班 03:20–03:50。在航廈等，或搭計程車。",
+    "a4": "沒有。T1 是 02:10 之後到 03:40 才有下一班，T2 是 01:50 之後到 03:20。在航廈等，或搭計程車。",
     "q5": "機場可以用氣候同行卡嗎？",
     "a5": "不行。仁川 T1、T2 只能下車。機場段買單程票，進市區再加值。",
 
@@ -326,11 +326,11 @@ TEXT["tw"] = {
 # ---------------------------------------------------------------- Simplified Chinese
 TEXT["cn"] = {
     "title": "仁川机场深夜到首尔：末班车・深夜大巴・出租车2026",
-    "desc": "仁川机场末班车 T1 22:48、T2 22:40，去首尔站普通车 23:38、23:32。之后是深夜大巴 N6701、N6002、N6000、N6703（₩17,000–18,000）到 01:45，03:20 前空档，再往后只能打车。2026 年 12 月 9 日核对。",
+    "desc": "仁川机场末班车 T1 22:48、T2 22:40，去首尔站普通车 23:38、23:32。之后深夜大巴开到 T1 02:10、T2 01:50，接着 T1 空到 03:40、T2 空到 03:20，再往后只能打车。2026 年 12 月 9 日核对。",
     "og": "仁川机场深夜到达：末班车・深夜大巴・出租车（2026）",
     "kick": "仁川机场 末班车之后 · 2026 时刻与票价 · 2026 年 12 月 9 日查运营方官网",
     "h1": "仁川机场末班车之后怎么去首尔：深夜大巴、出租车，或清晨 5:08 首班",
-    "sub": "AREX 22:48 收班，深夜大巴在 01:45 到 03:20 之间一班都没有。选好航站楼、落地时间和首尔住宿区域，下面直接算出你还赶得上的末班、票价，以及全部收班后的选择。",
+    "sub": "AREX 22:48 收班，深夜大巴在 T1 是 02:10 到 03:40、T2 是 01:50 到 03:20 之间一班都没有。选好航站楼、落地时间和首尔住宿区域，下面直接算出你还赶得上的末班、票价，以及全部收班后的选择。",
 
     "sum_h": "只读三行",
     "s1t": "21:45 前落地",
@@ -338,7 +338,7 @@ TEXT["cn"] = {
     "s2t": "21:45–23:15 落地",
     "s2b": "直达已收班。去首尔站的普通车开到 T1 23:38、T2 23:32；再晚就只剩深夜大巴。",
     "s3t": "23:15 后落地",
-    "s3b": "去首尔站的列车全部收班。深夜大巴开到 01:40–02:10（₩17,000–18,000），然后空到 03:20–03:50。空档里只有出租车（定额 ₩75,000–95,000），或在机场等到 05:08 首班。",
+    "s3b": "去首尔站的列车全部收班。深夜大巴开到 T1 02:10、T2 01:50（₩17,000–18,000），然后 T1 空到 03:40、T2 空到 03:20。空档里只有出租车（定额 ₩75,000–95,000），或在机场等到 05:08 首班。",
 
     "calc_h": "你的落地时间来不来得及",
     "calc_note": "落地时间不等于上车时间：入境审查和行李一般要 40–60 分钟。",
@@ -413,8 +413,8 @@ TEXT["cn"] = {
     "myeongdong_h": "N6001 已停运——明洞没有深夜大巴了",
     "myeongdong_p": "去首尔站的 N6001 在 2025 年 8 月 1 日并入 N6002，改走弘大和光化门，不再经过明洞。去明洞请坐 N6701 到乙支路入口（65 分钟）再走 10 分钟，或打车。还在写 N6001 的信息，指的是那年夏天起就不开的车。",
 
-    "gap_h": "空档时段：约 02:00 到 03:20 没有一辆巴士",
-    "gap_p": "空档前最后一班是 01:40（N6701、N6002）或 02:10（N6000），空档后第一班是 03:20–03:50。这段时间离开机场的只有出租车。",
+    "gap_h": "空档时段：T1 02:10–03:40、T2 01:50–03:20，一辆巴士都没有",
+    "gap_p": "撑起空档的是 N6000：T1 02:10 发车后下一班 03:40，T2 01:50 之后下一班 03:20。其他三条更早收班（T1 01:40 或 01:45、T2 01:20 或 01:25）。这段时间离开机场的只有出租车。",
     "gapa_h": "在机场睡",
     "gapa_p": "T1 负一层东侧有 24 小时桑拿和睡眠室（不能预约，午夜前后常满），交通中心有胶囊旅馆。便利店和充电都开着；首班车 T2 05:08、T1 05:14。",
     "gapb_h": "打车",
@@ -444,7 +444,7 @@ TEXT["cn"] = {
     "q3": "AREX 直达末班几点？",
     "a3": "T1 22:48、T2 22:40，23:31 到首尔站。需另外购票（₩13,000）对号座，不能刷 T-money。",
     "q4": "凌晨 2 点到 3 点有巴士吗？",
-    "a4": "没有。空档前最后一班是 01:40 或 02:10，下一班 03:20–03:50。在航站楼等，或打车。",
+    "a4": "没有。T1 是 02:10 之后到 03:40 才有下一班，T2 是 01:50 之后到 03:20。在航站楼等，或打车。",
     "q5": "机场能用气候同行卡吗？",
     "a5": "不能。仁川 T1、T2 只能下车。机场段买单独车票，进市区再充值。",
 
@@ -485,11 +485,11 @@ TEXT["cn"] = {
 # ---------------------------------------------------------------- Spanish
 TEXT["es"] = {
     "title": "Llegada de noche a Incheon: último tren, bus y taxi (2026)",
-    "desc": "Último AREX 22:48 T1 / 22:40 T2; buses nocturnos N6701–N6703 hasta 01:45, corte hasta 03:20 y taxi por zona. Revisado el 2026-12-09.",
+    "desc": "Último AREX 22:48 T1 / 22:40 T2; buses nocturnos hasta las 02:10 en T1 y las 01:50 en T2, sin bus hasta las 03:40 / 03:20 y taxi por zona. Revisado el 2026-12-09.",
     "og": "Aeropuerto de Incheon de noche: último tren, bus nocturno y taxi (2026)",
     "kick": "Aeropuerto de Incheon después del último tren · horarios y tarifas 2026 · leídos en las webs de los operadores el 9 de diciembre de 2026",
     "h1": "Aeropuerto de Incheon después del último tren: bus nocturno, taxi o el tren de las 05:08",
-    "sub": "El AREX termina a las 22:48 y entre las 01:45 y las 03:20 no hay ningún bus nocturno. Elige terminal, hora de aterrizaje y zona de Seúl: la página calcula la última salida que aún puedes tomar, la tarifa y lo que queda cuando ya no hay nada.",
+    "sub": "El AREX termina a las 22:48 y entre las 02:10 y las 03:40 en T1 (01:50 a 03:20 en T2) no hay ningún bus nocturno. Elige terminal, hora de aterrizaje y zona de Seúl: la página calcula la última salida que aún puedes tomar, la tarifa y lo que queda cuando ya no hay nada.",
 
     "sum_h": "Tres líneas, si no lees nada más",
     "s1t": "Aterrizas antes de las 21:45",
@@ -497,7 +497,7 @@ TEXT["es"] = {
     "s2t": "Aterrizas entre 21:45 y 23:15",
     "s2b": "El Express ya se fue. El tren que para en todas llega a la estación de Seúl hasta las 23:38 (T1) y 23:32 (T2). Si vas más lento, el siguiente es el bus nocturno.",
     "s3t": "Aterrizas después de las 23:15",
-    "s3b": "No hay tren a la estación de Seúl. Los buses nocturnos salen hasta las 01:40–02:10 (₩17.000–18.000) y luego no hay nada hasta las 03:20–03:50. En ese hueco: taxi (₩75.000–95.000 fijo) o esperar en el aeropuerto al tren de las 05:08.",
+    "s3b": "No hay tren a la estación de Seúl. Los buses nocturnos salen hasta las 02:10 en T1 o las 01:50 en T2 (₩17.000–18.000) y luego no hay nada hasta las 03:40 (T1) o las 03:20 (T2). En ese hueco: taxi (₩75.000–95.000 fijo) o esperar en el aeropuerto al tren de las 05:08.",
 
     "calc_h": "¿Tu hora de aterrizaje llega a tiempo?",
     "calc_note": "Aterrizar no es poder subir: inmigración y maletas tardan 40–60 minutos una noche con vuelos acumulados.",
@@ -572,8 +572,8 @@ TEXT["es"] = {
     "myeongdong_h": "El N6001 ya no circula, y Myeongdong se quedó sin bus nocturno",
     "myeongdong_p": "El N6001, la ruta de la estación de Seúl, se fusionó con el N6002 el 1 de agosto de 2025 y ahora pasa por Hongdae y Gwanghwamun en lugar de Myeongdong. Para Myeongdong, toma el N6701 hasta Euljiro 1-ga (65 minutos) y camina unos 10, o un taxi. Quien todavía cite el N6001 habla de un bus que no circula desde ese verano.",
 
-    "gap_h": "Las horas vacías: sin buses entre las 02:00 y las 03:20",
-    "gap_p": "El último bus antes del hueco sale a las 01:40 (N6701, N6002) o a las 02:10 (N6000); el primero después, a las 03:20–03:50. En esa ventana el taxi es el único vehículo que sale del aeropuerto.",
+    "gap_h": "Las horas vacías: sin buses de 02:10 a 03:40 en T1 y de 01:50 a 03:20 en T2",
+    "gap_p": "El N6000 es el que cierra el hueco: en T1 sale a las 02:10 y el siguiente a las 03:40; en T2, a las 01:50 y a las 03:20. Las otras tres rutas terminan antes (01:40 o 01:45 en T1, 01:20 o 01:25 en T2). En esa ventana el taxi es el único vehículo que sale del aeropuerto.",
     "gapa_h": "Dormir en el aeropuerto",
     "gapa_p": "En T1, B1 lado este, hay sauna y salas de descanso 24 horas (sin reserva, se llenan hacia medianoche), y el Centro de Transporte tiene un hotel cápsula. Las tiendas 24 h y los enchufes siguen abiertos; el primer tren es a las 05:08 (T2) o 05:14 (T1).",
     "gapb_h": "Tomar el taxi",
@@ -603,7 +603,7 @@ TEXT["es"] = {
     "q3": "¿A qué hora es el último AREX Express?",
     "a3": "22:48 desde T1 y 22:40 desde T2, con llegada a la estación de Seúl a las 23:31. Billete aparte (₩13.000) con asiento asignado; la T-money no vale.",
     "q4": "¿Hay algún bus entre las 2 y las 3 de la madrugada?",
-    "a4": "No. El último antes del hueco sale a las 01:40 o 02:10 y el siguiente a las 03:20–03:50. Espera en la terminal o toma un taxi.",
+    "a4": "No. En T1 el último antes del hueco es 02:10 y el siguiente 03:40; en T2, 01:50 y 03:20. Espera en la terminal o toma un taxi.",
     "q5": "¿Puedo usar la Climate Card desde el aeropuerto?",
     "a5": "No. En T1 y T2 solo se baja con la Climate Card. Compra un billete suelto para el tramo del aeropuerto y recarga la tarjeta ya en Seúl.",
 

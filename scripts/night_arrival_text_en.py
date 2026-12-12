@@ -10,11 +10,11 @@ TEXT = {}
 
 TEXT["en"] = {
     "title": "Incheon Airport after the last train: night bus or taxi 2026",
-    "desc": "Last AREX 22:48 T1 / 22:40 T2, then night buses N6701–N6703 until 01:45, a gap to 03:20 and taxi fares by area. Checked 2026-12-09.",
+    "desc": "Last AREX 22:48 T1 / 22:40 T2, then night buses to 02:10 (T1) or 01:50 (T2), no bus until 03:40 / 03:20, and taxi fares by area. Checked 2026-12-09.",
     "og": "Incheon Airport late at night: last train, night bus, taxi (2026)",
     "kick": "Incheon Airport after the last train · 2026 times and fares · read from the operators on 9 December 2026",
     "h1": "Incheon Airport after the last train: night bus, taxi or the 05:08 train",
-    "sub": "The AREX stops at 22:48, and between about 01:45 and 03:20 there is no night bus at all. Pick your terminal, landing time and area in Seoul — this page shows the last departure you can still catch, the fare, and what is left once they are gone.",
+    "sub": "The AREX stops at 22:48, and between 02:10 and 03:40 at T1 (01:50 to 03:20 at T2) there is no night bus at all. Pick your terminal, landing time and area in Seoul — this page shows the last departure you can still catch, the fare, and what is left once they are gone.",
 
     "sum_h": "Three lines, if you read nothing else",
     "s1t": "Landed by 21:45",
@@ -22,7 +22,7 @@ TEXT["en"] = {
     "s2t": "Landed 21:45 – 23:15",
     "s2b": "The Express is gone. The all-stop train to Seoul Station runs to 23:38 (T1) and 23:32 (T2). If you are slower than that, the night bus is next.",
     "s3t": "Landed after 23:15",
-    "s3b": "No train to Seoul Station. Night buses leave until 01:40–02:10 (₩17,000–18,000), then nothing until 03:20–03:50. In that gap: taxi (₩75,000–95,000 fixed) or wait at the airport for the 05:08 train.",
+    "s3b": "No train to Seoul Station. Night buses leave until 02:10 from T1 or 01:50 from T2 (₩17,000–18,000), then nothing until 03:40 (T1) or 03:20 (T2). In that gap: taxi (₩75,000–95,000 fixed) or wait at the airport for the 05:08 train.",
 
     "calc_h": "Will your landing time make it?",
     "calc_note": "Landing time is not the time you can board: immigration and baggage take 40–60 minutes on a busy evening.",
@@ -97,8 +97,8 @@ TEXT["en"] = {
     "myeongdong_h": "N6001 no longer runs — and Myeongdong lost its night bus",
     "myeongdong_p": "N6001, the Seoul Station route, was merged into N6002 on 1 August 2025 and now passes Hongdae and Gwanghwamun instead of Myeongdong. For Myeongdong, take N6701 to Euljiro 1-ga (65 minutes) and walk about 10 minutes, or take a taxi. Anyone still quoting N6001 is quoting a bus that has not run since that summer.",
 
-    "gap_h": "The empty hours: no bus between about 02:00 and 03:20",
-    "gap_p": "The last night bus before the gap leaves at 01:40 (N6701, N6002) or 02:10 (N6000); the first one after it leaves at 03:20–03:50. That is the window where the taxi is the only vehicle leaving the airport.",
+    "gap_h": "The empty hours: no bus 02:10–03:40 at T1, 01:50–03:20 at T2",
+    "gap_p": "At T1 the last bus before the gap is N6000 at 02:10 and the first one after it is N6000 at 03:40; at T2 the same route closes the gap, 01:50 to 03:20. Every other route stops earlier — 01:40 or 01:45 at T1, 01:20 or 01:25 at T2. That is the window where the taxi is the only vehicle leaving the airport.",
     "gapa_h": "Sleep at the airport",
     "gapa_p": "T1 B1 east has a 24-hour sauna and sleeping rooms (no reservations, full around midnight), and the Transportation Center has a capsule hotel. Convenience stores and charging points stay open; the first train is 05:08 (T2) or 05:14 (T1).",
     "gapb_h": "Take the taxi",
@@ -128,7 +128,7 @@ TEXT["en"] = {
     "q3": "What time is the last AREX Express?",
     "a3": "22:48 from Terminal 1 and 22:40 from Terminal 2, arriving Seoul Station at 23:31. It is a separate ticket (₩13,000) with an assigned seat; T-money does not work on it.",
     "q4": "Is there any bus between 2 and 3 in the morning?",
-    "a4": "No. The last bus before the gap leaves at 01:40 or 02:10 and the next one at 03:20–03:50. Wait in the terminal or take a taxi.",
+    "a4": "No. At T1 the last bus before the gap is 02:10 and the next is 03:40; at T2 it is 01:50 and 03:20. Wait in the terminal or take a taxi.",
     "q5": "Can I use the Climate Card from the airport?",
     "a5": "No. Incheon T1 and T2 are drop-off only for the Climate Card. Buy a single ticket for the airport leg and top up the card once you are in Seoul.",
 

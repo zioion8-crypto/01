@@ -258,8 +258,10 @@ def build():
     w("")
     w("## How to read this file")
     w("")
-    w("- Every line is one URL: `[title](url)` — what the page answers, then the date the")
-    w("  site's sitemap gives as its last change (<lastmod>). %d URLs in total." % len(rows))
+    w("- Every line is one URL: `[title](url)` — what the page answers, then `(updated")
+    w("  YYYY-MM-DD)`, the date the site's sitemap gives as its last change (<lastmod>). That is")
+    w("  a change date, not a verification date: the day the facts were checked is stated inside")
+    w("  each page and in the \"Last verified\" line above. %d URLs in total." % len(rows))
     w("- Language: the English page is listed for the main domain; the same path under")
     w("  /ja/, /tw/ or /es/ is the same facts in Japanese, Traditional Chinese or Spanish,")
     w("  and the same path on https://cn.koreatravelbible.com/ is the Simplified Chinese")
@@ -307,7 +309,7 @@ def build():
             if desc:
                 line += " — %s" % desc
             if date:
-                line += " (checked %s)" % date
+                line += " (updated %s)" % date
             w(line)
         w("")
     w("## Not in this file")
