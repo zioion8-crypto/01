@@ -14,8 +14,29 @@
   border:1px solid var(--ktb-border,#ede4d6);border-radius:999px;background:#fff;color:var(--ktb-text,#201a17);
   font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
 .ktb-sitchips a:active{background:var(--ktb-action-soft,#fff1e8);border-color:#f6ddc9;color:var(--ktb-action-ink,#b23a1f)}
+/* 2026-12-12 #101076 — the saved chip is a button, not a link: it filters this feed
+   instead of leaving the page, so it is the first chip and it carries the count. */
+.ktb-sitchips button{flex:0 0 auto;display:inline-flex;align-items:center;height:36px;padding:0 14px;
+  border:1px solid var(--ktb-border,#ede4d6);border-radius:999px;background:#fff;color:var(--ktb-text,#201a17);
+  font:inherit;font-size:14px;font-weight:700;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ktb-sitchips button:active{background:var(--ktb-action-soft,#fff1e8);border-color:#f6ddc9;color:var(--ktb-action-ink,#b23a1f)}
+.ktb-sitchips .ktb-savechip .kb-n{font-variant-numeric:tabular-nums}
+/* saved 1+ : the pill goes coral-edged on a 8% coral wash, the way a kept list should look */
+.ktb-sitchips .ktb-savechip.has{border-color:rgba(240,100,60,.55);background:rgba(240,100,60,.08);color:var(--ktb-action-ink,#b23a1f)}
+/* filtering : the chip is pressed — solid coral, the same ink as the save heart */
+.ktb-sitchips .ktb-savechip.on{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+.ktb-savechip:focus-visible{outline:2px solid var(--ktb-action,#f0643c);outline-offset:2px}
+/* one-line answer when there is nothing to filter yet */
+.ktb-toast{position:fixed;left:50%;bottom:92px;z-index:80;max-width:calc(100% - 40px);padding:11px 16px;
+  border-radius:14px;background:rgba(32,26,23,.93);color:#fff;font-size:13.5px;font-weight:700;line-height:1.45;
+  text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.22);opacity:0;transform:translate(-50%,10px);
+  transition:opacity .18s ease,transform .18s ease;pointer-events:none}
+.ktb-toast.show{opacity:1;transform:translate(-50%,0)}
 @media(prefers-color-scheme:dark){
-  .ktb-searchbar,.ktb-sitchips a{background:#1c1915;border-color:#3a332a;color:#efe6d9}
+  .ktb-searchbar,.ktb-sitchips a,.ktb-sitchips button{background:#1c1915;border-color:#3a332a;color:#efe6d9}
   .ktb-searchbar input[type="search"]{color:#efe6d9}
   .ktb-searchbar button{background:#ff8a66;color:#1c1915}
+  .ktb-sitchips .ktb-savechip.has{background:rgba(255,138,102,.14);border-color:rgba(255,138,102,.6);color:#ffb39b}
+  .ktb-sitchips .ktb-savechip.on{background:#ff8a66;border-color:#ff8a66;color:#1c1915}
+  .ktb-toast{background:rgba(255,247,240,.95);color:#1c1915}
 }

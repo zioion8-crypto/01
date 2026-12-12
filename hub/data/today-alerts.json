@@ -236,6 +236,15 @@
     }
   ],
   "weather": {
+    "cities": {
+      "Seoul": {"date": "2026-12-12", "condition": "Partly Cloudy", "icon": "⛅", "high": 6, "low": -1, "rain": 0,
+        "word": {"en": "partly cloudy", "ja": "晴れ時々くもり", "tw": "多雲時晴", "cn": "多云间晴", "es": "parcialmente nublado"}},
+      "Busan": {"date": "2026-12-12", "condition": "Mostly Clear", "icon": "🌤️", "high": 11, "low": 3, "rain": 0,
+        "word": {"en": "mostly clear", "ja": "おおむね晴れ", "tw": "大致晴朗", "cn": "大致晴朗", "es": "mayormente despejado"}},
+      "Jeju": {"date": "2026-12-12", "condition": "Partly Cloudy", "icon": "⛅", "high": 10, "low": 8, "rain": 0,
+        "word": {"en": "partly cloudy", "ja": "晴れ時々くもり", "tw": "多雲時晴", "cn": "多云间晴", "es": "parcialmente nublado"}}
+    },
+    "citiesSource": "weather CLI 'Seoul/Busan/Jeju, South Korea' — Apple Weather, fetched 2026-12-12T18:27+09:00",
     "for": "2026-12-12",
     "fetched": "2026-12-12T06:12+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",

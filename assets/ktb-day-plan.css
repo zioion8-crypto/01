@@ -1,0 +1,99 @@
+/* KTB · 내 찜으로 N일 동선 (#101076 · #101084 · #101104 · #101109 · #101157 · #101175 · #101191)
+   /tools/day-route/ 전용. 이 페이지의 초록(--brand #3f6b55)·크림(#fcfaf7)·코랄(#a9512c)
+   위에 얹고, 390×844 실측을 기준으로 잡았다. */
+
+#ktbDayPlan{margin:0 0 18px;scroll-margin-top:12px}
+.kdp-head{background:linear-gradient(170deg,#f4faf6 0%,#eef6f0 100%);border:1px solid #cfe0d6;border-radius:16px;padding:14px 14px 12px}
+.kdp-k{display:block;font-size:10.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#3f6b55}
+.kdp-head h2{margin:5px 0 5px;font-size:19px;line-height:1.28;letter-spacing:-.01em;display:block}
+.kdp-head p{margin:0;font-size:12.8px;line-height:1.5;color:#5c6b60}
+.kdp-meta{display:flex;align-items:center;gap:8px;margin:11px 0 0;flex-wrap:wrap}
+.kdp-savedn{font-size:12px;font-weight:800;color:#b23a1f;background:#fff1e8;border:1px solid #f6ddc9;border-radius:999px;padding:6px 10px;line-height:1}
+.kdp-tabs{display:flex;gap:4px;margin-left:auto;background:#fff;border:1px solid #dbe7de;border-radius:999px;padding:3px}
+.kdp-tab{border:0;background:transparent;border-radius:999px;min-width:52px;height:34px;padding:0 10px;font:800 12.5px/1 inherit;color:#5c6b60;cursor:pointer}
+.kdp-tab[aria-pressed="true"]{background:#3f6b55;color:#fff}
+
+/* ---- optional inputs: every field can stay empty (#101191) ---- */
+.kdp-form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin:10px 0 0}
+.kdp-f{margin:0 0 10px}
+.kdp-f>label{display:block;font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#7a6f60;margin:0 0 5px;text-transform:uppercase}
+.kdp-row{display:grid;grid-template-columns:1.15fr .9fr .8fr;gap:6px}
+.kdp-form select,.kdp-form input{width:100%;min-width:0;min-height:44px;padding:8px 10px;border:1px solid #e2d6c4;border-radius:10px;background:#fffdfa;
+  font:600 14px/1.2 inherit;color:var(--ink);-webkit-appearance:none;appearance:none}
+.kdp-form select{background-image:linear-gradient(45deg,transparent 50%,#8a7f70 50%),linear-gradient(135deg,#8a7f70 50%,transparent 50%);
+  background-position:calc(100% - 16px) 19px,calc(100% - 11px) 19px;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:26px}
+.kdp-form input[type="time"]{font-variant-numeric:tabular-nums}
+.kdp-go{display:block;width:100%;min-height:50px;border:0;border-radius:12px;background:#3f6b55;color:#fff;font:800 15px/1 inherit;cursor:pointer;
+  box-shadow:0 2px 10px rgba(63,107,85,.2)}
+.kdp-go:active{background:#35604b}
+
+/* ---- a day ---- */
+.kdp-out{margin:12px 0 0}
+.kdp-day{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 12px 8px;margin:0 0 10px}
+.kdp-day.locked{background:linear-gradient(175deg,#fffdf8 0%,#fdf7ee 100%);border-color:#efe1cd}
+.kdp-dh{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding:0 0 9px;border-bottom:1px solid #f3ede3}
+.kdp-dn{font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#a9512c}
+.kdp-dh b{font-size:15px;line-height:1.3;letter-spacing:-.01em}
+.kdp-dc{margin-left:auto;font-size:11.5px;font-weight:700;color:#7a6f60;white-space:nowrap}
+.kdp-tl{list-style:none;margin:0;padding:0}
+.kdp-step{position:relative;display:grid;grid-template-columns:42px 24px 1fr;gap:8px;padding:9px 0;border-bottom:1px solid #f7f2ea}
+.kdp-step:last-child{border-bottom:0}
+.kdp-t{font:700 12px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#3f6b55;padding-top:1px}
+.kdp-ic{font-size:15px;line-height:1.35;text-align:center}
+.kdp-b{min-width:0}
+.kdp-b b{display:block;font-size:14px;line-height:1.35;font-weight:750;overflow-wrap:anywhere}
+.kdp-b small{display:block;margin-top:2px;font-size:11.8px;line-height:1.45;color:#7a6f60;overflow-wrap:anywhere}
+.kdp-fl{display:inline-block;padding:1px 6px;border-radius:5px;background:#eef6f0;border:1px solid #cfe0d6;color:#2f5744;font:800 12px/1.5 ui-monospace,Menlo,monospace}
+.kdp-free{color:#2e6b4f;font-weight:800}
+.kdp-map{display:inline-block;margin:4px 0 0;font-size:11.5px;font-weight:800;color:#3f6b55;text-decoration:none;border-bottom:1px solid #cfe0d6}
+/* partner buttons inside a step — the price is the same, the tap is one */
+.kdp-aff{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.kdp-aff a{display:inline-flex;align-items:center;min-height:32px;padding:6px 9px;border-radius:999px;border:1px solid #e2d6c4;
+  background:#fffdfa;font:700 11.2px/1.15 inherit;color:#3f6b55;text-decoration:none;white-space:nowrap}
+.kdp-aff a:active{background:#f6efe4}
+
+/* ---- the pass boundary ---- */
+.kdp-lockh{margin:10px 0 3px;font-size:13.5px;font-weight:800;color:#a9512c;line-height:1.35}
+.kdp-lockp{margin:0 0 10px;font-size:12.5px;line-height:1.5;color:#7a6f60}
+.kdp-cta{display:flex;align-items:center;justify-content:center;min-height:48px;padding:12px 14px;border-radius:12px;background:#f0643c;color:#fff;
+  font:800 14px/1.3 inherit;text-decoration:none;text-align:center;box-shadow:0 3px 12px rgba(240,100,60,.26)}
+.kdp-cta.ghost{background:#fff;color:#3f6b55;border:1px solid #cfe0d6;box-shadow:none;margin-top:8px;min-height:44px;font-size:13px}
+.kdp-cta:active{transform:scale(.995)}
+.kdp-note{margin:10px 0 0;padding:11px 12px;border-radius:12px;background:#fdf7ee;border:1px dashed #ecd9c0;font-size:12.3px;line-height:1.5;color:#7a5a3a}
+.kdp-empty{margin:4px 0 6px;font-size:15px;font-weight:800}
+.kdp-hint{margin:0 0 10px;font-size:12.7px;line-height:1.5;color:#7a6f60}
+.kdp-miss{background:#fffdf8;border:1px solid #efe1cd;border-radius:12px;padding:11px 12px;margin:10px 0 0}
+.kdp-miss b{display:block;font-size:13.5px;line-height:1.35}
+.kdp-miss p{margin:3px 0 0;font-size:12.2px;line-height:1.45;color:#7a6f60}
+.kdp-affnote{margin:10px 0 0;font-size:11px;line-height:1.5;color:#8a7f70}
+
+@media (max-width:359px){
+  .kdp-step{grid-template-columns:38px 20px 1fr;gap:6px}
+  .kdp-row{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .kdp-row input[type="text"]{grid-column:1/-1}
+}
+
+/* ---- #101356 · day trips: the text field is the default, four chips are the shortcut ---- */
+.kdp-exc{display:grid;gap:8px}
+.kdp-excrow{display:grid;grid-template-columns:56px 1fr;gap:6px 8px;align-items:center;
+  padding:8px;border:1px solid #efe6d8;border-radius:11px;background:#fffdf8}
+.kdp-exd{font-size:11.5px;font-weight:800;color:#7a6f60;letter-spacing:.02em;white-space:nowrap}
+.kdp-exin{grid-column:2;width:100%;min-width:0;min-height:40px;padding:7px 10px;border:1px solid #e2d6c4;border-radius:9px;background:#fff;
+  font:600 13.5px/1.2 inherit;color:var(--ink)}
+.kdp-exchips{grid-column:1/-1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:1px 0}
+.kdp-exchips::-webkit-scrollbar{display:none}
+.kdp-exchip{flex:0 0 auto;min-height:32px;padding:6px 10px;border-radius:999px;border:1px solid #e2d6c4;background:#fff;
+  font:700 12px/1.2 inherit;color:#5c5348;cursor:pointer;white-space:nowrap}
+.kdp-exchip[aria-pressed="true"]{background:#3f6b55;border-color:#3f6b55;color:#fff}
+.kdp-exhint{margin:7px 0 0;font-size:11.3px;line-height:1.45;color:#8a7f70}
+.kdp-day--exc{border-color:#cfe0d6;background:linear-gradient(175deg,#f7fbf8 0%,#ffffff 60%)}
+
+/* ---- #101393 · #101413 · the weather line and what to wear ---- */
+.kdp-wx{background:linear-gradient(170deg,#f2f8fb 0%,#eef6f4 100%);border:1px solid #d7e6ec;border-radius:13px;padding:10px 12px;margin:0 0 10px}
+.kdp-wxl{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-size:12.5px;line-height:1.4;color:#31565f}
+.kdp-wxc{white-space:nowrap;font-weight:700}
+.kdp-wxc b{font-weight:800}
+.kdp-wxa{margin-left:auto;font-size:10.5px;color:#6f8b93;text-decoration:none;border-bottom:1px dotted #a8c3ca}
+.kdp-wxo{margin:5px 0 0;font-size:12.3px;line-height:1.45;color:#2f5744;font-weight:650}
+.kdp-wxp{margin:3px 0 0;font-size:12px;line-height:1.45;color:#22456a}
+.kdp-wxw{display:inline-block}

@@ -49,6 +49,27 @@
 .ktb-fcard-lock{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px;background:rgba(43,35,32,.10);filter:grayscale(1);opacity:.55}
 .ktb-feed-more{display:block;margin:14px auto 4px;width:fit-content;padding:11px 22px;border-radius:999px;background:var(--ktb-action,#f0643c);color:#fff;font-weight:800;font-size:14px;text-decoration:none}
 
+/* ---------- 2b · the saved view and the way out of it (#101076·#101084) ----------
+   The chip hides every card the reader has not kept. The locked teasers go too: they
+   have no data-no, so "saved only" would otherwise keep four pass adverts. */
+.ktb-feed--saved .ktb-fcard:not([data-saved="1"]){display:none}
+.ktb-feed--saved .ktb-fcard--locked{display:none}
+.ktb-feed-emptynote{grid-column:1/-1;margin:2px 0 0;padding:16px 14px;border:1px dashed var(--ktb-border,#ede4d6);border-radius:14px;
+  background:#fffdf8;font-size:13px;line-height:1.5;color:var(--ktb-text-sub,#6b6259);text-align:center}
+/* the two exits from the saved view: the map (all 109) and the route builder */
+.ktb-savedbar{display:flex;flex-direction:column;gap:8px;margin:12px 0 2px}
+.ktb-savedbar[hidden]{display:none}
+.ktb-savedbar a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;
+  border-radius:999px;font-size:13.5px;font-weight:800;line-height:1.35;text-align:center;text-decoration:none}
+.ktb-savedbar .kbs{border:1px solid var(--ktb-border,#ede4d6);background:#fff;color:var(--ktb-text,#201a17)}
+.ktb-savedbar .kbp{background:var(--ktb-action,#f0643c);color:#fff;box-shadow:0 4px 14px rgba(240,100,60,.28)}
+.ktb-savedbar .kbp:active,.ktb-savedbar .kbs:active{transform:scale(.99)}
+@media(prefers-color-scheme:dark){
+  .ktb-savedbar .kbs{background:#1c1915;border-color:#3a332a;color:#efe6d9}
+  .ktb-savedbar .kbp{background:#ff8a66;color:#1c1915}
+  .ktb-feed-emptynote{background:#1c1915;border-color:#3a332a;color:#c9bdad}
+}
+
 /* ---------- 3 · save: an inline SVG heart, the same on every OS ----------
    2026-12-12 #100714: the emoji was drawn as a different mark on Android (a red tag)
    than on iOS (a bookmark). The card now carries one heart path: a line heart in the

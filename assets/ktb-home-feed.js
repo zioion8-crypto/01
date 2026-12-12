@@ -31,7 +31,88 @@ feed.querySelectorAll('.ktb-fsave').forEach(function(btn){
   if(!btn.querySelector('.ktb-fsave-g')){var g=document.createElement('span');g.className='ktb-fsave-g';g.setAttribute('aria-hidden','true');g.innerHTML=HEART;btn.textContent='';btn.appendChild(g)}
 });
 var favs=get(FAV,[]);if(!Array.isArray(favs))favs=[];
+favs=favs.map(Number).filter(function(n){return !isNaN(n)});
 feed.querySelectorAll('.ktb-fsave').forEach(function(btn){var no=Number(btn.getAttribute('data-no'));
  function paint(){btn.setAttribute('aria-pressed',favs.indexOf(no)>-1?'true':'false')}
- paint();btn.addEventListener('click',function(){var i=favs.indexOf(no);if(i>-1)favs.splice(i,1);else favs.push(no);set(FAV,favs);paint()})});
+ paint();btn.addEventListener('click',function(){var i=favs.indexOf(no);if(i>-1)favs.splice(i,1);else favs.push(no);set(FAV,favs);paint();savedPaint()})});
+
+/* ---------------------------------------------------------------- saved chip
+   2026-12-12 회장님 지시 (#101076·#101084) — 검색창 아래 상황 칩의 첫 자리에
+   "❤️ Saved (N)"을 두고, 누르면 이 피드를 찜한 카드만 남긴다(다시 누르면 전체).
+   N은 카드의 하트를 누르거나 해제할 때 그 자리에서 다시 읽는다. 저장은
+   ktbhub.favs.v1 하나뿐이라 /hub/nearby/ 의 Saved 필터와 늘 같은 수를 센다. */
+var chip=document.getElementById('ktbSavedChip');
+var bar=document.getElementById('ktbSavedBar');
+var numEl=chip?chip.querySelector('.kb-n'):null;
+var moreLink=bar?bar.querySelector('[data-saved-more]'):null;
+var planLink=bar?bar.querySelector('[data-saved-plan]'):null;
+var only=false;
+
+function feedNos(){
+  var m={},list=grid?grid.querySelectorAll('.ktb-fcard'):[];
+  for(var i=0;i<list.length;i++){
+    var b=list[i].querySelector('.ktb-fsave[data-no]');
+    if(b)m[Number(b.getAttribute('data-no'))]=list[i];
+  }
+  return m;
+}
+function savedPaint(){
+  if(!chip)return;
+  favs=get(FAV,[]);if(!Array.isArray(favs))favs=[];
+  favs=favs.map(Number).filter(function(n){return !isNaN(n)});
+  var n=favs.length;
+  if(numEl)numEl.textContent=String(n);
+  chip.setAttribute('aria-pressed',only?'true':'false');
+  chip.classList.toggle('has',n>0);
+  chip.classList.toggle('on',only);
+  var map=feedNos(),inFeed=0;
+  for(var i=0;i<favs.length;i++)if(map[favs[i]])inFeed++;
+  grid.querySelectorAll('.ktb-fcard').forEach(function(card){
+    var b=card.querySelector('.ktb-fsave[data-no]');
+    var on=!!(b&&favs.indexOf(Number(b.getAttribute('data-no')))>-1);
+    if(on)card.setAttribute('data-saved','1');else card.removeAttribute('data-saved');
+  });
+  if(bar){
+    bar.hidden=!only;
+    if(moreLink){
+      moreLink.textContent=(moreLink.getAttribute('data-tpl')||'').replace('{n}',String(n));
+      moreLink.href='/hub/nearby/?saved=1';
+    }
+    if(planLink){
+      var d=n<=3?1:(n<=8?3:7);
+      planLink.textContent=(planLink.getAttribute('data-tpl')||'').replace('{n}',String(d));
+      planLink.href='/tools/day-route/?mode=saved&days='+d;
+    }
+  }
+  feed.classList.toggle('ktb-feed--saved',only);
+  var empty=grid.querySelector('.ktb-feed-emptynote');
+  if(only&&inFeed===0){
+    if(!empty&&grid){
+      empty=document.createElement('p');
+      empty.className='ktb-feed-emptynote';
+      empty.innerHTML=chip.getAttribute('data-none')||'';
+      grid.appendChild(empty);
+    }
+  }else if(empty){empty.parentNode.removeChild(empty)}
+  return n;
+}
+var toastEl=null,toastT=0;
+function toast(msg){
+  if(!msg)return;
+  if(!toastEl){toastEl=document.createElement('div');toastEl.className='ktb-toast';toastEl.setAttribute('role','status');toastEl.setAttribute('aria-live','polite');document.body.appendChild(toastEl)}
+  toastEl.textContent=msg;toastEl.classList.add('show');
+  clearTimeout(toastT);toastT=setTimeout(function(){toastEl.classList.remove('show')},2600);
+}
+if(chip){
+  chip.addEventListener('click',function(){
+    var n=savedPaint();
+    if(!n){only=false;feed.classList.remove('ktb-feed--saved');toast(chip.getAttribute('data-empty'));return}
+    only=!only;savedPaint();
+    if(only&&feed.scrollIntoView)feed.scrollIntoView({block:'start',behavior:'smooth'});
+  });
+  /* 옆 탭이나 /hub/nearby/ 에서 저장하고 돌아온 경우 */
+  window.addEventListener('storage',function(e){if(e.key===FAV)savedPaint()});
+  window.addEventListener('pageshow',function(){savedPaint()});
+  savedPaint();
+}
 })();
