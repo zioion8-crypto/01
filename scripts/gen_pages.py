@@ -258,20 +258,28 @@ LEAD = {
 STR = {
     "en": {"map": "Map", "checked": "Checked", "cta": "See what's near you now — free",
            "cta2": "Open the free nearby map", "pack": "Hours, prices & tips for all 109 places: the pass",
-           "more": "More areas in {c}", "notice": "Notice", "label": "verified places"},
+           "more": "More areas in {c}", "notice": "Notice", "label": "verified places",
+           "trial": "Try the pass free for 24 hours — no card, no sign-up"},
     "ja": {"map": "地図", "checked": "確認日", "cta": "今いる場所の近くを無料でチェック",
            "cta2": "無料の近くマップを開く", "pack": "109か所の営業時間・料金・コツはパスで",
-           "more": "{c}の他のエリア", "notice": "お知らせ", "label": "確認済みスポット"},
+           "more": "{c}の他のエリア", "notice": "お知らせ", "label": "確認済みスポット",
+           "trial": "パスを24時間無料で試す（カード登録なし）"},
     "tw": {"map": "地圖", "checked": "查證日", "cta": "免費查看你附近的地點",
            "cta2": "開啟免費附近地圖", "pack": "109處的營業時間、價格與小撇步：通行證",
-           "more": "{c}其他區域", "notice": "公告", "label": "已查證景點"},
+           "more": "{c}其他區域", "notice": "公告", "label": "已查證景點",
+           "trial": "通行證24小時免費試用（免信用卡、免註冊）"},
     "cn": {"map": "Naver地图", "checked": "核实日", "cta": "免费查看你附近的地点",
            "cta2": "打开免费附近地图", "pack": "109个地点的营业时间、价格与攻略：通行证",
-           "more": "{c}其他区域", "notice": "通知", "label": "已核实地点"},
+           "more": "{c}其他区域", "notice": "通知", "label": "已核实地点",
+           "trial": "通行证24小时免费试用（免信用卡、免注册）"},
     "es": {"map": "Mapa", "checked": "Comprobado", "cta": "Mira qué hay cerca de ti, gratis",
            "cta2": "Abrir el mapa cercano gratis", "pack": "Horarios, precios y consejos de los 109 lugares: el pase",
-           "more": "Más zonas de {c}", "notice": "Aviso", "label": "lugares verificados"},
+           "more": "Más zonas de {c}", "notice": "Aviso", "label": "lugares verificados",
+           "trial": "Prueba el pase gratis 24 horas, sin tarjeta ni registro"},
 }
+TRIAL = {"en": HOME["en"] + "#ktb-pass-trial", "ja": HOME["ja"] + "#ktb-pass-trial",
+         "tw": HOME["tw"] + "#ktb-pass-trial", "cn": HOME["cn"] + "#ktb-pass-trial",
+         "es": HOME["es"] + "#ktb-pass-trial"}
 # ---------------------------------------------------------------------------
 # Depth on the list pages (2026-12-11, GSC 'crawled - not indexed' 182)
 #
@@ -517,6 +525,10 @@ CSS_BASE = ('body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft Y
             '.qa dl{margin:0}.qa dt{font-weight:600;font-size:.95rem;margin:10px 0 2px}'
             '.qa dd{margin:0;font-size:.95rem;color:#3a322d}'
             '.near-body{margin:14px 0}.near-body p{margin:0 0 8px}'
+            '.trial{display:block;border:1px dashed #c9b9a3;background:#fffdf8;color:#3f6b55;'
+            'padding:10px 12px;border-radius:10px;text-align:center;text-decoration:none;'
+            'margin:0 0 4px;font-size:.92rem;font-weight:600}'
+            '.trial b{color:#a9512c}'
             '.idx{margin:16px 0}.idx h2{font-size:1.1rem;margin:22px 0 6px}'
             '.idx ul{margin:0;padding:0}.idx li{padding:9px 0}.idx .n{font-size:.9rem}')
 
@@ -598,7 +610,7 @@ CCOPY = {
         h1="{place} is closed on {days} — {n} places open that day",
         title="{place} closed {days}: {n} open places nearby",
         title_short="{place} closed {days} · {n} nearby",
-        desc="{place} shuts every {day}. {n} places nearby stay open that day, checked on {d}: name, address, map. Hours and prices open with the paid pass.",
+        desc="{place} shuts every {day}. {n} places nearby stay open that day, checked on {d}: name, address, map. Hours and prices: the paid pass.",
         lead="{place} is shut every {day}. These {n} places within {km} stay open, each checked against its operator's public listing on {d}. Tap Map to open the pin.",
         rule="Palace rule: when a public holiday lands on a {day}, the palace opens that day and the next non-holiday becomes its closing day.",
         hol="{date} ({hname}) falls on a {day}, so {place} opens that day and closes on {next} instead.",
@@ -1146,6 +1158,7 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
 %s
 <h2 class="sec">%s</h2><ul class="srcs">%s</ul>
 <a class="cta" href="%s">%s</a>
+<a class="trial" href="%s">%s</a>
 <p class="pack"><a href="%s">%s</a></p></body></html>""" % (
         HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, css,
         E(HOME[lang]), E(BRAND[lang]), E(HUB[lang]), E(STR_EXTRA[lang]["near"]),
@@ -1155,7 +1168,7 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
         ('<h2 class="sec">%s</h2><ul>%s</ul>' % (E(c["closed_h"].format(**fill)), closed_html)) if k else "",
         E(c["faqh"]), faq_html, sib,
         E(c["sources_h"]), srcs_html,
-        E(HUB[lang]), E(STR[lang]["cta2"]), E(PACK[lang]), E(STR[lang]["pack"]))
+        E(HUB[lang]), E(STR[lang]["cta2"]), E(TRIAL[lang]), E(STR[lang]["trial"]), E(PACK[lang]), E(STR[lang]["pack"]))
 
 
 def hol_name(lang, q):
@@ -1454,6 +1467,7 @@ def closure_page(lang, path, p, alts, data, all_closure):
 <h2 class="sec">%s</h2><div class="faq">%s</div>
 %s
 <a class="cta" href="%s">%s</a>
+<a class="trial" href="%s">%s</a>
 <p class="pack"><a href="%s">%s</a></p></body></html>""" % (
         HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, css,
         E(HOME[lang]), E(BRAND[lang]), E(HUB[lang]), E(x["near"]),
@@ -1463,7 +1477,7 @@ def closure_page(lang, path, p, alts, data, all_closure):
         E(c["about"]), E(place.get(ADDRKEY[lang]) or place["addr"]),
         E(place[MAPKEY[lang]]), E(t["map"]), E(t["checked"]), E(place.get("verified") or d),
         E(c["faqh"]), faq_html, sib,
-        E(HUB[lang]), E(t["cta2"]), E(PACK[lang]), E(t["pack"]))
+        E(HUB[lang]), E(t["cta2"]), E(TRIAL[lang]), E(t["trial"]), E(PACK[lang]), E(t["pack"]))
 
 
 def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=None):
@@ -1632,12 +1646,13 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
 %s
 %s
 <a class="cta" href="%s">%s</a>
+<a class="trial" href="%s">%s</a>
 <p class="pack"><a href="%s">%s</a></p></body></html>""" % (
         HREFLANG[lang], E(title), E(desc), url, alts, og, ld, CSS_BASE,
         E(HOME[lang]), E(BRAND[lang]), E(BASE[lang] + "/near/"), E(ac["idx"]),
         E(head), E(lead), brief_html,
         E(HUB[lang]), E(t["cta"]), "".join(items), walk_html, qa_html, sib,
-        E(HUB[lang]), E(t["cta2"]), E(PACK[lang]), E(t["pack"]))
+        E(HUB[lang]), E(t["cta2"]), E(TRIAL[lang]), E(t["trial"]), E(PACK[lang]), E(t["pack"]))
 
 
 # The tools index is one English page; the query-string per-language view is
