@@ -66,7 +66,8 @@
     "file": "/hub/data/day1-course.json",
     "note": "Open in full on /hub/nearby/ and its four language entries: address, hours, price, tip and both map links, no pack."
    }
-  }
+  },
+  "richPreview": "The seven free day-1 places also carry the full checked pack (hours, prices, payment, tips) in this file; the paid 102 keep name/area/address/map link only."
  },
  "cats": {
   "food": "Eat & Drink (Local Tables)",
@@ -191,7 +192,7 @@
    "zh": "明洞餃子 本店（米其林必比登）",
    "ja": "明洞餃子（ミョンドンギョジャ）本店",
    "kr": "명동교자 본점 (미쉐린 빕구르망)",
-   "addr": "129 Toegye-ro, Jung District, Seoul, South Korea",
+   "addr": "129 Toegye-ro, Jung District, Seoul",
    "lat": 37.561015,
    "lng": 126.986083,
    "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
@@ -200,7 +201,163 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 中区 退溪路 129",
-   "addrZh": "首爾 中區 退溪路 129"
+   "addrZh": "首爾 中區 退溪路 129",
+   "hours": "10:30–21:00 (매일)",
+   "closed": "설날·추석 당일만 휴무",
+   "break": "브레이크타임 없음 · 라스트오더 20:30(착석 기준)",
+   "sourceUrl": "http://www.mdkj.co.kr/restaurant/head.php",
+   "sourceUrls": [
+    "http://www.mdkj.co.kr/restaurant/head.php",
+    "https://m.place.naver.com/restaurant/11592650/home",
+    "https://korean.visitseoul.net/citycenter/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90/KOP008570",
+    "https://m.blog.naver.com/12yoo21/223546335822",
+    "https://darikorea.app/ko/seoul/foreign-cards"
+   ],
+   "subway": "4호선 명동역 8번 출구에서 31m(도보 1분), 출구 정면",
+   "priceRange": "₩12,000~13,000 (1인 1메뉴)",
+   "payment": {
+    "overseasCard": "ok",
+    "cash": "ok",
+    "tmoney": "no",
+    "wowpass": "ok",
+    "applePay": "unknown",
+    "other": "1층 키오스크 선결제(카드) · 현금은 매장 안 카운터에서 별도 결제",
+    "raw": "카드·현금",
+    "note": {
+     "en": "Card is the default at the ground-floor kiosk, and cash is paid separately at the counter inside. The Michelin Guide lists Visa, Mastercard, Amex, JCB, UnionPay and Diners, so foreign cards go through; WOWPASS works because there is a domestic card terminal. T-money balance is only for transport and convenience stores.",
+     "ja": "1階キオスクはカードが基本で、現金は店内カウンターで別会計。ミシュランガイドの記載はVisa・Mastercard・Amex・JCB・UnionPay・Dinersなので海外カードも通ります。WOWPASSも韓国カード端末があるため使えます。Tマネー残高は交通・コンビニ専用です。",
+     "tw": "一樓點餐機以刷卡為主，現金在店內櫃檯另結。米其林指南列出的卡別是 Visa、Mastercard、Amex、JCB、UnionPay、Diners，海外卡可用；店內有韓國卡機，WOWPASS 也能刷。T-money 餘額僅限交通與便利商店。",
+     "cn": "一楼点餐机以刷卡为主，现金在店内柜台另结。米其林指南列出的卡别是 Visa、Mastercard、Amex、JCB、UnionPay、Diners，海外卡可用；店内有韩国卡机，WOWPASS 也能刷。T-money 余额仅限交通与便利店。",
+     "es": "En el kiosco de la planta baja se paga con tarjeta; el efectivo se abona aparte en el mostrador. La Guía Michelin indica Visa, Mastercard, Amex, JCB, UnionPay y Diners, así que las tarjetas extranjeras funcionan; WOWPASS también, porque hay terminal de tarjeta coreana. El saldo T-money es solo para transporte y tiendas de conveniencia."
+    }
+   },
+   "waitTip": "예약은 평일 14:30 이후 30인 이상 단체만. 2인은 칼국수 1 + 만두 1접시가 정석.",
+   "orderCard": true,
+   "nearbyNos": [
+    9,
+    44,
+    10
+   ],
+   "todayEvent": null,
+   "checkedAt": "2026-12-12",
+   "updatedAt": "2026-12-12 21:02 KST",
+   "highlights": {
+    "en": "Only four dishes since 1966 — kalguksu, dumplings, bibim-guksu, and summer kongguksu. Michelin Bib Gourmand every year since 2017.",
+    "ja": "1966年からメニューは4品だけ — カルグクス、マンドゥ、ビビンククス、夏のコングクス。2017年からミシュラン・ビブグルマン継続選出。",
+    "tw": "1966年開店至今只賣四樣 — 刀削麵、餃子、拌麵、夏季豆漿麵。2017年起連續入選米其林必比登。",
+    "cn": "1966年开业至今只卖四样 — 刀削面、饺子、拌面、夏季豆浆面。2017年起连续入选米其林必比登。",
+    "es": "Solo cuatro platos desde 1966: kalguksu, mandu, bibim-guksu y kongguksu de verano. Bib Gourmand de Michelin cada año desde 2017."
+   },
+   "howToEnjoy": {
+    "en": "Order one kalguksu and one plate of dumplings for two; the kalguksu already comes with four dumplings. Ask for half meat, half kimchi dumplings.",
+    "ja": "2人ならカルグクス1杯＋マンドゥ1皿。カルグクスにはマンドゥ4個が付く。マンドゥは肉とキムチの半分ずつで頼める。",
+    "tw": "兩人就點一碗刀削麵加一盤餃子；刀削麵本身就附四顆餃子。餃子可要求豬肉、泡菜各半。",
+    "cn": "两人就点一碗刀削面加一盘饺子；刀削面本身就附四颗饺子。饺子可要求猪肉、泡菜各半。",
+    "es": "Para dos: un kalguksu y una ración de mandu; el kalguksu ya trae cuatro mandu. Pide los mandu mitad de carne y mitad de kimchi."
+   },
+   "localTip": {
+    "en": "The main branch moved: it is now at 129 Toegye-ro, right in front of Myeongdong Station Exit 8. Old guides still list Myeongdong 10-gil 29.",
+    "ja": "本店は移転済み。今は退渓路129、明洞駅8番出口の真ん前。旧案内の「明洞10キル29」は昔の住所。",
+    "tw": "本店已搬遷，現址退溪路129號、明洞站8號出口正前方。舊資料的「明洞10街29」是舊地址。",
+    "cn": "本店已搬迁，现址退溪路129号、明洞站8号出口正前方。旧资料的「明洞10街29」是旧地址。",
+    "es": "La sede principal se mudó a 129 Toegye-ro, justo frente a la salida 8 de Myeongdong. Las guías antiguas aún citan Myeongdong 10-gil 29."
+   },
+   "uniqueInsight": {
+    "en": "420 seats, yet reservations are only taken on weekdays after 14:30 for groups of 30 or more. No parking at all, and kimchi and pickled radish are self-service from the tubs on each table.",
+    "ja": "420席もあるが予約は平日14:30以降・30人以上の団体のみ。駐車場は一切なし。キムチとたくあんは各テーブルの容器からセルフ。",
+    "tw": "有420個座位，但只接受平日14:30以後、30人以上團體預約。完全沒有停車場；泡菜與醃蘿蔔放在桌邊容器，採自助取用。",
+    "cn": "有420个座位，但只接受平日14:30以后、30人以上团体预约。完全没有停车场；泡菜与腌萝卜放在桌边容器，自助取用。",
+    "es": "Tiene 420 asientos, pero solo acepta reservas de lunes a viernes después de las 14:30 y para grupos de 30 o más. No hay aparcamiento; el kimchi y el rábano encurtido son de autoservicio."
+   },
+   "history": {
+    "en": "Opened in Myeongdong in 1966 as a kalguksu house. It has held a Michelin Bib Gourmand since 2017, and the annex opened in 2024 was merged into the main branch in 2026, making 129 Toegye-ro the current main store.",
+    "ja": "1966年に明洞で創業したカルグクス専門店。2017年からミシュラン・ビブグルマンに選出。2024年に開いた新館（明洞駅店）が2026年の本店移転で統合され、現在の退渓路129が本店。",
+    "tw": "1966年在明洞以刀削麵起家。2017年起入選米其林必比登；2024年開幕的新館（明洞站店）於2026年隨本店搬遷合併，現址退溪路129號即為本店。",
+    "cn": "1966年在明洞以刀削面起家。2017年起入选米其林必比登；2024年开业的新馆（明洞站店）于2026年随本店搬迁合并，现址退溪路129号即本店。",
+    "es": "Abrió en Myeongdong en 1966 como casa de kalguksu. Tiene Bib Gourmand de Michelin desde 2017 y el anexo de 2024 se fusionó con la sede principal en 2026, hoy en 129 Toegye-ro."
+   },
+   "kCulture": {
+    "en": "Michelin Bib Gourmand from 2017 to the present, listed as one of Seoul's few four-menu institutions.",
+    "ja": "2017年から現在までミシュラン・ビブグルマン。ソウルで数少ない「4品だけ」の名店。",
+    "tw": "2017年至今連續米其林必比登，是首爾少見「只賣四品」的名店。",
+    "cn": "2017年至今连续米其林必比登，是首尔少见「只卖四品」的名店。",
+    "es": "Bib Gourmand de Michelin de 2017 al presente, uno de los pocos locales de Seúl con solo cuatro platos."
+   },
+   "photoSpot": {
+    "en": "The facade at 129 Toegye-ro, straight across from Exit 8 — go before 11:00 for a clean shot without the queue.",
+    "ja": "退渓路129の外観、8番出口の正面。行列のない写真は11時前が狙い目。",
+    "tw": "退溪路129號外觀，就在8號出口正前方。想拍到沒人排隊的畫面，11點前最適合。",
+    "cn": "退溪路129号外观，就在8号出口正前方。想拍到没人排队的画面，11点前最合适。",
+    "es": "La fachada de 129 Toegye-ro, frente a la salida 8; antes de las 11:00 se fotografía sin cola."
+   },
+   "facilities": null,
+   "lockers": null,
+   "etiquette": {
+    "en": "Kimchi and pickled radish are self-service: take from the tub and refill it when it empties. Dumplings can be ordered half meat and half kimchi.",
+    "ja": "キムチとたくあんはセルフ。容器から取り、空いたら補充する。マンドゥは肉とキムチの半々で頼める。",
+    "tw": "泡菜與醃蘿蔔為自助，從桌邊容器取用、空了再補。餃子可要求豬肉、泡菜各半。",
+    "cn": "泡菜与腌萝卜为自助，从桌边容器取用、空了再补。饺子可要求猪肉、泡菜各半。",
+    "es": "El kimchi y el rábano son de autoservicio: sírvete del recipiente y rellénalo al vaciarse. Los mandu se piden mitad carne, mitad kimchi."
+   },
+   "souvenir": null,
+   "walkCourse": {
+    "en": "Myeongdong Stn Exit 8 → Myeongdong Kyoja (31 m) → Myeongdong street → Olive Young Myeongdong Town (approx. 340 m) → Namdaemun Market (approx. 760 m).",
+    "ja": "明洞駅8番出口 → 明洞餃子(31m) → 明洞通り → オリーブヤング明洞タウン(約340m) → 南大門市場(約760m)。",
+    "tw": "明洞站8號出口 → 明洞餃子(31m) → 明洞街 → Olive Young明洞城(約340m) → 南大門市場(約760m)。",
+    "cn": "明洞站8号出口 → 明洞饺子(31m) → 明洞街 → Olive Young明洞城(约340m) → 南大门市场(约760m)。",
+    "es": "Salida 8 de Myeongdong → Myeongdong Kyoja (31 m) → calle Myeongdong → Olive Young Myeongdong Town (340 m) → Namdaemun (760 m)."
+   },
+   "tip": {
+    "en": "Last order is 20:30 and there is no break time. Two people: one kalguksu plus one plate of dumplings, half meat and half kimchi.",
+    "ja": "ラストオーダー20:30、休憩なし。2人ならカルグクス1杯＋マンドゥ1皿、肉とキムチ半々で。",
+    "tw": "最後點餐20:30、沒有休息時間。兩人點一碗刀削麵加一盤餃子，記得豬肉、泡菜各半。",
+    "cn": "最后点餐20:30、没有休息时间。两人点一碗刀削面加一盘饺子，记得猪肉、泡菜各半。",
+    "es": "Último pedido 20:30, sin pausa. Para dos: un kalguksu y una ración de mandu, mitad carne y mitad kimchi."
+   },
+   "regionalReferences": {
+    "zh": "中文首尔指南（theseoulog·KFanRoute 明洞一日路线）把明洞饺子列为明洞的正餐首选",
+    "ja": null,
+    "en": "Michelin Guide Bib Gourmand, selected every year since 2017",
+    "kr": "미쉐린 빕구르망 2017~현재 · 네이버 플레이스 리뷰 6.1만·평점 4.37",
+    "es": null
+   },
+   "photoUrl": null,
+   "photoLicense": null,
+   "photoCredit": null,
+   "discrepancy": "구글 지도는 '예약 불가'로 표기하지만 공식 안내는 평일 14:30 이후 30인 이상 단체만 예약을 받는다. 결제 브랜드는 미쉐린 가이드 기재(Visa·Mastercard·Amex·JCB·UnionPay·Diners) 기준.",
+   "soloDining": {
+    "ok": true,
+    "minOrder": "1인 1메뉴(칼국수 1그릇부터) — 칼국수에 만두 4개 포함",
+    "note": {
+     "en": "Solo diners are common, especially at lunch: order one kalguksu at the ground-floor kiosk and a seat is assigned to you. One bowl is a full meal, and there is no minimum beyond one dish.",
+     "ja": "昼は一人客も珍しくありません。1階のキオスクでカルグクス1杯を注文すれば席を案内されます。1杯で十分な量で、1品以上の最低注文もありません。",
+     "tw": "午餐時獨自用餐很常見：在一樓自助點餐機點一碗刀切麵，店員會安排座位。一碗就是完整一餐，也沒有超過一份的最低消費。",
+     "cn": "午餐时独自用餐很常见：在一楼自助点餐机点一碗刀切面，店员会安排座位。一碗就是完整一餐，也没有超过一份的最低消费。",
+     "es": "Comer solo es habitual, sobre todo al mediodía: pide un kalguksu en el kiosco de la planta baja y te asignan mesa. Un cuenco es una comida completa y no hay mínimo más allá de un plato."
+    }
+   },
+   "peakHours": {
+    "peak": "12:00–14:00 (토 94~100%) · 17:00–18:00 (74%)",
+    "best": "오픈 직후 10:30~11:00(38~71%) 또는 15:00~16:00(71~77%)",
+    "note": {
+     "en": "Google's popular times for a Saturday: 12:00 94%, 13:00 100%, 14:00 90%, then 15:00–16:00 back to 71–77% and 20:00 down to 41%. Weekday lunch behaves the same way, so the quiet windows are right after opening and mid-afternoon.",
+     "ja": "グーグル人気時間(土曜)：12時94%、13時100%、14時90%。15~16時は71~77%に下がり、20時は41%。平日の昼も同じ傾向なので、開店直後と15時台が狙い目です。",
+     "tw": "Google 熱門時段（週六）：12 點 94%、13 點 100%、14 點 90%；15~16 點回落到 71~77%，20 點剩 41%。平日中午同樣擁擠，開店後與下午 3 點前後最順。",
+     "cn": "Google 热门时段（周六）：12 点 94%、13 点 100%、14 点 90%；15~16 点回落到 71~77%，20 点剩 41%。工作日中午同样拥挤，开店后与下午 3 点前后最顺。",
+     "es": "Horas punta de Google (sábado): 12:00 94%, 13:00 100%, 14:00 90%; de 15:00 a 16:00 baja a 71–77% y a las 20:00 al 41%. Entre semana el mediodía se comporta igual: los huecos son justo tras abrir y a media tarde."
+    }
+   },
+   "photoTip": {
+    "bestTime": "오픈 전 10:00~10:30 또는 15:00~16:00 (12~13시 94~100%)",
+    "tripod": "unknown",
+    "note": {
+     "en": "The 129 Toegye-ro facade across from Exit 8 is cleanest before opening or between 15:00 and 16:00, when the queue thins. Inside, the rooms are narrow and busy — ask staff before setting up a tripod.",
+     "ja": "8番出口前の退渓路129の外観は、開店前か15~16時(行列が引く時間)が一番きれい。店内は狭く混むので、三脚はスタッフに一声かけてから。",
+     "tw": "8 號出口對面的退溪路 129 外觀，開店前或 15~16 點排隊消退時最好拍。店內走道窄又忙，架腳架前先問店員。",
+     "cn": "8 号出口对面的退溪路 129 外观，开店前或 15~16 点排队消退时最好拍。店内走道窄又忙，架三脚架前先问店员。",
+     "es": "La fachada de 129 Toegye-ro frente a la salida 8 se fotografía mejor antes de abrir o entre las 15:00 y las 16:00, cuando baja la cola. Dentro los pasillos son estrechos: pregunta antes de montar el trípode."
+    }
+   }
   },
   {
    "no": 5,
@@ -297,12 +454,12 @@
    "area": "Myeongdong",
    "grp": "Myeongdong & Namdaemun",
    "cat": "beauty",
-   "en": "Olive Young Myeongdong Town",
+   "en": "Olive Young Myeongdong Town (Global flagship)",
    "cn": "Olive Young 明洞城 旗舰店",
    "zh": "Olive Young 明洞城 旗艦店",
    "ja": "オリーブヤング 明洞タウン店",
    "kr": "올리브영 명동타운 플래그십",
-   "addr": "53 Myeongdong-gil, Jung District, Seoul, South Korea",
+   "addr": "53 Myeongdong-gil, Jung District, Seoul",
    "lat": 37.563946,
    "lng": 126.985162,
    "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
@@ -311,7 +468,170 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 中区 明洞街 53",
-   "addrZh": "首爾 中區 明洞街 53"
+   "addrZh": "首爾 中區 明洞街 53",
+   "hours": "10:00–22:30 (평일·토·일·공휴일 동일)",
+   "closed": "정기휴무 없음",
+   "break": null,
+   "sourceUrl": "https://myeongdongtown.oliveyoung.com/ko/",
+   "sourceUrls": [
+    "https://myeongdongtown.oliveyoung.com/ko/",
+    "https://m.oliveyoung.co.kr/m/mtn/store/information/D176",
+    "https://korean.visitseoul.net/shopping/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%EB%AA%85%EB%8F%99-%ED%94%8C%EB%9E%98%EA%B7%B8%EC%8B%AD/KOP012015",
+    "https://lacha.co.kr/korea-guide/ko/olive-young-foreigner-shopping-tips/"
+   ],
+   "subway": "4호선 명동역 8번 출구 356m(도보 5분) 또는 2호선 을지로입구역 5번 출구",
+   "priceRange": null,
+   "payment": {
+    "overseasCard": "ok",
+    "cash": "ok",
+    "tmoney": "no",
+    "wowpass": "ok",
+    "applePay": "ok",
+    "other": "위챗페이·알리페이·유니온페이·LINE Pay·기프트카드·즉시환급(1.5만원↑·여권 실물)",
+    "raw": "카드·현금·위챗페이·알리페이 / 1.5만원 이상 즉시환급(실물 여권)",
+    "note": {
+     "en": "The official store page lists instant tax refund, mobile pay (WeChat Pay, Alipay and others), gift cards and foreign-language staff; staffed counters take card and cash, while self-checkouts take neither cash nor vouchers. Foreign Visa/Mastercard and Apple Pay with a foreign card are confirmed in Olive Young stores (NFC terminals nationwide since Feb 2024), and WOWPASS works like any domestic card.",
+     "ja": "公式店舗ページの案内は即時免税、簡易決済(WeChat Pay・Alipayほか)、ギフトカード、外国語対応。有人レジはカードも現金も可(セルフレジは現金・商品券不可)。海外Visa/Mastercardと海外カード登録のApple Payは店頭で確認済み(NFC端末は2024年2月に全国導入)、WOWPASSも国内カード同様に使えます。",
+     "tw": "官方門市頁列出即時退稅、行動支付（微信支付、支付寶等）、禮品卡與外語服務；人工櫃檯收卡片與現金（自助結帳不收現金與商品券）。海外 Visa／Mastercard 與綁海外卡的 Apple Pay 已在門市確認可用（NFC 刷卡機 2024 年 2 月起全韓安裝），WOWPASS 視同韓國卡。",
+     "cn": "官方门店页列出即时退税、移动支付（微信支付、支付宝等）、礼品卡与外语服务；人工柜台收卡片与现金（自助结账不收现金与商品券）。海外 Visa／Mastercard 与绑定海外卡的 Apple Pay 已在门店确认可用（NFC 刷卡机 2024 年 2 月起全韩安装），WOWPASS 视同韩国卡。",
+     "es": "La página oficial de la tienda anuncia devolución inmediata de impuestos, pagos móviles (WeChat Pay, Alipay y otros), tarjetas regalo y personal en varios idiomas; los mostradores aceptan tarjeta y efectivo (las cajas automáticas no admiten efectivo ni vales). Visa/Mastercard extranjeras y Apple Pay con tarjeta extranjera están confirmados en tiendas Olive Young (terminales NFC en todo el país desde feb. 2024); WOWPASS funciona como cualquier tarjeta coreana."
+    }
+   },
+   "waitTip": "예약 없이 현장 입장. 세금 환급은 1.5만원 이상이면 계산대 즉시, 사후 환급은 2층 GTF 데스크.",
+   "orderCard": false,
+   "nearbyNos": [
+    4,
+    44,
+    10
+   ],
+   "todayEvent": null,
+   "checkedAt": "2026-12-12",
+   "updatedAt": "2026-12-12 21:02 KST",
+   "highlights": {
+    "en": "Korea's largest Olive Young at 350 pyeong over two floors — about 90% of visitors are foreign shoppers. Tax refund, WeChat Pay and Alipay all work here.",
+    "ja": "350坪・2フロアで国内最大のオリーブヤング。来店客の約90%が外国人。免税還付、WeChat Pay、Alipay に対応。",
+    "tw": "350坪、兩層樓，是韓國最大的Olive Young；約九成顧客是外國人。可退稅，支援微信支付與支付寶。",
+    "cn": "350坪、两层楼，是韩国最大的Olive Young；约九成顾客是外国人。可退税，支持微信支付与支付宝。",
+    "es": "El Olive Young más grande de Corea: 350 pyeong en dos plantas, con un 90% de clientes extranjeros. Acepta devolución de impuestos, WeChat Pay y Alipay."
+   },
+   "howToEnjoy": {
+    "en": "Start with the 1F skincare and sun-care zones, then take the escalator to 2F for make-up, hair, body and the GTF refund desk. Carry your physical passport if you plan to claim the instant refund.",
+    "ja": "1階のスキンケア・日焼け止めから見て、2階へ。メイク・ヘア・ボディとGTF還付デスクがある。即時還付にはパスポート現物が必要。",
+    "tw": "先逛一樓保養與防曬，再上二樓彩妝、髮品、身體護理與GTF退稅櫃檯。要辦即時退稅記得帶護照正本。",
+    "cn": "先逛一楼护肤与防晒，再上二楼彩妆、发品、身体护理与GTF退税柜台。要办即时退税记得带护照原件。",
+    "es": "Empieza por la planta 1 (cuidado facial y solar), sube a la 2 para maquillaje, cabello, cuerpo y el mostrador GTF. Para el reembolso inmediato necesitas el pasaporte físico."
+   },
+   "localTip": {
+    "en": "The store has no restroom — use the subway station restroom. Paper bags cost 100 won and the reusable bag 500 won; gift boxing runs 1,000–2,500 won.",
+    "ja": "店内にトイレはない。地下鉄駅のトイレを使う。紙袋100ウォン、リユーザブルバッグ500ウォン、ギフトボックスは1,000~2,500ウォン。",
+    "tw": "店內沒有洗手間，請用地鐵站洗手間。紙袋100韓元、環保袋500韓元，禮盒包裝1,000~2,500韓元。",
+    "cn": "店内没有洗手间，请用地铁站洗手间。纸袋100韩元、环保袋500韩元，礼盒包装1,000~2,500韩元。",
+    "es": "No hay aseo en la tienda: usa el del metro. Bolsa de papel 100 wones, reutilizable 500; caja de regalo 1,000–2,500."
+   },
+   "uniqueInsight": {
+    "en": "The instant refund starts at 15,000 won per receipt (up to 1,000,000 won) and needs the physical passport; hygiene items, shopping bags and dried fruit are excluded. Refunds must be done at the store where you bought, exchanges at any Olive Young.",
+    "ja": "即時還付はレシート1枚15,000ウォン以上（最大100万ウォン）でパスポート現物が必要。衛生用品・買い物袋・ドライフルーツは対象外。返金は購入店のみ、交換は全国の店舗で可能。",
+    "tw": "即時退稅每張收據滿15,000韓元（上限100萬韓元），需護照正本；衛生用品、購物袋、果乾不在退稅範圍。退款限原購買店，換貨可至全韓門市。",
+    "cn": "即时退税每张收据满15,000韩元（上限100万韩元），需护照原件；卫生用品、购物袋、果干不在退税范围。退款限原购买店，换货可至全韩门店。",
+    "es": "El reembolso inmediato empieza en 15.000 wones por recibo (hasta 1.000.000) y exige el pasaporte físico; higiene, bolsas y fruta seca están excluidas. La devolución solo en la tienda de compra."
+   },
+   "history": {
+    "en": "The store opened in December 2012 and was rebuilt in November 2023 as Korea's first foreigner-focused Olive Young: 350 pyeong, two floors, about 3,000 visitors a day and 170 staff.",
+    "ja": "2012年12月に開店し、2023年11月に国内初の外国人特化店としてリニューアル。350坪・2フロア、1日約3,000人が来店、スタッフ約170人。",
+    "tw": "2012年12月開店，2023年11月改建為韓國第一間外國人專門店：350坪、兩層樓，每日約3,000人造訪、員工約170人。",
+    "cn": "2012年12月开店，2023年11月改建为韩国第一间外国人专门店：350坪、两层楼，每日约3,000人造访、员工约170人。",
+    "es": "Abrió en diciembre de 2012 y en noviembre de 2023 se rehízo como la primera tienda de Olive Young enfocada a extranjeros: 350 pyeong, dos plantas, unos 3.000 visitantes diarios y 170 empleados."
+   },
+   "kCulture": {
+    "en": "A K-beauty landmark used as an export gateway for small Korean brands, with signage and staff support in several languages.",
+    "ja": "Kビューティーのランドマーク。韓国の中小ブランドの輸出拠点として紹介され、多言語で案内する。",
+    "tw": "K-美妝地標，被視為韓國中小品牌的出口跳板，提供多語服務。",
+    "cn": "K-美妆地标，被视为韩国中小品牌的出口跳板，提供多语服务。",
+    "es": "Emblema del K-beauty y puerta de exportación para marcas coreanas pequeñas, con atención en varios idiomas."
+   },
+   "photoSpot": {
+    "en": "The Myeongdong-gil facade and the 1F promotion zone — the two-floor shelf wall behind the escalator is the most photographed corner.",
+    "ja": "明洞キル53の外観と1階プロモーションゾーン。エスカレーター裏の2フロア分の棚が人気の撮影スポット。",
+    "tw": "明洞街53號外觀與一樓主題陳列區；手扶梯後方橫跨兩層的貨架牆最好拍。",
+    "cn": "明洞街53号外观与一楼主题陈列区；扶梯后方横跨两层的货架墙最好拍。",
+    "es": "La fachada de Myeongdong-gil 53 y la zona de promociones de la planta 1; la estantería de dos alturas tras la escalera es lo más fotografiado."
+   },
+   "facilities": {
+    "en": "No restroom inside · free Wi-Fi and a rest area on 2F · carriers and umbrellas cannot be stored (bring them with you).",
+    "ja": "店内にトイレなし・2階に無料Wi-Fiと休憩スペース・キャリーケースや傘の預かり不可（各自で持ち歩く）。",
+    "tw": "店內無洗手間・二樓有免費Wi-Fi與休息區・行李箱與雨傘不可寄放，須自行攜帶。",
+    "cn": "店内无洗手间・二楼有免费Wi-Fi与休息区・行李箱与雨伞不可寄存，须自行携带。",
+    "es": "Sin aseo · Wi-Fi gratis y zona de descanso en la planta 2 · no guardan maletas ni paraguas."
+   },
+   "lockers": {
+    "en": "No storage inside — the official FAQ asks guests to keep carriers and umbrellas with them.",
+    "ja": "店内に預かりなし。公式FAQはキャリーケースや傘を自己管理するよう案内。",
+    "tw": "店內不提供寄物，官方FAQ請顧客自行保管行李箱與雨傘。",
+    "cn": "店内不提供寄存，官方FAQ请顾客自行保管行李箱与雨伞。",
+    "es": "No hay consigna: las FAQ oficiales piden llevar consigo maletas y paraguas."
+   },
+   "etiquette": {
+    "en": "Exchanges and refunds within 15 days on unopened goods with the receipt; refunds only at the purchase store. Bulk orders are not accepted.",
+    "ja": "交換・返金は未開封かつ購入から15日以内、レシート持参。返金は購入店のみ。大量注文は不可。",
+    "tw": "未開封商品於購買日起15日內憑收據可換貨或退款；退款僅限原店。不受理大量訂購。",
+    "cn": "未开封商品于购买日起15日内凭收据可换货或退款；退款仅限原店。不受理大量订购。",
+    "es": "Cambios y devoluciones en 15 días, sin abrir y con recibo; la devolución solo en la tienda de compra. No aceptan pedidos al por mayor."
+   },
+   "souvenir": {
+    "en": "Gift boxes 1,000–2,500 won, paper bag 100 won, reusable bag 500 won — good for K-beauty gifts.",
+    "ja": "ギフトボックス1,000~2,500ウォン、紙袋100ウォン、リユーザブルバッグ500ウォン。Kビューティーの土産に最適。",
+    "tw": "禮盒1,000~2,500韓元、紙袋100韓元、環保袋500韓元，很適合當K-美妝伴手禮。",
+    "cn": "礼盒1,000~2,500韩元、纸袋100韩元、环保袋500韩元，很适合当K-美妆伴手礼。",
+    "es": "Cajas de regalo 1.000–2.500 wones, bolsa de papel 100, reutilizable 500: buen regalo de K-beauty."
+   },
+   "walkCourse": {
+    "en": "Myeongdong Stn Exit 8 → Olive Young Myeongdong Town (356 m) → Myeongdong Kyoja (approx. 340 m) → Namdaemun Market (approx. 840 m).",
+    "ja": "明洞駅8番出口 → オリーブヤング明洞タウン(356m) → 明洞餃子(約340m) → 南大門市場(約840m)。",
+    "tw": "明洞站8號出口 → Olive Young明洞城(356m) → 明洞餃子(約340m) → 南大門市場(約840m)。",
+    "cn": "明洞站8号出口 → Olive Young明洞城(356m) → 明洞饺子(约340m) → 南大门市场(约840m)。",
+    "es": "Salida 8 de Myeongdong → Olive Young Myeongdong Town (356 m) → Myeongdong Kyoja (340 m) → Namdaemun (840 m)."
+   },
+   "tip": {
+    "en": "Buy 15,000 won or more at one checkout and claim the instant refund with your physical passport. The store closes at 22:30 every day, including holidays.",
+    "ja": "1回の会計で15,000ウォン以上ならパスポート現物で即時還付。祝日も含め毎日22:30まで。",
+    "tw": "單筆滿15,000韓元，帶護照正本就能現場即時退稅。含假日每天都開到22:30。",
+    "cn": "单笔满15,000韩元，带护照原件就能现场即时退税。含假日每天都开到22:30。",
+    "es": "Con 15.000 wones o más en una compra, pide el reembolso inmediato con el pasaporte físico. Cierra a las 22:30 todos los días."
+   },
+   "regionalReferences": {
+    "zh": "中文圈 K-美妆购物首选：门店约九成顾客为外国人，提供中文·日文·英文导购与即时退税",
+    "ja": null,
+    "en": "CJ Olive Young official: Korea's first foreigner-focused store, about 3,000 visitors a day",
+    "kr": "CJ올리브영 공식 보도자료 — 국내 최초 외국인 특화 매장, 일평균 3,000명 방문",
+    "es": null
+   },
+   "photoUrl": null,
+   "photoLicense": null,
+   "photoCredit": null,
+   "discrepancy": "공식 매장 페이지는 간편결제(위챗페이·알리페이 등)만 적고 카드 브랜드를 명시하지 않지만, 보도자료·현장 확인으로 해외 Visa·Mastercard와 해외카드 애플페이 사용이 확인됨.",
+   "soloDining": null,
+   "peakHours": {
+    "peak": "18:00–20:00 (토 96~100%) · 16:00부터 82%",
+    "best": "오픈 직후 10:00~11:00(29~45%) 또는 22:00 이후(48%)",
+    "note": {
+     "en": "Google's Saturday curve climbs all afternoon — 16:00 82%, 17:00 89%, 18:00 96%, 19:00 100% — and falls to 48% at 22:00. Come at opening or after 22:00; checkout queues peak in that same evening window.",
+     "ja": "土曜のグーグル人気時間は午後ずっと上がり、16時82%、17時89%、18時96%、19時100%、22時48%。開店直後か22時以降が快適で、レジ待ちも夕方に集中します。",
+     "tw": "週六熱門時段整個下午往上走：16 點 82%、17 點 89%、18 點 96%、19 點 100%，22 點降到 48%。開店後或 22 點以後最舒服，結帳人潮也集中在傍晚。",
+     "cn": "周六热门时段整个下午往上走：16 点 82%、17 点 89%、18 点 96%、19 点 100%，22 点降到 48%。开店后或 22 点以后最舒服，结账人潮也集中在傍晚。",
+     "es": "El sábado la afluencia sube toda la tarde (16:00 82%, 17:00 89%, 18:00 96%, 19:00 100%) y cae al 48% a las 22:00. Ve al abrir o después de las 22:00; las colas de caja se concentran en esa franja."
+    }
+   },
+   "photoTip": {
+    "bestTime": "오픈 직후 10:00~11:00 (18~20시 96~100%)",
+    "tripod": "unknown",
+    "note": {
+     "en": "The two-storey shelf wall behind the escalator is the shot; take it at opening (10:00–11:00, 29–45% busy), because 18:00–20:00 reaches 96–100%. Aisles clear again after 22:00, and a tripod in the aisle needs staff permission.",
+     "ja": "エスカレーター裏の2フロア分の棚が撮影スポット。開店直後(10~11時、29~45%)が狙い目で、18~20時は96~100%になります。22時以降は通路が空くので、三脚は店員に一声かけて。",
+     "tw": "手扶梯後方橫跨兩層的貨架牆是必拍；開店後（10~11 點，29~45%）最好拍，18~20 點達 96~100%。22 點後走道較空，架腳架前先問店員。",
+     "cn": "扶梯后方横跨两层的货架墙是必拍；开店后（10~11 点，29~45%）最好拍，18~20 点达 96~100%。22 点后走道较空，架三脚架前先问店员。",
+     "es": "La estantería de dos alturas tras la escalera mecánica es la foto; hazla al abrir (10:00–11:00, 29–45% de afluencia), porque de 18:00 a 20:00 llega al 96–100%. Los pasillos se despejan tras las 22:00; para un trípode, pide permiso."
+    }
+   }
   },
   {
    "no": 10,
@@ -324,7 +644,7 @@
    "zh": "南大門市場",
    "ja": "南大門市場",
    "kr": "남대문시장",
-   "addr": "21 Namdaemunsijang 4-gil, Jung District, Seoul, South Korea",
+   "addr": "21 Namdaemunsijang 4-gil, Jung District, Seoul",
    "lat": 37.559277,
    "lng": 126.977703,
    "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
@@ -333,7 +653,169 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 中区 南大门市场4街 21",
-   "addrZh": "首爾 中區 南大門市場4街 21"
+   "addrZh": "首爾 中區 南大門市場4街 21",
+   "hours": "상가별 상이 (본시장 06:00~23:00, 점포 자율)",
+   "closed": "매주 일요일 정기휴일 (외향 점포는 자율영업)",
+   "break": null,
+   "sourceUrl": "https://www.namdaemunmarket.co.kr/01_int/04.php",
+   "sourceUrls": [
+    "https://www.namdaemunmarket.co.kr/01_int/04.php",
+    "https://www.namdaemunmarket.co.kr/01_int/01.php",
+    "https://korean.visitseoul.net/shopping/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5/KOP000085"
+   ],
+   "subway": "4호선 회현역 5번 출구에서 17m · 6·7번 출구 도보 5분",
+   "priceRange": null,
+   "payment": {
+    "overseasCard": "ok",
+    "cash": "ok",
+    "tmoney": "no",
+    "wowpass": "unknown",
+    "applePay": "unknown",
+    "other": "온누리상품권 가맹 907곳(디지털 873곳) · 계좌이체",
+    "raw": "대부분 카드·현금·계좌이체 / 온누리상품권 가맹 907곳(디지털 873곳)",
+    "note": {
+     "en": "Cash is the safe default: foreign visitors report that the bigger shops take cards, while street vendors ask for cash or add a card surcharge. Onnuri gift certificates work at about 907 merchants (873 digital). T-money is transport-only, and WOWPASS and card acceptance differ stall by stall.",
+     "ja": "現金が安全です。大きい店はカード可、路上の店は現金かカード割増という外国人客の報告があります。オンヌリ商品券は約907店(デジタル873店)で使え、Tマネーは交通専用。WOWPASSやカードの可否は店ごとに異なります。",
+     "tw": "現金最保險：外國旅客反映大店面可刷卡，路邊攤要現金或加收刷卡費。Onnuri（온누리）商品券約 907 家可用（數位 873 家）。T-money 只能搭車，WOWPASS 與刷卡依攤位而異。",
+     "cn": "现金最保险：外国旅客反映大店面可刷卡，路边摊要现金或加收刷卡费。Onnuri（온누리）商品券约 907 家可用（数字 873 家）。T-money 只能乘车，WOWPASS 与刷卡依摊位而异。",
+     "es": "El efectivo es lo seguro: visitantes extranjeros cuentan que las tiendas grandes aceptan tarjeta, pero los puestos piden efectivo o recargan por tarjeta. Los vales Onnuri se aceptan en unos 907 comercios (873 digitales). T-money es solo para transporte; WOWPASS y tarjeta varían puesto a puesto."
+    }
+   },
+   "waitTip": "오전 방문이 유리. 인기 품목은 일찍 품절되고 저녁엔 닫는 점포가 많으며, 일요일은 대부분 휴무.",
+   "orderCard": true,
+   "nearbyNos": [
+    21,
+    4,
+    9
+   ],
+   "todayEvent": null,
+   "checkedAt": "2026-12-12",
+   "updatedAt": "2026-12-12 21:02 KST",
+   "highlights": {
+    "en": "Over 10,000 shops selling about 1,700 kinds of goods, with around 300,000 visitors a day — about 10,000 of them foreign tourists. Food alleys and wholesale halls sit side by side.",
+    "ja": "約1万店舗・1,700種の商品、1日約30万人（うち外国人約1万人）が訪れる。食堂横丁と卸売館が同居する。",
+    "tw": "超過一萬家店鋪、約1,700種商品，每日約30萬人造訪（外國遊客約1萬人），小吃巷與批發棟並存。",
+    "cn": "超过一万家店铺、约1,700种商品，每日约30万人造访（外国游客约1万人），小吃巷与批发楼并存。",
+    "es": "Más de 10.000 tiendas y unas 1.700 clases de productos, con 300.000 visitantes al día (10.000 extranjeros). Puestos de comida y naves mayoristas conviven."
+   },
+   "howToEnjoy": {
+    "en": "Enter from Hoehyeon Exit 5 for the kalguksu alley, work through the food lanes, then cross to the household, kitchenware and clothing halls. Bring some cash for small stalls.",
+    "ja": "回現駅5番出口から入ってカルグクス横丁へ。食べ歩きの後は生活・台所用品・衣類館へ。小規模な店には現金も用意。",
+    "tw": "從會賢站5號出口進來就是刀削麵巷，吃完再逛生活用品、廚房用品與服飾棟。小攤位建議備些現金。",
+    "cn": "从会贤站5号出口进来就是刀削面巷，吃完再逛生活用品、厨房用品与服饰楼。小摊位建议备些现金。",
+    "es": "Entra por la salida 5 de Hoehyeon al callejón del kalguksu, sigue los puestos de comida y pasa a las naves de hogar, cocina y ropa. Lleva algo de efectivo."
+   },
+   "localTip": {
+    "en": "Most halls close on Sunday and only street-facing shops trade at their own discretion. Morning is when popular items are still in stock.",
+    "ja": "ほとんどの館が日曜は休みで、外側の路面店だけが自主営業。人気商品は午前中に揃う。",
+    "tw": "多數商場週日休息，只有臨街店面自行營業。熱門商品上午還買得到。",
+    "cn": "多数商场周日休息，只有临街店面自行营业。热门商品上午还买得到。",
+    "es": "Casi todas las naves cierran el domingo y solo abren las tiendas a pie de calle. Por la mañana aún hay existencias de lo más buscado."
+   },
+   "uniqueInsight": {
+    "en": "There is no single market-wide closing day written in the official guide: shops close on Sunday by custom, and the main market hall publishes 06:00–23:00 with individual shop discretion. Wholesale halls may refuse single-item retail — ask first.",
+    "ja": "公式案内に「市場全体の休業日」はなく、日曜休みは慣例。本市場は06:00~23:00（店舗の自主運営）。卸売館は1点だけの小売を断ることがあるので先に確認。",
+    "tw": "官方指南沒有「全市場統一公休」，週日休息是慣例；本市場公告06:00~23:00、各店自主。批發棟可能不賣單件，先問清楚。",
+    "cn": "官方指南没有「全市场统一公休」，周日休息是惯例；本市场公告06:00~23:00、各店自主。批发楼可能不卖单件，先问清楚。",
+    "es": "No hay un día de cierre único: el domingo cierran por costumbre y el mercado principal publica 06:00–23:00 con horario libre por tienda. En las naves mayoristas puede que no vendan una sola unidad."
+   },
+   "history": {
+    "en": "A market that traces back 600 years to the state-licensed shops outside Namdaemun (Sungnyemun) in the Joseon era. The modern permanent market opened in 1964 and grew into Seoul's largest general market.",
+    "ja": "朝鮮時代に南大門（崇礼門）外の市廛から続く600年の歴史。現在の常設市場は1964年に開設され、ソウル最大の総合市場になった。",
+    "tw": "可追溯至朝鮮時代南大門（崇禮門）外市廛的600年歷史；現今的常設市場於1964年開設，成為首爾最大的綜合市場。",
+    "cn": "可追溯至朝鲜时代南大门（崇礼门）外市廛的600年历史；现今的常设市场于1964年开设，成为首尔最大的综合市场。",
+    "es": "Se remonta 600 años a las tiendas autorizadas junto a Namdaemun (Sungnyemun) en la era Joseon. El mercado permanente actual abrió en 1964 y es el mayor mercado general de Seúl."
+   },
+   "kCulture": {
+    "en": "Sungnyemun (National Treasure No. 1) stands at the market's edge — the old city gate and the market share the same block. The saying goes that if it is not in Namdaemun, it is nowhere in Seoul.",
+    "ja": "市場のすぐ隣が崇礼門（国宝第1号）。「南大門市場に無ければソウルどこにも無い」と言われる品揃え。",
+    "tw": "市場旁就是崇禮門（國寶第1號），老城門與市場共用同一個街區；有句話說「南大門市場沒有的，首爾哪裡都沒有」。",
+    "cn": "市场旁就是崇礼门（国宝第1号），老城门与市场共用同一个街区；有句话说「南大门市场没有的，首尔哪里都没有」。",
+    "es": "Sungnyemun (Tesoro Nacional n.º 1) está junto al mercado: la puerta antigua y el mercado comparten manzana. Dicen que lo que no está en Namdaemun no está en Seúl."
+   },
+   "photoSpot": {
+    "en": "The lane linking Sungnyemun to the market entrance — the stone gate and the market signs fit in one frame.",
+    "ja": "崇礼門から市場入口へ続く道。石造りの門と市場の看板が1枚に収まる。",
+    "tw": "從崇禮門通往市場入口的巷子，石造城門與市場招牌可同框。",
+    "cn": "从崇礼门通往市场入口的巷子，石造城门与市场招牌可同框。",
+    "es": "El callejón que une Sungnyemun con la entrada del mercado: la puerta de piedra y los letreros caben en una foto."
+   },
+   "facilities": {
+    "en": "Public restrooms inside the market · no stroller rental · parking is in nearby public or partner car parks, not inside the market.",
+    "ja": "市場内に公衆トイレあり・ベビーカーの貸出なし・駐車は市場内ではなく近隣の公営・提携駐車場を利用。",
+    "tw": "市場內有公廁・不提供嬰兒車租借・停車請用附近公營或特約停車場，市場內無停車位。",
+    "cn": "市场内有公厕・不提供婴儿车租借・停车请用附近公营或特约停车场，市场内无停车位。",
+    "es": "Aseos públicos dentro del mercado · sin alquiler de carritos · el aparcamiento está en parkings públicos o concertados cercanos, no dentro del mercado."
+   },
+   "lockers": {
+    "en": "No lockers in the market — use the Seoul Station lockers (spot no. 21, approx. 600 m).",
+    "ja": "市場内にロッカーなし。ソウル駅のロッカー（no.21、約600m）を利用。",
+    "tw": "市場內沒有置物櫃，可利用首爾站置物櫃（no.21，約600m）。",
+    "cn": "市场内没有储物柜，可利用首尔站储物柜（no.21，约600m）。",
+    "es": "Sin taquillas en el mercado: usa las de la estación de Seúl (n.º 21, a unos 600 m)."
+   },
+   "etiquette": {
+    "en": "Ask before photographing stalls or vendors. Check whether a wholesale hall sells single items, and keep small cash for street stalls.",
+    "ja": "店員や商品の撮影は一声かける。卸売館では1点販売の可否を確認。路上店には小銭を。",
+    "tw": "拍攤位或店家前先詢問；批發棟先確認是否零售單件；路邊攤備些零錢。",
+    "cn": "拍摊位或店家前先询问；批发楼先确认是否零售单件；路边摊备些零钱。",
+    "es": "Pide permiso antes de fotografiar puestos. Confirma si la nave mayorista vende unidades sueltas y lleva efectivo suelto."
+   },
+   "souvenir": {
+    "en": "Kitchenware, accessories, ginseng, children's clothing and household goods are the staples; 907 shops accept Onnuri gift certificates (873 also digital).",
+    "ja": "台所用品・アクセサリー・高麗人参・子供服・生活雑貨が定番。オンルリ商品券は907店で使え、873店はデジタルも可。",
+    "tw": "廚房用品、飾品、人蔘、童裝、生活雜貨是主力；907家可使用onnuri商品券（873家也收數位券）。",
+    "cn": "厨房用品、饰品、人参、童装、生活杂货是主力；907家可使用onnuri商品券（873家也收数字券）。",
+    "es": "Menaje de cocina, accesorios, ginseng, ropa infantil y hogar; 907 tiendas aceptan vales Onnuri (873 también digitales)."
+   },
+   "walkCourse": {
+    "en": "Hoehyeon Stn Exit 5 → kalguksu alley → market halls → Myeongdong Kyoja (approx. 760 m) → Olive Young Myeongdong Town (approx. 840 m).",
+    "ja": "回現駅5番出口 → カルグクス横丁 → 市場各館 → 明洞餃子(約760m) → オリーブヤング明洞タウン(約840m)。",
+    "tw": "會賢站5號出口 → 刀削麵巷 → 市場各棟 → 明洞餃子(約760m) → Olive Young明洞城(約840m)。",
+    "cn": "会贤站5号出口 → 刀削面巷 → 市场各楼 → 明洞饺子(约760m) → Olive Young明洞城(约840m)。",
+    "es": "Salida 5 de Hoehyeon → callejón del kalguksu → naves del mercado → Myeongdong Kyoja (760 m) → Olive Young (840 m)."
+   },
+   "tip": {
+    "en": "Come in the morning and skip Sunday — most halls are shut. Hoehyeon Exit 5 is 17 m from the market, so start there and eat your way in.",
+    "ja": "午前中に、日曜は避けて。ほとんどの館が休み。回現駅5番出口は市場まで17m、そこから食べ歩きで入る。",
+    "tw": "上午來、避開週日（多數商場休息）。會賢站5號出口離市場僅17m，由此邊吃邊逛最順。",
+    "cn": "上午来、避开周日（多数商场休息）。会贤站5号出口离市场仅17m，由此边吃边逛最顺。",
+    "es": "Ven por la mañana y evita el domingo (casi todo cierra). La salida 5 de Hoehyeon está a 17 m: entra comiendo."
+   },
+   "regionalReferences": {
+    "zh": "中文首尔指南的当地用法：「在南大门吃、在明洞拍照」——市场吃、明洞逛的分工",
+    "ja": null,
+    "en": "Seoul official tourism (Visit Seoul) lists it as the city's largest traditional market",
+    "kr": "서울시 공식 관광정보 등재 · 하루 외국인 방문객 약 1만 명",
+    "es": null
+   },
+   "photoUrl": null,
+   "photoLicense": null,
+   "photoCredit": null,
+   "discrepancy": "구글 지도는 일요일 휴무·토요일 17시 이후 0%(마감)로 표기하고, 공식 안내는 본시장 06:00~23:00·매주 일요일 정기휴일 — 토요일 오후 단축 운영이 실제에 가깝다.",
+   "soloDining": null,
+   "peakHours": {
+    "peak": "12:00–15:00 (토 87~100%)",
+    "best": "오전 09:00~10:00(26~45%) — 상품·먹거리가 가장 많은 시간",
+    "note": {
+     "en": "On Saturdays the market climbs from 68% at 11:00 to a 100% peak at 14:00 and empties after 16:00 — Google shows 0% from 17:00 because most halls shut, and it is closed on Sundays. Morning is when both stock and food stalls are fullest.",
+     "ja": "土曜は11時68%から14時に100%まで上がり、16時を過ぎると人が引きます。17時以降は0%表示で大半の館が閉まり、日曜は休みです。品揃えも食堂も午前が一番充実します。",
+     "tw": "週六從 11 點 68% 一路升到 14 點 100%，16 點後人潮散去；17 點起顯示 0%，多數賣場已打烊，週日休市。上午商品與小吃攤最齊全。",
+     "cn": "周六从 11 点 68% 一路升到 14 点 100%，16 点后人潮散去；17 点起显示 0%，多数卖场已打烊，周日休市。上午商品与小吃摊最齐全。",
+     "es": "El sábado el mercado pasa del 68% a las 11:00 al 100% a las 14:00 y se vacía tras las 16:00: Google marca 0% desde las 17:00 porque casi todos los pabellones cierran, y los domingos no abre. Por la mañana hay más género y más puestos de comida."
+    }
+   },
+   "photoTip": {
+    "bestTime": "오전 09:00~10:00 (정오~15시 87~100%)",
+    "tripod": "unknown",
+    "note": {
+     "en": "The lane from Sungnyemun to the market gate fits the stone gate and the market signs in one frame; shoot in the morning (26–45% at 09:00–10:00) before the 87–100% midday crowd. A tripod in the narrow covered alleys blocks shoppers — ask first.",
+     "ja": "崇礼門から市場入口へ続く道なら石門と市場の看板が1枚に収まります。正午の87~100%を避け、午前(9~10時、26~45%)に。狭いアーケードでは三脚が通行の邪魔になるので一声かけて。",
+     "tw": "從崇禮門通往市場入口的巷子能把石城門與市場招牌拍進同一張。上午（9~10 點，26~45%）最順，避開正午 87~100% 的人潮。遮棚走道窄，腳架會擋路，先問一聲。",
+     "cn": "从崇礼门通往市场入口的巷子能把石城门与市场招牌拍进同一张。上午（9~10 点，26~45%）最顺，避开正午 87~100% 的人潮。棚下走道窄，三脚架会挡路，先问一声。",
+     "es": "El callejón de Sungnyemun a la puerta del mercado encuadra la puerta de piedra y los letreros; dispara por la mañana (26–45% a las 09:00–10:00) antes del 87–100% del mediodía. En los pasillos cubiertos un trípode estorba: pide permiso."
+    }
+   }
   },
   {
    "no": 11,
@@ -445,16 +927,172 @@
    "zh": "弘大「想走的路」步行街 & 街頭表演區",
    "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
    "kr": "홍대 걷고싶은거리 & 버스킹존",
-   "addr": "94 Wausan-ro, Mapo-gu, Seoul, South Korea",
+   "addr": "94 Wausan-ro, Mapo-gu, Seoul",
    "lat": 37.550756,
    "lng": 126.92549,
-   "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
+   "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
    "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
    "verified": "2026-12-12",
    "night": false,
    "rain": false,
    "addrCn": "首尔 麻浦区 卧山路 94",
-   "addrZh": "首爾 麻浦區 臥山路 94"
+   "addrZh": "首爾 麻浦區 臥山路 94",
+   "hours": "24시간 통행 가능(거리) · 상점별 영업시간 상이",
+   "closed": "없음 (상점별 상이)",
+   "break": null,
+   "sourceUrl": "https://korean.visitseoul.net/attractions/%ED%99%8D%EB%8C%80%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC/KON033071",
+   "sourceUrls": [
+    "https://korean.visitseoul.net/attractions/%ED%99%8D%EB%8C%80%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC/KON033071",
+    "https://mbs.mapo.go.kr/mapoapp/hotnews_view.asp?idx=1765",
+    "https://www.yna.co.kr/view/AKR20240425067800004"
+   ],
+   "subway": "2호선·공항철도·경의중앙선 홍대입구역 9번 출구(마포관광정보센터·거리 입구) · 남단 홍익대 방향까지 약 1.1km",
+   "priceRange": null,
+   "payment": {
+    "overseasCard": "unknown",
+    "cash": "unknown",
+    "tmoney": "no",
+    "wowpass": "unknown",
+    "applePay": "unknown",
+    "other": "점포별 상이(카드·현금·간편결제)",
+    "raw": "점포별 상이 (카드·현금·간편결제)",
+    "note": {
+     "en": "Shops set their own rules: most take cards and mobile pay, street stalls mostly cash. T-money balance works only on transport and at convenience stores, and WOWPASS depends on whether the shop has a card terminal — carry some won for stalls.",
+     "ja": "店ごとに異なり、多くの店はカードとスマホ決済、路上の屋台は現金が中心。Tマネー残高は交通とコンビニ専用で、WOWPASSはカード端末の有無次第。屋台用に現金も少し持って。",
+     "tw": "各店規則不同：多數店家收卡片與行動支付，路邊攤以現金為主。T-money 餘額只供交通與便利商店，WOWPASS 要看店家有無刷卡機；逛攤位帶點韓元。",
+     "cn": "各店规则不同：多数店家收卡片与移动支付，路边摊以现金为主。T-money 余额只供交通与便利店，WOWPASS 要看店家有无刷卡机；逛摊位带点韩元。",
+     "es": "Cada tienda pone sus reglas: la mayoría acepta tarjeta y pago móvil, los puestos de calle sobre todo efectivo. El saldo T-money es solo para transporte y tiendas de conveniencia, y WOWPASS depende de si el local tiene terminal: lleva algo de efectivo para los puestos."
+    }
+   },
+   "waitTip": null,
+   "orderCard": false,
+   "nearbyNos": [
+    76,
+    73,
+    70
+   ],
+   "todayEvent": null,
+   "checkedAt": "2026-12-12",
+   "updatedAt": "2026-12-12 21:02 KST",
+   "highlights": {
+    "en": "A pedestrian street between Hongik University and Hongdae Station Exit 9, with 11 official busking zones, a trick-art photo zone and a tourist centre that stores luggage.",
+    "ja": "弘益大学と弘大入口駅9番出口の間の歩行者街。公式バスキングゾーン11か所、トリックアート撮影ゾーン、荷物預かりのある観光案内所がある。",
+    "tw": "弘益大學與弘大入口站9號出口之間的徒步街，設有11個官方街頭表演區、錯視藝術拍照區，以及可寄放行李的旅遊服務中心。",
+    "cn": "弘益大学与弘大入口站9号出口之间的步行街，设有11个官方街头表演区、错觉艺术拍照区，以及可寄存行李的旅游服务中心。",
+    "es": "Calle peatonal entre la Universidad Hongik y la salida 9 de Hongdae, con 11 zonas oficiales de busking, un rincón de trampantojo y un centro turístico con consigna."
+   },
+   "howToEnjoy": {
+    "en": "Walk in from Exit 9, drop bags at the Mapo Tourist Information Centre, then follow the busking zones down to the Hongik University end. Evening is when the zones fill up.",
+    "ja": "9番出口から入り、麻浦観光情報センターで荷物を預けてからバスキングゾーンを伝って弘益大側へ。ゾーンが埋まるのは夕方から。",
+    "tw": "從9號出口進入，先在麻浦觀光資訊中心寄放行李，再沿著表演區走到弘益大學一側。傍晚後各表演區才會陸續有人。",
+    "cn": "从9号出口进入，先在麻浦观光信息中心寄存行李，再沿着表演区走到弘益大学一侧。傍晚后各表演区才会陆续有人。",
+    "es": "Entra por la salida 9, deja el equipaje en el centro turístico de Mapo y baja por las zonas de busking hasta Hongik. Se llenan al atardecer."
+   },
+   "localTip": {
+    "en": "The whole street is a free Wi-Fi zone and the tourist centre (10:00–19:00) has a locker room inside. The centre also has a BTS standee that most people miss.",
+    "ja": "通り全体が無料Wi-Fiゾーン。観光案内所（10:00~19:00）の奥に荷物預かりがある。BTSの等身大パネルも見落としがち。",
+    "tw": "整條街都是免費Wi-Fi區；旅遊中心（10:00~19:00）內部有寄物空間，還有一座常被忽略的BTS等身立牌。",
+    "cn": "整条街都是免费Wi-Fi区；旅游中心（10:00~19:00）内部有寄存空间，还有一座常被忽略的BTS等身立牌。",
+    "es": "Toda la calle tiene Wi-Fi gratis y el centro turístico (10:00–19:00) guarda equipaje; dentro hay un cartón de BTS que casi nadie ve."
+   },
+   "uniqueInsight": {
+    "en": "Busking is only allowed in the 11 designated zones, not anywhere on the street. In 2024 the R1–R2 section was rebuilt: the old stepped stage was removed and seating was widened so performances no longer bleed into each other.",
+    "ja": "バスキングは通りのどこでもではなく指定11ゾーンのみ。2024年にR1~R2区間を再整備し、階段状の舞台を撤去、客席を広げて音の干渉を減らした。",
+    "tw": "街頭表演只限11個指定區域，不是整條街都能表演。2024年重新整建R1~R2區段，拆掉階梯式舞台、加寬座位，減少表演互相干擾。",
+    "cn": "街头表演只限11个指定区域，不是整条街都能表演。2024年重新整建R1~R2区段，拆掉阶梯式舞台、加宽座位，减少表演互相干扰。",
+    "es": "El busking solo se permite en las 11 zonas designadas. En 2024 se rehízo el tramo R1–R2: quitaron el escenario escalonado y ampliaron los asientos para que los espectáculos no se solapen."
+   },
+   "history": {
+    "en": "Until 1982 trains on the Danginri line ran along this path; the road was laid out in 2003 and the street took its present shape. Mapo-gu and Seoul spent 3.2 billion won in 2016–2017 to add busking stages and traveller facilities.",
+    "ja": "1982年まで当仁里線の列車が走っていた道。2003年の道路整備で現在の形になり、2016~2017年に32億ウォンを投じてバスキング舞台と旅行者設備を整えた。",
+    "tw": "這裡在1982年以前是堂仁里線鐵道，2003年闢建道路後才有今日街形；2016~2017年投入32億韓元增設表演舞台與旅客設施。",
+    "cn": "这里在1982年以前是堂仁里线铁道，2003年辟建道路后才有今日街形；2016~2017年投入32亿韩元增设表演舞台与旅客设施。",
+    "es": "Hasta 1982 pasaban trenes de la línea Danginri; la calle tomó su forma actual con la obra de 2003 y en 2016–2017 se invirtieron 3.200 millones de wones en escenarios y servicios."
+   },
+   "kCulture": {
+    "en": "Selected as one of Korea's 100 Must-Visit Tourist Spots (2019–2020). Indie bands, dance crews and street artists perform here every day — the gateway to Hongdae's street-culture scene.",
+    "ja": "韓国観光100選（2019~2020）に選定。インディーバンドからダンスまで毎日路上ライブが行われる、弘大カルチャーの玄関口。",
+    "tw": "入選韓國觀光100選（2019~2020）。從獨立樂團到舞蹈，每天都有街頭演出，是弘大街頭文化的入口。",
+    "cn": "入选韩国观光100选（2019~2020）。从独立乐团到舞蹈，每天都有街头演出，是弘大街头文化的入口。",
+    "es": "Elegido entre los 100 destinos de Corea (2019-2020). Bandas indie y grupos de baile actúan a diario: la puerta de la cultura callejera de Hongdae."
+   },
+   "photoSpot": {
+    "en": "The trick-art photo zone (Korean fashion from the 1980s to the 2010s) and the R2 busking zone — shoot from the steps behind the crowd for a clean stage shot.",
+    "ja": "トリックアート撮影ゾーン（1980~2010年代の韓国ファッション）とR2バスキングゾーン。観客の後ろの階段から撮ると舞台がきれいに入る。",
+    "tw": "錯視藝術拍照區（1980~2010年代韓國流行史）與R2表演區；從觀眾後方階梯取景，舞台畫面最乾淨。",
+    "cn": "错觉艺术拍照区（1980~2010年代韩国流行史）与R2表演区；从观众后方阶梯取景，舞台画面最干净。",
+    "es": "La zona de trampantojo (moda coreana de los 80 a los 2010) y la zona R2: dispara desde las escaleras detrás del público."
+   },
+   "facilities": {
+    "en": "Mapo Tourist Information Centre (Hongik-ro 22) daily 10:00–19:00 · free Wi-Fi zone · public toilet next to the centre · locker room inside the centre",
+    "ja": "麻浦観光情報センター（弘益路22）毎日10:00~19:00・無料Wi-Fiゾーン・センター隣に公衆トイレ・センター内に荷物預かり",
+    "tw": "麻浦觀光資訊中心（弘益路22）每日10:00~19:00・免費Wi-Fi區・中心旁有公廁・中心內可寄物",
+    "cn": "麻浦观光信息中心（弘益路22）每日10:00~19:00・免费Wi-Fi区・中心旁有公厕・中心内可寄存",
+    "es": "Centro turístico de Mapo (Hongik-ro 22) 10:00–19:00 · Wi-Fi gratis · aseo público junto al centro · consigna dentro"
+   },
+   "lockers": {
+    "en": "Locker room inside the Mapo Tourist Information Centre — useful before a show or a late flight.",
+    "ja": "麻浦観光情報センター内に荷物預かり。公演や深夜便の前に便利。",
+    "tw": "麻浦觀光資訊中心內有寄物空間，看表演或搭深夜班機前很方便。",
+    "cn": "麻浦观光信息中心内有寄存空间，看表演或搭深夜航班前很方便。",
+    "es": "Consigna en el centro turístico de Mapo: útil antes de un concierto o un vuelo nocturno."
+   },
+   "etiquette": {
+    "en": "Perform only in the designated zones and keep the walking lane clear; crowds gather fast around a good act.",
+    "ja": "演奏は指定ゾーンでのみ。歩行レーンをふさがない。良い演目には人がすぐ集まる。",
+    "tw": "表演限指定區域，也不要擋住步行通道；好表演很快就會聚集人潮。",
+    "cn": "表演限指定区域，也不要挡住步行通道；好表演很快就会聚集人潮。",
+    "es": "Actúa solo en las zonas designadas y no bloquees el paso peatonal; un buen número llena la calle en minutos."
+   },
+   "souvenir": null,
+   "walkCourse": {
+    "en": "Hongdae Stn Exit 9 → Walking Street → Mapo Tourist Information Centre → Sangsu-dong cafe street (approx. 650 m) or Gyeongui Line Forest Park (approx. 1.8 km).",
+    "ja": "弘大入口駅9番出口 → 歩きたい通り → 麻浦観光情報センター → 上水洞カフェ通り(約650m) または京義線森の道(約1.8km)。",
+    "tw": "弘大入口站9號出口 → 步行街 → 麻浦觀光資訊中心 → 上水洞咖啡街(約650m) 或 京義線林蔭道(約1.8km)。",
+    "cn": "弘大入口站9号出口 → 步行街 → 麻浦观光信息中心 → 上水洞咖啡街(约650m) 或 京义线林荫道(约1.8km)。",
+    "es": "Salida 9 de Hongdae → calle peatonal → centro turístico → calle de cafés de Sangsu (650 m) o Parque Gyeongui (1,8 km)."
+   },
+   "tip": {
+    "en": "Go to the tourist centre first if you carry bags — the locker room lets you walk the street and the Gyeongui Line park hands-free.",
+    "ja": "荷物があるならまず観光案内所へ。荷物を預ければ通りも京義線森の道も身軽に歩ける。",
+    "tw": "有行李就先到旅遊中心寄放，之後逛步行街與京義線林蔭道都能空手走。",
+    "cn": "有行李就先到旅游中心寄存，之后逛步行街与京义线林荫道都能空手走。",
+    "es": "Si llevas equipaje, empieza por el centro turístico: con la consigna recorres la calle y el parque sin cargas."
+   },
+   "regionalReferences": {
+    "zh": null,
+    "ja": null,
+    "en": "Visit Seoul official listing: Korea's 100 Must-Visit Tourist Spots 2019–2020",
+    "kr": "서울시 공식 관광정보·한국관광 100선(2019~2020) 선정",
+    "es": null
+   },
+   "photoUrl": null,
+   "photoLicense": null,
+   "photoCredit": null,
+   "discrepancy": "구글 지도 '홍대 쇼핑거리'는 11:00~21:00으로 표기하나 이는 상점 영업시간이고, 거리 자체는 24시간 통행 가능.",
+   "soloDining": null,
+   "peakHours": {
+    "peak": "18:00–20:00 (토 99~100%) · 16:00부터 90%",
+    "best": "11:00~13:00(26~56%) — 해질 무렵부터 버스킹 인파",
+    "note": {
+     "en": "Google's Saturday curve runs 82% at 15:00, 90% at 16:00, 95% at 17:00, 99% at 18:00 and 100% at 19:00, then 0% from 21:00 when the shops close. Buskers gather the crowd in that same evening window; before noon (26–56%) the street is easy to walk and to photograph.",
+     "ja": "土曜は15時82%、16時90%、17時95%、18時99%、19時100%と上がり、店が閉まる21時以降は0%。バスキングも同じ夕方に人を集めるので、散策や写真は正午前(26~56%)が楽です。",
+     "tw": "週六 15 點 82%、16 點 90%、17 點 95%、18 點 99%、19 點 100%，21 點店家打烊後歸零。街頭表演也在傍晚聚人，想輕鬆走逛、拍照，中午前（26~56%）最合適。",
+     "cn": "周六 15 点 82%、16 点 90%、17 点 95%、18 点 99%、19 点 100%，21 点店家打烊后归零。街头表演也在傍晚聚人，想轻松走逛、拍照，中午前（26~56%）最合适。",
+     "es": "El sábado sube al 82% a las 15:00, 90% a las 16:00, 95% a las 17:00, 99% a las 18:00 y 100% a las 19:00; desde las 21:00, con las tiendas cerradas, marca 0%. Los músicos callejeros reúnen público en esa misma franja; antes del mediodía (26–56%) se camina y se fotografía con calma."
+    }
+   },
+   "photoTip": {
+    "bestTime": "해질 무렵 18:00~19:00 · 빈 거리는 11:00 이전",
+    "tripod": "ok",
+    "note": {
+     "en": "Blue hour on the busking zone and the neon main lane (18:00–19:00) is the postcard shot; for an empty street come before 11:00. It is open pedestrian ground with no posted tripod rule, but keep the tripod clear of the performance circle.",
+     "ja": "バスキングゾーンとネオンのメイン通りは日没後(18~19時)が絵になります。人のいない通りは11時前。遊歩道で三脚の禁止表示はありませんが、演者の輪には置かないで。",
+     "tw": "表演區與霓虹主街在藍調時刻（18~19 點）最好看；想拍空街就 11 點前來。這裡是開放徒步區，沒有張貼禁止腳架，但別把腳架架在表演圈裡。",
+     "cn": "表演区与霓虹主街在蓝调时刻（18~19 点）最好看；想拍空街就 11 点前来。这里是开放步行区，没有张贴禁止三脚架，但别把三脚架架在表演圈里。",
+     "es": "La hora azul en la zona de busking y la calle principal de neones (18:00–19:00) es la foto de postal; para una calle vacía, ven antes de las 11:00. Es un paseo abierto sin prohibición publicada de trípode, pero mantenlo fuera del círculo de los músicos."
+    }
+   }
   },
   {
    "no": 16,
@@ -462,12 +1100,12 @@
    "area": "Namsan Mountain",
    "grp": "Itaewon & Yongsan",
    "cat": "culture",
-   "en": "N Seoul Tower (Namsan Cable Car & Locks)",
+   "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
    "cn": "N首尔塔 & 南山缆车 爱情锁",
    "zh": "N首爾塔 & 南山纜車 愛情鎖",
    "ja": "Nソウルタワー＆南山ケーブルカー",
    "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
-   "addr": "105 Namsangongwon-gil, Yongsan District, Seoul, South Korea",
+   "addr": "105 Namsangongwon-gil, Yongsan District, Seoul",
    "lat": 37.551169,
    "lng": 126.988227,
    "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
@@ -476,7 +1114,164 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 龙山区 南山公园路 105",
-   "addrZh": "首爾 龍山區 南山公園路 105"
+   "addrZh": "首爾 龍山區 南山公園路 105",
+   "hours": "평일 10:00–22:30 · 주말·공휴일 10:00–23:00 (입장 마감 30분 전)",
+   "closed": "연중무휴 · 단 2027-01~03 리뉴얼 휴장 예정",
+   "break": null,
+   "sourceUrl": "https://www.seoultower.co.kr/intro/faq",
+   "sourceUrls": [
+    "https://www.seoultower.co.kr/intro/faq",
+    "https://www.nseoultower.co.kr/visit/use2.asp",
+    "https://www.namsancablecar.com/usage",
+    "https://inside.ytn.co.kr/news/view.php?id=1082&page=1&sort=3"
+   ],
+   "subway": "4호선 명동역 3번 출구에서 케이블카 승강장까지 도보 18분(1.0km) · 명동역 1번 출구 무료 셔틀 12:00~20:30",
+   "priceRange": "전망대 성인 ₩29,000·소인 ₩23,000 / 케이블카 왕복 ₩15,000·편도 ₩12,000",
+   "payment": {
+    "overseasCard": "unknown",
+    "cash": "unknown",
+    "tmoney": "no",
+    "wowpass": "ok",
+    "applePay": "unknown",
+    "other": "공식 홈페이지 예매·현장 발권(Klook 등 제휴 채널)",
+    "raw": null,
+    "note": {
+     "en": "Google lists credit cards, debit cards and NFC mobile payments for the tower, so a domestic card terminal exists and WOWPASS works with it. Whether the ticket desk takes cash, and foreign-issued cards specifically, is not published — buy online in advance or bring a card. T-money balance does not work here.",
+     "ja": "グーグルはクレジット・デビット・NFCモバイル決済を表示しており、韓国カード端末があるのでWOWPASSも使えます。窓口の現金可否と海外発行カードの可否は公表されていないため、事前購入かカード持参を。Tマネー残高は使えません。",
+     "tw": "Google 標示可用信用卡、金融卡與 NFC 行動支付，代表有韓國卡機，WOWPASS 也能刷。現場售票口是否收現金、海外發卡是否可用並未公告，建議線上先買或帶卡。T-money 餘額在這裡不能用。",
+     "cn": "Google 标示可用信用卡、借记卡与 NFC 移动支付，代表有韩国卡机，WOWPASS 也能刷。现场售票口是否收现金、海外发卡是否可用并未公告，建议线上先买或带卡。T-money 余额在这里不能用。",
+     "es": "Google indica tarjetas de crédito, de débito y pagos móviles NFC, así que hay terminal de tarjeta coreana y WOWPASS funciona. No se publica si la taquilla acepta efectivo ni si acepta tarjetas extranjeras: compra online o lleva tarjeta. El saldo T-money no sirve aquí."
+    }
+   },
+   "waitTip": "전망대는 예약 없이 당일권. 케이블카는 현장 발권만 되고 주말·성수기엔 대기가 길다 — 명동역 1번 출구 무료 셔틀이 대안.",
+   "orderCard": false,
+   "nearbyNos": [
+    4,
+    9,
+    77
+   ],
+   "todayEvent": null,
+   "checkedAt": "2026-12-12",
+   "updatedAt": "2026-12-12 21:02 KST",
+   "highlights": {
+    "en": "Namsan's 1975 landmark: observatory at 29,000 won for adults, cable car round trip 15,000 won, and the free plaza and roof terrace below the tower.",
+    "ja": "1975年竣工の南山のランドマーク。展望台は大人29,000ウォン、ケーブルカー往復15,000ウォン。塔下の広場とルーフテラスは無料。",
+    "tw": "1975年完工的南山地標：觀景台成人29,000韓元、纜車往返15,000韓元，塔下廣場與頂樓露台免費。",
+    "cn": "1975年完工的南山地标：观景台成人29,000韩元、缆车往返15,000韩元，塔下广场与顶楼露台免费。",
+    "es": "Emblema de Namsan desde 1975: observatorio 29.000 wones, teleférico ida y vuelta 15.000, y plaza y terraza gratuitas bajo la torre."
+   },
+   "howToEnjoy": {
+    "en": "Ride the cable car up, see the view before sunset, then walk down the Namsan trails instead of queueing for the cable car again.",
+    "ja": "ケーブルカーで上がり、日没前に展望を楽しみ、下りは南山の遊歩道を歩く。帰りのケーブルカーの列に並ばずに済む。",
+    "tw": "搭纜車上山，日落前先看景，下山改走南山步道，省掉回程纜車排隊。",
+    "cn": "搭缆车上山，日落前先看景，下山改走南山步道，省掉回程缆车排队。",
+    "es": "Sube en teleférico, mira la vista antes del atardecer y baja caminando por los senderos de Namsan en vez de hacer cola otra vez."
+   },
+   "localTip": {
+    "en": "Cable-car tickets stop at 22:30 round trip and 22:45 one way. The free shuttle from Myeongdong Exit 1 runs 12:00–20:30 and saves the 1 km uphill walk.",
+    "ja": "ケーブルカーの発券は往復22:30、片道22:45まで。明洞1番出口の無料シャトル（12:00~20:30）を使えば1kmの上り坂を歩かずに済む。",
+    "tw": "纜車售票只到往返22:30、單程22:45。明洞1號出口免費接駁車12:00~20:30，可省下1公里上坡路。",
+    "cn": "缆车售票只到往返22:30、单程22:45。明洞1号出口免费接驳车12:00~20:30，可省下1公里上坡路。",
+    "es": "Los billetes del teleférico se venden hasta las 22:30 (ida y vuelta) y 22:45 (solo ida). El shuttle gratis desde la salida 1 de Myeongdong (12:00–20:30) evita 1 km de subida."
+   },
+   "uniqueInsight": {
+    "en": "The whole tower area is smoke-free and the fine is 100,000 won. From January to March 2027 the observatory closes for its first full renovation in 50 years, the love locks are being removed for good, and only the plaza restaurants and cafés stay open.",
+    "ja": "タワー全域は禁煙で違反は10万ウォンの過料。2027年1~3月は50年ぶりの全面改修で展望台が休館し、愛の鍵も完全撤去される。プラザの飲食店・カフェのみ営業。",
+    "tw": "全塔區禁菸，違者罰10萬韓元。2027年1~3月進行50年來首次全面整修，觀景台休館、愛情鎖永久拆除，只有廣場餐廳與咖啡店照常營業。",
+    "cn": "全塔区禁烟，违者罚10万韩元。2027年1~3月进行50年来首次全面整修，观景台闭馆、爱情锁永久拆除，只有广场餐厅与咖啡店照常营业。",
+    "es": "Toda la zona es libre de humo, multa de 100.000 wones. De enero a marzo de 2027 el observatorio cierra por su primera gran reforma en 50 años, retiran los candados para siempre y solo siguen abiertos los restaurantes y cafés de la plaza."
+   },
+   "history": {
+    "en": "Completed in 1975 as Seoul's broadcasting tower on Namsan. CJ Foodville's outsourced operation ends on 31 December 2026 and YTN takes over directly from 2027, starting with a three-month renovation.",
+    "ja": "1975年に南山の電波塔として竣工。2026年12月31日でCJフードビルの委託運営が終わり、2027年からYTN直営に。3か月のリニューアルから始まる。",
+    "tw": "1975年作為南山電波塔完工。CJ Foodville的委外經營於2026年12月31日結束，2027年起由YTN直營，並先進行三個月整修。",
+    "cn": "1975年作为南山电波塔完工。CJ Foodville的委外经营于2026年12月31日结束，2027年起由YTN直营，并先进行三个月整修。",
+    "es": "Terminada en 1975 como torre de radiodifusión en Namsan. El 31 de diciembre de 2026 acaba la gestión de CJ Foodville y desde 2027 YTN la opera directamente, empezando por tres meses de reforma."
+   },
+   "kCulture": {
+    "en": "Where Do Min-jun and Cheon Song-yi locked their padlock in the drama My Love from the Star (2014). High Kick Through the Roof (2010) also used the Namsan cable car.",
+    "ja": "ドラマ「星から来たあなた」（2014）でト・ミンジュンとチョン・ソンイが鍵をかけた場所。「屋根部屋のハイキック」も南山ケーブルカーを舞台にした。",
+    "tw": "韓劇《來自星星的你》(2014) 都敏俊與千頌伊掛鎖的地方；《穿透屋頂的High Kick》也以南山纜車為場景。",
+    "cn": "韩剧《来自星星的你》(2014) 都敏俊与千颂伊挂锁的地方；《穿透屋顶的High Kick》也以南山缆车为场景。",
+    "es": "Donde Do Min-jun y Cheon Song-yi colgaron su candado en «My Love from the Star» (2014). «High Kick Through the Roof» también usó el teleférico de Namsan."
+   },
+   "photoSpot": {
+    "en": "From the roof-terrace lock fence toward the downtown skyline — shoot 20–30 minutes before sunset for both blue hour and lights.",
+    "ja": "ルーフテラスの鍵フェンス越しの都心の眺め。日没20~30分前に撮るとブルーアワーと点灯の両方が入る。",
+    "tw": "從頂樓露台鎖牆望向市中心天際線，日落前20~30分鐘拍，可同時拍到藍調與點燈。",
+    "cn": "从顶楼露台锁墙望向市中心天际线，日落前20~30分钟拍，可同时拍到蓝调与点灯。",
+    "es": "Desde la valla de candados de la terraza hacia el centro: dispara 20–30 minutos antes del atardecer para hora azul y luces."
+   },
+   "facilities": {
+    "en": "Wheelchairs and strollers loaned at the information desk · nursing room · Seoul Tower Plaza restaurants and cafés (open during the renovation) · Starbucks on 4–5F opened 27 Nov 2026",
+    "ja": "案内デスクで車いす・ベビーカー貸出・授乳室・ソウルタワープラザの飲食店とカフェ（改修中も営業）・2026年11月27日4~5階にスターバックスが開店",
+    "tw": "服務台可借輪椅與嬰兒車・哺乳室・首爾塔廣場餐廳與咖啡店（整修期間照常營業）・2026年11月27日4~5樓星巴克開幕",
+    "cn": "服务台可借轮椅与婴儿车・哺乳室・首尔塔广场餐厅与咖啡店（整修期间照常营业）・2026年11月27日4~5楼星巴克开业",
+    "es": "Sillas de ruedas y carritos en información · sala de lactancia · restaurantes y cafés de la plaza (abren durante la reforma) · Starbucks en plantas 4–5 desde el 27-11-2026"
+   },
+   "lockers": null,
+   "etiquette": {
+    "en": "Smoking is banned across the whole site with a 100,000 won fine. Dogs must be leashed and cleaned up after; each shop sets its own pet policy.",
+    "ja": "敷地内は全面禁煙で違反は10万ウォン。犬はリード着用と糞の処理が必須。店舗ごとにペット可否が異なる。",
+    "tw": "全區禁菸，違者罰10萬韓元；寵物須繫繩並清理排泄物，各店家另有規定。",
+    "cn": "全区禁烟，违者罚10万韩元；宠物须系绳并清理排泄物，各店家另有规定。",
+    "es": "Prohibido fumar en todo el recinto, multa de 100.000 wones. Perros con correa y recogida; cada local decide si admite mascotas."
+   },
+   "souvenir": {
+    "en": "The 1F gift shop and cafés stay open during the renovation. Starbucks opened on 4–5F on 27 Nov 2026 with about 200 seats and hanok-style interiors. The love locks are removed in 2027 and replaced by a new eco-friendly content.",
+    "ja": "1階ギフトショップとカフェは改修中も営業。2026年11月27日、4~5階に約200席の韓屋風スターバックスが開店。愛の鍵は2027年に完全撤去され、環境に配慮した新コンテンツに代替される。",
+    "tw": "一樓禮品店與咖啡店整修期間照常營業；2026年11月27日4~5樓新開約200席的韓屋風星巴克。愛情鎖2027年永久拆除，改以環保新內容取代。",
+    "cn": "一楼礼品店与咖啡店整修期间照常营业；2026年11月27日4~5楼新开约200席的韩屋风星巴克。爱情锁2027年永久拆除，改以环保新内容取代。",
+    "es": "La tienda de la planta 1 y los cafés siguen abiertos durante la reforma. El 27-11-2026 abrió un Starbucks de 200 asientos en las plantas 4–5. Los candados se retiran en 2027 y se sustituyen por un contenido sostenible."
+   },
+   "walkCourse": {
+    "en": "Myeongdong Stn Exit 3 → Namsan Cable Car (18 min, 1.0 km) → observatory → walk down the Namsan trail to Myeongdong or Hoehyeon.",
+    "ja": "明洞駅3番出口 → 南山ケーブルカー(18分・1.0km) → 展望台 → 南山の遊歩道で明洞または会賢へ下る。",
+    "tw": "明洞站3號出口 → 南山纜車(18分、1.0km) → 觀景台 → 沿南山步道下到明洞或會賢。",
+    "cn": "明洞站3号出口 → 南山缆车(18分、1.0km) → 观景台 → 沿南山步道下到明洞或会贤。",
+    "es": "Salida 3 de Myeongdong → teleférico (18 min, 1 km) → observatorio → baja por el sendero a Myeongdong o Hoehyeon."
+   },
+   "tip": {
+    "en": "If your trip falls in Jan–Mar 2027, the observatory is closed: check before buying the cable car. The free plaza view is still open.",
+    "ja": "2027年1~3月の旅行なら展望台は休館。ケーブルカー購入前に確認を。塔下広場からの眺めは無料で楽しめる。",
+    "tw": "若行程在2027年1~3月，觀景台休館，買纜車票前務必確認；塔下廣場的景觀仍免費。",
+    "cn": "若行程在2027年1~3月，观景台闭馆，买缆车票前务必确认；塔下广场的景观仍免费。",
+    "es": "Si viajas entre enero y marzo de 2027 el observatorio estará cerrado: compruébalo antes de comprar el teleférico. La vista de la plaza sigue gratis."
+   },
+   "regionalReferences": {
+    "zh": "中文首尔指南把南山首尔塔列为「一天行程的收尾」：日落前上山看夜景",
+    "ja": null,
+    "en": "Korea Tourism Organization (VisitKorea) official listing, with a note on the 2027 closure",
+    "kr": "한국관광공사·서울시 공식 관광정보 등재 · 2027년 1~3월 리뉴얼 휴장 보도(YTN)",
+    "es": null
+   },
+   "photoUrl": null,
+   "photoLicense": null,
+   "photoCredit": null,
+   "discrepancy": null,
+   "soloDining": null,
+   "peakHours": {
+    "peak": "14:00–18:00 (토 96~100%)",
+    "best": "10:00~11:00(46~66%) 또는 21:00 이후(57%→35%)",
+    "note": {
+     "en": "Saturday peaks from 14:00 to 18:00 (96–100%), and the sunset hour is the worst — the cable-car queue builds from about 17:00. At 10:00 it is 46%; after 21:00 it falls from 57% to 35%, the calmest way to catch the night view.",
+     "ja": "土曜は14~18時がピーク(96~100%)で、日没前後が最も混みます。ケーブルカーの列は17時ごろから伸びます。10時は46%、21時以降は57%→35%に下がり、夜景はその時間が一番落ち着きます。",
+     "tw": "週六 14~18 點是高峰（96~100%），日落前後最擠，纜車排隊約 17 點開始拉長。10 點 46%，21 點後從 57% 降到 35%，想安靜看夜景就挑這時段。",
+     "cn": "周六 14~18 点是高峰（96~100%），日落前后最挤，缆车排队约 17 点开始拉长。10 点 46%，21 点后从 57% 降到 35%，想安静看夜景就挑这时段。",
+     "es": "El sábado el pico va de 14:00 a 18:00 (96–100%) y la hora del atardecer es la peor: la cola del teleférico crece desde las 17:00. A las 10:00 está al 46%; tras las 21:00 baja del 57% al 35%, la forma más tranquila de ver la noche."
+    }
+   },
+   "photoTip": {
+    "bestTime": "일몰 20~30분 전 또는 21:00 이후",
+    "tripod": "unknown",
+    "note": {
+     "en": "From the roof-terrace lock fence, shoot 20–30 minutes before sunset for blue hour plus the lights, or after 21:00 when the deck drops to 57–35%. The deck is glass-walled and indoors — ask before setting up a tripod; the outdoor plaza is easier.",
+     "ja": "ルーフテラスの鍵フェンスから、日没20~30分前に撮るとブルーアワーと点灯が両方入ります。21時以降は57~35%に空きます。展望台はガラス張りの屋内なので三脚は一声かけて。屋外広場のほうが楽です。",
+     "tw": "在頂樓露台鎖牆邊，日落前 20~30 分鐘可同時拍到藍調與點燈；21 點後降到 57~35%。觀景台是玻璃帷幕室內，架腳架前先詢問；戶外廣場更好拍。",
+     "cn": "在顶楼露台锁墙边，日落前 20~30 分钟可同时拍到蓝调与点灯；21 点后降到 57~35%。观景台是玻璃幕墙室内，架三脚架前先询问；户外广场更好拍。",
+     "es": "Desde la valla de candados de la terraza, dispara 20–30 minutos antes del atardecer para la hora azul y las luces, o tras las 21:00, cuando baja al 57–35%. La terraza es interior con cristaleras: pregunta antes de montar el trípode; la plaza exterior es más fácil."
+    }
+   }
   },
   {
    "no": 17,
@@ -1702,7 +2497,7 @@
    "zh": "京義線林蔭道（延南洞）",
    "ja": "京義線（キョンウィソン）森の道",
    "kr": "경의선숲길",
-   "addr": "80 Yeonnam-ro, 연남동 Mapo-gu, Seoul",
+   "addr": "80 Yeonnam-ro, Mapo-gu, Seoul",
    "lat": 37.566207,
    "lng": 126.919236,
    "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
@@ -1711,7 +2506,157 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 麻浦区 延南洞 延南洞路 80",
-   "addrZh": "首爾 麻浦區 延南洞 延南洞路 80"
+   "addrZh": "首爾 麻浦區 延南洞 延南洞路 80",
+   "hours": "상시 개방 (24시간)",
+   "closed": "연중무휴",
+   "break": null,
+   "sourceUrl": "https://parks.seoul.go.kr/content.do?key=2604300008",
+   "sourceUrls": [
+    "https://parks.seoul.go.kr/content.do?key=2604300008",
+    "https://parks.seoul.go.kr/park/detailView.do?key=2604070019&pIdx=1383",
+    "https://gil.seoul.go.kr/trail/view.do?key=2405200008&sc_trailSn=73"
+   ],
+   "subway": "경의중앙선 가좌역 도보 8분(0.5km) · 2호선·공항철도 홍대입구역 3번 출구 23분(1.4km)",
+   "priceRange": "무료",
+   "payment": {
+    "overseasCard": "no",
+    "cash": "no",
+    "tmoney": "no",
+    "wowpass": "no",
+    "applePay": "no",
+    "other": "무료 공원 — 결제 없음",
+    "raw": "해당 없음 (무료 공원)",
+    "note": {
+     "en": "A free public park: no ticket desk or shops of its own, so nothing is paid on site. The cafés along Yeonnam-ro take cards, and Google lists the park as open 24 hours with dogs allowed.",
+     "ja": "無料の公共公園で、窓口も売店もないため現地での支払いはありません。延南路沿いのカフェはカード可。グーグルは24時間開放・犬同伴可と表示しています。",
+     "tw": "免費公共公園，園內沒有售票口或商店，現場不需付費。延南路的咖啡店可刷卡；Google 標示 24 小時開放、可帶狗。",
+     "cn": "免费公共公园，园内没有售票口或商店，现场无需付费。延南路的咖啡店可刷卡；Google 标示 24 小时开放、可带狗。",
+     "es": "Parque público gratuito: no hay taquilla ni tiendas propias, así que no se paga nada allí. Las cafeterías de Yeonnam-ro aceptan tarjeta; Google lo marca abierto 24 h y admite perros."
+    }
+   },
+   "waitTip": null,
+   "orderCard": false,
+   "nearbyNos": [
+    73,
+    15,
+    71
+   ],
+   "todayEvent": null,
+   "checkedAt": "2026-12-12",
+   "updatedAt": "2026-12-12 21:02 KST",
+   "highlights": {
+    "en": "A 6.3 km linear park on the old Gyeongui railway, from Mapo to Yongsan. The Yeonnam section is 1.2 km, about 35 minutes on foot, known locally as 'Yeontral Park'.",
+    "ja": "旧京義線の鉄路を活用した全長6.3kmの線形公園（麻浦~龍山）。延南洞区間は1.2km・徒歩約35分で、地元では「ヨントラルパーク」と呼ばれる。",
+    "tw": "利用舊京義線鐵道打造的6.3公里線形公園（麻浦至龍山）。延南洞段1.2公里、步行約35分鐘，在地人稱「延central公園」。",
+    "cn": "利用旧京义线铁道打造的6.3公里线性公园（麻浦至龙山）。延南洞段1.2公里、步行约35分钟，当地人称「延central公园」。",
+    "es": "Parque lineal de 6,3 km sobre el antiguo ferrocarril Gyeongui, de Mapo a Yongsan. El tramo de Yeonnam mide 1,2 km (35 min) y lo llaman «Yeontral Park»."
+   },
+   "howToEnjoy": {
+    "en": "Start at Gyeongui Line Forest Park near Hongdae Exit 3, follow the ginkgo line and the 860 m water channel, and finish with coffee in Yeonnam-dong.",
+    "ja": "弘大入口駅3番出口側から入り、イチョウ並木と860mの水路をたどって延南洞のカフェで締める。",
+    "tw": "從弘大入口站3號出口側進入，沿銀杏步道與860公尺水道走，最後在延南洞喝杯咖啡。",
+    "cn": "从弘大入口站3号出口侧进入，沿银杏步道与860米水道走，最后在延南洞喝杯咖啡。",
+    "es": "Entra junto a la salida 3 de Hongdae, sigue la hilera de ginkgos y el canal de 860 m, y termina con café en Yeonnam."
+   },
+   "localTip": {
+    "en": "There is no parking anywhere along the 6.3 km. Only two toilets exist: the Yeonri-dong one is open 24 hours, the management office one only weekdays 09:00–18:00.",
+    "ja": "6.3km全区間に駐車場なし。トイレは2か所のみで、塩里洞は24時間、管理事務所は平日09:00~18:00だけ。",
+    "tw": "全長6.3公里都沒有停車場；廁所僅兩處，鹽里洞24小時開放，管理辦公室僅平日09:00~18:00。",
+    "cn": "全长6.3公里都没有停车场；厕所仅两处，盐里洞24小时开放，管理办公室仅平日09:00~18:00。",
+    "es": "No hay aparcamiento en los 6,3 km. Solo hay dos aseos: el de Yeomni abre 24 h y el de la oficina solo de lunes a viernes 09:00–18:00."
+   },
+   "uniqueInsight": {
+    "en": "The community centre vending machine sells coffee for 500 won and a paper cup for another 500. Busking is official only on the 200 m stretch from Hongdae Exit 3 to the Yeonnam police box, daily 11:00–20:00, booked free through the Seoul public service reservation site.",
+    "ja": "コミュニティセンターの自販機はコーヒー500ウォン・紙コップ500ウォン。バスキングは弘大3番出口~延南派出所の200mのみ、毎日11:00~20:00、ソウル市公共サービス予約で無料申請。",
+    "tw": "社區中心販賣機咖啡500韓元、紙杯另500韓元。街頭表演僅限弘大3號出口到延南派出所約200公尺，每日11:00~20:00，須透過首爾市公共服務預約免費登記。",
+    "cn": "社区中心贩卖机咖啡500韩元、纸杯另500韩元。街头表演仅限弘大3号出口到延南派出所约200米，每日11:00~20:00，须通过首尔市公共服务预约免费登记。",
+    "es": "La máquina del centro comunitario vende café por 500 wones y el vaso de papel otros 500. El busking solo se permite en los 200 m de la salida 3 al puesto de policía de Yeonnam, 11:00–20:00, con reserva gratuita municipal."
+   },
+   "history": {
+    "en": "When the Gyeongui railway was put underground, the abandoned surface track became a park: the Daeheung-dong section opened in 2012 and the full 6.3 km was finished by 2016.",
+    "ja": "京義線の地下化で使われなくなった地上の線路を公園に転換。2012年の大興洞区間を皮切りに、2016年に6.3km全区间が完成した。",
+    "tw": "京義線地下化後，地面舊鐵道改建為公園：2012年大興洞段先開放，2016年全長6.3公里完工。",
+    "cn": "京义线地下化后，地面旧铁道改建为公园：2012年大兴洞段先开放，2016年全长6.3公里完工。",
+    "es": "Al soterrar el ferrocarril Gyeongui, la vía abandonada se convirtió en parque: el tramo de Daeheung abrió en 2012 y los 6,3 km estuvieron listos en 2016."
+   },
+   "kCulture": {
+    "en": "The lines of ginkgo trees and the rebuilt level-crossing 'ttaeng-ttaeng street' at Wawoo Bridge keep the memory of the railway; the park is now a standard backdrop for Seoul vlogs and photo walks.",
+    "ja": "イチョウ並木と、踏切を復元したワウ橋の「テンテン通り」が鉄道の記憶を残す。今はソウルの写真散歩の定番背景。",
+    "tw": "銀杏步道與卧牛橋復原的平交道「땡땡街」保留了鐵道記憶，如今是首爾散步拍照的定番背景。",
+    "cn": "银杏步道与卧牛桥复原的道口「땡땡街」保留了铁道记忆，如今是首尔散步拍照的定番背景。",
+    "es": "Las hileras de ginkgos y el paso a nivel reconstruido de Wawoo Bridge conservan la memoria del tren; hoy es fondo habitual de paseos fotográficos."
+   },
+   "photoSpot": {
+    "en": "The Yeonnam ginkgo line and the 860 m water channel, with the station-like rest shelters as a backdrop.",
+    "ja": "延南洞のイチョウ並木と860mの水路。駅舎風の休憩所が背景になる。",
+    "tw": "延南洞銀杏步道與860公尺水道，配上像小車站的休憩亭當背景。",
+    "cn": "延南洞银杏步道与860米水道，配上像小车站的休憩亭当背景。",
+    "es": "La hilera de ginkgos de Yeonnam y el canal de 860 m, con los refugios tipo estación de fondo."
+   },
+   "facilities": {
+    "en": "2 toilets (Yeomni-dong 24 h · office weekdays 09:00–18:00, both with accessible toilet and baby change) · nursing room in the community centre weekdays 10:00–17:00 · AED · no parking",
+    "ja": "トイレ2か所（塩里洞24時間・管理事務所平日09:00~18:00、両方に身障者トイレとおむつ交換台）・授乳室はコミュニティセンター平日10:00~17:00・AED・駐車場なし",
+    "tw": "廁所2處（鹽里洞24小時、管理辦公室平日09:00~18:00，皆有無障礙廁所與尿布台）・哺乳室在社區中心平日10:00~17:00・AED・無停車場",
+    "cn": "厕所2处（盐里洞24小时、管理办公室平日09:00~18:00，皆有无障碍厕所与尿布台）・哺乳室在社区中心平日10:00~17:00・AED・无停车场",
+    "es": "2 aseos (Yeomni 24 h; oficina L-V 09:00–18:00, con aseo adaptado y cambiador) · sala de lactancia L-V 10:00–17:00 · desfibrilador · sin aparcamiento"
+   },
+   "lockers": null,
+   "etiquette": {
+    "en": "No food brought in (to protect wildlife), no drinking, singing, camping or fires, and take your rubbish with you. Dogs on a leash.",
+    "ja": "野生動物保護のため飲食物の持ち込み禁止。飲酒・歌舞・野営・焚き火禁止、ゴミは持ち帰る。犬はリード着用。",
+    "tw": "為保護野生動物禁止攜帶食物入園；禁止飲酒、歌舞、露營與生火，垃圾請帶走；寵物須繫繩。",
+    "cn": "为保护野生动物禁止携带食物入园；禁止饮酒、歌舞、露营与生火，垃圾请带走；宠物须系绳。",
+    "es": "No se puede entrar comida (protección de la fauna), prohibido beber alcohol, cantar, acampar o hacer fuego, y llévate la basura. Perros con correa."
+   },
+   "souvenir": null,
+   "walkCourse": {
+    "en": "Hongdae Stn Exit 3 → Yeonnam section 1.2 km (35 min) → Yeonnam intersection, or start at Gajwa Stn (8 min walk).",
+    "ja": "弘大入口駅3番出口 → 延南洞区間1.2km(35分) → 延南交差点。加佐駅（徒歩8分）から始めてもよい。",
+    "tw": "弘大入口站3號出口 → 延南洞段1.2公里(35分) → 延南十字路口；也可從加佐站（步行8分）開始。",
+    "cn": "弘大入口站3号出口 → 延南洞段1.2公里(35分) → 延南十字路口；也可从加佐站（步行8分）开始。",
+    "es": "Salida 3 de Hongdae → tramo Yeonnam 1,2 km (35 min) → cruce de Yeonnam, o empieza en la estación Gajwa (8 min)."
+   },
+   "tip": {
+    "en": "Start at Gajwa Station (8 min away) and walk downhill to Hongdae, not the other way round — it is easier with coffee stops along the way.",
+    "ja": "加佐駅（徒歩8分）から弘大方向へ下りながら歩くと楽。カフェに寄りながら歩ける。",
+    "tw": "從加佐站（步行8分）往弘大方向下坡走比較輕鬆，沿途還能喝咖啡。",
+    "cn": "从加佐站（步行8分）往弘大方向下坡走比较轻松，沿途还能喝咖啡。",
+    "es": "Empieza en Gajwa (a 8 min) y camina cuesta abajo hacia Hongdae; es más llevadero con paradas de café."
+   },
+   "regionalReferences": {
+    "zh": null,
+    "ja": null,
+    "en": "Seoul Metropolitan Government park listing (official hours, facilities and rules)",
+    "kr": "서울시 공원 공식 안내 · 서울둘레길 테마산책길 코스 등재",
+    "es": null
+   },
+   "photoUrl": null,
+   "photoLicense": null,
+   "photoCredit": null,
+   "discrepancy": null,
+   "soloDining": null,
+   "peakHours": {
+    "peak": "16:00–19:00 (토 95~100%)",
+    "best": "04:00~08:00(12~31%) 또는 23:00 이후(58%→34%)",
+    "note": {
+     "en": "On Saturday the park holds 95–97% from 15:00 to 18:00 and hits 100% at 19:00. Early morning is empty (12–17% between 04:00 and 07:00) and it thins again after 23:00 — that is when a quiet walk or a photo without people works.",
+     "ja": "土曜は15~18時が95~97%、19時に100%。早朝4~7時は12~17%でほぼ無人、23時以降も引きます。静かに歩きたい日や人のいない写真はその時間に。",
+     "tw": "週六 15~18 點維持 95~97%，19 點達 100%。清晨 4~7 點只有 12~17%，23 點後也開始散去，想安靜散步或拍空景就挑這些時段。",
+     "cn": "周六 15~18 点维持 95~97%，19 点达 100%。清晨 4~7 点只有 12~17%，23 点后也开始散去，想安静散步或拍空景就挑这些时段。",
+     "es": "El sábado el parque se mantiene al 95–97% de 15:00 a 18:00 y llega al 100% a las 19:00. De madrugada está vacío (12–17% entre las 04:00 y las 07:00) y vuelve a bajar tras las 23:00: el momento para pasear o fotografiar sin gente."
+    }
+   },
+   "photoTip": {
+    "bestTime": "16:00~19:00 은행나무·물길 · 빈 컷은 06:00~08:00",
+    "tripod": "ok",
+    "note": {
+     "en": "The ginkgo line and the 860 m water channel glow from late afternoon into the 19:00 peak; for an empty frame come at 06:00–08:00 (12–31%). Open outdoor ground with no posted tripod rule — keep the walkway clear for cyclists and strollers.",
+     "ja": "イチョウ並木と860mの水路は午後遅くから19時のピークにかけてきれいです。人のいないカットは6~8時(12~31%)。屋外で三脚の禁止表示はありませんが、自転車とベビーカーの通り道は空けて。",
+     "tw": "銀杏步道與 860 公尺水道從傍晚到 19 點高峰最漂亮；想拍空景就 6~8 點（12~31%）。戶外空間沒有張貼禁止腳架，但請讓出走道給自行車與推車。",
+     "cn": "银杏步道与 860 米水道从傍晚到 19 点高峰最漂亮；想拍空景就 6~8 点（12~31%）。户外空间没有张贴禁止三脚架，但请让出走道给自行车与推车。",
+     "es": "La hilera de ginkgos y el canal de 860 m lucen desde media tarde hasta el pico de las 19:00; para un encuadre vacío, ven a las 06:00–08:00 (12–31%). Es terreno abierto sin norma publicada sobre trípodes: deja libre el paso de bicis y carritos."
+    }
+   }
   },
   {
    "no": 71,
@@ -1799,7 +2744,167 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 麻浦区 桃花街 48-21",
-   "addrZh": "首爾 麻浦區 桃花街 48-21"
+   "addrZh": "首爾 麻浦區 桃花街 48-21",
+   "hours": "11:30–22:00 (매일)",
+   "closed": "정기휴무 없음",
+   "break": null,
+   "sourceUrl": "https://maps.google.com/?cid=11726693871265592580",
+   "sourceUrls": [
+    "https://maps.google.com/?cid=11726693871265592580",
+    "https://www.diningcode.com/profile.php?rid=662Pe8uHEphv",
+    "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
+    "https://autoreserve.com/ko/restaurants/wMM1mVSmeCwaZ2oiD7do"
+   ],
+   "subway": "5·6호선·경의중앙선·공항철도 공덕역 9번 출구에서 162m(도보 2분)",
+   "priceRange": "₩17,000 (갈매기살 180g 1인분) · 사이드 ₩4,000~6,000",
+   "payment": {
+    "overseasCard": "unknown",
+    "cash": "unknown",
+    "tmoney": "no",
+    "wowpass": "ok",
+    "applePay": "unknown",
+    "other": "예약(캐치테이블)·민생회복 소비쿠폰 사용처(2025)",
+    "raw": "신용카드 사용 가능 (AutoReserve 표기)",
+    "note": {
+     "en": "Google lists credit cards, debit cards and NFC payments, and reservation listings state credit cards are accepted, so WOWPASS works through the same terminal. Foreign-issued cards and cash are not separately confirmed — bring a card and some won. The shop was a 2025 emergency-recovery coupon merchant.",
+     "ja": "グーグルはクレジット・デビット・NFC決済を表示し、予約サイトもクレジット可と記載しているので、同じ端末でWOWPASSも使えます。海外発行カードと現金の可否は別途未確認なので、カードと現金少しを。2025年の民生回復消費クーポン加盟店でした。",
+     "tw": "Google 標示信用卡、金融卡與 NFC 支付，訂位網站也寫可刷卡，WOWPASS 可用同一台卡機。海外發卡與現金未另行確認，帶卡再備些韓元。2025 年曾是民生恢復消費券店家。",
+     "cn": "Google 标示信用卡、借记卡与 NFC 支付，订位网站也写可刷卡，WOWPASS 可用同一台卡机。海外发卡与现金未另行确认，带卡再备些韩元。2025 年曾是民生恢复消费券店家。",
+     "es": "Google indica tarjetas de crédito, de débito y pagos NFC, y las webs de reserva dicen que se acepta tarjeta, así que WOWPASS funciona en el mismo terminal. No se confirman aparte las tarjetas extranjeras ni el efectivo: lleva tarjeta y algo de efectivo. En 2025 era comercio del cupón de recuperación del consumo."
+    }
+   },
+   "waitTip": "예약·단체 이용 가능, 주차 불가. 전화 02-712-0655로 예약 확인.",
+   "orderCard": true,
+   "nearbyNos": [
+    15,
+    70
+   ],
+   "todayEvent": null,
+   "checkedAt": "2026-12-12",
+   "updatedAt": "2026-12-12 21:02 KST",
+   "highlights": {
+    "en": "A Gongdeok charcoal grill house since 1986: galmaegi-sal 17,000 won per 180 g, pork skin 10,000 won for three sheets, and the egg crust that forms around the grill.",
+    "ja": "1986年から公徳の炭火焼き店。カルメギサル180g 17,000ウォン、豚皮3枚10,000ウォン、鉄板の縁にできる卵クラストが名物。",
+    "tw": "1986年開業的公德炭火烤肉店：裙邊肉180g 17,000韓元、豬皮3片10,000韓元，烤盤邊緣凝成的蛋皮是招牌。",
+    "cn": "1986年开业的公德炭火烤肉店：裙边肉180g 17,000韩元、猪皮3片10,000韩元，烤盘边缘凝成的蛋皮是招牌。",
+    "es": "Parrilla de carbón en Gongdeok desde 1986: galmaegi-sal 17.000 wones por 180 g, piel de cerdo 10.000 por tres láminas y la costra de huevo que se forma en el borde."
+   },
+   "howToEnjoy": {
+    "en": "Order one galmaegi-sal and one tong-galmaegi-sal to compare, add pork skin at the end, and finish with cold muk-sabal soup.",
+    "ja": "カルメギサルとトンカルメギサルを1人前ずつ頼んで食べ比べ、最後に豚皮、締めに冷たいムクサバル。",
+    "tw": "裙邊肉與整條裙邊肉各點一份比較，最後加豬皮，再用冰涼的橡子涼湯收尾。",
+    "cn": "裙边肉与整条裙边肉各点一份比较，最后加猪皮，再用冰凉的橡子凉汤收尾。",
+    "es": "Pide un galmaegi-sal y un tong-galmaegi-sal para comparar, añade piel al final y cierra con la sopa fría de muk."
+   },
+   "localTip": {
+    "en": "The staff pour the egg mix into the ring of kimchi and scallion you build around the meat; it refills without asking. No parking at all — come by subway.",
+    "ja": "キムチとネギで肉の周りに輪を作ると、店員が卵液を注いでくれる。おかわりも可能。駐車場はないので地下鉄で。",
+    "tw": "用泡菜與蔥在肉周圍圍一圈，店員會倒入蛋液，吃完還會再補。完全沒有停車場，搭地鐵來。",
+    "cn": "用泡菜与葱在肉周围围一圈，店员会倒入蛋液，吃完还会再补。完全没有停车场，搭地铁来。",
+    "es": "El personal vierte el huevo en el anillo de kimchi y cebolleta que formas alrededor de la carne, y lo rellena sin pedirlo. No hay aparcamiento: ven en metro."
+   },
+   "uniqueInsight": {
+    "en": "Only four meat menus exist (galmaegi-sal, tong-galmaegi-sal, pork rib, pork skin), so ordering takes a minute. The egg crust is the reason locals come back — it is topped up rather than charged.",
+    "ja": "肉メニューは4品のみ（カルメギサル・トンカルメギサル・豚カルビ・豚皮）。名物の卵クラストは追加料金なしで足してくれる。",
+    "tw": "肉品只有四種（裙邊肉、整條裙邊肉、豬排骨、豬皮），點餐一分鐘就搞定；蛋皮是熟客回流的原因，吃完會免費再加。",
+    "cn": "肉品只有四种（裙边肉、整条裙边肉、猪排骨、猪皮），点餐一分钟就搞定；蛋皮是熟客回流的原因，吃完会免费再加。",
+    "es": "Solo hay cuatro carnes (galmaegi-sal, tong, costilla, piel), así que se pide en un minuto. La costra de huevo es lo que hace volver a los locales y la reponen sin cobrar."
+   },
+   "history": {
+    "en": "Opened in 1986 in the Gongdeok galmaegi alley; the business licence dates from 1994. It has stayed a charcoal grill house with four cuts of pork rather than expanding the menu.",
+    "ja": "1986年に公徳カルメギ横丁で開業（許認可は1994年）。メニューを増やさず、炭火と豚4部位だけで続く店。",
+    "tw": "1986年在公德裙邊肉巷開業（營業許可1994年），不擴充菜單，始終只做炭火與四種豬肉部位。",
+    "cn": "1986年在公德裙边肉巷开业（营业许可1994年），不扩充菜单，始终只做炭火与四种猪肉部位。",
+    "es": "Abrió en 1986 en el callejón galmaegi de Gongdeok (licencia de 1994) y sigue siendo parrilla de carbón con cuatro cortes de cerdo."
+   },
+   "kCulture": {
+    "en": "The anchor of Gongdeok's galmaegi alley near Mapo Station, a neighbourhood grill street that Seoul office workers have used for decades.",
+    "ja": "麻浦駅近くの公徳カルメギ横丁の中心。ソウルの会社員が何十年も通う焼肉横丁。",
+    "tw": "公德裙邊肉巷的核心店家，鄰近麻浦站，是首爾上班族吃了數十年的烤肉巷。",
+    "cn": "公德裙边肉巷的核心店家，邻近麻浦站，是首尔上班族吃了数十年的烤肉巷。",
+    "es": "El referente del callejón galmaegi de Gongdeok, junto a Mapo, una calle de parrillas que los oficinistas de Seúl frecuentan desde hace décadas."
+   },
+   "photoSpot": {
+    "en": "The moment the egg mix puffs up around the grill — shoot right after the staff pours it, before it sets.",
+    "ja": "鉄板の縁で卵がふくらむ瞬間。店員が注いだ直後、固まる前に。",
+    "tw": "蛋液在烤盤邊緣膨起的瞬間；店員倒入後、凝固前按下快門。",
+    "cn": "蛋液在烤盘边缘膨起的瞬间；店员倒入后、凝固前按下快门。",
+    "es": "El momento en que el huevo hincha alrededor de la parrilla: dispara justo después de que lo viertan."
+   },
+   "facilities": {
+    "en": "No parking · floor seating available · reservations and group bookings accepted · takeaway available",
+    "ja": "駐車場なし・座敷席あり・予約・団体可・テイクアウト可",
+    "tw": "無停車場・有坐墊席・可預約與團體訂位・可外帶",
+    "cn": "无停车场・有坐垫席・可预约与团体订位・可外带",
+    "es": "Sin aparcamiento · asientos en el suelo · reservas y grupos · para llevar"
+   },
+   "lockers": null,
+   "etiquette": {
+    "en": "Build the ring of kimchi and scallion first, then let the staff pour the egg. Turn the meat often — galmaegi-sal burns quickly on charcoal.",
+    "ja": "先にキムチとネギで輪を作り、卵は店員に注いでもらう。カルメギサルは炭火で焦げやすいので頻繁に返す。",
+    "tw": "先用泡菜與蔥圍出外圈，再讓店員倒蛋液；裙邊肉在炭火上很容易焦，要常翻面。",
+    "cn": "先用泡菜与葱围出外圈，再让店员倒蛋液；裙边肉在炭火上很容易焦，要常翻面。",
+    "es": "Forma primero el anillo de kimchi y cebolleta y deja que viertan el huevo. Gira la carne a menudo: en carbón se quema rápido."
+   },
+   "souvenir": null,
+   "walkCourse": {
+    "en": "Gongdeok Stn Exit 9 (162 m) → Mapo Galmaegi → Gongdeok galmaegi alley → Gyeongui Line Forest Park Wonhyo-ro section (Hyochang Park Stn).",
+    "ja": "公徳駅9番出口(162m) → 麻浦カルメギ → 公徳カルメギ横丁 → 京義線森の道・元暁路区間（孝昌公園駅）。",
+    "tw": "公德站9號出口(162m) → 麻浦烤肉 → 公德裙邊肉巷 → 京義線林蔭道元曉路段（孝昌公園站）。",
+    "cn": "公德站9号出口(162m) → 麻浦烤肉 → 公德裙边肉巷 → 京义线林荫道元晓路段（孝昌公园站）。",
+    "es": "Salida 9 de Gongdeok (162 m) → Mapo Galmaegi → callejón galmaegi → tramo Wonhyo del Parque Gyeongui (estación Hyochang)."
+   },
+   "tip": {
+    "en": "Reservations, groups and takeaway are all possible, but there is no parking. Two people: one galmaegi-sal, one tong-galmaegi-sal and a bowl of muk-sabal.",
+    "ja": "予約・団体・テイクアウト可、駐車場なし。2人ならカルメギサル1・トンカルメギサル1・ムクサバル1杯。",
+    "tw": "可預約、團體與外帶，但沒有停車場；兩人點裙邊肉、整條裙邊肉各一份，加一碗橡子涼湯。",
+    "cn": "可预约、团体与外带，但没有停车场；两人点裙边肉、整条裙边肉各一份，加一碗橡子凉汤。",
+    "es": "Reservas, grupos y para llevar, pero sin aparcamiento. Para dos: un galmaegi-sal, un tong y un muk-sabal."
+   },
+   "regionalReferences": {
+    "zh": null,
+    "ja": null,
+    "en": null,
+    "kr": "네이버 플레이스 평점 4.46·방문자 리뷰 767건(2026-10-07 기준) · 공덕 갈매기골목 노포",
+    "es": null
+   },
+   "photoUrl": null,
+   "photoLicense": null,
+   "photoCredit": null,
+   "discrepancy": "구글 지도는 평일 11:30–22:30·주말 11:30–22:00, 네이버 블로그·식신은 매일 11:30–22:00으로 표기 — 기존 hours(매일 11:30–22:00)를 유지하고 차이를 남긴다.",
+   "soloDining": {
+    "ok": true,
+    "minOrder": "1인 1인분(갈매기살 180g 17,000원)부터 — 1인분 단위 판매",
+    "note": {
+     "en": "Meat is sold by the single portion (galmaegi-sal 180 g, 17,000 won), so one person can order one portion; lunch (11:30–14:00) is the quiet window for a solo grill. Dinner is a group-and-drinks crowd and the room gets loud.",
+     "ja": "肉は1人前単位(カルメギサル180g・17,000ウォン)なので、一人でも1人前から注文できます。一人焼きは昼(11:30~14:00)が空いています。夜は団体と酒の客で店内は騒がしくなります。",
+     "tw": "肉以單份計價（갈매기살 180g，17,000 韓元），一個人點一份也可以；午餐（11:30~14:00）最適合獨自烤肉，晚餐是團體與喝酒客，店裡會很吵。",
+     "cn": "肉以单份计价（갈매기살 180g，17,000 韩元），一个人点一份也可以；午餐（11:30~14:00）最适合独自烤肉，晚餐是团体与喝酒客，店里会很吵。",
+     "es": "La carne se vende por ración individual (galmaegi-sal 180 g, 17.000 wones), así que una persona puede pedir una ración; el mediodía (11:30–14:00) es la franja tranquila para asar solo. Por la noche llenan grupos que beben y el local se vuelve ruidoso."
+    }
+   },
+   "peakHours": {
+    "peak": "18:00–20:00 (토 75~84%)",
+    "best": "11:30~14:00(6~17%) — 점심은 한산",
+    "note": {
+     "en": "Dinner is the peak: 75% at 18:00 and 84% at 19:00 on Google's Saturday curve, with 81% usually at 20:00, while lunch stays at 6–17%. Turnover is fast and reservations are accepted, so the easiest table is at lunch or with a booking.",
+     "ja": "ピークは夜で、土曜は18時75%、19時84%、20時は通常81%。昼は6~17%です。回転が速く予約もできるので、待たずに座るなら昼か予約が確実です。",
+     "tw": "高峰在晚上：週六 18 點 75%、19 點 84%，20 點通常 81%；中午只有 6~17%。翻桌快又可預約，想不排隊就中午來或先訂位。",
+     "cn": "高峰在晚上：周六 18 点 75%、19 点 84%，20 点通常 81%；中午只有 6~17%。翻台快又可预约，想不排队就中午来或先订位。",
+     "es": "La noche es el pico: 75% a las 18:00 y 84% a las 19:00 en la curva del sábado, con un 81% habitual a las 20:00, mientras el mediodía se queda en 6–17%. Rotan rápido y aceptan reservas: la mesa más fácil es al mediodía o con reserva."
+    }
+   },
+   "photoTip": {
+    "bestTime": "점심 11:30~14:00 (6~17%) — 계란 크러스트가 부푸는 순간",
+    "tripod": "unknown",
+    "note": {
+     "en": "The signature frame is the egg crust puffing around the grill rim right after staff pour it, before it sets. Shoot at lunch when the room is 6–17% busy; at dinner the tables are packed and a tripod is in the way — ask first.",
+     "ja": "名物カットは、店員が卵を注いだ直後に鉄板の縁でふくらむ瞬間。昼(6~17%)が撮りやすく、夜は満席で三脚は邪魔になるので一声かけて。",
+     "tw": "招牌畫面是店員倒入蛋液後、在烤盤邊緣膨起的瞬間。中午（6~17%）最好拍；晚上客滿，腳架會擋路，先問一聲。",
+     "cn": "招牌画面是店员倒入蛋液后、在烤盘边缘膨起的瞬间。中午（6~17%）最好拍；晚上客满，三脚架会挡路，先问一声。",
+     "es": "La foto típica es el huevo hinchándose en el borde de la parrilla justo después de que lo viertan, antes de cuajar. Dispara al mediodía, con el local al 6–17%; por la noche las mesas están llenas y un trípode estorba: pídelo antes."
+    }
+   }
   },
   {
    "no": 75,

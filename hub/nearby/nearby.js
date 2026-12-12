@@ -253,6 +253,7 @@
       H.gate($('#moneyHost'), $('#ctaSentinel'), [el.locate, el.areaBtn, el.q, el.city, el.area, el.sort, el.saved, el.list]);
       render();
       window.addEventListener('hashchange', jumpSpot);
+      syncPass();
     })
     .catch(function () {
       /* The data file did not arrive (a blocked request, an offline moment, an in-app
@@ -550,6 +551,88 @@
   }
 
   /* ---------- events ---------- */
+  /* ---------- the place itself (2104 #102709) ----------
+     The card and the #spot-N deep link open the full checked pack through the
+     sheet in /assets/ktb-spot-detail.js. Locked rows never reach it. */
+  function openDetail(s) {
+    if (!s) return;
+    if (!window.KTBSpotDetail) { jumpTo(s.no); return; }
+    window.KTBSpotDetail.open(s, {
+      lang: H.lang() === 'zh' ? 'zh' : H.lang(),
+      groupName: grpName(s.grp),
+      lookup: byNo,
+      onFav: function (no, on) {
+        if (on) st.favs[no] = true; else delete st.favs[no];
+        var b = el.list && el.list.querySelector('.fav[data-no="' + no + '"]');
+        if (b) b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        saveFavs();
+        if (st.savedOnly) render();
+      },
+      onLocked: function (no) {
+        var li = el.list && el.list.querySelector('li.spot[data-no="' + no + '"]');
+        var rec = byNo(no);
+        if (li && rec) { li.scrollIntoView({ block: 'center' }); toggleUnlock(li, rec); }
+      }
+    });
+  }
+  function jumpTo(no) {
+    var li = el.list && el.list.querySelector('li.spot[data-no="' + no + '"]');
+    if (li) li.scrollIntoView({ block: 'center' });
+  }
+  function toggleUnlock(li, s) {
+    if (!li || !s) return;
+    var open = li.querySelector('.lk');
+    if (open) { open.parentNode.removeChild(open); return; }
+    H.qsa('.lk', el.list).forEach(function (n) { n.parentNode.removeChild(n); });
+    li.insertAdjacentHTML('beforeend', unlockPanel(s));
+    H.track('lock_open', { tool: 'nearby', city: s.city, area: s.grp });
+  }
+
+  /* ---------- an active pass unlocks all 109 (2104 §3) ----------
+     spots.public.json carries the seven free places in full and the rest as area
+     metadata only, so a locked name never reaches the DOM. When the pass token is
+     valid the Worker's /pass/spots (KV, the 102 in full) is merged in here: the
+     same cards then render as places, and every card opens its detail sheet. */
+  function syncPass() {
+    var api = window.KTBPassApi;
+    if (!api || !api.config || api.config().mode === 'off') return;
+    api.verify({ retries: false }).then(function (res) {
+      var open = res && (res.state === 'active' || res.state === 'expiring' || res.state === 'lifetime');
+      if (!open) return null;
+      return api.spots().then(function (data) {
+        var list = Array.isArray(data) ? data : (data && Array.isArray(data.spots) ? data.spots : null);
+        if (!list || !list.length) return null;
+        mergePass(list);
+        return null;
+      });
+    }).catch(function () { /* a locked or offline pass leaves the free preview as it is */ });
+  }
+  function mergePass(list) {
+    var idx = {};
+    st.all.forEach(function (x, i) { idx[x.no] = i; });
+    var merged = 0;
+    list.forEach(function (p) {
+      if (!p || typeof p.no !== 'number' || idx[p.no] == null) return;
+      var base0 = st.all[idx[p.no]];
+      var rec = {};
+      for (var k in base0) rec[k] = base0[k];
+      for (var k2 in p) rec[k2] = p[k2];
+      if (p.name && typeof p.name === 'object') {
+        ['en', 'cn', 'zh', 'ja', 'kr'].forEach(function (l) { if (p.name[l]) rec[l] = p.name[l]; });
+      }
+      /* the public row said locked; this one came through a valid pass */
+      delete rec.locked;
+      st.all[idx[p.no]] = rec;
+      merged++;
+    });
+    if (!merged) return;
+    st.free = {};
+    st.all.forEach(function (x) { st.free[x.no] = true; });
+    st.freeN = 0; st.lockedN = 0;
+    if (el.lockNote) el.lockNote.hidden = true;
+    render();
+  }
+
   function bind() {
     el.chips.addEventListener('click', function (e) {
       var b = e.target.closest('.chip');
@@ -658,23 +741,32 @@
     el.list.addEventListener('click', function (e) {
       var lock = e.target.closest('[data-lk]');
       if (lock) {
-        var li = lock.closest('li.spot');
-        var s = byNo(Number(lock.getAttribute('data-lk')));
-        if (!s) return;
-        var open = li.querySelector('.lk');
-        if (open) { open.parentNode.removeChild(open); return; }
-        H.qsa('.lk', el.list).forEach(function (n) { n.parentNode.removeChild(n); });
-        li.insertAdjacentHTML('beforeend', unlockPanel(s));
-        H.track('lock_open', { tool: 'nearby', city: s.city, area: s.grp });
+        var li0 = lock.closest('li.spot');
+        var s0 = byNo(Number(lock.getAttribute('data-lk')));
+        if (!s0) return;
+        toggleUnlock(li0, s0);
         return;
       }
       var fav = e.target.closest('.fav');
-      if (!fav) return;
-      var no = Number(fav.getAttribute('data-no'));
-      if (st.favs[no]) { delete st.favs[no]; fav.setAttribute('aria-pressed', 'false'); }
-      else { st.favs[no] = true; fav.setAttribute('aria-pressed', 'true'); }
-      saveFavs();
-      if (st.savedOnly) render();
+      if (fav) {
+        var no = Number(fav.getAttribute('data-no'));
+        if (st.favs[no]) { delete st.favs[no]; fav.setAttribute('aria-pressed', 'false'); }
+        else { st.favs[no] = true; fav.setAttribute('aria-pressed', 'true'); }
+        saveFavs();
+        if (st.savedOnly) render();
+        return;
+      }
+      /* 2104 #102709: the card itself opens the place. The map links, the save
+         heart and the pick badges keep their own job; a locked card opens the pass
+         note it already carries instead of a place it must not show. */
+      if (e.target.closest('a')) return;
+      var li = e.target.closest('li.spot');
+      if (!li) return;
+      var n = Number(li.getAttribute('data-no'));
+      var sp = byNo(n);
+      if (!sp) return;
+      if (li.classList.contains('locked') || (st.freeN && !st.free[n])) { toggleUnlock(li, sp); return; }
+      openDetail(sp);
     });
   }
 
@@ -1090,6 +1182,7 @@
   function jumpSpot() {
     var m = /^#spot-(\d+)$/.exec(location.hash || '');
     if (!m) return;
+    var no = Number(m[1]);
     var btn = el.list && el.list.querySelector('.fav[data-no="' + m[1] + '"]');
     var li = btn && btn.closest('li.spot');
     if (!li) return;
@@ -1099,6 +1192,13 @@
     li.classList.add('hl');
     clearTimeout(st.hlT);
     st.hlT = setTimeout(function () { li.classList.remove('hl'); }, 3400);
+    /* 2104 #102709: a home card links here, and the reader came for the place, not the
+       list. Open the detail sheet once per link — a locked place opens its pass note. */
+    if (st.sdJumped === no) return;
+    var s = byNo(no);
+    if (!s || li.classList.contains('locked') || (st.freeN && !st.free[no])) return;
+    st.sdJumped = no;
+    openDetail(s);
   }
 
   function card(s) {
@@ -1113,7 +1213,7 @@
     /* shut on the chosen date → dimmed, badged, still readable and saveable */
     var cl = st.day ? closureOf(s, st.day) : null;
     var hint = (!st.day && !cl) ? weeklyHint(s) : '';
-    return '<li class="spot' + (cl ? ' shut' : '') + '">' +
+    return '<li class="spot' + (cl ? ' shut' : '') + '" data-no="' + s.no + '">' +
       '<div class="top">' +
       '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
       pkTag +
@@ -1122,7 +1222,7 @@
       '<button class="fav" type="button" data-no="' + s.no + '" aria-pressed="' + (st.favs[s.no] ? 'true' : 'false') +
       '" aria-label="' + H.esc(T('nb.save', { name: nameOf(s) })) + '">' + HEART + '</button>' +
       '</div>' +
-      '<h3>' + H.esc(nameOf(s)) + '</h3>' +
+      '<h3><button type="button" class="topen" data-open="' + s.no + '">' + H.esc(nameOf(s)) + '</button></h3>' +
       '<p class="kr" lang="ko">' + H.esc(s.kr) + '</p>' +
       '<p class="meta">' + H.esc(grpName(s.grp)) + ' · ' + H.esc(cityName(s.city)) +
         (hint ? ' · <span class="cl-hint">' + H.esc(hint) + '</span>' : '') + '</p>' +
