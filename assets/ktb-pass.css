@@ -25,7 +25,13 @@
   font-size:19px;line-height:1.1;letter-spacing:-.01em;white-space:nowrap}
 .ktb-pass-trial-link{display:block;margin:9px auto 0;width:fit-content;font-size:14px;font-weight:800;
   color:var(--ktb-action-ink,#b23a1f);text-decoration:underline;text-underline-offset:3px;
-  text-decoration-thickness:1px;min-height:24px;line-height:24px}
+  text-decoration-thickness:1px;min-height:24px;line-height:24px;cursor:pointer}
+/* #102044 — the trial form is folded until this link opens it, so the home reads one
+   email field (the checklist's) instead of two. The caret says it opens in place. */
+.ktb-pass-trial-link::after{content:"\00a0\00a0▾"}
+.ktb-pass-trial-link[aria-expanded="true"]::after{content:"\00a0\00a0▴"}
+#ktb-pass-trial[hidden]{display:none}
+#ktb-pass-trial:not([hidden]){margin-top:10px}
 .ktb-pass-primary{display:block;width:100%;min-height:52px;padding:8px 16px;border:0;border-radius:999px;
   background:var(--ktb-action,#f0643c);color:#fff;font-size:16px;font-weight:800;cursor:pointer;text-align:center;text-decoration:none}
 .ktb-pass-primary[disabled]{background:#5c554d;cursor:default}

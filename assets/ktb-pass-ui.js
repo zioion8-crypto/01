@@ -246,10 +246,12 @@
         '<span class="ktb-pt-desc">' + esc(s.desc[t.id]) + '</span></span>' +
         '<span class="ktb-pt-price">' + esc(t.price) + '</span></button>';
     });
+    /* #102044: the trial form starts folded, so this link is the only thing under the
+       buy button — the one email field on the first screen is the checklist's. */
     html += '</div><button type="button" class="ktb-pass-primary" data-act="buy">' +
       esc(s.buy) + '</button>' +
       (document.getElementById('ktb-pass-trial')
-        ? '<a class="ktb-pass-trial-link" href="#ktb-pass-trial">' + esc(s.trialLink || 'Try 24h free') + '</a>'
+        ? '<a class="ktb-pass-trial-link" href="#ktb-pass-trial" role="button" aria-controls="ktb-pass-trial" aria-expanded="false">' + esc(s.trialLink || 'Try 24h free') + '</a>'
         : '') +
       '<p class="ktb-pass-note" data-note hidden></p>';
     el.innerHTML = html;
@@ -378,9 +380,37 @@
   }
 
   /* ---------------- trial -------------------------------------------------- */
+  /* The picker's "Try 24h free" opens or closes the folded trial block in place
+     (#102044) — no jump, and no second email field on load. */
+  function wireTrialToggle() {
+    var box = document.getElementById('ktb-pass-trial');
+    var link = document.querySelector('.ktb-pass-trial-link');
+    if (!box || !link) return;
+    link.setAttribute('role', 'button');
+    link.setAttribute('aria-controls', 'ktb-pass-trial');
+    link.setAttribute('aria-expanded', box.hidden ? 'false' : 'true');
+    link.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      var open = box.hidden;
+      box.hidden = !open;
+      link.setAttribute('aria-expanded', String(open));
+      if (!open) return;
+      if (box.scrollIntoView) box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      setTimeout(function () {
+        var input = box.querySelector('input[type="email"]');
+        if (input) { try { input.focus({ preventScroll: true }); } catch (e) { input.focus(); } }
+      }, 90);
+    });
+  }
+
   function renderTrial(el) {
     var L = lang(), s = S[L] || S.en;
     el.classList.add('ktb-pass');
+    /* #102044 — the "Try 24h free" link in the picker opens this block.
+       Folded by default, so the checklist form right under it is the only email
+       field the reader meets on the first screen. A page with a trial mount but
+       no picker link keeps the form wide open. */
+    el.hidden = !!document.querySelector('.ktb-pass-trial-link');
     el.innerHTML = '<h2>' + esc(s.trialTitle) + '</h2>' +
       '<form class="ktb-pass-trial"><input type="email" required autocomplete="email" ' +
       'aria-label="email" placeholder="you@example.com">' +
@@ -430,6 +460,7 @@
     if (api.config().mode === 'off') return; /* mounts stay empty, no fetch */
     document.querySelectorAll('[data-ktb-pass-picker]').forEach(renderPicker);
     document.querySelectorAll('[data-ktb-pass-trial]').forEach(renderTrial);
+    wireTrialToggle();
     refreshBanners();
     /* one-minute tick for the remaining time; seconds are never shown */
     setInterval(function () {

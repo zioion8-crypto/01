@@ -63,6 +63,10 @@
       html += '</div>';
     });
     host.innerHTML = html;
+    dedupe(host);
+    /* a later script (or a stale cached copy of an older build) can append a row;
+       one sweep after it settles keeps the list at one row per link (#102044). */
+    setTimeout(function () { dedupe(host); }, 1200);
     host.addEventListener('click', function (e) {
       var tab = e.target.closest('.ktb-phase-tab');
       if (!tab) return;
@@ -74,6 +78,20 @@
       });
       host.querySelectorAll('.ktb-phase-panel').forEach(function (p) {
         p.hidden = p.getAttribute('data-panel') !== i;
+      });
+      dedupe(host);
+    });
+  }
+
+  /* #102044 ⑥ — the home showed "Get the pass" twice in a row inside START HERE.
+     Whatever puts the second row there, a reader gets one row per link. */
+  function dedupe(host) {
+    host.querySelectorAll('.ktb-phase-panel').forEach(function (panel) {
+      var seen = {};
+      panel.querySelectorAll('.ktb-phase-item').forEach(function (a) {
+        var key = (a.getAttribute('href') || '') + '|' + (a.textContent || '').trim();
+        if (seen[key]) { a.parentNode.removeChild(a); return; }
+        seen[key] = 1;
       });
     });
   }

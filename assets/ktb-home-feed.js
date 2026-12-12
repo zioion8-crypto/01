@@ -7,16 +7,18 @@ function set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 function paintCols(c){feed.setAttribute('data-cols',c);feed.querySelectorAll('.ktb-feed-toggle button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-cols')===c?'true':'false')})}
 paintCols(get(KEY,'2')==='1'?'1':'2');
 feed.querySelectorAll('.ktb-feed-toggle button').forEach(function(b){b.addEventListener('click',function(){var c=b.getAttribute('data-cols');set(KEY,c);paintCols(c)})});
-/* 2026-12-12 #100206 ④ — 2열 마지막 행이 비지 않도록 잠금 티저를 5장까지 채워
-   총 12장(무료 7 + 잠금 5). 잠금 티저는 이름·주소·좌표·data-no·data-photo-slot을
-   새로 만들지 않는다(기존 4장을 복제하고 배경·그림만 바꾼다).
+/* 2026-12-12 잠금 비율 30% — 2열 × 5행=10장(무료 7 + 잠금 3)으로 고정한다.
+   잠금 티저는 전체의 정확히 1/3(30%)이고 마지막 행도 비지 않는다.
+   HTML이 이미 10장이면 아무것도 만들지 않고, 어떤 로케일이 모자랄 때만 아래 복제가
+   채운다 — 잠금 티저는 이름·주소·좌표·data-no·data-photo-slot을 새로 만들지 않는다
+   (기존 잠금분을 복제하고 배경·그림만 바꾼다).
    2026-12-12 색조화: 복제분의 배경도 살구-크림 1종(#FFE3D3 → #FFC9AE)으로 통일. */
 var grid=feed.querySelector('.ktb-feed-grid');
 var cards=grid?grid.querySelectorAll('.ktb-fcard'):[];
 var locked=grid?grid.querySelectorAll('.ktb-fcard--locked'):[];
-if(locked.length && cards.length<12){
+if(locked.length && cards.length<10){
   var PH='linear-gradient(150deg,#FFE3D3,#FFC9AE)',ICON=['📸','🧺','💄','☕'];
-  var base=locked[locked.length-1],need=12-cards.length,i;
+  var base=locked[locked.length-1],need=10-cards.length,i;
   for(i=0;i<need;i++){
     var c=base.cloneNode(true),m=c.querySelector('.ktb-fcard-media');
     if(m){m.style.background=PH;var g=m.firstElementChild;if(g)g.textContent=ICON[i%ICON.length]}
