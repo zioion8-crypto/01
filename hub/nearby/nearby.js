@@ -965,6 +965,19 @@
       });
     }
 
+    /* The free preview leads the default order (2097 D). The market sort puts the
+       guide-route picks first, and almost all of those picks sit behind the lock, so
+       the first screen used to be twelve locked cards and the seven open places fell
+       to slots 28–48. Until a pass opens everything (freeN === all), the seven open
+       places take the first block in the course order they already had, and the
+       locked cards follow. The reader picks A–Z or nearest on purpose, so those two
+       sorts are left alone. */
+    if (st.freeN && st.freeN < st.all.length && (st.sort === 'market' || st.sort === 'area')) {
+      var open = [], rest = [];
+      rows.forEach(function (s) { (st.free[s.no] ? open : rest).push(s); });
+      rows = open.concat(rest);
+    }
+
     /* with a date chosen, the shut places come first: the line under the filter then
        counts exactly what the reader sees at the top of the list */
     if (st.day) {
