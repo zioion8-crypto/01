@@ -105,7 +105,12 @@
     cn: { Seoul: '首尔', Busan: '釜山', Jeju: '济州' },
     es: { Seoul: 'Seúl', Busan: 'Busán', Jeju: 'Jeju' }
   };
-  var NAME_KEY = { en: 'en', ja: 'ja', zh: 'zh', cn: 'cn', es: 'en' };
+  /* 2105 rich-v3: the same slots can hold one string (operator wording) or a
+     {ko,en,ja,tw,cn,es} dictionary (translated). A place name uses zh for
+     traditional Chinese and kr for Korean; a rich field uses tw and ko. The
+     reader's key is tried first, then the nearest fallback, so both shapes
+     render without a branch at every call site. */
+  var NAME_KEY = { en: ['en'], ja: ['ja'], zh: ['zh', 'tw'], cn: ['cn'], es: ['es', 'en'] };
   var PAY_TAGS = [['overseasCard', 'payCard'], ['cash', 'payCash'], ['tmoney', 'payTmoney'], ['wowpass', 'payWow'], ['applePay', 'payApple']];
   var HANGUL = /[\u3131-\u318e\uac00-\ud7a3]/;
 
@@ -129,8 +134,24 @@
   function pick(v) {
     if (v == null) return '';
     if (typeof v === 'string') return v;
-    var k = NAME_KEY[lang()] || 'en';
-    return String(v[k] || v.en || v.ko || v.kr || '') || '';
+    if (typeof v !== 'object') return String(v);
+    var ks = (NAME_KEY[lang()] || NAME_KEY.en).concat(['en', 'ko', 'kr']);
+    for (var i = 0; i < ks.length; i++) {
+      var s = v[ks[i]];
+      if (s != null && String(s).trim()) return String(s);
+    }
+    return '';
+  }
+  /* true when what the reader sees came from a translated slot — then the KR
+     mark and the "operator wording" caption would be wrong. */
+  function translated(v) {
+    if (!v || typeof v !== 'object') return false;
+    var ks = NAME_KEY[lang()] || NAME_KEY.en;
+    for (var i = 0; i < ks.length; i++) {
+      var s = v[ks[i]];
+      if (s != null && String(s).trim()) return true;
+    }
+    return false;
   }
   function firstOf() {
     for (var i = 0; i < arguments.length; i++) {
@@ -179,12 +200,25 @@
   }
 
   /* ---------- small builders ---------- */
-  function sec(title, body) {
+  function sec(title, body, raws) {
     if (!body) return '';
     /* a body that still holds Hangul is the operator's own Korean wording; the
-       reader's language gets a small KR mark instead of a silent mix-up. */
-    var kr = (lang() !== 'ko' && HANGUL.test(String(body).replace(/<[^>]*>/g, '')))
-      ? ' <span class="ktb-sd-krtag" title="Korean">KR</span>' : '';
+       reader's language gets a small KR mark instead of a silent mix-up. A body
+       whose every value came from a translated slot carries no mark (2105); a
+       slot that is still a plain string keeps the old behaviour exactly. */
+    var kr = '';
+    if (lang() !== 'ko' && HANGUL.test(String(body).replace(/<[^>]*>/g, ''))) {
+      /* a translated slot is never marked, even when a proper noun stays in
+         Hangul; a plain string that holds Hangul is the operator's wording. */
+      var plainKo = false, anyVal = false;
+      if (raws) for (var i = 0; i < raws.length; i++) {
+        var v = raws[i];
+        if (v == null || (typeof v === 'string' && !v.trim())) continue;
+        anyVal = true;
+        if (typeof v === 'string' && HANGUL.test(v)) plainKo = true;
+      }
+      if (!raws || plainKo) kr = ' <span class="ktb-sd-krtag" title="Korean">KR</span>';
+    }
     return '<section class="ktb-sd-sec"><h3>' + title + kr + '</h3>' + body + '</section>';
   }
   function para(t, cls) {
@@ -198,12 +232,12 @@
     return '<div class="sub"><b>' + esc(label) + '</b>' + esc(t) + '</div>';
   }
   function row(label, value) {
-    value = String(value || '').trim();
+    value = pick(value).trim();
     if (!value) return '';
     return '<div class="ktb-sd-row"><span class="rk">' + esc(label) + '</span><span class="rv">' + esc(value) + '</span></div>';
   }
   function fact(icon, label, value, wide) {
-    value = String(value || '').trim();
+    value = pick(value).trim();
     if (!value) return '';
     return '<div class="ktb-sd-fact' + (wide ? ' fw' : '') + '"><p class="k"><span aria-hidden="true">' + icon + '</span>' + esc(label) +
       '</p><p class="v">' + esc(value) + '</p></div>';
@@ -246,14 +280,18 @@
 
     /* quick facts — an odd one out takes the full width, so the grid never
        leaves a hole beside it */
-    var fl = [['🕒', T('hours'), s.hours], ['📅', T('closed'), s.closed],
-              ['💰', T('price'), s.priceRange], ['🚇', T('subway'), s.subway],
-              ['⏸️', T('brk'), s.break]]
-      .filter(function (x) { return String(x[2] || '').trim(); });
+    var FQ = [['🕒', 'hours', s.hours], ['📅', 'closed', s.closed], ['💰', 'price', s.priceRange],
+              ['🚇', 'subway', s.subway], ['⏸️', 'brk', s.break]];
+    var fl = [], anyHangul = false;
+    FQ.forEach(function (x) {
+      var v = pick(x[2]);
+      if (!v.trim()) return;
+      fl.push([x[0], T(x[1]), v]);
+      if (typeof x[2] === 'string' && HANGUL.test(x[2])) anyHangul = true;
+    });
     var facts = '';
     fl.forEach(function (x, i) { facts += fact(x[0], x[1], x[2], fl.length % 2 === 1 && i === fl.length - 1); });
     if (facts) out += '<div class="ktb-sd-facts">' + facts + '</div>';
-    var anyHangul = [s.hours, s.closed, s.break, s.priceRange, s.subway].some(function (v) { return v && HANGUL.test(String(v)); });
     if (anyHangul && lg !== 'ko') out += '<p class="ktb-sd-orig">' + esc(T('origin')) + '</p>';
 
     /* payment */
@@ -268,10 +306,10 @@
     var pbody = '';
     if (pc) pbody += '<div class="ktb-sd-paychips">' + pc + '</div>';
     pbody += para(firstOf(p.note));
-    var other = String(p.other || '').trim(), raw = String(p.raw || '').trim();
+    var other = pick(p.other).trim(), raw = pick(p.raw).trim();
     if (other) pbody += '<p class="sub"><b>' + esc(T('payHow')) + '</b>' + esc(other) + '</p>';
     else if (raw) pbody += '<p class="sub"><b>' + esc(T('payHow')) + '</b>' + esc(raw) + '</p>';
-    if (pbody) out += sec('💳 ' + esc(T('payment')), pbody);
+    if (pbody) out += sec('💳 ' + esc(T('payment')), pbody, [p.other, p.raw, p.note]);
 
     /* eating alone */
     var sd = s.soloDining;
@@ -279,12 +317,10 @@
       var b = '';
       if (sd.ok === true) b += '<span class="ktb-sd-tag">✓ ' + esc(T('soloOk')) + '</span>';
       if (sd.ok === false) b += '<span class="ktb-sd-tag warn">' + esc(T('soloNo')) + '</span>';
-      var min = String(sd.minOrder || '').trim();
-      var rows = '';
-      if (min) rows += row(T('soloMin'), min);
+      var rows = row(T('soloMin'), sd.minOrder);
       if (rows) b += '<div class="ktb-sd-rows">' + rows + '</div>';
       b += para(firstOf(sd.note));
-      out += sec('🍜 ' + esc(T('solo')), b);
+      out += sec('🍜 ' + esc(T('solo')), b, [sd.minOrder, sd.note]);
     }
 
     /* busy times */
@@ -293,7 +329,7 @@
       var rows2 = row(T('peakPeak'), ph.peak) + row(T('peakBest'), ph.best);
       var b2 = rows2 ? '<div class="ktb-sd-rows">' + rows2 + '</div>' : '';
       b2 += para(firstOf(ph.note));
-      out += sec('⏰ ' + esc(T('peak')), b2);
+      out += sec('⏰ ' + esc(T('peak')), b2, [ph.peak, ph.best, ph.note]);
     }
 
     /* photo */
@@ -308,17 +344,17 @@
       b3 += para(firstOf(pt.note));
       if (s.photoUrl) b3 = '<p style="margin:0 0 7px"><img src="' + esc(s.photoUrl) + '" alt="' + esc(nm) +
         '" loading="lazy" style="width:100%;border-radius:12px"></p>' + b3;
-      out += sec('📸 ' + esc(T('photo')), b3);
+      out += sec('📸 ' + esc(T('photo')), b3, [s.photoSpot, pt.bestTime, pt.note]);
     }
 
     /* the encyclopedic body */
-    out += sec('🌟 ' + esc(T('hi')), para(firstOf(s.highlights)));
-    out += sec('🧭 ' + esc(T('how')), para(firstOf(s.howToEnjoy)));
-    out += sec('💡 ' + esc(T('local')), para(firstOf(s.localTip)));
-    out += sec('⏳ ' + esc(T('wait')), para(firstOf(s.waitTip)));
-    out += sec('🔎 ' + esc(T('uniq')), para(firstOf(s.uniqueInsight)));
-    out += sec('📜 ' + esc(T('hist')), para(firstOf(s.history)));
-    out += sec('🎬 ' + esc(T('kcult')), para(firstOf(s.kCulture)));
+    out += sec('🌟 ' + esc(T('hi')), para(firstOf(s.highlights)), [s.highlights]);
+    out += sec('🧭 ' + esc(T('how')), para(firstOf(s.howToEnjoy)), [s.howToEnjoy]);
+    out += sec('💡 ' + esc(T('local')), para(firstOf(s.localTip)), [s.localTip]);
+    out += sec('⏳ ' + esc(T('wait')), para(firstOf(s.waitTip)), [s.waitTip]);
+    out += sec('🔎 ' + esc(T('uniq')), para(firstOf(s.uniqueInsight)), [s.uniqueInsight]);
+    out += sec('📜 ' + esc(T('hist')), para(firstOf(s.history)), [s.history]);
+    out += sec('🎬 ' + esc(T('kcult')), para(firstOf(s.kCulture)), [s.kCulture]);
 
     /* good to know */
     var good = '';
@@ -326,10 +362,10 @@
     good += sub(T('lock'), firstOf(s.lockers));
     good += sub(T('souv'), firstOf(s.souvenir));
     good += sub(T('etiq'), firstOf(s.etiquette));
-    out += sec('🧳 ' + esc(T('good')), good);
+    out += sec('🧳 ' + esc(T('good')), good, [s.facilities, s.lockers, s.souvenir, s.etiquette]);
 
     /* walk-on + nearby */
-    out += sec('🚶 ' + esc(T('walk')), para(firstOf(s.walkCourse)));
+    out += sec('🚶 ' + esc(T('walk')), para(firstOf(s.walkCourse)), [s.walkCourse]);
     var nn = (s.nearbyNos || []).filter(function (n) { return Number(n) > 0; });
     if (nn.length) {
       var chips = '';
@@ -340,11 +376,11 @@
         chips += '<button type="button" class="' + (locked ? 'lk' : '') + '" data-sd-near="' + no + '">' +
           (locked ? '🔒 ' : '') + esc(label) + '</button>';
       });
-      out += sec('📍 ' + esc(T('near')), '<div class="ktb-sd-near">' + chips + '</div>');
+      out += sec('📍 ' + esc(T('near')), '<div class="ktb-sd-near">' + chips + '</div>', []);
     }
 
     /* fact check + sources */
-    out += sec('⚠️ ' + esc(T('disc')), para(String(s.discrepancy || '').trim()));
+    out += sec('⚠️ ' + esc(T('disc')), para(pick(s.discrepancy).trim()), [s.discrepancy]);
     var urls = [];
     (s.sourceUrls || []).concat(s.sourceUrl ? [s.sourceUrl] : []).forEach(function (u) {
       if (u && /^https?:\/\//i.test(u) && urls.indexOf(u) < 0) urls.push(u);

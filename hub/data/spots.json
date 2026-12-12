@@ -202,9 +202,30 @@
    "rain": false,
    "addrCn": "首尔 中区 退溪路 129",
    "addrZh": "首爾 中區 退溪路 129",
-   "hours": "10:30–21:00 (매일)",
-   "closed": "설날·추석 당일만 휴무",
-   "break": "브레이크타임 없음 · 라스트오더 20:30(착석 기준)",
+   "hours": {
+    "ko": "10:30–21:00 (매일)",
+    "en": "10:30–21:00 (daily)",
+    "ja": "10:30–21:00（毎日）",
+    "tw": "10:30–21:00（每日）",
+    "cn": "10:30–21:00（每日）",
+    "es": "10:30–21:00 (todos los días)"
+   },
+   "closed": {
+    "ko": "설날·추석 당일만 휴무",
+    "en": "Closed only on Seollal (Lunar New Year) and Chuseok day itself",
+    "ja": "ソルラル（旧正月）・チュソク当日のみ休業",
+    "tw": "僅春節（설날）與中秋節（추석）當天休息",
+    "cn": "仅春节（설날）与中秋节（추석）当天休息",
+    "es": "Cerrado solo el día de Seollal (Año Nuevo lunar) y de Chuseok"
+   },
+   "break": {
+    "ko": "브레이크타임 없음 · 라스트오더 20:30(착석 기준)",
+    "en": "No break time · Last order 20:30 (based on seating)",
+    "ja": "ブレイクタイムなし・ラストオーダー 20:30（着席基準）",
+    "tw": "無休息時間・最後點餐 20:30（以入座為準）",
+    "cn": "无休息时间·最后点单 20:30（以入座为准）",
+    "es": "Sin pausa · Último pedido 20:30 (según la hora de sentarse)"
+   },
    "sourceUrl": "http://www.mdkj.co.kr/restaurant/head.php",
    "sourceUrls": [
     "http://www.mdkj.co.kr/restaurant/head.php",
@@ -213,16 +234,44 @@
     "https://m.blog.naver.com/12yoo21/223546335822",
     "https://darikorea.app/ko/seoul/foreign-cards"
    ],
-   "subway": "4호선 명동역 8번 출구에서 31m(도보 1분), 출구 정면",
-   "priceRange": "₩12,000~13,000 (1인 1메뉴)",
+   "subway": {
+    "ko": "4호선 명동역 8번 출구에서 31m(도보 1분), 출구 정면",
+    "en": "31m (1-minute walk) from Exit 8 of Myeongdong Station (Line 4), directly in front of the exit",
+    "ja": "4号線 明洞駅8番出口から31m（徒歩1分）、出口正面",
+    "tw": "4號線明洞站8號出口31m（步行1分鐘），就在出口正對面",
+    "cn": "4号线明洞站8号出口31m（步行1分钟），就在出口正对面",
+    "es": "A 31m (1 minuto a pie) de la salida 8 de la estación Myeongdong (línea 4), justo frente a la salida"
+   },
+   "priceRange": {
+    "ko": "₩12,000~13,000 (1인 1메뉴)",
+    "en": "₩12,000~13,000 (1 menu item per person)",
+    "ja": "₩12,000~13,000（1人1メニュー）",
+    "tw": "₩12,000~13,000（每人一份餐點）",
+    "cn": "₩12,000~13,000（每人一份餐点）",
+    "es": "₩12,000~13,000 (1 plato por persona)"
+   },
    "payment": {
     "overseasCard": "ok",
     "cash": "ok",
     "tmoney": "no",
     "wowpass": "ok",
     "applePay": "unknown",
-    "other": "1층 키오스크 선결제(카드) · 현금은 매장 안 카운터에서 별도 결제",
-    "raw": "카드·현금",
+    "other": {
+     "ko": "1층 키오스크 선결제(카드) · 현금은 매장 안 카운터에서 별도 결제",
+     "en": "Prepayment at the 1F kiosk (card) · Cash is paid separately at the counter inside the shop",
+     "ja": "1階キオスクで事前決済（カード）・現金は店内カウンターで別途決済",
+     "tw": "1樓自助機預付（刷卡）・現金在店內櫃台另行付款",
+     "cn": "1楼自助机预付（刷卡）·现金在店内柜台另行付款",
+     "es": "Pago anticipado en el quiosco de la planta 1 (tarjeta) · El efectivo se paga por separado en el mostrador dentro del local"
+    },
+    "raw": {
+     "ko": "카드·현금",
+     "en": "Card · Cash",
+     "ja": "カード・現金",
+     "tw": "刷卡・現金",
+     "cn": "刷卡·现金",
+     "es": "Tarjeta · Efectivo"
+    },
     "note": {
      "en": "Card is the default at the ground-floor kiosk, and cash is paid separately at the counter inside. The Michelin Guide lists Visa, Mastercard, Amex, JCB, UnionPay and Diners, so foreign cards go through; WOWPASS works because there is a domestic card terminal. T-money balance is only for transport and convenience stores.",
      "ja": "1階キオスクはカードが基本で、現金は店内カウンターで別会計。ミシュランガイドの記載はVisa・Mastercard・Amex・JCB・UnionPay・Dinersなので海外カードも通ります。WOWPASSも韓国カード端末があるため使えます。Tマネー残高は交通・コンビニ専用です。",
@@ -231,7 +280,14 @@
      "es": "En el kiosco de la planta baja se paga con tarjeta; el efectivo se abona aparte en el mostrador. La Guía Michelin indica Visa, Mastercard, Amex, JCB, UnionPay y Diners, así que las tarjetas extranjeras funcionan; WOWPASS también, porque hay terminal de tarjeta coreana. El saldo T-money es solo para transporte y tiendas de conveniencia."
     }
    },
-   "waitTip": "예약은 평일 14:30 이후 30인 이상 단체만. 2인은 칼국수 1 + 만두 1접시가 정석.",
+   "waitTip": {
+    "ko": "예약은 평일 14:30 이후 30인 이상 단체만. 2인은 칼국수 1 + 만두 1접시가 정석.",
+    "en": "Reservations are only for groups of 30 or more after 14:30 on weekdays. For 2 people, 1 kalguksu + 1 plate of dumplings is the standard order.",
+    "ja": "予約は平日14:30以降、30人以上の団体のみ。2人ならカルグクス1＋餃子1皿が定番である。",
+    "tw": "預約僅限平日14:30後的30人以上團體。2人用餐的經典點法是刀削麵1碗＋餃子1盤。",
+    "cn": "预约仅限平日14:30后的30人以上团体。2人用餐的经典点法是刀削面1碗＋饺子1盘。",
+    "es": "Las reservas son solo para grupos de 30 o más después de las 14:30 entre semana. Para 2 personas, lo habitual es 1 kalguksu + 1 plato de dumplings."
+   },
    "orderCard": true,
    "nearbyNos": [
     9,
@@ -324,10 +380,24 @@
    "photoUrl": null,
    "photoLicense": null,
    "photoCredit": null,
-   "discrepancy": "구글 지도는 '예약 불가'로 표기하지만 공식 안내는 평일 14:30 이후 30인 이상 단체만 예약을 받는다. 결제 브랜드는 미쉐린 가이드 기재(Visa·Mastercard·Amex·JCB·UnionPay·Diners) 기준.",
+   "discrepancy": {
+    "ko": "구글 지도는 '예약 불가'로 표기하지만 공식 안내는 평일 14:30 이후 30인 이상 단체만 예약을 받는다. 결제 브랜드는 미쉐린 가이드 기재(Visa·Mastercard·Amex·JCB·UnionPay·Diners) 기준.",
+    "en": "Google Maps marks it as 'no reservations', but official guidance says reservations are taken only for groups of 30 or more after 14:30 on weekdays. Payment brands are based on the Michelin Guide listing (Visa, Mastercard, Amex, JCB, UnionPay, Diners).",
+    "ja": "Googleマップは「予約不可」と表記するが、公式案内では平日14:30以降、30人以上の団体のみ予約を受け付ける。決済ブランドはミシュランガイド記載（Visa・Mastercard・Amex・JCB・UnionPay・Diners）基準である。",
+    "tw": "Google地圖標示「不可預約」，但官方說明為平日14:30後僅接受30人以上團體預約。付款品牌以米其林指南記載（Visa、Mastercard、Amex、JCB、UnionPay、Diners）為準。",
+    "cn": "Google地图标示“不可预约”，但官方说明为平日14:30后仅接受30人以上团体预约。付款品牌以米其林指南记载（Visa、Mastercard、Amex、JCB、UnionPay、Diners）为准。",
+    "es": "Google Maps lo marca como 'sin reservas', pero la información oficial dice que solo se aceptan reservas para grupos de 30 o más después de las 14:30 entre semana. Las marcas de pago se basan en la ficha de la Guía Michelin (Visa, Mastercard, Amex, JCB, UnionPay, Diners)."
+   },
    "soloDining": {
     "ok": true,
-    "minOrder": "1인 1메뉴(칼국수 1그릇부터) — 칼국수에 만두 4개 포함",
+    "minOrder": {
+     "ko": "1인 1메뉴(칼국수 1그릇부터) — 칼국수에 만두 4개 포함",
+     "en": "One menu item per person (from 1 bowl of kalguksu) — kalguksu includes 4 dumplings",
+     "ja": "1人1メニュー（カルグクス1杯から）— カルグクスには餃子4個が含まれる",
+     "tw": "每人一份餐點（刀削麵1碗起）— 刀削麵附餃子4顆",
+     "cn": "每人一份餐点（刀削面1碗起）— 刀削面附饺子4颗",
+     "es": "Un plato por persona (desde 1 cuenco de kalguksu) — el kalguksu incluye 4 dumplings"
+    },
     "note": {
      "en": "Solo diners are common, especially at lunch: order one kalguksu at the ground-floor kiosk and a seat is assigned to you. One bowl is a full meal, and there is no minimum beyond one dish.",
      "ja": "昼は一人客も珍しくありません。1階のキオスクでカルグクス1杯を注文すれば席を案内されます。1杯で十分な量で、1品以上の最低注文もありません。",
@@ -337,8 +407,22 @@
     }
    },
    "peakHours": {
-    "peak": "12:00–14:00 (토 94~100%) · 17:00–18:00 (74%)",
-    "best": "오픈 직후 10:30~11:00(38~71%) 또는 15:00~16:00(71~77%)",
+    "peak": {
+     "ko": "12:00–14:00 (토 94~100%) · 17:00–18:00 (74%)",
+     "en": "12:00–14:00 (Sat 94~100%) · 17:00–18:00 (74%)",
+     "ja": "12:00–14:00（土94~100%）・17:00–18:00（74%）",
+     "tw": "12:00–14:00（週六 94~100%）・17:00–18:00（74%）",
+     "cn": "12:00–14:00（周六 94~100%）·17:00–18:00（74%）",
+     "es": "12:00–14:00 (sáb. 94~100%) · 17:00–18:00 (74%)"
+    },
+    "best": {
+     "ko": "오픈 직후 10:30~11:00(38~71%) 또는 15:00~16:00(71~77%)",
+     "en": "Right after opening 10:30~11:00 (38~71%) or 15:00~16:00 (71~77%)",
+     "ja": "開店直後10:30~11:00（38~71%）または15:00~16:00（71~77%）",
+     "tw": "剛開門 10:30~11:00（38~71%）或 15:00~16:00（71~77%）",
+     "cn": "刚开门 10:30~11:00（38~71%）或 15:00~16:00（71~77%）",
+     "es": "Justo después de abrir, 10:30~11:00 (38~71%), o 15:00~16:00 (71~77%)"
+    },
     "note": {
      "en": "Google's popular times for a Saturday: 12:00 94%, 13:00 100%, 14:00 90%, then 15:00–16:00 back to 71–77% and 20:00 down to 41%. Weekday lunch behaves the same way, so the quiet windows are right after opening and mid-afternoon.",
      "ja": "グーグル人気時間(土曜)：12時94%、13時100%、14時90%。15~16時は71~77%に下がり、20時は41%。平日の昼も同じ傾向なので、開店直後と15時台が狙い目です。",
@@ -348,7 +432,14 @@
     }
    },
    "photoTip": {
-    "bestTime": "오픈 전 10:00~10:30 또는 15:00~16:00 (12~13시 94~100%)",
+    "bestTime": {
+     "ko": "오픈 전 10:00~10:30 또는 15:00~16:00 (12~13시 94~100%)",
+     "en": "Before opening 10:00~10:30 or 15:00~16:00 (12:00–13:00 is 94~100%)",
+     "ja": "開店前10:00~10:30または15:00~16:00（12~13時は94~100%）",
+     "tw": "開門前 10:00~10:30 或 15:00~16:00（12~13時為 94~100%）",
+     "cn": "开门前 10:00~10:30 或 15:00~16:00（12~13时为 94~100%）",
+     "es": "Antes de abrir, 10:00~10:30, o 15:00~16:00 (de 12:00 a 13:00, 94~100%)"
+    },
     "tripod": "unknown",
     "note": {
      "en": "The 129 Toegye-ro facade across from Exit 8 is cleanest before opening or between 15:00 and 16:00, when the queue thins. Inside, the rooms are narrow and busy — ask staff before setting up a tripod.",
@@ -469,8 +560,22 @@
    "rain": false,
    "addrCn": "首尔 中区 明洞街 53",
    "addrZh": "首爾 中區 明洞街 53",
-   "hours": "10:00–22:30 (평일·토·일·공휴일 동일)",
-   "closed": "정기휴무 없음",
+   "hours": {
+    "ko": "10:00–22:30 (평일·토·일·공휴일 동일)",
+    "en": "10:00–22:30 (same on weekdays, Sat, Sun and public holidays)",
+    "ja": "10:00–22:30（平日・土・日・祝日共通）",
+    "tw": "10:00–22:30（平日、週六、週日、國定假日相同）",
+    "cn": "10:00–22:30（平日、周六、周日、法定假日相同）",
+    "es": "10:00–22:30 (igual entre semana, sábados, domingos y festivos)"
+   },
+   "closed": {
+    "ko": "정기휴무 없음",
+    "en": "No regular closing days",
+    "ja": "定期休業なし",
+    "tw": "無定期公休",
+    "cn": "无定期公休",
+    "es": "Sin días de cierre regular"
+   },
    "break": null,
    "sourceUrl": "https://myeongdongtown.oliveyoung.com/ko/",
    "sourceUrls": [
@@ -479,7 +584,14 @@
     "https://korean.visitseoul.net/shopping/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81-%EB%AA%85%EB%8F%99-%ED%94%8C%EB%9E%98%EA%B7%B8%EC%8B%AD/KOP012015",
     "https://lacha.co.kr/korea-guide/ko/olive-young-foreigner-shopping-tips/"
    ],
-   "subway": "4호선 명동역 8번 출구 356m(도보 5분) 또는 2호선 을지로입구역 5번 출구",
+   "subway": {
+    "ko": "4호선 명동역 8번 출구 356m(도보 5분) 또는 2호선 을지로입구역 5번 출구",
+    "en": "356m (5-minute walk) from Exit 8 of Myeongdong Station (Line 4), or Exit 5 of Euljiro Entrance Station (Line 2)",
+    "ja": "4号線 明洞駅8番出口から356m（徒歩5分）、または2号線 乙支路入口駅5番出口",
+    "tw": "4號線明洞站8號出口356m（步行5分鐘），或2號線乙支路入口站5號出口",
+    "cn": "4号线明洞站8号出口356m（步行5分钟），或2号线乙支路入口站5号出口",
+    "es": "A 356m (5 minutos a pie) de la salida 8 de la estación Myeongdong (línea 4), o salida 5 de la estación Euljiro Entrance (línea 2)"
+   },
    "priceRange": null,
    "payment": {
     "overseasCard": "ok",
@@ -487,8 +599,22 @@
     "tmoney": "no",
     "wowpass": "ok",
     "applePay": "ok",
-    "other": "위챗페이·알리페이·유니온페이·LINE Pay·기프트카드·즉시환급(1.5만원↑·여권 실물)",
-    "raw": "카드·현금·위챗페이·알리페이 / 1.5만원 이상 즉시환급(실물 여권)",
+    "other": {
+     "ko": "위챗페이·알리페이·유니온페이·LINE Pay·기프트카드·즉시환급(1.5만원↑·여권 실물)",
+     "en": "WeChat Pay · Alipay · UnionPay · LINE Pay · Gift cards · Instant tax refund (₩15,000 or more · physical passport)",
+     "ja": "WeChat Pay・Alipay・UnionPay・LINE Pay・ギフトカード・即時還付（1.5万ウォン以上・パスポート実物）",
+     "tw": "微信支付・支付寶・銀聯・LINE Pay・禮品卡・即時退稅（₩15,000以上・護照正本）",
+     "cn": "微信支付·支付宝·银联·LINE Pay·礼品卡·即时退税（₩15,000以上·护照原件）",
+     "es": "WeChat Pay · Alipay · UnionPay · LINE Pay · Tarjetas regalo · Devolución instantánea de impuestos (₩15,000 o más · pasaporte físico)"
+    },
+    "raw": {
+     "ko": "카드·현금·위챗페이·알리페이 / 1.5만원 이상 즉시환급(실물 여권)",
+     "en": "Card · Cash · WeChat Pay · Alipay / Instant tax refund for ₩15,000 or more (physical passport)",
+     "ja": "カード・現金・WeChat Pay・Alipay／1.5万ウォン以上で即時還付（パスポート実物）",
+     "tw": "刷卡・現金・微信支付・支付寶／₩15,000以上即時退稅（護照正本）",
+     "cn": "刷卡·现金·微信支付·支付宝／₩15,000以上即时退税（护照原件）",
+     "es": "Tarjeta · Efectivo · WeChat Pay · Alipay / Devolución instantánea de impuestos desde ₩15,000 (pasaporte físico)"
+    },
     "note": {
      "en": "The official store page lists instant tax refund, mobile pay (WeChat Pay, Alipay and others), gift cards and foreign-language staff; staffed counters take card and cash, while self-checkouts take neither cash nor vouchers. Foreign Visa/Mastercard and Apple Pay with a foreign card are confirmed in Olive Young stores (NFC terminals nationwide since Feb 2024), and WOWPASS works like any domestic card.",
      "ja": "公式店舗ページの案内は即時免税、簡易決済(WeChat Pay・Alipayほか)、ギフトカード、外国語対応。有人レジはカードも現金も可(セルフレジは現金・商品券不可)。海外Visa/Mastercardと海外カード登録のApple Payは店頭で確認済み(NFC端末は2024年2月に全国導入)、WOWPASSも国内カード同様に使えます。",
@@ -497,7 +623,14 @@
      "es": "La página oficial de la tienda anuncia devolución inmediata de impuestos, pagos móviles (WeChat Pay, Alipay y otros), tarjetas regalo y personal en varios idiomas; los mostradores aceptan tarjeta y efectivo (las cajas automáticas no admiten efectivo ni vales). Visa/Mastercard extranjeras y Apple Pay con tarjeta extranjera están confirmados en tiendas Olive Young (terminales NFC en todo el país desde feb. 2024); WOWPASS funciona como cualquier tarjeta coreana."
     }
    },
-   "waitTip": "예약 없이 현장 입장. 세금 환급은 1.5만원 이상이면 계산대 즉시, 사후 환급은 2층 GTF 데스크.",
+   "waitTip": {
+    "ko": "예약 없이 현장 입장. 세금 환급은 1.5만원 이상이면 계산대 즉시, 사후 환급은 2층 GTF 데스크.",
+    "en": "Walk-in entry without reservation. Tax refund is instant at the checkout for ₩15,000 or more; post-purchase refunds are at the GTF desk on 2F.",
+    "ja": "予約なしで現地入場できる。税金還付は1.5万ウォン以上ならレジで即時、事後還付は2階GTFデスクである。",
+    "tw": "無需預約，現場入場。₩15,000以上可在收銀台即時退稅；事後退稅在2樓 GTF 櫃台。",
+    "cn": "无需预约，现场入场。₩15,000以上可在收银台即时退税；事后退税在2楼 GTF 柜台。",
+    "es": "Entrada en el lugar sin reserva. La devolución de impuestos es instantánea en caja desde ₩15,000; las devoluciones posteriores se hacen en el mostrador GTF de la planta 2."
+   },
    "orderCard": false,
    "nearbyNos": [
     4,
@@ -608,11 +741,32 @@
    "photoUrl": null,
    "photoLicense": null,
    "photoCredit": null,
-   "discrepancy": "공식 매장 페이지는 간편결제(위챗페이·알리페이 등)만 적고 카드 브랜드를 명시하지 않지만, 보도자료·현장 확인으로 해외 Visa·Mastercard와 해외카드 애플페이 사용이 확인됨.",
+   "discrepancy": {
+    "ko": "공식 매장 페이지는 간편결제(위챗페이·알리페이 등)만 적고 카드 브랜드를 명시하지 않지만, 보도자료·현장 확인으로 해외 Visa·Mastercard와 해외카드 애플페이 사용이 확인됨.",
+    "en": "The official store page lists only simple payments (WeChat Pay, Alipay, etc.) and does not specify card brands, but press releases and on-site checks confirm that foreign Visa and Mastercard and Apple Pay with foreign cards can be used.",
+    "ja": "公式店舗ページは簡易決済（WeChat Pay・Alipayなど）のみを記しカードブランドを明示しないが、報道資料・現地確認により海外Visa・Mastercardと海外カードでのApple Pay使用が確認されている。",
+    "tw": "官方門市頁面僅列出行動支付（微信支付、支付寶等），未明示卡別品牌，但新聞稿與現場確認顯示可使用海外 Visa、Mastercard 及海外卡 Apple Pay。",
+    "cn": "官方门店页面仅列出移动支付（微信支付、支付宝等），未明示卡品牌，但新闻稿与现场确认显示可使用海外 Visa、Mastercard 及海外卡 Apple Pay。",
+    "es": "La página oficial de la tienda solo indica pagos sencillos (WeChat Pay, Alipay, etc.) y no especifica marcas de tarjeta, pero comunicados de prensa y comprobaciones en el lugar confirman que se pueden usar Visa y Mastercard extranjeras y Apple Pay con tarjetas extranjeras."
+   },
    "soloDining": null,
    "peakHours": {
-    "peak": "18:00–20:00 (토 96~100%) · 16:00부터 82%",
-    "best": "오픈 직후 10:00~11:00(29~45%) 또는 22:00 이후(48%)",
+    "peak": {
+     "ko": "18:00–20:00 (토 96~100%) · 16:00부터 82%",
+     "en": "18:00–20:00 (Sat 96~100%) · 82% from 16:00",
+     "ja": "18:00–20:00（土96~100%）・16:00から82%",
+     "tw": "18:00–20:00（週六 96~100%）・16:00起 82%",
+     "cn": "18:00–20:00（周六 96~100%）·16:00起 82%",
+     "es": "18:00–20:00 (sáb. 96~100%) · 82% desde las 16:00"
+    },
+    "best": {
+     "ko": "오픈 직후 10:00~11:00(29~45%) 또는 22:00 이후(48%)",
+     "en": "Right after opening 10:00~11:00 (29~45%) or after 22:00 (48%)",
+     "ja": "開店直後10:00~11:00（29~45%）または22:00以降（48%）",
+     "tw": "剛開門 10:00~11:00（29~45%）或 22:00 後（48%）",
+     "cn": "刚开门 10:00~11:00（29~45%）或 22:00 后（48%）",
+     "es": "Justo después de abrir, 10:00~11:00 (29~45%), o después de las 22:00 (48%)"
+    },
     "note": {
      "en": "Google's Saturday curve climbs all afternoon — 16:00 82%, 17:00 89%, 18:00 96%, 19:00 100% — and falls to 48% at 22:00. Come at opening or after 22:00; checkout queues peak in that same evening window.",
      "ja": "土曜のグーグル人気時間は午後ずっと上がり、16時82%、17時89%、18時96%、19時100%、22時48%。開店直後か22時以降が快適で、レジ待ちも夕方に集中します。",
@@ -622,7 +776,14 @@
     }
    },
    "photoTip": {
-    "bestTime": "오픈 직후 10:00~11:00 (18~20시 96~100%)",
+    "bestTime": {
+     "ko": "오픈 직후 10:00~11:00 (18~20시 96~100%)",
+     "en": "Right after opening 10:00~11:00 (18:00–20:00 is 96~100%)",
+     "ja": "開店直後10:00~11:00（18~20時は96~100%）",
+     "tw": "剛開門 10:00~11:00（18~20時為 96~100%）",
+     "cn": "刚开门 10:00~11:00（18~20时为 96~100%）",
+     "es": "Justo después de abrir, 10:00~11:00 (de 18:00 a 20:00, 96~100%)"
+    },
     "tripod": "unknown",
     "note": {
      "en": "The two-storey shelf wall behind the escalator is the shot; take it at opening (10:00–11:00, 29–45% busy), because 18:00–20:00 reaches 96–100%. Aisles clear again after 22:00, and a tripod in the aisle needs staff permission.",
@@ -654,8 +815,22 @@
    "rain": false,
    "addrCn": "首尔 中区 南大门市场4街 21",
    "addrZh": "首爾 中區 南大門市場4街 21",
-   "hours": "상가별 상이 (본시장 06:00~23:00, 점포 자율)",
-   "closed": "매주 일요일 정기휴일 (외향 점포는 자율영업)",
+   "hours": {
+    "ko": "상가별 상이 (본시장 06:00~23:00, 점포 자율)",
+    "en": "Varies by shopping arcade (main market 06:00~23:00, shops at their own discretion)",
+    "ja": "商店街により異なる（本市場06:00~23:00、店は自主営業）",
+    "tw": "依商場而異（本市場06:00~23:00，店家自行營業）",
+    "cn": "依商场而异（本市场06:00~23:00，店家自行营业）",
+    "es": "Varía según la galería comercial (mercado principal 06:00~23:00, tiendas por decisión propia)"
+   },
+   "closed": {
+    "ko": "매주 일요일 정기휴일 (외향 점포는 자율영업)",
+    "en": "Regular closing day every Sunday (outward-facing shops may open at their own discretion)",
+    "ja": "毎週日曜日が定期休日（外向きの店は自主営業）",
+    "tw": "每週日定期公休（外圍店家可自行營業）",
+    "cn": "每周日定期公休（外围店家可自行营业）",
+    "es": "Día de cierre regular todos los domingos (las tiendas orientadas hacia fuera pueden abrir por decisión propia)"
+   },
    "break": null,
    "sourceUrl": "https://www.namdaemunmarket.co.kr/01_int/04.php",
    "sourceUrls": [
@@ -663,7 +838,14 @@
     "https://www.namdaemunmarket.co.kr/01_int/01.php",
     "https://korean.visitseoul.net/shopping/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5/KOP000085"
    ],
-   "subway": "4호선 회현역 5번 출구에서 17m · 6·7번 출구 도보 5분",
+   "subway": {
+    "ko": "4호선 회현역 5번 출구에서 17m · 6·7번 출구 도보 5분",
+    "en": "17m from Exit 5 of Hoehyeon Station (Line 4) · 5-minute walk from Exits 6 and 7",
+    "ja": "4号線 会賢駅5番出口から17m・6・7番出口から徒歩5分",
+    "tw": "4號線會賢站5號出口17m・6、7號出口步行5分鐘",
+    "cn": "4号线会贤站5号出口17m·6、7号出口步行5分钟",
+    "es": "A 17m de la salida 5 de la estación Hoehyeon (línea 4) · 5 minutos a pie desde las salidas 6 y 7"
+   },
    "priceRange": null,
    "payment": {
     "overseasCard": "ok",
@@ -671,8 +853,22 @@
     "tmoney": "no",
     "wowpass": "unknown",
     "applePay": "unknown",
-    "other": "온누리상품권 가맹 907곳(디지털 873곳) · 계좌이체",
-    "raw": "대부분 카드·현금·계좌이체 / 온누리상품권 가맹 907곳(디지털 873곳)",
+    "other": {
+     "ko": "온누리상품권 가맹 907곳(디지털 873곳) · 계좌이체",
+     "en": "907 shops accept Onnuri gift certificates (873 digital) · Bank transfer",
+     "ja": "オンヌリ商品券加盟907店（デジタル873店）・口座振替",
+     "tw": "907家店接受 Onnuri 商品券（數位873家）・轉帳",
+     "cn": "907家店接受 Onnuri 商品券（数字873家）·转账",
+     "es": "907 tiendas aceptan vales Onnuri (873 digitales) · Transferencia bancaria"
+    },
+    "raw": {
+     "ko": "대부분 카드·현금·계좌이체 / 온누리상품권 가맹 907곳(디지털 873곳)",
+     "en": "Mostly card · cash · bank transfer / 907 shops accept Onnuri gift certificates (873 digital)",
+     "ja": "大部分がカード・現金・口座振替／オンヌリ商品券加盟907店（デジタル873店）",
+     "tw": "大多可刷卡・現金・轉帳／907家店接受 Onnuri 商品券（數位873家）",
+     "cn": "大多可刷卡·现金·转账／907家店接受 Onnuri 商品券（数字873家）",
+     "es": "En su mayoría tarjeta · efectivo · transferencia bancaria / 907 tiendas aceptan vales Onnuri (873 digitales)"
+    },
     "note": {
      "en": "Cash is the safe default: foreign visitors report that the bigger shops take cards, while street vendors ask for cash or add a card surcharge. Onnuri gift certificates work at about 907 merchants (873 digital). T-money is transport-only, and WOWPASS and card acceptance differ stall by stall.",
      "ja": "現金が安全です。大きい店はカード可、路上の店は現金かカード割増という外国人客の報告があります。オンヌリ商品券は約907店(デジタル873店)で使え、Tマネーは交通専用。WOWPASSやカードの可否は店ごとに異なります。",
@@ -681,7 +877,14 @@
      "es": "El efectivo es lo seguro: visitantes extranjeros cuentan que las tiendas grandes aceptan tarjeta, pero los puestos piden efectivo o recargan por tarjeta. Los vales Onnuri se aceptan en unos 907 comercios (873 digitales). T-money es solo para transporte; WOWPASS y tarjeta varían puesto a puesto."
     }
    },
-   "waitTip": "오전 방문이 유리. 인기 품목은 일찍 품절되고 저녁엔 닫는 점포가 많으며, 일요일은 대부분 휴무.",
+   "waitTip": {
+    "ko": "오전 방문이 유리. 인기 품목은 일찍 품절되고 저녁엔 닫는 점포가 많으며, 일요일은 대부분 휴무.",
+    "en": "A morning visit is advantageous. Popular items sell out early, many shops close in the evening, and most are closed on Sundays.",
+    "ja": "午前の訪問が有利である。人気商品は早く売り切れ、夕方は閉まる店が多く、日曜日は大部分が休業である。",
+    "tw": "上午造訪較有利。熱門商品很快售完，傍晚許多店打烊，週日大多休息。",
+    "cn": "上午造访较有利。热门商品很快售完，傍晚许多店打烊，周日大多休息。",
+    "es": "Conviene visitarlo por la mañana. Los artículos populares se agotan pronto, muchas tiendas cierran por la tarde y la mayoría cierra los domingos."
+   },
    "orderCard": true,
    "nearbyNos": [
     21,
@@ -792,11 +995,32 @@
    "photoUrl": null,
    "photoLicense": null,
    "photoCredit": null,
-   "discrepancy": "구글 지도는 일요일 휴무·토요일 17시 이후 0%(마감)로 표기하고, 공식 안내는 본시장 06:00~23:00·매주 일요일 정기휴일 — 토요일 오후 단축 운영이 실제에 가깝다.",
+   "discrepancy": {
+    "ko": "구글 지도는 일요일 휴무·토요일 17시 이후 0%(마감)로 표기하고, 공식 안내는 본시장 06:00~23:00·매주 일요일 정기휴일 — 토요일 오후 단축 운영이 실제에 가깝다.",
+    "en": "Google Maps marks it closed on Sundays and 0% (closed) after 17:00 on Saturdays, while official guidance says the main market is 06:00~23:00 with a regular closing day every Sunday — shorter Saturday afternoon hours are closer to reality.",
+    "ja": "Googleマップは日曜日休業・土曜日17時以降0%（閉店）と表記し、公式案内は本市場06:00~23:00・毎週日曜日定期休日である — 土曜日午後の短縮営業が実態に近い。",
+    "tw": "Google地圖標示週日休息、週六17時後0%（打烊），官方說明則為本市場06:00~23:00、每週日定期公休 — 週六下午縮短營業較接近實際情況。",
+    "cn": "Google地图标示周日休息、周六17时后0%（打烊），官方说明则为本市场06:00~23:00、每周日定期公休 — 周六下午缩短营业较接近实际情况。",
+    "es": "Google Maps lo marca cerrado los domingos y 0% (cerrado) después de las 17:00 los sábados, mientras que la información oficial dice que el mercado principal abre 06:00~23:00 con cierre regular todos los domingos; el horario reducido del sábado por la tarde se acerca más a la realidad."
+   },
    "soloDining": null,
    "peakHours": {
-    "peak": "12:00–15:00 (토 87~100%)",
-    "best": "오전 09:00~10:00(26~45%) — 상품·먹거리가 가장 많은 시간",
+    "peak": {
+     "ko": "12:00–15:00 (토 87~100%)",
+     "en": "12:00–15:00 (Sat 87~100%)",
+     "ja": "12:00–15:00（土87~100%）",
+     "tw": "12:00–15:00（週六 87~100%）",
+     "cn": "12:00–15:00（周六 87~100%）",
+     "es": "12:00–15:00 (sáb. 87~100%)"
+    },
+    "best": {
+     "ko": "오전 09:00~10:00(26~45%) — 상품·먹거리가 가장 많은 시간",
+     "en": "Morning 09:00~10:00 (26~45%) — when there are the most products and food",
+     "ja": "午前09:00~10:00（26~45%）— 商品・食べ物が最も多い時間",
+     "tw": "上午 09:00~10:00（26~45%）— 商品與美食最多的時間",
+     "cn": "上午 09:00~10:00（26~45%）— 商品与美食最多的时间",
+     "es": "Por la mañana 09:00~10:00 (26~45%) — cuando hay más productos y comida"
+    },
     "note": {
      "en": "On Saturdays the market climbs from 68% at 11:00 to a 100% peak at 14:00 and empties after 16:00 — Google shows 0% from 17:00 because most halls shut, and it is closed on Sundays. Morning is when both stock and food stalls are fullest.",
      "ja": "土曜は11時68%から14時に100%まで上がり、16時を過ぎると人が引きます。17時以降は0%表示で大半の館が閉まり、日曜は休みです。品揃えも食堂も午前が一番充実します。",
@@ -806,7 +1030,14 @@
     }
    },
    "photoTip": {
-    "bestTime": "오전 09:00~10:00 (정오~15시 87~100%)",
+    "bestTime": {
+     "ko": "오전 09:00~10:00 (정오~15시 87~100%)",
+     "en": "Morning 09:00~10:00 (12:00–15:00 is 87~100%)",
+     "ja": "午前09:00~10:00（正午~15時は87~100%）",
+     "tw": "上午 09:00~10:00（正午~15時為 87~100%）",
+     "cn": "上午 09:00~10:00（正午~15时为 87~100%）",
+     "es": "Por la mañana 09:00~10:00 (de 12:00 a 15:00, 87~100%)"
+    },
     "tripod": "unknown",
     "note": {
      "en": "The lane from Sungnyemun to the market gate fits the stone gate and the market signs in one frame; shoot in the morning (26–45% at 09:00–10:00) before the 87–100% midday crowd. A tripod in the narrow covered alleys blocks shoppers — ask first.",
@@ -937,8 +1168,22 @@
    "rain": false,
    "addrCn": "首尔 麻浦区 卧山路 94",
    "addrZh": "首爾 麻浦區 臥山路 94",
-   "hours": "24시간 통행 가능(거리) · 상점별 영업시간 상이",
-   "closed": "없음 (상점별 상이)",
+   "hours": {
+    "ko": "24시간 통행 가능(거리) · 상점별 영업시간 상이",
+    "en": "Passable 24 hours (street) · Shop hours vary",
+    "ja": "24時間通行可能（通り）・店の営業時間は異なる",
+    "tw": "24小時可通行（街道）・店家營業時間各異",
+    "cn": "24小时可通行（街道）·店家营业时间各异",
+    "es": "Transitable las 24 horas (calle) · El horario de las tiendas varía"
+   },
+   "closed": {
+    "ko": "없음 (상점별 상이)",
+    "en": "None (varies by shop)",
+    "ja": "なし（店により異なる）",
+    "tw": "無（依店家而異）",
+    "cn": "无（依店家而异）",
+    "es": "Ninguno (varía según el local)"
+   },
    "break": null,
    "sourceUrl": "https://korean.visitseoul.net/attractions/%ED%99%8D%EB%8C%80%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC/KON033071",
    "sourceUrls": [
@@ -946,7 +1191,14 @@
     "https://mbs.mapo.go.kr/mapoapp/hotnews_view.asp?idx=1765",
     "https://www.yna.co.kr/view/AKR20240425067800004"
    ],
-   "subway": "2호선·공항철도·경의중앙선 홍대입구역 9번 출구(마포관광정보센터·거리 입구) · 남단 홍익대 방향까지 약 1.1km",
+   "subway": {
+    "ko": "2호선·공항철도·경의중앙선 홍대입구역 9번 출구(마포관광정보센터·거리 입구) · 남단 홍익대 방향까지 약 1.1km",
+    "en": "Exit 9 of Hongik Univ. Station (Line 2, Airport Railroad, Gyeongui–Jungang Line) (Mapo Tourist Information Center and street entrance) · About 1.1km to the southern end toward Hongik University",
+    "ja": "2号線・空港鉄道・京義中央線 弘大入口駅9番出口（麻浦観光情報センター・通り入口）・南端の弘益大学方向まで約1.1km",
+    "tw": "2號線・機場鐵路・京義中央線弘大入口站9號出口（麻浦觀光資訊中心・街道入口）・至南端弘益大學方向約1.1km",
+    "cn": "2号线·机场铁路·京义中央线弘大入口站9号出口（麻浦观光信息中心·街道入口）·至南端弘益大学方向约1.1km",
+    "es": "Salida 9 de la estación Hongik Univ. (línea 2, Airport Railroad, línea Gyeongui–Jungang) (centro de información turística de Mapo y entrada de la calle) · Unos 1.1km hasta el extremo sur hacia la Universidad Hongik"
+   },
    "priceRange": null,
    "payment": {
     "overseasCard": "unknown",
@@ -954,8 +1206,22 @@
     "tmoney": "no",
     "wowpass": "unknown",
     "applePay": "unknown",
-    "other": "점포별 상이(카드·현금·간편결제)",
-    "raw": "점포별 상이 (카드·현금·간편결제)",
+    "other": {
+     "ko": "점포별 상이(카드·현금·간편결제)",
+     "en": "Varies by shop (card, cash, simple payment)",
+     "ja": "店により異なる（カード・現金・簡易決済）",
+     "tw": "依店家而異（刷卡、現金、行動支付）",
+     "cn": "依店家而异（刷卡、现金、移动支付）",
+     "es": "Varía según el local (tarjeta, efectivo, pago sencillo)"
+    },
+    "raw": {
+     "ko": "점포별 상이 (카드·현금·간편결제)",
+     "en": "Varies by shop (card, cash, simple payment)",
+     "ja": "店により異なる（カード・現金・簡易決済）",
+     "tw": "依店家而異（刷卡、現金、行動支付）",
+     "cn": "依店家而异（刷卡、现金、移动支付）",
+     "es": "Varía según el local (tarjeta, efectivo, pago sencillo)"
+    },
     "note": {
      "en": "Shops set their own rules: most take cards and mobile pay, street stalls mostly cash. T-money balance works only on transport and at convenience stores, and WOWPASS depends on whether the shop has a card terminal — carry some won for stalls.",
      "ja": "店ごとに異なり、多くの店はカードとスマホ決済、路上の屋台は現金が中心。Tマネー残高は交通とコンビニ専用で、WOWPASSはカード端末の有無次第。屋台用に現金も少し持って。",
@@ -1069,11 +1335,32 @@
    "photoUrl": null,
    "photoLicense": null,
    "photoCredit": null,
-   "discrepancy": "구글 지도 '홍대 쇼핑거리'는 11:00~21:00으로 표기하나 이는 상점 영업시간이고, 거리 자체는 24시간 통행 가능.",
+   "discrepancy": {
+    "ko": "구글 지도 '홍대 쇼핑거리'는 11:00~21:00으로 표기하나 이는 상점 영업시간이고, 거리 자체는 24시간 통행 가능.",
+    "en": "Google Maps lists 'Hongdae Shopping Street' as 11:00~21:00, but that is shop hours; the street itself is passable 24 hours.",
+    "ja": "Googleマップの「弘大ショッピング通り」は11:00~21:00と表記されるが、これは店の営業時間であり、通り自体は24時間通行可能である。",
+    "tw": "Google地圖的「弘大購物街」標示為11:00~21:00，但那是店家營業時間，街道本身24小時可通行。",
+    "cn": "Google地图的“弘大购物街”标示为11:00~21:00，但那是店家营业时间，街道本身24小时可通行。",
+    "es": "Google Maps indica 'Hongdae Shopping Street' como 11:00~21:00, pero ese es el horario de las tiendas; la calle en sí es transitable las 24 horas."
+   },
    "soloDining": null,
    "peakHours": {
-    "peak": "18:00–20:00 (토 99~100%) · 16:00부터 90%",
-    "best": "11:00~13:00(26~56%) — 해질 무렵부터 버스킹 인파",
+    "peak": {
+     "ko": "18:00–20:00 (토 99~100%) · 16:00부터 90%",
+     "en": "18:00–20:00 (Sat 99~100%) · 90% from 16:00",
+     "ja": "18:00–20:00（土99~100%）・16:00から90%",
+     "tw": "18:00–20:00（週六 99~100%）・16:00起 90%",
+     "cn": "18:00–20:00（周六 99~100%）·16:00起 90%",
+     "es": "18:00–20:00 (sáb. 99~100%) · 90% desde las 16:00"
+    },
+    "best": {
+     "ko": "11:00~13:00(26~56%) — 해질 무렵부터 버스킹 인파",
+     "en": "11:00~13:00 (26~56%) — busking crowds from dusk",
+     "ja": "11:00~13:00（26~56%）— 日暮れ頃から路上ライブの人混み",
+     "tw": "11:00~13:00（26~56%）— 黃昏起街頭表演人潮",
+     "cn": "11:00~13:00（26~56%）— 黄昏起街头表演人潮",
+     "es": "11:00~13:00 (26~56%) — multitudes por las actuaciones callejeras desde el anochecer"
+    },
     "note": {
      "en": "Google's Saturday curve runs 82% at 15:00, 90% at 16:00, 95% at 17:00, 99% at 18:00 and 100% at 19:00, then 0% from 21:00 when the shops close. Buskers gather the crowd in that same evening window; before noon (26–56%) the street is easy to walk and to photograph.",
      "ja": "土曜は15時82%、16時90%、17時95%、18時99%、19時100%と上がり、店が閉まる21時以降は0%。バスキングも同じ夕方に人を集めるので、散策や写真は正午前(26~56%)が楽です。",
@@ -1083,7 +1370,14 @@
     }
    },
    "photoTip": {
-    "bestTime": "해질 무렵 18:00~19:00 · 빈 거리는 11:00 이전",
+    "bestTime": {
+     "ko": "해질 무렵 18:00~19:00 · 빈 거리는 11:00 이전",
+     "en": "Dusk 18:00~19:00 · For an empty street, before 11:00",
+     "ja": "日暮れ18:00~19:00・空いた通りは11:00以前",
+     "tw": "黃昏 18:00~19:00・想拍空街道請在 11:00 前",
+     "cn": "黄昏 18:00~19:00·想拍空街道请在 11:00 前",
+     "es": "Anochecer 18:00~19:00 · Para una calle vacía, antes de las 11:00"
+    },
     "tripod": "ok",
     "note": {
      "en": "Blue hour on the busking zone and the neon main lane (18:00–19:00) is the postcard shot; for an empty street come before 11:00. It is open pedestrian ground with no posted tripod rule, but keep the tripod clear of the performance circle.",
@@ -1115,8 +1409,22 @@
    "rain": false,
    "addrCn": "首尔 龙山区 南山公园路 105",
    "addrZh": "首爾 龍山區 南山公園路 105",
-   "hours": "평일 10:00–22:30 · 주말·공휴일 10:00–23:00 (입장 마감 30분 전)",
-   "closed": "연중무휴 · 단 2027-01~03 리뉴얼 휴장 예정",
+   "hours": {
+    "ko": "평일 10:00–22:30 · 주말·공휴일 10:00–23:00 (입장 마감 30분 전)",
+    "en": "Weekdays 10:00–22:30 · Weekends and public holidays 10:00–23:00 (last entry 30 minutes before closing)",
+    "ja": "平日10:00–22:30・週末・祝日10:00–23:00（入場締切は30分前）",
+    "tw": "平日 10:00–22:30・週末與國定假日 10:00–23:00（最後入場為閉館前30分鐘）",
+    "cn": "平日 10:00–22:30·周末与法定假日 10:00–23:00（最后入场为闭馆前30分钟）",
+    "es": "Entre semana 10:00–22:30 · Fines de semana y festivos 10:00–23:00 (última entrada 30 minutos antes del cierre)"
+   },
+   "closed": {
+    "ko": "연중무휴 · 단 2027-01~03 리뉴얼 휴장 예정",
+    "en": "Open year-round · However, scheduled to close for renovation Jan–Mar 2027",
+    "ja": "年中無休・ただし2027年1〜3月リニューアル休館予定",
+    "tw": "全年無休・但預計2027年1至3月整修休館",
+    "cn": "全年无休·但预计2027年1至3月整修休馆",
+    "es": "Abierto todo el año · Sin embargo, cierre previsto por renovación de enero a marzo de 2027"
+   },
    "break": null,
    "sourceUrl": "https://www.seoultower.co.kr/intro/faq",
    "sourceUrls": [
@@ -1125,15 +1433,36 @@
     "https://www.namsancablecar.com/usage",
     "https://inside.ytn.co.kr/news/view.php?id=1082&page=1&sort=3"
    ],
-   "subway": "4호선 명동역 3번 출구에서 케이블카 승강장까지 도보 18분(1.0km) · 명동역 1번 출구 무료 셔틀 12:00~20:30",
-   "priceRange": "전망대 성인 ₩29,000·소인 ₩23,000 / 케이블카 왕복 ₩15,000·편도 ₩12,000",
+   "subway": {
+    "ko": "4호선 명동역 3번 출구에서 케이블카 승강장까지 도보 18분(1.0km) · 명동역 1번 출구 무료 셔틀 12:00~20:30",
+    "en": "18-minute walk (1.0km) from Exit 3 of Myeongdong Station (Line 4) to the cable car station · Free shuttle from Exit 1 of Myeongdong Station 12:00~20:30",
+    "ja": "4号線 明洞駅3番出口からケーブルカー乗り場まで徒歩18分（1.0km）・明洞駅1番出口から無料シャトル12:00~20:30",
+    "tw": "4號線明洞站3號出口步行18分鐘（1.0km）至纜車站・明洞站1號出口免費接駁車 12:00~20:30",
+    "cn": "4号线明洞站3号出口步行18分钟（1.0km）至缆车站·明洞站1号出口免费接驳车 12:00~20:30",
+    "es": "18 minutos a pie (1.0km) desde la salida 3 de la estación Myeongdong (línea 4) hasta la estación del teleférico · Autobús lanzadera gratuito desde la salida 1 de la estación Myeongdong 12:00~20:30"
+   },
+   "priceRange": {
+    "ko": "전망대 성인 ₩29,000·소인 ₩23,000 / 케이블카 왕복 ₩15,000·편도 ₩12,000",
+    "en": "Observatory adult ₩29,000, child ₩23,000 / Cable car round trip ₩15,000, one way ₩12,000",
+    "ja": "展望台 大人₩29,000・小人₩23,000／ケーブルカー往復₩15,000・片道₩12,000",
+    "tw": "展望台成人 ₩29,000、兒童 ₩23,000／纜車來回 ₩15,000、單程 ₩12,000",
+    "cn": "观景台成人 ₩29,000、儿童 ₩23,000／缆车往返 ₩15,000、单程 ₩12,000",
+    "es": "Observatorio: adulto ₩29,000, niño ₩23,000 / Teleférico ida y vuelta ₩15,000, solo ida ₩12,000"
+   },
    "payment": {
     "overseasCard": "unknown",
     "cash": "unknown",
     "tmoney": "no",
     "wowpass": "ok",
     "applePay": "unknown",
-    "other": "공식 홈페이지 예매·현장 발권(Klook 등 제휴 채널)",
+    "other": {
+     "ko": "공식 홈페이지 예매·현장 발권(Klook 등 제휴 채널)",
+     "en": "Booking on the official website and on-site ticketing (affiliate channels such as Klook)",
+     "ja": "公式ホームページ予約・現地発券（Klookなどの提携チャネル）",
+     "tw": "官方網站預約・現場購票（Klook 等合作渠道）",
+     "cn": "官方网站预约·现场购票（Klook 等合作渠道）",
+     "es": "Reserva en la web oficial y venta en el lugar (canales asociados como Klook)"
+    },
     "raw": null,
     "note": {
      "en": "Google lists credit cards, debit cards and NFC mobile payments for the tower, so a domestic card terminal exists and WOWPASS works with it. Whether the ticket desk takes cash, and foreign-issued cards specifically, is not published — buy online in advance or bring a card. T-money balance does not work here.",
@@ -1143,7 +1472,14 @@
      "es": "Google indica tarjetas de crédito, de débito y pagos móviles NFC, así que hay terminal de tarjeta coreana y WOWPASS funciona. No se publica si la taquilla acepta efectivo ni si acepta tarjetas extranjeras: compra online o lleva tarjeta. El saldo T-money no sirve aquí."
     }
    },
-   "waitTip": "전망대는 예약 없이 당일권. 케이블카는 현장 발권만 되고 주말·성수기엔 대기가 길다 — 명동역 1번 출구 무료 셔틀이 대안.",
+   "waitTip": {
+    "ko": "전망대는 예약 없이 당일권. 케이블카는 현장 발권만 되고 주말·성수기엔 대기가 길다 — 명동역 1번 출구 무료 셔틀이 대안.",
+    "en": "The observatory sells same-day tickets without reservation. The cable car is on-site ticketing only and waits are long on weekends and in peak season — the free shuttle from Exit 1 of Myeongdong Station is an alternative.",
+    "ja": "展望台は予約なしで当日券である。ケーブルカーは現地発券のみで、週末・繁忙期は待ち時間が長い — 明洞駅1番出口の無料シャトルが代替手段である。",
+    "tw": "展望台無需預約，售當日票。纜車僅現場購票，週末與旺季等候時間長 — 明洞站1號出口的免費接駁車是替代方案。",
+    "cn": "观景台无需预约，售当日票。缆车仅现场购票，周末与旺季等候时间长 — 明洞站1号出口的免费接驳车是替代方案。",
+    "es": "El observatorio vende entradas del mismo día sin reserva. El teleférico solo vende billetes en el lugar y las esperas son largas los fines de semana y en temporada alta; la lanzadera gratuita desde la salida 1 de la estación Myeongdong es una alternativa."
+   },
    "orderCard": false,
    "nearbyNos": [
     4,
@@ -1251,8 +1587,22 @@
    "discrepancy": null,
    "soloDining": null,
    "peakHours": {
-    "peak": "14:00–18:00 (토 96~100%)",
-    "best": "10:00~11:00(46~66%) 또는 21:00 이후(57%→35%)",
+    "peak": {
+     "ko": "14:00–18:00 (토 96~100%)",
+     "en": "14:00–18:00 (Sat 96~100%)",
+     "ja": "14:00–18:00（土96~100%）",
+     "tw": "14:00–18:00（週六 96~100%）",
+     "cn": "14:00–18:00（周六 96~100%）",
+     "es": "14:00–18:00 (sáb. 96~100%)"
+    },
+    "best": {
+     "ko": "10:00~11:00(46~66%) 또는 21:00 이후(57%→35%)",
+     "en": "10:00~11:00 (46~66%) or after 21:00 (57%→35%)",
+     "ja": "10:00~11:00（46~66%）または21:00以降（57%→35%）",
+     "tw": "10:00~11:00（46~66%）或 21:00 後（57%→35%）",
+     "cn": "10:00~11:00（46~66%）或 21:00 后（57%→35%）",
+     "es": "10:00~11:00 (46~66%) o después de las 21:00 (57%→35%)"
+    },
     "note": {
      "en": "Saturday peaks from 14:00 to 18:00 (96–100%), and the sunset hour is the worst — the cable-car queue builds from about 17:00. At 10:00 it is 46%; after 21:00 it falls from 57% to 35%, the calmest way to catch the night view.",
      "ja": "土曜は14~18時がピーク(96~100%)で、日没前後が最も混みます。ケーブルカーの列は17時ごろから伸びます。10時は46%、21時以降は57%→35%に下がり、夜景はその時間が一番落ち着きます。",
@@ -1262,7 +1612,14 @@
     }
    },
    "photoTip": {
-    "bestTime": "일몰 20~30분 전 또는 21:00 이후",
+    "bestTime": {
+     "ko": "일몰 20~30분 전 또는 21:00 이후",
+     "en": "20~30 minutes before sunset or after 21:00",
+     "ja": "日没20~30分前または21:00以降",
+     "tw": "日落前20~30分鐘或 21:00 後",
+     "cn": "日落前20~30分钟或 21:00 后",
+     "es": "20~30 minutos antes del atardecer o después de las 21:00"
+    },
     "tripod": "unknown",
     "note": {
      "en": "From the roof-terrace lock fence, shoot 20–30 minutes before sunset for blue hour plus the lights, or after 21:00 when the deck drops to 57–35%. The deck is glass-walled and indoors — ask before setting up a tripod; the outdoor plaza is easier.",
@@ -2507,8 +2864,22 @@
    "rain": false,
    "addrCn": "首尔 麻浦区 延南洞 延南洞路 80",
    "addrZh": "首爾 麻浦區 延南洞 延南洞路 80",
-   "hours": "상시 개방 (24시간)",
-   "closed": "연중무휴",
+   "hours": {
+    "ko": "상시 개방 (24시간)",
+    "en": "Open at all times (24 hours)",
+    "ja": "常時開放（24時間）",
+    "tw": "全天開放（24小時）",
+    "cn": "全天开放（24小时）",
+    "es": "Abierto en todo momento (24 horas)"
+   },
+   "closed": {
+    "ko": "연중무휴",
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "tw": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
    "break": null,
    "sourceUrl": "https://parks.seoul.go.kr/content.do?key=2604300008",
    "sourceUrls": [
@@ -2516,16 +2887,44 @@
     "https://parks.seoul.go.kr/park/detailView.do?key=2604070019&pIdx=1383",
     "https://gil.seoul.go.kr/trail/view.do?key=2405200008&sc_trailSn=73"
    ],
-   "subway": "경의중앙선 가좌역 도보 8분(0.5km) · 2호선·공항철도 홍대입구역 3번 출구 23분(1.4km)",
-   "priceRange": "무료",
+   "subway": {
+    "ko": "경의중앙선 가좌역 도보 8분(0.5km) · 2호선·공항철도 홍대입구역 3번 출구 23분(1.4km)",
+    "en": "8 minutes on foot (0.5km) from Gajwa Station (Gyeongui–Jungang Line) · 23 minutes (1.4km) from Exit 3 of Hongik Univ. Station (Line 2 and Airport Railroad)",
+    "ja": "京義中央線加佐駅から徒歩8分（0.5km）・2号線・空港鉄道弘大入口駅3番出口から23分（1.4km）",
+    "tw": "距京義中央線加佐站步行8分鐘（0.5km）· 距2號線、機場鐵路弘大入口站3號出口23分鐘（1.4km）",
+    "cn": "距京义中央线加佐站步行8分钟（0.5km）· 距2号线、机场铁路弘大入口站3号出口23分钟（1.4km）",
+    "es": "8 minutos a pie (0.5km) desde la estación Gajwa (línea Gyeongui–Jungang) · 23 minutos (1.4km) desde la salida 3 de la estación Universidad Hongik (línea 2 y ferrocarril del aeropuerto)"
+   },
+   "priceRange": {
+    "ko": "무료",
+    "en": "Free",
+    "ja": "無料",
+    "tw": "免費",
+    "cn": "免费",
+    "es": "Gratis"
+   },
    "payment": {
     "overseasCard": "no",
     "cash": "no",
     "tmoney": "no",
     "wowpass": "no",
     "applePay": "no",
-    "other": "무료 공원 — 결제 없음",
-    "raw": "해당 없음 (무료 공원)",
+    "other": {
+     "ko": "무료 공원 — 결제 없음",
+     "en": "Free park — no payment",
+     "ja": "無料公園 — 支払いなし",
+     "tw": "免費公園 — 無需付款",
+     "cn": "免费公园 — 无需付款",
+     "es": "Parque gratuito — sin pago"
+    },
+    "raw": {
+     "ko": "해당 없음 (무료 공원)",
+     "en": "Not applicable (free park)",
+     "ja": "該当なし（無料公園）",
+     "tw": "不適用（免費公園）",
+     "cn": "不适用（免费公园）",
+     "es": "No aplica (parque gratuito)"
+    },
     "note": {
      "en": "A free public park: no ticket desk or shops of its own, so nothing is paid on site. The cafés along Yeonnam-ro take cards, and Google lists the park as open 24 hours with dogs allowed.",
      "ja": "無料の公共公園で、窓口も売店もないため現地での支払いはありません。延南路沿いのカフェはカード可。グーグルは24時間開放・犬同伴可と表示しています。",
@@ -2636,8 +3035,22 @@
    "discrepancy": null,
    "soloDining": null,
    "peakHours": {
-    "peak": "16:00–19:00 (토 95~100%)",
-    "best": "04:00~08:00(12~31%) 또는 23:00 이후(58%→34%)",
+    "peak": {
+     "ko": "16:00–19:00 (토 95~100%)",
+     "en": "16:00–19:00 (Sat 95–100%)",
+     "ja": "16:00–19:00（土95〜100%）",
+     "tw": "16:00–19:00（週六95～100%）",
+     "cn": "16:00–19:00（周六95～100%）",
+     "es": "16:00–19:00 (sáb 95–100%)"
+    },
+    "best": {
+     "ko": "04:00~08:00(12~31%) 또는 23:00 이후(58%→34%)",
+     "en": "04:00–08:00 (12–31%) or after 23:00 (58%→34%)",
+     "ja": "04:00〜08:00（12〜31%）または23:00以降（58%→34%）",
+     "tw": "04:00～08:00（12～31%）或23:00之後（58%→34%）",
+     "cn": "04:00～08:00（12～31%）或23:00之后（58%→34%）",
+     "es": "04:00–08:00 (12–31%) o después de las 23:00 (58%→34%)"
+    },
     "note": {
      "en": "On Saturday the park holds 95–97% from 15:00 to 18:00 and hits 100% at 19:00. Early morning is empty (12–17% between 04:00 and 07:00) and it thins again after 23:00 — that is when a quiet walk or a photo without people works.",
      "ja": "土曜は15~18時が95~97%、19時に100%。早朝4~7時は12~17%でほぼ無人、23時以降も引きます。静かに歩きたい日や人のいない写真はその時間に。",
@@ -2647,7 +3060,14 @@
     }
    },
    "photoTip": {
-    "bestTime": "16:00~19:00 은행나무·물길 · 빈 컷은 06:00~08:00",
+    "bestTime": {
+     "ko": "16:00~19:00 은행나무·물길 · 빈 컷은 06:00~08:00",
+     "en": "16:00–19:00 ginkgo trees and stream · For empty shots, 06:00–08:00",
+     "ja": "16:00〜19:00 イチョウ・水路・人がいないカットは06:00〜08:00",
+     "tw": "16:00～19:00 銀杏與水道 · 想拍空景為06:00～08:00",
+     "cn": "16:00～19:00 银杏与水道 · 想拍空景为06:00～08:00",
+     "es": "16:00–19:00 ginkgos y arroyo · Para fotos sin gente, 06:00–08:00"
+    },
     "tripod": "ok",
     "note": {
      "en": "The ginkgo line and the 860 m water channel glow from late afternoon into the 19:00 peak; for an empty frame come at 06:00–08:00 (12–31%). Open outdoor ground with no posted tripod rule — keep the walkway clear for cyclists and strollers.",
@@ -2745,8 +3165,22 @@
    "rain": false,
    "addrCn": "首尔 麻浦区 桃花街 48-21",
    "addrZh": "首爾 麻浦區 桃花街 48-21",
-   "hours": "11:30–22:00 (매일)",
-   "closed": "정기휴무 없음",
+   "hours": {
+    "ko": "11:30–22:00 (매일)",
+    "en": "11:30–22:00 (daily)",
+    "ja": "11:30–22:00（毎日）",
+    "tw": "11:30–22:00（每日）",
+    "cn": "11:30–22:00（每日）",
+    "es": "11:30–22:00 (todos los días)"
+   },
+   "closed": {
+    "ko": "정기휴무 없음",
+    "en": "No regular closing day",
+    "ja": "定休日なし",
+    "tw": "無固定休息日",
+    "cn": "无固定休息日",
+    "es": "Sin día de cierre regular"
+   },
    "break": null,
    "sourceUrl": "https://maps.google.com/?cid=11726693871265592580",
    "sourceUrls": [
@@ -2755,16 +3189,44 @@
     "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
     "https://autoreserve.com/ko/restaurants/wMM1mVSmeCwaZ2oiD7do"
    ],
-   "subway": "5·6호선·경의중앙선·공항철도 공덕역 9번 출구에서 162m(도보 2분)",
-   "priceRange": "₩17,000 (갈매기살 180g 1인분) · 사이드 ₩4,000~6,000",
+   "subway": {
+    "ko": "5·6호선·경의중앙선·공항철도 공덕역 9번 출구에서 162m(도보 2분)",
+    "en": "162m (2 minutes on foot) from Exit 9 of Gongdeok Station (Lines 5 and 6, Gyeongui–Jungang Line and Airport Railroad)",
+    "ja": "5・6号線・京義中央線・空港鉄道孔徳駅9番出口から162m（徒歩2分）",
+    "tw": "距5、6號線、京義中央線、機場鐵路孔德站9號出口162m（步行2分鐘）",
+    "cn": "距5、6号线、京义中央线、机场铁路孔德站9号出口162m（步行2分钟）",
+    "es": "162m (2 minutos a pie) desde la salida 9 de la estación Gongdeok (líneas 5 y 6, línea Gyeongui–Jungang y ferrocarril del aeropuerto)"
+   },
+   "priceRange": {
+    "ko": "₩17,000 (갈매기살 180g 1인분) · 사이드 ₩4,000~6,000",
+    "en": "₩17,000 (galmaegisal skirt meat, 180g, one serving) · Sides ₩4,000–6,000",
+    "ja": "₩17,000（カルメギサル180g 1人分）・サイド₩4,000〜6,000",
+    "tw": "₩17,000（護心肉180g 1人份）· 配菜₩4,000～6,000",
+    "cn": "₩17,000（护心肉180g 1人份）· 配菜₩4,000～6,000",
+    "es": "₩17,000 (galmaegisal, carne de entraña, 180g, una ración) · Acompañamientos ₩4,000–6,000"
+   },
    "payment": {
     "overseasCard": "unknown",
     "cash": "unknown",
     "tmoney": "no",
     "wowpass": "ok",
     "applePay": "unknown",
-    "other": "예약(캐치테이블)·민생회복 소비쿠폰 사용처(2025)",
-    "raw": "신용카드 사용 가능 (AutoReserve 표기)",
+    "other": {
+     "ko": "예약(캐치테이블)·민생회복 소비쿠폰 사용처(2025)",
+     "en": "Reservations (Catch Table) · Accepted for the Livelihood Recovery Consumption Coupon (2025)",
+     "ja": "予約（キャッチテーブル）・民生回復消費クーポン使用先（2025）",
+     "tw": "預約（Catch Table）· 民生恢復消費券使用店家（2025）",
+     "cn": "预约（Catch Table）· 民生恢复消费券使用店家（2025）",
+     "es": "Reservas (Catch Table) · Acepta el cupón de consumo de recuperación del sustento (2025)"
+    },
+    "raw": {
+     "ko": "신용카드 사용 가능 (AutoReserve 표기)",
+     "en": "Credit cards accepted (as listed on AutoReserve)",
+     "ja": "クレジットカード使用可能（AutoReserve表記）",
+     "tw": "可使用信用卡（AutoReserve標示）",
+     "cn": "可使用信用卡（AutoReserve标示）",
+     "es": "Se aceptan tarjetas de crédito (según AutoReserve)"
+    },
     "note": {
      "en": "Google lists credit cards, debit cards and NFC payments, and reservation listings state credit cards are accepted, so WOWPASS works through the same terminal. Foreign-issued cards and cash are not separately confirmed — bring a card and some won. The shop was a 2025 emergency-recovery coupon merchant.",
      "ja": "グーグルはクレジット・デビット・NFC決済を表示し、予約サイトもクレジット可と記載しているので、同じ端末でWOWPASSも使えます。海外発行カードと現金の可否は別途未確認なので、カードと現金少しを。2025年の民生回復消費クーポン加盟店でした。",
@@ -2773,7 +3235,14 @@
      "es": "Google indica tarjetas de crédito, de débito y pagos NFC, y las webs de reserva dicen que se acepta tarjeta, así que WOWPASS funciona en el mismo terminal. No se confirman aparte las tarjetas extranjeras ni el efectivo: lleva tarjeta y algo de efectivo. En 2025 era comercio del cupón de recuperación del consumo."
     }
    },
-   "waitTip": "예약·단체 이용 가능, 주차 불가. 전화 02-712-0655로 예약 확인.",
+   "waitTip": {
+    "ko": "예약·단체 이용 가능, 주차 불가. 전화 02-712-0655로 예약 확인.",
+    "en": "Reservations and group visits available; no parking. Confirm reservations by phone at 02-712-0655.",
+    "ja": "予約・団体利用可能、駐車不可。電話02-712-0655で予約確認。",
+    "tw": "可預約與團體用餐，無法停車。請致電02-712-0655確認預約。",
+    "cn": "可预约与团体用餐，无法停车。请致电02-712-0655确认预约。",
+    "es": "Reservas y visitas en grupo disponibles; sin aparcamiento. Confirma la reserva por teléfono en el 02-712-0655."
+   },
    "orderCard": true,
    "nearbyNos": [
     15,
@@ -2871,10 +3340,24 @@
    "photoUrl": null,
    "photoLicense": null,
    "photoCredit": null,
-   "discrepancy": "구글 지도는 평일 11:30–22:30·주말 11:30–22:00, 네이버 블로그·식신은 매일 11:30–22:00으로 표기 — 기존 hours(매일 11:30–22:00)를 유지하고 차이를 남긴다.",
+   "discrepancy": {
+    "ko": "구글 지도는 평일 11:30–22:30·주말 11:30–22:00, 네이버 블로그·식신은 매일 11:30–22:00으로 표기 — 기존 hours(매일 11:30–22:00)를 유지하고 차이를 남긴다.",
+    "en": "Google Maps lists weekdays 11:30–22:30 and weekends 11:30–22:00, while Naver blogs and Siksin list daily 11:30–22:00 — the existing hours (daily 11:30–22:00) are kept and the difference is noted.",
+    "ja": "Googleマップは平日11:30–22:30・週末11:30–22:00、ネイバーブログ・食神は毎日11:30–22:00と表記 — 既存のhours（毎日11:30–22:00）を維持し、違いを残します。",
+    "tw": "Google地圖標示平日11:30–22:30、週末11:30–22:00，Naver部落格與食神標示每日11:30–22:00 — 維持既有hours（每日11:30–22:00）並註明差異。",
+    "cn": "Google地图标示工作日11:30–22:30、周末11:30–22:00，Naver博客与食神标示每日11:30–22:00 — 维持既有hours（每日11:30–22:00）并注明差异。",
+    "es": "Google Maps indica entre semana 11:30–22:30 y fines de semana 11:30–22:00, mientras que los blogs de Naver y Siksin indican todos los días 11:30–22:00 — se mantiene el horario existente (todos los días 11:30–22:00) y se anota la diferencia."
+   },
    "soloDining": {
     "ok": true,
-    "minOrder": "1인 1인분(갈매기살 180g 17,000원)부터 — 1인분 단위 판매",
+    "minOrder": {
+     "ko": "1인 1인분(갈매기살 180g 17,000원)부터 — 1인분 단위 판매",
+     "en": "From one serving per person (galmaegisal 180g, ₩17,000) — sold by the serving",
+     "ja": "1人1人分（カルメギサル180g 17,000ウォン）から — 1人分単位で販売",
+     "tw": "1人1份（護心肉180g 17,000韓元）起 — 以1份為單位販售",
+     "cn": "1人1份（护心肉180g 17,000韩元）起 — 以1份为单位贩售",
+     "es": "Desde una ración por persona (galmaegisal 180g, 17,000 wones) — se vende por ración"
+    },
     "note": {
      "en": "Meat is sold by the single portion (galmaegi-sal 180 g, 17,000 won), so one person can order one portion; lunch (11:30–14:00) is the quiet window for a solo grill. Dinner is a group-and-drinks crowd and the room gets loud.",
      "ja": "肉は1人前単位(カルメギサル180g・17,000ウォン)なので、一人でも1人前から注文できます。一人焼きは昼(11:30~14:00)が空いています。夜は団体と酒の客で店内は騒がしくなります。",
@@ -2884,8 +3367,22 @@
     }
    },
    "peakHours": {
-    "peak": "18:00–20:00 (토 75~84%)",
-    "best": "11:30~14:00(6~17%) — 점심은 한산",
+    "peak": {
+     "ko": "18:00–20:00 (토 75~84%)",
+     "en": "18:00–20:00 (Sat 75–84%)",
+     "ja": "18:00–20:00（土75〜84%）",
+     "tw": "18:00–20:00（週六75～84%）",
+     "cn": "18:00–20:00（周六75～84%）",
+     "es": "18:00–20:00 (sáb 75–84%)"
+    },
+    "best": {
+     "ko": "11:30~14:00(6~17%) — 점심은 한산",
+     "en": "11:30–14:00 (6–17%) — lunch is quiet",
+     "ja": "11:30〜14:00（6〜17%）— 昼は空いている",
+     "tw": "11:30～14:00（6～17%）— 午餐清靜",
+     "cn": "11:30～14:00（6～17%）— 午餐清静",
+     "es": "11:30–14:00 (6–17%) — la comida es tranquila"
+    },
     "note": {
      "en": "Dinner is the peak: 75% at 18:00 and 84% at 19:00 on Google's Saturday curve, with 81% usually at 20:00, while lunch stays at 6–17%. Turnover is fast and reservations are accepted, so the easiest table is at lunch or with a booking.",
      "ja": "ピークは夜で、土曜は18時75%、19時84%、20時は通常81%。昼は6~17%です。回転が速く予約もできるので、待たずに座るなら昼か予約が確実です。",
@@ -2895,7 +3392,14 @@
     }
    },
    "photoTip": {
-    "bestTime": "점심 11:30~14:00 (6~17%) — 계란 크러스트가 부푸는 순간",
+    "bestTime": {
+     "ko": "점심 11:30~14:00 (6~17%) — 계란 크러스트가 부푸는 순간",
+     "en": "Lunch 11:30–14:00 (6–17%) — the moment the egg crust puffs up",
+     "ja": "昼11:30〜14:00（6〜17%）— 卵の縁が膨らむ瞬間",
+     "tw": "午餐11:30～14:00（6～17%）— 蛋液邊緣膨起的瞬間",
+     "cn": "午餐11:30～14:00（6～17%）— 蛋液边缘膨起的瞬间",
+     "es": "Comida 11:30–14:00 (6–17%) — el momento en que la costra de huevo se hincha"
+    },
     "tripod": "unknown",
     "note": {
      "en": "The signature frame is the egg crust puffing around the grill rim right after staff pour it, before it sets. Shoot at lunch when the room is 6–17% busy; at dinner the tables are packed and a tripod is in the way — ask first.",
