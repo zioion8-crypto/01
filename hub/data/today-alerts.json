@@ -285,83 +285,35 @@
     }
   ],
   "weather": {
-    "cities": {
-      "Seoul": {
-        "date": "2026-12-12",
-        "condition": "Partly Cloudy",
-        "icon": "⛅",
-        "high": 6,
-        "low": -1,
-        "rain": 0,
-        "word": {
-          "en": "partly cloudy",
-          "ja": "晴れ時々くもり",
-          "tw": "多雲時晴",
-          "cn": "多云间晴",
-          "es": "parcialmente nublado"
-        }
-      },
-      "Busan": {
-        "date": "2026-12-12",
-        "condition": "Mostly Clear",
-        "icon": "🌤️",
-        "high": 11,
-        "low": 3,
-        "rain": 0,
-        "word": {
-          "en": "mostly clear",
-          "ja": "おおむね晴れ",
-          "tw": "大致晴朗",
-          "cn": "大致晴朗",
-          "es": "mayormente despejado"
-        }
-      },
-      "Jeju": {
-        "date": "2026-12-12",
-        "condition": "Partly Cloudy",
-        "icon": "⛅",
-        "high": 10,
-        "low": 8,
-        "rain": 0,
-        "word": {
-          "en": "partly cloudy",
-          "ja": "晴れ時々くもり",
-          "tw": "多雲時晴",
-          "cn": "多云间晴",
-          "es": "parcialmente nublado"
-        }
-      }
-    },
-    "citiesSource": "weather CLI 'Seoul/Busan/Jeju, South Korea' — Apple Weather, fetched 2026-12-12T18:27+09:00",
-    "for": "2026-12-12",
-    "fetched": "2026-12-12T06:12+09:00",
+    "for": "2026-12-13",
+    "fetched": "2026-12-13T04:28+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
-      "date": "2026-12-12",
-      "condition": "Partly Cloudy",
-      "icon": "⛅",
-      "high": 6,
-      "low": -1,
-      "word": {
-        "en": "partly cloudy",
-        "ja": "晴れ時々くもり",
-        "tw": "多雲時晴",
-        "cn": "多云间晴",
-        "es": "parcialmente nublado"
-      }
-    },
-    "tomorrow": {
       "date": "2026-12-13",
       "condition": "Cloudy",
       "icon": "☁️",
-      "high": 7,
-      "low": 1,
+      "high": 8,
+      "low": 2,
       "word": {
         "en": "cloudy",
         "ja": "くもり",
         "tw": "陰天",
         "cn": "阴天",
         "es": "nublado"
+      }
+    },
+    "tomorrow": {
+      "date": "2026-12-14",
+      "condition": "Drizzle",
+      "icon": "🌦",
+      "high": 7,
+      "low": 4,
+      "word": {
+        "en": "drizzle",
+        "ja": "小雨",
+        "tw": "小雨",
+        "cn": "小雨",
+        "es": "llovizna"
       }
     }
   }

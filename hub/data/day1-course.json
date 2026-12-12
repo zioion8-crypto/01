@@ -10,7 +10,7 @@
    15,
    70
   ],
-  "verified": "2026-12-12",
+  "verified": "2026-12-13",
   "param": "day1",
   "note": "The seven stops of the Seoul day-1 route, open in full: address, hours, price and tip per stop, with both map links. Written by scripts/build_day1_course.py from hub/data/spots.json; meta.verified is the date that file's daily pass carries for these stops, so the route rolls over with the same record as /hub/nearby/."
  },
@@ -40,7 +40,7 @@
    "warn": "Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day, but it is closed for renovation from January to March 2027 — the tower's own notice, and the cable car and the lock terrace are not part of it.",
    "upsell": "The other 102 of the 109 places open with a pass: 24h $2.99 · 72h $4.99 · 7 days $6.99.",
    "upsellLink": "See the passes ↗",
-   "foot": "Hours and prices were read off the operator's own page or the operator-run listing on 2026-12-12: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). The observatory's January–March 2027 closure is YTN's notice of 2026-12-03. A holiday can move a closing day — open the map link before you go.",
+   "foot": "Hours and prices were read off the operator's own page or the operator-run listing on 2026-12-13: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). The observatory's January–March 2027 closure is YTN's notice of 2026-12-03. A holiday can move a closing day — open the map link before you go.",
    "stops": [
     {
      "no": 10,
@@ -56,7 +56,7 @@
      "tip": "Change your cash here rather than at the airport: several booths stand within 100 m of each other and each posts its rate at the window. Show the note you have and take the count in front of the counter.",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 4,
@@ -72,14 +72,14 @@
      "tip": "The queue clears in about 10 minutes; if it reaches the street, come back after 14:00. The kimchi is garlicky and genuinely hot — take only what you will eat, refills are self-service. Reservations only for weekday groups of 30 or more.",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 9,
      "time": "13:30",
      "name": "Olive Young Myeongdong Town",
      "kr": "올리브영 명동타운 플래그십",
-     "en": "Olive Young Myeongdong Town",
+     "en": "Olive Young Myeongdong Town (Global flagship)",
      "area": "Myeongdong",
      "addr": "53 Myeongdong-gil, Jung-gu, Seoul",
      "hours": "10:00–22:30 every day, holidays included; entry stops 10 minutes before closing.",
@@ -88,14 +88,14 @@
      "tip": "Bring the actual passport — a photo does not count. Floor 2 has the GTF tax-free desk and the global service lounge, and it also handles receipts from other GTF shops. There is no luggage storage: carry your bags.",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 16,
      "time": "16:00",
      "name": "N Seoul Tower & Namsan Cable Car",
      "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
-     "en": "N Seoul Tower (Namsan Cable Car & Locks)",
+     "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
      "area": "Namsan Mountain",
      "addr": "105 Namsangongwon-gil, Yongsan-gu, Seoul",
      "hours": "Cable car 10:00–23:00 every day, last ticket 30 minutes before closing. Observatory 10:00–22:30 on weekdays and to 23:00 on weekends and holidays, last entry 30 minutes before — closed for renovation from January to March 2027, with the reopening date announced by the tower.",
@@ -104,7 +104,7 @@
      "tip": "Go up an hour before dark and you see the city in daylight and again lit up. If the cable car queue is long, walking up takes about 30 minutes. The observatory ticket is optional — the terrace view is already the postcard.",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 74,
@@ -120,7 +120,7 @@
      "tip": "Skirt meat is the cut Seoul people grill when they want something cheap and beefy; it cooks in a minute, so order two portions at a time. The egg custard that comes with it is why locals come. Reservations are taken.",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 15,
@@ -134,9 +134,9 @@
      "price": "Free.",
      "walk": "Hongik University Station exit 9 — 1 minute. One stop on the airport train from Gongdeok.",
      "tip": "The busking happens on the closed-off stretch, not on the main road. Buskers sell their own CDs — bring a little cash.",
-     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
+     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 70,
@@ -152,7 +152,7 @@
      "tip": "An old railway line turned into a park: walk north from Hongdae and the bars give way to dog walkers and late coffee. The quietest way to end the day without getting on another train.",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     }
    ]
   },
@@ -181,7 +181,7 @@
    "warn": "南大門市場の店は日曜が休み、明洞餃子が休むのは旧正月と秋夕の当日だけ、Nソウルタワー展望台は年中無休です。ただし2027年1〜3月はリニューアル工事のため休館します（タワー運営者の発表。ケーブルカーと愛の鍵テラスは対象外）。",
    "upsell": "残り102か所はパスで開きます：24時間 $2.99・72時間 $4.99・7日間 $6.99。",
    "upsellLink": "パスを比べる ↗",
-   "foot": "営業時間と料金は 2026-12-12 に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。展望台の2027年1〜3月の休館は YTN の2026-12-03発表によります。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
+   "foot": "営業時間と料金は 2026-12-13 に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。展望台の2027年1〜3月の休館は YTN の2026-12-03発表によります。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
    "stops": [
     {
      "no": 10,
@@ -197,7 +197,7 @@
      "tip": "空港ではなくここで現金を替えましょう。100mの間に両替所が何軒も並び、窓口にレートを掲示しています。出す札を見せ、数はカウンターの前で数えてもらいましょう。",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 4,
@@ -213,14 +213,14 @@
      "tip": "行列は10分ほどで進みます。通りまで伸びていたら14時以降に。キムチはニンニクが効いて本当に辛いので、食べる分だけ取ってください（おかわりはセルフ）。予約は平日30名以上の団体のみ。",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 9,
      "time": "13:30",
      "name": "オリーブヤング 明洞タウン店",
      "kr": "올리브영 명동타운 플래그십",
-     "en": "Olive Young Myeongdong Town",
+     "en": "Olive Young Myeongdong Town (Global flagship)",
      "area": "明洞",
      "addr": "ソウル 中区 明洞キル 53",
      "hours": "毎日 10:00〜22:30（祝日も同じ）。閉店10分前で入店終了。",
@@ -229,14 +229,14 @@
      "tip": "パスポートは現物が必要です（写真は不可）。2階にGTF免税デスクとグローバルサービスラウンジがあり、他のGTF店のレシートも扱えます。荷物预かりはありません——手荷物は持ち歩きで。",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 16,
      "time": "16:00",
      "name": "Nソウルタワー＆南山ケーブルカー",
      "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
-     "en": "N Seoul Tower (Namsan Cable Car & Locks)",
+     "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
      "area": "南山",
      "addr": "ソウル 龍山区 南山公園キル 105",
      "hours": "ケーブルカー 毎日 10:00〜23:00、券売は終了30分前まで。展望台は平日 10:00〜22:30、土日祝 23:00まで、入場は終了30分前まで。2027年1〜3月はリニューアル工事のため休館（再開日は運営者が別途発表。ケーブルカーとテラスは営業）。",
@@ -245,7 +245,7 @@
      "tip": "暗くなる1時間前に上がると、日中の街と夜景の両方が見られます。ケーブルカーの行列が長ければ、歩いて約30分。展望台の券は任意——テラスの眺めだけでも絵葉書になります。",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 74,
@@ -261,7 +261,7 @@
      "tip": "カルメギサルは、安くて牛肉らしい味を食べたいときにソウルで焼く部位。1分で焼けるので2人前ずつ注文を。一緒に出る茶碗蒸しが地元の人が通う理由です。予約可。",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 15,
@@ -275,9 +275,9 @@
      "price": "無料。",
      "walk": "弘大入口駅9番出口から1分。孔徳から空港鉄道で1駅。",
      "tip": "路上ライブは車止めのある区間で行われ、大通りではありません。演奏者が自分のCDを売っています——小銭を少し持って。",
-     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
+     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 70,
@@ -293,7 +293,7 @@
      "tip": "昔の鉄道跡を公園にした道。弘大から北へ歩くと、バーの並びが犬の散歩と夜遅いコーヒーに変わります。もう一本電車に乗らずに一日を終える、いちばん静かな締め方です。",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     }
    ]
   },
@@ -322,7 +322,7 @@
    "warn": "南大門市場的店週日休息；明洞餃子只在農曆新年與中秋當天休息；N首爾塔觀景台全年無休，但 2027 年 1～3 月因整修暫停開放（塔方公告；纜車與愛情鎖露台不在範圍內）。",
    "upsell": "其餘 102 處用通行證解鎖：24 小時 $2.99・72 小時 $4.99・7 天 $6.99。",
    "upsellLink": "比較通行證 ↗",
-   "foot": "營業時間與價格於 2026-12-12 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。觀景台 2027 年 1～3 月休館依 YTN 2026-12-03 公告。假日可能調整公休日，出發前請點開地圖連結確認。",
+   "foot": "營業時間與價格於 2026-12-13 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。觀景台 2027 年 1～3 月休館依 YTN 2026-12-03 公告。假日可能調整公休日，出發前請點開地圖連結確認。",
    "stops": [
     {
      "no": 10,
@@ -338,7 +338,7 @@
      "tip": "現金在這裡換，不要在機場換：100 公尺內好幾家，匯率都貼在窗口。把要換的鈔票拿給對方看，數鈔請在櫃檯前數完。",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 4,
@@ -354,14 +354,14 @@
      "tip": "排隊大約 10 分鐘就前進。若排到街上，14 點以後再回來。泡菜蒜味重、真的很辣——只拿吃得完的量，續加是自助。訂位只收平日 30 人以上團體。",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 9,
      "time": "13:30",
      "name": "Olive Young 明洞城 旗艦店",
      "kr": "올리브영 명동타운 플래그십",
-     "en": "Olive Young Myeongdong Town",
+     "en": "Olive Young Myeongdong Town (Global flagship)",
      "area": "明洞",
      "addr": "首爾 中區 明洞街 53",
      "hours": "每天 10:00～22:30（假日相同），關門前 10 分鐘停止入場。",
@@ -370,14 +370,14 @@
      "tip": "護照要正本（照片不行）。2 樓有 GTF 退稅櫃檯與全球服務休息區，其他 GTF 店的收據也能辦。沒有寄物服務——行李自己提。",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 16,
      "time": "16:00",
      "name": "N首爾塔 & 南山纜車 愛情鎖",
      "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
-     "en": "N Seoul Tower (Namsan Cable Car & Locks)",
+     "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
      "area": "南山",
      "addr": "首爾 龍山區 南山公園路 105",
      "hours": "纜車每天 10:00～23:00，售票到收班前 30 分鐘。觀景台平日 10:00～22:30、週末與假日到 23:00，入場到關閉前 30 分鐘。2027 年 1～3 月因整修休館，重新開放日由塔方另行公告；纜車與露台照常。",
@@ -386,7 +386,7 @@
      "tip": "天黑前一小時上去，白天與點燈後的城市都看得到。纜車排隊太長時，走上去約 30 分鐘。觀景台票可省——露台的景就是明信片。",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 74,
@@ -402,7 +402,7 @@
      "tip": "裙邊肉是首爾人想吃便宜又有牛味的燒肉時點的部位，一分鐘就熟，建議一次點兩人份。附的蒸蛋是當地人來的理由。可訂位。",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 15,
@@ -416,9 +416,9 @@
      "price": "免費。",
      "walk": "弘大入口站 9 號出口 1 分鐘；從孔德搭機場鐵路一站。",
      "tip": "街頭表演在禁行車輛的那一段，不在大馬路上。表演者會賣自己的 CD——帶一點現金。",
-     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
+     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 70,
@@ -434,7 +434,7 @@
      "tip": "把舊鐵道改成公園的步道：從弘大往北走，酒吧慢慢變成遛狗的人和深夜咖啡。不必再搭一趟車，最安靜的收尾。",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     }
    ]
   },
@@ -463,7 +463,7 @@
    "warn": "南大门市场的店周日休息；明洞饺子只在春节与中秋当天休息；N首尔塔观景台全年无休，但 2027 年 1～3 月因整修暂停开放（塔方公告；缆车与爱情锁露台不受影响）。",
    "upsell": "其余 102 处用通行证解锁：24 小时 $2.99・72 小时 $4.99・7 天 $6.99。",
    "upsellLink": "比较通行证 ↗",
-   "foot": "营业时间与价格于 2026-12-12 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。观景台 2027 年 1～3 月休馆依据 YTN 2026-12-03 公告。假日可能调整公休日，出发前请点开地图链接确认。",
+   "foot": "营业时间与价格于 2026-12-13 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。观景台 2027 年 1～3 月休馆依据 YTN 2026-12-03 公告。假日可能调整公休日，出发前请点开地图链接确认。",
    "stops": [
     {
      "no": 10,
@@ -479,7 +479,7 @@
      "tip": "现金在这里换，不要在机场换：100 米内好几家，汇率都贴在窗口。把要换的钞票给对方看，数钞请在柜台前数完。",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 4,
@@ -495,14 +495,14 @@
      "tip": "排队大约 10 分钟就往前挪。若排到街上，14 点以后再来。泡菜蒜味重、真的很辣——只拿吃得完的量，续加自助。订位只收平日 30 人以上团体。",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 9,
      "time": "13:30",
      "name": "Olive Young 明洞城 旗舰店",
      "kr": "올리브영 명동타운 플래그십",
-     "en": "Olive Young Myeongdong Town",
+     "en": "Olive Young Myeongdong Town (Global flagship)",
      "area": "明洞",
      "addr": "首尔 中区 明洞街 53",
      "hours": "每天 10:00～22:30（假日相同），关门前 10 分钟停止入场。",
@@ -511,14 +511,14 @@
      "tip": "护照要原件（照片不行）。2 楼有 GTF 退税柜台和全球服务休息区，别的 GTF 店的收据也能办。没有寄存服务——行李自己提。",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 16,
      "time": "16:00",
      "name": "N首尔塔 & 南山缆车 爱情锁",
      "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
-     "en": "N Seoul Tower (Namsan Cable Car & Locks)",
+     "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
      "area": "南山",
      "addr": "首尔 龙山区 南山公园路 105",
      "hours": "缆车每天 10:00～23:00，售票到收班前 30 分钟。观景台平日 10:00～22:30、周末与假日到 23:00，入场到关闭前 30 分钟。2027 年 1～3 月因整修休馆，重新开放日由塔方另行公告；缆车与露台照常。",
@@ -527,7 +527,7 @@
      "tip": "天黑前一小时上去，白天与亮灯后的城市都看得到。缆车队伍太长时，走上去约 30 分钟。观景台票可以省——露台的景就是明信片。",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 74,
@@ -543,7 +543,7 @@
      "tip": "裙边肉是首尔人想吃便宜又有牛味的烤肉时点的部位，一分钟就熟，建议一次点两人份。附的蒸蛋是当地人来的理由。可订位。",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 15,
@@ -557,9 +557,9 @@
      "price": "免费。",
      "walk": "弘大入口站 9 号出口 1 分钟；从孔德坐机场铁路一站。",
      "tip": "街头表演在禁止车辆通行的那一段，不在大马路上。表演者会卖自己的 CD——带一点现金。",
-     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
+     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 70,
@@ -575,7 +575,7 @@
      "tip": "把旧铁道改成公园的步道：从弘大往北走，酒吧慢慢变成遛狗的人和深夜咖啡。不必再搭一趟车，最安静的收尾。",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     }
    ]
   },
@@ -604,7 +604,7 @@
    "warn": "Las tiendas de Namdaemun cierran los domingos; Myeongdong Kyoja solo cierra el día de Año Nuevo lunar y el de Chuseok; el mirador de N Seoul Tower abre todos los días, pero cierra por reforma de enero a marzo de 2027 (aviso de la propia torre; el teleférico y la terraza de los candados no entran en él).",
    "upsell": "Los otros 102 de los 109 lugares se abren con un pase: 24 h $2.99 · 72 h $4.99 · 7 días $6.99.",
    "upsellLink": "Comparar los pases ↗",
-   "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el 2026-12-12: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). El cierre del mirador de enero a marzo de 2027 procede del aviso de YTN del 2026-12-03. Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
+   "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el 2026-12-13: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). El cierre del mirador de enero a marzo de 2027 procede del aviso de YTN del 2026-12-03. Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
    "stops": [
     {
      "no": 10,
@@ -620,7 +620,7 @@
      "tip": "Cambia el efectivo aquí y no en el aeropuerto: hay varias casas a menos de 100 m y cada una pone su tipo en la ventanilla. Muestra el billete que llevas y cuenta el dinero delante del mostrador.",
      "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
      "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 4,
@@ -636,14 +636,14 @@
      "tip": "La cola avanza en unos 10 minutos; si llega a la calle, vuelve después de las 14:00. El kimchi lleva mucho ajo y pica de verdad: toma solo lo que vayas a comer, repetir es autoservicio. Reservan solo grupos de 30 o más en días de semana.",
      "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
      "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 9,
      "time": "13:30",
      "name": "Olive Young Myeongdong Town",
      "kr": "올리브영 명동타운 플래그십",
-     "en": "Olive Young Myeongdong Town",
+     "en": "Olive Young Myeongdong Town (Global flagship)",
      "area": "Myeongdong",
      "addr": "53 Myeongdong-gil, Jung-gu, Seúl",
      "hours": "Todos los días 10:00–22:30, festivos incluidos; la entrada se cierra 10 minutos antes.",
@@ -652,14 +652,14 @@
      "tip": "Lleva el pasaporte real: una foto no sirve. La planta 2 tiene el mostrador GTF y la sala de servicio global, y también tramita recibos de otras tiendas GTF. No guardan equipaje: carga con tus bolsas.",
      "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
      "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 16,
      "time": "16:00",
      "name": "N Seoul Tower y teleférico de Namsan",
      "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
-     "en": "N Seoul Tower (Namsan Cable Car & Locks)",
+     "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
      "area": "Monte Namsan",
      "addr": "105 Namsangongwon-gil, Yongsan-gu, Seúl",
      "hours": "Teleférico todos los días 10:00–23:00, último billete 30 minutos antes. Mirador 10:00–22:30 entre semana y hasta las 23:00 sábados, domingos y festivos, última entrada 30 minutos antes. Cerrado por reforma de enero a marzo de 2027; la fecha de reapertura la anunciará la torre.",
@@ -668,7 +668,7 @@
      "tip": "Sube una hora antes de que oscurezca y ves la ciudad de día y otra vez iluminada. Si la cola del teleférico es larga, subir caminando son unos 30 minutos. El billete del mirador es opcional: la vista de la terraza ya es la postal.",
      "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
      "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 74,
@@ -684,7 +684,7 @@
      "tip": "El galmaegi-sal es el corte que en Seúl se asa cuando se quiere algo barato con sabor a carne de res; se hace en un minuto, así que pide de dos en dos raciones. El flan de huevo que lo acompaña es la razón por la que van los locales. Aceptan reservas.",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 15,
@@ -698,9 +698,9 @@
      "price": "Gratis.",
      "walk": "Estación Hongik University, salida 9 — 1 minuto. Una parada en el tren del aeropuerto desde Gongdeok.",
      "tip": "Las actuaciones son en el tramo cerrado al tráfico, no en la avenida. Los músicos venden sus propios CD: lleva algo de efectivo.",
-     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%87%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
+     "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
      "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     },
     {
      "no": 70,
@@ -716,7 +716,7 @@
      "tip": "Una antigua vía de tren convertida en parque: camina hacia el norte desde Hongdae y los bares dejan paso a gente paseando perros y café a medianoche. La manera más tranquila de terminar el día sin coger otro tren.",
      "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
      "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-     "verified": "2026-12-12"
+     "verified": "2026-12-13"
     }
    ]
   }

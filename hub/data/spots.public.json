@@ -1,61 +1,27 @@
 {
  "meta": {
-  "title": "Korea Travel Bible Hub — public places (2104 split)",
+  "title": "Korea Travel Bible Hub — public places (2093 split)",
   "count": 109,
-  "verifiedDate": "2026-12-12",
-  "updated": "2026-12-12",
-  "source": "Korea Travel Bible — 109 daily-verified places",
-  "fields": "Place name, area, category, address, map links and the last verification date. Hours, prices and tips are part of the paid map pack.",
-  "zhNames": "Chinese names, addresses and area labels added 2026-11-24 (Simplified written, Traditional converted).",
-  "jaNames": "Japanese place names and area labels added 2026-12-01 for the Japanese tab of /hub/nearby/ (kanji for historic places, katakana for shop names).",
-  "verifiedCoverage": {
-   "checkedDate": "2026-12-12",
-   "checked": 107,
-   "total": 109,
-   "weekly": {
-    "count": 2,
-    "lastChecked": "2026-12-06",
-    "spots": [
-     23,
-     29
-    ],
-    "note": "Street-level anchors with no single operator: re-checked from public listings and recent visits. Both carry today's date because they were checked again on 2026-12-06 (10:35 KST)."
-   }
-  },
-  "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack. A festival a place hosts uses kind 'event': the card says the festival is on and the reader gets the dates, not a closure warning (Seoul Light Gwanghwamun, spot 59, from 2026-12-11).",
-  "freePreview": {
-   "rule": "Seoul day-1 route, 7 places in full (rich pack); the rest is metadata only until a pass unlocks it.",
-   "checked": "2026-12-12",
-   "count": 7,
-   "locked": 102,
-   "free": [
-    4,
-    9,
-    10,
-    15,
-    16,
-    70,
-    74
-   ],
-   "day1": {
-    "route": "Seoul day 1",
-    "stops": [
-     10,
-     4,
-     9,
-     16,
-     74,
-     15,
-     70
-    ],
-    "file": "/hub/data/day1-course.json",
-    "note": "Open in full on /hub/nearby/ and its four language entries: address, hours, price, tip and both map links, no pack."
-   }
-  },
-  "richPreview": "The seven free day-1 places also carry the full checked pack (hours, prices, payment, tips) in this file; the paid 102 keep name/area/address/map link only.",
   "freeCount": 7,
   "lockedCount": 102,
-  "freeRule": "Seoul day-1 route, 7 places in full (rich pack); the rest is metadata only until a pass unlocks it."
+  "freeRule": "Seoul day-1 route, 7 places in full; the rest is metadata only until a pass unlocks it.",
+  "verifiedDate": "2026-12-13",
+  "verifiedCoverage": {
+   "checkedDate": "2026-12-13",
+   "checked": 108,
+   "total": 109,
+   "weekly": {
+    "count": 3,
+    "lastChecked": "2026-12-13",
+    "spots": [
+     23,
+     29,
+     63
+    ],
+    "note": "Street-level anchors with no single operator: re-checked weekly, so their own date can stay behind the daily stamp."
+   }
+  },
+  "updated": "2026-12-13"
  },
  "cats": {
   "food": "Eat & Drink (Local Tables)",
@@ -210,13 +176,25 @@
  "free": [
   {
    "no": 4,
-   "name": {
-    "en": "Myeongdong Kyoja (Handmade Kalguksu & Dumplings)",
-    "cn": "明洞饺子 本店（米其林必比登）",
-    "zh": "明洞餃子 本店（米其林必比登）",
-    "ja": "明洞餃子（ミョンドンギョジャ）本店",
-    "kr": "명동교자 본점 (미쉐린 빕구르망)"
-   },
+   "city": "Seoul",
+   "area": "Myeongdong Main",
+   "grp": "Myeongdong & Namdaemun",
+   "cat": "food",
+   "en": "Myeongdong Kyoja (Handmade Kalguksu & Dumplings)",
+   "cn": "明洞饺子 本店（米其林必比登）",
+   "zh": "明洞餃子 本店（米其林必比登）",
+   "ja": "明洞餃子（ミョンドンギョジャ）本店",
+   "kr": "명동교자 본점 (미쉐린 빕구르망)",
+   "addr": "129 Toegye-ro, Jung District, Seoul",
+   "lat": 37.561015,
+   "lng": 126.986083,
+   "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
+   "verified": "2026-12-13",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 中区 退溪路 129",
+   "addrZh": "首爾 中區 退溪路 129",
    "hours": {
     "ko": "10:30–21:00 (매일)",
     "en": "10:30–21:00 (daily)",
@@ -257,9 +235,6 @@
     "cn": "4号线明洞站8号出口31m（步行1分钟），就在出口正对面",
     "es": "A 31m (1 minuto a pie) de la salida 8 de la estación Myeongdong (línea 4), justo frente a la salida"
    },
-   "naver": "https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90",
-   "google": "https://www.google.com/maps/search/?api=1&query=37.561015,126.986083",
-   "addr": "129 Toegye-ro, Jung District, Seoul",
    "priceRange": {
     "ko": "₩12,000~13,000 (1인 1메뉴)",
     "en": "₩12,000~13,000 (1 menu item per person)",
@@ -466,34 +441,29 @@
      "cn": "8 号出口对面的退溪路 129 外观，开店前或 15~16 点排队消退时最好拍。店内走道窄又忙，架三脚架前先问店员。",
      "es": "La fachada de 129 Toegye-ro frente a la salida 8 se fotografía mejor antes de abrir o entre las 15:00 y las 16:00, cuando baja la cola. Dentro los pasillos son estrechos: pregunta antes de montar el trípode."
     }
-   },
-   "city": "Seoul",
-   "area": "Myeongdong Main",
-   "grp": "Myeongdong & Namdaemun",
-   "cat": "food",
-   "lat": 37.561015,
-   "lng": 126.986083,
-   "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "addrCn": "首尔 中区 退溪路 129",
-   "addrZh": "首爾 中區 退溪路 129",
-   "en": "Myeongdong Kyoja (Handmade Kalguksu & Dumplings)",
-   "cn": "明洞饺子 本店（米其林必比登）",
-   "zh": "明洞餃子 本店（米其林必比登）",
-   "ja": "明洞餃子（ミョンドンギョジャ）本店",
-   "kr": "명동교자 본점 (미쉐린 빕구르망)",
-   "free": true
+   }
   },
   {
    "no": 9,
-   "name": {
-    "en": "Olive Young Myeongdong Town (Global flagship)",
-    "cn": "Olive Young 明洞城 旗舰店",
-    "zh": "Olive Young 明洞城 旗艦店",
-    "ja": "オリーブヤング 明洞タウン店",
-    "kr": "올리브영 명동타운 플래그십"
-   },
+   "city": "Seoul",
+   "area": "Myeongdong",
+   "grp": "Myeongdong & Namdaemun",
+   "cat": "beauty",
+   "en": "Olive Young Myeongdong Town (Global flagship)",
+   "cn": "Olive Young 明洞城 旗舰店",
+   "zh": "Olive Young 明洞城 旗艦店",
+   "ja": "オリーブヤング 明洞タウン店",
+   "kr": "올리브영 명동타운 플래그십",
+   "addr": "53 Myeongdong-gil, Jung District, Seoul",
+   "lat": 37.563946,
+   "lng": 126.985162,
+   "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
+   "verified": "2026-12-13",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 中区 明洞街 53",
+   "addrZh": "首爾 中區 明洞街 53",
    "hours": {
     "ko": "10:00–22:30 (평일·토·일·공휴일 동일)",
     "en": "10:00–22:30 (same on weekdays, Sat, Sun and public holidays)",
@@ -526,9 +496,6 @@
     "cn": "4号线明洞站8号出口356m（步行5分钟），或2号线乙支路入口站5号出口",
     "es": "A 356m (5 minutos a pie) de la salida 8 de la estación Myeongdong (línea 4), o salida 5 de la estación Euljiro Entrance (línea 2)"
    },
-   "naver": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4",
-   "google": "https://www.google.com/maps/search/?api=1&query=37.563946,126.985162",
-   "addr": "53 Myeongdong-gil, Jung District, Seoul",
    "priceRange": null,
    "payment": {
     "overseasCard": "ok",
@@ -729,34 +696,29 @@
      "cn": "扶梯后方横跨两层的货架墙是必拍；开店后（10~11 点，29~45%）最好拍，18~20 点达 96~100%。22 点后走道较空，架三脚架前先问店员。",
      "es": "La estantería de dos alturas tras la escalera mecánica es la foto; hazla al abrir (10:00–11:00, 29–45% de afluencia), porque de 18:00 a 20:00 llega al 96–100%. Los pasillos se despejan tras las 22:00; para un trípode, pide permiso."
     }
-   },
-   "city": "Seoul",
-   "area": "Myeongdong",
-   "grp": "Myeongdong & Namdaemun",
-   "cat": "beauty",
-   "lat": 37.563946,
-   "lng": 126.985162,
-   "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "addrCn": "首尔 中区 明洞街 53",
-   "addrZh": "首爾 中區 明洞街 53",
-   "en": "Olive Young Myeongdong Town (Global flagship)",
-   "cn": "Olive Young 明洞城 旗舰店",
-   "zh": "Olive Young 明洞城 旗艦店",
-   "ja": "オリーブヤング 明洞タウン店",
-   "kr": "올리브영 명동타운 플래그십",
-   "free": true
+   }
   },
   {
    "no": 10,
-   "name": {
-    "en": "Namdaemun Market",
-    "cn": "南大门市场",
-    "zh": "南大門市場",
-    "ja": "南大門市場",
-    "kr": "남대문시장"
-   },
+   "city": "Seoul",
+   "area": "Jung / Namdaemun",
+   "grp": "Myeongdong & Namdaemun",
+   "cat": "market",
+   "en": "Namdaemun Market",
+   "cn": "南大门市场",
+   "zh": "南大門市場",
+   "ja": "南大門市場",
+   "kr": "남대문시장",
+   "addr": "21 Namdaemunsijang 4-gil, Jung District, Seoul",
+   "lat": 37.559277,
+   "lng": 126.977703,
+   "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
+   "verified": "2026-12-13",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 中区 南大门市场4街 21",
+   "addrZh": "首爾 中區 南大門市場4街 21",
    "hours": {
     "ko": "상가별 상이 (본시장 06:00~23:00, 점포 자율)",
     "en": "Varies by shopping arcade (main market 06:00~23:00, shops at their own discretion)",
@@ -788,9 +750,6 @@
     "cn": "4号线会贤站5号出口17m·6、7号出口步行5分钟",
     "es": "A 17m de la salida 5 de la estación Hoehyeon (línea 4) · 5 minutos a pie desde las salidas 6 y 7"
    },
-   "naver": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
-   "google": "https://www.google.com/maps/search/?api=1&query=37.559277,126.977703",
-   "addr": "21 Namdaemunsijang 4-gil, Jung District, Seoul",
    "priceRange": null,
    "payment": {
     "overseasCard": "ok",
@@ -991,34 +950,29 @@
      "cn": "从崇礼门通往市场入口的巷子能把石城门与市场招牌拍进同一张。上午（9~10 点，26~45%）最顺，避开正午 87~100% 的人潮。棚下走道窄，三脚架会挡路，先问一声。",
      "es": "El callejón de Sungnyemun a la puerta del mercado encuadra la puerta de piedra y los letreros; dispara por la mañana (26–45% a las 09:00–10:00) antes del 87–100% del mediodía. En los pasillos cubiertos un trípode estorba: pide permiso."
     }
-   },
-   "city": "Seoul",
-   "area": "Jung / Namdaemun",
-   "grp": "Myeongdong & Namdaemun",
-   "cat": "market",
-   "lat": 37.559277,
-   "lng": 126.977703,
-   "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "addrCn": "首尔 中区 南大门市场4街 21",
-   "addrZh": "首爾 中區 南大門市場4街 21",
-   "en": "Namdaemun Market",
-   "cn": "南大门市场",
-   "zh": "南大門市場",
-   "ja": "南大門市場",
-   "kr": "남대문시장",
-   "free": true
+   }
   },
   {
    "no": 15,
-   "name": {
-    "en": "Hongdae Walking Street & K-Pop Busking",
-    "cn": "弘大「想走的路」步行街 & 街头表演区",
-    "zh": "弘大「想走的路」步行街 & 街頭表演區",
-    "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
-    "kr": "홍대 걷고싶은거리 & 버스킹존"
-   },
+   "city": "Seoul",
+   "area": "Hongdae",
+   "grp": "Hongdae & Mapo",
+   "cat": "culture",
+   "en": "Hongdae Walking Street & K-Pop Busking",
+   "cn": "弘大「想走的路」步行街 & 街头表演区",
+   "zh": "弘大「想走的路」步行街 & 街頭表演區",
+   "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
+   "kr": "홍대 걷고싶은거리 & 버스킹존",
+   "addr": "94 Wausan-ro, Mapo-gu, Seoul",
+   "lat": 37.550756,
+   "lng": 126.92549,
+   "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
+   "verified": "2026-12-13",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 麻浦区 卧山路 94",
+   "addrZh": "首爾 麻浦區 臥山路 94",
    "hours": {
     "ko": "24시간 통행 가능(거리) · 상점별 영업시간 상이",
     "en": "Passable 24 hours (street) · Shop hours vary",
@@ -1050,9 +1004,6 @@
     "cn": "2号线·机场铁路·京义中央线弘大入口站9号出口（麻浦观光信息中心·街道入口）·至南端弘益大学方向约1.1km",
     "es": "Salida 9 de la estación Hongik Univ. (línea 2, Airport Railroad, línea Gyeongui–Jungang) (centro de información turística de Mapo y entrada de la calle) · Unos 1.1km hasta el extremo sur hacia la Universidad Hongik"
    },
-   "naver": "https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC",
-   "google": "https://www.google.com/maps/search/?api=1&query=37.550756,126.925490",
-   "addr": "94 Wausan-ro, Mapo-gu, Seoul",
    "priceRange": null,
    "payment": {
     "overseasCard": "unknown",
@@ -1240,34 +1191,29 @@
      "cn": "表演区与霓虹主街在蓝调时刻（18~19 点）最好看；想拍空街就 11 点前来。这里是开放步行区，没有张贴禁止三脚架，但别把三脚架架在表演圈里。",
      "es": "La hora azul en la zona de busking y la calle principal de neones (18:00–19:00) es la foto de postal; para una calle vacía, ven antes de las 11:00. Es un paseo abierto sin prohibición publicada de trípode, pero mantenlo fuera del círculo de los músicos."
     }
-   },
-   "city": "Seoul",
-   "area": "Hongdae",
-   "grp": "Hongdae & Mapo",
-   "cat": "culture",
-   "lat": 37.550756,
-   "lng": 126.92549,
-   "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "addrCn": "首尔 麻浦区 卧山路 94",
-   "addrZh": "首爾 麻浦區 臥山路 94",
-   "en": "Hongdae Walking Street & K-Pop Busking",
-   "cn": "弘大「想走的路」步行街 & 街头表演区",
-   "zh": "弘大「想走的路」步行街 & 街頭表演區",
-   "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
-   "kr": "홍대 걷고싶은거리 & 버스킹존",
-   "free": true
+   }
   },
   {
    "no": 16,
-   "name": {
-    "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
-    "cn": "N首尔塔 & 南山缆车 爱情锁",
-    "zh": "N首爾塔 & 南山纜車 愛情鎖",
-    "ja": "Nソウルタワー＆南山ケーブルカー",
-    "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠"
-   },
+   "city": "Seoul",
+   "area": "Namsan Mountain",
+   "grp": "Itaewon & Yongsan",
+   "cat": "culture",
+   "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
+   "cn": "N首尔塔 & 南山缆车 爱情锁",
+   "zh": "N首爾塔 & 南山纜車 愛情鎖",
+   "ja": "Nソウルタワー＆南山ケーブルカー",
+   "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
+   "addr": "105 Namsangongwon-gil, Yongsan District, Seoul",
+   "lat": 37.551169,
+   "lng": 126.988227,
+   "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
+   "verified": "2026-12-13",
+   "night": false,
+   "rain": false,
+   "addrCn": "首尔 龙山区 南山公园路 105",
+   "addrZh": "首爾 龍山區 南山公園路 105",
    "hours": {
     "ko": "평일 10:00–22:30 · 주말·공휴일 10:00–23:00 (입장 마감 30분 전)",
     "en": "Weekdays 10:00–22:30 · Weekends and public holidays 10:00–23:00 (last entry 30 minutes before closing)",
@@ -1300,9 +1246,6 @@
     "cn": "4号线明洞站3号出口步行18分钟（1.0km）至缆车站·明洞站1号出口免费接驳车 12:00~20:30",
     "es": "18 minutos a pie (1.0km) desde la salida 3 de la estación Myeongdong (línea 4) hasta la estación del teleférico · Autobús lanzadera gratuito desde la salida 1 de la estación Myeongdong 12:00~20:30"
    },
-   "naver": "https://map.naver.com/p/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
-   "google": "https://www.google.com/maps/search/?api=1&query=37.551169,126.988227",
-   "addr": "105 Namsangongwon-gil, Yongsan District, Seoul",
    "priceRange": {
     "ko": "전망대 성인 ₩29,000·소인 ₩23,000 / 케이블카 왕복 ₩15,000·편도 ₩12,000",
     "en": "Observatory adult ₩29,000, child ₩23,000 / Cable car round trip ₩15,000, one way ₩12,000",
@@ -1490,34 +1433,29 @@
      "cn": "在顶楼露台锁墙边，日落前 20~30 分钟可同时拍到蓝调与点灯；21 点后降到 57~35%。观景台是玻璃幕墙室内，架三脚架前先询问；户外广场更好拍。",
      "es": "Desde la valla de candados de la terraza, dispara 20–30 minutos antes del atardecer para la hora azul y las luces, o tras las 21:00, cuando baja al 57–35%. La terraza es interior con cristaleras: pregunta antes de montar el trípode; la plaza exterior es más fácil."
     }
-   },
-   "city": "Seoul",
-   "area": "Namsan Mountain",
-   "grp": "Itaewon & Yongsan",
-   "cat": "culture",
-   "lat": 37.551169,
-   "lng": 126.988227,
-   "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "addrCn": "首尔 龙山区 南山公园路 105",
-   "addrZh": "首爾 龍山區 南山公園路 105",
-   "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
-   "cn": "N首尔塔 & 南山缆车 爱情锁",
-   "zh": "N首爾塔 & 南山纜車 愛情鎖",
-   "ja": "Nソウルタワー＆南山ケーブルカー",
-   "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
-   "free": true
+   }
   },
   {
    "no": 70,
-   "name": {
-    "en": "Gyeongui Line Forest Park (Yeonnam)",
-    "cn": "京义线林荫道（延南洞）",
-    "zh": "京義線林蔭道（延南洞）",
-    "ja": "京義線（キョンウィソン）森の道",
-    "kr": "경의선숲길"
-   },
+   "city": "Seoul",
+   "area": "Yeonnam",
+   "grp": "Hongdae & Mapo",
+   "cat": "culture",
+   "en": "Gyeongui Line Forest Park (Yeonnam)",
+   "cn": "京义线林荫道（延南洞）",
+   "zh": "京義線林蔭道（延南洞）",
+   "ja": "京義線（キョンウィソン）森の道",
+   "kr": "경의선숲길",
+   "addr": "80 Yeonnam-ro, Mapo-gu, Seoul",
+   "lat": 37.566207,
+   "lng": 126.919236,
+   "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
+   "verified": "2026-12-13",
+   "night": true,
+   "rain": false,
+   "addrCn": "首尔 麻浦区 延南洞 延南洞路 80",
+   "addrZh": "首爾 麻浦區 延南洞 延南洞路 80",
    "hours": {
     "ko": "상시 개방 (24시간)",
     "en": "Open at all times (24 hours)",
@@ -1549,9 +1487,6 @@
     "cn": "距京义中央线加佐站步行8分钟（0.5km）· 距2号线、机场铁路弘大入口站3号出口23分钟（1.4km）",
     "es": "8 minutos a pie (0.5km) desde la estación Gajwa (línea Gyeongui–Jungang) · 23 minutos (1.4km) desde la salida 3 de la estación Universidad Hongik (línea 2 y ferrocarril del aeropuerto)"
    },
-   "naver": "https://map.naver.com/p/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
-   "google": "https://www.google.com/maps/search/?api=1&query=37.566207,126.919236",
-   "addr": "80 Yeonnam-ro, Mapo-gu, Seoul",
    "priceRange": {
     "ko": "무료",
     "en": "Free",
@@ -1733,34 +1668,29 @@
      "cn": "银杏步道与 860 米水道从傍晚到 19 点高峰最漂亮；想拍空景就 6~8 点（12~31%）。户外空间没有张贴禁止三脚架，但请让出走道给自行车与推车。",
      "es": "La hilera de ginkgos y el canal de 860 m lucen desde media tarde hasta el pico de las 19:00; para un encuadre vacío, ven a las 06:00–08:00 (12–31%). Es terreno abierto sin norma publicada sobre trípodes: deja libre el paso de bicis y carritos."
     }
-   },
-   "city": "Seoul",
-   "area": "Yeonnam",
-   "grp": "Hongdae & Mapo",
-   "cat": "culture",
-   "lat": 37.566207,
-   "lng": 126.919236,
-   "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "addrCn": "首尔 麻浦区 延南洞 延南洞路 80",
-   "addrZh": "首爾 麻浦區 延南洞 延南洞路 80",
-   "en": "Gyeongui Line Forest Park (Yeonnam)",
-   "cn": "京义线林荫道（延南洞）",
-   "zh": "京義線林蔭道（延南洞）",
-   "ja": "京義線（キョンウィソン）森の道",
-   "kr": "경의선숲길",
-   "free": true
+   }
   },
   {
    "no": 74,
-   "name": {
-    "en": "Mapo Galmaegi (Skirt Meat on Charcoal)",
-    "cn": "麻浦烤肉（炭火裙边肉）",
-    "zh": "麻浦烤肉（炭火裙邊肉）",
-    "ja": "麻浦カルメギ（炭火のハラミ）",
-    "kr": "마포갈매기"
-   },
+   "city": "Seoul",
+   "area": "Mapo",
+   "grp": "Hongdae & Mapo",
+   "cat": "food",
+   "en": "Mapo Galmaegi (Skirt Meat on Charcoal)",
+   "cn": "麻浦烤肉（炭火裙边肉）",
+   "zh": "麻浦烤肉（炭火裙邊肉）",
+   "ja": "麻浦カルメギ（炭火のハラミ）",
+   "kr": "마포갈매기",
+   "addr": "48-21 Dohwa-gil, Mapo-gu, Seoul",
+   "lat": 37.541624,
+   "lng": 126.950885,
+   "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
+   "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
+   "verified": "2026-12-13",
+   "night": true,
+   "rain": false,
+   "addrCn": "首尔 麻浦区 桃花街 48-21",
+   "addrZh": "首爾 麻浦區 桃花街 48-21",
    "hours": {
     "ko": "11:30–22:00 (매일)",
     "en": "11:30–22:00 (daily)",
@@ -1793,9 +1723,6 @@
     "cn": "距5、6号线、京义中央线、机场铁路孔德站9号出口162m（步行2分钟）",
     "es": "162m (2 minutos a pie) desde la salida 9 de la estación Gongdeok (líneas 5 y 6, línea Gyeongui–Jungang y ferrocarril del aeropuerto)"
    },
-   "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
-   "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
-   "addr": "48-21 Dohwa-gil, Mapo-gu, Seoul",
    "priceRange": {
     "ko": "₩17,000 (갈매기살 180g 1인분) · 사이드 ₩4,000~6,000",
     "en": "₩17,000 (galmaegisal skirt meat, 180g, one serving) · Sides ₩4,000–6,000",
@@ -2007,24 +1934,7 @@
      "cn": "招牌画面是店员倒入蛋液后、在烤盘边缘膨起的瞬间。中午（6~17%）最好拍；晚上客满，三脚架会挡路，先问一声。",
      "es": "La foto típica es el huevo hinchándose en el borde de la parrilla justo después de que lo viertan, antes de cuajar. Dispara al mediodía, con el local al 6–17%; por la noche las mesas están llenas y un trípode estorba: pídelo antes."
     }
-   },
-   "city": "Seoul",
-   "area": "Mapo",
-   "grp": "Hongdae & Mapo",
-   "cat": "food",
-   "lat": 37.541624,
-   "lng": 126.950885,
-   "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "addrCn": "首尔 麻浦区 桃花街 48-21",
-   "addrZh": "首爾 麻浦區 桃花街 48-21",
-   "en": "Mapo Galmaegi (Skirt Meat on Charcoal)",
-   "cn": "麻浦烤肉（炭火裙边肉）",
-   "zh": "麻浦烤肉（炭火裙邊肉）",
-   "ja": "麻浦カルメギ（炭火のハラミ）",
-   "kr": "마포갈매기",
-   "free": true
+   }
   }
  ],
  "locked": [
@@ -2035,10 +1945,7 @@
    "grp": "Euljiro",
    "cat": "food",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 2,
@@ -2047,10 +1954,7 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "food",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 3,
@@ -2059,10 +1963,7 @@
    "grp": "Yeouido",
    "cat": "food",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 5,
@@ -2071,10 +1972,7 @@
    "grp": "Seongsu",
    "cat": "cafe",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 6,
@@ -2083,10 +1981,7 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "cafe",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 7,
@@ -2095,10 +1990,7 @@
    "grp": "Seongsu",
    "cat": "cafe",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 8,
@@ -2107,10 +1999,7 @@
    "grp": "Gangnam",
    "cat": "cafe",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 11,
@@ -2119,10 +2008,7 @@
    "grp": "Gangnam",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 12,
@@ -2131,10 +2017,7 @@
    "grp": "Bukchon & Samcheong",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 13,
@@ -2143,10 +2026,7 @@
    "grp": "Dongdaemun",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 14,
@@ -2155,10 +2035,7 @@
    "grp": "Bukchon & Samcheong",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 17,
@@ -2167,10 +2044,7 @@
    "grp": "Yeouido",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 18,
@@ -2179,10 +2053,7 @@
    "grp": "Daehangno & Seongbuk",
    "cat": "kpop",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 19,
@@ -2191,10 +2062,7 @@
    "grp": "Gangnam",
    "cat": "kpop",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 20,
@@ -2203,10 +2071,7 @@
    "grp": "Incheon Airport",
    "cat": "transit",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 21,
@@ -2215,10 +2080,7 @@
    "grp": "Seoul Station",
    "cat": "transit",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 22,
@@ -2227,10 +2089,7 @@
    "grp": "Nampo & Jung",
    "cat": "food",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 23,
@@ -2239,10 +2098,7 @@
    "grp": "Seomyeon & Jeonpo",
    "cat": "food",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-06",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 24,
@@ -2251,10 +2107,7 @@
    "grp": "Yeongdo",
    "cat": "cafe",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 25,
@@ -2263,10 +2116,7 @@
    "grp": "Nampo & Jung",
    "cat": "market",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 26,
@@ -2275,10 +2125,7 @@
    "grp": "Gamcheon",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 27,
@@ -2287,10 +2134,7 @@
    "grp": "Haeundae & Suyeong",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 28,
@@ -2299,10 +2143,7 @@
    "grp": "Haeundae & Suyeong",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 29,
@@ -2311,10 +2152,7 @@
    "grp": "Jeju City",
    "cat": "food",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-06",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 30,
@@ -2323,10 +2161,7 @@
    "grp": "Aewol",
    "cat": "cafe",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 31,
@@ -2335,10 +2170,7 @@
    "grp": "Seogwipo & Jungmun",
    "cat": "cafe",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 32,
@@ -2347,10 +2179,7 @@
    "grp": "Seogwipo & Jungmun",
    "cat": "beauty",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 33,
@@ -2359,10 +2188,7 @@
    "grp": "Jeju City",
    "cat": "market",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 34,
@@ -2371,10 +2197,7 @@
    "grp": "Jeju City",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 35,
@@ -2383,10 +2206,7 @@
    "grp": "Seogwipo & Jungmun",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 36,
@@ -2395,10 +2215,7 @@
    "grp": "Seogwipo & Jungmun",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 37,
@@ -2407,10 +2224,7 @@
    "grp": "Euljiro",
    "cat": "food",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 38,
@@ -2419,10 +2233,7 @@
    "grp": "Euljiro",
    "cat": "food",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 39,
@@ -2431,10 +2242,7 @@
    "grp": "Euljiro",
    "cat": "food",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 40,
@@ -2443,10 +2251,7 @@
    "grp": "Euljiro",
    "cat": "cafe",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 41,
@@ -2455,10 +2260,7 @@
    "grp": "Euljiro",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 42,
@@ -2467,10 +2269,7 @@
    "grp": "Euljiro",
    "cat": "market",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 43,
@@ -2479,10 +2278,7 @@
    "grp": "Euljiro",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 44,
@@ -2491,10 +2287,7 @@
    "grp": "Myeongdong & Namdaemun",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 45,
@@ -2503,10 +2296,7 @@
    "grp": "Seongsu",
    "cat": "cafe",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 46,
@@ -2515,10 +2305,7 @@
    "grp": "Seongsu",
    "cat": "food",
    "night": true,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 47,
@@ -2527,10 +2314,7 @@
    "grp": "Seongsu",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 48,
@@ -2539,10 +2323,7 @@
    "grp": "Seongsu",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 49,
@@ -2551,10 +2332,7 @@
    "grp": "Seongsu",
    "cat": "food",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 50,
@@ -2563,10 +2341,7 @@
    "grp": "Seongsu",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 51,
@@ -2575,10 +2350,7 @@
    "grp": "Seongsu",
    "cat": "food",
    "night": true,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 52,
@@ -2587,10 +2359,7 @@
    "grp": "Seongsu",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 53,
@@ -2599,10 +2368,7 @@
    "grp": "Yeouido",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 54,
@@ -2611,10 +2377,7 @@
    "grp": "Yeouido",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 55,
@@ -2623,10 +2386,7 @@
    "grp": "Yeouido",
    "cat": "indoor",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 56,
@@ -2635,10 +2395,7 @@
    "grp": "Daehangno & Seongbuk",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 57,
@@ -2647,10 +2404,7 @@
    "grp": "Yeouido",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 58,
@@ -2659,10 +2413,7 @@
    "grp": "Yeouido",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 59,
@@ -2671,10 +2422,7 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 60,
@@ -2683,10 +2431,7 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "indoor",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 61,
@@ -2695,10 +2440,7 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 62,
@@ -2707,10 +2449,7 @@
    "grp": "Bukchon & Samcheong",
    "cat": "market",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 63,
@@ -2719,10 +2458,7 @@
    "grp": "Bukchon & Samcheong",
    "cat": "cafe",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 64,
@@ -2731,10 +2467,7 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 65,
@@ -2743,10 +2476,7 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 66,
@@ -2755,10 +2485,7 @@
    "grp": "Itaewon & Yongsan",
    "cat": "indoor",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 67,
@@ -2767,10 +2494,7 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 68,
@@ -2779,10 +2503,7 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "culture",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 69,
@@ -2791,10 +2512,7 @@
    "grp": "Bukchon & Samcheong",
    "cat": "cafe",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 71,
@@ -2803,10 +2521,7 @@
    "grp": "Hongdae & Mapo",
    "cat": "market",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 72,
@@ -2815,10 +2530,7 @@
    "grp": "Hongdae & Mapo",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 73,
@@ -2827,10 +2539,7 @@
    "grp": "Hongdae & Mapo",
    "cat": "cafe",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 75,
@@ -2839,10 +2548,7 @@
    "grp": "Hongdae & Mapo",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 76,
@@ -2851,10 +2557,7 @@
    "grp": "Hongdae & Mapo",
    "cat": "cafe",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 77,
@@ -2863,10 +2566,7 @@
    "grp": "Itaewon & Yongsan",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 78,
@@ -2875,10 +2575,7 @@
    "grp": "Itaewon & Yongsan",
    "cat": "indoor",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 79,
@@ -2887,10 +2584,7 @@
    "grp": "Jamsil",
    "cat": "indoor",
    "night": true,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 80,
@@ -2899,10 +2593,7 @@
    "grp": "Gangnam",
    "cat": "indoor",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 81,
@@ -2911,10 +2602,7 @@
    "grp": "Bukchon & Samcheong",
    "cat": "indoor",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 82,
@@ -2923,10 +2611,7 @@
    "grp": "Yeongdo",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 83,
@@ -2935,10 +2620,7 @@
    "grp": "Yeongdo",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 84,
@@ -2947,10 +2629,7 @@
    "grp": "Yeongdo",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 85,
@@ -2959,10 +2638,7 @@
    "grp": "Nampo & Jung",
    "cat": "food",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 86,
@@ -2971,10 +2647,7 @@
    "grp": "Seomyeon & Jeonpo",
    "cat": "cafe",
    "night": true,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 87,
@@ -2983,10 +2656,7 @@
    "grp": "Yeongdo",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 88,
@@ -2995,10 +2665,7 @@
    "grp": "Hwangryeong",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 89,
@@ -3007,10 +2674,7 @@
    "grp": "Bumin",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 90,
@@ -3019,10 +2683,7 @@
    "grp": "Haeundae & Suyeong",
    "cat": "market",
    "night": true,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 91,
@@ -3031,10 +2692,7 @@
    "grp": "Haeundae & Suyeong",
    "cat": "food",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 92,
@@ -3043,10 +2701,7 @@
    "grp": "Busan Station",
    "cat": "transit",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 93,
@@ -3055,10 +2710,7 @@
    "grp": "Gijang",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 94,
@@ -3067,10 +2719,7 @@
    "grp": "Seomyeon & Jeonpo",
    "cat": "food",
    "night": true,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 95,
@@ -3079,10 +2728,7 @@
    "grp": "East Jeju",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 96,
@@ -3091,10 +2737,7 @@
    "grp": "East Jeju",
    "cat": "indoor",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 97,
@@ -3103,10 +2746,7 @@
    "grp": "Jeju City",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 98,
@@ -3115,10 +2755,7 @@
    "grp": "East Jeju",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 99,
@@ -3127,10 +2764,7 @@
    "grp": "Seogwipo & Jungmun",
    "cat": "market",
    "night": true,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 100,
@@ -3139,10 +2773,7 @@
    "grp": "Seogwipo & Jungmun",
    "cat": "culture",
    "night": true,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 101,
@@ -3151,10 +2782,7 @@
    "grp": "Jeju City",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 102,
@@ -3163,10 +2791,7 @@
    "grp": "Jeju City",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 103,
@@ -3175,10 +2800,7 @@
    "grp": "Jeju City",
    "cat": "food",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 104,
@@ -3187,10 +2809,7 @@
    "grp": "East Jeju",
    "cat": "cafe",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 105,
@@ -3199,10 +2818,7 @@
    "grp": "East Jeju",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 106,
@@ -3211,10 +2827,7 @@
    "grp": "East Jeju",
    "cat": "culture",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 107,
@@ -3223,10 +2836,7 @@
    "grp": "Jeju City",
    "cat": "transit",
    "night": false,
-   "rain": true,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": true
   },
   {
    "no": 108,
@@ -3235,10 +2845,7 @@
    "grp": "East Jeju",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   },
   {
    "no": 109,
@@ -3247,10 +2854,7 @@
    "grp": "East Jeju",
    "cat": "culture",
    "night": false,
-   "rain": false,
-   "verified": "2026-12-12",
-   "checkedDate": "2026-12-12",
-   "locked": true
+   "rain": false
   }
  ]
 }
