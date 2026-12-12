@@ -232,11 +232,21 @@ def build():
     w("- Query strings only change how a page is displayed (?lang=, ?course=, ?utm_…,")
     w("  ?discount_code=). Every page's canonical is the URL without them, and robots.txt")
     w("  asks crawlers to fetch only the canonical address.")
-    w("- `/near/` itself answers 404: the long-tail pages are reached from")
-    w("  /sitemap-pseo.xml and from the links on the pages, not from an index.")
+    w("- `/near/` works: it is the index of the long-tail pages (49 lists for Seoul, Busan")
+    w("  and Jeju, checked daily), with its four language twins at /ja/near/, /tw/near/,")
+    w("  /es/near/ and /near/ on https://cn.koreatravelbible.com/. Every long-tail page is")
+    w("  also listed in /sitemap-pseo.xml.")
     w("")
     facts = canonical_facts()
     if facts:
+        # the section heading points at a "Last verified" date, so write that line above it;
+        # the date is read from /llms.txt so the generated file cannot drift from the hand-written one
+        lv = re.search(r"^Last verified: (\d{4}-\d{2}-\d{2})", read("/llms.txt"), re.M)
+        if lv:
+            w("Last verified: %s (KST) — the date every figure in the next section"
+              % lv.group(1))
+            w("carries unless its own line says otherwise.")
+            w("")
         w(facts)
         w("")
     for key, heading in SECTION_ORDER:

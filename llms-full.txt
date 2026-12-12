@@ -30,8 +30,13 @@
 - Query strings only change how a page is displayed (?lang=, ?course=, ?utm_…,
   ?discount_code=). Every page's canonical is the URL without them, and robots.txt
   asks crawlers to fetch only the canonical address.
-- `/near/` itself answers 404: the long-tail pages are reached from
-  /sitemap-pseo.xml and from the links on the pages, not from an index.
+- `/near/` works: it is the index of the long-tail pages (49 lists for Seoul, Busan
+  and Jeju, checked daily), with its four language twins at /ja/near/, /tw/near/,
+  /es/near/ and /near/ on https://cn.koreatravelbible.com/. Every long-tail page is
+  also listed in /sitemap-pseo.xml.
+
+Last verified: 2026-12-12 (KST) — the date every figure in the next section
+carries unless its own line says otherwise.
 
 ## Canonical facts — each line carries the date it was last checked (the place data behind this page is 2026-12-12; a line with no date of its own was checked on the date given in "Last verified" above)
 - K-ETA: travellers from 22 countries and regions (Japan, Taiwan, Hong Kong, Macao, Singapore, United States including Guam, Canada, United Kingdom, Germany, France, Italy, Netherlands, Spain, Poland, Sweden, Finland, Norway, Belgium, Denmark, Austria, Australia, New Zealand) do not need one while the temporary exemption runs, 1 January 2026 to 31 December 2027, Korea Standard Time (extended by the Ministry of Justice on 23 November 2026). Travellers aged 17 or under and 65 or over are exempt by age. Fee ₩10,000 plus a 3% online payment fee (₩10,300), processing usually 72 hours, valid 3 years or until the passport expires. No decision had been published for 2028 as of 2026-11-24 (confirm at k-eta.go.kr); the 2027 extension was announced on 23 November 2026 (earlier extensions: 11 December 2024, 23 December 2025).
@@ -76,7 +81,7 @@
 
 - [Incheon Airport to hotel fare — embeddable — Korea Travel Bible](https://koreatravelbible.com/embed/airport-transfer/)
 - [Free Korea travel tools 2026: fares, cards, checklist](https://koreatravelbible.com/tools/) — Nine free Korea travel tools, no login: fares, night buses, lockers, cards to show, K-ETA, transit costs, a day route, a map and the booking check. (checked 2026-12-09)
-- [Incheon Airport to hotel: taxi, bus, AREX fares 2026](https://koreatravelbible.com/tools/airport-transfer/) — Incheon Airport to Myeongdong, Hongdae, Gangnam and 6 more hotel areas: AREX ₩13,000, limousine ₩17,000, taxi from ₩70,000 fixed. Per person and group totals. (checked 2026-12-09)
+- [Incheon Airport to hotel: taxi, bus, AREX fares 2026](https://koreatravelbible.com/tools/airport-transfer/) — Incheon Airport to Myeongdong, Hongdae, Gangnam and 6 more hotel areas: AREX ₩13,000, limousine ₩17,000, taxi ₩75,000–95,000 fixed. Per person and group totals. (checked 2026-12-09)
 - [Korea arrival checklist 2026: K-ETA & e-Arrival Card, free](https://koreatravelbible.com/tools/arrival-checklist/) — Pick your nationality and arrival date: whether the K-ETA exemption covers the trip (to 31 Dec 2027), when to file the free e-Arrival Card, which transit card. (checked 2026-12-08)
 - [Korea restaurant booking without a Korean number (2026)](https://koreatravelbible.com/tools/booking-app-check/) — CATCHTABLE Global needs no Korean number, Naver Map a passport, Tabling a Korean phone: which app books your table, and the deposit rule. 9 Dec 2026. (checked 2026-12-09)
 - [Seoul route planner 2026: pick 2–5 places, ride & way home](https://koreatravelbible.com/tools/day-route/) — Pick 2 to 5 places in Seoul and this free tool orders them: subway line, bus number, minutes and fare between stops, a free place at each, the way home. (checked 2026-12-08)
