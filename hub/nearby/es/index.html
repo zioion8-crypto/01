@@ -38,6 +38,7 @@
 <link rel="stylesheet" href="/hub/hub.css?v=20261212k">
 <link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261212g">
 <link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261212i">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-spot-detail.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212g">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
@@ -125,11 +126,12 @@
     </div>
     <p class="kicker" data-i18n="nb.kicker">Korea Travel Bible Hub · Busca cerca</p>
     <h1 data-i18n="nb.h1">Busca cerca de ti</h1>
-    <p class="sub" data-i18n="nb.sub">109 lugares en Seúl, Busan y Jeju, comprobados por última vez el <b id="covDate">2026-12-12</b> (<span id="covNote">109 de 109 puntos comprobados: 107 esa mañana y los 2 puntos de calle, cada semana</span>). <b>La ruta del día 1</b> (7 paradas con horarios y precios) es gratis: <b>7 de los 109</b>; los otros 102 (nombre, dirección y enlaces de mapa) vienen con el pase. Filtra por tipo o barrio, o pide la distancia desde donde estás.</p>
+    <p class="sub" data-i18n="nb.sub">109 lugares en Seúl, Busan y Jeju, comprobados por última vez el <b id="covDate">2026-12-12</b> (<span id="covNote">109 de 109 puntos comprobados: 107 esa mañana y los 2 puntos de calle, cada semana</span>). <b>La ruta del día 1</b> (7 paradas con horarios y precios) es gratis: <b>7 de los 109</b>; los otros 102 vienen con el pase: la ficha completa de cada uno (horario, cola, el punto de la foto, cómo pagar), el nombre coreano y los dos enlaces de mapa. Filtra por tipo o barrio, o pide la distancia desde donde estás.</p>
   </div>
 </header>
 
 <main class="wrap">
+<div class="ktb-pass-mounts" style="margin:0 0 12px"><div data-ktb-pass-banner></div><div data-ktb-pass-kml></div></div>
 
 
   
@@ -389,7 +391,7 @@
         <a data-ktb-placement="card" class="mp-btn paid" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Los 109 lugares — 72 h $4.99 <span>impuestos incluidos · Creem</span></a>
       </div>
       <div class="mp-row" style="margin-top:7px">
-        <a data-ktb-placement="card" class="mp-btn starter" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Empieza pequeño: 24 h, los 109 lugares <span>$2.99 · horarios, precios y enlaces de mapa · Creem</span></a>
+        <a data-ktb-placement="card" class="mp-btn starter" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Empieza pequeño: 24 h, los 109 lugares <span>$2.99 · fichas completas + archivo de mapa · Creem</span></a>
       </div>
     </div>
     <p class="mp-ref"><span data-i18n="nb.mpRef">Cada punto se revisa en la página del propio operador (VisitKorea y avisos municipales cuando no la hay): <b>109 de 109 comprobados: 107 el 2026-12-12 y los 2 puntos de calle, cada semana</b>. Naver Map es la app que usa el <b>56,2% de los visitantes extranjeros</b> para orientarse (Ministerio de Cultura, Deportes y Turismo · KTO, 2024).</span> <a href="https://english.visitkorea.or.kr/" target="_blank" rel="noopener">VisitKorea</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1r2q4qi/" target="_blank" rel="noopener">r/koreatravel</a></p>
@@ -466,8 +468,9 @@
 
 <script src="/hub/lang.js?v=20261213a"></script>
 <script src="/hub/hub.js?v=20261212c"></script>
-<script src="/assets/ktb-pass-config.js?v=20261212a"></script>
-<script src="/assets/ktb-pass-api.js?v=20261212a"></script>
+<script src="/assets/ktb-pass-config.js?v=20261213a"></script>
+<script src="/assets/ktb-pass-api.js?v=20261213a"></script>
+<script src="/assets/ktb-pass-ui.js?v=20261213a" defer></script>
 <script src="/assets/ktb-spot-detail.js?v=20261212d"></script>
 <script src="/hub/nearby/nearby.js?v=20261212m"></script>
 <script src="/assets/ktb-pdf-track.js?v=20261212a" defer></script>

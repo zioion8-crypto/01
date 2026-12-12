@@ -38,6 +38,7 @@
 <link rel="stylesheet" href="/hub/hub.css?v=20261212k">
 <link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261212g">
 <link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261212i">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-spot-detail.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212g">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
@@ -125,11 +126,12 @@
     </div>
     <p class="kicker" data-i18n="nb.kicker">Korea Travel Bible Hub · 近くを探す</p>
     <h1 data-i18n="nb.h1">近くを探す</h1>
-    <p class="sub" data-i18n="nb.sub">ソウル・プサン・チェジュの109か所、最終確認 <b id="covDate">2026-12-12</b>（<span id="covNote">109/109 確認済み・その朝に107か所を再確認、残り2か所の通り単位スポットは週1回</span>）。<b>1日目ルート7か所</b>は営業時間・料金まで無料で<b>109か所中7か所</b>、残り102か所（名前・住所・地図リンク）はパスに収録。種類やエリアで絞り込むか、今いる場所からの直線距離で並べ替えられます。</p>
+    <p class="sub" data-i18n="nb.sub">ソウル・プサン・チェジュの109か所、最終確認 <b id="covDate">2026-12-12</b>（<span id="covNote">109/109 確認済み・その朝に107か所を再確認、残り2か所の通り単位スポットは週1回</span>）。<b>1日目ルート7か所</b>は営業時間・料金まで無料で<b>109か所中7か所</b>、残り102か所はパスに収録 — 1か所ずつ記事（営業時間・行列・写真スポット・支払い方）と、韓国語名・2つの地図リンク。種類やエリアで絞り込むか、今いる場所からの直線距離で並べ替えられます。</p>
   </div>
 </header>
 
 <main class="wrap">
+<div class="ktb-pass-mounts" style="margin:0 0 12px"><div data-ktb-pass-banner></div><div data-ktb-pass-kml></div></div>
 
 
   
@@ -228,7 +230,7 @@
     <div class="d1-in">
   <p class="d1-k">1日目・全項目オープン（ロックなし）</p>
   <h2 class="d1-h" id="d1h">ソウル初日の定番ルート：南大門 → 明洞 → 南山 → 弘大</h2>
-  <p class="d1-lede">初めてのソウルで、実際にいちばん多く歩かれている一日。初日に必ず出てくる5つの悩み——両替はどこで、昼食はいくら、免税の還付はどこで、ケーブルカーはどう乗る、夜はどこで食べる——に順番で答えました。7か所すべて、住所・営業時間・料金・地図リンクまで無料で開いています。</p>
+  <p class="d1-lede">初めてのソウルで、実際にいちばん多く歩かれている一日。初日に必ず出てくる5つの悩み——両替はどこで、昼食はいくら、免税の還付はどこで、ケーブルカーはどう乗る、夜はどこで食べる——に順番で答えました。7か所すべて、住所・各地点の記事＋109ピン地図ファイルまで無料で開いています。</p>
   <div class="d1-share">
     <button class="btn d1-sb" id="d1-share-top" type="button" data-d1-share data-d1-url="https://koreatravelbible.com/hub/nearby/ja/?course=day1#day1" data-d1-text="ソウル1日目のルート（7か所・営業時間と料金つき、無料）— Korea Travel Bible https://koreatravelbible.com/hub/nearby/ja/?course=day1#day1">📤 この1日ルートを送る</button>
     <p class="d1-cp" hidden aria-live="polite" data-ok="リンクをコピーしました。一緒に歩く人に送ってください。" data-bad="下のリンクをコピーして送ってください。"></p>
@@ -389,7 +391,7 @@
         <a data-ktb-placement="card" class="mp-btn paid" href="/#ktb-pass" target="_blank" rel="noopener sponsored">全109か所 — 72時間 $4.99<span>税込 · Creem</span></a>
       </div>
       <div class="mp-row" style="margin-top:7px">
-        <a data-ktb-placement="card" class="mp-btn starter" href="/#ktb-pass" target="_blank" rel="noopener sponsored">小さく始める — 24時間・全109か所 <span>$2.99 · 営業時間・料金・地図リンク · Creem</span></a>
+        <a data-ktb-placement="card" class="mp-btn starter" href="/#ktb-pass" target="_blank" rel="noopener sponsored">小さく始める — 24時間・全109か所 <span>$2.99 · 各地点の記事＋109ピン地図ファイル · Creem</span></a>
       </div>
     </div>
     <p class="mp-ref"><span data-i18n="nb.mpRef">各ピンは運営者のページで確認（なければVisitKorea・自治体のお知らせ）：<b>109か所すべて確認済み（2026-12-12時点で107か所、残り2か所は週1回）</b>。道案内にNaver Mapを使う訪韓外国人は<b>56.2%</b>（文化体育観光部・韓国観光公社 2024年調査）。</span> <a href="https://english.visitkorea.or.kr/" target="_blank" rel="noopener">VisitKorea</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1r2q4qi/" target="_blank" rel="noopener">r/koreatravel</a></p>
@@ -466,8 +468,9 @@
 
 <script src="/hub/lang.js?v=20261213a"></script>
 <script src="/hub/hub.js?v=20261212c"></script>
-<script src="/assets/ktb-pass-config.js?v=20261212a"></script>
-<script src="/assets/ktb-pass-api.js?v=20261212a"></script>
+<script src="/assets/ktb-pass-config.js?v=20261213a"></script>
+<script src="/assets/ktb-pass-api.js?v=20261213a"></script>
+<script src="/assets/ktb-pass-ui.js?v=20261213a" defer></script>
 <script src="/assets/ktb-spot-detail.js?v=20261212d"></script>
 <script src="/hub/nearby/nearby.js?v=20261212m"></script>
 <script src="/assets/ktb-pdf-track.js?v=20261212a" defer></script>

@@ -39,6 +39,21 @@
   padding:8px 16px;border:1px solid #ede4d6;border-radius:16px;background:#fff;color:#1f1a17;
   font-size:16px;font-weight:700;cursor:pointer;text-decoration:none}
 .ktb-pass-note{color:#5c554d;font-size:14px;margin:8px 0 0}
+/* 2099 copy pass — what a pass opens, in three lines under the 2x2 board.
+   Body 13.5px so three benefits fit one 390px screen with the buy button. */
+.ktb-pass-incl{list-style:none;margin:2px 0 12px;padding:0;display:grid;gap:6px}
+.ktb-pass-incl li{position:relative;padding:0 0 0 22px;font-size:13.5px;line-height:1.5;color:#3d3730}
+.ktb-pass-incl li::before{content:"✓";position:absolute;left:0;top:0;color:var(--ktb-action,#f0643c);
+  font-weight:800;font-size:13.5px;line-height:1.5}
+.ktb-pass-incl b{color:#1f1a17;font-weight:800}
+/* The 109-pin map file card (thanks page + any page with a kml mount) */
+.ktb-pkml{background:#fff;border:1px solid #ede4d6;border-radius:16px;padding:16px}
+.ktb-pkml-t{margin:0 0 6px;font-size:17px;font-weight:800;color:#1f1a17}
+.ktb-pkml-b{margin:0 0 12px;font-size:14px;line-height:1.55;color:#5c554d}
+.ktb-pkml-act{margin:0}
+.ktb-pkml-n{margin:10px 0 0;font-size:12px;line-height:1.5;color:#8a7a63}
+.ktb-pkml-status{margin:8px 0 0;font-size:13.5px;font-weight:700;color:var(--ktb-action,#f0643c)}
+.ktb-pkml-status:empty{display:none}
 /* Utilisation banner: one 44px line, remaining + KST end + extend only. */
 .ktb-pass-banner{display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 16px;
   background:#fff;border:1px solid #ede4d6;border-radius:16px;font-size:14px;color:#1f1a17}

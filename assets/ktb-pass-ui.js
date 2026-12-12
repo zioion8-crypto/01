@@ -18,8 +18,17 @@
     en: { title: 'Korea Travel Bible Pass', most: 'Most chosen', buy: 'Get this pass', trialLink: 'Try 24h free',
       soon: 'Checkout opens soon', start: 'Start using', extend: 'Extend', restart: 'Start again',
       cancel: 'Cancel', revert: 'Undo start', support: 'Contact support',
-      desc: { '24h': 'One full day in the city', '72h': 'A long weekend, covered',
-              '7d': 'A whole week, no clock-watching', lifetime: 'Yours for every trip back' },
+      desc: { '24h': 'One day — every entry + the map file', '72h': 'A long weekend: 3-day route',
+              '7d': 'A week: 7-day route, weather, KTX', lifetime: 'Every trip back, all of it' },
+      incl: ['<b>109 places, each a full entry</b> — can you eat alone, when the queue peaks, opening-run timing, the photo spot, overseas card · WOWPASS, re-checked three ways every day',
+             '<b>A 1/3/7-day route from the places you saved</b> — weather, what to wear, KTX between Seoul, Busan and Jeju',
+             '<b>The 109-pin map file (.kml) and the 39 Korean emergency cards</b>'],
+      kmlTitle: 'The 109-pin map file',
+      kmlBody: 'One file: all 109 places with their hours, the Korean name and both map links. Import it into Google Maps (My Maps) or Google Earth and the pins sit on the map on your phone.',
+      kmlNote: 'Apple Maps cannot open .kml — use Google Maps or a KML viewer. The file is part of your pass; please do not repost it.',
+      kmlBtn: 'Download the 109-pin map file (.kml)',
+      kmlOpen: 'Opening your file…', kmlFail: 'Could not fetch the file. Refresh, or try again from the thanks page.',
+      kmlTrial: 'The map file comes with a paid pass — the free 24-hour trial does not include it.',
       time: { '24h': '24 hours', '72h': '72 hours', '7d': '7 days', lifetime: 'Lifetime', trial_24h: '24h Free Trial' },
       notStarted: '{t} pass · not started yet',
       active: '{t} pass · {left} left · ends {end}', expiring: '⏳ {left} left',
@@ -27,7 +36,7 @@
       purchaseExpired: '🔒 This pass can no longer be started (365 days passed)',
       modalTitle: 'Your {t} starts now',
       modalBody: 'We recommend pressing this on your first travel day. You can undo within 10 minutes of starting.',
-      locked: 'Today’s hours, prices and local tips are in the pass.',
+      locked: 'The full entry for this place — hours, the queue, the photo spot, how to pay — is in the pass.',
       viewPass: 'See the pass', trialTitle: 'Try 24 hours free by email',
       trialBtn: 'Start free 24h', trialNote: 'One free trial per email.',
       checking: 'Checking your payment…',
@@ -42,8 +51,17 @@
     ja: { title: 'Korea Travel Bible パス', most: '一番人気', buy: 'このパスを購入', trialLink: '24時間を無料で試す',
       soon: '購入はまもなく開始', start: '使用を開始', extend: '延長', restart: 'もう一度開始',
       cancel: 'キャンセル', revert: '開始を取り消す', support: 'サポートに連絡',
-      desc: { '24h': '街で過ごす丸1日', '72h': '長い週末をまるごと', '7d': '時間を気にせず1週間',
-              lifetime: '次の旅行でもずっと使える' },
+      desc: { '24h': '1日 — 全地点の記事＋地図ファイル', '72h': '長い週末 — 3日動線',
+              '7d': '1週間 — 7日動線と天気', lifetime: '次の旅行でもずっと' },
+      incl: ['<b>109か所を1件ずつ記事に</b> — 一人で入れるか、行列のピーク、オープンラン、写真スポット、海外カード・WOWPASS、毎日3系統で再確認',
+             '<b>保存した場所から1・3・7日の動線</b> — 天気と服装、ソウル・釜山・済州はKTXで接続',
+             '<b>109ピンの地図ファイル（.kml）と、非常時の韓国語カード39枚</b>'],
+      kmlTitle: '109ピンの地図ファイル',
+      kmlBody: '109か所ぶんの営業時間・韓国語名・2つの地図リンクを1ファイルに。Googleマップ（マイマップ）かGoogle Earthに読み込めば、スマホの地図にピンが残ります。',
+      kmlNote: 'Appleマップは.kmlを開けません（GoogleマップかKMLビューアで）。このファイルはパスの一部です。再配布はご遠慮ください。',
+      kmlBtn: '109ピンの地図ファイル（.kml）をダウンロード',
+      kmlOpen: 'ファイルを開いています…', kmlFail: 'ファイルを取得できませんでした。再読み込みするか、購入完了ページからお試しください。',
+      kmlTrial: '地図ファイルは有料パスに含まれます（無料24時間体験には含まれません）。',
       time: { '24h': '24時間', '72h': '72時間', '7d': '7日間', lifetime: '無期限', trial_24h: '24時間 無料体験' },
       notStarted: '{t}パス · まだ開始していません',
       active: '{t}パス · 残り{left} · {end}まで', expiring: '⏳ 残り{left}',
@@ -51,7 +69,7 @@
       purchaseExpired: '🔒 このパスは開始できません（365日経過）',
       modalTitle: '今から{t}が始まります',
       modalBody: '旅行の初日に押すのがおすすめです。開始後10分以内なら取り消せます。',
-      locked: '今日の営業時間・価格・地元のヒントはパスで。',
+      locked: 'この場所の記事 — 営業時間・行列・写真スポット・支払い方 — はパスにあります。',
       viewPass: 'パスを見る', trialTitle: 'メールで24時間無料体験',
       trialBtn: '無料24時間を開始', trialNote: '無料体験はメールごとに1回まで。',
       checking: '決済を確認中…',
@@ -66,8 +84,17 @@
     tw: { title: 'Korea Travel Bible 通行證', most: '最多人選', buy: '購買此通行證', trialLink: '免費試用 24 小時',
       soon: '結帳即將開放', start: '開始使用', extend: '延長', restart: '重新開始',
       cancel: '取消', revert: '撤銷開始', support: '聯絡客服',
-      desc: { '24h': '在城市完整的一天', '72h': '長週末一次搞定', '7d': '一整週不用看時鐘',
-              lifetime: '每次回來都能用' },
+      desc: { '24h': '一天 — 完整條目＋地圖檔', '72h': '長週末：3 天動線',
+              '7d': '一週：7 天動線與天氣', lifetime: '每次回來都能用' },
+      incl: ['<b>109 處，每一處都是完整條目</b> — 能不能一個人吃、排隊高峰、開門第一波、拍照點、海外卡・WOWPASS，每天三種來源重新核對',
+             '<b>用你收藏的地點排出 1／3／7 天動線</b> — 天氣與穿著，首爾・釜山・濟州之間用 KTX',
+             '<b>109 釘點地圖檔（.kml）與 39 張緊急韓語卡</b>'],
+      kmlTitle: '109 釘點地圖檔',
+      kmlBody: '109 處的營業時間、韓文名與兩個地圖連結都在一個檔案裡。匯入 Google 地圖（我的地圖）或 Google Earth，手機地圖上就有這些釘點。',
+      kmlNote: 'Apple 地圖不能開 .kml（請用 Google 地圖或 KML 檢視器）。這個檔案屬於你的通行證，請不要轉貼。',
+      kmlBtn: '下載 109 釘點地圖檔（.kml）',
+      kmlOpen: '正在開啟檔案…', kmlFail: '抓不到檔案。請重新整理，或從購買完成頁再試。',
+      kmlTrial: '地圖檔要有付費通行證（免費 24 小時體驗不含）。',
       time: { '24h': '24 小時', '72h': '72 小時', '7d': '7 天', lifetime: '無期限', trial_24h: '24 小時免費體驗' },
       notStarted: '{t}通行證 · 尚未開始',
       active: '{t}通行證 · 剩 {left} · 至 {end}', expiring: '⏳ 剩 {left}',
@@ -75,7 +102,7 @@
       purchaseExpired: '🔒 此通行證已無法開始（超過 365 天）',
       modalTitle: '你的{t}從現在開始',
       modalBody: '建議在旅行第一天再按下。開始後 10 分鐘內可以撤銷。',
-      locked: '今日營業時間、價格與在地提示都在通行證裡。',
+      locked: '這一處的完整條目 — 營業時間、排隊、拍照點、怎麼付錢 — 都在通行證裡。',
       viewPass: '查看通行證', trialTitle: '用電子郵件免費試用 24 小時',
       trialBtn: '開始免費 24 小時', trialNote: '每個電子郵件限免費試用一次。',
       checking: '正在確認付款…',
@@ -90,8 +117,17 @@
     cn: { title: 'Korea Travel Bible 通行证', most: '最多人选', buy: '购买此通行证', trialLink: '免费试用 24 小时',
       soon: '结账即将开放', start: '开始使用', extend: '延长', restart: '重新开始',
       cancel: '取消', revert: '撤销开始', support: '联系客服',
-      desc: { '24h': '在城市完整的一天', '72h': '长周末一次搞定', '7d': '一整周不用看时钟',
-              lifetime: '每次回来都能用' },
+      desc: { '24h': '一天 — 完整条目＋地图文件', '72h': '长周末：3 天动线',
+              '7d': '一周：7 天动线与天气', lifetime: '每次回来都能用' },
+      incl: ['<b>109 处，每一处都是完整条目</b> — 能不能一个人吃、排队高峰、开门第一波、拍照点、境外卡・WOWPASS，每天三种来源重新核对',
+             '<b>用你收藏的地点排出 1／3／7 天动线</b> — 天气与穿着，首尔・釜山・济州之间用 KTX',
+             '<b>109 钉点地图文件（.kml）和 39 张紧急韩语卡</b>'],
+      kmlTitle: '109 钉点地图文件',
+      kmlBody: '109 处的营业时间、韩文名和两个地图链接都在一个文件里。导入 Google 地图（我的地图）或 Google Earth，手机地图上就有这些钉点。',
+      kmlNote: 'Apple 地图打不开 .kml（请用 Google 地图或 KML 查看器）。这个文件属于你的通行证，请不要转发。',
+      kmlBtn: '下载 109 钉点地图文件（.kml）',
+      kmlOpen: '正在打开文件…', kmlFail: '拿不到文件。请刷新，或从购买完成页再试。',
+      kmlTrial: '地图文件需要付费通行证（免费 24 小时体验不含）。',
       time: { '24h': '24 小时', '72h': '72 小时', '7d': '7 天', lifetime: '无期限', trial_24h: '24 小时免费体验' },
       notStarted: '{t}通行证 · 尚未开始',
       active: '{t}通行证 · 剩 {left} · 至 {end}', expiring: '⏳ 剩 {left}',
@@ -99,7 +135,7 @@
       purchaseExpired: '🔒 此通行证已无法开始（超过 365 天）',
       modalTitle: '你的{t}从现在开始',
       modalBody: '建议在旅行第一天再按下。开始后 10 分钟内可以撤销。',
-      locked: '今日营业时间、价格与本地提示都在通行证里。',
+      locked: '这一处的完整条目 — 营业时间、排队、拍照点、怎么付钱 — 都在通行证里。',
       viewPass: '查看通行证', trialTitle: '用电子邮件免费试用 24 小时',
       trialBtn: '开始免费 24 小时', trialNote: '每个电子邮件限免费试用一次。',
       checking: '正在确认付款…',
@@ -114,8 +150,17 @@
     es: { title: 'Pase Korea Travel Bible', most: 'El más elegido', buy: 'Comprar este pase', trialLink: 'Prueba 24 h gratis',
       soon: 'La compra abre pronto', start: 'Empezar a usar', extend: 'Ampliar', restart: 'Empezar de nuevo',
       cancel: 'Cancelar', revert: 'Deshacer inicio', support: 'Contactar soporte',
-      desc: { '24h': 'Un día completo en la ciudad', '72h': 'Un fin de semana largo, cubierto',
-              '7d': 'Una semana entera sin mirar el reloj', lifetime: 'Tuyo en cada viaje de vuelta' },
+      desc: { '24h': 'Un día: fichas + mapa', '72h': 'Fin de semana: ruta de 3 días',
+              '7d': 'Una semana: ruta y clima', lifetime: 'En cada viaje de vuelta' },
+      incl: ['<b>109 lugares, cada uno con su ficha completa</b> — si puedes comer solo, cuándo se llena, la primera hora, el punto de la foto, tarjeta extranjera · WOWPASS, revisado por tres vías cada día',
+             '<b>Una ruta de 1, 3 o 7 días con los lugares que guardaste</b> — clima, qué ponerte y KTX entre Seúl, Busan y Jeju',
+             '<b>El archivo de mapa con los 109 pines (.kml) y las 39 tarjetas de coreano</b>'],
+      kmlTitle: 'El archivo de mapa con los 109 pines',
+      kmlBody: 'Un solo archivo con los 109 lugares, su horario, el nombre en coreano y los dos enlaces de mapa. Impórtalo en Google Maps (My Maps) o Google Earth y los pines quedan en el mapa de tu móvil.',
+      kmlNote: 'Apple Maps no abre .kml (usa Google Maps o un visor de KML). El archivo es parte de tu pase: no lo republiques.',
+      kmlBtn: 'Descargar el archivo de mapa con los 109 pines (.kml)',
+      kmlOpen: 'Abriendo el archivo…', kmlFail: 'No se pudo obtener el archivo. Actualiza la página o inténtalo desde la página de compra.',
+      kmlTrial: 'El archivo de mapa viene con un pase de pago; la prueba gratis de 24 h no lo incluye.',
       time: { '24h': '24 horas', '72h': '72 horas', '7d': '7 días', lifetime: 'De por vida', trial_24h: 'Prueba gratis 24 h' },
       notStarted: 'Pase de {t} · aún sin empezar',
       active: 'Pase de {t} · quedan {left} · termina {end}', expiring: '⏳ Quedan {left}',
@@ -123,7 +168,7 @@
       purchaseExpired: '🔒 Este pase ya no puede empezarse (pasaron 365 días)',
       modalTitle: 'Tus {t} empiezan ahora',
       modalBody: 'Te recomendamos pulsarlo el primer día de viaje. Puedes deshacerlo en los 10 minutos siguientes.',
-      locked: 'El horario de hoy, los precios y los consejos locales están en el pase.',
+      locked: 'La ficha completa de este lugar — horario, cola, el punto de la foto, cómo pagar — está en el pase.',
       viewPass: 'Ver el pase', trialTitle: 'Prueba 24 horas gratis por correo',
       trialBtn: 'Empezar 24 h gratis', trialNote: 'Una prueba gratuita por correo.',
       checking: 'Comprobando tu pago…',
@@ -230,6 +275,71 @@
     });
   }
 
+  /* What a pass actually opens, in the reader's own words (2099 copy pass:
+     the tier cards only say how long, these three lines say what for). */
+  function inclList(s) {
+    if (!s.incl || !s.incl.length) return '';
+    return '<ul class="ktb-pass-incl">' + s.incl.map(function (t) {
+      return '<li>' + t + '</li>';
+    }).join('') + '</ul>';
+  }
+
+  /* ---------------- the 109-pin map file (.kml) --------------------------- */
+  /* The file itself never sits in the site tree; the Worker hands it over only
+     to a running paid pass (or a paid order id right after checkout). */
+  var KML_NAME = 'Korea_Local_Guide_Spots_109.kml';
+  function kmlAllowed(res) {
+    if (!res || !res.ok) return false;
+    if (res.tier === 'trial_24h') return false;
+    return res.state === 'active' || res.state === 'lifetime' || res.state === 'expiring' || res.state === 'purchased';
+  }
+  function downloadKml(btn, statusEl) {
+    var s = S[lang()] || S.en;
+    if (btn) { btn.disabled = true; }
+    if (statusEl) { statusEl.textContent = s.kmlOpen || ''; }
+    api.kml().then(function (r) {
+      if (btn) btn.disabled = false;
+      if (r && r.ok && r.blob) {
+        var url = URL.createObjectURL(r.blob);
+        var a = document.createElement('a');
+        a.href = url; a.download = KML_NAME; a.rel = 'noopener';
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
+        if (statusEl) statusEl.textContent = '';
+        track('pass_kml', '', 'download');
+        return;
+      }
+      if (statusEl) {
+        statusEl.textContent = (r && r.code === 'paid_pass_required') ? (s.kmlTrial || '')
+          : (s.kmlFail || '');
+      }
+    });
+  }
+  function kmlButton(s, cls, label) {
+    return '<button type="button" class="' + cls + '" data-act="kml">' +
+      esc(label || s.kmlBtn || 'Download the 109-pin map file (.kml)') + '</button>';
+  }
+  /* A page mount: <div data-ktb-pass-kml></div>. Drawn once the pass is paid
+     for — the buyer can take the file home before pressing “Start using”. */
+  function paintKml(el, res) {
+    var L = lang(), s = S[L] || S.en;
+    el.classList.add('ktb-pass');
+    if (!kmlAllowed(res)) { el.innerHTML = ''; return; }
+    el.classList.add('ktb-pass');
+    el.innerHTML = '<div class="ktb-pkml" lang="' + L + '">' +
+      '<p class="ktb-pkml-t">🗺️ ' + esc(s.kmlTitle || '') + '</p>' +
+      '<p class="ktb-pkml-b">' + esc(s.kmlBody || '') + '</p>' +
+      '<div class="ktb-pkml-act">' + kmlButton(s, 'ktb-pass-primary') + '</div>' +
+      '<p class="ktb-pkml-n">' + esc(s.kmlNote || '') + '</p>' +
+      '<p class="ktb-pkml-status" role="status" aria-live="polite"></p></div>';
+    var btn = el.querySelector('[data-act="kml"]');
+    var status = el.querySelector('.ktb-pkml-status');
+    btn.addEventListener('click', function () { downloadKml(btn, status); });
+  }
+  function renderKmlMounts(res) {
+    document.querySelectorAll('[data-ktb-pass-kml]').forEach(function (el) { paintKml(el, res); });
+  }
+
   /* ---------------- picker ----------------------------------------------- */
   function renderPicker(el) {
     var L = lang(), s = S[L] || S.en, c = api.config();
@@ -248,7 +358,8 @@
     });
     /* #102044: the trial form starts folded, so this link is the only thing under the
        buy button — the one email field on the first screen is the checklist's. */
-    html += '</div><button type="button" class="ktb-pass-primary" data-act="buy">' +
+    html += '</div>' + inclList(s) +
+      '<button type="button" class="ktb-pass-primary" data-act="buy">' +
       esc(s.buy) + '</button>' +
       (document.getElementById('ktb-pass-trial')
         ? '<a class="ktb-pass-trial-link" href="#ktb-pass-trial" role="button" aria-controls="ktb-pass-trial" aria-expanded="false">' + esc(s.trialLink || 'Try 24h free') + '</a>'
@@ -306,6 +417,10 @@
       }
       action += '<a href="#ktb-pass" data-act="extend">' +
         esc(res.tier === 'trial_24h' ? (s.upgrade || s.extend) : s.extend) + '</a>';
+      if (res.tier !== 'trial_24h') {
+        action += '<button type="button" class="ktb-pb-kml" data-act="kml" aria-label="' +
+          esc(s.kmlBtn || '') + '">⬇ .kml</button>';
+      }
     } else if (res.state === 'expiring') {
       text = fill(s.expiring, { left: left });
       action = '<a href="#ktb-pass" data-act="extend">' + esc(s.extend) + '</a>';
@@ -314,6 +429,10 @@
       action = '<a href="#ktb-pass" data-act="restart">' + esc(s.restart) + '</a>';
     } else if (res.state === 'lifetime') {
       text = s.lifetime;
+      if (res.tier !== 'trial_24h') {
+        action += '<button type="button" class="ktb-pb-kml" data-act="kml" aria-label="' +
+          esc(s.kmlBtn || '') + '">⬇ .kml</button>';
+      }
     } else if (res.state === 'purchaseExpired') {
       text = s.purchaseExpired;
       if (c.supportUrl) action = '<a href="' + esc(c.supportUrl) + '">' + esc(s.support) + '</a>';
@@ -355,6 +474,8 @@
         refreshBanners();
       });
     });
+    var kml = el.querySelector('[data-act="kml"]');
+    if (kml) kml.addEventListener('click', function () { downloadKml(kml, null); });
     var extend = el.querySelector('[data-act="extend"]');
     if (extend) extend.addEventListener('click', function () {
       track('pass_extend', res.tier, res.state);
@@ -374,6 +495,7 @@
     return api.verify().then(function (res) {
       lastVerify = res;
       mounts.forEach(function (el) { renderBanner(el, res); });
+      renderKmlMounts(res);
       if (window.KTBPassSpots) window.KTBPassSpots.refresh(res);
       return res;
     });
@@ -460,6 +582,7 @@
     if (api.config().mode === 'off') return; /* mounts stay empty, no fetch */
     document.querySelectorAll('[data-ktb-pass-picker]').forEach(renderPicker);
     document.querySelectorAll('[data-ktb-pass-trial]').forEach(renderTrial);
+    document.querySelectorAll('[data-ktb-pass-kml]').forEach(function (el) { paintKml(el, null); });
     wireTrialToggle();
     refreshBanners();
     /* one-minute tick for the remaining time; seconds are never shown */
@@ -481,5 +604,6 @@
 
   window.KTBPassUi = { renderPicker: renderPicker, renderTrial: renderTrial,
                        refreshBanners: refreshBanners, openStartModal: openStartModal,
-                       lockedCard: lockedCard, lang: lang };
+                       lockedCard: lockedCard, lang: lang,
+                       downloadKml: downloadKml };
 })();

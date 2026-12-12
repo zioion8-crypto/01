@@ -60,6 +60,7 @@
 <link rel="stylesheet" href="/hub/hub.css?v=20261212k">
 <link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261212g">
 <link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261212i">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-spot-detail.css?v=20261212c">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261212g">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
@@ -145,11 +146,12 @@
     </div>
     <p class="kicker" data-i18n="nb.kicker">Korea Travel Bible Hub · 找附近</p>
     <h1 data-i18n="nb.h1">找附近</h1>
-    <p class="sub" data-i18n="nb.sub">首尔、釜山、济州共 109 处，最后核对 <b id="covDate">2026-12-12</b>（<span id="covNote">109/109 全部核对完成·当天上午核对 107 处，其余 2 处街区型地点每周核对</span>）。<b>第一天路线 7 处</b>免费，含营业时间与价格，共<b>109 处中的 7 处</b>，其余 102 处（店名、地址、地图链接）在通行证里。按类型或区域筛选，或用你所在位置排出直线距离。</p>
+    <p class="sub" data-i18n="nb.sub">首尔、釜山、济州共 109 处，最后核对 <b id="covDate">2026-12-12</b>（<span id="covNote">109/109 全部核对完成·当天上午核对 107 处，其余 2 处街区型地点每周核对</span>）。<b>第一天路线 7 处</b>免费，含营业时间与价格，共<b>109 处中的 7 处</b>，其余 102 处在通行证里 — 每一处都有完整条目（营业时间、排队、拍照点、怎么付钱），加上韩文名和两个地图链接。按类型或区域筛选，或用你所在位置排出直线距离。</p>
   </div>
 </header>
 
 <main class="wrap">
+<div class="ktb-pass-mounts" style="margin:0 0 12px"><div data-ktb-pass-banner></div><div data-ktb-pass-kml></div></div>
 
 
   
@@ -409,7 +411,7 @@
         <a data-ktb-placement="card" class="mp-btn paid" href="/#ktb-pass" target="_blank" rel="noopener sponsored">全部 109 处 — 72 小时 $4.99<span>含税 · Creem</span></a>
       </div>
       <div class="mp-row" style="margin-top:7px">
-        <a data-ktb-placement="card" class="mp-btn starter" href="/#ktb-pass" target="_blank" rel="noopener sponsored">先从小份开始 — 24 小时・全部 109 处 <span>$2.99・营业时间、价格与地图链接・Creem</span></a>
+        <a data-ktb-placement="card" class="mp-btn starter" href="/#ktb-pass" target="_blank" rel="noopener sponsored">先从小份开始 — 24 小时・全部 109 处 <span>$2.99・完整条目＋109 钉点地图文件・Creem</span></a>
       </div>
     </div>
     <p class="mp-ref"><span data-i18n="nb.mpRef">每个点都以运营者页面核对（没有官方页时看 VisitKorea 与地方公告）：<b>109 处全部核对完成（2026-12-12 为 107 处，其余 2 处每周）</b>。用 Naver Map 找路的访韩外国旅客占 <b>56.2%</b>（文化体育观光部・韩国观光公社 2024 年调查）。</span> <a href="https://english.visitkorea.or.kr/" target="_blank" rel="noopener">VisitKorea</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1r2q4qi/" target="_blank" rel="noopener">r/koreatravel</a></p>
@@ -486,8 +488,9 @@
 
 <script src="/hub/lang.js?v=20261213a"></script>
 <script src="/hub/hub.js?v=20261212c"></script>
-<script src="/assets/ktb-pass-config.js?v=20261212a"></script>
-<script src="/assets/ktb-pass-api.js?v=20261212a"></script>
+<script src="/assets/ktb-pass-config.js?v=20261213a"></script>
+<script src="/assets/ktb-pass-api.js?v=20261213a"></script>
+<script src="/assets/ktb-pass-ui.js?v=20261213a" defer></script>
 <script src="/assets/ktb-spot-detail.js?v=20261212d"></script>
 <script src="/hub/nearby/nearby.js?v=20261212m"></script>
 <script src="/assets/ktb-pdf-track.js?v=20261212a" defer></script>

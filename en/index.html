@@ -222,7 +222,7 @@ footer a{color:var(--brand)}
 <link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261212g">
 <link rel="stylesheet" href="/assets/ktb-home-search.css?v=20261212h">
 <link rel="stylesheet" href="/assets/ktb-home-feed.css?v=20261212p">
-<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261212q">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261212g">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261212a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261212a">
@@ -532,7 +532,7 @@ footer a{color:var(--brand)}
   border:1px solid #e6d9c6;border-radius:999px;padding:2px 8px;line-height:1.5}
 </style>
     <div class="ktb-mp-note" role="note">
-      <p style="margin:0">On your phone it opens like this: <b>all 109 places</b> — Seoul 66 · Busan 20 · Jeju 23 — each with hours, prices and Naver/Google map links, right in the browser. If you would rather try it first, the 7 free places are right here.</p>
+      <p style="margin:0">On your phone it opens like this: <b>all 109 places</b> — Seoul 66 · Busan 20 · Jeju 23 — each with a full entry — hours, the queue, the photo spot, how to pay — and the Naver/Google map links, right in the browser. If you would rather try it first, the 7 free places are right here.</p>
       <a class="nfree" href="/free/">The 7 free places ↗</a>
       <span class="nref">109 of 109 pins verified — 107 re-checked on 2026-12-12 against the operator's own page, the 2 street-level anchors weekly · Naver Map is what 56.2% of foreign visitors use for directions (MCST · Korea Tourism Organization, 2024) · prices checked 2026-12-04</span>
     </div>
@@ -546,12 +546,17 @@ footer a{color:var(--brand)}
             </div>
             <div class="ktb-jn-btns">
               <p class="ktb-norefund">Digital pass: once you use it, it cannot be refunded. A broken file or a duplicate charge is the exception — <a href="/terms.html#refund">refund terms</a>.</p>
-              <a data-ktb-placement="card" class="ktb-jn-b map" href="/#ktb-pass" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid rec">★ Recommended</span>All 109 places, unlocked for 72 hours<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$4.99 · hours, prices and both map links · Creem</span></a>
+              <a data-ktb-placement="card" class="ktb-jn-b map" href="/#ktb-pass" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid rec">★ Recommended</span>All 109 places, unlocked for 72 hours<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$4.99 · every place in full · 3-day route · map file · Creem</span></a>
               <a data-ktb-placement="card" class="ktb-jn-b map2" href="/#ktb-pass" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>7 days, all 109 places<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$6.99 · tax included · Creem</span></a>
               <a data-ktb-placement="card" class="ktb-jn-b dual" href="/#ktb-pass" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>Lifetime — all 109 places, on every trip back<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$19.99 · one payment · tax included · Creem</span></a>
-              <a data-ktb-placement="card" class="ktb-jn-b map" href="/#ktb-pass" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>Start small: 24 hours, all 109 places<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$2.99 · hours, prices and both map links · Creem</span></a>
+              <a data-ktb-placement="card" class="ktb-jn-b map" href="/#ktb-pass" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l"><span class="ktb-jn-paid">Paid</span>Start small: 24 hours, all 109 places<span class="nwu">&nbsp;↗</span></b><span class="ktb-jn-v">$2.99 · every place in full · map file · Creem</span></a>
             </div>
-            <ul class="ktb-jn-toc">
+                        <ul class="ktb-jn-incl" style="margin:10px 0 0;padding-left:20px;font-size:13px;line-height:1.62;color:#5c5348">
+              <li><b>109 full entries</b> — can you eat alone, when the queue peaks, opening-run timing, the photo spot, how to pay (overseas card · WOWPASS); re-checked three ways every day</li>
+              <li><b>A 1, 3 or 7-day route</b> built from the places you saved — weather, what to wear, KTX between Seoul, Busan and Jeju</li>
+              <li><b>The 109-pin map file (.kml)</b> for Google Maps (My Maps) or Google Earth, plus the 39 Korean emergency cards</li>
+            </ul>
+<ul class="ktb-jn-toc">
             <li><b>72-hour plan</b> — the first three days, decided</li>
             <li><b>T-money · Climate Card · WOWPASS</b> — which one is cheaper for your dates</li>
             <li><b>A table without a Korean 010 number</b> — CatchTable and friends</li>
@@ -1049,7 +1054,7 @@ var g=document.querySelector('.install');if(g&&window.gtag){g.addEventListener('
 <script>/* KTB service worker: installable app + never a stale cache (see /sw.js) */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
 </script>
-<script src="/assets/ktb-pass-config.js?v=20261212a" defer></script>
+<script src="/assets/ktb-pass-config.js?v=20261213a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261212d" defer></script>
 <script src="/assets/ktb-install.js?v=20261212a" defer></script>
 
@@ -1073,8 +1078,8 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-chat.js?v=20261212a" defer></script>
-<script src="/assets/ktb-pass-api.js?v=20261212a" defer></script>
-<script src="/assets/ktb-pass-ui.js?v=20261212q" defer></script>
+<script src="/assets/ktb-pass-api.js?v=20261213a" defer></script>
+<script src="/assets/ktb-pass-ui.js?v=20261213a" defer></script>
 <script src="/assets/ktb-pass-spots.js?v=20261212a" defer></script>
 <script src="/assets/ktb-home-phases.js?v=20261212q" defer></script>
 <script src="/assets/ktb-home-feed.js?v=20261212q" defer></script>

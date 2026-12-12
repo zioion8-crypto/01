@@ -310,6 +310,28 @@
         return res;
       });
   }
+  /* The 109-pin KML (2093 A-4 boundary): fetched with the pass token, or with
+     the order id the buyer came back with on /thanks/. Never a static URL. */
+  function kml() {
+    var c = config();
+    if (c.mode === 'off') return Promise.resolve({ ok: false, off: true });
+    if (c.mode === 'mock') return Promise.resolve({ ok: false, mock: true, status: 403 });
+    var t = token(), o = order();
+    if (!t && !o) return Promise.resolve({ ok: false, locked: true, noCredential: true, status: 401 });
+    var headers = {};
+    if (t) headers.Authorization = 'Bearer ' + t;
+    else headers['X-KTB-Order'] = o;
+    return fetch(c.apiBase + '/pass/kml', { headers: headers, credentials: 'omit' })
+      .then(function (res) {
+        if (res.ok) {
+          return res.blob().then(function (b) { return { ok: true, blob: b }; });
+        }
+        return res.json().catch(function () { return null; }).then(function (d) {
+          return { ok: false, locked: true, status: res.status, code: (d && d.error) || '' };
+        });
+      })
+      .catch(function () { return { ok: false, fallback: true, reason: 'network-or-timeout' }; });
+  }
   function health() {
     if (config().mode !== 'live') return Promise.resolve({ ok: false, off: true });
     return call('GET', '/health');
@@ -327,7 +349,7 @@
     token: token, setToken: setToken, order: order, setOrder: setOrder,
     captureOrder: captureOrder, deviceId: deviceId,
     verify: verify, activate: activate, revert: revert,
-    spots: spots, trial: trial, health: health,
+    spots: spots, trial: trial, health: health, kml: kml,
     mockPurchase: mockPurchase
   };
 })();
