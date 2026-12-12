@@ -75,7 +75,8 @@ function savedPaint(){
   if(bar){
     bar.hidden=!only;
     if(moreLink){
-      moreLink.textContent=(moreLink.getAttribute('data-tpl')||'').replace('{n}',String(n));
+      var tpl=moreLink.getAttribute(n===1?'data-tpl1':'data-tpl')||moreLink.getAttribute('data-tpl')||'';
+      moreLink.textContent=tpl.replace('{n}',String(n));
       moreLink.href='/hub/nearby/?saved=1';
     }
     if(planLink){
