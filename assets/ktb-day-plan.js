@@ -57,6 +57,7 @@
       places1: '1 place', moreAreas: 'More areas, with a pass', startDay: 'Day 1 starts here',
       excLabel: 'Day trips — give a day to another city (optional)',
       wxCredit: 'Apple Weather', outfitCold: 'Below 0° at night: long padding, gloves, hand warmers.',
+      freeDay: 'A free day — nothing saved for it yet', noRoom: 'Every day is a day trip, so the saved places have no day of their own. Clear one day trip, or pick 3 days.',
       outfitCool: '1–10°C: a thick coat over a knit — indoors is warm.', outfitMild: 'Above 10°C: a light jacket is enough.',
       outfitRain: ' A foldable umbrella.', outfitWind: ' A windbreaker for the night stops.',
       wxWet: 'Wet forecast — pick the indoor stops: {s}', wxWetPlain: 'Wet forecast — keep a few indoor stops in the day.',
@@ -99,6 +100,7 @@
       places1: '1か所', moreAreas: 'パスでさらに広がります', startDay: '1日目はここから',
       excLabel: '近郊・他都市の日（任意）',
       wxCredit: 'Apple Weather', outfitCold: '夜は0℃以下。ロングパディング・手袋・カイロを。',
+      freeDay: 'フリーの日（まだ保存がありません）', noRoom: 'すべての日が日帰りなので、お気に入りの日がありません。1つ解除するか、3日を選んでください。',
       outfitCool: '1〜10℃。厚手コート＋ニットで。室内は暖かいです。', outfitMild: '10℃以上。軽い上着で十分です。',
       outfitRain: ' 折りたたみ傘を。', outfitWind: ' 夜のスポットには防風の上着を。',
       wxWet: '雨予報。屋内の候補：{s}', wxWetPlain: '雨予報。屋内のスポットを混ぜておくと安心です。',
@@ -141,6 +143,7 @@
       places1: '1 個地點', moreAreas: '通行證可去更多區域', startDay: '第 1 天從這裡開始',
       excLabel: '近郊・其他城市日（選填）',
       wxCredit: 'Apple Weather', outfitCold: '夜間 0°C 以下：長版羽絨、手套、暖暖包。',
+      freeDay: '自由日（收藏還沒有排到這天）', noRoom: '每天都排了一日遊，收藏就沒有自己的天了。取消一天，或選 3 天。',
       outfitCool: '1–10°C：厚外套加針織，室內很暖。', outfitMild: '10°C 以上：薄外套就夠。',
       outfitRain: ' 帶把折傘。', outfitWind: ' 夜晚行程加件防風外套。',
       wxWet: '有雨：室內備案 {s}', wxWetPlain: '有雨：行程裡留幾個室內點比較安心。',
@@ -183,6 +186,7 @@
       places1: '1 个地点', moreAreas: '通行证可去更多区域', startDay: '第 1 天从这里开始',
       excLabel: '近郊・其他城市日（选填）',
       wxCredit: 'Apple Weather', outfitCold: '夜间 0°C 以下：长款羽绒服、手套、暖宝宝。',
+      freeDay: '自由日（收藏还没有排到这天）', noRoom: '每天都排了一日游，收藏就没有自己的天了。取消一天，或选 3 天。',
       outfitCool: '1–10°C：厚外套加针织，室内很暖。', outfitMild: '10°C 以上：薄外套就够。',
       outfitRain: ' 带把折叠伞。', outfitWind: ' 夜晚行程加件防风外套。',
       wxWet: '有雨：室内备选 {s}', wxWetPlain: '有雨：行程里留几个室内点更稳妥。',
@@ -225,6 +229,7 @@
       places1: '1 lugar', moreAreas: 'Más zonas con el pase', startDay: 'El día 1 empieza aquí',
       excLabel: 'Escapadas: dedica un día a otra ciudad (opcional)',
       wxCredit: 'Apple Weather', outfitCold: 'Bajo 0 °C de noche: abrigo largo, guantes y calentadores.',
+      freeDay: 'Día libre: aún no hay nada guardado para él', noRoom: 'Todos los días son escapada, así que los guardados no tienen día. Quita una escapada o elige 3 días.',
       outfitCool: '1–10 °C: abrigo grueso sobre un jersey; dentro hace calor.', outfitMild: 'Más de 10 °C: basta una chaqueta ligera.',
       outfitRain: ' Paraguas plegable.', outfitWind: ' Cortavientos para las paradas de noche.',
       wxWet: 'Lluvia prevista: elige las paradas de interior: {s}', wxWetPlain: 'Lluvia prevista: deja algunas paradas de interior.',
@@ -682,7 +687,7 @@
       var dspots = [];
       dlist.forEach(function (g) { dspots = dspots.concat(g.spots); });
       dspots = orderSpots(dspots, dlist[0] || null);
-      var areas = dlist.length ? dlist.map(grpName).join(' · ') : t('moreAreas');
+      var areas = dlist.length ? dlist.map(grpName).join(' · ') : (pass ? t('freeDay') : t('moreAreas'));
       var area = city ? (multi ? cityName(city) + ' · ' + areas : areas) : areas;
       var prevCity = null;
       for (var bk = di - 1; bk >= 0; bk--) { if (dayPlan[bk].city) { prevCity = dayPlan[bk].city; break; } }
@@ -803,6 +808,10 @@
         '<b>' + esc(area) + '</b><span class="kdp-dc">' + esc(count(dspots.length)) + '</span></div>' +
         '<ol class="kdp-tl">' + steps.join('') + '</ol></section>');
     });
+
+    if (!avail && shown.length) {
+      out.push('<p class="kdp-note">🗓️ ' + esc(t('noRoom')) + '</p>');
+    }
 
     /* saved in another city but not shown on this tab: say where those places go.
        Counts only — a pass-only place is never named. */
