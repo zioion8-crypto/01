@@ -1183,9 +1183,16 @@
     var m = /^#spot-(\d+)$/.exec(location.hash || '');
     if (!m) return;
     var no = Number(m[1]);
-    var btn = el.list && el.list.querySelector('.fav[data-no="' + m[1] + '"]');
-    var li = btn && btn.closest('li.spot');
-    if (!li) return;
+    var li = el.list && el.list.querySelector('li.spot[data-no="' + m[1] + '"]');
+    if (!li) {
+      /* a linked place that sits past the first twelve cards: show the whole list
+         once so the jump lands on it (a locked one then opens its pass note). */
+      if (st.sdExpandFor !== m[1]) {
+        st.sdExpandFor = m[1];
+        if (st.shown < st.all.length) { st.shown = st.all.length; render(); }
+      }
+      return;
+    }
     /* the picks file arrives after the places and repaints the list, so render() calls
        this again; only the first call moves the page, every call re-rings the card. */
     if (st.jumped !== m[1]) { st.jumped = m[1]; li.scrollIntoView({ block: 'center' }); }
@@ -1194,9 +1201,16 @@
     st.hlT = setTimeout(function () { li.classList.remove('hl'); }, 3400);
     /* 2104 #102709: a home card links here, and the reader came for the place, not the
        list. Open the detail sheet once per link — a locked place opens its pass note. */
-    if (st.sdJumped === no) return;
     var s = byNo(no);
-    if (!s || li.classList.contains('locked') || (st.freeN && !st.free[no])) return;
+    if (!s) return;
+    if (li.classList.contains('locked') || (st.freeN && !st.free[no])) {
+      /* the lock note can be wiped by a later repaint (closures, picks); put it back */
+      if (st.sdJumped === no && li.querySelector('.lk')) return;
+      st.sdJumped = no;
+      toggleUnlock(li, s);
+      return;
+    }
+    if (st.sdJumped === no) return;
     st.sdJumped = no;
     openDetail(s);
   }
