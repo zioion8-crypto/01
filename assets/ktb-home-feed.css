@@ -20,7 +20,14 @@
 /* ---------- 2 · the cards ---------- */
 .ktb-feed-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .ktb-feed[data-cols="1"] .ktb-feed-grid{grid-template-columns:1fr;gap:14px}
-.ktb-fcard{min-width:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 12px rgba(32,26,23,.07);display:flex;flex-direction:column}
+.ktb-fcard{min-width:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 12px rgba(32,26,23,.07);display:flex;flex-direction:column;position:relative}
+/* 2026-12-12 #100825: the whole card is the tap target. The anchor is an empty overlay
+   under the save button (z-index 0 vs 1), so the photo, the name and the tag all open
+   the place, while the heart still only toggles the save state. */
+.ktb-fcard-link{position:absolute;inset:0;z-index:0;border-radius:inherit;-webkit-tap-highlight-color:transparent}
+.ktb-fcard-link:focus-visible{outline:2px solid var(--ktb-action,#f0643c);outline-offset:-2px}
+.ktb-fcard-link:active{background:rgba(32,26,23,.04)}
+#ktb-pass{scroll-margin-top:16px}
 /* 4:5 in both layouts: the 2-column card keeps a photo-board look without pushing the
    status line under the tab bar, and the 1-column card loses its flat 3:2 banner. */
 .ktb-fcard-media{position:relative;aspect-ratio:4/5;background:var(--ktb-placeholder,linear-gradient(150deg,#ffe3d3,#ffc9ae));display:flex;align-items:center;justify-content:center;font-size:44px}
