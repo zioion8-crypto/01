@@ -1,7 +1,7 @@
 /* Home 3-phase tabs (2094 C). Bright, rounded, 44px targets, 16px text. */
 .ktb-phases{display:flex;gap:8px;margin:16px 0 12px}
 .ktb-phase-tab{flex:1;min-height:44px;padding:10px 6px;border:1px solid #d8d2c4;border-radius:999px;background:#fffdf7;color:#33302a;font-size:16px;cursor:pointer}
-.ktb-phase-tab.on{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff;font-weight:700}
+.ktb-phase-tab.on{background:var(--ktb-text,#2b2320);border-color:var(--ktb-text,#2b2320);color:#fff;font-weight:700}
 .ktb-phase-panel{display:grid;gap:10px;margin-bottom:20px}
 .ktb-phase-item{display:flex;align-items:center;min-height:52px;padding:12px 16px;border:1px solid #e6e0d2;border-radius:16px;background:#fffdf7;color:#33302a;font-size:16px;text-decoration:none;box-shadow:var(--ktb-shadow-card,0 2px 12px rgba(32,26,23,.06))}
 .ktb-phase-item:active{background:#f3efe4}

@@ -45,7 +45,7 @@ ul.spots#list > li.empty{grid-column:1/-1}
 .ktb-flagchip{display:flex;align-items:center;gap:8px;margin:8px 0 0}
 .ktb-flagchip[hidden]{display:none}
 .ktb-flagchip .ktb-flagchip-label{display:inline-flex;align-items:center;height:36px;padding:0 14px;
-  border:1px solid var(--ktb-action,#f0643c);border-radius:999px;background:var(--ktb-action,#f0643c);
+  border:1px solid var(--ktb-text,#2b2320);border-radius:999px;background:var(--ktb-text,#2b2320);
   color:#fff;font-size:14px;font-weight:700;white-space:nowrap}
 .ktb-flagchip button{min-width:44px;min-height:44px;border:1px solid var(--ktb-border,#ede4d6);
   border-radius:999px;background:#fff;color:var(--ktb-text,#201a17);font-size:16px;cursor:pointer}
@@ -55,20 +55,29 @@ ul.spots#list > li.empty{grid-column:1/-1}
    paints .btn / .chip / .btn.ghost with the old brand green, and that file is shared
    with /hub/speak/ and /hub/around/, so the swap lives here — this file is loaded
    only by the five /hub/nearby/ pages. Unselected chips drop to plain ink so the
-   coral selection reads as the only colour on the row. */
+   selection reads as the only coloured state on the row. 2026-12-12 colour harmony
+   pass: a repeated secondary action (the locked card's button) is cream, the lock
+   mark grey, the category badge sage — coral is kept for the primary action and the
+   flag chip, so the grid no longer reads as one orange mass. */
 .chip{color:var(--ktb-text,#201a17)}
 .chip .n{color:var(--ktb-text-sub,#6b6259)}
-.chip[aria-pressed="true"],.chip.on{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+.chip[aria-pressed="true"],.chip.on{background:var(--ktb-text,#2b2320);border-color:var(--ktb-text,#2b2320);color:#fff}
 .chip[aria-pressed="true"] .n,.chip.on .n{color:#fff;opacity:.85}
 .btn{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
 .btn:active{background:var(--ktb-action-pressed,#d94f2b);border-color:var(--ktb-action-pressed,#d94f2b)}
 .btn.ghost{background:#fff;color:var(--ktb-text,#201a17);border-color:var(--ktb-border,#ede4d6)}
 .btn.ghost:active{background:#fdf3ee}
-.btn[aria-pressed="true"],.btn.on{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
-.btn.ghost[aria-pressed="true"],.btn.ghost.on{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
-/* the locked card's only action */
-ul.spots#list > li.spot .lkbtn{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
-ul.spots#list > li.spot .lkbtn:active{background:var(--ktb-action-pressed,#d94f2b);border-color:var(--ktb-action-pressed,#d94f2b)}
+.btn[aria-pressed="true"],.btn.on{background:var(--ktb-text,#2b2320);border-color:var(--ktb-text,#2b2320);color:#fff}
+.btn.ghost[aria-pressed="true"],.btn.ghost.on{background:var(--ktb-text,#2b2320);border-color:var(--ktb-text,#2b2320);color:#fff}
+/* the locked card's only action: a repeated secondary action, so it is cream with
+   coral ink (colour harmony 2026-12-12) — the flag chip above it is the one coral
+   block on the page, not every locked card in the grid. */
+ul.spots#list > li.spot .lkbtn{background:var(--ktb-action-soft,#fff1e8);border-color:#f6ddc9;color:var(--ktb-action-ink,#b23a1f);border-radius:14px;font-weight:800}
+ul.spots#list > li.spot .lkbtn:active{background:#ffe6d6;border-color:#f6ddc9}
+/* the lock mark stays a grey glyph, never coral or gold */
+ul.spots#list > li.spot .lk-badge{filter:grayscale(1);opacity:.55}
+/* the category badge is a status mark: pale sage, deep green ink */
+ul.spots#list > li.spot .cat{background:var(--ktb-status-bg,#eaf2e9);color:var(--ktb-status-open,#2e6b4f);font-weight:700}
 /* the one line of copy that belongs to the unlocked card keeps its neutral ink */
 ul.spots#list .lk-hint,ul.spots#list .lk-note{color:var(--ktb-text-sub,#6b6259)}
 

@@ -1,4 +1,5 @@
-/* KTB design tokens v1 — adopted 2026-12-12 (instruction 2097).
+/* KTB design tokens v2 — colour harmony pass 2026-12-12: coral ~10% (core CTA + selected only), pastel ~20%, cream/white ~70%.
+   KTB design tokens v1 — adopted 2026-12-12 (instruction 2097).
    Unadopted from the draft, on purpose:
    - --ktb-tabbar-height stays a draft value only; the live bottom tab bar
      keeps its real-device-checked 66px height (assets/ktb-tabbar.css).
@@ -15,13 +16,18 @@
   /* Color: UI chrome stays neutral, one action color, green = status only */
   --ktb-bg: #fffbf6;
   --ktb-surface: #ffffff;
-  --ktb-text: #201a17;
-  --ktb-text-sub: #6b6259;
+  --ktb-text: #2b2320;            /* warm charcoal body text */
+  --ktb-text-sub: #756a62;
   --ktb-border: #ede4d6;
   --ktb-action: #f0643c;        /* CTA, price, selected state only */
   --ktb-action-pressed: #d94f2b;
   --ktb-on-action: #ffffff;
-  --ktb-status-open: #166b45;   /* open now / verified */
+  --ktb-status-open: #2e6b4f;   /* status text only: checked today / open */
+  --ktb-status-bg: #eaf2e9;     /* pale sage badge background */
+  --ktb-action-soft: #fff1e8;   /* cream fill for repeated secondary actions (locked cards) */
+  --ktb-action-ink: #b23a1f;    /* coral text on cream, AA on --ktb-action-soft */
+  --ktb-lock: #9a9189;          /* lock marks stay grey, never coral/gold */
+  --ktb-placeholder: linear-gradient(150deg,#ffe3d3,#ffc9ae); /* one apricot-cream photo placeholder */
   --ktb-status-soon: #b7791f;   /* closing soon */
   --ktb-status-closed: #9a9189; /* closed */
 

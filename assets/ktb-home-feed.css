@@ -15,7 +15,7 @@
 .ktb-feed-head p{margin:2px 0 0;font-size:12.5px;line-height:1.4;color:var(--ktb-text-sub,#6b6259)}
 .ktb-feed-toggle{flex:none;display:flex;border:1px solid var(--ktb-border,#ede4d6);border-radius:999px;background:#fff;padding:3px}
 .ktb-feed-toggle button{border:0;background:transparent;border-radius:999px;min-width:44px;height:36px;font-size:15px;cursor:pointer;color:var(--ktb-text-sub,#6b6259)}
-.ktb-feed-toggle button[aria-pressed="true"]{background:var(--ktb-action,#f0643c);color:#fff;font-weight:800}
+.ktb-feed-toggle button[aria-pressed="true"]{background:var(--ktb-text,#2b2320);color:#fff;font-weight:800}
 
 /* ---------- 2 · the cards ---------- */
 .ktb-feed-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -23,18 +23,19 @@
 .ktb-fcard{min-width:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 12px rgba(32,26,23,.07);display:flex;flex-direction:column}
 /* 4:5 in both layouts: the 2-column card keeps a photo-board look without pushing the
    status line under the tab bar, and the 1-column card loses its flat 3:2 banner. */
-.ktb-fcard-media{position:relative;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;font-size:44px}
+.ktb-fcard-media{position:relative;aspect-ratio:4/5;background:var(--ktb-placeholder,linear-gradient(150deg,#ffe3d3,#ffc9ae));display:flex;align-items:center;justify-content:center;font-size:44px}
 .ktb-feed[data-cols="1"] .ktb-fcard-media{font-size:58px;max-height:66vh}
 .ktb-fcard-media .ktb-fcard-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ktb-fcard-body{padding:9px 10px 10px;display:flex;flex-direction:column;gap:3px}
 .ktb-fcard-name{font-size:14px;font-weight:750;line-height:1.32;color:var(--ktb-text,#201a17);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .ktb-feed[data-cols="1"] .ktb-fcard-name{font-size:16px}
-.ktb-fcard-status{font-size:11.5px;font-weight:700;color:#2e7d5b}
-.ktb-fcard-tag{align-self:flex-start;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11px;font-weight:700;color:#a9512c;background:#fdf0e7;border-radius:999px;padding:2px 8px}
-.ktb-fcard--locked .ktb-fcard-media{filter:saturate(.55)}
-/* green stays the Checked mark only (#100206 ⑤), so the locked teaser's line is coral */
-.ktb-fcard--locked .ktb-fcard-status{color:var(--ktb-action,#f0643c)}
-.ktb-fcard-lock{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:30px;background:rgba(32,26,23,.18)}
+.ktb-fcard-status{font-size:11.5px;font-weight:700;color:var(--ktb-status-open,#2e6b4f)}
+.ktb-fcard-tag{align-self:flex-start;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11px;font-weight:700;color:var(--ktb-action-ink,#b23a1f);background:var(--ktb-action-soft,#fff1e8);border-radius:999px;padding:2px 8px}
+.ktb-fcard--locked .ktb-fcard-media{filter:saturate(.35)}
+/* green stays the Checked mark only (#100206 ⑤); the locked teaser's line is coral ink
+   on the cream, and its lock mark is a grey glyph — the harmony pass keeps coral at 10% */
+.ktb-fcard--locked .ktb-fcard-status{color:var(--ktb-action-ink,#b23a1f)}
+.ktb-fcard-lock{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px;background:rgba(43,35,32,.10);filter:grayscale(1);opacity:.55}
 .ktb-feed-more{display:block;margin:14px auto 4px;width:fit-content;padding:11px 22px;border-radius:999px;background:var(--ktb-action,#f0643c);color:#fff;font-weight:800;font-size:14px;text-decoration:none}
 
 /* ---------- 3 · save: pressed = coral fill + white glyph ----------

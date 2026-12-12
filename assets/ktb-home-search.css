@@ -13,7 +13,7 @@
 .ktb-sitchips a{flex:0 0 auto;display:inline-flex;align-items:center;height:36px;padding:0 14px;
   border:1px solid var(--ktb-border,#ede4d6);border-radius:999px;background:#fff;color:var(--ktb-text,#201a17);
   font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
-.ktb-sitchips a:active{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+.ktb-sitchips a:active{background:var(--ktb-action-soft,#fff1e8);border-color:#f6ddc9;color:var(--ktb-action-ink,#b23a1f)}
 @media(prefers-color-scheme:dark){
   .ktb-searchbar,.ktb-sitchips a{background:#1c1915;border-color:#3a332a;color:#efe6d9}
   .ktb-searchbar input[type="search"]{color:#efe6d9}

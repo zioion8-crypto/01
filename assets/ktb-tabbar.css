@@ -18,7 +18,7 @@
   white-space:nowrap;overflow:hidden;-webkit-tap-highlight-color:transparent}
 .ktb-tabbar a .ktb-tb-i{font-size:23px;line-height:1;display:block}
 .ktb-tabbar a .ktb-tb-l{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis}
-.ktb-tabbar a[aria-current="page"]{color:var(--ktb-action,#f0643c)}
+.ktb-tabbar a[aria-current="page"]{color:var(--ktb-text,#2b2320)}
 .ktb-tabbar a[aria-current="page"] .ktb-tb-i{transform:scale(1.06)}
 .ktb-tabbar a[aria-current="page"]::before{content:"";position:absolute;top:0;left:12%;right:12%;
   height:3px;border-radius:0 0 3px 3px;background:var(--ktb-action,#f0643c)}

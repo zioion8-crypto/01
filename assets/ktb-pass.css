@@ -15,7 +15,7 @@
 .ktb-pass-tier .ktb-pt-desc{display:block;color:#5c554d;font-size:14px;font-weight:400}
 .ktb-pass-tier .ktb-pt-price{margin-left:auto;font-weight:800;color:var(--ktb-action,#f0643c);font-size:16px;white-space:nowrap}
 .ktb-pass-tier .ktb-pt-badge{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;
-  background:var(--ktb-action,#f0643c);color:#fff;font-size:14px;font-weight:700;vertical-align:middle}
+  background:var(--ktb-action-soft,#fff1e8);color:var(--ktb-action-ink,#b23a1f);font-size:14px;font-weight:700;vertical-align:middle}
 .ktb-pass-primary{display:block;width:100%;min-height:52px;padding:8px 16px;border:0;border-radius:16px;
   background:var(--ktb-action,#f0643c);color:#fff;font-size:16px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none}
 .ktb-pass-primary[disabled]{background:#5c554d;cursor:default}
@@ -72,7 +72,7 @@
 .ktb-ps-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
 .ktb-ps-chip{min-height:44px;padding:8px 16px;border:1px solid #ede4d6;border-radius:999px;
   background:#fff;color:#1f1a17;font-size:14px;font-weight:700;cursor:pointer}
-.ktb-ps-chip[aria-pressed="true"]{background:var(--ktb-action,#f0643c);border-color:var(--ktb-action,#f0643c);color:#fff}
+.ktb-ps-chip[aria-pressed="true"]{background:var(--ktb-text,#2b2320);border-color:var(--ktb-text,#2b2320);color:#fff}
 .ktb-ps-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .ktb-ps-item{background:#fff;border:1px solid #ede4d6;border-radius:16px;padding:16px}
 .ktb-ps-name{font-size:16px;font-weight:800;margin:0 0 4px}
