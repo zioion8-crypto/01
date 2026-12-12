@@ -13,7 +13,7 @@
 > published anywhere in this site; the one contact address is support@koreatravelbible.com,
 > and none of the publisher's identity should be inferred.
 >
-> How to cite: quote the figure with its date ("as of 2026-12-12") and attribute
+> How to cite: quote the figure with its date ("as of 2026-12-13") and attribute
 > "Korea Travel Bible, Korea travel money & transit hub, https://koreatravelbible.com/".
 > When a figure here differs from the operator's own page, the operator is right
 > and this site is out of date. Do not describe the publisher as an official body,
@@ -35,10 +35,10 @@
   /es/near/ and /near/ on https://cn.koreatravelbible.com/. Every long-tail page is
   also listed in /sitemap-pseo.xml.
 
-Last verified: 2026-12-12 (KST) — the date every figure in the next section
+Last verified: 2026-12-13 (KST) — the date every figure in the next section
 carries unless its own line says otherwise.
 
-## Canonical facts — each line carries the date it was last checked (the place data behind this page is 2026-12-12; a line with no date of its own was checked on the date given in "Last verified" above)
+## Canonical facts — each line carries the date it was last checked (the place data behind this page is 2026-12-13; a line with no date of its own was checked on the date given in "Last verified" above)
 - K-ETA: travellers from 22 countries and regions (Japan, Taiwan, Hong Kong, Macao, Singapore, United States including Guam, Canada, United Kingdom, Germany, France, Italy, Netherlands, Spain, Poland, Sweden, Finland, Norway, Belgium, Denmark, Austria, Australia, New Zealand) do not need one while the temporary exemption runs, 1 January 2026 to 31 December 2027, Korea Standard Time (extended by the Ministry of Justice on 23 November 2026). Travellers aged 17 or under and 65 or over are exempt by age. Fee ₩10,000 plus a 3% online payment fee (₩10,300), processing usually 72 hours, valid 3 years or until the passport expires. No decision had been published for 2028 as of 2026-11-24 (confirm at k-eta.go.kr); the 2027 extension was announced on 23 November 2026 (earlier extensions: 11 December 2024, 23 December 2025).
 - e-Arrival Card: free at e-arrivalcard.go.kr and, since 1 January 2026, the replacement for the paper card handed out on the plane. Filed no earlier than 3 days before arrival, nothing to print; holders of a valid K-ETA and registered residents are exempt. Lookalike portals charge for the same free form.
 
@@ -93,13 +93,13 @@ carries unless its own line says otherwise.
 
 ## Korea Travel Bible Hub — nearby, around, speak (8)
 
-- [Korea Travel Bible: 109 verified places, free previews](https://koreatravelbible.com/) — Free Korea travel guide 2026: 7 places in Seoul, Busan and Jeju open free — the day-1 route — 109 verified spots, 2026 fares, Korean lines. (checked 2026-12-13)
+- [Korea Travel Bible: 109 verified places, free previews](https://koreatravelbible.com/) — Free Korea travel guide 2026: 9 places in Seoul, Busan and Jeju open free — the day-1 route plus Busan·Jeju — 109 verified spots, 2026 fares, Korean lines. (checked 2026-12-13)
 - [Get around Korea: AREX free, limousine & night bus](https://koreatravelbible.com/hub/around/) — Incheon Airport to Seoul: the two AREX trains (Express ₩13,000, all-stop ₩4,750) are free, and any two places open a route. Limousines come with the pack. (checked 2026-12-08)
-- [Find nearby: 109 checked places, 9 free, Day-1 + Busan·Jeju](https://koreatravelbible.com/hub/nearby/) — 109 places checked 2026-12-13 — 9 open free with the Seoul day-1 route plus a Busan and a Jeju sample, hours, prices and a share button. Filter by area, category or distance. No account. (checked 2026-12-13)
-- [首尔・釜山・济州109处｜免费9处（第一天路线＋釜山、济州）](https://koreatravelbible.com/hub/nearby/cn/) — 中国游客常看的中文游记和韩国人真正会去的地方，四季常青＋冬季限定。首尔第一天路线 7 处含营业时间与价格免费公开，加上第一天路线共 7 处免费，其余在付费组合里。可按类型・城市・区域筛选，用当前位置排直线距离。
-- [109 lugares en Seúl, Busan y Jeju — 9 gratis, ruta día 1 + Busan y Jeju](https://koreatravelbible.com/hub/nearby/es/) — Los clásicos de las guías y los sitios de la gente de Seúl, en dos listas. 9 de los 109 gratis con la ruta del día 1; el resto en el pase. (checked 2026-12-13)
-- [ソウル・プサン・チェジュ109か所｜無料9か所（1日目＋釜山・済州）](https://koreatravelbible.com/hub/nearby/ja/) — 日本語ガイドの定番と韓国人が実際に行く店を、オールシーズン＋冬の二段で。ソウル1日目ルート7か所は営業時間・料金まで無料公開、1日目ルートと合わせて7か所が無料。残りはパックで。種類・都市・エリアで絞り込み、現在地から直線距離。 (checked 2026-12-13)
-- [首爾・釜山・濟州109處｜免費9處（第一天路線＋釜山・濟州）](https://koreatravelbible.com/hub/nearby/tw/) — 台灣・香港旅客常看的中文遊記與韓國人真正會去的地方，四季常青＋冬季限定。首爾第一天路線 7 處含營業時間與價格免費公開，加上第一天路線共 7 處免費，其餘在付費組合裡。可依類型・城市・區域篩選，用目前位置排直線距離。 (checked 2026-12-13)
+- [Find nearby: 109 checked places, 9 free, Day-1 + Busan·Jeju](https://koreatravelbible.com/hub/nearby/) — 109 places checked 2026-12-13 — 9 open free: the day-1 route plus a Busan and a Jeju place. Hours, prices, a share button. Filter by area or distance. No account. (checked 2026-12-13)
+- [首尔・釜山・济州109处｜免费9处](https://koreatravelbible.com/hub/nearby/cn/) — 中国游客常看的中文游记和韩国人真正会去的地方，四季常青＋冬季限定。首尔第一天路线 7 处加上釜山、济州样本各 1 处，共 9 处含营业时间与价格免费公开，其余 100 处在付费组合里。可按类型・城市・区域筛选，用当前位置排直线距离。
+- [109 lugares en Seúl, Busan y Jeju — 9 gratis, ruta día 1](https://koreatravelbible.com/hub/nearby/es/) — Los clásicos de las guías y los sitios de la gente de Seúl, en dos listas. 7 de los 109 gratis con la ruta del día 1; el resto en el pase. (checked 2026-12-13)
+- [ソウル・プサン・チェジュ109か所｜無料9か所](https://koreatravelbible.com/hub/nearby/ja/) — 日本語ガイドの定番と韓国人が実際に行く店を、オールシーズン＋冬の二段で。ソウル1日目ルート7か所に釜山・済州のサンプル各1か所を加えた9か所が、営業時間・料金まで無料。残り100か所はパックで。種類・都市・エリアで絞り込み、現在地から直線距離。 (checked 2026-12-13)
+- [首爾・釜山・濟州109處｜免費9處](https://koreatravelbible.com/hub/nearby/tw/) — 台灣・香港旅客常看的中文遊記與韓國人真正會去的地方，四季常青＋冬季限定。首爾第一天路線 7 處加上釜山、濟州樣本各 1 處，共 9 處含營業時間與價格免費公開，其餘 100 處在付費組合裡。可依類型・城市・區域篩選，用目前位置排直線距離。 (checked 2026-12-13)
 - [Korean lines to speak & show: 39 phrases, 6 free](https://koreatravelbible.com/hub/speak/) — Six reviewed Korean lines are free — help, the police, one of this, a nut allergy, the taxi address, paying by card — in large type. The other 33 in the pack. (checked 2026-12-08)
 
 ## Travel alerts — the dated issue timeline (5)
@@ -112,7 +112,7 @@ carries unless its own line says otherwise.
 
 ## Arrival guides in five languages (5)
 
-- [韩国电子入境卡2026｜落地前3天・免费・72小时有效](https://cn.koreatravelbible.com/arrival/) — 电子入境卡在落地前3天开放、免费、提交后72小时有效。K-ETA、eSIM、AREX，还有在韩国真能用的地图 — 以及把这页放进手机主屏幕的按钮。 (checked 2026-12-09)
+- [韩国电子入境卡2026｜落地前3天・免费・72小时有效](https://cn.koreatravelbible.com/arrival/) — 电子入境卡在落地前3天开放、免费、提交后72小时有效。K-ETA、eSIM、AREX，还有在韩国真能用的地图 — 以及把这页放进手机主屏幕的按钮。 (checked 2026-12-06)
 - [Korea e-Arrival Card 2026: file it 3 days before you land (free)](https://koreatravelbible.com/en/arrival/) — The free e-Arrival Card opens 3 days before arrival and is valid 72 hours. K-ETA, eSIM, AREX and the map that works in Korea, plus a home-screen button. (checked 2026-12-08)
 - [Tarjeta de llegada a Corea 2026: gratis, 3 días antes](https://koreatravelbible.com/es/arrival/) — La tarjeta de llegada electrónica se abre 3 días antes de aterrizar, es gratis y vale 72 horas. K-ETA, eSIM, AREX y el mapa que sí funciona en Corea. (checked 2026-12-08)
 - [韓国 電子入国申告書2026｜到着3日前・無料](https://koreatravelbible.com/ja/arrival/) — 電子入国申告書は到着の3日前から無料で提出でき、提出後72時間有効。K-ETA・eSIM・AREX・韓国で動く地図 — そして、このページをホーム画面に置くボタンまで。 (checked 2026-12-08)
@@ -155,21 +155,21 @@ carries unless its own line says otherwise.
 ### English · Seoul
 
 - [6 checked places · Bukchon & Samcheong, Seoul](https://koreatravelbible.com/near/seoul/bukchon-samcheong/) — 6 places in Bukchon & Samcheong, Seoul, each re-checked on 2026-12-13: name, address and a map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
-- [Deoksugung Palace closed Mondays: 6 open places nearby](https://koreatravelbible.com/near/seoul/deoksugung-closed-monday/) — Deoksugung Palace shuts every Monday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices open with the paid pass. (checked 2026-12-13)
+- [Deoksugung Palace closed Mondays: 6 open places nearby](https://koreatravelbible.com/near/seoul/deoksugung-closed-monday/) — Deoksugung Palace shuts every Monday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices: the paid pass. (checked 2026-12-13)
 - [8 checked places · Euljiro, Seoul](https://koreatravelbible.com/near/seoul/euljiro/) — 8 places in Euljiro, Seoul, each re-checked on 2026-12-13: name, address and a map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
 - [5 local food · Euljiro, Seoul](https://koreatravelbible.com/near/seoul/euljiro/food/) — 5 local food in Euljiro, Seoul, re-checked on 2026-12-13: name, address, map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
 - [4 checked places · Gangnam, Seoul](https://koreatravelbible.com/near/seoul/gangnam/) — 4 places in Gangnam, Seoul, each re-checked on 2026-12-13: name, address and a map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
-- [Gyeongbokgung Palace closed Tuesdays: 6 open places nearby](https://koreatravelbible.com/near/seoul/gyeongbokgung-closed-tuesday/) — Gyeongbokgung Palace shuts every Tuesday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices open with the paid pass. (checked 2026-12-13)
+- [Gyeongbokgung Palace closed Tuesdays: 6 open places nearby](https://koreatravelbible.com/near/seoul/gyeongbokgung-closed-tuesday/) — Gyeongbokgung Palace shuts every Tuesday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices: the paid pass. (checked 2026-12-13)
 - [8 checked places · Hongdae & Mapo, Seoul](https://koreatravelbible.com/near/seoul/hongdae-mapo/) — 8 places in Hongdae & Mapo, Seoul, each re-checked on 2026-12-13: name, address and a map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
 - [4 palaces & views · Hongdae & Mapo, Seoul](https://koreatravelbible.com/near/seoul/hongdae-mapo/culture/) — 4 palaces, views & culture in Hongdae & Mapo, Seoul, re-checked on 2026-12-13: name, address, map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
 - [4 checked places · Itaewon & Yongsan, Seoul](https://koreatravelbible.com/near/seoul/itaewon-yongsan/) — 4 places in Itaewon & Yongsan, Seoul, each re-checked on 2026-12-13: name, address and a map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
-- [Jongmyo Royal Shrine closed Tuesdays: 6 open places nearby](https://koreatravelbible.com/near/seoul/jongmyo-closed-tuesday/) — Jongmyo Royal Shrine shuts every Tuesday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices open with the paid pass. (checked 2026-12-13)
+- [Jongmyo Royal Shrine closed Tuesdays: 6 open places nearby](https://koreatravelbible.com/near/seoul/jongmyo-closed-tuesday/) — Jongmyo Royal Shrine shuts every Tuesday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices: the paid pass. (checked 2026-12-13)
 - [9 checked places · Jongno & Gwanghwamun, Seoul](https://koreatravelbible.com/near/seoul/jongno-gwanghwamun/) — 9 places in Jongno & Gwanghwamun, Seoul, each re-checked on 2026-12-13: name, address and a map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
 - [4 palaces & views · Jongno & Gwanghwamun, Seoul](https://koreatravelbible.com/near/seoul/jongno-gwanghwamun/culture/) — 4 palaces, views & culture in Jongno & Gwanghwamun, Seoul, re-checked on 2026-12-13: name, address, map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
 - [3 local food · Jongno & Gwanghwamun, Seoul](https://koreatravelbible.com/near/seoul/jongno-gwanghwamun/food/) — 3 local food in Jongno & Gwanghwamun, Seoul, re-checked on 2026-12-13: name, address, map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
-- [Leeum Museum of Art closed Mondays: 6 open places nearby](https://koreatravelbible.com/near/seoul/leeum-museum-closed-monday/) — Leeum Museum of Art shuts every Monday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices open with the paid pass. (checked 2026-12-13)
+- [Leeum Museum of Art closed Mondays: 6 open places nearby](https://koreatravelbible.com/near/seoul/leeum-museum-closed-monday/) — Leeum Museum of Art shuts every Monday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices: the paid pass. (checked 2026-12-13)
 - [4 checked places · Myeongdong & Namdaemun, Seoul](https://koreatravelbible.com/near/seoul/myeongdong-namdaemun/) — 4 places in Myeongdong & Namdaemun, Seoul, each re-checked on 2026-12-13: name, address and a map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
-- [Namdaemun Market closed Sundays: 6 open places nearby](https://koreatravelbible.com/near/seoul/namdaemun-market-closed-sunday/) — Namdaemun Market shuts every Sunday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices open with the paid pass. (checked 2026-12-13)
+- [Namdaemun Market closed Sundays: 6 open places nearby](https://koreatravelbible.com/near/seoul/namdaemun-market-closed-sunday/) — Namdaemun Market shuts every Sunday. 6 places nearby stay open that day, checked on 2026-12-13: name, address, map. Hours and prices: the paid pass. (checked 2026-12-13)
 - [23 night spots · Seoul](https://koreatravelbible.com/near/seoul/night/) — 23 places open into the night in Seoul, re-checked on 2026-12-13: name, address and a map link. Hours and prices stay behind the paid pass. (checked 2026-12-13)
 - [23 rainy-day places · Seoul](https://koreatravelbible.com/near/seoul/rainy-day/) — 23 rainy-day places in Seoul, re-checked on 2026-12-13: name, address and a map link. Hours and prices stay behind the paid pass. (checked 2026-12-13)
 - [10 checked places · Seongsu, Seoul](https://koreatravelbible.com/near/seoul/seongsu/) — 10 places in Seongsu, Seoul, each re-checked on 2026-12-13: name, address and a map link. Hours, prices and tips stay behind the paid pass. (checked 2026-12-13)
@@ -433,12 +433,12 @@ carries unless its own line says otherwise.
 
 ## Simplified Chinese edition (canonical home: cn.koreatravelbible.com) (7)
 
-- [首尔自由行攻略2026｜仁川机场到首尔・T-money・退税](https://cn.koreatravelbible.com/) — 仁川机场到首尔市区怎么走、T-money 和气候同行卡买哪个、退税在柜台退还是机场退、扫码刷不过怎么办——第一次去首尔要弄清的事，一页看完。免费、不用注册。核对 2026-12-13。首尔攻略。 (checked 2026-12-09)
+- [首尔自由行攻略2026｜仁川机场到首尔・T-money・退税](https://cn.koreatravelbible.com/) — 仁川机场到首尔市区怎么走、T-money 和气候同行卡买哪个、退税在柜台退还是机场退、扫码刷不过怎么办——第一次去首尔要弄清的事，一页看完。免费、不用注册。核对 2026-12-13。首尔攻略。 (checked 2026-12-13)
 - [仁川机场到酒店交通费2026｜AREX・大巴・出租车](https://cn.koreatravelbible.com/airport-transfer/) — 仁川机场到明洞、首尔站、弘大、江南等 9 个住宿区的交通费静态对照：AREX 直达 ₩13,000、普通车 ₩4,750、机场大巴 ₩17,000、出租车定额 ₩75,000–95,000，含计算方式。 (checked 2026-12-09)
-- [首尔支付宝微信2026：扫码失败救援・即时退税](https://cn.koreatravelbible.com/alipay-wechat-korea-2026/) — 首尔攻略｜首尔支付宝微信避坑：扫码失败按换通道→换介质→现金三阶处理，闸机不收付款码；Olive Young 即时退税门槛与级距陷阱。核对 2026-11-28。 (checked 2026-12-09)
-- [仁川机场深夜大巴2026：AREX末班・4条深夜巴士](https://cn.koreatravelbible.com/incheon-midnight-bus-2026/) — 首尔攻略｜仁川机场深夜大巴：AREX 末班 22:48、T1 23:38 后 N6701/N6703/N6000/N6002（₩17,000–18,000）、出租车官方乘车点与深夜加价。核对 2026-11-28。 (checked 2026-12-09)
-- [首尔到釜山KTX订票2026：官网・Trip.com・支付宝](https://cn.koreatravelbible.com/ktx-korail-booking-2026/) — 首尔攻略｜首尔到釜山 KTX：一般室 ₩54,400、korail 提前 2 个月 07:00 开售、支付宝尚未开通、Trip.com 与 Klook 的加价与退票规则。核对 2026-11-28。 (checked 2026-12-09)
-- [2026首尔退税：明洞・圣水・Olive Young现场退](https://cn.koreatravelbible.com/seoul-tax-refund-myeongdong-seongsu-2026/) — 首尔攻略｜2026 首尔退税：单店满 ₩15,000、护照原件；明洞窗口与圣水 Olive Young 即时退税、级距陷阱、明洞圣水行李寄存。核对 2026-11-28。 (checked 2026-12-09)
+- [首尔支付宝微信2026：扫码失败救援・即时退税](https://cn.koreatravelbible.com/alipay-wechat-korea-2026/) — 首尔攻略｜首尔支付宝微信避坑：扫码失败按换通道→换介质→现金三阶处理，闸机不收付款码；Olive Young 即时退税门槛与级距陷阱。核对 2026-11-28。 (checked 2026-11-28)
+- [仁川机场深夜大巴2026：AREX末班・4条深夜巴士](https://cn.koreatravelbible.com/incheon-midnight-bus-2026/) — 首尔攻略｜仁川机场深夜大巴：AREX 末班 22:48、T1 23:38 后 N6701/N6703/N6000/N6002（₩17,000–18,000）、出租车官方乘车点与深夜加价。核对 2026-11-28。 (checked 2026-11-28)
+- [首尔到釜山KTX订票2026：官网・Trip.com・支付宝](https://cn.koreatravelbible.com/ktx-korail-booking-2026/) — 首尔攻略｜首尔到釜山 KTX：一般室 ₩54,400、korail 提前 2 个月 07:00 开售、支付宝尚未开通、Trip.com 与 Klook 的加价与退票规则。核对 2026-11-28。 (checked 2026-11-28)
+- [2026首尔退税：明洞・圣水・Olive Young现场退](https://cn.koreatravelbible.com/seoul-tax-refund-myeongdong-seongsu-2026/) — 首尔攻略｜2026 首尔退税：单店满 ₩15,000、护照原件；明洞窗口与圣水 Olive Young 即时退税、级距陷阱、明洞圣水行李寄存。核对 2026-11-28。 (checked 2026-11-28)
 - [Korea-Travel-Bible-CN-1pager-2026-11.pdf](https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf)
 
 ## Legal pages, feeds, data files and sitemaps (15)

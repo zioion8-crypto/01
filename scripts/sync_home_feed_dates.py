@@ -17,6 +17,15 @@ the numbers, never the copy:
   * the feed header       "109 places · 7 open free" -> count · free count
   * the locked-card aria  "the other 102 places" -> the locked count
 
+It also rolls the day stamps that live outside the feed cards, which sat a day
+behind on the AI-facing files (QA 2026-12-13, P2-LLMS-DATE): the "Last verified"
+line and the "place data behind this page" date in /llms.txt, the same lines in
+/cn/llms.txt, the /hub/nearby/ coverage date (covDate) in all five editions, and
+the check date in the /cn/ home page's meta description. /llms-full.txt is not
+touched here — build_llms_full.py generates it from /llms.txt and runs after
+this script in the morning chain, so it inherits the same date. See DATE_RULES:
+each rule rewrites one date token and nothing else.
+
 Idempotent: running it twice changes nothing the second time. Exit 0 = every
 home page now states the data's own numbers, 1 = a page could not be rewritten
 (so a half-updated set is never reported as clean).
@@ -80,6 +89,35 @@ DATE_RE = {
 }
 CARD_RE = re.compile(r'(ktb-fcard-status">)([^<]*)(<)')
 HEAD_RE = re.compile(r'(ktb-feed-head"><div><h2>[^<]*</h2><p>)([^<]*)(</p>)')
+
+# The day stamps the feed cards do not carry: (file, pattern, template), where the
+# pattern's group 1 is the text before the YYYY-MM-DD and {d} is the verified date.
+# Only the date is rewritten; the wording stays hand-written. A pattern that matches
+# nothing is reported rather than failing the run (an edition may reword a sentence),
+# but nothing is ever invented: {d} is the verifiedDate from the spot data.
+DATE_RULES = [
+    # /llms.txt — the line the audit caught, plus the lines that quote the same date
+    ('llms.txt', r'^(Last verified: )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('llms.txt', r'(the place data behind this page is )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('llms.txt', r'(carry the date of the daily check, )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('llms.txt', r'(public fields, verifiedDate )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('llms.txt', r'(open in full with no pass? \()\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('llms.txt', r'(与关键数字，核对日 )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    # /cn/llms.txt — its own header, facts heading and citation line
+    ('cn/llms.txt', r'(本文件核对日期：)\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('cn/llms.txt', r'^(Last verified: )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('cn/llms.txt', r'(## 关键数字（核对 )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('cn/llms.txt', r'(「截至 )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    # /hub/nearby/ — the coverage date in all five editions. The numbers beside it are
+    # sync_hub_spots.py's record; this rewrite is the date only.
+    ('hub/nearby/index.html', r'(<b id="covDate">)\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('hub/nearby/ja/index.html', r'(<b id="covDate">)\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('hub/nearby/tw/index.html', r'(<b id="covDate">)\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('hub/nearby/cn/index.html', r'(<b id="covDate">)\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('hub/nearby/es/index.html', r'(<b id="covDate">)\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    # /cn/ home — the check date at the end of its meta description
+    ('cn/index.html', r'(核对 )\d{4}-\d{2}-\d{2}(。)', r'\g<1>{d}\g<2>'),
+]
 
 
 def fmt_date(lang, iso):
@@ -148,6 +186,24 @@ def main():
             p.write_text(text, encoding="utf-8")
         print(f"  {rel}: {cards} cards -> {new_date}; header -> "
               f"{FEED[lang].format(n=total, f=free)}; locked -> {locked}")
+
+    # the day stamps outside the feed cards (llms files, hub coverage date, /cn/ meta)
+    for rel, pat, tpl in DATE_RULES:
+        p = REPO / rel
+        if not p.exists():
+            print(f"  {rel}: MISSING (skipped)")
+            continue
+        text = p.read_text(encoding="utf-8")
+        new, n = re.subn(pat, tpl.format(d=iso), text, flags=re.M)
+        if n == 0:
+            print(f"  {rel}: no stamp matched {pat[:34]}… (left as is)")
+            continue
+        if new == text:
+            print(f"  {rel}: {n} stamp(s) already {iso}")
+            continue
+        if not args.dry_run:
+            p.write_text(new, encoding="utf-8")
+        print(f"  {rel}: {n} stamp(s) -> {iso}")
 
     if bad:
         for rel, why in bad:

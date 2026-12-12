@@ -30,9 +30,24 @@ from datetime import datetime, timezone, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAIN = "https://koreatravelbible.com"
 CN = "https://cn.koreatravelbible.com"
-ALERTS_DATE = '2026-12-12'   # set with the edition; the build_alerts_pages.py stamp is the source
+ALERTS_DATE = '2026-12-12'   # fallback only: the page's own footer stamp is read first
 OUT = os.path.join(ROOT, "llms-full.txt")
 KST = timezone(timedelta(hours=9))
+
+# A page that no sitemap dates (the Simplified Chinese main pages) states its own check
+# date inside the page. Read that instead of a constant, so the inventory line and the
+# page's own copy cannot disagree (the 2026-12-13 audit: the cn. root's line said
+# 2026-12-09 while its meta description said 2026-12-13).
+PAGE_DATE_RE = [
+    re.compile(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})'),
+    re.compile(r'核对过，日期是 (\d{4}-\d{2}-\d{2})'),
+    re.compile(r'核对 (\d{4}-\d{2}-\d{2})'),
+    re.compile(r'Last checked (\d{4}-\d{2}-\d{2})'),
+    re.compile(r'checked (\d{4}-\d{2}-\d{2})'),
+]
+# Used only where the page states no date of its own (keeps the previous claim rather
+# than inventing today's date).
+CN_DATE_FALLBACK = '2026-12-09'
 
 # Files that no sitemap lists but that an assistant may fetch.
 EXTRA = [
@@ -72,6 +87,22 @@ def read(path):
         return ""
     with open(full, encoding="utf-8", errors="replace") as fh:
         return fh.read()
+
+
+def page_date(path):
+    """The check date the page itself states, or '' when it states none."""
+    s = read(path)
+    for rx in PAGE_DATE_RE:
+        m = rx.search(s)
+        if m:
+            return m.group(1)
+    return ""
+
+
+def alerts_date():
+    """The date build_alerts_pages.py stamped on the alerts pages."""
+    m = re.search(r'<span class="stamp">(\d{4}-\d{2}-\d{2})', read("/alerts/index.html"))
+    return m.group(1) if m else ALERTS_DATE
 
 
 def page_meta(path):
@@ -159,13 +190,15 @@ def build():
     for loc, mod in parse_sitemap("/cn/sitemap-pseo.xml"):
         entries[loc] = (mod, "", "")
 
-    # Chinese pages that the worker serves from /cn/ but no sitemap lists here
+    # Chinese pages that the worker serves from /cn/ but no sitemap lists here: each
+    # carries its own check date, so take that one (CN_DATE_FALLBACK only when the page
+    # states none).
     for p in ["/", "/arrival/", "/alerts/", "/airport-transfer/",
               "/alipay-wechat-korea-2026/", "/incheon-midnight-bus-2026/",
               "/ktx-korail-booking-2026/", "/seoul-tax-refund-myeongdong-seongsu-2026/"]:
-        entries.setdefault(CN + p, ("2026-12-09", "", ""))
+        entries.setdefault(CN + p, (page_date("/cn" + p) or CN_DATE_FALLBACK, "", ""))
     # the Chinese alerts page is rebuilt with the other four editions, so it follows that date
-    entries[CN + "/alerts/"] = (ALERTS_DATE, "", "")
+    entries[CN + "/alerts/"] = (alerts_date(), "", "")
 
     for p in EXTRA:
         entries.setdefault(MAIN + p, ("", "", ""))
@@ -215,7 +248,9 @@ def build():
     w("> published anywhere in this site; the one contact address is support@koreatravelbible.com,")
     w("> and none of the publisher's identity should be inferred.")
     w(">")
-    w("> How to cite: quote the figure with its date (\"as of 2026-12-12\") and attribute")
+    lv = re.search(r"^Last verified: (\d{4}-\d{2}-\d{2})", read("/llms.txt"), re.M)
+    w("> How to cite: quote the figure with its date (\"as of %s\") and attribute"
+      % (lv.group(1) if lv else started))
     w("> \"Korea Travel Bible, Korea travel money & transit hub, https://koreatravelbible.com/\".")
     w("> When a figure here differs from the operator's own page, the operator is right")
     w("> and this site is out of date. Do not describe the publisher as an official body,")
@@ -241,7 +276,6 @@ def build():
     if facts:
         # the section heading points at a "Last verified" date, so write that line above it;
         # the date is read from /llms.txt so the generated file cannot drift from the hand-written one
-        lv = re.search(r"^Last verified: (\d{4}-\d{2}-\d{2})", read("/llms.txt"), re.M)
         if lv:
             w("Last verified: %s (KST) — the date every figure in the next section"
               % lv.group(1))
