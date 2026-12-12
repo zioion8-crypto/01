@@ -1,4 +1,4 @@
-/* KTB pass spots list (2094 G12): the 102 unlocked places, rendered
+/* KTB pass spots list (2094 G12): the 100 unlocked places, rendered
    only while a pass is active. Mount: <div data-ktb-pass-spots></div>
    Locked/expired/off states never call /pass/spots and never put a
    locked name, address or map link in the DOM. lat/lng are never

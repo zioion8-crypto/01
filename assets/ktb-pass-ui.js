@@ -42,6 +42,7 @@
       locked: 'The full entry for this place — hours, the queue, the photo spot, how to pay — is in the pass.',
       viewPass: 'See the pass', trialTitle: 'Try 24 hours free by email',
       trialBtn: 'Start free 24h', trialNote: 'One free trial per email.',
+      trialHint: 'No card. Opens in this browser in about 10 seconds.',
       checking: 'Checking your payment…',
       checkFailed: 'Payment done, but still confirming. Refresh in 1–2 minutes.',
       trialOk: 'Your 24h free trial has started · until {end}',
@@ -75,6 +76,7 @@
       locked: 'この場所の記事 — 営業時間・行列・写真スポット・支払い方 — はパスにあります。',
       viewPass: 'パスを見る', trialTitle: 'メールで24時間無料体験',
       trialBtn: '無料24時間を開始', trialNote: '無料体験はメールごとに1回まで。',
+      trialHint: 'カードは不要。このブラウザで約10秒で開きます。',
       checking: '決済を確認中…',
       checkFailed: '決済は完了していますが、まだ確認中です。1〜2分後に再読み込みしてください。',
       trialOk: '24時間無料体験が始まりました · {end}まで',
@@ -108,6 +110,7 @@
       locked: '這一處的完整條目 — 營業時間、排隊、拍照點、怎麼付錢 — 都在通行證裡。',
       viewPass: '查看通行證', trialTitle: '用電子郵件免費試用 24 小時',
       trialBtn: '開始免費 24 小時', trialNote: '每個電子郵件限免費試用一次。',
+      trialHint: '不需信用卡，約 10 秒就在這個瀏覽器開啟。',
       checking: '正在確認付款…',
       checkFailed: '付款已完成，但仍在確認中。請在 1–2 分鐘後重新整理。',
       trialOk: '24 小時免費體驗已開始 · 至 {end}',
@@ -141,6 +144,7 @@
       locked: '这一处的完整条目 — 营业时间、排队、拍照点、怎么付钱 — 都在通行证里。',
       viewPass: '查看通行证', trialTitle: '用电子邮件免费试用 24 小时',
       trialBtn: '开始免费 24 小时', trialNote: '每个电子邮件限免费试用一次。',
+      trialHint: '不需信用卡，约 10 秒就在这个浏览器开启。',
       checking: '正在确认付款…',
       checkFailed: '付款已完成，但仍在确认中。请在 1–2 分钟后刷新。',
       trialOk: '24 小时免费体验已开始 · 至 {end}',
@@ -174,6 +178,7 @@
       locked: 'La ficha completa de este lugar — horario, cola, el punto de la foto, cómo pagar — está en el pase.',
       viewPass: 'Ver el pase', trialTitle: 'Prueba 24 horas gratis por correo',
       trialBtn: 'Empezar 24 h gratis', trialNote: 'Una prueba gratuita por correo.',
+      trialHint: 'Sin tarjeta. Se abre en este navegador en unos 10 segundos.',
       checking: 'Comprobando tu pago…',
       checkFailed: 'Pago hecho, pero aún confirmando. Actualiza en 1–2 minutos.',
       trialOk: 'Tu prueba gratis de 24 h ha empezado · hasta {end}',
@@ -540,6 +545,9 @@
       '<form class="ktb-pass-trial"><input type="email" required autocomplete="email" ' +
       'aria-label="email" placeholder="you@example.com">' +
       '<button type="submit" class="ktb-pass-primary">' + esc(s.trialBtn) + '</button></form>' +
+      /* 2026-12-13 (jije audit B): one line under the native button says what it costs
+         and how fast it opens — the Google-Form checklist no longer promises a trial. */
+      (s.trialHint ? '<p class="ktb-pass-hint">' + esc(s.trialHint) + '</p>' : '') +
       '<p class="ktb-pass-note">' + esc(s.trialNote) + '</p>';
     el.querySelector('form').addEventListener('submit', function (ev) {
       ev.preventDefault();

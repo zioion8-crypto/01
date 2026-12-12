@@ -39,6 +39,9 @@
   padding:8px 16px;border:1px solid #ede4d6;border-radius:16px;background:#fff;color:#1f1a17;
   font-size:16px;font-weight:700;cursor:pointer;text-decoration:none}
 .ktb-pass-note{color:#5c554d;font-size:14px;margin:8px 0 0}
+/* 2026-12-13 (jije audit B): the promise under the native 24h button — no card,
+   opens in this browser. Sits directly under the button, above the trial note. */
+.ktb-pass-hint{color:#1f1a17;font-size:14.5px;font-weight:700;margin:10px 0 0}
 /* 2099 copy pass — what a pass opens, in three lines under the 2x2 board.
    Body 13.5px so three benefits fit one 390px screen with the buy button. */
 .ktb-pass-incl{list-style:none;margin:2px 0 12px;padding:0;display:grid;gap:6px}

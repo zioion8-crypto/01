@@ -97,7 +97,7 @@
   }
 
   /* Old copy -> pass copy, text nodes only. Numbers follow the design
-     (free 7 / locked 102, tiers $2.99/$4.99/$6.99/$19.99). */
+     (free 9 / locked 100, tiers $2.99/$4.99/$6.99/$19.99). */
   var SWAPS = []; /* static copy rewritten in 2096; runtime swaps no longer needed */
   function swapCopy(root) {
     var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {

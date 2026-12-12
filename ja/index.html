@@ -228,7 +228,7 @@ footer a{color:var(--brand)}
 <link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-home-search.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-home-feed.css?v=20261213a">
-<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261213a">
+<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261213b">
 <link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261213a">
@@ -458,12 +458,7 @@ footer a{color:var(--brand)}
 <div data-ktb-pass-picker></div>
 <div id="ktb-pass-trial" data-ktb-pass-trial></div>
 </section>
-<section class="ktb-lead-inline"><h2>韓国旅行チェックリスト＆最新情報（無料）</h2><p>無料チェックリストをメールでお届けします。Korea Travel Bible パスの24時間無料トライアル付き。メールは最小限、削除はいつでも可能です。</p><form class="ktb-lead" data-ktb-lead data-lang="ja" data-source="home" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
-<label class="ktb-lead-email"><span>メールアドレス</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
-<label class="ktb-lead-consent"><input type="checkbox" name="consent" required><span>チェックリストと時々の韓国旅行情報の送信のため、Korea Travel Bible がメールアドレスを保存することに同意します。同意撤回・削除はいつでも可能です。 <a href="/privacy.html">プライバシーポリシー</a></span></label>
-<button type="submit">チェックリスト＋24時間無料トライアルを受け取る</button>
-<p class="ktb-lead-note">24時間無料トライアル付き — 開始にカードは不要です。 最後の確認は安全な Google フォームで開きます。メールが保存されるのは送信後です。</p>
-</form></section>
+
 
 
   <p class="fs-lead">ここから · 無料プレビュー＋プラス</p>
@@ -1124,6 +1119,13 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
 
 
 
+<section class="ktb-lead-inline ktb-lead-quiet" id="free-checklist"><h2>韓国旅行チェックリスト（無料）</h2><p>到着後の順番、T-moneyの判断、最初の夜の動き方を1ページに。メールでお届けします。カードも登録も不要です。</p><form class="ktb-lead" data-ktb-lead data-lang="ja" data-source="home" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
+<label class="ktb-lead-email"><span>メールアドレス</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
+<label class="ktb-lead-consent"><input type="checkbox" name="consent" required><span>チェックリストと時々の韓国旅行情報の送信のため、Korea Travel Bible がメールアドレスを保存することに同意します。同意撤回・削除はいつでも可能です。 <a href="/privacy.html">プライバシーポリシー</a></span></label>
+<button type="submit">無料チェックリストを受け取る</button>
+<p class="ktb-lead-note">最後の確認は安全な Google フォームで開きます。メールが保存されるのは送信後です。</p>
+</form></section>
+
 <footer>
   <p class="ktb-foot-aff"><b>アフィリエイトについて：</b>このページの一部のリンクから予約すると、お支払い額は各社サイトと同じままで、少額の紹介料が入ることがあります。</p>
   <p><b>Korea Travel Bible</b> — 掲載地点は、中国語・日本語・英語の旅行書とコミュニティで実際に挙がっている場所を先に集め、韓国の公式・運営ページで営業時間・定休日・運賃を照合し、毎日更新しています。掲載にお金はかかりません。レビュー本文・評価・地図画像の転載はせず、数字とリンクのみを扱っています。</p>
@@ -1209,16 +1211,16 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 </style>
 
 
-<link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261213a">
+<link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261213b">
 
-<script src="/assets/ktb-leadmagnet.js?v=20261213a" defer></script>
+<script src="/assets/ktb-leadmagnet.js?v=20261213b" defer></script>
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">プライバシーポリシー</a> · <a href="/terms.html">利用規約</a> · <a href="/about.html">このサイトについて</a> · <a href="/contact.html">お問い合わせ</a></nav>
   <p><b>広告と Cookie：</b>当サイトは無料で、Google AdSense の広告を掲載しています。Google と提携先は広告の配信・計測に Cookie を使用します。パーソナライズ広告は <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> または <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a> で無効にできます。詳しくは<a href="/privacy.html">プライバシーポリシー</a>。</p>
 </footer>
 <script src="/assets/ktb-chat.js?v=20261213d" defer></script>
 <script src="/assets/ktb-pass-api.js?v=20261213a" defer></script>
-<script src="/assets/ktb-pass-ui.js?v=20261213c" defer></script>
+<script src="/assets/ktb-pass-ui.js?v=20261213d" defer></script>
 <script src="/assets/ktb-pass-spots.js?v=20261213a" defer></script>
 <script src="/assets/ktb-home-phases.js?v=20261213a" defer></script>
 <script src="/assets/ktb-home-feed.js?v=20261213a" defer></script>

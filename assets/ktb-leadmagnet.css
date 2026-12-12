@@ -14,3 +14,19 @@ body{background:#FAF7F2}
 .ktb-lead button{display:block;width:100%;padding:16px;font-size:1.05rem;font-weight:800;border:0;border-radius:12px;background:#F0643C;color:#fff;cursor:pointer}
 .ktb-lead-note{font-size:.86rem;color:#5c5348;margin:10px 0 0}
 .ktb-lead-inline{max-width:640px;margin:24px auto}
+/* 2026-12-13 (jije audit B): at the bottom of the page the checklist is a quiet,
+   secondary option. The 24-hour trial is the native button in the pass panel —
+   this form only sends the checklist, so it must not compete with it. */
+.ktb-lead-inline.ktb-lead-quiet{max-width:640px;margin:30px auto 10px;padding:12px 14px;
+  border:1px solid #e5ded3;border-radius:12px;background:#fffdf9}
+.ktb-lead-quiet h2{font-size:.98rem;line-height:1.35;margin:0 0 3px;color:#5c5348;font-weight:800}
+.ktb-lead-quiet>p{font-size:.86rem;line-height:1.5;color:#6b6257;margin:0 0 10px}
+.ktb-lead-quiet .ktb-lead{display:flex;flex-wrap:wrap;align-items:center;gap:9px 10px;
+  margin:0;padding:0;border:0;border-radius:0;background:none}
+.ktb-lead-quiet .ktb-lead-email{flex:1 1 210px;margin:0;font-size:.8rem;font-weight:700;color:#5c5348}
+.ktb-lead-quiet .ktb-lead-email input{margin-top:4px;padding:10px 12px;font-size:.94rem}
+.ktb-lead-quiet .ktb-lead-consent{flex:1 1 260px;margin:0;font-size:.75rem;line-height:1.45;color:#6b6257}
+.ktb-lead-quiet .ktb-lead-consent input{width:17px;height:17px}
+.ktb-lead-quiet .ktb-lead button{display:inline-block;width:auto;flex:0 0 auto;padding:10px 14px;
+  font-size:.86rem;font-weight:800;background:#fff;color:#2B2120;border:1.5px solid #cbb9a8;border-radius:10px}
+.ktb-lead-quiet .ktb-lead-note{margin:0;flex:1 1 100%;font-size:.75rem;color:#6b6257}

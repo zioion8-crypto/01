@@ -217,7 +217,7 @@
       ? 'spots.public.json?v=20261213a' : 'spots.json?v=20261213a'))
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
-      /* 2094 C: spots.public.json splits free(7, full) / locked(102, meta
+      /* 2094 C: spots.public.json splits free(9, full) / locked(100, meta
          only). Normalize to the spots.json shape; locked rows carry no
          name/address/map link, so locked cards stay name-free in the DOM. */
       if (!data.spots && (data.free || data.locked)) {
@@ -589,9 +589,9 @@
   }
 
   /* ---------- an active pass unlocks all 109 (2104 §3) ----------
-     spots.public.json carries the seven free places in full and the rest as area
+     spots.public.json carries the nine free places in full and the rest as area
      metadata only, so a locked name never reaches the DOM. When the pass token is
-     valid the Worker's /pass/spots (KV, the 102 in full) is merged in here: the
+     valid the Worker's /pass/spots (KV, the 100 in full) is merged in here: the
      same cards then render as places, and every card opens its detail sheet. */
   function syncPass() {
     var api = window.KTBPassApi;

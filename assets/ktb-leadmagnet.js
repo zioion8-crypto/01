@@ -2,7 +2,10 @@
    2026-12-12: the inline form now hands the email to the Google Form, so the reader
    does not type it twice. entry.1741963952 is the "Email address" question of the
    checklist form (form id 1uWJrdwRnhZyD7knGj8_Jp99zsl-PYU41ZZQOFlEw_bk); verified by
-   loading the published form with ?entry.1741963952= and reading data-is-prepopulated. */
+   loading the published form with ?entry.1741963952= and reading data-is-prepopulated.
+   2026-12-13 (jije audit B): this form sends only the checklist — the 24-hour trial
+   is the native button in the pass panel (ktb-pass-ui.js), so has_trial is now false
+   and the label no longer promises a trial. */
 (function(){
   var qa=/[?&]qa=1(?:&|$)/.test(location.search);
   var ENTRY_EMAIL="1741963952";
@@ -13,7 +16,7 @@
       e.preventDefault();
       if(!f.checkValidity()){ f.reportValidity(); return; }
       var lang=f.dataset.lang||"en";
-      fire("lead_submit",{lang:lang,source_page:f.dataset.source||location.pathname,has_trial:true});
+      fire("lead_submit",{lang:lang,source_page:f.dataset.source||location.pathname,has_trial:false});
       var field=f.querySelector('input[type="email"]');
       var email=field&&field.value?field.value.trim():"";
       var q="usp=pp_url";
