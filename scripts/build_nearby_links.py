@@ -29,6 +29,7 @@ Usage
   python3 scripts/build_nearby_links.py --dry-run  # report only, touch nothing
 """
 import argparse
+import datetime
 import json
 import os
 import re
@@ -207,20 +208,36 @@ def block(lang, prefix, areas, themes, close_row, hol_row=None):
                          for grp in themes.get(city, []))
         rows.append('    <div class="nlg"><p class="nlc">%s</p><p class="nll">%s</p></div>'
                     % (CITY[lang][city], chips))
+    # 2092 A안 (2026-12-12): the holiday and closing-day rows lead the block for
+    # the 2-week discovery window (to 2026-12-26) — those page types are the ones
+    # GSC has not observed at all, so they sit above the area chips, with a D-day
+    # counted from holiday-pages.json's date (never hard-coded).
+    def hol_label(pg):
+        label = (CITY[lang].get(pg['city'], pg['city']) + ' · '
+                 + pg['label'][lang].split(' · ')[0])
+        try:
+            day = datetime.date.fromisoformat(pg['date'])
+        except (KeyError, ValueError):
+            return label
+        delta = (day - datetime.date.today()).days
+        if delta < 0:
+            return label
+        return '%s · %s · %s' % (label, day.strftime('%m-%d'),
+                                 'D-Day' if delta == 0 else 'D-%d' % delta)
+    season_rows = []
+    if hol_row:
+        season_rows.append('    <div class="nlg"><p class="nlc">%s</p><p class="nll">%s</p></div>'
+                    % (HOL_H[lang],
+                       ''.join('<a class="cl" href="%s%s">%s</a>'
+                               % (prefix, E(pg['path']), E(hol_label(pg)))
+                               for pg in hol_row)))
     if close_row:
-        rows.append('    <div class="nlg"><p class="nlc">%s</p><p class="nll">%s</p></div>'
+        season_rows.append('    <div class="nlg"><p class="nlc">%s</p><p class="nll">%s</p></div>'
                     % (CLOSE_H[lang],
                        ''.join('<a class="cl" href="%s%s">%s</a>'
                                % (prefix, E(pg['path']), E(pg['label'][lang]))
                                for pg in close_row)))
-    if hol_row:
-        rows.append('    <div class="nlg"><p class="nlc">%s</p><p class="nll">%s</p></div>'
-                    % (HOL_H[lang],
-                       ''.join('<a class="cl" href="%s%s">%s</a>'
-                               % (prefix, E(pg['path']),
-                                  E(CITY[lang].get(pg['city'], pg['city']) + ' · '
-                                    + (pg['label'][lang].split(' · ')[0])))
-                               for pg in hol_row)))
+    rows = season_rows + rows
     rows.append('    <div class="nlg"><p class="nll"><a class="th" href="%s/near/">%s</a></p></div>'
                 % (prefix, E(c['all'])))
     return '\n'.join([

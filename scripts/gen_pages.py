@@ -37,6 +37,10 @@ import sys
 from collections import defaultdict
 
 MIN_SPOTS = 3
+
+# 2092 A안 (2026-12-12): /near/ 250장은 noindex 없이 발견·색인 유도가 먼저다.
+# 2026-12-26 재판정 후 지피 지시로만 채운다 — 빈 목록 = 전부 유지, 동작 연결 없음.
+NEAR_NOINDEX_KINDS: list[str] = []
 TITLE_MAX = 70  # UTF-8 bytes
 
 ORIGIN = "https://koreatravelbible.com"
@@ -1696,6 +1700,7 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
         return '<p class="sib"><b>%s</b> %s</p>' % (E(label), " · ".join(parts))
 
     secs = []
+    top_hol, top_clos = [], []
     for c in ("Seoul", "Busan", "Jeju"):
         area, areacat, rain, night, hols, clos = [], [], None, None, [], []
         for path, (kind, params, L) in sorted(defs.items()):
@@ -1723,6 +1728,10 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
         clos.sort(key=lambda x: x[1])
         rows = "".join('<li><a href="%s">%s</a> <span class="n">· %d</span></li>'
                        % (E(BASE[lang] + p), E(lbl), n) for p, lbl, n in area)
+        if c == "Seoul":
+            # 2092 A안: 시즌 3유형 + 휴무 5유형을 인덱스 최상단에 먼저 둔다
+            # (GSC 미관측 유형이라 내부 순환의 입구를 위로 올린다).
+            top_hol, top_clos = list(hols), list(clos)
         weather = [x for x in (rain, night) if x]
         secs.append('<section class="idx"><h2>%s</h2><ul>%s</ul>%s%s%s%s</section>' % (
             E(CITY[lang][c]), rows,
@@ -1731,6 +1740,9 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
             sib_row(t["hol"], hols),
             sib_row(t["clos"], clos)))
 
+    top = ('<section class="idx">%s%s</section>'
+           % (sib_row(t["hol"], top_hol), sib_row(t["clos"], top_clos))
+           if top_hol or top_clos else "")
     bottom = ('<p class="sib"><a href="%s">%s</a> · <a href="%s">%s</a></p>'
               % (E(HUB[lang]), E(t["map"]), E(TOOLS[lang]), E(t["tools"])))
     ld = ""
@@ -1757,7 +1769,7 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
         E(t["desc"].format(np=npages, n=n_places, d=d)), url, alts, ld, CSS_BASE,
         E(HOME[lang]), E(BRAND[lang]), E(ac["idx"]), E(t["h1"]),
         E(t["lead"].format(np=npages, n=n_places, d=d)),
-        "".join(secs), bottom)
+        top + "".join(secs), bottom)
 
 
 def sitemap(urls, lastmod):
