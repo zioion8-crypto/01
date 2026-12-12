@@ -17,7 +17,7 @@ All images are Wikimedia Commons files, cropped to 2:1 and converted to WebP (qu
 
 ## Home feed — free 7 cards (2026-12-12)
 
-4:5 cards (720x900 WebP, quality 76) cropped from Wikimedia Commons originals. Files with CC BY-SA are distributed under the same licence; the crop is a derivative, so the author, licence and source page above must stay with the image. Cards 9 and 74 say "Representative photo" because the image is not a confirmed photo of that exact branch/shop.
+4:5 cards (720x900 WebP, quality 76) cropped from Wikimedia Commons originals, except spot-16, which is an in-house original photograph taken for the editorial archive (2026-12-13) and carries no third-party licence. Files with CC BY-SA are distributed under the same licence; the crop is a derivative, so the author, licence and source page above must stay with the image. Cards 9 and 74 say "Representative photo" because the image is not a confirmed photo of that exact branch/shop.
 
 | file | place | author | license | source |
 |---|---|---|---|---|
@@ -26,6 +26,6 @@ All images are Wikimedia Commons files, cropped to 2:1 and converted to WebP (qu
 | spot-10-namdaemun-market.webp | Namdaemun Market | Adbar | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Alley.jpg |
 | spot-15-hongdae-walking-street.webp | Hongdae street at night — neon signs and K-pop merchandise stalls | lumoplank | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg |
 | spot-16-n-seoul-tower-night.webp | N Seoul Tower and the Namsan pavilion at night — earlier 4:5 crop of the same Commons file (no page references it since 2026-12-13; kept for reference, safe to delete) | lumoplank | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Namsan_Tower,_Seoul_-_Namsan2299.jpg |
-| spot-16-n-seoul-tower.webp | N Seoul Tower lit green at night above the Namsan pavilion — 4:5 (720x900) crop of the 960x1280 original at x 48-912, y 0-1080 | lumoplank | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Namsan_Tower,_Seoul_-_Namsan2299.jpg |
+| spot-16-n-seoul-tower.webp | N Seoul Tower and Namsan in autumn under a clear blue sky — 4:5 (720x900) crop, original photograph (Korea Travel Bible editorial archive); no third-party licence, no attribution required | Original photograph (Korea Travel Bible editorial archive) | Original photograph (© Korea Travel Bible) | — |
 | spot-70-gyeongui-line-forest-park.webp | Gyeongui Line Forest Park (Yeonnam) — Yeontral Park | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yeontral_Park,_Hongdae.png |
 | spot-74-mapo-galmaegi.webp | Charcoal pork galbi — representative dish, not a photo of the restaurant | egg (Hong, Yun Seon) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_barbecue-Dwaeji_galbi-01.jpg |
