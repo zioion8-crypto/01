@@ -1732,6 +1732,10 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
             # 2092 A안: 시즌 3유형 + 휴무 5유형을 인덱스 최상단에 먼저 둔다
             # (GSC 미관측 유형이라 내부 순환의 입구를 위로 올린다).
             top_hol, top_clos = list(hols), list(clos)
+            # 99144: the top block already lists the season and closing-day links
+            # once, so the Seoul section keeps only the area list and the
+            # weather/category rows instead of repeating the same eight links.
+            hols, clos = [], []
         weather = [x for x in (rain, night) if x]
         secs.append('<section class="idx"><h2>%s</h2><ul>%s</ul>%s%s%s%s</section>' % (
             E(CITY[lang][c]), rows,
