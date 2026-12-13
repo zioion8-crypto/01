@@ -2405,7 +2405,35 @@
    "night": false,
    "rain": false,
    "addrCn": "釜山 沙下区 甘内2路 203",
-   "addrZh": "釜山 沙下區 甘內2路 203"
+   "addrZh": "釜山 沙下區 甘內2路 203",
+   "photoUrl": "/img/ktb/spot-26-gamcheon-village.webp?v=1213e",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoSpot": {
+    "en": "The main course information board where the alleys begin: the panel sets out the visitor's manner in four languages and lays the whole hillside on one map, with the numbered course running from 01 at the Start to 10 at the Finish, pastel houses and a yellow block climbing the slope behind it.",
+    "ja": "路地の入口にある主要コース案内板。訪問者のエチケットが4か国語で記され、丘の全体が一枚の地図に描かれています。番号付きコースはStartの01からFinishの10まで続き、背後にはパステル色の家々と黄色い建物が斜面に重なります。",
+    "tw": "巷弄入口的主要路線導覽板：看板以四種語言寫著訪客禮儀，並把整座山丘畫在一張地圖上，編號路線從 Start 的 01 一路到 Finish 的 10，背後是沿坡疊起的粉彩房舍與一棟黃色建築。",
+    "cn": "巷口的主要路线导览板：看板以四种语言写着访客礼仪，并把整座山丘画在一张地图上，编号路线从 Start 的 01 一路到 Finish 的 10，背后是沿坡叠起的粉彩房舍与一栋黄色建筑。",
+    "es": "El panel de rutas principales donde empiezan los callejones: enumera las normas del visitante en cuatro idiomas y despliega toda la ladera en un mapa, con el recorrido numerado del 01 en Start al 10 en Finish, y las casas pastel y un bloque amarillo subiendo la cuesta por detrás."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "관광 시간 안의 낮 (3~10월 09:00–18:00 · 11~2월 09:00–17:00)",
+     "en": "Daylight inside the touring hours (09:00–18:00 Mar–Oct, 09:00–17:00 Nov–Feb)",
+     "ja": "観光時間内の昼間（3〜10月09:00–18:00・11〜2月09:00–17:00）",
+     "tw": "觀光時間內的白天（3~10月09:00–18:00、11~2月09:00–17:00）",
+     "cn": "观光时间内的白天（3~10月09:00–18:00、11~2月09:00–17:00）",
+     "es": "De día, dentro del horario de visita (09:00–18:00 mar–oct, 09:00–17:00 nov–feb)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Shoot the panel square-on and keep the title line and the top edge in the frame: it reads 감천문화마을 주요코스안내, Gamcheon Culture Village Major Course Information. The map is the part worth keeping — the numbered stops run from 01 at the Start to 10 at the Finish, and the legend at the bottom right names each course item, so this is where you pick a route before going in. The village is lived in, and the same panel is the one asking visitors to keep their voices down and not to photograph residents' homes. Entry is free; the stamp map is paid.",
+     "ja": "案内板は正面から、タイトル行と上端まで入れて撮ります。題字は감천문화마을 주요코스안내、英語で Gamcheon Culture Village Major Course Information です。残す価値があるのは地図で、番号はStartの01からFinishの10まで、右下の凡例が各コースの見どころの名前を並べています。ここで回る順番を決めてから路地へ入りましょう。住民が暮らす村でもあり、この看板自体が「大声を出さない・住まいを撮らない」とお願いしています。入場は無料、スタンプ地図は有料です。",
+     "tw": "正面拍看板，標題行與上緣都要入鏡：上面寫著 감천문화마을 주요코스안내，英文是 Gamcheon Culture Village Major Course Information。真正該留的是地圖——編號從 Start 的 01 到 Finish 的 10，右下角圖例列出每一站的名称，先在這裡決定路線再進巷弄。這裡是居民生活的地方，同一塊板子也請訪客放低音量、不要拍攝住家。入場免費，集章地圖另付費。",
+     "cn": "正面拍看板，标题行与上缘都要入镜：上面写着 감천문화마을 주요코스안내，英文是 Gamcheon Culture Village Major Course Information。真正该留的是地图——编号从 Start 的 01 到 Finish 的 10，右下角图例列出每一站的名称，先在这里定好路线再进巷子。这里是居民生活的地方，同一块板子也请访客放低音量、不要拍摄住家。入场免费，集章地图另付费。",
+     "es": "Fotografía el panel de frente y deja dentro del encuadre la línea del título y el borde superior: dice 감천문화마을 주요코스안내, Gamcheon Culture Village Major Course Information. Lo que merece guardarse es el mapa: las paradas numeradas van del 01 en Start al 10 en Finish y la leyenda de abajo a la derecha nombra cada punto, así que aquí eliges el recorrido antes de entrar. El pueblo está habitado y este mismo panel pide a los visitantes bajar la voz y no fotografiar las casas. La entrada es gratuita; el mapa de sellos se paga."
+    }
+   }
   },
   {
    "no": 27,
@@ -4627,7 +4655,35 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 麻浦区 天空公园路 95",
-   "addrZh": "首爾 麻浦區 天空公園路 95"
+   "addrZh": "首爾 麻浦區 天空公園路 95",
+   "photoUrl": "/img/ktb/spot-75-haneul-park.webp?v=1213e",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoSpot": {
+    "en": "From the river-side observatory at Haneul Park: World Cup Bridge crosses the Han directly below, its cable-stayed pylon burning magenta at the right edge while the row of deck lights runs away to the left; the far bank is a wall of lit towers, and beyond it the amber lamps of Seongsan Bridge reach across the water.",
+    "ja": "ハヌル公園の川側の展望台から。真下をワールドカップ大橋が漢江を渡り、右端では斜張橋の主塔がマゼンタに輝き、橋面の灯りが左へ流れていきます。対岸は灯りのともるビルの壁、その奥には城山大橋のオレンジ色の照明が水面を横切ります。",
+    "tw": "從天空公園臨河側的展望台：世界盃大橋就在腳下跨越漢江，右端的斜張橋主塔亮成洋紅，橋面燈火向左延伸；對岸是一排排亮著燈的高樓，更遠處城山大橋的橘色燈光橫過水面。",
+    "cn": "从天空公园临河侧的展望台：世界杯大桥就在脚下跨越汉江，右端的斜拉桥主塔亮成洋红，桥面灯火向左延伸；对岸是一排排亮着灯的高楼，更远处城山大桥的橘色灯光横过水面。",
+    "es": "Desde el mirador del lado del río del parque Haneul: el puente de la Copa Mundial cruza el Han justo debajo, con el pilono atirantado encendido en magenta en el borde derecho y la hilera de luces de la calzada escapándose hacia la izquierda; la orilla opuesta es un muro de torres iluminadas y, más allá, las lámparas ámbar del puente de Seongsan cruzan el agua."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "해 진 뒤 30분~1시간, 다리 조명이 켜지고 하늘에 아직 남색이 남은 때 (이 사진은 11월 6일 18:47)",
+     "en": "30-60 minutes after sunset, with the bridge lit and blue still in the sky (this frame: 6 November, 18:47)",
+     "ja": "日没後30分〜1時間、橋の照明が点いて空にまだ青が残る時間（この写真は11月6日18:47）",
+     "tw": "日落後30分鐘到1小時，橋燈已亮、天空還留著藍色的時候（這張是11月6日18:47）",
+     "cn": "日落后30分钟到1小时，桥灯已亮、天空还留着蓝色的时候（这张是11月6日18:47）",
+     "es": "Entre 30 y 60 minutos después del atardecer, con el puente ya encendido y azul en el cielo (esta foto: 6 de noviembre, 18:47)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The river-side observatory sits at the end of the silver-grass loop and the bridge deck is far below; nothing in the frame is at eye level, so you can rest the phone on the deck rail. Meter for the bridge lights and let the trees in front fall to black — lifting the exposure only adds noise. Wait for a clear night or the day after rain, and watch the pylon: it holds one colour for a while, then shifts. The park closes around dusk and the closing time follows the sunset month by month, so check it before you climb, and bring a windproof layer — the hill is exposed.",
+     "ja": "川側の展望台はススキの周回路の突き当たりにあり、橋面ははるか下です。画面内に目の高さのものはないので、スマホはデッキの手すりに置けます。露出は橋の照明に合わせ、手前の木々は黒く落としましょう。露出を上げてもノイズが増えるだけです。澄んだ夜か雨上がりを選び、主塔の色はしばらくすると変わるのも見どころです。閉園は日没前後で、月ごとに変わるので登る前に確認を。丘の上は風が強いので防風の一枚を。",
+     "tw": "臨河側的展望台在紫芒環狀步道的盡頭，橋面在很下方，畫面裡沒有平視高度的東西，手機可以靠在觀景台的欄杆上。曝光以橋燈為準，讓前景的樹木暗成黑色——拉高曝光只會多出雜訊。等晴朗的夜或雨後再來，主塔的顏色過一陣子會轉換。公園在日落前後閉園，時間按月調整，上山前先確認，丘上風大要帶防風外套。",
+     "cn": "临河侧的展望台在紫芒环状步道的尽头，桥面在很下方，画面里没有平视高度的东西，手机可以靠在观景台的栏杆上。曝光以桥灯为准，让前景的树木暗成黑色——提高曝光只会多出噪点。等晴朗的夜或雨后前来，主塔的颜色过一阵会转换。公园在日落前后闭园，时间按月调整，上山前先确认，丘上风大要带防风外套。",
+     "es": "El mirador del lado del río queda al final del sendero de hierba plateada y la calzada del puente está muy por debajo: no hay nada a la altura de los ojos, así que puedes apoyar el móvil en la barandilla. Mide la luz en las lámparas del puente y deja que los árboles del primer plano se hundan en negro; subir la exposición solo añade ruido. Busca una noche limpia o el día después de la lluvia y fíjate en que el pilono mantiene un color un rato antes de cambiar. El parque cierra hacia el atardecer y la hora cambia mes a mes: compruébala antes de subir y lleva una capa cortavientos, que en la colina corre aire."
+    }
+   }
   },
   {
    "no": 76,
@@ -4715,7 +4771,35 @@
    "night": true,
    "rain": true,
    "addrCn": "首尔 松坡区 奥林匹克路 300",
-   "addrZh": "首爾 松坡區 奧林匹克路 300"
+   "addrZh": "首爾 松坡區 奧林匹克路 300",
+   "photoUrl": "/img/ktb/spot-79-seoul-sky.webp?v=1213e",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoSpot": {
+    "en": "From the pavement at the tower's foot, looking up: the glass facade tapers in one unbroken sweep to the split crown at 555 m, the window grids converging as they rise, a pine leaning in from the right and a low building along the bottom edge.",
+    "ja": "タワーの足元の歩道から見上げて。ガラスの外壁が途切れずにすぼまり、555mの頂部の割れた冠へ収束し、窓のグリッドが上へ向かって集まっていきます。右からは松が張り出し、画面の下端には低い建物。",
+    "tw": "從塔腳下的人行道抬頭看：玻璃外牆一路收窄到555公尺高的分叉冠頂，窗格線條往上收束，右側有松樹探入畫面，畫面下緣是低矮的建築。",
+    "cn": "从塔脚下的人行道抬头看：玻璃外墙一路收窄到555米高的分叉冠顶，窗格线条往上收束，右侧有松树探入画面，画面下缘是低矮的建筑。",
+    "es": "Desde la acera al pie de la torre, mirando hacia arriba: la fachada de cristal se afila en una sola pasada hasta la corona partida a 555 m, con la retícula de ventanas convergiendo al subir, un pino asomando por la derecha y un edificio bajo en el borde inferior."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "파사드 조명이 켜지는 해 진 뒤(12월 17:30~18:30) 또는 맑은 오후 — 전망대는 일몰 30~40분 전 입장",
+     "en": "After dark, when the facade lighting comes on (17:30-18:30 in December), or a clear afternoon — and for the observatory, enter 30-40 minutes before sunset",
+     "ja": "外壁のライティングが点く日没後（12月は17:30〜18:30）、または晴れた午後。展望台は日没30〜40分前の入場がおすすめ",
+     "tw": "外牆燈光亮起的日落後（12月約17:30~18:30），或晴朗的午後；上展望台則建議在日落前30~40分鐘入場",
+     "cn": "外墙灯光亮起的日落后（12月约17:30~18:30），或晴朗的午后；上展望台则建议在日落前30~40分钟入场",
+     "es": "De noche, cuando se enciende la iluminación de la fachada (17:30-18:30 en diciembre), o una tarde despejada; y para el mirador, entra 30-40 minutos antes del atardecer"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "At 555 m the tower does not fit a phone frame from the pavement at its foot — this one is shot straight up from below, where a wide lens just keeps the spire. Step back to the Seokchon Lake walk to fit the whole tower and its reflection. Grey daylight flattens the glass; late afternoon pulls colour out of it. If you are going up, the Seoul Sky ticket office and entrance are on B1 and the Sky Shuttle reaches the deck in about a minute: Sun-Thu 10:30-22:00, Fri, Sat and eves of holidays 10:30-23:00, with tickets and entry closing an hour before; adult ₩33,000 and child ₩29,000. The glass floor is on 118F, the open-air terrace on 120F.",
+     "ja": "555mのタワーは真下の歩道からではスマホの画角に収まりません。この写真は真下から見上げて、広角で辛うじて頂部まで入れたものです。塔全体と水面の映り込みを狙うなら石村（ソクチョン）湖の遊歩道まで下がってください。曇りの昼はガラスが灰色に沈み、午後遅くに色が乗ります。上る場合は、ソウルスカイのチケット売り場と入口は地下1階、スカイシャトルで約1分で展望階へ。日〜木10:30〜22:00、金・土・祝前日10:30〜23:00、販売と入場は閉館1時間前まで、大人₩33,000・子ども₩29,000。ガラス床は118階、屋外テラスは120階です。",
+     "tw": "555公尺高的塔，站在塔下人行道用手機拍不進整個畫面——這張是在正下方往上拍，用廣角勉強收到塔尖。想拍到整座塔與水面倒影，要退到石村湖環湖步道。陰天的日光會讓玻璃變成一片灰，午後晚些才有顏色。若要上樓，首爾天空的售票處與入口在地下1樓，Sky Shuttle約1分鐘到觀景層：週日至週四10:30~22:00、週五、週六與假日前一天10:30~23:00，售票與入場在閉館前1小時截止，成人₩33,000、兒童₩29,000。玻璃地板在118樓，戶外露台在120樓。",
+     "cn": "555米高的塔，站在塔下人行道用手机拍不进整个画面——这张是在正下方往上拍，用广角勉强收到塔尖。想拍到整座塔与水面倒影，要退到石村湖环湖步道。阴天的日光会让玻璃变成一片灰，午后晚些才有颜色。若要上楼，首尔天空的售票处与入口在地下一层，Sky Shuttle约1分钟到观景层：周日至周四10:30~22:00、周五、周六与节假日前一天10:30~23:00，售票与入场在闭馆前1小时截止，成人₩33,000、儿童₩29,000。玻璃地板在118楼，户外露台在120楼。",
+     "es": "Con 555 m, la torre no cabe en el encuadre de un móvil desde la acera de su pie: esta foto está tomada desde abajo, donde un gran angular apenas alcanza la corona. Para tener la torre entera con su reflejo hay que retroceder hasta el paseo del lago Seokchon. La luz gris aplana el cristal; a media tarde aparece el color. Si vas a subir, la taquilla y la entrada de Seoul Sky están en la planta B1 y el Sky Shuttle llega al mirador en un minuto: dom-jue 10:30-22:00, vie, sáb y vísperas de festivo 10:30-23:00, con venta y entrada hasta una hora antes; adulto ₩33,000 y niño ₩29,000. El suelo de cristal está en la planta 118 y la terraza exterior en la 120."
+    }
+   }
   },
   {
    "no": 80,
@@ -4737,7 +4821,35 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 江南区 永东大路 513",
-   "addrZh": "首爾 江南區 永東大路 513"
+   "addrZh": "首爾 江南區 永東大路 513",
+   "photoUrl": "/img/ktb/spot-80-coex-aquarium.webp?v=1213e",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoSpot": {
+    "en": "Inside the underwater tunnel: the glass curves over the walkway with the tank's surface rippling through it, a shark and rays slide past the window on the left, the arch runs on to the tank room at the end, and a child on the pink-lit floor lifts a plush toy towards the glass.",
+    "ja": "水中トンネルの中から。ガラスが通路の上に弧を描き、その向こうで水面が揺れています。左の窓をサメとエイが横切り、アーチは突き当たりの水槽室へ続き、ピンクに照らされた床では子どもがぬいぐるみをガラスにかざしています。",
+    "tw": "站在水下隧道裡：玻璃在步道上方彎成拱形，水槽水面在玻璃後晃動，左側窗口有鯊魚與魟魚掠過，拱頂一路延伸到盡頭的水槽室，粉紅燈光的地板上，孩子把絨毛玩偶舉向玻璃。",
+    "cn": "站在水下隧道里：玻璃在步道上方弯成拱形，水槽水面在玻璃后晃动，左侧窗口有鲨鱼与鳐鱼掠过，拱顶一路延伸到尽头的水槽室，粉红灯光的地板上，孩子把毛绒玩偶举向玻璃。",
+    "es": "Dentro del túnel submarino: el cristal se curva sobre el pasillo con la superficie del tanque ondulando detrás, un tiburón y unas rayas cruzan la ventana de la izquierda, el arco sigue hasta la sala del gran tanque y, sobre el suelo iluminado en rosa, un niño alza un peluche hacia el cristal."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "평일 10:00 개장 직후 한 시간, 터널이 비는 때",
+     "en": "The first hour after the 10:00 opening on a weekday, while the tunnel is still empty",
+     "ja": "平日10:00開館直後の1時間、トンネルが空いている時間",
+     "tw": "平日10:00開館後的第一個小時，隧道還空著的時候",
+     "cn": "平日10:00开馆后的第一个小时，隧道还空着的时候",
+     "es": "La primera hora tras la apertura de las 10:00 entre semana, cuando el túnel aún está vacío"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Shoot from inside the tunnel with the phone close to the glass and tilted up, so the ripples fill the top of the frame and the walkway stays narrow at the bottom. The light is dim and blue: brace the phone on the rail and let the shutter stay open a moment instead of using flash, which bounces straight back off the glass. Weekday opening is quietest; from late morning school groups and families fill the walkway. The route is one-way, so the empty tunnel is only on your way in.",
+     "ja": "トンネルの中から、スマホをガラスに近づけて上向きに。水面の揺れが画面上部を占め、下は通路が細く残ります。光は暗く青いので、手すりにスマホを当ててシャッターを少し長めに。フラッシュはガラスに跳ね返るので使いません。平日の開館直後が最も空いており、昼前から学校の団体や家族で通路が埋まります。順路は一方通行なので、空のトンネルは入り口側だけです。",
+     "tw": "在隧道裡拍，把手機貼近玻璃、鏡頭往上，讓水面的波紋佔滿畫面上半，下方只留下窄窄的步道。光線又暗又藍，把手機靠在欄杆上、讓快門多開一會兒，不要用閃光燈——會直接從玻璃彈回來。平日剛開館最空，近中午起學校團體與家庭會把步道填滿。路線是單向的，空隧道只有進場這一段。",
+     "cn": "在隧道里拍，把手机贴近玻璃、镜头上仰，让水面的波纹占满画面上半，下方只留窄窄的步道。光线又暗又蓝，把手机靠在栏杆上、让快门多开一会儿，不要开闪光灯——会直接从玻璃弹回来。平日刚开馆最空，近中午起学校团体和家庭会把步道填满。路线是单向的，空隧道只有进场这一段。",
+     "es": "Dispara desde dentro del túnel con el móvil pegado al cristal e inclinado hacia arriba, para que las ondas llenen la parte alta y el pasillo quede estrecho abajo. La luz es escasa y azul: apoya el móvil en la barandilla y deja el obturador abierto un momento en lugar de usar flash, que rebota en el cristal. A la apertura entre semana está vacío; desde media mañana los grupos escolares y las familias llenan el pasillo. La ruta es de un solo sentido, así que el túnel vacío solo lo ves al entrar."
+    }
+   }
   },
   {
    "no": 81,
@@ -4759,7 +4871,35 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 钟路区 三清路 30",
-   "addrZh": "首爾 鍾路區 三清路 30"
+   "addrZh": "首爾 鍾路區 三清路 30",
+   "photoUrl": "/img/ktb/spot-81-mmca-seoul.webp?v=1213e",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoSpot": {
+    "en": "From the snowy courtyard on the Samcheong-dong side: the museum's timber-clad block closes the right of the frame under its exhibition banner, bare trees and a red-brick wall stand over the snow, and two figures walk away along the lit path at the left.",
+    "ja": "三清洞側の雪の中庭から。右側は展示バナーを掲げた木張りの館が画面を締め、雪の上に冬の木々と赤レンガの壁、左の灯りをたどる道を二人が遠ざかっていきます。",
+    "tw": "從三清洞側的雪中庭園望去：右側是掛著展覽橫幅的木質外牆館舍，收住畫面，雪地上立著落盡葉子的樹與紅磚牆，左邊有兩個人沿著亮著燈的小路走遠。",
+    "cn": "从三清洞侧的雪中庭园望去：右侧是挂着展览横幅的木质外墙馆舍，收住画面，雪地上立着落尽叶子的树与红砖墙，左边有两个人沿着亮着灯的小路走远。",
+    "es": "Desde el patio nevado del lado de Samcheong-dong: el bloque de madera del museo cierra el lado derecho bajo su banderola de exposición, los árboles desnudos y un muro de ladrillo rojo se alzan sobre la nieve y dos figuras se alejan por el camino iluminado de la izquierda."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "눈 온 날 저녁, 파사드 조명과 길 조명이 켜진 뒤 (이 사진은 12월 20일 19:21)",
+     "en": "A snowy evening, once the facade and path lights are on (this frame: 20 December, 19:21)",
+     "ja": "雪の日の夕方、外壁と園路の照明が点いてから（この写真は12月20日19:21）",
+     "tw": "下雪的傍晚，外牆與步道燈亮起之後（這張是12月20日19:21）",
+     "cn": "下雪的傍晚，外墙与步道灯亮起之后（这张是12月20日19:21）",
+     "es": "Una tarde de nieve, cuando ya están encendidas las luces de la fachada y del camino (esta foto: 20 de diciembre, 19:21)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The courtyard sits between the museum's blocks, so the only light on a winter night is the facade and the path lamps and the snow throws it back; expose for the building and let the sky go dark violet, and brace the phone rather than push the brightness, or the snow turns grey. Snow is cleared from the paths early, so shoot the same evening it falls. The gate closes at 18:00 on most days and at 21:00 on Wednesdays and Saturdays, when the 18:00–21:00 window is free.",
+     "ja": "中庭は館のブロックに挟まれているため、冬の夜の明かりは外壁と園路の照明だけ、あとは雪が照り返す光です。露出は建物に合わせ、空は暗い紫に落とし、明るさを上げるよりスマホを固定しましょう。上げすぎると雪が灰色になります。園路の雪は早く片付けられるので、降ったその夜のうちに。閉門は通常18:00、水・土は21:00で、18:00〜21:00は無料です。",
+     "tw": "中庭夾在館舍之間，冬夜裡只有外牆與步道燈，加上雪的反射光。曝光以建築為準，讓天空暗成紫黑，與其拉亮不如把手機固定住，拉太亮雪會變灰。步道的雪清得快，下雪的當晚就來。閉館多為18:00，週三、週六到21:00，18:00~21:00免費。",
+     "cn": "中庭夹在馆舍之间，冬夜里只有外墙与步道灯，加上雪的反射光。曝光以建筑为准，让天空暗成紫黑，与其拉亮不如把手机固定住，拉太亮雪会变灰。步道的雪清得快，下雪的当晚就来。闭馆多为18:00，周三、周六到21:00，18:00~21:00免费。",
+     "es": "El patio queda entre los bloques del museo, así que de noche solo alumbran la fachada y las farolas del camino, y la nieve devuelve la luz: expón para el edificio y deja el cielo en violeta oscuro, y sujeta el móvil en vez de subir el brillo, o la nieve se vuelve gris. Las sendas se limpian pronto, así que ven la misma noche de la nevada. El recinto cierra a las 18:00 la mayoría de los días y a las 21:00 miércoles y sábados, cuando la franja de 18:00 a 21:00 es gratis."
+    }
+   }
   },
   {
    "no": 82,
