@@ -868,9 +868,12 @@
        "undefined of undefined": the hand-written sentence in nb.sub stays as it is. */
     if (!n || c.checked == null || c.total == null) return;
     var w = (c.weekly && c.weekly.count) || 0;
+    /* 'daily' is the morning pass without the weekly anchors: 106 + 3 = 109. Data
+       without it keeps the old meaning of 'checked'. */
+    var c1 = (c.daily != null ? c.daily : c.checked);
     n.textContent = (w > 0)
-      ? T('nb.cov', { c: c.checked, t: c.total, w: w })
-      : T('nb.covAll', { c: c.checked, t: c.total });
+      ? T('nb.cov', { c: c1, t: c.total, w: w })
+      : T('nb.covAll', { c: c1, t: c.total });
   }
 
   /* ---------- the closing-day filter (2026-12-07) ----------

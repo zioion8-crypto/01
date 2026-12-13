@@ -10,7 +10,7 @@
   "jaNames": "Japanese place names and area labels added 2026-12-01 for the Japanese tab of /hub/nearby/ (kanji for historic places, katakana for shop names).",
   "verifiedCoverage": {
    "checkedDate": "2026-12-13",
-   "checked": 108,
+   "checked": 109,
    "total": 109,
    "weekly": {
     "count": 3,
@@ -20,8 +20,9 @@
      29,
      63
     ],
-    "note": "Street-level anchors with no single operator: re-checked weekly, so their own date can stay behind the daily stamp."
-   }
+    "note": "Street-level anchors with no single operator, re-checked on a weekly pass: the daily morning pass covers the other 106, so 106 + 3 make the 109."
+   },
+   "daily": 106
   },
   "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack. A festival a place hosts uses kind 'event': the card says the festival is on and the reader gets the dates, not a closure warning (Seoul Light Gwanghwamun, spot 59, from 2026-12-11).",
   "freePreview": {
@@ -1675,11 +1676,11 @@
    "area": "Namsan Mountain",
    "grp": "Itaewon & Yongsan",
    "cat": "culture",
-   "en": "N Seoul Tower (Namsan Cable Car & Love Locks)",
-   "cn": "N首尔塔 & 南山缆车 爱情锁",
-   "zh": "N首爾塔 & 南山纜車 愛情鎖",
-   "ja": "Nソウルタワー＆南山ケーブルカー",
-   "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠",
+   "en": "N Seoul Tower (Namsan Cable Car & Love Locks until 2027)",
+   "cn": "N首尔塔 & 南山缆车 爱情锁（至2027年）",
+   "zh": "N首爾塔 & 南山纜車 愛情鎖（至2027年）",
+   "ja": "Nソウルタワー＆南山ケーブルカー（愛の鍵は2027年まで）",
+   "kr": "N서울타워 & 남산 케이블카 사랑의 자물쇠(2027년까지)",
    "addr": "105 Namsangongwon-gil, Yongsan District, Seoul",
    "lat": 37.551169,
    "lng": 126.988227,
@@ -1806,18 +1807,18 @@
     "es": "Terminada en 1975 como torre de radiodifusión en Namsan. El 31 de diciembre de 2026 acaba la gestión de CJ Foodville y desde 2027 YTN la opera directamente, empezando por tres meses de reforma."
    },
    "kCulture": {
-    "en": "Where Do Min-jun and Cheon Song-yi locked their padlock in the drama My Love from the Star (2014). High Kick Through the Roof (2010) also used the Namsan cable car.",
-    "ja": "ドラマ「星から来たあなた」（2014）でト・ミンジュンとチョン・ソンイが鍵をかけた場所。「屋根部屋のハイキック」も南山ケーブルカーを舞台にした。",
-    "tw": "韓劇《來自星星的你》(2014) 都敏俊與千頌伊掛鎖的地方；《穿透屋頂的High Kick》也以南山纜車為場景。",
-    "cn": "韩剧《来自星星的你》(2014) 都敏俊与千颂伊挂锁的地方；《穿透屋顶的High Kick》也以南山缆车为场景。",
-    "es": "Donde Do Min-jun y Cheon Song-yi colgaron su candado en «My Love from the Star» (2014). «High Kick Through the Roof» también usó el teleférico de Namsan."
+    "en": "Where Do Min-jun and Cheon Song-yi locked their padlock in the drama My Love from the Star (2014). High Kick Through the Roof (2010) also used the Namsan cable car. The padlocked fence itself is removed in the 2027 renovation.",
+    "ja": "ドラマ「星から来たあなた」（2014）でト・ミンジュンとチョン・ソンイが鍵をかけた場所。「屋根部屋のハイキック」も南山ケーブルカーを舞台にした。鍵のフェンス自体は2027年の改修で撤去される。",
+    "tw": "韓劇《來自星星的你》(2014) 都敏俊與千頌伊掛鎖的地方；《穿透屋頂的High Kick》也以南山纜車為場景。掛鎖圍欄本身將在2027年整修時拆除。",
+    "cn": "韩剧《来自星星的你》(2014) 都敏俊与千颂伊挂锁的地方；《穿透屋顶的High Kick》也以南山缆车为场景。挂锁围栏本身将在2027年整修时拆除。",
+    "es": "Donde Do Min-jun y Cheon Song-yi colgaron su candado en «My Love from the Star» (2014). «High Kick Through the Roof» también usó el teleférico de Namsan. La propia valla de candados se retira en la reforma de 2027."
    },
    "photoSpot": {
-    "en": "From the roof-terrace lock fence toward the downtown skyline — shoot 20–30 minutes before sunset for both blue hour and lights.",
-    "ja": "ルーフテラスの鍵フェンス越しの都心の眺め。日没20~30分前に撮るとブルーアワーと点灯の両方が入る。",
-    "tw": "從頂樓露台鎖牆望向市中心天際線，日落前20~30分鐘拍，可同時拍到藍調與點燈。",
-    "cn": "从顶楼露台锁墙望向市中心天际线，日落前20~30分钟拍，可同时拍到蓝调与点灯。",
-    "es": "Desde la valla de candados de la terraza hacia el centro: dispara 20–30 minutos antes del atardecer para hora azul y luces."
+    "en": "From the roof-terrace lock fence toward the downtown skyline — shoot 20–30 minutes before sunset for both blue hour and lights. The fence comes down in the 2027 renovation; the terrace view stays.",
+    "ja": "ルーフテラスの鍵フェンス越しの都心の眺め。日没20~30分前に撮るとブルーアワーと点灯の両方が入る。フェンスは2027年の改修で撤去され、テラスの眺めは残る。",
+    "tw": "從頂樓露台鎖牆望向市中心天際線，日落前20~30分鐘拍，可同時拍到藍調與點燈。鎖牆將在2027年整修時拆除，露台景觀保留。",
+    "cn": "从顶楼露台锁墙望向市中心天际线，日落前20~30分钟拍，可同时拍到蓝调与点灯。锁墙将在2027年整修时拆除，露台景观保留。",
+    "es": "Desde la valla de candados de la terraza hacia el centro: dispara 20–30 minutos antes del atardecer para hora azul y luces. La valla se retira en la reforma de 2027; la vista de la terraza se queda."
    },
    "facilities": {
     "en": "Wheelchairs and strollers loaned at the information desk · nursing room · Seoul Tower Plaza restaurants and cafés (open during the renovation) · Starbucks on 4–5F opened 27 Nov 2026",
@@ -1909,6 +1910,18 @@
      "cn": "在顶楼露台锁墙边，日落前 20~30 分钟可同时拍到蓝调与点灯；21 点后降到 57~35%。观景台是玻璃幕墙室内，架三脚架前先询问；户外广场更好拍。",
      "es": "Desde la valla de candados de la terraza, dispara 20–30 minutos antes del atardecer para la hora azul y las luces, o tras las 21:00, cuando baja al 57–35%. La terraza es interior con cristaleras: pregunta antes de montar el trípode; la plaza exterior es más fácil."
     }
+   },
+   "notice": {
+    "kind": "closure",
+    "from": "2027-01-01",
+    "to": "2027-03-31",
+    "asOf": "2026-12-13",
+    "en": "The observatory closes for renovation from 1 January to 31 March 2027 (the tower’s own notice says January–March; the ticketing page gives these exact dates). The restaurants and cafés in the lower Seoul Tower Plaza stay open, the cable car is a separate operator and outside this notice, and the love-lock fence is removed in the same works and replaced with eco-friendly content. A December 2026 visit is unaffected.",
+    "ja": "展望台は2027年1月1日〜3月31日、改装のため休館します（タワー側の告知は1〜3月、チケット販売ページはこの正確な日程）。下層のソウルタワープラザのレストラン・カフェは営業を続け、ケーブルカーは別運営でこの告知の対象外です。同じ工事で愛の鍵フェンスは撤去され、環境に配慮した新しいコンテンツに替わります。2026年12月の訪問には影響ありません。",
+    "zh": "觀景台因整修於 2027 年 1 月 1 日至 3 月 31 日休館（塔方公告為 1–3 月，售票頁為此確定日期）。下方首爾塔廣場的餐廳與咖啡店照常營業，纜車為另一家營運、不在此公告範圍。同項工程會拆除愛情鎖圍欄，改以環保內容取代。2026 年 12 月前往不受影響。",
+    "cn": "观景台因整修于 2027 年 1 月 1 日至 3 月 31 日闭馆（塔方公告为 1–3 月，售票页为此确定日期）。下方首尔塔广场的餐厅与咖啡店照常营业，缆车为另一家运营、不在此公告范围。同一工程会拆除爱情锁围栏，改以环保内容取代。2026 年 12 月前往不受影响。",
+    "es": "El mirador cierra por reforma del 1 de enero al 31 de marzo de 2027 (el aviso de la torre dice enero–marzo; la página de venta da estas fechas exactas). Los restaurantes y cafés de la plaza inferior siguen abiertos, el teleférico es otro operador y queda fuera de este aviso, y en la misma obra se retira la valla de los candados y se sustituye por contenido sostenible. Una visita en diciembre de 2026 no se ve afectada.",
+    "kr": "전망대는 2027년 1월 1일~3월 31일 리뉴얼로 휴장합니다(타워 공지는 1~3월, 판매처는 이 정확한 일정). 하부 서울타워플라자 식당·카페는 정상 운영하고, 케이블카는 별도 운영으로 이 공지 대상이 아닙니다. 같은 공사에서 사랑의 자물쇠 펜스는 철거되어 친환경 콘텐츠로 대체됩니다. 2026년 12월 방문은 영향 없습니다."
    }
   },
   {
@@ -3235,7 +3248,35 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 广津区 江边北路 139",
-   "addrZh": "首爾 廣津區 江邊北路 139"
+   "addrZh": "首爾 廣津區 江邊北路 139",
+   "photoUrl": "/img/ktb/spot-50-ttukseom-hangang.webp",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "From the grass slope above the riverside cycling path: the giant dandelion seed-head sculptures stand as silhouettes against the sunset, with the river, a bridge and the city skyline on the far ridge below.",
+    "ja": "川辺の自転車道を見下ろす草の斜面から。夕日に巨大なタンポポの綿毛の彫刻がシルエットで立ち、下に川と橋、遠くの稜線に都心のスカイラインが広がります。",
+    "tw": "從自行車道旁的草坡往下拍：巨大蒲公英絨毛雕塑在夕陽前成剪影，下方是河、橋與遠方稜線上的城市天際線。",
+    "cn": "从自行车道旁的草坡往下拍：巨大蒲公英绒毛雕塑在夕阳前成剪影，下方是河、桥与远方山脊上的城市天际线。",
+    "es": "Desde la ladera de hierba sobre el carril bici: las esculturas gigantes de diente de león se recortan contra el atardecer, con el río, un puente y el skyline en la cresta del fondo."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "여름 일몰 20~30분 전(19:00~20:00 무렵)",
+     "en": "20–30 minutes before sunset (around 19:00–20:00 in summer)",
+     "ja": "日没20~30分前（夏は19:00~20:00ごろ）",
+     "tw": "日落前20~30分鐘（夏季約19:00–20:00）",
+     "cn": "日落前20~30分钟（夏季约19:00–20:00）",
+     "es": "20–30 minutos antes del atardecer (hacia las 19:00–20:00 en verano)"
+    },
+    "tripod": "ok",
+    "note": {
+     "en": "Shoot 20–30 minutes before sunset and the pink sky sits behind the sculpture silhouettes. Stay on the grass above the path — the lane below is a bicycle route. A phone camera is enough; a small tripod is fine on the slope if it blocks no one.",
+     "ja": "日没20~30分前に撮ると、ピンクの空を背に彫刻のシルエットが立つ。下の道は自転車道なので草地から撮影を。スマートフォンで十分、人を妨げなければ小型三脚も可。",
+     "tw": "日落前20~30分鐘拍，粉紅天空正好在雕塑剪影後方。下方是自行車道，請在草坡上拍。手機就夠，不擋人的話小腳架也行。",
+     "cn": "日落前20~30分钟拍，粉红天空正好在雕塑剪影后方。下方是自行车道，请在草坡上拍。手机就够，不挡人的话小脚架也行。",
+     "es": "Dispara 20–30 minutos antes del atardecer y el cielo rosado queda tras las siluetas de las esculturas. Quédate en la hierba: el camino de abajo es carril bici. Basta el móvil; un trípode pequeño vale si no estorba."
+    }
+   }
   },
   {
    "no": 51,
@@ -3257,7 +3298,19 @@
    "night": true,
    "rain": true,
    "addrCn": "首尔 城东区 练兵场街 28-12",
-   "addrZh": "首爾 城東區 練兵場街 28-12"
+   "addrZh": "首爾 城東區 練兵場街 28-12",
+   "notice": {
+    "kind": "closure",
+    "from": "2026-12-17",
+    "to": "2026-12-17",
+    "asOf": "2026-12-13",
+    "en": "Closed all floors on Thursday 17 December for a private full-building rental (the day after the Burberry Festive takeover ends). The map listing also shows Thursday as the closing day from mid-December, so confirm before a Thursday visit; on the other days the taproom runs 12:00–24:00.",
+    "ja": "12月17日（木）は全フロア貸切のため臨時休業（バーバリーのフェスティブ・テイクオーバー終了の翌日）。地図の表示も12月中旬から木曜が休みになっており、木曜に行く前に確認を。それ以外の日は12:00〜24:00。",
+    "zh": "12 月 17 日（週四）全層包場，臨時休店（Burberry 節慶接管結束的隔天）。地圖標示自 12 月中起也把週四列為公休，週四前往前請先確認；其他日子 12:00–24:00。",
+    "cn": "12 月 17 日（周四）全层包场，临时歇业（Burberry 节庆接管结束的次日）。地图标注自 12 月中起也把周四列为休息日，周四前往前请先确认；其他日子 12:00–24:00。",
+    "es": "Cierra todas las plantas el jueves 17 de diciembre por un alquiler privado del edificio completo (el día después de que acabe el takeover festivo de Burberry). La ficha del mapa también marca el jueves como día de cierre desde mediados de diciembre: confirma antes de ir un jueves; el resto de días abre 12:00–24:00.",
+    "kr": "12월 17일(목)은 전 층 단체대관으로 임시 휴점합니다(버버리 페스티브 테이크오버 종료 다음 날). 지도 표기도 12월 중순부터 목요일을 휴무로 적고 있어 목요일 방문 전 확인이 필요합니다. 그 외 요일은 12:00~24:00."
+   }
   },
   {
    "no": 52,
@@ -3541,7 +3594,7 @@
    "lng": 126.969326,
    "naver": "https://map.naver.com/p/search/%EB%8C%80%EC%98%A4%EC%84%9C%EC%A0%90",
    "google": "https://www.google.com/maps/search/?api=1&query=37.579734,126.969326",
-   "verified": "2026-12-12",
+   "verified": "2026-12-13",
    "night": false,
    "rain": true,
    "addrCn": "首尔 钟路区 紫霞门路7街 55",
@@ -3611,19 +3664,7 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 龙山区 西冰库路 137",
-   "addrZh": "首爾 龍山區 西冰庫路 137",
-   "notice": {
-    "kind": "closure",
-    "from": "2026-12-07",
-    "to": "2026-12-07",
-    "asOf": "2026-12-06",
-    "en": "Closed Monday 7 Dec for the quarterly first-Monday closure of the galleries (March, June, September, December). The outdoor gardens stay open; normal hours resume Tuesday 8 Dec, 09:30-17:30.",
-    "ja": "12月7日（月）は四半期ごとの第1月曜休館（3・6・9・12月）で展示室が休みです。屋外庭園は開放、8日（火）から通常どおり9:30〜17:30。",
-    "zh": "12 月 7 日（週一）為每季第一個週一的定期休館（3、6、9、12 月），展廳不開放；戶外庭園照常開放。12 月 8 日（週二）起恢復 09:30–17:30。",
-    "cn": "12 月 7 日（周一）为每季第一个周一的定期闭馆（3、6、9、12 月），展厅不开放；户外庭园照常开放。12 月 8 日（周二）起恢复 09:30–17:30。",
-    "es": "Cerrado el lunes 7 de diciembre por el cierre trimestral del primer lunes (marzo, junio, septiembre y diciembre). Los jardines exteriores siguen abiertos; el horario normal vuelve el martes 8, 09:30-17:30.",
-    "kr": "12/7(월)은 분기 첫 월요일 정기휴실(3·6·9·12월)로 전시관 휴관. 야외정원은 개방, 12/8(화)부터 정상 09:30~17:30."
-   }
+   "addrZh": "首爾 龍山區 西冰庫路 137"
   },
   {
    "no": 67,
