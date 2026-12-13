@@ -45,6 +45,7 @@
 <link rel="stylesheet" href="/assets/ktb-spot-detail.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261213a">
+<link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261213a">
 <style>
   /* KTB-MARKET-PICKS — the mixed pick block at the top of /hub/nearby/ */
   .picks{border-color:#e6d9c6;background:linear-gradient(180deg,#fffdfa 0%,#fdf7ee 100%)}
@@ -110,9 +111,6 @@
   .cl-hint{color:var(--warn);font-weight:700}
 </style>
 
-<!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
-<meta name="google-adsense-account" content="ca-pub-1023156495402454">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1023156495402454" crossorigin="anonymous"></script>
 <!-- Travelpayouts Drive (affiliate link automation, account 613450) -->
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjEzNDUw.js?t=613450'; document.head.appendChild(script); })(); </script>
 <link rel="stylesheet" href="/assets/ktb-chat.css?v=20261213a">
@@ -468,7 +466,7 @@
 
   <footer class="bot">
     <p data-i18n="nb.f1"><b>How the list is built.</b> Every place comes from the 109 daily-checked pins of the Korea 1-Tap 72-hour pass: name, area, category, address, map links and the date it was last checked. Hours, prices and the local notes are not published on this page.</p>
-    <p data-i18n="nb.f2"><b>Privacy.</b> Visits are counted with Google Analytics 4 (aggregate only, no names). This page also loads Google AdSense, which serves the ads that keep the site free, and a Travelpayouts partner-link script (affiliate links and the click it records, with automatic link switching, banners, offers and previews all switched off) — <a href="/privacy.html">/privacy.html</a> §4–6 lists every script. Pressing “Find near me” asks the browser once; the coordinates are used in memory for straight-line distance and then dropped. Saved places and your last city/area/category are kept in this browser only, and the button above clears them. <a href="/privacy.html">Privacy policy</a>.</p>
+    <p data-i18n="nb.f2"><b>Privacy.</b> Visits are counted with Google Analytics 4 (aggregate only, no names). This page loads no advertising network, and a Travelpayouts partner-link script (affiliate links and the click it records, with automatic link switching, banners, offers and previews all switched off) — <a href="/privacy.html">/privacy.html</a> §4–6 lists every script. Pressing “Find near me” asks the browser once; the coordinates are used in memory for straight-line distance and then dropped. Saved places and your last city/area/category are kept in this browser only, and the button above clears them. <a href="/privacy.html">Privacy policy</a>.</p>
     <p data-i18n="nb.f3"><b>Distance</b> is a straight line (“as the crow flies”), not a walking route — a river or a hill can make it longer.</p>
     <p data-i18n="nb.f4">© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../free/">Free preview map</a> · <a href="../../tools/subway-cost-calc/">Transit calculator</a></p>
   </footer>
@@ -484,7 +482,7 @@
 <script src="/assets/ktb-pdf-track.js?v=20261213a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261213a" defer></script>
 
-<!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->
+<!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
 <style>
   footer.ktb-legal{max-width:760px;margin:34px auto 6px;padding:16px 20px 4px;border-top:1px solid rgba(128,128,128,.35);color:inherit;opacity:.92;font-size:.82rem;line-height:1.62;text-align:left;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans","Malgun Gothic",sans-serif;letter-spacing:0}
   footer.ktb-legal *{box-sizing:border-box}
@@ -495,10 +493,24 @@
   @media (max-width:420px){footer.ktb-legal{padding-left:16px;padding-right:16px;font-size:.79rem}footer.ktb-legal p{font-size:.79rem}}
 </style>
 
+<!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
+     Pure HTML + CSS: no script, no iframe, no third-party domain, so the
+     Simplified Chinese pages and the cn. mirror stay script-free. -->
+<a class="ktb-hb" data-ktb-placement="house-banner-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">
+  <span class="ktb-hb-top">
+    <span class="ktb-hb-txt">
+      <span class="ktb-hb-k">24-hour pass · $2.99</span>
+      <b class="ktb-hb-t">Every one of the 109 spots — Seoul, Busan, Jeju — open for 24 hours</b>
+      <span class="ktb-hb-s">Instant browser unlock · no account · tax included</span>
+    </span>
+    <span class="ktb-hb-go">Open all 109 →</span>
+  </span>
+</a>
+
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and 72-hour passes are sold through Creem.</p>
-  <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the optional 24-hour pass from $2.99 and through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261213a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261213d" defer></script>

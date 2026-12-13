@@ -324,12 +324,16 @@ const CN_PAGES = [
   /* 2026-12-04: AdSense dropped from /cn/, GA4 deferred past load, and every Chinese
      page now links the other Chinese pages, the free tools and the hub map.
      2026-12-08: every title cut to 70 bytes or less for the Bing site scan, so all
-     seven pages changed that day and carry that lastmod. */
-  { path: '/', lastmod: '2026-12-11', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/incheon-midnight-bus-2026/', lastmod: '2026-12-08', priority: '0.85' },
-  { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-08', priority: '0.85' },
-  { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-08', priority: '0.85' },
-  { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-08', priority: '0.85' },
+     seven pages changed that day and carry that lastmod.
+     2026-12-13: the AdSense script and meta tag left the whole site and a script-free
+     24h-pass banner (/assets/ktb-house-banner.css) went in above the footer, so the
+     five Simplified Chinese pages that carry it move to that date. Takes effect on
+     the next Worker deploy; the pages themselves are live already. */
+  { path: '/', lastmod: '2026-12-13', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/incheon-midnight-bus-2026/', lastmod: '2026-12-13', priority: '0.85' },
+  { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-13', priority: '0.85' },
+  { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-13', priority: '0.85' },
+  { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-13', priority: '0.85' },
   { path: '/hub/nearby/cn/', lastmod: '2026-12-11', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/arrival/', lastmod: '2026-12-08', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/checklist/', lastmod: '2026-12-12', priority: '0.8', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] }, /* 2098 lead magnet; needs Worker redeploy */

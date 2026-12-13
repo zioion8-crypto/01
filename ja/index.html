@@ -232,9 +232,7 @@ footer a{color:var(--brand)}
 <link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261213a">
-<!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
-<meta name="google-adsense-account" content="ca-pub-1023156495402454">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1023156495402454" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261213a">
 <style id="ktb-firstscreen-css">
 /* KTB first screen for the language editions (2026-12-01) — same order as the site
    root: hero, three free tools, two free files, four partner links, then folds.
@@ -1131,7 +1129,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
   <p><b>Korea Travel Bible</b> — 掲載地点は、中国語・日本語・英語の旅行書とコミュニティで実際に挙がっている場所を先に集め、韓国の公式・運営ページで営業時間・定休日・運賃を照合し、毎日更新しています。掲載にお金はかかりません。レビュー本文・評価・地図画像の転載はせず、数字とリンクのみを扱っています。</p>
   <p><b>最終確認 2026-11-30。</b>出典：AREX運賃・時刻ページ、ソウル市／ソウル交通公社の気候同行カード案内、韓国関税庁・VisitKoreaの還付案内、仁川空港リムジン運賃、WOWPASS・T-moneyの運営者ページ。料金・時間・制度は予告なく変わります。訂正はまずこのページで行います。購入当日の条件は各節の公式リンクで確認してください。</p>
   <p><b>旅行の助言ではなく、予約代行でもありません。</b>予約・手配・医療や法律の助言はしません。アフィリエイトリンクは明示し、本文はそれと独立に書いています。</p>
-  <p><b>プライバシー：</b>このページで外部ドメインから読み込むのは Google Analytics 4（googletagmanager.com の gtag.js／閲覧数を集計し、_ga・_ga_* を置くことがあります）と、広告を配信する Google AdSense（広告 Cookie は adssettings.google.com で解除できます）、提携リンク用の Travelpayouts のスクリプト（tp-em.com／自動のリンク書き換え・バナー・おすすめ・プレビューはすべて停止しているので、ページ上のリンクはそのまま）、宿泊日を調べる Trip.com の埋め込み枠です。氏名・アカウントはなく、いずれも特定の個人を名指し・特定しません。詳しくは<a href="/privacy.html">プライバシーポリシー</a>。</p>
+  <p><b>プライバシー：</b>このページで外部ドメインから読み込むのは Google Analytics 4（googletagmanager.com の gtag.js／閲覧数を集計し、_ga・_ga_* を置くことがあります）と、提携リンク用の Travelpayouts のスクリプト（tp-em.com／自動のリンク書き換え・バナー・おすすめ・プレビューはすべて停止しているので、ページ上のリンクはそのまま）、宿泊日を調べる Trip.com の埋め込み枠です。氏名・アカウントはなく、いずれも特定の個人を名指し・特定しません。詳しくは<a href="/privacy.html">プライバシーポリシー</a>。</p>
   <p><b>ブログ：</b>このページの主題を毎週まとめて書いています（数字には確認日つき）：<a href="https://seoultravelinsider-jp.blogspot.com/" target="_blank" rel="noopener">seoultravelinsider-jp.blogspot.com ↗</a></p>
   <p>エリア別リスト：<a href="/ja/near/">確認済みスポット一覧（49本・109か所）</a> · <a href="/hub/nearby/ja/">近くの109か所</a></p>
   <p>他の言語：<a href="/en/">English</a> · <a href="/es/">Español</a> · <a href="/tw/">繁體中文</a> · <a href="/cn/">簡体字中国語</a> · <a href="/llms.txt">llms.txt</a></p>
@@ -1199,7 +1197,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <script src="/assets/ktb-tabbar.js?v=20261213a" defer></script>
 <script src="/assets/ktb-install.js?v=20261213a" defer></script>
 
-<!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->
+<!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
 <style>
   footer.ktb-legal{max-width:760px;margin:34px auto 6px;padding:16px 20px 4px;border-top:1px solid rgba(128,128,128,.35);color:inherit;opacity:.92;font-size:.82rem;line-height:1.62;text-align:left;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans","Malgun Gothic",sans-serif;letter-spacing:0}
   footer.ktb-legal *{box-sizing:border-box}
@@ -1214,9 +1212,23 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261213b">
 
 <script src="/assets/ktb-leadmagnet.js?v=20261213b" defer></script>
+<!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
+     Pure HTML + CSS: no script, no iframe, no third-party domain, so the
+     Simplified Chinese pages and the cn. mirror stay script-free. -->
+<a class="ktb-hb" data-ktb-placement="house-banner-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">
+  <span class="ktb-hb-top">
+    <span class="ktb-hb-txt">
+      <span class="ktb-hb-k">24時間パス · $2.99</span>
+      <b class="ktb-hb-t">ソウル・釜山・済州の109か所を、24時間すべて開放</b>
+      <span class="ktb-hb-s">ブラウザですぐ開く・アカウント不要・税込</span>
+    </span>
+    <span class="ktb-hb-go">109か所を開く →</span>
+  </span>
+</a>
+
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">プライバシーポリシー</a> · <a href="/terms.html">利用規約</a> · <a href="/about.html">このサイトについて</a> · <a href="/contact.html">お問い合わせ</a></nav>
-  <p><b>広告と Cookie：</b>当サイトは無料で、Google AdSense の広告を掲載しています。Google と提携先は広告の配信・計測に Cookie を使用します。パーソナライズ広告は <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> または <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a> で無効にできます。詳しくは<a href="/privacy.html">プライバシーポリシー</a>。</p>
+  <p><b>広告スクリプトなし：</b>当サイトは広告ネットワークのスクリプトも広告 Cookie も読み込みません。無料で読めるのは、任意の24時間パス（$2.99〜）と、表示箇所に「sponsored」と記した提携リンクによるものです。詳しくは<a href="/privacy.html">プライバシーポリシー</a>。</p>
 </footer>
 <script src="/assets/ktb-chat.js?v=20261213d" defer></script>
 <script src="/assets/ktb-pass-api.js?v=20261213a" defer></script>

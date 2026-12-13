@@ -1,0 +1,111 @@
+/* KTB — the house banner that takes the place of the AdSense unit (2026-12-13).
+   AdSense was rejected on 2026-12-11 and the ad script is gone from every page;
+   this one <a> card sits where a unit used to sit, right above the legal footer.
+
+   Why it is written this way:
+   * pure HTML + CSS, no script, no iframe, no third-party domain — the Simplified
+     Chinese pages and the cn. mirror (Baidu, no third-party script) stay script-free;
+   * the whole card is one anchor to the live Creem 24-hour checkout
+     (prod_4DZZvoY3E5cIU5RdQCbFaV, $2.99, see assets/ktb-pass-config.js), so the
+     tap target is the card and there is no nested link;
+   * colours come from ktb-design-tokens with literal fallbacks, so a page that does
+     not load the token file still renders the same card;
+   * data-ktb-placement="house-banner-24h" is what GA4 records as the placement
+     (assets/ktb-track.js reads it on the click);
+   * max-width 760px matches footer.ktb-legal, so on a desktop it lines up with the
+     text column; under 520px it goes edge to edge with 16px gutters and the button
+     stretches to full width. */
+
+.ktb-hb {
+  display: block;
+  box-sizing: border-box;
+  max-width: 760px;
+  margin: 30px auto 8px;
+  padding: 15px 18px;
+  border: 1px solid var(--ktb-border, #ede4d6);
+  border-radius: var(--ktb-radius-card, 16px);
+  background: linear-gradient(135deg, #fff4ec 0%, #fffaf5 70%);
+  color: var(--ktb-text, #2b2320);
+  text-decoration: none;
+  text-align: left;
+  font-family: var(--ktb-font, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "PingFang SC", "PingFang TC", "Hiragino Sans", "Noto Sans KR", "Microsoft YaHei", sans-serif);
+  box-shadow: var(--ktb-shadow-card, 0 2px 12px rgba(32, 26, 23, 0.06));
+  -webkit-tap-highlight-color: transparent;
+}
+.ktb-hb,
+.ktb-hb * { box-sizing: border-box; }
+
+.ktb-hb-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.ktb-hb-txt {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.ktb-hb-k {
+  display: block;
+  margin: 0 0 3px;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ktb-action-ink, #b23a1f);
+}
+.ktb-hb-t {
+  display: block;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--ktb-text, #2b2320);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.ktb-hb-s {
+  display: block;
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0;
+  color: var(--ktb-text-sub, #756a62);
+}
+.ktb-hb-go {
+  flex: 0 0 auto;
+  display: inline-block;
+  padding: 11px 15px;
+  border-radius: var(--ktb-radius-pill, 999px);
+  background: var(--ktb-action, #f0643c);
+  color: var(--ktb-on-action, #ffffff);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: 0;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.ktb-hb:hover .ktb-hb-go { background: var(--ktb-action-pressed, #d94f2b); }
+.ktb-hb:focus-visible {
+  outline: 2px solid var(--ktb-action, #f0643c);
+  outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+  .ktb-hb {
+    margin: 22px 16px 6px;
+    padding: 13px 14px;
+  }
+  .ktb-hb-top { display: block; }
+  .ktb-hb-t { font-size: 15px; }
+  .ktb-hb-go {
+    display: block;
+    margin: 10px 0 0;
+    padding: 11px 12px;
+    font-size: 13px;
+    text-align: center;
+  }
+}

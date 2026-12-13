@@ -1,5 +1,5 @@
 # Korea Travel Bible — Korea travel money & transit hub (koreatravelbible.com)
-# Publisher is anonymous by design. No personal data and no accounts on any page; visits are counted in aggregate with Google Analytics 4, and ads are served by Google AdSense (see /privacy.html).
+# Publisher is anonymous by design. No personal data and no accounts on any page; visits are counted in aggregate with Google Analytics 4, and no advertising network runs on the site — the AdSense script left every page on 2026-12-13 (see /privacy.html §4).
 #
 # One URL, one page: ?lang=, ?course=, ?utm_… and ?discount_code= only change how a
 # page is shown. Every page carries <link rel="canonical"> to the same URL without

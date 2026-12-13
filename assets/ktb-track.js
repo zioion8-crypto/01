@@ -4,7 +4,8 @@
    Sends one event per click and gets out of the way: the click is read in the
    capture phase, nothing is cancelled, delayed or redirected.
 
-     starter_click    $2.99 24-hour pass   (prod_Mb7RZtXxGHncjGZPhhvjf)
+     starter_click    $2.99 24-hour pass   (prod_4DZZvoY3E5cIU5RdQCbFaV, live since
+                      2026-12-12; the retired prod_Mb7RZtXxGHncjGZPhhvjf still counts)
      free_pager_click the $0 one-page guide by email (prod_1ltGybaOzA2WB4Ci7QuL5y)
                       measured apart from the paid packs so the email list has its own number
      paid_pack_click  $4.99 72-hour pass, $6.99 guide+map, any other pack id
@@ -24,15 +25,24 @@
   if (window.__ktbTrack) return;
   window.__ktbTrack = true;
 
-  /* list price, and the price a discount link shows at checkout */
+  /* list price, and the price a discount link shows at checkout.
+     2026-12-13: the four live Creem tiers (assets/ktb-pass-config.js, live since
+     2026-12-12) join the map. Until now a click on one of them was dropped here —
+     the check below returns early on an unknown product — so the pass CTAs and the
+     new house banner measured nothing in GA4. */
   var P = {
     prod_Mb7RZtXxGHncjGZPhhvjf: { list: 1.99 },
     prod_ZWD2PZT3J2OKTTsO6ba7t: { list: 4.99, disc: 4.00 },
     prod_6Djyg7VKiPQwMbplXauout: { list: 12.99, disc: 10.40 },
     prod_7c1BYTueW3C6459n4Tb92v: { list: 14.99 },
-    prod_1ltGybaOzA2WB4Ci7QuL5y: { list: 0 }
+    prod_1ltGybaOzA2WB4Ci7QuL5y: { list: 0 },
+    prod_4DZZvoY3E5cIU5RdQCbFaV: { list: 2.99 },
+    prod_2oLSTfGdGMXq5vryOHTvOo: { list: 4.99 },
+    prod_2HXqrS7CNPesKZrEXefVbn: { list: 6.99 },
+    prod_5eun75wtZuDTFXnUTBqepg: { list: 19.99 }
   };
-  var STARTER = 'prod_Mb7RZtXxGHncjGZPhhvjf';
+  /* starter_click is the 24-hour product, old id and live id alike */
+  var STARTER = { prod_Mb7RZtXxGHncjGZPhhvjf: 1, prod_4DZZvoY3E5cIU5RdQCbFaV: 1 };
   var FREE_PAGER = 'prod_1ltGybaOzA2WB4Ci7QuL5y';
 
   function tool() {
@@ -84,7 +94,7 @@
     if (id !== FREE_PAGER) {
       try { localStorage.setItem('ktb_last_click', JSON.stringify(Object.assign({ ts: Date.now() }, d))); } catch (e) {}
     }
-    try { gtag('event', id === STARTER ? 'starter_click' : (id === FREE_PAGER ? 'free_pager_click' : 'paid_pack_click'), d); } catch (e) {}
+    try { gtag('event', STARTER[id] ? 'starter_click' : (id === FREE_PAGER ? 'free_pager_click' : 'paid_pack_click'), d); } catch (e) {}
   }, true);
 
   /* ktb_standalone_open — the page is running from the home screen, not from a tab.

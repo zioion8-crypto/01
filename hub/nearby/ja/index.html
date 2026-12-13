@@ -42,6 +42,7 @@
 <link rel="stylesheet" href="/assets/ktb-spot-detail.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261213a">
+<link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261213a">
 <style>
   /* KTB-MARKET-PICKS — the mixed pick block at the top of /hub/nearby/ */
   .picks{border-color:#e6d9c6;background:linear-gradient(180deg,#fffdfa 0%,#fdf7ee 100%)}
@@ -107,9 +108,6 @@
   .cl-hint{color:var(--warn);font-weight:700}
 </style>
 
-<!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
-<meta name="google-adsense-account" content="ca-pub-1023156495402454">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1023156495402454" crossorigin="anonymous"></script>
 <!-- Travelpayouts Drive (affiliate link automation, account 613450) -->
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjEzNDUw.js?t=613450'; document.head.appendChild(script); })(); </script>
 <link rel="stylesheet" href="/assets/ktb-chat.css?v=20261213a">
@@ -468,7 +466,7 @@
 
   <footer class="bot">
     <p data-i18n="nb.f1"><b>一覧の作り方。</b>すべての場所は Korea 1-Tap 72-hour pass の毎日確認している109ピンから来ています：名前・エリア・種類・住所・地図リンク・最終確認日。営業時間・価格・現地メモはこのページには載せていません。上部の 2 つのおすすめ枠は編集レイヤーで、オールシーズンのカードはこのリストから、冬のカードには 109 の外の場所も数件あり、それぞれ営業時間と参照元を添えています。</p>
-    <p data-i18n="nb.f2"><b>プライバシー。</b>訪問数は Google Analytics 4 で集計します（集計のみ、氏名なし）。このページはほかに、サイトを無料で保つ広告の Google AdSense と、提携リンク用の Travelpayouts スクリプト（自動のリンク書き換え・バナー・おすすめ・プレビューはいずれも停止）も読み込みます。スクリプトの一覧は<a href="/privacy.html">プライバシーポリシー</a>§4–6。「現在地から探す」はブラウザに一度だけ問い合わせ、座標は端末内の直線距離計算にだけ使い、その場で捨てます。保存した場所と最後の都市・エリア・種類だけがこのブラウザに残り、上のボタンで消せます。<a href="/privacy.html">プライバシーポリシー</a>。</p>
+    <p data-i18n="nb.f2"><b>プライバシー。</b>訪問数は Google Analytics 4 で集計します（集計のみ、氏名なし）。このページはほかに、提携リンク用の Travelpayouts スクリプト（自動のリンク書き換え・バナー・おすすめ・プレビューはいずれも停止）も読み込みます。スクリプトの一覧は<a href="/privacy.html">プライバシーポリシー</a>§4–6。「現在地から探す」はブラウザに一度だけ問い合わせ、座標は端末内の直線距離計算にだけ使い、その場で捨てます。保存した場所と最後の都市・エリア・種類だけがこのブラウザに残り、上のボタンで消せます。<a href="/privacy.html">プライバシーポリシー</a>。</p>
     <p data-i18n="nb.f3"><b>距離</b>は直線距離で、徒歩ルートではありません。川や坂があると実際はもっと遠くなります。</p>
     <p>© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="/free/">無料プレビューマップ</a> · <a href="/tools/subway-cost-calc/">交通費計算機</a></p>
   </footer>
@@ -484,7 +482,7 @@
 <script src="/assets/ktb-pdf-track.js?v=20261213a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261213a" defer></script>
 
-<!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->
+<!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
 <style>
   footer.ktb-legal{max-width:760px;margin:34px auto 6px;padding:16px 20px 4px;border-top:1px solid rgba(128,128,128,.35);color:inherit;opacity:.92;font-size:.82rem;line-height:1.62;text-align:left;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans","Malgun Gothic",sans-serif;letter-spacing:0}
   footer.ktb-legal *{box-sizing:border-box}
@@ -495,10 +493,24 @@
   @media (max-width:420px){footer.ktb-legal{padding-left:16px;padding-right:16px;font-size:.79rem}footer.ktb-legal p{font-size:.79rem}}
 </style>
 
+<!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
+     Pure HTML + CSS: no script, no iframe, no third-party domain, so the
+     Simplified Chinese pages and the cn. mirror stay script-free. -->
+<a class="ktb-hb" data-ktb-placement="house-banner-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">
+  <span class="ktb-hb-top">
+    <span class="ktb-hb-txt">
+      <span class="ktb-hb-k">24時間パス · $2.99</span>
+      <b class="ktb-hb-t">ソウル・釜山・済州の109か所を、24時間すべて開放</b>
+      <span class="ktb-hb-s">ブラウザですぐ開く・アカウント不要・税込</span>
+    </span>
+    <span class="ktb-hb-go">109か所を開く →</span>
+  </span>
+</a>
+
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and 72-hour passes are sold through Creem.</p>
-  <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the optional 24-hour pass from $2.99 and through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261213a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261213d" defer></script>

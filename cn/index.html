@@ -250,10 +250,12 @@ footer a{color:#4d6b64}
 <link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261213a">
-<!-- KTB-ADSENSE — deliberately absent on /cn/ (2026-12-04). The Chinese edition is
-     built for mainland China and Baidu: pagead2.googlesyndication.com and the ad stack
-     behind it are blocked there, these pages carry no ad units, and AdSense stays on
-     /en/ and the other editions. Do not re-add it here. -->
+<link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261213a">
+<!-- KTB-ADSENSE — absent everywhere since 2026-12-13. AdSense was rejected on
+     2026-12-11; the ad script, the meta tag and the unit were removed from every
+     page and a self-hosted 24h-pass banner (/assets/ktb-house-banner.css) took the
+     slot. These Chinese pages were already script-free for mainland China and
+     Baidu, and stay that way. /ads.txt is kept only for a future application. -->
 <style id="ktb-firstscreen-css">
 /* KTB first screen for the language editions (2026-12-01) — same order as the site
    root: hero, three free tools, two free files, four partner links, then folds.
@@ -886,7 +888,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <script src="/assets/ktb-tabbar.js?v=20261213a" defer></script>
 <script src="/assets/ktb-install.js?v=20261213a" defer></script>
 
-<!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->
+<!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
 <style>
   footer.ktb-legal{max-width:760px;margin:34px auto 6px;padding:16px 20px 4px;border-top:1px solid rgba(128,128,128,.35);color:inherit;opacity:.92;font-size:.82rem;line-height:1.62;text-align:left;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans","Malgun Gothic",sans-serif;letter-spacing:0}
   footer.ktb-legal *{box-sizing:border-box}
@@ -901,6 +903,20 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261213b">
 
 <script src="/assets/ktb-leadmagnet.js?v=20261213b" defer></script>
+<!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
+     Pure HTML + CSS: no script, no iframe, no third-party domain, so the
+     Simplified Chinese pages and the cn. mirror stay script-free. -->
+<a class="ktb-hb" data-ktb-placement="house-banner-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">
+  <span class="ktb-hb-top">
+    <span class="ktb-hb-txt">
+      <span class="ktb-hb-k">24 小时通行证 · $2.99</span>
+      <b class="ktb-hb-t">首尔、釜山、济州 109 处，24 小时全开</b>
+      <span class="ktb-hb-s">浏览器即时开通・无需注册・含税</span>
+    </span>
+    <span class="ktb-hb-go">打开 109 处 →</span>
+  </span>
+</a>
+
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">隐私政策</a> · <a href="/terms.html">服务条款</a> · <a href="/about.html">关于本站</a> · <a href="/contact.html">联系我们</a></nav>
   <p><b>广告与 Cookie：</b>本页免费，<b>不显示广告、不设广告位，也不写广告 Cookie</b>；排版、图片与脚本全部来自本站，不加载外部字体、地图接口或广告代码。访问统计（Google Analytics）只在本页加载完成后才请求，不参与、也不拖慢页面显示。外链平台（预订、博客）由各自网站另行处理。详见<a href="/privacy.html">隐私政策</a>。</p>

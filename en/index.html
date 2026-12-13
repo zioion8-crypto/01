@@ -226,9 +226,7 @@ footer a{color:var(--brand)}
 <link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261213a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261213a">
-<!-- KTB-ADSENSE · Google AdSense publisher ca-pub-1023156495402454 (ads.txt at /ads.txt) -->
-<meta name="google-adsense-account" content="ca-pub-1023156495402454">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1023156495402454" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261213a">
 <style id="ktb-norefund-css">
 /* KTB (2026-12-01) — one visible line above every paid-file button: a digital download
    is not refundable once it is downloaded. Same wording as the fine print, in the
@@ -692,7 +690,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
     <li><b>iPhone (Safari):</b> Share <b>⤴</b> → <b>Add to Home Screen</b></li>
     <li><b>Android (Chrome):</b> <b>⋮</b> → <b>Add to Home screen</b></li>
   </ul>
-  <p class="n">No app store, no account, no sign-up. One tap from the home-screen icon — the page is one self-contained HTML file (apart from the Google analytics and AdSense tags, the partner-link script and the Trip.com dates box further down, nothing comes from another domain), so it also opens with no signal once your browser has saved it.</p>
+  <p class="n">No app store, no account, no sign-up. One tap from the home-screen icon — the page is one self-contained HTML file (apart from the Google Analytics tag, the partner-link script and the Trip.com dates box further down, nothing comes from another domain), so it also opens with no signal once your browser has saved it.</p>
 </div>
 
 <div class="ok"><b>Cross-Checked: Travel Guides + Korean Locals</b><br>
@@ -1042,7 +1040,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   <p><b>Korea Travel Bible</b> — places are chosen by first collecting what travel books and communities in each region (Chinese, Japanese, English, Spanish) actually recommend, then checking each one against the operator's official page and re-checking daily. No place pays to be listed. No reviews, ratings or map imagery are reproduced here; only figures and links.</p>
   <p><b>Last verified 2026-11-30</b>, except the transit-card rules and the Apple Wallet top-up line, which were re-read on the operators' own pages on <b>2026-12-12</b>. Sources: AREX fare and timetable pages, Seoul Metro / Seoul city Climate Card pages, Korea Customs and VisitKorea refund guidance, Incheon Airport bus fares, WOWPASS and T-money operator pages. Prices, hours and policies change without notice; corrections are made on this page first. This is a static snapshot — for a purchase today, check the operator page linked in each section.</p>
   <p><b>Not travel advice, and not a booking service.</b> No reservations, no agency, no medical or legal advice. Affiliate links are marked; editorial content is independent of them.</p>
-  <p><b>Privacy:</b> the scripts from other domains on this page are Google Analytics 4 (gtag.js from googletagmanager.com), which counts visits in aggregate and may set its own cookies (_ga, _ga_*), Google AdSense, which serves the advertising and may set advertising cookies (turn personalised ads off at adssettings.google.com), the Travelpayouts partner-link script (tp-em.com), whose automatic link switching, banners, targeted offers and smart previews are all switched off, and the Trip.com dates box. None of them asks for a name or an account, and none of them names or identifies any person. The page itself has no login and no account: an email address is taken only where you choose to give it — the optional free-checklist form and the Creem checkout when buying a pass — used for that delivery only and deleted on request at support@koreatravelbible.com. Details: <a href="/privacy.html">privacy policy</a>.</p>
+  <p><b>Privacy:</b> the scripts from other domains on this page are Google Analytics 4 (gtag.js from googletagmanager.com), which counts visits in aggregate and may set its own cookies (_ga, _ga_*), and the Travelpayouts partner-link script (tp-em.com), whose automatic link switching, banners, targeted offers and smart previews are all switched off, and the Trip.com dates box. None of them asks for a name or an account, and none of them names or identifies any person. The page itself has no login and no account: an email address is taken only where you choose to give it — the optional free-checklist form and the Creem checkout when buying a pass — used for that delivery only and deleted on request at support@koreatravelbible.com. Details: <a href="/privacy.html">privacy policy</a>.</p>
   <p><b>Blog:</b> the same topics written out week by week, with the date each number was checked: <a href="https://seoultravelinsider.blogspot.com/" target="_blank" rel="noopener">seoultravelinsider.blogspot.com ↗</a></p>
   <p>Other languages: <a href="/es/" hreflang="es" lang="es">Español — guía de Corea 2026: K-ETA, tarifas del aeropuerto y mapas</a> · <a href="/ja/">日本語</a> · <a href="/tw/">繁體中文</a> · <a href="/cn/">Chinese (Simplified)</a> · <a href="/llms.txt">llms.txt</a></p>
   <!-- copyright-notice -->
@@ -1094,7 +1092,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <script src="/assets/ktb-tabbar.js?v=20261213a" defer></script>
 <script src="/assets/ktb-install.js?v=20261213a" defer></script>
 
-<!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->
+<!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
 <style>
   footer.ktb-legal{max-width:760px;margin:34px auto 6px;padding:16px 20px 4px;border-top:1px solid rgba(128,128,128,.35);color:inherit;opacity:.92;font-size:.82rem;line-height:1.62;text-align:left;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans","Malgun Gothic",sans-serif;letter-spacing:0}
   footer.ktb-legal *{box-sizing:border-box}
@@ -1109,9 +1107,23 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261213b">
 
 <script src="/assets/ktb-leadmagnet.js?v=20261213b" defer></script>
+<!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
+     Pure HTML + CSS: no script, no iframe, no third-party domain, so the
+     Simplified Chinese pages and the cn. mirror stay script-free. -->
+<a class="ktb-hb" data-ktb-placement="house-banner-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">
+  <span class="ktb-hb-top">
+    <span class="ktb-hb-txt">
+      <span class="ktb-hb-k">24-hour pass · $2.99</span>
+      <b class="ktb-hb-t">Every one of the 109 spots — Seoul, Busan, Jeju — open for 24 hours</b>
+      <span class="ktb-hb-s">Instant browser unlock · no account · tax included</span>
+    </span>
+    <span class="ktb-hb-go">Open all 109 →</span>
+  </span>
+</a>
+
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
-  <p><b>Ads and cookies:</b> this site is free and carries Google AdSense ads; Google and its partners use cookies to serve and measure them. You can turn personalised advertising off at <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the optional 24-hour pass from $2.99 and through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-chat.js?v=20261213d" defer></script>
 <script src="/assets/ktb-pass-api.js?v=20261213a" defer></script>
