@@ -213,7 +213,7 @@ TITLE_NC = {  # fallback without the city, for a long group name
 }
 DESC = {
     "en": {"area": "{n} places in {g}, {c}, each re-checked on {d}: name, address and a map link. Hours, prices and tips stay behind the paid pass.",
-           "areacat": "{n} {cat} in {g}, {c}, re-checked on {d}: name, address, map link. Hours, prices and tips stay behind the paid pass.",
+           "areacat": "{n} {cat} in {g}, {c}, checked {d}: name, address, map link; hours, prices and tips in the paid pass.",
            "rain": "{n} rainy-day places in {c}, re-checked on {d}: name, address and a map link. Hours and prices stay behind the paid pass.",
            "night": "{n} places open into the night in {c}, re-checked on {d}: name, address and a map link. Hours and prices stay behind the paid pass."},
     "ja": {"area": "{c}・{g}の{n}か所を{d}に運営者の公開情報と照合。名称・住所・地図リンクのみ。営業時間・料金・コツは有料パスに。",
