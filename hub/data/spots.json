@@ -3354,7 +3354,35 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 永登浦区 国际金融路6街 33 B1",
-   "addrZh": "首爾 永登浦區 國際金融路6街 33 B1"
+   "addrZh": "首爾 永登浦區 國際金融路6街 33 B1",
+   "photoUrl": "/img/ktb/spot-53-jinjujip.webp",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Overhead at the table: the chicken kalguksu with scallion and sliced chicken on the left, the cold kongguksu with a dumpling in it on the right, and the kimchi plate in front — the set as it arrives.",
+    "ja": "テーブルの真上から。左に鶏カルグクス（薬味ねぎと鶏肉）、右に餃子の入った冷たいコングクス、手前にキムチ皿 — 運ばれてきたままの一卓です。",
+    "tw": "從桌面上方拍：左邊是蔥花與雞肉的雞肉刀削麵，右邊是帶餃子的冷豆漿麵，前方是泡菜盤 ——端上桌時的樣子。",
+    "cn": "从桌面上方拍：左边是葱花与鸡肉的鸡肉刀削面，右边是带饺子的冷豆浆面，前方是泡菜盘 ——端上桌时的样子。",
+    "es": "Desde arriba, en la mesa: a la izquierda el kalguksu de pollo con cebolleta y pollo en lonchas, a la derecha el kongguksu frío con un dumpling dentro y delante el plato de kimchi: el conjunto tal como llega."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "음식이 나오자마자 위에서",
+     "en": "From above, the moment the bowls land on the table",
+     "ja": "料理が出た直後に上から",
+     "tw": "餐點一上桌就從上方拍",
+     "cn": "餐点一上桌就从上方拍",
+     "es": "Desde arriba, en cuanto llegan los cuencos"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Shoot the whole table from above before you stir the kongguksu: once the soy broth is mixed it loses the white surface that makes the frame readable. The room turns tables fast, so a tripod is in the way — a phone held high is enough.",
+     "ja": "コングクスを混ぜる前に全体を上から。混ぜると白い表面が消えて伝わりにくくなります。回転が速いので三脚は邪魔。スマホを高く掲げれば十分です。",
+     "tw": "在攪動豆漿麵之前，從上方拍整張桌；一攪就沒了白色表面，識別度會下降。店裡翻桌快，腳架會礙事，手機舉高就夠。",
+     "cn": "在搅动豆浆面之前，从上方拍整张桌；一搅就没了白色表面，识别度会下降。店里翻桌快，脚架会碍事，手机举高就够。",
+     "es": "Fotografía toda la mesa desde arriba antes de remover el kongguksu: al mezclarlo se pierde la superficie blanca que hace legible la foto. La sala mueve mesas rápido, así que un trípode estorba: basta con levantar el móvil."
+    }
+   }
   },
   {
    "no": 54,

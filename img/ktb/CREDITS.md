@@ -57,6 +57,7 @@ Photographs the owner sent on 2026-12-13 for the paid detail sheets. Each was re
 | spot-43-cheonggyecheon.webp | Seoul Lantern Festival on Cheonggyecheon — the lantern floats along the stream and the crowds on both banks; paid detail of entry no. 43 | not recorded (received 2026-12-13) | Original photograph (© Korea Travel Bible) | owner photo |
 | spot-46-seongsu-gamjatang.webp | Gamjatang pot with perilla leaves and enoki — Seongsu-dong; paid detail of entry no. 46 | 2020-10-18 (file name) | Original photograph (© Korea Travel Bible) | owner photo |
 | spot-48-seoul-forest.webp | The open lawn at Seoul Forest with the two Trimage towers over the tree line; paid detail of entry no. 48 | 2021-10-03 (file name) | Original photograph (© Korea Travel Bible) | owner photo |
+| spot-53-jinjujip.webp | Jinju-jip's table, Yeouido — chicken kalguksu with scallion and sliced chicken on the left, the cold kongguksu with a dumpling in it on the right, the kimchi plate in front; paid detail of entry no. 53 | not recorded (received 2026-12-13) | Original photograph (Korea Travel Bible) | owner photo |
 | spot-50-ttukseom-hangang.webp | The giant dandelion seed-head sculptures on the grass slope of Ttukseom Hangang Park at sunset, the river and a bridge below and the city skyline on the far ridge — from the riverside cycling path; paid detail of entry no. 50 | 2023-08-15 (file name) | Original photograph (Korea Travel Bible) | owner photo |
 
 ## Owner photos — guide and tool assets (received 2026-12-13)
