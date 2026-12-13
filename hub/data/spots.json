@@ -408,11 +408,11 @@
     "es": "Bib Gourmand de Michelin de 2017 al presente, uno de los pocos locales de Seúl con solo cuatro platos."
    },
    "photoSpot": {
-    "en": "The facade at 129 Toegye-ro, straight across from Exit 8 — go before 11:00 for a clean shot without the queue.",
-    "ja": "退渓路129の外観、8番出口の正面。行列のない写真は11時前が狙い目。",
-    "tw": "退溪路129號外觀，就在8號出口正前方。想拍到沒人排隊的畫面，11點前最適合。",
-    "cn": "退溪路129号外观，就在8号出口正前方。想拍到没人排队的画面，11点前最合适。",
-    "es": "La fachada de 129 Toegye-ro, frente a la salida 8; antes de las 11:00 se fotografía sin cola."
+    "en": "A bowl of kalguksu at Myeongdong Kyoja — clear broth, hand-cut noodles and dumpling skins, with a small dish of kimchi on the wooden table. The dish served here, not the storefront.",
+    "ja": "明洞餃子のカルグクス。澄んだスープに手打ち麺と餃子の皮、木のテーブルにはキムチの小皿。店内で出る料理の写真で、店構えの写真ではありません。",
+    "tw": "明洞餃子的刀削麵：清湯、手打麵條與餃子皮，木桌上一小碟泡菜。這是店裡實際端出的料理，不是店面外觀。",
+    "cn": "明洞饺子的刀削面：清汤、手打面条与饺子皮，木桌上一小碟泡菜。这是店里实际端出的料理，不是店面外观。",
+    "es": "Un cuenco de kalguksu en Myeongdong Kyoja: caldo claro, fideos cortados a mano y pieles de mandu, con un plato pequeño de kimchi sobre la mesa de madera. Es el plato que se sirve aquí, no la fachada."
    },
    "facilities": null,
    "lockers": null,
@@ -445,9 +445,9 @@
     "kr": "미쉐린 빕구르망 2017~현재 · 네이버 플레이스 리뷰 6.1만·평점 4.37",
     "es": null
    },
-   "photoUrl": null,
-   "photoLicense": null,
-   "photoCredit": null,
+   "photoUrl": "/img/ktb/spot-4-myeongdong-kyoja-16x10.webp?v=1213i",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoCredit": "\"Kalguksu 20230430 002.jpg\" by Mobius6, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Kalguksu_20230430_002.jpg. 16:10(640×400) 크롭 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY-SA 4.0)에 따라 이용할 수 있습니다.",
    "discrepancy": {
     "ko": "구글 지도는 '예약 불가'로 표기하지만 공식 안내는 평일 14:30 이후 30인 이상 단체만 예약을 받는다. 결제 브랜드는 미쉐린 가이드 기재(Visa·Mastercard·Amex·JCB·UnionPay·Diners) 기준.",
     "en": "Google Maps marks it as 'no reservations', but official guidance says reservations are taken only for groups of 30 or more after 14:30 on weekdays. Payment brands are based on the Michelin Guide listing (Visa, Mastercard, Amex, JCB, UnionPay, Diners).",
@@ -516,7 +516,11 @@
      "cn": "8 号出口对面的退溪路 129 外观，开店前或 15~16 点排队消退时最好拍。店内走道窄又忙，架三脚架前先问店员。",
      "es": "La fachada de 129 Toegye-ro frente a la salida 8 se fotografía mejor antes de abrir o entre las 15:00 y las 16:00, cuando baja la cola. Dentro los pasillos son estrechos: pregunta antes de montar el trípode."
     }
-   }
+   },
+   "photoNote": "Dish served here · not the storefront",
+   "photoKind": "photo",
+   "photoAuthor": "Mobius6",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Kalguksu_20230430_002.jpg"
   },
   {
    "no": 5,
@@ -865,11 +869,11 @@
     "es": "Emblema del K-beauty y puerta de exportación para marcas coreanas pequeñas, con atención en varios idiomas."
    },
    "photoSpot": {
-    "en": "The Myeongdong-gil facade and the 1F promotion zone — the two-floor shelf wall behind the escalator is the most photographed corner.",
-    "ja": "明洞キル53の外観と1階プロモーションゾーン。エスカレーター裏の2フロア分の棚が人気の撮影スポット。",
-    "tw": "明洞街53號外觀與一樓主題陳列區；手扶梯後方橫跨兩層的貨架牆最好拍。",
-    "cn": "明洞街53号外观与一楼主题陈列区；扶梯后方横跨两层的货架墙最好拍。",
-    "es": "La fachada de Myeongdong-gil 53 y la zona de promociones de la planta 1; la estantería de dos alturas tras la escalera es lo más fotografiado."
+    "en": "The OLIVE YOUNG sign glowing above the glass front of a Myeongdong Olive Young store at night. A representative storefront — the Myeongdong Town branch itself is not confirmed in the photo.",
+    "ja": "夜の明洞のオリーブヤング。ガラス張りの正面に OLIVE YOUNG の看板が光ります。代表的な店舗外観で、明洞タウン店そのものとは確認できていません。",
+    "tw": "夜晚明洞的 Olive Young，玻璃門面上方的 OLIVE YOUNG 招牌亮著。這是代表性的店面外觀，照片無法確認就是明洞城旗艦店。",
+    "cn": "夜晚明洞的 Olive Young，玻璃门面上方的 OLIVE YOUNG 招牌亮着。这是代表性的店面外观，照片无法确认就是明洞城旗舰店。",
+    "es": "El rótulo OLIVE YOUNG iluminado sobre el frente de cristal de una tienda Olive Young de Myeongdong, de noche. Escaparate representativo: la sucursal Myeongdong Town no está confirmada en la foto."
    },
    "facilities": {
     "en": "No restroom inside · free Wi-Fi and a rest area on 2F · carriers and umbrellas cannot be stored (bring them with you).",
@@ -920,9 +924,9 @@
     "kr": "CJ올리브영 공식 보도자료 — 국내 최초 외국인 특화 매장, 일평균 3,000명 방문",
     "es": null
    },
-   "photoUrl": null,
-   "photoLicense": null,
-   "photoCredit": null,
+   "photoUrl": "/img/ktb/spot-9-olive-young-storefront-16x10.webp?v=1213i",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoCredit": "\"OliveYoung store.png\" by Pkccccj, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:OliveYoung_store.png. 16:10(640×400) 크롭 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY-SA 4.0)에 따라 이용할 수 있습니다.",
    "discrepancy": {
     "ko": "공식 매장 페이지는 간편결제(위챗페이·알리페이 등)만 적고 카드 브랜드를 명시하지 않지만, 보도자료·현장 확인으로 해외 Visa·Mastercard와 해외카드 애플페이 사용이 확인됨.",
     "en": "The official store page lists only simple payments (WeChat Pay, Alipay, etc.) and does not specify card brands, but press releases and on-site checks confirm that foreign Visa and Mastercard and Apple Pay with foreign cards can be used.",
@@ -974,7 +978,11 @@
      "cn": "扶梯后方横跨两层的货架墙是必拍；开店后（10~11 点，29~45%）最好拍，18~20 点达 96~100%。22 点后走道较空，架三脚架前先问店员。",
      "es": "La estantería de dos alturas tras la escalera mecánica es la foto; hazla al abrir (10:00–11:00, 29–45% de afluencia), porque de 18:00 a 20:00 llega al 96–100%. Los pasillos se despejan tras las 22:00; para un trípode, pide permiso."
     }
-   }
+   },
+   "photoNote": "Representative storefront · branch not confirmed",
+   "photoKind": "photo",
+   "photoAuthor": "Pkccccj",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:OliveYoung_store.png"
   },
   {
    "no": 10,
@@ -1119,11 +1127,11 @@
     "es": "Sungnyemun (Tesoro Nacional n.º 1) está junto al mercado: la puerta antigua y el mercado comparten manzana. Dicen que lo que no está en Namdaemun no está en Seúl."
    },
    "photoSpot": {
-    "en": "The lane linking Sungnyemun to the market entrance — the stone gate and the market signs fit in one frame.",
-    "ja": "崇礼門から市場入口へ続く道。石造りの門と市場の看板が1枚に収まる。",
-    "tw": "從崇禮門通往市場入口的巷子，石造城門與市場招牌可同框。",
-    "cn": "从崇礼门通往市场入口的巷子，石造城门与市场招牌可同框。",
-    "es": "El callejón que une Sungnyemun con la entrada del mercado: la puerta de piedra y los letreros caben en una foto."
+    "en": "The covered alley of Namdaemun Market: striped awnings overhead, clothing and goods stalls on both sides, shoppers filling the lane.",
+    "ja": "南大門市場のアーケードの路地。縞模様の日よけが続き、両側に衣類や雑貨の店が並び、買い物客でにぎわっています。",
+    "tw": "南大門市場的遮棚走道：頭上是條紋遮陽棚，兩旁是服飾與雜貨攤位，走道上滿是採買的人。",
+    "cn": "南大门市场的棚下走道：头上是条纹遮阳棚，两旁是服饰与杂货摊位，走道上满是采买的人。",
+    "es": "El callejón cubierto del mercado de Namdaemun: toldos a rayas arriba, puestos de ropa y mercancías a ambos lados y compradores llenando el pasillo."
    },
    "facilities": {
     "en": "Public restrooms inside the market · no stroller rental · parking is in nearby public or partner car parks, not inside the market.",
@@ -1174,9 +1182,9 @@
     "kr": "서울시 공식 관광정보 등재 · 하루 외국인 방문객 약 1만 명",
     "es": null
    },
-   "photoUrl": null,
-   "photoLicense": null,
-   "photoCredit": null,
+   "photoUrl": "/img/ktb/spot-10-namdaemun-market-16x10.webp?v=1213i",
+   "photoLicense": "CC BY-SA 3.0",
+   "photoCredit": "\"Namdaemun Market Alley.jpg\" by Adbar, CC BY-SA 3.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Alley.jpg. 16:10(640×400) 크롭 및 WebP 변환, 원거리 통행인 얼굴 블러 처리. 이 2차적저작물은 동일 라이선스(CC BY-SA 3.0)에 따라 이용할 수 있습니다.",
    "discrepancy": {
     "ko": "구글 지도는 일요일 휴무·토요일 17시 이후 0%(마감)로 표기하고, 공식 안내는 본시장 06:00~23:00·매주 일요일 정기휴일 — 토요일 오후 단축 운영이 실제에 가깝다.",
     "en": "Google Maps marks it closed on Sundays and 0% (closed) after 17:00 on Saturdays, while official guidance says the main market is 06:00~23:00 with a regular closing day every Sunday — shorter Saturday afternoon hours are closer to reality.",
@@ -1228,7 +1236,11 @@
      "cn": "从崇礼门通往市场入口的巷子能把石城门与市场招牌拍进同一张。上午（9~10 点，26~45%）最顺，避开正午 87~100% 的人潮。棚下走道窄，三脚架会挡路，先问一声。",
      "es": "El callejón de Sungnyemun a la puerta del mercado encuadra la puerta de piedra y los letreros; dispara por la mañana (26–45% a las 09:00–10:00) antes del 87–100% del mediodía. En los pasillos cubiertos un trípode estorba: pide permiso."
     }
-   }
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoAuthor": "Adbar",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Alley.jpg"
   },
   {
    "no": 11,
@@ -1577,11 +1589,11 @@
     "es": "Elegido entre los 100 destinos de Corea (2019-2020). Bandas indie y grupos de baile actúan a diario: la puerta de la cultura callejera de Hongdae."
    },
    "photoSpot": {
-    "en": "The trick-art photo zone (Korean fashion from the 1980s to the 2010s) and the R2 busking zone — shoot from the steps behind the crowd for a clean stage shot.",
-    "ja": "トリックアート撮影ゾーン（1980~2010年代の韓国ファッション）とR2バスキングゾーン。観客の後ろの階段から撮ると舞台がきれいに入る。",
-    "tw": "錯視藝術拍照區（1980~2010年代韓國流行史）與R2表演區；從觀眾後方階梯取景，舞台畫面最乾淨。",
-    "cn": "错觉艺术拍照区（1980~2010年代韩国流行史）与R2表演区；从观众后方阶梯取景，舞台画面最干净。",
-    "es": "La zona de trampantojo (moda coreana de los 80 a los 2010) y la zona R2: dispara desde las escaleras detrás del público."
+    "en": "A Hongdae lane at night — neon signs (PINK'S, ROOFTOP) above a street stall stacked with phone cases and accessories, people passing in front.",
+    "ja": "夜の弘大の路地。PINK'S・ROOFTOP のネオン看板の下、スマホケースや雑貨を積んだ露店と行き交う人々。",
+    "tw": "夜晚的弘大街巷：PINK'S、ROOFTOP 霓虹招牌下是一攤堆滿手機殼與雜貨的攤位，行人從前經過。",
+    "cn": "夜晚的弘大街巷：PINK'S、ROOFTOP 霓虹招牌下是一摊堆满手机壳与杂货的摊位，行人从前经过。",
+    "es": "Un callejón de Hongdae de noche: neones (PINK'S, ROOFTOP) sobre un puesto con fundas de móvil y accesorios, y gente pasando por delante."
    },
    "facilities": {
     "en": "Mapo Tourist Information Centre (Hongik-ro 22) daily 10:00–19:00 · free Wi-Fi zone · public toilet next to the centre · locker room inside the centre",
@@ -1626,9 +1638,9 @@
     "kr": "서울시 공식 관광정보·한국관광 100선(2019~2020) 선정",
     "es": null
    },
-   "photoUrl": null,
-   "photoLicense": null,
-   "photoCredit": null,
+   "photoUrl": "/img/ktb/spot-15-hongdae-walking-street-16x10.webp?v=1213i",
+   "photoLicense": "CC0 1.0",
+   "photoCredit": "\"Hongdae, Seoul- Part II - Hongdae2237.jpg\" by lumoplank, CC0 1.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg. 16:10(640×400) 크롭 및 WebP 변환, 통행인 얼굴 블러 처리. CC0라 표시 의무는 없으나 출처를 남깁니다.",
    "discrepancy": {
     "ko": "구글 지도 '홍대 쇼핑거리'는 11:00~21:00으로 표기하나 이는 상점 영업시간이고, 거리 자체는 24시간 통행 가능.",
     "en": "Google Maps lists 'Hongdae Shopping Street' as 11:00~21:00, but that is shop hours; the street itself is passable 24 hours.",
@@ -1680,7 +1692,11 @@
      "cn": "表演区与霓虹主街在蓝调时刻（18~19 点）最好看；想拍空街就 11 点前来。这里是开放步行区，没有张贴禁止三脚架，但别把三脚架架在表演圈里。",
      "es": "La hora azul en la zona de busking y la calle principal de neones (18:00–19:00) es la foto de postal; para una calle vacía, ven antes de las 11:00. Es un paseo abierto sin prohibición publicada de trípode, pero mantenlo fuera del círculo de los músicos."
     }
-   }
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoAuthor": "lumoplank",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg"
   },
   {
    "no": 16,
@@ -1826,11 +1842,11 @@
     "es": "Donde Do Min-jun y Cheon Song-yi colgaron su candado en «My Love from the Star» (2014). «High Kick Through the Roof» también usó el teleférico de Namsan. La propia valla de candados se retira en la reforma de 2027."
    },
    "photoSpot": {
-    "en": "From the roof-terrace lock fence toward the downtown skyline — shoot 20–30 minutes before sunset for both blue hour and lights. The fence comes down in the 2027 renovation; the terrace view stays.",
-    "ja": "ルーフテラスの鍵フェンス越しの都心の眺め。日没20~30分前に撮るとブルーアワーと点灯の両方が入る。フェンスは2027年の改修で撤去され、テラスの眺めは残る。",
-    "tw": "從頂樓露台鎖牆望向市中心天際線，日落前20~30分鐘拍，可同時拍到藍調與點燈。鎖牆將在2027年整修時拆除，露台景觀保留。",
-    "cn": "从顶楼露台锁墙望向市中心天际线，日落前20~30分钟拍，可同时拍到蓝调与点灯。锁墙将在2027年整修时拆除，露台景观保留。",
-    "es": "Desde la valla de candados de la terraza hacia el centro: dispara 20–30 minutos antes del atardecer para hora azul y luces. La valla se retira en la reforma de 2027; la vista de la terraza se queda."
+    "en": "N Seoul Tower on the Namsan ridge under a clear blue sky, the older red-and-white mast beside it and autumn foliage on the slope in front.",
+    "ja": "青空の下、南山の尾根に立つNソウルタワー。隣に古い赤白の鉄塔、手前の斜面には秋の木々。",
+    "tw": "晴朗藍天下立在南山稜線的N首爾塔，旁邊是舊的紅白鐵塔，前方山坡是秋天樹林。",
+    "cn": "晴朗蓝天下立在南山山脊的N首尔塔，旁边是旧的红白铁塔，前方山坡是秋天树林。",
+    "es": "La N Seoul Tower en la cresta de Namsan bajo un cielo azul despejado, con la antigua torre roja y blanca al lado y el bosque otoñal en la ladera."
    },
    "facilities": {
     "en": "Wheelchairs and strollers loaned at the information desk · nursing room · Seoul Tower Plaza restaurants and cafés (open during the renovation) · Starbucks on 4–5F opened 27 Nov 2026",
@@ -1875,9 +1891,9 @@
     "kr": "한국관광공사·서울시 공식 관광정보 등재 · 2027년 1~3월 리뉴얼 휴장 보도(YTN)",
     "es": null
    },
-   "photoUrl": null,
-   "photoLicense": null,
-   "photoCredit": null,
+   "photoUrl": "/img/ktb/spot-16-n-seoul-tower-16x10.webp?v=1213i",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible editorial archive) — no third-party licence, no attribution required. 16:10(640×400) 크롭 및 WebP 변환, EXIF 제거, 버스·번호판 제외.",
    "discrepancy": null,
    "soloDining": null,
    "peakHours": {
@@ -1934,7 +1950,10 @@
     "cn": "观景台因整修于 2027 年 1 月 1 日至 3 月 31 日闭馆（塔方公告为 1–3 月，售票页为此确定日期）。下方首尔塔广场的餐厅与咖啡店照常营业，缆车为另一家运营、不在此公告范围。同一工程会拆除爱情锁围栏，改以环保内容取代。2026 年 12 月前往不受影响。",
     "es": "El mirador cierra por reforma del 1 de enero al 31 de marzo de 2027 (el aviso de la torre dice enero–marzo; la página de venta da estas fechas exactas). Los restaurantes y cafés de la plaza inferior siguen abiertos, el teleférico es otro operador y queda fuera de este aviso, y en la misma obra se retira la valla de los candados y se sustituye por contenido sostenible. Una visita en diciembre de 2026 no se ve afectada.",
     "kr": "전망대는 2027년 1월 1일~3월 31일 리뉴얼로 휴장합니다(타워 공지는 1~3월, 판매처는 이 정확한 일정). 하부 서울타워플라자 식당·카페는 정상 운영하고, 케이블카는 별도 운영으로 이 공지 대상이 아닙니다. 같은 공사에서 사랑의 자물쇠 펜스는 철거되어 친환경 콘텐츠로 대체됩니다. 2026년 12월 방문은 영향 없습니다."
-   }
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoAuthor": "Korea Travel Bible editorial archive"
   },
   {
    "no": 17,
@@ -4727,11 +4746,11 @@
     "es": "Las hileras de ginkgos y el paso a nivel reconstruido de Wawoo Bridge conservan la memoria del tren; hoy es fondo habitual de paseos fotográficos."
    },
    "photoSpot": {
-    "en": "The Yeonnam ginkgo line and the 860 m water channel, with the station-like rest shelters as a backdrop.",
-    "ja": "延南洞のイチョウ並木と860mの水路。駅舎風の休憩所が背景になる。",
-    "tw": "延南洞銀杏步道與860公尺水道，配上像小車站的休憩亭當背景。",
-    "cn": "延南洞银杏步道与860米水道，配上像小车站的休憩亭当背景。",
-    "es": "La hilera de ginkgos de Yeonnam y el canal de 860 m, con los refugios tipo estación de fondo."
+    "en": "The water channel along Gyeongui Line Forest Park in Yeonnam: reflections on the water, young trees and apartment towers behind, two walkers on the path.",
+    "ja": "延南洞の京義線森の道沿いの水路。水面に映る景色、若い木々と奥のマンション、散歩する二人。",
+    "tw": "延南洞京義線林蔭道旁的水道：水面倒影、新植的樹木與後方公寓大樓，步道上有兩人散步。",
+    "cn": "延南洞京义线林荫道旁的水道：水面倒影、新植的树木与后方公寓大楼，步道上有两人散步。",
+    "es": "El canal junto al Parque Forestal de la Línea Gyeongui, en Yeonnam: reflejos en el agua, árboles jóvenes y torres de viviendas detrás, dos personas paseando."
    },
    "facilities": {
     "en": "2 toilets (Yeomni-dong 24 h · office weekdays 09:00–18:00, both with accessible toilet and baby change) · nursing room in the community centre weekdays 10:00–17:00 · AED · no parking",
@@ -4770,9 +4789,9 @@
     "kr": "서울시 공원 공식 안내 · 서울둘레길 테마산책길 코스 등재",
     "es": null
    },
-   "photoUrl": null,
-   "photoLicense": null,
-   "photoCredit": null,
+   "photoUrl": "/img/ktb/spot-70-gyeongui-line-forest-park-16x10.webp?v=1213i",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoCredit": "\"Yeontral Park, Hongdae.png\" by Brit in Seoul, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Yeontral_Park,_Hongdae.png. 16:10(640×400) 크롭 및 WebP 변환, 원거리 보행자 얼굴 확인(식별 불가 크기). 이 2차적저작물은 동일 라이선스(CC BY-SA 4.0)에 따라 이용할 수 있습니다.",
    "discrepancy": null,
    "soloDining": null,
    "peakHours": {
@@ -4817,7 +4836,11 @@
      "cn": "银杏步道与 860 米水道从傍晚到 19 点高峰最漂亮；想拍空景就 6~8 点（12~31%）。户外空间没有张贴禁止三脚架，但请让出走道给自行车与推车。",
      "es": "La hilera de ginkgos y el canal de 860 m lucen desde media tarde hasta el pico de las 19:00; para un encuadre vacío, ven a las 06:00–08:00 (12–31%). Es terreno abierto sin norma publicada sobre trípodes: deja libre el paso de bicis y carritos."
     }
-   }
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoAuthor": "Brit in Seoul",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Yeontral_Park,_Hongdae.png"
   },
   {
    "no": 71,
@@ -5075,11 +5098,11 @@
     "es": "El referente del callejón galmaegi de Gongdeok, junto a Mapo, una calle de parrillas que los oficinistas de Seúl frecuentan desde hace décadas."
    },
    "photoSpot": {
-    "en": "The moment the egg mix puffs up around the grill — shoot right after the staff pours it, before it sets.",
-    "ja": "鉄板の縁で卵がふくらむ瞬間。店員が注いだ直後、固まる前に。",
-    "tw": "蛋液在烤盤邊緣膨起的瞬間；店員倒入後、凝固前按下快門。",
-    "cn": "蛋液在烤盘边缘膨起的瞬间；店员倒入后、凝固前按下快门。",
-    "es": "El momento en que el huevo hincha alrededor de la parrilla: dispara justo después de que lo viertan."
+    "en": "A plate of charcoal-grilled pork galbi with sesame seeds, banchan and lettuce around it. A representative dish photo — not this restaurant's own grill or table.",
+    "ja": "ゴマをふった炭火焼きの豚カルビと、周りのおかず・サンチュ。代表的な料理写真で、この店の鉄板やテーブルではありません。",
+    "tw": "撒上芝麻的炭烤豬排骨，旁邊擺著小菜與生菜。這是代表性料理照，不是這家店的烤盤或餐桌。",
+    "cn": "撒上芝麻的炭烤猪排骨，旁边摆着小菜与生菜。这是代表性料理照，不是这家店的烤盘或餐桌。",
+    "es": "Un plato de galbi de cerdo a la brasa con sésamo, banchan y lechuga alrededor. Foto representativa del plato, no de la parrilla ni de la mesa de este restaurante."
    },
    "facilities": {
     "en": "No parking · floor seating available · reservations and group bookings accepted · takeaway available",
@@ -5118,9 +5141,9 @@
     "kr": "네이버 플레이스 평점 4.46·방문자 리뷰 767건(2026-10-07 기준) · 공덕 갈매기골목 노포",
     "es": null
    },
-   "photoUrl": null,
-   "photoLicense": null,
-   "photoCredit": null,
+   "photoUrl": "/img/ktb/spot-74-mapo-galmaegi-16x10.webp?v=1213i",
+   "photoLicense": "CC BY 2.0",
+   "photoCredit": "\"Korean barbecue-Dwaeji galbi-01.jpg\" by egg (Hong, Yun Seon), CC BY 2.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Korean_barbecue-Dwaeji_galbi-01.jpg. 16:10(640×400) 크롭 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY 2.0)에 따라 이용할 수 있습니다.",
    "discrepancy": {
     "ko": "구글 지도는 평일 11:30–22:30·주말 11:30–22:00, 네이버 블로그·식신은 매일 11:30–22:00으로 표기 — 기존 hours(매일 11:30–22:00)를 유지하고 차이를 남긴다.",
     "en": "Google Maps lists weekdays 11:30–22:30 and weekends 11:30–22:00, while Naver blogs and Siksin list daily 11:30–22:00 — the existing hours (daily 11:30–22:00) are kept and the difference is noted.",
@@ -5189,7 +5212,11 @@
      "cn": "招牌画面是店员倒入蛋液后、在烤盘边缘膨起的瞬间。中午（6~17%）最好拍；晚上客满，三脚架会挡路，先问一声。",
      "es": "La foto típica es el huevo hinchándose en el borde de la parrilla justo después de que lo viertan, antes de cuajar. Dispara al mediodía, con el local al 6–17%; por la noche las mesas están llenas y un trípode estorba: pídelo antes."
     }
-   }
+   },
+   "photoNote": "Representative dish · not this restaurant",
+   "photoKind": "photo",
+   "photoAuthor": "egg (Hong, Yun Seon)",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_barbecue-Dwaeji_galbi-01.jpg"
   },
   {
    "no": 75,

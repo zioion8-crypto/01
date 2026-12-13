@@ -30,6 +30,20 @@ All images are Wikimedia Commons files, cropped to 2:1 and converted to WebP (qu
 | spot-70-gyeongui-line-forest-park.webp | Gyeongui Line Forest Park (Yeonnam) — Yeontral Park | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yeontral_Park,_Hongdae.png |
 | spot-74-mapo-galmaegi.webp | Charcoal pork galbi — representative dish, not a photo of the restaurant | egg (Hong, Yun Seon) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_barbecue-Dwaeji_galbi-01.jpg |
 
+## Nearby list — free 7 cards, 16:10 (2026-12-13)
+
+16:10 cards (640x400 WebP, quality 82) for the `/hub/nearby/` list and the detail sheet, cut from the same verified originals as the 4:5 home cards above (spot-16 from the in-house editorial-archive photograph). All EXIF/GPS stripped, under 100 KB. Faces in spot-10 and spot-15 — shoppers and passers-by on the street — are softened with a feathered blur so nobody is identifiable. The 4:5 home cards stay as they are: the home feed keeps its own crops, these are the list/detail version of the same photographs. Cards 9 and 74 are representative images (no confirmed photo of that exact branch/shop), and the five-language caption in `spots.json` says so.
+
+| file | place | author | license | source |
+|---|---|---|---|---|
+| spot-4-myeongdong-kyoja-16x10.webp | Myeongdong Kyoja — the kalguksu served there (dish, not the storefront) | Mobius6 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kalguksu_20230430_002.jpg |
+| spot-9-olive-young-storefront-16x10.webp | Olive Young storefront sign at night (branch not stated, not confirmed as Myeongdong Town) — representative storefront | Pkccccj | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:OliveYoung_store.png |
+| spot-10-namdaemun-market-16x10.webp | Namdaemun Market — the covered alley with its stalls and shoppers | Adbar | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Alley.jpg |
+| spot-15-hongdae-walking-street-16x10.webp | Hongdae street at night — neon signs (PINK'S, ROOFTOP) and a street stall | lumoplank | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg |
+| spot-16-n-seoul-tower-16x10.webp | N Seoul Tower on the Namsan ridge under a clear blue sky — in-house original photograph, no third-party licence | Original photograph (Korea Travel Bible editorial archive) | Original photograph (© Korea Travel Bible) | — |
+| spot-70-gyeongui-line-forest-park-16x10.webp | Gyeongui Line Forest Park (Yeonnam) — the water channel at Yeontral Park | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yeontral_Park,_Hongdae.png |
+| spot-74-mapo-galmaegi-16x10.webp | Charcoal pork galbi — representative dish, not a photo of the restaurant | egg (Hong, Yun Seon) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Korean_barbecue-Dwaeji_galbi-01.jpg |
+
 ## Editorial originals — archive set (2026-12-13)
 
 4:5 (720x900 WebP, quality 76) photographs shot for Korea Travel Bible's editorial archive. No third-party licence and no attribution obligation. EXIF/GPS stripped; pedestrians' faces (and one scooter number plate) are softened with a feathered blur so nobody is identifiable. These do not replace the free home cards: the home feed keeps its 7 photos, and this set is the archive reserved for the paid detail sheet and the area pages.
