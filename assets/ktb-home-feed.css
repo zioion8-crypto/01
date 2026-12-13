@@ -99,3 +99,22 @@
   body:not(.ktb-landing) .sub-note{font-size:10.6px;line-height:1.4;margin:4px 0 0}
   .ktb-feed{margin:8px 0 6px}
 }
+
+/* 2026-12-13 #107298 — "How we verify" is one folded 44px line under the spot grid,
+   not a 135px block between the situation chips and the first card. The two classes
+   are repeated in the selector so it wins against the page's own inline .ktb-verify
+   rule, which is written later in the document. The words stay in the DOM inside the
+   closed <details>, so crawlers still read them. */
+.ktb-verify.ktb-verify-fold{margin:16px 0 0;padding:0;border:1px solid #e6dccb;border-radius:12px;
+  background:#fffdf8;overflow:hidden}
+.ktb-verify.ktb-verify-fold > summary{display:flex;align-items:center;gap:8px;min-height:44px;
+  padding:10px 13px;cursor:pointer;list-style:none;font-size:13.5px;line-height:1.35;color:#473a30}
+.ktb-verify.ktb-verify-fold > summary::-webkit-details-marker{display:none}
+.ktb-verify.ktb-verify-fold > summary::after{content:"\25be";margin-left:auto;color:#8a7a63;font-size:12px}
+.ktb-verify.ktb-verify-fold[open] > summary::after{content:"\25b4"}
+.ktb-verify.ktb-verify-fold[open] > summary{border-bottom:1px solid #efe5d8}
+.ktb-verify.ktb-verify-fold .ktb-verify-in{padding:10px 13px 12px}
+@media (prefers-color-scheme:dark){
+  .ktb-verify.ktb-verify-fold{background:#221d18;border-color:#463a2c}
+  .ktb-verify.ktb-verify-fold > summary,.ktb-verify.ktb-verify-fold .ktb-verify-in{color:#d8cdc0}
+}

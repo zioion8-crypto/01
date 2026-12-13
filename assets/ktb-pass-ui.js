@@ -333,13 +333,18 @@
     var L = lang(), s = S[L] || S.en;
     el.classList.add('ktb-pass');
     if (!kmlAllowed(res)) { el.innerHTML = ''; return; }
-    el.classList.add('ktb-pass');
-    el.innerHTML = '<div class="ktb-pkml" lang="' + L + '">' +
-      '<p class="ktb-pkml-t">🗺️ ' + esc(s.kmlTitle || '') + '</p>' +
+    /* 2026-12-13 #107292: the full map-file card is 200px of the first screen on the
+       home and the nearby list, and the banner already carries a ⬇ .kml button. It is
+       folded to one line here; the /thanks/ page asks for it open with
+       <div data-ktb-pass-kml="open"> because taking the file home is that page's job. */
+    var open = el.getAttribute('data-ktb-pass-kml') === 'open';
+    el.innerHTML = '<details class="ktb-pkml" lang="' + L + '"' + (open ? ' open' : '') + '>' +
+      '<summary class="ktb-pkml-sum">🗺️ ' + esc(s.kmlTitle || '') + '</summary>' +
+      '<div class="ktb-pkml-in">' +
       '<p class="ktb-pkml-b">' + esc(s.kmlBody || '') + '</p>' +
       '<div class="ktb-pkml-act">' + kmlButton(s, 'ktb-pass-primary') + '</div>' +
       '<p class="ktb-pkml-n">' + esc(s.kmlNote || '') + '</p>' +
-      '<p class="ktb-pkml-status" role="status" aria-live="polite"></p></div>';
+      '<p class="ktb-pkml-status" role="status" aria-live="polite"></p></div></details>';
     var btn = el.querySelector('[data-act="kml"]');
     var status = el.querySelector('.ktb-pkml-status');
     btn.addEventListener('click', function () { downloadKml(btn, status); });
@@ -412,10 +417,24 @@
     var leftMs = res.remainingMs != null ? res.remainingMs
       : (endsMs !== null ? endsMs - Date.now() : 0);
     var left = fmtLeft(leftMs || 0, L);
+    /* 2026-12-13 #107292: /activate answers a lifetime pass with state 'active' and
+       endsAt null, so the timed line printed "Lifetime pass · 0h 0m left · ends" with
+       an Extend button. A lifetime pass never ends: one line, and the map file. */
+    var life = res.tier === 'lifetime' &&
+      (res.state === 'active' || res.state === 'lifetime' || res.state === 'expiring');
     var text = '', action = '';
     if (res.state === 'purchased') {
       text = '🟡 ' + fill(s.notStarted, { t: t });
       action = '<button type="button" data-act="start">' + esc(s.start) + '</button>';
+    } else if (life) {
+      text = s.lifetime;
+      var undo = api.toMs(res.revertAllowedUntil);
+      if (undo !== null && undo > Date.now()) {
+        action = '<button type="button" data-act="revert" aria-label="' + esc(s.revert) +
+          '">' + esc(s.revertShort || s.revert) + '</button>';
+      }
+      action += '<button type="button" class="ktb-pb-kml" data-act="kml" aria-label="' +
+        esc(s.kmlBtn || '') + '">⬇ .kml</button>';
     } else if (res.state === 'active') {
       text = '🟢 ' + fill(s.active, { t: t, end: end, left: left });
       var until = api.toMs(res.revertAllowedUntil);
@@ -448,6 +467,7 @@
       return '';
     }
     return '<div class="ktb-pass-banner' + (res.state === 'expiring' ? ' is-expiring' : '') +
+      (life ? ' is-life' : '') +
       '" lang="' + L + '" role="status"><span class="ktb-pb-text">' + esc(text) +
       '</span>' + action + '</div>';
   }
@@ -493,6 +513,65 @@
       track('pass_expire', res.tier, res.state);
     }
   }
+  /* ---------------- a running pass and the offer around it ----------------- */
+  /* 2026-12-13 #107298: with a pass running the page kept selling it — the picker
+     ("Get this pass"), the trial form, the 24-hour house banner and, on the home
+     feed, three "Pass-only place" placeholders. A running pass hides the offer
+     and opens those placeholders with real entries from GET /pass/spots. */
+  function passRunning(res) {
+    return !!res && res.ok && (res.state === 'active' || res.state === 'expiring' ||
+      res.state === 'lifetime');
+  }
+  var CAT_EMOJI = { food: '🍜', cafe: '☕', market: '🧺', culture: '🏛️', indoor: '🏠',
+                    beauty: '💄', kpop: '🎤', transit: '🚇' };
+  var NAME_KEY = { en: 'en', ja: 'ja', tw: 'zh', cn: 'cn', es: 'en' };
+  function feedDate(v) {
+    var s = String(v == null ? '' : v).trim();
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+    if (m) return Number(m[3]) + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul',
+      'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][Number(m[2]) - 1];
+    return s;
+  }
+  function unlockFeedCards(res) {
+    var cards = [].slice.call(document.querySelectorAll('.ktb-fcard--locked'));
+    if (!cards.length) return;
+    function drop(from) {
+      cards.slice(from || 0).forEach(function (c) { if (c.parentNode) c.parentNode.removeChild(c); });
+    }
+    api.spots().then(function (data) {
+      var list = Array.isArray(data) ? data
+        : (data && Array.isArray(data.spots) ? data.spots : []);
+      if (!list.length) { drop(0); return; }
+      var L = lang(), picked = list.slice(0, cards.length);
+      picked.forEach(function (p, i) {
+        var c = cards[i];
+        var name = p[NAME_KEY[L] || 'en'] || p.en || p.kr || p.name || '';
+        if (!name) return;
+        var area = p.area || '';
+        var d = feedDate(p.verified || p.checkedDate);
+        c.className = 'ktb-fcard ktb-fcard--unlocked';
+        c.innerHTML = '<div class="ktb-fcard-media" style="background:linear-gradient(150deg,#FFE3D3,#FFC9AE)">' +
+          '<span aria-hidden="true">' + (CAT_EMOJI[p.cat] || '📍') + '</span></div>' +
+          '<div class="ktb-fcard-body"><div class="ktb-fcard-name">' + esc(name) + '</div>' +
+          '<div class="ktb-fcard-status">✓' + (d ? ' ' + esc(d) : '') + '</div>' +
+          (area ? '<span class="ktb-fcard-tag">#' + esc(area) + '</span>' : '') + '</div>' +
+          '<a class="ktb-fcard-link" href="/hub/nearby/#spot-' + esc(p.no) + '" aria-label="' +
+          esc(name) + '"></a>';
+      });
+      drop(picked.length);
+    }).catch(function () { drop(0); });
+  }
+  function syncPaidUi(res) {
+    var on = passRunning(res);
+    document.querySelectorAll('[data-ktb-pass-picker]').forEach(function (el) {
+      el.hidden = on; /* a running pass is not for sale again */
+    });
+    if (on) {
+      document.querySelectorAll('[data-ktb-pass-trial]').forEach(function (el) { el.hidden = true; });
+      document.querySelectorAll('.ktb-hb').forEach(function (el) { el.hidden = true; });
+      unlockFeedCards(res);
+    }
+  }
   function refreshBanners() {
     var mounts = document.querySelectorAll('[data-ktb-pass-banner]');
     if (api.config().mode === 'off') return Promise.resolve(null);
@@ -504,6 +583,7 @@
       lastVerify = res;
       mounts.forEach(function (el) { renderBanner(el, res); });
       renderKmlMounts(res);
+      syncPaidUi(res);
       if (window.KTBPassSpots) window.KTBPassSpots.refresh(res);
       return res;
     });

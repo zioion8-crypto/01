@@ -114,3 +114,23 @@
 .ktb-ps-links{display:flex;gap:16px;margin:8px 0 0}
 .ktb-ps-links a{color:var(--ktb-action,#f0643c);font-size:14px;font-weight:700;min-height:44px;
   display:inline-flex;align-items:center}
+
+/* 2026-12-13 #107292/#107298 — a running pass is not sold again, and the 109-pin map
+   file is one folded line instead of a 200px card at the top of the home / nearby list.
+   The house banner carries `display:block` in ktb-house-banner.css, so [hidden] needs
+   the explicit guard here. */
+.ktb-hb[hidden]{display:none}
+.ktb-pkml{padding:0;border-radius:16px;overflow:hidden}
+.ktb-pkml > summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;
+  cursor:pointer;font-size:14.5px;font-weight:800;line-height:1.3;color:#1f1a17;list-style:none}
+.ktb-pkml > summary::-webkit-details-marker{display:none}
+.ktb-pkml > summary::after{content:"\25be";margin-left:auto;color:#8a7a63;font-size:12px}
+.ktb-pkml[open] > summary::after{content:"\25b4"}
+.ktb-pkml[open] > summary{border-bottom:1px solid #efe5d8}
+.ktb-pkml .ktb-pkml-in{padding:12px 14px 14px}
+.ktb-pkml .ktb-pkml-in .ktb-pkml-b:first-child{margin-top:0}
+/* 2026-12-13 #107292 — the lifetime line is short, so it and its ⬇ .kml button share one
+   44px line even on a phone (the timed banner still wraps under 520px). */
+.ktb-pass-banner.is-life{flex-wrap:nowrap;min-height:44px;padding:4px 12px}
+.ktb-pass-banner.is-life .ktb-pb-text{flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ktb-pass-banner.is-life{padding:0 12px}
