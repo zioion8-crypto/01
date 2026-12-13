@@ -1,0 +1,156 @@
+/* ==========================================================================
+   KTB · home first screen — 2026-12-13 redesign (mockup 1000023489)
+
+   Layout only: brand header with the Seori mark -> catchphrase -> search ->
+   four situation cards -> one-row tool bar -> "Korea 109 Checked Today" news
+   banner -> the 2-column photo grid (ktb-home-feed.css keeps the cards).
+   The colours stay the site's own — cream ground, sage-green structure,
+   terracotta marks, the coral button — never the mockup's palette.
+
+   Constraints this file keeps:
+   - no script and no external request: every mark is an inline SVG, so /cn/
+     and the cn. mirror stay script-free and load nothing new;
+   - no scoped width of its own: it sits inside .wrap, like the header it
+     replaces, and never introduces horizontal overflow at 390px;
+   - loaded last in <head> of / · /ja/ · /tw/ · /cn/ · /es/ only, and every
+     selector starts at "body header.kh-top" so the landing compact sheet
+     (body.ktb-landing header, 0-1-2) cannot pull the padding back.
+   ========================================================================== */
+
+body header.kh-top{
+  background:linear-gradient(180deg,#fffdf8 0%,#fbf2e6 100%);
+  color:#2b2320;
+  padding:12px 0 14px;
+  margin:0 0 12px;
+  border-bottom:1px solid #f2e5d3;
+}
+/* On / the header is a child of <body> (the old header.top was too) and the
+   .wrap below it is a 720px column with 14px of padding; the locale homes keep
+   the header inside .wrap. Same result on both: the band is edge to edge and
+   the content lines up with the rest of the page. */
+body > header.kh-top{padding:12px 14px 14px;max-width:720px;margin:0 auto 12px}
+
+/* ---------- 1 · brand row: Seori + the name, language editions on the right -- */
+body header.kh-top .kh-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:0}
+body header.kh-top .kh-brand{display:inline-flex;align-items:center;gap:8px;min-width:0;
+  color:#2b2320;text-decoration:none;-webkit-tap-highlight-color:transparent}
+body header.kh-top .kh-logo{width:36px;height:36px;display:block;border-radius:50%;flex:0 0 auto}
+body header.kh-top .kh-name{font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.15;
+  white-space:nowrap;min-width:0}
+@media(max-width:359px){
+  body header.kh-top .kh-logo{width:32px;height:32px}
+  body header.kh-top .kh-name{font-size:16.5px}
+}
+
+/* the language editions: one pill row, the current one filled (sage) */
+body header.kh-top .kh-lang{display:inline-flex;align-items:center;margin-left:auto;
+  border:1px solid #e8dbc9;border-radius:999px;overflow:hidden;background:#fffdfa;
+  max-width:100%;flex-wrap:nowrap}
+body header.kh-top .kh-lang a{display:inline-flex;align-items:center;justify-content:center;
+  min-height:28px;padding:0 7px;font-size:11px;font-weight:800;letter-spacing:.01em;
+  color:#5c5348;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+body header.kh-top .kh-lang a:hover{color:#3f6b55;background:#f7f2e9}
+body header.kh-top .kh-lang a[aria-current="page"]{background:#3f6b55;color:#fff}
+body header.kh-top .kh-lang a[aria-current="page"]:hover{background:#3f6b55;color:#fff}
+@media(max-width:380px){
+  body header.kh-top .kh-lang a{padding:0 6px;font-size:10.5px}
+}
+
+/* ---------- 2 · the catchphrase ---------- */
+body header.kh-top .kh-h1{margin:12px 0 0;text-align:center;color:#2b2320;
+  font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-.02em;text-wrap:balance}
+body header.kh-top .kh-lede{margin:6px 0 0;text-align:center;color:#6b6259;
+  font-size:12.2px;line-height:1.5;letter-spacing:0}
+body header.kh-top .kh-lede b{color:#3f6b55;font-weight:800}
+body header.kh-top .kh-subnote{margin:5px 0 0;text-align:center;color:#8a7a63;
+  font-size:10.8px;line-height:1.45}
+@media(max-width:359px){
+  body header.kh-top .kh-h1{font-size:21px}
+  body header.kh-top .kh-lede{font-size:11.8px}
+}
+
+/* ---------- 3 · search: a GET form, so it works with no script at all ------- */
+body header.kh-top .kh-search{display:flex;align-items:center;gap:6px;margin:12px 0 0;
+  min-height:52px;padding:0 5px 0 14px;background:#fff;border:1px solid #eddcc7;border-radius:999px;
+  box-shadow:0 2px 10px rgba(43,35,32,.06)}
+body header.kh-top .kh-search .kh-s-ic{flex:0 0 auto;display:flex;align-items:center;color:#b23a1f}
+body header.kh-top .kh-search .kh-s-ic svg{width:19px;height:19px;display:block}
+body header.kh-top .kh-search input[type="search"]{flex:1 1 auto;min-width:0;height:48px;
+  margin:0;padding:0;border:0;background:transparent;color:#2b2320;
+  font-family:inherit;font-size:15.5px;font-weight:600;line-height:1.3;
+  -webkit-appearance:none;appearance:none;border-radius:0}
+body header.kh-top .kh-search input[type="search"]::-webkit-search-cancel-button{
+  -webkit-appearance:none;appearance:none;width:16px;height:16px}
+body header.kh-top .kh-search input[type="search"]::placeholder{color:#8a7e72;font-weight:500}
+body header.kh-top .kh-search button{flex:0 0 auto;width:42px;height:42px;padding:0;border:0;
+  border-radius:50%;background:#f0643c;color:#fff;display:flex;align-items:center;justify-content:center;
+  cursor:pointer;-webkit-tap-highlight-color:transparent}
+body header.kh-top .kh-search button:active{background:#d94f2b}
+body header.kh-top .kh-search button svg{width:18px;height:18px;display:block}
+
+/* ---------- 4 · four situations, four taps --------------------------------- */
+body header.kh-top .kh-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:7px;margin:12px 0 0}
+body header.kh-top .kh-quick a{display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:6px;min-height:76px;padding:9px 3px;border:1px solid #f1e3d1;border-radius:16px;background:#fffdfa;
+  color:#2b2320;text-decoration:none;box-shadow:0 1px 6px rgba(43,35,32,.05);
+  -webkit-tap-highlight-color:transparent}
+body header.kh-top .kh-quick a:active{background:#fff6ec;border-color:#eccfae}
+body header.kh-top .kh-quick a:focus-visible{outline:2px solid #f0643c;outline-offset:2px}
+body header.kh-top .kh-quick .kh-qi{display:block;color:#b23a1f}
+body header.kh-top .kh-quick .kh-qi svg{width:24px;height:24px;display:block}
+body header.kh-top .kh-quick b{display:block;font-size:11.6px;font-weight:800;line-height:1.18;
+  text-align:center;letter-spacing:-.01em;overflow-wrap:anywhere}
+@media(max-width:359px){
+  body header.kh-top .kh-quick{gap:6px}
+  body header.kh-top .kh-quick a{min-height:70px;padding:8px 2px}
+  body header.kh-top .kh-quick b{font-size:11px}
+}
+
+/* ---------- 5 · the tool bar: four doors in one row ------------------------ */
+body header.kh-top .kh-tools{display:flex;align-items:stretch;gap:0;margin:10px 0 0;
+  padding:7px 5px;border:1px solid #f1e3d1;border-radius:16px;background:#fffdfa;
+  box-shadow:0 1px 6px rgba(43,35,32,.04)}
+body header.kh-top .kh-tools-lb{flex:0 0 auto;display:flex;align-items:center;padding:0 7px 0 5px;
+  font-size:10.2px;font-weight:800;line-height:1.15;letter-spacing:.03em;color:#8a7a63}
+body header.kh-top .kh-tools a{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;
+  gap:4px;padding:3px 2px;border-radius:11px;color:#2b2320;text-decoration:none;
+  -webkit-tap-highlight-color:transparent}
+body header.kh-top .kh-tools a:active{background:#f6faf7}
+body header.kh-top .kh-tools a:focus-visible{outline:2px solid #3f6b55;outline-offset:1px}
+body header.kh-top .kh-tools a svg{width:19px;height:19px;display:block;color:#3f6b55}
+body header.kh-top .kh-tools a span{display:block;max-width:100%;font-size:10.4px;font-weight:800;
+  line-height:1.15;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:374px){
+  body header.kh-top .kh-tools-lb{display:none}
+  body header.kh-top .kh-tools a span{font-size:10px}
+}
+
+/* ---------- 6 · today's news: Korea 109 Checked Today --------------------- */
+body header.kh-top .kh-news{display:flex;align-items:center;gap:10px;margin:10px 0 0;
+  padding:10px 11px;border:1px solid #f2dcc4;border-radius:16px;
+  background:linear-gradient(180deg,#fff6ec,#fdece0);color:#2b2320;text-decoration:none;
+  box-shadow:0 1px 6px rgba(43,35,32,.05);-webkit-tap-highlight-color:transparent}
+body header.kh-top .kh-news:active{background:#fde7d6}
+body header.kh-top .kh-news:focus-visible{outline:2px solid #b23a1f;outline-offset:2px}
+body header.kh-top .kh-news-ic{flex:0 0 auto;width:36px;height:36px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;background:#fcdcc8;color:#b23a1f}
+body header.kh-top .kh-news-ic svg{width:19px;height:19px;display:block}
+body header.kh-top .kh-news-tx{flex:1 1 auto;min-width:0}
+body header.kh-top .kh-news-tx small{display:block;font-size:10.4px;font-weight:800;line-height:1.3;
+  letter-spacing:.02em;color:#a9512c}
+body header.kh-top .kh-news-tx b{display:block;margin-top:1px;font-size:14.2px;font-weight:800;
+  line-height:1.28;letter-spacing:-.01em;color:#2b2320;overflow-wrap:anywhere}
+body header.kh-top .kh-news-tx span{display:block;margin-top:2px;font-size:11.2px;line-height:1.4;
+  color:#6b6259}
+body header.kh-top .kh-news-go{flex:0 0 auto;color:#b23a1f;font-size:20px;font-weight:800;line-height:1}
+
+/* ---------- 7 · the photo grid header: title, count, "View all" ----------- */
+.ktb-feed-head .ktb-feed-acts{flex:0 0 auto;display:flex;align-items:center;gap:7px}
+.ktb-feed-head a.kh-viewall{display:inline-flex;align-items:center;gap:2px;min-height:32px;
+  font-size:12.3px;font-weight:800;color:#3f6b55;text-decoration:none;white-space:nowrap}
+.ktb-feed-head a.kh-viewall:active{color:#2f5744}
+.ktb-feed-head a.kh-viewall:focus-visible{outline:2px solid #3f6b55;outline-offset:2px;border-radius:6px}
+@media(max-width:359px){
+  .ktb-feed-head a.kh-viewall{font-size:11.6px}
+}
