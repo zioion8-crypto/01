@@ -319,15 +319,16 @@ font-size:12px;color:var(--ink2);line-height:1.5}
     <div class="w" id="bigWhere"></div>
   </div>
 
+  <!-- KTB-TOOLCTA (2026-12-13, Jije audit §3): replaces the single 24h strip that
+       sat below, and goes straight to Creem in a new tab, so the numbers on this
+       screen stay put. Copy and prices live in assets/ktb-tool-pass-cta.js. -->
+  <section id="ktbToolCta" data-ktb-cta="subway-cost-calc" hidden></section>
+
   <section class="spend" id="spend" aria-labelledby="spendK">
     <p class="spend-k" id="spendK" data-i18n="spendK">Cheaper than the next plan — put the difference into the first evening.</p>
     <a class="d1" href="/hub/nearby/?course=day1#day1">
       <span class="sp-i" aria-hidden="true">🗺️</span>
       <span><b data-i18n="spendD1T">Free day-1 route: Myeongdong → Hongdae, 7 stops</b><small data-i18n="spendD1S">Hours, prices and the walk between them · free, no sign-up</small></span>
-    </a>
-    <a class="starter" id="exitStarter" data-ktb-placement="tool_result" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_Mb7RZtXxGHncjGZPhhvjf" target="_blank" rel="noopener sponsored">
-      <span class="sp-i" aria-hidden="true">📍</span>
-      <span><b data-i18n="spend25T">$2.99 · all 109 places for 24 hours</b><small data-i18n="spend25S">All 109 places · 24 hours</small></span>
     </a>
     <a class="arex" href="https://klook.tp.st/Sk58hvPT" target="_blank" rel="noopener noreferrer sponsored">
       <span class="sp-i" aria-hidden="true">🚄</span>
@@ -518,11 +519,11 @@ font-size:12px;color:var(--ink2);line-height:1.5}
     <p class="exitb-t" data-i18n="exitT">Two ways to take it with you</p>
     <p class="exitb-d" data-i18n="exitD">A time pass opens all 109 places — each one in Naver Map with one tap, hours and prices included.</p>
     <p class="ktb-norefund"><span data-i18n="nrA">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception —</span> <a href="/terms.html#refund" data-i18n="nrB">refund terms</a>.</p>
-    <a data-ktb-placement="tool_result" id="exitPaid" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" rel="noopener" target="_blank">
+    <a data-ktb-placement="tool-subway-cost-calc-72h" id="exitPaid" href="https://www.creem.io/payment/prod_2oLSTfGdGMXq5vryOHTvOo" rel="noopener" target="_blank">
       <b data-i18n="exitPaidT">$4.99 · 72-hour pass — all 109 places</b>
       <span data-i18n="exitPaidS">All 109 places for 72 hours · full entries + the 109-pin map file</span>
     </a>
-    <a data-ktb-placement="tool_result" id="exitFull" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" rel="noopener" target="_blank">
+    <a data-ktb-placement="tool-subway-cost-calc-7d" id="exitFull" href="https://www.creem.io/payment/prod_2HXqrS7CNPesKZrEXefVbn" rel="noopener" target="_blank">
       <b data-i18n="exitFullT">$6.99 · 7-day pass — all 109 places</b>
       <span data-i18n="exitFullS">All 109 places for 7 days · full entries + the 109-pin map file · tax included</span>
     </a>
@@ -1247,6 +1248,8 @@ function render(){
 
   document.getElementById("bigVal").textContent=n(min);
   document.getElementById("bigName").textContent=t(list[0].k);
+  /* the pass CTA under the verdict quotes the plan it just picked */
+  try{ if(window.KTB_TOOL_CTA) window.KTB_TOOL_CTA.update({plan:t(list[0].k), total:n(min)}); }catch(e){}
   document.getElementById("miniVal").textContent=n(min);
   document.getElementById("miniName").textContent=t(list[0].k);
   var next=list[1]?list[1].cost:min;
@@ -1294,7 +1297,7 @@ function exitLinks(){
   if(f)f.setAttribute("href",(lang==="cn"||location.hostname.indexOf("cn.")===0)?PDF.cn:(PDF[lang]||PDF.en));
   var ra=document.getElementById("relAround");
   if(ra)ra.setAttribute("href","/hub/around/?lang="+(lang==="en"?"en":lang));
-  if(p)p.setAttribute("href","https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t"+u);
+  if(p)p.setAttribute("href","https://www.creem.io/payment/prod_2oLSTfGdGMXq5vryOHTvOo");
 }
 
 (function(){
@@ -1329,10 +1332,14 @@ document.getElementById("passcard").addEventListener("click",function(e){
 });
 
 i18nPaint();
+/* assets/ktb-tool-pass-cta.js loads after this block: repaint the verdict so the
+   CTA under it quotes the plan that is on screen. */
+window.addEventListener("ktbcta:ready",function(){ try{ render(); }catch(e){} });
 })();
 </script>
 <script src="/assets/ktb-pdf-track.js?v=20261213a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261213a" defer></script>
+<script src="/assets/ktb-tool-pass-cta.js?v=20261213a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261213a" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + AdSense & affiliate notice (2026-12-01) -->

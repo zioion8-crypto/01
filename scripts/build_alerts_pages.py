@@ -44,14 +44,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 BASE = 'https://koreatravelbible.com'
 CN_HOST = 'https://cn.koreatravelbible.com'
-STAMP_DATE = '2026-12-12'   # the check on the page, the sitemap lastmod, dateModified
+STAMP_DATE = '2026-12-13'   # the check on the page, the sitemap lastmod, dateModified
 # The URL first carried an alert on 10 December, when it was the rail-strike page.
 # The subject changed on 11 December but the URL did not, so datePublished keeps the
 # day the page appeared and dateModified moves with the stamp.
 PUB_DATE = '2026-12-10'
 STAMP_TIME = '06:30'        # the morning pass every surface quotes (feed, JSON, llms)
-NEXT_CHECK = '12 Dec 18:00 KST'
-RSS_DATE = 'Sat, 12 Dec 2026 06:30:00 +0900'
+NEXT_CHECK = '13 Dec 18:00 KST'
+RSS_DATE = 'Sun, 13 Dec 2026 06:30:00 +0900'
 
 WX_ATTR = ('Forecast: Apple Weather — '
            '<a href="https://developer.apple.com/weatherkit/data-source-attribution/" '
@@ -126,8 +126,8 @@ PAGES['en'] = {
     'desc': ('Seoul Light Gwanghwamun and the Gwanghwamun Market run nightly, free, '
              '18:00-23:00, 11 Dec-10 Jan. Late-night buses, owl buses and taxi stands to year-end.'),
     'kicker': 'Korea Travel Bible · travel alerts',
-    'h1': 'Seoul, 12 December: the Gwanghwamun lights are on every night to 10 January',
-    'sub': ('Checked Saturday 12 December 2026, 06:30 KST. The Gwanghwamun lights opened on '
+    'h1': 'Seoul, 13 December: the Gwanghwamun lights are on every night to 10 January',
+    'sub': ('Checked Sunday 13 December 2026, 06:30 KST. The Gwanghwamun lights opened on '
             '11 December and run every night 18:00–23:00 to 10 January, free and with no ticket; '
             'the Gwanghwamun Market fills the south side of the square until 22:00, 22:30 on Friday '
             'and Saturday. The city\'s year-end late-night plan runs alongside it: taxi stands at '
@@ -144,6 +144,12 @@ PAGES['en'] = {
                  'taxi stands at four stations on 17, 18 and 24 December, and from 17 December the '
                  'last city bus runs to 01:00 on 87 routes.'),
     'status_rows': [
+        ('17 Dec · Asiana', 'OZ flight numbers become KE from 17 Dec. Family mileage pooling and '
+                            'missing-mileage claims close 16 Dec 18:00, Star Alliance ends 23:59, and award '
+                            'tickets, upgrades, Cash & Miles and Asiana e-coupons freeze 17 Dec 00:00 → 18 Dec '
+                            '14:00 (38 hours).'),
+        ('17 Dec · Incheon T2', 'Jin Air check-in moves from row E to row J, and self bag drop from F '
+                                'to L.'),
         ('Lights', '11 Dec – 10 Jan, every night 18:00–23:00, free'),
         ('Media facade', 'on the gate, every 30 min from 18:00, 10 shows, last 22:30 — to 3 Jan only'),
         ('Market', 'south side of the square, to 22:00 (Fri–Sat 22:30), to 10 Jan'),
@@ -342,8 +348,8 @@ PAGES['ja'] = {
     'desc': ('ソウル光化門のライトフェスティバルと光化門マーケットは12/11〜1/10の毎晩18:00〜23:00、入場無料。'
              '深夜バス・タクシー乗り場も年末まで延長。'),
     'kicker': 'Korea Travel Bible · 韓国交通アラート',
-    'h1': '12月12日ソウル：光化門の光の祭典は1月10日まで毎夜点灯',
-    'sub': '2026年12月12日 06:30（韓国時間）確認。光化門の光の祭典は12月11日に開幕し、1月10日まで'
+    'h1': '12月13日ソウル：光化門の光の祭典は1月10日まで毎夜点灯',
+    'sub': '2026年12月13日 06:30（韓国時間）確認。光化門の光の祭典は12月11日に開幕し、1月10日まで'
            '毎晩18:00〜23:00、入場無料でチケットも予約も不要です。広場の南側では光化門マーケットが'
            '毎日22:00まで（金・土は22:30まで）開きます。ソウル市の年末深夜交通対策も並行して続きます：'
            '17・18・24日は4駅に臨時タクシー乗り場（開幕夜の11日は終了）、12月17日からは87路線の最終'
@@ -356,6 +362,10 @@ PAGES['ja'] = {
                 '対策で17・18・24日は4駅に臨時タクシー乗り場が立ち、12月17日からは87路線の最終バスが'
                 '01:00まで走ります。',
     'status_rows': [
+        ('12/17 アシアナ', '12/17から便名がOZ→KEに。家族のマイル合算と未加算マイルは12/16 18:00、'
+                          'スターアライアンス会籍は23:59で終了。特典航空券・アップグレード・キャッシュ&マイルズ・'
+                          '電子優待券は12/17 00:00〜12/18 14:00の38時間停止。'),
+        ('12/17 仁川T2', 'チェジュ航空のチェックインがE列→J列、セルフバゲッジドロップがF→Lへ。'),
         ('点灯', '12/11〜1/10 毎晩18:00〜23:00、無料'),
         ('メディアファサード', '光化門に30分間隔・18:00から1日10回、最終22:30 — 1/3まで'),
         ('マーケット', '広場の南側、22:00まで（金・土は22:30）、1/10まで'),
@@ -510,8 +520,8 @@ PAGES['tw'] = {
     'desc': ('首爾光化門燈光節與光化門市集 12/11–1/10 每晚 18:00–23:00，免費、免預約。'
              '歲末深夜公車、貓頭鷹公車與計程車站同步上路。'),
     'kicker': 'Korea Travel Bible · 韓國交通提醒',
-    'h1': '12月12日首爾：光化門燈光節每晚點燈到 1/10',
-    'sub': '2026年12月12日 06:30（韓國時間）核對。光化門燈光節於 12月11日開幕，1月10日前每晚'
+    'h1': '12月13日首爾：光化門燈光節每晚點燈到 1/10',
+    'sub': '2026年12月13日 06:30（韓國時間）核對。光化門燈光節於 12月11日開幕，1月10日前每晚'
            '18:00–23:00，免費、免門票免預約；廣場南側的光化門市集每天開到 22:00（週五、六 22:30）。'
            '首爾市的歲末深夜交通方案同步進行：17、18、24 日在 4 個車站設臨時計程車站（開幕夜 11 日已過），'
            '12月17日起 87 條公車路線末班車延到 01:00，貓頭鷹公車也增 28 輛。鐵路罷工仍維持取消。',
@@ -523,6 +533,9 @@ PAGES['tw'] = {
                 '回家的方式也跟著改變：首爾市歲末方案在 17、18、24 日在 4 個車站設臨時計程車站，12月17日起'
                 ' 87 條路線末班公車開到 01:00。',
     'status_rows': [
+        ('12/17 韓亞', '12/17 起班號由 OZ 改 KE。家庭里程合併與漏登里程 12/16 18:00 截止，星空聯盟會籍 '
+                        '23:59 結束；酬賓機票、升等、現金加里程與電子折價券 12/17 00:00–12/18 14:00（38 小時）停止。'),
+        ('12/17 仁川T2', '真航空（Jin Air）報到櫃檯由 E 排移到 J 排，自助行李託運由 F 移到 L。'),
         ('點燈', '12/11–1/10 每晚 18:00–23:00，免費'),
         ('媒體立面', '光化門上每 30 分鐘、18:00 起每晚 10 場，最後一場 22:30 — 僅到 1/3'),
         ('市集', '廣場南側，開到 22:00（週五、六 22:30），至 1/10'),
@@ -663,8 +676,8 @@ PAGES['cn'] = {
     'desc': ('首尔光化门灯光节与光化门市集 12/11–1/10 每晚 18:00–23:00，免费、免预约。'
              '岁末深夜公交、夜猫子公交与出租车候车点同步启动。'),
     'kicker': 'Korea Travel Bible · 韩国交通提醒',
-    'h1': '12月12日首尔：光化门灯光节每晚亮灯到 1/10',
-    'sub': '2026年12月12日 06:30（韩国时间）核对。光化门灯光节于 12月11日开幕，1月10日前每晚'
+    'h1': '12月13日首尔：光化门灯光节每晚亮灯到 1/10',
+    'sub': '2026年12月13日 06:30（韩国时间）核对。光化门灯光节于 12月11日开幕，1月10日前每晚'
            '18:00–23:00，免费、免门票免预约；广场南侧的光化门市集每天开到 22:00（周五、六 22:30）。'
            '首尔市的岁末深夜交通方案同步进行：17、18、24 日在 4 个车站设临时出租车候车点（开幕夜 11 日已过），'
            '12月17日起 87 条公交线路末班车延到 01:00，夜猫子公交也增 28 辆。铁路罢工仍维持取消。',
@@ -675,6 +688,9 @@ PAGES['cn'] = {
                 '回家的方式也跟着改变：首尔市岁末方案在 17、18、24 日在 4 个车站设临时出租车候车点，12月17日'
                 '起 87 条线路末班公交开到 01:00。',
     'status_rows': [
+        ('12/17 韩亚', '12/17 起航班号由 OZ 改 KE。家庭里程合并与漏登里程 12/16 18:00 截止，星空联盟会籍 '
+                        '23:59 结束；奖励机票、升舱、现金加里程与电子优惠券 12/17 00:00–12/18 14:00（38 小时）停止。'),
+        ('12/17 仁川T2', '真航空（Jin Air）值机柜台由 E 排移到 J 排，自助行李托运由 F 移到 L。'),
         ('亮灯', '12/11–1/10 每晚 18:00–23:00，免费'),
         ('媒体立面', '光化门上每 30 分钟、18:00 起每晚 10 场，最后一场 22:30 — 仅到 1/3'),
         ('市集', '广场南侧，开到 22:00（周五、六 22:30），至 1/10'),
@@ -815,8 +831,8 @@ PAGES['es'] = {
     'desc': ('Las luces de Gwanghwamun y su mercado, cada noche de 18:00 a 23:00 del 11 dic al '
              '10 de enero, gratis. Autobuses y taxis nocturnos hasta fin de año.'),
     'kicker': 'Korea Travel Bible · avisos de viaje',
-    'h1': 'Seúl, 12 de diciembre: las luces se encienden cada noche hasta el 10 de enero',
-    'sub': 'Revisado el sábado 12 de diciembre de 2026, 06:30 KST. Las luces de Gwanghwamun se '
+    'h1': 'Seúl, 13 de diciembre: las luces se encienden cada noche hasta el 10 de enero',
+    'sub': 'Revisado el domingo 13 de diciembre de 2026, 06:30 KST. Las luces de Gwanghwamun se '
            'encendieron el 11 de diciembre y siguen cada noche de 18:00 a 23:00 hasta el 10 de '
            'enero, gratis y sin entrada; el mercado ocupa el lado sur de la plaza hasta las 22:00 '
            '(22:30 viernes y sábado). El plan nocturno de fin de año sigue en paralelo: paradas de '
@@ -833,6 +849,12 @@ PAGES['es'] = {
                 'estaciones los días 17, 18 y 24 de diciembre y, desde el 17 de diciembre, el último '
                 'autobús de 87 rutas llega a la 01:00.',
     'status_rows': [
+        ('17 dic · Asiana', 'Desde el 17 dic el número de vuelo pasa de OZ a KE. La acumulación familiar y '
+                             'las millas no acreditadas cierran el 16 a las 18:00, Star Alliance termina a las 23:59, '
+                             'y los billetes premio, mejoras, Cash & Miles y cupones de Asiana se paran del 17 a las '
+                             '00:00 al 18 a las 14:00 (38 horas).'),
+        ('17 dic · Incheon T2', 'El check-in de Jin Air pasa de la fila E a la J y el autochequeo de '
+                                'equipaje de F a L.'),
         ('Luces', '11 dic – 10 ene, cada noche 18:00–23:00, gratis'),
         ('Fachada', 'en la puerta, cada 30 min desde las 18:00, 10 pases, último 22:30 — solo hasta el 3 de enero'),
         ('Mercado', 'lado sur de la plaza, hasta 22:00 (vie–sáb 22:30), hasta el 10 de enero'),

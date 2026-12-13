@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "checkedBy": "Korea Travel Bible daily check (06:30 KST) · Seoul Winter Festival venue list added 12 Dec from winterfestival.co.kr (the festival opened 11 Dec; Seoul Light Gwanghwamun and the year-end late-night plan were added 11 Dec from Seoul City releases 2020319 and 2020321)",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
@@ -52,6 +52,55 @@
     }
   },
   "alerts": [
+    {
+      "id": "asiana-korean-air-2026-12-17",
+      "priority": 0,
+      "from": "2026-12-13",
+      "to": "2026-12-18",
+      "href": {
+        "en": "/en/alerts/",
+        "ja": "/ja/alerts/",
+        "tw": "/tw/alerts/",
+        "cn": "/cn/alerts/",
+        "es": "/es/alerts/"
+      },
+      "linkText": {
+        "en": "what changes on 17 December",
+        "ja": "12月17日に何が変わるか",
+        "tw": "12月17日會變什麼",
+        "cn": "12月17日会变什么",
+        "es": "qué cambia el 17 de diciembre"
+      },
+      "source": "Korean Air notices of 1 and 4 Dec 2026 (maintenance windows, KST), Asiana Club notice, Jin Air notice of 9 Dec 2026 (Incheon T2 check-in rows). Cross-checked in the 13 Dec 07:15 KST daily monitoring: Digital Times (10 Dec) and News1 (9 Dec) for the 16 Dec 18:00 deadline, Yonhap (13 Dec) for the 17 Dec OZ to KE switch. Deadline times are the airline's, not a third-party summary.",
+      "when": {
+        "en": "16–17 Dec",
+        "ja": "12/16〜17",
+        "tw": "12/16–17",
+        "cn": "12/16–17",
+        "es": "16–17 dic"
+      },
+      "brief": {
+        "en": "Asiana → Korean Air on 17 Dec · mileage closes 16 Dec",
+        "ja": "12/17 アシアナ→大韓航空・12/16 18:00で手続き締切",
+        "tw": "12/17 韓亞改大韓 · 里程手續 12/16 18:00 截止",
+        "cn": "12/17 韩亚变韩航 · 里程手续 12/16 18:00 截止",
+        "es": "El 17 dic Asiana pasa a Korean Air · millas cierran el 16"
+      },
+      "title": {
+        "en": "Asiana becomes Korean Air on 17 December: the deadlines are on 16 December",
+        "ja": "12月17日、アシアナ航空が大韓航空に。締切は12月16日",
+        "tw": "12月17日韓亞航空變成大韓航空，截止日是12月16日",
+        "cn": "12月17日韩亚航空变成大韩航空，截止日是12月16日",
+        "es": "El 17 de diciembre Asiana pasa a ser Korean Air: los plazos vencen el 16"
+      },
+      "text": {
+        "en": "Family mileage pooling and missing-mileage claims close on 16 December at 18:00, and Star Alliance membership ends at 23:59 that night. From 17 December 00:00 to 18 December 14:00 — 38 hours — award tickets, seat upgrades, Cash & Miles and Asiana e-coupons cannot be issued; tickets already issued and add-ons already bought still fly. Flight numbers turn from OZ to KE, and at Incheon T2 Jin Air check-in moves from row E to row J, with self bag drop from F to L.",
+        "ja": "12月16日18:00で、家族のマイル合算と未加算マイルの申請が締め切られ、同日23:59でスターアライアンスの会籍が終わります。12月17日00:00〜18日14:00の38時間は、特典航空券・座席アップグレード・キャッシュ&マイルズ・アシアナ電子優待券の発行ができません（既に発行された航空券と購入済みの付帯サービスは利用できます）。便名はOZからKEに変わり、仁川T2ではチェジュ航空のチェックインがE列からJ列へ、セルフバゲッジドロップがFからLへ移ります。",
+        "tw": "12月16日18:00 家庭里程合併與漏登里程申請截止，當天 23:59 星空聯盟會籍結束。12月17日00:00 至 18日14:00 這 38 小時，酬賓機票、升等、現金加里程與韓亞電子折價券都不能出票（已開票與已購附加服務照常使用）。班號由 OZ 改為 KE；仁川 T2 的真航空（Jin Air）報到櫃檯由 E 排移到 J 排，自助行李託運由 F 移到 L。",
+        "cn": "12月16日18:00 家庭里程合并与漏登里程申请截止，当天 23:59 星空联盟会籍结束。12月17日00:00 至 18日14:00 这 38 小时，奖励机票、升舱、现金加里程与韩亚电子优惠券都不能出票（已出票和已购附加服务照常使用）。航班号由 OZ 改为 KE；仁川 T2 的真航空（Jin Air）值机柜台由 E 排移到 J 排，自助行李托运由 F 移到 L。",
+        "es": "La acumulación familiar de millas y las millas no acreditadas se cierran el 16 de diciembre a las 18:00, y la membresía de Star Alliance termina a las 23:59 de esa noche. Del 17 a las 00:00 al 18 a las 14:00 (38 horas) no se pueden emitir billetes premio, mejoras de clase, Cash & Miles ni cupones electrónicos de Asiana; los billetes ya emitidos y los extras ya comprados siguen valiendo. El número de vuelo pasa de OZ a KE y, en Incheon T2, el check-in de Jin Air se traslada de la fila E a la J y el autochequeo de equipaje de F a L."
+      }
+    },
     {
       "id": "seoul-light-gwanghwamun",
       "priority": 1,
@@ -286,20 +335,20 @@
   ],
   "weather": {
     "for": "2026-12-13",
-    "fetched": "2026-12-13T04:28+09:00",
+    "fetched": "2026-12-13T09:06+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
       "date": "2026-12-13",
-      "condition": "Cloudy",
-      "icon": "☁️",
+      "condition": "Drizzle",
+      "icon": "🌦",
       "high": 8,
       "low": 2,
       "word": {
-        "en": "cloudy",
-        "ja": "くもり",
-        "tw": "陰天",
-        "cn": "阴天",
-        "es": "nublado"
+        "en": "drizzle",
+        "ja": "小雨",
+        "tw": "小雨",
+        "cn": "小雨",
+        "es": "llovizna"
       }
     },
     "tomorrow": {

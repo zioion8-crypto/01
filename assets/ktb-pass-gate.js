@@ -50,7 +50,19 @@
     note.setAttribute('role', 'status');
     note.style.cssText = 'font-size:16px;line-height:1.5;padding:16px;border:1px solid #e6e0d2;border-radius:16px;background:#fffdf7';
     var a = document.createElement('a');
-    a.href = '/#ktb-pass';
+    /* 2026-12-13 — on day-route the gate used to send the visitor to /#ktb-pass, which
+       throws away the route they just built (the stops live in the page, not in the home
+       page's URL). There the live $2.99 checkout opens in its own tab instead. speak keeps
+       the pass picker: its list is static, so nothing is lost by leaving the page. */
+    if (location.pathname.indexOf('/tools/day-route') === 0) {
+      a.href = (window.KTB_PASS && window.KTB_PASS.checkoutUrls && window.KTB_PASS.checkoutUrls['24h'])
+        || 'https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.setAttribute('data-ktb-placement', 'tool-day-route-24h');
+    } else {
+      a.href = '/#ktb-pass';
+    }
     a.textContent = NOTICE[key];
     note.appendChild(a);
     firstHidden.parentNode.insertBefore(note, firstHidden);

@@ -318,6 +318,10 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
       <a href="/tools/order-card/" data-t="navCards">Korean cards to show</a>
       <a href="/hub/nearby/" data-t="navPlaces">The 109 places</a>
     </div>
+    <!-- KTB-TOOLCTA (2026-12-13, Jije audit §3): three live tiers, straight to
+         Creem in a new tab, so the route built above is never navigated away.
+         Copy and prices live in assets/ktb-tool-pass-cta.js. -->
+    <section id="ktbToolCta" data-ktb-cta="day-route" hidden></section>
   </section>
 
   <!-- KTB-TRIPBOOK · Trip.com booking cards (CJ Affiliate, CID 8140918) for the route's bed and next leg — 2026-12-11 -->
@@ -972,8 +976,8 @@ function spotBlock(id, free, usedRain){
     '<span class="nm">' + esc(spotName(free)) + '</span></span>' +
     '<a class="nv" href="' + esc(free.naver) + '" target="_blank" rel="noopener">Naver Map ↗</a></div>';
   out += '<div class="lock">' + (more > 0 ? '<span>' + esc(fill(t('more'), {n: more})) + '</span>' : '') +
-    '<a class="p" data-ktb-placement="inline" href="/#ktb-pass">' + esc(t('starter')) + '</a>' +
-    '<a data-ktb-placement="inline" href="/#ktb-pass">' + esc(t('all')) + '</a></div>';
+    '<a class="p" data-ktb-placement="tool-day-route-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">' + esc(t('starter')) + '</a>' +
+    '<a data-ktb-placement="tool-day-route-72h" href="https://www.creem.io/payment/prod_2oLSTfGdGMXq5vryOHTvOo" target="_blank" rel="noopener">' + esc(t('all')) + '</a></div>';
   var r = rainSpot(id, usedRain);
   if (S.rain){
     out += '<div class="rain"><b>☔ ' + esc(t('rainPlan')) + '</b> · ' +
@@ -1020,6 +1024,8 @@ function render(){
   }
   S.rows = rows;
   S.total = total;
+  /* the pass CTA under the route quotes how many stops were picked */
+  try { if (window.KTB_TOOL_CTA) window.KTB_TOOL_CTA.update({n: S.sel.length || ''}); } catch (e) {}
 
   $('#sumLine').textContent = fill(t('sum'), {n: S.sel.length, t: fmtDur(total)});
   $('#sumSub').textContent = t('sumSub');
@@ -1280,11 +1286,17 @@ try {
 /* ?qa=1 — a 390 px check can read the mail draft this button opens without
    opening a mail app; that test load is kept out of GA4 above. */
 if (/[?&]qa=1(?:&|$)/.test(location.search)) window.__ktbMail = mailtoSelf;
+/* assets/ktb-tool-pass-cta.js loads after this block: hand it the stop count once
+   it is ready (the route is already on screen by then). */
+window.addEventListener('ktbcta:ready', function(){
+  try { if (window.KTB_TOOL_CTA) window.KTB_TOOL_CTA.update({n: S.sel.length || ''}); } catch (e) {}
+});
 boot();
 })();
 </script>
 <script src="/assets/ktb-pdf-track.js?v=20261213a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261213a" defer></script>
+<script src="/assets/ktb-tool-pass-cta.js?v=20261213a" defer></script>
 <script src="/assets/ktb-day-plan.js?v=20261213a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261213a" defer></script>
 
@@ -1315,6 +1327,6 @@ boot();
 </footer>
 <script src="/assets/ktb-track.js?v=20261213a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261213d" defer></script>
-<script src="/assets/ktb-pass-gate.js?v=20261213c" defer></script>
+<script src="/assets/ktb-pass-gate.js?v=20261213d" defer></script>
 </body>
 </html>
