@@ -230,8 +230,8 @@ PAGES['en'] = {
                                   'or GoHanpass, the code on the sign at the Ride App Pickup spot. '
                                   'Coupons can run out early.'),
         ('K-ETA', 'The temporary exemption now runs to 31 December 2027 (Justice Ministry, 23 '
-                  'November). Entering without one still means an e-Arrival card within three days '
-                  'of arrival.'),
+                  'November). Entering without one still means an e-Arrival card in the three days '
+                  'before you land.'),
         ('Lights', '11 Dec – 10 Jan, every night 18:00–23:00, free'),
         ('Media facade', 'on the gate, every 30 min from 18:00, 10 shows, last 22:30 — to 3 Jan only'),
         ('Market', 'south side of the square, to 22:00 (Fri–Sat 22:30), to 10 Jan'),
@@ -402,7 +402,7 @@ PAGES['en'] = {
                                              'exemption — and that exemption now runs to 31 '
                                              'December 2027, extended by the Justice Ministry on '
                                              '23 November. If you enter without a K-ETA, file an '
-                                             'e-Arrival card within three days of arrival; a valid '
+                                             'e-Arrival card in the three days before you land; a valid '
                                              'K-ETA replaces it.'),
         ('What if it rains or snows?', 'The lights stay on, and the city runs the taxi stands in '
                                        'rain and snow too. The market is outdoors; the arcades '
@@ -472,7 +472,7 @@ PAGES['ja'] = {
         ('12/31 空港タクシー', '空港7か所でアプリ配車のタクシーが30%引き、12月31日まで。k.rideまたは'
                              'GoHanpassで、コードは「Ride App Pickup」の案内板に。クーポンは早期終了あり。'),
         ('K-ETA', 'K-ETAの一時免除は2027年12月31日まで延長されました（法務部、11月23日）。免除対象で'
-                  '入国する場合は到着3日以内にe-Arrival Cardの提出が必要です。'),
+                  '入国する場合は到着前3日以内にe-Arrival Cardを提出してください。'),
         ('点灯', '12/11〜1/10 毎晩18:00〜23:00、無料'),
         ('メディアファサード', '光化門に30分間隔・18:00から1日10回、最終22:30 — 1/3まで'),
         ('マーケット', '広場の南側、22:00まで（金・土は22:30）、1/10まで'),
@@ -603,7 +603,7 @@ PAGES['ja'] = {
                                            'ダイヤです。組合員投票は12/21〜23で、そこで否決されると新しい予告の'
                                            '可能性があり、その場合は本ページに載せます。'),
         ('K-ETAは必要ですか？', '一時免除の対象国・地域なら不要です。その免除は法務部が11月23日に'
-                               '2027年12月31日まで延長しました。K-ETAなしで入国する場合は、到着3日以内に'
+                               '2027年12月31日まで延長しました。K-ETAなしで入国する場合は、到着前3日以内に'
                                'e-Arrival Cardを提出してください。'),
         ('雨や雪なら？', '光の祭典は雨天でも点灯し、タクシー乗り場も雨雪の中で運営されます。マーケットは'
                          '屋外なので、清渓川沿いのアーケードや市庁舎展望台が雨をしのげる選択肢です。'),
@@ -662,7 +662,7 @@ PAGES['tw'] = {
         ('12/31 機場計程車', '7 座機場用 App 叫車 30% 折扣到 12月31日：k.ride 或 GoHanpass，折扣碼在'
                               '「Ride App Pickup」告示牌上，優惠券可能提早用完。'),
         ('K-ETA', 'K-ETA 臨時豁免延長到 2027年12月31日（法務部 11月23日）。以豁免身分入境者，須在'
-                  '抵達 3 天內提交 e-Arrival Card。'),
+                  '抵達前 3 天內提交 e-Arrival Card。'),
         ('點燈', '12/11–1/10 每晚 18:00–23:00，免費'),
         ('媒體立面', '光化門上每 30 分鐘、18:00 起每晚 10 場，最後一場 22:30 — 僅到 1/3'),
         ('市集', '廣場南側，開到 22:00（週五、六 22:30），至 1/10'),
@@ -777,7 +777,7 @@ PAGES['tw'] = {
         ('鐵路罷工還在嗎？', '沒有。12/10 的罷工在 12/9 23:55 取消，之後所有列車照正常時刻行駛。'
                              '工會會員 12/21–23 投票，若否決仍可能有新預告，屆時本頁會更新。'),
         ('需要 K-ETA 嗎？', '屬臨時豁免的國家與地區就不用；該豁免已由法務部在 11 月 23 日延長到 '
-                             '2027 年 12 月 31 日。若持豁免身分入境，抵達 3 天內要提交 e-Arrival Card。'),
+                             '2027 年 12 月 31 日。若持豁免身分入境，抵達前 3 天內要提交 e-Arrival Card。'),
         ('下雨或下雪怎麼辦？', '燈光節照常點燈，計程車站也在雨雪中運作。市集在戶外，清溪川沿線的'
                                '遮雨步道與市廳觀景台是躲雨的選擇。'),
     ],
@@ -834,7 +834,7 @@ PAGES['cn'] = {
         ('12/31 机场出租车', '7 座机场用 App 叫车 30% 折扣到 12月31日：k.ride 或 GoHanpass，折扣码在'
                               '「Ride App Pickup」告示牌上，优惠券可能提前用完。'),
         ('K-ETA', 'K-ETA 临时豁免延长到 2027年12月31日（法务部 11月23日）。以豁免身分入境者，须在'
-                  '入境 3 天内提交 e-Arrival Card。'),
+                  '入境前 3 天内提交 e-Arrival Card。'),
         ('亮灯', '12/11–1/10 每晚 18:00–23:00，免费'),
         ('媒体立面', '光化门上每 30 分钟、18:00 起每晚 10 场，最后一场 22:30 — 仅到 1/3'),
         ('市集', '广场南侧，开到 22:00（周五、六 22:30），至 1/10'),
@@ -949,7 +949,7 @@ PAGES['cn'] = {
         ('铁路罢工还在吗？', '没有。12/10 的罢工在 12/9 23:55 取消，之后所有列车按正常时刻运行。'
                              '工会会员 12/21–23 投票，若否决仍可能有新预告，届时本页会更新。'),
         ('需要 K-ETA 吗？', '属临时豁免的国家与地区就不用；该豁免已由法务部在 11 月 23 日延长到 '
-                             '2027 年 12 月 31 日。若持豁免身分入境，入境 3 天内要提交 e-Arrival Card。'),
+                             '2027 年 12 月 31 日。若持豁免身分入境，入境前 3 天内要提交 e-Arrival Card。'),
         ('下雨或下雪怎么办？', '灯光节照常亮灯，出租车点也在雨雪中运营。市集在户外，清溪川沿线的'
                                '遮雨步道与市厅观景台是躲雨的选择。'),
     ],
@@ -1019,7 +1019,7 @@ PAGES['es'] = {
                                          'pueden agotarse antes.'),
         ('K-ETA', 'La exención temporal va ahora hasta el 31 de diciembre de 2027 (Ministerio de '
                   'Justicia, 23 de noviembre). Quien entre sin K-ETA presenta una e-Arrival card en '
-                  'los tres días siguientes a la llegada.'),
+                  'los tres días anteriores a la llegada.'),
         ('Luces', '11 dic – 10 ene, cada noche 18:00–23:00, gratis'),
         ('Fachada', 'en la puerta, cada 30 min desde las 18:00, 10 pases, último 22:30 — solo hasta el 3 de enero'),
         ('Mercado', 'lado sur de la plaza, hasta 22:00 (vie–sáb 22:30), hasta el 10 de enero'),
@@ -1186,8 +1186,8 @@ PAGES['es'] = {
         ('¿Necesito K-ETA para entrar?', 'No si viene de los países cubiertos por la exención '
                                          'temporal, que ahora va hasta el 31 de diciembre de 2027 '
                                          '(Ministerio de Justicia, 23 de noviembre). Si entra sin '
-                                         'K-ETA, presente una e-Arrival card dentro de los tres días '
-                                         'siguientes a la llegada.'),
+                                         'K-ETA, presente una e-Arrival card en los tres días '
+                                         'anteriores a la llegada.'),
         ('¿Y si llueve o nieva?', 'Las luces se mantienen y las paradas de taxi funcionan también con '
                                   'lluvia o nieve. El mercado es al aire libre: las arcadas del '
                                   'Cheonggyecheon y el mirador del Ayuntamiento son los planes secos.'),
