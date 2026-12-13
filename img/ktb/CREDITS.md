@@ -105,3 +105,74 @@ Photographs the owner sent on 2026-12-13 for the guide and tool pages, not for a
 | gwangjang-yukhoe-tangtangyi.webp | Gwangjang Market yukhoe-tangtangyi — raw beef dressed with sesame on one half of the plate, seasoned squid (tangtangyi) on the other and an egg yolk in the middle, with the dipping sauce bowl behind; guide and blog asset only, no spot card (it is not pinned to entry no. 41 or any single stall) | not recorded (received 2026-12-13) | Original photograph (Korea Travel Bible) | owner photo |
 | gwangjang-arcade-ceiling.webp | Gwangjang Market arcade ceiling — the vaulted glass roof on its green steel ribs, strung with rows of national flags and the pendant lamps over the stalls below; guide asset only, no spot card | not recorded (received 2026-12-13) | Original photograph (Korea Travel Bible) | owner photo |
 | national-museum-plaza.webp | The open plaza on the west side of the National Museum of Korea — the library entrance under its Library sign at the foot of the outdoor stair, the granite square in front and the blue-glass theatre wing closing the view; guide and blog asset only, no spot card (entry no. 66 uses the Gyeongcheonsa pagoda photo) | 2020-10-04 (file name) | Original photograph (© Korea Travel Bible) | owner photo |
+
+## 2114 round — 32 photographs from the editorial archive (received 2026-12-13)
+
+Legal-use photographs gathered and licence-checked by the editorial desk (2026-12-13): every row below was re-checked against the Wikimedia Commons API for licence, author and the absence of a NoFoP-South Korea template or a deletion discussion. Each file was re-saved from its pixels (EXIF/GPS gone) and converted to WebP (800x600 or 720x900, quality tuned to stay under 100 KB). Where anyone in the frame is recognisable, the face carries a feathered blur (YuNet pass at 4x, then a 2x visual check): no. 20, 22, 41, 44, 52, 68, 77, 85, 90 and 99. Files with CC BY / CC BY-SA keep their author and licence here and in the spot record (`photoCredit`). Rows marked *area view* show the district, not the shop itself, and the detail sheet says so.
+
+| file | place | author | license | source |
+|---|---|---|---|---|
+| spot-18-naksan-fortress-wall.webp | #18 Naksan Park Fortress Wall (낙산 한양도성 성곽길) | Korea.net / Korean Culture and Information Service (Jeon Han) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Seoul_Fortress_20130924_04_(9910962205).jpg |
+| spot-20-incheon-airport-t1.webp | #20 Incheon Airport T1 — Bag Storage & Airport Railroad (인천공항 T1 내부) | AirportTerminalGuy | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:ICN_T1_Terminal.jpg |
+| spot-21-seoul-station.webp | #21 Seoul Station Lockers (Subway Level B1) (서울역 구역사(보관함 아님)) — *area view* | Sean Young (@assanges) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Seoul_Station_Building_1925_front_20240219.jpg |
+| spot-22-jagalchi-market.webp | #22 Jagalchi Fish Market Center (자갈치 회센터 통로) | Bernard Gagnon | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Jagalchi_Market_01.jpg |
+| spot-24-huinnyeoul-culture-village.webp | #24 Huinnyeoul Culture Village & Coastal Tunnel (흰여울 해안 절벽길) | Choi2451 | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Huinnyeoul_culture_village,_Busan_on_October_25th,_2019.jpg |
+| spot-27-gwangalli-beach.webp | #27 Gwangalli Beach M Drone Light Show (광안리 바다·광안대교) | Masterhatch | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gwangalli_Beach_and_Gwangan_Bridge_Busan.jpg |
+| spot-28-haeundae-blueline-sky-capsule.webp | #28 Haeundae Blueline Park (Sky Capsule) (블루라인 스카이캡슐) | VN.NguyenDucDuy | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg |
+| spot-32-jungmun-sanbangsan-area.webp | #32 Jungmun Duty Free & Sanbangsan Springs (산방산 풍경(면세점·온천 아님)) — *area view* | Bernard Gagnon | CC0 | https://commons.wikimedia.org/wiki/File:Sanbangsan_Mountain_01.jpg |
+| spot-34-hyeopjae-beach.webp | #34 Hyeopjae Beach (협재해수욕장) | Lcarrion88 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hyeopjae_Beach_Scenery.jpg |
+| spot-41-gwangjang-market.webp | #41 Yukhoe Jamaejip (Gwangjang Market) (광장시장 먹거리 골목(점포 아님)) — *area view*. The Commons file name says Dongdaemun Shopping Complex, but the uploader's own description reads "Gwangjang Market vendors serving food for customers" (checked on the file page 2026-12-13), so the frame is Gwangjang | kallerna | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_2.jpg |
+| spot-42-bangsan-market.webp | #42 Bangsan General Market (방산시장 골목) | UniCon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5_(3).jpg |
+| spot-44-myeongdong-street.webp | #44 Miseongok (Myeongdong Seolleongtang) (명동 거리(미성옥 아님)) — *area view* | by thelearnr | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Seoul-Myeongdong-02.jpg |
+| spot-52-yeonmujang-gil.webp | #52 Yeonmujang-gil (Seongsu Shopping Street) (연무장길) | Hyoin (WMKR) | CC0 | https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%88%98_%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8_%EA%B1%B0%EB%A6%AC.jpg |
+| spot-57-saetgang-eco-park.webp | #57 Yeouido Saetgang Eco Park (샛강생태공원) | Sunghyun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:%EC%97%AC%EC%9D%98%EB%8F%84%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%EC%83%9B%EA%B0%95%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90%EB%AC%B8%ED%99%94%EB%8B%A4%EB%A6%AC_12.jpg |
+| spot-64-tosokchon-samgyetang.webp | #64 Tosokchon Samgyetang (토속촌 삼계탕) | Republic of Korea from Seoul, Republic of Korea | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Malbok_Tosokchon_Samgyetang_04_(28730504880).jpg |
+| spot-68-ssamziegil.webp | #68 Ssamziegil (Insadong Craft Mall) (쌈지길 중정) | Christian Bolz (크리스티안 볼츠) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ssamzigil_in_Insadong.jpg |
+| spot-71-mangwon-market.webp | #71 Mangwon Market (Kalguksu & Hongeo) (망원시장 해산물) | Enamoradadecorea | CC0 | https://commons.wikimedia.org/wiki/File:Mercado_Mangwon_en_Se%C3%BAl.jpg |
+| spot-72-mangwon-hangang-park.webp | #72 Mangwon Hangang Park (Sunset Deck) (망원한강공원) | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mangwon_Hangang_Park.png |
+| spot-77-gyeongnidan-gil.webp | #77 Gyeongnidan-gil (Itaewon Backstreet) (경리단길) | Shinae Hyun | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Itaewon_Gyeongnidan-gil.JPG |
+| spot-84-songdo-beach.webp | #84 Songdo Beach & Marine Cable Car (송도해수욕장) | Michiel1972 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Busan_-_Songdo_beach.jpg |
+| spot-85-biff-square.webp | #85 BIFF Square Seed Hotteok Row (BIFF광장(씨앗호떡 구역)) — *area view* | Christophe95 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:BIFF_Square_in_Busan.jpg |
+| spot-88-hwangnyeongsan-view.webp | #88 Hwangnyeong Mountain Beacon (Night View) (황령산 시내 조망(봉수대 아님)) — *area view* | Choi2451 | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Landscape_of_Busan_from_Hwangryeongsan.jpg |
+| spot-89-busan-citizens-park.webp | #89 Busan Citizens Park (부산시민공원) | Vichycombo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Busan_Citizens_Park_%22mirror_pond%22.jpg |
+| spot-90-haeundae-market.webp | #90 Haeundae Traditional Market (해운대시장 야경) | HappyMidnight | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Haeundae_market_(%ED%95%B4%EC%9A%B4%EB%8C%80%EC%8B%9C%EC%9E%A5).JPG |
+| spot-93-songjeong-beach.webp | #93 Songjeong Beach (Surf Side) (송정해수욕장) | Andrewssi2 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Songjeong_Beach.jpg |
+| spot-96-manjanggul-lava-tube.webp | #96 Manjanggul Lava Tube (만장굴) | Olga Lipunova | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Jeju-Manjanggul_Lava_Tube.jpg |
+| spot-98-yongnuni-oreum.webp | #98 Yongnuni Oreum (용눈이오름) | Y-S.Ko | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84_(2018.05.08).jpg |
+| spot-99-seogwipo-maeil-olle-market.webp | #99 Seogwipo Maeil Olle Market (서귀포 매일올레시장) | Seefooddiet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Seogwipo_Maeil_Olle_Market_09.jpg |
+| spot-100-cheonjiyeon-waterfall.webp | #100 Cheonjiyeon Waterfall (천지연폭포) | Abasaa | Public domain | https://commons.wikimedia.org/wiki/File:Cheonjiyeon_Waterfall.JPG |
+| spot-105-gimnyeong-beach.webp | #105 Gimnyeong Beach (Clear Water) (김녕해변) | SEUNGMIN WOO | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:%ED%99%A9%ED%99%80%ED%96%88%EB%8D%98_%EA%B9%80%EB%85%95%EC%9D%98_%ED%95%98%EB%8A%98_1.jpg |
+| spot-108-darangswi-oreum.webp | #108 Darangswi Oreum (다랑쉬오름) | Commekiss | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84.JPG |
+| spot-109-pyoseon-haevichi-beach.webp | #109 Pyoseon Haevichi Beach (표선해비치) | Jocelyndurrey | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:%ED%91%9C%EC%84%A0%ED%95%B4%EB%B9%84%EC%B9%98%ED%95%B4%EB%B3%80_(3).jpg |
+
+## 2114 round — 25 illustrations in place of a photo (2026-12-13)
+
+These 25 places have no photograph we may publish (individual restaurants and cafés with no legal image; Leeum shows only collection plates and modern-architecture close-ups). They carry a category illustration drawn in-house in the site palette instead: 640x400 (16:10) WebP, under 100 KB, cream-to-apricot wash with one accent circle. No third-party licence. Every one is labelled in the detail sheet as an illustrative icon, not a storefront photo (`photoNote`).
+
+| file | place | kind |
+|---|---|---|
+| spot-01-euljiro-samgyeopsal-alley.webp | #1 Euljiro Golden Pork Belly Alley (을지로 산수갑산 & 골목 삼겹살) | in-house illustration (© Korea Travel Bible) |
+| spot-19-yoojung-sikdang.webp | #19 Yoojung Sikdang (BTS Trainee Diner) (논현동 유정식당 (방탄 성지)) | in-house illustration (© Korea Travel Bible) |
+| spot-23-busan-dwaeji-gukbap.webp | #23 Traditional Busan Dwaeji Gukbap (원조 부산 돼지국밥 골목) | in-house illustration (© Korea Travel Bible) |
+| spot-29-jeju-black-pork.webp | #29 Dombedon — Jeju Black Pork (Geun-Gogi) (제주 흑돼지 근고기 전문점) | in-house illustration (© Korea Travel Bible) |
+| spot-37-euljiro-nogari-alley.webp | #37 Euljiro Nogari Alley (을지로 노가리골목) | in-house illustration (© Korea Travel Bible) |
+| spot-38-manseon-hof.webp | #38 Manseon Hof (Draft Beer & Dried Pollack) (만선호프 을지로) | in-house illustration (© Korea Travel Bible) |
+| spot-39-euljiro-yangdaejang.webp | #39 Yangdaejang (Euljiro Gopchang, 2F) (을지로 양대장) | in-house illustration (© Korea Travel Bible) |
+| spot-40-coffee-hanyakbang.webp | #40 Coffee Hanyakbang (커피한약방) | in-house illustration (© Korea Travel Bible) |
+| spot-45-onion-seongsu.webp | #45 Cafe Onion Seongsu (어니언 성수) | in-house illustration (© Korea Travel Bible) |
+| spot-47-seongsu-shoe-street.webp | #47 Seongsu-dong Handmade Shoes Street (성수동 수제화거리) | in-house illustration (© Korea Travel Bible) |
+| spot-49-daeseong-galbi.webp | #49 Daesong Galbi (Charcoal Pork Ribs) (대성갈비) | in-house illustration (© Korea Travel Bible) |
+| spot-51-seoul-brewery-seongsu.webp | #51 Seoul Brewery Seongsu (Taproom) (서울브루어리 성수) | in-house illustration (© Korea Travel Bible) |
+| spot-54-sohojeong-yeouido.webp | #54 Sohojeong (Andong Guksi, Yeouido) (소호정 동여의도) | in-house illustration (© Korea Travel Bible) |
+| spot-63-daeo-bookstore.webp | #63 Daeo Bookstore (Seochon) (대오서점) | in-house illustration (© Korea Travel Bible) |
+| spot-69-onion-anguk.webp | #69 Onion Anguk (Hanok Cafe) (어니언 안국) | in-house illustration (© Korea Travel Bible) |
+| spot-73-anthracite-seogyo.webp | #73 Anthracite Coffee Seogyo (안트러사이트 서교) | in-house illustration (© Korea Travel Bible) |
+| spot-76-sangsu-cafe-street.webp | #76 Sangsu-dong Cafe Street (상수동 카페거리) | in-house illustration (© Korea Travel Bible) |
+| spot-78-leeum-museum.webp | #78 Leeum Museum of Art (리움미술관) | in-house illustration (© Korea Travel Bible) |
+| spot-83-jeoryeong-coastal-walk.webp | #83 Jeoryeong Coastal Walk (Yeongdo) (절영해안산책로) | in-house illustration (© Korea Travel Bible) |
+| spot-86-jeonpo-cafe-street.webp | #86 Jeonpo Cafe Street (Seomyeon) (전포카페거리) | in-house illustration (© Korea Travel Bible) |
+| spot-87-samjin-eomuk.webp | #87 Samjin Eomuk (Fish Cake Flagship) (삼진어묵 영도본점) | in-house illustration (© Korea Travel Bible) |
+| spot-91-haeundae-amso-galbi.webp | #91 Haeundae Amso Galbi (Hanwoo Short Rib, since 1964) (해운대암소갈비집) | in-house illustration (© Korea Travel Bible) |
+| spot-94-seomyeon-milmyeon.webp | #94 Seomyeon Milmyeon (서면밀면) | in-house illustration (© Korea Travel Bible) |
+| spot-101-jamae-guksu.webp | #101 Jamae Guksu (자매국수) | in-house illustration (© Korea Travel Bible) |
+| spot-102-kim-hee-seon-momguk.webp | #102 Kim Hee-seon Jeju Momguk (김희선제주몸국) | in-house illustration (© Korea Travel Bible) |

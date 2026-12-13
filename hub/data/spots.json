@@ -135,7 +135,19 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 中区 乙支路20街 24",
-   "addrZh": "首爾 中區 乙支路20街 24"
+   "addrZh": "首爾 中區 乙支路20街 24",
+   "photoUrl": "/img/ktb/spot-01-euljiro-samgyeopsal-alley.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A pork-belly grill drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた焼肉グリルのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的烤肉烤盤插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的烤肉烤盘插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 2,
@@ -1994,7 +2006,21 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 钟路区 骆山路 41 骆山公园",
-   "addrZh": "首爾 鍾路區 駱山路 41 駱山公園"
+   "addrZh": "首爾 鍾路區 駱山路 41 駱山公園",
+   "photoUrl": "/img/ktb/spot-18-naksan-fortress-wall.webp?v=1213g",
+   "photoCredit": "\"KOCIS Korea Seoul Fortress 20130924 04 (9910962205).jpg\" by Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Seoul_Fortress_20130924_04_(9910962205).jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY-SA 2.0)에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 2.0",
+   "photoSpot": {
+    "en": "The fortress wall's granite blocks turning along the ridge at Naksan, with rooftops and trees below and the walker's path running beside it.",
+    "ja": "洛山（ナクサン）の尾根に沿って折れる花崗岩の城郭。下には町の屋根と木々、脇に歩道が続きます。",
+    "tw": "沿著駱山稜線轉折的花崗岩城牆，下方是市區屋頂與樹木，身旁就是步道。",
+    "cn": "沿骆山山脊转折的花岗岩城墙，下方是市区屋顶与树木，身旁就是步道。",
+    "es": "Los bloques de granito de la muralla girando por la cresta de Naksan, con tejados y árboles abajo y el camino al lado."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Seoul_Fortress_20130924_04_(9910962205).jpg",
+   "photoAuthor": "Korea.net / Korean Culture and Information Service (Jeon Han)"
   },
   {
    "no": 19,
@@ -2016,7 +2042,19 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 江南区 岛山大路28街 14",
-   "addrZh": "首爾 江南區 島山大路28街 14"
+   "addrZh": "首爾 江南區 島山大路28街 14",
+   "photoUrl": "/img/ktb/spot-19-yoojung-sikdang.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A rice bowl with a heart drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたハートのご飯のイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的愛心飯碗插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的爱心饭碗插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de arroz con corazón dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 20,
@@ -2038,7 +2076,21 @@
    "night": false,
    "rain": false,
    "addrCn": "仁川 中区 云西洞 仁川国际机场 第1航站楼",
-   "addrZh": "仁川 中區 雲西洞 仁川國際機場 第1航站樓"
+   "addrZh": "仁川 中區 雲西洞 仁川國際機場 第1航站樓",
+   "photoUrl": "/img/ktb/spot-20-incheon-airport-t1.webp?v=1213g",
+   "photoCredit": "\"ICN T1 Terminal.jpg\" by AirportTerminalGuy, CC BY 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:ICN_T1_Terminal.jpg. 크기 조정 및 WebP 변환.",
+   "photoLicense": "CC BY 4.0",
+   "photoSpot": {
+    "en": "Inside Incheon Airport Terminal 1 — the long departures corridor, the clock over the moving walkway and travellers with their bags. The terminal itself, not the bag-storage counter.",
+    "ja": "仁川空港第1旅客ターミナル内部。長い出発通路、動く歩道の上の時計、荷物を引く旅行者。ターミナル内の風景で、手荷物預かりカウンターそのものではありません。",
+    "tw": "仁川機場第一航廈內部：長長的出境走廊、電動步道上方的時鐘、拖著行李的旅客。這是航廈內部，不是行李寄存櫃檯本身。",
+    "cn": "仁川机场第一航站楼内部：长长的出发走廊、自动步道上方的时钟、拖着行李的旅客。这是航站楼内部，不是行李寄存柜台本身。",
+    "es": "Dentro de la Terminal 1 del aeropuerto de Incheon: el largo pasillo de salidas, el reloj sobre la cinta y viajeros con sus maletas. Es la terminal, no el mostrador de consigna."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:ICN_T1_Terminal.jpg",
+   "photoAuthor": "AirportTerminalGuy"
   },
   {
    "no": 21,
@@ -2060,7 +2112,21 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 中区 世宗大路18街 2 首尔站 B1",
-   "addrZh": "首爾 中區 世宗大路18街 2 首爾站 B1"
+   "addrZh": "首爾 中區 世宗大路18街 2 首爾站 B1",
+   "photoUrl": "/img/ktb/spot-21-seoul-station.webp?v=1213g",
+   "photoCredit": "\"Seoul Station Building 1925 front 20240219.jpg\" by Sean Young (@assanges), CC BY 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Seoul_Station_Building_1925_front_20240219.jpg. 크기 조정 및 WebP 변환.",
+   "photoLicense": "CC BY 4.0",
+   "photoSpot": {
+    "en": "The 1925 Seoul Station building — the arched facade and the banners on its columns. This is the station area, not the locker bank itself; the lockers stand inside the concourse.",
+    "ja": "1925年建造の旧ソウル駅舎 — アーチの外観と柱の横断幕。ここは駅のエリアで、ロッカーそのものの写真ではありません。ロッカーは構内にあります。",
+    "tw": "1925年落成的舊首爾站 — 拱形立面與柱子上的布條。這裡是車站區域，不是置物櫃本身的照片；置物櫃位於站內大廳。",
+    "cn": "1925年建成的旧首尔站 — 拱形立面与柱子上的条幅。这里是车站区域，不是储物柜本身的照片；储物柜位于站内大厅。",
+    "es": "El edificio de 1925 de la estación de Seúl: la fachada en arco y las pancartas de las columnas. Es el entorno de la estación, no los casilleros; los casilleros están dentro del vestíbulo."
+   },
+   "photoNote": "Area view · not this shop's storefront",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Seoul_Station_Building_1925_front_20240219.jpg",
+   "photoAuthor": "Sean Young (@assanges)"
   },
   {
    "no": 22,
@@ -2082,7 +2148,21 @@
    "night": false,
    "rain": false,
    "addrCn": "釜山 中区 札嘎其海岸路 52",
-   "addrZh": "釜山 中區 札嘎其海岸路 52"
+   "addrZh": "釜山 中區 札嘎其海岸路 52",
+   "photoUrl": "/img/ktb/spot-22-jagalchi-market.webp?v=1213g",
+   "photoCredit": "\"Jagalchi Market 01\" by Bernard Gagnon, CC0 1.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Jagalchi_Market_01.jpg. 크기 조정 및 WebP 변환.",
+   "photoLicense": "CC0 1.0",
+   "photoSpot": {
+    "en": "The fish-market hall at Jagalchi — the aisle between the stalls, sellers in aprons behind the trays and the day's catch laid out on both sides.",
+    "ja": "チャガルチの鮮魚センター。屋台の間の通路、エプロン姿の店主、両側に並ぶその日の魚。",
+    "tw": "札嘎其魚市場的鮮魚中心：攤位間的通道、圍著圍裙的攤商、兩側擺滿當天的漁獲。",
+    "cn": "札嘎其鱼市场的鲜鱼中心：摊位间的通道、围着围裙的摊商、两侧摆满当天的渔获。",
+    "es": "La nave del mercado de pescado de Jagalchi: el pasillo entre los puestos, los vendedores con delantal y la pesca del día a ambos lados."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_01.jpg",
+   "photoAuthor": "Bernard Gagnon"
   },
   {
    "no": 23,
@@ -2104,7 +2184,19 @@
    "night": false,
    "rain": false,
    "addrCn": "釜山 釜山镇区 西面 猪肉汤饭巷",
-   "addrZh": "釜山 釜山鎮區 西面 豬肉湯飯巷"
+   "addrZh": "釜山 釜山鎮區 西面 豬肉湯飯巷",
+   "photoUrl": "/img/ktb/spot-23-busan-dwaeji-gukbap.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A soup bowl with rice drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたご飯入りのスープのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的湯飯碗插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的汤饭碗插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de sopa con arroz dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 24,
@@ -2137,7 +2229,21 @@
     "cn": "海边隧道因边坡加固工程封闭，步道在隧道中段止步。从村庄一侧仅开放蛤蜊台阶至隧道口，每日 09:00–16:00；无法沿海岸步行前往太宗台。上方村内巷弄与咖啡店照常营业。",
     "es": "El túnel costero está cerrado por obras de refuerzo del talud y el paseo termina a mitad del túnel. Desde el pueblo solo está abierto el tramo de las escaleras Kkomak a la boca del túnel, 09:00-16:00 todos los días; no se puede seguir por la costa hasta Taejongdae. Las callejuelas y cafés del pueblo, arriba, siguen abiertos.",
     "kr": "해안터널은 급경사지 정비공사로 통행 불가(터널 중간에서 막힘). 절영해안산책로는 꼬막계단~터널 입구만 09:00~16:00 개방, 태종대 방면 해안 연결은 불가. 위쪽 마을 골목·카페는 정상 영업."
-   }
+   },
+   "photoUrl": "/img/ktb/spot-24-huinnyeoul-culture-village.webp?v=1213g",
+   "photoCredit": "\"Huinnyeoul culture village, Busan on October 25th, 2019\" by Choi2451, CC0 1.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Huinnyeoul_culture_village,_Busan_on_October_25th,_2019.jpg. 크기 조정 및 WebP 변환.",
+   "photoLicense": "CC0 1.0",
+   "photoSpot": {
+    "en": "The cliffside walk of Huinnyeoul Culture Village — the sea and the Namhang bridge below, the village lane along the wall and the hills across the water.",
+    "ja": "白浪（フィンニョル）文化村の崖沿いの道。下に海と南港大橋、壁沿いの村の路地、対岸の山並み。",
+    "tw": "白險灘文化村的懸崖步道：下方是海與南港大橋，沿牆的村落小徑，對岸是山。",
+    "cn": "白险滩文化村的悬崖步道：下方是海与南港大桥，沿墙的村落小径，对岸是山。",
+    "es": "El paseo junto al acantilado de Huinnyeoul: el mar y el puente de Namhang abajo, el callejón del pueblo junto al muro y las colinas al otro lado."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Huinnyeoul_culture_village,_Busan_on_October_25th,_2019.jpg",
+   "photoAuthor": "Choi2451"
   },
   {
    "no": 25,
@@ -2455,7 +2561,21 @@
    "night": false,
    "rain": false,
    "addrCn": "釜山 水营区 广安里海水浴场",
-   "addrZh": "釜山 水營區 廣安裡海水浴場"
+   "addrZh": "釜山 水營區 廣安裡海水浴場",
+   "photoUrl": "/img/ktb/spot-27-gwangalli-beach.webp?v=1213g",
+   "photoCredit": "\"Gwangalli Beach and Gwangan Bridge Busan\" by Masterhatch, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Gwangalli_Beach_and_Gwangan_Bridge_Busan.jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 CC BY-SA 4.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "The waves rolling in at Gwangalli, with Gwangandaegyo bridge low on the horizon and a few sails out on the water.",
+    "ja": "広安里に打ち寄せる波。水平線に広安大橋、沖にはヨットの帆。",
+    "tw": "廣安里拍岸的浪，水平線上躺著廣安大橋，海面上幾片帆影。",
+    "cn": "广安里拍岸的浪，地平线上躺着广安大桥，海面上几片帆影。",
+    "es": "Las olas llegando a Gwangalli, con el puente Gwangandaegyo en el horizonte y algunas velas en el agua."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Gwangalli_Beach_and_Gwangan_Bridge_Busan.jpg",
+   "photoAuthor": "Masterhatch"
   },
   {
    "no": 28,
@@ -2477,7 +2597,21 @@
    "night": false,
    "rain": false,
    "addrCn": "釜山 海云台区 迎月路62街 13",
-   "addrZh": "釜山 海雲臺區 迎月路62街 13"
+   "addrZh": "釜山 海雲臺區 迎月路62街 13",
+   "photoUrl": "/img/ktb/spot-28-haeundae-blueline-sky-capsule.webp?v=1213g",
+   "photoCredit": "\"Sky Capsule train at Haeundae Blueline Park, Busan\" by VN.NguyenDucDuy, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 CC BY-SA 4.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "A Blueline Park sky capsule running along the coastal rail at Haeundae, the sea on one side and the Mipo skyline behind.",
+    "ja": "海雲台の海岸レールを走るブルーラインパークのスカイカプセル。片側は海、後ろに尾浦の街並み。",
+    "tw": "行駛在海雲台海岸鐵道上的藍線公園天空膠囊，一側是海，後方是尾浦的市景。",
+    "cn": "行驶在海云台海岸铁道上的蓝线公园天空胶囊，一侧是海，后方是尾浦的市景。",
+    "es": "Una cápsula del cielo del Blueline Park por el raíl costero de Haeundae, el mar a un lado y el perfil de Mipo detrás."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg",
+   "photoAuthor": "VN.NguyenDucDuy"
   },
   {
    "no": 29,
@@ -2499,7 +2633,19 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 济州市 一徒1洞",
-   "addrZh": "濟州 濟州市 一徒1洞"
+   "addrZh": "濟州 濟州市 一徒1洞",
+   "photoUrl": "/img/ktb/spot-29-jeju-black-pork.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A pork-belly grill drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた焼肉グリルのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的烤肉烤盤插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的烤肉烤盘插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 30,
@@ -2621,7 +2767,21 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 西归浦市 中文洞 2700",
-   "addrZh": "濟州 西歸浦市 中文洞 2700"
+   "addrZh": "濟州 西歸浦市 中文洞 2700",
+   "photoUrl": "/img/ktb/spot-32-jungmun-sanbangsan-area.webp?v=1213g",
+   "photoCredit": "\"Sanbangsan Mountain 01.jpg\" by Bernard Gagnon, CC0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Sanbangsan_Mountain_01.jpg. 크기 조정·크롭 및 WebP 변환.",
+   "photoLicense": "CC0",
+   "photoSpot": {
+    "en": "Sanbangsan's rock face behind the fields of the Jungmun area. The duty-free shop and the spa are inside this district — this is the view, not their buildings.",
+    "ja": "中文（チュンムン）地区の畑の向こうにそびえる山房山。免税店とスパはこの一帯にあり、この写真はその景色で、建物の外観ではありません。",
+    "tw": "中文區田園後方的山房山岩壁。免稅店與溫泉就在這一帶；這張是周邊景色，不是它們的建築外觀。",
+    "cn": "中文区田园后方的山房山岩壁。免税店与温泉就在这一带；这张是周边景色，不是它们的建筑外观。",
+    "es": "La pared rocosa de Sanbangsan tras los campos de la zona de Jungmun. La tienda libre de impuestos y el spa están en este distrito: esto es el paisaje, no sus edificios."
+   },
+   "photoNote": "Area view · not this shop's storefront",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Sanbangsan_Mountain_01.jpg",
+   "photoAuthor": "Bernard Gagnon"
   },
   {
    "no": 33,
@@ -2896,7 +3056,21 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 济州市 翰林邑 翰林路 329-10",
-   "addrZh": "濟州 濟州市 翰林邑 翰林路 329-10"
+   "addrZh": "濟州 濟州市 翰林邑 翰林路 329-10",
+   "photoUrl": "/img/ktb/spot-34-hyeopjae-beach.webp?v=1213g",
+   "photoCredit": "\"Hyeopjae Beach Scenery.jpg\" by Lcarrion88, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Hyeopjae_Beach_Scenery.jpg. 크기 조정·크롭 및 WebP 변환. 이 2차적저작물은 CC BY-SA 4.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "Hyeopjae beach — the pale sand, the turquoise shallows and Biyangdo island on the horizon.",
+    "ja": "挟才（ヒョプチェ）海水浴場。白い砂浜、青緑の浅瀬、水平線に飛揚島。",
+    "tw": "挾才海水浴場：淺色沙灘、碧綠的淺灘、地平線上的飛揚島。",
+    "cn": "挟才海水浴场：浅色沙滩、碧绿的浅滩、地平线上的飞扬岛。",
+    "es": "La playa de Hyeopjae: la arena clara, los bajos turquesa y la isla de Biyangdo en el horizonte."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Hyeopjae_Beach_Scenery.jpg",
+   "photoAuthor": "Lcarrion88"
   },
   {
    "no": 35,
@@ -3018,7 +3192,19 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 中区 乙支路13街 15",
-   "addrZh": "首爾 中區 乙支路13街 15"
+   "addrZh": "首爾 中區 乙支路13街 15",
+   "photoUrl": "/img/ktb/spot-37-euljiro-nogari-alley.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A dried fish and beer drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた干し魚とビールのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的魚乾與啤酒插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的鱼干与啤酒插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de pescado seco y cerveza dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 38,
@@ -3040,7 +3226,19 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 中区 乙支路13街 19",
-   "addrZh": "首爾 中區 乙支路13街 19"
+   "addrZh": "首爾 中區 乙支路13街 19",
+   "photoUrl": "/img/ktb/spot-38-manseon-hof.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A beer mug drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたビールジョッキのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的啤酒杯插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的啤酒杯插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de jarra de cerveza dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 39,
@@ -3062,7 +3260,19 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 中区 水标路 54-1 2楼",
-   "addrZh": "首爾 中區 水標路 54-1 2樓"
+   "addrZh": "首爾 中區 水標路 54-1 2樓",
+   "photoUrl": "/img/ktb/spot-39-euljiro-yangdaejang.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A pork-belly grill drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた焼肉グリルのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的烤肉烤盤插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的烤肉烤盘插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 40,
@@ -3084,7 +3294,19 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 中区 三一大路12街 16-6",
-   "addrZh": "首爾 中區 三一大路12街 16-6"
+   "addrZh": "首爾 中區 三一大路12街 16-6",
+   "photoUrl": "/img/ktb/spot-40-coffee-hanyakbang.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A coffee cup drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたコーヒーカップのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的咖啡杯插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的咖啡杯插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 41,
@@ -3106,7 +3328,21 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 钟路区 钟路 200-4",
-   "addrZh": "首爾 鍾路區 鍾路 200-4"
+   "addrZh": "首爾 鍾路區 鍾路 200-4",
+   "photoUrl": "/img/ktb/spot-41-gwangjang-market.webp?v=1213g",
+   "photoCredit": "\"Dongdaemun Shopping Complex, Seoul 2.jpg\" by kallerna, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_2.jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY-SA 4.0)에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "A food stall in the Gwangjang Market alley — the counter, the trays of noodles and dumplings, the price board above and customers seated along the bench. The market, not this shop's own storefront.",
+    "ja": "広蔵市場の食堂街の一軒。カウンター、麺と餃子の皿、上の値札、長椅子に並ぶ客。市場の風景で、この店の外観そのものではありません。",
+    "tw": "廣藏市場小吃街的一攤：櫃檯、麵與餃子的托盤、上方的價目板、長凳上並排的客人。這是市場景象，不是這家店本身的門面。",
+    "cn": "广藏市场小吃街的一摊：柜台、面与饺子的托盘、上方的价目板、长凳上并排的客人。这是市场景象，不是这家店本身的门面。",
+    "es": "Un puesto del callejón de comida del mercado de Gwangjang: la barra, las bandejas de fideos y empanadillas, el cartel de precios y los clientes en el banco. Es el mercado, no la fachada de este local."
+   },
+   "photoNote": "Area view · not this shop's storefront",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_2.jpg",
+   "photoAuthor": "kallerna"
   },
   {
    "no": 42,
@@ -3128,7 +3364,21 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 中区 东湖路37街 20",
-   "addrZh": "首爾 中區 東湖路37街 20"
+   "addrZh": "首爾 中區 東湖路37街 20",
+   "photoUrl": "/img/ktb/spot-42-bangsan-market.webp?v=1213g",
+   "photoCredit": "\"방산시장 (3).jpg\" by UniCon, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5_(3).jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY-SA 4.0)에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "A lane inside Bangsan Market — the stalls and cart under the signboards, boxes stacked along the shopfronts and the market's sidestreet running back.",
+    "ja": "方山市場の路地。看板の下の屋台と台車、店先に積まれた箱、奥へ続く市場の横丁。",
+    "tw": "芳山市場的巷弄：招牌下的攤位與推車、店前堆疊的箱子、往裡延伸的市場小巷。",
+    "cn": "芳山市场的巷弄：招牌下的摊位与推车、店前堆叠的箱子、往里延伸的市场小巷。",
+    "es": "Un callejón del mercado de Bangsan: los puestos y el carro bajo los rótulos, cajas apiladas en las fachadas y la travesía del mercado hacia el fondo."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5_(3).jpg",
+   "photoAuthor": "UniCon"
   },
   {
    "no": 43,
@@ -3200,7 +3450,21 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 中区 明洞街 25-11",
-   "addrZh": "首爾 中區 明洞街 25-11"
+   "addrZh": "首爾 中區 明洞街 25-11",
+   "photoUrl": "/img/ktb/spot-44-myeongdong-street.webp?v=1213g",
+   "photoCredit": "\"Seoul-Myeongdong-02.jpg\" by by thelearnr, CC BY 2.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Seoul-Myeongdong-02.jpg. 크기 조정 및 WebP 변환.",
+   "photoLicense": "CC BY 2.0",
+   "photoSpot": {
+    "en": "The Myeongdong shopping street in winter — the shop signs overhead, the crowd along the pavement. The street, not Miseongok's own storefront.",
+    "ja": "冬の明洞の商店街。頭上に店の看板、歩道を埋める人波。通りの風景で、味成屋（ミソンオク）の店先そのものではありません。",
+    "tw": "冬天的明洞商店街：頭上的店家招牌、人行道上的人潮。這是街景，不是美成屋本身的門面。",
+    "cn": "冬天的明洞商店街：头上的店家招牌、人行道上的人潮。这是街景，不是美成屋本身的门面。",
+    "es": "La calle comercial de Myeongdong en invierno: los rótulos sobre la acera y la multitud. Es la calle, no la fachada del restaurante Miseongok."
+   },
+   "photoNote": "Area view · not this shop's storefront",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Seoul-Myeongdong-02.jpg",
+   "photoAuthor": "by thelearnr"
   },
   {
    "no": 45,
@@ -3222,7 +3486,19 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 城东区 峨嵯山路9街 8",
-   "addrZh": "首爾 城東區 峨嵯山路9街 8"
+   "addrZh": "首爾 城東區 峨嵯山路9街 8",
+   "photoUrl": "/img/ktb/spot-45-onion-seongsu.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A croissant and coffee drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたクロワッサンとコーヒーのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的可頌與咖啡插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的可颂与咖啡插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de croissant y café dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 46,
@@ -3294,7 +3570,19 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 城东区 圣水站 手工鞋街",
-   "addrZh": "首爾 城東區 聖水站 手工鞋街"
+   "addrZh": "首爾 城東區 聖水站 手工鞋街",
+   "photoUrl": "/img/ktb/spot-47-seongsu-shoe-street.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A handmade sneaker drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたスニーカーのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的手作球鞋插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的手工球鞋插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de zapatilla artesanal dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 48,
@@ -3366,7 +3654,19 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 城东区 上院1街 26",
-   "addrZh": "首爾 城東區 上院1街 26"
+   "addrZh": "首爾 城東區 上院1街 26",
+   "photoUrl": "/img/ktb/spot-49-daeseong-galbi.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A pork-belly grill drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた焼肉グリルのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的烤肉烤盤插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的烤肉烤盘插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 50,
@@ -3450,7 +3750,19 @@
     "cn": "12 月 17 日（周四）全层包场，临时歇业（Burberry 节庆接管结束的次日）。地图标注自 12 月中起也把周四列为休息日，周四前往前请先确认；其他日子 12:00–24:00。",
     "es": "Cierra todas las plantas el jueves 17 de diciembre por un alquiler privado del edificio completo (el día después de que acabe el takeover festivo de Burberry). La ficha del mapa también marca el jueves como día de cierre desde mediados de diciembre: confirma antes de ir un jueves; el resto de días abre 12:00–24:00.",
     "kr": "12월 17일(목)은 전 층 단체대관으로 임시 휴점합니다(버버리 페스티브 테이크오버 종료 다음 날). 지도 표기도 12월 중순부터 목요일을 휴무로 적고 있어 목요일 방문 전 확인이 필요합니다. 그 외 요일은 12:00~24:00."
-   }
+   },
+   "photoUrl": "/img/ktb/spot-51-seoul-brewery-seongsu.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A beer mug drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたビールジョッキのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的啤酒杯插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的啤酒杯插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de jarra de cerveza dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 52,
@@ -3472,7 +3784,21 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 城东区 练兵场街",
-   "addrZh": "首爾 城東區 練兵場街"
+   "addrZh": "首爾 城東區 練兵場街",
+   "photoUrl": "/img/ktb/spot-52-yeonmujang-gil.webp?v=1213g",
+   "photoCredit": "\"성수 연무장길 거리.jpg\" by Hyoin (WMKR), CC0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%88%98_%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8_%EA%B1%B0%EB%A6%AC.jpg. 크기 조정 및 WebP 변환.",
+   "photoLicense": "CC0",
+   "photoSpot": {
+    "en": "Yeonmujang-gil in Seongsu — the vintage-shop signboards on the left, the new office block on the right and shoppers along the open street.",
+    "ja": "聖水（ソンス）の延武場（ヨンムジャン）通り。左にヴィンテージショップの看板、右に新しいオフィスビル、開けた道を行く人々。",
+    "tw": "聖水的練武場街：左邊是古著店的招牌，右邊是新辦公大樓，開闊的街道上有人走動。",
+    "cn": "圣水的练武场街：左边是古着店的招牌，右边是新办公大楼，开阔的街道上有人走动。",
+    "es": "Yeonmujang-gil en Seongsu: los rótulos de las tiendas vintage a la izquierda, el nuevo bloque de oficinas a la derecha y gente por la calle abierta."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%88%98_%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8_%EA%B1%B0%EB%A6%AC.jpg",
+   "photoAuthor": "Hyoin (WMKR)"
   },
   {
    "no": 53,
@@ -3544,7 +3870,19 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 永登浦区 国际金融路 86 1楼",
-   "addrZh": "首爾 永登浦區 國際金融路 86 1樓"
+   "addrZh": "首爾 永登浦區 國際金融路 86 1樓",
+   "photoUrl": "/img/ktb/spot-54-sohojeong-yeouido.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A noodle bowl drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた麺の器のイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的麵碗插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的面碗插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de fideos dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 55,
@@ -3666,7 +4004,21 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 永登浦区 汝矣岛洞 4-9",
-   "addrZh": "首爾 永登浦區 汝矣島洞 4-9"
+   "addrZh": "首爾 永登浦區 汝矣島洞 4-9",
+   "photoUrl": "/img/ktb/spot-57-saetgang-eco-park.webp?v=1213g",
+   "photoCredit": "\"여의도한강공원샛강생태공원문화다리 12.jpg\" by Sunghyun, CC BY 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:%EC%97%AC%EC%9D%98%EB%8F%84%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%EC%83%9B%EA%B0%95%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90%EB%AC%B8%ED%99%94%EB%8B%A4%EB%A6%AC_12.jpg. 크기 조정 및 WebP 변환.",
+   "photoLicense": "CC BY 4.0",
+   "photoSpot": {
+    "en": "The pond at Saetgang Eco Park — still water, the reeds and bare trees along the bank and the city towers showing above the treeline.",
+    "ja": "セッカン生態公園の池。静かな水面、岸の葦と冬木、木立の上に都心の塔。",
+    "tw": "샛강生態公園的池塘：靜止的水面、岸邊的蘆葦與落葉樹、樹梢上方露出的市區高樓。",
+    "cn": "샛강生态公园的池塘：静止的水面、岸边的芦苇与落叶树、树梢上方露出的市区高楼。",
+    "es": "El estanque del parque ecológico de Saetgang: el agua quieta, los juncos y los árboles sin hojas de la orilla y las torres de la ciudad sobre la línea de árboles."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%97%AC%EC%9D%98%EB%8F%84%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%EC%83%9B%EA%B0%95%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90%EB%AC%B8%ED%99%94%EB%8B%A4%EB%A6%AC_12.jpg",
+   "photoAuthor": "Sunghyun"
   },
   {
    "no": 58,
@@ -3962,7 +4314,19 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 钟路区 紫霞门路7街 55",
-   "addrZh": "首爾 鍾路區 紫霞門路7街 55"
+   "addrZh": "首爾 鍾路區 紫霞門路7街 55",
+   "photoUrl": "/img/ktb/spot-63-daeo-bookstore.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A open book and coffee drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた開いた本とコーヒーのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的攤開的書與咖啡插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的摊开的书与咖啡插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de libro abierto y café dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 64,
@@ -3984,7 +4348,21 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 钟路区 紫霞门路5街 5",
-   "addrZh": "首爾 鍾路區 紫霞門路5街 5"
+   "addrZh": "首爾 鍾路區 紫霞門路5街 5",
+   "photoUrl": "/img/ktb/spot-64-tosokchon-samgyetang.webp?v=1213g",
+   "photoCredit": "\"Malbok Tosokchon Samgyetang 04 (28730504880).jpg\" by Republic of Korea from Seoul, Republic of Korea, CC BY-SA 2.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Malbok_Tosokchon_Samgyetang_04_(28730504880).jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY-SA 2.0)에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 2.0",
+   "photoSpot": {
+    "en": "A bowl of samgyetang at Tosokchon — the whole chicken in its milky broth, ginseng and jujube showing, scallions on top.",
+    "ja": "土俗村の参鶏湯。白濁したスープに丸鶏、高麗人参とナツメがのぞき、上に薬味の葱。",
+    "tw": "土俗村的蔘雞湯：乳白湯頭裡的全雞，露出人蔘與紅棗，上頭撒著蔥花。",
+    "cn": "土俗村的人参鸡汤：乳白汤头里的整鸡，露出人参与红枣，上头撒着葱花。",
+    "es": "Un cuenco de samgyetang en Tosokchon: el pollo entero en su caldo lechoso, el ginseng y el jujube a la vista y cebolleta por encima."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Malbok_Tosokchon_Samgyetang_04_(28730504880).jpg",
+   "photoAuthor": "Republic of Korea from Seoul, Republic of Korea"
   },
   {
    "no": 65,
@@ -4156,7 +4534,21 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 钟路区 仁寺洞街 44",
-   "addrZh": "首爾 鍾路區 仁寺洞街 44"
+   "addrZh": "首爾 鍾路區 仁寺洞街 44",
+   "photoUrl": "/img/ktb/spot-68-ssamziegil.webp?v=1213g",
+   "photoCredit": "\"Ssamzigil in Insadong.jpg\" by Christian Bolz (크리스티안 볼츠), CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Ssamzigil_in_Insadong.jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY-SA 4.0)에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "Ssamzigil from above — the courtyard between the four wings, the shop signs around it, the stalls on the ground floor and visitors walking the spiral.",
+    "ja": "上から見たサムジキル。4つの棟に囲まれた中庭、周りの店の看板、1階の屋台、螺旋を歩く人々。",
+    "tw": "從上方看쌈지길：四棟樓圍出的中庭、四周的店家招牌、一樓的攤位、沿著迴廊走動的遊客。",
+    "cn": "从上方看쌈지길：四栋楼围出的中庭、四周的店家招牌、一楼的摊位、沿着回廊走动的游客。",
+    "es": "Ssamzigil desde arriba: el patio entre las cuatro alas, los rótulos de las tiendas alrededor, los puestos de la planta baja y los visitantes recorriendo la rampa."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Ssamzigil_in_Insadong.jpg",
+   "photoAuthor": "Christian Bolz (크리스티안 볼츠)"
   },
   {
    "no": 69,
@@ -4178,7 +4570,19 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 钟路区 桂洞街 5",
-   "addrZh": "首爾 鍾路區 桂洞街 5"
+   "addrZh": "首爾 鍾路區 桂洞街 5",
+   "photoUrl": "/img/ktb/spot-69-onion-anguk.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A coffee cup drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたコーヒーカップのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的咖啡杯插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的咖啡杯插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 70,
@@ -4435,7 +4839,21 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 麻浦区 圃隐路6街 27",
-   "addrZh": "首爾 麻浦區 圃隱路6街 27"
+   "addrZh": "首爾 麻浦區 圃隱路6街 27",
+   "photoUrl": "/img/ktb/spot-71-mangwon-market.webp?v=1213g",
+   "photoCredit": "\"Mercado Mangwon en Seúl.jpg\" by Enamoradadecorea, CC0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Mercado_Mangwon_en_Se%C3%BAl.jpg. 크기 조정 및 WebP 변환.",
+   "photoLicense": "CC0",
+   "photoSpot": {
+    "en": "A seafood stall at Mangwon Market — the snow crabs and shellfish laid out on the blue counter with the price tags in front.",
+    "ja": "望遠（マンウォン）市場の鮮魚店。青い台に並ぶズワイガニと貝、手前に値札。",
+    "tw": "望遠市場的海鮮攤：藍色檯面上排著雪蟹與貝類，前方是價目牌。",
+    "cn": "望远市场的海鲜摊：蓝色台面上排着雪蟹与贝类，前方是价目牌。",
+    "es": "Un puesto de marisco del mercado de Mangwon: los cangrejos y las conchas sobre el mostrador azul con las etiquetas de precio delante."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Mercado_Mangwon_en_Se%C3%BAl.jpg",
+   "photoAuthor": "Enamoradadecorea"
   },
   {
    "no": 72,
@@ -4457,7 +4875,21 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 麻浦区 望远1洞 麻浦渡口路 467",
-   "addrZh": "首爾 麻浦區 望遠1洞 麻浦渡口路 467"
+   "addrZh": "首爾 麻浦區 望遠1洞 麻浦渡口路 467",
+   "photoUrl": "/img/ktb/spot-72-mangwon-hangang-park.webp?v=1213g",
+   "photoCredit": "\"Mangwon Hangang Park.png\" by Brit in Seoul, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Mangwon_Hangang_Park.png. 크기 조정 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY-SA 4.0)에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "The riverside path at Mangwon Hangang Park — the mown verge, the young trees along the fence and the Han with the far bank behind.",
+    "ja": "望遠漢江公園の川沿いの道。刈られた土手、柵沿いの若木、向こうに漢江と対岸。",
+    "tw": "望遠漢江公園的河岸步道：修剪過的草坡、柵欄邊的小樹、後方是漢江與對岸。",
+    "cn": "望远汉江公园的河岸步道：修剪过的草坡、栅栏边的小树、后方是汉江与对岸。",
+    "es": "El camino junto al río en el parque Mangwon Hangang: la hierba segada, los árboles jóvenes junto a la valla y el Han con la orilla opuesta detrás."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Mangwon_Hangang_Park.png",
+   "photoAuthor": "Brit in Seoul"
   },
   {
    "no": 73,
@@ -4479,7 +4911,19 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 麻浦区 世界杯路12街 11",
-   "addrZh": "首爾 麻浦區 世界盃路12街 11"
+   "addrZh": "首爾 麻浦區 世界盃路12街 11",
+   "photoUrl": "/img/ktb/spot-73-anthracite-seogyo.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A coffee cup drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたコーヒーカップのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的咖啡杯插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的咖啡杯插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 74,
@@ -4817,7 +5261,19 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 麻浦区 上水洞",
-   "addrZh": "首爾 麻浦區 上水洞"
+   "addrZh": "首爾 麻浦區 上水洞",
+   "photoUrl": "/img/ktb/spot-76-sangsu-cafe-street.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A coffee cup drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたコーヒーカップのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的咖啡杯插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的咖啡杯插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 77,
@@ -4839,7 +5295,21 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 龙山区 梨泰院洞 210-65",
-   "addrZh": "首爾 龍山區 梨泰院洞 210-65"
+   "addrZh": "首爾 龍山區 梨泰院洞 210-65",
+   "photoUrl": "/img/ktb/spot-77-gyeongnidan-gil.webp?v=1213g",
+   "photoCredit": "\"Itaewon Gyeongnidan-gil.JPG\" by Shinae Hyun, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Itaewon_Gyeongnidan-gil.JPG. 크기 조정 및 WebP 변환. 이 2차적저작물은 동일 라이선스(CC BY-SA 4.0)에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "Gyeongnidan-gil — the low shopfronts and cafés on both sides, signs stacked up the building fronts and people walking the slope.",
+    "ja": "經理団（キョンニダン）通り。両側に低い店先とカフェ、建物に重なる看板、坂を行く人々。",
+    "tw": "經理團街：兩側的低矮店面與咖啡館、建築立面上層層疊疊的招牌、走在坡道上的人。",
+    "cn": "经理团街：两侧的低矮店面与咖啡馆、建筑立面上层层叠叠的招牌、走在坡道上的人。",
+    "es": "Gyeongnidan-gil: los locales bajos y cafeterías a ambos lados, los rótulos apilados en las fachadas y la gente subiendo la cuesta."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Itaewon_Gyeongnidan-gil.JPG",
+   "photoAuthor": "Shinae Hyun"
   },
   {
    "no": 78,
@@ -4861,7 +5331,19 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 龙山区 梨泰院路55街 60-16",
-   "addrZh": "首爾 龍山區 梨泰院路55街 60-16"
+   "addrZh": "首爾 龍山區 梨泰院路55街 60-16",
+   "photoUrl": "/img/ktb/spot-78-leeum-museum.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A framed artwork drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた額装作品のイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的館藏畫框插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的馆藏画框插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de obra enmarcada dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 79,
@@ -5105,7 +5587,19 @@
     "cn": "仅部分开放：蛤蜊台阶至白浅滩海岸隧道口每日 09:00–16:00。隧道之后路段因边坡加固工程封闭（影岛区厅公告），无法全程走完 3 公里至太宗台。",
     "es": "Solo una parte está abierta: del tramo de las escaleras Kkomak a la boca del túnel de Huinnyeoul, 09:00-16:00 todos los días. El tramo tras el túnel está cerrado por obras de refuerzo (aviso del distrito de Yeongdo), así que no se pueden recorrer los 3 km hasta Taejongdae.",
     "kr": "부분 개방: 꼬막계단~흰여울 해안터널 입구만 매일 09:00~16:00. 터널 뒤 구간은 급경사지 정비공사로 차단(영도구청 공지)되어 태종대까지 3km 완주 불가."
-   }
+   },
+   "photoUrl": "/img/ktb/spot-83-jeoryeong-coastal-walk.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A coastal path drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた海岸の遊歩道のイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的海岸步道插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的海岸步道插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de sendero costero dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 84,
@@ -5127,7 +5621,21 @@
    "night": true,
    "rain": false,
    "addrCn": "釜山 西区 松岛海水浴场",
-   "addrZh": "釜山 西區 松島海水浴場"
+   "addrZh": "釜山 西區 松島海水浴場",
+   "photoUrl": "/img/ktb/spot-84-songdo-beach.webp?v=1213g",
+   "photoCredit": "\"Busan - Songdo beach\" by Michiel1972, CC BY-SA 3.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Busan_-_Songdo_beach.jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 CC BY-SA 3.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 3.0",
+   "photoSpot": {
+    "en": "Songdo beach — the wide sand, the shallow water and the high-rises of the Songdo reclamation lined up behind.",
+    "ja": "松島（ソンド）海水浴場。広い砂浜、浅い海、後ろに並ぶ松島埋立地の高層ビル。",
+    "tw": "松島海水浴場：寬闊的沙灘、淺淺的海水、後方成排的松島填海區高樓。",
+    "cn": "松岛海水浴场：宽阔的沙滩、浅浅的海水、后方成排的松岛填海区高楼。",
+    "es": "La playa de Songdo: la arena ancha, el agua somera y los rascacielos del relleno de Songdo alineados detrás."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Busan_-_Songdo_beach.jpg",
+   "photoAuthor": "Michiel1972"
   },
   {
    "no": 85,
@@ -5149,7 +5657,21 @@
    "night": true,
    "rain": false,
    "addrCn": "釜山 中区 龟德路 58-1",
-   "addrZh": "釜山 中區 龜德路 58-1"
+   "addrZh": "釜山 中區 龜德路 58-1",
+   "photoUrl": "/img/ktb/spot-85-biff-square.webp?v=1213g",
+   "photoCredit": "\"BIFF Square in Busan\" by Christophe95, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:BIFF_Square_in_Busan.jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 CC BY-SA 4.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "BIFF Square — the paved plaza with its lettering underfoot, the seed-hotteok carts with their striped umbrellas and the shoppers around them. The square, not one stall's storefront.",
+    "ja": "BIFF広場。地面の文字が刻まれた広場、縞模様のパラソルを立てた種ホットクの屋台、その周りの人々。広場の風景で、特定の店の店先ではありません。",
+    "tw": "BIFF廣場：地面刻著字樣的廣場、撐著條紋傘的種子糖餅攤車、周圍的人潮。這是廣場景象，不是某一攤的門面。",
+    "cn": "BIFF广场：地面刻着字样的广场、撑着条纹伞的种子糖饼摊车、周围的人潮。这是广场景象，不是某一摊的门面。",
+    "es": "La plaza BIFF: el suelo con las letras, los carros de hotteok de semillas con sus sombrillas a rayas y la gente alrededor. Es la plaza, no la fachada de un puesto."
+   },
+   "photoNote": "Area view · not this shop's storefront",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:BIFF_Square_in_Busan.jpg",
+   "photoAuthor": "Christophe95"
   },
   {
    "no": 86,
@@ -5171,7 +5693,19 @@
    "night": true,
    "rain": true,
    "addrCn": "釜山 釜山镇区 东川路 92",
-   "addrZh": "釜山 釜山鎮區 東川路 92"
+   "addrZh": "釜山 釜山鎮區 東川路 92",
+   "photoUrl": "/img/ktb/spot-86-jeonpo-cafe-street.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A coffee cup drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたコーヒーカップのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的咖啡杯插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的咖啡杯插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 87,
@@ -5193,7 +5727,19 @@
    "night": false,
    "rain": true,
    "addrCn": "釜山 影岛区 太宗路99街 36",
-   "addrZh": "釜山 影島區 太宗路99街 36"
+   "addrZh": "釜山 影島區 太宗路99街 36",
+   "photoUrl": "/img/ktb/spot-87-samjin-eomuk.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A fish-cake skewer drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた練り物の串のイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的魚板串插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的鱼饼串插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de brocheta de pastel de pescado dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 88,
@@ -5215,7 +5761,21 @@
    "night": true,
    "rain": false,
    "addrCn": "釜山 南区 大渊洞 山50-1",
-   "addrZh": "釜山 南區 大淵洞 山50-1"
+   "addrZh": "釜山 南區 大淵洞 山50-1",
+   "photoUrl": "/img/ktb/spot-88-hwangnyeongsan-view.webp?v=1213g",
+   "photoCredit": "\"Landscape of Busan from Hwangryeongsan\" by Choi2451, CC0 1.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Landscape_of_Busan_from_Hwangryeongsan.jpg. 크기 조정 및 WebP 변환.",
+   "photoLicense": "CC0 1.0",
+   "photoSpot": {
+    "en": "The view from Hwangnyeongsan — the green ridge in front, Busan's downtown and the harbour spread out below. The mountain, not the beacon tower itself.",
+    "ja": "荒嶺山（ファンニョンサン）からの眺め。手前に緑の尾根、下に釜山の都心と港。山からの景色で、烽燧台そのものではありません。",
+    "tw": "荒嶺山的展望：前方是綠色稜線，下方展開釜山市區與港口。這是山上的景色，不是烽燧台本身。",
+    "cn": "荒岭山的展望：前方是绿色山脊，下方展开釜山市区与港口。这是山上的景色，不是烽燧台本身。",
+    "es": "La vista desde Hwangnyeongsan: la cresta verde delante y el centro de Busan con el puerto extendidos abajo. Es la montaña, no la torre de señales."
+   },
+   "photoNote": "Area view · not this shop's storefront",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_of_Busan_from_Hwangryeongsan.jpg",
+   "photoAuthor": "Choi2451"
   },
   {
    "no": 89,
@@ -5237,7 +5797,21 @@
    "night": false,
    "rain": false,
    "addrCn": "釜山 釜山镇区 市民公园路 73",
-   "addrZh": "釜山 釜山鎮區 市民公園路 73"
+   "addrZh": "釜山 釜山鎮區 市民公園路 73",
+   "photoUrl": "/img/ktb/spot-89-busan-citizens-park.webp?v=1213g",
+   "photoCredit": "\"Busan Citizens Park \"mirror pond\"\" by Vichycombo, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Busan_Citizens_Park_%22mirror_pond%22.jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 CC BY-SA 4.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "The mirror pond at Busan Citizens Park — the wooden boardwalk across the water, the reeds and the apartment towers rising over the trees.",
+    "ja": "釜山市民公園の鏡池。水面を渡る木の遊歩道、葦、木々の上にそびえるマンション群。",
+    "tw": "釜山市民公園的鏡池：跨越水面的木棧道、蘆葦、樹梢上高聳的公寓大樓。",
+    "cn": "釜山市民公园的镜池：跨越水面的木栈道、芦苇、树梢上高耸的公寓大楼。",
+    "es": "El estanque espejo del parque de los Ciudadanos de Busan: la pasarela de madera sobre el agua, los juncos y las torres de viviendas sobre los árboles."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Busan_Citizens_Park_%22mirror_pond%22.jpg",
+   "photoAuthor": "Vichycombo"
   },
   {
    "no": 90,
@@ -5259,7 +5833,21 @@
    "night": true,
    "rain": true,
    "addrCn": "釜山 海云台区 龟南路41街 22-1",
-   "addrZh": "釜山 海雲臺區 龜南路41街 22-1"
+   "addrZh": "釜山 海雲臺區 龜南路41街 22-1",
+   "photoUrl": "/img/ktb/spot-90-haeundae-market.webp?v=1213g",
+   "photoCredit": "\"Haeundae market (해운대시장)\" by HappyMidnight, CC BY-SA 3.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Haeundae_market_(%ED%95%B4%EC%9A%B4%EB%8C%80%EC%8B%9C%EC%9E%A5).JPG. 크기 조정 및 WebP 변환. 이 2차적저작물은 CC BY-SA 3.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 3.0",
+   "photoSpot": {
+    "en": "Haeundae Market at night — the alley under the green signboards, the lit stalls on both sides and shoppers walking between them.",
+    "ja": "夜の海雲台市場。緑の看板が並ぶ路地、両側に灯りのついた店、その間を行く人々。",
+    "tw": "夜晚的海雲台市場：綠色招牌下的巷子、兩側亮著燈的攤位、穿梭其中的客人。",
+    "cn": "夜晚的海云台市场：绿色招牌下的巷子、两侧亮着灯的摊位、穿梭其中的客人。",
+    "es": "El mercado de Haeundae de noche: el callejón bajo los rótulos verdes, los puestos iluminados a ambos lados y la gente caminando entre ellos."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Haeundae_market_(%ED%95%B4%EC%9A%B4%EB%8C%80%EC%8B%9C%EC%9E%A5).JPG",
+   "photoAuthor": "HappyMidnight"
   },
   {
    "no": 91,
@@ -5281,7 +5869,19 @@
    "night": true,
    "rain": false,
    "addrCn": "釜山 海云台区 海云台海边路 333",
-   "addrZh": "釜山 海雲臺區 海雲臺海邊路 333"
+   "addrZh": "釜山 海雲臺區 海雲臺海邊路 333",
+   "photoUrl": "/img/ktb/spot-91-haeundae-amso-galbi.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A pork-belly grill drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた焼肉グリルのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的烤肉烤盤插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的烤肉烤盘插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 92,
@@ -5353,7 +5953,21 @@
    "night": false,
    "rain": false,
    "addrCn": "釜山 海云台区 松亭海水浴场",
-   "addrZh": "釜山 海雲臺區 松亭海水浴場"
+   "addrZh": "釜山 海雲臺區 松亭海水浴場",
+   "photoUrl": "/img/ktb/spot-93-songjeong-beach.webp?v=1213g",
+   "photoCredit": "\"Songjeong Beach\" by Andrewssi2, CC BY-SA 3.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Songjeong_Beach.jpg. 크기 조정 및 WebP 변환. 이 2차적저작물은 CC BY-SA 3.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 3.0",
+   "photoSpot": {
+    "en": "Songjeong beach — the surfboards and kayaks lined up on the sand at the back of the beach, the sea and the headland beyond.",
+    "ja": "松亭（ソンジョン）海水浴場。砂浜の奥に並ぶサーフボードとカヤック、その先に海と岬。",
+    "tw": "松亭海水浴場：沙灘後方整排的衝浪板與獨木舟，遠方是海與岬角。",
+    "cn": "松亭海水浴场：沙滩后方整排的冲浪板与独木舟，远方是海与岬角。",
+    "es": "La playa de Songjeong: las tablas de surf y los kayaks alineados en la arena del fondo, el mar y el cabo más allá."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Songjeong_Beach.jpg",
+   "photoAuthor": "Andrewssi2"
   },
   {
    "no": 94,
@@ -5375,7 +5989,19 @@
    "night": true,
    "rain": true,
    "addrCn": "釜山 釜山镇区 西田路 25",
-   "addrZh": "釜山 釜山鎮區 西田路 25"
+   "addrZh": "釜山 釜山鎮區 西田路 25",
+   "photoUrl": "/img/ktb/spot-94-seomyeon-milmyeon.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A noodle bowl drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた麺の器のイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的麵碗插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的面碗插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de fideos dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 95,
@@ -5447,7 +6073,21 @@
    "night": false,
    "rain": true,
    "addrCn": "济州 济州市 旧左邑 万丈窟路 182",
-   "addrZh": "濟州 濟州市 舊左邑 萬丈窟路 182"
+   "addrZh": "濟州 濟州市 舊左邑 萬丈窟路 182",
+   "photoUrl": "/img/ktb/spot-96-manjanggul-lava-tube.webp?v=1213g",
+   "photoCredit": "\"Jeju-Manjanggul Lava Tube.jpg\" by Olga Lipunova, CC BY-SA 3.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Jeju-Manjanggul_Lava_Tube.jpg. 크기 조정·크롭 및 WebP 변환. 이 2차적저작물은 CC BY-SA 3.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 3.0",
+   "photoSpot": {
+    "en": "Inside Manjanggul — the lava tube's ribbed walls closing overhead, the wet floor and the lit walkway running into the dark.",
+    "ja": "万丈窟の内部。頭上に迫る溶岩トンネルの襞、濡れた床、暗がりへ続く照明付きの道。",
+    "tw": "萬丈窟內部：頭頂收攏的熔岩隧道皺壁、潮濕的地面、通往黑暗的照明步道。",
+    "cn": "万丈窟内部：头顶收拢的熔岩隧道皱壁、潮湿的地面、通往黑暗的照明步道。",
+    "es": "Dentro de Manjanggul: las paredes estriadas del tubo de lava cerrándose arriba, el suelo húmedo y la pasarela iluminada hacia la oscuridad."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Jeju-Manjanggul_Lava_Tube.jpg",
+   "photoAuthor": "Olga Lipunova"
   },
   {
    "no": 97,
@@ -5519,7 +6159,21 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 济州市 旧左邑 终达里 龙眼岳",
-   "addrZh": "濟州 濟州市 舊左邑 終達裡 龍眼嶽"
+   "addrZh": "濟州 濟州市 舊左邑 終達裡 龍眼嶽",
+   "photoUrl": "/img/ktb/spot-98-yongnuni-oreum.webp?v=1213g",
+   "photoCredit": "\"용눈이오름 (2018.05.08).jpg\" by Y-S.Ko, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84_(2018.05.08).jpg. 크기 조정·크롭 및 WebP 변환. 이 2차적저작물은 CC BY-SA 4.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "Yongnuni Oreum — the grassy slope of the crater rising to the rim, the bare earth showing through and the sky above.",
+    "ja": "龍臥岳（ヨンヌニオルム）。火口の草の斜面が縁へと立ち上がり、所々に土が見え、上に空。",
+    "tw": "龍눈이오름：火山口的草坡向上延伸到稜線，露出泥土，上方是天空。",
+    "cn": "龙눈이오름：火山口的草坡向上延伸到山脊，露出泥土，上方是天空。",
+    "es": "Yongnuni Oreum: la ladera de hierba del cráter subiendo hasta el borde, la tierra desnuda a la vista y el cielo encima."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84_(2018.05.08).jpg",
+   "photoAuthor": "Y-S.Ko"
   },
   {
    "no": 99,
@@ -5541,7 +6195,21 @@
    "night": true,
    "rain": true,
    "addrCn": "济州 西归浦市 中央路62街 18",
-   "addrZh": "濟州 西歸浦市 中央路62街 18"
+   "addrZh": "濟州 西歸浦市 中央路62街 18",
+   "photoUrl": "/img/ktb/spot-99-seogwipo-maeil-olle-market.webp?v=1213g",
+   "photoCredit": "\"Seogwipo Maeil Olle Market 09.jpg\" by Seefooddiet, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Seogwipo_Maeil_Olle_Market_09.jpg. 크기 조정·크롭 및 WebP 변환. 이 2차적저작물은 CC BY-SA 4.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "Seogwipo Maeil Olle Market — the covered arcade running back between the shop rows, the signboards and the food stalls along the aisle.",
+    "ja": "西帰浦毎日オレ市場。店の列の間を奥へ続くアーケード、看板、通路沿いの食堂。",
+    "tw": "西歸浦每日偶來市場：兩排店家之間往裡延伸的拱廊、招牌、沿著通道的熟食攤。",
+    "cn": "西归浦每日偶来市场：两排店家之间往里延伸的拱廊、招牌、沿着通道的熟食摊。",
+    "es": "El mercado Maeil Olle de Seogwipo: la galería cubierta hacia el fondo entre las hileras de tiendas, los rótulos y los puestos de comida."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Seogwipo_Maeil_Olle_Market_09.jpg",
+   "photoAuthor": "Seefooddiet"
   },
   {
    "no": 100,
@@ -5563,7 +6231,21 @@
    "night": true,
    "rain": false,
    "addrCn": "济州 西归浦市 南星中路 天地渊瀑布",
-   "addrZh": "濟州 西歸浦市 南星中路 天地淵瀑布"
+   "addrZh": "濟州 西歸浦市 南星中路 天地淵瀑布",
+   "photoUrl": "/img/ktb/spot-100-cheonjiyeon-waterfall.webp?v=1213g",
+   "photoCredit": "\"Cheonjiyeon Waterfall.JPG\" by Abasaa, Public domain, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:Cheonjiyeon_Waterfall.JPG. 크기 조정·크롭 및 WebP 변환.",
+   "photoLicense": "Public domain",
+   "photoSpot": {
+    "en": "Cheonjiyeon waterfall — the single column of water dropping into the pool, the wet rock walls and the forest crowding the top.",
+    "ja": "天地淵（チョンジヨン）瀑布。一本の水流が滝壺へ落ち、濡れた岩壁と上の森。",
+    "tw": "天地淵瀑布：一道水流落入潭中，濕潤的岩壁，上方是茂密的森林。",
+    "cn": "天地渊瀑布：一道水流落入潭中，湿润的岩壁，上方是茂密的森林。",
+    "es": "La cascada de Cheonjiyeon: la columna de agua cayendo en la poza, las paredes de roca mojada y el bosque apretado arriba."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Cheonjiyeon_Waterfall.JPG",
+   "photoAuthor": "Abasaa"
   },
   {
    "no": 101,
@@ -5585,7 +6267,19 @@
    "night": false,
    "rain": true,
    "addrCn": "济州 济州市 汉谷岩路 46",
-   "addrZh": "濟州 濟州市 漢谷巖路 46"
+   "addrZh": "濟州 濟州市 漢谷巖路 46",
+   "photoUrl": "/img/ktb/spot-101-jamae-guksu.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A noodle bowl drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いた麺の器のイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的麵碗插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的面碗插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de fideos dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 102,
@@ -5607,7 +6301,19 @@
    "night": false,
    "rain": true,
    "addrCn": "济州 济州市 御营街 45-6",
-   "addrZh": "濟州 濟州市 御營街 45-6"
+   "addrZh": "濟州 濟州市 御營街 45-6",
+   "photoUrl": "/img/ktb/spot-102-kim-hee-seon-momguk.webp?v=1213g",
+   "photoCredit": "Illustration (Korea Travel Bible)",
+   "photoLicense": "Illustration (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Illustrative icon · not a storefront photo. A soup bowl with rice drawn for this listing.",
+    "ja": "イラストアイコン · 店舗の写真ではありません。この掲載用に描いたご飯入りのスープのイラストです。",
+    "tw": "插畫圖示 · 不是店家照片。為本頁繪製的湯飯碗插圖。",
+    "cn": "插画图标 · 不是店家照片。为本页绘制的汤饭碗插图。",
+    "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de sopa con arroz dibujada para esta ficha."
+   },
+   "photoNote": "Illustrative icon · not a storefront photo",
+   "photoKind": "illustration"
   },
   {
    "no": 103,
@@ -5729,7 +6435,21 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 济州市 旧左邑 月汀里 1400-4",
-   "addrZh": "濟州 濟州市 舊左邑 月汀裡 1400-4"
+   "addrZh": "濟州 濟州市 舊左邑 月汀裡 1400-4",
+   "photoUrl": "/img/ktb/spot-105-gimnyeong-beach.webp?v=1213g",
+   "photoCredit": "\"황홀했던 김녕의 하늘 1.jpg\" by SEUNGMIN WOO, CC BY-SA 3.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:%ED%99%A9%ED%99%80%ED%96%88%EB%8D%98_%EA%B9%80%EB%85%95%EC%9D%98_%ED%95%98%EB%8A%98_1.jpg. 크기 조정·크롭 및 WebP 변환. 이 2차적저작물은 CC BY-SA 3.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 3.0",
+   "photoSpot": {
+    "en": "Gimnyeong beach — the long pale sand, the shallow water and the clouds stacked over the horizon.",
+    "ja": "金寧（キムニョン）海水浴場。長く続く白い砂浜、浅い海、水平線に積み上がる雲。",
+    "tw": "金寧海水浴場：長長的淺色沙灘、淺水、地平線上堆疊的雲。",
+    "cn": "金宁海水浴场：长长的浅色沙滩、浅水、地平线上堆叠的云。",
+    "es": "La playa de Gimnyeong: la larga arena clara, el agua somera y las nubes amontonadas en el horizonte."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%ED%99%A9%ED%99%80%ED%96%88%EB%8D%98_%EA%B9%80%EB%85%95%EC%9D%98_%ED%95%98%EB%8A%98_1.jpg",
+   "photoAuthor": "SEUNGMIN WOO"
   },
   {
    "no": 106,
@@ -5851,7 +6571,21 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 济州市 旧左邑 松堂里 达朗希岳",
-   "addrZh": "濟州 濟州市 舊左邑 松堂裡 達朗希嶽"
+   "addrZh": "濟州 濟州市 舊左邑 松堂裡 達朗希嶽",
+   "photoUrl": "/img/ktb/spot-108-darangswi-oreum.webp?v=1213g",
+   "photoCredit": "\"다랑쉬오름.JPG\" by Commekiss, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84.JPG. 크기 조정·크롭 및 WebP 변환. 이 2차적저작물은 CC BY-SA 4.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "Darangswi Oreum — the bare winter slope and the dark volcanic hill under a wide blue sky.",
+    "ja": "タランシオルム。冬の裸の斜面、黒い火山の丘、広い青空。",
+    "tw": "다랑쉬오름：冬日裸露的斜坡、深色的火山丘、寬闊的藍天。",
+    "cn": "다랑쉬오름：冬日裸露的斜坡、深色的火山丘、宽阔的蓝天。",
+    "es": "Darangswi Oreum: la ladera desnuda de invierno y la colina volcánica oscura bajo un cielo azul amplio."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84.JPG",
+   "photoAuthor": "Commekiss"
   },
   {
    "no": 109,
@@ -5873,7 +6607,21 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 西归浦市 表善面 表善 Haevichi 海边",
-   "addrZh": "濟州 西歸浦市 表善面 表善 Haevichi 海邊"
+   "addrZh": "濟州 西歸浦市 表善面 表善 Haevichi 海邊",
+   "photoUrl": "/img/ktb/spot-109-pyoseon-haevichi-beach.webp?v=1213g",
+   "photoCredit": "\"표선해비치해변 (3).jpg\" by Jocelyndurrey, CC BY-SA 4.0, via Wikimedia Commons. 원본: https://commons.wikimedia.org/wiki/File:%ED%91%9C%EC%84%A0%ED%95%B4%EB%B9%84%EC%B9%98%ED%95%B4%EB%B3%80_(3).jpg. 크기 조정·크롭 및 WebP 변환. 이 2차적저작물은 CC BY-SA 4.0에 따라 이용할 수 있습니다.",
+   "photoLicense": "CC BY-SA 4.0",
+   "photoSpot": {
+    "en": "Pyoseon Haevichi beach — the wide white sand, the shallow water and the far headland in the haze.",
+    "ja": "表善（ピョソン）ヘビチ海水浴場。広い白砂、浅い海、霞の向こうの岬。",
+    "tw": "表善海維治海水浴場：寬闊的白沙、淺水、霧氣中的遠方岬角。",
+    "cn": "表善海维治海水浴场：宽阔的白沙、浅水、雾气中的远方岬角。",
+    "es": "La playa de Pyoseon Haevichi: la arena blanca ancha, el agua somera y el cabo lejano entre la bruma."
+   },
+   "photoNote": "Photograph of the place",
+   "photoKind": "photo",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%ED%91%9C%EC%84%A0%ED%95%B4%EB%B9%84%EC%B9%98%ED%95%B4%EB%B3%80_(3).jpg",
+   "photoAuthor": "Jocelyndurrey"
   }
  ],
  "groupsCn": {

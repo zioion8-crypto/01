@@ -214,7 +214,7 @@
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
   fetch(DATA + ((window.KTB_PASS && (window.KTB_PASS.mode === 'mock' || window.KTB_PASS.mode === 'live'))
-      ? 'spots.public.json?v=20261213a' : 'spots.json?v=20261213a'))
+      ? 'spots.public.json?v=20261213h' : 'spots.json?v=20261213h'))
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       /* 2094 C: spots.public.json splits free(9, full) / locked(100, meta
