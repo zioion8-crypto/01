@@ -681,6 +681,16 @@
     });
 
     el.more.addEventListener('click', function () { st.shown += 12; render(); });
+    /* A photo that does not arrive (a renamed file, a blocked request) drops its frame
+       and the card falls back to the text-only layout instead of showing a broken image.
+       error does not bubble, so the listener sits in the capture phase on the list. */
+    el.list.addEventListener('error', function (e) {
+      var im = e.target;
+      if (!im || im.tagName !== 'IMG' || !im.classList.contains('th-img')) return;
+      var box = im.parentNode, li = box && box.parentNode;
+      if (box && box.classList.contains('th') && box.parentNode) box.parentNode.removeChild(box);
+      if (li && li.classList && li.classList.contains('has-ph')) li.classList.remove('has-ph');
+    }, true);
     if (el.stMore) el.stMore.addEventListener('click', function () {
       st.steadyOpen = !st.steadyOpen;
       paintSteadyList();
@@ -1219,6 +1229,8 @@
   }
 
   function card(s) {
+    /* the lock owns the DOM of every unpaid row: no photo, no name, no address.
+       Only a card the reader may open carries the owner photo (2026-12-13 #107227). */
     if (st.freeN && !st.free[s.no]) return lockedCard(s);
     var d = st.dist && st.dist[s.no];
     var pk = st.pickBy[s.no];
@@ -1230,7 +1242,13 @@
     /* shut on the chosen date → dimmed, badged, still readable and saveable */
     var cl = st.day ? closureOf(s, st.day) : null;
     var hint = (!st.day && !cl) ? weeklyHint(s) : '';
-    return '<li class="spot' + (cl ? ' shut' : '') + '" data-no="' + s.no + '">' +
+    /* the photo leads the card, the text keeps the shape it had without one; a place
+       with no photo simply starts at the badge row (no empty box). The alt carries the
+       place name so the thumbnail also lands in image search. */
+    var ph = s.photoUrl ? '<div class="th"><img class="th-img" src="' + H.esc(s.photoUrl) + '" alt="' +
+      H.esc(nameOf(s)) + '" loading="lazy" decoding="async" width="352" height="220"></div>' : '';
+    return '<li class="spot' + (cl ? ' shut' : '') + (ph ? ' has-ph' : '') + '" data-no="' + s.no + '">' +
+      ph +
       '<div class="top">' +
       '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
       pkTag +
