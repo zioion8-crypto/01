@@ -100,8 +100,14 @@ def page_date(path):
 
 
 def alerts_date():
-    """The date build_alerts_pages.py stamped on the alerts pages."""
-    m = re.search(r'<span class="stamp">(\d{4}-\d{2}-\d{2})', read("/alerts/index.html"))
+    """The date build_alerts_pages.py stamped on the alerts pages.
+
+    Read from /en/alerts/, not /alerts/: that path is the no-JS redirect stub, which
+    carries no stamp, so the old read always fell back to ALERTS_DATE and the Chinese
+    entry kept a date of its own while the other four followed the sitemap. All five
+    editions are built from one stamp now, so one read serves them all.
+    """
+    m = re.search(r'<span class="stamp">(\d{4}-\d{2}-\d{2})', read("/en/alerts/index.html"))
     return m.group(1) if m else ALERTS_DATE
 
 
