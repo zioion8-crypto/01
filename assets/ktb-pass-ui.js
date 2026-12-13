@@ -563,14 +563,18 @@
   }
   function syncPaidUi(res) {
     var on = passRunning(res);
-    document.querySelectorAll('[data-ktb-pass-picker]').forEach(function (el) {
-      el.hidden = on; /* a running pass is not for sale again */
-    });
-    if (on) {
+    if (!on) return;
+    /* A lifetime pass has nothing left to sell: no picker, no trial form, no 24-hour
+       house banner. A timed pass keeps the picker, because the banner's Extend and
+       Upgrade links land on it. */
+    var life = res.tier === 'lifetime';
+    if (life) {
+      document.querySelectorAll('[data-ktb-pass-picker]').forEach(function (el) { el.hidden = true; });
       document.querySelectorAll('[data-ktb-pass-trial]').forEach(function (el) { el.hidden = true; });
-      document.querySelectorAll('.ktb-hb').forEach(function (el) { el.hidden = true; });
-      unlockFeedCards(res);
+      document.querySelectorAll('#mappack .paid').forEach(function (el) { el.hidden = true; });
     }
+    document.querySelectorAll('.ktb-hb').forEach(function (el) { el.hidden = true; });
+    unlockFeedCards(res);
   }
   function refreshBanners() {
     var mounts = document.querySelectorAll('[data-ktb-pass-banner]');
