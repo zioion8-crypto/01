@@ -3916,7 +3916,35 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 龙山区 西冰库路 137",
-   "addrZh": "首爾 龍山區 西冰庫路 137"
+   "addrZh": "首爾 龍山區 西冰庫路 137",
+   "photoUrl": "/img/ktb/spot-66-national-museum-of-korea.webp?v=1213d",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoSpot": {
+    "en": "From the foot of the Path of History: the ten-storey Gyeongcheonsa pagoda rises through the open well of the hall, its carved tiers stacking up against the glass roof, with the museum's balconies on the left and the stair sweeping down behind it.",
+    "ja": "歴史の道の足元から。10層の敬天寺址十層石塔が吹き抜けのホールを突き抜けて立ち上がり、彫刻を施した各層がガラス屋根に向かって積み重なります。左に展示室のバルコニー、背後に大階段が下ります。",
+    "tw": "站在「歷史之路」腳邊：敬天寺址十層石塔穿過大廳的挑空向上聳立，層層浮雕堆疊到玻璃屋頂，左側是博物館的樓層迴廊，背後是大階梯。",
+    "cn": "站在“历史之路”脚边：敬天寺址十层石塔穿过大厅的挑空向上耸立，层层浮雕堆叠到玻璃屋顶，左侧是博物馆的楼层回廊，背后是大阶梯。",
+    "es": "Desde el pie del Camino de la Historia: la pagoda de diez pisos de Gyeongcheonsa sube por el hueco abierto del vestíbulo, sus niveles tallados apilándose hasta la cubierta de cristal, con los balcones del museo a la izquierda y la escalinata bajando detrás."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "오전 10시~정오, 천창 빛이 탑의 조각을 살릴 때",
+     "en": "10:00 to midday, when the skylight brings out the carving",
+     "ja": "午前10時〜正午、天窓の光が彫刻を浮かび上がらせる時",
+     "tw": "上午10點到正午，天窗光線讓塔身浮雕清楚時",
+     "cn": "上午10点到正午，天窗光线让塔身浮雕清楚时",
+     "es": "De 10:00 a mediodía, cuando la claraboya realza la talla"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Shoot from a low corner of the plinth so the pagoda stands clear against the white hall rather than against the escalators, and leave room at the top for the finial — the tower is ten storeys tall and eats the whole height of the frame. The glass roof makes the light even at midday, so nothing blows out; step closer if you want the base reliefs legible. The museum is open 09:30-17:30 most days and to 21:00 on Wednesdays and Saturdays.",
+     "ja": "台座の低い角から撮ると、塔がエスカレーターではなく白い壁を背にして立ち、頂部の相輪まで入ります。10層あるので画面の高さをほぼ使い切ります。ガラス屋根のおかげで正午でも光は均一で白飛びしません。基壇の浮彫を撮るなら一歩近づいて。開館は概ね09:30〜17:30、水・土は21:00までです。",
+     "tw": "從台座低處的角落拍，塔身會以白色大廳為背景而不是手扶梯，頂端相輪也留得下空間——十層塔幾乎吃滿整個畫面高度。玻璃屋頂讓正午光線均勻、不易過曝；想拍基座浮雕就再靠近一步。開館多為09:30~17:30，週三、週六到21:00。",
+     "cn": "从台座低处的角落拍，塔身会以白色大厅为背景而不是扶梯，顶端相轮也留得下空间——十层塔几乎吃满整个画面高度。玻璃屋顶让正午光线均匀、不易过曝；想拍基座浮雕就再靠近一步。开馆多为09:30~17:30，周三、周六到21:00。",
+     "es": "Dispara desde una esquina baja del pedestal para que la pagoda destaque sobre la sala blanca y no sobre las escaleras mecánicas, y deja aire arriba para el remate: la torre tiene diez pisos y ocupa casi toda la altura del encuadre. La cubierta de cristal reparte la luz a mediodía y nada se quema; acércate si quieres leer los relieves de la base. Abre de 09:30 a 17:30 la mayoría de los días y hasta las 21:00 los miércoles y sábados."
+    }
+   }
   },
   {
    "no": 67,
@@ -3938,7 +3966,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 钟路区 钟路 157",
-   "addrZh": "首爾 鍾路區 鍾路 157"
+   "addrZh": "首爾 鍾路區 鍾路 157",
+   "photoUrl": "/img/ktb/spot-67-jongmyo.webp?v=1213d",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoSpot": {
+    "en": "From the near edge of the stone courtyard: the Jeongjeon hall runs its whole length across the frame — the dark tiled roof above, the row of red columns and doors below — with bare winter trees behind and nothing but flat paving stones between you and it.",
+    "ja": "石敷きの庭の手前から。正殿が画面いっぱいに横へ伸び、上に濃い瓦屋根、下に朱柱と扉の列、背後に冬の裸木、そして手前には平らな敷石だけが広がります。",
+    "tw": "站在石板廣場的近端：正殿橫貫整個畫面——上方是深色瓦頂，下方是一排朱紅柱子與門扇，背後是冬天的枯木，你和它之間只有一片平鋪的石板。",
+    "cn": "站在石板广场的近端：正殿横贯整个画面——上方是深色瓦顶，下方是一排朱红柱子与门扇，背后是冬天的枯木，你和它之间只有一片平铺的石板。",
+    "es": "Desde el borde cercano del patio empedrado: el salón Jeongjeon cruza todo el encuadre —el tejado oscuro arriba, la fila de columnas y puertas rojas abajo—, con los árboles desnudos de invierno detrás y solo losas planas entre tú y él."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "겨울 오전, 낮은 볕이 박석 마당을 비스듬히 비출 때",
+     "en": "A clear winter morning, when the low sun rakes across the stone courtyard",
+     "ja": "冬の午前、低い日差しが石敷きの庭を斜めに照らす時",
+     "tw": "冬天上午，低斜的陽光掃過石板廣場時",
+     "cn": "冬天上午，低斜的阳光扫过石板广场时",
+     "es": "Una mañana clara de invierno, cuando el sol bajo raspa el patio empedrado"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Stand at one end of the courtyard and keep the camera low: the stones lead in and the roof line stays level. The hall is nineteen bays long, so a wide lens from the middle takes the whole facade in one frame — anything tighter reads as a wall. Midday light flattens the stones, so morning is better. Weekdays are timed admission with a guided tour only; the courtyard is open to general visitors on Saturdays, Sundays and public holidays, so plan the shot for a weekend if you want to walk it freely.",
+     "ja": "庭の端に立ち、カメラを低く構えると、敷石が奥へ導き屋根の線も水平に保てます。正殿は19間も続くので、中央から広角で撮ればファサード全体が一枚に収まります。これより寄るとただの壁になります。正午は石の表情が平坦になるので午前が狙い目。平日は解説付きの時間制観覧のみで、一般観覧は土・日・祝日なので、自由に歩きたいなら週末に。",
+     "tw": "站在廣場一端、把相機放低：石板會把視線帶進畫面，屋頂線也保持水平。正殿長達十九間，站在中間用廣角就能把整面立面收進一張；再近就只剩一道牆。正午光線會讓石板變得平板，上午較好。平日是分時導覽參觀，一般參觀在週六、日與假日，想自由走動就安排在週末。",
+     "cn": "站在广场一端、把相机放低：石板会把视线带进画面，屋顶线也保持水平。正殿长达十九间，站在中间用广角就能把整面立面收进一张；再近就只剩一道墙。正午光线会让石板变得平板，上午较好。平日是分时导览参观，一般参观在周六、日与假日，想自由走动就安排在周末。",
+     "es": "Ponte en un extremo del patio y baja la cámara: las losas guían la mirada y la línea del tejado queda recta. El salón tiene diecinueve crujías, así que un gran angular desde el centro recoge toda la fachada en un encuadre; más cerca solo hay un muro. La luz del mediodía aplana la piedra, así que mejor por la mañana. Entre semana la entrada es por visita guiada con horario; el patio se abre al público general los sábados, domingos y festivos, así que programa la foto en fin de semana si quieres recorrerlo libremente."
+    }
+   }
   },
   {
    "no": 68,
