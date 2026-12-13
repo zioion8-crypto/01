@@ -3476,7 +3476,35 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 钟路区 平仓洞 北岳山路 267",
-   "addrZh": "首爾 鍾路區 平倉洞 北嶽山路 267"
+   "addrZh": "首爾 鍾路區 平倉洞 北嶽山路 267",
+   "photoUrl": "/img/ktb/spot-56-bugak-skyway.webp",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "From the terrace beside the pergola the ridge line of Bukhansan fills the top half of the frame and the hillside neighbourhoods spill down to the right — in daylight this is the same view that turns into city lights after dark.",
+    "ja": "パーゴラ側のテラスから、上半分に北漢山の稜線、右に丘の住宅地が広がります。日中のこの構図が、夜はそのまま走りの灯りになります。",
+    "tw": "從涼亭旁的露台看出去，上半部是北漢山稜線，右邊是山坡上的住宅區；白天的這個構圖，入夜後就成了鬈家燈火。",
+    "cn": "从凉亭旁的露台看出去，上半部是北汉山棱线，右边是山坡上的住宅区；白天的这个构图，入夜后就变成了万家灯火。",
+    "es": "Desde la terraza junto a la pérgola, la cresta de Bukhansan ocupa la mitad superior y los barrios de ladera caen hacia la derecha: de día es la misma vista que de noche se vuelve luces."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "낮에는 북한산 능선, 해진 뒤에는 도심 불빛(여름 15시·해진 19시 무련)",
+     "en": "Bukhansan ridges by day, city lights after dark (around 15:00 and sunset 19:00 in summer)",
+     "ja": "昼は北漢山の稜線、日没後は都市の灯（夏は15時・日没19時頃）",
+     "tw": "白天拍北漢山稜線，日落後拍都市燈火（夏季 15 點與 19 點日落）",
+     "cn": "白天拍北汉山棱线，日落后拍都市灯火（夏季 15 点与 19 点日落）",
+     "es": "De día las crestas de Bukhansan; tras el atardecer, las luces de la ciudad (hacia las 15:00 y el atardecer a las 19:00 en verano)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Stand at the terrace rail with the pergola on your left: the ridge sits in the top half and the neighbourhoods fall away on the right. Put the horizon on the upper third so the terrace and the lamps stay in the frame. People are small here, but tripod rules are not posted — ask at the pavilion.",
+     "ja": "パーゴラを左に見てテラスの手すりに立つと、稜線が上半分、右側に住宅地が広がります。水平線を上から 3分の1 に置くとテラスとランプが入ります。人は小さく写るので人目は気になりませんが、三脚の規定は掲示がなく、屋台で確認を。",
+     "tw": "站在露台欄杆邊、涼亭在左：稜線在上半、右邊是住宅區。把地平線放在上三分之一，露台與燈柱才會入鏡。人很小不影響畫面，但腳架規定未見同告示，請向涼亭確認。",
+     "cn": "站在露台栏杆边、凉亭在左：棱线在上半、右边是住宅区。把地平线放在上三分之一，露台与灯柱才会入镜。人很小不影响画面，但三脚架规定未见同告示，请向凉亭确认。",
+     "es": "Ponte en la barandilla de la terraza con la pérgola a la izquierda: la cresta ocupa la mitad superior y los barrios caen a la derecha. Sube el horizonte al tercio superior para que la terraza y las farolas entren en el encuadre. Aquí la gente sale pequeña, pero no hay cartel sobre trípodes: pregunta en el pabellón."
+    }
+   }
   },
   {
    "no": 57,
