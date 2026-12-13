@@ -215,7 +215,7 @@
     "cn": "煮面机响后几分钟的野餐桌旁：专用容器里的方便面插着筷子，机器扫描的条码标签还贴在杯侧。从杯子上方略高处拍，让面和热气填满画面。",
     "es": "En la mesa de picnic, pocos minutos después de que suene el cocedor: el ramyeon en su recipiente especial, los palillos dentro y la etiqueta del código de barras que lee la máquina todavía pegada al lateral. Dispara un poco por encima del vaso para que los fideos y el vapor llenen el encuadre."
    },
-   "photoUrl": "/img/ktb/spot-3-hangang-ramen.webp",
+   "photoUrl": "/img/ktb/spot-3-hangang-ramen.webp?v=1213b",
    "photoLicense": "Original photograph (© Korea Travel Bible)",
    "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
    "photoTip": {
@@ -534,7 +534,7 @@
     "cn": "从建筑前的街道拍：直立的“대림창고”招牌、门边小小的办公室标示与长排砖墙一同入镜，晴朗午后低角度阳光斜照砖面。",
     "es": "Desde la calle frente al edificio: el cartel vertical Daelim Changgo, el pequeño rótulo de la oficina junto a la puerta y el largo muro de ladrillo entran en una sola foto, y en una tarde despejada el sol bajo barre el ladrillo."
    },
-   "photoUrl": "/img/ktb/spot-5-daelim-changgo.webp",
+   "photoUrl": "/img/ktb/spot-5-daelim-changgo.webp?v=1213b",
    "photoLicense": "Original photograph (© Korea Travel Bible)",
    "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
    "photoTip": {
@@ -3548,7 +3548,35 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 永登浦区 汝矣岛洞 汝矣西路",
-   "addrZh": "首爾 永登浦區 汝矣島洞 汝矣西路"
+   "addrZh": "首爾 永登浦區 汝矣島洞 汝矣西路",
+   "photoSpot": {
+    "en": "On the paved riverside walkway rather than the road: the branches close over the path, the street lamps are already lit at dusk, and a row of trunks leads into the tunnel with the road showing through the trees on the left.",
+    "ja": "車道ではなく川側の歩道から。枝が歩道を覆い、夕暮れには街灯が灯り、幹の列がトンネルの奥へ続きます。左手の木々の間には道路が見えます。",
+    "tw": "不是走車道，而是靠江側的步道：枝條覆住步道，黃昏時路燈已亮，樹幹排成一列通往隧道深處，左側樹間可看到馬路。",
+    "cn": "不是走车道，而是靠江侧的步道：枝条覆住步道，黄昏时路灯已亮，树干排成一列通往隧道深处，左侧树间可看到马路。",
+    "es": "Desde el paseo pavimentado del lado del río, no desde la calzada: las ramas cubren el camino, las farolas ya están encendidas al anochecer y la fila de troncos se adentra en el túnel, con la carretera asomando entre los árboles a la izquierda."
+   },
+   "photoUrl": "/img/ktb/spot-58-yeouiseo-ro.webp?v=1213b",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "벚꽃 시즌, 가로등이 켜지는 초저녁",
+     "en": "Cherry season, early evening as the lamps come on",
+     "ja": "桜の季節、街灯が灯る夕暮れ",
+     "tw": "櫻花季，路燈剛亮的黃昏",
+     "cn": "樱花季，路灯刚亮的黄昏",
+     "es": "Temporada de cerezos, al anochecer cuando se encienden las farolas"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Come in the half hour after the lamps light: the canopy reads pink-white against a deep blue sky and the walkway is far emptier than on a festival weekend. Stand at the edge of the walkway so the trunks line up into the tunnel; until the festival closes the road it still carries cars, so stay off the centre line.",
+     "ja": "街灯が点いてから30分が狙い目です。濃い青の空に花の白とピンクが映え、祭りの週末より歩道は格段に空いています。歩道の端に立つと幹がトンネル状に並びます。祭りで通行止めになるまでは車が通るので、中央線には出ないでください。",
+     "tw": "路燈亮起後的半小時最好：深藍天色把花冠映成粉白，步道比祭典週末空得多。站在步道邊緣，樹幹就會排成隧道狀；祭典封路前仍有車輛通行，別站到中央線。",
+     "cn": "路灯亮起后的半小时最好：深蓝天色把花冠映成粉白，步道比祭典周末空得多。站在步道边缘，树干就会排成隧道状；祭典封路前仍有车辆通行，别站到中央线。",
+     "es": "Ven en la media hora siguiente al encendido: la copa se ve rosa y blanca contra un cielo azul profundo y el paseo está mucho más vacío que un fin de semana de festival. Colócate al borde del paseo para que los troncos se alineen en túnel; hasta que el festival corte la calzada siguen pasando coches, así que no te pongas en la línea central."
+    }
+   }
   },
   {
    "no": 59,
@@ -3582,6 +3610,34 @@
     "cn": "首尔光化门灯光节与光化门市集每晚举行至 1 月 10 日：亮灯 18:00–23:00、免费；光化门媒体立面每 30 分钟一场、最后 22:30（仅到 1/3）；南侧市集到 22:00（周五、六 22:30）。晚上人潮多，广场照常开放。",
     "es": "Seoul Light Gwanghwamun y el mercado de Gwanghwamun se celebran aquí cada noche hasta el 10 de enero: luces de 18:00 a 23:00, gratis; la fachada de la puerta cada 30 minutos desde las 18:00, último pase a las 22:30 y solo hasta el 3 de enero; el mercado en el lado sur hasta las 22:00, 22:30 viernes y sábado. Las noches se llenan y la plaza sigue abierta.",
     "kr": "서울라이트 광화문·광화문마켓 1/10까지 매일 저녁 개최: 점등 18:00~23:00 무료, 광화문 미디어파사드 18:00부터 30분 간격(마지막 22:30, 1/3까지), 남측 마켓 22:00(금·토 22:30)까지. 저녁은 혼잡하나 광장은 개방."
+   },
+   "photoSpot": {
+    "en": "Under the lantern strings on the square: the rows of coloured paper lanterns recede over the walkway, the lit towers stand behind the trees and the evening crowd fills the path.",
+    "ja": "広場の提灯の下から。色とりどりの提灯が歩道の上を奥へ並び、木々の向こうに灯りの入ったビル、歩道は夜の人出で埋まります。",
+    "tw": "站在廣場的燈籠串下：一排排彩色紙燈籠沿步道向遠處延伸，樹後是亮燈的高樓，步道被夜間人潮填滿。",
+    "cn": "站在广场的灯笼串下：一排排彩色纸灯笼沿步道向远处延伸，树后是亮灯的高楼，步道被夜间人潮填满。",
+    "es": "Bajo las tiras de farolillos de la plaza: las filas de farolillos de papel se alejan sobre el paseo, las torres iluminadas quedan tras los árboles y la gente llena el camino."
+   },
+   "photoUrl": "/img/ktb/spot-59-gwanghwamun-square.webp?v=1213b",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "해진 뒤 18:00~20:00, 연등에 불이 들어온 뒤",
+     "en": "After dark, 18:00-20:00, once the lanterns are lit",
+     "ja": "日が落ちて18:00〜20:00、提灯に明かりが入ってから",
+     "tw": "入夜後18:00~20:00，燈籠點亮之後",
+     "cn": "入夜后18:00~20:00，灯笼点亮之后",
+     "es": "Tras anochecer, 18:00-20:00, con los farolillos encendidos"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The lanterns hang at head height over the walkway, so a phone at eye level takes the whole row in; step back towards the planters for a clean line of lanterns above the crowd. In December it is dark by 18:00, and the light festival runs to 10 January with the lights on 18:00-23:00, so the square fills up between 19:00 and 21:00.",
+     "ja": "提灯は歩道の頭上に下がっているので、目の高さのスマホで並び全体が入ります。植栽の方へ下がると人混みの上にきれいな提灯の列が取れます。12月は18時には暗くなり、光の祭りは1月10日まで（点灯18:00〜23:00）。19〜21時が最も混みます。",
+     "tw": "燈籠掛在步道上方約一人高，手機拿到視線高度就能把整排收進畫面；退到花圃邊，人潮上方會有一條乾淨的燈籠線。12月18點就天黑，燈光節到1月10日（點燈18:00~23:00），19~21點最擁擠。",
+     "cn": "灯笼挂在步道上方约一人高，手机拿到视线高度就能把整排收进画面；退到花圃边，人潮上方会有一条干净的灯笼线。12月18点就天黑，灯光节到1月10日（亮灯18:00~23:00），19~21点最拥挤。",
+     "es": "Los farolillos cuelgan a la altura de la cabeza sobre el paseo, así que un móvil a la altura de los ojos recoge toda la fila; retrocede hacia los parterres para una línea limpia por encima de la gente. En diciembre oscurece a las 18:00 y el festival de luz sigue hasta el 10 de enero con las luces de 18:00 a 23:00, así que la plaza se llena entre las 19:00 y las 21:00."
+    }
    }
   },
   {
@@ -3604,7 +3660,35 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 钟路区 钟路 1 B1",
-   "addrZh": "首爾 鍾路區 鍾路 1 B1"
+   "addrZh": "首爾 鍾路區 鍾路 1 B1",
+   "photoSpot": {
+    "en": "From the pavement across the road: the billboard — the Gwanghwamun billboard panel, a poem printed in green over a watercolour of a child watering a pot — fills the lower part of the lit facade, with the bare winter trees in front and the office grid above.",
+    "ja": "道路の向かいの歩道から。光化門の掲示板（緑の詩と、鉢に水をやる子どもを描いた水彩のイラスト）がライトアップされた外壁の下段を占め、手前に冬の裸木、上に事務所の窓のグリッドが広がります。",
+    "tw": "從對街人行道拍：光化門看板（綠色詩句印在「為盆栽澆水的孩子」水彩插畫上）佔住打燈外牆的下半部，前面是冬天的枯枝，上方是辦公大樓的窗格。",
+    "cn": "从对街人行道拍：光化门看板（绿色诗句印在「为盆栽浇水的孩子」水彩插画上）占住打灯外墙的下半部，前面是冬天的枯枝，上方是办公楼的窗格。",
+    "es": "Desde la acera de enfrente: el panel del poema de Gwanghwamun, un texto en verde sobre una acuarela de un niño regando una maceta, ocupa la parte baja de la fachada iluminada, con los árboles desnudos de invierno delante y la retícula de oficinas encima."
+   },
+   "photoUrl": "/img/ktb/spot-60-kyobo-gwanghwamun.webp?v=1213b",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "해진 뒤 글판에 조명이 들어온 저녁",
+     "en": "After dark, once the panel is lit",
+     "ja": "日が落ちてパネルに明かりが入る夜",
+     "tw": "入夜後看板打燈的晚上",
+     "cn": "入夜后看板打灯的晚上",
+     "es": "De noche, cuando el panel está iluminado"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The panel is lit from inside and far brighter than the building, so expose for the white board: the poem reads and the windows stay bright. Shooting from the far pavement keeps the whole panel and the facade above in one frame. The bookshop is on B1 under this building and connects underground to Exit 4 of Gwanghwamun Station; it is open daily 09:30-22:00.",
+     "ja": "パネルは内側から照らされ外壁よりずっと明るいので、白い板に露出を合わせます。詩が読め、窓も明るいまま残ります。道路の向かいから撮ると看板全体と上の外壁が一枚に入ります。書店はこのビルのB1で光化門駅4番出口と地下でつながり、毎日09:30〜22:00です。",
+     "tw": "看板由內打光，比外牆亮得多，曝光以白板為準：詩句讀得清楚，窗戶也保持明亮。從對街拍可把整個看板與上方外牆收進一張。書店在這棟樓B1，與光化門站4號出口地下連通，每日09:30~22:00。",
+     "cn": "看板由内打光，比外墙亮得多，曝光以白板为准：诗句读得清楚，窗户也保持明亮。从对街拍可把整个看板与上方外墙收进一张。书店在这栋楼B1，与光化门站4号出口地下连通，每日09:30~22:00。",
+     "es": "El panel está iluminado por dentro y es mucho más brillante que el edificio, así que expón para el tablero blanco: el poema se lee y las ventanas quedan encendidas. Desde la acera de enfrente entran el panel completo y la fachada de arriba. La librería está en la B1 de este edificio, conectada bajo tierra con la salida 4 de la estación Gwanghwamun, y abre todos los días de 09:30 a 22:00."
+    }
+   }
   },
   {
    "no": 61,
