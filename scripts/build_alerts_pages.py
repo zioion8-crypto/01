@@ -19,8 +19,9 @@ The one editorial rule: this is a crisis page, so it carries NO affiliate link,
 button or script — no Klook, KKday, Airalo, no Travelpayouts. It links only the
 free tools and the verified place map.
 
-Re-stamped at 06:30 KST on 12 December against the city's own two releases of
-10 December (16:44 and 16:08) and the festival's programme page. Note the one
+Re-stamped on 14 December, against the city's own two releases of 10 December
+(16:44 and 16:08), the festival's programme page, the Justice Ministry's K-ETA
+notice of 23 November and KTO's airport-taxi promotion. Note the one
 disagreement between the sources: the city release and the festival programme
 page both give 18:00–23:00 for the lights, while the English winter-festival
 summary page still shows 17:30–21:30 — the two primary sources win, and the
@@ -28,8 +29,16 @@ media-facade times (every 30 minutes from 18:00, last at 22:30) fit 18:00–23:0
 and not the summary. A page that says "today" must say which day it was checked,
 so every date-bound line carries one.
 
+On 14 December the user found the page saying "Checked Sunday 13 December" while
+the home banner above it said 14: it was a hand-edited stamp, and nothing rolled
+it. The date is now computed once (set_stamp) and every surface reads it, so a
+date can only be moved in one place; --check-fresh fails when the page on disk is
+not today, which is the guard that would have caught this the same morning.
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
+    python3 scripts/build_alerts_pages.py --check-fresh  # exit 3 if the page is not stamped today
+    python3 scripts/build_alerts_pages.py --checked-at 2026-12-14T07:40+09:00  # pin the stamp
 
 What the build refuses (exit 2): a <title> over 70 UTF-8 bytes, a meta
 description over 160 characters, Hangul on a page whose <html lang> is not
@@ -39,19 +48,82 @@ import argparse
 import os
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 BASE = 'https://koreatravelbible.com'
 CN_HOST = 'https://cn.koreatravelbible.com'
-STAMP_DATE = '2026-12-13'   # the check on the page, the sitemap lastmod, dateModified
+KST = timezone(timedelta(hours=9))
 # The URL first carried an alert on 10 December, when it was the rail-strike page.
 # The subject changed on 11 December but the URL did not, so datePublished keeps the
 # day the page appeared and dateModified moves with the stamp.
 PUB_DATE = '2026-12-10'
-STAMP_TIME = '06:30'        # the morning pass every surface quotes (feed, JSON, llms)
-NEXT_CHECK = '13 Dec 18:00 KST'
-RSS_DATE = 'Sun, 13 Dec 2026 06:30:00 +0900'
+
+# --------------------------------------------------------------- the check stamp
+# One value, every surface. Until 14 December the date was four hand-edited
+# constants (STAMP_DATE, STAMP_TIME, RSS_DATE and a per-language line of prose), so a
+# pass that changed the words but forgot one constant shipped a page whose headline
+# said one day and whose footer said another — and nothing in the build noticed. The
+# home banner has its own daily sync (map-pack/sync_today_alerts.py), which is how the
+# home said 14 December while the page it links to still said 13.
+#
+# Now the stamp is computed once, here, and every surface reads it: h1, the
+# "Checked …" line, the footer, JSON-LD dateModified, the RSS dates, the sitemap
+# lastmod. `ALERTS_CHECKED_AT` (or --checked-at) pins it for a reproducible run.
+WEEKDAY_EN = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+MONTH_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
+            'August', 'September', 'October', 'November', 'December']
+MONTH_EN_SHORT = [m[:3] for m in MONTH_EN]
+WEEKDAY_EN_SHORT = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+WEEKDAY_ES = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo']
+MONTH_ES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio',
+            'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
+MONTH_ES_SHORT = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct',
+                  'nov', 'dic']
+STAMP = {}
+
+
+def set_stamp(when=None):
+    """Fill STAMP from a datetime, the ALERTS_CHECKED_AT env value, or now in KST."""
+    global STAMP
+    if when is None:
+        raw = os.environ.get('ALERTS_CHECKED_AT', '').strip()
+        if raw:
+            when = datetime.fromisoformat(raw)
+            if when.tzinfo is None:
+                when = when.replace(tzinfo=KST)
+        else:
+            when = datetime.now(KST)
+    when = when.astimezone(KST).replace(second=0, microsecond=0)
+    d = when.date()
+    m_idx = d.month - 1
+    STAMP = {
+        'dt': when,
+        'date': d.isoformat(),
+        'time': when.strftime('%H:%M'),
+        'year': str(d.year),
+        'en_day': '%d %s' % (d.day, MONTH_EN[m_idx]),            # 14 December
+        'en_long': '%s %d %s %d' % (WEEKDAY_EN[d.weekday()], d.day, MONTH_EN[m_idx], d.year),
+        'en_short': '%d %s' % (d.day, MONTH_EN_SHORT[m_idx]),     # 14 Dec
+        'es_long': '%s %d de %s de %d' % (WEEKDAY_ES[d.weekday()], d.day,
+                                          MONTH_ES[m_idx], d.year),
+        'es_day': '%d de %s' % (d.day, MONTH_ES[m_idx]),
+        'src_short': '%d %s' % (d.day, MONTH_EN_SHORT[m_idx]),       # 14 Dec
+        'src_short_es': '%d %s' % (d.day, MONTH_ES_SHORT[m_idx]),    # 14 dic
+        'cjk_day': '%d月%d日' % (d.month, d.day),                  # 12月14日
+        'cjk_date': '%d年%d月%d日' % (d.year, d.month, d.day),
+        'mon_day': '%d/%d' % (d.month, d.day),                    # 12/14
+        'rss': '%s, %02d %s %d %s:00 +0900' % (WEEKDAY_EN_SHORT[d.weekday()], d.day,
+                                               MONTH_EN_SHORT[m_idx], d.year, when.strftime('%H:%M')),
+    }
+    return STAMP
+
+
+set_stamp()
+STAMP_DATE = STAMP['date']
+STAMP_TIME = STAMP['time']
+RSS_DATE = STAMP['rss']
 
 WX_ATTR = ('Forecast: Apple Weather — '
            '<a href="https://developer.apple.com/weatherkit/data-source-attribution/" '
@@ -126,41 +198,52 @@ PAGES['en'] = {
     'desc': ('Seoul Light Gwanghwamun and the Gwanghwamun Market run nightly, free, '
              '18:00-23:00, 11 Dec-10 Jan. Late-night buses, owl buses and taxi stands to year-end.'),
     'kicker': 'Korea Travel Bible · travel alerts',
-    'h1': 'Seoul, 13 December: the Gwanghwamun lights are on every night to 10 January',
-    'sub': ('Checked Sunday 13 December 2026, 06:30 KST. The Gwanghwamun lights opened on '
+    'h1': 'Seoul, {en_day}: the Gwanghwamun lights are on every night to 10 January',
+    'sub': ('Checked {en_long}, {time} KST. The Gwanghwamun lights opened on '
             '11 December and run every night 18:00–23:00 to 10 January, free and with no ticket; '
             'the Gwanghwamun Market fills the south side of the square until 22:00, 22:30 on Friday '
-            'and Saturday. The city\'s year-end late-night plan runs alongside it: taxi stands at '
-            'four stations on 17, 18 and 24 December after the opening night of 11 December, the last '
-            'bus to 01:00 on 87 routes from 17 December, and 28 more owl buses. The rail strike '
-            'stays off.'),
+            'and Saturday. Two dated things come next: the Asiana-to-Korean-Air switch on Thursday '
+            '17 December and the Seoul Plaza ice rink opening on Friday 18 December. The city\'s '
+            'year-end plan runs alongside: taxi stands at four stations on 17, 18 and 24 December, '
+            'the last bus to 01:00 on 87 routes from 17 December, and 28 more owl buses. The rail '
+            'strike stays off.'),
     'badge': 'ON EVERY NIGHT — FREE ENTRY',
     'calm': True,
     'status_b': ('The fifth Seoul Light Gwanghwamun opened on 11 December and lights Gwanghwamun '
                  'gate and the north side of the square every night to 10 January: six '
                  'media-facade works made for the gate itself, light sculptures across the square, '
                  'and a Christmas market village on the south side. Nothing needs a ticket or a '
-                 'booking. Getting home changed with it — the city\'s year-end plan puts temporary '
-                 'taxi stands at four stations on 17, 18 and 24 December, and from 17 December the '
-                 'last city bus runs to 01:00 on 87 routes.'),
+                 'booking. What moves this week is around it: on Thursday 17 December Asiana '
+                 'becomes Korean Air and the late-night plan steps up, with temporary taxi stands '
+                 'that night and the last city bus to 01:00 on 87 routes; on Friday 18 December the '
+                 'ice rink opens at Seoul Plaza.'),
     'status_rows': [
-        ('17 Dec · Asiana', 'OZ flight numbers become KE from 17 Dec. Family mileage pooling and '
+        ('17 Dec · Asiana', 'In three days OZ flight numbers become KE. Family mileage pooling and '
                             'missing-mileage claims close 16 Dec 18:00, Star Alliance ends 23:59, and award '
                             'tickets, upgrades, Cash & Miles and Asiana e-coupons freeze 17 Dec 00:00 → 18 Dec '
                             '14:00 (38 hours).'),
         ('17 Dec · Incheon T2', 'Jin Air check-in moves from row E to row J, and self bag drop from F '
                                 'to L.'),
+        ('18 Dec · Ice rink', 'Seoul Plaza opens at 10:00 on Friday 18 December, ₩1,000 with '
+                              'skates and helmet, and runs to 9 February.'),
+        ('31 Dec · Airport taxi', '30% off app-booked rides from seven airports to 31 December: k.ride '
+                                  'or GoHanpass, the code on the sign at the Ride App Pickup spot. '
+                                  'Coupons can run out early.'),
+        ('K-ETA', 'The temporary exemption now runs to 31 December 2027 (Justice Ministry, 23 '
+                  'November). Entering without one still means an e-Arrival card within three days '
+                  'of arrival.'),
         ('Lights', '11 Dec – 10 Jan, every night 18:00–23:00, free'),
         ('Media facade', 'on the gate, every 30 min from 18:00, 10 shows, last 22:30 — to 3 Jan only'),
         ('Market', 'south side of the square, to 22:00 (Fri–Sat 22:30), to 10 Jan'),
         ('Free entry', 'no ticket, no booking, no app — the square is open to anyone'),
-        ('Taxi stands', '23:30–01:00 at Seoul Station, Yongsan, Gangnam, Suseo — 11, 17, 18, 24 Dec'),
+        ('Taxi stands', '23:30–01:00 at Seoul Station, Yongsan, Gangnam, Suseo — 17, 18 and 24 Dec '
+                        '(the 11 Dec opening night has passed)'),
         ('Last bus', '01:00 on 87 routes from 17 Dec — not Sundays or public holidays'),
-        ('Trains', 'normal — the 10 Dec rail strike is still off, the union vote is pending'),
+        ('Trains', 'normal — the 10 Dec rail strike is still off, the union votes 21–23 Dec'),
     ],
     'tl_h': 'Every night, hour by hour',
     'tl': [
-        ('17:13', 'Sunset. The market and the shop windows already light the square; the gate '
+        ('17:14', 'Sunset. The market and the shop windows already light the square; the gate '
                   'lights at 18:00.'),
         ('17:30', 'The Gwanghwamun Market opens on the south side: the giant Christmas tree, '
                   'crafts and food. On Friday and Saturday it runs to 22:30.'),
@@ -174,7 +257,7 @@ PAGES['en'] = {
         ('22:30', 'The last show starts and the market closes (Friday, Saturday).'),
         ('23:00', 'Lights off. The metro is still running; last trains are around midnight.'),
         ('23:30–01:00', 'Temporary taxi stands at Seoul Station, Yongsan, Gangnam and Suseo, with '
-                        'staff on the spot — on 11, 17, 18 and 24 December only.'),
+                        'staff on the spot — on 17, 18 and 24 December only.'),
         ('00:00–02:00', 'Owl buses (N routes, Tuesday to Saturday) run all night; from 17 December '
                         '28 more of them, in the 01:00–02:00 hour.'),
         ('17–31 Dec', 'Last city bus to 01:00 on 87 routes through 11 hubs, Sundays and public '
@@ -200,14 +283,14 @@ PAGES['en'] = {
         ('Seoul Lantern Festival', 'Cheonggyecheon stream, 11 Dec – 31 Jan, 18:00–23:00, free. '
                                    'Hanji paper lanterns and light sculptures along the water, a '
                                    '10-minute walk east of the square.'),
-        ('Seoul Plaza ice rink', 'Seoul Plaza, 18 December to 9 February, ₩1,000 with skates and '
-                                 'helmet; 10:00–21:30 Sunday–Thursday, to 00:30 Friday–Saturday. '
-                                 'It opens a week after the lights.'),
+        ('Seoul Plaza ice rink', 'Seoul Plaza, 18 December to 9 February, ₩1,000 with '
+                                 'skates and helmet; 10:00–21:30 Sunday–Thursday, to 00:30 '
+                                 'Friday–Saturday. It opens on Friday, a week after the lights.'),
     ],
     'ok_h': 'Getting home after 23:00',
     'ok': [
         ('Taxi stands', 'Seoul Station, Yongsan, Gangnam and Suseo stations, 23:30–01:00 on '
-                        '11, 17, 18 and 24 December. City and taxi staff keep the queue '
+                        '17, 18 and 24 December. City and taxi staff keep the queue '
                                 'moving, and the stands run in rain or snow.'),
         ('More taxis', 'The city adds 1,000 taxis for the year-end nights and lifts the Thursday '
                        'and Friday hourly average between 22:00 and 02:00 from 23,200 in November '
@@ -236,27 +319,28 @@ PAGES['en'] = {
                              'are on one map.'),
         ('How busy', 'Weekend evenings are the busiest; weeknights after 20:00 are calmer. Seoul '
                      'publishes live crowd levels for Gwanghwamun and Deoksugung on its data portal.'),
-        ('What to wear', '2–4 °C through the evening, dry, mostly cloudy. The square is open sky '
+        ('What to wear', '3–5 °C through the evening, dry, cloudy. The square is open sky '
                          'and the wind comes down Sejong-daero: a warm layer, gloves, and shoes '
                          'for standing.'),
     ],
-    'wx_h': 'Tonight in Seoul: dry, 2–4 °C',
-    'wx_b': 'Mostly cloudy from 18:00 to 23:00, 4 °C at the first show and 2 °C by 23:00, with no '
-            'precipitation in the forecast. Sunday is cloudier and milder, 1 to 8 °C. Sunset is '
-            '17:13, so the first show already plays against a dark sky.',
+    'wx_h': 'Tonight in Seoul: cloudy, 4–5 °C',
+    'wx_b': 'Cloudy from 18:00 to 23:00, 5 °C at the first show and 4 °C by 23:00, with no '
+            'precipitation in the hourly forecast. Tuesday stays cloudy, 2 to 7 °C, and rain comes '
+            'on Wednesday. Sunset is 17:14, so the first show already plays against a dark sky.',
     'act_h': 'Three cases — how they stand now',
     'act': [
         ('In Seoul tonight', 'Go at 18:00 for the first facade show, or after 20:00 on a weeknight '
-                             'for fewer people. Take line 5 to Gwanghwamun; past 23:00 take an owl '
-                             'bus (Tuesday to Saturday) — the taxi stands run only on 11, 17, 18 and '
-                             '24 December.'),
-        ('A KTX, SRT or flight on 11–13 Dec', 'Nothing here affects it. Trains and AREX run their '
-                                              'normal timetable: the 10 December rail strike was '
-                                              'called off and only the union vote is left.'),
+                             '— Monday is the quietest night of the week. Take line 5 to Gwanghwamun; '
+                             'past 23:00 take an owl bus (Tuesday to Saturday).'),
+        ('A KTX, SRT or flight on 17–18 Dec', 'The strike is off and trains run normally, but 17 '
+                                              'December is also the day Asiana becomes Korean Air: '
+                                              'award tickets and upgrades freeze from 00:00 on the 17th '
+                                              'to 14:00 on the 18th, and mileage pooling closes at '
+                                              '18:00 on the 16th.'),
         ('A late night out, 17–31 Dec', 'The last bus runs to 01:00 on 87 routes, Sundays and '
                                         'holidays excepted, and 168 owl buses run Tuesday to '
                                         'Saturday, so a 01:00 finish is workable. The taxi stands '
-                                        'cover four nights only.'),
+                                        'cover three nights only.'),
     ],
     'free_h': 'Free ways to plan the night',
     'free_lead': 'No account, no payment, nothing to install.',
@@ -286,7 +370,8 @@ PAGES['en'] = {
         ('Do I need a ticket for the lights?', 'No. Seoul Light Gwanghwamun and the Gwanghwamun '
                                                'Market are free and need no booking — you walk '
                                                'onto the square. Only the ice rink at Seoul Plaza '
-                                               'charges, ₩1,000, and that one takes reservations.'),
+                                               'charges, ₩1,000, and it opens on 18 '
+                                               'December.'),
         ('What time should I go?', '18:00 for the first facade show, when the gate lights up. '
                                    'Weeknights after 20:00 are the quietest; Friday and Saturday '
                                    'evenings are the busiest and the market stays open to 22:30.'),
@@ -295,8 +380,8 @@ PAGES['en'] = {
                                                 '3 January. From 4 to 10 January the light '
                                                 'sculptures and the market carry on without it.'),
         ('How do I get home after the lights?', 'The metro runs to about midnight. After that, a '
-                                                'taxi from the temporary stand — 23:30–01:00 on 11, '
-                                                '17, 18 and 24 December at Seoul Station, Yongsan, '
+                                                'taxi from the temporary stand — 23:30–01:00 on 17, '
+                                                '18 and 24 December at Seoul Station, Yongsan, '
                                                 'Gangnam and Suseo — or an owl bus, Tuesday to '
                                                 'Saturday.'),
         ('Are the buses really running to 01:00?', 'From 17 to 31 December, yes: on the 87 routes '
@@ -310,9 +395,15 @@ PAGES['en'] = {
                                             'the plate and call 120.'),
         ('Is the rail strike still on?', 'No. The strike set for 10 December was called off at '
                                          '23:55 on 9 December and every train has run to its '
-                                         'normal timetable since. Union members still vote on the '
-                                         'deal, so a new notice is possible; this page would '
-                                         'carry it.'),
+                                         'normal timetable since. Union members vote on the deal '
+                                         'from 21 to 23 December, so a new notice is possible; this '
+                                         'page would carry it.'),
+        ('Do I need a K-ETA to enter Korea?', 'Not from the countries covered by the temporary '
+                                             'exemption — and that exemption now runs to 31 '
+                                             'December 2027, extended by the Justice Ministry on '
+                                             '23 November. If you enter without a K-ETA, file an '
+                                             'e-Arrival card within three days of arrival; a valid '
+                                             'K-ETA replaces it.'),
         ('What if it rains or snows?', 'The lights stay on, and the city runs the taxi stands in '
                                        'rain and snow too. The market is outdoors; the arcades '
                                        'along Cheonggyecheon and the City Hall observatory are '
@@ -334,9 +425,17 @@ PAGES['en'] = {
         ('10 Dec', 'Seoul Winter Festival — programmes', SRC['festival_prog'],
          "each venue's official hours (18:00–23:00 for the lights) and the ice rink's ₩1,000 "
          'admission'),
-        ('12 Dec, 06:30', 'Apple Weather',
+        ('{src_short}, {time}', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         'the Seoul forecast for tonight: mostly cloudy, 2–4 °C, no precipitation'),
+         'the Seoul forecast for tonight: cloudy, 4–5 °C, no precipitation'),
+        ('23 Nov', 'K-ETA portal — Ministry of Justice',
+         'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
+         'the temporary K-ETA exemption extended to 31 December 2027, and the e-Arrival card for '
+         'travellers who enter without one'),
+        ('5 Nov', 'Korea Tourism Organization',
+         'https://english.visitkorea.or.kr/',
+         '30% off app-booked airport taxi rides, 5 November – 31 December 2026, k.ride or GoHanpass, '
+         'code on the sign at the seven Ride App Pickup spots'),
     ],
     'foot': ('Korea Travel Bible · free, no account, and no affiliate links on this page. '
              'If the city or the organiser says otherwise, they are right.'),
@@ -348,35 +447,44 @@ PAGES['ja'] = {
     'desc': ('ソウル光化門のライトフェスティバルと光化門マーケットは12/11〜1/10の毎晩18:00〜23:00、入場無料。'
              '深夜バス・タクシー乗り場も年末まで延長。'),
     'kicker': 'Korea Travel Bible · 韓国交通アラート',
-    'h1': '12月13日ソウル：光化門の光の祭典は1月10日まで毎夜点灯',
-    'sub': '2026年12月13日 06:30（韓国時間）確認。光化門の光の祭典は12月11日に開幕し、1月10日まで'
+    'h1': '{cjk_day}ソウル：光化門の光の祭典は1月10日まで毎夜点灯',
+    'sub': '{cjk_date} {time}（韓国時間）確認。光化門の光の祭典は12月11日に開幕し、1月10日まで'
            '毎晩18:00〜23:00、入場無料でチケットも予約も不要です。広場の南側では光化門マーケットが'
-           '毎日22:00まで（金・土は22:30まで）開きます。ソウル市の年末深夜交通対策も並行して続きます：'
-           '17・18・24日は4駅に臨時タクシー乗り場（開幕夜の11日は終了）、12月17日からは87路線の最終'
-           'バスが01:00まで、夜猫（オルベミ）バスも28台増えます。鉄道ストは引き続き見送り中です。',
+           '毎日22:00まで（金・土は22:30まで）開きます。次に来る日付は2つ：アシアナ航空の'
+           '大韓航空への統合が12月17日（木）、ソウル広場のスケートリンク開幕が12月18日（金）です。'
+           'ソウル市の年末深夜交通対策も並行して続きます：17・18・24日は4駅に臨時タクシー乗り場、'
+           '12月17日からは87路線の最終バスが01:00まで、夜猫（オルベミ）バスも28台増えます。'
+           '鉄道ストは引き続き見送り中です。',
     'badge': '1/10まで毎夜点灯 — 入場無料',
     'calm': True,
     'status_b': '第5回「ソウルライト光化門」は12月11日に開幕し、1月10日まで毎晩18:00に光化門と広場の北側'
                 'を照らします。門そのものに映すメディアファサード6作品、広場いっぱいの光の彫刻、南側の'
-                'クリスマスマーケット村。チケットも予約も要りません。帰りの足も変わりました。ソウル市の年末'
-                '対策で17・18・24日は4駅に臨時タクシー乗り場が立ち、12月17日からは87路線の最終バスが'
-                '01:00まで走ります。',
+                'クリスマスマーケット村。チケットも予約も要りません。今週動くのはその周りです：12月17日'
+                '（木）にアシアナが大韓航空に変わり、年末深夜対策も本番に入ります（臨時タクシー乗り場、'
+                '87路線の最終バス01:00）。12月18日（金）にはソウル広場のスケートリンクが開幕します。',
     'status_rows': [
-        ('12/17 アシアナ', '12/17から便名がOZ→KEに。家族のマイル合算と未加算マイルは12/16 18:00、'
+        ('12/17 アシアナ', '3日後、便名がOZ→KEに。家族のマイル合算と未加算マイルは12/16 18:00、'
                           'スターアライアンス会籍は23:59で終了。特典航空券・アップグレード・キャッシュ&マイルズ・'
                           '電子優待券は12/17 00:00〜12/18 14:00の38時間停止。'),
         ('12/17 仁川T2', 'チェジュ航空のチェックインがE列→J列、セルフバゲッジドロップがF→Lへ。'),
+        ('12/18 スケート', 'ソウル広場のスケートリンクが12月18日（金）10:00開幕、₩1,000（スケート靴・'
+                           'ヘルメット込み）で2/9まで。'),
+        ('12/31 空港タクシー', '空港7か所でアプリ配車のタクシーが30%引き、12月31日まで。k.rideまたは'
+                             'GoHanpassで、コードは「Ride App Pickup」の案内板に。クーポンは早期終了あり。'),
+        ('K-ETA', 'K-ETAの一時免除は2027年12月31日まで延長されました（法務部、11月23日）。免除対象で'
+                  '入国する場合は到着3日以内にe-Arrival Cardの提出が必要です。'),
         ('点灯', '12/11〜1/10 毎晩18:00〜23:00、無料'),
         ('メディアファサード', '光化門に30分間隔・18:00から1日10回、最終22:30 — 1/3まで'),
         ('マーケット', '広場の南側、22:00まで（金・土は22:30）、1/10まで'),
         ('入場無料', 'チケット・予約・アプリ不要。広場は誰でも入れます'),
-        ('タクシー乗り場', '23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅 — 12/11・17・18・24'),
+        ('タクシー乗り場', '23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅 — 12/17・18・24'
+                         '（開幕夜12/11は終了）'),
         ('最終バス', '12/17から87路線が01:00まで（日曜・祝日は除く）'),
-        ('列車', '平常運転。12/10の鉄道ストは中止のまま、組合員投票はこれから'),
+        ('列車', '平常運転。12/10の鉄道ストは中止のまま、組合員投票は12/21〜23'),
     ],
     'tl_h': '毎夜の時間割',
     'tl': [
-        ('17:13', '日の入り。広場はマーケットと店の明かりで色づき、光化門は18:00に点灯します。'),
+        ('17:14', '日の入り。広場はマーケットと店の明かりで色づき、光化門は18:00に点灯します。'),
         ('17:30', '光化門マーケットが南側で開場。巨大なクリスマスツリー、手づくり雑貨、フード。'
                   '金・土は22:30まで。'),
         ('18:00', '光化門ライトが点灯。門の最初のメディアファサード上映と、光の彫刻の点灯。'),
@@ -386,7 +494,7 @@ PAGES['ja'] = {
         ('22:30', '最終上映が始まり、マーケットは閉場（金・土）。'),
         ('23:00', '消灯。地下鉄はまだ動いており、終電は0時前後です。'),
         ('23:30〜01:00', 'ソウル駅・龍山駅・江南駅・水西駅に臨時タクシー乗り場。係員が列を整えます。'
-                         '実施は12/11・17・18・24の4日だけです。'),
+                         '実施は12/17・18・24の3日です（開幕夜の12/11は終了）。'),
         ('00:00〜02:00', '夜猫バス（N路線、火〜土）が終夜運行。12/17からは28台増え、01:00〜02:00台に'
                          '集中します。'),
         ('12/17〜31', '11か所を通る87路線の最終バスが01:00まで（日曜・祝日を除く）。'),
@@ -405,11 +513,12 @@ PAGES['ja'] = {
         ('ソウルランタン祭り', '清渓川、12/11〜1/31、18:00〜23:00、無料。韓紙のランタンと光の彫刻が'
                                '川沿いに並びます。広場から東へ徒歩10分。'),
         ('ソウル広場スケートリンク', 'ソウル広場、12/18〜2/9、₩1,000（スケート靴・ヘルメット込み）。'
-                                     '日〜木10:00〜21:30、金・土は翌0:30まで。点灯開始の1週間後です。'),
+                                     '日〜木10:00〜21:30、金・土は翌0:30まで。光の祭典から1週間後の'
+                                     '金曜に開幕します。'),
     ],
     'ok_h': '23時以降の帰り方',
     'ok': [
-        ('タクシー乗り場', 'ソウル駅・龍山駅・江南駅・水西駅で、12/11・17・18・24の23:30〜'
+        ('タクシー乗り場', 'ソウル駅・龍山駅・江南駅・水西駅で、12/17・18・24の23:30〜'
                                  '01:00。市とタクシー業界の係員が列を整えます。雨や雪でも支障のない範囲で'
                                  '運営します。'),
         ('タクシーを増車', '年末の夜に向けて1,000台を追加。木・金の22:00〜02:00は1時間あたり平均'
@@ -433,20 +542,22 @@ PAGES['ja'] = {
                    '109か所は一枚の地図に。'),
         ('混雑', '週末の夜が最も混みます。平日20:00以降は落ち着きます。ソウル市は光化門・徳寿宮の'
                  'リアルタイム混雑度をデータポータルで公開しています。'),
-        ('服装', '夜は2〜4℃、雨なし・おおむね曇り。広場は屋根がなく世宗大路の風が吹き抜けます。'
+        ('服装', '夜は3〜5℃、雨なし・くもり。広場は屋根がなく世宗大路の風が吹き抜けます。'
                  '暖かい上着、手袋、立ち歩き用の靴を。'),
     ],
-    'wx_h': '今夜のソウル：雨なし、2〜4℃',
-    'wx_b': '18:00〜23:00はおおむね曇り、上映開始時4℃、23:00に2℃、降水の予報はありません。日曜はさらに'
-            '曇りで1〜8℃。日の入りは17:13なので、初回上映の時点でもう暗い空に光が映えます。',
+    'wx_h': '今夜のソウル：くもり、4〜5℃',
+    'wx_b': '18:00〜23:00はくもり、上映開始時5℃、23:00に4℃、時間別予報に降水はありません。火曜は'
+            '2〜7℃で、水曜から雨。日の入りは17:14なので、初回上映の時点でもう暗い空に光が映えます。',
     'act_h': '3つの場合 — いまの状況',
     'act': [
-        ('今夜ソウルにいる', '18:00の初回上映に合わせて出かけるか、平日なら20:00以降に。5号線光化門駅で。'
-                             '23:00を過ぎるなら夜猫バス（火〜土）へ。タクシー乗り場は12/11・17・18・24だけです。'),
-        ('12/11〜13にKTX・SRT・飛行機', '影響はありません。列車も空港鉄道も平常ダイヤです。12/10の'
-                                        '鉄道ストは中止され、残るのは組合員投票だけです。'),
+        ('今夜ソウルにいる', '18:00の初回上映に合わせて出かけるか、平日なら20:00以降に。月曜は一週間で'
+                             'いちばん空いています。5号線光化門駅で。23:00を過ぎるなら夜猫バス（火〜土）へ。'),
+        ('12/17〜18にKTX・SRT・飛行機', '鉄道ストは中止のままで列車は平常運転。ただし12/17は'
+                                        'アシアナが大韓航空に変わる日で、特典航空券とアップグレードは'
+                                        '17日00:00〜18日14:00に止まります。OZ便に乗るならマイル合算は'
+                                        '16日18:00までです。'),
         ('12/17〜31に夜遅くまで', '87路線の最終バスが01:00まで（日曜・祝日除く）、夜猫バスは火〜土に'
-                                  '168台。01:00上がりでも帰れます。タクシー乗り場は4日だけなので、'
+                                  '168台。01:00上がりでも帰れます。タクシー乗り場は3日だけなので、'
                                   'それ以外はアプリか列に。'),
     ],
     'free_h': '無料で夜の計画を',
@@ -475,13 +586,13 @@ PAGES['ja'] = {
     'faq': [
         ('チケットは必要ですか？', '不要です。ソウルライト光化門も光化門マーケットも無料・予約不要で、'
                                    '広場に入れば見られます。有料はソウル広場スケートリンクの₩1,000だけで、'
-                                   'こちらは予約もできます。'),
+                                   'こちらは12/18に開幕します。'),
         ('何時に行くのがいい？', '光化門が点灯する18:00の初回が狙い目です。平日の20:00以降が最も空き、'
                                  '金・土の夜が最も混みます（マーケットは22:30まで）。'),
         ('メディアファサードは毎晩やっていますか？', '毎晩18:00から30分ごと、1日10回、最終回は22:30'
                                                      '開始です。ただし1/3まで。1/4〜10は光の彫刻と'
                                                      'マーケットだけが続きます。'),
-        ('帰りはどうすれば？', '地下鉄は0時前後まで。その後は臨時タクシー乗り場（12/11・17・18・24の'
+        ('帰りはどうすれば？', '地下鉄は0時前後まで。その後は臨時タクシー乗り場（12/17・18・24の'
                                '23:30〜01:00、ソウル駅・龍山・江南・水西）か、火〜土に走る夜猫バスです。'),
         ('バスは本当に01:00まで？', '12/17〜31は、11か所を通る87路線の最終バスが主要停留所に01:00までに'
                                     '来ます。日曜・祝日は延長なし。延長は17日からで、それ以前はありません。'),
@@ -489,8 +600,11 @@ PAGES['ja'] = {
                                           'メーター以上の金額を言われたら、それは市が12/26まで取り締まって'
                                           'いる行為です。ナンバーを控えて120へ。'),
         ('鉄道ストはまだ続いていますか？', 'いいえ。12/10のストは12/9 23:55に中止され、以降すべて平常'
-                                           'ダイヤです。組合員投票が残っているため新しい予告の可能性はあり、'
-                                           'その場合は本ページに載せます。'),
+                                           'ダイヤです。組合員投票は12/21〜23で、そこで否決されると新しい予告の'
+                                           '可能性があり、その場合は本ページに載せます。'),
+        ('K-ETAは必要ですか？', '一時免除の対象国・地域なら不要です。その免除は法務部が11月23日に'
+                               '2027年12月31日まで延長しました。K-ETAなしで入国する場合は、到着3日以内に'
+                               'e-Arrival Cardを提出してください。'),
         ('雨や雪なら？', '光の祭典は雨天でも点灯し、タクシー乗り場も雨雪の中で運営されます。マーケットは'
                          '屋外なので、清渓川沿いのアーケードや市庁舎展望台が雨をしのげる選択肢です。'),
     ],
@@ -506,9 +620,16 @@ PAGES['ja'] = {
          '7つの会場と期間。光化門マーケットは17:30〜22:00、金・土は22:30まで'),
         ('12/10', 'ソウルウィンターフェスティバル — プログラム', SRC['festival_prog'],
          '会場ごとの公式時間（ライトは18:00〜23:00）とスケートリンクの入場料₩1,000'),
-        ('12/12 06:30', 'Apple Weather',
+        ('{mon_day} {time}', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '今夜のソウル予報：おおむね曇り、2〜4℃、降水なし'),
+         '今夜のソウル予報：くもり、4〜5℃、降水なし'),
+        ('11/23', 'K-ETA公式サイト — 法務部',
+         'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
+         'K-ETAの一時免除を2027年12月31日まで延長、免除で入国する場合はe-Arrival Cardが必要'),
+        ('11/5', '韓国観光公社',
+         'https://english.visitkorea.or.kr/',
+         '空港発のアプリ配車タクシー30%引き、11/5〜12/31、k.rideまたはGoHanpass、コードは'
+         '7か所のRide App Pickupの案内板に'),
     ],
     'foot': ('Korea Travel Bible · 無料・登録不要。このページにアフィリエイトリンクはありません。'
              '市や主催者の公式発表と食い違う場合は、公式発表が優先です。'),
@@ -520,33 +641,39 @@ PAGES['tw'] = {
     'desc': ('首爾光化門燈光節與光化門市集 12/11–1/10 每晚 18:00–23:00，免費、免預約。'
              '歲末深夜公車、貓頭鷹公車與計程車站同步上路。'),
     'kicker': 'Korea Travel Bible · 韓國交通提醒',
-    'h1': '12月13日首爾：光化門燈光節每晚點燈到 1/10',
-    'sub': '2026年12月13日 06:30（韓國時間）核對。光化門燈光節於 12月11日開幕，1月10日前每晚'
+    'h1': '{cjk_day}首爾：光化門燈光節每晚點燈到 1/10',
+    'sub': '{cjk_date} {time}（韓國時間）核對。光化門燈光節於 12月11日開幕，1月10日前每晚'
            '18:00–23:00，免費、免門票免預約；廣場南側的光化門市集每天開到 22:00（週五、六 22:30）。'
-           '首爾市的歲末深夜交通方案同步進行：17、18、24 日在 4 個車站設臨時計程車站（開幕夜 11 日已過），'
+           '接下來兩個關鍵日期：12月17日（四）韓亞航空改為大韓航空，12月18日（五）首爾廣場'
+           '溜冰場開幕。首爾市的歲末深夜交通方案同步進行：17、18、24 日在 4 個車站設臨時計程車站，'
            '12月17日起 87 條公車路線末班車延到 01:00，貓頭鷹公車也增 28 輛。鐵路罷工仍維持取消。',
            
     'badge': '每晚點燈 — 免費入場',
     'calm': True,
     'status_b': '第五屆「首爾光化門燈光節」於 12月11日開幕，1月10日前每晚 18:00 點亮光化門與廣場北側：映在'
                 '門體上的 6 件媒體立面作品、廣場上的光雕展，以及南側的聖誕市集村。不必門票、不必預約。'
-                '回家的方式也跟著改變：首爾市歲末方案在 17、18、24 日在 4 個車站設臨時計程車站，12月17日起'
-                ' 87 條路線末班公車開到 01:00。',
+                '本週的變動都在周邊：12月17日（四）韓亞改大韓，歲末深夜方案也進入重點（當晚臨時計程車站、'
+                '87 條路線末班公車 01:00）；12月18日（五）首爾廣場溜冰場開幕。',
     'status_rows': [
-        ('12/17 韓亞', '12/17 起班號由 OZ 改 KE。家庭里程合併與漏登里程 12/16 18:00 截止，星空聯盟會籍 '
+        ('12/17 韓亞', '三天後班號由 OZ 改 KE。家庭里程合併與漏登里程 12/16 18:00 截止，星空聯盟會籍 '
                         '23:59 結束；酬賓機票、升等、現金加里程與電子折價券 12/17 00:00–12/18 14:00（38 小時）停止。'),
         ('12/17 仁川T2', '真航空（Jin Air）報到櫃檯由 E 排移到 J 排，自助行李託運由 F 移到 L。'),
+        ('12/18 溜冰場', '首爾廣場溜冰場 12月18日（五）10:00 開幕，₩1,000（含冰鞋與頭盔），開到 2/9。'),
+        ('12/31 機場計程車', '7 座機場用 App 叫車 30% 折扣到 12月31日：k.ride 或 GoHanpass，折扣碼在'
+                              '「Ride App Pickup」告示牌上，優惠券可能提早用完。'),
+        ('K-ETA', 'K-ETA 臨時豁免延長到 2027年12月31日（法務部 11月23日）。以豁免身分入境者，須在'
+                  '抵達 3 天內提交 e-Arrival Card。'),
         ('點燈', '12/11–1/10 每晚 18:00–23:00，免費'),
         ('媒體立面', '光化門上每 30 分鐘、18:00 起每晚 10 場，最後一場 22:30 — 僅到 1/3'),
         ('市集', '廣場南側，開到 22:00（週五、六 22:30），至 1/10'),
         ('免費入場', '免門票、免預約、免 App，廣場任何人都能進'),
-        ('計程車站', '23:30–01:00，首爾站、龍山站、江南站、水西站 — 12/11、17、18、24'),
+        ('計程車站', '23:30–01:00，首爾站、龍山站、江南站、水西站 — 12/17、18、24（開幕夜 12/11 已過）'),
         ('末班公車', '12/17 起 87 條路線延到 01:00（週日、公休日除外）'),
-        ('列車', '正常行駛。12/10 鐵路罷工仍取消，工會會員投票尚未舉行'),
+        ('列車', '正常行駛。12/10 鐵路罷工仍取消，工會會員投票 12/21–23'),
     ],
     'tl_h': '每晚時間表',
     'tl': [
-        ('17:13', '日落。廣場已被市集與店家燈光點亮，光化門 18:00 點燈。'),
+        ('17:14', '日落。廣場已被市集與店家燈光點亮，光化門 18:00 點燈。'),
         ('17:30', '光化門市集在南側開場：巨大聖誕樹、手作雜貨、美食。週五、六開到 22:30。'),
         ('18:00', '光化門燈光節點燈：光化門第一場媒體立面演出，光雕同步點亮。'),
         ('18:00–22:30', '每 30 分鐘一場，每晚 10 場，最後一場 22:30 開始。此演出只到 1/3。'),
@@ -554,7 +681,8 @@ PAGES['tw'] = {
                         '有專用電梯。'),
         ('22:30', '最後一場開演，市集收攤（週五、六）。'),
         ('23:00', '熄燈。地鐵還在行駛，末班車約在午夜前後。'),
-        ('23:30–01:00', '首爾站、龍山站、江南站、水西站設臨時計程車站，有人員引導，僅 12/11、17、18、24 四晚。'),
+        ('23:30–01:00', '首爾站、龍山站、江南站、水西站設臨時計程車站，有人員引導，僅 12/17、18、24 三晚'
+                        '（開幕夜 12/11 已過）。'),
         ('00:00–02:00', '貓頭鷹公車（N 字路線，週二至週六）整夜行駛；12/17 起增 28 輛，集中在 '
                         '01:00–02:00。'),
         ('12/17–31', '行經 11 個據點的 87 條路線末班公車到 01:00（週日、公休日不延長）。'),
@@ -572,11 +700,11 @@ PAGES['tw'] = {
         ('首爾燈籠節', '清溪川，12/11–1/31，18:00–23:00，免費。韓紙燈籠與光雕沿水岸排列，從廣場往東'
                        '走 10 分鐘。'),
         ('首爾廣場溜冰場', '首爾廣場，12/18–2/9，₩1,000（含冰鞋與頭盔）。週日–四 10:00–21:30，'
-                           '週五、六到 00:30。比點燈晚一週開始。'),
+                           '週五、六到 00:30。比點燈晚一週，在週五開幕。'),
     ],
     'ok_h': '23:00 之後怎麼回家',
     'ok': [
-        ('計程車站', '首爾站、龍山站、江南站、水西站，12/11、17、18、24 的 23:30–01:00。市府與'
+        ('計程車站', '首爾站、龍山站、江南站、水西站，12/17、18、24 的 23:30–01:00。市府與'
                            '車隊人員在場維持排隊秩序，下雨下雪也在不影響行車的範圍內運作。'),
         ('計程車增量', '歲末夜晚追加 1,000 輛。週四、週五 22:00–02:00 的每小時平均從 11 月的 23,200 '
                        '輛提高到 24,200 輛。'),
@@ -598,20 +726,21 @@ PAGES['tw'] = {
                    '同一張地圖上。'),
         ('人潮', '週末晚上最擠，平日 20:00 後比較鬆。首爾市在資料入口網站公開光化門・德壽宮'
                  '的即時擁擠度。'),
-        ('穿著', '晚上 2–4°C，無雨、大致多雲。廣場沒有遮蔽，世宗大路的風會灌進來：保暖外套、手套、'
+        ('穿著', '晚上 3–5°C，無雨、多雲。廣場沒有遮蔽，世宗大路的風會灌進來：保暖外套、手套、'
                  '好站的鞋。'),
     ],
-    'wx_h': '今晚首爾：無雨，2–4°C',
-    'wx_b': '18:00–23:00 大致多雲，第一場時 4°C、23:00 降到 2°C，沒有降雨預報。週日更陰、1 至 8°C。'
-            '日落 17:13，所以第一場演出時天已全暗，燈光直接映在夜空裡。',
+    'wx_h': '今晚首爾：多雲，4–5°C',
+    'wx_b': '18:00–23:00 多雲，第一場時 5°C、23:00 降到 4°C，逐時預報沒有降水。週二 2 至 7°C，'
+            '週三起轉雨。日落 17:14，所以第一場演出時天已全暗，燈光直接映在夜空裡。',
     'act_h': '三種情況 — 現在怎麼看',
     'act': [
-        ('今晚在首爾', '18:00 第一場演出去，或平日 20:00 後人少些。搭 5 號線到光化門站；若待到 '
-                       '23:00 之後搭貓頭鷹公車（週二–六）；計程車站只有 12/11、17、18、24 四晚。'),
-        ('12/11–13 有 KTX、SRT 或航班', '不受影響。列車與機場鐵道都照正常時刻行駛，12/10 的鐵路罷工'
-                                        '已取消，只剩工會會員投票。'),
+        ('今晚在首爾', '18:00 第一場演出去，或平日 20:00 後人少些；週一是一週裡最鬆的一晚。搭 5 號線到光化門站；'
+                       '若待到 23:00 之後搭貓頭鷹公車（週二–六）。'),
+        ('12/17–18 有 KTX、SRT 或航班', '鐵路罷工仍取消、列車照正常時刻行駛，但 12/17 正是韓亞改大韓'
+                                        '的日子：酬賓機票與升等 17 日 00:00–18 日 14:00 停止，里程合併到'
+                                        '16 日 18:00 截止。'),
         ('12/17–31 會晚歸', '87 條路線末班公車到 01:00（週日、公休日除外），貓頭鷹公車週二–六有 168 '
-                            '輛，01:00 結束也回得去。計程車站只有四個晚上，其餘靠 App 或排隊。'),
+                            '輛，01:00 結束也回得去。計程車站只有三個晚上，其餘靠 App 或排隊。'),
     ],
     'free_h': '免費規劃今晚',
     'free_lead': '免註冊、免付費、免安裝。',
@@ -634,19 +763,21 @@ PAGES['tw'] = {
     'faq_h': '常見問題',
     'faq': [
         ('看燈需要門票嗎？', '不用。首爾光化門燈光節與光化門市集都免費、免預約，走進廣場就看得到。'
-                             '唯一收費的是首爾廣場溜冰場 ₩1,000，那個可以預約。'),
+                             '唯一收費的是首爾廣場溜冰場 ₩1,000，12/18 開幕。'),
         ('幾點去比較好？', '18:00 第一場，光化門正好點燈。平日 20:00 後最鬆，週五、六晚上最擠'
                            '（市集開到 22:30）。'),
         ('媒體立面每晚都有嗎？', '每晚 18:00 起每 30 分鐘一場，一晚 10 場，最後一場 22:30 開始，'
                                  '但只到 1/3。1/4–10 只剩光雕與市集，沒有立面演出。'),
-        ('看完燈怎麼回家？', '地鐵開到接近午夜。之後可以到臨時計程車站（12/11、17、18、24 的 '
+        ('看完燈怎麼回家？', '地鐵開到接近午夜。之後可以到臨時計程車站（12/17、18、24 的 '
                              '23:30–01:00，首爾站、龍山、江南、水西）或搭貓頭鷹公車（週二–六）。'),
         ('公車真的開到 01:00 嗎？', '12/17–31 是：行經 11 個據點的 87 條路線，末班車 01:00 前抵達'
                                     '據點站。週日與公休日不延長，而且延長是 17 日才開始，之前沒有。'),
         ('計程車可以刷卡嗎？', '首爾計程車幾乎都能刷卡，價錢就是跳錶金額。若被要求固定價或高於跳錶，'
                                '那正是市府取締到 12/26 的行為：記下車號打 120。'),
         ('鐵路罷工還在嗎？', '沒有。12/10 的罷工在 12/9 23:55 取消，之後所有列車照正常時刻行駛。'
-                             '工會會員投票還沒舉行，仍可能有新預告，屆時本頁會更新。'),
+                             '工會會員 12/21–23 投票，若否決仍可能有新預告，屆時本頁會更新。'),
+        ('需要 K-ETA 嗎？', '屬臨時豁免的國家與地區就不用；該豁免已由法務部在 11 月 23 日延長到 '
+                             '2027 年 12 月 31 日。若持豁免身分入境，抵達 3 天內要提交 e-Arrival Card。'),
         ('下雨或下雪怎麼辦？', '燈光節照常點燈，計程車站也在雨雪中運作。市集在戶外，清溪川沿線的'
                                '遮雨步道與市廳觀景台是躲雨的選擇。'),
     ],
@@ -662,9 +793,16 @@ PAGES['tw'] = {
          '7 個場地與期間；光化門市集 17:30–22:00，週五、六到 22:30'),
         ('12/10', '首爾冬季慶典 — 節目', SRC['festival_prog'],
          '各場地官方時間（燈光 18:00–23:00）與溜冰場入場費 ₩1,000'),
-        ('12/12 06:30', 'Apple Weather',
+        ('{mon_day} {time}', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '今晚首爾預報：多雲、2–4°C、無降水'),
+         '今晚首爾預報：多雲、4–5°C、無降水'),
+        ('11/23', 'K-ETA 官網 — 法務部',
+         'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
+         'K-ETA 臨時豁免延長到 2027/12/31；以免豁免身分入境需提交 e-Arrival Card'),
+        ('11/5', '韓國觀光公社',
+         'https://english.visitkorea.or.kr/',
+         '機場 App 叫車 30% 折扣，11/5–12/31，k.ride 或 GoHanpass，折扣碼在 7 座機場的'
+         'Ride App Pickup 告示牌上'),
     ],
     'foot': ('Korea Travel Bible · 免費、免註冊，本頁沒有任何聯盟行銷連結。'
              '若與市府或主辦單位的公告不同，以他們為準。'),
@@ -676,32 +814,38 @@ PAGES['cn'] = {
     'desc': ('首尔光化门灯光节与光化门市集 12/11–1/10 每晚 18:00–23:00，免费、免预约。'
              '岁末深夜公交、夜猫子公交与出租车候车点同步启动。'),
     'kicker': 'Korea Travel Bible · 韩国交通提醒',
-    'h1': '12月13日首尔：光化门灯光节每晚亮灯到 1/10',
-    'sub': '2026年12月13日 06:30（韩国时间）核对。光化门灯光节于 12月11日开幕，1月10日前每晚'
+    'h1': '{cjk_day}首尔：光化门灯光节每晚亮灯到 1/10',
+    'sub': '{cjk_date} {time}（韩国时间）核对。光化门灯光节于 12月11日开幕，1月10日前每晚'
            '18:00–23:00，免费、免门票免预约；广场南侧的光化门市集每天开到 22:00（周五、六 22:30）。'
-           '首尔市的岁末深夜交通方案同步进行：17、18、24 日在 4 个车站设临时出租车候车点（开幕夜 11 日已过），'
+           '接下来两个关键日期：12月17日（周四）韩亚航空改为大韩航空，12月18日（周五）首尔广场'
+           '溜冰场开幕。首尔市的岁末深夜交通方案同步进行：17、18、24 日在 4 个车站设临时出租车候车点，'
            '12月17日起 87 条公交线路末班车延到 01:00，夜猫子公交也增 28 辆。铁路罢工仍维持取消。',
            'badge': '每晚亮灯 — 免费入场',
     'calm': True,
     'status_b': '第五届「首尔光化门灯光节」于 12月11日开幕，1月10日前每晚 18:00 点亮光化门与广场北侧：投在'
                 '门体上的 6 件媒体立面作品、广场上的光雕展，以及南侧的圣诞市集村。不必门票、不必预约。'
-                '回家的方式也跟着改变：首尔市岁末方案在 17、18、24 日在 4 个车站设临时出租车候车点，12月17日'
-                '起 87 条线路末班公交开到 01:00。',
+                '本周的变动都在周边：12月17日（周四）韩亚改大韩，岁末深夜方案也进入重点（当晚临时出租车点、'
+                '87 条线路末班公交 01:00）；12月18日（周五）首尔广场溜冰场开幕。',
     'status_rows': [
-        ('12/17 韩亚', '12/17 起航班号由 OZ 改 KE。家庭里程合并与漏登里程 12/16 18:00 截止，星空联盟会籍 '
+        ('12/17 韩亚', '三天后航班号由 OZ 改 KE。家庭里程合并与漏登里程 12/16 18:00 截止，星空联盟会籍 '
                         '23:59 结束；奖励机票、升舱、现金加里程与电子优惠券 12/17 00:00–12/18 14:00（38 小时）停止。'),
         ('12/17 仁川T2', '真航空（Jin Air）值机柜台由 E 排移到 J 排，自助行李托运由 F 移到 L。'),
+        ('12/18 溜冰场', '首尔广场溜冰场 12月18日（周五）10:00 开幕，₩1,000（含冰鞋与头盔），开到 2/9。'),
+        ('12/31 机场出租车', '7 座机场用 App 叫车 30% 折扣到 12月31日：k.ride 或 GoHanpass，折扣码在'
+                              '「Ride App Pickup」告示牌上，优惠券可能提前用完。'),
+        ('K-ETA', 'K-ETA 临时豁免延长到 2027年12月31日（法务部 11月23日）。以豁免身分入境者，须在'
+                  '入境 3 天内提交 e-Arrival Card。'),
         ('亮灯', '12/11–1/10 每晚 18:00–23:00，免费'),
         ('媒体立面', '光化门上每 30 分钟、18:00 起每晚 10 场，最后一场 22:30 — 仅到 1/3'),
         ('市集', '广场南侧，开到 22:00（周五、六 22:30），至 1/10'),
         ('免费入场', '免门票、免预约、免 App，广场任何人都能进'),
-        ('出租车点', '23:30–01:00，首尔站、龙山站、江南站、水西站 — 12/11、17、18、24'),
+        ('出租车点', '23:30–01:00，首尔站、龙山站、江南站、水西站 — 12/17、18、24（开幕夜 12/11 已过）'),
         ('末班公交', '12/17 起 87 条线路延到 01:00（周日、公休日除外）'),
-        ('列车', '正常运行。12/10 铁路罢工仍取消，工会会员投票尚未举行'),
+        ('列车', '正常运行。12/10 铁路罢工仍取消，工会会员投票 12/21–23'),
     ],
     'tl_h': '每晚时间表',
     'tl': [
-        ('17:13', '日落。广场已被市集与店家灯光点亮，光化门 18:00 亮灯。'),
+        ('17:14', '日落。广场已被市集与店家灯光点亮，光化门 18:00 亮灯。'),
         ('17:30', '光化门市集在南侧开场：巨大圣诞树、手作杂货、美食。周五、六开到 22:30。'),
         ('18:00', '光化门灯光节亮灯：光化门第一场媒体立面演出，光雕同时点亮。'),
         ('18:00–22:30', '每 30 分钟一场，每晚 10 场，最后一场 22:30 开始。此演出只到 1/3。'),
@@ -709,7 +853,8 @@ PAGES['cn'] = {
                         '有专用电梯。'),
         ('22:30', '最后一场开演，市集收摊（周五、六）。'),
         ('23:00', '熄灯。地铁还在运行，末班车约在午夜前后。'),
-        ('23:30–01:00', '首尔站、龙山站、江南站、水西站设临时出租车候车点，有人引导，仅 12/11、17、18、24 四晚。'),
+        ('23:30–01:00', '首尔站、龙山站、江南站、水西站设临时出租车候车点，有人引导，仅 12/17、18、24 三晚'
+                        '（开幕夜 12/11 已过）。'),
         ('00:00–02:00', '夜猫子公交（N 字线路，周二至周六）整夜运行；12/17 起增 28 辆，集中在 '
                         '01:00–02:00。'),
         ('12/17–31', '经过 11 个据点的 87 条线路末班公交到 01:00（周日、公休日不延长）。'),
@@ -727,11 +872,11 @@ PAGES['cn'] = {
         ('首尔灯笼节', '清溪川，12/11–1/31，18:00–23:00，免费。韩纸灯笼与光雕沿水岸排列，从广场往东'
                        '走 10 分钟。'),
         ('首尔广场溜冰场', '首尔广场，12/18–2/9，₩1,000（含冰鞋与头盔）。周日–四 10:00–21:30，'
-                           '周五、六到 00:30。比亮灯晚一周开始。'),
+                           '周五、六到 00:30。比亮灯晚一周，在周五开幕。'),
     ],
     'ok_h': '23:00 之后怎么回家',
     'ok': [
-        ('出租车点', '首尔站、龙山站、江南站、水西站，12/11、17、18、24 的 23:30–01:00。市政府与'
+        ('出租车点', '首尔站、龙山站、江南站、水西站，12/17、18、24 的 23:30–01:00。市政府与'
                            '车队人员在现场维持排队秩序，下雨下雪也在不影响行车的范围内运营。'),
         ('出租车增量', '岁末夜晚追加 1,000 辆。周四、周五 22:00–02:00 的每小时平均从 11 月的 23,200 '
                        '辆提高到 24,200 辆。'),
@@ -753,20 +898,21 @@ PAGES['cn'] = {
                    '同一张地图上。'),
         ('人潮', '周末晚上最挤，平日 20:00 后比较松。首尔市在数据门户公开光化门・德寿宫的'
                  '实时拥挤度。'),
-        ('穿着', '晚上 2–4°C，无雨、大致多云。广场没有遮挡，世宗大路的风会灌进来：保暖外套、手套、'
+        ('穿着', '晚上 3–5°C，无雨、多云。广场没有遮挡，世宗大路的风会灌进来：保暖外套、手套、'
                  '好站的鞋。'),
     ],
-    'wx_h': '今晚首尔：无雨，2–4°C',
-    'wx_b': '18:00–23:00 大致多云，第一场时 4°C、23:00 降到 2°C，没有降雨预报。周日更阴、1 至 8°C。'
-            '日落 17:13，所以第一场演出时天已全暗，灯光直接映在夜空里。',
+    'wx_h': '今晚首尔：多云，4–5°C',
+    'wx_b': '18:00–23:00 多云，第一场时 5°C、23:00 降到 4°C，逐时预报没有降水。周二 2 至 7°C，'
+            '周三起转雨。日落 17:14，所以第一场演出时天已全暗，灯光直接映在夜空里。',
     'act_h': '三种情况 — 现在怎么看',
     'act': [
-        ('今晚在首尔', '18:00 第一场演出去，或平日 20:00 后人少些。乘 5 号线到光化门站；若待到 '
-                       '23:00 之后乘夜猫子公交（周二–六）；出租车点只有 12/11、17、18、24 四晚。'),
-        ('12/11–13 有 KTX、SRT 或航班', '不受影响。列车与机场铁路都按正常时刻运行，12/10 的铁路罢工'
-                                        '已取消，只剩工会会员投票。'),
+        ('今晚在首尔', '18:00 第一场演出去，或平日 20:00 后人少些；周一是一周里最松的一晚。乘 5 号线到光化门站；'
+                       '若待到 23:00 之后乘夜猫子公交（周二–六）。'),
+        ('12/17–18 有 KTX、SRT 或航班', '铁路罢工仍取消、列车按正常时刻运行，但 12/17 正是韩亚改大韩'
+                                        '的日子：奖励机票与升舱 17 日 00:00–18 日 14:00 停止，里程合并到'
+                                        '16 日 18:00 截止。'),
         ('12/17–31 会晚归', '87 条线路末班公交到 01:00（周日、公休日除外），夜猫子公交周二–六有 168 '
-                            '辆，01:00 结束也回得去。出租车点只有四个晚上，其余靠 App 或排队。'),
+                            '辆，01:00 结束也回得去。出租车点只有三个晚上，其余靠 App 或排队。'),
     ],
     'free_h': '免费规划今晚',
     'free_lead': '免注册、免付费、免安装。',
@@ -789,19 +935,21 @@ PAGES['cn'] = {
     'faq_h': '常见问题',
     'faq': [
         ('看灯需要门票吗？', '不用。首尔光化门灯光节与光化门市集都免费、免预约，走进广场就看得到。'
-                             '唯一收费的是首尔广场溜冰场 ₩1,000，那个可以预约。'),
+                             '唯一收费的是首尔广场溜冰场 ₩1,000，12/18 开幕。'),
         ('几点去比较好？', '18:00 第一场，光化门正好亮灯。平日 20:00 后最松，周五、六晚上最挤'
                            '（市集开到 22:30）。'),
         ('媒体立面每晚都有吗？', '每晚 18:00 起每 30 分钟一场，一晚 10 场，最后一场 22:30 开始，'
                                  '但只到 1/3。1/4–10 只剩光雕与市集，没有立面演出。'),
-        ('看完灯怎么回家？', '地铁开到接近午夜。之后可以到临时出租车点（12/11、17、18、24 的 '
+        ('看完灯怎么回家？', '地铁开到接近午夜。之后可以到临时出租车点（12/17、18、24 的 '
                              '23:30–01:00，首尔站、龙山、江南、水西）或乘夜猫子公交（周二–六）。'),
         ('公交真的开到 01:00 吗？', '12/17–31 是：经过 11 个据点的 87 条线路，末班车 01:00 前到达'
                                     '据点站。周日与公休日不延长，而且延长是 17 日才开始，之前没有。'),
         ('出租车可以刷卡吗？', '首尔出租车几乎都能刷卡，价钱就是计价器金额。若被要求固定价或高于计价器，'
                                '那正是市府查处到 12/26 的行为：记下车号打 120。'),
         ('铁路罢工还在吗？', '没有。12/10 的罢工在 12/9 23:55 取消，之后所有列车按正常时刻运行。'
-                             '工会会员投票还没举行，仍可能有新预告，届时本页会更新。'),
+                             '工会会员 12/21–23 投票，若否决仍可能有新预告，届时本页会更新。'),
+        ('需要 K-ETA 吗？', '属临时豁免的国家与地区就不用；该豁免已由法务部在 11 月 23 日延长到 '
+                             '2027 年 12 月 31 日。若持豁免身分入境，入境 3 天内要提交 e-Arrival Card。'),
         ('下雨或下雪怎么办？', '灯光节照常亮灯，出租车点也在雨雪中运营。市集在户外，清溪川沿线的'
                                '遮雨步道与市厅观景台是躲雨的选择。'),
     ],
@@ -817,9 +965,16 @@ PAGES['cn'] = {
          '7 个场地与期间；光化门市集 17:30–22:00，周五、六到 22:30'),
         ('12/10', '首尔冬季庆典 — 节目', SRC['festival_prog'],
          '各场地官方时间（灯光 18:00–23:00）与溜冰场入场费 ₩1,000'),
-        ('12/12 06:30', 'Apple Weather',
+        ('{mon_day} {time}', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '今晚首尔预报：多云、2–4°C、无降水'),
+         '今晚首尔预报：多云、4–5°C、无降水'),
+        ('11/23', 'K-ETA 官网 — 法务部',
+         'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
+         'K-ETA 临时豁免延长到 2027/12/31；以豁免身分入境需提交 e-Arrival Card'),
+        ('11/5', '韩国观光公社',
+         'https://english.visitkorea.or.kr/',
+         '机场 App 叫车 30% 折扣，11/5–12/31，k.ride 或 GoHanpass，折扣码在 7 座机场的'
+         'Ride App Pickup 告示牌上'),
     ],
     'foot': ('Korea Travel Bible · 免费、免注册，本页没有任何联盟推广链接。'
              '若与市府或主办方的公告不同，以他们为准。'),
@@ -831,41 +986,52 @@ PAGES['es'] = {
     'desc': ('Las luces de Gwanghwamun y su mercado, cada noche de 18:00 a 23:00 del 11 dic al '
              '10 de enero, gratis. Autobuses y taxis nocturnos hasta fin de año.'),
     'kicker': 'Korea Travel Bible · avisos de viaje',
-    'h1': 'Seúl, 13 de diciembre: las luces se encienden cada noche hasta el 10 de enero',
-    'sub': 'Revisado el domingo 13 de diciembre de 2026, 06:30 KST. Las luces de Gwanghwamun se '
+    'h1': 'Seúl, {es_day}: las luces se encienden cada noche hasta el 10 de enero',
+    'sub': 'Revisado el {es_long}, {time} KST. Las luces de Gwanghwamun se '
            'encendieron el 11 de diciembre y siguen cada noche de 18:00 a 23:00 hasta el 10 de '
            'enero, gratis y sin entrada; el mercado ocupa el lado sur de la plaza hasta las 22:00 '
-           '(22:30 viernes y sábado). El plan nocturno de fin de año sigue en paralelo: paradas de '
-           'taxi en cuatro estaciones los días 17, 18 y 24 de diciembre (la noche de apertura fue '
-           'el 11), el último autobús a la 01:00 en 87 rutas desde el 17 de diciembre y 28 '
-           'autobuses búho más. La huelga de trenes sigue desconvocada.',
+           '(22:30 viernes y sábado). Vienen dos fechas: el jueves 17 de diciembre Asiana pasa a '
+           'Korean Air y el viernes 18 abre la pista de hielo de Seoul Plaza. El plan nocturno de '
+           'fin de año sigue en paralelo: paradas de taxi en cuatro estaciones los días 17, 18 y 24 '
+           'de diciembre, el último autobús a la 01:00 en 87 rutas desde el 17 y 28 autobuses búho '
+           'más. La huelga de trenes sigue desconvocada.',
     'badge': 'CADA NOCHE — GRATIS',
     'calm': True,
     'status_b': 'La quinta edición de Seoul Light Gwanghwamun se encendió el 11 de diciembre y '
                 'ilumina la puerta y el lado norte de la plaza cada noche hasta el 10 de enero: seis '
                 'obras de fachada hechas para la propia puerta, esculturas de luz por la plaza y un '
-                'mercadillo navideño en el lado sur. No hace falta entrada ni reserva. La vuelta a '
-                'casa también cambió: el plan de fin de año pone paradas de taxi en cuatro '
-                'estaciones los días 17, 18 y 24 de diciembre y, desde el 17 de diciembre, el último '
-                'autobús de 87 rutas llega a la 01:00.',
+                'mercadillo navideño en el lado sur. No hace falta entrada ni reserva. Lo que cambia '
+                'esta semana está alrededor: el jueves 17 de diciembre Asiana pasa a Korean Air y el '
+                'plan nocturno entra en su tramo fuerte, con paradas de taxis esa noche y el último '
+                'autobús de 87 rutas a la 01:00; el viernes 18 abre la pista de hielo de Seoul Plaza.',
     'status_rows': [
-        ('17 dic · Asiana', 'Desde el 17 dic el número de vuelo pasa de OZ a KE. La acumulación familiar y '
+        ('17 dic · Asiana', 'En tres días el número de vuelo pasa de OZ a KE. La acumulación familiar y '
                              'las millas no acreditadas cierran el 16 a las 18:00, Star Alliance termina a las 23:59, '
                              'y los billetes premio, mejoras, Cash & Miles y cupones de Asiana se paran del 17 a las '
                              '00:00 al 18 a las 14:00 (38 horas).'),
         ('17 dic · Incheon T2', 'El check-in de Jin Air pasa de la fila E a la J y el autochequeo de '
                                 'equipaje de F a L.'),
+        ('18 dic · Pista de hielo', 'Seoul Plaza abre el viernes 18 a las 10:00, ₩1.000 con patines y '
+                                    'casco, y cierra el 9 de febrero.'),
+        ('31 dic · Taxi del aeropuerto', '30% de descuento en viajes pedidos por app desde siete '
+                                         'aeropuertos hasta el 31 de diciembre: k.ride o GoHanpass, '
+                                         'código en el cartel del punto Ride App Pickup. Los cupones '
+                                         'pueden agotarse antes.'),
+        ('K-ETA', 'La exención temporal va ahora hasta el 31 de diciembre de 2027 (Ministerio de '
+                  'Justicia, 23 de noviembre). Quien entre sin K-ETA presenta una e-Arrival card en '
+                  'los tres días siguientes a la llegada.'),
         ('Luces', '11 dic – 10 ene, cada noche 18:00–23:00, gratis'),
         ('Fachada', 'en la puerta, cada 30 min desde las 18:00, 10 pases, último 22:30 — solo hasta el 3 de enero'),
         ('Mercado', 'lado sur de la plaza, hasta 22:00 (vie–sáb 22:30), hasta el 10 de enero'),
         ('Gratis', 'sin entrada, sin reserva y sin app: la plaza es de todos'),
-        ('Parada de taxi', '23:30–01:00 en Seúl, Yongsan, Gangnam y Suseo — 11, 17, 18 y 24 dic'),
+        ('Parada de taxi', '23:30–01:00 en Seúl, Yongsan, Gangnam y Suseo — 17, 18 y 24 dic (la noche '
+                            'de apertura del 11 ya pasó)'),
         ('Último bus', 'a la 01:00 en 87 rutas desde el 17 dic, salvo domingos y festivos'),
-        ('Trenes', 'normal: la huelga del 10 dic sigue desconvocada, el voto sigue pendiente'),
+        ('Trenes', 'normal: la huelga del 10 dic sigue desconvocada, el voto sindical es del 21 al 23 dic'),
     ],
     'tl_h': 'Cada noche, hora a hora',
     'tl': [
-        ('17:13', 'Atardecer. El mercado y los escaparates ya iluminan la plaza; la puerta se enciende '
+        ('17:14', 'Atardecer. El mercado y los escaparates ya iluminan la plaza; la puerta se enciende '
                   'a las 18:00.'),
         ('17:30', 'Abre el mercado en el lado sur: el árbol gigante, artesanía y comida. Viernes y '
                   'sábado hasta las 22:30.'),
@@ -878,7 +1044,7 @@ PAGES['es'] = {
         ('22:30', 'Empieza el último pase y cierra el mercado (viernes y sábado).'),
         ('23:00', 'Se apagan las luces. El metro sigue: últimos trenes hacia medianoche.'),
         ('23:30–01:00', 'Paradas de taxi en Seúl, Yongsan, Gangnam y Suseo, con personal en el sitio — '
-                        'solo los días 11, 17, 18 y 24 de diciembre.'),
+                        'solo los días 17, 18 y 24 de diciembre.'),
         ('00:00–02:00', 'Autobuses búho (rutas N, de martes a sábado) toda la noche; desde el 17 de '
                         'diciembre, 28 más entre la 01:00 y las 02:00.'),
         ('17–31 dic', 'Último autobús a la 01:00 en 87 rutas por 11 puntos, salvo domingos y festivos.'),
@@ -905,13 +1071,13 @@ PAGES['es'] = {
                                    'diez minutos a pie hacia el este.'),
         ('Pista de hielo de Seoul Plaza', 'Seoul Plaza, del 18 de diciembre al 9 de febrero, ₩1.000 '
                                           'con patines y casco; de 10:00 a 21:30 de domingo a jueves, '
-                                          'hasta las 00:30 viernes y sábado. Abre una semana después '
-                                          'de las luces.'),
+                                          'hasta las 00:30 viernes y sábado. Abre un viernes, una semana '
+                                          'después de las luces.'),
     ],
     'ok_h': 'Volver a casa después de las 23:00',
     'ok': [
         ('Paradas de taxi', 'Estaciones de Seúl, Yongsan, Gangnam y Suseo, de 23:30 a 01:00 '
-                                       'los días 11, 17, 18 y 24 de diciembre. Personal del '
+                                       'los días 17, 18 y 24 de diciembre. Personal del '
                                        'ayuntamiento y del sector ordena la cola, y la parada funciona '
                                        'aunque llueva o nieve.'),
         ('Más taxis', 'La ciudad suma 1.000 taxis para las noches de fin de año y sube la media por '
@@ -941,28 +1107,29 @@ PAGES['es'] = {
         ('Cuánta gente', 'Los fines de semana son lo más lleno; entre semana '
                          'después de las 20:00 hay menos gente. Seúl publica la ocupación en directo '
                          'de Gwanghwamun y Deoksugung en su portal de datos.'),
-        ('Qué ponerse', 'De 2 a 4 °C durante la noche, sin lluvia y con nubes. La plaza está '
+        ('Qué ponerse', 'De 3 a 5 °C durante la noche, sin lluvia y con nubes. La plaza está '
                         'a cielo abierto y el viento baja por Sejong-daero: capa de abrigo, guantes y '
                         'calzado para estar de pie.'),
     ],
-    'wx_h': 'Esta noche en Seúl: sin lluvia, 2–4 °C',
-    'wx_b': 'Nubes de 18:00 a 23:00, 4 °C en el primer pase y 2 °C a las 23:00, sin precipitación '
-            'prevista. El domingo será más nublado y suave, de 1 a 8 °C. El sol se pone a las 17:13, '
-            'así que el primer pase ya cae sobre un cielo negro.',
+    'wx_h': 'Esta noche en Seúl: nubes, 4–5 °C',
+    'wx_b': 'Nubes de 18:00 a 23:00, 5 °C en el primer pase y 4 °C a las 23:00, sin precipitación '
+            'en el pronóstico por horas. El martes sigue nublado, de 2 a 7 °C, y el miércoles llega '
+            'la lluvia. El sol se pone a las 17:14, así que el primer pase ya cae sobre un cielo negro.',
     'act_h': 'Tres casos — cómo están ahora',
     'act': [
         ('Esta noche en Seúl', 'Vaya a las 18:00 al primer pase, o después de las 20:00 si es entre '
-                               'semana. Línea 5 hasta Gwanghwamun; si se queda después de las 23:00, tome un bus '
-                               'búho (martes a sábado): las paradas de taxi son solo los días 11, 17, '
-                               '18 y 24.'),
-        ('Un KTX, SRT o vuelo del 11 al 13 de diciembre', 'No le afecta. Trenes y AREX van con su '
-                                                          'horario normal: la huelga del 10 de '
-                                                          'diciembre se desconvocó y solo falta el '
-                                                          'voto de los afiliados.'),
+                               'semana; el lunes es la noche más tranquila. Línea 5 hasta Gwanghwamun; si '
+                               'se queda después de las 23:00, tome un bus búho (martes a sábado).'),
+        ('Un KTX, SRT o vuelo del 17 al 18 de diciembre', 'La huelga sigue desconvocada y los trenes '
+                                                          'van con su horario normal, pero el 17 de '
+                                                          'diciembre Asiana pasa a Korean Air: los '
+                                                          'billetes premio y las mejoras se paran del 17 '
+                                                          'a las 00:00 al 18 a las 14:00, y las millas '
+                                                          'se agrupan hasta el 16 a las 18:00.'),
         ('Una noche larga del 17 al 31 de diciembre', 'El último bus sale a la 01:00 en 87 rutas, salvo '
                                                      'domingos y festivos, y hay 168 autobuses búho de '
                                                      'martes a sábado, así que terminar a la 01:00 es '
-                                                     'viable. Las paradas de taxi son solo cuatro '
+                                                     'viable. Las paradas de taxi son solo tres '
                                                      'noches.'),
     ],
     'free_h': 'Planear la noche gratis',
@@ -991,8 +1158,8 @@ PAGES['es'] = {
     'faq': [
         ('¿Hace falta entrada para las luces?', 'No. Seoul Light Gwanghwamun y el mercado son gratis y '
                                                 'sin reserva: se entra andando a la plaza. Solo cobra '
-                                                'la pista de hielo de Seoul Plaza, ₩1.000, y esa sí '
-                                                'admite reserva.'),
+                                                'la pista de hielo de Seoul Plaza, ₩1.000, que abre el '
+                                                '18 de diciembre.'),
         ('¿A qué hora conviene ir?', 'A las 18:00, al primer pase, cuando se enciende la puerta. Entre '
                                      'semana después de las 20:00 es lo más tranquilo; viernes y '
                                      'sábado es lo más lleno y el mercado aguanta hasta las 22:30.'),
@@ -1001,8 +1168,8 @@ PAGES['es'] = {
                                              'enero. Del 4 al 10 de enero siguen las esculturas y el '
                                              'mercado, sin fachada.'),
         ('¿Cómo vuelvo después de las luces?', 'El metro circula hasta cerca de medianoche. Después: '
-                                               'taxi en la parada temporal (23:30–01:00 los días 11, '
-                                               '17, 18 y 24 de diciembre, en Seúl, Yongsan, Gangnam y '
+                                               'taxi en la parada temporal (23:30–01:00 los días 17, '
+                                               '18 y 24 de diciembre, en Seúl, Yongsan, Gangnam y '
                                                'Suseo) o un bus búho, de martes a sábado.'),
         ('¿De verdad hay buses hasta la 01:00?', 'Del 17 al 31 de diciembre, sí: en las 87 rutas que '
                                                  'pasan por 11 puntos, el último bus llega al punto '
@@ -1014,8 +1181,13 @@ PAGES['es'] = {
                                               'el 26 de diciembre: apunte la matrícula y llame al 120.'),
         ('¿Sigue la huelga de trenes?', 'No. La huelga prevista para el 10 de diciembre se desconvocó a '
                                         'las 23:55 del día 9 y desde entonces todo circula con '
-                                        'normalidad. Los afiliados aún votan el acuerdo, así que un '
-                                        'nuevo preaviso es posible; esta página lo recogería.'),
+                                        'normalidad. Los afiliados votan del 21 al 23 de diciembre, así '
+                                        'que un nuevo preaviso es posible; esta página lo recogería.'),
+        ('¿Necesito K-ETA para entrar?', 'No si viene de los países cubiertos por la exención '
+                                         'temporal, que ahora va hasta el 31 de diciembre de 2027 '
+                                         '(Ministerio de Justicia, 23 de noviembre). Si entra sin '
+                                         'K-ETA, presente una e-Arrival card dentro de los tres días '
+                                         'siguientes a la llegada.'),
         ('¿Y si llueve o nieva?', 'Las luces se mantienen y las paradas de taxi funcionan también con '
                                   'lluvia o nieve. El mercado es al aire libre: las arcadas del '
                                   'Cheonggyecheon y el mirador del Ayuntamiento son los planes secos.'),
@@ -1037,9 +1209,18 @@ PAGES['es'] = {
         ('10 dic', 'Seoul Winter Festival — programas', SRC['festival_prog'],
          'el horario oficial de cada sede (18:00–23:00 para las luces) y la entrada de ₩1.000 de la '
          'pista de hielo'),
-        ('12 dic, 06:30', 'Apple Weather',
+        ('{src_short_es}, {time}', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         'el pronóstico de Seúl para esta noche: nubes, 2–4 °C, sin precipitación'),
+         'el pronóstico de Seúl para esta noche: nubes, 4–5 °C, sin precipitación'),
+        ('23 nov', 'Portal K-ETA — Ministerio de Justicia',
+         'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
+         'la exención temporal de K-ETA prorrogada hasta el 31 de diciembre de 2027, y la '
+         'e-Arrival card para quien entra sin una'),
+        ('5 nov', 'Organización de Turismo de Corea',
+         'https://english.visitkorea.or.kr/',
+         '30% de descuento en taxis pedidos por app desde el aeropuerto, del 5 de noviembre al 31 '
+         'de diciembre de 2026, k.ride o GoHanpass, código en el cartel de los siete puntos Ride '
+         'App Pickup'),
     ],
     'foot': ('Korea Travel Bible · gratis, sin cuenta y sin enlaces de afiliado en esta página. '
              'Si el ayuntamiento o el organizador dicen otra cosa, mandan ellos.'),
@@ -1156,6 +1337,14 @@ def plain(s):
     return s.replace('"', '&quot;')
 
 
+def fill(s):
+    """A date in the copy is a placeholder ({en_day}, {cjk_day}, {time} …), never typed
+    in by hand, so changing the check date changes the headline with it."""
+    if '{' not in s:
+        return s
+    return s.format(**STAMP)
+
+
 def build_page(lang):
     p = PAGES[lang]
     canon = (CN_HOST + '/alerts/') if lang == 'cn' else (BASE + f'/{lang}/alerts/')
@@ -1214,8 +1403,8 @@ def build_page(lang):
     b.append(f'  <div class="brandrow"><a href="/" aria-label="Korea Travel Bible">'
              f'<img src="../../assets/seori-logo.png" alt="" width="46" height="46" decoding="async"></a>'
              f'<div class="kicker">{esc(p["kicker"])}</div></div>')
-    b.append(f'  <h1>{esc(p["h1"])}</h1>')
-    b.append(f'  <p>{esc(p["sub"])}</p>')
+    b.append(f'  <h1>{esc(fill(p["h1"]))}</h1>')
+    b.append(f'  <p>{esc(fill(p["sub"]))}</p>')
     b.append('</div></header>')
     b.append('<main class="wrap">')
 
@@ -1323,7 +1512,7 @@ def build_page(lang):
     b.append(f'  <h2>{esc(p["src_h"])}</h2>')
     b.append('  <ul class="src">')
     for d, name, url, tx in p['src']:
-        b.append(f'    <li><span class="d">{esc(d)}</span><a href="{esc(url)}" rel="noopener">{esc(name)}</a>'
+        b.append(f'    <li><span class="d">{esc(fill(d))}</span><a href="{esc(url)}" rel="noopener">{esc(name)}</a>'
                  f' — {plain(tx)}</li>')
     b.append('  </ul>')
     b.append('</section>')
@@ -1473,10 +1662,60 @@ def check(lang, html):
     return errs
 
 
+STAMP_RE = re.compile(r'<span class="stamp">(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}) KST</span>')
+
+
+def disk_stamp():
+    """The check stamp already written on the English page, or None.
+
+    --check rebuilds with this stamp instead of the clock, so a file built at 07:40
+    still verifies at 09:15: what --check answers is "is the page on disk what this
+    copy builds", not "was it built this minute". --check-fresh answers the other
+    question, and it is the one that catches yesterday's page.
+    """
+    full = os.path.join(ROOT, PAGES['en']['path'])
+    if not os.path.exists(full):
+        return None
+    with open(full, encoding='utf-8') as f:
+        m = STAMP_RE.search(f.read())
+    if not m:
+        return None
+    return datetime.strptime(m.group(1) + ' ' + m.group(2), '%Y-%m-%d %H:%M').replace(tzinfo=KST)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--check', action='store_true')
+    ap.add_argument('--check', action='store_true',
+                    help='write nothing; fail if a page differs from this copy (built with the stamp on disk)')
+    ap.add_argument('--check-fresh', action='store_true',
+                    help='write nothing; fail (exit 3) if the page on disk is not stamped today in KST')
+    ap.add_argument('--checked-at', metavar='ISO',
+                    help='pin the check time, e.g. 2026-12-14T07:40+09:00 (default: now in KST)')
     args = ap.parse_args()
+
+    today = datetime.now(KST).date()
+    if args.checked_at:
+        set_stamp(datetime.fromisoformat(args.checked_at))
+    elif args.check or args.check_fresh:
+        on_disk = disk_stamp()
+        if on_disk:
+            set_stamp(on_disk)
+    global STAMP_DATE, STAMP_TIME, RSS_DATE
+    STAMP_DATE, STAMP_TIME, RSS_DATE = STAMP['date'], STAMP['time'], STAMP['rss']
+
+    if args.check_fresh:
+        on_disk = disk_stamp()
+        if not on_disk:
+            print('FAIL no check stamp on ' + PAGES['en']['path'])
+            return 3
+        age = (today - on_disk.date()).days
+        if age:
+            print('FAIL the alerts pages are stamped %s, %d day(s) before today (%s) — '
+                  'the home banner moves by itself, this page does not'
+                  % (on_disk.date().isoformat(), age, today.isoformat()))
+            return 3
+        print('OK — the alert pages carry today, ' + today.isoformat())
+        return 0
 
     errs = []
     for lang in PAGES:
@@ -1503,6 +1742,9 @@ def main():
             print('sitemap.xml lastmod re-stamped for the alert URLs')
         else:
             print('sitemap.xml unchanged — the alert URLs already carry ' + STAMP_DATE)
+        if STAMP['date'] != today.isoformat():
+            print('WARNING stamp is %s, today is %s — the page will read as stale'
+                  % (STAMP['date'], today.isoformat()))
 
     if errs:
         print('\n'.join('FAIL ' + e for e in errs))
