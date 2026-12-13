@@ -3426,7 +3426,35 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 永登浦区 国际金融路 10",
-   "addrZh": "首爾 永登浦區 國際金融路 10"
+   "addrZh": "首爾 永登浦區 國際金融路 10",
+   "photoUrl": "/img/ktb/spot-55-ifc-mall.webp",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Look up from the plaza between the towers: IFC One on the left, IFC Two in the middle and IFC Three on the right, with the sky between them. The mall itself is three levels below this plaza — the frame inside is the station link from Yeouido.",
+    "ja": "タワーの間の広場から見上げると、左がIFC One、中央がIFC Two、右がIFC Three、その間に空が抜けます。モールはこの広場の地下3階で、館内の撮りどころは汝矣島駅からの入口です。",
+    "tw": "從塔樓之間的廣場往上看：左邊 IFC One、中間 IFC Two、右邊 IFC Three，中間是天空。商場就在這片廣場的地下三層，館內的拍照點是汝矣島站的連通入口。",
+    "cn": "从塔楼之间的广场往上看：左边 IFC One、中间 IFC Two、右边 IFC Three，中间是天空。商场就在这片广场的地下三层，馆内的拍照点是汝矣岛站的连通入口。",
+    "es": "Mira hacia arriba desde la plaza entre las torres: IFC One a la izquierda, IFC Two en el centro e IFC Three a la derecha, con el cielo entre ellas. El centro comercial está tres plantas más abajo, bajo esta plaza; dentro, el encuadre es el enlace con la estación Yeouido."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "늦은 오후, 유리면에 해가 비최 때(여름 19시 무련)",
+     "en": "Late afternoon, when the sun catches the glass (around 19:00 in summer)",
+     "ja": "夕方、ガラスに日が当たる頃（夏は19時ごろ）",
+     "tw": "傍晚陽光打在玻幕上時（夏季約19點）",
+     "cn": "傍晚阳光打在玻幕上时（夏季约19点）",
+     "es": "Al atardecer, cuando el sol da en el cristal (hacia las 19:00 en verano)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Stand in the middle of the plaza and tip the phone back to keep all three towers in one frame; expose for the sky so the glass keeps its colour. Weekday mornings are the emptiest, and the plaza is open without a ticket.",
+     "ja": "広場の中央でスマホを上向きにし、三棟を一枚に。空に合わせて暴露を決めるとガラスの色が残ります。平日の朝が一番空いており、広場はチケットなしで入れます。",
+     "tw": "站在廣場中央把手機往上抽，三棟才能同框；曝光以天空為準，玻幕的顆色才不會歪。平日上午最空，廣場不用票就能進。",
+     "cn": "站在广场中央把手机往上抽，三栋才能同框；曝光以天空为准，玻幕的颜色才不会歪。平日上午最空，广场不用票就能进。",
+     "es": "Ponte en el centro de la plaza e inclina el móvil hacia arriba para que entren las tres torres; mide la luz en el cielo para que el cristal conserve su color. Las mañanas de diario son lo más vacío, y la plaza no necesita entrada."
+    }
+   }
   },
   {
    "no": 56,
