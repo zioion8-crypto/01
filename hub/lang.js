@@ -38,9 +38,9 @@ window.KTB_I18N = {
     'p.kit.sub': 'All 109 places for 7 days — every place in full, the 7-day route, the map file',
 
     'title.home': 'Korea Travel Bible Hub: 109 places, fares, Korean lines',
-    'title.nearby': 'Find nearby: 109 checked places, 9 free, Day-1 + Busan·Jeju | KTB',
-    'title.around': 'Get around Korea: AREX fares, limousine & night bus | KTB',
-    'title.speak': 'Korean lines to speak & show: 39 phrases, 6 free | KTB',
+    'title.nearby': 'Find nearby: 109 checked places, 9 free (Seoul·Busan·Jeju)',
+    'title.around': 'Get around Korea: AREX fares, limousine & night bus',
+    'title.speak': 'Korean lines to speak & show: 39 phrases, 6 free',
 
     'home.kicker': 'Korea Travel Bible',
     'home.h1': 'Seoul,<br>without the guesswork',
