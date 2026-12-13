@@ -2521,7 +2521,35 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 济州市 涯月邑 汉潭海边 1359",
-   "addrZh": "濟州 濟州市 涯月邑 漢潭海邊 1359"
+   "addrZh": "濟州 濟州市 涯月邑 漢潭海邊 1359",
+   "photoUrl": "/img/ktb/spot-30-aewol-cafe.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "The palm garden in front of PALMPANE on the Handam coastal walk: the pink bear sits on its bench holding a box of doughnuts, string lights run between the palms, and the yellow and blue cafe chairs stand on the sand.",
+    "ja": "ハンダム海岸散策路、PALMPANE 前のヤシの庭。ピンクのクマがドーナツの箱を抱えてベンチに座り、ヤシの間に電球のガーランドが渡り、砂地に黄色と青のカフェチェアが並びます。",
+    "tw": "漢潭海岸步道上、PALMPANE 前的椰子庭園：粉色熊抱著甜甜圈盒坐在長椅上，椰子樹間拉著燈串，沙地上擺著黃色與藍色的咖啡椅。",
+    "cn": "汉潭海岸步道上、PALMPANE 前的椰子庭园：粉色熊抱着甜甜圈盒坐在长椅上，椰子树间拉着灯串，沙地上摆着黄色与蓝色的咖啡椅。",
+    "es": "El jardín de palmeras frente a PALMPANE, en el paseo costero de Handam: el oso rosa se sienta en su banco con una caja de donuts, las guirnaldas de bombillas cruzan entre las palmeras y las sillas amarillas y azules de la cafetería quedan sobre la arena."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "봄 오후, 하늘이 맑은 날 (이 사진은 4월 10일 14:16)",
+     "en": "A clear spring afternoon (this frame: 10 April, 14:16)",
+     "ja": "晴れた春の午後（この写真は4月10日14:16）",
+     "tw": "晴朗的春日午後（這張是4月10日14:16）",
+     "cn": "晴朗的春日午后（这张是4月10日14:16）",
+     "es": "Una tarde clara de primavera (esta foto: 10 de abril, 14:16)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The bear is a photo spot rather than a shop, so wait for a gap between visitors and step back until the palms reach the top of the frame. In the early afternoon the light comes from behind you, which keeps the bear's face out of shadow.",
+     "ja": "クマは店ではなく撮影スポットなので、人が切れるを待ち、ヤシが画面上部に入るまで下がります。午後の早い時間は光が背後から回り、クマの顔に影が落ちません。",
+     "tw": "這隻熊是拍照點而不是店面，等人潮空檔再拍，並退到椰子在畫面上緣的位置。午後初段光線從背後過來，熊的臉不會落進陰影。",
+     "cn": "这只熊是拍照点而不是店面，等人潮空档再拍，并退到椰子在画面上缘的位置。午后初段光线从背后过来，熊的脸不会落进阴影。",
+     "es": "El oso es un punto de foto, no una tienda: espera un hueco entre visitantes y retrocede hasta que las palmeras entren en la parte alta del encuadre. A primera hora de la tarde la luz viene de detrás y la cara del oso no queda en sombra."
+    }
+   }
   },
   {
    "no": 31,
@@ -2543,7 +2571,35 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 西归浦市 奥雪绿茶园博物馆",
-   "addrZh": "濟州 西歸浦市 奧雪綠茶園博物館"
+   "addrZh": "濟州 西歸浦市 奧雪綠茶園博物館",
+   "photoUrl": "/img/ktb/spot-31-osulloc.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "An Osulloc takeaway cup held above the stone wall on the museum's walkway, with the brick main building and its OSULLOC sign behind and the glass observation tower at the right.",
+    "ja": "博物館の園路、石垣の上に掲げたオソルロクのテイクアウトカップ。背後にレンガの本館と OSULLOC のサイン、右手にガラスの展望塔が立っています。",
+    "tw": "在博物館步道上、石牆上方舉起的 Osulloc 外帶杯，背後是紅磚本館與 OSULLOC 招牌，右側是玻璃展望塔。",
+    "cn": "在博物馆步道上、石墙上方举起的 Osulloc 外带杯，背后是红砖本馆与 OSULLOC 招牌，右侧是玻璃展望塔。",
+    "es": "Un vaso para llevar de Osulloc sostenido sobre el muro de piedra del camino del museo, con el edificio principal de ladrillo y su rótulo OSULLOC detrás y la torre-mirador de vidrio a la derecha."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "가을 오후, 흐린 날 (이 사진은 10월 7일 13:58)",
+     "en": "An overcast autumn afternoon (this frame: 7 October, 13:58)",
+     "ja": "曇りの秋の午後（この写真は10月7日13:58）",
+     "tw": "陰天的秋日午後（這張是10月7日13:58）",
+     "cn": "阴天的秋日午后（这张是10月7日13:58）",
+     "es": "Una tarde otoñal nublada (esta foto: 7 de octubre, 13:58)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The cup is the reason for the stop, so hold it against the building and the tower instead of the sky; the stone wall along the walkway gives a clean backdrop and the overcast light keeps the logo readable.",
+     "ja": "カップが主役なので、空ではなく建物と塔を背景に構えます。園路沿いの石垣が背景を整理し、曇天光でロゴが読みやすく出ます。",
+     "tw": "杯子才是重點，所以拿它對著建築與塔，而不是天空；步道旁的石牆讓背景乾淨，陰天光線也讓標誌清楚。",
+     "cn": "杯子才是重点，所以拿它对着建筑与塔，而不是天空；步道旁的石墙让背景干净，阴天光线也让标志清楚。",
+     "es": "El vaso es el motivo, así que colócalo contra el edificio y la torre en vez del cielo; el muro de piedra del camino deja un fondo limpio y la luz nublada mantiene legible el logotipo."
+    }
+   }
   },
   {
    "no": 32,
@@ -2862,7 +2918,35 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 西归浦市 城山日出峰",
-   "addrZh": "濟州 西歸浦市 城山日出峰"
+   "addrZh": "濟州 西歸浦市 城山日出峰",
+   "photoUrl": "/img/ktb/spot-35-seongsan-ilchulbong.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "The whole tuff cone from the grass plaza by the ticket office: the green and rock-strewn slopes above the dry golden field, the wooden fences along the trail and the ticket booth with its UNESCO panel at the right.",
+    "ja": "チケット売り場横の草原広場から見た凝灰岩の丘の全景。乾いた黄金色の草地の上に緑と岩の斜面、遊歩道沿いの木柵、右手にユネスコのパネルがある売り場。",
+    "tw": "從售票處旁的草原廣場看整座凝灰岩丘：枯黃金黃的草地之上是綠色與岩塊交錯的坡面，步道沿線有木欄，右側是掛著 UNESCO 看板的售票亭。",
+    "cn": "从售票处旁的草原广场看整座凝灰岩丘：枯黄金黄的草地之上是绿色与岩块交错的坡面，步道沿线有木栅，右侧是挂着 UNESCO 看板的售票亭。",
+    "es": "El cono de toba entero desde la pradera junto a la taquilla: las laderas verdes y rocosas sobre el campo dorado y seco, las vallas de madera del sendero y la taquilla con su panel de la UNESCO a la derecha."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "봄 한낮, 하늘이 맑은 날 (이 사진은 4월 9일 12:03). 일출은 정상 코스, 이 전경은 광장에서",
+     "en": "A clear midday in spring (this frame: 9 April, 12:03); sunrise belongs to the summit trail, this view to the plaza",
+     "ja": "晴れた春の昼（この写真は4月9日12:03）。日の出は山頂コース、この全景は広場から",
+     "tw": "晴朗的春日正午（這張是4月9日12:03）。日出在山頂路線，這張全景在廣場",
+     "cn": "晴朗的春日正午（这张是4月9日12:03）。日出在山顶路线，这张全景在广场",
+     "es": "Mediodía claro de primavera (esta foto: 9 de abril, 12:03); el amanecer es del sendero a la cima, esta vista es de la pradera"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The summit trail is the paid course (ticket at the booth); the coastal path around the base, on to Gwangchigi beach and the west cliff, is free. This frame is the free plaza side: take it in the morning or at midday, when the sun is behind you and the cone is lit.",
+     "ja": "山頂コースは有料（売り場でチケット）、山蘚を回る海岸散策路（広崎基海岸・西側の崖へ）は無料です。この写真は無料の広場側。太陽が背後から当たる午前か昼に撮ると丘が明るく出ます。",
+     "tw": "山頂路線要買票（在售票亭買），繞山腳的海岸步道（往廣峻其海灘與西側崖邊）免費。這張是免費廣場側，上午或正午拍，太陽在背後，丘體受光。",
+     "cn": "山顶路线要购票（在售票亭买），绕山脚的海岸步道（往广峻其海滩与西侧崖边）免费。这张是免费广场侧，上午或正午拍，太阳在背后，丘体受光。",
+     "es": "El sendero a la cima es el recorrido de pago (billete en la taquilla); el camino costero que rodea la base, hacia la playa de Gwangchigi y el acantilado oeste, es gratis. Esta foto es del lado libre de la pradera: hazla por la mañana o al mediodía, con el sol detrás."
+    }
+   }
   },
   {
    "no": 36,
@@ -2884,7 +2968,35 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 西归浦市 城山邑 涉地可支路",
-   "addrZh": "濟州 西歸浦市 城山邑 涉地可支路"
+   "addrZh": "濟州 西歸浦市 城山邑 涉地可支路",
+   "photoUrl": "/img/ktb/spot-36-seopjikoji.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Seopjikoji from above the cliff: the dark basalt wall drops to a shore of black boulders, the headland's green grass runs out to the tip along its wooden fence walkway, a band of yellow rape flower sits on the slope, and the sea opens on both sides with the far coast on the right.",
+    "ja": "崖の上から見る涉地可支。黒い玄武岩の崖が黒い転石の浜へ落ち、岬の緑の草地が木柵の遊歩道とともに先端まで伸び、斜面には黄色い菜の花の帯、両側に海が広がり右手に遠い海岸線が見えます。",
+    "tw": "從崖上望涉地可支：黑色玄武岩崖壁直落黑色礫石海灘，岬上的綠草地與木柵步道一路伸向尖端，坡上有一帶黃色油菜花，兩側是海，右側是遠方海岸線。",
+    "cn": "从崖上望涉地可支：黑色玄武岩崖壁直落黑色砾石海滩，岬上的绿草地与木栅步道一路伸向尖端，坡上有一带黄色油菜花，两侧是海，右侧是远方海岸线。",
+    "es": "Seopjikoji desde lo alto del acantilado: la pared de basalto cae sobre una orilla de bloques negros, la hierba verde del cabo corre hasta la punta junto a su pasarela de valla de madera, una franja de colza amarilla queda en la ladera y el mar se abre a ambos lados, con la costa lejana a la derecha."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "봄 한낮, 유채가 핀 맑은 날 (이 사진은 4월 9일 13:48)",
+     "en": "A clear midday in spring, with the rape flower out (this frame: 9 April, 13:48)",
+     "ja": "菜の花が咲く晴れた春の昼（この写真は4月9日13:48）",
+     "tw": "油菜花開的晴朗春日正午（這張是4月9日13:48）",
+     "cn": "油菜花开的晴朗春日正午（这张是4月9日13:48）",
+     "es": "Un mediodía claro de primavera, con la colza en flor (esta foto: 9 de abril, 13:48)"
+    },
+    "tripod": "ok",
+    "note": {
+     "en": "The fence walkway runs out along the headland, so walk it for the cliff-edge frame: the boulders and the yellow rape fall to the left of the path and the east sea opens beyond. The wind comes straight off the water, so keep a hand on the camera at the edge.",
+     "ja": "木柵の遊歩道が岬に沿って先端まで続くので、崖ぎわの一枚はそこまで歩いて。転石と黄色い菜の花が道の左に落ち、その先に東の海が開けます。風は海上から直接吹くので、崖ぎわではカメラから手を離さないでください。",
+     "tw": "木柵步道沿著岬一路通到尖端，走到那裡才有崖邊的畫面：礫石與黃色油菜花落在步道左側，前方是東邊的海。風直接從海上吹來，站在崖邊時手別離開相機。",
+     "cn": "木栅步道沿着岬一路通到尖端，走到那里才有崖边的画面：砾石与黄色油菜花落在步道左侧，前方是东边的海。风直接从海上吹来，站在崖边时手别离开相机。",
+     "es": "La pasarela de valla recorre el cabo hasta la punta, así que camina hasta allí para el encuadre del borde: los bloques y la colza amarilla quedan a la izquierda del camino y el mar del este se abre más allá. El viento llega directo del agua: no sueltes la cámara en el borde."
+    }
+   }
   },
   {
    "no": 37,
@@ -4932,6 +5044,34 @@
     "cn": "Danubi 列车因安全检查停驶。免费接驳巴士：周三–周日 09:30–17:30（售票处 09:10 起发券）；周一、周二与天气不佳时停驶。",
     "es": "El tren Danubi está suspendido (inspección de seguridad). Lanzadera gratuita: miércoles–domingo 09:30–17:30, billete desde las 09:10 en la taquilla; sin servicio lunes, martes ni con mal tiempo.",
     "kr": "다누비열차 안전점검으로 운행 중단 → 무료 순환버스 수~일 09:30~17:30(매표 09:10~), 월·화·악천후 운행 없음"
+   },
+   "photoUrl": "/img/ktb/spot-82-taejongdae.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "From the Namhang (South Port) overlook on the coastal path: the wooden railing carries the 'I ♥ 태종대' sign, pines and broad leaves frame both sides, and below the railing the blue water of Busan's South Port runs out to the islands on the horizon, with a few ships at anchor.",
+    "ja": "海岸遊歩道の南港展望所から。木の手すりには「I ♥ 太宗台」の看板が掛かり、両側から松と広葉樹が枝を伸ばし、手すりの下には釜山南港の青い海が広がって、錨を下ろした船が数隻、水平線に島々が浮かびます。",
+    "tw": "從海岸步道的南港展望處望去：木欄杆上掛著「I ♥ 太宗台」字牌，兩側松樹與闊葉枝葉伸進畫面，欄杆下方是釜山南港的藍色海面，幾艘船停在港外，水平線上浮著島影。",
+    "cn": "从海岸步道的南港展望处望去：木栏杆上挂着「I ♥ 太宗台」字牌，两侧松树与阔叶枝叶伸进画面，栏杆下方是釜山南港的蓝色海面，几艘船停在港外，水平线上浮着岛影。",
+    "es": "Desde el mirador de Namhang, en el sendero costero: la barandilla de madera lleva el cartel «I ♥ 태종대», los pinos y las hojas anchas enmarcan ambos lados y, bajo la barandilla, el azul del puerto sur de Busan se extiende hasta las islas del horizonte, con algunos barcos fondeados."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "6월 오후, 바다 안개가 걷힌 맑은 날 (이 사진은 6월 23일 15:43)",
+     "en": "A clear early-summer afternoon once the sea haze lifts (this frame: 23 June, 15:43)",
+     "ja": "海のもやが晴れた6月の午後（この写真は6月23日15:43）",
+     "tw": "6月午後、海霧散去後的晴天（這張是6月23日15:43）",
+     "cn": "6月下午、海雾散去后的晴天（这张是6月23日15:43）",
+     "es": "Una tarde clara de principios de verano, cuando se levanta la bruma del mar (esta foto: 23 de junio, 15:43)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The sign sits at chest height on the railing and steadies the camera, but the afternoon sun is ahead over the water, so expose for the bright sea and let the pines go dark. This is a stop on the coastal path above the Danubi road, not the crater rim.",
+     "ja": "看板は手すりの胸の高さにあり、カメラを安定させてくれます。ただし午後の太陽は海の正面にあるため、明るい海に暴露を合わせると松は暗く落ちます。ここはダヌビ道路の上の海岸遊歩道の展望所で、火口縁ではありません。",
+     "tw": "字牌在欄杆的胸口高度，可讓相機穩定；但午後太陽在正前方的海面上，請對亮的海面測光，松樹會偏暗。這裡是 Danubi 道路上方海岸步道的展望處，不在火口邊。",
+     "cn": "字牌在栏杆的胸口高度，可让相机稳定；但午后太阳在正前方的海面上，请对亮的海面测光，松树会偏暗。这里是 Danubi 道路上方海岸步道的展望处，不在火口边。",
+     "es": "El cartel queda a la altura del pecho en la barandilla y estabiliza la cámara, pero el sol de la tarde está al frente sobre el agua: expón para el mar brillante y deja que los pinos queden oscuros. Es un mirador del sendero costero sobre la carretera Danubi, no el borde del cráter."
+    }
    }
   },
   {
@@ -5163,7 +5303,35 @@
    "night": false,
    "rain": true,
    "addrCn": "釜山 东区 中央大路 206",
-   "addrZh": "釜山 東區 中央大路 206"
+   "addrZh": "釜山 東區 中央大路 206",
+   "photoUrl": "/img/ktb/spot-92-busan-station.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Busan Station straight on from the plaza: the glass front under its lit '부산역 Busan Station 釜山駅' sign, the LED screen at the left corner and the long banner over the taxi ramp, with the low sun catching the roof's underside on the right.",
+    "ja": "広場から正面の釜山駅。灯の入った「부산역 Busan Station 釜山駅」の文字の下のガラス張り、左端のLEDスクリーン、タクシー乗り場の上に長く掛かる横断幕、右側では低い日差しが屋根の裏を照らしています。",
+    "tw": "從廣場正面看釜山站：亮著「부산역 Busan Station 釜山駅」字樣的玻璃立面、左角的LED螢幕、計程車坡道上方的長橫幅，右側低斜的夕陽照在屋檐內側。",
+    "cn": "从广场正面看釜山站：亮着「부산역 Busan Station 釜山駅」字样的玻璃立面、左角的LED屏幕、出租车坡道上方的长横幅，右侧低斜的夕阳照在屋檐内侧。",
+    "es": "La estación de Busan de frente desde la plaza: la fachada de vidrio bajo el rótulo iluminado «부산역 Busan Station 釜山駅», la pantalla LED de la esquina izquierda y la larga pancarta sobre la rampa de taxis, con el sol bajo dando en el interior del techo a la derecha."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "해질 무렴 광장에서 (초사시각 미기록)",
+     "en": "Late afternoon from the plaza (capture time not recorded)",
+     "ja": "夕暮れどきに広場から（撮影時刻の記録なし）",
+     "tw": "傍晚從廣場拍（拍攝時間未記錄）",
+     "cn": "傍晚从广场拍（拍摄时间未记录）",
+     "es": "Al final de la tarde desde la plaza (hora de captura no registrada)"
+    },
+    "tripod": "ok",
+    "note": {
+     "en": "Stand a few steps back on the plaza so the banner and the station sign both fit. The KTX gates are on this level and Busan Line 1 is downstairs, so this front entrance is the one to look for. Handheld is fine: the LED screen and the sign stay bright at dusk.",
+     "ja": "広場で数歩下がると横断幕と駅名の両方が収まります。KTX改札はこの階、釜山1号線は地下なので、目印はこの正面入口です。夕暮れでもLEDと駅名は十分明るく、手持ちで撮れます。",
+     "tw": "在廣場往後退幾步，橫幅與站名才同時入鏡。KTX閘口在同一層，釜山地鐵1號線在地下，認這個正面入口就對了。傍晚LED與站名都夠亮，手持可拍。",
+     "cn": "在广场往后退几步，横幅与站名才能同时入镜。KTX 检票口在同一层，釜山地铁1号线在地下，认这个正面入口就对了。傍晚 LED 与站名都够亮，手持可拍。",
+     "es": "Da unos pasos atrás en la plaza para que entren la pancarta y el rótulo. Las puertas del KTX están en esta planta y la línea 1 de Busan queda abajo, así que esta entrada es la referencia. A mano basta: la pantalla y el rótulo siguen brillantes al anochecer."
+    }
+   }
   },
   {
    "no": 93,
@@ -5229,7 +5397,35 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 济州市 朝天邑 新北洞路 咸德海水浴场",
-   "addrZh": "濟州 濟州市 朝天邑 新北洞路 鹹德海水浴場"
+   "addrZh": "濟州 濟州市 朝天邑 新北洞路 鹹德海水浴場",
+   "photoUrl": "/img/ktb/spot-95-hamdeok-beach.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "From the basalt shore: black lava boulders and tall grass in front, the emerald shallows running out to the open sea at the left, and the sand with a few walkers at the foot of Seowubong, its terraced fields climbing to the right.",
+    "ja": "黒い溶岩の岩と背の高い草の前から、左手にエメラルドの浅瀬が外海へ広がり、右手には段々畑を刻んだ犀牛峰（ソウボン）の緑の斜面、その山麓の砂浜に数人の姿が見えます。",
+    "tw": "從黑色熔岩與高草間望去：左側翡翠淺灘一路通向開闊海面，右側是刻著梯田的犀牛峰綠色斜坡，山腳沙灘上有幾個人影。",
+    "cn": "从黑色熔岩与高草间望去：左侧翡翠浅滩一路通向开阔海面，右侧是刻着梯田的犀牛峰绿色斜坡，山脚沙滩上有几个人影。",
+    "es": "Desde la orilla de basalto: bloques de lava negra y hierba alta delante, los bajíos esmeralda abriéndose al mar abierto a la izquierda y, a la derecha, la ladera verde de Seowubong con sus bancales escalonados y la arena con algunos paseantes al pie."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "여름 한낮, 얇은 구름이 끼는 맑은 날 (초사시각 미기록)",
+     "en": "A bright summer day under thin cloud (capture time not recorded)",
+     "ja": "薄い雲の夏の昼（撮影時刻の記録なし）",
+     "tw": "薄雲的夏日正午（拍攝時間未記錄）",
+     "cn": "薄云的夏日正午（拍摄时间未记录）",
+     "es": "Un día de verano con nubes finas (hora de captura no registrada)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The basalt walk at the east end of the beach is the way onto Seowubong; from its slopes the whole bay lies below, so take this shoreline frame before you climb. Out here the water stays shallow, and that is why it reads emerald.",
+     "ja": "海岸東端の溶岩の散策路が犀牛峰への登り口です。斜面からは湾全体が見下ろせるので、この水際の一枚は登る前に。水が浅く清らなため、こんなにエメラルドに見えます。",
+     "tw": "海灘東端的熔岩步道是上犀牛峰的入口；山坡上可俯瞰整個灣濱，所以這張水邊的照片留到上山前拍。水淺且清，才會看起來這麼翡翠。",
+     "cn": "海滩东端的熔岩步道是上犀牛峰的入口；山坡上可俯瞰整个湾漫，所以这张水边的照片留到上山前拍。水浅且清，才会看起来这么翡翠。",
+     "es": "El paseo de basalto del extremo este de la playa es la entrada a Seowubong; desde su ladera se ve toda la bahía, así que esta foto de orilla va antes de subir. El agua es tan poco profunda y clara que por eso se ve esmeralda."
+    }
+   }
   },
   {
    "no": 96,
@@ -5273,7 +5469,35 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 西归浦市 表善面 加时里",
-   "addrZh": "濟州 西歸浦市 表善面 加時裡"
+   "addrZh": "濟州 西歸浦市 表善面 加時裡",
+   "photoUrl": "/img/ktb/spot-97-saryeoni-forest.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "The course board at the Saryeoni forest entrance, under its wooden gable roof: '제주시 사려니숲길' across the top, and below it the aerial map with the coloured routes and their panels — 6.6 km / 150 min, 2.2 km / 50 min, 4.8 km / 60 min and 6.2 km / 100 min out to the far gate.",
+    "ja": "沙羅尼の森の入口にある木屋根のコース案内板。上部に「제주시 사려니숲길」、下の航空地図に色分けされたルートと距離・所要時間（6.6km/150分、2.2km/50分、4.8km/60分、6.2km/100分）が記されています。",
+    "tw": "沙羅尼林道入口的木屋頂路線看板：上方是「제주시 사려니숲길」，下方航空地圖標出彩色路線與距離、所需時間（6.6km/150分、2.2km/50分、4.8km/60分、6.2km/100分，最遠到另一端入口）。",
+    "cn": "沙罗尼林道入口的木屋顶路线看板：上方是「제주시 사려니숲길」，下方航空地图标出彩色路线与距离、所需时间（6.6km/150分、2.2km/50分、4.8km/60分、6.2km/100分，最远到另一端入口）。",
+    "es": "El panel de rutas de la entrada del bosque de Saryeoni, bajo su tejado de madera a dos aguas: «제주시 사려니숲길» arriba y, debajo, el mapa aéreo con las rutas de colores y sus paneles: 6,6 km / 150 min, 2,2 km / 50 min, 4,8 km / 60 min y 6,2 km / 100 min hasta la puerta del otro extremo."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "숲 입구, 비 온 뒤 (촬영 시각 미기록)",
+     "en": "At the trailhead after rain (capture time not recorded)",
+     "ja": "雨上がりの森の入口（撮影時刻の記録なし）",
+     "tw": "雨後的林道入口（拍攝時間未記錄）",
+     "cn": "雨后的林道入口（拍摄时间未记录）",
+     "es": "En la entrada del sendero tras la lluvia (hora de captura no registrada)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The board stands where the routes fan out, so read the coloured line before setting off: each panel gives distance and walking time only, not difficulty. The wooden roof keeps the sign readable in rain, which is when the path is at its quietest.",
+     "ja": "ルートが分かれる地点の案内板なので、出発前に色の線を確かめてください。各パネルにあるのは距離と所要時間だけで、難易度は書かれていません。木屋根のおかげで雨の日でも読みやすく、雨の日は道がいちばん静かです。",
+     "tw": "看板站在路線分岔處，出發前先看清顏色路線；各面板只寫距離與所需時間，沒有難度。木屋頂讓看板在雨天也讀得清楚，而雨天正是步道最安靜的時候。",
+     "cn": "看板站在路线分岔处，出发前先看清颜色路线；各面板只写距离与所需时间，没有难度。木屋顶让看板在雨天也读得清楚，而雨天正是步道最安静的时候。",
+     "es": "El panel está donde se abren las rutas, así que lee la línea de color antes de salir: cada panel da solo distancia y tiempo, no dificultad. El tejado de madera mantiene el letrero legible con lluvia, que es cuando el sendero está más tranquilo."
+    }
+   }
   },
   {
    "no": 98,
@@ -5405,7 +5629,35 @@
    "night": false,
    "rain": true,
    "addrCn": "济州 济州市 西寺路 11",
-   "addrZh": "濟州 濟州市 西寺路 11"
+   "addrZh": "濟州 濟州市 西寺路 11",
+   "photoUrl": "/img/ktb/spot-103-woojin-haejangguk.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "The tteokbaegi on the table with the soup still bubbling at the rim: dark broth crowded with gosari fern and shredded beef, and chopped scallion, sesame and a spoon of chilli powder heaped in the middle of the surface.",
+    "ja": "テーブルの上のテジョン（土鍋）。縁ではまだ泡が立つ濃いスープにワラビとほぐした牛肉が沈み、中央に刻んだネギ・ゴマ・粉唐辛子が小山のように盛られています。",
+    "tw": "桌上的砂鍋，湯面還在鍋邊冒泡：深色湯底裡滿是高莎里蕨菜與手撕牛肉，中央堆著蔥花、芝麻與一匙辣椒粉。",
+    "cn": "桌上的砂锅，汤面还在锅边冒泡：深色汤底里满是高莎里蕨菜与手撕牛肉，中央堆着葱花、芝麻与一匙辣椒粉。",
+    "es": "La tteokbaegi en la mesa, con el caldo aún burbujeando en el borde: caldo oscuro cargado de helecho gosari y ternera deshilachada, con cebolleta picada, sésamo y una cucharada de chile en polvo amontonados en el centro."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "오후 늦은 시간, 뚝배기가 끓어오를 때 (이 사진은 4월 10일 15:47)",
+     "en": "Late afternoon, with the pot still bubbling (this frame: 10 April, 15:47)",
+     "ja": "午後の遅い時間、土鍋が煮立ったところ（この写真は4月10日15:47）",
+     "tw": "午後較晚時段，砂鍋正滾的時候（這張是4月10日15:47）",
+     "cn": "午后较晚时段，砂锅正滚的时候（这张是4月10日15:47）",
+     "es": "A última hora de la tarde, con la olla aún hirviendo (esta foto: 10 de abril, 15:47)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "This is the main branch in Samdo-dong, and the fern yukgaejang is the dish to order; rice comes on the side. Shoot from just above the rim before the rice goes in, so the scallion and chilli on the surface stay sharp, and lift the exposure a little because the broth is dark.",
+     "ja": "こちらは三道洞の本店で、注文するのはワラビのユッケジャン。ご飯は別に付きます。ご飯を入れる前に縁の少し上から撮ると、表面のネギと唐辛子がくっきり残ります。スープが濃い色なので露出は少し上げてください。",
+     "tw": "這裡是三道洞本店，點的就是蕨菜牛肉湯，白飯另附。在拌飯之前從鍋緣略上方拍，湯面的蔥花與辣椒才會清楚；湯色深，曝光稍微加一點。",
+     "cn": "这里是三道洞本店，点的就是蕨菜牛肉汤，白饭另附。在拌饭之前从锅沿略上方拍，汤面的葱花与辣椒才会清楚；汤色深，曝光稍微加一点。",
+     "es": "Esta es la sede principal de Samdo-dong y el plato es el yukgaejang de helecho; el arroz va aparte. Dispara justo por encima del borde antes de añadir el arroz, para que la cebolleta y el chile queden nítidos, y sube un poco la exposición porque el caldo es oscuro."
+    }
+   }
   },
   {
    "no": 104,
@@ -5427,7 +5679,35 @@
    "night": false,
    "rain": false,
    "addrCn": "济州 济州市 朝天邑 藻下海岸路 519-10",
-   "addrZh": "濟州 濟州市 朝天邑 藻下海岸路 519-10"
+   "addrZh": "濟州 濟州市 朝天邑 藻下海岸路 519-10",
+   "photoUrl": "/img/ktb/spot-104-cafe-delmoondo.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Delmoondo from the beach side at night: the stone steps climb between black basalt rocks and palms to the terrace, globe lamps light the path, and the 'Cafe'Delmoondo' sign glows above the stone front while the glazed upper terrace behind it stays lit.",
+    "ja": "夜の海側から見るデルムンド。石段が黒い溶岩とヤシの間をテラスへ上り、丸い街灯が道を照らし、石造りの正面の上に「Cafe'Delmoondo」の看板が光り、奥のガラス張りの上階テラスも灯りが入っています。",
+    "tw": "夜裡從海灘側看德爾蒙多：石階在黑色熔岩與棕櫚間一路通上露台，圓球路燈照著步道，石造正面上方亮著「Cafe'Delmoondo」招牌，後方玻璃上層露台也亮著燈。",
+    "cn": "夜里从海滩侧看德尔蒙多：石阶在黑色熔岩与棕榈间一路通上露台，圆球路灯照着步道，石造正面上方亮着「Cafe'Delmoondo」招牌，后方玻璃上层露台也亮着灯。",
+    "es": "Delmoondo desde el lado de la playa de noche: la escalera de piedra sube entre rocas de basalto y palmeras hasta la terraza, las lámparas de globo alumbran el camino y el rótulo «Cafe'Delmoondo» brilla sobre la fachada de piedra, con la terraza acristalada de arriba encendida detrás."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "밤, 조명이 다 켜진 뒤 (이 사진은 10월 6일 22:12)",
+     "en": "At night, once the lamps are all on (this frame: 6 October, 22:12)",
+     "ja": "夜、照明が全部点いてから（この写真は10月6日22:12）",
+     "tw": "夜裡、燈全部亮起之後（這張是10月6日22:12）",
+     "cn": "夜里、灯全部亮起之后（这张是10月6日22:12）",
+     "es": "De noche, cuando ya están todas las luces encendidas (esta foto: 6 de octubre, 22:12)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The steps up from the beach are what makes the night frame: the globe lamps and the lit terrace carry it, so come after dark rather than at sunset. From the upper terrace the bay is only a dark line beyond the lights at this hour, so keep the sign and the steps in the shot.",
+     "ja": "海辺から上る石段が夜景の主役です。丸い街灯と灯りの入ったテラスが画面を作るので、日没より暗くなってから。この時間、上階テラスから見る湾は灯りの向こうの暗い線なので、看板と石段を画面に入れてください。",
+     "tw": "從海灘上來的石階才是夜景主角：圓球路燈與亮著的露台撐起畫面，所以等天黑再來，而不是日落時。這個時間從上層露台看，海灣只是燈光外的一條暗線，記得把招牌與石階留在畫面裡。",
+     "cn": "从海滩上来的石阶才是夜景主角：圆球路灯与亮着的露台撑起画面，所以等天黑再来，而不是日落时。这个时间从上层露台看，海湾只是灯光外的一条暗线，记得把招牌与石阶留在画面里。",
+     "es": "La escalera que sube desde la playa es la que hace la foto nocturna: las lámparas de globo y la terraza iluminada la sostienen, así que ven cuando ya ha oscurecido y no al atardecer. A esta hora, desde la terraza alta la bahía es solo una línea oscura tras las luces: mantén el rótulo y la escalera en el encuadre."
+    }
+   }
   },
   {
    "no": 105,
@@ -5471,7 +5751,35 @@
    "night": false,
    "rain": true,
    "addrCn": "济州 济州市 旧左邑 榧子林路 55",
-   "addrZh": "濟州 濟州市 舊左邑 榧子林路 55"
+   "addrZh": "濟州 濟州市 舊左邑 榧子林路 55",
+   "photoUrl": "/img/ktb/spot-106-bijarim.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "The red-earth trail at Bijarim: the path curves right under the low wooden fence, old nutmeg trunks rise from the mossy rock edging — the nearest one wrapped in ivy — and the green understory fills the space behind them.",
+    "ja": "榧子林の赤土の道。低い木柵に沿って道が右へ曲がり、苔むした石積みから古い榧の幹が立ち、いちばん近い幹には蔦がまとわりついています。奥には緑の下草が広がります。",
+    "tw": "榧子林的紅土步道：小徑沿著低木柵向右彎，古老榧樹的樹幹從長滿青苔的石堆間立起，最近的一棵纏著藤蔓，後方是一片綠色下層植被。",
+    "cn": "榧子林的红土步道：小径沿着低木栅向右弯，古老榧树的树干从长满青苔的石堆间立起，最近的一棵缠着藤蔓，后方是一片绿色下层植被。",
+    "es": "El sendero de tierra roja de Bijarim: el camino gira a la derecha junto a la valla baja de madera, los viejos troncos de nogal se alzan desde el borde de rocas con musgo —el más cercano envuelto en hiedra— y el sotobosque verde llena el fondo."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "봄 오전, 숲이 가장 푸를 때 (이 사진은 4월 10일 11:28)",
+     "en": "A spring morning, when the forest is at its greenest (this frame: 10 April, 11:28)",
+     "ja": "森がいちばん青い春の午前（この写真は4月10日11:28）",
+     "tw": "森林最翠綠的春日早晨（這張是4月10日11:28）",
+     "cn": "森林最翠绿的春日早晨（这张是4月10日11:28）",
+     "es": "Una mañana de primavera, cuando el bosque está más verde (esta foto: 10 de abril, 11:28)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The red earth is the frame, so let the path run in from the bottom corner and the fence carry the eye round the bend. Under the canopy the light is soft all day and no tripod is needed; the oldest trees stand beyond the fence, so shoot from the trail and keep off the roots.",
+     "ja": "赤土が主役なので、道を画面の下隅から入れ、柵に視線を曲がり角へ導かせます。樹冠の下は一日中やわらかい光なので三脚は不要。古い木は柵の向こうにあるので、道から撮って根を踏まないように。",
+     "tw": "紅土是主角，讓步道從畫面下角延伸進來，由木柵把視線帶過彎道。樹冠下的光整日柔和，不必用腳架；最老的樹在柵欄之外，請站在步道上拍，別踩到樹根。",
+     "cn": "红土是主角，让步道从画面下角延伸进来，由木栅把视线带过弯道。树冠下的光整日柔和，不必用脚架；最老的树在栅栏之外，请站在步道上拍，别踩到树根。",
+     "es": "La tierra roja es el motivo: deja que el sendero entre desde la esquina inferior y que la valla lleve la mirada a la curva. Bajo las copas la luz es suave todo el día y no hace falta trípode; los árboles más viejos quedan tras la valla, así que dispara desde el camino y no pises las raíces."
+    }
+   }
   },
   {
    "no": 107,
@@ -5493,7 +5801,35 @@
    "night": false,
    "rain": true,
    "addrCn": "济州 济州市 机场路 2",
-   "addrZh": "濟州 濟州市 機場路 2"
+   "addrZh": "濟州 濟州市 機場路 2",
+   "photoUrl": "/img/ktb/spot-107-jeju-airport.webp?v=1213f",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoSpot": {
+    "en": "Jeju International Airport from the raised walk on the garden side: the barrel roof over the glass hall, the blue 'JEJU INT'L AIRPORT' sign at the left end of the roofline, the gate doors below it and the palm and cycad garden filling the foreground.",
+    "ja": "庭側の高架歩道から見た済州国際空港。ガラス棟の上の樽型屋根、屋根の左端に青い「JEJU INT'L AIRPORT」のサイン、その下にゲートの扉、手前いっぱいにヤシとソテツの庭が広がります。",
+    "tw": "從庭園側高架步道看濟州國際機場：玻璃大廳上的桶形屋頂、屋頂左端藍色「JEJU INT'L AIRPORT」招牌、下方是登機門，前景是滿滿的棕櫚與蘇鐵庭園。",
+    "cn": "从庭园侧高架步道看济州国际机场：玻璃大厅上的桶形屋顶、屋顶左端蓝色「JEJU INT'L AIRPORT」招牌、下方是登机口，前景是满满的棕榈与苏铁庭园。",
+    "es": "El aeropuerto internacional de Jeju desde la pasarela elevada del lado del jardín: la bóveda sobre la sala de vidrio, el rótulo azul «JEJU INT'L AIRPORT» en el extremo izquierdo de la cubierta, las puertas de embarque debajo y el jardín de palmeras y cícadas llenando el primer plano."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "흐린 오후 (이 사진은 10월 7일 15:27)",
+     "en": "An overcast afternoon (this frame: 7 October, 15:27)",
+     "ja": "曇りの午後（この写真は10月7日15:27）",
+     "tw": "陰天的午後（這張是10月7日15:27）",
+     "cn": "阴天的午后（这张是10月7日15:27）",
+     "es": "Una tarde nublada (esta foto: 7 de octubre, 15:27)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The garden between this walk and the front is what makes the frame, so shoot over the palm crowns rather than across the road. The sign sits at the left end of the barrel roof and the gate numbers run along the front below it; the bus stops are on the road at the foot of the garden.",
+     "ja": "歩道と正面の間の庭が画面を作るので、道路ごしではなくヤシの葉の上から撮ります。サインは樽型屋根の左端、ゲート番号はその下の正面に並び、庭の下の道路にバス停があります。",
+     "tw": "步道與正面之間的庭園才是畫面的關鍵，所以越過棕櫚樹冠拍，而不是隔著馬路。招牌在桶形屋頂左端，登機門編號在下方正面，庭園底下的馬路邊就是巴士站。",
+     "cn": "步道与正面之间的庭园才是画面的关键，所以越过棕榈树冠拍，而不是隔着马路。招牌在桶形屋顶左端，登机口编号在下方正面，庭园底下的马路边就是巴士站。",
+     "es": "El jardín entre la pasarela y la fachada es lo que hace la foto: dispara por encima de las copas de las palmeras y no a través de la calle. El rótulo está en el extremo izquierdo de la bóveda y los números de puerta recorren la fachada debajo; las paradas de bus quedan en la calle al pie del jardín."
+    }
+   }
   },
   {
    "no": 108,
