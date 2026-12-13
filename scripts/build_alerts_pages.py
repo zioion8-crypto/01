@@ -218,15 +218,15 @@ PAGES['en'] = {
                  'that night and the last city bus to 01:00 on 87 routes; on Friday 18 December the '
                  'ice rink opens at Seoul Plaza.'),
     'status_rows': [
-        ('17 Dec · Asiana', 'In three days OZ flight numbers become KE. Family mileage pooling and '
+        ('17 Dec Asiana', 'In three days OZ flight numbers become KE. Family mileage pooling and '
                             'missing-mileage claims close 16 Dec 18:00, Star Alliance ends 23:59, and award '
                             'tickets, upgrades, Cash & Miles and Asiana e-coupons freeze 17 Dec 00:00 → 18 Dec '
                             '14:00 (38 hours).'),
-        ('17 Dec · Incheon T2', 'Jin Air check-in moves from row E to row J, and self bag drop from F '
+        ('17 Dec Incheon T2', 'Jin Air check-in moves from row E to row J, and self bag drop from F '
                                 'to L.'),
-        ('18 Dec · Ice rink', 'Seoul Plaza opens at 10:00 on Friday 18 December, ₩1,000 with '
+        ('18 Dec Ice rink', 'Seoul Plaza opens at 10:00 on Friday 18 December, ₩1,000 with '
                               'skates and helmet, and runs to 9 February.'),
-        ('31 Dec · Airport taxi', '30% off app-booked rides from seven airports to 31 December: k.ride '
+        ('31 Dec Airport taxi', '30% off app-booked rides from seven airports to 31 December: k.ride '
                                   'or GoHanpass, the code on the sign at the Ride App Pickup spot. '
                                   'Coupons can run out early.'),
         ('K-ETA', 'The temporary exemption now runs to 31 December 2027 (Justice Ministry, 23 '
@@ -1005,15 +1005,15 @@ PAGES['es'] = {
                 'plan nocturno entra en su tramo fuerte, con paradas de taxis esa noche y el último '
                 'autobús de 87 rutas a la 01:00; el viernes 18 abre la pista de hielo de Seoul Plaza.',
     'status_rows': [
-        ('17 dic · Asiana', 'En tres días el número de vuelo pasa de OZ a KE. La acumulación familiar y '
+        ('17 dic Asiana', 'En tres días el número de vuelo pasa de OZ a KE. La acumulación familiar y '
                              'las millas no acreditadas cierran el 16 a las 18:00, Star Alliance termina a las 23:59, '
                              'y los billetes premio, mejoras, Cash & Miles y cupones de Asiana se paran del 17 a las '
                              '00:00 al 18 a las 14:00 (38 horas).'),
-        ('17 dic · Incheon T2', 'El check-in de Jin Air pasa de la fila E a la J y el autochequeo de '
+        ('17 dic Incheon T2', 'El check-in de Jin Air pasa de la fila E a la J y el autochequeo de '
                                 'equipaje de F a L.'),
-        ('18 dic · Pista de hielo', 'Seoul Plaza abre el viernes 18 a las 10:00, ₩1.000 con patines y '
+        ('18 dic Pista de hielo', 'Seoul Plaza abre el viernes 18 a las 10:00, ₩1.000 con patines y '
                                     'casco, y cierra el 9 de febrero.'),
-        ('31 dic · Taxi del aeropuerto', '30% de descuento en viajes pedidos por app desde siete '
+        ('31 dic Taxi del aeropuerto', '30% de descuento en viajes pedidos por app desde siete '
                                          'aeropuertos hasta el 31 de diciembre: k.ride o GoHanpass, '
                                          'código en el cartel del punto Ride App Pickup. Los cupones '
                                          'pueden agotarse antes.'),
