@@ -181,5 +181,6 @@ header.top.nb-hd .sub{font-size:13px;line-height:1.45;max-width:none}
 .nb-tools .two-col .field{display:flex;align-items:center;gap:7px;min-width:0}
 .nb-tools .two-col .fl{margin:0;flex:0 0 auto}
 .nb-tools .two-col select,.nb-tools .two-col #btnSaved{flex:1 1 auto;min-width:0}
-.nb-tools .two-col #btnSaved{min-height:40px;padding:0 4px;font-size:12.5px;white-space:nowrap}
+.nb-tools .two-col #btnSaved{min-height:40px;padding:0 4px;font-size:12.5px;white-space:nowrap;
+  min-width:0;overflow:hidden;text-overflow:ellipsis}
 .nb-lk{margin:0 0 8px}

@@ -985,7 +985,7 @@ window.KTB_I18N = {
     'nb.sortArea': 'Por ciudad y barrio',
     'nb.sortAz': 'A–Z',
     'nb.sortNear': 'Los más cercanos',
-    'nb.saved': 'Lugares guardados',
+    'nb.saved': 'Guardados',
     'nb.savedN': 'Guardados ({n})', 'nb.night': 'Abierto hasta tarde', 'nb.flagRain': 'A prueba de lluvia', 'nb.flagNight': 'Abierto hasta tarde',
     'nb.clear': 'Borrar guardados y filtros',
     'nb.cleared': 'Borrado. Los lugares guardados y los filtros ya no están en este navegador.',
