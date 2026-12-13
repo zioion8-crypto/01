@@ -3866,7 +3866,35 @@
    "night": false,
    "rain": true,
    "addrCn": "首尔 钟路区 钟路 19",
-   "addrZh": "首爾 鍾路區 鍾路 19"
+   "addrZh": "首爾 鍾路區 鍾路 19",
+   "photoUrl": "/img/ktb/spot-65-gwanghwamun-mijin.webp?v=1213d",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoSpot": {
+    "en": "The whole table from above once everything lands: the memil (buckwheat) noodles in their two lacquered boxes, the donkatsu plate with rice, shredded cabbage, sauce and pickles, the bowl of yellow mustard sauce in the middle and the cold broth with scallions at the corners.",
+    "ja": "料理がそろったらテーブル全体を真上から。漆の箱に入ったメミル（そば）が二つ、ご飯・千切りキャベツ・ソース・漬物を添えたトンカツの皿、中央に黄色いからしソースの器、四隅に薬味の効いた冷たい汁。",
+    "tw": "菜都上齊後由上往下拍整張桌子：兩盒漆器裝的蕎麥麵、一盤附白飯與高麗菜絲、醬汁、醃菜的炸豬排，中間是黃色芥末醬，四角是撒了蔥花的冷湯。",
+    "cn": "菜都上齐后由上往下拍整张桌子：两盒漆器装的荞麦面、一盘附白饭与卷心菜丝、酱汁、腌菜的炸猪排，中间是黄色芥末酱，四角是撒了葱花的冷汤。",
+    "es": "Toda la mesa desde arriba cuando llega todo: los fideos memil en sus dos cajas lacadas, el plato de donkatsu con arroz, col rallada, salsa y encurtidos, el cuenco de salsa de mostaza amarilla en el centro y el caldo frío con cebolleta en las esquinas."
+   },
+   "photoTip": {
+    "bestTime": {
+     "ko": "14:00~17:00, 점심 피크가 지난 한산한 시간",
+     "en": "14:00-17:00, after the lunch peak when it is quiet",
+     "ja": "14:00〜17:00、昼のピークが過ぎた静かな時間",
+     "tw": "14:00~17:00，午餐尖峰過後的清閒時段",
+     "cn": "14:00~17:00，午餐高峰过后的清闲时段",
+     "es": "14:00-17:00, pasada la hora punta del almuerzo, cuando está tranquilo"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Shoot straight down from your seat — the wooden table fills the frame and every bowl reads. The room is lit from above, so keep your own shadow off the plate and expose for the pale noodles rather than the dark boxes. Leave the cutlet uncut until the shot is taken: the plate is the anchor of the frame and a cut cutlet reads as leftovers.",
+     "ja": "席から真下を向けて撮ると、木のテーブルが画面を埋め、器がすべて収まります。照明は上からなので自分の影を皿に落とさず、濃い箱ではなく淡い麺に露出を合わせます。カツは撮るまで切らずに。切ったカツは食べかけに見えます。",
+     "tw": "從座位正上方往下拍，木桌會填滿畫面，每個碗都清楚。店內光源在上方，注意別讓自己的影子落在盤子上，曝光以白亮的麵條為準、不是深色的木盒。炸豬排拍完再切，切開的豬排看起來像吃剩的。",
+     "cn": "从座位正上方往下拍，木桌会填满画面，每个碗都清楚。店内光源在上方，注意别让自己的影子落在盘子上，曝光以白亮的面条为准、不是深色的木盒。炸猪排拍完再切，切开的猪排看起来像吃剩的。",
+     "es": "Dispara desde tu asiento hacia abajo: la mesa de madera llena el encuadre y se ve cada cuenco. La luz viene de arriba, así que no dejes tu propia sombra sobre el plato y expón para los fideos claros, no para las cajas oscuras. No cortes la milanesa antes de la foto: el plato es el ancla del encuadre y una milanesa cortada parece comida de otro."
+    }
+   }
   },
   {
    "no": 66,
