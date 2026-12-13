@@ -542,11 +542,12 @@
       var list = Array.isArray(data) ? data
         : (data && Array.isArray(data.spots) ? data.spots : []);
       if (!list.length) { drop(0); return; }
-      var L = lang(), picked = list.slice(0, cards.length);
+      var L = lang(), picked = list.slice(0, cards.length), used = 0;
       picked.forEach(function (p, i) {
         var c = cards[i];
         var name = p[NAME_KEY[L] || 'en'] || p.en || p.kr || p.name || '';
-        if (!name) return;
+        if (!name) return; /* an entry without a name keeps its card; it is dropped below */
+        used = i + 1;
         var area = p.area || '';
         var d = feedDate(p.verified || p.checkedDate);
         c.className = 'ktb-fcard ktb-fcard--unlocked';
@@ -558,7 +559,7 @@
           '<a class="ktb-fcard-link" href="/hub/nearby/#spot-' + esc(p.no) + '" aria-label="' +
           esc(name) + '"></a>';
       });
-      drop(picked.length);
+      drop(used);
     }).catch(function () { drop(0); });
   }
   function syncPaidUi(res) {
