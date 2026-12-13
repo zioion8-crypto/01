@@ -206,7 +206,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 永登浦区 汝矣东路 330 汝矣岛汉江公园",
-   "addrZh": "首爾 永登浦區 汝矣東路 330 汝矣島漢江公園"
+   "addrZh": "首爾 永登浦區 汝矣東路 330 汝矣島漢江公園",
+   "photoSpot": {
+    "en": "At the picnic table, minutes after the cooker beeps: the ramyeon in its dedicated container, chopsticks in, the barcode label the machine scans still stuck to the side. Shoot slightly above the cup so the noodles and the steam fill the frame.",
+    "ja": "調理器が鳴って数分後のピクニックテーブル。専用容器のラーメンに箸を入れ、機械が読み取るバーコードのラベルが側面に残っています。器の少し上から、麺と湯気が画面いっぱいに入るように。",
+    "tw": "煮麵機響後幾分鐘的野餐桌旁：專用容器裡的泡麵插著筷子，機器掃描的條碼標籤還貼在杯側。從杯子上方略高處拍，讓麵與熱氣填滿畫面。",
+    "cn": "煮面机响后几分钟的野餐桌旁：专用容器里的方便面插着筷子，机器扫描的条码标签还贴在杯侧。从杯子上方略高处拍，让面和热气填满画面。",
+    "es": "En la mesa de picnic, pocos minutos después de que suene el cocedor: el ramyeon en su recipiente especial, los palillos dentro y la etiqueta del código de barras que lee la máquina todavía pegada al lateral. Dispara un poco por encima del vaso para que los fideos y el vapor llenen el encuadre."
+   },
+   "photoUrl": "/img/ktb/spot-3-hangang-ramen.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "일몰 30분 전",
+     "en": "30 minutes before sunset",
+     "ja": "日没30分前",
+     "tw": "日落前30分鐘",
+     "cn": "日落前30分钟",
+     "es": "30 minutos antes del atardecer"
+    },
+    "tripod": "ok",
+    "note": {
+     "cn": "日落时在水光广场附近，让冒烟的碗与河、桥同框；草地小脚架不挡路即可。",
+     "en": "Frame the steaming bowl against the river and bridges near Mulbit Plaza at sunset; a small tripod on the lawn is fine if it blocks no path.",
+     "es": "Encuadra el cuenco humeante con el río y los puentes cerca de Mulbit al atardecer; un trípode pequeño en el césped está bien si no bloquea el paso.",
+     "ja": "夕方、ムルビッ広場近くで湯気の丼と川・橋を一緒に。芝生の小型三脚は通路を塞がなければ可。",
+     "tw": "日落時在水光廣場附近，讓冒煙的碗與河、橋同框；草地小腳架不擋路即可。"
+    }
+   }
   },
   {
    "no": 4,
@@ -497,7 +525,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 城东区 圣水洞 大林仓库",
-   "addrZh": "首爾 城東區 聖水洞 大林倉庫"
+   "addrZh": "首爾 城東區 聖水洞 大林倉庫",
+   "photoSpot": {
+    "en": "From the street in front of the building: the vertical Daelim Changgo sign, the small office sign by the door and the long brick wall fall into one frame, and on a clear afternoon the low sun rakes across the brick.",
+    "ja": "建物前の通りから。縦看板「대림창고」、扉横の小さな事務所表示、長いレンガの壁が一枚に収まり、晴れた午後は低い日差しがレンガを斜めに照らします。",
+    "tw": "從建築物前的街道拍：直立的「대림창고」招牌、門邊小小的辦公室標示與長排磚牆一同入鏡，晴朗午後低角度陽光斜照磚面。",
+    "cn": "从建筑前的街道拍：直立的“대림창고”招牌、门边小小的办公室标示与长排砖墙一同入镜，晴朗午后低角度阳光斜照砖面。",
+    "es": "Desde la calle frente al edificio: el cartel vertical Daelim Changgo, el pequeño rótulo de la oficina junto a la puerta y el largo muro de ladrillo entran en una sola foto, y en una tarde despejada el sol bajo barre el ladrillo."
+   },
+   "photoUrl": "/img/ktb/spot-5-daelim-changgo.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "평일 14:00–16:00 자연광",
+     "en": "Weekdays 14:00–16:00, natural light",
+     "ja": "平日14:00–16:00、自然光",
+     "tw": "平日 14:00–16:00，自然光",
+     "cn": "平日 14:00–16:00，自然光",
+     "es": "Entre semana 14:00–16:00, luz natural"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The facade reads best from the street side: vertical sign, door signs and brick wall in one frame. Weekday afternoons are quiet; at weekends the courtyard behind the wall fills up.",
+     "ja": "外観は通り側から。縦看板・扉の表示・レンガ壁を一枚に。平日午後は静かで、週末は壁の内側の中庭が混みます。",
+     "tw": "外觀從街道這一側最好拍：直招牌、門邊標示與磚牆一次入鏡。平日下午最清靜，週末牆內的中庭會坐滿。",
+     "cn": "外观从街道这一侧最好拍：直招牌、门边标示与砖墙一次入镜。平日下午最清静，周末墙内的中庭会坐满。",
+     "es": "La fachada se lee mejor desde la calle: el cartel vertical, los rótulos de la puerta y el muro de ladrillo en una foto. Las tardes entre semana son tranquilas; los fines de semana se llena el patio interior."
+    }
+   }
   },
   {
    "no": 6,
@@ -519,7 +575,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 钟路区 水标路28街 19",
-   "addrZh": "首爾 鍾路區 水標路28街 19"
+   "addrZh": "首爾 鍾路區 水標路28街 19",
+   "photoSpot": {
+    "en": "Shoot along a narrow lane where tiled roofs stack above cafe windows, in late afternoon or after the shop lights come on.",
+    "ja": "瓦屋根がカフェの窓の上に重なる細い路地を、夕方か店の明かりがついた後に撮ってください。",
+    "tw": "拍瓦屋頂層疊在咖啡館窗上的窄巷，選傍晚或店家亮燈後。",
+    "cn": "拍瓦屋顶层叠在咖啡馆窗上的窄巷，选傍晚或店家亮灯后。",
+    "es": "Fotografía una callejuela estrecha donde los tejados de teja se apilan sobre los ventanales, a última hora de la tarde o con las luces encendidas."
+   },
+   "photoUrl": "/img/ktb/spot-6-ikseondong-hanok.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "늦은 오후~해 질 무렵 조명 켜질 때",
+     "en": "Late afternoon to dusk, when the lights come on",
+     "ja": "夕方遅く〜日暮れ、照明が点く頃",
+     "tw": "傍晚至黃昏、燈光亮起時",
+     "cn": "傍晚至黄昏、灯光亮起时",
+     "es": "Al final de la tarde hasta el anochecer, cuando se encienden las luces"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Shoot along a narrow lane where tiled roofs stack above cafe windows as lights come on; lanes are tight, so keep tripods folded in crowds.",
+     "ja": "明かりが灯る頃、瓦屋根が重なる細い路地を。狭いので混雑時は三脚を畳んで。",
+     "tw": "燈亮時拍瓦屋頂層疊在咖啡館窗上的窄巷；巷子窄，人多時收起腳架。",
+     "cn": "灯亮时拍瓦屋顶层叠在咖啡馆窗上的窄巷；巷子窄，人多时收起脚架。",
+     "es": "Fotografía el callejón estrecho con tejados apilados sobre los cafés al encenderse las luces; con gente, mantén el trípode plegado."
+    }
+   }
   },
   {
    "no": 7,
@@ -594,7 +678,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 江南区 永东大路 513 COEX Mall B1",
-   "addrZh": "首爾 江南區 永東大路 513 COEX Mall B1"
+   "addrZh": "首爾 江南區 永東大路 513 COEX Mall B1",
+   "photoSpot": {
+    "en": "From the floor of the hall, looking up: the curved shelf wall and the Starfield Library sign on its crown fill the frame, with the glass ceiling above. Step back toward the escalators for the widest view.",
+    "ja": "ホールの床から見上げて。湾曲した書架の壁と、頂部の「별마당 도서관」の文字が画面いっぱいに入り、上にはガラスの天井。いちばん広く入るのはエスカレーター側まで下がった位置です。",
+    "tw": "從大廳地面往上拍：弧形書架牆與頂端的「별마당 도서관」字樣填滿畫面，上方是玻璃天棚。想拍最廣，退到電扶梯那一側。",
+    "cn": "从大厅地面往上拍：弧形书架墙与顶端的“별마당 도서관”字样填满画面，上方是玻璃天棚。想拍最广，退到扶梯那一侧。",
+    "es": "Desde el suelo de la sala, mirando hacia arriba: la pared curva de estanterías y el rótulo Starfield Library en su coronación llenan el encuadre, con el techo de vidrio encima. Retrocede hacia las escaleras mecánicas para la vista más amplia."
+   },
+   "photoUrl": "/img/ktb/spot-8-starfield-library.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "평일 오전 또는 20:00 이후",
+     "en": "Weekday mornings or after 20:00",
+     "ja": "平日の午前または20:00以降",
+     "tw": "平日上午或 20:00 後",
+     "cn": "平日上午或 20:00 后",
+     "es": "Mañanas entre semana o después de las 20:00"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The curved shelf wall and the sign on top are the shot: the floor angle gives the full curve, the upper-level stairs give the whole hall. Indoor tripod rules are not confirmed, so ask staff first.",
+     "ja": "湾曲した書架の壁と頂部の文字が狙い目。床からはカーブ全体、上階の階段からはホール全体が入ります。屋内三脚の規則は未確認なので職員に確認を。",
+     "tw": "弧形書架牆與頂端字樣是必拍；從地面可拍完整弧線，從上層樓梯可拍整個大廳。室內腳架規則未確認，先問職員。",
+     "cn": "弧形书架墙与顶端字样是必拍；从地面可拍完整弧线，从上层楼梯可拍整个大厅。室内三脚架规则未确认，先问职员。",
+     "es": "La pared curva de estanterías y el rótulo superior son la foto: desde el suelo se ve toda la curva y desde las escaleras del nivel superior, toda la sala. Las normas sobre trípode en interiores no están confirmadas: pregunta al personal."
+    }
+   }
   },
   {
    "no": 9,
@@ -1136,6 +1248,34 @@
     "cn": "冬季没有喷泉表演：2026 年演出已于 10 月 31 日结束，冬季保养后明年春天重开（日期未公布）。公园 24 小时开放。",
     "es": "En invierno no hay espectáculo de fuente: la temporada 2026 terminó el 31 de octubre y vuelve en primavera de 2027 tras el mantenimiento (fecha sin anunciar). El parque abre 24 h.",
     "kr": "동절기 분수 미가동: 2026 시즌 10/31 종료, 내년 봄 재개(날짜 미정). 공원은 24시간 개방"
+   },
+   "photoSpot": {
+    "en": "From the riverside walk across from Some Sevit: the blue-lit floating island sits on the left and Banpo Bridge runs out to the right, with every light doubled in the water.",
+    "ja": "セビッソム（人工島）の対岸の遊歩道から。青く光る水上の島が左に、盤浦大橋が右へ伸び、光が水面にもうつります。",
+    "tw": "從 Some Sevit（三光島）對岸的河濱步道拍：藍光浮島在左，盤浦大橋向右延伸，燈光在水面映出倒影。",
+    "cn": "从 Some Sevit（三光岛）对岸的河滨步道拍：蓝光浮岛在左，盘浦大桥向右延伸，灯光在水面映出倒影。",
+    "es": "Desde el paseo del río frente a Some Sevit: la isla flotante iluminada en azul queda a la izquierda y el puente de Banpo se extiende a la derecha, con cada luz duplicada en el agua."
+   },
+   "photoUrl": "/img/ktb/spot-11-banpo-hangang.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "분수 시즌 19:30 회차 (동절기 미가동)",
+     "en": "19:30 show in fountain season (not operated in winter)",
+     "ja": "噴水シーズン19:30の回（冬季未稼働）",
+     "tw": "噴泉季19:30場次（冬季不運作）",
+     "cn": "喷泉季19:30场次（冬季不运作）",
+     "es": "Sesión de las 19:30 en temporada de la fuente (sin funcionar en invierno)"
+    },
+    "tripod": "ok",
+    "note": {
+     "en": "The night view from the riverside walk across from Some Sevit holds the floating island, the bridge and the reflections in one frame; in fountain season the 19:30 show reads best from Dalbit Square at the south end of the bridge. A tripod on the open promenade is fine outside the crowd line.",
+     "ja": "セビッソム対岸の遊歩道からの夜景なら、浮島・橋・水面の反射が一枚に。噴水シーズンの19:30回は橋の南端タルビッ広場がいちばんよく見えます。遊歩道の三脚は人垣の外なら可。",
+     "tw": "在 Some Sevit 對岸河濱步道拍夜景，浮島、橋與水面倒影可同框；噴泉季的 19:30 場次，從橋南端月光廣場看最完整。步道空曠處可架腳架，避開人群即可。",
+     "cn": "在 Some Sevit 对岸河滨步道拍夜景，浮岛、桥与水面倒影可同框；喷泉季的 19:30 场次，从桥南端月光广场看最完整。步道空旷处可架三脚架，避开人群即可。",
+     "es": "La vista nocturna desde el paseo frente a Some Sevit reúne la isla flotante, el puente y los reflejos; en temporada de fuentes, la sesión de las 19:30 se ve mejor desde la plaza Dalbit, al sur del puente. El trípode va bien en el paseo abierto, fuera de la línea de gente."
+    }
    }
   },
   {
@@ -1208,7 +1348,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 中区 乙支路 281",
-   "addrZh": "首爾 中區 乙支路 281"
+   "addrZh": "首爾 中區 乙支路 281",
+   "photoSpot": {
+    "en": "Under the DDP's swooping soffit: the row of national flags, the market stalls and the walking crowd fit into one frame from the middle of the arcade, with the concrete canopy closing the top.",
+    "ja": "DDPの大きく反り返る天井の下。各国の旗の列、マーケットの屋台、行き交う人々がアーケードの中央から一枚に収まり、上部はコンクリートの天井が縁取ります。",
+    "tw": "在 DDP 大曲面簷下：各國旗幟、市集攤位與往來人潮從長廊中央可一次入鏡，上方由混凝土頂棚框住。",
+    "cn": "在 DDP 大曲面檐下：各国旗帜、市集摊位与往来人潮从长廊中央可一次入镜，上方由混凝土顶棚框住。",
+    "es": "Bajo el gran alero curvo del DDP: la fila de banderas de países, los puestos del mercado y la gente que pasa caben en una foto desde el centro de la galería, con la marquesina de hormigón cerrando arriba."
+   },
+   "photoUrl": "/img/ktb/spot-13-ddp-design-market.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "평일 오후 (주말·저녁은 가장 붐빔)",
+     "en": "Weekday afternoon (weekends and evenings are busiest)",
+     "ja": "平日の午後（週末・夕方は最も混雑）",
+     "tw": "平日下午（週末與傍晚最擠）",
+     "cn": "平日下午（周末与傍晚最挤）",
+     "es": "Tarde entre semana (fines de semana y tardes son lo más concurrido)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The flag-lined arcade of the DDP design market is the frame: stand in the middle of the walkway so the canopy, the flags and the crowd line up. Evenings and weekends are busiest; the silver exterior curves are a separate shot from the grass hill.",
+     "ja": "DDPデザインマーケットの旗の並ぶ通路が狙い目。通路の中央に立つと天井・旗・人並みが揃います。夕方と週末は最も混みます。銀色の外観の曲線は芝生の丘から別撮りを。",
+     "tw": "DDP 設計市集的旗海長廊就是畫面：站在通道中央，頂棚、旗幟與人潮會排成一線。傍晚與週末最熱鬧；銀色外觀曲面另從草坡拍。",
+     "cn": "DDP 设计市集的旗海长廊就是画面：站在通道中央，顶棚、旗帜与人潮会排成一线。傍晚与周末最热闹；银色外观曲面另从草坡拍。",
+     "es": "La galería de banderas del mercado de diseño del DDP es el encuadre: sitúate en el centro del pasillo para que la marquesina, las banderas y la gente se alineen. Las tardes y los fines de semana son lo más concurrido; las curvas plateadas del exterior son otra foto, desde la colina de césped."
+    }
+   }
   },
   {
    "no": 14,
@@ -1230,7 +1398,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 钟路区 社稷路 161",
-   "addrZh": "首爾 鍾路區 社稷路 161"
+   "addrZh": "首爾 鍾路區 社稷路 161",
+   "photoSpot": {
+    "en": "From a high floor facing the gate across the boulevard: Gwanghwamun, the long palace wall and the snow-covered roofs line up in one frame with the mountains behind, and the wide plaza in front is included.",
+    "ja": "大通りを挟んだ高層階から門の正面を。光化門、長い宮墙、雪をかぶった屋根が一列に並び、背後に山が続きます。手前の広場まで入るのがこの構図です。",
+    "tw": "從隔着大馬路的高樓層面向城門：光化門、長長的宮牆與覆雪屋頂排成一列，背後是山，門前廣場也一起收進來。",
+    "cn": "从隔着大马路的高楼层面向城门：光化门、长长的宫墙与覆雪屋顶排成一列，背后是山，门前广场也一起收进来。",
+    "es": "Desde una planta alta frente a la puerta, al otro lado de la avenida: Gwanghwamun, la larga muralla del palacio y los tejados nevados se alinean en una foto con las montañas detrás, e incluye la amplia plaza de delante."
+   },
+   "photoUrl": "/img/ktb/spot-14-gyeongbokgung-snow.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "오전 09:00–10:30 (겨울 입장마감 16:00 주의)",
+     "en": "Morning 09:00–10:30 (note winter last entry 16:00)",
+     "ja": "午前09:00–10:30（冬季の入場締切16:00に注意）",
+     "tw": "上午 09:00–10:30（注意冬季最後入場16:00）",
+     "cn": "上午 09:00–10:30（注意冬季最后入场16:00）",
+     "es": "Por la mañana 09:00–10:30 (ojo: en invierno la última entrada es a las 16:00)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "This is the wide view from above the boulevard: gate, wall, snowy roofs and mountains. On the ground, the main courtyard axis frames Geunjeongjeon with Bugaksan behind it. Winter last entry is 16:00; tripod rules are unconfirmed, so ask at the gate.",
+     "ja": "これは大通りを見下ろす広い構図で、門・宮墙・雪の屋根・山が入ります。地上では正殿の軸線上で勤政殿と北岳山を。冬期の最終入場は16:00、三脚の規則は未確認なので門で確認を。",
+     "tw": "這是從大馬路高處的廣角構圖：城門、宮牆、雪屋頂與山一起入鏡。在地面上，沿正殿軸線可拍勤政殿與北岳山。冬季最後入場 16:00，腳架規定未確認，請在門口詢問。",
+     "cn": "这是从大马路高处的广角构图：城门、宫墙、雪屋顶与山一起入镜。在地面上，沿正殿轴线可拍勤政殿与北岳山。冬季最后入场 16:00，三脚架规定未确认，请在门口询问。",
+     "es": "Esta es la vista amplia desde lo alto de la avenida: puerta, muralla, tejados nevados y montañas. A pie, el eje del patio principal encuadra Geunjeongjeon con el Bugaksan detrás. En invierno la última entrada es a las 16:00 y las normas del trípode no están confirmadas: pregunta en la puerta."
+    }
+   }
   },
   {
    "no": 15,
@@ -1735,7 +1931,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 永登浦区 汝矣大路 108",
-   "addrZh": "首爾 永登浦區 汝矣大路 108"
+   "addrZh": "首爾 永登浦區 汝矣大路 108",
+   "photoSpot": {
+    "en": "Down the Sounds Forest walkway: the white paper-bear sculpture on the left, the firs along the path and the glass roof of the atrium overhead. Shoot low and centred so the path leads the eye to the far end.",
+    "ja": "サウンズフォレストの遊歩道をまっすぐに。左に白いペーパーベアの彫刻、道沿いにモミの木、頭上にアトリウムのガラス屋根。低めに、道の中心を合わせて奥へ視線を導きます。",
+    "tw": "沿 Sounds Forest 步道往前拍：左側白色紙熊雕塑、步道兩旁冷杉、頭頂是挑高中庭的玻璃屋頂。低角度、置中構圖，讓步道把視線帶到盡頭。",
+    "cn": "沿 Sounds Forest 步道往前拍：左侧白色纸熊雕塑、步道两旁冷杉、头顶是挑高中庭的玻璃屋顶。低角度、居中对齐，让步道把视线带到尽头。",
+    "es": "A lo largo del paseo de Sounds Forest: la escultura blanca de oso de papel a la izquierda, los abetos junto al camino y el techo de vidrio del atrio arriba. Dispara bajo y centrado para que el camino lleve la mirada al fondo."
+   },
+   "photoUrl": "/img/ktb/spot-17-the-hyundai-seoul.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "낮 시간 자연광 (10:30–15:00)",
+     "en": "Daytime natural light (10:30–15:00)",
+     "ja": "昼間の自然光（10:30–15:00）",
+     "tw": "白天自然光（10:30–15:00）",
+     "cn": "白天自然光（10:30–15:00）",
+     "es": "Luz natural diurna (10:30–15:00)"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "The walkway shot works at any hour: the paper bear, the firs and the glass roof in one line, and the atrium lights come on after dark. Shoot across the garden from the 6th-floor overlook for the second frame; tripod rules are not confirmed, so ask staff.",
+     "ja": "遊歩道の構図は時間を問いません。ペーパーベア、モミ、ガラス屋根が一直線に。暗くなるとアトリウムの照明が灯ります。6階の見下ろしから庭を横切る2枚目も。三脚の規則は未確認なので職員に確認を。",
+     "tw": "步道構圖任何時段都成立：紙熊、冷杉與玻璃屋頂排成一路，天黑後中庭亮燈。第二張可從 6 樓俯瞰橫拍庭園；腳架規定未確認，先問店員。",
+     "cn": "步道构图任何时段都成立：纸熊、冷杉与玻璃屋顶排成一路，天黑后中庭亮灯。第二张可从 6 楼俯瞰横拍庭园；三脚架规定未确认，先问店员。",
+     "es": "El encuadre del paseo funciona a cualquier hora: el oso de papel, los abetos y el techo de vidrio en una línea, y al anochecer se encienden las luces del atrio. Para la segunda foto, cruza el jardín desde el mirador de la 6.ª planta; las normas del trípode no están confirmadas: pregunta al personal."
+    }
+   }
   },
   {
    "no": 18,
@@ -2773,7 +2997,35 @@
    "night": true,
    "rain": false,
    "addrCn": "首尔 钟路区 清溪川一带",
-   "addrZh": "首爾 鍾路區 清溪川一帶"
+   "addrZh": "首爾 鍾路區 清溪川一帶",
+   "photoSpot": {
+    "en": "From the walkway above the stream, looking upstream: the lantern floats line the water one after another — the hanok boat, the porter, the streetcar — with the festival crowds on both banks.",
+    "ja": "川の上の遊歩道から上流を望む構図。屋形船、荷運び、路面電車のランタンが水面に並び、両岸に祭りの人出が続きます。",
+    "tw": "從溪上步道往上游望：屋船、搬運人、路面電車等燈籠花車沿水面排開，兩岸都是燈節人潮。",
+    "cn": "从溪上步道往上游望：屋船、搬运人、路面电车等灯笼花车沿水面排开，两岸都是灯节人潮。",
+    "es": "Desde el paseo sobre el arroyo, mirando río arriba: las figuras flotantes se alinean una tras otra —el barco hanok, el cargador, el tranvía— con las multitudes del festival en ambas orillas."
+   },
+   "photoUrl": "/img/ktb/spot-43-cheonggyecheon.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "일몰 직후 조명 시간",
+     "en": "Illumination hours just after sunset",
+     "ja": "日没直後のライトアップ時間",
+     "tw": "日落後剛亮燈時",
+     "cn": "日落后刚亮灯时",
+     "es": "Horario de iluminación justo después del atardecer"
+    },
+    "tripod": "ok",
+    "note": {
+     "en": "The lantern floats read best from the walkway above the stream, looking upstream, once it is dark and the colours reflect in the water. A small tripod is fine if it blocks no walkway; the banks are shoulder to shoulder on weekend evenings.",
+     "ja": "川の上の遊歩道から上流を望むと、暗くなって色が水面に映る時間が一番きれい。通路をふさがなければ小型三脚可。週末の夜は両岸が人で埋まります。",
+     "tw": "從溪上步道往上游拍，天黑後顏色映在水面最漂亮。不擋步道可用小腳架；週末夜晚兩岸擠滿人。",
+     "cn": "从溪上步道往上游拍，天黑后颜色映在水面最漂亮。不挡步道可用小脚架；周末夜晚两岸挤满人。",
+     "es": "Las figuras flotantes se ven mejor desde el paseo sobre el arroyo, mirando río arriba, cuando ya es de noche y los colores se reflejan. Un trípode pequeño va bien si no bloquea el paso; las noches de fin de semana las orillas están llenas."
+    }
+   }
   },
   {
    "no": 44,
@@ -2839,7 +3091,35 @@
    "night": true,
    "rain": true,
    "addrCn": "首尔 城东区 练兵场街 45",
-   "addrZh": "首爾 城東區 練兵場街 45"
+   "addrZh": "首爾 城東區 練兵場街 45",
+   "photoSpot": {
+    "en": "The bubbling gamjatang pot with perilla leaves, shot from the side before the broth reduces.",
+    "ja": "えごまの葉がのったぐつぐつ煮える鍋を、スープが減る前に横から。",
+    "tw": "湯汁收乾前從側面拍冒泡、鋪紫蘇葉的排骨湯鍋。",
+    "cn": "汤汁收干前从侧面拍冒泡、铺紫苏叶的排骨汤锅。",
+    "es": "La olla burbujeante con hojas de perilla, de lado antes de que reduzca el caldo."
+   },
+   "photoUrl": "/img/ktb/spot-46-seongsu-gamjatang.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "음식 도착 직후",
+     "en": "Right after the food arrives",
+     "ja": "料理が届いた直後",
+     "tw": "餐點剛上桌時",
+     "cn": "餐点刚上桌时",
+     "es": "Justo cuando llega la comida"
+    },
+    "tripod": "unknown",
+    "note": {
+     "en": "Shoot the bubbling pot from the side before eating; no tripod space in the busy room.",
+     "ja": "食べる前に煮える鍋を横から。混む店内に三脚の余地はありません。",
+     "tw": "開吃前從側面拍冒泡的鍋；店內擁擠無腳架空間。",
+     "cn": "开吃前从侧面拍冒泡的锅；店内拥挤无脚架空间。",
+     "es": "Fotografía la olla burbujeante de lado antes de comer; sin sitio para trípode."
+    }
+   }
   },
   {
    "no": 47,
@@ -2883,7 +3163,35 @@
    "night": false,
    "rain": false,
    "addrCn": "首尔 城东区 纛岛路 273",
-   "addrZh": "首爾 城東區 纛島路 273"
+   "addrZh": "首爾 城東區 纛島路 273",
+   "photoSpot": {
+    "en": "From the open lawn: the two Trimage towers rise above the tree line, with the mown grass in front and the canopy of the park behind. Families spread blankets on this lawn at weekends.",
+    "ja": "広い芝生から。2棟のトリマジの塔が木々のラインの上にそびえ、手前に芝、背後に公園の森が広がります。週末は家族連れがシートを敷く芝生です。",
+    "tw": "從空曠草地拍：兩棟 Trimage 高樓在樹線上方聳立，前方是修剪過的草坪、背後是公園樹海。週末草地上滿是野餐的家庭。",
+    "cn": "从空旷草地拍：两栋 Trimage 高楼在树线上方耸立，前方是修剪过的草坪、背后是公园树海。周末草地上满是野餐的家庭。",
+    "es": "Desde el césped abierto: las dos torres Trimage se alzan sobre la línea de árboles, con la hierba segada delante y el arbolado del parque detrás. Los fines de semana las familias extienden mantas en este césped."
+   },
+   "photoUrl": "/img/ktb/spot-48-seoul-forest.webp",
+   "photoLicense": "Original photograph (© Korea Travel Bible)",
+   "photoCredit": "Original photograph (Korea Travel Bible, owner photo)",
+   "photoTip": {
+    "bestTime": {
+     "ko": "평일 오전 또는 일몰 전",
+     "en": "Weekday mornings or before sunset",
+     "ja": "平日の午前、または日没前",
+     "tw": "平日上午或日落前",
+     "cn": "平日上午或日落前",
+     "es": "Mañanas entre semana o antes del atardecer"
+    },
+    "tripod": "ok",
+    "note": {
+     "en": "The lawn-to-towers view is the classic frame: shoot from the open grass so the towers rise over the tree line. Mornings are quietest; the deer corral and the mirror lake are a short walk deeper into the park.",
+     "ja": "芝生から塔を見上げる構図が定番。開けた芝から撮ると塔が木々の上に立ち上がります。朝がいちばん静か。鹿舎と鏡池は公園の奥へ少し歩いた先です。",
+     "tw": "從草地望向高樓是經典構圖：站上空曠草地，讓高樓從樹線上聳立。清晨最安靜；鹿舍與鏡湖往公園深處走一小段。",
+     "cn": "从草地望向高楼是经典构图：站上空旷草地，让高楼从树线上耸立。清晨最安静；鹿舍与镜湖往公园深处走一小段。",
+     "es": "La vista del césped a las torres es el encuadre clásico: dispara desde la hierba abierta para que las torres se alcen sobre los árboles. Las mañanas son lo más tranquilo; el corral de ciervos y el lago espejo quedan a un paseo hacia dentro del parque."
+    }
+   }
   },
   {
    "no": 49,
