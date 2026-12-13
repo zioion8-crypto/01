@@ -214,7 +214,7 @@
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
   fetch(DATA + ((window.KTB_PASS && (window.KTB_PASS.mode === 'mock' || window.KTB_PASS.mode === 'live'))
-      ? 'spots.public.json?v=20261214a' : 'spots.json?v=20261214a'))
+      ? 'spots.public.json?v=20261214b' : 'spots.json?v=20261214b'))
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       /* 2094 C: spots.public.json splits free(9, full) / locked(100, meta
@@ -270,7 +270,7 @@
      without an entry is left unmarked: the card says nothing rather than guess, and the
      note under the filter says how many of the 109 carry a checked closing day. */
   function loadClosures() {
-    fetch(DATA + 'spot-closures.json?v=20261214a')
+    fetch(DATA + 'spot-closures.json?v=20261214b')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.clos = d || null;
@@ -289,7 +289,7 @@
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
-    fetch(DATA + 'regional-picks.json?v=20261214a')
+    fetch(DATA + 'regional-picks.json?v=20261214b')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.picks = d && d.markets ? d.markets : null;
@@ -721,8 +721,8 @@
         el.dayInput.addEventListener('change', function () {
           var v = el.dayInput.value;
           if (!parseYmd(v)) return;
-          st.day = v;
-          H.set(KEY_DAY, v);
+          st.day = clampDay(v);
+          H.set(KEY_DAY, st.day);
           st.shown = 12;
           paintDay();
           render();
@@ -877,9 +877,14 @@
     /* A record that carries only verifiedDate (or a count-less one) must not paint
        "undefined of undefined": the hand-written sentence in nb.sub stays as it is. */
     if (!n || c.checked == null || c.total == null) return;
-    var w = (c.weekly && c.weekly.count) || 0;
-    /* 'daily' is the morning pass without the weekly anchors: 106 + 3 = 109. Data
-       without it keeps the old meaning of 'checked'. */
+    /* The weekly anchors are part of the coverage record, but only the ones this pass
+       did not open are still owed: an anchor observed that morning is already inside
+       `checked`, and counting it here too read as 101 + 9 = 110 (P3-COV-SUM). A record
+       written before 2026-12-14 has no `behind`, so its count is used as it was. */
+    var wk = c.weekly || {};
+    var w = wk.behind ? wk.behind.length : (wk.count || 0);
+    /* 'daily' is the morning pass without the weekly anchors. Data without it keeps
+       the old meaning of 'checked'. */
     var c1 = (c.daily != null ? c.daily : c.checked);
     n.textContent = (w > 0)
       ? T('nb.cov', { c: c1, t: c.total, w: w })
@@ -993,9 +998,25 @@
     catch (e) { return ds; }
   }
 
+  /* A saved day below the input's min (yesterday's "tomorrow", or a pick from a day
+     ago) would come back as the chosen day while the picker cannot offer it: the chip
+     says "pick", the cards are dimmed by a day that has passed, and nothing tells the
+     reader why. Clamp the restored value to the range the picker offers (today ..
+     today+90) and write the corrected day back (P3-NB-DATE-RESTORE, 2026-12-14). */
+  function clampDay(v) {
+    var t1 = ymd(today()), t2 = ymd(shiftDay(today(), 90));
+    if (v < t1) return t1;
+    if (v > t2) return t2;
+    return v;
+  }
+
   function restoreDay() {
     var v = H.get(KEY_DAY, null);
     if (typeof v === 'string' && parseYmd(v)) st.day = v;
+    if (st.day) {
+      var c = clampDay(st.day);
+      if (c !== st.day) { st.day = c; H.set(KEY_DAY, c); }
+    }
     paintDay();
   }
 

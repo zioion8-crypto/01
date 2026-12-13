@@ -15,8 +15,8 @@ Rules carried over from the 2026-12-08 review (Hark's 175-page set):
   * no discount code of any kind (codes expire; the pages outlive them)
   * cn. pages carry no <script> at all and load nothing from a third-party host
     (mainland China: everything blocked is simply absent)
-  * <title> stays inside 70 UTF-8 bytes; the brand tail is dropped when it does
-    not fit, so no title is ever cut mid-character
+  * <title> stays inside 60 characters and 70 UTF-8 bytes; the brand tail is dropped
+    when it does not fit, so no title is ever cut mid-character
   * one canonical, five hreflang alternates + x-default (zh-Hans -> cn host)
   * CTA paths are the live per-language hub entries, not a guessed /{lang}/hub/
 
@@ -42,6 +42,12 @@ MIN_SPOTS = 3
 # 2026-12-26 재판정 후 지피 지시로만 채운다 — 빈 목록 = 전부 유지, 동작 연결 없음.
 NEAR_NOINDEX_KINDS: list[str] = []
 TITLE_MAX = 70  # UTF-8 bytes
+# A Latin title is cut by Google at roughly 60 characters; a CJK one is cut on the
+# same pixel width at about 23 characters, which the 70-byte budget already holds.
+# Both budgets are checked, so a Japanese or Chinese title keeps its old length and
+# only the 19 English and Spanish ones above 60 characters had to give something up
+# (P3-PSEO-TITLE, 2026-12-14).
+TITLE_MAX_CHARS = 60
 
 ORIGIN = "https://koreatravelbible.com"
 CN_HOST = "https://cn.koreatravelbible.com"
@@ -1274,11 +1280,11 @@ def short_label(s):
 
 
 def fit_title(cands):
-    """First candidate inside TITLE_MAX UTF-8 bytes; otherwise the shortest one."""
+    """First candidate inside TITLE_MAX_CHARS and TITLE_MAX UTF-8 bytes; else the shortest."""
     for c in cands:
-        if len(c.encode("utf-8")) <= TITLE_MAX:
+        if len(c) <= TITLE_MAX_CHARS and len(c.encode("utf-8")) <= TITLE_MAX:
             return c
-    return min(cands, key=lambda s: len(s.encode("utf-8")))
+    return min(cands, key=lambda s: (len(s), len(s.encode("utf-8"))))
 
 
 def closure_defs(data, clos):
