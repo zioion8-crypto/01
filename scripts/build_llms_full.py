@@ -56,7 +56,10 @@ EXTRA = [
     "/tools/seoul-transit-map/", "/tools/airport-transfer/", "/embed/airport-transfer/",
     "/tools/night-arrival/", "/tools/locker-fit/", "/tools/booking-app-check/",
     "/hub/around/", "/hub/speak/", "/hub/nearby/", "/hub/nearby/ja/", "/hub/nearby/tw/",
-    "/hub/nearby/es/", "/hub/nearby/cn/", "/korea-japan/",
+    "/hub/nearby/es/", "/hub/nearby/cn/",
+    # 2026-12-15 (P0-2): the booking hub's five static addresses
+    "/hub/booking/", "/hub/booking/ja/", "/hub/booking/tw/", "/hub/booking/es/",
+    "/hub/booking/cn/", "/korea-japan/",
     "/about.html", "/contact.html", "/privacy.html", "/terms.html",
     "/alerts/feed.xml",
     "/hub/data/spots.json", "/hub/data/holiday-open.json", "/hub/data/closure-pages.json",

@@ -1132,7 +1132,7 @@ legal:"Korea Travel Bible · 独立页面，与任何运营商或政府机关无
 };
 
 var lang="en";
-try{var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1];
+try{var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1]||(function(){try{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|ja|tw|cn|es)$/.test(s)?s:'';}catch(e){return '';}})();
 var nl=(navigator.language||"").toLowerCase();
 if(q)lang=q;else if(nl.indexOf("ja")===0)lang="ja";
 else if(nl.indexOf("zh")===0)lang=(nl.indexOf("tw")>0||nl.indexOf("hk")>0||nl.indexOf("hant")>0)?"tw":"cn";
@@ -1284,7 +1284,9 @@ function exitLinks(){
   var PDF={en:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",es:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",ja:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",tw:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",cn:"/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf"};
   if(f)f.setAttribute("href",(lang==="cn"||location.hostname.indexOf("cn.")===0)?PDF.cn:(PDF[lang]||PDF.en));
   var ra=document.getElementById("relAround");
-  if(ra)ra.setAttribute("href","/hub/around/?lang="+(lang==="en"?"en":lang));
+  /* 2026-12-15 (P0-1): clean address + data-lang instead of ?lang= (robots.txt
+     disallows the query; the label is stored on the tap by ktb-lang-link.js). */
+  if(ra){ra.setAttribute("href","/hub/around/");ra.setAttribute("data-lang",lang);}
   if(p)p.setAttribute("href","https://www.creem.io/payment/prod_2oLSTfGdGMXq5vryOHTvOo");
 }
 
@@ -1376,5 +1378,11 @@ window.addEventListener("ktbcta:ready",function(){ try{ render(); }catch(e){} })
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261215a" defer></script>
 <script src="/assets/ktb-static-i18n.js?v=20261215f" defer></script>
+<!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
+     any more (robots.txt disallows the query). The language the reader last read is
+     remembered in this browser by assets/ktb-lang-link.js, and the tool reads it
+     between ?lang= and navigator.language — so a reader who came from /ja/ still
+     lands on Japanese, and a first visit still follows the browser. -->
+<script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
 </body>
 </html>

@@ -114,28 +114,30 @@
   function hrefs(L) {
     var p = document.location.pathname.replace(/\/index\.html$/, '/');
     var onHub = (p === '/' || p === '/hub/' || /^\/hub\/(around|speak)\/$/.test(p));
-    /* 2026-11-30 — the tab links carry the language of the page they sit on, so a
-       tap from /ja/ opens the tool in Japanese instead of whatever this browser
-       picked earlier. Each tool only takes the languages it really has. */
-    function withLang(path, ok) {
-      return path + '?lang=' + (ok.indexOf(L) === -1 ? 'en' : L);
+    /* 2026-12-15 (P0-1): no tab carries ?lang= any more — robots.txt disallows it, so
+       the bar was pointing at URLs the site had told crawlers not to fetch.
+       A screen with one address per language (the map, the booking hub) is linked by
+       that address; a tool that keeps a single address is linked clean and labelled
+       data-lang, and this bar — it sits on nearly every page — stores the label on
+       the tap, so the tool opens in the language of the page it was tapped from. */
+    function toolHref(path) {
+      return [path, ['ja', 'tw', 'cn', 'es'].indexOf(L) === -1 ? 'en' : L];
     }
-    /* 2026-12-15 (P2-7): the map keeps one address per language, so the tab points at
-       that address instead of ?lang= (which the map only redirects to). */
-    function mapHref() {
-      if (L === 'en' || ['ja', 'tw', 'cn', 'es'].indexOf(L) === -1) return PATHS.map;
-      return PATHS.map + L + '/';
+    function langPath(base) {
+      if (['ja', 'tw', 'cn', 'es'].indexOf(L) === -1) return [base, null];
+      return [base + L + '/', null];
     }
+    var mapHref = function () { return langPath(PATHS.map); };
     if (passOn()) {
-      return ['/', mapHref(),
-              withLang('/tools/', ['en', 'ja', 'tw', 'cn', 'es']), '/#ktb-pass'];
+      return [['/', null], mapHref(),
+              toolHref('/tools/'), ['/#ktb-pass', null]];
     }
     return [
-      '/',
-      withLang(PATHS.booking, ['en', 'ja', 'tw', 'cn', 'es']),
+      ['/', null],
+      langPath(PATHS.booking),
       mapHref(),
-      withLang(PATHS.fare, ['en', 'ja', 'tw', 'cn', 'es']),
-      withLang(PATHS.order, ['en', 'ja', 'tw', 'cn', 'es'])
+      toolHref(PATHS.fare),
+      toolHref(PATHS.order)
     ];
   }
 
@@ -152,13 +154,28 @@
     nav.setAttribute('aria-label', ARIA[L] || ARIA.en);
     var html = '';
     for (var i = 0; i < tabs.length; i++) {
-      html += '<a href="' + links[i] + '" title="' + tabs[i][2] + '" aria-label="' + tabs[i][2] + '">' +
+      var lk = links[i] || ['/', null];
+      html += '<a href="' + lk[0] + '"' +
+        (lk[1] ? ' data-lang="' + lk[1] + '"' : '') +
+        ' title="' + tabs[i][2] + '" aria-label="' + tabs[i][2] + '">' +
         '<span class="ktb-tb-i" aria-hidden="true">' + tabs[i][0] + '</span>' +
         '<span class="ktb-tb-l">' + tabs[i][1] + '</span></a>';
     }
     nav.innerHTML = html;
     mark();
   }
+
+  /* The label on a tab is the reader's choice: store it before the page it opens
+     reads it. assets/ktb-lang-link.js does the same for ordinary links; the bar
+     writes the key itself because it is the one script on nearly every page. */
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[data-lang]') : null;
+    if (!a) return;
+    try {
+      localStorage.setItem('ktb.lang', a.getAttribute('data-lang'));
+      localStorage.setItem('ktbhub.lang.v1', a.getAttribute('data-lang'));
+    } catch (err) { }
+  }, true);
 
   function mark() {
     if (!nav) return;
@@ -168,7 +185,7 @@
     var q = p.replace(/^\/(en|ja|tw|cn|es)(\/|$)/, '/');
     var near = /^\/hub\/nearby(\/(cn|ja|tw|es))?\/?$/.test(q);
     var tools = q.indexOf('/tools/') === 0;
-    var booking = /^\/hub\/booking\/?$/.test(q);
+    var booking = /^\/hub\/booking(\/(cn|ja|tw|es))?\/?$/.test(q);
     var h = document.location.hash;
     var idx = -1;
     if (passOn()) {

@@ -415,7 +415,7 @@ footer a{color:var(--brand)}
     <span class="p2-solo-t"><b>お一人様OK・最低注文なし</b><span>カウンター席・1人で注文できます</span></span>
     <button type="button" class="p2-sw" role="switch" aria-checked="false" aria-label="お一人様OK・最低注文なし" data-p2-solo></button>
   </div>
-  <nav class="p2-tiles" aria-label="いま営業中 · 行き方 · 話し方"><a href="#ktb-feed" data-p2-open-tile><span class="p2-ti" aria-hidden="true">🕒</span><b>いま営業中</b><span data-p2-opentile>109か所中 –か所</span></a><a href="/tools/seoul-transit-map/?lang=ja"><span class="p2-ti" aria-hidden="true">🚇</span><b>行き方</b><span>路線図</span></a><a href="/hub/speak/?lang=ja"><span class="p2-ti" aria-hidden="true">💬</span><b>話し方</b><span>39フレーズ</span></a></nav>
+  <nav class="p2-tiles" aria-label="いま営業中 · 行き方 · 話し方"><a href="#ktb-feed" data-p2-open-tile><span class="p2-ti" aria-hidden="true">🕒</span><b>いま営業中</b><span data-p2-opentile>109か所中 –か所</span></a><a data-lang="ja" href="/tools/seoul-transit-map/"><span class="p2-ti" aria-hidden="true">🚇</span><b>行き方</b><span>路線図</span></a><a data-lang="ja" href="/hub/speak/"><span class="p2-ti" aria-hidden="true">💬</span><b>話し方</b><span>39フレーズ</span></a></nav>
   <form class="kh-search" action="/hub/nearby/ja/" method="get" role="search">
     <span class="kh-s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4 4"/></svg></span>
     <input type="search" name="q" id="ktbQ" placeholder="今日はどこへ行きますか？" aria-label="今日はどこへ行きますか？" autocomplete="off">
@@ -457,7 +457,7 @@ footer a{color:var(--brand)}
 }
 @media (max-width:340px){.ktb-pers a{font-size:11.5px;padding:7px 3px}}
 </style>
-<div class="ktb-pers-body"><div class="ktb-prow" id="p-first"><p class="ktb-prow-t"><b>初めての韓国？</b> 空港から市内へ、どの交通カードが得か、1日目の順番まで。</p><p class="ktb-prow-l"><a href="/ja/arrival/">空港→市内（料金・AREX・終電）</a><a href="/tools/subway-cost-calc/?lang=ja">交通カードの計算</a><a href="/hub/nearby/ja/?course=day1#day1">ソウル1日目 — 7か所・無料</a></p></div><div class="ktb-prow" id="p-solo"><p class="ktb-prow-t"><b>一人旅？</b> 見せられる韓国語39フレーズ、症状別の薬局カード、終電後に着いたときの動き方。</p><p class="ktb-prow-l"><a href="/hub/speak/?lang=ja">緊急39フレーズ</a><a href="/tools/order-card/?lang=ja">薬局・注文カード</a><a href="/tools/night-arrival/?lang=ja">終電後の到着</a></p></div><div class="ktb-prow" id="p-return"><p class="ktb-prow-t"><b>2回目以降？</b> 今日変わったこと、休みの日の代わり、釜山・済州の記事（無料公開中）。</p><p class="ktb-prow-l"><a href="/ja/alerts/">今日の変更</a><a href="/ja/near/">休みなら近くの代わり</a><a href="/free/">釜山・済州を無料で</a><a href="/ja/#ktb-pass">109ピンの地図ファイル（KML）</a></p></div></div>
+<div class="ktb-pers-body"><div class="ktb-prow" id="p-first"><p class="ktb-prow-t"><b>初めての韓国？</b> 空港から市内へ、どの交通カードが得か、1日目の順番まで。</p><p class="ktb-prow-l"><a href="/ja/arrival/">空港→市内（料金・AREX・終電）</a><a data-lang="ja" href="/tools/subway-cost-calc/">交通カードの計算</a><a href="/hub/nearby/ja/?course=day1#day1">ソウル1日目 — 7か所・無料</a></p></div><div class="ktb-prow" id="p-solo"><p class="ktb-prow-t"><b>一人旅？</b> 見せられる韓国語39フレーズ、症状別の薬局カード、終電後に着いたときの動き方。</p><p class="ktb-prow-l"><a data-lang="ja" href="/hub/speak/">緊急39フレーズ</a><a data-lang="ja" href="/tools/order-card/">薬局・注文カード</a><a data-lang="ja" href="/tools/night-arrival/">終電後の到着</a></p></div><div class="ktb-prow" id="p-return"><p class="ktb-prow-t"><b>2回目以降？</b> 今日変わったこと、休みの日の代わり、釜山・済州の記事（無料公開中）。</p><p class="ktb-prow-l"><a href="/ja/alerts/">今日の変更</a><a href="/ja/near/">休みなら近くの代わり</a><a href="/free/">釜山・済州を無料で</a><a href="/ja/#ktb-pass">109ピンの地図ファイル（KML）</a></p></div></div>
 <!-- KTB-P2:FEED-START · 4:5 사진 카드 + 저장→동선 -->
 <section class="ktb-feed" data-cols="2" aria-label="お一人様OK・いま営業中">
   <div class="ktb-feed-head">
@@ -477,7 +477,7 @@ footer a{color:var(--brand)}
     <div class="p2-sheet-hd"><h2 id="p2-sheet-h">今夜のルート</h2><button type="button" class="p2-sheet-x" data-p2-close aria-label="Close">✕</button></div>
     <ol class="p2-stops" data-p2-stops></ol>
     <p class="p2-nav-note">Naverマップの検索結果が開きます。実際の経路案内はNaverマップアプリの「ルート」から開始してください。</p>
-    <div class="p2-sheet-acts"><a class="p2-primary" href="/hub/speak/?lang=ja">話し方</a><a href="/tools/order-card/?lang=ja">注文シート</a><button type="button" data-p2-share>共有リンクをコピー</button><a href="/hub/nearby/ja/?saved=1" data-p2-nearby>地図リストで開く</a></div>
+    <div class="p2-sheet-acts"><a class="p2-primary" data-lang="ja" href="/hub/speak/">話し方</a><a data-lang="ja" href="/tools/order-card/">注文シート</a><button type="button" data-p2-share>共有リンクをコピー</button><a href="/hub/nearby/ja/?saved=1" data-p2-nearby>地図リストで開く</a></div>
   </div>
 </div>
 <!-- KTB-P2:FEED-END -->
@@ -494,7 +494,7 @@ footer a{color:var(--brand)}
   <a class="fo-kml-btn" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml" data-ktb-placement="free-kml">109ピンの地図ファイル（.kml）を無料ダウンロード</a>
   <p class="fo-kml-n">Appleマップは.kmlを開けません（GoogleマップかKMLビューアで）。無料でダウンロードできます。再配布はご遠慮ください。</p>
 </div>
-<div class="fo-links"><a href="/hub/nearby/ja/">109か所すべて ↗</a><a href="/hub/speak/">韓国語39フレーズ ↗</a><a href="/tools/?lang=ja">無料ツール一覧 ↗</a></div>
+<div class="fo-links"><a href="/hub/nearby/ja/">109か所すべて ↗</a><a href="/hub/speak/">韓国語39フレーズ ↗</a><a data-lang="ja" href="/tools/">無料ツール一覧 ↗</a></div>
 </section>
 
 
@@ -503,8 +503,8 @@ footer a{color:var(--brand)}
 <div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="無料ツール">
     <a href="/hub/nearby/ja/"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>近くの109地点</b><small>109か所すべて無料</small><span class="fs-go">開く →</span></a>
-    <a href="/hub/around/?lang=ja"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>行き方</b><small>AREX無料・運賃とA→B</small><span class="fs-go">開く →</span></a>
-    <a href="/tools/order-card/?lang=ja"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>見せる韓国語</b><small>39フレーズ・無料・大きな字</small><span class="fs-go">開く →</span></a>
+    <a data-lang="ja" href="/hub/around/"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>行き方</b><small>AREX無料・運賃とA→B</small><span class="fs-go">開く →</span></a>
+    <a data-lang="ja" href="/tools/order-card/"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>見せる韓国語</b><small>39フレーズ・無料・大きな字</small><span class="fs-go">開く →</span></a>
   </nav>
 
 <style id="ktb-day1-row-css">
@@ -624,7 +624,7 @@ footer a{color:var(--brand)}
       </ul>
       <p class="ktb-jn-more">そのあと列車で移動するなら：<a data-ktb-partner="trip" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-arex&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR000116779%26arrivalcitycode%3DKR001057911" target="_blank" rel="noopener sponsored">仁川空港 → ソウル</a> <span class="ktb-tp-sep">· <a data-ktb-partner="trip" href="https://www.jdoqocy.com/click-101945522-15735051?sid=ktb-ktx-bs&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0020%26arrivalcitycode%3DKR0001" target="_blank" rel="noopener sponsored">釜山 → ソウル（KTX）</a></span></p>
       <div class="ktb-jn-btns" id="ktb-trip-money"><a data-ktb-partner="trip" class="ktb-jn-b primary" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-ktx-sb&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">ソウル ↔ 釜山 KTX の切符&nbsp;↗</b><span class="ktb-jn-v">約2時間40分・eチケット · Trip.com</span></a><a data-ktb-partner="trip" class="ktb-jn-b" href="https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-icn-pickup&amp;url=https%3A%2F%2Fwww.trip.com%2Fairport-transfers%2Fairport-icn%2F" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">仁川空港からホテルまで送迎&nbsp;↗</b><span class="ktb-jn-v">定額・フライト追跡つき · Trip.com</span></a></div>
-      <a class="ktb-jn-tool" href="/tools/arrival-checklist/?lang=en"><b>K-ETA は必要？</b><span>パスポートごとに2分で判定 · e-Arrival Card は到着の3日以内に提出</span></a>
+      <a class="ktb-jn-tool" data-lang="en" href="/tools/arrival-checklist/"><b>K-ETA は必要？</b><span>パスポートごとに2分で判定 · e-Arrival Card は到着の3日以内に提出</span></a>
       <a class="ktb-jn-tool" href="/ja/arrival/"><b>到着まで3日？ 入国申告書とホーム画面のページ</b><span>e-Arrival Card・K-ETA・eSIM・空港からの電車・ワンタップでホーム画面・カレンダー通知2件</span></a>
     </li>
 
@@ -654,7 +654,7 @@ footer a{color:var(--brand)}
         <li class="ktb-jn-card wide">
           <p class="ktb-jn-ct">ホテルまでの運賃はいくらか</p>
           <p class="ktb-jn-cs">タッチする前に運賃を確認：直通か各駅停車か、滞在日数ぶんのT-money合計まで。</p>
-          <a class="ktb-jn-tool" href="/tools/subway-cost-calc/?lang=ja"><b>空港 → ホテル：時間と運賃&nbsp;↗</b><span>気候同行カード vs バスを1秒で判定 · 登録なし</span></a>
+          <a class="ktb-jn-tool" data-lang="ja" href="/tools/subway-cost-calc/"><b>空港 → ホテル：時間と運賃&nbsp;↗</b><span>気候同行カード vs バスを1秒で判定 · 登録なし</span></a>
           <div class="ktb-jn-btns one"><a class="ktb-jn-b" href="https://tp.st/UGLqaGLU" target="_blank" rel="noopener sponsored" data-ktb-partner="welcome-pickups"><b class="ktb-jn-l">空港送迎を事前予約（タクシー定価）&nbsp;↗</b><span class="ktb-jn-v">定額前払い・英語ドライバー · Welcome Pickups</span></a></div>
         </li>
       </ul>
@@ -684,7 +684,7 @@ footer a{color:var(--brand)}
           <p class="ktb-jn-ct">韓国語なしで注文と順番待ち</p>
           <p class="ktb-jn-cs">カードを指させて読んでもらう。行列は立って待たず、スマホから受付へ。</p>
           <div class="ktb-jn-btns one">
-            <a class="ktb-jn-b free" href="/tools/order-card/?lang=ja"><b class="ktb-jn-l">カードを見せて読んでもらう&nbsp;↗</b><span class="ktb-jn-v">無料の注文カード · 登録不要</span></a>
+            <a class="ktb-jn-b free" data-lang="ja" href="/tools/order-card/"><b class="ktb-jn-l">カードを見せて読んでもらう&nbsp;↗</b><span class="ktb-jn-v">無料の注文カード · 登録不要</span></a>
             <a class="ktb-jn-b" href="https://www.catchtable.net/" target="_blank" rel="noopener"><b class="ktb-jn-l">スマホから順番待ち&nbsp;↗</b><span class="ktb-jn-v">英語の国際版 · CatchTable</span></a>
           </div>
         </li>
@@ -733,8 +733,8 @@ footer a{color:var(--brand)}
   <ul class="ktb-dd-grid">
     <li><a href="/ja/incheon-midnight-transport-2026/"><span class="ktb-dd-niche">交通</span><span class="ktb-dd-name">仁川空港 深夜到着</span><span class="ktb-dd-desc">最終列車22:48・深夜バス・ぼったくり回避の動き方。</span><span class="ktb-dd-tag">無料ガイド&nbsp;↗</span></a></li>
     <li><a href="/ja/tax-refund-korea-2026/"><span class="ktb-dd-niche">免税</span><span class="ktb-dd-name">韓国 免税・還付</span><span class="ktb-dd-desc">レジで終わる免税と、出国後に回る還付。</span><span class="ktb-dd-tag">無料ガイド&nbsp;↗</span></a></li>
-    <li><a href="/tools/arrival-checklist/?lang=en"><span class="ktb-dd-niche">入国</span><span class="ktb-dd-name">K-ETA 到着チェック（英語）</span><span class="ktb-dd-desc">パスポートで2分判定。e-Arrival Card は到着3日前から。</span><span class="ktb-dd-tag">無料ツール&nbsp;↗</span></a></li>
-    <li><a href="/tools/seoul-transit-map/?lang=ja"><span class="ktb-dd-niche">交通</span><span class="ktb-dd-name">ソウルの交通マップ（英語）</span><span class="ktb-dd-desc">AREX・2/3/4/5/6号線・空港バスを1枚に。</span><span class="ktb-dd-tag">無料マップ&nbsp;↗</span></a></li>
+    <li><a data-lang="en" href="/tools/arrival-checklist/"><span class="ktb-dd-niche">入国</span><span class="ktb-dd-name">K-ETA 到着チェック（英語）</span><span class="ktb-dd-desc">パスポートで2分判定。e-Arrival Card は到着3日前から。</span><span class="ktb-dd-tag">無料ツール&nbsp;↗</span></a></li>
+    <li><a data-lang="ja" href="/tools/seoul-transit-map/"><span class="ktb-dd-niche">交通</span><span class="ktb-dd-name">ソウルの交通マップ（英語）</span><span class="ktb-dd-desc">AREX・2/3/4/5/6号線・空港バスを1枚に。</span><span class="ktb-dd-tag">無料マップ&nbsp;↗</span></a></li>
     <li><a href="/ja/"><span class="ktb-dd-niche">一覧</span><span class="ktb-dd-name">2026 韓国旅行・ソウル旅行ガイド</span><span class="ktb-dd-desc">交通・決済・免税をこのページ1枚で。</span><span class="ktb-dd-tag">1ページ&nbsp;↗</span></a></li>
   </ul>
 </section>
@@ -1077,7 +1077,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
       <div class="m">入国チェック・交通費計算・109か所・韓国語39フレーズまで、ぜんぶ無料。登録もインストールも不要です。</div>
       <div class="p">無料 · このサイトで開けます</div>
     </a>
-    <a class="deal" href="https://koreatravelbible.com/korea-japan/?lang=ja" rel="noopener">
+    <a class="deal" data-lang="ja" href="https://koreatravelbible.com/korea-japan/" rel="noopener">
       <div class="t">韓国＋日本をひとつの旅で · 2026/27 新版</div>
       <div class="m">LCC運賃、釜山〜博多の夜行フェリー（諸費用込み）、T-money と Welcome Suica、真逆になった2つの還付制度。1ページで読めます。</div>
       <div class="p">無料 · 2026-11-28確認</div>
@@ -1269,11 +1269,12 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <footer class="ktb-legal">
   <nav aria-label="サイト情報"><a href="/privacy.html">プライバシーポリシー</a> · <a href="/terms.html">利用規約</a> · <a href="/about.html">このサイトについて</a> · <a href="/contact.html">お問い合わせ</a></nav>
   <p><b>広告スクリプトなし：</b>当サイトは広告ネットワークのスクリプトも広告 Cookie も読み込みません。無料で使えるのは、表示箇所に「sponsored」と記した提携リンクによるものです。詳しくは<a href="/privacy.html">プライバシーポリシー</a>。</p>
-  <p class="ktb-sitenav"><a href="/hub/booking/?lang=ja">予約（航空券・宿・交通）</a> · <a href="/hub/nearby/ja/">109か所のリスト</a> · <a href="/tools/?lang=ja">無料ツール一覧</a></p>
+  <p class="ktb-sitenav"><a href="/hub/booking/ja/">予約（航空券・宿・交通）</a> · <a href="/hub/nearby/ja/">109か所のリスト</a> · <a data-lang="ja" href="/tools/">無料ツール一覧</a></p>
 </footer>
 <script src="/assets/ktb-chat.js?v=20261215a" defer></script>
 <script src="/assets/ktb-home-phases.js?v=20261215a" defer></script>
 <script src="/assets/ktb-home-feed.js?v=20261215a" defer></script>
 <script src="/assets/ktb-home-p2.js?v=20261215b" defer></script>
+<script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
 </body>
 </html>

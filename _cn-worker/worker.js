@@ -153,6 +153,9 @@ function rewriteRef(value, originPath, isRootPage) {
  *
  *   origin /cn/...            -> Chinese page  -> canonical = this host, lang zh-CN,
  *                                                 hreflang zh-Hans = this host
+ *   origin /hub/nearby/cn/,
+ *   origin /hub/booking/cn/   -> the Chinese editions of the shared hub screens, which
+ *                               have one address per language -> same rule as /cn/
  *   origin /hub/nearby/...    -> shared app page (EN/JA/TW/ES) -> its own canonical
  *                               (the main site) is left untouched, and its zh-Hans
  *                               alternate already points at cn.../hub/nearby/cn/
@@ -167,7 +170,7 @@ class HeadRewriter {
   constructor(originPath, isRootPage) {
     this.originPath = originPath;
     this.isRootPage = isRootPage;
-    this.isCn = /^\/cn(\/|$)/.test(originPath) || /^\/hub\/nearby\/cn(\/|$)/.test(originPath);
+    this.isCn = /^\/cn(\/|$)/.test(originPath) || /^\/hub\/(?:nearby|booking)\/cn(\/|$)/.test(originPath);
     this.canon = canonFor(originPath);
   }
   element(el) {
@@ -367,6 +370,13 @@ const CN_PAGES = [
      a Korean phone number; the interactive five-language checker is
      /tools/booking-app-check/ on the main domain. */
   { path: '/booking-app-check/', lastmod: '2026-12-09', priority: '0.9' },
+  /* 2026-12-15: the booking hub's Simplified Chinese edition (Red Team P0-2). It is
+     a static page of its own — /hub/booking/cn/ on the origin, written by
+     scripts/build_booking.py — and this host is its canonical home, like
+     /hub/nearby/cn/. The four other language editions (/hub/booking/ja/·tw/·es/ and
+     the English /hub/booking/) are listed in the main sitemap; this entry names all
+     five as alternates so a Chinese search engine sees the cluster. */
+  { path: '/hub/booking/cn/', lastmod: '2026-12-15', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
 
 const LANG_PATH = {
@@ -377,6 +387,13 @@ const LANG_PATH = {
     'zh-Hant': '/hub/nearby/tw/',
     'zh-Hans': '/hub/nearby/cn/',
     es: '/hub/nearby/es/',
+  },
+  '/hub/booking/cn/': {
+    en: '/hub/booking/',
+    ja: '/hub/booking/ja/',
+    'zh-Hant': '/hub/booking/tw/',
+    'zh-Hans': '/hub/booking/cn/',
+    es: '/hub/booking/es/',
   },
   '/arrival/': {
     en: '/en/arrival/',

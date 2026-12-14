@@ -407,7 +407,7 @@ footer a{color:var(--brand)}
     <span class="p2-solo-t"><b>一人也能吃・無低消</b><span>吧台座位・一個人也能點</span></span>
     <button type="button" class="p2-sw" role="switch" aria-checked="false" aria-label="一人也能吃・無低消" data-p2-solo></button>
   </div>
-  <nav class="p2-tiles" aria-label="現在營業 · 怎麼去 · 怎麼說"><a href="#ktb-feed" data-p2-open-tile><span class="p2-ti" aria-hidden="true">🕒</span><b>現在營業</b><span data-p2-opentile>109 處中 – 處</span></a><a href="/tools/seoul-transit-map/?lang=tw"><span class="p2-ti" aria-hidden="true">🚇</span><b>怎麼去</b><span>路線圖</span></a><a href="/hub/speak/?lang=tw"><span class="p2-ti" aria-hidden="true">💬</span><b>怎麼說</b><span>39 句</span></a></nav>
+  <nav class="p2-tiles" aria-label="現在營業 · 怎麼去 · 怎麼說"><a href="#ktb-feed" data-p2-open-tile><span class="p2-ti" aria-hidden="true">🕒</span><b>現在營業</b><span data-p2-opentile>109 處中 – 處</span></a><a data-lang="tw" href="/tools/seoul-transit-map/"><span class="p2-ti" aria-hidden="true">🚇</span><b>怎麼去</b><span>路線圖</span></a><a data-lang="tw" href="/hub/speak/"><span class="p2-ti" aria-hidden="true">💬</span><b>怎麼說</b><span>39 句</span></a></nav>
   <form class="kh-search" action="/hub/nearby/tw/" method="get" role="search">
     <span class="kh-s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4 4"/></svg></span>
     <input type="search" name="q" id="ktbQ" placeholder="今天想去哪裡？" aria-label="今天想去哪裡？" autocomplete="off">
@@ -449,7 +449,7 @@ footer a{color:var(--brand)}
 }
 @media (max-width:340px){.ktb-pers a{font-size:11.5px;padding:7px 3px}}
 </style>
-<div class="ktb-pers-body"><div class="ktb-prow" id="p-first"><p class="ktb-prow-t"><b>第一次來韓國？</b> 機場到市區、哪種交通卡划算、第一天照順序走完。</p><p class="ktb-prow-l"><a href="/tw/arrival/">機場→市區（票價・AREX・末班車）</a><a href="/tools/subway-cost-calc/?lang=tw">交通卡試算</a><a href="/hub/nearby/tw/?course=day1#day1">首爾第一天 — 7 處免費</a></p></div><div class="ktb-prow" id="p-solo"><p class="ktb-prow-t"><b>一個人旅行？</b> 能給對方看的韓文 39 句、依症狀的藥局卡、末班車後抵達怎麼辦。</p><p class="ktb-prow-l"><a href="/hub/speak/?lang=tw">緊急 39 句</a><a href="/tools/order-card/?lang=tw">藥局・點餐卡</a><a href="/tools/night-arrival/?lang=tw">末班車後抵達</a></p></div><div class="ktb-prow" id="p-return"><p class="ktb-prow-t"><b>再訪？</b> 今天有什麼變動、休館當天去哪裡、釜山與濟州的完整條目（免費公開）。</p><p class="ktb-prow-l"><a href="/tw/alerts/">今天的變動</a><a href="/tw/near/">休館就換附近</a><a href="/free/">釜山・濟州免費看</a><a href="/tw/#ktb-pass">109 釘點地圖檔（KML）</a></p></div></div>
+<div class="ktb-pers-body"><div class="ktb-prow" id="p-first"><p class="ktb-prow-t"><b>第一次來韓國？</b> 機場到市區、哪種交通卡划算、第一天照順序走完。</p><p class="ktb-prow-l"><a href="/tw/arrival/">機場→市區（票價・AREX・末班車）</a><a data-lang="tw" href="/tools/subway-cost-calc/">交通卡試算</a><a href="/hub/nearby/tw/?course=day1#day1">首爾第一天 — 7 處免費</a></p></div><div class="ktb-prow" id="p-solo"><p class="ktb-prow-t"><b>一個人旅行？</b> 能給對方看的韓文 39 句、依症狀的藥局卡、末班車後抵達怎麼辦。</p><p class="ktb-prow-l"><a data-lang="tw" href="/hub/speak/">緊急 39 句</a><a data-lang="tw" href="/tools/order-card/">藥局・點餐卡</a><a data-lang="tw" href="/tools/night-arrival/">末班車後抵達</a></p></div><div class="ktb-prow" id="p-return"><p class="ktb-prow-t"><b>再訪？</b> 今天有什麼變動、休館當天去哪裡、釜山與濟州的完整條目（免費公開）。</p><p class="ktb-prow-l"><a href="/tw/alerts/">今天的變動</a><a href="/tw/near/">休館就換附近</a><a href="/free/">釜山・濟州免費看</a><a href="/tw/#ktb-pass">109 釘點地圖檔（KML）</a></p></div></div>
 <!-- KTB-P2:FEED-START · 4:5 사진 카드 + 저장→동선 -->
 <section class="ktb-feed" data-cols="2" aria-label="一人也能吃・現在營業">
   <div class="ktb-feed-head">
@@ -469,7 +469,7 @@ footer a{color:var(--brand)}
     <div class="p2-sheet-hd"><h2 id="p2-sheet-h">今晚路線</h2><button type="button" class="p2-sheet-x" data-p2-close aria-label="Close">✕</button></div>
     <ol class="p2-stops" data-p2-stops></ol>
     <p class="p2-nav-note">開啟 Naver 地圖的搜尋結果；實際導航請在 Naver 地圖 App 按「路線」開始。</p>
-    <div class="p2-sheet-acts"><a class="p2-primary" href="/hub/speak/?lang=tw">怎麼說</a><a href="/tools/order-card/?lang=tw">點餐卡</a><button type="button" data-p2-share>複製分享連結</button><a href="/hub/nearby/tw/?saved=1" data-p2-nearby>在地點列表開啟</a></div>
+    <div class="p2-sheet-acts"><a class="p2-primary" data-lang="tw" href="/hub/speak/">怎麼說</a><a data-lang="tw" href="/tools/order-card/">點餐卡</a><button type="button" data-p2-share>複製分享連結</button><a href="/hub/nearby/tw/?saved=1" data-p2-nearby>在地點列表開啟</a></div>
   </div>
 </div>
 <!-- KTB-P2:FEED-END -->
@@ -486,7 +486,7 @@ footer a{color:var(--brand)}
   <a class="fo-kml-btn" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml" data-ktb-placement="free-kml">免費下載 109 釘點地圖檔（.kml）</a>
   <p class="fo-kml-n">Apple 地圖不能開 .kml（請用 Google 地圖或 KML 檢視器）。免費下載，請不要當成自己的內容轉貼。</p>
 </div>
-<div class="fo-links"><a href="/hub/nearby/tw/">109 處全部 ↗</a><a href="/hub/speak/">39 句韓語 ↗</a><a href="/tools/?lang=tw">全部免費工具 ↗</a></div>
+<div class="fo-links"><a href="/hub/nearby/tw/">109 處全部 ↗</a><a href="/hub/speak/">39 句韓語 ↗</a><a data-lang="tw" href="/tools/">全部免費工具 ↗</a></div>
 </section>
 
 
@@ -495,8 +495,8 @@ footer a{color:var(--brand)}
 <div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="免費工具">
     <a href="/hub/nearby/tw/"><span class="fs-ic" aria-hidden="true">📍</span><b><span class="ktb-tn">1.</span>附近 109 處</b><small>109 處全部免費</small><span class="fs-go">打開 →</span></a>
-    <a href="/hub/around/?lang=tw"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>怎麼去</b><small>AREX 免費・票價與 A→B</small><span class="fs-go">打開 →</span></a>
-    <a href="/tools/order-card/?lang=tw"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>給他看</b><small>39 句・免費・大字</small><span class="fs-go">打開 →</span></a>
+    <a data-lang="tw" href="/hub/around/"><span class="fs-ic" aria-hidden="true">🚇</span><b><span class="ktb-tn">2.</span>怎麼去</b><small>AREX 免費・票價與 A→B</small><span class="fs-go">打開 →</span></a>
+    <a data-lang="tw" href="/tools/order-card/"><span class="fs-ic" aria-hidden="true">🗣️</span><b><span class="ktb-tn">3.</span>給他看</b><small>39 句・免費・大字</small><span class="fs-go">打開 →</span></a>
   </nav>
 
 <style id="ktb-day1-row-css">
@@ -616,7 +616,7 @@ footer a{color:var(--brand)}
       </ul>
       <p class="ktb-jn-more">之後要搭火車：<a data-ktb-partner="trip" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-arex&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR000116779%26arrivalcitycode%3DKR001057911" target="_blank" rel="noopener sponsored">仁川機場 → 首爾</a> <span class="ktb-tp-sep">· <a data-ktb-partner="trip" href="https://www.jdoqocy.com/click-101945522-15735051?sid=ktb-ktx-bs&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0020%26arrivalcitycode%3DKR0001" target="_blank" rel="noopener sponsored">釜山 → 首爾（KTX）</a></span></p>
       <div class="ktb-jn-btns" id="ktb-trip-money"><a data-ktb-partner="trip" class="ktb-jn-b primary" href="https://www.tkqlhce.com/click-101945522-15735051?sid=ktb-tw-ktx-sb&amp;url=https%3A%2F%2Ftw.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">首爾 ↔ 釜山 KTX 車票&nbsp;↗</b><span class="ktb-jn-v">約 2 小時 40 分・電子車票 · Trip.com</span></a><a data-ktb-partner="trip" class="ktb-jn-b" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-tw-icn-pickup&amp;url=https%3A%2F%2Ftw.trip.com%2Fairport-transfers%2Fairport-icn%2F" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">仁川機場接送，直達飯店&nbsp;↗</b><span class="ktb-jn-v">固定價格・追蹤航班 · Trip.com</span></a></div>
-      <a class="ktb-jn-tool" href="/tools/arrival-checklist/?lang=en"><b>我需要 K-ETA 嗎？</b><span>依護照 2 分鐘給答案 · 電子入境卡最早在落地前 3 天填寫</span></a>
+      <a class="ktb-jn-tool" data-lang="en" href="/tools/arrival-checklist/"><b>我需要 K-ETA 嗎？</b><span>依護照 2 分鐘給答案 · 電子入境卡最早在落地前 3 天填寫</span></a>
       <a class="ktb-jn-tool" href="/tw/arrival/"><b>還有 3 天落地？入境卡與主畫面清單</b><span>電子入境卡・K-ETA・eSIM・機場到市區・一鍵加到主畫面・日曆提醒 2 個</span></a>
     </li>
 
@@ -646,7 +646,7 @@ footer a{color:var(--brand)}
         <li class="ktb-jn-card wide">
           <p class="ktb-jn-ct">到飯店到底多少錢</p>
           <p class="ktb-jn-cs">刷卡前先算：直達或普通車到你的站，加上這幾天 T-money 的總額。</p>
-          <a class="ktb-jn-tool" href="/tools/subway-cost-calc/?lang=tw"><b>機場 → 你的飯店：時間與票價&nbsp;↗</b><span>氣候卡 vs 巴士 1 秒判定 · 免註冊</span></a>
+          <a class="ktb-jn-tool" data-lang="tw" href="/tools/subway-cost-calc/"><b>機場 → 你的飯店：時間與票價&nbsp;↗</b><span>氣候卡 vs 巴士 1 秒判定 · 免註冊</span></a>
           <div class="ktb-jn-btns one"><a class="ktb-jn-b" href="https://tp.st/UGLqaGLU" target="_blank" rel="noopener sponsored" data-ktb-partner="welcome-pickups"><b class="ktb-jn-l">機場接送事前預約（計程車跳表價）&nbsp;↗</b><span class="ktb-jn-v">固定價預付・英語司機 · Welcome Pickups</span></a></div>
         </li>
       </ul>
@@ -676,7 +676,7 @@ footer a{color:var(--brand)}
           <p class="ktb-jn-ct">不會韓語也能點餐、排隊</p>
           <p class="ktb-jn-cs">把卡片指給店員看；隊伍不用站，用手機排。</p>
           <div class="ktb-jn-btns one">
-            <a class="ktb-jn-b free" href="/tools/order-card/?lang=tw"><b class="ktb-jn-l">出示卡片，讓對方讀&nbsp;↗</b><span class="ktb-jn-v">免費韓語點餐卡 · 免註冊</span></a>
+            <a class="ktb-jn-b free" data-lang="tw" href="/tools/order-card/"><b class="ktb-jn-l">出示卡片，讓對方讀&nbsp;↗</b><span class="ktb-jn-v">免費韓語點餐卡 · 免註冊</span></a>
             <a class="ktb-jn-b" href="https://www.catchtable.net/" target="_blank" rel="noopener"><b class="ktb-jn-l">用手機排隊候位&nbsp;↗</b><span class="ktb-jn-v">英文國際版 · CatchTable</span></a>
           </div>
         </li>
@@ -727,7 +727,7 @@ footer a{color:var(--brand)}
     <li><a href="/tw/korea-mobile-payment-2026/"><span class="ktb-dd-niche">付款</span><span class="ktb-dd-name">韓國行動支付</span><span class="ktb-dd-desc">TWQR、台灣 LINE Pay、Alipay+ 哪裡能用。</span><span class="ktb-dd-tag">免費攻略&nbsp;↗</span></a></li>
     <li><a href="/tw/twqr-linepay-korea-2026/"><span class="ktb-dd-niche">掃碼</span><span class="ktb-dd-name">掃碼付款刷不過</span><span class="ktb-dd-desc">TWQR・全支付・LINE Pay 怎麼付、刷不過怎麼辦。</span><span class="ktb-dd-tag">免費攻略&nbsp;↗</span></a></li>
     <li><a href="/tw/tax-refund-emart-oliveyoung-2026/"><span class="ktb-dd-niche">退稅</span><span class="ktb-dd-name">即時退稅</span><span class="ktb-dd-desc">Olive Young・E-mart・Lotte Mart 櫃台怎麼退。</span><span class="ktb-dd-tag">免費攻略&nbsp;↗</span></a></li>
-    <li><a href="/tools/arrival-checklist/?lang=en"><span class="ktb-dd-niche">入境</span><span class="ktb-dd-name">K-ETA 入境檢查（英文）</span><span class="ktb-dd-desc">護照 2 分鐘判定，e-Arrival Card 落地前 3 天填。</span><span class="ktb-dd-tag">免費工具&nbsp;↗</span></a></li>
+    <li><a data-lang="en" href="/tools/arrival-checklist/"><span class="ktb-dd-niche">入境</span><span class="ktb-dd-name">K-ETA 入境檢查（英文）</span><span class="ktb-dd-desc">護照 2 分鐘判定，e-Arrival Card 落地前 3 天填。</span><span class="ktb-dd-tag">免費工具&nbsp;↗</span></a></li>
   </ul>
 </section>
 <!-- KTB-DEEPDIVE:END -->      </div>
@@ -1071,7 +1071,7 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
       <div class="m">首爾、釜山、濟州 109 處，每一處都有營業時間、價格與地圖連結。免註冊、免付費。</div>
       <div class="p">免費 · 不用 Email、不用註冊</div>
     </a>
-    <a class="deal" href="/korea-japan/?lang=tw" rel="noopener">
+    <a class="deal" data-lang="tw" href="/korea-japan/" rel="noopener">
       <div class="t">韓國＋日本一趟走完 · 2026/27 新版</div>
       <div class="m">想從韓國加一段日本？飛機與釜山–博多夜船（含全部稅費）逐項比價、T-money 對 Welcome Suica、AREX 對 Skyliner，還有兩套方向相反的退稅制度。一頁看完，英／西／繁中三語。</div>
       <div class="p">免費 · 2026-11-28 核對</div>
@@ -1170,7 +1170,7 @@ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.write
   <p><b>隱私：</b>本頁來自其他網域的腳本有兩個：Google Analytics 4（googletagmanager.com 的 gtag.js，以彙總方式統計瀏覽次數，並可能設置 Cookie：_ga、_ga_*）、以及聯盟連結用的 Travelpayouts 腳本（tp-em.com；自動換連結、橫幅、推薦與預覽全部關閉，頁面上的連結不會被改動）；另有一段 Trip.com 的房價查詢框。不收集姓名、不需帳號，兩者都不指名或識別任何個人。詳見<a href="/privacy.html">隱私權政策</a>。</p>
   <p><b>部落格：</b>本頁的主題每週寫成文章，數字都標了複核日期：<a href="https://seoultravelinsider-tw.blogspot.com/" target="_blank" rel="noopener">seoultravelinsider-tw.blogspot.com ↗</a></p>
   <p>分區清單：<a href="/tw/near/">已查證景點清單（49份・109處）</a> · <a href="/hub/nearby/tw/">附近 109 處</a></p>
-  <p>其他語言：<a href="/en/">English</a> · <a href="/es/">Español</a> · <a href="/ja/">日本語</a> · <a href="/cn/">簡體中文</a> · <a href="/?lang=tw">Korea Travel Bible Hub 繁體中文版（免費工具）</a> · <a href="/llms.txt">llms.txt</a></p>
+  <p>其他語言：<a href="/en/">English</a> · <a href="/es/">Español</a> · <a href="/ja/">日本語</a> · <a href="/cn/">簡體中文</a> · <a href="/tw/">Korea Travel Bible Hub 繁體中文版（免費工具）</a> · <a href="/llms.txt">llms.txt</a></p>
   <!-- copyright-notice -->
   <p>© 2026 Korea Travel Bible 版權所有。未經授權不得轉載、鏡像或轉售；引用請註明出處並附本頁連結。</p>
 </footer>
@@ -1267,11 +1267,12 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <footer class="ktb-legal">
   <nav aria-label="網站資訊"><a href="/privacy.html">隱私權政策</a> · <a href="/terms.html">服務條款</a> · <a href="/about.html">關於本站</a> · <a href="/contact.html">聯絡我們</a></nav>
   <p><b>沒有廣告腳本：</b>本站不載入任何廣告聯播網腳本，也不寫廣告 Cookie。本站免費，靠的是標示為贊助的聯盟連結。詳見<a href="/privacy.html">隱私權政策</a>。</p>
-  <p class="ktb-sitenav"><a href="/hub/booking/?lang=tw">預訂（機票・住宿・交通）</a> · <a href="/hub/nearby/tw/">109 處地點</a> · <a href="/tools/?lang=tw">全部免費工具</a></p>
+  <p class="ktb-sitenav"><a href="/hub/booking/tw/">預訂（機票・住宿・交通）</a> · <a href="/hub/nearby/tw/">109 處地點</a> · <a data-lang="tw" href="/tools/">全部免費工具</a></p>
 </footer>
 <script src="/assets/ktb-chat.js?v=20261215a" defer></script>
 <script src="/assets/ktb-home-phases.js?v=20261215a" defer></script>
 <script src="/assets/ktb-home-feed.js?v=20261215a" defer></script>
 <script src="/assets/ktb-home-p2.js?v=20261215b" defer></script>
+<script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
 </body>
 </html>

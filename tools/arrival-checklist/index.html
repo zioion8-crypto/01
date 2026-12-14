@@ -675,7 +675,7 @@ function shareAnswer(){
 }
 
 var lang="en";
-try{var q=(location.search.match(/[?&]lang=(en|es)\b/)||[])[1];
+try{var q=(location.search.match(/[?&]lang=(en|es)\b/)||[])[1]||(function(){try{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|es)$/.test(s)?s:'';}catch(e){return '';}})();
 if(q)lang=q;else if((navigator.language||"").toLowerCase().indexOf("es")===0)lang="es";}catch(e){}
 
 function t(k){return (T[lang]&&T[lang][k])||T.en[k]||"";}
@@ -981,5 +981,11 @@ paintVerdict();
 <script src="/assets/ktb-static-i18n.js?v=20261215f" defer></script>
 <script src="/assets/ktb-chat.js?v=20261215a" defer></script>
 <script src="/assets/ktb-tool-pass-cta.js?v=20261215a" defer></script>
+<!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
+     any more (robots.txt disallows the query). The language the reader last read is
+     remembered in this browser by assets/ktb-lang-link.js, and the tool reads it
+     between ?lang= and navigator.language — so a reader who came from /ja/ still
+     lands on Japanese, and a first visit still follows the browser. -->
+<script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
 </body>
 </html>

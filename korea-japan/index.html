@@ -465,7 +465,7 @@ a{color:var(--jp)}
 <a class="free" href="/hub/nearby/">免费：全部 109 处，含营业时间与价格</a> · <a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">109 钉点地图文件（.kml）</a>
   </div>
 <p class="small">韩国这一边全部免费：109 处在浏览器打开，含营业时间、价格和两个地图链接；109 钉点地图文件（.kml）一点就下载。</p>
-  <p class="small">到了当地要现场用？<a href="/?lang=cn">Korea Travel Bible Hub 简体中文版</a>：附近 109 处核对地点、机场到市区路线、大字韩语出示——免费，不用注册。</p>
+  <p class="small">到了当地要现场用？<a href="/cn/">Korea Travel Bible Hub 简体中文版</a>：附近 109 处核对地点、机场到市区路线、大字韩语出示——免费，不用注册。</p>
 
   <div class="warn"><b>出发前先看清这三件。</b>
     <b>支付</b>——便利店现金、支付宝、微信都能用；<b>地铁 1–8 号线售票机支付宝不可用</b>，微信可以；<b>出租车不收微信</b>，<a href="/cn/alipay-wechat-korea-2026/">卡住时怎么救 →</a><br>
@@ -597,7 +597,12 @@ a{color:var(--jp)}
   if (q !== 'en' && q !== 'es' && q !== 'tw' && q !== 'ja' && q !== 'cn') q = null;
   var nav = (navigator.language || 'en').toLowerCase();
   var zhHans = nav.indexOf('zh') === 0 && /(cn|sg|hans|my)/.test(nav);
-  var init = q ? q : (zhHans ? 'cn' : nav.indexOf('zh') === 0 ? 'tw' : nav.indexOf('ja') === 0 ? 'ja' : nav.indexOf('es') === 0 ? 'es' : 'en');
+  /* 2026-12-15 (P0-1): no link to this page carries ?lang= any more (robots.txt
+     disallows it). A language the reader chose here or read on another screen is
+     remembered in this browser by assets/ktb-lang-link.js and wins over the
+     browser's own language — English stays the default when nothing was chosen. */
+  var stored = (window.KTB_LANG && KTB_LANG.get(['es', 'ja', 'tw', 'cn'])) || null;
+  var init = q ? q : (stored ? stored : (zhHans ? 'cn' : nav.indexOf('zh') === 0 ? 'tw' : nav.indexOf('ja') === 0 ? 'ja' : nav.indexOf('es') === 0 ? 'es' : 'en'));
   apply(init);
 })();
 </script>

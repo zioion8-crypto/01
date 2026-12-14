@@ -24,7 +24,7 @@
 - Every line is one URL: `[title](url)` — what the page answers, then `(updated
   YYYY-MM-DD)`, the date the site's sitemap gives as its last change (<lastmod>). That is
   a change date, not a verification date: the day the facts were checked is stated inside
-  each page and in the "Last verified" line above. 320 URLs in total.
+  each page and in the "Last verified" line above. 324 URLs in total.
 - Language: the English page is listed for the main domain; the same path under
   /ja/, /tw/ or /es/ is the same facts in Japanese, Traditional Chinese or Spanish,
   and the same path on https://cn.koreatravelbible.com/ is the Simplified Chinese
@@ -93,11 +93,15 @@ carries unless its own line says otherwise.
 - [Seoul transit map 2026: Airport Railroad, Lines 2–6](https://koreatravelbible.com/tools/seoul-transit-map/) — A phone map of the Seoul lines visitors use — AREX from Incheon, the Line 2 loop, 3·4 for palaces and Myeongdong, 5·6 — plus the airport and night buses. (updated 2026-12-13)
 - [Seoul subway & bus fare calculator 2026 (Climate Card?)](https://koreatravelbible.com/tools/subway-cost-calc/) — Seoul fares 2026: airport bus ₩17,000–18,000, AREX ₩13,000, subway ₩1,550. Pick your days, rides and airport trip — the cheaper total in a second. Free. (updated 2026-12-13)
 
-## Korea Travel Bible Hub — nearby, around, speak (9)
+## Korea Travel Bible Hub — nearby, around, speak (13)
 
 - [Korea Travel Bible: 109 places in Korea, all free](https://koreatravelbible.com/) — Korea travel guide 2026, free: all 109 places in Seoul, Busan and Jeju open in full — hours, prices, map links — plus fares and 39 Korean lines. No sign-up. (updated 2026-12-15)
 - [Get around Korea: AREX fares, limousine & night bus](https://koreatravelbible.com/hub/around/) — Incheon Airport to Seoul: both AREX route cards (Express ₩13,000, all-stop ₩4,750) and the limousine rows are free, and any two places open a route. (updated 2026-12-14)
-- [Book Korea 2026: flights, hotels, AREX, eSIM — partner prices](https://koreatravelbible.com/hub/booking/) — The five booking steps of a Korea trip in one place: flights and Seoul hotels, the AREX Express, an Incheon pickup, an eSIM and the KTX — with the partner's price and the date it was read. (updated 2026-12-15)
+- [Book Korea 2026: flights, hotels, AREX, eSIM — partner rates](https://koreatravelbible.com/hub/booking/) — Five booking steps for a Korea trip in one page: flights, Seoul hotels, AREX, an Incheon pickup, an eSIM and the KTX — price and read date on each card. (updated 2026-12-15)
+- [韩国 2026 预订：机票・酒店・AREX・eSIM 合作价格](https://koreatravelbible.com/hub/booking/cn/) — 韩国旅行的五个预订步骤集中在一页：机票与首尔住宿、AREX 直达车、仁川接送、eSIM、KTX，附合作方价格与核对日期。
+- [Reservar Corea 2026: vuelos, hoteles, AREX y eSIM](https://koreatravelbible.com/hub/booking/es/) — Los cinco pasos de reserva de un viaje a Corea en una página: vuelos y hoteles en Seúl, AREX, recogida en Incheon, eSIM y KTX, con el precio del socio. (updated 2026-12-15)
+- [韓国 2026 予約：航空券・ホテル・AREX・eSIM の提携価格](https://koreatravelbible.com/hub/booking/ja/) — 韓国旅行の予約5ステップを1か所に：航空券とソウルのホテル、AREX エクスプレス、仁川の送迎、eSIM、KTX。提携先の価格と確認日つき。 (updated 2026-12-15)
+- [韓國 2026 預訂：機票・飯店・AREX・eSIM 合作價格](https://koreatravelbible.com/hub/booking/tw/) — 韓國旅行的五個預訂步驟集中在一頁：機票與首爾住宿、AREX 直達車、仁川接送、eSIM、KTX，附合作方價格與核對日期。 (updated 2026-12-15)
 - [Find nearby: all 109 checked places, free (Seoul·Busan·Jeju)](https://koreatravelbible.com/hub/nearby/) — All 109 places in Seoul, Busan and Jeju, checked 2026-12-15 — every one open free with hours, prices and both map links. Filter by area or distance. No account. (updated 2026-12-15)
 - [首尔・釜山・济州109处｜全部免费](https://koreatravelbible.com/hub/nearby/cn/) — 中国游客常看的中文游记和韩国人真正会去的地方，四季常青＋冬季限定。首尔 66、釜山 20、济州 23 共 109 处，营业时间・价格・排队・怎么付钱全部免费公开。可按类型・城市・区域筛选，用当前位置排直线距离。
 - [109 lugares en Seúl, Busan y Jeju — todos gratis](https://koreatravelbible.com/hub/nearby/es/) — 109 lugares de Seúl, Busan y Jeju comprobados el 2026-12-15: todos abiertos y gratis, con horarios, precios y dos enlaces de mapa. Filtro por zona. Sin cuenta. (updated 2026-12-15)

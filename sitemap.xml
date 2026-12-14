@@ -239,12 +239,59 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/day-route/"/>
   </url>
 
+  <!-- /hub/booking/ — five static addresses since 2026-12-15 (Red Team P0-2). The
+       Chinese one is the canonical home of the Chinese edition, so its zh-Hans URL
+       is the cn. host; the apex /hub/booking/cn/ answers 200 and names that host as
+       canonical. -->
   <url>
     <loc>https://koreatravelbible.com/hub/booking/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/booking/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/booking/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/hub/booking/tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/hub/booking/cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/hub/booking/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/hub/booking/"/>
+  </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/hub/booking/ja/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/booking/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/booking/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/hub/booking/tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/hub/booking/cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/hub/booking/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/hub/booking/"/>
+  </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/hub/booking/tw/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/booking/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/booking/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/hub/booking/tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/hub/booking/cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/hub/booking/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/hub/booking/"/>
+  </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/hub/booking/es/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/booking/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/booking/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/hub/booking/tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/hub/booking/cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/hub/booking/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/hub/booking/"/>
   </url>
 

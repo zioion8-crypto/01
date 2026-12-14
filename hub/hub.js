@@ -141,11 +141,16 @@
 
     /* ---------- language inheritance ----------
        2026-11-30 — a tool opened from /ja/ must open in Japanese, not in whatever
-       language this browser picked on another screen. Every in-site tool link
-       (/hub/, /tools/, /cheat-sheet/) carries the language of the screen it sits
-       on, so ?lang= is always present and always beats the stored choice. */
+       language this browser picked on another screen.
+       2026-12-15 (P0-1) — the language rides on the anchor, not in the address.
+       robots.txt disallows /*?lang=, so every link this screen wrote with ?lang= was
+       a link to a URL the site itself asked crawlers not to fetch. The clean address
+       is written instead, with data-lang="ja" as the label; assets/ktb-lang-link.js
+       (and the tab bar) stores that label when the link is tapped, and the tool reads
+       it between ?lang= and navigator.language. */
     linkLang: function () {
       var l = this._lang;
+      var code = l === 'zh' ? 'tw' : l;
       var links = document.querySelectorAll('a[href]');
       for (var i = 0; i < links.length; i++) {
         var a = links[i];
@@ -158,23 +163,24 @@
         var u;
         try { u = new URL(href, location.href); } catch (e) { continue; }
         if (u.origin !== location.origin) continue;
-        if (!/^\/(hub|tools|cheat-sheet)\//.test(u.pathname)) continue;
+        if (!/^\/(hub|tools|cheat-sheet|free)\//.test(u.pathname)) continue;
         if (u.pathname === '/hub/') continue;
-        /* 2026-12-15 (P2-7): the map has one address per language and only redirects
-           ?lang= there, so a link to it is written as that address directly. */
-        if (/^\/hub\/nearby\/(ja|tw|es|cn)\/$/.test(u.pathname)) {
+        /* 2026-12-15 (P2-7): the map and the booking hub have one address per
+           language and only redirect ?lang= there, so a link to them is written as
+           that address directly. */
+        if (/^\/hub\/(nearby|booking)\/(ja|tw|es|cn)\/$/.test(u.pathname)) {
           u.searchParams.delete('lang');
           a.setAttribute('href', u.pathname + u.search + u.hash);
           continue;
         }
-        if (u.pathname === '/hub/nearby/') {
-          var code = l === 'zh' ? 'tw' : l;
+        if (u.pathname === '/hub/nearby/' || u.pathname === '/hub/booking/') {
           u.searchParams.delete('lang');
-          a.setAttribute('href', '/hub/nearby/' + (code === 'en' ? '' : code + '/') + u.search + u.hash);
+          a.setAttribute('href', u.pathname + (code === 'en' ? '' : code + '/') + u.search + u.hash);
           continue;
         }
-        u.searchParams.set('lang', l);
+        u.searchParams.delete('lang');
         a.setAttribute('href', u.pathname + u.search + u.hash);
+        a.setAttribute('data-lang', code);
       }
     },
 
@@ -252,9 +258,11 @@
 
       /* 2026-12-12 — the free-tool button is the one link a reader presses to leave
          this screen, and it is absolute, so linkLang() never reached it: from
-         /hub/around/?lang=ja the calculator opened in English. The tool pages read
-         ?lang= themselves, so the language of this screen is carried in the URL. */
-      var freeUrl = f.url ? (f.url + (f.url.indexOf('?') > -1 ? '&' : '?') + 'lang=' + self._lang) : '';
+         /hub/around/?lang=ja the calculator opened in English.
+         2026-12-15 (P0-1): it is now a clean address with data-lang, like every other
+         tool link — /free/ was outside linkLang's regex, which is why it carried
+         ?lang= by hand. */
+      var freeUrl = f.url || '';
 
       var html = '<div class="money is-free">' +
         '<p class="diff"><span aria-hidden="true">✅</span> ' + self.t('m.diff.' + kind) + '</p>' +
@@ -262,7 +270,7 @@
         '<p class="lb">' + self.t('c.freeLb') + '</p>' +
         '<h3>' + self.t('free.' + kind + '.name') + '</h3>' +
         '<p>' + self.t('free.' + kind + '.sub') + '</p>' +
-        '<a class="big" href="' + freeUrl + '">' + self.t('free.' + kind + '.btn') +
+        '<a class="big" data-lang="' + (self._lang === 'zh' ? 'tw' : self._lang) + '" href="' + freeUrl + '">' + self.t('free.' + kind + '.btn') +
         '<span>' + self.t('c.freeBtnNote') + '</span></a>' +
         '</div></div>';
       host.innerHTML = html;
