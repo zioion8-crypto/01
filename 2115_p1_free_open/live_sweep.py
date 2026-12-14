@@ -18,7 +18,7 @@ os.environ["LD_LIBRARY_PATH"] = ":".join([
 ])
 from playwright.sync_api import sync_playwright  # noqa: E402
 
-OUT = Path("/workspace/work/ktb01/evidence/p1-free")
+OUT = Path("/workspace/evidence/p1-free")
 OUT.mkdir(parents=True, exist_ok=True)
 
 PAGES = [
