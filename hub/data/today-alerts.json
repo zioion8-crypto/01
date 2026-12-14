@@ -2,7 +2,7 @@
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
     "updated": "2026-12-14",
-    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · 14 Dec: the Seoul Plaza ice rink (18 Dec) and the airport app-taxi discount (to 31 Dec) joined from the /alerts/ issue rebuilt at 07:57 KST, so the home line and the page carry the same items · Seoul Winter Festival venue list added 12 Dec from winterfestival.co.kr (the festival opened 11 Dec; Seoul Light Gwanghwamun and the year-end late-night plan were added 11 Dec from Seoul City releases 2020319 and 2020321)",
+    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · 14 Dec 18:40 emergency pass: the Line 1 accident between Banghak and Changdong (truck on the overhead line at 16:35, Changdong–Uijeongbu suspended) was added first, so the home line and /alerts/ carry the same news · 14 Dec 06:30: the Seoul Plaza ice rink (18 Dec) and the airport app-taxi discount (to 31 Dec) joined from the /alerts/ issue rebuilt at 07:57 KST · Seoul Winter Festival venue list added 12 Dec from winterfestival.co.kr (the festival opened 11 Dec; Seoul Light Gwanghwamun and the year-end late-night plan were added 11 Dec from Seoul City releases 2020319 and 2020321)",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-14 07:57 KST"
+    "issueChecked": "2026-12-14 18:40 KST"
   },
   "freshness": {
     "id": "checked",
@@ -53,6 +53,55 @@
     }
   },
   "alerts": [
+    {
+      "id": "line1-changdong-uijeongbu-2026-12-14",
+      "priority": -1,
+      "from": "2026-12-14",
+      "to": "2026-12-14",
+      "href": {
+        "en": "/en/alerts/",
+        "ja": "/ja/alerts/",
+        "tw": "/tw/alerts/",
+        "cn": "/cn/alerts/",
+        "es": "/es/alerts/"
+      },
+      "linkText": {
+        "en": "what is running and what is not",
+        "ja": "いま動いているもの、いないもの",
+        "tw": "哪些還在行駛、哪些沒有",
+        "cn": "哪些还在行驶、哪些没有",
+        "es": "qué circula y qué no"
+      },
+      "source": "KORAIL notice of 14 Dec 2026 (16:35 suspension, Uijeongbu–Changdong both directions, Yeoncheon–Uijeongbu and Changdong–Incheon·Cheonan running), Yonhap 17:49, Financial News 18:33 (still suspended, no reopening time), Korea JoongAng Daily 18:19 (crane requested 17:57, some trains on a single track in turn). Added at the 18:40 KST emergency pass; expires tonight because the page is rebuilt with the reopening.",
+      "when": {
+        "en": "Tonight from 16:35",
+        "ja": "今夜16:35から",
+        "tw": "今晚 16:35 起",
+        "cn": "今晚 16:35 起",
+        "es": "Hoy desde las 16:35"
+      },
+      "brief": {
+        "en": "Line 1 closed Changdong–Uijeongbu · city and airport normal",
+        "ja": "1号線 倉洞〜議政府が運休 · 市内と空港鉄道は平常",
+        "tw": "1號線 倉洞至議政府停駛 · 市區與機場鐵道正常",
+        "cn": "1号线 仓洞至议政府停运 · 市区与机场铁道正常",
+        "es": "Línea 1 cortada Changdong–Uijeongbu · centro y aeropuerto, normales"
+      },
+      "title": {
+        "en": "Line 1 is closed between Changdong and Uijeongbu tonight",
+        "ja": "1号線が今夜、倉洞〜議政府で運休",
+        "tw": "1號線今晚倉洞至議政府停駛",
+        "cn": "1号线今晚仓洞至议政府停运",
+        "es": "La línea 1 está cortada esta noche entre Changdong y Uijeongbu"
+      },
+      "text": {
+        "en": "A moving company\\'s ladder truck came down on the overhead line between Banghak and Changdong at 16:35 and KORAIL stopped both directions on the seven stations from Changdong to Uijeongbu; the recovery team is still at the site and no reopening time has been given. Line 1 south of Changdong — Seoul Station, City Hall, Jongno, Dongdaemun — runs normally, as do the Airport Railroad to Gimpo and Incheon and lines 2 to 9. For Uijeongbu and beyond, cross the gap by bus or taxi from Changdong.",
+        "ja": "16:35、引っ越しのはしご車が放鶴〜倉洞間の架線に倒れ、コレイルは倉洞から議政府までの7駅の上下線を止めました。復旧班が現場におり、再開時刻は未定です。倉洞より南（ソウル駅・市庁・鍾路・東大門）と、金浦・仁川への空港鉄道、2〜9号線は平常です。議政府以北へは倉洞からバスかタクシーで。",
+        "tw": "16:35 搬家吊車倒向放鶴至倉洞間電車線，KORAIL 停駛倉洞至議政府 7 站雙向列車，搶修人員仍在現場，復駛時間未定。倉洞以南（首爾站、市廳、鍾路、東大門）與往金浦、仁川的機場鐵道、2–9 號線正常。往議政府以北請從倉洞搭公車或計程車。",
+        "cn": "16:35 搬家吊车倒向放鹤至仓洞间电车线，KORAIL 停运仓洞至议政府 7 站双向列车，抢修人员仍在现场，恢复时间未定。仓洞以南（首尔站、市厅、钟路、东大门）与往金浦、仁川的机场铁道、2–9 号线正常。往议政府以北请从仓洞乘公交或出租车。",
+        "es": "A las 16:35 el camión con escalera de una mudanza cayó sobre la catenaria entre Banghak y Changdong y KORAIL cortó ambos sentidos en las siete estaciones de Changdong a Uijeongbu; el equipo sigue en el lugar y no hay hora de reapertura. Al sur de Changdong (estación de Seúl, City Hall, Jongno, Dongdaemun), el tren del aeropuerto a Gimpo e Incheon y las líneas 2 a 9 funcionan con normalidad. Para ir al norte de Uijeongbu, cruce el tramo en autobús o taxi desde Changdong."
+      }
+    },
     {
       "id": "asiana-korean-air-2026-12-17",
       "priority": 0,

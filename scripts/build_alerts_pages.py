@@ -29,6 +29,15 @@ media-facade times (every 30 minutes from 18:00, last at 22:30) fit 18:00–23:0
 and not the summary. A page that says "today" must say which day it was checked,
 so every date-bound line carries one.
 
+On 14 December, at 18:37, the user asked for the evening's Line 1 accident — a
+ladder truck down on the overhead line between Banghak and Changdong, the seven
+stations from Changdong to Uijeongbu suspended from 16:35 — to be carried here
+at once. The page therefore leads with the disruption and keeps the festival
+copy below it, because a reader tonight needs both: how to move, and what is
+still on. The station-by-station block (`go`) is the part that only a
+disruption page carries, so it is optional and the five pages render it only
+when the issue has one.
+
 On 14 December the user found the page saying "Checked Sunday 13 December" while
 the home banner above it said 14: it was a hand-edited stamp, and nothing rolled
 it. The date is now computed once (set_stamp) and every surface reads it, so a
@@ -194,30 +203,36 @@ PAGES = {}
 
 PAGES['en'] = {
     'path': 'en/alerts/index.html', 'lang_attr': 'en', 'locale': 'en_US',
-    'title': 'Seoul: the Gwanghwamun lights, free every night to 10 Jan',
-    'desc': ('Seoul Light Gwanghwamun and the Gwanghwamun Market run nightly, free, '
-             '18:00-23:00, 11 Dec-10 Jan. Late-night buses, owl buses and taxi stands to year-end.'),
+    'title': 'Line 1 halted Changdong-Uijeongbu: Seoul and the airport run normally',
+    'desc': ('Line 1 trains between Changdong and Uijeongbu stopped at 16:35 when a ladder truck hit '
+             'the wires at Banghak. Central Seoul and the airport train run normally.'),
     'kicker': 'Korea Travel Bible · travel alerts',
-    'h1': 'Seoul, {en_day}: the Gwanghwamun lights are on every night to 10 January',
-    'sub': ('Checked {en_long}, {time} KST. The Gwanghwamun lights opened on '
-            '11 December and run every night 18:00–23:00 to 10 January, free and with no ticket; '
-            'the Gwanghwamun Market fills the south side of the square until 22:00, 22:30 on Friday '
-            'and Saturday. Two dated things come next: the Asiana-to-Korean-Air switch on Thursday '
-            '17 December and the Seoul Plaza ice rink opening on Friday 18 December. The city\'s '
-            'year-end plan runs alongside: taxi stands at four stations on 17, 18 and 24 December, '
-            'the last bus to 01:00 on 87 routes from 17 December, and 28 more owl buses. The rail '
-            'strike stays off.'),
-    'badge': 'ON EVERY NIGHT — FREE ENTRY',
-    'calm': True,
-    'status_b': ('The fifth Seoul Light Gwanghwamun opened on 11 December and lights Gwanghwamun '
-                 'gate and the north side of the square every night to 10 January: six '
-                 'media-facade works made for the gate itself, light sculptures across the square, '
-                 'and a Christmas market village on the south side. Nothing needs a ticket or a '
-                 'booking. What moves this week is around it: on Thursday 17 December Asiana '
-                 'becomes Korean Air and the late-night plan steps up, with temporary taxi stands '
-                 'that night and the last city bus to 01:00 on 87 routes; on Friday 18 December the '
-                 'ice rink opens at Seoul Plaza.'),
+    'h1': 'Seoul, {en_day}: line 1 is suspended from Changdong north to Uijeongbu',
+    'sub': ('Checked {en_long}, {time} KST. At 16:35 a moving company\'s ladder truck came down '
+            'across the overhead line between Banghak and Changdong, and KORAIL stopped trains both '
+            'ways on the seven stations from Changdong to Uijeongbu; at {time} its recovery team was '
+            'still on the spot and no reopening time had been given. Everything south of Changdong '
+            'is untouched: Changdong itself, Seoul Station, City Hall, Jongno, Dongdaemun, and the '
+            'Airport Railroad to Gimpo and Incheon. The Gwanghwamun lights and market are on '
+            'tonight as planned.'),
+    'badge': 'SUSPENDED SINCE 16:35 — CHANGDONG ↔ UIJEONGBU',
+    'calm': False,
+    'status_b': ('A moving company\'s ladder truck fell across the overhead line between Banghak '
+                 'and Changdong at 16:35 and took the power off the track. KORAIL stopped both '
+                 'directions between Changdong and Uijeongbu — seven stations — and its recovery '
+                 'team is still working; a crane was called to lift the truck. No reopening time '
+                 'has been given. This is one stretch of line 1 only: nothing in central Seoul and '
+                 'nothing on the airport line is affected.'),
     'status_rows': [
+        ('Line 1', 'Changdong ↔ Uijeongbu, both directions: suspended since 16:35, recovery under '
+                   'way'),
+        ('The cause', 'A moving company\'s ladder truck came down on the overhead line between '
+                      'Banghak and Changdong at 16:35 and cut the power; nobody was hurt'),
+        ('Still running', 'Line 1 Changdong → Seoul Station → Incheon and Cheonan; the Gyeongwon '
+                          'line north of Uijeongbu; the Airport Railroad; lines 2 to 9'),
+        ('Going north', 'Road only across the gap — a bus or taxi from Changdong to Uijeongbu, then '
+                        'the train north'),
+        ('Check first', 'the KORAIL Talk app, station announcements, or 1588-7788'),
         ('17 Dec Asiana', 'In three days OZ flight numbers become KE. Family mileage pooling and '
                             'missing-mileage claims close 16 Dec 18:00, Star Alliance ends 23:59, and award '
                             'tickets, upgrades, Cash & Miles and Asiana e-coupons freeze 17 Dec 00:00 → 18 Dec '
@@ -239,9 +254,35 @@ PAGES['en'] = {
         ('Taxi stands', '23:30–01:00 at Seoul Station, Yongsan, Gangnam, Suseo — 17, 18 and 24 Dec '
                         '(the 11 Dec opening night has passed)'),
         ('Last bus', '01:00 on 87 routes from 17 Dec — not Sundays or public holidays'),
-        ('Trains', 'normal — the 10 Dec rail strike is still off, the union votes 21–23 Dec'),
+        ('Rest of the network', 'normal — the 10 Dec rail strike is still off, the union votes '
+                                '21–23 Dec'),
     ],
-    'tl_h': 'Every night, hour by hour',
+    'go_h': 'Line 1 tonight, station by station',
+    'go_lead': 'Seven stations sit between the two ends that still run. If the day stays south of '
+                'Changdong, nothing changes.',
+    'go': [
+        ('Changdong', 'The last station served from the south. Trains from Seoul Station, Jongno '
+                      'and Dongdaemun stop or turn back here, and line 4 calls at Changdong too, so '
+                      'the city side of the gap is easy to reach.'),
+        ('Banghak, Dobong, Dobongsan, Mangwolsa, Hoeryong', 'Closed both ways since 16:35. '
+                                                            'Dobongsan is the trailhead station and a line 7 '
+                                                            'interchange — line 7 still reaches it tonight, line 1 '
+                                                            'does not.'),
+        ('Uijeongbu', 'By road only tonight. A bus or taxi from Changdong gets you there; from '
+                      'Uijeongbu the line north to Dongducheon and Yeoncheon is running, but there '
+                      'is no through train from Seoul.'),
+        ('The airport and Incheon', 'Untouched. The Airport Railroad runs Seoul Station → Gimpo → '
+                                    'Incheon T1 and T2 on its own track, and the 6001 airport bus and '
+                                    'lines 5 and 9 to Gimpo are not involved either.'),
+        ('Central Seoul', 'Untouched: Seoul Station, City Hall, Jongno 3-ga, Dongdaemun, Myeongdong, '
+                          'Hongdae and the palaces all sit south or west of the closure.'),
+        ('Gwanghwamun tonight', 'Untouched — line 5 to Gwanghwamun, and the lights and the market '
+                                'keep the hours below.'),
+        ('Tomorrow morning', 'Not known. Lifting the truck and repairing the overhead line usually '
+                             'takes hours rather than days, and the crane was due on site around '
+                             '18:37; check before a morning trip north.'),
+    ],
+    'tl_h': 'The lights and the market, hour by hour',
     'tl': [
         ('17:14', 'Sunset. The market and the shop windows already light the square; the gate '
                   'lights at 18:00.'),
@@ -359,6 +400,9 @@ PAGES['en'] = {
          "the festival's own site: the works and the show times."),
         ('Live crowd levels', 'https://data.seoul.go.kr/SeoulRtd/map',
          "Seoul's real-time crowd map for Gwanghwamun and Deoksugung."),
+        ('KORAIL', 'https://www.korail.com/',
+         "the official service notices; the customer centre is 1588-7788, and station staff speak "
+         "English."),
         ('TOPIS', 'https://topis.seoul.go.kr/',
          'bus arrivals, owl-bus routes and traffic, from the city traffic centre.'),
         ('Seoul city, in English', 'https://english.seoul.go.kr/',
@@ -367,6 +411,23 @@ PAGES['en'] = {
     ],
     'faq_h': 'Questions we get',
     'faq': [
+        ('Is the train to the airport running?', 'Yes. The Airport Railroad from Seoul Station to '
+                                                 'Gimpo and Incheon is a separate line that does not '
+                                                 'use the closed stretch, and it runs normally, as do '
+                                                 'the airport buses.'),
+        ('Can I still get to Uijeongbu or Dongducheon?', 'Not by line 1 tonight. Take a bus or taxi '
+                                                         'from Changdong to Uijeongbu, and from there the train '
+                                                         'north runs. A coach to Soyosan or the DMZ leaves from '
+                                                         'central Seoul, so ask the operator rather than the '
+                                                         'timetable.'),
+        ('Is the rest of Seoul affected?', 'No. The closure is one stretch of line 1 north of '
+                                           'Changdong. Central Seoul, the palaces, Myeongdong, Hongdae, '
+                                           'Gangnam and the airport are all outside it, and lines 2 to 9 '
+                                           'are running normally.'),
+        ('Will it be open again tomorrow?', 'KORAIL has not said. The truck has to be lifted by '
+                                            'crane and the overhead line repaired; that is usually hours, '
+                                            'not days. This page will carry the reopening as soon as it is '
+                                            'announced.'),
         ('Do I need a ticket for the lights?', 'No. Seoul Light Gwanghwamun and the Gwanghwamun '
                                                'Market are free and need no booking — you walk '
                                                'onto the square. Only the ice rink at Seoul Plaza '
@@ -394,10 +455,11 @@ PAGES['en'] = {
                                             'what the city is fining through 26 December: note '
                                             'the plate and call 120.'),
         ('Is the rail strike still on?', 'No. The strike set for 10 December was called off at '
-                                         '23:55 on 9 December and every train has run to its '
-                                         'normal timetable since. Union members vote on the deal '
-                                         'from 21 to 23 December, so a new notice is possible; this '
-                                         'page would carry it.'),
+                                         '23:55 on 9 December and since then every train has run to '
+                                         'its normal timetable, except line 1 north of Changdong '
+                                         'tonight, which is an accident and not a strike. Union '
+                                         'members vote on the deal from 21 to 23 December, so a new '
+                                         'notice is possible; this page would carry it.'),
         ('Do I need a K-ETA to enter Korea?', 'Not from the countries covered by the temporary '
                                              'exemption — and that exemption now runs to 31 '
                                              'December 2027, extended by the Justice Ministry on '
@@ -411,6 +473,17 @@ PAGES['en'] = {
     ],
     'src_h': 'Where this comes from',
     'src': [
+        ('14 Dec, 16:35', 'KORAIL, via Yonhap', 'https://www.yna.co.kr/view/AKR20261214158800004',
+         'the ladder truck brought down the overhead line between Banghak and Changdong; both '
+         'directions stopped between Uijeongbu and Changdong; the stretch north to Yeoncheon and '
+         'south to Incheon and Cheonan kept running'),
+        ('14 Dec, 18:19', 'Korea JoongAng Daily',
+         'https://www.koreajoongangdaily.com/korea/seoul-line-1-trains-disrupted-after-moving-truck-topples-onto-tracks/13022562',
+         'the crane was requested at 17:57 and expected about 40 minutes later; some trains reported '
+         'passing the gap on a single track in turn'),
+        ('14 Dec, 18:33', 'Financial News, from KORAIL',
+         'https://www.fnnews.com/news/202612141831271779',
+         'still suspended at 18:33, recovery team on site, no reopening time'),
         ('10 Dec, 16:44', 'Seoul City — naesohnan', SRC['seoul_light'],
          'Seoul Light Gwanghwamun 11 Dec – 10 Jan, 18:00–23:00; facade every 30 minutes from '
          '18:00, ten shows, last at 22:30, to 3 Jan; City Hall observatory night hours 11 Dec – '
@@ -443,26 +516,27 @@ PAGES['en'] = {
 
 PAGES['ja'] = {
     'path': 'ja/alerts/index.html', 'lang_attr': 'ja', 'locale': 'ja_JP',
-    'title': 'ソウル光化門ライト、1/10まで毎夜点灯・入場無料',
-    'desc': ('ソウル光化門のライトフェスティバルと光化門マーケットは12/11〜1/10の毎晩18:00〜23:00、入場無料。'
-             '深夜バス・タクシー乗り場も年末まで延長。'),
+    'title': '1号線 倉洞〜議政府が運休、ソウル市内は平常',
+    'desc': ('ソウル1号線は16:35、放鶴〜倉洞間でトラックが架線に倒れ、倉洞〜議政府の7駅が上下線運休。'
+             '市内中心部と空港鉄道は平常運転。'),
     'kicker': 'Korea Travel Bible · 韓国交通アラート',
-    'h1': '{cjk_day}ソウル：光化門の光の祭典は1月10日まで毎夜点灯',
-    'sub': '{cjk_date} {time}（韓国時間）確認。光化門の光の祭典は12月11日に開幕し、1月10日まで'
-           '毎晩18:00〜23:00、入場無料でチケットも予約も不要です。広場の南側では光化門マーケットが'
-           '毎日22:00まで（金・土は22:30まで）開きます。次に来る日付は2つ：アシアナ航空の'
-           '大韓航空への統合が12月17日（木）、ソウル広場のスケートリンク開幕が12月18日（金）です。'
-           'ソウル市の年末深夜交通対策も並行して続きます：17・18・24日は4駅に臨時タクシー乗り場、'
-           '12月17日からは87路線の最終バスが01:00まで、夜猫（オルベミ）バスも28台増えます。'
-           '鉄道ストは引き続き見送り中です。',
-    'badge': '1/10まで毎夜点灯 — 入場無料',
-    'calm': True,
-    'status_b': '第5回「ソウルライト光化門」は12月11日に開幕し、1月10日まで毎晩18:00に光化門と広場の北側'
-                'を照らします。門そのものに映すメディアファサード6作品、広場いっぱいの光の彫刻、南側の'
-                'クリスマスマーケット村。チケットも予約も要りません。今週動くのはその周りです：12月17日'
-                '（木）にアシアナが大韓航空に変わり、年末深夜対策も本番に入ります（臨時タクシー乗り場、'
-                '87路線の最終バス01:00）。12月18日（金）にはソウル広場のスケートリンクが開幕します。',
+    'h1': '{cjk_day}ソウル：1号線は倉洞から議政府まで運休、市内と空港鉄道は平常',
+    'sub': '{cjk_date} {time}（韓国時間）確認。16:35、引っ越し業者のはしご車が放鶴〜倉洞間の架線に倒れ、'
+           'コレイルは倉洞から議政府までの7駅の上下線を止めました。{time}時点でも復旧班は現場におり、'
+           '再開の見通しは出ていません。倉洞より南（倉洞、ソウル駅、市庁、鍾路、東大門）と、金浦・仁川への'
+           '空港鉄道は平常どおりです。光化門のライトとマーケットは今夜も予定どおりです。',
+    'badge': '16:35から運休 — 倉洞〜議政府',
+    'calm': False,
+    'status_b': '16:35、引っ越しの高所作業車（はしご車）が放鶴〜倉洞間で架線の上に倒れ、電車線の電気が'
+                '落ちました。コレイルは倉洞から議政府までの7駅の上下線を止め、復旧班が現場で作業を続け、'
+                '車両を吊り上げるクレーンも手配しています。再開時刻はまだ発表されていません。影響は1号線の'
+                'この一区間だけで、ソウル中心部と空港鉄道は平常です。',
     'status_rows': [
+        ('1号線', '倉洞〜議政府 上下線：16:35から運休、復旧作業中'),
+        ('原因', '引っ越し業者のはしご車が16:35に放鶴〜倉洞間の架線に倒れて停電。けが人はありません'),
+        ('平常', '倉洞→ソウル駅→仁川・天安／議政府以北の京元線／空港鉄道／2〜9号線'),
+        ('北へ行くなら', '倉洞からバスかタクシーで議政府へ。そこから北の列車は動いています'),
+        ('確認', 'コレイルトーク、駅・車内の案内放送、1588-7788'),
         ('12/17 アシアナ', '3日後、便名がOZ→KEに。家族のマイル合算と未加算マイルは12/16 18:00、'
                           'スターアライアンス会籍は23:59で終了。特典航空券・アップグレード・キャッシュ&マイルズ・'
                           '電子優待券は12/17 00:00〜12/18 14:00の38時間停止。'),
@@ -480,9 +554,26 @@ PAGES['ja'] = {
         ('タクシー乗り場', '23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅 — 12/17・18・24'
                          '（開幕夜12/11は終了）'),
         ('最終バス', '12/17から87路線が01:00まで（日曜・祝日は除く）'),
-        ('列車', '平常運転。12/10の鉄道ストは中止のまま、組合員投票は12/21〜23'),
+        ('その他の路線', '平常。12/10の鉄道ストは中止のまま、組合員投票は12/21〜23'),
     ],
-    'tl_h': '毎夜の時間割',
+    'go_h': '今夜の1号線、駅ごとに',
+    'go_lead': '動いている両端のあいだに7駅あります。倉洞より南で過ごすなら影響はありません。',
+    'go': [
+        ('倉洞', '南から来た列車の終点。ソウル駅・鍾路・東大門方面からの列車はここで折り返し、'
+                  '4号線も乗り入れています。'),
+        ('放鶴・道峰・道峰山・望月寺・回龍', '16:35から上下線とも運休。道峰山は登山口の駅で7号線の'
+                                            '乗換駅ですが、今夜行けるのは7号線だけです。'),
+        ('議政府', '今夜は道路のみ。倉洞からバスかタクシーで。議政府から北（東豆川・漣川方面）は'
+                    '動いていますが、ソウルからの直通列車はありません。'),
+        ('空港・仁川', '影響なし。空港鉄道はソウル駅→金浦→仁川T1・T2を自前の線路で走り、'
+                        '6001空港バスや5・9号線も関係ありません。'),
+        ('ソウル中心部', '影響なし。ソウル駅・市庁・鍾路3街・東大門・明洞・弘大・宮殿はすべて'
+                          '区間の外です。'),
+        ('今夜の光化門', '影響なし。5号線で光化門へ。ライトとマーケットは下記の時間どおりです。'),
+        ('明朝', '未発表。架線の復旧はふつう数時間で、数日ではありません。クレーンは18:37ごろ'
+                  '到着予定でした。北へ向かう前にアプリで確認を。'),
+    ],
+    'tl_h': 'ライトとマーケットの時間割',
     'tl': [
         ('17:14', '日の入り。広場はマーケットと店の明かりで色づき、光化門は18:00に点灯します。'),
         ('17:30', '光化門マーケットが南側で開場。巨大なクリスマスツリー、手づくり雑貨、フード。'
@@ -577,6 +668,8 @@ PAGES['ja'] = {
          '祭典公式サイト：作品と上映時間。'),
         ('リアルタイム混雑度', 'https://data.seoul.go.kr/SeoulRtd/map',
          '光化門・徳寿宮のソウル市混雑マップ。'),
+        ('コレイル', 'https://www.korail.com/',
+         '公式の運行情報。お客様センター1588-7788、駅係員は英語対応可。'),
         ('TOPIS', 'https://topis.seoul.go.kr/',
          'バスの到着、夜猫バスの路線、交通状況（市交通情報センター）。'),
         ('ソウル市（英語）', 'https://english.seoul.go.kr/',
@@ -584,6 +677,17 @@ PAGES['ja'] = {
     ],
     'faq_h': 'よくある質問',
     'faq': [
+        ('空港行きの電車は動いていますか？', '動いています。ソウル駅から金浦・仁川への空港鉄道は'
+                                              '別路線で、止まっている区間を通りません。空港バスも平常です。'),
+        ('議政府や東豆川へは行けますか？', '今夜は1号線では行けません。倉洞からバスかタクシーで'
+                                            '議政府へ出て、そこから北の列車に乗ってください。逍遙山やDMZの'
+                                            'ツアーバスはソウル中心部発なので、時刻表ではなく催行会社に確認を。'),
+        ('ソウルの他の場所は影響ありますか？', 'ありません。止まっているのは1号線の倉洞より北の'
+                                                  '一区間だけです。中心部、宮殿、明洞、弘大、江南、空港はすべて'
+                                                  '区間の外で、2〜9号線は動いています。'),
+        ('明日の朝は再開していますか？', 'コレイルはまだ発表していません。車両をクレーンで吊り上げ'
+                                          '架線を直す作業で、ふつうは数時間です。再開が発表されれば本ページに'
+                                          '載せます。'),
         ('チケットは必要ですか？', '不要です。ソウルライト光化門も光化門マーケットも無料・予約不要で、'
                                    '広場に入れば見られます。有料はソウル広場スケートリンクの₩1,000だけで、'
                                    'こちらは12/18に開幕します。'),
@@ -600,8 +704,9 @@ PAGES['ja'] = {
                                           'メーター以上の金額を言われたら、それは市が12/26まで取り締まって'
                                           'いる行為です。ナンバーを控えて120へ。'),
         ('鉄道ストはまだ続いていますか？', 'いいえ。12/10のストは12/9 23:55に中止され、以降すべて平常'
-                                           'ダイヤです。組合員投票は12/21〜23で、そこで否決されると新しい予告の'
-                                           '可能性があり、その場合は本ページに載せます。'),
+                                           'ダイヤです（今夜の倉洞以北の運休はストではなく事故です）。組合員投票は'
+                                           '12/21〜23で、そこで否決されると新しい予告の可能性があり、その場合は'
+                                           '本ページに載せます。'),
         ('K-ETAは必要ですか？', '一時免除の対象国・地域なら不要です。その免除は法務部が11月23日に'
                                '2027年12月31日まで延長しました。K-ETAなしで入国する場合は、到着前3日以内に'
                                'e-Arrival Cardを提出してください。'),
@@ -610,6 +715,15 @@ PAGES['ja'] = {
     ],
     'src_h': '情報の出どころ',
     'src': [
+        ('12/14 16:35', 'コレイル（連合ニュース）', 'https://www.yna.co.kr/view/AKR20261214158800004',
+         'はしご車が放鶴〜倉洞間の架線を倒し、議政府〜倉洞の上下線が停止。漣川〜議政府と'
+         '倉洞〜仁川・天安は運転を続けた'),
+        ('12/14 18:19', 'Korea JoongAng Daily',
+         'https://www.koreajoongangdaily.com/korea/seoul-line-1-trains-disrupted-after-moving-truck-topples-onto-tracks/13022562',
+         '17:57にクレーンを要請、約40分後に到着予定。一部列車が単線で交互に通過しているとの報道'),
+        ('12/14 18:33', 'ファイナンシャルニュース（コレイル発表）',
+         'https://www.fnnews.com/news/202612141831271779',
+         '18:33時点でも運休中、復旧班が現場対応、再開時刻は未定'),
         ('12/10 16:44', 'ソウル市 — ネソンナン', SRC['seoul_light'],
          'ソウルライト光化門 12/11〜1/10、18:00〜23:00。ファサードは18:00から30分ごと1日10回・最終'
          '22:30、1/3まで。市庁舎展望台の夜間開館は12/11〜2/9、日曜も開館'),
@@ -637,24 +751,27 @@ PAGES['ja'] = {
 
 PAGES['tw'] = {
     'path': 'tw/alerts/index.html', 'lang_attr': 'zh-Hant', 'locale': 'zh_TW',
-    'title': '首爾光化門燈光節 1/10 前每晚點燈，免費入場',
-    'desc': ('首爾光化門燈光節與光化門市集 12/11–1/10 每晚 18:00–23:00，免費、免預約。'
-             '歲末深夜公車、貓頭鷹公車與計程車站同步上路。'),
+    'title': '首爾地鐵1號線 倉洞至議政府 停駛，市區正常',
+    'desc': ('首爾地鐵1號線 16:35 因放鶴至倉洞間有吊車倒向電車線，倉洞至議政府 7 站雙向停駛。'
+             '首爾市中心與機場鐵道正常行駛。'),
     'kicker': 'Korea Travel Bible · 韓國交通提醒',
-    'h1': '{cjk_day}首爾：光化門燈光節每晚點燈到 1/10',
-    'sub': '{cjk_date} {time}（韓國時間）核對。光化門燈光節於 12月11日開幕，1月10日前每晚'
-           '18:00–23:00，免費、免門票免預約；廣場南側的光化門市集每天開到 22:00（週五、六 22:30）。'
-           '接下來兩個關鍵日期：12月17日（四）韓亞航空改為大韓航空，12月18日（五）首爾廣場'
-           '溜冰場開幕。首爾市的歲末深夜交通方案同步進行：17、18、24 日在 4 個車站設臨時計程車站，'
-           '12月17日起 87 條公車路線末班車延到 01:00，貓頭鷹公車也增 28 輛。鐵路罷工仍維持取消。',
+    'h1': '{cjk_day}首爾：地鐵1號線倉洞至議政府停駛，市中心與機場鐵道正常',
+    'sub': '{cjk_date} {time}（韓國時間）核對。16:35 一輛搬家吊車倒向放鶴至倉洞間的電車線，'
+           '韓國鐵道公社（KORAIL）停駛倉洞至議政府共 7 站的雙向列車，{time} 仍在現場搶修，'
+           '尚未公布復駛時間。倉洞以南（倉洞、首爾站、市廳、鍾路、東大門）與往金浦、仁川的'
+           '機場鐵道都正常行駛。光化門燈光與市集今晚照常。',
            
-    'badge': '每晚點燈 — 免費入場',
-    'calm': True,
-    'status_b': '第五屆「首爾光化門燈光節」於 12月11日開幕，1月10日前每晚 18:00 點亮光化門與廣場北側：映在'
-                '門體上的 6 件媒體立面作品、廣場上的光雕展，以及南側的聖誕市集村。不必門票、不必預約。'
-                '本週的變動都在周邊：12月17日（四）韓亞改大韓，歲末深夜方案也進入重點（當晚臨時計程車站、'
-                '87 條路線末班公車 01:00）；12月18日（五）首爾廣場溜冰場開幕。',
+    'badge': '16:35 起停駛 — 倉洞至議政府',
+    'calm': False,
+    'status_b': '16:35 一輛搬家用的高架吊車倒向放鶴至倉洞間的電車線，造成供電中斷。KORAIL 停駛'
+                '倉洞至議政府 7 站的雙向列車，搶修人員仍在現場，並已調派吊車要把車輛吊離。'
+                '復駛時間尚未公布。受影響的只有1號線這一段，首爾市中心與機場鐵道都正常。',
     'status_rows': [
+        ('1號線', '倉洞至議政府 雙向：16:35 起停駛，搶修中'),
+        ('原因', '搬家吊車於 16:35 倒向放鶴至倉洞間電車線，供電中斷；無人受傷'),
+        ('正常', '倉洞→首爾站→仁川・天安／議政府以北的京元線／機場鐵道／2–9 號線'),
+        ('往北', '今晚只能走公路：從倉洞搭公車或計程車到議政府，再轉北向列車'),
+        ('確認', 'KORAIL Talk App、站內與車內廣播、1588-7788'),
         ('12/17 韓亞', '三天後班號由 OZ 改 KE。家庭里程合併與漏登里程 12/16 18:00 截止，星空聯盟會籍 '
                         '23:59 結束；酬賓機票、升等、現金加里程與電子折價券 12/17 00:00–12/18 14:00（38 小時）停止。'),
         ('12/17 仁川T2', '真航空（Jin Air）報到櫃檯由 E 排移到 J 排，自助行李託運由 F 移到 L。'),
@@ -669,9 +786,26 @@ PAGES['tw'] = {
         ('免費入場', '免門票、免預約、免 App，廣場任何人都能進'),
         ('計程車站', '23:30–01:00，首爾站、龍山站、江南站、水西站 — 12/17、18、24（開幕夜 12/11 已過）'),
         ('末班公車', '12/17 起 87 條路線延到 01:00（週日、公休日除外）'),
-        ('列車', '正常行駛。12/10 鐵路罷工仍取消，工會會員投票 12/21–23'),
+        ('其他路線', '正常。12/10 鐵路罷工仍取消，工會會員投票 12/21–23'),
     ],
-    'tl_h': '每晚時間表',
+    'go_h': '今晚的1號線，一站一站看',
+    'go_lead': '兩端還能行駛的車站之間有 7 站。行程若在倉洞以南，完全不受影響。',
+    'go': [
+        ('倉洞', '南側列車的終點。首爾站、鍾路、東大門方向的列車在此折返，4 號線也停靠'
+                  '倉洞，從市區到這個缺口很方便。'),
+        ('放鶴・道峰・道峰山・望月寺・回龍', '16:35 起雙向停駛。道峰山是登山口與 7 號線'
+                                            '轉乘站——今晚 7 號線仍可到，1 號線不行。'),
+        ('議政府', '今晚只能走公路：從倉洞搭公車或計程車。議政府往北（東豆川、漣川方向）'
+                    '的列車正常，但首爾沒有直達車。'),
+        ('機場・仁川', '不受影響。機場鐵道自首爾站經金浦到仁川 T1、T2 走自己的路線；'
+                        '6001 機場巴士與 5、9 號線也無關。'),
+        ('首爾市中心', '不受影響。首爾站、市廳、鍾路3街、東大門、明洞、弘大、宮殿都在'
+                          '區間之外。'),
+        ('今晚的光化門', '不受影響。搭 5 號線到光化門，燈光與市集時間如下。'),
+        ('明早', '未公布。電車線搶修通常是幾小時而非幾天，吊車預計 18:37 左右到場；'
+                  '北上前請先查 App。'),
+    ],
+    'tl_h': '燈光與市集的時間表',
     'tl': [
         ('17:14', '日落。廣場已被市集與店家燈光點亮，光化門 18:00 點燈。'),
         ('17:30', '光化門市集在南側開場：巨大聖誕樹、手作雜貨、美食。週五、六開到 22:30。'),
@@ -756,12 +890,22 @@ PAGES['tw'] = {
         ('首爾冬季慶典', 'https://winterfestival.co.kr/en/', '官方節目表與各場地時間。'),
         ('首爾光化門燈光節', 'https://www.seoullightgwanghwamun.com/en', '活動官網：作品與演出時間。'),
         ('即時擁擠度', 'https://data.seoul.go.kr/SeoulRtd/map', '首爾市光化門・德壽宮即時人潮地圖。'),
+        ('KORAIL', 'https://www.korail.com/', '官方行車資訊。客服中心 1588-7788，站務人員可用英語溝通。'),
         ('TOPIS', 'https://topis.seoul.go.kr/', '公車到站、貓頭鷹公車路線與路況（市交通資訊中心）。'),
         ('首爾市（英文）', 'https://english.seoul.go.kr/',
          '市府公告。120 茶山客服可英語應對，1330 觀光熱線 24 小時。'),
     ],
     'faq_h': '常見問題',
     'faq': [
+        ('往機場的電車有行駛嗎？', '有。首爾站到金浦、仁川的機場鐵道是獨立路線，不經過停駛'
+                                    '區間，正常行駛；機場巴士也正常。'),
+        ('還能去議政府或東豆川嗎？', '今晚1號線不行。從倉洞搭公車或計程車到議政府，再從'
+                                      '那裡轉北向列車。逍遙山或 DMZ 的旅遊巴士由首爾市中心出發，'
+                                      '請向業者確認，而不是看時刻表。'),
+        ('首爾其他地方有影響嗎？', '沒有。停駛的只是1號線倉洞以北這一段。市中心、宮殿、'
+                                    '明洞、弘大、江南與機場都在區間之外，2–9 號線正常行駛。'),
+        ('明天早上會恢復嗎？', 'KORAIL 尚未公布。要用吊車把車輛吊離並修好電車線，通常是'
+                                '幾小時而不是幾天。一旦公布復駛，本頁會更新。'),
         ('看燈需要門票嗎？', '不用。首爾光化門燈光節與光化門市集都免費、免預約，走進廣場就看得到。'
                              '唯一收費的是首爾廣場溜冰場 ₩1,000，12/18 開幕。'),
         ('幾點去比較好？', '18:00 第一場，光化門正好點燈。平日 20:00 後最鬆，週五、六晚上最擠'
@@ -774,8 +918,9 @@ PAGES['tw'] = {
                                     '據點站。週日與公休日不延長，而且延長是 17 日才開始，之前沒有。'),
         ('計程車可以刷卡嗎？', '首爾計程車幾乎都能刷卡，價錢就是跳錶金額。若被要求固定價或高於跳錶，'
                                '那正是市府取締到 12/26 的行為：記下車號打 120。'),
-        ('鐵路罷工還在嗎？', '沒有。12/10 的罷工在 12/9 23:55 取消，之後所有列車照正常時刻行駛。'
-                             '工會會員 12/21–23 投票，若否決仍可能有新預告，屆時本頁會更新。'),
+        ('鐵路罷工還在嗎？', '沒有。12/10 的罷工在 12/9 23:55 取消，之後所有列車照正常'
+                             '時刻行駛（今晚倉洞以北的停駛是事故，不是罷工）。工會會員 12/21–23'
+                             '投票，若否決仍可能有新預告，屆時本頁會更新。'),
         ('需要 K-ETA 嗎？', '屬臨時豁免的國家與地區就不用；該豁免已由法務部在 11 月 23 日延長到 '
                              '2027 年 12 月 31 日。若持豁免身分入境，抵達前 3 天內要提交 e-Arrival Card。'),
         ('下雨或下雪怎麼辦？', '燈光節照常點燈，計程車站也在雨雪中運作。市集在戶外，清溪川沿線的'
@@ -783,6 +928,15 @@ PAGES['tw'] = {
     ],
     'src_h': '資料來源',
     'src': [
+        ('12/14 16:35', 'KORAIL（韓聯社）', 'https://www.yna.co.kr/view/AKR20261214158800004',
+         '吊車撞倒放鶴至倉洞間電車線，議政府至倉洞雙向停駛；漣川至議政府與倉洞至仁川・天安'
+         '維持行駛'),
+        ('12/14 18:19', 'Korea JoongAng Daily',
+         'https://www.koreajoongangdaily.com/korea/seoul-line-1-trains-disrupted-after-moving-truck-topples-onto-tracks/13022562',
+         '17:57 請求吊車支援，約 40 分鐘後到場；部分列車以單線交替通過'),
+        ('12/14 18:33', 'Financial News（KORAIL 發表）',
+         'https://www.fnnews.com/news/202612141831271779',
+         '18:33 仍在停駛，搶修人員在現場，復駛時間未定'),
         ('12/10 16:44', '首爾市 — 內孫安', SRC['seoul_light'],
          '首爾光化門燈光節 12/11–1/10、18:00–23:00；立面 18:00 起每 30 分鐘一晚 10 場、最後 22:30，'
          '至 1/3；市廳觀景台夜間開放 12/11–2/9，週日也開'),
@@ -810,23 +964,26 @@ PAGES['tw'] = {
 
 PAGES['cn'] = {
     'path': 'cn/alerts/index.html', 'lang_attr': 'zh-CN', 'locale': 'zh_CN',
-    'title': '首尔光化门灯光节 1/10 前每晚亮灯，免费入场',
-    'desc': ('首尔光化门灯光节与光化门市集 12/11–1/10 每晚 18:00–23:00，免费、免预约。'
-             '岁末深夜公交、夜猫子公交与出租车候车点同步启动。'),
+    'title': '首尔地铁1号线 仓洞至议政府 停运，市区正常',
+    'desc': ('首尔地铁1号线 16:35 因放鹤至仓洞间有吊车倒向电车线，仓洞至议政府 7 站双向停运。'
+             '首尔市中心与机场铁道正常驶行。'),
     'kicker': 'Korea Travel Bible · 韩国交通提醒',
-    'h1': '{cjk_day}首尔：光化门灯光节每晚亮灯到 1/10',
-    'sub': '{cjk_date} {time}（韩国时间）核对。光化门灯光节于 12月11日开幕，1月10日前每晚'
-           '18:00–23:00，免费、免门票免预约；广场南侧的光化门市集每天开到 22:00（周五、六 22:30）。'
-           '接下来两个关键日期：12月17日（周四）韩亚航空改为大韩航空，12月18日（周五）首尔广场'
-           '溜冰场开幕。首尔市的岁末深夜交通方案同步进行：17、18、24 日在 4 个车站设临时出租车候车点，'
-           '12月17日起 87 条公交线路末班车延到 01:00，夜猫子公交也增 28 辆。铁路罢工仍维持取消。',
-           'badge': '每晚亮灯 — 免费入场',
-    'calm': True,
-    'status_b': '第五届「首尔光化门灯光节」于 12月11日开幕，1月10日前每晚 18:00 点亮光化门与广场北侧：投在'
-                '门体上的 6 件媒体立面作品、广场上的光雕展，以及南侧的圣诞市集村。不必门票、不必预约。'
-                '本周的变动都在周边：12月17日（周四）韩亚改大韩，岁末深夜方案也进入重点（当晚临时出租车点、'
-                '87 条线路末班公交 01:00）；12月18日（周五）首尔广场溜冰场开幕。',
+    'h1': '{cjk_day}首尔：地铁1号线仓洞至议政府停运，市中心与机场铁道正常',
+    'sub': '{cjk_date} {time}（韩国时间）核对。16:35 一辆搬家吊车倒向放鹤至仓洞间的电车线，'
+           '韩国铁道公社（KORAIL）停运仓洞至议政府共 7 站的双向列车，{time} 仍在现场抢修，'
+           '尚未公布恢复时间。仓洞以南（仓洞、首尔站、市厅、钟路、东大门）与往金浦、仁川的'
+           '机场铁道都正常驶行。光化门灯光与市集今晚照常。',
+           'badge': '16:35 起停运 — 仓洞至议政府',
+    'calm': False,
+    'status_b': '16:35 一辆搬家用的高架吊车倒向放鹤至仓洞间的电车线，造成供电中断。KORAIL 停运'
+                '仓洞至议政府 7 站的双向列车，抢修人员仍在现场，并已调派吊车要把车辆吊离。'
+                '恢复时间尚未公布。受影响的只有1号线这一段，首尔市中心与机场铁道都正常。',
     'status_rows': [
+        ('1号线', '仓洞至议政府 双向：16:35 起停运，抢修中'),
+        ('原因', '搬家吊车于 16:35 倒向放鹤至仓洞间电车线，供电中断；无人受伤'),
+        ('正常', '仓洞→首尔站→仁川・天安／议政府以北的京元线／机场铁道／2–9 号线'),
+        ('往北', '今晚只能走公路：从仓洞乘公交或出租车到议政府，再转北向列车'),
+        ('确认', 'KORAIL Talk App、站内与车内广播、1588-7788'),
         ('12/17 韩亚', '三天后航班号由 OZ 改 KE。家庭里程合并与漏登里程 12/16 18:00 截止，星空联盟会籍 '
                         '23:59 结束；奖励机票、升舱、现金加里程与电子优惠券 12/17 00:00–12/18 14:00（38 小时）停止。'),
         ('12/17 仁川T2', '真航空（Jin Air）值机柜台由 E 排移到 J 排，自助行李托运由 F 移到 L。'),
@@ -841,9 +998,26 @@ PAGES['cn'] = {
         ('免费入场', '免门票、免预约、免 App，广场任何人都能进'),
         ('出租车点', '23:30–01:00，首尔站、龙山站、江南站、水西站 — 12/17、18、24（开幕夜 12/11 已过）'),
         ('末班公交', '12/17 起 87 条线路延到 01:00（周日、公休日除外）'),
-        ('列车', '正常运行。12/10 铁路罢工仍取消，工会会员投票 12/21–23'),
+        ('其他线路', '正常。12/10 铁路罢工仍取消，工会会员投票 12/21–23'),
     ],
-    'tl_h': '每晚时间表',
+    'go_h': '今晚的1号线，一站一站看',
+    'go_lead': '两端还能行驶的车站之间有 7 站。行程若在仓洞以南，完全不受影响。',
+    'go': [
+        ('仓洞', '南侧列车的终点。首尔站、钟路、东大门方向的列车在此折返，4 号线也停靠'
+                  '仓洞，从市区到这个缺口很方便。'),
+        ('放鹤・道峰・道峰山・望月寺・回龙', '16:35 起双向停运。道峰山是登山口与 7 号线'
+                                            '换乘站——今晚 7 号线仍可到，1 号线不行。'),
+        ('议政府', '今晚只能走公路：从仓洞乘公交或出租车。议政府往北（东豆川、涟川方向）'
+                    '的列车正常，但首尔没有直达车。'),
+        ('机场・仁川', '不受影响。机场铁道自首尔站经金浦到仁川 T1、T2 走自己的路线；'
+                        '6001 机场巴士与 5、9 号线也无关。'),
+        ('首尔市中心', '不受影响。首尔站、市厅、钟路3街、东大门、明洞、弘大、宫殿都在'
+                          '区间之外。'),
+        ('今晚的光化门', '不受影响。乘 5 号线到光化门，灯光与市集时间如下。'),
+        ('明早', '未公布。电车线抢修通常是几小时而非几天，吊车预计 18:37 左右到场；'
+                  '北上前请先查 App。'),
+    ],
+    'tl_h': '灯光与市集的时间表',
     'tl': [
         ('17:14', '日落。广场已被市集与店家灯光点亮，光化门 18:00 亮灯。'),
         ('17:30', '光化门市集在南侧开场：巨大圣诞树、手作杂货、美食。周五、六开到 22:30。'),
@@ -928,12 +1102,22 @@ PAGES['cn'] = {
         ('首尔冬季庆典', 'https://winterfestival.co.kr/en/', '官方节目表与各场地时间。'),
         ('首尔光化门灯光节', 'https://www.seoullightgwanghwamun.com/en', '活动官网：作品与演出时间。'),
         ('实时拥挤度', 'https://data.seoul.go.kr/SeoulRtd/map', '首尔市光化门・德寿宫实时人潮地图。'),
+        ('KORAIL', 'https://www.korail.com/', '官方行车信息。客服中心 1588-7788，站务人员可用英语沟通。'),
         ('TOPIS', 'https://topis.seoul.go.kr/', '公交到站、夜猫子公交路线与路况（市交通信息中心）。'),
         ('首尔市（英文）', 'https://english.seoul.go.kr/',
          '市府公告。120 茶山客服可英语应对，1330 观光热线 24 小时。'),
     ],
     'faq_h': '常见问题',
     'faq': [
+        ('往机场的电车有开吗？', '有。首尔站到金浦、仁川的机场铁道是独立路线，不经过停运'
+                                  '区间，正常行驶；机场巴士也正常。'),
+        ('还能去议政府或东豆川吗？', '今晚1号线不行。从仓洞乘公交或出租车到议政府，再从'
+                                    '那里转北向列车。逍遥山或 DMZ 的旅游巴士由首尔市中心出发，'
+                                    '请向业者确认，而不是看时刻表。'),
+        ('首尔其他地方有影响吗？', '没有。停运的只是1号线仓洞以北这一段。市中心、宫殿、'
+                                  '明洞、弘大、江南与机场都在区间之外，2–9 号线正常行驶。'),
+        ('明天早上会恢复吗？', 'KORAIL 尚未公布。要用吊车把车辆吊离并修好电车线，通常是'
+                              '几小时而不是几天。一旦公布恢复，本页会更新。'),
         ('看灯需要门票吗？', '不用。首尔光化门灯光节与光化门市集都免费、免预约，走进广场就看得到。'
                              '唯一收费的是首尔广场溜冰场 ₩1,000，12/18 开幕。'),
         ('几点去比较好？', '18:00 第一场，光化门正好亮灯。平日 20:00 后最松，周五、六晚上最挤'
@@ -946,8 +1130,9 @@ PAGES['cn'] = {
                                     '据点站。周日与公休日不延长，而且延长是 17 日才开始，之前没有。'),
         ('出租车可以刷卡吗？', '首尔出租车几乎都能刷卡，价钱就是计价器金额。若被要求固定价或高于计价器，'
                                '那正是市府查处到 12/26 的行为：记下车号打 120。'),
-        ('铁路罢工还在吗？', '没有。12/10 的罢工在 12/9 23:55 取消，之后所有列车按正常时刻运行。'
-                             '工会会员 12/21–23 投票，若否决仍可能有新预告，届时本页会更新。'),
+        ('铁路罢工还在吗？', '没有。12/10 的罢工在 12/9 23:55 取消，之后所有列车按正常'
+                             '时刻运行（今晚仓洞以北的停运是事故，不是罢工）。工会会员 12/21–23'
+                             '投票，若否决仍可能有新预告，届时本页会更新。'),
         ('需要 K-ETA 吗？', '属临时豁免的国家与地区就不用；该豁免已由法务部在 11 月 23 日延长到 '
                              '2027 年 12 月 31 日。若持豁免身分入境，入境前 3 天内要提交 e-Arrival Card。'),
         ('下雨或下雪怎么办？', '灯光节照常亮灯，出租车点也在雨雪中运营。市集在户外，清溪川沿线的'
@@ -955,6 +1140,15 @@ PAGES['cn'] = {
     ],
     'src_h': '资料来源',
     'src': [
+        ('12/14 16:35', 'KORAIL（韩联社）', 'https://www.yna.co.kr/view/AKR20261214158800004',
+         '吊车撞倒放鹤至仓洞间电车线，议政府至仓洞双向停运；涟川至议政府与仓洞至仁川・天安'
+         '维持行驶'),
+        ('12/14 18:19', 'Korea JoongAng Daily',
+         'https://www.koreajoongangdaily.com/korea/seoul-line-1-trains-disrupted-after-moving-truck-topples-onto-tracks/13022562',
+         '17:57 请求吊车支援，约 40 分钟后到场；部分列车以单线交替通过'),
+        ('12/14 18:33', 'Financial News（KORAIL 发布）',
+         'https://www.fnnews.com/news/202612141831271779',
+         '18:33 仍在停运，抢修人员在现场，恢复时间未定'),
         ('12/10 16:44', '首尔市 — 内孙安', SRC['seoul_light'],
          '首尔光化门灯光节 12/11–1/10、18:00–23:00；立面 18:00 起每 30 分钟一晚 10 场、最后 22:30，'
          '至 1/3；市厅观景台夜间开放 12/11–2/9，周日也开'),
@@ -982,29 +1176,36 @@ PAGES['cn'] = {
 
 PAGES['es'] = {
     'path': 'es/alerts/index.html', 'lang_attr': 'es', 'locale': 'es_ES',
-    'title': 'Seúl: luces de Gwanghwamun gratis hasta el 10 de enero',
-    'desc': ('Las luces de Gwanghwamun y su mercado, cada noche de 18:00 a 23:00 del 11 dic al '
-             '10 de enero, gratis. Autobuses y taxis nocturnos hasta fin de año.'),
+    'title': 'Línea 1 cortada entre Changdong y Uijeongbu desde las 16:35',
+    'desc': ('La línea 1 está cortada entre Changdong y Uijeongbu desde las 16:35, cuando un camión '
+             'tiró la catenaria en Banghak. El centro y el tren al aeropuerto, normales.'),
     'kicker': 'Korea Travel Bible · avisos de viaje',
-    'h1': 'Seúl, {es_day}: las luces se encienden cada noche hasta el 10 de enero',
-    'sub': 'Revisado el {es_long}, {time} KST. Las luces de Gwanghwamun se '
-           'encendieron el 11 de diciembre y siguen cada noche de 18:00 a 23:00 hasta el 10 de '
-           'enero, gratis y sin entrada; el mercado ocupa el lado sur de la plaza hasta las 22:00 '
-           '(22:30 viernes y sábado). Vienen dos fechas: el jueves 17 de diciembre Asiana pasa a '
-           'Korean Air y el viernes 18 abre la pista de hielo de Seoul Plaza. El plan nocturno de '
-           'fin de año sigue en paralelo: paradas de taxi en cuatro estaciones los días 17, 18 y 24 '
-           'de diciembre, el último autobús a la 01:00 en 87 rutas desde el 17 y 28 autobuses búho '
-           'más. La huelga de trenes sigue desconvocada.',
-    'badge': 'CADA NOCHE — GRATIS',
-    'calm': True,
-    'status_b': 'La quinta edición de Seoul Light Gwanghwamun se encendió el 11 de diciembre y '
-                'ilumina la puerta y el lado norte de la plaza cada noche hasta el 10 de enero: seis '
-                'obras de fachada hechas para la propia puerta, esculturas de luz por la plaza y un '
-                'mercadillo navideño en el lado sur. No hace falta entrada ni reserva. Lo que cambia '
-                'esta semana está alrededor: el jueves 17 de diciembre Asiana pasa a Korean Air y el '
-                'plan nocturno entra en su tramo fuerte, con paradas de taxis esa noche y el último '
-                'autobús de 87 rutas a la 01:00; el viernes 18 abre la pista de hielo de Seoul Plaza.',
+    'h1': 'Seúl, {es_day}: la línea 1 está cortada de Changdong a Uijeongbu',
+    'sub': 'Revisado el {es_long}, {time} KST. A las 16:35 el camión con escalera de una mudanza '
+           'cayó sobre la catenaria entre Banghak y Changdong y KORAIL cortó la circulación en ambos '
+           'sentidos en las siete estaciones de Changdong a Uijeongbu; a las {time} el equipo seguía '
+           'en el lugar y no había hora de reapertura. Todo lo que queda al sur de Changdong no '
+           'cambia: Changdong, la estación de Seúl, City Hall, Jongno, Dongdaemun y el tren del '
+           'aeropuerto a Gimpo e Incheon. Las luces y el mercado de Gwanghwamun siguen esta noche '
+           'como estaba previsto.',
+    'badge': 'CORTADA DESDE LAS 16:35 — CHANGDONG ↔ UIJEONGBU',
+    'calm': False,
+    'status_b': 'Un camión con escalera de una mudanza volcó sobre la catenaria entre Banghak y '
+                'Changdong a las 16:35 y dejó la vía sin corriente. KORAIL cortó ambos sentidos entre '
+                'Changdong y Uijeongbu —siete estaciones— y el equipo de recuperación sigue '
+                'trabajando; se ha pedido una grúa para retirar el camión. No hay hora de reapertura. '
+                'Es un tramo de la línea 1 y nada más: el centro de Seúl y el tren del aeropuerto no '
+                'están afectados.',
     'status_rows': [
+        ('Línea 1', 'Changdong ↔ Uijeongbu, ambos sentidos: cortada desde las 16:35, trabajos en '
+                    'curso'),
+        ('La causa', 'El camión de la mudanza cayó sobre la catenaria entre Banghak y Changdong a las '
+                     '16:35 y cortó la corriente; nadie resultó herido'),
+        ('Sigue abierto', 'Línea 1 Changdong → estación de Seúl → Incheon y Cheonan; la línea '
+                          'Gyeongwon al norte de Uijeongbu; el tren del aeropuerto; líneas 2 a 9'),
+        ('Para ir al norte', 'Solo por carretera: autobús o taxi de Changdong a Uijeongbu y allí el '
+                             'tren hacia el norte'),
+        ('Compruebe antes', 'la app KORAIL Talk, los avisos de la estación o el 1588-7788'),
         ('17 dic Asiana', 'En tres días el número de vuelo pasa de OZ a KE. La acumulación familiar y '
                              'las millas no acreditadas cierran el 16 a las 18:00, Star Alliance termina a las 23:59, '
                              'y los billetes premio, mejoras, Cash & Miles y cupones de Asiana se paran del 17 a las '
@@ -1027,9 +1228,35 @@ PAGES['es'] = {
         ('Parada de taxi', '23:30–01:00 en Seúl, Yongsan, Gangnam y Suseo — 17, 18 y 24 dic (la noche '
                             'de apertura del 11 ya pasó)'),
         ('Último bus', 'a la 01:00 en 87 rutas desde el 17 dic, salvo domingos y festivos'),
-        ('Trenes', 'normal: la huelga del 10 dic sigue desconvocada, el voto sindical es del 21 al 23 dic'),
+        ('Resto de la red', 'normal: la huelga del 10 dic sigue desconvocada, el voto sindical es '
+                            'del 21 al 23 dic'),
     ],
-    'tl_h': 'Cada noche, hora a hora',
+    'go_h': 'La línea 1 esta noche, estación a estación',
+    'go_lead': 'Siete estaciones quedan entre los dos extremos que sí circulan. Si el plan sigue al '
+                'sur de Changdong, nada cambia.',
+    'go': [
+        ('Changdong', 'La última estación servida desde el sur. Los trenes de la estación de Seúl, '
+                      'Jongno y Dongdaemun terminan o dan la vuelta aquí, y la línea 4 también para en '
+                      'Changdong.'),
+        ('Banghak, Dobong, Dobongsan, Mangwolsa, Hoeryong', 'Cerradas en ambos sentidos desde las '
+                                                            '16:35. Dobongsan es la estación de las rutas de '
+                                                            'senderismo y el enlace con la línea 7: la línea 7 '
+                                                            'sigue llegando, la 1 no.'),
+        ('Uijeongbu', 'Solo por carretera esta noche. Un autobús o un taxi desde Changdong; desde '
+                      'Uijeongbu el tren al norte (Dongducheon, Yeoncheon) sí circula, pero no hay '
+                      'tren directo desde Seúl.'),
+        ('Aeropuerto e Incheon', 'Sin cambios. El tren del aeropuerto va de la estación de Seúl a '
+                                  'Gimpo y a Incheon T1 y T2 por su propia vía; el bus 6001 y las '
+                                  'líneas 5 y 9 tampoco pasan por ahí.'),
+        ('Centro de Seúl', 'Sin cambios: estación de Seúl, City Hall, Jongno 3-ga, Dongdaemun, '
+                           'Myeongdong, Hongdae y los palacios quedan fuera del corte.'),
+        ('Gwanghwamun esta noche', 'Sin cambios: línea 5 hasta Gwanghwamun, y las luces y el mercado '
+                                   'mantienen los horarios de abajo.'),
+        ('Mañana por la mañana', 'No se sabe. Retirar el camión y reparar la catenaria suele llevar '
+                                 'horas, no días, y la grúa llegaba hacia las 18:37; compruebe antes '
+                                 'de un viaje al norte.'),
+    ],
+    'tl_h': 'Las luces y el mercado, hora a hora',
     'tl': [
         ('17:14', 'Atardecer. El mercado y los escaparates ya iluminan la plaza; la puerta se enciende '
                   'a las 18:00.'),
@@ -1149,6 +1376,9 @@ PAGES['es'] = {
          'la web del festival: las obras y los pases.'),
         ('Ocupación en directo', 'https://data.seoul.go.kr/SeoulRtd/map',
          'el mapa de gente en tiempo real de Gwanghwamun y Deoksugung.'),
+        ('KORAIL', 'https://www.korail.com/',
+         'los avisos oficiales de servicio; el centro de atención es el 1588-7788 y el personal de la '
+         'estación habla inglés.'),
         ('TOPIS', 'https://topis.seoul.go.kr/',
          'llegadas de bus, rutas búho y tráfico, del centro de tráfico municipal.'),
         ('Ayuntamiento de Seúl (inglés)', 'https://english.seoul.go.kr/',
@@ -1156,6 +1386,21 @@ PAGES['es'] = {
     ],
     'faq_h': 'Preguntas frecuentes',
     'faq': [
+        ('¿Circula el tren al aeropuerto?', 'Sí. El tren del aeropuerto, de la estación de Seúl a '
+                                            'Gimpo y a Incheon, es una línea aparte que no usa el tramo '
+                                            'cortado, y funciona con normalidad, igual que los autobuses '
+                                            'del aeropuerto.'),
+        ('¿Puedo llegar a Uijeongbu o Dongducheon?', 'Hoy no con la línea 1. Tome un autobús o un '
+                                                     'taxi de Changdong a Uijeongbu y allí el tren hacia el '
+                                                     'norte. Los autocares a Soyosan o a la DMZ salen del centro '
+                                                     'de Seúl, así que pregunte al operador y no al horario.'),
+        ('¿Afecta al resto de Seúl?', 'No. El corte es un tramo de la línea 1 al norte de Changdong. '
+                                      'El centro, los palacios, Myeongdong, Hongdae, Gangnam y el '
+                                      'aeropuerto quedan fuera, y las líneas 2 a 9 funcionan con '
+                                      'normalidad.'),
+        ('¿Estará abierto mañana?', 'KORAIL no lo ha dicho. Hay que retirar el camión con una grúa y '
+                                   'reparar la catenaria: eso suele ser cuestión de horas, no de días. En '
+                                   'cuanto se anuncie la reapertura, esta página lo dirá.'),
         ('¿Hace falta entrada para las luces?', 'No. Seoul Light Gwanghwamun y el mercado son gratis y '
                                                 'sin reserva: se entra andando a la plaza. Solo cobra '
                                                 'la pista de hielo de Seoul Plaza, ₩1.000, que abre el '
@@ -1181,8 +1426,10 @@ PAGES['es'] = {
                                               'el 26 de diciembre: apunte la matrícula y llame al 120.'),
         ('¿Sigue la huelga de trenes?', 'No. La huelga prevista para el 10 de diciembre se desconvocó a '
                                         'las 23:55 del día 9 y desde entonces todo circula con '
-                                        'normalidad. Los afiliados votan del 21 al 23 de diciembre, así '
-                                        'que un nuevo preaviso es posible; esta página lo recogería.'),
+                                        'normalidad, salvo la línea 1 al norte de Changdong esta noche, '
+                                        'que es un accidente y no una huelga. Los afiliados votan del 21 al '
+                                        '23 de diciembre, así que un nuevo preaviso es posible; esta '
+                                        'página lo recogería.'),
         ('¿Necesito K-ETA para entrar?', 'No si viene de los países cubiertos por la exención '
                                          'temporal, que ahora va hasta el 31 de diciembre de 2027 '
                                          '(Ministerio de Justicia, 23 de noviembre). Si entra sin '
@@ -1194,6 +1441,17 @@ PAGES['es'] = {
     ],
     'src_h': 'De dónde viene',
     'src': [
+        ('14 dic, 16:35', 'KORAIL, vía Yonhap', 'https://www.yna.co.kr/view/AKR20261214158800004',
+         'el camión con escalera tiró la catenaria entre Banghak y Changdong; ambos sentidos se '
+         'pararon entre Uijeongbu y Changdong; el tramo al norte hasta Yeoncheon y al sur hasta '
+         'Incheon y Cheonan siguió circulando'),
+        ('14 dic, 18:19', 'Korea JoongAng Daily',
+         'https://www.koreajoongangdaily.com/korea/seoul-line-1-trains-disrupted-after-moving-truck-topples-onto-tracks/13022562',
+         'la grúa se pidió a las 17:57 y llegaba unos 40 minutos después; algunos trenes pasaban el '
+         'tramo por una sola vía, por turnos'),
+        ('14 dic, 18:33', 'Financial News, con datos de KORAIL',
+         'https://www.fnnews.com/news/202612141831271779',
+         'a las 18:33 seguía cortada, equipo en el lugar, sin hora de reapertura'),
         ('10 dic, 16:44', 'Ayuntamiento de Seúl — naesohnan', SRC['seoul_light'],
          'Seoul Light Gwanghwamun 11 dic – 10 ene, 18:00–23:00; fachada cada 30 minutos desde las '
          '18:00, diez pases, último a las 22:30, hasta el 3 de enero; mirador del Ayuntamiento 11 dic – '
@@ -1418,6 +1676,19 @@ def build_page(lang):
     b.append('  </dl>')
     b.append('</section>')
 
+    # the disruption, station by station — only the issues that carry one
+    if p.get('go'):
+        b.append('<section>')
+        b.append(f'  <h2>🚉 {esc(p["go_h"])}</h2>')
+        b.append('  <div class="card">')
+        b.append(f'    <p class="lead">{plain(p["go_lead"])}</p>')
+        b.append('    <ul class="list aff">')
+        for nm, tx in p['go']:
+            b.append(f'      <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
+        b.append('    </ul>')
+        b.append('  </div>')
+        b.append('</section>')
+
     # timeline
     b.append('<section>')
     b.append(f'  <h2><span class="n">1</span>{esc(p["tl_h"])}</h2>')
@@ -1575,16 +1846,16 @@ FEED = """<?xml version="1.0" encoding="UTF-8"?>
   <title>Korea Travel Bible — travel alerts</title>
   <link>https://koreatravelbible.com/en/alerts/</link>
   <atom:link href="https://koreatravelbible.com/alerts/feed.xml" rel="self" type="application/rss+xml"/>
-  <description>Announced strikes, closures, festivals and same-day changes that affect a trip to Korea. Checked each morning at 06:30 KST; the newest check is the newest item.</description>
+  <description>Announced strikes, closures, accidents and same-day changes that affect a trip to Korea. Checked each morning at 06:30 KST, and again when something breaks: the newest check is the newest item.</description>
   <language>en</language>
   <lastBuildDate>{rss_date}</lastBuildDate>
   <item>
-    <title>Seoul Light Gwanghwamun is on every night to 10 January, free — and the year-end late-night plan runs on</title>
+    <title>Line 1 is suspended between Changdong and Uijeongbu after a truck hit the overhead line</title>
     <link>https://koreatravelbible.com/en/alerts/</link>
     <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>
     <pubDate>{rss_date}</pubDate>
     <category>seoul</category>
-    <description>Seoul Light Gwanghwamun opened at 18:00 on 11 December on Gwanghwamun Square and runs every night to 10 January, 18:00–23:00, free and with no booking; the Gwanghwamun Market fills the south side of the square to 22:00 (22:30 on Friday and Saturday) over the same dates. The media facade on the gate plays every 30 minutes from 18:00, ten shows a night, the last starting 22:30, and only until 3 January. The City Hall sky observatory keeps night hours to 9 February, Sundays included. From the same evening Seoul runs its year-end late-night plan: temporary taxi stands at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00 on 11, 17, 18 and 24 December; from 17 to 31 December the last bus on 87 routes through 11 hubs moves to 01:00, Sundays and public holidays excepted; and owl buses go from 140 to 168 a night, Tuesday to Saturday. The rail strike set for 10 December stays called off, with the union's vote still pending.</description>
+    <description>At 16:35 on 14 December a moving company's ladder truck came down on the overhead line between Banghak and Changdong stations and cut the power, and KORAIL stopped trains in both directions on the seven stations from Changdong to Uijeongbu. Its recovery team was still at the site at 18:40 with a crane called to lift the truck; no reopening time has been given. Line 1 south of Changdong — Seoul Station, City Hall, Jongno, Dongdaemun — runs normally, as does the Gyeongwon line north of Uijeongbu, the Airport Railroad to Gimpo and Incheon, and lines 2 to 9. For Uijeongbu and beyond, cross the gap by bus or taxi from Changdong, then take the train north. Gwanghwamun's lights and market are on tonight as planned.</description>
   </item>
 </channel>
 </rss>
