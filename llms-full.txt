@@ -106,11 +106,11 @@ carries unless its own line says otherwise.
 
 ## Travel alerts — the dated issue timeline (5)
 
-- [首尔地铁1号线 仓洞至议政府 停运，市区正常](https://cn.koreatravelbible.com/alerts/) — 首尔地铁1号线 16:35 因放鹤至仓洞间有吊车倒向电车线，仓洞至议政府 7 站双向停运。首尔市中心与机场铁道正常驶行。 (updated 2026-12-14)
-- [Line 1 halted Changdong-Uijeongbu: Seoul and the airport run normally](https://koreatravelbible.com/en/alerts/) — Line 1 trains between Changdong and Uijeongbu stopped at 16:35 when a ladder truck hit the wires at Banghak. Central Seoul and the airport train run normally. (updated 2026-12-14)
-- [Línea 1 cortada entre Changdong y Uijeongbu desde las 16:35](https://koreatravelbible.com/es/alerts/) — La línea 1 está cortada entre Changdong y Uijeongbu desde las 16:35, cuando un camión tiró la catenaria en Banghak. El centro y el tren al aeropuerto, normales. (updated 2026-12-14)
-- [1号線 倉洞〜議政府が運休、ソウル市内は平常](https://koreatravelbible.com/ja/alerts/) — ソウル1号線は16:35、放鶴〜倉洞間でトラックが架線に倒れ、倉洞〜議政府の7駅が上下線運休。市内中心部と空港鉄道は平常運転。 (updated 2026-12-14)
-- [首爾地鐵1號線 倉洞至議政府 停駛，市區正常](https://koreatravelbible.com/tw/alerts/) — 首爾地鐵1號線 16:35 因放鶴至倉洞間有吊車倒向電車線，倉洞至議政府 7 站雙向停駛。首爾市中心與機場鐵道正常行駛。 (updated 2026-12-14)
+- [首尔地铁1号线 21:11 恢复，仓洞至议政府重新通车](https://cn.koreatravelbible.com/alerts/) — 首尔地铁1号线 21:11 起恢复仓洞至议政府双向行驶；16:35 有吊车倒向放鹤至仓洞间电车线，该段停运约 4 小时 36 分。 (updated 2026-12-14)
+- [Line 1 reopened at 21:11: Changdong-Uijeongbu runs again](https://koreatravelbible.com/en/alerts/) — Line 1 is running again between Changdong and Uijeongbu from 21:11; a ladder truck had brought the wires down at Banghak at 16:35. (updated 2026-12-14)
+- [Línea 1 reabierta a las 21:11: Changdong-Uijeongbu circula](https://koreatravelbible.com/es/alerts/) — La línea 1 vuelve a circular entre Changdong y Uijeongbu desde las 21:11; un camión con escalera había tirado la catenaria en Banghak a las 16:35. (updated 2026-12-14)
+- [1号線 21:11に運転再開、倉洞〜議政府が動く](https://koreatravelbible.com/ja/alerts/) — 1号線は21:11、倉洞〜議政府の上下線が運転を再開しました。16:35に放鶴〜倉洞間ではしご車が架線を倒して以来の運休でした。 (updated 2026-12-14)
+- [首爾地鐵1號線 21:11 復駛，倉洞至議政府恢復行駛](https://koreatravelbible.com/tw/alerts/) — 首爾地鐵1號線 21:11 起恢復倉洞至議政府雙向行駛；16:35 有吊車倒向放鶴至倉洞間電車線，該段停駛約 4 小時 36 分。 (updated 2026-12-14)
 
 ## Arrival guides in five languages (5)
 
