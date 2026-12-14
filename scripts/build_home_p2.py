@@ -139,7 +139,7 @@ L = {
         viewall='109 处全部', checked='12月14日 已确认', save='收藏: ',
         open_in='在地点列表中打开 {}', credit_rep='示意照片', credit_ill='插画',
         solo_note='只显示一个人也能点的地方。',
-        openn='109 处中 {n} 处',
+        openn='免费 · 免注册',
         route_saved='已存 {n} 处', route_sub='免费・不用注册', route_btn='排今晚的路线',
         sheet_h='今晚路线', sheet_copy='复制分享链接', sheet_nearby='在地点列表打开',
         nav_note='打开 Naver 地图的搜索结果；实际导航请在 Naver 地图 App 点「路线」开始。',

@@ -443,7 +443,22 @@
     ICN2: { p: 'Incheon T2', ic: '✈️', icn: 1 },
     GMP: { p: 'Gimpo', ic: '✈️', icn: 0 }
   };
-  function airName(k) { return (AIR[k] || {}).p || ''; }
+  /* P2-4 (2026-12-15): these three names were hard-coded Korean for every language
+     that was not English, so a Japanese or Spanish reader picked 인천 T1 in a
+     Japanese or Spanish screen. Incheon and Gimpo stay as they are written in
+     Latin script in English and Spanish, and the Chinese and Japanese pages use
+     the local spellings. */
+  var AIRNAME = {
+    en: { ICN1: 'Incheon T1', ICN2: 'Incheon T2', GMP: 'Gimpo' },
+    ja: { ICN1: '仁川 T1', ICN2: '仁川 T2', GMP: '金浦' },
+    tw: { ICN1: '仁川 T1', ICN2: '仁川 T2', GMP: '金浦' },
+    cn: { ICN1: '仁川 T1', ICN2: '仁川 T2', GMP: '金浦' },
+    es: { ICN1: 'Incheon T1', ICN2: 'Incheon T2', GMP: 'Gimpo' }
+  };
+  function airName(k) {
+    var m = AIRNAME[lang] || AIRNAME.en;
+    return m[k] || (AIR[k] || {}).p || '';
+  }
   function transferTip(from, startMin, stay) {
     var g = (stay || '').toLowerCase();
     if (from === 'GMP') return { ic: '🚇', m: 40, txt: lang === 'en' ? 'Subway line 5 or 9 into the city, one T-money tap' : (lang === 'ja' ? '地下鉄5号線か9号線で市内へ、T-moneyで1回' : (lang === 'es' ? 'Metro línea 5 o 9 al centro, un pago con T-money' : '地铁5号线或9号线进城，T-money 刷一次')) };
@@ -856,8 +871,7 @@
     return '<datalist id="kdpAreas">' + out.sort().map(function (a) { return '<option value="' + esc(a) + '"></option>'; }).join('') + '</datalist>';
   }
   function airportOpts(sel) {
-    var o = [['ICN1', 'Incheon T1'], ['ICN2', 'Incheon T2'], ['GMP', 'Gimpo']];
-    if (lang !== 'en') o = [['ICN1', '인천 T1'], ['ICN2', '인천 T2'], ['GMP', '김포']];
+    var o = [['ICN1', airName('ICN1')], ['ICN2', airName('ICN2')], ['GMP', airName('GMP')]];
     return o.map(function (p) {
       return '<option value="' + p[0] + '"' + (sel === p[0] ? ' selected' : '') + '>' + esc(p[1]) + '</option>';
     }).join('');

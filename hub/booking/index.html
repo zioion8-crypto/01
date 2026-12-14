@@ -231,8 +231,8 @@
 </footer>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215e" defer></script>
-<script src="/assets/ktb-static-i18n.js?v=20261215e" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215f" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261215f" defer></script>
 <script>
 (function(){
 "use strict";
@@ -267,11 +267,26 @@ function paint(){
   for(var j=0;j<ls.length;j++)ls[j].setAttribute("aria-pressed",ls[j].getAttribute("data-l")===lang?"true":"false");
   var pl=document.getElementById("placesLink");
   if(pl)pl.setAttribute("href","/hub/nearby/"+(lang==="en"?"":(lang==="cn"?"cn/":lang+"/")));
+  /* P2-7 (2026-12-15): the footer's link to the tools and the house banner went to
+     the English screens; on a Japanese, Chinese or Spanish page they now carry the
+     language the reader is in. */
+  var navLinks=document.querySelectorAll('footer a[href^="/tools/"], footer a[href^="/hub/nearby/"], a.ktb-hb');
+  for(var nl=0;nl<navLinks.length;nl++){
+    var h=navLinks[nl].getAttribute("href").replace(/[?&]lang=(en|ja|tw|cn|es)\b/g,"");
+    if(h.indexOf("/hub/nearby/")===0){navLinks[nl].setAttribute("href","/hub/nearby/"+(lang==="en"?"":(lang==="cn"?"cn/":lang+"/")));continue;}
+    navLinks[nl].setAttribute("href",h+(lang==="en"?"":(h.indexOf("?")>-1?"&":"?")+"lang="+lang));
+  }
 }
 var box=document.getElementById("langs");
 [["en","EN"],["es","ES"],["ja","日本語"],["tw","繁中"],["cn","简体"]].forEach(function(p){
   var b=document.createElement("button");b.type="button";b.textContent=p[1];b.setAttribute("data-l",p[0]);
-  b.addEventListener("click",function(){lang=p[0];paint();});
+  /* 2026-12-15 (P1-1): the address keeps the chosen language too — the bottom bar
+     reads ?lang= before <html lang>, so without this it came back in the old one,
+     and a shared link opened the old language as well. */
+  b.addEventListener("click",function(){
+    lang=p[0];paint();
+    if(window.KTB_TABBAR&&window.KTB_TABBAR.setLang)window.KTB_TABBAR.setLang(lang);
+  });
   box.appendChild(b);
 });
 /* one event per tap on a partner card: which situation, which partner — never who */

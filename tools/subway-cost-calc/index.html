@@ -1263,6 +1263,9 @@ function render(){
 
 function i18nPaint(){
   document.documentElement.lang=lang;
+  /* P2-1 (2026-12-15): the footer nav's screen-reader name follows the language too. */
+  var fnav=document.querySelector("footer.ktb-legal nav");
+  if(fnav)fnav.setAttribute("aria-label",({en:"Site information",ja:"サイト情報",tw:"網站資訊",cn:"网站信息",es:"Información del sitio"})[lang]||"Site information");
   applyMeta();
   var els=document.querySelectorAll("[data-i18n]");
   for(var i=0;i<els.length;i++){
@@ -1285,11 +1288,24 @@ function exitLinks(){
   if(p)p.setAttribute("href","https://www.creem.io/payment/prod_2oLSTfGdGMXq5vryOHTvOo");
 }
 
+/* 2026-12-15 (P1-1): the language button now writes ?lang= as well, so the bottom
+   bar (which reads ?lang= first) switches with the page instead of staying behind. */
+function syncLangURL(L){
+  try{
+    if(window.KTB_TABBAR&&window.KTB_TABBAR.setLang){window.KTB_TABBAR.setLang(L);return;}
+    var keep=(location.search||"").replace(/^\?/,"").split("&").filter(function(p){
+      return p&&!/^lang=(en|ja|tw|cn|es)$/.test(p);
+    });
+    if(L&&L!=="en")keep.push("lang="+L);
+    history.replaceState(null,"",location.pathname+(keep.length?"?"+keep.join("&"):"")+location.hash);
+  }catch(e){}
+}
+
 (function(){
   var box=document.getElementById("langs");
   [["en","EN"],["es","ES"],["ja","日本語"],["tw","繁中"],["cn","简中"]].forEach(function(p){
     var b=document.createElement("button");b.type="button";b.textContent=p[1];b.setAttribute("data-l",p[0]);
-    b.addEventListener("click",function(){lang=p[0];i18nPaint();});
+    b.addEventListener("click",function(){lang=p[0];i18nPaint();syncLangURL(lang);});
     box.appendChild(b);
   });
 })();
@@ -1325,7 +1341,7 @@ window.addEventListener("ktbcta:ready",function(){ try{ render(); }catch(e){} })
 <script src="/assets/ktb-pdf-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
 <script src="/assets/ktb-tool-pass-cta.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215e" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215f" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
 <style>
@@ -1359,6 +1375,6 @@ window.addEventListener("ktbcta:ready",function(){ try{ render(); }catch(e){} })
 </footer>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261215a" defer></script>
-<script src="/assets/ktb-static-i18n.js?v=20261215e" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261215f" defer></script>
 </body>
 </html>

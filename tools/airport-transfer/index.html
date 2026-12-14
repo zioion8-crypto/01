@@ -304,10 +304,24 @@ function paint(){
   build();
 }
 (function(){
-  var box=document.getElementById("langs");
+  /* 2026-12-15 (P1-1): the language switch writes ?lang= too — the bottom bar reads
+   that parameter first, so without this it stays in the previous language and a
+   shared link opens the old one. */
+function ktbSyncLangURL(L){
+  try{
+    if(window.KTB_TABBAR&&window.KTB_TABBAR.setLang){window.KTB_TABBAR.setLang(L);return;}
+    var keep=(location.search||"").replace(/^\?/,"").split("&").filter(function(p){
+      return p&&!/^lang=(en|ja|tw|cn|es)$/.test(p);
+    });
+    if(L&&L!=="en")keep.push("lang="+L);
+    history.replaceState(null,"",location.pathname+(keep.length?"?"+keep.join("&"):"")+location.hash);
+  }catch(e){}
+}
+
+var box=document.getElementById("langs");
   [["en","EN"],["ja","日本語"],["tw","繁中"],["cn","简中"],["es","ES"]].forEach(function(p){
     var b=document.createElement("button");b.type="button";b.textContent=p[1];b.setAttribute("data-l",p[0]);
-    b.addEventListener("click",function(){lang=p[0];paint();});box.appendChild(b);
+    b.addEventListener("click",function(){lang=p[0];paint();ktbSyncLangURL(lang);});box.appendChild(b);
   });
 })();
 document.getElementById("areas").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;state.area=b.getAttribute("data-a");build();});
@@ -325,7 +339,7 @@ paint();
 </script>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215e" defer></script>
-<script src="/assets/ktb-static-i18n.js?v=20261215e" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215f" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261215f" defer></script>
 </body>
 </html>

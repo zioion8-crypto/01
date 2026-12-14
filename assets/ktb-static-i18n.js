@@ -25,6 +25,7 @@
       hbS: 'No pass · no account · the 109-pin map file (.kml) is free too',
       hbGo: 'Open the 109 →',
       privacy: 'Privacy Policy', terms: 'Terms', about: 'About', contact: 'Contact',
+      navA: 'Site information',
       aff: '<b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. All 109 places, the 39 Korean lines and the map file are free.',
       ads: '<b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.'
     },
@@ -34,6 +35,7 @@
       hbS: 'Sin pase · sin cuenta · el mapa de 109 puntos (.kml) también es gratis',
       hbGo: 'Abrir los 109 →',
       privacy: 'Privacidad', terms: 'Condiciones', about: 'Quiénes somos', contact: 'Contacto',
+      navA: 'Información del sitio',
       aff: '<b>Aviso de afiliación:</b> algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son enlaces de afiliado: si reservas desde uno, podemos ganar una pequeña comisión y el precio que pagas sigue siendo el mismo. Los 109 lugares, las 39 frases en coreano y el archivo de mapa son gratis.',
       ads: '<b>Sin scripts de publicidad:</b> este sitio no tiene red publicitaria ni escribe cookies de anuncios; ninguna página carga un script de anuncios. Se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la <a href="/privacy.html">política de privacidad</a>.'
     },
@@ -43,6 +45,7 @@
       hbS: 'パス不要 · アカウント不要 · 109ピンの地図ファイル（.kml）も無料',
       hbGo: '109か所を開く →',
       privacy: 'プライバシーポリシー', terms: '利用規約', about: '運営について', contact: 'お問い合わせ',
+      navA: 'サイト情報',
       aff: '<b>アフィリエイト表記：</b>このページの一部の予約リンク（Klook・KKday・Trip.com・GetYourGuide・Creatrip・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに少額の手数料が入り、あなたの支払う価格は変わりません。109か所、韓国語39フレーズ、地図ファイルは無料です。',
       ads: '<b>広告スクリプトなし：</b>当サイトは広告ネットワークを持たず、広告Cookieも書きません。広告スクリプトを読み込むページはありません。アフィリエイトリンクで無料を続けており、各リンクにはスポンサー表示があります。詳細は<a href="/privacy.html">プライバシーポリシー</a>へ。'
     },
@@ -52,6 +55,7 @@
       hbS: '免通行證 · 免帳號 · 109 釘點地圖檔（.kml）也免費',
       hbGo: '打開 109 處 →',
       privacy: '隱私權政策', terms: '服務條款', about: '關於本站', contact: '聯絡我們',
+      navA: '網站資訊',
       aff: '<b>聯盟連結說明：</b>本頁部分預訂連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）為聯盟連結，透過它們預訂時本站可能獲得少量佣金，你付的價格不變。109 處地點、39 句韓語與地圖檔皆為免費。',
       ads: '<b>沒有廣告腳本：</b>本站沒有廣告聯播網，也不寫廣告 Cookie，沒有任何頁面載入廣告腳本。網站靠聯盟連結維持免費，每個連結都標示為贊助。詳見<a href="/privacy.html">隱私權政策</a>。'
     },
@@ -61,6 +65,7 @@
       hbS: '免通行证 · 免账号 · 109 钉点地图文件（.kml）也免费',
       hbGo: '打开 109 处 →',
       privacy: '隐私政策', terms: '服务条款', about: '关于本站', contact: '联系我们',
+      navA: '网站信息',
       aff: '<b>联盟链接说明：</b>本页部分预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）为联盟链接，通过这些链接预订时本站可能获得少量佣金，你付的价格不变。109 处地点、39 句韩语与地图文件均免费。',
       ads: '<b>没有广告脚本：</b>本站没有广告网络，也不写广告 Cookie，没有任何页面加载广告脚本。网站依靠联盟链接维持免费，每个链接都标注为赞助。详见<a href="/privacy.html">隐私政策</a>。'
     }
@@ -79,9 +84,39 @@
     return 'en';
   }
 
+  /* The two blocks as the page shipped them: switching back to English puts them back,
+     so ES → EN does not leave the Spanish banner and footer painted over the English
+     ones (2026-12-15). A page that is opened in a non-English language is captured with
+     an empty snapshot — its markup is not the English one any more — so English is
+     then painted from S.en instead of restored. */
+  var original = null;
+  function capture() {
+    if (original) return;
+    if (lang() !== 'en') { original = { hb: null, foot: null, navA: null }; return; }
+    var hb = document.querySelector('.ktb-hb');
+    var foot = document.querySelector('footer.ktb-legal');
+    var nav = foot ? foot.querySelector('nav') : null;
+    original = {
+      hb: hb ? hb.innerHTML : null,
+      foot: foot ? foot.innerHTML : null,
+      navA: nav ? nav.getAttribute('aria-label') : null
+    };
+  }
+  function restore() {
+    var hb = document.querySelector('.ktb-hb');
+    var foot = document.querySelector('footer.ktb-legal');
+    if (hb && original.hb != null) hb.innerHTML = original.hb;
+    if (foot && original.foot != null) {
+      foot.innerHTML = original.foot;
+      var nav = foot.querySelector('nav');
+      if (nav && original.navA != null) nav.setAttribute('aria-label', original.navA);
+    }
+  }
+
   function paint() {
     var L = lang(), s = S[L] || S.en;
-    if (L === 'en') return;                       /* the HTML already says it */
+    capture();
+    if (L === 'en') { restore(); if (original.foot != null) return; }
 
     var hb = document.querySelector('.ktb-hb');
     if (hb) {
@@ -101,6 +136,11 @@
 
     var foot = document.querySelector('footer.ktb-legal');
     if (foot) {
+      /* P2-1 (2026-12-15): the nav carried aria-label="Site information" in English on
+         every page, so a screen reader announced the footer in a language the page was
+         not in. */
+      var nav = foot.querySelector('nav');
+      if (nav && s.navA) nav.setAttribute('aria-label', s.navA);
       var map = { '/privacy.html': 'privacy', '/terms.html': 'terms', '/about.html': 'about', '/contact.html': 'contact' };
       var as = foot.querySelectorAll('nav a');
       for (var a = 0; a < as.length; a++) {

@@ -183,10 +183,31 @@
     }
   }
 
+  /* 2026-12-15 (P1-1): a header language button repainted the page but left the
+     address alone, and lang() reads ?lang= before <html lang> — so the bar came
+     back in the language the URL still named. A tool's language button now calls
+     this once and all three move together: the address, <html lang> (the page
+     sets it), and this bar. English drops the parameter instead of writing
+     ?lang=en, so a shared link stays the plain address. */
+  function setLang(L) {
+    L = (L || '').toLowerCase();
+    if (["en", "ja", "tw", "cn", "es"].indexOf(L) === -1) L = "en";
+    try {
+      var keep = (document.location.search || '').replace(/^\?/, '').split('&').filter(function (p) {
+        return p && !/^lang=(en|ja|tw|cn|es)$/.test(p);
+      });
+      if (L !== 'en') keep.push('lang=' + L);
+      history.replaceState(null, '', document.location.pathname +
+        (keep.length ? '?' + keep.join('&') : '') + document.location.hash);
+    } catch (e) { }
+    render();
+  }
+
   function boot() {
     render();
     window.addEventListener('hashchange', mark);
     window.addEventListener('pageshow', mark);
+    window.addEventListener('popstate', render);
     if (window.MutationObserver) {
       new MutationObserver(function () { render(); })
         .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
@@ -199,5 +220,5 @@
     boot();
   }
 
-  window.KTB_TABBAR = { render: render, mark: mark };
+  window.KTB_TABBAR = { render: render, mark: mark, setLang: setLang };
 })();

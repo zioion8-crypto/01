@@ -230,11 +230,12 @@
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides are sold through Creem; all 109 places, the 39 Korean lines and the map file are free.</p>
   <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p class="ktb-sitenav"><a href="/hub/booking/">Booking — flight, bed, ride</a> · <a href="/hub/nearby/">The 109 places</a> · <a href="/tools/">All free tools</a></p>
 </footer>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
 <script src="/assets/ktb-pdf-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215e" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215f" defer></script>
 <script src="/assets/ktb-tool-pass-cta.js?v=20261215a" defer></script>
 <script>
 (function(){
@@ -670,11 +671,25 @@ function applySit(){
   for(var c=0;c<chips.length;c++)chips[c].setAttribute("aria-pressed",chips[c].getAttribute("data-sit")===sit?"true":"false");
 }
 
+/* 2026-12-15 (P1-1): the language switch writes ?lang= too — the bottom bar reads
+   that parameter first, so without this it stays in the previous language and a
+   shared link opens the old one. */
+function ktbSyncLangURL(L){
+  try{
+    if(window.KTB_TABBAR&&window.KTB_TABBAR.setLang){window.KTB_TABBAR.setLang(L);return;}
+    var keep=(location.search||"").replace(/^\?/,"").split("&").filter(function(p){
+      return p&&!/^lang=(en|ja|tw|cn|es)$/.test(p);
+    });
+    if(L&&L!=="en")keep.push("lang="+L);
+    history.replaceState(null,"",location.pathname+(keep.length?"?"+keep.join("&"):"")+location.hash);
+  }catch(e){}
+}
+
 function boot(){
   var box=document.getElementById("langs");
   [["en","EN"],["es","ES"],["ja","日本語"],["tw","繁中"],["cn","简体"]].forEach(function(p){
     var b=document.createElement("button");b.type="button";b.textContent=p[1];b.setAttribute("data-l",p[0]);
-    b.addEventListener("click",function(){lang=p[0];paintText();paintRecent();});
+    b.addEventListener("click",function(){lang=p[0];paintText();paintRecent();ktbSyncLangURL(lang);});
     box.appendChild(b);
   });
   var sits=document.getElementById("sits");
@@ -695,6 +710,6 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 else boot();
 })();
 </script>
-<script src="/assets/ktb-static-i18n.js?v=20261215e" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261215f" defer></script>
 </body>
 </html>

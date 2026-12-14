@@ -661,9 +661,9 @@ emptyShop:"まだ何も選ばれていません。探しているものをタッ
 taxiNote:"料金はメーター制で、高速の通行料は通常メーターとは別に払います。ソウルのタクシーは海外のVisa・Mastercardが使えることがほとんどですが、地方の古い車は現金を言われることがあります。貼り付けた住所は端末の外に出ません。",
 pharmNote:"韓国の薬局では、鎮痛剤・風邪薬・胃腸薬・アレルギー薬などの日常薬が処方せんなしで買えます。薬剤師が渡して飲み方を説明してくれます。症状が強い・長引くときは、病院に行くべきか薬剤師に聞いてください。",
 shopNote:"オリーブヤングは繁華街にほぼ必ずあるドラッグストア系コスメ店で、店員が棚まで案内してくれます。免税（タックスリファンド）は支払い前にレジでパスポートを見せてください。最低購入額と手続きは店舗によって違います。",
-faq4q:"タクシーや薬局でもこのカードは使えますか。",
+faq4q:"タクシーや薬局でもこのカードは使えますか？",
 faq4a:"はい。タクシーのタブは運転手向け（住所を大きく・ここで停車・トランク・海外カード・T-money・通行料）、薬局のタブは症状と薬を平易な韓国語で書いています。読み上げずに画面を指してください。相手が読むのは韓国語の行です。",
-faq5q:"バスの運賃は現金で払えますか。降りる場所を運転手に伝えるには？",
+faq5q:"バスの運賃は現金で払えますか？ 降りる場所を運転手に伝えるには？",
 faq5a:"ソウルの多くの路線では払えません（396路線中183路線が現金不可）。先にカードへチャージし、バスのタブを見せてください：이 버스 서울역 가나요? 내릴 때 알려주세요（このバスはソウル駅に行きますか、降りるときに教えてください）。前の扉で乗車タッチ、後ろの扉で降車タッチをすると乗り継ぎ割引が効きます。",
 cardLabel:"店員に見せてください",copy:"コピー",speak:"読み上げ",clear:"消す",
 hint:"コピーで韓国語のテキストがクリップボードに入ります。読み上げは端末の韓国語音声を使います。アカウント不要で、作った文は端末の外に出ません。",
@@ -672,9 +672,9 @@ allergyNote:"注文の前に画面を見せてください。書いた一文は�
 note:"一般的なレストラン韓国語で、店員が毎日聞く言い方です。ルールは変わります。これは情報で、予約や翻訳のサービスではありません。",
 empty:"まだ何も選ばれていません。下の料理・辛さ・アレルギーをタップしてください。",
 none:"韓国語をコピー",ask:"この画面を店員に見せてください。読まれるのは韓国語の行です。",
-faq1q:"無料ですか。韓国の電話番号は必要ですか。",faq1a:"無料で、アカウントも電話番号もインストールも不要です。ブラウザの1ページで、すべて端末内で動きます。",
-faq2q:"ネットなしでも使えますか。",faq2a:"一度読み込めば、タップとコピーはオフラインでも動きます。読み上げは端末の韓国語音声が必要です。なければ韓国語の文字を見せてください。",
-faq3q:"店員に通じますか。",faq3a:"平易で実際に使われている韓国語です。英語が通じない場合があるので、読み上げより画面を見せてください。",
+faq1q:"無料ですか？ 韓国の電話番号は必要ですか？",faq1a:"無料で、アカウントも電話番号もインストールも不要です。ブラウザの1ページで、すべて端末内で動きます。",
+faq2q:"ネットなしでも使えますか？",faq2a:"一度読み込めば、タップとコピーはオフラインでも動きます。読み上げは端末の韓国語音声が必要です。なければ韓国語の文字を見せてください。",
+faq3q:"店員に通じますか？",faq3a:"平易で実際に使われている韓国語です。英語が通じない場合があるので、読み上げより画面を見せてください。",
 allTools:"無料ツール一覧",freeSheet:"109か所と地図ファイル（無料）",esHub:"スペイン語ガイド",
 exitK:"次の一歩",exitT:"この旅を3つの形で",
 exitD:"全109か所・全ツール・地図ファイルが無料です — パスもサブスクもコードもありません。",
@@ -939,6 +939,10 @@ function paintI18n(){
   }
   btnCopy.textContent=t("copy");btnSpeak.textContent=t("speak");btnClear.textContent=t("clear");
   var lb=document.getElementById("langs");if(lb)lb.setAttribute("aria-label",t("langLabel"));
+  /* P2-1 (2026-12-15): the footer nav was announced as "Site information" in English
+     on every language — the one string a screen reader read in the wrong language. */
+  var fnav=document.querySelector("footer.ktb-legal nav");
+  if(fnav)fnav.setAttribute("aria-label",NAVARIA[lang]||NAVARIA.en);
   var labs=document.getElementById("langs").children;
   for(var j=0;j<labs.length;j++)labs[j].setAttribute("aria-pressed",labs[j].getAttribute("data-l")===lang?"true":"false");
   syncTabs();
@@ -1038,6 +1042,9 @@ function paintFavChips(){
   document.querySelectorAll(".ds-favchip").forEach(function(h){
     var on = isFav(h.getAttribute("data-fav-id"));
     h.setAttribute("aria-pressed", on ? "true" : "false");
+    /* P2-2 (2026-12-15): the heart was labelled once, when the chips were built, so
+       a screen reader kept hearing the previous language after a switch. */
+    h.setAttribute("aria-label", t("favAdd"));
   });
 }
 function railHTML(ids){
@@ -1153,6 +1160,9 @@ function buildChips(){
 }
 
 function byId(id){for(var i=0;i<P.length;i++){if(P[i].id===id)return P[i];}return null;}
+
+/* the footer nav's screen-reader name, per language (P2-1, 2026-12-15) */
+var NAVARIA={en:"Site information",ja:"サイト情報",tw:"網站資訊",cn:"网站信息",es:"Información del sitio"};
 
 function selectedList(){
   var out=[],gs=ORDER[tab]||[];
@@ -1277,6 +1287,20 @@ if(destEl){
   }
 })();
 
+/* 2026-12-15 (P1-1): switching the language left ?lang= naming the old one, so the
+   bottom bar (which reads ?lang= first) came back in that language. The address now
+   follows the switch, and the bar redraws with it. */
+function syncLangURL(L){
+  try{
+    if(window.KTB_TABBAR&&window.KTB_TABBAR.setLang){window.KTB_TABBAR.setLang(L);return;}
+    var keep=(location.search||"").replace(/^\?/,"").split("&").filter(function(p){
+      return p&&!/^lang=(en|ja|tw|cn|es)$/.test(p);
+    });
+    if(L&&L!=="en")keep.push("lang="+L);
+    history.replaceState(null,"",location.pathname+(keep.length?"?"+keep.join("&"):"")+location.hash);
+  }catch(e){}
+}
+
 (function(){
   var box=document.getElementById("langs");
   LANGS.forEach(function(p){
@@ -1290,6 +1314,7 @@ if(destEl){
         if(p2)cs[i].lastChild.textContent=p2[lang]||p2.en;
       }
       render();
+      syncLangURL(lang);
     });
     box.appendChild(b);
   });
@@ -1321,7 +1346,7 @@ window.addEventListener("hashchange",function(){
 </script>
 <script src="/assets/ktb-pdf-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215e" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215f" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
 <style>

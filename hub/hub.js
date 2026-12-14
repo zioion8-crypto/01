@@ -129,6 +129,20 @@
       var tk = document.documentElement.getAttribute('data-title-key');
       if (tk) document.title = self.t(tk);
 
+      /* P2-7 (2026-12-15): a footer link that points at a single-address page (the
+         booking page, a tool) carries the language this screen is in — ?lang= for the
+         tools and the booking page, a path for the map. No other link is touched. */
+      var lpath = document.querySelectorAll('a[data-langpath]');
+      for (var lp = 0; lp < lpath.length; lp++) {
+        var base = lpath[lp].getAttribute('data-langpath');
+        var code = l === 'zh' ? 'tw' : l;
+        if (base.indexOf('/hub/nearby') === 0) {
+          lpath[lp].setAttribute('href', base + (code === 'en' ? '' : code + '/'));
+        } else {
+          lpath[lp].setAttribute('href', base + (code === 'en' ? '' : '?lang=' + code));
+        }
+      }
+
       var lb = document.querySelectorAll('[data-langbar] button');
       for (var b = 0; b < lb.length; b++) {
         lb[b].setAttribute('aria-pressed', lb[b].getAttribute('data-lang') === l ? 'true' : 'false');
