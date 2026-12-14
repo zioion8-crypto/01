@@ -1,0 +1,309 @@
+
+/* every page in the system measures a box the same way: the tool pages used to
+   carry their own `*{box-sizing:border-box}` reset and the hub shipped without
+   one, so width:100% plus padding pushed the saved bar and the tab bar 16px
+   past 390. One rule here, for any page that wears ds-page or ds-tool. */
+body.ds-page *,body.ds-page *::before,body.ds-page *::after,
+body.ds-tool *,body.ds-tool *::before,body.ds-tool *::after{box-sizing:border-box}
+
+/* ---------- 18 · the tool hub (/tools/, §2.7) ---------------------------- */
+/* Nine tools, but the first screen answers one question: "which one do I need
+   right now?" The five situation chips are the door; the three the chairman
+   named are the big cards; everything else is a two-column board. Coral stays
+   an action colour: the icon tile is coral-soft, the free badge is coral-soft,
+   and the only filled coral is the door into a tool. */
+.ds-hub .ds-hero{margin-top:2px}
+.ds-hub .ds-hero-h{font-size:21.5px;line-height:1.16}
+.ds-hub .ds-hero-n{font-size:31px}
+.ds-hub .ds-hero-sub{margin-top:5px;font-size:12.1px}
+/* the filters set the hidden attribute on links and their <li>; both carry a
+   display rule of their own, so the attribute has to win */
+.ds-hub [hidden]{display:none!important}
+.ds-hub .ds-hero-n{margin-top:6px}
+.ds-hub .ds-hero-n em{font-style:normal}
+.ds-sitrail{margin:12px 0 0}
+.ds-sitrail .ds-chip{min-height:36px}
+
+.ds-recent{margin:16px 0 0}
+.ds-recent[hidden]{display:none!important}
+.ds-recent-h{margin:0 0 7px;font-size:10.5px;font-weight:800;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--ds-coral)}
+.ds-recent-rail{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;padding:0 0 3px;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none}
+.ds-recent-rail::-webkit-scrollbar{display:none}
+.ds-recent-c{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;min-height:44px;
+  padding:0 13px 0 9px;border:1px solid var(--ds-line);border-radius:var(--ds-radius-pill);
+  background:var(--ds-surface);box-shadow:var(--ds-shadow);text-decoration:none;
+  color:var(--ds-ink);font-size:12.5px;font-weight:800;line-height:1;white-space:nowrap;
+  -webkit-tap-highlight-color:transparent}
+body.ds-page .ds-recent-c,body.ds-page .ds-recent-c:visited{color:var(--ds-ink)}
+.ds-recent-c i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:9px;background:var(--ds-coral-soft);font-size:14px}
+.ds-recent-c small{font-size:10.5px;font-weight:700;color:var(--ds-ink-2)}
+.ds-recent-c:active{background:#fff5f0}
+
+/* the three the chairman named — one per line at 390px, each a whole tap */
+.ds-feat{display:grid;gap:var(--ds-gap);margin:12px 0 0}
+.ds-feat[hidden]{display:none!important}
+.ds-feat-c{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:11px;
+  align-items:start;padding:14px;border:1px solid #f6ddcf;border-radius:18px;
+  background:var(--ds-surface);box-shadow:var(--ds-shadow),inset 0 0 0 1px rgba(255,138,107,.10);
+  text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+.ds-feat-c:active{transform:scale(.997);border-color:var(--ds-coral)}
+.ds-feat-c:focus-visible{outline:2px solid var(--ds-coral);outline-offset:3px}
+.ds-feat-i{display:flex;align-items:center;justify-content:center;width:44px;height:44px;
+  border-radius:14px;background:var(--ds-coral-soft);font-size:21px;line-height:1}
+.ds-feat-b{min-width:0}
+.ds-feat-t{display:block;margin:0;font-size:16.5px;font-weight:800;line-height:1.22;letter-spacing:-.02em;
+  color:var(--ds-ink)}
+.ds-feat-d{display:block;margin:3px 0 0;font-size:12.4px;font-weight:600;line-height:1.42;color:var(--ds-ink-2)}
+.ds-feat-m{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:8px 0 0}
+.ds-feat-go{display:inline-flex;align-items:center;gap:4px;margin-left:auto;padding:5px 11px;
+  border-radius:var(--ds-radius-pill);background:linear-gradient(135deg,var(--ds-coral-2),var(--ds-coral));
+  color:#fff;font-size:11.5px;font-weight:800;line-height:1.2}
+body.ds-page .ds-feat-c,body.ds-page .ds-feat-c:visited{color:inherit}
+
+/* the rest of the board */
+.ds-toolgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ds-gap);
+  margin:12px 0 0;padding:0;list-style:none}
+.ds-toolgrid > li{min-width:0;display:flex}
+.ds-tool{display:flex;flex-direction:column;gap:4px;width:100%;min-width:0;padding:12px;
+  border:1px solid var(--ds-line);border-radius:16px;background:var(--ds-surface);
+  box-shadow:var(--ds-shadow);text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+.ds-tool:active{border-color:var(--ds-coral);transform:scale(.995)}
+.ds-tool:focus-visible{outline:2px solid var(--ds-coral);outline-offset:2px}
+body.ds-page .ds-tool,body.ds-page .ds-tool:visited{color:inherit}
+.ds-tool-i{display:flex;align-items:center;justify-content:center;width:32px;height:32px;
+  border-radius:10px;background:var(--ds-coral-soft);font-size:17px;line-height:1}
+.ds-tool-t{margin:2px 0 0;font-size:14.5px;font-weight:800;line-height:1.24;letter-spacing:-.015em;
+  color:var(--ds-ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden}
+.ds-tool-d{margin:0;font-size:12px;font-weight:600;line-height:1.4;color:var(--ds-ink-2);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ds-tool-m{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:auto 0 0;padding:7px 0 0}
+.ds-tool-min,.ds-tool-free{display:inline-flex;align-items:center;height:20px;padding:0 7px;
+  border-radius:8px;font-size:10.5px;font-weight:800;line-height:1;white-space:nowrap}
+.ds-tool-min{background:#f6f1ec;color:#6b5d56}
+.ds-tool-free{background:var(--ds-coral-soft);color:var(--ds-coral-deep)}
+[data-hub-hidden="1"]{display:none!important}
+
+/* ---------- 19 · the checklist's answer card (§2.8) ---------------------- */
+/* One card first: what your passport means, and the two dates. The form sits
+   under it — the reader sees the answer before they are asked to type. */
+.ds-verdict{margin:10px 0 0;padding:15px 15px 13px;border:1px solid #f6d6c6;border-radius:20px;
+  background:var(--ds-surface);
+  box-shadow:var(--ds-shadow-lift),inset 0 0 0 1px rgba(255,138,107,.10)}
+.ds-vd-top{display:flex;align-items:center;gap:7px}
+.ds-vd-k{margin:0;font-size:10.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--ds-coral)}
+.ds-vd-tag{margin-left:auto;display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 9px;
+  border-radius:var(--ds-radius-pill);font-size:10.5px;font-weight:800;letter-spacing:.02em;
+  background:rgba(30,158,106,.12);color:var(--ds-green-ink);white-space:nowrap}
+.ds-vd-tag--check{background:#fdeccd;color:var(--ds-amber-ink)}
+.ds-vd-tag--none{background:#f2ece7;color:#6b5d56}
+.ds-vd-tag--need{background:#fdeae2;color:#b3341c}
+.ds-vd-h{margin:7px 0 0;font-size:20px;font-weight:800;line-height:1.22;letter-spacing:-.028em;
+  color:var(--ds-ink)}
+.ds-vd-h em{font-style:normal;color:var(--ds-coral-deep)}
+.ds-vd-list{margin:9px 0 0;padding:0;list-style:none}
+.ds-vd-list li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:8px;padding:7px 0;
+  border-top:1px solid var(--ds-line);font-size:12.6px;line-height:1.45;color:#473a30}
+.ds-vd-list li:first-child{border-top:0;padding-top:2px}
+.ds-vd-list b{display:block;font-size:10.5px;font-weight:800;letter-spacing:.04em;
+  text-transform:uppercase;color:var(--ds-ink-2);line-height:1.5}
+.ds-vd-list strong{font-weight:800;color:var(--ds-ink)}
+.ds-vd-btnrow{display:flex;flex-wrap:wrap;gap:6px;margin:11px 0 0}
+.ds-vd-b{display:inline-flex;align-items:center;gap:5px;min-height:40px;padding:0 12px;
+  border:1px solid var(--ds-coral);border-radius:var(--ds-radius-pill);background:#fff;
+  color:var(--ds-coral-deep);font-family:inherit;font-size:12px;font-weight:800;line-height:1.15;
+  text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;text-align:left}
+body.ds-page .ds-vd-b,body.ds-page .ds-vd-b:visited{color:var(--ds-coral-deep)}
+.ds-vd-b:active{background:#fff1e9}
+.ds-vd-b--solid{border-color:transparent;background:linear-gradient(135deg,var(--ds-coral-2),var(--ds-coral));
+  color:#fff}
+body.ds-page .ds-vd-b--solid,body.ds-page .ds-vd-b--solid:visited{color:#fff}
+.ds-vd-b[disabled]{opacity:.45}
+.ds-vd-note{margin:8px 0 0;font-size:11.2px;line-height:1.5;color:var(--ds-ink-2)}
+.ds-vd-route{display:grid;grid-template-columns:34px minmax(0,1fr) 16px;gap:9px;align-items:center;
+  margin:11px 0 0;padding:11px 12px;border:1px solid #f6d6c6;border-radius:14px;background:#fff8f4;
+  text-decoration:none;color:inherit}
+.ds-vd-route[hidden]{display:none!important}
+body.ds-page .ds-vd-route,body.ds-page .ds-vd-route:visited{color:inherit}
+.ds-vd-route i{font-style:normal;display:flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:11px;background:var(--ds-coral-soft);font-size:17px}
+.ds-vd-route b{display:block;font-size:13.5px;font-weight:800;line-height:1.25;color:var(--ds-ink)}
+.ds-vd-route span{display:block;margin-top:1px;font-size:11.5px;font-weight:600;
+  line-height:1.35;color:var(--ds-ink-2)}
+.ds-vd-route em{font-style:normal;font-size:15px;font-weight:800;color:var(--ds-coral)}
+
+/* the coral progress bar + count the checklist already computes */
+.ds-prog{height:8px;border-radius:99px;background:#f4e6de;overflow:hidden;margin:0 0 10px}
+.ds-prog i{display:block;height:100%;width:0;border-radius:99px;
+  background:linear-gradient(90deg,var(--ds-coral-2),var(--ds-coral));transition:width .25s ease}
+
+/* the checklist's own panels, in the system's surface */
+body.ds-page .panel,body.ds-page .exitb,body.ds-page .bridge a,body.ds-page .bookrows a,
+body.ds-page details{background:var(--ds-surface);border:1px solid var(--ds-line);
+  border-radius:var(--ds-radius-card);box-shadow:var(--ds-shadow)}
+body.ds-page .panel{padding:13px 13px 14px;margin:0 0 12px}
+body.ds-page .panel h2{font-size:var(--ds-h2-size);font-weight:800;letter-spacing:-.02em;
+  color:var(--ds-ink)}
+body.ds-page .panel h2 .n{background:var(--ds-coral);color:#fff}
+body.ds-page label.fld{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--ds-ink-2)}
+body.ds-page select,body.ds-page input[type="date"]{border:1px solid var(--ds-line);border-radius:11px;
+  background:#fff;color:var(--ds-ink);min-height:46px;font-family:inherit}
+body.ds-page select:focus,body.ds-page input[type="date"]:focus{outline:2px solid var(--ds-coral);
+  outline-offset:1px;border-color:var(--ds-coral)}
+body.ds-page .radios label{border:1px solid var(--ds-line);background:#fff;color:var(--ds-ink-2);
+  border-radius:10px;min-height:40px;display:inline-flex;align-items:center;justify-content:center}
+body.ds-page .radios label:has(input:checked){border-color:var(--ds-coral);background:var(--ds-coral-soft);
+  color:var(--ds-coral-deep);box-shadow:inset 0 0 0 1px var(--ds-coral)}
+body.ds-page .radios input:checked+span{color:var(--ds-coral-deep)}
+body.ds-page .small{color:var(--ds-ink-2)}
+body.ds-page .ck{border-bottom:1px solid var(--ds-line)}
+body.ds-page .ck input{accent-color:var(--ds-coral)}
+body.ds-page .ck.done span{color:#a99f99}
+body.ds-page .cnt{color:var(--ds-ink-2);font-weight:700}
+body.ds-page .bar{background:#f4e6de}
+body.ds-page .bar i{background:linear-gradient(90deg,var(--ds-coral-2),var(--ds-coral))}
+body.ds-page .pick button{border:1px solid var(--ds-line);background:#fff;border-radius:12px;
+  color:var(--ds-ink)}
+body.ds-page .pick button[aria-pressed="true"]{border-color:var(--ds-coral);background:var(--ds-coral-soft);
+  box-shadow:inset 0 0 0 1px var(--ds-coral)}
+body.ds-page .pick button b{color:inherit}
+body.ds-page .pick button span{color:var(--ds-ink-2)}
+body.ds-page .verdict{border:1px dashed #e6cfc2;background:#fffdfb;color:var(--ds-ink);
+  border-radius:12px;font-size:12.6px;line-height:1.5}
+body.ds-page .res{border-radius:12px;border:1px solid var(--ds-line)}
+body.ds-page .res.ok{background:#f2faf5;border-left-color:var(--ds-green);border-color:#d8ecdf}
+body.ds-page .res.ok .tag{background:#d9f0e2;color:var(--ds-green-ink)}
+body.ds-page .res.ok h3{color:var(--ds-ink)}
+body.ds-page .res.warn{background:#fff8ef;border-left-color:var(--ds-amber);border-color:#f6e3c6}
+body.ds-page .res.warn .tag{background:#fbe8c4;color:var(--ds-amber-ink)}
+body.ds-page .res.hot{background:#fdf0ea;border-left-color:#b3341c;border-color:#f6d3c6}
+body.ds-page .res.hot .tag{background:#f9dbcf;color:#8f3410}
+body.ds-page .res p{color:var(--ds-ink-2)}
+body.ds-page .res a{color:var(--ds-coral-deep);font-weight:800}
+body.ds-page .ktb-3day{border:1px solid #f6d6c6;background:#fff8f4;color:var(--ds-ink);
+  border-radius:14px;font-size:12.4px}
+body.ds-page .ktb-3day a{color:var(--ds-coral-deep)}
+body.ds-page .bridge a{border-radius:14px}
+body.ds-page .bridge a.free{border-color:#f6d6c6;background:#fff8f4}
+body.ds-page .bridge a.paid{background:var(--ds-ink);border-color:var(--ds-ink)}
+body.ds-page .bridge b{color:var(--ds-coral-deep)}
+body.ds-page .bridge a.paid b{color:#fff}
+body.ds-page .bridge span{color:var(--ds-ink-2)}
+body.ds-page .bookrows a{border-radius:12px}
+body.ds-page .bookrows b{color:var(--ds-coral-deep)}
+body.ds-page .bookrows span{color:var(--ds-ink-2)}
+body.ds-page .exitb b{color:var(--ds-coral-deep)}
+body.ds-page .exitb a{border-radius:12px;border-color:var(--ds-line)}
+body.ds-page details summary{color:var(--ds-ink)}
+body.ds-page details p{color:#473a30}
+body.ds-page .langs{display:inline-flex;gap:3px;margin:9px 0 0;padding:2px;background:#fff;
+  border:1px solid var(--ds-line);border-radius:var(--ds-radius-pill)}
+body.ds-page .langs button{border:0;background:none;color:var(--ds-ink-2);font-family:inherit;
+  font-size:10.5px;font-weight:700;min-height:28px;padding:0 8px;border-radius:var(--ds-radius-pill)}
+body.ds-page .langs button[aria-pressed="true"]{background:var(--ds-coral);color:#fff}
+
+/* ---------- 20 · the booking hub (/hub/booking/, §2.9) ------------------- */
+.ds-bk-hero{margin:8px 0 0}
+.ds-bk-sec{margin:20px 0 0}
+.ds-bk-sec-h{margin:0;font-size:var(--ds-h2-size);font-weight:800;letter-spacing:-.02em;
+  color:var(--ds-ink)}
+.ds-bk-sec-s{margin:3px 0 0;font-size:12.3px;font-weight:600;line-height:1.45;color:var(--ds-ink-2)}
+.ds-bk-list{display:grid;gap:var(--ds-gap);margin:10px 0 0;padding:0;list-style:none}
+.ds-bk-c{position:relative;display:flex;flex-direction:column;gap:5px;padding:13px 13px 12px;
+  border:1px solid var(--ds-line);border-radius:16px;background:var(--ds-surface);
+  box-shadow:var(--ds-shadow)}
+.ds-bk-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ds-bk-aff{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:7px;
+  background:var(--ds-coral-soft);color:var(--ds-coral-deep);font-size:10px;font-weight:800;
+  letter-spacing:.05em;text-transform:uppercase}
+.ds-bk-op{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:800;
+  color:var(--ds-ink-2)}
+.ds-bk-chk{margin-left:auto;font-size:10.5px;font-weight:700;color:var(--ds-ink-2);white-space:nowrap}
+.ds-bk-t{margin:2px 0 0;font-size:15px;font-weight:800;line-height:1.26;letter-spacing:-.015em;
+  color:var(--ds-ink)}
+.ds-bk-s{margin:0;font-size:12.3px;font-weight:600;line-height:1.42;color:var(--ds-ink-2)}
+.ds-bk-price{margin:4px 0 0;font-size:13.5px;font-weight:800;line-height:1.3;color:var(--ds-coral-deep)}
+.ds-bk-price small{display:block;margin-top:1px;font-size:11px;font-weight:600;color:var(--ds-ink-2)}
+.ds-bk-go{display:inline-flex;align-self:flex-start;align-items:center;justify-content:center;gap:5px;
+  min-height:44px;min-width:132px;margin:9px 0 0;padding:0 18px;border-radius:var(--ds-radius-pill);
+  background:linear-gradient(135deg,var(--ds-coral-2),var(--ds-coral));color:#fff;font-size:13px;
+  font-weight:800;text-decoration:none;letter-spacing:-.01em;
+  box-shadow:0 8px 18px rgba(240,100,60,.24)}
+body.ds-page .ds-bk-go,body.ds-page .ds-bk-go:visited{color:#fff}
+.ds-bk-note{margin:12px 0 0;padding:11px 12px;border:1px solid var(--ds-line);border-radius:14px;
+  background:#fffdfb;font-size:11.6px;line-height:1.55;color:var(--ds-ink-2)}
+.ds-bk-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ds-gap);
+  margin:10px 0 0;padding:0;list-style:none}
+
+/* ---------- 21 · the 3-day pages (/en/arrival/ …) ------------------------ */
+/* Those five pages carry their own template (scripts/build_arrival_pages.py);
+   these rules only recolour the classes that template already uses, plus the
+   answer card it now opens with. */
+body.ds-tool .installbox{border:1px solid var(--ds-line);border-radius:18px;
+  background:var(--ds-surface);box-shadow:var(--ds-shadow)}
+body.ds-tool .installbox h2{font-size:16.5px;font-weight:800;color:var(--ds-ink)}
+body.ds-tool .installbox .isub,body.ds-tool .installbox .inote,body.ds-tool .ics-note{color:var(--ds-ink-2)}
+body.ds-tool .staticsteps li{border:1px solid var(--ds-line);border-radius:10px;background:#fffdfb;
+  color:#473a30}
+body.ds-tool .staticsteps .sn{background:var(--ds-coral);color:#fff}
+body.ds-tool .steplead{color:var(--ds-coral-deep)}
+body.ds-tool .andr{color:#473a30}
+body.ds-tool .rows .row{border-bottom:1px dotted var(--ds-line);color:#473a30}
+body.ds-tool .rows .row:last-child{border-bottom:0}
+body.ds-tool .rows .row dt{color:var(--ds-coral-deep);font-weight:800}
+body.ds-tool .card{color:#473a30}
+body.ds-tool .card b{color:var(--ds-ink)}
+body.ds-tool .warn{border:1px solid #f6d8c4;border-left:4px solid var(--ds-coral);border-radius:10px;
+  background:#fff4ee;color:#8a3b1e}
+body.ds-tool .icsbox{border:1px solid var(--ds-line);border-radius:18px;background:var(--ds-surface);
+  box-shadow:var(--ds-shadow)}
+body.ds-tool .icsbox h2{color:var(--ds-ink)}
+body.ds-tool .icsbox .sub{color:var(--ds-ink-2)}
+body.ds-tool button.ics{background:linear-gradient(135deg,var(--ds-coral-2),var(--ds-coral));
+  border-radius:var(--ds-radius-pill);font-weight:800;min-height:52px;
+  box-shadow:0 10px 22px rgba(240,100,60,.28)}
+body.ds-tool .ics-st{color:var(--ds-ink)}
+body.ds-tool .ics-ok{color:var(--ds-green-ink)}
+body.ds-tool .ics-bad{color:#a3331a}
+body.ds-tool .ds-vd-b,body.ds-tool .ds-vd-b:visited{color:var(--ds-coral-deep)}
+body.ds-tool .ds-vd-b--solid,body.ds-tool .ds-vd-b--solid:visited{color:#fff}
+body.ds-tool .ds-3d .ds-vd-list li{grid-template-columns:5.6em minmax(0,1fr)}
+body.ds-tool .ds-3d .ds-vd-list strong{color:var(--ds-coral-deep);font-weight:800}
+body.ds-tool .ds-3d-cta{display:flex;justify-content:center;width:100%;min-height:48px;margin:12px 0 0;
+  font-size:13px;box-shadow:0 8px 18px rgba(240,100,60,.24)}
+body.ds-tool .ktb-install-b{border-color:var(--ds-coral);color:var(--ds-coral-deep)}
+body.ds-tool .ktb-install-b:active{background:#fff1e9}
+body.ds-tool .stamp{background:var(--ds-coral-soft);color:var(--ds-coral-deep)}
+body.ds-tool .more a{border:1px solid var(--ds-line);background:#fff;color:var(--ds-ink);
+  border-radius:var(--ds-radius-pill);font-weight:700}
+body.ds-tool .more a:active{background:#fff5f0}
+body.ds-tool a{color:var(--ds-coral-deep)}
+body.ds-tool .cta{background:#fff;border:1px solid var(--ds-coral);color:var(--ds-coral-deep);
+  border-radius:var(--ds-radius-pill);font-weight:800}
+body.ds-tool .cta:active{background:#fff1e9}
+body.ds-tool details{background:var(--ds-surface);border:1px solid var(--ds-line);border-radius:14px}
+body.ds-tool details summary{color:var(--ds-ink)}
+body.ds-tool details summary::after{color:var(--ds-coral)}
+body.ds-tool details p{color:#473a30}
+body.ds-tool h2 .n{background:var(--ds-coral)}
+
+/* ---------- 22 · dark mode for the stage-3 pieces ----------------------- */
+@media (prefers-color-scheme:dark){
+  .ds-feat-c,.ds-tool,.ds-recent-c,.ds-verdict,body.ds-page .panel,body.ds-page .exitb,
+  body.ds-page .bridge a,body.ds-page .bookrows a,body.ds-page details,
+  .ds-bk-c,.ds-bk-note,body.ds-tool .installbox,body.ds-tool .icsbox{
+    background:#221c18;border-color:#3c2f27;box-shadow:none}
+  .ds-feat-t,.ds-tool-t,.ds-vd-h,.ds-bk-t,body.ds-page .panel h2{color:#f6ece5}
+  .ds-feat-d,.ds-tool-d,.ds-vd-list li,.ds-bk-s,.ds-vd-note{color:#c3b0a6}
+  .ds-tool-min{background:#33291f;color:#d6c4b8}
+  .ds-vd-route{background:#2a211b;border-color:#4a372d}
+  .ds-vd-route b{color:#f6ece5}
+  .ds-prog{background:#3a2d25}
+  body.ds-page select,body.ds-page input[type="date"],body.ds-page .pick button,
+  body.ds-page .radios label{background:#1b1714;border-color:#3c2f27;color:#f1e6de}
+}

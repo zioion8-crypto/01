@@ -1,0 +1,125 @@
+/* KTB — the two English blocks every page carries, in the reader's language.
+
+   The house banner (.ktb-hb) and the legal footer (footer.ktb-legal) ship as
+   plain HTML, identically, on every page. That is the right way for a crawler
+   and for the script-free Chinese copies — but on a /ja/, /tw/, /cn/ or /es/
+   screen they were the last English left, which two persona tests in a row
+   pointed at.
+
+   This file paints those two blocks from the page's own <html lang> (or ?lang=),
+   once at load and again whenever a tool switches the language. It writes only
+   into .ktb-hb-* and footer.ktb-legal nav/p; nothing else on the page is touched,
+   and every page it is added to is already a script page.
+
+   The four footer links keep their hrefs: the label is looked up by address, so
+   adding a link later leaves it alone instead of mislabelling it.
+*/
+(function () {
+  if (window.__ktbStaticI18n) return;
+  window.__ktbStaticI18n = true;
+
+  var S = {
+    en: {
+      hbK: '109 places · 39 lines · all free',
+      hbT: 'Seoul, Busan, Jeju — every place open, no sign-up',
+      hbS: 'No pass · no account · the 109-pin map file (.kml) is free too',
+      hbGo: 'Open the 109 →',
+      privacy: 'Privacy Policy', terms: 'Terms', about: 'About', contact: 'Contact',
+      aff: '<b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. All 109 places, the 39 Korean lines and the map file are free.',
+      ads: '<b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.'
+    },
+    es: {
+      hbK: '109 lugares · 39 frases · todo gratis',
+      hbT: 'Seúl, Busan, Jeju: cada lugar abierto, sin registro',
+      hbS: 'Sin pase · sin cuenta · el mapa de 109 puntos (.kml) también es gratis',
+      hbGo: 'Abrir los 109 →',
+      privacy: 'Privacidad', terms: 'Condiciones', about: 'Quiénes somos', contact: 'Contacto',
+      aff: '<b>Aviso de afiliación:</b> algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son enlaces de afiliado: si reservas desde uno, podemos ganar una pequeña comisión y el precio que pagas sigue siendo el mismo. Los 109 lugares, las 39 frases en coreano y el archivo de mapa son gratis.',
+      ads: '<b>Sin scripts de publicidad:</b> este sitio no tiene red publicitaria ni escribe cookies de anuncios; ninguna página carga un script de anuncios. Se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la <a href="/privacy.html">política de privacidad</a>.'
+    },
+    ja: {
+      hbK: '109か所 · 39フレーズ · すべて無料',
+      hbT: 'ソウル・釜山・済州 — どの場所も開放、登録不要',
+      hbS: 'パス不要 · アカウント不要 · 109ピンの地図ファイル（.kml）も無料',
+      hbGo: '109か所を開く →',
+      privacy: 'プライバシーポリシー', terms: '利用規約', about: '運営について', contact: 'お問い合わせ',
+      aff: '<b>アフィリエイト表記：</b>このページの一部の予約リンク（Klook・KKday・Trip.com・GetYourGuide・Creatrip・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに少額の手数料が入り、あなたの支払う価格は変わりません。109か所、韓国語39フレーズ、地図ファイルは無料です。',
+      ads: '<b>広告スクリプトなし：</b>当サイトは広告ネットワークを持たず、広告Cookieも書きません。広告スクリプトを読み込むページはありません。アフィリエイトリンクで無料を続けており、各リンクにはスポンサー表示があります。詳細は<a href="/privacy.html">プライバシーポリシー</a>へ。'
+    },
+    tw: {
+      hbK: '109 處 · 39 句 · 全部免費',
+      hbT: '首爾、釜山、濟州 — 每一處都開放，免註冊',
+      hbS: '免通行證 · 免帳號 · 109 釘點地圖檔（.kml）也免費',
+      hbGo: '打開 109 處 →',
+      privacy: '隱私權政策', terms: '服務條款', about: '關於本站', contact: '聯絡我們',
+      aff: '<b>聯盟連結說明：</b>本頁部分預訂連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）為聯盟連結，透過它們預訂時本站可能獲得少量佣金，你付的價格不變。109 處地點、39 句韓語與地圖檔皆為免費。',
+      ads: '<b>沒有廣告腳本：</b>本站沒有廣告聯播網，也不寫廣告 Cookie，沒有任何頁面載入廣告腳本。網站靠聯盟連結維持免費，每個連結都標示為贊助。詳見<a href="/privacy.html">隱私權政策</a>。'
+    },
+    cn: {
+      hbK: '109 处 · 39 句 · 全部免费',
+      hbT: '首尔、釜山、济州 — 每一处都开放，免注册',
+      hbS: '免通行证 · 免账号 · 109 钉点地图文件（.kml）也免费',
+      hbGo: '打开 109 处 →',
+      privacy: '隐私政策', terms: '服务条款', about: '关于本站', contact: '联系我们',
+      aff: '<b>联盟链接说明：</b>本页部分预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）为联盟链接，通过这些链接预订时本站可能获得少量佣金，你付的价格不变。109 处地点、39 句韩语与地图文件均免费。',
+      ads: '<b>没有广告脚本：</b>本站没有广告网络，也不写广告 Cookie，没有任何页面加载广告脚本。网站依靠联盟链接维持免费，每个链接都标注为赞助。详见<a href="/privacy.html">隐私政策</a>。'
+    }
+  };
+
+  var LANGS = { en: 'en', ko: 'en', ja: 'ja', es: 'es', tw: 'tw', 'zh-hant': 'tw', 'zh-tw': 'tw', cn: 'cn', 'zh-hans': 'cn', 'zh-cn': 'cn', zh: 'cn' };
+
+  function lang() {
+    var q = (location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/) || [])[1];
+    if (q) return q;
+    var l = (document.documentElement.getAttribute('lang') || '').toLowerCase();
+    if (LANGS[l]) return LANGS[l];
+    var m = location.pathname.match(/^\/(en|ja|tw|cn|es)(?:\/|$)/);
+    if (m) return m[1];
+    if (location.hostname.indexOf('cn.') === 0) return 'cn';
+    return 'en';
+  }
+
+  function paint() {
+    var L = lang(), s = S[L] || S.en;
+    if (L === 'en') return;                       /* the HTML already says it */
+
+    var hb = document.querySelector('.ktb-hb');
+    if (hb) {
+      var k = hb.querySelector('.ktb-hb-k'), t = hb.querySelector('.ktb-hb-t'),
+          d = hb.querySelector('.ktb-hb-s'), go = hb.querySelector('.ktb-hb-go');
+      if (k) k.textContent = s.hbK;
+      if (t) t.textContent = s.hbT;
+      if (d) d.textContent = s.hbS;
+      if (go) go.textContent = s.hbGo;
+      var ks = hb.querySelectorAll('.ktb-hb-k'), ts = hb.querySelectorAll('.ktb-hb-t'),
+          ds = hb.querySelectorAll('.ktb-hb-s'), gos = hb.querySelectorAll('.ktb-hb-go');
+      for (var i = 0; i < ks.length; i++) ks[i].textContent = s.hbK;
+      for (var j = 0; j < ts.length; j++) ts[j].textContent = s.hbT;
+      for (var m = 0; m < ds.length; m++) ds[m].textContent = s.hbS;
+      for (var n = 0; n < gos.length; n++) gos[n].textContent = s.hbGo;
+    }
+
+    var foot = document.querySelector('footer.ktb-legal');
+    if (foot) {
+      var map = { '/privacy.html': 'privacy', '/terms.html': 'terms', '/about.html': 'about', '/contact.html': 'contact' };
+      var as = foot.querySelectorAll('nav a');
+      for (var a = 0; a < as.length; a++) {
+        var key = map[as[a].getAttribute('href')];
+        if (key) as[a].textContent = s[key];
+      }
+      var ps = foot.querySelectorAll('p');
+      if (ps.length) ps[0].innerHTML = s.aff;
+      if (ps.length > 1) ps[1].innerHTML = s.ads;
+    }
+  }
+
+  function boot() {
+    paint();
+    if (window.MutationObserver) {
+      new MutationObserver(paint).observe(document.documentElement,
+        { attributes: true, attributeFilter: ['lang'] });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint);
+  }
+  boot();
+})();

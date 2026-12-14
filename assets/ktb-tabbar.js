@@ -90,7 +90,12 @@
   var PATHS = {
     map: '/hub/nearby/',
     fare: '/tools/subway-cost-calc/',
-    order: '/tools/order-card/'
+    order: '/tools/order-card/',
+    /* 2026-12-15 (stage 3, §2.9): the Booking tab used to scroll the home page to
+       #trip-prep because no booking page existed. It has one now — /hub/booking/ —
+       so the tab lands on a page with its own address, its own cards and the
+       language already chosen. */
+    booking: '/hub/booking/'
   };
 
   var nav = null;
@@ -121,7 +126,7 @@
     }
     return [
       '/',
-      onHub ? '/#trip-prep' : '/' + L + '/#trip-prep',
+      withLang(PATHS.booking, ['en', 'ja', 'tw', 'cn', 'es']),
       withLang(PATHS.map, ['en', 'ja', 'tw', 'cn', 'es']),
       withLang(PATHS.fare, ['en', 'ja', 'tw', 'cn', 'es']),
       withLang(PATHS.order, ['en', 'ja', 'tw', 'cn', 'es'])
@@ -157,6 +162,7 @@
     var q = p.replace(/^\/(en|ja|tw|cn|es)(\/|$)/, '/');
     var near = /^\/hub\/nearby(\/(cn|ja|tw|es))?\/?$/.test(q);
     var tools = q.indexOf('/tools/') === 0;
+    var booking = /^\/hub\/booking\/?$/.test(q);
     var h = document.location.hash;
     var idx = -1;
     if (passOn()) {
@@ -168,7 +174,7 @@
     else if (near) idx = 2;
     else if (q === '/tools/subway-cost-calc/') idx = 3;
     else if (q === '/tools/order-card/') idx = 4;
-    else if (h === '#trip-prep') idx = 1;
+    else if (booking) idx = 1;
 
     var as = nav.getElementsByTagName('a');
     for (var i = 0; i < as.length; i++) {
