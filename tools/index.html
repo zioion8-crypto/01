@@ -636,7 +636,8 @@ function paintRecent(){
   for(var i=0;i<ids.length;i++){
     var m=TOOLMETA[ids[i]];
     if(!m)continue;
-    html+='<a class="ds-recent-c" href="/tools/'+m.id+'/'+(lang==="en"?"":"?lang="+lang)+'" data-tool="'+m.id+'"><i aria-hidden="true">'+m.icon+'</i><span data-i18n="'+m.name+'"></span></a>';
+    /* 2026-12-15 (P0-1): clean address + data-lang, never ?lang= (robots.txt) */
+    html+='<a class="ds-recent-c" href="/tools/'+m.id+'/" data-lang="'+lang+'" data-tool="'+m.id+'"><i aria-hidden="true">'+m.icon+'</i><span data-i18n="'+m.name+'"></span></a>';
   }
   rail.innerHTML=html;
   box.hidden=!html;

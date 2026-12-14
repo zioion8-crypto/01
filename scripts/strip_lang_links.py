@@ -41,7 +41,8 @@ SCRIPT_TAG = '<script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
 
 A_TAG = re.compile(r"<a\b[^>]*>", re.I | re.S)
 HREF = re.compile(r'(href=")([^"]*)(")', re.I)
-LANGQ = re.compile(r"^(?P<path>[^?#]*)\?lang=(?P<lang>[A-Za-z_-]+)(?P<hash>#.*)?$")
+URL = re.compile(r"^(?P<path>[^?#]*)\?(?P<q>[^#]*)(?P<hash>#.*)?$")
+SEP = re.compile(r"(&amp;|&)")
 
 
 def clean_url(path: str) -> str:
@@ -59,29 +60,49 @@ def clean_url(path: str) -> str:
 
 
 def rewrite(href: str):
-    """→ (new href or None if unchanged, data-lang value or '')"""
-    m = LANGQ.match(href)
+    """→ (new href or None if unchanged, data-lang value or '')
+
+    The language may sit anywhere in the query: /tools/day-route/?mode=saved&days=3
+    &lang=ja keeps its other parameters and loses only the lang one, because the rest
+    of the query is a real state (?saved=1, ?course=day1) the tool reads.
+    """
+    m = URL.match(href)
     if not m:
         return None, ""
-    lang = m.group("lang").lower().replace("_", "-")
+    raw_path, query, hash_ = m.group("path"), m.group("q"), m.group("hash") or ""
+    parts = SEP.split(query)
+    params, seps = parts[0::2], parts[1::2]
+    hit = None
+    for i, kv in enumerate(params):
+        key, _eq, val = kv.partition("=")
+        if key == "lang":
+            hit = (i, val)
+            break
+    if hit is None:
+        return None, ""
+    lang = hit[1].lower().replace("_", "-")
     lang = {"zh": "tw", "zh-hant": "tw", "zh-tw": "tw", "zh-hans": "cn",
             "zh-cn": "cn"}.get(lang, lang)
     if lang not in LANGS:
         return None, ""
-    raw_path = m.group("path")
-    hash_ = m.group("hash") or ""
+
     target = clean_url(raw_path)
     if not target:
         return None, ""
+
+    rest = params[:hit[0]] + params[hit[0] + 1:]
+    sep = seps[0] if seps else "&"
+    kept = sep.join(rest)
+    suffix = ("?" + kept if kept else "") + hash_
+
     if target == "/":
         return HOME[lang] + hash_, ""
     if target in PATHED:
-        body = target if lang == "en" else target + lang + "/"
-        return body + hash_, ""
+        return (target if lang == "en" else target + lang + "/") + suffix, ""
     allowed = LIMITED.get(target)
     if allowed is not None and lang not in allowed:
-        return raw_path + hash_, ""
-    return raw_path + hash_, lang
+        return raw_path + suffix, ""
+    return raw_path + suffix, lang
 
 
 def process(path: Path, root: Path, dry: bool) -> list[str]:
@@ -93,7 +114,7 @@ def process(path: Path, root: Path, dry: bool) -> list[str]:
         nonlocal gained
         tag = match.group(0)
         hm = HREF.search(tag)
-        if not hm or "?lang=" not in hm.group(2):
+        if not hm or "lang=" not in hm.group(2):
             return tag
         new, label = rewrite(hm.group(2))
         if new is None:
