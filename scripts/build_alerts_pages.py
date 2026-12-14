@@ -241,9 +241,9 @@ PAGES['en'] = {
     'Darangswi Oreum has been closed to walkers since 1 November and opens again '
     'tomorrow, 16 December — confirm on Visit Jeju or with the Jeju tourist line '
     '(064-740-6000) before the drive out east. Seoul is grey and mild: 8 °C by '
-    'afternoon, 3 °C at night, drizzle at times, and the first real rain comes on '
-    'Wednesday (89%) and Thursday (91%). Sunset is 17:14, so the Gwanghwamun lights '
-    'come on against a dark sky as usual.'
+    'afternoon, 3 °C at dawn, 5–6 °C through the evening, drizzle at times, and the '
+    'first real rain comes on Wednesday (89%) and Thursday (91%). Sunset is 17:14, '
+    'so the Gwanghwamun lights come on against a dark sky as usual.'
     ),
     'badge': 'TODAY — JAGALCHI SHUT · OREUM OPENS 16 DEC',
     'calm': True,
@@ -276,8 +276,8 @@ PAGES['en'] = {
         (
             'Seoul today',
             (
-            'Cloudy, 8 °C by afternoon and 3 °C at night, drizzle at times (35%); '
-            'real rain on Wednesday (89%)'
+            'Cloudy, 8 °C at its warmest and 3 °C at dawn, 5–6 °C in the evening, '
+            'drizzle at times (35%); real rain on Wednesday (89%)'
             )
         ),
         (
@@ -383,7 +383,7 @@ PAGES['en'] = {
             (
             'The square is unaffected: lights 18:00–23:00, market 17:30–22:00, the '
             'City Hall observatory open to 21:00 on a Tuesday. The drizzle is light '
-            '— an umbrella for the afternoon, a warm layer for 3 °C after dark.'
+            '— an umbrella for the afternoon, a warm layer for 5–6 °C after dark.'
             )
         ),
         (
@@ -489,26 +489,47 @@ PAGES['en'] = {
     'city_h': 'Before you go',
     'city_lead': 'Four things worth knowing about the square itself.',
     'city': [
-        ('It is free', 'No ticket and no booking for the lights or the market. The ice rink is the '
-                       'only thing that costs money, ₩1,000 from 18 December.'),
-        ('How to get there', 'Gwanghwamun Station (line 5): exit 9 comes up at the square and exit 7 '
-                             'at its south end, and the Haechi Madang passage runs under the road, '
-                             'which matters on a cold night. Gwanghwamun (line 3) and City Hall '
-                             '(lines 1 and 2) are one stop away. The 109 verified places around it '
-                             'are on one map.'),
-        ('How busy', 'Weekend evenings are the busiest; weeknights after 20:00 are calmer. Seoul '
-                     'publishes live crowd levels for Gwanghwamun and Deoksugung on its data portal.'),
-        ('What to wear', '3–5 °C through the evening, dry, cloudy. The square is open sky '
-                         'and the wind comes down Sejong-daero: a warm layer, gloves, and shoes '
-                         'for standing.'),
+        (
+            'It is free',
+            (
+            'No ticket and no booking for the lights or the market. The ice rink is '
+            'the only thing that costs money, ₩1,000 from 18 December.'
+            )
+        ),
+        (
+            'How to get there',
+            (
+            'Gwanghwamun Station (line 5): exit 9 comes up at the square and exit 7 '
+            'at its south end, and the Haechi Madang passage runs under the road, '
+            'which matters on a cold night. Gwanghwamun (line 3) and City Hall '
+            '(lines 1 and 2) are one stop away. The 109 verified places around it '
+            'are on one map.'
+            )
+        ),
+        (
+            'How busy',
+            (
+            'Weekend evenings are the busiest; weeknights after 20:00 are calmer. '
+            'Seoul publishes live crowd levels for Gwanghwamun and Deoksugung on its '
+            'data portal.'
+            )
+        ),
+        (
+            'What to wear',
+            (
+            '5–6 °C through the evening, dry after the afternoon drizzle. The square '
+            'is open sky and the wind comes down Sejong-daero: a warm layer, gloves, '
+            'and shoes for standing.'
+            )
+        ),
     ],
     'wx_h': 'Seoul today: grey, 8 °C, drizzle',
     'wx_b': (
-    'Cloudy all day: 8 °C at the warmest around 15:00, 3 °C before dawn and again '
-    'after dark, with drizzle at times in the afternoon — a 35% chance for the day '
-    'and no downpour. Wednesday is the wet one (rain, 89%) and Thursday too (91%); '
-    'then it clears and turns cold, 3 °C on Friday and 1 °C on Saturday. Sunset '
-    '17:14, sunrise 07:39, so the lights still come on against a dark sky.'
+    'Cloudy all day: 8 °C at the warmest around 15:00, 3 °C before dawn, 5–6 °C '
+    'through the evening, with drizzle at times in the afternoon — a 35% chance for '
+    'the day and no downpour. Wednesday is the wet one (rain, 89%) and Thursday too '
+    '(91%); then it clears and turns cold, 3 °C on Friday and 1 °C on Saturday. '
+    'Sunset 17:14, sunrise 07:39, so the lights still come on against a dark sky.'
     ),
     'act_h': 'Three cases — how they stand now',
     'act': [
@@ -829,7 +850,7 @@ PAGES['ja'] = {
     'h1': '{cjk_day}ソウル：釜山の市場は休み、済州のオルムは明日再開',
     'sub': (
     '{cjk_date} '
-    '{time}（韓国時間）確認。今日の予定を決める日付の話が二つあります。釜山のチャガルチ市場は、1階の水産市場と2階の刺身センターが毎月第1・第3・第5火曜日の定休日にあたり、本日12月15日は終日休みです。12月16日（水）05:00に再開し、次の休みは12月29日。建物の外の通りや屋台はそれぞれの時間で開いている場合があります。済州では今日が秋の山火事注意期間の最終日で、ダランシオルムは11月1日から入山が規制され、明日12月16日から歩けます（出発前にビジット済州か済州観光情報センター064-740-6000で確認を）。ソウルは曇り、日中8℃・夜3℃で時々小雨。本格的な雨は水曜（89%）と木曜（91%）です。日の入りは17:14、光化門のライトは今日も暗くなってから点きます。'
+    '{time}（韓国時間）確認。今日の予定を決める日付の話が二つあります。釜山のチャガルチ市場は、1階の水産市場と2階の刺身センターが毎月第1・第3・第5火曜日の定休日にあたり、本日12月15日は終日休みです。12月16日（水）05:00に再開し、次の休みは12月29日。建物の外の通りや屋台はそれぞれの時間で開いている場合があります。済州では今日が秋の山火事注意期間の最終日で、ダランシオルムは11月1日から入山が規制され、明日12月16日から歩けます（出発前にビジット済州か済州観光情報センター064-740-6000で確認を）。ソウルは曇り、日中8℃・明け方3℃、夜は5〜6℃で時々小雨。本格的な雨は水曜（89%）と木曜（91%）です。日の入りは17:14、光化門のライトは今日も暗くなってから点きます。'
     ),
     'badge': '本日 — チャガルチ休み／オルムは16日再開',
     'calm': True,
@@ -841,7 +862,7 @@ PAGES['ja'] = {
     'status_rows': [
         ('チャガルチ（本日）', '終日休み — 1階の水産市場と2階の刺身センターが第1・第3・第5火曜日の定休日。16日05:00に再開、次の休みは29日'),
         ('済州オルム', '本日は入山不可。秋の山火事注意期間（11/1〜12/15）の最終日で、16日から歩けます'),
-        ('ソウルの天気', '曇り、日中8℃・夜3℃、時々小雨（降水確率35%）。本格的な雨は水曜（89%）'),
+        ('ソウルの天気', '曇り、最高8℃・明け方3℃、夜は5〜6℃、時々小雨（降水確率35%）。本格的な雨は水曜（89%）'),
         ('1号線', '12/14の21:11から平常運転。倉洞〜議政府の7駅すべてにまた停車します'),
         (
             '12/17 アシアナ',
@@ -888,7 +909,7 @@ PAGES['ja'] = {
         ),
         (
             '今日ソウルにいるなら',
-            '広場は影響なし。ライト18:00〜23:00、マーケット17:30〜22:00、市庁の展望台は火曜日21:00まで。小雨は弱く、午後は傘、日が落ちて3℃なので上着を。'
+            '広場は影響なし。ライト18:00〜23:00、マーケット17:30〜22:00、市庁の展望台は火曜日21:00まで。小雨は弱く、午後は傘、日が落ちて5〜6℃なので上着を。'
         ),
         ('明日12月16日', '2か所とも開きますが、水曜は雨の日（89%）。宮殿の建物、市場、展望台、博物館のほうが、オルムや屋上より落ち着きます。'),
         (
@@ -957,18 +978,19 @@ PAGES['ja'] = {
     'city_h': '出かける前に',
     'city_lead': '広場そのものについて知っておきたい4点。',
     'city': [
-        ('無料です', '光の祭典もマーケットもチケット・予約不要。有料なのは12/18からのソウル広場'
-                     'スケートリンク₩1,000だけです。'),
-        ('行き方', '5号線 光化門駅は9番出口が広場、7番出口が広場の南端。駅のヘチマダン連絡通路は道の下を'
-                   '通るので寒い夜は便利です。3号線 景福宮駅、1・2号線 市庁駅もそれぞれ1駅。近くの検証済み'
-                   '109か所は一枚の地図に。'),
-        ('混雑', '週末の夜が最も混みます。平日20:00以降は落ち着きます。ソウル市は光化門・徳寿宮の'
-                 'リアルタイム混雑度をデータポータルで公開しています。'),
-        ('服装', '夜は3〜5℃、雨なし・くもり。広場は屋根がなく世宗大路の風が吹き抜けます。'
-                 '暖かい上着、手袋、立ち歩き用の靴を。'),
+        ('無料です', '光の祭典もマーケットもチケット・予約不要。有料なのは12/18からのソウル広場スケートリンク₩1,000だけです。'),
+        (
+            '行き方',
+            (
+            '5号線 光化門駅は9番出口が広場、7番出口が広場の南端。駅のヘチマダン連絡通路は道の下を通るので寒い夜は便利です。3号線 景福宮駅、1・2号線 '
+            '市庁駅もそれぞれ1駅。近くの検証済み109か所は一枚の地図に。'
+            )
+        ),
+        ('混雑', '週末の夜が最も混みます。平日20:00以降は落ち着きます。ソウル市は光化門・徳寿宮のリアルタイム混雑度をデータポータルで公開しています。'),
+        ('服装', '夜は5〜6℃、午後の小雨のあとは乾きます。広場は屋根がなく世宗大路の風が吹き抜けます。暖かい上着、手袋、立ち歩き用の靴を。'),
     ],
     'wx_h': '今日のソウル：くもり、8℃、小雨',
-    'wx_b': '一日くもり。15:00ごろに8℃まで上がり、明け方と日が落ちた後は3℃。午後は時々小雨で、降水確率は一日35%、強い降りはありません。水曜は雨（89%）、木曜も雨（91%）。その後は晴れて冷え、金曜3℃、土曜1℃。日の入り17:14、日の出07:39なので、ライトは今日も暗い空に点きます。',
+    'wx_b': '一日くもり。15:00ごろに8℃まで上がり、明け方は3℃、夜は5〜6℃。午後は時々小雨で、降水確率は一日35%、強い降りはありません。水曜は雨（89%）、木曜も雨（91%）。その後は晴れて冷え、金曜3℃、土曜1℃。日の入り17:14、日の出07:39なので、ライトは今日も暗い空に点きます。',
     'act_h': '3つの場合 — いまの状況',
     'act': [
         (
@@ -1159,8 +1181,8 @@ PAGES['tw'] = {
     '{cjk_date} {time}（韓國時間）核對。今天影響行程的日期資訊有兩件。釜山札嘎其市場的 1 樓水產市場與 2 樓生魚片中心，每月第 1、3、5 '
     '個星期二為定休日，12 月 15 日正是第三個星期二，全日休市；12 月 16 日（週三）05:00 重開，下次休市為 12 月 29 '
     '日。建築外圍的街邊攤與店家有各自的營業時間，可能照常營業。濟州方面，今天是秋季山火警戒期的最後一天，達朗希嶽自 11 月 1 日起入山管制，明天 12 月 '
-    '16 日恢復開放（出發前請以 Visit Jeju 或濟州觀光資訊中心 064-740-6000 確認）。首爾多雲，白天 8°C、夜間 '
-    '3°C，時有毛毛雨；真正下雨在週三（89%）與週四（91%）。日落 17:14，光化門燈光今晚照舊在入夜後點亮。'
+    '16 日恢復開放（出發前請以 Visit Jeju 或濟州觀光資訊中心 064-740-6000 確認）。首爾多雲，白天 8°C、清晨 3°C、晚上 '
+    '5–6°C，時有毛毛雨；真正下雨在週三（89%）與週四（91%）。日落 17:14，光化門燈光今晚照舊在入夜後點亮。'
     ),
     'badge': '今日 — 札嘎其休市／達朗希嶽 16 日重開',
     'calm': True,
@@ -1172,7 +1194,7 @@ PAGES['tw'] = {
     'status_rows': [
         ('札嘎其（今日）', '全日休市 — 1 樓水產市場與 2 樓生魚片中心，第 1、3、5 個星期二定休；16 日 05:00 重開，下次 29 日'),
         ('達朗希嶽', '今日禁止入山。秋季山火警戒期（11/1–12/15）最後一天，16 日起可上山'),
-        ('首爾天氣', '多雲，白天 8°C、夜間 3°C，時有毛毛雨（35%）；週三有雨（89%）'),
+        ('首爾天氣', '多雲，最高 8°C、清晨 3°C、晚上 5–6°C，時有毛毛雨（35%）；週三有雨（89%）'),
         ('1號線', '12/14 21:11 起恢復正常，倉洞至議政府 7 站全部恢復停靠'),
         (
             '12/17 韓亞',
@@ -1227,8 +1249,8 @@ PAGES['tw'] = {
         (
             '今天在首爾',
             (
-            '廣場不受影響：燈光 18:00–23:00、市集 17:30–22:00、市廳展望台週二開到 21:00。毛毛雨很弱，下午帶把傘，入夜 3°C '
-            '加件外套。'
+            '廣場不受影響：燈光 18:00–23:00、市集 17:30–22:00、市廳展望台週二開到 21:00。毛毛雨很弱，下午帶把傘，入夜 '
+            '5–6°C 加件外套。'
             )
         ),
         ('明天 12 月 16 日', '兩處都開了，但週三是下雨日（89%）：宮殿室內、市場、展望台或博物館，比岳或屋頂平台舒服。'),
@@ -1292,17 +1314,19 @@ PAGES['tw'] = {
     'city_lead': '關於廣場本身，四件值得知道的事。',
     'city': [
         ('免費', '燈光節與市集都免門票、免預約。唯一收費的是 12/18 起的首爾廣場溜冰場 ₩1,000。'),
-        ('怎麼去', '5 號線光化門站 9 號出口就在廣場，7 號出口在廣場南端；站內的獬豸庭園連通道從馬路下方'
-                   '穿過，冷天很好用。3 號線景福宮站、1、2 號線市廳站各一站。附近 109 處已核對地點都在'
-                   '同一張地圖上。'),
-        ('人潮', '週末晚上最擠，平日 20:00 後比較鬆。首爾市在資料入口網站公開光化門・德壽宮'
-                 '的即時擁擠度。'),
-        ('穿著', '晚上 3–5°C，無雨、多雲。廣場沒有遮蔽，世宗大路的風會灌進來：保暖外套、手套、'
-                 '好站的鞋。'),
+        (
+            '怎麼去',
+            (
+            '5 號線光化門站 9 號出口就在廣場，7 號出口在廣場南端；站內的獬豸庭園連通道從馬路下方穿過，冷天很好用。3 號線景福宮站、1、2 '
+            '號線市廳站各一站。附近 109 處已核對地點都在同一張地圖上。'
+            )
+        ),
+        ('人潮', '週末晚上最擠，平日 20:00 後比較鬆。首爾市在資料入口網站公開光化門・德壽宮的即時擁擠度。'),
+        ('穿著', '晚上 5–6°C，午後小雨之後轉乾。廣場沒有遮蔽，世宗大路的風會灌進來：保暖外套、手套、好站的鞋。'),
     ],
     'wx_h': '今日首爾：多雲、8°C、毛毛雨',
     'wx_b': (
-    '整天多雲。15:00 前後最暖 8°C，天亮前與入夜後 3°C，下午時有毛毛雨，全日降水機率 '
+    '整天多雲。15:00 前後最暖 8°C，天亮前 3°C、晚上 5–6°C，下午時有毛毛雨，全日降水機率 '
     '35%，沒有大雨。週三是下雨日（雨，89%），週四也是（91%）；之後轉晴變冷，週五 3°C、週六 1°C。日落 17:14、日出 '
     '07:39，燈光今晚依舊在暗下來的天空裡亮起。'
     ),
@@ -1504,8 +1528,8 @@ PAGES['cn'] = {
     '{cjk_date} {time}（韩国时间）核对。今天影响行程的日期信息有两件。釜山札嘎其市场的 1 楼水产市场与 2 楼生鱼片中心，每月第 1、3、5 '
     '个星期二为定期休市，12 月 15 日正是第三个星期二，全日休市；12 月 16 日（周三）05:00 重开，下次休市为 12 月 29 '
     '日。建筑外围的街边摊与店家有各自的营业时间，可能照常营业。济州方面，今天是秋季山火警戒期的最后一天，达朗希岳自 11 月 1 日起入山管制，明天 12 月 '
-    '16 日恢复开放（出发前请以 Visit Jeju 或济州观光信息中心 064-740-6000 确认）。首尔多云，白天 8°C、夜间 '
-    '3°C，时有毛毛雨；真正下雨在周三（89%）与周四（91%）。日落 17:14，光化门灯光今晚照旧在入夜后点亮。'
+    '16 日恢复开放（出发前请以 Visit Jeju 或济州观光信息中心 064-740-6000 确认）。首尔多云，白天 8°C、清晨 3°C、晚上 '
+    '5–6°C，时有毛毛雨；真正下雨在周三（89%）与周四（91%）。日落 17:14，光化门灯光今晚照旧在入夜后点亮。'
     ),
     'badge': '今日 — 札嘎其休市／达朗希岳 16 日重开',
     'calm': True,
@@ -1517,7 +1541,7 @@ PAGES['cn'] = {
     'status_rows': [
         ('札嘎其（今日）', '全日休市 — 1 楼水产市场与 2 楼生鱼片中心，第 1、3、5 个星期二定期休市；16 日 05:00 重开，下次 29 日'),
         ('达朗希岳', '今日禁止入山。秋季山火警戒期（11/1–12/15）最后一天，16 日起可上山'),
-        ('首尔天气', '多云，白天 8°C、夜间 3°C，时有毛毛雨（35%）；周三有雨（89%）'),
+        ('首尔天气', '多云，最高 8°C、清晨 3°C、晚上 5–6°C，时有毛毛雨（35%）；周三有雨（89%）'),
         ('1号线', '12/14 21:11 起恢复正常，仓洞至议政府 7 站全部恢复停靠'),
         (
             '12/17 韩亚',
@@ -1572,8 +1596,8 @@ PAGES['cn'] = {
         (
             '今天在首尔',
             (
-            '广场不受影响：灯光 18:00–23:00、市集 17:30–22:00、市厅展望台周二开到 21:00。毛毛雨很弱，下午带把伞，入夜 3°C '
-            '加件外套。'
+            '广场不受影响：灯光 18:00–23:00、市集 17:30–22:00、市厅展望台周二开到 21:00。毛毛雨很弱，下午带把伞，入夜 '
+            '5–6°C 加件外套。'
             )
         ),
         ('明天 12 月 16 日', '两处都开了，但周三是下雨日（89%）：宫殿室内、市场、展望台或博物馆，比岳或屋顶平台舒服。'),
@@ -1637,17 +1661,19 @@ PAGES['cn'] = {
     'city_lead': '关于广场本身，四件值得知道的事。',
     'city': [
         ('免费', '灯光节与市集都免门票、免预约。唯一收费的是 12/18 起的首尔广场溜冰场 ₩1,000。'),
-        ('怎么去', '5 号线光化门站 9 号出口就在广场，7 号出口在广场南端；站内的獬豸庭园连通道从马路下方'
-                   '穿过，冷天很好用。3 号线景福宫站、1、2 号线市厅站各一站。附近 109 处已核对地点都在'
-                   '同一张地图上。'),
-        ('人潮', '周末晚上最挤，平日 20:00 后比较松。首尔市在数据门户公开光化门・德寿宫的'
-                 '实时拥挤度。'),
-        ('穿着', '晚上 3–5°C，无雨、多云。广场没有遮挡，世宗大路的风会灌进来：保暖外套、手套、'
-                 '好站的鞋。'),
+        (
+            '怎么去',
+            (
+            '5 号线光化门站 9 号出口就在广场，7 号出口在广场南端；站内的獬豸庭园连通道从马路下方穿过，冷天很好用。3 号线景福宫站、1、2 '
+            '号线市厅站各一站。附近 109 处已核对地点都在同一张地图上。'
+            )
+        ),
+        ('人潮', '周末晚上最挤，平日 20:00 后比较松。首尔市在数据门户公开光化门・德寿宫的实时拥挤度。'),
+        ('穿着', '晚上 5–6°C，午后小雨之后转干。广场没有遮挡，世宗大路的风会灌进来：保暖外套、手套、好站的鞋。'),
     ],
     'wx_h': '今日首尔：多云、8°C、毛毛雨',
     'wx_b': (
-    '整天多云。15:00 前后最暖 8°C，天亮前与入夜后 3°C，下午时有毛毛雨，全日降水概率 '
+    '整天多云。15:00 前后最暖 8°C，天亮前 3°C、晚上 5–6°C，下午时有毛毛雨，全日降水概率 '
     '35%，没有大雨。周三是下雨日（雨，89%），周四也是（91%）；之后转晴变冷，周五 3°C、周六 1°C。日落 17:14、日出 '
     '07:39，灯光今晚依旧在暗下来的天空里亮起。'
     ),
@@ -1862,9 +1888,10 @@ PAGES['es'] = {
     'cerrado a los caminantes desde el 1 de noviembre y vuelve a abrir mañana, 16 de '
     'diciembre —confirme en Visit Jeju o en el teléfono de turismo de Jeju '
     '(064-740-6000) antes de conducir hacia el este de la isla—. Seúl está gris y '
-    'suave: 8 °C por la tarde, 3 °C de noche, llovizna a ratos, y la primera lluvia '
-    'seria llega el miércoles (89%) y el jueves (91%). El sol se pone a las 17:14, '
-    'así que las luces de Gwanghwamun siguen encendiéndose con el cielo ya oscuro.'
+    'suave: 8 °C por la tarde, 3 °C al amanecer, 5–6 °C por la noche, llovizna a '
+    'ratos, y la primera lluvia seria llega el miércoles (89%) y el jueves (91%). El '
+    'sol se pone a las 17:14, así que las luces de Gwanghwamun siguen encendiéndose '
+    'con el cielo ya oscuro.'
     ),
     'badge': 'HOY — JAGALCHI CERRADO · OREUM ABRE EL 16',
     'calm': True,
@@ -1898,8 +1925,8 @@ PAGES['es'] = {
         (
             'Seúl hoy',
             (
-            'Nublado, 8 °C por la tarde y 3 °C de noche, llovizna a ratos (35%); '
-            'lluvia de verdad el miércoles (89%)'
+            'Nublado, 8 °C de máxima y 3 °C al amanecer, 5–6 °C por la noche, '
+            'llovizna a ratos (35%); lluvia de verdad el miércoles (89%)'
             )
         ),
         (
@@ -2020,7 +2047,7 @@ PAGES['es'] = {
             'La plaza no cambia: luces 18:00–23:00, mercado 17:30–22:00, el '
             'observatorio de City Hall abierto hasta las 21:00 un martes. La '
             'llovizna es fina: paraguas para la tarde y una capa de abrigo para los '
-            '3 °C de la noche.'
+            '5–6 °C de la noche.'
             )
         ),
         (
@@ -2127,27 +2154,48 @@ PAGES['es'] = {
     'city_h': 'Antes de ir',
     'city_lead': 'Cuatro cosas sobre la plaza.',
     'city': [
-        ('Es gratis', 'Ni entrada ni reserva para las luces o el mercado. Lo único que cuesta dinero '
-                      'es la pista de hielo, ₩1.000 desde el 18 de diciembre.'),
-        ('Cómo llegar', 'La estación de Gwanghwamun (línea 5): la salida 9 da a la plaza y la 7 a su '
-                        'extremo sur, y el pasaje Haechi Madang cruza bajo la calle, algo que se '
-                        'agradece una noche fría. Gwanghwamun (línea 3) y City Hall (líneas 1 y 2) '
-                        'quedan a una parada. Los 109 lugares verificados están en un solo mapa.'),
-        ('Cuánta gente', 'Los fines de semana son lo más lleno; entre semana '
-                         'después de las 20:00 hay menos gente. Seúl publica la ocupación en directo '
-                         'de Gwanghwamun y Deoksugung en su portal de datos.'),
-        ('Qué ponerse', 'De 3 a 5 °C durante la noche, sin lluvia y con nubes. La plaza está '
-                        'a cielo abierto y el viento baja por Sejong-daero: capa de abrigo, guantes y '
-                        'calzado para estar de pie.'),
+        (
+            'Es gratis',
+            (
+            'Ni entrada ni reserva para las luces o el mercado. Lo único que cuesta '
+            'dinero es la pista de hielo, ₩1.000 desde el 18 de diciembre.'
+            )
+        ),
+        (
+            'Cómo llegar',
+            (
+            'La estación de Gwanghwamun (línea 5): la salida 9 da a la plaza y la 7 '
+            'a su extremo sur, y el pasaje Haechi Madang cruza bajo la calle, algo '
+            'que se agradece una noche fría. Gwanghwamun (línea 3) y City Hall '
+            '(líneas 1 y 2) quedan a una parada. Los 109 lugares verificados están '
+            'en un solo mapa.'
+            )
+        ),
+        (
+            'Cuánta gente',
+            (
+            'Los fines de semana son lo más lleno; entre semana después de las 20:00 '
+            'hay menos gente. Seúl publica la ocupación en directo de Gwanghwamun y '
+            'Deoksugung en su portal de datos.'
+            )
+        ),
+        (
+            'Qué ponerse',
+            (
+            'De 5 a 6 °C durante la noche, seco tras la llovizna de la tarde. La '
+            'plaza está a cielo abierto y el viento baja por Sejong-daero: capa de '
+            'abrigo, guantes y calzado para estar de pie.'
+            )
+        ),
     ],
     'wx_h': 'Seúl hoy: gris, 8 °C, llovizna',
     'wx_b': (
-    'Nublado todo el día: 8 °C en el momento más cálido, hacia las 15:00, y 3 °C '
-    'antes del amanecer y otra vez de noche, con llovizna a ratos por la tarde —35% '
-    'de probabilidad en el día y sin aguacero—. El miércoles es el día de agua '
-    '(lluvia, 89%) y el jueves también (91%); después se despeja y llega el frío, 3 '
-    '°C el viernes y 1 °C el sábado. El sol se pone a las 17:14 y sale a las 07:39, '
-    'así que las luces siguen encendiéndose con el cielo ya oscuro.'
+    'Nublado todo el día: 8 °C en el momento más cálido, hacia las 15:00, 3 °C antes '
+    'del amanecer y 5–6 °C por la noche, con llovizna a ratos por la tarde —35% de '
+    'probabilidad en el día y sin aguacero—. El miércoles es el día de agua (lluvia, '
+    '89%) y el jueves también (91%); después se despeja y llega el frío, 3 °C el '
+    'viernes y 1 °C el sábado. El sol se pone a las 17:14 y sale a las 07:39, así '
+    'que las luces siguen encendiéndose con el cielo ya oscuro.'
     ),
     'act_h': 'Tres casos — cómo están ahora',
     'act': [
