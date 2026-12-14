@@ -17,6 +17,35 @@
 .ktb-feed-toggle button{border:0;background:transparent;border-radius:999px;min-width:44px;height:36px;font-size:15px;cursor:pointer;color:var(--ktb-text-sub,#6b6259)}
 .ktb-feed-toggle button[aria-pressed="true"]{background:var(--ktb-text,#2b2320);color:#fff;font-weight:800}
 
+/* ---------- 1b · the chat button's lane (2026-12-14, the fold check) ----------
+   The instant Q&A button (assets/ktb-chat.css) floats at bottom:80px / right:8px,
+   so a 390px phone puts its 48px disc between 716px and 764px — the last strip
+   above the 66px tab bar. On /cn/ and /es/ the feed head sits lower than the other
+   homes (their heroes are taller) and its toggle ran to 727px / 729px, so the disc
+   landed on the ☰ end of the ▦/☰ control. Raising the button does not help: the
+   toggle is ABOVE it, and 16px up a disc at 700–748 covers even more of it, while
+   the button cannot go down (only 13px of floor left above the bar, less than its
+   own height). So the head keeps out of the button's column instead: the head
+   loses 52px of its right edge at every width with the tab bar (≤768px), which
+   ends the toggle at x=324 while the disc starts at x=334 (x=302 at ≤360px, where
+   the page margin is 14px and the button sits at right:10px). Horizontal
+   separation means no scroll position can put the two on top of each other, on
+   any language, whatever height that language's hero gives the head. */
+@media(max-width:768px){
+  .ktb-feed-head{padding-right:52px}
+}
+/* The lane costs 52px of the row, and on /es/ the title ("Lugares que explorar")
+   plus "Ver todos ›" plus the toggle already filled all 362px — inside the lane
+   the title would wrap to two lines and push the first card row down 29px. So on
+   phones the head's own "View all ›" folds away: it opens /hub/nearby/<lang>/, the
+   same URL the search form at the top of the screen and the six category chips
+   under the situation chips already open, so no reader loses the way in. */
+@media(max-width:430px){
+  /* three classes: ktb-home-2026.css carries the link's inline-flex and loads
+     after this file, so the same selector one class shorter would lose */
+  .ktb-feed-head .ktb-feed-acts a.kh-viewall{display:none}
+}
+
 /* ---------- 2 · the cards ---------- */
 .ktb-feed-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .ktb-feed[data-cols="1"] .ktb-feed-grid{grid-template-columns:1fr;gap:14px}
