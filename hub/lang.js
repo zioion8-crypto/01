@@ -226,7 +226,14 @@ window.KTB_I18N = {
     'sp.f2': '<b>A card lowers the risk of a misunderstanding; it does not remove it.</b> For a serious allergy, show the line before you order, and use a translation app for anything medical.',
     'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">Korean order &amp; allergy card</a>',
     'sp.g.restaurant': 'Restaurant', 'sp.g.allergy': 'Allergy & diet', 'sp.g.taxi': 'Taxi', 'sp.g.hotel': 'Hotel',
-    'sp.g.pharmacy': 'Pharmacy & health', 'sp.g.pay': 'Pay & shop', 'sp.g.emergency': 'Emergency & help'
+    'sp.g.pharmacy': 'Pharmacy & health', 'sp.g.pay': 'Pay & shop', 'sp.g.emergency': 'Emergency & help',
+    'lf.navA': 'Site information',
+    'lf.privacy': 'Privacy Policy',
+    'lf.terms': 'Terms',
+    'lf.about': 'About',
+    'lf.contact': 'Contact',
+    'lf.aff': '<b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. The digital guides are sold through Creem; all 109 places, the 39 lines and the map file are free.',
+    'lf.noad': '<b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.',
   },
 
   /* ============================== 日本語 ============================== */
@@ -453,7 +460,14 @@ window.KTB_I18N = {
     'sp.f2': '<b>カードは誤解のリスクを下げますが、なくしはしません。</b>重いアレルギーなら注文前に見せ、医療の話は翻訳アプリも併用してください。',
     'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韓国語 注文・アレルギーカード</a>',
     'sp.g.restaurant': 'レストラン', 'sp.g.allergy': 'アレルギー・食事制限', 'sp.g.taxi': 'タクシー', 'sp.g.hotel': 'ホテル',
-    'sp.g.pharmacy': '薬局・体調', 'sp.g.pay': '支払い・買い物', 'sp.g.emergency': '緊急・助け'
+    'sp.g.pharmacy': '薬局・体調', 'sp.g.pay': '支払い・買い物', 'sp.g.emergency': '緊急・助け',
+    'lf.navA': 'サイト情報',
+    'lf.privacy': 'プライバシーポリシー',
+    'lf.terms': '利用規約',
+    'lf.about': 'このサイトについて',
+    'lf.contact': 'お問い合わせ',
+    'lf.aff': '<b>広告の表示：</b>このページの予約リンクの一部（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）はアフィリエイトリンクです。そこから予約しても支払う金額は変わりません。デジタルガイドは Creem で販売しています。109か所・39フレーズ・地図ファイルは無料です。',
+    'lf.noad': '<b>広告スクリプトなし：</b>当サイトは広告ネットワークのスクリプトも広告 Cookie も読み込みません。無料で使えるのは、表示箇所に「sponsored」と記した提携リンクによるものです。詳しくは<a href="/privacy.html">プライバシーポリシー</a>。',
   },
 
   /* ============================ 繁體中文 ============================ */
@@ -680,7 +694,14 @@ window.KTB_I18N = {
     'sp.f2': '<b>卡片能降低誤解的風險，但不能消除。</b>嚴重過敏請在點餐前出示；醫療問題請搭配翻譯 App。',
     'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韓語點餐・過敏卡</a>',
     'sp.g.restaurant': '餐廳', 'sp.g.allergy': '過敏・飲食限制', 'sp.g.taxi': '計程車', 'sp.g.hotel': '飯店',
-    'sp.g.pharmacy': '藥局・身體', 'sp.g.pay': '付款・購物', 'sp.g.emergency': '緊急・求助'
+    'sp.g.pharmacy': '藥局・身體', 'sp.g.pay': '付款・購物', 'sp.g.emergency': '緊急・求助',
+    'lf.navA': '網站資訊',
+    'lf.privacy': '隱私權政策',
+    'lf.terms': '服務條款',
+    'lf.about': '關於本站',
+    'lf.contact': '聯絡我們',
+    'lf.aff': '<b>聯盟連結說明：</b>本頁部分訂位連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）是聯盟連結；透過它們訂購，你付的價格不變。數位指南由 Creem 販售；109 處、39 句與地圖檔都免費。',
+    'lf.noad': '<b>沒有廣告腳本：</b>本站不載入任何廣告聯播網腳本，也不寫廣告 Cookie。本站免費，靠的是標示為贊助的聯盟連結。詳見<a href="/privacy.html">隱私權政策</a>。',
   },
 
   /* ============================ 简体中文 ============================ */
@@ -907,7 +928,14 @@ window.KTB_I18N = {
     'sp.f2': '<b>卡片能降低误解的风险，但不能消除。</b>严重过敏请在点餐前出示；医疗问题请搭配翻译 App。',
     'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韩语点餐・过敏卡</a>',
     'sp.g.restaurant': '餐厅', 'sp.g.allergy': '过敏・饮食限制', 'sp.g.taxi': '出租车', 'sp.g.hotel': '酒店',
-    'sp.g.pharmacy': '药店・身体不适', 'sp.g.pay': '付款・购物', 'sp.g.emergency': '紧急・求助'
+    'sp.g.pharmacy': '药店・身体不适', 'sp.g.pay': '付款・购物', 'sp.g.emergency': '紧急・求助',
+    'lf.navA': '网站信息',
+    'lf.privacy': '隐私政策',
+    'lf.terms': '服务条款',
+    'lf.about': '关于本站',
+    'lf.contact': '联系我们',
+    'lf.aff': '<b>联盟链接说明：</b>本页部分预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）是联盟链接；通过它们下单，你付的价格不变。数字指南由 Creem 销售；109 处、39 句和地图文件都免费。',
+    'lf.noad': '<b>没有广告脚本：</b>本站不加载任何广告网络脚本，也不写广告 Cookie。本站免费，靠的是标示为赞助的联盟链接。详见<a href="/privacy.html">隐私政策</a>。',
   },
 
   /* ============================== ESPAÑOL ==============================
@@ -1184,7 +1212,14 @@ window.KTB_I18N = {
       'u.week20': 'Time pass · tax included',
       'p.kj.name': '韩国＋日本 10–14 天双国套票 2026/27',
       'p.kj.sub': '两个国家、一张预订表 — 35 页 PDF'
-    }
+    },
+    'lf.navA': 'Información del sitio',
+    'lf.privacy': 'Política de privacidad',
+    'lf.terms': 'Términos',
+    'lf.about': 'Acerca de',
+    'lf.contact': 'Contacto',
+    'lf.aff': '<b>Enlaces de afiliado:</b> algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son de afiliado; si reservas por ellos, el precio que pagas no cambia. Las guías digitales se venden a través de Creem; los 109 lugares, las 39 frases y el archivo de mapa son gratis.',
+    'lf.noad': '<b>Sin scripts de publicidad:</b> el sitio no carga ninguna red publicitaria ni escribe cookies de publicidad. Se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la <a href="/privacy.html">Política de privacidad</a>.',
   };
 
   Object.keys(LAYER).forEach(function (l) {
