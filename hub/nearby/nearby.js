@@ -33,6 +33,14 @@
     free: {}, freeN: 0, lockedN: 0, lockOpen: null
   };
 
+  /* 2026-12-15 (stage 1, #112016): the three situation filters and the live
+     open state. st.open holds the operator hours rows (hub/data/home-open.json),
+     the same table the home and the /near/ cards read. */
+  st.open = {};
+  st.openOnly = false;
+  st.solo = false;
+  st.photo = false;
+
   /* which market the visitor belongs to: cn / tw / ja / en / es */
   function marketKey() {
     var l = H.lang();
@@ -209,6 +217,7 @@
   paintLocate();
   loadPicks();
   loadClosures();
+  loadOpenNow();
   restoreDay();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours).
@@ -270,6 +279,100 @@
         if (el.dayNote) { el.dayNote.textContent = T('nb.dayNone'); el.dayNote.hidden = false; }
         if (st.ready) render();
       });
+  }
+
+  /* ---------- the live open state (2026-12-15, stage 1) ------------------
+     The card badge and the "N open right now" line are computed on the phone
+     from the operator's hours, in Seoul time — the same rules the home reads.
+     Until the file arrives (or if it never does) every card keeps the checked
+     date it shipped with, so nothing on the page claims a state it cannot know. */
+  function loadOpenNow() {
+    fetch(DATA + 'home-open.json?v=20261215a')
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) {
+        st.open = {};
+        (d.spots || []).forEach(function (row) { st.open[row.no] = row; });
+        if (st.ready) render();
+      })
+      .catch(function () { st.open = {}; });
+  }
+
+  function seoulNow() {
+    var d = new Date();
+    try {
+      var p = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'Asia/Seoul', hour12: false, weekday: 'short',
+        month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit'
+      }).formatToParts(d).reduce(function (o, x) { o[x.type] = x.value; return o; }, {});
+      var wd = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday];
+      return { month: parseInt(p.month, 10), day: parseInt(p.day, 10), wd: wd,
+               mins: (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10) };
+    } catch (e) {
+      return { month: d.getMonth() + 1, day: d.getDate(), wd: d.getDay(),
+               mins: d.getHours() * 60 + d.getMinutes() };
+    }
+  }
+
+  function openState(no, now) {
+    var s = st.open[no];
+    if (!s || s.st === 'varies') return { st: 'unk' };
+    var i;
+    if (s.x && s.x.length && s.x.indexOf(now.wd) > -1) return { st: 'closed' };
+    if (s.xm && s.xm.length) {
+      for (i = 0; i < s.xm.length; i++) {
+        var m = s.xm[i];
+        if (m[1] !== now.wd) continue;
+        if (m[2] && m[2].indexOf(now.month) === -1) continue;
+        if (m[0].indexOf(Math.ceil(now.day / 7)) > -1) return { st: 'closed' };
+      }
+    }
+    if (s.st === 'always') return { st: 'open' };
+    var isOpen = false, later = null;
+    for (i = 0; i < (s.rule || []).length; i++) {
+      var r = s.rule[i];
+      if (r.m && r.m.indexOf(now.month) === -1) continue;
+      if (r.d && r.d.indexOf(now.wd) === -1) continue;
+      for (var j = 0; j < r.r.length; j++) {
+        var a = r.r[j][0], b = r.r[j][1];
+        if (a <= now.mins && now.mins < b) isOpen = true;
+        else if (a > now.mins && (later === null || a < later)) later = a;
+      }
+    }
+    if (isOpen) return { st: 'open' };
+    if (later !== null) return { st: 'opens', at: later };
+    return { st: 'closed' };
+  }
+
+  function hhmm(m) {
+    var h = Math.floor(m / 60), mi = m % 60;
+    return (h < 10 ? '0' : '') + h + ':' + (mi < 10 ? '0' : '') + mi;
+  }
+
+  /* the hours line a card can show without opening the place: the operator ranges
+     the open state is computed from, in the reader's clock format */
+  function hoursText(row) {
+    if (!row) return '';
+    if (row.st === 'always') return T('nb.ds.allday');
+    var out = [], seen = {};
+    for (var i = 0; i < (row.rule || []).length; i++) {
+      for (var j = 0; j < (row.rule[i].r || []).length; j++) {
+        var r = row.rule[i].r[j];
+        var k = r[0] + '-' + r[1];
+        if (seen[k]) continue;
+        seen[k] = 1;
+        out.push(hhmm(r[0]) + '\u2013' + hhmm(r[1]));
+      }
+    }
+    return out.slice(0, 2).join(' \u00b7 ');
+  }
+
+  function paintHero(now) {
+    var host = document.querySelector('[data-nb-openline]');
+    if (!host) return;
+    var open = 0;
+    st.all.forEach(function (s) { if (openState(s.no, now).st === 'open') open++; });
+    var tpl = host.getAttribute('data-tpl') || '{n}';
+    host.innerHTML = H.esc(tpl.replace('{n}', '\u0001')).replace('\u0001', '<em>' + open + '</em>');
   }
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
@@ -584,6 +687,16 @@
       .catch(function () { return null; });
   }
 
+  /* ---------- the situation rails (stage 1) ---------- */
+  function paintSit() {
+    H.qsa('[data-nb-sit]', document).forEach(function (b) {
+      var k = b.getAttribute('data-nb-sit');
+      var on = (k === 'open' && st.openOnly) || (k === 'photo' && st.photo) ||
+               ((k === 'rain' || k === 'night') && st.flag === k);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
   function bind() {
     el.chips.addEventListener('click', function (e) {
       var b = e.target.closest('.chip');
@@ -698,6 +811,30 @@
       setMsg('info', 'nb.cleared');
       render();
     });
+
+    /* stage 1 · the 혼밥 OK switch and the situation rails */
+    var sw = document.querySelector('[data-nb-solo]');
+    if (sw) {
+      sw.setAttribute('aria-checked', st.solo ? 'true' : 'false');
+      sw.addEventListener('click', function () {
+        st.solo = !st.solo;
+        sw.setAttribute('aria-checked', st.solo ? 'true' : 'false');
+        st.shown = 12;
+        render();
+      });
+    }
+    H.qsa('[data-nb-sit]', document).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var k = b.getAttribute('data-nb-sit');
+        if (k === 'open') st.openOnly = !st.openOnly;
+        else if (k === 'photo') st.photo = !st.photo;
+        else if (k === 'rain' || k === 'night') st.flag = (st.flag === k) ? '' : k;
+        paintSit();
+        st.shown = 12;
+        render();
+      });
+    });
+    paintSit();
 
     el.list.addEventListener('click', function (e) {
       var fav = e.target.closest('.fav');
@@ -999,12 +1136,17 @@
   /* ---------- render ---------- */
   function render() {
     var q = st.q;
+    var now = seoulNow();
     var rows = st.all.filter(function (s) {
       if (st.city && s.city !== st.city) return false;
       if (st.grp && s.grp !== st.grp) return false;
       if (st.cat && s.cat !== st.cat) return false;
       if (st.flag && !s[st.flag]) return false;
       if (st.savedOnly && !st.favs[s.no]) return false;
+      /* stage 1 · the situation rails */
+      if (st.solo && !(st.open[s.no] && st.open[s.no].solo)) return false;
+      if (st.photo && !s.photoTip) return false;
+      if (st.openOnly && openState(s.no, now).st !== 'open') return false;
       if (q) {
         var hay = [s.en, s.kr, s.area, s.grp, grpName(s.grp), cityName(s.city), s.addr,
           s.cn, s.zh, s.ja, s.addrCn, s.addrZh, s.addrJa, catName(s.cat)]
@@ -1049,7 +1191,14 @@
       rows = rows.map(function (s, i) { return { s: s, i: i, shut: closureOf(s, st.day) ? 0 : 1 }; })
         .sort(function (a, b) { return a.shut - b.shut || a.i - b.i; })
         .map(function (x) { return x.s; });
+    } else {
+      /* stage 1: the head promises "open right now", so an open place is never
+         behind a shut one. The reader's own sort holds inside each group. */
+      rows = rows.map(function (s, i) { return { s: s, i: i, o: openState(s.no, now).st === 'open' ? 0 : 1 }; })
+        .sort(function (a, b) { return a.o - b.o || a.i - b.i; })
+        .map(function (x) { return x.s; });
     }
+    paintHero(now);
 
     el.count.innerHTML = T(rows.length === 1 ? 'nb.countOne' : 'nb.count', { n: rows.length }) +
       (rows.length !== st.all.length ? T('nb.countOf', { t: st.all.length }) : '');
@@ -1139,45 +1288,78 @@
     openDetail(s);
   }
 
-  /* ---------- the place card ----------
-     2026-12-14 P1: there is no locked row any more — every place carries its
-     photo, name, Korean name, address and both map links, and opens its own body. */
+  /* ---------- the place card (stage 1, 2026-12-15) ----------
+     One Checked Card, the same object /near/ and the home draw: the photo with
+     the operator's state on it, the heart, the hours line the state is computed
+     from, the price, the tags, the checked date and the map button. Everything
+     is in the DOM; the badge is the only part that needs the hours file, and
+     until it arrives the card shows the checked date instead of a guess. */
+  /* the short label a card carries over a picture that is not a photo of that
+     exact shop; the full sentence stays in the place's own sheet */
+  function photoNoteOf(s) {
+    return (s.photoKind && s.photoKind !== 'photo') ? T('nb.ds.img') : '';
+  }
+
   function card(s) {
+    var now = seoulNow();
     var d = st.dist && st.dist[s.no];
     var pk = st.pickBy[s.no];
-    var pkTag = '';
-    if (pk) {
-      pkTag = '<span class="pk-flag ' + (pk === 'l' ? 'local' : 'comm') + '">' +
-        H.esc(pk === 'l' ? st.badgeL : st.badgeC) + '</span>';
-    }
-    /* shut on the chosen date → dimmed, badged, still readable and saveable */
     var cl = st.day ? closureOf(s, st.day) : null;
     var hint = (!st.day && !cl) ? weeklyHint(s) : '';
-    /* the photo leads the card, the text keeps the shape it had without one; a place
-       with no photo simply starts at the badge row (no empty box). The alt carries the
-       place name so the thumbnail also lands in image search. */
-    var ph = s.photoUrl ? '<div class="th"><img class="th-img" src="' + H.esc(s.photoUrl) + '" alt="' +
-      H.esc(nameOf(s)) + '" loading="lazy" decoding="async" width="352" height="220"></div>' : '';
-    return '<li class="spot' + (cl ? ' shut' : '') + (ph ? ' has-ph' : '') + '" data-no="' + s.no + '">' +
-      ph +
-      '<div class="top">' +
-      '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
-      pkTag +
-      (cl ? '<span class="cl-badge">' + H.esc(closureLabel(cl)) + '</span>' : '') +
-      (d != null && isFinite(d) ? '<span class="dist" title="' + H.esc(T('nb.straight')) + '">' + H.dist(d) + '</span>' : '') +
-      '<button class="fav" type="button" data-no="' + s.no + '" aria-pressed="' + (st.favs[s.no] ? 'true' : 'false') +
-      '" aria-label="' + H.esc(T('nb.save', { name: nameOf(s) })) + '">' + HEART + '</button>' +
-      '</div>' +
-      '<h3><button type="button" class="topen" data-open="' + s.no + '">' + H.esc(nameOf(s)) + '</button></h3>' +
-      '<p class="kr" lang="ko">' + H.esc(s.kr) + '</p>' +
-      '<p class="meta">' + H.esc(grpName(s.grp)) + ' · ' + H.esc(cityName(s.city)) +
-        (hint ? ' · <span class="cl-hint">' + H.esc(hint) + '</span>' : '') + '</p>' +
-      '<p class="addr">' + H.esc(addrOf(s)) + '</p>' +
-      (s.notice ? '<p class="ntc">' + H.esc(noticeOf(s)) + '</p>' : '') +
-      '<p class="links">' +
-      '<a href="' + H.esc(s.naver) + '" target="_blank" rel="noopener">' + T('nb.naver') + '</a>' +
-      '<a href="' + H.esc(s.google) + '" target="_blank" rel="noopener">' + T('nb.google') + '</a>' +
-      '<span class="v">' + H.esc(T('nb.checked', { d: s.verified })) + '</span>' +
-      '</p></li>';
+    var row = st.open[s.no] || null;
+    var os = cl ? null : openState(s.no, now);
+    var solo = (row && row.solo) ? 1 : 0;
+    var openNow = os && os.st === 'open' ? '1' : '0';
+
+    var badge;
+    if (cl) {
+      badge = '<span class="ds-st ds-st--closed">' + H.esc(closureLabel(cl)) + '</span>';
+    } else if (os && os.st === 'open') {
+      badge = '<span class="ds-st">' + T('nb.ds.open') + '</span>';
+    } else if (os && os.st === 'opens') {
+      badge = '<span class="ds-st ds-st--opens">' +
+        H.esc(T('nb.ds.opens').replace('{t}', hhmm(os.at))) + '</span>';
+    } else if (os && os.st === 'closed') {
+      badge = '<span class="ds-st ds-st--closed">' + T('nb.ds.closed') + '</span>';
+    } else {
+      badge = '<span class="ds-st">\u2713 ' + H.esc(s.verified || '') + '</span>';
+    }
+
+    var name = nameOf(s);
+    var ph = s.photoUrl
+      ? '<img class="ds-card-photo" src="' + H.esc(s.photoUrl) + '" alt="' + H.esc(name) +
+        '" width="352" height="440" loading="lazy" decoding="async">'
+      : '<span class="ds-card-face">' + H.esc(name) + '</span>';
+    var credit = (s.photoKind && s.photoKind !== 'photo' && photoNoteOf(s))
+      ? '<span class="ds-card-photo-note">' + H.esc(photoNoteOf(s)) + '</span>' : '';
+
+    var tags = '';
+    if (solo) tags += '<span class="ds-tag ds-tag--solo">' + T('nb.ds.solo') + '</span>';
+    if (s.photoTip) tags += '<span class="ds-tag">' + T('nb.ds.photo') + '</span>';
+    if (pk) tags += '<span class="ds-tag">' + H.esc(pk === 'l' ? st.badgeL : st.badgeC) + '</span>';
+    if (d != null && isFinite(d)) tags += '<span class="ds-tag">' + H.esc(H.dist(d)) + '</span>';
+
+    var hrs = hoursText(row);
+    var meta = grpName(s.grp) + ' \u00b7 ' + cityName(s.city) + (hint ? ' \u00b7 ' + hint : '');
+
+    return '<li class="spot ds-card' + (cl ? ' shut ds-card--shut' : '') + '" data-no="' + s.no +
+      '" data-solo="' + solo + '" data-open="' + openNow + '">' +
+      '<div class="ds-card-media">' + ph + credit + badge +
+      '<button class="fav ds-heart" type="button" data-no="' + s.no + '" aria-pressed="' +
+      (st.favs[s.no] ? 'true' : 'false') + '" aria-label="' +
+      H.esc(T('nb.save', { name: name })) + '">' + HEART + '</button></div>' +
+      '<div class="ds-card-body">' +
+      '<h3 class="ds-card-name"><button type="button" class="topen" data-open="' + s.no + '">' +
+      H.esc(name) + '</button>' +
+      (s.kr ? '<span class="ds-card-kr" lang="ko">' + H.esc(s.kr) + '</span>' : '') + '</h3>' +
+      (hrs ? '<p class="ds-card-hours">' + H.esc(hrs) + '</p>' : '') +
+      '<p class="ds-card-meta">' + H.esc(meta) + '</p>' +
+      '<p class="ds-card-meta">' + H.esc(addrOf(s)) + '</p>' +
+      (s.notice ? '<p class="ds-card-why">' + H.esc(noticeOf(s)) + '</p>' : '') +
+      (tags ? '<p class="ds-tags">' + tags + '</p>' : '') +
+      '<p class="ds-card-check">\u2728 ' + H.esc(T('nb.checked', { d: s.verified })) + '</p>' +
+      '<a class="ds-card-map" href="' + H.esc(s.naver) + '" target="_blank" rel="noopener">' +
+      '\uD83D\uDCCD ' + T('nb.ds.maplbl') + '</a>' +
+      '</div></li>';
   }
 })();

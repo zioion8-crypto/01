@@ -1,0 +1,397 @@
+/* ==========================================================================
+   KTB design system · 시안 B 피치 코랄 (2026-12-15, 회장님 #112016)
+   Stage 1 of the site-wide unification: the tokens and the components the
+   home already ships (assets/ktb-home-p2.css) are named here once, so
+   /hub/nearby/ and the 250 /near/ pages read as the same product as /.
+
+   Rules this file encodes (3_design_system.md §1)
+   - coral is an action colour only: CTA, switch ON, selected chip, heart,
+     price numbers. Never decoration, never a heading colour.
+   - green is the open/checked state only. amber is "closed soon / shut on
+     this day" only. grey is "not confirmed" only. A colour that changes
+     meaning breaks the badge, so the four badge kinds are the only ones.
+   - photo first, status on the photo, words under it. No page explains
+     itself above the feed.
+   - 390px is the width everything is measured at; nothing may overflow it.
+
+   What loads this sheet
+   - /hub/nearby/ (5 language entries) and every /near/ page;
+   - the six homes keep their own p2 sheet, which now reads the same tokens
+     from here (var(--ds-…, <plain fallback>)) so one value moves them all.
+
+   The coral here (#f0643c) is the value the site's own token sheet carries
+   (--ktb-action, 2026-12-12) and the value the approval named; the P2 home
+   had drifted to #f4503c, and now points at this one. Green, amber and grey
+   follow the same rule (--ktb-status-open is the darker #2e6b4f used for
+   text on cream, kept for that one use).
+   ========================================================================== */
+
+:root{
+  /* colour */
+  --ds-coral:#f0643c;          /* CTA · switch ON · selected · heart · price */
+  --ds-coral-2:#ff7a5c;        /* gradient partner of the CTA only */
+  --ds-coral-deep:#d93b28;     /* coral text on cream (AA) */
+  --ds-coral-soft:#ffe9e1;     /* selected chip fill, badge fill */
+  --ds-peach:#fff7f2;          /* page background */
+  --ds-surface:#ffffff;        /* card, sheet, tile */
+  --ds-ink:#2b2320;            /* body and titles (warm charcoal) */
+  --ds-ink-2:#7a6e68;          /* meta: distance, hours, addresses */
+  --ds-line:#f3e2d9;           /* card edge, rule, chip edge */
+  --ds-green:#1e9e6a;          /* open now / checked today, nothing else */
+  --ds-green-ink:#166b45;      /* the same state as text on cream */
+  --ds-amber:#e8930c;          /* shuts soon / shut on the chosen day */
+  --ds-amber-ink:#b8551f;
+  --ds-gray:#8a817c;           /* not confirmed */
+  --ds-heart:#f0643c;
+  --ds-shadow:0 2px 10px rgba(43,35,32,.06);
+  --ds-shadow-lift:0 8px 18px rgba(180,90,60,.16);
+
+  /* type (390px) */
+  --ds-font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","PingFang TC","Hiragino Sans","Noto Sans KR","Microsoft YaHei",sans-serif;
+  --ds-hero-size:34px;
+  --ds-h1-size:24px;
+  --ds-h2-size:18px;
+  --ds-card-name:15px;
+  --ds-body:14px;
+  --ds-meta:12px;
+
+  /* space · radius */
+  --ds-pad:16px;
+  --ds-gap:12px;
+  --ds-radius-card:16px;
+  --ds-radius-pill:999px;
+  --ds-touch:44px;
+}
+
+/* ---------- 1 · page shell ----------------------------------------------- */
+body.ds-page{
+  margin:0;
+  background:
+    radial-gradient(300px 220px at 105% -6%,#ffd9c9 0%,rgba(255,217,201,0) 72%),
+    radial-gradient(260px 200px at -12% 6%,#ffe9de 0%,rgba(255,233,230,0) 70%),
+    var(--ds-peach);
+  color:var(--ds-ink);
+  font-family:var(--ds-font);
+  font-size:var(--ds-body);
+  line-height:1.55;
+  -webkit-text-size-adjust:100%;
+  overflow-wrap:anywhere;
+}
+body.ds-page a{color:var(--ds-green-ink)}
+body.ds-page img{max-width:100%}
+.ds-wrap{max-width:720px;margin:0 auto;padding:0 var(--ds-pad)}
+.ds-vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* the brand row every page in the system carries */
+.ds-top{padding:10px 0 2px}
+.ds-top-in{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ds-brand{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--ds-ink)}
+.ds-brand img{width:28px;height:28px;border-radius:8px}
+.ds-brand b{font-size:14px;font-weight:800;letter-spacing:-.02em}
+.ds-lang{display:flex;gap:3px;margin-left:auto;border:1px solid var(--ds-line);border-radius:var(--ds-radius-pill);
+  background:#fff;padding:2px}
+.ds-lang a{display:inline-flex;align-items:center;min-height:26px;padding:0 7px;border-radius:var(--ds-radius-pill);
+  font-size:10.5px;font-weight:700;color:var(--ds-ink-2);text-decoration:none;line-height:1}
+.ds-lang a[aria-current="page"]{background:var(--ds-coral);color:#fff}
+/* the page's default link colour is the green ink; the chrome and the card
+   titles keep their own colour (body.ds-page a is one specificity step above
+   a plain .class a rule, so these repeat the body) */
+body.ds-page .ds-brand,body.ds-page .ds-brand:visited{color:var(--ds-ink)}
+body.ds-page .ds-lang a,body.ds-page .ds-lang a:visited{color:var(--ds-ink-2)}
+body.ds-page .ds-lang a[aria-current="page"]{color:#fff}
+body.ds-page .ds-foot a,body.ds-page .ds-foot a:visited{color:var(--ds-ink-2)}
+.ds-crumb{margin:0;font-size:11.5px;font-weight:700;color:var(--ds-ink-2)}
+.ds-crumb a{color:var(--ds-ink-2);text-decoration:none}
+
+/* ---------- 2 · the number hero ----------------------------------------- */
+.ds-hero{margin:10px 0 0}
+.ds-hero-k{display:block;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--ds-coral)}
+.ds-hero-h{margin:5px 0 0;font-size:var(--ds-h1-size);font-weight:800;line-height:1.14;letter-spacing:-.028em;
+  color:var(--ds-ink)}
+/* the count is the headline: 34px on its own line, the words under it */
+.ds-hero-n{display:block;margin:2px 0 0;font-size:var(--ds-hero-size);font-weight:800;line-height:1.05;
+  letter-spacing:-.03em;color:var(--ds-ink)}
+.ds-hero-n em{font-style:normal;color:var(--ds-coral)}
+.ds-hero-sub{margin:6px 0 0;font-size:12.2px;font-weight:600;line-height:1.45;color:var(--ds-ink-2)}
+.ds-hero-sub b{color:var(--ds-green-ink);font-weight:800}
+.ds-pill{display:inline-flex;align-items:center;gap:4px;margin:7px 0 0;padding:3px 9px;
+  border-radius:var(--ds-radius-pill);background:#fff;border:1px solid var(--ds-line);
+  font-size:11px;font-weight:800;color:var(--ds-ink-2)}
+.ds-pill b{color:var(--ds-green-ink)}
+/* three stats side by side (the /near/ hero) */
+.ds-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin:8px 0 0}
+.ds-stat{background:var(--ds-surface);border-radius:var(--ds-radius-card);padding:8px 10px;
+  box-shadow:var(--ds-shadow),inset 0 0 0 1px rgba(255,138,107,.14)}
+.ds-stat b{display:block;font-size:22px;font-weight:800;line-height:1.1;letter-spacing:-.02em;color:var(--ds-ink)}
+.ds-stat--open b{color:var(--ds-green-ink)}
+.ds-stat--solo b{color:var(--ds-coral)}
+.ds-stat span{display:block;margin-top:2px;font-size:11px;font-weight:700;line-height:1.25;color:var(--ds-ink-2)}
+
+/* ---------- 3 · the 혼밥 OK switch -------------------------------------- */
+.ds-solo{display:flex;align-items:center;gap:10px;margin:10px 0 0;padding:8px 12px;
+  background:var(--ds-surface);border-radius:18px;
+  box-shadow:var(--ds-shadow),inset 0 0 0 1px rgba(255,138,107,.20)}
+.ds-solo-emo{font-size:20px;line-height:1;flex:0 0 auto}
+.ds-solo-t{min-width:0;flex:1 1 auto}
+.ds-solo-t b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.01em;color:var(--ds-ink)}
+.ds-solo-t span{display:block;margin-top:1px;font-size:12px;font-weight:600;color:var(--ds-ink-2)}
+.ds-sw{flex:0 0 auto;position:relative;width:52px;height:31px;padding:0;border:0;border-radius:var(--ds-radius-pill);
+  background:#f0ded7;cursor:pointer;transition:background .16s ease;-webkit-tap-highlight-color:transparent}
+.ds-sw::after{content:"";position:absolute;top:3px;left:3px;width:25px;height:25px;border-radius:50%;
+  background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.18);transition:transform .16s ease}
+.ds-sw[aria-checked="true"]{background:linear-gradient(135deg,var(--ds-coral-2),var(--ds-coral))}
+.ds-sw[aria-checked="true"]::after{transform:translateX(21px)}
+.ds-sw:focus-visible{outline:2px solid var(--ds-coral);outline-offset:3px}
+
+/* ---------- 4 · chips (situation · day · category) ----------------------- */
+.ds-rail{display:flex;align-items:center;gap:6px;margin:9px 0 0;padding:0 0 3px;
+  overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.ds-rail::-webkit-scrollbar{display:none}
+.ds-chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 11px;
+  border:1px solid var(--ds-line);border-radius:var(--ds-radius-pill);background:#fff;
+  color:#6b4d43;font-family:inherit;font-size:12.5px;font-weight:800;line-height:1;text-decoration:none;
+  white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ds-chip[aria-pressed="true"]{background:var(--ds-coral-soft);border-color:var(--ds-coral);color:var(--ds-coral-deep)}
+.ds-chip:active{background:#fff1e9}
+.ds-chip:focus-visible{outline:2px solid var(--ds-coral);outline-offset:2px}
+.ds-rail-lbl{flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ds-ink-2);padding-right:2px}
+
+/* ---------- 5 · the KML one-line banner --------------------------------- */
+.ds-kml{display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:9px 12px;min-height:44px;
+  border:1px solid #ffd9c9;border-radius:14px;background:#fff8f4;
+  font-size:12.5px;font-weight:800;line-height:1.3;color:var(--ds-ink);text-decoration:none}
+.ds-kml span{flex:1 1 auto;min-width:0}
+.ds-kml b{color:var(--ds-coral-deep)}
+.ds-kml i{font-style:normal;color:var(--ds-coral);font-size:14px}
+
+/* ---------- 6 · the Checked Card ---------------------------------------- */
+.ds-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ds-gap);margin:12px 0 0;
+  list-style:none;padding:0}
+@media(min-width:640px){.ds-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.ds-card{position:relative;display:flex;flex-direction:column;min-width:0;background:none;border:0;
+  border-radius:0;box-shadow:none;padding:0}
+.ds-card-media{position:relative;display:block;aspect-ratio:4/5;border-radius:var(--ds-radius-card);
+  overflow:hidden;background:linear-gradient(150deg,#ffe3d3,#ffc9ae);box-shadow:var(--ds-shadow-lift)}
+.ds-card-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.ds-card-media::after{content:"";position:absolute;inset:auto 0 0 0;height:46%;z-index:0;
+  background:linear-gradient(to top,rgba(30,10,6,.34),rgba(30,10,6,0) 100%);pointer-events:none}
+/* a place with no photo keeps the same box: apricot face, the name in it, and a
+   line that says it is not a photo of that shop (§1.5①) */
+.ds-card-face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:14px 12px;
+  text-align:center;font-size:13px;font-weight:800;line-height:1.3;color:#8a4a2c;z-index:0}
+.ds-card-photo-note{position:absolute;left:8px;right:34px;bottom:8px;z-index:2;font-size:10px;font-weight:700;
+  line-height:1.2;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.55);white-space:nowrap;overflow:hidden;
+  text-overflow:ellipsis}
+
+/* the four badges — the photo's top-left corner, and nothing else */
+.ds-st{position:absolute;top:9px;left:9px;z-index:2;display:inline-flex;align-items:center;gap:4px;
+  height:22px;padding:0 8px;border-radius:var(--ds-radius-pill);background:rgba(30,158,106,.95);color:#fff;
+  font-size:10.5px;font-weight:800;letter-spacing:.02em;white-space:nowrap;
+  box-shadow:0 2px 8px rgba(10,60,35,.28)}
+.ds-st--opens{background:rgba(255,255,255,.95);color:var(--ds-amber-ink);
+  box-shadow:0 2px 8px rgba(90,50,10,.22)}
+.ds-st--closed{background:rgba(255,255,255,.95);color:#8a6a5e;box-shadow:0 2px 8px rgba(60,30,20,.18)}
+.ds-st--solo{background:var(--ds-coral-soft);color:var(--ds-coral-deep);
+  box-shadow:0 2px 8px rgba(120,50,30,.18)}
+.ds-st--unknown{background:rgba(138,129,124,.95);color:#fff}
+
+/* the save heart: 34px disc, 44px touch */
+.ds-heart{position:absolute;top:8px;right:8px;z-index:3;display:flex;align-items:center;justify-content:center;
+  width:34px;height:34px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.93);
+  color:#c9482f;text-decoration:none;cursor:pointer;
+  box-shadow:0 3px 10px rgba(60,20,10,.20);-webkit-tap-highlight-color:transparent}
+.ds-heart svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;
+  stroke-linecap:round;stroke-linejoin:round}
+body.ds-page .ds-heart,body.ds-page .ds-heart:visited{color:#c9482f}
+body.ds-page .ds-heart[aria-pressed="true"]{color:#fff}
+.ds-heart[aria-pressed="true"]{background:var(--ds-heart);color:#fff;
+  box-shadow:0 0 0 2px #fff,0 4px 12px rgba(240,100,60,.45)}
+.ds-heart[aria-pressed="true"] svg{fill:currentColor}
+.ds-heart::before{content:"";position:absolute;inset:-5px}   /* 44px touch target */
+
+.ds-card-body{display:flex;flex-direction:column;gap:2px;padding:8px 1px 10px}
+.ds-card-name{margin:0;font-size:17px;font-weight:800;line-height:1.26;letter-spacing:-.02em;color:var(--ds-ink);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* the name is a link to the place but never takes a link colour: green is the
+   open state, coral is an action, and a card title is neither */
+body.ds-page .ds-card-name a,body.ds-page .ds-card-name a:visited{color:inherit;text-decoration:none}
+body.ds-page .ds-card-kr,body.ds-page .ds-card-name .ds-card-kr{color:var(--ds-ink-2)}
+.ds-card-name .ds-card-kr{display:block;margin-top:1px;font-size:11.5px;font-weight:600;color:var(--ds-ink-2);
+  letter-spacing:0}
+.ds-card-hours{margin:1px 0 0;font-size:12.5px;font-weight:700;line-height:1.35;color:var(--ds-ink);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ds-card-meta{margin:1px 0 0;font-size:12px;font-weight:600;line-height:1.35;color:var(--ds-ink-2);
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ds-card-price{margin:2px 0 0;font-size:12.5px;font-weight:800;line-height:1.3;color:var(--ds-coral-deep);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ds-tags{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0}
+.ds-tag{display:inline-flex;align-items:center;gap:3px;height:21px;padding:0 7px;border-radius:8px;
+  background:#fff1ea;color:#b04a2c;font-size:11px;font-weight:800;line-height:1;white-space:nowrap}
+.ds-tag--solo{background:#ffeaf3;color:#c22d6a}
+.ds-tag--night{background:#eceafc;color:#5540b8}
+.ds-tag--rain{background:#e8f2fb;color:#2b6a9c}
+.ds-tag--shut{background:#fdeccd;color:var(--ds-amber-ink)}
+.ds-card-check{margin:4px 0 0;font-size:11.5px;font-weight:700;line-height:1.3;color:var(--ds-ink-2)}
+.ds-card-check b{color:var(--ds-green-ink)}
+.ds-card-map{display:inline-flex;align-items:center;gap:4px;margin:6px 0 0;min-height:34px;padding:0 10px;
+  border:1px solid var(--ds-line);border-radius:var(--ds-radius-pill);background:#fff;
+  font-size:11.5px;font-weight:800;color:var(--ds-coral-deep);text-decoration:none;align-self:flex-start}
+body.ds-page .ds-card-map,body.ds-page .ds-card-map:visited{color:var(--ds-coral-deep)}
+.ds-card-map:active{background:#fff1e9}
+/* a place the operator shuts on the chosen day: readable, dimmed, still saveable */
+.ds-card--shut .ds-card-media{filter:saturate(.55) brightness(.97)}
+.ds-card--shut .ds-card-name{color:#6b5d56}
+
+/* ---------- 7 · feed head + filters fold -------------------------------- */
+.ds-feed-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:16px 0 0}
+.ds-feed-h h2{margin:0;font-size:var(--ds-h2-size);font-weight:800;letter-spacing:-.02em;color:var(--ds-ink)}
+.ds-feed-h p{margin:2px 0 0;font-size:12px;font-weight:600;color:var(--ds-ink-2)}
+.ds-filters{margin:10px 0 0;border:1px solid var(--ds-line);border-radius:14px;background:#fffdfc;overflow:hidden}
+.ds-filters > summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;cursor:pointer;
+  list-style:none;font-size:13px;font-weight:800;color:var(--ds-ink)}
+.ds-filters > summary::-webkit-details-marker{display:none}
+.ds-filters > summary::after{content:"\25be";margin-left:auto;color:var(--ds-ink-2);font-size:12px}
+.ds-filters[open] > summary::after{content:"\25b4"}
+.ds-filters[open] > summary{border-bottom:1px solid var(--ds-line)}
+.ds-filters-in{padding:10px 12px 12px}
+.ds-filters-in label{display:block;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--ds-ink-2);margin:0 0 3px}
+.ds-filters-in select,.ds-filters-in input[type="search"],.ds-filters-in input[type="date"]{
+  width:100%;min-height:42px;padding:0 10px;border:1px solid var(--ds-line);border-radius:10px;
+  background:#fff;font-family:inherit;font-size:14px;color:var(--ds-ink)}
+.ds-filters-in .ds-two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 8px}
+
+/* ---------- 8 · long copy under the feed -------------------------------- */
+.ds-prose{margin:18px 0 0;font-size:13.5px;line-height:1.62;color:#473a30}
+.ds-prose h2{font-size:var(--ds-h2-size);font-weight:800;letter-spacing:-.02em;margin:20px 0 6px;color:var(--ds-ink)}
+.ds-prose h3{font-size:14.5px;font-weight:800;margin:14px 0 4px;color:var(--ds-ink)}
+.ds-prose p{margin:0 0 8px}
+.ds-prose dl{margin:0}
+.ds-prose dt{font-weight:800;font-size:13.5px;margin:10px 0 2px;color:var(--ds-ink)}
+.ds-prose dd{margin:0;font-size:13px;color:#473a30}
+.ds-prose ul{margin:0 0 8px;padding-left:18px}
+.ds-prose li{margin:0 0 4px}
+.ds-prose section{margin:0 0 14px}
+.ds-prose .br p,.ds-prose .near-body p{margin:0 0 8px}
+.ds-note{margin:8px 0;padding:10px 12px;border:1px solid var(--ds-line);border-radius:12px;
+  background:#fffdfc;font-size:12.8px;line-height:1.55;color:#473a30}
+.ds-note-card{margin:14px 0;padding:12px;border:1px solid var(--ds-line);border-radius:14px;background:#fffdfc}
+.ds-note-card h2{margin:0 0 4px;font-size:14.5px}
+.ds-note-card p{margin:0 0 4px;font-size:12.8px}
+.ds-note-card a{font-weight:800}
+.ds-card-why{margin:3px 0 0;font-size:11.5px;font-weight:700;line-height:1.3;color:var(--ds-green-ink)}
+.ds-card--shut .ds-card-why{color:var(--ds-amber-ink)}
+.ds-prose .sib p{margin:4px 0}
+.ds-cta{display:flex;align-items:center;justify-content:center;min-height:52px;margin:16px 0 0;padding:0 16px;
+  border-radius:var(--ds-radius-pill);background:linear-gradient(135deg,var(--ds-coral-2),var(--ds-coral));
+  color:#fff;font-size:15px;font-weight:800;text-decoration:none;letter-spacing:-.01em;
+  box-shadow:0 10px 22px rgba(240,100,60,.30)}
+.ds-cta--ghost{background:#fff;color:var(--ds-coral-deep);border:1px solid #ffd9c9;box-shadow:none}
+.ds-foot{margin:22px 0 0;padding:14px 0 40px;border-top:1px solid var(--ds-line);
+  font-size:11.5px;line-height:1.5;color:var(--ds-ink-2)}
+.ds-foot a{color:var(--ds-ink-2)}
+
+/* ---------- 9 · dark mode ----------------------------------------------- */
+@media (prefers-color-scheme:dark){
+  body.ds-page{background:#171310;color:#f1e6de}
+  .ds-brand,.ds-hero-h,.ds-hero-n,.ds-card-name,.ds-feed-h h2,.ds-stat b,.ds-solo-t b{color:#f6ece5}
+  .ds-hero-sub,.ds-card-meta,.ds-card-check,.ds-feed-h p,.ds-stat span,.ds-solo-t span,.ds-crumb,
+  .ds-card-hours{color:#bda79c}
+  .ds-lang,.ds-chip,.ds-filters,.ds-kml,.ds-solo,.ds-stat,.ds-card-map,.ds-pill{background:#221c18;
+    border-color:#3c2f27;color:#f1e6de}
+  .ds-filters-in select,.ds-filters-in input{background:#1b1714;border-color:#3c2f27;color:#f1e6de}
+  .ds-tag{background:#3a2a22;color:#f0b69e}
+  .ds-tag--solo{background:#3d2130;color:#f7a8c6}
+  .ds-tag--night{background:#2b2748;color:#b9aef7}
+  .ds-tag--rain{background:#1f2f3d;color:#9dc6e6}
+  .ds-prose,.ds-prose dd{color:#d8cdc0}
+  .ds-prose h2,.ds-prose h3,.ds-prose dt{color:#f3ece3}
+  .ds-cta--ghost{background:#242019;border-color:#4a372d;color:#ffb59c}
+  .ds-foot{color:#b3a696;border-color:#3a2e26}
+  .ds-card-media{box-shadow:none}
+}
+
+@media (max-width:359px){
+  :root{--ds-pad:14px;--ds-hero-size:30px;--ds-h1-size:21px}
+  .ds-card-name{font-size:15.5px}
+  .ds-tag{font-size:10.5px}
+}
+
+/* ---------- 10 · /hub/nearby/ adapter -----------------------------------
+   The nearby page keeps its own header, its own filter card and its own list
+   element (nearby.js renders into #list); this block gives those three the
+   system's paint so the page reads as the home's sibling. */
+body.ds-nearby header.nb-hd{background:none;border:0;padding:8px 0 0}
+body.ds-nearby header.nb-hd .h{max-width:720px;padding:0 var(--ds-pad);margin:0 auto}
+body.ds-nearby header.nb-hd .h-top{margin:0 0 6px;gap:8px}
+body.ds-nearby header.nb-hd .ktb-seori img{width:28px;height:28px}
+body.ds-nearby header.nb-hd .crumb{font-size:11.5px;font-weight:700;color:var(--ds-ink-2);background:none}
+body.ds-nearby header.nb-hd .kicker{font-size:11px;font-weight:800;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--ds-coral);margin:2px 0 0}
+body.ds-nearby header.nb-hd h1{font-size:var(--ds-h1-size);font-weight:800;line-height:1.14;
+  letter-spacing:-.028em;color:var(--ds-ink);margin:5px 0 0}
+body.ds-nearby header.nb-hd .sub{font-size:12.3px;font-weight:600;line-height:1.5;color:var(--ds-ink-2);
+  margin:6px 0 0;max-width:none}
+body.ds-nearby header.nb-hd .sub b{background:none;box-shadow:none;padding:0;color:var(--ds-green-ink)}
+body.ds-nearby .wrap{max-width:720px;padding:0 var(--ds-pad) 44px}
+body.ds-nearby .ktb-pass-mounts{margin:0!important}
+/* the day chips + the category chips keep their own markup inside the rails */
+body.ds-nearby .ds-rail > .chips{display:flex;gap:6px;padding:0;overflow:visible}
+body.ds-nearby .ds-rail .chip{flex:0 0 auto;min-height:32px;padding:0 11px;border-radius:var(--ds-radius-pill);
+  border:1px solid var(--ds-line);background:#fff;color:#6b4d43;font-family:inherit;font-size:12.5px;
+  font-weight:800;line-height:1;white-space:nowrap}
+body.ds-nearby .ds-rail .chip[aria-pressed="true"],body.ds-nearby .ds-rail .chip.on{
+  background:var(--ds-coral-soft);border-color:var(--ds-coral);color:var(--ds-coral-deep)}
+body.ds-nearby .ds-rail .chip .n{font-size:11px;opacity:.75}
+body.ds-nearby #dayInput{min-height:40px;margin:6px 0 0;padding:0 10px;border:1px solid var(--ds-line);
+  border-radius:10px;background:#fff;font-family:inherit;font-size:14px;color:var(--ds-ink);max-width:100%}
+body.ds-nearby .day-sum{margin:6px 0 0;font-size:12px;font-weight:700;line-height:1.4;color:var(--ds-ink-2)}
+/* the filter card becomes one folded line under the rails */
+body.ds-nearby .ds-filters.card{background:#fffdfc;border:1px solid var(--ds-line);border-radius:14px;
+  box-shadow:none;padding:0;margin:10px 0 0}
+body.ds-nearby .ds-filters > summary{font-size:13px;font-weight:800;color:var(--ds-ink)}
+body.ds-nearby .ds-filters-in{padding:4px 12px 12px}
+body.ds-nearby .ds-filters-in .btn-row{margin:6px 0 0}
+body.ds-nearby .status{margin:12px 0 2px;font-size:12.5px;font-weight:700;color:var(--ds-ink-2)}
+body.ds-nearby .status b{color:var(--ds-ink);font-size:13.5px}
+body.ds-nearby .more{margin:12px 0 0}
+body.ds-nearby .more .btn{width:100%;min-height:46px;border-radius:var(--ds-radius-pill);border:1px solid var(--ds-line);
+  background:#fff;font-weight:800;color:var(--ds-ink)}
+body.ds-nearby #picks,body.ds-nearby .card{border-radius:16px}
+@media (prefers-color-scheme:dark){
+  body.ds-nearby .ds-filters.card,body.ds-nearby .ds-rail .chip{background:#221c18;border-color:#3c2f27;color:#f1e6de}
+  body.ds-nearby header.nb-hd h1{color:#f6ece5}
+  body.ds-nearby header.nb-hd .sub{color:#bda79c}
+}
+
+/* ---------- 11 · nearby: the first screen is the feed -------------------
+   390x844 leaves about 690px above the tab bar. The hub's own header (logo,
+   crumb, language pill, kicker, h1, long sub) plus the hero would eat 800px,
+   so the duplicate kicker folds away, the sub keeps two lines, and the hero
+   number steps down one size to stay on one line. Nothing leaves the DOM. */
+body.ds-nearby .ds-hero-n{font-size:26px;letter-spacing:-.02em}
+body.ds-nearby .ds-hero{margin:12px 0 0}
+body.ds-nearby .ds-hero-k{font-size:10.5px}
+body.ds-nearby .ds-rail{margin:7px 0 0}
+body.ds-nearby .ds-solo{margin:8px 0 0}
+body.ds-nearby .ds-kml{margin:8px 0 0}
+body.ds-nearby .ds-hero .nb-q{margin:8px 0 0}
+body.ds-nearby .ds-hero .nb-q .fl{position:absolute;width:1px;height:1px;margin:-1px;padding:0;
+  overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+body.ds-nearby .ds-hero .nb-q input{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--ds-line);
+  border-radius:var(--ds-radius-pill);background:#fff;font-family:inherit;font-size:14px;color:var(--ds-ink)}
+@media (max-width:430px){
+  body.ds-nearby header.nb-hd .kicker{display:none}
+  body.ds-nearby header.nb-hd .sub{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+    overflow:hidden;font-size:12px;line-height:1.45;margin-top:4px}
+  body.ds-nearby header.nb-hd .crumb{font-size:11px;padding:0;background:none;border:0;color:var(--ds-ink-2)}
+  body.ds-nearby .ds-feed-h{margin:14px 0 0}
+  body.ds-nearby .ds-feed-h h2{font-size:16.5px}
+}
+body.ds-nearby .langbar{border:1px solid var(--ds-line);border-radius:var(--ds-radius-pill);background:#fff;padding:2px}
+body.ds-nearby .langbar a{font-size:10.5px;padding:0 7px;min-height:26px;color:var(--ds-ink-2);border-radius:var(--ds-radius-pill)}
+body.ds-nearby .langbar a[aria-current="page"]{background:var(--ds-coral);color:#fff}

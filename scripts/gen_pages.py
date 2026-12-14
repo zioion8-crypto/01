@@ -38,6 +38,11 @@ from collections import defaultdict
 
 MIN_SPOTS = 3
 
+# The free map file every page offers (2026-12-15: TRIAL below referenced a name
+# that did not exist, so the generator could not run at all — the pages on disk
+# had been patched after the fact by 2115_p1_free_open/patch_near.py).
+KML_URL = "https://koreatravelbible.com/free/Korea_Local_Guide_Spots_109.kml"
+
 # 2092 A안 (2026-12-12): /near/ 250장은 noindex 없이 발견·색인 유도가 먼저다.
 # 2026-12-26 재판정 후 지피 지시로만 채운다 — 빈 목록 = 전부 유지, 동작 연결 없음.
 NEAR_NOINDEX_KINDS: list[str] = []
@@ -1023,7 +1028,6 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
     data_sources = (hopen.get("meta") or {}).get("sources") or {}
 
     def item(s, st, e, is_closed=False):
-        nm = s.get(NAMEKEY[lang]) or s["en"]
         srckey = e.get("src")
         src = data_sources.get(srckey) or {}
         why = c["why"][st.get("why", "published")]
@@ -1031,16 +1035,18 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
         src_name = short_src(src.get("name") or srckey or "")
         link = ('<a href="%s" rel="nofollow noopener">%s</a>' % (E(src_url), E(src_name))
                 if src_url else E(src_name))
-        return ('<li%s><h2>%s</h2><p class="ad">%s</p>'
-                '<p class="why">%s</p>'
-                '<p class="mt"><a href="%s" rel="nofollow noopener">%s</a> · %s · %s %s</p></li>'
-                % (' class="off"' if is_closed else "", E(nm),
-                   E(s.get(ADDRKEY[lang]) or s["addr"]), E(why),
-                   E(s[MAPKEY[lang]]), E(STR[lang]["map"]), link,
-                   E(STR[lang]["checked"]), E(src.get("checked") or d)))
+        why_html = ('<p class="ds-card-why">%s &#183; %s</p>' % (E(why), link))
+        card, solo = ds_card(lang, s, STR[lang], d, shut=is_closed, why_html=why_html)
+        return card, solo
 
-    opens_html = "".join(item(s, st, e) for _r, s, st, e in p["opens"])
-    closed_html = "".join(item(s, st, e, True) for _r, s, st, e in p["closeds"])
+    opens_cards, closed_cards, n_solo = [], [], 0
+    for _r, s, st, e in p["opens"]:
+        card, solo = item(s, st, e)
+        opens_cards.append(card)
+        n_solo += solo
+    for _r, s, st, e in p["closeds"]:
+        card, _solo = item(s, st, e, True)
+        closed_cards.append(card)
 
     # facts that belong to this holiday only
     notes = []
@@ -1139,42 +1145,37 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
                      "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
             ]}, ensure_ascii=False))
 
-    css = CSS_BASE + ('.rule{background:#fff;border:1px solid #e5ded3;border-radius:10px;padding:10px 12px;'
-                      'font-size:.92rem;margin:10px 0}.sec{font-size:1.1rem;margin:22px 0 6px}'
-                      '.faq .q{margin:10px 0 0;font-weight:700}.faq .a{margin:2px 0 0;color:#5c5348;'
-                      'font-size:.95rem}.why{margin:4px 0 0;font-size:.88rem;color:#3f6b55;font-weight:600}'
-                      'li.off .why{color:#a9512c}.srcs{font-size:.85rem;color:#5c5348;margin:6px 0 0}'
-                      '.srcs li{border:0;padding:3px 0}')
-    return """<!doctype html><html lang="%s"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#faf7f2">
-<title>%s</title>
-<meta name="description" content="%s">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="%s">%s
-%s%s
-<style>%s</style>
-</head><body><p class="crumb"><a href="%s">%s</a> › <a href="%s">%s</a></p>
-<h1>%s</h1><p class="lead">%s</p>
-%s
-<a class="cta" href="%s">%s</a>
-<h2 class="sec">%s</h2><ul>%s</ul>
-%s
-<h2 class="sec">%s</h2><div class="faq">%s</div>
-%s
-<h2 class="sec">%s</h2><ul class="srcs">%s</ul>
-<a class="cta" href="%s">%s</a>
-<a class="trial" href="%s">%s</a>
-<p class="pack"><a href="%s">%s</a></p></body></html>""" % (
-        HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, css,
-        E(HOME[lang]), E(BRAND[lang]), E(HUB[lang]), E(STR_EXTRA[lang]["near"]),
-        E(c["h1"].format(**fill)), E(lead), notes_html,
-        E(HUB[lang]), E(STR[lang]["cta"]),
-        E(c["open_h"].format(**fill)), opens_html,
-        ('<h2 class="sec">%s</h2><ul>%s</ul>' % (E(c["closed_h"].format(**fill)), closed_html)) if k else "",
-        E(c["faqh"]), faq_html, sib,
-        E(c["sources_h"]), srcs_html,
-        E(HUB[lang]), E(STR[lang]["cta2"]), E(TRIAL[lang]), E(STR[lang]["trial"]), E(PACK[lang]), E(STR[lang]["pack"]))
+    notes_html = near_body_html(path, lang) + "".join('<p class="ds-note">%s</p>' % E(x) for x in notes)
+    srcs_html = "".join('<li><a href="%s" rel="nofollow noopener">%s</a> \u2014 %s</li>'
+                        % (E(x.get("url") or ""), E(x.get("name") or u),
+                           E(x.get("checked") or d))
+                        for u, x in used)
+    prose_html = ('<div class="ds-prose">%s<h2>%s</h2><dl>%s</dl>%s'
+                  '<h2>%s</h2><ul>%s</ul></div>'
+                  % (notes_html, E(c["faqh"]),
+                     "".join("<dt>%s</dt><dd>%s</dd>" % (E(q), E(a)) for q, a in faqs),
+                     sib, E(c["sources_h"]), srcs_html))
+    feed_html = ('<section class="ktb-ds-feed" aria-labelledby="ds-feed-h">'
+                 '<div class="ds-feed-h"><div><h2 id="ds-feed-h">%s</h2>'
+                 '<p>%s</p></div></div>'
+                 '<div class="ds-grid" data-ds-grid>%s</div></section>'
+                 % (E(c["open_h"].format(**fill)), E(DS_T[lang]["feed_p"].format(d=d)),
+                    "".join(opens_cards)))
+    if closed_cards:
+        feed_html += ('<section class="ktb-ds-feed" aria-labelledby="ds-shut-h">'
+                      '<div class="ds-feed-h"><div><h2 id="ds-shut-h">%s</h2></div></div>'
+                      '<div class="ds-grid">%s</div></section>'
+                      % (E(c["closed_h"].format(**fill)), "".join(closed_cards)))
+    hero = ('<header class="ds-hero">'
+            '<span class="ds-hero-k">%s &#183; %s</span>'
+            '<h1 class="ds-hero-h">%s</h1>%s'
+            '<p class="ds-hero-sub">%s</p>'
+            '<a class="ds-kml" href="%s" download="Korea_Local_Guide_Spots_109.kml">'
+            '<i aria-hidden="true">\U0001F5FA\uFE0F</i><span>%s</span></a></header>'
+            % (E(CITY[lang][city]), E(hol), E(c["h1"].format(**fill)),
+               ds_stats(lang, n, n_solo), E(lead), E(KML_URL), E(DS_T[lang]["kml"])))
+    return ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero,
+                    feed_html, prose_html, idx_lbl=STR_EXTRA[lang]["near"])
 
 
 def hol_name(lang, q):
@@ -1381,20 +1382,12 @@ def closure_page(lang, path, p, alts, data, all_closure):
     if p["kin"] is not None:
         notes.append(c["kind"].format(name=kin_name, km=dist_label(lang, p["kin_km"]), day=day))
 
-    items = []
+    items, n_solo = [], 0
     for km, s in alts:
-        nm = s.get(NAMEKEY[lang]) or s["en"]
-        note = ""
-        for nt in (s.get("notices") or []):
-            msg = nt.get(lang) or nt.get("en") or ""
-            if msg:
-                note = '<p class="n">%s: %s</p>' % (E(t["notice"]), E(msg))
-        items.append(
-            '<li><h2>%s</h2><p class="ad">%s</p>%s'
-            '<p class="mt"><a href="%s" rel="nofollow noopener">%s</a> · %s · %s %s</p></li>'
-            % (E(nm), E(s.get(ADDRKEY[lang]) or s["addr"]), note,
-               E(s[MAPKEY[lang]]), E(t["map"]), E(dist_label(lang, km)),
-               E(t["checked"]), E(s.get("verified") or d)))
+        dist = '<span class="ds-tag">%s</span>' % E(dist_label(lang, km))
+        card, solo = ds_card(lang, s, t, d, extra_tag=dist)
+        items.append(card)
+        n_solo += solo
 
     names3 = ("、" if lang in ("ja", "tw", "cn") else ", ").join(
         (s.get(NAMEKEY[lang]) or s["en"]) for _km, s in alts[:3])
@@ -1448,42 +1441,300 @@ def closure_page(lang, path, p, alts, data, all_closure):
                      "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]},
             ]}, ensure_ascii=False))
 
-    css = CSS_BASE + ('.rule{background:#fff;border:1px solid #e5ded3;border-radius:10px;padding:10px 12px;'
-                      'font-size:.92rem;margin:10px 0}.sec{font-size:1.1rem;margin:22px 0 6px}'
-                      '.faq .q{margin:10px 0 0;font-weight:700}.faq .a{margin:2px 0 0;color:#5c5348;'
-                      'font-size:.95rem}.about{border-top:1px solid #e5ded3;margin:18px 0 0;padding-top:10px}'
-                      '.d{font-size:.85rem;color:#7a6f61;margin:0 0 4px}')
-    notes_html = near_body_html(path, lang) + "".join('<p class="rule">%s</p>' % E(s) for s in notes)
+    notes_html = near_body_html(path, lang) + "".join('<p class="ds-note">%s</p>' % E(x) for x in notes)
+    about_html = ('<section class="ds-note-card"><h2>%s</h2><p>%s</p>'
+                  '<p><a href="%s" rel="nofollow noopener">%s</a> &#183; %s %s</p></section>'
+                  % (E(c["about"]), E(place.get(ADDRKEY[lang]) or place["addr"]),
+                     E(place[MAPKEY[lang]]), E(t["map"]), E(t["checked"]),
+                     E(place.get("verified") or d)))
+    prose_html = ('<div class="ds-prose">%s%s<h2>%s</h2><dl>%s</dl>%s</div>'
+                  % (notes_html, about_html, E(c["faqh"]),
+                     "".join("<dt>%s</dt><dd>%s</dd>" % (E(q), E(a)) for q, a in faqs), sib))
+    feed_html = ('<section class="ktb-ds-feed" aria-labelledby="ds-feed-h">'
+                 '<div class="ds-feed-h"><div><h2 id="ds-feed-h">%s</h2>'
+                 '<p>%s</p></div></div>'
+                 '<div class="ds-grid" data-ds-grid>%s</div></section>'
+                 % (E(c["alts"].format(**fill)), E(DS_T[lang]["feed_p"].format(d=d)),
+                    "".join(items)))
+    hero = ('<header class="ds-hero">'
+            '<span class="ds-hero-k">%s &#183; %s</span>'
+            '<h1 class="ds-hero-h">%s</h1>%s'
+            '<p class="ds-hero-sub">%s</p>'
+            '<a class="ds-kml" href="%s" download="Korea_Local_Guide_Spots_109.kml">'
+            '<i aria-hidden="true">\U0001F5FA\uFE0F</i><span>%s</span></a></header>'
+            % (E(DAY[lang][p["wd"]]), E(DS_T[lang]["checked"].format(d=d)), E(head),
+               ds_stats(lang, n, n_solo), E(c["lead"].format(**fill)),
+               E(KML_URL), E(DS_T[lang]["kml"])))
+    return ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero,
+                    feed_html, prose_html, idx_lbl=x["near"])
 
-    return """<!doctype html><html lang="%s"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#faf7f2">
+
+# ---------------------------------------------------------------------------
+# Stage 1 of the design system (2026-12-15, 회장님 #112016 · 지뮤 3_design_system.md)
+#
+# The /near/ page is a Checked Card feed: a number hero, then the places as
+# 2-column photo cards with the checked badge, the hours line, the price, the
+# solo/night/rain tags, the heart and the map button, and every long paragraph
+# under the feed. The card reads with JavaScript off; assets/ktb-ds.js only
+# upgrades the badge to the live open state and makes the heart save.
+#
+# The data is the same the page always used — spots.json for the place, the rich
+# record (hub/data/rich/N.json) for hours/price, home-open.json for the opening
+# rules the live badge is computed from — so a card cannot disagree with
+# /hub/nearby/.
+# ---------------------------------------------------------------------------
+DS_VER = "20261215a"
+_HERE = os.path.dirname(os.path.abspath(__file__))
+RICH_DIR = os.path.join(_HERE, "..", "hub", "data", "rich")
+HOPEN_PATH = os.path.join(_HERE, "..", "hub", "data", "home-open.json")
+
+# what the new blocks say, per language
+DS_T = {
+    "en": dict(places="places in this list", open="open right now",
+               solo="solo OK · no minimum order", checked="checked {d}",
+               feed_h="{n} places, checked one by one",
+               feed_p="Tap a card for hours, price, the queue and both map links · checked {d}",
+               kml="All 109 places on one map file (.kml) — free",
+               soloTag="Solo OK", night="Night OK", rain="Rain proof",
+               photo="Photo spot", map="Map", notice="Notice",
+               saved="Saved", save="Save", shut="Shut on this day", img="Representative image"),
+    "ja": dict(places="か所（このリスト）", open="今オープン中", solo="お一人様OK・最低注文なし",
+               checked="{d} 確認", feed_h="{n}か所、すべて個別に確認済み",
+               feed_p="カードを押すと営業時間・料金・待ち時間・地図2種が開きます・{d}確認",
+               kml="109か所を1つの地図ファイル（.kml）に — 無料",
+               soloTag="お一人様OK", night="夜も安心", rain="雨でもOK",
+               photo="フォトスポット", map="地図", notice="お知らせ",
+               saved="保存済み", save="保存", shut="この日は休み", img="参考イメージ"),
+    "tw": dict(places="處（本清單）", open="現在營業中", solo="一人也可・無低消",
+               checked="{d} 查證", feed_h="{n} 處，逐一查證",
+               feed_p="點卡片看營業時間、價格、候位與兩種地圖連結・{d} 查證",
+               kml="109 處一次匯入一張地圖檔（.kml）— 免費",
+               soloTag="一人也可", night="晚上安心", rain="雨天可",
+               photo="拍照點", map="地圖", notice="公告",
+               saved="已存", save="儲存", shut="這天休息", img="示意圖"),
+    "cn": dict(places="个（本清单）", open="现在营业中", solo="一人也能吃・无低消",
+               checked="{d} 核实", feed_h="{n} 个地点，逐一核实",
+               feed_p="点卡片看营业时间、价格、排队与两个地图链接・{d} 核实",
+               kml="109 个地点一次导入一张地图文件（.kml）— 免费",
+               soloTag="一人也能吃", night="晚上安心", rain="雨天可",
+               photo="拍照点", map="地图", notice="通知",
+               saved="已存", save="保存", shut="这天休息", img="示意图"),
+    "es": dict(places="lugares en esta lista", open="abiertos ahora",
+               solo="para uno · sin mínimo", checked="comprobado {d}",
+               feed_h="{n} lugares, comprobados uno a uno",
+               feed_p="Toca una ficha para ver horario, precio, cola y los dos mapas · comprobado {d}",
+               kml="Los 109 lugares en un solo archivo de mapa (.kml) — gratis",
+               soloTag="Para uno", night="De noche también", rain="A prueba de lluvia",
+               photo="Para fotos", map="Mapa", notice="Aviso",
+               saved="Guardado", save="Guardar", shut="Cerrado ese día", img="Imagen referencial"),
+}
+
+LANG_LABEL = {"en": "EN", "ja": "日本語", "tw": "繁體", "cn": "简体", "es": "Español"}
+
+HEART_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+             '<path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 '
+             '1.4 0 2.8.7 3.7 1.9 1.1-1.2 2.4-1.9 3.8-1.9 2.5 0 4.5 2 4.5 4.6 0 3.8-3.8 7-7.8 '
+             '10.3-.22.2-.5.3-.8.3z"/></svg>')
+
+
+def _load_ds_data():
+    """rich/N.json per place + home-open.json rows, read once per run."""
+    rich, hopen = {}, {}
+    try:
+        for fn in sorted(os.listdir(RICH_DIR)):
+            if not fn.endswith(".json") or fn == "index.json":
+                continue
+            try:
+                d = json.load(open(os.path.join(RICH_DIR, fn), encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            no = d.get("no") or int(fn[:-5])
+            rich[int(no)] = d.get("rich") or {}
+    except OSError:
+        rich = {}
+    try:
+        h = json.load(open(HOPEN_PATH, encoding="utf-8"))
+        for row in h.get("spots", []):
+            hopen[int(row["no"])] = row
+    except (OSError, ValueError):
+        hopen = {}
+    return rich, hopen
+
+
+RICH, HOPEN_ROWS = _load_ds_data()
+
+
+def _attr_json(o):
+    """JSON for a single-quoted HTML attribute: no apostrophes, & < > escaped."""
+    s = json.dumps(o, ensure_ascii=False, separators=(",", ":"))
+    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose, idx_lbl=None):
+    """The document every /near/ page is made of (stage 1, 2026-12-15).
+
+    head (title · description · canonical · hreflang · og · JSON-LD · the one
+    stylesheet) + the brand bar + the hero + the card feed + the long copy
+    under it + the two ways on. The caller supplies hero/feed/prose only, so
+    an area page, a closing-day page and a holiday page cannot drift apart.
+    """
+    t = STR[lang]
+    langbar = "".join('<a href="%s%s" hreflang="%s" lang="%s"%s>%s</a>'
+                      % (BASE[l], path, HREFLANG[l], HREFLANG[l],
+                         ' aria-current="page"' if l == lang else "", LANG_LABEL[l])
+                      for l in LANGS)
+    # the cn pages stay script-free (2026-12-08 rule): they show the checked badge
+    # and the hours text, and the heart opens the place in the list
+    script = ("" if lang == "cn" else
+              '<script src="/assets/ktb-ds.js?v=%s" defer></script>' % DS_VER)
+    logo = (CN_HOST if lang == "cn" else ORIGIN) + "/assets/seori-logo.png"
+    body = """
+<div class="ds-top"><div class="ds-top-in">
+  <a class="ds-brand" href="%(home)s"><img src="%(logo)s" alt="" width="28" height="28" loading="lazy" decoding="async"><b>%(brand)s</b></a>
+  <nav class="ds-lang" aria-label="Language">%(langbar)s</nav>
+</div>
+<p class="ds-crumb"><a href="%(home)s">%(brand)s</a> &#8250; <a href="%(idx)s">%(idx_lbl)s</a></p>
+</div>
+%(hero)s
+%(feed)s
+%(prose)s
+<a class="ds-cta" href="%(hub)s">%(cta)s</a>
+<a class="ds-cta ds-cta--ghost" href="%(hub)s">%(cta2)s</a>
+<p class="ds-foot"><a href="%(pack)s">%(packline)s</a></p>
+""" % dict(home=E(HOME[lang]), logo=E(logo), brand=E(BRAND[lang]), langbar=langbar,
+           idx=E(BASE[lang] + "/near/"), idx_lbl=E(idx_lbl or STR_EXTRA[lang]["near"]),
+           hero=hero, feed=feed, prose=prose, hub=E(HUB[lang]), cta=E(t["cta"]),
+           cta2=E(t["cta2"]), pack=E(PACK[lang]), packline=E(t["pack"]))
+    return ("""<!doctype html><html lang="%s"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff7f2">
 <title>%s</title>
 <meta name="description" content="%s">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="%s">%s
 %s%s
-<style>%s</style>
-</head><body><p class="crumb"><a href="%s">%s</a> › <a href="%s">%s</a></p>
-<h1>%s</h1><p class="lead">%s</p>
-%s
-<a class="cta" href="%s">%s</a>
-<h2 class="sec">%s</h2><ul>%s</ul>
-<div class="about"><h2>%s</h2><p class="ad">%s</p><p class="mt"><a href="%s" rel="nofollow noopener">%s</a> · %s %s</p></div>
-<h2 class="sec">%s</h2><div class="faq">%s</div>
-%s
-<a class="cta" href="%s">%s</a>
-<a class="trial" href="%s">%s</a>
-<p class="pack"><a href="%s">%s</a></p></body></html>""" % (
-        HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, css,
-        E(HOME[lang]), E(BRAND[lang]), E(HUB[lang]), E(x["near"]),
-        E(head), E(c["lead"].format(**fill)), notes_html,
-        E(HUB[lang]), E(t["cta"]),
-        E(c["alts"].format(**fill)), "".join(items),
-        E(c["about"]), E(place.get(ADDRKEY[lang]) or place["addr"]),
-        E(place[MAPKEY[lang]]), E(t["map"]), E(t["checked"]), E(place.get("verified") or d),
-        E(c["faqh"]), faq_html, sib,
-        E(HUB[lang]), E(t["cta2"]), E(TRIAL[lang]), E(t["trial"]), E(PACK[lang]), E(t["pack"]))
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v=%s">%s
+</head><body class="ds-page ds-near"><div class="ds-wrap">%s</div></body></html>"""
+            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_VER, script, body))
+
+
+def ds_stats(lang, n, n_solo):
+    """The three numbers under the hero. "Open now" is the only one that needs
+    a script: the page ships it hidden and assets/ktb-ds.js fills it in, so a
+    no-script reader never sees a number that could be wrong."""
+    dt = DS_T[lang]
+    return ('<div class="ds-stats">'
+            '<div class="ds-stat"><b>%d</b><span>%s</span></div>'
+            '<div class="ds-stat ds-stat--open" data-ds-openstat hidden><b data-ds-open-n>0</b>'
+            '<span>%s</span></div>'
+            '<div class="ds-stat ds-stat--solo"><b>%d</b><span>%s</span></div>'
+            '</div>' % (n, E(dt["places"]), E(dt["open"]), n_solo, E(dt["solo"])))
+
+
+def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html=""):
+    """One Checked Card. Returns (html, 1 if one person can order else 0).
+
+    extra_tag  an already-escaped <span class="ds-tag"> (a distance, a reason)
+    shut       the place is shut on the day this page is about: dimmed, badged
+    why_html   one more line under the tags (why this place is on the page)
+    """
+    no = int(s["no"])
+    rich = RICH.get(no) or {}
+    ho = HOPEN_ROWS.get(no) or {}
+
+    def loc(field):
+        v = rich.get(field)
+        if isinstance(v, dict):
+            return v.get(lang) or v.get("en") or ""
+        return ""
+
+    dt = DS_T[lang]
+    name = s.get(NAMEKEY[lang]) or s["en"]
+    addr = s.get(ADDRKEY[lang]) or s.get("addr") or ""
+    hours = loc("hours")
+    price = loc("priceRange")
+    closed = loc("closed")
+    solo = 1 if ho.get("solo") else 0
+    url = HUB[lang] + "#spot-%d" % no
+    mapurl = s[MAPKEY[lang]]
+
+    tags = []
+    if solo:
+        tags.append('<span class="ds-tag ds-tag--solo">%s</span>' % E(dt["soloTag"]))
+    if ho.get("night") or s.get("night"):
+        tags.append('<span class="ds-tag ds-tag--night">%s</span>' % E(dt["night"]))
+    if ho.get("rain") or s.get("rain"):
+        tags.append('<span class="ds-tag ds-tag--rain">%s</span>' % E(dt["rain"]))
+    if loc("photoTip"):
+        tags.append('<span class="ds-tag">%s</span>' % E(dt["photo"]))
+    if shut:
+        tags.insert(0, '<span class="ds-tag ds-tag--shut">%s</span>' % E(dt["shut"]))
+    if extra_tag:
+        tags.append(extra_tag)
+
+    pnote = ""
+    if s.get("photoUrl"):
+        # 2026-12-15: the long "not a photo of this shop" paragraph does not fit a
+        # 173px card, so the card carries the short label and the place's own sheet
+        # keeps the full sentence.
+        if s.get("photoKind") in ("illustration", "representative"):
+            pnote = dt["img"]
+        media = ('<img src="%s" alt="%s" width="720" height="900" loading="lazy" decoding="async">'
+                 % (E(s["photoUrl"]), E(name + (". " + pnote if pnote else ""))))
+    else:  # a place with no photo keeps the same box (§1.5①)
+        media = '<span class="ds-card-face">%s</span>' % E(name)
+
+    rules = [dict(d=r.get("d"), m=r.get("m"), r=r["r"]) for r in (ho.get("rule") or []) if r.get("r")]
+    attrs = ' data-no="%d" data-solo="%d"' % (no, solo)
+    if hours:
+        attrs += ' data-hours="%s"' % E(hours)
+    if rules and ho.get("st") != "varies":
+        attrs += " data-rules='%s'" % _attr_json(rules)
+        if ho.get("st") == "always":
+            attrs += ' data-always="1"'
+        if ho.get("x"):
+            attrs += ' data-x="%s"' % ",".join(str(int(w)) for w in ho["x"])
+        if ho.get("xm"):
+            attrs += " data-xm='%s'" % _attr_json(ho["xm"])
+
+    note = ""
+    for nt in (s.get("notices") or []):
+        msg = nt.get(lang) or nt.get("en") or ""
+        if msg:
+            note = '<p class="ds-tags"><span class="ds-tag ds-tag--shut">%s: %s</span></p>' % (
+                E(dt["notice"]), E(msg))
+            break
+
+    kr = ('<span class="ds-card-kr" lang="ko">%s</span>' % E(s["kr"])) if s.get("kr") else ""
+    price_html = ('<p class="ds-card-price">%s</p>' % E(price)) if price else ""
+    hours_html = (('<p class="ds-card-hours">%s</p>' % E(hours)) if hours else
+                  (('<p class="ds-card-hours">%s</p>' % E(closed)) if closed else ""))
+    pnote_html = ('<span class="ds-card-photo-note">%s</span>' % E(pnote)) if pnote else ""
+    checked = dt["checked"].format(d=d)
+
+    card = (
+        '<article class="ds-card%(shut)s"%(attrs)s>'
+        '<a class="ds-card-media" href="%(url)s" aria-label="%(openlbl)s">%(media)s%(pnote)s'
+        '<span class="ds-st">\u2713 %(date)s</span></a>'
+        '<a class="ds-heart" href="%(url)s" data-save-no="%(no)d" data-label="%(name)s" '
+        'role="button" aria-pressed="false" aria-label="%(savelbl)s">%(heart)s</a>'
+        '<div class="ds-card-body">'
+        '<h2 class="ds-card-name"><a href="%(url)s">%(name)s</a>%(kr)s</h2>'
+        '%(hours)s<p class="ds-card-meta">%(addr)s</p>%(price)s'
+        '<p class="ds-tags">%(tags)s</p>%(why)s%(note)s'
+        '<p class="ds-card-check">\u2728 %(checked)s</p>'
+        '<a class="ds-card-map" href="%(mapurl)s" target="_blank" rel="nofollow noopener">'
+        '\U0001F4CD %(maplbl)s</a>'
+        '</div></article>'
+        % dict(attrs=attrs, shut=(' ds-card--shut' if shut else ''), url=E(url), media=media,
+               pnote=pnote_html, checked=E(checked), date=E(d),
+               openlbl=E(name + " — " + dt["map"]), no=no, name=E(name),
+               savelbl=E(dt["save"] + ": " + name), heart=HEART_SVG, kr=kr,
+               hours=hours_html, addr=E(addr), price=price_html,
+               tags="".join(tags), why=why_html, note=note, mapurl=E(mapurl),
+               maplbl=E(dt["map"])))
+    return card, solo
 
 
 def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=None):
@@ -1559,21 +1810,6 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
         E(ac["faq_h"]),
         "".join("<dt>%s</dt><dd>%s</dd>" % (E(q), E(a)) for q, a in qa))
 
-    items = []
-    for s in spots:
-        name = s.get(NAMEKEY[lang]) or s["en"]
-        note = ""
-        for nt in (s.get("notices") or []):
-            msg = nt.get(lang) or nt.get("en") or ""
-            if msg:
-                note = '<p class="n">%s: %s</p>' % (E(t["notice"]), E(msg))
-        items.append(
-            '<li><h2>%s</h2><p class="ad">%s</p>%s'
-            '<p class="mt"><a href="%s" rel="nofollow noopener">%s</a> · %s %s</p></li>'
-            % (E(name), E(s.get(ADDRKEY[lang]) or s["addr"]), note,
-               E(s[MAPKEY[lang]]), E(t["map"]), E(t["checked"]),
-               E(s.get("verified") or d)))
-
     alts = "".join('<link rel="alternate" hreflang="%s" href="%s%s">'
                    % (HREFLANG[l], BASE[l], path) for l in LANGS)
     alts += '<link rel="alternate" hreflang="x-default" href="%s%s">' % (BASE["en"], path)
@@ -1635,30 +1871,30 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
           '<meta property="og:site_name" content="%s">'
           % (E(title), E(desc), E(url), E(BRAND[lang])))
 
-    return """<!doctype html><html lang="%s"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#faf7f2">
-<title>%s</title>
-<meta name="description" content="%s">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="%s">%s
-%s%s
-<style>%s</style>
-</head><body><p class="crumb"><a href="%s">%s</a> › <a href="%s">%s</a></p>
-<h1>%s</h1><p class="lead">%s</p>
-%s
-<a class="cta" href="%s">%s</a><ul>%s</ul>
-%s
-%s
-%s
-<a class="cta" href="%s">%s</a>
-<a class="trial" href="%s">%s</a>
-<p class="pack"><a href="%s">%s</a></p></body></html>""" % (
-        HREFLANG[lang], E(title), E(desc), url, alts, og, ld, CSS_BASE,
-        E(HOME[lang]), E(BRAND[lang]), E(BASE[lang] + "/near/"), E(ac["idx"]),
-        E(head), E(lead), brief_html,
-        E(HUB[lang]), E(t["cta"]), "".join(items), walk_html, qa_html, sib,
-        E(HUB[lang]), E(t["cta2"]), E(TRIAL[lang]), E(t["trial"]), E(PACK[lang]), E(t["pack"]))
+    # ---------- the Checked Card feed (stage 1, 2026-12-15) --------------
+    cards, n_solo = [], 0
+    for s in spots:
+        c, solo = ds_card(lang, s, t, d)
+        cards.append(c)
+        n_solo += solo
+    feed_html = ('<section class="ktb-ds-feed" aria-labelledby="ds-feed-h">'
+                 '<div class="ds-feed-h"><div><h2 id="ds-feed-h">%s</h2><p>%s</p></div></div>'
+                 '<div class="ds-grid" data-ds-grid>%s</div></section>'
+                 % (E(DS_T[lang]["feed_h"].format(n=n)), E(DS_T[lang]["feed_p"].format(d=d)),
+                    "".join(cards)))
+    prose_html = ('<div class="ds-prose">%s%s%s%s</div>'
+                  % (brief_html, walk_html, qa_html, sib))
+    kml_line = ('<a class="ds-kml" href="%s" download="Korea_Local_Guide_Spots_109.kml">'
+                '<i aria-hidden="true">\U0001F5FA\uFE0F</i><span>%s</span></a>'
+                % (E(KML_URL), E(DS_T[lang]["kml"])))
+    hero = ('<header class="ds-hero">'
+            '<span class="ds-hero-k">%s &#183; %s</span>'
+            '<h1 class="ds-hero-h">%s</h1>%s'
+            '<p class="ds-hero-sub">%s</p>%s</header>'
+            % (E(CITY[lang][p["c"]]), E(DS_T[lang]["checked"].format(d=d)), E(head),
+               ds_stats(lang, n, n_solo), E(lead), kml_line))
+    return ds_shell(lang, path, title, desc, url, alts, og, ld, hero,
+                    feed_html, prose_html, idx_lbl=ac["idx"])
 
 
 # The tools index is one English page; the query-string per-language view is

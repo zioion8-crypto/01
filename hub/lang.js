@@ -3,6 +3,14 @@ window.KTB_I18N = {
 
   /* ============================== ENGLISH ============================== */
   en: {
+    'nb.ds.img': 'Representative image',
+    'nb.ds.open': '● Open now', 'nb.ds.opens': 'Opens {t}', 'nb.ds.closed': 'Closed now',
+    'nb.ds.allday': '24 hours', 'nb.ds.solo': 'Solo OK', 'nb.ds.photo': 'Photo spot',
+    'nb.ds.hours': 'Hours', 'nb.ds.sitOpen': 'Open now', 'nb.ds.sitPhoto': 'Photo spot',
+    'nb.ds.sitRain': 'Rainy day', 'nb.ds.sitNight': 'Open late', 'nb.ds.soloT': 'Solo OK · no minimum order',
+    'nb.ds.soloS': 'Counter seats · one person can order', 'nb.ds.filters': 'Filters · city, area, sort, saved',
+    'nb.ds.feedh': 'Places, checked one by one', 'nb.ds.kml': 'All 109 places on one map file (.kml) — free',
+    'nb.ds.maplbl': 'Map',
     'ar.night': "Arriving after midnight? The owl buses, the night coaches from Incheon and the big-station lockers are at the end of the calculator: <a href=\"../../tools/subway-cost-calc/#night\">night buses &amp; lockers</a>.",
     'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': 'Language',
@@ -238,6 +246,14 @@ window.KTB_I18N = {
 
   /* ============================== 日本語 ============================== */
   ja: {
+    'nb.ds.img': '参考イメージ',
+    'nb.ds.open': '● 営業中', 'nb.ds.opens': '{t} 開店', 'nb.ds.closed': '営業時間外',
+    'nb.ds.allday': '24時間', 'nb.ds.solo': 'お一人様OK', 'nb.ds.photo': 'フォトスポット',
+    'nb.ds.hours': '営業時間', 'nb.ds.sitOpen': '営業中', 'nb.ds.sitPhoto': 'フォトスポット',
+    'nb.ds.sitRain': '雨の日', 'nb.ds.sitNight': '夜も営業', 'nb.ds.soloT': 'お一人様OK・最低注文なし',
+    'nb.ds.soloS': 'カウンター席・1人で注文できます', 'nb.ds.filters': '絞り込み（街・エリア・並び順・保存）',
+    'nb.ds.feedh': '1か所ずつ確認したリスト', 'nb.ds.kml': '109か所を1つの地図ファイル（.kml）に — 無料',
+    'nb.ds.maplbl': '地図',
     'ar.night': "0時を過ぎて着くなら。深夜バス、仁川発の深夜リムジン、主要駅の大きなロッカーは計算機の最後にまとめています：<a href=\"../../tools/subway-cost-calc/#night\">深夜バスとロッカー</a>。",
     'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': '言語',
@@ -472,6 +488,14 @@ window.KTB_I18N = {
 
   /* ============================ 繁體中文 ============================ */
   zh: {
+    'nb.ds.img': '示意圖',
+    'nb.ds.open': '● 營業中', 'nb.ds.opens': '{t} 開門', 'nb.ds.closed': '目前休息',
+    'nb.ds.allday': '24 小時', 'nb.ds.solo': '一人也可', 'nb.ds.photo': '拍照點',
+    'nb.ds.hours': '營業時間', 'nb.ds.sitOpen': '營業中', 'nb.ds.sitPhoto': '拍照點',
+    'nb.ds.sitRain': '雨天', 'nb.ds.sitNight': '夜間', 'nb.ds.soloT': '一人也能吃・無低消',
+    'nb.ds.soloS': '吧台座位・一個人也能點', 'nb.ds.filters': '篩選（城市・分區・排序・已存）',
+    'nb.ds.feedh': '逐一查證的地點', 'nb.ds.kml': '109 處一次匯入一張地圖檔（.kml）— 免費',
+    'nb.ds.maplbl': '地圖',
     'ar.night': "凌晨才抵達？深夜巴士、仁川出發的深夜巴士與大站的行李櫃，都整理在計算機最後：<a href=\"../../tools/subway-cost-calc/#night\">深夜巴士與置物櫃</a>。",
     'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': '語言',
@@ -706,6 +730,14 @@ window.KTB_I18N = {
 
   /* ============================ 简体中文 ============================ */
   cn: {
+    'nb.ds.img': '示意图',
+    'nb.ds.open': '● 营业中', 'nb.ds.opens': '{t} 开门', 'nb.ds.closed': '现在休息',
+    'nb.ds.allday': '24 小时', 'nb.ds.solo': '一人也能吃', 'nb.ds.photo': '拍照点',
+    'nb.ds.hours': '营业时间', 'nb.ds.sitOpen': '营业中', 'nb.ds.sitPhoto': '拍照点',
+    'nb.ds.sitRain': '雨天', 'nb.ds.sitNight': '夜间', 'nb.ds.soloT': '一人也能吃・无低消',
+    'nb.ds.soloS': '吧台座位・一个人也能点', 'nb.ds.filters': '筛选（城市・分区・排序・已存）',
+    'nb.ds.feedh': '逐一核实的地点', 'nb.ds.kml': '109 个地点一次导入一张地图文件（.kml）— 免费',
+    'nb.ds.maplbl': '地图',
     'ar.night': "凌晨才抵达？深夜巴士、仁川出发的深夜巴士与大站的储物柜，都整理在计算器最后：<a href=\"../../tools/subway-cost-calc/#night\">深夜巴士与储物柜</a>。",
     'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': '语言',
@@ -944,6 +976,14 @@ window.KTB_I18N = {
      other hub screens keep falling back to English, as before.
      ===================================================================== */
   es: {
+    'nb.ds.img': 'Imagen referencial',
+    'nb.ds.open': '● Abierto', 'nb.ds.opens': 'Abre {t}', 'nb.ds.closed': 'Cerrado ahora',
+    'nb.ds.allday': '24 horas', 'nb.ds.solo': 'Para uno', 'nb.ds.photo': 'Para fotos',
+    'nb.ds.hours': 'Horario', 'nb.ds.sitOpen': 'Abiertos ahora', 'nb.ds.sitPhoto': 'Para fotos',
+    'nb.ds.sitRain': 'Día de lluvia', 'nb.ds.sitNight': 'De noche', 'nb.ds.soloT': 'Para uno · sin mínimo',
+    'nb.ds.soloS': 'Barra · puedes pedir solo', 'nb.ds.filters': 'Filtros · ciudad, zona, orden, guardados',
+    'nb.ds.feedh': 'Lugares, comprobados uno a uno', 'nb.ds.kml': 'Los 109 lugares en un solo archivo de mapa (.kml) — gratis',
+    'nb.ds.maplbl': 'Mapa',
     'ar.night': "¿Llegas después de medianoche? Los buses búho, los autocares nocturnos de Incheon y las taquillas de las estaciones grandes están al final de la calculadora: <a href=\"../../tools/subway-cost-calc/#night\">buses nocturnos y taquillas</a>.",
     'c.back': '← Korea Travel Bible Hub',
     'c.langLabel': 'Idioma',

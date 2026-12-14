@@ -24,16 +24,21 @@
    ========================================================================== */
 
 body.p2-home{
-  --p2-coral:#f4503c;
-  --p2-coral-2:#ff7a5c;
-  --p2-coral-deep:#d93b28;
-  --p2-ink:#26150f;
+  /* 2026-12-15 (stage 1, #112016): the home no longer keeps private copies of
+     the colours. It reads the design system's tokens (assets/ktb-ds.css) with
+     the same value as a fallback, so a token moves the home, /hub/nearby/ and
+     the 250 /near/ pages together — the coral it had drifted to (#f4503c) is
+     gone and every surface is #f0643c again. */
+  --p2-coral:var(--ds-coral,#f0643c);
+  --p2-coral-2:var(--ds-coral-2,#ff7a5c);
+  --p2-coral-deep:var(--ds-coral-deep,#d93b28);
+  --p2-ink:var(--ds-ink,#2b2320);
   --p2-ink-2:#3a2a23;
-  --p2-muted:#8b6f66;
-  --p2-line:#f3ddd2;
-  --p2-card:#ffffff;
-  --p2-green:#12a05f;
-  --p2-amber:#c2761a;
+  --p2-muted:var(--ds-ink-2,#7a6e68);
+  --p2-line:var(--ds-line,#f3e2d9);
+  --p2-card:var(--ds-surface,#ffffff);
+  --p2-green:var(--ds-green,#1e9e6a);
+  --p2-amber:var(--ds-amber,#e8930c);
   --p2-shadow:0 8px 22px rgba(214,110,80,.13);
   background:
     radial-gradient(300px 220px at 105% -6%, #ffd9c9 0%, rgba(255,217,201,0) 72%),

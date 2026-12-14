@@ -40,7 +40,8 @@
 <link rel="manifest" href="../../manifest.json">
 <link rel="stylesheet" href="../hub.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261214a">
-<link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261214a">
+<link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261215a">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215a">
 <link rel="stylesheet" href="/assets/ktb-pass.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-free-open.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-spot-detail.css?v=20261214a">
@@ -116,7 +117,7 @@
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjEzNDUw.js?t=613450'; document.head.appendChild(script); })(); </script>
 <link rel="stylesheet" href="/assets/ktb-chat.css?v=20261214a">
 </head>
-<body>
+<body class="ds-page ds-nearby">
 <header class="top nb-hd">
   <div class="h">
     <div class="h-top">
@@ -135,12 +136,37 @@
 <main class="wrap">
 
 <div class="ktb-pass-mounts" style="margin:0 0 10px"><div data-ktb-pass-banner></div></div>
+<section class="ds-hero" aria-label="Places open right now">
+  <p class="ds-hero-k">SEOUL · BUSAN · JEJU · CHECKED 14 DEC 2026</p>
+  <p class="ds-hero-n" data-nb-openline data-tpl="{n} places open right now">Places open right now</p>
+  <div class="ds-solo">
+    <span class="ds-solo-emo" aria-hidden="true">💖</span>
+    <span class="ds-solo-t"><b>Solo OK · no minimum order</b><span>Counter seats · one person can order</span></span>
+    <button type="button" class="ds-sw" role="switch" aria-checked="false" aria-label="Solo OK · no minimum order" data-nb-solo></button>
+  </div>
+  <div class="ds-rail" id="nb-dayrail" role="group" data-i18n-aria="nb.dayAria" aria-label="Day">
+      <div class="chips" id="dayChips" role="group" data-i18n-aria="nb.dayAria" aria-label="Day">
+      <button class="chip" type="button" data-day="today" aria-pressed="false" data-i18n="nb.dayToday">Today</button>
+      <button class="chip" type="button" data-day="tomorrow" aria-pressed="false" data-i18n="nb.dayTomorrow">Tomorrow</button>
+      <button class="chip" type="button" data-day="pick" aria-pressed="false" data-i18n="nb.dayPick">Pick a date</button>
+    </div>
+      <input type="date" id="dayInput" class="day-in" hidden aria-label="Date">
+      <p class="day-sum" id="daySum" aria-live="polite" hidden></p></div>
+  <div class="ds-rail" role="group" aria-label="Open now"><button type="button" class="ds-chip" data-nb-sit="open" aria-pressed="false">Open now</button><button type="button" class="ds-chip" data-nb-sit="photo" aria-pressed="false">Photo spot</button><button type="button" class="ds-chip" data-nb-sit="rain" aria-pressed="false">Rainy day</button><button type="button" class="ds-chip" data-nb-sit="night" aria-pressed="false">Open late</button></div>
+  
+    <div class="field nb-q">
+      <label class="fl" for="q" data-i18n="nb.search">Search</label>
+      <input type="search" id="q" data-i18n-ph="nb.searchPh" placeholder="Place, dish, area or Korean name" autocomplete="off" enterkeyhint="search">
+    </div>
+  <a class="ds-kml" href="https://koreatravelbible.com/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml"><i aria-hidden="true">🗺️</i><span>All 109 places on one map file (.kml) — free</span></a>
+</section>
+
 
   <!-- KTB-COMPACT (2026-12-13 #107292): one card holds locate, search, the category
        chips, city/area, sort and the closing-day chips, so the 109-place grid starts on
        the first screen. The long explanations moved under the list (see #about) or are
        folded here; every word stays in the DOM for crawlers. -->
-  <section class="card nb-tools" data-i18n-aria="nb.ariaFilters" aria-label="Filters">
+  <details class="card nb-tools ds-filters"><summary>Filters · city, area, sort, saved</summary><div class="ds-filters-in"> data-i18n-aria="nb.ariaFilters" aria-label="Filters">
     <div class="btn-row nb-locate" role="group" data-i18n-aria="nb.ariaFind" aria-label="Find places near me">
       <button class="btn" id="btnLocate" type="button">📍 Find near me</button>
       <button class="btn ghost" id="btnArea" type="button" data-i18n="nb.areaBtn">Choose an area instead</button>
@@ -152,11 +178,6 @@
     <p class="msg ok" id="msgOk" hidden></p>
     <p class="msg warn" id="msgWarn" hidden></p>
     <noscript><p class="msg warn">This tool needs JavaScript. The place list is in <a href="../data/spots.json">spots.json</a>.</p></noscript>
-
-    <div class="field nb-q">
-      <label class="fl" for="q" data-i18n="nb.search">Search</label>
-      <input type="search" id="q" data-i18n-ph="nb.searchPh" placeholder="Place, dish, area or Korean name" autocomplete="off" enterkeyhint="search">
-    </div>
 
     <div class="chips" id="catChips" role="group" data-i18n-aria="nb.ariaCat" aria-label="Category"></div>
 
@@ -194,13 +215,6 @@
 
     <div class="nb-day">
       <h2 id="dayH" class="nb-vh" data-i18n="nb.dayH">Going today, tomorrow, or later?</h2>
-      <div class="chips" id="dayChips" role="group" data-i18n-aria="nb.dayAria" aria-label="Day">
-      <button class="chip" type="button" data-day="today" aria-pressed="false" data-i18n="nb.dayToday">Today</button>
-      <button class="chip" type="button" data-day="tomorrow" aria-pressed="false" data-i18n="nb.dayTomorrow">Tomorrow</button>
-      <button class="chip" type="button" data-day="pick" aria-pressed="false" data-i18n="nb.dayPick">Pick a date</button>
-    </div>
-      <input type="date" id="dayInput" class="day-in" hidden aria-label="Date">
-      <p class="day-sum" id="daySum" aria-live="polite" hidden></p>
       <details class="nb-day-more">
         <summary class="dayk" data-i18n="nb.dayK">Plan around a closing day</summary>
         <p class="dayl" data-i18n="nb.dayLede">Pick the day you will walk this list. The places the operator shuts that day are marked, so you do not walk to a locked gate.</p>
@@ -213,7 +227,8 @@
       <button class="btn ghost small" id="btnClear" type="button" data-i18n="nb.clear">Clear saved places &amp; filters</button>
     </div>
     <p class="msg info" id="msgInfo" hidden></p>
-  </section>
+  </div></details>
+<div class="ds-feed-h"><div><h2>Places, checked one by one</h2></div></div>
 <div class="status">
     <span id="count"><b>109</b> places</span>
     <span id="sorted" class="small"></span>
@@ -481,11 +496,11 @@
   </footer>
 </main>
 
-<script src="../lang.js?v=20261214g"></script>
+<script src="../lang.js?v=20261215a"></script>
 <script src="../hub.js?v=20261214b"></script>
 <script src="/assets/ktb-pass-config.js?v=20261214a"></script>
 <script src="/assets/ktb-spot-detail.js?v=20261214a"></script>
-<script src="nearby.js?v=20261214e"></script>
+<script src="nearby.js?v=20261215a"></script>
 <script src="/assets/ktb-pdf-track.js?v=20261214a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261214a" defer></script>
 
