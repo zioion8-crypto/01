@@ -120,14 +120,20 @@
     function withLang(path, ok) {
       return path + '?lang=' + (ok.indexOf(L) === -1 ? 'en' : L);
     }
+    /* 2026-12-15 (P2-7): the map keeps one address per language, so the tab points at
+       that address instead of ?lang= (which the map only redirects to). */
+    function mapHref() {
+      if (L === 'en' || ['ja', 'tw', 'cn', 'es'].indexOf(L) === -1) return PATHS.map;
+      return PATHS.map + L + '/';
+    }
     if (passOn()) {
-      return ['/', withLang(PATHS.map, ['en', 'ja', 'tw', 'cn', 'es']),
+      return ['/', mapHref(),
               withLang('/tools/', ['en', 'ja', 'tw', 'cn', 'es']), '/#ktb-pass'];
     }
     return [
       '/',
       withLang(PATHS.booking, ['en', 'ja', 'tw', 'cn', 'es']),
-      withLang(PATHS.map, ['en', 'ja', 'tw', 'cn', 'es']),
+      mapHref(),
       withLang(PATHS.fare, ['en', 'ja', 'tw', 'cn', 'es']),
       withLang(PATHS.order, ['en', 'ja', 'tw', 'cn', 'es'])
     ];
