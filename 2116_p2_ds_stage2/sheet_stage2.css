@@ -98,9 +98,10 @@
   border-radius:14px;background:#fffdfc}
 .ds-sd-report p{margin:0 0 6px;font-size:12.3px;line-height:1.5;color:var(--ds-ink-2,#7a6e68)}
 .ds-sd-report b{display:block;font-size:13px;font-weight:800;color:var(--ds-ink,#2b2320);margin-bottom:1px}
-.ds-sd-report a{display:inline-flex;align-items:center;gap:5px;min-height:40px;padding:0 12px;
+body.ds-page .ds-sd-report a{display:inline-flex;align-items:center;gap:5px;min-height:40px;padding:0 12px;
   border:1px solid var(--ds-coral);border-radius:var(--ds-radius-pill,999px);background:#fff;
   font-size:12.5px;font-weight:800;color:var(--ds-coral-deep,#d93b28);text-decoration:none}
+body.ds-page .ds-sd-report a:visited{color:var(--ds-coral-deep,#d93b28)}
 
 /* ---- the same-neighbourhood feed ---- */
 .ds-sd-feedsec{margin:16px 0 0}
@@ -119,8 +120,9 @@
   margin-top:5px;font-size:12px;font-weight:700;line-height:1.28;color:var(--ds-ink,#2b2320)}
 .ds-sd-feed .fc-heart{position:absolute;top:5px;right:5px;display:flex;align-items:center;justify-content:center;
   width:22px;height:22px;border-radius:50%;background:var(--ds-coral,#f0643c);color:#fff;font-size:11px}
-.ds-sd-feedall{display:inline-block;margin:8px 0 0;font-size:12.5px;font-weight:800;
+body.ds-page .ds-sd-feedall{display:inline-block;margin:8px 0 0;font-size:12.5px;font-weight:800;
   color:var(--ds-coral-deep,#d93b28);text-decoration:none}
+body.ds-page .ds-sd-feedall:visited{color:var(--ds-coral-deep,#d93b28)}
 
 /* ---- the four fixed actions under the sheet ---- */
 .ds-sd-barwrap{flex:0 0 auto;border-top:1px solid var(--ds-line,#f3e2d9);
