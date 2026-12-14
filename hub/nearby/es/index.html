@@ -14,8 +14,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>109 lugares en Seúl, Busan y Jeju — 9 gratis, ruta día 1</title>
-<meta name="description" content="109 lugares de Seúl, Busan y Jeju comprobados el 2026-12-14: 9 gratis, ruta del día 1 incluida. Horarios, precios, filtro por zona o distancia. Sin cuenta.">
+<title>109 lugares en Seúl, Busan y Jeju — todos gratis</title>
+<meta name="description" content="109 lugares de Seúl, Busan y Jeju comprobados el 2026-12-14: todos abiertos y gratis, con horarios, precios y los dos enlaces de mapa. Filtro por zona o distancia. Sin cuenta.">
 <link rel="canonical" href="https://koreatravelbible.com/hub/nearby/es/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/nearby/">
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/nearby/ja/">
@@ -39,6 +39,7 @@
 <link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-pass.css?v=20261214a">
+<link rel="stylesheet" href="/assets/ktb-free-open.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-spot-detail.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261214a">
@@ -124,7 +125,7 @@
     </div>
     <p class="kicker" data-i18n="nb.kicker">Korea Travel Bible Hub · Busca cerca</p>
     <h1 data-i18n="nb.h1">Busca cerca de ti</h1>
-    <p class="sub" data-i18n="nb.sub">Seúl, Busan y Jeju: <b>109 lugares</b>, <b>9 gratis</b>, los otros 100 con el pase — comprobados el <b id="covDate">2026-12-14</b>.</p>
+    <p class="sub" data-i18n="nb.sub">Seúl, Busan y Jeju: <b>109 lugares, todos abiertos y gratis</b> — horario, precios, la cola, el punto de la foto y cómo pagar — comprobados el <b id="covDate">2026-12-14</b> (101 a diario, los otros 8 cada semana).</p>
   </div>
 </header>
 
@@ -195,13 +196,13 @@
       <button class="chip" type="button" data-day="tomorrow" aria-pressed="false" data-i18n="nb.dayTomorrow">Tomorrow</button>
       <button class="chip" type="button" data-day="pick" aria-pressed="false" data-i18n="nb.dayPick">Pick a date</button>
     </div>
-      <input type="date" id="dayInput" class="day-in" hidden aria-label="Date">
+      <input type="date" id="dayInput" class="day-in" hidden aria-label="Fecha">
       <p class="day-sum" id="daySum" aria-live="polite" hidden></p>
       <details class="nb-day-more">
         <summary class="dayk" data-i18n="nb.dayK">Plan around a closing day</summary>
-        <p class="dayl" data-i18n="nb.dayLede">Pick the day you will walk this list. The places the operator shuts that day are marked, so you do not walk to a locked gate.</p>
+        <p class="dayl" data-i18n="nb.dayLede">Elige el día en que vas a caminar esta lista. Los lugares que el operador cierra ese día quedan marcados, para que no camines hasta una puerta cerrada.</p>
         <p class="day-note" id="dayNote"></p>
-        <noscript><p class="msg warn" data-i18n="nb.dayJs">The date filter needs JavaScript. Each card still names the closing day its operator publishes.</p></noscript>
+        <noscript><p class="msg warn" data-i18n="nb.dayJs">El filtro por fecha necesita JavaScript. Cada ficha sigue indicando el día de cierre que publica el operador.</p></noscript>
       </details>
     </div>
 
@@ -229,7 +230,7 @@
 .ktb-verify .ktb-verify-2{margin:5px 0 0;font-size:11.6px;color:#6b6257}
 @media (prefers-color-scheme:dark){.ktb-verify{background:#221d18;border-color:#463a2c;color:#d8cdc0}.ktb-verify b{color:#f3ece3}.ktb-verify .ktb-verify-2{color:#b3a696}}
 </style>
-    <p class="lk-note" id="lockNote"></p>
+    
   <details class="card nb-about" id="about">
     <summary><b data-i18n="nb.aboutT">Qué es gratis y cómo lo comprobamos</b></summary>
     <div class="nb-about-in">
@@ -390,11 +391,16 @@
 
   <div id="ctaSentinel" aria-hidden="true" style="height:1px"></div>
 
-  <div class="nb-kml" data-ktb-pass-kml></div>
+  <div class="nb-kml"><div class="fo-kml">
+  <p class="fo-kml-t">🗺️ El archivo de mapa con los 109 pines</p>
+  <p class="fo-kml-b">Un solo archivo con los 109 lugares, su horario, el nombre en coreano y los dos enlaces de mapa. Impórtalo en Google Maps (My Maps) o Google Earth y los pines quedan en el mapa de tu móvil.</p>
+  <a class="fo-kml-btn" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml" data-ktb-placement="free-kml">Descargar gratis el archivo de mapa (.kml)</a>
+  <p class="fo-kml-n">Apple Maps no abre .kml (usa Google Maps o un visor de KML). Es gratis: no lo republiques como propio.</p>
+</div></div>
   <section class="card mp" id="mappack" aria-labelledby="mpT">
     <p class="mp-k" data-i18n="nb.mpK">Los 109 lugares en un mapa</p>
     <h2 id="mpT" data-i18n="nb.mpT">Los 109 puntos, en la app de mapas que ya usas</h2>
-    <p class="mp-d" data-i18n="nb.mpD">La lista de arriba es una vista previa: la ruta del día 1 completa (7 paradas), gratis. Cuando prefieras tener los 109 puntos guardados en tu propio Google o Apple Maps antes de salir del hotel (sin conexión, un toque por sitio), para eso está el pase.</p>
+    <p class="mp-d" data-i18n="nb.mpD">Los 109 lugares de arriba están abiertos del todo: horario, precios, la cola y cómo pagar. El archivo de mapa sirve para llevar los pines a tu propia app de mapas antes de salir del hotel.</p>
     <div class="mprev" role="img" data-i18n-aria="nb.mpAria" aria-label="Vista previa: 109 puntos en el mapa, Seúl 66, Busan 20 y Jeju 23, cada uno abre Naver Map">
       <span class="g" aria-hidden="true"></span><span class="p " style="left:18%;top:30%"></span><span class="p " style="left:30%;top:52%"></span><span class="p b" style="left:44%;top:24%"></span><span class="p " style="left:52%;top:63%"></span><span class="p y" style="left:38%;top:74%"></span><span class="p " style="left:63%;top:34%"></span><span class="p " style="left:70%;top:55%"></span><span class="p " style="left:78%;top:26%"></span><span class="p b" style="left:84%;top:68%"></span><span class="p " style="left:60%;top:80%"></span><span class="p " style="left:26%;top:64%"></span><span class="p y" style="left:47%;top:44%"></span><span class="p " style="left:56%;top:18%"></span><span class="p " style="left:72%;top:78%"></span><span class="p " style="left:88%;top:44%"></span><span class="p " style="left:34%;top:40%"></span><span class="p " style="left:66%;top:66%"></span><span class="p " style="left:14%;top:72%"></span>
       <span class="c" aria-hidden="true">109</span>
@@ -402,17 +408,8 @@
     </div>
     <p class="mp-cap" data-i18n="nb.mpCap">Al añadir el archivo: los 109 puntos de una vez — Seúl 66 · Busan 20 · Jeju 23. Cada uno abre Naver Map.</p>
     <div class="mp-row">
-      <a class="mp-btn free" href="/free/">Los 9 gratuitos ↗</a>
-    </div>
-    <div class="paid">
-      <div class="mp-row" style="margin-top:7px">
-        <a data-ktb-placement="card" class="mp-btn paid" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Los 109 lugares — 72 h $4.99 <span>impuestos incluidos · Creem</span></a>
-      </div>
-      <div class="mp-row" style="margin-top:7px">
-        <a data-ktb-placement="card" class="mp-btn starter" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Empieza pequeño: 24 h, los 109 lugares <span>$2.99 · fichas completas + archivo de mapa · Creem</span></a>
-      </div>
-    </div>
-    <p class="mp-ref"><span data-i18n="nb.mpRef">Cada punto se revisa en la página del propio operador (VisitKorea y avisos municipales cuando no la hay): <b>109 de 109 comprobados: 101 el 2026-12-14 y los 8 puntos de calle restantes, cada semana</b>. Naver Map es la app que usa el <b>56,2% de los visitantes extranjeros</b> para orientarse (Ministerio de Cultura, Deportes y Turismo · KTO, 2024).</span> <a href="https://english.visitkorea.or.kr/" target="_blank" rel="noopener">VisitKorea</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1r2q4qi/" target="_blank" rel="noopener">r/koreatravel</a></p>
+      <a class="mp-btn free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">Descargar el archivo de mapa (.kml), gratis ↗</a>
+    </div><p class="mp-ref"><span data-i18n="nb.mpRef">Cada punto se revisa en la página del propio operador (VisitKorea y avisos municipales cuando no la hay): <b>109 de 109 comprobados: 101 el 2026-12-14 y los 8 puntos de calle restantes, cada semana</b>. Naver Map es la app que usa el <b>56,2% de los visitantes extranjeros</b> para orientarse (Ministerio de Cultura, Deportes y Turismo · KTO, 2024).</span> <a href="https://english.visitkorea.or.kr/" target="_blank" rel="noopener">VisitKorea</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1r2q4qi/" target="_blank" rel="noopener">r/koreatravel</a></p>
   </section>
 
   <!-- KTB-NEARLINKS:START · generated by scripts/build_nearby_links.py from sitemap-pseo.xml + hub/data/spots.json — edit the generator, not this block -->
@@ -487,8 +484,6 @@
 <script src="/hub/lang.js?v=20261214f"></script>
 <script src="/hub/hub.js?v=20261214a"></script>
 <script src="/assets/ktb-pass-config.js?v=20261214a"></script>
-<script src="/assets/ktb-pass-api.js?v=20261214a"></script>
-<script src="/assets/ktb-pass-ui.js?v=20261214c" defer></script>
 <script src="/assets/ktb-spot-detail.js?v=20261214a"></script>
 <script src="/hub/nearby/nearby.js?v=20261214d"></script>
 <script src="/assets/ktb-pdf-track.js?v=20261214a" defer></script>
@@ -508,21 +503,21 @@
 <!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
      Pure HTML + CSS: no script, no iframe, no third-party domain, so the
      Simplified Chinese pages and the cn. mirror stay script-free. -->
-<a class="ktb-hb" data-ktb-placement="house-banner-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">
+<a class="ktb-hb" data-ktb-placement="free-109" href="/hub/nearby/">
   <span class="ktb-hb-top">
     <span class="ktb-hb-txt">
-      <span class="ktb-hb-k">Pase de 24 horas · $2.99</span>
-      <b class="ktb-hb-t">Los 109 lugares — Seúl, Busan, Jeju — abiertos 24 horas</b>
-      <span class="ktb-hb-s">Se abre en el navegador · sin cuenta · impuestos incluidos</span>
+      <span class="ktb-hb-k">109 lugares · 39 frases · todo gratis</span>
+      <b class="ktb-hb-t">Seúl, Busan, Jeju: los 109 lugares abiertos, sin registro</b>
+      <span class="ktb-hb-s">Sin pase · sin cuenta · el archivo de mapa (.kml) también es gratis</span>
     </span>
     <span class="ktb-hb-go">Abrir los 109 →</span>
   </span>
 </a>
 
 <footer class="ktb-legal">
-  <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
-  <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and 72-hour passes are sold through Creem.</p>
-  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the optional 24-hour pass from $2.99 and through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <nav aria-label="Información del sitio"><a href="/privacy.html">Política de privacidad</a> · <a href="/terms.html">Términos</a> · <a href="/about.html">Acerca de</a> · <a href="/contact.html">Contacto</a></nav>
+  <p><b>Enlaces de afiliado:</b> algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son de afiliado; si reservas por ellos, el precio que pagas no cambia. Las guías digitales se venden a través de Creem.</p>
+  <p><b>Sin scripts de publicidad:</b> el sitio no carga ninguna red publicitaria ni escribe cookies de publicidad. Se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la <a href="/privacy.html">Política de privacidad</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261214a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261214a" defer></script>

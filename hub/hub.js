@@ -227,12 +227,15 @@
       }
     },
 
-    /* ---------- free + paid module ---------- */
+    /* ---------- free module (2026-12-14 P1 #111224) ----------
+       This block used to sell the passes beside the free sample. Every place, line
+       and tool is free now, so it says what is open and links to it — no price, no
+       checkout, no Creem card. The dormant PRODUCTS table below is kept only so a
+       rollback is a copy-paste, and nothing renders it. */
     money: function (host, kind, order) {
       if (!host) return;
       var self = this;
       var f = FREE[kind] || {};
-      var list = order.slice();
 
       /* 2026-12-12 — the free-tool button is the one link a reader presses to leave
          this screen, and it is absolute, so linkLang() never reached it: from
@@ -240,38 +243,17 @@
          ?lang= themselves, so the language of this screen is carried in the URL. */
       var freeUrl = f.url ? (f.url + (f.url.indexOf('?') > -1 ? '&' : '?') + 'lang=' + self._lang) : '';
 
-      var html = '<div class="money">' +
-        '<p class="diff"><span aria-hidden="true">🔓</span> ' + self.t('m.diff.' + kind) + '</p>' +
+      var html = '<div class="money is-free">' +
+        '<p class="diff"><span aria-hidden="true">✅</span> ' + self.t('m.diff.' + kind) + '</p>' +
         '<div class="free">' +
         '<p class="lb">' + self.t('c.freeLb') + '</p>' +
         '<h3>' + self.t('free.' + kind + '.name') + '</h3>' +
         '<p>' + self.t('free.' + kind + '.sub') + '</p>' +
         '<a class="big" href="' + freeUrl + '">' + self.t('free.' + kind + '.btn') +
         '<span>' + self.t('c.freeBtnNote') + '</span></a>' +
-        '</div>' +
-        '<div class="paid">' +
-        '<p class="lb">' + self.t('c.paidLb') + '</p>' +
-        '<p class="nr">' + self.t('c.noRefund') + '</p>';
-
-      list.forEach(function (key) {
-        var p = PRODUCTS[key];
-        if (!p) return;
-        var labelKey = p.i18n || key;
-        html += '<a class="pcard' + (p.rec ? ' rec' : '') + '" href="' + p.url + '" target="_blank" rel="noopener sponsored">' +
-          (p.rec ? '<span class="pc-rec">★ ' + self.t('c.rec') + '</span>' : '') +
-          '<div class="r1"><div>' +
-          '<p class="nm">' + self.t('p.' + labelKey + '.name') + '</p>' +
-          '<p class="ds">' + self.t('p.' + labelKey + '.sub') + '</p>' +
-          '</div><div class="pr">' + (p.was ? '<s class="was">' + p.was + '</s>' : '') + '<span class="amt">' + p.price + '</span>' +
-          '<span class="tag">' + self.t('c.paidTag') + '</span></div></div>' +
-          '<span class="go">' + self.t('c.buy') + '</span></a>';
-      });
-
-      html += '<p class="price-note">' + self.t('c.priceNote') + '</p></div></div>';
+        '</div></div>';
       host.innerHTML = html;
       self.linkLang();
-      var paid = host.querySelector('.paid');
-      if (paid && host.__unlocked) paid.classList.add('on');
     },
 
     /* ---------- locked preview (2026-12-05) ----------

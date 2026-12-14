@@ -1,25 +1,23 @@
-/* KTB — the three-tier pass CTA under a free tool's result (2026-12-13).
-   Jije's conversion audit §3: a tool that finishes its job is the one screen
-   where a visitor already has a reason to pay, and the four tools had 0–2 pass
-   links that led back to /#ktb-pass, which throws a client-side route away.
+/* KTB — the free block under a tool's result (2026-12-14 P1, #111224).
+
+   Until 2026-12-14 this file sold the three time passes under a finished tool
+   (jije's conversion audit §3). The chairman ended the paywall, so the same slot
+   now points at the thing that is actually free and directly useful at that
+   moment: the 109 checked places around the result, and the 109-pin map file.
 
    What this file does:
      * renders one block into <section data-ktb-cta="day-route|subway-cost-calc|
        locker-fit|night-arrival"> — the page keeps the placeholder, this keeps the
-       copy, the four live prices and the Creem links in one place;
-     * reads the live checkout URLs from assets/ktb-pass-config.js (the only place
-       the switch lives), so a price change never needs a page edit;
-     * the anchors are plain <a target="_blank" rel="noopener"> to creem.io — the
-       visitor's tool state stays on screen behind the tab;
-     * measures one event per tap: pass_cta_click {tool, tier, placement, value}
-       and stores the same click in localStorage for /thanks/ attribution;
-     * follows the language switch: every tool page sets documentElement.lang, so
-       a MutationObserver repaints the block in ja/tw/cn/es without the page
-       passing anything.
+       copy and the two links in one place;
+     * the map file is a plain same-origin <a download> to the file in this tree —
+       no token, no email, no Worker (see free/Korea_Local_Guide_Spots_109.kml);
+     * measures one event per tap: free_cta_click {tool, placement, lang, page_path};
+     * follows the language switch: every tool page sets documentElement.lang, so a
+       MutationObserver repaints the block in ja/tw/cn/es without the page passing
+       anything.
 
-   The four copies of /cn/locker-fit/ and /cn/night-arrival/ are script-free by
-   design (Baidu, no third-party script), so those two carry a hand-written
-   static block instead — see the KTB-TOOLCTA comment in each file.
+   The four script-free copies of /cn/locker-fit/ and /cn/night-arrival/ carry a
+   hand-written static block instead — see the KTB-TOOLCTA comment in each file.
 
    Pages call window.KTB_TOOL_CTA.update({...}) after their own render():
      day-route        {n: 3}                        number of stops picked
@@ -33,141 +31,117 @@
   'use strict';
   if (window.KTB_TOOL_CTA) return;
 
-  var TIERS = [
-    {key: '24h', cls: '', price: '$2.99', list: 2.99, rec: false},
-    {key: '72h', cls: ' rec', price: '$4.99', list: 4.99, rec: true},
-    {key: '7d', cls: '', price: '$6.99', list: 6.99, rec: false}
-  ];
-  var LIFETIME = {key: 'lifetime', price: '$19.99', list: 19.99};
+  var KML = '/free/Korea_Local_Guide_Spots_109.kml';
+  var LIST = '/hub/nearby/';
 
-  /* Same four URLs as ktb-pass-config.js checkoutUrls, used only if that file
-     did not load (it is deferred and this runs after it). */
-  var FALLBACK = {
-    '24h': 'https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV',
-    '72h': 'https://www.creem.io/payment/prod_2oLSTfGdGMXq5vryOHTvOo',
-    '7d': 'https://www.creem.io/payment/prod_2HXqrS7CNPesKZrEXefVbn',
-    lifetime: 'https://www.creem.io/payment/prod_5eun75wtZuDTFXnUTBqepg'
-  };
-
-  /* ---------------------------------------------------------------- copy */
   var L = {
     en: {
-      label24: 'One day', label72: 'Best for a weekend', label7: 'A week',
-      btn24: 'Open all 100 — $2.99', btn72: 'Take all 3 days — $4.99', btn7: '7 days — $6.99',
-      note24: 'Today only. Starts when you tap.',
-      note72: 'Three days, every place, weather included.',
-      note7: 'A week: weather and KTX legs too.',
-      foot: 'No account · tax included · Visa, Apple Pay, Google Pay, Alipay',
-      lifetime: 'Lifetime $19.99'
+      listBtn: 'Open the 109 places — free',
+      listNote: 'Hours, the queue, the photo spot, how to pay',
+      kmlBtn: 'Download the 109-pin map file (.kml)',
+      kmlNote: 'Google Maps or Google Earth · no sign-up',
+      foot: 'All 109 places, the 39 Korean lines and every tool are free — no account, no payment.'
     },
     ja: {
-      label24: '1日', label72: '週末に最適', label7: '1週間',
-      btn24: '100か所すべて — $2.99', btn72: '3日間すべて — $4.99', btn7: '7日間 — $6.99',
-      note24: '今日だけ。タップした時から。',
-      note72: '3日間、全地点、天気つき。',
-      note7: '1週間。天気とKTX移動も。',
-      foot: '登録不要 · 税込 · Visa・Apple Pay・Google Pay・Alipay',
-      lifetime: 'ライフタイム $19.99'
+      listBtn: '109か所を開く — 無料',
+      listNote: '営業時間・行列・写真スポット・支払い方',
+      kmlBtn: '109ピン地図ファイル（.kml）をダウンロード',
+      kmlNote: 'GoogleマップかGoogle Earth · 登録不要',
+      foot: '109か所・韓国語39フレーズ・全ツールが無料 — アカウントも支払いも不要。'
     },
     tw: {
-      label24: '1 天', label72: '週末最適合', label7: '1 週',
-      btn24: '100 處全開 — $2.99', btn72: '三天全包 — $4.99', btn7: '七天 — $6.99',
-      note24: '只有今天，點下即開始。',
-      note72: '三天、所有地點、含天氣。',
-      note7: '一週，天氣與 KTX 路段也有。',
-      foot: '免註冊 · 含稅 · Visa・Apple Pay・Google Pay・Alipay',
-      lifetime: '終身 $19.99'
+      listBtn: '打開 109 處 — 免費',
+      listNote: '營業時間、排隊、拍照點、怎麼付錢',
+      kmlBtn: '下載 109 釘點地圖檔（.kml）',
+      kmlNote: 'Google 地圖或 Google Earth · 免註冊',
+      foot: '109 處地點、39 句韓語、全部工具都免費 — 免帳號、免付費。'
     },
     cn: {
-      label24: '1 天', label72: '周末最合适', label7: '1 周',
-      btn24: '100 处全开 — $2.99', btn72: '三天全包 — $4.99', btn7: '七天 — $6.99',
-      note24: '只有今天，点下即开始。',
-      note72: '三天、所有地点、含天气。',
-      note7: '一周，天气与 KTX 路段也有。',
-      foot: '免注册 · 含税 · Visa・Apple Pay・Google Pay・Alipay',
-      lifetime: '终身 $19.99'
+      listBtn: '打开 109 处 — 免费',
+      listNote: '营业时间、排队、拍照点、怎么付钱',
+      kmlBtn: '下载 109 钉点地图文件（.kml）',
+      kmlNote: 'Google 地图或 Google Earth · 免注册',
+      foot: '109 处地点、39 句韩语、全部工具都免费 — 免账号、免付费。'
     },
     es: {
-      label24: 'Un día', label72: 'Mejor para un fin de semana', label7: 'Una semana',
-      btn24: 'Abrir los 100 — $2.99', btn72: 'Los 3 días — $4.99', btn7: '7 días — $6.99',
-      note24: 'Solo hoy. Empieza cuando tocas.',
-      note72: 'Tres días, todos los sitios, con el tiempo.',
-      note7: 'Una semana: también el tiempo y los trayectos en KTX.',
-      foot: 'Sin cuenta · impuestos incluidos · Visa, Apple Pay, Google Pay, Alipay',
-      lifetime: 'De por vida $19.99'
+      listBtn: 'Abrir los 109 lugares — gratis',
+      listNote: 'Horario, la cola, el punto de la foto, cómo pagar',
+      kmlBtn: 'Descargar el archivo de mapa (.kml)',
+      kmlNote: 'Google Maps o Google Earth · sin registro',
+      foot: 'Los 109 lugares, las 39 frases y todas las herramientas son gratis: sin cuenta y sin pago.'
     }
   };
 
   /* Headline is fixed per tool (no number that can go stale); s1 carries the one
-     value the tool just computed, s2 is the offer. */
+     value the tool just computed. */
   var TOOL = {
     'day-route': {
-      en: {h: 'Your route is ready. The places around it are not.',
+      en: {h: 'Your route is ready. The places around it are open too.',
            s1: 'You picked {n} stops.',
-           s2: 'The 100 locked places near them — hours, the queue, the photo spot, how to pay — open in this browser with a pass. Your route stays right here.'},
-      ja: {h: '順路はできました。その周りの場所は、まだです。',
+           s2: 'Every place near them is free to open — hours, the queue, the photo spot, how to pay. Your route stays right here.'},
+      ja: {h: '順路ができました。その周りの場所も開いています。',
            s1: '{n}か所を選びましたね。',
-           s2: 'その近くの鍵のかかった100か所（営業時間・行列・写真スポット・支払い方）は、パスでこの画面のまま開きます。順路はここに残ります。'},
-      tw: {h: '路線排好了，周邊的地點還沒。',
+           s2: '近くの109か所はすべて無料で開きます — 営業時間・行列・写真スポット・支払い方。順路はここに残ります。'},
+      tw: {h: '路線排好了，周邊的地點也都開著。',
            s1: '選了 {n} 個地方。',
-           s2: '附近 100 處上鎖的地點（營業時間、排隊、拍照點、怎麼付錢），買通行證就在這個頁面打開。路線會留在這裡。'},
-      cn: {h: '路线排好了，周边的地点还没。',
+           s2: '附近 109 處全部免費打開 — 營業時間、排隊、拍照點、怎麼付錢。路線會留在這裡。'},
+      cn: {h: '路线排好了，周边的地点也都开着。',
            s1: '选了 {n} 个地方。',
-           s2: '附近 100 处上锁的地点（营业时间、排队、拍照点、怎么付钱），买通行证就在这个页面打开。路线会留在这里。'},
-      es: {h: 'Tu ruta ya está. Los sitios de alrededor, no.',
+           s2: '附近 109 处全部免费打开 — 营业时间、排队、拍照点、怎么付钱。路线会留在这里。'},
+      es: {h: 'Tu ruta ya está. Los sitios de alrededor también están abiertos.',
            s1: 'Elegiste {n} paradas.',
-           s2: 'Los 100 lugares cerrados que hay cerca —horarios, la cola, el punto de foto, cómo pagar— se abren en este navegador con un pase. Tu ruta se queda aquí.'}
+           s2: 'Todos los lugares de alrededor son gratis de abrir: horario, la cola, el punto de la foto, cómo pagar. Tu ruta se queda aquí.'}
     },
     'subway-cost-calc': {
-      en: {h: 'The cheapest plan is on screen. The day it covers is not.',
+      en: {h: 'The cheapest plan is on screen. What you pass on the way is free to read.',
            s1: '{plan}, {total} — already the lowest of the three.',
-           s2: 'A pass costs less than one taxi flagfall and opens the 100 locked places you will pass today.'},
-      ja: {h: '一番安い組み合わせは出ました。その1日の中身は、まだです。',
+           s2: 'The 109 places along your route open free, with the hours checked this morning.'},
+      ja: {h: '一番安い組み合わせが出ました。途中で通る場所も無料で読めます。',
            s1: '{plan}で{total}。3案のうちすでに一番安い計算です。',
-           s2: 'パスはタクシーの初乗りより安く、今日通る鍵のかかった100か所が開きます。'},
-      tw: {h: '最省的組合算出來了，那一整天還沒。',
+           s2: '動線上にある109か所は、今朝確認した営業時間つきで無料で開きます。'},
+      tw: {h: '最省的組合算出來了，路上經過的地點也免費。',
            s1: '{plan}，{total}，三種方案裡已經最便宜。',
-           s2: '通行證比一趟計程車起跳價還低，今天會經過的 100 處上鎖地點全部打開。'},
-      cn: {h: '最省的组合算出来了，那一整天还没。',
+           s2: '動線上的 109 處，附今早查核的營業時間，全部免費打開。'},
+      cn: {h: '最省的组合算出来了，路上经过的地点也免费。',
            s1: '{plan}，{total}，三种方案里已经最便宜。',
-           s2: '通行证比一趟出租车起步价还低，今天会经过的 100 处上锁地点全部打开。'},
-      es: {h: 'El plan más barato ya está. El día que cubre, no.',
+           s2: '动线上的 109 处，附今早核验的营业时间，全部免费打开。'},
+      es: {h: 'El plan más barato ya está. Lo que pasas por el camino es gratis de leer.',
            s1: '{plan}, {total}: ya es el más bajo de los tres.',
-           s2: 'Un pase cuesta menos que bajarse de un taxi y abre los 100 lugares cerrados por los que pasarás hoy.'}
+           s2: 'Los 109 lugares de tu ruta se abren gratis, con el horario comprobado esta mañana.'}
     },
     'locker-fit': {
-      en: {h: 'The box is decided. The hours around it are not.',
+      en: {h: 'The box is decided. The hours around it are free to plan.',
            s1: '{box} box, {price} for {hours} h — bag stored, hands free.',
-           s2: 'The 100 locked places within a walk of the station are $2.99 for 24 hours, including which of them are open right now.'},
-      ja: {h: '箱は決まりました。その周りの時間は、まだです。',
+           s2: 'The 109 places within a walk of the station are open free, including which of them are open right now.'},
+      ja: {h: '箱は決まりました。その周りの時間も無料で組めます。',
            s1: '{box}の箱、{hours}時間で{price}。荷物を預けたら手ぶらです。',
-           s2: '駅から歩ける範囲の鍵のかかった100か所は24時間$2.99。いま開いているかどうかも分かります。'},
-      tw: {h: '櫃子決定了，櫃子外面的時間還沒。',
+           s2: '駅から歩ける109か所は無料で開きます。いま開いているかどうかも分かります。'},
+      tw: {h: '櫃子決定了，櫃子外面的時間也能免費安排。',
            s1: '{box} 櫃，{hours} 小時 {price}，行李放好就空手。',
-           s2: '車站周邊走路可到的 100 處上鎖地點，24 小時 $2.99，連現在開不開都看得到。'},
-      cn: {h: '柜子定下来了，柜子外面的时间还没。',
+           s2: '車站周邊走路可到的 109 處全部免費，連現在開不開都看得到。'},
+      cn: {h: '柜子定下来了，柜子外面的时间也能免费安排。',
            s1: '{box} 柜，{hours} 小时 {price}，行李放好就空手。',
-           s2: '车站周边走路可到的 100 处上锁地点，24 小时 $2.99，连现在开不开都看得到。'},
-      es: {h: 'La taquilla ya está decidida. Las horas a su alrededor, no.',
+           s2: '车站周边走路可到的 109 处全部免费，连现在开不开都看得到。'},
+      es: {h: 'La taquilla ya está decidida. Las horas alrededor son gratis de planear.',
            s1: 'Taquilla {box}, {price} por {hours} h: maleta guardada y manos libres.',
-           s2: 'Los 100 lugares cerrados a un paseo de la estación son $2.99 por 24 horas, con cuáles están abiertos ahora mismo.'}
+           s2: 'Los 109 lugares a un paseo de la estación están abiertos y gratis, con cuáles están abiertos ahora mismo.'}
     },
     'night-arrival': {
-      en: {h: 'Your last connection is on screen. The evening around it is not.',
+      en: {h: 'Your last connection is on screen. The evening around it is free.',
            s1: 'Whatever you catch, you sleep around {area}.',
-           s2: 'A 24-hour pass opens the 100 places whose hours were checked this morning — including the ones still open when you drop the bag.'},
-      ja: {h: '最後の手段は出ました。その夜の中身は、まだです。',
+           s2: 'The 109 places with hours checked this morning are open free — including the ones still open when you drop the bag.'},
+      ja: {h: '最後の手段は出ました。その夜の中身も無料です。',
            s1: '何で市内に出ても、泊まるのは{area}あたり。',
-           s2: '24時間パスなら、今朝確認した100か所の営業時間が開きます。荷物を置いたあとにまだ開いている店も分かります。'},
-      tw: {h: '最後一班車算出來了，那一晚還沒。',
+           s2: '今朝確認した109か所の営業時間が無料で開きます。荷物を置いたあとにまだ開いている店も分かります。'},
+      tw: {h: '最後一班車算出來了，那一晚也免費。',
            s1: '搭上哪一種，睡的地方都在{area}一帶。',
-           s2: '24 小時通行證會打開今早核對過的 100 處營業時間，放下行李後還開著的店也看得到。'},
-      cn: {h: '最后一班车算出来了，那一晚还没。',
+           s2: '今早查核過的 109 處營業時間全部免費，放下行李後還開著的店也看得到。'},
+      cn: {h: '最后一班车算出来了，那一晚也免费。',
            s1: '搭上哪一种，住的地方都在{area}一带。',
-           s2: '24 小时通行证会打开今早核对过的 100 处营业时间，放下行李后还开着的店也看得到。'},
-      es: {h: 'Tu última conexión ya está. La noche a su alrededor, no.',
+           s2: '今早核验过的 109 处营业时间全部免费，放下行李后还开着的店也看得到。'},
+      es: {h: 'Tu última conexión ya está. La noche alrededor es gratis.',
            s1: 'Llegues como llegues, dormirás por {area}.',
-           s2: 'Un pase de 24 horas abre los 100 lugares cuyas horas se comprobaron esta mañana, incluidos los que siguen abiertos cuando dejes la maleta.'}
+           s2: 'Los 109 lugares con el horario comprobado esta mañana están abiertos y gratis, incluidos los que siguen abiertos cuando dejes la maleta.'}
     }
   };
 
@@ -181,13 +155,10 @@
     'text-decoration:none;color:#2b2620;min-height:54px;-webkit-tap-highlight-color:transparent}' +
     '.ktpc-b:active{transform:scale(.997)}' +
     '.ktpc-b.rec{background:#3f6b55;border-color:#3f6b55;color:#fff}' +
-    '.ktpc-l{display:block;font-size:10.6px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#7a8a7f}' +
-    '.ktpc-b.rec .ktpc-l{color:#d6e7dc}' +
-    '.ktpc-b b{display:block;font-size:14.6px;line-height:1.3;font-weight:800;margin-top:3px}' +
+    '.ktpc-b b{display:block;font-size:14.6px;line-height:1.3;font-weight:800}' +
     '.ktpc-b small{display:block;font-size:11.5px;line-height:1.4;color:#6f7c72;margin-top:3px}' +
     '.ktpc-b.rec small{color:#cfe2d6}' +
     '.ktpc-f{margin:10px 0 0;font-size:11.3px;line-height:1.55;color:#7a8a7f}' +
-    '.ktpc-f a{color:#3f6b55;font-weight:800;text-decoration:none;white-space:nowrap}' +
     '@media (max-width:340px){.ktpc-h{font-size:14.8px}.ktpc-b b{font-size:13.8px}}';
 
   /* ---------------------------------------------------------------- helpers */
@@ -215,30 +186,16 @@
     if (l.indexOf('es') === 0) return 'es';
     return 'en';
   }
-  function urls() {
-    var cfg = (window.KTB_PASS && window.KTB_PASS.checkoutUrls) || {};
-    var out = {};
-    for (var k in FALLBACK) out[k] = cfg[k] || FALLBACK[k];
-    return out;
-  }
-  function track(a, tier) {
-    var id = (String(a.href).match(/prod_[A-Za-z0-9]+/) || [])[0] || '';
+  function track(a) {
     var d = {
       tool: a.getAttribute('data-ktb-tool') || '',
-      tier: tier,
       placement: a.getAttribute('data-ktb-placement') || '',
-      product_id: id,
-      value: tier === 'lifetime' ? LIFETIME.list : ({'24h': 2.99, '72h': 4.99, '7d': 6.99}[tier] || 0),
-      currency: 'USD',
       lang: lang(),
       page_path: location.pathname
     };
     try {
-      localStorage.setItem('ktb_last_click', JSON.stringify(Object.assign({ts: Date.now()}, d)));
-    } catch (e) {}
-    try {
       if (typeof window.gtag === 'function' && !/[?&]qa=1(?:&|$)/.test(location.search)) {
-        window.gtag('event', 'pass_cta_click', d);
+        window.gtag('event', 'free_cta_click', d);
       }
     } catch (e) {}
   }
@@ -256,30 +213,21 @@
       var lg = lang();
       var t = c[lg] || c.en;
       var g = L[lg] || L.en;
-      var u = urls();
       var s1 = fill(t.s1, ctx);
       var sub = (s1 ? s1 + ' ' : '') + t.s2;
-
-      var cards = '';
-      for (var i = 0; i < TIERS.length; i++) {
-        var tier = TIERS[i];
-        cards += '<a class="ktpc-b' + tier.cls + '" href="' + esc(u[tier.key]) + '"' +
-          ' target="_blank" rel="noopener"' +
-          ' data-ktb-tool="' + esc(tool) + '"' +
-          ' data-ktb-placement="tool-' + esc(tool) + '-' + tier.key + '">' +
-          '<span class="ktpc-l">' + esc(g['label' + (tier.key === '72h' ? '72' : (tier.key === '7d' ? '7' : '24'))]) + '</span>' +
-          '<b>' + esc(g['btn' + (tier.key === '72h' ? '72' : (tier.key === '7d' ? '7' : '24'))]) + '</b>' +
-          '<small>' + esc(g['note' + (tier.key === '72h' ? '72' : (tier.key === '7d' ? '7' : '24'))]) + '</small></a>';
-      }
 
       box.innerHTML = '<div class="ktpc">' +
         '<p class="ktpc-h">' + esc(t.h) + '</p>' +
         '<p class="ktpc-s">' + esc(sub) + '</p>' +
-        '<div class="ktpc-t">' + cards + '</div>' +
-        '<p class="ktpc-f">' + esc(g.foot) + ' · <a href="' + esc(u.lifetime) + '"' +
-        ' target="_blank" rel="noopener"' +
-        ' data-ktb-tool="' + esc(tool) + '" data-ktb-placement="tool-' + esc(tool) + '-lifetime"' +
-        ' data-ktb-tier="lifetime">' + esc(g.lifetime) + ' →</a></p>' +
+        '<div class="ktpc-t">' +
+        '<a class="ktpc-b rec" href="' + LIST + '" data-ktb-tool="' + esc(tool) +
+        '" data-ktb-placement="tool-' + esc(tool) + '-free-list"><b>' + esc(g.listBtn) +
+        '</b><small>' + esc(g.listNote) + '</small></a>' +
+        '<a class="ktpc-b" href="' + KML + '" download="Korea_Local_Guide_Spots_109.kml"' +
+        ' data-ktb-tool="' + esc(tool) + '" data-ktb-placement="tool-' + esc(tool) + '-free-kml">' +
+        '<b>' + esc(g.kmlBtn) + '</b><small>' + esc(g.kmlNote) + '</small></a>' +
+        '</div>' +
+        '<p class="ktpc-f">' + esc(g.foot) + '</p>' +
         '</div>';
       box.hidden = false;
       box.className = 'ktb-tpc';
@@ -297,12 +245,10 @@
     document.addEventListener('click', function (ev) {
       var a = ev.target;
       while (a && a.nodeType === 1 && a.tagName !== 'A') a = a.parentNode;
-      if (!a || !a.getAttribute || a.href.indexOf('creem.io') === -1) return;
+      if (!a || !a.getAttribute) return;
       var p = a.getAttribute('data-ktb-placement') || '';
       if (p.indexOf('tool-') !== 0) return;
-      var tier = a.getAttribute('data-ktb-tier') ||
-        (p.match(/-(24h|72h|7d|lifetime)$/) || [])[1] || '';
-      track(a, tier);
+      track(a);
     }, true);
 
     /* every tool sets documentElement.lang when the language changes */
@@ -312,8 +258,6 @@
     } catch (e) {}
 
     paint();
-    /* the page rendered its result before this file ran (defer): ask it once for
-       the numbers the copy quotes, then keep asking on every later render. */
     try { window.dispatchEvent(new Event('ktbcta:ready')); } catch (e) {}
   }
 

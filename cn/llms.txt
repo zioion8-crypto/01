@@ -18,7 +18,7 @@
 - [首尔支付宝微信 2026：扫码失败救援・即时退税](https://cn.koreatravelbible.com/alipay-wechat-korea-2026/) — 支付宝（Alipay+）／微信／银联三条独立通道、失败后的三阶处理、地铁闸机不收付款码、Olive Young 即时退税与级距陷阱。
 - [2026 首尔退税：明洞・圣水・Olive Young 现场退](https://cn.koreatravelbible.com/seoul-tax-refund-myeongdong-seongsu-2026/) — 明洞市内退税窗口与营业时间、圣水 Olive Young 柜台退税、级距表、行李寄存格数与价格。
 - [落地前 3 天要做的 5 件事](https://cn.koreatravelbible.com/arrival/) — 电子入境卡（免费、落地前 3 天开放、72 小时有效）、K-ETA、eSIM、AREX、在韩国真能用的地图。
-- [109 处已核实地点地图（简体界面）](https://cn.koreatravelbible.com/hub/nearby/cn/) — 首尔 66・釜山 20・济州 23，按地区与类型筛选；9 处免费全开（第一天路线 7 处，加上釜山国际市场、济州东门市场各 1 处；名称、地址、两个地图链接、营业时间・价格・提示），其余 100 处在这张地图页上只显示地区与类型（该页数据文件不带名称、地址、地图链接），营业时间・价格・本地提示在付费通行证内；/near/ 地区页会写出每处已核实地点的名称。
+- [109 处已核实地点地图（简体界面）](https://cn.koreatravelbible.com/hub/nearby/cn/) — 首尔 66・釜山 20・济州 23，按地区与类型筛选；109 处全部免费全开（名称、地址、两个地图链接、营业时间・价格・提示），109 钉点地图文件也可免费下载：https://koreatravelbible.com/free/Korea_Local_Guide_Spots_109.kml ；/near/ 地区页会写出每处已核实地点的名称。
 - [光化门灯光节・岁末深夜交通（12 月 11 日起）](https://cn.koreatravelbible.com/alerts/) — 每日 06:30 重写的即时页，接运营方原公告；危机页不带任何联盟链接。
 - 免费 A4 一页通 PDF（简体，不用邮箱）：https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf
 - 页面索引：https://cn.koreatravelbible.com/sitemap.xml · https://cn.koreatravelbible.com/sitemap-pseo.xml（长尾 50 个 URL）
@@ -75,4 +75,4 @@ Last verified: 2026-12-14 — 下列每个未另行注明日期的数字都以�
 
 - 不卖门票、不做预约、不提供签证・法律・税务意见；不用注册、没有账号。只在旅客自己选择时才收邮箱：首页与清单页的可选「免费清单」表单（Google 表单），以及用 Creem 购买通行证时的结账页。邮箱只用于那一次发送，可随时写信到 support@koreatravelbible.com 要求删除。
 - 简体中文页面不加载任何广告脚本或联盟追踪脚本（部分页面仅在空闲后加载 Google Analytics 4 统计）；没有外部字体、没有 CDN，中国大陆可直接打开。
-- 不复制 Google 地图的图像、评论、评分或本地向导徽章；地点只写运营方公开的名称、地址与地图链接，营业时间・价格・本地提示在付费通行证内。
+- 不复制 Google 地图的图像、评论、评分或本地向导徽章；地点只写运营方公开的名称、地址与地图链接，营业时间・价格・本地提示免费公开。

@@ -2,10 +2,9 @@
    /tools/day-route/ 안에서만 산다. 홈의 "❤️ Saved (N)" 칩이 보내는 mode=saved 를 받아,
    ktbhub.favs.v1 에 저장된 장소를 권역(grp)으로 묶어 1일·3일·7일 동선을 만든다.
 
-   규칙 (지시 그대로):
-   · 1일 동선은 패스 없이도 완전 무료 — 무료 9곳(1일차 7 + 부산·제주 샘플 2) + 공항·숙소·편명 입력 + 제휴 연결까지.
-   · 2일차부터, 그리고 유료 102곳이 섞인 확장 동선은 72h($4.99)·7d($6.99) 패스에서 열린다.
-   · 유료 장소의 이름·주소·좌표는 패스가 없으면 DOM에 쓰지 않는다 (ktb-pass-ui.js 와 같은 규칙).
+   규칙 (2026-12-14 P1 #111224 로 갱신):
+   · 109곳 전부 무료 — 1일·3일·7일 동선이 모두 패스 없이 열린다. 무료/유료 구분을 두지 않는다.
+   · 2일차 이후 잠금 분기는 남아 있지만 pass 가 항상 true 라 렌더되지 않는다.
    · 제휴 링크는 코드베이스에 이미 있던 검증된 URL 만 쓴다.
 */
 (function () {
@@ -284,7 +283,9 @@
   function load() {
     var v = (window.KTB_ROUTE && window.KTB_ROUTE.v) || '1';
     var a = fetch('../../hub/data/spots.json?v=' + v).then(function (r) { return r.json(); });
-    var b = fetch('../../hub/data/spots.public.json?v=' + v).then(function (r) { return r.json(); }).catch(function () { return null; });
+    /* 2026-12-14: the split public file (9 full + 100 area-only) is no longer read.
+       Every place is free, so the route builder uses the one index for all 109. */
+    var b = Promise.resolve(null);
     Promise.all([a, b]).then(function (res) {
       var d = res[0] || {}, pub = res[1];
       GRP = { ja: (d.groupsJa || {}), tw: (d.groupsZh || {}), cn: (d.groupsCn || {}) };
@@ -293,8 +294,8 @@
           ja: s.ja, kr: s.kr, lat: s.lat, lng: s.lng, naver: s.naver, google: s.google, rain: s.rain ? 1 : 0, night: s.night ? 1 : 0 };
       });
       SPOTS.forEach(function (s) { BYNO[s.no] = s; });
-      var f = (pub && pub.free ? pub.free.map(function (x) { return x.no; }) : FREE_FALLBACK);
-      FREE = {}; f.forEach(function (n) { FREE[n] = 1; });
+      FREE = {};
+      SPOTS.forEach(function (s) { FREE[s.no] = 1; });
       ready = true;
       paint();
     }).catch(function () { ready = true; paint(); });
@@ -476,7 +477,7 @@
       aff.push({ l: t('affCreatrip'), u: creatrip(), p: 'creatrip' });
     }
     var sub = '#' + esc(spotGrp(s)) + (travel ? ' · ' + esc(t('est', { m: dur(travel) })) : '') +
-      (FREE[s.no] ? ' · <span class="kdp-free">' + esc(t('free')) + '</span>' : '');
+      '';
     return stepHTML({ t: mm(time), ic: '📍', ti: esc(name(s)), sub: sub, link: s.naver || s.google, aff: aff });
   }
 
@@ -559,7 +560,7 @@
 
   function build() {
     var saved = favs().filter(function (n) { return BYNO[n]; });
-    var pass = hasPass();
+    var pass = true; /* 2026-12-14 P1: every place and every day is free */
     var freeSpots = saved.filter(function (n) { return FREE[n]; }).map(function (n) { return BYNO[n]; });
     var paidSpots = saved.filter(function (n) { return !FREE[n]; }).map(function (n) { return BYNO[n]; });
     var shown = pass ? freeSpots.concat(paidSpots) : freeSpots;

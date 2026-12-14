@@ -1,0 +1,6 @@
+{
+ "count": 109,
+ "schemaVersion": "rich-v3",
+ "source": "work/spots_109_rich/all_109_merged.json",
+ "note": "One file per place, fetched by the detail sheet when a reader opens that place."
+}

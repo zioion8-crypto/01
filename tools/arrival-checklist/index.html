@@ -299,24 +299,7 @@ li{margin:4px 0}
     <p class="small" style="margin:9px 0 0" data-i18n="bookRef">Affiliate links (Trip.com): the price you pay is the same, and we may earn a small commission.</p>
   </section>
 
-  <section class="exitb">
-    <p class="exitb-k" data-i18n="exitK">Next step</p>
-    <p class="exitb-t" data-i18n="exitT">Two passes, and the free preview map</p>
-    <p class="exitb-d" data-i18n="exitD">The preview map costs nothing. A time pass opens all 109 places — full entries + the 109-pin map file.</p>
-    <p class="ktb-norefund"><span data-i18n="nrA">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception —</span> <a href="/terms.html#refund" data-i18n="nrB">refund terms</a>.</p>
-    <a data-ktb-placement="tool_result" id="exitPaid" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t" rel="noopener" target="_blank">
-      <b data-i18n="exitPaidT">$4.99 · 1-Tap 109-Spot Naver 72-hour pass</b>
-      <span data-i18n="exitPaidS">109 spots · Naver Map links + Google Maps files · the PDF lists 36 of them</span>
-    </a>
-    <a id="exitMap" href="/free/?utm_source=ktb_tools&amp;utm_medium=banner&amp;utm_campaign=arrival_checklist">
-      <b data-i18n="exitMapT">$0 Free Preview Map</b>
-      <span data-i18n="exitMapS">9 places free — day-1 route + Busan·Jeju · no sign-up</span>
-    </a>
-    <a data-ktb-placement="tool_result" id="exitFull" href="/#ktb-pass" data-ktb-legacy="https://www.creem.io/product/prod_6Djyg7VKiPQwMbplXauout" rel="noopener" target="_blank">
-      <b data-i18n="exitFullT">$6.99 · 7-day pass — all 109 places</b>
-      <span data-i18n="exitFullS">All 109 places for 7 days · full entries + the 109-pin map file · tax included</span>
-    </a>
-  </section>
+  <section id="ktbToolCta" data-ktb-cta="arrival-checklist" hidden></section>
 
   <details>
     <summary data-i18n="f1q">Is a K-ETA needed for a 2027 trip?</summary>
@@ -682,23 +665,24 @@ updateCount();
 <!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
      Pure HTML + CSS: no script, no iframe, no third-party domain, so the
      Simplified Chinese pages and the cn. mirror stay script-free. -->
-<a class="ktb-hb" data-ktb-placement="house-banner-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">
+<a class="ktb-hb" data-ktb-placement="free-109" href="/hub/nearby/">
   <span class="ktb-hb-top">
     <span class="ktb-hb-txt">
-      <span class="ktb-hb-k">24-hour pass · $2.99</span>
-      <b class="ktb-hb-t">Every one of the 109 spots — Seoul, Busan, Jeju — open for 24 hours</b>
-      <span class="ktb-hb-s">Instant browser unlock · no account · tax included</span>
+      <span class="ktb-hb-k">109 places · 39 lines · all free</span>
+      <b class="ktb-hb-t">Seoul, Busan, Jeju — every place open, no sign-up</b>
+      <span class="ktb-hb-s">No pass · no account · the 109-pin map file (.kml) is free too</span>
     </span>
-    <span class="ktb-hb-go">Open all 109 →</span>
+    <span class="ktb-hb-go">Open the 109 →</span>
   </span>
 </a>
 
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and 72-hour passes are sold through Creem.</p>
-  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the optional 24-hour pass from $2.99 and through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261214a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261214a" defer></script>
+<script src="/assets/ktb-tool-pass-cta.js?v=20261214b" defer></script>
 </body>
 </html>

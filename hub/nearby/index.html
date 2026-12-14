@@ -14,8 +14,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfaf7">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>Find nearby: 109 checked places, 9 free (Seoul·Busan·Jeju)</title>
-<meta name="description" content="109 places in Seoul, Busan and Jeju, checked 2026-12-14 — 9 open free including the day-1 route. Hours, prices, filter by area or distance. No account.">
+<title>Find nearby: all 109 checked places, free (Seoul·Busan·Jeju)</title>
+<meta name="description" content="All 109 places in Seoul, Busan and Jeju, checked 2026-12-14 — every one open free with hours, prices and both map links. Filter by area or distance. No account.">
 <link rel="canonical" href="https://koreatravelbible.com/hub/nearby/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/nearby/">
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/nearby/ja/">
@@ -42,6 +42,7 @@
 <link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-pass.css?v=20261214a">
+<link rel="stylesheet" href="/assets/ktb-free-open.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-spot-detail.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261214a">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261214a">
@@ -127,7 +128,7 @@
     </div>
     <p class="kicker" data-i18n="nb.kicker">Korea Travel Bible Hub · Find nearby</p>
     <h1 data-i18n="nb.h1">Find nearby</h1>
-    <p class="sub" data-i18n="nb.sub">Seoul, Busan and Jeju: <b>109 places</b>, <b>9 open free</b>, the other 100 with a pass — last checked <b id="covDate">2026-12-14</b>.</p>
+    <p class="sub" data-i18n="nb.sub">Seoul, Busan and Jeju: <b>109 places, all open in full and free</b> — hours, prices, the queue, the photo spot and how to pay — last checked <b id="covDate">2026-12-14</b> (101 daily, the other 8 street-level anchors weekly).</p>
   </div>
 </header>
 
@@ -232,7 +233,7 @@
 .ktb-verify .ktb-verify-2{margin:5px 0 0;font-size:11.6px;color:#6b6257}
 @media (prefers-color-scheme:dark){.ktb-verify{background:#221d18;border-color:#463a2c;color:#d8cdc0}.ktb-verify b{color:#f3ece3}.ktb-verify .ktb-verify-2{color:#b3a696}}
 </style>
-    <p class="lk-note" id="lockNote"></p>
+    
   <details class="card nb-about" id="about">
     <summary><b data-i18n="nb.aboutT">What is open free, and how we check it</b></summary>
     <div class="nb-about-in">
@@ -348,7 +349,7 @@
     <details class="d1-urld"><summary>Or copy this link:</summary><input type="text" readonly value="https://koreatravelbible.com/hub/nearby/?course=day1#day1" aria-label="Or copy this link:"></details>
   </div>
   <p class="d1-warn">⚠️ Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day, but it is closed for renovation from January to March 2027 — the tower's own notice, and the cable car and the lock terrace are not part of it.</p>
-  <p class="d1-up">The other 100 of the 109 places open with a pass: 24h $2.99 · 72h $4.99 · 7 days $6.99. <a href="/#ktb-pass">See the passes ↗</a></p>
+  <p class="d1-up">The other 102 places are open too, free: hours, prices, the queue and how to pay on each one. <a href="#mappack">Take all 109 pins with you ↗</a></p>
   <p class="d1-foot">Hours and prices were read off the operator's own page or the operator-run listing on 2026-12-14: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). The observatory's January–March 2027 closure is YTN's notice of 2026-12-03. A holiday can move a closing day — open the map link before you go.</p>
     </div>
   </details>
@@ -388,11 +389,16 @@
 
   <div id="ctaSentinel" aria-hidden="true" style="height:1px"></div>
 
-  <div class="nb-kml" data-ktb-pass-kml></div>
+  <div class="nb-kml"><div class="fo-kml">
+  <p class="fo-kml-t">🗺️ The map file with all 109 pins</p>
+  <p class="fo-kml-b">One file: every place with its hours, the Korean name and both map links. Import it into Google Maps (My Maps) or Google Earth and the pins sit on the map on your phone.</p>
+  <a class="fo-kml-btn" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml" data-ktb-placement="free-kml">Download the 109-pin map file (.kml)</a>
+  <p class="fo-kml-n">Apple Maps cannot open .kml — use Google Maps or a KML viewer. Free to download; please do not repost it as your own.</p>
+</div></div>
   <section class="card mp" id="mappack" aria-labelledby="mpT">
     <p class="mp-k" data-i18n="nb.mpK">The 109 places on a map</p>
     <h2 id="mpT" data-i18n="nb.mpT">All 109 pins, in the map app you already use</h2>
-    <p class="mp-d" data-i18n="nb.mpD">The list above is a preview: the day-1 route in full (7 places), free to read. When you would rather have all 109 pins saved in your own Google or Apple Maps before you leave the hotel (offline, one tap each), that is what the pass is for.</p>
+    <p class="mp-d" data-i18n="nb.mpD">Every one of the 109 places above is open in full — hours, prices, the queue and how to pay. What the map file adds is the pins in your own map app before you leave the hotel.</p>
     <div class="mprev" role="img" data-i18n-aria="nb.mpAria" aria-label="A preview: 109 map pins, Seoul 66, Busan 20 and Jeju 23, each opening Naver Map">
       <span class="g" aria-hidden="true"></span><span class="p " style="left:18%;top:30%"></span><span class="p " style="left:30%;top:52%"></span><span class="p b" style="left:44%;top:24%"></span><span class="p " style="left:52%;top:63%"></span><span class="p y" style="left:38%;top:74%"></span><span class="p " style="left:63%;top:34%"></span><span class="p " style="left:70%;top:55%"></span><span class="p " style="left:78%;top:26%"></span><span class="p b" style="left:84%;top:68%"></span><span class="p " style="left:60%;top:80%"></span><span class="p " style="left:26%;top:64%"></span><span class="p y" style="left:47%;top:44%"></span><span class="p " style="left:56%;top:18%"></span><span class="p " style="left:72%;top:78%"></span><span class="p " style="left:88%;top:44%"></span><span class="p " style="left:34%;top:40%"></span><span class="p " style="left:66%;top:66%"></span><span class="p " style="left:14%;top:72%"></span>
       <span class="c" aria-hidden="true">109</span>
@@ -400,17 +406,8 @@
     </div>
     <p class="mp-cap" data-i18n="nb.mpCap">After you add the file: 109 pins at once — Seoul 66 · Busan 20 · Jeju 23. Each one opens Naver Map.</p>
     <div class="mp-row">
-      <a class="mp-btn free" href="../../free/">The 9 free places ↗</a>
-    </div>
-    <div class="paid">
-      <div class="mp-row" style="margin-top:7px">
-        <a data-ktb-placement="card" class="mp-btn paid" href="/#ktb-pass" target="_blank" rel="noopener sponsored">All 109 places — 72 hours $4.99 <span>tax included · Creem</span></a>
-      </div>
-      <div class="mp-row" style="margin-top:7px">
-        <a data-ktb-placement="card" class="mp-btn starter" href="/#ktb-pass" target="_blank" rel="noopener sponsored">Start small — 24 hours, all 109 places <span>$2.99 · full entries + the 109-pin map file · Creem</span></a>
-      </div>
-    </div>
-    <p class="mp-ref"><span data-i18n="nb.mpRef">Each pin is checked against the operator's own page (VisitKorea and city or district notices where there is none): <b>109 of 109 verified — 101 on 2026-12-14, the remaining 8 street-level anchors weekly</b>. Naver Map is the app <b>56.2% of foreign visitors</b> use for directions (Ministry of Culture, Sports and Tourism · Korea Tourism Organization, 2024).</span> <a href="https://english.visitkorea.or.kr/" target="_blank" rel="noopener">VisitKorea</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1r2q4qi/" target="_blank" rel="noopener">r/koreatravel</a></p>
+      <a class="mp-btn free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">Download the 109-pin map file (.kml) — free ↗</a>
+    </div><p class="mp-ref"><span data-i18n="nb.mpRef">Each pin is checked against the operator's own page (VisitKorea and city or district notices where there is none): <b>109 of 109 verified — 101 on 2026-12-14, the remaining 8 street-level anchors weekly</b>. Naver Map is the app <b>56.2% of foreign visitors</b> use for directions (Ministry of Culture, Sports and Tourism · Korea Tourism Organization, 2024).</span> <a href="https://english.visitkorea.or.kr/" target="_blank" rel="noopener">VisitKorea</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1r2q4qi/" target="_blank" rel="noopener">r/koreatravel</a></p>
   </section>
 
   <!-- KTB-NEARLINKS:START · generated by scripts/build_nearby_links.py from sitemap-pseo.xml + hub/data/spots.json — edit the generator, not this block -->
@@ -487,8 +484,6 @@
 <script src="../lang.js?v=20261214f"></script>
 <script src="../hub.js?v=20261214a"></script>
 <script src="/assets/ktb-pass-config.js?v=20261214a"></script>
-<script src="/assets/ktb-pass-api.js?v=20261214a"></script>
-<script src="/assets/ktb-pass-ui.js?v=20261214c" defer></script>
 <script src="/assets/ktb-spot-detail.js?v=20261214a"></script>
 <script src="nearby.js?v=20261214d"></script>
 <script src="/assets/ktb-pdf-track.js?v=20261214a" defer></script>
@@ -508,21 +503,21 @@
 <!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
      Pure HTML + CSS: no script, no iframe, no third-party domain, so the
      Simplified Chinese pages and the cn. mirror stay script-free. -->
-<a class="ktb-hb" data-ktb-placement="house-banner-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">
+<a class="ktb-hb" data-ktb-placement="free-109" href="/hub/nearby/">
   <span class="ktb-hb-top">
     <span class="ktb-hb-txt">
-      <span class="ktb-hb-k">24-hour pass · $2.99</span>
-      <b class="ktb-hb-t">Every one of the 109 spots — Seoul, Busan, Jeju — open for 24 hours</b>
-      <span class="ktb-hb-s">Instant browser unlock · no account · tax included</span>
+      <span class="ktb-hb-k">109 places · 39 lines · all free</span>
+      <b class="ktb-hb-t">Seoul, Busan, Jeju — every place open, no sign-up</b>
+      <span class="ktb-hb-s">No pass · no account · the 109-pin map file (.kml) is free too</span>
     </span>
-    <span class="ktb-hb-go">Open all 109 →</span>
+    <span class="ktb-hb-go">Open the 109 →</span>
   </span>
 </a>
 
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and 72-hour passes are sold through Creem.</p>
-  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the optional 24-hour pass from $2.99 and through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261214a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261214a" defer></script>

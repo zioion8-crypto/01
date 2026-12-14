@@ -27,10 +27,9 @@
        (hub/data/spot-closures.json); "day" is the date the reader picked (YYYY-MM-DD)
        or null for "any day". Nothing is dimmed until a date is chosen. */
     clos: null, day: null, closedN: 0, pickOpen: false,
-    /* 2026-12-05 — one place per area is free to open; the rest render as a 🔒
-       card that shows the area, the category and the day it was checked, and
-       opens the unlock panel instead of the place. The free set lives in
-       spots.json meta.freePreview so the data and the page cannot drift. */
+    /* 2026-12-05 — one place per area used to be free and the rest rendered as a 🔒
+       card with an unlock panel. Since 2026-12-14 P1 (#111224) every place is free:
+       the list carries no free set at all, so nothing here can lock a row again. */
     free: {}, freeN: 0, lockedN: 0, lockOpen: null
   };
 
@@ -212,20 +211,13 @@
   loadClosures();
   restoreDay();
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
-     (force-cache used to hand back the previous spots.json for hours). */
-  fetch(DATA + ((window.KTB_PASS && (window.KTB_PASS.mode === 'mock' || window.KTB_PASS.mode === 'live'))
-      ? 'spots.public.json?v=20261214d' : 'spots.json?v=20261214d'))
+     (force-cache used to hand back the previous spots.json for hours).
+     2026-12-14 P1 (#111224): all 109 places are free, so the page always reads the full
+     index (spots.json). The split file that carried nine full records and 100 area-only
+     rows is gone from this path; a pass token no longer changes what is listed. */
+  fetch(DATA + 'spots.json?v=20261214e')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
-      /* 2094 C: spots.public.json splits free(9, full) / locked(100, meta
-         only). Normalize to the spots.json shape; locked rows carry no
-         name/address/map link, so locked cards stay name-free in the DOM. */
-      if (!data.spots && (data.free || data.locked)) {
-        data.spots = (data.free || []).concat(data.locked || []);
-        data.meta = data.meta || {};
-        data.meta.freePreview = { free: (data.free || []).map(function (x) { return x.no; }),
-          count: (data.free || []).length };
-      }
       st.all = data.spots || [];
       st.groups = data.groups || {};
       st.gcn = data.groupsCn || {};
@@ -233,13 +225,7 @@
       st.gja = data.groupsJa || {};
       st.cov = (data.meta && data.meta.verifiedCoverage) ||
         (data.meta && data.meta.verifiedDate ? { date: data.meta.verifiedDate } : null);
-      var fp = (data.meta && data.meta.freePreview) || null;
-      if (fp && fp.free) {
-        st.free = {};
-        fp.free.forEach(function (n) { st.free[n] = true; });
-        st.freeN = fp.count || fp.free.length;
-        st.lockedN = (data.spots || []).length - fp.free.length;
-      }
+      /* no freePreview: every place in the list is open to everyone (2026-12-14 P1) */
       st.ready = true;
       buildChips();
       buildAreas();
@@ -253,7 +239,6 @@
       H.gate($('#moneyHost'), $('#ctaSentinel'), [el.locate, el.areaBtn, el.q, el.city, el.area, el.sort, el.saved, el.list]);
       render();
       window.addEventListener('hashchange', jumpSpot);
-      syncPass();
     })
     .catch(function () {
       /* The data file did not arrive (a blocked request, an offline moment, an in-app
@@ -561,17 +546,13 @@
       lang: H.lang() === 'zh' ? 'zh' : H.lang(),
       groupName: grpName(s.grp),
       lookup: byNo,
+      loadRich: loadRich,
       onFav: function (no, on) {
         if (on) st.favs[no] = true; else delete st.favs[no];
         var b = el.list && el.list.querySelector('.fav[data-no="' + no + '"]');
         if (b) b.setAttribute('aria-pressed', on ? 'true' : 'false');
         saveFavs();
         if (st.savedOnly) render();
-      },
-      onLocked: function (no) {
-        var li = el.list && el.list.querySelector('li.spot[data-no="' + no + '"]');
-        var rec = byNo(no);
-        if (li && rec) { li.scrollIntoView({ block: 'center' }); toggleUnlock(li, rec); }
       }
     });
   }
@@ -580,57 +561,27 @@
     if (li) li.scrollIntoView({ block: 'center' });
   }
   function toggleUnlock(li, s) {
+    /* kept only so a stale deep link cannot throw: nothing is locked any more. */
     if (!li || !s) return;
-    var open = li.querySelector('.lk');
-    if (open) { open.parentNode.removeChild(open); return; }
-    H.qsa('.lk', el.list).forEach(function (n) { n.parentNode.removeChild(n); });
-    li.insertAdjacentHTML('beforeend', unlockPanel(s));
-    H.track('lock_open', { tool: 'nearby', city: s.city, area: s.grp });
   }
 
-  /* ---------- an active pass unlocks all 109 (2104 §3) ----------
-     spots.public.json carries the nine free places in full and the rest as area
-     metadata only, so a locked name never reaches the DOM. When the pass token is
-     valid the Worker's /pass/spots (KV, the 100 in full) is merged in here: the
-     same cards then render as places, and every card opens its detail sheet. */
-  function syncPass() {
-    var api = window.KTBPassApi;
-    if (!api || !api.config || api.config().mode === 'off') return;
-    api.verify({ retries: false }).then(function (res) {
-      var open = res && (res.state === 'active' || res.state === 'expiring' || res.state === 'lifetime');
-      if (!open) return null;
-      return api.spots().then(function (data) {
-        var list = Array.isArray(data) ? data : (data && Array.isArray(data.spots) ? data.spots : null);
-        if (!list || !list.length) return null;
-        mergePass(list);
-        return null;
-      });
-    }).catch(function () { /* a locked or offline pass leaves the free preview as it is */ });
-  }
-  function mergePass(list) {
-    var idx = {};
-    st.all.forEach(function (x, i) { idx[x.no] = i; });
-    var merged = 0;
-    list.forEach(function (p) {
-      if (!p || typeof p.no !== 'number' || idx[p.no] == null) return;
-      var base0 = st.all[idx[p.no]];
-      var rec = {};
-      for (var k in base0) rec[k] = base0[k];
-      for (var k2 in p) rec[k2] = p[k2];
-      if (p.name && typeof p.name === 'object') {
-        ['en', 'cn', 'zh', 'ja', 'kr'].forEach(function (l) { if (p.name[l]) rec[l] = p.name[l]; });
-      }
-      /* the public row said locked; this one came through a valid pass */
-      delete rec.locked;
-      st.all[idx[p.no]] = rec;
-      merged++;
-    });
-    if (!merged) return;
-    st.free = {};
-    st.all.forEach(function (x) { st.free[x.no] = true; });
-    st.freeN = 0; st.lockedN = 0;
-    if (el.lockNote) el.lockNote.hidden = true;
-    render();
+  /* ---------- the place detail body (2026-12-14 P1) ----------
+     The list index carries name, area, address and map links; the checked body —
+     hours, price, solo dining, tips, sources, in en/ja/tw/cn/es — is one small file
+     per place under hub/data/rich/. It is fetched the first time the reader opens
+     that place, so a phone downloads 14 KB for the place it is actually looking at
+     instead of a 1.7 MB bundle. A failed request leaves the index record readable. */
+  var richCache = {};
+  function loadRich(no) {
+    if (richCache[no]) return Promise.resolve(richCache[no]);
+    return fetch(DATA + 'rich/' + no + '.json?v=20261214a')
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) {
+        var rich = (d && d.rich) || null;
+        if (rich) richCache[no] = rich;
+        return rich;
+      })
+      .catch(function () { return null; });
   }
 
   function bind() {
@@ -749,14 +700,6 @@
     });
 
     el.list.addEventListener('click', function (e) {
-      var lock = e.target.closest('[data-lk]');
-      if (lock) {
-        var li0 = lock.closest('li.spot');
-        var s0 = byNo(Number(lock.getAttribute('data-lk')));
-        if (!s0) return;
-        toggleUnlock(li0, s0);
-        return;
-      }
       var fav = e.target.closest('.fav');
       if (fav) {
         var no = Number(fav.getAttribute('data-no'));
@@ -775,7 +718,6 @@
       var n = Number(li.getAttribute('data-no'));
       var sp = byNo(n);
       if (!sp) return;
-      if (li.classList.contains('locked') || (st.freeN && !st.free[n])) { toggleUnlock(li, sp); return; }
       openDetail(sp);
     });
   }
@@ -1097,18 +1039,9 @@
       });
     }
 
-    /* The free preview leads the default order (2097 D). The market sort puts the
-       guide-route picks first, and almost all of those picks sit behind the lock, so
-       the first screen used to be twelve locked cards and the seven open places fell
-       to slots 28–48. Until a pass opens everything (freeN === all), the seven open
-       places take the first block in the course order they already had, and the
-       locked cards follow. The reader picks A–Z or nearest on purpose, so those two
-       sorts are left alone. */
-    if (st.freeN && st.freeN < st.all.length && (st.sort === 'market' || st.sort === 'area')) {
-      var open = [], rest = [];
-      rows.forEach(function (s) { (st.free[s.no] ? open : rest).push(s); });
-      rows = open.concat(rest);
-    }
+    /* The free preview led the default order (2097 D) back when nine places were open.
+       Since 2026-12-14 every place is free, so the market and area sorts run straight
+       down their own course order with nothing pulled to the front. */
 
     /* with a date chosen, the shut places come first: the line under the filter then
        counts exactly what the reader sees at the top of the list */
@@ -1136,9 +1069,6 @@
           (hol ? ' <span class="day-hol">' + H.esc(T('nb.dayHol', { h: holidayName(hol) })) + '</span>' : '');
       }
     }
-    if (el.lockNote && st.freeN) {
-      el.lockNote.textContent = T('nb.lockNote', { f: st.freeN, t: st.all.length });
-    }
     el.sorted.textContent = st.sort === 'near' ? T('nb.sortedNear')
       : (st.sort === 'az' ? T('nb.sortedAz')
       : (st.sort === 'market' && st.market ? (st.market.sortLabel || T('nb.sortedArea')) : T('nb.sortedArea')));
@@ -1162,32 +1092,10 @@
     jumpSpot();
   }
 
-  /* ---------- the locked card ----------
-     Area, category, distance and the verification date stay readable: that is the
-     preview. The name, the Korean name, the address and both map links are what
-     the packs carry, so they never reach the DOM here. */
-  function lockedCard(s) {
-    var d = st.dist && st.dist[s.no];
-    /* the lock hides the name, not the fact that its gate is shut on the chosen day */
-    var cl = st.day ? closureOf(s, st.day) : null;
-    return '<li class="spot locked' + (cl ? ' shut' : '') + '" data-no="' + s.no + '">' +
-      '<div class="top">' +
-      '<span class="cat">' + H.esc(catName(s.cat)) + '</span>' +
-      (cl ? '<span class="cl-badge">' + H.esc(closureLabel(cl)) + '</span>' : '') +
-      '<span class="lk-badge" aria-hidden="true">🔒</span>' +
-      '' +
-      '</div>' +
-      '<h3 class="lk-name">' + H.esc(grpName(s.grp)) + '</h3>' +
-      '<p class="lk-hint">' + T('lk.hint', { a: H.esc(grpName(s.grp)), c: H.esc(catName(s.cat)), d: H.esc(s.verified || (st.cov && (st.cov.date || st.cov.checkedDate)) || '') }) + '</p>' +
-      /* a dated operational notice stays visible as a hint — season over, service
-         suspended — without the name it belongs to: travellers should not walk to a
-         place whose fountain or shuttle stopped for the winter. */
-      (s.notice ? '<p class="lk-ntc">' + T(noticeHintKey(s.notice)) + '</p>' : '') +
-      '<p class="lk-open"><button class="btn ghost small lkbtn" type="button" data-lk="' + s.no + '">' +
-      T('nb.lockBtn') + '</button></p>' +
-      '</li>';
-  }
-
+  /* ---------- the place card ----------
+     2026-12-14 P1: there is no locked row any more — every place carries its
+     photo, name, Korean name, address and both map links, and opens its body. */
+  function card(s) {
   function noticeHintKey(n) {
     if (n.kind === 'season-ended') return 'ntc.season';
     /* an event the place hosts is neither a warning nor a service change: it gets
@@ -1202,19 +1110,9 @@
     return 'ntc.generic';
   }
 
-  function unlockPanel(s) {
-    var n = 0;
-    st.all.forEach(function (x) { if (x.grp === s.grp && !st.free[x.no]) n++; });
-    return H.unlock('nearby', {
-      city: s.city, area: grpName(s.grp), n: n,
-      free: st.freeN, total: st.all.length, d: s.verified || (st.cov && (st.cov.date || st.cov.checkedDate)) || ''
-    });
-  }
-
   /* 2026-12-12 #100825: the home card feed links a place as /hub/nearby/#spot-4.
-     The first twelve cards hold the free seven, so the target is already painted; put it
-     in the middle of the screen and ring it for a moment so the jump lands on something
-     the reader can see. */
+     Put the target in the middle of the screen and ring it for a moment so the jump
+     lands on something the reader can see. */
   function jumpSpot() {
     var m = /^#spot-(\d+)$/.exec(location.hash || '');
     if (!m) return;
@@ -1222,7 +1120,7 @@
     var li = el.list && el.list.querySelector('li.spot[data-no="' + m[1] + '"]');
     if (!li) {
       /* a linked place that sits past the first twelve cards: show the whole list
-         once so the jump lands on it (a locked one then opens its pass note). */
+         once so the jump lands on it */
       if (st.sdExpandFor !== m[1]) {
         st.sdExpandFor = m[1];
         if (st.shown < st.all.length) { st.shown = st.all.length; render(); }
@@ -1236,25 +1134,15 @@
     clearTimeout(st.hlT);
     st.hlT = setTimeout(function () { li.classList.remove('hl'); }, 3400);
     /* 2104 #102709: a home card links here, and the reader came for the place, not the
-       list. Open the detail sheet once per link — a locked place opens its pass note. */
+       list. Open the detail sheet once per link. */
     var s = byNo(no);
     if (!s) return;
-    if (li.classList.contains('locked') || (st.freeN && !st.free[no])) {
-      /* the lock note can be wiped by a later repaint (closures, picks); put it back */
-      if (st.sdJumped === no && li.querySelector('.lk')) return;
-      st.sdJumped = no;
-      toggleUnlock(li, s);
-      return;
-    }
     if (st.sdJumped === no) return;
     st.sdJumped = no;
     openDetail(s);
   }
 
   function card(s) {
-    /* the lock owns the DOM of every unpaid row: no photo, no name, no address.
-       Only a card the reader may open carries the owner photo (2026-12-13 #107227). */
-    if (st.freeN && !st.free[s.no]) return lockedCard(s);
     var d = st.dist && st.dist[s.no];
     var pk = st.pickBy[s.no];
     var pkTag = '';

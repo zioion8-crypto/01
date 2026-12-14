@@ -512,20 +512,7 @@ font-size:12px;color:var(--ink2);line-height:1.5}
     <p class="src" data-i18n="nb5Src">Checked 7 December 2026 against Seoul Metropolitan Government (owl buses), Incheon International Airport (night coaches, fares, times), Seoul Metro's locker data and the T-Luggage operator page. Times, terminals and rates change by announcement — the operator's page is the final word.</p>
   </section>
 
-  <section class="exitb">
-    <p class="exitb-k" data-i18n="exitK">Next step</p>
-    <p class="exitb-t" data-i18n="exitT">Two ways to take it with you</p>
-    <p class="exitb-d" data-i18n="exitD">A time pass opens all 109 places — each one in Naver Map with one tap, hours and prices included.</p>
-    <p class="ktb-norefund"><span data-i18n="nrA">Digital file: because it is a download, it cannot be refunded once you have it. A corrupted file or a duplicate charge is the exception —</span> <a href="/terms.html#refund" data-i18n="nrB">refund terms</a>.</p>
-    <a data-ktb-placement="tool-subway-cost-calc-72h" id="exitPaid" href="https://www.creem.io/payment/prod_2oLSTfGdGMXq5vryOHTvOo" rel="noopener" target="_blank">
-      <b data-i18n="exitPaidT">$4.99 · 72-hour pass — all 109 places</b>
-      <span data-i18n="exitPaidS">All 109 places for 72 hours · full entries + the 109-pin map file</span>
-    </a>
-    <a data-ktb-placement="tool-subway-cost-calc-7d" id="exitFull" href="https://www.creem.io/payment/prod_2HXqrS7CNPesKZrEXefVbn" rel="noopener" target="_blank">
-      <b data-i18n="exitFullT">$6.99 · 7-day pass — all 109 places</b>
-      <span data-i18n="exitFullS">All 109 places for 7 days · full entries + the 109-pin map file · tax included</span>
-    </a>
-  </section>
+  <section id="ktbToolCta" data-ktb-cta="subway-cost-calc" hidden></section>
 
   <details>
     <summary data-i18n="f1q">Why is the Climate Card not always the answer?</summary>
@@ -1354,21 +1341,21 @@ window.addEventListener("ktbcta:ready",function(){ try{ render(); }catch(e){} })
 <!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
      Pure HTML + CSS: no script, no iframe, no third-party domain, so the
      Simplified Chinese pages and the cn. mirror stay script-free. -->
-<a class="ktb-hb" data-ktb-placement="house-banner-24h" href="https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV" target="_blank" rel="noopener">
+<a class="ktb-hb" data-ktb-placement="free-109" href="/hub/nearby/">
   <span class="ktb-hb-top">
     <span class="ktb-hb-txt">
-      <span class="ktb-hb-k">24-hour pass · $2.99</span>
-      <b class="ktb-hb-t">Every one of the 109 spots — Seoul, Busan, Jeju — open for 24 hours</b>
-      <span class="ktb-hb-s">Instant browser unlock · no account · tax included</span>
+      <span class="ktb-hb-k">109 places · 39 lines · all free</span>
+      <b class="ktb-hb-t">Seoul, Busan, Jeju — every place open, no sign-up</b>
+      <span class="ktb-hb-s">No pass · no account · the 109-pin map file (.kml) is free too</span>
     </span>
-    <span class="ktb-hb-go">Open all 109 →</span>
+    <span class="ktb-hb-go">Open the 109 →</span>
   </span>
 </a>
 
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
   <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides and 72-hour passes are sold through Creem.</p>
-  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the optional 24-hour pass from $2.99 and through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261214a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261214a" defer></script>

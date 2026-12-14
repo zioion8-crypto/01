@@ -17,35 +17,35 @@
     en: [
       ['🏠', 'Home', 'Korea Travel Bible home'],
       ['✈️', 'Booking', 'Book the flight, the bed, the table'],
-      ['📍', 'Map', 'One free place per area — 109 in the packs'],
+      ['📍', 'Map', 'All 109 places — free, no sign-up'],
       ['🚇', 'Fares', 'Airport and subway fare calculator'],
       ['🗣️', 'Order', 'Korean order card to show the staff']
     ],
     ja: [
       ['🏠', 'ホーム', 'Korea Travel Bible ホーム'],
       ['✈️', '予約', '航空券・宿・席の予約'],
-      ['📍', '地図', '1日目ルート無料・109か所はパック'],
+      ['📍', '地図', '109か所すべて無料・登録不要'],
       ['🚇', '運賃計算', '空港・地下鉄の運賃計算'],
       ['🗣️', '注文', '見せる韓国語オーダーカード']
     ],
     tw: [
       ['🏠', '首頁', 'Korea Travel Bible 首頁'],
       ['✈️', '預約', '機票・住宿・候位'],
-      ['📍', '地圖', '第一天路線免費・109 處在付費組合'],
+      ['📍', '地圖', '109 處全部免費・免註冊'],
       ['🚇', '票價計算', '機場・地鐵票價計算'],
       ['🗣️', '點餐', '給店員看的韓語點餐卡']
     ],
     cn: [
       ['🏠', '首页', 'Korea Travel Bible 首页'],
       ['✈️', '预订', '机票・住宿・候位'],
-      ['📍', '地图', '第一天路线免费・109 处在付费组合'],
+      ['📍', '地图', '109 处全部免费・免注册'],
       ['🚇', '票价计算', '机场・地铁票价计算'],
       ['🗣️', '点餐', '给店员看的韩语点餐卡']
     ],
     es: [
       ['🏠', 'Inicio', 'Inicio de Korea Travel Bible'],
       ['✈️', 'Reservas', 'Vuelo, hotel y mesa'],
-      ['📍', 'Mapa', 'Uno gratis por zona · 109 en los packs'],
+      ['📍', 'Mapa', 'Los 109 lugares, gratis y sin registro'],
       ['🚇', 'Tarifas', 'Calculadora de tarifas de aeropuerto y metro'],
       ['🗣️', 'Pedir', 'Tarjeta coreana para pedir']
     ]
@@ -78,7 +78,7 @@
          ['🧰', '工具', '预订、票价、点餐卡等'],
          ['🎫', '通行证', 'Korea Travel Bible 通行证']],
     es: [['🏠', 'Inicio', 'Inicio de Korea Travel Bible'],
-         ['📍', 'Mapa', 'El pase de 72 horas — los 109 lugares'],
+         ['📍', 'Mapa', 'Los 109 lugares, gratis'],
          ['🧰', 'Herramientas', 'Reservas, tarifas, tarjeta para pedir y más'],
          ['🎫', 'Pase', 'Pase Korea Travel Bible']]
   };

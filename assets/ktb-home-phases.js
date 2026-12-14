@@ -1,14 +1,13 @@
-/* KTB home 3-phase reorganization + pass copy swap (2094 C).
-   Renders ONLY when PASS_MODE is mock/live; with mode 'off' this file
-   does nothing and the home stays exactly as today (rollback = off).
+/* KTB home 3-phase reorganization (2094 C).
+   2026-12-14 P1 (#111224): this block used to render only while the pass was on,
+   because its first row was a "Get the pass" link. Every place is free now, so the
+   three phases render always and the pass row is a free link to the 109 places.
    Phases: before departure -> just landed -> in the city, max 3 actions
    per phase (2091 A-5). Copy swap replaces the old free/paid wording
    (old free/locked counts and prices) with the pass wording
    in the DOM text only. */
 (function () {
   'use strict';
-  var cfg = window.KTB_PASS || {};
-  if (cfg.mode !== 'mock' && cfg.mode !== 'live') return;
 
   var lang = (document.documentElement.lang || 'en').toLowerCase();
   if (lang.indexOf('ja') === 0) lang = 'ja';
@@ -21,27 +20,27 @@
   var T = {
     en: { phases: ['Before you fly', 'Just landed', 'In the city'],
       items: [
-        [['Arrival checklist', L + '/tools/arrival-checklist/'], ['Get the pass', '#ktb-pass']],
+        [['Arrival checklist', L + '/tools/arrival-checklist/'], ['109 places — free', '#ktb-pass']],
         [['Airport transfer', '/tools/airport-transfer/'], ['Subway cost calculator', '/tools/subway-cost-calc/'], ['Live alerts', '/alerts/']],
         [['109 verified places', '/hub/nearby/'], ['Day route builder', '/tools/day-route/'], ['Korean phrases', '/hub/speak/']]] },
     ja: { phases: ['出発前', '到着直後', 'ソウル市内'],
       items: [
-        [['到着チェックリスト', L + '/tools/arrival-checklist/'], ['パスを購入', '#ktb-pass']],
+        [['到着チェックリスト', L + '/tools/arrival-checklist/'], ['109か所 — 無料', '#ktb-pass']],
         [['空港からの移動', '/tools/airport-transfer/'], ['地下鉄料金計算', '/tools/subway-cost-calc/'], ['リアルタイム情報', '/alerts/']],
         [['検証済み109スポット', '/hub/nearby/'], ['1日ルート作成', '/tools/day-route/'], ['韓国語フレーズ', '/hub/speak/']]] },
     tw: { phases: ['出發前', '抵達後', '首爾市區'],
       items: [
-        [['抵達清單', L + '/tools/arrival-checklist/'], ['購買通行證', '#ktb-pass']],
+        [['抵達清單', L + '/tools/arrival-checklist/'], ['109 處 — 免費', '#ktb-pass']],
         [['機場交通', '/tools/airport-transfer/'], ['地鐵費用計算', '/tools/subway-cost-calc/'], ['即時通知', '/alerts/']],
         [['109個驗證地點', '/hub/nearby/'], ['一日路線規劃', '/tools/day-route/'], ['韓語會話', '/hub/speak/']]] },
     cn: { phases: ['出发前', '抵达后', '首尔市区'],
       items: [
-        [['抵达清单', L + '/tools/arrival-checklist/'], ['购买通行证', '#ktb-pass']],
+        [['抵达清单', L + '/tools/arrival-checklist/'], ['109 处 — 免费', '#ktb-pass']],
         [['机场交通', '/tools/airport-transfer/'], ['地铁费用计算', '/tools/subway-cost-calc/'], ['实时提醒', '/alerts/']],
         [['109个验证地点', '/hub/nearby/'], ['一日路线规划', '/tools/day-route/'], ['韩语会话', '/hub/speak/']]] },
     es: { phases: ['Antes de volar', 'Al aterrizar', 'En la ciudad'],
       items: [
-        [['Lista de llegada', L + '/tools/arrival-checklist/'], ['Comprar el pase', '#ktb-pass']],
+        [['Lista de llegada', L + '/tools/arrival-checklist/'], ['109 lugares — gratis', '#ktb-pass']],
         [['Traslado del aeropuerto', '/tools/airport-transfer/'], ['Calculadora del metro', '/tools/subway-cost-calc/'], ['Alertas en vivo', '/alerts/']],
         [['109 lugares verificados', '/hub/nearby/'], ['Ruta de un día', '/tools/day-route/'], ['Frases en coreano', '/hub/speak/']]] }
   }[lang];
@@ -96,9 +95,9 @@
     });
   }
 
-  /* Old copy -> pass copy, text nodes only. Numbers follow the design
-     (free 9 / locked 100, tiers $2.99/$4.99/$6.99/$19.99). */
-  var SWAPS = []; /* static copy rewritten in 2096; runtime swaps no longer needed */
+  /* Runtime copy swaps are no longer needed: the page text was rewritten in 2096
+     and again for the free release on 2026-12-14. */
+  var SWAPS = [];
   function swapCopy(root) {
     var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
       acceptNode: function (n) {

@@ -371,10 +371,11 @@
       var chips = '';
       nn.forEach(function (no) {
         var rec = (typeof curOpts.lookup === 'function') ? curOpts.lookup(Number(no)) : null;
-        var locked = rec ? (rec.locked === true || rec.__locked) : true;
-        var label = rec && !locked ? nameOfSpot(rec) : '#' + no + ' · ' + T('needPass');
-        chips += '<button type="button" class="' + (locked ? 'lk' : '') + '" data-sd-near="' + no + '">' +
-          (locked ? '🔒 ' : '') + esc(label) + '</button>';
+        /* 2026-12-14: nothing is locked any more, so a neighbour always reads as
+           its own name; only a place the list does not know keeps a number. */
+        var label = rec ? nameOfSpot(rec) : '#' + no;
+        chips += '<button type="button" class="" data-sd-near="' + no + '">' +
+          esc(label) + '</button>';
       });
       out += sec('📍 ' + esc(T('near')), '<div class="ktb-sd-near">' + chips + '</div>', []);
     }
@@ -406,9 +407,9 @@
       b.addEventListener('click', function () {
         var no = Number(b.getAttribute('data-sd-near'));
         var rec = (typeof curOpts.lookup === 'function') ? curOpts.lookup(no) : null;
-        if (rec && !(rec.locked === true || rec.__locked)) { open(rec, curOpts); return; }
+        if (rec) { open(rec, curOpts); return; }
         close();
-        if (typeof curOpts.onLocked === 'function') curOpts.onLocked(no);
+        if (typeof curOpts.onMissing === 'function') curOpts.onMissing(no);
         else location.hash = '#spot-' + no;
       });
     });
@@ -447,12 +448,46 @@
     });
   }
 
+  /* 2026-12-14 P1 (#111224): every place is free, so the sheet must be able to
+     open all 109. The card list carries the index record only; the body (hours,
+     price, tips, sources, in five languages) comes from one small file per place,
+     fetched the first time that place is opened — a 14 KB request instead of a
+     1.7 MB bundle on a phone. The sheet paints at once with what it has and
+     upgrades in place when the body arrives; a failed fetch leaves the index
+     record on screen, never an error. */
+  var richCache = {};
+  function loadRich(spot, opts) {
+    if (!spot || spot.__rich) return;
+    var no = Number(spot.no);
+    if (!no) return;
+    var fn = opts && opts.loadRich;
+    if (typeof fn !== 'function') return;
+    var done = richCache[no];
+    if (done === 'pending' || done === 'failed') { if (done === 'pending') waitFor(no, spot); return; }
+    richCache[no] = 'pending';
+    Promise.resolve(fn(no)).then(function (rich) {
+      if (!rich || typeof rich !== 'object') { richCache[no] = 'failed'; return; }
+      Object.keys(rich).forEach(function (k) { spot[k] = rich[k]; });
+      spot.__rich = true;
+      richCache[no] = true;
+      if (cur && Number(cur.no) === no && back && !back.hidden) {
+        scroll.innerHTML = build(cur);
+        wire(scroll);
+      }
+    }).catch(function () { richCache[no] = 'failed'; });
+  }
+  /* a second tap while the first request is still out: re-render when it lands
+     (the promise above already refreshes the open sheet, so this is a no-op
+     that keeps a chip tap from being dropped) */
+  function waitFor(no, spot) { if (cur && Number(cur.no) === Number(spot.no)) { /* refreshed by the pending call */ } }
+
   function open(spot, opts) {
     if (!spot) return;
     curOpts = opts || {};
     if (!curOpts.lang) curOpts.lang = (window.HUB && window.HUB.lang ? window.HUB.lang() : 'en');
     cur = spot;
     ensure();
+    loadRich(spot, curOpts);
     lastFocus = document.activeElement;
     scroll.innerHTML = build(spot);
     wire(scroll);
