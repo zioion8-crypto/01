@@ -405,7 +405,22 @@
   }
 
   /* ---------- boot ---------- */
+  /* one card per place, whatever the page shipped: the pre-P2 feed listed
+     Euljiro twice (해피 QA 2026-12-14 P2-HOME-DUP), so a repeat is dropped here
+     as well as in the build — the first card of that place stays, later twins
+     leave the grid, and the saved/route counts never double. */
+  function dedupe() {
+    var seen = {}, drop = 0;
+    Array.prototype.slice.call(document.querySelectorAll('.ktb-fcard[data-no]')).forEach(function (c) {
+      var no = c.getAttribute('data-no');
+      if (seen[no]) { c.parentNode.removeChild(c); drop++; return; }
+      seen[no] = 1;
+    });
+    return drop;
+  }
+
   function boot() {
+    dedupe();
     cards = Array.prototype.slice.call(document.querySelectorAll('.ktb-fcard[data-no]'));
     paintSaved();
     paintSolo();

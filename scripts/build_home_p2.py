@@ -34,8 +34,13 @@ END = '<!-- KTB-P2:HOME-END -->'
 FSTART = '<!-- KTB-P2:FEED-START · 4:5 사진 카드 + 저장→동선 -->'
 FEND = '<!-- KTB-P2:FEED-END -->'
 
-# the twelve cards, in the order the homes show them today
-CARD_NOS = [4, 9, 10, 15, 16, 70, 74, 25, 33, 1, 62, 7]
+# the twelve cards, in the order the homes show them today.
+# 2026-12-14 해피 23:30 QA (P2-HOME-DUP): the pre-P2 feed carried Euljiro Golden
+# Pork Belly Alley twice. The board is keyed by the place number, so the list is
+# de-duplicated here and the first occurrence wins — no locale can render the
+# same place on two cards again.
+CARD_NOS = list(dict.fromkeys([4, 9, 10, 15, 16, 70, 74, 25, 33, 1, 62, 7]))
+assert len(CARD_NOS) == 12, CARD_NOS
 
 HEART = ('<svg class="ic-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
          '<path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 '
