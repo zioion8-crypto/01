@@ -17,7 +17,7 @@ os.environ["LD_LIBRARY_PATH"] = ":".join([
 from playwright.sync_api import sync_playwright  # noqa: E402
 
 FILES = [
- "assets/ktb-day-plan.js", "assets/ktb-home-phases.js", "assets/ktb-pass-config.js",
+ "assets/ktb-day-plan.js", "assets/ktb-home-phases.js", "assets/ktb-home-p2.js", "assets/ktb-pass-config.js",
  "assets/ktb-pass-gate.js", "assets/ktb-spot-detail.js", "assets/ktb-tabbar.js",
  "assets/ktb-tool-pass-cta.js", "hub/nearby/nearby.js", "hub/speak/speak.js",
  "hub/hub.js", "hub/lang.js",
