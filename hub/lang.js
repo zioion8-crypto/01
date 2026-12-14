@@ -1109,7 +1109,7 @@ window.KTB_I18N = {
     'nb.mpCap': 'Al añadir el archivo: los 109 puntos de una vez — Seúl 66 · Busan 20 · Jeju 23. Cada uno abre Naver Map.',
     'nb.mpFree': 'Los 9 gratuitos ↗',
     'nb.mpPaid': '109 pines · gratis · Google Maps o Google Earth',
-    'nb.mpRef': 'Cada punto se revisa en la página del propio operador (VisitKorea y avisos municipales cuando no la hay): <b>109 de 109 comprobados: 105 el 2026-12-15 y los 4 puntos de calle restantes, cada semana</b>. Naver Map es la app que usa el <b>56,2% de los visitantes extranjeros</b> para orientarse (Ministerio de Cultura, Deportes y Turismo · KTO, 2024).',
+    'nb.mpRef': 'Cada punto se revisa en la página del propio operador (VisitKorea y, si no existe, los avisos del municipio): <b>109 de 109 comprobados: 105 el 2026-12-15 y los 4 puntos de calle restantes, cada semana</b>. Naver Map es la app que usa el <b>56,2% de los visitantes extranjeros</b> para orientarse (Ministerio de Cultura, Deportes y Turismo · KTO, 2024).',
     'nb.mpAria': 'Vista previa: 109 puntos en el mapa, Seúl 66, Busan 20 y Jeju 23, cada uno abre Naver Map',
     'nb.cnK': 'Antes del día del aeropuerto',
     'nb.cnT': 'Datos y el trayecto al aeropuerto',
