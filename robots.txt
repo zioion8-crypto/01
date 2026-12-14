@@ -62,6 +62,7 @@ Disallow: /*?discount_code=
 Sitemap: https://koreatravelbible.com/sitemap.xml
 Sitemap: https://koreatravelbible.com/sitemap-pseo.xml
 Sitemap: https://cn.koreatravelbible.com/sitemap.xml
+Sitemap: https://cn.koreatravelbible.com/sitemap-pseo.xml
 
 # /near/... — the per-area long-tail pages (245 pages, five languages; 250 URLs
 # with the /near/ index). They are generated from /hub/data/spots.json every
