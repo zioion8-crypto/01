@@ -2,7 +2,7 @@
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
     "updated": "2026-12-14",
-    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · 14 Dec 18:40 emergency pass: the Line 1 accident between Banghak and Changdong (truck on the overhead line at 16:35, Changdong–Uijeongbu suspended) was added first, so the home line and /alerts/ carry the same news · 14 Dec 21:20 reopening pass: KORAIL finished the repair and line 1 reopened at 21:11, so the banner item now says the line is running again (7 stations) instead of the suspension · 14 Dec 06:30: the Seoul Plaza ice rink (18 Dec) and the airport app-taxi discount (to 31 Dec) joined from the /alerts/ issue rebuilt at 07:57 KST · Seoul Winter Festival venue list added 12 Dec from winterfestival.co.kr (the festival opened 11 Dec; Seoul Light Gwanghwamun and the year-end late-night plan were added 11 Dec from Seoul City releases 2020319 and 2020321)",
+    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · 14 Dec 18:40 emergency pass: the Line 1 accident between Banghak and Changdong (truck on the overhead line at 16:35, Changdong–Uijeongbu suspended) was added first, so the home line and /alerts/ carry the same news · 14 Dec 21:21 reopening pass: KORAIL finished the repair and line 1 reopened at 21:11, so the banner item now says the line is running again (7 stations) instead of the suspension · 14 Dec 06:30: the Seoul Plaza ice rink (18 Dec) and the airport app-taxi discount (to 31 Dec) joined from the /alerts/ issue rebuilt at 07:57 KST · Seoul Winter Festival venue list added 12 Dec from winterfestival.co.kr (the festival opened 11 Dec; Seoul Light Gwanghwamun and the year-end late-night plan were added 11 Dec from Seoul City releases 2020319 and 2020321)",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-14 21:20 KST"
+    "issueChecked": "2026-12-14 21:21 KST"
   },
   "freshness": {
     "id": "checked",
@@ -72,7 +72,7 @@
         "cn": "目前情况",
         "es": "la situación ahora"
       },
-      "source": "Newsis 21:11 and 21:11:54 KST 14 Dec 2026 (recovery complete, trains running again between Changdong and Uijeongbu); KORAIL suspension at 16:35 via Yonhap. Rewritten at the 21:20 KST reopening pass; expires tonight, when the page returns to the day's default notices.",
+      "source": "Newsis 21:11 and 21:11:54 KST 14 Dec 2026 (recovery complete, trains running again between Changdong and Uijeongbu); KORAIL suspension at 16:35 via Yonhap. Rewritten at the 21:21 KST reopening pass; expires tonight, when the page returns to the day's default notices.",
       "when": {
         "en": "Tonight, 21:11",
         "ja": "今夜21:11に再開",
