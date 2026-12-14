@@ -34,16 +34,25 @@
 @media(max-width:768px){
   .ktb-feed-head{padding-right:52px}
 }
-/* The lane costs 52px of the row, and on /es/ the title ("Lugares que explorar")
-   plus "Ver todos ›" plus the toggle already filled all 362px — inside the lane
-   the title would wrap to two lines and push the first card row down 29px. So on
-   phones the head's own "View all ›" folds away: it opens /hub/nearby/<lang>/, the
-   same URL the search form at the top of the screen and the six category chips
-   under the situation chips already open, so no reader loses the way in. */
-@media(max-width:430px){
+/* The lane costs 52px of the row, and on /es/ the title ("Lugares que explorar") plus
+   "Ver todos ›" plus the toggle need 439px together — the widest home row of the six.
+   Inside the lane the title would wrap to two lines and push the first card row down
+   29px, so below 481px the head's own "View all ›" folds away: it opens
+   /hub/nearby/<lang>/, the same URL the search form at the top of the screen and the
+   six category chips under the situation chips already open, so no reader loses the
+   way in. */
+@media(max-width:480px){
   /* three classes: ktb-home-2026.css carries the link's inline-flex and loads
      after this file, so the same selector one class shorter would lose */
   .ktb-feed-head .ktb-feed-acts a.kh-viewall{display:none}
+}
+/* A 360px phone (the common Galaxy width) leaves the head 332px: 50px of lane plus
+   the 96px toggle plus the 10px gap leaves 176px, and "Places checked today" is
+   185.6px at 18px — it would wrap to two lines and push the first card row down
+   24px. One step down in the title keeps it on one line (165px) on both the long
+   English title and the Spanish one. */
+@media(max-width:380px){
+  .ktb-feed-head h2{font-size:16px}
 }
 
 /* ---------- 2 · the cards ---------- */
