@@ -61,14 +61,14 @@ carries unless its own line says otherwise.
 
 ## Editions, cheat sheet and editorial pages (17)
 
-- [首尔地铁・扫码・退税 一页通｜韩国旅行速查表 2026](https://koreatravelbible.com/cheat-sheet/) — 首尔地铁怎么坐、闸机刷不开怎么办、支付宝微信哪条通道能过、退税在柜台退还是机场退、Naver 地图怎么设中文——现场用的韩国旅行速查表，简体中文，离线可存。最后核对 2026-11-28。 (updated 2026-12-13)
+- [首尔地铁・扫码・退税 一页通｜韩国旅行速查表 2026](https://koreatravelbible.com/cheat-sheet/) — 首尔地铁怎么坐、闸机刷不开怎么办、支付宝微信哪条通道能过、退税在柜台退还是机场退、Naver 地图怎么设中文——现场用的韩国旅行速查表，简体中文，离线可存。最后核对 2026-11-28。 (updated 2026-12-14)
 - [Seoul travel 2026: Incheon Airport, T-money, tax refund](https://koreatravelbible.com/en/) — Incheon Airport to Seoul four ways, T-money vs the Climate Card, the ₩15,000 tax refund and what to try when a card fails. Free, no sign-up. Korea Travel Bible. (updated 2026-12-14)
 - [¿Cómo viajar a Corea del Sur gratis? Guía 2026 (K-ETA, Seúl)](https://koreatravelbible.com/es/) — Guía gratis de Corea del Sur 2026: K-ETA exenta hasta 2027, tarjeta de llegada gratis, Climate Card frente a T-money, y mapas, tarifas y frases. (updated 2026-12-14)
-- [Lista para Corea: 3 días antes de volar (gratis)](https://koreatravelbible.com/es/checklist/) — Lista gratis de 12 puntos para los 3 días antes de Corea: K-ETA, eSIM, tarjetas, T-money, medicamentos, hotel en coreano, traslado. Prueba gratis 24 h. (updated 2026-12-12)
+- [Lista para Corea: 3 días antes de volar (gratis)](https://koreatravelbible.com/es/checklist/) — Lista gratis de 12 puntos para los 3 días antes de Corea: K-ETA, eSIM, tarjetas, T-money, medicamentos, hotel en coreano, traslado. Sin registro. (updated 2026-12-12)
 - [Ruta ARMY por Seúl 2026 · 4 paradas sin número coreano (010)](https://koreatravelbible.com/es/ruta-army/) — Ruta ARMY en Seúl: cuatro paradas en metro y sin número 010 — Yoojung Sikdang, The Hyundai Seoul, Naksan Park y Gwangjang Market. Verificado 2026-11-28. (updated 2026-12-14)
-- [Free Seoul map 2026: 9 verified places, day-1 + Busan·Jeju](https://koreatravelbible.com/free/) — 9 verified Korea spots free — the Seoul day-1 route plus one Busan and one Jeju place — with the Korean name and a Naver link. 9 of the 109 places open free. (updated 2026-12-14)
+- [Free Korea map 2026: all 109 verified places, one per area](https://koreatravelbible.com/free/) — All 109 verified Korea places are free — Seoul 66, Busan 20, Jeju 23 — with hours, prices, the Korean name and a Naver link. One card per area plus a free .kml. (updated 2026-12-14)
 - [韓国旅行2026｜空港からソウル・T-money・免税｜ソウル攻略 · Korea Travel Bible](https://koreatravelbible.com/ja/) — 韓国旅行・ソウル旅行の交通・決済・免税を1ページに: AREX 直通13,000ウォン／各駅停車4,750ウォン、気候同行カード、免税15,000ウォン基準、海外カードが使える券売機440台。運営者の公式ページで2026-11-30に再確認。Korea Travel Bible。 (updated 2026-12-14)
-- [韓国出発3日前チェックリスト（無料12項目）](https://koreatravelbible.com/ja/checklist/) — 韓国出発の3日前に確認する12項目：K-ETA、eSIM、決済カード、T-money、変換プラグ、常備薬、ホテル住所の韓国語保存、空港移動、休業日チェック。24時間無料トライアル付き。 (updated 2026-12-12)
+- [韓国出発3日前チェックリスト（無料12項目）](https://koreatravelbible.com/ja/checklist/) — 韓国出発の3日前に確認する12項目：K-ETA、eSIM、決済カード、T-money、変換プラグ、常備薬、ホテル住所の韓国語保存、空港移動、休業日チェック。登録不要。 (updated 2026-12-12)
 - [仁川空港 深夜到着2026｜最終列車22:48・深夜バス](https://koreatravelbible.com/ja/incheon-midnight-transport-2026/) — 仁川空港に22時以降に着いたときの全選択肢：AREX最終T1 22:48・各駅停車T2 23:32／T1 23:38、深夜バスN4路線の時刻と料金、タクシー公式乗り場と深夜割増。確認日 2026-11-28。 (updated 2026-12-13)
 - [韓国 免税・還付2026｜レジで終わる・出国後｜ソウル攻略 · Korea Travel Bible](https://koreatravelbible.com/ja/tax-refund-korea-2026/) — 2026年11月の韓国はレジで即時還付（1店舗₩15,000から・パスポート原本・実質5〜8%）。日本は税込で買って出国時に返金。日韓の順番の違いと実務、失敗7つ。確認日 2026-11-28。 (updated 2026-12-13)
 - [Korea + Japan in one trip 2026: flights, ferry, tax refund](https://koreatravelbible.com/korea-japan/) — Korea and Japan in one trip, checked 2026: ICN–NRT and PUS–FUK LCC fares, the Busan–Hakata ferry, T-money vs Suica and the two tax-refund systems. (updated 2026-12-13)
@@ -95,14 +95,14 @@ carries unless its own line says otherwise.
 
 ## Korea Travel Bible Hub — nearby, around, speak (8)
 
-- [Korea Travel Bible: all 109 verified places, free](https://koreatravelbible.com/) — Korea travel guide 2026: all 109 places in Seoul, Busan and Jeju open free with hours, prices and both map links, 2026 fares, 39 Korean lines, no sign-up. (updated 2026-12-14)
-- [Get around Korea: AREX fares, limousine & night bus](https://koreatravelbible.com/hub/around/) — Incheon Airport to Seoul: both AREX route cards (Express ₩13,000, all-stop ₩4,750) are free, and any two places open a route. Limousines: with the pass. (updated 2026-12-13)
-- [Find nearby: 109 checked places, all free (Seoul·Busan·Jeju)](https://koreatravelbible.com/hub/nearby/) — 109 places in Seoul, Busan and Jeju, checked 2026-12-14 (101 daily, 8 weekly) — every one open in full. Hours, prices, filter by area or distance. No account. (updated 2026-12-14)
-- [首尔・釜山・济州109处｜全部免费](https://koreatravelbible.com/hub/nearby/cn/) — 中国游客常看的中文游记和韩国人真正会去的地方，四季常青＋冬季限定。首尔 66、釜山 20、济州 23 共 109 处，营业时间与价格全部免费公开。可按类型・城市・区域筛选，用当前位置排直线距离。
-- [109 lugares en Seúl, Busan y Jeju — 9 gratis, ruta día 1](https://koreatravelbible.com/hub/nearby/es/) — 109 lugares de Seúl, Busan y Jeju comprobados el 2026-12-14: 9 gratis, ruta del día 1 incluida. Horarios, precios, filtro por zona o distancia. Sin cuenta. (updated 2026-12-14)
-- [ソウル・プサン・チェジュ109か所｜すべて無料](https://koreatravelbible.com/hub/nearby/ja/) — 日本語ガイドの定番と韓国人が実際に行く店を、オールシーズン＋冬の二段で。ソウル66・釜山20・済州23の109か所すべてが、営業時間・料金・行列・支払い方まで無料。種類・都市・エリアで絞り込み、現在地から直線距離。 (updated 2026-12-14)
-- [首爾・釜山・濟州109處｜全部免費](https://koreatravelbible.com/hub/nearby/tw/) — 台灣・香港旅客常看的中文遊記與韓國人真正會去的地方，四季常青＋冬季限定。首爾 66、釜山 20、濟州 23 共 109 處，營業時間與價格全部免費公開。可依類型・城市・區域篩選，用目前位置排直線距離。 (updated 2026-12-14)
-- [Korean lines to speak & show: all 39 phrases, free](https://koreatravelbible.com/hub/speak/) — All 39 reviewed Korean lines are free — restaurant, allergy, taxi, hotel, pharmacy, pay and emergency — in large type. Other 33 in the pass. (updated 2026-12-13)
+- [Korea Travel Bible: 109 places in Korea, all free](https://koreatravelbible.com/) — Korea travel guide 2026, free: all 109 places in Seoul, Busan and Jeju open in full — hours, prices, map links — plus fares and 39 Korean lines. No sign-up. (updated 2026-12-14)
+- [Get around Korea: AREX fares, limousine & night bus](https://koreatravelbible.com/hub/around/) — Incheon Airport to Seoul: both AREX route cards (Express ₩13,000, all-stop ₩4,750) and the limousine rows are free, and any two places open a route. (updated 2026-12-14)
+- [Find nearby: all 109 checked places, free (Seoul·Busan·Jeju)](https://koreatravelbible.com/hub/nearby/) — All 109 places in Seoul, Busan and Jeju, checked 2026-12-14 — every one open free with hours, prices and both map links. Filter by area or distance. No account. (updated 2026-12-14)
+- [首尔・釜山・济州109处｜全部免费](https://koreatravelbible.com/hub/nearby/cn/) — 中国游客常看的中文游记和韩国人真正会去的地方，四季常青＋冬季限定。首尔 66、釜山 20、济州 23 共 109 处，营业时间・价格・排队・怎么付钱全部免费公开。可按类型・城市・区域筛选，用当前位置排直线距离。
+- [109 lugares en Seúl, Busan y Jeju — todos gratis](https://koreatravelbible.com/hub/nearby/es/) — 109 lugares de Seúl, Busan y Jeju comprobados el 2026-12-14: todos abiertos y gratis, con horarios, precios y dos enlaces de mapa. Filtro por zona. Sin cuenta. (updated 2026-12-14)
+- [ソウル・プサン・チェジュ109か所｜すべて無料](https://koreatravelbible.com/hub/nearby/ja/) — 日本語ガイドの定番と韓国人が実際に行く店を、オールシーズン＋冬の二段で。ソウル66・釜山20・済州23の109か所すべてを、営業時間・料金・行列・支払い方まで無料公開。種類・都市・エリアで絞り込み、現在地から直線距離。 (updated 2026-12-14)
+- [首爾・釜山・濟州109處｜全部免費](https://koreatravelbible.com/hub/nearby/tw/) — 台灣・香港旅客常看的中文遊記與韓國人真正會去的地方，四季常青＋冬季限定。首爾 66、釜山 20、濟州 23 共 109 處，營業時間・價格・排隊・怎麼付錢全部免費公開。可依類型・城市・區域篩選，用目前位置排直線距離。 (updated 2026-12-14)
+- [Korean lines to speak & show: all 39 phrases, free](https://koreatravelbible.com/hub/speak/) — All 39 reviewed Korean lines are free — help, the police, a nut allergy, the taxi address, paying by card — in large type. Tap one and turn the screen around. (updated 2026-12-14)
 
 ## Travel alerts — the dated issue timeline (5)
 
@@ -132,56 +132,56 @@ carries unless its own line says otherwise.
 - [Busan on Christmas Day: 5 places open](https://koreatravelbible.com/near/busan/busan-open-christmas/) — 5 places in Busan whose operator publishes them open on Christmas Day, 25 Dec 2026, checked 2026-12-14 — and the ones closed that day. (updated 2026-12-14)
 - [Busan on New Year's Day: 5 places open](https://koreatravelbible.com/near/busan/busan-open-new-years-day/) — 5 places in Busan whose operator publishes them open on New Year's Day, 1 Jan 2027, checked 2026-12-14 — and the ones closed that day. (updated 2026-12-14)
 - [Busan on Seollal: 5 places open](https://koreatravelbible.com/near/busan/busan-open-seollal/) — 5 places in Busan whose operator publishes them open on Seollal, 7 Feb 2027, checked 2026-12-14 — and the ones closed that day. (updated 2026-12-14)
-- [4 checked places · Haeundae & Suyeong, Busan](https://koreatravelbible.com/near/busan/haeundae-suyeong/) — 4 places in Haeundae & Suyeong, Busan, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
-- [3 checked places · Nampo & Jung, Busan](https://koreatravelbible.com/near/busan/nampo-jung/) — 3 places in Nampo & Jung, Busan, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [4 checked places · Haeundae & Suyeong, Busan](https://koreatravelbible.com/near/busan/haeundae-suyeong/) — 4 places in Haeundae & Suyeong, Busan, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
+- [3 checked places · Nampo & Jung, Busan](https://koreatravelbible.com/near/busan/nampo-jung/) — 3 places in Nampo & Jung, Busan, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [9 night spots · Busan](https://koreatravelbible.com/near/busan/night/) — 9 places open into the night in Busan, re-checked on 2026-12-14: name, address and a map link. Hours and prices are open free. (updated 2026-12-14)
 - [5 rainy-day places · Busan](https://koreatravelbible.com/near/busan/rainy-day/) — 5 rainy-day places in Busan, re-checked on 2026-12-14: name, address and a map link. Hours and prices are open free. (updated 2026-12-14)
-- [3 checked places · Seomyeon & Jeonpo, Busan](https://koreatravelbible.com/near/busan/seomyeon-jeonpo/) — 3 places in Seomyeon & Jeonpo, Busan, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
-- [5 checked places · Yeongdo, Busan](https://koreatravelbible.com/near/busan/yeongdo/) — 5 places in Yeongdo, Busan, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [3 checked places · Seomyeon & Jeonpo, Busan](https://koreatravelbible.com/near/busan/seomyeon-jeonpo/) — 3 places in Seomyeon & Jeonpo, Busan, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
+- [5 checked places · Yeongdo, Busan](https://koreatravelbible.com/near/busan/yeongdo/) — 5 places in Yeongdo, Busan, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [3 palaces & views · Yeongdo, Busan](https://koreatravelbible.com/near/busan/yeongdo/culture/) — 3 palaces, views & culture in Yeongdo, Busan, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 
 ### English · Jeju
 
-- [8 checked places · East Jeju, Jeju](https://koreatravelbible.com/near/jeju/east-jeju/) — 8 places in East Jeju, Jeju, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [8 checked places · East Jeju, Jeju](https://koreatravelbible.com/near/jeju/east-jeju/) — 8 places in East Jeju, Jeju, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [6 palaces & views · East Jeju, Jeju](https://koreatravelbible.com/near/jeju/east-jeju/culture/) — 6 palaces, views & culture in East Jeju, Jeju, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
-- [8 checked places · Jeju City, Jeju](https://koreatravelbible.com/near/jeju/jeju-city/) — 8 places in Jeju City, Jeju, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [8 checked places · Jeju City, Jeju](https://koreatravelbible.com/near/jeju/jeju-city/) — 8 places in Jeju City, Jeju, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [4 local food · Jeju City, Jeju](https://koreatravelbible.com/near/jeju/jeju-city/food/) — 4 local food in Jeju City, Jeju, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 - [Jeju on Christmas Day: 5 places open](https://koreatravelbible.com/near/jeju/jeju-open-christmas/) — 5 places in Jeju whose operator publishes them open on Christmas Day, 25 Dec 2026, checked 2026-12-14 — and the ones closed that day. (updated 2026-12-14)
 - [Jeju on New Year's Day: 5 places open](https://koreatravelbible.com/near/jeju/jeju-open-new-years-day/) — 5 places in Jeju whose operator publishes them open on New Year's Day, 1 Jan 2027, checked 2026-12-14 — and the ones closed that day. (updated 2026-12-14)
 - [Jeju on Seollal: 5 places open](https://koreatravelbible.com/near/jeju/jeju-open-seollal/) — 5 places in Jeju whose operator publishes them open on Seollal, 7 Feb 2027, checked 2026-12-14 — and the ones closed that day. (updated 2026-12-14)
 - [3 night spots · Jeju](https://koreatravelbible.com/near/jeju/night/) — 3 places open into the night in Jeju, re-checked on 2026-12-14: name, address and a map link. Hours and prices are open free. (updated 2026-12-14)
 - [7 rainy-day places · Jeju](https://koreatravelbible.com/near/jeju/rainy-day/) — 7 rainy-day places in Jeju, re-checked on 2026-12-14: name, address and a map link. Hours and prices are open free. (updated 2026-12-14)
-- [6 checked places · Seogwipo & Jungmun, Jeju](https://koreatravelbible.com/near/jeju/seogwipo-jungmun/) — 6 places in Seogwipo & Jungmun, Jeju, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [6 checked places · Seogwipo & Jungmun, Jeju](https://koreatravelbible.com/near/jeju/seogwipo-jungmun/) — 6 places in Seogwipo & Jungmun, Jeju, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [3 palaces & views · Seogwipo & Jungmun, Jeju](https://koreatravelbible.com/near/jeju/seogwipo-jungmun/culture/) — 3 palaces, views & culture in Seogwipo & Jungmun, Jeju, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 
 ### English · Seoul
 
-- [6 checked places · Bukchon & Samcheong, Seoul](https://koreatravelbible.com/near/seoul/bukchon-samcheong/) — 6 places in Bukchon & Samcheong, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [6 checked places · Bukchon & Samcheong, Seoul](https://koreatravelbible.com/near/seoul/bukchon-samcheong/) — 6 places in Bukchon & Samcheong, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [Deoksugung Palace closed Mondays: 6 open places nearby](https://koreatravelbible.com/near/seoul/deoksugung-closed-monday/) — Deoksugung Palace shuts every Monday. 6 places nearby stay open that day, checked on 2026-12-14: name, address, map. Hours and prices: free. (updated 2026-12-14)
-- [8 checked places · Euljiro, Seoul](https://koreatravelbible.com/near/seoul/euljiro/) — 8 places in Euljiro, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [8 checked places · Euljiro, Seoul](https://koreatravelbible.com/near/seoul/euljiro/) — 8 places in Euljiro, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [5 local food · Euljiro, Seoul](https://koreatravelbible.com/near/seoul/euljiro/food/) — 5 local food in Euljiro, Seoul, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
-- [4 checked places · Gangnam, Seoul](https://koreatravelbible.com/near/seoul/gangnam/) — 4 places in Gangnam, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [4 checked places · Gangnam, Seoul](https://koreatravelbible.com/near/seoul/gangnam/) — 4 places in Gangnam, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [Gyeongbokgung Palace closed Tuesdays: 6 open places nearby](https://koreatravelbible.com/near/seoul/gyeongbokgung-closed-tuesday/) — Gyeongbokgung Palace shuts every Tuesday. 6 places nearby stay open that day, checked on 2026-12-14: name, address, map. Hours and prices: free. (updated 2026-12-14)
-- [8 checked places · Hongdae & Mapo, Seoul](https://koreatravelbible.com/near/seoul/hongdae-mapo/) — 8 places in Hongdae & Mapo, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [8 checked places · Hongdae & Mapo, Seoul](https://koreatravelbible.com/near/seoul/hongdae-mapo/) — 8 places in Hongdae & Mapo, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [4 palaces & views · Hongdae & Mapo, Seoul](https://koreatravelbible.com/near/seoul/hongdae-mapo/culture/) — 4 palaces, views & culture in Hongdae & Mapo, Seoul, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
-- [4 checked places · Itaewon & Yongsan, Seoul](https://koreatravelbible.com/near/seoul/itaewon-yongsan/) — 4 places in Itaewon & Yongsan, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [4 checked places · Itaewon & Yongsan, Seoul](https://koreatravelbible.com/near/seoul/itaewon-yongsan/) — 4 places in Itaewon & Yongsan, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [Jongmyo Royal Shrine closed Tuesdays: 6 open places nearby](https://koreatravelbible.com/near/seoul/jongmyo-closed-tuesday/) — Jongmyo Royal Shrine shuts every Tuesday. 6 places nearby stay open that day, checked on 2026-12-14: name, address, map. Hours and prices: free. (updated 2026-12-14)
-- [9 checked places · Jongno & Gwanghwamun, Seoul](https://koreatravelbible.com/near/seoul/jongno-gwanghwamun/) — 9 places in Jongno & Gwanghwamun, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [9 checked places · Jongno & Gwanghwamun, Seoul](https://koreatravelbible.com/near/seoul/jongno-gwanghwamun/) — 9 places in Jongno & Gwanghwamun, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [4 palaces & views · Jongno & Gwanghwamun, Seoul](https://koreatravelbible.com/near/seoul/jongno-gwanghwamun/culture/) — 4 palaces, views & culture in Jongno & Gwanghwamun, Seoul, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 - [3 local food · Jongno & Gwanghwamun, Seoul](https://koreatravelbible.com/near/seoul/jongno-gwanghwamun/food/) — 3 local food in Jongno & Gwanghwamun, Seoul, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 - [Leeum Museum of Art closed Mondays: 6 open places nearby](https://koreatravelbible.com/near/seoul/leeum-museum-closed-monday/) — Leeum Museum of Art shuts every Monday. 6 places nearby stay open that day, checked on 2026-12-14: name, address, map. Hours and prices: free. (updated 2026-12-14)
-- [4 checked places · Myeongdong & Namdaemun, Seoul](https://koreatravelbible.com/near/seoul/myeongdong-namdaemun/) — 4 places in Myeongdong & Namdaemun, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [4 checked places · Myeongdong & Namdaemun, Seoul](https://koreatravelbible.com/near/seoul/myeongdong-namdaemun/) — 4 places in Myeongdong & Namdaemun, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [Namdaemun Market closed Sundays: 6 open places nearby](https://koreatravelbible.com/near/seoul/namdaemun-market-closed-sunday/) — Namdaemun Market shuts every Sunday. 6 places nearby stay open that day, checked on 2026-12-14: name, address, map. Hours and prices: free. (updated 2026-12-14)
 - [23 night spots · Seoul](https://koreatravelbible.com/near/seoul/night/) — 23 places open into the night in Seoul, re-checked on 2026-12-14: name, address and a map link. Hours and prices are open free. (updated 2026-12-14)
 - [23 rainy-day places · Seoul](https://koreatravelbible.com/near/seoul/rainy-day/) — 23 rainy-day places in Seoul, re-checked on 2026-12-14: name, address and a map link. Hours and prices are open free. (updated 2026-12-14)
-- [10 checked places · Seongsu, Seoul](https://koreatravelbible.com/near/seoul/seongsu/) — 10 places in Seongsu, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [10 checked places · Seongsu, Seoul](https://koreatravelbible.com/near/seoul/seongsu/) — 10 places in Seongsu, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [3 cafes · Seongsu, Seoul](https://koreatravelbible.com/near/seoul/seongsu/cafe/) — 3 cafes in Seongsu, Seoul, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 - [4 palaces & views · Seongsu, Seoul](https://koreatravelbible.com/near/seoul/seongsu/culture/) — 4 palaces, views & culture in Seongsu, Seoul, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 - [3 local food · Seongsu, Seoul](https://koreatravelbible.com/near/seoul/seongsu/food/) — 3 local food in Seongsu, Seoul, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 - [Seoul on Christmas Day: 18 places open](https://koreatravelbible.com/near/seoul/seoul-open-christmas/) — 18 places in Seoul whose operator publishes them open on Christmas Day, 25 Dec 2026, checked 2026-12-14 — and the ones closed that day. (updated 2026-12-14)
 - [Seoul on New Year's Day: 14 places open](https://koreatravelbible.com/near/seoul/seoul-open-new-years-day/) — 14 places in Seoul whose operator publishes them open on New Year's Day, 1 Jan 2027, checked 2026-12-14 — and the ones closed that day. (updated 2026-12-14)
 - [Seoul on Seollal: 9 places open](https://koreatravelbible.com/near/seoul/seoul-open-seollal/) — 9 places in Seoul whose operator publishes them open on Seollal, 7 Feb 2027, checked 2026-12-14 — and the ones closed that day. (updated 2026-12-14)
-- [7 checked places · Yeouido, Seoul](https://koreatravelbible.com/near/seoul/yeouido/) — 7 places in Yeouido, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free on the page. (updated 2026-12-14)
+- [7 checked places · Yeouido, Seoul](https://koreatravelbible.com/near/seoul/yeouido/) — 7 places in Yeouido, Seoul, each re-checked on 2026-12-14: name, address and a map link. Hours, prices and tips are open free. (updated 2026-12-14)
 - [3 palaces & views · Yeouido, Seoul](https://koreatravelbible.com/near/seoul/yeouido/culture/) — 3 palaces, views & culture in Yeouido, Seoul, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 - [3 local food · Yeouido, Seoul](https://koreatravelbible.com/near/seoul/yeouido/food/) — 3 local food in Yeouido, Seoul, checked 2026-12-14: name, address, map link; hours, prices and tips open free. (updated 2026-12-14)
 
@@ -459,19 +459,18 @@ carries unless its own line says otherwise.
 - [Privacy Policy · Korea Travel Bible](https://koreatravelbible.com/privacy.html) — Privacy Policy for Korea Travel Bible: what a visit records, GA4, why there is no ad script and no ad cookie, and the affiliate links used. (updated 2026-12-13)
 - [sitemap-pseo.xml](https://koreatravelbible.com/sitemap-pseo.xml)
 - [sitemap.xml](https://koreatravelbible.com/sitemap.xml)
-- [Terms of Service · Korea Travel Bible](https://koreatravelbible.com/terms.html) — Terms of Service and Refund Policy for Korea Travel Bible digital travel guides (the time passes are no longer sold: every place and tool on the site is free since 2026-12-14). (updated 2026-12-13)
+- [Terms of Service · Korea Travel Bible](https://koreatravelbible.com/terms.html) — Terms of Service and Refund Policy for Korea Travel Bible digital travel guides and the 24-hour, 72-hour, 7-day and Lifetime passes. (updated 2026-12-13)
 
 ## Other pages (1)
 
-- [Korea departure checklist: 3 days before you fly (free)](https://koreatravelbible.com/checklist/) — Free 12-point checklist for the 3 days before Korea: K-ETA, eSIM, cards, T-money, hotel address in Korean, airport transfer. Free 24h pass trial. (updated 2026-12-12)
+- [Korea departure checklist: 3 days before you fly (free)](https://koreatravelbible.com/checklist/) — Free 12-point checklist for the 3 days before Korea: K-ETA, eSIM, cards, T-money, hotel address in Korean, airport transfer. No sign-up. (updated 2026-12-14)
 
 ## Not in this file
 
-- Nothing here is a paid file's content: hours, prices and local tips of the place
-  dataset belong to the paid packs. The public pages state only what the operator
-  publishes, and the data files listed above carry public fields only.
+- Nothing here is a paid file's content: every field of the place dataset — hours,
+  prices, the queue, the local tip — is public on the place pages and in the data
+  files listed above since the paywall ended on 2026-12-14.
 - No accounts and no login. An email address is collected only where the reader chooses
-  to give it (the optional free-checklist form on the home and checklist pages, and the
-  Creem checkout when buying a pass) and is deleted on request at
-  support@koreatravelbible.com. Ads, cookies and the
-  three third-party scripts are described in /privacy.html (effective 2026-12-08).
+  to give it (the optional checklist form on the home and checklist pages) and is
+  deleted on request at support@koreatravelbible.com. Ads, cookies and the
+  remaining scripts are described in /privacy.html (effective 2026-12-13).

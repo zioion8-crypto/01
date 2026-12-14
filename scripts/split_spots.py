@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Split hub/data/spots.json into the public file and the locked file (2093 A-4).
 
+SUPERSEDED 2026-12-14 (#111224): the chairman ended the paywall, so there is no
+free boundary left to compute. meta.freeOpen marks the free-open state and this
+script refuses to run against it; scripts/build_spots_public.py now writes
+spots.public.json as all 109 places, and no page reads a locked file. Kept as the
+record of how the split was built for the pass era, and for the Worker's KV shape.
+
   spots.public.json  free day-1 places in full + locked places as metadata
                      only (area and category; no coordinates — 2096 §4.1).
                      A locked place also carries its dated notice as
@@ -73,6 +79,11 @@ def main() -> int:
         return 2
 
     data = json.loads(pathlib.Path(args.src).read_text(encoding="utf-8"))
+    if (data.get("meta") or {}).get("freeOpen"):
+        print("REFUSED: meta.freeOpen says the paywall ended on 2026-12-14 — nothing is "
+              "locked any more, so there is nothing to split. Use "
+              "scripts/build_spots_public.py instead.", file=sys.stderr)
+        return 3
     spots = data["spots"]
     preview = data.get("meta", {}).get("freePreview", {})
     day1 = preview.get("day1", {}).get("stops", [])

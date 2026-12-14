@@ -5,7 +5,7 @@
   "verifiedDate": "2026-12-14",
   "updated": "2026-12-14",
   "source": "Korea Travel Bible — 109 daily-verified places",
-  "fields": "Place name, area, category, address, map links and the last verification date. Hours, prices and tips are part of the paid map pack.",
+  "fields": "Place name, area, category, address, map links, hours, prices, the Korean name, the local tip and the last verification date — the same fields for all 109 places, public with no account.",
   "zhNames": "Chinese names, addresses and area labels added 2026-11-24 (Simplified written, Traditional converted).",
   "jaNames": "Japanese place names and area labels added 2026-12-01 for the Japanese tab of /hub/nearby/ (kanji for historic places, katakana for shop names).",
   "verifiedCoverage": {
@@ -40,23 +40,13 @@
     "note": "Street-level anchors with no single operator: re-checked weekly, so their own date can stay behind the daily stamp."
    }
   },
-  "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week stay in the paid pack. A festival a place hosts uses kind 'event': the card says the festival is on and the reader gets the dates, not a closure warning (Seoul Light Gwanghwamun, spot 59, from 2026-12-11).",
-  "freePreview": {
-   "rule": "The seven stops of the Seoul day-1 route plus one Busan and one Jeju full sample are the free preview (2026-12-13 policy: 9 free, 100 locked). Every other place is locked until a pass unlocks it; the free list shows a locked place by area and category only, without its name, address or map links.",
+  "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week are public on every place page. A festival a place hosts uses kind 'event': the card says the festival is on and the reader gets the dates, not a closure warning (Seoul Light Gwanghwamun, spot 59, from 2026-12-11).",
+  "freeOpen": {
+   "since": "2026-12-14",
+   "rule": "All 109 places are open in full — no pass, no account and no payment: address, hours, closed days, prices, the queue, the photo spot, how to pay, the Korean name, the local tip and both map links. Nothing in this file is locked. (Until 2026-12-14 the site sold a time pass and this file described a 9-free / 100-locked preview; the pass is dormant in the Creem account and no page links to it.)",
    "checked": "2026-12-14",
-   "count": 9,
-   "locked": 100,
-   "free": [
-    10,
-    4,
-    9,
-    16,
-    74,
-    15,
-    70,
-    25,
-    33
-   ],
+   "count": 109,
+   "locked": 0,
    "day1": {
     "route": "Seoul day 1",
     "stops": [
@@ -70,20 +60,23 @@
     ],
     "file": "/hub/data/day1-course.json",
     "note": "Open in full on /hub/nearby/ and its four language entries: address, hours, price, tip and both map links, no pack."
-   },
-   "samples": {
-    "rule": "A repeat visitor can read the full paid-depth entry of one Busan and one Jeju place before buying a pass.",
-    "count": 2,
-    "busan": [
-     25
-    ],
-    "jeju": [
-     33
-    ],
-    "added": "2026-12-13"
    }
   },
-  "richPreview": "The nine free places (the day-1 route's seven plus one Busan and one Jeju sample) also carry the full checked pack (hours, prices, payment, tips) in this file; the paid 100 keep name/area/address/map link only."
+  "richPreview": "The nine free places (the day-1 route's seven plus one Busan and one Jeju sample) also carry the full checked pack (hours, prices, payment, tips) in this file; the paid 100 keep name/area/address/map link only.",
+  "day1": {
+   "route": "Seoul day 1",
+   "stops": [
+    10,
+    4,
+    9,
+    16,
+    74,
+    15,
+    70
+   ],
+   "file": "/hub/data/day1-course.json",
+   "note": "Open in full on /hub/nearby/ and its four language entries: address, hours, price, tip and both map links, no pack."
+  }
  },
  "cats": {
   "food": "Eat & Drink (Local Tables)",

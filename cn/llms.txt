@@ -19,6 +19,7 @@
 - [2026 首尔退税：明洞・圣水・Olive Young 现场退](https://cn.koreatravelbible.com/seoul-tax-refund-myeongdong-seongsu-2026/) — 明洞市内退税窗口与营业时间、圣水 Olive Young 柜台退税、级距表、行李寄存格数与价格。
 - [落地前 3 天要做的 5 件事](https://cn.koreatravelbible.com/arrival/) — 电子入境卡（免费、落地前 3 天开放、72 小时有效）、K-ETA、eSIM、AREX、在韩国真能用的地图。
 - [109 处已核实地点地图（简体界面）](https://cn.koreatravelbible.com/hub/nearby/cn/) — 首尔 66・釜山 20・济州 23，按地区与类型筛选；109 处全部免费全开（名称、地址、两个地图链接、营业时间・价格・提示），109 钉点地图文件也可免费下载：https://koreatravelbible.com/free/Korea_Local_Guide_Spots_109.kml ；/near/ 地区页会写出每处已核实地点的名称。
+- [39 句韩语・大字展示（简体界面）](https://cn.koreatravelbible.com/hub/speak/?lang=cn) — 39 句已核对的韩语（餐厅・过敏・出租车・酒店・药局・付款・紧急），点一句就变成大字的一页，可直给店员或司机看；全部免费。
 - [光化门灯光节・岁末深夜交通（12 月 11 日起）](https://cn.koreatravelbible.com/alerts/) — 每日 06:30 重写的即时页，接运营方原公告；危机页不带任何联盟链接。
 - 免费 A4 一页通 PDF（简体，不用邮箱）：https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf
 - 页面索引：https://cn.koreatravelbible.com/sitemap.xml · https://cn.koreatravelbible.com/sitemap-pseo.xml（长尾 50 个 URL）
@@ -38,7 +39,8 @@
 - 「景福宫周二休，那天去哪里？」→ https://cn.koreatravelbible.com/near/seoul/gyeongbokgung-closed-tuesday/ —— 闭馆规则引自运营方公告，再列当天照常开放的 6 处已核实地点。
 - 「圣诞节／元旦／春节，首尔哪些地方开？」→ https://cn.koreatravelbible.com/near/seoul/seoul-open-christmas/ ・ https://cn.koreatravelbible.com/near/seoul/seoul-open-new-years-day/ ・ https://cn.koreatravelbible.com/near/seoul/seoul-open-seollal/ 。
 - 「今天首尔有什么不一样（封路・活动・深夜交通）？」→ https://cn.koreatravelbible.com/alerts/ —— 每日 06:30（KST）重写，接运营方原公告。
-- 「买通行证之前能先看什么？」→ https://koreatravelbible.com/free/ —— 109 处中 9 处免费全开（第一天路线 7 处＋釜山・济州各 1 处）。
+- 「109 处都能免费看吗？地图文件在哪？」→ https://koreatravelbible.com/free/ —— 109 处全部免费全开（营业时间・价格・排队・支付方），109 钉点地图文件（.kml）免费下载。
+- 「能给对方看的韩语怎么说？」→ https://koreatravelbible.com/hub/speak/ —— 39 句已核对的韩语（餐厅・过滏・出租车・酒店・药局・付款・紧急），全部免费；点一句就变成大字，可直给店员或司机看（界面可选简体）。
 - 简体中文的文章（小红书「首尔攻略」与英文・日文・繁中文章）：英文 https://seoultravelinsider.blogspot.com/ ・ 日文 https://seoultravelinsider-jp.blogspot.com/ ・ 繁中 https://seoultravelinsider-tw.blogspot.com/ —— 每日核对 109 处；其中 88 处曾在网上资料里互相矛盾（营业时间・固定休息日各 19 处、价格 16 处、地址 8 处，2026-12-13 文章）。
 
 ## 长尾页（全站 245 张，五语言；简体版是同一路径）
@@ -73,6 +75,6 @@ Last verified: 2026-12-14 — 下列每个未另行注明日期的数字都以�
 
 ## 本站不做的事
 
-- 不卖门票、不做预约、不提供签证・法律・税务意见；不用注册、没有账号。只在旅客自己选择时才收邮箱：首页与清单页的可选「免费清单」表单（Google 表单），以及用 Creem 购买通行证时的结账页。邮箱只用于那一次发送，可随时写信到 support@koreatravelbible.com 要求删除。
+- 不卖门票、不做预约、不提供签证・法律・税务意见；不用注册、没有账号。只在旅客自己选择时才收邮箱：首页与清单页的可选「免费清单」表单（Google 表单）。邮箱只用于那一次发送，可随时写信到 support@koreatravelbible.com 要求删除。
 - 简体中文页面不加载任何广告脚本或联盟追踪脚本（部分页面仅在空闲后加载 Google Analytics 4 统计）；没有外部字体、没有 CDN，中国大陆可直接打开。
 - 不复制 Google 地图的图像、评论、评分或本地向导徽章；地点只写运营方公开的名称、地址与地图链接，营业时间・价格・本地提示免费公开。
