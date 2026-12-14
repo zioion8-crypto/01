@@ -21,7 +21,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="../../icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
 <link rel="manifest" href="../../manifest.json">
-<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215c">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215g">
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/order-card/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/order-card/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/order-card/">
@@ -964,12 +964,38 @@ function syncTabs(){
   if(cardLabelEl)cardLabelEl.textContent=t(TAB_CARD[tab]);
 }
 
+/* 2026-12-15: a tab tap used to change nothing on screen — the pickers for that tab
+   sit below the fold and the show-it card above them stayed empty. The tap now
+   slides the pickers up under the pinned card, so the chips for the chosen tab are
+   the first thing the thumb meets. */
+function stickyOffset(){
+  if(!window.matchMedia||!window.matchMedia("(max-width:619px)").matches)return 6;
+  var c=document.querySelector("main > .card");
+  return (c?c.getBoundingClientRect().height:0)+8;
+}
+function scrollToPicker(el){
+  if(!el)return;
+  /* on a phone the pickers ride under the pinned card; on a wide screen the tab
+     strip is the thing to keep on screen, with the card and the pickers under it */
+  var narrow=window.matchMedia&&window.matchMedia("(max-width:619px)").matches;
+  var target=narrow?el:(document.querySelector(".tabwrap")||el);
+  var y=target.getBoundingClientRect().top+window.pageYOffset-(narrow?stickyOffset():6);
+  if(y<0)y=0;
+  if(Math.abs(window.pageYOffset-y)<12)return;
+  var smooth=!(window.matchMedia&&window.matchMedia("(prefers-reduced-motion:reduce)").matches);
+  try{window.scrollTo({top:y,behavior:smooth?"smooth":"auto"});}catch(e){window.scrollTo(0,y);}
+}
+
 function setTab(id,opts){
   if(TABS.indexOf(id)<0)id="food";
   if(id!==tab)ga("order_card_tab",{tab:id});
   tab=id;
   syncTabs();
   render();
+  if(opts&&opts.scroll){
+    var pn=document.getElementById("panel-"+tab);
+    if(pn)scrollToPicker(pn.firstElementChild||pn);
+  }
   if(opts&&opts.hash&&location.hash!=="#"+id){
     try{history.replaceState(null,"",location.pathname+location.search+"#"+id);}catch(e){location.hash=id;}
   }
@@ -1048,7 +1074,7 @@ function openAllergy(){
   if (tab !== "food") setTab("food", {});
   var head = document.querySelector("h2.hot");
   if (!head) return;
-  try { head.scrollIntoView({block: "center", behavior: "smooth"}); } catch (e) {}
+  scrollToPicker(head);
   head.setAttribute("data-hit", "1");
   setTimeout(function(){ head.removeAttribute("data-hit"); }, 2200);
   var first = document.querySelector("#g-allergy .chip");
@@ -1140,6 +1166,8 @@ function destText(){return (tab==="taxi"&&destEl)?destEl.value.trim():"";}
 
 function render(){
   var list=selectedList(),dt=destText(),n=list.length+(dt?1:0);
+  var sec=document.querySelector("main > .card");
+  if(sec)sec.classList.toggle("is-empty",!n);
   if(!n){
     cardEl.innerHTML='<p class="empty">'+esc(t(TAB_EMPTY[tab]))+"</p>";
     countEl.textContent="";
@@ -1236,13 +1264,13 @@ if(destEl){
   var bs=tabsEl.children;
   for(var i=0;i<bs.length;i++){
     (function(b){
-      b.addEventListener("click",function(){setTab(b.getAttribute("data-tab"),{hash:true});});
+      b.addEventListener("click",function(){setTab(b.getAttribute("data-tab"),{hash:true,scroll:true});});
       b.addEventListener("keydown",function(ev){
         var d=ev.key==="ArrowRight"?1:(ev.key==="ArrowLeft"?-1:0);
         if(!d)return;
         ev.preventDefault();
         var j=(TABS.indexOf(tab)+d+TABS.length)%TABS.length;
-        setTab(TABS[j],{hash:true});
+        setTab(TABS[j],{hash:true,scroll:true});
         tabsEl.children[j].focus();
       });
     })(bs[i]);

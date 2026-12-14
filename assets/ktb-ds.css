@@ -632,6 +632,18 @@ body.ds-cards .line.hot .ko{color:#8f2f12}
 body.ds-cards .destline .lab{color:var(--ds-coral-deep)}
 body.ds-cards .destline .addr{font-size:28px;font-weight:800;color:#1c1714;line-height:1.24;letter-spacing:-.02em}
 body.ds-cards .cardbtns{border-top:1px solid var(--ds-line)}
+/* nothing picked yet: the show-it card holds its label and one line of guidance,
+   nothing else. The screen under a tapped tab is then the pickers themselves —
+   the whole card (Copy/Play/Clear, the hint, the affiliate line) unfolds on the
+   first pick, and the pinned card grows with it. */
+body.ds-cards .card.is-empty{padding:10px 13px 11px}
+body.ds-cards .card.is-empty .cardhead{padding-bottom:0;border-bottom:0}
+body.ds-cards .card.is-empty .cardbody{min-height:0;padding:4px 0 0}
+body.ds-cards .card.is-empty .cardbody .empty{margin:0;padding:0;border:0;background:none;
+  text-align:left;font-size:12.6px;line-height:1.45;color:var(--ds-ink-2)}
+body.ds-cards .card.is-empty .cardbtns,
+body.ds-cards .card.is-empty .hint,
+body.ds-cards .card.is-empty .ktb-affline{display:none}
 body.ds-cards #btnCopy,body.ds-cards #btnSpeak,body.ds-cards #btnClear{font-size:13.5px;min-height:46px}
 body.ds-cards #btnClear{border-color:var(--ds-line);color:var(--ds-ink-2)}
 @media(max-width:359px){body.ds-cards .line .ko{font-size:25px}}
@@ -872,7 +884,11 @@ body.ds-page .ds-feat-c,body.ds-page .ds-feat-c:visited{color:inherit}
 .ds-tool{display:flex;flex-direction:column;gap:4px;width:100%;min-width:0;padding:12px;
   border:1px solid var(--ds-line);border-radius:16px;background:var(--ds-surface);
   box-shadow:var(--ds-shadow);text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
-.ds-tool:active{border-color:var(--ds-coral);transform:scale(.995)}
+/* the press-scale belongs to the tool cards in the grid, not to <body>, which also
+   carries .ds-tool on /tools/* pages. A transform on <body> makes it the containing
+   block for position:fixed, so the bottom tab bar left the screen for the length of
+   the press and the tap never reached the link (2026-12-15: Order → Home dead). */
+.ds-tool:not(body):active{border-color:var(--ds-coral);transform:scale(.995)}
 .ds-tool:focus-visible{outline:2px solid var(--ds-coral);outline-offset:2px}
 body.ds-page .ds-tool,body.ds-page .ds-tool:visited{color:inherit}
 .ds-tool-i{display:flex;align-items:center;justify-content:center;width:32px;height:32px;
