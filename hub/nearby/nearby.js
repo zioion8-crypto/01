@@ -1190,8 +1190,10 @@
 
   function noticeHintKey(n) {
     if (n.kind === 'season-ended') return 'ntc.season';
-    /* a festival the place hosts is not a warning: the hint says it is on, and the
-       card carries the dates (spots.json 2026-12-11, Seoul Light Gwanghwamun). */
+    /* an event the place hosts is neither a warning nor a service change: it gets
+       its own line in all five languages — it is on, so check the hours. The line
+       used to carry one event's clock (Seoul Light Gwanghwamun 18:00–23:00), which
+       no other festival shares. */
     if (n.kind === 'event') return 'ntc.event';
     /* a closure is not a service change: nothing runs in its place, so the hint
        says the place is shut on that date rather than 'a substitute runs'. */
