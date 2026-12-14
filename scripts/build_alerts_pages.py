@@ -215,7 +215,7 @@ PAGES['en'] = {
             'is untouched: Changdong itself, Seoul Station, City Hall, Jongno, Dongdaemun, and the '
             'Airport Railroad to Gimpo and Incheon. The Gwanghwamun lights and market are on '
             'tonight as planned.'),
-    'badge': 'SUSPENDED SINCE 16:35 — CHANGDONG ↔ UIJEONGBU',
+    'badge': 'LINE 1 — CLOSED SINCE 16:35',
     'calm': False,
     'status_b': ('A moving company\'s ladder truck fell across the overhead line between Banghak '
                  'and Changdong at 16:35 and took the power off the track. KORAIL stopped both '
@@ -525,7 +525,7 @@ PAGES['ja'] = {
            'コレイルは倉洞から議政府までの7駅の上下線を止めました。{time}時点でも復旧班は現場におり、'
            '再開の見通しは出ていません。倉洞より南（倉洞、ソウル駅、市庁、鍾路、東大門）と、金浦・仁川への'
            '空港鉄道は平常どおりです。光化門のライトとマーケットは今夜も予定どおりです。',
-    'badge': '16:35から運休 — 倉洞〜議政府',
+    'badge': '1号線 — 16:35から運休',
     'calm': False,
     'status_b': '16:35、引っ越しの高所作業車（はしご車）が放鶴〜倉洞間で架線の上に倒れ、電車線の電気が'
                 '落ちました。コレイルは倉洞から議政府までの7駅の上下線を止め、復旧班が現場で作業を続け、'
@@ -761,7 +761,7 @@ PAGES['tw'] = {
            '尚未公布復駛時間。倉洞以南（倉洞、首爾站、市廳、鍾路、東大門）與往金浦、仁川的'
            '機場鐵道都正常行駛。光化門燈光與市集今晚照常。',
            
-    'badge': '16:35 起停駛 — 倉洞至議政府',
+    'badge': '1號線 — 16:35 起停駛',
     'calm': False,
     'status_b': '16:35 一輛搬家用的高架吊車倒向放鶴至倉洞間的電車線，造成供電中斷。KORAIL 停駛'
                 '倉洞至議政府 7 站的雙向列車，搶修人員仍在現場，並已調派吊車要把車輛吊離。'
@@ -973,7 +973,7 @@ PAGES['cn'] = {
            '韩国铁道公社（KORAIL）停运仓洞至议政府共 7 站的双向列车，{time} 仍在现场抢修，'
            '尚未公布恢复时间。仓洞以南（仓洞、首尔站、市厅、钟路、东大门）与往金浦、仁川的'
            '机场铁道都正常驶行。光化门灯光与市集今晚照常。',
-           'badge': '16:35 起停运 — 仓洞至议政府',
+           'badge': '1号线 — 16:35 起停运',
     'calm': False,
     'status_b': '16:35 一辆搬家用的高架吊车倒向放鹤至仓洞间的电车线，造成供电中断。KORAIL 停运'
                 '仓洞至议政府 7 站的双向列车，抢修人员仍在现场，并已调派吊车要把车辆吊离。'
@@ -1188,7 +1188,7 @@ PAGES['es'] = {
            'cambia: Changdong, la estación de Seúl, City Hall, Jongno, Dongdaemun y el tren del '
            'aeropuerto a Gimpo e Incheon. Las luces y el mercado de Gwanghwamun siguen esta noche '
            'como estaba previsto.',
-    'badge': 'CORTADA DESDE LAS 16:35 — CHANGDONG ↔ UIJEONGBU',
+    'badge': 'LÍNEA 1 — CORTADA DESDE LAS 16:35',
     'calm': False,
     'status_b': 'Un camión con escalera de una mudanza volcó sobre la catenaria entre Banghak y '
                 'Changdong a las 16:35 y dejó la vía sin corriente. KORAIL cortó ambos sentidos entre '
