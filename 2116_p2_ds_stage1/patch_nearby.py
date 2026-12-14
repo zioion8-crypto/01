@@ -129,10 +129,10 @@ def patch(lang, path):
 
     # 2 · one stylesheet, versioned with the stage
     t = t.replace('<link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261214a">',
-                  '<link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261215a">\n'
-                  '<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215a">', 1)
-    t = t.replace('nearby.js?v=20261214e', 'nearby.js?v=20261215a')
-    t = t.replace('lang.js?v=20261214g', 'lang.js?v=20261215a')
+                  '<link rel="stylesheet" href="/assets/ktb-nearby-grid.css?v=20261215b">\n'
+                  '<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215b">', 1)
+    t = t.replace('nearby.js?v=20261214e', 'nearby.js?v=20261215b')
+    t = t.replace('lang.js?v=20261214g', 'lang.js?v=20261215b')
 
     # 3 · the search and the day chips move into the hero
     m = SEARCH_BLOCK.search(t)
