@@ -126,6 +126,54 @@
            s1: 'Taquilla {box}, {price} por {hours} h: maleta guardada y manos libres.',
            s2: 'Los 109 lugares a un paseo de la estación están abiertos y gratis, con cuáles están abiertos ahora mismo.'}
     },
+    'order-card': {
+      en: {h: 'The Korean line is on screen. Everything around it is free too.',
+           s2: 'All 109 checked places open free — hours, the queue, how to pay — with the 39 Korean lines and the 109-pin map file.'},
+      ja: {h: '韓国語の一文ができました。その周りも、すべて無料です。',
+           s2: '109か所はすべて無料で開きます — 営業時間・行列・支払い方。韓国語39フレーズと109ピン地図ファイルも。'},
+      tw: {h: '韓語那句已經出來了，周邊也全部免費。',
+           s2: '109 處全部免費打開 — 營業時間、排隊、怎麼付錢；39 句韓語與 109 釘點地圖檔也免費。'},
+      cn: {h: '韩语那句已经出来了，周边也全部免费。',
+           s2: '109 处全部免费打开 — 营业时间、排队、怎么付钱；39 句韩语与 109 钉点地图文件也免费。'},
+      es: {h: 'La frase en coreano ya está. Lo de alrededor también es gratis.',
+           s2: 'Los 109 lugares verificados se abren gratis: horario, la cola y cómo pagar, con las 39 frases y el archivo de mapa.'}
+    },
+    'arrival-checklist': {
+      en: {h: 'Your arrival is checked. The places are open too.',
+           s2: 'All 109 checked places are free — hours, prices, the queue and how to pay — and the 109-pin map file downloads in one tap.'},
+      ja: {h: '入国の確認はできました。行き先も開いています。',
+           s2: '109か所はすべて無料 — 営業時間・料金・行列・支払い方。109ピン地図ファイルも1タップで。'},
+      tw: {h: '入境該看的都確認好了，地點也都開著。',
+           s2: '109 處全部免費 — 營業時間、價格、排隊、怎麼付錢；109 釘點地圖檔一點就下載。'},
+      cn: {h: '入境该看的都确认好了，地点也都开着。',
+           s2: '109 处全部免费 — 营业时间、价格、排队、怎么付钱；109 钉点地图文件一点就下载。'},
+      es: {h: 'Tu llegada está resuelta. Los lugares también.',
+           s2: 'Los 109 lugares son gratis — horario, precios, la cola y cómo pagar — y el archivo de mapa se descarga con un toque.'}
+    },
+    'seoul-transit-map': {
+      en: {h: 'The map stays open. So does everything else.',
+           s2: 'All 109 checked places open free with hours, prices and both map links.'},
+      ja: {h: '地図はそのまま。ほかのページも開いています。',
+           s2: '109か所はすべて無料で、営業時間・料金・2つの地図リンクつき。'},
+      tw: {h: '地圖留著，其他也都開著。',
+           s2: '109 處全部免費，含營業時間、價格與兩個地圖連結。'},
+      cn: {h: '地图留着，其他也都开着。',
+           s2: '109 处全部免费，含营业时间、价格和两个地图链接。'},
+      es: {h: 'El mapa se queda. Y todo lo demás está abierto.',
+           s2: 'Los 109 lugares, gratis, con horario, precios y los dos enlaces de mapa.'}
+    },
+    'tools-index': {
+      en: {h: 'Every tool, and every place — free.',
+           s2: 'All 109 checked places, the 39 Korean lines and the 109-pin map file: no account, no payment.'},
+      ja: {h: '全ツール、全地点 — 無料です。',
+           s2: '109か所・韓国語39フレーズ・109ピン地図ファイル — 登録も支払いも不要。'},
+      tw: {h: '全部工具、全部地點 — 免費。',
+           s2: '109 處、39 句韓語、109 釘點地圖檔 — 免註冊、免付費。'},
+      cn: {h: '全部工具、全部地点 — 免费。',
+           s2: '109 处、39 句韩语、109 钉点地图文件 — 免注册、免付费。'},
+      es: {h: 'Todas las herramientas y todos los lugares: gratis.',
+           s2: 'Los 109 lugares, las 39 frases y el archivo de mapa, sin cuenta y sin pago.'}
+    },
     'night-arrival': {
       en: {h: 'Your last connection is on screen. The evening around it is free.',
            s1: 'Whatever you catch, you sleep around {area}.',
