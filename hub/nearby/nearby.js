@@ -677,7 +677,7 @@
   var richCache = {};
   function loadRich(no) {
     if (richCache[no]) return Promise.resolve(richCache[no]);
-    return fetch(DATA + 'rich/' + no + '.json?v=20261214a')
+    return fetch(DATA + 'rich/' + no + '.json?v=20261215c')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         var rich = (d && d.rich) || null;

@@ -387,12 +387,12 @@
     "es": "A 31m (1 minuto a pie) de la salida 8 de la estación Myeongdong (línea 4), justo frente a la salida"
    },
    "priceRange": {
-    "ko": "₩12,000~13,000 (1인 1메뉴)",
-    "en": "₩12,000~13,000 (1 menu item per person)",
-    "ja": "₩12,000~13,000（1人1メニュー）",
-    "tw": "₩12,000~13,000（每人一份餐點）",
-    "cn": "₩12,000~13,000（每人一份餐点）",
-    "es": "₩12,000~13,000 (1 plato por persona)"
+    "ko": "₩12,000~18,500 (국수 1인 1그릇 · 만두는 인원수에 포함 안 됨)",
+    "en": "₩12,000–18,500 (one bowl of noodles each · dumplings are shared, not counted)",
+    "ja": "₩12,000~18,500（麺は1人1杯・餃子は人数に数えない）",
+    "tw": "₩12,000–18,500（每人一碗麵・餃子不算一人份）",
+    "cn": "₩12,000–18,500（每人一碗面·饺子不算一人份）",
+    "es": "₩12,000–18,500 (un cuenco por persona; los dumplings se comparten)"
    },
    "payment": {
     "overseasCard": "ok",
@@ -425,12 +425,12 @@
     }
    },
    "waitTip": {
-    "ko": "예약은 평일 14:30 이후 30인 이상 단체만. 2인은 칼국수 1 + 만두 1접시가 정석.",
-    "en": "Reservations are only for groups of 30 or more after 14:30 on weekdays. For 2 people, 1 kalguksu + 1 plate of dumplings is the standard order.",
-    "ja": "予約は平日14:30以降、30人以上の団体のみ。2人ならカルグクス1＋餃子1皿が定番である。",
-    "tw": "預約僅限平日14:30後的30人以上團體。2人用餐的經典點法是刀削麵1碗＋餃子1盤。",
-    "cn": "预约仅限平日14:30后的30人以上团体。2人用餐的经典点法是刀削面1碗＋饺子1盘。",
-    "es": "Las reservas son solo para grupos de 30 o más después de las 14:30 entre semana. Para 2 personas, lo habitual es 1 kalguksu + 1 plato de dumplings."
+    "ko": "예약은 평일 14:30 이후 30인 이상 단체만. 주문은 1인 1국수이고 만두는 인원수에 들어가지 않아, 2인은 칼국수 2그릇 + 만두 1접시(고기·김치 반반)를 시키면 된다.",
+    "en": "Reservations are only for groups of 30 or more after 14:30 on weekdays. Ordering runs one bowl of noodles per person, and a plate of dumplings does not count towards that, so two people order two bowls plus one plate of dumplings (half meat, half kimchi).",
+    "ja": "予約は平日14:30以降、30人以上の団体のみ。注文は1人1杯の麺が基本で餃子1皿は人数に数えないため、2人ならカルグクス2杯＋餃子1皿（肉とキムチ半々）が無理のない量です。",
+    "tw": "預約僅限平日14:30後的30人以上團體。點餐是每人一碗麵，餃子一盤不計入人數，所以2人是2碗麵＋1盤餃子（豬肉、泡菜各半）。",
+    "cn": "预约仅限平日14:30后的30人以上团体。点餐是每人一碗面，饺子一盘不计入人数，所以2人是2碗面＋1盘饺子（猪肉、泡菜各半）。",
+    "es": "Las reservas son solo para grupos de 30 o más después de las 14:30 entre semana. Se pide un cuenco de fideos por persona y los dumplings no cuentan como ración, así que dos personas piden dos cuencos y un plato de dumplings (mitad carne, mitad kimchi)."
    },
    "orderCard": true,
    "nearbyNos": [
@@ -449,11 +449,11 @@
     "es": "Solo cuatro platos desde 1966: kalguksu, mandu, bibim-guksu y kongguksu de verano. Bib Gourmand de Michelin cada año desde 2017."
    },
    "howToEnjoy": {
-    "en": "Order one kalguksu and one plate of dumplings for two; the kalguksu already comes with four dumplings. Ask for half meat, half kimchi dumplings.",
-    "ja": "2人ならカルグクス1杯＋マンドゥ1皿。カルグクスにはマンドゥ4個が付く。マンドゥは肉とキムチの半分ずつで頼める。",
-    "tw": "兩人就點一碗刀削麵加一盤餃子；刀削麵本身就附四顆餃子。餃子可要求豬肉、泡菜各半。",
-    "cn": "两人就点一碗刀削面加一盘饺子；刀削面本身就附四颗饺子。饺子可要求猪肉、泡菜各半。",
-    "es": "Para dos: un kalguksu y una ración de mandu; el kalguksu ya trae cuatro mandu. Pide los mandu mitad de carne y mitad de kimchi."
+    "en": "Order one bowl of kalguksu each and share one plate of dumplings; the kalguksu already comes with four dumplings, so two people need two bowls. Ask for half meat, half kimchi dumplings.",
+    "ja": "カルグクスは1人1杯ずつ、マンドゥは1皿を分けます。カルグクスにはマンドゥ4個が付くので、2人なら2杯。マンドゥは肉とキムチの半分ずつで頼めます。",
+    "tw": "刀削麵每人一碗，餃子一盤分著吃；刀削麵本身就附四顆餃子，所以2人要點2碗。餃子可要求豬肉、泡菜各半。",
+    "cn": "刀削面每人一碗，饺子一盘分着吃；刀削面本身就附四颗饺子，所以2人要2碗。饺子可要求猪肉、泡菜各半。",
+    "es": "Un cuenco de kalguksu por persona y un plato de mandu para compartir; el kalguksu ya trae cuatro mandu, así que para dos son dos cuencos. Pide los mandu mitad de carne y mitad de kimchi."
    },
    "localTip": {
     "en": "The main branch moved: it is now at 129 Toegye-ro, right in front of Myeongdong Station Exit 8. Old guides still list Myeongdong 10-gil 29.",
@@ -508,11 +508,11 @@
     "es": "Salida 8 de Myeongdong → Myeongdong Kyoja (31 m) → calle Myeongdong → Olive Young Myeongdong Town (340 m) → Namdaemun (760 m)."
    },
    "tip": {
-    "en": "Last order is 20:30 and there is no break time. Two people: one kalguksu plus one plate of dumplings, half meat and half kimchi.",
-    "ja": "ラストオーダー20:30、休憩なし。2人ならカルグクス1杯＋マンドゥ1皿、肉とキムチ半々で。",
-    "tw": "最後點餐20:30、沒有休息時間。兩人點一碗刀削麵加一盤餃子，記得豬肉、泡菜各半。",
-    "cn": "最后点餐20:30、没有休息时间。两人点一碗刀削面加一盘饺子，记得猪肉、泡菜各半。",
-    "es": "Último pedido 20:30, sin pausa. Para dos: un kalguksu y una ración de mandu, mitad carne y mitad kimchi."
+    "en": "Last order is 20:30 and there is no break time. One bowl of noodles each: two people order two kalguksu and share one plate of dumplings, half meat and half kimchi.",
+    "ja": "ラストオーダー20:30、休憩なし。麺は1人1杯なので、2人ならカルグクス2杯＋マンドゥ1皿を分けて、肉とキムチ半々で。",
+    "tw": "最後點餐20:30、沒有休息時間。麵是每人一碗，所以2人點2碗刀削麵＋1盤餃子分著吃，豬肉、泡菜各半。",
+    "cn": "最后点餐20:30、没有休息时间。面是每人一碗，所以2人点2碗刀削面＋1盘饺子分着吃，猪肉、泡菜各半。",
+    "es": "Último pedido 20:30, sin pausa. Un cuenco por persona: para dos, dos kalguksu y un plato de mandu para compartir, mitad carne y mitad kimchi."
    },
    "regionalReferences": {
     "zh": "中文首尔指南（theseoulog·KFanRoute 明洞一日路线）把明洞饺子列为明洞的正餐首选",
@@ -535,19 +535,19 @@
    "soloDining": {
     "ok": true,
     "minOrder": {
-     "ko": "1인 1메뉴(칼국수 1그릇부터) — 칼국수에 만두 4개 포함",
-     "en": "One menu item per person (from 1 bowl of kalguksu) — kalguksu includes 4 dumplings",
-     "ja": "1人1メニュー（カルグクス1杯から）— カルグクスには餃子4個が含まれる",
-     "tw": "每人一份餐點（刀削麵1碗起）— 刀削麵附餃子4顆",
-     "cn": "每人一份餐点（刀削面1碗起）— 刀削面附饺子4颗",
-     "es": "Un plato por persona (desde 1 cuenco de kalguksu) — el kalguksu incluye 4 dumplings"
+     "ko": "1인 1국수(칼국수 1그릇부터) — 칼국수에 만두 4개 포함",
+     "en": "One bowl of noodles per person (from 1 kalguksu) — the kalguksu includes 4 dumplings",
+     "ja": "麺は1人1杯（カルグクス1杯から）— カルグクスには餃子4個が付く",
+     "tw": "每人一碗麵（刀削麵1碗起）— 刀削麵附餃子4顆",
+     "cn": "每人一碗面（刀削面1碗起）— 刀削面附饺子4颗",
+     "es": "Un cuenco de fideos por persona (desde 1 kalguksu) — el kalguksu incluye 4 dumplings"
     },
     "note": {
-     "en": "Solo diners are common, especially at lunch: order one kalguksu at the ground-floor kiosk and a seat is assigned to you. One bowl is a full meal, and there is no minimum beyond one dish.",
-     "ja": "昼は一人客も珍しくありません。1階のキオスクでカルグクス1杯を注文すれば席を案内されます。1杯で十分な量で、1品以上の最低注文もありません。",
-     "tw": "午餐時獨自用餐很常見：在一樓自助點餐機點一碗刀切麵，店員會安排座位。一碗就是完整一餐，也沒有超過一份的最低消費。",
-     "cn": "午餐时独自用餐很常见：在一楼自助点餐机点一碗刀切面，店员会安排座位。一碗就是完整一餐，也没有超过一份的最低消费。",
-     "es": "Comer solo es habitual, sobre todo al mediodía: pide un kalguksu en el kiosco de la planta baja y te asignan mesa. Un cuenco es una comida completa y no hay mínimo más allá de un plato."
+     "en": "Solo diners are common, especially at lunch: order one kalguksu at the ground-floor kiosk and a seat is assigned to you. One bowl is a full meal, so a solo diner orders one kalguksu and nothing else.",
+     "ja": "昼は一人客も珍しくありません。1階のキオスクでカルグクス1杯を注文すれば席を案内されます。1杯で十分な量なので、一人ならカルグクス1杯を注文すれば足ります。",
+     "tw": "午餐時獨自用餐很常見：在一樓自助點餐機點一碗刀削麵，店員會安排座位。一碗就是完整一餐，一個人點一碗麵就好。",
+     "cn": "午餐时独自用餐很常见：在一楼自助点餐机点一碗刀削面，店员会安排座位。一碗就是完整一餐，一个人点一碗面就好。",
+     "es": "Comer solo es habitual, sobre todo al mediodía: pide un kalguksu en el kiosco de la planta baja y te asignan mesa. Un cuenco es una comida completa: quien come solo pide un kalguksu y nada más."
     }
    },
    "peakHours": {
