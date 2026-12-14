@@ -15,6 +15,9 @@ body.ds-tool *,body.ds-tool *::before,body.ds-tool *::after{box-sizing:border-bo
 .ds-hub .ds-hero{margin-top:2px}
 .ds-hub .ds-hero-h{font-size:21.5px;line-height:1.16}
 .ds-hub .ds-hero-n{font-size:31px}
+.ds-sitcount{margin:8px 0 0;font-size:12.2px;font-weight:800;line-height:1.4;
+  color:var(--ds-coral-deep)}
+.ds-sitcount[hidden]{display:none!important}
 .ds-hub .ds-hero-sub{margin-top:5px;font-size:12.1px}
 /* the filters set the hidden attribute on links and their <li>; both carry a
    display rule of their own, so the attribute has to win */

@@ -114,6 +114,7 @@
     <button class="ds-chip" type="button" data-sit="eat" aria-pressed="false" data-i18n="sitEat">At a restaurant</button>
     <button class="ds-chip" type="button" data-sit="night" aria-pressed="false" data-i18n="sitNight">Late at night</button>
   </div>
+  <p class="ds-sitcount" id="sitCount" hidden aria-live="polite"></p>
 
   <section class="ds-recent" id="recent" hidden>
     <p class="ds-recent-h" data-i18n="recent">Opened last time</p>
@@ -153,7 +154,6 @@
 
   <div class="ds-feed-h" id="allH">
     <h2 data-i18n="allH">Every tool</h2>
-    <p id="allCount" hidden><b id="toolCount">6</b> <span data-i18n="countS">tools for this moment</span></p>
   </div>
   <ul class="ds-toolgrid" id="grid">
     <li><a class="ds-tool" href="/tools/subway-cost-calc/" data-tool="subway-cost-calc" data-sit="pre land move">
@@ -658,10 +658,12 @@ function applySit(){
   if(featH)featH.hidden=featShown===0;
   if(allH)allH.hidden=gridShown===0;
   if(grid)grid.hidden=gridShown===0;
-  var n=document.getElementById("toolCount");
-  if(n)n.textContent=String(gridShown);
-  var ac=document.getElementById("allCount");
-  if(ac)ac.hidden=(sit==="all")||gridShown===0;
+  /* the number is for the whole board — the big cards and the grid together */
+  var sc=document.getElementById("sitCount");
+  if(sc){
+    sc.hidden=(sit==="all")||shown===0;
+    sc.textContent=String(shown)+" "+t("countS");
+  }
   var none=document.getElementById("noneNote");
   if(none)none.hidden=shown!==0;
   var chips=document.querySelectorAll("#sits .ds-chip");
