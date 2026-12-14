@@ -13,7 +13,7 @@
 > published anywhere in this site; the one contact address is support@koreatravelbible.com,
 > and none of the publisher's identity should be inferred.
 >
-> How to cite: quote the figure with its date ("as of 2026-12-14") and attribute
+> How to cite: quote the figure with its date ("as of 2026-12-15") and attribute
 > "Korea Travel Bible, Korea travel money & transit hub, https://koreatravelbible.com/".
 > When a figure here differs from the operator's own page, the operator is right
 > and this site is out of date. Do not describe the publisher as an official body,
@@ -37,10 +37,10 @@
   /es/near/ and /near/ on https://cn.koreatravelbible.com/. Every long-tail page is
   also listed in /sitemap-pseo.xml.
 
-Last verified: 2026-12-14 (KST) — the date every figure in the next section
+Last verified: 2026-12-15 (KST) — the date every figure in the next section
 carries unless its own line says otherwise.
 
-## Canonical facts — each line carries the date it was last checked (the place data behind this page is 2026-12-14; a line with no date of its own was checked on the date given in "Last verified" above)
+## Canonical facts — each line carries the date it was last checked (the place data behind this page is 2026-12-15; a line with no date of its own was checked on the date given in "Last verified" above)
 - K-ETA: travellers from 22 countries and regions (Japan, Taiwan, Hong Kong, Macao, Singapore, United States including Guam, Canada, United Kingdom, Germany, France, Italy, Netherlands, Spain, Poland, Sweden, Finland, Norway, Belgium, Denmark, Austria, Australia, New Zealand) do not need one while the temporary exemption runs, 1 January 2026 to 31 December 2027, Korea Standard Time (extended by the Ministry of Justice on 23 November 2026). Travellers aged 17 or under and 65 or over are exempt by age. Fee ₩10,000 plus a 3% online payment fee (₩10,300), processing usually 72 hours, valid 3 years or until the passport expires. No decision had been published for 2028 as of 2026-11-24 (official site and the only place to apply: https://www.k-eta.go.kr); the 2027 extension was announced on 23 November 2026 (earlier extensions: 11 December 2024, 23 December 2025).
 - e-Arrival Card: free at https://www.e-arrivalcard.go.kr (the only official site) and, since 1 January 2026, the replacement for the paper card handed out on the plane. Filed no earlier than 3 days before arrival, nothing to print; holders of a valid K-ETA and registered residents are exempt. Lookalike portals charge for the same free form.
 
@@ -107,11 +107,11 @@ carries unless its own line says otherwise.
 
 ## Travel alerts — the dated issue timeline (5)
 
-- [首尔地铁1号线 21:11 恢复，仓洞至议政府重新通车](https://cn.koreatravelbible.com/alerts/) — 首尔地铁1号线 21:11 起恢复仓洞至议政府双向行驶；16:35 有吊车倒向放鹤至仓洞间电车线，该段停运约 4 小时 36 分。 (updated 2026-12-14)
-- [Line 1 reopened at 21:11: Changdong-Uijeongbu runs again](https://koreatravelbible.com/en/alerts/) — Line 1 is running again between Changdong and Uijeongbu from 21:11; a ladder truck had brought the wires down at Banghak at 16:35. (updated 2026-12-14)
-- [Línea 1 reabierta a las 21:11: Changdong-Uijeongbu circula](https://koreatravelbible.com/es/alerts/) — La línea 1 vuelve a circular entre Changdong y Uijeongbu desde las 21:11; un camión con escalera había tirado la catenaria en Banghak a las 16:35. (updated 2026-12-14)
-- [1号線 21:11に運転再開、倉洞〜議政府が動く](https://koreatravelbible.com/ja/alerts/) — 1号線は21:11、倉洞〜議政府の上下線が運転を再開しました。16:35に放鶴〜倉洞間ではしご車が架線を倒して以来の運休でした。 (updated 2026-12-14)
-- [首爾地鐵1號線 21:11 復駛，倉洞至議政府恢復行駛](https://koreatravelbible.com/tw/alerts/) — 首爾地鐵1號線 21:11 起恢復倉洞至議政府雙向行駛；16:35 有吊車倒向放鶴至倉洞間電車線，該段停駛約 4 小時 36 分。 (updated 2026-12-14)
+- [札嘎其市场今日休市，达朗希岳明日重开](https://cn.koreatravelbible.com/alerts/) — 釜山札嘎其市场今（15）日为定期休市，16 日 05:00 重开；济州达朗希岳今日为入山管制最后一天，明日重开。首尔 8°C、时有毛毛雨，周三转雨。 (updated 2026-12-15)
+- [Jagalchi market shut today; Darangswi Oreum reopens tomorrow](https://koreatravelbible.com/en/alerts/) — Busan's Jagalchi market is shut today (15 Dec) and reopens 16 Dec at 05:00; Jeju's Darangswi Oreum opens tomorrow. Seoul: 8 °C, drizzle, rain Wednesday. (updated 2026-12-15)
+- [Cierra el mercado de Jagalchi; Darangswi Oreum abre el 16](https://koreatravelbible.com/es/alerts/) — El mercado de Jagalchi, en Busan, cierra hoy (15 dic) y reabre el 16 a las 05:00; el oreum Darangswi, en Jeju, abre mañana. Seúl: 8 °C y llovizna. (updated 2026-12-15)
+- [チャガルチ市場 休み、ダランシオルム明日再開](https://koreatravelbible.com/ja/alerts/) — 釜山のチャガルチ市場は本日12月15日が定休日、16日05:00に再開します。済州のダランシオルムは入山規制の最終日で、明日から歩けます。ソウルは8℃・小雨、水曜は雨。 (updated 2026-12-15)
+- [札嘎其市場今休市、達朗希嶽明日重開](https://koreatravelbible.com/tw/alerts/) — 釜山札嘎其市場今（15）日為定休日，16 日 05:00 重開；濟州達朗希嶽今為入山管制最後一日，明日重開。首爾 8°C、時有毛毛雨，週三轉雨。 (updated 2026-12-15)
 
 ## Arrival guides in five languages (5)
 
