@@ -129,20 +129,6 @@
       var tk = document.documentElement.getAttribute('data-title-key');
       if (tk) document.title = self.t(tk);
 
-      /* P2-7 (2026-12-15): a footer link that points at a single-address page (the
-         booking page, a tool) carries the language this screen is in — ?lang= for the
-         tools and the booking page, a path for the map. No other link is touched. */
-      var lpath = document.querySelectorAll('a[data-langpath]');
-      for (var lp = 0; lp < lpath.length; lp++) {
-        var base = lpath[lp].getAttribute('data-langpath');
-        var code = l === 'zh' ? 'tw' : l;
-        if (base.indexOf('/hub/nearby') === 0) {
-          lpath[lp].setAttribute('href', base + (code === 'en' ? '' : code + '/'));
-        } else {
-          lpath[lp].setAttribute('href', base + (code === 'en' ? '' : '?lang=' + code));
-        }
-      }
-
       var lb = document.querySelectorAll('[data-langbar] button');
       for (var b = 0; b < lb.length; b++) {
         lb[b].setAttribute('aria-pressed', lb[b].getAttribute('data-lang') === l ? 'true' : 'false');
@@ -174,6 +160,19 @@
         if (u.origin !== location.origin) continue;
         if (!/^\/(hub|tools|cheat-sheet)\//.test(u.pathname)) continue;
         if (u.pathname === '/hub/') continue;
+        /* 2026-12-15 (P2-7): the map has one address per language and only redirects
+           ?lang= there, so a link to it is written as that address directly. */
+        if (/^\/hub\/nearby\/(ja|tw|es|cn)\/$/.test(u.pathname)) {
+          u.searchParams.delete('lang');
+          a.setAttribute('href', u.pathname + u.search + u.hash);
+          continue;
+        }
+        if (u.pathname === '/hub/nearby/') {
+          var code = l === 'zh' ? 'tw' : l;
+          u.searchParams.delete('lang');
+          a.setAttribute('href', '/hub/nearby/' + (code === 'en' ? '' : code + '/') + u.search + u.hash);
+          continue;
+        }
         u.searchParams.set('lang', l);
         a.setAttribute('href', u.pathname + u.search + u.hash);
       }
