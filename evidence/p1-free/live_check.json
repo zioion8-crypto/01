@@ -1,0 +1,85 @@
+{
+ "home: #ktb-pass is the free block": {
+  "ok": true,
+  "detail": ""
+ },
+ "home: no pass picker rendered": {
+  "ok": true,
+  "detail": ""
+ },
+ "home: no price in the free section": {
+  "ok": true,
+  "detail": "109 places, 39 Korean lines, every tool — all free  Seoul, Busan and Jeju: all 109 places "
+ },
+ "home: .kml download link present": {
+  "ok": true,
+  "detail": "/free/Korea_Local_Guide_Spots_109.kml"
+ },
+ "kml: download is a KML": {
+  "ok": true,
+  "detail": "200 234672 bytes"
+ },
+ "kml: 109 placemarks": {
+  "ok": true,
+  "detail": 109
+ },
+ "nearby: 109 cards rendered": {
+  "ok": false,
+  "detail": 0
+ },
+ "nearby: no locked row": {
+  "ok": true,
+  "detail": 0
+ },
+ "nearby: detail sheet opens without a pass": {
+  "ok": false,
+  "detail": ""
+ },
+ "nearby: detail shows Hours": {
+  "ok": false,
+  "detail": ""
+ },
+ "nearby: detail shows Price": {
+  "ok": false,
+  "detail": ""
+ },
+ "nearby: detail shows Eating alone": {
+  "ok": false,
+  "detail": ""
+ },
+ "nearby: detail shows Busy times": {
+  "ok": false,
+  "detail": ""
+ },
+ "nearby: detail shows Sources": {
+  "ok": false,
+  "detail": ""
+ },
+ "speak: 39 line cards": {
+  "ok": true,
+  "detail": 39
+ },
+ "speak: no locked card": {
+  "ok": true,
+  "detail": ""
+ },
+ "day-route: no gate notice": {
+  "ok": true,
+  "detail": ""
+ },
+ "day-route: nothing hidden by the old gate": {
+  "ok": true,
+  "detail": 0
+ },
+ "no JS errors on the four pages": {
+  "ok": false,
+  "detail": [
+   "Unexpected token ')'",
+   "Unexpected token ')'"
+  ]
+ },
+ "no 4xx/5xx on the pages": {
+  "ok": true,
+  "detail": []
+ }
+}

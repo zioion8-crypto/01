@@ -1092,10 +1092,7 @@
     jumpSpot();
   }
 
-  /* ---------- the place card ----------
-     2026-12-14 P1: there is no locked row any more — every place carries its
-     photo, name, Korean name, address and both map links, and opens its body. */
-  function card(s) {
+  /* a dated operational notice, as a hint key on the card */
   function noticeHintKey(n) {
     if (n.kind === 'season-ended') return 'ntc.season';
     /* an event the place hosts is neither a warning nor a service change: it gets
@@ -1142,6 +1139,9 @@
     openDetail(s);
   }
 
+  /* ---------- the place card ----------
+     2026-12-14 P1: there is no locked row any more — every place carries its
+     photo, name, Korean name, address and both map links, and opens its own body. */
   function card(s) {
     var d = st.dist && st.dist[s.no];
     var pk = st.pickBy[s.no];
