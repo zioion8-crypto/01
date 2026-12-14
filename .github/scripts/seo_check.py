@@ -8,6 +8,10 @@ Runs on every push and fails the run when the signals Google reads drift apart:
   3. no unintended noindex  (/hub/ is exempt: the hub entry stub is noindex by design)
   4. hreflang alternates resolve to a real page, are declared back by their target,
      and the language roots carry one identical set in both the HTML and the sitemap
+  5. every sitemap page has a <title> of 60 characters or fewer and a <meta
+     name="description"> of 160 or fewer (a search result cuts a longer one)
+  6. hub/data/spots.json still describes one public dataset: no meta field claims a
+     paid or locked set of places (the pass ended on 2026-12-14)
 
 Two hosts, two clusters (2026-12-02 onwards):
 
@@ -32,6 +36,7 @@ Exit:   0 = clean (warnings allowed), 1 = at least one error
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -73,6 +78,20 @@ CN_SHARED_PREFIXES = ("/hub/", "/tools/", "/free/", "/cheat-sheet/", "/assets/",
 # redirects to a language home with JS, so it is deliberately kept out of the index.
 NOINDEX_EXEMPT_PREFIXES = ("/hub/",)
 
+# A search result keeps roughly 60 characters of a <title> and 160 of a description;
+# anything past that is cut mid-word. /hub/booking/ shipped at 61 and 188 on 2026-12-15.
+MAX_TITLE = 60
+MAX_DESC = 160
+
+# Copy that described the pass era as if it were still true. The nine-free / 100-locked
+# split ended on 2026-12-14 (#111224); a meta field that revives it tells outside readers
+# (AI crawlers, scrapers) that most of the dataset is held back when none of it is.
+STALE_DATASET_COPY = (
+    "the paid 100",
+    "keep name/area/address/map link only",
+    "nine free places",
+)
+
 # Ordinary URLs that must stay out of every hreflang cluster. The cheat sheet is a
 # standalone page in Simplified Chinese, not the zh-Hans entry of the language roots, so
 # declaring it as an alternate (the 2026-11-27 GSC conflict) would split the signals again.
@@ -90,6 +109,9 @@ class HeadParser(HTMLParser):
         self.canonical: list[str] = []
         self.alternates: list[tuple[str, str]] = []
         self.robots: list[str] = []
+        self.title: str | None = None
+        self.description: str | None = None
+        self._in_title = False
         self.html_lang: str | None = None
         self._in_head = True
 
@@ -110,6 +132,18 @@ class HeadParser(HTMLParser):
         elif tag == "meta":
             if a.get("name", "").lower() == "robots" and a.get("content"):
                 self.robots.append(a["content"].lower())
+            if a.get("name", "").lower() == "description" and self.description is None:
+                self.description = a.get("content", "").strip()
+        elif tag == "title" and self._in_head and self.title is None:
+            self._in_title = True
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self._in_title = False
+
+    def handle_data(self, data):
+        if self._in_title and self.title is None:
+            self.title = data.strip()
 
 
 def to_paths(url: str) -> list[str]:
@@ -284,6 +318,18 @@ def main() -> int:
         if noindex and not exempt:
             err(f"[robots] {loc} is in the sitemap but has noindex")
 
+        if not head.title:
+            err(f"[title] {loc} has no <title>")
+        elif len(head.title) > MAX_TITLE:
+            err(f"[title] {loc} is {len(head.title)} characters (> {MAX_TITLE}): "
+                f"{head.title}")
+
+        if not head.description:
+            err(f"[desc] {loc} has no <meta name=\"description\">")
+        elif len(head.description) > MAX_DESC:
+            err(f"[desc] {loc} is {len(head.description)} characters (> {MAX_DESC}): "
+                f"{head.description}")
+
     # 4) hreflang: exists, declared back, roots identical in HTML and sitemap
     sitemap_alts = dict(entries)
     cn_paths = cn_worker_paths(root)
@@ -377,6 +423,44 @@ def main() -> int:
                 f"({describe_diff(html_map, want)})")
         if head.canonical and norm_url(head.canonical[0]) != cluster_url:
             err(f"[canonical] {cluster_url} declares {head.canonical[0]}")
+
+    # 6) the place dataset still describes one public set (the pass ended 2026-12-14)
+    spots_path = root / "hub" / "data" / "spots.json"
+    if not spots_path.is_file():
+        err("[spots] hub/data/spots.json not found")
+    else:
+        try:
+            dataset = json.loads(spots_path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            err(f"[spots] hub/data/spots.json is not valid JSON: {exc}")
+        else:
+            meta = dataset.get("meta") or {}
+            places = dataset.get("spots") or []
+
+            def walk(node, where: str) -> None:
+                if isinstance(node, dict):
+                    for k, v in node.items():
+                        walk(v, f"{where}.{k}" if where else str(k))
+                elif isinstance(node, list):
+                    for i, v in enumerate(node):
+                        walk(v, f"{where}[{i}]")
+                elif isinstance(node, str):
+                    low = node.lower()
+                    for marker in STALE_DATASET_COPY:
+                        if marker in low:
+                            err(f"[spots] meta.{where} still describes the pass era "
+                                f"(\"{marker}\"), but all {len(places)} places are public")
+
+            for key, value in meta.items():
+                walk(value, str(key))
+
+            free = meta.get("freeOpen") or {}
+            if places and free.get("count") not in (None, len(places)):
+                err(f"[spots] meta.freeOpen.count is {free.get('count')}, "
+                    f"the file holds {len(places)} places")
+            if places and free.get("locked") not in (None, 0):
+                err(f"[spots] meta.freeOpen.locked is {free.get('locked')}, "
+                    "but no place is locked")
 
     for w in dict.fromkeys(warnings):
         print(f"WARN  {w}")

@@ -58,7 +58,7 @@
     "note": "Open in full on /hub/nearby/ and its four language entries: address, hours, price, tip and both map links, no pack."
    }
   },
-  "richPreview": "The nine free places (the day-1 route's seven plus one Busan and one Jeju sample) also carry the full checked pack (hours, prices, payment, tips) in this file; the paid 100 keep name/area/address/map link only.",
+  "richPreview": "All 109 places carry the full checked record in this file — hours, prices, how to pay, the queue, the local tip and both map links, the day-1 route and the Busan and Jeju samples included. Nothing here is a preview: the 9-free / 100-locked preview this key used to describe ended on 2026-12-14.",
   "day1": {
    "route": "Seoul day 1",
    "stops": [

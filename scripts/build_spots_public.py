@@ -30,12 +30,38 @@ FREE_RULE = (
     "The 9-free / 100-locked split that this file used to describe ended on 2026-12-14."
 )
 
+# The sentence meta.richPreview carried through the pass era. It is the one place a
+# reader outside the site (AI crawler, scraper) is told what this dataset holds, so a
+# build that would ship it again stops here instead of publishing a paid/locked set
+# that does not exist (the pass ended on 2026-12-14, #111224).
+STALE_PREVIEW_COPY = (
+    "the paid 100",
+    "keep name/area/address/map link only",
+    "nine free places",
+)
+
+
+def stale_preview(meta: dict) -> str:
+    """The pass-era phrase still standing in meta, or an empty string."""
+    text = str(meta.get("richPreview", "")).lower()
+    for marker in STALE_PREVIEW_COPY:
+        if marker in text:
+            return marker
+    return ""
+
 
 def build():
     with open(SRC, encoding="utf-8") as f:
         data = json.load(f)
     meta = data.get("meta") or {}
     spots = data.get("spots") or []
+    stale = stale_preview(meta)
+    if stale:
+        raise SystemExit(
+            f"REFUSED: hub/data/spots.json meta.richPreview still says \"{stale}\" — "
+            f"all {len(spots)} places are public, so the description has to say so "
+            "before this file is built from it."
+        )
     verified = meta.get("verifiedDate", "")
     public = {
         "meta": {

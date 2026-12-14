@@ -135,11 +135,11 @@ T = {
 }
 
 META = {
-    "en": {"title": "Book Korea 2026: flights, hotels, AREX, eSIM — partner prices",
-           "desc": "The five booking steps of a Korea trip in one place: flights and Seoul hotels, the AREX Express, an Incheon pickup, an eSIM and the KTX — with the partner's price and the date it was read.",
+    "en": {"title": "Book Korea 2026: flights, hotels, AREX, eSIM — partner rates",
+           "desc": "Five booking steps for a Korea trip in one page: flights, Seoul hotels, AREX, an Incheon pickup, an eSIM and the KTX — price and read date on each card.",
            "locale": "en_US", "html": "en"},
     "es": {"title": "Reservar Corea 2026: vuelos, hoteles, AREX y eSIM",
-           "desc": "Los cinco pasos de reserva de un viaje a Corea en un solo sitio: vuelos y hoteles en Seúl, AREX Express, recogida en Incheon, eSIM y KTX, con el precio del socio y la fecha de lectura.",
+           "desc": "Los cinco pasos de reserva de un viaje a Corea en una página: vuelos y hoteles en Seúl, AREX, recogida en Incheon, eSIM y KTX, con el precio del socio.",
            "locale": "es_ES", "html": "es"},
     "ja": {"title": "韓国 2026 予約：航空券・ホテル・AREX・eSIM の提携価格",
            "desc": "韓国旅行の予約5ステップを1か所に：航空券とソウルのホテル、AREX エクスプレス、仁川の送迎、eSIM、KTX。提携先の価格と確認日つき。",
