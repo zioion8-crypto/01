@@ -3,6 +3,9 @@
 
   spots.public.json  free day-1 places in full + locked places as metadata
                      only (area and category; no coordinates — 2096 §4.1).
+                     A locked place also carries its dated notice as
+                     notice{kind,from,to,asOf} — no prose, no name — so the
+                     locked card can say "closure notice" (P2-NOTICE-LOCK).
                      Safe to commit to the public repo.
   spots.locked.json  the locked places in full, for the Worker KV upload.
                      NEVER commit this to the public repo: the script
@@ -24,6 +27,7 @@ Usage:
       [--report /path/to/report.md]
 """
 import argparse
+import copy
 import json
 import pathlib
 import sys
@@ -31,6 +35,13 @@ import sys
 # Fields a locked place may expose publicly. No name (en/cn/zh/ja/kr),
 # no address (addr/addrCn/addrZh), no map links (naver/google).
 LOCKED_META_FIELDS = ("no", "city", "area", "grp", "cat", "night", "rain")
+# A dated operational notice travels with a locked place as its four keys only.
+# `kind` is what /hub/nearby/ reads to pick the one-line hint (season-ended, event,
+# closure, service-change) and the dates say when it applies; the notice's own prose
+# (en/cn/zh/ja/kr/es) names the place and is part of what a pass unlocks, so it stays
+# out. 2026-12-14 P2-NOTICE-LOCK: the locked 100 carried no notice at all, so the
+# page's locked-card hint branch could never run.
+NOTICE_META_FIELDS = ("kind", "from", "to", "asOf")
 # Coordinates are secret too (2096 §4.1): lat/lng alone identify a place
 # by reverse geocoding, so they stay out of the public file entirely.
 SECRET_FIELDS = ("en", "cn", "zh", "ja", "kr", "addr", "addrCn", "addrZh",
@@ -88,8 +99,29 @@ def main() -> int:
             free.append(spot)
         else:
             locked_full.append(spot)
-            locked_meta.append({k: spot[k] for k in LOCKED_META_FIELDS
-                                if k in spot})
+            meta = {k: spot[k] for k in LOCKED_META_FIELDS if k in spot}
+            notice = spot.get("notice")
+            if isinstance(notice, dict):
+                nm = {k: notice[k] for k in NOTICE_META_FIELDS if notice.get(k)}
+                if nm.get("kind"):
+                    meta["notice"] = nm
+            locked_meta.append(meta)
+
+    # Coverage travels whole, and the two fields the page's sentence counts on are
+    # guaranteed to be there: `daily` (the morning pass) and `weekly.behind` (the
+    # anchors that pass did not open, so checked + behind = total). Without the
+    # latter /hub/nearby/ painted 101 + 9 = 110 because it fell back to weekly.count
+    # (P3-COV-SUM, 2026-12-14); without either it read "undefined of undefined".
+    coverage = copy.deepcopy(data.get("meta", {}).get("verifiedCoverage") or {})
+    if coverage:
+        if coverage.get("daily") is None and coverage.get("checked") is not None:
+            coverage["daily"] = coverage["checked"]
+        weekly = coverage.get("weekly")
+        if isinstance(weekly, dict) and "behind" not in weekly:
+            checked_date = coverage.get("checkedDate")
+            weekly["behind"] = sorted(
+                int(s["no"]) for s in spots
+                if s.get("verified") and checked_date and s["verified"] != checked_date)
 
     public = {
         "meta": {
@@ -104,8 +136,7 @@ def main() -> int:
             # 2096: the public file feeds /hub/nearby/ in live mode, so the header
             # sentence (checked / total / weekly) has to travel with it; without this
             # the page painted "undefined of undefined" the moment the mode went live.
-            **({"verifiedCoverage": data["meta"]["verifiedCoverage"]}
-               if data.get("meta", {}).get("verifiedCoverage") else {}),
+            **({"verifiedCoverage": coverage} if coverage else {}),
             "updated": data.get("meta", {}).get("updated", ""),
         },
         "cats": data.get("cats", {}),
@@ -167,6 +198,11 @@ def main() -> int:
         f"- total: {len(spots)}",
         f"- free (day-1 + regional samples, full): {len(free)}",
         f"- locked (metadata only in public): {len(locked_meta)}",
+        f"- locked carrying a notice{{kind,from,to,asOf}}: "
+        f"{sum(1 for m in locked_meta if m.get('notice'))}",
+        f"- coverage: daily {coverage.get('daily')} / checked {coverage.get('checked')} "
+        f"/ total {coverage.get('total')} / weekly behind "
+        f"{len((coverage.get('weekly') or {}).get('behind') or [])}",
         f"- missing: {len(missing)} {missing if missing else ''}".rstrip(),
         f"- duplicates: {len(dupes)} {dupes if dupes else ''}".rstrip(),
         f"- leaked locked name/address/map-link values in public: {len(leaks)}",

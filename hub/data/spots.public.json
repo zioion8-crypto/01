@@ -9,6 +9,7 @@
   "verifiedCoverage": {
    "checkedDate": "2026-12-14",
    "checked": 101,
+   "daily": 101,
    "total": 109,
    "weekly": {
     "count": 9,
@@ -21,6 +22,16 @@
      29,
      52,
      63,
+     76,
+     90
+    ],
+    "behind": [
+     2,
+     17,
+     22,
+     23,
+     29,
+     52,
      76,
      90
     ],
@@ -2552,7 +2563,12 @@
    "grp": "Gangnam",
    "cat": "culture",
    "night": false,
-   "rain": false
+   "rain": false,
+   "notice": {
+    "kind": "season-ended",
+    "to": "2026-10-31",
+    "asOf": "2026-12-14"
+   }
   },
   {
    "no": 12,
@@ -2651,7 +2667,12 @@
    "grp": "Yeongdo",
    "cat": "cafe",
    "night": false,
-   "rain": false
+   "rain": false,
+   "notice": {
+    "kind": "service-change",
+    "from": "2026-01-15",
+    "asOf": "2026-12-14"
+   }
   },
   {
    "no": 26,
@@ -2876,7 +2897,13 @@
    "grp": "Seongsu",
    "cat": "food",
    "night": true,
-   "rain": true
+   "rain": true,
+   "notice": {
+    "kind": "closure",
+    "from": "2026-12-17",
+    "to": "2026-12-17",
+    "asOf": "2026-12-13"
+   }
   },
   {
    "no": 52,
@@ -2948,7 +2975,13 @@
    "grp": "Jongno & Gwanghwamun",
    "cat": "culture",
    "night": false,
-   "rain": false
+   "rain": false,
+   "notice": {
+    "kind": "event",
+    "from": "2026-12-11",
+    "to": "2027-01-10",
+    "asOf": "2026-12-11"
+   }
   },
   {
    "no": 60,
@@ -2975,7 +3008,13 @@
    "grp": "Bukchon & Samcheong",
    "cat": "market",
    "night": false,
-   "rain": true
+   "rain": true,
+   "notice": {
+    "kind": "service-change",
+    "from": "2026-09-29",
+    "to": "2027-01-30",
+    "asOf": "2026-12-14"
+   }
   },
   {
    "no": 63,
@@ -3137,7 +3176,12 @@
    "grp": "Yeongdo",
    "cat": "culture",
    "night": false,
-   "rain": false
+   "rain": false,
+   "notice": {
+    "kind": "service-change",
+    "from": "2026-07-03",
+    "asOf": "2026-12-14"
+   }
   },
   {
    "no": 83,
@@ -3146,7 +3190,12 @@
    "grp": "Yeongdo",
    "cat": "culture",
    "night": true,
-   "rain": false
+   "rain": false,
+   "notice": {
+    "kind": "service-change",
+    "from": "2026-01-15",
+    "asOf": "2026-12-14"
+   }
   },
   {
    "no": 84,
@@ -3371,7 +3420,13 @@
    "grp": "East Jeju",
    "cat": "culture",
    "night": false,
-   "rain": false
+   "rain": false,
+   "notice": {
+    "kind": "closure",
+    "from": "2026-11-01",
+    "to": "2026-12-15",
+    "asOf": "2026-12-14"
+   }
   },
   {
    "no": 109,

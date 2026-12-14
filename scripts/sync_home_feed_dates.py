@@ -126,7 +126,7 @@ DATE_RULES = [
 # count comes from hub/data/spots.public.json meta.verifiedCoverage.checked.
 COVERAGE_RULES = [
     ('index.html', r'(\d+)( re-checked against the operator)'),
-    ('hub/nearby/index.html', r'(\d+)( re-checked that morning)'),
+    ('hub/nearby/index.html', r'(\d+)( checked that morning)'),
 ]
 
 

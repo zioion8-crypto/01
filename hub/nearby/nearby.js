@@ -214,7 +214,7 @@
   /* The version keeps a stale copy of the place data out of the browser cache after a deploy
      (force-cache used to hand back the previous spots.json for hours). */
   fetch(DATA + ((window.KTB_PASS && (window.KTB_PASS.mode === 'mock' || window.KTB_PASS.mode === 'live'))
-      ? 'spots.public.json?v=20261214b' : 'spots.json?v=20261214b'))
+      ? 'spots.public.json?v=20261214d' : 'spots.json?v=20261214d'))
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       /* 2094 C: spots.public.json splits free(9, full) / locked(100, meta
@@ -270,7 +270,7 @@
      without an entry is left unmarked: the card says nothing rather than guess, and the
      note under the filter says how many of the 109 carry a checked closing day. */
   function loadClosures() {
-    fetch(DATA + 'spot-closures.json?v=20261214b')
+    fetch(DATA + 'spot-closures.json?v=20261214d')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.clos = d || null;
@@ -289,7 +289,7 @@
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
-    fetch(DATA + 'regional-picks.json?v=20261214b')
+    fetch(DATA + 'regional-picks.json?v=20261214d')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.picks = d && d.markets ? d.markets : null;

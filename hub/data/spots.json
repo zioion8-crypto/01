@@ -11,6 +11,7 @@
   "verifiedCoverage": {
    "checkedDate": "2026-12-14",
    "checked": 101,
+   "daily": 101,
    "total": 109,
    "weekly": {
     "count": 9,
@@ -4291,13 +4292,13 @@
     "kind": "service-change",
     "from": "2026-09-29",
     "to": "2027-01-30",
-    "asOf": "2026-12-06",
-    "en": "Lunchbox cafe closed Mondays and Sunday 20 Dec (third Sunday). The customer centre is being rebuilt to 30 Jan 2027: coins are sold at a temporary counter, the indoor 2nd-3rd-floor seating is shut and you eat at the outdoor tables. Coins 11:00-15:00 weekdays, 11:00-16:00 weekends.",
-    "ja": "お弁当カフェは月曜と12月20日（日・第3日曜）が休み。顧客センターは2027年1月30日まで改修工事中で、葉銭（ヨプチョン）は臨時カウンター販売、2〜3階の屋内席は閉鎖、屋外テーブルで食べます。葉銭は平日11:00〜15:00、週末11:00〜16:00。",
-    "zh": "便當咖啡館週一及 12 月 20 日（週日，第三個週日）休息。顧客中心整修至 2027 年 1 月 30 日：銅錢改在臨時櫃檯販售，2–3 樓室內座位關閉，改在戶外桌用餐。銅錢平日 11:00–15:00、週末 11:00–16:00。",
-    "cn": "便当咖啡馆周一及 12 月 20 日（周日，第三个周日）休息。顾客中心整修至 2027 年 1 月 30 日：铜钱改在临时柜台售卖，2–3 楼室内座位关闭，改在户外桌用餐。铜钱平日 11:00–15:00、周末 11:00–16:00。",
-    "es": "La cafetería del lunchbox cierra los lunes y el domingo 20 de diciembre (tercer domingo). El centro de visitantes está en obras hasta el 30 de enero de 2027: las monedas se venden en un mostrador provisional, el comedor interior de las plantas 2 y 3 está cerrado y se come en las mesas de fuera. Monedas: 11:00-15:00 entre semana, 11:00-16:00 fines de semana.",
-    "kr": "도시락카페 월요일·12/20(일, 셋째 일요일) 휴무. 고객센터 2027-01-30까지 공사로 엽전은 임시 판매대, 2·3층 실내식사 폐쇄, 야외 테이블 이용. 엽전 평일 11:00~15:00·주말 11:00~16:00."
+    "asOf": "2026-12-14",
+    "en": "Lunchbox cafe closed every Monday and on the third Sunday of each month, when the whole market shuts too (20 December, then 17 January and 21 February). The customer centre is being rebuilt to 30 Jan 2027: coins are sold at a temporary counter, the indoor 2nd-3rd-floor seating is shut and you eat at the outdoor tables. Coins 11:00-15:00 weekdays, 11:00-16:00 weekends.",
+    "ja": "お弁当カフェは毎週月曜と、市場全体も休みになる第3日曜（12月20日、続いて1月17日・2月21日）が休みです。顧客センターは2027年1月30日まで改修工事中で、葉銭（ヨプチョン）は臨時カウンター販売、2〜3階の屋内席は閉鎖、屋外テーブルで食べます。葉銭は平日11:00〜15:00、週末11:00〜16:00。",
+    "zh": "便當咖啡館每週一及市場整體也休息的第三個週日（12月20日，接著 1月17日、2月21日）休息。顧客中心整修至 2027 年 1 月 30 日：銅錢改在臨時櫃檯販售，2–3 樓室內座位關閉，改在戶外桌用餐。銅錢平日 11:00–15:00、週末 11:00–16:00。",
+    "cn": "便当咖啡馆每周一及市场整体也休息的第三个周日（12月20日，接着 1月17日、2月21日）休息。顾客中心整修至 2027 年 1 月 30 日：铜钱改在临时柜台售卖，2–3 楼室内座位关闭，改在户外桌用餐。铜钱平日 11:00–15:00、周末 11:00–16:00。",
+    "es": "La cafetería del lunchbox cierra todos los lunes y el tercer domingo de cada mes, cuando también cierra el mercado entero (20 de diciembre, luego el 17 de enero y el 21 de febrero). El centro de visitantes está en obras hasta el 30 de enero de 2027: las monedas se venden en un mostrador provisional, el comedor interior de las plantas 2 y 3 está cerrado y se come en las mesas de fuera. Monedas: 11:00-15:00 entre semana, 11:00-16:00 fines de semana.",
+    "kr": "도시락카페 매주 월요일·매월 셋째 일요일(시장 전체 휴무, 12/20 → 1/17 → 2/21) 휴무. 고객센터 2027-01-30까지 공사로 엽전은 임시 판매대, 2·3층 실내식사 폐쇄, 야외 테이블 이용. 엽전 평일 11:00~15:00·주말 11:00~16:00."
    },
    "photoUrl": "/img/ktb/spot-62-tongin-market.webp?v=1213d",
    "photoLicense": "Original photograph (© Korea Travel Bible)",
