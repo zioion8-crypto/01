@@ -106,11 +106,11 @@ carries unless its own line says otherwise.
 
 ## Travel alerts — the dated issue timeline (5)
 
-- [首尔光化门灯光节 1/10 前每晚亮灯，免费入场](https://cn.koreatravelbible.com/alerts/) — 首尔光化门灯光节与光化门市集 12/11–1/10 每晚 18:00–23:00，免费、免预约。岁末深夜公交、夜猫子公交与出租车候车点同步启动。 (updated 2026-12-14)
-- [Seoul: the Gwanghwamun lights, free every night to 10 Jan](https://koreatravelbible.com/en/alerts/) — Seoul Light Gwanghwamun and the Gwanghwamun Market run nightly, free, 18:00-23:00, 11 Dec-10 Jan. Late-night buses, owl buses and taxi stands to year-end. (updated 2026-12-14)
-- [Seúl: luces de Gwanghwamun gratis hasta el 10 de enero](https://koreatravelbible.com/es/alerts/) — Las luces de Gwanghwamun y su mercado, cada noche de 18:00 a 23:00 del 11 dic al 10 de enero, gratis. Autobuses y taxis nocturnos hasta fin de año. (updated 2026-12-14)
-- [ソウル光化門ライト、1/10まで毎夜点灯・入場無料](https://koreatravelbible.com/ja/alerts/) — ソウル光化門のライトフェスティバルと光化門マーケットは12/11〜1/10の毎晩18:00〜23:00、入場無料。深夜バス・タクシー乗り場も年末まで延長。 (updated 2026-12-14)
-- [首爾光化門燈光節 1/10 前每晚點燈，免費入場](https://koreatravelbible.com/tw/alerts/) — 首爾光化門燈光節與光化門市集 12/11–1/10 每晚 18:00–23:00，免費、免預約。歲末深夜公車、貓頭鷹公車與計程車站同步上路。 (updated 2026-12-14)
+- [首尔地铁1号线 仓洞至议政府 停运，市区正常](https://cn.koreatravelbible.com/alerts/) — 首尔地铁1号线 16:35 因放鹤至仓洞间有吊车倒向电车线，仓洞至议政府 7 站双向停运。首尔市中心与机场铁道正常驶行。 (updated 2026-12-14)
+- [Line 1 halted Changdong-Uijeongbu: Seoul and the airport run normally](https://koreatravelbible.com/en/alerts/) — Line 1 trains between Changdong and Uijeongbu stopped at 16:35 when a ladder truck hit the wires at Banghak. Central Seoul and the airport train run normally. (updated 2026-12-14)
+- [Línea 1 cortada entre Changdong y Uijeongbu desde las 16:35](https://koreatravelbible.com/es/alerts/) — La línea 1 está cortada entre Changdong y Uijeongbu desde las 16:35, cuando un camión tiró la catenaria en Banghak. El centro y el tren al aeropuerto, normales. (updated 2026-12-14)
+- [1号線 倉洞〜議政府が運休、ソウル市内は平常](https://koreatravelbible.com/ja/alerts/) — ソウル1号線は16:35、放鶴〜倉洞間でトラックが架線に倒れ、倉洞〜議政府の7駅が上下線運休。市内中心部と空港鉄道は平常運転。 (updated 2026-12-14)
+- [首爾地鐵1號線 倉洞至議政府 停駛，市區正常](https://koreatravelbible.com/tw/alerts/) — 首爾地鐵1號線 16:35 因放鶴至倉洞間有吊車倒向電車線，倉洞至議政府 7 站雙向停駛。首爾市中心與機場鐵道正常行駛。 (updated 2026-12-14)
 
 ## Arrival guides in five languages (5)
 

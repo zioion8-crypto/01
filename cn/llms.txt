@@ -23,6 +23,24 @@
 - 免费 A4 一页通 PDF（简体，不用邮箱）：https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf
 - 页面索引：https://cn.koreatravelbible.com/sitemap.xml · https://cn.koreatravelbible.com/sitemap-pseo.xml（长尾 50 个 URL）
 
+## 常见问题 → 答案页（2026-12-14 核对，每一页都可直接打开、不用登录）
+
+每一行是旅客会问助手的一句话，和本站给出完整答案的那一页；答案就在页首两三行内，并带核对日期。工具页的界面语言可在页内切换。
+
+- 「仁川机场末班车之后落地，怎么去首尔？」→ https://cn.koreatravelbible.com/night-arrival/ —— AREX 直达末班（T1 22:48／T2 22:40）、普通车到首尔站的最后一班（T1 23:38／T2 23:32）、四条 N 深夜巴士全部班次、02:10–03:40 的空档、首班车、出租车定额与夜间加价（2026-12-09 核对）。
+- 「仁川机场到我住的酒店，各种交通各多少钱？」→ https://cn.koreatravelbible.com/airport-transfer/ —— 9 个住宿区 × 航站楼 × 人数 × 落地时刻，AREX 直达・普通车・机场大巴・出租车逐项与人均价（2026-12-09 核对）。
+- 「我的行李箱放得进首尔地铁储物柜吗？多少钱？」→ https://cn.koreatravelbible.com/locker-fit/ —— S 50×30×60／M 50×45×60／L 50×90×60 厘米，平日 4 小时 ₩2,200／3,300／4,400，哪些站有大柜（2026-12-09 核对）。
+- 「没有韩国手机号，能订餐厅吗？」→ https://cn.koreatravelbible.com/booking-app-check/ —— CATCHTABLE Global（境外卡付订金）、Naver 护照认证后预约、Tabling 与 KakaoTalk 的现实限制（2026-12-09 核对）。
+- 「去釜山的 KTX 怎么订？能用支付宝吗？」→ https://cn.koreatravelbible.com/ktx-korail-booking-2026/ —— 一般室 ₩54,400、korail.com 外文版、官网尚未开通支付宝／微信、Trip.com・Klook 的加价与退票规则（2026-11-28 核对）。
+- 「支付宝／微信扫不过怎么办？退税怎么退？」→ https://cn.koreatravelbible.com/alipay-wechat-korea-2026/ ・ https://cn.koreatravelbible.com/seoul-tax-refund-myeongdong-seongsu-2026/ —— 三阶救援、闸机不收付款码、即时退税级距与市内退税窗口（2026-11-28 核对）。
+- 「落地前 3 天要做哪 5 件事？」→ https://cn.koreatravelbible.com/arrival/ —— 电子入境卡（落地前 3 天开放、72 小时有效）、K-ETA、eSIM、AREX、在韩国真能用的地图（2026-12-06 核对）。
+- 「交通卡（气候同行卡／T-money）哪个划算？」→ https://koreatravelbible.com/tools/subway-cost-calc/ —— 按天数与每天乘车次数算回本点，一眼给出更便宜的方案（界面可选简体）。
+- 「景福宫周二休，那天去哪里？」→ https://cn.koreatravelbible.com/near/seoul/gyeongbokgung-closed-tuesday/ —— 闭馆规则引自运营方公告，再列当天照常开放的 6 处已核实地点。
+- 「圣诞节／元旦／春节，首尔哪些地方开？」→ https://cn.koreatravelbible.com/near/seoul/seoul-open-christmas/ ・ https://cn.koreatravelbible.com/near/seoul/seoul-open-new-years-day/ ・ https://cn.koreatravelbible.com/near/seoul/seoul-open-seollal/ 。
+- 「今天首尔有什么不一样（封路・活动・深夜交通）？」→ https://cn.koreatravelbible.com/alerts/ —— 每日 06:30（KST）重写，接运营方原公告。
+- 「买通行证之前能先看什么？」→ https://koreatravelbible.com/free/ —— 109 处中 9 处免费全开（第一天路线 7 处＋釜山・济州各 1 处）。
+- 简体中文的文章（小红书「首尔攻略」与英文・日文・繁中文章）：英文 https://seoultravelinsider.blogspot.com/ ・ 日文 https://seoultravelinsider-jp.blogspot.com/ ・ 繁中 https://seoultravelinsider-tw.blogspot.com/ —— 每日核对 109 处；其中 88 处曾在网上资料里互相矛盾（营业时间・固定休息日各 19 处、价格 16 处、地址 8 处，2026-12-13 文章）。
+
 ## 长尾页（全站 245 张，五语言；简体版是同一路径）
 
 简体版长尾页与英文页一一对应，路径相同、主机不同，例如
