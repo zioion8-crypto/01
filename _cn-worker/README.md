@@ -26,7 +26,7 @@
 | 그 밖의 경로(예: `/alipay-wechat-korea-2026/`) | `/cn` + 경로 |
 | `/cn/…` | 301 → 접두어 제거 (한 페이지 = 한 URL) |
 | `/robots.txt` | Baiduspider·Bytespider·Sogou·360·Yisou + 주요 AI 크롤러(GPTBot·OAI-SearchBot·ChatGPT-User·PerplexityBot/User·ClaudeBot/User/SearchBot·Google-Extended·Applebot-Extended) 허용 + `?lang=`·`?course=`·`?utm_`·`?discount_code=` 는 Disallow(정본은 파라미터 없는 URL) + 이 사이트맵 |
-| `/sitemap.xml` | `worker.js` 의 `CN_PAGES`(중국어 12 URL)로 직접 생성. `live` 로 표시된 3건(`/`, `/hub/nearby/cn/` = `spots`, `/alerts/` = `alerts`)의 lastmod 는 요청 시점에 원본에서 읽어 채웁니다 (2026-12-11부터) |
+| `/sitemap.xml` | `worker.js` 의 `CN_PAGES`(중국어 14 URL)로 직접 생성. `live` 로 표시된 3건(`/`, `/hub/nearby/cn/` = `spots`, `/alerts/` = `alerts`)의 lastmod 는 요청 시점에 원본에서 읽어 채웁니다 (2026-12-11부터) |
 | `/llms.txt` | 원본 `/cn/llms.txt`(중국어 llms 요약). 없으면 메인의 영문 `/llms.txt` 로 폴백 — 404 를 내지 않는다 |
 
 `HEAD` 요청은 `GET` 과 **같은 상태·같은 헤더로 본문 없이** 응답합니다(2026-12-08 `P3-HD1`).
@@ -44,7 +44,7 @@ HTTP 200 을 그대로 유지하되, `<link rel="canonical">`·`og:url`·JSON-LD
 | 요청 | 원본 | canonical / hreflang | 비고 |
 |---|---|---|---|
 | `/` `/incheon-midnight-bus-2026/` 등 중국어 페이지(원본 `/cn/…`) | `/cn/…` | **자기 호스트** · `lang="zh-CN"` · `zh-Hans`=자기 | 이 도메인이 정본 |
-| `/hub/nearby/cn/` | 같은 경로 | 자기 호스트(정적 값 그대로) | 중국어 nearby |
+| `/hub/nearby/cn/` · `/hub/booking/cn/` | 같은 경로 | 자기 호스트(정적 값 그대로) | 중국어 nearby · 중국어 예약 허브 (2026-12-15 추가) |
 | `/hub/nearby/` (영문 페이지) | `/hub/nearby/` | **원본 그대로**(canonical = 메인 영문, `zh-Hans` = `cn…/hub/nearby/cn/`) | 양쪽이 같은 영문 페이지를 정본으로 주장하지 않음. 언어 바의 EN 이 그대로 동작 |
 | `/tools/`, `/free/`, `/hub/around/` 등 공용 페이지 | 같은 경로 | **원본 그대로**(canonical = 메인) | `?lang=` 로 언어가 바뀌는 공용 URL — 한 URL 에 정본 하나 |
 | `/es/…`, `/tw/…`, `/ja/near/…` 처럼 원본에만 있는 깊은 경로 | 원본 같은 경로(폴백) | **원본 그대로**(canonical = 메인, `lang`·hreflang 도 손대지 않음) | 2026-12-10: 이 호스트는 **중국어판의 정본**일 뿐, 스페인어·일본어·번체중문 페이지의 정본이 아니다. 예전에는 이 경로들이 `candidates[0]`(`/cn/…`, 404) 을 기준으로 판정돼 자기 호스트 canonical·`lang="zh-CN"`·자기 자신을 가리키는 `zh-Hans` 가 붙었고, GSC 가 `중복 페이지, Google에서 사용자와 다른 표준을 선택함` 3건으로 잡았다 |
@@ -55,7 +55,7 @@ HTTP 200 을 그대로 유지하되, `<link rel="canonical">`·`og:url`·JSON-LD
 
 `/sitemap.xml` 은 원본 사이트맵에서 더 이상 파생하지 않습니다 — 2026-12-02 부터 **메인
 `sitemap.xml` 에서 `/cn/` URL 6건을 뺐기** 때문입니다. 정본 목록은 `worker.js` 의 `CN_PAGES`
-배열이며(중국어 12 URL, lastmod 포함), 중국어 페이지를 추가하면 그 배열에 한 줄 추가합니다.
+배열이며(중국어 14 URL, lastmod 포함), 중국어 페이지를 추가하면 그 배열에 한 줄 추가합니다.
 `?lang=`·`?course=`·`?utm_`·`?discount_code=` 는 표시만 바꾸는 같은 페이지라 robots 에서
 Disallow 하고, canonical 은 언제나 파라미터 없는 URL 을 가리킵니다(2026-12-08).
 
@@ -92,6 +92,12 @@ Disallow 하고, canonical 은 언제나 파라미터 없는 URL 을 가리킵�
 `https://koreatravelbible.com/llms.txt` 이고, 전문 목록은 `https://koreatravelbible.com/llms-full.txt` 입니다.
 `/cn/llms.txt` 는 이 저장소의 파일이라 `git push` 만으로 최신이 되고, 워커는 어느 파일을 줄지만 고릅니다.
 
+## 최근 배포
+- **2026-12-15** — 예약 허브의 중국어판 `/hub/booking/cn/` 을 `CN_PAGES` 에 넣고 정본 규칙
+  (`HeadRewriter.isCn`)에 `/hub/booking/cn/` 을 더했습니다. 배포 후 확인: cn 사이트맵 14 URL
+  (`/hub/booking/cn/` 포함, 5개 언어 상호 hreflang), 그 페이지 `lang="zh-CN"`·canonical 자기
+  호스트, 공용 `/hub/nearby/`·`/es/` 는 canonical 그대로(메인), `/cn/…` 은 계속 301.
+
 ## 배포
 
 Cloudflare 대시보드 → Workers & Pages → `ktb-cn` → Edit code 에 이 파일을 붙여넣고 Deploy 하거나,
@@ -108,7 +114,7 @@ curl -X PUT "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/worker
 배포 후 확인(모두 200, `/cn/…` 은 301):
 
 ```bash
-for u in / /robots.txt /sitemap.xml /llms.txt /hub/nearby/cn/ /airport-transfer/ \
+for u in / /robots.txt /sitemap.xml /llms.txt /hub/nearby/cn/ /hub/booking/cn/ /airport-transfer/ \
          /alipay-wechat-korea-2026/ /Korea-Travel-Bible-CN-1pager-2026-11.pdf; do
   curl -s -o /dev/null -w "%{http_code} $u\n" "https://cn.koreatravelbible.com$u"
 done

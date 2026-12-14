@@ -93,9 +93,11 @@ def url_for(path: str) -> str | None:
     if p.endswith("index.html"):
         p = p[: -len("index.html")]
 
-    # The Simplified-Chinese nearby page lives outside /cn/ but is canonically
-    # served by the cn host (see _cn-worker/worker.js), so send it there.
-    if p == "hub/nearby/cn/":
+    # The Simplified-Chinese edition of a shared hub screen lives outside /cn/ but is
+    # canonically served by the cn host (see _cn-worker/worker.js), so send it there.
+    # /hub/booking/cn/ joined the list on 2026-12-15 with the booking hub's five
+    # static addresses.
+    if p in ("hub/nearby/cn/", "hub/booking/cn/"):
         return f"https://{CN_HOST}/{p}"
     return f"https://{MAIN_HOST}/{p}"
 
