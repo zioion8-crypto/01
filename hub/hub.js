@@ -447,4 +447,13 @@
   HUB.langBar();
   HUB.safety(document.getElementById('locSafe'));
   HUB.applyLang();
+  /* 2026-12-14: this file loads in the middle of the page, before the footer that
+     sits under the app, so a language arrival painted the chrome and left the
+     footer (and anything else below the script) in English. Repaint once the
+     document is complete; applyLang is idempotent. */
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () { HUB.applyLang(); });
+  } else {
+    HUB.applyLang();
+  }
 })();
