@@ -28,9 +28,9 @@ PAGE = ROOT / "tools" / "day-route" / "index.html"
 
 EXTRA = {
     "en": {
-        "savedCta": "Build today’s route from your {n} saved places",
-        "savedCta0": "Build today’s route from your saved places",
-        "savedCta1": "Build today’s route from your saved place",
+        "savedCta": "Build today's route from your {n} saved places",
+        "savedCta0": "Build today's route from your saved places",
+        "savedCta1": "Build today's route from your saved place",
         "savedCtaSub": "Grouped by area, nearest first — the hearts you tapped, in one walk.",
         "savedNeed2": "Save one more place and the route can start.",
         "areaPlaces": "{n} places", "areaOpen": "{n} open now", "areaSolo": "{n} solo OK",
@@ -260,7 +260,7 @@ def main() -> int:
         '       shortest way into a route is that heart list — so it is the one Primary\n'
         '       on this page, and it only appears when there is something saved. -->\n'
         '  <button type="button" class="ds-saved" id="savedCta" hidden>\n'
-        '    <b id="savedCtaT">Build today’s route from your saved places</b>\n'
+        '    <b id="savedCtaT">Build today's route from your saved places</b>\n'
         '    <span id="savedCtaS">Grouped by area, nearest first.</span>\n'
         '  </button>\n\n'
         '  <!-- KTB-DAYPLAN')

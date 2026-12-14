@@ -4,7 +4,7 @@
 1. The filter fold lost its > in stage 1: `<div class="ds-filters-in"> data-i18n-aria="nb.ariaFilters"
    aria-label="Filters">` printed the attributes as text on a 390 px screen. This puts the
    attributes back on the element and keeps the i18n hook.
-2. The card and sheet scripts move to v=20261215c so a phone that already cached stage 1
+2. The card and sheet scripts move to v=20261215d so a phone that already cached stage 1
    picks up the detail screen's new order (photo → state → checked → solo/min/reserve →
    price → bar → report → same-neighbourhood feed).
 3. Nothing else in these pages changes; the copy stays per language.
@@ -28,10 +28,10 @@ def main() -> int:
         s = p.read_text(encoding="utf-8")
         o = s
         s = s.replace(BAD, GOOD)
-        s = s.replace("/assets/ktb-spot-detail.js?v=20261214a", "/assets/ktb-spot-detail.js?v=20261215c")
-        s = s.replace("/assets/ktb-spot-detail.css?v=20261214a", "/assets/ktb-spot-detail.css?v=20261215c")
-        s = s.replace("/assets/ktb-ds.css?v=20261215b", "/assets/ktb-ds.css?v=20261215c")
-        s = re.sub(r"nearby\.js\?v=20261215b", "nearby.js?v=20261215c", s)
+        s = s.replace("/assets/ktb-spot-detail.js?v=20261214a", "/assets/ktb-spot-detail.js?v=20261215d")
+        s = s.replace("/assets/ktb-spot-detail.css?v=20261214a", "/assets/ktb-spot-detail.css?v=20261215d")
+        s = s.replace("/assets/ktb-ds.css?v=20261215b", "/assets/ktb-ds.css?v=20261215d")
+        s = re.sub(r"nearby\.js\?v=20261215b", "nearby.js?v=20261215d", s)
         if s != o:
             p.write_text(s, encoding="utf-8")
             changed += 1

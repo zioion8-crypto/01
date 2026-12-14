@@ -121,11 +121,12 @@
   var L2 = {
     en: { open: '● Open now', opens: 'Opens {t}', closed: 'Closed now', unk: 'Hours not confirmed',
           closes: 'closes {t}', checkedBy: 'Checked {d}{src}', srcLbl: ' · operator page',
+          affK: 'Affiliate',
           resv: 'Reservation', resvAsk: 'Ask at the door — no booking line published',
           soloLbl: 'Eating alone', minLbl: 'Minimum order', priceLbl: 'Price',
           barMap: 'Map', barSave: 'Save', barSaved: 'Saved', barOrder: 'Order card', barRoute: 'To my route',
-          barRouteOn: 'Saved · in today’s route', barRouteGo: 'Open my route →',
-          rep: 'Something’s wrong?', repSub: 'Hours, price, a closed day — tell us and we re-check it.',
+          barRouteOn: "Saved · in today's route", barRouteGo: 'Open my route →',
+          rep: "Something's wrong?", repSub: 'Hours, price, a closed day — tell us and we re-check it.',
           repMail: 'Email us about this place', repSubj: 'Place check: {n} (no.{no})',
           affT: 'A bed near these stops', affS: 'The price is the same as on their own site.',
           affR: 'Affiliate link (Trip.com) — you pay the same.',
@@ -134,6 +135,7 @@
           hoursLbl: 'Hours', closedLbl: 'Closed', subLbl: 'Subway', brkLbl: 'Break & last order' },
     ja: { open: '● 営業中', opens: '{t} 開店', closed: '営業時間外', unk: '営業時間は未確認',
           closes: '{t} 閉店', checkedBy: '{d} 確認{src}', srcLbl: ' · 掲載元',
+          affK: '提携',
           resv: '予約', resvAsk: '予約は店頭で — 予約窓口の記載なし',
           soloLbl: 'お一人様', minLbl: '最低注文', priceLbl: '価格',
           barMap: '地図', barSave: '保存', barSaved: '保存済み', barOrder: '注文カード', barRoute: '動線に入れる',
@@ -147,6 +149,7 @@
           hoursLbl: '営業時間', closedLbl: '休み', subLbl: '地下鉄', brkLbl: '休憩・ラストオーダー' },
     zh: { open: '● 營業中', opens: '{t} 開門', closed: '目前休息', unk: '營業時間未確認',
           closes: '{t} 打烊', checkedBy: '{d} 查核{src}', srcLbl: ' · 店家頁面',
+          affK: '合作',
           resv: '訂位', resvAsk: '現場候位 — 未公布訂位方式',
           soloLbl: '一人用餐', minLbl: '低消', priceLbl: '價格',
           barMap: '地圖', barSave: '儲存', barSaved: '已存', barOrder: '點餐卡', barRoute: '加入動線',
@@ -160,6 +163,7 @@
           hoursLbl: '營業時間', closedLbl: '公休', subLbl: '地鐵', brkLbl: '休息・最後點餐' },
     cn: { open: '● 营业中', opens: '{t} 开门', closed: '现在休息', unk: '营业时间未确认',
           closes: '{t} 打烊', checkedBy: '{d} 核实{src}', srcLbl: ' · 商家页面',
+          affK: '合作',
           resv: '预订', resvAsk: '到店候位 — 未公布预订方式',
           soloLbl: '一人用餐', minLbl: '低消', priceLbl: '价格',
           barMap: '地图', barSave: '保存', barSaved: '已存', barOrder: '点餐卡', barRoute: '加入动线',
@@ -173,6 +177,7 @@
           hoursLbl: '营业时间', closedLbl: '休息日', subLbl: '地铁', brkLbl: '休息・最后点餐' },
     es: { open: '● Abierto ahora', opens: 'Abre {t}', closed: 'Cerrado ahora', unk: 'Horario sin confirmar',
           closes: 'cierra {t}', checkedBy: 'Verificado {d}{src}', srcLbl: ' · página del operador',
+          affK: 'Afiliado',
           resv: 'Reserva', resvAsk: 'Se pregunta en la puerta — no publican reservas',
           soloLbl: 'Comer solo', minLbl: 'Mínimo', priceLbl: 'Precio',
           barMap: 'Mapa', barSave: 'Guardar', barSaved: 'Guardado', barOrder: 'Tarjeta de pedido', barRoute: 'A mi ruta',
@@ -401,7 +406,7 @@
     var u = (s.city === 'Busan' || s.city === 'Jeju')
       ? 'https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-spot-' + s.no + '&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist'
       : 'https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-spot-' + s.no + '&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274';
-    return '<div class="ds-sd-aff"><p class="k">제휴 · Affiliate</p>' +
+    return '<div class="ds-sd-aff"><p class="k">' + esc(T2('affK')) + '</p>' +
       '<a href="' + esc(u) + '" target="_blank" rel="sponsored noopener"><b>🛏️ ' + esc(T2('affT')) + '</b>' +
       '<span>' + esc(T2('affS')) + '</span></a>' +
       '<p class="r">' + esc(T2('affR')) + '</p></div>';
