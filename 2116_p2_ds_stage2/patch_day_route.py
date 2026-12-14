@@ -260,7 +260,7 @@ def main() -> int:
         '       shortest way into a route is that heart list — so it is the one Primary\n'
         '       on this page, and it only appears when there is something saved. -->\n'
         '  <button type="button" class="ds-saved" id="savedCta" hidden>\n'
-        '    <b id="savedCtaT">Build today's route from your saved places</b>\n'
+        "    <b id=\"savedCtaT\">Build today's route from your saved places</b>\n"
         '    <span id="savedCtaS">Grouped by area, nearest first.</span>\n'
         '  </button>\n\n'
         '  <!-- KTB-DAYPLAN')
@@ -369,7 +369,7 @@ $('#doneBtn').addEventListener('click',""")
 </form></section>""",
         """<section class="ktb-lead-inline"><h2 data-t="leadT">Free Korea trip checklist</h2><p data-t="leadP">Get the free checklist by email — one page for the last days before you fly. One email, no spam, delete on request.</p><form class="ktb-lead" data-ktb-lead data-lang="en" data-source="day_route" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
 <label class="ktb-lead-email"><span data-t="leadL">Your email address</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
-<label class="ktb-lead-consent"><input type="checkbox" name="consent" required><span data-t="leadConsent">I agree Korea Travel Bible may store my email to send the checklist and occasional Korea travel tips. I can withdraw or ask for deletion any time.</span> <a href="/privacy.html" data-t="leadPriv">Privacy policy</a></label>
+<label class="ktb-lead-consent"><input type="checkbox" name="consent" required><span><i data-t="leadConsent">I agree Korea Travel Bible may store my email to send the checklist and occasional Korea travel tips. I can withdraw or ask for deletion any time.</i> <a href="/privacy.html" data-t="leadPriv">Privacy policy</a></span></label>
 <button type="submit" data-t="leadBtn">Email me the free checklist</button>
 <p class="ktb-lead-note" data-t="leadNote">Final step opens our secure Google Form to confirm — your email is only stored after you submit there.</p>
 </form></section>""")
