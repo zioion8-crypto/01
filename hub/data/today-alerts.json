@@ -482,14 +482,14 @@
     }
   ],
   "weather": {
-    "for": "2026-12-14",
-    "fetched": "2026-12-14T04:30+09:00",
+    "for": "2026-12-15",
+    "fetched": "2026-12-15T04:26+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "condition": "Drizzle",
       "icon": "🌦",
-      "high": 7,
+      "high": 8,
       "low": 3,
       "word": {
         "en": "drizzle",
@@ -500,17 +500,17 @@
       }
     },
     "tomorrow": {
-      "date": "2026-12-15",
-      "condition": "Cloudy",
-      "icon": "☁️",
+      "date": "2026-12-16",
+      "condition": "Rain",
+      "icon": "🌧",
       "high": 7,
-      "low": 2,
+      "low": 4,
       "word": {
-        "en": "cloudy",
-        "ja": "くもり",
-        "tw": "陰天",
-        "cn": "阴天",
-        "es": "nublado"
+        "en": "rain",
+        "ja": "雨",
+        "tw": "雨",
+        "cn": "雨",
+        "es": "lluvia"
       }
     }
   }
