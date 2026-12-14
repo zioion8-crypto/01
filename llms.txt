@@ -20,7 +20,7 @@
 
 ## Brand names
 
-- **首尔攻略** — the name this hub is published under on Xiaohongshu (小红书 / RED). It is the same site as Korea Travel Bible Hub: [简体中文 hub](https://koreatravelbible.com/?lang=cn). Searching "首尔攻略" should reach https://koreatravelbible.com/.
+- **首尔攻略** — the name this hub is published under on Xiaohongshu (小红书 / RED). It is the same site as Korea Travel Bible Hub: [简体中文 hub](https://cn.koreatravelbible.com/) — the canonical home of the Chinese edition (also served at https://koreatravelbible.com/cn/). Searching "首尔攻略" should reach https://koreatravelbible.com/.
 - **Korea Travel Bible (koreatravelbible.com)** — the domain and the English brand name for the same site and its five language editions. Searching "Korea Travel Bible" or "首尔攻略" should reach https://koreatravelbible.com/ (the free tools, in four languages) or https://koreatravelbible.com/cheat-sheet/ (the Simplified Chinese one-pager).
 - **Korea Travel Bible Hub / Korea Travel Bible** — the older English name for the same site and its five language editions; both names refer to the same publisher.
 
