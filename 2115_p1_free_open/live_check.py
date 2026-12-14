@@ -79,7 +79,14 @@ def main() -> int:
         page.goto(SITE + "/hub/nearby/?lang=en", wait_until="load")
         page.wait_for_timeout(2500)
         cards = page.locator("li.spot")
-        check("nearby: 109 cards rendered", cards.count() == 109, cards.count())
+        # the list paints twelve at a time and grows by "Show more"
+        for _ in range(12):
+            more = page.locator("#btnMore")
+            if more.count() == 0 or more.is_hidden():
+                break
+            more.click()
+            page.wait_for_timeout(150)
+        check("nearby: all 109 cards rendered", cards.count() == 109, cards.count())
         check("nearby: no locked row", page.locator("li.spot.locked").count() == 0,
               page.locator("li.spot.locked").count())
         # open a place that was behind the paywall (45 = a Seoul cafe)
@@ -87,8 +94,8 @@ def main() -> int:
         page.wait_for_timeout(3000)
         sheet = page.locator(".ktb-sd-sheet")
         check("nearby: detail sheet opens without a pass", sheet.count() == 1 and sheet.is_visible())
-        txt = sheet.inner_text() if sheet.count() else ""
-        for label in ["Hours", "Price", "Eating alone", "Busy times", "Sources"]:
+        txt = (sheet.inner_text() if sheet.count() else "").lower()
+        for label in ["hours", "price", "eating alone", "busy times", "sources"]:
             check(f"nearby: detail shows {label}", label in txt)
         page.screenshot(path=str(OUT / "spot45-detail-390.png"))
         page.goto(SITE + "/hub/nearby/?lang=en", wait_until="load")

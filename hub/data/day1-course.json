@@ -38,8 +38,8 @@
     "jump": "The shared link opens this route."
    },
    "warn": "Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day, but it is closed for renovation from January to March 2027 — the tower's own notice, and the cable car and the lock terrace are not part of it.",
-   "upsell": "The other 100 of the 109 places open with a pass: 24h $2.99 · 72h $4.99 · 7 days $6.99.",
-   "upsellLink": "See the passes ↗",
+   "upsell": "The other 102 places are open too, free: hours, prices, the queue and how to pay on each one.",
+   "upsellLink": "Take all 109 pins with you ↗",
    "foot": "Hours and prices were read off the operator's own page or the operator-run listing on 2026-12-14: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). The observatory's January–March 2027 closure is YTN's notice of 2026-12-03. A holiday can move a closing day — open the map link before you go.",
    "stops": [
     {
@@ -117,7 +117,7 @@
      "hours": "11:30–22:00 daily.",
      "price": "Skirt meat (galmaegi-sal) 180 g ₩17,000 (Naver Place, 2026-10); two portions with rice and a stew come to about ₩40,000 for two.",
      "walk": "Gongdeok Station exit 9 — 2 minutes. From Namsan: Myeongdong → Seoul Station (line 4), then the airport train one stop to Gongdeok, about 20 minutes.",
-     "tip": "Skirt meat is the cut Seoul people grill when they want something cheap and beefy; it cooks in a minute, so order two portions at a time. The egg custard that comes with it is why locals come. Reservations are taken.",
+     "tip": "Skirt meat is the cut Seoul people grill when they want something cheap and beefy; it cooks in a minute, so one 180 g serving per person and another round when it is gone. The egg custard that comes with it is why locals come. Reservations are taken.",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
      "verified": "2026-12-14"
@@ -179,8 +179,8 @@
     "jump": "共有リンクはこのルートを開きます。"
    },
    "warn": "南大門市場の店は日曜が休み、明洞餃子が休むのは旧正月と秋夕の当日だけ、Nソウルタワー展望台は年中無休です。ただし2027年1〜3月はリニューアル工事のため休館します（タワー運営者の発表。ケーブルカーと愛の鍵テラスは対象外）。",
-   "upsell": "残り100か所はパスで開きます：24時間 $2.99・72時間 $4.99・7日間 $6.99。",
-   "upsellLink": "パスを比べる ↗",
+   "upsell": "残り102か所も無料で開いています — 営業時間・料金・行列・支払い方まで。",
+   "upsellLink": "109ピンを地図に持ち出す ↗",
    "foot": "営業時間と料金は 2026-12-14 に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。展望台の2027年1〜3月の休館は YTN の2026-12-03発表によります。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
    "stops": [
     {
@@ -258,7 +258,7 @@
      "hours": "毎日 11:30〜22:00。",
      "price": "カルメギサル180g ₩17,000（Naver プレイス・2026-10）。2人前＋ご飯＋チゲで2人約₩40,000。",
      "walk": "孔徳駅9番出口から2分。南山からは明洞→ソウル駅（4号線）、空港鉄道で孔徳まで1駅、約20分。",
-     "tip": "カルメギサルは、安くて牛肉らしい味を食べたいときにソウルで焼く部位。1分で焼けるので2人前ずつ注文を。一緒に出る茶碗蒸しが地元の人が通う理由です。予約可。",
+     "tip": "カルメギサルは、安くて牛肉らしい味を食べたいときにソウルで焼く部位。1分で焼けるので、まず1人前（180g）ずつ、なくなったら追加を。一緒に出る茶碗蒸しが地元の人が通う理由です。予約可。",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
      "verified": "2026-12-14"
@@ -320,8 +320,8 @@
     "jump": "分享連結會直接打開這條路線。"
    },
    "warn": "南大門市場的店週日休息；明洞餃子只在農曆新年與中秋當天休息；N首爾塔觀景台全年無休，但 2027 年 1～3 月因整修暫停開放（塔方公告；纜車與愛情鎖露台不在範圍內）。",
-   "upsell": "其餘 100 處用通行證解鎖：24 小時 $2.99・72 小時 $4.99・7 天 $6.99。",
-   "upsellLink": "比較通行證 ↗",
+   "upsell": "其餘 102 處也免費開放 — 營業時間、價格、排隊、怎麼付錢都在條目裡。",
+   "upsellLink": "把 109 個釘點帶進地圖 ↗",
    "foot": "營業時間與價格於 2026-12-14 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。觀景台 2027 年 1～3 月休館依 YTN 2026-12-03 公告。假日可能調整公休日，出發前請點開地圖連結確認。",
    "stops": [
     {
@@ -399,7 +399,7 @@
      "hours": "每天 11:30～22:00。",
      "price": "裙邊肉 180g ₩17,000（Naver Place・2026-10）；兩人份加白飯與鍋物約 ₩40,000／2 人。",
      "walk": "孔德站 9 號出口 2 分鐘。從南山：明洞→首爾站（4 號線），搭機場鐵路一站到孔德，約 20 分鐘。",
-     "tip": "裙邊肉是首爾人想吃便宜又有牛味的燒肉時點的部位，一分鐘就熟，建議一次點兩人份。附的蒸蛋是當地人來的理由。可訂位。",
+     "tip": "裙邊肉是首爾人想吃便宜又有牛味的燒肉時點的部位，一分鐘就熟，建議每人先點 1 人份（180g），吃完再加點。附的蒸蛋是當地人來的理由。可訂位。",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
      "verified": "2026-12-14"
@@ -461,8 +461,8 @@
     "jump": "分享链接会直接打开这条路线。"
    },
    "warn": "南大门市场的店周日休息；明洞饺子只在春节与中秋当天休息；N首尔塔观景台全年无休，但 2027 年 1～3 月因整修暂停开放（塔方公告；缆车与爱情锁露台不受影响）。",
-   "upsell": "其余 100 处用通行证解锁：24 小时 $2.99・72 小时 $4.99・7 天 $6.99。",
-   "upsellLink": "比较通行证 ↗",
+   "upsell": "其余 102 处也免费开放 — 营业时间、价格、排队、怎么付钱都在条目里。",
+   "upsellLink": "把 109 个钉点带进地图 ↗",
    "foot": "营业时间与价格于 2026-12-14 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。观景台 2027 年 1～3 月休馆依据 YTN 2026-12-03 公告。假日可能调整公休日，出发前请点开地图链接确认。",
    "stops": [
     {
@@ -540,7 +540,7 @@
      "hours": "每天 11:30～22:00。",
      "price": "裙边肉 180g ₩17,000（Naver Place・2026-10）；两人份加米饭和锅物约 ₩40,000／2 人。",
      "walk": "孔德站 9 号出口 2 分钟。从南山：明洞→首尔站（4 号线），坐机场铁路一站到孔德，约 20 分钟。",
-     "tip": "裙边肉是首尔人想吃便宜又有牛味的烤肉时点的部位，一分钟就熟，建议一次点两人份。附的蒸蛋是当地人来的理由。可订位。",
+     "tip": "裙边肉是首尔人想吃便宜又有牛味的烤肉时点的部位，一分钟就熟，建议每人先点 1 人份（180g），吃完再加点。附的蒸蛋是当地人来的理由。可订位。",
      "naver": "https://map.naver.com/p/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
      "google": "https://www.google.com/maps/search/?api=1&query=37.541624,126.950885",
      "verified": "2026-12-14"
@@ -602,8 +602,8 @@
     "jump": "El enlace compartido abre esta ruta."
    },
    "warn": "Las tiendas de Namdaemun cierran los domingos; Myeongdong Kyoja solo cierra el día de Año Nuevo lunar y el de Chuseok; el mirador de N Seoul Tower abre todos los días, pero cierra por reforma de enero a marzo de 2027 (aviso de la propia torre; el teleférico y la terraza de los candados no entran en él).",
-   "upsell": "Los otros 100 de los 109 lugares se abren con un pase: 24 h $2.99 · 72 h $4.99 · 7 días $6.99.",
-   "upsellLink": "Comparar los pases ↗",
+   "upsell": "Los otros 102 lugares también están abiertos y gratis: horario, precios, la cola y cómo pagar.",
+   "upsellLink": "Llevar los 109 pines contigo ↗",
    "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el 2026-12-14: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). El cierre del mirador de enero a marzo de 2027 procede del aviso de YTN del 2026-12-03. Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
    "stops": [
     {

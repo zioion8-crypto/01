@@ -23,36 +23,36 @@
   "ok": true,
   "detail": 109
  },
- "nearby: 109 cards rendered": {
-  "ok": false,
-  "detail": 0
+ "nearby: all 109 cards rendered": {
+  "ok": true,
+  "detail": 109
  },
  "nearby: no locked row": {
   "ok": true,
   "detail": 0
  },
  "nearby: detail sheet opens without a pass": {
-  "ok": false,
+  "ok": true,
   "detail": ""
  },
- "nearby: detail shows Hours": {
-  "ok": false,
+ "nearby: detail shows hours": {
+  "ok": true,
   "detail": ""
  },
- "nearby: detail shows Price": {
-  "ok": false,
+ "nearby: detail shows price": {
+  "ok": true,
   "detail": ""
  },
- "nearby: detail shows Eating alone": {
-  "ok": false,
+ "nearby: detail shows eating alone": {
+  "ok": true,
   "detail": ""
  },
- "nearby: detail shows Busy times": {
-  "ok": false,
+ "nearby: detail shows busy times": {
+  "ok": true,
   "detail": ""
  },
- "nearby: detail shows Sources": {
-  "ok": false,
+ "nearby: detail shows sources": {
+  "ok": true,
   "detail": ""
  },
  "speak: 39 line cards": {
@@ -72,11 +72,8 @@
   "detail": 0
  },
  "no JS errors on the four pages": {
-  "ok": false,
-  "detail": [
-   "Unexpected token ')'",
-   "Unexpected token ')'"
-  ]
+  "ok": true,
+  "detail": []
  },
  "no 4xx/5xx on the pages": {
   "ok": true,
