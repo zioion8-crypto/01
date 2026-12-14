@@ -261,7 +261,7 @@
       var lg = lang();
       var t = c[lg] || c.en;
       var g = L[lg] || L.en;
-      var s1 = fill(t.s1, ctx);
+      var s1 = t.s1 ? fill(t.s1, ctx) : null;
       var sub = (s1 ? s1 + ' ' : '') + t.s2;
 
       box.innerHTML = '<div class="ktpc">' +
