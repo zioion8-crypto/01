@@ -141,6 +141,131 @@ COVERAGE_RULES = [
      r'( daily, the other \d+ street-level anchors weekly)'),
 ]
 
+# ------------------------------------------------------------------ 2026-12-15
+# The 15 December date pass found the spot data on 2026-12-15 while six more
+# surfaces still said 14 December: the /hub/nearby/ link card in each of the six
+# homes ("free · checked 2026-12-14"), the footer line under each home ("101
+# re-checked daily, the other 4 street-level anchors weekly (last 14 Dec 2026)" —
+# a count and a date that no script owned), the no-JS first-screen date chip, the
+# five /hub/nearby/ hero lines ("CHECKED 14 DEC 2026"), and the Spanish ARMY route
+# card. They are the same fact the feed cards already roll, so they roll here too.
+#
+# Each entry is (file, pattern, replacement function). The function receives the
+# match and a context dict (iso, daily, weekly) and returns the whole match back;
+# the count is verifiedCoverage.checked (daily) and len(weekly.behind) (the
+# street-level anchors whose own date sits behind the daily stamp).
+NOTE_RULES = [
+    # the footer note under each home
+    ('index.html', r'(109 of 109 verified — )(\d+)( re-checked daily, the other )(\d+)'
+                   r'( street-level anchors weekly \(last )([^)]+)(\))', 'note_en'),
+    ('en/index.html', r'(109 of 109 verified — )(\d+)( re-checked daily, the other )(\d+)'
+                      r'( street-level anchors weekly \(last )([^)]+)(\))', 'note_en'),
+    ('ja/index.html', r'(\d+)(か所は毎日、残り)(\d+)(か所の路上アンカーは毎週（最終 )'
+                      r'(\d{4}-\d{2}-\d{2})(）)', 'note_ja'),
+    ('tw/index.html', r'(\d+)( 處每日、其餘 )(\d+)( 處街邊點位每週（最後 )'
+                      r'(\d{4}-\d{2}-\d{2})(）)', 'note_tw'),
+    ('cn/index.html', r'(\d+)( 处每日、其余 )(\d+)( 处街边点位每周（最后 )'
+                      r'(\d{4}-\d{2}-\d{2})(）)', 'note_cn'),
+    ('es/index.html', r'(\d+)( revisados a diario y los otros )(\d+)( puntos de calle cada semana '
+                      r'\(último )(\d{4}-\d{2}-\d{2})(\))', 'note_es'),
+    # /en/ — the pass card's "101 re-checked daily, the other 8 weekly"
+    ('en/index.html', r'(\d+)( re-checked daily, the other )(\d+)( weekly)', 'note_en_counts'),
+    # / — its meta description repeats both numbers and the date
+    ('index.html', r'(Last checked )(\d{4}-\d{2}-\d{2})( \()(\d+)( places daily, the other )'
+                   r'(\d+)( weekly\))', 'meta_en'),
+    # the /hub/nearby/ card in all six homes
+    ('index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
+    ('en/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
+    ('ja/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
+    ('tw/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
+    ('cn/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
+    ('es/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
+    # the first-screen date chip's no-JS fallback (ktb-home-p2.js repaints it)
+    ('index.html', r'(data-p2-date>[^<]*· )(\d{1,2} (?:DEC|DIC))', 'chip_en'),
+    ('en/index.html', r'(data-p2-date>[^<]*· )(\d{1,2} (?:DEC|DIC))', 'chip_en'),
+    ('es/index.html', r'(data-p2-date>[^<]*· )(\d{1,2} (?:DEC|DIC))', 'chip_es'),
+    ('ja/index.html', r'(data-p2-date>[^<]*· )\d{1,2}月\d{1,2}日', 'chip_cjk'),
+    ('tw/index.html', r'(data-p2-date>[^<]*· )\d{1,2}月\d{1,2}日', 'chip_cjk'),
+    ('cn/index.html', r'(data-p2-date>[^<]*· )\d{1,2}月\d{1,2}日', 'chip_cjk'),
+    # the /hub/nearby/ hero line in five editions
+    ('hub/nearby/index.html', r'(· CHECKED )\d{1,2} [A-Z]{3} \d{4}', 'hero_en'),
+    ('hub/nearby/es/index.html', r'(· COMPROBADO )\d{1,2} [A-Z]{3} \d{4}', 'hero_es'),
+    ('hub/nearby/ja/index.html', r'(class="ds-hero-k">[^<]*?)\d{4}-\d{2}-\d{2}', 'hero_iso'),
+    ('hub/nearby/tw/index.html', r'(class="ds-hero-k">[^<]*?)\d{4}-\d{2}-\d{2}', 'hero_iso'),
+    ('hub/nearby/cn/index.html', r'(class="ds-hero-k">[^<]*?)\d{4}-\d{2}-\d{2}', 'hero_iso'),
+    # the Spanish ARMY route card
+    ('es/ruta-army/index.html', r'(revisado )(\d{4}-\d{2}-\d{2})', 'iso'),
+]
+
+MONTH_EN_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
+                  'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+MONTH_ES_SHORT = ['ene', 'feb', 'mar', 'abr', 'may', 'jun',
+                  'jul', 'ago', 'sep', 'oct', 'nov', 'dic']
+
+
+def note_repl(kind, m, ctx):
+    """Rebuild one NOTE_RULES match from the verified date and its counts."""
+    iso = ctx['iso']
+    y, mo, d = (int(x) for x in iso.split('-'))
+    daily, weekly = ctx['daily'], ctx['weekly']
+    if kind == 'iso':
+        return m.group(1) + iso + (m.group(3) if m.lastindex and m.lastindex >= 3 else '')
+    if kind in ('note_en', 'note_en_counts'):
+        g = m.groups()
+        if len(g) == 7:
+            return f'{g[0]}{daily}{g[2]}{weekly}{g[4]}{d} {MONTH_EN_SHORT[mo - 1]} {y}{g[6]}'
+        return f'{daily}{g[1]}{weekly}{g[3]}'
+    if kind == 'meta_en':
+        g = m.groups()
+        return f'{g[0]}{iso}{g[2]}{daily}{g[4]}{weekly}{g[6]}'
+    if kind.startswith('note_'):
+        lang = kind[-2:]
+        g = m.groups()
+        if lang == 'en':
+            return f'{g[0]}{daily}{g[2]}{weekly}{g[4]}{d} {MONTH_EN_SHORT[mo - 1]} {y}{g[6]}'
+        if lang == 'es':
+            return f'{daily}{g[1]}{weekly}{g[3]}{iso}{g[5]}'
+        return f'{daily}{g[1]}{weekly}{g[3]}{iso}{g[5]}'
+    if kind in ('chip_en', 'chip_es'):
+        mon = MONTH_EN_SHORT[mo - 1] if kind == 'chip_en' else MONTH_ES_SHORT[mo - 1]
+        return f'{m.group(1)}{d} {mon.upper()}'
+    if kind == 'chip_cjk':
+        return f'{m.group(1)}{mo}月{d}日'
+    if kind in ('hero_en', 'hero_es'):
+        mon = MONTH_EN_SHORT[mo - 1] if kind == 'hero_en' else MONTH_ES_SHORT[mo - 1]
+        return f'{m.group(1)}{d} {mon.upper()} {y}'
+    if kind == 'hero_iso':
+        return m.group(1) + iso
+    raise SystemExit('REFUSED: unknown NOTE_RULES kind ' + kind)
+
+
+def sync_notes(iso, dry=False, check=False):
+    """Roll the dates and coverage counts that NOTE_RULES lists. Returns misses."""
+    checked, _total = coverage_numbers()
+    data = json.loads((REPO / "hub" / "data" / "spots.public.json").read_text(encoding="utf-8"))
+    cov = (data.get("meta") or {}).get("verifiedCoverage") or {}
+    behind = (cov.get("weekly") or {}).get("behind") or []
+    ctx = {'iso': iso, 'daily': checked or cov.get('daily') or 0, 'weekly': len(behind)}
+    miss = []
+    for rel, pat, kind in NOTE_RULES:
+        p = REPO / rel
+        if not p.exists():
+            miss.append((rel, 'MISSING'))
+            continue
+        text = p.read_text(encoding="utf-8")
+        new, n = re.subn(pat, lambda m: note_repl(kind, m, ctx), text)
+        if n == 0:
+            miss.append((rel, pat[:40]))
+            continue
+        if new == text:
+            print(f"  {rel}: {n} note(s) already current")
+            continue
+        if not (dry or check):
+            p.write_text(new, encoding="utf-8")
+        print(f"  {rel}: {n} note(s) -> {iso} ({kind})")
+    return miss
+
+
 
 def _set_count(m, n):
     """Rebuild a match with only its 'c' group replaced by n."""
@@ -265,6 +390,10 @@ def main():
             if not args.dry_run:
                 p.write_text(new, encoding="utf-8")
             print(f"  {rel}: {n} coverage count(s) -> {checked}")
+
+    # the dates and counts that no rule above owns (2026-12-15, see NOTE_RULES)
+    for rel, why in sync_notes(iso, dry=args.dry_run):
+        print(f"  {rel}: no note matched {why}", file=sys.stderr)
 
     if bad:
         for rel, why in bad:
