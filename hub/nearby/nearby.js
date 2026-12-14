@@ -645,11 +645,18 @@
   function openDetail(s) {
     if (!s) return;
     if (!window.KTBSpotDetail) { jumpTo(s.no); return; }
+    /* stage 2 (#112016): the sheet leads with today's state, and closes with the
+       same-neighbourhood feed — both are computed here, where the hours file and
+       the place list already live, and handed over as plain data. */
+    var areaNos = st.all.filter(function (x) { return x.grp === s.grp; })
+      .map(function (x) { return x.no; });
     window.KTBSpotDetail.open(s, {
       lang: H.lang() === 'zh' ? 'zh' : H.lang(),
       groupName: grpName(s.grp),
       lookup: byNo,
       loadRich: loadRich,
+      state: openState(s.no, seoulNow()),
+      sameArea: areaNos,
       onFav: function (no, on) {
         if (on) st.favs[no] = true; else delete st.favs[no];
         var b = el.list && el.list.querySelector('.fav[data-no="' + no + '"]');
@@ -1257,25 +1264,34 @@
   }
 
   /* 2026-12-12 #100825: the home card feed links a place as /hub/nearby/#spot-4.
+     2026-12-15 stage 2 (#112016 §2.4): the same place also has a query deep link,
+     /hub/nearby/?spot=4 — cleaner to paste into a blog post or a Xiaohongshu note,
+     and it survives the language switch (?lang=…). Both open the same sheet.
      Put the target in the middle of the screen and ring it for a moment so the jump
      lands on something the reader can see. */
-  function jumpSpot() {
+  function spotDeepLink() {
     var m = /^#spot-(\d+)$/.exec(location.hash || '');
-    if (!m) return;
-    var no = Number(m[1]);
-    var li = el.list && el.list.querySelector('li.spot[data-no="' + m[1] + '"]');
+    if (m) return m[1];
+    m = /[?&]spot=(\d+)(?:&|$)/.exec(location.search || '');
+    return m ? m[1] : '';
+  }
+  function jumpSpot() {
+    var id = spotDeepLink();
+    if (!id) return;
+    var no = Number(id);
+    var li = el.list && el.list.querySelector('li.spot[data-no="' + id + '"]');
     if (!li) {
       /* a linked place that sits past the first twelve cards: show the whole list
          once so the jump lands on it */
-      if (st.sdExpandFor !== m[1]) {
-        st.sdExpandFor = m[1];
+      if (st.sdExpandFor !== id) {
+        st.sdExpandFor = id;
         if (st.shown < st.all.length) { st.shown = st.all.length; render(); }
       }
       return;
     }
     /* the picks file arrives after the places and repaints the list, so render() calls
        this again; only the first call moves the page, every call re-rings the card. */
-    if (st.jumped !== m[1]) { st.jumped = m[1]; li.scrollIntoView({ block: 'center' }); }
+    if (st.jumped !== id) { st.jumped = id; li.scrollIntoView({ block: 'center' }); }
     li.classList.add('hl');
     clearTimeout(st.hlT);
     st.hlT = setTimeout(function () { li.classList.remove('hl'); }, 3400);

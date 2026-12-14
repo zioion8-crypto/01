@@ -114,7 +114,79 @@
   var PAY_TAGS = [['overseasCard', 'payCard'], ['cash', 'payCash'], ['tmoney', 'payTmoney'], ['wowpass', 'payWow'], ['applePay', 'payApple']];
   var HANGUL = /[\u3131-\u318e\uac00-\ud7a3]/;
 
-  var back = null, sheet = null, scroll = null, lastFocus = null, cur = null, curOpts = {};
+  /* 2026-12-15 stage 2 (#112016 · 3_design_system.md §1.5⑥ · §2.4): the detail
+     screen's own words — the state line, the four fixed actions, the report
+     button, the contextual affiliate card and the same-neighbourhood feed.
+     Kept beside L so the stage-1 labels stay as they were. */
+  var L2 = {
+    en: { open: '● Open now', opens: 'Opens {t}', closed: 'Closed now', unk: 'Hours not confirmed',
+          closes: 'closes {t}', checkedBy: 'Checked {d}{src}', srcLbl: ' · operator page',
+          resv: 'Reservation', resvAsk: 'Ask at the door — no booking line published',
+          soloLbl: 'Eating alone', minLbl: 'Minimum order', priceLbl: 'Price',
+          barMap: 'Map', barSave: 'Save', barSaved: 'Saved', barOrder: 'Order card', barRoute: 'To my route',
+          barRouteOn: 'Saved · in today’s route', barRouteGo: 'Open my route →',
+          rep: 'Something’s wrong?', repSub: 'Hours, price, a closed day — tell us and we re-check it.',
+          repMail: 'Email us about this place', repSubj: 'Place check: {n} (no.{no})',
+          affT: 'A bed near these stops', affS: 'The price is the same as on their own site.',
+          affR: 'Affiliate link (Trip.com) — you pay the same.',
+          feedT: 'Same neighbourhood, also checked', feedAll: '{n} more in this area →',
+          photoNote: 'Illustrative image · not a photo of this shop',
+          hoursLbl: 'Hours', closedLbl: 'Closed', subLbl: 'Subway', brkLbl: 'Break & last order' },
+    ja: { open: '● 営業中', opens: '{t} 開店', closed: '営業時間外', unk: '営業時間は未確認',
+          closes: '{t} 閉店', checkedBy: '{d} 確認{src}', srcLbl: ' · 掲載元',
+          resv: '予約', resvAsk: '予約は店頭で — 予約窓口の記載なし',
+          soloLbl: 'お一人様', minLbl: '最低注文', priceLbl: '価格',
+          barMap: '地図', barSave: '保存', barSaved: '保存済み', barOrder: '注文カード', barRoute: '動線に入れる',
+          barRouteOn: '保存しました · 今日の動線に追加', barRouteGo: '動線を見る →',
+          rep: '情報が違う？', repSub: '営業時間・価格・休みの日、教えていただければ確認し直します。',
+          repMail: 'この場所についてメールする', repSubj: '情報確認: {n} (no.{no})',
+          affT: 'このあたりの宿', affS: 'サイトと同じ価格です。',
+          affR: 'アフィリエイトリンク（Trip.com）— 支払う価格は同じです。',
+          feedT: '同じエリアの確認済み', feedAll: 'このエリアの残り {n} か所 →',
+          photoNote: 'イメージ画像 · この店の写真ではありません',
+          hoursLbl: '営業時間', closedLbl: '休み', subLbl: '地下鉄', brkLbl: '休憩・ラストオーダー' },
+    zh: { open: '● 營業中', opens: '{t} 開門', closed: '目前休息', unk: '營業時間未確認',
+          closes: '{t} 打烊', checkedBy: '{d} 查核{src}', srcLbl: ' · 店家頁面',
+          resv: '訂位', resvAsk: '現場候位 — 未公布訂位方式',
+          soloLbl: '一人用餐', minLbl: '低消', priceLbl: '價格',
+          barMap: '地圖', barSave: '儲存', barSaved: '已存', barOrder: '點餐卡', barRoute: '加入動線',
+          barRouteOn: '已存 · 已加入今日動線', barRouteGo: '看我的動線 →',
+          rep: '資訊有誤？', repSub: '營業時間、價格、公休日，告訴我們就重新查核。',
+          repMail: '寫信告訴我們', repSubj: '地點查核: {n} (no.{no})',
+          affT: '這一帶的住宿', affS: '價格與官網相同。',
+          affR: '聯盟連結（Trip.com），你付的價格不變。',
+          feedT: '同一區的查核地點', feedAll: '這一區還有 {n} 處 →',
+          photoNote: '示意圖 · 不是這家店的照片',
+          hoursLbl: '營業時間', closedLbl: '公休', subLbl: '地鐵', brkLbl: '休息・最後點餐' },
+    cn: { open: '● 营业中', opens: '{t} 开门', closed: '现在休息', unk: '营业时间未确认',
+          closes: '{t} 打烊', checkedBy: '{d} 核实{src}', srcLbl: ' · 商家页面',
+          resv: '预订', resvAsk: '到店候位 — 未公布预订方式',
+          soloLbl: '一人用餐', minLbl: '低消', priceLbl: '价格',
+          barMap: '地图', barSave: '保存', barSaved: '已存', barOrder: '点餐卡', barRoute: '加入动线',
+          barRouteOn: '已保存 · 已加入今日动线', barRouteGo: '看我的动线 →',
+          rep: '信息不对？', repSub: '营业时间、价格、休息日，告诉我们就会重新核实。',
+          repMail: '写信告诉我们', repSubj: '地点核实: {n} (no.{no})',
+          affT: '这一带的住宿', affS: '价格与官网相同。',
+          affR: '联盟链接（Trip.com），你付的价格不变。',
+          feedT: '同一区域的核实地点', feedAll: '这一区还有 {n} 处 →',
+          photoNote: '示意图 · 不是这家店的照片',
+          hoursLbl: '营业时间', closedLbl: '休息日', subLbl: '地铁', brkLbl: '休息・最后点餐' },
+    es: { open: '● Abierto ahora', opens: 'Abre {t}', closed: 'Cerrado ahora', unk: 'Horario sin confirmar',
+          closes: 'cierra {t}', checkedBy: 'Verificado {d}{src}', srcLbl: ' · página del operador',
+          resv: 'Reserva', resvAsk: 'Se pregunta en la puerta — no publican reservas',
+          soloLbl: 'Comer solo', minLbl: 'Mínimo', priceLbl: 'Precio',
+          barMap: 'Mapa', barSave: 'Guardar', barSaved: 'Guardado', barOrder: 'Tarjeta de pedido', barRoute: 'A mi ruta',
+          barRouteOn: 'Guardado · en la ruta de hoy', barRouteGo: 'Ver mi ruta →',
+          rep: '¿Algo no cuadra?', repSub: 'Horario, precio o día de cierre: dínoslo y lo revisamos.',
+          repMail: 'Escríbenos sobre este lugar', repSubj: 'Revisión: {n} (n.º {no})',
+          affT: 'Una cama cerca de estas paradas', affS: 'El precio es el mismo que en su web.',
+          affR: 'Enlace de afiliado (Trip.com): pagas lo mismo.',
+          feedT: 'Mismo barrio, también verificado', feedAll: 'Ver {n} más de esta zona →',
+          photoNote: 'Imagen ilustrativa · no es una foto de esta tienda',
+          hoursLbl: 'Horario', closedLbl: 'Cierra', subLbl: 'Metro', brkLbl: 'Pausa y último pedido' }
+  };
+
+  var back = null, sheet = null, scroll = null, bar = null, lastFocus = null, cur = null, curOpts = {};
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -246,6 +318,152 @@
     try { return String(u).replace(/^https?:\/\//, '').replace(/^www\./, '').split('/')[0]; } catch (e) { return u; }
   }
 
+  /* ---------- stage 2 pieces (2026-12-15 #112016) -------------------------
+     §1.5⑥ fixes the order of this screen: the big 4:5 photo, today in one line,
+     the checked date and its source, solo / minimum order / reservation, the
+     price, the four fixed actions (a bar pinned to the bottom of the sheet), the
+     affiliate card in context, the report button, then the same-neighbourhood
+     feed. Everything below is HTML the page can print with JavaScript off — the
+     bar's two buttons are the only parts that need it. */
+  function T2(k, v) {
+    var d = L2[lang()] || L2.en, s = d[k] != null ? d[k] : L2.en[k];
+    if (s == null) s = k;
+    if (v) Object.keys(v).forEach(function (n) { s = s.split('{' + n + '}').join(String(v[n])); });
+    return s;
+  }
+  function hhmm(m) {
+    m = Number(m) || 0;
+    var h = Math.floor(m / 60), mi = m % 60;
+    return (h < 10 ? '0' : '') + h + ':' + (mi < 10 ? '0' : '') + mi;
+  }
+
+  /* the 4:5 photo (or the apricot face a place with no photo keeps, §1.5①) */
+  function photoHead(s, nm) {
+    var out = '<figure class="ds-sd-hero">';
+    if (s.photoUrl) {
+      out += '<img src="' + esc(s.photoUrl) + '" alt="' + esc(nm) + '" width="720" height="900" decoding="async">';
+    } else {
+      out += '<span class="ds-sd-face">' + esc(nm) + '</span>';
+    }
+    var note = '';
+    if (s.photoKind && s.photoKind !== 'photo') note = pick(s.photoNote) || T2('photoNote');
+    else if (!s.photoUrl) note = pick(s.photoNote) || T2('photoNote');
+    if (note) out += '<figcaption class="ds-sd-photonote">' + esc(note) + '</figcaption>';
+    return out + '</figure>';
+  }
+
+  /* today, in one line — the caller hands the live state in opts.state */
+  function stateLine(s) {
+    var st = curOpts.state || null;
+    var cls = 'ds-sd-state', txt;
+    if (!st || !st.st || st.st === 'unk') { cls += ' is-unk'; txt = T2('unk'); }
+    else if (st.st === 'open') { cls += ' is-open'; txt = T2('open'); }
+    else if (st.st === 'opens') { cls += ' is-opens'; txt = T2('opens', { t: hhmm(st.at) }); }
+    else { cls += ' is-closed'; txt = T2('closed'); }
+    return '<p class="' + cls + '"><span class="ds-sd-dot" aria-hidden="true"></span>' + esc(txt) + '</p>';
+  }
+
+  /* the reservation line: the operator's own sentence when the guide carries one,
+     otherwise the honest "ask at the door" — a booking line is never invented. */
+  function resvOf(s) {
+    var v = pick(s.reservation).trim();
+    if (v) return v;
+    var pool = [s.waitTip, s.etiquette, s.localTip, s.tip, s.howToEnjoy], RE = /예약|reserv|予約|訂位|预订|reserva/i;
+    for (var i = 0; i < pool.length; i++) {
+      var t = pick(pool[i]);
+      if (!t) continue;
+      var parts = String(t).match(/[^.!?。？！]+[.!?。？！]?/g) || [t];
+      for (var j = 0; j < parts.length; j++) {
+        if (parts[j] && RE.test(parts[j])) return parts[j].trim();
+      }
+    }
+    return '';
+  }
+
+  function factRow(label, value, mod) {
+    value = String(value || '').trim();
+    if (!value) return '';
+    return '<div class="ds-sd-fact' + (mod ? ' ' + mod : '') + '"><dt>' + esc(label) + '</dt><dd>' + esc(value) + '</dd></div>';
+  }
+
+  function factsBlock(s) {
+    var rows = '', sd = s.soloDining || {};
+    if (sd.ok === true) rows += factRow(T2('soloLbl'), T('soloOk'), 'is-ok');
+    else if (sd.ok === false) rows += factRow(T2('soloLbl'), T('soloNo'), 'is-warn');
+    rows += factRow(T2('minLbl'), pick(sd.minOrder));
+    rows += factRow(T2('resv'), resvOf(s) || T2('resvAsk'));
+    rows += factRow(T2('priceLbl'), pick(s.priceRange || s.price), 'is-price');
+    return rows ? '<dl class="ds-sd-facts">' + rows + '</dl>' : '';
+  }
+
+  /* the affiliate card — in context, never a popup (§1.5⑦) */
+  function affBlock(s) {
+    var u = (s.city === 'Busan' || s.city === 'Jeju')
+      ? 'https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-spot-' + s.no + '&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist'
+      : 'https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-spot-' + s.no + '&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274';
+    return '<div class="ds-sd-aff"><p class="k">제휴 · Affiliate</p>' +
+      '<a href="' + esc(u) + '" target="_blank" rel="sponsored noopener"><b>🛏️ ' + esc(T2('affT')) + '</b>' +
+      '<span>' + esc(T2('affS')) + '</span></a>' +
+      '<p class="r">' + esc(T2('affR')) + '</p></div>';
+  }
+
+  function reportBlock(s) {
+    var nm = nameOfSpot(s);
+    var subj = T2('repSubj', { n: nm, no: s.no });
+    var body = nm + ' (no.' + s.no + ')\n' + (typeof location !== 'undefined' ? location.href : '') + '\n\n';
+    return '<div class="ds-sd-report"><p><b>' + esc(T2('rep')) + '</b> ' + esc(T2('repSub')) + '</p>' +
+      '<a href="mailto:support@koreatravelbible.com?subject=' + encodeURIComponent(subj) +
+      '&body=' + encodeURIComponent(body) + '">✉️ ' + esc(T2('repMail')) + '</a></div>';
+  }
+
+  /* the same-neighbourhood feed: the cards that keep a reader inside the area */
+  function feedBlock(s) {
+    var nos = (curOpts.sameArea || []).filter(function (n) { return Number(n) !== Number(s.no); });
+    if (!nos.length || typeof curOpts.lookup !== 'function') return '';
+    var cards = '', shown = 0;
+    nos.slice(0, 8).forEach(function (no) {
+      var rec = curOpts.lookup(Number(no));
+      if (!rec) return;
+      shown++;
+      var n2 = nameOfSpot(rec);
+      var ph = rec.photoUrl
+        ? '<img src="' + esc(rec.photoUrl) + '" alt="' + esc(n2) + '" width="140" height="175" loading="lazy" decoding="async">'
+        : '<span class="fc-face">' + esc(n2) + '</span>';
+      var on = favs().indexOf(Number(no)) >= 0;
+      cards += '<button type="button" class="fc" data-sd-near="' + no + '">' +
+        '<span class="fc-media">' + ph + '</span>' +
+        '<span class="fc-nm">' + esc(n2) + '</span>' +
+        (on ? '<span class="fc-heart" aria-hidden="true">♥</span>' : '') + '</button>';
+    });
+    if (!shown) return '';
+    var area = curOpts.groupName || s.grp || '';
+    return '<section class="ds-sd-feedsec"><h3>' + esc(T2('feedT')) + '</h3>' +
+      '<div class="ds-sd-feed">' + cards + '</div>' +
+      (area ? '<a class="ds-sd-feedall" href="/hub/nearby/">' + esc(T2('feedAll', { n: nos.length })) + '</a>' : '') +
+      '</section>';
+  }
+
+  /* the four fixed actions (§2.4): map · save · order card · my route */
+  function orderTabOf(cat) {
+    if (cat === 'food' || cat === 'cafe' || cat === 'market') return 'food';
+    if (cat === 'beauty') return 'shop';
+    return 'taxi';
+  }
+  function barHTML(s) {
+    var on = favs().indexOf(Number(s.no)) >= 0;
+    var kr = krName(s);
+    var order = '/tools/order-card/?spot=' + s.no + '&tab=' + orderTabOf(s.cat) +
+      (kr ? '&name=' + encodeURIComponent(kr) : '');
+    var out = '<div class="ds-sd-bar">';
+    if (s.naver) out += '<a class="ds-sd-act" href="' + esc(s.naver) + '" target="_blank" rel="noopener"><span aria-hidden="true">📍</span>' + esc(T2('barMap')) + '</a>';
+    out += '<button type="button" class="ds-sd-act ds-sd-fav2" data-sd-fav2="' + s.no + '" aria-pressed="' + on + '">' +
+      '<span aria-hidden="true">' + (on ? '♥' : '♡') + '</span><b>' + esc(on ? T2('barSaved') : T2('barSave')) + '</b></button>';
+    out += '<a class="ds-sd-act" href="' + esc(order) + '"><span aria-hidden="true">🍜</span>' + esc(T2('barOrder')) + '</a>';
+    out += '<button type="button" class="ds-sd-act ds-sd-rt" data-sd-route="' + s.no + '" aria-pressed="' + on + '">' +
+      '<span aria-hidden="true">🧭</span>' + esc(T2('barRoute')) + '</button>';
+    return out + '</div>';
+  }
+
   /* ---------- the sheet ---------- */
   function build(s) {
     var lg = lang();
@@ -253,7 +471,10 @@
     var nm = nameOfSpot(s), kr = krName(s), addr = addrOf(s);
     var d = s.verified || s.checkedAt || '';
 
-    /* top */
+    /* 1 · the big photo (4:5) */
+    out += photoHead(s, nm);
+
+    /* 2 · the name, and where it is */
     out += '<div class="ktb-sd-head">';
     out += '<div class="ktb-sd-badges"><span class="ktb-sd-cat">' + esc(catName(s.cat)) + '</span>';
     if (d) out += '<span class="ktb-sd-check">✓ ' + esc(T('checked', { d: d })) + '</span>';
@@ -266,13 +487,22 @@
     if (s.city) where.push(cityName(s.city));
     if (where.length) out += '<p class="ktb-sd-where">' + esc(where.join(' · ')) + '</p>';
     if (addr) out += '<p class="ktb-sd-addr">' + esc(addr) + '</p>';
-    out += '<div class="ktb-sd-acts">';
-    if (s.naver) out += '<a href="' + esc(s.naver) + '" target="_blank" rel="noopener" data-sd-ext>📍 ' + esc(T('naver')) + ' ↗</a>';
-    if (s.google) out += '<a href="' + esc(s.google) + '" target="_blank" rel="noopener" data-sd-ext>🧭 ' + esc(T('google')) + ' ↗</a>';
-    var on = favs().indexOf(Number(s.no)) >= 0;
-    out += '<button type="button" class="ktb-sd-fav" aria-pressed="' + on + '" aria-label="' + esc(T(on ? 'saved' : 'save')) + '">' +
-      (on ? '♥' : '♡') + '</button>';
-    out += '</div></div>';
+    out += '</div>';
+
+    /* 3 · today, in one line */
+    out += stateLine(s);
+
+    /* 4 · the checked date, and the page it was read from */
+    var srcHost = '';
+    var srcList = (s.sourceUrls || []).concat(s.sourceUrl ? [s.sourceUrl] : []);
+    for (var si = 0; si < srcList.length; si++) { if (srcList[si]) { srcHost = hostOf(srcList[si]); break; } }
+    if (d) out += '<p class="ds-sd-ck">✨ ' + esc(T2('checkedBy', { d: d, src: srcHost ? T2('srcLbl') + ' · ' + srcHost : '' })) + '</p>';
+
+    /* 5 · solo · minimum order · reservation · price */
+    out += factsBlock(s);
+
+    /* the affiliate card sits in context, right under the facts (§2.4) */
+    out += affBlock(s);
 
     /* one line */
     var tip1 = firstOf(s.tip);
@@ -280,7 +510,7 @@
 
     /* quick facts — an odd one out takes the full width, so the grid never
        leaves a hole beside it */
-    var FQ = [['🕒', 'hours', s.hours], ['📅', 'closed', s.closed], ['💰', 'price', s.priceRange],
+    var FQ = [['🕒', 'hours', s.hours], ['📅', 'closed', s.closed],
               ['🚇', 'subway', s.subway], ['⏸️', 'brk', s.break]];
     var fl = [], anyHangul = false;
     FQ.forEach(function (x) {
@@ -314,13 +544,10 @@
     /* eating alone */
     var sd = s.soloDining;
     if (sd && (sd.ok === true || sd.ok === false || sd.minOrder || (sd.note && pick(sd.note)))) {
-      var b = '';
-      if (sd.ok === true) b += '<span class="ktb-sd-tag">✓ ' + esc(T('soloOk')) + '</span>';
-      if (sd.ok === false) b += '<span class="ktb-sd-tag warn">' + esc(T('soloNo')) + '</span>';
-      var rows = row(T('soloMin'), sd.minOrder);
-      if (rows) b += '<div class="ktb-sd-rows">' + rows + '</div>';
-      b += para(firstOf(sd.note));
-      out += sec('🍜 ' + esc(T('solo')), b, [sd.minOrder, sd.note]);
+      /* the tag and the minimum order are in the top facts block; this section keeps
+         only the sentence that explains them */
+      var b = para(firstOf(sd.note));
+      out += sec('🍜 ' + esc(T('solo')), b, [sd.note]);
     }
 
     /* busy times */
@@ -399,6 +626,10 @@
     }
 
     if (d) out += '<p class="ktb-sd-foot">' + esc(T('foot', { d: d })) + '</p>';
+
+    /* the report button, then the same-neighbourhood feed (§2.4) */
+    out += reportBlock(s);
+    out += feedBlock(s);
     return out;
   }
 
@@ -413,6 +644,8 @@
         else location.hash = '#spot-' + no;
       });
     });
+    /* the old inline heart is gone (the bar carries it), so this only cleans up a
+       cached older body that still prints one */
     var f = body.querySelector('.ktb-sd-fav');
     if (f) {
       f.addEventListener('click', function (e) {
@@ -420,12 +653,51 @@
         var on = f.getAttribute('aria-pressed') !== 'true';
         f.setAttribute('aria-pressed', on);
         f.textContent = on ? '♥' : '♡';
-        f.setAttribute('aria-label', T(on ? 'saved' : 'save'));
         setFav(cur.no, on);
       });
     }
     body.querySelectorAll('[data-sd-ext]').forEach(function (a) {
       a.addEventListener('click', function (e) { e.stopPropagation(); });
+    });
+  }
+
+  /* the fixed bar under the sheet: map · save · order card · my route */
+  function paintBar(spot) {
+    if (!bar) return;
+    bar.innerHTML = barHTML(spot);
+    var fv = bar.querySelector('[data-sd-fav2]');
+    if (fv) fv.addEventListener('click', function () {
+      var on = fv.getAttribute('aria-pressed') !== 'true';
+      setFav(Number(spot.no), on);
+      fv.setAttribute('aria-pressed', on ? 'true' : 'false');
+      fv.querySelector('span').textContent = on ? '♥' : '♡';
+      var lb = fv.querySelector('b');
+      if (lb) lb.textContent = on ? T2('barSaved') : T2('barSave');
+      var rt = bar.querySelector('[data-sd-route]');
+      if (rt) rt.setAttribute('aria-pressed', on ? 'true' : 'false');
+      try { window.dispatchEvent(new Event('ktb:favs')); } catch (e) {}
+    });
+    var rt = bar.querySelector('[data-sd-route]');
+    if (rt) rt.addEventListener('click', function () {
+      /* "add to my route" is a save plus the door to the route builder — the reader
+         keeps the choice to walk into it, so nothing navigates by itself */
+      setFav(Number(spot.no), true);
+      rt.setAttribute('aria-pressed', 'true');
+      var fv2 = bar.querySelector('[data-sd-fav2]');
+      if (fv2) {
+        fv2.setAttribute('aria-pressed', 'true');
+        fv2.querySelector('span').textContent = '♥';
+        var lb2 = fv2.querySelector('b');
+        if (lb2) lb2.textContent = T2('barSaved');
+      }
+      var note = sheet.querySelector('.ds-sd-bartip');
+      if (!note) {
+        note = document.createElement('div');
+        note.className = 'ds-sd-bartip';
+        bar.parentNode.insertBefore(note, bar);
+      }
+      note.innerHTML = '<span>' + esc(T2('barRouteOn')) + '</span><a href="/tools/day-route/?saved=1">' + esc(T2('barRouteGo')) + '</a>';
+      try { window.dispatchEvent(new Event('ktb:favs')); } catch (e) {}
     });
   }
 
@@ -441,6 +713,11 @@
     document.body.appendChild(back);
     sheet = back.querySelector('.ktb-sd-sheet');
     scroll = back.querySelector('.ktb-sd-scroll');
+    /* the four fixed actions (§1.5⑥ · §2.4) live outside the scroll, so they stay
+       under the thumb while the checked pack scrolls */
+    bar = document.createElement('div');
+    bar.className = 'ds-sd-barwrap';
+    sheet.appendChild(bar);
     back.addEventListener('click', function (e) { if (e.target === back) close(); });
     back.querySelector('.ktb-sd-x').addEventListener('click', close);
     document.addEventListener('keydown', function (e) {
@@ -491,6 +768,9 @@
     lastFocus = document.activeElement;
     scroll.innerHTML = build(spot);
     wire(scroll);
+    paintBar(spot);
+    var oldTip = sheet.querySelector('.ds-sd-bartip');
+    if (oldTip) oldTip.parentNode.removeChild(oldTip);
     back.hidden = false;
     document.body.classList.add('ktb-sd-open');
     scroll.scrollTop = 0;
@@ -500,7 +780,7 @@
        the close button keeps a visible ring only for keyboard focus */
     try { sheet.focus({ preventScroll: true }); } catch (e) { sheet.focus(); }
     if (curOpts.setHash !== false) {
-      try { history.replaceState(null, '', '#spot-' + spot.no); } catch (e) {}
+      try { history.replaceState(null, '', location.pathname + location.search + '#spot-' + spot.no); } catch (e) {}
     }
     if (window.HUB && window.HUB.track) {
       try { window.HUB.track('spot_detail_open', { no: String(spot.no), cat: spot.cat || '' }); } catch (e) {}
@@ -512,8 +792,15 @@
     back.hidden = true;
     document.body.classList.remove('ktb-sd-open');
     scroll.innerHTML = '';
+    if (bar) bar.innerHTML = '';
     cur = null;
-    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    /* the URL goes back to the list: neither #spot-N nor ?spot=N may outlive the
+       sheet, or a reload would reopen a place the reader already closed */
+    try {
+      var q = location.search.replace(/([?&])spot=\d+(&|$)/, function (m, a, b) { return b ? a : ''; })
+        .replace(/[?&]$/, '');
+      history.replaceState(null, '', location.pathname + q);
+    } catch (e) {}
     if (lastFocus && lastFocus.focus) { try { lastFocus.focus({ preventScroll: true }); } catch (e) { lastFocus.focus(); } }
   }
 

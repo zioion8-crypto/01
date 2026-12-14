@@ -21,6 +21,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="../../icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../icons/apple-touch-icon.png">
 <link rel="manifest" href="../../manifest.json">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215c">
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/order-card/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/order-card/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/order-card/">
@@ -238,23 +239,39 @@ footer a{color:var(--brand);font-weight:600}
 <!-- Travelpayouts Drive (affiliate link automation, account 613450) -->
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjEzNDUw.js?t=613450'; document.head.appendChild(script); })(); </script>
 </head>
-<body>
+<body class="ds-page ds-tool ds-cards">
 <header>
   <div class="wrap">
     <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tool</div></div>
     <h1 data-i18n="h1">Korean cards to show: taxi, pharmacy, Olive Young</h1>
     <p data-i18n="sub">Tap what you need and hold up the phone. The Korean line is large enough for the driver, the pharmacist or the counter to read from a step away.</p>
+    <p class="ds-off"><span aria-hidden="true">✓</span> <span data-i18n="offB">Works offline once loaded</span></p>
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
 </header>
 
+<div class="wrap"><div class="ds-quick" id="quickFav" hidden>
+    <p class="ds-quick-h" data-i18n="favT">Your saved lines</p>
+    <div class="ds-railp" id="quickFavRail"></div>
+  </div>
+  <div class="ds-quick" id="quickRecent" hidden>
+    <p class="ds-quick-h" data-i18n="recT">Used a moment ago</p>
+    <div class="ds-railp" id="quickRecentRail"></div>
+  </div>
+  <button type="button" class="ds-allergy" id="allergyBtn">
+    <em aria-hidden="true">⚠️</em>
+    <span><b data-i18n="allergyB">Allergy card</b><small data-i18n="allergyS">One tap · show it before you order</small></span>
+    <i aria-hidden="true">→</i>
+  </button>
+  <p class="ds-spotnote" id="spotNote" hidden></p>
+</div>
 <div class="tabwrap">
-  <nav class="tabs wrap" id="tabs" role="tablist" aria-label="Card type">
-    <button type="button" role="tab" id="tab-food" data-tab="food" aria-selected="true" aria-controls="panel-food" data-i18n="tabFood">Food</button>
-    <button type="button" role="tab" id="tab-taxi" data-tab="taxi" aria-selected="false" aria-controls="panel-taxi" data-i18n="tabTaxi">Taxi</button>
-    <button type="button" role="tab" id="tab-bus" data-tab="bus" aria-selected="false" aria-controls="panel-bus" data-i18n="tabBus">Bus</button>
-    <button type="button" role="tab" id="tab-pharm" data-tab="pharm" aria-selected="false" aria-controls="panel-pharm" data-i18n="tabPharm">Pharmacy</button>
-    <button type="button" role="tab" id="tab-shop" data-tab="shop" aria-selected="false" aria-controls="panel-shop" data-i18n="tabShop">Olive Young</button>
+  <nav class="ds-sits" id="tabs" role="tablist" aria-label="Card type">
+    <button type="button" role="tab" class="ds-sit" id="tab-food" data-tab="food" aria-selected="true" aria-controls="panel-food"><em aria-hidden="true">🍜</em><b data-i18n="tabFood">Food</b><small data-i18n="sitFoodS">order · allergy</small></button>
+    <button type="button" role="tab" class="ds-sit" id="tab-taxi" data-tab="taxi" aria-selected="false" aria-controls="panel-taxi"><em aria-hidden="true">🚕</em><b data-i18n="tabTaxi">Taxi</b><small data-i18n="sitTaxiS">address · stop here</small></button>
+    <button type="button" role="tab" class="ds-sit" id="tab-bus" data-tab="bus" aria-selected="false" aria-controls="panel-bus"><em aria-hidden="true">🚌</em><b data-i18n="tabBus">Bus</b><small data-i18n="sitBusS">does this bus go…</small></button>
+    <button type="button" role="tab" class="ds-sit" id="tab-pharm" data-tab="pharm" aria-selected="false" aria-controls="panel-pharm"><em aria-hidden="true">💊</em><b data-i18n="tabPharm">Pharmacy</b><small data-i18n="sitPharmS">a symptom, at the counter</small></button>
+    <button type="button" role="tab" class="ds-sit ds-sit--wide" id="tab-shop" data-tab="shop" aria-selected="false" aria-controls="panel-shop"><em aria-hidden="true">🛍️</em><b data-i18n="tabShop">Olive Young</b><small data-i18n="sitShopS">products · tax refund</small></button>
   </nav>
 </div>
 
@@ -504,7 +521,16 @@ var P=[
 {id:"bmini",g:"beautyopt",ko:"여행용 미니 사이즈 있나요?",en:"Do you have a travel-size one?",es:"¿Tiene un tamaño de viaje?",ja:"トラベルサイズはありますか",tw:"有旅行用的小包裝嗎？",cn:"有旅行用的小包装吗？"}
 ];
 
-var T={
+/* stage 2 (#112016): the situation buttons, the saved/recent rows, the allergy
+   door and the offline badge. Kept apart from T so the existing copy stays. */
+var EXTRA3={
+  en:{sitFoodS:"order · allergy",sitTaxiS:"address · stop here",sitBusS:"does this bus go…",sitPharmS:"a symptom, at the counter",sitShopS:"products · tax refund",favT:"Your saved lines",recT:"Used a moment ago",allergyB:"Allergy card",allergyS:"One tap · show it before you order",offB:"Works offline once loaded",favAdd:"Save this line",spotN:"{name} — this is the line to show here."},
+  ja:{sitFoodS:"注文・アレルギー",sitTaxiS:"住所・ここで停車",sitBusS:"このバスは…",sitPharmS:"症状をカウンターで",sitShopS:"商品・免税",favT:"保存したフレーズ",recT:"最近使ったフレーズ",allergyB:"アレルギーカード",allergyS:"1タップ・注文前に見せる",offB:"一度開けばオフラインでも使えます",favAdd:"このフレーズを保存",spotN:"{name} — ここで見せるフレーズです。"},
+  tw:{sitFoodS:"點餐・過敏",sitTaxiS:"地址・在這裡停",sitBusS:"這班車到…嗎",sitPharmS:"症狀・櫃檯",sitShopS:"商品・退稅",favT:"收藏的句子",recT:"最近使用",allergyB:"過敏卡",allergyS:"1 鍵・點餐前先給對方看",offB:"開過一次就能離線使用",favAdd:"收藏這句",spotN:"{name} — 在這裡要給對方看的句子。"},
+  cn:{sitFoodS:"点餐・过敏",sitTaxiS:"地址・在这里停",sitBusS:"这趟车到…吗",sitPharmS:"症状・柜台",sitShopS:"商品・退税",favT:"收藏的句子",recT:"最近使用",allergyB:"过敏卡",allergyS:"1 键・点餐前先给对方看",offB:"打开过一次就能离线使用",favAdd:"收藏这句",spotN:"{name} — 在这里要给对方看的句子。"},
+  es:{sitFoodS:"pedir · alergia",sitTaxiS:"dirección · pare aquí",sitBusS:"¿este bus va a…?",sitPharmS:"un síntoma, en el mostrador",sitShopS:"productos · devolución de IVA",favT:"Tus frases guardadas",recT:"Usadas hace poco",allergyB:"Tarjeta de alergia",allergyS:"Un toque · enséñala antes de pedir",offB:"Funciona sin conexión una vez cargada",favAdd:"Guardar esta frase",spotN:"{name} — estas son las frases que se enseñan aquí."}
+};
+var T = {
 en:{kicker:"Korea Travel Bible · free tool",h1:"Korean cards to show: taxi, bus, pharmacy, Olive Young",
 sub:"Tap what you need and hold up the phone. The Korean line is large enough for the driver, the pharmacist or the counter to read from a step away.",
 tabFood:"Food",tabTaxi:"Taxi",tabBus:"Bus",tabPharm:"Pharmacy",tabShop:"Olive Young",
@@ -824,9 +850,23 @@ function ga(name,params){
 
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
 
-function t(k){return (T[lang]&&T[lang][k])||T.en[k]||"";}
+function t(k){
+  if (T[lang] && T[lang][k]) return T[lang][k];
+  if (EXTRA3[lang] && EXTRA3[lang][k]) return EXTRA3[lang][k];
+  if (EXTRA4[lang] && EXTRA4[lang][k]) return EXTRA4[lang][k];
+  if (EXTRA3.en[k]) return EXTRA3.en[k];
+  if (EXTRA4.en[k]) return EXTRA4.en[k];
+  return T.en[k] || "";
+}
 
-var META={
+var EXTRA4={
+  en:{hbK:"109 places · 39 lines · all free",hbT:"Seoul, Busan, Jeju — every place open, no sign-up",hbS:"No pass · no account · the 109-pin map file (.kml) is free too",hbGo:"Open the 109 →",lfPriv:"Privacy Policy",lfTerms:"Terms",lfAbout:"About",lfContact:"Contact",lfAffT:"Affiliate disclosure:",lfAff:"some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. All 109 places, the 39 Korean lines and the map file are free.",lfAdsT:"No ad scripts:",lfAds:"this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the",lfPrivL:"Privacy Policy"},
+  ja:{hbK:"109か所 · 韓国語39フレーズ · すべて無料",hbT:"ソウル・釜山・済州 — どの場所もそのまま開けます。登録なし",hbS:"パス不要 · アカウント不要 · 109ピン地図ファイル（.kml）も無料",hbGo:"109か所を開く →",lfPriv:"プライバシーポリシー",lfTerms:"利用規約",lfAbout:"運営について",lfContact:"お問い合わせ",lfAffT:"アフィリエイト表記：",lfAff:"このページの予約リンク（Klook・KKday・Trip.com・GetYourGuide・Creatrip・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに紹介料が入ることがありますが、支払う金額は変わりません。109か所・韓国語39フレーズ・地図ファイルはすべて無料です。",lfAdsT:"広告スクリプトなし：",lfAds:"当サイトは広告配信ネットワークを読み込まず、広告 Cookie も書きません。収益はスポンサー表記のあるアフィリエイトリンクで支えています。詳細は",lfPrivL:"プライバシーポリシー"},
+  tw:{hbK:"109 處 · 39 句韓語 · 全部免費",hbT:"首爾、釜山、濟州 — 每個地方都能直接打開，免註冊",hbS:"免通行證 · 免帳號 · 109 釘點地圖檔（.kml）也免費",hbGo:"打開 109 處 →",lfPriv:"隱私政策",lfTerms:"服務條款",lfAbout:"關於我們",lfContact:"聯絡我們",lfAffT:"聯盟行銷說明：",lfAff:"本頁的預訂連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）為聯盟連結；透過連結預訂時本站可能獲得少量佣金，你支付的價格不變。109 處地點、39 句韓語與地圖檔全部免費。",lfAdsT:"沒有廣告腳本：",lfAds:"本站不載入廣告聯播網、不寫廣告 Cookie；營運靠標示為贊助的聯盟連結。詳見",lfPrivL:"隱私政策"},
+  cn:{hbK:"109 处 · 39 句韩语 · 全部免费",hbT:"首尔、釜山、济州 — 每个地方都能直接打开，免注册",hbS:"免通行证 · 免账号 · 109 钉点地图文件（.kml）也免费",hbGo:"打开 109 处 →",lfPriv:"隐私政策",lfTerms:"服务条款",lfAbout:"关于我们",lfContact:"联系我们",lfAffT:"联盟营销说明：",lfAff:"本页的预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）为联盟链接；通过链接预订时本站可能获得少量佣金，你支付的价格不变。109 处地点、39 句韩语与地图文件全部免费。",lfAdsT:"没有广告脚本：",lfAds:"本站不加载广告联播网、不写广告 Cookie；运营靠标注为赞助的联盟链接。详见",lfPrivL:"隐私政策"},
+  es:{hbK:"109 lugares · 39 frases · todo gratis",hbT:"Seúl, Busan y Jeju — cada lugar se abre completo, sin registro",hbS:"Sin pase · sin cuenta · el archivo de mapa con 109 pines (.kml) también es gratis",hbGo:"Abrir los 109 →",lfPriv:"Política de privacidad",lfTerms:"Términos",lfAbout:"Sobre nosotros",lfContact:"Contacto",lfAffT:"Divulgación de afiliados:",lfAff:"algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son enlaces de afiliado: si reservas por uno, podemos ganar una pequeña comisión y el precio que pagas no cambia. Los 109 lugares, las 39 frases y el archivo de mapa son gratis.",lfAdsT:"Sin scripts de anuncios:",lfAds:"este sitio no carga ninguna red publicitaria ni escribe cookies de anuncios; se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la",lfPrivL:"Política de privacidad"}
+};
+var META = {
 en:{title:"Korean cards to show: taxi, bus, Olive Young (2026)",
 desc:"Free cards to show in Korea: taxi and bus lines, the T-money top-up line, pharmacy lines by symptom, Olive Young and the restaurant order card. No account.",
 ogTitle:"Korean cards to show: taxi, bus, pharmacy, Olive Young — free web tool",
@@ -867,6 +907,19 @@ function applyMeta(){
   set('link[rel="canonical"]',"href",base);
 }
 
+function wireStage2(){
+  var ab=document.getElementById("allergyBtn");
+  if(ab)ab.addEventListener("click",openAllergy);
+  ["quickFavRail","quickRecentRail"].forEach(function(id){
+    var box=document.getElementById(id);
+    if(!box)return;
+    box.addEventListener("click",function(e){
+      var b=e.target.closest("button[data-rail]");
+      if(!b)return;
+      pickPhrase(b.getAttribute("data-rail"));
+    });
+  });
+}
 function paintI18n(){
   document.documentElement.lang=(lang==="tw")?"zh-Hant":(lang==="cn")?"zh-Hans":lang;
   applyMeta();
@@ -874,6 +927,10 @@ function paintI18n(){
   for(var i=0;i<els.length;i++){
     var k=els[i].getAttribute("data-i18n");
     if(T[lang]&&T[lang][k]!=null)els[i].textContent=T[lang][k];
+    else if(EXTRA3[lang]&&EXTRA3[lang][k]!=null)els[i].textContent=EXTRA3[lang][k];
+    else if(EXTRA4[lang]&&EXTRA4[lang][k]!=null)els[i].textContent=EXTRA4[lang][k];
+    else if(EXTRA3.en[k]!=null)els[i].textContent=EXTRA3.en[k];
+    else if(EXTRA4.en[k]!=null)els[i].textContent=EXTRA4.en[k];
   }
   var qs=document.querySelectorAll("[data-i18n-ph]");
   for(var q2=0;q2<qs.length;q2++){
@@ -886,6 +943,8 @@ function paintI18n(){
   for(var j=0;j<labs.length;j++)labs[j].setAttribute("aria-pressed",labs[j].getAttribute("data-l")===lang?"true":"false");
   syncTabs();
   exitLinks();
+  paintQuick();
+  paintFavChips();
 }
 
 function syncTabs(){
@@ -927,6 +986,106 @@ function exitLinks(){
   if(n)n.setAttribute("href",NEARBY[lang]||NEARBY.en);
 }
 
+var HEART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 1.4 0 2.8.7 3.7 1.9 1.1-1.2 2.4-1.9 3.8-1.9 2.5 0 4.5 2 4.5 4.6 0 3.8-3.8 7-7.8 10.3-.22.2-.5.3-.8.3z"/></svg>';
+
+/* ---- stage 2 (#112016 §2.6): saved lines, recent lines, the allergy door ---- */
+var KFAV = "ktb.order.favs.v1", KREC = "ktb.order.recent.v1";
+function store(k){
+  try { var a = JSON.parse(localStorage.getItem(k) || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; }
+}
+function storeSet(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+function isFav(id){ return store(KFAV).indexOf(id) > -1; }
+function toggleFavPhrase(id){
+  var a = store(KFAV), i = a.indexOf(id);
+  if (i > -1) a.splice(i, 1); else a.push(id);
+  storeSet(KFAV, a);
+  paintFavChips();
+  paintQuick();
+}
+function markUsed(id){
+  var a = store(KREC).filter(function(x){ return x !== id; });
+  a.unshift(id);
+  storeSet(KREC, a.slice(0, 8));
+  paintQuick();
+}
+function paintFavChips(){
+  document.querySelectorAll(".ds-favchip").forEach(function(h){
+    var on = isFav(h.getAttribute("data-fav-id"));
+    h.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+}
+function railHTML(ids){
+  var out = "";
+  ids.forEach(function(id){
+    var p = byId(id);
+    if (!p) return;
+    out += '<button type="button" class="chip" data-rail="' + p.id + '">' + esc(p.ko) + "</button>";
+  });
+  return out;
+}
+function paintQuick(){
+  var fv = store(KFAV).filter(byId), rc = store(KREC).filter(byId);
+  var fb = document.getElementById("quickFav"), rb = document.getElementById("quickRecent");
+  if (fb) { fb.hidden = !fv.length; var fr = document.getElementById("quickFavRail"); if (fr) fr.innerHTML = railHTML(fv); }
+  if (rb) { rb.hidden = !rc.length; var rr = document.getElementById("quickRecentRail"); if (rr) rr.innerHTML = railHTML(rc); }
+}
+/* a saved or recent line taps straight into its own tab and onto the card */
+function pickPhrase(id){
+  var p = byId(id);
+  if (!p) return;
+  var tb = TAB_OF[p.g] || "food";
+  if (tb !== tab) setTab(tb, {});
+  sel[p.id] = true;
+  var b = document.querySelector('.chip[data-id="' + p.id + '"]');
+  if (b) b.setAttribute("aria-pressed", "true");
+  ga("order_card_select", {item_id: p.id, group: p.g, tab: tb, picked: true, from: "rail"});
+  render();
+  var card = document.querySelector("main .card");
+  if (card) { try { card.scrollIntoView({block: "start", behavior: "smooth"}); } catch (e) {} }
+}
+/* the allergy card, one tap from anywhere on the page */
+function openAllergy(){
+  if (tab !== "food") setTab("food", {});
+  var head = document.querySelector("h2.hot");
+  if (!head) return;
+  try { head.scrollIntoView({block: "center", behavior: "smooth"}); } catch (e) {}
+  head.setAttribute("data-hit", "1");
+  setTimeout(function(){ head.removeAttribute("data-hit"); }, 2200);
+  var first = document.querySelector("#g-allergy .chip");
+  if (first) { try { first.focus({preventScroll: true}); } catch (e) {} }
+}
+/* ?spot=N&name=… — the place sheet's "order card" action */
+function spotDeepLink(){
+  try {
+    var q = new URLSearchParams(location.search);
+    var no = parseInt(q.get("spot") || "", 10);
+    var nm = q.get("name") || "";
+    var tb = q.get("tab") || "";
+    if (!no && !nm) return;
+    if (tb && TABS.indexOf(tb) > -1 && tb !== tab) setTab(tb, {});
+    if (nm && destEl) destEl.value = nm;
+    var note = document.getElementById("spotNote");
+    function show(label){
+      if (!note || !label) return;
+      note.hidden = false;
+      note.innerHTML = "📍 <b>" + esc(label) + "</b> " + esc(t("spotN").replace("{name}", "").trim());
+      render();
+    }
+    if (nm) { show(nm); return; }
+    fetch("/hub/data/spots.json")
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var s = (d.spots || []).filter(function(x){ return x.no === no; })[0];
+        if (!s) return;
+        var kr = s.kr || "";
+        if (kr && destEl && !destEl.value) destEl.value = kr;
+        show(kr || nm);
+        paintQuick();
+      })
+      .catch(function(){});
+  } catch (e) {}
+}
+
 function buildChips(){
   P.forEach(function(p){
     var host=document.getElementById(GROUPS[p.g]);
@@ -938,7 +1097,8 @@ function buildChips(){
     b.innerHTML='<span class="dot" aria-hidden="true"></span><span>'+esc(p[lang]||p.en)+"</span>";
     b.addEventListener("click",function(){
       if(!sel[p.id]&&SINGLE[p.g]){
-        var sibs=document.getElementById(GROUPS[p.g]).children;
+        var sibs=[].map.call(document.getElementById(GROUPS[p.g]).querySelectorAll(".chip"),
+                             function(c){ return c; });
         for(var si=0;si<sibs.length;si++){
           var sid=sibs[si].getAttribute("data-id");
           if(sid!==p.id&&sel[sid]){delete sel[sid];sibs[si].setAttribute("aria-pressed","false");}
@@ -949,7 +1109,20 @@ function buildChips(){
       ga("order_card_select",{item_id:p.id,group:p.g,tab:TAB_OF[p.g],picked:!!sel[p.id]});
       render();
     });
-    host.appendChild(b);
+    var wrap=document.createElement("div");
+    wrap.className="ds-pick";
+    var hb=document.createElement("button");
+    hb.type="button";hb.className="ds-favchip";
+    hb.setAttribute("data-fav-id",p.id);
+    hb.setAttribute("aria-pressed",isFav(p.id)?"true":"false");
+    hb.setAttribute("aria-label",t("favAdd"));
+    hb.innerHTML=HEART_SVG;
+    hb.addEventListener("click",function(e){
+      e.preventDefault();e.stopPropagation();
+      toggleFavPhrase(p.id);markUsed(p.id);
+    });
+    wrap.appendChild(b);wrap.appendChild(hb);
+    host.appendChild(wrap);
   });
 }
 
@@ -1003,7 +1176,12 @@ function flash(btn,msg){
 function copyText(txt){
   if(navigator.clipboard&&navigator.clipboard.writeText){
     navigator.clipboard.writeText(txt).then(function(){flash(btnCopy,"✓");},function(){legacyCopy(txt);});
+    markUsedList();
   }else{legacyCopy(txt);}
+}
+function markUsedList(){
+  var l=selectedList();if(!l.length)return;
+  l.forEach(function(p){markUsed(p.id);});
 }
 function legacyCopy(txt){
   var ta=document.createElement("textarea");
@@ -1091,11 +1269,22 @@ if(destEl){
 
 paintI18n();
 buildChips();
+/* the bottom of the page (house banner · legal footer) is below this script, so the
+   first paint met only the HTML above it; paint those strings once it is complete */
+function repaintBottom(){
+  try { paintI18n(); paintQuick(); paintFavChips(); } catch (e) {}
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', repaintBottom);
+else repaintBottom();
 (function(){
   var hp=(location.hash||"").replace("#","");
   var qp=(location.search.match(/[?&]tab=(food|taxi|bus|pharm|shop)\b/)||[])[1];
   setTab(TABS.indexOf(hp)>-1?hp:(qp||"food"));
 })();
+paintQuick();
+paintFavChips();
+wireStage2();
+spotDeepLink();
 window.addEventListener("hashchange",function(){
   var h=(location.hash||"").replace("#","");
   if(TABS.indexOf(h)>-1&&h!==tab)setTab(h);
@@ -1123,18 +1312,18 @@ window.addEventListener("hashchange",function(){
 <a class="ktb-hb" data-ktb-placement="free-109" href="/hub/nearby/">
   <span class="ktb-hb-top">
     <span class="ktb-hb-txt">
-      <span class="ktb-hb-k">109 places · 39 lines · all free</span>
-      <b class="ktb-hb-t">Seoul, Busan, Jeju — every place open, no sign-up</b>
-      <span class="ktb-hb-s">No pass · no account · the 109-pin map file (.kml) is free too</span>
+      <span class="ktb-hb-k" data-i18n="hbK">109 places · 39 lines · all free</span>
+      <b class="ktb-hb-t" data-i18n="hbT">Seoul, Busan, Jeju — every place open, no sign-up</b>
+      <span class="ktb-hb-s" data-i18n="hbS">No pass · no account · the 109-pin map file (.kml) is free too</span>
     </span>
-    <span class="ktb-hb-go">Open the 109 →</span>
+    <span class="ktb-hb-go" data-i18n="hbGo">Open the 109 →</span>
   </span>
 </a>
 
 <footer class="ktb-legal">
-  <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
-  <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides are sold through Creem; all 109 places, the 39 Korean lines and the map file are free.</p>
-  <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
+  <nav aria-label="Site information"><a href="/privacy.html" data-i18n="lfPriv">Privacy Policy</a> · <a href="/terms.html" data-i18n="lfTerms">Terms</a> · <a href="/about.html" data-i18n="lfAbout">About</a> · <a href="/contact.html" data-i18n="lfContact">Contact</a></nav>
+  <p><b data-i18n="lfAffT">Affiliate disclosure:</b> <span data-i18n="lfAff">some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. All 109 places, the 39 Korean lines and the map file are free.</span></p>
+  <p><b data-i18n="lfAdsT">No ad scripts:</b> <span data-i18n="lfAds">this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the</span> <a href="/privacy.html" data-i18n="lfPrivL">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261214a" defer></script>
 <script src="/assets/ktb-tool-pass-cta.js?v=20261214d" defer></script>

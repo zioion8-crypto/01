@@ -1,0 +1,56 @@
+
+/* ==========================================================================
+   18 · day-route · the N-day plan block, in the same system
+   The block came in as #101076 with day-route's old green (--brand #3f6b55) and
+   its own cream. It is a good block — saved places grouped into 1/3/7 days — so
+   it stays, painted in the system's colours and folded to one line under the
+   saved-places Primary, which keeps the area cards on the first screen.
+
+   Colour rules as everywhere: coral = the action (Build my route, the chosen day
+   tab), green = the open state only, amber = a warning, grey = unconfirmed.
+   ========================================================================== */
+
+body.ds-route .ds-planfold{margin:0 0 14px;border:1px solid var(--ds-line,#f3e2d9);
+  border-radius:16px;background:#fffdfc;overflow:hidden}
+body.ds-route .ds-planfold > summary{display:flex;align-items:center;gap:9px;min-height:52px;padding:10px 13px;
+  cursor:pointer;list-style:none;font-family:inherit;text-align:left}
+body.ds-route .ds-planfold > summary::-webkit-details-marker{display:none}
+body.ds-route .ds-planfold > summary::after{content:"\25be";margin-left:auto;color:var(--ds-ink-2,#7a6e68);
+  font-size:12px}
+body.ds-route .ds-planfold[open] > summary::after{content:"\25b4"}
+body.ds-route .ds-planfold[open] > summary{border-bottom:1px solid var(--ds-line,#f3e2d9)}
+body.ds-route .ds-planfold .pf-em{font-size:18px;line-height:1;flex:0 0 auto}
+body.ds-route .ds-planfold .pf-t{min-width:0;flex:1 1 auto}
+body.ds-route .ds-planfold .pf-t b{display:block;font-size:14px;font-weight:800;line-height:1.3;
+  letter-spacing:-.01em;color:var(--ds-ink,#2b2320)}
+body.ds-route .ds-planfold .pf-t span{display:block;margin-top:1px;font-size:11.5px;font-weight:600;
+  line-height:1.35;color:var(--ds-ink-2,#7a6e68)}
+body.ds-route .ds-planfold > section{padding:12px 13px 14px}
+
+/* the block's own paint */
+body.ds-route .kdp-head{background:#fff;border:1px solid var(--ds-line,#f3e2d9);
+  box-shadow:var(--ds-shadow,0 2px 10px rgba(43,35,32,.06))}
+body.ds-route .kdp-k{color:var(--ds-coral-deep,#d93b28)}
+body.ds-route .kdp-head h2{color:var(--ds-ink,#2b2320);font-weight:800}
+body.ds-route .kdp-head p{color:var(--ds-ink-2,#7a6e68)}
+body.ds-route .kdp-tabs{border-color:var(--ds-line,#f3e2d9)}
+body.ds-route .kdp-tab{color:var(--ds-ink-2,#7a6e68)}
+body.ds-route .kdp-tab[aria-pressed="true"]{background:var(--ds-coral,#f0643c);color:#fff}
+body.ds-route .kdp-go{background:linear-gradient(135deg,var(--ds-coral-2,#ff7a5c),var(--ds-coral,#f0643c));
+  border-radius:var(--ds-radius-pill,999px);font-weight:800;box-shadow:0 10px 22px rgba(240,100,60,.26)}
+body.ds-route .kdp-form,body.ds-route .kdp-day{background:#fff;border-color:var(--ds-line,#f3e2d9)}
+body.ds-route .kdp-t{color:var(--ds-ink,#2b2320)}
+body.ds-route .kdp-fl{background:#fff1ea;border-color:var(--ds-line,#f3e2d9);color:#8a4a2c}
+body.ds-route .kdp-free{color:var(--ds-ink-2,#7a6e68)}
+body.ds-route .kdp-map{color:var(--ds-coral-deep,#d93b28);border-bottom-color:#f6d5c7}
+body.ds-route .kdp-dn{color:var(--ds-coral-deep,#d93b28)}
+body.ds-route .kdp-savedn{color:var(--ds-coral-deep,#d93b28);background:var(--ds-coral-soft,#ffe9e1);
+  border-color:#ffd9c9}
+
+@media (prefers-color-scheme:dark){
+  body.ds-route .ds-planfold{background:#1d1915;border-color:#3c2f27}
+  body.ds-route .kdp-head,body.ds-route .kdp-form,body.ds-route .kdp-day{background:#221c18;
+    border-color:#3c2f27}
+  body.ds-route .kdp-head h2,body.ds-route .kdp-t{color:#f6ece5}
+  body.ds-route .kdp-head p,body.ds-route .kdp-free{color:#bda79c}
+}

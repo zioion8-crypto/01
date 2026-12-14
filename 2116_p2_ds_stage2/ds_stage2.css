@@ -1,0 +1,310 @@
+
+/* ==========================================================================
+   12 · stage 2 · the two tools, and the place detail sheet
+   (2026-12-15, 회장님 #112016 — 3_design_system.md §2.4–2.6)
+   The same rules as §1–11 hold here: coral is an action (a button, a selected
+   tile, a heart, a price), green is "open / checked today", amber is "shut or
+   shuts soon", grey is "not confirmed". Nothing decorative is coral.
+
+   body.ds-tool  — /tools/day-route/ and /tools/order-card/ share this paint so
+                   the two tools read as siblings of /hub/nearby/.
+   body.ds-route — the route timeline (stop card · move segment · last train).
+   .ds-sit / .ds-show — the order card's four situation buttons and the white
+                   charcoal show-it screen.
+   ========================================================================== */
+
+/* ---------- the tool shell ---------- */
+body.ds-tool{
+  background:
+    radial-gradient(320px 240px at 103% -4%,#ffd9c9 0%,rgba(255,217,201,0) 72%),
+    radial-gradient(280px 220px at -10% 8%,#ffe9de 0%,rgba(255,233,230,0) 70%),
+    var(--ds-peach);
+  color:var(--ds-ink);
+  font-family:var(--ds-font);
+}
+body.ds-tool .wrap{max-width:720px;padding:0 var(--ds-pad)}
+body.ds-tool header{background:none;border:0;padding:10px 0 2px}
+body.ds-tool header .kicker{font-size:11px;font-weight:800;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--ds-coral)}
+body.ds-tool h1{font-size:var(--ds-h1-size);font-weight:800;line-height:1.14;
+  letter-spacing:-.028em;margin:5px 0 0;color:var(--ds-ink)}
+body.ds-tool header p{margin:6px 0 0;font-size:12.3px;font-weight:600;line-height:1.5;
+  color:var(--ds-ink-2);max-width:none}
+body.ds-tool .langs{gap:3px;margin:8px 0 0;padding:2px;background:#fff;border:1px solid var(--ds-line);
+  border-radius:var(--ds-radius-pill);align-self:flex-start;display:inline-flex;flex-wrap:wrap}
+body.ds-tool .langs button{font-family:inherit;font-size:10.5px;font-weight:700;padding:0 8px;
+  min-height:28px;border-radius:var(--ds-radius-pill);border:0;background:none;color:var(--ds-ink-2);
+  line-height:1;cursor:pointer}
+body.ds-tool .langs button[aria-pressed="true"]{background:var(--ds-coral);color:#fff}
+body.ds-tool main{padding:14px 0 30px}
+body.ds-tool .ktb-brandrow img{width:28px;height:28px;border-radius:8px}
+body.ds-tool .ktb-brandrow .kicker{margin:0}
+
+/* section cards, notes, folds — the same surface as a Checked Card */
+body.ds-tool .card,body.ds-tool .note,body.ds-tool details,body.ds-tool .sum,
+body.ds-tool .dest,body.ds-tool .nsb,body.ds-tool .book,body.ds-tool .keep{
+  background:var(--ds-surface);border:1px solid var(--ds-line);border-radius:var(--ds-radius-card);
+  box-shadow:var(--ds-shadow)}
+body.ds-tool .card{border-width:1px}
+body.ds-tool .note{border-left:3px solid var(--ds-line)}
+body.ds-tool .note.hot{border-left-color:var(--ds-coral);background:#fff6f2;border-color:#f6d5c7}
+body.ds-tool .keep{background:var(--ds-surface);border-color:var(--ds-line)}
+body.ds-tool .keep-h{color:var(--ds-ink)}
+body.ds-tool .kb{background:#fffdfa;border-color:var(--ds-line)}
+body.ds-tool .kb b{color:var(--ds-ink)}
+body.ds-tool .kb small{color:var(--ds-ink-2)}
+body.ds-tool details summary{color:var(--ds-ink)}
+body.ds-tool details p{color:var(--ds-ink-2)}
+body.ds-tool h2{font-size:var(--ds-h2-size);font-weight:800;letter-spacing:-.02em;color:var(--ds-ink)}
+body.ds-tool h2 .n{background:var(--ds-coral);color:#fff}
+body.ds-tool .hint{color:var(--ds-ink-2);font-weight:600}
+body.ds-tool .sum b{color:var(--ds-ink)}
+body.ds-tool .sum small{color:var(--ds-ink-2)}
+body.ds-tool .copied{color:var(--ds-green-ink)}
+body.ds-tool .empty{color:var(--ds-ink-2);background:#fffdfc;border:1px dashed var(--ds-line)}
+body.ds-tool footer{border-top:1px solid var(--ds-line);color:var(--ds-ink-2)}
+body.ds-tool footer a{color:var(--ds-ink-2)}
+body.ds-tool .mini a{color:var(--ds-ink-2);border-color:var(--ds-line);background:#fff}
+body.ds-tool .book .bk{border-color:var(--ds-line);background:#fff}
+
+/* every action is coral: primary fill, or white with a coral edge for a second */
+body.ds-tool .done button,body.ds-tool .shareb,body.ds-tool .cta{
+  background:linear-gradient(135deg,var(--ds-coral-2),var(--ds-coral));border-color:transparent;color:#fff;
+  font-weight:800;border-radius:var(--ds-radius-pill);box-shadow:0 10px 22px rgba(240,100,60,.28);
+  font-family:inherit}
+body.ds-tool .cardbtns button{border-color:var(--ds-coral);color:var(--ds-coral-deep);background:#fff;
+  border-radius:var(--ds-radius-pill);font-weight:800;min-height:44px}
+body.ds-tool .cardbtns button.on{background:var(--ds-coral);color:#fff}
+body.ds-tool .cardbtns button:disabled{opacity:.4}
+body.ds-tool .chip,body.ds-tool .chips button{background:#fff;border:1px solid var(--ds-line);color:#6b4d43;
+  border-radius:12px;font-weight:700}
+body.ds-tool .chip[aria-pressed="true"],body.ds-tool .chips button[aria-pressed="true"]{
+  background:var(--ds-coral-soft);border-color:var(--ds-coral);color:var(--ds-coral-deep)}
+body.ds-tool .chip[aria-pressed="true"] .dot,body.ds-tool .chips button[aria-pressed="true"] .ck{background:var(--ds-coral);color:#fff}
+body.ds-tool .chip.alert[aria-pressed="true"]{background:var(--ds-coral);border-color:var(--ds-coral);color:#fff}
+body.ds-tool .chip.alert[aria-pressed="true"] .dot{background:#fff}
+body.ds-tool .rainbtn{border-color:var(--ds-line);background:#fff;border-radius:14px}
+body.ds-tool .rainbtn[aria-pressed="true"]{border-color:var(--ds-coral);background:var(--ds-coral-soft);color:var(--ds-coral-deep)}
+body.ds-tool .rainbtn[aria-pressed="true"] .sw{background:var(--ds-coral)}
+body.ds-tool .dest label{color:var(--ds-coral-deep)}
+body.ds-tool .dest input{border-color:var(--ds-line);background:#fff}
+body.ds-tool .dest input:focus{outline-color:var(--ds-coral);border-color:var(--ds-coral)}
+body.ds-tool .mp-k,body.ds-tool .nsb-k,body.ds-tool .pk-kicker{color:var(--ds-ink-2)}
+
+/* the free-109 line under a tool's result keeps one shape on both pages */
+body.ds-tool .ktb-hb{max-width:720px}
+body.ds-tool footer.ktb-legal{border-top-color:var(--ds-line);opacity:1;color:var(--ds-ink-2)}
+body.ds-tool footer.ktb-legal p{color:var(--ds-ink-2)}
+
+/* ---------- 13 · "saved N places → today's route" (day-route §2.5) -------- */
+.ds-saved{display:block;margin:0 0 14px;padding:14px 16px;border-radius:18px;
+  background:linear-gradient(135deg,var(--ds-coral-2),var(--ds-coral));color:#fff;text-decoration:none;
+  box-shadow:0 10px 24px rgba(240,100,60,.30);border:0;width:100%;text-align:left;font-family:inherit;
+  cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ds-saved[hidden]{display:none!important}
+.ds-saved b{display:block;font-size:17px;font-weight:800;line-height:1.25;letter-spacing:-.02em}
+.ds-saved span{display:block;margin-top:3px;font-size:12.3px;font-weight:600;line-height:1.4;
+  color:rgba(255,255,255,.92)}
+.ds-saved i{font-style:normal;font-weight:800}
+.ds-saved:active{transform:scale(.997)}
+.ds-saved:focus-visible{outline:2px solid var(--ds-ink);outline-offset:3px}
+
+/* ---------- 14 · the area picker as photo cards (day-route §2.5) ---------- */
+.ds-areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ds-gap);margin:10px 0 0}
+@media(min-width:640px){.ds-areas{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ds-area{position:relative;display:flex;flex-direction:column;padding:0;border:1px solid var(--ds-line);
+  border-radius:var(--ds-radius-card);background:var(--ds-surface);box-shadow:var(--ds-shadow);
+  overflow:hidden;text-align:left;font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ds-area-media{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;
+  background:linear-gradient(150deg,#ffe3d3,#ffc9ae)}
+.ds-area-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.ds-area-face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:10px;font-size:13px;font-weight:800;color:#8a4a2c}
+.ds-area-em{position:absolute;top:8px;left:8px;display:inline-flex;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.94);font-size:14px;
+  box-shadow:0 2px 8px rgba(60,20,10,.18)}
+.ds-area-ck{position:absolute;top:8px;right:8px;display:none;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:50%;background:var(--ds-coral);color:#fff;font-size:13px;font-weight:800;
+  box-shadow:0 2px 8px rgba(240,100,60,.42)}
+.ds-area-body{display:block;padding:8px 10px 10px}
+.ds-area-name{font-size:14.5px;font-weight:800;line-height:1.24;letter-spacing:-.015em;
+  color:var(--ds-ink);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.ds-area-badges{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0}
+.ds-area-b{display:inline-flex;align-items:center;gap:3px;height:20px;padding:0 7px;border-radius:8px;
+  font-size:10.5px;font-weight:800;line-height:1;white-space:nowrap;background:#fff1ea;color:#b04a2c}
+.ds-area-b--open{background:#e7f6ee;color:var(--ds-green-ink)}
+.ds-area-b--solo{background:#ffeaf3;color:#c22d6a}
+.ds-area[aria-pressed="true"]{border-color:var(--ds-coral);box-shadow:0 0 0 2px var(--ds-coral-soft),var(--ds-shadow)}
+.ds-area[aria-pressed="true"] .ds-area-ck{display:inline-flex}
+.ds-area:active{transform:scale(.995)}
+.ds-area:focus-visible{outline:2px solid var(--ds-coral);outline-offset:2px}
+
+/* ---------- 15 · the route as a timeline (day-route §2.5) ---------------- */
+body.ds-route .tl{list-style:none;margin:14px 0 0;padding:0;counter-reset:none}
+body.ds-route .tl > li{position:relative;padding:0 0 14px 34px}
+body.ds-route .tl > li:last-child{padding-bottom:0}
+body.ds-route .tl .dot{position:absolute;left:0;top:0;z-index:1;display:flex;align-items:center;
+  justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--ds-coral);color:#fff;
+  font-size:12px;font-weight:800;box-shadow:0 3px 10px rgba(240,100,60,.32)}
+body.ds-route .tl li.home .dot{background:#fff;color:var(--ds-coral-deep);border:1px solid var(--ds-line);
+  box-shadow:var(--ds-shadow)}
+body.ds-route .tl .bar{position:absolute;left:12px;top:26px;bottom:0;width:2px;background:var(--ds-line)}
+body.ds-route .tl > li:last-child .bar{display:none}
+body.ds-route .tl .card{border-radius:16px;box-shadow:var(--ds-shadow);border:1px solid var(--ds-line);
+  background:var(--ds-surface);overflow:hidden}
+body.ds-route .tl .card > button.head{padding:9px 11px;gap:10px}
+body.ds-route .ds-tl-thumb{flex:0 0 auto;width:58px;height:72px;border-radius:12px;object-fit:cover;
+  background:linear-gradient(150deg,#ffe3d3,#ffc9ae)}
+body.ds-route .ds-tl-head{flex:1;min-width:0}
+body.ds-route .tl .card > button.head b{font-size:15.5px;font-weight:800;letter-spacing:-.02em;color:var(--ds-ink)}
+body.ds-route .tl .card > button.head small{font-size:12px;color:var(--ds-ink-2);font-weight:600}
+body.ds-route .ds-tl-row{display:flex;align-items:center;gap:6px;margin-top:4px;flex-wrap:wrap}
+body.ds-route .ds-tl-st{display:inline-flex;align-items:center;gap:4px;height:21px;padding:0 8px;
+  border-radius:var(--ds-radius-pill);background:rgba(30,158,106,.14);color:var(--ds-green-ink);
+  font-size:10.5px;font-weight:800;white-space:nowrap}
+body.ds-route .ds-tl-st--opens{background:#fdeccd;color:var(--ds-amber-ink)}
+body.ds-route .ds-tl-st--closed{background:#f2ece8;color:#8a6a5e}
+body.ds-route .ds-tl-st--saved{background:var(--ds-coral-soft);color:var(--ds-coral-deep)}
+/* the move segment: the line, the minutes and the fare are the numbers */
+body.ds-route .ride{background:#fffaf6;border:1px solid var(--ds-line);border-radius:12px;padding:9px 10px}
+body.ds-route .ride .rt b{font-size:13.5px;font-weight:800;color:var(--ds-ink)}
+body.ds-route .ride .rt small{font-size:11.5px;color:var(--ds-ink-2)}
+body.ds-route .ride .leg b,body.ds-route .ride .alts button{border-color:var(--ds-line)}
+body.ds-route .ride .alts button[aria-pressed="true"]{border-color:var(--ds-coral);background:var(--ds-coral-soft);
+  color:var(--ds-coral-deep);font-weight:800}
+body.ds-route .ride .lp{background:var(--ds-ink);color:#fff}
+/* last train / night — amber is a warning, so it keeps amber */
+body.ds-route .tl .note{background:#fff8ec;border:1px solid #f6dfba;border-radius:12px;
+  font-size:12.4px;line-height:1.5;color:#6b4a20}
+body.ds-route .tl .note b{color:var(--ds-amber-ink)}
+body.ds-route .tl .spot{background:var(--ds-surface);border:1px solid var(--ds-line);border-radius:12px}
+body.ds-route .tl .spot .nm{color:var(--ds-ink);font-weight:800}
+body.ds-route .tl .spot .cat{color:var(--ds-ink-2)}
+body.ds-route .tl .spot .nv{color:var(--ds-coral-deep);border-color:var(--ds-line)}
+body.ds-route .tl .oc a{border-color:var(--ds-line);color:var(--ds-ink);background:#fff}
+body.ds-route .tl .oc a span.em{color:var(--ds-coral)}
+body.ds-route .tl .lock a{color:var(--ds-coral-deep)}
+/* the stop's own heart: 30px disc inside the card head, 44px touch */
+/* the stop's heart sits in the card's top-right corner, outside the head button */
+body.ds-route .tl .card{position:relative}
+body.ds-route .tl .card > button.head{padding-right:46px}
+body.ds-route .tl .card.has-heart .chev{display:none}
+body.ds-route .ds-tl-heart{position:absolute;top:10px;right:10px;z-index:2}
+body.ds-route .ds-tl-heart{flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+  width:30px;height:30px;padding:0;border:1px solid var(--ds-line);border-radius:50%;background:#fff;
+  color:#c9482f;cursor:pointer}
+body.ds-route .ds-tl-heart svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8}
+body.ds-route .ds-tl-heart[aria-pressed="true"]{background:var(--ds-heart);border-color:var(--ds-heart);color:#fff}
+body.ds-route .ds-tl-heart[aria-pressed="true"] svg{fill:currentColor}
+body.ds-route .ds-tl-heart::before{content:"";position:absolute;inset:-7px}
+
+/* ---------- 16 · order card: the four situation buttons (§2.6) ----------- */
+.ds-sits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+.ds-sit{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  min-height:84px;padding:10px 8px;border:1px solid var(--ds-line);border-radius:18px;
+  background:var(--ds-surface);box-shadow:var(--ds-shadow);font-family:inherit;cursor:pointer;
+  -webkit-tap-highlight-color:transparent}
+.ds-sit em{font-style:normal;font-size:26px;line-height:1}
+.ds-sit b{font-size:15px;font-weight:800;line-height:1.2;letter-spacing:-.015em;color:var(--ds-ink);
+  text-align:center}
+.ds-sit small{font-size:10.5px;font-weight:700;color:var(--ds-ink-2);text-align:center;line-height:1.25}
+.ds-sit[aria-selected="true"]{border-color:var(--ds-coral);background:var(--ds-coral-soft);
+  box-shadow:0 0 0 2px var(--ds-coral-soft),var(--ds-shadow)}
+.ds-sit[aria-selected="true"] b{color:var(--ds-coral-deep)}
+.ds-sit:active{transform:scale(.99)}
+.ds-sit:focus-visible{outline:2px solid var(--ds-coral);outline-offset:2px}
+/* the fifth tile (Olive Young) runs the full width so the 2x2 four stay square */
+.ds-sit--wide{grid-column:1/-1;flex-direction:row;justify-content:flex-start;gap:10px;
+  min-height:64px;padding:10px 14px;text-align:left}
+.ds-sit--wide b,.ds-sit--wide small{text-align:left}
+.ds-sit--wide em{font-size:22px}
+.ds-sit--wide .wtx{display:flex;flex-direction:column;gap:1px;min-width:0}
+
+/* the show-it screen: white page, charcoal type, coral only on the buttons */
+body.ds-cards .card{border:0;border-radius:20px;box-shadow:0 3px 14px rgba(43,35,32,.07);
+  background:#fff;padding:14px 14px 12px}
+body.ds-cards .cardhead{border-bottom:1px solid var(--ds-line);color:var(--ds-ink-2);
+  letter-spacing:.06em;font-size:11px}
+body.ds-cards .line{padding:12px 0;border-bottom:1px solid #f6efe9}
+body.ds-cards .line .ko{font-size:28px;font-weight:800;line-height:1.3;color:#1c1714;letter-spacing:-.02em}
+body.ds-cards .line .tr{font-size:12.5px;color:var(--ds-ink-2);margin-top:4px}
+body.ds-cards .line.hot{background:#fff6f2;margin:0 -14px;padding-left:14px;padding-right:14px;
+  border-bottom-color:#f6d5c7}
+body.ds-cards .line.hot .ko{color:#8f2f12}
+body.ds-cards .destline .lab{color:var(--ds-coral-deep)}
+body.ds-cards .destline .addr{font-size:28px;font-weight:800;color:#1c1714;line-height:1.24;letter-spacing:-.02em}
+body.ds-cards .cardbtns{border-top:1px solid var(--ds-line)}
+body.ds-cards #btnCopy,body.ds-cards #btnSpeak,body.ds-cards #btnClear{font-size:13.5px;min-height:46px}
+body.ds-cards #btnClear{border-color:var(--ds-line);color:var(--ds-ink-2)}
+@media(max-width:359px){body.ds-cards .line .ko{font-size:25px}}
+
+/* pickers: a heart sits inside each phrase chip (chip stays a button, heart is its
+   sibling, so no button nests in a button) */
+.ds-pick{position:relative;display:block;min-width:0}
+.ds-pick .chip{width:100%;padding-right:30px;align-items:flex-start}
+.ds-favchip{position:absolute;top:4px;right:4px;display:flex;align-items:center;justify-content:center;
+  width:26px;height:26px;padding:0;border:1px solid var(--ds-line);border-radius:50%;background:#fff;
+  color:var(--ds-ink-2);cursor:pointer;z-index:1}
+.ds-favchip svg{width:13px;height:13px}
+.ds-favchip svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.9;
+  stroke-linecap:round;stroke-linejoin:round}
+.ds-favchip[aria-pressed="true"]{background:var(--ds-heart);border-color:var(--ds-heart);color:#fff}
+.ds-favchip[aria-pressed="true"] svg{fill:currentColor}
+.ds-favchip::before{content:"";position:absolute;inset:-6px}
+
+/* the three quick rows above the pickers: saved · recent · allergy · offline */
+.ds-quick{margin:0 0 12px}
+.ds-quick-h{display:flex;align-items:center;gap:6px;margin:0 0 5px;font-size:11px;font-weight:800;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--ds-ink-2)}
+.ds-railp{display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;padding:0 0 3px;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0}
+.ds-railp::-webkit-scrollbar{display:none}
+.ds-railp .chip{flex:0 0 auto;max-width:76vw;text-align:left}
+.ds-allergy{display:flex;align-items:center;gap:10px;width:100%;margin:0 0 12px;padding:10px 12px;
+  min-height:52px;border:1px solid #f6c7b4;border-radius:16px;background:#fff5f0;font-family:inherit;
+  text-align:left;cursor:pointer}
+.ds-allergy em{font-style:normal;font-size:20px;line-height:1;flex:0 0 auto}
+.ds-allergy span{flex:1 1 auto;min-width:0}
+.ds-allergy b{display:block;font-size:14px;font-weight:800;color:var(--ds-coral-deep);line-height:1.25}
+.ds-allergy small{display:block;font-size:11.5px;font-weight:600;color:#8a5a45;margin-top:1px;line-height:1.3}
+.ds-allergy i{font-style:normal;font-weight:800;color:var(--ds-coral);font-size:15px}
+.ds-off{display:inline-flex;align-items:center;gap:4px;margin:7px 0 0;padding:3px 9px;
+  border-radius:var(--ds-radius-pill);background:#e7f6ee;border:1px solid #c9e8d8;
+  font-size:10.5px;font-weight:800;color:var(--ds-green-ink)}
+.ds-spotnote{display:flex;align-items:center;gap:8px;margin:0 0 12px;padding:9px 11px;
+  border:1px solid var(--ds-line);border-radius:14px;background:#fffdfc;font-size:12.3px;
+  font-weight:600;color:var(--ds-ink-2);line-height:1.4}
+.ds-spotnote b{color:var(--ds-ink);font-weight:800}
+
+/* ---------- 17 · dark mode for the stage-2 pieces ------------------------ */
+@media (prefers-color-scheme:dark){
+  body.ds-tool{background:#171310}
+  body.ds-tool .card,body.ds-tool .note,body.ds-tool details,body.ds-tool .sum,body.ds-tool .dest,
+  body.ds-tool .nsb,body.ds-tool .book,body.ds-tool .keep,body.ds-tool .chip,body.ds-tool .chips button,
+  body.ds-tool .mini a,body.ds-tool .kb{background:#221c18;border-color:#3c2f27;color:#f1e6de}
+  body.ds-tool header h1,body.ds-tool h2,body.ds-tool .sum b{color:#f6ece5}
+  body.ds-tool header p,body.ds-tool .hint,body.ds-tool .sum small{color:#bda79c}
+  body.ds-route .tl .card,body.ds-route .tl .spot,body.ds-route .tl .oc a,
+  body.ds-tool .ds-area,body.ds-tool .ds-sit{background:#221c18;border-color:#3c2f27}
+  body.ds-route .ride{background:#1d1915;border-color:#3c2f27}
+  body.ds-route .tl .note{background:#2a2216;border-color:#4a3a1f;color:#e5c99a}
+  body.ds-tool .ds-area-name,body.ds-tool .ds-sit b{color:#f6ece5}
+  body.ds-cards .card{background:#141110}
+  body.ds-cards .line .ko{color:#fbf6f2}
+  body.ds-cards .line .tr{color:#bda79c}
+  body.ds-tool .ds-allergy{background:#2a1c16;border-color:#5a3524}
+  body.ds-tool .ds-allergy small{color:#d8ac95}
+  body.ds-tool .ds-spotnote{background:#1d1915;border-color:#3c2f27;color:#bda79c}
+}
+
+/* the buttons are the first screen, so the strip no longer pins itself to the top */
+body.ds-cards .tabwrap{position:static;background:none;border:0;box-shadow:none;padding:0;margin:0 0 12px}
+body.ds-cards .ds-sits{max-width:none;padding:0 var(--ds-pad)}
+/* the show-it card follows the thumb: on a phone it stays at the top of the screen
+   while the pickers scroll under it, so a line picked three sections down is read
+   without scrolling back */
+@media (max-width:619px){
+  body.ds-cards main > .card{position:sticky;top:0;z-index:20}
+}
+body.ds-cards .ds-quick{margin-top:12px}
+body.ds-cards .ds-allergy{margin-top:14px}

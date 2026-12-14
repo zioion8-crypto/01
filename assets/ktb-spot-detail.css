@@ -119,3 +119,163 @@ body.ktb-sd-open{overflow:hidden}
   .ktb-sd-acts a,.ktb-sd-acts button{font-size:12px;padding:9px 6px;min-width:84px}
   .ktb-sd-facts{grid-template-columns:1fr}
 }
+
+/* ==========================================================================
+   Stage 2 (#112016 · 3_design_system.md §1.5⑥ · §2.4) — the place detail sheet
+   reads in the same pitch-coral system as the cards that opened it:
+
+     4:5 photo → the name and where → today in one line → the checked date and
+     the page it came from → solo · minimum order · reservation · price → the
+     affiliate card in context → the checked pack → the report button → the same
+     neighbourhood feed, with the four actions pinned under the sheet.
+
+   Coral is an action (the bar's buttons, the price, the report link). Green is
+   "open now". Amber is "opens later / shut". Grey is "not confirmed". The sheet
+   already had a hub palette of its own; every rule below repaints one of its
+   pieces, so the stage-1 markup that is still there keeps working.
+   ========================================================================== */
+
+.ktb-sd-sheet{background:var(--ds-peach,#fff7f2)}
+.ktb-sd-bar{background:linear-gradient(180deg,rgba(255,247,242,.98) 62%,rgba(255,247,242,.88));
+  border-bottom:1px solid var(--ds-line,#f3e2d9)}
+.ktb-sd-grip{background:#ecd9cd}
+.ktb-sd-x{border-color:var(--ds-line,#f3e2d9);color:var(--ds-ink-2,#7a6e68)}
+.ktb-sd-scroll{padding:0 14px 22px}
+
+/* ---- 1 · the 4:5 photo ---- */
+.ds-sd-hero{position:relative;margin:0 -14px 0;aspect-ratio:4/5;overflow:hidden;
+  background:linear-gradient(150deg,#ffe3d3,#ffc9ae)}
+.ds-sd-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.ds-sd-face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:22px 18px;
+  text-align:center;font-size:17px;font-weight:800;line-height:1.3;color:#8a4a2c}
+.ds-sd-photonote{position:absolute;left:12px;right:12px;bottom:12px;margin:0;z-index:2;
+  font-size:10.5px;font-weight:700;line-height:1.3;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+
+/* ---- 2 · the name, and where ---- */
+.ktb-sd-head{padding:12px 2px 0}
+.ktb-sd-cat{background:var(--ds-ink,#2b2320)}
+.ktb-sd-check{color:var(--ds-green-ink,#166b45);background:#e9f6ef;border-color:#cfe8da}
+.ktb-sd-head h2{font-size:var(--ds-h1-size,24px);font-weight:800;letter-spacing:-.028em;color:var(--ds-ink,#2b2320)}
+.ktb-sd-kr{color:var(--ds-ink-2,#7a6e68)}
+.ktb-sd-where{color:var(--ds-ink-2,#7a6e68);font-weight:700}
+
+/* ---- 3 · today, in one line ---- */
+.ds-sd-state{display:flex;align-items:center;gap:7px;margin:9px 0 0;padding:8px 12px;
+  border-radius:12px;background:#fff;border:1px solid var(--ds-line,#f3e2d9);
+  font-size:13.5px;font-weight:800;line-height:1.35;color:var(--ds-ink,#2b2320)}
+.ds-sd-dot{width:8px;height:8px;border-radius:50%;flex:0 0 auto;background:var(--ds-gray,#8a817c)}
+.ds-sd-state.is-open .ds-sd-dot{background:var(--ds-green,#1e9e6a);box-shadow:0 0 0 3px rgba(30,158,106,.16)}
+.ds-sd-state.is-open{color:var(--ds-green-ink,#166b45)}
+.ds-sd-state.is-opens .ds-sd-dot{background:var(--ds-amber,#e8930c)}
+.ds-sd-state.is-opens{color:var(--ds-amber-ink,#b8551f)}
+.ds-sd-state.is-closed .ds-sd-dot{background:#b9aca4}
+.ds-sd-state.is-closed{color:#6b5d56}
+.ds-sd-state.is-unk{color:var(--ds-ink-2,#7a6e68)}
+
+/* ---- 4 · the checked date, and its source ---- */
+.ds-sd-ck{margin:6px 0 0;font-size:11.5px;font-weight:700;line-height:1.4;color:var(--ds-ink-2,#7a6e68)}
+
+/* ---- 5 · solo · minimum order · reservation · price ---- */
+.ds-sd-facts{display:grid;gap:0;margin:10px 0 0;padding:0;background:#fff;
+  border:1px solid var(--ds-line,#f3e2d9);border-radius:16px;overflow:hidden}
+.ds-sd-fact{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;
+  padding:9px 12px;border-bottom:1px solid #f8ece5}
+.ds-sd-fact:last-child{border-bottom:0}
+.ds-sd-fact dt{margin:0;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--ds-ink-2,#7a6e68);padding-top:2px;white-space:nowrap}
+.ds-sd-fact dd{margin:0;font-size:13.4px;font-weight:600;line-height:1.45;color:var(--ds-ink,#2b2320);
+  word-break:keep-all;overflow-wrap:anywhere}
+.ds-sd-fact.is-ok dd{color:var(--ds-green-ink,#166b45);font-weight:800}
+.ds-sd-fact.is-warn dd{color:var(--ds-amber-ink,#b8551f);font-weight:800}
+/* the price is the number a reader looks for: coral, like the card's price line */
+.ds-sd-fact.is-price dd{font-size:14.5px;font-weight:800;color:var(--ds-coral-deep,#d93b28);
+  letter-spacing:-.01em}
+
+/* ---- the affiliate card, in context ---- */
+.ds-sd-aff{margin:10px 0 0;padding:10px 12px;border:1px solid #ffd9c9;border-radius:16px;
+  background:#fff8f4}
+.ds-sd-aff .k{margin:0 0 4px;font-size:10px;font-weight:800;letter-spacing:.1em;
+  text-transform:uppercase;color:#b8664a}
+.ds-sd-aff a{display:block;text-decoration:none;color:inherit}
+.ds-sd-aff b{display:block;font-size:13.8px;font-weight:800;line-height:1.3;color:var(--ds-ink,#2b2320)}
+.ds-sd-aff span{display:block;margin-top:2px;font-size:11.8px;font-weight:600;line-height:1.4;
+  color:var(--ds-ink-2,#7a6e68)}
+.ds-sd-aff .r{margin:5px 0 0;font-size:10.5px;line-height:1.4;color:#9a8b80}
+
+/* ---- the pack's own cards keep the system's surface ---- */
+.ktb-sd-oneline{background:#fff6f2;border-color:#f6d5c7}
+.ktb-sd-oneline b{color:var(--ds-coral-deep,#d93b28)}
+.ktb-sd-fact,.ktb-sd-sec{background:#fff;border-color:var(--ds-line,#f3e2d9)}
+.ktb-sd-sec > h3{color:var(--ds-ink,#2b2320)}
+.ktb-sd-fact .v,.ktb-sd-sec p,.ktb-sd-row .rv{color:#473a30}
+.ktb-sd-paychip{background:#e9f6ef;border-color:#cfe8da;color:var(--ds-green-ink,#166b45)}
+.ktb-sd-tag{background:#e9f6ef;border-color:#cfe8da;color:var(--ds-green-ink,#166b45)}
+.ktb-sd-tag.warn{background:#fdeccd;border-color:#f3d9a4;color:var(--ds-amber-ink,#b8551f)}
+.ktb-sd-near button{background:#fff;border-color:var(--ds-line,#f3e2d9);color:#6b4d43}
+.ktb-sd-src a{color:var(--ds-ink-2,#7a6e68)}
+
+/* ---- the report button (a trust device, one line) ---- */
+.ds-sd-report{margin:14px 0 0;padding:11px 12px;border:1px solid var(--ds-line,#f3e2d9);
+  border-radius:14px;background:#fffdfc}
+.ds-sd-report p{margin:0 0 6px;font-size:12.3px;line-height:1.5;color:var(--ds-ink-2,#7a6e68)}
+.ds-sd-report b{display:block;font-size:13px;font-weight:800;color:var(--ds-ink,#2b2320);margin-bottom:1px}
+.ds-sd-report a{display:inline-flex;align-items:center;gap:5px;min-height:40px;padding:0 12px;
+  border:1px solid var(--ds-coral);border-radius:var(--ds-radius-pill,999px);background:#fff;
+  font-size:12.5px;font-weight:800;color:var(--ds-coral-deep,#d93b28);text-decoration:none}
+
+/* ---- the same-neighbourhood feed ---- */
+.ds-sd-feedsec{margin:16px 0 0}
+.ds-sd-feedsec h3{margin:0 0 7px;font-size:15px;font-weight:800;letter-spacing:-.02em;color:var(--ds-ink,#2b2320)}
+.ds-sd-feed{display:flex;gap:9px;overflow-x:auto;overflow-y:hidden;padding:0 0 4px;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none}
+.ds-sd-feed::-webkit-scrollbar{display:none}
+.ds-sd-feed .fc{flex:0 0 116px;display:block;padding:0;border:0;background:none;text-align:left;
+  font-family:inherit;cursor:pointer;position:relative}
+.ds-sd-feed .fc-media{position:relative;display:block;aspect-ratio:4/5;border-radius:12px;overflow:hidden;
+  background:linear-gradient(150deg,#ffe3d3,#ffc9ae);box-shadow:0 2px 10px rgba(43,35,32,.08)}
+.ds-sd-feed .fc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.ds-sd-feed .fc-face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  padding:8px;text-align:center;font-size:11px;font-weight:800;line-height:1.25;color:#8a4a2c}
+.ds-sd-feed .fc-nm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  margin-top:5px;font-size:12px;font-weight:700;line-height:1.28;color:var(--ds-ink,#2b2320)}
+.ds-sd-feed .fc-heart{position:absolute;top:5px;right:5px;display:flex;align-items:center;justify-content:center;
+  width:22px;height:22px;border-radius:50%;background:var(--ds-coral,#f0643c);color:#fff;font-size:11px}
+.ds-sd-feedall{display:inline-block;margin:8px 0 0;font-size:12.5px;font-weight:800;
+  color:var(--ds-coral-deep,#d93b28);text-decoration:none}
+
+/* ---- the four fixed actions under the sheet ---- */
+.ds-sd-barwrap{flex:0 0 auto;border-top:1px solid var(--ds-line,#f3e2d9);
+  background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  padding:7px 10px calc(7px + env(safe-area-inset-bottom,0px))}
+.ds-sd-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.ds-sd-act{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  min-height:50px;padding:4px 2px;border:1px solid var(--ds-line,#f3e2d9);border-radius:12px;
+  background:#fff;font-family:inherit;font-size:10.8px;font-weight:800;line-height:1.15;letter-spacing:-.01em;
+  color:#6b4d43;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  text-align:center}
+.ds-sd-act span{font-size:16px;line-height:1}
+.ds-sd-act b{font-weight:800}
+.ds-sd-act:active{background:#fff1e9}
+.ds-sd-act[aria-pressed="true"]{border-color:var(--ds-coral,#f0643c);background:var(--ds-coral-soft,#ffe9e1);
+  color:var(--ds-coral-deep,#d93b28)}
+.ds-sd-act.is-off{opacity:.45}
+.ds-sd-bartip{display:flex;align-items:center;gap:8px;margin:0;padding:7px 12px 0;font-size:11.5px;
+  font-weight:700;line-height:1.35;color:var(--ds-green-ink,#166b45)}
+.ds-sd-bartip a{margin-left:auto;color:var(--ds-coral-deep,#d93b28);text-decoration:none;font-weight:800}
+
+@media (max-width:619px){
+  /* a detail view on a phone is the whole screen, so the 4:5 photo and the state
+     line under it both land on the first screen instead of the photo alone */
+  .ktb-sd-sheet{max-height:100dvh;border-radius:0}
+}
+
+@media (prefers-color-scheme:dark){
+  .ktb-sd-sheet{background:#171310}
+  .ds-sd-state,.ds-sd-facts,.ds-sd-fact,.ktb-sd-sec,.ktb-sd-fact,.ds-sd-report,
+  .ds-sd-barwrap,.ds-sd-act{background:#221c18;border-color:#3c2f27;color:#f1e6de}
+  .ds-sd-state{color:#f1e6de}
+  .ds-sd-fact dd,.ktb-sd-sec p,.ktb-sd-row .rv,.ktb-sd-fact .v{color:#e3d7cd}
+  .ds-sd-aff{background:#241a15;border-color:#4a3527}
+  .ds-sd-aff b,.ktb-sd-head h2,.ktb-sd-sec > h3,.ds-sd-feedsec h3,.ds-sd-feed .fc-nm{color:#f6ece5}
+  .ktb-sd-src a,.ktb-sd-near button{color:#cfc0b5;border-color:#3c2f27;background:#221c18}
+}
