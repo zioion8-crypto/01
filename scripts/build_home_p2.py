@@ -27,7 +27,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VER = '20261215a'
+VER = '20261215b'
 
 START = '<!-- KTB-P2:HOME-START · 시안 B · 지금 문 연 곳 + 혼밥 OK + 3대 작업 -->'
 END = '<!-- KTB-P2:HOME-END -->'
