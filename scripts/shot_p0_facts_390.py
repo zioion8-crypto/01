@@ -81,18 +81,18 @@ def main():
             ("es", "https://koreatravelbible.com/es/"),
         ]
         for code, url in homes:
-            pg.goto(url + "?qa=1", wait_until="domcontentloaded", timeout=60000)
+            pg.goto(url + "?qa=" + code, wait_until="domcontentloaded", timeout=60000)
             pg.wait_for_timeout(2500)
             li = pg.evaluate("""() => {
               const l=[...document.querySelectorAll('li')].find(
-                e=>/1,3,7|1／3／7|1・3・7|1\/3\/7/.test(e.textContent) && /KTX/.test(e.textContent));
+                e=>/1, ?3, ?7|1, 3 o 7|1／3／7|1・3・7/.test(e.textContent) && /KTX/.test(e.textContent));
               return l ? l.textContent.trim() : null;
             }""")
             print(f"[{code}] {li}")
             if code in ("es", "ja"):
                 pg.evaluate("""() => {
                   const l=[...document.querySelectorAll('li')].find(
-                    e=>/1,3,7|1／3／7|1・3・7/.test(e.textContent) && /KTX/.test(e.textContent));
+                    e=>/1, ?3, ?7|1, 3 o 7|1／3／7|1・3・7/.test(e.textContent) && /KTX/.test(e.textContent));
                   if(l) l.scrollIntoView({block:'center'});
                 }""")
                 pg.wait_for_timeout(300)
