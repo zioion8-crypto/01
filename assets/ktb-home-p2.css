@@ -165,6 +165,15 @@ body.p2-home .ktb-feed-toggle button[aria-pressed="true"]{background:var(--p2-in
   body.p2-home .ktb-feed-head .ktb-feed-acts a.kh-viewall{display:inline-flex}
 }
 
+/* 2026-12-15 — the floating Q&A button owns the bottom-right corner column
+   (8px inset + a 48px button), and on the first screen this row's "See all 109 ›"
+   and the ▦/☰ toggle sat exactly under it: the button took the tap. While the
+   button is on the page (body.kc-fab-on, set by ktb-chat.js) the row stops 56px
+   short of that column instead. */
+@media(max-width:768px){
+  body.p2-home.kc-fab-on .ktb-feed-head{padding-right:56px}
+}
+
 /* ---------- 7 · the cards: 4:5 photo boards ------------------------------
    2026-12-12: the shield
    The card is a link overlay (.ktb-fcard-link) under the heart, so the whole

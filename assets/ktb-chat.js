@@ -1288,6 +1288,9 @@
     var fn = make('span', 'kc-fab-n'); fn.hidden = true; fab.appendChild(fn);
     fab.addEventListener('click', open);
     document.body.appendChild(fab);
+    /* 2026-12-15 — a row whose right-hand link can scroll under the button keeps
+       clear of that corner column: the pages' own CSS reads this class. */
+    document.body.classList.add('kc-fab-on');
 
     var p = make('div', 'kc-p');
     p.id = 'kc-p';

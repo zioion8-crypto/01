@@ -50,12 +50,18 @@
         month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', year: 'numeric'
       }).formatToParts(d).reduce(function (o, x) { o[x.type] = x.value; return o; }, {});
       var wd = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday];
+      /* 2026-12-15 (home 52 vs nearby 51) — the year belongs in here: noticeToday()
+         reads now.year, and without it the date string it builds never compared true,
+         so a place inside its operator's dated closure counted as open on the home
+         while /hub/nearby/ (which asks seoulYmd()) had it shut. Darangswi Oreum on
+         15 December was that one place: 52 here, 51 there. */
       return {
+        year: parseInt(p.year, 10),
         month: parseInt(p.month, 10), day: parseInt(p.day, 10), wd: wd,
         mins: (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10), date: d
       };
     } catch (e) {
-      return { month: d.getMonth() + 1, day: d.getDate(), wd: d.getDay(), mins: d.getHours() * 60 + d.getMinutes(), date: d };
+      return { year: d.getFullYear(), month: d.getMonth() + 1, day: d.getDate(), wd: d.getDay(), mins: d.getHours() * 60 + d.getMinutes(), date: d };
     }
   }
 
@@ -67,7 +73,7 @@
      Oreum read OPEN on a day its own card said entry was banned. */
   function noticeToday(s, now) {
     if (!s || !s.nf) return false;
-    var ds = now.year + '-' + (now.month < 10 ? '0' : '') + now.month + '-' + (now.day < 10 ? '0' : '') + now.day;
+    var ds = now.year + '-' + ('0' + now.month).slice(-2) + '-' + ('0' + now.day).slice(-2);
     return ds >= s.nf && ds <= (s.nt || s.nf);
   }
 

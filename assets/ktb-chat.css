@@ -7,12 +7,20 @@
    Geometry that matters on a 390px phone: the bottom tab bar
    (assets/ktb-tabbar.css) is fixed at bottom:0 with a 66px body and z-index 40
    and the body carries an 82px pad to clear it. The button therefore sits at
-   bottom:84px / right:14px — above the bar, never on it — and the panel keeps
-   the same 84px floor so a tab is never covered. Everything inside the panel
-   wraps: no child may make the panel wider than 390 - 20. */
+   bottom:74px / right:8px (both plus the safe-area inset) — above the bar, never
+   on it — and the panel keeps the same floor so a tab is never covered.
+   Everything inside the panel wraps: no child may make the panel wider than
+   390 - 20.
+
+   2026-12-15 — the floor now carries the phone's safe-area inset (a fixed 80px
+   sat on the bar itself on a phone with a home indicator), and the button's
+   corner column is no longer borrowed from the page: a row whose right-hand link
+   scrolled under it kept the tap ("See all 109 ›" on a home and "Guide route
+   first" above the nearby list on the first screen). Pages that show the button
+   get body.kc-fab-on (set in ktb-chat.js) and their rows keep that column clear. */
 
 /* ---------- the button ---------- */
-.kc-fab{position:fixed;right:8px;bottom:80px;z-index:60;
+.kc-fab{position:fixed;right:8px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:60;
   display:flex;align-items:center;justify-content:center;
   width:48px;height:48px;padding:0;border:0;border-radius:50%;
   /* 2026-12-12 (2097 · #100206 ⑤): one action colour — the green gradient was the
@@ -32,7 +40,7 @@
 body.kc-open .kc-fab{visibility:hidden;opacity:0;pointer-events:none}
 
 /* ---------- the panel ---------- */
-.kc-p{position:fixed;left:10px;right:10px;bottom:84px;z-index:61;
+.kc-p{position:fixed;left:10px;right:10px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:61;
   display:flex;flex-direction:column;overflow:hidden;
   max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px);
   background:#fcfaf7;border:1px solid #e6d8c6;border-radius:20px;
@@ -47,6 +55,12 @@ body.kc-open .kc-fab{visibility:hidden;opacity:0;pointer-events:none}
 @media(max-width:360px){
   .kc-p{left:8px;right:8px}
   .kc-fab{right:10px}
+}
+@media(max-width:768px){
+  /* the corner column the button owns: an 8px inset and the 48px button. A row
+     that carries a link on its right edge stops 56px short of it, so the button
+     never covers the text or the tap, whatever the scroll position. */
+  body.kc-fab-on .status{padding-right:56px}
 }
 
 /* header: the mark, the name, and the daily-verified badge */
