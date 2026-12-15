@@ -70,6 +70,9 @@ p.lead{color:var(--ink2);font-size:15.5px}
 .cta .main{background:var(--jp);color:#fff}
 .cta .free{background:#fff;color:var(--jp);border:1px solid var(--jp)}
 .cta .es{background:var(--kr);color:#fff}
+/* the two free buttons stack on a phone: the separator would sit alone on its own line */
+.cta-dot{padding:0 2px;color:var(--ink2)}
+@media (max-width:560px){.cta-dot{display:none}}
 table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 6px;background:#fff}
 th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
 thead th{background:var(--jp2);color:#fff;font-weight:600;font-size:12.5px}
@@ -142,7 +145,7 @@ a{color:var(--jp)}
 <!-- ============================ ENGLISH ============================ -->
 <section data-lang="en">
   <div class="cta">
-<a class="free" href="/hub/nearby/">Free: all 109 places, hours and prices included</a> · <a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">the 109-pin map file (.kml)</a>
+<a class="free" href="/hub/nearby/">Free: all 109 places, hours and prices included</a><span class="cta-dot" aria-hidden="true">·</span><a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">the 109-pin map file (.kml)</a>
   </div>
   <p class="kj-free"><b>Both countries, all free.</b> The five routes, the stop-by-stop ferry, both transit cards and both tax-refund systems are free to read on this page — no pass, no account, no payment. The site runs on the partner links marked “sponsored”.</p>
 <p class="small">The Korea side is free: all 109 places open in the browser with hours, prices and both map links, and the 109-pin map file (.kml) downloads in one tap.</p>
@@ -214,7 +217,7 @@ a{color:var(--jp)}
 <!-- ============================ ESPAÑOL ============================ -->
 <section data-lang="es" hidden>
   <div class="cta">
-<a class="free" href="/hub/nearby/">Gratis: los 109 lugares, con horarios y precios</a> · <a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">el archivo de mapa (.kml)</a>
+<a class="free" href="/hub/nearby/">Gratis: los 109 lugares, con horarios y precios</a><span class="cta-dot" aria-hidden="true">·</span><a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">el archivo de mapa (.kml)</a>
   </div>
   <p class="kj-free"><b>Los dos países, todo gratis.</b> Las cinco rutas, el ferry paso a paso, las dos tarjetas de transporte y los dos sistemas de devolución de tasas se leen gratis en esta página: sin pase, sin cuenta y sin pago. El sitio funciona con los enlaces de socio marcados como «patrocinado».</p>
 <p class="small">El lado coreano es gratis: los 109 lugares se abren en el navegador con horario, precios y los dos enlaces de mapa, y el archivo de mapa (.kml) se descarga con un toque.</p>
@@ -286,7 +289,7 @@ a{color:var(--jp)}
 <!-- ============================ 繁體中文 ============================ -->
 <section data-lang="tw" hidden>
   <div class="cta">
-<a class="free" href="/hub/nearby/">免費：全部 109 處，含營業時間與價格</a> · <a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">109 釘點地圖檔（.kml）</a>
+<a class="free" href="/hub/nearby/">免費：全部 109 處，含營業時間與價格</a><span class="cta-dot" aria-hidden="true">·</span><a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">109 釘點地圖檔（.kml）</a>
   </div>
   <p class="kj-free"><b>兩國都免費。</b>五條路線、渡輪步驟、兩張交通卡、兩套退稅制度，都在這一頁免費閱讀：免通行證、免帳號、免付款。本站靠標示為「贊助」的合作連結維持運作。</p>
 <p class="small">韓國這一邊全部免費：109 處在瀏覽器打開，含營業時間、價格與兩個地圖連結；109 釘點地圖檔（.kml）一點就下載。</p>
@@ -358,7 +361,7 @@ a{color:var(--jp)}
 <!-- ============================ 日本語 ============================ -->
 <section data-lang="ja" hidden>
   <div class="cta">
-<a class="free" href="/hub/nearby/">無料：全109か所、営業時間・料金つき</a> · <a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">109ピン地図ファイル（.kml）</a>
+<a class="free" href="/hub/nearby/">無料：全109か所、営業時間・料金つき</a><span class="cta-dot" aria-hidden="true">·</span><a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">109ピン地図ファイル（.kml）</a>
   </div>
   <p class="kj-free"><b>2か国とも、すべて無料。</b>5つのルート、フェリーの手順、2枚の交通カード、2つの還付制度は、このページで無料で読めます。パス不要・アカウント不要・支払い不要。運営は「スポンサー」と表示した提携リンクで成り立っています。</p>
 <p class="small">韓国側はすべて無料です：109か所が営業時間・料金・2つの地図リンクつきでブラウザに開き、109ピン地図ファイル（.kml）も1タップで落とせます。</p>
@@ -430,7 +433,7 @@ a{color:var(--jp)}
 <!-- ============================ 简体中文 ============================ -->
 <section data-lang="cn" hidden>
   <div class="cta">
-<a class="free" href="/hub/nearby/">免费：全部 109 处，含营业时间与价格</a> · <a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">109 钉点地图文件（.kml）</a>
+<a class="free" href="/hub/nearby/">免费：全部 109 处，含营业时间与价格</a><span class="cta-dot" aria-hidden="true">·</span><a class="free" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml">109 钉点地图文件（.kml）</a>
   </div>
   <p class="kj-free"><b>两国都免费。</b>五条路线、渡轮步骤、两张交通卡、两套退税制度，都在这一页免费阅读：免通行证、免账号、免付款。本站依靠标注为“赞助”的合作链接维持运营。</p>
 <p class="small">韩国这一边全部免费：109 处在浏览器打开，含营业时间、价格和两个地图链接；109 钉点地图文件（.kml）一点就下载。</p>
