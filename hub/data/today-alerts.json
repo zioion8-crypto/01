@@ -2,11 +2,11 @@
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
     "updated": "2026-12-15",
-    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · 15 Dec 05:39 pass: the issue moved from the 14 Dec line 1 reopening to today's two dated place notices — Jagalchi market in Busan closed on its 1st/3rd/5th-Tuesday day off (reopens 16 Dec 05:00, next closure 29 Dec) and Darangswi Oreum on Jeju on the last day of the autumn fire-watch entry ban (1 Nov - 15 Dec, open again 16 Dec) — both from the 04:10 place pass (#22, #108, asOf 2026-12-15) and the operators' own pages; Seoul's grey 8/3 °C day and Wednesday's rain come from the 06:32 weather pass. · 14 Dec: the Seoul Plaza ice rink (18 Dec) and the airport app-taxi discount (to 31 Dec) joined from the /alerts/ issue rebuilt at 07:57 KST · Seoul Winter Festival venue list added 12 Dec from winterfestival.co.kr (the festival opened 11 Dec; Seoul Light Gwanghwamun and the year-end late-night plan were added 11 Dec from Seoul City releases 2020319 and 2020321)",
+    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · 15 Dec 05:39 pass: the issue moved from the 14 Dec line 1 reopening to today's two dated place notices — Jagalchi market in Busan closed on its 1st/3rd/5th-Tuesday day off (reopens 16 Dec 05:00, next closure 29 Dec) and Darangswi Oreum on Jeju on the last day of the autumn fire-watch entry ban (1 Nov - 15 Dec, open again 16 Dec) — both from the 04:10 place pass (#22, #108, asOf 2026-12-15) and the operators' own pages; Seoul's grey 8/3 °C day and Wednesday's rain come from the 06:32 weather pass. · 14 Dec: the Seoul Plaza ice rink (18 Dec) and the airport app-taxi discount (to 31 Dec) joined from the /alerts/ issue rebuilt at 07:57 KST · Seoul Winter Festival venue list added 12 Dec from winterfestival.co.kr (the festival opened 11 Dec; Seoul Light Gwanghwamun and the year-end late-night plan were added 11 Dec from Seoul City releases 2020319 and 2020321) · 15 Dec 20:20: the Christmas Day notice joined the same file from the operator-published holiday list (/near/seoul/seoul-open-christmas/, 18 places, checked 2026-12-15) after three outside reviews asked the top line to carry 25 December",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
-      "The summary line joins the briefs of the three most urgent live items (lowest priority number first); the panel lists up to four of them and then the checked line.",
+      "The summary line joins the briefs of the three most urgent live items (lowest priority number first); the panel lists up to five of them and then the checked line (four until 15 Dec 2026, when Christmas Day joined the year-end rows).",
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
@@ -247,6 +247,55 @@
         "tw": "12月16日18:00 家庭里程合併與漏登里程申請截止，當天 23:59 星空聯盟會籍結束。12月17日00:00 至 18日14:00 這 38 小時，酬賓機票、升等、現金加里程與韓亞電子折價券都不能出票（已開票與已購附加服務照常使用）。班號由 OZ 改為 KE；仁川 T2 的真航空（Jin Air）報到櫃檯由 E 排移到 J 排，自助行李託運由 F 移到 L。",
         "cn": "12月16日18:00 家庭里程合并与漏登里程申请截止，当天 23:59 星空联盟会籍结束。12月17日00:00 至 18日14:00 这 38 小时，奖励机票、升舱、现金加里程与韩亚电子优惠券都不能出票（已出票和已购附加服务照常使用）。航班号由 OZ 改为 KE；仁川 T2 的真航空（Jin Air）值机柜台由 E 排移到 J 排，自助行李托运由 F 移到 L。",
         "es": "La acumulación familiar de millas y las millas no acreditadas se cierran el 16 de diciembre a las 18:00, y la membresía de Star Alliance termina a las 23:59 de esa noche. Del 17 a las 00:00 al 18 a las 14:00 (38 horas) no se pueden emitir billetes premio, mejoras de clase, Cash & Miles ni cupones electrónicos de Asiana; los billetes ya emitidos y los extras ya comprados siguen valiendo. El número de vuelo pasa de OZ a KE y, en Incheon T2, el check-in de Jin Air se traslada de la fila E a la J y el autochequeo de equipaje de F a L."
+      }
+    },
+{
+      "id": "christmas-day-seoul-2026-12-25",
+      "priority": 2,
+      "from": "2026-12-15",
+      "to": "2026-12-26",
+      "href": {
+        "en": "/near/seoul/seoul-open-christmas/",
+        "ja": "/ja/near/seoul/seoul-open-christmas/",
+        "tw": "/tw/near/seoul/seoul-open-christmas/",
+        "cn": "/cn/near/seoul/seoul-open-christmas/",
+        "es": "/es/near/seoul/seoul-open-christmas/"
+      },
+      "linkText": {
+        "en": "what is open on 25 Dec",
+        "ja": "12/25に開いている場所",
+        "tw": "12/25 有開的地點",
+        "cn": "12/25 开放的地点",
+        "es": "qué abre el 25 dic"
+      },
+      "source": "hub/data/holiday-open.json — the operator-published holiday status (palace rule from royal.khs.go.kr, checked 2026-12-09; each other place from its own notice) rendered into /near/seoul/seoul-open-christmas/ and its four language twins, all stamped checked 2026-12-15 by the 04:10 KST place pass. The page lists 18 Seoul places that publish 25 Dec 2026 as an opening day, and no place in the checked 109 publishes 25 Dec as a closing day.",
+      "when": {
+        "en": "25 Dec",
+        "ja": "12/25",
+        "tw": "12/25",
+        "cn": "12/25",
+        "es": "25 dic"
+      },
+      "brief": {
+        "en": "Christmas Day in Seoul · 18 places open",
+        "ja": "ソウルのクリスマス・18か所が営業",
+        "tw": "首爾聖誕節・18 處開放",
+        "cn": "首尔圣诞节 · 18 处开放",
+        "es": "Navidad en Seúl · 18 lugares abiertos"
+      },
+      "title": {
+        "en": "Christmas Day in Seoul: 18 places publish 25 December as an open day",
+        "ja": "ソウルのクリスマス：12月25日を営業日と公表している18か所",
+        "tw": "首爾聖誕節：18 處把 12/25 公告為營業日",
+        "cn": "首尔圣诞节：18 处把 12/25 公告为营业日",
+        "es": "Navidad en Seúl: 18 lugares publican el 25 de diciembre como día abierto"
+      },
+      "text": {
+        "en": "The palaces open on the palace rule and the markets and shops on their own notice, and nothing in the checked 109 lists 25 December 2026 as a closing day. Hours, the queue and how to pay are on each card — the Christmas list is free and needs no account.",
+        "ja": "宮殿は宮殿ルール、市場や店は各店の告知どおりに営業し、確認済み109か所のうち12月25日を休業日としている場所はありません。営業時間・待ち時間・支払い方法は各カードにあります。クリスマス一覧は無料で登録も不要です。",
+        "tw": "宮殿依宮殿規則開放，市場與店家依各自公告營業；已核對的 109 處中，沒有任何一處把 2026 年 12 月 25 日列為公休日。營業時間、排隊與付款方式都在各卡片上，聖誕清單免費、不用註冊。",
+        "cn": "宫殿按宫殿规则开放，市场和店家按各自公告营业；已核对的 109 处中，没有任何一处把 2026 年 12 月 25 日列为闭馆日。营业时间、排队和付款方式都在各卡片上，圣诞清单免费、不用注册。",
+        "es": "Los palacios abren por la regla de palacios y los mercados y tiendas por su propio aviso, y ninguno de los 109 lugares comprobados marca el 25 de diciembre de 2026 como día de cierre. El horario, la cola y cómo pagar están en cada tarjeta; la lista de Navidad es gratis y sin cuenta."
       }
     },
     {

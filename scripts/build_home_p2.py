@@ -56,9 +56,9 @@ L = {
         order='/tools/order-card/?lang=en', order_s='Order card',
         date='SEOUL · 14 DEC', h1tpl='{n} places open right now', h1static='Places open right now',
         h1k='Seoul · Busan · Jeju · 109 checked places, all free',
-        basis=('Open now = the hours each place publishes, at <b data-p2-clock '
-               'style="font-weight:700;color:#5a5346">—</b> Seoul time &mdash; re-read every morning for 105 places, '
-               'weekly for the 4 street anchors.'),
+        basis=('Open now = the hours each place publishes &mdash; re-read every morning for 105 places and '
+               'weekly for the 4 street anchors. Times are Seoul time<span data-p2-clockwrap hidden>, read at '
+               '<b data-p2-clock style="font-weight:700;color:#5a5346">—</b></span>.'),
         solo_b='Solo OK · no minimum order', solo_s='Counter seats · one person can order',
         tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
         ph='Where to today?', search='Search',
@@ -71,7 +71,7 @@ L = {
         viewall='See all 109', checked='Checked 14 Dec', save='Save: ',
         open_in='Open {} in the nearby list', credit_rep='Representative photo', credit_ill='Illustration',
         solo_note='Showing the places one person can order at.',
-        openn='{n} of 109',
+        openn='{n} of 109', openn_static='109 checked',
         route_saved='{n} saved', route_sub='Free · no sign-up', route_btn="Make tonight's route",
         sheet_h="Tonight's route", sheet_copy='Copy share link', sheet_nearby='Open in the map list',
         nav_note=('Opens a Naver Map search result — start walking directions with the Directions '
@@ -97,7 +97,7 @@ L = {
         viewall='109か所すべて', checked='12月14日 確認', save='保存: ',
         open_in='「{}」を近くの場所リストで開く', credit_rep='代表写真', credit_ill='イラスト',
         solo_note='1人でも注文できる場所だけを表示しています。',
-        openn='109か所中 {n}か所',
+        openn='109か所中 {n}か所', openn_static='109か所 確認済み',
         route_saved='{n}件保存', route_sub='無料・登録なし', route_btn='今夜のルートを作る',
         sheet_h='今夜のルート', sheet_copy='共有リンクをコピー', sheet_nearby='地図リストで開く',
         nav_note=('Naverマップの検索結果が開きます。実際の経路案内はNaverマップアプリの'
@@ -123,7 +123,7 @@ L = {
         viewall='109 處全部', checked='12月14日 已確認', save='儲存: ',
         open_in='在地點列表中開啟 {}', credit_rep='示意照片', credit_ill='插畫',
         solo_note='只顯示一個人也能點的地方。',
-        openn='109 處中 {n} 處',
+        openn='109 處中 {n} 處', openn_static='109 處已核對',
         route_saved='已存 {n} 處', route_sub='免費・不用註冊', route_btn='排今晚的路線',
         sheet_h='今晚路線', sheet_copy='複製分享連結', sheet_nearby='在地點列表開啟',
         nav_note='開啟 Naver 地圖的搜尋結果；實際導航請在 Naver 地圖 App 按「路線」開始。',
@@ -148,7 +148,7 @@ L = {
         viewall='109 处全部', checked='12月14日 已确认', save='收藏: ',
         open_in='在地点列表中打开 {}', credit_rep='示意照片', credit_ill='插画',
         solo_note='只显示一个人也能点的地方。',
-        openn='免费 · 免注册',
+        openn='免费 · 免注册', openn_static='免费 · 免注册',
         route_saved='已存 {n} 处', route_sub='免费・不用注册', route_btn='排今晚的路线',
         sheet_h='今晚路线', sheet_copy='复制分享链接', sheet_nearby='在地点列表打开',
         nav_note='打开 Naver 地图的搜索结果；实际导航请在 Naver 地图 App 点「路线」开始。',
@@ -173,7 +173,7 @@ L = {
         viewall='Ver los 109', checked='Revisado el 14 dic', save='Guardar: ',
         open_in='Abrir {} en la lista de lugares cercanos', credit_rep='Foto representativa', credit_ill='Ilustración',
         solo_note='Solo los lugares donde una persona puede pedir.',
-        openn='{n} de 109',
+        openn='{n} de 109', openn_static='109 comprobados',
         route_saved='{n} guardados', route_sub='Gratis · sin registro', route_btn='Armar la ruta de esta noche',
         sheet_h='Ruta de esta noche', sheet_copy='Copiar enlace', sheet_nearby='Abrir en la lista del mapa',
         nav_note=('Abre un resultado de búsqueda de Naver Map; para caminar, inicia la ruta con el botón '
@@ -226,7 +226,7 @@ def build_header(d: dict, spots: dict, rich: dict) -> str:
         rail.append(f'<a href="{href}">{label}</a>')
     tiles = (
         f'<a href="#ktb-feed" data-p2-open-tile><span class="p2-ti" aria-hidden="true">🕒</span>'
-        f'<b>{d["tile1"]}</b><span data-p2-opentile>{d["openn"].replace("{n}", "–")}</span></a>'
+        f'<b>{d["tile1"]}</b><span data-p2-opentile>{d.get("openn_static") or d["openn"].replace("{n}", "–")}</span></a>'
         f'<a href="{d["transit"]}"><span class="p2-ti" aria-hidden="true">🚇</span>'
         f'<b>{d["tile2"]}</b><span>{d["tile2s"]}</span></a>'
         f'<a href="{d["speak"]}"><span class="p2-ti" aria-hidden="true">💬</span>'
@@ -360,9 +360,9 @@ L_EN_EDITION = dict(
     order='/tools/order-card/?lang=en', order_s='Order card',
     date='SEOUL · 14 DEC', h1tpl='{n} places open right now', h1static='Places open right now',
     h1k='Seoul, without the guesswork — 109 checked places, all free',
-    basis=('Open now = the hours each place publishes, at <b data-p2-clock '
-           'style="font-weight:700;color:#5a5346">—</b> Seoul time &mdash; re-read every morning for 105 places, '
-           'weekly for the 4 street anchors.'),
+    basis=('Open now = the hours each place publishes &mdash; re-read every morning for 105 places and '
+           'weekly for the 4 street anchors. Times are Seoul time<span data-p2-clockwrap hidden>, read at '
+           '<b data-p2-clock style="font-weight:700;color:#5a5346">—</b></span>.'),
     solo_b='Solo OK · no minimum order', solo_s='Counter seats · one person can order',
     tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
     ph='Where to today?', search='Search',
@@ -376,7 +376,7 @@ L_EN_EDITION = dict(
     viewall='See all 109', checked='Checked 14 Dec', save='Save: ',
     open_in='Open {} in the nearby list', credit_rep='Representative photo', credit_ill='Illustration',
     solo_note='Showing the places one person can order at.',
-    openn='{n} of 109',
+    openn='{n} of 109', openn_static='109 checked',
     route_saved='{n} saved', route_sub='Free · no sign-up', route_btn="Make tonight's route",
     sheet_h="Tonight's route", sheet_copy='Copy share link', sheet_nearby='Open in the map list',
     nav_note=('Opens a Naver Map search result — start walking directions with the Directions '

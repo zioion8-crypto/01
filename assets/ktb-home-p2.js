@@ -206,6 +206,11 @@
        Without the time the badge reads as a shop's own sign, not our arithmetic. */
     var ck = document.querySelector('[data-p2-clock]');
     if (ck) ck.textContent = ('0' + Math.floor(now.mins / 60)).slice(-2) + ':' + ('0' + (now.mins % 60)).slice(-2);
+    /* 2026-12-15 — the sentence is whole without JS ("Times are Seoul time.") and the
+       read-at clock is hidden until there is a real time to put in it; the static page
+       used to show "at — Seoul time" beside its own open-now count. */
+    var ckw = document.querySelector('[data-p2-clockwrap]');
+    if (ckw) ckw.hidden = false;
     var dt = document.querySelector('[data-p2-date]');
     if (dt) {
       try {
