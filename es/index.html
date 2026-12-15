@@ -394,6 +394,58 @@ footer a{color:var(--brand);font-weight:600}
   <nav class="p2-rail" aria-label="Guardados · Primera vez · Solo · Ya estuve"><button type="button" class="p2-chip-save" id="ktbSavedChip" aria-pressed="false" data-empty="Tap the heart on a place you like — it lands here." data-none="None of your saved places are in today's free row — they are all on the map.">❤ <span class="kb-n" data-p2-savedn>0</span> Guardados</button><a href="#p-first">Primera vez</a><a href="#p-solo">Solo</a><a href="#p-return">Ya estuve</a><a href="/hub/nearby/es/?flag=rain">Lluvia</a><a href="/hub/nearby/es/?flag=night">Hasta tarde</a><a href="/hub/nearby/es/?cat=food">Comer</a><a href="/hub/nearby/es/?cat=cafe">Cafés</a><a href="/hub/nearby/es/?cat=market">Mercados</a><a href="/hub/nearby/es/?cat=kpop">K-Pop</a><a href="/es/arrival/">Llegada</a><a href="/es/checklist/">Lista</a><a href="/es/alerts/">Cambios de hoy</a></nav>
 </header>
 <!-- KTB-P2:HOME-END -->
+<!-- KTB-SHARE:START -->
+<style id="ktbShareCss">
+/* KTB-SHARE (2026-12-15) — one row, no heading: the native share sheet first, then
+   the buttons that region actually uses. Inline only: no SDK, no external script,
+   so the /cn/ page and the cn. mirror keep their zero-external-request promise. */
+.kts{margin:12px 14px 14px;padding:7px 8px;border:1px solid #d7e0ea;border-radius:12px;background:#eef2f7}
+.kts-row{display:flex;gap:6px}
+.kts-b{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:3px;
+  font-family:inherit;font-size:12px;font-weight:800;line-height:1.15;padding:9px 4px;border-radius:9px;
+  border:1px solid #cfdae5;background:#fff;color:#33475b;text-decoration:none;cursor:pointer;
+  white-space:nowrap;overflow:hidden}
+.kts-b:active{transform:scale(.98)}
+.kts-b.pm{background:#3f6b55;border-color:#3f6b55;color:#fff}
+.kts-b.cp{background:#33475b;border-color:#33475b;color:#fff}
+.kts-b.wa{background:#e8f8ee;border-color:#a8e0bd;color:#14663a}
+.kts-b.li{background:#e9f9ee;border-color:#a9e6bf;color:#0f6b3d}
+.kts-b.x{background:#eef0f3;border-color:#cdd3da;color:#1c2430}
+.kts-b.dc{background:#eef4ff;border-color:#b9cdf5;color:#1f4f9c}
+.kts-b.xhs{background:#ffeef1;border-color:#f6c2cb;color:#a3122f}
+.kts-b.wx{background:#e6f8ef;border-color:#a5e3c4;color:#0b6b3a}
+.kts-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,10px);background:#2b2620;color:#fff;
+  font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:100px;opacity:0;pointer-events:none;
+  transition:opacity .18s ease,transform .18s ease;z-index:999;max-width:88vw;text-align:center}
+.kts-toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:430px){.kts-b{font-size:11.6px;padding:9px 3px;gap:2px}}
+@media (prefers-color-scheme:dark){.kts{background:#1b2027;border-color:#39424d}}
+</style>
+<div class="kts" id="ktbShare" role="group" aria-label="Share this page">
+  <div class="kts-row" data-kts-msg="Web app gratis de Corea de Korea Travel Bible: 109 lugares verificados, transporte, mapas y las 39 frases en coreano: https://koreatravelbible.com/es/">
+    <button class="kts-b pm" type="button" data-ok="Enlace copiado" onclick="ktsShare(this)">📤 Compartir</button>
+    <a class="kts-b wa" href="https://wa.me/?text=Web%20app%20gratis%20de%20Corea%20de%20Korea%20Travel%20Bible%3A%20109%20lugares%20verificados%2C%20transporte%2C%20mapas%20y%20las%2039%20frases%20en%20coreano%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fes%2F" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="kts-b cp" type="button" data-ok="Enlace copiado" onclick="ktsCopy(this)">🔗 Copiar enlace</button>
+  </div>
+  <span class="kts-toast" id="ktsToast" role="status" aria-live="polite">Enlace copiado</span>
+</div>
+<script>/*KTB-SHARE*/(function(){
+function toast(t){var el=document.getElementById('ktsToast');if(!el)return;if(t)el.textContent=t;
+  el.classList.add('on');clearTimeout(el.__h);el.__h=setTimeout(function(){el.classList.remove('on');},2400);}
+function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
+  ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
+function copy(text,ok){function done(){if(ok)toast(ok);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){legacy(text);done();});}
+  else{legacy(text);done();}}
+function msg(el){var n=el;while(n&&!(n.getAttribute&&n.getAttribute('data-kts-msg'))){n=n.parentNode;}return (n&&n.getAttribute('data-kts-msg'))||'';}
+window.ktsCopy=function(el){copy(msg(el),el.getAttribute('data-ok'));};
+window.ktsShare=function(el){var m=msg(el);
+  if(navigator.share){navigator.share({title:document.title,text:m}).catch(function(){copy(m,el.getAttribute('data-ok'));});}
+  else{copy(m,el.getAttribute('data-ok'));}};
+})();</script>
+<!-- KTB-SHARE:END -->
+
 <style id="ktb-pers-css">
 /* KTB-PERSONA (2026-12-13) — three chips for where the reader is in the trip.
    Pure HTML/CSS: each chip is an anchor and :target opens its row, so the
@@ -467,8 +519,6 @@ footer a{color:var(--brand);font-weight:600}
 <div class="fo-links"><a href="/hub/nearby/es/">Los 109 lugares ↗</a><a href="/hub/speak/">Las 39 frases ↗</a><a data-lang="es" href="/tools/">Todas las herramientas ↗</a></div>
 </section>
 
-
-
   <p class="fs-lead">Empieza aquí · todo gratis, sin registro</p>
 <div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="Herramientas gratis">
@@ -517,7 +567,6 @@ footer a{color:var(--brand);font-weight:600}
 }
 </style>
 
-
   <div class="ktb-top-actions" id="ktb-top-actions">
 
     <section class="ktb-free-rows" aria-label="Descargas gratis">
@@ -546,7 +595,7 @@ footer a{color:var(--brand);font-weight:600}
           <span class="kpi-go" aria-hidden="true">↗</span></a></li>
         <li><a class="kpi" href="https://radicalstorage.tp.st/t9WlSEgQ" target="_blank" rel="noopener sponsored">
           <span class="kpi-ic" aria-hidden="true">🧳</span>
-          <span class="kpi-tx"><b>Deja las maletas · 68 puntos en Seúl</b><small>desde ₩2.500 al día · cancelación gratis · Radical Storage</small></span>
+          <span class="kpi-tx"><b>Deja las maletas · 68 puntos en Seúl</b><small>desde ₩2.500 al día · cancelación gratis · Radical Storage</small><small class="kpi-sf">Apto para quien viaja sola</small></span>
           <span class="kpi-go" aria-hidden="true">↗</span></a></li>
       </ul>
       <p class="kp-note">Enlaces de afiliado: podemos recibir una comisión pequeña y pagas el mismo precio que en la web del socio.</p>
@@ -592,6 +641,36 @@ footer a{color:var(--brand);font-weight:600}
       <div class="ktb-jn-btns" id="ktb-trip-money"><a data-ktb-partner="trip" class="ktb-jn-b primary" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-ktx-sb&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Billetes KTX Seúl ↔ Busan&nbsp;↗</b><span class="ktb-jn-v">2 h 40 min · e-ticket · Trip.com</span></a><a data-ktb-partner="trip" class="ktb-jn-b" href="https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-icn-pickup&amp;url=https%3A%2F%2Fwww.trip.com%2Fairport-transfers%2Fairport-icn%2F" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Traslado Incheon → tu hotel&nbsp;↗</b><span class="ktb-jn-v">precio fijo · sigue tu vuelo · Trip.com</span></a></div>
       <a class="ktb-jn-tool" data-lang="es" href="/tools/arrival-checklist/"><b>¿Necesito K-ETA?</b><span>Respuesta en dos minutos para tu pasaporte · la tarjeta de llegada se presenta como muy pronto 3 días antes</span></a>
       <a class="ktb-jn-tool" href="/es/arrival/"><b>¿Aterrizas en 3 días? La página de las 72 horas</b><span>Tarjeta de llegada · K-ETA · eSIM · el tren al centro · inicio en un toque · dos recordatorios</span></a>
+<!-- KTB-P5:DEP:START -->
+<style id="ktbP5Css">
+/* KTB-P5 (2026-12-15) — departure-region lines, the 3–5 day route line and the
+   one-line solo-female note under three partner cards. Small type on purpose:
+   four short rows instead of a new section. */
+.ktb-dep{margin:12px 0 0;padding:10px 12px;border:1px solid #e6d9c6;border-radius:12px;
+  background:#fffdf9;color:#4e423c;font-size:12.2px;line-height:1.52;overflow-wrap:anywhere}
+.ktb-dep p{margin:0 0 4px}
+.ktb-dep p:last-child{margin-bottom:0}
+.ktb-dep b{color:#2b2620;font-weight:800}
+.ktb-dep .more{font-size:11.8px;color:#5c5348}
+.ktb-dep .more a{color:#3f6b55;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.ktb-sf{margin:5px 0 0;font-size:11.6px;line-height:1.45;color:#3f6b55;font-weight:700}
+.kpi-tx .kpi-sf{display:block;margin-top:2px;font-size:11.2px;line-height:1.4;color:#3f6b55;font-weight:700}
+.deal .ktb-sf{margin-top:5px}
+@media (prefers-color-scheme:dark){
+  .ktb-dep{background:#201c17;border-color:#463a2c;color:#ddd3c6}
+  .ktb-dep b{color:#f3ece3}
+  .ktb-dep .more{color:#c2b8a8}
+  .ktb-dep .more a{color:#7fd0a5}
+  .ktb-sf,.kpi-tx .kpi-sf{color:#7fd0a5}
+}
+</style>
+      <div class="ktb-dep">
+  <p><b>¿Vuelas desde EE. UU.?</b> Directos a Incheon desde Los Ángeles, San Francisco, Seattle, Nueva York, Atlanta y Dallas: 11 a 15 horas.</p>
+  <p><b>¿Desde Europa?</b> Directos desde Londres, París, Fráncfort y Ámsterdam, o una escala en Estambul o en el Golfo.</p>
+  <p><b>¿Desde Sudamérica?</b> No hay vuelo directo: casi todo pasa por EE. UU., Europa o el Golfo. La escala en EE. UU. cuenta como entrada al país, así que hace falta ESTA o visado C-1/B aunque solo cambies de avión.</p>
+  <p class="more">¿Vienes 3–5 días? <a href="/tools/day-route/">Arma la ruta día por día</a> — Seúl y luego Busan o Jeju en KTX, avión o ferry — y las dos ciudades están en <a href="/free/">los mismos 109 lugares</a>.</p>
+      </div>
+      <!-- KTB-P5:DEP:END -->
     </li>
 
     <li class="ktb-jn-stage">
@@ -622,6 +701,8 @@ footer a{color:var(--brand);font-weight:600}
           <p class="ktb-jn-cs">Mira la tarifa antes de pasar el torniquete: AREX directo o con paradas hasta tu estación y el total de T-money para tus días.</p>
           <a class="ktb-jn-tool" data-lang="es" href="/tools/subway-cost-calc/"><b>Aeropuerto → tu hotel: tiempo y tarifa&nbsp;↗</b><span>Calculadora gratis · sin cuenta, sin app</span></a>
           <div class="ktb-jn-btns one"><a class="ktb-jn-b" href="https://tp.st/UGLqaGLU" target="_blank" rel="noopener sponsored" data-ktb-partner="welcome-pickups"><b class="ktb-jn-l">Recogida reservada al precio del taxi&nbsp;↗</b><span class="ktb-jn-v">tarifa fija pagada por adelantado, conductor que habla inglés · Welcome Pickups</span></a></div>
+<!--P5-SF:pickups-->
+          <p class="ktb-sf">Apto para quien viaja sola: reservado a tu nombre antes de aterrizar y sales a un cartel, sin cola de taxis a medianoche.</p><!--/P5-SF:pickups-->
         </li>
       </ul>
     </li>
@@ -674,6 +755,7 @@ footer a{color:var(--brand);font-weight:600}
             <a class="ktb-jn-b primary" href="https://creatrip.com/es/k-beauty?utm_source=AFF-2yll1an&amp;aff_id=AFF-2yll1an" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">K-beauty y peluquería&nbsp;↗</b><span class="ktb-jn-v">facial · pelo · análisis de color · Creatrip</span></a>
             <a class="ktb-jn-b" href="https://creatrip.com/es/spot/list?page=1&amp;category=352&amp;middleCategory=3081&amp;order=MOST_VIEWED_IN_A_MONTH&amp;direction=DESC&amp;utm_source=AFF-2yll1an&amp;aff_id=AFF-2yll1an" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Hanbok en Gyeongbokgung&nbsp;↗</b><span class="ktb-jn-v">alquiler y sesión de fotos · Creatrip</span></a>
           </div>
+          <!--P5-SF:creatrip-->          <p class="ktb-sf">Apto para quien viaja sola: salón y precio reservados antes de ir, sin regatear en la puerta.</p><!--/P5-SF:creatrip-->
         </li>
       </ul>
       <p class="ktb-jn-qr-l">¿Desde un portátil? Escanea uno y lleva la entrada en el móvil que vas a usar.</p>
@@ -891,54 +973,13 @@ No es la lista de un influencer: cada lugar parte de lo que ya coinciden las gu�
     <li><b>Android (Chrome):</b> <b>⋮</b> → <b>Añadir a pantalla de inicio</b></li>
   </ul>
   <p class="n">Sin tienda de apps y sin cuenta. Se abre con un toque desde el icono (la página no carga nada externo, así que también abre sin cobertura una vez guardada).</p>
-</div><!-- KTB-SHARE:START -->
-<style id="ktbShareCss">
-.kts{margin:12px 0 16px;border:1px solid #d7e0ea;background:#eef2f7;border-radius:12px;padding:10px 11px}
-.kts-t{font-size:12.5px;font-weight:800;color:#33475b;margin:0 0 2px;line-height:1.35}
-.kts-s{font-size:11.5px;color:#5b6b7c;line-height:1.45;margin:0 0 8px}
-.kts-row{display:flex;flex-wrap:wrap;gap:6px}
-.kts-b{flex:1 1 0;min-width:86px;display:flex;align-items:center;justify-content:center;gap:4px;
-  font-family:inherit;font-size:12.5px;font-weight:800;line-height:1.15;padding:9px 8px;border-radius:9px;
-  border:1px solid #cfdae5;background:#fff;color:#33475b;text-decoration:none;cursor:pointer;white-space:nowrap;overflow:hidden}
-.kts-b:active{transform:scale(.98)}
-.kts-b.wa{background:#e8f8ee;border-color:#a8e0bd;color:#14663a}
-.kts-b.li{background:#e9f9ee;border-color:#a9e6bf;color:#0f6b3d}
-.kts-b.sms{background:#e8f1ff;border-color:#b9d3f7;color:#1f4f8f}
-.kts-b.wx{background:#e6f8ef;border-color:#a5e3c4;color:#0b6b3a}
-.kts-b.qq{background:#e6f6fe;border-color:#aad9f2;color:#135e86}
-.kts-b.cp{background:#3f6b55;border-color:#3f6b55;color:#fff}
-.kts-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,10px);background:#2b2620;color:#fff;
-  font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:100px;opacity:0;pointer-events:none;
-  transition:opacity .18s ease,transform .18s ease;z-index:999;max-width:88vw;text-align:center}
-.kts-toast.on{opacity:1;transform:translate(-50%,0)}
-@media(max-width:430px){.kts-b{font-size:12px;padding:8px 6px;min-width:0}}
-</style>
-<div class="kts" id="ktbShare">
-  <p class="kts-t">Envía esto a tu compañero de viaje — un toque</p>
-  <p class="kts-s">Web app gratis de Corea: rutas por país, transporte, mapas y espera de restaurantes</p>
-  <div class="kts-row" data-kts-msg="Web app gratis de Corea de Korea Travel Bible: rutas por país, transporte, mapas y esperas reales de restaurantes: https://koreatravelbible.com/es/">
-    <a class="kts-b wa" href="https://wa.me/?text=Web%20app%20gratis%20de%20Corea%20de%20Korea%20Travel%20Bible%3A%20rutas%20por%20pa%C3%ADs%2C%20transporte%2C%20mapas%20y%20esperas%20reales%20de%20restaurantes%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fes%2F" target="_blank" rel="noopener">💬 WhatsApp</a>
-    <a class="kts-b sms" href="sms:?&amp;body=Web%20app%20gratis%20de%20Corea%20de%20Korea%20Travel%20Bible%3A%20rutas%20por%20pa%C3%ADs%2C%20transporte%2C%20mapas%20y%20esperas%20reales%20de%20restaurantes%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fes%2F" rel="noopener">💬 SMS</a>
-    <button class="kts-b cp" type="button" onclick="ktsCopy(this)">🔗 Copiar</button>
-  </div>
-  <div class="kts-toast" id="ktsToast" role="status" aria-live="polite">Enlace copiado: pégalo y envíaselo</div>
-</div>
-<script>/*KTB-SHARE*/(function(){window.ktsCopy=function(btn){var row=btn&&btn.parentNode;var msg=(row&&row.getAttribute&&row.getAttribute('data-kts-msg'))||'';var t=document.getElementById('ktsToast');
-function done(){if(!t)return;t.classList.add('on');clearTimeout(t.__h);t.__h=setTimeout(function(){t.classList.remove('on');},2400);}
-function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
-if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){legacy(msg);done();});}else{legacy(msg);done();}};})();</script>
-<!-- KTB-SHARE:END -->      </div>
+</div>      </div>
     </details>
-
 
   </div>
 
 <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
 <!-- KTB pass mounts (2093/2094): empty while PASS_MODE='off' -->
-
-
-
-
 
 <section class="ktb-lead-inline ktb-lead-quiet" id="free-checklist"><h2>Lista de viaje a Corea (gratis)</h2><p>El orden al llegar, qué tarjeta de transporte elegir y la primera noche en Seúl, en una página y por correo. Sin tarjeta y sin cuenta.</p><form class="ktb-lead" data-ktb-lead data-lang="es" data-source="home" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
 <label class="ktb-lead-email"><span>Tu correo electrónico</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
@@ -1003,7 +1044,6 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   footer.ktb-legal b{font-weight:700}
   @media (max-width:420px){footer.ktb-legal{padding-left:16px;padding-right:16px;font-size:.79rem}footer.ktb-legal p{font-size:.79rem}}
 </style>
-
 
 <link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261215a">
 

@@ -426,6 +426,59 @@ footer a{color:var(--brand)}
   <nav class="p2-rail" aria-label="保存 · 初めて · 一人旅 · 2回目"><button type="button" class="p2-chip-save" id="ktbSavedChip" aria-pressed="false" data-empty="Tap the heart on a place you like — it lands here." data-none="None of your saved places are in today's free row — they are all on the map.">❤ <span class="kb-n" data-p2-savedn>0</span> 保存</button><a href="#p-first">初めて</a><a href="#p-solo">一人旅</a><a href="#p-return">2回目</a><a href="/hub/nearby/ja/?flag=rain">雨の日</a><a href="/hub/nearby/ja/?flag=night">夜も営業</a><a href="/hub/nearby/ja/?cat=food">食事</a><a href="/hub/nearby/ja/?cat=cafe">カフェ</a><a href="/hub/nearby/ja/?cat=market">市場</a><a href="/hub/nearby/ja/?cat=kpop">K-POP</a><a href="/ja/arrival/">到着</a><a href="/ja/checklist/">出発準備</a><a href="/ja/alerts/">今日の変更</a></nav>
 </header>
 <!-- KTB-P2:HOME-END -->
+<!-- KTB-SHARE:START -->
+<style id="ktbShareCss">
+/* KTB-SHARE (2026-12-15) — one row, no heading: the native share sheet first, then
+   the buttons that region actually uses. Inline only: no SDK, no external script,
+   so the /cn/ page and the cn. mirror keep their zero-external-request promise. */
+.kts{margin:12px 14px 14px;padding:7px 8px;border:1px solid #d7e0ea;border-radius:12px;background:#eef2f7}
+.kts-row{display:flex;gap:6px}
+.kts-b{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:3px;
+  font-family:inherit;font-size:12px;font-weight:800;line-height:1.15;padding:9px 4px;border-radius:9px;
+  border:1px solid #cfdae5;background:#fff;color:#33475b;text-decoration:none;cursor:pointer;
+  white-space:nowrap;overflow:hidden}
+.kts-b:active{transform:scale(.98)}
+.kts-b.pm{background:#3f6b55;border-color:#3f6b55;color:#fff}
+.kts-b.cp{background:#33475b;border-color:#33475b;color:#fff}
+.kts-b.wa{background:#e8f8ee;border-color:#a8e0bd;color:#14663a}
+.kts-b.li{background:#e9f9ee;border-color:#a9e6bf;color:#0f6b3d}
+.kts-b.x{background:#eef0f3;border-color:#cdd3da;color:#1c2430}
+.kts-b.dc{background:#eef4ff;border-color:#b9cdf5;color:#1f4f9c}
+.kts-b.xhs{background:#ffeef1;border-color:#f6c2cb;color:#a3122f}
+.kts-b.wx{background:#e6f8ef;border-color:#a5e3c4;color:#0b6b3a}
+.kts-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,10px);background:#2b2620;color:#fff;
+  font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:100px;opacity:0;pointer-events:none;
+  transition:opacity .18s ease,transform .18s ease;z-index:999;max-width:88vw;text-align:center}
+.kts-toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:430px){.kts-b{font-size:11.6px;padding:9px 3px;gap:2px}}
+@media (prefers-color-scheme:dark){.kts{background:#1b2027;border-color:#39424d}}
+</style>
+<div class="kts" id="ktbShare" role="group" aria-label="Share this page">
+  <div class="kts-row" data-kts-msg="韓国旅行の無料ウェブアプリ（Korea Travel Bible）。109か所・交通・地図・韓国語39フレーズ: https://koreatravelbible.com/ja/">
+    <button class="kts-b pm" type="button" data-ok="リンクをコピーしました" onclick="ktsShare(this)">📤 共有</button>
+    <a class="kts-b li" href="https://line.me/R/msg/text/?%E9%9F%93%E5%9B%BD%E6%97%85%E8%A1%8C%E3%81%AE%E7%84%A1%E6%96%99%E3%82%A6%E3%82%A7%E3%83%96%E3%82%A2%E3%83%97%E3%83%AA%EF%BC%88Korea%20Travel%20Bible%EF%BC%89%E3%80%82109%E3%81%8B%E6%89%80%E3%83%BB%E4%BA%A4%E9%80%9A%E3%83%BB%E5%9C%B0%E5%9B%B3%E3%83%BB%E9%9F%93%E5%9B%BD%E8%AA%9E39%E3%83%95%E3%83%AC%E3%83%BC%E3%82%BA%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fja%2F" target="_blank" rel="noopener">LINE</a>
+    <a class="kts-b x" href="https://x.com/intent/post?text=%E9%9F%93%E5%9B%BD%E6%97%85%E8%A1%8C%E3%81%AE%E7%84%A1%E6%96%99%E3%82%A6%E3%82%A7%E3%83%96%E3%82%A2%E3%83%97%E3%83%AA%EF%BC%88Korea%20Travel%20Bible%EF%BC%89%E3%80%82109%E3%81%8B%E6%89%80%E3%83%BB%E4%BA%A4%E9%80%9A%E3%83%BB%E5%9C%B0%E5%9B%B3%E3%83%BB%E9%9F%93%E5%9B%BD%E8%AA%9E39%E3%83%95%E3%83%AC%E3%83%BC%E3%82%BA%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fja%2F" target="_blank" rel="noopener">X で共有</a>
+    <button class="kts-b cp" type="button" data-ok="リンクをコピーしました" onclick="ktsCopy(this)">🔗 コピー</button>
+  </div>
+  <span class="kts-toast" id="ktsToast" role="status" aria-live="polite">リンクをコピーしました</span>
+</div>
+<script>/*KTB-SHARE*/(function(){
+function toast(t){var el=document.getElementById('ktsToast');if(!el)return;if(t)el.textContent=t;
+  el.classList.add('on');clearTimeout(el.__h);el.__h=setTimeout(function(){el.classList.remove('on');},2400);}
+function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
+  ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
+function copy(text,ok){function done(){if(ok)toast(ok);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){legacy(text);done();});}
+  else{legacy(text);done();}}
+function msg(el){var n=el;while(n&&!(n.getAttribute&&n.getAttribute('data-kts-msg'))){n=n.parentNode;}return (n&&n.getAttribute('data-kts-msg'))||'';}
+window.ktsCopy=function(el){copy(msg(el),el.getAttribute('data-ok'));};
+window.ktsShare=function(el){var m=msg(el);
+  if(navigator.share){navigator.share({title:document.title,text:m}).catch(function(){copy(m,el.getAttribute('data-ok'));});}
+  else{copy(m,el.getAttribute('data-ok'));}};
+})();</script>
+<!-- KTB-SHARE:END -->
+
 <style id="ktb-pers-css">
 /* KTB-PERSONA (2026-12-13) — three chips for where the reader is in the trip.
    Pure HTML/CSS: each chip is an anchor and :target opens its row, so the
@@ -499,8 +552,6 @@ footer a{color:var(--brand)}
 <div class="fo-links"><a href="/hub/nearby/ja/">109か所すべて ↗</a><a href="/hub/speak/">韓国語39フレーズ ↗</a><a data-lang="ja" href="/tools/">無料ツール一覧 ↗</a></div>
 </section>
 
-
-
   <p class="fs-lead">ここから · すべて無料</p>
 <div data-ktb-home-phases></div>
   <nav class="ktb-fs-tools" id="free-tools" aria-label="無料ツール">
@@ -549,7 +600,6 @@ footer a{color:var(--brand)}
 }
 </style>
 
-
   <div class="ktb-top-actions" id="ktb-top-actions">
 
     <section class="ktb-free-rows" aria-label="無料ダウンロード">
@@ -578,7 +628,7 @@ footer a{color:var(--brand)}
           <span class="kpi-go" aria-hidden="true">↗</span></a></li>
         <li><a class="kpi" href="https://radicalstorage.tp.st/t9WlSEgQ" target="_blank" rel="noopener sponsored">
           <span class="kpi-ic" aria-hidden="true">🧳</span>
-          <span class="kpi-tx"><b>荷物を預ける · ソウル68か所</b><small>1日₩2,500から・無料キャンセル・Radical Storage</small></span>
+          <span class="kpi-tx"><b>荷物を預ける · ソウル68か所</b><small>1日₩2,500から・無料キャンセル・Radical Storage</small><small class="kpi-sf">女性ひとりでも安心（チェックアウト後は店に預ける）</small></span>
           <span class="kpi-go" aria-hidden="true">↗</span></a></li>
       </ul>
       <p class="kp-note">アフィリエイトリンク：少額の紹介料が入ることがあり、お支払い額は各社サイトと同じです。</p>
@@ -628,6 +678,36 @@ footer a{color:var(--brand)}
       <div class="ktb-jn-btns" id="ktb-trip-money"><a data-ktb-partner="trip" class="ktb-jn-b primary" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-ktx-sb&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">ソウル ↔ 釜山 KTX の切符&nbsp;↗</b><span class="ktb-jn-v">約2時間40分・eチケット · Trip.com</span></a><a data-ktb-partner="trip" class="ktb-jn-b" href="https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-icn-pickup&amp;url=https%3A%2F%2Fwww.trip.com%2Fairport-transfers%2Fairport-icn%2F" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">仁川空港からホテルまで送迎&nbsp;↗</b><span class="ktb-jn-v">定額・フライト追跡つき · Trip.com</span></a></div>
       <a class="ktb-jn-tool" href="/tools/arrival-checklist/"><b>K-ETA は必要？</b><span>パスポートごとに2分で判定 · e-Arrival Card は到着の3日以内に提出</span></a>
       <a class="ktb-jn-tool" href="/ja/arrival/"><b>到着まで3日？ 入国申告書とホーム画面のページ</b><span>e-Arrival Card・K-ETA・eSIM・空港からの電車・ワンタップでホーム画面・カレンダー通知2件</span></a>
+<!-- KTB-P5:DEP:START -->
+<style id="ktbP5Css">
+/* KTB-P5 (2026-12-15) — departure-region lines, the 3–5 day route line and the
+   one-line solo-female note under three partner cards. Small type on purpose:
+   four short rows instead of a new section. */
+.ktb-dep{margin:12px 0 0;padding:10px 12px;border:1px solid #e6d9c6;border-radius:12px;
+  background:#fffdf9;color:#4e423c;font-size:12.2px;line-height:1.52;overflow-wrap:anywhere}
+.ktb-dep p{margin:0 0 4px}
+.ktb-dep p:last-child{margin-bottom:0}
+.ktb-dep b{color:#2b2620;font-weight:800}
+.ktb-dep .more{font-size:11.8px;color:#5c5348}
+.ktb-dep .more a{color:#3f6b55;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.ktb-sf{margin:5px 0 0;font-size:11.6px;line-height:1.45;color:#3f6b55;font-weight:700}
+.kpi-tx .kpi-sf{display:block;margin-top:2px;font-size:11.2px;line-height:1.4;color:#3f6b55;font-weight:700}
+.deal .ktb-sf{margin-top:5px}
+@media (prefers-color-scheme:dark){
+  .ktb-dep{background:#201c17;border-color:#463a2c;color:#ddd3c6}
+  .ktb-dep b{color:#f3ece3}
+  .ktb-dep .more{color:#c2b8a8}
+  .ktb-dep .more a{color:#7fd0a5}
+  .ktb-sf,.kpi-tx .kpi-sf{color:#7fd0a5}
+}
+</style>
+      <div class="ktb-dep">
+  <p><b>日本から</b> 東京・大阪・名古屋・福岡・札幌から仁川へ直行（約2〜2.5時間）。</p>
+  <p><b>アメリカから</b> ロサンゼルス・サンフランシスコ・シアトル・ニューヨーク・アトランタ・ダラスから直行（11〜15時間）。<b>ヨーロッパから</b> ロンドン・パリ・フランクフルト・アムステルダムから直行、またはイスタンブール・湾岸ハブで1回乗り継ぎ。</p>
+  <p><b>南米から</b> 直行便はありません。多くはアメリカ・ヨーロッパ・湾岸で乗り継ぎ。アメリカでの乗り継ぎは入国扱いなので、乗り継ぎだけでも ESTA か C-1/B ビザが必要です。</p>
+  <p class="more">3〜5日の旅なら <a href="/tools/day-route/">日ごとのルートを組む</a> — ソウルのあと釜山・済州へ KTX・飛行機・フェリーで。どちらの街も<a href="/free/">同じ109か所</a>に入っています。</p>
+      </div>
+      <!-- KTB-P5:DEP:END -->
     </li>
 
     <li class="ktb-jn-stage">
@@ -658,6 +738,8 @@ footer a{color:var(--brand)}
           <p class="ktb-jn-cs">タッチする前に運賃を確認：直通か各駅停車か、滞在日数ぶんのT-money合計まで。</p>
           <a class="ktb-jn-tool" data-lang="ja" href="/tools/subway-cost-calc/"><b>空港 → ホテル：時間と運賃&nbsp;↗</b><span>気候同行カード vs バスを1秒で判定 · 登録なし</span></a>
           <div class="ktb-jn-btns one"><a class="ktb-jn-b" href="https://tp.st/UGLqaGLU" target="_blank" rel="noopener sponsored" data-ktb-partner="welcome-pickups"><b class="ktb-jn-l">空港送迎を事前予約（タクシー定価）&nbsp;↗</b><span class="ktb-jn-v">定額前払い・英語ドライバー · Welcome Pickups</span></a></div>
+<!--P5-SF:pickups-->
+          <p class="ktb-sf">女性ひとりでも安心 — 到着前に名前で予約でき、深夜のタクシー乗り場ではなく名前の看板へ。</p><!--/P5-SF:pickups-->
         </li>
       </ul>
     </li>
@@ -709,6 +791,7 @@ footer a{color:var(--brand)}
             <a class="ktb-jn-b primary" href="https://creatrip.com/ja/k-beauty?utm_source=AFF-2yll1an&amp;aff_id=AFF-2yll1an" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Kビューティー・ヘアサロン&nbsp;↗</b><span class="ktb-jn-v">スキンケア · ヘア · パーソナルカラー · Creatrip</span></a>
             <a class="ktb-jn-b" href="https://creatrip.com/ja/spot/list?page=1&amp;category=352&amp;middleCategory=3081&amp;order=MOST_VIEWED_IN_A_MONTH&amp;direction=DESC&amp;utm_source=AFF-2yll1an&amp;aff_id=AFF-2yll1an" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">景福宮の韓服レンタル&nbsp;↗</b><span class="ktb-jn-v">レンタル・韓服スナップ · Creatrip</span></a>
           </div>
+          <!--P5-SF:creatrip-->          <p class="ktb-sf">女性ひとりでも安心 — 行く前に店と料金を予約できるので、飛び込みで交渉しなくて大丈夫。</p><!--/P5-SF:creatrip-->
         </li>
       </ul>
       <p class="ktb-jn-qr-l">PCで見ていますか。読み取って、当日持つスマホにチケットを。</p>
@@ -1103,7 +1186,6 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
   </ol>
 </section>
 
-
 <div class="ok"><b>日本の旅行ガイド・ブログ × 韓国現地の声 クロスチェック済み</b><br>
 インフルエンサー1人のおすすめではありません。日本の韓国旅行ガイドブック・ブログ・タベログが同じ場所を指しているかを先に見て、韓国現地の人が今も通うかで絞っています。109か所のうち10か所に、出典・確認日・意見が割れたときの判断まで明記（営業時間は毎日再確認、出典の再照合は2026-12-15）。掲載順に有料枠はありません。</div><div class="install">
   <p class="t">ホーム画面に追加 — 10秒・無料</p>
@@ -1112,52 +1194,13 @@ nav.chips a.mc-chip .mc-chip-b{font-size:11px}
     <li><b>Android（Chrome）:</b> <b>⋮</b> → <b>ホーム画面に追加</b></li>
   </ul>
   <p class="n">アプリストアも登録も不要。ホーム画面のアイコンから1タップで開きます（Google の解析・広告タグ、提携リンクのスクリプト、Trip.com の空室確認ボックス以外は外部に取りに行かないHTMLなので、保存済みなら電波がなくても開けます）。</p>
-</div><!-- KTB-SHARE:START -->
-<style id="ktbShareCss">
-.kts{margin:12px 0 16px;border:1px solid #d7e0ea;background:#eef2f7;border-radius:12px;padding:10px 11px}
-.kts-t{font-size:12.5px;font-weight:800;color:#33475b;margin:0 0 2px;line-height:1.35}
-.kts-s{font-size:11.5px;color:#5b6b7c;line-height:1.45;margin:0 0 8px}
-.kts-row{display:flex;flex-wrap:wrap;gap:6px}
-.kts-b{flex:1 1 0;min-width:86px;display:flex;align-items:center;justify-content:center;gap:4px;
-  font-family:inherit;font-size:12.5px;font-weight:800;line-height:1.15;padding:9px 8px;border-radius:9px;
-  border:1px solid #cfdae5;background:#fff;color:#33475b;text-decoration:none;cursor:pointer;white-space:nowrap;overflow:hidden}
-.kts-b:active{transform:scale(.98)}
-.kts-b.wa{background:#e8f8ee;border-color:#a8e0bd;color:#14663a}
-.kts-b.li{background:#e9f9ee;border-color:#a9e6bf;color:#0f6b3d}
-.kts-b.sms{background:#e8f1ff;border-color:#b9d3f7;color:#1f4f8f}
-.kts-b.wx{background:#e6f8ef;border-color:#a5e3c4;color:#0b6b3a}
-.kts-b.qq{background:#e6f6fe;border-color:#aad9f2;color:#135e86}
-.kts-b.cp{background:#3f6b55;border-color:#3f6b55;color:#fff}
-.kts-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,10px);background:#2b2620;color:#fff;
-  font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:100px;opacity:0;pointer-events:none;
-  transition:opacity .18s ease,transform .18s ease;z-index:999;max-width:88vw;text-align:center}
-.kts-toast.on{opacity:1;transform:translate(-50%,0)}
-@media(max-width:430px){.kts-b{font-size:12px;padding:8px 6px;min-width:0}}
-</style>
-<div class="kts" id="ktbShare">
-  <p class="kts-t">旅の同行者にシェア — ワンタップで</p>
-  <p class="kts-s">韓国旅行の無料ウェブアプリ：国別コース・交通・地図・飲食店の待ち時間</p>
-  <div class="kts-row" data-kts-msg="韓国旅行で使っている無料ウェブアプリ（Korea Travel Bible）。国別コース・交通・地図・飲食店の実際の待ち時間: https://koreatravelbible.com/ja/">
-    <a class="kts-b li" href="https://line.me/R/msg/text/?%E9%9F%93%E5%9B%BD%E6%97%85%E8%A1%8C%E3%81%A7%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E7%84%A1%E6%96%99%E3%82%A6%E3%82%A7%E3%83%96%E3%82%A2%E3%83%97%E3%83%AA%EF%BC%88Korea%20Travel%20Bible%EF%BC%89%E3%80%82%E5%9B%BD%E5%88%A5%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%BB%E4%BA%A4%E9%80%9A%E3%83%BB%E5%9C%B0%E5%9B%B3%E3%83%BB%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AE%E5%AE%9F%E9%9A%9B%E3%81%AE%E5%BE%85%E3%81%A1%E6%99%82%E9%96%93%3A%20https%3A%2F%2Fkoreatravelbible.com%2Fja%2F" target="_blank" rel="noopener">LINE</a>
-    <button class="kts-b cp" type="button" onclick="ktsCopy(this)">🔗 コピー</button>
-  </div>
-  <div class="kts-toast" id="ktsToast" role="status" aria-live="polite">リンクをコピーしました。そのまま送れます</div>
-</div>
-<script>/*KTB-SHARE*/(function(){window.ktsCopy=function(btn){var row=btn&&btn.parentNode;var msg=(row&&row.getAttribute&&row.getAttribute('data-kts-msg'))||'';var t=document.getElementById('ktsToast');
-function done(){if(!t)return;t.classList.add('on');clearTimeout(t.__h);t.__h=setTimeout(function(){t.classList.remove('on');},2400);}
-function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
-if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(done,function(){legacy(msg);done();});}else{legacy(msg);done();}};})();</script>
-<!-- KTB-SHARE:END -->      </div>
+</div>      </div>
     </details>
-
 
   </div>
 
 <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
 <!-- KTB pass mounts (2093/2094): empty while PASS_MODE='off' -->
-
-
-
 
 <section class="ktb-lead-inline ktb-lead-quiet" id="free-checklist"><h2>韓国旅行チェックリスト（無料）</h2><p>到着後の順番、T-moneyの判断、最初の夜の動き方を1ページに。メールでお届けします。カードも登録も不要です。</p><form class="ktb-lead" data-ktb-lead data-lang="ja" data-source="home" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
 <label class="ktb-lead-email"><span>メールアドレス</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
@@ -1249,7 +1292,6 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   footer.ktb-legal b{font-weight:700}
   @media (max-width:420px){footer.ktb-legal{padding-left:16px;padding-right:16px;font-size:.79rem}footer.ktb-legal p{font-size:.79rem}}
 </style>
-
 
 <link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261215a">
 

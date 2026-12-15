@@ -446,6 +446,59 @@ footer a{color:#4d6b64}
   <nav class="p2-rail" aria-label="收藏 · 第一次来 · 独自旅行 · 再次到访"><button type="button" class="p2-chip-save" id="ktbSavedChip" aria-pressed="false" data-empty="Tap the heart on a place you like — it lands here." data-none="None of your saved places are in today's free row — they are all on the map.">❤ <span class="kb-n" data-p2-savedn>0</span> 收藏</button><a href="#p-first">第一次来</a><a href="#p-solo">独自旅行</a><a href="#p-return">再次到访</a><a href="/hub/nearby/cn/?flag=rain">雨天</a><a href="/hub/nearby/cn/?flag=night">营业到深夜</a><a href="/hub/nearby/cn/?cat=food">餐饮</a><a href="/hub/nearby/cn/?cat=cafe">咖啡</a><a href="/hub/nearby/cn/?cat=market">市场</a><a href="/hub/nearby/cn/?cat=kpop">K-POP</a><a href="/cn/arrival/">抵达</a><a href="/cn/checklist/">清单</a><a href="/cn/alerts/">今日变更</a></nav>
 </header>
 <!-- KTB-P2:HOME-END -->
+<!-- KTB-SHARE:START -->
+<style id="ktbShareCss">
+/* KTB-SHARE (2026-12-15) — one row, no heading: the native share sheet first, then
+   the buttons that region actually uses. Inline only: no SDK, no external script,
+   so the /cn/ page and the cn. mirror keep their zero-external-request promise. */
+.kts{margin:12px 14px 14px;padding:7px 8px;border:1px solid #d7e0ea;border-radius:12px;background:#eef2f7}
+.kts-row{display:flex;gap:6px}
+.kts-b{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:3px;
+  font-family:inherit;font-size:12px;font-weight:800;line-height:1.15;padding:9px 4px;border-radius:9px;
+  border:1px solid #cfdae5;background:#fff;color:#33475b;text-decoration:none;cursor:pointer;
+  white-space:nowrap;overflow:hidden}
+.kts-b:active{transform:scale(.98)}
+.kts-b.pm{background:#3f6b55;border-color:#3f6b55;color:#fff}
+.kts-b.cp{background:#33475b;border-color:#33475b;color:#fff}
+.kts-b.wa{background:#e8f8ee;border-color:#a8e0bd;color:#14663a}
+.kts-b.li{background:#e9f9ee;border-color:#a9e6bf;color:#0f6b3d}
+.kts-b.x{background:#eef0f3;border-color:#cdd3da;color:#1c2430}
+.kts-b.dc{background:#eef4ff;border-color:#b9cdf5;color:#1f4f9c}
+.kts-b.xhs{background:#ffeef1;border-color:#f6c2cb;color:#a3122f}
+.kts-b.wx{background:#e6f8ef;border-color:#a5e3c4;color:#0b6b3a}
+.kts-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,10px);background:#2b2620;color:#fff;
+  font-size:12.5px;font-weight:700;padding:9px 14px;border-radius:100px;opacity:0;pointer-events:none;
+  transition:opacity .18s ease,transform .18s ease;z-index:999;max-width:88vw;text-align:center}
+.kts-toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:430px){.kts-b{font-size:11.6px;padding:9px 3px;gap:2px}}
+@media (prefers-color-scheme:dark){.kts{background:#1b2027;border-color:#39424d}}
+</style>
+<div class="kts" id="ktbShare" role="group" aria-label="Share this page">
+  <div class="kts-row" data-kts-msg="免费的韩国旅行网页 App（Korea Travel Bible）：109 处实地核对・交通・地图・韩语 39 句: https://cn.koreatravelbible.com/">
+    <button class="kts-b pm" type="button" data-ok="链接已复制" onclick="ktsShare(this)">📤 分享</button>
+    <button class="kts-b xhs" type="button" data-ok="链接已复制，打开小红书粘贴即可" onclick="ktsCopy(this)">小红书</button>
+    <button class="kts-b wx" type="button" data-ok="链接已复制，打开微信粘贴即可" onclick="ktsCopy(this)">微信</button>
+    <button class="kts-b cp" type="button" data-ok="链接已复制" onclick="ktsCopy(this)">🔗 复制链接</button>
+  </div>
+  <span class="kts-toast" id="ktsToast" role="status" aria-live="polite">链接已复制</span>
+</div>
+<script>/*KTB-SHARE*/(function(){
+function toast(t){var el=document.getElementById('ktsToast');if(!el)return;if(t)el.textContent=t;
+  el.classList.add('on');clearTimeout(el.__h);el.__h=setTimeout(function(){el.classList.remove('on');},2400);}
+function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
+  ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
+function copy(text,ok){function done(){if(ok)toast(ok);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){legacy(text);done();});}
+  else{legacy(text);done();}}
+function msg(el){var n=el;while(n&&!(n.getAttribute&&n.getAttribute('data-kts-msg'))){n=n.parentNode;}return (n&&n.getAttribute('data-kts-msg'))||'';}
+window.ktsCopy=function(el){copy(msg(el),el.getAttribute('data-ok'));};
+window.ktsShare=function(el){var m=msg(el);
+  if(navigator.share){navigator.share({title:document.title,text:m}).catch(function(){copy(m,el.getAttribute('data-ok'));});}
+  else{copy(m,el.getAttribute('data-ok'));}};
+})();</script>
+<!-- KTB-SHARE:END -->
+
 <style id="ktb-pers-css">
 /* KTB-PERSONA (2026-12-13) — three chips for where the reader is in the trip.
    Pure HTML/CSS: each chip is an anchor and :target opens its row, so the
@@ -515,11 +568,10 @@ footer a{color:#4d6b64}
   <p class="fo-kml-b">109 处的营业时间、韩文名和两个地图链接都在一个文件里。导入 Google 地图（我的地图）或 Google Earth，手机地图上就有这些钉点。</p>
   <a class="fo-kml-btn" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml" data-ktb-placement="free-kml">免费下载 109 钉点地图文件（.kml）</a>
   <p class="fo-kml-n">Apple 地图打不开 .kml（请用 Google 地图或 KML 查看器）。免费下载，请不要当成自己的内容转发。</p>
+  <!--P5-SF:kml--><p class="fo-kml-n" style="margin-top:5px"><b>在中国大陆先存好：</b>不挂 VPN 打不开 Google 地图，所以在国内先把 .kml 存到手机，落地韩国后再用 Google 地图（我的地图）或 Organic Maps 打开；在韩国看路用 Naver 地图（可设简体中文）或高德地图，Google 地图在韩国的步行／驾车导航并不完整。</p><!--/P5-SF:kml-->
 </div>
 <div class="fo-links"><a href="/hub/nearby/cn/">109 处全部 ↗</a><a href="/hub/speak/">39 句韩语 ↗</a><a data-lang="cn" href="/tools/">全部免费工具 ↗</a></div>
 </section>
-
-
 
   <p class="fs-lead">从这里开始 · 全部免费 · 免注册</p>
 <div data-ktb-home-phases></div>
@@ -565,7 +617,6 @@ footer a{color:#4d6b64}
 }
 </style>
 
-
   <div class="ktb-top-actions" id="ktb-top-actions">
 
     <section class="ktb-free-rows" aria-label="免费下载">
@@ -594,7 +645,7 @@ footer a{color:#4d6b64}
           <span class="kpi-go" aria-hidden="true">↗</span></a></li>
         <li><a class="kpi" href="https://radicalstorage.tp.st/t9WlSEgQ" target="_blank" rel="noopener sponsored">
           <span class="kpi-ic" aria-hidden="true">🧳</span>
-          <span class="kpi-tx"><b>寄存行李 · 首尔 68 个网点</b><small>₩2,500/天起 · 免费取消 · Radical Storage</small></span>
+          <span class="kpi-tx"><b>寄存行李 · 首尔 68 个网点</b><small>₩2,500/天起 · 免费取消 · Radical Storage</small><small class="kpi-sf">一个人旅行也安心（退房后寄放）</small></span>
           <span class="kpi-go" aria-hidden="true">↗</span></a></li>
       </ul>
       <p class="kp-note">联盟链接：我们可能获得少量佣金，您支付的金额与平台官网相同。</p>
@@ -640,6 +691,36 @@ footer a{color:#4d6b64}
       <div class="ktb-jn-btns" id="ktb-trip-money"><a data-ktb-partner="trip" class="ktb-jn-b primary" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-ktx-sb&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">首尔 ↔ 釜山 KTX 车票&nbsp;↗</b><span class="ktb-jn-v">约 2 小时 40 分・电子票 · Trip.com（英文界面）</span></a><a data-ktb-partner="trip" class="ktb-jn-b" href="https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-icn-pickup&amp;url=https%3A%2F%2Fwww.trip.com%2Fairport-transfers%2Fairport-icn%2F" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">仁川机场接送，直达酒店&nbsp;↗</b><span class="ktb-jn-v">一口价・跟踪航班 · Trip.com（英文界面）</span></a></div>
       <a class="ktb-jn-tool" data-lang="cn" href="/tools/arrival-checklist/"><b>我需要 K-ETA 吗？</b><span>按护照 2 分钟给答案 · 电子入境卡最早在落地前 3 天填写</span></a>
       <a class="ktb-jn-tool" href="/cn/arrival/"><b>还有 3 天落地？入境卡与主屏幕清单</b><span>电子入境卡・K-ETA・eSIM・机场到市区・一键添加到主屏幕・日历提醒 2 个</span></a>
+<!-- KTB-P5:DEP:START -->
+<style id="ktbP5Css">
+/* KTB-P5 (2026-12-15) — departure-region lines, the 3–5 day route line and the
+   one-line solo-female note under three partner cards. Small type on purpose:
+   four short rows instead of a new section. */
+.ktb-dep{margin:12px 0 0;padding:10px 12px;border:1px solid #e6d9c6;border-radius:12px;
+  background:#fffdf9;color:#4e423c;font-size:12.2px;line-height:1.52;overflow-wrap:anywhere}
+.ktb-dep p{margin:0 0 4px}
+.ktb-dep p:last-child{margin-bottom:0}
+.ktb-dep b{color:#2b2620;font-weight:800}
+.ktb-dep .more{font-size:11.8px;color:#5c5348}
+.ktb-dep .more a{color:#3f6b55;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.ktb-sf{margin:5px 0 0;font-size:11.6px;line-height:1.45;color:#3f6b55;font-weight:700}
+.kpi-tx .kpi-sf{display:block;margin-top:2px;font-size:11.2px;line-height:1.4;color:#3f6b55;font-weight:700}
+.deal .ktb-sf{margin-top:5px}
+@media (prefers-color-scheme:dark){
+  .ktb-dep{background:#201c17;border-color:#463a2c;color:#ddd3c6}
+  .ktb-dep b{color:#f3ece3}
+  .ktb-dep .more{color:#c2b8a8}
+  .ktb-dep .more a{color:#7fd0a5}
+  .ktb-sf,.kpi-tx .kpi-sf{color:#7fd0a5}
+}
+</style>
+      <div class="ktb-dep">
+  <p><b>从中国出发</b> 北京・上海・青岛・广州・深圳直飞仁川，约 2 小时。</p>
+  <p><b>从美国出发</b> 洛杉矶・旧金山・西雅图・纽约・亚特兰大・达拉斯直飞（11～15 小时）。<b>从欧洲出发</b> 伦敦・巴黎・法兰克福・阿姆斯特丹直飞，或在伊斯坦布尔・海湾转机一次。</p>
+  <p><b>从南美出发</b> 没有直飞，多数经美国、欧洲或海湾转机。在美国转机也要先入境，需要 ESTA 或 C-1/B 签证。</p>
+  <p class="more">玩 3～5 天？<a href="/tools/day-route/">按天排路线</a> — 首尔之后坐 KTX・飞机・渡轮去釜山或济州；两座城市都在<a href="/free/">同一份 109 处</a>里。</p>
+      </div>
+      <!-- KTB-P5:DEP:END -->
     </li>
 
     <li class="ktb-jn-stage">
@@ -658,18 +739,21 @@ footer a{color:#4d6b64}
         </li>
         <li class="ktb-jn-card">
           <p class="ktb-jn-ct">出闸前就有网</p>
-          <p class="ktb-jn-cs">不用找 SIM 卡店、不用排队。Klook 的 $1.59 是纯流量。KKday 这一款是 LG U+ 纯流量 eSIM：原价 $4.91，现在 85 折 $4.17，扫凭证上的 QR 码即可开通；同一商品页另有含 010 韩国号码的方案，要在 LG U+ 机场柜台领取并现场登记，原价 $13.59，85 折 $11.55 起。</p>
+          <p class="ktb-jn-cs">不用找 SIM 卡店、不用排队。Klook 的 $1.59 是纯流量。KKday 这一款是 LG U+ 纯流量 eSIM：原价 $4.91，现在 85 折 $4.17，扫凭证上的 QR 码即可开通；同一商品页另有含 010 韩国号码的方案，要在 LG U+ 机场柜台领取并现场登记，原价 $13.58，85 折 $11.55 起。</p>
           <div class="ktb-jn-btns">
             <a class="ktb-jn-b primary" href="https://klook.tp.st/u8L6UsVN" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">出闸就有网&nbsp;↗</b><span class="ktb-jn-v">$1.59 起 · 纯流量 · Klook</span></a>
             <a class="ktb-jn-b" href="https://kkday.tp.st/4xkMpqcj" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">落地就开的便宜流量&nbsp;↗</b><span class="ktb-jn-v">LG U+ 纯流量 eSIM · 原价 $4.91（85 折 $4.17）· KKday</span></a>
             <a class="ktb-jn-b" href="https://airalo.tp.st/xsyqoCch" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">Airalo eSIM（无限流量套餐）&nbsp;↗</b><span class="ktb-jn-v">3～30 天无限流量・Airalo</span></a>
           </div>
+          <!--P5-SF:esim--><p class="ktb-jn-fine"><b>为什么价格和英文版写的 $1.59 不一样？</b> 不是同一件商品：$1.59 是 Klook 那档纯流量卡（不含韩国号码，价格随天数与流量变）；这里标的是 LG U+ 无限流量 eSIM，$4.17 起、扫 QR 码开通，含 010 号码的方案要在 LG U+ 机场柜台领取、$11.55 起。中国购买的 iPhone 不支持 eSIM（港澳版只有 iPhone 12 mini／SE2／XS 支持），Pixel・OPPO 也不行，买前先确认机型。</p><!--/P5-SF:esim-->
         </li>
         <li class="ktb-jn-card wide">
           <p class="ktb-jn-ct">到酒店到底多少钱</p>
           <p class="ktb-jn-cs">刷卡前先算：直达还是普通车到你的站，再加上这几天 T-money 的总额。</p>
           <a class="ktb-jn-tool" data-lang="cn" href="/tools/subway-cost-calc/"><b>机场 → 你的酒店：时间与票价&nbsp;↗</b><span>气候卡 vs 巴士 1 秒判定 · 免注册</span></a>
           <div class="ktb-jn-btns one"><a class="ktb-jn-b" href="https://tp.st/UGLqaGLU" target="_blank" rel="noopener sponsored" data-ktb-partner="welcome-pickups"><b class="ktb-jn-l">提前预约接机（按出租车打表价）&nbsp;↗</b><span class="ktb-jn-v">一口价预付・英语司机 · Welcome Pickups</span></a></div>
+<!--P5-SF:pickups-->
+          <p class="ktb-sf">一个人旅行也安心 — 落地前就用名字订好，出关直接找名字牌，不用在深夜排出租车。</p><!--/P5-SF:pickups-->
         </li>
       </ul>
     </li>
@@ -720,6 +804,7 @@ footer a{color:#4d6b64}
             <a class="ktb-jn-b primary" href="https://creatrip.com/zh-CN/k-beauty?utm_source=AFF-2yll1an&amp;aff_id=AFF-2yll1an" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">K-Beauty・美发预约&nbsp;↗</b><span class="ktb-jn-v">护肤 · 美发 · 个人色彩 · Creatrip</span></a>
             <a class="ktb-jn-b" href="https://creatrip.com/zh-CN/spot/list?page=1&amp;category=352&amp;middleCategory=3081&amp;order=MOST_VIEWED_IN_A_MONTH&amp;direction=DESC&amp;utm_source=AFF-2yll1an&amp;aff_id=AFF-2yll1an" target="_blank" rel="noopener sponsored"><b class="ktb-jn-l">景福宫韩服租借&nbsp;↗</b><span class="ktb-jn-v">中文预约 · 韩服拍摄 · Creatrip</span></a>
           </div>
+          <!--P5-SF:creatrip-->          <p class="ktb-sf">一个人旅行也安心 — 出发前就订好店家与价格，不用到现场临时比价。</p><!--/P5-SF:creatrip-->
         </li>
       </ul>
       <p class="ktb-jn-qr-l">在电脑上看？扫一个，把票留在当天会带出门的手机上。</p>
@@ -786,12 +871,9 @@ footer a{color:#4d6b64}
       </summary>
       <div class="kf-body">
 
-
 <p class="crumb"><a href="/cheat-sheet/">← 首尔地铁・扫码・退税 一页通（现场版）</a></p>
 
 <p class="lead" style="margin:10px 0 12px">首尔攻略 — 韩国旅行实测指南（Korea Travel Bible）。这四个深页的数字，都是先收集中文・日文・英文旅行书与社区真的推荐的地方，再对照韩国官方与运营方页面（营业时间・休息日・票价・政策）逐项核对写下来的：落地太晚怎么进城、城际高铁怎么订、退税在哪退、扫码付不了那 30 秒怎么办。同名小红书账号也叫「<a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">首尔攻略</a>」。</p>
-
-
 
 <section id="subway">
   <h2><span class="n">＋</span>首尔地铁怎么坐？T-money 和气候同行卡买哪个？</h2>
@@ -814,7 +896,6 @@ footer a{color:#4d6b64}
   <a class="tcard" data-lang="cn" href="/tools/arrival-checklist/"><b>2 · 2026 入境清单</b><span>选国籍与入境日期，看 K-ETA 临时免签是否覆盖行程、电子入境卡何时提交（界面英文・西班牙文）。<b>临时免签只适用 22 个国家・地区；中国大陆护照不在名单内，需要办签证。</b></span></a>
   <a class="tcard" data-lang="cn" href="/tools/subway-cost-calc/"><b>3 · 机场与市内交通费用计算器</b><span>AREX・机场巴士・气候同行卡按天数与趟数算总价（界面可切换中文）。</span></a>
 </section>
-
 
   <section id="keta">
   <h2><span class="n">＋</span>2027 年去韩国还要 K-ETA 吗？电子入境卡怎么填？</h2>
@@ -866,8 +947,6 @@ footer a{color:#4d6b64}
 
   <p class="small" style="margin:6px 0 0">109 处、39 句韩语和全部工具都在上面这一处，全部免费；不需要注册，也不需要付款。</p>
 
-
-
 <section id="qr">
   <h2><span class="n">＋</span>这一页的二维码</h2>
   <p class="lead">线下分享或印在卡片上时，扫这一张就能回到本专题。</p>
@@ -878,14 +957,10 @@ footer a{color:#4d6b64}
       </div>
     </details>
 
-
   </div>
 
 <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
 <!-- KTB pass mounts (2093/2094): empty while PASS_MODE='off' -->
-
-
-
 
 <section class="ktb-lead-inline ktb-lead-quiet" id="free-checklist"><h2>韩国旅行检查清单（免费）</h2><p>抵达后的顺序、T-money 怎么选、第一个晚上怎么走，一页写完，发到邮箱。不用信用卡，也不用注册。</p><form class="ktb-lead" data-ktb-lead data-lang="cn" data-source="home" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
 <label class="ktb-lead-email"><span>电子邮箱</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
@@ -940,7 +1015,6 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   footer.ktb-legal b{font-weight:700}
   @media (max-width:420px){footer.ktb-legal{padding-left:16px;padding-right:16px;font-size:.79rem}footer.ktb-legal p{font-size:.79rem}}
 </style>
-
 
 <link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261215a">
 
