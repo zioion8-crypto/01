@@ -49,6 +49,16 @@ var numEl=chip?chip.querySelector('.kb-n'):null;
 var moreLink=bar?bar.querySelector('[data-saved-more]'):null;
 var planLink=bar?bar.querySelector('[data-saved-plan]'):null;
 var only=false;
+/* 2026-12-15 — "See all N saved on the map" was hard-wired to /hub/nearby/?saved=1,
+   so a Spanish, Japanese, Traditional or Simplified Chinese home sent the reader to
+   the English list. The language comes from the address, the same way the footer
+   label code reads it. */
+var LANGP=(function(){
+  var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1];
+  if(q) return q;
+  var m=location.pathname.match(/^\/(ja|tw|cn|es)(?:\/|$)/);
+  return m?m[1]:'en';
+})();
 
 function feedNos(){
   var m={},list=grid?grid.querySelectorAll('.ktb-fcard'):[];
@@ -79,11 +89,12 @@ function savedPaint(){
     if(moreLink){
       var tpl=moreLink.getAttribute(n===1?'data-tpl1':'data-tpl')||moreLink.getAttribute('data-tpl')||'';
       moreLink.textContent=tpl.replace('{n}',String(n));
-      moreLink.href='/hub/nearby/?saved=1';
+      moreLink.href=LANGP==='en'?'/hub/nearby/?saved=1':'/hub/nearby/'+LANGP+'/?saved=1';
     }
     if(planLink){
       var d=n<=3?1:(n<=8?3:7);
-      planLink.textContent=(planLink.getAttribute('data-tpl')||'').replace('{n}',String(d));
+      /* one day is singular in Spanish: the page can carry data-tpl1 for it */
+      planLink.textContent=(planLink.getAttribute(d===1?'data-tpl1':'data-tpl')||planLink.getAttribute('data-tpl')||'').replace('{n}',String(d));
       planLink.href='/tools/day-route/?mode=saved&days='+d;
     }
   }
