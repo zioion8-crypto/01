@@ -26,6 +26,7 @@
       hbGo: 'Open the 109 →',
       privacy: 'Privacy Policy', terms: 'Terms', about: 'About', contact: 'Contact',
       navA: 'Site information',
+      sitB: 'Booking — flight, bed, ride', sitP: 'The 109 places', sitT: 'All free tools',
       aff: '<b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on these affiliate links.',
       ads: '<b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.'
     },
@@ -36,6 +37,7 @@
       hbGo: 'Abrir los 109 →',
       privacy: 'Privacidad', terms: 'Condiciones', about: 'Quiénes somos', contact: 'Contacto',
       navA: 'Información del sitio',
+      sitB: 'Reservas: vuelo, hotel, transporte', sitP: 'Los 109 lugares', sitT: 'Todas las herramientas gratis',
       aff: '<b>Aviso de afiliación:</b> algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son enlaces de afiliado: si reservas desde uno, podemos ganar una pequeña comisión y el precio que pagas sigue siendo el mismo. Todo es gratis: los 109 lugares, las 39 frases en coreano, el archivo de mapa y todas las herramientas — sin pase, sin cuenta y sin pago. El sitio funciona con estos enlaces de afiliado.',
       ads: '<b>Sin scripts de publicidad:</b> este sitio no tiene red publicitaria ni escribe cookies de anuncios; ninguna página carga un script de anuncios. Se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la <a href="/privacy.html">política de privacidad</a>.'
     },
@@ -46,6 +48,7 @@
       hbGo: '109か所を開く →',
       privacy: 'プライバシーポリシー', terms: '利用規約', about: '運営について', contact: 'お問い合わせ',
       navA: 'サイト情報',
+      sitB: '予約（航空券・宿・交通）', sitP: '109か所のリスト', sitT: '無料ツール一覧',
       aff: '<b>アフィリエイト表記：</b>このページの一部の予約リンク（Klook・KKday・Trip.com・GetYourGuide・Creatrip・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに少額の手数料が入り、あなたの支払う価格は変わりません。すべて無料です。109か所、韓国語39フレーズ、地図ファイル、すべてのツール——パス不要・アカウント不要・支払い不要。運営はこのアフィリエイトリンクで成り立っています。',
       ads: '<b>広告スクリプトなし：</b>当サイトは広告ネットワークを持たず、広告Cookieも書きません。広告スクリプトを読み込むページはありません。アフィリエイトリンクで無料を続けており、各リンクにはスポンサー表示があります。詳細は<a href="/privacy.html">プライバシーポリシー</a>へ。'
     },
@@ -56,6 +59,7 @@
       hbGo: '打開 109 處 →',
       privacy: '隱私權政策', terms: '服務條款', about: '關於本站', contact: '聯絡我們',
       navA: '網站資訊',
+      sitB: '預訂（機票・住宿・交通）', sitP: '109 處地點', sitT: '全部免費工具',
       aff: '<b>聯盟連結說明：</b>本頁部分預訂連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）為聯盟連結，透過它們預訂時本站可能獲得少量佣金，你付的價格不變。全部免費：109 處、39 句韓語、地圖檔與所有工具——免通行證、免帳號、免付款。本站靠這些聯盟連結維持運作。',
       ads: '<b>沒有廣告腳本：</b>本站沒有廣告聯播網，也不寫廣告 Cookie，沒有任何頁面載入廣告腳本。網站靠聯盟連結維持免費，每個連結都標示為贊助。詳見<a href="/privacy.html">隱私權政策</a>。'
     },
@@ -66,6 +70,7 @@
       hbGo: '打开 109 处 →',
       privacy: '隐私政策', terms: '服务条款', about: '关于本站', contact: '联系我们',
       navA: '网站信息',
+      sitB: '预订（机票・住宿・交通）', sitP: '109 处地点', sitT: '全部免费工具',
       aff: '<b>联盟链接说明：</b>本页部分预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）为联盟链接，通过这些链接预订时本站可能获得少量佣金，你付的价格不变。全部免费：109 处、39 句韩语、地图文件与所有工具——免通行证、免账号、免付款。本站依靠这些联盟链接维持运营。',
       ads: '<b>没有广告脚本：</b>本站没有广告网络，也不写广告 Cookie，没有任何页面加载广告脚本。网站依靠联盟链接维持免费，每个链接都标注为赞助。详见<a href="/privacy.html">隐私政策</a>。'
     }
@@ -146,6 +151,16 @@
       for (var a = 0; a < as.length; a++) {
         var key = map[as[a].getAttribute('href')];
         if (key) as[a].textContent = s[key];
+      }
+      /* 2026-12-15 — the row under the legal text (Booking · The 109 places · All
+         free tools) is a third <p> that nothing painted, so it stayed English on
+         /tools/ and the other script screens in all five languages. Labelled by
+         href, like the four links above, so a new href is left alone. */
+      var smap = { '/hub/booking/': 'sitB', '/hub/nearby/': 'sitP', '/tools/': 'sitT' };
+      var sl = foot.querySelectorAll('p.ktb-sitenav a');
+      for (var q = 0; q < sl.length; q++) {
+        var sk = smap[sl[q].getAttribute('href')];
+        if (sk && s[sk]) sl[q].textContent = s[sk];
       }
       var ps = foot.querySelectorAll('p');
       if (ps.length) ps[0].innerHTML = s.aff;

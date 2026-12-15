@@ -45,8 +45,9 @@
     },
 
     setLang: function (l) {
-      /* 'es' has no interface strings of its own yet (the Spanish text lives in the
-         data, e.g. the per-market picks), so it is kept instead of falling back. */
+      /* Every screen has Spanish strings of its own since 2026-12-15 (es: in
+         lang.js), so es now renders like the other four; the guard stays for a
+         language that has no table yet. */
       if (!I18N[l] && l !== 'es') l = 'en';
       this._lang = l;
       this.set(KEY_LANG, l);
@@ -57,9 +58,6 @@
     applyLang: function () {
       var l = this._lang;
       var self = this;
-      /* Spanish has no interface strings of its own on these screens yet: the page
-         chrome renders in English while the Spanish content (the per-market picks on
-         /hub/nearby/) is Spanish, so the document says es rather than en. */
       document.documentElement.lang = (l === 'zh' ? 'zh-Hant' : (l === 'cn' ? 'zh-Hans'
         : (l === 'ja' ? 'ja' : (l === 'es' ? 'es' : 'en'))));
 
