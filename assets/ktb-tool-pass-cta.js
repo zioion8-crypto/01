@@ -32,7 +32,15 @@
   if (window.KTB_TOOL_CTA) return;
 
   var KML = '/free/Korea_Local_Guide_Spots_109.kml';
-  var LIST = '/hub/nearby/';
+  /* 2026-12-15 (P3-CROSSLINK): this block is painted in the reader's language, but
+     its 109-places button always opened the English list — a Spanish reader who
+     tapped "Abrir los 109" landed on the English page. Every language has its own
+     static list, so the href follows the same language as the label. */
+  var LISTS = {
+    en: '/hub/nearby/', ja: '/hub/nearby/ja/', tw: '/hub/nearby/tw/',
+    cn: '/hub/nearby/cn/', es: '/hub/nearby/es/'
+  };
+  function listHref() { return LISTS[lang()] || LISTS.en; }
 
   var L = {
     en: {
@@ -268,7 +276,7 @@
         '<p class="ktpc-h">' + esc(t.h) + '</p>' +
         '<p class="ktpc-s">' + esc(sub) + '</p>' +
         '<div class="ktpc-t">' +
-        '<a class="ktpc-b rec" href="' + LIST + '" data-ktb-tool="' + esc(tool) +
+        '<a class="ktpc-b rec" href="' + listHref() + '" data-ktb-tool="' + esc(tool) +
         '" data-ktb-placement="tool-' + esc(tool) + '-free-list"><b>' + esc(g.listBtn) +
         '</b><small>' + esc(g.listNote) + '</small></a>' +
         '<a class="ktpc-b" href="' + KML + '" download="Korea_Local_Guide_Spots_109.kml"' +

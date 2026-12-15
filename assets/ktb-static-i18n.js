@@ -89,6 +89,13 @@
     return 'en';
   }
 
+  /* A hub screen switches language in place and never touches the address, so ?lang=
+     in the URL is only the first guess: after a switch the <html lang> the page sets
+     is the live answer. Reading the address forever would paint the banner and the
+     footer in the language the page was opened in (2026-12-15). */
+  var live = null;
+  function current() { return live || lang(); }
+
   /* The two blocks as the page shipped them: switching back to English puts them back,
      so ES → EN does not leave the Spanish banner and footer painted over the English
      ones (2026-12-15). A page that is opened in a non-English language is captured with
@@ -97,12 +104,13 @@
   var original = null;
   function capture() {
     if (original) return;
-    if (lang() !== 'en') { original = { hb: null, foot: null, navA: null }; return; }
+    if (current() !== 'en') { original = { hb: null, hbHref: null, foot: null, navA: null }; return; }
     var hb = document.querySelector('.ktb-hb');
     var foot = document.querySelector('footer.ktb-legal');
     var nav = foot ? foot.querySelector('nav') : null;
     original = {
       hb: hb ? hb.innerHTML : null,
+      hbHref: hb ? hb.getAttribute('href') : null,
       foot: foot ? foot.innerHTML : null,
       navA: nav ? nav.getAttribute('aria-label') : null
     };
@@ -110,7 +118,12 @@
   function restore() {
     var hb = document.querySelector('.ktb-hb');
     var foot = document.querySelector('footer.ktb-legal');
-    if (hb && original.hb != null) hb.innerHTML = original.hb;
+    if (hb && original.hb != null) {
+      hb.innerHTML = original.hb;
+      /* the banner's href sits on the <a> itself, so putting the markup back does
+         not put the address back — ES → EN has to undo that one by hand. */
+      if (original.hbHref != null) hb.setAttribute('href', original.hbHref);
+    }
     if (foot && original.foot != null) {
       foot.innerHTML = original.foot;
       var nav = foot.querySelector('nav');
@@ -118,10 +131,34 @@
     }
   }
 
+  /* 2026-12-15 (P3-CROSSLINK): the banner and the footer row were painted in the
+     reader's language while their hrefs stayed English, so a reader on /tools/?lang=cn
+     who tapped 「109 处地点」 landed on the English list. The two hubs that keep a
+     static page per language now follow the language of the label. /tools/ has one
+     address (?lang= is disallowed in robots.txt), so it keeps its href.
+     Matched by path, so a link added later is left alone. */
+  function localizeHref(a, L) {
+    var href = a.getAttribute('href');
+    if (!href) return;
+    var m = String(href).match(/^(\/hub\/(?:nearby|booking)\/)(?:(?:en|ja|tw|cn|es)\/)?$/);
+    if (!m) return;
+    a.setAttribute('href', L === 'en' ? m[1] : m[1] + L + '/');
+  }
+  /* run on every paint, at both exits: the banner anchor survives a footer restore
+     (its href is on the <a> itself, not inside the markup being put back), so the
+     address has to be set from the language each time rather than trusted to be
+     whatever the previous language left there. */
+  function localizeAll(L) {
+    var hb = document.querySelector('.ktb-hb');
+    if (hb) localizeHref(hb, L);
+    var as = document.querySelectorAll('footer.ktb-legal p.ktb-sitenav a');
+    for (var i = 0; i < as.length; i++) localizeHref(as[i], L);
+  }
+
   function paint() {
-    var L = lang(), s = S[L] || S.en;
+    var L = current(), s = S[L] || S.en;
     capture();
-    if (L === 'en') { restore(); if (original.foot != null) return; }
+    if (L === 'en') { restore(); if (original.foot != null) { localizeAll(L); return; } }
 
     var hb = document.querySelector('.ktb-hb');
     if (hb) {
@@ -159,20 +196,30 @@
       var smap = { '/hub/booking/': 'sitB', '/hub/nearby/': 'sitP', '/tools/': 'sitT' };
       var sl = foot.querySelectorAll('p.ktb-sitenav a');
       for (var q = 0; q < sl.length; q++) {
-        var sk = smap[sl[q].getAttribute('href')];
+        /* the label is looked up by the address, and the address now changes with the
+           language, so strip a language segment first — otherwise a second switch
+           (ES → CN) finds no key and leaves the Spanish label in place. */
+        var raw = sl[q].getAttribute('href') || '';
+        var base = raw.replace(/\/(?:en|ja|tw|cn|es)\/$/, '/');
+        var sk = smap[raw] || smap[base];
         if (sk && s[sk]) sl[q].textContent = s[sk];
       }
       var ps = foot.querySelectorAll('p');
       if (ps.length) ps[0].innerHTML = s.aff;
       if (ps.length > 1) ps[1].innerHTML = s.ads;
     }
+    localizeAll(L);
   }
 
   function boot() {
+    live = lang();
     paint();
     if (window.MutationObserver) {
-      new MutationObserver(paint).observe(document.documentElement,
-        { attributes: true, attributeFilter: ['lang'] });
+      new MutationObserver(function () {
+        var l = (document.documentElement.getAttribute('lang') || '').toLowerCase();
+        if (LANGS[l]) live = LANGS[l];
+        paint();
+      }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint);
   }

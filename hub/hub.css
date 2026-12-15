@@ -148,7 +148,16 @@ li.spot h3 .topen{font:inherit;color:inherit;background:none;border:0;padding:0;
   text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
 li.spot h3 .topen:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
 li.spot.locked{cursor:pointer}
-.spot .top{display:flex;align-items:center;gap:8px;margin:0 0 5px}
+.spot .top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 5px;min-width:0}
+/* 2026-12-15 (P2-NB-JA-CN-OVERFLOW): the list is two columns from 360 px, so a card
+   is about 168 px wide, and the badge row could neither shrink nor wrap — a nowrap
+   flag ("📖 日本語ソース 2 件") plus the 40 px heart was wider than the card, so the
+   heart stepped 25 px outside it and the whole page scrolled sideways at 390 px. Now
+   the label that does not fit drops to a second line inside the same row (the heart
+   keeps the corner and the label stays whole), and anything still too wide is
+   clipped inside the row instead of pushing the page open. */
+.spot .top > .cat{flex:0 0 auto}
+.spot .top > .pk-flag,.spot .top > .dist{min-width:0;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto}
 .cat{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--brand);background:var(--okbg);
   border:1px solid #cfe6da;border-radius:999px;padding:2px 8px;white-space:nowrap}
 .dist{margin-left:auto;font-size:12px;font-weight:800;color:var(--warn);background:var(--warnbg);border:1px solid #f0d3c2;

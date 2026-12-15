@@ -1014,6 +1014,11 @@ function exitLinks(){
      2026-12-14) and #exitFree / #exitPaid are not in this page's markup. */
   var n=document.getElementById("nsMap");
   if(n)n.setAttribute("href",NEARBY[lang]||NEARBY.en);
+  /* 2026-12-15 (P3-CROSSLINK): this page carries its own i18n and does not load
+     assets/ktb-static-i18n.js, so the 109-places banner under the card kept its
+     English href — the Spanish label opened the English list. */
+  var hbs=document.querySelectorAll("a.ktb-hb");
+  for(var i=0;i<hbs.length;i++)hbs[i].setAttribute("href",NEARBY[lang]||NEARBY.en);
 }
 
 var HEART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 1.4 0 2.8.7 3.7 1.9 1.1-1.2 2.4-1.9 3.8-1.9 2.5 0 4.5 2 4.5 4.6 0 3.8-3.8 7-7.8 10.3-.22.2-.5.3-.8.3z"/></svg>';
@@ -1395,7 +1400,7 @@ window.addEventListener("hashchange",function(){
   <p><b data-i18n="lfAdsT">No ad scripts:</b> <span data-i18n="lfAds">this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the</span> <a href="/privacy.html" data-i18n="lfPrivL">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tool-pass-cta.js?v=20261215a" defer></script>
+<script src="/assets/ktb-tool-pass-cta.js?v=20261215b" defer></script>
 <!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
      any more (robots.txt disallows the query). The language the reader last read is
      remembered in this browser by assets/ktb-lang-link.js, and the tool reads it
