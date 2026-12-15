@@ -287,7 +287,7 @@
      Until the file arrives (or if it never does) every card keeps the checked
      date it shipped with, so nothing on the page claims a state it cannot know. */
   function loadOpenNow() {
-    fetch(DATA + 'home-open.json?v=20261215a')
+    fetch(DATA + 'home-open.json?v=20261215f')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.open = {};
