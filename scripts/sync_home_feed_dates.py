@@ -168,7 +168,8 @@ NOTE_RULES = [
                       r'(\d{4}-\d{2}-\d{2})(）)', 'note_cn'),
     ('es/index.html', r'(\d+)( revisados a diario y los otros )(\d+)( puntos de calle cada semana '
                       r'\(último )(\d{4}-\d{2}-\d{2})(\))', 'note_es'),
-    # /en/ — the pass card's "101 re-checked daily, the other 8 weekly"
+    # /en/ — "105 re-checked daily, the other 4 weekly" (the numbers move with the pass;
+    # the pair was 101 + 8 until 14 Dec 2026, and this line explains the pattern, not the values)
     ('en/index.html', r'(\d+)( re-checked daily, the other )(\d+)( weekly)', 'note_en_counts'),
     # / — its meta description repeats both numbers and the date
     ('index.html', r'(Last checked )(\d{4}-\d{2}-\d{2})( \()(\d+)( places daily, the other )'
