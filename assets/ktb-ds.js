@@ -105,6 +105,11 @@
     if (raw) {
       try { o = JSON.parse(raw); } catch (e) { o = null; }
     }
+    /* 2026-12-15 — scripts/gen_pages.py ships the rule list itself in data-rules
+       ([{d,m,r},…]) while this file expected an object with a .rule member, so
+       every hour-based card on the /near/ pages read "Closed now" all day and only
+       the always-open ones looked right. Both shapes are accepted now. */
+    if (Array.isArray(o)) o = { rule: o };
     if (!o) { card.__rules = null; return null; }
     o.always = card.getAttribute('data-always') === '1';
     o.x = (card.getAttribute('data-x') || '').split(',').filter(function (s) { return s !== ''; }).map(Number);

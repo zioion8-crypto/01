@@ -1483,7 +1483,7 @@ def closure_page(lang, path, p, alts, data, all_closure):
 # rules the live badge is computed from — so a card cannot disagree with
 # /hub/nearby/.
 # ---------------------------------------------------------------------------
-DS_VER = "20261215e"
+DS_VER = "20261215g"
 _HERE = os.path.dirname(os.path.abspath(__file__))
 RICH_DIR = os.path.join(_HERE, "..", "hub", "data", "rich")
 HOPEN_PATH = os.path.join(_HERE, "..", "hub", "data", "home-open.json")
