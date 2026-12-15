@@ -1260,6 +1260,14 @@
 
     el.list.innerHTML = rows.slice(0, st.shown).map(card).join('');
     el.empty.hidden = rows.length !== 0;
+    /* 2026-12-15 — the saved filter with nothing saved yet showed the generic
+       "no place matches these filters", which read as if the filters were wrong.
+       The reason is that no heart has been tapped, so the empty line says that
+       instead and points at the heart on a card. */
+    if (el.empty) {
+      el.empty.textContent = (st.savedOnly && !Object.keys(st.favs).length)
+        ? T('nb.emptySaved') : T('nb.empty');
+    }
     el.more.hidden = rows.length <= st.shown;
     if (!el.more.hidden) {
       el.more.textContent = T('nb.more', { n: Math.min(12, rows.length - st.shown), left: rows.length - st.shown });
