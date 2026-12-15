@@ -248,7 +248,7 @@ footer a{color:var(--brand);font-weight:600}
     <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tool</div></div>
     <h1 data-i18n="h1">Korean cards to show: taxi, pharmacy, Olive Young</h1>
     <p data-i18n="sub">Tap what you need and hold up the phone. The Korean line is large enough for the driver, the pharmacist or the counter to read from a step away.</p>
-    <p class="ds-off"><span aria-hidden="true">✓</span> <span data-i18n="offB">No signal needed while this page is open</span></p>
+    <p class="ds-off"><span aria-hidden="true">✓</span> <span data-i18n="offB">Once this page has loaded, the cards work without a signal</span></p>
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
 </header>
@@ -527,11 +527,11 @@ var P=[
 /* stage 2 (#112016): the situation buttons, the saved/recent rows, the allergy
    door and the offline badge. Kept apart from T so the existing copy stays. */
 var EXTRA3={
-  en:{sitFoodS:"order · allergy",sitTaxiS:"address · stop here",sitBusS:"does this bus go…",sitPharmS:"a symptom, at the counter",sitShopS:"products · tax refund",favT:"Your saved lines",recT:"Used a moment ago",allergyB:"Allergy card",allergyS:"One tap · show it before you order",offB:"No signal needed while this page is open",favAdd:"Save this line",spotN:"{name} — this is the line to show here."},
-  ja:{sitFoodS:"注文・アレルギー",sitTaxiS:"住所・ここで停車",sitBusS:"このバスは…",sitPharmS:"症状をカウンターで",sitShopS:"商品・免税",favT:"保存したフレーズ",recT:"最近使ったフレーズ",allergyB:"アレルギーカード",allergyS:"1タップ・注文前に見せる",offB:"この画面を開いている間は通信なしで使えます",favAdd:"このフレーズを保存",spotN:"{name} — ここで見せるフレーズです。"},
-  tw:{sitFoodS:"點餐・過敏",sitTaxiS:"地址・在這裡停",sitBusS:"這班車到…嗎",sitPharmS:"症狀・櫃檯",sitShopS:"商品・退稅",favT:"收藏的句子",recT:"最近使用",allergyB:"過敏卡",allergyS:"1 鍵・點餐前先給對方看",offB:"開著這個畫面時不需要網路",favAdd:"收藏這句",spotN:"{name} — 在這裡要給對方看的句子。"},
-  cn:{sitFoodS:"点餐・过敏",sitTaxiS:"地址・在这里停",sitBusS:"这趟车到…吗",sitPharmS:"症状・柜台",sitShopS:"商品・退税",favT:"收藏的句子",recT:"最近使用",allergyB:"过敏卡",allergyS:"1 键・点餐前先给对方看",offB:"开着这个画面时不需要网络",favAdd:"收藏这句",spotN:"{name} — 在这里要给对方看的句子。"},
-  es:{sitFoodS:"pedir · alergia",sitTaxiS:"dirección · pare aquí",sitBusS:"¿este bus va a…?",sitPharmS:"un síntoma, en el mostrador",sitShopS:"productos · devolución de IVA",favT:"Tus frases guardadas",recT:"Usadas hace poco",allergyB:"Tarjeta de alergia",allergyS:"Un toque · enséñala antes de pedir",offB:"Sin conexión mientras esta página siga abierta",favAdd:"Guardar esta frase",spotN:"{name} — estas son las frases que se enseñan aquí."}
+  en:{sitFoodS:"order · allergy",sitTaxiS:"address · stop here",sitBusS:"does this bus go…",sitPharmS:"a symptom, at the counter",sitShopS:"products · tax refund",favT:"Your saved lines",recT:"Used a moment ago",allergyB:"Allergy card",allergyS:"One tap · show it before you order",offB:"Once this page has loaded, the cards work without a signal",favAdd:"Save this line",spotN:"{name} — this is the line to show here."},
+  ja:{sitFoodS:"注文・アレルギー",sitTaxiS:"住所・ここで停車",sitBusS:"このバスは…",sitPharmS:"症状をカウンターで",sitShopS:"商品・免税",favT:"保存したフレーズ",recT:"最近使ったフレーズ",allergyB:"アレルギーカード",allergyS:"1タップ・注文前に見せる",offB:"この画面は読み込み後、通信なしで使えます",favAdd:"このフレーズを保存",spotN:"{name} — ここで見せるフレーズです。"},
+  tw:{sitFoodS:"點餐・過敏",sitTaxiS:"地址・在這裡停",sitBusS:"這班車到…嗎",sitPharmS:"症狀・櫃檯",sitShopS:"商品・退稅",favT:"收藏的句子",recT:"最近使用",allergyB:"過敏卡",allergyS:"1 鍵・點餐前先給對方看",offB:"這個畫面載入後，不需要網路也能用",favAdd:"收藏這句",spotN:"{name} — 在這裡要給對方看的句子。"},
+  cn:{sitFoodS:"点餐・过敏",sitTaxiS:"地址・在这里停",sitBusS:"这趟车到…吗",sitPharmS:"症状・柜台",sitShopS:"商品・退税",favT:"收藏的句子",recT:"最近使用",allergyB:"过敏卡",allergyS:"1 键・点餐前先给对方看",offB:"这个画面加载后，不需要网络也能用",favAdd:"收藏这句",spotN:"{name} — 在这里要给对方看的句子。"},
+  es:{sitFoodS:"pedir · alergia",sitTaxiS:"dirección · pare aquí",sitBusS:"¿este bus va a…?",sitPharmS:"un síntoma, en el mostrador",sitShopS:"productos · devolución de IVA",favT:"Tus frases guardadas",recT:"Usadas hace poco",allergyB:"Tarjeta de alergia",allergyS:"Un toque · enséñala antes de pedir",offB:"Con la página ya cargada, las tarjetas funcionan sin conexión",favAdd:"Guardar esta frase",spotN:"{name} — estas son las frases que se enseñan aquí."}
 };
 var T = {
 en:{kicker:"Korea Travel Bible · free tool",h1:"Korean cards to show: taxi, bus, pharmacy, Olive Young",
@@ -542,7 +542,7 @@ z1:"Which stop are you getting off at?",z2:"Say it on the bus",z3:"Top up the ca
 busTipB:"Tap on at the front door, tap off at the back door",
 emptyBus:"Nothing picked yet. Choose your stop, a line for the driver, or the top-up line for the counter.",
 busNote:"A blue or green bus is ₩1,500 a ride with a card, and 183 of Seoul's 396 city bus routes no longer take cash at all — charge the card before you board. Cash and card cost the same for one ride; the transfer discount only works when you also tap off.",busMore:"Top up: cash only — what works with a foreign card",
-tabsLabel:"Card type",destCardSub:"Take me to this address",
+tabsLabel:"Card type",destCardSub:"Take me to this address",destCardName:"Take me to this place",
 t1:"Where to?",t2:"Say it to the driver",p1:"What do you need?",p2:"Say this too",b1:"Skin and products",b2:"At the counter",
 destLabel:"Paste the Korean address or place name",destPh:"서울 성동구 연무장길 12",
 destHint:"Copy the Korean name from Naver Map or your booking and paste it here. The card prints it in large type, so the driver does not have to lean in to read your screen. The text stays on your phone.",
@@ -598,7 +598,7 @@ z1:"¿En qué parada te bajas?",z2:"Dilo en el autobús",z3:"Recarga la tarjeta 
 busTipB:"Marca al subir por la puerta delantera y al bajar por la trasera",
 emptyBus:"Nada elegido todavía. Elige tu parada, una frase para el conductor o la de recarga para el mostrador.",
 busNote:"El bus azul o verde cuesta ₩1.500 por viaje con tarjeta, y 183 de las 396 líneas urbanas de Seúl ya no aceptan efectivo: lleva la tarjeta cargada antes de subir. Efectivo y tarjeta cuestan lo mismo en un viaje; el descuento por transbordo solo funciona si también marcas al bajar.",busMore:"Recargar: solo efectivo — qué funciona con una tarjeta extranjera",
-tabsLabel:"Tipo de tarjeta",destCardSub:"Lléveme a esta dirección",
+tabsLabel:"Tipo de tarjeta",destCardSub:"Lléveme a esta dirección",destCardName:"Lléveme a este lugar",
 t1:"¿A dónde vamos?",t2:"Díselo al taxista",p1:"¿Qué necesitas?",p2:"Di esto también",b1:"Piel y productos",b2:"En el mostrador",
 destLabel:"Pega la dirección o el nombre en coreano",destPh:"서울 성동구 연무장길 12",
 destHint:"Copia el nombre en coreano de Naver Map o de tu reserva y pégalo aquí: la tarjeta lo muestra en letra grande, así el taxista no tiene que acercarse a tu pantalla. El texto se queda en tu teléfono.",
@@ -654,7 +654,7 @@ z1:"どの停留所で降りますか",z2:"バスの中で伝える",z3:"カー�
 busTipB:"乗るときは前の扉、降りるときは後ろの扉でタッチ",
 emptyBus:"まだ何も選ばれていません。降りる停留所、運転手に伝える一言、チャージの一言から選んでください。",
 busNote:"青・緑のバスは交通カードで₩1,500。ソウル市内396路線のうち183路線は現金を一切受け付けません。乗る前にカードをチャージしておいてください。1回の運賃は現金もカードも同じですが、乗り継ぎ割引は降りるときのタッチが必要です。",busMore:"チャージは現金のみ——海外カードで使える方法",
-tabsLabel:"カードの種類",destCardSub:"この住所までお願いします",
+tabsLabel:"カードの種類",destCardSub:"この住所までお願いします",destCardName:"この場所までお願いします",
 t1:"どこまで行きますか",t2:"運転手に伝える",p1:"何が必要ですか",p2:"これも伝える",b1:"肌・商品",b2:"レジで",
 destLabel:"韓国語の住所・店名を貼り付け",destPh:"서울 성동구 연무장길 12",
 destHint:"Naver Map や予約画面の韓国語の名前をコピーしてここに貼ると、カードに大きく出ます。運転手があなたの画面を覗き込まなくて済みます。入力した文字は端末の外に出ません。",
@@ -710,7 +710,7 @@ z1:"要在哪一站下車？",z2:"在公車上說",z3:"到櫃檯儲值",
 busTipB:"上車刷前門、下車刷後門",
 emptyBus:"還沒選任何項目。選下車的站、要跟司機說的話，或櫃檯儲值那句。",
 busNote:"藍色、綠色公車用交通卡一趟₩1,500；首爾396條市區公車路線中有183條完全不收現金——上車前先儲好卡。單趟現金和卡片同價，但轉乘優惠要在下車時也刷卡才算。",busMore:"儲值只收現金——國外卡能用的方式",
-tabsLabel:"卡片種類",destCardSub:"請到這個地址",
+tabsLabel:"卡片種類",destCardSub:"請到這個地址",destCardName:"請到這個地方",
 t1:"要去哪裡",t2:"跟司機說",p1:"需要什麼",p2:"也一起說",b1:"肌膚·商品",b2:"結帳時",
 destLabel:"貼上韓文地址或店名",destPh:"서울 성동구 연무장길 12",
 destHint:"從 Naver Map 或訂房畫面複製韓文名稱貼在這裡，卡片就會用大字顯示，司機不必湊近看你的螢幕。輸入的文字不會離開手機。",
@@ -766,7 +766,7 @@ z1:"要在哪一站下车？",z2:"在公交上说",z3:"到柜台充值",
 busTipB:"上车刷前门、下车刷后门",
 emptyBus:"还没选任何项目。选下车站、要对司机说的话，或柜台充值那句。",
 busNote:"蓝色、绿色公交刷交通卡一趟₩1,500；首尔396条市区公交线路中有183条完全不收现金——上车前先充好卡。单趟现金和卡片同价，但换乘优惠要在下车时也刷卡才算。",busMore:"充值只收现金——国外卡能用的方式",
-tabsLabel:"卡片类型",destCardSub:"请到这个地址",
+tabsLabel:"卡片类型",destCardSub:"请到这个地址",destCardName:"请到这个地方",
 t1:"要去哪里",t2:"跟司机说",p1:"需要什么",p2:"也一起说",b1:"肌肤·商品",b2:"结账时",
 destLabel:"粘贴韩文地址或店名",destPh:"서울 성동구 연무장길 12",
 destHint:"从 Naver Map 或订单页面复制韩文名称粘贴到这里，卡片就会用大字显示，司机不必凑近看你的屏幕。输入的文字不会离开手机。",
@@ -1093,10 +1093,17 @@ function spotDeepLink(){
     var q = new URLSearchParams(location.search);
     var no = parseInt(q.get("spot") || "", 10);
     var nm = q.get("name") || "";
+    var ad = q.get("addr") || "";
     var tb = q.get("tab") || "";
     if (!no && !nm) return;
     if (tb && TABS.indexOf(tb) > -1 && tb !== tab) setTab(tb, {});
-    if (nm && destEl) destEl.value = nm;
+    /* 2026-12-15 — the driver needs a street address, and a place name is not one.
+       When the place has a street address it fills the card (gloss: "Take me to this
+       address"); otherwise the Korean place name does (gloss: "Take me to this
+       place"). The card used to print the Korean name under "이 주소로 가 주세요"
+       and repeat the same name in the note underneath. */
+    if (ad && destEl) { destEl.value = ad; destIsAddr = true; }
+    else if (nm && destEl) { destEl.value = nm; destIsAddr = false; }
     var note = document.getElementById("spotNote");
     function show(label){
       if (!note || !label) return;
@@ -1104,6 +1111,8 @@ function spotDeepLink(){
       note.innerHTML = "📍 <b>" + esc(label) + "</b> " + esc(t("spotN").replace("{name}", "").trim());
       render();
     }
+    /* the destination line already carries the name or address — no second printing */
+    if (destEl && destEl.value) { render(); return; }
     if (nm) { show(nm); return; }
     fetch("/hub/data/spots.json")
       .then(function(r){ return r.json(); })
@@ -1172,6 +1181,7 @@ function selectedList(){
   return out;
 }
 
+var destIsAddr = false;
 function destText(){return (tab==="taxi"&&destEl)?destEl.value.trim():"";}
 
 function render(){
@@ -1190,7 +1200,9 @@ function render(){
        address, in the same block, so the sentence read like a second line of the
        destination. It is a gloss of 이 주소로 가 주세요, so it now sits beside that
        line and the address stands on its own. */
-    html+='<div class="destline"><div class="lab">이 주소로 가 주세요 <span class="gloss">('+esc(t("destCardSub"))+
+    var koLine = destIsAddr ? "이 주소로 가 주세요" : "이곳으로 가 주세요";
+    var glKey = destIsAddr ? "destCardSub" : "destCardName";
+    html+='<div class="destline"><div class="lab">'+koLine+' <span class="gloss">('+esc(t(glKey))+
     ')</span></div><div class="addr">'+esc(dt)+"</div></div>";
   }
   list.forEach(function(p){

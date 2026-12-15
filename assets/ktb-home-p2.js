@@ -62,8 +62,18 @@
   /* ---------- the open state of one place ---------- */
   function nthOf(day, wd) { return Math.ceil(day / 7); }
 
+  /* 2026-12-15 — an operator's dated closure (home-open.json nf/nt), the same
+     window /hub/nearby/ and the /near/ cards already respect. Without it Darangswi
+     Oreum read OPEN on a day its own card said entry was banned. */
+  function noticeToday(s, now) {
+    if (!s || !s.nf) return false;
+    var ds = now.year + '-' + (now.month < 10 ? '0' : '') + now.month + '-' + (now.day < 10 ? '0' : '') + now.day;
+    return ds >= s.nf && ds <= (s.nt || s.nf);
+  }
+
   function stateOf(s, now) {
     if (!s || s.st === 'varies') return { st: 'varies' };
+    if (noticeToday(s, now)) return { st: 'closed', notice: true };
     var closed = false, i;
     if (s.x && s.x.length && s.x.indexOf(now.wd) > -1) closed = true;
     if (!closed && s.xm && s.xm.length) {
@@ -100,6 +110,7 @@
   /* strings the page did not ship (only the runtime needs them) */
   var T = {
     en: { open: 'OPEN', opens: 'Opens {t}', closed: 'Closed now', solo: '1인 OK', soloTag: 'Solo OK',
+          notice: 'CLOSED \u00b7 NOTICE',
           photo: 'Photo spot', night: 'Night OK', rain: 'Rain proof',
           route: 'Make tonight\'s route', savedOne: '{n} saved', savedMany: '{n} saved',
           title: 'Tonight\'s route', naver: 'Naver Map', copy: 'Copy share link', copied: 'Link copied',
@@ -107,6 +118,7 @@
           nav: 'Opens a Naver Map search result — start walking directions with the Directions button inside the Naver Map app.',
           openN: '{n} of 109', soloN: '{n} solo-friendly', all: 'All 109 places' },
     ja: { open: '営業中', opens: '{t} 開店', closed: '営業時間外', soloTag: 'お一人様OK',
+          notice: '休み・告知',
           photo: 'フォトスポット', night: '夜も安心', rain: '雨でもOK',
           route: '今夜のルートを作る', savedOne: '{n}件保存', savedMany: '{n}件保存',
           title: '今夜のルート', naver: 'Naverマップ', copy: '共有リンクをコピー', copied: 'リンクをコピーしました',
@@ -114,6 +126,7 @@
           nav: 'Naverマップの検索結果が開きます。実際の経路案内はNaverマップアプリの「ルート」から開始してください。',
           openN: '109か所中 {n}', soloN: 'お一人様OK {n}か所', all: '109か所すべて' },
     tw: { open: '營業中', opens: '{t} 開始營業', closed: '目前休息', soloTag: '一人也可',
+          notice: '休息・公告',
           photo: '拍照點', night: '晚上安心', rain: '雨天可',
           route: '排今晚的路線', savedOne: '已存 {n} 處', savedMany: '已存 {n} 處',
           title: '今晚路線', naver: 'Naver 地圖', copy: '複製分享連結', copied: '已複製連結',
@@ -121,6 +134,7 @@
           nav: '開啟 Naver 地圖的搜尋結果；實際導航請在 Naver 地圖 App 按「路線」開始。',
           openN: '109 處中 {n} 處', soloN: '一人也可 {n} 處', all: '109 處全部' },
     cn: { open: '营业中', opens: '{t} 开门', closed: '现在休息', soloTag: '一人也能吃',
+          notice: '休息・公告',
           photo: '拍照点', night: '晚上安心', rain: '雨天可',
           route: '排今晚的路线', savedOne: '已存 {n} 处', savedMany: '已存 {n} 处',
           title: '今晚路线', naver: 'Naver 地图', copy: '复制分享链接', copied: '已复制链接',
@@ -128,6 +142,7 @@
           nav: '打开 Naver 地图的搜索结果；实际导航请在 Naver 地图 App 点「路线」开始。',
           openN: '109 处中 {n} 处', soloN: '一人也能吃 {n} 处', all: '109 处全部' },
     es: { open: 'ABIERTO', opens: 'Abre {t}', closed: 'Cerrado ahora', soloTag: 'Para uno',
+          notice: 'CERRADO · AVISO',
           photo: 'Para fotos', night: 'De noche también', rain: 'A prueba de lluvia',
           route: 'Armar la ruta de esta noche', savedOne: '{n} guardado', savedMany: '{n} guardados',
           title: 'Ruta de esta noche', naver: 'Naver Map', copy: 'Copiar enlace', copied: 'Enlace copiado',
@@ -156,6 +171,11 @@
       if (s && s.solo) solo++;
       if (st.st === 'open') { openInFeed++; }
       if (!badge) return;
+      if (st.st === 'closed' && st.notice) {
+        badge.setAttribute('data-st', 'closed');
+        badge.textContent = t.notice;
+        return;
+      }
       if (st.st === 'open') {
         badge.setAttribute('data-st', 'open');
         badge.textContent = '● ' + t.open;

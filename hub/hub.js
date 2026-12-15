@@ -51,6 +51,10 @@
       if (!I18N[l] && l !== 'es') l = 'en';
       this._lang = l;
       this.set(KEY_LANG, l);
+      /* 2026-12-15 — the tools and the hub screens learn the choice the other way
+         round too: a reader who switches language here and then opens a tool keeps
+         it. The tools' key is a plain string, and their Traditional code is 'tw'. */
+      try { localStorage.setItem('ktb.lang', l === 'zh' ? 'tw' : l); } catch (e) {}
       this.applyLang();
       if (typeof this.onLangChange === 'function') this.onLangChange();
     },
@@ -375,7 +379,8 @@
     get: function (k, d) {
       try {
         var v = localStorage.getItem(k);
-        return v === null ? d : JSON.parse(v);
+        if (v === null) return d;
+        try { return JSON.parse(v); } catch (e) { return v; }
       } catch (e) { return d; }
     },
     set: function (k, v) {

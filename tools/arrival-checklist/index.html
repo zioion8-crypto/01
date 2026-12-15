@@ -772,7 +772,11 @@ function shareAnswer(){
 }
 
 var lang="en";
-try{var q=(location.search.match(/[?&]lang=(en|es|cn)\b/)||[])[1]||(function(){try{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|es|cn)$/.test(s)?s:'';}catch(e){return '';}})();
+try{var q=(location.search.match(/[?&]lang=(en|es|cn|ja|tw)\b/)||[])[1]||(function(){try{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|es|cn|ja|tw)$/.test(s)?s:'';}catch(e){return '';}})();
+/* 2026-12-15 — this checklist has three tables (English, Spanish, Simplified
+   Chinese); Traditional is read as Simplified rather than dropped to English, and
+   a Japanese reader gets the English one, which is the only table here. */
+if(q==="tw")q="cn";if(q==="ja")q="en";
 if(q)lang=q;else{var nl=(navigator.language||"").toLowerCase();if(nl.indexOf("es")===0)lang="es";else if(nl.indexOf("zh")===0)lang="cn";}}catch(e){}
 
 function t(k){return (T[lang]&&T[lang][k])||T.en[k]||"";}
@@ -849,7 +853,11 @@ function paintI18n(){
       outLinks[ol].setAttribute("href","/hub/nearby/"+(lang==="en"?"":(lang==="cn"?"cn/":lang+"/"))+oh.replace(/^\/hub\/nearby\/(ja|tw|es|cn)\//,""));
       continue;
     }
-    outLinks[ol].setAttribute("href",lang==="en"?oh:oh+(oh.indexOf("?")>-1?"&":"?")+"lang="+lang);
+    outLinks[ol].setAttribute("href",oh);
+    /* 2026-12-15 (P0-1) — a ?lang= URL is the shape robots.txt disallows, so the
+       language now rides on the anchor (data-lang) and assets/ktb-lang-link.js
+       remembers it on the tap; the tools read the stored value. */
+    if(lang!=="en")outLinks[ol].setAttribute("data-lang",lang);
   }
   exitLinks();
   var pk=document.querySelectorAll("#pick button span");

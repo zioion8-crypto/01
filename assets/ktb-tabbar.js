@@ -171,13 +171,17 @@
 
   /* The label on a tab is the reader's choice: store it before the page it opens
      reads it. assets/ktb-lang-link.js does the same for ordinary links; the bar
-     writes the key itself because it is the one script on nearly every page. */
+     writes the key itself because it is the one script on nearly every page.
+     2026-12-15 — ktbhub.lang.v1 is hub.js's key and hub.js reads it with
+     JSON.parse (and calls Traditional 'zh'), so it is written that way here too;
+     a bare "ja" made hub.js fall back to English. */
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[data-lang]') : null;
     if (!a) return;
+    var l = a.getAttribute('data-lang');
     try {
-      localStorage.setItem('ktb.lang', a.getAttribute('data-lang'));
-      localStorage.setItem('ktbhub.lang.v1', a.getAttribute('data-lang'));
+      localStorage.setItem('ktb.lang', l);
+      localStorage.setItem('ktbhub.lang.v1', JSON.stringify(l === 'tw' ? 'zh' : l));
     } catch (err) { }
   }, true);
 

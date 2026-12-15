@@ -1369,7 +1369,10 @@
       badge = '<span class="ds-st ds-st--opens">' +
         H.esc(T('nb.ds.opens').replace('{t}', hhmm(os.at))) + '</span>';
     } else if (os && os.st === 'closed') {
-      badge = '<span class="ds-st ds-st--closed">' + T('nb.ds.closed') + '</span>';
+      /* 2026-12-15 — a dated operator notice is not "closed now": the badge names
+         the notice, and below the hours line says it is today's exception, so a
+         card that also says "24 hours" no longer reads as a contradiction. */
+      badge = '<span class="ds-st ds-st--closed">' + T(os.notice ? 'nb.ds.notice' : 'nb.ds.closed') + '</span>';
     } else {
       badge = '<span class="ds-st">\u2713 ' + H.esc(s.verified || '') + '</span>';
     }
@@ -1389,6 +1392,7 @@
     if (d != null && isFinite(d)) tags += '<span class="ds-tag">' + H.esc(H.dist(d)) + '</span>';
 
     var hrs = hoursText(row);
+    if (hrs && os && os.st === 'closed' && os.notice) hrs = T('nb.ds.closedH', { h: hrs });
     var meta = grpName(s.grp) + ' \u00b7 ' + cityName(s.city) + (hint ? ' \u00b7 ' + hint : '');
 
     return '<li class="spot ds-card' + (cl ? ' shut ds-card--shut' : '') + '" data-no="' + s.no +

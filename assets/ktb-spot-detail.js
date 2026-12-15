@@ -457,8 +457,15 @@
   function barHTML(s) {
     var on = favs().indexOf(Number(s.no)) >= 0;
     var kr = krName(s);
-    var order = '/tools/order-card/?spot=' + s.no + '&tab=' + orderTabOf(s.cat) +
-      (kr ? '&name=' + encodeURIComponent(kr) : '');
+    /* 2026-12-15 — the taxi tab asks the driver to take you to "this address", so a
+       place with a street address hands that address over; only a place without one
+       falls back to the Korean name (and the card says "this place" there). */
+    var tabOf = orderTabOf(s.cat);
+    var street = addrOf(s) || '';
+    if (!/^\d/.test(street)) street = '';
+    var order = '/tools/order-card/?spot=' + s.no + '&tab=' + tabOf +
+      (kr ? '&name=' + encodeURIComponent(kr) : '') +
+      (tabOf === 'taxi' && street ? '&addr=' + encodeURIComponent(street) : '');
     var out = '<div class="ds-sd-bar">';
     if (s.naver) out += '<a class="ds-sd-act" href="' + esc(s.naver) + '" target="_blank" rel="noopener"><span aria-hidden="true">📍</span>' + esc(T2('barMap')) + '</a>';
     out += '<button type="button" class="ds-sd-act ds-sd-fav2" data-sd-fav2="' + s.no + '" aria-pressed="' + on + '">' +

@@ -33,18 +33,23 @@
 
   var T = {
     en: { open: '● Open now', opens: 'Opens {t}', closed: 'Closed now', unk: 'Check hours',
+          notice: '\u26d4 Closed \u00b7 notice', closedH: '{h} \u2014 closed today by the operator\u2019s notice',
           soloTag: 'Solo OK', saved: 'Saved', save: 'Save', openN: '{n} open right now',
           feedAll: 'All {n} places', feedSolo: 'Solo OK · {n} places', feedOpen: 'Open now · {n}' },
     ja: { open: '● 営業中', opens: '{t} 開店', closed: '営業時間外', unk: '営業時間を確認',
+          notice: '\u26d4 \u4f11\u307f\u30fb\u544a\u77e5', closedH: '{h} \u2014 \u672c\u65e5\u306f\u904b\u55b6\u8005\u306e\u544a\u77e5\u3067\u4f11\u307f',
           soloTag: 'お一人様OK', saved: '保存済み', save: '保存', openN: '今 {n} か所が営業中',
           feedAll: '全 {n} か所', feedSolo: 'お一人様OK · {n} か所', feedOpen: '営業中 · {n}' },
     tw: { open: '● 營業中', opens: '{t} 開門', closed: '目前休息', unk: '請確認營業時間',
+          notice: '\u26d4 \u4f11\u606f\u30fb\u516c\u544a', closedH: '{h} \u2014 \u4eca\u5929\u4f9d\u71df\u904b\u8005\u516c\u544a\u4f11\u5712',
           soloTag: '一人也可', saved: '已存', save: '儲存', openN: '現在 {n} 處營業中',
           feedAll: '全部 {n} 處', feedSolo: '一人也可 · {n} 處', feedOpen: '營業中 · {n}' },
     cn: { open: '● 营业中', opens: '{t} 开门', closed: '现在休息', unk: '请确认营业时间',
+          notice: '\u26d4 \u4f11\u606f\u30fb\u516c\u544a', closedH: '{h} \u2014 \u4eca\u5929\u4f9d\u8fd0\u8425\u65b9\u516c\u544a\u5173\u95ed',
           soloTag: '一人也能吃', saved: '已存', save: '保存', openN: '现在 {n} 处营业中',
           feedAll: '全部 {n} 处', feedSolo: '一人也能吃 · {n} 处', feedOpen: '营业中 · {n}' },
     es: { open: '● Abierto', opens: 'Abre {t}', closed: 'Cerrado ahora', unk: 'Mira el horario',
+          notice: '\u26d4 Cerrado \u00b7 aviso', closedH: '{h} \u2014 hoy cerrado por aviso del operador',
           soloTag: 'Para uno', saved: 'Guardado', save: 'Guardar', openN: 'Ahora {n} abiertos',
           feedAll: 'Los {n} lugares', feedSolo: 'Para uno · {n} lugares', feedOpen: 'Abiertos · {n}' }
   };
@@ -112,7 +117,7 @@
 
   function stateOf(card, now) {
     var s = readRules(card);
-    if (noticeShut(card, now)) return { st: 'closed' };
+    if (noticeShut(card, now)) return { st: 'closed', notice: true };
     if (!s) return { st: 'unk' };
     var i;
     if (s.x && s.x.length && s.x.indexOf(now.wd) > -1) return { st: 'closed' };
@@ -184,8 +189,21 @@
       badge.classList.remove('ds-st--opens', 'ds-st--closed', 'ds-st--unknown');
       if (st.st === 'open') { badge.textContent = t.open; }
       else if (st.st === 'opens') { badge.textContent = t.opens.replace('{t}', hhmm(st.at)); badge.classList.add('ds-st--opens'); }
-      else if (st.st === 'closed') { badge.textContent = hrs ? t.closed : t.unk; badge.classList.add('ds-st--closed'); }
+      else if (st.st === 'closed') {
+        /* 2026-12-15 — a dated closure notice is not "closed now": the card's hours
+           line may say "24 hours". The badge names the notice and the hours line
+           says it is today's exception, so the two no longer contradict. */
+        badge.textContent = st.notice ? t.notice : (hrs ? t.closed : t.unk);
+        badge.classList.add('ds-st--closed');
+      }
       else { badge.textContent = t.unk; badge.classList.add('ds-st--unknown'); }
+      if (st.notice && hrs) {
+        var hEl = c.querySelector('.ds-card-hours');
+        if (hEl && !hEl.getAttribute('data-notice-set')) {
+          hEl.setAttribute('data-notice-set', '1');
+          hEl.textContent = t.closedH.replace('{h}', hEl.textContent);
+        }
+      }
     });
     Array.prototype.forEach.call(document.querySelectorAll('[data-ds-open-n]'), function (el) {
       el.textContent = String(open);

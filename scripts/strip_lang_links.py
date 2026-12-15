@@ -34,8 +34,10 @@ HOME = {"en": "/", "ja": "/ja/", "tw": "/tw/", "cn": "/cn/", "es": "/es/"}
 # The two hub screens that have one address per language (hub.js langbar "paths").
 PATHED = {"/hub/nearby/", "/hub/booking/"}
 # A target that only speaks some of the five languages: a label it cannot honour is
-# not written (arrival-checklist exists in English and Spanish only).
-LIMITED = {"/tools/arrival-checklist/": {"en", "es"}}
+# not written. arrival-checklist has English, Spanish and Simplified Chinese tables
+# (Japanese and Traditional are not written); since 2026-12-15 the Chinese one is
+# linked as data-lang="cn" instead of being dropped.
+LIMITED = {"/tools/arrival-checklist/": {"en", "es", "cn"}}
 ORIGIN = "https://koreatravelbible.com"
 SCRIPT_TAG = '<script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>'
 

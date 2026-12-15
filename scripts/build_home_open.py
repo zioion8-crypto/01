@@ -38,6 +38,17 @@ RICH = ROOT / 'hub/data/rich'
 SPOTS = ROOT / 'hub/data/spots.json'
 OUT = ROOT / 'hub/data/home-open.json'
 
+# 2026-12-15 — a pin that *is* the night market. The card's name, photo and tip all
+# describe the evening lane, while the covered day market it sits in keeps its own
+# 07:00-21:00. Reading the union of both windows made the badge say "open now" at
+# 11:39 beside an hours line that says the night market starts at 18:00 (the 繁體
+# retest flagged exactly that). The badge now answers for the night market, and the
+# hours line names the day market separately.
+NIGHT_PIN = {
+    33: [{'m': [11, 12, 1, 2, 3, 4], 'd': None, 'r': [[1080, 1440]]},
+         {'m': [5, 6, 7, 8, 9, 10], 'd': None, 'r': [[1140, 1440]]}],
+}
+
 DAYS = {'mon': 1, 'tue': 2, 'wed': 3, 'thu': 4, 'fri': 5, 'sat': 6, 'sun': 0}
 MONTHS = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'may': 5, 'jun': 6,
           'jul': 7, 'aug': 8, 'sep': 9, 'oct': 10, 'nov': 11, 'dec': 12}
@@ -151,6 +162,18 @@ def parse_rules(hours: str):
             continue
         # a range written as 24:00 closes at midnight
         ranges = [[s, 1440 if e == 0 and s > 0 else e] for s, e in ranges]
+        # 2026-12-15 — an overnight range ("18:00-02:00", a bar or a night market)
+        # ends on the next calendar day. It used to be dropped as "ends before it
+        # starts", which made the place closed all evening; it is now the two
+        # windows it really is: 18:00-24:00 today and 00:00-02:00 tomorrow.
+        split = []
+        for s, e in ranges:
+            if e and e < s:
+                split.append([s, 1440])
+                split.append([0, e])
+            else:
+                split.append([s, e])
+        ranges = split
         # "dinner last order 21:00" style noise is filtered by the day/month context:
         # only keep ranges that end after they start
         ranges = [r for r in ranges if r[1] > r[0] or r[1] == 1440]
@@ -240,15 +263,25 @@ def main() -> int:
         rich = doc.get('rich') or {}
         hours = ((rich.get('hours') or {}).get('en') or '')
         st, rules, mono = parse_rules(hours)
+        if no in NIGHT_PIN:
+            st, rules, mono = 'ok', NIGHT_PIN[no], True
         stats[st] += 1
         if st == 'varies':
             varies.append((no, hours))
         s = spots[no]
         x, xm = closed_days(((rich.get('closed') or {}).get('en') or ''))
         solo = 1 if ((rich.get('soloDining') or {}).get('ok') is True) else 0
+        # 2026-12-15 — an operator's dated closure (spots.json "notice") travels with
+        # the row, so the home's badge can be shut on the day the notice covers the
+        # same way /hub/nearby/ already does. Without it Darangswi Oreum read "open"
+        # on a day its own card said entry was banned.
+        notice = s.get('notice') if isinstance(s.get('notice'), dict) else None
+        nf = notice.get('from') if (notice and notice.get('kind') == 'closure') else None
+        nt = (notice.get('to') or notice.get('from')) if nf else None
         out.append({
             'no': no, 'st': st, 'rule': rules, 'mono': 1 if mono else 0, 'x': x, 'xm': xm,
             'solo': solo, 'night': 1 if s.get('night') else 0, 'rain': 1 if s.get('rain') else 0,
+            'nf': nf, 'nt': nt,
             'cat': s.get('cat') or '',
             'en': s.get('en') or '', 'ja': s.get('ja') or s.get('en') or '',
             'tw': s.get('zh') or s.get('en') or '', 'cn': s.get('cn') or s.get('en') or '',

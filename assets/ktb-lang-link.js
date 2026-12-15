@@ -20,8 +20,12 @@
    an old ?lang= link still wins, and a first visit with no choice behind it still
    follows the browser. Storage is this browser only — nothing leaves the device.
 
-   Key: ktb.lang (the legacy hub key ktbhub.lang.v1 is written alongside, so the
-   hub screens keep their own memory working unchanged). */
+   Key: ktb.lang, a plain string (the tools read it that way). The hub screens keep
+   their own memory in ktbhub.lang.v1, which hub.js reads with JSON.parse — so that
+   key is written JSON-encoded here, exactly as hub.js writes it. Until 2026-12-15
+   this file stored a bare "ja" in it, JSON.parse threw, and every arrival from
+   /ja/, /es/, /tw/ or /cn/ landed on /hub/speak/, /hub/around/ and the tools in
+   English. */
 (function () {
   if (window.KTB_LANG) return;
 
@@ -30,7 +34,7 @@
   var OK = /^(en|ja|tw|cn|es)$/;
 
   function norm(v) {
-    v = String(v || '').toLowerCase().replace(/_/g, '-');
+    v = String(v || '').toLowerCase().replace(/["']/g, '').replace(/_/g, '-');
     if (v === 'zh' || v === 'zh-hant' || v === 'zh-tw' || v === 'zh-hk') return 'tw';
     if (v === 'zh-hans' || v === 'zh-cn' || v === 'zh-sg') return 'cn';
     return OK.test(v) ? v : '';
@@ -52,7 +56,8 @@
     if (!l) return;
     try {
       localStorage.setItem(KEY, l);
-      localStorage.setItem(LEGACY, l);
+      /* hub.js: JSON.parse of ktbhub.lang.v1, and its "Traditional" code is 'zh' */
+      localStorage.setItem(LEGACY, JSON.stringify(l === 'tw' ? 'zh' : l));
     } catch (e) {}
   }
 
