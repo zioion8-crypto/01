@@ -55,7 +55,10 @@ L = {
         transit='/tools/seoul-transit-map/?lang=en', alerts='/en/alerts/',
         order='/tools/order-card/?lang=en', order_s='Order card',
         date='SEOUL · 14 DEC', h1tpl='{n} places open right now', h1static='Places open right now',
-        h1k='Seoul · Busan · Jeju · 109 places, all free',
+        h1k='Seoul · Busan · Jeju · 109 checked places, all free',
+        basis=('Open now = the hours each place publishes, at <b data-p2-clock '
+               'style="font-weight:700;color:#5a5346">—</b> Seoul time &mdash; re-read every morning for 105 places, '
+               'weekly for the 4 street anchors.'),
         solo_b='Solo OK · no minimum order', solo_s='Counter seats · one person can order',
         tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
         ph='Where to today?', search='Search',
@@ -79,7 +82,9 @@ L = {
         transit='/tools/seoul-transit-map/?lang=ja', alerts='/ja/alerts/',
         order='/tools/order-card/?lang=ja', order_s='注文シート',
         date='ソウル · 12月14日', h1tpl='{n}か所 いま営業中', h1static='いま営業中',
-        h1k='ソウル・釜山・済州 109か所・すべて無料',
+        h1k='ソウル・釜山・済州 109か所（確認済み）・すべて無料',
+        basis=('「いま営業中」＝各店が公開している営業時間をソウル時間で判定したものです &mdash; '
+               '105か所は毎朝、路上アンカー4か所は毎週読み直しています。'),
         solo_b='お一人様OK・最低注文なし', solo_s='カウンター席・1人で注文できます',
         tile1='いま営業中', tile2='行き方', tile3='話し方', tile2s='路線図', tile3s='39フレーズ',
         ph='今日はどこへ行きますか？', search='検索',
@@ -103,7 +108,9 @@ L = {
         transit='/tools/seoul-transit-map/?lang=tw', alerts='/tw/alerts/',
         order='/tools/order-card/?lang=tw', order_s='點餐卡',
         date='首爾 · 12月14日', h1tpl='現在營業 {n} 處', h1static='現在營業中',
-        h1k='首爾・釜山・濟州 109 處・全部免費',
+        h1k='首爾・釜山・濟州 109 處（已查核）・全部免費',
+        basis=('「現在營業中」＝各店公開的營業時間，以首爾時間判斷 &mdash; '
+               '109 處中 105 處每天早上重讀，其餘 4 處街邊點位每週一次。'),
         solo_b='一人也能吃・無低消', solo_s='吧台座位・一個人也能點',
         tile1='現在營業', tile2='怎麼去', tile3='怎麼說', tile2s='路線圖', tile3s='39 句',
         ph='今天想去哪裡？', search='搜尋',
@@ -126,7 +133,9 @@ L = {
         transit='/tools/seoul-transit-map/?lang=cn', alerts='/cn/alerts/',
         order='/tools/order-card/?lang=cn', order_s='点餐卡',
         date='首尔 · 12月14日', h1tpl='现在营业 {n} 处', h1static='现在营业中',
-        h1k='首尔・釜山・济州 109 处・全部免费',
+        h1k='首尔・釜山・济州 109 处（已核验）・全部免费',
+        basis=('「现在营业中」＝各店公开的营业时间，按首尔时间判断 &mdash; '
+               '109 处中 105 处每天早上重读，其余 4 处街边点位每周一次。'),
         solo_b='一人也能吃・无低消', solo_s='吧台座位・一个人也能点',
         tile1='现在营业', tile2='怎么去', tile3='怎么说', tile2s='线路图', tile3s='39 句',
         ph='今天想去哪里？', search='搜索',
@@ -149,7 +158,9 @@ L = {
         transit='/tools/seoul-transit-map/?lang=es', alerts='/es/alerts/',
         order='/tools/order-card/?lang=es', order_s='Tarjeta de pedido',
         date='SEÚL · 14 DIC', h1tpl='{n} lugares abiertos ahora', h1static='Abiertos ahora',
-        h1k='Seúl · Busan · Jeju · 109 lugares, gratis',
+        h1k='Seúl · Busan · Jeju · 109 lugares comprobados, gratis',
+        basis=('«Abiertos ahora» = el horario que publica cada lugar, en hora de Seúl &mdash; '
+               '105 lugares se releen cada mañana y los otros 4 puntos de calle, cada semana.'),
         solo_b='Para uno · sin mínimo', solo_s='Barra · puedes pedir solo',
         tile1='Abierto ahora', tile2='Cómo llegar', tile3='Qué decir', tile2s='Mapa', tile3s='39 frases',
         ph='¿Adónde vamos hoy?', search='Buscar',
@@ -237,6 +248,7 @@ def build_header(d: dict, spots: dict, rich: dict) -> str:
     <button type="button" class="p2-sw" role="switch" aria-checked="false" aria-label="{esc(d['solo_b'])}" data-p2-solo></button>
   </div>
   <nav class="p2-tiles" aria-label="{esc(d['tile1'])} · {esc(d['tile2'])} · {esc(d['tile3'])}">{tiles}</nav>
+  <p class="p2-basis" style="margin:7px 0 0;font-size:11.6px;line-height:1.45;color:#7a6f60">{d['basis']}</p>
   <form class="kh-search" action="{d['nearby']}" method="get" role="search">
     <span class="kh-s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4 4"/></svg></span>
     <input type="search" name="q" id="ktbQ" placeholder="{esc(d['ph'])}" aria-label="{esc(d['ph'])}" autocomplete="off">
@@ -347,7 +359,10 @@ L_EN_EDITION = dict(
     transit='/tools/seoul-transit-map/?lang=en', alerts='/en/alerts/',
     order='/tools/order-card/?lang=en', order_s='Order card',
     date='SEOUL · 14 DEC', h1tpl='{n} places open right now', h1static='Places open right now',
-    h1k='Seoul, without the guesswork — 109 places, all free',
+    h1k='Seoul, without the guesswork — 109 checked places, all free',
+    basis=('Open now = the hours each place publishes, at <b data-p2-clock '
+           'style="font-weight:700;color:#5a5346">—</b> Seoul time &mdash; re-read every morning for 105 places, '
+           'weekly for the 4 street anchors.'),
     solo_b='Solo OK · no minimum order', solo_s='Counter seats · one person can order',
     tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
     ph='Where to today?', search='Search',
