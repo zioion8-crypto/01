@@ -459,17 +459,23 @@ def build(lang: str) -> str:
 <script>
 /* 2026-12-15 (P2-1) — an old ?lang= link to this hub used to leave the body in English
    while only the bottom bar switched language. Each edition has its own address now, so
-   the link is sent there before anything is painted. The parameter is not forwarded:
-   robots.txt disallows /*?lang=, and the address itself names the language. */
+   the link is sent there. The parameter is not forwarded: robots.txt disallows ?lang=,
+   and the address itself names the language. It runs once the document has parsed —
+   the same moment hub.js sends /hub/nearby/?lang=es to /hub/nearby/es/ — because a
+   navigation started while the head is still being parsed is dropped by the browser. */
 (function () {{
-  var m = location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/i);
-  if (!m) return;
-  var l = m[1].toLowerCase();
-  var rest = location.search.replace(/^[?]/, '').split('&').filter(function (p) {{
-    return p && !/^lang=(en|ja|tw|cn|es)$/i.test(p);
-  }}).join('&');
-  var path = l === 'en' ? '/hub/booking/' : '/hub/booking/' + l + '/';
-  location.replace(path + (rest ? '?' + rest : '') + location.hash);
+  function go() {{
+    var m = location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/i);
+    if (!m) return;
+    var l = m[1].toLowerCase();
+    var rest = location.search.replace(/^[?]/, '').split('&').filter(function (p) {{
+      return p && !/^lang=(en|ja|tw|cn|es)$/i.test(p);
+    }}).join('&');
+    var path = l === 'en' ? '/hub/booking/' : '/hub/booking/' + l + '/';
+    location.replace(path + (rest ? '?' + rest : '') + location.hash);
+  }}
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
+  else go();
 }})();
 </script>
 {ga}
