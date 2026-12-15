@@ -221,38 +221,72 @@
     g.restore();
   }
 
-  /* ---- the Taegukgi, drawn (an emoji would break on half the phones) ---- */
-  function taegukField(g, fx, fy, fw, fh) {
-    g.fillStyle = '#fff'; g.fillRect(fx, fy, fw, fh);
-    var cx = fx + fw / 2, cy = fy + fh / 2, tr = fh * 0.255;
+  /* ---- the Taegukgi, drawn to the construction in 국기법 (2026-12-16 #115006) ----
+     Flag 3:2; the taegeuk's diameter is half the height and its axis sits at
+     atan(2/3) = 33.69°, red above the axis, blue below, the S made of two
+     semicircles of radius R/2 meeting at the centre. Trigrams, from the official
+     figure: 건 upper-left (three solid), 감 upper-right (broken-solid-broken),
+     리 lower-left (solid-broken-solid), 곤 lower-right (three broken). An emoji
+     would break on half the phones, so this is drawn.
+     Geometry is in the official 144 x 96 unit space, scaled to the badge. */
+  var TG_AX = Math.atan2(2, 3); /* 33.69006752598 deg */
+
+  function tgTaeguk(g, R) {
+    /* red disc, then the blue as ONE closed path — bottom arc, the right
+       semicircle up, the left semicircle down — so no straight chord is ever
+       filled and no hairline shows across the disc */
+    g.beginPath(); g.arc(0, 0, R, 0, Math.PI * 2);
+    g.fillStyle = '#cd2e3a'; g.fill();
+    g.beginPath();
+    g.arc(0, 0, R, Math.PI, 0, true);
+    g.arc(R / 2, 0, R / 2, 0, -Math.PI, true);
+    g.arc(-R / 2, 0, R / 2, 0, Math.PI, false);
+    g.closePath(); g.fillStyle = '#0047a0'; g.fill();
+  }
+
+  /* three bars of the 144 x 96 space: 24 long, 4 thick, 6 apart, i.e. 2 between */
+  function tgBars(g, x0, pattern) {
+    g.lineWidth = 4; g.lineCap = 'butt'; g.strokeStyle = '#0f0f0f';
+    for (var i = 0; i < 3; i++) {
+      var x = x0 + i * 6;
+      g.beginPath();
+      if (pattern[i]) { g.moveTo(x, -12); g.lineTo(x, 12); g.stroke(); }
+      else {
+        g.moveTo(x, -12); g.lineTo(x, -1); g.stroke();
+        g.beginPath(); g.moveTo(x, 1); g.lineTo(x, 12); g.stroke();
+      }
+    }
+  }
+
+  function tgTrigram(g, x0, rot, pattern) {
+    g.save(); g.rotate(rot); tgBars(g, x0, pattern); g.restore();
+  }
+
+  /* the flag field, centred on (cx, cy), 3:2, height h in pixels */
+  function drawTaegeukgi(g, cx, cy, h) {
+    var s = h / 96;
     g.save();
-    g.beginPath(); g.arc(cx, cy, tr, 0, Math.PI * 2); g.clip();
-    g.fillStyle = '#cd2e3a'; g.fillRect(cx - tr, cy - tr, tr * 2, tr);
-    g.fillStyle = '#0047a0'; g.fillRect(cx - tr, cy, tr * 2, tr);
-    g.beginPath(); g.arc(cx, cy - tr / 2, tr / 2, 0, Math.PI * 2); g.fillStyle = '#0047a0'; g.fill();
-    g.beginPath(); g.arc(cx, cy + tr / 2, tr / 2, 0, Math.PI * 2); g.fillStyle = '#cd2e3a'; g.fill();
+    g.translate(cx, cy); g.scale(s, s);
+    g.fillStyle = '#fff'; g.fillRect(-72, -48, 144, 96);
+    g.save(); g.rotate(TG_AX); tgTaeguk(g, 24); g.restore();
+    tgTrigram(g, -50, TG_AX, [1, 1, 1]);    /* 건 upper-left  */
+    tgTrigram(g, 38, TG_AX, [0, 0, 0]);     /* 곤 lower-right */
+    tgTrigram(g, -50, -TG_AX, [1, 0, 1]);   /* 리 lower-left  */
+    tgTrigram(g, 38, -TG_AX, [0, 1, 0]);    /* 감 upper-right */
     g.restore();
-    /* the four trigrams, each three bars, rotated to the flag's diagonals */
-    var L1 = fh * 0.27, th = Math.max(1.2, fh * 0.036), gp = th * 1.3;
-    [[fx + fw * 0.185, fy + fh * 0.19, -45, 1], [fx + fw * 0.815, fy + fh * 0.19, 45, 0],
-      [fx + fw * 0.185, fy + fh * 0.81, 45, 0], [fx + fw * 0.815, fy + fh * 0.81, -45, 0]]
-      .forEach(function (s) {
-        g.save(); g.translate(s[0], s[1]); g.rotate(s[2] * Math.PI / 180);
-        g.fillStyle = '#1b1b1b';
-        for (var i = -1; i <= 1; i++) {
-          var by = i * (th + gp) - th / 2;
-          if (s[3]) g.fillRect(-L1 / 2, by, L1, th);
-          else { g.fillRect(-L1 / 2, by, L1 * 0.40, th); g.fillRect(L1 * 0.10, by, L1 * 0.40, th); }
-        }
-        g.restore();
-      });
   }
 
   function drawFlag(g, x, y, w, h) {
-    whiteBadge(g, x, y, w, h, Math.min(w, h) * 0.13);
-    g.save(); rr(g, x, y, w, h, Math.min(w, h) * 0.13); g.clip();
-    var p = h * 0.11;
-    taegukField(g, x + p, y + p, w - 2 * p, h - 2 * p);
+    var rad = Math.min(w, h) * 0.13;
+    whiteBadge(g, x, y, w, h, rad);
+    g.save(); rr(g, x, y, w, h, rad); g.clip();
+    var fh = h - Math.min(w, h) * 0.17;
+    if (fh * 1.5 > w - Math.min(w, h) * 0.17) fh = (w - Math.min(w, h) * 0.17) / 1.5;
+    var fw = fh * 1.5;
+    drawTaegeukgi(g, x + w / 2, y + h / 2, fh);
+    /* the field is white on a white badge: a hairline keeps its edge readable */
+    rr(g, x + w / 2 - fw / 2, y + h / 2 - fh / 2, fw, fh, fh * 0.045);
+    g.strokeStyle = 'rgba(46,42,38,.12)'; g.lineWidth = Math.max(1, h * 0.006); g.stroke();
     g.restore();
   }
 
@@ -1028,6 +1062,7 @@
   window.KTBPostcard = {
     open: open, close: close,
     isOpen: function () { return !!(el && !el.back.hidden); },
-    _render: renderCard
+    _render: renderCard,
+    _taegeukgi: drawTaegeukgi
   };
 })();
