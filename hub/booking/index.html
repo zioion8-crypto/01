@@ -2,27 +2,12 @@
 <html lang="en" data-lang-lock="en">
 <head>
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
 <script>
-/* 2026-12-15 (P2-1) — an old ?lang= link to this hub used to leave the body in English
-   while only the bottom bar switched language. Each edition has its own address now, so
-   the link is sent there. The parameter is not forwarded: robots.txt disallows ?lang=,
-   and the address itself names the language. It runs once the document has parsed —
-   the same moment hub.js sends /hub/nearby/?lang=es to /hub/nearby/es/ — because a
-   navigation started while the head is still being parsed is dropped by the browser. */
-(function () {
-  function go() {
-    var m = location.search.match(/[?&]lang=(en|ja|tw|cn|es)/i);
-    if (!m) return;
-    var l = m[1].toLowerCase();
-    var rest = location.search.replace(/^[?]/, '').split('&').filter(function (p) {
-      return p && !/^lang=(en|ja|tw|cn|es)$/i.test(p);
-    }).join('&');
-    var path = l === 'en' ? '/hub/booking/' : '/hub/booking/' + l + '/';
-    location.replace(path + (rest ? '?' + rest : '') + location.hash);
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
-  else go();
-})();
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
 <script>
@@ -265,6 +250,28 @@ document.addEventListener("click",function(e){
     lang:a.getAttribute("data-lang")||document.documentElement.lang,
     page_path:location.pathname});}catch(err){}
 },true);
+})();
+</script>
+<script>
+/* 2026-12-15 (P2-1) — an old ?lang= link to this hub used to leave the body in English
+   while only the bottom bar switched language. Each edition has its own address now, so
+   the link is sent there. The parameter is not forwarded: robots.txt disallows ?lang=,
+   and the address itself names the language. It runs once the document has parsed —
+   the same moment hub.js sends /hub/nearby/?lang=es to /hub/nearby/es/ — because a
+   navigation started while the head is still being parsed is dropped by the browser. */
+(function () {
+  function go() {
+    var m = location.search.match(/[?&]lang=(en|ja|tw|cn|es)/i);
+    if (!m) return;
+    var l = m[1].toLowerCase();
+    var rest = location.search.replace(/^[?]/, '').split('&').filter(function (p) {
+      return p && !/^lang=(en|ja|tw|cn|es)$/i.test(p);
+    }).join('&');
+    var path = l === 'en' ? '/hub/booking/' : '/hub/booking/' + l + '/';
+    location.replace(path + (rest ? '?' + rest : '') + location.hash);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
+  else go();
 })();
 </script>
 </body>
