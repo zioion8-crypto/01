@@ -202,6 +202,10 @@
     if (tile) tile.textContent = t.openN.replace('{n}', String(open));
     var sub = document.querySelector('[data-p2-soloN]');
     if (sub) sub.textContent = t.soloN.replace('{n}', String(solo));
+    /* 2026-12-15 — the "open now" count states its basis: the clock it was read at.
+       Without the time the badge reads as a shop's own sign, not our arithmetic. */
+    var ck = document.querySelector('[data-p2-clock]');
+    if (ck) ck.textContent = ('0' + Math.floor(now.mins / 60)).slice(-2) + ':' + ('0' + (now.mins % 60)).slice(-2);
     var dt = document.querySelector('[data-p2-date]');
     if (dt) {
       try {

@@ -248,7 +248,7 @@ footer a{color:var(--brand);font-weight:600}
     <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tool</div></div>
     <h1 data-i18n="h1">Korean cards to show: taxi, pharmacy, Olive Young</h1>
     <p data-i18n="sub">Tap what you need and hold up the phone. The Korean line is large enough for the driver, the pharmacist or the counter to read from a step away.</p>
-    <p class="ds-off"><span aria-hidden="true">✓</span> <span data-i18n="offB">Once this page has loaded, the cards work without a signal</span></p>
+    <p class="ds-off"><span aria-hidden="true">✓</span> <span data-i18n="offB">Open this page before you need the cards</span></p>
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
 </header>
@@ -391,7 +391,7 @@ footer a{color:var(--brand);font-weight:600}
   </details>
   <details>
     <summary data-i18n="faq2q">Does it work without internet?</summary>
-    <p data-i18n="faq2a">Once loaded, tapping and copying work offline. Reading aloud needs a Korean voice on the phone; without one the Korean text is still there to show.</p>
+    <p data-i18n="faq2a">Keep this page open. Tapping, copying and showing the Korean line need no connection once the page has loaded — we have not tested the page in airplane mode, so open it while you still have a signal. Closing the tab and opening it again needs a connection. Reading aloud needs a Korean voice on the phone; without one the Korean text is still there to show.</p>
   </details>
   <details>
     <summary data-i18n="faq3q">Will the staff understand it?</summary>
@@ -435,7 +435,7 @@ var P=[
 {id:"mandu",g:"dish",ko:"군만두 하나 주세요",en:"One plate of fried dumplings, please",es:"Un plato de empanadillas fritas, por favor",ja:"焼き餃子を1つください",tw:"請給我一份煎餃",cn:"请给我一份煎饺"},
 {id:"chicken",g:"dish",ko:"후라이드 치킨 하나 주세요",en:"One fried chicken, please",es:"Un pollo frito, por favor",ja:"フライドチキンを1つください",tw:"請給我一份炸雞",cn:"请给我一份炸鸡"},
 // taste
-{id:"mild",g:"taste",ko:"안 맵게 해주세요",en:"Not spicy, please",es:"Que no pique, por favor",ja:"辛くしないでください",tw:"請不要辣",cn:"请不要辣"},
+{id:"mild",g:"taste",ko:"안 맵게 해주세요",en:"Not spicy, please",es:"Que no pique, por favor",ja:"辛くしないでください",tw:"請做得不那麼辣",cn:"请做得不那么辣"},
 {id:"spicy",g:"taste",ko:"아주 맵게 해주세요",en:"Extra spicy, please",es:"Bien picante, por favor",ja:"とても辛くしてください",tw:"請做很辣",cn:"请做很辣"},
 {id:"nochili",g:"taste",ko:"고추 빼주세요",en:"No chili, please",es:"Sin chile, por favor",ja:"唐辛子を抜いてください",tw:"請不要放辣椒",cn:"请不要放辣椒"},
 {id:"sidesauce",g:"taste",ko:"양념은 따로 주세요",en:"Sauce on the side, please",es:"La salsa aparte, por favor",ja:"タレは別にしてください",tw:"醬料請另外給",cn:"酱料请另外给"},
@@ -527,11 +527,11 @@ var P=[
 /* stage 2 (#112016): the situation buttons, the saved/recent rows, the allergy
    door and the offline badge. Kept apart from T so the existing copy stays. */
 var EXTRA3={
-  en:{sitFoodS:"order · allergy",sitTaxiS:"address · stop here",sitBusS:"does this bus go…",sitPharmS:"a symptom, at the counter",sitShopS:"products · tax refund",favT:"Your saved lines",recT:"Used a moment ago",allergyB:"Allergy card",allergyS:"One tap · show it before you order",offB:"Once this page has loaded, the cards work without a signal",favAdd:"Save this line",spotN:"{name} — this is the line to show here."},
-  ja:{sitFoodS:"注文・アレルギー",sitTaxiS:"住所・ここで停車",sitBusS:"このバスは…",sitPharmS:"症状をカウンターで",sitShopS:"商品・免税",favT:"保存したフレーズ",recT:"最近使ったフレーズ",allergyB:"アレルギーカード",allergyS:"1タップ・注文前に見せる",offB:"この画面は読み込み後、通信なしで使えます",favAdd:"このフレーズを保存",spotN:"{name} — ここで見せるフレーズです。"},
-  tw:{sitFoodS:"點餐・過敏",sitTaxiS:"地址・在這裡停",sitBusS:"這班車到…嗎",sitPharmS:"症狀・櫃檯",sitShopS:"商品・退稅",favT:"收藏的句子",recT:"最近使用",allergyB:"過敏卡",allergyS:"1 鍵・點餐前先給對方看",offB:"這個畫面載入後，不需要網路也能用",favAdd:"收藏這句",spotN:"{name} — 在這裡要給對方看的句子。"},
-  cn:{sitFoodS:"点餐・过敏",sitTaxiS:"地址・在这里停",sitBusS:"这趟车到…吗",sitPharmS:"症状・柜台",sitShopS:"商品・退税",favT:"收藏的句子",recT:"最近使用",allergyB:"过敏卡",allergyS:"1 键・点餐前先给对方看",offB:"这个画面加载后，不需要网络也能用",favAdd:"收藏这句",spotN:"{name} — 在这里要给对方看的句子。"},
-  es:{sitFoodS:"pedir · alergia",sitTaxiS:"dirección · pare aquí",sitBusS:"¿este bus va a…?",sitPharmS:"un síntoma, en el mostrador",sitShopS:"productos · devolución de IVA",favT:"Tus frases guardadas",recT:"Usadas hace poco",allergyB:"Tarjeta de alergia",allergyS:"Un toque · enséñala antes de pedir",offB:"Con la página ya cargada, las tarjetas funcionan sin conexión",favAdd:"Guardar esta frase",spotN:"{name} — estas son las frases que se enseñan aquí."}
+  en:{sitFoodS:"order · allergy",sitTaxiS:"address · stop here",sitBusS:"does this bus go…",sitPharmS:"a symptom, at the counter",sitShopS:"products · tax refund",favT:"Your saved lines",recT:"Used a moment ago",allergyB:"Allergy card",allergyS:"One tap · show it before you order",offB:"Open this page before you need the cards",favAdd:"Save this line",spotN:"{name} — this is the line to show here."},
+  ja:{sitFoodS:"注文・アレルギー",sitTaxiS:"住所・ここで停車",sitBusS:"このバスは…",sitPharmS:"症状をカウンターで",sitShopS:"商品・免税",favT:"保存したフレーズ",recT:"最近使ったフレーズ",allergyB:"アレルギーカード",allergyS:"1タップ・注文前に見せる",offB:"カードを使う前にこの画面を開いておく",favAdd:"このフレーズを保存",spotN:"{name} — ここで見せるフレーズです。"},
+  tw:{sitFoodS:"點餐・過敏",sitTaxiS:"地址・在這裡停",sitBusS:"這班車到…嗎",sitPharmS:"症狀・櫃檯",sitShopS:"商品・退稅",favT:"收藏的句子",recT:"最近使用",allergyB:"過敏卡",allergyS:"1 鍵・點餐前先給對方看",offB:"要用卡片前，先把這個畫面開好",favAdd:"收藏這句",spotN:"{name} — 在這裡要給對方看的句子。"},
+  cn:{sitFoodS:"点餐・过敏",sitTaxiS:"地址・在这里停",sitBusS:"这趟车到…吗",sitPharmS:"症状・柜台",sitShopS:"商品・退税",favT:"收藏的句子",recT:"最近使用",allergyB:"过敏卡",allergyS:"1 键・点餐前先给对方看",offB:"用卡片前，先把这个画面打开",favAdd:"收藏这句",spotN:"{name} — 在这里要给对方看的句子。"},
+  es:{sitFoodS:"pedir · alergia",sitTaxiS:"dirección · pare aquí",sitBusS:"¿este bus va a…?",sitPharmS:"un síntoma, en el mostrador",sitShopS:"productos · devolución de IVA",favT:"Tus frases guardadas",recT:"Usadas hace poco",allergyB:"Tarjeta de alergia",allergyS:"Un toque · enséñala antes de pedir",offB:"Abre esta página antes de necesitar las tarjetas",favAdd:"Guardar esta frase",spotN:"{name} — estas son las frases que se enseñan aquí."}
 };
 var T = {
 en:{kicker:"Korea Travel Bible · free tool",h1:"Korean cards to show: taxi, bus, pharmacy, Olive Young",
@@ -564,7 +564,7 @@ note:"Phrases are standard restaurant Korean, the wording staff hear every day. 
 empty:"Nothing picked yet. Tap a dish, a spice level or an allergy line below.",
 none:"Copy Korean",ask:"Show this screen to the staff — the Korean line is what they read.",
 faq1q:"Is it free, and does it need a Korean number?",faq1a:"Free, no account, no phone number, no install. One page in the browser, everything computed on the phone.",
-faq2q:"Does it work without internet?",faq2a:"With the page open, tapping, copying and showing the Korean line all work without a signal; closing the tab and opening it again needs a connection. Reading aloud needs a Korean voice on the phone — without one the Korean text is still there to show.",
+faq2q:"Does it work without internet?",faq2a:"Keep this page open. Tapping, copying and showing the Korean line need no connection once the page has loaded — we have not tested the page in airplane mode, so open it while you still have a signal. Closing the tab and opening it again needs a connection. Reading aloud needs a Korean voice on the phone — without one the Korean text is still there to show.",
 faq3q:"Will the staff understand it?",faq3a:"The Korean is plain and current. Staff may not speak English, so show the screen instead of reading it out.",
 allTools:"All free tools",freeSheet:"The 109 places &amp; map file (free)",esHub:"Spanish guide",
 exitK:"Next step",exitT:"Three ways to take it with you",
@@ -620,7 +620,7 @@ note:"Son frases de restaurante corrientes, las que el personal escucha todos lo
 empty:"Nada elegido todavía. Toca un plato, el punto de picante o una línea de alergia.",
 none:"Copiar en coreano",ask:"Enseña esta pantalla al personal: lo que leen es la línea en coreano.",
 faq1q:"¿Es gratis y hace falta un número coreano?",faq1a:"Gratis, sin cuenta, sin número de teléfono y sin instalar nada. Una página en el navegador, todo se calcula en el teléfono.",
-faq2q:"¿Funciona sin internet?",faq2a:"Con la página abierta, tocar, copiar y enseñar la frase coreana funcionan sin conexión; cerrar la pestaña y volver a abrirla sí necesita internet. Leer en voz alta usa la voz coreana del teléfono; sin ella, el texto coreano sigue en pantalla para enseñarlo.",
+faq2q:"¿Funciona sin internet?",faq2a:"Deja esta página abierta. Una vez cargada, tocar, copiar y enseñar la frase coreana no necesitan conexión (no la hemos probado en modo avión: ábrela mientras tengas cobertura). Cerrar la pestaña y volver a abrirla sí necesita internet. Leer en voz alta usa la voz coreana del teléfono; sin ella, el texto coreano sigue en pantalla para enseñarlo.",
 faq3q:"¿Va a entenderlo el personal?",faq3a:"El coreano es llano y actual. Puede que el personal no hable inglés: enseña la pantalla en vez de leerla.",
 allTools:"Todas las herramientas gratis",freeSheet:"Los 109 lugares y el mapa (gratis)",esHub:"Guía en español",
 exitK:"Siguiente paso",exitT:"Tres formas de llevártelo",
@@ -676,7 +676,7 @@ note:"一般的なレストラン韓国語で、店員が毎日聞く言い方�
 empty:"まだ何も選ばれていません。下の料理・辛さ・アレルギーをタップしてください。",
 none:"韓国語をコピー",ask:"この画面を店員に見せてください。読まれるのは韓国語の行です。",
 faq1q:"無料ですか？ 韓国の電話番号は必要ですか？",faq1a:"無料で、アカウントも電話番号もインストールも不要です。ブラウザの1ページで、すべて端末内で動きます。",
-faq2q:"ネットなしでも使えますか？",faq2a:"この画面を開いている間は、通信がなくてもタップ・コピー・韓国語の表示がそのまま動きます。タブを閉じて開き直すときは通信が必要です。読み上げは端末の韓国語音声を使います。なければ韓国語の文字を見せてください。",
+faq2q:"ネットなしでも使えますか？",faq2a:"この画面は開いたままにしてください。一度読み込めば、タップ・コピー・韓国語の表示は通信なしでも動きます（機内モードでの動作はまだ試していません。電波があるうちに開いておいてください）。タブを閉じて開き直すときは通信が必要です。読み上げは端末の韓国語音声を使います。なければ韓国語の文字を見せてください。",
 faq3q:"店員に通じますか？",faq3a:"平易で実際に使われている韓国語です。英語が通じない場合があるので、読み上げより画面を見せてください。",
 allTools:"無料ツール一覧",freeSheet:"109か所と地図ファイル（無料）",esHub:"スペイン語ガイド",
 exitK:"次の一歩",exitT:"この旅を3つの形で",
@@ -732,7 +732,7 @@ note:"這些是一般餐廳韓文，店員每天聽到的說法。規定會變�
 empty:"還沒選任何項目。點選下面的餐點、辣度或過敏。",
 none:"複製韓文",ask:"把這個畫面給店員看，他們讀的是韓文那行。",
 faq1q:"免費嗎？需要韓國門號嗎？",faq1a:"免費，不需帳號、門號，也不用安裝。瀏覽器一頁，全部在手機上計算。",
-faq2q:"沒有網路也能用嗎？",faq2a:"開著這個畫面時，點選、複製、顯示韓文都不需要網路；關掉再開才需要連線。唸出需要手機裡的韓文語音；沒有語音時，韓文文字仍可給店員看。",
+faq2q:"沒有網路也能用嗎？",faq2a:"這個畫面請開著。載入後，點選、複製、顯示韓文都不需要網路（我們還沒測過飛航模式，請在有訊號時先打開）。關掉再開才需要連線。唸出需要手機裡的韓文語音；沒有語音時，韓文文字仍可給店員看。",
 faq3q:"店員看得懂嗎？",faq3a:"用字平實、是現行說法。店員可能不講英文，請直接給對方看畫面。",
 allTools:"免費工具一覽",freeSheet:"109 處與地圖檔（免費）",esHub:"西班牙語指南",
 exitK:"下一步",exitT:"同一趟旅程的三種選擇",
@@ -788,7 +788,7 @@ note:"这些是常见的餐厅韩文，店员每天听到的说法。规定会�
 empty:"还没选任何项目。点选下面的菜品、辣度或过敏项。",
 none:"复制韩文",ask:"把这个画面给店员看，他们读的是韩文那行。",
 faq1q:"免费吗？需要韩国号码吗？",faq1a:"免费，不需账号、号码，也不用安装。浏览器一页，全部在手机上计算。",
-faq2q:"没有网络也能用吗？",faq2a:"开着这个画面时，点选、复制、显示韩文都不需要网络；关掉再打开才需要联网。朗读需要手机里的韩文语音；没有语音时，韩文文字仍能给店员看。",
+faq2q:"没有网络也能用吗？",faq2a:"这个画面请开着。加载后，点选、复制、显示韩文都不需要网络（我们还没测过飞行模式，请在有信号时先打开）。关掉再打开才需要联网。朗读需要手机里的韩文语音；没有语音时，韩文文字仍能给店员看。",
 faq3q:"店员能看懂吗？",faq3a:"用词平实、是现行说法。店员可能不说英文，请直接给对方看画面。",
 allTools:"免费工具一览",freeSheet:"109 处与地图文件（免费）",esHub:"西班牙语指南",
 exitK:"下一步",exitT:"同一趟旅程的三种选择",

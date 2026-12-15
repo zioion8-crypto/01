@@ -324,13 +324,14 @@ header.top{padding-bottom:18px;margin-bottom:14px}
     <span class="p2-date" data-p2-date>SEOUL · 15 DEC</span>
     <a class="p2-hbtn" href="#p2-routebar" id="p2-savedbtn" aria-label="Saved places"><span aria-hidden="true"><svg class="ic-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 1.4 0 2.8.7 3.7 1.9 1.1-1.2 2.4-1.9 3.8-1.9 2.5 0 4.5 2 4.5 4.6 0 3.8-3.8 7-7.8 10.3-.22.2-.5.3-.8.3z"/></svg></span><b data-p2-savedn>0</b></a>
   </div>
-  <h1 class="p2-h1"><span data-p2-h1 data-p2-h1tpl="{n} places open right now">Places open right now</span><span class="p2-h1k">Seoul · Busan · Jeju · 109 places, all free</span></h1>
+  <h1 class="p2-h1"><span data-p2-h1 data-p2-h1tpl="{n} places open right now">Places open right now</span><span class="p2-h1k">Seoul · Busan · Jeju · 109 checked places, all free</span></h1>
   <div class="p2-solo">
     <span class="p2-solo-emo" aria-hidden="true">💖</span>
     <span class="p2-solo-t"><b>Solo OK · no minimum order</b><span>Counter seats · one person can order</span></span>
     <button type="button" class="p2-sw" role="switch" aria-checked="false" aria-label="Solo OK · no minimum order" data-p2-solo></button>
   </div>
   <nav class="p2-tiles" aria-label="Open now · How to go · What to say"><a href="#ktb-feed" data-p2-open-tile><span class="p2-ti" aria-hidden="true">🕒</span><b>Open now</b><span data-p2-opentile>– of 109</span></a><a data-lang="en" href="/tools/seoul-transit-map/"><span class="p2-ti" aria-hidden="true">🚇</span><b>How to go</b><span>Transit map</span></a><a data-lang="en" href="/hub/speak/"><span class="p2-ti" aria-hidden="true">💬</span><b>What to say</b><span>39 phrases</span></a></nav>
+  <p class="p2-basis" style="margin:7px 0 0;font-size:11.6px;line-height:1.45;color:#7a6f60">Open now = each place&rsquo;s own hours at <b data-p2-clock style="font-weight:700;color:#5a5346">—</b> Seoul time &mdash; hours re-read every morning for 105 places, weekly for the 4 street anchors.</p>
   <form class="kh-search" action="/hub/nearby/" method="get" role="search">
     <span class="kh-s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4 4"/></svg></span>
     <input type="search" name="q" id="ktbQ" placeholder="Where to today?" aria-label="Where to today?" autocomplete="off">
@@ -381,7 +382,7 @@ header.top{padding-bottom:18px;margin-bottom:14px}
 <!-- KTB-P2:FEED-START · 4:5 사진 카드 + 저장→동선 -->
 <section class="ktb-feed" data-cols="2" aria-label="Solo-friendly &amp;amp; open now">
   <div class="ktb-feed-head">
-    <div><h2>Solo-friendly &amp; open now</h2><p>109 places · all open free<span data-p2-solonote hidden> · Showing the places one person can order at.</span></p></div>
+    <div><h2>Solo-friendly &amp; open now</h2><p>109 checked places · all free<span data-p2-solonote hidden> · Showing the places one person can order at.</span></p></div>
     <div class="ktb-feed-acts"><a class="kh-viewall" href="/hub/nearby/">See all 109 ›</a>
       <div class="ktb-feed-toggle" role="group" aria-label="Card layout"><button type="button" data-cols="2" aria-pressed="true" aria-label="2">▦</button><button type="button" data-cols="1" aria-pressed="false" aria-label="1">☰</button></div>
     </div>
@@ -408,7 +409,7 @@ header.top{padding-bottom:18px;margin-bottom:14px}
 <span id="paid-packs"></span>
 <section id="ktb-pass" class="ktb-free-open" aria-labelledby="ktb-free-h">
 <h2 id="ktb-free-h">109 places, 39 Korean lines, every tool — all free</h2>
-<p class="fo-lede">Seoul, Busan and Jeju: all 109 places open in full — hours, prices, the queue, the photo spot and how to pay. No pass, no sign-up, no payment.</p>
+<p class="fo-lede">Seoul, Busan and Jeju: all 109 places free in full — hours, prices, the queue, the photo spot and how to pay. No pass, no sign-up, no payment.</p>
 <p class="fo-note">109 of 109 verified — 105 re-checked daily, the other 4 street-level anchors weekly (last 15 Dec 2026).</p>
 <div class="fo-kml">
   <p class="fo-kml-t">🗺️ The map file with all 109 pins</p>
@@ -583,7 +584,7 @@ header.top{padding-bottom:18px;margin-bottom:14px}
         <li class="ktb-jn-card wide">
           <p class="ktb-jn-ct">What the ride to your hotel actually costs</p>
           <p class="ktb-jn-cs">Check the fare before you tap: AREX express or all-stop to your station, plus the T-money total for the days you are here.</p>
-          <a class="ktb-jn-tool" data-lang="en" href="/tools/subway-cost-calc/"><b>Airport → your hotel: time and fare&nbsp;↗</b><span>Free calculator · no account, no app</span></a>
+          <a class="ktb-jn-tool" data-lang="en" href="/tools/subway-cost-calc/"><b>Airport fare + daily transit costs&nbsp;↗</b><span>Free calculator · no account, no app</span></a>
           <div class="ktb-jn-btns one"><a class="ktb-jn-b" href="https://tp.st/UGLqaGLU" target="_blank" rel="noopener sponsored" data-ktb-partner="welcome-pickups"><b class="ktb-jn-l">Pre-book a pickup at the taxi-line price&nbsp;↗</b><span class="ktb-jn-v">flat prepaid fare, English-speaking driver · Welcome Pickups</span></a></div>
         </li>
       </ul>
@@ -598,7 +599,7 @@ header.top{padding-bottom:18px;margin-bottom:14px}
           <p class="ktb-jn-ct">109 checked places: eat, walk, and stop guessing</p>
           <p class="ktb-jn-cs">Tonight's dinner only? The map tool opens all 109 checked places — Seoul, Busan and Jeju — by food, cafés, markets and area, with the hours, the queue and how to pay on each one. No sign-up, and the 109-pin map file takes the whole list into the map app you already use.</p>
           <div class="ktb-jn-btns">
-            <a class="ktb-jn-b" href="/hub/nearby/"><b class="ktb-jn-l">All 109 places — open free&nbsp;↗</b><span class="ktb-jn-v">free · checked 2026-12-15</span></a>
+            <a class="ktb-jn-b" href="/hub/nearby/"><b class="ktb-jn-l">All 109 checked places — free&nbsp;↗</b><span class="ktb-jn-v">free · checked 2026-12-15</span></a>
           </div>
           <p class="ktb-jn-more"><b>Free, and nothing to buy:</b> the whole list — hours, prices, the Korean name and both map links — plus the 109-pin map file (.kml) for Google Maps. <a href="#ktb-pass">Take the map file</a>.</p>
           <p class="ktb-jn-fine">No account and no payment anywhere on this page; the affiliate links are marked, and the price you pay stays the same.</p>
@@ -657,7 +658,7 @@ header.top{padding-bottom:18px;margin-bottom:14px}
     <li><a data-lang="en" href="/tools/seoul-transit-map/"><span class="ktb-dd-niche">Transit</span><span class="ktb-dd-name">Seoul transit map for tourists</span><span class="ktb-dd-desc">AREX, subway lines 2·3·4·5·6, the airport and night buses, on one map with fares.</span><span class="ktb-dd-tag">Free map&nbsp;↗</span></a></li>
     <li><a data-lang="en" href="/tools/subway-cost-calc/"><span class="ktb-dd-niche">Fares</span><span class="ktb-dd-name">Airport → your hotel, and what your days cost</span><span class="ktb-dd-desc">AREX express or all-stop to your station, plus the T-money total for the days you are here.</span><span class="ktb-dd-tag">Free calculator&nbsp;↗</span></a></li>
     <li><a data-lang="en" href="/tools/order-card/"><span class="ktb-dd-niche">Ordering</span><span class="ktb-dd-name">Korean order &amp; allergy card</span><span class="ktb-dd-desc">Pick the dish, turn the screen around; the Korean line is already checked.</span><span class="ktb-dd-tag">Free, no login&nbsp;↗</span></a></li>
-    <li><a href="/free/"><span class="ktb-dd-niche">Places</span><span class="ktb-dd-name">All 109 places</span><span class="ktb-dd-desc">Seoul 66 · Busan 20 · Jeju 23, each with hours, prices and both map links — all open, free.</span><span class="ktb-dd-tag">Free&nbsp;↗</span></a></li>
+    <li><a href="/free/"><span class="ktb-dd-niche">Places</span><span class="ktb-dd-name">All 109 places</span><span class="ktb-dd-desc">Seoul 66 · Busan 20 · Jeju 23, each with hours, prices and both map links — all free.</span><span class="ktb-dd-tag">Free&nbsp;↗</span></a></li>
     <li><a href="/korea-japan/"><span class="ktb-dd-niche">Two countries</span><span class="ktb-dd-name">Korea + Japan in one trip</span><span class="ktb-dd-desc">10–14 days across both: flights vs ferry, the cards that work in each, tax refunds.</span><span class="ktb-dd-tag">Free A4 one-pager&nbsp;↗</span></a></li>
   </ul>
   <p class="ktb-dd-note">The long-form English guide — airport rail, T-money vs the Climate Card, the tax-refund threshold, what to do when a card fails: <a href="/en/">Korea Travel &amp; Seoul Travel 2026 →</a> · the same topics written out week by week: <a href="https://seoultravelinsider.blogspot.com/" target="_blank" rel="noopener">the English blog ↗</a></p>
@@ -721,7 +722,7 @@ header.top{padding-bottom:18px;margin-bottom:14px}
   if(location.hash) openHash();
 })();
 </script>
-<script src="hub/lang.js?v=20261215e"></script>
+<script src="hub/lang.js?v=20261215g"></script>
 <script src="hub/hub.js?v=20261215d"></script>
 <script src="/assets/ktb-pdf-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
@@ -754,7 +755,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
   <span class="ktb-hb-top">
     <span class="ktb-hb-txt">
       <span class="ktb-hb-k">109 places · 39 lines · all free</span>
-      <b class="ktb-hb-t">Seoul, Busan, Jeju — every place open, no sign-up</b>
+      <b class="ktb-hb-t">Seoul, Busan, Jeju — every place free, no sign-up</b>
       <span class="ktb-hb-s">No pass · no account · the 109-pin map file (.kml) is free too</span>
     </span>
     <span class="ktb-hb-go">Open the 109 →</span>
@@ -769,7 +770,7 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <script src="/assets/ktb-chat.js?v=20261215a" defer></script>
 <script src="/assets/ktb-home-phases.js?v=20261215f" defer></script>
 <script src="/assets/ktb-home-feed.js?v=20261215b" defer></script>
-<script src="/assets/ktb-home-p2.js?v=20261215f" defer></script>
+<script src="/assets/ktb-home-p2.js?v=20261215g" defer></script>
 <script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
 </body>
 </html>
