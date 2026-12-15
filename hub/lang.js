@@ -1079,7 +1079,7 @@ window.KTB_I18N = {
     'ntc.closure': '⚠️ Cierre o cambio de fecha — confirma que abre antes de ir',
     'ntc.generic': '⚠️ Aviso operativo con fecha',    'sp.lockSub': '{f} de {t} frases gratis · toca para desbloquear',
     'nb.h1': 'Busca cerca de ti',
-    'nb.sub': 'Seúl, Busan y Jeju: <b>109 lugares, todos abiertos y gratis</b> — horario, precios, la cola, el punto de la foto y cómo pagar — última revisión <b id="covDate">2026-12-15</b> (105 revisados el 2026-12-15, los otros 4 puntos de calle cada semana).',
+    'nb.sub': 'Seúl, Busan y Jeju: <b>los 109 lugares, gratis y con la ficha completa</b> — horario, precios, la cola, el punto de la foto y cómo pagar — última revisión <b id="covDate">2026-12-15</b> (105 revisados el 2026-12-15, los otros 4 puntos de calle cada semana).',
     'nb.about': '<b>Todo es gratis.</b> <span id="covNote">109 de 109 verificados — 105 revisados el 2026-12-15 y los otros 4 puntos de calle cada semana</span>. Cada lugar se abre entero: la ruta del día 1 (7 paradas), los otros 102, las 39 frases y todas las herramientas. Sin pase, sin registro y sin pago.',
     'nb.aboutT': 'Qué es gratis y cómo lo comprobamos',
     'nb.cov': '{t} de {t} puntos comprobados: {c} esa mañana y los {w} puntos de calle, cada semana',
