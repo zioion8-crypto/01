@@ -315,6 +315,12 @@
 
   function openState(no, now) {
     var s = st.open[no];
+    /* 2026-12-15 — an operator's dated closure notice that covers today wins over
+       the weekly hours rule. Darangswi Oreum is "always open" with an entry ban
+       to 15 December and Jagalchi is shut on the 15th: without this the card's
+       own why-line said "closed today" while its badge said "Open now". */
+    var sp0 = byNo(no);
+    if (sp0 && noticeClosed(sp0, seoulYmd())) return { st: 'closed', notice: true };
     if (!s || s.st === 'varies') return { st: 'unk' };
     var i;
     if (s.x && s.x.length && s.x.indexOf(now.wd) > -1) return { st: 'closed' };
@@ -369,6 +375,11 @@
   function paintHero(now) {
     var host = document.querySelector('[data-nb-openline]');
     if (!host) return;
+    /* 2026-12-15 — with a date picked this line is not about now any more: the
+       reader asked about that day, the line under the filter counts it, and a
+       live "open right now" count above it read as the answer to their date. */
+    if (st.day) { host.style.display = 'none'; return; }
+    host.style.display = '';
     var open = 0;
     st.all.forEach(function (s) { if (openState(s.no, now).st === 'open') open++; });
     var tpl = host.getAttribute('data-tpl') || '{n}';
@@ -990,6 +1001,15 @@
     return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
   }
   function today() { var n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
+  /* the Seou-date 'YYYY-MM-DD', so a closure notice is compared with the airport's
+     clock and not with whatever timezone the reader's phone is set to. */
+  function seoulYmd() {
+    try {
+      var p = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' })
+        .formatToParts(new Date()).reduce(function (o, x) { o[x.type] = x.value; return o; }, {});
+      return p.year + '-' + p.month + '-' + p.day;
+    } catch (e) { return ymd(today()); }
+  }
   function nthOfMonth(d) { return Math.floor((d.getDate() - 1) / 7) + 1; }
 
   function holidayOf(s) {
@@ -1330,6 +1350,11 @@
     var badge;
     if (cl) {
       badge = '<span class="ds-st ds-st--closed">' + H.esc(closureLabel(cl)) + '</span>';
+    } else if (st.day) {
+      /* the date view says who the operator shuts on that day and nothing about
+         this minute — an "Open now" badge beside a Christmas filter was the
+         contradiction the retest found. The checked date is the honest badge. */
+      badge = '<span class="ds-st">\u2713 ' + H.esc(s.verified || '') + '</span>';
     } else if (os && os.st === 'open') {
       badge = '<span class="ds-st">' + T('nb.ds.open') + '</span>';
     } else if (os && os.st === 'opens') {

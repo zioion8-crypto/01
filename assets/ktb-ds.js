@@ -64,17 +64,29 @@
     try {
       var p = new Intl.DateTimeFormat('en-US', {
         timeZone: 'Asia/Seoul', hour12: false, weekday: 'short',
-        month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit'
+        month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit',
+        year: 'numeric'
       }).formatToParts(d).reduce(function (o, x) { o[x.type] = x.value; return o; }, {});
       var wd = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[p.weekday];
-      return { month: parseInt(p.month, 10), day: parseInt(p.day, 10), wd: wd,
+      return { year: parseInt(p.year, 10), month: parseInt(p.month, 10), day: parseInt(p.day, 10), wd: wd,
                mins: (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10) };
     } catch (e) {
-      return { month: d.getMonth() + 1, day: d.getDate(), wd: d.getDay(),
+      return { year: d.getFullYear(), month: d.getMonth() + 1, day: d.getDate(), wd: d.getDay(),
                mins: d.getHours() * 60 + d.getMinutes() };
     }
   }
   function nthOf(day) { return Math.ceil(day / 7); }
+  /* 2026-12-15 — a dated closure notice the operator published (the card carries
+     data-notice-from / data-notice-to from gen_pages.py). While today is inside it
+     the card is shut, even when its weekly rule says "always open": Darangswi
+     Oreum's fire-watch ban ran to 15 December and the badge still said 営業中. */
+  function noticeShut(card, now) {
+    var from = card.getAttribute('data-notice-from');
+    if (!from) return false;
+    var to = card.getAttribute('data-notice-to') || from;
+    var ds = now.year + '-' + (now.month < 10 ? '0' : '') + now.month + '-' + (now.day < 10 ? '0' : '') + now.day;
+    return ds >= from && ds <= to;
+  }
   function hhmm(m) {
     var h = Math.floor(m / 60), mi = m % 60;
     return (h < 10 ? '0' : '') + h + ':' + (mi < 10 ? '0' : '') + mi;
@@ -100,6 +112,7 @@
 
   function stateOf(card, now) {
     var s = readRules(card);
+    if (noticeShut(card, now)) return { st: 'closed' };
     if (!s) return { st: 'unk' };
     var i;
     if (s.x && s.x.length && s.x.indexOf(now.wd) > -1) return { st: 'closed' };

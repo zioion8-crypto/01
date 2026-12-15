@@ -1698,6 +1698,16 @@ def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html=""):
         if ho.get("xm"):
             attrs += " data-xm='%s'" % _attr_json(ho["xm"])
 
+    # 2026-12-15 — a dated closure notice the operator published. spots.json keeps it
+    # as `notice` (a dict); the loop below only read a `notices` list, so no card ever
+    # carried one and an "always open" place kept its 営業中 badge on a day its own
+    # hours line said entry was banned (Darangswi Oreum to 15 Dec, Jagalchi on the
+    # 15th). The card now carries the range and assets/ktb-ds.js shuts it inside it.
+    notice = s.get("notice") if isinstance(s.get("notice"), dict) else None
+    if notice and notice.get("kind") == "closure" and notice.get("from"):
+        attrs += ' data-notice-from="%s"' % E(notice["from"])
+        attrs += ' data-notice-to="%s"' % E(notice.get("to") or notice["from"])
+
     note = ""
     for nt in (s.get("notices") or []):
         msg = nt.get(lang) or nt.get("en") or ""
@@ -1705,6 +1715,12 @@ def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html=""):
             note = '<p class="ds-tags"><span class="ds-tag ds-tag--shut">%s: %s</span></p>' % (
                 E(dt["notice"]), E(msg))
             break
+    # the closure notice rides in the tag row, so the card says why the pin is shut
+    # without a second empty tag paragraph above it.
+    if notice and notice.get("kind") == "closure":
+        msg = notice.get(lang) or notice.get("en") or ""
+        if msg:
+            tags.append('<span class="ds-tag ds-tag--shut">%s: %s</span>' % (E(dt["notice"]), E(msg)))
 
     kr = ('<span class="ds-card-kr" lang="ko">%s</span>' % E(s["kr"])) if s.get("kr") else ""
     price_html = ('<p class="ds-card-price">%s</p>' % E(price)) if price else ""
