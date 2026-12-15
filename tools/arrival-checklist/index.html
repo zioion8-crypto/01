@@ -412,6 +412,7 @@ c1:"Passport valid for the whole stay (airlines often ask for six months)",
 c2:"Entry rule for your exact dates confirmed on k-eta.go.kr (exemption or K-ETA)",
 c3:"Return or onward ticket, and the address you will stay at",
 c4:"e-Arrival Card filed no earlier than 3 days before landing",
+c4paper:"Paper arrival card in the plane while the portal is down (to 6 Jan 2027) — a pen, your address and a phone number",
 c5:"Travel insurance covering medical costs in Korea",
 c6:"Transit card plan decided: T-money, Climate Card or WOWPASS",
 c7:"Airport to city decided: AREX express ₩13,000 (43 min from T1, 51 min from T2), all-stop ₩4,750 (59 min from T1, 66 min from T2), limousine ₩17,000–18,000",
@@ -475,6 +476,7 @@ c1:"Pasaporte válido durante toda la estancia (las aerolíneas suelen pedir sei
 c2:"Regla de entrada para tus fechas exactas confirmada en k-eta.go.kr (exención o K-ETA)",
 c3:"Billete de vuelta o de salida, y la dirección donde te alojas",
 c4:"Tarjeta de llegada enviada como muy pronto 3 días antes de aterrizar",
+c4paper:"Tarjeta de llegada en papel en el avión mientras el portal esté cerrado (hasta el 6 de enero de 2027) — bolígrafo, dirección y teléfono",
 c5:"Seguro de viaje con cobertura médica en Corea",
 c6:"Tarjeta de transporte decidida: T-money, Climate Card o WOWPASS",
 c7:"Aeropuerto a la ciudad decidido: AREX exprés ₩13.000 (43 min desde T1, 51 min desde T2), paradas ₩4.750 (59 min desde T1, 66 min desde T2), limusina ₩17.000–18.000",
@@ -538,6 +540,7 @@ c1:"护照有效期覆盖整个行程（航空公司常要求 6 个月以上）"
 c2:"已在 k-eta.go.kr 确认你这段日期的入境规则（豁免或 K-ETA）",
 c3:"回程或后续机票，以及你住宿的地址",
 c4:"电子入境卡在落地前 3 天内提交，不能更早",
+c4paper:"网站维护期间（至 2027 年 1 月 6 日）在机上填写纸本入境申报表——一支笔、住宿地址、电话号码",
 c5:"含韩国医疗费用的旅行保险",
 c6:"交通卡方案已定：T-money、气候同行卡或 WOWPASS",
 c7:"机场到市区已定：AREX 直达 ₩13,000（T1 43 分钟、T2 51 分钟）、普通车 ₩4,750（T1 59 分钟、T2 66 分钟）、机场大巴 ₩17,000–18,000",
@@ -601,6 +604,7 @@ c1:"護照效期涵蓋整個行程（航空公司常要求六個月以上）",
 c2:"已在 k-eta.go.kr 確認你這段日期的入境規則（豁免或 K-ETA）",
 c3:"回程或後續機票，以及你住宿的地址",
 c4:"電子入境卡在落地前 3 天內提交，不能更早",
+c4paper:"網站維護期間（至 2027 年 1 月 6 日）在機上填寫紙本入境申報表——一支筆、住宿地址、電話號碼",
 c5:"含韓國醫療費用的旅行保險",
 c6:"交通卡方案已定：T-money、氣候同行卡或 WOWPASS",
 c7:"機場到市區已定：AREX 直達 ₩13,000（T1 43 分鐘、T2 51 分鐘）、普通車 ₩4,750（T1 59 分鐘、T2 66 分鐘）、機場巴士 ₩17,000–18,000",
@@ -664,6 +668,7 @@ c1:"パスポートの有効期限が滞在期間全体をカバー（航空会�
 c2:"自分の日程の入国ルールを k-eta.go.kr で確認（免除か K-ETA か）",
 c3:"帰国便または第三国への航空券、そして滞在先の住所",
 c4:"電子入国申告は到着3日前から、それより早くは提出できない",
+c4paper:"ポータルの停止中（2027年1月6日まで）は機内で紙の入国申告書を書く — ペン、滞在先の住所、電話番号",
 c5:"韓国での医療費をカバーする旅行保険",
 c6:"交通カードを決めておく：T-money、気候同行カード、WOWPASS",
 c7:"空港から市内の手段を決めておく：AREX 直通 ₩13,000（T1 43分・T2 51分）、各駅停車 ₩4,750（T1 59分・T2 66分）、リムジン ₩17,000〜18,000",
@@ -1157,9 +1162,12 @@ function resBlock(cls,tag,title,body,link){
 function evaluate(){
   var c=classify(),html="";
   if(!natEl.value){
-    /* nothing chosen yet: say the rule, not a verdict about a passport we do not know */
+    /* nothing chosen yet: say the rule, not a verdict about a passport we do not know.
+       2026-12-16 — the arrival card is told by the date here as well: the portal is
+       shut to 6 January, so "file it online from D-3" would be wrong today. */
+    var eDown=eacDown(c.date);
     outEl.innerHTML='<div class="res ok"><div class="ic" aria-hidden="true">✓</div><div><span class="tag">'+t("tagNow")+'</span><h3>'+t("kTitle")+'</h3><p>'+t("kNow")+'</p></div></div>'+
-      '<div class="res warn"><div class="ic" aria-hidden="true">▲</div><div><span class="tag">'+t("tagCheck")+'</span><h3>'+t("eTitle")+'</h3><p>'+t("eAlways")+'</p></div></div>';
+      '<div class="res '+(eDown?"hot":"warn")+'"><div class="ic" aria-hidden="true">'+(eDown?"!":"▲")+'</div><div><span class="tag">'+t("tagCheck")+'</span><h3>'+t("eTitle")+'</h3><p>'+(eDown?vd("ePaper"):t("eAlways"))+'</p></div></div>';
     paintVerdict();
     return;
   }
@@ -1213,7 +1221,10 @@ function buildChecks(){
     var lab=document.createElement("label");
     lab.className="ck";
     var inp=document.createElement("input");inp.type="checkbox";
-    var sp=document.createElement("span");sp.setAttribute("data-i18n","c"+i);sp.textContent=t("c"+i);
+    var sp=document.createElement("span");sp.setAttribute("data-i18n","c"+i);
+    /* item 4 is the arrival card: while the portal is shut (to 6 Jan 2027) it
+       asks for the paper card instead of the online filing. */
+    sp.textContent=(i===4&&eacDown(dateEl.value||""))?t("c4paper"):t("c"+i);
     lab.appendChild(inp);lab.appendChild(sp);
     inp.addEventListener("change",function(e){
       this.parentNode.classList.toggle("done",this.checked);updateCount();saveState();paintVerdict();
