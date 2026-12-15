@@ -2,6 +2,22 @@
 <html lang="zh-Hant" data-lang-lock="tw">
 <head>
 <meta charset="utf-8">
+<script>
+/* 2026-12-15 (P2-1) — an old ?lang= link to this hub used to leave the body in English
+   while only the bottom bar switched language. Each edition has its own address now, so
+   the link is sent there before anything is painted. The parameter is not forwarded:
+   robots.txt disallows /*?lang=, and the address itself names the language. */
+(function () {
+  var m = location.search.match(/[?&]lang=(en|ja|tw|cn|es)/i);
+  if (!m) return;
+  var l = m[1].toLowerCase();
+  var rest = location.search.replace(/^[?]/, '').split('&').filter(function (p) {
+    return p && !/^lang=(en|ja|tw|cn|es)$/i.test(p);
+  }).join('&');
+  var path = l === 'en' ? '/hub/booking/' : '/hub/booking/' + l + '/';
+  location.replace(path + (rest ? '?' + rest : '') + location.hash);
+})();
+</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -48,7 +64,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215e">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215f">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261215e">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261215a">
 <link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261215a">
@@ -99,18 +115,7 @@
         <p class="ds-bk-t">AREX 直達車 — 43 分到首爾站</p>
         <p class="ds-bk-s">$8.69 起 · 同樣 ₩13,000 的車程 · 4.8★</p>
         <a class="ds-bk-go" href="https://klook.tp.st/Sk58hvPT" target="_blank" rel="sponsored noopener" data-partner="klook" data-category="airport-rail" data-lang="tw" data-placement="booking-s2">預訂 AREX 直達車（Klook）</a>
-      </li>
-      <li class="ds-bk-c" data-sec="2">
-        <div class="ds-bk-top"><span class="ds-bk-aff">合作</span><span class="ds-bk-op">KKday</span><span class="ds-bk-chk">價格核對 2026-12-04</span></div>
-        <p class="ds-bk-t">同一張 AREX 票在 KKday</p>
-        <p class="ds-bk-s">$8.60 起 · 4.8★</p>
-        <a class="ds-bk-go" href="https://kkday.tp.st/AIDiHV68" target="_blank" rel="sponsored noopener" data-partner="kkday" data-category="airport-rail" data-lang="tw" data-placement="booking-s2">預訂 AREX 車票（KKday）</a>
-      </li>
-      <li class="ds-bk-c" data-sec="2">
-        <div class="ds-bk-top"><span class="ds-bk-aff">合作</span><span class="ds-bk-op">Trip.com</span><span class="ds-bk-chk">價格核對 2026-12-04</span></div>
-        <p class="ds-bk-t">同一張 AREX 票在 Trip.com</p>
-        <p class="ds-bk-s">$8.63 起 · 4.8★</p>
-        <a class="ds-bk-go" href="https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-arex-ticket&amp;url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fdetail%2F50095890%2F" target="_blank" rel="sponsored noopener" data-partner="trip.com" data-category="airport-rail" data-lang="tw" data-placement="booking-s2">預訂 AREX 車票（Trip.com）</a>
+        <p class="ds-bk-alt">同一張車票，其他平台： <a href="https://kkday.tp.st/AIDiHV68" target="_blank" rel="sponsored noopener" data-partner="kkday" data-category="airport-rail" data-lang="tw" data-placement="booking-s2-alt">KKday</a> · <a href="https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-arex-ticket&amp;url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fdetail%2F50095890%2F" target="_blank" rel="sponsored noopener" data-partner="trip.com" data-category="airport-rail" data-lang="tw" data-placement="booking-s2-alt">Trip.com</a></p>
       </li>
       <li class="ds-bk-c" data-sec="2">
         <div class="ds-bk-top"><span class="ds-bk-aff">合作</span><span class="ds-bk-op">Trip.com</span><span class="ds-bk-chk">價格依日期</span></div>
@@ -231,13 +236,13 @@
 </style>
 <footer class="ktb-legal">
   <nav aria-label="網站資訊"><a href="/privacy.html">隱私權政策</a> · <a href="/terms.html">服務條款</a> · <a href="/about.html">關於本站</a> · <a href="/contact.html">聯絡我們</a></nav>
-  <p><b>聯盟連結說明：</b>本頁的合作連結（Trip.com、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）為聯盟連結，透過它們預訂時本站可能獲得少量佣金，你付的價格不變。109 處地點、39 句韓語與地圖檔皆為免費。</p>
+  <p><b>聯盟連結說明：</b>本頁的合作連結（Trip.com、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）為聯盟連結，透過它們預訂時本站可能獲得少量佣金，你付的價格不變。全部免費：109 處、39 句韓語、地圖檔與所有工具——免通行證、免帳號、免付款。本站靠這些聯盟連結維持運作。</p>
   <p><b>沒有廣告腳本：</b>本站沒有廣告聯播網，也不寫廣告 Cookie。詳見<a href="/privacy.html">隱私權政策</a>。</p>
 </footer>
 <script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215g" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215h" defer></script>
 <script>
 /* One event per tap on a partner card: which situation, which partner, which slot —
    and never who. The labels on the anchors (data-partner · data-category ·

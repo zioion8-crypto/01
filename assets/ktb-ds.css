@@ -1053,6 +1053,12 @@ body.ds-page .langs button[aria-pressed="true"]{background:var(--ds-coral);color
   font-weight:800;text-decoration:none;letter-spacing:-.01em;
   box-shadow:0 8px 18px rgba(240,100,60,.24)}
 body.ds-page .ds-bk-go,body.ds-page .ds-bk-go:visited{color:#fff}
+/* 2026-12-15 (P2-4): the second and third seller of the same AREX ticket, one size
+   down under the card's own button — a choice without a second look-alike card. */
+.ds-bk-alt{margin:7px 0 0;font-size:11.6px;font-weight:600;line-height:1.5;color:var(--ds-ink-2)}
+.ds-bk-alt a{color:var(--ds-coral-deep);font-weight:800;text-decoration:underline;
+  text-underline-offset:2px;text-decoration-thickness:.5px;display:inline-block;
+  min-height:22px;padding:1px 2px}
 .ds-bk-note{margin:12px 0 0;padding:11px 12px;border:1px solid var(--ds-line);border-radius:14px;
   background:#fffdfb;font-size:11.6px;line-height:1.55;color:var(--ds-ink-2)}
 .ds-bk-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--ds-gap);

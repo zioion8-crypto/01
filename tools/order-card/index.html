@@ -860,7 +860,7 @@ function t(k){
 }
 
 var EXTRA4={
-  en:{hbK:"109 places · 39 lines · all free",hbT:"Seoul, Busan, Jeju — every place open, no sign-up",hbS:"No pass · no account · the 109-pin map file (.kml) is free too",hbGo:"Open the 109 →",lfPriv:"Privacy Policy",lfTerms:"Terms",lfAbout:"About",lfContact:"Contact",lfAffT:"Affiliate disclosure:",lfAff:"some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. All 109 places, the 39 Korean lines and the map file are free.",lfAdsT:"No ad scripts:",lfAds:"this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the",lfPrivL:"Privacy Policy"},
+  en:{hbK:"109 places · 39 lines · all free",hbT:"Seoul, Busan, Jeju — every place open, no sign-up",hbS:"No pass · no account · the 109-pin map file (.kml) is free too",hbGo:"Open the 109 →",lfPriv:"Privacy Policy",lfTerms:"Terms",lfAbout:"About",lfContact:"Contact",lfAffT:"Affiliate disclosure:",lfAff:"some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.",lfAdsT:"No ad scripts:",lfAds:"this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the",lfPrivL:"Privacy Policy"},
   ja:{hbK:"109か所 · 韓国語39フレーズ · すべて無料",hbT:"ソウル・釜山・済州 — どの場所もそのまま開けます。登録なし",hbS:"パス不要 · アカウント不要 · 109ピン地図ファイル（.kml）も無料",hbGo:"109か所を開く →",lfPriv:"プライバシーポリシー",lfTerms:"利用規約",lfAbout:"運営について",lfContact:"お問い合わせ",lfAffT:"アフィリエイト表記：",lfAff:"このページの予約リンク（Klook・KKday・Trip.com・GetYourGuide・Creatrip・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに紹介料が入ることがありますが、支払う金額は変わりません。109か所・韓国語39フレーズ・地図ファイルはすべて無料です。",lfAdsT:"広告スクリプトなし：",lfAds:"当サイトは広告配信ネットワークを読み込まず、広告 Cookie も書きません。収益はスポンサー表記のあるアフィリエイトリンクで支えています。詳細は",lfPrivL:"プライバシーポリシー"},
   tw:{hbK:"109 處 · 39 句韓語 · 全部免費",hbT:"首爾、釜山、濟州 — 每個地方都能直接打開，免註冊",hbS:"免通行證 · 免帳號 · 109 釘點地圖檔（.kml）也免費",hbGo:"打開 109 處 →",lfPriv:"隱私政策",lfTerms:"服務條款",lfAbout:"關於我們",lfContact:"聯絡我們",lfAffT:"聯盟行銷說明：",lfAff:"本頁的預訂連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）為聯盟連結；透過連結預訂時本站可能獲得少量佣金，你支付的價格不變。109 處地點、39 句韓語與地圖檔全部免費。",lfAdsT:"沒有廣告腳本：",lfAds:"本站不載入廣告聯播網、不寫廣告 Cookie；營運靠標示為贊助的聯盟連結。詳見",lfPrivL:"隱私政策"},
   cn:{hbK:"109 处 · 39 句韩语 · 全部免费",hbT:"首尔、釜山、济州 — 每个地方都能直接打开，免注册",hbS:"免通行证 · 免账号 · 109 钉点地图文件（.kml）也免费",hbGo:"打开 109 处 →",lfPriv:"隐私政策",lfTerms:"服务条款",lfAbout:"关于我们",lfContact:"联系我们",lfAffT:"联盟营销说明：",lfAff:"本页的预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）为联盟链接；通过链接预订时本站可能获得少量佣金，你支付的价格不变。109 处地点、39 句韩语与地图文件全部免费。",lfAdsT:"没有广告脚本：",lfAds:"本站不加载广告联播网、不写广告 Cookie；运营靠标注为赞助的联盟链接。详见",lfPrivL:"隐私政策"},
@@ -1005,13 +1005,10 @@ function setTab(id,opts){
   }
 }
 
-var FREE_PAGER={en:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",es:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",ja:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",tw:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",cn:"/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf"};
 var NEARBY={en:"/hub/nearby/",es:"/hub/nearby/es/",ja:"/hub/nearby/ja/",tw:"/hub/nearby/tw/",cn:"/hub/nearby/cn/"};
 function exitLinks(){
-  var u="?utm_source=ktb_tools&utm_medium=banner&utm_campaign=tool_to_creem";
-  var f=document.getElementById("exitFree"),p=document.getElementById("exitPaid");
-  if(f)f.setAttribute("href",(lang==="cn"||location.hostname.indexOf("cn.")===0)?FREE_PAGER.cn:(FREE_PAGER[lang]||FREE_PAGER.en));
-  if(p)p.setAttribute("href","https://www.creem.io/product/prod_ZWD2PZT3J2OKTTsO6ba7t"+u);
+  /* 2026-12-15 (P3-1): the Creem checkout is retired (the site is 100% free since
+     2026-12-14) and #exitFree / #exitPaid are not in this page's markup. */
   var n=document.getElementById("nsMap");
   if(n)n.setAttribute("href",NEARBY[lang]||NEARBY.en);
 }
@@ -1346,7 +1343,7 @@ window.addEventListener("hashchange",function(){
 </script>
 <script src="/assets/ktb-pdf-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215g" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215h" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
 <style>
@@ -1375,7 +1372,7 @@ window.addEventListener("hashchange",function(){
 
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html" data-i18n="lfPriv">Privacy Policy</a> · <a href="/terms.html" data-i18n="lfTerms">Terms</a> · <a href="/about.html" data-i18n="lfAbout">About</a> · <a href="/contact.html" data-i18n="lfContact">Contact</a></nav>
-  <p><b data-i18n="lfAffT">Affiliate disclosure:</b> <span data-i18n="lfAff">some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. All 109 places, the 39 Korean lines and the map file are free.</span></p>
+  <p><b data-i18n="lfAffT">Affiliate disclosure:</b> <span data-i18n="lfAff">some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.</span></p>
   <p><b data-i18n="lfAdsT">No ad scripts:</b> <span data-i18n="lfAds">this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the</span> <a href="/privacy.html" data-i18n="lfPrivL">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>

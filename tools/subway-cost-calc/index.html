@@ -318,7 +318,7 @@ font-size:12px;color:var(--ink2);line-height:1.5}
   </div>
 
   <!-- KTB-TOOLCTA (2026-12-13, Jije audit §3): replaces the single 24h strip that
-       sat below, and goes straight to Creem in a new tab, so the numbers on this
+       sat below, and opened a Creem checkout in a new tab (retired 2026-12-14), so the numbers on this
        screen stay put. Copy and prices live in assets/ktb-tool-pass-cta.js. -->
   <section id="ktbToolCta" data-ktb-cta="subway-cost-calc" hidden></section>
 
@@ -1279,15 +1279,13 @@ function i18nPaint(){
 }
 
 function exitLinks(){
-  var u="?utm_source=ktb_tools&utm_medium=banner&utm_campaign=tool_to_creem";
-  var f=document.getElementById("exitFree"),p=document.getElementById("exitPaid");
-  var PDF={en:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",es:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",ja:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",tw:"https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y",cn:"/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf"};
-  if(f)f.setAttribute("href",(lang==="cn"||location.hostname.indexOf("cn.")===0)?PDF.cn:(PDF[lang]||PDF.en));
+  /* 2026-12-15 (P3-1): the paid checkout this used to point at is retired (the site went
+     100% free on 2026-12-14). #exitFree / #exitPaid are not in this page's markup any
+     more, so the Creem addresses are gone rather than left as dead code. */
   var ra=document.getElementById("relAround");
   /* 2026-12-15 (P0-1): clean address + data-lang instead of ?lang= (robots.txt
      disallows the query; the label is stored on the tap by ktb-lang-link.js). */
   if(ra){ra.setAttribute("href","/hub/around/");ra.setAttribute("data-lang",lang);}
-  if(p)p.setAttribute("href","https://www.creem.io/payment/prod_2oLSTfGdGMXq5vryOHTvOo");
 }
 
 /* 2026-12-15 (P1-1): the language button now writes ?lang= as well, so the bottom
@@ -1343,7 +1341,7 @@ window.addEventListener("ktbcta:ready",function(){ try{ render(); }catch(e){} })
 <script src="/assets/ktb-pdf-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
 <script src="/assets/ktb-tool-pass-cta.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215g" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215h" defer></script>
 
 <!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
 <style>
@@ -1372,12 +1370,12 @@ window.addEventListener("ktbcta:ready",function(){ try{ render(); }catch(e){} })
 
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
-  <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides are sold through Creem; all 109 places, the 39 Korean lines and the map file are free.</p>
+  <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.</p>
   <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261215a" defer></script>
-<script src="/assets/ktb-static-i18n.js?v=20261215f" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261215g" defer></script>
 <!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
      any more (robots.txt disallows the query). The language the reader last read is
      remembered in this browser by assets/ktb-lang-link.js, and the tool reads it

@@ -194,7 +194,8 @@ footer{font-size:.74rem;color:var(--ink2);line-height:1.55;padding:4px 2px 0}
 <select id="dest"><option value="seoulstation">Seoul Station</option><option value="myeongdong" selected>Myeongdong · Euljiro</option><option value="hongdae">Hongdae</option><option value="gwanghwamun">Gwanghwamun · Insadong</option><option value="dongdaemun">Dongdaemun · DDP</option><option value="gangnam">Gangnam · Express Bus Terminal</option><option value="coex">COEX · Samseong</option><option value="jamsil">Jamsil · Gangbyeon · Gwangnaru</option><option value="mapo">Mapo · Gongdeok</option><option value="cheongnyangni">Cheongnyangni · Heunginjimun</option><option value="itaewon">Itaewon · Yongsan</option><option value="yeouido">Yeouido</option><option value="other">Somewhere else in Seoul</option></select>
 <div class="out" id="out" aria-live="polite"></div>
 <!-- KTB-TOOLCTA (2026-12-13, Jije audit §3): the tool had no pass link at all.
-     Three live tiers, straight to Creem in a new tab; copy in assets/ktb-tool-pass-cta.js. -->
+     The three tiers that used to live here opened a Creem checkout; since 2026-12-14
+     the slot is a free card (assets/ktb-tool-pass-cta.js). -->
 <section id="ktbToolCta" data-ktb-cta="night-arrival" hidden></section>
 <p class="foot" data-k="calc_foot">Night bus times are the airport's own departure tables; a departure is only counted if you reach the stop five minutes before it. Traffic and queues move these numbers; the board at the stop is final.</p>
 </section>
@@ -466,8 +467,8 @@ function init(){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 </script>
-<script src="/assets/ktb-tabbar.js?v=20261215g" defer></script>
-<script src="/assets/ktb-static-i18n.js?v=20261215f" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215h" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261215g" defer></script>
 <!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
      any more (robots.txt disallows the query). The language the reader last read is
      remembered in this browser by assets/ktb-lang-link.js, and the tool reads it

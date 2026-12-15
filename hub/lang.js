@@ -243,7 +243,7 @@ window.KTB_I18N = {
     'lf.terms': 'Terms',
     'lf.about': 'About',
     'lf.contact': 'Contact',
-    'lf.aff': '<b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. The digital guides are sold through Creem; all 109 places, the 39 lines and the map file are free.',
+    'lf.aff': '<b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.',
     'lf.noad': '<b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.',
   },
 
@@ -488,7 +488,7 @@ window.KTB_I18N = {
     'lf.terms': '利用規約',
     'lf.about': 'このサイトについて',
     'lf.contact': 'お問い合わせ',
-    'lf.aff': '<b>広告の表示：</b>このページの予約リンクの一部（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）はアフィリエイトリンクです。そこから予約しても支払う金額は変わりません。デジタルガイドは Creem で販売しています。109か所・39フレーズ・地図ファイルは無料です。',
+    'lf.aff': '<b>広告の表示：</b>このページの予約リンクの一部（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）はアフィリエイトリンクです。そこから予約しても支払う金額は変わりません。すべて無料です。109か所、韓国語39フレーズ、地図ファイル、すべてのツール——パス不要・アカウント不要・支払い不要。運営は上のアフィリエイトリンクで成り立っています。109か所・39フレーズ・地図ファイルは無料です。',
     'lf.noad': '<b>広告スクリプトなし：</b>当サイトは広告ネットワークのスクリプトも広告 Cookie も読み込みません。無料で使えるのは、表示箇所に「sponsored」と記した提携リンクによるものです。詳しくは<a href="/privacy.html">プライバシーポリシー</a>。',
   },
 
@@ -733,7 +733,7 @@ window.KTB_I18N = {
     'lf.terms': '服務條款',
     'lf.about': '關於本站',
     'lf.contact': '聯絡我們',
-    'lf.aff': '<b>聯盟連結說明：</b>本頁部分訂位連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）是聯盟連結；透過它們訂購，你付的價格不變。數位指南由 Creem 販售；109 處、39 句與地圖檔都免費。',
+    'lf.aff': '<b>聯盟連結說明：</b>本頁部分訂位連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）是聯盟連結；透過它們訂購，你付的價格不變。全部免費：109 處、39 句韓語、地圖檔與所有工具——免通行證、免帳號、免付款。本站靠上方的聯盟連結維持運作。',
     'lf.noad': '<b>沒有廣告腳本：</b>本站不載入任何廣告聯播網腳本，也不寫廣告 Cookie。本站免費，靠的是標示為贊助的聯盟連結。詳見<a href="/privacy.html">隱私權政策</a>。',
   },
 
@@ -978,7 +978,7 @@ window.KTB_I18N = {
     'lf.terms': '服务条款',
     'lf.about': '关于本站',
     'lf.contact': '联系我们',
-    'lf.aff': '<b>联盟链接说明：</b>本页部分预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）是联盟链接；通过它们下单，你付的价格不变。数字指南由 Creem 销售；109 处、39 句和地图文件都免费。',
+    'lf.aff': '<b>联盟链接说明：</b>本页部分预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）是联盟链接；通过它们下单，你付的价格不变。全部免费：109 处、39 句韩语、地图文件与所有工具——免通行证、免账号、免付款。本站依靠上方的联盟链接维持运营。',
     'lf.noad': '<b>没有广告脚本：</b>本站不加载任何广告网络脚本，也不写广告 Cookie。本站免费，靠的是标示为赞助的联盟链接。详见<a href="/privacy.html">隐私政策</a>。',
   },
 
@@ -1273,7 +1273,7 @@ window.KTB_I18N = {
     'lf.terms': 'Términos',
     'lf.about': 'Acerca de',
     'lf.contact': 'Contacto',
-    'lf.aff': '<b>Enlaces de afiliado:</b> algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son de afiliado; si reservas por ellos, el precio que pagas no cambia. Las guías digitales se venden a través de Creem; los 109 lugares, las 39 frases y el archivo de mapa son gratis.',
+    'lf.aff': '<b>Enlaces de afiliado:</b> algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son de afiliado; si reservas por ellos, el precio que pagas no cambia. Todo es gratis: los 109 lugares, las 39 frases en coreano, el archivo de mapa y todas las herramientas — sin pase, sin cuenta y sin pago. El sitio funciona con los enlaces de afiliado de arriba.',
     'lf.noad': '<b>Sin scripts de publicidad:</b> el sitio no carga ninguna red publicitaria ni escribe cookies de publicidad. Se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la <a href="/privacy.html">Política de privacidad</a>.',
   };
 

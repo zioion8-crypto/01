@@ -60,27 +60,31 @@
      tabs — home, map, tools, pass — and booking/fares/order live under
      tools. With mode 'off' (or no config loaded) the five tabs above
      render exactly as today and the pass tab never appears. */
+  /* 2026-12-15 (P3-1): the fourth tab pointed at the paid Pass that ended on 2026-12-14.
+     The same slot now names the free set (#ktb-pass is the "everything is free" block on
+     the home page). The four-tab layout is only used while a pass mode is on, so this
+     text is the last place the word Pass could still reach a screen. */
   var TABS4 = {
     en: [['🏠', 'Home', 'Korea Travel Bible home'],
          ['📍', 'Map', 'The 109-place map'],
          ['🧰', 'Tools', 'Booking, fares, order card and more'],
-         ['🎫', 'Pass', 'Korea Travel Bible Pass']],
+         ['🎁', 'Free', 'All 109 places and every tool — free']],
     ja: [['🏠', 'ホーム', 'Korea Travel Bible ホーム'],
          ['📍', '地図', '109か所の地図'],
          ['🧰', 'ツール', '予約・運賃・注文カードなど'],
-         ['🎫', 'パス', 'Korea Travel Bible パス']],
+         ['🎁', '無料', '109か所と全ツールが無料']],
     tw: [['🏠', '首頁', 'Korea Travel Bible 首頁'],
          ['📍', '地圖', '109 處地圖'],
          ['🧰', '工具', '預約、票價、點餐卡等'],
-         ['🎫', '通行證', 'Korea Travel Bible 通行證']],
+         ['🎁', '免費', '109 處與全部工具免費']],
     cn: [['🏠', '首页', 'Korea Travel Bible 首页'],
          ['📍', '地图', '109 处地图'],
          ['🧰', '工具', '预订、票价、点餐卡等'],
-         ['🎫', '通行证', 'Korea Travel Bible 通行证']],
+         ['🎁', '免费', '109 处与全部工具免费']],
     es: [['🏠', 'Inicio', 'Inicio de Korea Travel Bible'],
          ['📍', 'Mapa', 'Los 109 lugares, gratis'],
          ['🧰', 'Herramientas', 'Reservas, tarifas, tarjeta para pedir y más'],
-         ['🎫', 'Pase', 'Pase Korea Travel Bible']]
+         ['🎁', 'Gratis', 'Los 109 lugares y todas las herramientas, gratis']]
   };
   function passOn() {
     var c = window.KTB_PASS || {};

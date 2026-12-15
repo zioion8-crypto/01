@@ -2,6 +2,22 @@
 <html lang="ja" data-lang-lock="ja">
 <head>
 <meta charset="utf-8">
+<script>
+/* 2026-12-15 (P2-1) — an old ?lang= link to this hub used to leave the body in English
+   while only the bottom bar switched language. Each edition has its own address now, so
+   the link is sent there before anything is painted. The parameter is not forwarded:
+   robots.txt disallows /*?lang=, and the address itself names the language. */
+(function () {
+  var m = location.search.match(/[?&]lang=(en|ja|tw|cn|es)/i);
+  if (!m) return;
+  var l = m[1].toLowerCase();
+  var rest = location.search.replace(/^[?]/, '').split('&').filter(function (p) {
+    return p && !/^lang=(en|ja|tw|cn|es)$/i.test(p);
+  }).join('&');
+  var path = l === 'en' ? '/hub/booking/' : '/hub/booking/' + l + '/';
+  location.replace(path + (rest ? '?' + rest : '') + location.hash);
+})();
+</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -48,7 +64,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215e">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215f">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261215e">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261215a">
 <link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261215a">
@@ -99,18 +115,7 @@
         <p class="ds-bk-t">AREX エクスプレス — ソウル駅まで43分</p>
         <p class="ds-bk-s">$8.69から · 同じ ₩13,000 の乗車 · 4.8★</p>
         <a class="ds-bk-go" href="https://klook.tp.st/Sk58hvPT" target="_blank" rel="sponsored noopener" data-partner="klook" data-category="airport-rail" data-lang="ja" data-placement="booking-s2">AREX 直通列車を予約（Klook）</a>
-      </li>
-      <li class="ds-bk-c" data-sec="2">
-        <div class="ds-bk-top"><span class="ds-bk-aff">提携</span><span class="ds-bk-op">KKday</span><span class="ds-bk-chk">価格確認 2026-12-04</span></div>
-        <p class="ds-bk-t">同じAREXチケットをKKdayで</p>
-        <p class="ds-bk-s">$8.60から · 4.8★</p>
-        <a class="ds-bk-go" href="https://kkday.tp.st/AIDiHV68" target="_blank" rel="sponsored noopener" data-partner="kkday" data-category="airport-rail" data-lang="ja" data-placement="booking-s2">AREX チケットを予約（KKday）</a>
-      </li>
-      <li class="ds-bk-c" data-sec="2">
-        <div class="ds-bk-top"><span class="ds-bk-aff">提携</span><span class="ds-bk-op">Trip.com</span><span class="ds-bk-chk">価格確認 2026-12-04</span></div>
-        <p class="ds-bk-t">同じAREXチケットをTrip.comで</p>
-        <p class="ds-bk-s">$8.63から · 4.8★</p>
-        <a class="ds-bk-go" href="https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-arex-ticket&amp;url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fdetail%2F50095890%2F" target="_blank" rel="sponsored noopener" data-partner="trip.com" data-category="airport-rail" data-lang="ja" data-placement="booking-s2">AREX チケットを予約（Trip.com）</a>
+        <p class="ds-bk-alt">同じチケットを他の販売先で： <a href="https://kkday.tp.st/AIDiHV68" target="_blank" rel="sponsored noopener" data-partner="kkday" data-category="airport-rail" data-lang="ja" data-placement="booking-s2-alt">KKday</a> · <a href="https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-arex-ticket&amp;url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fdetail%2F50095890%2F" target="_blank" rel="sponsored noopener" data-partner="trip.com" data-category="airport-rail" data-lang="ja" data-placement="booking-s2-alt">Trip.com</a></p>
       </li>
       <li class="ds-bk-c" data-sec="2">
         <div class="ds-bk-top"><span class="ds-bk-aff">提携</span><span class="ds-bk-op">Trip.com</span><span class="ds-bk-chk">価格は日付ごと</span></div>
@@ -231,13 +236,13 @@
 </style>
 <footer class="ktb-legal">
   <nav aria-label="サイト情報"><a href="/privacy.html">プライバシーポリシー</a> · <a href="/terms.html">利用規約</a> · <a href="/about.html">運営について</a> · <a href="/contact.html">お問い合わせ</a></nav>
-  <p><b>アフィリエイト表記：</b>このページの提携リンク（Trip.com・Klook・KKday・Airalo・Welcome Pickups・GetYourGuide・Creatrip・Radical Storage・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに少額の手数料が入り、あなたの支払う価格は変わりません。109か所、韓国語39フレーズ、地図ファイルは無料です。</p>
+  <p><b>アフィリエイト表記：</b>このページの提携リンク（Trip.com・Klook・KKday・Airalo・Welcome Pickups・GetYourGuide・Creatrip・Radical Storage・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに少額の手数料が入り、あなたの支払う価格は変わりません。すべて無料です。109か所、韓国語39フレーズ、地図ファイル、すべてのツール——パス不要・アカウント不要・支払い不要。運営はこのアフィリエイトリンクで成り立っています。</p>
   <p><b>広告スクリプトなし：</b>当サイトは広告ネットワークを持たず、広告Cookieも書きません。詳細は<a href="/privacy.html">プライバシーポリシー</a>へ。</p>
 </footer>
 <script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215g" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215h" defer></script>
 <script>
 /* One event per tap on a partner card: which situation, which partner, which slot —
    and never who. The labels on the anchors (data-partner · data-category ·

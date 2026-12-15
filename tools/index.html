@@ -228,14 +228,14 @@
 
 <footer class="ktb-legal">
   <nav aria-label="Site information"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></nav>
-  <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Digital guides are sold through Creem; all 109 places, the 39 Korean lines and the map file are free.</p>
+  <p><b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.</p>
   <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
   <p class="ktb-sitenav"><a href="/hub/booking/">Booking — flight, bed, ride</a> · <a href="/hub/nearby/">The 109 places</a> · <a href="/tools/">All free tools</a></p>
 </footer>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
 <script src="/assets/ktb-pdf-track.js?v=20261215a" defer></script>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215g" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215h" defer></script>
 <script src="/assets/ktb-tool-pass-cta.js?v=20261215a" defer></script>
 <script>
 (function(){
@@ -573,6 +573,17 @@ if(nl.indexOf("ja")===0)lang="ja";else if(nl.indexOf("zh")===0)lang=(nl.indexOf(
 
 function t(k){return (T[lang]&&T[lang][k]!=null)?T[lang][k]:(T.en[k]!=null?T.en[k]:"");}
 
+/* 2026-12-15 (P2-2): the page painted its body in the reader's language but left
+   <html lang="en">, and the bottom bar and the legal footer both read that attribute —
+   so a Japanese body sat above an English bar and an English footer. The attribute now
+   follows the language this page decided on, and the bar and footer re-render from it
+   (both observe <html lang>). META[lang].html is the BCP-47 value (zh-Hant / zh-Hans). */
+function syncHtmlLang(){
+  var m=META[lang]||META.en;
+  var l=m.html||lang;
+  if(document.documentElement.getAttribute("lang")!==l)document.documentElement.setAttribute("lang",l);
+}
+
 function applyMeta(){
   var m=META[lang]||META.en;
   document.title=m.title;
@@ -692,10 +703,11 @@ function ktbSyncLangURL(L){
 }
 
 function boot(){
+  syncHtmlLang();
   var box=document.getElementById("langs");
   [["en","EN"],["es","ES"],["ja","日本語"],["tw","繁中"],["cn","简体"]].forEach(function(p){
     var b=document.createElement("button");b.type="button";b.textContent=p[1];b.setAttribute("data-l",p[0]);
-    b.addEventListener("click",function(){lang=p[0];paintText();paintRecent();ktbSyncLangURL(lang);});
+    b.addEventListener("click",function(){lang=p[0];syncHtmlLang();paintText();paintRecent();ktbSyncLangURL(lang);});
     box.appendChild(b);
   });
   var sits=document.getElementById("sits");
@@ -716,7 +728,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 else boot();
 })();
 </script>
-<script src="/assets/ktb-static-i18n.js?v=20261215f" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261215g" defer></script>
 <!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
      any more (robots.txt disallows the query). The language the reader last read is
      remembered in this browser by assets/ktb-lang-link.js, and the tool reads it

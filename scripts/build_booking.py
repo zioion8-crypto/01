@@ -88,6 +88,13 @@ BAR_ARIA = {
 # ---- the fifteen partner cards -------------------------------------------------
 # (key, section, partner, category, href, the "when the price was read" key)
 # key picks the title/sub text out of booking_text.C; the CTA label out of CTA below.
+# 2026-12-15 (P2-4): the AREX ticket was three cards in a row (Klook · KKday · Trip.com,
+# $8.60–$8.69). To a reader seeing the section for the first time the only difference was
+# the cents, and the three cards pushed everything else down the screen. One card stays —
+# the AREX Express on Klook — and the other two sellers are named under it as text links,
+# so the choice is still there (and still sends its own affiliate click) without the
+# three-look-alike wall. ALT_CARDS holds those secondary sellers: the same hrefs and the
+# same GA4 labels, rendered one size down.
 CARDS = [
     ("tF", 1, "trip.com", "flight",
      "https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-flights&url=https%3A%2F%2Fwww.trip.com%2Fflights%2F", "live"),
@@ -95,10 +102,6 @@ CARDS = [
      "https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-seoul-hotels&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274", "live"),
     ("tAk", 2, "klook", "airport-rail",
      "https://klook.tp.st/Sk58hvPT", "read"),
-    ("tAd", 2, "kkday", "airport-rail",
-     "https://kkday.tp.st/AIDiHV68", "read"),
-    ("tAt", 2, "trip.com", "airport-rail",
-     "https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-arex-ticket&url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fdetail%2F50095890%2F", "read"),
     ("tPt", 2, "trip.com", "airport-transfer",
      "https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-icn-pickup&url=https%3A%2F%2Fwww.trip.com%2Fairport-transfers%2Fairport-icn%2F", "live"),
     ("tPw", 2, "welcomepickups", "airport-transfer",
@@ -120,6 +123,15 @@ CARDS = [
     ("tL", 5, "radicalstorage", "luggage",
      "https://radicalstorage.tp.st/t9WlSEgQ", "live"),
 ]
+
+# The card that keeps a secondary row of sellers: card key -> [(CTA key, partner, href)]
+ALT_CARDS = {
+    "tAk": [
+        ("tAd", "kkday", "https://kkday.tp.st/AIDiHV68"),
+        ("tAt", "trip.com",
+         "https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-arex-ticket&url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fdetail%2F50095890%2F"),
+    ],
+}
 
 # Partner name printed on the card (a proper noun, the same in every language).
 PARTNER_NAME = {
@@ -232,31 +244,31 @@ LEGAL = {
     "en": {
         "navA": "Site information",
         "privacy": "Privacy Policy", "terms": "Terms", "about": "About", "contact": "Contact",
-        "aff": "<b>Affiliate disclosure:</b> the partner links on this page (Trip.com, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. All 109 places, the 39 Korean lines and the map file are free.",
+        "aff": "<b>Affiliate disclosure:</b> the partner links on this page (Trip.com, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on these affiliate links.",
         "ads": "<b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie. Details in the <a href=\"/privacy.html\">Privacy Policy</a>.",
     },
     "ja": {
         "navA": "サイト情報",
         "privacy": "プライバシーポリシー", "terms": "利用規約", "about": "運営について", "contact": "お問い合わせ",
-        "aff": "<b>アフィリエイト表記：</b>このページの提携リンク（Trip.com・Klook・KKday・Airalo・Welcome Pickups・GetYourGuide・Creatrip・Radical Storage・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに少額の手数料が入り、あなたの支払う価格は変わりません。109か所、韓国語39フレーズ、地図ファイルは無料です。",
+        "aff": "<b>アフィリエイト表記：</b>このページの提携リンク（Trip.com・Klook・KKday・Airalo・Welcome Pickups・GetYourGuide・Creatrip・Radical Storage・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに少額の手数料が入り、あなたの支払う価格は変わりません。すべて無料です。109か所、韓国語39フレーズ、地図ファイル、すべてのツール——パス不要・アカウント不要・支払い不要。運営はこのアフィリエイトリンクで成り立っています。",
         "ads": "<b>広告スクリプトなし：</b>当サイトは広告ネットワークを持たず、広告Cookieも書きません。詳細は<a href=\"/privacy.html\">プライバシーポリシー</a>へ。",
     },
     "tw": {
         "navA": "網站資訊",
         "privacy": "隱私權政策", "terms": "服務條款", "about": "關於本站", "contact": "聯絡我們",
-        "aff": "<b>聯盟連結說明：</b>本頁的合作連結（Trip.com、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）為聯盟連結，透過它們預訂時本站可能獲得少量佣金，你付的價格不變。109 處地點、39 句韓語與地圖檔皆為免費。",
+        "aff": "<b>聯盟連結說明：</b>本頁的合作連結（Trip.com、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）為聯盟連結，透過它們預訂時本站可能獲得少量佣金，你付的價格不變。全部免費：109 處、39 句韓語、地圖檔與所有工具——免通行證、免帳號、免付款。本站靠這些聯盟連結維持運作。",
         "ads": "<b>沒有廣告腳本：</b>本站沒有廣告聯播網，也不寫廣告 Cookie。詳見<a href=\"/privacy.html\">隱私權政策</a>。",
     },
     "cn": {
         "navA": "网站信息",
         "privacy": "隐私政策", "terms": "服务条款", "about": "关于本站", "contact": "联系我们",
-        "aff": "<b>联盟链接说明：</b>本页的合作链接（Trip.com、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）为联盟链接，通过这些链接预订时本站可能获得少量佣金，你付的价格不变。109 处地点、39 句韩语与地图文件均免费。",
+        "aff": "<b>联盟链接说明：</b>本页的合作链接（Trip.com、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）为联盟链接，通过这些链接预订时本站可能获得少量佣金，你付的价格不变。全部免费：109 处、39 句韩语、地图文件与所有工具——免通行证、免账号、免付款。本站依靠这些联盟链接维持运营。",
         "ads": "<b>没有广告脚本：</b>本站没有广告网络，也不写广告 Cookie。详见<a href=\"/privacy.html\">隐私政策</a>。",
     },
     "es": {
         "navA": "Información del sitio",
         "privacy": "Privacidad", "terms": "Condiciones", "about": "Quiénes somos", "contact": "Contacto",
-        "aff": "<b>Aviso de afiliación:</b> los enlaces de socio de esta página (Trip.com, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) son enlaces de afiliado: si reservas desde uno, podemos ganar una pequeña comisión y el precio que pagas sigue siendo el mismo. Los 109 lugares, las 39 frases en coreano y el archivo de mapa son gratis.",
+        "aff": "<b>Aviso de afiliación:</b> los enlaces de socio de esta página (Trip.com, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) son enlaces de afiliado: si reservas desde uno, podemos ganar una pequeña comisión y el precio que pagas sigue siendo el mismo. Todo es gratis: los 109 lugares, las 39 frases en coreano, el archivo de mapa y todas las herramientas — sin pase, sin cuenta y sin pago. El sitio funciona con estos enlaces de afiliado.",
         "ads": "<b>Sin scripts de publicidad:</b> este sitio no tiene red publicitaria ni escribe cookies de anuncios. Detalles en la <a href=\"/privacy.html\">política de privacidad</a>.",
     },
 }
@@ -386,6 +398,18 @@ def build(lang: str) -> str:
         cards = [c for c in CARDS if c[1] == n]
         lis = []
         for key, sec, partner, category, href, stamp in cards:
+            alt = ""
+            if key in ALT_CARDS:
+                links = []
+                for akey, apartner, ahref in ALT_CARDS[key]:
+                    links.append(
+                        '<a href="{href}" target="_blank" rel="sponsored noopener"'
+                        ' data-partner="{partner}" data-category="{category}" data-lang="{lang}"'
+                        ' data-placement="booking-s{n}-alt">{name}</a>'.format(
+                            href=esc(ahref), partner=apartner, category=category, lang=lang,
+                            n=n, name=esc(PARTNER_NAME[apartner])))
+                alt = ('        <p class="ds-bk-alt">{label} {links}</p>\n'
+                       .format(label=esc(T["alt"]), links=" · ".join(links)))
             lis.append(
                 '      <li class="ds-bk-c" data-sec="{sec}">\n'
                 '        <div class="ds-bk-top"><span class="ds-bk-aff">{aff}</span>'
@@ -396,11 +420,12 @@ def build(lang: str) -> str:
                 '        <a class="ds-bk-go" href="{href}" target="_blank" rel="sponsored noopener"'
                 ' data-partner="{partner}" data-category="{category}" data-lang="{lang}"'
                 ' data-placement="booking-s{n}">{cta}</a>\n'
+                '{alt}'
                 '      </li>'.format(
                     sec=sec, aff=esc(T["aff"]), op=PARTNER_NAME[partner],
                     stamp=esc(T[stamp]), t=esc(C[key]), s=esc(C["f" + key[1:]]),
                     href=esc(href), partner=partner, category=category, lang=lang, n=n,
-                    cta=esc(cta[key])))
+                    cta=esc(cta[key]), alt=alt))
         secs.append(
             '  <section class="ds-bk-sec" id="s{n}">\n'
             '    <h2 class="ds-bk-sec-h">{h}</h2>\n'
@@ -431,6 +456,22 @@ def build(lang: str) -> str:
 <html lang="{html_lang}" data-lang-lock="{lang}">
 <head>
 <meta charset="utf-8">
+<script>
+/* 2026-12-15 (P2-1) — an old ?lang= link to this hub used to leave the body in English
+   while only the bottom bar switched language. Each edition has its own address now, so
+   the link is sent there before anything is painted. The parameter is not forwarded:
+   robots.txt disallows /*?lang=, and the address itself names the language. */
+(function () {{
+  var m = location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/i);
+  if (!m) return;
+  var l = m[1].toLowerCase();
+  var rest = location.search.replace(/^[?]/, '').split('&').filter(function (p) {{
+    return p && !/^lang=(en|ja|tw|cn|es)$/i.test(p);
+  }}).join('&');
+  var path = l === 'en' ? '/hub/booking/' : '/hub/booking/' + l + '/';
+  location.replace(path + (rest ? '?' + rest : '') + location.hash);
+}})();
+</script>
 {ga}
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fff7f2">
@@ -456,7 +497,7 @@ def build(lang: str) -> str:
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215e">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261215f">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261215e">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261215a">
 <link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261215a">
@@ -524,7 +565,7 @@ def build(lang: str) -> str:
 <script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
 <script src="/assets/ktb-track.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215g" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261215h" defer></script>
 {TRACK}
 </body>
 </html>
