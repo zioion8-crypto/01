@@ -18,11 +18,14 @@
  *                         koreatravelbible.com, so the two hosts never claim the
  *                         same non-Chinese page
  * - HTML on a path that exists only on the origin (/es/…, /tw/…, /ja/near/…) ->
- *                         served as the origin page it is, and its head is left
- *                         as the origin has it (same rule as a shared page):
- *                         this host is the canonical home of the Chinese
- *                         edition only, never of English, Japanese, Spanish or
- *                         Traditional Chinese content (2026-12-10).
+ *                         301 to that same path on koreatravelbible.com
+ *                         (2026-12-15). Before that the page was proxied with the
+ *                         origin's own canonical, which Google still listed as a
+ *                         duplicate of the main domain (중복 페이지, Google에서 사용자와
+ *                         다른 표준을 선택함, 7 URLs in the 2026-12-11 report);
+ *                         this host is the canonical home of the Chinese edition
+ *                         only, never of English, Japanese, Spanish or Traditional
+ *                         Chinese content (2026-12-10).
  * - /robots.txt        -> Chinese/Baidu-friendly robots
  * - /llms.txt          -> the Simplified Chinese llms summary (origin /cn/llms.txt),
  *                         falling back to the main site's /llms.txt if it is missing
@@ -95,6 +98,32 @@ Disallow: /*?discount_code=
 Sitemap: ${SITE}/sitemap.xml
 Sitemap: ${SITE}/sitemap-pseo.xml
 `;
+
+/*
+ * Paths that never belong to this host (2026-12-15).
+ *
+ * This host is the canonical home of the Simplified Chinese edition and nothing
+ * else. A non-Chinese language edition has its own address on the main domain, so
+ * proxying it here made a copy whose canonical pointed at koreatravelbible.com:
+ * correct for the head, but Google still counted the copy as a duplicate and chose
+ * the main domain itself — GSC's "중복 페이지, Google에서 사용자와 다른 표준을 선택함"
+ * listed 7 such URLs on 2026-12-11 (cn /ja/…, /tw/…, /es/… and /korea-japan/).
+ * A 301 says the same thing in one hop and takes the URL out of this host's
+ * coverage instead of leaving a permanently-duplicate page behind.
+ *
+ * Only trees that exist on the origin are listed: a 301 into a 404 would be worse
+ * than the duplicate it replaced.
+ */
+const NON_CN_PREFIXES = [
+  '/ja/', '/tw/', '/es/', '/en/',
+  '/hub/nearby/ja/', '/hub/nearby/tw/', '/hub/nearby/es/',
+  '/hub/booking/ja/', '/hub/booking/tw/', '/hub/booking/es/',
+];
+const NON_CN_EXACT = new Set(['/ja', '/tw', '/es', '/en', '/korea-japan', '/korea-japan/index.html']);
+
+function isNonChinesePath(p) {
+  return NON_CN_EXACT.has(p) || NON_CN_PREFIXES.some((d) => p.startsWith(d));
+}
 
 function isRootPath(p) {
   if (ROOT_FILES.has(p)) return true;
@@ -262,6 +291,11 @@ async function proxy(request, url) {
    * 사용자와 다른 표준을 선택함) for cn.koreatravelbible.com/es/ruta-army/,
    * /tw/korea-mobile-payment-2026/ and /tw/twqr-linepay-korea-2026/.
    * With the served path, only a genuine /cn/ page claims this host.
+   *
+   * 2026-12-15: a non-Chinese edition is no longer proxied at all —
+   * fetch() answers it with a 301 to the main domain before reaching here
+   * (isNonChinesePath), so this fallback now only serves a shared path
+   * (/hub/…, /tools/…) whose language is chosen by ?lang=.
    */
   let servedPath = candidates[0];
   for (const c of candidates) {
@@ -558,6 +592,10 @@ export default {
     if (p.startsWith('/cn/') || p === '/cn') {
       const rest = p.slice(3) || '/';
       return Response.redirect(SITE + rest + url.search, 301);
+    }
+    if (isNonChinesePath(p)) {
+      // A language edition that is not Chinese lives on the main domain only.
+      return Response.redirect(ORIGIN + p + url.search, 301);
     }
     const res = await proxy(request, url);
     if (res.status === 404 && p !== '/') {

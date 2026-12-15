@@ -25,6 +25,7 @@
 | `/hub/…`, `/tools/…`, `/free/…`, `/assets/…`, `/icons/…`, `/img/…`, 루트 파일 | 같은 경로 |
 | 그 밖의 경로(예: `/alipay-wechat-korea-2026/`) | `/cn` + 경로 |
 | `/cn/…` | 301 → 접두어 제거 (한 페이지 = 한 URL) |
+| `/ja/…`·`/tw/…`·`/es/…`·`/en/…`·`/korea-japan/`·`/hub/nearby/ja|tw|es/`·`/hub/booking/ja|tw|es/` | **301 → 메인 도메인 같은 경로** (2026-12-15). 이 호스트는 중국어판의 정본일 뿐이라 비중국어 에디션을 여기서 200 으로 중계하지 않습니다 |
 | `/robots.txt` | Baiduspider·Bytespider·Sogou·360·Yisou + 주요 AI 크롤러(GPTBot·OAI-SearchBot·ChatGPT-User·PerplexityBot/User·ClaudeBot/User/SearchBot·Google-Extended·Applebot-Extended) 허용 + `?lang=`·`?course=`·`?utm_`·`?discount_code=` 는 Disallow(정본은 파라미터 없는 URL) + 이 사이트맵 |
 | `/sitemap.xml` | `worker.js` 의 `CN_PAGES`(중국어 14 URL)로 직접 생성. `live` 로 표시된 3건(`/`, `/hub/nearby/cn/` = `spots`, `/alerts/` = `alerts`)의 lastmod 는 요청 시점에 원본에서 읽어 채웁니다 (2026-12-11부터) |
 | `/llms.txt` | 원본 `/cn/llms.txt`(중국어 llms 요약). 없으면 메인의 영문 `/llms.txt` 로 폴백 — 404 를 내지 않는다 |
@@ -47,7 +48,7 @@ HTTP 200 을 그대로 유지하되, `<link rel="canonical">`·`og:url`·JSON-LD
 | `/hub/nearby/cn/` · `/hub/booking/cn/` | 같은 경로 | 자기 호스트(정적 값 그대로) | 중국어 nearby · 중국어 예약 허브 (2026-12-15 추가) |
 | `/hub/nearby/` (영문 페이지) | `/hub/nearby/` | **원본 그대로**(canonical = 메인 영문, `zh-Hans` = `cn…/hub/nearby/cn/`) | 양쪽이 같은 영문 페이지를 정본으로 주장하지 않음. 언어 바의 EN 이 그대로 동작 |
 | `/tools/`, `/free/`, `/hub/around/` 등 공용 페이지 | 같은 경로 | **원본 그대로**(canonical = 메인) | `?lang=` 로 언어가 바뀌는 공용 URL — 한 URL 에 정본 하나 |
-| `/es/…`, `/tw/…`, `/ja/near/…` 처럼 원본에만 있는 깊은 경로 | 원본 같은 경로(폴백) | **원본 그대로**(canonical = 메인, `lang`·hreflang 도 손대지 않음) | 2026-12-10: 이 호스트는 **중국어판의 정본**일 뿐, 스페인어·일본어·번체중문 페이지의 정본이 아니다. 예전에는 이 경로들이 `candidates[0]`(`/cn/…`, 404) 을 기준으로 판정돼 자기 호스트 canonical·`lang="zh-CN"`·자기 자신을 가리키는 `zh-Hans` 가 붙었고, GSC 가 `중복 페이지, Google에서 사용자와 다른 표준을 선택함` 3건으로 잡았다 |
+| `/es/…`, `/tw/…`, `/ja/near/…` 처럼 원본에만 있는 깊은 경로 | **301 → 메인 같은 경로** (2026-12-15) | 원본 값 그대로 | 2026-12-10: 이 호스트는 **중국어판의 정본**일 뿐, 스페인어·일본어·번체중문 페이지의 정본이 아니다. 예전에는 이 경로들이 `candidates[0]`(`/cn/…`, 404) 을 기준으로 판정돼 자기 호스트 canonical·`lang="zh-CN"`·자기 자신을 가리키는 `zh-Hans` 가 붙었고, GSC 가 `중복 페이지, Google에서 사용자와 다른 표준을 선택함` 3건으로 잡았다. 2026-12-15 에는 원본 canonical 만 붙인 중계도 중복으로 남아 301 로 바꿨다 |
 
 `workers.dev` 미리보기 주소로 들어온 응답에는 `X-Robots-Tag: noindex` 가 붙습니다.
 
@@ -93,6 +94,15 @@ Disallow 하고, canonical 은 언제나 파라미터 없는 URL 을 가리킵�
 `/cn/llms.txt` 는 이 저장소의 파일이라 `git push` 만으로 최신이 되고, 워커는 어느 파일을 줄지만 고릅니다.
 
 ## 최근 배포
+- **2026-12-15 (2차)** — 비중국어 에디션 301. `/ja/…`·`/tw/…`·`/es/…`·`/en/…` 정본과
+  `/korea-japan/`, `/hub/nearby/{ja,tw,es}/`, `/hub/booking/{ja,tw,es}/` 를 메인 도메인 같은
+  경로로 **301** 합니다. GSC 2026-12-11 보고서의 `중복 페이지, Google에서 사용자와 다른 표준을
+  선택함` 7건(cn `/korea-japan/`, `/ja/incheon-midnight-transport-2026/`,
+  `/ja/tax-refund-korea-2026/`, `/tw/tax-refund-emart-oliveyoung-2026/`,
+  `/tw/korea-mobile-payment-2026/`, `/tw/twqr-linepay-korea-2026/`, `/es/ruta-army/`)을
+  중계(200 + 원본 canonical) 대신 한 홉 301 로 정리한 것입니다. 중국어 경로(`/`, `/alerts/`,
+  `/arrival/`, CN 기사, `/hub/nearby/cn/`, `/hub/booking/cn/`)와 공용 경로(`/hub/…`·`/tools/…`·
+  `/free/…`)는 그대로입니다.
 - **2026-12-15** — 예약 허브의 중국어판 `/hub/booking/cn/` 을 `CN_PAGES` 에 넣고 정본 규칙
   (`HeadRewriter.isCn`)에 `/hub/booking/cn/` 을 더했습니다. 배포 후 확인: cn 사이트맵 14 URL
   (`/hub/booking/cn/` 포함, 5개 언어 상호 hreflang), 그 페이지 `lang="zh-CN"`·canonical 자기

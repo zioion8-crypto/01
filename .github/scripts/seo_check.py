@@ -97,6 +97,16 @@ STALE_DATASET_COPY = (
 # declaring it as an alternate (the 2026-11-27 GSC conflict) would split the signals again.
 CLUSTER_EXCLUDED = ("/cheat-sheet/",)
 
+# A link a crawler can follow must be a URL, not a line of copy. The 2026-12-06 crawl
+# produced five 404s of this shape (GSC, reported 2026-12-11): /ja/￼￼写真,
+# /free/ja-1pager.pdf￼・ソウルの実用情報まとめ（日本語）, /cheat-sheet/; — a link label
+# pasted into the href, and a bare URL in llms.txt followed directly by a semicolon.
+# U+FFFC is what a copied rendered page leaves where an image or element boundary was.
+HREF_RE = re.compile(r'(?:href|src)\s*=\s*"([^"]*)"', re.I)
+# A bare URL at the end of a sentence is fine; one glued to ';' became its own 404 URL.
+LLMS_URL_GLUE_RE = re.compile(r'https?://[^\s)>\)\]"\',;]+;')
+LLMS_FILES = ("llms.txt", "llms-full.txt", "cn/llms.txt")
+
 SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 XH = "{http://www.w3.org/1999/xhtml}"
 
@@ -461,6 +471,29 @@ def main() -> int:
             if places and free.get("locked") not in (None, 0):
                 err(f"[spots] meta.freeOpen.locked is {free.get('locked')}, "
                     "but no place is locked")
+
+    # 7) every href/src on a served page is a URL a crawler can follow
+    for f in sorted(root.rglob("*.html")):
+        rel = f.relative_to(root).as_posix()
+        if rel.startswith("deliverables/"):
+            continue                      # screenshots kept as evidence, not served pages
+        text = f.read_text(encoding="utf-8", errors="replace")
+        for value in HREF_RE.findall(text):
+            bad = ("\ufffc" in value
+                   or any(ord(c) > 127 for c in value)
+                   or value.rstrip().endswith(";"))
+            if bad:
+                err(f"[href] {rel} links to {value!r}, which is copy in a URL "
+                    "(crawlers turn it into a 404)")
+
+    for name in LLMS_FILES:
+        f = root / name
+        if not f.is_file():
+            continue
+        for glued in LLMS_URL_GLUE_RE.findall(f.read_text(encoding="utf-8", errors="replace")):
+            if not glued.endswith("&#59;") and not glued.endswith("%3B"):
+                err(f"[llms] {name}: a URL is followed directly by ';' ({glued}) "
+                    "— that whole string is crawled as its own 404 URL")
 
     for w in dict.fromkeys(warnings):
         print(f"WARN  {w}")
