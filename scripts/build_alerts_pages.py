@@ -178,20 +178,22 @@ WX_ATTR = ('Forecast: Apple Weather — '
            'rel="noopener">data sources</a>')
 
 # ---------------------------------------------------------------- link helpers
+# Three of the linked screens keep one address for all five languages and read the
+# language from ?lang= or from the label a tap left behind. Linking them with
+# ?lang= put a robots.txt-disallowed URL on five indexed pages (2026-12-15, P0-1),
+# so the address is clean here and the anchor carries data-lang=; the reader's tap
+# is what /assets/ktb-lang-link.js remembers (2026-12-16).
+TOOL_ADDR = {'dayroute': '/tools/day-route/',
+             'transit': '/tools/seoul-transit-map/',
+             'calc': '/tools/subway-cost-calc/'}
+LANG_LINK_TAG = ('<script src="/assets/ktb-lang-link.js?v=20261215a" defer>'
+                 '</script>')
+
+
 def L(lang, kind):
     """One internal URL per language, following the site's existing path system."""
-    if kind == 'dayroute':
-        return {'en': '/tools/day-route/', 'ja': '/tools/day-route/?lang=ja',
-                'tw': '/tools/day-route/?lang=tw', 'cn': '/tools/day-route/?lang=cn',
-                'es': '/tools/day-route/?lang=es'}[lang]
-    if kind == 'transit':
-        return {'en': '/tools/seoul-transit-map/', 'ja': '/tools/seoul-transit-map/?lang=ja',
-                'tw': '/tools/seoul-transit-map/?lang=tw', 'cn': '/tools/seoul-transit-map/?lang=cn',
-                'es': '/tools/seoul-transit-map/?lang=es'}[lang]
-    if kind == 'calc':
-        return {'en': '/tools/subway-cost-calc/', 'ja': '/tools/subway-cost-calc/?lang=ja',
-                'tw': '/tools/subway-cost-calc/?lang=tw', 'cn': '/tools/subway-cost-calc/?lang=cn',
-                'es': '/tools/subway-cost-calc/?lang=es'}[lang]
+    if kind in TOOL_ADDR:
+        return TOOL_ADDR[kind]
     if kind == 'rain':
         return {'en': '/near/seoul/rainy-day/', 'ja': '/ja/near/seoul/rainy-day/',
                 'tw': '/tw/near/seoul/rainy-day/', 'cn': '/cn/near/seoul/rainy-day/',
@@ -344,7 +346,8 @@ PAGES['en'] = {
             (
             'The temporary exemption now runs to 31 December 2027 (Justice Ministry, '
             '23 November). Entering without one still means an e-Arrival card in the '
-            'three days before you land.'
+            'three days before you land — except while the portal is under maintenance '
+            '(14 December 2026 – 6 January 2027), when the paper card is used instead.'
             )
         ),
         ('Lights', '11 Dec – 10 Jan, every night 18:00–23:00, free'),
@@ -963,7 +966,9 @@ PAGES['ja'] = {
             'K-ETA',
             (
             '一時免除は2027年12月31日まで延長（法務部、11月23日）。K-ETAなしで入国する'
-            '場合は、到着前3日以内のe-Arrival Cardが必要です。'
+            '場合は、到着前3日以内のe-Arrival Cardが必要です。ただしポータルの'
+            'メンテナンス期間（2026年12月14日〜2027年1月6日）は、機内か空港で紙の'
+            'カードを書きます。'
             )
         ),
         ('点灯', '12/11〜1/10 毎晩18:00〜23:00、無料'),
@@ -1266,7 +1271,7 @@ PAGES['tw'] = {
             'Pickup」指示牌上。優惠券可能提早用完。'
             )
         ),
-        ('K-ETA', '暫時免簽延長至 2027 年 12 月 31 日（法務部，11 月 23 日）。免簽入境者仍須在抵達前 3 天內提交 e-Arrival Card。'),
+        ('K-ETA', '暫時免簽延長至 2027 年 12 月 31 日（法務部，11 月 23 日）。免簽入境者仍須在抵達前 3 天內提交 e-Arrival Card — 但入口網站維護期間（2026 年 12 月 14 日至 2027 年 1 月 6 日）改在機上或機場填紙本。'),
         ('燈光', '12/11–1/10 每晚 18:00–23:00，免費'),
         ('光雕', '光化門每 30 分鐘一場，18:00 起每晚 10 場，最後一場 22:30 — 僅到 1/3'),
         ('市集', '廣場南側，開到 22:00（週五、六 22:30），到 1/10'),
@@ -1541,7 +1546,7 @@ PAGES['cn'] = {
             'Pickup」指示牌上。优惠券可能提前用完。'
             )
         ),
-        ('K-ETA', '暂时免签延长至 2027 年 12 月 31 日（法务部，11 月 23 日）。免签入境者仍须在抵达前 3 天内提交 e-Arrival Card。'),
+        ('K-ETA', '暂时免签延长至 2027 年 12 月 31 日（法务部，11 月 23 日）。免签入境者仍须在抵达前 3 天内提交 e-Arrival Card — 但入口网站维护期间（2026 年 12 月 14 日至 2027 年 1 月 6 日）改为机上或机场填纸本。'),
         ('灯光', '12/11–1/10 每晚 18:00–23:00，免费'),
         ('光雕', '光化门每 30 分钟一场，18:00 起每晚 10 场，最后一场 22:30 — 仅到 1/3'),
         ('市集', '广场南侧，开到 22:00（周五、六 22:30），到 1/10'),
@@ -1875,7 +1880,9 @@ PAGES['es'] = {
             (
             'La exención temporal llega ahora al 31 de diciembre de 2027 (Ministerio de '
             'Justicia, 23 de noviembre). Entrar sin ella sigue exigiendo una e-Arrival '
-            'card en los tres días previos a la llegada.'
+            'card en los tres días previos a la llegada — salvo mientras el portal esté '
+            'en mantenimiento (14 de diciembre de 2026 – 6 de enero de 2027), cuando se '
+            'usa la tarjeta en papel.'
             )
         ),
         ('Luces', '11 dic – 10 ene, cada noche 18:00–23:00, gratis'),
@@ -2422,6 +2429,74 @@ PAGES['es'] = {
              'página. Si la ciudad o el organizador dicen otra cosa, tienen razón.'),
 }
 
+# ---------------------------------------------------------------- 2026-12-16
+# The e-Arrival Card portal went down for maintenance on 14 December (22:30) and
+# stays down to 6 January 2027, so the online arrival card cannot be filed and the
+# paper card is back. The notice sits under the status block on every edition, in
+# each language, and keeps today's stamp. There is no official link between this
+# outage and the K-ETA portal breach reported on 14 December, so none is implied.
+# Delete this dict and the render block in build_page when the portal reopens.
+EAC_NOTICE = {
+    'en': (
+        'e-Arrival Card offline to 6 January 2027 — paper card instead',
+        'The official portal (e-arrivalcard.go.kr) closed for maintenance at 22:30 on '
+        '14 December 2026 and reopens on 6 January 2027; the notice gives no hour. '
+        'Nobody can file the e-Arrival Card online in that window, so anyone landing '
+        'before 6 January writes the paper arrival card on the plane or at the '
+        'airport. Bring three things: a pen, your accommodation address in Korean or '
+        'English, and a phone number. A valid K-ETA or a Korean residence card means '
+        'neither form is needed; an SES automatic-gate registration usually covers it '
+        'too, but you write the paper card if the gate sends you to a staffed desk or '
+        'if this is your first entry on a new registration. The K-ETA itself is '
+        'unchanged, the exemption to 31 December 2027 included. Check the portal on '
+        'the day you fly: the dates can move.'),
+    'ja': (
+        '電子入国申告（e-Arrival Card）は2027年1月6日まで停止中 — 紙のカードで入国',
+        '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日22:30からメンテナンスで閉じ、'
+        '2027年1月6日に再開します（時刻の記載はありません）。この期間はオンラインで'
+        '入国申告を出せないため、1月6日より前に到着する人は機内か空港で紙の入国申告書を'
+        '記入します。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号の3つ。'
+        '有効な K-ETA か韓国の居留カードがあればどちらの書式も不要です。SES 自動ゲートの'
+        '登録者は通常不要ですが、ゲートで有人窓口に回されたとき、または新しい登録での'
+        '初回入国は紙のカードが必要です。K-ETA 制度そのものと2027年12月31日までの'
+        '一時免除は変わっていません。出発当日にポータルを確認してください（日程は'
+        '動くことがあります）。'),
+    'tw': (
+        '電子入境卡暫停至 2027 年 1 月 6 日 — 改填紙本入境卡',
+        '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系統維護，'
+        '2027 年 1 月 6 日重新開放（公告未寫時刻）。這段期間無法線上提交電子入境卡，'
+        '所以 1 月 6 日前落地的人要在飛機上或機場填寫紙本入境申報表。請準備三樣：'
+        '一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或韓國居留卡的人兩種'
+        '表格都不需要；SES 自動通關登錄者原則上也不需要，但若在閘門被引導到人工櫃檯，'
+        '或新登錄後的首次入境，就要填紙本。K-ETA 制度本身沒有變化，包括到 2027 年 '
+        '12 月 31 日的臨時豁免。出發當天請再確認入口網站，日期可能調整。'),
+    'cn': (
+        '电子入境卡暂停至 2027 年 1 月 6 日 — 改填纸本入境卡',
+        '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系统维护，'
+        '2027 年 1 月 6 日重新开放（公告未写时刻）。这段时间无法在线提交电子入境卡，'
+        '所以 1 月 6 日前落地的人要在飞机上或机场填写纸本入境申报表。请准备三样：'
+        '一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或韩国居留卡的人两种'
+        '表格都不需要；SES 自动通关登记者原则上也不需要，但若在闸机被引导到人工柜台，'
+        '或新登记后的首次入境，就要填纸本。K-ETA 制度本身没有变化，包括到 2027 年 '
+        '12 月 31 日的临时豁免。出发当天请再确认网站，日期可能调整。'),
+    'es': (
+        'La tarjeta de llegada está fuera de servicio hasta el 6 de enero de 2027 — se usa la tarjeta en papel',
+        'El portal oficial (e-arrivalcard.go.kr) cerró por mantenimiento a las 22:30 del '
+        '14 de diciembre de 2026 y vuelve a abrir el 6 de enero de 2027; el aviso no '
+        'da la hora. En ese periodo nadie puede enviar la tarjeta de llegada en línea, '
+        'así que quien aterrice antes del 6 de enero rellena la tarjeta en papel en el '
+        'avión o en el aeropuerto. Lleva tres cosas: bolígrafo, la dirección del '
+        'alojamiento en coreano o inglés y un número de teléfono. Una K-ETA válida o '
+        'una tarjeta de residencia coreana eximen de los dos formularios; el registro '
+        'en las puertas automáticas SES suele eximir también, pero se rellena el papel '
+        'si la puerta te envía a una ventanilla atendida o si es tu primera entrada con '
+        'un registro nuevo. La K-ETA no cambia, tampoco la exención hasta el 31 de '
+        'diciembre de 2027. Comprueba el portal el día que vuelas: las fechas pueden '
+        'moverse.'),
+}
+for _lang, _pair in EAC_NOTICE.items():
+    PAGES[_lang]['eac_h'], PAGES[_lang]['eac_b'] = _pair
+
 
 CSS = """
 :root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;
@@ -2617,6 +2692,13 @@ def build_page(lang):
     b.append('  </dl>')
     b.append('</section>')
 
+    # the e-Arrival Card outage, above everything else on the page (2026-12-16)
+    if p.get('eac_b'):
+        b.append('<section class="eac">')
+        b.append(f'  <h2>⚠️ {esc(p["eac_h"])}</h2>')
+        b.append(f'  <div class="card"><p class="lead">{esc(p["eac_b"])}</p></div>')
+        b.append('</section>')
+
     # the disruption, station by station — only the issues that carry one
     if p.get('go'):
         b.append('<section>')
@@ -2739,7 +2821,16 @@ def build_page(lang):
     b.append('</main>')
     b.append('</body>')
     b.append('</html>')
-    return '\n'.join(head + b) + '\n'
+    html = '\n'.join(head + b) + '\n'
+    if lang in ('ja', 'tw', 'es'):
+        # the label is what the tool reads when the tap lands; the Chinese page
+        # stays script-free (a filter, not a wrapper), so it keeps neither the
+        # label nor the script, and English needs neither.
+        for addr in TOOL_ADDR.values():
+            html = html.replace(f'<a href="{addr}"', f'<a data-lang="{lang}" href="{addr}"')
+        if 'ktb-lang-link.js' not in html:
+            html = html.replace('</body>', LANG_LINK_TAG + '\n</body>')
+    return html
 
 
 REDIRECT = """<!DOCTYPE html>

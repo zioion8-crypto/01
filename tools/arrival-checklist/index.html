@@ -125,6 +125,11 @@ border-radius:9px;background:#fff;cursor:pointer;color:var(--ink2)}
 .ktb-3day a{color:#14563a;text-decoration:none;font-weight:700}
 .ktb-3day b{font-weight:900}
 .ktb-3day .es-only{color:#5c5348}
+/* 2026-12-16 — the e-Arrival Card maintenance note: the first thing on the page,
+   readable without scripts in English, and repainted in the reader's language. */
+.eacNote{display:block;margin:0 0 12px;padding:12px 13px;border:1.5px solid #f0c9a8;border-radius:12px;background:#fdf3e8;color:#7a3410;font-size:13px;line-height:1.55}
+.eacNote b{display:block;font:800 13.5px/1.4 inherit;margin:0 0 4px}
+.eacNote span{display:block;color:#6b3c22}
 .res.warn{border-left-color:var(--amber);background:var(--amberbg)}
 .res.warn .tag{background:#f6e8c4;color:var(--amber)}
 .res.hot{border-left-color:var(--hot);background:var(--hotbg)}
@@ -206,16 +211,25 @@ li{margin:4px 0}
     <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-i18n="kicker">Korea Travel Bible · free tool</div></div>
     <h1 data-i18n="h1">Korea arrival checklist 2026–2027</h1>
     <p data-i18n="sub">K-ETA, the free e-Arrival Card and the first transit card — dated, and checked against the official pages.</p>
-    <!-- 2026-12-15 — the tool carries EN / 简体 / ES only, so a reader who arrived
-         in 日本語 or 繁中 landed on an English screen with no way to their own
-         language. One line, in their language, points at the arrival page that is
-         already written for them; it stays hidden for the three supported ones. -->
+    <!-- 2026-12-16 — the tool carries all five languages now (the Japanese and
+         Traditional Chinese tables were written this morning), so the pointer to
+         the arrival page in one's own language is no longer needed. The element
+         stays for the no-JS default and is left hidden. -->
     <p class="msg info" id="arrNote" hidden></p>
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
 </header>
 
 <main class="wrap">
+
+  <!-- 2026-12-16: the e-Arrival Card portal is down (14 Dec 22:30 – 6 Jan 2027) and
+       arrivals in that window fill in the paper card instead. The note sits above
+       the answer card so a K-ETA holder and an exempt passport both read it first.
+       Remove this section and the EAC object when the portal is back. -->
+  <section class="eacNote" id="eacNote" role="note" aria-label="e-Arrival Card notice">
+    <b>e-Arrival Card offline to 6 Jan 2027</b>
+    <span>The official portal is closed for maintenance from 22:30 on 14 December 2026 to 6 January 2027, so the card cannot be filed online. Land in that window and you fill in the paper arrival card on the plane or at the airport: bring a pen, your address in Korean or English, and a phone number. A valid K-ETA or a Korean residence card covers you for neither form. The K-ETA itself, exemption to 31 December 2027 included, is unchanged.</span>
+  </section>
 
   <section class="ds-verdict" id="verdictCard" aria-live="polite">
     <div class="ds-vd-top">
@@ -292,7 +306,7 @@ li{margin:4px 0}
     <div id="out"></div>
   </section>
 
-  <p class="ktb-3day"><a class="en3" href="/en/arrival/"><b>Landing in three days?</b> The 3-day page: e-Arrival Card, K-ETA, eSIM, the train in — and two calendar reminders <span aria-hidden="true">↗</span></a><span class="es-only" lang="es"><span class="dot" aria-hidden="true"> · </span><a href="/es/arrival/"><b>¿Aterrizas en tres días?</b> La página de las 72 horas: tarjeta de llegada electrónica, K-ETA, eSIM, el tren hasta el hotel y dos recordatorios de calendario <span aria-hidden="true">↗</span></a></span><a class="cn3" lang="zh-Hans" href="https://cn.koreatravelbible.com/arrival/" hidden><b>落地前 3 天？</b>72 小时那一页：电子入境卡、K-ETA、eSIM、进城列车，还有两个日历提醒 ↗</a></p>
+  <p class="ktb-3day"><a class="en3" href="/en/arrival/"><b>Landing in three days?</b> The 3-day page: e-Arrival Card, K-ETA, eSIM, the train in — and two calendar reminders <span aria-hidden="true">↗</span></a><span class="es-only" lang="es"><span class="dot" aria-hidden="true"> · </span><a href="/es/arrival/"><b>¿Aterrizas en tres días?</b> La página de las 72 horas: tarjeta de llegada electrónica, K-ETA, eSIM, el tren hasta el hotel y dos recordatorios de calendario <span aria-hidden="true">↗</span></a></span><a class="cn3" lang="zh-Hans" href="https://cn.koreatravelbible.com/arrival/" hidden><b>落地前 3 天？</b>72 小时那一页：电子入境卡、K-ETA、eSIM、进城列车，还有两个日历提醒 ↗</a><span class="tw3" lang="zh-Hant" hidden><a href="/tw/arrival/"><b>再 3 天就要落地？</b>72 小時那一頁：電子入境卡（目前改填紙本）、K-ETA、eSIM、進城列車，還有兩個日曆提醒 ↗</a></span><span class="ja3" lang="ja" hidden><a href="/ja/arrival/"><b>到着まで3日？</b>72時間のページ：電子入国申告（今は紙のカード）、K-ETA、eSIM、空港からの電車、カレンダーのリマインダー2件 ↗</a></span></p>
 
   <section class="bridge" aria-label="Free and paid downloads">
     <a class="free" href="/hub/nearby/?utm_source=ktb_tools&amp;utm_medium=bridge&amp;utm_campaign=arrival_checklist">
@@ -553,6 +567,132 @@ nrA:"电子文件：因为属于下载内容，收到后无法退款。文件损
 bridgeFreeT:"免费：全部 109 处，含营业时间与价格",bridgeFreeS:"免注册 · 每个地点都开自己的条目和两个地图链接",bridgeKmlT:"免费：109 钉点地图文件（.kml）",bridgeKmlS:"Google 地图或 Google Earth · 不要邮箱、不要账号",
 bridgePaidT:"全部 109 处 — 免费",bridgePaidS:"每个地点都开完整条目、地图文件、免注册",
 legal:"Korea Travel Bible · 独立页面，与任何政府机关或运营商无关。数字取自官方页面，日期为 2026-11-28；K-ETA 豁免于 2026-11-24 复核。规则会随公告变化：以 k-eta.go.kr 和 e-arrivalcard.go.kr 为最终依据。本页不接入任何广告网络：没有广告脚本、没有广告 Cookie。访问量由 Google Analytics 4 匿名统计；全站的联盟链接脚本（见 /privacy.html）只记录我们手工放置的联盟链接点击（自动改写链接已关闭，所以本页链接不会被改写）；你在本工具里输入的内容不会离开手机——护照、日期和勾选保存在这个浏览器的本地存储里，下次打开还停在你离开的地方。"
+},
+tw:{
+optPick:"選擇你的護照",kicker:"Korea Travel Bible · 免費工具",h1:"2026–2027 韓國入境檢查清單",
+sub:"K-ETA、免費電子入境卡與第一張交通卡——都標了日期，並按官方頁面核對過。",
+s1:"你的行程",fNat:"護照國籍",fDate:"抵達韓國的日期",fAge:"抵達當天的年齡",
+ageAdult:"18 – 64 歲",ageMinor:"17 歲以下",ageSenior:"65 歲以上",optJP:"日本",optTW:"台灣",optHK:"香港",optMO:"澳門",optSG:"新加坡",optUS:"美國（含關島）",optCA:"加拿大",optGB:"英國",optDE:"德國",optFR:"法國",optIT:"義大利",optNL:"荷蘭",optES:"西班牙",optPL:"波蘭",optSE:"瑞典",optFI:"芬蘭",optNO:"挪威",optBE:"比利時",optDK:"丹麥",optAT:"奧地利",optAU:"澳洲",optNZ:"紐西蘭",tMoneyH:"T-money · 卡費 ₩3,000",climateH:"氣候同行卡 · 卡費 ₩3,000＋通行券",wowpH:"WOWPASS · 開卡 ₩6,000",
+noSave:"你輸入的內容不會離開手機：答案在這裡算出，勾選只留在這個瀏覽器裡。",
+s2:"登機前要準備什麼",s3:"交通卡怎麼選",s4:"出發前確認的 12 項",
+optCN:"中國（大陸）— 需要簽證，不用 K-ETA",
+optOther:"其他國家（K-ETA 或簽證）",
+pTmoney:"單程 ₩1,550，30 分鐘內轉乘免費。只能用現金加值。",
+pClimate:"1 天 ₩5,000 · 2 天 ₩8,000 · 3 天 ₩10,000 · 5 天 ₩15,000 · 7 天 ₩20,000。首爾地鐵與市區公車不限次數。",
+pWow:"預購 ₩5,500；把錢轉入 T-money 錢包收 ₩500；離開前提領收 ₩1,000，上限 ₩100,000。僅限外國護照。",
+pickEmpty:"選一種，這一行就會告訴你到機場後怎麼做。",
+vTmoney:"在便利商店買 T-money 卡（₩3,000），用現金加值，每次上車、下車都刷卡。公車、地鐵和大部分計程車都能用。T-money 餘額只能用現金加值（便利商店、站內機器）。1–8 號線的 440 台售票機可用外國 Visa／Mastercard，約收 3.7% 手續費，但只能買單程票、買 ₩3,000 的氣候同行卡並加載 1／2／3／5／7 日券——不能替 T-money 加值。",
+vClimate:"花 ₩3,000 買卡，再加載涵蓋你天數的通行券。從加載當天開始算，不能提前加載。不能在仁川 T1、T2 上車——先搭 AREX 或機場巴士進市區——也不含 GTX A/B/C、新盆唐線和駛出首爾的紅色城際巴士。",
+vWow:"在 WOWPASS 機器上用護照取卡（開卡 ₩6,000，預購 ₩5,500）；這張卡是預付卡加一個 T-money 錢包。轉入錢收 ₩500。回國前把餘額提領（手續費 ₩1,000，上限 ₩100,000）。僅限外國護照。",
+tagNow:"現在",tagCheck:"確認",tagNeeded:"需要",tagNotEligible:"不適用（需辦簽證）",
+kTitle:"K-ETA（入境許可）",eTitle:"電子入境卡",
+kOk:"這次行程不需要。你的護照在 22 個國家與地區的豁免名單內，入境日期也在臨時豁免期內——已到韓國時間 2027 年 12 月 31 日（法務部 2026 年 11 月 23 日延長）。",
+kAge:"按年齡不需要：17 歲以下、65 歲以上免 K-ETA。",
+kNow:"2027 年 12 月 31 日之前的入境不需要：法務部於 2026 年 11 月 23 日延長了豁免。在上面填入你的日期，就能看到你自己行程的答案。",
+kFuture:"豁免現在到 2027 年 12 月 31 日（法務部公告，2026 年 11 月 23 日），你的日期在那之後。目前還沒有公布相關決定——請以 k-eta.go.kr 的公告為準。對豁免國家與地區來說 K-ETA 一直是選項：只有想用入境卡的便利時才申請。",
+kReq:"登機前需要：₩10,000 加 3% 線上付款手續費（₩10,300），在 k-eta.go.kr 或官方 App 申請。通常 72 小時出結果，沒有加急；核准有效 3 年，或到護照到期為止。",
+kOther:"如果你的護照屬於 K-ETA 國家，請在登機前到 k-eta.go.kr 申請：₩10,000 加 3% 線上付款手續費（₩10,300），通常 72 小時內決定，有效 3 年。K-ETA 並不涵蓋所有國籍——中國大陸、印度、菲律賓等需要簽證的國家與地區不能用，必須另辦韓國簽證。",
+kVisa:"中國大陸護照不適用 K-ETA。出發前需要韓國簽證，透過韓國使領館或簽證入口 visa.go.kr 申請——要留幾週，不是幾天。下面的免費電子入境卡仍要在抵達前 3 天內提交。",
+kLink:"官方：k-eta.go.kr",
+eAlways:"在 e-arrivalcard.go.kr 免費提交，最早只能在抵達前 3 天。不用列印。仿冒網站會對同一份免費表格收費。",
+eExempt:"持已核准的 K-ETA 或韓國居留卡就不需要。否則請在抵達前 3 天內到 e-arrivalcard.go.kr 免費提交。",
+eEdge:"{date} 抵達：提前辦好 K-ETA 就不用填這張表；沒有 K-ETA 則兩者都要。",
+c1:"護照效期涵蓋整個行程（航空公司常要求六個月以上）",
+c2:"已在 k-eta.go.kr 確認你這段日期的入境規則（豁免或 K-ETA）",
+c3:"回程或後續機票，以及你住宿的地址",
+c4:"電子入境卡在落地前 3 天內提交，不能更早",
+c5:"含韓國醫療費用的旅行保險",
+c6:"交通卡方案已定：T-money、氣候同行卡或 WOWPASS",
+c7:"機場到市區已定：AREX 直達 ₩13,000（T1 43 分鐘、T2 51 分鐘）、普通車 ₩4,750（T1 59 分鐘、T2 66 分鐘）、機場巴士 ₩17,000–18,000",
+c8:"數據 eSIM 或漫遊已訂——注意純數據 eSIM 沒有 010 號碼",
+c9:"準備一些韓元現金：T-money 餘額用現金加值；1–8 號線的 440 台機器只對單程票、氣候同行卡及其通行券接受外國卡",
+c10:"裝好 Naver Map 和 Papago（Google 地圖在韓國沒有步行路線）",
+c11:"退稅：護照正本，單店滿 ₩15,000，單次購買未滿 ₩1,000,000",
+c12:"存好緊急電話：112 警察 · 119 消防與救護 · 1330 韓國旅遊熱線",
+cntZero:"已完成 0 / 12",cntOf:"/ 12 已完成",
+f1q:"2027 年去韓國還需要 K-ETA 嗎？",f1a:"2026 年 11 月 23 日法務部把豁免延長到 2027 年 12 月 31 日，因此在此之前入境不需要 K-ETA。延長涵蓋今天已豁免的國家與地區，包括日本；在 k-eta.go.kr 掃描護照時仍會跳出豁免提示。2028 年還沒有公布決定——那一頁才是最終答案。",
+f2q:"2027 年 12 月 31 日落地、2028 年 1 月 1 日離境——按哪條規則？",f2a:"通常以入境日期為準，而豁免寫的是到 2027 年 12 月 31 日韓國時間 23:59 結束。午夜前起飛、午夜後落地屬於灰色地帶：提前申請 K-ETA 花 ₩10,300，就能免掉這個疑問。",
+f3q:"電子入境卡和 K-ETA 是一回事嗎？",f3a:"不是。K-ETA 是出發前決定的入境許可；電子入境卡是落地時提交的入境申報表，可以線上提交，也可以填紙本。線上版本免費，最早在抵達前 3 天開放；持有效 K-ETA 的旅客和已登記居民不需要。",
+allTools:"全部免費工具",t1:"點餐與過敏卡",t3:"機場與交通費用",esHub:"西班牙語指南",
+bookH:"把機場那一段和第一晚訂好",
+bookP:"清單做完。這三項在 Trip.com 上把同樣的步驟提前訂好：從出口上車、在閘門出示的 AREX 車票，以及頭幾晚的房間。",
+book1:"仁川機場 → 你的飯店，專車 — Trip.com",book1d:"門到門，價格在預訂時固定",
+book2:"AREX 直達車票 — Trip.com",book2d:"T1 43 分鐘、T2 51 分鐘到首爾站；在閘門出示",
+book3:"首爾飯店 — Trip.com",book3d:"依區域選房，先列可免費取消的",
+bookRef:"聯盟連結（Trip.com）：你支付的價格不變，我們可能獲得少量佣金。",
+exitK:"下一步",exitT:"帶走三樣免費的東西",
+exitFreeT:"$0 韓國一頁紙速查（免費）",exitFreeS:"$0 · 只要信箱、不要卡 · PDF 連結寄到信箱",
+exitPaidT:"全部 109 處 — 免費",exitPaidS:"每個地點都開完整條目、地圖檔、免註冊",
+exitD:"這一頁全部免費：信箱寄出的一頁紙、109 處完整條目（含營業時間、價格和兩個地圖連結），以及 109 釘點地圖檔。",
+exitMapT:"$0 109 處 — 免費",exitMapS:"每個地點都開完整條目 · 含第 1 天動線 · 免註冊",
+exitFullT:"全部 109 處 — 免費",exitFullS:"每個地點都開完整條目、地圖檔、免註冊",
+nrA:"電子檔案：因為屬於下載內容，收到後無法退款。檔案損壞或重複扣款除外——",nrB:"退款條款",
+bridgeFreeT:"免費：全部 109 處，含營業時間與價格",bridgeFreeS:"免註冊 · 每個地點都開自己的條目和兩個地圖連結",bridgeKmlT:"免費：109 釘點地圖檔（.kml）",bridgeKmlS:"Google 地圖或 Google Earth · 不用信箱、不用帳號",
+bridgePaidT:"全部 109 處 — 免費",bridgePaidS:"每個地點都開完整條目、地圖檔、免註冊",
+legal:"Korea Travel Bible（首爾攻略）· 獨立頁面，與任何政府機關或營運商無關。數字取自官方頁面，日期為 2026-11-28；K-ETA 豁免於 2026-11-24 複核。規則會隨公告變化：以 k-eta.go.kr 和 e-arrivalcard.go.kr 為最終依據。本頁不接入任何廣告網路：沒有廣告腳本、沒有廣告 Cookie。訪問量由 Google Analytics 4 匿名統計；全站的聯盟連結腳本（見 /privacy.html）只記錄我們手動放置的聯盟連結點擊（自動改寫連結已關閉，所以本頁連結不會被改寫）；你在本工具裡輸入的內容不會離開手機——護照、日期和勾選保存在這個瀏覽器的本機儲存裡，下次打開還停在你離開的地方。"
+},
+ja:{
+optPick:"パスポートを選ぶ",kicker:"Korea Travel Bible · 無料ツール",h1:"2026–2027 韓国 入国チェックリスト",
+sub:"K-ETA、無料の電子入国申告、最初の交通カード。どれも日付つきで、公式ページと照合済みです。",
+s1:"あなたの旅程",fNat:"パスポートの国籍",fDate:"韓国への到着日",fAge:"到着日の年齢",
+ageAdult:"18〜64歳",ageMinor:"17歳以下",ageSenior:"65歳以上",optJP:"日本",optTW:"台湾",optHK:"香港",optMO:"マカオ",optSG:"シンガポール",optUS:"アメリカ（グアムを含む）",optCA:"カナダ",optGB:"イギリス",optDE:"ドイツ",optFR:"フランス",optIT:"イタリア",optNL:"オランダ",optES:"スペイン",optPL:"ポーランド",optSE:"スウェーデン",optFI:"フィンランド",optNO:"ノルウェー",optBE:"ベルギー",optDK:"デンマーク",optAT:"オーストリア",optAU:"オーストラリア",optNZ:"ニュージーランド",tMoneyH:"T-money · カード₩3,000",climateH:"気候同行カード · カード₩3,000＋券",wowpH:"WOWPASS · 発行₩6,000",
+noSave:"入力した内容はスマホの外に出ません。答えはこの画面で計算し、チェックはこのブラウザにだけ残ります。",
+s2:"搭乗までに用意するもの",s3:"交通カードの選び方",s4:"出発前に確認する12項目",
+optCN:"中国（本土）— ビザが必要で、K-ETA は使えません",
+optOther:"その他の国（K-ETA またはビザ）",
+pTmoney:"1回₩1,550。30分以内の乗り換えは無料。チャージは現金のみ。",
+pClimate:"1日₩5,000・2日₩8,000・3日₩10,000・5日₩15,000・7日₩20,000。ソウルの地下鉄と市内バスが乗り放題。",
+pWow:"事前予約なら₩5,500。T-money ポケットへの入金は₩500、帰国前の払い戻しは手数料₩1,000で上限₩100,000。外国のパスポート限定。",
+pickEmpty:"1つ選ぶと、空港でどうすればいいかがここに出ます。",
+vTmoney:"コンビニで T-money カード（₩3,000）を買い、現金でチャージして、乗るたびにタッチします。バス・地下鉄・ほとんどのタクシーで使えます。T-money の残高は現金でしかチャージできません（コンビニ、駅の券売機）。1〜8号線の440台の券売機は外国の Visa／Mastercard が使えますが、手数料が約3.7%かかり、買えるのは1回券、₩3,000 の気候同行カードとその1／2／3／5／7日券まで。T-money へのチャージはできません。",
+vClimate:"カードを₩3,000で買い、自分の日数に合う券を載せます。載せた日から数え、前もって載せることはできません。仁川 T1・T2 からは乗れません（先に AREX かリムジンで市内へ）。GTX A/B/C、新盆唐線、ソウルから出る赤い都市間バスも対象外です。",
+vWow:"WOWPASS の機械でパスポートを使って受け取ります（発行₩6,000、事前予約₩5,500）。プリペイドカードに T-money ポケットが付いた形です。入金は₩500。帰国前に残高を払い戻します（手数料₩1,000、上限₩100,000）。外国のパスポート限定。",
+tagNow:"今",tagCheck:"確認",tagNeeded:"必要",tagNotEligible:"対象外（ビザが必要）",
+kTitle:"K-ETA（入国許可）",eTitle:"電子入国申告",
+kOk:"この旅程では不要です。パスポートが22の国・地域の免除リストにあり、入国日も一時免除の期間内です。期間は韓国時間で2027年12月31日まで延長されました（法務部、2026年11月23日）。",
+kAge:"年齢による免除：17歳以下と65歳以上は K-ETA が不要です。",
+kNow:"2027年12月31日までの入国は不要です。法務部が2026年11月23日に免除を延長しました。上に日付を入れると、自分の旅程の答えが出ます。",
+kFuture:"免除は現在2027年12月31日まで（法務部の告知、2026年11月23日）で、指定の日付はその後にあたります。まだ何も発表されていません。k-eta.go.kr の告知が最終的な根拠です。免除対象の国籍でも K-ETA は任意で、入国カードの利点が欲しいときだけ申請します。",
+kReq:"搭乗前に必要です。₩10,000 にオンライン決済手数料3%（₩10,300）を加えた額を、k-eta.go.kr か公式アプリで申請します。通常72時間で結果が出て、特急はありません。承認は3年間、またはパスポートの有効期限まで有効です。",
+kOther:"パスポートが K-ETA の対象国なら、搭乗前に k-eta.go.kr で申請します。₩10,000 に手数料3%（₩10,300）、通常72時間で決定し、3年間有効です。K-ETA はすべての国籍をカバーしません。中国本土・インド・フィリピンなどビザが必要な国・地域のパスポートでは使えず、韓国のビザが要ります。",
+kVisa:"中国本土のパスポートは K-ETA の対象外です。出発前に韓国のビザが必要で、韓国の大使館・領事館かビザポータル visa.go.kr で申請します。日数ではなく週単位で見てください。下の無料の電子入国申告は、到着3日前から提出します。",
+kLink:"公式：k-eta.go.kr",
+eAlways:"e-arrivalcard.go.kr で無料、到着3日前から提出できます。印刷は不要です。同じ無料の書式に料金を取る模倣サイトに注意してください。",
+eExempt:"承認済みの K-ETA か韓国の居留カードがあれば不要です。なければ到着3日前から e-arrivalcard.go.kr で無料で提出します。",
+eEdge:"{date} 到着：事前に K-ETA を取っていればこの書式は不要、なければ両方が必要です。",
+c1:"パスポートの有効期限が滞在期間全体をカバー（航空会社は6か月以上を求めることが多い）",
+c2:"自分の日程の入国ルールを k-eta.go.kr で確認（免除か K-ETA か）",
+c3:"帰国便または第三国への航空券、そして滞在先の住所",
+c4:"電子入国申告は到着3日前から、それより早くは提出できない",
+c5:"韓国での医療費をカバーする旅行保険",
+c6:"交通カードを決めておく：T-money、気候同行カード、WOWPASS",
+c7:"空港から市内の手段を決めておく：AREX 直通 ₩13,000（T1 43分・T2 51分）、各駅停車 ₩4,750（T1 59分・T2 66分）、リムジン ₩17,000〜18,000",
+c8:"データ eSIM かローミングを手配済み。データ専用 eSIM には 010 の電話番号がない点に注意",
+c9:"ウォンの現金を少し：T-money の残高は現金でチャージ。1〜8号線の440台は1回券・気候同行カードとその券に限り外国カードが使える",
+c10:"Naver マップと Papago を入れておく（Google マップは韓国で徒歩ルートが出ない）",
+c11:"免税還付：パスポート原本、1店舗₩15,000から、1回の購入は₩1,000,000未満",
+c12:"緊急番号を保存：112 警察・119 消防と救急・1330 韓国観光ホットライン",
+cntZero:"12項目のうち0件完了",cntOf:"/ 12 完了",
+f1q:"2027年の韓国旅行に K-ETA は必要ですか？",f1a:"2026年11月23日、法務部が免除を2027年12月31日まで延長したため、その日までの入国に K-ETA は不要です。延長は現在免除されている国・地域（日本を含む）が対象で、k-eta.go.kr でパスポートを読み取ると免除の案内が今も出ます。2028年については何も発表されていません。あのページが最終的な答えです。",
+f2q:"2027年12月31日に着いて2028年1月1日に出国する場合、どちらのルールですか？",f2a:"基準は通常は入国の日で、免除は韓国時間2027年12月31日23:59までと書かれています。日付が変わる前に出て変わってから着く便はグレーゾーンです。事前に K-ETA を申請すれば₩10,300で、その迷いがなくなります。",
+f3q:"電子入国申告と K-ETA は同じものですか？",f3a:"いいえ。K-ETA は搭乗前に決まる入国許可、電子入国申告は着いたときに出す入国申告書で、オンラインでも紙でも提出できます。オンライン版は無料で、到着3日前から開きます。有効な K-ETA を持つ人と登録済みの居住者は不要です。",
+allTools:"無料ツール一覧",t1:"注文・アレルギーカード",t3:"空港と交通の運賃",esHub:"スペイン語ガイド",
+bookH:"空港までの足と最初の宿を、先に押さえる",
+bookP:"チェックリストはここまで。下の3つは同じ段取りを Trip.com で先に予約するものです。出口から乗る車、改札で見せる AREX の切符、最初の数泊の部屋です。",
+book1:"仁川空港 → ホテルまで車 — Trip.com",book1d:"ドアtoドア、料金は予約時に確定",
+book2:"AREX 直通の切符 — Trip.com",book2d:"T1 43分・T2 51分でソウル駅。改札で見せます",
+book3:"ソウルのホテル — Trip.com",book3d:"エリア別に部屋を表示、無料キャンセル可を先に",
+bookRef:"アフィリエイトリンク（Trip.com）：支払う金額は変わりません。当サイトに紹介料が入ることがあります。",
+exitK:"次の一歩",exitT:"持って行く無料の3つ",
+exitFreeT:"$0 韓国1枚まとめ（無料）",exitFreeS:"$0 · メールだけ、カード不要 · PDF のリンクがメールで届きます",
+exitPaidT:"109か所すべて — 無料",exitPaidS:"各スポットの全情報、地図ファイル、登録不要",
+exitD:"このページはすべて無料です。メールで届く1枚もの、109か所の全情報（営業時間・料金・2つの地図リンク）、109ピンの地図ファイル。",
+exitMapT:"$0 109か所 — 無料",exitMapS:"各スポットの全情報 · 初日の順路も · 登録不要",
+exitFullT:"109か所すべて — 無料",exitFullS:"各スポットの全情報、地図ファイル、登録不要",
+nrA:"デジタル商品：ダウンロードのため、受け取った後の返金はできません。ファイルの破損や二重請求は例外です——",nrB:"返金条件",
+bridgeFreeT:"無料：109か所すべて、営業時間と料金つき",bridgeFreeS:"登録不要 · 各スポットが自分のページと2つの地図リンクを開きます",bridgeKmlT:"無料：109ピンの地図ファイル（.kml）",bridgeKmlS:"Google マップか Google Earth · メールもアカウントも不要",
+bridgePaidT:"109か所すべて — 無料",bridgePaidS:"各スポットの全情報、地図ファイル、登録不要",
+legal:"Korea Travel Bible（ソウル攻略）· 独立したページで、どの政府機関・運営事業者とも関係ありません。数値は公式ページから読み取り、2026-11-28 時点です。K-ETA の免除は 2026-11-24 に再確認しました。ルールは告知で変わります。最終的な根拠は k-eta.go.kr と e-arrivalcard.go.kr です。このページは広告配信ネットワークを読み込みません（広告スクリプトも広告 Cookie もありません）。アクセスは Google Analytics 4 が匿名で数え、サイト共通のアフィリエイトスクリプト（/privacy.html 参照）は手作業で置いた提携リンクのクリックだけを記録します（自動のリンク書き換えは切ってあるので、このページのリンクは書き換わりません）。入力した内容はスマホの外に出ません。パスポート・日付・チェックはこのブラウザのローカルストレージに残り、次に開いたとき続きから使えます。"
 }
 };
 
@@ -573,6 +713,7 @@ en:{vdK:"Your answer",
  vdHafter:"Your date is past the exemption · the e-Arrival Card still opens at D-3",
  vdEarrD3:"from {d} (3 days before)",
  vdEarrRule:"from D-3 · free · valid 72 hours",
+ vdEarrPaper:"paper card (to 6 Jan)",
  vdD3:"D-3 reminder",vdD0:"D-0 reminder",vdShare:"Send this answer",
  vdMsgNeedDate:"Add your arrival date first — the reminders are built from it.",
  vdMsgIcs:"Saved. Open the file and the reminder goes into your calendar.",
@@ -580,7 +721,8 @@ en:{vdK:"Your answer",
  vdMsgShare:"Link copied — it opens this page with your passport and date.",
  vdMsgShareFail:"Copy the address in the bar and send that.",
  vdRouteT:"Next: day 1's route",vdRouteS:"2–5 places in the right order, the ride between them and the last train home",
- vdRouteMsg:"All 12 ticked — day 1 is one tap away."},
+ vdRouteMsg:"All 12 ticked — day 1 is one tap away.",
+ ePaper:"Not while the portal is under maintenance: the e-Arrival Card site is closed from 14 December 2026 to 6 January 2027. Land in that window and you fill in the paper arrival card on the plane or at the airport (a pen, your address and a phone number). A valid K-ETA or a residence card covers neither form."},
 es:{vdK:"Tu respuesta",
  optPick:"Elige tu pasaporte",
  vdNoPick:"sin elegir",
@@ -595,6 +737,7 @@ es:{vdK:"Tu respuesta",
  vdHafter:"Tu fecha queda fuera de la exención · la tarjeta de llegada se abre igual en D-3",
  vdEarrD3:"desde el {d} (3 días antes)",
  vdEarrRule:"desde D-3 · gratis · vale 72 horas",
+ vdEarrPaper:"tarjeta en papel (hasta el 6 ene)",
  vdD3:"Recordatorio D-3",vdD0:"Recordatorio D-0",vdShare:"Enviar esta respuesta",
  vdMsgNeedDate:"Añade primero la fecha de llegada: los recordatorios se construyen con ella.",
  vdMsgIcs:"Guardado. Abre el archivo y el recordatorio entra en tu calendario.",
@@ -602,7 +745,8 @@ es:{vdK:"Tu respuesta",
  vdMsgShare:"Enlace copiado: abre esta página con tu pasaporte y tu fecha.",
  vdMsgShareFail:"Copia la dirección de la barra y envía esa.",
  vdRouteT:"Siguiente: la ruta del día 1",vdRouteS:"2–5 lugares en el orden correcto, el trayecto entre ellos y el último tren",
- vdRouteMsg:"Los 12 puntos están — el día 1 está a un toque."}
+ vdRouteMsg:"Los 12 puntos están — el día 1 está a un toque.",
+ ePaper:"Ahora no: el portal está en mantenimiento y el sitio de la tarjeta de llegada cierra del 14 de diciembre de 2026 al 6 de enero de 2027. Si aterrizas en ese periodo, rellena la tarjeta en papel en el avión o en el aeropuerto (bolígrafo, dirección y teléfono). Una K-ETA válida o una tarjeta de residencia cubren las dos."}
 ,
 cn:{vdK:"你的结果",
  optPick:"选择你的护照",
@@ -618,6 +762,7 @@ cn:{vdK:"你的结果",
  vdHafter:"你的日期在豁免之后 · 电子入境卡仍在提前 3 天开放",
  vdEarrD3:"自 {d} 起（提前 3 天）",
  vdEarrRule:"提前 3 天起 · 免费 · 72 小时有效",
+ vdEarrPaper:"纸本（1 月 6 日前）",
  vdD3:"提前 3 天提醒",vdD0:"当天提醒",vdShare:"发送这个结果",
  vdMsgNeedDate:"请先填入抵达日期——提醒是按它算出来的。",
  vdMsgIcs:"已保存。打开文件，提醒就会进入你的日历。",
@@ -625,25 +770,86 @@ cn:{vdK:"你的结果",
  vdMsgShare:"链接已复制——打开就是带着你的护照和日期的这一页。",
  vdMsgShareFail:"请复制地址栏里的网址发过去。",
  vdRouteT:"下一步：第 1 天动线",vdRouteS:"2–5 个点按顺序排好、点与点之间怎么走、回程的末班车",
- vdRouteMsg:"12 项全勾上——第 1 天动线就在一步之外。"}
+ vdRouteMsg:"12 项全勾上——第 1 天动线就在一步之外。",
+ ePaper:"入口网站维护中，现在不能在线提交：电子入境卡网站在 2026 年 12 月 14 日至 2027 年 1 月 6 日关闭。这段时间落地，请在飞机上或机场填写纸本入境申报表（一支笔、住宿地址、电话号码）。持有效 K-ETA 或居留卡的人两种表格都不需要。"}
+,
+tw:{vdK:"你的結果",
+ optPick:"選擇你的護照",
+ vdNoPick:"尚未選擇",
+ vdNoDate:"填入日期",
+ vdPassport:"護照",vdArrive:"你落地",vdEarr:"電子入境卡",
+ tagPick:"選擇護照",tagOk:"不需要 K-ETA",tagCheck:"確認日期",tagNeed:"需要 K-ETA",tagVisa:"簽證，不是 K-ETA",
+ vdHgn:"K-ETA 豁免至 2027 年 12 月 31 日 · 入境卡目前改填紙本",
+ vdHok:"這次行程不用 K-ETA · 入境卡目前改填紙本",
+ vdHage:"按年齡不用 K-ETA · 入境卡目前改填紙本",
+ vdHneed:"登機前需要 K-ETA · 入境卡目前改填紙本",
+ vdHvisa:"需要韓國簽證，不是 K-ETA · 入境卡目前改填紙本",
+ vdHafter:"你的日期在豁免之後 · 入境卡目前改填紙本",
+ vdEarrD3:"自 {d} 起（提前 3 天）",
+ vdEarrRule:"提前 3 天起 · 免費 · 72 小時有效",
+ vdEarrPaper:"紙本（1/6 前）",
+ vdD3:"提前 3 天提醒",vdD0:"當天提醒",vdShare:"傳送這個結果",
+ vdMsgNeedDate:"請先填入抵達日期——提醒是按它算出來的。",
+ vdMsgIcs:"已儲存。打開檔案，提醒就會進入你的行事曆。",
+ vdMsgIcsFail:"這個瀏覽器擋住了下載。請用 Safari 或 Chrome 再試。",
+ vdMsgShare:"連結已複製——打開就是帶著你的護照和日期的這一頁。",
+ vdMsgShareFail:"請複製網址列裡的網址傳過去。",
+ vdRouteT:"下一步：第 1 天動線",vdRouteS:"2–5 個點按順序排好、點與點之間怎麼走、回程的末班車",
+ vdRouteMsg:"12 項全勾上——第 1 天動線就在一步之外。",
+ ePaper:"入口網站維護中，現在不能線上提交：電子入境卡網站在 2026 年 12 月 14 日至 2027 年 1 月 6 日關閉。這段時間落地，請在飛機上或機場填寫紙本入境申報表（一支筆、住宿地址、電話號碼）。持有效 K-ETA 或居留卡的人兩種表格都不需要。"}
+,
+ja:{vdK:"あなたの答え",
+ optPick:"パスポートを選ぶ",
+ vdNoPick:"未選択",
+ vdNoDate:"日付を入れる",
+ vdPassport:"パスポート",vdArrive:"到着日",vdEarr:"入国申告",
+ tagPick:"パスポートを選ぶ",tagOk:"K-ETA は不要",tagCheck:"日付を確認",tagNeed:"K-ETA が必要",tagVisa:"ビザ。K-ETA ではありません",
+ vdHgn:"K-ETA の免除は2027年12月31日まで · 入国申告は今は紙のカード",
+ vdHok:"この旅程は K-ETA 不要 · 入国申告は今は紙のカード",
+ vdHage:"年齢で K-ETA 不要 · 入国申告は今は紙のカード",
+ vdHneed:"搭乗前に K-ETA が必要 · 入国申告は今は紙のカード",
+ vdHvisa:"韓国のビザが必要で K-ETA は使えません · 入国申告は今は紙のカード",
+ vdHafter:"指定の日付は免除の後です · 入国申告は今は紙のカード",
+ vdEarrD3:"{d}から（到着3日前）",
+ vdEarrRule:"到着3日前から · 無料 · 提出後72時間有効",
+ vdEarrPaper:"紙のカード（1/6まで）",
+ vdD3:"3日前のリマインダー",vdD0:"到着日のリマインダー",vdShare:"この答えを送る",
+ vdMsgNeedDate:"先に到着日を入れてください。リマインダーはその日から作ります。",
+ vdMsgIcs:"保存しました。ファイルを開くとカレンダーにリマインダーが入ります。",
+ vdMsgIcsFail:"このブラウザがダウンロードを止めました。Safari か Chrome でお試しください。",
+ vdMsgShare:"リンクをコピーしました。開くとこのパスポートと日付のままのページになります。",
+ vdMsgShareFail:"アドレスバーのURLをコピーして送ってください。",
+ vdRouteT:"次は初日の順路",vdRouteS:"2〜5か所を正しい順で、間の移動と帰りの終電まで",
+ vdRouteMsg:"12項目すべてチェック。初日の順路はあと1タップです。",
+ ePaper:"ポータルのメンテナンス中はオンラインで出せません。電子入国申告のサイトは2026年12月14日から2027年1月6日まで閉じています。この期間に着く人は、機内か空港で紙の入国申告書を書きます（ペン、滞在先の住所、電話番号）。有効な K-ETA か居留カードがあればどちらの書式も不要です。"}
 };
 function vd(k){return (VD[lang]&&VD[lang][k]!=null)?VD[lang][k]:(VD.en[k]||"");}
 /* the D-3 / D-0 copy the calendar file carries */
 VD.en.icsD3T="e-Arrival Card window opens — 3 days to Korea";
-VD.en.icsD3D="The free e-Arrival Card can be filed from today: e-arrivalcard.go.kr. It is valid 72 hours after you submit, so file it after this reminder. K-ETA holders and registered residents skip it.";
+VD.en.icsD3D="The free e-Arrival Card can be filed from today: e-arrivalcard.go.kr. It is valid 72 hours after you submit, so file it after this reminder. K-ETA holders and registered residents skip it. While the portal is under maintenance (14 December 2026 – 6 January 2027) the paper card replaces it.";
 VD.en.icsD0T="Landing in Korea today — before you switch the phone on";
 VD.en.icsD0D="Have ready: the accommodation address in Korean, your ride in (AREX or bus), the transit card you picked, and the order card if you eat out tonight.";
 VD.en.icsCal="Korea trip — e-Arrival and landing";
 VD.es.icsD3T="Se abre la tarjeta de llegada: faltan 3 días para Corea";
-VD.es.icsD3D="La tarjeta de llegada gratuita ya se puede enviar hoy en e-arrivalcard.go.kr. Vale 72 horas desde que la envías, así que hazlo después de este aviso. Quienes tienen K-ETA o residencia no la necesitan.";
+VD.es.icsD3D="La tarjeta de llegada gratuita ya se puede enviar hoy en e-arrivalcard.go.kr. Vale 72 horas desde que la envías, así que hazlo después de este aviso. Quienes tienen K-ETA o residencia no la necesitan. Mientras el portal esté en mantenimiento (14 de diciembre de 2026 – 6 de enero de 2027) se sustituye por la tarjeta en papel.";
 VD.es.icsD0T="Hoy aterrizas en Corea: antes de encender el teléfono";
 VD.es.icsD0D="Ten a mano: la dirección del alojamiento en coreano, cómo vas al centro (AREX o bus), la tarjeta de transporte que elegiste y la tarjeta de pedido si cenas fuera.";
 VD.es.icsCal="Viaje a Corea — tarjeta de llegada y aterrizaje";
 VD.cn.icsD3T="电子入境卡开放提交——距韩国 3 天";
-VD.cn.icsD3D="免费电子入境卡从今天起可以提交：e-arrivalcard.go.kr。提交后 72 小时有效，所以请在这个提醒之后再提交。持 K-ETA 或居留卡的人不需要。";
+VD.cn.icsD3D="免费电子入境卡从今天起可以提交：e-arrivalcard.go.kr。提交后 72 小时有效，所以请在这个提醒之后再提交。持 K-ETA 或居留卡的人不需要。系统维护期间（2026 年 12 月 14 日至 2027 年 1 月 6 日）改为填写纸本。";
 VD.cn.icsD0T="今天落地韩国——开机之前";
 VD.cn.icsD0D="准备好：住宿地址的韩文写法、进市区的方式（AREX 或大巴）、你选好的交通卡，晚上在外面吃饭的话还有点餐卡。";
 VD.cn.icsCal="韩国行程——电子入境卡与落地";
+VD.tw.icsD3T="電子入境卡開放提交——距韓國 3 天";
+VD.tw.icsD3D="免費電子入境卡從今天起可以提交：e-arrivalcard.go.kr。提交後 72 小時有效，所以請在這個提醒之後再提交。持 K-ETA 或居留卡的人不需要。系統維護期間（至 2027 年 1 月 6 日）改填紙本。";
+VD.tw.icsD0T="今天落地韓國——開機之前";
+VD.tw.icsD0D="準備好：住宿地址的韓文寫法、進市區的方式（AREX 或巴士）、你選好的交通卡，晚上在外面吃飯的話還有點餐卡。入境卡網站若仍在維護，記得帶筆在機上填紙本。";
+VD.tw.icsCal="韓國行程——入境卡與落地";
+VD.ja.icsD3T="電子入国申告が提出できる期間に入りました — 韓国まで3日";
+VD.ja.icsD3D="無料の電子入国申告を今日から提出できます（e-arrivalcard.go.kr）。提出後72時間有効なので、このリマインダーの後に出してください。K-ETA か居留カードがある人は不要です。ポータルのメンテナンス中（2027年1月6日まで）は紙のカードになります。";
+VD.ja.icsD0T="今日、韓国に到着します — 電源を入れる前に";
+VD.ja.icsD0D="用意しておくもの：滞在先の住所の韓国語表記、市内への移動手段（AREX かバス）、選んだ交通カード、夜に外で食べるなら注文カード。入国申告のサイトがまだ閉じている場合は、機内用にペンを持っておいてください。";
+VD.ja.icsCal="韓国旅行 — 入国申告と到着";
 
 var SAVEKEY="ktb.arrival.v1";
 function savedState(){
@@ -687,7 +893,7 @@ function paintVerdict(){
   var arr=document.getElementById("vdArrive");
   if(arr)arr.textContent=c.date?fmtDate(c.date):vd("vdNoDate");
   var ea=document.getElementById("vdEarr");
-  if(ea)ea.textContent=c.date?vd("vdEarrD3").replace("{d}",fmtDate(isoAdd(c.date,-3))):vd("vdEarrRule");
+  if(ea)ea.textContent=eacDown(c.date)?vd("vdEarrPaper"):(c.date?vd("vdEarrD3").replace("{d}",fmtDate(isoAdd(c.date,-3))):vd("vdEarrRule"));
   var route=document.getElementById("vdRoute"),language_path=true;
   if(route){
     var n=0,ins=document.querySelectorAll("#checks input");
@@ -773,11 +979,37 @@ function shareAnswer(){
 
 var lang="en";
 try{var q=(location.search.match(/[?&]lang=(en|es|cn|ja|tw)\b/)||[])[1]||(function(){try{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|es|cn|ja|tw)$/.test(s)?s:'';}catch(e){return '';}})();
-/* 2026-12-15 — this checklist has three tables (English, Spanish, Simplified
-   Chinese); Traditional is read as Simplified rather than dropped to English, and
-   a Japanese reader gets the English one, which is the only table here. */
-if(q==="tw")q="cn";if(q==="ja")q="en";
-if(q)lang=q;else{var nl=(navigator.language||"").toLowerCase();if(nl.indexOf("es")===0)lang="es";else if(nl.indexOf("zh")===0)lang="cn";}}catch(e){}
+/* 2026-12-16 — the table now carries all five languages (Traditional Chinese and
+   Japanese were written this morning), so ?lang=tw and ?lang=ja open their own
+   table instead of falling back to Simplified Chinese or English. The URL beats
+   whatever an earlier visit left in localStorage: q is read first and only an
+   empty q lets the stored value or the browser decide. */
+if(q)lang=q;else{var nl=(navigator.language||"").toLowerCase();if(nl.indexOf("es")===0)lang="es";else if(nl.indexOf("zh")===0)lang=(/tw|hk|hant/.test(nl)?"tw":"cn");else if(nl.indexOf("ja")===0)lang="ja";}}catch(e){}
+
+/* The e-Arrival Card portal is closed for maintenance (14 Dec 22:30 – 6 Jan 2027),
+   so the online card cannot be filed in that window and the paper card comes back.
+   Kept apart from T so the note, the verdict line and the result block all read the
+   same sentence, and so one object can be deleted when the portal returns. */
+var EAC_FROM="2026-12-14", EAC_TO="2027-01-06";
+var EAC={
+en:{h:"e-Arrival Card offline to 6 Jan 2027",
+b:"The official portal is closed for maintenance from 22:30 on 14 December 2026 to 6 January 2027, so the card cannot be filed online. Land in that window and you fill in the paper arrival card on the plane or at the airport: bring a pen, your address in Korean or English, and a phone number. A valid K-ETA or a Korean residence card covers you for neither form. The K-ETA itself, exemption to 31 December 2027 included, is unchanged."},
+es:{h:"La tarjeta de llegada está fuera de servicio hasta el 6 de enero de 2027",
+b:"El portal oficial cierra por mantenimiento desde las 22:30 del 14 de diciembre de 2026 hasta el 6 de enero de 2027, así que la tarjeta no se puede enviar en línea. Si aterrizas en ese periodo, rellena la tarjeta de llegada en papel en el avión o en el aeropuerto: lleva un bolígrafo, la dirección de tu alojamiento en coreano o en inglés y un número de teléfono. Una K-ETA válida o una tarjeta de residencia coreana te eximen de ambos formularios. La K-ETA no cambia, tampoco la exención hasta el 31 de diciembre de 2027."},
+cn:{h:"电子入境卡暂停至 2027 年 1 月 6 日",
+b:"官方网站在 2026 年 12 月 14 日 22:30 至 2027 年 1 月 6 日进行系统维护，这段时间无法在线提交入境卡。这段时间落地，请在飞机上或到达机场后填写纸本入境申报表：带一支笔、住宿地址（韩文或英文）和电话号码。持有效 K-ETA 或韩国居留卡的人两种表格都不需要。K-ETA 制度没有变化，包括到 2027 年 12 月 31 日的临时豁免。"},
+tw:{h:"電子入境卡暫停至 2027 年 1 月 6 日",
+b:"官方網站在 2026 年 12 月 14 日 22:30 至 2027 年 1 月 6 日進行系統維護，這段時間無法線上提交入境卡。這段時間落地，請在飛機上或抵達機場後填寫紙本入境申報表：帶一支筆、住宿地址（韓文或英文）和電話號碼。持有效 K-ETA 或韓國居留卡的人兩種表格都不需要。K-ETA 制度沒有變化，包括到 2027 年 12 月 31 日的臨時豁免。"},
+ja:{h:"電子入国申告は2027年1月6日まで停止中",
+b:"公式ポータルが2026年12月14日22:30から2027年1月6日までメンテナンスで閉じているため、この期間はオンラインで入国申告を出せません。その期間に到着する人は、機内か空港で紙の入国申告書を記入します。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号の3つです。有効な K-ETA か韓国の居留カードがあればどちらの書式も不要です。K-ETA 制度そのものと、2027年12月31日までの一時免除は変わっていません。"}
+};
+function eacDown(iso){
+  /* a landing inside the maintenance window, or no date at all while it is on */
+  try{
+    if(!iso){var t=new Date();var y=t.getFullYear(),m=("0"+(t.getMonth()+1)).slice(-2),d=("0"+t.getDate()).slice(-2);iso=y+"-"+m+"-"+d;}
+    return iso>=EAC_FROM&&iso<=EAC_TO;
+  }catch(e){return false;}
+}
 
 function t(k){return (T[lang]&&T[lang][k])||T.en[k]||"";}
 
@@ -796,7 +1028,17 @@ cn:{title:"韩国入境检查清单 2026：K-ETA 与电子入境卡",
 desc:"选国籍和抵达日期：K-ETA 豁免是否覆盖你的行程（至 2027 年 12 月 31 日）、免费电子入境卡什么时候提交、买哪张交通卡。",
 ogTitle:"韩国入境检查清单 2026–2027：K-ETA 与电子入境卡",
 ogDesc:"K-ETA 豁免至 2027 年 12 月 31 日、电子入境卡的 3 天规则和交通卡选择，一屏读完。免费、免登录。",
-locale:"zh_CN"}};
+locale:"zh_CN"},
+tw:{title:"韓國入境檢查清單 2026：K-ETA 與電子入境卡",
+desc:"選國籍和抵達日期：K-ETA 豁免是否涵蓋你的行程（至 2027 年 12 月 31 日）、免費電子入境卡什麼時候提交（目前改填紙本）、買哪張交通卡。",
+ogTitle:"韓國入境檢查清單 2026–2027：K-ETA 與電子入境卡",
+ogDesc:"K-ETA 豁免至 2027 年 12 月 31 日、電子入境卡的 3 天規則與交通卡選擇，一屏讀完。免費、免登入。",
+locale:"zh_TW"},
+ja:{title:"韓国 入国チェックリスト2026：K-ETA と電子入国申告",
+desc:"国籍と到着日を選ぶと、K-ETA の免除が自分の旅程に及ぶか（2027年12月31日まで）、電子入国申告をいつ出すか（現在は紙のカード）、どの交通カードを買うかが一画面で分かります。",
+ogTitle:"韓国 入国チェックリスト2026–2027：K-ETA と電子入国申告",
+ogDesc:"K-ETA の免除は2027年12月31日まで。入国申告の3日ルールと交通カードの選び方を一画面に。無料・ログイン不要。",
+locale:"ja_JP"}};
 
 function applyMeta(){
   var m=META[lang]||META.en;
@@ -822,8 +1064,7 @@ var natEl=document.getElementById("nat"),dateEl=document.getElementById("arrive"
     outEl=document.getElementById("out"),ageBox=document.getElementById("ageBox");
 
 function paintI18n(){
-  /* 2026-12-15 — Simplified Chinese is zh-Hans for the browser, not "cn". */
-  document.documentElement.lang=(lang==="cn"?"zh-Hans":lang);
+  document.documentElement.lang=(lang==="cn"?"zh-Hans":lang==="tw"?"zh-Hant":lang);
   applyMeta();
   var els=document.querySelectorAll("[data-i18n]");
   for(var i=0;i<els.length;i++){
@@ -836,13 +1077,22 @@ function paintI18n(){
   }
   var langs=document.getElementById("langs").children;
   for(var j=0;j<langs.length;j++)langs[j].setAttribute("aria-pressed",langs[j].getAttribute("data-l")===lang?"true":"false");
-  /* 2026-12-15 — the "landing in three days" promo line pointed at the English
-     arrival page for every reader (the Spanish link sat there as well). A Chinese
-     reader gets the Chinese page instead of an English sentence. */
-  var d3e=document.querySelector(".ktb-3day a.en3"),d3s=document.querySelector(".ktb-3day .es-only"),d3c=document.querySelector(".ktb-3day a.cn3");
-  if(d3e)d3e.hidden=(lang==="cn"||lang==="es");
-  if(d3s){d3s.hidden=(lang==="cn");var d3d=d3s.querySelector(".dot");if(d3d)d3d.hidden=(lang==="es");}
+  /* 2026-12-16 — one example page per language now: the Japanese and Traditional
+     Chinese readers used to be sent to the English sentence. */
+  var d3e=document.querySelector(".ktb-3day a.en3"),d3s=document.querySelector(".ktb-3day .es-only"),d3c=document.querySelector(".ktb-3day a.cn3"),
+      d3t=document.querySelector(".ktb-3day .tw3"),d3j=document.querySelector(".ktb-3day .ja3");
+  if(d3e)d3e.hidden=(lang!=="en");
+  if(d3s){d3s.hidden=(lang!=="es");var d3d=d3s.querySelector(".dot");if(d3d)d3d.hidden=true;}
   if(d3c)d3c.hidden=(lang!=="cn");
+  if(d3t)d3t.hidden=(lang!=="tw");
+  if(d3j)d3j.hidden=(lang!=="ja");
+  /* the e-Arrival Card maintenance note, in the reader's own language */
+  var en_=document.getElementById("eacNote");
+  if(en_&&EAC[lang]){
+    var hE=en_.querySelector("b"),sE=en_.querySelector("span");
+    if(hE)hE.textContent=EAC[lang].h;
+    if(sE)sE.textContent=EAC[lang].b;
+  }
   /* P2-7 (2026-12-15): every link out of this page to another tool or to the map
      keeps the language the reader is in; the tools read ?lang= and the language
      map has one address per language. English stays the bare address. */
@@ -881,8 +1131,9 @@ function fmtDate(iso){
   var me=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
   var ee=["January","February","March","April","May","June","July","August","September","October","November","December"];
   if(m<1||m>12)return iso;
-  /* 2026-12-15 — the Chinese card said "10 January 2027" inside a Chinese verdict. */
-  if(lang==="cn")return y+"年"+m+"月"+d+"日";
+  /* 2026-12-15 — the Chinese card said "10 January 2027" inside a Chinese verdict;
+     2026-12-16 — Japanese and Traditional Chinese read the same way. */
+  if(lang==="cn"||lang==="tw"||lang==="ja")return y+"年"+m+"月"+d+"日";
   return lang==="es"?d+" de "+me[m-1]+" de "+y:(d+" "+ee[m-1]+" "+y);
 }
 
@@ -932,7 +1183,12 @@ function evaluate(){
   }
   // e-Arrival Card
   var needsKeta=(c.exempt?false:true)&&!(c.age==="minor"||c.age==="senior");
-  if(needsKeta){
+  if(eacDown(c.date)){
+    /* 2026-12-16 — the portal is shut for maintenance to 6 January 2027, so the
+       reader files the paper card instead; saying "free online, 3 days before"
+       here would send someone to a closed site. */
+    html+=resBlock("hot",t("tagCheck"),t("eTitle"),vd("ePaper"),"https://www.e-arrivalcard.go.kr");
+  }else if(needsKeta){
     html+=resBlock("warn",t("tagCheck"),t("eTitle"),t("eExempt"),"https://www.e-arrivalcard.go.kr");
   }else if(c.after){
     html+=resBlock("warn",t("tagCheck"),t("eTitle"),t("eEdge").replace("{date}",fmtDate(c.date)),"https://www.e-arrivalcard.go.kr");
@@ -1034,17 +1290,10 @@ ageBox.addEventListener("change",changed);
       history.replaceState(null,"",location.pathname+(keep.length?"?"+keep.join("&"):"")+location.hash);
     }catch(e){}
   }
-  /* the reader's own language decides the note above the switcher */
-  (function(){
-    var note=document.getElementById("arrNote");
-    if(!note) return;
-    var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1]||"";
-    var want=q|| ((document.documentElement.lang||"").toLowerCase().indexOf("hant")>-1?"tw":(document.documentElement.lang||"").toLowerCase().indexOf("ja")>-1?"ja":"en");
-    if(want==="ja"){note.innerHTML='このチェックリストの画面は英語です。日本語の到着ガイド（K-ETAと電子入国申告）は<a href="/ja/arrival/">こちら →</a>';note.hidden=false;}
-    else if(want==="tw"){note.innerHTML='這個檢查清單的畫面是英文。繁體中文的入境指南（K-ETA 與電子入境卡）在<a href="/tw/arrival/">這裡 →</a>';note.hidden=false;}
-  })();
+  /* the more box and the language note are not written here: a reader in Japanese
+     or Traditional Chinese now has their own table. 2026-12-16 */
   var box=document.getElementById("langs");
-  [["en","EN"],["cn","简体"],["es","ES"]].forEach(function(p){
+  [["en","EN"],["ja","日本語"],["tw","繁中"],["cn","简体"],["es","ES"]].forEach(function(p){
     var b=document.createElement("button");b.type="button";b.textContent=p[1];b.setAttribute("data-l",p[0]);
     b.addEventListener("click",function(){lang=p[0];paintI18n();buildChecksAgain();evaluate();syncLangURL(lang);});
     box.appendChild(b);
@@ -1109,7 +1358,7 @@ paintVerdict();
   <p><b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261216a" defer></script>
-<script src="/assets/ktb-static-i18n.js?v=20261216a" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261216b" defer></script>
 <script src="/assets/ktb-chat.js?v=20261216a" defer></script>
 <script src="/assets/ktb-tool-pass-cta.js?v=20261216a" defer></script>
 <!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=

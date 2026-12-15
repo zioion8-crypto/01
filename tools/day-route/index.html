@@ -1153,8 +1153,46 @@ function areaCardHTML(a){
     '</span></span></button>';
 }
 
+function paintCount(){
+  /* one place writes the stop counter and the hint, and it runs before either
+     branch of paintPick: a paint that only swaps the picked chips (a preset tap,
+     a chip removed) used to leave the "0/5" the HTML shipped with on screen
+     (2026-12-16, the Japanese 初日 preset read 0/5 right after the tap). */
+  var cnt = $('#cnt');
+  if (cnt) cnt.textContent = S.sel.length + '/5';
+  var hint = $('#hint1');
+  if (hint){
+    hint.textContent = S.sel.length >= 2 ? '' : t('s1hint');
+    hint.hidden = S.sel.length >= 2;
+  }
+}
+/* The three example routes are built once per language and only their labels are
+   rewritten afterwards. They used to be re-created on every paint, and a tap that
+   landed while the spots list was still arriving was dispatched to the button that
+   had just been thrown away, so nothing changed and the counter stayed at 0/5. */
+function paintPresets(){
+  var pr = $('#presets');
+  if (!pr) return;
+  if (pr.getAttribute('data-built') !== lang){
+    var out = '<span style="font-weight:800;color:#5c5348">' + esc(t('yours')) + '</span> ';
+    [['p1', ['namdaemun','myeongdong','namsan'], 'myeongdong'],
+     ['p2', ['yeonnam','hongdae','seongsu'], 'hongdae'],
+     ['p3', ['gyeongbokgung','bukchon','insadong','gwangjang'], 'myeongdong']
+    ].forEach(function(p){
+      out += '<button type="button" data-pre="' + p[0] + '" style="margin:0 6px 0 0;min-height:34px;padding:6px 11px;border-radius:999px;border:1px solid #e2d6c4;background:#fffdfa;font:700 12.5px/1 inherit;color:#3f6b55;cursor:pointer">' + esc(t(p[0])) + '</button>';
+    });
+    pr.innerHTML = out;
+    pr.setAttribute('data-built', lang);
+    return;
+  }
+  var lbl = pr.querySelector('span');
+  if (lbl) lbl.textContent = t('yours');
+  pr.querySelectorAll('button[data-pre]').forEach(function(b){ b.textContent = t(b.getAttribute('data-pre')); });
+}
 function paintPick(){
   var grid = $('#gridwrap'), picked = $('#picked');
+  paintCount();
+  paintPresets();
   if (S.sel.length >= 2 && !S.pickOpen){
     grid.hidden = true;
     picked.hidden = false;
@@ -1177,19 +1215,8 @@ function paintPick(){
     if (chipsBox) chipsBox.className = hasCards ? 'ds-areas' : 'chips';
     chipsBox.innerHTML = D.anchors.map(hasCards ? areaCardHTML : chipHTML).join('');
     $('#doneBtn').hidden = S.sel.length < 2;
-    var pr = $('#presets'), out = '<span style="font-weight:800;color:#5c5348">' + esc(t('yours')) + '</span> ';
-    [['p1', ['namdaemun','myeongdong','namsan'], 'myeongdong'],
-     ['p2', ['yeonnam','hongdae','seongsu'], 'hongdae'],
-     ['p3', ['gyeongbokgung','bukchon','insadong','gwangjang'], 'myeongdong']
-    ].forEach(function(p){
-      out += '<button type="button" data-pre="' + p[0] + '" style="margin:0 6px 0 0;min-height:34px;padding:6px 11px;border-radius:999px;border:1px solid #e2d6c4;background:#fffdfa;font:700 12.5px/1 inherit;color:#3f6b55;cursor:pointer">' + esc(t(p[0])) + '</button>';
-    });
-    pr.innerHTML = out;
   }
   paintSavedCta();
-  $('#cnt').textContent = S.sel.length + '/5';
-  $('#hint1').textContent = S.sel.length >= 2 ? '' : t('s1hint');
-  $('#hint1').hidden = S.sel.length >= 2;
 }
 function paintStay(){
   var box = $('#staychips');
@@ -1504,6 +1531,8 @@ $('#presets').addEventListener('click', function(e){
            'p2': [['yeonnam','hongdae','seongsu'], 'hongdae'],
            'p3': [['gyeongbokgung','bukchon','insadong','gwangjang'], 'myeongdong']}[b.getAttribute('data-pre')];
   S.sel = m[0].slice(); S.stay = m[1]; S.open = null; S.pickOpen = false; S.opt = {};
+  S.pickOpenAutoDone = true;
+  paintCount();
   paintPrep(); render();
 });
 $('#staychips').addEventListener('click', function(e){

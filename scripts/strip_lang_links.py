@@ -34,12 +34,18 @@ HOME = {"en": "/", "ja": "/ja/", "tw": "/tw/", "cn": "/cn/", "es": "/es/"}
 # The two hub screens that have one address per language (hub.js langbar "paths").
 PATHED = {"/hub/nearby/", "/hub/booking/"}
 # A target that only speaks some of the five languages: a label it cannot honour is
-# not written. arrival-checklist has English, Spanish and Simplified Chinese tables
-# (Japanese and Traditional are not written); since 2026-12-15 the Chinese one is
-# linked as data-lang="cn" instead of being dropped.
-LIMITED = {"/tools/arrival-checklist/": {"en", "es", "cn"}}
+# not written. Since 2026-12-16 the arrival checklist has all five tables (the
+# Japanese and Traditional Chinese tables were added that morning), so nothing is
+# withheld any more; the set is kept so a future single-address page can name the
+# languages it really carries.
+LIMITED = {"/tools/arrival-checklist/": {"en", "es", "ja", "tw", "cn"}}
 ORIGIN = "https://koreatravelbible.com"
 SCRIPT_TAG = '<script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>'
+# The Chinese edition is script-free by design (mainland China: every blocked asset
+# is simply absent) and is checked to carry zero <script> tags — the alerts build
+# fails a cn page with one. A data-lang label is only read by ktb-lang-link.js, so
+# on these paths the link stays a plain static address: no label, no script.
+SCRIPT_FREE = ("cn/", "_cn-worker/", "hub/nearby/cn/")
 
 A_TAG = re.compile(r"<a\b[^>]*>", re.I | re.S)
 HREF = re.compile(r'(href=")([^"]*)(")', re.I)
@@ -111,6 +117,8 @@ def process(path: Path, root: Path, dry: bool) -> list[str]:
     text = path.read_text(encoding="utf-8")
     out: list[str] = []
     gained = 0
+    rel = path.relative_to(root).as_posix()
+    script_free = any(rel.startswith(p) for p in SCRIPT_FREE)
 
     def fix_tag(match: re.Match) -> str:
         nonlocal gained
@@ -122,14 +130,27 @@ def process(path: Path, root: Path, dry: bool) -> list[str]:
         if new is None:
             return tag
         tag = tag[:hm.start(2)] + new + tag[hm.end(2):]
-        if label and not re.search(r"\bdata-lang=", tag):
+        if label and not script_free and not re.search(r"\bdata-lang=", tag):
             tag = tag.replace('href="', f'data-lang="{label}" href="', 1)
             gained += 1
         out.append(f'    {hm.group(2)}\n      -> {new}'
-                   + (f'  [data-lang="{label}"]' if label else ""))
+                   + (f'  [data-lang="{label}"]' if label and not script_free else ""))
         return tag
 
     new_text = A_TAG.sub(fix_tag, text)
+    if script_free:
+        # a label with nothing to read it, and the script itself, both leave the
+        # Chinese page: the address alone is the link. Only the <a> labels go —
+        # the lead form carries its own data-lang for ktb-leadmagnet.js, and the
+        # language switch of a script-free page is plain text or a static link.
+        cleaned = A_TAG.sub(
+            lambda mm: re.sub(r'\s+data-lang="(?:en|es|ja|tw|cn)"', "", mm.group(0)),
+            new_text)
+        cleaned = re.sub(r'\n?<script src="[^"]*ktb-lang-link\.js[^"]*"[^>]*></script>',
+                         "", cleaned)
+        if cleaned != new_text:
+            out.append("    - script-free: data-lang labels / ktb-lang-link.js removed")
+        new_text = cleaned
     if new_text == text:
         return []
 

@@ -62,7 +62,7 @@ PAGES = [
 COPY = {
     "en": {
         "fold": "Day 1, free: all 7 stops — Namdaemun → Myeongdong → Namsan → Hongdae",
-        "kicker": "Day 1 · every field open, no lock",
+        "kicker": "Day 1 · every field free, no lock",
         "h2": "Your first day in Seoul: Namdaemun → Myeongdong → Namsan → Hongdae",
         "lede": "The route most first-time visitors end up walking, with the five things that go wrong on day one already answered: where to change money, what lunch costs, where the tax refund happens, how the cable car works, and where to eat dinner. Seven stops — every address, hour and price open, no pack needed.",
         "lHours": "Hours", "lPrice": "Price", "lWalk": "Getting there", "lTip": "Watch out",
@@ -75,10 +75,10 @@ COPY = {
         "urlLabel": "Or copy this link:",
         "shareText": "My Seoul day-1 route, seven stops with hours and prices, free to read: {url}",
         "jump": "The shared link opens this route.",
-        "up": "The other 102 places are open too, free: hours, prices, the queue and how to pay on each one.",
+        "up": "The other 102 places are free too: hours, prices, the queue and how to pay on each one.",
         "upLink": "Take all 109 pins with you ↗", "upHref": "#mappack",
         "foot": "Hours and prices were read off the operator's own page or the operator-run listing on {d}: N Seoul Tower and Namsan Cable Car (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, updated 2026-04-30; prices 2026-11), Olive Young Myeongdong Town (store page), Namdaemun Market (Visit Seoul, updated 2026-11-20), Mapo Galmaegi main branch (Naver Place). The observatory's January–March 2027 closure is YTN's notice of 2026-12-03. A holiday can move a closing day — open the map link before you go.",
-        "warn": "Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day, but it is closed for renovation from January to March 2027 — the tower's own notice, and the cable car and the lock terrace are not part of it.",
+        "warn": "Namdaemun Market shops close on Sunday; Myeongdong Kyoja closes only on Lunar New Year's Day and Chuseok; the N Seoul Tower observatory opens every day, but it is closed for renovation from January to March 2027 — the tower's own notice; the cable car is a separate operator and outside it, and the love-lock fence is removed in the same works.",
         "stops": {
             10: {"name": "Namdaemun Market", "area": "Jung / Namdaemun",
                  "addr": "21 Namdaemunsijang 4-gil, Jung-gu, Seoul",
@@ -127,9 +127,9 @@ COPY = {
 
     "ja": {
         "fold": "1日目・無料：7か所 — 南大門 → 明洞 → 南山 → 弘大",
-        "kicker": "1日目・全項目オープン（ロックなし）",
+        "kicker": "1日目・全項目無料（ロックなし）",
         "h2": "ソウル初日の定番ルート：南大門 → 明洞 → 南山 → 弘大",
-        "lede": "初めてのソウルで、実際にいちばん多く歩かれている一日。初日に必ず出てくる5つの悩み——両替はどこで、昼食はいくら、免税の還付はどこで、ケーブルカーはどう乗る、夜はどこで食べる——に順番で答えました。7か所すべて、住所・営業時間・料金・地図リンクまで無料で開いています。",
+        "lede": "初めてのソウルで、実際にいちばん多く歩かれている一日。初日に必ず出てくる5つの悩み——両替はどこで、昼食はいくら、免税の還付はどこで、ケーブルカーはどう乗る、夜はどこで食べる——に順番で答えました。7か所すべて、住所・営業時間・料金・地図リンクまで無料で読めます。",
         "lHours": "営業時間", "lPrice": "料金", "lWalk": "行き方", "lTip": "注意",
         "lNaver": "Naver マップ", "lGoogle": "Google マップ", "lChecked": "{d} 確認",
         "share": "📤 この1日ルートを送る",
@@ -140,10 +140,10 @@ COPY = {
         "urlLabel": "このリンクをコピーして送る：",
         "shareText": "ソウル1日目のルート（7か所・営業時間と料金つき、無料）— Korea Travel Bible {url}",
         "jump": "共有リンクはこのルートを開きます。",
-        "up": "残り102か所も無料で開いています — 営業時間・料金・行列・支払い方まで。",
+        "up": "残り102か所も無料で読めます — 営業時間・料金・行列・支払い方まで。",
         "upLink": "109ピンを地図に持ち出す ↗", "upHref": "#mappack",
         "foot": "営業時間と料金は {d} に運営者の公式ページまたは運営者管理の掲載で確認したものです：Nソウルタワー・南山ケーブルカー（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30更新、価格は2026-11）、オリーブヤング明洞タウン（店舗公式ページ）、南大門市場（Visit Seoul・2026-11-20更新）、マポカルメギ本店（Naver プレイス）。展望台の2027年1〜3月の休館は YTN の2026-12-03発表によります。祝日は休業日が動くことがあるので、出かける前に地図リンクで確認してください。",
-        "warn": "南大門市場の店は日曜が休み、明洞餃子が休むのは旧正月と秋夕の当日だけ、Nソウルタワー展望台は年中無休です。ただし2027年1〜3月はリニューアル工事のため休館します（タワー運営者の発表。ケーブルカーと愛の鍵テラスは対象外）。",
+        "warn": "南大門市場の店は日曜が休み、明洞餃子が休むのは旧正月と秋夕の当日だけ、Nソウルタワー展望台は年中無休です。ただし2027年1〜3月はリニューアル工事のため休館します（タワー運営者の発表。ケーブルカーは別運営で対象外、愛の鍵フェンスは同じ工事で撤去されます）。",
         "stops": {
             10: {"name": "南大門市場", "area": "中区 / 南大門",
                  "addr": "ソウル 中区 南大門市場4キル 21",
@@ -192,9 +192,9 @@ COPY = {
 
     "tw": {
         "fold": "第一天・免費：7 站 — 南大門 → 明洞 → 南山 → 弘大",
-        "kicker": "第一天・全部開放（不上鎖）",
+        "kicker": "第一天・全部免費（不上鎖）",
         "h2": "首爾第一天：南大門 → 明洞 → 南山 → 弘大",
-        "lede": "第一次到首爾的人，第一天幾乎都走這條線。第一天的五個麻煩——在哪換錢、午餐多少錢、退稅在哪辦、纜車怎麼坐、晚上吃什麼——照順序都寫好了。7 處全部開放，地址、營業時間、價格、地圖連結都免費看。",
+        "lede": "第一次到首爾的人，第一天幾乎都走這條線。第一天的五個麻煩——在哪換錢、午餐多少錢、退稅在哪辦、纜車怎麼坐、晚上吃什麼——照順序都寫好了。7 處都免費，地址、營業時間、價格、地圖連結全部看得到。",
         "lHours": "營業時間", "lPrice": "價格", "lWalk": "怎麼去", "lTip": "注意",
         "lNaver": "Naver 地圖", "lGoogle": "Google 地圖", "lChecked": "{d} 核對",
         "share": "📤 把這條第一天路線傳給朋友",
@@ -205,10 +205,10 @@ COPY = {
         "urlLabel": "複製這個連結傳送：",
         "shareText": "首爾第一天路線（7 處・含營業時間與價格，免費）— Korea Travel Bible {url}",
         "jump": "分享連結會直接打開這條路線。",
-        "up": "其餘 102 處也免費開放 — 營業時間、價格、排隊、怎麼付錢都在條目裡。",
+        "up": "其餘 102 處也免費 — 營業時間、價格、排隊、怎麼付錢都在條目裡。",
         "upLink": "把 109 個釘點帶進地圖 ↗", "upHref": "#mappack",
         "foot": "營業時間與價格於 {d} 在營運者官方頁面或營運者管理的刊登資料核對：N首爾塔・南山纜車（nseoultower.co.kr、namsancablecar.com）、明洞餃子（Visit Seoul・2026-04-30 更新，價格為 2026-11）、Olive Young 明洞城（門市官方頁面）、南大門市場（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。觀景台 2027 年 1～3 月休館依 YTN 2026-12-03 公告。假日可能調整公休日，出發前請點開地圖連結確認。",
-        "warn": "南大門市場的店週日休息；明洞餃子只在農曆新年與中秋當天休息；N首爾塔觀景台全年無休，但 2027 年 1～3 月因整修暫停開放（塔方公告；纜車與愛情鎖露台不在範圍內）。",
+        "warn": "南大門市場的店週日休息；明洞餃子只在農曆新年與中秋當天休息；N首爾塔觀景台全年無休，但 2027 年 1～3 月因整修暫停開放（塔方公告；纜車另由他人營運、不在範圍內，愛情鎖圍欄會在同一工程中拆除）。",
         "stops": {
             10: {"name": "南大門市場", "area": "中區 / 南大門",
                  "addr": "首爾 中區 南大門市場4街 21",
@@ -257,9 +257,9 @@ COPY = {
 
     "cn": {
         "fold": "第一天・免费：7 站 — 南大门 → 明洞 → 南山 → 弘大",
-        "kicker": "第一天・全部开放（不上锁）",
+        "kicker": "第一天・全部免费（不上锁）",
         "h2": "首尔第一天：南大门 → 明洞 → 南山 → 弘大",
-        "lede": "第一次来首尔的人，第一天几乎都走这条线。第一天的五个麻烦——在哪换钱、午饭多少钱、退税在哪办、缆车怎么坐、晚上吃什么——按顺序都写好了。7 处全部开放，地址、营业时间、价格、地图链接都免费看。",
+        "lede": "第一次来首尔的人，第一天几乎都走这条线。第一天的五个麻烦——在哪换钱、午饭多少钱、退税在哪办、缆车怎么坐、晚上吃什么——按顺序都写好了。7 处都免费，地址、营业时间、价格、地图链接全部看得到。",
         "lHours": "营业时间", "lPrice": "价格", "lWalk": "怎么去", "lTip": "注意",
         "lNaver": "Naver 地图", "lGoogle": "Google 地图", "lChecked": "{d} 核对",
         "share": "📤 把这个第一天路线发给朋友",
@@ -270,10 +270,10 @@ COPY = {
         "urlLabel": "复制这个链接发送：",
         "shareText": "首尔第一天路线（7 处・含营业时间与价格，免费）— Korea Travel Bible {url}",
         "jump": "分享链接会直接打开这条路线。",
-        "up": "其余 102 处也免费开放 — 营业时间、价格、排队、怎么付钱都在条目里。",
+        "up": "其余 102 处也免费 — 营业时间、价格、排队、怎么付钱都在条目里。",
         "upLink": "把 109 个钉点带进地图 ↗", "upHref": "#mappack",
         "foot": "营业时间与价格于 {d} 在运营者官方页面或运营者管理的刊登资料核对：N首尔塔・南山缆车（nseoultower.co.kr、namsancablecar.com）、明洞饺子（Visit Seoul・2026-04-30 更新，价格为 2026-11）、Olive Young 明洞城（门店官方页面）、南大门市场（Visit Seoul・2026-11-20 更新）、麻浦烤肉本店（Naver Place）。观景台 2027 年 1～3 月休馆依据 YTN 2026-12-03 公告。假日可能调整公休日，出发前请点开地图链接确认。",
-        "warn": "南大门市场的店周日休息；明洞饺子只在春节与中秋当天休息；N首尔塔观景台全年无休，但 2027 年 1～3 月因整修暂停开放（塔方公告；缆车与爱情锁露台不受影响）。",
+        "warn": "南大门市场的店周日休息；明洞饺子只在春节与中秋当天休息；N首尔塔观景台全年无休，但 2027 年 1～3 月因整修暂停开放（塔方公告；缆车另由他人运营、不在范围内，爱情锁围栏会在同一工程中拆除）。",
         "stops": {
             10: {"name": "南大门市场", "area": "中区 / 南大门",
                  "addr": "首尔 中区 南大门市场4街 21",
@@ -322,9 +322,9 @@ COPY = {
 
     "es": {
         "fold": "Día 1, gratis: las 7 paradas — Namdaemun → Myeongdong → Namsan → Hongdae",
-        "kicker": "Día 1 · todo abierto, sin candado",
+        "kicker": "Día 1 · todo gratis, sin candado",
         "h2": "Tu primer día en Seúl: Namdaemun → Myeongdong → Namsan → Hongdae",
-        "lede": "La ruta que casi todo el que llega por primera vez acaba caminando, con las cinco dudas del primer día ya resueltas: dónde cambiar dinero, cuánto cuesta comer, dónde se pide la devolución de impuestos, cómo funciona el teleférico y dónde cenar. Siete paradas con dirección, horario, precio y enlaces de mapa abiertos, sin comprar nada.",
+        "lede": "La ruta que casi todo el que llega por primera vez acaba caminando, con las cinco dudas del primer día ya resueltas: dónde cambiar dinero, cuánto cuesta comer, dónde se pide la devolución de impuestos, cómo funciona el teleférico y dónde cenar. Siete paradas con dirección, horario, precio y enlaces de mapa, sin comprar nada.",
         "lHours": "Horario", "lPrice": "Precio", "lWalk": "Cómo llegar", "lTip": "Ojo",
         "lNaver": "Naver Map", "lGoogle": "Google Maps", "lChecked": "Revisado {d}",
         "share": "📤 Compartir esta ruta del día 1",
@@ -338,7 +338,7 @@ COPY = {
         "up": "Los otros 102 lugares también están abiertos y gratis: horario, precios, la cola y cómo pagar.",
         "upLink": "Llevar los 109 pines contigo ↗", "upHref": "#mappack",
         "foot": "Los horarios y precios se leyeron en la página del propio operador o en su ficha el {d}: N Seoul Tower y el teleférico de Namsan (nseoultower.co.kr, namsancablecar.com), Myeongdong Kyoja (Visit Seoul, actualizado 2026-04-30; precios 2026-11), Olive Young Myeongdong Town (página de la tienda), Namdaemun Market (Visit Seoul, actualizado 2026-11-20), Mapo Galmaegi sucursal principal (Naver Place). El cierre del mirador de enero a marzo de 2027 procede del aviso de YTN del 2026-12-03. Un festivo puede mover el día de cierre: abre el enlace del mapa antes de salir.",
-        "warn": "Las tiendas de Namdaemun cierran los domingos; Myeongdong Kyoja solo cierra el día de Año Nuevo lunar y el de Chuseok; el mirador de N Seoul Tower abre todos los días, pero cierra por reforma de enero a marzo de 2027 (aviso de la propia torre; el teleférico y la terraza de los candados no entran en él).",
+        "warn": "Las tiendas de Namdaemun cierran los domingos; Myeongdong Kyoja solo cierra el día de Año Nuevo lunar y el de Chuseok; el mirador de N Seoul Tower abre todos los días, pero cierra por reforma de enero a marzo de 2027 (aviso de la propia torre; el teleférico es otro operador y no entra en él, y la valla de los candados se retira en la misma obra).",
         "stops": {
             10: {"name": "Mercado de Namdaemun", "area": "Jung / Namdaemun",
                  "addr": "21 Namdaemunsijang 4-gil, Jung-gu, Seúl",

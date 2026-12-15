@@ -21,7 +21,7 @@
   var S = {
     en: {
       hbK: '109 places · 39 lines · all free',
-      hbT: 'Seoul, Busan, Jeju — every place open, no sign-up',
+      hbT: 'Seoul, Busan, Jeju — every place free, no sign-up',
       hbS: 'No pass · no account · the 109-pin map file (.kml) is free too',
       hbGo: 'Open the 109 →',
       privacy: 'Privacy Policy', terms: 'Terms', about: 'About', contact: 'Contact',
@@ -32,7 +32,7 @@
     },
     es: {
       hbK: '109 lugares · 39 frases · todo gratis',
-      hbT: 'Seúl, Busan, Jeju: cada lugar abierto, sin registro',
+      hbT: 'Seúl, Busan, Jeju: todos los lugares, gratis, sin registro',
       hbS: 'Sin pase · sin cuenta · el mapa de 109 puntos (.kml) también es gratis',
       hbGo: 'Abrir los 109 →',
       privacy: 'Privacidad', terms: 'Condiciones', about: 'Quiénes somos', contact: 'Contacto',
@@ -43,7 +43,7 @@
     },
     ja: {
       hbK: '109か所 · 39フレーズ · すべて無料',
-      hbT: 'ソウル・釜山・済州 — どの場所も開放、登録不要',
+      hbT: 'ソウル・釜山・済州 — どの場所も無料、登録不要',
       hbS: 'パス不要 · アカウント不要 · 109ピンの地図ファイル（.kml）も無料',
       hbGo: '109か所を開く →',
       privacy: 'プライバシーポリシー', terms: '利用規約', about: '運営について', contact: 'お問い合わせ',
@@ -54,7 +54,7 @@
     },
     tw: {
       hbK: '109 處 · 39 句 · 全部免費',
-      hbT: '首爾、釜山、濟州 — 每一處都開放，免註冊',
+      hbT: '首爾、釜山、濟州 — 每一處都免費，免註冊',
       hbS: '免通行證 · 免帳號 · 109 釘點地圖檔（.kml）也免費',
       hbGo: '打開 109 處 →',
       privacy: '隱私權政策', terms: '服務條款', about: '關於本站', contact: '聯絡我們',
@@ -65,7 +65,7 @@
     },
     cn: {
       hbK: '109 处 · 39 句 · 全部免费',
-      hbT: '首尔、釜山、济州 — 每一处都开放，免注册',
+      hbT: '首尔、釜山、济州 — 每一处都免费，免注册',
       hbS: '免通行证 · 免账号 · 109 钉点地图文件（.kml）也免费',
       hbGo: '打开 109 处 →',
       privacy: '隐私政策', terms: '服务条款', about: '关于本站', contact: '联系我们',
