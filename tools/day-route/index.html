@@ -264,6 +264,10 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
     <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
   </div>
 </header>
+<style id="ktb-other-city">
+.ds-other{margin:8px 2px 0;font-size:12.6px;line-height:1.55;color:#5c5348}
+.ds-other b{color:#2b2620}
+</style>
 <main class="wrap">
 
   <!-- KTB-SAVEDCTA · stage 2 (#112016 §2.5): once a heart is on a place, the
@@ -273,6 +277,7 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
     <b id="savedCtaT">Build today's route from your saved places</b>
     <span id="savedCtaS">Grouped by area, nearest first.</span>
   </button>
+  <p class="ds-other" id="otherCity" hidden></p>
 
   <!-- KTB-DAYPLAN · 찜한 곳 → N일 동선 (#101076). 비어 있으면 스크립트가 채운다.
        Stage 2 (#112016 §2.5): folded to one line. The saved-places Primary above is
@@ -373,11 +378,11 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
 /* stage 2 (#112016): the saved-places CTA, the area badges and the stop's state.
    Kept beside T so the existing per-language copy stays as it was. */
 var EXTRA={
-  en:{savedCta:"Build today's route from your {n} saved places",savedCta0:"Build today's route from your saved places",savedCta1:"Build today's route from your saved place",savedCtaSub:"Grouped by area, nearest first — the hearts you tapped, in one walk.",savedNeed2:"Save one more place and the route can start.",areaPlaces:"{n} places",areaPlaces1:"1 place",areaOpen:"{n} open now",areaSolo:"{n} solo OK",stOpen:"Open now",stOpens:"Opens {t}",stClosed:"Closed now",stUnk:"Check hours",tlSave:"Save {name}",planFoldT:"Plan several days from your saved places",planFoldS:"1, 3 or 7 days — the saved places grouped by area, with the airport and your bed."},
-  ja:{savedCta:"保存した{n}か所で今日の動線を作る",savedCta0:"保存した場所で今日の動線を作る",savedCta1:"保存した場所で今日の動線を作る",savedCtaSub:"エリアごとにまとめ、近い順に並べます。ハートを押した場所がそのまま一つの散歩に。",savedNeed2:"あと1か所保存すると動線が作れます。",areaPlaces:"{n}か所",areaPlaces1:"1か所",areaOpen:"今 {n} か所営業中",areaSolo:"お一人様 {n}",stOpen:"営業中",stOpens:"{t} 開店",stClosed:"営業時間外",stUnk:"営業時間を確認",tlSave:"{name} を保存",planFoldT:"保存した場所で数日分の動線を作る",planFoldS:"1日・3日・7日。保存した場所をエリアごとにまとめ、空港と宿も入れます。"},
-  tw:{savedCta:"用收藏的 {n} 個地方排今天的動線",savedCta0:"用收藏的地方排今天的動線",savedCta1:"用收藏的地方排今天的動線",savedCtaSub:"依區域分組、由近到遠，把按過愛心的地點排成一段散步。",savedNeed2:"再收藏 1 個地方就能排動線。",areaPlaces:"{n} 處",areaPlaces1:"1 處",areaOpen:"現在 {n} 處營業中",areaSolo:"一人也可 {n}",stOpen:"營業中",stOpens:"{t} 開門",stClosed:"目前休息",stUnk:"請確認營業時間",tlSave:"收藏 {name}",planFoldT:"用收藏的地方排好幾天的動線",planFoldS:"1 天、3 天、7 天——把收藏的地點依區域分組，加上機場與住宿。"},
-  cn:{savedCta:"用收藏的 {n} 个地方排今天的动线",savedCta0:"用收藏的地方排今天的动线",savedCta1:"用收藏的地方排今天的动线",savedCtaSub:"按区域分组、由近到远，把点过爱心的地方排成一段散步。",savedNeed2:"再收藏 1 个地方就能排动线。",areaPlaces:"{n} 处",areaPlaces1:"1 处",areaOpen:"现在 {n} 处营业中",areaSolo:"一人也能吃 {n}",stOpen:"营业中",stOpens:"{t} 开门",stClosed:"现在休息",stUnk:"请确认营业时间",tlSave:"收藏 {name}",planFoldT:"用收藏的地方排好几天的动线",planFoldS:"1 天、3 天、7 天——把收藏的地点按区域分组，加上机场与住宿。"},
-  es:{savedCta:"Arma la ruta de hoy con tus {n} lugares guardados",savedCta0:"Arma la ruta de hoy con tus lugares guardados",savedCta1:"Arma la ruta de hoy con el lugar que guardaste",savedCtaSub:"Agrupados por zona y de más cerca a más lejos: los corazones que tocaste, en un solo paseo.",savedNeed2:"Guarda un lugar más y la ruta puede empezar.",areaPlaces:"{n} lugares",areaPlaces1:"1 lugar",areaOpen:"{n} abiertos ahora",areaSolo:"{n} para uno",stOpen:"Abierto ahora",stOpens:"Abre {t}",stClosed:"Cerrado ahora",stUnk:"Mira el horario",tlSave:"Guardar {name}",planFoldT:"Planifica varios días con tus lugares guardados",planFoldS:"1, 3 o 7 días: los lugares guardados por zona, con el aeropuerto y tu cama."}
+  en:{savedCta:"Build today's route from your {n} saved places",savedCta0:"Build today's route from your saved places",savedCta1:"Build today's route from your saved place",savedCtaSub:"Grouped by area, nearest first — the hearts you tapped, in one walk.",savedNeed2:"Save one more place and the route can start.",areaPlaces:"{n} places",areaPlaces1:"1 place",areaOpen:"{n} open now",areaSolo:"{n} solo OK",stOpen:"Open now",stOpens:"Opens {t}",stClosed:"Closed now",stUnk:"Check hours",tlSave:"Save {name}",planFoldT:"Plan several days from your saved places",planFoldS:"otherCity:"Also saved outside Seoul: {list}. This builder walks Seoul only — Jeju is a 1-hour flight from Gimpo or a ferry from Mokpo or Wando (no train runs there); Busan is KTX from Seoul Station, about 2 h 30 – 3 h.",1, 3 or 7 days — the saved places grouped by area, with the airport and your bed."},
+  ja:{savedCta:"保存した{n}か所で今日の動線を作る",savedCta0:"保存した場所で今日の動線を作る",savedCta1:"保存した場所で今日の動線を作る",savedCtaSub:"エリアごとにまとめ、近い順に並べます。ハートを押した場所がそのまま一つの散歩に。",savedNeed2:"あと1か所保存すると動線が作れます。",areaPlaces:"{n}か所",areaPlaces1:"1か所",areaOpen:"今 {n} か所営業中",areaSolo:"お一人様 {n}",stOpen:"営業中",stOpens:"{t} 開店",stClosed:"営業時間外",stUnk:"営業時間を確認",tlSave:"{name} を保存",planFoldT:"保存した場所で数日分の動線を作る",planFoldS:"otherCity:"ソウル以外の保存：{list}。このページが組むのはソウル市内の散歩だけです — 済州へは金浦から飛行機で約1時間、または木浦・莞島からのフェリー（鉄道はありません）。釜山へはソウル駅からKTXで約2時間30分〜3時間。",1日・3日・7日。保存した場所をエリアごとにまとめ、空港と宿も入れます。"},
+  tw:{savedCta:"用收藏的 {n} 個地方排今天的動線",savedCta0:"用收藏的地方排今天的動線",savedCta1:"用收藏的地方排今天的動線",savedCtaSub:"依區域分組、由近到遠，把按過愛心的地點排成一段散步。",savedNeed2:"再收藏 1 個地方就能排動線。",areaPlaces:"{n} 處",areaPlaces1:"1 處",areaOpen:"現在 {n} 處營業中",areaSolo:"一人也可 {n}",stOpen:"營業中",stOpens:"{t} 開門",stClosed:"目前休息",stUnk:"請確認營業時間",tlSave:"收藏 {name}",planFoldT:"用收藏的地方排好幾天的動線",planFoldS:"otherCity:"首爾以外的收藏：{list}。這一頁只排首爾市內的散步 — 濟州是金浦起飛約 1 小時的航班，或從木浦／莞島搭船（沒有鐵路）；釜山是首爾站搭 KTX 約 2 小時 30 分～3 小時。",1 天、3 天、7 天——把收藏的地點依區域分組，加上機場與住宿。"},
+  cn:{savedCta:"用收藏的 {n} 个地方排今天的动线",savedCta0:"用收藏的地方排今天的动线",savedCta1:"用收藏的地方排今天的动线",savedCtaSub:"按区域分组、由近到远，把点过爱心的地方排成一段散步。",savedNeed2:"再收藏 1 个地方就能排动线。",areaPlaces:"{n} 处",areaPlaces1:"1 处",areaOpen:"现在 {n} 处营业中",areaSolo:"一人也能吃 {n}",stOpen:"营业中",stOpens:"{t} 开门",stClosed:"现在休息",stUnk:"请确认营业时间",tlSave:"收藏 {name}",planFoldT:"用收藏的地方排好几天的动线",planFoldS:"otherCity:"首尔以外的收藏：{list}。这一页只排首尔市内的散步 — 济州是金浦起飞约 1 小时的航班，或从木浦／莞岛搭船（没有铁路）；釜山是首尔站坐 KTX 约 2 小时 30 分～3 小时。",1 天、3 天、7 天——把收藏的地点按区域分组，加上机场与住宿。"},
+  es:{savedCta:"Arma la ruta de hoy con tus {n} lugares guardados",savedCta0:"Arma la ruta de hoy con tus lugares guardados",savedCta1:"Arma la ruta de hoy con el lugar que guardaste",savedCtaSub:"Agrupados por zona y de más cerca a más lejos: los corazones que tocaste, en un solo paseo.",savedNeed2:"Guarda un lugar más y la ruta puede empezar.",areaPlaces:"{n} lugares",areaPlaces1:"1 lugar",areaOpen:"{n} abiertos ahora",areaSolo:"{n} para uno",stOpen:"Abierto ahora",stOpens:"Abre {t}",stClosed:"Cerrado ahora",stUnk:"Mira el horario",tlSave:"Guardar {name}",planFoldT:"Planifica varios días con tus lugares guardados",planFoldS:"otherCity:"También guardado fuera de Seúl: {list}. Esta página solo arma paseos dentro de Seúl — a Jeju se va en un vuelo de 1 hora desde Gimpo o en ferri desde Mokpo o Wando (no hay tren); a Busan, en KTX desde la estación de Seúl, unas 2 h 30 – 3 h.",1, 3 o 7 días: los lugares guardados por zona, con el aeropuerto y tu cama."}
 };
 var T = {
 en:{kicker:"Korea Travel Bible · free tool",h1:"Today's Seoul route, in one tap",
@@ -965,6 +970,45 @@ function paintSavedCta(){
   btn.hidden = false;
   if (tEl) tEl.textContent = n === 1 ? t('savedCta1') : fill(t('savedCta'), {n: n});
   if (sEl) sEl.textContent = t('savedCtaSub');
+  paintOtherCity();
+}
+/* 2026-12-15 — hearts from Jeju or Busan are in the count but not in this Seoul
+   builder, so the page says which ones they are and how that city is reached.
+   The data (city + name) comes from the public places file, fetched once and
+   only when a saved place is not on a Seoul area card. */
+var CITY_FETCH = null;
+function paintOtherCity(){
+  var host = $('#otherCity');
+  if (!host) return;
+  var C = window.KTB_ROUTE_CARDS;
+  var all = savedNos();
+  var out = C && C.byNo ? all.filter(function(no){ return !C.byNo[String(no)]; }) : [];
+  if (!out.length) { host.hidden = true; host.textContent = ''; return; }
+  host.hidden = false;
+  host.textContent = fill(t('otherCity'), {list: String(out.length)});
+  if (!CITY_FETCH) {
+    CITY_FETCH = fetch('/hub/data/spots.public.json')
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .catch(function(){ return null; });
+  }
+  CITY_FETCH.then(function(d){
+    if (!d) return;
+    var arr = d.free || d.spots || [];
+    var byNo = {};
+    arr.forEach(function(x){ byNo[x.no] = x; });
+    var g = {}, order = [];
+    out.forEach(function(no){
+      var x = byNo[no];
+      if (!x) return;
+      var city = x.city || '';
+      if (!g[city]) { g[city] = []; order.push(city); }
+      var nm = x[lang] || x.zh || x.en || x.kr || ('#' + no);
+      g[city].push(nm);
+    });
+    if (!order.length) return;
+    var parts = order.map(function(c){ return c + ' \u00b7 ' + g[c].join(', '); });
+    host.textContent = fill(t('otherCity'), {list: parts.join(' / ')});
+  });
 }
 function useSaved(){
   var an = savedAreas();
