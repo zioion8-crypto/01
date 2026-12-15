@@ -119,7 +119,7 @@
      button, the contextual affiliate card and the same-neighbourhood feed.
      Kept beside L so the stage-1 labels stay as they were. */
   var L2 = {
-    en: { open: '● Open now', opens: 'Opens {t}', closed: 'Closed now', unk: 'Hours not confirmed',
+    en: { open: '● Open now', opens: 'Opens {t}', closed: 'Closed now', notice: 'Closed · operator notice', unk: 'Hours not confirmed',
           closes: 'closes {t}', checkedBy: 'Checked {d}{src}', srcLbl: ' · operator page',
           affK: 'Affiliate',
           resv: 'Reservation', resvAsk: 'Ask at the door — no booking line published',
@@ -133,7 +133,7 @@
           feedT: 'Same neighbourhood, also checked', feedAll: '{n} more in this area →',
           photoNote: 'Illustrative image · not a photo of this shop',
           hoursLbl: 'Hours', closedLbl: 'Closed', subLbl: 'Subway', brkLbl: 'Break & last order' },
-    ja: { open: '● 営業中', opens: '{t} 開店', closed: '営業時間外', unk: '営業時間は未確認',
+    ja: { open: '● 営業中', opens: '{t} 開店', closed: '営業時間外', notice: '休み・告知', unk: '営業時間は未確認',
           closes: '{t} 閉店', checkedBy: '{d} 確認{src}', srcLbl: ' · 掲載元',
           affK: '提携',
           resv: '予約', resvAsk: '予約は店頭で — 予約窓口の記載なし',
@@ -147,7 +147,7 @@
           feedT: '同じエリアの確認済み', feedAll: 'このエリアの残り {n} か所 →',
           photoNote: 'イメージ画像 · この店の写真ではありません',
           hoursLbl: '営業時間', closedLbl: '休み', subLbl: '地下鉄', brkLbl: '休憩・ラストオーダー' },
-    zh: { open: '● 營業中', opens: '{t} 開門', closed: '目前休息', unk: '營業時間未確認',
+    zh: { open: '● 營業中', opens: '{t} 開門', closed: '目前休息', notice: '休息・公告', unk: '營業時間未確認',
           closes: '{t} 打烊', checkedBy: '{d} 查核{src}', srcLbl: ' · 店家頁面',
           affK: '合作',
           resv: '訂位', resvAsk: '現場候位 — 未公布訂位方式',
@@ -161,7 +161,7 @@
           feedT: '同一區的查核地點', feedAll: '這一區還有 {n} 處 →',
           photoNote: '示意圖 · 不是這家店的照片',
           hoursLbl: '營業時間', closedLbl: '公休', subLbl: '地鐵', brkLbl: '休息・最後點餐' },
-    cn: { open: '● 营业中', opens: '{t} 开门', closed: '现在休息', unk: '营业时间未确认',
+    cn: { open: '● 营业中', opens: '{t} 开门', closed: '现在休息', notice: '休息・公告', unk: '营业时间未确认',
           closes: '{t} 打烊', checkedBy: '{d} 核实{src}', srcLbl: ' · 商家页面',
           affK: '合作',
           resv: '预订', resvAsk: '到店候位 — 未公布预订方式',
@@ -175,7 +175,7 @@
           feedT: '同一区域的核实地点', feedAll: '这一区还有 {n} 处 →',
           photoNote: '示意图 · 不是这家店的照片',
           hoursLbl: '营业时间', closedLbl: '休息日', subLbl: '地铁', brkLbl: '休息・最后点餐' },
-    es: { open: '● Abierto ahora', opens: 'Abre {t}', closed: 'Cerrado ahora', unk: 'Horario sin confirmar',
+    es: { open: '● Abierto ahora', opens: 'Abre {t}', closed: 'Cerrado ahora', notice: 'Cerrado · aviso', unk: 'Horario sin confirmar',
           closes: 'cierra {t}', checkedBy: 'Verificado {d}{src}', srcLbl: ' · página del operador',
           affK: 'Afiliado',
           resv: 'Reserva', resvAsk: 'Se pregunta en la puerta — no publican reservas',
@@ -364,7 +364,7 @@
     if (!st || !st.st || st.st === 'unk') { cls += ' is-unk'; txt = T2('unk'); }
     else if (st.st === 'open') { cls += ' is-open'; txt = T2('open'); }
     else if (st.st === 'opens') { cls += ' is-opens'; txt = T2('opens', { t: hhmm(st.at) }); }
-    else { cls += ' is-closed'; txt = T2('closed'); }
+    else { cls += ' is-closed'; txt = (st.notice && T2('notice')) || T2('closed'); }
     return '<p class="' + cls + '"><span class="ds-sd-dot" aria-hidden="true"></span>' + esc(txt) + '</p>';
   }
 
