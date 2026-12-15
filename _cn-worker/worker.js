@@ -115,7 +115,7 @@ Sitemap: ${SITE}/sitemap-pseo.xml
  * than the duplicate it replaced.
  */
 const NON_CN_PREFIXES = [
-  '/ja/', '/tw/', '/es/', '/en/',
+  '/ja/', '/tw/', '/es/', '/en/', '/korea-japan/',
   '/hub/nearby/ja/', '/hub/nearby/tw/', '/hub/nearby/es/',
   '/hub/booking/ja/', '/hub/booking/tw/', '/hub/booking/es/',
 ];
