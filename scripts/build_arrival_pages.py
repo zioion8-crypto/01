@@ -26,6 +26,9 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+import strip_lang_links  # one definition of how a ?lang= link is rewritten
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 BASE = 'https://koreatravelbible.com'
 CN_HOST = 'https://cn.koreatravelbible.com'
@@ -48,10 +51,9 @@ PAGES = [
         'lang_attr': 'en',
         'canon': BASE + '/en/arrival/',
         'locale': 'en_US',
-        'title': 'Korea e-Arrival Card 2026: file it 3 days before you land (free)',
+        'title': 'Korea e-Arrival Card 2026: file it 3 days before you land',
         'desc': 'The free e-Arrival Card opens 3 days before arrival and is valid 72 hours. '
-                'K-ETA, eSIM, AREX and the map that works in Korea — plus one button that puts '
-                'this page on your home screen.',
+                'K-ETA, eSIM, AREX and the map that works in Korea, plus a home-screen button.',
         'kicker': 'Korea Travel Bible · 72 hours before landing',
         'h1': 'Landing in Korea in 3 days? Do these five things.',
         'sub': 'Every figure below was read off the official page and dated {stamp}. Free, no account.',
@@ -217,7 +219,7 @@ PAGES = [
                     '72時間前までに申請してください。中国本土・インド・フィリピンはビザが必要で、'
                     'K-ETA は使えません。',
                 ],
-                'link': ('/tools/arrival-checklist/?lang=en', '自分のパスポートで確認する（無料・2分）↗'),
+                'link': ('/tools/arrival-checklist/?lang=ja', '自分のパスポートで確認する（無料・2分）↗'),
             },
             {
                 'n': '3', 'h': 'データは出発前に',
@@ -237,7 +239,7 @@ PAGES = [
                     ('終電', '直通 22:48、各駅停車 23:38。それ以降は深夜バスかタクシー'),
                     ('カードの注意', '気候同行カードでは仁川 T1・T2 から乗れません'),
                 ],
-                'link': ('/tools/subway-cost-calc/?lang=en', '空港からホテルまでの時間と運賃 ↗'),
+                'link': ('/tools/subway-cost-calc/?lang=ja', '空港からホテルまでの時間と運賃 ↗'),
             },
             {
                 'n': '5', 'h': 'Google マップは韓国で道順を出しません',
@@ -286,7 +288,7 @@ PAGES = [
                 'Google Analytics 4 が匿名で数え、カレンダー欄に入力した日付は端末の外に出ません。',
         'nav': [('/ja/', '韓国旅行ガイド'), ('/tools/', '無料ツール一覧'),
                 ('/free/', '無料7か所の地図'), ('/hub/nearby/?lang=ja', '近くの109か所')],
-        'tools_link': ('/tools/arrival-checklist/?lang=en', '操作できる入国チェックリスト ↗'),
+        'tools_link': ('/tools/arrival-checklist/?lang=ja', '操作できる入国チェックリスト ↗'),
     },
     # ------------------------------------------------------------------ 繁體中文
     {
@@ -335,7 +337,7 @@ PAGES = [
                     '護照不在名單上的話，在 <b>k-eta.go.kr</b> 申請要 ₩10,300、效期三年，'
                     '最晚登機前 72 小時送出。中國大陸、印度、菲律賓要辦簽證，不能用 K-ETA。',
                 ],
-                'link': ('/tools/arrival-checklist/?lang=en', '用你的護照查一次（免費・2 分鐘）↗'),
+                'link': ('/tools/arrival-checklist/?lang=tw', '用你的護照查一次（免費・2 分鐘）↗'),
             },
             {
                 'n': '3', 'h': '網路先買好',
@@ -354,7 +356,7 @@ PAGES = [
                     ('末班車', '直達 22:48、普通車 23:38；之後只剩深夜巴士或計程車'),
                     ('卡片提醒', '氣候同行卡不能在仁川 T1・T2 上車'),
                 ],
-                'link': ('/tools/subway-cost-calc/?lang=en', '機場到飯店的時間與票價 ↗'),
+                'link': ('/tools/subway-cost-calc/?lang=tw', '機場到飯店的時間與票價 ↗'),
             },
             {
                 'n': '5', 'h': 'Google 地圖在韓國不給路線',
@@ -402,7 +404,7 @@ PAGES = [
                 '日曆欄輸入的日期不會離開你的手機。',
         'nav': [('/tw/', '韓國自由行指南'), ('/tools/', '免費工具一覽'),
                 ('/free/', '免費 18 處地圖'), ('/hub/nearby/?lang=tw', '附近的 109 處')],
-        'tools_link': ('/tools/arrival-checklist/?lang=en', '可以操作的入境檢查清單 ↗'),
+        'tools_link': ('/tools/arrival-checklist/?lang=tw', '可以操作的入境檢查清單 ↗'),
     },
     # ------------------------------------------------------------------ 简体中文
     {
@@ -451,7 +453,7 @@ PAGES = [
                     '<b>中国大陆护照不在名单里</b>，需要办韩国签证，不能用 K-ETA。其他名单外的护照在 '
                     '<b>k-eta.go.kr</b> 申请要 ₩10,300、有效期三年，最晚登机前 72 小时提交。',
                 ],
-                'link': ('/tools/arrival-checklist/?lang=en', '用你的护照查一次（免费・2 分钟）↗'),
+                'link': ('/tools/arrival-checklist/?lang=cn', '用你的护照查一次（免费・2 分钟）↗'),
             },
             {
                 'n': '3', 'h': '网络先买好',
@@ -470,7 +472,7 @@ PAGES = [
                     ('末班车', '直达 22:48、普通车 23:38；之后只剩深夜巴士或出租车'),
                     ('卡片提醒', '气候同行卡不能在仁川 T1・T2 上车'),
                 ],
-                'link': ('/tools/subway-cost-calc/?lang=en', '机场到酒店的时间和票价 ↗'),
+                'link': ('/tools/subway-cost-calc/?lang=cn', '机场到酒店的时间和票价 ↗'),
             },
             {
                 'n': '5', 'h': 'Google 地图在韩国不给路线',
@@ -518,7 +520,7 @@ PAGES = [
                 '日历栏输入的日期不会离开你的手机。',
         'nav': [('/cn/', '韩国自由行攻略'), ('/tools/', '免费工具一览'),
                 ('/free/', '免费 7 处地图'), ('/hub/nearby/cn/', '附近的 109 处')],
-        'tools_link': ('/tools/arrival-checklist/?lang=en', '可以操作的入境检查清单 ↗'),
+        'tools_link': ('/tools/arrival-checklist/?lang=cn', '可以操作的入境检查清单 ↗'),
     },
     # ------------------------------------------------------------------ Español
     {
@@ -527,10 +529,9 @@ PAGES = [
         'lang_attr': 'es',
         'canon': BASE + '/es/arrival/',
         'locale': 'es_ES',
-        'title': 'Tarjeta de llegada electrónica de Corea (e-Arrival Card) 2026: gratis, 3 días antes',
+        'title': 'Tarjeta de llegada a Corea 2026: gratis, 3 días antes',
         'desc': 'La tarjeta de llegada electrónica se abre 3 días antes de aterrizar, es gratis y vale '
-                '72 horas. K-ETA, eSIM, AREX y el mapa que sí funciona en Corea — con un botón para '
-                'dejar esta página en tu pantalla de inicio.',
+                '72 horas. K-ETA, eSIM, AREX y el mapa que sí funciona en Corea.',
         'kicker': 'Korea Travel Bible · 72 horas antes de aterrizar',
         'h1': '¿Aterrizas en Corea en 3 días? Haz estas cinco cosas.',
         'sub': 'Cada dato está leído en la página oficial y fechado el {stamp}. Gratis, sin cuenta.',
@@ -702,6 +703,9 @@ header{{background:linear-gradient(168deg,#fdf9f3 0%,#faf1e5 58%,#f6e9d8 100%);b
 h1{{font-size:23px;line-height:1.3;margin:6px 0 7px;letter-spacing:-.01em}}
 header p{{margin:0;font-size:13.5px;color:var(--ink2)}}
 main{{padding:14px 0 30px}}
+.eacbox{{background:#fdf3e8;border:1.5px solid #f0c9a8;border-radius:16px;padding:12px 13px;margin:0 0 14px}}
+.eacbox h2{{display:block;font-size:15px;line-height:1.4;margin:0 0 5px;color:#7a3410}}
+.eacbox p{{margin:0;font-size:12.9px;line-height:1.55;color:#6b3c22}}
 .installbox{{background:#fff;border:1.5px solid #cfe3d6;border-radius:16px;padding:13px 13px 12px;margin:0 0 16px;
 box-shadow:0 1px 2px rgba(43,38,32,.05)}}
 .installbox h2{{font-size:16.5px;line-height:1.35;margin:0 0 5px}}
@@ -770,6 +774,59 @@ font-size:11px;font-weight:800}}
 '''
 
 
+# ---------------------------------------------------------------- 2026-12-16
+# The e-Arrival Card portal went down for maintenance on 14 December (22:30) and
+# reopens on 6 January 2027. These pages exist for the three days before landing,
+# so the one screen a reader opens then must say the online form is closed — the
+# CTA on the page points at e-arrivalcard.go.kr and will not open until then.
+# The banner is written per page language, sits above the install box, and the
+# .ics D-3 reminder carries the same clause. No causal link to the K-ETA portal
+# breach of 14 December is drawn. Delete EAC_BANNER and the render block when the
+# portal is back.
+EAC_BANNER = {
+    'en': ('The e-Arrival Card is offline to 6 January 2027',
+           'The official portal (e-arrivalcard.go.kr) closed for maintenance at 22:30 on 14 '
+           'December 2026 and reopens on 6 January 2027, so the button below that opens the '
+           'official form will not work until then. If you land before 6 January, fill in the '
+           'paper arrival card on the plane or at the airport: bring a pen, your address in '
+           'Korean or English, and a phone number. A valid K-ETA or a Korean residence card '
+           'needs neither form. The K-ETA itself and the exemption to 31 December 2027 are '
+           'unchanged.'),
+    'ja': ('電子入国申告は2027年1月6日まで停止中',
+           '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日22:30からメンテナンスで閉じ、2027年1月6日に再開します。'
+           'そのため下の「公式フォームを開く」はそれまで開きません。1月6日より前に到着する人は、機内か空港で紙の'
+           '入国申告書を記入します。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号。有効な K-ETA か'
+           '韓国の居留カードがあればどちらの書式も不要です。K-ETA 制度と2027年12月31日までの一時免除は変わっていません。'),
+    'zh-Hant': ('電子入境卡暫停至 2027 年 1 月 6 日',
+                '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系統維護，2027 年 1 月 6 日重新開放，'
+                '所以下方「開啟官方表格」的按鈕在那之前不會打開。1 月 6 日前落地的人，請在飛機上或機場填寫紙本入境申報表：'
+                '帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或韓國居留卡的人兩種表格都不需要。'
+                'K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免沒有變化。'),
+    'zh-Hans': ('电子入境卡暂停至 2027 年 1 月 6 日',
+                '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系统维护，2027 年 1 月 6 日重新开放，'
+                '所以下方“打开官方表格”的按钮在那之前不会打开。1 月 6 日前落地的人，请在飞机上或机场填写纸本入境申报表：'
+                '带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或韩国居留卡的人两种表格都不需要。'
+                'K-ETA 制度与到 2027 年 12 月 31 日的临时豁免没有变化。'),
+    'es': ('La tarjeta de llegada está fuera de servicio hasta el 6 de enero de 2027',
+           'El portal oficial (e-arrivalcard.go.kr) cerró por mantenimiento a las 22:30 del 14 de diciembre de 2026 y '
+           'reabre el 6 de enero de 2027, así que el botón de abajo que abre el formulario oficial no funcionará hasta '
+           'entonces. Si aterrizas antes del 6 de enero, rellena la tarjeta en papel en el avión o en el aeropuerto: '
+           'bolígrafo, dirección en coreano o inglés y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen '
+           'de ambos formularios. La K-ETA y la exención hasta el 31 de diciembre de 2027 no cambian.'),
+}
+
+EAC_ICS = {
+    'en': ' While the portal is under maintenance (14 December 2026 – 6 January 2027) the paper card is used instead.',
+    'ja': ' ポータルのメンテナンス期間（2026年12月14日〜2027年1月6日）は紙のカードになります。',
+    'zh-Hant': ' 入口網站維護期間（2026 年 12 月 14 日至 2027 年 1 月 6 日）改填紙本。',
+    'zh-Hans': ' 网站维护期间（2026 年 12 月 14 日至 2027 年 1 月 6 日）改填纸本。',
+    'es': ' Mientras el portal esté en mantenimiento (14 de diciembre de 2026 – 6 de enero de 2027) se usa la tarjeta en papel.',
+}
+
+for _p in PAGES:
+    _p['eac'] = EAC_BANNER[_p['lang']]
+    _p['cal']['d3desc'] = _p['cal']['d3desc'] + EAC_ICS[_p['lang']]
+
 def hreflang_block():
     out = []
     for code, url in HREFLANG:
@@ -809,6 +866,12 @@ def render(p):
     depth = p['path'].count('/')
     root = '../' * depth
     body = []
+
+    if p.get('eac'):
+        # 2026-12-16: the arrival-card portal is shut, and this page's own CTA
+        # points at it. The note comes before anything else on the page.
+        body.append('<section class="eacbox">\n  <h2>\u26a0\ufe0f %s</h2>\n  <p>%s</p>\n</section>'
+                    % (p['eac'][0], p['eac'][1]))
 
     ins = p['install']
     steps = ''.join(
@@ -896,7 +959,40 @@ def render(p):
              '<script src="%sassets/ktb-ics.js?v=20261206e" defer></script>\n'
              '<script src="%sassets/ktb-track.js?v=20261206e" defer></script>\n'
              '</body>\n</html>\n') % (root, root, root)
-    return html
+    return clean_lang_links(html, p['lang'])
+
+
+def clean_lang_links(html, lang):
+    """Write the links the way the live site wants them (2026-12-15 P0-1, 2026-12-16).
+
+    A ?lang= address is disallowed by robots.txt. A page with one address per
+    language gets that address; a single-address tool is linked clean and the
+    language rides on data-lang, which /assets/ktb-lang-link.js remembers on the
+    tap. The Chinese edition stays script-free, so there the link is just clean.
+    scripts/strip_lang_links.py owns this rule; the build imports it so the two
+    stop overwriting each other on the next run.
+    """
+    script_free = (lang == 'zh-Hans')
+    gained = [0]
+
+    def fix(match):
+        tag = match.group(0)
+        hm = strip_lang_links.HREF.search(tag)
+        if not hm or 'lang=' not in hm.group(2):
+            return tag
+        new, label = strip_lang_links.rewrite(hm.group(2))
+        if new is None:
+            return tag
+        tag = tag[:hm.start(2)] + new + tag[hm.end(2):]
+        if label and not script_free and 'data-lang=' not in tag:
+            tag = tag.replace('href="', 'data-lang="%s" href="' % label, 1)
+            gained[0] += 1
+        return tag
+
+    out = strip_lang_links.A_TAG.sub(fix, html)
+    if gained[0] and 'ktb-lang-link.js' not in out:
+        out = out.replace('</body>', strip_lang_links.SCRIPT_TAG + '\n</body>', 1)
+    return out
 
 
 def attr(s):
