@@ -287,7 +287,7 @@ li{margin:4px 0}
     <div id="out"></div>
   </section>
 
-  <p class="ktb-3day"><a href="/en/arrival/"><b>Landing in three days?</b> The 3-day page: e-Arrival Card, K-ETA, eSIM, the train in — and two calendar reminders <span aria-hidden="true">↗</span></a><span class="es-only" lang="es"> · <a href="/es/arrival/"><b>¿Aterrizas en tres días?</b> La página de las 72 horas, en español ↗</a></span></p>
+  <p class="ktb-3day"><a class="en3" href="/en/arrival/"><b>Landing in three days?</b> The 3-day page: e-Arrival Card, K-ETA, eSIM, the train in — and two calendar reminders <span aria-hidden="true">↗</span></a><span class="es-only" lang="es"> · <a href="/es/arrival/"><b>¿Aterrizas en tres días?</b> La página de las 72 horas, en español ↗</a></span><a class="cn3" lang="zh-Hans" href="https://cn.koreatravelbible.com/arrival/" hidden><b>落地前 3 天？</b>72 小时那一页：电子入境卡、K-ETA、eSIM、进城列车，还有两个日历提醒 ↗</a></p>
 
   <section class="bridge" aria-label="Free and paid downloads">
     <a class="free" href="/hub/nearby/?utm_source=ktb_tools&amp;utm_medium=bridge&amp;utm_campaign=arrival_checklist">
@@ -827,6 +827,13 @@ function paintI18n(){
   }
   var langs=document.getElementById("langs").children;
   for(var j=0;j<langs.length;j++)langs[j].setAttribute("aria-pressed",langs[j].getAttribute("data-l")===lang?"true":"false");
+  /* 2026-12-15 — the "landing in three days" promo line pointed at the English
+     arrival page for every reader (the Spanish link sat there as well). A Chinese
+     reader gets the Chinese page instead of an English sentence. */
+  var d3e=document.querySelector(".ktb-3day a.en3"),d3s=document.querySelector(".ktb-3day .es-only"),d3c=document.querySelector(".ktb-3day a.cn3");
+  if(d3e)d3e.hidden=(lang==="cn");
+  if(d3s)d3s.hidden=(lang==="cn");
+  if(d3c)d3c.hidden=(lang!=="cn");
   /* P2-7 (2026-12-15): every link out of this page to another tool or to the map
      keeps the language the reader is in; the tools read ?lang= and the language
      map has one address per language. English stays the bare address. */
