@@ -868,6 +868,8 @@ function fmtDate(iso){
   var me=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
   var ee=["January","February","March","April","May","June","July","August","September","October","November","December"];
   if(m<1||m>12)return iso;
+  /* 2026-12-15 — the Chinese card said "10 January 2027" inside a Chinese verdict. */
+  if(lang==="cn")return y+"年"+m+"月"+d+"日";
   return lang==="es"?d+" de "+me[m-1]+" de "+y:(d+" "+ee[m-1]+" "+y);
 }
 
