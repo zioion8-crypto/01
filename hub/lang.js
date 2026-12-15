@@ -293,7 +293,7 @@ window.KTB_I18N = {
 
     'title.home': 'Korea Travel Bible Hub｜109か所すべて無料・運賃・韓国語フレーズ',
     'title.nearby': '近くを探す｜109か所すべて無料（ソウル・釜山・済州）',
-    'title.around': '移動する｜AREX運賃・深夜バスはパック',
+    'title.around': '移動する｜AREX運賃・空港バス・深夜バス（すべて無料）',
     'title.speak': '見せる韓国語：39フレーズすべて無料',
 
     'home.kicker': 'Korea Travel Bible',
@@ -538,7 +538,7 @@ window.KTB_I18N = {
 
     'title.home': 'Korea Travel Bible Hub｜109 處全部免費・票價・韓語會話',
     'title.nearby': '找附近：109 處查核地點，全部免費（首爾・釜山・濟州）',
-    'title.around': '怎麼去｜AREX 票價・深夜巴士在付費組合',
+    'title.around': '怎麼去｜AREX 票價・機場巴士・深夜巴士（全部免費）',
     'title.speak': '給店員看的韓語：39 句全部免費',
 
     'home.kicker': 'Korea Travel Bible',
@@ -783,7 +783,7 @@ window.KTB_I18N = {
 
     'title.home': '首尔攻略｜109 处全部免费・票价・韩语会话',
     'title.nearby': '找附近：109 处核验地点，全部免费（首尔・釜山・济州）',
-    'title.around': '怎么去｜AREX 票价・深夜巴士在付费组合',
+    'title.around': '怎么去｜AREX 票价・机场巴士・深夜巴士（全部免费）',
     'title.speak': '给店员看的韩语：39 句全部免费',
 
     'home.kicker': '首尔攻略 · Korea Travel Bible',
