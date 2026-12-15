@@ -62,6 +62,26 @@ Korea Forest Service's 2026 notice (2026-418) and Visit Jeju. The two dated rows
 that live in hub/data/today-alerts.json follow the page in the same pass, so the
 home line and the page it links to say the same two things.
 
+On 16 December the same seam opened the other way. The 04:10 pass rebuilt all five
+pages and the feed with a fresh 04:19 stamp, but hub/data/today-alerts.json still
+said 2026-12-15 and still carried the two rows that had expired at midnight — so
+the page told readers that Jagalchi market was shut (it had reopened at 05:00 that
+morning) and that Darangswi Oreum opened "tomorrow" (it opened that morning), and
+left out the one place that was shut: #101 Jamae Guksu, the Jeju noodle house on
+its regular Wednesday. Nothing noticed, because the stamp comes from the clock and
+the words come from this file. The row is not a hand edit to skip, it is the day's
+fact: #22 and #108 came out, #101 went in with its Wednesday closure and its 17
+December reopening, #51 Seoul Brewery's 17 December private-rental closure joined
+them, Asiana's deadline moved into today (16 December, 18:00), and the Christmas
+list of 18 Seoul places stays. Seoul's weather turned wet: rain 6 °C / 4 °C, 99%.
+
+What changed in this build because of it: `alerts_data_guard()` at the top of
+main(). The data file's own `meta.updated` is the record of the day a person
+reconciled the issue, so the build now refuses (exit 1) to stamp a page for a day
+the data has not been reconciled for, or to ship while a row's window has already
+closed, or while an alert is missing one of its five languages. A clock alone can
+move the date on a page; it must not be able to move it past the facts.
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
     python3 scripts/build_alerts_pages.py --check-fresh  # exit 3 if the page is not stamped today
@@ -72,6 +92,7 @@ description over 160 characters, Hangul on a page whose <html lang> is not
 Korean, and on the Chinese page any <script> at all or any external font/CDN.
 """
 import argparse
+import json
 import os
 import re
 import sys
@@ -221,79 +242,79 @@ PAGES = {}
 
 PAGES['en'] = {
     'path': 'en/alerts/index.html', 'lang_attr': 'en', 'locale': 'en_US',
-    'title': 'Jagalchi market shut today; Darangswi Oreum reopens tomorrow',
+    'title': 'Jeju noodle house shut today; Seoul brewery shut 17 Dec',
     'desc': (
-    "Busan's Jagalchi market is shut today (15 Dec) and reopens 16 Dec at 05:00; "
-    "Jeju's Darangswi Oreum opens tomorrow. Seoul: 8 °C, drizzle, rain Wednesday."
+    "Jeju's Jamae Guksu is closed today and back at 09:00 tomorrow; Seoul Brewery "
+    "Seongsu shuts on 17 Dec. Seoul: rain, 6/4 °C. Asiana mileage desk closes 18:00."
     ),
     'kicker': 'Korea Travel Bible · travel alerts',
     'h1': (
-    'Seoul, {en_day}: the Busan fish market is shut, and the Jeju oreum opens '
+    'Seoul, {en_day}: a Jeju noodle house is shut today, and a Seoul brewery shuts '
     'tomorrow'
     ),
     'sub': (
-    'Checked {en_long}, {time} KST. Two dated things decide a trip today. In Busan '
-    'the Jagalchi fish market — the 1F seafood hall and the 2F sashimi centre — is '
-    'closed for its regular day off, which falls on the 1st, 3rd and 5th Tuesday of '
-    'the month, and reopens at 05:00 on Wednesday 16 December; the next closure is '
-    '29 December, and the shops in the streets around the building keep their own '
-    'hours. On Jeju, today is the last day of the autumn forest-fire watch: '
-    'Darangswi Oreum has been closed to walkers since 1 November and opens again '
-    'tomorrow, 16 December — confirm on Visit Jeju or with the Jeju tourist line '
-    '(064-740-6000) before the drive out east. Seoul is grey and mild: 8 °C by '
-    'afternoon, 3 °C at dawn, 5–6 °C through the evening, drizzle at times, and the '
-    'first real rain comes on Wednesday (89%) and Thursday (91%). Sunset is 17:14, '
-    'so the Gwanghwamun lights come on against a dark sky as usual.'
+    'Checked {en_long}, {time} KST. One place in the checked 109 is closed today — '
+    'Jamae Guksu, the pork-noodle shop on Hanggollam-gil in Jeju City, which rests '
+    'every Wednesday and reopens at 09:00 on Thursday 17 December (09:00–18:00, '
+    'break 14:30–16:10, last order 17:50; next closure 23 December). The heads-up '
+    'for tomorrow is in Seoul: Seoul Brewery\'s Seongsu taproom closes all floors on '
+    'Thursday 17 December for a private rental and comes back on the 18th, and on '
+    'the same day Asiana becomes Korean Air — which means tonight is the deadline '
+    'side of that change: family mileage pooling and missing-mileage claims close at '
+    '18:00 today and Star Alliance membership ends at 23:59. Seoul has a wet day: '
+    'rain from morning to night, 6 °C at its warmest and 4 °C at dawn, 5 °C after '
+    'dark, a 99% chance, and Thursday is wetter in the morning and dry by night. '
+    'Sunset is 17:15, so the Gwanghwamun lights still come on against a dark sky.'
     ),
-    'badge': 'TODAY — JAGALCHI SHUT · OREUM OPENS 16 DEC',
+    'badge': 'TODAY — JEJU NOODLES SHUT · BREWERY SHUT 17 DEC',
     'calm': True,
     'status_b': (
-    'Two places are closed today, and both are open again tomorrow: Jagalchi market '
-    'in Busan is shut for its regular day off and reopens at 05:00 on 16 December, '
-    'and Darangswi Oreum on Jeju is on the last day of the autumn fire-watch '
-    'restriction and opens on the 16th too. Everything the winter plan carries is on '
-    'schedule — the Gwanghwamun lights and market every night to 10 January, the '
-    'Seoul Plaza rink from 18 December, the late buses to 01:00 from 17 December. '
-    'The line 1 accident at Banghak on 14 December is over: trains have run normally '
-    'since 21:11 that night.'
+    'One place is closed today and one tomorrow, and both are back within a day: '
+    'Jamae Guksu in Jeju City is shut for its regular Wednesday and opens at 09:00 '
+    'on the 17th, and Seoul Brewery\'s Seongsu taproom shuts all day on Thursday 17 '
+    'December for a private rental. Everything the winter plan carries runs as '
+    'scheduled — the Gwanghwamun lights and market every night to 10 January, the '
+    'Seoul Plaza ice rink from Friday 18 December, the late buses and the temporary '
+    'taxi stands from the 17th. The line 1 accident of 14 December is two days over; '
+    'trains have run normally since.'
     ),
     'status_rows': [
         (
-            'Jagalchi, today',
+            'Jamae Guksu, today',
             (
-            'Shut all day — the 1F seafood hall and the 2F sashimi centre close on '
-            'the 1st, 3rd and 5th Tuesday; back at 05:00 on 16 Dec, next closure 29 '
-            'Dec'
+            'Shut all day. The noodle shop in Jeju City closes every Wednesday; back '
+            'at 09:00 on 17 Dec (last order 17:50), next closure 23 Dec'
             )
         ),
         (
-            'Darangswi Oreum',
+            'Seoul Brewery, 17 Dec',
             (
-            'Shut to walkers today, the last day of the autumn fire-watch period (1 '
-            'Nov – 15 Dec); open again from 16 Dec'
+            'Closed all floors on Thursday 17 December for a private rental. No '
+            'regular closing day — 12:00–24:00 otherwise, and open tonight to '
+            'midnight'
             )
         ),
         (
             'Seoul today',
             (
-            'Cloudy, 8 °C at its warmest and 3 °C at dawn, 5–6 °C in the evening, '
-            'drizzle at times (35%); real rain on Wednesday (89%)'
+            'Rain from morning to night, 6 °C at its warmest and 4 °C at dawn, 5 °C '
+            'after dark, 99% — an umbrella day; it clears overnight on Thursday'
             )
         ),
         (
-            'Line 1',
+            '16 Dec Asiana',
             (
-            'Back to normal since 21:11 on 14 Dec — the seven stations between '
-            'Changdong and Uijeongbu all call again'
+            'Tonight is the deadline: family mileage pooling and missing-mileage '
+            'claims close 18:00, Star Alliance ends 23:59. Award tickets, upgrades, '
+            'Cash & Miles and e-coupons freeze 17 Dec 00:00 → 18 Dec 14:00 (38 '
+            'hours).'
             )
         ),
         (
-            '17 Dec Asiana',
+            '25 Dec Christmas',
             (
-            'In two days OZ flight numbers become KE. Family mileage pooling and '
-            'missing-mileage claims close 16 Dec 18:00, Star Alliance ends 23:59, '
-            'and award tickets, upgrades, Cash & Miles and Asiana e-coupons freeze '
-            '17 Dec 00:00 → 18 Dec 14:00 (38 hours).'
+            '18 Seoul places publish 25 December as an open day, and nothing in the '
+            'checked 109 lists it as a closing day'
             )
         ),
         (
@@ -351,78 +372,71 @@ PAGES['en'] = {
     ],
     'go_h': 'The two places today, and the days around them',
     'go_lead': (
-    'Neither is in Seoul, and both are open again tomorrow. Everything else on the '
-    'winter calendar runs as planned.'
+    'One is in Jeju City and one in Seongsu, and neither closure lasts more than a '
+    'day. Everything else on the winter calendar runs as planned.'
     ),
     'go': [
         (
-            'Jagalchi, Busan',
+            'Jamae Guksu, Jeju City',
             (
-            "The market building's 1F seafood hall and 2F sashimi centre close on "
-            'the 1st, 3rd and 5th Tuesday of every month, and 15 December is the '
-            'third. You can still eat: the streets around the building and the '
-            'outdoor stalls keep their own hours, and most restaurants outside the '
-            'market open. The market itself is back at 05:00 on the 16th, and the '
-            'next closure is 29 December. Nampo station (line 1), exit 10, is about '
-            '7 minutes on foot.'
+            'The pork-noodle shop on Hanggollam-gil closes every Wednesday, and 16 '
+            'December is a Wednesday. It reopens at 09:00 on the 17th and runs '
+            '09:00–18:00 with a break from 14:30 to 16:10 and the last order at '
+            '17:50; the next closure is 23 December. It is the only one of the 109 '
+            'checked places shut today, so everything else on your Jeju list is '
+            'open as usual — and the queue here is shortest in the first hour.'
             )
         ),
         (
-            'Darangswi Oreum, Jeju',
+            'Seoul Brewery, Seongsu',
             (
-            'The crater above Sehwa-ri has been closed to walkers through the autumn '
-            'fire-watch period (1 November – 15 December), which ends today. From 16 '
-            'December the trail is open again — 40 minutes round the rim, with '
-            'Hallasan and the east-coast oreums in view. Go early: the car park at '
-            'the foot is small and weekends fill it by 09:00. Bus 711 reaches '
-            'Sehwa-ri, then 20 minutes on foot.'
+            'The taproom on Yeonmujang-gil shuts all floors on Thursday 17 December '
+            'for a private full-building rental, the day after the Burberry Festive '
+            'takeover ends. There is no regular closing day: it closes only for the '
+            'private rentals on 1–3 and 17 December, and on every other day it runs '
+            '12:00–24:00. Tonight it is open to midnight; go before the 17th or from '
+            'the 18th.'
             )
         ),
         (
             'If you are in Seoul today',
             (
-            'The square is unaffected: lights 18:00–23:00, market 17:30–22:00, the '
-            'City Hall observatory open to 21:00 on a Tuesday. The drizzle is light '
-            '— an umbrella for the afternoon, a warm layer for 5–6 °C after dark.'
+            'It rains: 99%, 6 °C, 5 °C after dark. The square still works — lights '
+            '18:00–23:00, market 17:30–22:00 — but the dry options are better today: '
+            'the palace halls, the National Museum (open to 21:00 on Wednesdays), '
+            'MMCA Seoul (to 21:00, free after 18:00) and the City Hall observatory. '
+            'Sunset 17:15.'
             )
         ),
         (
-            'Tomorrow, 16 December',
+            'Tomorrow, 17 December',
             (
-            'Both places are open again, but Wednesday is the wet day (rain, 89%): a '
-            'palace hall, a market, the observatory or a museum reads better than an '
-            'oreum or a rooftop.'
+            'Rain turns to drizzle (6 °C / 2 °C) and clears at night. The brewery is '
+            'shut, Asiana becomes Korean Air with flight numbers moving from OZ to '
+            'KE, and the late-night plan starts: the last bus to 01:00 on 87 routes '
+            'and temporary taxi stands 23:30–01:00 at four stations.'
             )
         ),
         (
-            'From 17 December',
+            'From 18 December',
             (
-            "The city's late-night plan starts — last bus 01:00 on 87 routes, 168 "
-            'owl buses, temporary taxi stands on 17, 18 and 24 December — and Asiana '
-            'becomes Korean Air the same day, so award tickets and upgrades freeze '
-            'from 00:00 on the 17th to 14:00 on the 18th.'
-            )
-        ),
-        (
-            'The 14 December line 1 accident',
-            (
-            'Finished. The overhead line between Banghak and Changdong was repaired '
-            'and trains ran again from 21:11 that night; nothing on this page asks '
-            'you to avoid the line.'
+            'The Seoul Plaza ice rink opens at 10:00 on Friday at ₩1,000, and the '
+            'air turns properly cold: 3 °C on Friday, 1 °C on Saturday, both below '
+            'freezing at night.'
             )
         ),
         (
             'Where to check',
             (
-            "the operator's own page before you set out — Busan's market site for "
-            'Jagalchi and Visit Jeju for the oreum, both linked under Check it '
-            'yourself.'
+            "Visit Jeju's listing for the noodle shop, the brewery's own notice for "
+            'the 17th, and the palace rule behind the Christmas list — all linked '
+            'under Check it yourself.'
             )
         ),
     ],
     'tl_h': 'The lights and the market, hour by hour',
     'tl': [
-        ('17:14', 'Sunset. The market and the shop windows already light the square; the gate '
+        ('17:15', 'Sunset. The market and the shop windows already light the square; the gate '
                   'lights at 18:00.'),
         ('17:30', 'The Gwanghwamun Market opens on the south side: the giant Christmas tree, '
                   'crafts and food. On Friday and Saturday it runs to 22:30.'),
@@ -501,7 +515,7 @@ PAGES['en'] = {
             (
             'Gwanghwamun Station (line 5): exit 9 comes up at the square and exit 7 '
             'at its south end, and the Haechi Madang passage runs under the road, '
-            'which matters on a cold night. Gwanghwamun (line 3) and City Hall '
+            'which matters on a wet night. Gwanghwamun (line 3) and City Hall '
             '(lines 1 and 2) are one stop away. The 109 verified places around it '
             'are on one map.'
             )
@@ -517,45 +531,43 @@ PAGES['en'] = {
         (
             'What to wear',
             (
-            '5–6 °C through the evening, dry after the afternoon drizzle. The square '
-            'is open sky and the wind comes down Sejong-daero: a warm layer, gloves, '
-            'and shoes for standing.'
+            '5 °C through the evening and rain on top of it: a waterproof layer, an '
+            'umbrella, gloves, and shoes for standing. The square is open sky and '
+            'the wind comes down Sejong-daero.'
             )
         ),
     ],
-    'wx_h': 'Seoul today: grey, 8 °C, drizzle',
+    'wx_h': 'Seoul today: rain, 6 °C',
     'wx_b': (
-    'Cloudy all day: 8 °C at the warmest around 15:00, 3 °C before dawn, 5–6 °C '
-    'through the evening, with drizzle at times in the afternoon — a 35% chance for '
-    'the day and no downpour. Wednesday is the wet one (rain, 89%) and Thursday too '
-    '(91%); then it clears and turns cold, 3 °C on Friday and 1 °C on Saturday. '
-    'Sunset 17:14, sunrise 07:39, so the lights still come on against a dark sky.'
+    'Rain through the day and into the evening — a 99% chance, 6 °C at its warmest '
+    'around 15:00, 4 °C before dawn and 5 °C after dark. Thursday is the second wet '
+    'day but a lighter one: drizzle, 6 °C / 2 °C, clearing overnight. Then the air '
+    'turns properly cold — 3 °C on Friday, 1 °C on Saturday, both below freezing at '
+    'night. Sunset 17:15, sunrise 07:40, so the lights come on against a dark sky.'
     ),
     'act_h': 'Three cases — how they stand now',
     'act': [
         (
             'In Seoul today',
             (
-            'Nothing on the square changed. Lights 18:00–23:00, market 17:30–22:00, '
-            'observatory to 21:00. Line 5 to Gwanghwamun; an umbrella for the '
-            'afternoon drizzle and a warm layer for the evening.'
+            'A rain plan: lights 18:00–23:00, market 17:30–22:00, observatory to '
+            '21:00, and the palace halls and the two museums stay dry. Line 5 to '
+            'Gwanghwamun; take an umbrella and a waterproof layer.'
             )
         ),
         (
-            'Busan, the market today',
+            'Jeju, the noodle shop',
             (
-            'Skip the 1F hall and the 2F sashimi centre — closed. The streets around '
-            'the building, the outdoor stalls and the restaurants outside the market '
-            "are the day's option; the market is back at 05:00 tomorrow, and 29 "
-            'December is the next closure.'
+            'Closed today. It is back at 09:00 tomorrow and shuts again on 23 '
+            'December; the markets and the seafood places in Jeju City are the '
+            'day\'s option.'
             )
         ),
         (
-            'Jeju, the oreum tomorrow',
+            'Seongsu, the brewery tomorrow',
             (
-            'From 16 December the trail is open. Go before 09:00, take water and a '
-            'windproof layer — the rim is exposed — and check Visit Jeju the morning '
-            'you go, because a dry spell can extend a local closure.'
+            'Open tonight to midnight and shut all of Thursday 17 December. Come '
+            'back on the 18th, when it opens at 12:00.'
             )
         ),
     ],
@@ -571,21 +583,35 @@ PAGES['en'] = {
     'chk_h': 'Check it yourself',
     'chk': [
         (
-            'Jagalchi market',
-            'https://www.bisco.or.kr/jagalchimarket/',
-            "Busan's own market site: the floors, the hours and the closure day."
-        ),
-        (
-            'Visit Jeju — Darangswi Oreum',
+            'Jamae Guksu — Visit Jeju',
             'https://www.visitjeju.net/',
-            'the oreum listing and the current entry notices.'
+            (
+            'the shop listing: closed every Wednesday, 09:00–18:00, break '
+            '14:30–16:10, last order 17:50.'
+            )
         ),
         (
-            'Korea Forest Service',
-            'https://www.forest.go.kr/',
+            'Seoul Brewery',
+            'https://www.seoulbrewery.com/',
             (
-            'the fire-watch period and the closed-trail map, from the service that '
-            'sets it.'
+            "the brewery's own notices: the December private rentals (1–3 and 17 "
+            'Dec) and the 12:00–24:00 taproom.'
+            )
+        ),
+        (
+            'Korean Air — the Asiana change',
+            'https://www.koreanair.com/',
+            (
+            'the airline notices behind 17 December: the mileage deadlines, the '
+            '38-hour freeze and the OZ-to-KE switch.'
+            )
+        ),
+        (
+            'Royal Palaces — the holiday rule',
+            'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+            (
+            'the rule behind the 25 December list: when a closing day falls on a '
+            'public holiday the palace opens, and the next non-holiday closes.'
             )
         ),
         (
@@ -628,23 +654,40 @@ PAGES['en'] = {
     'faq_h': 'Questions we get',
     'faq': [
         (
-            'Is Jagalchi market open today?',
+            'Is Jamae Guksu open today?',
             (
-            'No. The 1F seafood hall and the 2F sashimi centre close on the 1st, 3rd '
-            'and 5th Tuesday of each month, and 15 December is the third Tuesday of '
-            'December. It reopens at 05:00 on Wednesday 16 December; the next '
-            'closure is 29 December. Shops in the streets around the building keep '
-            'their own hours and may well be open.'
+            'No. The noodle shop in Jeju City closes every Wednesday and 16 '
+            'December is a Wednesday. It reopens at 09:00 on Thursday 17 December — '
+            '09:00–18:00, a break from 14:30 to 16:10, last order 17:50 — and the '
+            'next closure is 23 December. The queue is shortest before 10:00.'
             )
         ),
         (
-            'Can I walk Darangswi Oreum today?',
+            'Is the Seongsu brewery open tomorrow?',
             (
-            'Not today: the autumn fire-watch entry restriction runs to 15 December, '
-            'and the trail opens again on the 16th. The period is set by the Korea '
-            'Forest Service each year — 1 November to 15 December in 2026 — and a '
-            'province can extend a local closure in dry weather, so check Visit Jeju '
-            'or 064-740-6000 before a long drive.'
+            'No. Seoul Brewery Seongsu closes all floors on Thursday 17 December for '
+            'a private full-building rental. It has no regular closing day: it shuts '
+            'only for the private rentals on 1–3 and 17 December and otherwise runs '
+            '12:00–24:00, so it is open tonight and again from the 18th.'
+            )
+        ),
+        (
+            'What does the Asiana change mean for tonight?',
+            (
+            'Family mileage pooling and missing-mileage claims close at 18:00 today '
+            'and Star Alliance membership ends at 23:59 tonight; from 17 December '
+            '00:00 to 18 December 14:00 no award ticket, upgrade, Cash & Miles or '
+            'e-coupon can be issued. Tickets already issued still fly, and the flight '
+            'numbers turn from OZ to KE on the 17th.'
+            )
+        ),
+        (
+            'What is open on Christmas Day?',
+            (
+            '18 Seoul places publish 25 December as an open day, and none of the 109 '
+            'checked places lists it as a closing day — the palaces follow the palace '
+            'rule, where a closing day on a public holiday opens instead. The list is '
+            'free and needs no account.'
             )
         ),
         (
@@ -688,30 +731,21 @@ PAGES['en'] = {
             )
         ),
         (
-            'Can I pay the taxi with a card?',
-            (
-            'Almost every Seoul taxi takes a card and the meter is the price. A flat '
-            'fare, or more than the meter, is what the city is fining through 26 '
-            'December: note the plate and call 120.'
-            )
-        ),
-        (
             'Is it worth going out in this weather?',
             (
-            'Yes, for the square: the drizzle is light and stops at times, the '
-            'lights run whatever the sky does, and 8 °C in the afternoon is mild for '
-            'December. Wednesday is the wet day — the market and the observatory are '
-            'the dry options then.'
+            'For the square, yes with an umbrella: the lights run whatever the sky '
+            'does and the market keeps its stalls under cover. If you want to stay '
+            'dry, the palace halls, the National Museum (to 21:00 on Wednesdays) and '
+            'MMCA Seoul (to 21:00, free after 18:00) are the day\'s answer.'
             )
         ),
         (
             'Is the rail strike still on?',
             (
             'No. The strike set for 10 December was called off at 23:55 on 9 '
-            'December and every train has run to its normal timetable since; the '
-            'line 1 accident north of Changdong on 14 December was repaired the same '
-            'night. Union members vote on the deal from 21 to 23 December, so a new '
-            'notice is possible; this page would carry it.'
+            'December and every train has run to its normal timetable since. Union '
+            'members vote on the deal from 21 to 23 December, so a new notice is '
+            'possible; this page would carry it.'
             )
         ),
         (
@@ -728,47 +762,36 @@ PAGES['en'] = {
             'What if it rains or snows?',
             (
             'The lights stay on, and the city runs the taxi stands in rain and snow '
-            'too. The market is outdoors; the arcades along Cheonggyecheon and the '
-            'City Hall observatory are the dry options.'
+            'too. The market is outdoors with covers over the stalls; the arcades '
+            'along Cheonggyecheon and the City Hall observatory are the dry options.'
             )
         ),
     ],
     'src_h': 'Where this comes from',
     'src': [
         (
-            '15 Dec',
-            'Busan Facilities Corporation — Jagalchi market',
-            'https://www.bisco.or.kr/jagalchimarket/sub/sub02/sub02_1/',
-            (
-            'the 1F seafood hall and the 2F sashimi centre close on the 1st, 3rd and '
-            '5th Tuesday of every month; the market runs 05:00–22:00'
-            )
-        ),
-        (
-            '15 Dec',
-            'Visit Busan',
-            'https://www.visitbusan.net/index.busan?lang_cd=en&menuCd=DOM_000000201003001000&uc_seq=412',
-            (
-            'closed every 1st, 3rd and 5th Tuesday, 05:00–22:00; the address (52 '
-            'Jagalchihaean-ro) and the phone number 051-245-2594'
-            )
-        ),
-        (
-            '15 Dec',
-            'Visit Jeju',
+            '16 Dec',
+            'Visit Jeju — Jamae Guksu',
             'https://www.visitjeju.net/',
             (
-            'Darangswi Oreum and the oreum entry notices; the trail reopens on 16 '
-            'December'
+            'closed every Wednesday; 09:00–18:00 with a break 14:30–16:10 and the '
+            'last order at 17:50 — read on the morning of 16 Dec, the day the shop '
+            'is shut'
             )
         ),
         (
-            '22 Oct',
-            'Korea Forest Service, notice 2026-418',
-            'https://www.forest.go.kr/',
+            '16 Dec',
+            'Jeju map (jejumap.kr)',
+            'https://www.jejumap.kr/',
+            'the same hours and the Wednesday closure, checked the same morning'
+        ),
+        (
+            '16 Dec',
+            'Seoul Brewery',
+            'https://www.seoulbrewery.com/',
             (
-            'the 2026 autumn fire-watch period set for 1 November – 15 December (45 '
-            'days), with entry bans on closed trails'
+            'the official December temporary closures — 1–3 and 17 December — and '
+            'the 12:00–24:00 taproom with no regular closing day'
             )
         ),
         (
@@ -815,8 +838,26 @@ PAGES['en'] = {
             'Apple Weather',
             'https://developer.apple.com/weatherkit/data-source-attribution/',
             (
-            'the Seoul forecast for today: cloud, 8 °C high and 3 °C low, drizzle at '
-            'times, rain on Wednesday'
+            'the Seoul forecast for today: rain from morning to night, 6 °C high and '
+            '4 °C low, 99%, drizzle on Thursday'
+            )
+        ),
+        (
+            '9 Dec',
+            'Royal Palaces and Tombs Center',
+            'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+            (
+            'the palace closing-day rule and the holiday exception behind the 25 '
+            'December list of 18 Seoul places'
+            )
+        ),
+        (
+            '4 Dec',
+            'Korean Air — notices',
+            'https://www.koreanair.com/',
+            (
+            'the 17 December integration: mileage deadlines on 16 December, the '
+            '38-hour freeze, OZ to KE, and the Incheon T2 check-in row change'
             )
         ),
         (
@@ -844,328 +885,335 @@ PAGES['en'] = {
 
 PAGES['ja'] = {
     'path': 'ja/alerts/index.html', 'lang_attr': 'ja', 'locale': 'ja_JP',
-    'title': 'チャガルチ市場 休み、ダランシオルム明日再開',
-    'desc': '釜山のチャガルチ市場は本日12月15日が定休日、16日05:00に再開します。済州のダランシオルムは入山規制の最終日で、明日から歩けます。ソウルは8℃・小雨、水曜は雨。',
-    'kicker': 'Korea Travel Bible · 韓国交通アラート',
-    'h1': '{cjk_day}ソウル：釜山の市場は休み、済州のオルムは明日再開',
-    'sub': (
-    '{cjk_date} '
-    '{time}（韓国時間）確認。今日の予定を決める日付の話が二つあります。釜山のチャガルチ市場は、1階の水産市場と2階の刺身センターが毎月第1・第3・第5火曜日の定休日にあたり、本日12月15日は終日休みです。12月16日（水）05:00に再開し、次の休みは12月29日。建物の外の通りや屋台はそれぞれの時間で開いている場合があります。済州では今日が秋の山火事注意期間の最終日で、ダランシオルムは11月1日から入山が規制され、明日12月16日から歩けます（出発前にビジット済州か済州観光情報センター064-740-6000で確認を）。ソウルは曇り、日中8℃・明け方3℃、夜は5〜6℃で時々小雨。本格的な雨は水曜（89%）と木曜（91%）です。日の入りは17:14、光化門のライトは今日も暗くなってから点きます。'
+    'title': '済州の麺処が本日休み・聖水の醸造所は明日休み',
+    'desc': (
+    '済州のチャメグクスは本日定休日、明日09:00に再開。ソウルブルワリー聖水は17日が'
+    '終日休業です。ソウルは雨、6/4℃。アシアナのマイレージ手続きは本日18:00締切。'
     ),
-    'badge': '本日 — チャガルチ休み／オルムは16日再開',
+    'kicker': 'Korea Travel Bible · 韓国交通アラート',
+    'h1': '{cjk_day}ソウル：済州の麺処は本日休み、聖水の醸造所は明日休み',
+    'sub': (
+    '{cjk_date} {time}（韓国時間）確認。確認済み109か所のうち本日休みは1か所だけです。'
+    '済州市ハンゴラム路の豚肉麺の店、チャメグクスが毎週水曜の定休日で、明日12月17日（木）'
+    '09:00に再開します（09:00〜18:00、休憩14:30〜16:10、ラストオーダー17:50、次の休みは'
+    '12月23日）。明日の注意はソウル側にあります。ソウルブルワリー聖水のタップルームが'
+    '12月17日（木）に全フロア貸切で終日休業し、18日に戻ります。同じ17日、アシアナ航空は'
+    '大韓航空になります。つまり締切は今夜です。家族のマイル合算と未加算マイルの申請が'
+    '本日18:00、スターアライアンスの会籍が本日23:59で終わります。ソウルは雨の一日：'
+    '朝から夜まで雨、最高6℃・未明4℃、日が落ちて5℃、降水確率99%。木曜は朝まで雨で夜に'
+    '上がります。日の入りは17:15、光化門の灯りは今夜も暗い空に点きます。'
+    ),
+    'badge': '本日 — 済州の麺処が休み・聖水の醸造所は明日休み',
     'calm': True,
     'status_b': (
-    '今日休みの場所が二つ、どちらも明日には開きます。釜山のチャガルチ市場は定休日で12月16日05:00に再開、済州のダランシオルムは秋の山火事注意期間の最終日で16日から入れます。冬の予定はすべて予定どおりです '
-    '— '
-    '光化門のライトとマーケットは1月10日まで毎晩、ソウル広場のスケートリンクは12月18日から、最終バスの01:00延長は12月17日から。12月14日の1号線放鶴の事故は終わり、その夜21:11から平常運転です。'
+    '本日休みが1か所、明日休みが1か所、どちらも1日で戻ります。済州市のチャメグクスは'
+    '毎週水曜の定休日で17日09:00に開き、ソウルブルワリー聖水のタップルームは12月17日（木）'
+    'に全フロア貸切で終日休みます。冬の予定はすべて予定どおりです。光化門のライトと'
+    'マーケットは1月10日まで毎晩、ソウル広場のスケートリンクは12月18日（金）から、'
+    '深夜バスと臨時タクシー乗り場は17日から動きます。12月14日の1号線事故はすでに'
+    '2日過ぎ、列車は平常どおりです。'
     ),
     'status_rows': [
-        ('チャガルチ（本日）', '終日休み — 1階の水産市場と2階の刺身センターが第1・第3・第5火曜日の定休日。16日05:00に再開、次の休みは29日'),
-        ('済州オルム', '本日は入山不可。秋の山火事注意期間（11/1〜12/15）の最終日で、16日から歩けます'),
-        ('ソウルの天気', '曇り、最高8℃・明け方3℃、夜は5〜6℃、時々小雨（降水確率35%）。本格的な雨は水曜（89%）'),
-        ('1号線', '12/14の21:11から平常運転。倉洞〜議政府の7駅すべてにまた停車します'),
         (
-            '12/17 アシアナ',
+            '本日 麺処',
             (
-            '便名がOZ→KEに。家族のマイル合算と未加算マイルは12/16 '
-            '18:00、スターアライアンス会籍は23:59で終了。特典航空券・アップグレード・キャッシュ&マイルズ・電子優待券は12/17 '
-            '00:00〜12/18 14:00の38時間停止。'
+            '終日休み。済州市の麺処は毎週水曜が定休日。17日09:00に再開（ラストオーダー'
+            '17:50）、次の休みは23日'
             )
         ),
-        ('12/17 仁川T2', 'チェジュ航空のチェックインがE列→J列、セルフバゲッジドロップがF→Lへ。'),
-        ('12/18 スケート', 'ソウル広場のスケートリンクが12月18日（金）10:00開幕、₩1,000（スケート靴・ヘルメット込み）で2/9まで。'),
+        (
+            '12/17 醸造所',
+            (
+            '12月17日（木）は全フロア貸切で終日休み。定休日はなく、通常は12:00〜24:00。'
+            '今夜は24:00まで営業'
+            )
+        ),
+        (
+            'ソウル天気',
+            (
+            '朝から夜まで雨、最高6℃・未明4℃・夜5℃、降水確率99% — 傘の日。木曜の夜には'
+            '上がります'
+            )
+        ),
+        (
+            '12/16 アシアナ',
+            (
+            '締切は今夜。家族のマイル合算と未加算マイルの申請は18:00、スターアライアンスは'
+            '23:59で終了。特典航空券・アップグレード・Cash & Miles・電子優待券は'
+            '12/17 00:00〜12/18 14:00の38時間、発行できません。'
+            )
+        ),
+        (
+            '12/25 クリスマス',
+            (
+            'ソウルの18か所が12月25日を営業日として公表。確認済み109か所のうち、この日を'
+            '休業日とする場所はありません'
+            )
+        ),
+        ('12/17 仁川T2', 'チェジュ航空のチェックインがE列からJ列へ、セルフバゲッジドロップがFからLへ。'),
+        ('12/18 スケート', 'ソウル広場のスケートリンクが12月18日（金）10:00オープン、₩1,000（靴とヘルメット込み）、2/9まで。'),
         (
             '12/31 空港タクシー',
             (
-            '空港7か所でアプリ配車のタクシーが30%引き、12月31日まで。k.rideまたはGoHanpassで、コードは「Ride App '
-            'Pickup」の案内板に。クーポンは早期終了あり。'
+            '7空港のアプリ配車が12月31日まで30%引き：k.rideかGoHanpass、コードは'
+            '「Ride App Pickup」の案内板に。クーポンは早期終了あり。'
             )
         ),
         (
             'K-ETA',
             (
-            'K-ETAの一時免除は2027年12月31日まで延長されました（法務部、11月23日）。免除対象で入国する場合は到着前3日以内にe-Arrival '
-            'Cardを提出してください。'
+            '一時免除は2027年12月31日まで延長（法務部、11月23日）。K-ETAなしで入国する'
+            '場合は、到着前3日以内のe-Arrival Cardが必要です。'
             )
         ),
         ('点灯', '12/11〜1/10 毎晩18:00〜23:00、無料'),
-        ('メディアファサード', '光化門に30分間隔・18:00から1日10回、最終22:30 — 1/3まで'),
+        ('ファサード', '光化門で18:00から30分おき、1日10回、最終22:30 — 1/3まで'),
         ('マーケット', '広場の南側、22:00まで（金・土は22:30）、1/10まで'),
-        ('入場料', 'チケットも予約もアプリも不要 — 広場は誰でも歩けます'),
+        ('入場', 'チケットも予約もアプリも不要 — 広場は誰でも歩けます'),
         ('タクシー乗り場', '23:30〜01:00、ソウル駅・龍山・江南・水西 — 12/17・18・24のみ'),
-        ('最終バス', '12/17から87路線が01:00まで — 日曜・祝日は除く'),
-        ('その他の路線', '平常 — 12/10の鉄道ストは中止のまま、組合投票は12/21〜23'),
+        ('最終バス', '12/17から87路線が01:00まで — 日曜と祝日は除く'),
+        ('他路線', '平常 — 12/10の鉄道ストは中止のまま、組合投票は12/21〜23'),
     ],
-    'go_h': '今日の2か所と、前後の日',
-    'go_lead': 'どちらもソウルの外で、明日には開きます。冬の予定はほかすべて予定どおりです。',
+    'go_h': '本日の2か所と、その前後の日',
+    'go_lead': 'ひとつは済州市、ひとつは聖水。どちらの休みも1日を超えません。冬の予定はほかも予定どおりです。',
     'go': [
         (
-            'チャガルチ（釜山）',
-            '市場の建物は1階の水産市場と2階の刺身センターが毎月第1・第3・第5火曜日に休み、12月15日は第3火曜日です。食事は可能です。建物の周りの通りと屋台はそれぞれの営業時間で開き、市場の外の食堂はほとんど開いています。市場そのものは16日05:00に戻り、次の休みは12月29日。南浦駅（1号線）10番出口から徒歩約7分です。'
-        ),
-        (
-            'ダランシオルム（済州）',
-            '細花里の上の噴火口は秋の山火事注意期間（11月1日〜12月15日）に立入りが規制され、今日が最終日です。12月16日から遊歩道が開きます。火口の縁を40分ほど歩く道で、漢拝山と東海岸のオルムが見えます。早めに。麓の駐車場は狭く、週末は09:00には埋まります。バス711番で細花里、そこから徒歩20分。'
-        ),
-        (
-            '今日ソウルにいるなら',
-            '広場は影響なし。ライト18:00〜23:00、マーケット17:30〜22:00、市庁の展望台は火曜日21:00まで。小雨は弱く、午後は傘、日が落ちて5〜6℃なので上着を。'
-        ),
-        ('明日12月16日', '2か所とも開きますが、水曜は雨の日（89%）。宮殿の建物、市場、展望台、博物館のほうが、オルムや屋上より落ち着きます。'),
-        (
-            '12月17日から',
+            'チャメグクス（済州市）',
             (
-            'ソウルの深夜対策が始まります — '
-            '87路線の最終バスが01:00、夜猫バス168台、臨時タクシー乗り場は12/17・18・24。同じ日にアシアナが大韓航空になるため、特典航空券とアップグレードは17日00:00〜18日14:00に止まります。'
+            'ハンゴラム路の豚肉麺の店は毎週水曜が定休日で、12月16日は水曜です。'
+            '17日09:00に再開し、09:00〜18:00、14:30〜16:10が休憩、ラストオーダー17:50、'
+            '次の休みは12月23日。確認済み109か所で本日休みはここだけなので、済州の他の'
+            '予定はいつもどおり開いています。行列が最も短いのは開店から最初の1時間です。'
             )
         ),
         (
-            '12月14日の1号線事故',
-            '終わりました。放鶴〜倉洞間の架線が復旧し、その夜21:11から運転しています。このページで1号線を避ける必要はありません。'
+            'ソウルブルワリー聖水',
+            (
+            'ヨンムジャンギルのタップルームは12月17日（木）、バーバリーのフェスティブ・'
+            'テイクオーバーが終わる翌日に、全館貸切のため全フロア休みます。定休日は'
+            'ありません。12月1〜3日と17日の貸切のときだけ休み、それ以外は12:00〜24:00。'
+            '今夜は24:00まで開いています。17日より前か、18日以降にどうぞ。'
+            )
         ),
-        ('確認先', '出発前に運営者のページを — チャガルチは市場公式サイト、オルムはビジット済州。どちらも下の「自分で確認する」にあります。'),
+        (
+            '本日ソウルにいるなら',
+            (
+            '雨です。降水確率99%、6℃、日が落ちて5℃。広場も成立します（ライト'
+            '18:00〜23:00、マーケット17:30〜22:00）が、今日は濡れない選択肢が優れています。'
+            '宮殿の内部、国立中央博物館（水曜は21:00まで）、国立現代美術館ソウル'
+            '（21:00まで、18:00以降は無料）、市庁舎展望台。日の入りは17:15。'
+            )
+        ),
+        (
+            '明日12月17日',
+            (
+            '雨は小雨に変わり（6℃/2℃）、夜には上がります。醸造所は休み、アシアナは'
+            '大韓航空になって便名がOZからKEへ変わり、年末の深夜対策が始まります。'
+            '87路線の最終バスが01:00まで、4駅に23:30〜01:00の臨時タクシー乗り場。'
+            )
+        ),
+        (
+            '12月18日から',
+            (
+            'ソウル広場のスケートリンクが金曜10:00に₩1,000でオープン。空気は本格的に'
+            '冷え、金曜3℃・土曜1℃、どちらも夜は氷点下です。'
+            )
+        ),
+        (
+            '確認するなら',
+            (
+            '麺処はビジット済州の掲載、醸造所は公式の告知、クリスマス一覧の背景は宮殿の'
+            '休館規則 — すべて下の「自分で確認」にリンクしています。'
+            )
+        ),
     ],
     'tl_h': 'ライトとマーケットの時間割',
     'tl': [
-        ('17:14', '日の入り。広場はマーケットと店の明かりで色づき、光化門は18:00に点灯します。'),
-        ('17:30', '光化門マーケットが南側で開場。巨大なクリスマスツリー、手づくり雑貨、フード。'
-                  '金・土は22:30まで。'),
-        ('18:00', '光化門ライトが点灯。門の最初のメディアファサード上映と、光の彫刻の点灯。'),
-        ('18:00〜22:30', '30分ごとに上映、1日10回、最終回は22:30開始。この上映は1/3までの限定です。'),
-        ('21:00〜22:00', '市庁舎のハヌル展望台（8〜9階）は金・土22:00まで。無料・予約不要、1階の'
-                         'ロボットカフェ横の専用エレベーターで。'),
-        ('22:30', '最終上映が始まり、マーケットは閉場（金・土）。'),
-        ('23:00', '消灯。地下鉄はまだ動いており、終電は0時前後です。'),
-        ('23:30〜01:00', 'ソウル駅・龍山駅・江南駅・水西駅に臨時タクシー乗り場。係員が列を整えます。'
-                         '実施は12/17・18・24の3日です（開幕夜の12/11は終了）。'),
-        ('00:00〜02:00', '夜猫バス（N路線、火〜土）が終夜運行。12/17からは28台増え、01:00〜02:00台に'
-                         '集中します。'),
-        ('12/17〜31', '11か所を通る87路線の最終バスが01:00まで（日曜・祝日を除く）。'),
+        ('17:15', '日の入り。広場はすでにマーケットと店の灯りで明るく、光化門は18:00に点灯。'),
+        ('17:30', '光化門マーケットが南側で開場：巨大なクリスマスツリー、手仕事の雑貨、食べ物。金・土は22:30まで。'),
+        ('18:00', '点灯。光化門の最初のメディアファサード上映と、光の彫刻が灯ります。'),
+        ('18:00–22:30', '30分おきに1回、1日10回、最終回は22:30開始。この上映は1月3日までです。'),
+        ('21:00–22:00', '市庁舎の空の展望台（8・9階）は無料・予約不要。金・土は22:00まで、'
+                        '1階のロボットカフェ横のエレベーターで上がります。'),
+        ('22:30', '最終回が始まり、マーケットは店じまい（金・土）。'),
+        ('23:00', '消灯。地下鉄はまだ動いていて、終電は深夜0時前後です。'),
+        ('23:30–01:00', 'ソウル駅・龍山駅・江南駅・水西駅に臨時タクシー乗り場、係員が立つのは'
+                        '12月17日・18日・24日だけ。'),
+        ('00:00–02:00', '夜猫（N）バスは火〜土の終夜運行。12月17日から28台増え、'
+                        '01:00〜02:00の時間帯に入ります。'),
+        ('12/17–31', '11の拠点を通る87路線の最終バスが01:00まで（日曜・祝日は除く）。'),
     ],
-    'aff_h': '何が、どこで',
-    'aff_lead': 'ひとつの祭典、7つの会場、12月11日〜1月31日。そのうち5か所は広場から徒歩20分圏内です。',
+    'aff_h': 'いま何が、どこで',
+    'aff_lead': 'ひとつの祭り、7つの会場、12月11日〜1月31日。この5つは広場から徒歩20分以内です。',
     'aff': [
-        ('ソウルライト光化門', '光化門と広場の北側、12/11〜1/10、18:00〜23:00。門の屋根や扉の形に'
-                               '合わせて国内・海外の作家が制作したメディアファサード6作品と、光の彫刻展。'
-                               'テーマは「ユンスル：時間の水面」— 水に映る光。'),
-        ('光化門マーケット', '広場の南側と世宗路公園の一帯、12/11〜1/10、17:30〜22:00（金・土は22:30'
-                             'まで）。巨大ツリーを囲むサンタの村。小規模事業者の手づくり雑貨、季節の'
-                             'フード、フォトゾーン。'),
-        ('市庁舎ハヌル展望台', '市庁舎8〜9階、無料・予約不要。月〜木は21:00まで、金・土は22:00まで、'
-                               '日曜も10:00〜21:00に開館（2/9まで）。光の祭典を上から見下ろせます。'),
+        ('ソウルライト光化門', '光化門と広場の北側、12/11〜1/10、18:00〜23:00。門の屋根と扉の形に'
+                                '合わせて韓国と海外の作家が作った6つのメディアファサード作品と、'
+                                '光の彫刻展。テーマは「潤瑟（ユンスル）、時間の水面」— 水に映る光。'),
+        ('光化門マーケット', '広場の南側と世宗路公園の一帯、12/11〜1/10、17:30〜22:00（金・土は'
+                             '22:30まで）。巨大なクリスマスツリーを囲むサンタの村：小さな作り手の'
+                             '手仕事、季節の食べ物、撮影スポット。'),
+        ('市庁舎の空の展望台', '市庁舎8・9階、無料・予約不要：月〜木は21:00まで、金・土は22:00まで、'
+                               '日曜も10:00〜21:00（2/9まで）。灯りを上から見下ろせます。'),
         ('ソウルランタン祭り', '清渓川、12/11〜1/31、18:00〜23:00、無料。韓紙のランタンと光の彫刻が'
-                               '川沿いに並びます。広場から東へ徒歩10分。'),
-        ('ソウル広場スケートリンク', 'ソウル広場、12/18〜2/9、₩1,000（スケート靴・ヘルメット込み）。'
-                                     '日〜木10:00〜21:30、金・土は翌0:30まで。光の祭典から1週間後の'
-                                     '金曜に開幕します。'),
+                               '水辺に並びます。広場から東へ徒歩10分。'),
+        ('ソウル広場スケートリンク', 'ソウル広場、12月18日〜2月9日、₩1,000（靴とヘルメット込み）。'
+                                     '日〜木10:00〜21:30、金・土は00:30まで。点灯から1週間後の'
+                                     '金曜に開きます。'),
     ],
-    'ok_h': '23時以降の帰り方',
+    'ok_h': '23:00以降の帰り方',
     'ok': [
-        ('タクシー乗り場', 'ソウル駅・龍山駅・江南駅・水西駅で、12/17・18・24の23:30〜'
-                                 '01:00。市とタクシー業界の係員が列を整えます。雨や雪でも支障のない範囲で'
-                                 '運営します。'),
-        ('タクシーを増車', '年末の夜に向けて1,000台を追加。木・金の22:00〜02:00は1時間あたり平均'
-                           '2万3,200台（11月）から2万4,200台へ増やす計画です。'),
-        ('最終バス01:00', '11か所（弘大入口・江南駅・鍾路2街・永登浦・新村・駅三・汝矣島・建大入口・'
-                          'ソウル駅・明洞・九老駅）を通る87路線が12/17〜31に延長。日曜・祝日は延長なし、'
-                          '平常の最終時刻です。'),
-        ('夜猫バス', '深夜バス14路線が12/17から1晩140台→168台（火〜土）。増えた28台は01:00〜02:00台に'
-                     '集中投入され、通常バスの最終後に動きます。'),
-        ('メーターどおりに', 'ソウル市は12/7〜26、明洞・弘大・江南など6区間17か所で15:00〜01:00'
-                             '（日曜を除く）取り締まり。外国人にメーターと違う金額を請求する行為も重点'
-                             '対象です。領収書をもらい、困ったら120（英語可）へ。'),
+        ('タクシー乗り場', 'ソウル駅・龍山駅・江南駅・水西駅、12月17日・18日・24日の'
+                           '23:30〜01:00。市と車両の係員が列をさばき、雨や雪でも運営します。'),
+        ('タクシー増車', '市は年末の夜に1,000台を追加し、木・金の22:00〜02:00の1時間平均を'
+                         '11月の23,200台から24,200台に引き上げます。'),
+        ('最終バス01:00', '11の拠点（弘大入口・江南駅・鍾路2街・永登浦・新村・駅三・汝矣島・'
+                          '建国大入口・ソウル駅・明洞・九老駅）を通る87路線が、12月17〜31日は'
+                          '延長。日曜と祝日は延長なし、平常どおりです。'),
+        ('夜猫バス', '深夜バス14路線が12月17日から1晩140台から168台に（火〜土）。増えた28台は'
+                     '01:00〜02:00に走り、通常の最終バスのあとにも足があります。'),
+        ('メーターで支払う', '市は12月26日まで、明洞・弘大・江南の17か所で15:00〜01:00（日曜を除く）、'
+                             '不当請求・乗車拒否・客を選ぶ消灯の取り締まりを強めています。領収書を'
+                             'もらい、問題があれば120（英語可）へ。'),
     ],
     'city_h': '出かける前に',
-    'city_lead': '広場そのものについて知っておきたい4点。',
+    'city_lead': '広場そのものについて、知っておきたい4つ。',
     'city': [
-        ('無料です', '光の祭典もマーケットもチケット・予約不要。有料なのは12/18からのソウル広場スケートリンク₩1,000だけです。'),
-        (
-            '行き方',
-            (
-            '5号線 光化門駅は9番出口が広場、7番出口が広場の南端。駅のヘチマダン連絡通路は道の下を通るので寒い夜は便利です。3号線 景福宮駅、1・2号線 '
-            '市庁駅もそれぞれ1駅。近くの検証済み109か所は一枚の地図に。'
-            )
-        ),
-        ('混雑', '週末の夜が最も混みます。平日20:00以降は落ち着きます。ソウル市は光化門・徳寿宮のリアルタイム混雑度をデータポータルで公開しています。'),
-        ('服装', '夜は5〜6℃、午後の小雨のあとは乾きます。広場は屋根がなく世宗大路の風が吹き抜けます。暖かい上着、手袋、立ち歩き用の靴を。'),
+        ('無料', 'ライトもマーケットもチケット・予約は不要。お金がかかるのは12月18日からの'
+                 'スケートリンク₩1,000だけです。'),
+        ('行き方', '5号線光化門駅：9番出口が広場、7番出口が南端。駅の獬豸マダン連絡通路は道路の'
+                   '下を通るので、濡れた夜に効きます。3号線景福宮駅、1・2号線市庁駅は一駅。'
+                   '周辺の確認済み109か所は1枚の地図にあります。'),
+        ('混雑', '週末の夜が最も混み、平日20:00以降は落ち着きます。ソウル市は光化門と徳寿宮の'
+                 'リアルタイム混雑度をデータポータルで公開しています。'),
+        ('服装', '夜は5℃、そのうえ雨。防水の上着、傘、手袋、立っていても疲れない靴。'
+                 '広場は空が開け、世宗大路から風が入ります。'),
     ],
-    'wx_h': '今日のソウル：くもり、8℃、小雨',
-    'wx_b': '一日くもり。15:00ごろに8℃まで上がり、明け方は3℃、夜は5〜6℃。午後は時々小雨で、降水確率は一日35%、強い降りはありません。水曜は雨（89%）、木曜も雨（91%）。その後は晴れて冷え、金曜3℃、土曜1℃。日の入り17:14、日の出07:39なので、ライトは今日も暗い空に点きます。',
+    'wx_h': '本日のソウル：雨、6℃',
+    'wx_b': (
+    '昼も夜も雨。降水確率99%、15:00前後が最高6℃、未明4℃、日が落ちて5℃。木曜も雨ですが'
+    '軽く、小雨で6℃/2℃、夜には上がります。そのあと空気は本格的に冷え、金曜3℃・土曜1℃、'
+    'どちらも夜は氷点下。日の入り17:15、日の出07:40、灯りは今夜も暗い空に点きます。'
+    ),
     'act_h': '3つの場合 — いまの状況',
     'act': [
-        (
-            '今日ソウルにいる',
-            '広場はいつもどおり。ライト18:00〜23:00、マーケット17:30〜22:00、展望台21:00まで。5号線で光化門へ。午後の小雨に傘、夜は上着を。'
-        ),
-        (
-            '今日の釜山、市場',
-            '1階の水産市場と2階の刺身センターは休みです。建物の周りの通り、屋台、市場の外の食堂が今日の選択肢。市場は明日05:00に戻り、次の休みは12月29日です。'
-        ),
-        (
-            '明日の済州、オルム',
-            '12月16日から遊歩道が開きます。09:00前に上がり、水と防風の上着を。火口の縁は風が出ます。行く日の朝にビジット済州を見てください。乾燥が続くと地域ごとに期間が延びることがあります。'
-        ),
+        ('本日ソウル',
+         '雨の日の組み立て：ライト18:00〜23:00、マーケット17:30〜22:00、展望台は21:00まで。'
+         '宮殿の内部と2つの博物館なら濡れません。5号線で光化門へ、傘と防水の上着を。'),
+        ('済州 麺処',
+         '本日は休み。明日09:00に戻り、次の休みは12月23日。今日は済州市内の市場や海鮮の店が'
+         '選択肢です。'),
+        ('聖水 醸造所（明日）',
+         '今夜は24:00まで、12月17日（木）は終日休み。18日の12:00から戻ります。'),
     ],
-    'free_h': '無料で夜の計画を',
-    'free_lead': '登録も支払いもインストールも要りません。',
+    'free_h': '無料で今夜を組む',
+    'free_lead': '登録も支払いもインストールも不要。',
     'free': [
-        ('今夜のルートを駅ごとに組み立てる', L('ja', 'dayroute')),
+        ('今夜のルートを駅ごとに', L('ja', 'dayroute')),
         ('運賃つき地下鉄路線図', L('ja', 'transit')),
         ('空港からホテルまで：時間と運賃', L('ja', 'calc')),
-        ('ソウルで夜も開いている場所', L('ja', 'night')),
-        ('いま近くで開いている場所 — 検証済み109か所', L('ja', 'nearby')),
+        ('夜も開いているソウルの場所', L('ja', 'night')),
+        ('近くで今開いている場所 — 確認済み109か所', L('ja', 'nearby')),
     ],
-    'chk_h': '自分で確認する',
+    'chk_h': '自分で確認',
     'chk': [
-        (
-            'チャガルチ市場',
-            'https://www.bisco.or.kr/jagalchimarket/',
-            '釜山の市場公式サイト。階ごとの店と営業時間、定休日。'
-        ),
-        ('ビジット済州 — ダランシオルム', 'https://www.visitjeju.net/', 'オルムの案内と現在の入山告知。'),
-        ('山林庁', 'https://www.forest.go.kr/', '山火事注意期間と通れない登山道の地図。期間を決める機関の発表。'),
+        ('チャメグクス — ビジット済州', 'https://www.visitjeju.net/',
+         '店の掲載：毎週水曜が定休日、09:00〜18:00、休憩14:30〜16:10、ラストオーダー17:50。'),
+        ('ソウルブルワリー', 'https://www.seoulbrewery.com/',
+         '醸造所自身の告知：12月の臨時休業（1〜3日と17日）と12:00〜24:00のタップルーム。'),
+        ('大韓航空 — アシアナ統合', 'https://www.koreanair.com/',
+         '12月17日の背景になる航空会社の告知：マイルの締切、38時間の凍結、OZからKEへの変更。'),
+        ('宮殿 — 祝日の規則', 'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+         '12月25日の一覧の根拠：休館日が祝日に当たれば開館し、次の非祝日が休館になります。'),
         ('ソウル冬祭り', 'https://winterfestival.co.kr/en/', '公式プログラムと各会場の時間。'),
-        (
-            'Seoul Light Gwanghwamun',
-            'https://www.seoullightgwanghwamun.com/en',
-            '祭りの公式サイト。作品と上映時間。'
-        ),
-        ('混雑状況', 'https://data.seoul.go.kr/SeoulRtd/map', '光化門と徳寿宮のリアルタイム混雑マップ。'),
-        ('KORAIL', 'https://www.korail.com/', '公式の運行情報。電話は1588-7788、駅員は英語対応。'),
-        ('TOPIS', 'https://topis.seoul.go.kr/', 'バスの到着、夜猫バスの路線、交通情報。市の交通センター。'),
-        ('ソウル市（英語）', 'https://english.seoul.go.kr/', '市の発表。電話120は英語対応、観光案内1330は24時間。'),
+        ('ソウルライト光化門', 'https://www.seoullightgwanghwamun.com/en', '祭りの公式サイト：作品と上映時間。'),
+        ('リアルタイム混雑', 'https://data.seoul.go.kr/SeoulRtd/map', 'ソウル市の光化門・徳寿宮の混雑マップ。'),
+        ('KORAIL', 'https://www.korail.com/', '公式の運行情報。お客様センター1588-7788、駅係員は英語可。'),
+        ('TOPIS', 'https://topis.seoul.go.kr/', 'バス到着、夜猫バスの路線、交通状況。市の交通センター。'),
+        ('ソウル市（英語）', 'https://english.seoul.go.kr/', '市の発表。120は英語可、観光ホットライン1330は24時間。'),
     ],
     'faq_h': 'よくある質問',
     'faq': [
-        (
-            'チャガルチ市場は今日開いていますか？',
-            'いいえ。1階の水産市場と2階の刺身センターは毎月第1・第3・第5火曜日が休みで、12月15日は第3火曜日です。12月16日（水）05:00に再開し、次の休みは12月29日。建物の周りの通りや個別店舗はそれぞれの営業時間で、開いていることもあります。'
-        ),
-        (
-            '今日ダランシオルムに登れますか？',
-            '今日は入れません。秋の山火事注意期間の入山規制が12月15日までで、遊歩道は16日から開きます。期間は毎年、山林庁が定めます（2026年は11月1日〜12月15日）。乾燥が続くと自治体が地域ごとに延ばすことがあるので、遠出の前にビジット済州か064-740-6000で確認してください。'
-        ),
-        (
-            'ライトにチケットは要りますか？',
-            (
-            '不要です。Seoul Light '
-            'Gwanghwamunと光化門マーケットは無料・予約不要で、広場にそのまま入れます。料金がかかるのはソウル広場のスケートリンク（₩1,000）だけで、12月18日に開きます。'
-            )
-        ),
-        (
-            '何時に行くのがいい？',
-            '18:00の初回上映に合わせて。光化門が点く瞬間です。平日は20:00以降がいちばん空き、金・土の夜は最も混み、マーケットも22:30まで開いています。'
-        ),
-        (
-            'メディアファサードは毎晩やっていますか？',
-            '毎晩18:00から30分間隔、1日10回、最終は22:30 — ただし1月3日まで。1月4日〜10日は光の彫刻とマーケットだけが続きます。'
-        ),
-        (
-            'ライトのあと、どう帰りますか？',
-            '地下鉄はおおよそ24時まで。それ以降は臨時タクシー乗り場（12/17・18・24の23:30〜01:00、ソウル駅・龍山・江南・水西）か、夜猫バス（火〜土）です。'
-        ),
-        (
-            'バスは本当に01:00まで走りますか？',
-            '12月17日〜31日は走ります。11のハブを通る87路線で、最終バスが01:00までにハブに着きます。日曜・祝日は除く。延長は17日からで、それより前はありません。'
-        ),
-        (
-            'タクシーはカードで払えますか？',
-            'ソウルのタクシーはほぼすべてカード可で、メーターが運賃です。定額やメーター超過は12月26日まで取り締まりの対象。ナンバーを控えて120番へ。'
-        ),
-        (
-            'この天気でも出かける価値はありますか？',
-            '広場ならあります。小雨は弱く、止む時間もあります。ライトは空に関係なく点き、日中の8℃は12月としては穏やかです。雨の本番は水曜。その日は市場と展望台が濡れない選択肢です。'
-        ),
-        (
-            '鉄道ストはまだ続いていますか？',
-            'いいえ。12月10日に予定されていたストは12月9日23:55に中止され、以来すべての列車が平常ダイヤです。12月14日の倉洞以北の1号線事故も同じ夜に復旧しました。組合は12月21〜23日に協定案を投票するので、新しい告知が出る可能性はあり、その時はこのページに載せます。'
-        ),
-        (
-            '韓国入国にK-ETAは必要ですか？',
-            (
-            '一時免除の対象国なら不要です。免除は法務部が11月23日に2027年12月31日まで延長しました。K-ETAなしで入国する場合は、到着前3日以内にe-Arrival '
-            'Cardを提出してください。有効なK-ETAがあればこちらが代わりになります。'
-            )
-        ),
-        (
-            '雨や雪の日はどうなりますか？',
-            'ライトは点いたままで、タクシー乗り場も雨や雪の日に動きます。マーケットは屋外なので、清渓川のアーケードと市庁の展望台が濡れない選択肢です。'
-        ),
+        ('チャメグクスは今日開いていますか？',
+         'いいえ。済州市のこの店は毎週水曜が定休日で、12月16日は水曜です。12月17日（木）09:00に'
+         '再開し、09:00〜18:00、14:30〜16:10が休憩、ラストオーダー17:50、次の休みは12月23日。'
+         '行列が最も短いのは10:00前です。'),
+        ('聖水の醸造所は明日開いていますか？',
+         'いいえ。ソウルブルワリー聖水は12月17日（木）に全館貸切のため全フロア休みます。'
+         '定休日はなく、12月1〜3日と17日の貸切のときだけ休み、それ以外は12:00〜24:00。'
+         '今夜は開いていて、18日からまた開きます。'),
+        ('アシアナの変更で今夜気をつけることは？',
+         '家族のマイル合算と未加算マイルの申請が本日18:00、スターアライアンスの会籍が本日23:59で'
+         '終わります。12月17日00:00から18日14:00までは、特典航空券・アップグレード・'
+         'Cash & Miles・電子優待券を発行できません。発券済みの航空券は有効で、便名は17日に'
+         'OZからKEへ変わります。'),
+        ('クリスマスに開いているのは？',
+         'ソウルの18か所が12月25日を営業日として公表しており、確認済み109か所のうちこの日を'
+         '休業日とする場所はありません。宮殿は祝日の規則で、休館日が祝日に当たれば開館します。'
+         '一覧は無料で登録も要りません。'),
+        ('ライトにチケットは必要ですか？',
+         '不要です。ソウルライト光化門と光化門マーケットは無料・予約不要で、広場にそのまま'
+         '入れます。有料なのはソウル広場のスケートリンク₩1,000だけで、12月18日に開きます。'),
+        ('何時に行くのがいいですか？',
+         '18:00の最初の上映、門が灯る瞬間。平日20:00以降が最も空き、金・土の夜が最も混み、'
+         'マーケットも22:30まで開いています。'),
+        ('メディアファサードは毎晩ありますか？',
+         '毎晩18:00から30分おき、1日10回、最終回は22:30開始 — ただし1月3日まで。1月4〜10日は'
+         '光の彫刻とマーケットだけが続きます。'),
+        ('ライトのあと帰り方は？',
+         '地下鉄は0時前後まで。そのあとは臨時タクシー乗り場（12月17日・18日・24日の'
+         '23:30〜01:00、ソウル駅・龍山・江南・水西）か、夜猫バス（火〜土）。'),
+        ('バスは本当に01:00まで走りますか？',
+         '12月17〜31日は走ります。11の拠点を通る87路線で、最終バスが01:00までに拠点の停留所に'
+         '着きます。日曜と祝日はなく、延長は17日からです。'),
+        ('この天気でも出かける価値は？',
+         '広場なら傘を持って行く価値があります。灯りは空模様に関係なく点き、マーケットの'
+         '屋台には屋根があります。濡れたくないなら、宮殿の内部、国立中央博物館（水曜は21:00まで）、'
+         '国立現代美術館ソウル（21:00まで、18:00以降無料）が今日の答えです。'),
+        ('鉄道ストはまだありますか？',
+         'ありません。12月10日予定のストは12月9日23:55に中止され、以来すべての列車が平常どおり'
+         '運転しています。組合員の投票は12月21〜23日で、新しい告知が出る可能性はあります。'
+         'そのときはこのページに載せます。'),
+        ('韓国入国にK-ETAは必要ですか？',
+         '一時免除の対象国なら不要です。免除は法務部が11月23日に2027年12月31日まで延長しました。'
+         'K-ETAなしで入国する場合は、到着前3日以内にe-Arrival Cardを出します。有効なK-ETAが'
+         'あればそれに代わります。'),
+        ('雨や雪のときは？',
+         '灯りは点いたままで、タクシー乗り場も雨雪で運営します。マーケットは屋外ですが屋台には'
+         '屋根があります。清渓川のアーケードと市庁舎展望台は濡れない選択肢です。'),
     ],
-    'src_h': '情報の出どころ',
+    'src_h': '出典',
     'src': [
-        (
-            '12/15',
-            '釜山施設公団 — チャガルチ市場',
-            'https://www.bisco.or.kr/jagalchimarket/sub/sub02/sub02_1/',
-            '1階の水産市場と2階の刺身センターは毎月第1・第3・第5火曜日が定休日。市場の営業は05:00〜22:00'
-        ),
-        (
-            '12/15',
-            'ビジット釜山',
-            'https://www.visitbusan.net/index.busan?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=412',
-            '毎月第1・第3・第5火曜日が休み、05:00〜22:00、住所（チャガルチ海岸路52）と電話051-245-2594'
-        ),
-        (
-            '12/15',
-            'ビジット済州',
-            'https://www.visitjeju.net/',
-            'ダランシオルムとオルムの入山案内。遊歩道は12月16日から再開'
-        ),
-        (
-            '10/22',
-            '山林庁 告示2026-418号',
-            'https://www.forest.go.kr/',
-            '2026年秋の山火事注意期間は11月1日〜12月15日（45日）、通れない登山道は入山禁止'
-        ),
-        (
-            '12/10 16:44',
-            'ソウル市 — naesohnan',
-            'https://mediahub.seoul.go.kr/archives/2020319',
-            (
-            'Seoul Light Gwanghwamun '
-            '12/11〜1/10、18:00〜23:00。ファサードは18:00から30分間隔、1日10回、最終22:30で1/3まで。市庁展望台の夜間開館は12/11〜2/9、日曜も'
-            )
-        ),
-        (
-            '12/10 16:08',
-            'ソウル市 — naesohnan',
-            'https://mediahub.seoul.go.kr/archives/2020321',
-            '年末の深夜対策：タクシー1,000台増、臨時乗り場は4駅で23:30〜01:00（12/11・17・18・24）、87路線が17〜31日に01:00まで、夜猫バスは140→168台、不当料金の取り締まりは12/7〜26'
-        ),
-        (
-            '12/10',
-            'ソウル冬祭り',
-            'https://english.seoul.go.kr/2026-seoul-winter-festival/',
-            '7つの会場と日程。光化門マーケットは17:30〜22:00、金・土は22:30まで'
-        ),
-        (
-            '12/10',
-            'ソウル冬祭り — プログラム',
-            'https://winterfestival.co.kr/en/program-festivals',
-            '各会場の公式時間（ライトは18:00〜23:00）とスケートリンクの入場料₩1,000'
-        ),
-        (
-            '{src_short}, {time}',
-            'Apple Weather',
-            'https://developer.apple.com/weatherkit/data-source-attribution/',
-            '今日のソウル予報：くもり、最高8℃・最低3℃、時々小雨、水曜は雨'
-        ),
-        (
-            '11/23',
-            'K-ETAポータル — 法務部',
-            'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
-            'K-ETAの一時免除を2027年12月31日まで延長。K-ETAなしで入国する場合のe-Arrival Card'
-        ),
-        (
-            '11/5',
-            '韓国観光公社',
-            'https://english.visitkorea.or.kr/',
-            (
-            'アプリ配車の空港タクシー30%引き、2026年11月5日〜12月31日。k.rideかGoHanpass、コードは7か所の「Ride App '
-            'Pickup」の案内板に'
-            )
-        ),
+        ('12/16', 'ビジット済州 — チャメグクス', 'https://www.visitjeju.net/',
+         '毎週水曜が定休日。09:00〜18:00、休憩14:30〜16:10、ラストオーダー17:50 — '
+         '休みの当日12月16日の朝に確認'),
+        ('12/16', '済州マップ（jejumap.kr）', 'https://www.jejumap.kr/',
+         '同じ営業時間と水曜休みを同じ朝に確認'),
+        ('12/16', 'ソウルブルワリー', 'https://www.seoulbrewery.com/',
+         '公式の12月の臨時休業（1〜3日と17日）と、定休日のない12:00〜24:00のタップルーム'),
+        ('12/10 16:44', 'ソウル市 — naesohnan', 'https://mediahub.seoul.go.kr/archives/2020319',
+         'ソウルライト光化門 12/11〜1/10、18:00〜23:00。ファサードは18:00から30分おき、'
+         '1日10回、最終22:30で1/3まで。市庁展望台の夜間開館は12/11〜2/9、日曜も'),
+        ('12/10 16:08', 'ソウル市 — naesohnan', 'https://mediahub.seoul.go.kr/archives/2020321',
+         '年末の深夜対策：タクシー1,000台増、臨時乗り場は4駅で23:30〜01:00（12/11・17・18・24）、'
+         '87路線が17〜31日に01:00まで、夜猫バスは140→168台、不当料金の取り締まりは12/7〜26'),
+        ('12/10', 'ソウル冬祭り', 'https://english.seoul.go.kr/2026-seoul-winter-festival/',
+         '7つの会場と日程。光化門マーケットは17:30〜22:00、金・土は22:30まで'),
+        ('12/10', 'ソウル冬祭り — プログラム', 'https://winterfestival.co.kr/en/program-festivals',
+         '各会場の公式時間（ライトは18:00〜23:00）とスケートリンクの入場料₩1,000'),
+        ('{src_short}, {time}', 'Apple Weather',
+         'https://developer.apple.com/weatherkit/data-source-attribution/',
+         '今日のソウル予報：朝から夜まで雨、最高6℃・最低4℃、降水確率99%、木曜は小雨'),
+        ('12/9', '宮殿・王陵管理団', 'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+         'ソウル18か所の12月25日一覧の根拠になる、宮殿の休館規則と祝日の例外'),
+        ('12/4', '大韓航空 — 告知', 'https://www.koreanair.com/',
+         '12月17日の統合：12月16日のマイル締切、38時間の凍結、OZからKEへ、仁川T2の'
+         'チェックイン列の変更'),
+        ('11/23', 'K-ETAポータル — 法務部',
+         'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
+         'K-ETAの一時免除を2027年12月31日まで延長。K-ETAなしで入国する場合のe-Arrival Card'),
+        ('11/5', '韓国観光公社', 'https://english.visitkorea.or.kr/',
+         'アプリ配車の空港タクシー30%引き、2026年11月5日〜12月31日。k.rideかGoHanpass、'
+         'コードは7か所の「Ride App Pickup」の案内板に'),
     ],
     'foot': ('Korea Travel Bible · 無料・登録不要。このページにアフィリエイトリンクはありません。'
              '市や主催者の公式発表と食い違う場合は、公式発表が優先です。'),
@@ -1173,36 +1221,42 @@ PAGES['ja'] = {
 
 PAGES['tw'] = {
     'path': 'tw/alerts/index.html', 'lang_attr': 'zh-Hant', 'locale': 'zh_TW',
-    'title': '札嘎其市場今休市、達朗希嶽明日重開',
-    'desc': '釜山札嘎其市場今（15）日為定休日，16 日 05:00 重開；濟州達朗希嶽今為入山管制最後一日，明日重開。首爾 8°C、時有毛毛雨，週三轉雨。',
-    'kicker': 'Korea Travel Bible · 韓國交通提醒',
-    'h1': '{cjk_day}首爾：釜山魚市場今休市，濟州岳明日重開',
-    'sub': (
-    '{cjk_date} {time}（韓國時間）核對。今天影響行程的日期資訊有兩件。釜山札嘎其市場的 1 樓水產市場與 2 樓生魚片中心，每月第 1、3、5 '
-    '個星期二為定休日，12 月 15 日正是第三個星期二，全日休市；12 月 16 日（週三）05:00 重開，下次休市為 12 月 29 '
-    '日。建築外圍的街邊攤與店家有各自的營業時間，可能照常營業。濟州方面，今天是秋季山火警戒期的最後一天，達朗希嶽自 11 月 1 日起入山管制，明天 12 月 '
-    '16 日恢復開放（出發前請以 Visit Jeju 或濟州觀光資訊中心 064-740-6000 確認）。首爾多雲，白天 8°C、清晨 3°C、晚上 '
-    '5–6°C，時有毛毛雨；真正下雨在週三（89%）與週四（91%）。日落 17:14，光化門燈光今晚照舊在入夜後點亮。'
+    'title': '濟州麵店今休、聖水釀酒廠明日休',
+    'desc': (
+    '濟州姊妹麵條今（16）日定休，明日 09:00 重開；首爾釀酒廠聖水 17 日全層包場休店。'
+    '首爾有雨 6/4°C，韓亞里程手續今晚 18:00 截止。'
     ),
-    'badge': '今日 — 札嘎其休市／達朗希嶽 16 日重開',
+    'kicker': 'Korea Travel Bible · 韓國交通提醒',
+    'h1': '{cjk_day}首爾：濟州麵店今休，聖水釀酒廠明日休',
+    'sub': (
+    '{cjk_date} {time}（韓國時間）核對。已核對的 109 處裡，今天只有一處休息：濟州市漢谷巖路'
+    '的豬肉湯麵店「姊妹麵條」每週三定休，12 月 17 日（週四）09:00 重開（09:00–18:00，'
+    '休息 14:30–16:10，最後點餐 17:50，下次休息 12 月 23 日）。明天的提醒在首爾：首爾釀酒廠'
+    '聖水的 Taproom 12 月 17 日（週四）全層包場休店，18 日回來。同一天韓亞航空變成大韓航空，'
+    '所以截止就在今晚 — 家庭里程合併與漏登里程申請今天 18:00 截止，星空聯盟會籍今晚 23:59 '
+    '結束。首爾一整天有雨：早上到夜裡，最高 6°C、清晨 4°C、入夜 5°C，降雨機率 99%；週四'
+    '早上仍有雨、夜裡轉乾。日落 17:15，光化門燈光今晚照舊在暗下來的天空裡亮起。'
+    ),
+    'badge': '今日 — 濟州麵店休市・聖水釀酒廠 17 日休',
     'calm': True,
     'status_b': (
-    '今天有兩處休閉，明天都會重開：釜山札嘎其市場為每月第 1、3、5 個星期二的定休日，12 月 16 日 05:00 '
-    '重開；濟州達朗希嶽今天是秋季山火警戒期的最後一天，16 日起恢復入山。冬季行程一切照舊 — 光化門燈光與市集每晚到 1 月 10 日、首爾廣場滑冰場 12 月 '
-    '18 日開幕、12 月 17 日起末班公車延到 01:00。12 月 14 日放鶴的1號線事故已結束，當晚 21:11 起恢復正常行駛。'
+    '今天一處休息、明天一處休息，兩處都在一天內回來：濟州市的姊妹麵條每週三定休，17 日 '
+    '09:00 開門；首爾釀酒廠聖水的 Taproom 12 月 17 日（週四）全層包場休店。冬季行程一切'
+    '照舊 — 光化門燈光與市集每晚到 1 月 10 日、首爾廣場溜冰場 12 月 18 日（週五）開幕、'
+    '深夜公車與臨時計程車站 17 日起。12 月 14 日的 1 號線事故已過兩天，列車一直正常行駛。'
     ),
     'status_rows': [
-        ('札嘎其（今日）', '全日休市 — 1 樓水產市場與 2 樓生魚片中心，第 1、3、5 個星期二定休；16 日 05:00 重開，下次 29 日'),
-        ('達朗希嶽', '今日禁止入山。秋季山火警戒期（11/1–12/15）最後一天，16 日起可上山'),
-        ('首爾天氣', '多雲，最高 8°C、清晨 3°C、晚上 5–6°C，時有毛毛雨（35%）；週三有雨（89%）'),
-        ('1號線', '12/14 21:11 起恢復正常，倉洞至議政府 7 站全部恢復停靠'),
+        ('今日 麵店', '全日休息。濟州市這家麵店每週三定休；17 日 09:00 重開（最後點餐 17:50），下次休息 23 日'),
+        ('12/17 釀酒廠', '12 月 17 日（週四）全層包場休店。沒有固定公休日，平常 12:00–24:00，今晚開到午夜'),
+        ('首爾天氣', '早上到夜裡有雨，最高 6°C、清晨 4°C、入夜 5°C，降雨機率 99% — 帶傘的一天；週四夜裡轉乾'),
         (
-            '12/17 韓亞',
+            '12/16 韓亞',
             (
-            '航班編號 OZ 改 KE。家族里程合併與補登里程 12/16 18:00 截止，星空聯盟會籍 23:59 結束；酬賓機票、升等、Cash & '
-            'Miles 與韓亞電子優惠券 12/17 00:00 至 12/18 14:00 凍結 38 小時。'
+            '今晚就是截止：家庭里程合併與漏登里程申請 18:00 截止，星空聯盟 23:59 結束。酬賓機票、'
+            '升等、Cash & Miles 與電子優惠券 12/17 00:00 至 12/18 14:00 凍結 38 小時。'
             )
         ),
+        ('12/25 聖誕', '首爾 18 處把 12 月 25 日公告為營業日；已核對的 109 處中沒有任何一處把這天列為公休'),
         ('12/17 仁川T2', '真航空報到由 E 列移到 J 列，自助行李託運由 F 移到 L。'),
         ('12/18 滑冰', '首爾廣場滑冰場 12 月 18 日（週五）10:00 開幕，₩1,000 含冰鞋與頭盔，開到 2/9。'),
         (
@@ -1212,13 +1266,7 @@ PAGES['tw'] = {
             'Pickup」指示牌上。優惠券可能提早用完。'
             )
         ),
-        (
-            'K-ETA',
-            (
-            'K-ETA 暫時免簽延長至 2027 年 12 月 31 日（法務部，11 月 23 日）。免簽入境者仍須在抵達前 3 天內提交 '
-            'e-Arrival Card。'
-            )
-        ),
+        ('K-ETA', '暫時免簽延長至 2027 年 12 月 31 日（法務部，11 月 23 日）。免簽入境者仍須在抵達前 3 天內提交 e-Arrival Card。'),
         ('燈光', '12/11–1/10 每晚 18:00–23:00，免費'),
         ('光雕', '光化門每 30 分鐘一場，18:00 起每晚 10 場，最後一場 22:30 — 僅到 1/3'),
         ('市集', '廣場南側，開到 22:00（週五、六 22:30），到 1/10'),
@@ -1228,54 +1276,66 @@ PAGES['tw'] = {
         ('其他路線', '正常 — 12/10 鐵路罷工仍取消，工會 12/21–23 表決'),
     ],
     'go_h': '今天的兩處，以及前後的幾天',
-    'go_lead': '兩處都不在首爾，明天都會重開；冬季行程其餘一切照計畫。',
+    'go_lead': '一處在濟州市、一處在聖水，兩邊的休息都不超過一天；冬季行程其餘一切照計畫。',
     'go': [
         (
-            '札嘎其（釜山）',
+            '姊妹麵條（濟州市）',
             (
-            '市場建築的 1 樓水產市場與 2 樓生魚片中心，每月第 1、3、5 個星期二休市，12 月 15 '
-            '日是第三個星期二。今天仍吃得到：建築外圍的街道與路邊攤有各自營業時間，市場外的餐廳多半有開。市場本身 16 日 05:00 回來，下次休市 '
-            '12 月 29 日。南浦站（1 號線）10 號出口步行約 7 分鐘。'
+            '漢谷巖路的豬肉湯麵店每週三休息，12 月 16 日正是週三。17 日 09:00 重開，'
+            '09:00–18:00，14:30–16:10 休息，最後點餐 17:50，下次休息 12 月 23 日。它是已核對 '
+            '109 處裡今天唯一休息的地方，濟州其他行程照常；排隊最短的是開店後的第一個小時。'
             )
         ),
         (
-            '達朗希嶽（濟州）',
+            '首爾釀酒廠 聖水',
             (
-            '細花里上方的火山口，秋季山火警戒期（11 月 1 日至 12 月 15 日）禁止入山，今天是最後一天。12 月 16 日起步道重開 — '
-            '繞火山口一圈約 40 分鐘，看得到漢拏山與東海岸的岳。早點去：山腳停車場很小，週末 09:00 前就滿。711 號公車到細花里，再走 20 '
-            '分鐘。'
+            '練兵場街的 Taproom 12 月 17 日（週四）全館包場，因此全層休店 — 也就是 Burberry '
+            '節慶接管結束的隔天。它沒有固定公休日，只在 12 月 1–3 日與 17 日包場時休息，其他'
+            '日子 12:00–24:00。今晚開到午夜，想在 17 日前或 18 日之後再去。'
             )
         ),
         (
             '今天在首爾',
             (
-            '廣場不受影響：燈光 18:00–23:00、市集 17:30–22:00、市廳展望台週二開到 21:00。毛毛雨很弱，下午帶把傘，入夜 '
-            '5–6°C 加件外套。'
+            '下雨：降雨機率 99%、6°C、入夜 5°C。廣場還是可行（燈光 18:00–23:00、市集 '
+            '17:30–22:00），但今天不淋雨的選擇更好：宮殿室內、國立中央博物館（週三開到 '
+            '21:00）、國立現代美術館首爾（到 21:00，18:00 後免費）、市廳展望台。日落 17:15。'
             )
         ),
-        ('明天 12 月 16 日', '兩處都開了，但週三是下雨日（89%）：宮殿室內、市場、展望台或博物館，比岳或屋頂平台舒服。'),
         (
-            '12 月 17 日起',
+            '明天 12 月 17 日',
             (
-            '首爾深夜方案啟動 — 87 條路線末班公車 01:00、貓頭鷹公車 168 輛、臨時計程車站 '
-            '12/17、18、24；同一天韓亞併入大韓航空，酬賓機票與升等自 17 日 00:00 凍結到 18 日 14:00。'
+            '雨轉為毛毛雨（6°C／2°C），夜裡轉乾。釀酒廠休店、韓亞變成大韓航空（班號由 OZ 改 '
+            'KE）、首爾深夜方案啟動：87 條路線末班公車 01:00，四個車站 23:30–01:00 設臨時'
+            '計程車站。'
             )
         ),
-        ('12 月 14 日的1號線事故', '已結束。放鶴至倉洞間電車線修復，當晚 21:11 起恢復行駛，這頁沒有要你避開的路段。'),
-        ('要確認的話', '出發前看營運單位自己的頁面 — 札嘎其看市場官網、岳看 Visit Jeju，都列在下面的「自己查」。'),
+        (
+            '12 月 18 日起',
+            (
+            '首爾廣場溜冰場週五 10:00 開幕、₩1,000；天氣真正轉冷，週五 3°C、週六 1°C，'
+            '兩晚都在冰點以下。'
+            )
+        ),
+        (
+            '要確認的話',
+            (
+            '麵店看 Visit Jeju 的店家頁、釀酒廠看官方公告、聖誕清單看宮殿的休館規則 — '
+            '都列在下面的「自己查」。'
+            )
+        ),
     ],
     'tl_h': '燈光與市集的時間表',
     'tl': [
-        ('17:14', '日落。廣場已被市集與店家燈光點亮，光化門 18:00 點燈。'),
+        ('17:15', '日落。廣場已被市集與店家燈光點亮，光化門 18:00 點燈。'),
         ('17:30', '光化門市集在南側開場：巨大聖誕樹、手作雜貨、美食。週五、六開到 22:30。'),
         ('18:00', '光化門燈光節點燈：光化門第一場媒體立面演出，光雕同步點亮。'),
         ('18:00–22:30', '每 30 分鐘一場，每晚 10 場，最後一場 22:30 開始。此演出只到 1/3。'),
-        ('21:00–22:00', '市廳天空觀景台（8–9 樓）週五、六開到 22:00，免費免預約，一樓機器人咖啡旁'
+        ('21:00–22:00', '市廳天空觀景台（8–9 樓）免費免預約，週五、六開到 22:00，一樓機器人咖啡旁'
                         '有專用電梯。'),
         ('22:30', '最後一場開演，市集收攤（週五、六）。'),
         ('23:00', '熄燈。地鐵還在行駛，末班車約在午夜前後。'),
-        ('23:30–01:00', '首爾站、龍山站、江南站、水西站設臨時計程車站，有人員引導，僅 12/17、18、24 三晚'
-                        '（開幕夜 12/11 已過）。'),
+        ('23:30–01:00', '首爾站、龍山站、江南站、水西站設臨時計程車站，有人員引導，僅 12/17、18、24 三晚。'),
         ('00:00–02:00', '貓頭鷹公車（N 字路線，週二至週六）整夜行駛；12/17 起增 28 輛，集中在 '
                         '01:00–02:00。'),
         ('12/17–31', '行經 11 個據點的 87 條路線末班公車到 01:00（週日、公休日不延長）。'),
@@ -1298,7 +1358,7 @@ PAGES['tw'] = {
     'ok_h': '23:00 之後怎麼回家',
     'ok': [
         ('計程車站', '首爾站、龍山站、江南站、水西站，12/17、18、24 的 23:30–01:00。市府與'
-                           '車隊人員在場維持排隊秩序，下雨下雪也在不影響行車的範圍內運作。'),
+                     '車隊人員在場維持排隊秩序，下雨下雪也照常運作。'),
         ('計程車增量', '歲末夜晚追加 1,000 輛。週四、週五 22:00–02:00 的每小時平均從 11 月的 23,200 '
                        '輛提高到 24,200 輛。'),
         ('末班公車 01:00', '行經 11 個據點（弘大入口、江南站、鍾路2街、永登浦、新村、驛三、汝矣島、'
@@ -1306,44 +1366,31 @@ PAGES['tw'] = {
                            '不延長，照平常時刻。'),
         ('貓頭鷹公車', '深夜公車 14 條路線，12/17 起每晚 140 輛增為 168 輛（週二–六）。多出的 28 輛'
                        '集中在 01:00–02:00，一般公車末班之後仍有車。'),
-        ('照錶收費', '首爾市 12/7–26 在明洞、弘大、江南等 6 個區段 17 處，15:00–01:00（週日除外）'
-                     '加強取締。向外國旅客收取與跳錶不同的金額是重點項目。請索取收據，有問題打 120'
-                     '（可英語）。'),
+        ('照錶收費', '首爾市 12/7–26 在明洞、弘大、江南等 17 處，15:00–01:00（週日除外）加強取締'
+                     '超收、拒載與關燈挑客。請索取收據，有問題打 120（可英語）。'),
     ],
     'city_h': '出發前',
     'city_lead': '關於廣場本身，四件值得知道的事。',
     'city': [
         ('免費', '燈光節與市集都免門票、免預約。唯一收費的是 12/18 起的首爾廣場溜冰場 ₩1,000。'),
-        (
-            '怎麼去',
-            (
-            '5 號線光化門站 9 號出口就在廣場，7 號出口在廣場南端；站內的獬豸庭園連通道從馬路下方穿過，冷天很好用。3 號線景福宮站、1、2 '
-            '號線市廳站各一站。附近 109 處已核對地點都在同一張地圖上。'
-            )
-        ),
+        ('怎麼去', '5 號線光化門站 9 號出口就在廣場，7 號出口在廣場南端；站內的獬豸庭園連通道從'
+                   '馬路下方穿過，下雨的晚上很好用。3 號線景福宮站、1、2 號線市廳站各一站。'
+                   '附近 109 處已核對地點都在同一張地圖上。'),
         ('人潮', '週末晚上最擠，平日 20:00 後比較鬆。首爾市在資料入口網站公開光化門・德壽宮的即時擁擠度。'),
-        ('穿著', '晚上 5–6°C，午後小雨之後轉乾。廣場沒有遮蔽，世宗大路的風會灌進來：保暖外套、手套、好站的鞋。'),
+        ('穿著', '晚上 5°C 而且下雨：防水外套、傘、手套、好站的鞋。廣場沒有遮蔽，世宗大路的風會灌進來。'),
     ],
-    'wx_h': '今日首爾：多雲、8°C、毛毛雨',
+    'wx_h': '今日首爾：有雨、6°C',
     'wx_b': (
-    '整天多雲。15:00 前後最暖 8°C，天亮前 3°C、晚上 5–6°C，下午時有毛毛雨，全日降水機率 '
-    '35%，沒有大雨。週三是下雨日（雨，89%），週四也是（91%）；之後轉晴變冷，週五 3°C、週六 1°C。日落 17:14、日出 '
-    '07:39，燈光今晚依舊在暗下來的天空裡亮起。'
+    '白天到晚上都有雨。降雨機率 99%，15:00 前後最暖 6°C，天亮前 4°C、入夜 5°C。週四也是雨天'
+    '但比較輕：毛毛雨，6°C／2°C，夜裡轉乾。之後天氣真正轉冷 — 週五 3°C、週六 1°C，兩晚都在'
+    '冰點以下。日落 17:15、日出 07:40，燈光今晚依舊在暗下來的天空裡亮起。'
     ),
     'act_h': '三種情況 — 現在怎麼看',
     'act': [
-        (
-            '今天在首爾',
-            '廣場一切照舊。燈光 18:00–23:00、市集 17:30–22:00、展望台到 21:00。搭 5 號線到光化門；下午備傘，晚上加外套。'
-        ),
-        (
-            '今天在釜山，市場',
-            '1 樓水產市場與 2 樓生魚片中心今天休市。改去建築外圍的街道、路邊攤與市場外餐廳；市場明天 05:00 回來，下次休市 12 月 29 日。'
-        ),
-        (
-            '明天在濟州，岳',
-            '12 月 16 日起步道開放。09:00 前上山，帶水與防風外套，火山口邊風大；出發當天早上再看 Visit Jeju，乾燥時地方管制可能延長。'
-        ),
+        ('今天在首爾', '雨天方案：燈光 18:00–23:00、市集 17:30–22:00、展望台到 21:00；宮殿室內與'
+                       '兩座博物館不淋雨。搭 5 號線到光化門，帶傘與防水外套。'),
+        ('濟州 麵店', '今天休息。明天 09:00 回來，下次休息 12 月 23 日；今天改去濟州市內的市場與海鮮店。'),
+        ('聖水 釀酒廠（明天）', '今晚開到午夜，12 月 17 日（週四）全天休店。18 日 12:00 起再開。'),
     ],
     'free_h': '免費規劃今晚',
     'free_lead': '免註冊、免付費、免安裝。',
@@ -1356,15 +1403,16 @@ PAGES['tw'] = {
     ],
     'chk_h': '自己確認',
     'chk': [
-        ('札嘎其市場', 'https://www.bisco.or.kr/jagalchimarket/', '釜山市場官網：樓層、營業時間與定休日。'),
-        ('Visit Jeju — 達朗希嶽', 'https://www.visitjeju.net/', '岳的介紹與目前入山公告。'),
-        ('韓國山林廳', 'https://www.forest.go.kr/', '山火警戒期與封閉步道地圖，由制定期間的機關公布。'),
+        ('姊妹麵條 — Visit Jeju', 'https://www.visitjeju.net/',
+         '店家頁：每週三定休、09:00–18:00、休息 14:30–16:10、最後點餐 17:50。'),
+        ('首爾釀酒廠', 'https://www.seoulbrewery.com/',
+         '釀酒廠自己的公告：12 月臨時休店（1–3 日與 17 日）與 12:00–24:00 的 Taproom。'),
+        ('大韓航空 — 韓亞整合', 'https://www.koreanair.com/',
+         '12 月 17 日背後的航空公告：里程截止、38 小時凍結、OZ 改 KE。'),
+        ('宮殿 — 公休日規則', 'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+         '12 月 25 日清單的依據：休館日遇公休日則開館，改由之後第一個非公休日休館。'),
         ('首爾冬季慶典', 'https://winterfestival.co.kr/en/', '官方節目與各場地時間。'),
-        (
-            'Seoul Light Gwanghwamun',
-            'https://www.seoullightgwanghwamun.com/en',
-            '慶典官網：作品與放映時間。'
-        ),
+        ('Seoul Light Gwanghwamun', 'https://www.seoullightgwanghwamun.com/en', '慶典官網：作品與放映時間。'),
         ('即時人潮', 'https://data.seoul.go.kr/SeoulRtd/map', '首爾市光化門與德壽宮即時人潮地圖。'),
         ('KORAIL', 'https://www.korail.com/', '官方運行公告；客服 1588-7788，站務員可說英語。'),
         ('TOPIS', 'https://topis.seoul.go.kr/', '公車到站、貓頭鷹公車路線與交通狀況，市交通中心。'),
@@ -1372,147 +1420,75 @@ PAGES['tw'] = {
     ],
     'faq_h': '常見問題',
     'faq': [
-        (
-            '札嘎其市場今天有開嗎？',
-            (
-            '沒有。1 樓水產市場與 2 樓生魚片中心每月第 1、3、5 個星期二休市，12 月 15 日正是 12 月的第三個星期二。12 月 16 '
-            '日（週三）05:00 重開，下次休市 12 月 29 日。建築外圍的店家與攤位有各自時間，可能照常營業。'
-            )
-        ),
-        (
-            '今天能上達朗希嶽嗎？',
-            (
-            '今天不行：秋季山火警戒期的入山管制到 12 月 15 日，步道 16 日重開。期間由韓國山林廳每年公告（2026 年為 11 月 1 日至 '
-            '12 月 15 日），乾燥時地方政府可能延長局部管制，長途出發前請查 Visit Jeju 或 064-740-6000。'
-            )
-        ),
-        (
-            '燈光要門票嗎？',
-            (
-            '不用。Seoul Light Gwanghwamun 與光化門市集免費、不用預約，直接走進廣場。只有首爾廣場滑冰場收費 ₩1,000，12 月 '
-            '18 日開幕。'
-            )
-        ),
+        ('姊妹麵條今天有開嗎？',
+         '沒有。濟州市這家麵店每週三休息，12 月 16 日正是週三。12 月 17 日（週四）09:00 重開 — '
+         '09:00–18:00、14:30–16:10 休息、最後點餐 17:50 — 下次休息 12 月 23 日。排隊最短的是 '
+         '10:00 之前。'),
+        ('聖水釀酒廠明天有開嗎？',
+         '沒有。首爾釀酒廠聖水 12 月 17 日（週四）全館包場，全層休店。它沒有固定公休日，只在 '
+         '12 月 1–3 日與 17 日包場時休息，其他日子 12:00–24:00；今晚有開，18 日起再開。'),
+        ('韓亞的變動今晚要注意什麼？',
+         '家庭里程合併與漏登里程申請今天 18:00 截止，星空聯盟會籍今晚 23:59 結束；12 月 17 日 '
+         '00:00 至 18 日 14:00，酬賓機票、升等、Cash & Miles 與電子優惠券都不能出票。已開票的'
+         '照常搭乘，班號 17 日由 OZ 改 KE。'),
+        ('聖誕節哪裡有開？',
+         '首爾 18 處把 12 月 25 日公告為營業日，已核對的 109 處中沒有任何一處把這天列為公休；'
+         '宮殿依宮殿規則，休館日遇公休日改為開館。清單免費、不用註冊。'),
+        ('燈光要門票嗎？',
+         '不用。Seoul Light Gwanghwamun 與光化門市集免費、不用預約，直接走進廣場。只有首爾廣場'
+         '溜冰場收費 ₩1,000，12 月 18 日開幕。'),
         ('幾點去比較好？', '18:00 第一場光雕，光化門亮起的那一刻。平日 20:00 後最鬆，週五、週六晚上最擠，市集也開到 22:30。'),
-        (
-            '光雕每晚都有嗎？',
-            (
-            '每晚 18:00 起、每 30 分鐘一場、一晚 10 場、最後一場 22:30 — 但只到 1 月 3 日。1 月 4 日至 10 '
-            '日只剩燈光雕塑與市集。'
-            )
-        ),
-        (
-            '看完怎麼回家？',
-            (
-            '地鐵開到約午夜。之後可搭臨時計程車站（12/17、18、24 的 '
-            '23:30–01:00，首爾站、龍山、江南、水西），或貓頭鷹公車（週二至週六）。'
-            )
-        ),
-        (
-            '公車真的開到 01:00 嗎？',
-            (
-            '12 月 17 日至 31 日是的：經過 11 個樞紐的 87 條路線，末班車在 01:00 前抵達樞紐站。週日與公休日沒有，且延長從 17 '
-            '日才開始。'
-            )
-        ),
-        ('計程車可以刷卡嗎？', '首爾計程車幾乎都能刷卡，跳表就是車資。喊價或超過跳表，是首爾市取締到 12 月 26 日的對象：記下車號打 120。'),
-        (
-            '這種天氣值得出門嗎？',
-            '去廣場值得：毛毛雨很弱、偶爾會停，燈光不受天空影響，白天 8°C 在 12 月算溫和。真正的雨在週三，那天市場與展望台是不淋雨的選擇。'
-        ),
-        (
-            '鐵路罷工還在嗎？',
-            (
-            '沒有。原定 12 月 10 日的罷工在 12 月 9 日 23:55 取消，之後所有列車照正常時刻行駛；12 月 14 '
-            '日倉洞以北的1號線事故也在當晚修復。工會 12 月 21 至 23 日表決協議，仍可能有新公告，屆時會放在這頁。'
-            )
-        ),
-        (
-            '入境韓國需要 K-ETA 嗎？',
-            (
-            '適用暫時免簽的國家不需要，免簽已由法務部於 11 月 23 日延長至 2027 年 12 月 31 日。沒有 K-ETA 入境者，須在抵達前 '
-            '3 天內提交 e-Arrival Card；有效的 K-ETA 可替代。'
-            )
-        ),
-        ('下雨或下雪怎麼辦？', '燈光照常，計程車站在雨雪天也運作。市集在戶外；清溪川的拱廊與市廳展望台是不淋雨的選擇。'),
+        ('光雕每晚都有嗎？',
+         '每晚 18:00 起、每 30 分鐘一場、一晚 10 場、最後一場 22:30 — 但只到 1 月 3 日。'
+         '1 月 4 日至 10 日只剩燈光雕塑與市集。'),
+        ('看完怎麼回家？',
+         '地鐵開到約午夜。之後可搭臨時計程車站（12/17、18、24 的 23:30–01:00，首爾站、龍山、'
+         '江南、水西），或貓頭鷹公車（週二至週六）。'),
+        ('公車真的開到 01:00 嗎？',
+         '12 月 17 日至 31 日是的：經過 11 個樞紐的 87 條路線，末班車在 01:00 前抵達樞紐站。'
+         '週日與公休日沒有，且延長從 17 日才開始。'),
+        ('這種天氣值得出門嗎？',
+         '去廣場值得，帶把傘：燈光不受天空影響，市集的攤位有遮雨。想不淋雨，就選宮殿室內、'
+         '國立中央博物館（週三到 21:00）與國立現代美術館首爾（到 21:00，18:00 後免費）。'),
+        ('鐵路罷工還在嗎？',
+         '沒有。原定 12 月 10 日的罷工在 12 月 9 日 23:55 取消，之後所有列車照正常時刻行駛。'
+         '工會 12 月 21 至 23 日表決協議，仍可能有新公告，屆時會放在這頁。'),
+        ('入境韓國需要 K-ETA 嗎？',
+         '適用暫時免簽的國家不需要，免簽已由法務部於 11 月 23 日延長至 2027 年 12 月 31 日。'
+         '沒有 K-ETA 入境者，須在抵達前 3 天內提交 e-Arrival Card；有效的 K-ETA 可替代。'),
+        ('下雨或下雪怎麼辦？', '燈光照常，計程車站雨雪天也運作。市集在戶外但攤位有遮雨；清溪川的拱廊與市廳展望台是不淋雨的選擇。'),
     ],
     'src_h': '資料來源',
     'src': [
-        (
-            '12/15',
-            '釜山設施公團 — 札嘎其市場',
-            'https://www.bisco.or.kr/jagalchimarket/sub/sub02/sub02_1/',
-            '1 樓水產市場與 2 樓生魚片中心每月第 1、3、5 個星期二定休；市場營業 05:00–22:00'
-        ),
-        (
-            '12/15',
-            'Visit Busan（釜山觀光）',
-            'https://www.visitbusan.net/index.busan?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=412',
-            '每月第 1、3、5 個星期二休市，05:00–22:00；地址（札嘎其海岸路 52）與電話 051-245-2594'
-        ),
-        (
-            '12/15',
-            'Visit Jeju（濟州觀光）',
-            'https://www.visitjeju.net/',
-            '達朗希嶽與岳的入山公告；步道 12 月 16 日重開'
-        ),
-        (
-            '10/22',
-            '韓國山林廳 公告 2026-418 號',
-            'https://www.forest.go.kr/',
-            '2026 年秋季山火警戒期為 11 月 1 日至 12 月 15 日（45 天），封閉步道禁止入山'
-        ),
-        (
-            '12/10 16:44',
-            '首爾市 — naesohnan',
-            'https://mediahub.seoul.go.kr/archives/2020319',
-            (
-            'Seoul Light Gwanghwamun 12/11–1/10、18:00–23:00；光雕 18:00 起每 30 分鐘、每晚 10 '
-            '場、最後 22:30，僅到 1/3；市廳展望台夜間開放 12/11–2/9，含週日'
-            )
-        ),
-        (
-            '12/10 16:08',
-            '首爾市 — naesohnan',
-            'https://mediahub.seoul.go.kr/archives/2020321',
-            (
-            '年末深夜方案：加開 1,000 輛計程車、四個車站臨時計程車站 23:30–01:00（12/11、17、18、24）、87 條路線 '
-            '17–31 日開到 01:00、貓頭鷹公車 140 增至 168 輛、超收取締 12/7–26'
-            )
-        ),
-        (
-            '12/10',
-            '首爾冬季慶典',
-            'https://english.seoul.go.kr/2026-seoul-winter-festival/',
-            '七個場地與日期；光化門市集 17:30–22:00，週五、六到 22:30'
-        ),
-        (
-            '12/10',
-            '首爾冬季慶典 — 節目',
-            'https://winterfestival.co.kr/en/program-festivals',
-            '各場地官方時間（燈光 18:00–23:00）與滑冰場 ₩1,000 入場費'
-        ),
-        (
-            '{src_short}, {time}',
-            'Apple Weather',
-            'https://developer.apple.com/weatherkit/data-source-attribution/',
-            '今日首爾預報：多雲，最高 8°C、最低 3°C，時有毛毛雨，週三有雨'
-        ),
-        (
-            '11/23',
-            'K-ETA 入口網站 — 法務部',
-            'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
-            'K-ETA 暫時免簽延長至 2027 年 12 月 31 日；無 K-ETA 入境者的 e-Arrival Card'
-        ),
-        (
-            '11/5',
-            '韓國觀光公社',
-            'https://english.visitkorea.or.kr/',
-            (
-            'App 叫車機場計程車 30% 折扣，2026 年 11 月 5 日至 12 月 31 日；k.ride 或 '
-            'GoHanpass，優惠碼在七處「Ride App Pickup」指示牌上'
-            )
-        ),
+        ('12/16', 'Visit Jeju — 姊妹麵條', 'https://www.visitjeju.net/',
+         '每週三定休；09:00–18:00、休息 14:30–16:10、最後點餐 17:50 — 休息當天 12 月 16 日'
+         '上午查閱'),
+        ('12/16', '濟州地圖（jejumap.kr）', 'https://www.jejumap.kr/', '同樣的營業時間與週三休息，同一天上午確認'),
+        ('12/16', '首爾釀酒廠', 'https://www.seoulbrewery.com/',
+         '官方 12 月臨時休店（1–3 日與 17 日），以及沒有固定公休日、12:00–24:00 的 Taproom'),
+        ('12/10 16:44', '首爾市 — naesohnan', 'https://mediahub.seoul.go.kr/archives/2020319',
+         'Seoul Light Gwanghwamun 12/11–1/10、18:00–23:00；光雕 18:00 起每 30 分鐘、每晚 10 '
+         '場、最後 22:30，僅到 1/3；市廳展望台夜間開放 12/11–2/9，含週日'),
+        ('12/10 16:08', '首爾市 — naesohnan', 'https://mediahub.seoul.go.kr/archives/2020321',
+         '年末深夜方案：加開 1,000 輛計程車、四個車站臨時計程車站 23:30–01:00（12/11、17、18、'
+         '24）、87 條路線 17–31 日開到 01:00、貓頭鷹公車 140 增至 168 輛、超收取締 12/7–26'),
+        ('12/10', '首爾冬季慶典', 'https://english.seoul.go.kr/2026-seoul-winter-festival/',
+         '七個場地與日期；光化門市集 17:30–22:00，週五、六到 22:30'),
+        ('12/10', '首爾冬季慶典 — 節目', 'https://winterfestival.co.kr/en/program-festivals',
+         '各場地官方時間（燈光 18:00–23:00）與滑冰場 ₩1,000 入場費'),
+        ('{src_short}, {time}', 'Apple Weather',
+         'https://developer.apple.com/weatherkit/data-source-attribution/',
+         '今日首爾預報：早上到夜裡有雨、最高 6°C・最低 4°C、降雨機率 99%、週四毛毛雨'),
+        ('12/9', '宮殿・王陵管理團', 'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+         '首爾 18 處 12 月 25 日清單的依據 — 宮殿休館規則與公休日例外'),
+        ('12/4', '大韓航空 — 公告', 'https://www.koreanair.com/',
+         '12 月 17 日整合：12 月 16 日里程截止、38 小時凍結、OZ 改 KE、仁川 T2 報到列變更'),
+        ('11/23', 'K-ETA 入口網站 — 法務部',
+         'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
+         'K-ETA 暫時免簽延長至 2027 年 12 月 31 日；無 K-ETA 入境者的 e-Arrival Card'),
+        ('11/5', '韓國觀光公社', 'https://english.visitkorea.or.kr/',
+         'App 叫車機場計程車 30% 折扣，2026 年 11 月 5 日至 12 月 31 日；k.ride 或 GoHanpass，'
+         '優惠碼在七處「Ride App Pickup」指示牌上'),
     ],
     'foot': ('Korea Travel Bible · 免費、免註冊，本頁沒有任何聯盟行銷連結。'
              '若與市府或主辦單位的公告不同，以他們為準。'),
@@ -1520,36 +1496,42 @@ PAGES['tw'] = {
 
 PAGES['cn'] = {
     'path': 'cn/alerts/index.html', 'lang_attr': 'zh-CN', 'locale': 'zh_CN',
-    'title': '札嘎其市场今日休市，达朗希岳明日重开',
-    'desc': '釜山札嘎其市场今（15）日为定期休市，16 日 05:00 重开；济州达朗希岳今日为入山管制最后一天，明日重开。首尔 8°C、时有毛毛雨，周三转雨。',
-    'kicker': 'Korea Travel Bible · 韩国交通提醒',
-    'h1': '{cjk_day}首尔：釜山鱼市场今日休市，济州岳明日重开',
-    'sub': (
-    '{cjk_date} {time}（韩国时间）核对。今天影响行程的日期信息有两件。釜山札嘎其市场的 1 楼水产市场与 2 楼生鱼片中心，每月第 1、3、5 '
-    '个星期二为定期休市，12 月 15 日正是第三个星期二，全日休市；12 月 16 日（周三）05:00 重开，下次休市为 12 月 29 '
-    '日。建筑外围的街边摊与店家有各自的营业时间，可能照常营业。济州方面，今天是秋季山火警戒期的最后一天，达朗希岳自 11 月 1 日起入山管制，明天 12 月 '
-    '16 日恢复开放（出发前请以 Visit Jeju 或济州观光信息中心 064-740-6000 确认）。首尔多云，白天 8°C、清晨 3°C、晚上 '
-    '5–6°C，时有毛毛雨；真正下雨在周三（89%）与周四（91%）。日落 17:14，光化门灯光今晚照旧在入夜后点亮。'
+    'title': '济州面店今休、圣水酿酒厂明日休',
+    'desc': (
+    '济州姊妹面条今（16）日定休，明日 09:00 重开；首尔酿酒厂圣水 17 日全层包场歇店。'
+    '首尔有雨 6/4°C，韩亚里程手续今晚 18:00 截止。'
     ),
-    'badge': '今日 — 札嘎其休市／达朗希岳 16 日重开',
+    'kicker': 'Korea Travel Bible · 韩国交通提醒',
+    'h1': '{cjk_day}首尔：济州面店今休，圣水酿酒厂明日休',
+    'sub': (
+    '{cjk_date} {time}（韩国时间）核对。已核对的 109 处里，今天只有一处休息：济州市汉谷岩路'
+    '的猪肉汤面店「姊妹面条」每周三定休，12 月 17 日（周四）09:00 重开（09:00–18:00，'
+    '休息 14:30–16:10，最后点餐 17:50，下次休息 12 月 23 日）。明天的提醒在首尔：首尔酿酒厂'
+    '圣水的 Taproom 12 月 17 日（周四）全层包场歇店，18 日回来。同一天韩亚航空变成大韩航空，'
+    '所以截止就在今晚 — 家庭里程合并与漏登里程申请今天 18:00 截止，星空联盟会籍今晚 23:59 '
+    '结束。首尔一整天有雨：早上到夜里，最高 6°C、清晨 4°C、入夜 5°C，降雨概率 99%；周四'
+    '早上仍有雨、夜里转干。日落 17:15，光化门灯光今晚照旧在暗下来的天空里亮起。'
+    ),
+    'badge': '今日 — 济州面店休市 · 圣水酿酒厂 17 日休',
     'calm': True,
     'status_b': (
-    '今天有两处闭市，明天都会重开：釜山札嘎其市场为每月第 1、3、5 个星期二的定期休市，12 月 16 日 05:00 '
-    '重开；济州达朗希岳今天是秋季山火警戒期的最后一天，16 日起恢复入山。冬季行程一切照旧 — 光化门灯光与市集每晚到 1 月 10 日、首尔广场滑冰场 12 月 '
-    '18 日开幕、12 月 17 日起末班公交延到 01:00。12 月 14 日放鹤的1号线事故已结束，当晚 21:11 起恢复正常行驶。'
+    '今天一处休息、明天一处休息，两处都在一天内回来：济州市的姊妹面条每周三定休，17 日 '
+    '09:00 开门；首尔酿酒厂圣水的 Taproom 12 月 17 日（周四）全层包场歇店。冬季行程一切'
+    '照旧 — 光化门灯光与市集每晚到 1 月 10 日、首尔广场滑冰场 12 月 18 日（周五）开幕、'
+    '深夜公交与临时出租车站 17 日起。12 月 14 日的 1 号线事故已过两天，列车一直正常运行。'
     ),
     'status_rows': [
-        ('札嘎其（今日）', '全日休市 — 1 楼水产市场与 2 楼生鱼片中心，第 1、3、5 个星期二定期休市；16 日 05:00 重开，下次 29 日'),
-        ('达朗希岳', '今日禁止入山。秋季山火警戒期（11/1–12/15）最后一天，16 日起可上山'),
-        ('首尔天气', '多云，最高 8°C、清晨 3°C、晚上 5–6°C，时有毛毛雨（35%）；周三有雨（89%）'),
-        ('1号线', '12/14 21:11 起恢复正常，仓洞至议政府 7 站全部恢复停靠'),
+        ('今日 面店', '全天休息。济州市这家面店每周三定休；17 日 09:00 重开（最后点餐 17:50），下次休息 23 日'),
+        ('12/17 酿酒厂', '12 月 17 日（周四）全层包场歇店。没有固定公休日，平常 12:00–24:00，今晚开到午夜'),
+        ('首尔天气', '早上到夜里有雨，最高 6°C、清晨 4°C、入夜 5°C，降雨概率 99% — 带伞的一天；周四夜里转干'),
         (
-            '12/17 韩亚',
+            '12/16 韩亚',
             (
-            '航班号 OZ 改 KE。家族里程合并与补登里程 12/16 18:00 截止，星空联盟会籍 23:59 结束；奖励机票、升舱、Cash & '
-            'Miles 与韩亚电子优惠券 12/17 00:00 至 12/18 14:00 冻结 38 小时。'
+            '今晚就是截止：家庭里程合并与漏登里程申请 18:00 截止，星空联盟 23:59 结束。奖励机票、'
+            '升舱、Cash & Miles 与电子优惠券 12/17 00:00 至 12/18 14:00 冻结 38 小时。'
             )
         ),
+        ('12/25 圣诞', '首尔 18 处把 12 月 25 日公告为营业日；已核对的 109 处中没有任何一处把这天列为公休'),
         ('12/17 仁川T2', '真航空值机由 E 列移到 J 列，自助行李托运由 F 移到 L。'),
         ('12/18 滑冰', '首尔广场滑冰场 12 月 18 日（周五）10:00 开幕，₩1,000 含冰鞋与头盔，开到 2/9。'),
         (
@@ -1559,13 +1541,7 @@ PAGES['cn'] = {
             'Pickup」指示牌上。优惠券可能提前用完。'
             )
         ),
-        (
-            'K-ETA',
-            (
-            'K-ETA 暂时免签延长至 2027 年 12 月 31 日（法务部，11 月 23 日）。免签入境者仍须在抵达前 3 天内提交 '
-            'e-Arrival Card。'
-            )
-        ),
+        ('K-ETA', '暂时免签延长至 2027 年 12 月 31 日（法务部，11 月 23 日）。免签入境者仍须在抵达前 3 天内提交 e-Arrival Card。'),
         ('灯光', '12/11–1/10 每晚 18:00–23:00，免费'),
         ('光雕', '光化门每 30 分钟一场，18:00 起每晚 10 场，最后一场 22:30 — 仅到 1/3'),
         ('市集', '广场南侧，开到 22:00（周五、六 22:30），到 1/10'),
@@ -1575,54 +1551,66 @@ PAGES['cn'] = {
         ('其他线路', '正常 — 12/10 铁路罢工仍取消，工会 12/21–23 表决'),
     ],
     'go_h': '今天的两处，以及前后的几天',
-    'go_lead': '两处都不在首尔，明天都会重开；冬季行程其余一切照计划。',
+    'go_lead': '一处在济州市、一处在圣水，两边的休息都不超过一天；冬季行程其余一切照计划。',
     'go': [
         (
-            '札嘎其（釜山）',
+            '姊妹面条（济州市）',
             (
-            '市场建筑的 1 楼水产市场与 2 楼生鱼片中心，每月第 1、3、5 个星期二休市，12 月 15 '
-            '日是第三个星期二。今天仍吃得到：建筑外围的街道与路边摊有各自营业时间，市场外的餐厅多半有开。市场本身 16 日 05:00 回来，下次休市 '
-            '12 月 29 日。南浦站（1 号线）10 号出口步行约 7 分钟。'
+            '汉谷岩路的猪肉汤面店每周三休息，12 月 16 日正是周三。17 日 09:00 重开，'
+            '09:00–18:00，14:30–16:10 休息，最后点餐 17:50，下次休息 12 月 23 日。它是已核对 '
+            '109 处里今天唯一休息的地方，济州其他行程照常；排队最短的是开门后的第一个小时。'
             )
         ),
         (
-            '达朗希岳（济州）',
+            '首尔酿酒厂 圣水',
             (
-            '细花里上方的火山口，秋季山火警戒期（11 月 1 日至 12 月 15 日）禁止入山，今天是最后一天。12 月 16 日起步道重开 — '
-            '绕火山口一圈约 40 分钟，看得到汉拿山与东海岸的岳。早点去：山脚停车场很小，周末 09:00 前就满。711 路公交到细花里，再走 20 '
-            '分钟。'
+            '练兵场街的 Taproom 12 月 17 日（周四）全馆包场，因此全层歇店 — 也就是 Burberry '
+            '节庆接管结束的次日。它没有固定公休日，只在 12 月 1–3 日与 17 日包场时休息，其他'
+            '日子 12:00–24:00。今晚开到午夜，想在 17 日前或 18 日之后再去。'
             )
         ),
         (
             '今天在首尔',
             (
-            '广场不受影响：灯光 18:00–23:00、市集 17:30–22:00、市厅展望台周二开到 21:00。毛毛雨很弱，下午带把伞，入夜 '
-            '5–6°C 加件外套。'
+            '下雨：降雨概率 99%、6°C、入夜 5°C。广场还是可行（灯光 18:00–23:00、市集 '
+            '17:30–22:00），但今天不淋雨的选择更好：宫殿室内、国立中央博物馆（周三开到 '
+            '21:00）、国立现代美术馆首尔（到 21:00，18:00 后免费）、市厅展望台。日落 17:15。'
             )
         ),
-        ('明天 12 月 16 日', '两处都开了，但周三是下雨日（89%）：宫殿室内、市场、展望台或博物馆，比岳或屋顶平台舒服。'),
         (
-            '12 月 17 日起',
+            '明天 12 月 17 日',
             (
-            '首尔深夜方案启动 — 87 条线路末班公交 01:00、猫头鹰公交 168 辆、临时出租车站 '
-            '12/17、18、24；同一天韩亚并入大韩航空，奖励机票与升舱自 17 日 00:00 冻结到 18 日 14:00。'
+            '雨转为毛毛雨（6°C／2°C），夜里转干。酿酒厂歇店、韩亚变成大韩航空（航班号由 OZ 改 '
+            'KE）、首尔深夜方案启动：87 条线路末班公交 01:00，四个车站 23:30–01:00 设临时'
+            '出租车站。'
             )
         ),
-        ('12 月 14 日的1号线事故', '已结束。放鹤至仓洞间电车线修复，当晚 21:11 起恢复行驶，这页没有要你避开的区段。'),
-        ('要确认的话', '出发前看运营单位自己的页面 — 札嘎其看市场官网、岳看 Visit Jeju，都列在下面的「自己查」。'),
+        (
+            '12 月 18 日起',
+            (
+            '首尔广场滑冰场周五 10:00 开幕、₩1,000；天气真正转冷，周五 3°C、周六 1°C，'
+            '两晚都在冰点以下。'
+            )
+        ),
+        (
+            '要确认的话',
+            (
+            '面店看 Visit Jeju 的店家页、酿酒厂看官方公告、圣诞清单看宫殿的休馆规则 — '
+            '都列在下面的「自己查」。'
+            )
+        ),
     ],
     'tl_h': '灯光与市集的时间表',
     'tl': [
-        ('17:14', '日落。广场已被市集与店家灯光点亮，光化门 18:00 亮灯。'),
+        ('17:15', '日落。广场已被市集与店家灯光点亮，光化门 18:00 亮灯。'),
         ('17:30', '光化门市集在南侧开场：巨大圣诞树、手作杂货、美食。周五、六开到 22:30。'),
         ('18:00', '光化门灯光节亮灯：光化门第一场媒体立面演出，光雕同时点亮。'),
         ('18:00–22:30', '每 30 分钟一场，每晚 10 场，最后一场 22:30 开始。此演出只到 1/3。'),
-        ('21:00–22:00', '市厅天空观景台（8–9 层）周五、六开到 22:00，免费免预约，一层机器人咖啡旁'
+        ('21:00–22:00', '市厅天空观景台（8–9 层）免费免预约，周五、六开到 22:00，一层机器人咖啡旁'
                         '有专用电梯。'),
         ('22:30', '最后一场开演，市集收摊（周五、六）。'),
         ('23:00', '熄灯。地铁还在运行，末班车约在午夜前后。'),
-        ('23:30–01:00', '首尔站、龙山站、江南站、水西站设临时出租车候车点，有人引导，仅 12/17、18、24 三晚'
-                        '（开幕夜 12/11 已过）。'),
+        ('23:30–01:00', '首尔站、龙山站、江南站、水西站设临时出租车候车点，有人引导，仅 12/17、18、24 三晚。'),
         ('00:00–02:00', '夜猫子公交（N 字线路，周二至周六）整夜运行；12/17 起增 28 辆，集中在 '
                         '01:00–02:00。'),
         ('12/17–31', '经过 11 个据点的 87 条线路末班公交到 01:00（周日、公休日不延长）。'),
@@ -1644,8 +1632,8 @@ PAGES['cn'] = {
     ],
     'ok_h': '23:00 之后怎么回家',
     'ok': [
-        ('出租车点', '首尔站、龙山站、江南站、水西站，12/17、18、24 的 23:30–01:00。市政府与'
-                           '车队人员在现场维持排队秩序，下雨下雪也在不影响行车的范围内运营。'),
+        ('出租车站', '首尔站、龙山站、江南站、水西站，12/17、18、24 的 23:30–01:00。市政府与'
+                     '车队人员在现场维持排队秩序，下雨下雪也照常运营。'),
         ('出租车增量', '岁末夜晚追加 1,000 辆。周四、周五 22:00–02:00 的每小时平均从 11 月的 23,200 '
                        '辆提高到 24,200 辆。'),
         ('末班公交 01:00', '经过 11 个据点（弘大入口、江南站、钟路2街、永登浦、新村、驿三、汝矣岛、'
@@ -1653,44 +1641,31 @@ PAGES['cn'] = {
                            '不延长，照平常时刻。'),
         ('夜猫子公交', '深夜公交 14 条线路，12/17 起每晚 140 辆增为 168 辆（周二–六）。多出的 28 辆'
                        '集中在 01:00–02:00，普通公交末班之后仍有车。'),
-        ('按表收费', '首尔市 12/7–26 在明洞、弘大、江南等 6 个路段 17 处，15:00–01:00（周日除外）'
-                     '加强查处。向外籍乘客收取与计价器不符的金额是重点。请索取收据，有问题打 120'
-                     '（可英语）。'),
+        ('按表收费', '首尔市 12/7–26 在明洞、弘大、江南等 17 处，15:00–01:00（周日除外）加强查处'
+                     '超收、拒载与关灯挑客。请索取收据，有问题打 120（可英语）。'),
     ],
     'city_h': '出发前',
     'city_lead': '关于广场本身，四件值得知道的事。',
     'city': [
         ('免费', '灯光节与市集都免门票、免预约。唯一收费的是 12/18 起的首尔广场溜冰场 ₩1,000。'),
-        (
-            '怎么去',
-            (
-            '5 号线光化门站 9 号出口就在广场，7 号出口在广场南端；站内的獬豸庭园连通道从马路下方穿过，冷天很好用。3 号线景福宫站、1、2 '
-            '号线市厅站各一站。附近 109 处已核对地点都在同一张地图上。'
-            )
-        ),
+        ('怎么去', '5 号线光化门站 9 号出口就在广场，7 号出口在广场南端；站内的獬豸庭园连通道从'
+                   '马路下方穿过，下雨的晚上很好用。3 号线景福宫站、1、2 号线市厅站各一站。'
+                   '附近 109 处已核对地点都在同一张地图上。'),
         ('人潮', '周末晚上最挤，平日 20:00 后比较松。首尔市在数据门户公开光化门・德寿宫的实时拥挤度。'),
-        ('穿着', '晚上 5–6°C，午后小雨之后转干。广场没有遮挡，世宗大路的风会灌进来：保暖外套、手套、好站的鞋。'),
+        ('穿着', '晚上 5°C 而且下雨：防水外套、伞、手套、好站的鞋。广场没有遮蔽，世宗大路的风会灌进来。'),
     ],
-    'wx_h': '今日首尔：多云、8°C、毛毛雨',
+    'wx_h': '今日首尔：有雨、6°C',
     'wx_b': (
-    '整天多云。15:00 前后最暖 8°C，天亮前 3°C、晚上 5–6°C，下午时有毛毛雨，全日降水概率 '
-    '35%，没有大雨。周三是下雨日（雨，89%），周四也是（91%）；之后转晴变冷，周五 3°C、周六 1°C。日落 17:14、日出 '
-    '07:39，灯光今晚依旧在暗下来的天空里亮起。'
+    '白天到晚上都有雨。降雨概率 99%，15:00 前后最暖 6°C，天亮前 4°C、入夜 5°C。周四也是雨天'
+    '但比较轻：毛毛雨，6°C／2°C，夜里转干。之后天气真正转冷 — 周五 3°C、周六 1°C，两晚都在'
+    '冰点以下。日落 17:15、日出 07:40，灯光今晚依旧在暗下来的天空里亮起。'
     ),
     'act_h': '三种情况 — 现在怎么看',
     'act': [
-        (
-            '今天在首尔',
-            '广场一切照旧。灯光 18:00–23:00、市集 17:30–22:00、展望台到 21:00。乘 5 号线到光化门；下午备伞，晚上加外套。'
-        ),
-        (
-            '今天在釜山，市场',
-            '1 楼水产市场与 2 楼生鱼片中心今天休市。改去建筑外围的街道、路边摊与市场外餐厅；市场明天 05:00 回来，下次休市 12 月 29 日。'
-        ),
-        (
-            '明天在济州，岳',
-            '12 月 16 日起步道开放。09:00 前上山，带水与防风外套，火山口边风大；出发当天早上再看 Visit Jeju，干燥时地方管制可能延长。'
-        ),
+        ('今天在首尔', '雨天方案：灯光 18:00–23:00、市集 17:30–22:00、展望台到 21:00；宫殿室内与'
+                       '两座博物馆不淋雨。乘 5 号线到光化门，带伞与防水外套。'),
+        ('济州 面店', '今天休息。明天 09:00 回来，下次休息 12 月 23 日；今天改去济州市内的市场与海鲜店。'),
+        ('圣水 酿酒厂（明天）', '今晚开到午夜，12 月 17 日（周四）全天歇店。18 日 12:00 起再开。'),
     ],
     'free_h': '免费规划今晚',
     'free_lead': '免注册、免付费、免安装。',
@@ -1703,163 +1678,92 @@ PAGES['cn'] = {
     ],
     'chk_h': '自己确认',
     'chk': [
-        ('札嘎其市场', 'https://www.bisco.or.kr/jagalchimarket/', '釜山市场官网：楼层、营业时间与定期休市。'),
-        ('Visit Jeju — 达朗希岳', 'https://www.visitjeju.net/', '岳的介绍与目前入山公告。'),
-        ('韩国山林厅', 'https://www.forest.go.kr/', '山火警戒期与封闭步道地图，由制定期间的机关公布。'),
+        ('姊妹面条 — Visit Jeju', 'https://www.visitjeju.net/',
+         '店家页：每周三定休、09:00–18:00、休息 14:30–16:10、最后点餐 17:50。'),
+        ('首尔酿酒厂', 'https://www.seoulbrewery.com/',
+         '酿酒厂自己的公告：12 月临时歇店（1–3 日与 17 日）与 12:00–24:00 的 Taproom。'),
+        ('大韩航空 — 韩亚整合', 'https://www.koreanair.com/',
+         '12 月 17 日背后的航空公告：里程截止、38 小时冻结、OZ 改 KE。'),
+        ('宫殿 — 公休日规则', 'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+         '12 月 25 日清单的依据：休馆日遇公休日则开馆，改由之后第一个非公休日休馆。'),
         ('首尔冬季庆典', 'https://winterfestival.co.kr/en/', '官方节目与各场地时间。'),
-        (
-            'Seoul Light Gwanghwamun',
-            'https://www.seoullightgwanghwamun.com/en',
-            '庆典官网：作品与放映时间。'
-        ),
+        ('Seoul Light Gwanghwamun', 'https://www.seoullightgwanghwamun.com/en', '庆典官网：作品与放映时间。'),
         ('实时人流', 'https://data.seoul.go.kr/SeoulRtd/map', '首尔市光化门与德寿宫实时人流地图。'),
         ('KORAIL', 'https://www.korail.com/', '官方运行公告；客服 1588-7788，站务员可说英语。'),
-        ('TOPIS', 'https://topis.seoul.go.kr/', '公交到站、猫头鹰公交线路与交通状况，市交通中心。'),
+        ('TOPIS', 'https://topis.seoul.go.kr/', '公交到站、夜猫子公交线路与交通状况，市交通中心。'),
         ('首尔市（英文）', 'https://english.seoul.go.kr/', '市政府公告；120 可说英语，观光热线 1330 为 24 小时。'),
     ],
     'faq_h': '常见问题',
     'faq': [
-        (
-            '札嘎其市场今天有开吗？',
-            (
-            '没有。1 楼水产市场与 2 楼生鱼片中心每月第 1、3、5 个星期二休市，12 月 15 日正是 12 月的第三个星期二。12 月 16 '
-            '日（周三）05:00 重开，下次休市 12 月 29 日。建筑外围的店家与摊位有各自时间，可能照常营业。'
-            )
-        ),
-        (
-            '今天能上达朗希岳吗？',
-            (
-            '今天不行：秋季山火警戒期的入山管制到 12 月 15 日，步道 16 日重开。期间由韩国山林厅每年公告（2026 年为 11 月 1 日至 '
-            '12 月 15 日），干燥时地方政府可能延长局部管制，长途出发前请查 Visit Jeju 或 064-740-6000。'
-            )
-        ),
-        (
-            '灯光要门票吗？',
-            (
-            '不用。Seoul Light Gwanghwamun 与光化门市集免费、不用预约，直接走进广场。只有首尔广场滑冰场收费 ₩1,000，12 月 '
-            '18 日开幕。'
-            )
-        ),
+        ('姊妹面条今天有开吗？',
+         '没有。济州市这家面店每周三休息，12 月 16 日正是周三。12 月 17 日（周四）09:00 重开 — '
+         '09:00–18:00、14:30–16:10 休息、最后点餐 17:50 — 下次休息 12 月 23 日。排队最短的是 '
+         '10:00 之前。'),
+        ('圣水酿酒厂明天有开吗？',
+         '没有。首尔酿酒厂圣水 12 月 17 日（周四）全馆包场，全层歇店。它没有固定公休日，只在 '
+         '12 月 1–3 日与 17 日包场时休息，其他日子 12:00–24:00；今晚有开，18 日起再开。'),
+        ('韩亚的变动今晚要注意什么？',
+         '家庭里程合并与漏登里程申请今天 18:00 截止，星空联盟会籍今晚 23:59 结束；12 月 17 日 '
+         '00:00 至 18 日 14:00，奖励机票、升舱、Cash & Miles 与电子优惠券都不能出票。已出票的'
+         '照常乘机，航班号 17 日由 OZ 改 KE。'),
+        ('圣诞节哪里有开？',
+         '首尔 18 处把 12 月 25 日公告为营业日，已核对的 109 处中没有任何一处把这天列为公休；'
+         '宫殿按宫殿规则，休馆日遇公休日改为开馆。清单免费、不用注册。'),
+        ('灯光要门票吗？',
+         '不用。Seoul Light Gwanghwamun 与光化门市集免费、不用预约，直接走进广场。只有首尔广场'
+         '滑冰场收费 ₩1,000，12 月 18 日开幕。'),
         ('几点去比较好？', '18:00 第一场光雕，光化门亮起的那一刻。平日 20:00 后最松，周五、周六晚上最挤，市集也开到 22:30。'),
-        (
-            '光雕每晚都有吗？',
-            (
-            '每晚 18:00 起、每 30 分钟一场、一晚 10 场、最后一场 22:30 — 但只到 1 月 3 日。1 月 4 日至 10 '
-            '日只剩灯光雕塑与市集。'
-            )
-        ),
-        (
-            '看完怎么回家？',
-            (
-            '地铁开到约午夜。之后可搭临时出租车站（12/17、18、24 的 '
-            '23:30–01:00，首尔站、龙山、江南、水西），或猫头鹰公交（周二至周六）。'
-            )
-        ),
-        (
-            '公交真的开到 01:00 吗？',
-            (
-            '12 月 17 日至 31 日是的：经过 11 个枢纽的 87 条线路，末班车在 01:00 前抵达枢纽站。周日与公休日没有，且延长从 17 '
-            '日才开始。'
-            )
-        ),
-        ('出租车可以刷卡吗？', '首尔出租车几乎都能刷卡，跳表就是车费。议价或超过跳表，是首尔市取缔到 12 月 26 日的对象：记下车号打 120。'),
-        (
-            '这种天气值得出门吗？',
-            '去广场值得：毛毛雨很弱、偶尔会停，灯光不受天空影响，白天 8°C 在 12 月算温和。真正的雨在周三，那天市场与展望台是不淋雨的选择。'
-        ),
-        (
-            '铁路罢工还在吗？',
-            (
-            '没有。原定 12 月 10 日的罢工在 12 月 9 日 23:55 取消，之后所有列车按正常时刻运行；12 月 14 '
-            '日仓洞以北的1号线事故也在当晚修复。工会 12 月 21 至 23 日表决协议，仍可能有新公告，届时会放在这页。'
-            )
-        ),
-        (
-            '入境韩国需要 K-ETA 吗？',
-            (
-            '适用暂时免签的国家不需要，免签已由法务部于 11 月 23 日延长至 2027 年 12 月 31 日。没有 K-ETA 入境者，须在抵达前 '
-            '3 天内提交 e-Arrival Card；有效的 K-ETA 可替代。'
-            )
-        ),
-        ('下雨或下雪怎么办？', '灯光照常，出租车站雨雪天也运作。市集在户外；清溪川的拱廊与市厅展望台是不淋雨的选择。'),
+        ('光雕每晚都有吗？',
+         '每晚 18:00 起、每 30 分钟一场、一晚 10 场、最后一场 22:30 — 但只到 1 月 3 日。'
+         '1 月 4 日至 10 日只剩灯光雕塑与市集。'),
+        ('看完怎么回家？',
+         '地铁开到约午夜。之后可搭临时出租车站（12/17、18、24 的 23:30–01:00，首尔站、龙山、'
+         '江南、水西），或夜猫子公交（周二至周六）。'),
+        ('公交真的开到 01:00 吗？',
+         '12 月 17 日至 31 日是的：经过 11 个枢纽的 87 条线路，末班车在 01:00 前抵达枢纽站。'
+         '周日与公休日没有，且延长从 17 日才开始。'),
+        ('这种天气值得出门吗？',
+         '去广场值得，带把伞：灯光不受天空影响，市集的摊位有遮雨。想不淋雨，就选宫殿室内、'
+         '国立中央博物馆（周三到 21:00）与国立现代美术馆首尔（到 21:00，18:00 后免费）。'),
+        ('铁路罢工还在吗？',
+         '没有。原定 12 月 10 日的罢工在 12 月 9 日 23:55 取消，之后所有列车按正常时刻运行。'
+         '工会 12 月 21 至 23 日表决协议，仍可能有新公告，届时会放在这页。'),
+        ('入境韩国需要 K-ETA 吗？',
+         '适用暂时免签的国家不需要，免签已由法务部于 11 月 23 日延长至 2027 年 12 月 31 日。'
+         '没有 K-ETA 入境者，须在抵达前 3 天内提交 e-Arrival Card；有效的 K-ETA 可替代。'),
+        ('下雨或下雪怎么办？', '灯光照常，出租车站雨雪天也运作。市集在户外但摊位有遮雨；清溪川的拱廊与市厅展望台是不淋雨的选择。'),
     ],
     'src_h': '资料来源',
     'src': [
-        (
-            '12/15',
-            '釜山设施公团 — 札嘎其市场',
-            'https://www.bisco.or.kr/jagalchimarket/sub/sub02/sub02_1/',
-            '1 楼水产市场与 2 楼生鱼片中心每月第 1、3、5 个星期二定期休市；市场营业 05:00–22:00'
-        ),
-        (
-            '12/15',
-            'Visit Busan（釜山观光）',
-            'https://www.visitbusan.net/index.busan?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=412',
-            '每月第 1、3、5 个星期二休市，05:00–22:00；地址（札嘎其海岸路 52）与电话 051-245-2594'
-        ),
-        (
-            '12/15',
-            'Visit Jeju（济州观光）',
-            'https://www.visitjeju.net/',
-            '达朗希岳与岳的入山公告；步道 12 月 16 日重开'
-        ),
-        (
-            '10/22',
-            '韩国山林厅 公告 2026-418 号',
-            'https://www.forest.go.kr/',
-            '2026 年秋季山火警戒期为 11 月 1 日至 12 月 15 日（45 天），封闭步道禁止入山'
-        ),
-        (
-            '12/10 16:44',
-            '首尔市 — naesohnan',
-            'https://mediahub.seoul.go.kr/archives/2020319',
-            (
-            'Seoul Light Gwanghwamun 12/11–1/10、18:00–23:00；光雕 18:00 起每 30 分钟、每晚 10 '
-            '场、最后 22:30，仅到 1/3；市厅展望台夜间开放 12/11–2/9，含周日'
-            )
-        ),
-        (
-            '12/10 16:08',
-            '首尔市 — naesohnan',
-            'https://mediahub.seoul.go.kr/archives/2020321',
-            (
-            '年末深夜方案：加开 1,000 辆出租车、四个车站临时出租车站 23:30–01:00（12/11、17、18、24）、87 条线路 '
-            '17–31 日开到 01:00、猫头鹰公交 140 增至 168 辆、超收取缔 12/7–26'
-            )
-        ),
-        (
-            '12/10',
-            '首尔冬季庆典',
-            'https://english.seoul.go.kr/2026-seoul-winter-festival/',
-            '七个场地与日期；光化门市集 17:30–22:00，周五、六到 22:30'
-        ),
-        (
-            '12/10',
-            '首尔冬季庆典 — 节目',
-            'https://winterfestival.co.kr/en/program-festivals',
-            '各场地官方时间（灯光 18:00–23:00）与滑冰场 ₩1,000 入场费'
-        ),
-        (
-            '{src_short}, {time}',
-            'Apple Weather',
-            'https://developer.apple.com/weatherkit/data-source-attribution/',
-            '今日首尔预报：多云，最高 8°C、最低 3°C，时有毛毛雨，周三有雨'
-        ),
-        (
-            '11/23',
-            'K-ETA 门户 — 法务部',
-            'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
-            'K-ETA 暂时免签延长至 2027 年 12 月 31 日；无 K-ETA 入境者的 e-Arrival Card'
-        ),
-        (
-            '11/5',
-            '韩国观光公社',
-            'https://english.visitkorea.or.kr/',
-            (
-            'App 叫车机场出租车 30% 折扣，2026 年 11 月 5 日至 12 月 31 日；k.ride 或 '
-            'GoHanpass，优惠码在七处「Ride App Pickup」指示牌上'
-            )
-        ),
+        ('12/16', 'Visit Jeju — 姊妹面条', 'https://www.visitjeju.net/',
+         '每周三定休；09:00–18:00、休息 14:30–16:10、最后点餐 17:50 — 休息当天 12 月 16 日'
+         '上午查阅'),
+        ('12/16', '济州地图（jejumap.kr）', 'https://www.jejumap.kr/', '同样的营业时间与周三休息，同一天上午确认'),
+        ('12/16', '首尔酿酒厂', 'https://www.seoulbrewery.com/',
+         '官方 12 月临时歇店（1–3 日与 17 日），以及没有固定公休日、12:00–24:00 的 Taproom'),
+        ('12/10 16:44', '首尔市 — naesohnan', 'https://mediahub.seoul.go.kr/archives/2020319',
+         'Seoul Light Gwanghwamun 12/11–1/10、18:00–23:00；光雕 18:00 起每 30 分钟、每晚 10 '
+         '场、最后 22:30，仅到 1/3；市厅展望台夜间开放 12/11–2/9，含周日'),
+        ('12/10 16:08', '首尔市 — naesohnan', 'https://mediahub.seoul.go.kr/archives/2020321',
+         '年末深夜方案：加开 1,000 辆出租车、四个车站临时出租车站 23:30–01:00（12/11、17、18、'
+         '24）、87 条线路 17–31 日开到 01:00、夜猫子公交 140 增至 168 辆、超收取缔 12/7–26'),
+        ('12/10', '首尔冬季庆典', 'https://english.seoul.go.kr/2026-seoul-winter-festival/',
+         '七个场地与日期；光化门市集 17:30–22:00，周五、六到 22:30'),
+        ('12/10', '首尔冬季庆典 — 节目', 'https://winterfestival.co.kr/en/program-festivals',
+         '各场地官方时间（灯光 18:00–23:00）与滑冰场 ₩1,000 入场费'),
+        ('{src_short}, {time}', 'Apple Weather',
+         'https://developer.apple.com/weatherkit/data-source-attribution/',
+         '今日首尔预报：早上到夜里有雨、最高 6°C・最低 4°C、降雨概率 99%、周四毛毛雨'),
+        ('12/9', '宫殿・王陵管理团', 'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+         '首尔 18 处 12 月 25 日清单的依据 — 宫殿休馆规则与公休日例外'),
+        ('12/4', '大韩航空 — 公告', 'https://www.koreanair.com/',
+         '12 月 17 日整合：12 月 16 日里程截止、38 小时冻结、OZ 改 KE、仁川 T2 值机列变更'),
+        ('11/23', 'K-ETA 门户 — 法务部',
+         'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
+         'K-ETA 暂时免签延长至 2027 年 12 月 31 日；无 K-ETA 入境者的 e-Arrival Card'),
+        ('11/5', '韩国观光公社', 'https://english.visitkorea.or.kr/',
+         'App 叫车机场出租车 30% 折扣，2026 年 11 月 5 日至 12 月 31 日；k.ride 或 GoHanpass，'
+         '优惠码在七处「Ride App Pickup」指示牌上'),
     ],
     'foot': ('Korea Travel Bible · 免费、免注册，本页没有任何联盟推广链接。'
              '若与市府或主办方的公告不同，以他们为准。'),
@@ -1867,90 +1771,88 @@ PAGES['cn'] = {
 
 PAGES['es'] = {
     'path': 'es/alerts/index.html', 'lang_attr': 'es', 'locale': 'es_ES',
-    'title': 'Cierra el mercado de Jagalchi; Darangswi Oreum abre el 16',
+    'title': 'Fideos de Jeju cerrados hoy; la cervecería cierra el 17',
     'desc': (
-    'El mercado de Jagalchi, en Busan, cierra hoy (15 dic) y reabre el 16 a las '
-    '05:00; el oreum Darangswi, en Jeju, abre mañana. Seúl: 8 °C y llovizna.'
+    'Jamae Guksu, en Jeju, cierra hoy y abre mañana a las 09:00; Seoul Brewery Seongsu '
+    'cierra el 17. Seúl: lluvia, 6/4 °C. Millas de Asiana: 18:00.'
     ),
     'kicker': 'Korea Travel Bible · avisos de viaje',
     'h1': (
-    'Seúl, {es_day}: cierra el mercado de pescado de Busan y el oreum de Jeju abre '
-    'mañana'
+    'Seúl, {es_day}: un local de fideos de Jeju cierra hoy y una cervecería de Seúl '
+    'cierra mañana'
     ),
     'sub': (
-    'Revisado el {es_long}, {time} KST. Hoy hay dos cosas con fecha que cambian un '
-    'plan. En Busan, el mercado de pescado de Jagalchi —la nave de mariscos de la 1ª '
-    'planta y el centro de pescado crudo de la 2ª— cierra por su día de descanso, '
-    'que cae en el 1.º, 3.º y 5.º martes del mes, y reabre el miércoles 16 de '
-    'diciembre a las 05:00; el siguiente cierre es el 29 de diciembre, y las tiendas '
-    'de las calles de alrededor mantienen su propio horario. En Jeju, hoy es el '
-    'último día del periodo otoñal de vigilancia de incendios: Darangswi Oreum está '
-    'cerrado a los caminantes desde el 1 de noviembre y vuelve a abrir mañana, 16 de '
-    'diciembre —confirme en Visit Jeju o en el teléfono de turismo de Jeju '
-    '(064-740-6000) antes de conducir hacia el este de la isla—. Seúl está gris y '
-    'suave: 8 °C por la tarde, 3 °C al amanecer, 5–6 °C por la noche, llovizna a '
-    'ratos, y la primera lluvia seria llega el miércoles (89%) y el jueves (91%). El '
-    'sol se pone a las 17:14, así que las luces de Gwanghwamun siguen encendiéndose '
-    'con el cielo ya oscuro.'
+    'Revisado el {es_long}, {time} KST. De los 109 lugares comprobados solo uno está '
+    'cerrado hoy: Jamae Guksu, el local de fideos de cerdo en Hanggollam-gil, en la '
+    'ciudad de Jeju, que descansa todos los miércoles y vuelve a abrir el jueves 17 de '
+    'diciembre a las 09:00 (09:00–18:00, pausa de 14:30 a 16:10, último pedido 17:50; '
+    'siguiente cierre el 23 de diciembre). El aviso para mañana está en Seúl: el taproom '
+    'de Seoul Brewery en Seongsu cierra todas sus plantas el jueves 17 de diciembre por '
+    'un alquiler privado y vuelve el 18, y ese mismo día Asiana pasa a ser Korean Air, '
+    'así que los plazos vencen hoy: la acumulación familiar de millas y las millas sin '
+    'acreditar cierran a las 18:00 y la membresía de Star Alliance termina a las 23:59. '
+    'Seúl tiene un día de agua: lluvia de la mañana a la noche, 6 °C de máxima, 4 °C al '
+    'amanecer y 5 °C de noche, con un 99% de probabilidad; el jueves llueve por la mañana '
+    'y aclara de noche. El sol se pone a las 17:15, así que las luces de Gwanghwamun '
+    'siguen encendiéndose con el cielo ya oscuro.'
     ),
-    'badge': 'HOY — JAGALCHI CERRADO · OREUM ABRE EL 16',
+    'badge': 'HOY — FIDEOS DE JEJU CERRADOS · CERVECERÍA CIERRA EL 17',
     'calm': True,
     'status_b': (
-    'Hoy hay dos lugares cerrados y los dos vuelven mañana: el mercado de Jagalchi, '
-    'en Busan, descansa por su día libre y reabre a las 05:00 del 16 de diciembre, y '
-    'Darangswi Oreum, en Jeju, vive el último día de la restricción otoñal de '
-    'incendios y abre también el 16. Todo lo que trae el plan de invierno va según '
-    'lo previsto: las luces y el mercado de Gwanghwamun cada noche hasta el 10 de '
-    'enero, la pista de hielo de Seoul Plaza desde el 18 de diciembre y los últimos '
-    'autobuses a la 01:00 desde el 17. El accidente de la línea 1 en Banghak del 14 '
-    'de diciembre terminó: los trenes circulan con normalidad desde las 21:11 de esa '
-    'noche.'
+    'Hoy cierra un lugar y mañana otro, y los dos vuelven en un día: Jamae Guksu, en la '
+    'ciudad de Jeju, descansa por su miércoles habitual y abre a las 09:00 del 17, y el '
+    'taproom de Seoul Brewery en Seongsu cierra todo el jueves 17 de diciembre por un '
+    'alquiler privado. Todo lo que trae el plan de invierno va según lo previsto: las '
+    'luces y el mercado de Gwanghwamun cada noche hasta el 10 de enero, la pista de '
+    'hielo de Seoul Plaza desde el viernes 18 de diciembre y los últimos autobuses y las '
+    'paradas de taxi desde el 17. El accidente de la línea 1 del 14 de diciembre quedó '
+    'dos días atrás; desde entonces los trenes circulan con normalidad.'
     ),
     'status_rows': [
         (
-            'Jagalchi, hoy',
+            'Jamae Guksu, hoy',
             (
-            'Cerrado todo el día — la nave de mariscos de la 1ª planta y el centro '
-            'de pescado crudo de la 2ª cierran el 1.º, 3.º y 5.º martes; vuelve a '
-            'las 05:00 del 16, siguiente cierre el 29'
+            'Cerrado todo el día. El local de la ciudad de Jeju cierra todos los '
+            'miércoles; vuelve a las 09:00 del 17 (último pedido 17:50), siguiente '
+            'cierre el 23'
             )
         ),
         (
-            'Darangswi Oreum',
+            'Cervecería, 17 dic',
             (
-            'Cerrado a los caminantes hoy, último día del periodo otoñal de '
-            'incendios (1 nov – 15 dic); abre de nuevo el 16'
+            'Cerrada todas sus plantas el jueves 17 de diciembre por un alquiler '
+            'privado. Sin día de cierre regular: 12:00–24:00 el resto, y hoy abierta '
+            'hasta medianoche'
             )
         ),
         (
             'Seúl hoy',
             (
-            'Nublado, 8 °C de máxima y 3 °C al amanecer, 5–6 °C por la noche, '
-            'llovizna a ratos (35%); lluvia de verdad el miércoles (89%)'
+            'Lluvia de la mañana a la noche, 6 °C de máxima y 4 °C al amanecer, 5 °C de '
+            'noche, 99% — día de paraguas; aclara en la noche del jueves'
             )
         ),
         (
-            'Línea 1',
+            '16 dic Asiana',
             (
-            'Normal desde las 21:11 del 14 de diciembre: las siete estaciones entre '
-            'Changdong y Uijeongbu vuelven a tener tren'
+            'Hoy vencen los plazos: la acumulación familiar de millas y las millas sin '
+            'acreditar cierran a las 18:00, Star Alliance termina a las 23:59. Los '
+            'billetes premio, las mejoras, Cash & Miles y los e-cupones se congelan del '
+            '17 a las 00:00 al 18 a las 14:00 (38 horas).'
             )
         ),
         (
-            '17 dic Asiana',
+            '25 dic Navidad',
             (
-            'En dos días los vuelos OZ pasan a KE. La acumulación familiar de millas '
-            'y las reclamaciones cierran el 16 a las 18:00, Star Alliance termina a '
-            'las 23:59, y los billetes premio, las mejoras, Cash & Miles y los '
-            'e-cupones de Asiana se congelan del 17 a las 00:00 al 18 a las 14:00 '
-            '(38 horas).'
+            '18 lugares de Seúl publican el 25 de diciembre como día abierto, y ninguno '
+            'de los 109 comprobados lo marca como día de cierre'
             )
         ),
         (
             '17 dic Incheon T2',
             (
-            'El check-in de Jin Air pasa de la fila E a la J, y la entrega de '
-            'equipaje automática de la F a la L.'
+            'El check-in de Jin Air pasa de la fila E a la J, y la entrega de equipaje '
+            'automática de la F a la L.'
             )
         ),
         (
@@ -1963,17 +1865,17 @@ PAGES['es'] = {
         (
             '31 dic taxi del aeropuerto',
             (
-            '30% de descuento en viajes pedidos por app desde siete aeropuertos '
-            'hasta el 31 de diciembre: k.ride o GoHanpass, el código en el cartel '
-            'del punto Ride App Pickup. Los cupones pueden agotarse antes.'
+            '30% de descuento en viajes pedidos por app desde siete aeropuertos hasta '
+            'el 31 de diciembre: k.ride o GoHanpass, el código en el cartel del punto '
+            'Ride App Pickup. Los cupones pueden agotarse antes.'
             )
         ),
         (
             'K-ETA',
             (
-            'La exención temporal llega ahora al 31 de diciembre de 2027 (Ministerio '
-            'de Justicia, 23 de noviembre). Entrar sin ella sigue exigiendo una '
-            'e-Arrival card en los tres días previos a la llegada.'
+            'La exención temporal llega ahora al 31 de diciembre de 2027 (Ministerio de '
+            'Justicia, 23 de noviembre). Entrar sin ella sigue exigiendo una e-Arrival '
+            'card en los tres días previos a la llegada.'
             )
         ),
         ('Luces', '11 dic – 10 ene, cada noche 18:00–23:00, gratis'),
@@ -1987,276 +1889,273 @@ PAGES['es'] = {
         (
             'Mercado',
             (
-            'lado sur de la plaza, hasta las 22:00 (viernes y sábado 22:30), hasta '
-            'el 10 de enero'
+            'lado sur de la plaza, hasta las 22:00 (viernes y sábado 22:30), hasta el 10 '
+            'de enero'
             )
         ),
         ('Entrada', 'sin entrada, sin reserva, sin app: la plaza es de cualquiera'),
         (
             'Paradas de taxi',
             (
-            '23:30–01:00 en la estación de Seúl, Yongsan, Gangnam y Suseo — 17, 18 y '
-            '24 de diciembre'
+            '23:30–01:00 en la estación de Seúl, Yongsan, Gangnam y Suseo — 17, 18 y 24 '
+            'de diciembre'
             )
         ),
-        (
-            'Último bus',
-            '01:00 en 87 rutas desde el 17 de diciembre — no los domingos ni festivos'
-        ),
+        ('Último bus', '01:00 en 87 rutas desde el 17 — no los domingos ni festivos'),
         (
             'Resto de la red',
-            (
-            'normal: la huelga del 10 de diciembre sigue desconvocada y el sindicato '
-            'vota del 21 al 23'
-            )
+            'normal — la huelga del 10 dic sigue desconvocada, el voto sindical es 21–23 dic'
         ),
     ],
     'go_h': 'Los dos lugares de hoy y los días de alrededor',
     'go_lead': (
-    'Ninguno está en Seúl y los dos abren mañana. El resto del calendario de '
-    'invierno va como estaba.'
+    'Uno está en la ciudad de Jeju y otro en Seongsu, y ningún cierre dura más de un '
+    'día. El resto del calendario de invierno va según lo previsto.'
     ),
     'go': [
         (
-            'Jagalchi, Busan',
+            'Jamae Guksu, ciudad de Jeju',
             (
-            'La nave de mariscos de la 1ª planta y el centro de pescado crudo de la '
-            '2ª cierran el 1.º, 3.º y 5.º martes de cada mes, y el 15 de diciembre '
-            'es el tercero. Se puede comer igual: las calles alrededor del edificio '
-            'y los puestos de fuera tienen su propio horario, y casi todos los '
-            'restaurantes de fuera del mercado abren. El mercado vuelve a las 05:00 '
-            'del 16 y el siguiente cierre es el 29 de diciembre. La estación de '
-            'Nampo (línea 1), salida 10, queda a unos 7 minutos a pie.'
+            'El local de fideos de cerdo en Hanggollam-gil cierra todos los miércoles, y '
+            'el 16 de diciembre es miércoles. Reabre a las 09:00 del 17 con horario '
+            '09:00–18:00, pausa de 14:30 a 16:10 y último pedido a las 17:50; el '
+            'siguiente cierre es el 23 de diciembre. Es el único de los 109 lugares '
+            'comprobados cerrado hoy, así que el resto de tu lista de Jeju está abierto '
+            'como siempre; la cola es más corta en la primera hora.'
             )
         ),
         (
-            'Darangswi Oreum, Jeju',
+            'Seoul Brewery, Seongsu',
             (
-            'El cráter sobre Sehwa-ri ha estado cerrado a los caminantes durante el '
-            'periodo otoñal de vigilancia de incendios (1 de noviembre – 15 de '
-            'diciembre), que acaba hoy. Desde el 16 de diciembre el sendero vuelve a '
-            'abrir: 40 minutos por el borde, con el Hallasan y los oreum de la costa '
-            'este a la vista. Vaya temprano: el aparcamiento de abajo es pequeño y '
-            'los fines de semana se llena a las 09:00. El bus 711 llega a Sehwa-ri y '
-            'desde allí son 20 minutos a pie.'
+            'El taproom de Yeonmujang-gil cierra todas sus plantas el jueves 17 de '
+            'diciembre por un alquiler privado del edificio completo, el día después de '
+            'que acabe el takeover festivo de Burberry. No tiene día de cierre regular: '
+            'solo cierra por los alquileres privados del 1 al 3 y del 17 de diciembre, y '
+            'el resto de días abre 12:00–24:00. Hoy está abierto hasta medianoche; ve '
+            'antes del 17 o a partir del 18.'
             )
         ),
         (
-            'Si está en Seúl hoy',
+            'Si estás en Seúl hoy',
             (
-            'La plaza no cambia: luces 18:00–23:00, mercado 17:30–22:00, el '
-            'observatorio de City Hall abierto hasta las 21:00 un martes. La '
-            'llovizna es fina: paraguas para la tarde y una capa de abrigo para los '
-            '5–6 °C de la noche.'
+            'Llueve: 99%, 6 °C, 5 °C de noche. La plaza sigue funcionando —luces '
+            '18:00–23:00, mercado 17:30–22:00—, pero hoy son mejores los planes secos: '
+            'las salas de los palacios, el Museo Nacional (hasta las 21:00 los '
+            'miércoles), el MMCA Seúl (hasta las 21:00, gratis desde las 18:00) y el '
+            'mirador del Ayuntamiento. El sol se pone a las 17:15.'
             )
         ),
         (
-            'Mañana, 16 de diciembre',
+            'Mañana, 17 de diciembre',
             (
-            'Los dos lugares abren, pero el miércoles es el día de agua (lluvia, '
-            '89%): una sala de palacio, un mercado, el observatorio o un museo '
-            'funcionan mejor que un oreum o una azotea.'
+            'La lluvia pasa a llovizna (6 °C / 2 °C) y aclara de noche. La cervecería '
+            'está cerrada, Asiana pasa a ser Korean Air con los números de vuelo de OZ a '
+            'KE, y empieza el plan de madrugada: último autobús a la 01:00 en 87 rutas y '
+            'paradas de taxi 23:30–01:00 en cuatro estaciones.'
             )
         ),
         (
-            'Desde el 17 de diciembre',
+            'Desde el 18 de diciembre',
             (
-            'Arranca el plan nocturno de la ciudad —último bus a la 01:00 en 87 '
-            'rutas, 168 buses búho, paradas de taxi temporales el 17, 18 y 24 de '
-            'diciembre— y ese mismo día Asiana pasa a Korean Air, así que los '
-            'billetes premio y las mejoras se congelan de las 00:00 del 17 a las '
-            '14:00 del 18.'
-            )
-        ),
-        (
-            'El accidente de la línea 1 del 14 de diciembre',
-            (
-            'Terminó. La catenaria entre Banghak y Changdong se reparó y los trenes '
-            'volvieron a circular desde las 21:11 de esa noche; nada en esta página '
-            'le pide evitar la línea.'
+            'La pista de hielo de Seoul Plaza abre el viernes a las 10:00 por ₩1,000, y '
+            'el aire se vuelve frío de verdad: 3 °C el viernes y 1 °C el sábado, las dos '
+            'noches bajo cero.'
             )
         ),
         (
             'Dónde comprobarlo',
             (
-            'en la página del propio operador antes de salir: la web del mercado de '
-            'Busan para Jagalchi y Visit Jeju para el oreum, ambas enlazadas en '
-            'Compruebe usted mismo.'
+            'La ficha de Visit Jeju del local, el aviso propio de la cervecería para el '
+            '17 y la regla de palacios detrás de la lista de Navidad: todo enlazado en '
+            'Compruébalo tú.'
             )
         ),
     ],
-    'tl_h': 'Las luces y el mercado, hora a hora',
+    'tl_h': 'Las luces y el mercado, hora por hora',
     'tl': [
-        ('17:14', 'Atardecer. El mercado y los escaparates ya iluminan la plaza; la puerta se enciende '
-                  'a las 18:00.'),
-        ('17:30', 'Abre el mercado en el lado sur: el árbol gigante, artesanía y comida. Viernes y '
-                  'sábado hasta las 22:30.'),
-        ('18:00', 'Se encienden las luces: primer pase de fachada sobre la puerta y encendido de las '
-                  'esculturas.'),
-        ('18:00–22:30', 'Un pase cada 30 minutos, diez por noche, el último a las 22:30. Solo hasta el '
-                        '3 de enero.'),
-        ('21:00–22:00', 'El mirador del Ayuntamiento (plantas 8 y 9) abre hasta las 22:00 viernes y '
-                        'sábado, gratis y sin reserva, ascensor junto a la cafetería de robots.'),
+        ('17:15', 'Se pone el sol. El mercado y los escaparates ya iluminan la plaza; la puerta se '
+                  'enciende a las 18:00.'),
+        ('17:30', 'Abre el mercado de Gwanghwamun en el lado sur: el árbol de Navidad gigante, '
+                  'artesanía y comida. Viernes y sábado hasta las 22:30.'),
+        ('18:00', 'Se encienden las luces: primer pase de la fachada en la puerta y las esculturas '
+                  'de luz.'),
+        ('18:00–22:30', 'Un pase cada 30 minutos, diez por noche, el último a las 22:30. La fachada '
+                        'solo hasta el 3 de enero.'),
+        ('21:00–22:00', 'El mirador del Ayuntamiento, plantas 8 y 9: gratis, sin reserva, hasta las '
+                        '22:00 viernes y sábado, ascensor junto a la cafetería robot de la planta '
+                        'baja.'),
         ('22:30', 'Empieza el último pase y cierra el mercado (viernes y sábado).'),
-        ('23:00', 'Se apagan las luces. El metro sigue: últimos trenes hacia medianoche.'),
-        ('23:30–01:00', 'Paradas de taxi en Seúl, Yongsan, Gangnam y Suseo, con personal en el sitio — '
-                        'solo los días 17, 18 y 24 de diciembre.'),
-        ('00:00–02:00', 'Autobuses búho (rutas N, de martes a sábado) toda la noche; desde el 17 de '
-                        'diciembre, 28 más entre la 01:00 y las 02:00.'),
-        ('17–31 dic', 'Último autobús a la 01:00 en 87 rutas por 11 puntos, salvo domingos y festivos.'),
+        ('23:00', 'Se apagan. El metro sigue y los últimos trenes salen hacia medianoche.'),
+        ('23:30–01:00', 'Paradas de taxi en la estación de Seúl, Yongsan, Gangnam y Suseo, con personal '
+                        'en el sitio: solo el 17, 18 y 24 de diciembre.'),
+        ('00:00–02:00', 'Los autobuses búho (rutas N, de martes a sábado) circulan toda la noche, y desde '
+                        'el 17 de diciembre hay 28 más en la hora de 01:00 a 02:00.'),
+        ('17–31 dic', 'Último autobús urbano a la 01:00 en 87 rutas por 11 nodos, salvo domingos y '
+                      'festivos.'),
     ],
     'aff_h': 'Qué hay y dónde',
     'aff_lead': 'Un festival, siete sedes, del 11 de diciembre al 31 de enero. Estas cinco están a '
-                'menos de 20 minutos a pie de la plaza.',
+                '20 minutos a pie de la plaza.',
     'aff': [
         ('Seoul Light Gwanghwamun', 'La puerta de Gwanghwamun y el lado norte de la plaza, 11 dic – '
-                                    '10 ene, 18:00–23:00. Seis obras de fachada creadas para el '
-                                    'tejado y las puertas del monumento por artistas coreanos e '
-                                    'internacionales, y una exposición de esculturas de luz. Tema: '
-                                    '«Yunseul, la superficie del tiempo», luz sobre el agua.'),
-        ('Mercado de Gwanghwamun', 'Lado sur de la plaza y la franja del parque Sejongno, 11 dic – '
-                                   '10 ene, 17:30–22:00, hasta las 22:30 viernes y sábado. Un pueblo '
-                                   'de Papá Noel en torno a un árbol gigante: artesanía de pequeños '
-                                   'talleres, comida de temporada y zonas para fotos.'),
+                                    '10 ene, 18:00–23:00. Seis obras de fachada hechas para el techo '
+                                    'y las puertas de la propia puerta por artistas coreanos e '
+                                    'internacionales, más una exposición de esculturas de luz. El '
+                                    'tema es «Yunseul, la superficie del tiempo»: luz sobre el agua.'),
+        ('Mercado de Gwanghwamun', 'El lado sur de la plaza y la franja del parque de Sejongno, 11 dic – '
+                                   '10 ene, 17:30–22:00, hasta las 22:30 viernes y sábado. Un pueblo de '
+                                   'Papá Noel alrededor de un árbol gigante: artesanía de pequeños '
+                                   'talleres, comida de temporada y zonas de foto.'),
         ('Mirador del Ayuntamiento', 'Plantas 8 y 9 del Ayuntamiento, gratis y sin reserva: hasta las '
                                      '21:00 de lunes a jueves, hasta las 22:00 viernes y sábado, y '
-                                     'abierto los domingos de 10:00 a 21:00 hasta el 9 de febrero. '
-                                     'Las luces se ven desde arriba.'),
-        ('Festival de farolillos', 'Arroyo Cheonggyecheon, 11 dic – 31 ene, 18:00–23:00, gratis. '
-                                   'Farolillos de papel hanji y esculturas de luz junto al agua, a '
-                                   'diez minutos a pie hacia el este.'),
-        ('Pista de hielo de Seoul Plaza', 'Seoul Plaza, del 18 de diciembre al 9 de febrero, ₩1.000 '
-                                          'con patines y casco; de 10:00 a 21:30 de domingo a jueves, '
-                                          'hasta las 00:30 viernes y sábado. Abre un viernes, una semana '
-                                          'después de las luces.'),
+                                     'abierto los domingos de 10:00 a 21:00 hasta el 9 de febrero. Las '
+                                     'luces vistas desde arriba.'),
+        ('Festival de Faroles de Seúl', 'Arroyo Cheonggyecheon, 11 dic – 31 ene, 18:00–23:00, gratis. '
+                                        'Faroles de papel hanji y esculturas de luz junto al agua, a '
+                                        '10 minutos a pie al este de la plaza.'),
+        ('Pista de hielo de Seoul Plaza', 'Seoul Plaza, del 18 de diciembre al 9 de febrero, ₩1,000 con '
+                                          'patines y casco; 10:00–21:30 de domingo a jueves, hasta las '
+                                          '00:30 viernes y sábado. Abre el viernes, una semana después '
+                                          'de las luces.'),
     ],
     'ok_h': 'Volver a casa después de las 23:00',
     'ok': [
-        ('Paradas de taxi', 'Estaciones de Seúl, Yongsan, Gangnam y Suseo, de 23:30 a 01:00 '
-                                       'los días 17, 18 y 24 de diciembre. Personal del '
-                                       'ayuntamiento y del sector ordena la cola, y la parada funciona '
-                                       'aunque llueva o nieve.'),
+        ('Paradas de taxi', 'Estaciones de Seúl, Yongsan, Gangnam y Suseo, 23:30–01:00 los días 17, 18 '
+                            'y 24 de diciembre. Personal de la ciudad y de los taxis ordena la cola, '
+                            'y las paradas funcionan con lluvia o nieve.'),
         ('Más taxis', 'La ciudad suma 1.000 taxis para las noches de fin de año y sube la media por '
-                      'hora de los jueves y viernes entre las 22:00 y las 02:00 de 23.200 en noviembre '
-                      'a 24.200.'),
-        ('Último bus a la 01:00', '87 rutas de autobús por 11 puntos — Hongdae, estación de Gangnam, '
-                                  'Jongno 2-ga, Yeongdeungpo, Sinchon, Yeoksam, Yeouido, estación de '
-                                  'Konkuk, estación de Seúl, Myeongdong y estación de Guro — del 17 '
-                                  'al 31 de diciembre. Sin prórroga los domingos ni festivos.'),
-        ('Autobuses búho', '14 rutas nocturnas, de 140 a 168 autobuses por noche desde el 17 de '
-                           'diciembre, de martes a sábado. Los 28 extra circulan entre la 01:00 y las '
-                           '02:00, cuando ya no hay bus normal.'),
-        ('Paguen el taxímetro', 'La ciudad multa el cobro abusivo, la negativa y la luz apagada para '
-                                'elegir pasajeros de 15:00 a 01:00 hasta el 26 de diciembre en 17 '
-                                'puntos de Myeongdong, Hongdae y Gangnam, salvo domingos. Pida el '
-                                'recibo; el 120 atiende en inglés.'),
+                      'hora de jueves y viernes entre las 22:00 y las 02:00 de 23.200 en noviembre a '
+                      '24.200.'),
+        ('Último bus 01:00', '87 rutas urbanas por 11 nodos —Hongdae, estación de Gangnam, Jongno '
+                             '2-ga, Yeongdeungpo, Sinchon, Yeoksam, Yeouido, estación de la '
+                             'Universidad Konkuk, estación de Seúl, Myeongdong y estación de Guro— '
+                             'del 17 al 31 de diciembre. Sin extensión los domingos ni festivos.'),
+        ('Autobuses búho', '14 rutas nocturnas pasan de 140 autobuses por noche a 168 el 17 de '
+                           'diciembre, de martes a sábado. Los 28 extra cubren la hora de 01:00 a '
+                           '02:00, después del último bus normal.'),
+        ('Pagar con taxímetro', 'La ciudad persigue el cobro de más, las negativas y las luces '
+                                'apagadas para elegir pasajero, de 15:00 a 01:00 hasta el 26 de '
+                                'diciembre en 17 puntos de Myeongdong, Hongdae y Gangnam, salvo los '
+                                'domingos. Pide el recibo; el 120, el centro de llamadas municipal, '
+                                'atiende en inglés.'),
     ],
     'city_h': 'Antes de ir',
-    'city_lead': 'Cuatro cosas sobre la plaza.',
+    'city_lead': 'Cuatro cosas que conviene saber de la plaza.',
     'city': [
         (
             'Es gratis',
             (
-            'Ni entrada ni reserva para las luces o el mercado. Lo único que cuesta '
-            'dinero es la pista de hielo, ₩1.000 desde el 18 de diciembre.'
+            'Sin entrada y sin reserva para las luces y el mercado. Lo único que cuesta '
+            'dinero es la pista de hielo, ₩1,000 desde el 18 de diciembre.'
             )
         ),
         (
             'Cómo llegar',
             (
-            'La estación de Gwanghwamun (línea 5): la salida 9 da a la plaza y la 7 '
-            'a su extremo sur, y el pasaje Haechi Madang cruza bajo la calle, algo '
-            'que se agradece una noche fría. Gwanghwamun (línea 3) y City Hall '
-            '(líneas 1 y 2) quedan a una parada. Los 109 lugares verificados están '
-            'en un solo mapa.'
+            'Estación de Gwanghwamun (línea 5): la salida 9 sube a la plaza y la 7 a su '
+            'extremo sur, y el pasaje Haechi Madang cruza bajo la calle, algo que se '
+            'agradece en una noche de lluvia. Gwanghwamun (línea 3) y Ayuntamiento '
+            '(líneas 1 y 2) están a una parada. Los 109 lugares verificados de alrededor '
+            'están en un solo mapa.'
             )
         ),
         (
             'Cuánta gente',
             (
-            'Los fines de semana son lo más lleno; entre semana después de las 20:00 '
-            'hay menos gente. Seúl publica la ocupación en directo de Gwanghwamun y '
-            'Deoksugung en su portal de datos.'
+            'Las noches de fin de semana son las más llenas; entre semana después de las '
+            '20:00 hay más calma. Seúl publica la ocupación en tiempo real de Gwanghwamun '
+            'y Deoksugung en su portal de datos.'
             )
         ),
         (
             'Qué ponerse',
             (
-            'De 5 a 6 °C durante la noche, seco tras la llovizna de la tarde. La '
-            'plaza está a cielo abierto y el viento baja por Sejong-daero: capa de '
-            'abrigo, guantes y calzado para estar de pie.'
+            '5 °C por la noche y encima lluvia: una capa impermeable, paraguas, guantes y '
+            'calzado para estar de pie. La plaza está a cielo abierto y el viento baja por '
+            'Sejong-daero.'
             )
         ),
     ],
-    'wx_h': 'Seúl hoy: gris, 8 °C, llovizna',
+    'wx_h': 'Seúl hoy: lluvia, 6 °C',
     'wx_b': (
-    'Nublado todo el día: 8 °C en el momento más cálido, hacia las 15:00, 3 °C antes '
-    'del amanecer y 5–6 °C por la noche, con llovizna a ratos por la tarde —35% de '
-    'probabilidad en el día y sin aguacero—. El miércoles es el día de agua (lluvia, '
-    '89%) y el jueves también (91%); después se despeja y llega el frío, 3 °C el '
-    'viernes y 1 °C el sábado. El sol se pone a las 17:14 y sale a las 07:39, así '
-    'que las luces siguen encendiéndose con el cielo ya oscuro.'
+    'Lluvia de día y de noche: un 99% de probabilidad, 6 °C de máxima hacia las 15:00, '
+    '4 °C antes del amanecer y 5 °C de noche. El jueves es el segundo día de agua pero '
+    'más suave: llovizna, 6 °C / 2 °C, y aclara de noche. Después el aire se vuelve frío '
+    'de verdad: 3 °C el viernes y 1 °C el sábado, las dos noches bajo cero. El sol se '
+    'pone a las 17:15 y sale a las 07:40, así que las luces siguen encendiéndose con el '
+    'cielo oscuro.'
     ),
-    'act_h': 'Tres casos — cómo están ahora',
+    'act_h': 'Tres casos: cómo están ahora',
     'act': [
         (
-            'Hoy en Seúl',
+            'En Seúl hoy',
             (
-            'La plaza no cambia. Luces 18:00–23:00, mercado 17:30–22:00, '
-            'observatorio hasta las 21:00. Línea 5 hasta Gwanghwamun; paraguas para '
-            'la llovizna de la tarde y abrigo para la noche.'
+            'Plan de lluvia: luces 18:00–23:00, mercado 17:30–22:00, mirador hasta las '
+            '21:00, y las salas de los palacios y los dos museos se mantienen secos. Línea '
+            '5 hasta Gwanghwamun; lleva paraguas y una capa impermeable.'
             )
         ),
         (
-            'Busan, el mercado hoy',
+            'Jeju, el local de fideos',
             (
-            'La nave de la 1ª planta y el centro de la 2ª están cerrados. La opción '
-            'del día son las calles alrededor del edificio, los puestos de fuera y '
-            'los restaurantes del mercado: el mercado vuelve a las 05:00 de mañana y '
-            'el 29 de diciembre es el siguiente cierre.'
+            'Hoy cerrado. Vuelve mañana a las 09:00 y cierra otra vez el 23 de diciembre; '
+            'los mercados y los locales de marisco de la ciudad de Jeju son la opción de '
+            'hoy.'
             )
         ),
         (
-            'Jeju, el oreum mañana',
+            'Seongsu, la cervecería de mañana',
             (
-            'Desde el 16 de diciembre el sendero está abierto. Suba antes de las '
-            '09:00, lleve agua y una capa cortavientos —el borde está expuesto— y '
-            'mire Visit Jeju la mañana de la salida, porque una racha seca puede '
-            'alargar un cierre local.'
+            'Hoy abierta hasta medianoche y cerrada todo el jueves 17 de diciembre. Vuelve '
+            'el 18, cuando abre a las 12:00.'
             )
         ),
     ],
-    'free_h': 'Planear la noche gratis',
+    'free_h': 'Formas gratis de planear la noche',
     'free_lead': 'Sin cuenta, sin pago y sin instalar nada.',
     'free': [
         ('La ruta de esta noche, parada a parada', L('es', 'dayroute')),
         ('El mapa del metro con tarifas', L('es', 'transit')),
         ('Del aeropuerto al hotel: tiempo y tarifa', L('es', 'calc')),
-        ('Dónde sigue abierto de noche en Seúl', L('es', 'night')),
+        ('Dónde sigue abierto Seúl de noche', L('es', 'night')),
         ('Qué está abierto cerca de ti — 109 lugares verificados', L('es', 'nearby')),
     ],
-    'chk_h': 'Compruébelo usted',
+    'chk_h': 'Compruébalo tú',
     'chk': [
         (
-            'Mercado de Jagalchi',
-            'https://www.bisco.or.kr/jagalchimarket/',
-            'la web del propio mercado de Busan: plantas, horario y día de cierre.'
-        ),
-        (
-            'Visit Jeju — Darangswi Oreum',
+            'Jamae Guksu — Visit Jeju',
             'https://www.visitjeju.net/',
-            'la ficha del oreum y los avisos de entrada vigentes.'
-        ),
-        (
-            'Servicio Forestal de Corea',
-            'https://www.forest.go.kr/',
             (
-            'el periodo de vigilancia de incendios y el mapa de senderos cerrados, '
-            'del organismo que lo fija.'
+            'la ficha del local: cerrado todos los miércoles, 09:00–18:00, pausa '
+            '14:30–16:10, último pedido 17:50.'
             )
         ),
         (
-            'Seoul Winter Festival',
+            'Seoul Brewery',
+            'https://www.seoulbrewery.com/',
+            (
+            'los avisos de la propia cervecería: los alquileres privados de diciembre (1–3 '
+            'y 17) y el taproom de 12:00 a 24:00.'
+            )
+        ),
+        (
+            'Korean Air — el cambio de Asiana',
+            'https://www.koreanair.com/',
+            (
+            'los avisos de la aerolínea detrás del 17 de diciembre: los plazos de millas, '
+            'el bloqueo de 38 horas y el paso de OZ a KE.'
+            )
+        ),
+        (
+            'Palacios reales — la regla festiva',
+            'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+            (
+            'la regla detrás de la lista del 25 de diciembre: si el día de cierre cae en '
+            'festivo el palacio abre, y cierra el primer día no festivo siguiente.'
+            )
+        ),
+        (
+            'Festival de Invierno de Seúl',
             'https://winterfestival.co.kr/en/',
             'el programa oficial y el horario de cada sede.'
         ),
@@ -2266,237 +2165,237 @@ PAGES['es'] = {
             'la web del festival: las obras y los pases.'
         ),
         (
-            'Nivel de gente en vivo',
+            'Ocupación en tiempo real',
             'https://data.seoul.go.kr/SeoulRtd/map',
-            (
-            'el mapa de afluencia en tiempo real de Seúl para Gwanghwamun y '
-            'Deoksugung.'
-            )
+            'el mapa de gente de Seúl para Gwanghwamun y Deoksugung.'
         ),
         (
             'KORAIL',
             'https://www.korail.com/',
             (
-            'los avisos oficiales; el centro de atención es el 1588-7788 y el '
+            'los avisos oficiales de servicio; el centro de atención es el 1588-7788 y el '
             'personal de estación habla inglés.'
             )
         ),
         (
             'TOPIS',
             'https://topis.seoul.go.kr/',
-            (
-            'llegadas de bus, rutas de bus búho y tráfico, del centro de tráfico de '
-            'la ciudad.'
-            )
+            'llegadas de bus, rutas búho y tráfico, del centro de tráfico municipal.'
         ),
         (
-            'Ayuntamiento de Seúl, en inglés',
+            'La ciudad de Seúl, en inglés',
             'https://english.seoul.go.kr/',
             (
-            'los avisos del consistorio; el 120 atiende en inglés y la línea '
-            'turística 1330 funciona 24 horas.'
+            'los anuncios de la ciudad; el 120 atiende en inglés y la línea turística 1330 '
+            'funciona 24 horas.'
             )
         ),
     ],
-    'faq_h': 'Preguntas frecuentes',
+    'faq_h': 'Preguntas que recibimos',
     'faq': [
         (
-            '¿Está abierto hoy el mercado de Jagalchi?',
+            '¿Jamae Guksu está abierto hoy?',
             (
-            'No. La nave de mariscos de la 1ª planta y el centro de pescado crudo de '
-            'la 2ª cierran el 1.º, 3.º y 5.º martes de cada mes, y el 15 de '
-            'diciembre es el tercer martes de diciembre. Reabre el miércoles 16 a '
-            'las 05:00; el siguiente cierre es el 29 de diciembre. Las tiendas de '
-            'las calles de alrededor tienen su horario y pueden estar abiertas.'
+            'No. El local de la ciudad de Jeju cierra todos los miércoles y el 16 de '
+            'diciembre es miércoles. Reabre el jueves 17 de diciembre a las 09:00 —09:00–18:00, '
+            'pausa de 14:30 a 16:10, último pedido 17:50— y el siguiente cierre es el 23 de '
+            'diciembre. La cola es más corta antes de las 10:00.'
             )
         ),
         (
-            '¿Puedo subir hoy a Darangswi Oreum?',
+            '¿La cervecería de Seongsu abre mañana?',
             (
-            'Hoy no: la restricción de entrada del periodo otoñal de incendios llega '
-            'hasta el 15 de diciembre y el sendero abre el 16. El periodo lo fija '
-            'cada año el Servicio Forestal de Corea —del 1 de noviembre al 15 de '
-            'diciembre en 2026— y una provincia puede alargar un cierre local con '
-            'tiempo seco, así que confirme en Visit Jeju o en el 064-740-6000 antes '
-            'de un viaje largo.'
+            'No. Seoul Brewery Seongsu cierra todas sus plantas el jueves 17 de diciembre '
+            'por un alquiler privado del edificio completo. No tiene día de cierre regular: '
+            'solo cierra por los alquileres del 1 al 3 y del 17 de diciembre y el resto de '
+            'días abre 12:00–24:00, así que hoy está abierta y vuelve el 18.'
+            )
+        ),
+        (
+            '¿Qué significa el cambio de Asiana para esta noche?',
+            (
+            'La acumulación familiar de millas y las millas sin acreditar cierran hoy a las '
+            '18:00, y la membresía de Star Alliance termina esta noche a las 23:59; del 17 '
+            'a las 00:00 al 18 a las 14:00 no se puede emitir billete premio, mejora, Cash '
+            '& Miles ni e-cupón. Los billetes ya emitidos siguen volando y los números de '
+            'vuelo pasan de OZ a KE el 17.'
+            )
+        ),
+        (
+            '¿Qué abre el día de Navidad?',
+            (
+            '18 lugares de Seúl publican el 25 de diciembre como día abierto y ninguno de '
+            'los 109 comprobados lo marca como cierre; los palacios siguen la regla de '
+            'palacios, por la que un día de cierre en festivo pasa a abierto. La lista es '
+            'gratis y sin cuenta.'
             )
         ),
         (
             '¿Hace falta entrada para las luces?',
             (
-            'No. Seoul Light Gwanghwamun y el mercado de Gwanghwamun son gratis y '
-            'sin reserva: se entra andando a la plaza. Solo cobra la pista de hielo '
-            'de Seoul Plaza, ₩1,000, y abre el 18 de diciembre.'
+            'No. Seoul Light Gwanghwamun y el mercado de Gwanghwamun son gratis y sin '
+            'reserva: se entra caminando a la plaza. Lo único que cobra es la pista de '
+            'hielo de Seoul Plaza, ₩1,000, y abre el 18 de diciembre.'
             )
         ),
         (
             '¿A qué hora conviene ir?',
             (
-            'A las 18:00, al primer pase de la fachada, cuando se enciende la '
-            'puerta. Entre semana después de las 20:00 hay menos gente; las noches '
-            'del viernes y el sábado son las más llenas y el mercado aguanta hasta '
-            'las 22:30.'
+            'A las 18:00, para el primer pase de la fachada, cuando se enciende la puerta. '
+            'Entre semana después de las 20:00 hay menos gente; las noches de viernes y '
+            'sábado son las más llenas y el mercado aguanta hasta las 22:30.'
             )
         ),
         (
-            '¿La fachada se ve todas las noches?',
+            '¿La fachada es todas las noches?',
             (
-            'Cada noche desde las 18:00, cada 30 minutos, diez pases con el último a '
-            'las 22:30, pero solo hasta el 3 de enero. Del 4 al 10 de enero siguen '
-            'las esculturas de luz y el mercado, sin la fachada.'
+            'Todas las noches desde las 18:00, cada 30 minutos, diez pases con el último a '
+            'las 22:30, pero solo hasta el 3 de enero. Del 4 al 10 de enero siguen las '
+            'esculturas de luz y el mercado, sin fachada.'
             )
         ),
         (
             '¿Cómo vuelvo después de las luces?',
             (
-            'El metro funciona hasta cerca de medianoche. Después, un taxi en la '
-            'parada temporal —23:30–01:00 los días 17, 18 y 24 de diciembre en la '
-            'estación de Seúl, Yongsan, Gangnam y Suseo— o un bus búho, de martes a '
-            'sábado.'
+            'El metro funciona hasta cerca de medianoche. Después, taxi en la parada '
+            'temporal —23:30–01:00 el 17, 18 y 24 de diciembre en la estación de Seúl, '
+            'Yongsan, Gangnam y Suseo— o un autobús búho, de martes a sábado.'
             )
         ),
         (
             '¿Los autobuses llegan de verdad a la 01:00?',
             (
-            'Del 17 al 31 de diciembre, sí: en las 87 rutas que pasan por 11 nodos, '
-            'el último bus llega al nodo antes de la 01:00. No los domingos ni '
-            'festivos, y la extensión empieza el 17, no antes.'
+            'Del 17 al 31 de diciembre, sí: en las 87 rutas que pasan por 11 nodos, el '
+            'último bus llega al nodo antes de la 01:00. No los domingos ni festivos, y la '
+            'extensión empieza el 17, no antes.'
             )
         ),
         (
-            '¿Puedo pagar el taxi con tarjeta?',
+            '¿Vale la pena salir con este tiempo?',
             (
-            'Casi todos los taxis de Seúl aceptan tarjeta y el taxímetro es el '
-            'precio. Una tarifa fija, o más que el taxímetro, es lo que la ciudad '
-            'multa hasta el 26 de diciembre: apunte la matrícula y llame al 120.'
-            )
-        ),
-        (
-            '¿Merece la pena salir con este tiempo?',
-            (
-            'A la plaza, sí: la llovizna es fina y para a ratos, las luces funcionan '
-            'con cualquier cielo y 8 °C por la tarde es suave para diciembre. El día '
-            'de agua es el miércoles; el mercado y el observatorio son entonces el '
-            'plan seco.'
+            'A la plaza, sí y con paraguas: las luces funcionan haga el cielo lo que haga y '
+            'los puestos del mercado tienen techo. Si prefieres no mojarte, las salas de '
+            'los palacios, el Museo Nacional (hasta las 21:00 los miércoles) y el MMCA '
+            'Seúl (hasta las 21:00, gratis desde las 18:00) son la respuesta de hoy.'
             )
         ),
         (
             '¿Sigue la huelga de trenes?',
             (
-            'No. La huelga prevista para el 10 de diciembre se desconvocó a las '
-            '23:55 del 9 y desde entonces todos los trenes van con su horario '
-            'normal; el accidente de la línea 1 al norte de Changdong, del 14 de '
-            'diciembre, se reparó esa misma noche. El sindicato vota el acuerdo del '
-            '21 al 23 de diciembre, así que un aviso nuevo es posible; esta página '
-            'lo llevaría.'
+            'No. La huelga prevista para el 10 de diciembre se desconvocó a las 23:55 del 9 '
+            'de diciembre y desde entonces todos los trenes circulan con su horario normal. '
+            'Los afiliados votan el acuerdo del 21 al 23 de diciembre, así que puede haber '
+            'un aviso nuevo; esta página lo llevaría.'
             )
         ),
         (
-            '¿Necesito un K-ETA para entrar en Corea?',
+            '¿Necesito K-ETA para entrar en Corea?',
             (
-            'No desde los países cubiertos por la exención temporal, y esa exención '
-            'llega ahora al 31 de diciembre de 2027, ampliada por el Ministerio de '
-            'Justicia el 23 de noviembre. Si entra sin K-ETA, presente una e-Arrival '
-            'card en los tres días previos a la llegada; un K-ETA válido la '
-            'sustituye.'
+            'No desde los países cubiertos por la exención temporal, y esa exención llega '
+            'ahora al 31 de diciembre de 2027, ampliada por el Ministerio de Justicia el 23 '
+            'de noviembre. Si entras sin K-ETA, presenta una e-Arrival card en los tres '
+            'días previos; una K-ETA válida la sustituye.'
             )
         ),
         (
             '¿Y si llueve o nieva?',
             (
-            'Las luces siguen y la ciudad mantiene las paradas de taxi también con '
-            'lluvia o nieve. El mercado es al aire libre; las arcadas de '
-            'Cheonggyecheon y el observatorio de City Hall son el plan seco.'
+            'Las luces siguen encendidas y las paradas de taxi funcionan también con lluvia '
+            'o nieve. El mercado es al aire libre con techo en los puestos; las arcadas del '
+            'Cheonggyecheon y el mirador del Ayuntamiento son las opciones secas.'
             )
         ),
     ],
-    'src_h': 'De dónde viene',
+    'src_h': 'De dónde sale esto',
     'src': [
         (
-            '15 dic',
-            'Corporación de Instalaciones de Busan — mercado de Jagalchi',
-            'https://www.bisco.or.kr/jagalchimarket/sub/sub02/sub02_1/',
-            (
-            'la nave de mariscos de la 1ª planta y el centro de pescado crudo de la '
-            '2ª cierran el 1.º, 3.º y 5.º martes de cada mes; el mercado abre '
-            '05:00–22:00'
-            )
-        ),
-        (
-            '15 dic',
-            'Visit Busan',
-            'https://www.visitbusan.net/index.busan?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=412',
-            (
-            'cerrado el 1.º, 3.º y 5.º martes, 05:00–22:00; la dirección (52 '
-            'Jagalchihaean-ro) y el teléfono 051-245-2594'
-            )
-        ),
-        (
-            '15 dic',
-            'Visit Jeju',
+            '16 dic',
+            'Visit Jeju — Jamae Guksu',
             'https://www.visitjeju.net/',
             (
-            'Darangswi Oreum y los avisos de entrada a los oreum; el sendero reabre '
-            'el 16 de diciembre'
+            'cerrado todos los miércoles; 09:00–18:00 con pausa de 14:30 a 16:10 y último '
+            'pedido 17:50 — leído la mañana del 16 de diciembre, el mismo día del cierre'
             )
         ),
         (
-            '22 oct',
-            'Servicio Forestal de Corea, aviso 2026-418',
-            'https://www.forest.go.kr/',
+            '16 dic',
+            'Mapa de Jeju (jejumap.kr)',
+            'https://www.jejumap.kr/',
+            'el mismo horario y el cierre de los miércoles, comprobado esa mañana'
+        ),
+        (
+            '16 dic',
+            'Seoul Brewery',
+            'https://www.seoulbrewery.com/',
             (
-            'el periodo otoñal de vigilancia de incendios de 2026: del 1 de '
-            'noviembre al 15 de diciembre (45 días), con prohibición de entrada en '
-            'los senderos cerrados'
+            'los cierres temporales oficiales de diciembre —1–3 y 17— y el taproom de '
+            '12:00 a 24:00 sin día de cierre regular'
             )
         ),
         (
             '10 dic, 16:44',
-            'Ayuntamiento de Seúl — naesohnan',
+            'Ciudad de Seúl — naesohnan',
             'https://mediahub.seoul.go.kr/archives/2020319',
             (
-            'Seoul Light Gwanghwamun 11 dic – 10 ene, 18:00–23:00; fachada cada 30 '
-            'minutos desde las 18:00, diez pases, último a las 22:30, hasta el 3 de '
-            'enero; observatorio de City Hall de noche 11 dic – 9 feb, domingos '
-            'incluidos'
+            'Seoul Light Gwanghwamun 11 dic – 10 ene, 18:00–23:00; fachada cada 30 minutos '
+            'desde las 18:00, diez pases, último a las 22:30, hasta el 3 de enero; mirador '
+            'del Ayuntamiento de noche 11 dic – 9 feb, domingos incluidos'
             )
         ),
         (
             '10 dic, 16:08',
-            'Ayuntamiento de Seúl — naesohnan',
+            'Ciudad de Seúl — naesohnan',
             'https://mediahub.seoul.go.kr/archives/2020321',
             (
-            'el plan nocturno de fin de año: 1.000 taxis más, paradas temporales en '
-            'cuatro estaciones 23:30–01:00 los días 11, 17, 18 y 24 de diciembre, 87 '
-            'rutas de bus hasta la 01:00 del 17 al 31, buses búho de 140 a 168, la '
-            'campaña contra el cobro abusivo del 7 al 26 de diciembre'
+            'el plan de madrugada de fin de año: 1.000 taxis más, paradas temporales en '
+            'cuatro estaciones 23:30–01:00 los días 11, 17, 18 y 24, 87 rutas hasta la '
+            '01:00 del 17 al 31, autobuses búho de 140 a 168 y la campaña contra el cobro '
+            'de más del 7 al 26'
             )
         ),
         (
             '10 dic',
-            'Seoul Winter Festival',
+            'Festival de Invierno de Seúl',
             'https://english.seoul.go.kr/2026-seoul-winter-festival/',
             (
-            'las siete sedes y sus fechas; mercado de Gwanghwamun 17:30–22:00, hasta '
-            'las 22:30 viernes y sábado'
+            'las siete sedes y sus fechas; mercado de Gwanghwamun 17:30–22:00, hasta las '
+            '22:30 viernes y sábado'
             )
         ),
         (
             '10 dic',
-            'Seoul Winter Festival — programas',
+            'Festival de Invierno — programas',
             'https://winterfestival.co.kr/en/program-festivals',
             (
-            'el horario oficial de cada sede (18:00–23:00 para las luces) y los '
+            'el horario oficial de cada sede (18:00–23:00 para las luces) y la entrada de '
             '₩1,000 de la pista de hielo'
             )
         ),
         (
-            '{src_short_es}, {time}',
+            '{src_short}, {time}',
             'Apple Weather',
             'https://developer.apple.com/weatherkit/data-source-attribution/',
             (
-            'el pronóstico de Seúl para hoy: nubes, 8 °C de máxima y 3 °C de mínima, '
-            'llovizna a ratos, lluvia el miércoles'
+            'la previsión de Seúl para hoy: lluvia de la mañana a la noche, 6 °C de máxima '
+            'y 4 °C de mínima, 99%, llovizna el jueves'
+            )
+        ),
+        (
+            '9 dic',
+            'Palacios Reales y Tumbas — centro',
+            'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
+            (
+            'la regla de cierre de los palacios y la excepción festiva detrás de la lista '
+            'del 25 de diciembre con 18 lugares de Seúl'
+            )
+        ),
+        (
+            '4 dic',
+            'Korean Air — avisos',
+            'https://www.koreanair.com/',
+            (
+            'la integración del 17 de diciembre: plazos de millas el 16, el bloqueo de 38 '
+            'horas, OZ a KE y el cambio de fila en Incheon T2'
             )
         ),
         (
@@ -2504,7 +2403,7 @@ PAGES['es'] = {
             'Portal K-ETA — Ministerio de Justicia',
             'https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=en',
             (
-            'la exención temporal del K-ETA ampliada al 31 de diciembre de 2027 y la '
+            'la exención temporal de K-ETA ampliada al 31 de diciembre de 2027 y la '
             'e-Arrival card para quien entra sin ella'
             )
         ),
@@ -2513,15 +2412,16 @@ PAGES['es'] = {
             'Organización de Turismo de Corea',
             'https://english.visitkorea.or.kr/',
             (
-            '30% de descuento en taxis del aeropuerto pedidos por app, del 5 de '
-            'noviembre al 31 de diciembre de 2026; k.ride o GoHanpass, código en el '
-            'cartel de los siete puntos Ride App Pickup'
+            '30% menos en taxis de aeropuerto pedidos por app, del 5 de noviembre al 31 de '
+            'diciembre de 2026, k.ride o GoHanpass, código en el cartel de los siete '
+            'puntos Ride App Pickup'
             )
         ),
     ],
-    'foot': ('Korea Travel Bible · gratis, sin cuenta y sin enlaces de afiliado en esta página. '
-             'Si el ayuntamiento o el organizador dicen otra cosa, mandan ellos.'),
+    'foot': ('Korea Travel Bible · gratis, sin cuenta y sin enlaces de afiliación en esta '
+             'página. Si la ciudad o el organizador dicen otra cosa, tienen razón.'),
 }
+
 
 CSS = """
 :root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;
@@ -2622,6 +2522,8 @@ GA4 = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQW
   gtag('js', new Date());
   if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
 </script>"""
+
+
 
 
 def esc(s):
@@ -2889,12 +2791,12 @@ FEED = """<?xml version="1.0" encoding="UTF-8"?>
   <language>en</language>
   <lastBuildDate>{rss_date}</lastBuildDate>
   <item>
-    <title>Line 1 runs again between Changdong and Uijeongbu from 21:11</title>
+    <title>Jeju noodle house shut today; a Seoul brewery shuts tomorrow</title>
     <link>https://koreatravelbible.com/en/alerts/</link>
     <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>
     <pubDate>{rss_date}</pubDate>
     <category>seoul</category>
-    <description>KORAIL finished the repair and trains started running again between Changdong and Uijeongbu in both directions at 21:11 on 14 December, 4 hours 36 minutes after a moving company's ladder truck came down on the overhead line between Banghak and Changdong at 16:35 and cut the power. All seven stations are open, including Banghak, Dobong, Dobongsan, Mangwolsa and Hoeryong, and nobody was hurt. Line 1 south of Changdong, the Gyeongwon line north of Uijeongbu, the Airport Railroad to Gimpo and Incheon and lines 2 to 9 ran normally throughout; tomorrow's first trains run to the usual timetable. Gwanghwamun's lights and market are on tonight as planned.</description>
+    <description>Jamae Guksu, the pork-noodle shop on Hanggollam-gil in Jeju City, is closed today for its regular Wednesday and reopens at 09:00 on 17 December (09:00-18:00, break 14:30-16:10, last order 17:50; next closure 23 December) — the only one of the 109 checked places shut today. Tomorrow the heads-up is in Seoul: Seoul Brewery's Seongsu taproom closes all floors on Thursday 17 December for a private rental and returns on the 18th, and on the same day Asiana becomes Korean Air, so tonight is the deadline side of that change — family mileage pooling and missing-mileage claims close at 18:00, Star Alliance membership ends at 23:59, and award tickets, upgrades, Cash &amp; Miles and Asiana e-coupons freeze from 17 December 00:00 to 18 December 14:00 (38 hours). Seoul has rain all day, 6 °C / 4 °C at 99%, clearing overnight on Thursday and turning cold by Friday. The winter calendar is unchanged: the Gwanghwamun lights and market every night to 10 January, the Seoul Plaza ice rink from 18 December at ₩1,000, the late buses and taxi stands from the 17th — and 18 Seoul places publish 25 December as an open day.</description>
   </item>
 </channel>
 </rss>
@@ -2993,6 +2895,56 @@ def disk_stamp():
     return datetime.strptime(m.group(1) + ' ' + m.group(2), '%Y-%m-%d %H:%M').replace(tzinfo=KST)
 
 
+DATA = os.path.join(ROOT, 'hub', 'data', 'today-alerts.json')
+LANGS = ('en', 'ja', 'tw', 'cn', 'es')
+
+
+def alerts_data_guard(day):
+    """Refuse to stamp a page for a day the alerts data has not been reconciled for.
+
+    On 16 December the 04:10 pass rebuilt these five pages and the feed with a fresh
+    04:19 stamp while hub/data/today-alerts.json still said 2026-12-15 and still held
+    the two rows that had expired at midnight: the pages said Jagalchi market was
+    shut (it reopened at 05:00 that morning) and that Darangswi Oreum opened
+    "tomorrow" (it opened that morning), and left out #101 Jamae Guksu, the one place
+    shut that day. A stamp from the clock cannot know any of that, so the data file's
+    own `meta.updated` — the day a person last reconciled the issue — is now a
+    precondition of the build, together with the windows and the five languages of
+    every row. Returns the list of problems; main() exits 1 on a non-empty list.
+    """
+    problems = []
+    if not os.path.exists(DATA):
+        return ['hub/data/today-alerts.json is missing']
+    try:
+        with open(DATA, encoding='utf-8') as f:
+            data = json.load(f)
+    except ValueError as exc:
+        return ['hub/data/today-alerts.json does not parse: %s' % exc]
+    today = day.isoformat()
+    updated = (data.get('meta') or {}).get('updated')
+    if updated != today:
+        problems.append(
+            'today-alerts.json meta.updated is %s, not %s — the issue has not been '
+            'reconciled for the day this page is to be stamped' % (updated, today))
+    for item in data.get('alerts') or []:
+        aid = item.get('id') or '?'
+        start, end = item.get('from'), item.get('to')
+        if end and end < today:
+            problems.append(
+                'alert "%s" ended on %s and is still in the file — remove it, or extend '
+                'it with a source' % (aid, end))
+        if start and end and start > end:
+            problems.append('alert "%s" runs from %s to %s' % (aid, start, end))
+        for field in ('when', 'brief', 'title', 'text'):
+            value = item.get(field)
+            missing = [l for l in LANGS
+                       if not (isinstance(value, dict) and str(value.get(l) or '').strip())]
+            if missing:
+                problems.append('alert "%s" has no %s for %s'
+                                % (aid, field, ', '.join(missing)))
+    return problems
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--check', action='store_true',
@@ -3012,6 +2964,14 @@ def main():
             set_stamp(on_disk)
     global STAMP_DATE, STAMP_TIME, RSS_DATE
     STAMP_DATE, STAMP_TIME, RSS_DATE = STAMP['date'], STAMP['time'], STAMP['rss']
+
+    # The stamp and the facts must belong to the same day (2026-12-16 P1-ALERT-TODAY).
+    problems = alerts_data_guard(datetime.strptime(STAMP['date'], '%Y-%m-%d').date())
+    if problems:
+        print('\n'.join('FAIL ' + p for p in problems))
+        print('FAIL nothing written: reconcile hub/data/today-alerts.json for %s first, '
+              'then rebuild' % STAMP['date'])
+        return 1
 
     if args.check_fresh:
         on_disk = disk_stamp()

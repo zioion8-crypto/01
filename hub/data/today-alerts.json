@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
-    "updated": "2026-12-15",
-    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · 15 Dec 05:39 pass: the issue moved from the 14 Dec line 1 reopening to today's two dated place notices — Jagalchi market in Busan closed on its 1st/3rd/5th-Tuesday day off (reopens 16 Dec 05:00, next closure 29 Dec) and Darangswi Oreum on Jeju on the last day of the autumn fire-watch entry ban (1 Nov - 15 Dec, open again 16 Dec) — both from the 04:10 place pass (#22, #108, asOf 2026-12-15) and the operators' own pages; Seoul's grey 8/3 °C day and Wednesday's rain come from the 06:32 weather pass. · 14 Dec: the Seoul Plaza ice rink (18 Dec) and the airport app-taxi discount (to 31 Dec) joined from the /alerts/ issue rebuilt at 07:57 KST · Seoul Winter Festival venue list added 12 Dec from winterfestival.co.kr (the festival opened 11 Dec; Seoul Light Gwanghwamun and the year-end late-night plan were added 11 Dec from Seoul City releases 2020319 and 2020321) · 15 Dec 20:20: the Christmas Day notice joined the same file from the operator-published holiday list (/near/seoul/seoul-open-christmas/, 18 places, checked 2026-12-15) after three outside reviews asked the top line to carry 25 December",
+    "updated": "2026-12-16",
+    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · 16 Dec: the issue moved from the 15 Dec pair (Jagalchi market's Tuesday closure, Darangswi Oreum's last banned day) to the two dated things of this Wednesday — #101 Jamae Guksu, the Jeju pork-noodle shop that closes every Wednesday and reopens 09:00 on 17 December (Visit Jeju detail and jejumap.kr, both read this morning, #101 notice asOf 2026-12-16), and #51 Seoul Brewery Seongsu, which shuts all floors on Thursday 17 December for a private rental (the brewery's own December notice, re-checked today). The two expired rows came out, as did the 14 December line 1 accident and the 7 December museum row; Asiana's 17 December change now reads as today's deadline (16 Dec 18:00); the Christmas Day ticker (25 December, 18 Seoul places) and the winter calendar stay. Seoul's weather turned wet: rain 6/4 °C at 99% from the 04:19 weather pass, rain to drizzle on the 17th.",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-15 05:39 KST"
+    "issueChecked": "2026-12-16 06:51 KST"
   },
   "freshness": {
     "id": "checked",
@@ -30,7 +30,7 @@
       "es": "109 lugares y horarios de invierno"
     },
     "href": {
-      "en": "/hub/nearby/?lang=en",
+      "en": "/hub/nearby/",
       "ja": "/hub/nearby/ja/",
       "tw": "/hub/nearby/tw/",
       "cn": "/hub/nearby/cn/",
@@ -54,25 +54,25 @@
   },
   "alerts": [
     {
-      "id": "jagalchi-third-tuesday-2026-12-15",
-      "priority": -1,
-      "from": "2026-12-15",
-      "to": "2026-12-15",
+      "id": "jamae-guksu-wednesday-2026-12-16",
+      "priority": 0,
+      "from": "2026-12-16",
+      "to": "2026-12-16",
       "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
+        "en": "/near/jeju/jeju-city/",
+        "ja": "/ja/near/jeju/jeju-city/",
+        "tw": "/tw/near/jeju/jeju-city/",
+        "cn": "/cn/near/jeju/jeju-city/",
+        "es": "/es/near/jeju/jeju-city/"
       },
       "linkText": {
-        "en": "the full picture",
-        "ja": "いまの状況",
-        "tw": "目前情況",
-        "cn": "目前情况",
-        "es": "la situación ahora"
+        "en": "what else is in Jeju City",
+        "ja": "済州市のほかの場所",
+        "tw": "濟州市其他去處",
+        "cn": "济州市其他去处",
+        "es": "qué más hay en la ciudad de Jeju"
       },
-      "source": "Busan Facilities Corporation market page (bisco.or.kr/jagalchimarket) and Visit Busan: the 1F seafood hall and the 2F sashimi centre close on the 1st, 3rd and 5th Tuesday of every month, 05:00-22:00. 15 Dec 2026 is the third Tuesday. Confirmed in the 04:10 KST place pass (#22, notice asOf 2026-12-15).",
+      "source": "Visit Jeju detail CNTS_200000000012575 (closed every Wednesday, 09:00-18:00, break 14:30-16:10, last order 17:50) and jejumap.kr, both read 2026-12-16; the 03:16-03:34 KST place pass (#101, notice asOf 2026-12-16) confirmed the same day off and the 09:00 reopening on 17 December. It is the only place in the checked 109 closed today.",
       "when": {
         "en": "Today, all day",
         "ja": "本日終日",
@@ -81,123 +81,74 @@
         "es": "Hoy, todo el día"
       },
       "brief": {
-        "en": "Jagalchi market closed today · reopens 16 Dec 05:00",
-        "ja": "チャガルチ市場 本日休み・16日05:00再開",
-        "tw": "札嘎其市場今日休市・16 日 05:00 重開",
-        "cn": "札嘎其市场今日休市 · 16 日 05:00 重开",
-        "es": "Jagalchi cerrado hoy · reabre el 16 a las 05:00"
+        "en": "Jeju noodle house closed today · back 09:00 17 Dec",
+        "ja": "済州の麺処 本日休み・17日09:00再開",
+        "tw": "濟州麵店今休・17 日 09:00 重開",
+        "cn": "济州面店今休 · 17 日 09:00 重开",
+        "es": "Fideos de Jeju cerrados hoy · abre el 17 a las 09:00"
       },
       "title": {
-        "en": "Busan's Jagalchi market is closed today for its regular day off",
-        "ja": "釜山チャガルチ市場は本日が定休日です",
-        "tw": "釜山札嘎其市場今日為定期休市",
-        "cn": "釜山札嘎其市场今日为定期休市",
-        "es": "El mercado de Jagalchi, en Busan, cierra hoy por su día de descanso"
+        "en": "Jamae Guksu in Jeju City is closed today for its regular Wednesday",
+        "ja": "済州市のチャメグクスは本日が水曜定休です",
+        "tw": "濟州市姊妹麵條今日為週三定休",
+        "cn": "济州市姊妹面条今日为周三定休",
+        "es": "Jamae Guksu, en la ciudad de Jeju, cierra hoy por su miércoles habitual"
       },
       "text": {
-        "en": "The 1F seafood hall and the 2F sashimi centre close on the 1st, 3rd and 5th Tuesday of each month and 15 December is the third, so the market is shut all day. It reopens at 05:00 on the 16th and the next closure is 29 December; the shops in the streets around the building keep their own hours.",
-        "ja": "1階の水産市場と2階の刺身センターは毎月第1・第3・第5火曜日が定休日で、12月15日は第3火曜日。終日休みです。16日05:00に再開し、次の休みは12月29日。建物の外の店はそれぞれの時間で開いている場合があります。",
-        "tw": "1 樓水產市場與 2 樓生魚片中心每月第 1、3、5 個星期二休市，12 月 15 日正是第三個星期二，全日休市。16 日 05:00 重開，下次休市為 12 月 29 日；建築外圍的店家有各自的營業時間。",
-        "cn": "1 楼水产市场与 2 楼生鱼片中心每月第 1、3、5 个星期二休市，12 月 15 日正是第三个星期二，全天休市。16 日 05:00 重开，下次休市为 12 月 29 日；建筑外围的店家有各自的营业时间。",
-        "es": "La nave de mariscos de la 1ª planta y el centro de pescado crudo de la 2ª cierran el 1.º, 3.º y 5.º martes de cada mes y el 15 de diciembre es el tercero, así que el mercado está cerrado todo el día. Reabre a las 05:00 del 16 y el siguiente cierre es el 29 de diciembre; las tiendas de las calles de alrededor tienen su propio horario."
+        "en": "The pork-noodle shop on Hanggollam-gil closes every Wednesday and 16 December is a Wednesday. It reopens at 09:00 on 17 December and runs 09:00-18:00 with a break from 14:30 to 16:10 and the last order at 17:50; the next closure is 23 December. It is the only one of the 109 checked places shut today, so everything else on a Jeju list is open as usual.",
+        "ja": "ハンゴラム路の豚肉麺の店は毎週水曜が定休日で、12月16日は水曜です。12月17日09:00に再開し、09:00〜18:00、休憩14:30〜16:10、ラストオーダー17:50、次の休みは12月23日。確認済み109か所で本日休みはここだけで、済州の他の予定はいつもどおり開いています。",
+        "tw": "漢谷巖路的豬肉湯麵店每週三定休，12 月 16 日正是週三。12 月 17 日 09:00 重開，09:00–18:00、14:30–16:10 休息、最後點餐 17:50，下次休息 12 月 23 日。已核對的 109 處裡今天只有這一處休息，濟州其他行程照常。",
+        "cn": "汉谷岩路的猪肉汤面店每周三定休，12 月 16 日正是周三。12 月 17 日 09:00 重开，09:00–18:00、14:30–16:10 休息、最后点餐 17:50，下次休息 12 月 23 日。已核对的 109 处里今天只有这一处休息，济州其他行程照常。",
+        "es": "El local de fideos de cerdo en Hanggollam-gil cierra todos los miércoles y el 16 de diciembre es miércoles. Reabre el 17 a las 09:00 con horario 09:00-18:00, pausa de 14:30 a 16:10 y último pedido a las 17:50; el siguiente cierre es el 23 de diciembre. Es el único de los 109 lugares comprobados cerrado hoy, así que el resto de una lista de Jeju está abierto como siempre."
       }
     },
     {
-      "id": "darangswi-oreum-firewatch-end-2026-12-15",
-      "priority": 0,
-      "from": "2026-12-15",
-      "to": "2026-12-15",
+      "id": "seoul-brewery-rental-2026-12-17",
+      "priority": 1,
+      "from": "2026-12-16",
+      "to": "2026-12-17",
       "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
+        "en": "/near/seoul/seongsu/",
+        "ja": "/ja/near/seoul/seongsu/",
+        "tw": "/tw/near/seoul/seongsu/",
+        "cn": "/cn/near/seoul/seongsu/",
+        "es": "/es/near/seoul/seongsu/"
       },
       "linkText": {
-        "en": "the full picture",
-        "ja": "いまの状況",
-        "tw": "目前情況",
-        "cn": "目前情况",
-        "es": "la situación ahora"
+        "en": "what else is in Seongsu",
+        "ja": "聖水のほかの場所",
+        "tw": "聖水其他去處",
+        "cn": "圣水其他去处",
+        "es": "qué más hay en Seongsu"
       },
-      "source": "Korea Forest Service notice 2026-418 (autumn fire-watch period 1 Nov - 15 Dec 2026) and Visit Jeju; the oreum's own notice (#108, asOf 2026-12-15) says entry is restricted to 15 Dec and the trail reopens on 16 Dec.",
+      "source": "Seoul Brewery's own December notice (seoulbrewery.com): a private full-building rental on 1-3 and 17 December and no regular closing day, 12:00-24:00 otherwise, read in the 03:16-03:34 KST place pass (#51, notice asOf 2026-12-15, kept after the 2026-12-16 re-check). The Burberry Festive takeover runs to 16 December, so 17 is its first day after.",
       "when": {
-        "en": "Today, last day",
-        "ja": "本日が最終日",
-        "tw": "今日最後一日",
-        "cn": "今日最后一天",
-        "es": "Hoy, último día"
+        "en": "Tomorrow, 17 Dec",
+        "ja": "明日12/17",
+        "tw": "明日 12/17",
+        "cn": "明日 12/17",
+        "es": "Mañana, 17 dic"
       },
       "brief": {
-        "en": "Darangswi Oreum shut today, opens again 16 Dec",
-        "ja": "ダランシオルム 本日まで入山規制・16日再開",
-        "tw": "達朗希嶽今為入山管制最後一日・16 日重開",
-        "cn": "达朗希岳今日为入山管制最后一天 · 16 日重开",
-        "es": "Darangswi Oreum cerrado hoy · abre el 16"
+        "en": "Seoul brewery shut tomorrow · open tonight to 24:00",
+        "ja": "聖水の醸造所 明日休み・今夜は24:00まで",
+        "tw": "聖水釀酒廠明日休・今晚開到 24:00",
+        "cn": "圣水酿酒厂明日歇店 · 今晚营业到 24:00",
+        "es": "Cervecería de Seúl cerrada mañana · hoy hasta las 24:00"
       },
       "title": {
-        "en": "Jeju's Darangswi Oreum spends its last day under the autumn entry ban",
-        "ja": "済州ダランシオルムは秋の入山規制の最終日です",
-        "tw": "濟州達朗希嶽今日是秋季入山管制最後一天",
-        "cn": "济州达朗希岳今日是秋季入山管制最后一天",
-        "es": "El oreum Darangswi, en Jeju, vive hoy su último día de cierre otoñal"
+        "en": "Seoul Brewery Seongsu shuts all floors tomorrow for a private rental",
+        "ja": "ソウルブルワリー聖水は明日、全フロア貸切で休みます",
+        "tw": "首爾釀酒廠聖水明日全層包場休店",
+        "cn": "首尔酿酒厂圣水明日全层包场歇店",
+        "es": "Seoul Brewery Seongsu cierra todas sus plantas mañana por un alquiler privado"
       },
       "text": {
-        "en": "Entry has been barred through the autumn forest-fire watch (1 November - 15 December) and the trail opens again tomorrow, 16 December. Confirm on Visit Jeju or the Jeju tourist line (064-740-6000) before the drive out east, because dry weather can extend a local closure.",
-        "ja": "秋の山火事注意期間（11月1日〜12月15日）は入山が規制され、遊歩道は明日12月16日から開きます。東へ車を走らせる前に、ビジット済州か済州観光情報センター（064-740-6000）で確認を。乾燥が続くと地域ごとに延びることがあります。",
-        "tw": "秋季山火警戒期（11 月 1 日至 12 月 15 日）入山管制，步道明日 12 月 16 日重開。往東邊出發前，請以 Visit Jeju 或濟州觀光資訊中心（064-740-6000）確認，乾燥時地方管制可能延長。",
-        "cn": "秋季山火警戒期（11 月 1 日至 12 月 15 日）入山管制，步道明日 12 月 16 日重开。往东边出发前，请以 Visit Jeju 或济州观光信息中心（064-740-6000）确认，干燥时地方管制可能延长。",
-        "es": "El acceso está restringido durante el periodo otoñal de vigilancia de incendios (1 de noviembre - 15 de diciembre) y el sendero vuelve a abrir mañana, 16 de diciembre. Confirme en Visit Jeju o en el teléfono de turismo de Jeju (064-740-6000) antes de conducir hacia el este, porque el tiempo seco puede alargar un cierre local."
-      }
-    },
-    {
-      "id": "line1-changdong-uijeongbu-2026-12-14",
-      "priority": -1,
-      "from": "2026-12-14",
-      "to": "2026-12-14",
-      "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
-      },
-      "linkText": {
-        "en": "the full picture",
-        "ja": "いまの状況",
-        "tw": "目前情況",
-        "cn": "目前情况",
-        "es": "la situación ahora"
-      },
-      "source": "Newsis 21:11 and 21:11:54 KST 14 Dec 2026 (recovery complete, trains running again between Changdong and Uijeongbu); KORAIL suspension at 16:35 via Yonhap. Rewritten at the 21:21 KST reopening pass; expires tonight, when the page returns to the day's default notices.",
-      "when": {
-        "en": "Tonight, 21:11",
-        "ja": "今夜21:11に再開",
-        "tw": "今晚 21:11 復駛",
-        "cn": "今晚 21:11 恢复",
-        "es": "Esta noche, 21:11"
-      },
-      "brief": {
-        "en": "Line 1 reopened 21:11 · Changdong–Uijeongbu running",
-        "ja": "1号線 21:11に再開・倉洞〜議政府が運行",
-        "tw": "1號線 21:11 復駛・倉洞至議政府恢復",
-        "cn": "1号线 21:11 恢复 · 仓洞至议政府通车",
-        "es": "Línea 1 reabierta 21:11 · Changdong–Uijeongbu circula"
-      },
-      "title": {
-        "en": "Line 1 is running again between Changdong and Uijeongbu",
-        "ja": "1号線が倉洞〜議政府で運転を再開しました",
-        "tw": "1號線倉洞至議政府已恢復行駛",
-        "cn": "1号线仓洞至议政府已恢复通车",
-        "es": "La línea 1 vuelve a circular entre Changdong y Uijeongbu"
-      },
-      "text": {
-        "en": "KORAIL finished the repair and trains started running again at 21:11, 4 hours 36 minutes after a moving company's ladder truck came down on the overhead line between Banghak and Changdong. All seven stations are open and nobody was hurt. Line 1 south of Changdong, the airport line and lines 2 to 9 ran normally throughout; tomorrow's first trains run to the usual timetable.",
-        "ja": "コレイルの復旧作業が終わり、21:11に倉洞〜議政府の上下線が運転を再開しました。16:35に引っ越しのはしご車が放鶴〜倉洞間の架線に倒れてから4時間36分です。7駅すべてが開き、けが人はありません。倉洞より南、空港鉄道、2〜9号線は終始平常で、明日の初発から通常ダイヤです。",
-        "tw": "KORAIL 搶修完成，21:11 恢復倉洞至議政府雙向行駛，距 16:35 搬家吊車倒向放鶴至倉洞間電車線共 4 小時 36 分。7 站全部開放，無人受傷。倉洞以南、機場鐵道與 2–9 號線全程正常，明天首班車起照平常時刻表。",
-        "cn": "KORAIL 抢修完成，21:11 恢复仓洞至议政府双向行驶，距 16:35 搬家吊车倒向放鹤至仓洞间电车线共 4 小时 36 分。7 站全部开放，无人受伤。仓洞以南、机场铁道与 2–9 号线全程正常，明天首班车起按平常时刻表。",
-        "es": "KORAIL terminó la reparación y los trenes volvieron a circular a las 21:11, 4 horas 36 minutos después de que el camión con escalera de una mudanza cayera sobre la catenaria entre Banghak y Changdong. Las siete estaciones están abiertas y nadie resultó herido. Al sur de Changdong, el tren del aeropuerto y las líneas 2 a 9 circularon con normalidad; los primeros trenes de mañana salen con el horario de siempre."
+        "en": "The taproom on Yeonmujang-gil closes all floors on Thursday 17 December for a private full-building rental, the day after the Burberry Festive takeover ends. There is no regular closing day: it closes only for the private rentals on 1-3 and 17 December and runs 12:00-24:00 on every other day, so it is open tonight to midnight and again from the 18th.",
+        "ja": "ヨンムジャンギルのタップルームは12月17日（木）、バーバリーのフェスティブ・テイクオーバーが終わる翌日に全館貸切のため全フロア休みます。定休日はなく、12月1〜3日と17日の貸切のときだけ休み、それ以外は12:00〜24:00。今夜は24:00まで開き、18日からまた開きます。",
+        "tw": "練兵場街的 Taproom 12 月 17 日（週四）全館包場，全層休店 — 也就是 Burberry 節慶接管結束的隔天。沒有固定公休日，只在 12 月 1–3 日與 17 日包場時休息，其他日子 12:00–24:00；今晚開到午夜，18 日起再開。",
+        "cn": "练兵场街的 Taproom 12 月 17 日（周四）全馆包场，全层歇店 — 也就是 Burberry 节庆接管结束的次日。没有固定公休日，只在 12 月 1–3 日与 17 日包场时休息，其他日子 12:00–24:00；今晚开到午夜，18 日起再开。",
+        "es": "El taproom de Yeonmujang-gil cierra todas sus plantas el jueves 17 de diciembre por un alquiler privado del edificio completo, el día después de que acabe el takeover festivo de Burberry. No tiene día de cierre regular: solo cierra por los alquileres del 1 al 3 y del 17 de diciembre y abre 12:00-24:00 el resto, así que hoy está abierto hasta medianoche y vuelve el 18."
       }
     },
     {
@@ -544,41 +495,6 @@
       }
     },
     {
-      "id": "museum-closure",
-      "priority": 1,
-      "from": "2026-12-07",
-      "to": "2026-12-07",
-      "source": "spot #66 notice, checked 2026-12-06 — quarterly first-Monday closure (Mar/Jun/Sep/Dec)",
-      "when": {
-        "en": "Today, 7 Dec",
-        "ja": "本日12/7",
-        "tw": "今天 12/7",
-        "cn": "今天 12/7",
-        "es": "Hoy, 7 dic"
-      },
-      "brief": {
-        "en": "Museum closed today",
-        "ja": "国立中央博物館 本日休館",
-        "tw": "國立中央博物館今休館",
-        "cn": "国立中央博物馆今闭馆",
-        "es": "Museo Nacional cerrado hoy"
-      },
-      "title": {
-        "en": "The National Museum of Korea is closed today",
-        "ja": "国立中央博物館は本日休館",
-        "tw": "國立中央博物館今天休館",
-        "cn": "国立中央博物馆今天闭馆",
-        "es": "El Museo Nacional de Corea está cerrado hoy"
-      },
-      "text": {
-        "en": "Galleries closed for the quarterly first-Monday closure; the outdoor gardens stay open. Normal hours 09:30–17:30 return Tuesday 8 Dec — a good rain-or-cold plan for tomorrow.",
-        "ja": "四半期ごとの第1月曜休館で展示室は休み。屋外庭園は開放しています。通常どおり 09:30〜17:30 に戻るのは 12/8（火）— 雨や寒さの日の明日の候補に。",
-        "tw": "因每季第一個週一定期休館，展廳不開放；戶外庭園照常開放。12/8（週二）起恢復 09:30–17:30，是明天雨天或寒冷時的好去處。",
-        "cn": "因每季第一个周一定期闭馆，展厅不开放；户外庭园照常开放。12/8（周二）起恢复 09:30–17:30，适合明天雨天或寒冷时安排。",
-        "es": "Galerías cerradas por el cierre trimestral del primer lunes; los jardines exteriores siguen abiertos. El horario normal 09:30–17:30 vuelve el martes 8, buen plan para un día de frío o lluvia."
-      }
-    },
-    {
       "id": "korail-strike-notice",
       "priority": 7,
       "from": "2026-12-05",
@@ -630,7 +546,7 @@
   ],
   "weather": {
     "for": "2026-12-16",
-    "fetched": "2026-12-16T04:19+09:00",
+    "fetched": "2026-12-16T06:53+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
       "date": "2026-12-16",
