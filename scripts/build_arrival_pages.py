@@ -154,7 +154,9 @@ PAGES = [
              'No. A valid K-ETA, or residence registration, replaces it — there is nothing to file.'),
             ('Can I fill it in at the airport instead?',
              'There are paper forms on the plane and at the airport, but that is the queue the online '
-             'form exists to skip. File it from home, three days out, and keep the confirmation.'),
+             'form exists to skip. File it from home, three days out, and keep the confirmation. '
+             'Right now the portal is closed for maintenance (to 6 January 2027), so the paper card '
+             'is the only way in — the notice at the top of this page has the details.'),
             ('Is this the same as the arrival card handed out on the plane?',
              'Yes — the same declaration, filed before you land instead of in the cabin. You do not '
              'fill it twice.'),
@@ -276,7 +278,8 @@ PAGES = [
              'いいえ。有効な K-ETA か外国人登録があれば提出は不要です。'),
             ('空港で書いてもいいですか？',
              '紙の用紙は機内と空港にもありますが、その列を避けるためのオンラインフォームです。'
-             '自宅で3日前に出して、控えを残してください。'),
+             '自宅で3日前に出して、控えを残してください。いまはポータルがメンテナンス中（2027年1月6日まで）'
+             'なので紙のカードが唯一の手段です。詳しくはこのページ冒頭の案内に。'),
             ('機内で配る入国カードと同じものですか？',
              '同じ申告です。機内ではなく着陸前に出すだけで、二度書くことはありません。'),
             ('23:50 着の便です。どの日で数えますか？',
@@ -392,7 +395,8 @@ PAGES = [
              '不用。有效的 K-ETA 或外國人登錄就取代它，沒有東西要填。'),
             ('可以在機場再寫嗎？',
              '機上和機場都有紙本，但那正是線上表單要幫你避開的隊伍。出發前 3 天在家填好，'
-             '把確認畫面留著。'),
+             '把確認畫面留著。目前入口網站在維護（至 2027 年 1 月 6 日），紙本卡是唯一的方式；'
+             '詳見本頁最上方的說明。'),
             ('和飛機上發的入境卡是同一張嗎？',
              '是同一份申報，只是改成落地前送出，不會被要求寫兩次。'),
             ('我的班機 23:50 落地，算哪一天？',
@@ -508,7 +512,8 @@ PAGES = [
              '不用。有效的 K-ETA 或外国人登录就取代它，没有东西要填。'),
             ('可以在机场再写吗？',
              '机上和机场都有纸质表格，但那正是线上表单要帮你避开的队伍。出发前 3 天在家填好，'
-             '把确认页面留着。'),
+             '把确认页面留着。目前网站在维护（至 2027 年 1 月 6 日），纸质卡是唯一方式；'
+             '详见本页最上方的说明。'),
             ('和飞机上发的入境卡是同一张吗？',
              '是同一份申报，只是改成落地前提交，不会被要求写两次。'),
             ('我的航班 23:50 落地，算哪一天？',
@@ -633,7 +638,9 @@ PAGES = [
              'No. La K-ETA vigente, o el registro de residencia, la sustituye: no hay nada que enviar.'),
             ('¿Puedo rellenarla en el aeropuerto?',
              'Hay formularios en papel en el avión y en el aeropuerto, pero la cola es justo lo que evita '
-             'el formulario online. Hazlo en casa, tres días antes, y guarda la confirmación.'),
+             'el formulario online. Hazlo en casa, tres días antes, y guarda la confirmación. Ahora el '
+             'portal está en mantenimiento (hasta el 6 de enero de 2027), así que la tarjeta en papel es '
+             'la única vía; el aviso del principio de esta página lo explica.'),
             ('¿Es la misma tarjeta que reparten en el avión?',
              'Es la misma declaración, enviada antes de aterrizar en lugar de en cabina: no se rellena dos veces.'),
             ('Mi vuelo aterriza a las 23:50. ¿Qué día cuenta?',
