@@ -13,7 +13,7 @@ a longer read:
      the region's own buttons — TW LINE·Dcard, CN 小红书·微信 (copy only: the /cn/ page and
      the cn. mirror stay free of external scripts), JA LINE·X, EN·ES WhatsApp·copy
   3. /cn/: one line under the LG U+ eSIM card explaining why its price is not the EN
-     page's $1.59 (a different product: LG U+ unlimited, 010 number at the airport counter)
+     page's data-eSIM range (a different product: LG U+ unlimited, 010 number at the airport counter)
   4. /cn/: one line at the .kml download saying mainland China cannot open Google Maps,
      so save the file first and use Naver Map (Chinese UI) or Amap on the ground
   5. a one-line, solo-female context under Welcome Pickups, Radical Storage and Creatrip
@@ -443,10 +443,11 @@ def main() -> int:
     s0 = s = cn.read_text(encoding="utf-8")
 
     esim_line = (
-        '<p class="ktb-jn-fine"><b>为什么价格和英文版写的 $1.59 不一样？</b> 不是同一件商品：'
-        '$1.59 是 Klook 那档纯流量卡（不含韩国号码，价格随天数与流量变）；这里标的是 LG U+ '
-        '无限流量 eSIM，$4.17 起、扫 QR 码开通，含 010 号码的方案要在 LG U+ 机场柜台领取、'
-        '$11.55 起。中国购买的 iPhone 不支持 eSIM（港澳版只有 iPhone 12 mini／SE2／XS 支持），'
+        '<p class="ktb-jn-fine"><b>为什么价格和英文版写的区间不一样？</b> 不是同一件商品：'
+        '英文版那档是 Klook 的纯流量卡（不含韩国号码，价格随天数与流量变，约 $3–5）；'
+        '这里标的是 LG U+ 无限流量 eSIM，约 $4 起、扫 QR 码开通，含 010 号码的方案要在 '
+        'LG U+ 机场柜台领取、约 $11–14 起。中国购买的 iPhone 不支持 eSIM（港澳版只有 '
+        'iPhone 12 mini／SE2／XS 支持），'
         'Pixel・OPPO 也不行，买前先确认机型。</p>'
     )
     m = re.search(r'(<a class="ktb-jn-b" href="https://airalo\.tp\.st/xsyqoCch"[^\n]*</a>\n)(\s*)</div>', s)
@@ -460,8 +461,9 @@ def main() -> int:
     s = (s[:m.end()] + "\n" + m.group(2) + "<!--P5-SF:esim-->" + esim_line
          + "<!--/P5-SF:esim-->" + s[m.end():])
 
-    # the CN card says $13.59; the product page shows $13.58
-    s = s.replace("原价 $13.59，85 折 $11.55 起", "原价 $13.58，85 折 $11.55 起")
+    # 2026-12-15: the card and the explainer both read as ranges now — the old
+    # "$13.59 vs $13.58" correction has nothing left to correct
+    s = s.replace("原价 $13.59，85 折 $11.55 起", "折后约 $11–14 起")
 
     kml_line = (
         '<p class="fo-kml-n" style="margin-top:5px"><b>在中国大陆先存好：</b>不挂 VPN 打不开 Google 地图，'
