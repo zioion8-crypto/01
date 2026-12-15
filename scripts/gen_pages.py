@@ -1484,6 +1484,7 @@ def closure_page(lang, path, p, alts, data, all_closure):
 # /hub/nearby/.
 # ---------------------------------------------------------------------------
 DS_VER = "20261215g"
+DS_CSS_VER = "20261216a"
 _HERE = os.path.dirname(os.path.abspath(__file__))
 RICH_DIR = os.path.join(_HERE, "..", "hub", "data", "rich")
 HOPEN_PATH = os.path.join(_HERE, "..", "hub", "data", "home-open.json")
@@ -1616,7 +1617,7 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=%s">%s
 </head><body class="ds-page ds-near"><div class="ds-wrap">%s</div></body></html>"""
-            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_VER, script, body))
+            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, body))
 
 
 def ds_stats(lang, n, n_solo):

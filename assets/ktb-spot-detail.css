@@ -249,6 +249,17 @@ body.ds-page .ds-sd-feedall:visited{color:var(--ds-coral-deep,#d93b28)}
 .ds-sd-barwrap{flex:0 0 auto;border-top:1px solid var(--ds-line,#f3e2d9);
   background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
   padding:7px 10px calc(7px + env(safe-area-inset-bottom,0px))}
+
+/* 2026-12-15 (#114811): the postcard row sits above the four fixed actions — one
+   full-width tap under the thumb, so a fifth icon never crowds the 390 px grid. */
+.ds-sd-card{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;
+  min-height:42px;margin:0 0 6px;padding:8px 10px;border:1px solid #f6c9b6;border-radius:12px;
+  background:linear-gradient(180deg,#fff2eb,#ffe6db);color:#c2391f;
+  font-family:inherit;font-size:12.6px;font-weight:800;line-height:1.15;letter-spacing:-.01em;
+  cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ds-sd-card span{font-size:15px;line-height:1}
+.ds-sd-card b{font-weight:800}
+.ds-sd-card:active{background:#ffd9c9}
 .ds-sd-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .ds-sd-act{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
   min-height:50px;padding:4px 2px;border:1px solid var(--ds-line,#f3e2d9);border-radius:12px;
@@ -275,6 +286,7 @@ body.ds-page .ds-sd-feedall:visited{color:var(--ds-coral-deep,#d93b28)}
   .ktb-sd-sheet{background:#171310}
   .ds-sd-state,.ds-sd-facts,.ds-sd-fact,.ktb-sd-sec,.ktb-sd-fact,.ds-sd-report,
   .ds-sd-barwrap,.ds-sd-act{background:#221c18;border-color:#3c2f27;color:#f1e6de}
+  .ds-sd-card{background:#3a2119;border-color:#6b3a28;color:#ffb59f}
   .ds-sd-state{color:#f1e6de}
   .ds-sd-fact dd,.ktb-sd-sec p,.ktb-sd-row .rv,.ktb-sd-fact .v{color:#e3d7cd}
   .ds-sd-aff{background:#241a15;border-color:#4a3527}
