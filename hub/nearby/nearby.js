@@ -224,7 +224,7 @@
      2026-12-14 P1 (#111224): all 109 places are free, so the page always reads the full
      index (spots.json). The split file that carried nine full records and 100 area-only
      rows is gone from this path; a pass token no longer changes what is listed. */
-  fetch(DATA + 'spots.json?v=20261215a')
+  fetch(DATA + 'spots.json?v=20261216a')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       st.all = data.spots || [];
@@ -264,7 +264,7 @@
      without an entry is left unmarked: the card says nothing rather than guess, and the
      note under the filter says how many of the 109 carry a checked closing day. */
   function loadClosures() {
-    fetch(DATA + 'spot-closures.json?v=20261215a')
+    fetch(DATA + 'spot-closures.json?v=20261216a')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.clos = d || null;
@@ -287,7 +287,7 @@
      Until the file arrives (or if it never does) every card keeps the checked
      date it shipped with, so nothing on the page claims a state it cannot know. */
   function loadOpenNow() {
-    fetch(DATA + 'home-open.json?v=20261215f')
+    fetch(DATA + 'home-open.json?v=20261216a')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.open = {};
@@ -388,7 +388,7 @@
 
   /* ---------- per-market picks (self-market guide/community + Korean local, mixed) ---------- */
   function loadPicks() {
-    fetch(DATA + 'regional-picks.json?v=20261215a')
+    fetch(DATA + 'regional-picks.json?v=20261216a')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         st.picks = d && d.markets ? d.markets : null;
@@ -695,7 +695,7 @@
   var richCache = {};
   function loadRich(no) {
     if (richCache[no]) return Promise.resolve(richCache[no]);
-    return fetch(DATA + 'rich/' + no + '.json?v=20261215h')
+    return fetch(DATA + 'rich/' + no + '.json?v=20261216a')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         var rich = (d && d.rich) || null;

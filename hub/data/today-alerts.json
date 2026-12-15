@@ -249,7 +249,7 @@
         "es": "La acumulación familiar de millas y las millas no acreditadas se cierran el 16 de diciembre a las 18:00, y la membresía de Star Alliance termina a las 23:59 de esa noche. Del 17 a las 00:00 al 18 a las 14:00 (38 horas) no se pueden emitir billetes premio, mejoras de clase, Cash & Miles ni cupones electrónicos de Asiana; los billetes ya emitidos y los extras ya comprados siguen valiendo. El número de vuelo pasa de OZ a KE y, en Incheon T2, el check-in de Jin Air se traslada de la fila E a la J y el autochequeo de equipaje de F a L."
       }
     },
-{
+    {
       "id": "christmas-day-seoul-2026-12-25",
       "priority": 2,
       "from": "2026-12-15",
@@ -629,29 +629,29 @@
     }
   ],
   "weather": {
-    "for": "2026-12-15",
-    "fetched": "2026-12-15T05:41+09:00",
+    "for": "2026-12-16",
+    "fetched": "2026-12-16T04:19+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
-      "date": "2026-12-15",
-      "condition": "Drizzle",
-      "icon": "🌦",
-      "high": 8,
-      "low": 3,
-      "word": {
-        "en": "drizzle",
-        "ja": "小雨",
-        "tw": "小雨",
-        "cn": "小雨",
-        "es": "llovizna"
-      }
-    },
-    "tomorrow": {
       "date": "2026-12-16",
       "condition": "Rain",
       "icon": "🌧",
       "high": 6,
       "low": 4,
+      "word": {
+        "en": "rain",
+        "ja": "雨",
+        "tw": "雨",
+        "cn": "雨",
+        "es": "lluvia"
+      }
+    },
+    "tomorrow": {
+      "date": "2026-12-17",
+      "condition": "Rain",
+      "icon": "🌧",
+      "high": 6,
+      "low": 2,
       "word": {
         "en": "rain",
         "ja": "雨",
