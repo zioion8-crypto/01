@@ -104,7 +104,7 @@ TEXT["en"] = {
     "gapb_h": "Take the taxi",
     "gapb_p": "Fixed zone fare ₩75,000–95,000 by district, tolls included; the meter between 23:00 and 02:00 carries a 40% night surcharge. At 2 a.m. the roads are empty: 40–70 minutes to central Seoul.",
     "cta_label": "Book it before you fly",
-    "cta_title": "Airport pickup at the taxi price, booked in advance ↗",
+    "cta_title": "Airport pickup at a fixed fare per car, booked in advance ↗",
     "cta_sub": "flat prepaid fare, English-speaking driver · Welcome Pickups",
     "cta_note": "A paid booking, not a free tool: if the flight slips, the driver waits with your name. The night bus and the taxi rank above stay the cheaper options.",
 

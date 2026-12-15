@@ -100,7 +100,7 @@ TEXT["ja"] = {
     "gapb_h": "タクシーで行く",
     "gapb_p": "区域定額₩75,000〜95,000（通行料込み）、23:00〜02:00のメーターは夜間40%増し。午前2時の道路は空いていて、都心まで40〜70分です。",
     "cta_label": "出発前に予約する",
-    "cta_title": "タクシー定価の空港送迎を事前予約 ↗",
+    "cta_title": "空港送迎を定額で事前予約（1台ごと）↗",
     "cta_sub": "定額前払い・英語ドライバー · Welcome Pickups",
     "cta_note": "有料の予約です（無料ツールではありません）。フライトが遅れても名前を掲げて待ちます。安さなら上の深夜バスと指定乗り場のタクシーです。",
 
@@ -261,7 +261,7 @@ TEXT["tw"] = {
     "gapb_h": "搭計程車",
     "gapb_p": "區域定額 ₩75,000–95,000（含通行費）；23:00–02:00 跳表加 40%。凌晨兩點路上沒車，到市中心 40–70 分鐘。",
     "cta_label": "出發前先訂",
-    "cta_title": "以計程車定價預約機場接送 ↗",
+    "cta_title": "以固定價預約機場接送（每車計價）↗",
     "cta_sub": "固定價預付・英語司機 · Welcome Pickups",
     "cta_note": "這是付費預約，不是免費工具：航班延誤司機會舉牌等。想省錢就搭上面的深夜巴士或排班計程車。",
 
@@ -420,7 +420,7 @@ TEXT["cn"] = {
     "gapb_h": "打车",
     "gapb_p": "区域定额 ₩75,000–95,000（含通行费）；23:00–02:00 打表加 40%。凌晨两点路上没车，到市中心 40–70 分钟。",
     "cta_label": "出发前先订",
-    "cta_title": "按出租车价格预约接机 ↗",
+    "cta_title": "固定价预约接机（按车计价）↗",
     "cta_sub": "一口价预付・英语司机 · Welcome Pickups",
     "cta_note": "这是付费预约，不是免费工具：航班延误司机会举牌等。想省钱就坐上面的深夜大巴或在指定乘车点打车。",
 
@@ -579,7 +579,7 @@ TEXT["es"] = {
     "gapb_h": "Tomar el taxi",
     "gapb_p": "Tarifa fija por zona, ₩75.000–95.000 según el distrito y con peajes incluidos; entre las 23:00 y las 02:00 el taxímetro suma un 40% nocturno. A las 2 de la mañana la carretera está vacía: 40–70 minutos al centro.",
     "cta_label": "Resérvalo antes de volar",
-    "cta_title": "Recogida en el aeropuerto al precio del taxi, reservada ↗",
+    "cta_title": "Recogida en el aeropuerto a tarifa fija por coche, reservada ↗",
     "cta_sub": "tarifa fija prepagada, conductor que habla inglés · Welcome Pickups",
     "cta_note": "Es una reserva de pago, no una herramienta gratuita: si el vuelo se retrasa, el conductor espera con tu nombre. El bus nocturno y la parada de taxi de arriba siguen siendo más baratos.",
 
