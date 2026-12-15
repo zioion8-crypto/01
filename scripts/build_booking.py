@@ -561,6 +561,7 @@ def build(lang: str) -> str:
    navigation started while the head is still being parsed is dropped by the browser. */
 (function () {{
   function go() {{
+    try {{ document.documentElement.setAttribute('data-p21', 'entered:' + location.search); }} catch (e) {{}}
     var m = location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/i);
     if (!m) return;
     var l = m[1].toLowerCase();
@@ -568,6 +569,7 @@ def build(lang: str) -> str:
       return p && !/^lang=(en|ja|tw|cn|es)$/i.test(p);
     }}).join('&');
     var path = l === 'en' ? '/hub/booking/' : '/hub/booking/' + l + '/';
+    try {{ document.documentElement.setAttribute('data-p21', 'to:' + path + '|' + rest); }} catch (e) {{}}
     location.replace(path + (rest ? '?' + rest : '') + location.hash);
   }}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
