@@ -82,6 +82,16 @@ the data has not been reconciled for, or to ship while a row's window has alread
 closed, or while an alert is missing one of its five languages. A clock alone can
 move the date on a page; it must not be able to move it past the facts.
 
+On 17 December the row that had been the heads-up came due. The one place of the
+109 shut today is #51 Seoul Brewery Seongsu, closed all floors for a private
+rental and back at 12:00 on the 18th (the Hapjeong taproom trade as usual), and
+#101 Jamae Guksu opened again at 09:00 in Jeju City after its regular Wednesday,
+so its one-day row went out and the page now leads with the brewery and the day
+Asiana turns into Korean Air: the 16 December mileage deadlines have closed and
+the live part is the 38-hour freeze from 00:00 today to 14:00 on the 18th. Seoul
+moved from rain to a grey day — drizzle before dawn, dry from late morning, 6/3 °C,
+clear overnight — and the banner chip carries the same 6/3 °C.
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
     python3 scripts/build_alerts_pages.py --check-fresh  # exit 3 if the page is not stamped today
@@ -244,72 +254,67 @@ PAGES = {}
 
 PAGES['en'] = {
     'path': 'en/alerts/index.html', 'lang_attr': 'en', 'locale': 'en_US',
-    'title': 'Jeju noodle house shut today; Seoul brewery shut 17 Dec',
+    'title': 'Seoul brewery shut today; Jeju noodle house open again',
     'desc': (
-    "Jeju's Jamae Guksu is closed today and back at 09:00 tomorrow; Seoul Brewery "
-    "Seongsu shuts on 17 Dec. Seoul: rain, 6/4 °C. Asiana mileage desk closes 18:00."
+    "Seoul Brewery Seongsu shut all day today, back 12:00 on 18 Dec; Jeju's Jamae "
+    "Guksu back at 09:00. Asiana becomes Korean Air today. Seoul: drizzle, 6/4 °C."
     ),
     'kicker': 'Korea Travel Bible · travel alerts',
     'h1': (
-    'Seoul, {en_day}: a Jeju noodle house is shut today, and a Seoul brewery shuts '
-    'tomorrow'
+    'Seoul, {en_day}: a Seoul brewery is shut all day, and a Jeju noodle house is '
+    'open again'
     ),
     'sub': (
     'Checked {en_long}, {time} KST. One place in the checked 109 is closed today — '
-    'Jamae Guksu, the pork-noodle shop on Hanggollam-gil in Jeju City, which rests '
-    'every Wednesday and reopens at 09:00 on Thursday 17 December (09:00–18:00, '
-    'break 14:30–16:10, last order 17:50; next closure 23 December). The heads-up '
-    'for tomorrow is in Seoul: Seoul Brewery\'s Seongsu taproom closes all floors on '
-    'Thursday 17 December for a private rental and comes back on the 18th, and on '
-    'the same day Asiana becomes Korean Air — which means tonight is the deadline '
-    'side of that change: family mileage pooling and missing-mileage claims close at '
-    '18:00 today and Star Alliance membership ends at 23:59. Seoul has a wet day: '
-    'rain from morning to night, 6 °C at its warmest and 4 °C at dawn, 5 °C after '
-    'dark, a 99% chance, and Thursday is wetter in the morning and dry by night. '
-    'Sunset is 17:15, so the Gwanghwamun lights still come on against a dark sky.'
+    'Seoul Brewery\'s Seongsu taproom, which shuts all floors for a private rental '
+    'and reopens at 12:00 on Friday 18 December (no regular closing day; otherwise '
+    '12:00–24:00, and the Hapjeong taproom is unaffected). Jeju is the opposite '
+    'case: Jamae Guksu on Hanggollam-gil reopened at 09:00 this morning after its '
+    'regular Wednesday and runs 09:00–18:00 with a break from 14:30 to 16:10 and '
+    'the last order at 17:50; the next closure is 23 December. Today is also the '
+    'Asiana day: the flight numbers turn from OZ to KE, and from 00:00 today to '
+    '14:00 on 18 December — 38 hours — award tickets, upgrades, Cash & Miles and '
+    'e-coupons cannot be issued, while the 16 December mileage deadlines have '
+    'closed. Seoul is grey rather than wet: drizzle before dawn clears by late '
+    'morning, 6 °C at its warmest, 3 °C at dawn, partly cloudy after dark. Sunset '
+    'is 17:15, so the Gwanghwamun lights still come on against a dark sky.'
     ),
-    'badge': 'TODAY — JEJU NOODLES SHUT · BREWERY SHUT 17 DEC',
+    'badge': 'TODAY — SEONGSU BREWERY SHUT · ASIANA SWITCHES',
     'calm': True,
     'status_b': (
-    'One place is closed today and one tomorrow, and both are back within a day: '
-    'Jamae Guksu in Jeju City is shut for its regular Wednesday and opens at 09:00 '
-    'on the 17th, and Seoul Brewery\'s Seongsu taproom shuts all day on Thursday 17 '
-    'December for a private rental. Everything the winter plan carries runs as '
-    'scheduled — the Gwanghwamun lights and market every night to 10 January, the '
-    'Seoul Plaza ice rink from Friday 18 December, the late buses and the temporary '
-    'taxi stands from the 17th. The line 1 accident of 14 December is two days over; '
-    'trains have run normally since.'
+    'One place is closed today, and it is back by noon tomorrow: Seoul Brewery\'s '
+    'Seongsu taproom shuts all floors for a private rental and reopens at 12:00 on '
+    '18 December. Jamae Guksu in Jeju City reopened at 09:00 this morning after its '
+    'regular Wednesday. Everything the winter plan carries runs as scheduled — the '
+    'Gwanghwamun lights and market every night to 10 January, the Seoul Plaza ice '
+    'rink from Friday 18 December, and from today the late-night plan: the last bus '
+    'to 01:00 on 87 routes and temporary taxi stands on 17, 18 and 24 December.'
     ),
     'status_rows': [
         (
-            'Jamae Guksu, today',
+            'Jamae Guksu, reopened',
             (
-            'Shut all day. The noodle shop in Jeju City closes every Wednesday; back '
-            'at 09:00 on 17 Dec (last order 17:50), next closure 23 Dec'
+            'Open again from 09:00 today — 09:00–18:00, break 14:30–16:10, last '
+            'order 17:50; closed again on 23 Dec'
             )
         ),
         (
-            'Seoul Brewery, 17 Dec',
+            'Seoul Brewery, today',
             (
-            'Closed all floors on Thursday 17 December for a private rental. No '
-            'regular closing day — 12:00–24:00 otherwise, and open tonight to '
-            'midnight'
+            'Shut all floors today for a private rental, back at 12:00 on 18 Dec. '
+            'No regular closing day — 12:00–24:00 otherwise; Hapjeong is open'
             )
         ),
         (
             'Seoul today',
-            (
-            'Rain from morning to night, 6 °C at its warmest and 4 °C at dawn, 5 °C '
-            'after dark, 99% — an umbrella day; it clears overnight on Thursday'
-            )
+            'Drizzle before dawn, dry from late morning: 6 °C at its warmest, 3 °C at dawn, a cloudy evening and partly cloudy after dark',
         ),
         (
-            '16 Dec Asiana',
+            '17 Dec Asiana',
             (
-            'Tonight is the deadline: family mileage pooling and missing-mileage '
-            'claims close 18:00, Star Alliance ends 23:59. Award tickets, upgrades, '
-            'Cash & Miles and e-coupons freeze 17 Dec 00:00 → 18 Dec 14:00 (38 '
-            'hours).'
+            'OZ becomes KE today: award tickets, upgrades, Cash & Miles and '
+            'e-coupons cannot be issued from 17 Dec 00:00 to 18 Dec 14:00 (38 '
+            'hours). The 16 Dec mileage deadlines have closed.'
             )
         ),
         (
@@ -373,52 +378,46 @@ PAGES['en'] = {
             'normal — the 10 Dec rail strike is still off, the union votes 21–23 Dec'
         ),
     ],
-    'go_h': 'The two places today, and the days around them',
+    'go_h': 'The two places, and the days around them',
     'go_lead': (
-    'One is in Jeju City and one in Seongsu, and neither closure lasts more than a '
-    'day. Everything else on the winter calendar runs as planned.'
+    'The Seongsu brewery is shut all day today and the Jeju noodle house is open '
+    'again; neither closure lasts more than a day. Everything else on the winter '
+    'calendar runs as planned.'
     ),
     'go': [
         (
             'Jamae Guksu, Jeju City',
             (
-            'The pork-noodle shop on Hanggollam-gil closes every Wednesday, and 16 '
-            'December is a Wednesday. It reopens at 09:00 on the 17th and runs '
-            '09:00–18:00 with a break from 14:30 to 16:10 and the last order at '
-            '17:50; the next closure is 23 December. It is the only one of the 109 '
-            'checked places shut today, so everything else on your Jeju list is '
-            'open as usual — and the queue here is shortest in the first hour.'
+            'The pork-noodle shop on Hanggollam-gil was shut for its regular '
+            'Wednesday and opened again at 09:00 this morning: 09:00–18:00, a break '
+            'from 14:30 to 16:10, the last order at 17:50, and the next closure is '
+            '23 December. Nothing else on your Jeju list is affected, and the queue '
+            'here is shortest outside the lunch hour.'
             )
         ),
         (
             'Seoul Brewery, Seongsu',
             (
-            'The taproom on Yeonmujang-gil shuts all floors on Thursday 17 December '
-            'for a private full-building rental, the day after the Burberry Festive '
-            'takeover ends. There is no regular closing day: it closes only for the '
-            'private rentals on 1–3 and 17 December, and on every other day it runs '
-            '12:00–24:00. Tonight it is open to midnight; go before the 17th or from '
-            'the 18th.'
+            'The taproom on Yeonmujang-gil is shut all floors today, Thursday 17 '
+            'December, for a private full-building rental, and opens again at 12:00 '
+            'on Friday 18 December. There is no regular closing day: it closes only '
+            'for the private rentals on 1–3 and 17 December, and on every other day '
+            'it runs 12:00–24:00. The Hapjeong taproom is open as usual today.'
             )
         ),
         (
             'If you are in Seoul today',
             (
-            'It rains: 99%, 6 °C, 5 °C after dark. The square still works — lights '
-            '18:00–23:00, market 17:30–22:00 — but the dry options are better today: '
-            'the palace halls, the National Museum (open to 21:00 on Wednesdays), '
-            'MMCA Seoul (to 21:00, free after 18:00) and the City Hall observatory. '
-            'Sunset 17:15.'
+            'The drizzle is over by late morning: 6 °C at its warmest, 4 °C after '
+            'dark, and a cloudy evening that suits the square — lights 18:00–23:00, '
+            'market 17:30–22:00, the City Hall observatory free to 21:00 on a '
+            'Thursday, and the museums to 18:00 (MMCA Seoul free from 18:00 on its '
+            'late nights, which are Wednesday and Saturday). Sunset 17:15.'
             )
         ),
         (
-            'Tomorrow, 17 December',
-            (
-            'Rain turns to drizzle (6 °C / 2 °C) and clears at night. The brewery is '
-            'shut, Asiana becomes Korean Air with flight numbers moving from OZ to '
-            'KE, and the late-night plan starts: the last bus to 01:00 on 87 routes '
-            'and temporary taxi stands 23:30–01:00 at four stations.'
-            )
+            'Tomorrow, 18 December',
+            'The brewery opens again at 12:00 and the Seoul Plaza ice rink opens at 10:00. The air turns properly cold: 3 °C by day and −3 °C at night, and 1 °C / −5 °C on Saturday, so the evening needs a proper coat.',
         ),
         (
             'From 18 December',
@@ -534,43 +533,46 @@ PAGES['en'] = {
         (
             'What to wear',
             (
-            '5 °C through the evening and rain on top of it: a waterproof layer, an '
-            'umbrella, gloves, and shoes for standing. The square is open sky and '
-            'the wind comes down Sejong-daero.'
+            '4–5 °C through the evening and a damp pavement after the morning '
+            'drizzle: a warm layer, gloves, and shoes for standing. The square is '
+            'open sky and the wind comes down Sejong-daero.'
             )
         ),
     ],
-    'wx_h': 'Seoul today: rain, 6 °C',
+    'wx_h': 'Seoul today: drizzle, then a dry grey day, 6 °C',
     'wx_b': (
-    'Rain through the day and into the evening — a 99% chance, 6 °C at its warmest '
-    'around 15:00, 4 °C before dawn and 5 °C after dark. Thursday is the second wet '
-    'day but a lighter one: drizzle, 6 °C / 2 °C, clearing overnight. Then the air '
-    'turns properly cold — 3 °C on Friday, 1 °C on Saturday, both below freezing at '
-    'night. Sunset 17:15, sunrise 07:40, so the lights come on against a dark sky.'
+    (
+    'Drizzle until about 09:00, then dry: 69% in the morning and 0% from 10:00,'
+    '6 °C at its warmest around 15:00, 3 °C before dawn and 4–5 °C after dark,'
+    'clearing to partly cloudy overnight. Friday is dry but colder — 3 °C by day,'
+    '−3 °C at night — and Saturday 1 °C / −5 °C. Sunset 17:15, sunrise 07:40, so'
+    'the lights come on against a dark sky.'
+)
     ),
     'act_h': 'Three cases — how they stand now',
     'act': [
         (
             'In Seoul today',
             (
-            'A rain plan: lights 18:00–23:00, market 17:30–22:00, observatory to '
-            '21:00, and the palace halls and the two museums stay dry. Line 5 to '
-            'Gwanghwamun; take an umbrella and a waterproof layer.'
+            'A dry evening after a damp morning: lights 18:00–23:00, market '
+            '17:30–22:00, the City Hall observatory free to 21:00, the palace halls '
+            'and the museums in the afternoon. Line 5 to Gwanghwamun; a warm layer '
+            'rather than an umbrella.'
             )
         ),
         (
             'Jeju, the noodle shop',
             (
-            'Closed today. It is back at 09:00 tomorrow and shuts again on 23 '
-            'December; the markets and the seafood places in Jeju City are the '
-            'day\'s option.'
+            'Open again today from 09:00 to 18:00, with the break at 14:30–16:10 '
+            'and the last order at 17:50. It shuts again on 23 December; the '
+            'markets and the seafood places in Jeju City run as usual.'
             )
         ),
         (
-            'Seongsu, the brewery tomorrow',
+            'Seongsu, the brewery today',
             (
-            'Open tonight to midnight and shut all of Thursday 17 December. Come '
-            'back on the 18th, when it opens at 12:00.'
+            'Shut all day for a private rental. Come back on the 18th, when it '
+            'opens at 12:00 — or go to the Hapjeong taproom today.'
             )
         ),
     ],
@@ -659,29 +661,28 @@ PAGES['en'] = {
         (
             'Is Jamae Guksu open today?',
             (
-            'No. The noodle shop in Jeju City closes every Wednesday and 16 '
-            'December is a Wednesday. It reopens at 09:00 on Thursday 17 December — '
-            '09:00–18:00, a break from 14:30 to 16:10, last order 17:50 — and the '
-            'next closure is 23 December. The queue is shortest before 10:00.'
+            'Yes. The noodle shop in Jeju City was shut yesterday for its regular '
+            'Wednesday and opened again at 09:00 today: 09:00–18:00, a break from '
+            '14:30 to 16:10, last order 17:50. The next closure is 23 December, and '
+            'the queue is shortest outside the lunch hour.'
             )
         ),
         (
-            'Is the Seongsu brewery open tomorrow?',
+            'Is the Seongsu brewery open today?',
             (
-            'No. Seoul Brewery Seongsu closes all floors on Thursday 17 December for '
-            'a private full-building rental. It has no regular closing day: it shuts '
-            'only for the private rentals on 1–3 and 17 December and otherwise runs '
-            '12:00–24:00, so it is open tonight and again from the 18th.'
+            'No. Seoul Brewery Seongsu closes all floors today, Thursday 17 '
+            'December, for a private full-building rental, and opens again at 12:00 '
+            'on the 18th. It has no regular closing day: it shuts only for the '
+            'private rentals on 1–3 and 17 December and otherwise runs 12:00–24:00.'
             )
         ),
         (
-            'What does the Asiana change mean for tonight?',
+            'What does the Asiana change mean today?',
             (
-            'Family mileage pooling and missing-mileage claims close at 18:00 today '
-            'and Star Alliance membership ends at 23:59 tonight; from 17 December '
-            '00:00 to 18 December 14:00 no award ticket, upgrade, Cash & Miles or '
-            'e-coupon can be issued. Tickets already issued still fly, and the flight '
-            'numbers turn from OZ to KE on the 17th.'
+            'Today is the switch: the flight numbers turn from OZ to KE, and from '
+            '00:00 today to 14:00 on 18 December no award ticket, upgrade, Cash & '
+            'Miles or e-coupon can be issued. Tickets already issued still fly, and '
+            'the 16 December mileage deadlines have closed.'
             )
         ),
         (
@@ -794,7 +795,8 @@ PAGES['en'] = {
             'https://www.seoulbrewery.com/',
             (
             'the official December temporary closures — 1–3 and 17 December — and '
-            'the 12:00–24:00 taproom with no regular closing day'
+            'the 12:00–24:00 taproom with no regular closing day; re-read on the '
+            'morning of 17 Dec, the day of the rental'
             )
         ),
         (
@@ -841,8 +843,7 @@ PAGES['en'] = {
             'Apple Weather',
             'https://developer.apple.com/weatherkit/data-source-attribution/',
             (
-            'the Seoul forecast for today: rain from morning to night, 6 °C high and '
-            '4 °C low, 99%, drizzle on Thursday'
+            'the Seoul forecast for today: drizzle until about 09:00 then dry, 6 °C high and 3 °C low, partly cloudy overnight'
             )
         ),
         (
@@ -888,62 +889,59 @@ PAGES['en'] = {
 
 PAGES['ja'] = {
     'path': 'ja/alerts/index.html', 'lang_attr': 'ja', 'locale': 'ja_JP',
-    'title': '済州の麺処が本日休み・聖水の醸造所は明日休み',
+    'title': '聖水の醸造所が本日休み・済州の麺処は営業再開',
     'desc': (
-    '済州のチャメグクスは本日定休日、明日09:00に再開。ソウルブルワリー聖水は17日が'
-    '終日休業です。ソウルは雨、6/4℃。アシアナのマイレージ手続きは本日18:00締切。'
+    'ソウルブルワリー聖水は本日終日休業、18日12:00に再開。済州のチャメグクスは本日'
+    '09:00から営業。アシアナは本日大韓航空に。ソウルは小雨のち曇り、6/4℃。'
     ),
     'kicker': 'Korea Travel Bible · 韓国交通アラート',
-    'h1': '{cjk_day}ソウル：済州の麺処は本日休み、聖水の醸造所は明日休み',
+    'h1': '{cjk_day}ソウル：聖水の醸造所は本日休み、済州の麺処は営業再開',
     'sub': (
     '{cjk_date} {time}（韓国時間）確認。確認済み109か所のうち本日休みは1か所だけです。'
-    '済州市ハンゴラム路の豚肉麺の店、チャメグクスが毎週水曜の定休日で、明日12月17日（木）'
-    '09:00に再開します（09:00〜18:00、休憩14:30〜16:10、ラストオーダー17:50、次の休みは'
-    '12月23日）。明日の注意はソウル側にあります。ソウルブルワリー聖水のタップルームが'
-    '12月17日（木）に全フロア貸切で終日休業し、18日に戻ります。同じ17日、アシアナ航空は'
-    '大韓航空になります。つまり締切は今夜です。家族のマイル合算と未加算マイルの申請が'
-    '本日18:00、スターアライアンスの会籍が本日23:59で終わります。ソウルは雨の一日：'
-    '朝から夜まで雨、最高6℃・未明4℃、日が落ちて5℃、降水確率99%。木曜は朝まで雨で夜に'
-    '上がります。日の入りは17:15、光化門の灯りは今夜も暗い空に点きます。'
+    'ソウルブルワリー聖水のタップルームが全フロア貸切で本日終日休業し、12月18日（金）'
+    '12:00に再開します（定休日はなく通常12:00〜24:00、合井店は通常営業）。済州は逆で、'
+    'ハンゴラム路のチャメグクスは毎週水曜の定休日が明けて、本日09:00から営業しています'
+    '（09:00〜18:00、休憩14:30〜16:10、ラストオーダー17:50、次の休みは12月23日）。'
+    '本日はアシアナの日でもあり、便名がOZからKEに変わり、本日00:00から12月18日14:00までの'
+    '38時間、特典航空券・アップグレード・Cash & Miles・電子優待券は発行できません。'
+    '12月16日のマイル手続きは締め切られました。ソウルは雨ではなく曇り：未明の小雨は'
+    '午前中に上がり、最高6℃・未明3℃、夜は曇りのち晴れ。日の入りは17:15、光化門の灯りは'
+    '今日も暗い空に点きます。'
     ),
-    'badge': '本日 — 済州の麺処が休み・聖水の醸造所は明日休み',
+    'badge': '本日 — 聖水の醸造所が休み・アシアナ統合',
     'calm': True,
     'status_b': (
-    '本日休みが1か所、明日休みが1か所、どちらも1日で戻ります。済州市のチャメグクスは'
-    '毎週水曜の定休日で17日09:00に開き、ソウルブルワリー聖水のタップルームは12月17日（木）'
-    'に全フロア貸切で終日休みます。冬の予定はすべて予定どおりです。光化門のライトと'
-    'マーケットは1月10日まで毎晩、ソウル広場のスケートリンクは12月18日（金）から、'
-    '深夜バスと臨時タクシー乗り場は17日から動きます。12月14日の1号線事故はすでに'
-    '2日過ぎ、列車は平常どおりです。'
+    '本日休みは1か所だけで、明日の正午には戻ります。ソウルブルワリー聖水のタップルームが'
+    '全フロア貸切で本日終日休み、12月18日（金）12:00に再開します。済州市のチャメグクスは'
+    '毎週水曜の定休日が明けて、本日09:00から営業しています。冬の予定はすべて予定どおりです。'
+    '光化門のライトとマーケットは1月10日まで毎晩、ソウル広場のスケートリンクは12月18日（金）'
+    'から、そして本日から深夜対策が動きます。87路線の最終バスが01:00まで、臨時タクシー乗り場は'
+    '12月17日・18日・24日です。'
     ),
     'status_rows': [
         (
-            '本日 麺処',
+            'チャメグクス 再開',
             (
-            '終日休み。済州市の麺処は毎週水曜が定休日。17日09:00に再開（ラストオーダー'
-            '17:50）、次の休みは23日'
+            '本日09:00から営業 — 09:00〜18:00、休憩14:30〜16:10、ラストオーダー'
+            '17:50。次の休みは23日'
             )
         ),
         (
             '12/17 醸造所',
             (
-            '12月17日（木）は全フロア貸切で終日休み。定休日はなく、通常は12:00〜24:00。'
-            '今夜は24:00まで営業'
+            '本日は全フロア貸切で終日休み、18日12:00に再開。定休日はなく通常は'
+            '12:00〜24:00、合井店は営業'
             )
         ),
         (
             'ソウル天気',
-            (
-            '朝から夜まで雨、最高6℃・未明4℃・夜5℃、降水確率99% — 傘の日。木曜の夜には'
-            '上がります'
-            )
+            '未明の小雨は午前中に上がり、ひる過ぎから乾きます。最高6℃・未明3℃、夜は曇りのち晴れ',
         ),
         (
-            '12/16 アシアナ',
+            '12/17 アシアナ',
             (
-            '締切は今夜。家族のマイル合算と未加算マイルの申請は18:00、スターアライアンスは'
-            '23:59で終了。特典航空券・アップグレード・Cash & Miles・電子優待券は'
-            '12/17 00:00〜12/18 14:00の38時間、発行できません。'
+            '本日OZがKEに。特典航空券・アップグレード・Cash & Miles・電子優待券は'
+            '12/17 00:00〜12/18 14:00の38時間、発行できません。12/16のマイル締切は終了'
             )
         ),
         (
@@ -979,43 +977,38 @@ PAGES['ja'] = {
         ('最終バス', '12/17から87路線が01:00まで — 日曜と祝日は除く'),
         ('他路線', '平常 — 12/10の鉄道ストは中止のまま、組合投票は12/21〜23'),
     ],
-    'go_h': '本日の2か所と、その前後の日',
-    'go_lead': 'ひとつは済州市、ひとつは聖水。どちらの休みも1日を超えません。冬の予定はほかも予定どおりです。',
+    'go_h': '2か所と、その前後の日',
+    'go_lead': '聖水の醸造所は本日終日休み、済州の麺処は本日から営業。どちらの休みも1日を超えません。'
+                '冬の予定はほかも予定どおりです。',
     'go': [
         (
             'チャメグクス（済州市）',
             (
-            'ハンゴラム路の豚肉麺の店は毎週水曜が定休日で、12月16日は水曜です。'
-            '17日09:00に再開し、09:00〜18:00、14:30〜16:10が休憩、ラストオーダー17:50、'
-            '次の休みは12月23日。確認済み109か所で本日休みはここだけなので、済州の他の'
-            '予定はいつもどおり開いています。行列が最も短いのは開店から最初の1時間です。'
+            'ハンゴラム路の豚肉麺の店は、昨日が毎週水曜の定休日で、本日09:00から営業して'
+            'います：09:00〜18:00、14:30〜16:10が休憩、ラストオーダー17:50、次の休みは'
+            '12月23日。済州の他の予定は影響を受けず、行列が最も短いのは昼どきを外した'
+            '時間です。'
             )
         ),
         (
             'ソウルブルワリー聖水',
             (
-            'ヨンムジャンギルのタップルームは12月17日（木）、バーバリーのフェスティブ・'
-            'テイクオーバーが終わる翌日に、全館貸切のため全フロア休みます。定休日は'
-            'ありません。12月1〜3日と17日の貸切のときだけ休み、それ以外は12:00〜24:00。'
-            '今夜は24:00まで開いています。17日より前か、18日以降にどうぞ。'
+            'ヨンムジャンギルのタップルームは本日12月17日（木）、全館貸切のため全フロア休み、'
+            '12月18日（金）12:00に再開します。定休日はありません。12月1〜3日と17日の'
+            '貸切のときだけ休み、それ以外は12:00〜24:00。合井店は本日通常営業です。'
             )
         ),
         (
             '本日ソウルにいるなら',
             (
-            '雨です。降水確率99%、6℃、日が落ちて5℃。広場も成立します（ライト'
-            '18:00〜23:00、マーケット17:30〜22:00）が、今日は濡れない選択肢が優れています。'
-            '宮殿の内部、国立中央博物館（水曜は21:00まで）、国立現代美術館ソウル'
-            '（21:00まで、18:00以降は無料）、市庁舎展望台。日の入りは17:15。'
+            '小雨は午前中に上がります。最高6℃、日が落ちて4℃、夜は曇りで、広場に向く'
+            '一日です。ライト18:00〜23:00、マーケット17:30〜22:00、市庁舎の空の展望台は'
+            '木曜なので21:00まで無料、午後は宮殿の内部と博物館。日の入りは17:15。'
             )
         ),
         (
-            '明日12月17日',
-            (
-            '雨は小雨に変わり（6℃/2℃）、夜には上がります。醸造所は休み、アシアナは'
-            '大韓航空になって便名がOZからKEへ変わり、年末の深夜対策が始まります。'
-            '87路線の最終バスが01:00まで、4駅に23:30〜01:00の臨時タクシー乗り場。'
-            )
+            '明日12月18日',
+            '醸造所は12:00に再開し、ソウル広場のスケートリンクは10:00に開きます。空気は本格的に冷え、日中3℃・夜は氷点下3℃、土曜は1℃／氷点下5℃。夜はしっかりしたコートが要ります。',
         ),
         (
             '12月18日から',
@@ -1090,25 +1083,29 @@ PAGES['ja'] = {
                    '周辺の確認済み109か所は1枚の地図にあります。'),
         ('混雑', '週末の夜が最も混み、平日20:00以降は落ち着きます。ソウル市は光化門と徳寿宮の'
                  'リアルタイム混雑度をデータポータルで公開しています。'),
-        ('服装', '夜は5℃、そのうえ雨。防水の上着、傘、手袋、立っていても疲れない靴。'
-                 '広場は空が開け、世宗大路から風が入ります。'),
+        ('服装', '夜は4〜5℃で、朝の小雨で路面が濡れています。上着、手袋、立っていても'
+                 '疲れない靴。広場は空が開け、世宗大路から風が入ります。'),
     ],
-    'wx_h': '本日のソウル：雨、6℃',
+    'wx_h': '本日のソウル：小雨のち曇り、6℃',
     'wx_b': (
-    '昼も夜も雨。降水確率99%、15:00前後が最高6℃、未明4℃、日が落ちて5℃。木曜も雨ですが'
-    '軽く、小雨で6℃/2℃、夜には上がります。そのあと空気は本格的に冷え、金曜3℃・土曜1℃、'
-    'どちらも夜は氷点下。日の入り17:15、日の出07:40、灯りは今夜も暗い空に点きます。'
+    (
+    '09:00ごろまで小雨、そのあとは降りません（午前の降水確率69%、10:00以降0%）。'
+    '最高6℃は15:00前後、未明3℃、夜は4〜5℃、夜半には晴れてきます。金曜は降らずに寒く、'
+    '日中3℃・夜は氷点下3℃、土曜は1℃／氷点下5℃。日の入り17:15、日の出07:40、'
+    '灯りは今日も暗い空に点きます。'
+)
     ),
     'act_h': '3つの場合 — いまの状況',
     'act': [
         ('本日ソウル',
-         '雨の日の組み立て：ライト18:00〜23:00、マーケット17:30〜22:00、展望台は21:00まで。'
-         '宮殿の内部と2つの博物館なら濡れません。5号線で光化門へ、傘と防水の上着を。'),
+         '朝は湿って、夜は乾きます。ライト18:00〜23:00、マーケット17:30〜22:00、'
+         '市庁舎展望台は21:00まで無料、午後は宮殿の内部と博物館。5号線で光化門へ、'
+         '傘より上着を。'),
         ('済州 麺処',
-         '本日は休み。明日09:00に戻り、次の休みは12月23日。今日は済州市内の市場や海鮮の店が'
-         '選択肢です。'),
-        ('聖水 醸造所（明日）',
-         '今夜は24:00まで、12月17日（木）は終日休み。18日の12:00から戻ります。'),
+         '本日09:00から18:00まで営業、休憩14:30〜16:10、ラストオーダー17:50。次の休みは'
+         '12月23日。済州市内の市場や海鮮の店はいつもどおりです。'),
+        ('聖水 醸造所（本日）',
+         '本日は全館貸切で終日休み。18日の12:00から戻ります。今日は合井店へどうぞ。'),
     ],
     'free_h': '無料で今夜を組む',
     'free_lead': '登録も支払いもインストールも不要。',
@@ -1139,18 +1136,17 @@ PAGES['ja'] = {
     'faq_h': 'よくある質問',
     'faq': [
         ('チャメグクスは今日開いていますか？',
-         'いいえ。済州市のこの店は毎週水曜が定休日で、12月16日は水曜です。12月17日（木）09:00に'
-         '再開し、09:00〜18:00、14:30〜16:10が休憩、ラストオーダー17:50、次の休みは12月23日。'
-         '行列が最も短いのは10:00前です。'),
-        ('聖水の醸造所は明日開いていますか？',
-         'いいえ。ソウルブルワリー聖水は12月17日（木）に全館貸切のため全フロア休みます。'
-         '定休日はなく、12月1〜3日と17日の貸切のときだけ休み、それ以外は12:00〜24:00。'
-         '今夜は開いていて、18日からまた開きます。'),
-        ('アシアナの変更で今夜気をつけることは？',
-         '家族のマイル合算と未加算マイルの申請が本日18:00、スターアライアンスの会籍が本日23:59で'
-         '終わります。12月17日00:00から18日14:00までは、特典航空券・アップグレード・'
-         'Cash & Miles・電子優待券を発行できません。発券済みの航空券は有効で、便名は17日に'
-         'OZからKEへ変わります。'),
+         'はい。済州市のこの店は昨日が毎週水曜の定休日で、本日09:00から営業しています：'
+         '09:00〜18:00、14:30〜16:10が休憩、ラストオーダー17:50。次の休みは12月23日で、'
+         '行列が最も短いのは昼どきを外した時間です。'),
+        ('聖水の醸造所は今日開いていますか？',
+         'いいえ。ソウルブルワリー聖水は本日12月17日（木）、全館貸切のため全フロア休み、'
+         '18日12:00に再開します。定休日はなく、12月1〜3日と17日の貸切のときだけ休み、'
+         'それ以外は12:00〜24:00です。'),
+        ('アシアナの変更で今日気をつけることは？',
+         '今日が切り替えの日です。便名がOZからKEに変わり、本日00:00から12月18日14:00までは、'
+         '特典航空券・アップグレード・Cash & Miles・電子優待券を発行できません。発券済みの'
+         '航空券は有効で、12月16日のマイル締切は終了しています。'),
         ('クリスマスに開いているのは？',
          'ソウルの18か所が12月25日を営業日として公表しており、確認済み109か所のうちこの日を'
          '休業日とする場所はありません。宮殿は祝日の規則で、休館日が祝日に当たれば開館します。'
@@ -1193,8 +1189,9 @@ PAGES['ja'] = {
          '休みの当日12月16日の朝に確認'),
         ('12/16', '済州マップ（jejumap.kr）', 'https://www.jejumap.kr/',
          '同じ営業時間と水曜休みを同じ朝に確認'),
-        ('12/16', 'ソウルブルワリー', 'https://www.seoulbrewery.com/',
-         '公式の12月の臨時休業（1〜3日と17日）と、定休日のない12:00〜24:00のタップルーム'),
+        ('12/17', 'ソウルブルワリー', 'https://www.seoulbrewery.com/',
+         '公式の12月の臨時休業（1〜3日と17日）と、定休日のない12:00〜24:00のタップルーム — '
+         '貸切当日の12月17日朝に再確認'),
         ('12/10 16:44', 'ソウル市 — naesohnan', 'https://mediahub.seoul.go.kr/archives/2020319',
          'ソウルライト光化門 12/11〜1/10、18:00〜23:00。ファサードは18:00から30分おき、'
          '1日10回、最終22:30で1/3まで。市庁展望台の夜間開館は12/11〜2/9、日曜も'),
@@ -1207,7 +1204,7 @@ PAGES['ja'] = {
          '各会場の公式時間（ライトは18:00〜23:00）とスケートリンクの入場料₩1,000'),
         ('{src_short}, {time}', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '今日のソウル予報：朝から夜まで雨、最高6℃・最低4℃、降水確率99%、木曜は小雨'),
+         '今日のソウル予報：09:00ごろまで小雨のち乾燥、最高6℃・最低3℃、夜半には晴れ'),
         ('12/9', '宮殿・王陵管理団', 'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
          'ソウル18か所の12月25日一覧の根拠になる、宮殿の休館規則と祝日の例外'),
         ('12/4', '大韓航空 — 告知', 'https://www.koreanair.com/',
@@ -1226,40 +1223,55 @@ PAGES['ja'] = {
 
 PAGES['tw'] = {
     'path': 'tw/alerts/index.html', 'lang_attr': 'zh-Hant', 'locale': 'zh_TW',
-    'title': '濟州麵店今休、聖水釀酒廠明日休',
+    'title': '聖水釀酒廠今休・濟州麵店已重開',
     'desc': (
-    '濟州姊妹麵條今（16）日定休，明日 09:00 重開；首爾釀酒廠聖水 17 日全層包場休店。'
-    '首爾有雨 6/4°C，韓亞里程手續今晚 18:00 截止。'
+    (
+    '首爾釀酒廠聖水今日全層包場休店，18 日 12:00 重開；濟州姊妹麵條今日 09:00 起照常營業。'
+    '韓亞今日起改為大韓航空。首爾小雨後轉多雲，6/4°C。'
+)
     ),
     'kicker': 'Korea Travel Bible · 韓國交通提醒',
-    'h1': '{cjk_day}首爾：濟州麵店今休，聖水釀酒廠明日休',
+    'h1': '{cjk_day}首爾：聖水釀酒廠今休，濟州麵店已重開',
     'sub': (
-    '{cjk_date} {time}（韓國時間）核對。已核對的 109 處裡，今天只有一處休息：濟州市漢谷巖路'
-    '的豬肉湯麵店「姊妹麵條」每週三定休，12 月 17 日（週四）09:00 重開（09:00–18:00，'
-    '休息 14:30–16:10，最後點餐 17:50，下次休息 12 月 23 日）。明天的提醒在首爾：首爾釀酒廠'
-    '聖水的 Taproom 12 月 17 日（週四）全層包場休店，18 日回來。同一天韓亞航空變成大韓航空，'
-    '所以截止就在今晚 — 家庭里程合併與漏登里程申請今天 18:00 截止，星空聯盟會籍今晚 23:59 '
-    '結束。首爾一整天有雨：早上到夜裡，最高 6°C、清晨 4°C、入夜 5°C，降雨機率 99%；週四'
-    '早上仍有雨、夜裡轉乾。日落 17:15，光化門燈光今晚照舊在暗下來的天空裡亮起。'
+    (
+    (
+    '{cjk_date} {time}（韓國時間）核對。已核對的 109 處裡，今天只有一處休息：首爾釀酒廠聖水的 '
+    'Taproom 全層包場，今日休店，12 月 18 日（週五）12:00 重開（沒有固定公休日，平常 '
+    '12:00–24:00，合井店照常營業）。濟州正好相反：漢谷巖路的姊妹麵條昨天週三定休，今天 '
+    '09:00 起營業（09:00–18:00，休息 14:30–16:10，最後點餐 17:50，下次休息 12 月 23 日）。'
+    '今天也是韓亞的日子：班號由 OZ 改為 KE，今日 00:00 至 12 月 18 日 14:00 的 38 小時內，'
+    '酬賓機票、升等、Cash & Miles 與電子優惠券皆無法開立；12 月 16 日的里程手續已截止。首爾 '
+    '不是雨天而是陰天：清晨的毛毛雨上午就停，最高 6°C、清晨 3°C，入夜多雲後轉晴。日落 17:15，'
+    '光化門燈光今天照舊在暗下來的天空裡亮起。'
+)
+)
     ),
-    'badge': '今日 — 濟州麵店休市・聖水釀酒廠 17 日休',
+    'badge': '今日 — 聖水釀酒廠休店・韓亞改大韓',
     'calm': True,
     'status_b': (
-    '今天一處休息、明天一處休息，兩處都在一天內回來：濟州市的姊妹麵條每週三定休，17 日 '
-    '09:00 開門；首爾釀酒廠聖水的 Taproom 12 月 17 日（週四）全層包場休店。冬季行程一切'
-    '照舊 — 光化門燈光與市集每晚到 1 月 10 日、首爾廣場溜冰場 12 月 18 日（週五）開幕、'
-    '深夜公車與臨時計程車站 17 日起。12 月 14 日的 1 號線事故已過兩天，列車一直正常行駛。'
+    (
+    '今天只有一處休息，明天中午前就回來：首爾釀酒廠聖水的 Taproom 全層包場休店，12 月 18 日'
+    '（週五）12:00 重開。濟州市的姊妹麵條昨天週三定休，今天 09:00 起照常營業。冬季行程一切'
+    '照舊 — 光化門燈光與市集每晚到 1 月 10 日、首爾廣場溜冰場 12 月 18 日（週五）開幕，'
+    '而且今天起深夜方案啟動：87 條路線末班公車到 01:00，臨時計程車站設在 12/17、18、24。'
+)
     ),
     'status_rows': [
-        ('今日 麵店', '全日休息。濟州市這家麵店每週三定休；17 日 09:00 重開（最後點餐 17:50），下次休息 23 日'),
-        ('12/17 釀酒廠', '12 月 17 日（週四）全層包場休店。沒有固定公休日，平常 12:00–24:00，今晚開到午夜'),
-        ('首爾天氣', '早上到夜裡有雨，最高 6°C、清晨 4°C、入夜 5°C，降雨機率 99% — 帶傘的一天；週四夜裡轉乾'),
         (
-            '12/16 韓亞',
-            (
-            '今晚就是截止：家庭里程合併與漏登里程申請 18:00 截止，星空聯盟 23:59 結束。酬賓機票、'
-            '升等、Cash & Miles 與電子優惠券 12/17 00:00 至 12/18 14:00 凍結 38 小時。'
-            )
+            '姊妹麵條 重開',
+            '今日 09:00 起營業 — 09:00–18:00，休息 14:30–16:10，最後點餐 17:50；下次休息 23 日',
+        ),
+        (
+            '12/17 釀酒廠',
+            '今日全層包場休店，18 日 12:00 重開。沒有固定公休日，平常 12:00–24:00；合井店照常',
+        ),
+        (
+            '首爾天氣',
+            '清晨的毛毛雨上午就停，之後轉乾：最高 6°C、清晨 3°C，入夜多雲後轉晴',
+        ),
+        (
+            '12/17 韓亞',
+            '今日 OZ 改為 KE：酬賓機票、升等、Cash & Miles 與電子優惠券 12/17 00:00 至 12/18 14:00 的 38 小時內無法開立；12/16 的里程截止已過',
         ),
         ('12/25 聖誕', '首爾 18 處把 12 月 25 日公告為營業日；已核對的 109 處中沒有任何一處把這天列為公休'),
         ('12/17 仁川T2', '真航空報到由 E 列移到 J 列，自助行李託運由 F 移到 L。'),
@@ -1280,40 +1292,24 @@ PAGES['tw'] = {
         ('末班公車', '12/17 起 87 條路線開到 01:00 — 週日與公休日除外'),
         ('其他路線', '正常 — 12/10 鐵路罷工仍取消，工會 12/21–23 表決'),
     ],
-    'go_h': '今天的兩處，以及前後的幾天',
-    'go_lead': '一處在濟州市、一處在聖水，兩邊的休息都不超過一天；冬季行程其餘一切照計畫。',
+    'go_h': '兩處，以及前後的幾天',
+    'go_lead': '聖水釀酒廠今天整日休店，濟州麵店今天起照常營業；兩邊的休息都不超過一天。冬季行程其餘一切照計畫。',
     'go': [
         (
             '姊妹麵條（濟州市）',
-            (
-            '漢谷巖路的豬肉湯麵店每週三休息，12 月 16 日正是週三。17 日 09:00 重開，'
-            '09:00–18:00，14:30–16:10 休息，最後點餐 17:50，下次休息 12 月 23 日。它是已核對 '
-            '109 處裡今天唯一休息的地方，濟州其他行程照常；排隊最短的是開店後的第一個小時。'
-            )
+            '漢谷巖路的豬肉湯麵店昨天是每週三定休，今天 09:00 起營業：09:00–18:00、14:30–16:10 休息、最後點餐 17:50，下次休息 12 月 23 日。濟州其他行程不受影響，排隊最短的是避開午餐時段。',
         ),
         (
             '首爾釀酒廠 聖水',
-            (
-            '練兵場街的 Taproom 12 月 17 日（週四）全館包場，因此全層休店 — 也就是 Burberry '
-            '節慶接管結束的隔天。它沒有固定公休日，只在 12 月 1–3 日與 17 日包場時休息，其他'
-            '日子 12:00–24:00。今晚開到午夜，想在 17 日前或 18 日之後再去。'
-            )
+            '練兵場街的 Taproom 今天 12 月 17 日（週四）全館包場，全層休店，12 月 18 日（週五）12:00 重開。它沒有固定公休日，只在 12 月 1–3 日與 17 日包場時休息，其他日子 12:00–24:00。合井店今天照常營業。',
         ),
         (
             '今天在首爾',
-            (
-            '下雨：降雨機率 99%、6°C、入夜 5°C。廣場還是可行（燈光 18:00–23:00、市集 '
-            '17:30–22:00），但今天不淋雨的選擇更好：宮殿室內、國立中央博物館（週三開到 '
-            '21:00）、國立現代美術館首爾（到 21:00，18:00 後免費）、市廳展望台。日落 17:15。'
-            )
+            '毛毛雨上午就停。最高 6°C、入夜 4°C，晚上多雲，正適合去廣場：燈光 18:00–23:00、市集 17:30–22:00、市廳天空觀景台週四免費開到 21:00，午後則可去宮殿室內與博物館。日落 17:15。',
         ),
         (
-            '明天 12 月 17 日',
-            (
-            '雨轉為毛毛雨（6°C／2°C），夜裡轉乾。釀酒廠休店、韓亞變成大韓航空（班號由 OZ 改 '
-            'KE）、首爾深夜方案啟動：87 條路線末班公車 01:00，四個車站 23:30–01:00 設臨時'
-            '計程車站。'
-            )
+            '明天 12 月 18 日',
+            '釀酒廠 12:00 重開，首爾廣場溜冰場 10:00 開幕。天氣真正轉冷：白天 3°C、夜裡 −3°C，週六 1°C／−5°C，晚上需要厚外套。',
         ),
         (
             '12 月 18 日起',
@@ -1382,20 +1378,35 @@ PAGES['tw'] = {
                    '馬路下方穿過，下雨的晚上很好用。3 號線景福宮站、1、2 號線市廳站各一站。'
                    '附近 109 處已核對地點都在同一張地圖上。'),
         ('人潮', '週末晚上最擠，平日 20:00 後比較鬆。首爾市在資料入口網站公開光化門・德壽宮的即時擁擠度。'),
-        ('穿著', '晚上 5°C 而且下雨：防水外套、傘、手套、好站的鞋。廣場沒有遮蔽，世宗大路的風會灌進來。'),
+        (
+        '穿著',
+        '晚上 4–5°C，清晨的毛毛雨讓地面還是濕的：保暖外套、手套、好站的鞋。廣場沒有遮蔽，世宗大路的風會灌進來。',
+    ),
     ],
-    'wx_h': '今日首爾：有雨、6°C',
+    'wx_h': '今日首爾：小雨後轉多雲、6°C',
     'wx_b': (
-    '白天到晚上都有雨。降雨機率 99%，15:00 前後最暖 6°C，天亮前 4°C、入夜 5°C。週四也是雨天'
-    '但比較輕：毛毛雨，6°C／2°C，夜裡轉乾。之後天氣真正轉冷 — 週五 3°C、週六 1°C，兩晚都在'
-    '冰點以下。日落 17:15、日出 07:40，燈光今晚依舊在暗下來的天空裡亮起。'
+    (
+    (
+    '09:00 前後還有毛毛雨，之後不會再下（上午降雨機率 69%、10:00 後 0%）。最高 6°C 出現在'
+    ' 15:00 前後，清晨 3°C、入夜 4–5°C，半夜轉多雲到晴。週五不雨但更冷：白天 3°C、夜裡 −3°C；'
+    '週六 1°C／−5°C。日落 17:15、日出 07:40，燈光今天照舊在暗下來的天空裡亮起。'
+)
+)
     ),
     'act_h': '三種情況 — 現在怎麼看',
     'act': [
-        ('今天在首爾', '雨天方案：燈光 18:00–23:00、市集 17:30–22:00、展望台到 21:00；宮殿室內與'
-                       '兩座博物館不淋雨。搭 5 號線到光化門，帶傘與防水外套。'),
-        ('濟州 麵店', '今天休息。明天 09:00 回來，下次休息 12 月 23 日；今天改去濟州市內的市場與海鮮店。'),
-        ('聖水 釀酒廠（明天）', '今晚開到午夜，12 月 17 日（週四）全天休店。18 日 12:00 起再開。'),
+        (
+            '今天在首爾',
+            '早上濕、晚上乾：燈光 18:00–23:00、市集 17:30–22:00、市廳天空觀景台免費開到 21:00，午後去宮殿室內與博物館。搭 5 號線到光化門，帶外套比帶傘重要。',
+        ),
+        (
+            '濟州 麵店',
+            '今天 09:00–18:00 營業，休息 14:30–16:10，最後點餐 17:50。下次休息 12 月 23 日；濟州市內的市場與海鮮店照常。',
+        ),
+        (
+            '聖水 釀酒廠（今天）',
+            '今天全館包場，全天休店。18 日 12:00 起再開；今天可去合井店。',
+        ),
     ],
     'free_h': '免費規劃今晚',
     'free_lead': '免註冊、免付費、免安裝。',
@@ -1425,17 +1436,18 @@ PAGES['tw'] = {
     ],
     'faq_h': '常見問題',
     'faq': [
-        ('姊妹麵條今天有開嗎？',
-         '沒有。濟州市這家麵店每週三休息，12 月 16 日正是週三。12 月 17 日（週四）09:00 重開 — '
-         '09:00–18:00、14:30–16:10 休息、最後點餐 17:50 — 下次休息 12 月 23 日。排隊最短的是 '
-         '10:00 之前。'),
-        ('聖水釀酒廠明天有開嗎？',
-         '沒有。首爾釀酒廠聖水 12 月 17 日（週四）全館包場，全層休店。它沒有固定公休日，只在 '
-         '12 月 1–3 日與 17 日包場時休息，其他日子 12:00–24:00；今晚有開，18 日起再開。'),
-        ('韓亞的變動今晚要注意什麼？',
-         '家庭里程合併與漏登里程申請今天 18:00 截止，星空聯盟會籍今晚 23:59 結束；12 月 17 日 '
-         '00:00 至 18 日 14:00，酬賓機票、升等、Cash & Miles 與電子優惠券都不能出票。已開票的'
-         '照常搭乘，班號 17 日由 OZ 改 KE。'),
+        (
+        '姊妹麵條今天有開嗎？',
+        '有。濟州市這家麵店昨天是每週三定休，今天 09:00 起營業：09:00–18:00、14:30–16:10 休息、最後點餐 17:50。下次休息 12 月 23 日，排隊最短的是避開午餐時段。',
+    ),
+        (
+        '聖水釀酒廠今天有開嗎？',
+        '沒有。首爾釀酒廠聖水今天 12 月 17 日（週四）全館包場，全層休店，18 日 12:00 重開。它沒有固定公休日，只在 12 月 1–3 日與 17 日包場時休息，其他日子 12:00–24:00。',
+    ),
+        (
+        '韓亞的變動，今天要注意什麼？',
+        '今天就是切換日：班號由 OZ 改為 KE，今天 00:00 至 12 月 18 日 14:00，酬賓機票、升等、Cash & Miles 與電子優惠券都無法開立。已開立的機票照常有效，12 月 16 日的里程截止已結束。',
+    ),
         ('聖誕節哪裡有開？',
          '首爾 18 處把 12 月 25 日公告為營業日，已核對的 109 處中沒有任何一處把這天列為公休；'
          '宮殿依宮殿規則，休館日遇公休日改為開館。清單免費、不用註冊。'),
@@ -1469,8 +1481,8 @@ PAGES['tw'] = {
          '每週三定休；09:00–18:00、休息 14:30–16:10、最後點餐 17:50 — 休息當天 12 月 16 日'
          '上午查閱'),
         ('12/16', '濟州地圖（jejumap.kr）', 'https://www.jejumap.kr/', '同樣的營業時間與週三休息，同一天上午確認'),
-        ('12/16', '首爾釀酒廠', 'https://www.seoulbrewery.com/',
-         '官方 12 月臨時休店（1–3 日與 17 日），以及沒有固定公休日、12:00–24:00 的 Taproom'),
+        ('12/17', '首爾釀酒廠', 'https://www.seoulbrewery.com/',
+         '官方 12 月的臨時休業（1–3 日與 17 日）與沒有固定公休日的 12:00–24:00 Taproom — 包場當天 12 月 17 日早上再次確認'),
         ('12/10 16:44', '首爾市 — naesohnan', 'https://mediahub.seoul.go.kr/archives/2020319',
          'Seoul Light Gwanghwamun 12/11–1/10、18:00–23:00；光雕 18:00 起每 30 分鐘、每晚 10 '
          '場、最後 22:30，僅到 1/3；市廳展望台夜間開放 12/11–2/9，含週日'),
@@ -1483,7 +1495,7 @@ PAGES['tw'] = {
          '各場地官方時間（燈光 18:00–23:00）與滑冰場 ₩1,000 入場費'),
         ('{src_short}, {time}', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '今日首爾預報：早上到夜裡有雨、最高 6°C・最低 4°C、降雨機率 99%、週四毛毛雨'),
+         '今日首爾預報：09:00 前後毛毛雨後轉乾，最高 6°C、最低 3°C，半夜轉晴'),
         ('12/9', '宮殿・王陵管理團', 'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
          '首爾 18 處 12 月 25 日清單的依據 — 宮殿休館規則與公休日例外'),
         ('12/4', '大韓航空 — 公告', 'https://www.koreanair.com/',
@@ -1501,40 +1513,55 @@ PAGES['tw'] = {
 
 PAGES['cn'] = {
     'path': 'cn/alerts/index.html', 'lang_attr': 'zh-CN', 'locale': 'zh_CN',
-    'title': '济州面店今休、圣水酿酒厂明日休',
+    'title': '圣水酿酒厂今休・济州面店已重开',
     'desc': (
-    '济州姊妹面条今（16）日定休，明日 09:00 重开；首尔酿酒厂圣水 17 日全层包场歇店。'
-    '首尔有雨 6/4°C，韩亚里程手续今晚 18:00 截止。'
+    (
+    '首尔酿酒厂圣水今日全层包场歇店，18 日 12:00 重开；济州姊妹面条今日 09:00 起照常营业。'
+    '韩亚今日起改为大韩航空。首尔小雨后转多云，6/4°C。'
+)
     ),
     'kicker': 'Korea Travel Bible · 韩国交通提醒',
-    'h1': '{cjk_day}首尔：济州面店今休，圣水酿酒厂明日休',
+    'h1': '{cjk_day}首尔：圣水酿酒厂今休，济州面店已重开',
     'sub': (
-    '{cjk_date} {time}（韩国时间）核对。已核对的 109 处里，今天只有一处休息：济州市汉谷岩路'
-    '的猪肉汤面店「姊妹面条」每周三定休，12 月 17 日（周四）09:00 重开（09:00–18:00，'
-    '休息 14:30–16:10，最后点餐 17:50，下次休息 12 月 23 日）。明天的提醒在首尔：首尔酿酒厂'
-    '圣水的 Taproom 12 月 17 日（周四）全层包场歇店，18 日回来。同一天韩亚航空变成大韩航空，'
-    '所以截止就在今晚 — 家庭里程合并与漏登里程申请今天 18:00 截止，星空联盟会籍今晚 23:59 '
-    '结束。首尔一整天有雨：早上到夜里，最高 6°C、清晨 4°C、入夜 5°C，降雨概率 99%；周四'
-    '早上仍有雨、夜里转干。日落 17:15，光化门灯光今晚照旧在暗下来的天空里亮起。'
+    (
+    (
+    '{cjk_date} {time}（韩国时间）核对。已核对的 109 处里，今天只有一处休息：首尔酿酒厂圣水的 '
+    'Taproom 全层包场，今日歇店，12 月 18 日（周五）12:00 重开（没有固定公休日，平常 '
+    '12:00–24:00，合井店照常营业）。济州正好相反：汉谷岩路的姊妹面条昨天周三定休，今天 '
+    '09:00 起营业（09:00–18:00，休息 14:30–16:10，最后点餐 17:50，下次休息 12 月 23 日）。'
+    '今天也是韩亚的日子：班号由 OZ 改为 KE，今日 00:00 至 12 月 18 日 14:00 的 38 小时内，'
+    '奖励机票、升舱、Cash & Miles 与电子优惠券都无法开具；12 月 16 日的里程手续已截止。首尔 '
+    '不是雨天而是阴天：清晨的毛毛雨上午就停，最高 6°C、清晨 3°C，入夜多云后转晴。日落 17:15，'
+    '光化门灯光今天照旧在暗下来的天空里亮起。'
+)
+)
     ),
-    'badge': '今日 — 济州面店休市 · 圣水酿酒厂 17 日休',
+    'badge': '今日 — 圣水酿酒厂歇店・韩亚改大韩',
     'calm': True,
     'status_b': (
-    '今天一处休息、明天一处休息，两处都在一天内回来：济州市的姊妹面条每周三定休，17 日 '
-    '09:00 开门；首尔酿酒厂圣水的 Taproom 12 月 17 日（周四）全层包场歇店。冬季行程一切'
-    '照旧 — 光化门灯光与市集每晚到 1 月 10 日、首尔广场滑冰场 12 月 18 日（周五）开幕、'
-    '深夜公交与临时出租车站 17 日起。12 月 14 日的 1 号线事故已过两天，列车一直正常运行。'
+    (
+    '今天只有一处休息，明天中午前就回来：首尔酿酒厂圣水的 Taproom 全层包场歇店，12 月 18 日'
+    '（周五）12:00 重开。济州市的姊妹面条昨天周三定休，今天 09:00 起照常营业。冬季行程一切'
+    '照旧 — 光化门灯光与市集每晚到 1 月 10 日、首尔广场溜冰场 12 月 18 日（周五）开幕，'
+    '而且今天起深夜方案启动：87 条路线末班公交到 01:00，临时出租车站设在 12/17、18、24。'
+)
     ),
     'status_rows': [
-        ('今日 面店', '全天休息。济州市这家面店每周三定休；17 日 09:00 重开（最后点餐 17:50），下次休息 23 日'),
-        ('12/17 酿酒厂', '12 月 17 日（周四）全层包场歇店。没有固定公休日，平常 12:00–24:00，今晚开到午夜'),
-        ('首尔天气', '早上到夜里有雨，最高 6°C、清晨 4°C、入夜 5°C，降雨概率 99% — 带伞的一天；周四夜里转干'),
         (
-            '12/16 韩亚',
-            (
-            '今晚就是截止：家庭里程合并与漏登里程申请 18:00 截止，星空联盟 23:59 结束。奖励机票、'
-            '升舱、Cash & Miles 与电子优惠券 12/17 00:00 至 12/18 14:00 冻结 38 小时。'
-            )
+            '姊妹面条 重开',
+            '今日 09:00 起营业 — 09:00–18:00，休息 14:30–16:10，最后点餐 17:50；下次休息 23 日',
+        ),
+        (
+            '12/17 酿酒厂',
+            '今日全层包场歇店，18 日 12:00 重开。没有固定公休日，平常 12:00–24:00；合井店照常',
+        ),
+        (
+            '首尔天气',
+            '清晨的毛毛雨上午就停，之后转干：最高 6°C、清晨 3°C，入夜多云后转晴',
+        ),
+        (
+            '12/17 韩亚',
+            '今日 OZ 改为 KE：奖励机票、升舱、Cash & Miles 与电子优惠券 12/17 00:00 至 12/18 14:00 的 38 小时内无法开具；12/16 的里程截止已过',
         ),
         ('12/25 圣诞', '首尔 18 处把 12 月 25 日公告为营业日；已核对的 109 处中没有任何一处把这天列为公休'),
         ('12/17 仁川T2', '真航空值机由 E 列移到 J 列，自助行李托运由 F 移到 L。'),
@@ -1555,40 +1582,24 @@ PAGES['cn'] = {
         ('末班公交', '12/17 起 87 条线路开到 01:00 — 周日与公休日除外'),
         ('其他线路', '正常 — 12/10 铁路罢工仍取消，工会 12/21–23 表决'),
     ],
-    'go_h': '今天的两处，以及前后的几天',
-    'go_lead': '一处在济州市、一处在圣水，两边的休息都不超过一天；冬季行程其余一切照计划。',
+    'go_h': '两处，以及前后的几天',
+    'go_lead': '圣水酿酒厂今天整日歇店，济州面店今天起照常营业；两边的休息都不超过一天。冬季行程其余一切照计划。',
     'go': [
         (
             '姊妹面条（济州市）',
-            (
-            '汉谷岩路的猪肉汤面店每周三休息，12 月 16 日正是周三。17 日 09:00 重开，'
-            '09:00–18:00，14:30–16:10 休息，最后点餐 17:50，下次休息 12 月 23 日。它是已核对 '
-            '109 处里今天唯一休息的地方，济州其他行程照常；排队最短的是开门后的第一个小时。'
-            )
+            '汉谷岩路的猪肉汤面店昨天是每周三定休，今天 09:00 起营业：09:00–18:00、14:30–16:10 休息、最后点餐 17:50，下次休息 12 月 23 日。济州其他行程不受影响，排队最短的是避开午餐时段。',
         ),
         (
             '首尔酿酒厂 圣水',
-            (
-            '练兵场街的 Taproom 12 月 17 日（周四）全馆包场，因此全层歇店 — 也就是 Burberry '
-            '节庆接管结束的次日。它没有固定公休日，只在 12 月 1–3 日与 17 日包场时休息，其他'
-            '日子 12:00–24:00。今晚开到午夜，想在 17 日前或 18 日之后再去。'
-            )
+            '练兵场街的 Taproom 今天 12 月 17 日（周四）全馆包场，全层歇店，12 月 18 日（周五）12:00 重开。它没有固定公休日，只在 12 月 1–3 日与 17 日包场时休息，其他日子 12:00–24:00。合井店今天照常营业。',
         ),
         (
             '今天在首尔',
-            (
-            '下雨：降雨概率 99%、6°C、入夜 5°C。广场还是可行（灯光 18:00–23:00、市集 '
-            '17:30–22:00），但今天不淋雨的选择更好：宫殿室内、国立中央博物馆（周三开到 '
-            '21:00）、国立现代美术馆首尔（到 21:00，18:00 后免费）、市厅展望台。日落 17:15。'
-            )
+            '毛毛雨上午就停。最高 6°C、入夜 4°C，晚上多云，正适合去广场：灯光 18:00–23:00、市集 17:30–22:00、市厅天空观景台周四免费开到 21:00，午后则可去宫殿室内与博物馆。日落 17:15。',
         ),
         (
-            '明天 12 月 17 日',
-            (
-            '雨转为毛毛雨（6°C／2°C），夜里转干。酿酒厂歇店、韩亚变成大韩航空（航班号由 OZ 改 '
-            'KE）、首尔深夜方案启动：87 条线路末班公交 01:00，四个车站 23:30–01:00 设临时'
-            '出租车站。'
-            )
+            '明天 12 月 18 日',
+            '酿酒厂 12:00 重开，首尔广场溜冰场 10:00 开幕。天气真正转冷：白天 3°C、夜里 −3°C，周六 1°C／−5°C，晚上需要厚外套。',
         ),
         (
             '12 月 18 日起',
@@ -1657,20 +1668,35 @@ PAGES['cn'] = {
                    '马路下方穿过，下雨的晚上很好用。3 号线景福宫站、1、2 号线市厅站各一站。'
                    '附近 109 处已核对地点都在同一张地图上。'),
         ('人潮', '周末晚上最挤，平日 20:00 后比较松。首尔市在数据门户公开光化门・德寿宫的实时拥挤度。'),
-        ('穿着', '晚上 5°C 而且下雨：防水外套、伞、手套、好站的鞋。广场没有遮蔽，世宗大路的风会灌进来。'),
+        (
+        '穿着',
+        '晚上 4–5°C，清晨的毛毛雨让地面还是湿的：保暖外套、手套、好站的鞋。广场没有遮蔽，世宗大路的风会灌进来。',
+    ),
     ],
-    'wx_h': '今日首尔：有雨、6°C',
+    'wx_h': '今日首尔：小雨后转多云、6°C',
     'wx_b': (
-    '白天到晚上都有雨。降雨概率 99%，15:00 前后最暖 6°C，天亮前 4°C、入夜 5°C。周四也是雨天'
-    '但比较轻：毛毛雨，6°C／2°C，夜里转干。之后天气真正转冷 — 周五 3°C、周六 1°C，两晚都在'
-    '冰点以下。日落 17:15、日出 07:40，灯光今晚依旧在暗下来的天空里亮起。'
+    (
+    (
+    '09:00 前后还有毛毛雨，之后不会再下（上午降雨概率 69%、10:00 后 0%）。最高 6°C 出现在'
+    ' 15:00 前后，清晨 3°C、入夜 4–5°C，半夜转多云到晴。周五不下但更冷：白天 3°C、夜里 −3°C；'
+    '周六 1°C／−5°C。日落 17:15、日出 07:40，灯光今天照旧在暗下来的天空里亮起。'
+)
+)
     ),
     'act_h': '三种情况 — 现在怎么看',
     'act': [
-        ('今天在首尔', '雨天方案：灯光 18:00–23:00、市集 17:30–22:00、展望台到 21:00；宫殿室内与'
-                       '两座博物馆不淋雨。乘 5 号线到光化门，带伞与防水外套。'),
-        ('济州 面店', '今天休息。明天 09:00 回来，下次休息 12 月 23 日；今天改去济州市内的市场与海鲜店。'),
-        ('圣水 酿酒厂（明天）', '今晚开到午夜，12 月 17 日（周四）全天歇店。18 日 12:00 起再开。'),
+        (
+            '今天在首尔',
+            '早上湿、晚上干：灯光 18:00–23:00、市集 17:30–22:00、市厅天空观景台免费开到 21:00，午后去宫殿室内与博物馆。乘 5 号线到光化门，带外套比带伞重要。',
+        ),
+        (
+            '济州 面店',
+            '今天 09:00–18:00 营业，休息 14:30–16:10，最后点餐 17:50。下次休息 12 月 23 日；济州市内的市场与海鲜店照常。',
+        ),
+        (
+            '圣水 酿酒厂（今天）',
+            '今天全馆包场，全天歇店。18 日 12:00 起再开；今天可去合井店。',
+        ),
     ],
     'free_h': '免费规划今晚',
     'free_lead': '免注册、免付费、免安装。',
@@ -1700,17 +1726,18 @@ PAGES['cn'] = {
     ],
     'faq_h': '常见问题',
     'faq': [
-        ('姊妹面条今天有开吗？',
-         '没有。济州市这家面店每周三休息，12 月 16 日正是周三。12 月 17 日（周四）09:00 重开 — '
-         '09:00–18:00、14:30–16:10 休息、最后点餐 17:50 — 下次休息 12 月 23 日。排队最短的是 '
-         '10:00 之前。'),
-        ('圣水酿酒厂明天有开吗？',
-         '没有。首尔酿酒厂圣水 12 月 17 日（周四）全馆包场，全层歇店。它没有固定公休日，只在 '
-         '12 月 1–3 日与 17 日包场时休息，其他日子 12:00–24:00；今晚有开，18 日起再开。'),
-        ('韩亚的变动今晚要注意什么？',
-         '家庭里程合并与漏登里程申请今天 18:00 截止，星空联盟会籍今晚 23:59 结束；12 月 17 日 '
-         '00:00 至 18 日 14:00，奖励机票、升舱、Cash & Miles 与电子优惠券都不能出票。已出票的'
-         '照常乘机，航班号 17 日由 OZ 改 KE。'),
+        (
+        '姊妹面条今天有开吗？',
+        '有。济州市这家面店昨天是每周三定休，今天 09:00 起营业：09:00–18:00、14:30–16:10 休息、最后点餐 17:50。下次休息 12 月 23 日，排队最短的是避开午餐时段。',
+    ),
+        (
+        '圣水酿酒厂今天有开吗？',
+        '没有。首尔酿酒厂圣水今天 12 月 17 日（周四）全馆包场，全层歇店，18 日 12:00 重开。它没有固定公休日，只在 12 月 1–3 日与 17 日包场时休息，其他日子 12:00–24:00。',
+    ),
+        (
+        '韩亚的变动，今天要注意什么？',
+        '今天就是切换日：班号由 OZ 改为 KE，今天 00:00 至 12 月 18 日 14:00，奖励机票、升舱、Cash & Miles 与电子优惠券都无法开具。已开具的机票照常有效，12 月 16 日的里程截止已结束。',
+    ),
         ('圣诞节哪里有开？',
          '首尔 18 处把 12 月 25 日公告为营业日，已核对的 109 处中没有任何一处把这天列为公休；'
          '宫殿按宫殿规则，休馆日遇公休日改为开馆。清单免费、不用注册。'),
@@ -1744,8 +1771,8 @@ PAGES['cn'] = {
          '每周三定休；09:00–18:00、休息 14:30–16:10、最后点餐 17:50 — 休息当天 12 月 16 日'
          '上午查阅'),
         ('12/16', '济州地图（jejumap.kr）', 'https://www.jejumap.kr/', '同样的营业时间与周三休息，同一天上午确认'),
-        ('12/16', '首尔酿酒厂', 'https://www.seoulbrewery.com/',
-         '官方 12 月临时歇店（1–3 日与 17 日），以及没有固定公休日、12:00–24:00 的 Taproom'),
+        ('12/17', '首尔酿酒厂', 'https://www.seoulbrewery.com/',
+         '官方 12 月的临时停业（1–3 日与 17 日）与没有固定公休日的 12:00–24:00 Taproom — 包场当天 12 月 17 日早上再次确认'),
         ('12/10 16:44', '首尔市 — naesohnan', 'https://mediahub.seoul.go.kr/archives/2020319',
          'Seoul Light Gwanghwamun 12/11–1/10、18:00–23:00；光雕 18:00 起每 30 分钟、每晚 10 '
          '场、最后 22:30，仅到 1/3；市厅展望台夜间开放 12/11–2/9，含周日'),
@@ -1758,7 +1785,7 @@ PAGES['cn'] = {
          '各场地官方时间（灯光 18:00–23:00）与滑冰场 ₩1,000 入场费'),
         ('{src_short}, {time}', 'Apple Weather',
          'https://developer.apple.com/weatherkit/data-source-attribution/',
-         '今日首尔预报：早上到夜里有雨、最高 6°C・最低 4°C、降雨概率 99%、周四毛毛雨'),
+         '今日首尔预报：09:00 前后毛毛雨后转干，最高 6°C、最低 3°C，半夜转晴'),
         ('12/9', '宫殿・王陵管理团', 'https://royal.khs.go.kr/ROYAL/contents/R702000000.do/',
          '首尔 18 处 12 月 25 日清单的依据 — 宫殿休馆规则与公休日例外'),
         ('12/4', '大韩航空 — 公告', 'https://www.koreanair.com/',
@@ -1776,75 +1803,71 @@ PAGES['cn'] = {
 
 PAGES['es'] = {
     'path': 'es/alerts/index.html', 'lang_attr': 'es', 'locale': 'es_ES',
-    'title': 'Fideos de Jeju cerrados hoy; la cervecería cierra el 17',
+    'title': 'Cervecería de Seúl cerrada hoy; fideos de Jeju abiertos',
     'desc': (
-    'Jamae Guksu, en Jeju, cierra hoy y abre mañana a las 09:00; Seoul Brewery Seongsu '
-    'cierra el 17. Seúl: lluvia, 6/4 °C. Millas de Asiana: 18:00.'
+    (
+    (
+    (
+    (
+    'Seoul Brewery Seongsu cierra hoy y reabre el 18 a las 12:00; Jamae Guksu, en Jeju, '
+    'abre a las 09:00. Asiana pasa hoy a Korean Air. Seúl: llovizna, 6/4 °C.'
+)
+)
+)
+)
     ),
     'kicker': 'Korea Travel Bible · avisos de viaje',
     'h1': (
-    'Seúl, {es_day}: un local de fideos de Jeju cierra hoy y una cervecería de Seúl '
-    'cierra mañana'
+    'Seúl, {es_day}: una cervecería de Seúl cierra todo el día y un local de fideos de Jeju vuelve a abrir'
     ),
     'sub': (
-    'Revisado el {es_long}, {time} KST. De los 109 lugares comprobados solo uno está '
-    'cerrado hoy: Jamae Guksu, el local de fideos de cerdo en Hanggollam-gil, en la '
-    'ciudad de Jeju, que descansa todos los miércoles y vuelve a abrir el jueves 17 de '
-    'diciembre a las 09:00 (09:00–18:00, pausa de 14:30 a 16:10, último pedido 17:50; '
-    'siguiente cierre el 23 de diciembre). El aviso para mañana está en Seúl: el taproom '
-    'de Seoul Brewery en Seongsu cierra todas sus plantas el jueves 17 de diciembre por '
-    'un alquiler privado y vuelve el 18, y ese mismo día Asiana pasa a ser Korean Air, '
-    'así que los plazos vencen hoy: la acumulación familiar de millas y las millas sin '
-    'acreditar cierran a las 18:00 y la membresía de Star Alliance termina a las 23:59. '
-    'Seúl tiene un día de agua: lluvia de la mañana a la noche, 6 °C de máxima, 4 °C al '
-    'amanecer y 5 °C de noche, con un 99% de probabilidad; el jueves llueve por la mañana '
-    'y aclara de noche. El sol se pone a las 17:15, así que las luces de Gwanghwamun '
-    'siguen encendiéndose con el cielo ya oscuro.'
+    (
+    (
+    'Revisado el {es_long}, {time} KST. De los 109 lugares comprobados solo uno está cerrado '
+    'hoy: la taproom de Seoul Brewery en Seongsu, que cierra todas las plantas por un alquiler '
+    'privado y reabre el viernes 18 de diciembre a las 12:00 (sin día de cierre regular; el '
+    'resto de los días, 12:00–24:00, y la sede de Hapjeong no se ve afectada). En Jeju es al '
+    'revés: Jamae Guksu, en Hanggollam-gil, volvió a abrir a las 09:00 de esta mañana tras su '
+    'miércoles habitual y funciona 09:00–18:00 con una pausa de 14:30 a 16:10 y el último pedido '
+    'a las 17:50; el próximo cierre es el 23 de diciembre. Hoy es además el día de Asiana: los '
+    'números de vuelo pasan de OZ a KE y, desde las 00:00 de hoy hasta las 14:00 del 18 de '
+    'diciembre —38 horas—, no se pueden emitir billetes premio, upgrades, Cash & Miles ni '
+    'e-coupons, mientras que los plazos de millas del 16 de diciembre ya cerraron. Seúl está '
+    'gris más que mojada: la llovizna de antes del amanecer se va a media mañana, 6 °C de '
+    'máxima, 3 °C de madrugada y nubes que se abren de noche. El sol se pone a las 17:15, así '
+    'que las luces de Gwanghwamun siguen encendiéndose contra un cielo oscuro.'
+)
+)
     ),
-    'badge': 'HOY — FIDEOS DE JEJU CERRADOS · CERVECERÍA CIERRA EL 17',
+    'badge': 'HOY — CERVECERÍA DE SEONGSU CERRADA · ASIANA CAMBIA',
     'calm': True,
     'status_b': (
-    'Hoy cierra un lugar y mañana otro, y los dos vuelven en un día: Jamae Guksu, en la '
-    'ciudad de Jeju, descansa por su miércoles habitual y abre a las 09:00 del 17, y el '
-    'taproom de Seoul Brewery en Seongsu cierra todo el jueves 17 de diciembre por un '
-    'alquiler privado. Todo lo que trae el plan de invierno va según lo previsto: las '
-    'luces y el mercado de Gwanghwamun cada noche hasta el 10 de enero, la pista de '
-    'hielo de Seoul Plaza desde el viernes 18 de diciembre y los últimos autobuses y las '
-    'paradas de taxi desde el 17. El accidente de la línea 1 del 14 de diciembre quedó '
-    'dos días atrás; desde entonces los trenes circulan con normalidad.'
+    (
+    'Hoy cierra un solo lugar, y vuelve antes del mediodía de mañana: la taproom de Seoul Brewery'
+    'en Seongsu cierra todas las plantas por un alquiler privado y reabre el 18 de diciembre a las'
+    '12:00. Jamae Guksu, en la ciudad de Jeju, volvió a abrir a las 09:00 de esta mañana tras su'
+    'miércoles habitual. Todo lo que lleva el plan de invierno sigue en pie —las luces y el mercado'
+    'de Gwanghwamun cada noche hasta el 10 de enero, la pista de hielo de la Plaza de Seúl desde el'
+    'viernes 18 de diciembre— y desde hoy arranca el plan de madrugada: el último autobús a la 01:00'
+    'en 87 rutas y paradas de taxi temporales los días 17, 18 y 24 de diciembre.'
+)
     ),
     'status_rows': [
         (
-            'Jamae Guksu, hoy',
-            (
-            'Cerrado todo el día. El local de la ciudad de Jeju cierra todos los '
-            'miércoles; vuelve a las 09:00 del 17 (último pedido 17:50), siguiente '
-            'cierre el 23'
-            )
+            'Jamae Guksu, reabierto',
+            'Abierto otra vez desde las 09:00 de hoy — 09:00–18:00, pausa 14:30–16:10, último pedido 17:50; cierra de nuevo el 23 dic',
         ),
         (
-            'Cervecería, 17 dic',
-            (
-            'Cerrada todas sus plantas el jueves 17 de diciembre por un alquiler '
-            'privado. Sin día de cierre regular: 12:00–24:00 el resto, y hoy abierta '
-            'hasta medianoche'
-            )
+            'Cervecería, hoy',
+            'Cerrada todas las plantas hoy por un alquiler privado; vuelve el 18 dic a las 12:00. Sin día de cierre regular: 12:00–24:00 el resto; Hapjeong abre',
         ),
         (
             'Seúl hoy',
-            (
-            'Lluvia de la mañana a la noche, 6 °C de máxima y 4 °C al amanecer, 5 °C de '
-            'noche, 99% — día de paraguas; aclara en la noche del jueves'
-            )
+            'Llovizna antes del amanecer y seco desde media mañana: 6 °C de máxima, 3 °C de madrugada, tarde nublada y noche con claros',
         ),
         (
-            '16 dic Asiana',
-            (
-            'Hoy vencen los plazos: la acumulación familiar de millas y las millas sin '
-            'acreditar cierran a las 18:00, Star Alliance termina a las 23:59. Los '
-            'billetes premio, las mejoras, Cash & Miles y los e-cupones se congelan del '
-            '17 a las 00:00 al 18 a las 14:00 (38 horas).'
-            )
+            '17 dic Asiana',
+            'OZ pasa a KE hoy: billetes premio, upgrades, Cash & Miles y e-coupons no se emiten desde las 00:00 del 17 dic hasta las 14:00 del 18 dic (38 horas). Los plazos de millas del 16 dic ya cerraron.',
         ),
         (
             '25 dic Navidad',
@@ -1914,52 +1937,26 @@ PAGES['es'] = {
             'normal — la huelga del 10 dic sigue desconvocada, el voto sindical es 21–23 dic'
         ),
     ],
-    'go_h': 'Los dos lugares de hoy y los días de alrededor',
+    'go_h': 'Los dos lugares y los días de alrededor',
     'go_lead': (
-    'Uno está en la ciudad de Jeju y otro en Seongsu, y ningún cierre dura más de un '
-    'día. El resto del calendario de invierno va según lo previsto.'
+    'La cervecería de Seongsu cierra todo el día de hoy y el local de fideos de Jeju vuelve a abrir; ningún cierre dura más de un día. El resto del calendario de invierno sigue como estaba.'
     ),
     'go': [
         (
             'Jamae Guksu, ciudad de Jeju',
-            (
-            'El local de fideos de cerdo en Hanggollam-gil cierra todos los miércoles, y '
-            'el 16 de diciembre es miércoles. Reabre a las 09:00 del 17 con horario '
-            '09:00–18:00, pausa de 14:30 a 16:10 y último pedido a las 17:50; el '
-            'siguiente cierre es el 23 de diciembre. Es el único de los 109 lugares '
-            'comprobados cerrado hoy, así que el resto de tu lista de Jeju está abierto '
-            'como siempre; la cola es más corta en la primera hora.'
-            )
+            'El local de fideos de cerdo de Hanggollam-gil estuvo cerrado por su miércoles habitual y volvió a abrir a las 09:00 de esta mañana: 09:00–18:00, una pausa de 14:30 a 16:10, el último pedido a las 17:50, y el próximo cierre es el 23 de diciembre. Nada más de tu lista de Jeju se ve afectado, y la cola es más corta fuera de la hora de comer.',
         ),
         (
             'Seoul Brewery, Seongsu',
-            (
-            'El taproom de Yeonmujang-gil cierra todas sus plantas el jueves 17 de '
-            'diciembre por un alquiler privado del edificio completo, el día después de '
-            'que acabe el takeover festivo de Burberry. No tiene día de cierre regular: '
-            'solo cierra por los alquileres privados del 1 al 3 y del 17 de diciembre, y '
-            'el resto de días abre 12:00–24:00. Hoy está abierto hasta medianoche; ve '
-            'antes del 17 o a partir del 18.'
-            )
+            'La taproom de Yeonmujang-gil cierra todas las plantas hoy, jueves 17 de diciembre, por un alquiler privado del edificio completo, y abre otra vez el viernes 18 de diciembre a las 12:00. No tiene día de cierre regular: solo cierra por los alquileres privados del 1 al 3 y el 17 de diciembre, y el resto de los días funciona 12:00–24:00. La sede de Hapjeong abre hoy como siempre.',
         ),
         (
             'Si estás en Seúl hoy',
-            (
-            'Llueve: 99%, 6 °C, 5 °C de noche. La plaza sigue funcionando —luces '
-            '18:00–23:00, mercado 17:30–22:00—, pero hoy son mejores los planes secos: '
-            'las salas de los palacios, el Museo Nacional (hasta las 21:00 los '
-            'miércoles), el MMCA Seúl (hasta las 21:00, gratis desde las 18:00) y el '
-            'mirador del Ayuntamiento. El sol se pone a las 17:15.'
-            )
+            'La llovizna se va a media mañana: 6 °C de máxima, 4 °C después de anochecer y una tarde nublada que le sienta bien a la plaza — luces 18:00–23:00, mercado 17:30–22:00, el mirador del Ayuntamiento gratis hasta las 21:00 un jueves, y los museos hasta las 18:00 (MMCA Seúl gratis desde las 18:00 en sus días de apertura nocturna, miércoles y sábado). El sol se pone a las 17:15.',
         ),
         (
-            'Mañana, 17 de diciembre',
-            (
-            'La lluvia pasa a llovizna (6 °C / 2 °C) y aclara de noche. La cervecería '
-            'está cerrada, Asiana pasa a ser Korean Air con los números de vuelo de OZ a '
-            'KE, y empieza el plan de madrugada: último autobús a la 01:00 en 87 rutas y '
-            'paradas de taxi 23:30–01:00 en cuatro estaciones.'
-            )
+            'Mañana, 18 de diciembre',
+            'La cervecería abre otra vez a las 12:00 y la pista de hielo de la Plaza de Seúl abre a las 10:00. El aire se vuelve frío de verdad: 3 °C de día y −3 °C de noche, y 1 °C / −5 °C el sábado, así que hace falta un abrigo serio.',
         ),
         (
             'Desde el 18 de diciembre',
@@ -2075,47 +2072,37 @@ PAGES['es'] = {
             )
         ),
         (
-            'Qué ponerse',
-            (
-            '5 °C por la noche y encima lluvia: una capa impermeable, paraguas, guantes y '
-            'calzado para estar de pie. La plaza está a cielo abierto y el viento baja por '
-            'Sejong-daero.'
-            )
-        ),
+        'Qué ponerse',
+        '4–5 °C durante la tarde y el suelo húmedo tras la llovizna de la mañana: una capa de abrigo, guantes y zapatos para estar de pie. La plaza está a cielo abierto y el viento baja por Sejong-daero.',
+    ),
     ],
-    'wx_h': 'Seúl hoy: lluvia, 6 °C',
+    'wx_h': 'Seúl hoy: llovizna y luego un día seco y gris, 6 °C',
     'wx_b': (
-    'Lluvia de día y de noche: un 99% de probabilidad, 6 °C de máxima hacia las 15:00, '
-    '4 °C antes del amanecer y 5 °C de noche. El jueves es el segundo día de agua pero '
-    'más suave: llovizna, 6 °C / 2 °C, y aclara de noche. Después el aire se vuelve frío '
-    'de verdad: 3 °C el viernes y 1 °C el sábado, las dos noches bajo cero. El sol se '
-    'pone a las 17:15 y sale a las 07:40, así que las luces siguen encendiéndose con el '
-    'cielo oscuro.'
+    (
+    (
+    (
+    'Llovizna hasta las 09:00 y después seco: 69% por la mañana y 0% desde las 10:00, 6 °C de '
+    'máxima hacia las 15:00, 3 °C antes del amanecer y 4–5 °C después de anochecer, con claros de '
+    'madrugada. El viernes es seco pero más frío —3 °C de día y −3 °C de noche— y el sábado 1 °C '
+    '/ −5 °C. El sol se pone a las 17:15 y sale a las 07:40, así que las luces se encienden contra '
+    'un cielo oscuro.'
+)
+)
+)
     ),
     'act_h': 'Tres casos: cómo están ahora',
     'act': [
         (
             'En Seúl hoy',
-            (
-            'Plan de lluvia: luces 18:00–23:00, mercado 17:30–22:00, mirador hasta las '
-            '21:00, y las salas de los palacios y los dos museos se mantienen secos. Línea '
-            '5 hasta Gwanghwamun; lleva paraguas y una capa impermeable.'
-            )
+            'Una tarde seca después de una mañana húmeda: luces 18:00–23:00, mercado 17:30–22:00, el mirador del Ayuntamiento gratis hasta las 21:00 y, por la tarde, los salones de los palacios y los museos. Línea 5 hasta Gwanghwamun; una capa de abrigo más que un paraguas.',
         ),
         (
             'Jeju, el local de fideos',
-            (
-            'Hoy cerrado. Vuelve mañana a las 09:00 y cierra otra vez el 23 de diciembre; '
-            'los mercados y los locales de marisco de la ciudad de Jeju son la opción de '
-            'hoy.'
-            )
+            'Abierto otra vez hoy de 09:00 a 18:00, con la pausa de 14:30 a 16:10 y el último pedido a las 17:50. Cierra de nuevo el 23 de diciembre; los mercados y los sitios de marisco de la ciudad de Jeju funcionan como siempre.',
         ),
         (
-            'Seongsu, la cervecería de mañana',
-            (
-            'Hoy abierta hasta medianoche y cerrada todo el jueves 17 de diciembre. Vuelve '
-            'el 18, cuando abre a las 12:00.'
-            )
+            'Seongsu, la cervecería hoy',
+            'Cerrada todo el día por un alquiler privado. Vuelve el 18 a las 12:00 — o ve hoy a la sede de Hapjeong.',
         ),
     ],
     'free_h': 'Formas gratis de planear la noche',
@@ -2201,33 +2188,17 @@ PAGES['es'] = {
     'faq_h': 'Preguntas que recibimos',
     'faq': [
         (
-            '¿Jamae Guksu está abierto hoy?',
-            (
-            'No. El local de la ciudad de Jeju cierra todos los miércoles y el 16 de '
-            'diciembre es miércoles. Reabre el jueves 17 de diciembre a las 09:00 —09:00–18:00, '
-            'pausa de 14:30 a 16:10, último pedido 17:50— y el siguiente cierre es el 23 de '
-            'diciembre. La cola es más corta antes de las 10:00.'
-            )
-        ),
+        '¿Jamae Guksu está abierto hoy?',
+        'Sí. El local de fideos de la ciudad de Jeju estuvo cerrado ayer por su miércoles habitual y volvió a abrir a las 09:00 de hoy: 09:00–18:00, una pausa de 14:30 a 16:10, último pedido 17:50. El próximo cierre es el 23 de diciembre, y la cola es más corta fuera de la hora de comer.',
+    ),
         (
-            '¿La cervecería de Seongsu abre mañana?',
-            (
-            'No. Seoul Brewery Seongsu cierra todas sus plantas el jueves 17 de diciembre '
-            'por un alquiler privado del edificio completo. No tiene día de cierre regular: '
-            'solo cierra por los alquileres del 1 al 3 y del 17 de diciembre y el resto de '
-            'días abre 12:00–24:00, así que hoy está abierta y vuelve el 18.'
-            )
-        ),
+        '¿La cervecería de Seongsu está abierta hoy?',
+        'No. Seoul Brewery Seongsu cierra todas las plantas hoy, jueves 17 de diciembre, por un alquiler privado del edificio completo, y abre otra vez el 18 a las 12:00. No tiene día de cierre regular: solo cierra por los alquileres privados del 1 al 3 y el 17 de diciembre y el resto de los días funciona 12:00–24:00.',
+    ),
         (
-            '¿Qué significa el cambio de Asiana para esta noche?',
-            (
-            'La acumulación familiar de millas y las millas sin acreditar cierran hoy a las '
-            '18:00, y la membresía de Star Alliance termina esta noche a las 23:59; del 17 '
-            'a las 00:00 al 18 a las 14:00 no se puede emitir billete premio, mejora, Cash '
-            '& Miles ni e-cupón. Los billetes ya emitidos siguen volando y los números de '
-            'vuelo pasan de OZ a KE el 17.'
-            )
-        ),
+        '¿Qué significa hoy el cambio de Asiana?',
+        'Hoy es el día del cambio: los números de vuelo pasan de OZ a KE y, desde las 00:00 de hoy hasta las 14:00 del 18 de diciembre, no se pueden emitir billetes premio, upgrades, Cash & Miles ni e-coupons. Los billetes ya emitidos siguen volando y los plazos de millas del 16 de diciembre ya cerraron.',
+    ),
         (
             '¿Qué abre el día de Navidad?',
             (
@@ -2331,12 +2302,11 @@ PAGES['es'] = {
             'el mismo horario y el cierre de los miércoles, comprobado esa mañana'
         ),
         (
-            '16 dic',
+            '17 dic',
             'Seoul Brewery',
             'https://www.seoulbrewery.com/',
             (
-            'los cierres temporales oficiales de diciembre —1–3 y 17— y el taproom de '
-            '12:00 a 24:00 sin día de cierre regular'
+            'los cierres temporales oficiales de diciembre —1–3 y 17 de diciembre— y la taproom 12:00–24:00 sin día de cierre regular; releído el 17 dic por la mañana, el día del alquiler'
             )
         ),
         (
@@ -2383,8 +2353,7 @@ PAGES['es'] = {
             'Apple Weather',
             'https://developer.apple.com/weatherkit/data-source-attribution/',
             (
-            'la previsión de Seúl para hoy: lluvia de la mañana a la noche, 6 °C de máxima '
-            'y 4 °C de mínima, 99%, llovizna el jueves'
+            'el pronóstico de Seúl para hoy: llovizna hasta las 09:00 y luego seco, 6 °C de máxima y 3 °C de mínima, claros de madrugada'
             )
         ),
         (

@@ -1,629 +1,580 @@
 {
-  "meta": {
-    "title": "Korea Travel Bible — today's live changes in Seoul",
-    "updated": "2026-12-16",
-    "checkedBy": "Korea Travel Bible daily check (06:30 KST) · 16 Dec: the issue moved from the 15 Dec pair (Jagalchi market's Tuesday closure, Darangswi Oreum's last banned day) to the two dated things of this Wednesday — #101 Jamae Guksu, the Jeju pork-noodle shop that closes every Wednesday and reopens 09:00 on 17 December (Visit Jeju detail and jejumap.kr, both read this morning, #101 notice asOf 2026-12-16), and #51 Seoul Brewery Seongsu, which shuts all floors on Thursday 17 December for a private rental (the brewery's own December notice, re-checked today). The two expired rows came out, as did the 14 December line 1 accident and the 7 December museum row; Asiana's 17 December change now reads as today's deadline (16 Dec 18:00); the Christmas Day ticker (25 December, 18 Seoul places) and the winter calendar stay. Seoul's weather turned wet: rain 6/4 °C at 99% from the 04:19 weather pass, rain to drizzle on the 17th.",
-    "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
-    "rules": [
-      "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
-      "The summary line joins the briefs of the three most urgent live items (lowest priority number first); the panel lists up to five of them and then the checked line (four until 15 Dec 2026, when Christmas Day joined the year-end rows).",
-      "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
-      "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
-    ],
-    "issueChecked": "2026-12-16 07:33 KST"
-  },
-  "freshness": {
-    "id": "checked",
-    "priority": 90,
-    "when": {
-      "en": "Checked",
-      "ja": "確認",
-      "tw": "核對",
-      "cn": "核对",
-      "es": "Comprobado"
-    },
-    "brief": {
-      "en": "109 places checked, winter hours",
-      "ja": "109か所確認済み・冬時間",
-      "tw": "109 處已核對・冬季時間",
-      "cn": "109 处已核对 · 冬季时间",
-      "es": "109 lugares y horarios de invierno"
-    },
-    "href": {
-      "en": "/hub/nearby/",
-      "ja": "/hub/nearby/ja/",
-      "tw": "/hub/nearby/tw/",
-      "cn": "/hub/nearby/cn/",
-      "es": "/hub/nearby/es/"
-    },
-    "linkText": {
-      "en": "the 109 places",
-      "ja": "109か所の一覧",
-      "tw": "109 處清單",
-      "cn": "109 处清单",
-      "es": "los 109 lugares"
-    },
-    "source": "hub/data/spots.json — meta.verifiedDate + meta.verifiedCoverage",
-    "text": {
-      "en": "All 109 places were re-checked on {date} ({n} of 109 re-read that morning); the winter hours in the packs follow that pass.",
-      "ja": "109か所は{date}に再確認（当日朝に{n}か所を再読）。パックの冬時間はその確認に沿っています。",
-      "tw": "109 處已於 {date} 重新核對（當天上午重讀 {n} 處）；組合包內的冬季時間依此次核對更新。",
-      "cn": "109 处已于 {date} 重新核对（当天上午重读 {n} 处）；组合包内的冬季时间依此次核对更新。",
-      "es": "Los 109 lugares se revisaron el {date} ({n} de 109 releídos esa mañana); los horarios de invierno de los packs siguen esa pasada."
-    }
-  },
-  "alerts": [
-    {
-      "id": "eac-portal-maintenance-2026-12-16",
-      "priority": -1,
-      "from": "2026-12-14",
-      "to": "2027-01-06",
-      "href": {
-        "en": "/tools/arrival-checklist/",
-        "ja": "/tools/arrival-checklist/",
-        "tw": "/tools/arrival-checklist/",
-        "cn": "/tools/arrival-checklist/",
-        "es": "/tools/arrival-checklist/"
-      },
-      "linkText": {
-        "en": "what to bring instead",
-        "ja": "代わりに必要なもの",
-        "tw": "改填紙本要準備的東西",
-        "cn": "改填纸本要准备的东西",
-        "es": "qué llevar en su lugar"
-      },
-      "source": "e-arrivalcard.go.kr first-screen notice, read in a browser 2026-12-16: EAC homepage under system maintenance 2026-12-14(Mon) 22:30 ~ 2027-01-06(Wed), paper arrival card on board or on arrival; no closing hour is published. Exemptions (valid K-ETA, residence card) and the SES gate caveat cross-checked with JAL Gimpo (updated 2026-12-15) and NOE (2026-12-15). No official link to the 14 December K-ETA portal breach is claimed.",
-      "when": {
-        "en": "14 Dec 2026 22:30 – 6 Jan 2027",
-        "ja": "2026年12月14日22:30〜2027年1月6日",
-        "tw": "2026 年 12 月 14 日 22:30 – 2027 年 1 月 6 日",
-        "cn": "2026 年 12 月 14 日 22:30 – 2027 年 1 月 6 日",
-        "es": "14 dic 2026 22:30 – 6 ene 2027"
-      },
-      "brief": {
-        "en": "e-Arrival Card offline · paper card until 6 Jan",
-        "ja": "電子入国申告が停止中・1/6まで紙のカード",
-        "tw": "電子入境卡暫停・1/6 前改填紙本",
-        "cn": "电子入境卡暂停 · 1/6 前改填纸本",
-        "es": "Tarjeta de llegada cerrada · papel hasta el 6 ene"
-      },
-      "title": {
-        "en": "The e-Arrival Card cannot be filed online until 6 January 2027 — the paper card is back",
-        "ja": "電子入国申告は2027年1月6日までオンラインで出せません — 紙のカードに戻ります",
-        "tw": "電子入境卡 2027 年 1 月 6 日前無法線上提交 — 改填紙本",
-        "cn": "电子入境卡 2027 年 1 月 6 日前无法在线提交 — 改填纸本",
-        "es": "La tarjeta de llegada no se puede enviar en línea hasta el 6 de enero de 2027 — vuelve el papel"
-      },
-      "text": {
-        "en": "The official portal closed for maintenance at 22:30 on 14 December and reopens on 6 January 2027. Landing before then, you write the paper arrival card on the plane or at the airport: bring a pen, your accommodation address in Korean or English, and a phone number. A valid K-ETA or a residence card needs neither form; an SES automatic-gate registration usually covers it, but you write the paper card if the gate sends you to a staffed desk or on a new registration's first entry. The K-ETA and its exemption to 31 December 2027 are unchanged.",
-        "ja": "公式ポータルは12月14日22:30にメンテナンスで閉じ、2027年1月6日に再開します。それより前に着く人は機内か空港で紙の入国申告書を書きます。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号の3つ。有効な K-ETA か居留カードがあればどちらの書式も不要です。SES 自動ゲートの登録者は通常不要ですが、有人窓口に回されたときや新しい登録での初回入国は紙が必要です。K-ETA と2027年12月31日までの一時免除は変わりません。",
-        "tw": "官方入口網站 12 月 14 日 22:30 起維護，2027 年 1 月 6 日重開。在那之前落地的人要在機上或機場填寫紙本入境申報表：帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或居留卡的人兩種表格都不需要；SES 自動通關登錄者通常也不需要，但被引導到人工櫃檯或新登錄後的首次入境要填紙本。K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免不變。",
-        "cn": "官方网站 12 月 14 日 22:30 起维护，2027 年 1 月 6 日重开。在那之前落地的人要在机上或机场填写纸本入境申报表：带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或居留卡的人两种表格都不需要；SES 自动通关登记者通常也不需要，但被引导到人工柜台或新登记后的首次入境要填纸本。K-ETA 制度与到 2027 年 12 月 31 日的临时豁免不变。",
-        "es": "El portal oficial cerró por mantenimiento a las 22:30 del 14 de diciembre y reabre el 6 de enero de 2027. Si aterrizas antes, rellena la tarjeta en papel en el avión o en el aeropuerto: bolígrafo, dirección del alojamiento en coreano o inglés, y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen de ambos formularios; el registro SES suele eximir también, pero se rellena el papel si te envían a una ventanilla atendida o en la primera entrada con un registro nuevo. La K-ETA y la exención hasta el 31 de diciembre de 2027 no cambian."
-      }
-    },
-    {
-      "id": "jamae-guksu-wednesday-2026-12-16",
-      "priority": 0,
-      "from": "2026-12-16",
-      "to": "2026-12-16",
-      "href": {
-        "en": "/near/jeju/jeju-city/",
-        "ja": "/ja/near/jeju/jeju-city/",
-        "tw": "/tw/near/jeju/jeju-city/",
-        "cn": "/cn/near/jeju/jeju-city/",
-        "es": "/es/near/jeju/jeju-city/"
-      },
-      "linkText": {
-        "en": "what else is in Jeju City",
-        "ja": "済州市のほかの場所",
-        "tw": "濟州市其他去處",
-        "cn": "济州市其他去处",
-        "es": "qué más hay en la ciudad de Jeju"
-      },
-      "source": "Visit Jeju detail CNTS_200000000012575 (closed every Wednesday, 09:00-18:00, break 14:30-16:10, last order 17:50) and jejumap.kr, both read 2026-12-16; the 03:16-03:34 KST place pass (#101, notice asOf 2026-12-16) confirmed the same day off and the 09:00 reopening on 17 December. It is the only place in the checked 109 closed today.",
-      "when": {
-        "en": "Today, all day",
-        "ja": "本日終日",
-        "tw": "今日全日",
-        "cn": "今日全天",
-        "es": "Hoy, todo el día"
-      },
-      "brief": {
-        "en": "Jeju noodle house closed today · back 09:00 17 Dec",
-        "ja": "済州の麺処 本日休み・17日09:00再開",
-        "tw": "濟州麵店今休・17 日 09:00 重開",
-        "cn": "济州面店今休 · 17 日 09:00 重开",
-        "es": "Fideos de Jeju cerrados hoy · abre el 17 a las 09:00"
-      },
-      "title": {
-        "en": "Jamae Guksu in Jeju City is closed today for its regular Wednesday",
-        "ja": "済州市のチャメグクスは本日が水曜定休です",
-        "tw": "濟州市姊妹麵條今日為週三定休",
-        "cn": "济州市姊妹面条今日为周三定休",
-        "es": "Jamae Guksu, en la ciudad de Jeju, cierra hoy por su miércoles habitual"
-      },
-      "text": {
-        "en": "The pork-noodle shop on Hanggollam-gil closes every Wednesday and 16 December is a Wednesday. It reopens at 09:00 on 17 December and runs 09:00-18:00 with a break from 14:30 to 16:10 and the last order at 17:50; the next closure is 23 December. It is the only one of the 109 checked places shut today, so everything else on a Jeju list is open as usual.",
-        "ja": "ハンゴラム路の豚肉麺の店は毎週水曜が定休日で、12月16日は水曜です。12月17日09:00に再開し、09:00〜18:00、休憩14:30〜16:10、ラストオーダー17:50、次の休みは12月23日。確認済み109か所で本日休みはここだけで、済州の他の予定はいつもどおり開いています。",
-        "tw": "漢谷巖路的豬肉湯麵店每週三定休，12 月 16 日正是週三。12 月 17 日 09:00 重開，09:00–18:00、14:30–16:10 休息、最後點餐 17:50，下次休息 12 月 23 日。已核對的 109 處裡今天只有這一處休息，濟州其他行程照常。",
-        "cn": "汉谷岩路的猪肉汤面店每周三定休，12 月 16 日正是周三。12 月 17 日 09:00 重开，09:00–18:00、14:30–16:10 休息、最后点餐 17:50，下次休息 12 月 23 日。已核对的 109 处里今天只有这一处休息，济州其他行程照常。",
-        "es": "El local de fideos de cerdo en Hanggollam-gil cierra todos los miércoles y el 16 de diciembre es miércoles. Reabre el 17 a las 09:00 con horario 09:00-18:00, pausa de 14:30 a 16:10 y último pedido a las 17:50; el siguiente cierre es el 23 de diciembre. Es el único de los 109 lugares comprobados cerrado hoy, así que el resto de una lista de Jeju está abierto como siempre."
-      }
-    },
-    {
-      "id": "seoul-brewery-rental-2026-12-17",
-      "priority": 1,
-      "from": "2026-12-16",
-      "to": "2026-12-17",
-      "href": {
-        "en": "/near/seoul/seongsu/",
-        "ja": "/ja/near/seoul/seongsu/",
-        "tw": "/tw/near/seoul/seongsu/",
-        "cn": "/cn/near/seoul/seongsu/",
-        "es": "/es/near/seoul/seongsu/"
-      },
-      "linkText": {
-        "en": "what else is in Seongsu",
-        "ja": "聖水のほかの場所",
-        "tw": "聖水其他去處",
-        "cn": "圣水其他去处",
-        "es": "qué más hay en Seongsu"
-      },
-      "source": "Seoul Brewery's own December notice (seoulbrewery.com): a private full-building rental on 1-3 and 17 December and no regular closing day, 12:00-24:00 otherwise, read in the 03:16-03:34 KST place pass (#51, notice asOf 2026-12-15, kept after the 2026-12-16 re-check). The Burberry Festive takeover runs to 16 December, so 17 is its first day after.",
-      "when": {
-        "en": "Tomorrow, 17 Dec",
-        "ja": "明日12/17",
-        "tw": "明日 12/17",
-        "cn": "明日 12/17",
-        "es": "Mañana, 17 dic"
-      },
-      "brief": {
-        "en": "Seoul brewery shut tomorrow · open tonight to 24:00",
-        "ja": "聖水の醸造所 明日休み・今夜は24:00まで",
-        "tw": "聖水釀酒廠明日休・今晚開到 24:00",
-        "cn": "圣水酿酒厂明日歇店 · 今晚营业到 24:00",
-        "es": "Cervecería de Seúl cerrada mañana · hoy hasta las 24:00"
-      },
-      "title": {
-        "en": "Seoul Brewery Seongsu shuts all floors tomorrow for a private rental",
-        "ja": "ソウルブルワリー聖水は明日、全フロア貸切で休みます",
-        "tw": "首爾釀酒廠聖水明日全層包場休店",
-        "cn": "首尔酿酒厂圣水明日全层包场歇店",
-        "es": "Seoul Brewery Seongsu cierra todas sus plantas mañana por un alquiler privado"
-      },
-      "text": {
-        "en": "The taproom on Yeonmujang-gil closes all floors on Thursday 17 December for a private full-building rental, the day after the Burberry Festive takeover ends. There is no regular closing day: it closes only for the private rentals on 1-3 and 17 December and runs 12:00-24:00 on every other day, so it is open tonight to midnight and again from the 18th.",
-        "ja": "ヨンムジャンギルのタップルームは12月17日（木）、バーバリーのフェスティブ・テイクオーバーが終わる翌日に全館貸切のため全フロア休みます。定休日はなく、12月1〜3日と17日の貸切のときだけ休み、それ以外は12:00〜24:00。今夜は24:00まで開き、18日からまた開きます。",
-        "tw": "練兵場街的 Taproom 12 月 17 日（週四）全館包場，全層休店 — 也就是 Burberry 節慶接管結束的隔天。沒有固定公休日，只在 12 月 1–3 日與 17 日包場時休息，其他日子 12:00–24:00；今晚開到午夜，18 日起再開。",
-        "cn": "练兵场街的 Taproom 12 月 17 日（周四）全馆包场，全层歇店 — 也就是 Burberry 节庆接管结束的次日。没有固定公休日，只在 12 月 1–3 日与 17 日包场时休息，其他日子 12:00–24:00；今晚开到午夜，18 日起再开。",
-        "es": "El taproom de Yeonmujang-gil cierra todas sus plantas el jueves 17 de diciembre por un alquiler privado del edificio completo, el día después de que acabe el takeover festivo de Burberry. No tiene día de cierre regular: solo cierra por los alquileres del 1 al 3 y del 17 de diciembre y abre 12:00-24:00 el resto, así que hoy está abierto hasta medianoche y vuelve el 18."
-      }
-    },
-    {
-      "id": "asiana-korean-air-2026-12-17",
-      "priority": 1,
-      "from": "2026-12-13",
-      "to": "2026-12-18",
-      "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
-      },
-      "linkText": {
-        "en": "what changes on 17 December",
-        "ja": "12月17日に何が変わるか",
-        "tw": "12月17日會變什麼",
-        "cn": "12月17日会变什么",
-        "es": "qué cambia el 17 de diciembre"
-      },
-      "source": "Korean Air notices of 1 and 4 Dec 2026 (maintenance windows, KST), Asiana Club notice, Jin Air notice of 9 Dec 2026 (Incheon T2 check-in rows). Cross-checked in the 13 Dec 07:15 KST daily monitoring: Digital Times (10 Dec) and News1 (9 Dec) for the 16 Dec 18:00 deadline, Yonhap (13 Dec) for the 17 Dec OZ to KE switch. Deadline times are the airline's, not a third-party summary.",
-      "when": {
-        "en": "16–17 Dec",
-        "ja": "12/16〜17",
-        "tw": "12/16–17",
-        "cn": "12/16–17",
-        "es": "16–17 dic"
-      },
-      "brief": {
-        "en": "Asiana → Korean Air on 17 Dec · mileage closes 16 Dec",
-        "ja": "12/17 アシアナ→大韓航空・12/16 18:00で手続き締切",
-        "tw": "12/17 韓亞改大韓 · 里程手續 12/16 18:00 截止",
-        "cn": "12/17 韩亚变韩航 · 里程手续 12/16 18:00 截止",
-        "es": "El 17 dic Asiana pasa a Korean Air · millas cierran el 16"
-      },
-      "title": {
-        "en": "Asiana becomes Korean Air on 17 December: the deadlines are on 16 December",
-        "ja": "12月17日、アシアナ航空が大韓航空に。締切は12月16日",
-        "tw": "12月17日韓亞航空變成大韓航空，截止日是12月16日",
-        "cn": "12月17日韩亚航空变成大韩航空，截止日是12月16日",
-        "es": "El 17 de diciembre Asiana pasa a ser Korean Air: los plazos vencen el 16"
-      },
-      "text": {
-        "en": "Family mileage pooling and missing-mileage claims close on 16 December at 18:00, and Star Alliance membership ends at 23:59 that night. From 17 December 00:00 to 18 December 14:00 — 38 hours — award tickets, seat upgrades, Cash & Miles and Asiana e-coupons cannot be issued; tickets already issued and add-ons already bought still fly. Flight numbers turn from OZ to KE, and at Incheon T2 Jin Air check-in moves from row E to row J, with self bag drop from F to L.",
-        "ja": "12月16日18:00で、家族のマイル合算と未加算マイルの申請が締め切られ、同日23:59でスターアライアンスの会籍が終わります。12月17日00:00〜18日14:00の38時間は、特典航空券・座席アップグレード・キャッシュ&マイルズ・アシアナ電子優待券の発行ができません（既に発行された航空券と購入済みの付帯サービスは利用できます）。便名はOZからKEに変わり、仁川T2ではチェジュ航空のチェックインがE列からJ列へ、セルフバゲッジドロップがFからLへ移ります。",
-        "tw": "12月16日18:00 家庭里程合併與漏登里程申請截止，當天 23:59 星空聯盟會籍結束。12月17日00:00 至 18日14:00 這 38 小時，酬賓機票、升等、現金加里程與韓亞電子折價券都不能出票（已開票與已購附加服務照常使用）。班號由 OZ 改為 KE；仁川 T2 的真航空（Jin Air）報到櫃檯由 E 排移到 J 排，自助行李託運由 F 移到 L。",
-        "cn": "12月16日18:00 家庭里程合并与漏登里程申请截止，当天 23:59 星空联盟会籍结束。12月17日00:00 至 18日14:00 这 38 小时，奖励机票、升舱、现金加里程与韩亚电子优惠券都不能出票（已出票和已购附加服务照常使用）。航班号由 OZ 改为 KE；仁川 T2 的真航空（Jin Air）值机柜台由 E 排移到 J 排，自助行李托运由 F 移到 L。",
-        "es": "La acumulación familiar de millas y las millas no acreditadas se cierran el 16 de diciembre a las 18:00, y la membresía de Star Alliance termina a las 23:59 de esa noche. Del 17 a las 00:00 al 18 a las 14:00 (38 horas) no se pueden emitir billetes premio, mejoras de clase, Cash & Miles ni cupones electrónicos de Asiana; los billetes ya emitidos y los extras ya comprados siguen valiendo. El número de vuelo pasa de OZ a KE y, en Incheon T2, el check-in de Jin Air se traslada de la fila E a la J y el autochequeo de equipaje de F a L."
-      }
-    },
-    {
-      "id": "christmas-day-seoul-2026-12-25",
-      "priority": 2,
-      "from": "2026-12-15",
-      "to": "2026-12-26",
-      "href": {
-        "en": "/near/seoul/seoul-open-christmas/",
-        "ja": "/ja/near/seoul/seoul-open-christmas/",
-        "tw": "/tw/near/seoul/seoul-open-christmas/",
-        "cn": "/cn/near/seoul/seoul-open-christmas/",
-        "es": "/es/near/seoul/seoul-open-christmas/"
-      },
-      "linkText": {
-        "en": "what is open on 25 Dec",
-        "ja": "12/25に開いている場所",
-        "tw": "12/25 有開的地點",
-        "cn": "12/25 开放的地点",
-        "es": "qué abre el 25 dic"
-      },
-      "source": "hub/data/holiday-open.json — the operator-published holiday status (palace rule from royal.khs.go.kr, checked 2026-12-09; each other place from its own notice) rendered into /near/seoul/seoul-open-christmas/ and its four language twins, all stamped checked 2026-12-15 by the 04:10 KST place pass. The page lists 18 Seoul places that publish 25 Dec 2026 as an opening day, and no place in the checked 109 publishes 25 Dec as a closing day.",
-      "when": {
-        "en": "25 Dec",
-        "ja": "12/25",
-        "tw": "12/25",
-        "cn": "12/25",
-        "es": "25 dic"
-      },
-      "brief": {
-        "en": "Christmas Day in Seoul · 18 places open",
-        "ja": "ソウルのクリスマス・18か所が営業",
-        "tw": "首爾聖誕節・18 處開放",
-        "cn": "首尔圣诞节 · 18 处开放",
-        "es": "Navidad en Seúl · 18 lugares abiertos"
-      },
-      "title": {
-        "en": "Christmas Day in Seoul: 18 places publish 25 December as an open day",
-        "ja": "ソウルのクリスマス：12月25日を営業日と公表している18か所",
-        "tw": "首爾聖誕節：18 處把 12/25 公告為營業日",
-        "cn": "首尔圣诞节：18 处把 12/25 公告为营业日",
-        "es": "Navidad en Seúl: 18 lugares publican el 25 de diciembre como día abierto"
-      },
-      "text": {
-        "en": "The palaces open on the palace rule and the markets and shops on their own notice, and nothing in the checked 109 lists 25 December 2026 as a closing day. Hours, the queue and how to pay are on each card — the Christmas list is free and needs no account.",
-        "ja": "宮殿は宮殿ルール、市場や店は各店の告知どおりに営業し、確認済み109か所のうち12月25日を休業日としている場所はありません。営業時間・待ち時間・支払い方法は各カードにあります。クリスマス一覧は無料で登録も不要です。",
-        "tw": "宮殿依宮殿規則開放，市場與店家依各自公告營業；已核對的 109 處中，沒有任何一處把 2026 年 12 月 25 日列為公休日。營業時間、排隊與付款方式都在各卡片上，聖誕清單免費、不用註冊。",
-        "cn": "宫殿按宫殿规则开放，市场和店家按各自公告营业；已核对的 109 处中，没有任何一处把 2026 年 12 月 25 日列为闭馆日。营业时间、排队和付款方式都在各卡片上，圣诞清单免费、不用注册。",
-        "es": "Los palacios abren por la regla de palacios y los mercados y tiendas por su propio aviso, y ninguno de los 109 lugares comprobados marca el 25 de diciembre de 2026 como día de cierre. El horario, la cola y cómo pagar están en cada tarjeta; la lista de Navidad es gratis y sin cuenta."
-      }
-    },
-    {
-      "id": "seoul-light-gwanghwamun",
-      "priority": 2,
-      "from": "2026-12-11",
-      "to": "2027-01-10",
-      "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
-      },
-      "linkText": {
-        "en": "the nightly timings",
-        "ja": "毎夜の時間割",
-        "tw": "每晚時間表",
-        "cn": "每晚时间表",
-        "es": "el horario de cada noche"
-      },
-      "source": "Seoul City media hub 2020319 (16:44, 10 Dec 2026) and the festival programme page winterfestival.co.kr: Seoul Light Gwanghwamun 11 Dec 2026 – 10 Jan 2027, 18:00–23:00; media facade every 30 min from 18:00, ten shows, last starting 22:30, only to 3 Jan; Gwanghwamun Market 17:30–22:00, to 22:30 Fri–Sat. The English winter-festival summary page still shows 17:30–21:30; the city release and the programme page agree on 18:00–23:00 and the facade times fit it.",
-      "when": {
-        "en": "Every night from 11 Dec",
-        "ja": "12/11から毎晩",
-        "tw": "12/11 起每晚",
-        "cn": "12/11 起每晚",
-        "es": "Cada noche desde el 11 dic"
-      },
-      "brief": {
-        "en": "Seoul Winter Festival · Gwanghwamun lights nightly to 10 Jan",
-        "ja": "ソウルウィンターフェス・光化門ライト毎夜点灯",
-        "tw": "首爾冬季慶典・光化門每晚點燈",
-        "cn": "首尔冬季庆典 · 光化门每晚亮灯",
-        "es": "Festival de Invierno · luces de Gwanghwamun cada noche"
-      },
-      "title": {
-        "en": "Seoul Light Gwanghwamun runs every night at 18:00 to 10 January, free and with no ticket",
-        "ja": "ソウルライト光化門は1/10まで毎晩18:00点灯、入場無料",
-        "tw": "首爾光化門燈光節每晚 18:00 點燈到 1/10，免費免門票",
-        "cn": "首尔光化门灯光节每晚 18:00 亮灯到 1/10，免费免门票",
-        "es": "Seoul Light Gwanghwamun se enciende cada noche a las 18:00 hasta el 10 de enero, gratis y sin entrada"
-      },
-      "text": {
-        "en": "Every night 18:00–23:00 to 10 January on Gwanghwamun Square and the gate: six media-facade works, ten shows a night from 18:00 with the last at 22:30 (the facade runs only to 3 January), and the Christmas market on the south side until 22:00, 22:30 on Friday and Saturday. The City Hall observatory keeps night hours to 9 February, Sundays included. No ticket, no booking.",
-        "ja": "1月10日まで毎晩18:00〜23:00、光化門と広場で開催。メディアファサード6作品、18:00から30分ごとに1日10回（最終22:30、上映は1/3まで）、南側のクリスマスマーケットは22:00まで（金・土は22:30）。市庁舎展望台も2/9まで夜間開館、日曜も開きます。チケットも予約も不要。",
-        "tw": "即日起至 1/10，每晚 18:00–23:00 在光化門與廣場登場：6 件媒體立面作品，18:00 起每 30 分鐘一場、每晚 10 場（最後 22:30，演出只到 1/3），南側聖誕市集開到 22:00（週五、六 22:30）。市廳觀景台夜間開放到 2/9，週日也開。免門票、免預約。",
-        "cn": "即日起至 1/10，每晚 18:00–23:00 在光化门与广场登场：6 件媒体立面作品，18:00 起每 30 分钟一场、每晚 10 场（最后 22:30，演出只到 1/3），南侧圣诞市集开到 22:00（周五、六 22:30）。市厅观景台夜间开放到 2/9，周日也开。免门票、免预约。",
-        "es": "Cada noche de 18:00 a 23:00 hasta el 10 de enero en la plaza y la puerta: seis obras de fachada, diez pases desde las 18:00 con el último a las 22:30 (la fachada solo hasta el 3 de enero) y el mercado navideño hasta las 22:00, 22:30 viernes y sábado. El mirador del Ayuntamiento abre de noche hasta el 9 de febrero, domingos incluidos. Sin entrada ni reserva."
-      }
-    },
-    {
-      "id": "seoul-plaza-ice-rink-2026-12-18",
-      "priority": 3,
-      "from": "2026-12-14",
-      "to": "2027-02-09",
-      "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
-      },
-      "linkText": {
-        "en": "the rink hours and price",
-        "ja": "時間と料金",
-        "tw": "時間與票價",
-        "cn": "时间与票价",
-        "es": "horario y precio"
-      },
-      "when": {
-        "en": "From Fri 18 Dec",
-        "ja": "12/18（金）から",
-        "tw": "12/18（五）起",
-        "cn": "12/18（周五）起",
-        "es": "Desde el vie 18 dic"
-      },
-      "brief": {
-        "en": "Seoul Plaza ice rink opens 18 Dec · ₩1,000",
-        "ja": "ソウル広場スケート 12/18オープン・₩1,000",
-        "tw": "首爾廣場溜冰場 12/18 開幕・₩1,000",
-        "cn": "首尔广场溜冰场 12/18 开幕 · ₩1,000",
-        "es": "Pista de hielo de Seoul Plaza, 18 dic · ₩1.000"
-      },
-      "title": {
-        "en": "Seoul Plaza's ice rink opens on Friday 18 December at 10:00",
-        "ja": "ソウル広場のスケートリンクが12月18日（金）10:00オープン",
-        "tw": "首爾廣場溜冰場 12月18日（五）10:00 開幕",
-        "cn": "首尔广场溜冰场 12月18日（周五）10:00 开幕",
-        "es": "La pista de hielo de Seoul Plaza abre el viernes 18 a las 10:00"
-      },
-      "text": {
-        "en": "Runs every day to 9 February: 10:00–21:30 Sunday–Thursday and to 00:30 on Friday and Saturday. Entry is ₩1,000 including skates and helmet. Seoul Plaza is the square in front of City Hall.",
-        "ja": "2月9日まで毎日営業。日〜木10:00〜21:30、金・土は00:30まで。料金は₩1,000でスケート靴とヘルメット込み。ソウル広場は市庁舎前の広場です。",
-        "tw": "開到 2/9，每天營業：週日–四 10:00–21:30，週五、六到 00:30。入場 ₩1,000，含冰鞋與頭盔。首爾廣場就在首爾市政府前。",
-        "cn": "开到 2/9，每天营业：周日–四 10:00–21:30，周五、六到 00:30。入场 ₩1,000，含冰鞋与头盔。首尔广场就在首尔市政府前。",
-        "es": "Funciona todos los días hasta el 9 de febrero: 10:00–21:30 de domingo a jueves y hasta las 00:30 viernes y sábado. La entrada son ₩1.000 con patines y casco incluidos. Seoul Plaza es la plaza frente al Ayuntamiento."
-      },
-      "source": "Seoul City and Seoul Plaza rink operator notice, 18 Dec opening 10:00, ₩1,000 with skates and helmet, to 9 Feb — added 14 Dec"
-    },
-    {
-      "id": "airport-app-taxi-30-off-2026-12-31",
-      "priority": 4,
-      "from": "2026-12-14",
-      "to": "2026-12-31",
-      "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
-      },
-      "linkText": {
-        "en": "how to book",
-        "ja": "予約のしかた",
-        "tw": "怎麼叫車",
-        "cn": "怎么叫车",
-        "es": "cómo reservar"
-      },
-      "when": {
-        "en": "To 31 Dec",
-        "ja": "12/31まで",
-        "tw": "到 12/31",
-        "cn": "到 12/31",
-        "es": "Hasta el 31 dic"
-      },
-      "brief": {
-        "en": "airport app taxi 30% off to 31 Dec",
-        "ja": "空港アプリタクシー30%引き・12/31まで",
-        "tw": "機場 App 叫車 30% 折扣・到 12/31",
-        "cn": "机场 App 叫车 30% 折扣 · 到 12/31",
-        "es": "taxi del aeropuerto 30% menos hasta el 31 dic"
-      },
-      "title": {
-        "en": "App-booked airport taxis are 30% off until 31 December",
-        "ja": "アプリ配車の空港タクシーが12月31日まで30%引き",
-        "tw": "機場 App 叫車 30% 折扣到 12月31日",
-        "cn": "机场 App 叫车 30% 折扣到 12月31日",
-        "es": "Los taxis del aeropuerto pedidos por app, 30% menos hasta el 31 de diciembre"
-      },
-      "text": {
-        "en": "Book in k.ride or GoHanpass and use the code on the sign at the Ride App Pickup spot: the discount covers seven airports, from 5 November to 31 December. Coupons can run out early.",
-        "ja": "k.rideまたはGoHanpassで予約し、「Ride App Pickup」の案内板のコードを使います。対象は空港7か所、11月5日〜12月31日。クーポンは早期終了あり。",
-        "tw": "用 k.ride 或 GoHanpass 叫車，折扣碼在「Ride App Pickup」告示牌上。7 座機場、11/5–12/31 適用，優惠券可能提早用完。",
-        "cn": "用 k.ride 或 GoHanpass 叫车，折扣码在「Ride App Pickup」告示牌上。7 座机场、11/5–12/31 适用，优惠券可能提前用完。",
-        "es": "Reserva en k.ride o GoHanpass y usa el código del cartel en el punto Ride App Pickup: cubre siete aeropuertos, del 5 de noviembre al 31 de diciembre. Los cupones pueden agotarse antes."
-      },
-      "source": "Korea Tourism Organization airport-taxi promotion, 5 Nov – 31 Dec 2026, k.ride / GoHanpass — added 14 Dec"
-    },
-    {
-      "id": "seoul-year-end-late-night",
-      "priority": 5,
-      "from": "2026-12-11",
-      "to": "2026-12-31",
-      "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
-      },
-      "linkText": {
-        "en": "how to get home",
-        "ja": "帰り方",
-        "tw": "怎麼回家",
-        "cn": "怎么回家",
-        "es": "cómo volver"
-      },
-      "source": "Seoul City media hub 2020321 (16:08, 10 Dec 2026): 1,000 extra taxis; temporary taxi stands at Seoul Station, Yongsan, Gangnam and Suseo 23:30–01:00 on 11, 17, 18 and 24 Dec; 87 city bus routes through 11 hubs with the last bus at 01:00 from 17 to 31 Dec (no Sundays or public holidays); owl buses 140 to 168 a night Tue–Sat; overcharge crackdown 7–26 Dec.",
-      "when": {
-        "en": "11–31 Dec",
-        "ja": "12/11〜31",
-        "tw": "12/11–31",
-        "cn": "12/11–31",
-        "es": "11–31 dic"
-      },
-      "brief": {
-        "en": "taxis and buses run later to year-end",
-        "ja": "年末はタクシー・バスを延長",
-        "tw": "歲末計程車、公車延長",
-        "cn": "岁末出租车、公交延长",
-        "es": "taxis y buses hasta más tarde"
-      },
-      "title": {
-        "en": "Year-end late nights: taxi stands on 11, 17, 18 and 24 December, last bus to 01:00 from 17 December",
-        "ja": "年末の深夜対策：タクシー乗り場は12/11・17・18・24、最終バスは12/17から01:00",
-        "tw": "歲末深夜運輸：計程車站 12/11、17、18、24，12/17 起末班公車 01:00",
-        "cn": "岁末深夜运输：出租车点 12/11、17、18、24，12/17 起末班公交 01:00",
-        "es": "Noches de fin de año: paradas de taxi los días 11, 17, 18 y 24 y último bus a la 01:00 desde el 17"
-      },
-      "text": {
-        "en": "Temporary stands at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00, on 11, 17, 18 and 24 December, with 1,000 more taxis in the city. From 17 to 31 December the last bus reaches the hub stop at 01:00 on the 87 routes through 11 hubs, except Sundays and public holidays, and owl buses rise from 140 to 168 a night, Tuesday to Saturday.",
-        "ja": "12/11・17・18・24の23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅に臨時タクシー乗り場。市はタクシー1,000台を追加。12/17〜31は11か所を通る87路線の最終バスが01:00まで（日曜・祝日除く）、夜猫バスは1晩140台から168台（火〜土）に増えます。",
-        "tw": "12/11、17、18、24 的 23:30–01:00 在首爾站、龍山站、江南站、水西站設臨時計程車站，全市增 1,000 輛計程車。12/17–31，行經 11 個據點的 87 條路線末班公車到 01:00（週日、公休日除外），貓頭鷹公車每晚 140 輛增為 168 輛（週二–六）。",
-        "cn": "12/11、17、18、24 的 23:30–01:00 在首尔站、龙山站、江南站、水西站设临时出租车点，全市增 1,000 辆出租车。12/17–31，经过 11 个据点的 87 条线路末班公交到 01:00（周日、公休日除外），夜猫子公交每晚 140 辆增为 168 辆（周二–六）。",
-        "es": "Paradas temporales en Seúl, Yongsan, Gangnam y Suseo, 23:30–01:00, los días 11, 17, 18 y 24 de diciembre, con 1.000 taxis más en la ciudad. Del 17 al 31 de diciembre el último bus llega al punto a la 01:00 en las 87 rutas por 11 puntos, salvo domingos y festivos, y los búho suben de 140 a 168 por noche, de martes a sábado."
-      }
-    },
-    {
-      "id": "seoul-winter-festival",
-      "priority": 6,
-      "from": "2026-12-11",
-      "to": "2027-01-31",
-      "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
-      },
-      "linkText": {
-        "en": "the venue list",
-        "ja": "会場一覧",
-        "tw": "會場清單",
-        "cn": "会场清单",
-        "es": "la lista de sedes"
-      },
-      "source": "winterfestival.co.kr/en and /en/program-festivals (read 2026-12-12): 2026 Seoul Winter Festival 11 Dec 2026 – 31 Jan 2027, seven venues — Seoul Light Gwanghwamun and Gwanghwamun Market 11 Dec – 10 Jan, Seoul Lantern Festival and Seoul Light DDP 11 Dec – 31 Jan (DDP main facade 17–31 Dec), Seoul Plaza ice rink 18 Dec – 9 Feb (KRW 1,000), SEOULCon 29 Dec – 1 Jan, Bosingak bell-ringing 31 Dec – 1 Jan. Lights 18:00–23:00, DDP 18:00–22:00. The festival opened 11 Dec, not today; the Gwanghwamun item above keeps its own sourced hours.",
-      "when": {
-        "en": "Nightly, 11 Dec – 31 Jan",
-        "ja": "12/11〜1/31 毎晩",
-        "tw": "12/11–1/31 每晚",
-        "cn": "12/11–1/31 每晚",
-        "es": "Cada noche, 11 dic – 31 ene"
-      },
-      "brief": {
-        "en": "winter festival on · seven venues, lights 18:00",
-        "ja": "ウィンターフェス開催・7会場",
-        "tw": "冬季慶典登場・7 個會場",
-        "cn": "冬季庆典登场 · 7 个会场",
-        "es": "festival de invierno · siete sedes"
-      },
-      "title": {
-        "en": "The Seoul Winter Festival is on: seven venues from Gwanghwamun to DDP, to 31 January",
-        "ja": "ソウルウィンターフェスティバル開催中：光化門からDDPまで7会場、1/31まで",
-        "tw": "首爾冬季慶典登場：光化門到 DDP 共 7 個會場，到 1/31",
-        "cn": "首尔冬季庆典登场：光化门到 DDP 共 7 个会场，到 1/31",
-        "es": "El Festival de Invierno de Seúl está en marcha: siete sedes de Gwanghwamun a DDP, hasta el 31 de enero"
-      },
-      "text": {
-        "en": "Seven venues, 11 December to 31 January. Tonight the lights run 18:00–23:00 at Gwanghwamun (to 10 January) and along Cheonggyecheon (to 31 January), and DDP's facade 18:00–22:00, its main show from 17 December. The Gwanghwamun market opens 17:30–22:00, 22:30 on Friday and Saturday; the Seoul Plaza rink opens 18 December at ₩1,000; SEOULCon runs 29 December – 1 January and the Bosingak bell-ringing 31 December, 23:15–00:25. The lights need no ticket.",
-        "ja": "12月11日〜1月31日、7会場で開催中。今夜は光化門（1/10まで）と清渓川（1/31まで）が18:00〜23:00、DDPは18:00〜22:00（メインは12/17から）。光化門マーケットは17:30〜22:00（金・土は22:30）、ソウル広場のスケートリンクは12/18開幕で1,000ウォン、SEOULConは12/29〜1/1、普信閣の除夜の鐘は12/31 23:15〜00:25。ライトはチケット不要です。",
-        "tw": "12/11 至 1/31、7 個會場同步登場。今晚光化門（到 1/10）與清溪川（到 1/31）18:00–23:00 點燈，DDP 18:00–22:00（主秀 12/17 起）；光化門市集 17:30–22:00（週五、六 22:30），首爾廣場溜冰場 12/18 開幕、1,000 韓元，SEOULCon 12/29–1/1，普信閣跨年鐘聲 12/31 23:15–00:25。燈區免門票。",
-        "cn": "12/11 至 1/31、7 个会场同步登场。今晚光化门（到 1/10）与清溪川（到 1/31）18:00–23:00 亮灯，DDP 18:00–22:00（主秀 12/17 起）；光化门市集 17:30–22:00（周五、六 22:30），首尔广场溜冰场 12/18 开幕、1,000 韩元，SEOULCon 12/29–1/1，普信阁跨年钟声 12/31 23:15–00:25。灯区免门票。",
-        "es": "Siete sedes, del 11 de diciembre al 31 de enero. Esta noche las luces van de 18:00 a 23:00 en Gwanghwamun (hasta el 10 de enero) y en Cheonggyecheon (hasta el 31 de enero), y la fachada del DDP de 18:00 a 22:00, con su espectáculo principal desde el 17. El mercado de Gwanghwamun abre 17:30–22:00, 22:30 viernes y sábado; la pista de Seúl abre el 18 de diciembre por 1.000 wones; SEOULCon va del 29 de diciembre al 1 de enero y las campanadas de Bosingak el 31, de 23:15 a 00:25. Las luces no necesitan entrada."
-      }
-    },
-    {
-      "id": "korail-strike-notice",
-      "priority": 7,
-      "from": "2026-12-05",
-      "to": "2026-12-23",
-      "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
-      },
-      "linkText": {
-        "en": "the strike timeline",
-        "ja": "ストの経過",
-        "tw": "罷工時間軸",
-        "cn": "罢工时间轴",
-        "es": "la cronología de la huelga"
-      },
-      "source": "Yonhap AKR20261210000251063 (00:54 KST 10 Dec) and YTN (03:52 KST 10 Dec): tentative agreement at 23:55 on 9 Dec, strike suspended, all trains normal on 10 Dec; Chosun Ilbo times the deal at 23:50. Status: suspended, not yet ratified. The ratification vote window (21–23 Dec) was added on 12 Dec from the desk's own KORAIL check; the strike stays off until a No vote is announced.",
-      "when": {
-        "en": "10–23 Dec",
-        "ja": "12/10〜23",
-        "tw": "12/10–23",
-        "cn": "12/10–23",
-        "es": "10–23 dic"
-      },
-      "brief": {
-        "en": "rail strike is off · union vote 21–23 Dec",
-        "ja": "鉄道スト中止・21〜23日に組合投票",
-        "tw": "鐵路罷工取消・12/21–23 工會投票",
-        "cn": "铁路罢工取消 · 12/21–23 工会投票",
-        "es": "huelga desconvocada · voto sindical 21–23 dic"
-      },
-      "title": {
-        "en": "Every train runs normally: the rail strike is suspended and the union votes on the deal from 21 to 23 December",
-        "ja": "全列車が平常運転：鉄道ストは中止、組合は12/21〜23に協定案を投票",
-        "tw": "列車全部照常：鐵路罷工已取消，工會 12/21–23 表決協議",
-        "cn": "列车全部照常：铁路罢工已取消，工会 12/21–23 表决协议",
-        "es": "Todo circula con normalidad: la huelga está desconvocada y el sindicato vota el acuerdo del 21 al 23 de diciembre"
-      },
-      "text": {
-        "en": "KORAIL and the union reached a tentative agreement at 23:55 on 9 December, so the strike set for 10 December was suspended: KTX, SRT, conventional trains and the Seoul metro lines run to their normal timetable. Union members vote on the agreement from 21 to 23 December. Until that vote is in, the strike is off but not finally settled — if it is rejected the union can call one again, so look at KORAIL's own notice the day before a long KTX trip.",
-        "ja": "コレイルと労組が12/9 23:55に暫定合意し、12/10予定のストは見送られました。KTX・SRT・在来線・首都圏電鉄は平常ダイヤで運転しています。組合員の投票は12/21〜23。否決されれば労組は再びストを予告できるため、KTXの長距離移動の前日にはコレイルの告知を見ておくと安心です。",
-        "tw": "KORAIL 與工會於 12/9 23:55 達成暫定協議，原訂 12/10 的罷工取消：KTX、SRT、一般列車與首都圈電鐵都依正常時刻表行駛。工會會員 12/21–23 投票表決協議；在結果出爐前，罷工是取消但尚未最終確定，若否決，工會可再次預告，長途 KTX 前一天請看 KORAIL 公告。",
-        "cn": "KORAIL 与工会于 12/9 23:55 达成临时协议，原定 12/10 的罢工取消：KTX、SRT、普通列车与首都圈电铁均按正常时刻表运行。工会会员 12/21–23 投票表决协议；结果出来前，罢工是取消但尚未最终确定，若否决，工会可再次预告，长途 KTX 前一天请看 KORAIL 公告。",
-        "es": "KORAIL y el sindicato alcanzaron un acuerdo provisional el 9 de diciembre a las 23:55, así que la huelga del 10 quedó suspendida: KTX, SRT, trenes convencionales y el metro de Seúl circulan con su horario normal. Los afiliados votan el acuerdo del 21 al 23 de diciembre. Hasta esa votación la huelga está desconvocada, pero no cerrada: si se rechaza, el sindicato puede convocarla otra vez, así que mira el aviso de KORAIL el día antes de un trayecto largo en KTX."
-      }
-    }
+ "meta": {
+  "title": "Korea Travel Bible — today's live changes in Seoul",
+  "updated": "2026-12-17",
+  "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 17 Dec: the issue turned over — the one place of the checked 109 closed today is #51 Seoul Brewery Seongsu, which shuts all floors for a private rental and reopens at 12:00 on the 18th (the brewery's own December notice, the live notice and the place pass of 03:16-03:26 agree, Hapjeong trading normally), while #101 Jamae Guksu in Jeju City opened again at 09:00 this morning after its regular Wednesday (09:00-18:00, break 14:30-16:10, last order 17:50, next closure 23 Dec) and its one-day row came out. The 16 December mileage deadlines have closed and the Asiana row now reads as the switch day itself: OZ becomes KE today and award tickets, upgrades, Cash & Miles and e-coupons cannot be issued until 14:00 on 18 December. No regular closing day falls on Thursday, no hours or menu-price change against the 16th, and #22 Jagalchi and #108 Darangswi Oreum rows were already cleared. Seoul is grey rather than wet: drizzle before dawn, dry from late morning, 6/4 °C, partly cloudy overnight.",
+  "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
+  "rules": [
+   "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
+   "The summary line joins the briefs of the three most urgent live items (lowest priority number first); the panel lists up to five of them and then the checked line (four until 15 Dec 2026, when Christmas Day joined the year-end rows).",
+   "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
+   "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
   ],
-  "weather": {
-    "for": "2026-12-16",
-    "fetched": "2026-12-16T06:53+09:00",
-    "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
-    "today": {
-      "date": "2026-12-16",
-      "condition": "Rain",
-      "icon": "🌧",
-      "high": 6,
-      "low": 4,
-      "word": {
-        "en": "rain",
-        "ja": "雨",
-        "tw": "雨",
-        "cn": "雨",
-        "es": "lluvia"
-      }
-    },
-    "tomorrow": {
-      "date": "2026-12-17",
-      "condition": "Rain",
-      "icon": "🌧",
-      "high": 6,
-      "low": 2,
-      "word": {
-        "en": "rain",
-        "ja": "雨",
-        "tw": "雨",
-        "cn": "雨",
-        "es": "lluvia"
-      }
-    }
+  "issueChecked": "2026-12-17 04:26 KST"
+ },
+ "freshness": {
+  "id": "checked",
+  "priority": 90,
+  "when": {
+   "en": "Checked",
+   "ja": "確認",
+   "tw": "核對",
+   "cn": "核对",
+   "es": "Comprobado"
+  },
+  "brief": {
+   "en": "109 places checked, winter hours",
+   "ja": "109か所確認済み・冬時間",
+   "tw": "109 處已核對・冬季時間",
+   "cn": "109 处已核对 · 冬季时间",
+   "es": "109 lugares y horarios de invierno"
+  },
+  "href": {
+   "en": "/hub/nearby/",
+   "ja": "/hub/nearby/ja/",
+   "tw": "/hub/nearby/tw/",
+   "cn": "/hub/nearby/cn/",
+   "es": "/hub/nearby/es/"
+  },
+  "linkText": {
+   "en": "the 109 places",
+   "ja": "109か所の一覧",
+   "tw": "109 處清單",
+   "cn": "109 处清单",
+   "es": "los 109 lugares"
+  },
+  "source": "hub/data/spots.json — meta.verifiedDate + meta.verifiedCoverage",
+  "text": {
+   "en": "All 109 places were re-checked on {date} ({n} of 109 re-read that morning); the winter hours in the packs follow that pass.",
+   "ja": "109か所は{date}に再確認（当日朝に{n}か所を再読）。パックの冬時間はその確認に沿っています。",
+   "tw": "109 處已於 {date} 重新核對（當天上午重讀 {n} 處）；組合包內的冬季時間依此次核對更新。",
+   "cn": "109 处已于 {date} 重新核对（当天上午重读 {n} 处）；组合包内的冬季时间依此次核对更新。",
+   "es": "Los 109 lugares se revisaron el {date} ({n} de 109 releídos esa mañana); los horarios de invierno de los packs siguen esa pasada."
   }
+ },
+ "alerts": [
+  {
+   "id": "eac-portal-maintenance-2026-12-16",
+   "priority": -1,
+   "from": "2026-12-14",
+   "to": "2027-01-06",
+   "href": {
+    "en": "/tools/arrival-checklist/",
+    "ja": "/tools/arrival-checklist/",
+    "tw": "/tools/arrival-checklist/",
+    "cn": "/tools/arrival-checklist/",
+    "es": "/tools/arrival-checklist/"
+   },
+   "linkText": {
+    "en": "what to bring instead",
+    "ja": "代わりに必要なもの",
+    "tw": "改填紙本要準備的東西",
+    "cn": "改填纸本要准备的东西",
+    "es": "qué llevar en su lugar"
+   },
+   "source": "e-arrivalcard.go.kr first-screen notice, read in a browser 2026-12-16: EAC homepage under system maintenance 2026-12-14(Mon) 22:30 ~ 2027-01-06(Wed), paper arrival card on board or on arrival; no closing hour is published. Exemptions (valid K-ETA, residence card) and the SES gate caveat cross-checked with JAL Gimpo (updated 2026-12-15) and NOE (2026-12-15). No official link to the 14 December K-ETA portal breach is claimed.",
+   "when": {
+    "en": "14 Dec 2026 22:30 – 6 Jan 2027",
+    "ja": "2026年12月14日22:30〜2027年1月6日",
+    "tw": "2026 年 12 月 14 日 22:30 – 2027 年 1 月 6 日",
+    "cn": "2026 年 12 月 14 日 22:30 – 2027 年 1 月 6 日",
+    "es": "14 dic 2026 22:30 – 6 ene 2027"
+   },
+   "brief": {
+    "en": "e-Arrival Card offline · paper card until 6 Jan",
+    "ja": "電子入国申告が停止中・1/6まで紙のカード",
+    "tw": "電子入境卡暫停・1/6 前改填紙本",
+    "cn": "电子入境卡暂停 · 1/6 前改填纸本",
+    "es": "Tarjeta de llegada cerrada · papel hasta el 6 ene"
+   },
+   "title": {
+    "en": "The e-Arrival Card cannot be filed online until 6 January 2027 — the paper card is back",
+    "ja": "電子入国申告は2027年1月6日までオンラインで出せません — 紙のカードに戻ります",
+    "tw": "電子入境卡 2027 年 1 月 6 日前無法線上提交 — 改填紙本",
+    "cn": "电子入境卡 2027 年 1 月 6 日前无法在线提交 — 改填纸本",
+    "es": "La tarjeta de llegada no se puede enviar en línea hasta el 6 de enero de 2027 — vuelve el papel"
+   },
+   "text": {
+    "en": "The official portal closed for maintenance at 22:30 on 14 December and reopens on 6 January 2027. Landing before then, you write the paper arrival card on the plane or at the airport: bring a pen, your accommodation address in Korean or English, and a phone number. A valid K-ETA or a residence card needs neither form; an SES automatic-gate registration usually covers it, but you write the paper card if the gate sends you to a staffed desk or on a new registration's first entry. The K-ETA and its exemption to 31 December 2027 are unchanged.",
+    "ja": "公式ポータルは12月14日22:30にメンテナンスで閉じ、2027年1月6日に再開します。それより前に着く人は機内か空港で紙の入国申告書を書きます。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号の3つ。有効な K-ETA か居留カードがあればどちらの書式も不要です。SES 自動ゲートの登録者は通常不要ですが、有人窓口に回されたときや新しい登録での初回入国は紙が必要です。K-ETA と2027年12月31日までの一時免除は変わりません。",
+    "tw": "官方入口網站 12 月 14 日 22:30 起維護，2027 年 1 月 6 日重開。在那之前落地的人要在機上或機場填寫紙本入境申報表：帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或居留卡的人兩種表格都不需要；SES 自動通關登錄者通常也不需要，但被引導到人工櫃檯或新登錄後的首次入境要填紙本。K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免不變。",
+    "cn": "官方网站 12 月 14 日 22:30 起维护，2027 年 1 月 6 日重开。在那之前落地的人要在机上或机场填写纸本入境申报表：带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或居留卡的人两种表格都不需要；SES 自动通关登记者通常也不需要，但被引导到人工柜台或新登记后的首次入境要填纸本。K-ETA 制度与到 2027 年 12 月 31 日的临时豁免不变。",
+    "es": "El portal oficial cerró por mantenimiento a las 22:30 del 14 de diciembre y reabre el 6 de enero de 2027. Si aterrizas antes, rellena la tarjeta en papel en el avión o en el aeropuerto: bolígrafo, dirección del alojamiento en coreano o inglés, y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen de ambos formularios; el registro SES suele eximir también, pero se rellena el papel si te envían a una ventanilla atendida o en la primera entrada con un registro nuevo. La K-ETA y la exención hasta el 31 de diciembre de 2027 no cambian."
+   }
+  },
+  {
+   "id": "seoul-brewery-rental-2026-12-17",
+   "priority": 1,
+   "from": "2026-12-16",
+   "to": "2026-12-17",
+   "href": {
+    "en": "/near/seoul/seongsu/",
+    "ja": "/ja/near/seoul/seongsu/",
+    "tw": "/tw/near/seoul/seongsu/",
+    "cn": "/cn/near/seoul/seongsu/",
+    "es": "/es/near/seoul/seongsu/"
+   },
+   "linkText": {
+    "en": "what else is in Seongsu",
+    "ja": "聖水のほかの場所",
+    "tw": "聖水其他去處",
+    "cn": "圣水其他去处",
+    "es": "qué más hay en Seongsu"
+   },
+   "source": "Seoul Brewery's own December notice (seoulbrewery.com): a private full-building rental on 1-3 and 17 December and no regular closing day, 12:00-24:00 otherwise; the live place pass of 03:16-03:26 KST on 17 December showed the Seongsu hall as shut today with the next opening at 12:00 on the 18th (#51, notice asOf 2026-12-17), and the Hapjeong taproom trading normally.",
+   "when": {
+    "en": "Today, all day",
+    "ja": "本日終日",
+    "tw": "今日全日",
+    "cn": "今日全天",
+    "es": "Hoy, todo el día"
+   },
+   "brief": {
+    "en": "Seoul brewery shut today · back 12:00 tomorrow",
+    "ja": "ソウルの醸造所 本日休み・明日12:00再開",
+    "tw": "首爾酒廠今休・明日 12:00 重開",
+    "cn": "首尔酒厂今休 · 明日 12:00 重开",
+    "es": "Cervecería de Seúl cerrada hoy · abre mañana a las 12:00"
+   },
+   "title": {
+    "en": "Seoul Brewery Seongsu shuts all floors today for a private rental",
+    "ja": "ソウルブルワリー聖水は本日、全フロア貸切のため終日休業です",
+    "tw": "首爾釀酒廠聖水今日全層包場，終日休店",
+    "cn": "首尔酿酒厂圣水今日全层包场，全天歇店",
+    "es": "Seoul Brewery Seongsu cierra hoy todas las plantas por un alquiler privado"
+   },
+   "text": {
+    "en": "The taproom on Yeonmujang-gil closes all floors today, Thursday 17 December, for a private full-building rental, and reopens at 12:00 on Friday 18 December. There is no regular closing day: it closes only for the private rentals on 1-3 and 17 December and runs 12:00-24:00 on every other day. The Hapjeong taproom is open as usual today.",
+    "ja": "ヨンムジャンギルのタップルームは本日12月17日（木）、全館貸切のため全フロア休業し、12月18日（金）12:00に再開します。定休日はなく、12月1〜3日と17日の貸切のときだけ休み、それ以外の日は12:00〜24:00です。合井店は本日通常営業です。",
+    "tw": "練兵場街的 Taproom 今日 12 月 17 日（週四）因全館包場而全層休店，12 月 18 日（週五）12:00 重新營業。沒有固定公休日，只在 12 月 1 至 3 日與 17 日包場時休息，其他日子 12:00–24:00；合井店今日照常營業。",
+    "cn": "练兵场街的 Taproom 今日 12 月 17 日（周四）因全馆包场而全层歇店，12 月 18 日（周五）12:00 重新营业。没有固定公休日，只在 12 月 1 至 3 日与 17 日包场时休息，其余日子 12:00–24:00；合井店今日照常营业。",
+    "es": "La taproom de Yeonmujang-gil cierra todas las plantas hoy, jueves 17 de diciembre, por un alquiler privado del edificio completo, y reabre el viernes 18 de diciembre a las 12:00. No tiene día de cierre regular: solo cierra por los alquileres privados del 1 al 3 y el 17 de diciembre y abre 12:00-24:00 el resto de los días. La sede de Hapjeong abre hoy como siempre."
+   }
+  },
+  {
+   "id": "asiana-korean-air-2026-12-17",
+   "priority": 1,
+   "from": "2026-12-13",
+   "to": "2026-12-18",
+   "href": {
+    "en": "/en/alerts/",
+    "ja": "/ja/alerts/",
+    "tw": "/tw/alerts/",
+    "cn": "/cn/alerts/",
+    "es": "/es/alerts/"
+   },
+   "linkText": {
+    "en": "what changes on 17 December",
+    "ja": "12月17日に何が変わるか",
+    "tw": "12月17日會變什麼",
+    "cn": "12月17日会变什么",
+    "es": "qué cambia el 17 de diciembre"
+   },
+   "source": "Korean Air notices of 1 and 4 Dec 2026 (maintenance windows, KST), Asiana Club notice, Jin Air notice of 9 Dec 2026 (Incheon T2 check-in rows), Yonhap (13 Dec) for the 17 Dec OZ to KE switch; the mileage deadlines of 16 Dec 18:00 passed as published, and the 03:16-03:26 KST pass on 17 December confirmed the switch day itself with no new notice against it.",
+   "when": {
+    "en": "17-18 Dec",
+    "ja": "12/17〜18",
+    "tw": "12/17–18",
+    "cn": "12/17–18",
+    "es": "17-18 dic"
+   },
+   "brief": {
+    "en": "Asiana → Korean Air today · awards paused to 18 Dec",
+    "ja": "アシアナ→大韓航空 本日統合・特典は18日14時まで発行停止",
+    "tw": "韓亞→大韓航空 今日合併・酬賓票 18 日 14:00 前停開",
+    "cn": "韩亚→大韩航空 今日合并 · 奖励票 18 日 14:00 前停开",
+    "es": "Asiana → Korean Air hoy · premios en pausa hasta el 18"
+   },
+   "title": {
+    "en": "Asiana is Korean Air from today: award tickets and upgrades pause until 18 December",
+    "ja": "アシアナ航空は本日から大韓航空に：特典航空券と座席アップグレードは18日14時まで発行停止",
+    "tw": "韓亞航空今日起成為大韓航空：酬賓機票與升等至 18 日 14:00 停止開立",
+    "cn": "韩亚航空今日起成为大韩航空：奖励机票与升舱至 18 日 14:00 停止开具",
+    "es": "Asiana es Korean Air desde hoy: los billetes premio y los upgrades se pausan hasta el 18 de diciembre"
+   },
+   "text": {
+    "en": "The flight numbers turn from OZ to KE on 17 December, and from 00:00 that day to 14:00 on 18 December - 38 hours - award tickets, seat upgrades, Cash & Miles and Asiana e-coupons cannot be issued; tickets already issued and add-ons already bought still fly. Family mileage pooling and missing-mileage claims closed on 16 December at 18:00, and Star Alliance membership ended at 23:59 that night. At Incheon T2, Jin Air check-in moves from row E to row J, with self bag drop from F to L.",
+    "ja": "12月17日に便名がOZからKEに変わり、同日00:00から12月18日14:00までの38時間、特典航空券・座席アップグレード・Cash & Miles・アシアナ電子クーポンは発行できません（発券済みの航空券と購入済みの付加サービスは有効）。家族マイルの合算と事後登録の申請は12月16日18:00で終了し、スターアライアンス会員資格も同日23:59で終わりました。仁川T2ではジンエアーのチェックインがE列からJ列へ、セルフバゲッジドロップがFからLへ移ります。",
+    "tw": "12 月 17 日起航班號由 OZ 改為 KE，自當日 00:00 至 12 月 18 日 14:00 的 38 小時內，酬賓機票、座位升等、Cash & Miles 與韓亞電子優惠券皆無法開立（已開立的機票與已購買的加值服務照常有效）。家族哩程合併與補登申請已於 12 月 16 日 18:00 截止，星空聯盟會籍也於當晚 23:59 結束。仁川 T2 的真航空報到櫃檯由 E 排移至 J 排，自助行李託運由 F 移至 L。",
+    "cn": "12 月 17 日起航班号由 OZ 改为 KE，自当日 00:00 至 12 月 18 日 14:00 的 38 小时内，奖励机票、座位升舱、Cash & Miles 与韩亚电子优惠券均无法开具（已开具的机票与已购买的附加服务照常有效）。家庭里程合并与补登申请已于 12 月 16 日 18:00 截止，星空联盟会籍也于当晚 23:59 结束。仁川 T2 真航空报到柜台由 E 排移至 J 排，自助行李托运由 F 移至 L。",
+    "es": "Los números de vuelo pasan de OZ a KE el 17 de diciembre y, desde las 00:00 de ese día hasta las 14:00 del 18 de diciembre -38 horas-, no se pueden emitir billetes premio, upgrades de asiento, Cash & Miles ni e-coupons de Asiana; los billetes ya emitidos y los extras ya comprados siguen volando. La suma de millas familiares y las reclamaciones de millas cerraron el 16 de diciembre a las 18:00, y la membresía de Star Alliance terminó a las 23:59 de esa noche. En Incheon T2 el check-in de Jin Air pasa de la fila E a la J y el autoservicio de equipaje de F a L."
+   }
+  },
+  {
+   "id": "christmas-day-seoul-2026-12-25",
+   "priority": 2,
+   "from": "2026-12-15",
+   "to": "2026-12-26",
+   "href": {
+    "en": "/near/seoul/seoul-open-christmas/",
+    "ja": "/ja/near/seoul/seoul-open-christmas/",
+    "tw": "/tw/near/seoul/seoul-open-christmas/",
+    "cn": "/cn/near/seoul/seoul-open-christmas/",
+    "es": "/es/near/seoul/seoul-open-christmas/"
+   },
+   "linkText": {
+    "en": "what is open on 25 Dec",
+    "ja": "12/25に開いている場所",
+    "tw": "12/25 有開的地點",
+    "cn": "12/25 开放的地点",
+    "es": "qué abre el 25 dic"
+   },
+   "source": "hub/data/holiday-open.json — the operator-published holiday status (palace rule from royal.khs.go.kr, checked 2026-12-09; each other place from its own notice) rendered into /near/seoul/seoul-open-christmas/ and its four language twins, all stamped checked 2026-12-15 by the 04:10 KST place pass. The page lists 18 Seoul places that publish 25 Dec 2026 as an opening day, and no place in the checked 109 publishes 25 Dec as a closing day.",
+   "when": {
+    "en": "25 Dec",
+    "ja": "12/25",
+    "tw": "12/25",
+    "cn": "12/25",
+    "es": "25 dic"
+   },
+   "brief": {
+    "en": "Christmas Day in Seoul · 18 places open",
+    "ja": "ソウルのクリスマス・18か所が営業",
+    "tw": "首爾聖誕節・18 處開放",
+    "cn": "首尔圣诞节 · 18 处开放",
+    "es": "Navidad en Seúl · 18 lugares abiertos"
+   },
+   "title": {
+    "en": "Christmas Day in Seoul: 18 places publish 25 December as an open day",
+    "ja": "ソウルのクリスマス：12月25日を営業日と公表している18か所",
+    "tw": "首爾聖誕節：18 處把 12/25 公告為營業日",
+    "cn": "首尔圣诞节：18 处把 12/25 公告为营业日",
+    "es": "Navidad en Seúl: 18 lugares publican el 25 de diciembre como día abierto"
+   },
+   "text": {
+    "en": "The palaces open on the palace rule and the markets and shops on their own notice, and nothing in the checked 109 lists 25 December 2026 as a closing day. Hours, the queue and how to pay are on each card — the Christmas list is free and needs no account.",
+    "ja": "宮殿は宮殿ルール、市場や店は各店の告知どおりに営業し、確認済み109か所のうち12月25日を休業日としている場所はありません。営業時間・待ち時間・支払い方法は各カードにあります。クリスマス一覧は無料で登録も不要です。",
+    "tw": "宮殿依宮殿規則開放，市場與店家依各自公告營業；已核對的 109 處中，沒有任何一處把 2026 年 12 月 25 日列為公休日。營業時間、排隊與付款方式都在各卡片上，聖誕清單免費、不用註冊。",
+    "cn": "宫殿按宫殿规则开放，市场和店家按各自公告营业；已核对的 109 处中，没有任何一处把 2026 年 12 月 25 日列为闭馆日。营业时间、排队和付款方式都在各卡片上，圣诞清单免费、不用注册。",
+    "es": "Los palacios abren por la regla de palacios y los mercados y tiendas por su propio aviso, y ninguno de los 109 lugares comprobados marca el 25 de diciembre de 2026 como día de cierre. El horario, la cola y cómo pagar están en cada tarjeta; la lista de Navidad es gratis y sin cuenta."
+   }
+  },
+  {
+   "id": "seoul-light-gwanghwamun",
+   "priority": 2,
+   "from": "2026-12-11",
+   "to": "2027-01-10",
+   "href": {
+    "en": "/en/alerts/",
+    "ja": "/ja/alerts/",
+    "tw": "/tw/alerts/",
+    "cn": "/cn/alerts/",
+    "es": "/es/alerts/"
+   },
+   "linkText": {
+    "en": "the nightly timings",
+    "ja": "毎夜の時間割",
+    "tw": "每晚時間表",
+    "cn": "每晚时间表",
+    "es": "el horario de cada noche"
+   },
+   "source": "Seoul City media hub 2020319 (16:44, 10 Dec 2026) and the festival programme page winterfestival.co.kr: Seoul Light Gwanghwamun 11 Dec 2026 – 10 Jan 2027, 18:00–23:00; media facade every 30 min from 18:00, ten shows, last starting 22:30, only to 3 Jan; Gwanghwamun Market 17:30–22:00, to 22:30 Fri–Sat. The English winter-festival summary page still shows 17:30–21:30; the city release and the programme page agree on 18:00–23:00 and the facade times fit it.",
+   "when": {
+    "en": "Every night from 11 Dec",
+    "ja": "12/11から毎晩",
+    "tw": "12/11 起每晚",
+    "cn": "12/11 起每晚",
+    "es": "Cada noche desde el 11 dic"
+   },
+   "brief": {
+    "en": "Seoul Winter Festival · Gwanghwamun lights nightly to 10 Jan",
+    "ja": "ソウルウィンターフェス・光化門ライト毎夜点灯",
+    "tw": "首爾冬季慶典・光化門每晚點燈",
+    "cn": "首尔冬季庆典 · 光化门每晚亮灯",
+    "es": "Festival de Invierno · luces de Gwanghwamun cada noche"
+   },
+   "title": {
+    "en": "Seoul Light Gwanghwamun runs every night at 18:00 to 10 January, free and with no ticket",
+    "ja": "ソウルライト光化門は1/10まで毎晩18:00点灯、入場無料",
+    "tw": "首爾光化門燈光節每晚 18:00 點燈到 1/10，免費免門票",
+    "cn": "首尔光化门灯光节每晚 18:00 亮灯到 1/10，免费免门票",
+    "es": "Seoul Light Gwanghwamun se enciende cada noche a las 18:00 hasta el 10 de enero, gratis y sin entrada"
+   },
+   "text": {
+    "en": "Every night 18:00–23:00 to 10 January on Gwanghwamun Square and the gate: six media-facade works, ten shows a night from 18:00 with the last at 22:30 (the facade runs only to 3 January), and the Christmas market on the south side until 22:00, 22:30 on Friday and Saturday. The City Hall observatory keeps night hours to 9 February, Sundays included. No ticket, no booking.",
+    "ja": "1月10日まで毎晩18:00〜23:00、光化門と広場で開催。メディアファサード6作品、18:00から30分ごとに1日10回（最終22:30、上映は1/3まで）、南側のクリスマスマーケットは22:00まで（金・土は22:30）。市庁舎展望台も2/9まで夜間開館、日曜も開きます。チケットも予約も不要。",
+    "tw": "即日起至 1/10，每晚 18:00–23:00 在光化門與廣場登場：6 件媒體立面作品，18:00 起每 30 分鐘一場、每晚 10 場（最後 22:30，演出只到 1/3），南側聖誕市集開到 22:00（週五、六 22:30）。市廳觀景台夜間開放到 2/9，週日也開。免門票、免預約。",
+    "cn": "即日起至 1/10，每晚 18:00–23:00 在光化门与广场登场：6 件媒体立面作品，18:00 起每 30 分钟一场、每晚 10 场（最后 22:30，演出只到 1/3），南侧圣诞市集开到 22:00（周五、六 22:30）。市厅观景台夜间开放到 2/9，周日也开。免门票、免预约。",
+    "es": "Cada noche de 18:00 a 23:00 hasta el 10 de enero en la plaza y la puerta: seis obras de fachada, diez pases desde las 18:00 con el último a las 22:30 (la fachada solo hasta el 3 de enero) y el mercado navideño hasta las 22:00, 22:30 viernes y sábado. El mirador del Ayuntamiento abre de noche hasta el 9 de febrero, domingos incluidos. Sin entrada ni reserva."
+   }
+  },
+  {
+   "id": "seoul-plaza-ice-rink-2026-12-18",
+   "priority": 3,
+   "from": "2026-12-14",
+   "to": "2027-02-09",
+   "href": {
+    "en": "/en/alerts/",
+    "ja": "/ja/alerts/",
+    "tw": "/tw/alerts/",
+    "cn": "/cn/alerts/",
+    "es": "/es/alerts/"
+   },
+   "linkText": {
+    "en": "the rink hours and price",
+    "ja": "時間と料金",
+    "tw": "時間與票價",
+    "cn": "时间与票价",
+    "es": "horario y precio"
+   },
+   "when": {
+    "en": "From Fri 18 Dec",
+    "ja": "12/18（金）から",
+    "tw": "12/18（五）起",
+    "cn": "12/18（周五）起",
+    "es": "Desde el vie 18 dic"
+   },
+   "brief": {
+    "en": "Seoul Plaza ice rink opens 18 Dec · ₩1,000",
+    "ja": "ソウル広場スケート 12/18オープン・₩1,000",
+    "tw": "首爾廣場溜冰場 12/18 開幕・₩1,000",
+    "cn": "首尔广场溜冰场 12/18 开幕 · ₩1,000",
+    "es": "Pista de hielo de Seoul Plaza, 18 dic · ₩1.000"
+   },
+   "title": {
+    "en": "Seoul Plaza's ice rink opens on Friday 18 December at 10:00",
+    "ja": "ソウル広場のスケートリンクが12月18日（金）10:00オープン",
+    "tw": "首爾廣場溜冰場 12月18日（五）10:00 開幕",
+    "cn": "首尔广场溜冰场 12月18日（周五）10:00 开幕",
+    "es": "La pista de hielo de Seoul Plaza abre el viernes 18 a las 10:00"
+   },
+   "text": {
+    "en": "Runs every day to 9 February: 10:00–21:30 Sunday–Thursday and to 00:30 on Friday and Saturday. Entry is ₩1,000 including skates and helmet. Seoul Plaza is the square in front of City Hall.",
+    "ja": "2月9日まで毎日営業。日〜木10:00〜21:30、金・土は00:30まで。料金は₩1,000でスケート靴とヘルメット込み。ソウル広場は市庁舎前の広場です。",
+    "tw": "開到 2/9，每天營業：週日–四 10:00–21:30，週五、六到 00:30。入場 ₩1,000，含冰鞋與頭盔。首爾廣場就在首爾市政府前。",
+    "cn": "开到 2/9，每天营业：周日–四 10:00–21:30，周五、六到 00:30。入场 ₩1,000，含冰鞋与头盔。首尔广场就在首尔市政府前。",
+    "es": "Funciona todos los días hasta el 9 de febrero: 10:00–21:30 de domingo a jueves y hasta las 00:30 viernes y sábado. La entrada son ₩1.000 con patines y casco incluidos. Seoul Plaza es la plaza frente al Ayuntamiento."
+   },
+   "source": "Seoul City and Seoul Plaza rink operator notice, 18 Dec opening 10:00, ₩1,000 with skates and helmet, to 9 Feb — added 14 Dec"
+  },
+  {
+   "id": "airport-app-taxi-30-off-2026-12-31",
+   "priority": 4,
+   "from": "2026-12-14",
+   "to": "2026-12-31",
+   "href": {
+    "en": "/en/alerts/",
+    "ja": "/ja/alerts/",
+    "tw": "/tw/alerts/",
+    "cn": "/cn/alerts/",
+    "es": "/es/alerts/"
+   },
+   "linkText": {
+    "en": "how to book",
+    "ja": "予約のしかた",
+    "tw": "怎麼叫車",
+    "cn": "怎么叫车",
+    "es": "cómo reservar"
+   },
+   "when": {
+    "en": "To 31 Dec",
+    "ja": "12/31まで",
+    "tw": "到 12/31",
+    "cn": "到 12/31",
+    "es": "Hasta el 31 dic"
+   },
+   "brief": {
+    "en": "airport app taxi 30% off to 31 Dec",
+    "ja": "空港アプリタクシー30%引き・12/31まで",
+    "tw": "機場 App 叫車 30% 折扣・到 12/31",
+    "cn": "机场 App 叫车 30% 折扣 · 到 12/31",
+    "es": "taxi del aeropuerto 30% menos hasta el 31 dic"
+   },
+   "title": {
+    "en": "App-booked airport taxis are 30% off until 31 December",
+    "ja": "アプリ配車の空港タクシーが12月31日まで30%引き",
+    "tw": "機場 App 叫車 30% 折扣到 12月31日",
+    "cn": "机场 App 叫车 30% 折扣到 12月31日",
+    "es": "Los taxis del aeropuerto pedidos por app, 30% menos hasta el 31 de diciembre"
+   },
+   "text": {
+    "en": "Book in k.ride or GoHanpass and use the code on the sign at the Ride App Pickup spot: the discount covers seven airports, from 5 November to 31 December. Coupons can run out early.",
+    "ja": "k.rideまたはGoHanpassで予約し、「Ride App Pickup」の案内板のコードを使います。対象は空港7か所、11月5日〜12月31日。クーポンは早期終了あり。",
+    "tw": "用 k.ride 或 GoHanpass 叫車，折扣碼在「Ride App Pickup」告示牌上。7 座機場、11/5–12/31 適用，優惠券可能提早用完。",
+    "cn": "用 k.ride 或 GoHanpass 叫车，折扣码在「Ride App Pickup」告示牌上。7 座机场、11/5–12/31 适用，优惠券可能提前用完。",
+    "es": "Reserva en k.ride o GoHanpass y usa el código del cartel en el punto Ride App Pickup: cubre siete aeropuertos, del 5 de noviembre al 31 de diciembre. Los cupones pueden agotarse antes."
+   },
+   "source": "Korea Tourism Organization airport-taxi promotion, 5 Nov – 31 Dec 2026, k.ride / GoHanpass — added 14 Dec"
+  },
+  {
+   "id": "seoul-year-end-late-night",
+   "priority": 5,
+   "from": "2026-12-11",
+   "to": "2026-12-31",
+   "href": {
+    "en": "/en/alerts/",
+    "ja": "/ja/alerts/",
+    "tw": "/tw/alerts/",
+    "cn": "/cn/alerts/",
+    "es": "/es/alerts/"
+   },
+   "linkText": {
+    "en": "how to get home",
+    "ja": "帰り方",
+    "tw": "怎麼回家",
+    "cn": "怎么回家",
+    "es": "cómo volver"
+   },
+   "source": "Seoul City media hub 2020321 (16:08, 10 Dec 2026): 1,000 extra taxis; temporary taxi stands at Seoul Station, Yongsan, Gangnam and Suseo 23:30–01:00 on 11, 17, 18 and 24 Dec; 87 city bus routes through 11 hubs with the last bus at 01:00 from 17 to 31 Dec (no Sundays or public holidays); owl buses 140 to 168 a night Tue–Sat; overcharge crackdown 7–26 Dec.",
+   "when": {
+    "en": "11–31 Dec",
+    "ja": "12/11〜31",
+    "tw": "12/11–31",
+    "cn": "12/11–31",
+    "es": "11–31 dic"
+   },
+   "brief": {
+    "en": "taxis and buses run later to year-end",
+    "ja": "年末はタクシー・バスを延長",
+    "tw": "歲末計程車、公車延長",
+    "cn": "岁末出租车、公交延长",
+    "es": "taxis y buses hasta más tarde"
+   },
+   "title": {
+    "en": "Year-end late nights: taxi stands on 11, 17, 18 and 24 December, last bus to 01:00 from 17 December",
+    "ja": "年末の深夜対策：タクシー乗り場は12/11・17・18・24、最終バスは12/17から01:00",
+    "tw": "歲末深夜運輸：計程車站 12/11、17、18、24，12/17 起末班公車 01:00",
+    "cn": "岁末深夜运输：出租车点 12/11、17、18、24，12/17 起末班公交 01:00",
+    "es": "Noches de fin de año: paradas de taxi los días 11, 17, 18 y 24 y último bus a la 01:00 desde el 17"
+   },
+   "text": {
+    "en": "Temporary stands at Seoul Station, Yongsan, Gangnam and Suseo, 23:30–01:00, on 11, 17, 18 and 24 December, with 1,000 more taxis in the city. From 17 to 31 December the last bus reaches the hub stop at 01:00 on the 87 routes through 11 hubs, except Sundays and public holidays, and owl buses rise from 140 to 168 a night, Tuesday to Saturday.",
+    "ja": "12/11・17・18・24の23:30〜01:00、ソウル駅・龍山駅・江南駅・水西駅に臨時タクシー乗り場。市はタクシー1,000台を追加。12/17〜31は11か所を通る87路線の最終バスが01:00まで（日曜・祝日除く）、夜猫バスは1晩140台から168台（火〜土）に増えます。",
+    "tw": "12/11、17、18、24 的 23:30–01:00 在首爾站、龍山站、江南站、水西站設臨時計程車站，全市增 1,000 輛計程車。12/17–31，行經 11 個據點的 87 條路線末班公車到 01:00（週日、公休日除外），貓頭鷹公車每晚 140 輛增為 168 輛（週二–六）。",
+    "cn": "12/11、17、18、24 的 23:30–01:00 在首尔站、龙山站、江南站、水西站设临时出租车点，全市增 1,000 辆出租车。12/17–31，经过 11 个据点的 87 条线路末班公交到 01:00（周日、公休日除外），夜猫子公交每晚 140 辆增为 168 辆（周二–六）。",
+    "es": "Paradas temporales en Seúl, Yongsan, Gangnam y Suseo, 23:30–01:00, los días 11, 17, 18 y 24 de diciembre, con 1.000 taxis más en la ciudad. Del 17 al 31 de diciembre el último bus llega al punto a la 01:00 en las 87 rutas por 11 puntos, salvo domingos y festivos, y los búho suben de 140 a 168 por noche, de martes a sábado."
+   }
+  },
+  {
+   "id": "seoul-winter-festival",
+   "priority": 6,
+   "from": "2026-12-11",
+   "to": "2027-01-31",
+   "href": {
+    "en": "/en/alerts/",
+    "ja": "/ja/alerts/",
+    "tw": "/tw/alerts/",
+    "cn": "/cn/alerts/",
+    "es": "/es/alerts/"
+   },
+   "linkText": {
+    "en": "the venue list",
+    "ja": "会場一覧",
+    "tw": "會場清單",
+    "cn": "会场清单",
+    "es": "la lista de sedes"
+   },
+   "source": "winterfestival.co.kr/en and /en/program-festivals (read 2026-12-12): 2026 Seoul Winter Festival 11 Dec 2026 – 31 Jan 2027, seven venues — Seoul Light Gwanghwamun and Gwanghwamun Market 11 Dec – 10 Jan, Seoul Lantern Festival and Seoul Light DDP 11 Dec – 31 Jan (DDP main facade 17–31 Dec), Seoul Plaza ice rink 18 Dec – 9 Feb (KRW 1,000), SEOULCon 29 Dec – 1 Jan, Bosingak bell-ringing 31 Dec – 1 Jan. Lights 18:00–23:00, DDP 18:00–22:00. The festival opened 11 Dec, not today; the Gwanghwamun item above keeps its own sourced hours.",
+   "when": {
+    "en": "Nightly, 11 Dec – 31 Jan",
+    "ja": "12/11〜1/31 毎晩",
+    "tw": "12/11–1/31 每晚",
+    "cn": "12/11–1/31 每晚",
+    "es": "Cada noche, 11 dic – 31 ene"
+   },
+   "brief": {
+    "en": "winter festival on · seven venues, lights 18:00",
+    "ja": "ウィンターフェス開催・7会場",
+    "tw": "冬季慶典登場・7 個會場",
+    "cn": "冬季庆典登场 · 7 个会场",
+    "es": "festival de invierno · siete sedes"
+   },
+   "title": {
+    "en": "The Seoul Winter Festival is on: seven venues from Gwanghwamun to DDP, to 31 January",
+    "ja": "ソウルウィンターフェスティバル開催中：光化門からDDPまで7会場、1/31まで",
+    "tw": "首爾冬季慶典登場：光化門到 DDP 共 7 個會場，到 1/31",
+    "cn": "首尔冬季庆典登场：光化门到 DDP 共 7 个会场，到 1/31",
+    "es": "El Festival de Invierno de Seúl está en marcha: siete sedes de Gwanghwamun a DDP, hasta el 31 de enero"
+   },
+   "text": {
+    "en": "Seven venues, 11 December to 31 January. Tonight the lights run 18:00–23:00 at Gwanghwamun (to 10 January) and along Cheonggyecheon (to 31 January), and DDP's facade 18:00–22:00, its main show from 17 December. The Gwanghwamun market opens 17:30–22:00, 22:30 on Friday and Saturday; the Seoul Plaza rink opens 18 December at ₩1,000; SEOULCon runs 29 December – 1 January and the Bosingak bell-ringing 31 December, 23:15–00:25. The lights need no ticket.",
+    "ja": "12月11日〜1月31日、7会場で開催中。今夜は光化門（1/10まで）と清渓川（1/31まで）が18:00〜23:00、DDPは18:00〜22:00（メインは12/17から）。光化門マーケットは17:30〜22:00（金・土は22:30）、ソウル広場のスケートリンクは12/18開幕で1,000ウォン、SEOULConは12/29〜1/1、普信閣の除夜の鐘は12/31 23:15〜00:25。ライトはチケット不要です。",
+    "tw": "12/11 至 1/31、7 個會場同步登場。今晚光化門（到 1/10）與清溪川（到 1/31）18:00–23:00 點燈，DDP 18:00–22:00（主秀 12/17 起）；光化門市集 17:30–22:00（週五、六 22:30），首爾廣場溜冰場 12/18 開幕、1,000 韓元，SEOULCon 12/29–1/1，普信閣跨年鐘聲 12/31 23:15–00:25。燈區免門票。",
+    "cn": "12/11 至 1/31、7 个会场同步登场。今晚光化门（到 1/10）与清溪川（到 1/31）18:00–23:00 亮灯，DDP 18:00–22:00（主秀 12/17 起）；光化门市集 17:30–22:00（周五、六 22:30），首尔广场溜冰场 12/18 开幕、1,000 韩元，SEOULCon 12/29–1/1，普信阁跨年钟声 12/31 23:15–00:25。灯区免门票。",
+    "es": "Siete sedes, del 11 de diciembre al 31 de enero. Esta noche las luces van de 18:00 a 23:00 en Gwanghwamun (hasta el 10 de enero) y en Cheonggyecheon (hasta el 31 de enero), y la fachada del DDP de 18:00 a 22:00, con su espectáculo principal desde el 17. El mercado de Gwanghwamun abre 17:30–22:00, 22:30 viernes y sábado; la pista de Seúl abre el 18 de diciembre por 1.000 wones; SEOULCon va del 29 de diciembre al 1 de enero y las campanadas de Bosingak el 31, de 23:15 a 00:25. Las luces no necesitan entrada."
+   }
+  },
+  {
+   "id": "korail-strike-notice",
+   "priority": 7,
+   "from": "2026-12-05",
+   "to": "2026-12-23",
+   "href": {
+    "en": "/en/alerts/",
+    "ja": "/ja/alerts/",
+    "tw": "/tw/alerts/",
+    "cn": "/cn/alerts/",
+    "es": "/es/alerts/"
+   },
+   "linkText": {
+    "en": "the strike timeline",
+    "ja": "ストの経過",
+    "tw": "罷工時間軸",
+    "cn": "罢工时间轴",
+    "es": "la cronología de la huelga"
+   },
+   "source": "Yonhap AKR20261210000251063 (00:54 KST 10 Dec) and YTN (03:52 KST 10 Dec): tentative agreement at 23:55 on 9 Dec, strike suspended, all trains normal on 10 Dec; Chosun Ilbo times the deal at 23:50. Status: suspended, not yet ratified. The ratification vote window (21–23 Dec) was added on 12 Dec from the desk's own KORAIL check; the strike stays off until a No vote is announced.",
+   "when": {
+    "en": "10–23 Dec",
+    "ja": "12/10〜23",
+    "tw": "12/10–23",
+    "cn": "12/10–23",
+    "es": "10–23 dic"
+   },
+   "brief": {
+    "en": "rail strike is off · union vote 21–23 Dec",
+    "ja": "鉄道スト中止・21〜23日に組合投票",
+    "tw": "鐵路罷工取消・12/21–23 工會投票",
+    "cn": "铁路罢工取消 · 12/21–23 工会投票",
+    "es": "huelga desconvocada · voto sindical 21–23 dic"
+   },
+   "title": {
+    "en": "Every train runs normally: the rail strike is suspended and the union votes on the deal from 21 to 23 December",
+    "ja": "全列車が平常運転：鉄道ストは中止、組合は12/21〜23に協定案を投票",
+    "tw": "列車全部照常：鐵路罷工已取消，工會 12/21–23 表決協議",
+    "cn": "列车全部照常：铁路罢工已取消，工会 12/21–23 表决协议",
+    "es": "Todo circula con normalidad: la huelga está desconvocada y el sindicato vota el acuerdo del 21 al 23 de diciembre"
+   },
+   "text": {
+    "en": "KORAIL and the union reached a tentative agreement at 23:55 on 9 December, so the strike set for 10 December was suspended: KTX, SRT, conventional trains and the Seoul metro lines run to their normal timetable. Union members vote on the agreement from 21 to 23 December. Until that vote is in, the strike is off but not finally settled — if it is rejected the union can call one again, so look at KORAIL's own notice the day before a long KTX trip.",
+    "ja": "コレイルと労組が12/9 23:55に暫定合意し、12/10予定のストは見送られました。KTX・SRT・在来線・首都圏電鉄は平常ダイヤで運転しています。組合員の投票は12/21〜23。否決されれば労組は再びストを予告できるため、KTXの長距離移動の前日にはコレイルの告知を見ておくと安心です。",
+    "tw": "KORAIL 與工會於 12/9 23:55 達成暫定協議，原訂 12/10 的罷工取消：KTX、SRT、一般列車與首都圈電鐵都依正常時刻表行駛。工會會員 12/21–23 投票表決協議；在結果出爐前，罷工是取消但尚未最終確定，若否決，工會可再次預告，長途 KTX 前一天請看 KORAIL 公告。",
+    "cn": "KORAIL 与工会于 12/9 23:55 达成临时协议，原定 12/10 的罢工取消：KTX、SRT、普通列车与首都圈电铁均按正常时刻表运行。工会会员 12/21–23 投票表决协议；结果出来前，罢工是取消但尚未最终确定，若否决，工会可再次预告，长途 KTX 前一天请看 KORAIL 公告。",
+    "es": "KORAIL y el sindicato alcanzaron un acuerdo provisional el 9 de diciembre a las 23:55, así que la huelga del 10 quedó suspendida: KTX, SRT, trenes convencionales y el metro de Seúl circulan con su horario normal. Los afiliados votan el acuerdo del 21 al 23 de diciembre. Hasta esa votación la huelga está desconvocada, pero no cerrada: si se rechaza, el sindicato puede convocarla otra vez, así que mira el aviso de KORAIL el día antes de un trayecto largo en KTX."
+   }
+  }
+ ],
+ "weather": {
+  "for": "2026-12-17",
+  "fetched": "2026-12-17T04:24+09:00",
+  "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
+  "today": {
+   "date": "2026-12-17",
+   "condition": "Rain",
+   "icon": "🌧",
+   "high": 6,
+   "low": 3,
+   "word": {
+    "en": "rain",
+    "ja": "雨",
+    "tw": "雨",
+    "cn": "雨",
+    "es": "lluvia"
+   }
+  },
+  "tomorrow": {
+   "date": "2026-12-18",
+   "condition": "Mostly Cloudy",
+   "icon": "☁️",
+   "high": 3,
+   "low": -3,
+   "word": {
+    "en": "mostly cloudy",
+    "ja": "くもり時々晴れ",
+    "tw": "多雲",
+    "cn": "多云",
+    "es": "mayormente nublado"
+   }
+  }
+ }
 }
