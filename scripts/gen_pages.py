@@ -1614,9 +1614,9 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="%s">%s
 %s%s
-<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261216b">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=%s">%s
-</head><body class="ds-page ds-near"><div class="ds-wrap">%s</div></body></html>"""
+</head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=20261216b" defer></script></body></html>"""
             % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, body))
 
 
@@ -2056,7 +2056,7 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="%s">%s
 %s
-<style>%s</style>
+<style>%s</style><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261216b">
 </head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
 <h1>%s</h1><p class="lead">%s</p>
 %s
