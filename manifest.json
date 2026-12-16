@@ -1,9 +1,9 @@
 {
   "name": "Korea Travel Bible",
-  "short_name": "Korea Travel Bible",
+  "short_name": "Korea 109",
   "description": "Free Korea travel tools from Korea Travel Bible: 109 checked places nearby, 2026 airport fares and A-to-B routes, and Korean lines in big type to show staff. No login, no payment.",
   "id": "/",
-  "start_url": "/",
+  "start_url": "/?utm_source=home_screen&utm_medium=pwa",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
@@ -11,7 +11,11 @@
   "theme_color": "#fcfaf7",
   "lang": "en",
   "dir": "ltr",
-  "categories": ["travel", "navigation", "utilities"],
+  "categories": [
+    "travel",
+    "navigation",
+    "utilities"
+  ],
   "icons": [
     {
       "src": "/icons/icon-192.png",
@@ -30,6 +34,57 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "109 places near me",
+      "short_name": "Nearby",
+      "url": "/hub/nearby/?utm_source=home_screen",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Today's closures & alerts",
+      "short_name": "Today",
+      "url": "/alerts/?utm_source=home_screen",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Saved places → route",
+      "short_name": "My route",
+      "url": "/tools/day-route/?mode=saved&utm_source=home_screen",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "39 Korean lines to show",
+      "short_name": "Speak",
+      "url": "/hub/speak/?utm_source=home_screen",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }
