@@ -782,7 +782,7 @@ font-size:11px;font-weight:800}}
 
 
 # ---------------------------------------------------------------- 2026-12-16
-# The e-Arrival Card portal went down for maintenance on 14 December (22:30) and
+# The e-Arrival Card portal went down for maintenance on 14 December (21:30) and
 # reopens on 6 January 2027. These pages exist for the three days before landing,
 # so the one screen a reader opens then must say the online form is closed — the
 # CTA on the page points at e-arrivalcard.go.kr and will not open until then.
@@ -792,30 +792,30 @@ font-size:11px;font-weight:800}}
 # portal is back.
 EAC_BANNER = {
     'en': ('The e-Arrival Card is offline to 6 January 2027',
-           'The official portal (e-arrivalcard.go.kr) closed for maintenance at 22:30 on 14 '
-           'December 2026 and reopens on 6 January 2027, so the button below that opens the '
+           'The official portal (e-arrivalcard.go.kr) closed for maintenance at 21:30 on 14 '
+           'December 2026 (Korea time; the schedule may change) and reopens on 6 January 2027, so the button below that opens the '
            'official form will not work until then. If you land before 6 January, fill in the '
            'paper arrival card on the plane or at the airport: bring a pen, your address in '
            'Korean or English, and a phone number. A valid K-ETA or a Korean residence card '
            'needs neither form. The K-ETA itself and the exemption to 31 December 2027 are '
            'unchanged.'),
     'ja': ('電子入国申告は2027年1月6日まで停止中',
-           '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日22:30からメンテナンスで閉じ、2027年1月6日に再開します。'
+           '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日21:30（韓国時間）からメンテナンスで閉じています（時間は状況により変動することがあります）。2027年1月6日に再開します。'
            'そのため下の「公式フォームを開く」はそれまで開きません。1月6日より前に到着する人は、機内か空港で紙の'
            '入国申告書を記入します。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号。有効な K-ETA か'
            '韓国の居留カードがあればどちらの書式も不要です。K-ETA 制度と2027年12月31日までの一時免除は変わっていません。'),
     'zh-Hant': ('電子入境卡暫停至 2027 年 1 月 6 日',
-                '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系統維護，2027 年 1 月 6 日重新開放，'
+                '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系統維護（韓國時間，時間可能變動），2027 年 1 月 6 日重新開放，'
                 '所以下方「開啟官方表格」的按鈕在那之前不會打開。1 月 6 日前落地的人，請在飛機上或機場填寫紙本入境申報表：'
                 '帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或韓國居留卡的人兩種表格都不需要。'
                 'K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免沒有變化。'),
     'zh-Hans': ('电子入境卡暂停至 2027 年 1 月 6 日',
-                '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系统维护，2027 年 1 月 6 日重新开放，'
+                '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系统维护（韩国时间，时间可能变动），2027 年 1 月 6 日重新开放，'
                 '所以下方“打开官方表格”的按钮在那之前不会打开。1 月 6 日前落地的人，请在飞机上或机场填写纸本入境申报表：'
                 '带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或韩国居留卡的人两种表格都不需要。'
                 'K-ETA 制度与到 2027 年 12 月 31 日的临时豁免没有变化。'),
     'es': ('La tarjeta de llegada está fuera de servicio hasta el 6 de enero de 2027',
-           'El portal oficial (e-arrivalcard.go.kr) cerró por mantenimiento a las 22:30 del 14 de diciembre de 2026 y '
+           'El portal oficial (e-arrivalcard.go.kr) cerró por mantenimiento a las 21:30 del 14 de diciembre de 2026 (hora de Corea; el horario puede variar) y '
            'reabre el 6 de enero de 2027, así que el botón de abajo que abre el formulario oficial no funcionará hasta '
            'entonces. Si aterrizas antes del 6 de enero, rellena la tarjeta en papel en el avión o en el aeropuerto: '
            'bolígrafo, dirección en coreano o inglés y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen '
