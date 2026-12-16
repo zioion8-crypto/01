@@ -2842,7 +2842,7 @@ a{display:inline-block;padding:10px 15px;border-radius:999px;background:#fff;bor
 </html>
 """
 
-FEED = """<?xml version="1.0" encoding="UTF-8"?>
+FEED_HEAD = """<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>Korea Travel Bible — travel alerts</title>
@@ -2850,18 +2850,62 @@ FEED = """<?xml version="1.0" encoding="UTF-8"?>
   <atom:link href="https://koreatravelbible.com/alerts/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Announced strikes, closures, accidents and same-day changes that affect a trip to Korea. Checked each morning at 06:30 KST, and again when something breaks: the newest check is the newest item.</description>
   <language>en</language>
-  <lastBuildDate>{rss_date}</lastBuildDate>
-  <item>
-    <title>Jeju noodle house shut today; a Seoul brewery shuts tomorrow</title>
-    <link>https://koreatravelbible.com/en/alerts/</link>
-    <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>
-    <pubDate>{rss_date}</pubDate>
-    <category>seoul</category>
-    <description>Jamae Guksu, the pork-noodle shop on Hanggollam-gil in Jeju City, is closed today for its regular Wednesday and reopens at 09:00 on 17 December (09:00-18:00, break 14:30-16:10, last order 17:50; next closure 23 December) — the only one of the 109 checked places shut today. Tomorrow the heads-up is in Seoul: Seoul Brewery's Seongsu taproom closes all floors on Thursday 17 December for a private rental and returns on the 18th, and on the same day Asiana becomes Korean Air, so tonight is the deadline side of that change — family mileage pooling and missing-mileage claims close at 18:00, Star Alliance membership ends at 23:59, and award tickets, upgrades, Cash &amp; Miles and Asiana e-coupons freeze from 17 December 00:00 to 18 December 14:00 (38 hours). Seoul has rain all day, 6 °C / 4 °C at 99%, clearing overnight on Thursday and turning cold by Friday. The winter calendar is unchanged: the Gwanghwamun lights and market every night to 10 January, the Seoul Plaza ice rink from 18 December at ₩1,000, the late buses and taxi stands from the 17th — and 18 Seoul places publish 25 December as an open day.</description>
-  </item>
-</channel>
-</rss>
-""".replace('{rss_date}', RSS_DATE)
+"""
+
+
+def _feed_esc(s):
+    return (str(s).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;'))
+
+
+def feed_description(day):
+    """2026-12-17 — the RSS item body follows hub/data/today-alerts.json.
+
+    Until today the feed's item title and description were a hand-kept string in
+    this file: on 17 December the page, the home banner and the feed stamp all
+    moved to the day's issue, while the feed still carried the 16 December text
+    (Jamae Guksu shut today, the brewery shut tomorrow). The same data file the
+    home banner and the data guard read now writes the body, so the stamp and
+    the words cannot come from two different days. Only the rows live on `day`
+    are taken, in priority order, as each row's English text.
+    """
+    try:
+        with open(DATA, encoding='utf-8') as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return PAGES['en']['desc']
+    live = []
+    for a in data.get('alerts') or []:
+        if a.get('id') == 'checked':
+            continue
+        if a.get('from') and a['from'] > day:
+            continue
+        if a.get('to') and a['to'] < day:
+            continue
+        live.append(a)
+    live.sort(key=lambda a: a.get('priority', 99))
+    parts = []
+    for a in live:
+        t = ((a.get('text') or {}).get('en') or '').strip()
+        if not t:
+            continue
+        if not t.endswith(('.', '!', '?')):
+            t += '.'
+        parts.append(t)
+    return ' '.join(parts) or PAGES['en']['desc']
+
+
+def build_feed(rss_date, day):
+    title = _feed_esc(PAGES['en']['title'])
+    desc = _feed_esc(feed_description(day))
+    return (FEED_HEAD + '  <lastBuildDate>%s</lastBuildDate>\n' % rss_date +
+            '  <item>\n'
+            '    <title>%s</title>\n' % title +
+            '    <link>https://koreatravelbible.com/en/alerts/</link>\n'
+            '    <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>\n' +
+            '    <pubDate>%s</pubDate>\n' % rss_date +
+            '    <category>seoul</category>\n'
+            '    <description>%s</description>\n' % desc +
+            '  </item>\n</channel>\n</rss>\n')
 
 SITEMAP_BLOCK = """  <url>
     <loc>{loc}</loc>
@@ -3067,7 +3111,7 @@ def main():
     if not args.check:
         write('alerts/index.html', REDIRECT)
         print('wrote alerts/index.html')
-        write('alerts/feed.xml', FEED)
+        write('alerts/feed.xml', build_feed(RSS_DATE, STAMP['date']))
         print('wrote alerts/feed.xml')
         if update_main_sitemap():
             print('sitemap.xml lastmod re-stamped for the alert URLs')
