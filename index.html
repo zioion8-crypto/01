@@ -20,7 +20,7 @@
   if (!m) return;
   var q = m[1];
   try { q = decodeURIComponent(q); } catch (e) {}
-  q = String(q).toLowerCase().replace(/_/g, '-');
+  q = String(q).toLowerCase().replace(/_/g, '-').replace(/\s+/g, '');
   var to = null;
   /* the aliases hub.js accepts: cn / zh_cn / zh-Hans -> 简体, tw / zh / zh-TW -> 繁體.
      'en' stays here on purpose: this file is the English hub. */
@@ -28,7 +28,16 @@
   else if (q === 'tw' || q === 'zh' || q === 'zh-hant' || q === 'zh-tw' || q === 'zh-hk') to = '/tw/';
   else if (q === 'ja') to = '/ja/';
   else if (q === 'es') to = '/es/';
-  if (to) location.replace(to + location.hash);
+  if (!to) return;
+  /* The rest of the query travels with the reader: an inbound link such as
+     ?utm_source=blogger&lang=cn used to land on /cn/ with its campaign tag dropped,
+     so the arrival was counted as direct (2026-12-16). Only 'lang' is taken out. */
+  try {
+    var keep = new URLSearchParams(location.search);
+    keep.delete('lang');
+    var rest = keep.toString();
+    location.replace(to + (rest ? '?' + rest : '') + location.hash);
+  } catch (e) { location.replace(to + location.hash); }
 })();
 </script>
 <!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->
@@ -806,8 +815,8 @@ window.ktsShare=function(el){var m=msg(el);
   if(location.hash) openHash();
 })();
 </script>
-<script src="hub/lang.js?v=20261216b"></script>
-<script src="hub/hub.js?v=20261216a"></script>
+<script src="hub/lang.js?v=20261216c"></script>
+<script src="hub/hub.js?v=20261216c"></script>
 <script src="/assets/ktb-pdf-track.js?v=20261216a" defer></script>
 <script src="/assets/ktb-track.js?v=20261216a" defer></script>
 <script>/* KTB service worker: installable app + never a stale cache (see /sw.js) */

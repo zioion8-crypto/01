@@ -40,6 +40,14 @@ Idempotent: running it twice changes nothing the second time. Exit 0 = every
 home page now states the data's own numbers, 1 = a page could not be rewritten
 (so a half-updated set is never reported as clean).
 
+2026-12-16: the coverage sentence itself — "105 re-checked on 2026-12-16, the other
+4 street-level anchors weekly" — was the last surface no rule owned. The date rule
+rolled <b id="covDate"> and the per-card dates came from sync_nearby_prerender_dates.py,
+but the same sentence a few lines below (the "what is free" note) and the copy in
+hub/lang.js that repaints it stayed behind, so the 繁/簡/ES hubs showed 12-15 under a
+12-16 header. COV_SENTENCE_RULES now rewrites the date and both counts in every
+place the sentence appears, in each language's own wording.
+
 Usage: python3 scripts/sync_home_feed_dates.py [--dry-run]
 """
 import argparse
@@ -133,12 +141,10 @@ DATE_RULES = [
 # hub/data/spots.public.json meta.verifiedCoverage.checked.
 COVERAGE_RULES = [
     ('index.html', r'(?P<c>\d+)( re-checked against the operator)'),
-    # 2026-12-15: the nearby sub line was reworded from "N checked that morning" to
-    # "(N daily, the other W street-level anchors weekly)", so the old rule matched
-    # nothing and the count would have sat still from here on.
-    ('hub/nearby/index.html',
-     r'(<b id="covDate">\d{4}-\d{2}-\d{2}</b> \()(?P<c>\d+)'
-     r'( daily, the other \d+ street-level anchors weekly)'),
+    # 2026-12-16: the /hub/nearby/ entry that used to live here was written for the
+    # "(N daily, the other W street-level anchors weekly)" wording, which the page no
+    # longer has — it had been matching nothing while the in-sentence date drifted.
+    # That page is now covered by COV_SENTENCE_RULES below, date and counts together.
 ]
 
 # ------------------------------------------------------------------ 2026-12-15
@@ -196,6 +202,69 @@ NOTE_RULES = [
     ('hub/nearby/cn/index.html', r'(class="ds-hero-k">[^<]*?)\d{4}-\d{2}-\d{2}', 'hero_iso'),
     # the Spanish ARMY route card
     ('es/ruta-army/index.html', r'(revisado )(\d{4}-\d{2}-\d{2})', 'iso'),
+    # /hub/nearby/es/ — the check date at the head of its meta description
+    ('hub/nearby/es/index.html', r'(Jeju \()\d{4}-\d{2}-\d{2}(?=\): gratis)', 'iso'),
+]
+
+# ------------------------------------------------------------------ 2026-12-16
+# The coverage sentence — "105 re-checked on 2026-12-16, the other 4 street-level
+# anchors weekly" — is written by hand in four places per language (the hero sub
+# line, the "what is free" note, the map-reference line, and the copy in hub/lang.js
+# that repaints them on a language switch) and in the home subtitle. No rule owned it:
+# DATE_RULES rolled only <b id="covDate">, sync_nearby_prerender_dates.py the per-card
+# dates, so on 16 December the 繁/簡/ES hubs and the JA note still said 12-15 under a
+# header that already said 12-16 (지큐 라이브정합성, 2026-12-16). Every entry is
+# (file, pattern) with the three values in the named groups d (the date), c (the
+# places re-checked that morning) and w (the street-level anchors behind the stamp),
+# so a rule rewrites the numbers and never the wording.
+COV_SENTENCE_RULES = [
+    # /hub/nearby/ (English) — the sub line, the note and the map-reference line
+    ('hub/nearby/index.html',
+     r'\((?P<c>\d+) re-checked on (?P<d>\d{4}-\d{2}-\d{2}), the other (?P<w>\d+) street-level anchors weekly\)'),
+    ('hub/nearby/index.html',
+     r'(?P<c>\d+) re-checked on (?P<d>\d{4}-\d{2}-\d{2}), the other (?P<w>\d+) street-level anchors weekly'),
+    ('hub/nearby/index.html',
+     r'(?P<c>\d+) on (?P<d>\d{4}-\d{2}-\d{2}), the remaining (?P<w>\d+) street-level anchors weekly'),
+    # /hub/nearby/ja/ — the sub line and the "すべて無料です" note
+    ('hub/nearby/ja/index.html',
+     r'（(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所は週1回）'),
+    ('hub/nearby/ja/index.html',
+     r'(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所の路上アンカーは週1回'),
+    # /hub/nearby/tw/
+    ('hub/nearby/tw/index.html',
+     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處，其餘 (?P<w>\d+) 處每週）'),
+    ('hub/nearby/tw/index.html',
+     r'(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處、其餘 (?P<w>\d+) 處街邊點位每週'),
+    # /hub/nearby/cn/
+    ('hub/nearby/cn/index.html',
+     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处，其余 (?P<w>\d+) 处每周）'),
+    ('hub/nearby/cn/index.html',
+     r'(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处、其余 (?P<w>\d+) 处街边点位每周'),
+    # /hub/nearby/es/
+    ('hub/nearby/es/index.html',
+     r'\((?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}), los otros (?P<w>\d+) puntos de calle cada semana\)'),
+    ('hub/nearby/es/index.html',
+     r'(?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}) y los otros (?P<w>\d+) puntos de calle cada semana'),
+    # the same sentences in hub/lang.js, which repaints them on a language switch
+    ('hub/lang.js',
+     r'（(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所は週1回）'),
+    ('hub/lang.js',
+     r'(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所の路上アンカーは週1回'),
+    ('hub/lang.js',
+     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處，其餘 (?P<w>\d+) 處每週）'),
+    ('hub/lang.js',
+     r'(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處、其餘 (?P<w>\d+) 處街邊點位每週'),
+    ('hub/lang.js',
+     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处，其余 (?P<w>\d+) 处每周）'),
+    ('hub/lang.js',
+     r'(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处、其余 (?P<w>\d+) 处街边点位每周'),
+    ('hub/lang.js',
+     r'\((?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}), los otros (?P<w>\d+) puntos de calle cada semana\)'),
+    ('hub/lang.js',
+     r'(?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}) y los otros (?P<w>\d+) puntos de calle cada semana'),
+    # the home subtitle that quotes the same morning count
+    ('hub/lang.js', r'(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認した109か所（残り(?P<w>\d+)か所は週1回）'),
+    ('hub/lang.js', r'(?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}) y los otros (?P<w>\d+) puntos de calle, cada semana'),
 ]
 
 MONTH_EN_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
@@ -266,6 +335,46 @@ def sync_notes(iso, dry=False, check=False):
         print(f"  {rel}: {n} note(s) -> {iso} ({kind})")
     return miss
 
+
+
+def _rewrite_named(m, values):
+    """Rebuild a match, putting each named group's new value in its own place.
+
+    Right to left, so an earlier replacement never shifts a later span.
+    """
+    s = m.group(0)
+    spans = [(m.start(k) - m.start(0), m.end(k) - m.start(0), str(values[k]))
+             for k in values if m.group(k) is not None]
+    for a, b, v in sorted(spans, reverse=True):
+        s = s[:a] + v + s[b:]
+    return s
+
+
+def sync_coverage_sentences(iso, dry=False):
+    """Roll the coverage sentence in the four hubs and hub/lang.js. Returns misses."""
+    checked, _total = coverage_numbers()
+    data = json.loads((REPO / "hub" / "data" / "spots.public.json").read_text(encoding="utf-8"))
+    cov = (data.get("meta") or {}).get("verifiedCoverage") or {}
+    behind = (cov.get("weekly") or {}).get("behind") or []
+    vals = {'d': iso, 'c': checked or cov.get('daily') or 0, 'w': len(behind)}
+    miss = []
+    for rel, pat in COV_SENTENCE_RULES:
+        p = REPO / rel
+        if not p.exists():
+            miss.append((rel, 'MISSING'))
+            continue
+        text = p.read_text(encoding="utf-8")
+        new, n = re.subn(pat, lambda m: _rewrite_named(m, vals), text)
+        if n == 0:
+            miss.append((rel, pat[:44]))
+            continue
+        if new == text:
+            print(f"  {rel}: {n} coverage sentence(s) already {iso} / {vals['c']} + {vals['w']}")
+            continue
+        if not dry:
+            p.write_text(new, encoding="utf-8")
+        print(f"  {rel}: {n} coverage sentence(s) -> {iso} / {vals['c']} + {vals['w']}")
+    return miss
 
 
 def _set_count(m, n):
@@ -395,6 +504,10 @@ def main():
     # the dates and counts that no rule above owns (2026-12-15, see NOTE_RULES)
     for rel, why in sync_notes(iso, dry=args.dry_run):
         print(f"  {rel}: no note matched {why}", file=sys.stderr)
+
+    # the coverage sentence in the localized hubs and in hub/lang.js (2026-12-16)
+    for rel, why in sync_coverage_sentences(iso, dry=args.dry_run):
+        print(f"  {rel}: no coverage sentence matched {why}", file=sys.stderr)
 
     if bad:
         for rel, why in bad:

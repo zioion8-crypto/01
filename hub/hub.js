@@ -435,7 +435,19 @@
     if (I18N[lk] || lk === 'es') { HUB._lang = lk; }
   } else if (fixed) {
     var edition = { ja: '/ja/', zh: '/tw/', cn: '/cn/', es: '/es/' }[qp];
-    if (edition) { location.replace(edition); return; }
+    if (edition) {
+      /* same hop as the branch in the <head> of the root page: only 'lang' is taken
+         out, so an inbound ?utm_… keeps its campaign (2026-12-16). */
+      try {
+        var keepQ = new URLSearchParams(location.search);
+        keepQ.delete('lang');
+        var restQ = keepQ.toString();
+        location.replace(edition + (restQ ? '?' + restQ : '') + location.hash);
+        return;
+      } catch (e) {}
+      location.replace(edition);
+      return;
+    }
     HUB._lang = fixed;
   } else if (qp) {
     /* ?lang= wins over the language this browser picked earlier (a link from /ja/
