@@ -400,6 +400,159 @@ DISTRICT = {
     },
 }
 
+
+# ---------------------------------------------------------------------------
+# 2026-12-17: the rest of the area pages, same treatment as Mapo and Yongsan
+#
+# GSC on 16 Dec showed the two district queries ('mapo district' 623 impressions /
+# 0 clicks, 'yongsan district' 230 / 0) landing on the area pages while the
+# snippet read like the site's own index. The same list boilerplate is on every
+# other area page, so the other 14 area lists (Seoul 7, Busan 4, Jeju 3) get the
+# ward or neighbourhood name a searcher types in front of the title,
+# description, h1 and hero line, with the numbers computed from the page's own
+# rows: the place count, the solo-OK count (home-open.json), the rain count
+# (rain flag or indoor category — list_facts), the check date and the free 109.
+# No fact is typed in: an entry below holds only the name a searcher types (gq)
+# and the landmarks that are rows on that page (land); the copy comes from the
+# templates, filled by page(). 'both' names solo and rain stops; 'solo' (Nampo &
+# Jung, where no row is flagged for rain) names only solo dining. Title limits
+# stay the ones fit_title enforces (60 chars / 70 bytes); descriptions are kept
+# inside the 160-char limit and seo_check verifies that on every page rendered.
+# ---------------------------------------------------------------------------
+DISTRICT_T = {
+    "en": {
+        "both": dict(
+            title=["{gq}, {c}: {n} places, hours & prices — free",
+                   "{gq}, {c}: {n} checked places, free"],
+            desc="{gq}, {c}: {land}. {n} checked on {d}: hours, prices, {solo} solo-OK, {rain} rain-proof. All 109 free.",
+            h1="{gq}, {c} — {n} checked places",
+            lead="{n} places in {gq}, {c}. Each was checked against its operator's public listing on {d} — hours, prices and the map link on every card, {solo} of the {n} take a single diner with no minimum, and {rain} work in rain. All 109 places and the .kml map file are free."),
+        "solo": dict(
+            title=["{gq}, {c}: {n} places, hours & prices — free",
+                   "{gq}, {c}: {n} checked places, free"],
+            desc="{gq}, {c}: {land}. {n} places checked on {d}: hours, prices, {solo} solo-OK. All 109 free.",
+            h1="{gq}, {c} — {n} checked places",
+            lead="{n} places in {gq}, {c}. Each was checked against its operator's public listing on {d} — hours, prices and the map link on every card, and {solo} of the {n} take a single diner with no minimum. All 109 places and the .kml map file are free."),
+    },
+    "ja": {
+        "both": dict(
+            title=["{gq}{n}か所・料金と時間｜無料",
+                   "{gq}{n}か所｜無料"],
+            desc="{c}・{gq}の{n}か所。{land}など、すべて{d}に運営者の公開情報と照合済み。営業時間・料金・お一人様{solo}か所・雨の日{rain}か所も無料で読めます。",
+            h1="{c}・{gq}の確認済み{n}か所",
+            lead="{c}・{gq}の{n}か所です。すべて{d}に運営者の公開情報と照合しました。営業時間・料金・地図リンクは各カードに、{solo}か所はお一人様でも最低注文なしで注文でき、{rain}か所は雨の日でも使えます。109か所と地図ファイル（.kml）はすべて無料です。"),
+        "solo": dict(
+            title=["{gq}{n}か所・料金と時間｜無料",
+                   "{gq}{n}か所｜無料"],
+            desc="{c}・{gq}の{n}か所。{land}など、すべて{d}に運営者の公開情報と照合済み。営業時間・料金・お一人様{solo}か所も無料で読めます。",
+            h1="{c}・{gq}の確認済み{n}か所",
+            lead="{c}・{gq}の{n}か所です。すべて{d}に運営者の公開情報と照合しました。営業時間・料金・地図リンクは各カードに、{solo}か所はお一人様でも最低注文なしで注文できます。109か所と地図ファイル（.kml）はすべて無料です。"),
+    },
+    "tw": {
+        "both": dict(
+            title=["{gq}{n}處·營業時間與價格｜免費",
+                   "{gq}{n}處｜免費"],
+            desc="{c}・{gq}的{n}處：{land}等，全部於{d}對照業者公開資訊查證。營業時間、價格、一人用餐{solo}處、雨天{rain}處全部免費。",
+            h1="{c}・{gq}已查證{n}處",
+            lead="{c}・{gq}的{n}處，全部於{d}對照業者公開資訊查證。營業時間、價格與地圖連結都在卡片上；其中{solo}處一人也能點餐、無低消，{rain}處雨天也能走。109 處與地圖檔（.kml）全部免費。"),
+        "solo": dict(
+            title=["{gq}{n}處·營業時間與價格｜免費",
+                   "{gq}{n}處｜免費"],
+            desc="{c}・{gq}的{n}處：{land}等，全部於{d}對照業者公開資訊查證。營業時間、價格、一人用餐{solo}處全部免費。",
+            h1="{c}・{gq}已查證{n}處",
+            lead="{c}・{gq}的{n}處，全部於{d}對照業者公開資訊查證。營業時間、價格與地圖連結都在卡片上；其中{solo}處一人也能點餐、無低消。109 處與地圖檔（.kml）全部免費。"),
+    },
+    "cn": {
+        "both": dict(
+            title=["{gq}{n}处·营业时间与价格｜免费",
+                   "{gq}{n}处｜免费"],
+            desc="{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。营业时间、价格、一人用餐{solo}处、雨天{rain}处全部免费。",
+            h1="{c}・{gq}已核实{n}处",
+            lead="{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与地图链接都在卡片上；其中{solo}处一人也能点餐、无低消，{rain}处雨天也能去。109 处与地图文件（.kml）全部免费。"),
+        "solo": dict(
+            title=["{gq}{n}处·营业时间与价格｜免费",
+                   "{gq}{n}处｜免费"],
+            desc="{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。营业时间、价格、一人用餐{solo}处全部免费。",
+            h1="{c}・{gq}已核实{n}处",
+            lead="{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与地图链接都在卡片上；其中{solo}处一人也能点餐、无低消。109 处与地图文件（.kml）全部免费。"),
+    },
+    "es": {
+        "both": dict(
+            title=["{gq}, {c}: {n} lugares, gratis",
+                   "{gq}, {c}: {n} lugares"],
+            desc="{gq}, {c}: {land}. {n} lugares ({d}): horario, precio, {solo} para uno, {rain} bajo techo. Gratis.",
+            h1="{gq}, {c}: {n} lugares comprobados",
+            lead="{n} lugares de {gq}, en {c}. Cada uno se comprobó con su ficha oficial el {d}: horario, precio y mapa en cada ficha; {solo} donde una persona puede pedir sin mínimo y {rain} bajo techo si llueve. Los 109 lugares y el archivo .kml son gratis."),
+        "solo": dict(
+            title=["{gq}, {c}: {n} lugares, gratis",
+                   "{gq}, {c}: {n} lugares"],
+            desc="{gq}, {c}: {land}. {n} lugares ({d}): horario, precio y para uno. Gratis.",
+            h1="{gq}, {c}: {n} lugares comprobados",
+            lead="{n} lugares de {gq}, en {c}. Cada uno se comprobó con su ficha oficial el {d}: horario, precio y mapa en cada ficha, y {solo} donde una persona puede pedir sin mínimo. Los 109 lugares y el archivo .kml son gratis."),
+    },
+}
+DISTRICT_MORE = {
+    ("Seoul", "Bukchon & Samcheong"): dict(
+        v="both",
+        gq={"en": "Bukchon", "ja": "北村", "tw": "北村", "cn": "北村", "es": "Bukchon"},
+        land={"en": "Bukchon Hanok Village, Gyeongbokgung Palace, MMCA Seoul", "ja": "北村韓屋村・景福宮・国立現代美術館", "tw": "北村韓屋村、景福宮、國立現代美術館", "cn": "北村韩屋村、景福宫、国立现代美术馆", "es": "la aldea hanok de Bukchon, el palacio Gyeongbokgung y el MMCA de Seúl"}),
+    ("Seoul", "Euljiro"): dict(
+        v="both",
+        gq={"en": "Euljiro", "ja": "乙支路", "tw": "乙支路", "cn": "乙支路", "es": "Euljiro"},
+        land={"en": "Euljiro Nogari Alley, Gwangjang Market, Cheonggyecheon Stream", "ja": "乙支路ノガリ横丁・広蔵市場・清渓川", "tw": "乙支路下酒菜巷、廣藏市場、清溪川", "cn": "乙支路下酒菜巷、广藏市场、清溪川", "es": "el callejón Nogari, Gwangjang Market y el arroyo Cheonggyecheon"}),
+    ("Seoul", "Gangnam"): dict(
+        v="both",
+        gq={"en": "Gangnam District", "ja": "江南区", "tw": "江南區", "cn": "江南区", "es": "Gangnam"},
+        land={"en": "Starfield Library, Banpo Hangang Park, SEA LIFE Coex", "ja": "スターフィールド図書館・盤浦漢江公園・COEXアクアリウム", "tw": "星院圖書館、盤浦漢江公園、COEX 水族館", "cn": "星院图书馆、盘浦汉江公园、COEX 水族馆", "es": "Starfield Library, parque Banpo Hangang y SEA LIFE Coex"}),
+    ("Seoul", "Jongno & Gwanghwamun"): dict(
+        v="both",
+        gq={"en": "Jongno District", "ja": "鍾路区", "tw": "鍾路區", "cn": "钟路区", "es": "Jongno"},
+        land={"en": "Gwanghwamun Square, Gwangjang Market, Jongmyo", "ja": "光化門広場・広蔵市場・宗廟", "tw": "光化門廣場、廣藏市場、宗廟", "cn": "光化门广场、广藏市场、宗庙", "es": "la plaza Gwanghwamun, el mercado de Gwangjang y Jongmyo"}),
+    ("Seoul", "Myeongdong & Namdaemun"): dict(
+        v="both",
+        gq={"en": "Myeongdong", "ja": "明洞", "tw": "明洞", "cn": "明洞", "es": "Myeongdong"},
+        land={"en": "Myeongdong Kyoja, Namdaemun Market, Olive Young", "ja": "明洞餃子・南大門市場・オリーブヤング", "tw": "明洞餃子、南大門市場、Olive Young", "cn": "明洞饺子、南大门市场、Olive Young", "es": "Myeongdong Kyoja, el mercado de Namdaemun y Olive Young"}),
+    ("Seoul", "Seongsu"): dict(
+        v="both",
+        gq={"en": "Seongsu-dong", "ja": "聖水洞", "tw": "聖水洞", "cn": "圣水洞", "es": "Seongsu-dong"},
+        land={"en": "Seoul Forest, Daelim Changgo, Yeonmujang-gil", "ja": "ソウルの森・大林倉庫・練武場通り", "tw": "首爾林、大林倉庫、練兵場街", "cn": "首尔林、大林仓库、练兵场街", "es": "el parque Seoul Forest, Daelim Changgo y Yeonmujang-gil"}),
+    ("Seoul", "Yeouido"): dict(
+        v="both",
+        gq={"en": "Yeouido", "ja": "汝矣島", "tw": "汝矣島", "cn": "汝矣岛", "es": "Yeouido"},
+        land={"en": "The Hyundai Seoul, IFC Mall, Yeouido Saetgang Eco Park", "ja": "ザ・ヒュンダイ・ソウル・IFCモール・汝矣島セッカン生態公園", "tw": "The Hyundai Seoul、IFC Mall、汝矣島細江生態公園", "cn": "The Hyundai Seoul、IFC Mall、汝矣岛细江生态公园", "es": "The Hyundai Seoul, el IFC Mall y el parque Saetgang de Yeouido"}),
+    ("Busan", "Haeundae & Suyeong"): dict(
+        v="both",
+        gq={"en": "Haeundae District", "ja": "海雲台区", "tw": "海雲臺區", "cn": "海云台区", "es": "Haeundae"},
+        land={"en": "Haeundae Blueline Park, Gwangalli Beach", "ja": "海雲台ブルーラインパーク・広安里・海雲台伝統市場", "tw": "海雲臺 Blue Line Park、廣安里、海雲臺傳統市場", "cn": "海云台 Blue Line Park、广安里、海云台传统市场", "es": "Haeundae Blueline Park y la playa de Gwangalli"}),
+    ("Busan", "Nampo & Jung"): dict(
+        v="solo",
+        gq={"en": "Nampo-dong", "ja": "南浦洞", "tw": "南浦洞", "cn": "南浦洞", "es": "Nampo-dong"},
+        land={"en": "Jagalchi Fish Market, Gukje Market, BIFF Square", "ja": "チャガルチ市場・国際市場・BIFF広場", "tw": "札嘎其市場、國際市場、BIFF廣場", "cn": "札嘎其市场、国际市场、BIFF广场", "es": "el mercado de pescado de Jagalchi, Gukje Market y la plaza BIFF"}),
+    ("Busan", "Seomyeon & Jeonpo"): dict(
+        v="both",
+        gq={"en": "Seomyeon", "ja": "西面", "tw": "西面", "cn": "西面", "es": "Seomyeon"},
+        land={"en": "Seomyeon Milmyeon, Jeonpo Cafe Street", "ja": "西面ミルミョン・田浦カフェ通り・釜山テジクッパ通り", "tw": "西面冷麥面、田浦咖啡街、釜山豬肉湯飯巷", "cn": "西面冷麦面、田浦咖啡街、釜山猪肉汤饭巷", "es": "Seomyeon Milmyeon y la calle de cafés de Jeonpo"}),
+    ("Busan", "Yeongdo"): dict(
+        v="both",
+        gq={"en": "Yeongdo Island", "ja": "影島", "tw": "影島", "cn": "影岛", "es": "Yeongdo"},
+        land={"en": "Taejongdae Park, Huinnyeoul Culture Village, Songdo Beach", "ja": "太宗台公園・ヒンニョル文化村・松島海水浴場", "tw": "太宗臺公園、白淺灘文化村、松島海水浴場", "cn": "太宗台公园、白浅滩文化村、松岛海水浴场", "es": "Taejongdae, Huinnyeoul y la playa de Songdo"}),
+    ("Jeju", "East Jeju"): dict(
+        v="both",
+        gq={"en": "East Jeju", "ja": "済州東部", "tw": "濟州東部", "cn": "济州东部", "es": "East Jeju"},
+        land={"en": "Manjanggul Lava Tube, Hamdeok Beach, Bijarim Forest", "ja": "万丈窟・咸徳海水浴場・榧子林", "tw": "萬丈窟、鹹德海水浴場、榧子林", "cn": "万丈窟、咸德海水浴场、榧子林", "es": "la cueva Manjanggul, la playa de Hamdeok y el bosque de Bijarim"}),
+    ("Jeju", "Jeju City"): dict(
+        v="both",
+        gq={"en": "Jeju City", "ja": "済州市内", "tw": "濟州市", "cn": "济州市", "es": "Jeju City"},
+        land={"en": "Dongmun Market, Hyeopjae Beach, Saryeoni Forest Path", "ja": "東門在来市場・挟才海水浴場・沙羅尼森の道", "tw": "東門傳統市場、挾才海水浴場、思連尼林道", "cn": "东门传统市场、挟才海水浴场、思连尼林道", "es": "el mercado Dongmun, la playa de Hyeopjae y el sendero Saryeoni"}),
+    ("Jeju", "Seogwipo & Jungmun"): dict(
+        v="both",
+        gq={"en": "Seogwipo", "ja": "西帰浦", "tw": "西歸浦", "cn": "西归浦", "es": "Seogwipo"},
+        land={"en": "Seongsan Ilchulbong, Cheonjiyeon Waterfall, Seogwipo Olle Market", "ja": "城山日出峰・天地淵の滝・西帰浦毎日オレ市場", "tw": "城山日出峰、天地淵瀑布、西歸浦每日偶來市場", "cn": "城山日出峰、天地渊瀑布、西归浦每日偶来市场", "es": "Seongsan Ilchulbong, la cascada de Cheonjiyeon y el mercado Olle"}),
+}
+for _key, _d in DISTRICT_MORE.items():
+    DISTRICT[_key] = {lang: dict(gq=_d["gq"][lang], land=_d["land"][lang],
+                               **DISTRICT_T[lang][_d["v"]]) for lang in LANGS}
+
 STR = {
     "en": {"map": "Map", "checked": "Checked", "cta": "See what's near you now — free",
            "cta2": "Open the free nearby map", "pack": "All 109 places, hours and prices included — free",
@@ -1723,6 +1876,11 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
     script = ("" if lang == "cn" else
               '<script src="/assets/ktb-ds.js?v=%s" defer></script>' % DS_VER)
     logo = (CN_HOST if lang == "cn" else ORIGIN) + "/assets/seori-logo.png"
+    # 2026-12-17 P3-CN-PWA-LANG: the cn. edition installs with its own Simplified
+    # Chinese manifest (cn/manifest-cn.json), so the app name, id and shortcuts
+    # arrive in Simplified Chinese instead of the English /manifest.json.
+    man = "/cn/manifest-cn.json" if lang == "cn" else "/manifest.json"
+    apptitle = "首尔攻略" if lang == "cn" else "Korea 109"
     body = """
 <div class="ds-top"><div class="ds-top-in">
   <a class="ds-brand" href="%(home)s"><img src="%(logo)s" alt="" width="28" height="28" loading="lazy" decoding="async"><b>%(brand)s</b></a>
@@ -1750,8 +1908,8 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 %s%s
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=%s">%s
-<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Korea 109"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261216b"></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=20261216b" defer></script></body></html>"""
-            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, body))
+<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=20261217a" defer></script></body></html>"""
+            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, man, apptitle, body))
 
 
 def ds_stats(lang, n, n_solo):
@@ -2195,6 +2353,8 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
               % json.dumps({"@context": "https://schema.org", "@type": "CollectionPage",
                             "name": t["h1"], "url": url, "dateModified": d},
                            ensure_ascii=False))
+    man = "/cn/manifest-cn.json" if lang == "cn" else "/manifest.json"
+    apptitle = "首尔攻略" if lang == "cn" else "Korea 109"
     return """<!doctype html><html lang="%s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#faf7f2">
@@ -2204,13 +2364,13 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
 <link rel="canonical" href="%s">%s
 %s
 <style>%s</style>
-<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Korea 109"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261216b"></head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
+<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
 <h1>%s</h1><p class="lead">%s</p>
 %s
 %s
-<script src="/assets/ktb-install.js?v=20261216b" defer></script></body></html>""" % (
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body></html>""" % (
         HREFLANG[lang], E(t["title"]),
-        E(t["desc"].format(np=npages, n=n_places, d=d)), url, alts, ld, CSS_BASE,
+        E(t["desc"].format(np=npages, n=n_places, d=d)), url, alts, ld, CSS_BASE, man, apptitle,
         E(HOME[lang]), E(BRAND[lang]), E(ac["idx"]), E(t["h1"]),
         E(t["lead"].format(np=npages, n=n_places, d=d)),
         top + "".join(secs), bottom)

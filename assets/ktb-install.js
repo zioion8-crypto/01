@@ -195,13 +195,23 @@
     }
   }
 
-  /* First screen, directly above the three free tools ("Start here · three free
-     tools" / "1·2·3 도구"). The hub keeps the tools inside <main>, so the pill
-     opens main; /en/, /cn/, /ja/, /tw/ and /es/ have no <main> and the tools sit
-     right under the page header, so there the pill goes after the header.
-     A page with its own #ktb-install-slot puts the pill exactly there. */
+  /* First screen. A page with its own #ktb-install-slot puts the pill exactly
+     there (the six homes and the arrival pages carry one). Without a slot: the
+     home pages anchor under the P2 header (header.kh-top, see below); other pages
+     go above the three free tools ("Start here · three free tools") when the
+     .fs-lead line heads the first screen, else top of <main>, else under the
+     first <header>. */
   function place() {
     if (slot) { slot.appendChild(box); return; }
+    /* 2026-12-17 P3-INSTALL-PILL-POS: the six homes open with the P2 header
+       (header.kh-top: date, "N places open now", solo switch, three tiles,
+       search, chips). The "Start here" .fs-lead line that used to head the first
+       screen now sits under the P2 feed, ~3,800px down the page, so anchoring
+       the pill to it put the button off the first screen. On a home page the
+       pill now goes right below kh-top — still inside the first screen (390x844)
+       and before the share bar — and every other page keeps its old anchors. */
+    var kh = document.querySelector('header.kh-top');
+    if (kh && kh.parentNode) { kh.parentNode.insertBefore(box, kh.nextSibling); return; }
     var lead = document.querySelector('.fs-lead');
     if (lead && lead.parentNode) { lead.parentNode.insertBefore(box, lead); return; }
     var main = document.querySelector('main');

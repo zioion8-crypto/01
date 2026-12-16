@@ -9,6 +9,10 @@ markers), between the two comments KTB-P2:HOME-START / KTB-P2:HOME-END:
   <header class="kh-top">   date line · "N places open right now" · the 혼밥 OK
                             switch · the three free-work tiles · the search ·
                             one chip rail (saved · persona · categories)
+  <div id="ktb-install-slot"> 2026-12-17 P3-INSTALL-PILL-POS — the add-to-home-screen pill
+                            mounts here, right under the kh-top header (ktb-install.js),
+                            inside the first screen on 390x844 instead of ~3,800px
+                            down at the old .fs-lead anchor
   <section class="ktb-feed">  the 4:5 photo cards: one status badge on the photo,
                             the heart top-right, tags and the check line under it
   the saved → tonight's route bar and its sheet
@@ -261,7 +265,8 @@ def build_header(d: dict, spots: dict, rich: dict) -> str:
   </form>
   <a class="ktb-pcg" href="{d['nearby']}?postcard=1" data-pc-guide="1"><span class="ktb-pcg-ic" aria-hidden="true">📸</span><span class="ktb-pcg-t">{esc(d['pcgt'])}</span><span class="ktb-pcg-go" aria-hidden="true">→</span></a>
   <nav class="p2-rail" aria-label="{esc(d['rail_saved'])} · {' · '.join(esc(x.split('|')[0]) for x in d['rail'][:3])}">{''.join(rail)}</nav>
-</header>'''
+</header>
+<div id="ktb-install-slot"></div>'''
 
 
 def langbar(cur: str) -> str:
@@ -461,7 +466,7 @@ def patch(path: Path, d: dict, spots: dict, rich: dict, ops: dict) -> str:
     else:
         s = re.sub(r'(ktb-home-p2\.js\?v=)[0-9a-z]+', r'\g<1>' + VER, s)
     if 'ktb-pc-guide.css' not in s:
-        s = s.replace('</head>', '<link rel="stylesheet" href="/assets/ktb-pc-guide.css?v=20261217a">\n</head>', 1)
+        s = s.replace('</head>', '<link rel="stylesheet" href="/assets/ktb-pc-guide.css?v=20261216b">\n</head>', 1)
     path.write_text(s, encoding='utf-8')
     return f'{path.relative_to(ROOT)}: {len(s)} chars'
 
@@ -510,7 +515,7 @@ def patch_en(path: Path, d: dict, spots: dict, rich: dict, ops: dict) -> str:
     else:
         s = re.sub(r'(ktb-home-p2\.js\?v=)[0-9a-z]+', r'\g<1>' + VER, s)
     if 'ktb-pc-guide.css' not in s:
-        s = s.replace('</head>', '<link rel="stylesheet" href="/assets/ktb-pc-guide.css?v=20261217a">\n</head>', 1)
+        s = s.replace('</head>', '<link rel="stylesheet" href="/assets/ktb-pc-guide.css?v=20261216b">\n</head>', 1)
     path.write_text(s, encoding='utf-8')
     return f'{path.relative_to(ROOT)}: {len(s)} chars'
 

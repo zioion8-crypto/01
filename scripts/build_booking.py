@@ -451,6 +451,8 @@ def build(lang: str) -> str:
     tp = "" if lang == "cn" else TRAVELPAYOUTS + "\n"
     nearby = NEARBY[lang]
     home = HOME[lang]
+    # 2026-12-17 P3-CN-PWA-LANG: the cn. edition installs with the Simplified Chinese manifest
+    man_href = "/cn/manifest-cn.json" if lang == "cn" else "/manifest.json"
 
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}" data-lang-lock="{lang}">
@@ -481,7 +483,7 @@ def build(lang: str) -> str:
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
-<link rel="manifest" href="/manifest.json">
+<link rel="manifest" href="{man_href}">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=20261216a">
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261215e">
 <link rel="stylesheet" href="/assets/ktb-seori.css?v=20261215a">

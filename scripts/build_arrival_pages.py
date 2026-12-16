@@ -679,7 +679,7 @@ HEAD = '''<!DOCTYPE html>
 <link rel="icon" type="image/png" sizes="32x32" href="{root}icons/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="{root}icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{root}icons/apple-touch-icon.png">
-<link rel="manifest" href="{root}manifest.json">
+<link rel="manifest" href="{manifest}">
 <link rel="canonical" href="{canon}">
 {hreflang}
 <meta property="og:title" content="{title}">
@@ -691,7 +691,7 @@ HEAD = '''<!DOCTYPE html>
 <script type="application/ld+json">
 {jsonld}
 </script>
-<link rel="stylesheet" href="{root}assets/ktb-install.css?v=20261216b">
+<link rel="stylesheet" href="{root}assets/ktb-install.css?v=20261217a">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;
 --brand:#3f6b55;--brand2:#4f8167;--amber:#8a5a12;--amberbg:#fdf6e6;--hot:#b8421b;--hotbg:#fdf0ea}}
@@ -955,14 +955,15 @@ def render(p):
 
     html = HEAD.format(
         lang_attr=p['lang_attr'], title=p['title'].format(stamp=STAMP), desc=p['desc'],
-        root=root, canon=p['canon'], hreflang=hreflang_block(), locale=p['locale'],
+        root=root, manifest=('/cn/manifest-cn.json' if p['lang'] == 'zh-Hans' else root + 'manifest.json'),
+        canon=p['canon'], hreflang=hreflang_block(), locale=p['locale'],
         jsonld=jsonld(p))
     html += '<body>\n<header><div class="wrap">\n'
     html += '  <div class="brandrow"><a href="/" aria-label="Korea Travel Bible"><img src="%sassets/seori-logo.png" alt="" width="54" height="54" decoding="async"></a>' % root
     html += '<div class="kicker">%s</div></div>\n' % p['kicker']
     html += '  <h1>%s</h1>\n  <p>%s</p>\n</div></header>\n' % (p['h1'], p['sub'].format(stamp=STAMP))
     html += '<main class="wrap">\n' + '\n'.join(body) + '\n</main>\n'
-    html += ('<script src="%sassets/ktb-install.js?v=20261216b" defer></script>\n'
+    html += ('<script src="%sassets/ktb-install.js?v=20261217a" defer></script>\n'
              '<script src="%sassets/ktb-ics.js?v=20261206e" defer></script>\n'
              '<script src="%sassets/ktb-track.js?v=20261206e" defer></script>\n'
              '</body>\n</html>\n') % (root, root, root)
