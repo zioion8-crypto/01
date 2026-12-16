@@ -39,6 +39,8 @@
   var T = {
     en: {
       label: 'Add to Home Screen',
+      value: '109 places with a checked date · today\'s closures · saved places → route · 39 Korean lines to show',
+      dismiss: 'Not now',
       lead: 'iPhone / iPad',
       steps: [
         ['⤴', 'Tap <b>Share</b> in the bottom bar of your browser.'],
@@ -58,6 +60,8 @@
     },
     ja: {
       label: 'ホーム画面に追加',
+      value: '確認日つき109か所 · 今日の休み · 保存した場所→ルート · 見せる韓国語39文',
+      dismiss: '今はしない',
       lead: 'iPhone / iPad',
       steps: [
         ['⤴', 'ブラウザ下のバーで<b>共有</b>をタップ。'],
@@ -77,6 +81,8 @@
     },
     tw: {
       label: '加到主畫面',
+      value: '109 個地點附確認日期 · 今日公休 · 收藏→路線 · 39 句可出示的韓語',
+      dismiss: '先不要',
       lead: 'iPhone / iPad',
       steps: [
         ['⤴', '點瀏覽器下方的<b>分享</b>。'],
@@ -96,6 +102,8 @@
     },
     cn: {
       label: '添加到主屏幕',
+      value: '109 个地点附确认日期 · 今日休息 · 收藏→路线 · 39 句可出示的韩语',
+      dismiss: '先不要',
       lead: 'iPhone / iPad',
       steps: [
         ['⤴', '点浏览器下方的<b>分享</b>。'],
@@ -115,6 +123,8 @@
     },
     es: {
       label: 'Añadir a inicio',
+      value: '109 lugares con fecha de revisión · cierres de hoy · guardados → ruta · 39 frases coreanas para mostrar',
+      dismiss: 'Ahora no',
       lead: 'iPhone / iPad',
       steps: [
         ['⤴', 'Toca <b>Compartir</b> en la barra de abajo del navegador.'],
@@ -141,6 +151,16 @@
   var deferred = null;
   var installed = false;
   var box = null, btn = null, lab = null, hint = null, slot = null, force = false, custom = '';
+  var valEl = null, xBtn = null;
+  /* Article deep link: ?install=1 (or #install) lands with the pill forced
+     visible, scrolled into view and the steps already open — the reader came
+     from a "put it on your home screen" link, so do not make them hunt. */
+  var deeplink = /[?&]install(=1|=true)?(&|$)/.test(location.search) || location.hash === '#install';
+  var SNOOZE_KEY = 'ktb.install.snoozeUntil';
+  function snoozed() {
+    if (deeplink || force) return false;
+    try { return Date.now() < (+localStorage.getItem(SNOOZE_KEY) || 0); } catch (e) { return false; }
+  }
 
   function lang() {
     var l = (document.documentElement.getAttribute('lang') || '').toLowerCase();
@@ -200,10 +220,19 @@
         '<span class="ktb-install-i" aria-hidden="true">📲</span>' +
         '<span class="ktb-install-t"></span>' +
       '</button>' +
+      '<button type="button" class="ktb-install-x" aria-label="">×</button>' +
+      '<div class="ktb-install-v"></div>' +
       '<div class="ktb-install-h" role="status" aria-live="polite" hidden></div>';
     btn = box.querySelector('.ktb-install-b');
     lab = box.querySelector('.ktb-install-t');
     hint = box.querySelector('.ktb-install-h');
+    valEl = box.querySelector('.ktb-install-v');
+    xBtn = box.querySelector('.ktb-install-x');
+    xBtn.addEventListener('click', function () {
+      try { localStorage.setItem(SNOOZE_KEY, String(Date.now() + 14 * 864e5)); } catch (e) {}
+      track('install_dismissed', { env: env() });
+      box.setAttribute('hidden', '');
+    });
     btn.addEventListener('click', tap);
     if (!document.body) return;
     place();
@@ -215,7 +244,10 @@
     var label = custom || t().label;
     lab.textContent = label;
     btn.setAttribute('aria-label', label);
-    if (force ? !installed && !isStandalone() : capable()) box.removeAttribute('hidden');
+    if (valEl) valEl.textContent = t().value || '';
+    if (xBtn) { xBtn.setAttribute('aria-label', t().dismiss || 'Not now'); xBtn.hidden = deeplink || force; }
+    if (snoozed()) { box.setAttribute('hidden', ''); return; }
+    if ((force || deeplink) ? !installed && !isStandalone() : capable()) box.removeAttribute('hidden');
     else box.setAttribute('hidden', '');
   }
 
@@ -313,12 +345,26 @@
   });
 
   function boot() {
+    /* Pages that carry the pill get the worker too, so installability does not
+       depend on having visited a home page first. Passive worker, no cache. */
+    if ('serviceWorker' in navigator) {
+      try { navigator.serviceWorker.register('/sw.js').catch(function () {}); } catch (e) {}
+    }
     slot = document.getElementById('ktb-install-slot');
     if (slot) {
       custom = slot.getAttribute('data-label') || '';
       force = slot.getAttribute('data-force') === '1';
     }
     build();
+    if (deeplink && !isStandalone()) {
+      track('install_deeplink_landing', { env: env(), prompt_available: !!deferred });
+      if (box && box.scrollIntoView) {
+        try { box.scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (e) { box.scrollIntoView(); }
+      }
+      /* No prompt can fire without a tap, so open the steps now; on Chromium
+         the button above them fires the system sheet in one tap. */
+      showSteps(isIOS() ? 'ios' : (isAndroid() ? 'android' : 'desktop'));
+    }
     if (window.MutationObserver) {
       new MutationObserver(paint)
         .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
