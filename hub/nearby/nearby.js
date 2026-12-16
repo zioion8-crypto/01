@@ -106,13 +106,25 @@
     if (l === 'es') return n.es || n.en;
     return n.en;
   }
-  /* 2026-12-16 idol-story tag (A-grade 8 places, starter pack section 3):
-     EN copy only for now; ja/tw get their own wording later, so other
-     languages show nothing rather than an untranslated line. */
+  /* 2026-12-16 idol-story tag (A-grade 8 places, starter pack section 3).
+     2026-12-17: the story and its unofficial note now read in all five
+     languages. spots.json holds tw for Traditional (H.lang() is 'zh'). */
+  function narrativeKey() {
+    var l = H.lang();
+    return l === 'zh' ? 'tw' : (l === 'ja' || l === 'cn' || l === 'es' ? l : 'en');
+  }
+  function narrativeText(v, k) {
+    if (!v) return '';
+    if (typeof v === 'string') return v;
+    return v[k] || v.en || '';
+  }
   function narrativeOf(s) {
-    var n = s.narrative;
-    if (!n || H.lang() !== 'en') return null;
-    return n.en ? n : null;
+    var n = s && s.narrative;
+    if (!n) return null;
+    var k = narrativeKey();
+    var text = narrativeText(n, k);
+    if (!text) return null;
+    return { text: text, note: narrativeText(n.note, k), short: narrativeText(n.noteShort, k) };
   }
   function grpName(g) {
     var l = H.lang();
@@ -223,6 +235,7 @@
   loadFavs();
   H.onLangChange = onLangChange;
   paintLocate();
+  bindPostcardGuide();
   loadPicks();
   loadClosures();
   loadOpenNow();
@@ -232,7 +245,7 @@
      2026-12-14 P1 (#111224): all 109 places are free, so the page always reads the full
      index (spots.json). The split file that carried nine full records and 100 area-only
      rows is gone from this path; a pass token no longer changes what is listed. */
-  fetch(DATA + 'spots.json?v=20261216d')
+  fetch(DATA + 'spots.json?v=20261217a')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       st.all = data.spots || [];
@@ -256,6 +269,9 @@
       H.gate($('#moneyHost'), $('#ctaSentinel'), [el.locate, el.areaBtn, el.q, el.city, el.area, el.sort, el.saved, el.list]);
       render();
       window.addEventListener('hashchange', jumpSpot);
+      /* the one-line guide from the home lands on ?postcard=1: open the card
+         once the list is on screen so it has a place to stand on */
+      if (/[?&]postcard=1(?:&|$)/.test(location.search)) setTimeout(openGuidePostcard, 80);
     })
     .catch(function () {
       /* The data file did not arrive (a blocked request, an offline moment, an in-app
@@ -1340,6 +1356,40 @@
     openDetail(s);
   }
 
+  /* ---------- the postcard guide (2026-12-17) ----------
+     One line at the top of this page and the home. The link carries
+     ?postcard=1, so a tap from the home opens the same sheet here; on this
+     page the tap is taken in place, for the place the reader is looking at
+     (the deep-linked spot, else the first card on screen). */
+  function guidePostcardSpot() {
+    var id = spotDeepLink();
+    if (id) { var s0 = byNo(Number(id)); if (s0) return s0; }
+    var first = el.list && el.list.querySelector('li.spot');
+    if (first) { var s1 = byNo(Number(first.getAttribute('data-no'))); if (s1) return s1; }
+    return st.all.length ? st.all[0] : null;
+  }
+  function openGuidePostcard() {
+    if (!window.KTBPostcard) return false;
+    var s = guidePostcardSpot();
+    if (!s) return false;
+    window.KTBPostcard.open({ spot: s, lang: H.lang() === 'zh' ? 'zh' : H.lang() });
+    try {
+      var u = new URL(location.href);
+      if (u.searchParams.has('postcard')) {
+        u.searchParams.delete('postcard');
+        history.replaceState(null, '', u.pathname + (u.search ? '?' + u.searchParams.toString() : '') + u.hash);
+      }
+    } catch (e) {}
+    return true;
+  }
+  function bindPostcardGuide() {
+    H.qsa('[data-pc-guide]', document).forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (st.ready && openGuidePostcard()) e.preventDefault();
+      });
+    });
+  }
+
   /* ---------- the place card (stage 1, 2026-12-15) ----------
      One Checked Card, the same object /near/ and the home draw: the photo with
      the operator's state on it, the heart, the hours line the state is computed
@@ -1402,6 +1452,7 @@
     var hrs = hoursText(row);
     if (hrs && os && os.st === 'closed' && os.notice) hrs = T('nb.ds.closedH', { h: hrs });
     var meta = grpName(s.grp) + ' \u00b7 ' + cityName(s.city) + (hint ? ' \u00b7 ' + hint : '');
+    var narr = narrativeOf(s);
 
     return '<li class="spot ds-card' + (cl ? ' shut ds-card--shut' : '') + '" data-no="' + s.no +
       '" data-solo="' + solo + '" data-open="' + openNow + '">' +
@@ -1417,8 +1468,8 @@
       '<p class="ds-card-meta">' + H.esc(meta) + '</p>' +
       '<p class="ds-card-meta">' + H.esc(addrOf(s)) + '</p>' +
       (s.notice ? '<p class="ds-card-why">' + H.esc(noticeOf(s)) + '</p>' : '') +
-      (narrativeOf(s) ? '<p class="ds-card-why ds-card-narrative">' + H.esc(narrativeOf(s).en) + '</p>' +
-        (narrativeOf(s).note ? '<p class="ds-card-meta">' + H.esc(narrativeOf(s).note) + '</p>' : '') : '') +
+      (narr ? '<p class="ds-card-why ds-card-narrative">' + H.esc(narr.text) + '</p>' +
+        (narr.short ? '<p class="ds-card-disclaim">' + H.esc(narr.short) + '</p>' : '') : '') +
       (tags ? '<p class="ds-tags">' + tags + '</p>' : '') +
       '<p class="ds-card-check">\u2728 ' + H.esc(T('nb.checked', { d: s.verified })) + '</p>' +
       '<a class="ds-card-map" href="' + H.esc(s.naver) + '" target="_blank" rel="noopener">' +

@@ -52,6 +52,7 @@ ARROW = ('<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
 L = {
     'en': dict(
         file='index.html', lang='en', home='/', nearby='/hub/nearby/', speak='/hub/speak/?lang=en',
+        pcgt='Visiting a spot? Make a travel photo postcard',
         transit='/tools/seoul-transit-map/?lang=en', alerts='/en/alerts/',
         order='/tools/order-card/?lang=en', order_s='Order card',
         date='SEOUL · 14 DEC', h1tpl='{n} places open right now', h1static='Places open right now',
@@ -79,6 +80,7 @@ L = {
     ),
     'ja': dict(
         file='ja/index.html', lang='ja', home='/ja/', nearby='/hub/nearby/ja/', speak='/hub/speak/?lang=ja',
+        pcgt='スポット訪問後に旅のポストカードを作ろう',
         transit='/tools/seoul-transit-map/?lang=ja', alerts='/ja/alerts/',
         order='/tools/order-card/?lang=ja', order_s='注文シート',
         date='ソウル · 12月14日', h1tpl='{n}か所 いま営業中', h1static='いま営業中',
@@ -105,6 +107,7 @@ L = {
     ),
     'tw': dict(
         file='tw/index.html', lang='zh-Hant', home='/tw/', nearby='/hub/nearby/tw/', speak='/hub/speak/?lang=tw',
+        pcgt='走訪景點後，做一張旅行照片明信片',
         transit='/tools/seoul-transit-map/?lang=tw', alerts='/tw/alerts/',
         order='/tools/order-card/?lang=tw', order_s='點餐卡',
         date='首爾 · 12月14日', h1tpl='現在營業 {n} 處', h1static='現在營業中',
@@ -130,6 +133,7 @@ L = {
     ),
     'cn': dict(
         file='cn/index.html', lang='zh-Hans', home='/cn/', nearby='/hub/nearby/cn/', speak='/hub/speak/?lang=cn',
+        pcgt='走访景点后，做一张旅行照片明信片',
         transit='/tools/seoul-transit-map/?lang=cn', alerts='/cn/alerts/',
         order='/tools/order-card/?lang=cn', order_s='点餐卡',
         date='首尔 · 12月14日', h1tpl='现在营业 {n} 处', h1static='现在营业中',
@@ -155,6 +159,7 @@ L = {
     ),
     'es': dict(
         file='es/index.html', lang='es', home='/es/', nearby='/hub/nearby/es/', speak='/hub/speak/?lang=es',
+        pcgt='¿Visitas un lugar? Crea tu postal de viaje',
         transit='/tools/seoul-transit-map/?lang=es', alerts='/es/alerts/',
         order='/tools/order-card/?lang=es', order_s='Tarjeta de pedido',
         date='SEÚL · 14 DIC', h1tpl='{n} lugares abiertos ahora', h1static='Abiertos ahora',
@@ -254,6 +259,7 @@ def build_header(d: dict, spots: dict, rich: dict) -> str:
     <input type="search" name="q" id="ktbQ" placeholder="{esc(d['ph'])}" aria-label="{esc(d['ph'])}" autocomplete="off">
     <button type="submit" aria-label="{esc(d['search'])}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4 4"/></svg></button>
   </form>
+  <a class="ktb-pcg" href="{d['nearby']}?postcard=1" data-pc-guide="1"><span class="ktb-pcg-ic" aria-hidden="true">📸</span><span class="ktb-pcg-t">{esc(d['pcgt'])}</span><span class="ktb-pcg-go" aria-hidden="true">→</span></a>
   <nav class="p2-rail" aria-label="{esc(d['rail_saved'])} · {' · '.join(esc(x.split('|')[0]) for x in d['rail'][:3])}">{''.join(rail)}</nav>
 </header>'''
 
@@ -356,6 +362,7 @@ def build_route(d: dict) -> str:
 
 L_EN_EDITION = dict(
     file='en/index.html', lang='en', home='/en/', nearby='/hub/nearby/', speak='/hub/speak/?lang=en',
+    pcgt='Visiting a spot? Make a travel photo postcard',
     transit='/tools/seoul-transit-map/?lang=en', alerts='/en/alerts/',
     order='/tools/order-card/?lang=en', order_s='Order card',
     date='SEOUL · 14 DEC', h1tpl='{n} places open right now', h1static='Places open right now',
@@ -453,6 +460,8 @@ def patch(path: Path, d: dict, spots: dict, rich: dict, ops: dict) -> str:
         s = s.replace('</body>', f'<script src="/assets/ktb-home-p2.js?v={VER}" defer></script>\n</body>', 1)
     else:
         s = re.sub(r'(ktb-home-p2\.js\?v=)[0-9a-z]+', r'\g<1>' + VER, s)
+    if 'ktb-pc-guide.css' not in s:
+        s = s.replace('</head>', '<link rel="stylesheet" href="/assets/ktb-pc-guide.css?v=20261217a">\n</head>', 1)
     path.write_text(s, encoding='utf-8')
     return f'{path.relative_to(ROOT)}: {len(s)} chars'
 
@@ -500,6 +509,8 @@ def patch_en(path: Path, d: dict, spots: dict, rich: dict, ops: dict) -> str:
         s = s.replace('</body>', f'<script src="/assets/ktb-home-p2.js?v={VER}" defer></script>\n</body>', 1)
     else:
         s = re.sub(r'(ktb-home-p2\.js\?v=)[0-9a-z]+', r'\g<1>' + VER, s)
+    if 'ktb-pc-guide.css' not in s:
+        s = s.replace('</head>', '<link rel="stylesheet" href="/assets/ktb-pc-guide.css?v=20261217a">\n</head>', 1)
     path.write_text(s, encoding='utf-8')
     return f'{path.relative_to(ROOT)}: {len(s)} chars'
 

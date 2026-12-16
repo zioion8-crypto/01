@@ -731,7 +731,24 @@
    },
    "narrative": {
     "en": "The Gangnam Style sculpture stands at COEX's east plaza (installed by Gangnam-gu, 2016) — a monument, not a filming site.",
-    "note": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency."
+    "ja": "「江南スタイル」の彫刻はCOEXの東側広場に立っています（2016年、江南区が設置）— 撮影地ではなくモニュメントです。",
+    "tw": "「江南Style」雕塑立於COEX東廣場（2016年由江南區設置）——它是紀念雕塑，不是拍攝地。",
+    "cn": "“江南Style”雕塑立于COEX东广场（2016年由江南区设置）——它是纪念雕塑，不是拍摄地。",
+    "es": "La escultura de «Gangnam Style» se alza en la plaza este de COEX (instalada por el distrito de Gangnam en 2016): es un monumento, no un lugar de rodaje.",
+    "note": {
+     "en": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency.",
+     "ja": "非公式の観光情報です。いかなるアーティスト・事務所とも提携・後援関係はありません。",
+     "tw": "非官方旅遊資訊，與任何藝人或經紀公司皆無合作或背書關係。",
+     "cn": "非官方旅游信息，与任何艺人或经纪公司均无合作或背书关系。",
+     "es": "Información turística no oficial. Sin afiliación ni respaldo de ningún artista o agencia."
+    },
+    "noteShort": {
+     "en": "Unofficial · no affiliation",
+     "ja": "非公式 · 提携なし",
+     "tw": "非官方 · 無合作關係",
+     "cn": "非官方 · 无合作关系",
+     "es": "No oficial · sin vínculo"
+    }
    }
   },
   {
@@ -1463,7 +1480,24 @@
    },
    "narrative": {
     "en": "BTS performed here in 2020 (Seoul's official Map the SEOUL course). Closed Tuesdays — check today's status.",
-    "note": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency."
+    "ja": "BTSは2020年にここで公演しました（ソウル市公式「Map the SEOUL」コース）。火曜日は休館なので、当日の営業状況をご確認ください。",
+    "tw": "BTS曾於2020年在此演出（首爾市官方「Map the SEOUL」路線）。週二休館——請確認當天是否開放。",
+    "cn": "BTS曾于2020年在此演出（首尔市官方“Map the SEOUL”路线）。周二休馆——请确认当天是否开放。",
+    "es": "BTS actuó aquí en 2020 (ruta oficial «Map the SEOUL» de Seúl). Cierra los martes: comprueba el estado de hoy.",
+    "note": {
+     "en": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency.",
+     "ja": "非公式の観光情報です。いかなるアーティスト・事務所とも提携・後援関係はありません。",
+     "tw": "非官方旅遊資訊，與任何藝人或經紀公司皆無合作或背書關係。",
+     "cn": "非官方旅游信息，与任何艺人或经纪公司均无合作或背书关系。",
+     "es": "Información turística no oficial. Sin afiliación ni respaldo de ningún artista o agencia."
+    },
+    "noteShort": {
+     "en": "Unofficial · no affiliation",
+     "ja": "非公式 · 提携なし",
+     "tw": "非官方 · 無合作關係",
+     "cn": "非官方 · 无合作关系",
+     "es": "No oficial · sin vínculo"
+    }
    }
   },
   {
@@ -2089,7 +2123,24 @@
    "photoKind": "illustration",
    "narrative": {
     "en": "BTS's trainee-days regular restaurant, confirmed by VisitKorea and Gangnam-gu. Solo order status checked daily.",
-    "note": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency."
+    "ja": "BTSが練習生時代に通った店で、VisitKoreaと江南区が確認しています。お一人様の注文可否は毎日確認しています。",
+    "tw": "BTS練習生時期常去的餐廳，經VisitKorea與江南區確認。一人用餐可否每天確認。",
+    "cn": "BTS练习生时期常去的餐厅，经VisitKorea与江南区确认。一人点餐是否可行每天确认。",
+    "es": "El restaurante habitual de BTS en su época de aprendices, confirmado por VisitKorea y el distrito de Gangnam. El pedido para una persona se comprueba a diario.",
+    "note": {
+     "en": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency.",
+     "ja": "非公式の観光情報です。いかなるアーティスト・事務所とも提携・後援関係はありません。",
+     "tw": "非官方旅遊資訊，與任何藝人或經紀公司皆無合作或背書關係。",
+     "cn": "非官方旅游信息，与任何艺人或经纪公司均无合作或背书关系。",
+     "es": "Información turística no oficial. Sin afiliación ni respaldo de ningún artista o agencia."
+    },
+    "noteShort": {
+     "en": "Unofficial · no affiliation",
+     "ja": "非公式 · 提携なし",
+     "tw": "非官方 · 無合作關係",
+     "cn": "非官方 · 无合作关系",
+     "es": "No oficial · sin vínculo"
+    }
    }
   },
   {
@@ -2529,7 +2580,24 @@
    },
    "narrative": {
     "en": "Bupyeong Kkangtong Night Market was featured on VisitKorea's Stray Kids BIAS Busan course (2026); the market remains open. Solo eating and minimum order checked.",
-    "note": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency."
+    "ja": "富平カントン夜市はVisitKoreaのStray Kids「BIAS Busan」コース（2026年）で紹介されました。市場は現在も営業しています。お一人様での食事と最低注文額は確認済みです。",
+    "tw": "富平罐頭夜市曾列入VisitKorea的Stray Kids「BIAS Busan」路線（2026年）；市場目前照常營業。一人用餐與低消已確認。",
+    "cn": "富平罐头夜市曾列入VisitKorea的Stray Kids“BIAS Busan”路线（2026年）；市场目前照常营业。一人用餐与最低消费已确认。",
+    "es": "El mercado nocturno de Bupyeong Kkangtong apareció en la ruta «BIAS Busan» de Stray Kids de VisitKorea (2026); el mercado sigue abierto. Se ha comprobado si se puede comer solo y el pedido mínimo.",
+    "note": {
+     "en": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency.",
+     "ja": "非公式の観光情報です。いかなるアーティスト・事務所とも提携・後援関係はありません。",
+     "tw": "非官方旅遊資訊，與任何藝人或經紀公司皆無合作或背書關係。",
+     "cn": "非官方旅游信息，与任何艺人或经纪公司均无合作或背书关系。",
+     "es": "Información turística no oficial. Sin afiliación ni respaldo de ningún artista o agencia."
+    },
+    "noteShort": {
+     "en": "Unofficial · no affiliation",
+     "ja": "非公式 · 提携なし",
+     "tw": "非官方 · 無合作關係",
+     "cn": "非官方 · 无合作关系",
+     "es": "No oficial · sin vínculo"
+    }
    }
   },
   {
@@ -2583,7 +2651,24 @@
    },
    "narrative": {
     "en": "Gamcheon Culture Village was featured on VisitKorea's Stray Kids BIAS Busan course (2026); the village remains open. Go early to beat the crowds.",
-    "note": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency."
+    "ja": "甘川文化村はVisitKoreaのStray Kids「BIAS Busan」コース（2026年）で紹介されました。村は現在も開かれています。混雑を避けるなら早めに訪れてください。",
+    "tw": "甘川文化村曾列入VisitKorea的Stray Kids「BIAS Busan」路線（2026年）；村落目前照常開放。想避開人潮請早點前往。",
+    "cn": "甘川文化村曾列入VisitKorea的Stray Kids“BIAS Busan”路线（2026年）；村落目前照常开放。想避开人潮请早点前往。",
+    "es": "El pueblo cultural de Gamcheon apareció en la ruta «BIAS Busan» de Stray Kids de VisitKorea (2026); el pueblo sigue abierto. Ve temprano para evitar las aglomeraciones.",
+    "note": {
+     "en": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency.",
+     "ja": "非公式の観光情報です。いかなるアーティスト・事務所とも提携・後援関係はありません。",
+     "tw": "非官方旅遊資訊，與任何藝人或經紀公司皆無合作或背書關係。",
+     "cn": "非官方旅游信息，与任何艺人或经纪公司均无合作或背书关系。",
+     "es": "Información turística no oficial. Sin afiliación ni respaldo de ningún artista o agencia."
+    },
+    "noteShort": {
+     "en": "Unofficial · no affiliation",
+     "ja": "非公式 · 提携なし",
+     "tw": "非官方 · 無合作關係",
+     "cn": "非官方 · 无合作关系",
+     "es": "No oficial · sin vínculo"
+    }
    }
   },
   {
@@ -3680,7 +3765,24 @@
    },
    "narrative": {
     "en": "Home of the RM bench, created through the park's bench adoption program (Visit Seoul).",
-    "note": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency."
+    "ja": "RMのベンチがある場所で、ソウル市観光情報「Visit Seoul」によると公園のベンチ寄付プログラムで設けられました。",
+    "tw": "RM長椅所在地，由公園的長椅認養計畫設置（Visit Seoul）。",
+    "cn": "RM长椅所在地，由公园的长椅认养计划设置（Visit Seoul）。",
+    "es": "Lugar del banco de RM, creado mediante el programa de apadrinamiento de bancos del parque (Visit Seoul).",
+    "note": {
+     "en": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency.",
+     "ja": "非公式の観光情報です。いかなるアーティスト・事務所とも提携・後援関係はありません。",
+     "tw": "非官方旅遊資訊，與任何藝人或經紀公司皆無合作或背書關係。",
+     "cn": "非官方旅游信息，与任何艺人或经纪公司均无合作或背书关系。",
+     "es": "Información turística no oficial. Sin afiliación ni respaldo de ningún artista o agencia."
+    },
+    "noteShort": {
+     "en": "Unofficial · no affiliation",
+     "ja": "非公式 · 提携なし",
+     "tw": "非官方 · 無合作關係",
+     "cn": "非官方 · 无合作关系",
+     "es": "No oficial · sin vínculo"
+    }
    }
   },
   {
@@ -4514,7 +4616,24 @@
    },
    "narrative": {
     "en": "Filming site of BTS's Dear Class of 2020 speech. The indoor half of a rainy-day pilgrimage route.",
-    "note": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency."
+    "ja": "BTS「Dear Class of 2020」スピーチの撮影地。雨の日の聖地巡礼コースのうち、屋内にあたる場所です。",
+    "tw": "BTS「Dear Class of 2020」演講的拍攝地。是雨天朝聖路線中適合室內的一站。",
+    "cn": "BTS“Dear Class of 2020”演讲的拍摄地。是雨天朝圣路线中适合室内的一站。",
+    "es": "Lugar de grabación del discurso «Dear Class of 2020» de BTS. La etapa interior de una ruta de peregrinación para días de lluvia.",
+    "note": {
+     "en": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency.",
+     "ja": "非公式の観光情報です。いかなるアーティスト・事務所とも提携・後援関係はありません。",
+     "tw": "非官方旅遊資訊，與任何藝人或經紀公司皆無合作或背書關係。",
+     "cn": "非官方旅游信息，与任何艺人或经纪公司均无合作或背书关系。",
+     "es": "Información turística no oficial. Sin afiliación ni respaldo de ningún artista o agencia."
+    },
+    "noteShort": {
+     "en": "Unofficial · no affiliation",
+     "ja": "非公式 · 提携なし",
+     "tw": "非官方 · 無合作關係",
+     "cn": "非官方 · 无合作关系",
+     "es": "No oficial · sin vínculo"
+    }
    }
   },
   {
@@ -5699,7 +5818,24 @@
    "photoAuthor": "Michiel1972",
    "narrative": {
     "en": "Songdo Beach was featured on VisitKorea's Stray Kids BIAS Busan course (2026), I.N's hometown course; the beach and cable car remain open.",
-    "note": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency."
+    "ja": "松島海水浴場はVisitKoreaのStray Kids「BIAS Busan」コース（2026年）、I.Nの故郷コースで紹介されました。海水浴場とケーブルカーは現在も利用できます。",
+    "tw": "松島海水浴場曾列入VisitKorea的Stray Kids「BIAS Busan」路線（2026年），也就是I.N的家鄉路線；海水浴場與纜車目前照常開放。",
+    "cn": "松岛海水浴场曾列入VisitKorea的Stray Kids“BIAS Busan”路线（2026年），也就是I.N的家乡路线；海水浴场与缆车目前照常开放。",
+    "es": "La playa de Songdo apareció en la ruta «BIAS Busan» de Stray Kids de VisitKorea (2026), la ruta de la ciudad natal de I.N; la playa y el teleférico siguen abiertos.",
+    "note": {
+     "en": "Unofficial travel information. Not affiliated with or endorsed by any artist or agency.",
+     "ja": "非公式の観光情報です。いかなるアーティスト・事務所とも提携・後援関係はありません。",
+     "tw": "非官方旅遊資訊，與任何藝人或經紀公司皆無合作或背書關係。",
+     "cn": "非官方旅游信息，与任何艺人或经纪公司均无合作或背书关系。",
+     "es": "Información turística no oficial. Sin afiliación ni respaldo de ningún artista o agencia."
+    },
+    "noteShort": {
+     "en": "Unofficial · no affiliation",
+     "ja": "非公式 · 提携なし",
+     "tw": "非官方 · 無合作關係",
+     "cn": "非官方 · 无合作关系",
+     "es": "No oficial · sin vínculo"
+    }
    }
   },
   {

@@ -67,7 +67,7 @@ body.ktb-sd-open{overflow:hidden}
 .ktb-sd-fact .k{display:flex;align-items:center;gap:5px;font-size:10.5px;font-weight:900;letter-spacing:.07em;
   text-transform:uppercase;color:var(--ink3,#7a6f60);margin:0 0 3px}
 .ktb-sd-fact .v{font-size:13.5px;line-height:1.45;color:var(--ink,#2b2620);word-break:keep-all;overflow-wrap:anywhere}
-.ktb-sd-orig{margin:7px 1px 0;font-size:11px;line-height:1.4;color:#948a7c}
+.ktb-sd-orig{margin:7px 1px 0;font-size:12px;line-height:1.45;color:#6f665b}
 
 /* ---- section cards ---- */
 .ktb-sd-sec{background:#fff;border:1px solid var(--line,#ece3d7);border-radius:15px;padding:12px 13px;margin:10px 0 0}
@@ -292,4 +292,5 @@ body.ds-page .ds-sd-feedall:visited{color:var(--ds-coral-deep,#d93b28)}
   .ds-sd-aff{background:#241a15;border-color:#4a3527}
   .ds-sd-aff b,.ktb-sd-head h2,.ktb-sd-sec > h3,.ds-sd-feedsec h3,.ds-sd-feed .fc-nm{color:#f6ece5}
   .ktb-sd-src a,.ktb-sd-near button{color:#cfc0b5;border-color:#3c2f27;background:#221c18}
+  .ktb-sd-orig{color:#b3a696}
 }

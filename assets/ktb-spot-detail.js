@@ -11,7 +11,7 @@
   var L = {
     en: {
       close: 'Close', checked: 'Checked {d}', naver: 'Naver Map', google: 'Google Maps',
-      save: 'Save', saved: 'Saved', tip1: 'In one line', payHow: 'How to pay', brk: 'Break & last order',
+      save: 'Save', saved: 'Saved', tip1: 'In one line', story: 'Story', payHow: 'How to pay', brk: 'Break & last order',
       hours: 'Hours', closed: 'Closed', price: 'Price', subway: 'Subway',
       origin: 'Operator wording (Korean) shown as published.',
       payment: 'Payment', solo: 'Eating alone', peak: 'Busy times', photo: 'Photo spot',
@@ -27,7 +27,7 @@
     },
     ja: {
       close: '閉じる', checked: '確認済み {d}', naver: 'ネイバーマップ', google: 'Googleマップ',
-      save: '保存', saved: '保存済み', tip1: 'ひとことで', payHow: '支払い方法', brk: '休憩・ラストオーダー',
+      save: '保存', saved: '保存済み', tip1: 'ひとことで', story: 'ストーリー', payHow: '支払い方法', brk: '休憩・ラストオーダー',
       hours: '営業時間', closed: '休み', price: '価格', subway: '地下鉄',
       origin: '掲載元の韓国語原文をそのまま表示しています。',
       payment: '支払い', solo: 'おひとり様', peak: '混雑', photo: '撮影スポット',
@@ -43,7 +43,7 @@
     },
     zh: {
       close: '關閉', checked: '已確認 {d}', naver: 'Naver 地圖', google: 'Google 地圖',
-      save: '收藏', saved: '已收藏', tip1: '一句話', payHow: '付款方式', brk: '休息・最後點餐',
+      save: '收藏', saved: '已收藏', tip1: '一句話', story: '故事', payHow: '付款方式', brk: '休息・最後點餐',
       hours: '營業時間', closed: '公休', price: '價格', subway: '地鐵',
       origin: '以下為業者公布的韓文原文，照原樣呈現。',
       payment: '付款', solo: '一人用餐', peak: '人潮', photo: '拍照點',
@@ -59,7 +59,7 @@
     },
     cn: {
       close: '关闭', checked: '已核实 {d}', naver: 'Naver 地图', google: 'Google 地图',
-      save: '收藏', saved: '已收藏', tip1: '一句话', payHow: '付款方式',
+      save: '收藏', saved: '已收藏', tip1: '一句话', story: '故事', payHow: '付款方式',
       hours: '营业时间', closed: '休息日', price: '价格', subway: '地铁',
       origin: '以下为商家公布的韩文原文，按原样呈现。',
       brk: '休息・最后点餐',
@@ -76,7 +76,7 @@
     },
     es: {
       close: 'Cerrar', checked: 'Verificado {d}', naver: 'Mapa Naver', google: 'Google Maps',
-      save: 'Guardar', saved: 'Guardado', tip1: 'En una línea', payHow: 'Cómo pagar', brk: 'Pausa y último pedido',
+      save: 'Guardar', saved: 'Guardado', tip1: 'En una línea', story: 'Historia', payHow: 'Cómo pagar', brk: 'Pausa y último pedido',
       hours: 'Horario', closed: 'Cierra', price: 'Precio', subway: 'Metro',
       origin: 'Texto del operador en coreano, tal como se publica.',
       payment: 'Pago', solo: 'Comer solo', peak: 'Afluencia', photo: 'Foto',
@@ -226,6 +226,12 @@
   }
   /* true when what the reader sees came from a translated slot — then the KR
      mark and the "operator wording" caption would be wrong. */
+  /* a plain string, or a {en, ja, tw, cn, es} dictionary (spots.json narrative) */
+  function narrText(v, k) {
+    if (!v) return '';
+    if (typeof v === 'string') return v;
+    return v[k] || v.en || '';
+  }
   function translated(v) {
     if (!v || typeof v !== 'object') return false;
     var ks = NAME_KEY[lang()] || NAME_KEY.en;
@@ -525,10 +531,13 @@
     out += affBlock(s);
 
     /* 2026-12-16 idol-story tag (A-grade 8 places): one factual line plus the
-       unofficial note, EN only until ja/tw get their own wording. */
-    var narr = (lg === 'en' && s.narrative && s.narrative.en) ? s.narrative : null;
-    if (narr) {
-      out += '<div class="ktb-sd-oneline"><b>Story</b>' + esc(narr.en) +
+       unofficial note. 2026-12-17: the story and the note read in all five
+       languages (spots.json stores Traditional under 'tw'; the sheet's lang()
+       is 'zh' for it). */
+    var nk = lg === 'zh' ? 'tw' : lg;
+    var narr = s.narrative ? { text: narrText(s.narrative, nk), note: narrText(s.narrative.note, nk) } : null;
+    if (narr && narr.text) {
+      out += '<div class="ktb-sd-oneline"><b>' + esc(T('story')) + '</b>' + esc(narr.text) +
         (narr.note ? '<p class="ktb-sd-orig">' + esc(narr.note) + '</p>' : '') + '</div>';
     }
 

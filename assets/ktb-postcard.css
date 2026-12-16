@@ -59,6 +59,32 @@
   cursor:pointer;-webkit-tap-highlight-color:transparent}
 .ktb-pc-ratio button[aria-pressed="true"]{background:#f0643c;color:#fff}
 
+/* ---- special designs: unlocked by the first save/share (2026-12-17) ---- */
+.ktb-pc-skins-h{display:flex;align-items:baseline;gap:8px;margin:2px 2px 6px}
+.ktb-pc-skins-h b{font-size:12px;font-weight:800;color:#5c4a41}
+.ktb-pc-skins-h span{margin-left:auto;font-size:11px;font-weight:800;color:#b4532c}
+.ktb-pc-skins{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none;margin:0 -12px 8px;padding:0}
+.ktb-pc-skins::-webkit-scrollbar{display:none}
+.ktb-pc-skins-in{display:flex;align-items:flex-start;gap:8px;padding:2px 12px 6px;width:max-content}
+.ktb-pc-sk{position:relative;flex:0 0 auto;width:72px;appearance:none;border:0;background:transparent;
+  padding:0;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer;
+  -webkit-tap-highlight-color:transparent}
+.ktb-pc-sk-cv{display:block;width:62px;height:83px;border-radius:10px;background:#fff;border:1.5px solid #f3e2d9;
+  box-shadow:0 2px 7px rgba(74,48,36,.10)}
+.ktb-pc-sk.is-on .ktb-pc-sk-cv{border-color:#f0643c;
+  box-shadow:0 0 0 2px rgba(240,100,60,.22),0 2px 7px rgba(74,48,36,.12)}
+.ktb-pc-sk.is-locked .ktb-pc-sk-cv{opacity:.62;filter:saturate(.75)}
+.ktb-pc-sk-lb{font-size:9.5px;font-weight:800;line-height:1.12;color:#7a6e68;text-align:center;
+  letter-spacing:-.02em;max-width:72px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;
+  -webkit-box-orient:vertical}
+.ktb-pc-sk.is-on .ktb-pc-sk-lb{color:#d93b28}
+.ktb-pc-sk-lock{position:absolute;top:41px;left:50%;transform:translate(-50%,-50%);
+  width:26px;height:26px;border-radius:50%;background:rgba(46,42,38,.70);color:#fff;
+  display:grid;place-items:center;pointer-events:none}
+.ktb-pc-sk-lock svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ktb-pc-sk:active .ktb-pc-sk-cv{transform:scale(.97)}
+
 /* ---- sticker tray: one horizontal line, never a second row of height ---- */
 .ktb-pc-tray-h{display:flex;align-items:baseline;gap:8px;margin:2px 2px 6px}
 .ktb-pc-tray-h b{font-size:12px;font-weight:800;color:#5c4a41}
@@ -103,4 +129,7 @@
   .ktb-pc-btn.is-on{background:#3a2119;border-color:#f0643c;color:#ffb59f}
   .ktb-pc-note,.ktb-pc-tray-h span{color:#a89a8f}
   .ktb-pc-prev img{box-shadow:0 8px 22px rgba(0,0,0,.5)}
+  .ktb-pc-skins-h b{color:#f1e6de}
+  .ktb-pc-sk-cv{background:#221c18;border-color:#3c2f27}
+  .ktb-pc-sk-lb{color:#bda79c}
 }

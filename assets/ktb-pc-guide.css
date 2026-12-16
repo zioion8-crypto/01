@@ -1,0 +1,20 @@
+/* KTB photo postcard guide (2026-12-17, #116719) — the one light line at the
+   top of the homes and /hub/nearby/ that leads a first-time visitor to the
+   photo postcard. Pure CSS on a plain anchor, so it also reads with no script. */
+
+.ktb-pcg{display:flex;align-items:center;gap:8px;margin:8px 0 10px;padding:9px 12px;
+  border:1px solid #f3d8c9;border-radius:12px;
+  background:linear-gradient(90deg,#fff8f3,#fff0e7);color:#8a3c21;
+  font-size:12.8px;font-weight:800;line-height:1.25;letter-spacing:-.01em;
+  text-decoration:none;-webkit-tap-highlight-color:transparent}
+.ktb-pcg:active{background:#ffe7da}
+.ktb-pcg:focus-visible{outline:2px solid #d93b28;outline-offset:2px}
+.ktb-pcg .ktb-pcg-ic{flex:0 0 auto;font-size:15px;line-height:1}
+.ktb-pcg .ktb-pcg-t{flex:1 1 auto;min-width:0}
+.ktb-pcg .ktb-pcg-go{flex:0 0 auto;color:#d93b28;font-weight:900;font-size:14px;line-height:1}
+@media (prefers-color-scheme:dark){
+  .ktb-pcg{background:linear-gradient(90deg,#2a1e17,#2f2119);border-color:#5a3a2a;color:#ffc2a8}
+  .ktb-pcg:active{background:#3a271d}
+  .ktb-pcg .ktb-pcg-go{color:#ff9d7f}
+}
+@media (max-width:340px){.ktb-pcg{font-size:11.8px;padding:8px 10px;gap:6px}}

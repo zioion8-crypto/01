@@ -45,6 +45,11 @@
       noteFail: 'Could not read that photo. Try another one.',
       prevAlt: 'Your postcard preview',
       close: 'Close',
+      skins: 'Special designs', skinClassic: 'Classic', skinFilm: 'Vintage film',
+      skinGold: 'Gold city stamp', skinHangul: 'Hangul calligraphy',
+      skinsHintLocked: '\uD83D\uDD12 Share once to unlock', skinsHintOpen: 'Unlocked \u2713',
+      noteLocked: 'Save or share once to unlock the 3 special designs.',
+      noteUnlocked: '3 special designs unlocked \u2014 pick one!',
       s_flag: 'Taegukgi', s_seori: 'Seori',
       s_namsan: 'N Seoul Tower', s_hanok: 'Hanok roof', s_tteok: 'Tteokbokki',
       s_cafe: 'Seoul cafe', s_2026: '2026',
@@ -61,6 +66,11 @@
       noteFail: 'この写真を読み込めませんでした。別の写真をお試しください。',
       prevAlt: 'ポストカードのプレビュー',
       close: '閉じる',
+      skins: 'スペシャルデザイン', skinClassic: 'クラシック', skinFilm: 'ヴィンテージフィルム',
+      skinGold: '金の街スタンプ', skinHangul: 'ハングル書道',
+      skinsHintLocked: '\uD83D\uDD12 1回シェアで解放', skinsHintOpen: '解放済み \u2713',
+      noteLocked: '保存かシェアを1回すると、スペシャルデザイン3種が解放されます。',
+      noteUnlocked: 'スペシャルデザイン3種を解放しました！',
       s_flag: '太極旗', s_seori: 'ソリ',
       s_namsan: 'Nソウルタワー', s_hanok: '韓屋の瓦', s_tteok: 'トッポッキ',
       s_cafe: 'ソウルカフェ', s_2026: '2026',
@@ -77,6 +87,11 @@
       noteFail: '讀不到這張照片，請換一張。',
       prevAlt: '明信片預覽',
       close: '關閉',
+      skins: '特別設計', skinClassic: '經典', skinFilm: '復古底片',
+      skinGold: '金色城市章', skinHangul: '韓文書法',
+      skinsHintLocked: '\uD83D\uDD12 分享一次解鎖', skinsHintOpen: '已解鎖 \u2713',
+      noteLocked: '儲存或分享一次，即可解鎖3款特別設計。',
+      noteUnlocked: '已解鎖3款特別設計，選一款試試！',
       s_flag: '太極旗', s_seori: '서리',
       s_namsan: '南山塔', s_hanok: '韓屋屋瓦', s_tteok: '辣炒年糕',
       s_cafe: '首爾咖啡', s_2026: '2026',
@@ -93,6 +108,11 @@
       noteFail: '读不到这张照片，请换一张。',
       prevAlt: '明信片预览',
       close: '关闭',
+      skins: '特别设计', skinClassic: '经典', skinFilm: '复古胶片',
+      skinGold: '金色城市章', skinHangul: '韩文书法',
+      skinsHintLocked: '\uD83D\uDD12 分享一次解锁', skinsHintOpen: '已解锁 \u2713',
+      noteLocked: '保存或分享一次，即可解锁3款特别设计。',
+      noteUnlocked: '已解锁3款特别设计，选一款试试！',
       s_flag: '太极旗', s_seori: '서리',
       s_namsan: '南山塔', s_hanok: '韩屋屋瓦', s_tteok: '辣炒年糕',
       s_cafe: '首尔咖啡', s_2026: '2026',
@@ -109,6 +129,11 @@
       noteFail: 'No se pudo leer esa foto. Prueba con otra.',
       prevAlt: 'Vista previa de tu postal',
       close: 'Cerrar',
+      skins: 'Diseños especiales', skinClassic: 'Clásico', skinFilm: 'Cinta vintage',
+      skinGold: 'Sello dorado', skinHangul: 'Caligrafía hangul',
+      skinsHintLocked: '\uD83D\uDD12 Comparte 1 vez', skinsHintOpen: 'Desbloqueado \u2713',
+      noteLocked: 'Guarda o comparte una vez para desbloquear los 3 diseños especiales.',
+      noteUnlocked: '¡3 diseños especiales desbloqueados! Elige uno.',
       s_flag: 'Taegukgi', s_seori: 'Seori',
       s_namsan: 'Torre N', s_hanok: 'Tejado hanok', s_tteok: 'Tteokbokki',
       s_cafe: 'Café de Seúl', s_2026: '2026',
@@ -135,9 +160,23 @@
     { x: 0.088, y: 0.922, rot: -6 }    /* bottom-left */
   ];
 
+  /* 2026-12-17 — one-share reward (#116719). The first save/share unlocks the
+     three special design skins for good (this browser only, localStorage; no
+     server, no account). Before that they show as previews with a lock. */
+  var KEY_REWARD = 'ktb.postcard.reward.v1';
+  var SKINS = [
+    { id: 'classic', lk: 'skinClassic' },
+    { id: 'film', lk: 'skinFilm' },
+    { id: 'gold', lk: 'skinGold' },
+    { id: 'hangul', lk: 'skinHangul' }
+  ];
+  function skinsUnlocked() {
+    try { return localStorage.getItem(KEY_REWARD) === '1'; } catch (e) { return false; }
+  }
+
   var state = {
     open: false, lang: 'en', ratio: '3x4', type: 'place_b', spot: null,
-    photo: null, placeImg: null, active: [], seq: 0
+    photo: null, placeImg: null, active: [], seq: 0, skin: 'classic'
   };
   var cvs = null, ctx = null, el = null, objUrl = null, lastBlob = null,
     seoriImg = null, renderT = null, genKey = '', lastFocus = null;
@@ -611,32 +650,37 @@
     return { W: W, H: H, m: m, x: m, y: m, w: W - 2 * m, h: bottom - m, bottom: bottom };
   }
 
+  /* the photo (or the peach gradient when there is none) cover-cropped into a
+     rectangle; shared by the classic card and the three special design skins */
+  function drawPhotoInto(g, x, y, w, h, img) {
+    if (img) {
+      var iw = img.naturalWidth || img.width, ih = img.naturalHeight || img.height;
+      if (iw && ih) {
+        var s = Math.max(w / iw, h / ih);
+        var dw = iw * s, dh = ih * s;
+        var dx = x + (w - dw) / 2;
+        /* a face sits a little above the middle, so the crop leans that way */
+        var dy = y + (h - dh) * 0.42;
+        if (dy > y) dy = y;
+        if (dy + dh < y + h) dy = y + h - dh;
+        g.drawImage(img, dx, dy, dw, dh);
+      }
+    } else {
+      var gr = g.createLinearGradient(x, y, x + w, y + h);
+      gr.addColorStop(0, '#ffe9dc'); gr.addColorStop(0.55, '#ffd5c0'); gr.addColorStop(1, '#f9b79c');
+      g.fillStyle = gr; g.fillRect(x, y, w, h);
+      g.beginPath(); g.arc(x + w * 0.74, y + h * 0.22, w * 0.30, 0, Math.PI * 2);
+      g.fillStyle = 'rgba(255,255,255,.34)'; g.fill();
+      g.beginPath(); g.arc(x + w * 0.18, y + h * 0.88, w * 0.34, 0, Math.PI * 2);
+      g.fillStyle = 'rgba(255,255,255,.16)'; g.fill();
+    }
+  }
+
   function drawPhoto(g, L) {
     var r = Math.round(L.w * 0.035);
     g.save();
     rr(g, L.x, L.y, L.w, L.h, r); g.clip();
-    var img = state.photo || state.placeImg;
-    if (img) {
-      var iw = img.naturalWidth || img.width, ih = img.naturalHeight || img.height;
-      if (iw && ih) {
-        var s = Math.max(L.w / iw, L.h / ih);
-        var dw = iw * s, dh = ih * s;
-        var dx = L.x + (L.w - dw) / 2;
-        /* a face sits a little above the middle, so the crop leans that way */
-        var dy = L.y + (L.h - dh) * 0.42;
-        if (dy > L.y) dy = L.y;
-        if (dy + dh < L.y + L.h) dy = L.y + L.h - dh;
-        g.drawImage(img, dx, dy, dw, dh);
-      }
-    } else {
-      var gr = g.createLinearGradient(L.x, L.y, L.x + L.w, L.y + L.h);
-      gr.addColorStop(0, '#ffe9dc'); gr.addColorStop(0.55, '#ffd5c0'); gr.addColorStop(1, '#f9b79c');
-      g.fillStyle = gr; g.fillRect(L.x, L.y, L.w, L.h);
-      g.beginPath(); g.arc(L.x + L.w * 0.74, L.y + L.h * 0.22, L.w * 0.30, 0, Math.PI * 2);
-      g.fillStyle = 'rgba(255,255,255,.34)'; g.fill();
-      g.beginPath(); g.arc(L.x + L.w * 0.18, L.y + L.h * 0.88, L.w * 0.34, 0, Math.PI * 2);
-      g.fillStyle = 'rgba(255,255,255,.16)'; g.fill();
-    }
+    drawPhotoInto(g, L.x, L.y, L.w, L.h, state.photo || state.placeImg);
     g.restore();
   }
 
@@ -703,6 +747,232 @@
     spaced(g, 'koreatravelbible.com', L.W / 2, domY, 1.7);
   }
 
+  /* ------------------------------------------------------ special design skins
+     2026-12-17 (#116719): three designs unlocked by the first share. Design
+     skins, not character art — a vintage film print, a gold city stamp and a
+     Korean calligraphy stamp — so they read well to a first-time visitor who
+     does not know Seori yet. Each still carries the photo, the place, the
+     city, the date and koreatravelbible.com. */
+  function goldFill(g, x0, y0, x1, y1) {
+    var gr = g.createLinearGradient(x0, y0, x1, y1);
+    gr.addColorStop(0, '#f9e9b4'); gr.addColorStop(0.3, '#d8b157');
+    gr.addColorStop(0.52, '#fdf1c6'); gr.addColorStop(0.76, '#c99c3d'); gr.addColorStop(1, '#ecd48a');
+    return gr;
+  }
+
+  function drawFilmCard(g, W, H) {
+    var bg = g.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, '#f6eee0'); bg.addColorStop(1, '#ece0cb');
+    g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    g.fillStyle = 'rgba(110,88,62,.07)';
+    for (var i = 0; i < 260; i++) g.fillRect((i * 197) % W, (i * 389) % H, 2, 2);
+    /* the paper print */
+    var fx = 44, fy = 42, fw = W - 88, fh = H - 88;
+    g.save(); shadow(g, 34, 14, 0.22); rr(g, fx, fy, fw, fh, 24); g.fillStyle = '#fffdf7'; g.fill(); g.restore();
+    /* the film gate with its sprocket holes */
+    var pad = 38, px = fx + pad, py = fy + pad, pw = fw - pad * 2;
+    var capH = H === 1920 ? 480 : 370;
+    var ph = fh - pad * 2 - capH;
+    g.save(); shadow(g, 16, 7, 0.28); rr(g, px, py, pw, ph, 16); g.fillStyle = '#211b17'; g.fill(); g.restore();
+    g.fillStyle = '#f6eee0';
+    for (var hy = py + 28; hy < py + ph - 34; hy += 48) {
+      rr(g, px + 8, hy, 13, 25, 4); g.fill();
+      rr(g, px + pw - 21, hy, 13, 25, 4); g.fill();
+    }
+    var border = 32, ix = px + border, iy = py + 20, iw = pw - border * 2, ih = ph - 40;
+    g.save(); rr(g, ix, iy, iw, ih, 8); g.clip();
+    drawPhotoInto(g, ix, iy, iw, ih, state.photo || state.placeImg);
+    g.fillStyle = 'rgba(213,162,106,.16)'; g.fillRect(ix, iy, iw, ih);
+    var vg = g.createRadialGradient(ix + iw * 0.5, iy + ih * 0.46, iw * 0.24, ix + iw * 0.5, iy + ih * 0.5, iw * 0.8);
+    vg.addColorStop(0, 'rgba(38,22,8,0)'); vg.addColorStop(1, 'rgba(38,22,8,.34)');
+    g.fillStyle = vg; g.fillRect(ix, iy, iw, ih);
+    /* the orange film date stamp, bottom-right of the frame */
+    var stamp = today().slice(2).replace(/\./g, ' ');
+    g.font = '700 ' + Math.round(iw * 0.045) + 'px "Courier New", Courier, monospace';
+    g.textAlign = 'right'; g.textBaseline = 'bottom';
+    g.fillStyle = 'rgba(255,132,52,.92)';
+    g.fillText(stamp, ix + iw - 22, iy + ih - 18);
+    g.restore();
+    drawStickers(g, { W: W, H: H, x: ix, y: iy, w: iw, h: ih, bottom: iy + ih });
+    /* caption on the polaroid margin */
+    var name = spotName(), kr = String((state.spot && state.spot.kr) || '');
+    var hasKr = !!kr && kr !== name;
+    var size = 56;
+    g.textAlign = 'left'; g.textBaseline = 'top';
+    g.font = '700 ' + size + 'px "Courier New", Courier, monospace, ' + FONT;
+    while (g.measureText(name).width > pw && size > 28) {
+      size -= 2; g.font = '700 ' + size + 'px "Courier New", Courier, monospace, ' + FONT;
+    }
+    var inkH = Math.round(size * 1.2) + (hasKr ? 36 : 0) + 52;
+    var y0 = py + ph + Math.max(34, Math.round((capH - inkH) * 0.34));
+    g.fillStyle = '#2e2a26'; g.fillText(name, px, y0);
+    var yy = y0 + Math.round(size * 1.2) + 4;
+    if (hasKr) { g.font = '700 26px ' + FONT; g.fillStyle = '#9b8671'; g.fillText(kr, px, yy); yy += 34; }
+    g.font = 'italic 700 31px "Bradley Hand", "Segoe Print", "Comic Sans MS", cursive, ' + FONT;
+    g.fillStyle = '#8a735d'; g.fillText(cityName() + '  \u00b7  ' + today(), px, yy + 10);
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.font = '700 21px "Courier New", Courier, monospace';
+    g.fillStyle = '#b29a7f';
+    spaced(g, 'koreatravelbible.com', W / 2, fy + fh - 42, 2);
+  }
+
+  function drawGoldStamp(g, cx, cy, d, code) {
+    var R = d / 2;
+    g.save(); g.translate(cx, cy); g.rotate(-8 * Math.PI / 180);
+    g.shadowColor = 'rgba(245,214,120,.4)'; g.shadowBlur = R * 0.28;
+    g.beginPath(); g.arc(0, 0, R * 0.96, 0, Math.PI * 2);
+    g.fillStyle = 'rgba(20,16,12,.88)'; g.fill();
+    g.shadowColor = 'transparent'; g.shadowBlur = 0;
+    var gg = goldFill(g, -R, -R, R, R);
+    g.strokeStyle = gg; g.lineWidth = R * 0.07;
+    g.beginPath(); g.arc(0, 0, R * 0.90, 0, Math.PI * 2); g.stroke();
+    g.lineWidth = R * 0.03;
+    g.beginPath(); g.arc(0, 0, R * 0.745, 0, Math.PI * 2); g.stroke();
+    star4(g, -R * 0.815, 0, R * 0.062, gg);
+    star4(g, R * 0.815, 0, R * 0.062, gg);
+    var size = R * 0.40;
+    g.font = '800 ' + Math.round(size) + 'px ' + FONT;
+    while (g.measureText(code).width > R * 1.22 && size > R * 0.16) {
+      size -= 1; g.font = '800 ' + Math.round(size) + 'px ' + FONT;
+    }
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillStyle = gg;
+    g.fillText(code, 0, -R * 0.14);
+    g.font = '800 ' + Math.round(R * 0.15) + 'px ' + FONT;
+    spaced(g, 'KOREA', 0, R * 0.40, R * 0.045);
+    g.restore();
+  }
+
+  function drawGoldCard(g, W, H) {
+    var bg = g.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0, '#1a1512'); bg.addColorStop(0.5, '#2a2118'); bg.addColorStop(1, '#15110e');
+    g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    var rg = g.createRadialGradient(W * 0.5, H * 0.3, 40, W * 0.5, H * 0.3, W * 0.78);
+    rg.addColorStop(0, 'rgba(222,182,96,.16)'); rg.addColorStop(1, 'rgba(222,182,96,0)');
+    g.fillStyle = rg; g.fillRect(0, 0, W, H);
+    g.strokeStyle = goldFill(g, 0, 0, W, H); g.lineWidth = 4;
+    rr(g, 36, 36, W - 72, H - 72, 26); g.stroke();
+    g.lineWidth = 1.6; rr(g, 52, 52, W - 104, H - 104, 18); g.stroke();
+    var px = 84, py = 88, pw = W - 168;
+    var bottom = Math.round(H * (H === 1920 ? 0.675 : 0.71));
+    var ph = bottom - py;
+    g.save(); shadow(g, 26, 12, 0.45); rr(g, px, py, pw, ph, 18); g.fillStyle = '#0f0c0a'; g.fill(); g.restore();
+    g.save(); rr(g, px, py, pw, ph, 18); g.clip();
+    drawPhotoInto(g, px, py, pw, ph, state.photo || state.placeImg);
+    g.fillStyle = 'rgba(212,166,80,.10)'; g.fillRect(px, py, pw, ph);
+    var vg = g.createRadialGradient(px + pw / 2, py + ph * 0.45, pw * 0.26, px + pw / 2, py + ph * 0.5, pw * 0.78);
+    vg.addColorStop(0, 'rgba(15,10,4,0)'); vg.addColorStop(1, 'rgba(15,10,4,.32)');
+    g.fillStyle = vg; g.fillRect(px, py, pw, ph);
+    g.restore();
+    g.strokeStyle = goldFill(g, px, py, px + pw, py + ph); g.lineWidth = 3;
+    rr(g, px + 1.5, py + 1.5, pw - 3, ph - 3, 18); g.stroke();
+    drawStickers(g, { W: W, H: H, x: px, y: py, w: pw, h: ph, bottom: py + ph });
+    /* the city stamp sits right of the band */
+    var sr = H === 1920 ? 142 : 132;
+    var sx = px + pw - sr - 10, sy = bottom + (H === 1920 ? 250 : 208);
+    drawGoldStamp(g, sx, sy, sr * 2, cityCode());
+    var maxW = pw - sr * 2 - 34;
+    var name = spotName(), kr = String((state.spot && state.spot.kr) || '');
+    var size = 54;
+    g.textAlign = 'left'; g.textBaseline = 'top';
+    g.font = '800 ' + size + 'px ' + FONT;
+    while (g.measureText(name).width > maxW && size > 26) { size -= 2; g.font = '800 ' + size + 'px ' + FONT; }
+    var y0 = bottom + (H === 1920 ? 84 : 60);
+    g.fillStyle = goldFill(g, px, y0, px + maxW, y0 + size);
+    g.fillText(name, px, y0);
+    var y = y0 + Math.round(size * 1.18) + 10;
+    if (kr && kr !== name) {
+      g.font = '700 24px ' + FONT;
+      g.fillStyle = 'rgba(218,196,144,.86)';
+      g.fillText(kr, px, y);
+      y += 34;
+    }
+    g.font = '700 28px ' + FONT;
+    g.fillStyle = 'rgba(228,206,156,.94)';
+    g.fillText(cityName() + '   \u00b7   ' + today(), px, y + 6);
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.font = '700 21px ' + FONT;
+    g.fillStyle = 'rgba(208,180,118,.80)';
+    spaced(g, 'koreatravelbible.com', W / 2, H - 62, 2);
+  }
+
+  function drawHangulCard(g, W, H) {
+    g.fillStyle = '#faf4e8'; g.fillRect(0, 0, W, H);
+    /* hanji fibres */
+    g.strokeStyle = 'rgba(166,132,88,.11)'; g.lineWidth = 2;
+    for (var i = 0; i < 44; i++) {
+      var yy = (i * 137 + 19) % H;
+      g.beginPath(); g.moveTo(0, yy);
+      g.bezierCurveTo(W * 0.3, yy + 9, W * 0.7, yy - 9, W, yy + 4); g.stroke();
+    }
+    var L = layout(W, H);
+    var rad = Math.round(L.w * 0.035);
+    g.save(); shadow(g, 22, 10, 0.14); rr(g, L.x, L.y, L.w, L.h, rad); g.fillStyle = '#fff'; g.fill(); g.restore();
+    g.save(); rr(g, L.x, L.y, L.w, L.h, rad); g.clip();
+    drawPhotoInto(g, L.x, L.y, L.w, L.h, state.photo || state.placeImg);
+    g.fillStyle = 'rgba(244,226,196,.08)'; g.fillRect(L.x, L.y, L.w, L.h);
+    g.restore();
+    g.strokeStyle = 'rgba(46,38,30,.22)'; g.lineWidth = 3;
+    rr(g, L.x, L.y, L.w, L.h, rad); g.stroke();
+    drawStickers(g, L);
+    /* the calligraphy stamp: city + 여행, written down the right of the band */
+    var words = { Seoul: '\uC11C\uC6B8\uC5EC\uD589', Busan: '\uBD80\uC0B0\uC5EC\uD589', Jeju: '\uC81C\uC8FC\uC5EC\uD589' };
+    var word = words[cityOf()] || '\uD55C\uAD6D\uC5EC\uD589';
+    var chars = word.split('');
+    var domY = H - (H === 1920 ? 96 : 56);
+    var room = domY - 30 - L.bottom;
+    var cs = Math.min(96, Math.max(54, Math.floor((room - 26) / chars.length / 0.96)));
+    var step = Math.round(cs * 0.96);
+    var totalH = step * chars.length;
+    var cy0 = L.bottom + Math.max(26, Math.round((room - totalH) / 2));
+    var cx = L.x + L.w - cs * 0.72;
+    g.save();
+    g.translate(cx, cy0); g.rotate(-0.03);
+    g.textAlign = 'center'; g.textBaseline = 'top';
+    g.font = '900 ' + cs + 'px "Nanum Brush Script", "Nanum Myeongjo", "Noto Serif KR", "Noto Serif CJK KR", "Batang", "AppleMyungjo", serif';
+    g.fillStyle = '#231a14';
+    for (var c = 0; c < chars.length; c++) {
+      g.save();
+      g.translate((c % 2 ? 4 : -3), 0); g.rotate(c % 2 ? -0.035 : 0.03);
+      g.fillText(chars[c], 0, c * step);
+      g.restore();
+    }
+    /* ink splashes around the brush work */
+    var spl = [[-cs * 0.56, -6, 0.045], [cs * 0.54, totalH * 0.18, 0.03],
+      [-cs * 0.48, totalH * 0.64, 0.028], [cs * 0.56, totalH * 0.92, 0.05]];
+    g.fillStyle = 'rgba(35,26,20,.66)';
+    spl.forEach(function (sp) { g.beginPath(); g.arc(sp[0], sp[1], cs * sp[2], 0, Math.PI * 2); g.fill(); });
+    g.restore();
+    /* the red seal, stamped over the foot of the writing */
+    var ss = Math.round(cs * 0.60);
+    var sealCX = cx + cs * 0.80, sealCY = cy0 + totalH - cs * 0.08;
+    g.save(); g.translate(sealCX, sealCY); g.rotate(0.06);
+    rr(g, -ss / 2, -ss / 2, ss, ss, Math.round(ss * 0.14)); g.fillStyle = '#be382a'; g.fill();
+    g.fillStyle = '#fff3ea'; g.font = '900 ' + Math.round(ss * 0.42) + 'px ' + FONT;
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText('\uD55C', 0, -ss * 0.20); g.fillText('\uAD6D', 0, ss * 0.22);
+    g.restore();
+    /* place name, left of the calligraphy */
+    var name = spotName(), kr = String((state.spot && state.spot.kr) || '');
+    var hasKr = !!kr && kr !== name;
+    var maxW = L.w - cs * 1.45 - 8;
+    var nsize = 52;
+    g.textAlign = 'left'; g.textBaseline = 'top';
+    g.font = '800 ' + nsize + 'px ' + FONT;
+    while (g.measureText(name).width > maxW && nsize > 26) { nsize -= 2; g.font = '800 ' + nsize + 'px ' + FONT; }
+    var blockH = Math.round(nsize * 1.18) + (hasKr ? 36 : 0) + 52;
+    var y0 = L.bottom + Math.max(26, Math.round((room - blockH) * 0.42));
+    g.fillStyle = C.ink; g.fillText(name, L.x, y0);
+    var y = y0 + Math.round(nsize * 1.18) + 2;
+    if (hasKr) { g.font = '700 24px ' + FONT; g.fillStyle = '#9a8674'; g.fillText(kr, L.x, y); y += 34; }
+    g.font = '700 27px ' + FONT; g.fillStyle = C.ink2;
+    g.fillText(cityName() + '   \u00b7   ' + today(), L.x, y + 12);
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.font = '700 21px ' + FONT;
+    g.fillStyle = C.sand;
+    spaced(g, 'koreatravelbible.com', W / 2, domY, 1.7);
+  }
+
   function renderCard() {
     var H = state.ratio === '9x16' ? 1920 : 1440, W = 1080;
     if (!cvs) { cvs = document.createElement('canvas'); ctx = cvs.getContext('2d'); }
@@ -710,6 +980,9 @@
     var g = ctx;
     g.setTransform(1, 0, 0, 1, 0, 0);
     g.clearRect(0, 0, W, H);
+    if (state.skin === 'film') { drawFilmCard(g, W, H); return cvs; }
+    if (state.skin === 'gold') { drawGoldCard(g, W, H); return cvs; }
+    if (state.skin === 'hangul') { drawHangulCard(g, W, H); return cvs; }
     g.fillStyle = C.cream; g.fillRect(0, 0, W, H);
     var L = layout(W, H);
     g.save();
@@ -747,6 +1020,8 @@
       '<div class="ktb-pc-row" data-pc="useWrap" hidden><button type="button" class="ktb-pc-btn" data-pc="use"><span data-pc="useplace"></span></button></div>' +
       '<div class="ktb-pc-ratio"><button type="button" data-r="3x4" aria-pressed="true" data-pc="r34"></button>' +
       '<button type="button" data-r="9x16" aria-pressed="false" data-pc="r916"></button></div>' +
+      '<div class="ktb-pc-skins-h"><b data-pc="skins"></b><span data-pc="skinsHint"></span></div>' +
+      '<div class="ktb-pc-skins"><div class="ktb-pc-skins-in" data-pc="skinsTray"></div></div>' +
       '<div class="ktb-pc-tray-h"><b data-pc="stick"></b><span data-pc="cap"></span></div>' +
       '<div class="ktb-pc-tray"><div class="ktb-pc-tray-in" data-pc="tray"></div></div>' +
       '<div class="ktb-pc-acts">' +
@@ -764,6 +1039,8 @@
       sheet: back.querySelector('.ktb-pc-sheet'),
       prev: back.querySelector('.ktb-pc-prev'),
       tray: back.querySelector('[data-pc="tray"]'),
+      skinsTray: back.querySelector('[data-pc="skinsTray"]'),
+      skinsHint: back.querySelector('[data-pc="skinsHint"]'),
       useWrap: back.querySelector('[data-pc="useWrap"]'),
       note: back.querySelector('[data-pc="note"]'),
       live: back.querySelector('[data-pc="live"]'),
@@ -791,7 +1068,7 @@
     });
     back.querySelector('[data-pc="save"]').addEventListener('click', save);
     back.querySelector('[data-pc="share"]').addEventListener('click', share);
-    back.querySelector('[data-pc="copy"]').addEventListener('click', copy);
+    back.querySelector('[data-pc="copy"]').addEventListener('click', function () { copy(); });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && !back.hidden) close();
     });
@@ -802,8 +1079,8 @@
       var k = n.getAttribute('data-pc');
       if (k === 'title' || k === 'sub' || k === 'cam' || k === 'gal' || k === 'useplace' ||
         k === 'r34' || k === 'r916' || k === 'stick' || k === 'cap' || k === 'saveLb' ||
-        k === 'shareLb' || k === 'copy') {
-        n.textContent = t({ title: 'title', sub: 'sub', cam: 'cam', gal: 'gal', useplace: 'useplace', r34: 'r34', r916: 'r916', stick: 'stick', cap: 'cap', saveLb: 'save', shareLb: 'share', copy: 'copy' }[k]);
+        k === 'shareLb' || k === 'copy' || k === 'skins') {
+        n.textContent = t({ title: 'title', sub: 'sub', cam: 'cam', gal: 'gal', useplace: 'useplace', r34: 'r34', r916: 'r916', stick: 'stick', cap: 'cap', saveLb: 'save', shareLb: 'share', copy: 'copy', skins: 'skins' }[k]);
       }
     });
     el.back.querySelector('.ktb-pc-x').setAttribute('aria-label', t('close'));
@@ -842,6 +1119,102 @@
     g.restore();
   }
 
+  /* ------------------------------------------------------- the reward shelf */
+  function unlockSkins() {
+    if (skinsUnlocked()) return false;
+    try { localStorage.setItem(KEY_REWARD, '1'); } catch (e) {}
+    buildSkins();
+    track('postcard_reward_unlock', { lang: state.lang });
+    return true;
+  }
+  function buildSkins() {
+    var box = el && el.skinsTray;
+    if (!box) return;
+    var open = skinsUnlocked();
+    box.innerHTML = '';
+    SKINS.forEach(function (sk) {
+      var locked = !open && sk.id !== 'classic';
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'ktb-pc-sk' + (sk.id === 'classic' ? '' : ' ktb-pc-sk--special') +
+        (locked ? ' is-locked' : '') + (state.skin === sk.id ? ' is-on' : '');
+      b.setAttribute('data-sk', sk.id);
+      b.setAttribute('aria-pressed', state.skin === sk.id ? 'true' : 'false');
+      if (locked) b.setAttribute('aria-label', t(sk.lk) + ' \u00b7 ' + t('skinsHintLocked'));
+      var c = document.createElement('canvas');
+      c.width = 132; c.height = 176; c.className = 'ktb-pc-sk-cv';
+      drawSkinThumb(c, sk.id);
+      b.appendChild(c);
+      var lb = document.createElement('span'); lb.className = 'ktb-pc-sk-lb';
+      lb.textContent = t(sk.lk);
+      b.appendChild(lb);
+      if (locked) {
+        var lk = document.createElement('span'); lk.className = 'ktb-pc-sk-lock'; lk.setAttribute('aria-hidden', 'true');
+        lk.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.4"/><path d="M8.2 10.5V8a3.8 3.8 0 0 1 7.6 0v2.5"/></svg>';
+        b.appendChild(lk);
+      }
+      b.addEventListener('click', function () {
+        if (!skinsUnlocked() && sk.id !== 'classic') { say(t('noteLocked'), true); return; }
+        if (state.skin === sk.id) return;
+        state.skin = sk.id;
+        buildSkins();
+        say('', false);
+        renderNow(true);
+        track('postcard_skin', { skin: sk.id, lang: state.lang, ratio: state.ratio });
+      });
+      box.appendChild(b);
+    });
+    if (el.skinsHint) el.skinsHint.textContent = open ? t('skinsHintOpen') : t('skinsHintLocked');
+  }
+  /* small preview of each design for the shelf: the same motifs, reduced */
+  function drawSkinThumb(c, id) {
+    var g = c.getContext('2d'), W = c.width, H = c.height;
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    g.clearRect(0, 0, W, H);
+    function photo(x, y, w, h) {
+      var gr = g.createLinearGradient(x, y, x + w, y + h);
+      gr.addColorStop(0, '#ffe6d8'); gr.addColorStop(1, '#f6ad92');
+      g.fillStyle = gr; g.fillRect(x, y, w, h);
+    }
+    if (id === 'classic') {
+      g.fillStyle = '#fff7f2'; g.fillRect(0, 0, W, H);
+      g.save(); rr(g, 10, 10, W - 20, H * 0.64, 7); g.clip(); photo(10, 10, W - 20, H * 0.64); g.restore();
+      g.fillStyle = '#2e2a26'; g.fillRect(12, H * 0.73, W * 0.60, 9);
+      g.fillStyle = '#7a6e68'; g.fillRect(12, H * 0.82, W * 0.40, 6);
+      g.fillStyle = '#c4ac9d'; g.fillRect(W * 0.3, H - 14, W * 0.4, 4);
+    } else if (id === 'film') {
+      g.fillStyle = '#f2e9d9'; g.fillRect(0, 0, W, H);
+      g.fillStyle = '#fffdf7'; rr(g, 7, 7, W - 14, H - 14, 7); g.fill();
+      g.fillStyle = '#211b17'; rr(g, 17, 17, W - 34, H * 0.60, 5); g.fill();
+      g.fillStyle = '#fffdf7';
+      for (var y = 22; y < 17 + H * 0.60 - 9; y += 13) { g.fillRect(21, y, 5, 7); g.fillRect(W - 26, y, 5, 7); }
+      photo(28, 24, W - 56, H * 0.60 - 14);
+      g.fillStyle = '#8a735d'; g.font = 'italic 700 13px "Courier New", monospace';
+      g.fillText('Seoul 26', 18, H - 16);
+    } else if (id === 'gold') {
+      g.fillStyle = '#1c1612'; g.fillRect(0, 0, W, H);
+      g.strokeStyle = goldFill(g, 0, 0, W, H); g.lineWidth = 3;
+      rr(g, 7, 7, W - 14, H - 14, 7); g.stroke();
+      photo(18, 18, W - 36, H * 0.55);
+      g.strokeStyle = goldFill(g, 0, 0, W, H); g.lineWidth = 1.6; g.strokeRect(18, 18, W - 36, H * 0.55);
+      g.beginPath(); g.arc(W - 32, H - 46, 20, 0, Math.PI * 2);
+      g.strokeStyle = goldFill(g, W - 52, H - 66, W - 12, H - 26); g.lineWidth = 3; g.stroke();
+      g.beginPath(); g.arc(W - 32, H - 46, 13, 0, Math.PI * 2); g.lineWidth = 1.2; g.stroke();
+      g.fillStyle = goldFill(g, 14, H - 46, W * 0.55, H - 24); g.fillRect(16, H - 46, 38, 7);
+    } else if (id === 'hangul') {
+      g.fillStyle = '#faf4e8'; g.fillRect(0, 0, W, H);
+      g.save(); rr(g, 10, 10, W - 20, H * 0.60, 7); g.clip(); photo(10, 10, W - 20, H * 0.60); g.restore();
+      g.fillStyle = '#231a14';
+      g.font = '900 27px "Nanum Brush Script", "Nanum Myeongjo", "Noto Serif KR", "Batang", serif';
+      g.textAlign = 'center'; g.textBaseline = 'top';
+      g.fillText('\uC11C', W - 32, H * 0.63);
+      g.fillText('\uC6B8', W - 32, H * 0.63 + 26);
+      g.fillStyle = '#be382a'; rr(g, W - 47, H - 32, 20, 20, 3); g.fill();
+      g.fillStyle = '#fff3ea'; g.font = '900 10px ' + FONT; g.textBaseline = 'middle'; g.fillText('\uD55C', W - 37, H - 22);
+      g.fillStyle = '#2e2a26'; g.fillRect(12, H * 0.74, W * 0.42, 7);
+    }
+  }
+
   function toggleSticker(id) {
     var i = state.active.indexOf(id);
     if (i >= 0) state.active.splice(i, 1);
@@ -870,7 +1243,7 @@
   function paint() {
     if (!el || el.back.hidden) return;
     var cv = renderCard();
-    var key = state.seq + '|' + state.ratio;
+    var key = state.seq + '|' + state.ratio + '|' + (state.skin || 'classic');
     if (genKey !== key) { genKey = key; track('postcard_generate', evParams()); }
     if (cv.toBlob) {
       cv.toBlob(function (b) {
@@ -897,7 +1270,7 @@
   }
   function evParams() {
     return {
-      card_type: state.type, ratio: state.ratio,
+      card_type: state.type, ratio: state.ratio, skin: state.skin || 'classic',
       sticker_used: state.active.length ? 'yes' : 'no',
       stickers: state.active.join(',')
     };
@@ -973,12 +1346,13 @@
   function save() {
     track('postcard_save', evParams());
     if (!lastBlob) { say(t('noteFail'), true); return; }
+    var just = unlockSkins();
     if (!isIAB()) {
       var a = document.createElement('a');
       a.href = objUrl; a.download = fileName(); a.rel = 'noopener';
       document.body.appendChild(a); a.click(); a.remove();
     }
-    say(t('note'), false);
+    say(just ? t('noteUnlocked') : t('note'), false);
     el.prev.scrollIntoView({ block: 'center', behavior: 'smooth' });
   }
   function shareText() {
@@ -988,8 +1362,9 @@
   }
   function share() {
     track('postcard_share', evParams());
+    var just = unlockSkins();
     var text = shareText();
-    if (isIAB() || typeof navigator.share !== 'function') { copy(); return; }
+    if (isIAB() || typeof navigator.share !== 'function') { copy(just); return; }
     var file = null;
     try { if (lastBlob) file = new File([lastBlob], fileName(), { type: 'image/png' }); } catch (e) {}
     if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
@@ -997,10 +1372,12 @@
     } else {
       navigator.share({ title: 'Korea Travel Bible', text: text }).catch(function () {});
     }
+    if (just) say(t('noteUnlocked'), false);
   }
-  function copy() {
+  function copy(just) {
+    if (just !== true && just !== false) just = unlockSkins();
     var text = shareText();
-    var done = function () { say(t('noteCopied'), false); };
+    var done = function () { say(just ? t('noteUnlocked') : t('noteCopied'), false); };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { legacyCopy(text); done(); });
     } else { legacyCopy(text); done(); }
@@ -1024,6 +1401,7 @@
     state.lang = normLang(opts.lang || (window.HUB && window.HUB.lang ? window.HUB.lang() : 'en'));
     state.ratio = '3x4';
     state.type = 'place_b';
+    state.skin = 'classic';
     state.photo = null;
     state.active = [];
     state.seq++;
@@ -1031,6 +1409,7 @@
     lastFocus = document.activeElement;
     if (!seoriImg) loadSeori();
     paintLabels();
+    buildSkins();
     buildTray();
     el.prev.innerHTML = '<span class="ktb-pc-st-lb">' + esc(t('title')) + '</span>';
     el.prev.classList.add('is-empty');
@@ -1063,6 +1442,7 @@
     open: open, close: close,
     isOpen: function () { return !!(el && !el.back.hidden); },
     _render: renderCard,
-    _taegeukgi: drawTaegeukgi
+    _taegeukgi: drawTaegeukgi,
+    _skinsUnlocked: skinsUnlocked
   };
 })();
