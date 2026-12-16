@@ -417,7 +417,7 @@ PAGES['en'] = {
         ),
         (
             'Tomorrow, 18 December',
-            'The brewery opens again at 12:00 and the Seoul Plaza ice rink opens at 10:00. The air turns properly cold: 3 °C by day and −3 °C at night, and 1 °C / −5 °C on Saturday, so the evening needs a proper coat.',
+            'The brewery opens again at 12:00, and the air turns properly cold: 3 °C by day and −3 °C at night, so the evening needs a proper coat.',
         ),
         (
             'From 18 December',
@@ -542,11 +542,12 @@ PAGES['en'] = {
     'wx_h': 'Seoul today: drizzle, then a dry grey day, 6 °C',
     'wx_b': (
     (
-    'Drizzle until about 09:00, then dry: 69% in the morning and 0% from 10:00,'
-    '6 °C at its warmest around 15:00, 3 °C before dawn and 4–5 °C after dark,'
-    'clearing to partly cloudy overnight. Friday is dry but colder — 3 °C by day,'
-    '−3 °C at night — and Saturday 1 °C / −5 °C. Sunset 17:15, sunrise 07:40, so'
-    'the lights come on against a dark sky.'
+    (
+    'Drizzle until about 09:00, then dry: 69% in the morning and 0% from 10:00, 6 °C at its '
+    'warmest around 15:00, 3 °C before dawn and 4–5 °C after dark, clearing to partly cloudy '
+    'overnight. Friday is dry but colder — 3 °C by day, −3 °C at night — and Saturday 1 °C / '
+    '−5 °C. Sunset 17:15, sunrise 07:40, so the lights come on against a dark sky.'
+)
 )
     ),
     'act_h': 'Three cases — how they stand now',
@@ -1008,7 +1009,7 @@ PAGES['ja'] = {
         ),
         (
             '明日12月18日',
-            '醸造所は12:00に再開し、ソウル広場のスケートリンクは10:00に開きます。空気は本格的に冷え、日中3℃・夜は氷点下3℃、土曜は1℃／氷点下5℃。夜はしっかりしたコートが要ります。',
+            '醸造所は12:00に再開します。空気は本格的に冷え、日中3℃・夜は氷点下3℃、夜はしっかりしたコートが要ります。',
         ),
         (
             '12月18日から',
@@ -1309,7 +1310,7 @@ PAGES['tw'] = {
         ),
         (
             '明天 12 月 18 日',
-            '釀酒廠 12:00 重開，首爾廣場溜冰場 10:00 開幕。天氣真正轉冷：白天 3°C、夜裡 −3°C，週六 1°C／−5°C，晚上需要厚外套。',
+            '釀酒廠 12:00 重開。天氣真正轉冷：白天 3°C、夜裡 −3°C，晚上需要厚外套。',
         ),
         (
             '12 月 18 日起',
@@ -1599,7 +1600,7 @@ PAGES['cn'] = {
         ),
         (
             '明天 12 月 18 日',
-            '酿酒厂 12:00 重开，首尔广场溜冰场 10:00 开幕。天气真正转冷：白天 3°C、夜里 −3°C，周六 1°C／−5°C，晚上需要厚外套。',
+            '酿酒厂 12:00 重开。天气真正转冷：白天 3°C、夜里 −3°C，晚上需要厚外套。',
         ),
         (
             '12 月 18 日起',
@@ -1956,7 +1957,7 @@ PAGES['es'] = {
         ),
         (
             'Mañana, 18 de diciembre',
-            'La cervecería abre otra vez a las 12:00 y la pista de hielo de la Plaza de Seúl abre a las 10:00. El aire se vuelve frío de verdad: 3 °C de día y −3 °C de noche, y 1 °C / −5 °C el sábado, así que hace falta un abrigo serio.',
+            'La cervecería abre otra vez a las 12:00. El aire se vuelve frío de verdad: 3 °C de día y −3 °C de noche, así que hace falta un abrigo serio.',
         ),
         (
             'Desde el 18 de diciembre',

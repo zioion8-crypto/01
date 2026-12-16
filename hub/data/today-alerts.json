@@ -10,7 +10,7 @@
    "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
    "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
   ],
-  "issueChecked": "2026-12-17 04:26 KST"
+  "issueChecked": "2026-12-17 04:29 KST"
  },
  "freshness": {
   "id": "checked",
