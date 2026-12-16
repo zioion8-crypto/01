@@ -137,6 +137,11 @@ def main() -> int:
                       ("hub/nearby/es/index.html", "es"), ("thanks/index.html", "en")]:
         p = ROOT / rel
         s = p.read_text(encoding="utf-8")
+        # 2026-12-17: the nearby pages' #mappack card already carries the .kml download
+        # button — never put a second .fo-kml block above it (회장님 지적 12-17).
+        if rel.startswith("hub/nearby/") and 'id="mappack"' in s:
+            print("mappack already carries the .kml button:", rel)
+            continue
         m = re.search(r'<div class="nb-kml" data-ktb-pass-kml></div>', s)
         if not m:
             m = re.search(r'<div data-ktb-pass-kml(="open")?[^>]*></div>', s)
