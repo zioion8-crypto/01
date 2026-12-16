@@ -1370,18 +1370,48 @@
     var c = card({ paras: [t('greet')] });
     el.msgs.appendChild(c);
   }
+  /* 2026-12-16 — the badge counts only urgent alerts (priority 0 or
+     below, or starting and ending today), not every live notice; and
+     once the panel has been opened today it stays hidden for the day,
+     so the number reads as "new urgent alerts", not an unread count
+     that never clears. */
+  function urgentAlerts() {
+    var d = todayISO();
+    return activeAlerts().filter(function (a) {
+      var p = typeof a.priority === 'number' ? a.priority : 9;
+      return p <= 0 || (a.from === d && a.to === d);
+    });
+  }
+  function badgeSeenToday() {
+    try { return window.localStorage.getItem('ktbChatSeen') === todayISO(); }
+    catch (e) { return false; }
+  }
+  var ALERTS_TODAY = {
+    en: function (n) { return n + (n === 1 ? ' urgent alert today' : ' urgent alerts today'); },
+    ja: function (n) { return '今日の緊急アラート' + n + '件'; },
+    tw: function (n) { return '今日緊急提醒 ' + n + ' 則'; },
+    cn: function (n) { return '今日紧急提醒 ' + n + ' 条'; },
+    es: function (n) { return n + (n === 1 ? ' aviso urgente hoy' : ' avisos urgentes hoy'); }
+  };
   function paintBadge() {
     if (!el.badge) return;
-    if (!S.spots) { el.badge.hidden = true; return; }
+    var n = S.spots ? urgentAlerts().length : 0;
+    var show = n > 0 && !badgeSeenToday();
+    el.badge.textContent = show ? String(n) : '';
+    el.badge.hidden = !show;
+    if (el.fab) {
+      var label = t('open');
+      if (show) label += ' — ' + (ALERTS_TODAY[L()] || ALERTS_TODAY.en)(n);
+      el.fab.setAttribute('aria-label', label);
+    }
+    if (!S.spots) return;
     var vd = verifiedDate();
     var txt = el.panel.querySelector('#kc-vf-t');
     if (txt) txt.textContent = t('badge') + (vd ? ' · ' + shortDate(vd) : '');
-    var n = activeAlerts().length;
-    el.badge.textContent = n > 0 ? String(n) : '';
-    el.badge.hidden = n <= 0;
   }
   function open() {
     build();
+    try { window.localStorage.setItem('ktbChatSeen', todayISO()); } catch (e) {}
     el.panel.hidden = false;
     document.body.classList.add('kc-open');
     el.fab.setAttribute('aria-expanded', 'true');
