@@ -1184,10 +1184,15 @@ window.KTB_I18N = {
 };
 
 /* ======================================================================
-   2026-11-24 — warmer home copy, the location-safety note used on / and
-   /hub/nearby/, and the real-page preview of the paid packs. Kept in one
-   block so the strings above stay untouched; merged into each language
-   before hub.js reads them.
+   2026-11-24 — warmer home copy and the location-safety note used on / and
+   /hub/nearby/. Kept in one block so the strings above stay untouched;
+   merged into each language before hub.js reads them.
+
+   2026-12-16 (#115752) — the paid-pack strings that used to sit here (the
+   real-page preview captions, the one-time-payment heading and the four
+   "$4.99 / $6.99" checkout lines) were dead: no page has rendered them
+   since the 2026-12-14 free release. Removed so the language file carries
+   only copy that can still appear.
    ====================================================================== */
 (function () {
   var LAYER = {
@@ -1199,26 +1204,6 @@ window.KTB_I18N = {
 
       'safe.t': 'No location sharing needed',
       'safe.b': 'Pick your city and neighbourhood and the list opens at once — no permission pop-up. If you do tap <b>find near me</b>, the coordinates are read once on this device, used only for straight-line distance, and never saved to the browser or to a link.',
-
-      'prev.eyebrow': 'What you get',
-      'prev.h2': 'The paid packs, opened up',
-      'prev.sub': 'These are real pages from the PDF guides we used to sell — not mockups, and every page inside is in English. What they describe is now published on this site and free.',
-      'prev.capGuide': '7-day pass · page 23, as sold — the pages inside are in English',
-      'prev.altGuide': 'A real page from the 55-page Seoul guide, “Getting a table without a number”, with a comparison table of two booking apps.',
-      'prev.capMap': '72-hour pass — all 109 places · page 3, as sold — the pages inside are in English',
-      'prev.altMap': 'A real page from the 72-hour pass — all 109 places: three Seoul places, each with its Korean name and Naver Map and Google Maps buttons.',
-      'up.h3': 'Paid options · one-time payment',
-      'u.map.inc': 'All 109 places in full — the practical entry, the 1/3/7-day route, the 109-pin .kml + 39 cards',
-      'u.guide.inc': '55-page A5 PDF · 2026 winter edition · landing, cards, tables, refunds, 47 places · PDF in English',
-      'u.bundle.inc': 'All 109 places, unlocked for 7 days',
-      'u.kj.inc': '35-page PDF · a 10–14 day route through both countries · ferries, flights, booking order · PDF in English',
-      'u.get': 'Open the instant checkout ↗',
-      'u.getMap': 'Get the 72-hour pass — all 109 places — $4.99 ↗',
-      'u.getKit': 'Get the 7-day pass — all 109 places — $6.99 ↗',
-      'u.note': 'Digital goods sold by Creem. Prices include tax. The file downloads straight after payment; as the checkout says, sales are final — a broken file or a duplicate charge is replaced or refunded within 7 days.',
-      'u.week20': 'One-time payment · tax included',
-      'p.kj.name': 'Korea + Japan 10–14 Day Dual-Trip Pack 2026/27',
-      'p.kj.sub': 'Two countries, one booking sheet — 35-page PDF'
     },
 
     ja: {
@@ -1228,26 +1213,6 @@ window.KTB_I18N = {
 
       'safe.t': '位置情報を共有しなくても使えます',
       'safe.b': '都市とエリアを選べば、その場で一覧が開きます — 許可のポップアップは出ません。<b>近くを探す</b>を押した場合も、座標はこの端末で一度読むだけで、直線距離の計算にだけ使い、ブラウザにもリンクにも保存しません。',
-
-      'prev.eyebrow': '中身の実物',
-      'prev.h2': '有料パックの中は、こんなページです',
-      'prev.sub': '以前販売していたPDFから実際のページをそのまま載せています（モックアップではありません）。<b>中身はすべて英語です。</b>書かれている内容はいま、このサイトで無料で読めます。',
-      'prev.capGuide': '7日パス · 販売中の23ページ目（中身は英語）',
-      'prev.altGuide': '55ページのソウルガイドの実際のページ「番号なしで席を取る」。予約アプリ2つの比較表つき。',
-      'prev.capMap': '109ピンの地図パック · 販売中の3ページ目（中身は英語）',
-      'prev.altMap': '109ピン地図パックの実際のページ。ソウルの3か所を、韓国語名とNaverマップ・Googleマップのボタン付きで掲載。',
-      'up.h3': '有料オプション · 期間パス',
-      'u.map.inc': '全109か所を記事として · 実用情報・1/3/7日動線・109ピン.kml＋韓国語カード39枚',
-      'u.guide.inc': '55ページA5 PDF · 2026冬版 · 入国書類・カード・席・免税・47か所 · PDFは英語',
-      'u.bundle.inc': '全109か所を7日間',
-      'u.kj.inc': '35ページPDF · 2か国10〜14日のルート · フェリー・航空券・予約順 · PDFは英語',
-      'u.get': 'すぐに決済ページへ ↗',
-      'u.getMap': '109地点72時間パスを見る — $4.99 ↗',
-      'u.getKit': '7日パスを見る（全109か所） — $6.99 ↗',
-      'u.note': 'Creem が販売するデジタル商品です。表示価格は税込。支払い後すぐにダウンロードでき、決済画面のとおり返品はできません。ファイル破損・二重請求は7日以内に差し替えまたは返金します。',
-      'u.week20': 'One-time payment · tax included',
-      'p.kj.name': '韓国＋日本 10〜14日 デュアルトリップパック 2026/27',
-      'p.kj.sub': '2か国を1枚の予約表で — 35ページPDF'
     },
 
     zh: {
@@ -1257,26 +1222,6 @@ window.KTB_I18N = {
 
       'safe.t': '不用開定位也能用',
       'safe.b': '直接選城市和區域，清單馬上打開 — 不會跳出權限視窗。就算按下<b>找附近</b>，座標也只在這台裝置上讀一次，只用來算直線距離，不會存進瀏覽器或連結。',
-
-      'prev.eyebrow': '實物內容',
-      'prev.h2': '付費組合裡，就是這些頁面',
-      'prev.sub': '以下是以前販售的 PDF 真實頁面（不是模擬圖）。<b>內頁是英文。</b>裡面寫的內容，現在都在本站免費公開。',
-      'prev.capGuide': '7 日通行證 · 販售版第 23 頁（英文內頁）',
-      'prev.altGuide': '55 頁首爾指南的真實頁面「沒有電話號碼也能訂位」，附兩個訂位 App 的比較表。',
-      'prev.capMap': '109 個地點72 小時通行證 · 販售版第 3 頁（英文內頁）',
-      'prev.altMap': '109 個地點72 小時通行證的真實頁面：首爾三個地點，含韓文名與 Naver 地圖、Google 地圖按鈕。',
-      'up.h3': '付費選擇 · 一次付款',
-      'u.map.inc': '全部 109 處完整條目 · 實用資訊、1／3／7 天動線、109 釘點 .kml＋39 張韓語卡',
-      'u.guide.inc': '55 頁 A5 PDF · 2026 冬季版 · 入境文件、交通卡、訂位、退稅、47 個地點 · PDF 為英文',
-      'u.bundle.inc': '全部 109 處，7 天內不限次打開',
-      'u.kj.inc': '35 頁 PDF · 韓日 10–14 天路線 · 渡輪、航班、訂票順序 · PDF 為英文',
-      'u.get': '前往結帳 ↗',
-      'u.getMap': '取得 109 地點72 小時通行證 — $4.99 ↗',
-      'u.getKit': '取得 7 日通行證（全部 109 處） — $6.99 ↗',
-      'u.note': '由 Creem 販售的數位商品。價格已含稅，付款後立即下載；如結帳頁所寫，售出後不可退。檔案損壞或重複扣款，7 天內為你補檔或退款。',
-      'u.week20': 'One-time payment · tax included',
-      'p.kj.name': '韓國＋日本 10–14 天雙國套票 2026/27',
-      'p.kj.sub': '兩個國家、一張預訂表 — 35 頁 PDF'
     },
 
     cn: {
@@ -1286,26 +1231,6 @@ window.KTB_I18N = {
 
       'safe.t': '不用开定位也能用',
       'safe.b': '直接选城市和区域，列表马上打开 — 不会弹出权限窗口。就算按下<b>找附近</b>，坐标也只在这台设备上读一次，只用来算直线距离，不会存进浏览器或链接。',
-
-      'prev.eyebrow': '实物内容',
-      'prev.h2': '付费组合里，就是这些页面',
-      'prev.sub': '以下是以前售卖的 PDF 真实页面（不是模拟图）。<b>内页是英文。</b>里面写的内容，现在都在本站免费公开。',
-      'prev.capGuide': '7 日通行证 · 售卖版第 23 页（英文内页）',
-      'prev.altGuide': '55 页首尔指南的真实页面「没有电话号码也能订位」，附两个订位 App 的对比表。',
-      'prev.capMap': '109 个地点72 小时通行证 · 售卖版第 3 页（英文内页）',
-      'prev.altMap': '109 个地点72 小时通行证的真实页面：首尔三个地点，含韩文名与 Naver 地图、Google 地图按钮。',
-      'up.h3': '付费选择 · 一次付款',
-      'u.map.inc': '全部 109 处完整条目 · 实用信息、1／3／7 天动线、109 钉点 .kml＋39 张韩语卡',
-      'u.guide.inc': '55 页 A5 PDF · 2026 冬季版 · 入境文件、交通卡、订位、退税、47 个地点 · PDF 为英文',
-      'u.bundle.inc': '全部 109 处，7 天内不限次打开',
-      'u.kj.inc': '35 页 PDF · 韩日 10–14 天路线 · 渡轮、航班、订票顺序 · PDF 为英文',
-      'u.get': '前往结账 ↗',
-      'u.getMap': '打开 72 小时通行证（全部 109 处） — $4.99 ↗',
-      'u.getKit': '打开 7 日通行证（全部 109 处） — $6.99 ↗',
-      'u.note': '由 Creem 销售的电子商品。价格已含税，付款后立即下载；如结账页所写，售出后不可退。文件损坏或重复扣款，7 天内为你补档或退款。',
-      'u.week20': 'One-time payment · tax included',
-      'p.kj.name': '韩国＋日本 10–14 天双国套票 2026/27',
-      'p.kj.sub': '两个国家、一张预订表 — 35 页 PDF'
     },
     /* ============================== ESPAÑOL ==============================
        2026-12-15 — the last English left on the Spanish screens. Until today
