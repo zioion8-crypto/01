@@ -524,6 +524,14 @@
     /* the affiliate card sits in context, right under the facts (§2.4) */
     out += affBlock(s);
 
+    /* 2026-12-16 idol-story tag (A-grade 8 places): one factual line plus the
+       unofficial note, EN only until ja/tw get their own wording. */
+    var narr = (lg === 'en' && s.narrative && s.narrative.en) ? s.narrative : null;
+    if (narr) {
+      out += '<div class="ktb-sd-oneline"><b>Story</b>' + esc(narr.en) +
+        (narr.note ? '<p class="ktb-sd-orig">' + esc(narr.note) + '</p>' : '') + '</div>';
+    }
+
     /* one line */
     var tip1 = firstOf(s.tip);
     if (tip1) out += '<div class="ktb-sd-oneline"><b>' + esc(T('tip1')) + '</b>' + esc(tip1) + '</div>';

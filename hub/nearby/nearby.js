@@ -106,6 +106,14 @@
     if (l === 'es') return n.es || n.en;
     return n.en;
   }
+  /* 2026-12-16 idol-story tag (A-grade 8 places, starter pack section 3):
+     EN copy only for now; ja/tw get their own wording later, so other
+     languages show nothing rather than an untranslated line. */
+  function narrativeOf(s) {
+    var n = s.narrative;
+    if (!n || H.lang() !== 'en') return null;
+    return n.en ? n : null;
+  }
   function grpName(g) {
     var l = H.lang();
     var tab = l === 'cn' ? st.gcn : (l === 'zh' ? st.gzh : (l === 'ja' ? st.gja : null));
@@ -224,7 +232,7 @@
      2026-12-14 P1 (#111224): all 109 places are free, so the page always reads the full
      index (spots.json). The split file that carried nine full records and 100 area-only
      rows is gone from this path; a pass token no longer changes what is listed. */
-  fetch(DATA + 'spots.json?v=20261216a')
+  fetch(DATA + 'spots.json?v=20261216d')
     .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(function (data) {
       st.all = data.spots || [];
@@ -1409,6 +1417,8 @@
       '<p class="ds-card-meta">' + H.esc(meta) + '</p>' +
       '<p class="ds-card-meta">' + H.esc(addrOf(s)) + '</p>' +
       (s.notice ? '<p class="ds-card-why">' + H.esc(noticeOf(s)) + '</p>' : '') +
+      (narrativeOf(s) ? '<p class="ds-card-why ds-card-narrative">' + H.esc(narrativeOf(s).en) + '</p>' +
+        (narrativeOf(s).note ? '<p class="ds-card-meta">' + H.esc(narrativeOf(s).note) + '</p>' : '') : '') +
       (tags ? '<p class="ds-tags">' + tags + '</p>' : '') +
       '<p class="ds-card-check">\u2728 ' + H.esc(T('nb.checked', { d: s.verified })) + '</p>' +
       '<a class="ds-card-map" href="' + H.esc(s.naver) + '" target="_blank" rel="noopener">' +
