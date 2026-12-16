@@ -266,6 +266,140 @@ LEAD = {
            "rain": "{n} planes bajo techo en {c}, comprobados con su ficha oficial el {d}. Toca Mapa para abrir el pin. Horarios y precios, gratis.",
            "night": "{n} lugares de {c} que aguantan la noche, comprobados el {d}. Toca Mapa para abrir el pin. Horarios y precios, gratis."},
 }
+# ---------------------------------------------------------------------------
+# Two district queries that ranked and never earned a click (2026-12-17)
+#
+# GSC, 16 Dec: 'mapo district' 623 impressions / 0 clicks, 'yongsan district'
+# 230 / 0. Both ranked the area page ('/near/seoul/hongdae-mapo/',
+# '/near/seoul/itaewon-yongsan/'), but the snippet read like the site's own
+# index — '8 checked places · Hongdae & Mapo, Seoul' — and the description was
+# the same list-count boilerplate every other /near/ page carries, so nothing
+# in the result said what the page holds or why it is worth a click.
+#
+# These two pages now lead with the name a searcher types (the ward, not the
+# neighbourhood pair), the place count, the free promise and the date; the
+# description names the landmarks that are actually on the page. Only those two
+# area pages are affected: an entry here replaces the title, description, h1
+# and hero line of that (city, group) page, and everything else is generated
+# from the same rows as before. Limits stay the ones fit_title enforces
+# (60 characters, 70 bytes) and the description limit of 160.
+# ---------------------------------------------------------------------------
+DISTRICT = {
+    ("Seoul", "Hongdae & Mapo"): {
+        "en": dict(
+            gq="Mapo District",
+            land="Hongdae, Mangwon Market, Haneul Park",
+            title=["{gq}, {c}: {n} places, hours & prices — free",
+                   "{gq}, {c}: {n} checked places, free"],
+            desc=("{gq}, {c}: {land}. {n} places, each checked on {d} — "
+                  "hours, prices, solo dining at {solo} of the {n}. All 109 free."),
+            h1="{gq}, {c} — {n} checked places",
+            lead=("{n} places in {gq}, {c}. Each was checked against its operator's "
+                  "public listing on {d} — hours, prices and the map link on every "
+                  "card, and {solo} places where one diner can order with no minimum. "
+                  "All 109 places and the .kml map file are free.")),
+        "ja": dict(
+            gq="麻浦区（弘大）",
+            land="弘大・望遠市場・天空公園",
+            title=["{gq}{n}か所・料金と時間｜無料", "{gq}{n}か所｜無料"],
+            desc=("{c}・{gq}の{n}か所。{land}など、すべて{d}に運営者の公開情報と"
+                  "照合済み。営業時間・料金・お一人様可否まで無料で読めます。"),
+            h1="{c}・{gq}の確認済み{n}か所",
+            lead=("{c}・{gq}の{n}か所です。すべて{d}に運営者の公開情報と照合しました。"
+                  "営業時間・料金・地図リンクは各カードに、{solo}か所はお一人様でも"
+                  "最低注文なしで注文できます。109か所と地図ファイル（.kml）はすべて無料です。")),
+        "tw": dict(
+            gq="麻浦區（弘大）",
+            land="弘大、望遠市場、天空公園",
+            title=["{gq}{n}處·營業時間與價格｜免費", "{gq}{n}處｜免費"],
+            desc=("{c}・{gq}的{n}處：{land}等，全部於{d}對照業者公開資訊查證。"
+                  "營業時間、價格、一人用餐資訊全部免費。"),
+            h1="{c}・{gq}已查證{n}處",
+            lead=("{c}・{gq}的{n}處，全部於{d}對照業者公開資訊查證。營業時間、價格與"
+                  "地圖連結都在卡片上；其中{solo}處一人也能點餐、無低消。"
+                  "109 處與地圖檔（.kml）全部免費。")),
+        "cn": dict(
+            gq="麻浦区（弘大）",
+            land="弘大、望远市场、天空公园",
+            title=["{gq}{n}处·营业时间与价格｜免费", "{gq}{n}处｜免费"],
+            desc=("{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。"
+                  "营业时间、价格、一人用餐信息全部免费。"),
+            h1="{c}・{gq}已核实{n}处",
+            lead=("{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与"
+                  "地图链接都在卡片上；其中{solo}处一人也能点餐、无低消。"
+                  "109 处与地图文件（.kml）全部免费。")),
+        "es": dict(
+            gq="Distrito de Mapo",
+            land="Hongdae, el mercado de Mangwon y el parque Haneul",
+            title=["{gq} (Hongdae), {c}: {n} lugares, gratis",
+                   "{gq} (Hongdae), {c}: {n} lugares"],
+            desc=("{gq} (Hongdae), {c}: {land}. {n} lugares comprobados el {d}: "
+                  "horario, precio y para uno. Gratis."),
+            h1="{gq} (Hongdae), {c}: {n} lugares comprobados",
+            lead=("{n} lugares del distrito de Mapo (Hongdae), en {c}. Cada uno se "
+                  "comprobó con su ficha oficial el {d}: horario, precio y mapa en cada "
+                  "ficha, y {solo} donde una persona puede pedir sin mínimo. Los 109 "
+                  "lugares y el archivo .kml son gratis.")),
+    },
+    ("Seoul", "Itaewon & Yongsan"): {
+        "en": dict(
+            gq="Yongsan District",
+            land="N Seoul Tower, Leeum, the National Museum",
+            title=["{gq}, {c}: {n} places, hours & prices — free",
+                   "{gq}, {c}: {n} checked places, free"],
+            desc=("{gq}, {c}: {land}. {n} places checked on {d} — hours, prices, "
+                  "{rain} indoors when it rains. All 109 free."),
+            h1="{gq}, {c} — {n} checked places",
+            lead=("{n} places in {gq}, {c}. Each was checked against its operator's "
+                  "public listing on {d} — hours, prices and the map link on every "
+                  "card, and {rain} of the {n} are indoors when it rains. "
+                  "All 109 places and the .kml map file are free.")),
+        "ja": dict(
+            gq="龍山区（梨泰院）",
+            land="Nソウルタワー・リーウム美術館・国立中央博物館",
+            title=["{gq}{n}か所・料金と時間｜無料", "{gq}{n}か所｜無料"],
+            desc=("{c}・{gq}の{n}か所。{land}など、すべて{d}に運営者の公開情報と"
+                  "照合済み。営業時間・料金に加え、雨の日でも使える{rain}か所も"
+                  "無料で読めます。"),
+            h1="{c}・{gq}の確認済み{n}か所",
+            lead=("{c}・{gq}の{n}か所です。すべて{d}に運営者の公開情報と照合しました。"
+                  "営業時間・料金・地図リンクは各カードに、{n}か所のうち{rain}か所は"
+                  "雨の日でも使えます。109か所と地図ファイル（.kml）はすべて無料です。")),
+        "tw": dict(
+            gq="龍山區（梨泰院）",
+            land="N首爾塔、Leeum 美術館、國立中央博物館",
+            title=["{gq}{n}處·營業時間與價格｜免費", "{gq}{n}處｜免費"],
+            desc=("{c}・{gq}的{n}處：{land}等，全部於{d}對照業者公開資訊查證。"
+                  "營業時間、價格、雨天也能走的{rain}處全部免費。"),
+            h1="{c}・{gq}已查證{n}處",
+            lead=("{c}・{gq}的{n}處，全部於{d}對照業者公開資訊查證。營業時間、價格與"
+                  "地圖連結都在卡片上；{n}處中有{rain}處雨天也能走。"
+                  "109 處與地圖檔（.kml）全部免費。")),
+        "cn": dict(
+            gq="龙山区（梨泰院）",
+            land="N首尔塔、Leeum 美术馆、国立中央博物馆",
+            title=["{gq}{n}处·营业时间与价格｜免费", "{gq}{n}处｜免费"],
+            desc=("{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。"
+                  "营业时间、价格、雨天也能去的{rain}处全部免费。"),
+            h1="{c}・{gq}已核实{n}处",
+            lead=("{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与"
+                  "地图链接都在卡片上；{n}处中有{rain}处雨天也能去。"
+                  "109 处与地图文件（.kml）全部免费。")),
+        "es": dict(
+            gq="Distrito de Yongsan",
+            land="N Seoul Tower, Leeum y el Museo Nacional",
+            title=["{gq} (Itaewon), {c}: {n} lugares, gratis",
+                   "{gq} (Itaewon), {c}: {n} lugares"],
+            desc=("{gq} (Itaewon), {c}: {land}. {n} lugares comprobados el {d}: "
+                  "horario, precio, {rain} bajo techo. Gratis."),
+            h1="{gq} (Itaewon), {c}: {n} lugares comprobados",
+            lead=("{n} lugares del distrito de Yongsan (Itaewon), en {c}. Cada uno se "
+                  "comprobó con su ficha oficial el {d}: horario, precio y mapa en cada "
+                  "ficha; {rain} de los {n} son bajo techo si llueve. Los 109 lugares y "
+                  "el archivo .kml son gratis.")),
+    },
+}
+
 STR = {
     "en": {"map": "Map", "checked": "Checked", "cta": "See what's near you now — free",
            "cta2": "Open the free nearby map", "pack": "All 109 places, hours and prices included — free",
@@ -1614,9 +1748,9 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="%s">%s
 %s%s
-<link rel="icon" href="/favicon.ico" sizes="any"><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261216b">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=%s">%s
-</head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=20261216b" defer></script></body></html>"""
+<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Korea 109"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261216b"></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=20261216b" defer></script></body></html>"""
             % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, body))
 
 
@@ -1773,11 +1907,24 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
     desc = DESC[lang][k].format(**fill)
     lead = LEAD[lang][k].format(**fill)
 
+    # 2026-12-17: the two district pages whose query never earned a click lead with
+    # the ward name, the count and the free promise instead of the list boilerplate.
+    ac = AREACOPY[lang]
+    fx = list_facts(spots)
+    d_seo = DISTRICT.get((p.get("c"), p.get("g"))) if k == "area" else None
+    if d_seo:
+        z = d_seo[lang]
+        n_solo_seo = sum(1 for s in spots if (HOPEN_ROWS.get(int(s["no"])) or {}).get("solo"))
+        fs = dict(fill, gq=z["gq"], land=z["land"], solo=n_solo_seo, rain=fx["rain"])
+        head = z["h1"].format(**fs)
+        cands = [t.format(**fs) for t in z["title"]]
+        title = fit_title([cands[0] + "｜" + BRAND[lang]] + cands)
+        desc = z["desc"].format(**fs)
+        lead = z["lead"].format(**fs)
+
     # Depth, computed from this page's own rows (2026-12-11): what the list
     # covers, one nearest-neighbour order, and four answers. Same data the list
     # below renders, so the page cannot describe itself wrongly.
-    ac = AREACOPY[lang]
-    fx = list_facts(spots)
     span_lbl = dist_label(lang, fx["span"])
     mix = mix_line(lang, fx["order"])
     if fx["k"] == 1:                      # "3 places … 3 local food spots" reads twice
@@ -2056,12 +2203,12 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="%s">%s
 %s
-<style>%s</style><link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261216b">
-</head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
+<style>%s</style>
+<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="Korea 109"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261216b"></head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
 <h1>%s</h1><p class="lead">%s</p>
 %s
 %s
-</body></html>""" % (
+<script src="/assets/ktb-install.js?v=20261216b" defer></script></body></html>""" % (
         HREFLANG[lang], E(t["title"]),
         E(t["desc"].format(np=npages, n=n_places, d=d)), url, alts, ld, CSS_BASE,
         E(HOME[lang]), E(BRAND[lang]), E(ac["idx"]), E(t["h1"]),
