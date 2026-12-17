@@ -8,7 +8,7 @@ asserts the five dictionaries carry the same key set.
 
 TEXT = {
     "en": {
-        "title": "Korea restaurant booking without a Korean number (2026)",
+        "title": "Book Korean restaurants without a Korean phone number",
         "desc": "CATCHTABLE Global needs no Korean number, Naver Map a passport, Tabling a Korean phone: which app books your table, and the deposit rule. 9 Dec 2026.",
         "og": "Which Korean restaurant app books a table without a Korean phone number?",
 

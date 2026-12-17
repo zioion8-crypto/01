@@ -7,7 +7,7 @@ TEXT = {}
 
 # ---------------------------------------------------------------------------
 TEXT["ja"] = {
-    "title": "韓国レストラン予約 韓国の電話番号なしで使えるアプリ (2026)",
+    "title": "韓国グルメ予約 電話番号なしで使えるアプリは？",
     "desc": "CATCHTABLE Globalは韓国の番号不要、Naver Mapはパスポート認証、Tablingは韓国の携帯が必要。予約できるアプリとデポジットの条件。2026年12月9日確認。",
     "og": "韓国の電話番号なしで予約できるアプリはどれ？",
 
@@ -202,7 +202,7 @@ TEXT["ja"] = {
 
 # ---------------------------------------------------------------------------
 TEXT["tw"] = {
-    "title": "韓國餐廳訂位 沒有韓國電話號碼也能用的 App（2026）",
+    "title": "韓國餐廳訂位沒韓國門號怎麼辦？可用App整理",
     "desc": "CATCHTABLE Global 不需要韓國號碼，Naver Map 用護照認證，Tabling 需要韓國手機。哪個 App 訂得到位、訂金怎麼算。2026年12月9日查核。",
     "og": "沒有韓國電話號碼，哪個 App 能訂韓國餐廳？",
 
@@ -397,7 +397,7 @@ TEXT["tw"] = {
 
 # ---------------------------------------------------------------------------
 TEXT["cn"] = {
-    "title": "韩国餐厅订位 没有韩国手机号能用哪个App（2026）",
+    "title": "韩国餐厅预约没有韩国手机号怎么办？能用的App",
     "desc": "CATCHTABLE Global 不用韩国号码，Naver Map 用护照认证，Tabling 需要韩国手机。哪个App订得到位、订金怎么算。2026年12月9日核对。",
     "og": "没有韩国手机号，哪个App能订韩国餐厅？",
 
@@ -592,7 +592,7 @@ TEXT["cn"] = {
 
 # ---------------------------------------------------------------------------
 TEXT["es"] = {
-    "title": "Reservar en Corea sin número coreano: qué app sirve (2026)",
+    "title": "Reservar restaurantes en Corea sin número coreano",
     "desc": "CATCHTABLE Global no pide número coreano, Naver Map acepta el pasaporte, Tabling exige móvil coreano: qué app reserva y el depósito. 9 dic 2026.",
     "og": "¿Qué app reserva mesa en Corea sin un número de teléfono coreano?",
 
