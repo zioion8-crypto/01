@@ -5,7 +5,7 @@
 TEXT = {}
 
 TEXT["ja"] = {
-    "title": "ソウル コインロッカー スーツケース入る？サイズ判定2026",
+    "title": "ソウル駅コインロッカー サイズ・料金2026",
     "desc": "T-LockerはS 50×30×60、M 50×45×60、L 50×90×60cm。平日4時間で₩2,200／3,300／4,400。スーツケースの寸法を入れると、どの箱に入るか、入れ方、料金、有人カウンターが得な場合まで分かります。2026年12月9日確認。",
     "og": "ソウルの地下鉄ロッカーにスーツケースは入る？サイズと料金2026",
     "kick": "ソウル地下鉄のロッカー · T-Lockerのサイズと2026年料金 · 2026年12月9日確認",
@@ -163,7 +163,7 @@ TEXT["ja"] = {
 }
 
 TEXT["tw"] = {
-    "title": "首爾地鐵置物櫃 行李箱放得進去嗎？尺寸判定2026",
+    "title": "首爾置物櫃尺寸與價格：28吋行李箱放得下嗎？",
     "desc": "T-Locker尺寸S 50×30×60、M 50×45×60、L 50×90×60公分，平日4小時₩2,200／3,300／4,400。輸入行李箱尺寸，就知道放哪個櫃、怎麼放、多少錢，以及什麼時候該用人工寄物櫃檯。2026年12月9日確認。",
     "og": "首爾地鐵置物櫃放得下行李箱嗎？尺寸與費用2026",
     "kick": "首爾地鐵置物櫃 · T-Locker尺寸與2026年費用 · 2026年12月9日確認",
@@ -321,7 +321,7 @@ TEXT["tw"] = {
 }
 
 TEXT["cn"] = {
-    "title": "首尔地铁储物柜 行李箱能放进去吗？尺寸判断（2026）",
+    "title": "首尔地铁寄存柜尺寸价格：28寸行李箱能放下吗",
     "desc": "T-Locker尺寸S 50×30×60、M 50×45×60、L 50×90×60厘米，平日4小时₩2,200／3,300／4,400。输入行李箱尺寸，就知道放哪个柜、怎么放、多少钱，以及什么时候该用人工寄存柜台。2026年12月9日核对。",
     "og": "首尔地铁储物柜放得下行李箱吗？尺寸与费用2026",
     "kick": "首尔地铁储物柜 · T-Locker尺寸与2026年费用 · 2026年12月9日核对",
@@ -479,7 +479,7 @@ TEXT["cn"] = {
 }
 
 TEXT["es"] = {
-    "title": "Taquillas del metro de Seúl: ¿cabe tu maleta? (2026)",
+    "title": "Consignas en el metro de Seúl: tamaños y precio",
     "desc": "Taquillas T-Locker S/M/L, ₩2.200–4.400 por cuatro horas: elige tu maleta y mira qué taquilla entra, cómo y cuánto cuesta. Revisado 2026-12-09.",
     "og": "¿Cabe tu maleta en una taquilla del metro de Seúl? Tamaños y precios 2026",
     "kick": "Taquillas del metro de Seúl · tamaños y precios 2026 de T-Locker · comprobado el 9 de diciembre de 2026",

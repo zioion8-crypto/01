@@ -9,7 +9,7 @@ so one edit here moves every language together.
 TEXT = {}
 
 TEXT["en"] = {
-    "title": "Incheon Airport after the last train: night bus or taxi 2026",
+    "title": "Landing at Incheon at midnight? Last train & night bus",
     "desc": "Last AREX 22:48 T1 / 22:40 T2, then night buses to 02:10 (T1) or 01:50 (T2), no bus until 03:40 / 03:20, and taxi fares by area. Checked 2026-12-09.",
     "og": "Incheon Airport late at night: last train, night bus, taxi (2026)",
     "kick": "Incheon Airport after the last train · 2026 times and fares · read from the operators on 9 December 2026",

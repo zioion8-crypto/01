@@ -53,7 +53,7 @@ EDITIONS = [
     ('es', 'hub/nearby/es/index.html', '/es'),
 ]
 CITY_ORDER = ['Seoul', 'Busan', 'Jeju']
-THEMES = ['night', 'rainy-day']
+THEMES = ['night', 'rainy-day', 'solo-dining', 'open-early']
 
 # The closing-day pages (scripts/gen_pages.py) sit under the same /near/ tree but
 # are not areas, so they get their own row and never become an area chip.
@@ -84,6 +84,10 @@ THEME = {
     'night': {'en': 'Night', 'ja': '夜', 'tw': '夜間', 'cn': '夜间', 'es': 'De noche'},
     'rainy-day': {'en': 'Rainy day', 'ja': '雨の日', 'tw': '雨天', 'cn': '雨天',
                   'es': 'Días de lluvia'},
+    'solo-dining': {'en': 'Solo dining', 'ja': '一人ごはん', 'tw': '一個人吃飯',
+                    'cn': '一个人吃饭', 'es': 'Comer solo'},
+    'open-early': {'en': 'Open early', 'ja': '朝早く', 'tw': '一早開門',
+                   'cn': '一早开门', 'es': 'Temprano'},
 }
 # The block's own copy. No bare acronym for the brand; the Chinese row is the
 # Simplified Chinese the /cn/ edition uses.
@@ -91,23 +95,23 @@ COPY = {
     'en': dict(k='Area guides',
                h='One page per area — the checked list before you go',
                d="Each page lists that area's places, the day each was checked and a map link. Free, and no sign-in.",
-               t='Night and rainy days', all='All 49 verified lists →'),
+               t='Night, rain, solo dining, early', all='All 54 verified lists →'),
     'ja': dict(k='エリア別ガイド',
                h='エリアごとに1ページ・出かける前の確認済みリスト',
                d='各ページにそのエリアのスポット、確認日、地図リンクを載せています。無料・登録不要。',
-               t='夜と雨の日', all='49本のリストをすべて見る →'),
+               t='夜・雨・一人ごはん・朝', all='54本のリストをすべて見る →'),
     'tw': dict(k='分區指南',
                h='每個區域一頁，出發前的已查證清單',
                d='每頁列出該區地點、查證日期與地圖連結。免費、免登入。',
-               t='夜間與雨天', all='全部 49 份清單 →'),
+               t='夜間・雨天・一人吃飯・一早', all='全部 54 份清單 →'),
     'cn': dict(k='分区指南',
                h='每个区域一页，出发前的已核实清单',
                d='每页列出该区域地点、核实日期和地图链接。免费，无需登录。',
-               t='夜间与雨天', all='全部 49 份清单 →'),
+               t='夜间・雨天・一人吃饭・一早', all='全部 54 份清单 →'),
     'es': dict(k='Guías por zona',
                h='Una página por zona: la lista comprobada antes de salir',
                d='Cada página reúne los lugares de la zona, el día en que se comprobó cada uno y un enlace al mapa. Gratis y sin registro.',
-               t='De noche y con lluvia', all='Las 49 listas →'),
+               t='Noche, lluvia, solo, temprano', all='Las 54 listas →'),
 }
 
 START = '<!-- KTB-NEARLINKS:START'

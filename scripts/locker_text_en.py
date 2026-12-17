@@ -9,7 +9,7 @@ one edit here moves every language together.
 TEXT = {}
 
 TEXT["en"] = {
-    "title": "Seoul locker size check: does your suitcase fit? (2026)",
+    "title": "Seoul luggage locker sizes: will a 28-inch suitcase fit?",
     "desc": "T-Locker S/M/L sizes and ₩2,200–4,400 for four hours: enter your case and see which box fits, how it goes in and the cost. Checked 2026-12-09.",
     "og": "Will your suitcase fit a Seoul subway locker? Sizes and prices, 2026",
     "kick": "Seoul subway lockers · T-Locker sizes and 2026 prices · checked 9 December 2026",

@@ -177,6 +177,20 @@ HEAD = {  # H1 and the long form
         "cn": "{c}夜间可去地点{n}个",
         "es": "{n} lugares abiertos de noche en {c}",
     },
+    "solo": {
+        "en": "{n} places in {c} where one person can order",
+        "ja": "{c}で一人でも注文できる{n}選",
+        "tw": "{c}一個人也能點餐的{n}處",
+        "cn": "{c}一个人也能点餐的{n}个",
+        "es": "{n} lugares en {c} donde una persona puede pedir",
+    },
+    "early": {
+        "en": "{n} places in {c} open by 9 in the morning",
+        "ja": "{c}で朝9時までに開く{n}選",
+        "tw": "{c}早上9點前就開的{n}處",
+        "cn": "{c}早上9点前就开的{n}个",
+        "es": "{n} lugares en {c} abiertos antes de las 9",
+    },
 }
 TITLE = {  # short form candidates (short cat, short city words) — brand tail optional
     "area": {
@@ -207,6 +221,20 @@ TITLE = {  # short form candidates (short cat, short city words) — brand tail 
         "cn": "{c}夜间可去地点{n}个",
         "es": "{n} lugares abiertos de noche · {c}",
     },
+    "solo": {
+        "en": "Solo dining in {c}: {n} places, minimum orders",
+        "ja": "{c} 一人ごはん{n}選・最低注文つき",
+        "tw": "{c}一個人吃飯{n}處・最低消費",
+        "cn": "{c}一个人吃饭{n}个・最低消费",
+        "es": "Comer solo en {c}: {n} lugares y mínimos",
+    },
+    "early": {
+        "en": "Open early in {c}: {n} places by 9am, checked",
+        "ja": "{c} 朝早く開く{n}選・9時まで",
+        "tw": "{c}一早開門{n}處・9點前",
+        "cn": "{c}一早开门{n}个・9点前",
+        "es": "Abierto temprano en {c}: {n} lugares antes de las 9",
+    },
 }
 TITLE_NC = {  # fallback without the city, for a long group name
     "area": {"en": "{n} checked places · {g}", "ja": "{g}の確認済みスポット{n}選",
@@ -221,50 +249,78 @@ TITLE_NC = {  # fallback without the city, for a long group name
     "night": {"en": "{n} night spots", "ja": "夜も楽しめるスポット{n}選",
               "tw": "夜間可去景點{n}選", "cn": "夜间可去地点{n}个",
               "es": "{n} lugares abiertos de noche"},
+    "solo": {"en": "Solo dining: {n} places, minimum orders",
+             "ja": "一人ごはん{n}選・最低注文つき",
+             "tw": "一個人吃飯{n}處・最低消費", "cn": "一个人吃饭{n}个・最低消费",
+             "es": "Comer solo: {n} lugares y mínimos"},
+    "early": {"en": "Open early: {n} places by 9am",
+              "ja": "朝早く開く{n}選・9時まで",
+              "tw": "一早開門{n}處・9點前", "cn": "一早开门{n}个・9点前",
+              "es": "Abierto temprano: {n} lugares antes de las 9"},
 }
 DESC = {
     "en": {"area": "{n} places in {g}, {c}, each re-checked on {d}: name, address and a map link. Hours, prices and tips are open free.",
            "areacat": "{n} {cat} in {g}, {c}, checked {d}: name, address, map link; hours, prices and tips open free.",
            "rain": "{n} rainy-day places in {c}, re-checked on {d}: name, address and a map link. Hours and prices are open free.",
-           "night": "{n} places open into the night in {c}, re-checked on {d}: name, address and a map link. Hours and prices are open free."},
+           "night": "{n} places open into the night in {c}, re-checked on {d}: name, address and a map link. Hours and prices are open free.",
+           "solo": "{n} places in {c} where one person can order, checked {d}: minimum order, hours and map link. All free.",
+           "early": "{n} food and cafe places in {c} open by 9am, checked {d}: opening time, address and map link. All free."},
     "ja": {"area": "{c}・{g}の{n}か所を{d}に運営者の公開情報と照合。名称・住所・地図リンクのみ。営業時間・料金・コツも無料で読めます。",
            "areacat": "{c}・{g}の{cat}{n}か所を{d}に照合。名称・住所・地図リンクのみ。営業時間・料金・コツも無料で読めます。",
            "rain": "{c}の雨の日{n}か所を{d}に照合。名称・住所・地図リンクのみ。営業時間・料金も無料で読めます。",
-           "night": "{c}の夜{n}か所を{d}に照合。名称・住所・地図リンクのみ。営業時間・料金も無料で読めます。"},
+           "night": "{c}の夜{n}か所を{d}に照合。名称・住所・地図リンクのみ。営業時間・料金も無料で読めます。",
+           "solo": "{c}で一人でも注文できる{n}か所を{d}に照合。最低注文・営業時間・地図つき。すべて無料。",
+           "early": "{c}で朝9時までに開く飲食{n}か所を{d}に照合。開店時間・住所・地図つき。すべて無料。"},
     "tw": {"area": "{c}・{g}{n}處地點於{d}對照業者公開資訊查證。只列名稱、地址與地圖連結；營業時間、價格與小撇步全部免費。",
            "areacat": "{c}・{g}{cat}{n}處於{d}查證。只列名稱、地址與地圖連結；營業時間、價格與小撇步全部免費。",
            "rain": "{c}雨天{n}處於{d}查證。只列名稱、地址與地圖連結；營業時間、價格全部免費。",
-           "night": "{c}夜間{n}處於{d}查證。只列名稱、地址與地圖連結；營業時間、價格全部免費。"},
+           "night": "{c}夜間{n}處於{d}查證。只列名稱、地址與地圖連結；營業時間、價格全部免費。",
+           "solo": "{c}一個人也能點餐的{n}處於{d}查證。最低消費、營業時間與地圖連結，全部免費。",
+           "early": "{c}早上9點前就開的餐飲{n}處於{d}查證。開門時間、地址與地圖連結，全部免費。"},
     "cn": {"area": "{c}・{g}{n}个地点均于{d}对照运营方公开信息核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。",
            "areacat": "{c}・{g}{cat}{n}个均于{d}核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。",
            "rain": "{c}雨天{n}个去处均于{d}核实。只列名称、地址和Naver地图链接；营业时间、价格全部免费。",
-           "night": "{c}夜间{n}个地点均于{d}核实。只列名称、地址和Naver地图链接；营业时间、价格全部免费。"},
+           "night": "{c}夜间{n}个地点均于{d}核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。",
+           "solo": "{c}一个人也能点餐的{n}个均于{d}核实。最低消费、营业时间和地图链接，全部免费。",
+           "early": "{c}早上9点前就开的餐饮{n}个均于{d}核实。开门时间、地址和地图链接，全部免费。"},
     "es": {"area": "{n} lugares en {g}, {c}, revisados el {d}: nombre, dirección y enlace al mapa. Horarios, precios y consejos, gratis.",
            "areacat": "{n} lugares de {cat} en {g}, {c}, revisados el {d}: nombre y mapa. Horarios y precios, gratis.",
            "rain": "{n} planes para días de lluvia en {c}, revisados el {d}: nombre y mapa. Horarios y precios, gratis.",
-           "night": "{n} lugares abiertos de noche en {c}, revisados el {d}: nombre y mapa. Horarios y precios, gratis."},
+           "night": "{n} lugares abiertos de noche en {c}, revisados el {d}: nombre y mapa. Horarios y precios, gratis.",
+           "solo": "{n} lugares en {c} donde una persona puede pedir, revisados el {d}: pedido mínimo, horarios y mapa. Gratis.",
+           "early": "{n} lugares de comida en {c} abiertos antes de las 9, revisados el {d}: hora, dirección y mapa. Gratis."},
 }
 LEAD = {
     "en": {"area": "{n} places in {g}, {c}. Each was checked against its operator's public listing on {d} — tap Map to open the pin. Hours, prices and tips for all 109 places are open free.",
            "areacat": "{n} {cat} in {g}, {c}. Each was checked against its operator's public listing on {d} — tap Map to open the pin. Hours, prices and tips are open free.",
            "rain": "{n} places in {c} that keep working when it rains, checked against their operator's public listing on {d}. Tap Map to open the pin. Hours and prices are open free.",
-           "night": "{n} places in {c} that run into the night, checked against their operator's public listing on {d}. Tap Map to open the pin. Hours and prices are open free."},
+           "night": "{n} places in {c} that run into the night, checked against their operator's public listing on {d}. Tap Map to open the pin. Hours and prices are open free.",
+           "solo": "{n} places in {c} where a one-person order was confirmed on {d}, with the minimum order recorded for each. Tap Map to open the pin. Hours and prices are open free.",
+           "early": "{n} food and cafe places in {c} whose recorded opening time is 9am or earlier, checked on {d}. Tap Map to open the pin. Hours and prices are open free."},
     "ja": {"area": "{c}・{g}の{n}か所です。すべて{d}に運営者の公開情報と照合し、ピンをタップすると地図が開きます。営業時間・料金・コツ（109か所）も無料で読めます。",
            "areacat": "{c}・{g}の{cat}{n}か所です。すべて{d}に照合済みで、ピンをタップすると地図が開きます。営業時間・料金・コツも無料で読めます。",
            "rain": "{c}で雨の日にも使える{n}か所です。{d}に照合済み。ピンをタップすると地図が開きます。営業時間・料金も無料で読めます。",
-           "night": "{c}で夜まで使える{n}か所です。{d}に照合済み。ピンをタップすると地図が開きます。営業時間・料金も無料で読めます。"},
+           "night": "{c}で夜まで使える{n}か所です。{d}に照合済み。ピンをタップすると地図が開きます。営業時間・料金も無料で読めます。",
+           "solo": "{c}で1人注文を確認した{n}か所です（{d}照合）。最低注文も記録しています。ピンをタップすると地図が開きます。",
+           "early": "{c}で開店が朝9時以前と記録された飲食{n}か所です（{d}照合）。ピンをタップすると地図が開きます。"},
     "tw": {"area": "{c}・{g}的{n}處地點，全部於{d}對照業者公開資訊查證，點選地圖即可開啟座標。營業時間、價格與小撇步（109 處）全部免費。",
            "areacat": "{c}・{g}的{cat}{n}處，全部於{d}查證，點選地圖即可開啟座標。營業時間、價格與小撇步全部免費。",
            "rain": "{c}雨天也能走的{n}處，於{d}查證，點選地圖即可開啟座標。營業時間與價格全部免費。",
-           "night": "{c}夜間可去的{n}處，於{d}查證，點選地圖即可開啟座標。營業時間與價格全部免費。"},
+           "night": "{c}夜間可去的{n}處，於{d}查證，點選地圖即可開啟座標。營業時間與價格全部免費。",
+           "solo": "{c}已確認一人可點餐的{n}處（{d}查證），每處都記錄了最低消費。點選地圖即可開啟座標。",
+           "early": "{c}記錄開門時間為早上9點前的餐飲{n}處（{d}查證）。點選地圖即可開啟座標。"},
     "cn": {"area": "{c}・{g}的{n}个地点，全部于{d}对照运营方公开信息核实，点击“Naver地图”即可打开。营业时间、价格与攻略（109 个地点）全部免费。",
            "areacat": "{c}・{g}的{cat}{n}个，全部于{d}核实，点击“Naver地图”即可打开。营业时间、价格与攻略全部免费。",
            "rain": "{c}雨天可去的{n}个地点，于{d}核实，点击“Naver地图”即可打开。营业时间与价格全部免费。",
-           "night": "{c}夜间可去的{n}个地点，于{d}核实，点击“Naver地图”即可打开。营业时间与价格全部免费。"},
+           "night": "{c}夜间可去的{n}个地点，于{d}核实，点击“Naver地图”即可打开。营业时间与价格全部免费。",
+           "solo": "{c}已确认一人可点餐的{n}个（{d}核实），每处都记录了最低消费。点击“Naver地图”即可打开。",
+           "early": "{c}记录开门时间为早上9点前的餐饮{n}个（{d}核实）。点击“Naver地图”即可打开。"},
     "es": {"area": "{n} lugares de {g}, {c}. Cada uno se comprobó con su ficha oficial el {d}; toca Mapa para abrir el pin. Horarios, precios y consejos de los 109 lugares son gratis.",
            "areacat": "{n} lugares de {cat} en {g}, {c}. Cada uno se comprobó con su ficha oficial el {d}; toca Mapa para abrir el pin. Horarios y precios, gratis.",
            "rain": "{n} planes bajo techo en {c}, comprobados con su ficha oficial el {d}. Toca Mapa para abrir el pin. Horarios y precios, gratis.",
-           "night": "{n} lugares de {c} que aguantan la noche, comprobados el {d}. Toca Mapa para abrir el pin. Horarios y precios, gratis."},
+           "night": "{n} lugares de {c} que aguantan la noche, comprobados el {d}. Toca Mapa para abrir el pin. Horarios y precios, gratis.",
+           "solo": "{n} lugares de {c} donde se confirmó el pedido para una persona el {d}, con el pedido mínimo registrado. Toca Mapa para abrir el pin.",
+           "early": "{n} lugares de comida de {c} con apertura registrada a las 9 o antes, comprobados el {d}. Toca Mapa para abrir el pin."},
 }
 # ---------------------------------------------------------------------------
 # Two district queries that ranked and never earned a click (2026-12-17)
@@ -626,7 +682,7 @@ AREACOPY = {
         q4="Can I go in the evening?",
         a4="{nt} of the {n} are flagged for the evening; the {c} night list has {nn} places that run late.",
         a4_solo="{nt} of the {n} are flagged for the evening.",
-        rainq="Rainy days", nightq="Evenings", also="Also in {c}",
+        rainq="Rainy days", nightq="Evenings", soloq="Solo dining", earlyq="Open early", also="Also in {c}",
     ),
     "ja": dict(
         idx="エリア一覧",
@@ -651,7 +707,7 @@ AREACOPY = {
         q4="夜でも行けますか？",
         a4="{n}か所のうち{nt}か所は夜向け。{c}の夜リストには{nn}か所あります。",
         a4_solo="{n}か所のうち{nt}か所は夜向けです。",
-        rainq="雨の日", nightq="夜", also="{c}のほか",
+        rainq="雨の日", nightq="夜", soloq="一人ごはん", earlyq="朝早く", also="{c}のほか",
     ),
     "tw": dict(
         idx="區域清單",
@@ -676,7 +732,7 @@ AREACOPY = {
         q4="晚上可以去嗎？",
         a4="{n}處中有{nt}處適合晚上；{c}夜間清單另有{nn}處。",
         a4_solo="{n}處中有{nt}處適合晚上。",
-        rainq="雨天", nightq="夜間", also="{c}其他",
+        rainq="雨天", nightq="夜間", soloq="一個人吃飯", earlyq="一早開門", also="{c}其他",
     ),
     "cn": dict(
         idx="区域清单",
@@ -701,7 +757,7 @@ AREACOPY = {
         q4="晚上可以去吗？",
         a4="{n}个中有{nt}个适合晚上；{c}夜间清单另有{nn}个。",
         a4_solo="{n}个中有{nt}个适合晚上。",
-        rainq="雨天", nightq="夜间", also="{c}其他",
+        rainq="雨天", nightq="夜间", soloq="一个人吃饭", earlyq="一早开门", also="{c}其他",
     ),
     "es": dict(
         idx="Guías por zona",
@@ -726,7 +782,7 @@ AREACOPY = {
         q4="¿Se puede ir de noche?",
         a4="{nt} de {n} están marcados para la noche; la lista nocturna de {c} tiene {nn} lugares.",
         a4_solo="{nt} de {n} están marcados para la noche.",
-        rainq="Días de lluvia", nightq="Noche", also="También en {c}",
+        rainq="Días de lluvia", nightq="Noche", soloq="Comer solo", earlyq="Temprano", also="También en {c}",
     ),
 }
 
@@ -1772,8 +1828,8 @@ def closure_page(lang, path, p, alts, data, all_closure):
 # rules the live badge is computed from — so a card cannot disagree with
 # /hub/nearby/.
 # ---------------------------------------------------------------------------
-DS_VER = "20261215g"
-DS_CSS_VER = "20261216a"
+DS_VER = "20261217a"
+DS_CSS_VER = "20261217a"
 _HERE = os.path.dirname(os.path.abspath(__file__))
 RICH_DIR = os.path.join(_HERE, "..", "hub", "data", "rich")
 HOPEN_PATH = os.path.join(_HERE, "..", "hub", "data", "home-open.json")
@@ -2184,6 +2240,12 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
             if near.get("night"):
                 also.append('<a href="%s">%s · %d</a>'
                             % (E(near["night"][0]), E(ac["nightq"]), near["night"][1]))
+            if near.get("solo"):
+                also.append('<a href="%s">%s · %d</a>'
+                            % (E(near["solo"][0]), E(ac["soloq"]), near["solo"][1]))
+            if near.get("early"):
+                also.append('<a href="%s">%s · %d</a>'
+                            % (E(near["early"][0]), E(ac["earlyq"]), near["early"][1]))
         if also:
             sib += '<p>%s</p><p>%s</p>' % (E(ac["also"].format(c=cityname)), " · ".join(also))
         sib += "</nav>"
@@ -2303,7 +2365,7 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
     secs = []
     top_hol, top_clos = [], []
     for c in ("Seoul", "Busan", "Jeju"):
-        area, areacat, rain, night, hols, clos = [], [], None, None, [], []
+        area, areacat, rain, night, solo, early, hols, clos = [], [], None, None, None, None, [], []
         for path, (kind, params, L) in sorted(defs.items()):
             if params.get("c") != c:
                 continue
@@ -2317,6 +2379,10 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
                 rain = (path, ac["rainq"], len(L))
             elif kind == "night":
                 night = (path, ac["nightq"], len(L))
+            elif kind == "solo":
+                solo = (path, ac["soloq"], len(L))
+            elif kind == "early":
+                early = (path, ac["earlyq"], len(L))
             elif kind == "closure":
                 clos.append((path, "%s · %s" % (params["names"][lang], DAY[lang][params["wd"]]), None))
         for path, q in sorted(hol_defs.items()):
@@ -2337,7 +2403,7 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
             # once, so the Seoul section keeps only the area list and the
             # weather/category rows instead of repeating the same eight links.
             hols, clos = [], []
-        weather = [x for x in (rain, night) if x]
+        weather = [x for x in (rain, night, solo, early) if x]
         secs.append('<section class="idx"><h2>%s</h2><ul>%s</ul>%s%s%s%s</section>' % (
             E(CITY[lang][c]), rows,
             sib_row(t["weather"], weather),
@@ -2362,6 +2428,10 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#faf7f2">
 <title>%s</title>
+<meta property="og:title" content="%s">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-%s-1200x630.png">
+<meta property="og:description" content="%s">
+<meta property="og:type" content="website">
 <meta name="description" content="%s">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="%s">%s
@@ -2372,7 +2442,8 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
 %s
 %s
 <script src="/assets/ktb-install.js?v=20261217a" defer></script></body></html>""" % (
-        HREFLANG[lang], E(t["title"]),
+        HREFLANG[lang], E(t["title"]), E(t["title"]), lang,
+        E(t["desc"].format(np=npages, n=n_places, d=d)),
         E(t["desc"].format(np=npages, n=n_places, d=d)), url, alts, ld, CSS_BASE, man, apptitle,
         E(HOME[lang]), E(BRAND[lang]), E(ac["idx"]), E(t["h1"]),
         E(t["lead"].format(np=npages, n=n_places, d=d)),
@@ -2429,6 +2500,29 @@ def main():
         if len(L) >= MIN_SPOTS:
             defs["/near/%s/night/" % slug(c)] = ("night", dict(c=c), L)
 
+    # Action-intent wave 1 (2026-12-17): solo dining by city, open-early where
+    # the recorded opening time supports it. Solo = rich soloDining.ok on a
+    # food/cafe place; early = home-open rule starts 09:00 or earlier with a
+    # real opening time (street anchors that never close are excluded).
+    solo_by, early_by = defaultdict(list), defaultdict(list)
+    for s in spots:
+        if s["cat"] not in ("food", "cafe"):
+            continue
+        sd = (RICH.get(int(s["no"])) or {}).get("soloDining") or {}
+        if sd.get("ok"):
+            solo_by[s["city"]].append(s)
+        ho = HOPEN_ROWS.get(int(s["no"])) or {}
+        starts = [seg[0] for rule in ho.get("rule") or []
+                  for seg in rule.get("r") or []]
+        if ho.get("st") == "ok" and starts and 0 < min(starts) <= 540:
+            early_by[s["city"]].append(s)
+    for c, L in solo_by.items():
+        if len(L) >= MIN_SPOTS:
+            defs["/near/%s/solo-dining/" % slug(c)] = ("solo", dict(c=c), L)
+    for c, L in early_by.items():
+        if len(L) >= MIN_SPOTS:
+            defs["/near/%s/open-early/" % slug(c)] = ("early", dict(c=c), L)
+
     # Closing-day pages: "Gyeongbokgung closed Tuesday, what to do instead".
     clos = json.load(open(CLOSURES, encoding="utf-8")) if os.path.exists(CLOSURES) else {}
     close_defs, close_skipped = closure_defs(data, clos)
@@ -2470,7 +2564,8 @@ def main():
                 # The city's rain and night lists, so the four answers on the page
                 # can send a reader to the list that covers the day it turns.
                 near = {}
-                for kk, seg in (("rain", "rainy-day"), ("night", "night")):
+                for kk, seg in (("rain", "rainy-day"), ("night", "night"),
+                                ("solo", "solo-dining"), ("early", "open-early")):
                     rp = "/near/%s/%s/" % (slug(params.get("c", "")), seg)
                     if rp != path and rp in defs and defs[rp][0] == kk:
                         near[kk] = (BASE[lang] + rp, len(defs[rp][2]))
@@ -2558,7 +2653,7 @@ def main():
     rep = {"generated": today, "verifiedDate": data["meta"].get("verifiedDate"),
            "page_types": len(defs), "pages_total": len(urls),
            "by_kind": {k: sum(1 for v in defs.values() if v[0] == k)
-                       for k in ("area", "areacat", "rain", "night", "closure")},
+                       for k in ("area", "areacat", "rain", "night", "solo", "early", "closure")},
            "closure_pages": len(close_defs), "closure_skipped": close_skipped,
            "holiday_pages": len(hol_defs), "holiday_skipped": hol_skipped,
            "holiday_dates": {"%s" % k: {"day": v["day"].isoformat(),

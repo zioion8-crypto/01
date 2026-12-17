@@ -307,19 +307,19 @@ for _L, _d in {"en": ("Day", "Night"), "ja": ("昼", "夜間"), "tw": ("白天",
     T[_L]["dayLbl"], T[_L]["nightLbl"] = _d
 
 META = {
-"en": {"title": "Incheon Airport to hotel: taxi, bus, AREX fares 2026",
-       "desc": "Incheon Airport to Myeongdong, Hongdae, Gangnam and 6 more hotel areas: AREX ₩13,000, limousine ₩17,000, taxi from ₩70,000 fixed. Per person and group totals.",
+"en": {"title": "Incheon Airport to Myeongdong: AREX, bus or taxi fare?",
+       "desc": "Incheon Airport to Myeongdong, Hongdae, Gangnam and 6 more hotel areas: AREX ₩13,000, limousine ₩17,000, taxi ₩75,000–95,000 fixed. Per person and group totals.",
        "og": "What it costs from Incheon Airport to your hotel: AREX, bus and taxi, 2026", "locale": "en_US"},
-"ja": {"title": "仁川空港→ホテル 運賃2026｜AREX・バス・タクシー",
+"ja": {"title": "仁川空港から明洞 行き方と料金2026｜AREX・バス",
        "desc": "仁川空港から明洞・弘大・江南など9エリアへ。AREX直通₩13,000、リムジン₩17,000、タクシー定額₩75,000〜95,000。1人分とグループ合計で比較。",
        "og": "仁川空港からホテルまでの運賃：AREX・リムジン・タクシー（2026）", "locale": "ja_JP"},
-"tw": {"title": "仁川機場到飯店 票價比較2026｜AREX・巴士・計程車",
+"tw": {"title": "仁川機場到明洞怎麼去？AREX・巴士・計程車票價",
        "desc": "仁川機場到明洞、弘大、江南等 9 個住宿區：AREX 直達 ₩13,000、機場巴士 ₩17,000、計程車定額 ₩75,000–95,000，每人與同行合計一次看懂。",
        "og": "仁川機場到飯店的交通費：AREX・機場巴士・計程車（2026）", "locale": "zh_TW"},
-"cn": {"title": "仁川机场到酒店 票价对比2026｜AREX・大巴・出租车",
+"cn": {"title": "仁川机场到明洞怎么走？AREX・大巴・出租车多少钱",
        "desc": "仁川机场到明洞、弘大、江南等 9 个住宿区：AREX 直达 ₩13,000、机场大巴 ₩17,000、出租车定额 ₩75,000–95,000，每人票价与同行合计一次看清。",
        "og": "仁川机场到酒店的交通费：AREX・机场大巴・出租车（2026）", "locale": "zh_CN"},
-"es": {"title": "Aeropuerto de Incheon al hotel: tarifas 2026 (AREX, bus, taxi)",
+"es": {"title": "Cómo ir de Incheon a Seúl: AREX, bus o taxi (2026)",
        "desc": "Del aeropuerto de Incheon a Myeongdong, Hongdae, Gangnam y 6 zonas más: AREX ₩13.000, bus ₩17.000, taxi fijo ₩75.000–95.000. Por persona y para el grupo.",
        "og": "Del aeropuerto de Incheon a tu hotel: AREX, bus y taxi en 2026", "locale": "es_ES"},
 }
@@ -833,7 +833,7 @@ def cn_page(data):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<title>仁川机场到酒店交通费2026｜AREX・大巴・出租车</title>
+<title>仁川机场到明洞怎么走？AREX・大巴・出租车多少钱</title>
 <meta name="description" content="仁川机场到明洞、首尔站、弘大、江南等 9 个住宿区的交通费静态对照：AREX 直达 ₩13,000、普通车 ₩4,750、机场大巴 ₩17,000、出租车定额 ₩75,000–95,000，含计算方式。">
 <link rel="canonical" href="{CN_BASE}{CNPAGE}">
 <link rel="alternate" hreflang="zh-Hans" href="{CN_BASE}{CNPAGE}">
@@ -944,7 +944,7 @@ def check_meta():
         tb = len(m["title"].encode("utf-8"))
         assert tb <= 70, (lang, "title", tb)
         assert len(m["desc"]) <= 160, (lang, "desc", len(m["desc"]))
-    cn_title = "仁川机场到酒店交通费2026｜AREX・大巴・出租车"
+    cn_title = "仁川机场到明洞怎么走？AREX・大巴・出租车多少钱"
     assert len(cn_title.encode("utf-8")) <= 70, len(cn_title.encode("utf-8"))
 
 
