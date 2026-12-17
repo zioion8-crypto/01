@@ -13,18 +13,24 @@
    2026-12-14 P1 (#111224): the chairman ended the paywall. All 109 places, the
    39 Korean lines, every tool and the 109-pin .kml are free with no sign-up, so
    the switch is back to 'off'. Nothing is deleted: the Worker, its KV data and the
-   four Creem products stay as they are, dormant, and rollback is this one value. */
+   four Creem products stay as they are, dormant, and rollback is this one value.
+
+   2026-12-17 (audit no. 10): the four LIVE checkout links are gone from this file.
+   It is fetched publicly, and with the switch 'off' the URLs were still readable
+   there — they contradicted the all-free site. The Creem products stay dormant in
+   the dashboard; a rollback pastes fresh links back into checkoutUrls. */
 window.KTB_PASS = {
   mode: 'off',        // 'off' | 'mock' | 'live'
   apiBase: 'https://ktb-pass.zioion8.workers.dev', // ktb-pass Worker (2094 §1)
   mockState: 'active', // mock only: purchased|active|expiring|expired|lifetime|purchaseExpired
-  /* Creem LIVE checkout links, 4 tiers (2096 §4.2). No discount code.
-     Live since 2026-12-12 (2096: the PM flipped the mode at release). */
+  /* 4 tiers (2096 §4.2), no discount code. Emptied 2026-12-17: the site is all free,
+     so no checkout link is shipped. An empty tier keeps its button hidden/disabled
+     in the pass UI, and the day-plan CTA drops the link and falls back to /#ktb-pass. */
   checkoutUrls: {
-    '24h': 'https://www.creem.io/payment/prod_4DZZvoY3E5cIU5RdQCbFaV',
-    '72h': 'https://www.creem.io/payment/prod_2oLSTfGdGMXq5vryOHTvOo',
-    '7d': 'https://www.creem.io/payment/prod_2HXqrS7CNPesKZrEXefVbn',
-    lifetime: 'https://www.creem.io/payment/prod_5eun75wtZuDTFXnUTBqepg'
+    '24h': '',
+    '72h': '',
+    '7d': '',
+    lifetime: ''
   },
   supportUrl: ''      // customer-support link for purchaseExpired
 };
