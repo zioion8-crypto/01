@@ -26,7 +26,7 @@
     /* 2026-12-07 — the closing-day filter. "clos" is the operator-checked file
        (hub/data/spot-closures.json); "day" is the date the reader picked (YYYY-MM-DD)
        or null for "any day". Nothing is dimmed until a date is chosen. */
-    clos: null, day: null, closedN: 0, pickOpen: false,
+    clos: null, day: null, closedN: 0, pickOpen: false, pick100: {},
     /* 2026-12-05 — one place per area used to be free and the rest rendered as a 🔒
        card with an unlock panel. Since 2026-12-14 P1 (#111224) every place is free:
        the list carries no free set at all, so nothing here can lock a row again. */
@@ -123,6 +123,45 @@
     if (!v) return '';
     if (typeof v === 'string') return v;
     return v[k] || v.en || '';
+  }
+  /* 2026-12-17 — 100x100 public-vote selection tag (exact matches only,
+     hub/data/spot100x100.json). A selection fact with its source and year,
+     never an official-certification claim. */
+  var PICK100_LABEL = {
+    en: 'Koreans\u2019 vote \u00b7 100\u00d7100 place (2026)',
+    ja: '\u97d3\u56fd\u4eba\u6295\u7968 \u00b7 100\u00d7100\u540d\u6240\u9078\u51fa (2026)',
+    tw: '\u97d3\u570b\u4eba\u6295\u7968 \u00b7 100\u00d7100\u540d\u6240\u9078\u51fa (2026)',
+    cn: '\u97e9\u56fd\u4eba\u6295\u7968 \u00b7 100\u00d7100\u540d\u6240\u5165\u9009 (2026)',
+    es: 'Voto coreano \u00b7 lugar 100\u00d7100 (2026)'
+  };
+  var PICK100_BANNER = {
+    en: '70 of our 109 places were picked in Korea\u2019s 100\u00d7100 public vote (2026) \u2014 see which ones are open today \u2192',
+    ja: '109\u304b\u6240\u306e\u3046\u306170\u304b\u6240\u304c\u97d3\u56fd\u306e100\u00d7100\u56fd\u6c11\u6295\u7968 (2026) \u3067\u9078\u3070\u308c\u307e\u3057\u305f \u2014 \u4eca\u65e5\u958b\u3044\u3066\u3044\u308b\u5834\u6240\u3092\u898b\u308b \u2192',
+    tw: '109\u8655\u4e2d\u670970\u8655\u7372\u97d3\u570b100\u00d7100\u570b\u6c11\u6295\u7968 (2026) \u9078\u51fa \u2014 \u770b\u4eca\u5929\u54ea\u4e9b\u6709\u958b \u2192',
+    cn: '109\u5904\u4e2d\u670970\u5904\u5165\u9009\u97e9\u56fd100\u00d7100\u56fd\u6c11\u6295\u7968 (2026) \u2014 \u67e5\u770b\u4eca\u5929\u54ea\u4e9b\u5f00\u653e \u2192',
+    es: '70 de nuestros 109 lugares salieron en la votaci\u00f3n p\u00fablica coreana 100\u00d7100 (2026) \u2014 mira cu\u00e1les abren hoy \u2192'
+  };
+  function pick100Label() { return PICK100_LABEL[narrativeKey()] || PICK100_LABEL.en; }
+  function loadPick100() {
+    fetch(DATA + 'spot100x100.json?v=20261217b')
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) {
+        st.pick100 = {};
+        (d.spots || []).forEach(function (no) { st.pick100[no] = 1; });
+        paintPick100Banner();
+        if (st.ready) render();
+      })
+      .catch(function () { st.pick100 = {}; });
+  }
+  function paintPick100Banner() {
+    if (!el.list || document.getElementById('pick100Banner')) return;
+    var a = document.createElement('a');
+    a.id = 'pick100Banner';
+    a.href = '/picks/koreans-100x100/?utm_source=webapp&utm_medium=nearby&utm_campaign=100x100';
+    a.textContent = PICK100_BANNER[narrativeKey()] || PICK100_BANNER.en;
+    a.style.cssText = 'display:block;margin:0 0 12px;padding:12px 14px;border-radius:14px;' +
+      'background:#fff3e8;color:#8a3b12;font-weight:700;font-size:.92rem;line-height:1.45;text-decoration:none';
+    el.list.parentNode.insertBefore(a, el.list);
   }
   function narrativeOf(s) {
     var n = s && s.narrative;
@@ -243,6 +282,7 @@
   paintLocate();
   bindPostcardGuide();
   loadPicks();
+  loadPick100();
   loadClosures();
   loadOpenNow();
   restoreDay();
@@ -1453,6 +1493,7 @@
     if (solo) tags += '<span class="ds-tag ds-tag--solo">' + T('nb.ds.solo') + '</span>';
     if (s.photoTip) tags += '<span class="ds-tag">' + T('nb.ds.photo') + '</span>';
     if (pk) tags += '<span class="ds-tag">' + H.esc(pk === 'l' ? st.badgeL : st.badgeC) + '</span>';
+    if (st.pick100[s.no]) tags += '<span class="ds-tag">\uD83C\uDFC5 ' + H.esc(pick100Label()) + '</span>';
     if (d != null && isFinite(d)) tags += '<span class="ds-tag">' + H.esc(H.dist(d)) + '</span>';
 
     var hrs = hoursText(row);

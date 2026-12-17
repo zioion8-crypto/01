@@ -227,6 +227,45 @@
   /* true when what the reader sees came from a translated slot — then the KR
      mark and the "operator wording" caption would be wrong. */
   /* a plain string, or a {en, ja, tw, cn, es} dictionary (spots.json narrative) */
+  /* 2026-12-17 — 100x100 public-vote selection (exact matches only).
+     Loaded once; the placeholder in the sheet fills when the file arrives. */
+  var PICK100 = null, PICK100_LOADING = false;
+  var PICK100_TEXT = {
+    en: ['Picked by Koreans \u00b7 100\u00d7100 place (2026)',
+         'Selected in the 2026 public vote of the 100\u00d7100 place project (Ministry of Culture, Sports and Tourism \u00b7 Korea Tourism Organization). A public-vote selection, not an official quality certification.'],
+    ja: ['\u97d3\u56fd\u4eba\u6295\u7968 \u00b7 100\u00d7100\u540d\u6240\u9078\u51fa (2026)',
+         '100\u00d7100\u540d\u6240\u767a\u6398\u30d7\u30ed\u30b8\u30a7\u30af\u30c8 (\u6587\u5316\u4f53\u80b2\u89b3\u5149\u90e8\u00b7\u97d3\u56fd\u89b3\u5149\u516c\u793e) \u306e2026\u5e74\u56fd\u6c11\u6295\u7968\u3067\u9078\u3070\u308c\u307e\u3057\u305f\u3002\u516c\u5f0f\u8a8d\u8a3c\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002'],
+    tw: ['\u97d3\u570b\u4eba\u6295\u7968 \u00b7 100\u00d7100\u540d\u6240\u9078\u51fa (2026)',
+         '\u7372\u9078\u65bc100\u00d7100\u540d\u6240\u767c\u6398\u8a08\u756b (\u6587\u5316\u9ad4\u80b2\u89c0\u5149\u90e8\u00b7\u97d3\u570b\u89c0\u5149\u516c\u793e) 2026\u5e74\u570b\u6c11\u6295\u7968\u3002\u9019\u662f\u570b\u6c11\u6295\u7968\u9078\u51fa\uff0c\u4e0d\u662f\u5b98\u65b9\u54c1\u8cea\u8a8d\u8b49\u3002'],
+    cn: ['\u97e9\u56fd\u4eba\u6295\u7968 \u00b7 100\u00d7100\u540d\u6240\u5165\u9009 (2026)',
+         '\u5165\u9009100\u00d7100\u540d\u6240\u53d1\u6398\u9879\u76ee (\u6587\u5316\u4f53\u80b2\u89c2\u5149\u90e8\u00b7\u97e9\u56fd\u89c2\u5149\u516c\u793e) 2026\u5e74\u56fd\u6c11\u6295\u7968\u3002\u8fd9\u662f\u56fd\u6c11\u6295\u7968\u5165\u9009\uff0c\u4e0d\u662f\u5b98\u65b9\u8d28\u91cf\u8ba4\u8bc1\u3002'],
+    es: ['Voto coreano \u00b7 lugar 100\u00d7100 (2026)',
+         'Seleccionado en la votaci\u00f3n p\u00fablica 2026 del proyecto de lugares 100\u00d7100 (Ministerio de Cultura, Deportes y Turismo \u00b7 Organizaci\u00f3n de Turismo de Corea). Una selecci\u00f3n por voto p\u00fablico, no una certificaci\u00f3n oficial de calidad.']
+  };
+  function pick100Fill(no) {
+    var host = document.getElementById('ktb-sd-100x100');
+    if (!host || !PICK100 || !PICK100[no]) return;
+    var k = lang() === 'zh' ? 'tw' : lang();
+    var t = PICK100_TEXT[k] || PICK100_TEXT.en;
+    host.innerHTML = '<b>' + esc(t[0]) + '</b>' + esc(t[1]) +
+      ' <a href="https://spot100x100.kr" target="_blank" rel="noopener">spot100x100.kr</a>' +
+      ' \u00b7 <a href="/picks/koreans-100x100/?utm_source=webapp&utm_medium=detail&utm_campaign=100x100">' +
+      esc(t[0]) + ' \u2192</a>';
+    host.style.display = '';
+  }
+  function pick100Load(no) {
+    if (PICK100) { pick100Fill(no); return; }
+    if (PICK100_LOADING) return;
+    PICK100_LOADING = true;
+    fetch('/hub/data/spot100x100.json?v=20261217b')
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) {
+        PICK100 = {};
+        (d.spots || []).forEach(function (n) { PICK100[n] = 1; });
+        pick100Fill(no);
+      })
+      .catch(function () { PICK100 = {}; });
+  }
   function narrText(v, k) {
     if (!v) return '';
     if (typeof v === 'string') return v;
@@ -540,6 +579,10 @@
       out += '<div class="ktb-sd-oneline"><b>' + esc(T('story')) + '</b>' + esc(narr.text) +
         (narr.note ? '<p class="ktb-sd-orig">' + esc(narr.note) + '</p>' : '') + '</div>';
     }
+
+    /* 100x100 selection block (filled async, hidden until confirmed) */
+    out += '<div class="ktb-sd-oneline" id="ktb-sd-100x100" style="display:none"></div>';
+    setTimeout(function () { pick100Load(s.no); }, 0);
 
     /* one line */
     var tip1 = firstOf(s.tip);

@@ -906,4 +906,10 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/checklist/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/checklist/"/>
   </url>
+  <url>
+    <loc>https://koreatravelbible.com/picks/koreans-100x100/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
