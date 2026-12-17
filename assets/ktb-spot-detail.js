@@ -790,7 +790,7 @@
     richCache[no] = 'pending';
     Promise.resolve(fn(no)).then(function (rich) {
       if (!rich || typeof rich !== 'object') { richCache[no] = 'failed'; return; }
-      Object.keys(rich).forEach(function (k) { spot[k] = rich[k]; });
+      Object.keys(rich).forEach(function (k) { if (k !== 'notice') spot[k] = rich[k]; }); /* spots.json notice is canonical; rich notice can be stale (2026-12-17 audit) */
       spot.__rich = true;
       richCache[no] = true;
       if (cur && Number(cur.no) === no && back && !back.hidden) {

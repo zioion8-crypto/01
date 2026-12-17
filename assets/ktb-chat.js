@@ -838,7 +838,7 @@
       if (a.to && d > a.to) continue;
       out.push(a);
     }
-    out.sort(function (x, y) { return (x.priority || 9) - (y.priority || 9); });
+    out.sort(function (x, y) { var px = typeof x.priority === "number" ? x.priority : 9, py = typeof y.priority === "number" ? y.priority : 9; return px - py; });
     return out;
   }
   function alertText(a, k) {
@@ -1379,7 +1379,7 @@
     var d = todayISO();
     return activeAlerts().filter(function (a) {
       var p = typeof a.priority === 'number' ? a.priority : 9;
-      return p <= 0 || (a.from === d && a.to === d);
+      return p <= 0 || a.to === d; /* ending today = last chance, counts as urgent */
     });
   }
   function badgeSeenToday() {
