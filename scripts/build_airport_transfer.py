@@ -145,6 +145,7 @@ T = {
  "relH": "More for the same trip",
  "relTransit": "Transit cost for your whole trip — Climate Card or T-money",
  "relAround": "Airport → hotel routes, A→B and the night bus",
+        "relNight": "Landing after the last train? Night buses, taxi and the 05:08 train",
  "relNear": "What is open near your hotel today",
  "lblAreaPick": "Choose your hotel area",
 },
@@ -183,6 +184,7 @@ T = {
  "relH": "同じ旅の続き",
  "relTransit": "旅全体の交通費 — 気候同行カードかT-moneyか",
  "relAround": "空港→ホテルの経路・A→B・深夜バス",
+        "relNight": "終電後に着くなら — 深夜バス・タクシー・朝5時8分の始発",
  "relNear": "今日、ホテルの近くで開いている場所",
  "lblAreaPick": "ホテルエリアを選ぶ",
 },
@@ -221,6 +223,7 @@ T = {
  "relH": "同一趟旅程的更多資訊",
  "relTransit": "整趟行程的交通費 — 氣候同行卡或 T-money",
  "relAround": "機場→飯店路線・A→B・深夜巴士",
+        "relNight": "末班車之後抵達？深夜巴士、計程車與清晨 5:08 首班",
  "relNear": "今天飯店附近有開的地方",
  "lblAreaPick": "選擇飯店區域",
 },
@@ -259,6 +262,7 @@ T = {
  "relH": "同一趟旅程的更多信息",
  "relTransit": "整趟行程的交通费 — 气候同行卡还是 T-money",
  "relAround": "机场→酒店路线・A→B・深夜大巴",
+        "relNight": "末班车之后到达？深夜大巴、出租车与清晨 5:08 首班",
  "relNear": "今天酒店附近开着的地方",
  "lblAreaPick": "选择酒店区域",
 },
@@ -297,6 +301,7 @@ T = {
  "relH": "Más para el mismo viaje",
  "relTransit": "El coste de transporte de todo el viaje — Climate Card o T-money",
  "relAround": "Rutas aeropuerto → hotel, A→B y el bus nocturno",
+        "relNight": "¿Aterrizas tras el último tren? Buses nocturnos, taxi y el tren de las 05:08",
  "relNear": "Qué está abierto hoy cerca de tu hotel",
  "lblAreaPick": "Elige la zona del hotel",
 },
@@ -439,7 +444,7 @@ def tool_page(data, lang="en"):
             {"@type": "WebApplication",
              "name": "Incheon Airport to hotel transfer cost calculator (2026)",
              "url": BASE + TOOL,
-             "description": "Compares the AREX Express (₩13,000), the AREX all-stop train (₩4,750 from T1, ₩5,350 from T2), the airport limousine (₩17,000–18,000) and the taxi (Seoul's fixed airport zone fares ₩70,000–95,000, or the official meter) for nine Seoul hotel areas, per person and for the group. Fares are the operators' 2026 prices; the taxi meter range is computed from the Seoul tariff and a TMAP road distance.",
+             "description": "Compares the AREX Express (₩13,000), the AREX all-stop train (₩4,750 from T1, ₩5,350 from T2), the airport limousine (₩17,000–18,000) and the taxi (fixed zone fares ₩75,000–95,000 for these nine areas, ₩70,000 in the Gangseo zone, or the official meter) for nine Seoul hotel areas, per person and for the group. Fares are the operators' 2026 prices; the taxi meter range is computed from the Seoul tariff and a TMAP road distance.",
              "applicationCategory": "TravelApplication", "operatingSystem": "Any (web browser)",
              "inLanguage": ["en", "ja", "tw", "cn", "es"], "isAccessibleForFree": True,
              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
@@ -485,19 +490,19 @@ def tool_page(data, lang="en"):
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="canonical" id="canonical" href="{BASE}{TOOL}">
-<link rel="alternate" hreflang="zh-Hans" href="{CN_BASE}{CNPAGE}">
 <link rel="alternate" hreflang="en" href="{BASE}{TOOL}">
-<link rel="alternate" hreflang="ja" href="{BASE}{TOOL}?lang=ja">
-<link rel="alternate" hreflang="zh-Hant" href="{BASE}{TOOL}?lang=tw">
-<link rel="alternate" hreflang="es" href="{BASE}{TOOL}?lang=es">
+<link rel="alternate" hreflang="ja" href="{BASE}/ja{TOOL}">
+<link rel="alternate" hreflang="zh-Hant" href="{BASE}/tw{TOOL}">
+<link rel="alternate" hreflang="es" href="{BASE}/es{TOOL}">
+<link rel="alternate" hreflang="zh-Hans" href="{CN_BASE}{CNPAGE}">
 <link rel="alternate" hreflang="x-default" href="{BASE}{TOOL}">
 <meta property="og:title" content="{META["en"]["og"]}">
 <meta property="og:description" content="{META["en"]["desc"]}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{BASE}{TOOL}">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="es_ES">
@@ -506,13 +511,16 @@ def tool_page(data, lang="en"):
 <meta name="twitter:description" content="{META["en"]["desc"]}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style>
-</head>
+<link rel="stylesheet" href="/assets/ktb-chat.css?v=20261217a">
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261217a">
+<meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
 <body>
 <div class="wrap">
 <header>
   <div class="kicker" data-i18n="kicker">{e["kicker"]}</div>
   <h1 data-i18n="h1">{e["h1"]}</h1>
   <p class="sub" data-i18n="sub">{e["sub"]}</p>
+  <p class="note" style="font-size:.82rem;line-height:1.6;color:var(--ink2);margin:6px 0 0">The fare is the one for the <b>area</b> you pick, not a quote for one building: the last few minutes from the station or the bus stop to your door are walked, not paid for, and a metered taxi is a range rather than a fixed price. This page compares the operators' published 2026 fares — it does not look up your hotel.</p>
 </header>
 <div class="langs" id="langs" role="group" aria-label="Language"></div>
 
@@ -546,6 +554,17 @@ def tool_page(data, lang="en"):
 
 <section class="panel">
   <div class="modes" id="modes"></div>
+</section>
+
+<section class="panel" id="book">
+  <h2 data-i18n="bookH">Book the airport leg ahead</h2>
+  <p class="small" data-i18n="bookP">The fares above are what you pay at the counter. Both links below book the same leg in advance on Trip.com — the train as a ticket you show at the gate, the car at a price fixed at booking.</p>
+  <div style="display:grid;gap:7px;margin:9px 0 0">
+    <a data-ktb-partner="trip" href="https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-tool-pickup&amp;url=https%3A%2F%2Fwww.trip.com%2Fairport-transfers%2Fairport-icn%2F" target="_blank" rel="sponsored noopener" style="display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;text-decoration:none;color:var(--brand);font-weight:800;font-size:.9rem;line-height:1.35" data-i18n="book1">Incheon Airport → your hotel, car — Trip.com</a>
+    <a data-ktb-partner="trip" href="https://www.jdoqocy.com/click-101945522-15735051?sid=ktb-tool-arex&amp;url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fdetail%2F50095890%2F" target="_blank" rel="sponsored noopener" style="display:block;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;text-decoration:none;color:var(--brand);font-weight:800;font-size:.9rem;line-height:1.35" data-i18n="book2">AREX Express ticket, bought ahead — Trip.com</a>
+  </div>
+
+  <p class="small" data-i18n="bookRef">Affiliate links (Trip.com): the price you pay is the same.</p>
 </section>
 
 <section class="panel" id="areaCard">
@@ -590,6 +609,7 @@ def tool_page(data, lang="en"):
     <a href="/tools/subway-cost-calc/" data-i18n="relTransit">{e["relTransit"]}</a><br>
     <a href="/hub/around/" data-i18n="relAround">{e["relAround"]}</a><br>
     <a href="/hub/nearby/" data-i18n="relNear">{e["relNear"]}</a>
+    <br><a href="/tools/night-arrival/" data-i18n="relNight">Landing after the last train? Night buses, taxi and the 05:08 train</a>
   </p>
 </section>
 
@@ -598,7 +618,7 @@ def tool_page(data, lang="en"):
 <script>
 var D={D}, T={Tj}, META={Mj};
 var lang="en";
-try{{var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\\b/)||[])[1];
+try{{var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\\b/)||[])[1]||(function(){{try{{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|ja|tw|cn|es)$/.test(s)?s:'';}}catch(e){{return '';}}}})();
 var nl=(navigator.language||"").toLowerCase();
 if(q)lang=q;else if(nl.indexOf("ja")===0)lang="ja";
 else if(nl.indexOf("zh")===0)lang=(nl.indexOf("tw")>0||nl.indexOf("hk")>0||nl.indexOf("hant")>0)?"tw":"cn";
@@ -700,10 +720,24 @@ function paint(){{
   build();
 }}
 (function(){{
-  var box=document.getElementById("langs");
+  /* 2026-12-15 (P1-1): the language switch writes ?lang= too — the bottom bar reads
+   that parameter first, so without this it stays in the previous language and a
+   shared link opens the old one. */
+function ktbSyncLangURL(L){{
+  try{{
+    if(window.KTB_TABBAR&&window.KTB_TABBAR.setLang){{window.KTB_TABBAR.setLang(L);return;}}
+    var keep=(location.search||"").replace(/^\?/,"").split("&").filter(function(p){{
+      return p&&!/^lang=(en|ja|tw|cn|es)$/.test(p);
+    }});
+    if(L&&L!=="en")keep.push("lang="+L);
+    history.replaceState(null,"",location.pathname+(keep.length?"?"+keep.join("&"):"")+location.hash);
+  }}catch(e){{}}
+}}
+
+var box=document.getElementById("langs");
   [["en","EN"],["ja","日本語"],["tw","繁中"],["cn","简中"],["es","ES"]].forEach(function(p){{
     var b=document.createElement("button");b.type="button";b.textContent=p[1];b.setAttribute("data-l",p[0]);
-    b.addEventListener("click",function(){{lang=p[0];paint();}});box.appendChild(b);
+    b.addEventListener("click",function(){{lang=p[0];paint();ktbSyncLangURL(lang);}});box.appendChild(b);
   }});
 }})();
 document.getElementById("areas").addEventListener("click",function(e){{var b=e.target.closest("button");if(!b)return;state.area=b.getAttribute("data-a");build();}});
@@ -715,9 +749,21 @@ document.getElementById("minus").addEventListener("click",function(){{state.n=Ma
 document.getElementById("plus").addEventListener("click",function(){{state.n=Math.min(8,state.n+1);document.getElementById("paxV").textContent=state.n;build();}});
 document.getElementById("copyBtn").addEventListener("click",function(){{var b=this,ta=document.getElementById("embedCode");ta.select();try{{document.execCommand("copy");}}catch(e){{}}b.textContent=t("copied");setTimeout(function(){{b.textContent=t("copy");}},1600);}});
 document.getElementById("paxV").textContent=state.n;
+/* KTB-BOOKPANEL — Trip.com (CJ Affiliate) strings for the #book panel, added 2026-12-11 */
+(function(){{var add={{en:{{bookH:'Book the airport leg ahead',bookP:'The fares above are what you pay at the counter. Both links below book the same leg in advance on Trip.com — the train as a ticket you show at the gate, the car at a price fixed at booking.',book1:'Incheon Airport → your hotel, car — Trip.com',book2:'AREX Express ticket, bought ahead — Trip.com',bookRef:'Affiliate links (Trip.com): the price you pay is the same.'}},ja:{{bookH:'空港までの移動を先に予約',bookP:'上の運賃は窓口で払う金額です。下の2つは同じ区間をTrip.comで事前に予約するもので、列車は改札で見せるチケット、車は予約時に確定した料金になります。',book1:'仁川空港→ホテルまで車で — Trip.com',book2:'AREX直通チケットを事前購入 — Trip.com',bookRef:'アフィリエイトリンク（Trip.com）：支払額は変わりません。'}},tw:{{bookH:'機場交通先訂好',bookP:'上面的票價是現場窗口付的金額。下面兩個是把同一段路在 Trip.com 先訂好：列車是閘口出示的車票，接送是預訂時就固定的價格。',book1:'仁川機場→飯店，專車接送 — Trip.com',book2:'AREX 直達車票，先買好 — Trip.com',bookRef:'聯盟連結（Trip.com）：你付的價格不變。'}},cn:{{bookH:'机场交通先订好',bookP:'上面的票价是现场窗口付的金额。下面两个是把同一段路在 Trip.com 先订好：列车是闸口出示的车票，接送是预订时就固定的价格。',book1:'仁川机场→酒店，专车接送 — Trip.com',book2:'AREX 直达车票，先买好 — Trip.com',bookRef:'联盟链接（Trip.com）：你付的价格不变。'}},es:{{bookH:'Reserva el trayecto al aeropuerto con antelación',bookP:'Las tarifas de arriba son las que se pagan en la taquilla. Los dos enlaces reservan el mismo trayecto por adelantado en Trip.com: el tren como billete que muestras en el torno y el coche con el precio fijado al reservar.',book1:'Aeropuerto de Incheon → tu hotel, en coche — Trip.com',book2:'Billete del AREX Express, comprado antes — Trip.com',bookRef:'Enlaces de afiliado (Trip.com): pagas el mismo precio.'}}}};for(var l in add){{if(T[l]){{for(var k in add[l])T[l][k]=add[l][k];}}}}}})();
 paint();
 </script>
-</body>
+<script src="/assets/ktb-pass-config.js?v=20261217a" defer></script>
+<script src="/assets/ktb-chat.js?v=20261217a" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261217a" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261217a" defer></script>
+<!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
+     any more (robots.txt disallows the query). The language the reader last read is
+     remembered in this browser by assets/ktb-lang-link.js, and the tool reads it
+     between ?lang= and navigator.language — so a reader who came from /ja/ still
+     lands on Japanese, and a first visit still follows the browser. -->
+<script src="/assets/ktb-lang-link.js?v=20261217a" defer></script>
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
 </html>
 """
 
@@ -732,6 +778,11 @@ def embed_page(data):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
 <title>Incheon Airport to hotel fare — embeddable — Korea Travel Bible</title>
+<meta name="description" content="Incheon Airport to hotel fare — embeddable — Korea Travel Bible">
+<meta property="og:title" content="Incheon Airport to hotel fare — embeddable — Korea Travel Bible">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
+<meta property="og:description" content="Incheon Airport to hotel fare — embeddable — Korea Travel Bible">
+<meta property="og:type" content="website">
 <link rel="canonical" href="{BASE}{EMBED}">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fffdfa;--brand:#3f6b55}}
@@ -836,19 +887,19 @@ def cn_page(data):
 <title>仁川机场到明洞怎么走？AREX・大巴・出租车多少钱</title>
 <meta name="description" content="仁川机场到明洞、首尔站、弘大、江南等 9 个住宿区的交通费静态对照：AREX 直达 ₩13,000、普通车 ₩4,750、机场大巴 ₩17,000、出租车定额 ₩75,000–95,000，含计算方式。">
 <link rel="canonical" href="{CN_BASE}{CNPAGE}">
-<link rel="alternate" hreflang="zh-Hans" href="{CN_BASE}{CNPAGE}">
 <link rel="alternate" hreflang="en" href="{BASE}{TOOL}">
-<link rel="alternate" hreflang="ja" href="{BASE}{TOOL}?lang=ja">
-<link rel="alternate" hreflang="zh-Hant" href="{BASE}{TOOL}?lang=tw">
-<link rel="alternate" hreflang="es" href="{BASE}{TOOL}?lang=es">
+<link rel="alternate" hreflang="ja" href="{BASE}/ja{TOOL}">
+<link rel="alternate" hreflang="zh-Hant" href="{BASE}/tw{TOOL}">
+<link rel="alternate" hreflang="es" href="{BASE}/es{TOOL}">
+<link rel="alternate" hreflang="zh-Hans" href="{CN_BASE}{CNPAGE}">
 <link rel="alternate" hreflang="x-default" href="{BASE}{TOOL}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta property="og:title" content="仁川机场到酒店 交通费对照（2026）">
 <meta property="og:description" content="9 个住宿区 × AREX・机场大巴・出租车，票价来自运营方 2026 年公布价格，另附计算方式。">
 <meta property="og:url" content="{CN_BASE}{CNPAGE}">
-<meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
+<meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="仁川机场到酒店 交通费对照（2026）">
 <meta name="twitter:description" content="9 个住宿区 × AREX・机场大巴・出租车，票价来自运营方 2026 年公布价格，另附计算方式。">
@@ -883,7 +934,7 @@ a{{color:#2f5d8a}}
 footer{{margin-top:22px;font-size:.76rem;color:var(--ink2);border-top:1px solid var(--line);padding-top:12px}}
 @media(min-width:620px){{.acgrid{{grid-template-columns:1fr 1fr}}}}
 </style>
-</head>
+<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
 <body>
 <div class="wrap">
 <div class="kicker">仁川机场 → 酒店 · 2026 年票价 · 2026 年 12 月 9 日核对 · 简体中文静态版</div>
@@ -895,7 +946,7 @@ footer{{margin-top:22px;font-size:.76rem;color:var(--ink2);border-top:1px solid 
 {''.join(cards)}
 </div>
 <p class="tip">注：AREX・大巴为每人票价（上表按 T1 计，T2 普通车加 ₩600）；出租车为每车价格，中型车为 5 人座，最多 4 位乘客；4 个大行李箱时 2 辆更轻松，国际出租车定额商品以 3 人为限。出租车定额含通行费，打表另加通行费；夜间（22–23、02–04）加 20%，23–02 加 40%。</p>
-<a class="cta" href="{BASE}{TOOL}?lang=cn">按人数和到达时间计算 → 互动版</a>
+<a class="cta" href="{BASE}{TOOL}">按人数和到达时间计算 → 互动版</a>
 </div>
 
 <div class="panel">
@@ -929,12 +980,12 @@ footer{{margin-top:22px;font-size:.76rem;color:var(--ink2);border-top:1px solid 
 <li>出租车费率与机场区间表：首尔市交通（news.seoul.go.kr/traffic/archives/1659）、首尔市物价信息</li>
 <li>道路距离：TMAP 驾车路线（自仁川 T1，2026-12-09 测定）</li>
 </ul>
-<p style="margin:10px 0 0"><a href="{CN_BASE}/hub/nearby/cn/">今天酒店附近开着的地方</a> · <a href="{BASE}/tools/subway-cost-calc/?lang=cn">整趟行程的交通费（气候卡 vs T-money）</a> · <a href="{CN_BASE}/">简体中文首页</a></p>
+<p style="margin:10px 0 0"><a href="https://cn.koreatravelbible.com/hub/nearby/cn/">今天酒店附近开着的地方</a> · <a href="https://cn.koreatravelbible.com/night-arrival/">末班车之后到达：深夜大巴・出租车・空档</a> · <a href="https://koreatravelbible.com/tools/subway-cost-calc/">整趟行程的交通费（气候卡 vs T-money）</a> · <a href="https://cn.koreatravelbible.com/">简体中文首页</a></p>
 </div>
 
 <footer>Korea Travel Bible・独立媒体，与任何运营商或政府机关无关。票价为各运营方公布的成人价格（2026 年 12 月 9 日核对）。票价会变动，最终以运营方页面为准。</footer>
 </div>
-</body>
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
 </html>
 """
 

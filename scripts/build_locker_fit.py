@@ -112,6 +112,7 @@ def body_en():
                  % (hv, " selected" if hv == 4 else "", hv, t["h%d" % hv]))
     P.append("</select>")
     P.append('<div class="out" id="out" aria-live="polite"></div>')
+    P.append('<!-- KTB-TOOLCTA (2026-12-13, Jije audit §3): the tool had no pass link at all.\n     The three tiers that used to live here opened a Creem checkout; since 2026-12-14\n     the slot is a free card (assets/ktb-tool-pass-cta.js). -->\n<section id="ktbToolCta" data-ktb-cta="locker-fit" hidden></section>')
     P.append("</section>")
 
     # staffed counter
@@ -343,6 +344,13 @@ function render(){
     h+='</div>';
   }
   out.innerHTML=h;
+  /* the pass CTA under the box quotes the box and the price just computed */
+  try{
+    if(window.KTB_TOOL_CTA){
+      if(best) window.KTB_TOOL_CTA.update({box:best.l[0], price:won(feeOf(best.l[0],st.weekend,st.hours).total), hours:st.hours});
+      else window.KTB_TOOL_CTA.update({box:'', price:'', hours:st.hours});
+    }
+  }catch(e){}
 }
 
 function paint(){
@@ -374,7 +382,7 @@ function paint(){
 
 function init(){
   try{
-    var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1];
+    var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1]||(function(){try{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|ja|tw|cn|es)$/.test(s)?s:'';}catch(e){return '';}})();
     var nl=(navigator.language||'').toLowerCase();
     if(q)LANG=q;
     else if(nl.indexOf('ja')===0)LANG='ja';
@@ -408,6 +416,9 @@ function init(){
   });
   paint();
 }
+/* assets/ktb-tool-pass-cta.js loads after this block: repaint once it is ready so
+   the CTA below quotes the box and price on screen. */
+window.addEventListener('ktbcta:ready',function(){try{render();}catch(e){}});
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 """
@@ -486,26 +497,27 @@ def build_global():
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/locker-fit/">
-<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/locker-fit/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/locker-fit/">
-<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/locker-fit/?lang=ja">
-<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/locker-fit/?lang=tw">
-<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/locker-fit/?lang=es">
+<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/locker-fit/">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/locker-fit/">
+<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/locker-fit/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/locker-fit/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/locker-fit/">
 <meta property="og:title" content="{t["og"]}">
 <meta property="og:description" content="{t["desc"]}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/tools/locker-fit/">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="es_ES">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style>
-</head>
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261217a">
+<meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
 <body>
 <div class="wrap">
 <div class="kicker" data-k="kick">{t["kick"]}</div>
@@ -521,9 +533,19 @@ def build_global():
 {body_en()}
 <footer data-k="foot">{t["foot"]}</footer>
 </div>
-<script src="/assets/ktb-pdf-track.js?v=20261209a"></script>
+<script src="/assets/ktb-pdf-track.js?v=20261217a"></script>
+<script src="/assets/ktb-pass-config.js?v=20261217a"></script>
+<script src="/assets/ktb-tool-pass-cta.js?v=20261217a"></script>
 <script>{js}</script>
-</body>
+<script src="/assets/ktb-tabbar.js?v=20261217a" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261217a" defer></script>
+<!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
+     any more (robots.txt disallows the query). The language the reader last read is
+     remembered in this browser by assets/ktb-lang-link.js, and the tool reads it
+     between ?lang= and navigator.language — so a reader who came from /ja/ still
+     lands on Japanese, and a first visit still follows the browser. -->
+<script src="/assets/ktb-lang-link.js?v=20261217a" defer></script>
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
 </html>
 """
     path = os.path.join(ROOT, "tools", "locker-fit", "index.html")
@@ -567,19 +589,19 @@ def build_cn():
 <meta name="description" content="{c["desc"]}">
 <meta name="keywords" content="首尔攻略, 韩国自由行, 首尔地铁储物柜, 行李箱寄存, 首尔站储物柜, 明洞储物柜, 弘大储物柜, T-Locker 尺寸, 首尔 行李寄存 多少钱">
 <link rel="canonical" href="https://cn.koreatravelbible.com/locker-fit/">
-<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/locker-fit/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/locker-fit/">
-<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/locker-fit/?lang=ja">
-<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/locker-fit/?lang=tw">
-<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/locker-fit/?lang=es">
+<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/locker-fit/">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/locker-fit/">
+<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/locker-fit/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/locker-fit/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/locker-fit/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Korea Travel Bible · 首尔攻略">
 <meta property="og:title" content="{c["og"]}">
 <meta property="og:description" content="S／M／L 尺寸、平日与周末 4 小时价格、24 寸放不放得下、T-Luggage 柜台在哪（2026 年 12 月 9 日核对）">
 <meta property="og:url" content="https://cn.koreatravelbible.com/locker-fit/">
-<meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
+<meta property="og:locale" content="zh_CN">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--gold:#a9791c;--warn:#a9512c;--warnbg:#fbeee6;--ok:#2f5544;--okbg:#e4efe7}}
 *{{box-sizing:border-box}}
@@ -611,11 +633,15 @@ li{{margin:5px 0}}
 .cta{{display:block;text-decoration:none;background:var(--brand);color:#fff;border-radius:10px;padding:11px 13px;margin:10px 0 0}}
 .cta b{{display:block;font-size:.95rem}}
 .cta span{{display:block;font-size:.75rem;opacity:.93;margin-top:3px}}
+.cta.alt{{background:#fff;color:var(--brand);border:1px solid var(--brand)}}
+.cta.alt span{{color:var(--ink2);opacity:1}}
+.tpc .cta+.cta{{margin-top:8px}}
+.tpc .tip a{{color:var(--brand);font-weight:700}}
 .tip{{font-size:.74rem;color:var(--ink2);margin:9px 0 0;line-height:1.5}}
 .rel a{{display:inline-block;margin:4px 10px 0 0;font-size:.82rem;color:var(--brand)}}
 footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 </style>
-</head>
+<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
 <body>
 <div class="wrap">
 <div class="kicker">{c["kick"]}</div>
@@ -650,6 +676,16 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 </tbody>
 </table>
 <p class="tip">{c["calc_note"]}</p>
+</div>
+
+<!-- KTB-TOOLCTA · 静态三档（2026-12-13）：本页没有脚本（百度端无第三方脚本），
+     所以直接指向免费页面（2026-12-14 起全站免费，Creem 结账已下线）。 -->
+<div class="panel tpc">
+<h2>柜子定下来了，柜子外面的时间也免费</h2>
+<p class="lead">行李放好就空手。车站周边走路可到的 109 处全部免费，连现在开不开都看得到。</p>
+<a class="cta" href="/hub/nearby/cn/"><b>打开 109 处地点</b><span>免注册 · 免付费 · 不含广告</span></a>
+<a class="cta alt" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml"><b>109 钉点地图文件（.kml）</b><span>导入 Google 地图或 Google Earth</span></a>
+<p class="tip">109 处地点 · 39 句韩语 · 全部工具，全部免费。</p>
 </div>
 
 <div class="panel">
@@ -711,15 +747,15 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 <h2>{c["rel_h"]}</h2>
 <a href="https://cn.koreatravelbible.com/airport-transfer/">{c["rel1"]}</a>
 <a href="https://cn.koreatravelbible.com/night-arrival/">{c["rel2"]}</a>
-<a href="https://koreatravelbible.com/tools/subway-cost-calc/?lang=cn#night">{c["rel3"]}</a>
+<a href="https://koreatravelbible.com/tools/subway-cost-calc/#night">{c["rel3"]}</a>
 <a href="https://cn.koreatravelbible.com/near/seoul/euljiro/">{c["rel4"]}</a>
 <a href="https://cn.koreatravelbible.com/hub/nearby/cn/">{c["rel5"]}</a>
-<a href="https://koreatravelbible.com/tools/locker-fit/?lang=cn">互动版（量好尺寸自动判断）</a>
+<a href="https://koreatravelbible.com/tools/locker-fit/">互动版（量好尺寸自动判断）</a>
 </div>
 
 <footer>{c["foot"]}</footer>
 </div>
-</body>
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
 </html>
 """
     path = os.path.join(ROOT, "cn", "locker-fit", "index.html")

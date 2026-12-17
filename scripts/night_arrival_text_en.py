@@ -14,7 +14,7 @@ TEXT["en"] = {
     "og": "Incheon Airport late at night: last train, night bus, taxi (2026)",
     "kick": "Incheon Airport after the last train · 2026 times and fares · read from the operators on 9 December 2026",
     "h1": "Incheon Airport after the last train: night bus, taxi or the 05:08 train",
-    "sub": "The AREX stops at 22:48, and between 02:10 and 03:40 at T1 (01:50 to 03:20 at T2) there is no night bus at all. Pick your terminal, landing time and area in Seoul — this page shows the last departure you can still catch, the fare, and what is left once they are gone.",
+    "sub": "The AREX Express stops at 22:48 and the all-stop to Seoul Station at 23:38 from T1 (23:32 from T2); between 02:10 and 03:40 at T1 (01:50 to 03:20 at T2) there is no night bus at all. Pick your terminal, landing time and area in Seoul — this page shows the last departure you can still catch, the fare, and what is left once they are gone.",
 
     "sum_h": "Three lines, if you read nothing else",
     "s1t": "Landed by 21:45",

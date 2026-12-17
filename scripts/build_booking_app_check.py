@@ -170,10 +170,10 @@ def body_en():
     # one CTA, and it is the free internal one: no affiliate link on this page
     P.append('<section class="panel gap" id="next">')
     P.append('<div class="cta"><div class="lab" data-k="cta_label">%s</div>'
-             '<a class="cta-a" data-ktb-placement="tool_result" href="https://www.creem.io/product/prod_1ltGybaOzA2WB4Ci7QuL5y" target="_blank" rel="noopener">'
-             '<b data-k="cta_title">%s</b><span data-k="cta_sub">%s</span></a>'
-             '<p data-k="cta_note">%s</p></div>'
-             % (t["cta_label"], t["cta_title"], t["cta_sub"], t["cta_note"]))
+             '<a class="cta-a" href="/hub/nearby/">'
+             '<b data-k="cta_b">%s</b><span data-k="cta_s">%s</span></a>'
+             '<p data-k="cta_p">%s</p></div>'
+             % (t["cta_label"], t["cta_b"], t["cta_s"], t["cta_p"]))
     P.append("</section>")
     return "\n".join(P)
 
@@ -300,7 +300,7 @@ function group(id,attr,setter){
 }
 function init(){
   try{
-    var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1];
+    var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1]||(function(){try{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|ja|tw|cn|es)$/.test(s)?s:'';}catch(e){return '';}})();
     var nl=(navigator.language||'').toLowerCase();
     if(q)LANG=q;
     else if(nl.indexOf('ja')===0)LANG='ja';
@@ -389,26 +389,27 @@ def build_global():
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/booking-app-check/">
-<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/booking-app-check/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/booking-app-check/">
-<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/booking-app-check/?lang=ja">
-<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/booking-app-check/?lang=tw">
-<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/booking-app-check/?lang=es">
+<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/booking-app-check/">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/booking-app-check/">
+<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/booking-app-check/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/booking-app-check/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/booking-app-check/">
 <meta property="og:title" content="{t["og"]}">
 <meta property="og:description" content="{t["desc"]}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/tools/booking-app-check/">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="es_ES">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style>
-</head>
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261217a">
+<meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
 <body>
 <div class="wrap">
 <div class="kicker" data-k="kick">{t["kick"]}</div>
@@ -424,10 +425,19 @@ def build_global():
 {body_en()}
 <footer data-k="foot">{t["foot"]}</footer>
 </div>
-<script src="/assets/ktb-pdf-track.js?v=20261211a"></script>
-<script src="/assets/ktb-track.js?v=20261211b" defer></script>
+<script src="/assets/ktb-pass-config.js?v=20261217a"></script>
+<script src="/assets/ktb-pdf-track.js?v=20261217a"></script>
+<script src="/assets/ktb-track.js?v=20261217a" defer></script>
 <script>{js}</script>
-</body>
+<script src="/assets/ktb-tabbar.js?v=20261217a" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261217a" defer></script>
+<!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
+     any more (robots.txt disallows the query). The language the reader last read is
+     remembered in this browser by assets/ktb-lang-link.js, and the tool reads it
+     between ?lang= and navigator.language — so a reader who came from /ja/ still
+     lands on Japanese, and a first visit still follows the browser. -->
+<script src="/assets/ktb-lang-link.js?v=20261217a" defer></script>
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
 </html>
 """
     path = os.path.join(ROOT, "tools", "booking-app-check", "index.html")
@@ -478,19 +488,19 @@ def build_cn():
 <meta name="description" content="{c["desc"]}">
 <meta name="keywords" content="首尔攻略, 韩国自由行, 韩国餐厅预约, 没有韩国电话号码, CatchTable 外国人, CATCHTABLE Global 中文, 韩国 排队 餐厅, 首尔 订位">
 <link rel="canonical" href="https://cn.koreatravelbible.com/booking-app-check/">
-<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/booking-app-check/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/booking-app-check/">
-<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/tools/booking-app-check/?lang=ja">
-<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tools/booking-app-check/?lang=tw">
-<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/tools/booking-app-check/?lang=es">
+<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/booking-app-check/">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/booking-app-check/">
+<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/booking-app-check/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/booking-app-check/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/booking-app-check/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Korea Travel Bible · 首尔攻略">
 <meta property="og:title" content="{c["og"]}">
 <meta property="og:description" content="{c["desc"]}">
 <meta property="og:url" content="https://cn.koreatravelbible.com/booking-app-check/">
-<meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
+<meta property="og:locale" content="zh_CN">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--gold:#a9791c;--warn:#a9512c;--warnbg:#fbeee6;--ok:#2f5544;--okbg:#e4efe7}}
 *{{box-sizing:border-box}}
@@ -526,7 +536,7 @@ li{{margin:6px 0}}
 .rel a{{display:inline-block;margin:4px 10px 0 0;font-size:.82rem;color:var(--brand)}}
 footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 </style>
-</head>
+<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
 <body>
 <div class="wrap">
 <div class="kicker">{c["kick"]}</div>
@@ -605,21 +615,21 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 
 <div class="panel">
 <h2>{c["cta_label"]}</h2>
-<a class="cta" href="https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf" target="_blank" rel="noopener"><b>{c["cta_title"]}</b><span>{c["cta_sub"]}</span></a>
-<p class="tip">{c["cta_note"]}</p>
+<a class="cta" href="/hub/nearby/cn/"><b>免费：附近 109 处核实地点（第一天路线 7 处免费）</b><span>营业时间与价格一起看，不用邮箱、不用注册。</span></a>
+<p class="tip">在地图上一点就到，不用下载任何文件。</p>
 </div>
 
 <div class="panel rel">
 <h2>{c["rel_h"]}</h2>
-<a href="https://koreatravelbible.com/tools/order-card/?lang=cn">{c["rel1"]}</a>
+<a href="https://koreatravelbible.com/tools/order-card/">{c["rel1"]}</a>
 <a href="https://cn.koreatravelbible.com/near/seoul/myeongdong-namdaemun/">{c["rel2"]}</a>
 <a href="https://cn.koreatravelbible.com/hub/nearby/">109 个地点的地图</a>
-<a href="https://koreatravelbible.com/tools/booking-app-check/?lang=cn">互动版（按你的条件判断）</a>
+<a href="https://koreatravelbible.com/tools/booking-app-check/">互动版（按你的条件判断）</a>
 </div>
 
 <footer>{c["foot"]}</footer>
 </div>
-</body>
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
 </html>
 """
     path = os.path.join(ROOT, "cn", "booking-app-check", "index.html")

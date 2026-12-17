@@ -10,7 +10,7 @@ TEXT["ja"] = {
     "og": "仁川空港 深夜到着：終電・深夜バス・タクシー（2026）",
     "kick": "仁川空港 終電後の移動 · 2026年の時刻と運賃 · 2026年12月9日に運営者の公式ページで確認",
     "h1": "仁川空港 終電後に到着したら：深夜バス・タクシー・朝5時8分の始発",
-    "sub": "AREXは22:48で終わり、深夜バスもT1は2時10分から3時40分まで、T2は1時50分から3時20分まで1本もありません。ターミナル・着陸時刻・ソウルのエリアを選ぶと、まだ間に合う最終便と運賃、終わったあとの選択肢が出ます。",
+    "sub": "AREX直通は22:48で終わり、ソウル駅行き各駅停車はT1 23:38・T2 23:32まで。深夜バスもT1は2時10分から3時40分まで、T2は1時50分から3時20分まで1本もありません。ターミナル・着陸時刻・ソウルのエリアを選ぶと、まだ間に合う最終便と運賃、終わったあとの選択肢が出ます。",
 
     "sum_h": "3行だけ読むなら",
     "s1t": "21:45までに着陸",
@@ -169,7 +169,7 @@ TEXT["tw"] = {
     "og": "仁川機場深夜抵達：末班車・深夜巴士・計程車（2026）",
     "kick": "仁川機場 末班車之後 · 2026 時刻與票價 · 2026 年 12 月 9 日查營運方官網",
     "h1": "仁川機場末班車之後：深夜巴士、計程車，或清晨 5:08 的首班車",
-    "sub": "AREX 22:48 就收班，深夜巴士在 T1 是 02:10 到 03:40、T2 是 01:50 到 03:20 之間一班都沒有。選好航廈、落地時間與首爾住宿區，下面會算出你還來得及的末班、票價，以及全部收班後的選擇。",
+    "sub": "AREX 直達 22:48 收班，往首爾站普通車開到 T1 23:38、T2 23:32；深夜巴士在 T1 是 02:10 到 03:40、T2 是 01:50 到 03:20 之間一班都沒有。選好航廈、落地時間與首爾住宿區，下面會算出你還來得及的末班、票價，以及全部收班後的選擇。",
 
     "sum_h": "只讀三行就好",
     "s1t": "21:45 前落地",
@@ -198,7 +198,7 @@ TEXT["tw"] = {
     "st_missed": "已開走",
     "st_always": "24 小時",
     "st_always": "24 小時",
-    "st_always": "24 小时",
+    "st_always": "24 小時",
     "st_gap": "等很久",
     "row_leave": "{t} 開",
     "row_arr": "約 {t} 到",
@@ -330,7 +330,7 @@ TEXT["cn"] = {
     "og": "仁川机场深夜到达：末班车・深夜大巴・出租车（2026）",
     "kick": "仁川机场 末班车之后 · 2026 时刻与票价 · 2026 年 12 月 9 日查运营方官网",
     "h1": "仁川机场末班车之后怎么去首尔：深夜大巴、出租车，或清晨 5:08 首班",
-    "sub": "AREX 22:48 收班，深夜大巴在 T1 是 02:10 到 03:40、T2 是 01:50 到 03:20 之间一班都没有。选好航站楼、落地时间和首尔住宿区域，下面直接算出你还赶得上的末班、票价，以及全部收班后的选择。",
+    "sub": "AREX 直达 22:48 收班，去首尔站的普通车开到 T1 23:38、T2 23:32；深夜大巴在 T1 是 02:10 到 03:40、T2 是 01:50 到 03:20 之间一班都没有。选好航站楼、落地时间和首尔住宿区域，下面直接算出你还赶得上的末班、票价，以及全部收班后的选择。",
 
     "sum_h": "只读三行",
     "s1t": "21:45 前落地",
@@ -485,11 +485,11 @@ TEXT["cn"] = {
 # ---------------------------------------------------------------- Spanish
 TEXT["es"] = {
     "title": "Llegar de madrugada a Incheon: tren o bus nocturno",
-    "desc": "Último AREX 22:48 T1 / 22:40 T2; buses nocturnos hasta las 02:10 en T1 y las 01:50 en T2, sin bus hasta las 03:40 / 03:20 y taxi por zona. Revisado el 2026-12-09.",
+    "desc": "Último AREX 22:48 T1 / 22:40 T2; buses nocturnos hasta las 02:10 en T1 y las 01:50 en T2, sin bus hasta las 03:40 / 03:20 y taxi por zona. Revisado 2026-12-09.",
     "og": "Aeropuerto de Incheon de noche: último tren, bus nocturno y taxi (2026)",
     "kick": "Aeropuerto de Incheon después del último tren · horarios y tarifas 2026 · leídos en las webs de los operadores el 9 de diciembre de 2026",
     "h1": "Aeropuerto de Incheon después del último tren: bus nocturno, taxi o el tren de las 05:08",
-    "sub": "El AREX termina a las 22:48 y entre las 02:10 y las 03:40 en T1 (01:50 a 03:20 en T2) no hay ningún bus nocturno. Elige terminal, hora de aterrizaje y zona de Seúl: la página calcula la última salida que aún puedes tomar, la tarifa y lo que queda cuando ya no hay nada.",
+    "sub": "El AREX Express termina a las 22:48 y el tren que para en todas llega a la estación de Seúl hasta las 23:38 (T1) y 23:32 (T2); entre las 02:10 y las 03:40 en T1 (01:50 a 03:20 en T2) no hay ningún bus nocturno. Elige terminal, hora de aterrizaje y zona de Seúl: la página calcula la última salida que aún puedes tomar, la tarifa y lo que queda cuando ya no hay nada.",
 
     "sum_h": "Tres líneas, si no lees nada más",
     "s1t": "Aterrizas antes de las 21:45",

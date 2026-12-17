@@ -193,9 +193,9 @@ TEXT["ja"] = {
     "rel6": "韓国旅行の無料ツール一覧",
 
     "cta_label": "無料、次に必要なもの",
-    "cta_title": "$0 · 韓国1ページ早見表（PDF）",
-    "cta_sub": "運賃・カード・見せる一言を1ページに。スマホ用。",
-    "cta_note": "無料（$0）：メールアドレスだけ・カード不要。PDFのリンクがメールに届きます。",
+    "cta_b": "確認済み109か所 — すべて無料",
+    "cta_s": "1日目の順路（営業時間と価格つき）、地図は1タップ。",
+    "cta_p": "メールも登録も不要。109か所はブラウザで開きます。",
 
     "foot": "Korea Travel Bible · 無料ツール · 各条件は2026年12月9日に各社のストア表記・規約・ヘルプで確認。予約・代理サービスは行いません。このページは条件を判定するだけで、予約は取りません。",
 }
@@ -388,9 +388,9 @@ TEXT["tw"] = {
     "rel6": "所有免費韓國旅遊工具",
 
     "cta_label": "免費，也是你下一步需要的",
-    "cta_title": "$0 · 韓國一頁速查表（PDF）",
-    "cta_sub": "車資、卡片、要給人看的句子，一頁放進手機。",
-    "cta_note": "免費（$0）：只要信箱、不用信用卡，PDF 連結寄到信箱。",
+    "cta_b": "109 處已核對 — 全部免費",
+    "cta_s": "第一天路線（含營業時間與價格），地圖一鍵打開。",
+    "cta_p": "免信箱、免註冊：109 處直接在瀏覽器打開。",
 
     "foot": "Korea Travel Bible · 免費工具 · 各項條件於 2026 年 12 月 9 日依各官方商店說明、條款與說明中心查核。不提供訂位或代理服務：這頁只判斷條件，不代訂。",
 }
@@ -583,9 +583,9 @@ TEXT["cn"] = {
     "rel6": "所有免费韩国旅游工具",
 
     "cta_label": "免费，也是你下一步需要的",
-    "cta_title": "$0 · 韩国一页速查表（PDF）",
-    "cta_sub": "车费、银行卡、要给人看的句子，一页放进手机。",
-    "cta_note": "不用邮箱。PDF 文件，飞机上也能打开。",
+    "cta_b": "109 处已核对 — 全部免费",
+    "cta_s": "第一天路线（含营业时间与价格），地图一键打开。",
+    "cta_p": "免邮箱、免注册：109 处在浏览器直接打开。",
 
     "foot": "Korea Travel Bible · 免费工具 · 各项条件于 2026 年 12 月 9 日依各官方商店说明、条款与帮助中心核对。不提供订位或代理服务：这一页只判断条件，不代订。",
 }
@@ -778,9 +778,9 @@ TEXT["es"] = {
     "rel6": "Todas las herramientas gratis de Corea",
 
     "cta_label": "Gratis, y es lo siguiente que necesitas",
-    "cta_title": "$0 · Hoja de Corea de una página (PDF)",
-    "cta_sub": "Tarifas, tarjetas y las frases que mostrar, en una página para el móvil.",
-    "cta_note": "Gratis ($0): solo tu correo, sin tarjeta; el enlace del PDF llega ahí.",
+    "cta_b": "109 lugares comprobados — todo gratis",
+    "cta_s": "La ruta del día 1 con horarios y precios, y el mapa en un toque.",
+    "cta_p": "Sin correo y sin registro: los 109 lugares se abren en el navegador.",
 
     "foot": "Korea Travel Bible · herramienta gratis · cada condición leída de la ficha, los términos o el centro de ayuda del operador el 9 de diciembre de 2026. Sin servicio de reservas ni agencia: esta página comprueba condiciones, no toma reservas.",
 }

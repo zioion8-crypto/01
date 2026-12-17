@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang-lock="ja">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  /* ?qa=1 — a test load (390 px checks, screenshots) must not land in GA4 */
+  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fcfaf7">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動</title>
+<meta name="description" content="ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。">
+<!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../icons/favicon-16x16.png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.json">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261217a">
+<link rel="canonical" href="https://koreatravelbible.com/ja/tools/day-route/">
+<link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/day-route/">
+<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/day-route/">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/day-route/">
+<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/day-route/">
+<link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/day-route/">
+<meta property="og:title" content="ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動">
+<meta property="og:description" content="ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://koreatravelbible.com/ja/tools/day-route/">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-ja-1200x630.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="Korea Travel Bible">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動">
+<meta name="twitter:description" content="ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動", "url": "https://koreatravelbible.com/ja/tools/day-route/", "description": "ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。", "applicationCategory": "TravelApplication", "operatingSystem": "Any (web browser)", "inLanguage": "ja", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["18 Seoul areas, 2–5 picked at a time, ordered by distance", "Subway line, stop count and minutes for every hop, with the transfer station", "The 01A, 01B, 402, 405, 401 and 143 buses where they actually stop", "One verified place at each stop, with hours, price and both map links", "Rain plan and a T-money checklist", "The way back to the hotel area with the last-train warning", "A shareable link that restores the same route", "English, Japanese, Chinese (traditional and simplified) and Spanish"], "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}}</script>
+<style>
+:root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167;--sage:#f2f7f3;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:620px;margin:0 auto;padding:0 14px}
+header{background:linear-gradient(168deg,#fdf9f3 0%,#faf1e5 58%,#f6e9d8 100%);border-bottom:1px solid #f0e4d3;padding:18px 0 15px}
+.kicker{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a9512c;font-weight:700}
+h1{font-size:22px;line-height:1.28;margin:5px 0 6px;letter-spacing:-.01em}
+header p{margin:0;font-size:13.5px;color:var(--ink2);max-width:36em}
+.langs{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.langs button{font:600 12.5px/1 inherit;padding:8px 12px;border-radius:999px;border:1px solid #e6d8c6;
+background:#fffdfa;color:var(--ink2);cursor:pointer;min-height:34px}
+.langs button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+main{padding:14px 0 10px}
+section{margin:0 0 15px}
+h2{font-size:15.5px;margin:0 0 7px;display:flex;align-items:center;gap:8px;line-height:1.3}
+h2 .n{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;
+background:var(--brand);color:#fff;font-size:12px;flex:0 0 auto}
+h2 .cnt{margin-left:auto;font-size:12.5px;color:#7a6f60;font-weight:700}
+.hint{margin:0 0 9px;font-size:12.5px;color:#7a6f60}
+/* ---- place chips: two columns, thumb-sized ---- */
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chips button{display:flex;align-items:center;gap:7px;min-height:54px;padding:8px 10px;border-radius:12px;
+border:1px solid #e2d6c4;background:#fff;color:var(--ink);font:700 14px/1.25 inherit;text-align:left;
+cursor:pointer;-webkit-tap-highlight-color:transparent}
+.chips button .em{font-size:19px;line-height:1;flex:0 0 auto}
+.chips button .nm{flex:1;min-width:0;overflow-wrap:anywhere}
+.chips button .ck{flex:0 0 auto;font-size:13px;opacity:0;color:#fff}
+.chips button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chips button[aria-pressed="true"] .ck{opacity:1}
+.chips button:active{transform:scale(.995)}
+.chips.small{display:flex;flex-wrap:wrap;gap:6px}
+.chips.small button{min-height:40px;padding:6px 11px;font-size:13px;border-radius:999px;gap:5px}
+.chips.small button .em{font-size:15px}
+.done{display:flex;justify-content:center;margin-top:10px}
+.done button{font:800 14.5px/1 inherit;padding:14px 18px;border-radius:12px;border:1px solid var(--brand);
+background:var(--brand);color:#fff;cursor:pointer;width:100%;min-height:48px}
+.picked{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.picked .pc{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:6px 8px 6px 11px;border-radius:999px;
+background:#fff;border:1px solid #dcd0be;font:700 13px/1 inherit;color:var(--ink)}
+.picked .pc span{font-size:15px;line-height:1}
+.picked .pc i{font-style:normal;color:#a89b8a;font-size:15px;padding:0 2px}
+.picked .chg{min-height:38px;padding:6px 12px;border-radius:999px;border:1px dashed #c9bba5;background:transparent;
+font:700 13px/1 inherit;color:var(--brand);cursor:pointer}
+.rainbtn{display:flex;align-items:center;gap:9px;width:100%;margin-top:9px;min-height:48px;padding:0 13px;
+border-radius:12px;border:1px solid #e2d6c4;background:#fff;font:700 14px/1 inherit;color:var(--ink2);cursor:pointer;text-align:left}
+.rainbtn .sw{margin-left:auto;width:42px;height:24px;border-radius:999px;background:#ded3c2;position:relative;flex:0 0 auto}
+.rainbtn .sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .15s}
+.rainbtn[aria-pressed="true"]{border-color:#7d9fc4;color:#1f4568;background:#f2f7fc}
+.rainbtn[aria-pressed="true"] .sw{background:#5a86b3}
+.rainbtn[aria-pressed="true"] .sw::after{left:21px}
+/* ---- result ---- */
+#result[hidden],#empty[hidden]{display:none}
+.empty{text-align:center;color:#8a7f70;font-size:14px;padding:22px 12px;background:#fff;border:1px dashed #e2d6c4;border-radius:14px;margin:0}
+.sum{display:flex;align-items:baseline;gap:9px;background:#fff;border:1px solid var(--line);border-radius:13px;
+padding:12px 13px;margin:0 0 10px;flex-wrap:wrap}
+.sum b{font-size:16px;letter-spacing:-.01em}
+.sum small{font-size:12px;color:#7a6f60;font-weight:600}
+.shareb{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:50px;margin:0 0 14px;
+border:0;border-radius:13px;background:var(--brand);color:#fff;font:800 15px/1 inherit;cursor:pointer;
+box-shadow:0 2px 8px rgba(63,107,85,.18)}
+.shareb:active{background:#35604b}
+.copied{margin:-6px 0 12px;font-size:12.5px;color:#3f6b55;font-weight:700;text-align:center}
+.copied[hidden]{display:none}
+.copied input{width:100%;margin-top:6px;padding:8px 10px;border:1px solid #dcd0be;border-radius:9px;font:600 12px/1.3 var(--mono);color:var(--ink);background:#fff}
+/* ---- keep this route: a draft of your own + the $0 one-pager (2026-12-12) ---- */
+.keep{background:linear-gradient(180deg,#f7fbf8 0%,#f2f7f3 100%);border:1px solid #cfe0d6;border-radius:14px;
+  padding:12px 12px 11px;margin:0 0 14px}
+.keep-h{margin:0 0 9px;display:flex;gap:6px;align-items:center;font-size:13.5px;font-weight:800;color:#2f5744;line-height:1.35}
+.keep-h span[aria-hidden]{font-size:15px;line-height:1}
+.keep-b{display:grid;gap:8px}
+.kb{display:flex;gap:10px;align-items:center;width:100%;min-height:56px;padding:10px 12px;border-radius:12px;
+  border:1px solid #cfe0d6;background:#fff;color:var(--ink);font:inherit;text-align:left;text-decoration:none;cursor:pointer}
+.kb .em{font-size:20px;line-height:1;flex:0 0 auto}
+.kb .tx{flex:1;min-width:0}
+.kb b{display:block;font-size:14px;font-weight:800;line-height:1.3}
+.kb small{display:block;font-size:12px;color:#6f7c72;line-height:1.35;margin-top:2px}
+.kb.free{background:#f4faf6;border-color:#c4d9ca}
+.kb:active{transform:scale(.996)}
+.keep-f{margin:9px 0 0;font-size:11.5px;line-height:1.45;color:#7a8a7f}
+/* ---- timeline ---- */
+ol.tl{list-style:none;margin:0;padding:0}
+ol.tl>li{position:relative;padding:0 0 0 40px;margin:0 0 10px}
+ol.tl>li .dot{position:absolute;left:0;top:5px;width:30px;height:30px;border-radius:50%;background:var(--brand);
+color:#fff;display:flex;align-items:center;justify-content:center;font:800 13.5px/1 inherit;z-index:1}
+ol.tl>li .bar{position:absolute;left:14px;top:37px;bottom:-10px;width:2px;background:#e6dccd}
+ol.tl>li:last-child .bar{display:none}
+ol.tl>li.home .dot{background:#7a6f60}
+.card{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 1px 2px rgba(43,38,32,.04)}
+.card>button.head{display:flex;width:100%;gap:8px;align-items:center;padding:11px 12px;background:none;border:0;
+font:inherit;color:inherit;text-align:left;cursor:pointer;min-height:60px}
+.card>button.head .t{flex:1;min-width:0}
+.card>button.head b{display:block;font-size:15.5px;line-height:1.25;letter-spacing:-.01em}
+.card>button.head small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12px;color:#7a6f60;margin-top:2px;line-height:1.35}
+.card>button.head .chev{flex:0 0 auto;color:#9a9184;font-size:11px;transition:transform .15s}
+.card>button.head[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.body{padding:0 12px 12px;border-top:1px solid #f3ede3}
+.ride{background:var(--sage);border:1px solid #dde8e0;border-radius:10px;padding:9px 10px;margin:10px 0 0}
+.ride .rt{display:flex;gap:7px;align-items:flex-start}
+.ride .rt .ic{font-size:16px;line-height:1.3;flex:0 0 auto}
+.ride .rt .tx{flex:1;min-width:0}
+.ride .rt b{display:block;font-size:14.5px;line-height:1.3}
+.ride .rt small{display:block;font-size:11.8px;color:#5c6b60;margin-top:2px;line-height:1.35}
+.legs{margin:7px 0 0;padding:7px 0 0;border-top:1px solid #e2ece5}
+.leg{display:flex;align-items:center;gap:7px;font-size:12.8px;padding:2px 0;color:#3d5347}
+.lnp{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:20px;padding:0 5px;
+border-radius:5px;color:#fff;font:800 11px/1 inherit;flex:0 0 auto}
+.chg{font-size:11.5px;color:#6f6659;padding:3px 0 3px 29px}
+.alts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.alts button{flex:0 0 auto;min-height:38px;padding:7px 11px;border-radius:999px;border:1px solid #d7e2d9;
+background:#fff;font:700 12.5px/1 inherit;color:#3d5347;cursor:pointer}
+.alts button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.spot{display:flex;gap:9px;align-items:center;padding:11px 0 9px;border-bottom:1px solid #f5f0e7}
+.spot .tx{flex:1;min-width:0}
+.spot .cat{display:block;font-size:10px;font-weight:800;color:#9a8f80;text-transform:uppercase;letter-spacing:.07em}
+.spot .nm{display:block;font-size:14px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.spot .nv{flex:0 0 auto;display:inline-flex;align-items:center;min-height:38px;padding:8px 10px;border:1px solid #dbe7de;
+border-radius:9px;font:800 12px/1 inherit;color:var(--brand);text-decoration:none;white-space:nowrap}
+.lock{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:10px 0 0;font-size:12.2px;color:#7a6f60}
+.lock a{display:inline-flex;align-items:center;min-height:38px;padding:8px 11px;border-radius:9px;border:1px solid #e6d8c6;
+background:#fffdfa;color:var(--ink);font:800 12px/1 inherit;text-decoration:none}
+.lock a.p{background:var(--brand);border-color:var(--brand);color:#fff}
+.oc{display:flex;gap:6px;flex-wrap:wrap;padding-top:11px}
+.oc a{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:9px 11px;border-radius:10px;
+border:1px solid #e2d6c4;background:#fffdfa;color:var(--ink);font:700 12.5px/1 inherit;text-decoration:none}
+.oc a .em{font-size:14px;line-height:1}
+.rain{margin-top:10px;font-size:12.5px;line-height:1.4;background:#f1f6fb;border:1px solid #d9e5f2;
+border-radius:9px;padding:8px 10px;color:#22456a}
+.rain b{font-weight:800}
+.note{margin:10px 0 0;font-size:12.8px;line-height:1.45;color:#4b433a}
+.note b{font-weight:800}
+.note a,.body a.plain{color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.taxi{display:block;margin-top:9px;font-size:13px;color:#3d5347}
+.taxi b{font-weight:800}
+/* ---- prep ---- */
+details.prep{background:#fff;border:1px solid var(--line);border-radius:13px;margin:15px 0 0;overflow:hidden}
+details.prep summary{padding:13px;font:800 14.5px/1.3 inherit;cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;min-height:52px}
+details.prep summary::-webkit-details-marker{display:none}
+details.prep summary .chev{margin-left:auto;color:#9a9184;font-size:11px;transition:transform .15s}
+details.prep[open] summary .chev{transform:rotate(180deg)}
+details.prep ul{list-style:none;margin:0;padding:0 13px 10px}
+details.prep li{border-top:1px solid #f4efe6;padding:0;display:flex;align-items:center;gap:8px}
+details.prep label{display:flex;gap:10px;align-items:flex-start;padding:10px 0;font-size:13.5px;line-height:1.4;cursor:pointer;flex:1;min-width:0}
+details.prep input{width:21px;height:21px;margin:0;flex:0 0 auto;accent-color:#3f6b55}
+details.prep li a{color:var(--brand);font-weight:700;white-space:nowrap;font-size:12.5px;padding:8px 4px}
+details.prep label.sel span{color:#9a9184;text-decoration:line-through}
+.fine{font-size:11.8px;line-height:1.5;color:#7a6f60;margin:14px 0 0}
+.mini{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 0 0;font-size:12.5px;font-weight:700}
+.mini a{color:var(--brand);text-decoration:underline;text-underline-offset:2px}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,8px);
+background:#2b2620;color:#fff;font:700 13px/1.3 inherit;padding:10px 14px;border-radius:10px;opacity:0;
+pointer-events:none;transition:opacity .18s,transform .18s;z-index:60;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* ---- trip.com booking card, page bottom (2026-12-11) ---- */
+section.book{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px;margin:18px 0 0}
+section.book h2{margin:0 0 5px}
+.bhint{margin:0 0 10px;font-size:12.8px;line-height:1.45;color:#7a6f60}
+.bk{display:flex;align-items:center;gap:10px;min-height:58px;padding:10px 12px;margin:0 0 8px;
+border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);text-decoration:none}
+.bk:last-of-type{margin-bottom:0}
+.bk .em{font-size:19px;line-height:1;flex:0 0 auto}
+.bk .tx{flex:1;min-width:0}
+.bk b{display:block;font-size:14px;line-height:1.3;letter-spacing:-.01em}
+.bk small{display:block;font-size:11.8px;line-height:1.35;color:#7a6f60;margin-top:2px}
+.bk .go{flex:0 0 auto;color:var(--brand);font-weight:800;font-size:13px}
+.bk:active{background:#f8f2e9}
+.bfine{margin:9px 0 0;font-size:11.5px;line-height:1.45;color:#8a7f70}
+@media(max-width:360px){
+  h1{font-size:20px}
+  .chips button{font-size:13px;min-height:52px;padding:7px 8px}
+  .card>button.head b{font-size:14.5px}
+}
+</style>
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261217a">
+<link rel="stylesheet" href="/assets/ktb-seori.css?v=20261217a">
+<link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261217a">
+<link rel="stylesheet" href="/assets/ktb-day-plan.css?v=20261217a">
+<style id="ktb-norefund-css">
+.ktb-norefund{display:block;margin:10px 0 5px;padding:6px 9px;border:1px solid #f3d9c6;border-radius:8px;
+  background:#fdf1e7;color:#8a3b1e;font-size:11.6px;font-weight:800;line-height:1.42;letter-spacing:0}
+.ktb-norefund a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+</style>
+<link rel="stylesheet" href="/assets/ktb-chat.css?v=20261217a">
+<meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
+<body class="ds-page ds-tool ds-route">
+<header>
+  <div class="wrap">
+    <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-t="kicker">Korea Travel Bible · free tool</div></div>
+    \g<1>今日のソウル、ワンタップで順路\g<2>
+    <p data-t="sub">Pick 2 to 5 places. Get the order, the rides between them and the way back to your bed.</p>
+    <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
+  </div>
+</header>
+<style id="ktb-other-city">
+.ds-other{margin:8px 2px 0;font-size:12.6px;line-height:1.55;color:#5c5348}
+.ds-other.ds-src{margin-top:3px;font-size:11.4px;line-height:1.45;color:#7a6f60}
+</style>
+<main class="wrap">
+
+  <!-- KTB-SAVEDCTA · stage 2 (#112016 §2.5): once a heart is on a place, the
+       shortest way into a route is that heart list — so it is the one Primary
+       on this page, and it only appears when there is something saved. -->
+  <button type="button" class="ds-saved" id="savedCta" hidden>
+    <b id="savedCtaT">Build today's route from your saved places</b>
+    <span id="savedCtaS">Grouped by area, nearest first.</span>
+  </button>
+  <p class="ds-other" id="otherCity" hidden></p>
+  <p class="ds-other ds-src" id="otherCitySrc" hidden></p>
+
+  <!-- KTB-DAYPLAN · 찜한 곳 → N일 동선 (#101076). 비어 있으면 스크립트가 채운다.
+       Stage 2 (#112016 §2.5): folded to one line. The saved-places Primary above is
+       today's single-day route; this is the multi-day plan, and it opens by itself
+       when the home's "Saved (N)" chip sends mode=saved. -->
+  <details class="ds-planfold" id="dayPlanFold">
+    <summary><span class="pf-em" aria-hidden="true">🗓️</span>
+      <span class="pf-t"><b data-t="planFoldT">Plan several days from your saved places</b>
+      <span data-t="planFoldS">1, 3 or 7 days — the saved places grouped by area, with the airport and your bed.</span></span>
+    </summary>
+    <section id="ktbDayPlan" aria-label="My saved places, an N-day route"></section>
+  </details>
+
+  <section id="s1">
+    <h2><span class="n">1</span><span data-t="s1">Where today?</span><span class="cnt" id="cnt">0/5</span></h2>
+    <p class="hint" id="hint1" data-t="s1hint">Tap 2 to 5 places.</p>
+    <div id="picked" class="picked" hidden></div>
+    <div id="gridwrap">
+      <div class="ds-areas" id="chips"></div>
+      <div class="done"><button type="button" id="doneBtn" data-t="done">Show my route</button></div>
+      <div class="hint" id="presets" style="margin-top:10px"></div>
+    </div>
+  </section>
+
+  <section id="s2">
+    <h2><span class="n">2</span><span data-t="s2">Where do you sleep?</span></h2>
+    <p class="hint" data-t="s2hint">Pick one area — the way back is added to the route.</p>
+    <div class="chips small" id="staychips"></div>
+    <button type="button" class="rainbtn" id="rainBtn" aria-pressed="false">
+      <span aria-hidden="true">☔</span><span data-t="rain">Rainy day</span><span class="sw" aria-hidden="true"></span>
+    </button>
+  </section>
+
+  <div id="empty" class="empty" data-t="empty">Tap two places and the route shows up here.</div>
+
+  <section id="result" hidden>
+    <div class="sum"><b id="sumLine"></b><small id="sumSub"></small></div>
+    <button type="button" class="shareb" id="shareBtn"><span aria-hidden="true">📤</span><span data-t="share">Share this route</span></button>
+    <div class="copied" id="copied" hidden></div>
+    <div class="keep" id="keep">
+      <p class="keep-h"><span aria-hidden="true">✉️</span><span data-t="keepH">Keep this route</span></p>
+      <div class="keep-b">
+        <button type="button" class="kb" id="emailBtn">
+          <span class="em" aria-hidden="true">📧</span>
+          <span class="tx"><b data-t="emailMe">Email this route to myself</b><small data-t="emailMeD">Opens your mail app with the stops and rides written out — send it to your own address.</small></span>
+        </button>
+      </div>
+      <p class="keep-f" data-t="keepF">The route leaves from your own mail app, so we never store your address.</p>
+    </div>
+    <ol class="tl" id="tl"></ol>
+    <details class="prep" id="prep">
+      <summary><span aria-hidden="true">🎒</span><span data-t="prep">Before you go</span><span class="chev" aria-hidden="true">▾</span></summary>
+      <ul id="prepList"></ul>
+    </details>
+    <p class="fine" id="fine"></p>
+    <div class="mini">
+      <a href="/tools/subway-cost-calc/" data-t="navFare">Fare calculator</a>
+      <a href="/tools/seoul-transit-map/" data-t="navMap">Seoul transit map</a>
+      <a href="/tools/order-card/" data-t="navCards">Korean cards to show</a>
+      <a href="/hub/nearby/" data-t="navPlaces">The 109 places</a>
+    </div>
+    <!-- KTB-TOOLCTA (2026-12-13, Jije audit §3): three live tiers, straight to
+         a new tab while that checkout existed (retired 2026-12-14), so the route built above is never navigated away.
+         Copy and prices live in assets/ktb-tool-pass-cta.js. -->
+    <section id="ktbToolCta" data-ktb-cta="day-route" hidden></section>
+  </section>
+
+  <!-- KTB-TRIPBOOK · Trip.com booking cards (CJ Affiliate, CID 8140918) for the route's bed and next leg — 2026-12-11 -->
+  <section class="book" id="book">
+    <h2><span aria-hidden="true">🛏️</span><span data-t="bookH">The bed, and the next leg, booked</span></h2>
+    <p class="bhint" data-t="bookP">The route above ends at your bed. These book the same things ahead on Trip.com: the room near these stops, a Seoul tour for tomorrow, the train south.</p>
+    <a class="bk" data-ktb-partner="trip" href="https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-seoul-hotels&amp;url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274" target="_blank" rel="sponsored noopener">
+      <span class="em" aria-hidden="true">🏨</span>
+      <span class="tx"><b data-t="book1">Hotels near these stops — Trip.com</b><small data-t="book1d">Seoul rooms by area, the cancellable ones first</small></span>
+      <span class="go" aria-hidden="true">↗</span>
+    </a>
+    <a class="bk" data-ktb-partner="trip" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-seoul-todo&amp;url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fexperiences%2Fseoul%2F" target="_blank" rel="sponsored noopener">
+      <span class="em" aria-hidden="true">🎟️</span>
+      <span class="tx"><b data-t="book2">Seoul tours and tickets — Trip.com</b><small data-t="book2d">Palaces, the DMZ, a hanbok day: timed entry, no queue</small></span>
+      <span class="go" aria-hidden="true">↗</span>
+    </a>
+    <a class="bk" data-ktb-partner="trip" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-ktx-sb&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020" target="_blank" rel="sponsored noopener">
+      <span class="em" aria-hidden="true">🚄</span>
+      <span class="tx"><b data-t="book3">KTX Seoul → Busan — Trip.com</b><small data-t="book3d">The train south for another day of the trip: times and seats in one place</small></span>
+      <span class="go" aria-hidden="true">↗</span>
+    </a>
+    <p class="bfine" data-t="bookRef">Affiliate links (Trip.com): the price you pay is the same, and we may earn a small commission.</p>
+  </section>
+</main>
+
+<script src="route-data.js?v=20261217a"></script>
+<script src="route-cards.js?v=20261217a"></script>
+<script>
+(function(){
+"use strict";
+
+/* ---------------------------------------------------------------- i18n */
+/* stage 2 (#112016): the saved-places CTA, the area badges and the stop's state.
+   Kept beside T so the existing per-language copy stays as it was. */
+var EXTRA={
+  en:{savedCta:"Build today's route from your {n} saved places",savedCta0:"Build today's route from your saved places",savedCta1:"Build today's route from your saved place",savedCtaSub:"Grouped by area, nearest first — the hearts you tapped, in one walk.",savedNeed2:"Save one more place and the route can start.",areaPlaces:"{n} places",areaPlaces1:"1 place",areaOpen:"{n} open now",areaSolo:"{n} solo OK",stOpen:"Open now",stOpens:"Opens {t}",stClosed:"Closed now",stUnk:"Check hours",tlSave:"Save {name}",planFoldT:"Plan several days from your saved places",planFoldS:"1, 3 or 7 days — the saved places grouped by area, with the airport and your bed.",areaOpen1:"1 open now",areaSolo1:"1 solo OK"},
+  ja:{savedCta:"保存した{n}か所で今日の動線を作る",savedCta0:"保存した場所で今日の動線を作る",savedCta1:"保存した場所で今日の動線を作る",savedCtaSub:"エリアごとにまとめ、近い順に並べます。ハートを押した場所がそのまま一つの散歩に。",savedNeed2:"あと1か所保存すると動線が作れます。",areaPlaces:"{n}か所",areaPlaces1:"1か所",areaOpen:"今 {n} か所営業中",areaSolo:"お一人様 {n}",stOpen:"営業中",stOpens:"{t} 開店",stClosed:"営業時間外",stUnk:"営業時間を確認",tlSave:"{name} を保存",planFoldT:"保存した場所で数日分の動線を作る",planFoldS:"1日・3日・7日。保存した場所をエリアごとにまとめ、空港と宿も入れます。",areaOpen1:"今 1 か所営業中",areaSolo1:"お一人様 1"},
+  tw:{savedCta:"用收藏的 {n} 個地方排今天的動線",savedCta0:"用收藏的地方排今天的動線",savedCta1:"用收藏的地方排今天的動線",savedCtaSub:"依區域分組、由近到遠，把按過愛心的地點排成一段散步。",savedNeed2:"再收藏 1 個地方就能排動線。",areaPlaces:"{n} 處",areaPlaces1:"1 處",areaOpen:"現在 {n} 處營業中",areaSolo:"一人也可 {n}",stOpen:"營業中",stOpens:"{t} 開門",stClosed:"目前休息",stUnk:"請確認營業時間",tlSave:"收藏 {name}",planFoldT:"用收藏的地方排好幾天的動線",planFoldS:"1 天、3 天、7 天——把收藏的地點依區域分組，加上機場與住宿。",areaOpen1:"現在 1 處營業中",areaSolo1:"一人也可 1"},
+  cn:{savedCta:"用收藏的 {n} 个地方排今天的动线",savedCta0:"用收藏的地方排今天的动线",savedCta1:"用收藏的地方排今天的动线",savedCtaSub:"按区域分组、由近到远，把点过爱心的地方排成一段散步。",savedNeed2:"再收藏 1 个地方就能排动线。",areaPlaces:"{n} 处",areaPlaces1:"1 处",areaOpen:"现在 {n} 处营业中",areaSolo:"一人也能吃 {n}",stOpen:"营业中",stOpens:"{t} 开门",stClosed:"现在休息",stUnk:"请确认营业时间",tlSave:"收藏 {name}",planFoldT:"用收藏的地方排好几天的动线",planFoldS:"1 天、3 天、7 天——把收藏的地点按区域分组，加上机场与住宿。",areaOpen1:"现在 1 处营业中",areaSolo1:"一人也能吃 1"},
+  es:{savedCta:"Arma la ruta de hoy con tus {n} lugares guardados",savedCta0:"Arma la ruta de hoy con tus lugares guardados",savedCta1:"Arma la ruta de hoy con el lugar que guardaste",savedCtaSub:"Agrupados por zona y de más cerca a más lejos: los corazones que tocaste, en un solo paseo.",savedNeed2:"Guarda un lugar más y la ruta puede empezar.",areaPlaces:"{n} lugares",areaPlaces1:"1 lugar",areaOpen:"{n} abiertos ahora",areaSolo:"{n} para uno",stOpen:"Abierto ahora",stOpens:"Abre {t}",stClosed:"Cerrado ahora",stUnk:"Mira el horario",tlSave:"Guardar {name}",planFoldT:"Planifica varios días con tus lugares guardados",planFoldS:"1, 3 o 7 días: los lugares guardados por zona, con el aeropuerto y tu cama.",areaOpen1:"1 abierto ahora",areaSolo1:"1 para uno"}
+};
+var T = {
+en:{kicker:"Korea Travel Bible · free tool",h1:"Today's Seoul route, in one tap",
+sub:"Pick 2 to 5 places. Get the order, the rides between them and the way back to your bed.",
+s1:"Where today?",s1hint:"Tap 2 to 5 places.",s2:"Where do you sleep?",
+s2hint:"Pick one area — the way back is added to the route.",rain:"Rainy day",done:"Show my route",
+p1:"First day",changePlaces:"Change places",p2:"Cafés & shopping",p3:"Palaces & market",
+empty:"Tap two places and the route shows up here.",
+sum:"{n} stops · {t} moving",sumSub:"door to door, waits included",
+share:"Share this route",copied:"Link copied — send it to whoever you are with.",
+copyLbl:"Or copy this link:",
+shareText:"My Seoul day: {stops}. Back to {stay}. Opens as the full route: {url}",
+shareTextNoStay:"My Seoul day: {stops}. Opens as the full route: {url}",
+from:"From {name}",start:"Start of the day",change:"Change at {name}",walkEnds:"{n} min on foot at the two ends",
+free:"Free pick",more:"{n} more here",spotsN:"{n} spots",spotN:"1 spot",
+starter:"",all:"",allFree:"Open all {n} nearby places — free",rainPlan:"Rain plan",rainSame:"this pick is indoors, so it works in the rain",
+home:"Back to {name}",homePick:"Where you sleep",homeHint:"Pick where you sleep above and the way back is added here.",
+lastTrain:"Last trains leave central Seoul between about 23:30 and 00:30 — read the platform sign for your line. After that the N night buses run, and T-money works on them.",
+taxi:"Taxi, meter estimate",taxis:"about {fare}, {t} min",
+walk:"Walk",subway:"Subway",bus:"Bus",order:"Order food",shop:"Olive Young",taxiCard:"Taxi",busCard:"Bus",pharm:"Pharmacy",
+tapCard:"The card opens in Korean to show the staff.",
+prep:"Before you go",prepT:"T-money card — charge it with cash; ₩20,000 covers a day",prepT2:"how to top up",
+prepC:"Climate Card — cheaper if you ride 4 or more times a day",prepD:"Data eSIM switched on before you leave the hotel",
+prepP:"Passport — Olive Young asks for it for the tax refund",prepB:"Power bank — maps and translation eat the battery",
+prepU:"Umbrella or a rain jacket — the rain plan is inside each stop",
+note:"Times are door-to-door estimates for a weekday, the wait for a train included. Places come from the 109-spot list checked {date}; fares and hours change by announcement.",
+navFare:"Fare calculator",navMap:"Seoul transit map",navCards:"Korean cards to show",navPlaces:"The 109 places",
+up5:"Up to 5 places.",needTwo:"Pick one more place to see the route.",
+lnA:"AREX",lnG:"Gyeongui–Jungang",lnB:"Suin–Bundang",minS:"min",stopsS:"{n} stops",oneStop:"1 stop",
+cat_food:"Eat",cat_cafe:"Café",cat_beauty:"Beauty",cat_transit:"Transit",cat_culture:"Culture",cat_kpop:"K-pop",cat_market:"Market",cat_indoor:"Indoors",
+yours:"Start with",free0:"Nothing in the packs? Free picks are open.",
+lastTrainLbl:"Last train",nightLbl:"After that",
+bookH:"The bed, and the next leg, booked",
+bookP:"The route above ends at your bed. These book the same things ahead on Trip.com: the room near these stops, a Seoul tour for tomorrow, the train south.",
+book1:"Hotels near these stops — Trip.com",book1d:"Seoul rooms by area, the cancellable ones first",
+book2:"Seoul tours and tickets — Trip.com",book2d:"Palaces, the DMZ, a hanbok day: timed entry, no queue",
+book3:"KTX Seoul → Busan — Trip.com",book3d:"The train south for another day of the trip: times and seats in one place",
+bookRef:"Affiliate links (Trip.com): the price you pay is the same, and we may earn a small commission.",
+keepH:"Keep this route",
+emailMe:"Email this route to myself",
+emailMeD:"Opens your mail app with the stops and rides written out — send it to your own address.",
+freePager:"$0 · the one-page Seoul guide, by email",
+freePagerD:"The checkout asks only for your email and sends the PDF link; no card, no charge.",
+keepF:"The route leaves from your own mail app, so we never store your address.",
+mailSubj:"My Seoul day: {n} stops, about {t}",
+mailHead:"My Seoul day — {n} stops, about {t} door to door.",
+mailFoot:"Open the same route again on your phone:",
+},
+ja:{kicker:"Korea Travel Bible・無料ツール",h1:"今日のソウル、ワンタップで順路",
+sub:"行きたい場所を2〜5か所。順番、移動手段、宿までの帰り道まで出ます。",
+s1:"今日はどこへ？",s1hint:"2〜5か所をタップ。",s2:"泊まるのはどこ？",
+s2hint:"エリアを1つ選ぶと帰り道が付きます。",rain:"雨の日",done:"順路を見る",
+p1:"初日",changePlaces:"場所を変える",p2:"カフェと買い物",p3:"宮殿と市場",
+empty:"2か所タップすると順路が出ます。",
+sum:"{n}か所・移動{t}",sumSub:"ドアtoドア、待ち時間込み",
+share:"この順路を共有",copied:"リンクをコピーしました。一緒に行く人に送ってください。",
+copyLbl:"このリンクをコピー：",
+shareText:"私のソウルの一日：{stops}。{stay}へ戻る。リンクでそのまま開きます：{url}",
+shareTextNoStay:"私のソウルの一日：{stops}。リンクでそのまま開きます：{url}",
+from:"{name}から",start:"一日の始まり",change:"{name}で乗り換え",walkEnds:"両端の徒歩{n}分込み",
+free:"無料1か所",more:"この周辺はあと{n}か所",spotsN:"{n}か所",spotN:"1か所",
+starter:"",all:"",allFree:"近くの{n}か所を開く — 無料",rainPlan:"雨の日プラン",rainSame:"この1か所は屋内なので雨でも大丈夫",
+home:"{name}へ戻る",homePick:"泊まるエリア",homeHint:"上で泊まるエリアを選ぶと、帰り道がここに出ます。",
+lastTrain:"ソウル中心部の終電は路線ごとに23:30〜0:30ごろ。ホームの表示が確実です。その後は深夜バスN、T-moneyで乗れます。",
+taxi:"タクシー（メーター目安）",taxis:"約{fare}・{t}分",
+walk:"徒歩",subway:"地下鉄",bus:"バス",order:"注文",shop:"オリーブヤング",taxiCard:"タクシー",busCard:"バス",pharm:"薬局",
+tapCard:"カードを押すと、店員に見せる韓国語が出ます。",
+prep:"出発前に",prepT:"T-money — 現金でチャージ。1日₩20,000で足ります",prepT2:"方法",
+prepC:"Climate Card — 1日4回以上乗るなら安い",prepD:"データeSIM — ホテルを出る前にON",
+prepP:"パスポート — オリーブヤングの免税で必要",prepB:"モバイルバッテリー — 地図と翻訳で減ります",
+prepU:"傘かレインジャケット — 各スポットに雨の日プランあり",
+note:"時間は平日のドアtoドア目安で、電車の待ち時間込み。場所は{date}に確認した109か所から。運賃と営業時間は告知で変わります。",
+navFare:"運賃計算",navMap:"ソウル交通図",navCards:"見せる韓国語カード",navPlaces:"109か所リスト",
+up5:"5か所までです。",needTwo:"あと1か所選ぶと順路が出ます。",
+lnA:"空港鉄道",lnG:"京義・中央線",lnB:"水仁・盆唐線",minS:"分",stopsS:"{n}駅",oneStop:"1駅",
+cat_food:"食事",cat_cafe:"カフェ",cat_beauty:"コスメ",cat_transit:"交通",cat_culture:"文化",cat_kpop:"K-POP",cat_market:"市場",cat_indoor:"屋内",
+yours:"例から選ぶ",free0:"",lastTrainLbl:"終電",nightLbl:"その後",
+bookH:"宿と次の移動も、先に予約",
+bookP:"上の順路は宿で終わります。下は同じものをTrip.comで先に押さえるもので、この周辺の部屋・明日のソウルのツアー・南へ向かう列車です。",
+book1:"この周辺のホテル — Trip.com",book1d:"ソウルをエリア別に。無料キャンセル可から",
+book2:"ソウルのツアー・チケット — Trip.com",book2d:"宮殿・DMZ・韓服の一日。時間指定で並ばず入れます",
+book3:"KTX ソウル→釜山 — Trip.com",book3d:"旅のもう一日に。時刻と座席をまとめて",
+bookRef:"アフィリエイトリンク（Trip.com）：支払額は変わりません。",
+keepH:"この順路を残す",
+emailMe:"この順路を自分にメールする",
+emailMeD:"メールアプリが開き、立ち寄り先と移動が文章で入ります。宛先はご自分のアドレスを入れて送ってください。",
+freePager:"$0・ソウルの1ページガイドをメールで",
+freePagerD:"決済画面ではメールアドレスだけ。PDFのリンクがそこに届きます。カード不要・無料。",
+keepF:"順路はご自身のメールアプリから送るので、こちらにアドレスは残りません。",
+mailSubj:"ソウルの一日：{n}か所・約{t}",
+mailHead:"ソウルの一日 — {n}か所、移動込みで約{t}。",
+mailFoot:"この順路をもう一度開く：",
+},
+tw:{kicker:"Korea Travel Bible・免費工具",h1:"今天的首爾路線，一鍵排好",
+sub:"挑 2〜5 個地方，順序、交通、回飯店的路都幫你排好。",
+s1:"今天去哪？",s1hint:"點 2〜5 個地方。",s2:"住哪裡？",
+s2hint:"選一個區域，回程自動加上。",rain:"下雨天",done:"看我的路線",
+p1:"第一天",changePlaces:"更改地點",p2:"咖啡與購物",p3:"宮殿與市場",
+empty:"點兩個地方，路線就出現在這裡。",
+sum:"{n} 站・移動 {t}",sumSub:"門到門，含等車",
+share:"分享這條路線",copied:"已複製連結，傳給同行的人。",
+copyLbl:"或複製這個連結：",
+shareText:"我的首爾一日：{stops}，回{stay}。點連結就開完整行程：{url}",
+shareTextNoStay:"我的首爾一日：{stops}。點連結就開完整行程：{url}",
+from:"從{name}",start:"一天的開始",change:"在{name}轉乘",walkEnds:"含兩端步行 {n} 分鐘",
+free:"免費 1 處",more:"這一區還有 {n} 處",spotsN:"{n} 處",spotN:"1 處",
+starter:"",all:"",allFree:"打開附近 {n} 處 — 免費",rainPlan:"雨天方案",rainSame:"這處在室內，下雨也能去",
+home:"回到{name}",homePick:"住宿區域",homeHint:"在上面選住宿區域，回程就會出現在這裡。",
+lastTrain:"首爾市區末班車大約 23:30〜00:30，各路線不同，請看月台標示。之後是 N 深夜公車，T-money 可用。",
+taxi:"計程車（跳表估計）",taxis:"約 {fare}・{t} 分鐘",
+walk:"走路",subway:"地鐵",bus:"公車",order:"點餐",shop:"Olive Young",taxiCard:"計程車",busCard:"公車",pharm:"藥局",
+tapCard:"點卡片，就有給店員看的韓語。",
+prep:"出發前",prepT:"T-money — 用現金加值，一天 ₩20,000 夠",prepT2:"方法",
+prepC:"Climate Card — 一天搭 4 次以上更便宜",prepD:"數據 eSIM — 出飯店前先開好",
+prepP:"護照 — Olive Young 退稅要用",prepB:"行動電源 — 地圖和翻譯很耗電",
+prepU:"雨傘或雨衣 — 每站都有雨天方案",
+note:"時間是平日的門到門估計，已含等車。地點來自 {date} 核對的 109 處清單；票價與營業時間以公告為準。",
+navFare:"票價計算",navMap:"首爾交通圖",navCards:"韓語卡片",navPlaces:"109 處清單",
+up5:"最多 5 個地方。",needTwo:"再點一個地方，路線就出現。",
+lnA:"機場鐵道",lnG:"京義・中央線",lnB:"水仁・盆唐線",minS:"分",stopsS:"{n} 站",oneStop:"1 站",
+cat_food:"吃",cat_cafe:"咖啡",cat_beauty:"美妝",cat_transit:"交通",cat_culture:"文化",cat_kpop:"K-POP",cat_market:"市場",cat_indoor:"室內",
+yours:"從範例開始",free0:"",lastTrainLbl:"末班車",nightLbl:"之後",
+bookH:"住宿和下一段路，先訂好",
+bookP:"上面的路線以住宿收尾。下面把同樣的東西先在 Trip.com 訂好：這一帶的房間、明天的首爾行程、南下的列車。",
+book1:"這一帶的飯店 — Trip.com",book1d:"首爾分區房型，先看可免費取消的",
+book2:"首爾行程與票券 — Trip.com",book2d:"宮殿、DMZ、韓服一日：指定時段，免排隊",
+book3:"KTX 首爾→釜山 — Trip.com",book3d:"留給旅程的另一天：班次與座位一次看",
+bookRef:"聯盟連結（Trip.com）：你付的價格不變。",
+keepH:"留下這條路線",
+emailMe:"把這條路線寄到自己的信箱",
+emailMeD:"會開啟你的郵件 App，把停留點和交通寫成文字——收件人填自己的地址寄出即可。",
+freePager:"$0・首爾一頁攻略，寄到信箱",
+freePagerD:"結帳時只填信箱，PDF 連結就寄到那裡；不用信用卡、不收費。",
+keepF:"路線由你自己的郵件 App 寄出，我們不會留存你的信箱。",
+mailSubj:"我的首爾一日：{n} 個停留點・約 {t}",
+mailHead:"我的首爾一日 — {n} 個停留點，含移動約 {t}。",
+mailFoot:"在手機上重新打開這條路線：",
+},
+cn:{kicker:"Korea Travel Bible·免费工具",h1:"今天的首尔路线，一键排好",
+sub:"挑 2〜5 个地方，顺序、交通、回酒店的路都排好。",
+s1:"今天去哪？",s1hint:"点 2〜5 个地方。",s2:"住哪里？",
+s2hint:"选一个区域，回程自动加上。",rain:"下雨天",done:"看我的路线",
+p1:"第一天",changePlaces:"更换地点",p2:"咖啡与购物",p3:"宫殿与市场",
+empty:"点两个地方，路线就出现在这里。",
+sum:"{n} 站·移动 {t}",sumSub:"门到门，含等车",
+share:"分享这条路线",copied:"已复制链接，发给同行的人。",
+copyLbl:"或复制这个链接：",
+shareText:"我的首尔一日：{stops}，回{stay}。点链接打开完整行程：{url}",
+shareTextNoStay:"我的首尔一日：{stops}。点链接打开完整行程：{url}",
+from:"从{name}",start:"一天的开始",change:"在{name}换乘",walkEnds:"含两端步行 {n} 分钟",
+free:"免费 1 处",more:"这一区还有 {n} 处",spotsN:"{n} 处",spotN:"1 处",
+starter:"",all:"",allFree:"打开附近 {n} 处 — 免费",rainPlan:"雨天方案",rainSame:"这处在室内，下雨也能去",
+home:"回到{name}",homePick:"住宿区域",homeHint:"在上面选住宿区域，回程就会出现在这里。",
+lastTrain:"首尔市区末班车大约 23:30〜00:30，各线路不同，请看站台标示。之后是 N 深夜公交，T-money 可用。",
+taxi:"出租车（打表估价）",taxis:"约 {fare}·{t} 分钟",
+walk:"步行",subway:"地铁",bus:"公交",order:"点餐",shop:"Olive Young",taxiCard:"出租车",busCard:"公交",pharm:"药店",
+tapCard:"点卡片，就有给店员看的韩语。",
+prep:"出发前",prepT:"T-money — 用现金充值，一天 ₩20,000 够",prepT2:"方法",
+prepC:"Climate Card — 一天坐 4 次以上更便宜",prepD:"数据 eSIM — 出酒店前先开好",
+prepP:"护照 — Olive Young 退税要用",prepB:"充电宝 — 地图和翻译很耗电",
+prepU:"雨伞或雨衣 — 每一站都有雨天方案",
+note:"时间是工作日的门到门估计，已含等车。地点来自 {date} 核对的 109 处清单；票价与营业时间以公告为准。",
+navFare:"票价计算",navMap:"首尔交通图",navCards:"韩语卡片",navPlaces:"109 处清单",
+up5:"最多 5 个地方。",needTwo:"再点一个地方，路线就出现。",
+lnA:"机场铁路",lnG:"京义·中央线",lnB:"水仁·盆唐线",minS:"分钟",stopsS:"{n} 站",oneStop:"1 站",
+cat_food:"吃",cat_cafe:"咖啡",cat_beauty:"美妆",cat_transit:"交通",cat_culture:"文化",cat_kpop:"K-POP",cat_market:"市场",cat_indoor:"室内",
+yours:"从示例开始",free0:"",lastTrainLbl:"末班车",nightLbl:"之后",
+bookH:"住宿和下一段路，先订好",
+bookP:"上面的路线以住宿收尾。下面把同样的东西先在 Trip.com 订好：这一带的房间、明天的首尔行程、南下的列车。",
+book1:"这一带的酒店 — Trip.com",book1d:"首尔分区房型，先看可免费取消的",
+book2:"首尔行程与门票 — Trip.com",book2d:"宫殿、DMZ、韩服一日：指定时段，免排队",
+book3:"KTX 首尔→釜山 — Trip.com",book3d:"留给旅程的另一天：班次和座位一次看",
+bookRef:"联盟链接（Trip.com）：你付的价格不变。",
+keepH:"留下这条路线",
+emailMe:"把这条路线发到自己的邮箱",
+emailMeD:"会打开你的邮件 App，把停留点和交通写成文字——收件地址填自己的，发出去即可。",
+freePager:"$0 · 首尔一页攻略，发到邮箱",
+freePagerD:"结账时只填邮箱，PDF 链接就发到那里；不用信用卡、不收费。",
+freePagerCN:"免费一页通（PDF）· 站内直接打开",
+freePagerDCN:"中国大陆可直接下载，不用邮箱、不跳转结账页。",
+keepF:"路线由你自己的邮件 App 发出，我们不保存你的邮箱。",
+mailSubj:"我的首尔一日：{n} 个停留点・约 {t}",
+mailHead:"我的首尔一日 — {n} 个停留点，含交通约 {t}。",
+mailFoot:"在手机上重新打开这条路线：",
+},
+es:{kicker:"Korea Travel Bible · herramienta gratis",h1:"La ruta de hoy por Seúl, en un toque",
+sub:"Elige de 2 a 5 lugares. Te damos el orden, los trayectos y la vuelta al hotel.",
+s1:"¿Adónde hoy?",s1hint:"Toca de 2 a 5 lugares.",s2:"¿Dónde duermes?",
+s2hint:"Elige una zona: añadimos la vuelta.",rain:"Día de lluvia",done:"Ver mi ruta",
+p1:"Primer día",changePlaces:"Cambiar sitios",p2:"Cafés y compras",p3:"Palacios y mercado",
+empty:"Toca dos lugares y aquí aparece la ruta.",
+sum:"{n} paradas · {t} en movimiento",sumSub:"puerta a puerta, con la espera",
+share:"Compartir la ruta",copied:"Enlace copiado: mándalo a quien viaje contigo.",
+copyLbl:"O copia este enlace:",
+shareText:"Mi día en Seúl: {stops}. Vuelta a {stay}. Se abre entera aquí: {url}",
+shareTextNoStay:"Mi día en Seúl: {stops}. Se abre entera aquí: {url}",
+from:"Desde {name}",start:"Empieza el día",change:"Cambio en {name}",walkEnds:"incluye {n} min a pie en los dos extremos",
+free:"Gratis",more:"Aquí hay {n} más",spotsN:"{n} sitios",spotN:"1 sitio",
+starter:"",all:"",allFree:"Abrir los {n} lugares cercanos — gratis",rainPlan:"Plan de lluvia",rainSame:"este sitio es interior, así que sirve con lluvia",
+home:"Vuelta a {name}",homePick:"Dónde duermes",homeHint:"Elige arriba dónde duermes y la vuelta se añade aquí.",
+lastTrain:"Los últimos trenes salen del centro entre las 23:30 y las 00:30, según la línea: mira el cartel del andén. Después funcionan los buses nocturnos N; T-money sirve.",
+taxi:"Taxi, estimación del taxímetro",taxis:"unos {fare}, {t} min",
+walk:"Andando",subway:"Metro",bus:"Bus",order:"Pedir comida",shop:"Olive Young",taxiCard:"Taxi",busCard:"Bus",pharm:"Farmacia",
+tapCard:"La tarjeta se abre en coreano para enseñarla.",
+prep:"Antes de salir",prepT:"Tarjeta T-money cargada en efectivo: con ₩20.000 vas sobrado un día",prepT2:"cómo",
+prepC:"Climate Card: sale mejor si subes 4 veces o más al día",prepD:"eSIM de datos activada antes de salir del hotel",
+prepP:"Pasaporte: lo piden en Olive Young para la devolución de impuestos",prepB:"Batería portátil: los mapas y el traductor gastan",
+prepU:"Paraguas o chubasquero: el plan de lluvia está en cada parada",
+note:"Los tiempos son estimaciones puerta a puerta de un día laborable, con la espera del tren incluida. Los sitios vienen de la lista de 109 comprobada el {date}; tarifas y horarios cambian por anuncio.",
+navFare:"Calculadora de tarifas",navMap:"Mapa de transporte",navCards:"Tarjetas en coreano",navPlaces:"Los 109 sitios",
+up5:"Máximo 5 lugares.",needTwo:"Elige un lugar más y sale la ruta.",
+lnA:"AREX",lnG:"Gyeongui–Jungang",lnB:"Suin–Bundang",minS:"min",stopsS:"{n} paradas",oneStop:"1 parada",
+cat_food:"Comer",cat_cafe:"Café",cat_beauty:"Belleza",cat_transit:"Transporte",cat_culture:"Cultura",cat_kpop:"K-pop",cat_market:"Mercado",cat_indoor:"Interior",
+yours:"Empieza con",free0:"",lastTrainLbl:"Último tren",nightLbl:"Después",
+bookH:"La cama y el siguiente tramo, reservados",
+bookP:"La ruta de arriba termina en tu cama. Aquí reservas lo mismo por adelantado en Trip.com: la habitación cerca de estas paradas, un tour por Seúl para mañana y el tren hacia el sur.",
+book1:"Hoteles cerca de estas paradas — Trip.com",book1d:"Habitaciones en Seúl por zona, primero las de cancelación gratis",
+book2:"Tours y entradas de Seúl — Trip.com",book2d:"Palacios, la DMZ, un día de hanbok: hora fija, sin cola",
+book3:"KTX Seúl → Busan — Trip.com",book3d:"El tren del sur para otro día del viaje: horarios y asientos en un sitio",
+bookRef:"Enlaces de afiliado (Trip.com): el precio que pagas es el mismo.",
+keepH:"Guarda esta ruta",
+emailMe:"Enviarme esta ruta por correo",
+emailMeD:"Abre tu app de correo con las paradas y los trayectos escritos: pon tu propia dirección y envíalo.",
+freePager:"US$ 0 · la guía de una página de Seúl, por correo",
+freePagerD:"En el pago solo piden tu correo y allí llega el enlace al PDF; sin tarjeta y sin cargo.",
+keepF:"La ruta sale desde tu propia app de correo, así que no guardamos tu dirección.",
+mailSubj:"Mi día en Seúl: {n} paradas, unos {t}",
+mailHead:"Mi día en Seúl — {n} paradas, unos {t} puerta a puerta.",
+mailFoot:"Vuelve a abrir esta ruta en el móvil:",
+}
+};
+
+var D = window.KTB_ROUTE;
+var AN = {}, AID = [];
+D.anchors.forEach(function(a){ AN[a.id] = a; AID.push(a.id); });
+var SPOTS = D.spots;         /* fallback; replaced by hub/data/spots.json when it loads */
+var adj = buildAdj();
+
+/* ---------------------------------------------------------------- helpers */
+function t(k){
+  if (T[lang] && T[lang][k] != null) return T[lang][k];
+  if (EXTRA[lang] && EXTRA[lang][k] != null) return EXTRA[lang][k];
+  if (EXTRA2[lang] && EXTRA2[lang][k] != null) return EXTRA2[lang][k];
+  if (EXTRA.en[k] != null) return EXTRA.en[k];
+  if (EXTRA2.en[k] != null) return EXTRA2.en[k];
+  return T.en[k] || '';
+}
+function $(s){ return document.querySelector(s); }
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function fill(s, o){ return s.replace(/\{(\w+)\}/g, function(m, k){ return o[k] != null ? o[k] : m; }); }
+function nm(id){ var a = AN[id]; return a ? (a.n[lang] || a.n.en) : ''; }
+function nmShort(id){ var a = AN[id]; return a ? ((a.s && (a.s[lang] || a.s.en)) || a.n[lang] || a.n.en) : ''; }
+function hav(a, b){
+  var R = 6371, r = Math.PI / 180;
+  var dLa = (b.lat - a.lat) * r, dLo = (b.lng - a.lng) * r;
+  var x = Math.sin(dLa/2)*Math.sin(dLa/2) + Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(dLo/2)*Math.sin(dLo/2);
+  return 2 * R * Math.asin(Math.sqrt(x));
+}
+function walkKm(a, b){ return hav(AN[a], AN[b]) * 1.28; }
+function fmtDur(m){
+  m = Math.max(1, Math.round(m));
+  var h = Math.floor(m/60), mm = m % 60;
+  if (lang === 'ja') return h ? h + '時間' + (mm ? mm + '分' : '') : mm + '分';
+  if (lang === 'tw') return h ? h + '小時' + (mm ? mm + '分' : '') : mm + '分';
+  if (lang === 'cn') return h ? h + '小时' + (mm ? mm + '分钟' : '') : mm + '分钟';
+  return h ? h + ' h ' + (mm ? mm + ' min' : '') : mm + ' min';
+}
+function won(n){ return '₩' + String(Math.round(n/100)*100).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+function lineLabel(ln){
+  if (ln === 'A') return t('lnA');
+  if (ln === 'GJ') return t('lnG');
+  if (ln === 'B') return t('lnB');
+  if (lang === 'ja') return ln + '号線';
+  if (lang === 'tw') return ln + '號線';
+  if (lang === 'cn') return ln + '号线';
+  if (lang === 'es') return 'Línea ' + ln;
+  return 'Line ' + ln;
+}
+function spotCount(n){ return n === 1 ? t('oneStop') : fill(t('stopsS'), {n: n}); }
+function minTxt(n){ return (lang === 'en' || lang === 'es') ? n + ' ' + t('minS') : n + t('minS'); }
+function linePill(ln){
+  var c = D.lcol[ln] || '#3f6b55';
+  var txt = (ln === 'A') ? 'AREX' : (ln === 'GJ' ? 'GJ' : (ln === 'B' ? 'B' : ln));
+  return '<i class="lnp" style="background:' + c + '">' + esc(txt) + '</i>';
+}
+
+/* ---------------------------------------------------------------- subway */
+function buildAdj(){
+  var a = {};
+  function add(x, y, ln){
+    (a[x] = a[x] || []).push([y, ln, D.lmin[ln]]);
+    (a[y] = a[y] || []).push([x, ln, D.lmin[ln]]);
+  }
+  for (var ln in D.lines){
+    var q = D.lines[ln];
+    for (var i = 0; i < q.length - 1; i++) add(q[i], q[i+1], ln);
+  }
+  D.gj.forEach(function(e){ add(e[0], e[1], 'GJ'); });
+  return a;
+}
+function rideFromTo(src, dst){
+  var pq = [[0, src, '', []]], best = {}, guard = 0;
+  while (pq.length && guard++ < 4000){
+    pq.sort(function(x, y){ return x[0] - y[0]; });
+    var n = pq.shift(), cost = n[0], st = n[1], ln = n[2], path = n[3];
+    var key = st + '|' + ln;
+    if (best[key] == null) best[key] = cost; else continue;
+    if (st === dst){
+      var legs = [], v;
+      for (var i = 0; i < path.length; i++){
+        v = path[i];
+        if (legs.length && legs[legs.length-1].line === v[0]){
+          var L = legs[legs.length-1]; L.to = v[2]; L.stops += 1; L.min += v[3];
+        } else {
+          legs.push({line: v[0], from: v[1], to: v[2], stops: 1, min: v[3]});
+        }
+      }
+      return legs;
+    }
+    var es = adj[st] || [];
+    for (var j = 0; j < es.length; j++){
+      var e = es[j], nc = cost + e[2] + ((ln && e[1] !== ln) ? D.transfer : 0);
+      pq.push([nc, e[0], e[1], path.concat([[e[1], st, e[0], e[2]]])]);
+    }
+  }
+  return null;
+}
+function subwayLegs(aId, bId){
+  var A = AN[aId], B = AN[bId], best = null;
+  A.st.forEach(function(sa){
+    B.st.forEach(function(sb){
+      if (sa[0] === sb[0]) return;
+      var legs = rideFromTo(sa[0], sb[0]);
+      if (!legs) return;
+      var ride = 0;
+      legs.forEach(function(l){ ride += l.min + D.wait[l.line]; });
+      var total = ride + sa[1] + sb[1];
+      if (!best || total < best.total) best = {total: total, legs: legs, access: sa[1] + sb[1]};
+    });
+  });
+  return best;
+}
+function busNos(aId, bId){
+  return (AN[aId].bus || []).filter(function(r){ return AN[bId].bus.indexOf(r) > -1; });
+}
+function fareOf(km){
+  var f = 4800 + Math.max(0, Math.round((km - 1.6) / 0.131)) * 100;
+  return f;
+}
+function legOptions(aId, bId){
+  var out = [], d = walkKm(aId, bId);
+  if (d <= 1.8) out.push({m: 'walk', t: Math.max(3, Math.round(d / 0.078))});
+  var s = subwayLegs(aId, bId);
+  if (s) out.push({m: 'sub', t: Math.round(s.total), legs: s.legs, walk: s.access});
+  var bs = busNos(aId, bId);
+  if (bs.length && d > 0.8) out.push({m: 'bus', t: Math.round(d / 0.22 + 6), nos: bs});
+  if (d >= 1) out.push({m: 'taxi', t: Math.round(d / 0.30 + 4), fare: fareOf(d)});
+  out.sort(function(x, y){ return x.t - y.t; });
+  /* A taxi is always offered as a tap, but the line the card leads with is the
+     walk, the subway or the bus — the thing a visitor came here to use. */
+  var pub = out.filter(function(o){ return o.m !== 'taxi'; });
+  pub.sort(function(x, y){ return x.t - y.t; });
+  return pub.length ? pub.concat(out.filter(function(o){ return o.m === 'taxi'; })) : out;
+}
+
+/* ---------------------------------------------------------------- state */
+var lang = 'en';
+try {
+  var q = (location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/) || [])[1]||(function(){try{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|ja|tw|cn|es)$/.test(s)?s:'';}catch(e){return '';}})();
+  if (true) { lang = "ja"; }
+  else {
+    var nl = (navigator.language || '').toLowerCase();
+    if (nl.indexOf('ja') === 0) lang = 'ja';
+    else if (nl.indexOf('zh') === 0) lang = (/tw|hk|hant/.test(nl) ? 'tw' : 'cn');
+    else if (nl.indexOf('es') === 0) lang = 'es';
+  }
+} catch (e) {}
+
+var S = {sel: [], stay: null, rain: false, open: null, pickOpen: true, opt: {}};
+(function initFromURL(){
+  try {
+    var sp = (location.search.match(/[?&]spots=([^&]+)/) || [])[1];
+    if (sp){
+      S.sel = decodeURIComponent(sp).split(',').filter(function(x){ return AN[x]; }).slice(0, 5);
+    }
+    var st = (location.search.match(/[?&]stay=([^&]+)/) || [])[1];
+    if (st && AN[st]) S.stay = st;
+    if (/[?&]rain=1(?:&|$)/.test(location.search)) S.rain = true;
+    if (S.sel.length >= 2) S.pickOpen = false;
+  } catch (e) {}
+})();
+
+/* ---------------------------------------------------------------- order */
+function orderCost(path){
+  var c = 0, cur = S.stay ? AN[S.stay] : null;
+  path.forEach(function(id){ if (cur) c += hav(cur, AN[id]); cur = AN[id]; });
+  if (cur && S.stay) c += hav(cur, AN[S.stay]);
+  return c;
+}
+function bestOrder(){
+  var rest = S.sel.slice(), path = [], cur = S.stay ? AN[S.stay] : null;
+  while (rest.length){
+    var bi = 0, bd = 1e9;
+    for (var i = 0; i < rest.length; i++){
+      var d = cur ? hav(cur, AN[rest[i]]) : i;
+      if (d < bd){ bd = d; bi = i; }
+    }
+    path.push(rest.splice(bi, 1)[0]);
+    cur = AN[path[path.length-1]];
+  }
+  var improved = true, guard = 0;
+  while (improved && guard++ < 10){
+    improved = false;
+    for (var a = 0; a < path.length - 1; a++){
+      for (var b = a + 1; b < path.length; b++){
+        var np = path.slice(0, a).concat(path.slice(a, b + 1).reverse(), path.slice(b + 1));
+        if (orderCost(np) < orderCost(path) - 1e-9){ path = np; improved = true; }
+      }
+    }
+  }
+  return path;
+}
+
+/* ---------------------------------------------------------------- spots near an area */
+function spotsIn(id, km){
+  var a = AN[id], out = [];
+  SPOTS.forEach(function(s){ var d = hav(a, s); if (d <= km) out.push({s: s, d: d}); });
+  out.sort(function(x, y){ return x.d - y.d; });
+  return out;
+}
+function spotsNear(id){
+  var near = spotsIn(id, 0.9);
+  return near.length ? near : spotsIn(id, 1.6);
+}
+/* the shop and the locker are not why anyone comes to an area, and a spot that
+   carries the same name as the area tells the reader nothing; a spot already
+   shown at an earlier stop of the same day is skipped. The radius widens only
+   as far as it has to go. */
+function freePick(id, used){
+  var ladder = [0.9, 1.6, 4, 9], i, j, list, s;
+  used = used || {};
+  var area = AN[id].n.en;
+  var passes = [
+    function(s){ return s.cat !== 'beauty' && s.cat !== 'transit'; },
+    function(){ return true; }
+  ];
+  for (i = 0; i < ladder.length; i++){
+    for (var p = 0; p < passes.length; p++){
+      list = spotsIn(id, ladder[i]);
+      for (j = 0; j < list.length; j++){
+        s = list[j].s;
+        if (!passes[p](s) || used[s.n]) continue;
+        used[s.n] = 1;
+        return s;
+      }
+    }
+  }
+  list = spotsIn(id, 1.2);
+  return list.length ? list[0].s : null;
+}
+function spotName(s){
+  if (lang === 'ja') return s.ja || s.en;
+  if (lang === 'tw') return s.zh || s.cn || s.en;
+  if (lang === 'cn') return s.cn || s.en;
+  return s.en;
+}
+function rainSpot(id, used){
+  var a = AN[id], best = null;
+  SPOTS.forEach(function(s){
+    if (!s.rain || (used && used[s.n])) return;
+    var d = hav(a, s);
+    if (d <= 1.6 && (!best || d < best.d)) best = {s: s, d: d};
+  });
+  if (best && used) used[best.s.n] = 1;
+  return best ? best.s : null;
+}
+
+/* ---------------------------------------------------------------- render */
+function setLangButtons(){
+  var box = $('#langs');
+  box.innerHTML = '';
+  [['en','EN'],['ja','日本語'],['tw','繁中'],['cn','简体'],['es','ES']].forEach(function(p){
+    var b = document.createElement('button');
+    b.type = 'button'; b.textContent = p[1];
+    b.setAttribute('aria-pressed', p[0] === lang ? 'true' : 'false');
+    b.addEventListener('click', function(){
+      if (lang === p[0]) return;
+      lang = p[0];
+      paintAll();
+      syncURL();
+    });
+    box.appendChild(b);
+  });
+}
+
+function paintStatic(){
+  document.documentElement.lang = lang === 'tw' ? 'zh-Hant' : (lang === 'cn' ? 'zh-Hans' : lang);
+  /* P2-1 (2026-12-15): the footer nav kept an English screen-reader name in every
+     language. */
+  var fnav = document.querySelector('footer.ktb-legal nav');
+  if (fnav) fnav.setAttribute('aria-label', ({en:'Site information',ja:'サイト情報',tw:'網站資訊',cn:'网站信息',es:'Información del sitio'})[lang] || 'Site information');
+  var els = document.querySelectorAll('[data-t]');
+  for (var i = 0; i < els.length; i++){
+    var k = els[i].getAttribute('data-t');
+    if (t(k)) els[i].textContent = t(k);
+  }
+  var lf = document.querySelector('form[data-ktb-lead]');
+  if (lf) lf.setAttribute('data-lang', lang);
+  $('#fine').textContent = fill(t('note'), {date: D.spotsVerified || '2026-12-08'});
+  setMeta();
+}
+var EXTRA2={
+  en:{hbK:"109 places · 39 lines · all free",hbT:"Seoul, Busan, Jeju — every place free, no sign-up",hbS:"No pass · no account · the 109-pin map file (.kml) is free too",hbGo:"Open the 109 →",lfPriv:"Privacy Policy",lfTerms:"Terms",lfAbout:"About",lfContact:"Contact",lfAffT:"Affiliate disclosure:",lfAff:"some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.",lfAdsT:"No ad scripts:",lfAds:"this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the",lfPrivL:"Privacy Policy",leadPriv:"Privacy policy",leadT:"Free Korea trip checklist",leadP:"Get the free checklist by email — one page for the last days before you fly. One email, no spam, delete on request.",leadL:"Your email address",leadBtn:"Email me the free checklist",leadNote:"Final step opens our secure Google Form to confirm — your email is only stored after you submit there.",leadConsent:"I agree Korea Travel Bible may store my email to send the checklist and occasional Korea travel tips. I can withdraw or ask for deletion any time."},
+  ja:{hbK:"109か所 · 韓国語39フレーズ · すべて無料",hbT:"ソウル・釜山・済州 — どの場所もそのまま開けます。登録なし",hbS:"パス不要 · アカウント不要 · 109ピン地図ファイル（.kml）も無料",hbGo:"109か所を開く →",lfPriv:"プライバシーポリシー",lfTerms:"利用規約",lfAbout:"運営について",lfContact:"お問い合わせ",lfAffT:"アフィリエイト表記：",lfAff:"このページの予約リンク（Klook・KKday・Trip.com・GetYourGuide・Creatrip・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに紹介料が入ることがありますが、支払う金額は変わりません。109か所・韓国語39フレーズ・地図ファイルはすべて無料です。",lfAdsT:"広告スクリプトなし：",lfAds:"当サイトは広告配信ネットワークを読み込まず、広告 Cookie も書きません。収益はスポンサー表記のあるアフィリエイトリンクで支えています。詳細は",lfPrivL:"プライバシーポリシー",leadPriv:"プライバシーポリシー",leadT:"韓国旅行の無料チェックリスト",leadP:"出発前の最後の数日に使う1ページをメールで無料配信します。メールは1通、しつこい配信はしません。削除の依頼もいつでもどうぞ。",leadL:"メールアドレス",leadBtn:"無料チェックリストを受け取る",leadNote:"最後の画面で安全な Google フォームが開きます。メールの保存はそこで送信した後だけです。",leadConsent:"Korea Travel Bible が、チェックリストと韓国旅行のヒントを送るためにメールアドレスを保存することに同意します。配信停止や削除の依頼はいつでもできます。"},
+  tw:{hbK:"109 處 · 39 句韓語 · 全部免費",hbT:"首爾、釜山、濟州 — 每個地方都能直接打開，免註冊",hbS:"免通行證 · 免帳號 · 109 釘點地圖檔（.kml）也免費",hbGo:"打開 109 處 →",lfPriv:"隱私政策",lfTerms:"服務條款",lfAbout:"關於我們",lfContact:"聯絡我們",lfAffT:"聯盟行銷說明：",lfAff:"本頁的預訂連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）為聯盟連結；透過連結預訂時本站可能獲得少量佣金，你支付的價格不變。109 處地點、39 句韓語與地圖檔全部免費。",lfAdsT:"沒有廣告腳本：",lfAds:"本站不載入廣告聯播網、不寫廣告 Cookie；營運靠標示為贊助的聯盟連結。詳見",lfPrivL:"隱私政策",leadPriv:"隱私政策",leadT:"免費韓國旅遊清單",leadP:"用 email 免費寄出清單——出發前最後幾天用的一頁。只寄一封，不騷擾，可隨時要求刪除。",leadL:"你的 email",leadBtn:"把免費清單寄給我",leadNote:"最後一步會開啟安全的 Google 表單確認——email 只在你送出後才儲存。",leadConsent:"我同意 Korea Travel Bible 儲存我的 email，用來寄送清單與偶爾的韓國旅遊提示；我隨時可以取消或要求刪除。"},
+  cn:{hbK:"109 处 · 39 句韩语 · 全部免费",hbT:"首尔、釜山、济州 — 每个地方都能直接打开，免注册",hbS:"免通行证 · 免账号 · 109 钉点地图文件（.kml）也免费",hbGo:"打开 109 处 →",lfPriv:"隐私政策",lfTerms:"服务条款",lfAbout:"关于我们",lfContact:"联系我们",lfAffT:"联盟营销说明：",lfAff:"本页的预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）为联盟链接；通过链接预订时本站可能获得少量佣金，你支付的价格不变。109 处地点、39 句韩语与地图文件全部免费。",lfAdsT:"没有广告脚本：",lfAds:"本站不加载广告联播网、不写广告 Cookie；运营靠标注为赞助的联盟链接。详见",lfPrivL:"隐私政策",leadPriv:"隐私政策",leadT:"免费韩国旅行清单",leadP:"用 email 免费寄出清单——出发前最后几天用的一页。只寄一封，不骚扰，可随时要求删除。",leadL:"你的 email",leadBtn:"把免费清单寄给我",leadNote:"最后一步会打开安全的 Google 表单确认——email 只在你提交后才保存。",leadConsent:"我同意 Korea Travel Bible 保存我的 email，用来寄送清单与偶尔的韩国旅行建议；我随时可以取消或要求删除。"},
+  es:{hbK:"109 lugares · 39 frases · todo gratis",hbT:"Seúl, Busan y Jeju — cada lugar se abre completo, sin registro",hbS:"Sin pase · sin cuenta · el archivo de mapa con 109 pines (.kml) también es gratis",hbGo:"Abrir los 109 →",lfPriv:"Política de privacidad",lfTerms:"Términos",lfAbout:"Sobre nosotros",lfContact:"Contacto",lfAffT:"Divulgación de afiliados:",lfAff:"algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son enlaces de afiliado: si reservas por uno, podemos ganar una pequeña comisión y el precio que pagas no cambia. Los 109 lugares, las 39 frases y el archivo de mapa son gratis.",lfAdsT:"Sin scripts de anuncios:",lfAds:"este sitio no carga ninguna red publicitaria ni escribe cookies de anuncios; se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la",lfPrivL:"Política de privacidad",leadPriv:"Política de privacidad",leadT:"Checklist de Corea gratis",leadP:"Recibe el checklist gratis por email: una página para los últimos días antes de volar. Un solo correo, sin spam, y puedes pedir que lo borremos.",leadL:"Tu email",leadBtn:"Mándame el checklist gratis",leadNote:"El último paso abre nuestro formulario de Google para confirmar: tu email solo se guarda cuando lo envías allí.",leadConsent:"Acepto que Korea Travel Bible guarde mi email para enviarme el checklist y consejos de viaje por Corea. Puedo darme de baja o pedir que lo borren en cualquier momento."}
+};
+var META = {
+  en:{title:"Seoul 1-day itinerary planner: order 2–5 places by subway",
+      desc:"Pick 2 to 5 places in Seoul and this free tool orders them: subway line, bus number, minutes and fare between stops, a free place at each, the way home."},
+  ja:{title:"ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動",
+      desc:"ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。"},
+  tw:{title:"首爾一日行程怎麼排？選2–5個景點自動排順序2026",
+      desc:"選 2〜5 個首爾景點，免費排出順序：地鐵路線與站數、公車、所需時間、每一站的免費 1 處，還有回飯店的路。不用登入。"},
+  cn:{title:"首尔一日游路线怎么排？选2–5个地方自动规划2026",
+      desc:"选 2〜5 个首尔景点，免费排出顺序：地铁路线与站数、公交、所需时间、每一站的免费 1 处，还有回酒店的路。不用登录。"},
+  es:{title:"Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro",
+      desc:"Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta."}
+};
+function setMeta(){
+  var m = META[lang] || META.en;
+  document.title = m.title;
+  function set(sel, attr, val){ var e = document.querySelector(sel); if (e) e.setAttribute(attr, val); }
+  set('meta[name="description"]', 'content', m.desc);
+  set('meta[property="og:title"]', 'content', m.title);
+  set('meta[property="og:description"]', 'content', m.desc);
+  set('meta[name="twitter:title"]', 'content', m.title);
+  set('meta[name="twitter:description"]', 'content', m.desc);
+}
+
+function chipHTML(a){
+  var on = S.sel.indexOf(a.id) > -1;
+  return '<button type="button" data-id="' + a.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+    '<span class="em" aria-hidden="true">' + a.em + '</span><span class="nm">' + esc(nmShort(a.id)) +
+    '</span><span class="ck" aria-hidden="true">✓</span></button>';
+}
+
+/* ---- stage 2 (#112016 §2.5): saved places, area cards, the stop's own state ---- */
+var FAVK = 'ktbhub.favs.v1';
+var HEART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 1.4 0 2.8.7 3.7 1.9 1.1-1.2 2.4-1.9 3.8-1.9 2.5 0 4.5 2 4.5 4.6 0 3.8-3.8 7-7.8 10.3-.22.2-.5.3-.8.3z"/></svg>';
+function savedNos(){
+  try {
+    var a = JSON.parse(localStorage.getItem(FAVK) || '[]');
+    if (!Array.isArray(a)) return [];
+    return a.map(Number).filter(function(n){ return n > 0 && !isNaN(n); });
+  } catch (e) { return []; }
+}
+/* the saved places as the areas they sit in: the area with most saves first */
+function savedAreas(){
+  var C = window.KTB_ROUTE_CARDS, n = savedNos(), seen = {}, order = [];
+  if (!C || !C.byNo) return [];
+  n.forEach(function(no){
+    var a = C.byNo[String(no)];
+    if (!a) return;
+    if (seen[a]) { seen[a]++; return; }
+    seen[a] = 1; order.push(a);
+  });
+  order.sort(function(x, y){ return seen[y] - seen[x]; });
+  return order;
+}
+/* 2026-12-15 — hearts from Jeju or Busan are in the count but not in this Seoul
+   builder, so the page names them and says how that city is reached. The city and
+   the name come from the public places file, fetched once and only when a saved
+   place is not on a Seoul area card. */
+(function(){
+  /* 2026-12-15 — the ranges below are the operators' own, read today: Gimpo–Jeju
+     scheduled block time 1 h 10 – 1 h 20 (Korean Air 07:25→08:35, Jeju Air
+     06:45→08:05); Seoul Station–Busan KTX 2 h 20 up to 2 h 50
+     (today's fastest 2 h 18, most departures 2 h 30 – 2 h 50, per the Korail timetable read today); Mokpo–Jeju ferry about 4 h 30 by day and
+     Wando–Jeju about 2 h 40. The older copy said "a 1-hour flight" and
+     "2 h 30 - 3 h", which cut both ends off. A source line sits under the
+     sentence so a reader can check it. */
+  var K = {
+    en: 'Also saved outside Seoul: {list}. This builder walks Seoul only — Jeju is a 1 h 10 – 1 h 20 flight from Gimpo, or a ferry from Mokpo (about 4 h 30) or Wando (about 2 h 40); no train runs there. Busan is KTX from Seoul Station, 2 h 20 – 2 h 50.',
+    ja: 'ソウル以外の保存：{list}。このページが組むのはソウル市内の散歩だけです — 済州へは金浦から飛行機で1時間10〜20分、または木浦（約4時間30分）・莞島（約2時間40分）からのフェリー（鉄道はありません）。釜山へはソウル駅からKTXで2時間20分〜2時間50分。',
+    tw: '首爾以外的收藏：{list}。這一頁只排首爾市內的散步 — 濟州是金浦起飛約 1 小時 10～20 分的航班，或從木浦（約 4 小時 30 分）／莞島（約 2 小時 40 分）搭船（沒有鐵路）；釜山是首爾站搭 KTX 約 2 小時 20 分～2 小時 50 分。',
+    cn: '首尔以外的收藏：{list}。这一页只排首尔市内的散步 — 济州是金浦起飞约 1 小时 10～20 分的航班，或从木浦（约 4 小时 30 分）／莞岛（约 2 小时 40 分）搭船（没有铁路）；釜山是首尔站坐 KTX 约 2 小时 20 分～2 小时 50 分。',
+    es: 'También guardado fuera de Seúl: {list}. Esta página solo arma paseos dentro de Seúl: a Jeju se va en un vuelo de 1 h 10 a 1 h 20 desde Gimpo, o en ferri desde Mokpo (unas 4 h 30) o Wando (unas 2 h 40); no hay tren. A Busan, en KTX desde la estación de Seúl, 2 h 20 a 2 h 50.'
+  };
+  var SRC = {
+    en: 'Times read 2026-12-15: the Korail timetable, the Gimpo–Jeju airline schedules and the Mokpo/Wando ferry operators pages.',
+    ja: '所要時間は2026-12-15にコレイル時刻表・金浦–済州の航空会社時刻表・木浦／莞島のフェリー運航会社ページで確認。',
+    tw: '所需時間於 2026-12-15 在 Korail 時刻表、金浦–濟州航空公司時刻表與木浦／莞島渡輪公司頁面確認。',
+    cn: '所需时间于 2026-12-15 在 Korail 时刻表、金浦–济州航空公司时刻表与木浦／莞岛渡轮公司页面确认。',
+    es: 'Tiempos comprobados el 2026-12-15 en el horario de Korail, los horarios de las aerolíneas Gimpo–Jeju y las páginas de los ferris de Mokpo y Wando.'
+  };
+  /* the city label in the reader's language — the place name itself (다랑쉬오름)
+     stays Korean, but "Jeju · 천지연폭포" on a Japanese or Spanish page read as
+     half English */
+  var CITY = {
+    en: {Seoul:'Seoul', Busan:'Busan', Jeju:'Jeju'},
+    ja: {Seoul:'ソウル', Busan:'釜山', Jeju:'済州'},
+    tw: {Seoul:'首爾', Busan:'釜山', Jeju:'濟州'},
+    cn: {Seoul:'首尔', Busan:'釜山', Jeju:'济州'},
+    es: {Seoul:'Seúl', Busan:'Busan', Jeju:'Jeju'}
+  };
+  Object.keys(K).forEach(function(l){ if(!T[l]) T[l]={}; T[l].otherCity=K[l]; T[l].otherCitySrc=SRC[l]; });
+  window.KTB_CITY_LABEL = CITY;
+})();
+var CITY_FETCH = null;
+function paintOtherCity(){
+  var host = document.getElementById('otherCity');
+  if (!host) return;
+  var srcEl = document.getElementById('otherCitySrc');
+  var C = window.KTB_ROUTE_CARDS, all = savedNos();
+  var out = (C && C.byNo) ? all.filter(function(no){ return !C.byNo[String(no)]; }) : [];
+  if (!out.length) {
+    host.hidden = true; host.textContent = '';
+    if (srcEl) { srcEl.hidden = true; srcEl.textContent = ''; }
+    return;
+  }
+  host.hidden = false;
+  if (srcEl) { srcEl.hidden = false; srcEl.textContent = t('otherCitySrc'); }
+  host.textContent = fill(t('otherCity'), {list: String(out.length)});
+  if (!CITY_FETCH) {
+    CITY_FETCH = fetch('/hub/data/spots.public.json')
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .catch(function(){ return null; });
+  }
+  CITY_FETCH.then(function(d){
+    if (!d) return;
+    var arr = d.free || d.spots || [], byNo = {}, g = {}, order = [];
+    arr.forEach(function(x){ byNo[x.no] = x; });
+    out.forEach(function(no){
+      var x = byNo[no];
+      if (!x) return;
+      var city = x.city || '';
+      if (!g[city]) { g[city] = []; order.push(city); }
+      /* 2026-12-15 — es has no place names in this file, so a Spanish page used to
+         fall through to x.zh and print Chinese; the traditional Chinese edition
+         must still take x.zh. Spanish readers get the English name. */
+      var nm = x[lang] || ((lang === 'tw' || lang === 'cn') ? x.zh : '') || x.en || x.kr || ('#' + no);
+      g[city].push(nm);
+    });
+    if (!order.length) return;
+    var CL = (window.KTB_CITY_LABEL || {})[lang] || {};
+    host.textContent = fill(t('otherCity'), {
+      list: order.map(function(c){ return (CL[c] || c) + ' \u00b7 ' + g[c].join(', '); }).join(' / ')
+    });
+  });
+}
+function paintSavedCta(){
+  var btn = $('#savedCta');
+  if (!btn) return;
+  var n = savedNos().length, an = savedAreas();
+  var tEl = $('#savedCtaT'), sEl = $('#savedCtaS');
+  if (!n || !an.length) {
+    btn.hidden = true;
+    /* the hidden button is still in the DOM: its words follow the page's language
+       so nothing English is left behind for a screen reader or a crawler */
+    if (tEl) tEl.textContent = t('savedCta0');
+    if (sEl) sEl.textContent = t('savedCtaSub');
+    return;
+  }
+  btn.hidden = false;
+  if (tEl) tEl.textContent = n === 1 ? t('savedCta1') : fill(t('savedCta'), {n: n});
+  if (sEl) sEl.textContent = t('savedCtaSub');
+  paintOtherCity();
+}
+function useSaved(){
+  var an = savedAreas();
+  if (an.length < 2) { toast(t('savedNeed2')); return false; }
+  S.sel = an.slice(0, 5);
+  S.pickOpen = false; S.open = null; S.opt = {};
+  paintPrep(); render();
+  var res = $('#result');
+  if (res && !res.hidden) { try { res.scrollIntoView({block: 'start', behavior: 'smooth'}); } catch (e) {} }
+  return true;
+}
+
+/* Seoul time, and one place's state from the rules the area cards carry */
+function seoulNow(){
+  try {
+    var p = new Intl.DateTimeFormat('en-US', {timeZone: 'Asia/Seoul', hour12: false, weekday: 'short',
+      month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit'})
+      .formatToParts(new Date()).reduce(function(o, x){ o[x.type] = x.value; return o; }, {});
+    return {month: parseInt(p.month, 10), day: parseInt(p.day, 10),
+            wd: {Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6}[p.weekday],
+            mins: (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10)};
+  } catch (e) {
+    var d = new Date();
+    return {month: d.getMonth() + 1, day: d.getDate(), wd: d.getDay(),
+            mins: d.getHours() * 60 + d.getMinutes()};
+  }
+}
+function stateOfRules(x, now){
+  if (!x) return {st: 'unk'};
+  var i;
+  if (x.x && x.x.length && x.x.indexOf(now.wd) > -1) return {st: 'closed'};
+  if (x.xm && x.xm.length) {
+    for (i = 0; i < x.xm.length; i++) {
+      var m = x.xm[i];
+      if (m[1] !== now.wd) continue;
+      if (m[2] && m[2].indexOf(now.month) === -1) continue;
+      if (m[0].indexOf(Math.ceil(now.day / 7)) > -1) return {st: 'closed'};
+    }
+  }
+  if (x.a) return {st: 'open'};
+  var isOpen = false, later = null;
+  for (i = 0; i < (x.rule || []).length; i++) {
+    var r = x.rule[i];
+    if (r.m && r.m.indexOf(now.month) === -1) continue;
+    if (r.d && r.d.indexOf(now.wd) === -1) continue;
+    for (var j = 0; j < r.r.length; j++) {
+      var a = r.r[j][0], b = r.r[j][1];
+      if (a <= now.mins && now.mins < b) isOpen = true;
+      else if (a > now.mins && (later === null || a < later)) later = a;
+    }
+  }
+  if (isOpen) return {st: 'open'};
+  if (later !== null) return {st: 'opens', at: later};
+  return {st: 'closed'};
+}
+var RULES = null;
+function rulesOf(no){
+  var C = window.KTB_ROUTE_CARDS;
+  if (!C) return null;
+  if (!RULES) {
+    RULES = {};
+    Object.keys(C.anchors).forEach(function(a){
+      (C.anchors[a].nos || []).forEach(function(x){ RULES[x.no] = x; });
+    });
+  }
+  return RULES[no] || null;
+}
+function stateBadge(st, now){
+  if (!st) return '';
+  if (st.st === 'open') return '<span class="ds-tl-st">● ' + esc(t('stOpen')) + '</span>';
+  if (st.st === 'opens') {
+    var m = Number(st.at) || 0, h = Math.floor(m / 60), mi = m % 60;
+    return '<span class="ds-tl-st ds-tl-st--opens">' + esc(fill(t('stOpens'), {t: (h < 10 ? '0' : '') + h + ':' + (mi < 10 ? '0' : '') + mi})) + '</span>';
+  }
+  if (st.st === 'closed') return '<span class="ds-tl-st ds-tl-st--closed">' + esc(t('stClosed')) + '</span>';
+  return '';
+}
+function areaCardHTML(a){
+  var C = window.KTB_ROUTE_CARDS && window.KTB_ROUTE_CARDS.anchors[a.id];
+  if (!C) return chipHTML(a);
+  var on = S.sel.indexOf(a.id) > -1, now = seoulNow(), openN = 0, soloN = 0;
+  (C.nos || []).forEach(function(x){
+    if (x.solo) soloN++;
+    if (stateOfRules(x, now).st === 'open') openN++;
+  });
+  var ph = C.img
+    ? '<img src="' + esc(C.img) + '" alt="" width="260" height="195" loading="lazy" decoding="async">'
+    : '<span class="ds-area-face">' + esc(nmShort(a.id)) + '</span>';
+  return '<button type="button" class="ds-area" data-id="' + a.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+    '<span class="ds-area-media">' + ph +
+    '<span class="ds-area-em" aria-hidden="true">' + a.em + '</span>' +
+    '<span class="ds-area-ck" aria-hidden="true">✓</span></span>' +
+    '<span class="ds-area-body"><span class="ds-area-name">' + esc(nmShort(a.id)) + '</span>' +
+    '<span class="ds-area-badges">' +
+    '<span class="ds-area-b">' + esc(C.n === 1 ? t('areaPlaces1') : fill(t('areaPlaces'), {n: C.n})) + '</span>' +
+    (C.n ? '<span class="ds-area-b ds-area-b--open">' + esc(openN === 1 && t('areaOpen1') ? t('areaOpen1') : fill(t('areaOpen'), {n: openN})) + '</span>' : '') +
+    (soloN ? '<span class="ds-area-b ds-area-b--solo">' + esc(soloN === 1 && t('areaSolo1') ? t('areaSolo1') : fill(t('areaSolo'), {n: soloN})) + '</span>' : '') +
+    '</span></span></button>';
+}
+
+function paintCount(){
+  /* one place writes the stop counter and the hint, and it runs before either
+     branch of paintPick: a paint that only swaps the picked chips (a preset tap,
+     a chip removed) used to leave the "0/5" the HTML shipped with on screen
+     (2026-12-16, the Japanese 初日 preset read 0/5 right after the tap). */
+  var cnt = $('#cnt');
+  if (cnt) cnt.textContent = S.sel.length + '/5';
+  var hint = $('#hint1');
+  if (hint){
+    hint.textContent = S.sel.length >= 2 ? '' : t('s1hint');
+    hint.hidden = S.sel.length >= 2;
+  }
+}
+/* The three example routes are built once per language and only their labels are
+   rewritten afterwards. They used to be re-created on every paint, and a tap that
+   landed while the spots list was still arriving was dispatched to the button that
+   had just been thrown away, so nothing changed and the counter stayed at 0/5. */
+function paintPresets(){
+  var pr = $('#presets');
+  if (!pr) return;
+  if (pr.getAttribute('data-built') !== lang){
+    var out = '<span style="font-weight:800;color:#5c5348">' + esc(t('yours')) + '</span> ';
+    [['p1', ['namdaemun','myeongdong','namsan'], 'myeongdong'],
+     ['p2', ['yeonnam','hongdae','seongsu'], 'hongdae'],
+     ['p3', ['gyeongbokgung','bukchon','insadong','gwangjang'], 'myeongdong']
+    ].forEach(function(p){
+      out += '<button type="button" data-pre="' + p[0] + '" style="margin:0 6px 0 0;min-height:34px;padding:6px 11px;border-radius:999px;border:1px solid #e2d6c4;background:#fffdfa;font:700 12.5px/1 inherit;color:#3f6b55;cursor:pointer">' + esc(t(p[0])) + '</button>';
+    });
+    pr.innerHTML = out;
+    pr.setAttribute('data-built', lang);
+    return;
+  }
+  var lbl = pr.querySelector('span');
+  if (lbl) lbl.textContent = t('yours');
+  pr.querySelectorAll('button[data-pre]').forEach(function(b){ b.textContent = t(b.getAttribute('data-pre')); });
+}
+function paintPick(){
+  var grid = $('#gridwrap'), picked = $('#picked');
+  paintCount();
+  paintPresets();
+  if (S.sel.length >= 2 && !S.pickOpen){
+    grid.hidden = true;
+    picked.hidden = false;
+    picked.innerHTML = S.sel.map(function(id){
+      return '<span class="pc"><span aria-hidden="true">' + AN[id].em + '</span>' + esc(nmShort(id)) +
+        '<i role="button" tabindex="0" data-rm="' + id + '" aria-label="' + esc(nm(id)) + '">×</i></span>';
+    }).join('') + '<button type="button" class="chg" id="chgBtn">＋ ' + esc(t('changePlaces')) + '</button>';
+    var cb = $('#chgBtn');
+    if (cb) cb.addEventListener('click', function(){ S.pickOpen = true; paintPick(); });
+    picked.querySelectorAll('[data-rm]').forEach(function(el){
+      function rm(e){ e.preventDefault(); e.stopPropagation(); S.sel = S.sel.filter(function(x){ return x !== el.getAttribute('data-rm'); }); S.open = null; render(); }
+      el.addEventListener('click', rm);
+      el.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') rm(e); });
+    });
+  } else {
+    grid.hidden = false;
+    picked.hidden = true;
+    var chipsBox = $('#chips');
+    var hasCards = !!(window.KTB_ROUTE_CARDS && window.KTB_ROUTE_CARDS.anchors);
+    if (chipsBox) chipsBox.className = hasCards ? 'ds-areas' : 'chips';
+    chipsBox.innerHTML = D.anchors.map(hasCards ? areaCardHTML : chipHTML).join('');
+    $('#doneBtn').hidden = S.sel.length < 2;
+  }
+  paintSavedCta();
+}
+function paintStay(){
+  var box = $('#staychips');
+  box.innerHTML = D.anchors.map(function(a){
+    return '<button type="button" data-stay="' + a.id + '" aria-pressed="' + (S.stay === a.id ? 'true' : 'false') + '">' +
+      '<span class="em" aria-hidden="true">' + a.em + '</span>' + esc(nmShort(a.id)) + '</button>';
+  }).join('');
+  $('#rainBtn').setAttribute('aria-pressed', S.rain ? 'true' : 'false');
+}
+
+function rideSummary(o){
+  if (!o) return '';
+  if (o.m === 'walk') return '🚶 ' + fmtDur(o.t);
+  if (o.m === 'sub') return '🚇 ' + fmtDur(o.t);
+  if (o.m === 'bus') return '🚌 ' + o.nos.join('/') + ' · ' + fmtDur(o.t);
+  return '🚕 ' + fmtDur(o.t);
+}
+function rideBox(fromId, toId, prevName){
+  var opts = legOptions(fromId, toId), key = fromId + '>' + toId;
+  var pick = S.opt[key], cur = opts.filter(function(o){ return o.m === pick; })[0] || opts[0];
+  if (!cur) return '';
+  var head = '', sub = '', ic = '';
+  if (cur.m === 'walk'){ ic = '🚶'; head = fmtDur(cur.t) + ' · ' + t('walk'); sub = fill(t('from'), {name: prevName}); }
+  else if (cur.m === 'sub'){
+    ic = '🚇';
+    var first = cur.legs[0], lastL = cur.legs[cur.legs.length-1];
+    head = (cur.legs.length === 1
+      ? lineLabel(first.line) + ' · ' + spotCount(first.stops)
+      : lineLabel(first.line) + ' → ' + lineLabel(lastL.line)) + ' · ' + fmtDur(cur.t);
+    sub = fill(t('from'), {name: prevName}) + (cur.walk ? ' · ' + fill(t('walkEnds'), {n: cur.walk}) : '');
+  }
+  else if (cur.m === 'bus'){ ic = '🚌'; head = t('bus') + ' ' + cur.nos.join(' / ') + ' · ' + fmtDur(cur.t); sub = fill(t('from'), {name: prevName}); }
+  else { ic = '🚕'; head = fill(t('taxis'), {fare: won(cur.fare), t: cur.t}); sub = fill(t('from'), {name: prevName}); }
+
+  var legsHTML = '';
+  if (cur.m === 'sub' && cur.legs.length > 1){
+    legsHTML = '<div class="legs">';
+    cur.legs.forEach(function(l, i){
+      if (i > 0) legsHTML += '<div class="chg">↳ ' + esc(fill(t('change'), {name: (D.stn[l.from] || l.from) + ' (' + l.from + ')'})) + '</div>';
+      legsHTML += '<div class="leg">' + linePill(l.line) + '<span>' + esc(lineLabel(l.line)) + ' · ' +
+        esc(spotCount(l.stops)) + ' · ' + esc(fmtDur(l.min)) + '</span></div>';
+    });
+    legsHTML += '</div>';
+  }
+  var alts = '<div class="alts">' + opts.map(function(o){
+    var lb = o.m === 'walk' ? '🚶 ' + minTxt(o.t)
+      : o.m === 'sub' ? '🚇 ' + minTxt(o.t)
+      : o.m === 'bus' ? '🚌 ' + o.nos.join('/') + ' ' + minTxt(o.t)
+      : '🚕 ' + won(o.fare);
+    return '<button type="button" data-opt="' + o.m + '" aria-pressed="' + (o.m === cur.m ? 'true' : 'false') + '">' + esc(lb) + '</button>';
+  }).join('') + '</div>';
+
+  return '<div class="ride"><div class="rt"><span class="ic" aria-hidden="true">' + ic + '</span>' +
+    '<span class="tx"><b>' + esc(head) + '</b>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</span></div>' +
+    legsHTML + alts + '</div>';
+}
+
+function spotBlock(id, free, usedRain){
+  var near = spotsNear(id);
+  if (!free) return '';
+  var more = Math.max(0, near.length - 1), out = '';  out += '<div class="spot"><span class="tx"><span class="cat">' + esc(t('cat_' + free.cat) || free.cat) + ' · ' + esc(t('free')) + '</span>' +
+    '<span class="nm">' + esc(spotName(free)) + '</span></span>' +
+    '<a class="nv" href="' + esc(free.naver) + '" target="_blank" rel="noopener">Naver Map ↗</a></div>';
+  /* 2026-12-14 P1: no pass links under a stop — every place opens free */
+  out += (more > 0 ? '<div class="lock"><span>' + esc(fill(t('more'), {n: more})) + '</span>' +
+    '<a href="/hub/nearby/">' + esc(fill(t('allFree'), {n: more})) + '</a></div>' : '');
+  var r = rainSpot(id, usedRain);
+  if (S.rain){
+    out += '<div class="rain"><b>☔ ' + esc(t('rainPlan')) + '</b> · ' +
+      (r && r.n === free.n ? esc(t('rainSame')) : (r ? esc(spotName(r)) : esc(t('rainSame')))) + '</div>';
+  }
+  out += '<div class="oc">' +
+    '<a href="/tools/order-card/#food"><span class="em" aria-hidden="true">🍜</span>' + esc(t('order')) + '</a>' +
+    '<a href="/tools/order-card/#shop"><span class="em" aria-hidden="true">🛍️</span>' + esc(t('shop')) + '</a>' +
+    '<a href="/tools/order-card/#taxi"><span class="em" aria-hidden="true">🚕</span>' + esc(t('taxiCard')) + '</a>' +
+    '<a href="/tools/order-card/#bus"><span class="em" aria-hidden="true">🚌</span>' + esc(t('busCard')) + '</a>' +
+    '<a href="/tools/order-card/#pharm"><span class="em" aria-hidden="true">💊</span>' + esc(t('pharm')) + '</a>' +
+    '</div>';
+  return out;
+}
+
+function render(){
+  var empty = $('#empty'), res = $('#result');
+  paintPick(); paintStay();
+  if (S.sel.length < 2){
+    empty.hidden = false; res.hidden = true;
+    empty.textContent = S.sel.length ? t('needTwo') : t('empty');
+    return;
+  }
+  empty.hidden = true; res.hidden = false;
+
+  var order = bestOrder(), legs = [], total = 0;
+  var rows = [];
+  order.forEach(function(id, i){
+    var fromId = i === 0 ? S.stay : order[i - 1];
+    if (fromId === id) fromId = null;
+    var opts = fromId ? legOptions(fromId, id) : null;
+    var key = fromId ? fromId + '>' + id : '';
+    var pick = opts ? (opts.filter(function(o){ return o.m === S.opt[key]; })[0] || opts[0]) : null;
+    if (pick) total += pick.t;
+    rows.push({id: id, i: i, fromId: fromId, pick: pick, key: key});
+  });
+  if (S.stay && order.length && order[order.length - 1] !== S.stay){
+    var lastId = order[order.length - 1];
+    var o = legOptions(lastId, S.stay);
+    var k = lastId + '>' + S.stay;
+    var p2 = o.filter(function(x){ return x.m === S.opt[k]; })[0] || o[0];
+    if (p2) total += p2.t;
+    rows.push({home: true, fromId: lastId, pick: p2, key: k});
+  }
+  S.rows = rows;
+  S.total = total;
+  /* the pass CTA under the route quotes how many stops were picked */
+  try { if (window.KTB_TOOL_CTA) window.KTB_TOOL_CTA.update({n: S.sel.length || ''}); } catch (e) {}
+
+  $('#sumLine').textContent = fill(t('sum'), {n: S.sel.length, t: fmtDur(total)});
+  $('#sumSub').textContent = t('sumSub');
+
+  var usedSpots = {}, usedRain = {};
+
+  var html = '';
+  rows.forEach(function(r, idx){
+    if (r.home){
+      var open = S.open === idx;
+      html += '<li class="home"><span class="dot" aria-hidden="true">🏠</span><span class="bar" aria-hidden="true"></span>' +
+        '<div class="card"><button type="button" class="head" data-i="' + idx + '" aria-expanded="' + (open ? 'true' : 'false') + '">' +
+        '<span class="t"><b>' + esc(fill(t('home'), {name: nm(S.stay)})) + '</b>' +
+        '<small>' + esc(r.pick ? rideSummary(r.pick) : t('homePick')) + ' · ' + esc(t('lastTrainLbl')) + ' 23:30–00:30</small></span>' +
+        '<span class="chev" aria-hidden="true">▾</span></button>' +
+        '<div class="body"' + (open ? '' : ' hidden') + '>' +
+        rideBox(r.fromId, S.stay, nm(r.fromId)) +
+        '<p class="note">🕐 <b>' + esc(t('lastTrainLbl')) + '</b> · ' + esc(t('lastTrain')) + '</p>' +
+        '<p class="note">🌙 <b>' + esc(t('nightLbl')) + '</b> · <a href="/tools/subway-cost-calc/">' + esc(t('navFare')) + '</a></p>' +
+        '</div></div></li>';
+      return;
+    }
+    var a = AN[r.id], near = spotsNear(r.id);
+    var freeS = freePick(r.id, usedSpots), free = freeS ? spotName(freeS) : '';
+    var meta = r.pick ? rideSummary(r.pick) : t('start');
+    if (free && free !== nm(r.id)) meta += ' · ' + free;   /* no name twice in one line */
+    var open2 = S.open === idx;
+    /* stage 2: the stop is a shrunken Checked Card — the photo of the free place the
+       stop leads with, its state in Seoul time, and the same heart the list uses */
+    var thumb = (freeS && freeS.img) ? freeS.img : '';
+    var stB = freeS ? stateBadge(stateOfRules(rulesOf(freeS.n), seoulNow())) : '';
+    html += '<li><span class="dot" aria-hidden="true">' + (r.i + 1) + '</span><span class="bar" aria-hidden="true"></span>' +
+      '<div class="card' + (freeS ? ' has-heart' : '') + '">' +
+      '<button type="button" class="head" data-i="' + idx + '" aria-expanded="' + (open2 ? 'true' : 'false') + '">' +
+      (thumb ? '<img class="ds-tl-thumb" src="' + esc(thumb) + '" alt="" width="58" height="72" loading="lazy" decoding="async">' : '') +
+      '<span class="t"><b>' + esc(nm(r.id)) + '</b>' +
+      (stB ? '<span class="ds-tl-row">' + stB + '</span>' : '') +
+      '<small>' + esc(meta) + '</small></span>' +
+      '<span class="chev" aria-hidden="true">▾</span></button>' +
+      (freeS ? '<button type="button" class="ds-tl-heart" data-save-no="' + freeS.n + '" data-label="' +
+        esc(spotName(freeS)) + '" aria-pressed="false" aria-label="' +
+        esc(fill(t('tlSave'), {name: spotName(freeS)})) + '">' + HEART_SVG + '</button>' : '') +
+      '<div class="body"' + (open2 ? '' : ' hidden') + '>' +
+      (r.fromId ? rideBox(r.fromId, r.id, nm(r.fromId)) : '') +
+      spotBlock(r.id, freeS, usedRain) +
+      '</div></div></li>';
+  });
+  if (!S.stay){
+    html += '<li class="home"><span class="dot" aria-hidden="true">🏠</span><span class="bar" aria-hidden="true"></span>' +
+      '<div class="card"><button type="button" class="head" data-i="-1" aria-expanded="false">' +
+      '<span class="t"><b>' + esc(t('homePick')) + '</b><small>' + esc(t('homeHint')) + '</small></span>' +
+      '<span class="chev" aria-hidden="true">▾</span></button></div></li>';
+  }
+  $('#tl').innerHTML = html;
+  syncURL();
+}
+
+function paintPrep(){
+  var items = [['prepT', '/tools/subway-cost-calc/#pay', 'prepT2'],
+               ['prepC', '/tools/subway-cost-calc/', 'navFare'],
+               ['prepD', '', ''],
+               ['prepP', '', ''],
+               ['prepB', '', '']];
+  if (S.rain) items.unshift(['prepU', '', '']);
+  $('#prepList').innerHTML = items.map(function(it){
+    return '<li><label><input type="checkbox"><span>' + esc(t(it[0])) + '</span></label>' +
+      (it[1] ? '<a href="' + it[1] + '">' + esc(t(it[2] || 'prepT2')) + '</a>' : '') + '</li>';
+  }).join('');
+  $('#prepList').querySelectorAll('input').forEach(function(b){
+    b.addEventListener('change', function(){ b.parentNode.classList.toggle('sel', b.checked); });
+  });
+}
+
+/* ---------------------------------------------------------------- url + share */
+function shareURL(){
+  var p = [];
+  if (S.sel.length) p.push('spots=' + S.sel.map(encodeURIComponent).join(','));
+  if (S.stay) p.push('stay=' + encodeURIComponent(S.stay));
+  if (S.rain) p.push('rain=1');
+  if (lang !== 'en') p.push('lang=' + lang);
+  if (/[?&]qa=1(?:&|$)/.test(location.search)) p.push('qa=1');
+  return location.origin + location.pathname + (p.length ? '?' + p.join('&') : '');
+}
+function syncURL(){
+  try { history.replaceState(null, '', shareURL()); } catch (e) {}
+}
+function track(method){
+  try {
+    if (/[?&]qa=1(?:&|$)/.test(location.search)) return;
+    if (typeof window.gtag === 'function'){
+      window.gtag('event', 'day_route_share', {
+        method: method, stops: S.sel.length, stay: S.stay || '', rain: S.rain ? 1 : 0,
+        lang: lang, page_path: location.pathname
+      });
+    }
+  } catch (e) {}
+}
+function copyLink(){
+  var url = shareURL(), box = $('#copied');
+  box.hidden = false;
+  box.innerHTML = esc(t('copied')) + '<div style="font-weight:600;color:#7a6f60;margin-top:6px">' + esc(t('copyLbl')) + '</div>' +
+    '<input id="copyIn" readonly value="' + esc(url) + '">';
+  var inp = $('#copyIn');
+  try { inp.select(); } catch (e) {}
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){ track('clipboard'); }, function(){ track('manual'); });
+  } else { track('manual'); }
+}
+function doShare(){
+  var url = shareURL();
+  var names = S.sel.map(nm).join(' → ');
+  var text = S.stay ? fill(t('shareText'), {stops: names, stay: nm(S.stay), url: url})
+                    : fill(t('shareTextNoStay'), {stops: names, url: url});
+  if (navigator.share){
+    navigator.share({title: document.title, text: text, url: url})
+      .then(function(){ track('web_share'); })
+      .catch(function(err){ if (!err || err.name !== 'AbortError'){ copyLink(); } });
+  } else {
+    copyLink();
+    toast(t('copied'));
+  }
+}
+var toastEl = null, toastT = 0;
+function toast(msg){
+  if (!toastEl){ toastEl = document.createElement('div'); toastEl.className = 'toast'; document.body.appendChild(toastEl); }
+  toastEl.textContent = msg;
+  toastEl.classList.add('on');
+  clearTimeout(toastT);
+  toastT = setTimeout(function(){ toastEl.classList.remove('on'); }, 1800);
+}
+
+/* ---------------------------------------------------------------- keep this route
+   One honest way to keep the day and leave no address, no backend and no fake form:
+   a draft of the visitor's own mail app, written from the route on screen, so the
+   route really does arrive in their inbox. */
+function rideLine(o){
+  if (!o) return '';
+  if (o.m === 'walk') return '🚶 ' + fmtDur(o.t) + ' · ' + t('walk');
+  if (o.m === 'sub'){
+    var legs = (o.legs || []).map(function(l){ return lineLabel(l.line) + ' ' + spotCount(l.stops); }).join(' → ');
+    return '🚇 ' + legs + ' · ' + fmtDur(o.t);
+  }
+  if (o.m === 'bus') return '🚌 ' + o.nos.join(' / ') + ' · ' + fmtDur(o.t);
+  return '🚕 ' + fmtDur(o.t) + (o.fare ? ' · ' + won(o.fare) : '');
+}
+/* the plain text of the day: the same stops, rides and free picks the screen shows */
+function routeText(){
+  var rows = S.rows || [], lines = [], used = {}, n = 0;
+  rows.forEach(function(r){
+    if (r.home){
+      lines.push('🏠 ' + fill(t('home'), {name: nm(S.stay)}) + (r.pick ? ' — ' + rideLine(r.pick) : ''));
+      return;
+    }
+    n++;
+    lines.push(n + '. ' + nm(r.id) + (r.pick ? ' — ' + rideLine(r.pick) : ''));
+    var f = freePick(r.id, used);
+    if (f) lines.push('   ' + t('free') + ': ' + spotName(f));
+  });
+  return fill(t('mailHead'), {n: S.sel.length, t: fmtDur(S.total || 0)}) + '\n\n' +
+    lines.join('\n') + '\n\n' + t('mailFoot') + '\n' + shareURL();
+}
+function mailtoSelf(){
+  var subj = fill(t('mailSubj'), {n: S.sel.length, t: fmtDur(S.total || 0)});
+  return 'mailto:?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(routeText());
+}
+function keepTrack(method){
+  try {
+    if (/[?&]qa=1(?:&|$)/.test(location.search)) return;
+    if (typeof window.gtag === 'function'){
+      window.gtag('event', 'day_route_keep', {
+        method: method, stops: S.sel.length, stay: S.stay || '', lang: lang, page_path: location.pathname
+      });
+    }
+  } catch (e) {}
+}
+
+/* ---------------------------------------------------------------- events */
+$('#chips').addEventListener('click', function(e){
+  var b = e.target.closest('button[data-id]');
+  if (!b) return;
+  var id = b.getAttribute('data-id');
+  if (S.sel.indexOf(id) > -1){
+    S.sel = S.sel.filter(function(x){ return x !== id; });
+  } else {
+    if (S.sel.length >= 5){ toast(t('up5')); return; }
+    S.sel.push(id);
+    if (S.sel.length === 2 && !S.pickOpenAutoDone){ S.pickOpen = false; S.pickOpenAutoDone = true; }
+  }
+  S.open = null;
+  render();
+});
+$('#savedCta').addEventListener('click', function(){ useSaved(); });
+$('#doneBtn').addEventListener('click', function(){ S.pickOpen = false; paintPick(); window.scrollTo({top: 0, behavior: 'smooth'}); });
+$('#presets').addEventListener('click', function(e){
+  var b = e.target.closest('button[data-pre]');
+  if (!b) return;
+  var m = {'p1': [['namdaemun','myeongdong','namsan'], 'myeongdong'],
+           'p2': [['yeonnam','hongdae','seongsu'], 'hongdae'],
+           'p3': [['gyeongbokgung','bukchon','insadong','gwangjang'], 'myeongdong']}[b.getAttribute('data-pre')];
+  S.sel = m[0].slice(); S.stay = m[1]; S.open = null; S.pickOpen = false; S.opt = {};
+  S.pickOpenAutoDone = true;
+  paintCount();
+  paintPrep(); render();
+});
+$('#staychips').addEventListener('click', function(e){
+  var b = e.target.closest('button[data-stay]');
+  if (!b) return;
+  var id = b.getAttribute('data-stay');
+  S.stay = (S.stay === id) ? null : id;
+  S.open = null;
+  render();
+});
+$('#rainBtn').addEventListener('click', function(){
+  S.rain = !S.rain;
+  paintPrep(); render();
+});
+$('#tl').addEventListener('click', function(e){
+  var alt = e.target.closest('button[data-opt]');
+  if (alt){
+    var li = alt.closest('li');
+    var head = li.querySelector('button.head');
+    var idx = Number(head.getAttribute('data-i'));
+    var row = (S.rows || [])[idx];
+    if (row && row.key){
+      S.opt[row.key] = alt.getAttribute('data-opt');
+      S.open = idx;
+      render();
+    }
+    return;
+  }
+  var head2 = e.target.closest('button.head');
+  if (!head2) return;
+  var i2 = Number(head2.getAttribute('data-i'));
+  if (i2 < 0) return;
+  S.open = (S.open === i2) ? null : i2;
+  render();
+});
+$('#shareBtn').addEventListener('click', doShare);
+$('#emailBtn').addEventListener('click', function(){
+  if (S.sel.length < 2) return;
+  keepTrack('mailto');
+  try { location.href = mailtoSelf(); } catch (e) {}
+});
+$('#copied').addEventListener('click', function(e){ var i = e.target.closest('input'); if (i) i.select(); });
+
+/* ---------------------------------------------------------------- boot */
+function paintAll(){
+  paintStatic();
+  paintPrep();
+  paintPick();
+  paintStay();
+  render();
+}
+function boot(){
+  setLangButtons();
+  paintAll();
+  /* /hub/nearby/ 의 장소 상세에서 "동선에 추가"를 누르면 ?saved=1 로 들어온다:
+     저장된 곳이 2개 이상이면 그 자리에서 동선을 만든다 */
+  if (/[?&]saved=1(?:&|$)/.test(location.search)) { try { useSaved(); } catch (e) {} }
+  if (/[?&]mode=saved(?:&|$)/.test(location.search)) {
+    var pf = $('#dayPlanFold'); if (pf) pf.open = true;
+  }
+  fetch('../../hub/data/spots.json?v=' + (D.v || '1'))
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if (!d || !d.spots) return;
+      SPOTS = d.spots.filter(function(s){ return s.city === 'Seoul'; }).map(function(s){
+        return {n: s.no, en: s.en, cn: s.cn, zh: s.zh, ja: s.ja, kr: s.kr,
+                lat: s.lat, lng: s.lng, naver: s.naver, rain: s.rain ? 1 : 0, cat: s.cat,
+                img: s.photoUrl || ''};
+      });
+      render();
+    })
+    .catch(function(){});
+}
+try {
+  /* nothing to wrap: render() keeps S.rows, the card handlers read it */
+} catch (e) {}
+/* ?qa=1 — a 390 px check can read the mail draft this button opens without
+   opening a mail app; that test load is kept out of GA4 above. */
+if (/[?&]qa=1(?:&|$)/.test(location.search)) window.__ktbMail = mailtoSelf;
+/* assets/ktb-tool-pass-cta.js loads after this block: hand it the stop count once
+   it is ready (the route is already on screen by then). */
+window.addEventListener('ktbcta:ready', function(){
+  try { if (window.KTB_TOOL_CTA) window.KTB_TOOL_CTA.update({n: S.sel.length || ''}); } catch (e) {}
+});
+boot();
+/* the bottom of the page (checklist form · house banner · legal footer) is below
+   this script, so the first paint met only the HTML above it; repaint once the
+   document is complete (#112016, JQ retest 2026-12-15 §1) */
+function repaintBottom(){
+  try { paintStatic(); paintSavedCta(); } catch (e) {}
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', repaintBottom);
+else repaintBottom();
+})();
+</script>
+<script src="/assets/ktb-pdf-track.js?v=20261217a" defer></script>
+<script src="/assets/ktb-pass-config.js?v=20261217a" defer></script>
+<script src="/assets/ktb-tool-pass-cta.js?v=20261217a" defer></script>
+<script src="/assets/ktb-day-plan.js?v=20261217a" defer></script>
+<script src="/assets/ktb-ds.js?v=20261217a" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261217a" defer></script>
+
+<!-- KTB-LEGALFOOT · privacy / terms / about / contact + no-ads & affiliate notice (2026-12-01) -->
+<style>
+  footer.ktb-legal{max-width:760px;margin:34px auto 6px;padding:16px 20px 4px;border-top:1px solid rgba(128,128,128,.35);color:inherit;opacity:.92;font-size:.82rem;line-height:1.62;text-align:left;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans","Malgun Gothic",sans-serif;letter-spacing:0}
+  footer.ktb-legal *{box-sizing:border-box}
+  footer.ktb-legal nav{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 8px;font-size:.84rem;font-weight:700}
+  footer.ktb-legal a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:.5px}
+  footer.ktb-legal p{margin:0 0 7px;font-size:.82rem;line-height:1.62;color:inherit}
+  footer.ktb-legal b{font-weight:700}
+  @media (max-width:420px){footer.ktb-legal{padding-left:16px;padding-right:16px;font-size:.79rem}footer.ktb-legal p{font-size:.79rem}}
+</style>
+
+
+<link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261217a">
+<section class="ktb-lead-inline"><h2 data-t="leadT">Free Korea trip checklist</h2><p data-t="leadP">Get the free checklist by email — one page for the last days before you fly. One email, no spam, delete on request.</p><form class="ktb-lead" data-ktb-lead data-lang="en" data-source="day_route" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
+<label class="ktb-lead-email"><span data-t="leadL">Your email address</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
+<label class="ktb-lead-consent"><input type="checkbox" name="consent" required><span><i data-t="leadConsent">I agree Korea Travel Bible may store my email to send the checklist and occasional Korea travel tips. I can withdraw or ask for deletion any time.</i> <a href="/privacy.html" data-t="leadPriv">Privacy policy</a></span></label>
+<button type="submit" data-t="leadBtn">Email me the free checklist</button>
+<p class="ktb-lead-note" data-t="leadNote">Final step opens our secure Google Form to confirm — your email is only stored after you submit there.</p>
+</form></section>
+<script src="/assets/ktb-leadmagnet.js?v=20261217a" defer></script>
+<!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
+     Pure HTML + CSS: no script, no iframe, no third-party domain, so the
+     Simplified Chinese pages and the cn. mirror stay script-free. -->
+<a class="ktb-hb" data-ktb-placement="free-109" href="/hub/nearby/">
+  <span class="ktb-hb-top">
+    <span class="ktb-hb-txt">
+      <span class="ktb-hb-k" data-t="hbK">109 places · 39 lines · all free</span>
+      <b class="ktb-hb-t" data-t="hbT">Seoul, Busan, Jeju — every place free, no sign-up</b>
+      <span class="ktb-hb-s" data-t="hbS">No pass · no account · the 109-pin map file (.kml) is free too</span>
+    </span>
+    <span class="ktb-hb-go" data-t="hbGo">Open the 109 →</span>
+  </span>
+</a>
+
+<footer class="ktb-legal">
+  <nav aria-label="Site information"><a href="/privacy.html" data-t="lfPriv">Privacy Policy</a> · <a href="/terms.html" data-t="lfTerms">Terms</a> · <a href="/about.html" data-t="lfAbout">About</a> · <a href="/contact.html" data-t="lfContact">Contact</a></nav>
+  <p><b data-t="lfAffT">Affiliate disclosure:</b> <span data-t="lfAff">some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.</span></p>
+  <p><b data-t="lfAdsT">No ad scripts:</b> <span data-t="lfAds">this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the</span> <a href="/privacy.html" data-t="lfPrivL">Privacy Policy</a>.</p>
+</footer>
+<script src="/assets/ktb-track.js?v=20261217a" defer></script>
+<script src="/assets/ktb-chat.js?v=20261217a" defer></script>
+<script src="/assets/ktb-pass-gate.js?v=20261217a" defer></script>
+<!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
+     any more (robots.txt disallows the query). The language the reader last read is
+     remembered in this browser by assets/ktb-lang-link.js, and the tool reads it
+     between ?lang= and navigator.language — so a reader who came from /ja/ still
+     lands on Japanese, and a first visit still follows the browser. -->
+<script src="/assets/ktb-lang-link.js?v=20261217a" defer></script>
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
+</html>

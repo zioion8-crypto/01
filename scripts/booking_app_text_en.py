@@ -194,9 +194,9 @@ TEXT = {
         "rel6": "Every free Korea travel tool",
 
         "cta_label": "Free, and the next thing you need",
-        "cta_title": "$0 · One-page Korea cheat sheet (PDF)",
-        "cta_sub": "Fares, cards and the phrases to show — one page for the phone.",
-        "cta_note": "Free, $0: enter your email at checkout, no card, and the PDF link arrives there.",
+        "cta_b": "109 checked places — all free",
+        "cta_s": "The day-1 route with hours and prices, then the map in one tap.",
+        "cta_p": "No email, no sign-up: the 109 places open in the browser.",
 
         "foot": "Korea Travel Bible · free tool · each condition read from the operator's own listing, terms or help centre on 9 December 2026. No booking or agency service: this page checks conditions, it does not take reservations.",
     }

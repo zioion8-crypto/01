@@ -200,6 +200,7 @@ def body_en():
                    for z in ZONES)
     P.append('<select id="dest">%s</select>' % opts)
     P.append('<div class="out" id="out" aria-live="polite"></div>')
+    P.append('<!-- KTB-TOOLCTA (2026-12-13, Jije audit §3): the tool had no pass link at all.\n     The three tiers that used to live here opened a Creem checkout; since 2026-12-14\n     the slot is a free card (assets/ktb-tool-pass-cta.js). -->\n<section id="ktbToolCta" data-ktb-cta="night-arrival" hidden></section>')
     P.append('<p class="foot" data-k="calc_foot">%s</p>' % t["calc_foot"])
     P.append("</section>")
 
@@ -508,6 +509,8 @@ function render(){
       +'<span class="pill">'+T('st_'+row.status)+'</span></div><div class="meta">'+meta+'</div></div>';
   }
   out.innerHTML=h+'</div>';
+  /* the pass CTA under the last connection quotes the area being slept in */
+  try{ if(window.KTB_TOOL_CTA) window.KTB_TOOL_CTA.update({area:T('z_'+r.z.id)}); }catch(e){}
 }
 
 function paint(){
@@ -553,10 +556,13 @@ function paint(){
   for(var x=0;x<bs.length;x++)bs[x].setAttribute('aria-pressed',bs[x].getAttribute('data-lang')===LANG?'true':'false');
   render();
 }
+/* assets/ktb-tool-pass-cta.js loads after this block: repaint once it is ready so
+   the CTA below quotes the area on screen. */
+window.addEventListener('ktbcta:ready',function(){try{render();}catch(e){}});
 
 function init(){
   try{
-    var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1];
+    var q=(location.search.match(/[?&]lang=(en|ja|tw|cn|es)\b/)||[])[1]||(function(){try{var s=(localStorage.getItem('ktb.lang')||localStorage.getItem('ktbhub.lang.v1')||'').toLowerCase();if(s==='zh'||s==='zh-hant'||s==='zh-tw')s='tw';if(s==='zh-hans'||s==='zh-cn')s='cn';return /^(en|ja|tw|cn|es)$/.test(s)?s:'';}catch(e){return '';}})();
     var nl=(navigator.language||'').toLowerCase();
     if(q)LANG=q;
     else if(nl.indexOf('ja')===0)LANG='ja';
@@ -685,23 +691,27 @@ def build_global():
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/tools/night-arrival/">
-<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/night-arrival/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/night-arrival/">
+<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/night-arrival/">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/night-arrival/">
+<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/night-arrival/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/night-arrival/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/night-arrival/">
 <meta property="og:title" content="{t["og"]}">
 <meta property="og:description" content="{t["desc"]}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/tools/night-arrival/">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="es_ES">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style>
-</head>
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261217a">
+<meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
 <body>
 <div class="wrap">
 <div class="kicker" data-k="kick">{t["kick"]}</div>
@@ -717,9 +727,19 @@ def build_global():
 {body_en()}
 <footer data-k="foot">{t["foot"]}</footer>
 </div>
-<script src="/assets/ktb-pdf-track.js?v=20261209a"></script>
+<script src="/assets/ktb-pdf-track.js?v=20261217a"></script>
+<script src="/assets/ktb-pass-config.js?v=20261217a"></script>
+<script src="/assets/ktb-tool-pass-cta.js?v=20261217a"></script>
 <script>{js}</script>
-</body>
+<script src="/assets/ktb-tabbar.js?v=20261217a" defer></script>
+<script src="/assets/ktb-static-i18n.js?v=20261217a" defer></script>
+<!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
+     any more (robots.txt disallows the query). The language the reader last read is
+     remembered in this browser by assets/ktb-lang-link.js, and the tool reads it
+     between ?lang= and navigator.language — so a reader who came from /ja/ still
+     lands on Japanese, and a first visit still follows the browser. -->
+<script src="/assets/ktb-lang-link.js?v=20261217a" defer></script>
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
 </html>
 """
     path = os.path.join(ROOT, "tools", "night-arrival", "index.html")
@@ -769,16 +789,19 @@ def build_cn():
 <meta name="description" content="{c["desc"]}">
 <meta name="keywords" content="首尔攻略, 韩国自由行, 仁川机场 深夜到达, 仁川机场 末班车, 深夜大巴 N6701, AREX 末班, 仁川机场 到 首尔 出租车">
 <link rel="canonical" href="https://cn.koreatravelbible.com/night-arrival/">
-<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/night-arrival/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/night-arrival/">
+<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/night-arrival/">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/night-arrival/">
+<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/night-arrival/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/night-arrival/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/night-arrival/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Korea Travel Bible · 首尔攻略">
 <meta property="og:title" content="{c["og"]}">
 <meta property="og:description" content="末班车几点、赶不上怎么办、4 条深夜大巴在哪买票、T1 02:10–03:40／T2 01:50–03:20 的空档怎么过（2026 年 12 月 9 日核对）">
 <meta property="og:url" content="https://cn.koreatravelbible.com/night-arrival/">
-<meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
+<meta property="og:locale" content="zh_CN">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--warn:#a9512c;--warnbg:#fbeee6}}
 *{{box-sizing:border-box}}
@@ -813,11 +836,15 @@ li{{margin:5px 0}}
 .cta{{display:block;text-decoration:none;background:var(--brand);color:#fff;border-radius:10px;padding:11px 13px;margin:10px 0 0}}
 .cta b{{display:block;font-size:.95rem}}
 .cta span{{display:block;font-size:.75rem;opacity:.93;margin-top:3px}}
+.cta.alt{{background:#fff;color:var(--brand);border:1px solid var(--brand)}}
+.cta.alt span{{color:var(--ink2);opacity:1}}
+.tpc .cta+.cta{{margin-top:8px}}
+.tpc .tip a{{color:var(--brand);font-weight:700}}
 .tip{{font-size:.74rem;color:var(--ink2);margin:9px 0 0;line-height:1.5}}
 .rel a{{display:inline-block;margin:4px 10px 0 0;font-size:.82rem;color:var(--brand)}}
 footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 </style>
-</head>
+<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
 <body>
 <div class="wrap">
 <div class="kicker">{c["kick"]}</div>
@@ -841,6 +868,16 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 </tbody>
 </table>
 <p class="tip">空档时间以 T1 为准：最后一班深夜大巴 {DEAD["t1"][0]}（N6000），空档后第一班 {DEAD["t1"][1]}（N6000）。T2 全程早约 20 分钟，空档是 {DEAD["t2"][0]}–{DEAD["t2"][1]}。</p>
+</div>
+
+<!-- KTB-TOOLCTA · 静态三档（2026-12-13）：本页没有脚本（百度端无第三方脚本），
+     所以直接指向免费页面（2026-12-14 起全站免费，Creem 结账已下线）。 -->
+<div class="panel tpc">
+<h2>最后一班车算出来了，那一晚也免费</h2>
+<p class="lead">今早核验过的 109 处营业时间全部免费，放下行李后还开着的店也看得到。</p>
+<a class="cta" href="/hub/nearby/cn/"><b>打开 109 处地点</b><span>免注册 · 免付费 · 不含广告</span></a>
+<a class="cta alt" href="/free/Korea_Local_Guide_Spots_109.kml" download="Korea_Local_Guide_Spots_109.kml"><b>109 钉点地图文件（.kml）</b><span>导入 Google 地图或 Google Earth</span></a>
+<p class="tip">109 处地点 · 39 句韩语 · 全部工具，全部免费。</p>
 </div>
 
 <div class="panel">
@@ -920,7 +957,7 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 
 <div class="panel rel">
 <h2>{c["rel_h"]}</h2>
-<a href="https://koreatravelbible.com/tools/night-arrival/?lang=cn">互动版（按落地时间计算）</a>
+<a href="https://koreatravelbible.com/tools/night-arrival/">互动版（按落地时间计算）</a>
 <a href="https://cn.koreatravelbible.com/incheon-midnight-bus-2026/">{c["rel2"]}</a>
 <a href="https://cn.koreatravelbible.com/airport-transfer/">{c["rel1"]}</a>
 <a href="https://cn.koreatravelbible.com/hub/nearby/cn/">{c["rel5"]}</a>
@@ -929,7 +966,7 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 
 <footer>{c["foot"]}</footer>
 </div>
-</body>
+<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
 </html>
 """
     path = os.path.join(ROOT, "cn", "night-arrival", "index.html")
