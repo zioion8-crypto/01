@@ -257,7 +257,7 @@
     if (PICK100) { pick100Fill(no); return; }
     if (PICK100_LOADING) return;
     PICK100_LOADING = true;
-    fetch('/hub/data/spot100x100.json?v=20261217b')
+    fetch('/hub/data/spot100x100.json?v=20261218a')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         PICK100 = {};

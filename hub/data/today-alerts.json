@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Korea Travel Bible — today's live changes in Seoul",
-  "updated": "2026-12-17",
-  "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 17 Dec: the issue turned over — the one place of the checked 109 closed today is #51 Seoul Brewery Seongsu, which shuts all floors for a private rental and reopens at 12:00 on the 18th (the brewery's own December notice, the live notice and the place pass of 03:16-03:26 agree, Hapjeong trading normally), while #101 Jamae Guksu in Jeju City opened again at 09:00 this morning after its regular Wednesday (09:00-18:00, break 14:30-16:10, last order 17:50, next closure 23 Dec) and its one-day row came out. The 16 December mileage deadlines have closed and the Asiana row now reads as the switch day itself: OZ becomes KE today and award tickets, upgrades, Cash & Miles and e-coupons cannot be issued until 14:00 on 18 December. No regular closing day falls on Thursday, no hours or menu-price change against the 16th, and #22 Jagalchi and #108 Darangswi Oreum rows were already cleared. Seoul is grey rather than wet: drizzle before dawn, dry from late morning, 6/4 °C, partly cloudy overnight.",
+  "updated": "2026-12-18",
+  "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 18 Dec: the issue turned over — no place of the checked 109 carries a regular closing day on Friday and nothing in the list is shut today; #51 Seoul Brewery Seongsu opened again at 12:00 this afternoon after Thursday's private full-building rental (#12:00-24:00, the brewery's own December notice, the live notice and the place pass of 03:15-03:46 agree), so its one-day row came out. Today is the Asiana switch day: OZ is KE from today and award tickets, upgrades, Cash & Miles and e-coupons cannot be issued until 14:00 on 18 December, so that row shows for its last day. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 have no single operator and stay on their own weekly date); no hours or menu-price change against the 17th. Seoul is dry all day: mostly clear before dawn, partly cloudy through the afternoon, -3/4 °C with no precipitation, cloudy overnight.",
   "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
   "rules": [
    "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
    "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
    "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
   ],
-  "issueChecked": "2026-12-17 04:29 KST"
+  "issueChecked": "2026-12-18 04:19 KST"
  },
  "freshness": {
   "id": "checked",
@@ -100,55 +100,6 @@
     "tw": "官方入口網站 12 月 14 日 21:30（韓國時間）起維護（時間可能變動），2027 年 1 月 6 日重開。在那之前落地的人要在機上或機場填寫紙本入境申報表：帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或居留卡的人兩種表格都不需要；SES 自動通關登錄者通常也不需要，但被引導到人工櫃檯或新登錄後的首次入境要填紙本。K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免不變。",
     "cn": "官方网站 12 月 14 日 21:30（韩国时间）起维护（时间可能变动），2027 年 1 月 6 日重开。在那之前落地的人要在机上或机场填写纸本入境申报表：带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或居留卡的人两种表格都不需要；SES 自动通关登记者通常也不需要，但被引导到人工柜台或新登记后的首次入境要填纸本。K-ETA 制度与到 2027 年 12 月 31 日的临时豁免不变。",
     "es": "El portal oficial cerró por mantenimiento a las 21:30 del 14 de diciembre (hora de Corea; el horario puede variar) y reabre el 6 de enero de 2027. Si aterrizas antes, rellena la tarjeta en papel en el avión o en el aeropuerto: bolígrafo, dirección del alojamiento en coreano o inglés, y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen de ambos formularios; el registro SES suele eximir también, pero se rellena el papel si te envían a una ventanilla atendida o en la primera entrada con un registro nuevo. La K-ETA y la exención hasta el 31 de diciembre de 2027 no cambian."
-   }
-  },
-  {
-   "id": "seoul-brewery-rental-2026-12-17",
-   "priority": 1,
-   "from": "2026-12-16",
-   "to": "2026-12-17",
-   "href": {
-    "en": "/near/seoul/seongsu/",
-    "ja": "/ja/near/seoul/seongsu/",
-    "tw": "/tw/near/seoul/seongsu/",
-    "cn": "/cn/near/seoul/seongsu/",
-    "es": "/es/near/seoul/seongsu/"
-   },
-   "linkText": {
-    "en": "what else is in Seongsu",
-    "ja": "聖水のほかの場所",
-    "tw": "聖水其他去處",
-    "cn": "圣水其他去处",
-    "es": "qué más hay en Seongsu"
-   },
-   "source": "Seoul Brewery's own December notice (seoulbrewery.com): a private full-building rental on 1-3 and 17 December and no regular closing day, 12:00-24:00 otherwise; the live place pass of 03:16-03:26 KST on 17 December showed the Seongsu hall as shut today with the next opening at 12:00 on the 18th (#51, notice asOf 2026-12-17), and the Hapjeong taproom trading normally.",
-   "when": {
-    "en": "Today, all day",
-    "ja": "本日終日",
-    "tw": "今日全日",
-    "cn": "今日全天",
-    "es": "Hoy, todo el día"
-   },
-   "brief": {
-    "en": "Seoul brewery shut today · back 12:00 tomorrow",
-    "ja": "ソウルの醸造所 本日休み・明日12:00再開",
-    "tw": "首爾酒廠今休・明日 12:00 重開",
-    "cn": "首尔酒厂今休 · 明日 12:00 重开",
-    "es": "Cervecería de Seúl cerrada hoy · abre mañana a las 12:00"
-   },
-   "title": {
-    "en": "Seoul Brewery Seongsu shuts all floors today for a private rental",
-    "ja": "ソウルブルワリー聖水は本日、全フロア貸切のため終日休業です",
-    "tw": "首爾釀酒廠聖水今日全層包場，終日休店",
-    "cn": "首尔酿酒厂圣水今日全层包场，全天歇店",
-    "es": "Seoul Brewery Seongsu cierra hoy todas las plantas por un alquiler privado"
-   },
-   "text": {
-    "en": "The taproom on Yeonmujang-gil closes all floors today, Thursday 17 December, for a private full-building rental, and reopens at 12:00 on Friday 18 December. There is no regular closing day: it closes only for the private rentals on 1-3 and 17 December and runs 12:00-24:00 on every other day. The Hapjeong taproom is open as usual today.",
-    "ja": "ヨンムジャンギルのタップルームは本日12月17日（木）、全館貸切のため全フロア休業し、12月18日（金）12:00に再開します。定休日はなく、12月1〜3日と17日の貸切のときだけ休み、それ以外の日は12:00〜24:00です。合井店は本日通常営業です。",
-    "tw": "練兵場街的 Taproom 今日 12 月 17 日（週四）因全館包場而全層休店，12 月 18 日（週五）12:00 重新營業。沒有固定公休日，只在 12 月 1 至 3 日與 17 日包場時休息，其他日子 12:00–24:00；合井店今日照常營業。",
-    "cn": "练兵场街的 Taproom 今日 12 月 17 日（周四）因全馆包场而全层歇店，12 月 18 日（周五）12:00 重新营业。没有固定公休日，只在 12 月 1 至 3 日与 17 日包场时休息，其余日子 12:00–24:00；合井店今日照常营业。",
-    "es": "La taproom de Yeonmujang-gil cierra todas las plantas hoy, jueves 17 de diciembre, por un alquiler privado del edificio completo, y reabre el viernes 18 de diciembre a las 12:00. No tiene día de cierre regular: solo cierra por los alquileres privados del 1 al 3 y el 17 de diciembre y abre 12:00-24:00 el resto de los días. La sede de Hapjeong abre hoy como siempre."
    }
   },
   {
@@ -545,35 +496,35 @@
   }
  ],
  "weather": {
-  "for": "2026-12-17",
-  "fetched": "2026-12-17T04:24+09:00",
+  "for": "2026-12-18",
+  "fetched": "2026-12-18T04:20+09:00",
   "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
   "today": {
-   "date": "2026-12-17",
-   "condition": "Rain",
-   "icon": "🌧",
-   "high": 6,
-   "low": 3,
+   "date": "2026-12-18",
+   "condition": "Partly Cloudy",
+   "icon": "⛅",
+   "high": 4,
+   "low": -3,
    "word": {
-    "en": "rain",
-    "ja": "雨",
-    "tw": "雨",
-    "cn": "雨",
-    "es": "lluvia"
+    "en": "partly cloudy",
+    "ja": "晴れ時々くもり",
+    "tw": "多雲時晴",
+    "cn": "多云间晴",
+    "es": "parcialmente nublado"
    }
   },
   "tomorrow": {
-   "date": "2026-12-18",
-   "condition": "Mostly Cloudy",
+   "date": "2026-12-19",
+   "condition": "Cloudy",
    "icon": "☁️",
-   "high": 3,
-   "low": -3,
+   "high": 1,
+   "low": -5,
    "word": {
-    "en": "mostly cloudy",
-    "ja": "くもり時々晴れ",
-    "tw": "多雲",
-    "cn": "多云",
-    "es": "mayormente nublado"
+    "en": "cloudy",
+    "ja": "くもり",
+    "tw": "陰天",
+    "cn": "阴天",
+    "es": "nublado"
    }
   }
  }
