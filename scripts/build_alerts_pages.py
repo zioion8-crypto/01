@@ -2616,6 +2616,7 @@ def build_page(lang):
     head.append('<meta property="og:type" content="article">')
     head.append(f'<meta property="og:url" content="{canon}">')
     head.append(f'<meta property="og:locale" content="{p["locale"]}">')
+    head.append(f'<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-{lang}-1200x630.png">')
     head.append('<meta name="twitter:card" content="summary">')
     if lang != 'cn':
         import json as _json

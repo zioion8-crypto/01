@@ -687,6 +687,7 @@ HEAD = '''<!DOCTYPE html>
 <meta property="og:type" content="article">
 <meta property="og:url" content="{canon}">
 <meta property="og:locale" content="{locale}">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-{og_lang}-1200x630.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {jsonld}
@@ -956,7 +957,7 @@ def render(p):
     html = HEAD.format(
         lang_attr=p['lang_attr'], title=p['title'].format(stamp=STAMP), desc=p['desc'],
         root=root, manifest=('/cn/manifest-cn.json' if p['lang'] == 'zh-Hans' else root + 'manifest.json'),
-        canon=p['canon'], hreflang=hreflang_block(), locale=p['locale'],
+        canon=p['canon'], hreflang=hreflang_block(), locale=p['locale'], og_lang={'zh-Hans':'cn','zh-Hant':'tw'}.get(p['lang'], p['lang'][:2]),
         jsonld=jsonld(p))
     html += '<body>\n<header><div class="wrap">\n'
     html += '  <div class="brandrow"><a href="/" aria-label="Korea Travel Bible"><img src="%sassets/seori-logo.png" alt="" width="54" height="54" decoding="async"></a>' % root

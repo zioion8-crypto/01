@@ -498,6 +498,7 @@ def build_global():
 <meta property="og:url" content="https://koreatravelbible.com/tools/locker-fit/">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="zh_CN">
@@ -578,6 +579,7 @@ def build_cn():
 <meta property="og:description" content="S／M／L 尺寸、平日与周末 4 小时价格、24 寸放不放得下、T-Luggage 柜台在哪（2026 年 12 月 9 日核对）">
 <meta property="og:url" content="https://cn.koreatravelbible.com/locker-fit/">
 <meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--gold:#a9791c;--warn:#a9512c;--warnbg:#fbeee6;--ok:#2f5544;--okbg:#e4efe7}}
 *{{box-sizing:border-box}}

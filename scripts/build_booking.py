@@ -459,7 +459,6 @@ def build(lang: str) -> str:
 <head>
 <meta charset="utf-8">
 {ga}
-{ga}
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fff7f2">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -473,6 +472,7 @@ def build(lang: str) -> str:
 <meta property="og:url" content="{canon}">
 <meta property="og:locale" content="{meta['locale']}">
 <meta property="og:site_name" content="Korea Travel Bible">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-{lang}-1200x630.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">

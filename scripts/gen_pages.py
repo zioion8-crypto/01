@@ -1406,7 +1406,8 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
           '<meta property="og:description" content="%s">'
           '<meta property="og:url" content="%s">'
           '<meta property="og:site_name" content="%s">'
-          % (E(title), E(desc), E(url), E(BRAND[lang])))
+          '<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-%s-1200x630.png">'
+          % (E(title), E(desc), E(url), E(BRAND[lang]), lang))
 
     ld = ""
     if lang != "cn":  # a mainland browser must not parse a single script
@@ -1702,7 +1703,8 @@ def closure_page(lang, path, p, alts, data, all_closure):
           '<meta property="og:description" content="%s">'
           '<meta property="og:url" content="%s">'
           '<meta property="og:site_name" content="%s">'
-          % (E(title), E(desc), E(url), E(BRAND[lang])))
+          '<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-%s-1200x630.png">'
+          % (E(title), E(desc), E(url), E(BRAND[lang]), lang))
 
     ld = ""
     if lang != "cn":  # a mainland browser must not parse a single script
@@ -2191,7 +2193,8 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
           '<meta property="og:description" content="%s">'
           '<meta property="og:url" content="%s">'
           '<meta property="og:site_name" content="%s">'
-          % (E(title), E(desc), E(url), E(BRAND[lang])))
+          '<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-%s-1200x630.png">'
+          % (E(title), E(desc), E(url), E(BRAND[lang]), lang))
 
     # ---------- the Checked Card feed (stage 1, 2026-12-15) --------------
     cards, n_solo = [], 0

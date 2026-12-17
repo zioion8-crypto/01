@@ -497,6 +497,7 @@ def tool_page(data, lang="en"):
 <meta property="og:url" content="{BASE}{TOOL}">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="es_ES">
@@ -847,6 +848,7 @@ def cn_page(data):
 <meta property="og:description" content="9 个住宿区 × AREX・机场大巴・出租车，票价来自运营方 2026 年公布价格，另附计算方式。">
 <meta property="og:url" content="{CN_BASE}{CNPAGE}">
 <meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="仁川机场到酒店 交通费对照（2026）">
 <meta name="twitter:description" content="9 个住宿区 × AREX・机场大巴・出租车，票价来自运营方 2026 年公布价格，另附计算方式。">

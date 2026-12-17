@@ -694,6 +694,7 @@ def build_global():
 <meta property="og:url" content="https://koreatravelbible.com/tools/night-arrival/">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
 <meta property="og:locale:alternate" content="zh_CN">
@@ -777,6 +778,7 @@ def build_cn():
 <meta property="og:description" content="末班车几点、赶不上怎么办、4 条深夜大巴在哪买票、T1 02:10–03:40／T2 01:50–03:20 的空档怎么过（2026 年 12 月 9 日核对）">
 <meta property="og:url" content="https://cn.koreatravelbible.com/night-arrival/">
 <meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--warn:#a9512c;--warnbg:#fbeee6}}
 *{{box-sizing:border-box}}
