@@ -179,7 +179,8 @@
     photo: null, placeImg: null, active: [], seq: 0, skin: 'classic'
   };
   var cvs = null, ctx = null, el = null, objUrl = null, lastBlob = null,
-    seoriImg = null, renderT = null, genKey = '', lastFocus = null;
+    seoriImg = null, renderT = null, genKey = '', genCount = 0,
+    shareBusy = false, lastFocus = null;
 
   /* ---------------------------------------------------------------- helpers */
   function esc(s) {
@@ -1068,7 +1069,7 @@
     });
     back.querySelector('[data-pc="save"]').addEventListener('click', save);
     back.querySelector('[data-pc="share"]').addEventListener('click', share);
-    back.querySelector('[data-pc="copy"]').addEventListener('click', function () { copy(); });
+    back.querySelector('[data-pc="copy"]').addEventListener('click', function () { copy('copy_button'); });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && !back.hidden) close();
     });
@@ -1120,11 +1121,12 @@
   }
 
   /* ------------------------------------------------------- the reward shelf */
-  function unlockSkins() {
+  function unlockSkins(trigger) {
     if (skinsUnlocked()) return false;
     try { localStorage.setItem(KEY_REWARD, '1'); } catch (e) {}
     buildSkins();
-    track('postcard_reward_unlock', { lang: state.lang });
+    track('postcard_reward_unlock',
+      Object.assign(evParams(), { trigger: trigger || 'unknown' }));
     return true;
   }
   function buildSkins() {
@@ -1160,7 +1162,7 @@
         buildSkins();
         say('', false);
         renderNow(true);
-        track('postcard_skin', { skin: sk.id, lang: state.lang, ratio: state.ratio });
+        track('postcard_skin', evParams());
       });
       box.appendChild(b);
     });
@@ -1243,8 +1245,15 @@
   function paint() {
     if (!el || el.back.hidden) return;
     var cv = renderCard();
-    var key = state.seq + '|' + state.ratio + '|' + (state.skin || 'classic');
-    if (genKey !== key) { genKey = key; track('postcard_generate', evParams()); }
+    var key = state.seq + '|' + state.type + '|' + state.ratio + '|' +
+      (state.skin || 'classic');
+    if (genKey !== key) {
+      genKey = key; genCount++;
+      track('postcard_generate', Object.assign(evParams(), {
+        generate_index: genCount,
+        first_generate: genCount === 1 ? 'yes' : 'no'
+      }));
+    }
     if (cv.toBlob) {
       cv.toBlob(function (b) {
         if (b) setPreview(b);
@@ -1268,9 +1277,14 @@
     el.prev.innerHTML = ''; el.prev.appendChild(im);
     el.prev.classList.remove('is-empty');
   }
+  /* one parameter set on every postcard event, so generate / save / share
+     can be divided by the same denominator and split by language and place */
   function evParams() {
     return {
       card_type: state.type, ratio: state.ratio, skin: state.skin || 'classic',
+      lang: state.lang,
+      spot_no: state.spot && state.spot.no ? state.spot.no : '',
+      city: cityOf(),
       sticker_used: state.active.length ? 'yes' : 'no',
       stickers: state.active.join(',')
     };
@@ -1344,43 +1358,90 @@
     return 'koreatravelbible-' + cityCode().toLowerCase() + '-' + today().replace(/\./g, '') + '.png';
   }
   function save() {
-    track('postcard_save', evParams());
-    if (!lastBlob) { say(t('noteFail'), true); return; }
-    var just = unlockSkins();
+    if (!lastBlob) {
+      track('postcard_save', Object.assign(evParams(),
+        { method: 'none', result: 'no_image' }));
+      say(t('noteFail'), true); return;
+    }
+    var just = unlockSkins('save');
     if (!isIAB()) {
       var a = document.createElement('a');
       a.href = objUrl; a.download = fileName(); a.rel = 'noopener';
       document.body.appendChild(a); a.click(); a.remove();
+      track('postcard_save', Object.assign(evParams(),
+        { method: 'download', result: 'download_started' }));
+    } else {
+      /* in-app browser: no download is triggered, the reader long-presses
+         the preview — count it apart from a real download */
+      track('postcard_save', Object.assign(evParams(),
+        { method: 'iab', result: 'longpress_needed' }));
     }
     say(just ? t('noteUnlocked') : t('note'), false);
     el.prev.scrollIntoView({ block: 'center', behavior: 'smooth' });
   }
   function shareText() {
-    var u = location.origin + '/hub/nearby/?utm_source=passport_card&utm_content=' +
+    var u = location.origin + '/hub/nearby/?utm_source=passport_card' +
+      '&utm_medium=share&utm_campaign=postcard&utm_content=' +
       state.type + '#spot-' + (state.spot && state.spot.no ? state.spot.no : '');
     return spotName() + ' · ' + cityName() + '\n' + u;
   }
+  /* postcard_share_click = the attempt; postcard_share = the outcome, with
+     method (webshare|copy) and result, so a cancelled share sheet or a
+     failed copy is never counted as a share. The skins unlock on a
+     completed share/copy, not on the click. */
   function share() {
-    track('postcard_share', evParams());
-    var just = unlockSkins();
+    if (shareBusy) return;
+    /* unlock stays on the click, as shipped: measurement splits click from
+       completion, but the reward rule itself is unchanged */
+    var just = unlockSkins('share');
+    if (just) say(t('noteUnlocked'), false);
     var text = shareText();
-    if (isIAB() || typeof navigator.share !== 'function') { copy(just); return; }
+    if (isIAB() || typeof navigator.share !== 'function') {
+      track('postcard_share_click', Object.assign(evParams(),
+        { method: 'copy', entry: 'share_button' }));
+      copy('share_button');
+      return;
+    }
+    shareBusy = true;
+    track('postcard_share_click', Object.assign(evParams(),
+      { method: 'webshare', entry: 'share_button' }));
     var file = null;
     try { if (lastBlob) file = new File([lastBlob], fileName(), { type: 'image/png' }); } catch (e) {}
-    if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
-      navigator.share({ files: [file], text: text }).catch(function () {});
-    } else {
-      navigator.share({ title: 'Korea Travel Bible', text: text }).catch(function () {});
-    }
-    if (just) say(t('noteUnlocked'), false);
+    var withFile = !!(file && navigator.canShare && navigator.canShare({ files: [file] }));
+    var payload = withFile ? { files: [file], text: text }
+      : { title: 'Korea Travel Bible', text: text };
+    navigator.share(payload).then(function () {
+      shareBusy = false;
+      track('postcard_share', Object.assign(evParams(),
+        { method: 'webshare', entry: 'share_button',
+          result: 'success', with_file: withFile ? 'yes' : 'no' }));
+    }, function (err) {
+      shareBusy = false;
+      track('postcard_share', Object.assign(evParams(),
+        { method: 'webshare', entry: 'share_button',
+          result: err && err.name === 'AbortError' ? 'cancel' : 'error',
+          with_file: withFile ? 'yes' : 'no' }));
+    });
   }
-  function copy(just) {
-    if (just !== true && just !== false) just = unlockSkins();
+  function copy(entry) {
+    entry = entry || 'copy_button';
+    if (entry === 'copy_button') {
+      track('postcard_share_click', Object.assign(evParams(),
+        { method: 'copy', entry: entry }));
+      if (unlockSkins('copy')) say(t('noteUnlocked'), false);
+    }
     var text = shareText();
-    var done = function () { say(just ? t('noteUnlocked') : t('noteCopied'), false); };
+    var done = function (ok) {
+      track('postcard_share', Object.assign(evParams(),
+        { method: 'copy', entry: entry,
+          result: ok ? 'copy_success' : 'copy_fail' }));
+      say(ok ? t('noteCopied') : t('noteFail'), !ok);
+    };
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, function () { legacyCopy(text); done(); });
-    } else { legacyCopy(text); done(); }
+      navigator.clipboard.writeText(text).then(
+        function () { done(true); },
+        function () { done(legacyCopy(text)); });
+    } else { done(legacyCopy(text)); }
   }
   function legacyCopy(text) {
     try {
@@ -1388,8 +1449,9 @@
       ta.value = text; ta.setAttribute('readonly', '');
       ta.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0';
       document.body.appendChild(ta); ta.select();
-      document.execCommand('copy'); ta.remove();
-    } catch (e) {}
+      var ok = document.execCommand('copy'); ta.remove();
+      return !!ok;
+    } catch (e) { return false; }
   }
 
   /* --------------------------------------------------------------- open/close */
@@ -1405,7 +1467,7 @@
     state.photo = null;
     state.active = [];
     state.seq++;
-    genKey = '';
+    genKey = ''; genCount = 0; shareBusy = false;
     lastFocus = document.activeElement;
     if (!seoriImg) loadSeori();
     paintLabels();
@@ -1422,9 +1484,10 @@
     state.open = true;
     document.documentElement.style.overflow = 'hidden';
     try { el.sheet.focus({ preventScroll: true }); } catch (e) {}
+    /* open before the first paint, so the funnel order is open -> generate */
+    track('postcard_open', evParams());
     loadPlacePhoto(s);
     renderNow(true);
-    track('postcard_open', { card_type: 'place_b', lang: state.lang, spot_no: s.no });
     /* a deep link that asks for the card opens it with the first paint */
     try { window.dispatchEvent(new CustomEvent('ktb:postcard-open', { detail: { no: s.no } })); } catch (e) {}
   }

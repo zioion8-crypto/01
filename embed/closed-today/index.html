@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>Closed today in Seoul, Busan and Jeju — embeddable — Korea Travel Bible</title>
+<meta name="description" content="Which of the 109 checked places in Seoul, Busan and Jeju are closed today — regular closing days, holiday closings and today's notices, updated daily. Free to embed.">
+<meta property="og:title" content="Closed today in Seoul, Busan and Jeju — Korea Travel Bible">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
+<meta property="og:description" content="Which of the 109 checked places are closed today, updated daily. Free to embed on a blog or hostel page.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://koreatravelbible.com/embed/closed-today/">
+<style>
+:root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fffdfa;--brand:#3f6b55;--warn:#b3543f;--warnbg:#fdf1ec}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif}
+.w{display:flex;flex-direction:column;height:100vh;height:100dvh;min-height:180px;padding:10px 11px 8px}
+.h{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.h b{font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.h .dt{font-size:.72rem;color:var(--ink2);white-space:nowrap}
+.sub{font-size:.76rem;color:var(--ink2);margin:2px 0 7px}
+.sub b{color:var(--warn)}
+.list{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;margin:0;padding:0;list-style:none}
+.list li{border-bottom:1px solid var(--line)}
+.list a{display:flex;align-items:center;gap:8px;padding:6px 2px;color:inherit;text-decoration:none}
+.list a:hover .nm{text-decoration:underline}
+.nm{flex:1;min-width:0;font-size:.84rem;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nm small{display:block;font-size:.68rem;font-weight:400;color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tag{flex:none;font-size:.64rem;font-weight:700;color:var(--warn);background:var(--warnbg);border-radius:99px;padding:2px 7px;white-space:nowrap}
+.tag.notice{color:var(--brand);background:#eef4f0}
+.zero{flex:1;display:flex;align-items:center;font-size:.86rem;padding:4px 2px}
+.msg{flex:1;font-size:.84rem;padding:4px 2px;color:var(--ink2)}
+.msg a{color:var(--brand);font-weight:700}
+.f{display:flex;justify-content:space-between;gap:8px;align-items:center;padding-top:7px;font-size:.68rem;color:var(--ink2)}
+.f a{color:var(--brand);font-weight:700;text-decoration:none;white-space:nowrap}
+@media (max-width:390px){.h b{font-size:.86rem}.nm{font-size:.8rem}}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="h"><b id="ttl">Closed today</b><span class="dt" id="dt"></span></div>
+  <div class="sub" id="sub">Seoul · Busan · Jeju</div>
+  <ul class="list" id="list"><li class="msg" id="msg">Checking today's closures…</li></ul>
+  <div class="f"><span id="checked"></span><a id="back" href="https://koreatravelbible.com/hub/nearby/?utm_source=ktb_embed&amp;utm_medium=widget&amp;utm_campaign=closed_today" target="_blank" rel="noopener">Powered by Korea Travel Bible ↗</a></div>
+</div>
+<noscript><p style="padding:0 11px;font-size:.84rem">Today's closures are listed with the 109 checked places at <a href="https://koreatravelbible.com/hub/nearby/?utm_source=ktb_embed&amp;utm_medium=widget&amp;utm_campaign=closed_today" target="_blank" rel="noopener">Korea Travel Bible</a>.</p></noscript>
+<script>
+/* Closed-today embed widget — Korea Travel Bible.
+   Reads the live checked data on every load, so an embedded copy stays
+   current without the host page changing anything:
+     /hub/data/spots.json          the 109 places (+ dated closure notices)
+     /hub/data/spot-closures.json  operator-published closing days
+     /hub/data/today-alerts.json   today's notices (closure-related only)
+   Params: ?lang=en|ja|tw|cn|es (default en)
+           ?city=seoul|busan|jeju|all (default all)
+   "Today" is the date in Korea (Asia/Seoul), wherever the reader is. */
+var q = location.search;
+var lang = ((q.match(/[?&]lang=(en|ja|tw|cn|es)/) || [])[1]) || 'en';
+var cityParam = ((q.match(/[?&]city=(seoul|busan|jeju|all)/) || [])[1]) || 'all';
+var CITY = { seoul: 'Seoul', busan: 'Busan', jeju: 'Jeju' };
+var T = {
+  en: { title: 'Closed today', all: 'Seoul · Busan · Jeju',
+    cities: { Seoul: 'Seoul', Busan: 'Busan', Jeju: 'Jeju' },
+    count: '{n} of {total} checked places closed today',
+    zero: 'No regular closing day today — 0 of {total} checked places are closed.',
+    regular: 'Regular closing day', holiday: 'Holiday closing', notice: 'Closed today',
+    moved: 'Closing day moved to today', alert: "Today's notice",
+    checked: 'Checked {date}', loading: "Checking today's closures…",
+    fail: "Today's list could not load. See the checked places:",
+    seeAll: 'the 109 places', wd: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] },
+  ja: { title: '本日休業', all: 'ソウル · 釜山 · 済州',
+    cities: { Seoul: 'ソウル', Busan: '釜山', Jeju: '済州' },
+    count: 'チェック済み{total}か所のうち本日休業 {n}か所',
+    zero: '本日は定休日の場所はありません（{total}か所中0か所）。',
+    regular: '定休日', holiday: '祝日休業', notice: '本日休業',
+    moved: '休業日が本日に振替', alert: '本日のお知らせ',
+    checked: '{date}確認', loading: '本日の休業を確認中…',
+    fail: '本日のリストを読み込めませんでした。確認済みリストはこちら：',
+    seeAll: '109か所の一覧', wd: ['日', '月', '火', '水', '木', '金', '土'] },
+  tw: { title: '今日休店', all: '首爾 · 釜山 · 濟州',
+    cities: { Seoul: '首爾', Busan: '釜山', Jeju: '濟州' },
+    count: '已核對 {total} 處中，今日休店 {n} 處',
+    zero: '今日沒有固定公休（{total} 處中 0 處休店）。',
+    regular: '固定公休', holiday: '假日休店', notice: '今日休店',
+    moved: '公休改到今日', alert: '今日通知',
+    checked: '{date} 核對', loading: '正在確認今日休店…',
+    fail: '今日清單載入失敗，請看已核對清單：',
+    seeAll: '109 處清單', wd: ['日', '一', '二', '三', '四', '五', '六'] },
+  cn: { title: '今日歇店', all: '首尔 · 釜山 · 济州',
+    cities: { Seoul: '首尔', Busan: '釜山', Jeju: '济州' },
+    count: '已核对 {total} 处中，今日歇店 {n} 处',
+    zero: '今日没有固定公休（{total} 处中 0 处歇店）。',
+    regular: '固定公休', holiday: '节假日歇店', notice: '今日歇店',
+    moved: '公休改到今日', alert: '今日通知',
+    checked: '{date} 核对', loading: '正在确认今日歇店…',
+    fail: '今日清单加载失败，请看已核对清单：',
+    seeAll: '109 处清单', wd: ['日', '一', '二', '三', '四', '五', '六'] },
+  es: { title: 'Cerrado hoy', all: 'Seúl · Busán · Jeju',
+    cities: { Seoul: 'Seúl', Busan: 'Busán', Jeju: 'Jeju' },
+    count: '{n} de {total} lugares comprobados cerrados hoy',
+    zero: 'Hoy no hay día de cierre regular: 0 de {total} lugares cerrados.',
+    regular: 'Cierre regular', holiday: 'Cierre por festivo', notice: 'Cerrado hoy',
+    moved: 'Cierre trasladado a hoy', alert: 'Aviso de hoy',
+    checked: 'Comprobado el {date}', loading: 'Comprobando los cierres de hoy…',
+    fail: 'No se pudo cargar la lista de hoy. Mira los lugares comprobados:',
+    seeAll: 'los 109 lugares', wd: ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'] }
+};
+var L = T[lang] || T.en;
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+  });
+}
+function fill(s, v) {
+  return String(s).replace(/\{(\w+)\}/g, function (m, k) { return v[k] == null ? m : v[k]; });
+}
+/* ---- dates: everything is computed on the Korea calendar day ---- */
+function parts(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ''); return m ? [+m[1], +m[2], +m[3]] : null; }
+function fmtUTC(y, m, d) {
+  var dt = new Date(Date.UTC(y, m - 1, d));
+  y = dt.getUTCFullYear(); m = dt.getUTCMonth() + 1; d = dt.getUTCDate();
+  return y + '-' + (m < 10 ? '0' : '') + m + '-' + (d < 10 ? '0' : '') + d;
+}
+function ymdShift(iso, n) { var p = parts(iso); return p ? fmtUTC(p[0], p[1], p[2] + n) : iso; }
+function dowOf(iso) { var p = parts(iso); return p ? new Date(Date.UTC(p[0], p[1] - 1, p[2])).getUTCDay() : 0; }
+function nthOf(iso) { var p = parts(iso); return p ? Math.floor((p[2] - 1) / 7) + 1 : 1; }
+function todayKST() {
+  try {
+    var d = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Seoul' });
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d)) return d;
+  } catch (e) {}
+  var n = new Date(Date.now() + 9 * 3600 * 1000);
+  return fmtUTC(n.getUTCFullYear(), n.getUTCMonth() + 1, n.getUTCDate());
+}
+var today = todayKST();
+/* ---- links ---- */
+var NEARBY = { en: '/hub/nearby/', ja: '/hub/nearby/ja/', tw: '/hub/nearby/tw/', cn: '/hub/nearby/cn/', es: '/hub/nearby/es/' };
+var UTM = 'utm_source=ktb_embed&utm_medium=widget&utm_campaign=closed_today';
+function nearbyUrl(content) {
+  return 'https://koreatravelbible.com' + (NEARBY[lang] || NEARBY.en) + '?' + UTM +
+    (content ? '&utm_content=' + encodeURIComponent(content) : '');
+}
+function alertUrl(href) {
+  var u = /^https?:\/\//.test(href || '') ? href : 'https://koreatravelbible.com' + (href || NEARBY[lang]);
+  return u + (u.indexOf('?') === -1 ? '?' : '&') + UTM;
+}
+/* ---- closure rules: the same reading /hub/nearby/ and the chat use ---- */
+var clos = null;
+function holidayOf(iso) {
+  var a = (clos && clos.holidays) || [];
+  for (var i = 0; i < a.length; i++) if (a[i].date === iso) return a[i];
+  return null;
+}
+function holMatch(list, h) {
+  if (!list || !h) return false;
+  for (var i = 0; i < list.length; i++) {
+    var k = list[i];
+    if (k === 'ph') return true;
+    if (k === 'lunar' && h.kind.indexOf('lunar') === 0) return true;
+    if (k === h.kind) return true;
+  }
+  return false;
+}
+function shiftedTo(c, iso) {
+  if (!c.w) return false;
+  for (var k = 1; k <= 6; k++) {
+    var h = ymdShift(iso, -k);
+    if (!holidayOf(h)) continue;
+    if (c.w.indexOf(dowOf(h)) === -1) continue;
+    var all = true;
+    for (var j = 1; j < k; j++) { if (!holidayOf(ymdShift(iso, -j))) { all = false; break; } }
+    return all;
+  }
+  return false;
+}
+/* returns 'notice' | 'holiday' | 'regular' | 'moved' | null */
+function closureKind(s, iso) {
+  var n = s.notice;
+  if (n && n.kind === 'closure' && n.from && iso >= n.from && (!n.to || iso <= n.to)) return 'notice';
+  var c = clos && clos.spots && clos.spots[s.no];
+  if (!c) return null;
+  var wd = dowOf(iso), h = holidayOf(iso);
+  if (h && holMatch(c.hol, h)) return 'holiday';
+  if (c.w && c.w.indexOf(wd) !== -1 && (!c.nth || c.nth.indexOf(nthOf(iso)) !== -1)) {
+    if (c.shift && h) return null; /* palace rule: open on the holiday */
+    return 'regular';
+  }
+  if (c.shift && !h && shiftedTo(c, iso)) return 'moved';
+  return null;
+}
+function spotName(s) {
+  if (lang === 'cn') return s.cn || s.en;
+  if (lang === 'tw') return s.zh || s.en;
+  if (lang === 'ja') return s.ja || s.en;
+  return s.en; /* es: places carry no Spanish name in the data yet */
+}
+/* an alert counts as closure-related only when its own English headline or
+   brief says a place is shut; the brief is shown verbatim, never paraphrased */
+function closureAlert(a) {
+  var text = (((a.title || {}).en || '') + ' ' + ((a.brief || {}).en || ''))
+    .replace(/\b(not|no|never)\s+(closed|closure|shut)\b/gi, '');
+  return /\b(closed|closes|closing|shut|shuts|closure)\b/i.test(text);
+}
+function alertInScope(a) {
+  if (cityParam === 'all') return true;
+  var href = ((a.href || {}).en || '').toLowerCase();
+  var text = (((a.title || {}).en || '') + ' ' + ((a.brief || {}).en || '')).toLowerCase();
+  return href.indexOf('/near/' + cityParam + '/') !== -1 || text.indexOf(cityParam) !== -1;
+}
+function getJSON(name) {
+  return fetch('/hub/data/' + name + '?d=' + today, { credentials: 'same-origin' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+}
+function render(spotsData, alertsData) {
+  var spots = (spotsData && spotsData.spots) || [];
+  var scope = cityParam === 'all' ? spots
+    : spots.filter(function (s) { return s.city === CITY[cityParam]; });
+  var closed = [];
+  scope.forEach(function (s) {
+    var kind = closureKind(s, today);
+    if (kind) closed.push({ spot: s, kind: kind, brief: '' });
+  });
+  /* today's closure notices that are not already a listed place */
+  var extra = [];
+  var alerts = ((alertsData && alertsData.alerts) || [])
+    .filter(function (a) {
+      return a.from <= today && today <= a.to && closureAlert(a) && alertInScope(a);
+    })
+    .sort(function (a, b) { return (a.priority || 99) - (b.priority || 99); });
+  alerts.forEach(function (a) {
+    var enText = (((a.title || {}).en || '') + ' ' + ((a.brief || {}).en || '')).toLowerCase();
+    var dup = null;
+    closed.forEach(function (c) {
+      var core = String(c.spot.en || '').split('(')[0].trim().toLowerCase();
+      if (core.length > 4 && enText.indexOf(core) !== -1) dup = c;
+    });
+    if (dup) { if (!dup.brief) dup.brief = (a.brief || {})[lang] || (a.brief || {}).en || ''; }
+    else extra.push(a);
+  });
+  var p = parts(today);
+  document.getElementById('dt').textContent =
+    today + ' (' + L.wd[dowOf(today)] + ')' + (p ? '' : '');
+  document.getElementById('sub').innerHTML =
+    esc(cityParam === 'all' ? L.all : (L.cities[CITY[cityParam]] || CITY[cityParam])) +
+    ' · ' + (closed.length
+      ? '<b>' + esc(fill(L.count, { n: closed.length, total: scope.length })) + '</b>'
+      : esc(fill(L.zero, { total: scope.length })));
+  var rows = '';
+  closed.forEach(function (c) {
+    var s = c.spot;
+    var small = (L.cities[s.city] || s.city) + (s.area ? ' · ' + s.area : '') +
+      (c.brief ? ' · ' + c.brief : '');
+    rows += '<li><a href="' + esc(nearbyUrl('spot-' + s.no)) + '#spot-' + s.no +
+      '" target="_blank" rel="noopener"><span class="nm">' + esc(spotName(s)) +
+      '<small>' + esc(small) + '</small></span><span class="tag">' +
+      esc(L[c.kind]) + '</span></a></li>';
+  });
+  extra.slice(0, 3).forEach(function (a) {
+    var brief = (a.brief || {})[lang] || (a.brief || {}).en || '';
+    var when = (a.when || {})[lang] || (a.when || {}).en || '';
+    var linkText = (a.linkText || {})[lang] || (a.linkText || {}).en || '';
+    rows += '<li><a href="' + esc(alertUrl((a.href || {})[lang] || (a.href || {}).en)) +
+      '" target="_blank" rel="noopener"><span class="nm">' + esc(brief) +
+      '<small>' + esc(when + (linkText ? ' · ' + linkText : '')) +
+      '</small></span><span class="tag notice">' + esc(L.alert) + '</span></a></li>';
+  });
+  document.getElementById('list').innerHTML = rows ||
+    '<li class="zero">' + esc(fill(L.zero, { total: scope.length })) + '</li>';
+  var meta = (spotsData && spotsData.meta) || {};
+  var checked = meta.verifiedDate || meta.updated || '';
+  document.getElementById('checked').textContent =
+    checked ? fill(L.checked, { date: checked }) : '';
+}
+function fail() {
+  document.getElementById('sub').textContent =
+    cityParam === 'all' ? L.all : (L.cities[CITY[cityParam]] || CITY[cityParam]);
+  document.getElementById('list').innerHTML =
+    '<li class="msg">' + esc(L.fail) + ' <a href="' + esc(nearbyUrl('fallback')) +
+    '" target="_blank" rel="noopener">' + esc(L.seeAll) + ' ↗</a></li>';
+}
+document.documentElement.lang = lang === 'tw' ? 'zh-Hant' : (lang === 'cn' ? 'zh-Hans' : lang);
+document.getElementById('ttl').textContent = L.title;
+document.getElementById('msg').textContent = L.loading;
+document.getElementById('sub').textContent =
+  cityParam === 'all' ? L.all : (L.cities[CITY[cityParam]] || CITY[cityParam]);
+document.getElementById('back').href = nearbyUrl('');
+if (!window.fetch) { fail(); }
+else {
+  /* places + closing rules are required; today's notices are best-effort */
+  Promise.all([
+    getJSON('spots.json'),
+    getJSON('spot-closures.json'),
+    getJSON('today-alerts.json').then(function (j) { return j; }, function () { return null; })
+  ]).then(function (r) {
+    clos = r[1];
+    render(r[0], r[2]);
+  }, fail);
+}
+</script>
+</body>
+</html>

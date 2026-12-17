@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Free Korea travel widgets — Closed today &amp; Incheon Airport fares — Korea Travel Bible</title>
+<meta name="description" content="Two free embeddable widgets for blogs, hostels and travel pages: which of 109 checked places in Seoul, Busan and Jeju are closed today, and Incheon Airport to hotel fares. Copy one iframe code — the numbers update themselves daily.">
+<meta property="og:title" content="Free Korea travel widgets — Korea Travel Bible">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
+<meta property="og:description" content="Closed today (109 checked places) and Incheon Airport fare widgets. Free to embed, five languages, updated daily.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://koreatravelbible.com/embed/">
+<style>
+:root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fffdfa;--brand:#3f6b55;--warn:#b3543f}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 48px}
+.kicker{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin:0 0 6px}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 10px}
+h2{font-size:1.15rem;margin:30px 0 8px}
+p{margin:0 0 12px}.sub{color:var(--ink2)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 4px}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff}
+.card b{display:block;margin-bottom:4px}
+.card p{font-size:.9rem;color:var(--ink2);margin:0}
+.builder{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff;margin-top:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+.row label{flex:1 1 150px;font-size:.82rem;font-weight:700;color:var(--ink2)}
+.row select{display:block;width:100%;margin-top:4px;font:inherit;font-size:.95rem;padding:8px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink)}
+.preview{border:1px dashed var(--line);border-radius:12px;padding:10px;background:var(--bg)}
+.preview iframe{display:block;width:100%;max-width:520px;margin:0 auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+textarea{width:100%;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:10px;border:1px solid var(--line);border-radius:9px;background:#fbf7f0;color:var(--ink);resize:vertical}
+.btn{font:inherit;font-weight:700;padding:9px 18px;border:0;border-radius:99px;background:var(--brand);color:#fff;cursor:pointer}
+.btn:active{transform:translateY(1px)}
+.copied{font-size:.85rem;color:var(--brand);font-weight:700;margin-left:10px}
+ol,ul{margin:0 0 12px;padding-left:22px}li{margin-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:8px 0 14px}
+td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86em;background:#fbf7f0;padding:1px 5px;border-radius:5px}
+.foot{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem;color:var(--ink2)}
+a{color:var(--brand)}
+@media (max-width:560px){.cards{grid-template-columns:1fr}h1{font-size:1.45rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Korea Travel Bible · Embed</p>
+  <h1>Free Korea travel widgets for your page</h1>
+  <p class="sub">Two small boxes you can paste into a blog post, a hostel page or a travel guide.
+  They read our checked data every time they load, so the numbers on your page stay current
+  without you touching the code again. No account, no sign-up — pick a widget, a language
+  and a city, then copy the code.</p>
+
+  <div class="cards">
+    <div class="card">
+      <b>Closed today</b>
+      <p>Which of the 109 checked places in Seoul, Busan and Jeju are closed today —
+      regular closing days, holiday closings and today's one-day notices.
+      The list changes every morning (Korea time).</p>
+    </div>
+    <div class="card">
+      <b>Incheon Airport → hotel fares</b>
+      <p>What each way into Seoul really costs — AREX trains, airport limousine and taxi —
+      for nine hotel areas, day and night, from the operators' published fares.</p>
+    </div>
+  </div>
+
+  <h2>Build your embed code</h2>
+  <div class="builder">
+    <div class="row">
+      <label>Widget
+        <select id="w">
+          <option value="closed" selected>Closed today</option>
+          <option value="airport">Incheon Airport → hotel fares</option>
+        </select>
+      </label>
+      <label>Language
+        <select id="lang">
+          <option value="en" selected>English</option>
+          <option value="ja">日本語</option>
+          <option value="tw">繁體中文</option>
+          <option value="cn">简体中文</option>
+          <option value="es">Español</option>
+        </select>
+      </label>
+      <label id="cityWrap">City
+        <select id="city">
+          <option value="all" selected>Seoul · Busan · Jeju (all)</option>
+          <option value="seoul">Seoul</option>
+          <option value="busan">Busan</option>
+          <option value="jeju">Jeju</option>
+        </select>
+      </label>
+      <label id="areaWrap" hidden>Hotel area
+        <select id="area">
+          <option value="myeongdong" selected>Myeongdong</option>
+          <option value="seoul-station">Seoul Station</option>
+          <option value="hongdae">Hongdae</option>
+          <option value="gwanghwamun">Gwanghwamun · Insadong</option>
+          <option value="dongdaemun">Dongdaemun · DDP</option>
+          <option value="gangnam">Gangnam · COEX</option>
+          <option value="jamsil">Jamsil</option>
+          <option value="itaewon">Itaewon</option>
+          <option value="yeouido">Yeouido</option>
+        </select>
+      </label>
+    </div>
+    <div class="preview"><iframe id="pv" title="Widget preview" loading="lazy"
+      src="closed-today/?lang=en&amp;city=all" style="height:240px"></iframe></div>
+    <p style="margin:14px 0 6px"><b>Paste this into your page:</b></p>
+    <textarea id="code" rows="4" readonly aria-label="Embed code"></textarea>
+    <p style="margin-top:10px"><button type="button" class="btn" id="copy">Copy the code</button><span class="copied" id="copied" role="status"></span></p>
+  </div>
+
+  <h2>How it works</h2>
+  <ol>
+    <li>Choose a widget, language and city above — the preview and the code update as you choose.</li>
+    <li>Copy the code and paste it where your page accepts HTML (a custom HTML block in
+      WordPress or Blogger, an embed block, or straight into your template).</li>
+    <li>That is all. The frame loads today's checked data from Korea Travel Bible on every
+      visit, and carries one visible “Powered by Korea Travel Bible” link.</li>
+  </ol>
+  <p>The width follows your column (up to 520px). You can change the <code>height</code>
+  in the code — 240px suits the closed-today box, 340px the fare box — and the list
+  inside scrolls if a day has many closures.</p>
+
+  <h2>Options you can set in the address</h2>
+  <table>
+    <tr><th>Option</th><th>Values</th><th>Widget</th></tr>
+    <tr><td><code>lang</code></td><td><code>en</code> · <code>ja</code> · <code>tw</code> · <code>cn</code> · <code>es</code></td><td>both</td></tr>
+    <tr><td><code>city</code></td><td><code>seoul</code> · <code>busan</code> · <code>jeju</code> · <code>all</code></td><td>Closed today</td></tr>
+    <tr><td><code>area</code></td><td><code>myeongdong</code>, <code>hongdae</code>, <code>gangnam</code> and six more Seoul hotel areas</td><td>Airport fares</td></tr>
+  </table>
+
+  <h2>Where the numbers come from</h2>
+  <p>Korea Travel Bible checks 109 places across Seoul, Busan and Jeju and publishes what
+  changed — closing days, hours, solo-dining minimums and last trains — in five languages.
+  The closed-today widget shows only closing days the operators themselves publish, plus
+  dated one-day notices; a place with no published closing day is never guessed at.
+  The full checked list is at <a href="https://koreatravelbible.com/hub/nearby/">the 109 places</a>,
+  and the fare calculator in full is at
+  <a href="https://koreatravelbible.com/tools/airport-transfer/">Incheon Airport to your hotel</a>.</p>
+  <p>Please keep the “Powered by Korea Travel Bible” link inside the frame as it is —
+  it is how readers reach the full checked list, and how we know the widget is useful.</p>
+
+  <p class="foot">Korea Travel Bible · independent, not affiliated with any operator or
+  government body. Go to Korea. Checked daily.</p>
+</div>
+<script>
+var BASE = 'https://koreatravelbible.com/embed/';
+var TITLES = {
+  closed: 'Closed today — Korea Travel Bible',
+  airport: 'Incheon Airport to hotel fares — Korea Travel Bible'
+};
+function build() {
+  var w = document.getElementById('w').value;
+  var lang = document.getElementById('lang').value;
+  var city = document.getElementById('city').value;
+  var area = document.getElementById('area').value;
+  document.getElementById('cityWrap').hidden = w !== 'closed';
+  document.getElementById('areaWrap').hidden = w !== 'airport';
+  var path = w === 'closed'
+    ? 'closed-today/?lang=' + lang + '&city=' + city
+    : 'airport-transfer/?lang=' + lang + '&area=' + area;
+  var height = w === 'closed' ? 240 : 340;
+  var pv = document.getElementById('pv');
+  pv.src = path;
+  pv.style.height = height + 'px';
+  pv.title = TITLES[w];
+  document.getElementById('code').value =
+    '<iframe src="' + BASE + path + '" title="' + TITLES[w] + '" loading="lazy" ' +
+    'style="width:100%;max-width:520px;height:' + height + 'px;border:1px solid #ece3d7;' +
+    'border-radius:12px;background:#fffdfa"></iframe>';
+  document.getElementById('copied').textContent = '';
+}
+['w', 'lang', 'city', 'area'].forEach(function (id) {
+  document.getElementById(id).addEventListener('change', build);
+});
+document.getElementById('copy').addEventListener('click', function () {
+  var ta = document.getElementById('code');
+  var done = function () { document.getElementById('copied').textContent = 'Copied ✓'; };
+  ta.select();
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(ta.value).then(done, function () {
+      try { document.execCommand('copy'); } catch (e) {}
+      done();
+    });
+  } else {
+    try { document.execCommand('copy'); } catch (e) {}
+    done();
+  }
+});
+build();
+</script>
+</body>
+</html>
