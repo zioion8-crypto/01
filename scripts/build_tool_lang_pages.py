@@ -273,8 +273,11 @@ def build_lang_page(source: str, slug: str, lang: str) -> str:
         page = re.sub(
             r'(<meta name="' + name + r'" content=")[^"]*(">)',
             lambda m, v=val: m.group(1) + esc_attr(v) + m.group(2), page, count=1)
-    page = sub_once(page, r"(<h1[^>]*>).*?(</h1>)",
-                    r"\g<1>" + esc_attr(h1) + r"\g<2>", "h1", re.S)
+    page, n = re.subn(r"(<h1[^>]*>).*?(</h1>)",
+                      lambda m: m.group(1) + esc_attr(h1) + m.group(2),
+                      page, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit(f"{slug} {lang}: expected exactly one h1, found {n}")
     # Three manual tools repaint the canonical from a hard-coded English
     # base in applyMeta(); point that base at this language page so the
     # rendered canonical still matches the static one.
