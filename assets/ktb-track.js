@@ -25,7 +25,8 @@
   if (window.__ktbTrack) return;
   window.__ktbTrack = true;
 
-  /* list price, and the price a discount link shows at checkout.
+  /* dormant — 전면 무료, 미사용. 아래 가격 상수는 롤백용으로만 남긴다.
+     list price, and the price a discount link shows at checkout.
      2026-12-13: the four live Creem tiers (assets/ktb-pass-config.js, live since
      2026-12-12) join the map. Until now a click on one of them was dropped here —
      the check below returns early on an unknown product — so the pass CTAs and the

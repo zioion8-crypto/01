@@ -7,7 +7,8 @@
   var I18N = window.KTB_I18N || { en: {} };
   var KEY_LANG = 'ktbhub.lang.v1';
 
-  /* The three confirmed Creem products; each dynamic paid module stays after the free tool content. */
+  /* dormant — 전면 무료, 미사용 (mode:'off', 2026-12-14 전면 무료 전환). 아래 가격·링크는 롤백용으로만 남긴다.
+     The three confirmed Creem products; each dynamic paid module stays after the free tool content. */
   /* Time passes (2026-12-12): 24h $2.99 · 72h $4.99 · 7d $6.99 · lifetime $19.99,
      tax included, no discount code; each opens all 109 places. */
   var PRODUCTS = {
