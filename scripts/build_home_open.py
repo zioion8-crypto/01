@@ -50,6 +50,12 @@ NIGHT_PIN = {
 }
 
 DAYS = {'mon': 1, 'tue': 2, 'wed': 3, 'thu': 4, 'fri': 5, 'sat': 6, 'sun': 0}
+# 2026-12-17 — a weekday word must be the whole word (plural allowed).
+# The old `(mon|...)[a-z]*` also read "every month" / "monthly restrictions" as
+# Monday, which marked #96 Manjanggul closed every Monday and #75's Apr–Sep rule
+# Monday-only. Only the real weekday spellings are accepted here.
+DOW = (r'(sun(?:day)?s?|mon(?:day)?s?|tue(?:sday)?s?|wed(?:nesday)?s?|'
+       r'thu(?:rsday)?s?|fri(?:day)?s?|sat(?:urday)?s?)')
 MONTHS = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'may': 5, 'jun': 6,
           'jul': 7, 'aug': 8, 'sep': 9, 'oct': 10, 'nov': 11, 'dec': 12}
 # "mar" must not fire inside "market", "may" must not fire inside "maybe"
@@ -79,11 +85,10 @@ def day_tokens(text: str):
     t = text.lower()
     days = set()
     # ranges: mon-sat, monday to saturday, tue-sun, sun-thu, fri-sun
-    t = re.sub(r'\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\s+to\s+'
-               r'(mon|tue|wed|thu|fri|sat|sun)[a-z]*', r'\1-\2', t)
-    for a, b in re.findall(r'\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\s*-\s*'
-                           r'(mon|tue|wed|thu|fri|sat|sun)[a-z]*\b', t):
-        i, j = DAYS[a], DAYS[b]
+    t = re.sub(r'\b' + DOW + r'\s+to\s+' + DOW + r'\b',
+               lambda m: m.group(1)[:3] + '-' + m.group(2)[:3], t)
+    for a, b in re.findall(r'\b' + DOW + r'\s*-\s*' + DOW + r'\b', t):
+        i, j = DAYS[a[:3]], DAYS[b[:3]]
         k = i
         while True:
             days.add(k)
@@ -91,8 +96,8 @@ def day_tokens(text: str):
                 break
             k = (k + 1) % 7
         # a wrapped range (fri-sun) is fine; a same-day range adds one day
-    for a in re.findall(r'\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\b', t):
-        days.add(DAYS[a])
+    for a in re.findall(r'\b' + DOW + r'\b', t):
+        days.add(DAYS[a[:3]])
     if re.search(r'\bweekdays?\b', t) or 'monday to saturday' in t:
         if 'weekdays' in t:
             days |= {1, 2, 3, 4, 5}
@@ -235,18 +240,18 @@ def closed_days(text: str):
         return [], []
     weekly, monthly = set(), []
     for m in re.finditer(r'(?:every|closed(?:\s+on)?|regular closing day every)\s+'
-                         r'(sun|mon|tue|wed|thu|fri|sat)[a-z]*', t):
-        weekly.add(DAYS[m.group(1)])
-    m = re.match(r'^(sun|mon|tue|wed|thu|fri|sat)[a-z]*s\s+and\s+holiday', t)
+                         + DOW + r'\b', t):
+        weekly.add(DAYS[m.group(1)[:3]])
+    m = re.match(r'^' + DOW + r'\s+and\s+holiday', t)
     if m:
-        weekly.add(DAYS[m.group(1)])
+        weekly.add(DAYS[m.group(1)[:3]])
     for m in re.finditer(r'((?:\d(?:st|nd|rd|th))(?:\s*,\s*\d(?:st|nd|rd|th))*(?:\s+and\s+\d(?:st|nd|rd|th))?)\s+'
-                         r'(sun|mon|tue|wed|thu|fri|sat)[a-z]*\s+of (?:each|every) month', t):
+                         + DOW + r'\s+of (?:each|every) month', t):
         nth = [int(x[:1]) for x in re.findall(r'\d(?:st|nd|rd|th)', m.group(1))]
-        monthly.append([nth, DAYS[m.group(2)], None])
-    for m in re.finditer(r'(first|second|third|fourth)\s+(sun|mon|tue|wed|thu|fri|sat)[a-z]*\s+of (?:each|every) month', t):
+        monthly.append([nth, DAYS[m.group(2)[:3]], None])
+    for m in re.finditer(r'(first|second|third|fourth)\s+' + DOW + r'\s+of (?:each|every) month', t):
         monthly.append([[{'first': 1, 'second': 2, 'third': 3, 'fourth': 4}[m.group(1)]],
-                        DAYS[m.group(2)], None])
+                        DAYS[m.group(2)[:3]], None])
     return sorted(weekly), monthly
 
 

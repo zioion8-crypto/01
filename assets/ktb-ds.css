@@ -228,6 +228,12 @@ body.ds-page .ds-card-kr,body.ds-page .ds-card-name .ds-card-kr{color:var(--ds-i
   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ds-card-price{margin:2px 0 0;font-size:12.5px;font-weight:800;line-height:1.3;color:var(--ds-coral-deep);
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 2026-12-17: the solo-dining cards carry the recorded minimum order; it wraps
+   inside the card at 390px (no nowrap, no sideways push). */
+.ds-card-min{margin:3px 0 0;font-size:12px;font-weight:700;line-height:1.42;color:#6e3a24;
+  white-space:normal;overflow-wrap:anywhere;word-break:keep-all}
+.ds-card-min b{font-weight:800;color:var(--ds-coral-deep);margin-right:3px}
+.ds-card-min--none{font-weight:600;color:var(--ds-ink-2)}
 .ds-tags{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0}
 .ds-tag{display:inline-flex;align-items:center;gap:3px;flex:0 1 auto;min-width:0;min-height:21px;max-width:100%;
   padding:2px 7px;border-radius:8px;background:#fff1ea;color:#b04a2c;font-size:11px;font-weight:800;
@@ -315,6 +321,7 @@ body.ds-page .ds-card-map,body.ds-page .ds-card-map:visited{color:var(--ds-coral
   .ds-card-hours{color:#bda79c}
   .ds-card-why.ds-card-narrative{color:#e0d3c6}
   .ds-card-disclaim{color:#bda79c}
+  .ds-card-min{color:#f0c9b4}.ds-card-min--none{color:#bda79c}
   .ds-lang,.ds-chip,.ds-filters,.ds-kml,.ds-solo,.ds-stat,.ds-card-map,.ds-pill{background:#221c18;
     border-color:#3c2f27;color:#f1e6de}
   .ds-filters-in select,.ds-filters-in input{background:#1b1714;border-color:#3c2f27;color:#f1e6de}

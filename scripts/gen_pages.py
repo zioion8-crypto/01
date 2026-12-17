@@ -1829,7 +1829,7 @@ def closure_page(lang, path, p, alts, data, all_closure):
 # /hub/nearby/.
 # ---------------------------------------------------------------------------
 DS_VER = "20261217a"
-DS_CSS_VER = "20261217a"
+DS_CSS_VER = "20261217b"
 _HERE = os.path.dirname(os.path.abspath(__file__))
 RICH_DIR = os.path.join(_HERE, "..", "hub", "data", "rich")
 HOPEN_PATH = os.path.join(_HERE, "..", "hub", "data", "home-open.json")
@@ -1837,36 +1837,43 @@ HOPEN_PATH = os.path.join(_HERE, "..", "hub", "data", "home-open.json")
 # what the new blocks say, per language
 DS_T = {
     "en": dict(places="places in this list", open="open right now",
-               solo="solo OK · no minimum order", checked="checked {d}",
+               solo="1-person order OK", checked="checked {d}",
+               minLbl="Min. order",
+               minNone="No minimum order confirmed · 1 person can order",
                feed_h="{n} places, checked one by one",
                feed_p="Tap a card for hours, price, the queue and both map links · checked {d}",
                kml="All 109 places on one map file (.kml) — free",
                soloTag="Solo OK", night="Night OK", rain="Rain proof",
                photo="Photo spot", map="Map", notice="Notice",
                saved="Saved", save="Save", shut="Shut on this day", img="Representative image"),
-    "ja": dict(places="か所（このリスト）", open="今オープン中", solo="お一人様OK・最低注文なし",
-               checked="{d} 確認", feed_h="{n}か所、すべて個別に確認済み",
+    "ja": dict(places="か所（このリスト）", open="今オープン中", solo="お一人様注文OK",
+               checked="{d} 確認", minLbl="最低注文",
+               minNone="最低注文の記載なし・1人で注文可", feed_h="{n}か所、すべて個別に確認済み",
                feed_p="カードを押すと営業時間・料金・待ち時間・地図2種が開きます・{d}確認",
                kml="109か所を1つの地図ファイル（.kml）に — 無料",
                soloTag="お一人様OK", night="夜も安心", rain="雨でもOK",
                photo="フォトスポット", map="地図", notice="お知らせ",
                saved="保存済み", save="保存", shut="この日は休み", img="参考イメージ"),
-    "tw": dict(places="處（本清單）", open="現在營業中", solo="一人也可・無低消",
-               checked="{d} 查證", feed_h="{n} 處，逐一查證",
+    "tw": dict(places="處（本清單）", open="現在營業中", solo="一人可點餐",
+               checked="{d} 查證", minLbl="最低消費",
+               minNone="未見最低消費標示・1人可點", feed_h="{n} 處，逐一查證",
                feed_p="點卡片看營業時間、價格、候位與兩種地圖連結・{d} 查證",
                kml="109 處一次匯入一張地圖檔（.kml）— 免費",
                soloTag="一人也可", night="晚上安心", rain="雨天可",
                photo="拍照點", map="地圖", notice="公告",
                saved="已存", save="儲存", shut="這天休息", img="示意圖"),
-    "cn": dict(places="个（本清单）", open="现在营业中", solo="一人也能吃・无低消",
-               checked="{d} 核实", feed_h="{n} 个地点，逐一核实",
+    "cn": dict(places="个（本清单）", open="现在营业中", solo="一人可点餐",
+               checked="{d} 核实", minLbl="最低消费",
+               minNone="未见最低消费标示・1人可点", feed_h="{n} 个地点，逐一核实",
                feed_p="点卡片看营业时间、价格、排队与两个地图链接・{d} 核实",
                kml="109 个地点一次导入一张地图文件（.kml）— 免费",
                soloTag="一人也能吃", night="晚上安心", rain="雨天可",
                photo="拍照点", map="地图", notice="通知",
                saved="已存", save="保存", shut="这天休息", img="示意图"),
     "es": dict(places="lugares en esta lista", open="abiertos ahora",
-               solo="para uno · sin mínimo", checked="comprobado {d}",
+               solo="pedido para 1 persona", checked="comprobado {d}",
+               minLbl="Pedido mín.",
+               minNone="Sin pedido mínimo indicado · se puede pedir para 1",
                feed_h="{n} lugares, comprobados uno a uno",
                feed_p="Toca una ficha para ver horario, precio, cola y los dos mapas · comprobado {d}",
                kml="Los 109 lugares en un solo archivo de mapa (.kml) — gratis",
@@ -1983,12 +1990,13 @@ def ds_stats(lang, n, n_solo):
             '</div>' % (n, E(dt["places"]), E(dt["open"]), n_solo, E(dt["solo"])))
 
 
-def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html=""):
+def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html="", show_min=False):
     """One Checked Card. Returns (html, 1 if one person can order else 0).
 
     extra_tag  an already-escaped <span class="ds-tag"> (a distance, a reason)
     shut       the place is shut on the day this page is about: dimmed, badged
     why_html   one more line under the tags (why this place is on the page)
+    show_min   the solo-dining list: print the recorded minimum order on the card
     """
     no = int(s["no"])
     rich = RICH.get(no) or {}
@@ -2079,6 +2087,19 @@ def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html=""):
                   (('<p class="ds-card-hours">%s</p>' % E(closed)) if closed else ""))
     pnote_html = ('<span class="ds-card-photo-note">%s</span>' % E(pnote)) if pnote else ""
     checked = dt["checked"].format(d=d)
+    # 2026-12-17: the solo-dining page promises the minimum order is on each card.
+    # ds_card never printed rich.soloDining.minOrder, so the 21 cards showed none.
+    min_html = ""
+    if show_min:
+        sd = rich.get("soloDining") or {}
+        mo = sd.get("minOrder")
+        if isinstance(mo, dict):
+            mo = mo.get(lang) or mo.get("en") or ""
+        mo = (mo or "").strip()
+        if mo:
+            min_html = '<p class="ds-card-min"><b>%s</b> %s</p>' % (E(dt["minLbl"]), E(mo))
+        else:
+            min_html = '<p class="ds-card-min ds-card-min--none">%s</p>' % E(dt["minNone"])
 
     card = (
         '<article class="ds-card%(shut)s"%(attrs)s>'
@@ -2088,7 +2109,7 @@ def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html=""):
         'role="button" aria-pressed="false" aria-label="%(savelbl)s">%(heart)s</a>'
         '<div class="ds-card-body">'
         '<h2 class="ds-card-name"><a href="%(url)s">%(name)s</a>%(kr)s</h2>'
-        '%(hours)s<p class="ds-card-meta">%(addr)s</p>%(price)s'
+        '%(hours)s<p class="ds-card-meta">%(addr)s</p>%(price)s%(minorder)s'
         '<p class="ds-tags">%(tags)s</p>%(why)s%(note)s'
         '<p class="ds-card-check">\u2728 %(checked)s</p>'
         '<a class="ds-card-map" href="%(mapurl)s" target="_blank" rel="nofollow noopener">'
@@ -2098,7 +2119,7 @@ def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html=""):
                pnote=pnote_html, checked=E(checked), date=E(d),
                openlbl=E(name + " — " + dt["map"]), no=no, name=E(name),
                savelbl=E(dt["save"] + ": " + name), heart=HEART_SVG, kr=kr,
-               hours=hours_html, addr=E(addr), price=price_html,
+               hours=hours_html, addr=E(addr), price=price_html, minorder=min_html,
                tags="".join(tags), why=why_html, note=note, mapurl=E(mapurl),
                maplbl=E(dt["map"])))
     return card, solo
@@ -2261,7 +2282,7 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
     # ---------- the Checked Card feed (stage 1, 2026-12-15) --------------
     cards, n_solo = [], 0
     for s in spots:
-        c, solo = ds_card(lang, s, t, d)
+        c, solo = ds_card(lang, s, t, d, show_min=(k == "solo"))
         cards.append(c)
         n_solo += solo
     feed_html = ('<section class="ktb-ds-feed" aria-labelledby="ds-feed-h">'
