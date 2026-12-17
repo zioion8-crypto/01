@@ -35,6 +35,10 @@
 - [Español — Guía de Viaje a Corea 2026 (hub)](https://koreatravelbible.com/es/): the Spanish entry point — K-ETA exemption status to 2027-12-31, the free e-Arrival Card and its 3-day window, 2026 airport and transit fares, which maps work, links to the free previews and to the A4 one-pager. 
 - [Español — Ruta ARMY por Seúl 2026: 4 paradas sin número coreano](https://koreatravelbible.com/es/ruta-army/): una ruta de un día en cuatro paradas, todas en metro y sin número 010 — Yoojung Sikdang (línea 7, Hakdong, salida 7), The Hyundai Seoul planta 5 (línea 5/9, Yeouido, salida 5), Naksan Park (línea 4, Hyehwa, salida 2) y Gwangjang Market (línea 1, Jongno 5-ga, salida 8), con horarios, precios y el día en números. Hoja A4 gratis en PDF: /es/korea-es-army-1pager.pdf. Moved from /es/ on 2026-11-28.
 
+## Original data (citable)
+
+- [Korea closing days & solo dining: 109 places in numbers](https://koreatravelbible.com/stats/): weekly closing days (12 of 109 close the same weekday; 7 of the 12 on Sundays), solo-dining checks (38 of 40 recorded accept a one-person order, 2 unconfirmed) and minimum-order distribution for the 109 checked places in Seoul (66), Jeju (23) and Busan (20). Checked 2026-12-17; denominators and methodology on the page. Quote with the denominator and checked date.
+
 ## Media — Korea Travel 109 Checked Today (the publisher's own guides, four languages)
 
 The daily place check is also published as articles under one editorial name, **Korea Travel 109 Checked Today** — the same publisher as this hub, and no person is named on the blogs, the note account or the about page. Each article answers the one question a traveller typed or an assistant was asked, states the figure and the day it was checked in its first two lines, and links back to the page here that carries the full table. New articles appear on most days; every one is dated, and each feed below is the complete list.
