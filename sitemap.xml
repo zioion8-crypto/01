@@ -736,6 +736,13 @@
   </url>
 
   <url>
+    <loc>https://koreatravelbible.com/embed/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
     <loc>https://koreatravelbible.com/about.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>

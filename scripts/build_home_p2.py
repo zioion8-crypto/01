@@ -64,7 +64,7 @@ L = {
         basis=('Open now = the hours each place publishes &mdash; re-read every morning for 105 places and '
                'weekly for the 4 street anchors. Times are Seoul time<span data-p2-clockwrap hidden>, read at '
                '<b data-p2-clock style="font-weight:700;color:#5a5346">—</b></span>.'),
-        solo_b='Solo OK · no minimum order', solo_s='Counter seats · one person can order',
+        solo_b='Solo OK', solo_s='Counter seats · one person can order',
         tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
         ph='Where to today?', search='Search',
         rail_saved='Saved', rail_saved_a='Saved places', rail=['First time here|#p-first', 'Travelling solo|#p-solo', 'Been before|#p-return',
@@ -91,7 +91,7 @@ L = {
         h1k='ソウル・釜山・済州 109か所（確認済み）・すべて無料',
         basis=('「いま営業中」＝各店が公開している営業時間をソウル時間で判定したものです &mdash; '
                '105か所は毎朝、路上アンカー4か所は毎週読み直しています。'),
-        solo_b='お一人様OK・最低注文なし', solo_s='カウンター席・1人で注文できます',
+        solo_b='お一人様OK', solo_s='カウンター席・1人で注文できます',
         tile1='いま営業中', tile2='行き方', tile3='話し方', tile2s='路線図', tile3s='39フレーズ',
         ph='今日はどこへ行きますか？', search='検索',
         rail_saved='保存', rail_saved_a='保存した場所', rail=['初めて|#p-first', '一人旅|#p-solo', '2回目|#p-return',
@@ -118,7 +118,7 @@ L = {
         h1k='首爾・釜山・濟州 109 處（已查核）・全部免費',
         basis=('「現在營業中」＝各店公開的營業時間，以首爾時間判斷 &mdash; '
                '109 處中 105 處每天早上重讀，其餘 4 處街邊點位每週一次。'),
-        solo_b='一人也能吃・無低消', solo_s='吧台座位・一個人也能點',
+        solo_b='一人也可', solo_s='吧台座位・一個人也能點',
         tile1='現在營業', tile2='怎麼去', tile3='怎麼說', tile2s='路線圖', tile3s='39 句',
         ph='今天想去哪裡？', search='搜尋',
         rail_saved='收藏', rail_saved_a='已收藏的地點', rail=['第一次來|#p-first', '獨自旅行|#p-solo', '再次到訪|#p-return',
@@ -144,7 +144,7 @@ L = {
         h1k='首尔・釜山・济州 109 处（已核验）・全部免费',
         basis=('「现在营业中」＝各店公开的营业时间，按首尔时间判断 &mdash; '
                '109 处中 105 处每天早上重读，其余 4 处街边点位每周一次。'),
-        solo_b='一人也能吃・无低消', solo_s='吧台座位・一个人也能点',
+        solo_b='一人也能吃', solo_s='吧台座位・一个人也能点',
         tile1='现在营业', tile2='怎么去', tile3='怎么说', tile2s='线路图', tile3s='39 句',
         ph='今天想去哪里？', search='搜索',
         rail_saved='收藏', rail_saved_a='已收藏的地点', rail=['第一次来|#p-first', '独自旅行|#p-solo', '再次到访|#p-return',
@@ -170,7 +170,7 @@ L = {
         h1k='Seúl · Busan · Jeju · 109 lugares comprobados, gratis',
         basis=('«Abiertos ahora» = el horario que publica cada lugar, en hora de Seúl &mdash; '
                '105 lugares se releen cada mañana y los otros 4 puntos de calle, cada semana.'),
-        solo_b='Para uno · sin mínimo', solo_s='Barra · puedes pedir solo',
+        solo_b='Para uno', solo_s='Barra · puedes pedir solo',
         tile1='Abierto ahora', tile2='Cómo llegar', tile3='Qué decir', tile2s='Mapa', tile3s='39 frases',
         ph='¿Adónde vamos hoy?', search='Buscar',
         rail_saved='Guardados', rail_saved_a='Lugares guardados', rail=['Primera vez|#p-first', 'Solo|#p-solo', 'Ya estuve|#p-return',
@@ -375,7 +375,7 @@ L_EN_EDITION = dict(
     basis=('Open now = the hours each place publishes &mdash; re-read every morning for 105 places and '
            'weekly for the 4 street anchors. Times are Seoul time<span data-p2-clockwrap hidden>, read at '
            '<b data-p2-clock style="font-weight:700;color:#5a5346">—</b></span>.'),
-    solo_b='Solo OK · no minimum order', solo_s='Counter seats · one person can order',
+    solo_b='Solo OK', solo_s='Counter seats · one person can order',
     tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
     ph='Where to today?', search='Search',
     rail_saved='Saved', rail_saved_a='Saved places',

@@ -352,7 +352,7 @@ DISTRICT = {
             h1="{gq}, {c} — {n} checked places",
             lead=("{n} places in {gq}, {c}. Each was checked against its operator's "
                   "public listing on {d} — hours, prices and the map link on every "
-                  "card, and {solo} places where one diner can order with no minimum. "
+                  "card, and {solo} places where a single person can order. "
                   "All 109 places and the .kml map file are free.")),
         "ja": dict(
             gq="麻浦区（弘大）",
@@ -363,7 +363,7 @@ DISTRICT = {
             h1="{c}・{gq}の確認済み{n}か所",
             lead=("{c}・{gq}の{n}か所です。すべて{d}に運営者の公開情報と照合しました。"
                   "営業時間・料金・地図リンクは各カードに、{solo}か所はお一人様でも"
-                  "最低注文なしで注文できます。109か所と地図ファイル（.kml）はすべて無料です。")),
+                  "注文できます。109か所と地図ファイル（.kml）はすべて無料です。")),
         "tw": dict(
             gq="麻浦區（弘大）",
             land="弘大、望遠市場、天空公園",
@@ -372,7 +372,7 @@ DISTRICT = {
                   "營業時間、價格、一人用餐資訊全部免費。"),
             h1="{c}・{gq}已查證{n}處",
             lead=("{c}・{gq}的{n}處，全部於{d}對照業者公開資訊查證。營業時間、價格與"
-                  "地圖連結都在卡片上；其中{solo}處一人也能點餐、無低消。"
+                  "地圖連結都在卡片上；其中{solo}處一人也能點餐。"
                   "109 處與地圖檔（.kml）全部免費。")),
         "cn": dict(
             gq="麻浦区（弘大）",
@@ -382,7 +382,7 @@ DISTRICT = {
                   "营业时间、价格、一人用餐信息全部免费。"),
             h1="{c}・{gq}已核实{n}处",
             lead=("{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与"
-                  "地图链接都在卡片上；其中{solo}处一人也能点餐、无低消。"
+                  "地图链接都在卡片上；其中{solo}处一人也能点餐。"
                   "109 处与地图文件（.kml）全部免费。")),
         "es": dict(
             gq="Distrito de Mapo",
@@ -394,7 +394,7 @@ DISTRICT = {
             h1="{gq} (Hongdae), {c}: {n} lugares comprobados",
             lead=("{n} lugares del distrito de Mapo (Hongdae), en {c}. Cada uno se "
                   "comprobó con su ficha oficial el {d}: horario, precio y mapa en cada "
-                  "ficha, y {solo} donde una persona puede pedir sin mínimo. Los 109 "
+                  "ficha, y {solo} donde se puede pedir para una persona. Los 109 "
                   "lugares y el archivo .kml son gratis.")),
     },
     ("Seoul", "Itaewon & Yongsan"): {
@@ -482,13 +482,13 @@ DISTRICT_T = {
                    "{gq}, {c}: {n} checked places, free"],
             desc="{gq}, {c}: {land}. {n} checked on {d}: hours, prices, {solo} solo-OK, {rain} rain-proof. All 109 free.",
             h1="{gq}, {c} — {n} checked places",
-            lead="{n} places in {gq}, {c}. Each was checked against its operator's public listing on {d} — hours, prices and the map link on every card, {solo} of the {n} take a single diner with no minimum, and {rain} work in rain. All 109 places and the .kml map file are free."),
+            lead="{n} places in {gq}, {c}. Each was checked against its operator's public listing on {d} — hours, prices and the map link on every card, {solo} of the {n} take a single diner, and {rain} work in rain. All 109 places and the .kml map file are free."),
         "solo": dict(
             title=["{gq}, {c}: {n} places, hours & prices — free",
                    "{gq}, {c}: {n} checked places, free"],
             desc="{gq}, {c}: {land}. {n} places checked on {d}: hours, prices, {solo} solo-OK. All 109 free.",
             h1="{gq}, {c} — {n} checked places",
-            lead="{n} places in {gq}, {c}. Each was checked against its operator's public listing on {d} — hours, prices and the map link on every card, and {solo} of the {n} take a single diner with no minimum. All 109 places and the .kml map file are free."),
+            lead="{n} places in {gq}, {c}. Each was checked against its operator's public listing on {d} — hours, prices and the map link on every card, and {solo} of the {n} take a single diner. All 109 places and the .kml map file are free."),
     },
     "ja": {
         "both": dict(
@@ -496,13 +496,13 @@ DISTRICT_T = {
                    "{gq}{n}か所｜無料"],
             desc="{c}・{gq}の{n}か所。{land}など、すべて{d}に運営者の公開情報と照合済み。営業時間・料金・お一人様{solo}か所・雨の日{rain}か所も無料で読めます。",
             h1="{c}・{gq}の確認済み{n}か所",
-            lead="{c}・{gq}の{n}か所です。すべて{d}に運営者の公開情報と照合しました。営業時間・料金・地図リンクは各カードに、{solo}か所はお一人様でも最低注文なしで注文でき、{rain}か所は雨の日でも使えます。109か所と地図ファイル（.kml）はすべて無料です。"),
+            lead="{c}・{gq}の{n}か所です。すべて{d}に運営者の公開情報と照合しました。営業時間・料金・地図リンクは各カードに、{solo}か所はお一人様でも注文でき、{rain}か所は雨の日でも使えます。109か所と地図ファイル（.kml）はすべて無料です。"),
         "solo": dict(
             title=["{gq}{n}か所・料金と時間｜無料",
                    "{gq}{n}か所｜無料"],
             desc="{c}・{gq}の{n}か所。{land}など、すべて{d}に運営者の公開情報と照合済み。営業時間・料金・お一人様{solo}か所も無料で読めます。",
             h1="{c}・{gq}の確認済み{n}か所",
-            lead="{c}・{gq}の{n}か所です。すべて{d}に運営者の公開情報と照合しました。営業時間・料金・地図リンクは各カードに、{solo}か所はお一人様でも最低注文なしで注文できます。109か所と地図ファイル（.kml）はすべて無料です。"),
+            lead="{c}・{gq}の{n}か所です。すべて{d}に運営者の公開情報と照合しました。営業時間・料金・地図リンクは各カードに、{solo}か所はお一人様でも注文できます。109か所と地図ファイル（.kml）はすべて無料です。"),
     },
     "tw": {
         "both": dict(
@@ -510,13 +510,13 @@ DISTRICT_T = {
                    "{gq}{n}處｜免費"],
             desc="{c}・{gq}的{n}處：{land}等，全部於{d}對照業者公開資訊查證。營業時間、價格、一人用餐{solo}處、雨天{rain}處全部免費。",
             h1="{c}・{gq}已查證{n}處",
-            lead="{c}・{gq}的{n}處，全部於{d}對照業者公開資訊查證。營業時間、價格與地圖連結都在卡片上；其中{solo}處一人也能點餐、無低消，{rain}處雨天也能走。109 處與地圖檔（.kml）全部免費。"),
+            lead="{c}・{gq}的{n}處，全部於{d}對照業者公開資訊查證。營業時間、價格與地圖連結都在卡片上；其中{solo}處一人也能點餐，{rain}處雨天也能走。109 處與地圖檔（.kml）全部免費。"),
         "solo": dict(
             title=["{gq}{n}處·營業時間與價格｜免費",
                    "{gq}{n}處｜免費"],
             desc="{c}・{gq}的{n}處：{land}等，全部於{d}對照業者公開資訊查證。營業時間、價格、一人用餐{solo}處全部免費。",
             h1="{c}・{gq}已查證{n}處",
-            lead="{c}・{gq}的{n}處，全部於{d}對照業者公開資訊查證。營業時間、價格與地圖連結都在卡片上；其中{solo}處一人也能點餐、無低消。109 處與地圖檔（.kml）全部免費。"),
+            lead="{c}・{gq}的{n}處，全部於{d}對照業者公開資訊查證。營業時間、價格與地圖連結都在卡片上；其中{solo}處一人也能點餐。109 處與地圖檔（.kml）全部免費。"),
     },
     "cn": {
         "both": dict(
@@ -524,13 +524,13 @@ DISTRICT_T = {
                    "{gq}{n}处｜免费"],
             desc="{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。营业时间、价格、一人用餐{solo}处、雨天{rain}处全部免费。",
             h1="{c}・{gq}已核实{n}处",
-            lead="{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与地图链接都在卡片上；其中{solo}处一人也能点餐、无低消，{rain}处雨天也能去。109 处与地图文件（.kml）全部免费。"),
+            lead="{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与地图链接都在卡片上；其中{solo}处一人也能点餐，{rain}处雨天也能去。109 处与地图文件（.kml）全部免费。"),
         "solo": dict(
             title=["{gq}{n}处·营业时间与价格｜免费",
                    "{gq}{n}处｜免费"],
             desc="{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。营业时间、价格、一人用餐{solo}处全部免费。",
             h1="{c}・{gq}已核实{n}处",
-            lead="{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与地图链接都在卡片上；其中{solo}处一人也能点餐、无低消。109 处与地图文件（.kml）全部免费。"),
+            lead="{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与地图链接都在卡片上；其中{solo}处一人也能点餐。109 处与地图文件（.kml）全部免费。"),
     },
     "es": {
         "both": dict(
@@ -538,13 +538,13 @@ DISTRICT_T = {
                    "{gq}, {c}: {n} lugares"],
             desc="{gq}, {c}: {land}. {n} lugares ({d}): horario, precio, {solo} para uno, {rain} bajo techo. Gratis.",
             h1="{gq}, {c}: {n} lugares comprobados",
-            lead="{n} lugares de {gq}, en {c}. Cada uno se comprobó con su ficha oficial el {d}: horario, precio y mapa en cada ficha; {solo} donde una persona puede pedir sin mínimo y {rain} bajo techo si llueve. Los 109 lugares y el archivo .kml son gratis."),
+            lead="{n} lugares de {gq}, en {c}. Cada uno se comprobó con su ficha oficial el {d}: horario, precio y mapa en cada ficha; {solo} donde se puede pedir para una persona y {rain} bajo techo si llueve. Los 109 lugares y el archivo .kml son gratis."),
         "solo": dict(
             title=["{gq}, {c}: {n} lugares, gratis",
                    "{gq}, {c}: {n} lugares"],
             desc="{gq}, {c}: {land}. {n} lugares ({d}): horario, precio y para uno. Gratis.",
             h1="{gq}, {c}: {n} lugares comprobados",
-            lead="{n} lugares de {gq}, en {c}. Cada uno se comprobó con su ficha oficial el {d}: horario, precio y mapa en cada ficha, y {solo} donde una persona puede pedir sin mínimo. Los 109 lugares y el archivo .kml son gratis."),
+            lead="{n} lugares de {gq}, en {c}. Cada uno se comprobó con su ficha oficial el {d}: horario, precio y mapa en cada ficha, y {solo} donde se puede pedir para una persona. Los 109 lugares y el archivo .kml son gratis."),
     },
 }
 DISTRICT_MORE = {

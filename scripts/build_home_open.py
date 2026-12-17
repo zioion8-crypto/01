@@ -16,7 +16,7 @@ Per spot the file carries:
   rule   [{m:[months]|null, d:[weekdays 0=Sun..6=Sat]|null, r:[[start,end]…]}]
          minutes after midnight, Seoul time
   mono   single venue or not (multi-venue strings keep the union of their parts)
-  solo   1 when soloDining.ok — one person can order without a minimum
+  solo   1 when soloDining.ok — one person can order (the minimum itself varies, see minOrder)
   night  1 when the place is in the night set (same flag /hub/nearby/?flag=night reads)
   rain   1 when the place is rain-proof (flag=rain)
   cat    category key
