@@ -2,7 +2,7 @@
  "meta": {
   "batch": "2107",
   "baseMain": "5a5b08e",
-  "pages": 250,
+  "pages": 55,
   "languages": [
    "en",
    "ja",
@@ -11,7 +11,7 @@
    "es"
   ],
   "checkedAt": "2026-12-13",
-  "updatedAt": "2026-12-13 00:40 KST",
+  "updatedAt": "2026-12-17",
   "nullCount": 0
  },
  "pages": [
@@ -3397,6 +3397,261 @@
       "https://hangang.seoul.go.kr/eng/"
      ],
      "checkedAt": "2026-12-13"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/solo-dining/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Seoul solo dining works best where the minimum is one dish: gukbap, kalguksu and market stalls take a single order without a second portion.",
+     "exit": "Myeongdong and Jongno stations cover the noodle and soup places; Seongsu covers the cafes that accept one drink per person.",
+     "order": "Pick one anchor meal near your lodging, then use the order card for the allergy and spice lines instead of negotiating at the counter.",
+     "caution": "Some barbecue menus still need two portions even where a solo dish exists; the recorded minimum on each card is the part to trust.",
+     "alt": "If a place is full at lunch, the same list's market stalls turn over faster than the sit-down rooms.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "ja": {
+     "start": "ソウルの一人ごはんは、最低注文が1品の店が確実です。クッパやカルグクス、市場の屋台は1人分で注文できます。",
+     "exit": "明洞・鍾路の駅が麺とスープの店、聖水が1人1ドリンクのカフェをカバーします。",
+     "order": "宿の近くで主食を1つ決め、アレルギーと辛さは注文カードで伝えるのが早いです。",
+     "caution": "焼肉は一人可の店でも一部メニューが2人分からのことがあります。各カードの最低注文記録を信じてください。",
+     "alt": "昼に満席なら、同じリストの市場屋台の方が回転が速いです。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "tw": {
+     "start": "首爾一個人吃飯，選最低消費一份的店最穩：湯飯、刀削麵和市場攤位都能單點一份。",
+     "exit": "明洞與鍾路站涵蓋麵食與湯品，聖水涵蓋一人一杯的咖啡店。",
+     "order": "先在住宿附近選一餐主食，過敏與辣度用點餐卡傳達，不必在櫃檯比手畫腳。",
+     "caution": "烤肉即使一人可去，部分菜單仍要兩份起；以每張卡記錄的最低消費為準。",
+     "alt": "午餐客滿時，同一清單的市場攤位翻桌比坐位店快。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "cn": {
+     "start": "首尔一个人吃饭，选最低消费一份的店最稳：汤饭、刀削面和市场摊位都能单点一份。",
+     "exit": "明洞与钟路站涵盖面食与汤品，圣水涵盖一人一杯的咖啡店。",
+     "order": "先在住宿附近选一餐主食，过敏与辣度用点餐卡传达，不必在柜台比划。",
+     "caution": "烤肉即使一人可去，部分菜单仍要两份起；以每张卡记录的最低消费为准。",
+     "alt": "午餐客满时，同一清单的市场摊位翻桌比座位店快。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "es": {
+     "start": "Comer solo en Seúl funciona mejor donde el mínimo es un plato: gukbap, kalguksu y puestos de mercado aceptan un solo pedido.",
+     "exit": "Myeongdong y Jongno cubren fideos y sopas; Seongsu, los cafés de una bebida por persona.",
+     "order": "Elige una comida principal cerca del alojamiento y usa la tarjeta de pedido para alergias y picante.",
+     "caution": "Algunos menús de barbacoa exigen dos porciones aunque exista plato para uno; fíate del mínimo registrado en cada tarjeta.",
+     "alt": "Si un sitio está lleno al mediodía, los puestos de mercado de la lista rotan más rápido.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    }
+   }
+  },
+  {
+   "path": "/near/busan/solo-dining/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Busan solo dining is strongest around the markets: one bowl of dwaeji gukbap or a single serving at Jagalchi needs no second order.",
+     "exit": "Jagalchi and Nampo stations cover the market places; Seomyeon covers the bakery and cafe stops.",
+     "order": "Start with the soup or market meal, then keep the cafe for the afternoon when the markets thin out.",
+     "caution": "Stall minimums vary inside the same market; the recorded minimum per place is what was confirmed, not a market-wide rule.",
+     "alt": "If Jagalchi is crowded, the gukbap places on this list serve one bowl at the counter without a queue for a table.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "ja": {
+     "start": "釜山の一人ごはんは市場まわりが強いです。テジクッパ1杯やチャガルチの1人前は追加注文なしで済みます。",
+     "exit": "チャガルチ・南浦駅が市場の店、西面がベーカリーとカフェをカバーします。",
+     "order": "まずスープか市場の食事、午後は市場が空いてからカフェが順序です。",
+     "caution": "同じ市場でも屋台ごとに最低注文は違います。記録は店ごとの確認分です。",
+     "alt": "チャガルチが混む日は、このリストのクッパ店がカウンターで1杯すぐ出ます。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "tw": {
+     "start": "釜山一個人吃飯以市場周邊最強：一碗豬肉湯飯或札嘎其的一人份，不必加點第二份。",
+     "exit": "札嘎其與南浦站涵蓋市場店家，西面涵蓋麵包與咖啡。",
+     "order": "先吃湯飯或市場餐，下午市場人少後再去咖啡店。",
+     "caution": "同一市場各攤最低消費不同；記錄的是每家確認過的數字。",
+     "alt": "札嘎其擁擠時，清單上的湯飯店在櫃檯一碗就能上桌。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "cn": {
+     "start": "釜山一个人吃饭以市场周边最强：一碗猪肉汤饭或札嘎其的一人份，不必加点第二份。",
+     "exit": "札嘎其与南浦站涵盖市场店家，西面涵盖面包与咖啡。",
+     "order": "先吃汤饭或市场餐，下午市场人少后再去咖啡店。",
+     "caution": "同一市场各摊最低消费不同；记录的是每家确认过的数字。",
+     "alt": "札嘎其拥挤时，清单上的汤饭店在柜台一碗就能上桌。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "es": {
+     "start": "Comer solo en Busan funciona mejor junto a los mercados: un cuenco de dwaeji gukbap o una ración en Jagalchi no exige segundo pedido.",
+     "exit": "Jagalchi y Nampo cubren los mercados; Seomyeon, panaderías y cafés.",
+     "order": "Empieza con la sopa o el mercado y deja el café para la tarde, cuando baja la gente.",
+     "caution": "Los mínimos varían entre puestos del mismo mercado; lo registrado es por local, no una regla del mercado.",
+     "alt": "Si Jagalchi está lleno, los locales de gukbap sirven un cuenco en barra sin esperar mesa.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/solo-dining/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Jeju solo dining on this list is four places, all in or near Jeju City and Hamdeok: pork noodles, momguk, haejangguk and one ocean-view cafe.",
+     "exit": "Buses from Jeju City reach the noodle and soup places; Hamdeok is a longer ride east for the cafe.",
+     "order": "Eat the soup breakfast early, then decide on the cafe by the weather on the east coast.",
+     "caution": "One of the four closes every Wednesday, so the weekday matters more here than the route.",
+     "alt": "If the Wednesday closure catches you, the momguk place on this list opens from 7 in the morning.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "ja": {
+     "start": "済州の一人ごはんはこのリストで4か所、済州市と咸徳です。豚肉麺、モムク、ヘジャンククと海の見えるカフェです。",
+     "exit": "済州市内のバスで麺とスープの店へ、咸徳のカフェは東へ長めの移動です。",
+     "order": "朝にスープを食べて、カフェは東海岸の天気で決めるのが順序です。",
+     "caution": "4か所のうち1か所は毎週水曜定休なので、曜日確認が先です。",
+     "alt": "水曜に当たったら、このリストのモムク店が朝7時から開いています。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "tw": {
+     "start": "濟州一個人吃飯在這份清單是四處，都在濟州市與咸德：豬肉麵、몸국、醒酒湯和一間海景咖啡。",
+     "exit": "濟州市公車可到麵食與湯品店；咸德咖啡往東車程較長。",
+     "order": "早上先吃湯品早餐，咖啡看東海岸天氣再決定。",
+     "caution": "四處中一處每週三公休，先確認星期幾比路線重要。",
+     "alt": "若碰上週三公休，清單上的몸국店早上7點就開。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "cn": {
+     "start": "济州一个人吃饭在这份清单是四处，都在济州市与咸德：猪肉面、몸국、醒酒汤和一间海景咖啡。",
+     "exit": "济州市公交可到面食与汤品店；咸德咖啡往东车程较长。",
+     "order": "早上先吃汤品早餐，咖啡看东海岸天气再决定。",
+     "caution": "四处中一处每周三休息，先确认星期几比路线重要。",
+     "alt": "若碰上周三休息，清单上的몸국店早上7点就开。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "es": {
+     "start": "Comer solo en Jeju en esta lista son cuatro lugares, en Jeju City y Hamdeok: fideos de cerdo, momguk, haejangguk y un café frente al mar.",
+     "exit": "Los buses de Jeju City llegan a fideos y sopas; Hamdeok es un trayecto más largo al este.",
+     "order": "Desayuna la sopa temprano y decide el café según el tiempo en la costa este.",
+     "caution": "Uno de los cuatro cierra los miércoles: el día de la semana importa más que la ruta.",
+     "alt": "Si te toca el cierre del miércoles, el momguk de la lista abre desde las 7.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    }
+   }
+  },
+  {
+   "path": "/near/seoul/open-early/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Early Seoul on this list means a recorded opening time of 9am or earlier: market stalls, a beef-bone soup room and two bakery cafes.",
+     "exit": "Jongno 5-ga reaches Gwangjang Market; Myeongdong, Seongsu and Anguk stations cover the soup and bakery stops.",
+     "order": "Eat at the market first while stalls are setting up, then take coffee after the bakery opens its full case.",
+     "caution": "Opening times are the operator's published hours checked on the date shown; a holiday can move them.",
+     "alt": "If the market feels too early, the soup place in Myeongdong serves from 6 in the morning.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "ja": {
+     "start": "このリストの「朝早い」は開店が朝9時以前と記録された店です。市場の屋台、牛骨スープ、ベーカリーカフェ2軒です。",
+     "exit": "鍾路5街駅が広蔵市場、明洞・聖水・安国駅がスープとベーカリーをカバーします。",
+     "order": "屋台の仕込み中に市場で食べて、ベーカリーの棚が揃ってからコーヒーが順序です。",
+     "caution": "開店時間は確認日時点の運営者公表値です。祝日は変わることがあります。",
+     "alt": "市場が早すぎる日は、明洞のスープ店が朝6時から出しています。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "tw": {
+     "start": "這份清單的「一早」是記錄開門時間早上9點前：市場攤位、一間牛骨湯店和兩間烘焙咖啡。",
+     "exit": "鍾路5街站到廣藏市場；明洞、聖水、安國站涵蓋湯品與烘焙。",
+     "order": "趁攤位備料先在市場吃，烘焙櫃齊了再喝咖啡。",
+     "caution": "開門時間是查證日當天業者公告值，假日可能調整。",
+     "alt": "若市場太早，明洞的湯店早上6點就供應。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "cn": {
+     "start": "这份清单的“一早”是记录开门时间早上9点前：市场摊位、一间牛骨汤店和两间烘焙咖啡。",
+     "exit": "钟路5街站到广藏市场；明洞、圣水、安国站涵盖汤品与烘焙。",
+     "order": "趁摊位备料先在市场吃，烘焙柜齐了再喝咖啡。",
+     "caution": "开门时间是核实日当天运营方公布值，假日可能调整。",
+     "alt": "若市场太早，明洞的汤店早上6点就供应。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "es": {
+     "start": "Temprano en Seúl aquí es apertura registrada a las 9 o antes: puestos de mercado, una sopa de hueso de res y dos cafés-panadería.",
+     "exit": "Jongno 5-ga llega a Gwangjang; Myeongdong, Seongsu y Anguk cubren sopa y panadería.",
+     "order": "Come primero en el mercado mientras montan los puestos y toma café cuando la vitrina esté completa.",
+     "caution": "Las horas son las publicadas por el operador en la fecha indicada; un festivo puede moverlas.",
+     "alt": "Si el mercado es demasiado temprano, la sopa de Myeongdong sirve desde las 6.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    }
+   }
+  },
+  {
+   "path": "/near/jeju/open-early/",
+   "family": "situation",
+   "lang": {
+    "en": {
+     "start": "Early Jeju on this list is a soup breakfast: momguk from 7, haejangguk and a Hamdeok cafe from 6, noodles and the tea museum by 9.",
+     "exit": "Jeju City buses cover the soup and noodle places; Hamdeok and the tea museum are longer rides east and southwest.",
+     "order": "Start with soup in Jeju City, then choose east or southwest by where the day is headed.",
+     "caution": "One noodle place closes every Wednesday; opening times are the operator's published hours on the checked date.",
+     "alt": "On a Wednesday, the momguk and haejangguk places still open early.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "ja": {
+     "start": "済州の朝はスープの朝食です。モムクは7時、ヘジャンククと咸徳のカフェは6時、麺と茶ミュージアムは9時までです。",
+     "exit": "済州市内のバスでスープと麺へ、咸徳と茶ミュージアムは東と南西へ長めです。",
+     "order": "済州市でスープから始め、その日の方向で東か南西かを決めます。",
+     "caution": "麺の店1軒は毎週水曜定休です。開店時間は確認日の公表値です。",
+     "alt": "水曜でもモムクとヘジャンククは朝早く開いています。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "tw": {
+     "start": "濟州的一早是湯品早餐：몸국7點、醒酒湯與咸德咖啡6點、麵食與茶博物館9點前。",
+     "exit": "濟州市公車涵蓋湯品與麵食；咸德與茶博物館往東與西南車程較長。",
+     "order": "先在濟州市吃湯，再依當天方向選東邊或西南。",
+     "caution": "一間麵店每週三公休；開門時間為查證日公告值。",
+     "alt": "週三時몸국與醒酒湯仍一早開門。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "cn": {
+     "start": "济州的一早是汤品早餐：몸국7点、醒酒汤与咸德咖啡6点、面食与茶博物馆9点前。",
+     "exit": "济州市公交涵盖汤品与面食；咸德与茶博物馆往东与西南车程较长。",
+     "order": "先在济州市吃汤，再依当天方向选东边或西南。",
+     "caution": "一间面店每周三休息；开门时间为核实日公布值。",
+     "alt": "周三时몸국与醒酒汤仍一早开门。",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
+    },
+    "es": {
+     "start": "Jeju temprano es desayuno de sopa: momguk desde las 7, haejangguk y un café en Hamdeok desde las 6, fideos y el museo del té antes de las 9.",
+     "exit": "Los buses de Jeju City cubren sopas y fideos; Hamdeok y el museo son trayectos largos al este y suroeste.",
+     "order": "Empieza con sopa en Jeju City y elige este o suroeste según el día.",
+     "caution": "Un local de fideos cierra los miércoles; las horas son las publicadas en la fecha comprobada.",
+     "alt": "En miércoles, momguk y haejangguk abren temprano igual.",
+     "sourceUrls": [],
+     "checkedAt": "2026-12-17"
     }
    }
   }
