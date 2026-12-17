@@ -257,7 +257,7 @@
     if (PICK100) { pick100Fill(no); return; }
     if (PICK100_LOADING) return;
     PICK100_LOADING = true;
-    fetch('/hub/data/spot100x100.json?v=20261218')
+    fetch('/hub/data/spot100x100.json?v=20261218b')
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) {
         PICK100 = {};
@@ -529,6 +529,116 @@
     return out + '</div>';
   }
 
+  /* ---------- longtail Q&A block (2026-12-18, W1) ----------
+     Question-shaped headings built only from fields this place actually
+     carries (hours / closed / soloDining / rain flag / nearbyNos), so a
+     place never answers a question we have no checked fact for. The
+     checked date rides on every block. New URL count: zero — the same
+     detail sheet, in the reader's language. */
+  var QA_TEXT = {
+    en: { title: 'Questions, answered from the check',
+          openQ: 'Is {n} open today?', openA: '{state} Hours: {hours}',
+          openA2: '{state}',
+          soloQ: 'Can one person order at {n}?',
+          closedQ: 'Which day is {n} closed?',
+          rainQ: 'Is {n} a good rainy-day stop?',
+          rainA: 'Yes — it is one of the {total} checked places we flag for rainy days.',
+          altQ: 'If {n} is closed, where else nearby?',
+          altA: 'Checked places nearby: {list}.',
+          checked: 'Checked {d}.' },
+    ja: { title: '確認済み情報で答える質問',
+          openQ: '{n}は今日開いていますか？', openA: '{state} 営業時間: {hours}',
+          openA2: '{state}',
+          soloQ: '{n}は一人でも注文できますか？',
+          closedQ: '{n}の定休日はいつですか？',
+          rainQ: '{n}は雨の日でも行けますか？',
+          rainA: 'はい — 雨の日向けに確認している{total}か所のひとつです。',
+          altQ: '{n}が休みだったら、近くではどこへ？',
+          altA: '近くの確認済みスポット: {list}。',
+          checked: '{d} 確認。' },
+    zh: { title: '用查核資訊回答的問題',
+          openQ: '{n}今天有開嗎？', openA: '{state} 營業時間：{hours}',
+          openA2: '{state}',
+          soloQ: '{n}一個人可以點餐嗎？',
+          closedQ: '{n}星期幾公休？',
+          rainQ: '{n}下雨天適合去嗎？',
+          rainA: '適合 — 它是我們標記為雨天可去的{total}個查核地點之一。',
+          altQ: '如果{n}休息，附近還能去哪？',
+          altA: '附近的查核地點：{list}。',
+          checked: '{d} 查核。' },
+    cn: { title: '用核实信息回答的问题',
+          openQ: '{n}今天开门吗？', openA: '{state} 营业时间：{hours}',
+          openA2: '{state}',
+          soloQ: '{n}一个人可以点餐吗？',
+          closedQ: '{n}哪天休息？',
+          rainQ: '{n}下雨天适合去吗？',
+          rainA: '适合 — 它是我们标记为雨天可去的{total}个核实地点之一。',
+          altQ: '如果{n}休息，附近还能去哪？',
+          altA: '附近的核实地点：{list}。',
+          checked: '{d} 核实。' },
+    es: { title: 'Preguntas, respondidas con la verificación',
+          openQ: '¿{n} abre hoy?', openA: '{state} Horario: {hours}',
+          openA2: '{state}',
+          soloQ: '¿Una persona puede pedir en {n}?',
+          closedQ: '¿Qué día cierra {n}?',
+          rainQ: '¿{n} es buen plan si llueve?',
+          rainA: 'Sí: es uno de los {total} lugares verificados que marcamos para días de lluvia.',
+          altQ: 'Si {n} está cerrado, ¿qué hay cerca?',
+          altA: 'Lugares verificados cerca: {list}.',
+          checked: 'Verificado {d}.' }
+  };
+  function qaFill(t, v) {
+    return String(t).split('{n}').join(v.n || '')
+      .split('{state}').join(v.state || '')
+      .split('{hours}').join(v.hours || '')
+      .split('{list}').join(v.list || '')
+      .split('{total}').join(v.total || '')
+      .split('{d}').join(v.d || '');
+  }
+  function qaStateText() {
+    var st = curOpts.state || null;
+    if (!st || !st.st || st.st === 'unk') return '';
+    if (st.st === 'open') return T2('open');
+    if (st.st === 'opens') return T2('opens', { t: hhmm(st.at) });
+    return (st.notice && T2('notice')) || T2('closed');
+  }
+  function qaBlock(s, nm, d) {
+    var q = QA_TEXT[lang()] || QA_TEXT.en;
+    var items = [];
+    var hours = pick(s.hours).trim();
+    var state = qaStateText();
+    if (state && hours) items.push([qaFill(q.openQ, { n: nm }), qaFill(q.openA, { state: state, hours: hours })]);
+    else if (state) items.push([qaFill(q.openQ, { n: nm }), qaFill(q.openA2, { state: state })]);
+    var sd = s.soloDining || {};
+    var soloBits = [];
+    if (sd.ok === true) soloBits.push(T('soloOk'));
+    else if (sd.ok === false) soloBits.push(T('soloNo'));
+    var minO = pick(sd.minOrder).trim();
+    if (minO) soloBits.push(T('soloMin') + ': ' + minO);
+    var soloNote = firstOf(sd.note);
+    if (soloNote) soloBits.push(soloNote);
+    if (soloBits.length) items.push([qaFill(q.soloQ, { n: nm }), soloBits.join(' · ')]);
+    var closed = pick(s.closed).trim();
+    if (closed) items.push([qaFill(q.closedQ, { n: nm }), closed]);
+    if (s.rain === true) items.push([qaFill(q.rainQ, { n: nm }), qaFill(q.rainA, { total: '35' })]);
+    var nn = (s.nearbyNos || []).filter(function (n) { return Number(n) > 0; });
+    if (nn.length && typeof curOpts.lookup === 'function') {
+      var names = [];
+      nn.slice(0, 4).forEach(function (no) {
+        var rec = curOpts.lookup(Number(no));
+        if (rec) names.push(nameOfSpot(rec));
+      });
+      if (names.length) items.push([qaFill(q.altQ, { n: nm }), qaFill(q.altA, { list: names.join(' · ') })]);
+    }
+    if (!items.length) return '';
+    var body = items.map(function (it) {
+      return '<div class="sub"><b>' + esc(it[0]) + '</b>' + esc(it[1]) + '</div>';
+    }).join('');
+    if (d) body += '<p class="ktb-sd-orig">' + esc(qaFill(q.checked, { d: d })) + '</p>';
+    return sec('❓ ' + esc(q.title), body, []);
+  }
+
+
   /* ---------- the sheet ---------- */
   function build(s) {
     var lg = lang();
@@ -603,6 +713,9 @@
     fl.forEach(function (x, i) { facts += fact(x[0], x[1], x[2], fl.length % 2 === 1 && i === fl.length - 1); });
     if (facts) out += '<div class="ktb-sd-facts">' + facts + '</div>';
     if (anyHangul && lg !== 'ko') out += '<p class="ktb-sd-orig">' + esc(T('origin')) + '</p>';
+
+    /* longtail Q&A (W1): question headings from checked fields only */
+    out += qaBlock(s, nm, d);
 
     /* payment */
     var p = s.payment || {};
