@@ -28,32 +28,6 @@
     else window.addEventListener('load', whenIdle, {once: true});
   })();
 </script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  /* ?qa=1 — a test load (390 px checks, screenshots) must not land in GA4 */
-  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
-  (function(){
-    function fetchTag(){
-      try{
-        if (window.__ktbGtagLoaded) return;
-        if (navigator.connection && navigator.connection.saveData) return;
-        window.__ktbGtagLoaded = true;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS';
-        document.head.appendChild(s);
-      }catch(e){}
-    }
-    function whenIdle(){
-      if (window.requestIdleCallback) requestIdleCallback(fetchTag, {timeout: 2500});
-      else setTimeout(fetchTag, 800);
-    }
-    if (document.readyState === 'complete') whenIdle();
-    else window.addEventListener('load', whenIdle, {once: true});
-  })();
-</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fff7f2">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -70,6 +44,7 @@
 <meta property="og:description" content="韩国旅行的五个预订步骤集中在一页：机票与首尔住宿、AREX 直达车、仁川接送、eSIM、KTX，附合作方价格与核对日期。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cn.koreatravelbible.com/hub/booking/cn/">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta name="twitter:card" content="summary">

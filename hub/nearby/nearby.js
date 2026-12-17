@@ -99,6 +99,12 @@
   function noticeOf(s) {
     var n = s.notice;
     if (!n) return '';
+    /* hide expired notices (season-ended stays: it explains the winter state) */
+    if (n.kind !== 'season-ended' && n.to) {
+      var now = new Date(), iso = now.getFullYear() + '-' +
+        ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+      if (iso > n.to) return '';
+    }
     var l = H.lang();
     if (l === 'cn') return n.cn || n.en;
     if (l === 'zh') return n.zh || n.en;
@@ -1467,7 +1473,7 @@
       (hrs ? '<p class="ds-card-hours">' + H.esc(hrs) + '</p>' : '') +
       '<p class="ds-card-meta">' + H.esc(meta) + '</p>' +
       '<p class="ds-card-meta">' + H.esc(addrOf(s)) + '</p>' +
-      (s.notice ? '<p class="ds-card-why">' + H.esc(noticeOf(s)) + '</p>' : '') +
+      (noticeOf(s) ? '<p class="ds-card-why">' + H.esc(noticeOf(s)) + '</p>' : '') +
       (narr ? '<p class="ds-card-why ds-card-narrative">' + H.esc(narr.text) + '</p>' +
         (narr.short ? '<p class="ds-card-disclaim">' + H.esc(narr.short) + '</p>' : '') : '') +
       (tags ? '<p class="ds-tags">' + tags + '</p>' : '') +
