@@ -187,8 +187,8 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
       var no = +card.getAttribute('data-no'), s = byNo[no], host = card.querySelector('[data-badges]');
       if (!s || !host) return;
       total++;
-      var notice = s.notice && s.notice.kind !== 'season-ended' && s.notice.from && s.notice.to &&
-        now.ymd >= s.notice.from && now.ymd <= s.notice.to;
+      var notice = s.notice && s.notice.kind === 'closure' && s.notice.from &&
+        now.ymd >= s.notice.from && (!s.notice.to || now.ymd <= s.notice.to);
       var html = '<span class="badge">🏅 Koreans\u2019 vote · 100×100 (2026)</span>';
       if (notice || closedToday(open[no], now)) { shut++; html += '<span class="badge closed">Closed today</span>'; }
       else html += '<span class="badge open">Not a closing day today</span>';
