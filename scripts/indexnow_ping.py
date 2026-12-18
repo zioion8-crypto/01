@@ -64,6 +64,16 @@ SKIP_PREFIXES = ("_cn-worker/", "_cn-worker", ".github/", ".github", "drafts/", 
 
 LIMIT = 10000  # API cap per request
 
+# Daily data files render into shared screens, so a JSON-only dawn deploy
+# (spots / closures / alerts) still has public URLs worth re-announcing:
+# the five nearby editions and the alerts page. Added 2026-12-18 when the
+# ping was wired into the deploy workflow (.github/workflows/indexnow.yml).
+DATA_URLS = {
+    MAIN_HOST: ["/hub/nearby/", "/hub/nearby/ja/", "/hub/nearby/tw/",
+                "/hub/nearby/es/", "/alerts/"],
+    CN_HOST: ["/hub/nearby/cn/"],
+}
+
 
 def url_for(path: str) -> str | None:
     """Map a repo path to the URL a search engine should re-crawl."""
@@ -123,7 +133,14 @@ def changed_paths(since: str) -> list[str]:
 def collect(since: str) -> dict[str, list[str]]:
     """host -> ordered, de-duplicated URL list (core first)."""
     per_host: dict[str, list[str]] = {h: [f"https://{h}{u}" for u in urls] for h, urls in CORE_URLS.items()}
-    for path in changed_paths(since):
+    paths = changed_paths(since)
+    if any(p.startswith("hub/data/") and p.endswith(".json") for p in paths):
+        for host, urls in DATA_URLS.items():
+            for u in urls:
+                full = f"https://{host}{u}"
+                if full not in per_host[host]:
+                    per_host[host].append(full)
+    for path in paths:
         url = url_for(path)
         if not url:
             continue
