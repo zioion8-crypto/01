@@ -222,7 +222,6 @@ footer a{color:var(--brand)}
 <link rel="stylesheet" href="/assets/ktb-design-tokens.css?v=20261218a">
 <link rel="stylesheet" href="/assets/ktb-home-search.css?v=20261218a">
 <link rel="stylesheet" href="/assets/ktb-home-feed.css?v=20261218a">
-<link rel="stylesheet" href="/assets/ktb-pass.css?v=20261218a">
 <link rel="stylesheet" href="/assets/ktb-free-open.css?v=20261218a">
 <link rel="stylesheet" href="/assets/ktb-home-phases.css?v=20261218a">
 <link rel="stylesheet" href="/assets/ktb-install.css?v=20261218a">
@@ -453,7 +452,7 @@ window.ktsShare=function(el){var m=msg(el);
 }
 @media (max-width:340px){.ktb-pers a{font-size:11.5px;padding:7px 3px}}
 </style>
-<div class="ktb-pers-body"><div class="ktb-prow" id="p-first"><p class="ktb-prow-t"><b>First time here?</b> Airport to city, which transit card actually pays off, and the whole first day in the order you walk it.</p><p class="ktb-prow-l"><a href="/en/arrival/">Airport → city: fares, AREX, last train</a><a data-lang="en" href="/tools/subway-cost-calc/">Transit card calculator</a><a href="/hub/nearby/?course=day1#day1">Seoul day 1 — 7 stops, free</a></p></div><div class="ktb-prow" id="p-solo"><p class="ktb-prow-t"><b>Travelling solo?</b> The six Korean lines you can show, the pharmacy card by symptom, and what to do when you land after the last train.</p><p class="ktb-prow-l"><a data-lang="en" href="/hub/speak/">Six emergency lines</a><a data-lang="en" href="/tools/order-card/">Pharmacy &amp; order cards</a><a data-lang="en" href="/tools/night-arrival/">Landing after the last train</a></p></div><div class="ktb-prow" id="p-return"><p class="ktb-prow-t"><b>Been before?</b> What changed today, where to go when your place is shut, and the Busan and Jeju entries — free in full.</p><p class="ktb-prow-l"><a href="/alerts/">Today's changes</a><a href="/near/">Something shut? Nearby alternatives</a><a href="/free/">Busan &amp; Jeju — free in full</a><a href="/#ktb-pass">The 109-pin map file (.kml, free)</a></p></div></div>
+<div class="ktb-pers-body"><div class="ktb-prow" id="p-first"><p class="ktb-prow-t"><b>First time here?</b> Airport to city, which transit card actually pays off, and the whole first day in the order you walk it.</p><p class="ktb-prow-l"><a href="/en/arrival/">Airport → city: fares, AREX, last train</a><a data-lang="en" href="/tools/subway-cost-calc/">Transit card calculator</a><a href="/hub/nearby/?course=day1#day1">Seoul day 1 — 7 stops, free</a></p></div><div class="ktb-prow" id="p-solo"><p class="ktb-prow-t"><b>Travelling solo?</b> The six Korean lines you can show, the pharmacy card by symptom, and what to do when you land after the last train.</p><p class="ktb-prow-l"><a data-lang="en" href="/hub/speak/">Six emergency lines</a><a data-lang="en" href="/tools/order-card/">Pharmacy &amp; order cards</a><a data-lang="en" href="/tools/night-arrival/">Landing after the last train</a></p></div><div class="ktb-prow" id="p-return"><p class="ktb-prow-t"><b>Been before?</b> What changed today, where to go when your place is shut, and the Busan and Jeju entries — free in full.</p><p class="ktb-prow-l"><a href="/alerts/">Today's changes</a><a href="/near/">Something shut? Nearby alternatives</a><a href="/free/">Busan &amp; Jeju — free in full</a><a href="/en/#free-guides">The 109-pin map file (.kml, free)</a></p></div></div>
 <!-- KTB-P2:FEED-START · 4:5 사진 카드 + 저장→동선 -->
 <section class="ktb-feed" data-cols="2" aria-label="Solo-friendly &amp;amp; open now">
   <div class="ktb-feed-head">
@@ -480,8 +479,7 @@ window.ktsShare=function(el){var m=msg(el);
 <details class="ktb-verify ktb-verify-fold" aria-label="How we verify"><summary><b>How we verify</b></summary><div class="ktb-verify-in"><p><b>How we verify</b> — every place is checked against the operator's or official source (Korea Heritage Service, Seoul Metro, Visit Korea) and against what people who live there actually recommend, then re-read every morning.</p><p class="ktb-verify-2">Updated daily at 04:10 KST · no paid placements · no account needed</p>
       <p class="ktb-verify-2 ktb-aff">No partner or sponsor has a say in what is picked: affiliate commission applies only to some booking and eSIM links, never to the places we choose or the price you pay.</p></div></details>
 <div class="ktb-savedbar" id="ktbSavedBar" hidden><a class="kbs" data-saved-more data-tpl1="See all {n} saved place on the map →" data-tpl="See all {n} saved places on the map →" href="/hub/nearby/?saved=1">See all saved places on the map →</a><a class="kbp" data-saved-plan data-tpl="🗺️ Turn my saved places into a {n}-day route" href="/tools/day-route/?mode=saved&days=3">🗺️ Turn my saved places into a 3-day route</a></div>
-<span id="paid-packs"></span>
-<section id="ktb-pass" class="ktb-free-open" aria-labelledby="ktb-free-h">
+<section id="free-guides" class="ktb-free-open" aria-labelledby="ktb-free-h">
 <h2 id="ktb-free-h">109 places, 39 Korean lines, every tool — all free</h2>
 <p class="fo-lede">Seoul, Busan and Jeju: all 109 places free in full — hours, prices, the queue, the photo spot and how to pay. No pass, no sign-up, no payment.</p>
 <p class="fo-note">109 of 109 verified — 105 re-checked daily, the other 4 street-level anchors weekly (last 18 Dec 2026).</p>
@@ -1165,7 +1163,6 @@ var g=document.querySelector('.install');if(g&&window.gtag){g.addEventListener('
 <script>/* KTB service worker: installable app + never a stale cache (see /sw.js) */
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
 </script>
-<script src="/assets/ktb-pass-config.js?v=20261218a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261218a" defer></script>
 <script src="/assets/ktb-install.js?v=20261218a" defer></script>
 
