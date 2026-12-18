@@ -442,7 +442,7 @@
         action = '<button type="button" data-act="revert" aria-label="' + esc(s.revert) +
           '">' + esc(s.revertShort || s.revert) + '</button>';
       }
-      action += '<a href="#ktb-pass" data-act="extend">' +
+      action += '<a href="#free-guides" data-act="extend">' +
         esc(res.tier === 'trial_24h' ? (s.upgrade || s.extend) : s.extend) + '</a>';
       if (res.tier !== 'trial_24h') {
         action += '<button type="button" class="ktb-pb-kml" data-act="kml" aria-label="' +
@@ -450,10 +450,10 @@
       }
     } else if (res.state === 'expiring') {
       text = fill(s.expiring, { left: left });
-      action = '<a href="#ktb-pass" data-act="extend">' + esc(s.extend) + '</a>';
+      action = '<a href="#free-guides" data-act="extend">' + esc(s.extend) + '</a>';
     } else if (res.state === 'expired') {
       text = fill(s.expired, { end: end });
-      action = '<a href="#ktb-pass" data-act="restart">' + esc(s.restart) + '</a>';
+      action = '<a href="#free-guides" data-act="restart">' + esc(s.restart) + '</a>';
     } else if (res.state === 'lifetime') {
       text = s.lifetime;
       if (res.tier !== 'trial_24h') {
@@ -670,7 +670,7 @@
     return '<div class="ktb-pass ktb-pass-locked">' +
       (parts ? '<p class="ktb-pl-meta">🔒 ' + parts + '</p>' : '') +
       '<p class="ktb-pl-line">' + esc(s.locked) + '</p>' +
-      '<a class="ktb-pass-secondary" href="#ktb-pass">' + esc(s.viewPass) + '</a></div>';
+      '<a class="ktb-pass-secondary" href="#free-guides">' + esc(s.viewPass) + '</a></div>';
   }
 
   /* 2026-12-13: the /near/ pages link straight to #ktb-pass-trial. The block is

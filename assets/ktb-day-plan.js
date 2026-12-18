@@ -721,7 +721,7 @@
           '<p class="kdp-lockh">🔒 ' + esc(t('lockTitle', { n: days })) + '</p>' +
           '<p class="kdp-lockp">' + esc(t('lockSub')) + '</p>' +
           (cta.u ? '<a class="kdp-cta" data-ktb-placement="dayplan" href="' + esc(cta.u) + '" target="_blank" rel="noopener">' + esc(cta.l) + '</a>' : '') +
-          '<a class="kdp-cta ghost" href="/#ktb-pass">' + esc(t('ctaAll')) + '</a></section>');
+          '<a class="kdp-cta ghost" href="/#free-guides">' + esc(t('ctaAll')) + '</a></section>');
         return;
       }
 

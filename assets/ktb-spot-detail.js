@@ -232,15 +232,15 @@
   var PICK100 = null, PICK100_LOADING = false;
   var PICK100_TEXT = {
     en: ['Picked by Koreans \u00b7 100\u00d7100 place (2026)',
-         'Selected in the 2026 public vote of the 100\u00d7100 place project (Ministry of Culture, Sports and Tourism \u00b7 Korea Tourism Organization). A public-vote selection, not an official quality certification.'],
+         'Selected in the 2026 public vote of the 100\u00d7100 place project (Ministry of Culture, Sports and Tourism \u00b7 Korea Tourism Organization). A public-vote selection, not an official quality certification.', 'See the 72 places'],
     ja: ['\u97d3\u56fd\u4eba\u6295\u7968 \u00b7 100\u00d7100\u540d\u6240\u9078\u51fa (2026)',
-         '100\u00d7100\u540d\u6240\u767a\u6398\u30d7\u30ed\u30b8\u30a7\u30af\u30c8 (\u6587\u5316\u4f53\u80b2\u89b3\u5149\u90e8\u00b7\u97d3\u56fd\u89b3\u5149\u516c\u793e) \u306e2026\u5e74\u56fd\u6c11\u6295\u7968\u3067\u9078\u3070\u308c\u307e\u3057\u305f\u3002\u516c\u5f0f\u8a8d\u8a3c\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002'],
+         '100\u00d7100\u540d\u6240\u767a\u6398\u30d7\u30ed\u30b8\u30a7\u30af\u30c8 (\u6587\u5316\u4f53\u80b2\u89b3\u5149\u90e8\u00b7\u97d3\u56fd\u89b3\u5149\u516c\u793e) \u306e2026\u5e74\u56fd\u6c11\u6295\u7968\u3067\u9078\u3070\u308c\u307e\u3057\u305f\u3002\u516c\u5f0f\u8a8d\u8a3c\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002', '72\u304b\u6240\u3092\u898b\u308b'],
     tw: ['\u97d3\u570b\u4eba\u6295\u7968 \u00b7 100\u00d7100\u540d\u6240\u9078\u51fa (2026)',
-         '\u7372\u9078\u65bc100\u00d7100\u540d\u6240\u767c\u6398\u8a08\u756b (\u6587\u5316\u9ad4\u80b2\u89c0\u5149\u90e8\u00b7\u97d3\u570b\u89c0\u5149\u516c\u793e) 2026\u5e74\u570b\u6c11\u6295\u7968\u3002\u9019\u662f\u570b\u6c11\u6295\u7968\u9078\u51fa\uff0c\u4e0d\u662f\u5b98\u65b9\u54c1\u8cea\u8a8d\u8b49\u3002'],
+         '\u7372\u9078\u65bc100\u00d7100\u540d\u6240\u767c\u6398\u8a08\u756b (\u6587\u5316\u9ad4\u80b2\u89c0\u5149\u90e8\u00b7\u97d3\u570b\u89c0\u5149\u516c\u793e) 2026\u5e74\u570b\u6c11\u6295\u7968\u3002\u9019\u662f\u570b\u6c11\u6295\u7968\u9078\u51fa\uff0c\u4e0d\u662f\u5b98\u65b9\u54c1\u8cea\u8a8d\u8b49\u3002', '\u67e5\u770b\u9019\u500b72\u500b\u5730\u9ede'],
     cn: ['\u97e9\u56fd\u4eba\u6295\u7968 \u00b7 100\u00d7100\u540d\u6240\u5165\u9009 (2026)',
-         '\u5165\u9009100\u00d7100\u540d\u6240\u53d1\u6398\u9879\u76ee (\u6587\u5316\u4f53\u80b2\u89c2\u5149\u90e8\u00b7\u97e9\u56fd\u89c2\u5149\u516c\u793e) 2026\u5e74\u56fd\u6c11\u6295\u7968\u3002\u8fd9\u662f\u56fd\u6c11\u6295\u7968\u5165\u9009\uff0c\u4e0d\u662f\u5b98\u65b9\u8d28\u91cf\u8ba4\u8bc1\u3002'],
+         '\u5165\u9009100\u00d7100\u540d\u6240\u53d1\u6398\u9879\u76ee (\u6587\u5316\u4f53\u80b2\u89c2\u5149\u90e8\u00b7\u97e9\u56fd\u89c2\u5149\u516c\u793e) 2026\u5e74\u56fd\u6c11\u6295\u7968\u3002\u8fd9\u662f\u56fd\u6c11\u6295\u7968\u5165\u9009\uff0c\u4e0d\u662f\u5b98\u65b9\u8d28\u91cf\u8ba4\u8bc1\u3002', '\u67e5\u770b\u8fd972\u4e2a\u5730\u70b9'],
     es: ['Voto coreano \u00b7 lugar 100\u00d7100 (2026)',
-         'Seleccionado en la votaci\u00f3n p\u00fablica 2026 del proyecto de lugares 100\u00d7100 (Ministerio de Cultura, Deportes y Turismo \u00b7 Organizaci\u00f3n de Turismo de Corea). Una selecci\u00f3n por voto p\u00fablico, no una certificaci\u00f3n oficial de calidad.']
+         'Seleccionado en la votaci\u00f3n p\u00fablica 2026 del proyecto de lugares 100\u00d7100 (Ministerio de Cultura, Deportes y Turismo \u00b7 Organizaci\u00f3n de Turismo de Corea). Una selecci\u00f3n por voto p\u00fablico, no una certificaci\u00f3n oficial de calidad.', 'Ver los 72 lugares']
   };
   function pick100Fill(no) {
     var host = document.getElementById('ktb-sd-100x100');
@@ -250,7 +250,7 @@
     host.innerHTML = '<b>' + esc(t[0]) + '</b>' + esc(t[1]) +
       ' <a href="https://spot100x100.kr" target="_blank" rel="noopener">spot100x100.kr</a>' +
       ' \u00b7 <a href="/picks/koreans-100x100/?utm_source=webapp&utm_medium=detail&utm_campaign=100x100">' +
-      esc(t[0]) + ' \u2192</a>';
+      esc(t[2] || t[0]) + ' \u2192</a>';
     host.style.display = '';
   }
   function pick100Load(no) {
@@ -457,7 +457,7 @@
       ? 'https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-spot-' + s.no + '&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist'
       : 'https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-spot-' + s.no + '&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274';
     return '<div class="ds-sd-aff"><p class="k">' + esc(T2('affK')) + '</p>' +
-      '<a href="' + esc(u) + '" target="_blank" rel="sponsored noopener"><b>🛏️ ' + esc(T2('affT')) + '</b>' +
+      '<a href="' + esc(u) + '" target="_blank" rel="sponsored noopener"><b>' + esc(T2('affT')) + '</b>' +
       '<span>' + esc(T2('affS')) + '</span></a>' +
       '<p class="r">' + esc(T2('affR')) + '</p></div>';
   }

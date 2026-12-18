@@ -3,7 +3,7 @@
    on the place list. Pure CSS, no script: the section is static HTML, so the
    Simplified Chinese pages and the cn. mirror stay script-free. */
 
-#ktb-pass.ktb-free-open {
+#free-guides.ktb-free-open {
   margin: 26px 0;
   padding: 18px 16px;
   border: 1px solid #efe4d2;
@@ -11,26 +11,26 @@
   background: #fffdf7;
   scroll-margin-top: 72px;
 }
-#ktb-pass.ktb-free-open h2 {
+#free-guides.ktb-free-open h2 {
   font-size: 20px;
   line-height: 1.32;
   margin: 0 0 8px;
   letter-spacing: -.01em;
   color: #2b2620;
 }
-#ktb-pass.ktb-free-open .fo-lede {
+#free-guides.ktb-free-open .fo-lede {
   margin: 0 0 8px;
   font-size: 15px;
   line-height: 1.58;
   color: #473a30;
 }
-#ktb-pass.ktb-free-open .fo-note {
+#free-guides.ktb-free-open .fo-note {
   margin: 0 0 14px;
   font-size: 12.4px;
   line-height: 1.55;
   color: #6b6257;
 }
-#ktb-pass.ktb-free-open .fo-kml,
+#free-guides.ktb-free-open .fo-kml,
 .nb-kml .fo-kml {
   border: 1px solid #e6dccb;
   border-radius: 14px;
@@ -68,13 +68,13 @@
   line-height: 1.5;
   color: #6b6257;
 }
-#ktb-pass .fo-links {
+#free-guides .fo-links {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 14px;
   margin: 14px 0 0;
 }
-#ktb-pass .fo-links a {
+#free-guides .fo-links a {
   font-size: 14px;
   font-weight: 700;
   text-decoration: underline;
@@ -83,19 +83,19 @@
   color: #1f6f4a;
 }
 @media (prefers-color-scheme: dark) {
-  #ktb-pass.ktb-free-open { background: #221d18; border-color: #463a2c; }
-  #ktb-pass.ktb-free-open h2,
-  #ktb-pass.ktb-free-open .fo-lede,
+  #free-guides.ktb-free-open { background: #221d18; border-color: #463a2c; }
+  #free-guides.ktb-free-open h2,
+  #free-guides.ktb-free-open .fo-lede,
   .fo-kml .fo-kml-t,
   .fo-kml .fo-kml-b { color: #f3ece3; }
-  #ktb-pass.ktb-free-open .fo-note,
+  #free-guides.ktb-free-open .fo-note,
   .fo-kml .fo-kml-n { color: #b3a696; }
-  #ktb-pass.ktb-free-open .fo-kml,
+  #free-guides.ktb-free-open .fo-kml,
   .nb-kml .fo-kml { background: #2a241d; border-color: #463a2c; }
-  #ktb-pass .fo-links a { color: #7fd0a5; }
+  #free-guides .fo-links a { color: #7fd0a5; }
 }
 @media (max-width: 420px) {
-  #ktb-pass.ktb-free-open { padding: 16px 13px; border-radius: 16px; }
-  #ktb-pass.ktb-free-open h2 { font-size: 18.5px; }
+  #free-guides.ktb-free-open { padding: 16px 13px; border-radius: 16px; }
+  #free-guides.ktb-free-open h2 { font-size: 18.5px; }
   .fo-kml .fo-kml-btn { display: block; text-align: center; }
 }

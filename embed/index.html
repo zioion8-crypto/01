@@ -42,6 +42,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 a{color:var(--brand)}
 @media (max-width:560px){.cards{grid-template-columns:1fr}h1{font-size:1.45rem}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Korea Travel Bible free embed widgets","url":"https://koreatravelbible.com/embed/","applicationCategory":"TravelApplication","operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free, no-sign-up widgets showing which of 109 checked places in Seoul, Busan and Jeju are closed today, with the checked date.","publisher":{"@type":"Organization","name":"Korea Travel Bible","url":"https://koreatravelbible.com/"}}</script>
 </head>
 <body>
 <div class="wrap">
@@ -171,7 +172,9 @@ function build() {
   document.getElementById('code').value =
     '<iframe src="' + BASE + path + '" title="' + TITLES[w] + '" loading="lazy" ' +
     'style="width:100%;max-width:520px;height:' + height + 'px;border:1px solid #ece3d7;' +
-    'border-radius:12px;background:#fffdfa"></iframe>';
+    'border-radius:12px;background:#fffdfa"></iframe>' +
+    '<p style="font-size:12px;">Data by <a href="https://koreatravelbible.com/picks/koreans-100x100/" ' +
+    'target="_blank" rel="noopener">Korea Travel Bible (100% free Seoul, Busan &amp; Jeju guide)</a></p>';
   document.getElementById('copied').textContent = '';
 }
 ['w', 'lang', 'city', 'area'].forEach(function (id) {
@@ -193,5 +196,6 @@ document.getElementById('copy').addEventListener('click', function () {
 });
 build();
 </script>
+<nav aria-label="More free Korea Travel Bible pages" style="max-width:760px;margin:24px auto;padding:0 16px"><p>More free pages: <a href="/picks/koreans-100x100/">72 places picked by Koreans (100x100)</a> · <a href="/hub/booking/">Compare stays, SIM and transfers</a> · <a href="/tools/night-arrival/">Arriving after the last train</a> · <a href="/tools/arrival-checklist/">Korea arrival checklist</a> · <a href="/stats/">109 places in numbers</a> · <a href="/hub/nearby/">Map of 109 checked places</a></p></nav>
 </body>
 </html>

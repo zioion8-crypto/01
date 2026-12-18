@@ -11,7 +11,7 @@ window.KTB_PHRASES = [
     en: 'One of this, please. (point at it)',
     ja: 'これを1つください。（指さして）',
     zh: '這個請給我一個。（指給對方看）',
-    cn: '请给我这个。（指给对方看）',
+    cn: '这个，请给我一个。（指给对方看）',
     es: 'Uno de esto, por favor. (señálalo)' },
   { g: 'restaurant',
     kr: '메뉴 추천해 주세요.', rom: 'Me-nyu chu-cheon-hae ju-se-yo.',

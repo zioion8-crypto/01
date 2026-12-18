@@ -25,7 +25,7 @@ window.KTB_PASS = {
   mockState: 'active', // mock only: purchased|active|expiring|expired|lifetime|purchaseExpired
   /* 4 tiers (2096 §4.2), no discount code. Emptied 2026-12-17: the site is all free,
      so no checkout link is shipped. An empty tier keeps its button hidden/disabled
-     in the pass UI, and the day-plan CTA drops the link and falls back to /#ktb-pass. */
+     in the pass UI, and the day-plan CTA drops the link and falls back to /#free-guides. */
   checkoutUrls: {
     '24h': '',
     '72h': '',

@@ -39,7 +39,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro">
 <meta name="twitter:description" content="Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro", "url": "https://koreatravelbible.com/es/tools/day-route/", "description": "Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta.", "applicationCategory": "TravelApplication", "operatingSystem": "Any (web browser)", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["18 Seoul areas, 2–5 picked at a time, ordered by distance", "Subway line, stop count and minutes for every hop, with the transfer station", "The 01A, 01B, 402, 405, 401 and 143 buses where they actually stop", "One verified place at each stop, with hours, price and both map links", "Rain plan and a T-money checklist", "The way back to the hotel area with the last-train warning", "A shareable link that restores the same route", "English, Japanese, Chinese (traditional and simplified) and Spanish"], "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro", "url": "https://koreatravelbible.com/es/tools/day-route/", "description": "Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta.", "applicationCategory": "TravelApplication", "operatingSystem": "Any (web browser)", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["18 zonas de Seúl, de 2 a 5 por vez, ordenadas por distancia", "Línea de metro, número de paradas y minutos en cada tramo, con la estación de transbordo", "Los buses 01A, 01B, 402, 405, 401 y 143 donde de verdad paran", "Un lugar verificado en cada parada, con horarios, precio y los dos enlaces de mapa", "Plan para días de lluvia y lista de la T-money", "La vuelta a la zona del hotel con el aviso del último tren", "Un enlace para compartir que restaura la misma ruta", "En español, inglés, japonés y chino (tradicional y simplificado)"], "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}}</script>
 <style>
 :root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167;--sage:#f2f7f3;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
@@ -230,10 +230,10 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
 <body class="ds-page ds-tool ds-route">
 <header>
   <div class="wrap">
-    <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-t="kicker">Korea Travel Bible · free tool</div></div>
+    <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — inicio"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-t="kicker">Korea Travel Bible · herramienta gratis</div></div>
     <h1 data-t="h1">La ruta de hoy por Seúl, en un toque</h1>
-    <p data-t="sub">Pick 2 to 5 places. Get the order, the rides between them and the way back to your bed.</p>
-    <div class="langs" id="langs" role="group" aria-label="Interface language"></div>
+    <p data-t="sub">Elige de 2 a 5 lugares. Te damos el orden, los trayectos y la vuelta al hotel.</p>
+    <div class="langs" id="langs" role="group" aria-label="Idioma de la interfaz"></div>
   </div>
 </header>
 <style id="ktb-other-city">
@@ -246,8 +246,8 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
        shortest way into a route is that heart list — so it is the one Primary
        on this page, and it only appears when there is something saved. -->
   <button type="button" class="ds-saved" id="savedCta" hidden>
-    <b id="savedCtaT">Build today's route from your saved places</b>
-    <span id="savedCtaS">Grouped by area, nearest first.</span>
+    <b id="savedCtaT">Arma la ruta de hoy con tus lugares guardados</b>
+    <span id="savedCtaS">Agrupados por zona y de más cerca a más lejos: los corazones que tocaste, en un solo paseo.</span>
   </button>
   <p class="ds-other" id="otherCity" hidden></p>
   <p class="ds-other ds-src" id="otherCitySrc" hidden></p>
@@ -258,59 +258,59 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
        when the home's "Saved (N)" chip sends mode=saved. -->
   <details class="ds-planfold" id="dayPlanFold">
     <summary><span class="pf-em" aria-hidden="true">🗓️</span>
-      <span class="pf-t"><b data-t="planFoldT">Plan several days from your saved places</b>
-      <span data-t="planFoldS">1, 3 or 7 days — the saved places grouped by area, with the airport and your bed.</span></span>
+      <span class="pf-t"><b data-t="planFoldT">Planifica varios días con tus lugares guardados</b>
+      <span data-t="planFoldS">1, 3 o 7 días: los lugares guardados por zona, con el aeropuerto y tu cama.</span></span>
     </summary>
-    <section id="ktbDayPlan" aria-label="My saved places, an N-day route"></section>
+    <section id="ktbDayPlan" aria-label="Mis lugares guardados, una ruta de N días"></section>
   </details>
 
   <section id="s1">
-    <h2><span class="n">1</span><span data-t="s1">Where today?</span><span class="cnt" id="cnt">0/5</span></h2>
-    <p class="hint" id="hint1" data-t="s1hint">Tap 2 to 5 places.</p>
+    <h2><span class="n">1</span><span data-t="s1">¿Adónde hoy?</span><span class="cnt" id="cnt">0/5</span></h2>
+    <p class="hint" id="hint1" data-t="s1hint">Toca de 2 a 5 lugares.</p>
     <div id="picked" class="picked" hidden></div>
     <div id="gridwrap">
       <div class="ds-areas" id="chips"></div>
-      <div class="done"><button type="button" id="doneBtn" data-t="done">Show my route</button></div>
+      <div class="done"><button type="button" id="doneBtn" data-t="done">Ver mi ruta</button></div>
       <div class="hint" id="presets" style="margin-top:10px"></div>
     </div>
   </section>
 
   <section id="s2">
-    <h2><span class="n">2</span><span data-t="s2">Where do you sleep?</span></h2>
-    <p class="hint" data-t="s2hint">Pick one area — the way back is added to the route.</p>
+    <h2><span class="n">2</span><span data-t="s2">¿Dónde duermes?</span></h2>
+    <p class="hint" data-t="s2hint">Elige una zona: añadimos la vuelta.</p>
     <div class="chips small" id="staychips"></div>
     <button type="button" class="rainbtn" id="rainBtn" aria-pressed="false">
-      <span aria-hidden="true">☔</span><span data-t="rain">Rainy day</span><span class="sw" aria-hidden="true"></span>
+      <span aria-hidden="true">☔</span><span data-t="rain">Día de lluvia</span><span class="sw" aria-hidden="true"></span>
     </button>
   </section>
 
-  <div id="empty" class="empty" data-t="empty">Tap two places and the route shows up here.</div>
+  <div id="empty" class="empty" data-t="empty">Toca dos lugares y aquí aparece la ruta.</div>
 
   <section id="result" hidden>
     <div class="sum"><b id="sumLine"></b><small id="sumSub"></small></div>
-    <button type="button" class="shareb" id="shareBtn"><span aria-hidden="true">📤</span><span data-t="share">Share this route</span></button>
+    <button type="button" class="shareb" id="shareBtn"><span aria-hidden="true">📤</span><span data-t="share">Compartir la ruta</span></button>
     <div class="copied" id="copied" hidden></div>
     <div class="keep" id="keep">
-      <p class="keep-h"><span aria-hidden="true">✉️</span><span data-t="keepH">Keep this route</span></p>
+      <p class="keep-h"><span aria-hidden="true">✉️</span><span data-t="keepH">Guarda esta ruta</span></p>
       <div class="keep-b">
         <button type="button" class="kb" id="emailBtn">
           <span class="em" aria-hidden="true">📧</span>
-          <span class="tx"><b data-t="emailMe">Email this route to myself</b><small data-t="emailMeD">Opens your mail app with the stops and rides written out — send it to your own address.</small></span>
+          <span class="tx"><b data-t="emailMe">Enviarme esta ruta por correo</b><small data-t="emailMeD">Abre tu app de correo con las paradas y los trayectos escritos: pon tu propia dirección y envíalo.</small></span>
         </button>
       </div>
-      <p class="keep-f" data-t="keepF">The route leaves from your own mail app, so we never store your address.</p>
+      <p class="keep-f" data-t="keepF">La ruta sale desde tu propia app de correo, así que no guardamos tu dirección.</p>
     </div>
     <ol class="tl" id="tl"></ol>
     <details class="prep" id="prep">
-      <summary><span aria-hidden="true">🎒</span><span data-t="prep">Before you go</span><span class="chev" aria-hidden="true">▾</span></summary>
+      <summary><span aria-hidden="true">🎒</span><span data-t="prep">Antes de salir</span><span class="chev" aria-hidden="true">▾</span></summary>
       <ul id="prepList"></ul>
     </details>
     <p class="fine" id="fine"></p>
     <div class="mini">
-      <a href="/tools/subway-cost-calc/" data-t="navFare">Fare calculator</a>
-      <a href="/tools/seoul-transit-map/" data-t="navMap">Seoul transit map</a>
-      <a href="/tools/order-card/" data-t="navCards">Korean cards to show</a>
-      <a href="/hub/nearby/" data-t="navPlaces">The 109 places</a>
+      <a href="/es/tools/subway-cost-calc/" data-t="navFare">Calculadora de tarifas</a>
+      <a href="/es/tools/seoul-transit-map/" data-t="navMap">Mapa de transporte</a>
+      <a href="/es/tools/order-card/" data-t="navCards">Tarjetas en coreano</a>
+      <a href="/hub/nearby/" data-t="navPlaces">Los 109 sitios</a>
     </div>
     <!-- KTB-TOOLCTA (2026-12-13, Jije audit §3): three live tiers, straight to
          a new tab while that checkout existed (retired 2026-12-14), so the route built above is never navigated away.
@@ -320,24 +320,24 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
 
   <!-- KTB-TRIPBOOK · Trip.com booking cards (CJ Affiliate, CID 8140918) for the route's bed and next leg — 2026-12-11 -->
   <section class="book" id="book">
-    <h2><span aria-hidden="true">🛏️</span><span data-t="bookH">The bed, and the next leg, booked</span></h2>
-    <p class="bhint" data-t="bookP">The route above ends at your bed. These book the same things ahead on Trip.com: the room near these stops, a Seoul tour for tomorrow, the train south.</p>
+    <h2><span aria-hidden="true">🛏️</span><span data-t="bookH">La cama y el siguiente tramo, reservados</span></h2>
+    <p class="bhint" data-t="bookP">La ruta de arriba termina en tu cama. Aquí reservas lo mismo por adelantado en Trip.com: la habitación cerca de estas paradas, un tour por Seúl para mañana y el tren hacia el sur.</p>
     <a class="bk" data-ktb-partner="trip" href="https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-seoul-hotels&amp;url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274" target="_blank" rel="sponsored noopener">
       <span class="em" aria-hidden="true">🏨</span>
-      <span class="tx"><b data-t="book1">Hotels near these stops — Trip.com</b><small data-t="book1d">Seoul rooms by area, the cancellable ones first</small></span>
+      <span class="tx"><b data-t="book1">Hoteles cerca de estas paradas — Trip.com</b><small data-t="book1d">Habitaciones en Seúl por zona, primero las de cancelación gratis</small></span>
       <span class="go" aria-hidden="true">↗</span>
     </a>
     <a class="bk" data-ktb-partner="trip" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-seoul-todo&amp;url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fexperiences%2Fseoul%2F" target="_blank" rel="sponsored noopener">
       <span class="em" aria-hidden="true">🎟️</span>
-      <span class="tx"><b data-t="book2">Seoul tours and tickets — Trip.com</b><small data-t="book2d">Palaces, the DMZ, a hanbok day: timed entry, no queue</small></span>
+      <span class="tx"><b data-t="book2">Tours y entradas de Seúl — Trip.com</b><small data-t="book2d">Palacios, la DMZ, un día de hanbok: hora fija, sin cola</small></span>
       <span class="go" aria-hidden="true">↗</span>
     </a>
     <a class="bk" data-ktb-partner="trip" href="https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-ktx-sb&amp;url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020" target="_blank" rel="sponsored noopener">
       <span class="em" aria-hidden="true">🚄</span>
-      <span class="tx"><b data-t="book3">KTX Seoul → Busan — Trip.com</b><small data-t="book3d">The train south for another day of the trip: times and seats in one place</small></span>
+      <span class="tx"><b data-t="book3">KTX Seúl → Busan — Trip.com</b><small data-t="book3d">El tren del sur para otro día del viaje: horarios y asientos en un sitio</small></span>
       <span class="go" aria-hidden="true">↗</span>
     </a>
-    <p class="bfine" data-t="bookRef">Affiliate links (Trip.com): the price you pay is the same, and we may earn a small commission.</p>
+    <p class="bfine" data-t="bookRef">Enlaces de afiliado (Trip.com): el precio que pagas es el mismo y podemos ganar una pequeña comisión.</p>
   </section>
 </main>
 
@@ -575,7 +575,7 @@ bookP:"La ruta de arriba termina en tu cama. Aquí reservas lo mismo por adelant
 book1:"Hoteles cerca de estas paradas — Trip.com",book1d:"Habitaciones en Seúl por zona, primero las de cancelación gratis",
 book2:"Tours y entradas de Seúl — Trip.com",book2d:"Palacios, la DMZ, un día de hanbok: hora fija, sin cola",
 book3:"KTX Seúl → Busan — Trip.com",book3d:"El tren del sur para otro día del viaje: horarios y asientos en un sitio",
-bookRef:"Enlaces de afiliado (Trip.com): el precio que pagas es el mismo.",
+bookRef:"Enlaces de afiliado (Trip.com): el precio que pagas es el mismo y podemos ganar una pequeña comisión.",
 keepH:"Guarda esta ruta",
 emailMe:"Enviarme esta ruta por correo",
 emailMeD:"Abre tu app de correo con las paradas y los trayectos escritos: pon tu propia dirección y envíalo.",
@@ -1261,11 +1261,11 @@ function spotBlock(id, free, usedRain){
       (r && r.n === free.n ? esc(t('rainSame')) : (r ? esc(spotName(r)) : esc(t('rainSame')))) + '</div>';
   }
   out += '<div class="oc">' +
-    '<a href="/tools/order-card/#food"><span class="em" aria-hidden="true">🍜</span>' + esc(t('order')) + '</a>' +
-    '<a href="/tools/order-card/#shop"><span class="em" aria-hidden="true">🛍️</span>' + esc(t('shop')) + '</a>' +
-    '<a href="/tools/order-card/#taxi"><span class="em" aria-hidden="true">🚕</span>' + esc(t('taxiCard')) + '</a>' +
-    '<a href="/tools/order-card/#bus"><span class="em" aria-hidden="true">🚌</span>' + esc(t('busCard')) + '</a>' +
-    '<a href="/tools/order-card/#pharm"><span class="em" aria-hidden="true">💊</span>' + esc(t('pharm')) + '</a>' +
+    '<a href="/es/tools/order-card/#food"><span class="em" aria-hidden="true">🍜</span>' + esc(t('order')) + '</a>' +
+    '<a href="/es/tools/order-card/#shop"><span class="em" aria-hidden="true">🛍️</span>' + esc(t('shop')) + '</a>' +
+    '<a href="/es/tools/order-card/#taxi"><span class="em" aria-hidden="true">🚕</span>' + esc(t('taxiCard')) + '</a>' +
+    '<a href="/es/tools/order-card/#bus"><span class="em" aria-hidden="true">🚌</span>' + esc(t('busCard')) + '</a>' +
+    '<a href="/es/tools/order-card/#pharm"><span class="em" aria-hidden="true">💊</span>' + esc(t('pharm')) + '</a>' +
     '</div>';
   return out;
 }
@@ -1321,7 +1321,7 @@ function render(){
         '<div class="body"' + (open ? '' : ' hidden') + '>' +
         rideBox(r.fromId, S.stay, nm(r.fromId)) +
         '<p class="note">🕐 <b>' + esc(t('lastTrainLbl')) + '</b> · ' + esc(t('lastTrain')) + '</p>' +
-        '<p class="note">🌙 <b>' + esc(t('nightLbl')) + '</b> · <a href="/tools/subway-cost-calc/">' + esc(t('navFare')) + '</a></p>' +
+        '<p class="note">🌙 <b>' + esc(t('nightLbl')) + '</b> · <a href="/es/tools/subway-cost-calc/">' + esc(t('navFare')) + '</a></p>' +
         '</div></div></li>';
       return;
     }
@@ -1361,8 +1361,8 @@ function render(){
 }
 
 function paintPrep(){
-  var items = [['prepT', '/tools/subway-cost-calc/#pay', 'prepT2'],
-               ['prepC', '/tools/subway-cost-calc/', 'navFare'],
+  var items = [['prepT', '/es/tools/subway-cost-calc/#pay', 'prepT2'],
+               ['prepC', '/es/tools/subway-cost-calc/', 'navFare'],
                ['prepD', '', ''],
                ['prepP', '', ''],
                ['prepB', '', '']];
@@ -1620,11 +1620,11 @@ else repaintBottom();
 
 
 <link rel="stylesheet" href="/assets/ktb-leadmagnet.css?v=20261218a">
-<section class="ktb-lead-inline"><h2 data-t="leadT">Free Korea trip checklist</h2><p data-t="leadP">Get the free checklist by email — one page for the last days before you fly. One email, no spam, delete on request.</p><form class="ktb-lead" data-ktb-lead data-lang="en" data-source="day_route" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
-<label class="ktb-lead-email"><span data-t="leadL">Your email address</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
-<label class="ktb-lead-consent"><input type="checkbox" name="consent" required><span><i data-t="leadConsent">I agree Korea Travel Bible may store my email to send the checklist and occasional Korea travel tips. I can withdraw or ask for deletion any time.</i> <a href="/privacy.html" data-t="leadPriv">Privacy policy</a></span></label>
-<button type="submit" data-t="leadBtn">Email me the free checklist</button>
-<p class="ktb-lead-note" data-t="leadNote">Final step opens our secure Google Form to confirm — your email is only stored after you submit there.</p>
+<section class="ktb-lead-inline"><h2 data-t="leadT">Checklist de Corea gratis</h2><p data-t="leadP">Recibe el checklist gratis por email: una página para los últimos días antes de volar. Un solo correo, sin spam, y puedes pedir que lo borremos.</p><form class="ktb-lead" data-ktb-lead data-lang="en" data-source="day_route" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
+<label class="ktb-lead-email"><span data-t="leadL">Tu email</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="tu@ejemplo.com"></label>
+<label class="ktb-lead-consent"><input type="checkbox" name="consent" required><span><i data-t="leadConsent">Acepto que Korea Travel Bible guarde mi email para enviarme el checklist y consejos de viaje por Corea. Puedo darme de baja o pedir que lo borren en cualquier momento.</i> <a href="/privacy.html" data-t="leadPriv">Política de privacidad</a></span></label>
+<button type="submit" data-t="leadBtn">Mándame el checklist gratis</button>
+<p class="ktb-lead-note" data-t="leadNote">El último paso abre nuestro formulario de Google para confirmar: tu email solo se guarda cuando lo envías allí.</p>
 </form></section>
 <script src="/assets/ktb-leadmagnet.js?v=20261218a" defer></script>
 <!-- KTB-HOUSEBANNER · 24h pass, where the AdSense unit used to sit (2026-12-13).
@@ -1633,18 +1633,18 @@ else repaintBottom();
 <a class="ktb-hb" data-ktb-placement="free-109" href="/hub/nearby/">
   <span class="ktb-hb-top">
     <span class="ktb-hb-txt">
-      <span class="ktb-hb-k" data-t="hbK">109 places · 39 lines · all free</span>
-      <b class="ktb-hb-t" data-t="hbT">Seoul, Busan, Jeju — every place free, no sign-up</b>
-      <span class="ktb-hb-s" data-t="hbS">No pass · no account · the 109-pin map file (.kml) is free too</span>
+      <span class="ktb-hb-k" data-t="hbK">109 lugares · 39 frases · todo gratis</span>
+      <b class="ktb-hb-t" data-t="hbT">Seúl, Busan y Jeju — cada lugar se abre completo, sin registro</b>
+      <span class="ktb-hb-s" data-t="hbS">Sin pase · sin cuenta · el archivo de mapa con 109 pines (.kml) también es gratis</span>
     </span>
-    <span class="ktb-hb-go" data-t="hbGo">Open the 109 →</span>
+    <span class="ktb-hb-go" data-t="hbGo">Abrir los 109 →</span>
   </span>
 </a>
 
 <footer class="ktb-legal">
-  <nav aria-label="Site information"><a href="/privacy.html" data-t="lfPriv">Privacy Policy</a> · <a href="/terms.html" data-t="lfTerms">Terms</a> · <a href="/about.html" data-t="lfAbout">About</a> · <a href="/contact.html" data-t="lfContact">Contact</a></nav>
-  <p><b data-t="lfAffT">Affiliate disclosure:</b> <span data-t="lfAff">some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.</span></p>
-  <p><b data-t="lfAdsT">No ad scripts:</b> <span data-t="lfAds">this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the</span> <a href="/privacy.html" data-t="lfPrivL">Privacy Policy</a>.</p>
+  <nav aria-label="Información del sitio"><a href="/privacy.html" data-t="lfPriv">Política de privacidad</a> · <a href="/terms.html" data-t="lfTerms">Términos</a> · <a href="/about.html" data-t="lfAbout">Sobre nosotros</a> · <a href="/contact.html" data-t="lfContact">Contacto</a></nav>
+  <p><b data-t="lfAffT">Divulgación de afiliados:</b> <span data-t="lfAff">algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son enlaces de afiliado: si reservas por uno, podemos ganar una pequeña comisión y el precio que pagas no cambia. Los 109 lugares, las 39 frases y el archivo de mapa son gratis.</span></p>
+  <p><b data-t="lfAdsT">Sin scripts de anuncios:</b> <span data-t="lfAds">este sitio no carga ninguna red publicitaria ni escribe cookies de anuncios; se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la</span> <a href="/privacy.html" data-t="lfPrivL">Política de privacidad</a>.</p>
 </footer>
 <script src="/assets/ktb-track.js?v=20261218a" defer></script>
 <script src="/assets/ktb-chat.js?v=20261218a" defer></script>

@@ -27,27 +27,27 @@
   var T = {
     en: { phases: ['Before you fly', 'Just landed', 'In the city'],
       items: [
-        [['Arrival checklist', '/tools/arrival-checklist/'], ['109 places — free', '#ktb-pass']],
+        [['Arrival checklist', '/tools/arrival-checklist/'], ['109 places — free', '#free-guides']],
         [['Airport transfer', '/tools/airport-transfer/'], ['Subway cost calculator', '/tools/subway-cost-calc/'], ['Live alerts', '/alerts/']],
         [['109 verified places', '/hub/nearby/'], ['Day route builder', '/tools/day-route/'], ['Korean phrases', '/hub/speak/']]] },
     ja: { phases: ['出発前', '到着直後', 'ソウル市内'],
       items: [
-        [['到着チェックリスト', '/ja/arrival/'], ['109か所 — 無料', '#ktb-pass']],
+        [['到着チェックリスト', '/ja/arrival/'], ['109か所 — 無料', '#free-guides']],
         [['空港からの移動', '/tools/airport-transfer/'], ['地下鉄料金計算', '/tools/subway-cost-calc/'], ['リアルタイム情報', '/alerts/']],
         [['検証済み109スポット', '/hub/nearby/'], ['1日ルート作成', '/tools/day-route/'], ['韓国語フレーズ', '/hub/speak/']]] },
     tw: { phases: ['出發前', '抵達後', '首爾市區'],
       items: [
-        [['抵達清單', '/tw/arrival/'], ['109 處 — 免費', '#ktb-pass']],
+        [['抵達清單', '/tw/arrival/'], ['109 處 — 免費', '#free-guides']],
         [['機場交通', '/tools/airport-transfer/'], ['地鐵費用計算', '/tools/subway-cost-calc/'], ['即時通知', '/alerts/']],
         [['109個驗證地點', '/hub/nearby/'], ['一日路線規劃', '/tools/day-route/'], ['韓語會話', '/hub/speak/']]] },
     cn: { phases: ['出发前', '抵达后', '首尔市区'],
       items: [
-        [['抵达清单', '/tools/arrival-checklist/', 'cn'], ['109 处 — 免费', '#ktb-pass']],
+        [['抵达清单', '/tools/arrival-checklist/', 'cn'], ['109 处 — 免费', '#free-guides']],
         [['机场交通', '/tools/airport-transfer/'], ['地铁费用计算', '/tools/subway-cost-calc/'], ['实时提醒', '/alerts/']],
         [['109个验证地点', '/hub/nearby/'], ['一日路线规划', '/tools/day-route/'], ['韩语会话', '/hub/speak/']]] },
     es: { phases: ['Antes de volar', 'Al aterrizar', 'En la ciudad'],
       items: [
-        [['Lista de llegada', '/tools/arrival-checklist/', 'es'], ['109 lugares — gratis', '#ktb-pass']],
+        [['Lista de llegada', '/tools/arrival-checklist/', 'es'], ['109 lugares — gratis', '#free-guides']],
         [['Traslado del aeropuerto', '/tools/airport-transfer/'], ['Calculadora del metro', '/tools/subway-cost-calc/'], ['Alertas en vivo', '/alerts/']],
         [['109 lugares verificados', '/hub/nearby/'], ['Ruta de un día', '/tools/day-route/'], ['Frases en coreano', '/hub/speak/']]] }
   }[lang];

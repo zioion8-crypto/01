@@ -135,11 +135,11 @@
     es: 'Voto coreano \u00b7 lugar 100\u00d7100 (2026)'
   };
   var PICK100_BANNER = {
-    en: '70 of our 109 places were picked in Korea\u2019s 100\u00d7100 public vote (2026) \u2014 see which ones are open today \u2192',
-    ja: '109\u304b\u6240\u306e\u3046\u306170\u304b\u6240\u304c\u97d3\u56fd\u306e100\u00d7100\u56fd\u6c11\u6295\u7968 (2026) \u3067\u9078\u3070\u308c\u307e\u3057\u305f \u2014 \u4eca\u65e5\u958b\u3044\u3066\u3044\u308b\u5834\u6240\u3092\u898b\u308b \u2192',
-    tw: '109\u8655\u4e2d\u670970\u8655\u7372\u97d3\u570b100\u00d7100\u570b\u6c11\u6295\u7968 (2026) \u9078\u51fa \u2014 \u770b\u4eca\u5929\u54ea\u4e9b\u6709\u958b \u2192',
-    cn: '109\u5904\u4e2d\u670970\u5904\u5165\u9009\u97e9\u56fd100\u00d7100\u56fd\u6c11\u6295\u7968 (2026) \u2014 \u67e5\u770b\u4eca\u5929\u54ea\u4e9b\u5f00\u653e \u2192',
-    es: '70 de nuestros 109 lugares salieron en la votaci\u00f3n p\u00fablica coreana 100\u00d7100 (2026) \u2014 mira cu\u00e1les abren hoy \u2192'
+    en: '72 of our 109 places were picked in Korea\u2019s 100\u00d7100 public vote (2026) \u2014 see which ones are open today \u2192',
+    ja: '109\u304b\u6240\u306e\u3046\u306172\u304b\u6240\u304c\u97d3\u56fd\u306e100\u00d7100\u56fd\u6c11\u6295\u7968 (2026) \u3067\u9078\u3070\u308c\u307e\u3057\u305f \u2014 \u4eca\u65e5\u958b\u3044\u3066\u3044\u308b\u5834\u6240\u3092\u898b\u308b \u2192',
+    tw: '109\u8655\u4e2d\u670972\u8655\u7372\u97d3\u570b100\u00d7100\u570b\u6c11\u6295\u7968 (2026) \u9078\u51fa \u2014 \u770b\u4eca\u5929\u54ea\u4e9b\u6709\u958b \u2192',
+    cn: '109\u5904\u4e2d\u670972\u5904\u5165\u9009\u97e9\u56fd100\u00d7100\u56fd\u6c11\u6295\u7968 (2026) \u2014 \u67e5\u770b\u4eca\u5929\u54ea\u4e9b\u5f00\u653e \u2192',
+    es: '72 de nuestros 109 lugares salieron en la votaci\u00f3n p\u00fablica coreana 100\u00d7100 (2026) \u2014 mira cu\u00e1les abren hoy \u2192'
   };
   function pick100Label() { return PICK100_LABEL[narrativeKey()] || PICK100_LABEL.en; }
   function loadPick100() {

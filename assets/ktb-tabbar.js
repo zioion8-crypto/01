@@ -61,7 +61,7 @@
      tools. With mode 'off' (or no config loaded) the five tabs above
      render exactly as today and the pass tab never appears. */
   /* 2026-12-15 (P3-1): the fourth tab pointed at the paid Pass that ended on 2026-12-14.
-     The same slot now names the free set (#ktb-pass is the "everything is free" block on
+     The same slot now names the free set (#free-guides is the "everything is free" block on
      the home page). The four-tab layout is only used while a pass mode is on, so this
      text is the last place the word Pass could still reach a screen. */
   var TABS4 = {
@@ -134,7 +134,7 @@
     var mapHref = function () { return langPath(PATHS.map); };
     if (passOn()) {
       return [['/', null], mapHref(),
-              toolHref('/tools/'), ['/#ktb-pass', null]];
+              toolHref('/tools/'), ['/#free-guides', null]];
     }
     return [
       ['/', null],
@@ -197,7 +197,7 @@
     var h = document.location.hash;
     var idx = -1;
     if (passOn()) {
-      if (h === '#ktb-pass') idx = 3;
+      if (h === '#free-guides' || h === '#ktb-pass') idx = 3;
       else if (near) idx = 1;
       else if (tools) idx = 2;
       else if (q === '/') idx = 0;
