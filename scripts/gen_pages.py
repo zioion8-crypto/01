@@ -81,13 +81,14 @@ HUB = {
     "es": ORIGIN + "/hub/nearby/es/",
     "cn": CN_HOST + "/hub/nearby/cn/",
 }
-# The paid pack sits in the #paid-packs block of each language home.
+# The free guides block sits in the #free-guides block of each language home
+# (the #paid-packs anchor no longer exists on any home — fix 741, 2026-12-18).
 PACK = {
-    "en": ORIGIN + "/#paid-packs",
-    "ja": ORIGIN + "/ja/#paid-packs",
-    "tw": ORIGIN + "/tw/#paid-packs",
-    "es": ORIGIN + "/es/#paid-packs",
-    "cn": CN_HOST + "/#paid-packs",
+    "en": ORIGIN + "/#free-guides",
+    "ja": ORIGIN + "/ja/#free-guides",
+    "tw": ORIGIN + "/tw/#free-guides",
+    "es": ORIGIN + "/es/#free-guides",
+    "cn": CN_HOST + "/#free-guides",
 }
 HOME = {
     "en": ORIGIN + "/",
@@ -1833,8 +1834,15 @@ def closure_page(lang, path, p, alts, data, all_closure):
 # rules the live badge is computed from — so a card cannot disagree with
 # /hub/nearby/.
 # ---------------------------------------------------------------------------
-DS_VER = "20261217a"
-DS_CSS_VER = "20261217b"
+# Cache-bust token for the assets the /near/ pages load. The daily
+# sync_hub_spots.py bump moves every ?v= key in the repo to <run date>a; the
+# generator has to write the same token, or a rebuild after that bump rolls
+# the pages back to an old key (P2-NEAR-REVERT, 2026-12-19). It is derived from
+# the run date for the same reason the bump is.
+ASSET_VER = datetime.date.today().strftime("%Y%m%d") + "a"
+DS_VER = ASSET_VER
+DS_CSS_VER = ASSET_VER
+INSTALL_VER = ASSET_VER
 _HERE = os.path.dirname(os.path.abspath(__file__))
 RICH_DIR = os.path.join(_HERE, "..", "hub", "data", "rich")
 HOPEN_PATH = os.path.join(_HERE, "..", "hub", "data", "home-open.json")
@@ -1888,6 +1896,35 @@ DS_T = {
 }
 
 LANG_LABEL = {"en": "EN", "ja": "日本語", "tw": "繁體", "cn": "简体", "es": "Español"}
+
+# 「Before you go」 aside under the feed (2026-12-18 15:20, fix 741 Track A).
+# Three free next steps after the list: stays and bookings, airport transport,
+# and the full 109-place map. It lives in the generator so the 04:10 rebuild
+# keeps it (it was hand-patched into the HTML once and lost on the next build).
+# The cn links are the live cn-host paths, verbatim from the 12-18 build.
+NEXT_STEP = {
+    "en": ('<aside class="ktb-next-step" aria-label="Before you go"><h3>Before you go</h3>'
+           '<ul><li><a href="/hub/booking/">Compare stays & bookings</a></li>'
+           '<li><a href="/tools/airport-transfer/">Airport transport</a></li>'
+           '<li><a href="/hub/nearby/">See all 109 places on the map</a></li></ul></aside>'),
+    "ja": ('<aside class="ktb-next-step" aria-label="出かける前にまとめて確認">'
+           '<h3>出かける前にまとめて確認</h3>'
+           '<ul><li><a href="/hub/booking/ja/">宿泊・予約を比較</a></li>'
+           '<li><a href="/ja/tools/airport-transfer/">空港からの交通</a></li>'
+           '<li><a href="/hub/nearby/ja/">109か所すべてを地図で見る</a></li></ul></aside>'),
+    "tw": ('<aside class="ktb-next-step" aria-label="出發前一起確認"><h3>出發前一起確認</h3>'
+           '<ul><li><a href="/hub/booking/tw/">比較住宿與預訂</a></li>'
+           '<li><a href="/tw/tools/airport-transfer/">機場交通</a></li>'
+           '<li><a href="/hub/nearby/tw/">在地圖上查看全部109個地點</a></li></ul></aside>'),
+    "cn": ('<aside class="ktb-next-step" aria-label="出发前一起确认"><h3>出发前一起确认</h3>'
+           '<ul><li><a href="https://cn.koreatravelbible.com/hub/booking/cn/">比较住宿与预订</a></li>'
+           '<li><a href="https://cn.koreatravelbible.com/airport-transfer/">机场交通</a></li>'
+           '<li><a href="/hub/nearby/cn/">在地图上查看全部109个地点</a></li></ul></aside>'),
+    "es": ('<aside class="ktb-next-step" aria-label="Antes de salir"><h3>Antes de salir</h3>'
+           '<ul><li><a href="/hub/booking/es/">Comparar alojamiento y reservas</a></li>'
+           '<li><a href="/es/tools/airport-transfer/">Transporte al aeropuerto</a></li>'
+           '<li><a href="/hub/nearby/es/">Ver los 109 lugares en el mapa</a></li></ul></aside>'),
+}
 
 HEART_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
              '<path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 '
@@ -1963,11 +2000,13 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 %(prose)s
 <a class="ds-cta" href="%(hub)s">%(cta)s</a>
 <a class="ds-cta ds-cta--ghost" href="%(hub)s">%(cta2)s</a>
+%(aside)s
 <p class="ds-foot"><a href="%(pack)s">%(packline)s</a></p>
 """ % dict(home=E(HOME[lang]), logo=E(logo), brand=E(BRAND[lang]), langbar=langbar,
            idx=E(BASE[lang] + "/near/"), idx_lbl=E(idx_lbl or STR_EXTRA[lang]["near"]),
            hero=hero, feed=feed, prose=prose, hub=E(HUB[lang]), cta=E(t["cta"]),
-           cta2=E(t["cta2"]), pack=E(PACK[lang]), packline=E(t["pack"]))
+           cta2=E(t["cta2"]), aside=NEXT_STEP[lang], pack=E(PACK[lang]),
+           packline=E(t["pack"]))
     return ("""<!doctype html><html lang="%s"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fff7f2">
@@ -1978,8 +2017,8 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 %s%s
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=%s">%s
-<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=20261217a" defer></script></body></html>"""
-            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, man, apptitle, body))
+<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s"></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=%s" defer></script></body></html>"""
+            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, man, apptitle, INSTALL_VER, body, INSTALL_VER))
 
 
 def ds_stats(lang, n, n_solo):
@@ -2463,17 +2502,19 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
 <link rel="canonical" href="%s">%s
 %s
 <style>%s</style>
-<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
+<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s"></head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
 <h1>%s</h1><p class="lead">%s</p>
 %s
 %s
-<script src="/assets/ktb-install.js?v=20261217a" defer></script></body></html>""" % (
+<script src="/assets/ktb-install.js?v=%s" defer></script>%s
+</body></html>""" % (
         HREFLANG[lang], E(t["title"]), E(t["title"]), lang,
         E(t["desc"].format(np=npages, n=n_places, d=d)),
         E(t["desc"].format(np=npages, n=n_places, d=d)), url, alts, ld, CSS_BASE, man, apptitle,
+        INSTALL_VER,
         E(HOME[lang]), E(BRAND[lang]), E(ac["idx"]), E(t["h1"]),
         E(t["lead"].format(np=npages, n=n_places, d=d)),
-        top + "".join(secs), bottom)
+        top + "".join(secs), bottom, INSTALL_VER, NEXT_STEP[lang])
 
 
 def sitemap(urls, lastmod):
