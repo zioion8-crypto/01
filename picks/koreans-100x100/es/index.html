@@ -209,8 +209,8 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
     return false;
   }
   Promise.all([
-    fetch('/hub/data/spots.json?v=20261217b').then(function (r) { return r.json(); }),
-    fetch('/hub/data/home-open.json?v=20261217b').then(function (r) { return r.json(); })
+    fetch('/hub/data/spots.json?v=20261219a').then(function (r) { return r.json(); }),
+    fetch('/hub/data/home-open.json?v=20261219a').then(function (r) { return r.json(); })
   ]).then(function (res) {
     var byNo = {}, open = {};
     (res[0].spots || []).forEach(function (s) { byNo[s.no] = s; });

@@ -1,8 +1,8 @@
 {
  "meta": {
   "title": "Korea Travel Bible — today's live changes in Seoul",
-  "updated": "2026-12-18",
-  "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 18 Dec: the issue turned over — no place of the checked 109 carries a regular closing day on Friday and nothing in the list is shut today; #51 Seoul Brewery Seongsu opened again at 12:00 this afternoon after Thursday's private full-building rental (#12:00-24:00, the brewery's own December notice, the live notice and the place pass of 03:15-03:46 agree), so its one-day row came out. Today is the Asiana switch day: OZ is KE from today and award tickets, upgrades, Cash & Miles and e-coupons cannot be issued until 14:00 on 18 December, so that row shows for its last day. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 have no single operator and stay on their own weekly date); no hours or menu-price change against the 17th. Seoul is dry all day: mostly clear before dawn, partly cloudy through the afternoon, -3/4 °C with no precipitation, cloudy overnight.",
+  "updated": "2026-12-19",
+  "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 19 Dec: the issue turned over — no place of the checked 109 carries a regular closing day on Saturday and nothing in the list is shut today; #53 Jinju-jip's Kakao panel shows a Christmas Day (25 Dec) closing, and that day is now in the closing-day ledger so the 25 Dec date filter shuts it. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 have no single operator and stay on their own weekly date); no hours or menu-price change against the 18th. Seoul is dry all day: mostly clear before dawn, partly cloudy through the morning, -5/1 °C with no precipitation, cloudy overnight.",
   "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
   "rules": [
    "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
    "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
    "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
   ],
-  "issueChecked": "2026-12-18 04:19 KST"
+  "issueChecked": "2026-12-19 04:16 KST"
  },
  "freshness": {
   "id": "checked",
@@ -103,55 +103,6 @@
    }
   },
   {
-   "id": "asiana-korean-air-2026-12-17",
-   "priority": 1,
-   "from": "2026-12-13",
-   "to": "2026-12-18",
-   "href": {
-    "en": "/en/alerts/",
-    "ja": "/ja/alerts/",
-    "tw": "/tw/alerts/",
-    "cn": "/cn/alerts/",
-    "es": "/es/alerts/"
-   },
-   "linkText": {
-    "en": "what changes on 17 December",
-    "ja": "12月17日に何が変わるか",
-    "tw": "12月17日會變什麼",
-    "cn": "12月17日会变什么",
-    "es": "qué cambia el 17 de diciembre"
-   },
-   "source": "Korean Air notices of 1 and 4 Dec 2026 (maintenance windows, KST), Asiana Club notice, Jin Air notice of 9 Dec 2026 (Incheon T2 check-in rows), Yonhap (13 Dec) for the 17 Dec OZ to KE switch; the mileage deadlines of 16 Dec 18:00 passed as published, and the 03:16-03:26 KST pass on 17 December confirmed the switch day itself with no new notice against it.",
-   "when": {
-    "en": "17-18 Dec",
-    "ja": "12/17〜18",
-    "tw": "12/17–18",
-    "cn": "12/17–18",
-    "es": "17-18 dic"
-   },
-   "brief": {
-    "en": "Asiana → Korean Air today · awards paused to 18 Dec",
-    "ja": "アシアナ→大韓航空 本日統合・特典は18日14時まで発行停止",
-    "tw": "韓亞→大韓航空 今日合併・酬賓票 18 日 14:00 前停開",
-    "cn": "韩亚→大韩航空 今日合并 · 奖励票 18 日 14:00 前停开",
-    "es": "Asiana → Korean Air hoy · premios en pausa hasta el 18"
-   },
-   "title": {
-    "en": "Asiana is Korean Air from today: award tickets and upgrades pause until 18 December",
-    "ja": "アシアナ航空は本日から大韓航空に：特典航空券と座席アップグレードは18日14時まで発行停止",
-    "tw": "韓亞航空今日起成為大韓航空：酬賓機票與升等至 18 日 14:00 停止開立",
-    "cn": "韩亚航空今日起成为大韩航空：奖励机票与升舱至 18 日 14:00 停止开具",
-    "es": "Asiana es Korean Air desde hoy: los billetes premio y los upgrades se pausan hasta el 18 de diciembre"
-   },
-   "text": {
-    "en": "The flight numbers turn from OZ to KE on 17 December, and from 00:00 that day to 14:00 on 18 December - 38 hours - award tickets, seat upgrades, Cash & Miles and Asiana e-coupons cannot be issued; tickets already issued and add-ons already bought still fly. Family mileage pooling and missing-mileage claims closed on 16 December at 18:00, and Star Alliance membership ended at 23:59 that night. At Incheon T2, Jin Air check-in moves from row E to row J, with self bag drop from F to L.",
-    "ja": "12月17日に便名がOZからKEに変わり、同日00:00から12月18日14:00までの38時間、特典航空券・座席アップグレード・Cash & Miles・アシアナ電子クーポンは発行できません（発券済みの航空券と購入済みの付加サービスは有効）。家族マイルの合算と事後登録の申請は12月16日18:00で終了し、スターアライアンス会員資格も同日23:59で終わりました。仁川T2ではジンエアーのチェックインがE列からJ列へ、セルフバゲッジドロップがFからLへ移ります。",
-    "tw": "12 月 17 日起航班號由 OZ 改為 KE，自當日 00:00 至 12 月 18 日 14:00 的 38 小時內，酬賓機票、座位升等、Cash & Miles 與韓亞電子優惠券皆無法開立（已開立的機票與已購買的加值服務照常有效）。家族哩程合併與補登申請已於 12 月 16 日 18:00 截止，星空聯盟會籍也於當晚 23:59 結束。仁川 T2 的真航空報到櫃檯由 E 排移至 J 排，自助行李託運由 F 移至 L。",
-    "cn": "12 月 17 日起航班号由 OZ 改为 KE，自当日 00:00 至 12 月 18 日 14:00 的 38 小时内，奖励机票、座位升舱、Cash & Miles 与韩亚电子优惠券均无法开具（已开具的机票与已购买的附加服务照常有效）。家庭里程合并与补登申请已于 12 月 16 日 18:00 截止，星空联盟会籍也于当晚 23:59 结束。仁川 T2 真航空报到柜台由 E 排移至 J 排，自助行李托运由 F 移至 L。",
-    "es": "Los números de vuelo pasan de OZ a KE el 17 de diciembre y, desde las 00:00 de ese día hasta las 14:00 del 18 de diciembre -38 horas-, no se pueden emitir billetes premio, upgrades de asiento, Cash & Miles ni e-coupons de Asiana; los billetes ya emitidos y los extras ya comprados siguen volando. La suma de millas familiares y las reclamaciones de millas cerraron el 16 de diciembre a las 18:00, y la membresía de Star Alliance terminó a las 23:59 de esa noche. En Incheon T2 el check-in de Jin Air pasa de la fila E a la J y el autoservicio de equipaje de F a L."
-   }
-  },
-  {
    "id": "christmas-day-seoul-2026-12-25",
    "priority": 2,
    "from": "2026-12-15",
@@ -170,7 +121,7 @@
     "cn": "12/25 开放的地点",
     "es": "qué abre el 25 dic"
    },
-   "source": "hub/data/holiday-open.json — the operator-published holiday status (palace rule from royal.khs.go.kr, checked 2026-12-09; each other place from its own notice) rendered into /near/seoul/seoul-open-christmas/ and its four language twins, all stamped checked 2026-12-15 by the 04:10 KST place pass. The page lists 18 Seoul places that publish 25 Dec 2026 as an opening day, and no place in the checked 109 publishes 25 Dec as a closing day.",
+   "source": "hub/data/holiday-open.json — the operator-published holiday status (palace rule from royal.khs.go.kr, checked 2026-12-09; each other place from its own notice) rendered into /near/seoul/seoul-open-christmas/ and its four language twins, all stamped checked 2026-12-19 by the 04:10 KST place pass. The page lists 18 Seoul places that publish 25 Dec 2026 as an opening day, and one place in the checked list, #53 Jinju-jip, lists 25 Dec as a closing day (its Kakao place panel, place.map.kakao.com/8094563, re-read 2026-12-19; added to the closing-day ledger and holiday-open.json the same morning).",
    "when": {
     "en": "25 Dec",
     "ja": "12/25",
@@ -193,11 +144,11 @@
     "es": "Navidad en Seúl: 18 lugares publican el 25 de diciembre como día abierto"
    },
    "text": {
-    "en": "The palaces open on the palace rule and the markets and shops on their own notice, and nothing in the checked 109 lists 25 December 2026 as a closing day. Hours, the queue and how to pay are on each card — the Christmas list is free and needs no account.",
-    "ja": "宮殿は宮殿ルール、市場や店は各店の告知どおりに営業し、確認済み109か所のうち12月25日を休業日としている場所はありません。営業時間・待ち時間・支払い方法は各カードにあります。クリスマス一覧は無料で登録も不要です。",
-    "tw": "宮殿依宮殿規則開放，市場與店家依各自公告營業；已核對的 109 處中，沒有任何一處把 2026 年 12 月 25 日列為公休日。營業時間、排隊與付款方式都在各卡片上，聖誕清單免費、不用註冊。",
-    "cn": "宫殿按宫殿规则开放，市场和店家按各自公告营业；已核对的 109 处中，没有任何一处把 2026 年 12 月 25 日列为闭馆日。营业时间、排队和付款方式都在各卡片上，圣诞清单免费、不用注册。",
-    "es": "Los palacios abren por la regla de palacios y los mercados y tiendas por su propio aviso, y ninguno de los 109 lugares comprobados marca el 25 de diciembre de 2026 como día de cierre. El horario, la cola y cómo pagar están en cada tarjeta; la lista de Navidad es gratis y sin cuenta."
+    "en": "The palaces open on the palace rule and the markets and shops on their own notice, and one place in the checked list, Jinju-jip, lists 25 December 2026 as a closing day. Hours, the queue and how to pay are on each card — the Christmas list is free and needs no account.",
+    "ja": "宮殿は宮殿ルール、市場や店は各店の告知どおりに営業し、確認済み109か所のうち晋州家1か所が12月25日を休業日としています。営業時間・待ち時間・支払い方法は各カードにあります。クリスマス一覧は無料で登録も不要です。",
+    "tw": "宮殿依宮殿規則開放，市場與店家依各自公告營業；已核對的 109 處中，有 1 處（晉州家）把 2026 年 12 月 25 日列為公休日。營業時間、排隊與付款方式都在各卡片上，聖誕清單免費、不用註冊。",
+    "cn": "宫殿按宫殿规则开放，市场和店家按各自公告营业；已核对的 109 处中，有 1 处（晋州家）把 2026 年 12 月 25 日列为公休日。营业时间、排队和付款方式都在各卡片上，圣诞清单免费、不用注册。",
+    "es": "Los palacios abren por la regla de palacios y los mercados y tiendas por su propio aviso, y uno de los 109 lugares comprobados, Jinju-jip, marca el 25 de diciembre de 2026 como día de cierre. El horario, la cola y cómo pagar están en cada tarjeta; la lista de Navidad es gratis y sin cuenta."
    }
   },
   {
@@ -496,15 +447,15 @@
   }
  ],
  "weather": {
-  "for": "2026-12-18",
-  "fetched": "2026-12-18T04:20+09:00",
+  "for": "2026-12-19",
+  "fetched": "2026-12-19T04:16+09:00",
   "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
   "today": {
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "condition": "Partly Cloudy",
    "icon": "⛅",
-   "high": 4,
-   "low": -3,
+   "high": 1,
+   "low": -5,
    "word": {
     "en": "partly cloudy",
     "ja": "晴れ時々くもり",
@@ -514,17 +465,17 @@
    }
   },
   "tomorrow": {
-   "date": "2026-12-19",
-   "condition": "Cloudy",
-   "icon": "☁️",
+   "date": "2026-12-20",
+   "condition": "Partly Cloudy",
+   "icon": "⛅",
    "high": 1,
-   "low": -5,
+   "low": -7,
    "word": {
-    "en": "cloudy",
-    "ja": "くもり",
-    "tw": "陰天",
-    "cn": "阴天",
-    "es": "nublado"
+    "en": "partly cloudy",
+    "ja": "晴れ時々くもり",
+    "tw": "多雲時晴",
+    "cn": "多云间晴",
+    "es": "parcialmente nublado"
    }
   }
  }

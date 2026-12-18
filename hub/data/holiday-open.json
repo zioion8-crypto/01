@@ -176,6 +176,12 @@
     "url": "https://www.jeju.go.kr/",
     "checked": "2026-12-07",
     "say": "Closed the first and third Wednesday of each month."
+   },
+   "kakao": {
+    "name": "Kakao Map — Jinju-jip place panel, carried in spot-closures.json #53",
+    "url": "https://place.map.kakao.com/8094563",
+    "checked": "2026-12-19",
+    "say": "The place's own Kakao listing marks Christmas Day, 25 December 2026, as a closing day."
    }
   }
  },
@@ -235,6 +241,8 @@
   "35": {"rank": 4, "src": "seongsan",
          "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "open", "why": "not_closing_day"}}},
   "96": {"rank": 5, "src": "manjanggul",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "open", "why": "not_closing_day"}}}
+         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "open", "why": "not_closing_day"}}},
+  "53": {"rank": 1, "src": "kakao",
+         "h": {"christmas": {"st": "closed", "why": "published"}}}
  }
 }

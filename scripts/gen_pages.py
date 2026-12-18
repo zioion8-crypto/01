@@ -1107,6 +1107,7 @@ HCOPY = {
         lead="Each place below is open that day on its operator's own word — the palace rule for the palaces, the operator's own notice for everything else. {closed_lead}",
         lead_np="Each place below is open that day on its operator's own notice — open all year, published holiday hours, or a closing-day list that leaves the date out. {closed_lead}",
         closed_lead="{k} places in the same checked list publish {date} as a closed day; they are at the end.",
+        closed_lead_one="1 place in the same checked list publishes {date} as a closed day; it is at the end.",
         closed_lead_none="No place in the same checked list publishes {date} as a closed day.",
         open_h="Open on {date}", closed_h="Closed on {date}",
         why={"palace": "Palace rule: opens on public holidays",
@@ -1138,6 +1139,7 @@ HCOPY = {
         lead="以下はすべて、その日に開くと運営者自身が公表している場所です。王宮は宮殿ルール、それ以外は各運営者の告知に従います。{closed_lead}",
         lead_np="以下はすべて、その日に開くと各運営者が公表している場所です（年中無休・祝日営業・休館日に該当せず）。{closed_lead}",
         closed_lead="同じ確認済みリストのうち{k}か所が{date}を休みと公表しており、末尾に載せています。",
+        closed_lead_one="同じ確認済みリストのうち1か所が{date}を休みと公表しており、末尾に載せています。",
         closed_lead_none="同じリストに{date}を休みとする場所はありません。",
         open_h="{date}に開いている場所", closed_h="{date}に休みの場所",
         why={"palace": "宮殿ルール：祝日は開館",
@@ -1169,6 +1171,7 @@ HCOPY = {
         lead="以下每一處都是業者自己公告當天開放：宮殿依宮殿規則開門，其餘依各業者的公告。{closed_lead}",
         lead_np="以下每一處都是業者公告當天開放：全年無休、假日營業，或這天不在其休館日。{closed_lead}",
         closed_lead="同一份已查證清單中有{k}處公告{date}休息，列在最後。",
+        closed_lead_one="同一份已查證清單中有1處公告{date}休息，列在最後。",
         closed_lead_none="同一份清單裡沒有地點把{date}列為休息日。",
         open_h="{date}開放的地點", closed_h="{date}休息的地點",
         why={"palace": "宮殿規則：國定假日開門",
@@ -1200,6 +1203,7 @@ HCOPY = {
         lead="以下每个地点都是运营方自己公告当天开放：宫殿按宫殿规则开门，其余按各运营方的公告。{closed_lead}",
         lead_np="以下每个地点都是运营方公告当天开放：全年无休、假日营业，或这一天不在其闭馆日。{closed_lead}",
         closed_lead="同一份已核实清单中有{k}个公告{date}闭馆，列在最后。",
+        closed_lead_one="同一份已核实清单中有1个公告{date}闭馆，列在最后。",
         closed_lead_none="同一份清单里没有地点把{date}列为闭馆日。",
         open_h="{date}开放的地点", closed_h="{date}闭馆的地点",
         why={"palace": "宫殿规则：公休日开门",
@@ -1231,6 +1235,7 @@ HCOPY = {
         lead="Cada lugar de la lista está abierto ese día según su propio operador: la regla palaciega para los palacios y el aviso del operador para el resto. {closed_lead}",
         lead_np="Cada lugar está abierto según el aviso de su operador: todo el año, horario de festivo, o una lista de cierre que no incluye esta fecha. {closed_lead}",
         closed_lead="{k} lugares de la misma lista publican el {date} como cierre; están al final.",
+        closed_lead_one="1 lugar de la misma lista publica el {date} como cierre; está al final.",
         closed_lead_none="Ningún lugar de la misma lista publica el {date} como cierre.",
         open_h="Abierto el {date}", closed_h="Cerrado el {date}",
         why={"palace": "Regla palaciega: abre en festivo",
@@ -1363,7 +1368,7 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
     palaces = [(_s.get(NAMEKEY[lang]) or _s["en"]) for _r, _s, _st, _e in p["opens"]
                if _st.get("why") == "palace"]
     lead = (c["lead"] if palaces else c["lead_np"]).format(
-        closed_lead=(c["closed_lead"] if k else c["closed_lead_none"]).format(**fill))
+        closed_lead=(c["closed_lead_one"] if k == 1 else c["closed_lead"] if k else c["closed_lead_none"]).format(**fill))
 
     def src_of(e):
         return ((hopen.get("meta") or {}).get("sources") or {}).get(e.get("src"), {}).get("name") or e.get("src")
