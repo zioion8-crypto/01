@@ -209,7 +209,7 @@ def main():
     city_total = collections.Counter(s["city"] for s in spots)
     city_picked = collections.Counter(by_no[n]["city"] for n in picked)
     notice_nos = [int(n) for n, v in sorted(status["spots"].items(), key=lambda kv: int(kv[0]))
-                  if v["status"] == "notice"][:3]
+                  if v["status"] == "notice"]
     facts = {
         "date": status["meta"]["updated"],
         "total": total, "checked": checked, "weekly": total - checked,

@@ -2932,7 +2932,7 @@ for _lg, _fields in DAY_COPY.items():
             _p[_key] = _value
 
 # ---------------------------------------------------------------- 2026-12-16
-# The e-Arrival Card portal went down for maintenance on 14 December (21:30) and
+# The e-Arrival Card portal went down for maintenance on 14 December (22:30) and
 # stays down to 6 January 2027, so the online arrival card cannot be filed and the
 # paper card is back. The notice sits under the status block on every edition, in
 # each language, and keeps today's stamp. There is no official link between this
@@ -2954,7 +2954,7 @@ EAC_NOTICE = {
         'the day you fly: the dates can move.'),
     'ja': (
         '電子入国申告（e-Arrival Card）は2027年1月6日まで停止中 — 紙のカードで入国',
-        '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日21:30（韓国時間）からメンテナンスで閉じています（時間は状況により変動することがあります）。'
+        '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日22:30（韓国時間）からメンテナンスで閉じています（時間は状況により変動することがあります）。'
         '2027年1月6日に再開します。この期間はオンラインで'
         '入国申告を出せないため、1月6日より前に到着する人は機内か空港で紙の入国申告書を'
         '記入します。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号の3つ。'
@@ -2965,7 +2965,7 @@ EAC_NOTICE = {
         '動くことがあります）。'),
     'tw': (
         '電子入境卡暫停至 2027 年 1 月 6 日 — 改填紙本入境卡',
-        '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系統維護（韓國時間，時間可能變動），'
+        '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系統維護（韓國時間，時間可能變動），'
         '2027 年 1 月 6 日重新開放。這段期間無法線上提交電子入境卡，'
         '所以 1 月 6 日前落地的人要在飛機上或機場填寫紙本入境申報表。請準備三樣：'
         '一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或韓國居留卡的人兩種'
@@ -2974,7 +2974,7 @@ EAC_NOTICE = {
         '12 月 31 日的臨時豁免。出發當天請再確認入口網站，日期可能調整。'),
     'cn': (
         '电子入境卡暂停至 2027 年 1 月 6 日 — 改填纸本入境卡',
-        '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系统维护（韩国时间，时间可能变动），'
+        '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系统维护（韩国时间，时间可能变动），'
         '2027 年 1 月 6 日重新开放。这段时间无法在线提交电子入境卡，'
         '所以 1 月 6 日前落地的人要在飞机上或机场填写纸本入境申报表。请准备三样：'
         '一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或韩国居留卡的人两种'

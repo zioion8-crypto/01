@@ -72,13 +72,13 @@
     "cn": "改填纸本要准备的东西",
     "es": "qué llevar en su lugar"
    },
-   "source": "e-arrivalcard.go.kr first-screen notice, re-read in a browser 2026-12-17: EAC homepage under system maintenance 2026-12-14(Mon) 21:30 ~ 2027-01-06(Wed) KST (Korean notice; the time may change), paper arrival card on board or on arrival; the English notice gives no hour. Exemptions (valid K-ETA, residence card) and the SES gate caveat cross-checked with JAL Gimpo (updated 2026-12-15) and NOE (2026-12-15). No official link to the 14 December K-ETA portal breach is claimed.",
+   "source": "e-arrivalcard.go.kr first-screen notice, re-read in a browser 2026-12-17: EAC homepage under system maintenance 2026-12-14(Mon) 22:30 ~ 2027-01-06(Wed) KST (Korean notice; the time may change), paper arrival card on board or on arrival; the English notice gives no hour. Exemptions (valid K-ETA, residence card) and the SES gate caveat cross-checked with JAL Gimpo (updated 2026-12-15) and NOE (2026-12-15). No official link to the 14 December K-ETA portal breach is claimed.",
    "when": {
-    "en": "14 Dec 2026 21:30 – 6 Jan 2027",
-    "ja": "2026年12月14日21:30〜2027年1月6日",
-    "tw": "2026 年 12 月 14 日 21:30 – 2027 年 1 月 6 日",
-    "cn": "2026 年 12 月 14 日 21:30 – 2027 年 1 月 6 日",
-    "es": "14 dic 2026 21:30 – 6 ene 2027"
+    "en": "14 Dec 2026 22:30 – 6 Jan 2027",
+    "ja": "2026年12月14日22:30〜2027年1月6日",
+    "tw": "2026 年 12 月 14 日 22:30 – 2027 年 1 月 6 日",
+    "cn": "2026 年 12 月 14 日 22:30 – 2027 年 1 月 6 日",
+    "es": "14 dic 2026 22:30 – 6 ene 2027"
    },
    "brief": {
     "en": "e-Arrival Card offline · paper card until 6 Jan",
@@ -95,11 +95,11 @@
     "es": "La tarjeta de llegada no se puede enviar en línea hasta el 6 de enero de 2027 — vuelve el papel"
    },
    "text": {
-    "en": "The official portal closed for maintenance at 21:30 on 14 December (Korea time; the schedule may change) and reopens on 6 January 2027. Landing before then, you write the paper arrival card on the plane or at the airport: bring a pen, your accommodation address in Korean or English, and a phone number. A valid K-ETA or a residence card needs neither form; an SES automatic-gate registration usually covers it, but you write the paper card if the gate sends you to a staffed desk or on a new registration's first entry. The K-ETA and its exemption to 31 December 2027 are unchanged.",
-    "ja": "公式ポータルは12月14日21:30（韓国時間）にメンテナンスで閉じています（時間は変動することがあります）。2027年1月6日に再開します。それより前に着く人は機内か空港で紙の入国申告書を書きます。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号の3つ。有効な K-ETA か居留カードがあればどちらの書式も不要です。SES 自動ゲートの登録者は通常不要ですが、有人窓口に回されたときや新しい登録での初回入国は紙が必要です。K-ETA と2027年12月31日までの一時免除は変わりません。",
-    "tw": "官方入口網站 12 月 14 日 21:30（韓國時間）起維護（時間可能變動），2027 年 1 月 6 日重開。在那之前落地的人要在機上或機場填寫紙本入境申報表：帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或居留卡的人兩種表格都不需要；SES 自動通關登錄者通常也不需要，但被引導到人工櫃檯或新登錄後的首次入境要填紙本。K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免不變。",
-    "cn": "官方网站 12 月 14 日 21:30（韩国时间）起维护（时间可能变动），2027 年 1 月 6 日重开。在那之前落地的人要在机上或机场填写纸本入境申报表：带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或居留卡的人两种表格都不需要；SES 自动通关登记者通常也不需要，但被引导到人工柜台或新登记后的首次入境要填纸本。K-ETA 制度与到 2027 年 12 月 31 日的临时豁免不变。",
-    "es": "El portal oficial cerró por mantenimiento a las 21:30 del 14 de diciembre (hora de Corea; el horario puede variar) y reabre el 6 de enero de 2027. Si aterrizas antes, rellena la tarjeta en papel en el avión o en el aeropuerto: bolígrafo, dirección del alojamiento en coreano o inglés, y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen de ambos formularios; el registro SES suele eximir también, pero se rellena el papel si te envían a una ventanilla atendida o en la primera entrada con un registro nuevo. La K-ETA y la exención hasta el 31 de diciembre de 2027 no cambian."
+    "en": "The official portal closed for maintenance at 22:30 on 14 December (Korea time; the schedule may change) and reopens on 6 January 2027. Landing before then, you write the paper arrival card on the plane or at the airport: bring a pen, your accommodation address in Korean or English, and a phone number. A valid K-ETA or a residence card needs neither form; an SES automatic-gate registration usually covers it, but you write the paper card if the gate sends you to a staffed desk or on a new registration's first entry. The K-ETA and its exemption to 31 December 2027 are unchanged.",
+    "ja": "公式ポータルは12月14日22:30（韓国時間）にメンテナンスで閉じています（時間は変動することがあります）。2027年1月6日に再開します。それより前に着く人は機内か空港で紙の入国申告書を書きます。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号の3つ。有効な K-ETA か居留カードがあればどちらの書式も不要です。SES 自動ゲートの登録者は通常不要ですが、有人窓口に回されたときや新しい登録での初回入国は紙が必要です。K-ETA と2027年12月31日までの一時免除は変わりません。",
+    "tw": "官方入口網站 12 月 14 日 22:30（韓國時間）起維護（時間可能變動），2027 年 1 月 6 日重開。在那之前落地的人要在機上或機場填寫紙本入境申報表：帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或居留卡的人兩種表格都不需要；SES 自動通關登錄者通常也不需要，但被引導到人工櫃檯或新登錄後的首次入境要填紙本。K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免不變。",
+    "cn": "官方网站 12 月 14 日 22:30（韩国时间）起维护（时间可能变动），2027 年 1 月 6 日重开。在那之前落地的人要在机上或机场填写纸本入境申报表：带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或居留卡的人两种表格都不需要；SES 自动通关登记者通常也不需要，但被引导到人工柜台或新登记后的首次入境要填纸本。K-ETA 制度与到 2027 年 12 月 31 日的临时豁免不变。",
+    "es": "El portal oficial cerró por mantenimiento a las 22:30 del 14 de diciembre (hora de Corea; el horario puede variar) y reabre el 6 de enero de 2027. Si aterrizas antes, rellena la tarjeta en papel en el avión o en el aeropuerto: bolígrafo, dirección del alojamiento en coreano o inglés, y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen de ambos formularios; el registro SES suele eximir también, pero se rellena el papel si te envían a una ventanilla atendida o en la primera entrada con un registro nuevo. La K-ETA y la exención hasta el 31 de diciembre de 2027 no cambian."
    },
    "spotNo": null
   },
