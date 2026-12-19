@@ -444,6 +444,25 @@ window.ktsShare=function(el){var m=msg(el);
 </style>
 <div class="ktb-pers-body"><div class="ktb-prow" id="p-first"><p class="ktb-prow-t"><b>First time here?</b> Airport to city, which transit card actually pays off, and the whole first day in the order you walk it.</p><p class="ktb-prow-l"><a href="/en/arrival/">Airport → city: fares, AREX, last train</a><a data-lang="en" href="/tools/subway-cost-calc/">Transit card calculator</a><a href="/hub/nearby/?course=day1#day1">Seoul day 1 — 7 stops, free</a></p></div><div class="ktb-prow" id="p-solo"><p class="ktb-prow-t"><b>Travelling solo?</b> The six Korean lines you can show, the pharmacy card by symptom, and what to do when you land after the last train.</p><p class="ktb-prow-l"><a data-lang="en" href="/hub/speak/">Six emergency lines</a><a data-lang="en" href="/tools/order-card/">Pharmacy &amp; order cards</a><a data-lang="en" href="/tools/night-arrival/">Landing after the last train</a></p></div><div class="ktb-prow" id="p-return"><p class="ktb-prow-t"><b>Been before?</b> What changed today, where to go when your place is shut, and the Busan and Jeju entries — free in full.</p><p class="ktb-prow-l"><a href="/alerts/">Today's changes</a><a href="/near/">Something shut? Nearby alternatives</a><a href="/free/">Busan &amp; Jeju — free in full</a><a href="/#free-guides">The 109-pin map file (.kml, free)</a></p></div></div>
 <!-- KTB-P2:FEED-START · 4:5 사진 카드 + 저장→동선 -->
+<!-- KTB-EXT-TRENDING:START (751: external search rankings only; empty/stale = hidden) -->
+<section id="ktb-ext-trending" hidden style="max-width:1100px;margin:18px auto;padding:0 16px"></section>
+<script>
+(function(){var p=location.pathname,m=p.indexOf('/ja/')==0?'ja':p.indexOf('/tw/')==0?'tw':p.indexOf('/cn/')==0?'cn':p.indexOf('/es/')==0?'es':'en';
+var T={en:'Trending in searches',ja:'今週、検索でよく見かけた場所',tw:'本週搜尋熱度最高的地方',cn:'本周搜索热度最高的地方',es:'Lo más buscado'};
+fetch('/hub/data/external-trending.json').then(function(r){return r.json()}).then(function(d){
+if(!d.meta||Date.now()-new Date(d.meta.updatedAt).getTime()>48*3600*1000)return;
+var mk=(d.markets||{})[m];if(!mk||!mk.spots||!mk.spots.length)return;
+var esc=function(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var h='<h2 style="font-size:22px;margin:8px 0 12px">'+esc(T[m])+'</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">';
+mk.spots.forEach(function(s){var name=(s.name&&(s.name[m]||s.name.en))||('#'+s.no);
+h+='<a href="/hub/nearby/#spot-'+s.no+'" style="text-decoration:none;color:inherit;border:1px solid #eee;border-radius:16px;overflow:hidden;background:#fff">'
++(s.photoUrl?'<img src="'+esc(s.photoUrl)+'" alt="" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">':'')
++'<span style="display:block;padding:10px 12px"><strong style="font-size:16px;line-height:1.35">'+esc(name)+'</strong>'
++'<small style="display:block;margin-top:6px;color:#666;font-size:13px;line-height:1.4">'+esc(s.source)+' '+esc(s.geo)+' · '+esc(s.period)+' · “'+esc(s.term)+'” #'+s.termRank+'</small></span></a>'});
+var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hidden=false;
+}).catch(function(){});})();
+</script>
+<!-- KTB-EXT-TRENDING:END -->
 <section class="ktb-feed" data-cols="2" aria-label="Solo-friendly &amp;amp; open now">
   <div class="ktb-feed-head">
     <div><h2>Solo-friendly &amp; open now</h2><p>109 places · all open free<span data-p2-solonote hidden> · Showing the places one person can order at.</span></p></div>

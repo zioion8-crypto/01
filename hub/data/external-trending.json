@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "updatedAt": "2026-12-19T12:48:07+09:00",
+  "asOf": "2026-12-18",
+  "window": "daily",
+  "sources": [
+   "google_trends_rss"
+  ],
+  "rule": "External public search rankings only. No GA4, saves, clicks or any KTB internal data. Empty spots = section hidden."
+ },
+ "markets": {
+  "en": {
+   "window": "weekly",
+   "period": "2026-12-12..2026-12-18",
+   "spots": []
+  },
+  "ja": {
+   "window": "weekly",
+   "period": "2026-12-12..2026-12-18",
+   "spots": []
+  },
+  "tw": {
+   "window": "weekly",
+   "period": "2026-12-12..2026-12-18",
+   "spots": []
+  },
+  "es": {
+   "window": "weekly",
+   "period": "2026-12-12..2026-12-18",
+   "spots": []
+  },
+  "cn": {
+   "window": "weekly",
+   "period": "2026-12-12..2026-12-18",
+   "spots": []
+  }
+ }
+}

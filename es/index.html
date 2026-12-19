@@ -484,6 +484,25 @@ window.ktsShare=function(el){var m=msg(el);
 </style>
 <div class="ktb-pers-body"><div class="ktb-prow" id="p-first"><p class="ktb-prow-t"><b>¿Primera vez en Corea?</b> Del aeropuerto a la ciudad, qué tarjeta de transporte compensa y el día 1 en el orden en que se camina.</p><p class="ktb-prow-l"><a href="/es/arrival/">Aeropuerto → ciudad: tarifas, AREX, último tren</a><a data-lang="es" href="/es/tools/subway-cost-calc/">Calculadora de tarjeta</a><a href="/hub/nearby/es/?course=day1#day1">Día 1 en Seúl — 7 paradas gratis</a></p></div><div class="ktb-prow" id="p-solo"><p class="ktb-prow-t"><b>¿Viajas solo?</b> Las seis frases en coreano para mostrar, la tarjeta de farmacia por síntoma y qué hacer si aterrizas tras el último tren.</p><p class="ktb-prow-l"><a data-lang="es" href="/hub/speak/">Seis frases de urgencia</a><a data-lang="es" href="/es/tools/order-card/">Tarjetas de farmacia y pedido</a><a data-lang="es" href="/es/tools/night-arrival/">Llegar tras el último tren</a></p></div><div class="ktb-prow" id="p-return"><p class="ktb-prow-t"><b>¿Ya conoces Seúl?</b> Qué cambió hoy, alternativas cuando algo está cerrado y las fichas de Busan y Jeju, gratis.</p><p class="ktb-prow-l"><a href="/es/alerts/">Cambios de hoy</a><a href="/es/near/">¿Cerrado? Alternativas cerca</a><a href="/hub/nearby/es/">Busan y Jeju gratis</a><a href="/es/#free-guides">El mapa de 109 puntos (KML)</a></p></div></div>
 <!-- KTB-P2:FEED-START · 4:5 사진 카드 + 저장→동선 -->
+<!-- KTB-EXT-TRENDING:START (751: external search rankings only; empty/stale = hidden) -->
+<section id="ktb-ext-trending" hidden style="max-width:1100px;margin:18px auto;padding:0 16px"></section>
+<script>
+(function(){var p=location.pathname,m=p.indexOf('/ja/')==0?'ja':p.indexOf('/tw/')==0?'tw':p.indexOf('/cn/')==0?'cn':p.indexOf('/es/')==0?'es':'en';
+var T={en:'Trending in searches',ja:'今週、検索でよく見かけた場所',tw:'本週搜尋熱度最高的地方',cn:'本周搜索热度最高的地方',es:'Lo más buscado'};
+fetch('/hub/data/external-trending.json').then(function(r){return r.json()}).then(function(d){
+if(!d.meta||Date.now()-new Date(d.meta.updatedAt).getTime()>48*3600*1000)return;
+var mk=(d.markets||{})[m];if(!mk||!mk.spots||!mk.spots.length)return;
+var esc=function(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var h='<h2 style="font-size:22px;margin:8px 0 12px">'+esc(T[m])+'</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">';
+mk.spots.forEach(function(s){var name=(s.name&&(s.name[m]||s.name.en))||('#'+s.no);
+h+='<a href="/hub/nearby/#spot-'+s.no+'" style="text-decoration:none;color:inherit;border:1px solid #eee;border-radius:16px;overflow:hidden;background:#fff">'
++(s.photoUrl?'<img src="'+esc(s.photoUrl)+'" alt="" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">':'')
++'<span style="display:block;padding:10px 12px"><strong style="font-size:16px;line-height:1.35">'+esc(name)+'</strong>'
++'<small style="display:block;margin-top:6px;color:#666;font-size:13px;line-height:1.4">'+esc(s.source)+' '+esc(s.geo)+' · '+esc(s.period)+' · “'+esc(s.term)+'” #'+s.termRank+'</small></span></a>'});
+var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hidden=false;
+}).catch(function(){});})();
+</script>
+<!-- KTB-EXT-TRENDING:END -->
 <section class="ktb-feed" data-cols="2" aria-label="Para uno y abierto ahora">
   <div class="ktb-feed-head">
     <div><h2>Para uno y abierto ahora</h2><p>109 lugares · todo gratis<span data-p2-solonote hidden> · Solo los lugares donde una persona puede pedir.</span></p></div>

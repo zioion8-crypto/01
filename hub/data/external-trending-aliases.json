@@ -1,0 +1,1005 @@
+{
+ "meta": {
+  "source": "seeded from hub/data/spots.json spot names only (area/grp excluded to avoid false matches); manual additions welcome",
+  "count": 109
+ },
+ "aliases": {
+  "1": [
+   "Euljiro Golden Pork Belly Alley",
+   "乙支路 山水甲山 & 小巷五花肉",
+   "乙支路サンスカプサン＆路地サムギョプサル",
+   "乙支路（ウルジロ）サンスカプサン＆路地サムギョプサル",
+   "을지로 산수갑산 & 골목 삼겹살"
+  ],
+  "2": [
+   "Gwangjang Market Netflix Street Food Alley",
+   "广藏市场 美食巷",
+   "广藏市场 美食巷（绿豆煎饼・麻药紫菜包饭）",
+   "広蔵市場 屋台横丁",
+   "広蔵市場 屋台横丁（ピンデトク・麻薬キンパ）",
+   "廣藏市場 美食巷",
+   "廣藏市場 美食巷（綠豆煎餅・麻藥紫菜包飯）",
+   "광장시장 먹거리 골목",
+   "광장시장 먹거리 골목 (빈대떡·마약김밥)"
+  ],
+  "3": [
+   "Han River Instant Ramyeon Cooker Experience",
+   "汉江公园 泡面煮面机 & 野餐区",
+   "漢江公園 即席ラーメン調理器＆ピクニック",
+   "漢江公園 泡麵煮麵機 & 野餐區",
+   "한강공원 즉석라면 조리기 & 피크닉"
+  ],
+  "4": [
+   "Myeongdong Kyoja",
+   "Myeongdong Kyoja (Handmade Kalguksu & Dumplings)",
+   "明洞餃子 本店",
+   "明洞餃子 本店（米其林必比登）",
+   "明洞餃子本店",
+   "明洞餃子（ミョンドンギョジャ）本店",
+   "明洞饺子 本店",
+   "明洞饺子 本店（米其林必比登）",
+   "명동교자 본점",
+   "명동교자 본점 (미쉐린 빕구르망)"
+  ],
+  "5": [
+   "Daelim Changgo Gallery & Bakery",
+   "大林仓库 画廊烘焙",
+   "大林倉庫 畫廊烘焙",
+   "大林倉庫ギャラリー＆ベーカリー",
+   "大林倉庫（テリムチャンゴ）ギャラリー＆ベーカリー",
+   "대림창고 갤러리 베이커리"
+  ],
+  "6": [
+   "Ikseondong Hanok Alley",
+   "益善洞 韓屋街",
+   "益善洞 韩屋街",
+   "益善洞韓屋通り",
+   "益善洞（イクソンドン）韓屋通り",
+   "익선동 한옥거리"
+  ],
+  "7": [
+   "Seongsu-dong Cafe Street",
+   "圣水洞 咖啡街",
+   "聖水洞 咖啡街",
+   "聖水洞カフェ通り",
+   "聖水洞（ソンスドン）カフェ通り",
+   "성수동 카페거리"
+  ],
+  "8": [
+   "Starfield Library",
+   "Starfield Library (Coex Mall)",
+   "スターフィールド図書館",
+   "スターフィールド図書館（COEXモール）",
+   "星院图书馆",
+   "星院图书馆（COEX Mall）",
+   "星院圖書館",
+   "星院圖書館（COEX Mall）",
+   "코엑스몰 별마당 도서관"
+  ],
+  "9": [
+   "Olive Young Myeongdong Town",
+   "Olive Young Myeongdong Town (Global flagship)",
+   "Olive Young 明洞城 旗舰店",
+   "Olive Young 明洞城 旗艦店",
+   "オリーブヤング 明洞タウン店",
+   "올리브영 명동타운 플래그십"
+  ],
+  "10": [
+   "Namdaemun Market",
+   "南大門市場",
+   "南大门市场",
+   "남대문시장"
+  ],
+  "11": [
+   "Banpo Hangang Park",
+   "Banpo Hangang Park (Rainbow Fountain)",
+   "盘浦汉江公园 月光彩虹喷泉",
+   "盤浦漢江公園",
+   "盤浦漢江公園 月光彩虹噴泉",
+   "盤浦漢江公園（月光の虹噴水）",
+   "반포한강공원 달빛무지개분수"
+  ],
+  "12": [
+   "Bukchon Hanok Village",
+   "北村韓屋村",
+   "北村韩屋村",
+   "북촌한옥마을"
+  ],
+  "13": [
+   "Dongdaemun Design Plaza",
+   "Dongdaemun Design Plaza (DDP)",
+   "东大门设计广场",
+   "东大门设计广场（DDP）",
+   "東大門デザインプラザ",
+   "東大門デザインプラザ（DDP）",
+   "東大門設計廣場",
+   "東大門設計廣場（DDP）",
+   "동대문디자인플라자"
+  ],
+  "14": [
+   "Gyeongbokgung Palace",
+   "Gyeongbokgung Palace (Free Hanbok Entry)",
+   "景福宫",
+   "景福宫（穿韩服免门票）",
+   "景福宮",
+   "景福宮— 韓服で無料入場",
+   "景福宮（キョンボックン）— 韓服で無料入場",
+   "景福宮（穿韓服免門票）",
+   "경복궁 & 한복 무료입장"
+  ],
+  "15": [
+   "Hongdae Walking Street & K-Pop Busking",
+   "弘大「想走的路」步行街 & 街头表演区",
+   "弘大「想走的路」步行街 & 街頭表演區",
+   "弘大歩きたい通り＆バスキング",
+   "弘大（ホンデ）歩きたい通り＆バスキング",
+   "홍대 걷고싶은거리 & 버스킹존"
+  ],
+  "16": [
+   "N Seoul Tower & Namsan Cable Car",
+   "Nソウルタワー＆南山ケーブルカー",
+   "N首尔塔 & 南山缆车",
+   "N首爾塔 & 南山纜車",
+   "N서울타워 & 남산 케이블카"
+  ],
+  "17": [
+   "The Hyundai Seoul 声音森林",
+   "The Hyundai Seoul 声音森林（5楼）",
+   "The Hyundai Seoul 聲音森林",
+   "The Hyundai Seoul 聲音森林（5樓）",
+   "The Hyundai Seoul: Sounds Forest",
+   "The Hyundai Seoul: Sounds Forest (5F)",
+   "ザ・ヒュンダイ・ソウル「サウンズ・フォレスト」",
+   "더현대 서울 사운즈 포레스트"
+  ],
+  "18": [
+   "Naksan Park Fortress Wall",
+   "駱山公園 漢陽都城の城郭道",
+   "駱山公園 漢陽都城城牆路",
+   "駱山（ナクサン）公園 漢陽都城の城郭道",
+   "骆山公园 汉阳都城城墙路",
+   "낙산공원 한양도성 성곽길"
+  ],
+  "19": [
+   "Yoojung Sikdang",
+   "Yoojung Sikdang (BTS Trainee Diner)",
+   "ユジョン食堂",
+   "ユジョン食堂（論峴洞・BTSゆかりの店）",
+   "論峴洞 裕貞食堂",
+   "論峴洞 裕貞食堂（BTS 練習生時期常去的店）",
+   "论岘洞 裕贞食堂",
+   "论岘洞 裕贞食堂（BTS 练习生时期常去的店）",
+   "논현동 유정식당",
+   "논현동 유정식당 (방탄 성지)"
+  ],
+  "20": [
+   "Incheon Airport T1 — Bag Storage & Airport Railroad",
+   "仁川机场 第1航站楼 行李寄存 & 机场铁路",
+   "仁川機場 第1航站樓 行李寄存 & 機場鐵路",
+   "仁川空港 第1ターミナル 手荷物預かり所",
+   "인천공항 제1여객터미널 물품보관소"
+  ],
+  "21": [
+   "Seoul Station Lockers",
+   "Seoul Station Lockers (Subway Level B1)",
+   "ソウル駅 コインロッカー",
+   "ソウル駅 コインロッカー（地下1階）",
+   "首尔站 储物柜",
+   "首尔站 储物柜（地铁 B1）",
+   "首爾站 儲物櫃",
+   "首爾站 儲物櫃（地鐵 B1）",
+   "서울역 물품보관함"
+  ],
+  "22": [
+   "Jagalchi Fish Market Center",
+   "チャガルチ市場 刺身センター",
+   "札嘎其市场 生鱼片中心",
+   "札嘎其市場 生魚片中心",
+   "자갈치시장 회센터"
+  ],
+  "23": [
+   "Traditional Busan Dwaeji Gukbap",
+   "元祖 釜山テジクッパ通り",
+   "元祖 釜山猪肉汤饭巷",
+   "元祖 釜山豬肉湯飯巷",
+   "원조 부산 돼지국밥 골목"
+  ],
+  "24": [
+   "Huinnyeoul Culture Village & Coastal Tunnel",
+   "影岛 白浅滩文化村 & 海边隧道",
+   "影島 白淺灘文化村 & 海邊隧道",
+   "影島ヒンニョル文化村・海岸トンネル",
+   "影島（ヨンド）ヒンニョル文化村・海岸トンネル",
+   "영도 흰여울문화마을 해안터널"
+  ],
+  "25": [
+   "Gukje Market & Bupyeong Kkangtong Night Market",
+   "国际市场 · 富平罐头夜市",
+   "国際市場・富平缶詰夜市",
+   "国際市場・富平（プピョン）缶詰夜市",
+   "國際市場 · 富平罐頭夜市",
+   "국제시장 · 부평깡통야시장"
+  ],
+  "26": [
+   "Gamcheon Culture Village",
+   "甘川文化村",
+   "甘川（カムチョン）文化村",
+   "감천문화마을"
+  ],
+  "27": [
+   "Gwangalli Beach M Drone Light Show",
+   "广安里海水浴场 无人机灯光秀",
+   "広安里ドローンライトショー",
+   "広安里（クァンアンリ）ドローンライトショー",
+   "廣安裡海水浴場 無人機燈光秀",
+   "광안리 해수욕장 드론라이트쇼"
+  ],
+  "28": [
+   "Haeundae Blueline Park",
+   "Haeundae Blueline Park (Sky Capsule)",
+   "海云台 Blue Line Park",
+   "海云台 Blue Line Park（尾浦站・天空胶囊）",
+   "海雲台ブルーラインパーク",
+   "海雲台（ヘウンデ）ブルーラインパーク",
+   "海雲臺 Blue Line Park",
+   "海雲臺 Blue Line Park（尾浦站・天空膠囊）",
+   "해운대 블루라인파크 미포정거장"
+  ],
+  "29": [
+   "Jeju Authentic Black Pork",
+   "Jeju Authentic Black Pork (Geun-Gogi)",
+   "济州黑猪肉 厚切烤肉店",
+   "済州黒豚クンコギの店",
+   "済州（チェジュ）黒豚クンコギの店",
+   "濟州黑豬肉 厚切烤肉店",
+   "제주 흑돼지 근고기 전문점"
+  ],
+  "30": [
+   "Aewol Handam Coastal Trail & Cafe Street",
+   "济州 涯月 汉潭海边咖啡街",
+   "涯月ハンダム海岸カフェ通り",
+   "涯月（エウォル）ハンダム海岸カフェ通り",
+   "濟州 涯月 漢潭海邊咖啡街",
+   "제주 애월 한담해변 카페거리"
+  ],
+  "31": [
+   "Osulloc Tea Museum",
+   "Osulloc 茶园博物馆",
+   "Osulloc 茶園博物館",
+   "オソルロク ティーミュージアム",
+   "오설록 티뮤지엄"
+  ],
+  "32": [
+   "Jungmun Duty Free & Sanbangsan Springs",
+   "中文 內國人免稅店 & 山房山碳酸溫泉",
+   "中文 内国人免税店 & 山房山碳酸温泉",
+   "中文免税店＆山房山炭酸温泉",
+   "中文（チュンムン）免税店＆山房山炭酸温泉",
+   "중문 내국인면세점 & 산방산 탄산온천"
+  ],
+  "33": [
+   "Dongmun Night Market & Sashimi Alley",
+   "東門在来市場 夜市・刺身横丁",
+   "東門（トンムン）在来市場 夜市・刺身横丁",
+   "济州 东门传统市场 夜市",
+   "济州 东门传统市场 夜市（8号门）",
+   "濟州 東門傳統市場 夜市",
+   "濟州 東門傳統市場 夜市（8號門）",
+   "제주 동문재래시장 야시장 8번게이트"
+  ],
+  "34": [
+   "Hyeopjae Beach",
+   "挟才海水浴場",
+   "挟才（ヒョプチェ）海水浴場",
+   "挾才海水浴场",
+   "挾才海水浴場",
+   "협재해수욕장"
+  ],
+  "35": [
+   "Seongsan Ilchulbong Peak",
+   "Seongsan Ilchulbong Peak (Sunrise Crater)",
+   "城山日出峰",
+   "城山日出峰（UNESCO 世界自然遗产）",
+   "城山日出峰（UNESCO 世界自然遺產）",
+   "城山日出峰（ソンサンイルチュルボン）",
+   "성산일출봉 유네스코 세계자연유산"
+  ],
+  "36": [
+   "Seopjikoji",
+   "涉地可支",
+   "涉地可支（ソプチコジ）",
+   "섭지코지"
+  ],
+  "37": [
+   "Euljiro Nogari Alley",
+   "乙支路 下酒菜巷",
+   "乙支路 下酒菜巷（노가리골목）",
+   "乙支路ノガリ横丁",
+   "乙支路（ウルジロ）ノガリ横丁",
+   "을지로 노가리골목"
+  ],
+  "38": [
+   "Manseon Hof",
+   "Manseon Hof (Draft Beer & Dried Pollack)",
+   "万善 Hof 乙支路",
+   "万善 Hof 乙支路（生啤・烤明太鱼）",
+   "万善ホフ",
+   "万善ホフ（生ビール・干しスケトウダラ）",
+   "萬善 Hof 乙支路",
+   "萬善 Hof 乙支路（生啤・烤明太魚）",
+   "만선호프 을지로"
+  ],
+  "39": [
+   "Yangdaejang",
+   "Yangdaejang (Euljiro Gopchang, 2F)",
+   "両大腸ホルモン",
+   "両大腸（ヤンデジャン）ホルモン（2階）",
+   "乙支路 梁大酱",
+   "乙支路 梁大酱（烤肠・2楼）",
+   "乙支路 梁大醬",
+   "乙支路 梁大醬（烤腸・2樓）",
+   "을지로 양대장"
+  ],
+  "40": [
+   "Coffee Hanyakbang",
+   "Coffee Hanyakbang (Old Pharmacy Cafe)",
+   "Coffee Hanyakbang（旧药房咖啡）",
+   "Coffee Hanyakbang（舊藥房咖啡）",
+   "コーヒー漢薬房",
+   "コーヒー漢薬房（旧薬局カフェ）",
+   "커피한약방"
+  ],
+  "41": [
+   "Yukhoe Jamaejip",
+   "Yukhoe Jamaejip (Gwangjang Raw Beef)",
+   "ユクフェジャメジプ",
+   "ユクフェジャメジプ（広蔵市場のユッケ）",
+   "肉脍姊妹店",
+   "肉脍姊妹店（广藏市场 生牛肉）",
+   "肉膾姊妹店",
+   "肉膾姊妹店（廣藏市場 生牛肉）",
+   "육회자매집",
+   "육회자매집 (광장시장)"
+  ],
+  "42": [
+   "Bangsan Market",
+   "Bangsan Market (Kitchenware & Packing)",
+   "芳山綜合市場",
+   "芳山綜合市場（廚房用品・包裝）",
+   "芳山総合市場",
+   "芳山综合市场",
+   "芳山综合市场（厨房用品・包装）",
+   "芳山（パンサン）総合市場（厨房用品・梱包資材）",
+   "방산종합시장"
+  ],
+  "43": [
+   "Cheonggyecheon Stream Walk",
+   "清渓川散歩道",
+   "清渓川（チョンゲチョン）散歩道",
+   "清溪川 散步道",
+   "청계천"
+  ],
+  "44": [
+   "Miseong-og",
+   "Miseong-og (Beef Bone Soup, Myeongdong)",
+   "ミソンオク",
+   "ミソンオク（明洞のソルロンタン）",
+   "美成屋",
+   "美成屋（明洞 雪浓汤）",
+   "美成屋（明洞 雪濃湯）",
+   "미성옥"
+  ],
+  "45": [
+   "Onion Seongsu",
+   "Onion Seongsu (Warehouse Bakery)",
+   "Onion 圣水",
+   "Onion 圣水（仓库烘焙）",
+   "Onion 聖水",
+   "Onion 聖水（倉庫烘焙）",
+   "オニオン 聖水",
+   "オニオン 聖水（倉庫ベーカリー）",
+   "어니언 성수"
+  ],
+  "46": [
+   "Somunnan Seongsu Gamjatang",
+   "Somunnan Seongsu Gamjatang (24h Pork Bone Soup)",
+   "ソムンナン聖水カムジャタン",
+   "ソムンナン聖水カムジャタン（24時間）",
+   "有名的圣水 猪骨汤",
+   "有名的圣水 猪骨汤（24小时）",
+   "有名的聖水 豬骨湯",
+   "有名的聖水 豬骨湯（24小時）",
+   "소문난 성수 감자탕"
+  ],
+  "47": [
+   "Seongsu Handmade Shoe Street",
+   "圣水洞 手工鞋街",
+   "聖水洞 手作り靴通り",
+   "聖水洞 手工鞋街",
+   "성수동 수제화거리"
+  ],
+  "48": [
+   "Seoul Forest Park",
+   "ソウルの森",
+   "首尔林",
+   "首爾林",
+   "서울숲"
+  ],
+  "49": [
+   "Daesong Galbi",
+   "Daesong Galbi (Charcoal Pork Ribs)",
+   "テソンカルビ",
+   "テソンカルビ（炭火豚カルビ）",
+   "大成排骨",
+   "大成排骨（炭火猪排骨）",
+   "大成排骨（炭火豬排骨）",
+   "대성갈비"
+  ],
+  "50": [
+   "Ttukseom Hangang Park",
+   "トゥクソム漢江公園",
+   "纛岛汉江公园",
+   "纛島漢江公園",
+   "뚝섬한강공원"
+  ],
+  "51": [
+   "Seoul Brewery Seongsu",
+   "Seoul Brewery Seongsu (Taproom)",
+   "ソウルブルワリー 聖水",
+   "ソウルブルワリー 聖水（タップルーム）",
+   "首尔酿酒厂 圣水",
+   "首尔酿酒厂 圣水（Taproom）",
+   "首爾釀酒廠 聖水",
+   "首爾釀酒廠 聖水（Taproom）",
+   "서울브루어리 성수"
+  ],
+  "52": [
+   "Yeonmujang-gil",
+   "Yeonmujang-gil (Seongsu Shopping Street)",
+   "練兵場街",
+   "練兵場街（聖水購物街）",
+   "練武場通り",
+   "練武場（ヨンムジャン）通り",
+   "练兵场街",
+   "练兵场街（圣水购物街）",
+   "연무장길"
+  ],
+  "53": [
+   "Jinju-jip",
+   "Jinju-jip (Kongguksu in a Basement)",
+   "晉州家",
+   "晉州家（地下 豆漿面）",
+   "晋州家",
+   "晋州家コングクス",
+   "晋州家（チンジュジプ）コングクス",
+   "晋州家（地下 豆浆面）",
+   "진주집"
+  ],
+  "54": [
+   "Sohojeong",
+   "Sohojeong (Andong Guksi, Yeouido)",
+   "ソホジョン 汝矣島",
+   "ソホジョン 汝矣島（安東ククス）",
+   "素湖亭 汝矣岛",
+   "素湖亭 汝矣岛（安东汤面）",
+   "素湖亭 汝矣島",
+   "素湖亭 汝矣島（安東湯麵）",
+   "소호정 동여의도"
+  ],
+  "55": [
+   "IFC Mall",
+   "IFC Mall (Rain-Proof Lunch Court)",
+   "IFC Mall 汝矣岛",
+   "IFC Mall 汝矣岛（雨天午餐）",
+   "IFC Mall 汝矣島",
+   "IFC Mall 汝矣島（雨天午餐）",
+   "IFCモール",
+   "IFCモール（雨の日も濡れない食堂街）",
+   "IFC몰 여의도"
+  ],
+  "56": [
+   "Bugak Skyway Palgakjeong",
+   "Bugak Skyway Palgakjeong (Night-View Pavilion)",
+   "北岳 Skyway 八角亭",
+   "北岳 Skyway 八角亭（夜景）",
+   "北岳スカイウェイ八角亭",
+   "北岳（プガク）スカイウェイ八角亭",
+   "北嶽 Skyway 八角亭",
+   "北嶽 Skyway 八角亭（夜景）",
+   "북악스카이웨이 팔각정"
+  ],
+  "57": [
+   "Yeouido Saetgang Eco Park",
+   "汝矣岛 细江生态公园",
+   "汝矣島 セッカン生態公園",
+   "汝矣島 細江生態公園",
+   "여의도 샛강생태공원"
+  ],
+  "58": [
+   "Yeouiseo-ro",
+   "Yeouiseo-ro (Yeouido Riverside Cherry Road)",
+   "汝矣岛 轮中路",
+   "汝矣岛 轮中路（樱花路）",
+   "汝矣島 輪中路",
+   "汝矣島 輪中路（櫻花路）",
+   "汝矣西路桜並木",
+   "汝矣西路（ユウィソロ）桜並木",
+   "여의도 윤중로"
+  ],
+  "59": [
+   "Gwanghwamun Square & King Sejong Statue",
+   "光化門広場＆世宗大王像",
+   "光化門廣場 & 世宗大王像",
+   "光化门广场 & 世宗大王像",
+   "광화문광장"
+  ],
+  "60": [
+   "Kyobo Book Centre Gwanghwamun",
+   "教保文库 光化门",
+   "教保文库 光化门（B1）",
+   "教保文庫 光化門",
+   "教保文庫 光化門店",
+   "教保文庫 光化門（B1）",
+   "교보문고 광화문점"
+  ],
+  "61": [
+   "Deoksugung Palace & Jeongdong-gil",
+   "徳寿宮＆貞洞通り",
+   "徳寿宮＆貞洞（チョンドン）通り",
+   "德壽宮 & 貞洞街",
+   "德寿宫 & 贞洞街",
+   "덕수궁"
+  ],
+  "62": [
+   "Tongin Market",
+   "Tongin Market (Coin Lunchbox)",
+   "通仁市场",
+   "通仁市场（铜钱盒饭）",
+   "通仁市場",
+   "通仁市場（銅錢盒飯）",
+   "通仁（トンイン）市場（銅銭の弁当）",
+   "통인시장"
+  ],
+  "63": [
+   "Daeo Bookstore",
+   "Daeo Bookstore (Seochon)",
+   "テオ書店",
+   "テオ書店（西村）",
+   "大悟书店",
+   "大悟书店（西村）",
+   "大悟書店",
+   "大悟書店（西村）",
+   "대오서점"
+  ],
+  "64": [
+   "Tosokchon Samgyetang",
+   "土俗村 参鸡汤",
+   "土俗村 參雞湯",
+   "土俗村サムゲタン",
+   "土俗村（トソクチョン）サムゲタン",
+   "토속촌 삼계탕"
+  ],
+  "65": [
+   "Mijin",
+   "Mijin (Buckwheat Noodles since 1954)",
+   "光化門 美進",
+   "光化門 美進（1954年開業 蕎麥麵）",
+   "光化門ミジン",
+   "光化門ミジン（1954年創業の蕎麦）",
+   "光化门 美进",
+   "光化门 美进（1954年开业 荞麦面）",
+   "광화문 미진"
+  ],
+  "66": [
+   "National Museum of Korea",
+   "National Museum of Korea (Free)",
+   "国立中央博物館",
+   "国立中央博物館（無料）",
+   "国立中央博物馆",
+   "国立中央博物馆（免费）",
+   "國立中央博物館",
+   "國立中央博物館（免費）",
+   "국립중앙박물관"
+  ],
+  "67": [
+   "Jongmyo Royal Shrine",
+   "宗廟（チョンミョ）"
+  ],
+  "68": [
+   "Ssamziegil",
+   "Ssamziegil (Insadong Craft Mall)",
+   "Ssamziegil（仁寺洞文创商场）",
+   "Ssamziegil（仁寺洞文創商場）",
+   "サムジギル",
+   "サムジギル（仁寺洞の工芸モール）",
+   "쌈지길"
+  ],
+  "69": [
+   "Onion Anguk",
+   "Onion Anguk (Hanok Cafe)",
+   "Onion 安国",
+   "Onion 安国（韩屋咖啡）",
+   "Onion 安國",
+   "Onion 安國（韓屋咖啡）",
+   "オニオン 安国",
+   "オニオン 安国（韓屋カフェ）",
+   "어니언 안국"
+  ],
+  "70": [
+   "Gyeongui Line Forest Park",
+   "Gyeongui Line Forest Park (Yeonnam)",
+   "京义线林荫道",
+   "京义线林荫道（延南洞）",
+   "京義線林蔭道",
+   "京義線林蔭道（延南洞）",
+   "京義線森の道",
+   "京義線（キョンウィソン）森の道",
+   "경의선숲길"
+  ],
+  "71": [
+   "Mangwon Market",
+   "Mangwon Market (Kalguksu & Hongeo)",
+   "望远市场",
+   "望远市场（刀削面・烤鳐鱼）",
+   "望遠市場",
+   "望遠市場（刀削麵・烤鰩魚）",
+   "望遠（マンウォン）市場（カルグクス・干しエイ）",
+   "망원시장"
+  ],
+  "72": [
+   "Mangwon Hangang Park",
+   "Mangwon Hangang Park (Sunset Deck)",
+   "望远汉江公园",
+   "望远汉江公园（日落平台）",
+   "望遠漢江公園",
+   "望遠漢江公園（夕日のデッキ）",
+   "望遠漢江公園（日落平臺）",
+   "망원한강공원"
+  ],
+  "73": [
+   "Anthracite Coffee Seogyo",
+   "Anthracite Coffee Seogyo (Former Sock Factory)",
+   "Anthracite 西桥",
+   "Anthracite 西桥（旧袜子工厂咖啡）",
+   "Anthracite 西橋",
+   "Anthracite 西橋（舊襪子工廠咖啡）",
+   "アントラサイト 西橋",
+   "アントラサイト 西橋（旧靴下工場）",
+   "안트러사이트 서교"
+  ],
+  "74": [
+   "Mapo Galmaegi",
+   "Mapo Galmaegi (Skirt Meat on Charcoal)",
+   "麻浦カルメギ",
+   "麻浦カルメギ（炭火のハラミ）",
+   "麻浦烤肉",
+   "麻浦烤肉（炭火裙边肉）",
+   "麻浦烤肉（炭火裙邊肉）",
+   "마포갈매기"
+  ],
+  "75": [
+   "Haneul Park",
+   "Haneul Park (Silver Grass Field)",
+   "天空公园",
+   "天空公园（紫芒草）",
+   "天空公園",
+   "天空公園（紫芒草）",
+   "空公園",
+   "空（ハヌル）公園（ススキ畑）",
+   "하늘공원"
+  ],
+  "76": [
+   "Sangsu-dong Cafe Street",
+   "上水洞 咖啡街",
+   "上水洞カフェ通り",
+   "上水（サンス）洞カフェ通り",
+   "상수동 카페거리"
+  ],
+  "77": [
+   "Gyeongnidan-gil",
+   "Gyeongnidan-gil (Itaewon Backstreet)",
+   "經理団通り",
+   "經理団（キョンニダン）通り",
+   "經理團路",
+   "經理團路（梨泰院後街）",
+   "经理团路",
+   "经理团路（梨泰院后街）",
+   "경리단길"
+  ],
+  "78": [
+   "Leeum Museum of Art",
+   "Leeum 美术馆",
+   "Leeum 美術館",
+   "リーウム美術館",
+   "리움미술관"
+  ],
+  "79": [
+   "Seoul Sky",
+   "Seoul Sky (Lotte World Tower 118F)",
+   "ソウルスカイ",
+   "ソウルスカイ（ロッテワールドタワー118F）",
+   "乐天世界塔 首尔天空",
+   "乐天世界塔 首尔天空（118楼）",
+   "樂天世界塔 首爾天空",
+   "樂天世界塔 首爾天空（118樓）",
+   "롯데월드타워 서울스카이"
+  ],
+  "80": [
+   "COEX 水族館",
+   "COEX 水族馆",
+   "COEXアクアリウム",
+   "SEA LIFE Coex Aquarium",
+   "코엑스 아쿠아리움"
+  ],
+  "81": [
+   "MMCA Seoul",
+   "MMCA Seoul (National Museum of Modern Art)",
+   "国立现代美术馆 首尔",
+   "国立現代美術館 ソウル",
+   "國立現代美術館 首爾",
+   "국립현대미술관 서울"
+  ],
+  "82": [
+   "Taejongdae Park",
+   "Taejongdae Park (Coastal Cliffs)",
+   "太宗台",
+   "太宗台公園",
+   "太宗台（テジョンデ）公園",
+   "太宗台（海岸绝壁）",
+   "太宗臺",
+   "太宗臺（海岸絕壁）",
+   "태종대"
+  ],
+  "83": [
+   "Jeoryeong Coastal Walk",
+   "Jeoryeong Coastal Walk (Yeongdo)",
+   "絕影海岸散步路",
+   "絕影海岸散步路（影島）",
+   "絶影海岸散歩道",
+   "絶影（チョリョン）海岸散歩道",
+   "绝影海岸散步路",
+   "绝影海岸散步路（影岛）",
+   "절영해안산책로"
+  ],
+  "84": [
+   "Songdo Beach & Marine Cable Car",
+   "松岛海水浴场 & 海上缆车",
+   "松島海水浴場 & 海上纜車",
+   "松島海水浴場＆マリンケーブルカー",
+   "松島（ソンド）海水浴場＆マリンケーブルカー",
+   "송도해수욕장"
+  ],
+  "85": [
+   "BIFF Square Seed Hotteok Row",
+   "BIFF广场 瓜子糖饼",
+   "BIFF広場 種入りホットク通り",
+   "BIFF廣場 瓜子糖餅",
+   "BIFF광장 씨앗호떡"
+  ],
+  "86": [
+   "Jeonpo Cafe Street",
+   "Jeonpo Cafe Street (Seomyeon)",
+   "田浦カフェ通り",
+   "田浦咖啡街",
+   "田浦咖啡街（西面）",
+   "田浦（チョンポ）カフェ通り",
+   "전포카페거리"
+  ],
+  "87": [
+   "Samjin Eomuk",
+   "Samjin Eomuk (Fish Cake Flagship)",
+   "サムジン練り物 影島本店",
+   "三进鱼饼 影岛本店",
+   "三進魚餅 影島本店",
+   "삼진어묵 영도본점"
+  ],
+  "88": [
+   "Hwangnyeong Mountain Beacon",
+   "Hwangnyeong Mountain Beacon (Night View)",
+   "荒岭山 烽燧台",
+   "荒岭山 烽燧台（夜景）",
+   "荒嶺山 烽燧臺",
+   "荒嶺山 烽燧臺（夜景）",
+   "荒嶺山烽燧台",
+   "荒嶺山（ファンニョンサン）烽燧台（夜景）",
+   "황령산 봉수대"
+  ],
+  "89": [
+   "Busan Citizens Park",
+   "釜山市民公园",
+   "釜山市民公園",
+   "부산시민공원"
+  ],
+  "90": [
+   "Haeundae Traditional Market",
+   "海云台传统市场",
+   "海雲台伝統市場",
+   "海雲臺傳統市場",
+   "해운대 전통시장"
+  ],
+  "91": [
+   "Haeundae Amso Galbi",
+   "Haeundae Amso Galbi (Hanwoo Short Rib, since 1964)",
+   "海云台 韩牛排骨店",
+   "海云台 韩牛排骨店（1964年）",
+   "海雲台アムソカルビ",
+   "海雲台アムソカルビ（1964年創業）",
+   "海雲臺 韓牛排骨店",
+   "海雲臺 韓牛排骨店（1964年）",
+   "해운대암소갈비집"
+  ],
+  "92": [
+   "Busan Station",
+   "Busan Station (KTX Lockers & SIM)",
+   "釜山站",
+   "釜山站（KTX 储物柜・SIM）",
+   "釜山站（KTX 儲物櫃・SIM）",
+   "釜山駅",
+   "釜山駅（KTXロッカー＆SIM）",
+   "부산역"
+  ],
+  "93": [
+   "Songjeong Beach",
+   "Songjeong Beach (Surf Side)",
+   "松亭海水浴场",
+   "松亭海水浴场（冲浪）",
+   "松亭海水浴場",
+   "松亭海水浴場（衝浪）",
+   "松亭（ソンジョン）海水浴場",
+   "송정해수욕장"
+  ],
+  "94": [
+   "Seomyeon Milmyeon",
+   "Seomyeon Milmyeon (Cold Wheat Noodles)",
+   "西面 冷麥面",
+   "西面 冷麦面",
+   "西面ミルミョン",
+   "西面（ソミョン）ミルミョン",
+   "서면밀면"
+  ],
+  "95": [
+   "Hamdeok Beach",
+   "Hamdeok Beach (Emerald Water)",
+   "咸徳海水浴場",
+   "咸徳（ハムドク）海水浴場",
+   "咸德海水浴场",
+   "咸德海水浴场（翡翠海）",
+   "鹹德海水浴場",
+   "鹹德海水浴場（翡翠海）",
+   "함덕해수욕장"
+  ],
+  "96": [
+   "Manjanggul Lava Tube",
+   "万丈窟",
+   "万丈窟（マンジャングル）",
+   "万丈窟（熔岩洞窟）",
+   "萬丈窟",
+   "萬丈窟（熔岩洞窟）",
+   "만장굴"
+  ],
+  "97": [
+   "Saryeoni Forest Path",
+   "思连尼林道",
+   "思連尼林道",
+   "沙羅尼森の道",
+   "沙羅尼（サラニ）森の道",
+   "사려니숲길"
+  ],
+  "98": [
+   "Yongnuni Oreum",
+   "Yongnuni Oreum (Volcanic Hill)",
+   "龍眼オルム",
+   "龍眼嶽",
+   "龍眼嶽（火山丘）",
+   "龍眼（ヨンヌンイ）オルム",
+   "龙眼岳",
+   "龙眼岳（火山丘）",
+   "용눈이오름"
+  ],
+  "99": [
+   "Seogwipo Maeil Olle Market",
+   "西帰浦毎日オレ市場",
+   "西帰浦（ソグィポ）毎日オレ市場",
+   "西归浦 每日偶来市场",
+   "西歸浦 每日偶來市場",
+   "서귀포 매일올레시장"
+  ],
+  "100": [
+   "Cheonjiyeon Waterfall",
+   "Cheonjiyeon Waterfall (Night Walk)",
+   "天地淵滝",
+   "天地淵瀑布",
+   "天地淵瀑布（夜間散步）",
+   "天地淵（チョンジヨン）滝（夜の散歩）",
+   "天地渊瀑布",
+   "天地渊瀑布（夜间散步）",
+   "천지연폭포"
+  ],
+  "101": [
+   "Jamae Guksu",
+   "Jamae Guksu (Jeju Pork Noodle Soup)",
+   "チャメグクス",
+   "チャメグクス（済州の豚骨麺）",
+   "姊妹面条",
+   "姊妹面条（济州 猪肉汤面）",
+   "姊妹麵條",
+   "姊妹麵條（濟州 豬肉湯麵）",
+   "자매국수"
+  ],
+  "102": [
+   "Kim Hee-seon Jeju Momguk",
+   "キム・ヒソン済州モムグク",
+   "金喜善 济州 몸국",
+   "金喜善 济州 몸국（海藻汤）",
+   "金喜善 濟州 몸국",
+   "金喜善 濟州 몸국（海藻湯）",
+   "김희선제주몸국"
+  ],
+  "103": [
+   "Ujin Haejangguk",
+   "Ujin Haejangguk (Fern Yukgaejang)",
+   "ウジン・ヘジャングク",
+   "ウジン・ヘジャングク（ワラビのユッケジャン）",
+   "宇进解酒汤",
+   "宇进解酒汤（蕨菜牛肉汤）",
+   "宇進解酒湯",
+   "宇進解酒湯（蕨菜牛肉湯）",
+   "우진해장국"
+  ],
+  "104": [
+   "Cafe Delmoondo",
+   "Cafe Delmoondo (Hamdeok Ocean View)",
+   "Cafe Delmoondo（咸德海景）",
+   "Cafe Delmoondo（鹹德海景）",
+   "カフェ・デルムンド",
+   "カフェ・デルムンド（咸徳のオーシャンビュー）",
+   "델문도"
+  ],
+  "105": [
+   "Gimnyeong Beach",
+   "Gimnyeong Beach (Clear Water)",
+   "金宁海水浴场",
+   "金寧海岸",
+   "金寧海水浴場",
+   "金寧（キムニョン）海岸",
+   "김녕해변"
+  ],
+  "106": [
+   "Bijarim Forest",
+   "Bijarim Forest (Ancient Nutmeg Trees)",
+   "榧子林",
+   "榧子林（ピジャリム）",
+   "榧子林（千年榧树）",
+   "榧子林（千年榧樹）",
+   "비자림"
+  ],
+  "107": [
+   "Jeju International Airport",
+   "Jeju International Airport (Car Rental House)",
+   "济州国际机场",
+   "济州国际机场（租车中心）",
+   "済州国際空港",
+   "済州国際空港（レンタカー棟）",
+   "濟州國際機場",
+   "濟州國際機場（租車中心）",
+   "제주국제공항"
+  ],
+  "108": [
+   "Darangswi Oreum",
+   "ダランシオルム",
+   "达朗希岳",
+   "达朗希岳（다랑쉬오름）",
+   "達朗希嶽",
+   "達朗希嶽（다랑쉬오름）",
+   "다랑쉬오름"
+  ],
+  "109": [
+   "Pyoseon Haevichi Beach",
+   "表善 Haevichi 海边",
+   "表善 Haevichi 海邊",
+   "表善ヘビチ海岸",
+   "表善（ピョソン）ヘビチ海岸",
+   "표선해비치해변"
+  ]
+ }
+}
