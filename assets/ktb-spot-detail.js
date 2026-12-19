@@ -666,6 +666,8 @@
 
     /* 3 · today, in one line */
     out += stateLine(s);
+    out += '<div id="ktb-sd-14day"></div>';
+    setTimeout(function(){ if(window.KTB14) KTB14.load().then(function(){var h=document.getElementById('ktb-sd-14day'); if(h) h.innerHTML=KTB14.detailHTML(s.no,s.notice,lg);}); },0);
 
     /* 4 · the checked date, and the page it was read from */
     var srcHost = '';
