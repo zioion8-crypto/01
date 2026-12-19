@@ -45,11 +45,11 @@
   },
   "source": "hub/data/spots.json — meta.verifiedDate + meta.verifiedCoverage",
   "text": {
-   "en": "All 109 places were re-checked on {date} ({n} of 109 re-read that morning); the winter hours in the packs follow that pass.",
-   "ja": "109か所は{date}に再確認（当日朝に{n}か所を再読）。パックの冬時間はその確認に沿っています。",
-   "tw": "109 處已於 {date} 重新核對（當天上午重讀 {n} 處）；組合包內的冬季時間依此次核對更新。",
-   "cn": "109 处已于 {date} 重新核对（当天上午重读 {n} 处）；组合包内的冬季时间依此次核对更新。",
-   "es": "Los 109 lugares se revisaron el {date} ({n} de 109 releídos esa mañana); los horarios de invierno de los packs siguen esa pasada."
+   "en": "105 places were re-checked on {date}; the other 4 weekly anchors were last checked on 13 Dec 2026. The winter hours in the packs follow that pass.",
+   "ja": "105か所を{date}に再確認し、残り4か所（週1回確認）は2026年12月13日が直近の確認です。パックの冬時間はその確認に沿っています。",
+   "tw": "105 處已於 {date} 重新核對，其餘 4 處（每週核對）最近一次是 2026年12月13日；組合包內的冬季時間依此次核對更新。",
+   "cn": "105 处已于 {date} 重新核对，其余 4 处（每周核对）最近一次是 2026年12月13日；组合包内的冬季时间依此次核对更新。",
+   "es": "105 lugares se revisaron el {date}; los otros 4, de revisión semanal, se comprobaron por última vez el 13 dic 2026. Los horarios de invierno de los packs siguen esa pasada."
   }
  },
  "alerts": [
@@ -155,7 +155,7 @@
   },
   {
    "id": "seoul-light-gwanghwamun",
-   "priority": 2,
+   "priority": 4,
    "from": "2026-12-11",
    "to": "2027-01-10",
    "href": {
@@ -205,7 +205,7 @@
   },
   {
    "id": "seoul-plaza-ice-rink-2026-12-18",
-   "priority": 3,
+   "priority": 1,
    "from": "2026-12-14",
    "to": "2027-02-09",
    "href": {
@@ -223,25 +223,25 @@
     "es": "horario y precio"
    },
    "when": {
-    "en": "From Fri 18 Dec",
-    "ja": "12/18（金）から",
-    "tw": "12/18（五）起",
-    "cn": "12/18（周五）起",
-    "es": "Desde el vie 18 dic"
+    "en": "To 9 Feb",
+    "ja": "2/9まで",
+    "tw": "到 2/9",
+    "cn": "到 2/9",
+    "es": "Hasta el 9 feb"
    },
    "brief": {
-    "en": "Seoul Plaza ice rink opens 18 Dec · ₩1,000",
-    "ja": "ソウル広場スケート 12/18オープン・₩1,000",
-    "tw": "首爾廣場溜冰場 12/18 開幕・₩1,000",
-    "cn": "首尔广场溜冰场 12/18 开幕 · ₩1,000",
-    "es": "Pista de hielo de Seoul Plaza, 18 dic · ₩1.000"
+    "en": "Seoul Plaza ice rink open · ₩1,000 to 9 Feb",
+    "ja": "ソウル広場スケート営業中・₩1,000・2/9まで",
+    "tw": "首爾廣場溜冰場開放中・₩1,000・到 2/9",
+    "cn": "首尔广场溜冰场开放中 · ₩1,000 · 到 2/9",
+    "es": "Pista de hielo de Seoul Plaza abierta · ₩1.000 hasta el 9 feb"
    },
    "title": {
-    "en": "Seoul Plaza's ice rink opens on Friday 18 December at 10:00",
-    "ja": "ソウル広場のスケートリンクが12月18日（金）10:00オープン",
-    "tw": "首爾廣場溜冰場 12月18日（五）10:00 開幕",
-    "cn": "首尔广场溜冰场 12月18日（周五）10:00 开幕",
-    "es": "La pista de hielo de Seoul Plaza abre el viernes 18 a las 10:00"
+    "en": "Seoul Plaza's ice rink is open (to 9 February)",
+    "ja": "ソウル広場のスケートリンク営業中（2月9日まで）",
+    "tw": "首爾廣場溜冰場開放中（到 2 月 9 日）",
+    "cn": "首尔广场溜冰场开放中（到 2 月 9 日）",
+    "es": "La pista de hielo de Seoul Plaza está abierta (hasta el 9 de febrero)"
    },
    "text": {
     "en": "Runs every day to 9 February: 10:00–21:30 Sunday–Thursday and to 00:30 on Friday and Saturday. Entry is ₩1,000 including skates and helmet. Seoul Plaza is the square in front of City Hall.",
