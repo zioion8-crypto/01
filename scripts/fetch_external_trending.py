@@ -40,7 +40,7 @@ UA = (
     "Chrome/131.0.0.0 Safari/537.36"
 )
 DELAY = 3.5
-MAX_TRENDS_REQUESTS = 60
+MAX_TRENDS_REQUESTS = 90  # 754: ES compares es+en terms, wider spot set
 
 MARKETS = {"en": ["US"], "ja": ["JP"], "tw": ["TW", "HK"], "es": ["ES"], "cn": []}
 DIRECT_GEO = {"en": "US", "ja": "JP", "tw": "TW", "es": "ES"}
@@ -48,68 +48,70 @@ DIRECT_GEO = {"en": "US", "ja": "JP", "tw": "TW", "es": "ES"}
 # strong it compresses every spot index to 0 (752 live run, en/es zero).
 ANCHOR = {"en": "Seoul travel", "ja": "ソウル旅行", "tw": "首爾旅遊", "es": "viaje a Corea"}  # "viaje a Seúl" has no ES data
 
-# Core spots compared directly. Spanish reuses the English search term.
+# Core spots compared directly. ES (754) compares the Spanish alias
+# and the English name in parallel and adds ES_EXTRA spots, because
+# English terms alone returned only 2 nonzero ES spots.
 CORE = {
-    14: {"en": "Gyeongbokgung", "ja": "景福宮", "tw": "景福宮"},
-    16: {"en": "N Seoul Tower", "ja": "Nソウルタワー", "tw": "N首爾塔"},
-    12: {"en": "Bukchon Hanok Village", "ja": "北村韓屋村", "tw": "北村韓屋村"},
-    13: {
-        "en": "Dongdaemun Design Plaza",
-        "ja": "東大門デザインプラザ",
-        "tw": "東大門設計廣場",
-    },
-    2: {"en": "Gwangjang Market", "ja": "広蔵市場", "tw": "廣藏市場"},
-    10: {"en": "Namdaemun Market", "ja": "南大門市場", "tw": "南大門市場"},
-    8: {
-        "en": "Starfield Library",
-        "ja": "スターフィールド図書館",
-        "tw": "星空圖書館",
-    },
-    15: {"en": "Hongdae", "ja": "弘大", "tw": "弘大"},
-    9: {
-        "en": "Olive Young Myeongdong",
-        "ja": "オリーブヤング 明洞",
-        "tw": "Olive Young 明洞",
-    },
-    17: {
-        "en": "The Hyundai Seoul",
-        "ja": "ザ・ヒュンダイ・ソウル",
-        "tw": "The Hyundai Seoul",
-    },
-    79: {
-        "en": "Seoul Sky Lotte World Tower",
-        "ja": "ソウルスカイ",
-        "tw": "首爾天空塔",
-    },
-    66: {
-        "en": "National Museum of Korea",
-        "ja": "国立中央博物館",
-        "tw": "國立中央博物館",
-    },
-    61: {"en": "Deoksugung", "ja": "徳寿宮", "tw": "德壽宮"},
-    67: {"en": "Jongmyo", "ja": "宗廟", "tw": "宗廟"},
-    59: {"en": "Gwanghwamun Square", "ja": "光化門広場", "tw": "光化門廣場"},
-    43: {"en": "Cheonggyecheon", "ja": "清渓川", "tw": "清溪川"},
-    6: {"en": "Ikseondong", "ja": "益善洞", "tw": "益善洞"},
-    26: {
-        "en": "Gamcheon Culture Village",
-        "ja": "甘川文化村",
-        "tw": "甘川文化村",
-    },
-    28: {
-        "en": "Haeundae Blueline Park",
-        "ja": "海雲台ブルーラインパーク",
-        "tw": "海雲台藍線公園",
-    },
-    27: {
-        "en": "Gwangalli Beach",
-        "ja": "広安里海水浴場",
-        "tw": "廣安里海水浴場",
-    },
-    22: {"en": "Jagalchi Market", "ja": "チャガルチ市場", "tw": "札嘎其市場"},
-    35: {"en": "Seongsan Ilchulbong", "ja": "城山日出峰", "tw": "城山日出峰"},
-    31: {"en": "Osulloc Tea Museum", "ja": "オソルロック", "tw": "雪綠茶博物館"},
-    33: {"en": "Dongmun Market Jeju", "ja": "東門市場 済州", "tw": "東門市場 濟州"},
+    14: {"en": "Gyeongbokgung", "ja": "景福宮", "tw": "景福宮", "es": "palacio Gyeongbokgung"},
+    16: {"en": "N Seoul Tower", "ja": "Nソウルタワー", "tw": "N首爾塔", "es": "torre N de Seúl"},
+    12: {"en": "Bukchon Hanok Village", "ja": "北村韓屋村", "tw": "北村韓屋村", "es": "aldea Bukchon"},
+    13: {"en": "Dongdaemun Design Plaza", "ja": "東大門デザインプラザ", "tw": "東大門設計廣場", "es": "Dongdaemun"},
+    2: {"en": "Gwangjang Market", "ja": "広蔵市場", "tw": "廣藏市場", "es": "mercado Gwangjang"},
+    10: {"en": "Namdaemun Market", "ja": "南大門市場", "tw": "南大門市場", "es": "mercado Namdaemun"},
+    8: {"en": "Starfield Library", "ja": "スターフィールド図書館", "tw": "星空圖書館", "es": "biblioteca Starfield"},
+    15: {"en": "Hongdae", "ja": "弘大", "tw": "弘大", "es": "Hongdae Seúl"},
+    9: {"en": "Olive Young Myeongdong", "ja": "オリーブヤング 明洞", "tw": "Olive Young 明洞", "es": "Olive Young Corea"},
+    17: {"en": "The Hyundai Seoul", "ja": "ザ・ヒュンダイ・ソウル", "tw": "The Hyundai Seoul", "es": "Hyundai Seoul"},
+    79: {"en": "Seoul Sky Lotte World Tower", "ja": "ソウルスカイ", "tw": "首爾天空塔", "es": "Lotte World Tower"},
+    66: {"en": "National Museum of Korea", "ja": "国立中央博物館", "tw": "國立中央博物館", "es": "Museo Nacional de Corea"},
+    61: {"en": "Deoksugung", "ja": "徳寿宮", "tw": "德壽宮", "es": "palacio Deoksugung"},
+    67: {"en": "Jongmyo", "ja": "宗廟", "tw": "宗廟", "es": "santuario Jongmyo"},
+    59: {"en": "Gwanghwamun Square", "ja": "光化門広場", "tw": "光化門廣場", "es": "plaza Gwanghwamun"},
+    43: {"en": "Cheonggyecheon", "ja": "清渓川", "tw": "清溪川", "es": "arroyo Cheonggyecheon"},
+    6: {"en": "Ikseondong", "ja": "益善洞", "tw": "益善洞", "es": "Ikseon-dong"},
+    26: {"en": "Gamcheon Culture Village", "ja": "甘川文化村", "tw": "甘川文化村", "es": "aldea Gamcheon"},
+    28: {"en": "Haeundae Blueline Park", "ja": "海雲台ブルーラインパーク", "tw": "海雲台藍線公園", "es": "Sky Capsule Busan"},
+    27: {"en": "Gwangalli Beach", "ja": "広安里海水浴場", "tw": "廣安里海水浴場", "es": "playa Gwangalli"},
+    22: {"en": "Jagalchi Market", "ja": "チャガルチ市場", "tw": "札嘎其市場", "es": "mercado Jagalchi"},
+    35: {"en": "Seongsan Ilchulbong", "ja": "城山日出峰", "tw": "城山日出峰", "es": "pico Seongsan"},
+    31: {"en": "Osulloc Tea Museum", "ja": "オソルロック", "tw": "雪綠茶博物館", "es": "museo del té Osulloc"},
+    33: {"en": "Dongmun Market Jeju", "ja": "東門市場 済州", "tw": "東門市場 濟州", "es": "mercado Dongmun"},
+}
+
+# Extra spots compared only for the ES market (754): specific, searchable
+# places beyond the core set. Terms must denote the spot itself, not just
+# its district, so district-only terms (Myeongdong, Insadong) stay out.
+ES_EXTRA = {
+    7: {"en": "Seongsu cafe street", "es": "Seongsu Seúl"},
+    11: {"en": "Banpo Hangang Park", "es": "puente Banpo"},
+    18: {"en": "Naksan Park", "es": "parque Naksan"},
+    48: {"en": "Seoul Forest", "es": "bosque de Seúl"},
+    78: {"en": "Leeum Museum", "es": "Museo Leeum"},
+    81: {"en": "MMCA Seoul", "es": "Museo de Arte Moderno Seúl"},
+    82: {"en": "Taejongdae", "es": "Taejongdae Busan"},
+    84: {"en": "Songdo Beach Busan", "es": "playa Songdo"},
+    90: {"en": "Haeundae Market", "es": "mercado Haeundae"},
+    93: {"en": "Songjeong Beach", "es": "playa Songjeong"},
+    34: {"en": "Hyeopjae Beach", "es": "playa Hyeopjae"},
+    95: {"en": "Hamdeok Beach", "es": "playa Hamdeok"},
+    96: {"en": "Manjanggul Lava Tube", "es": "tubo de lava Manjanggul"},
+    100: {"en": "Cheonjiyeon Waterfall", "es": "cascada Cheonjiyeon"},
+    68: {"en": "Ssamziegil Insadong", "es": "Ssamziegil Insadong"},
+    77: {"en": "Gyeongnidan-gil Itaewon", "es": "calle Gyeongnidan Itaewon"},
+}
+
+# District aliases for ES (754): Spain search volume for individual spot
+# names is near zero at daily granularity (754 probe: Gyeongbokgung,
+# Bukchon, Cheonggyecheon, N Seoul Tower all 0 in geo=ES, today 1-m and
+# 3-m; MX/AR also 0), while district names carry the signal (Myeongdong,
+# Itaewon, Hongdae, Gangnam). Each alias maps to the representative spot
+# in that district; the card evidence line shows the exact term searched.
+ES_DISTRICT_ALIASES = {
+    9: "Myeongdong",   # Olive Young Myeongdong Town, Myeongdong
+    77: "Itaewon",     # Gyeongnidan-gil (Itaewon Backstreet), Itaewon
+    8: "Gangnam",      # Starfield Library (COEX), Samseong Gangnam
+    68: "Insadong",    # Ssamziegil (Insadong Craft Mall), Insadong
+    7: "Seongsu",      # Seongsu-dong Cafe Street, Seongsu
 }
 
 
@@ -378,16 +380,29 @@ def _number(value):
 
 def direct_candidates(trends, market, today):
     geo = DIRECT_GEO[market]
-    term_key = "en" if market == "es" else market
     anchor = ANCHOR[market]
     period = f"{(today - timedelta(days=29)).isoformat()}..{today.isoformat()}"
-    items = list(CORE.items())
+    # (spot no, search term) entries. ES compares the Spanish alias and the
+    # English name in parallel over CORE + ES_EXTRA (754); other markets
+    # compare their single local term over CORE.
+    entries = []
+    if market == "es":
+        for no, terms_by_market in {**CORE, **ES_EXTRA}.items():
+            for term in (
+                terms_by_market.get("es"),
+                terms_by_market.get("en"),
+                ES_DISTRICT_ALIASES.get(no),
+            ):
+                if term and (no, term) not in entries:
+                    entries.append((no, term))
+    else:
+        entries = [(no, terms[market]) for no, terms in CORE.items()]
     candidates = []
 
-    # Four spots plus the anchor = Google Trends' five-term comparison limit.
-    for start in range(0, len(items), 4):
-        chunk = items[start : start + 4]
-        terms = [terms_by_market[term_key] for _, terms_by_market in chunk]
+    # Four terms plus the anchor = Google Trends' five-term comparison limit.
+    for start in range(0, len(entries), 4):
+        chunk = entries[start : start + 4]
+        terms = [term for _, term in chunk]
         try:
             averages = trends.compare(terms + [anchor], geo, timeframe="today 1-m")
         except RateLimited:
@@ -397,7 +412,7 @@ def direct_candidates(trends, market, today):
                   file=sys.stderr)
             continue
         anchor_index = _number(averages[-1])
-        for (no, _), term, average in zip(chunk, terms, averages[:-1]):
+        for (no, term), average in zip(chunk, averages[:-1]):
             raw_index = _number(average)
             if not raw_index:
                 continue
@@ -426,6 +441,15 @@ def direct_candidates(trends, market, today):
                 }
             )
 
+    # ES compares two terms per spot: keep the stronger term per spot.
+    best = {}
+    for candidate in candidates:
+        current = best.get(candidate["no"])
+        if current is None or float(candidate["relativeIndex"]) > float(
+            current["relativeIndex"]
+        ):
+            best[candidate["no"]] = candidate
+    candidates = list(best.values())
     candidates.sort(key=lambda item: (-float(item["relativeIndex"]), item["no"]))
     for rank, candidate in enumerate(candidates, 1):
         candidate["termRank"] = rank

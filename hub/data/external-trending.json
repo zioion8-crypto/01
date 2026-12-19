@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-19T14:38:22+09:00",
+  "updatedAt": "2026-12-19T20:17:39+09:00",
   "asOf": "2026-12-19",
   "sources": [
    "Google Trends explore/multiline direct comparison",
@@ -17,9 +17,9 @@
     {
      "no": 15,
      "term": "Hongdae",
-     "relativeIndex": 211.13,
-     "rawIndex": 39.161,
-     "anchorIndex": 18.548,
+     "relativeIndex": 208.26,
+     "rawIndex": 39.032,
+     "anchorIndex": 18.742,
      "source": "Google Trends explore",
      "geo": "US",
      "window": "weekly",
@@ -33,16 +33,16 @@
       "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
       "tw": "弘大「想走的路」步行街 & 街頭表演區",
       "cn": "弘大「想走的路」步行街 & 街头表演区",
-      "es": ""
+      "es": "Calle peatonal de Hongdae y busking K-pop"
      },
      "photoUrl": "/img/ktb/spot-15-hongdae-walking-street-16x10.webp?v=1213i"
     },
     {
      "no": 14,
      "term": "Gyeongbokgung",
-     "relativeIndex": 70.81,
-     "rawIndex": 18.548,
-     "anchorIndex": 26.194,
+     "relativeIndex": 73.68,
+     "rawIndex": 19.323,
+     "anchorIndex": 26.226,
      "source": "Google Trends explore",
      "geo": "US",
      "window": "weekly",
@@ -56,16 +56,16 @@
       "ja": "景福宮（キョンボックン）— 韓服で無料入場",
       "tw": "景福宮（穿韓服免門票）",
       "cn": "景福宫（穿韩服免门票）",
-      "es": ""
+      "es": "Palacio Gyeongbokgung (entrada gratis con hanbok)"
      },
      "photoUrl": "/img/ktb/spot-14-gyeongbokgung-snow.webp"
     },
     {
      "no": 8,
      "term": "Starfield Library",
-     "relativeIndex": 13.91,
-     "rawIndex": 2.581,
-     "anchorIndex": 18.548,
+     "relativeIndex": 16.01,
+     "rawIndex": 3.0,
+     "anchorIndex": 18.742,
      "source": "Google Trends explore",
      "geo": "US",
      "window": "weekly",
@@ -79,55 +79,55 @@
       "ja": "スターフィールド図書館（COEXモール）",
       "tw": "星院圖書館（COEX Mall）",
       "cn": "星院图书馆（COEX Mall）",
-      "es": ""
+      "es": "Biblioteca Starfield (COEX Mall)"
      },
      "photoUrl": "/img/ktb/spot-8-starfield-library.webp"
     },
     {
+     "no": 12,
+     "term": "Bukchon Hanok Village",
+     "relativeIndex": 11.56,
+     "rawIndex": 3.032,
+     "anchorIndex": 26.226,
+     "source": "Google Trends explore",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-11-20..2026-12-19",
+     "matchedBy": "alias",
+     "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=US&q=Bukchon+Hanok+Village",
+     "termRank": 4,
+     "rank": 4,
+     "name": {
+      "en": "Bukchon Hanok Village",
+      "ja": "北村韓屋村",
+      "tw": "北村韓屋村",
+      "cn": "北村韩屋村",
+      "es": "Aldea hanok de Bukchon"
+     },
+     "photoUrl": "/img/ktb/bukchon-original.webp"
+    },
+    {
      "no": 16,
      "term": "N Seoul Tower",
-     "relativeIndex": 10.34,
-     "rawIndex": 2.71,
-     "anchorIndex": 26.194,
+     "relativeIndex": 9.59,
+     "rawIndex": 2.516,
+     "anchorIndex": 26.226,
      "source": "Google Trends explore",
      "geo": "US",
      "window": "weekly",
      "period": "2026-11-20..2026-12-19",
      "matchedBy": "alias",
      "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=US&q=N+Seoul+Tower",
-     "termRank": 4,
-     "rank": 4,
+     "termRank": 5,
+     "rank": 5,
      "name": {
       "en": "N Seoul Tower & Namsan Cable Car",
       "ja": "Nソウルタワー＆南山ケーブルカー",
       "tw": "N首爾塔 & 南山纜車",
       "cn": "N首尔塔 & 南山缆车",
-      "es": ""
+      "es": "Torre N de Seúl y teleférico de Namsan"
      },
      "photoUrl": "/img/ktb/spot-16-n-seoul-tower-16x10.webp?v=1213i"
-    },
-    {
-     "no": 43,
-     "term": "Cheonggyecheon",
-     "relativeIndex": 10.26,
-     "rawIndex": 2.677,
-     "anchorIndex": 26.097,
-     "source": "Google Trends explore",
-     "geo": "US",
-     "window": "weekly",
-     "period": "2026-11-20..2026-12-19",
-     "matchedBy": "alias",
-     "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=US&q=Cheonggyecheon",
-     "termRank": 5,
-     "rank": 5,
-     "name": {
-      "en": "Cheonggyecheon Stream Walk",
-      "ja": "清渓川（チョンゲチョン）散歩道",
-      "tw": "清溪川 散步道",
-      "cn": "清溪川 散步道",
-      "es": ""
-     },
-     "photoUrl": "/img/ktb/spot-43-cheonggyecheon.webp"
     }
    ]
   },
@@ -138,9 +138,9 @@
     {
      "no": 15,
      "term": "弘大",
-     "relativeIndex": 200.98,
-     "rawIndex": 52.839,
-     "anchorIndex": 26.29,
+     "relativeIndex": 200.49,
+     "rawIndex": 53.032,
+     "anchorIndex": 26.452,
      "source": "Google Trends explore",
      "geo": "JP",
      "window": "weekly",
@@ -154,16 +154,16 @@
       "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
       "tw": "弘大「想走的路」步行街 & 街頭表演區",
       "cn": "弘大「想走的路」步行街 & 街头表演区",
-      "es": ""
+      "es": "Calle peatonal de Hongdae y busking K-pop"
      },
      "photoUrl": "/img/ktb/spot-15-hongdae-walking-street-16x10.webp?v=1213i"
     },
     {
      "no": 14,
      "term": "景福宮",
-     "relativeIndex": 94.87,
-     "rawIndex": 31.0,
-     "anchorIndex": 32.677,
+     "relativeIndex": 94.61,
+     "rawIndex": 31.129,
+     "anchorIndex": 32.903,
      "source": "Google Trends explore",
      "geo": "JP",
      "window": "weekly",
@@ -177,16 +177,16 @@
       "ja": "景福宮（キョンボックン）— 韓服で無料入場",
       "tw": "景福宮（穿韓服免門票）",
       "cn": "景福宫（穿韩服免门票）",
-      "es": ""
+      "es": "Palacio Gyeongbokgung (entrada gratis con hanbok)"
      },
      "photoUrl": "/img/ktb/spot-14-gyeongbokgung-snow.webp"
     },
     {
      "no": 79,
      "term": "ソウルスカイ",
-     "relativeIndex": 30.23,
-     "rawIndex": 15.516,
-     "anchorIndex": 51.323,
+     "relativeIndex": 29.76,
+     "rawIndex": 15.323,
+     "anchorIndex": 51.484,
      "source": "Google Trends explore",
      "geo": "JP",
      "window": "weekly",
@@ -200,16 +200,16 @@
       "ja": "ソウルスカイ（ロッテワールドタワー118F）",
       "tw": "樂天世界塔 首爾天空（118樓）",
       "cn": "乐天世界塔 首尔天空（118楼）",
-      "es": ""
+      "es": "Seoul Sky (Lotte World Tower, planta 118)"
      },
      "photoUrl": "/img/ktb/spot-79-seoul-sky.webp?v=1213e"
     },
     {
      "no": 2,
      "term": "広蔵市場",
-     "relativeIndex": 27.98,
-     "rawIndex": 7.355,
-     "anchorIndex": 26.29,
+     "relativeIndex": 28.54,
+     "rawIndex": 7.548,
+     "anchorIndex": 26.452,
      "source": "Google Trends explore",
      "geo": "JP",
      "window": "weekly",
@@ -223,16 +223,16 @@
       "ja": "広蔵市場 屋台横丁（ピンデトク・麻薬キンパ）",
       "tw": "廣藏市場 美食巷（綠豆煎餅・麻藥紫菜包飯）",
       "cn": "广藏市场 美食巷（绿豆煎饼・麻药紫菜包饭）",
-      "es": ""
+      "es": "Mercado Gwangjang, callejón de comida callejera"
      },
      "photoUrl": "/img/ktb/gwangjang-original.webp"
     },
     {
      "no": 10,
      "term": "南大門市場",
-     "relativeIndex": 16.32,
-     "rawIndex": 4.29,
-     "anchorIndex": 26.29,
+     "relativeIndex": 17.44,
+     "rawIndex": 4.613,
+     "anchorIndex": 26.452,
      "source": "Google Trends explore",
      "geo": "JP",
      "window": "weekly",
@@ -246,7 +246,7 @@
       "ja": "南大門市場",
       "tw": "南大門市場",
       "cn": "南大门市场",
-      "es": ""
+      "es": "Mercado Namdaemun"
      },
      "photoUrl": "/img/ktb/spot-10-namdaemun-market-16x10.webp?v=1213i"
     }
@@ -259,9 +259,9 @@
     {
      "no": 14,
      "term": "景福宮",
-     "relativeIndex": 294.25,
-     "rawIndex": 34.645,
-     "anchorIndex": 11.774,
+     "relativeIndex": 273.1,
+     "rawIndex": 34.71,
+     "anchorIndex": 12.71,
      "source": "Google Trends explore",
      "geo": "TW",
      "window": "weekly",
@@ -275,7 +275,7 @@
       "ja": "景福宮（キョンボックン）— 韓服で無料入場",
       "tw": "景福宮（穿韓服免門票）",
       "cn": "景福宫（穿韩服免门票）",
-      "es": ""
+      "es": "Palacio Gyeongbokgung (entrada gratis con hanbok)"
      },
      "photoUrl": "/img/ktb/spot-14-gyeongbokgung-snow.webp"
     },
@@ -284,7 +284,7 @@
      "term": "弘大",
      "relativeIndex": 71.32,
      "rawIndex": 71.323,
-     "anchorIndex": 4.226,
+     "anchorIndex": 4.484,
      "source": "Google Trends explore",
      "geo": "TW",
      "window": "weekly",
@@ -298,16 +298,16 @@
       "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
       "tw": "弘大「想走的路」步行街 & 街頭表演區",
       "cn": "弘大「想走的路」步行街 & 街头表演区",
-      "es": ""
+      "es": "Calle peatonal de Hongdae y busking K-pop"
      },
      "photoUrl": "/img/ktb/spot-15-hongdae-walking-street-16x10.webp?v=1213i"
     },
     {
      "no": 26,
      "term": "甘川文化村",
-     "relativeIndex": 64.3,
-     "rawIndex": 24.871,
-     "anchorIndex": 38.677,
+     "relativeIndex": 69.46,
+     "rawIndex": 27.581,
+     "anchorIndex": 39.71,
      "source": "Google Trends explore",
      "geo": "TW",
      "window": "weekly",
@@ -321,39 +321,39 @@
       "ja": "甘川（カムチョン）文化村",
       "tw": "甘川文化村",
       "cn": "甘川文化村",
-      "es": ""
+      "es": "Aldea Cultural Gamcheon"
      },
      "photoUrl": "/img/ktb/spot-26-gamcheon-village.webp?v=1213e"
     },
     {
-     "no": 43,
-     "term": "清溪川",
-     "relativeIndex": 37.46,
-     "rawIndex": 13.581,
-     "anchorIndex": 36.258,
+     "no": 33,
+     "term": "東門市場 濟州",
+     "relativeIndex": 38.91,
+     "rawIndex": 15.452,
+     "anchorIndex": 39.71,
      "source": "Google Trends explore",
      "geo": "TW",
      "window": "weekly",
      "period": "2026-11-20..2026-12-19",
      "matchedBy": "alias",
-     "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=TW&q=%E6%B8%85%E6%BA%AA%E5%B7%9D",
+     "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=TW&q=%E6%9D%B1%E9%96%80%E5%B8%82%E5%A0%B4+%E6%BF%9F%E5%B7%9E",
      "termRank": 4,
      "rank": 4,
      "name": {
-      "en": "Cheonggyecheon Stream Walk",
-      "ja": "清渓川（チョンゲチョン）散歩道",
-      "tw": "清溪川 散步道",
-      "cn": "清溪川 散步道",
-      "es": ""
+      "en": "Dongmun Night Market & Sashimi Alley",
+      "ja": "東門（トンムン）在来市場 夜市・刺身横丁",
+      "tw": "濟州 東門傳統市場 夜市（8號門）",
+      "cn": "济州 东门传统市场 夜市（8号门）",
+      "es": "Mercado nocturno Dongmun y callejón del sashimi"
      },
-     "photoUrl": "/img/ktb/spot-43-cheonggyecheon.webp"
+     "photoUrl": "/img/ktb/dongmun-market.webp"
     },
     {
      "no": 22,
      "term": "札嘎其市場",
-     "relativeIndex": 36.61,
-     "rawIndex": 14.161,
-     "anchorIndex": 38.677,
+     "relativeIndex": 37.86,
+     "rawIndex": 15.032,
+     "anchorIndex": 39.71,
      "source": "Google Trends explore",
      "geo": "TW",
      "window": "weekly",
@@ -367,7 +367,7 @@
       "ja": "チャガルチ市場 刺身センター",
       "tw": "札嘎其市場 生魚片中心",
       "cn": "札嘎其市场 生鱼片中心",
-      "es": ""
+      "es": "Mercado de pescado Jagalchi"
      },
      "photoUrl": "/img/ktb/spot-22-jagalchi-market.webp?v=1213g"
     }
@@ -378,50 +378,119 @@
    "period": "2026-11-20..2026-12-19",
    "spots": [
     {
+     "no": 8,
+     "term": "Gangnam",
+     "relativeIndex": 485.32,
+     "rawIndex": 39.452,
+     "anchorIndex": 8.129,
+     "source": "Google Trends explore",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-11-20..2026-12-19",
+     "matchedBy": "alias",
+     "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=ES&q=Gangnam",
+     "termRank": 1,
+     "rank": 1,
+     "name": {
+      "en": "Starfield Library (Coex Mall)",
+      "ja": "スターフィールド図書館（COEXモール）",
+      "tw": "星院圖書館（COEX Mall）",
+      "cn": "星院图书馆（COEX Mall）",
+      "es": "Biblioteca Starfield (COEX Mall)"
+     },
+     "photoUrl": "/img/ktb/spot-8-starfield-library.webp"
+    },
+    {
+     "no": 9,
+     "term": "Myeongdong",
+     "relativeIndex": 48.9,
+     "rawIndex": 15.71,
+     "anchorIndex": 32.129,
+     "source": "Google Trends explore",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-11-20..2026-12-19",
+     "matchedBy": "alias",
+     "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=ES&q=Myeongdong",
+     "termRank": 2,
+     "rank": 2,
+     "name": {
+      "en": "Olive Young Myeongdong Town (Global flagship)",
+      "ja": "オリーブヤング 明洞タウン店",
+      "tw": "Olive Young 明洞城 旗艦店",
+      "cn": "Olive Young 明洞城 旗舰店",
+      "es": "Olive Young Myeongdong Town (tienda insignia global)"
+     },
+     "photoUrl": "/img/ktb/spot-9-olive-young-storefront-16x10.webp?v=1213i"
+    },
+    {
+     "no": 77,
+     "term": "Itaewon",
+     "relativeIndex": 34.54,
+     "rawIndex": 11.097,
+     "anchorIndex": 32.129,
+     "source": "Google Trends explore",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-11-20..2026-12-19",
+     "matchedBy": "alias",
+     "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=ES&q=Itaewon",
+     "termRank": 3,
+     "rank": 3,
+     "name": {
+      "en": "Gyeongnidan-gil (Itaewon Backstreet)",
+      "ja": "經理団（キョンニダン）通り",
+      "tw": "經理團路（梨泰院後街）",
+      "cn": "经理团路（梨泰院后街）",
+      "es": "Gyeongnidan-gil (callejón trasero de Itaewon)"
+     },
+     "photoUrl": "/img/ktb/spot-77-gyeongnidan-gil.webp?v=1213g"
+    },
+    {
      "no": 15,
      "term": "Hongdae",
-     "relativeIndex": 18.85,
-     "rawIndex": 5.935,
-     "anchorIndex": 31.484,
+     "relativeIndex": 21.49,
+     "rawIndex": 6.903,
+     "anchorIndex": 32.129,
      "source": "Google Trends explore",
      "geo": "ES",
      "window": "weekly",
      "period": "2026-11-20..2026-12-19",
      "matchedBy": "alias",
      "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=ES&q=Hongdae",
-     "termRank": 1,
-     "rank": 1,
+     "termRank": 4,
+     "rank": 4,
      "name": {
       "en": "Hongdae Walking Street & K-Pop Busking",
       "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
       "tw": "弘大「想走的路」步行街 & 街頭表演區",
       "cn": "弘大「想走的路」步行街 & 街头表演区",
-      "es": ""
+      "es": "Calle peatonal de Hongdae y busking K-pop"
      },
      "photoUrl": "/img/ktb/spot-15-hongdae-walking-street-16x10.webp?v=1213i"
     },
     {
-     "no": 14,
-     "term": "Gyeongbokgung",
-     "relativeIndex": 5.74,
-     "rawIndex": 1.806,
-     "anchorIndex": 31.484,
+     "no": 13,
+     "term": "Dongdaemun",
+     "relativeIndex": 5.22,
+     "rawIndex": 1.677,
+     "anchorIndex": 32.129,
      "source": "Google Trends explore",
      "geo": "ES",
      "window": "weekly",
      "period": "2026-11-20..2026-12-19",
      "matchedBy": "alias",
-     "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=ES&q=Gyeongbokgung",
-     "termRank": 2,
-     "rank": 2,
+     "url": "https://trends.google.com/trends/explore?date=today+1-m&geo=ES&q=Dongdaemun",
+     "termRank": 5,
+     "rank": 5,
      "name": {
-      "en": "Gyeongbokgung Palace (Free Hanbok Entry)",
-      "ja": "景福宮（キョンボックン）— 韓服で無料入場",
-      "tw": "景福宮（穿韓服免門票）",
-      "cn": "景福宫（穿韩服免门票）",
-      "es": ""
+      "en": "Dongdaemun Design Plaza (DDP)",
+      "ja": "東大門デザインプラザ（DDP）",
+      "tw": "東大門設計廣場（DDP）",
+      "cn": "东大门设计广场（DDP）",
+      "es": "Dongdaemun Design Plaza (DDP)"
      },
-     "photoUrl": "/img/ktb/spot-14-gyeongbokgung-snow.webp"
+     "photoUrl": "/img/ktb/spot-13-ddp-design-market.webp"
     }
    ]
   },
