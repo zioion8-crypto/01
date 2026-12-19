@@ -68,7 +68,7 @@ Entries no. 3, 5, 58, 59 and 60 were re-cropped to 4:5 (640x800) for the mobile 
 | spot-8-starfield-library.webp | Starfield Library, COEX Mall — the curved shelf wall and the sign on its crown under the glass roof; paid detail of entry no. 8 | not recorded (received 2026-12-13) | Original photograph (© Korea Travel Bible) | owner photo |
 | spot-11-banpo-hangang.webp | Some Sevit lit blue with Banpo Bridge behind, from the riverside walk — Banpo Hangang Park; paid detail of entry no. 11 | 2015-12-19 (file name) | Original photograph (© Korea Travel Bible) | owner photo |
 | spot-13-ddp-design-market.webp | The design market under the DDP — national flags along the arcade and the market crowd; paid detail of entry no. 13 | not recorded (received 2026-12-13) | Original photograph (© Korea Travel Bible) | owner photo |
-| spot-14-gyeongbokgung-snow.webp | Gwanghwamun, the palace wall and the snow-covered roofs with the mountains behind, seen from above the boulevard — Gyeongbokgung; paid detail of entry no. 14 | not recorded (received 2026-12-13) | Original photograph (© Korea Travel Bible) | owner photo |
+| spot-14-gyeongbokgung-snow.webp | Gwanghwamun, the palace wall and the snow-covered roofs with the mountains behind, seen from above the boulevard — Gyeongbokgung; detail of entry no. 14 until 2026-12-19; archive asset since 2026-12-20, no page references it (winter shot, kept for content use) | not recorded (received 2026-12-13) | Original photograph (© Korea Travel Bible) | owner photo |
 | spot-17-the-hyundai-seoul.webp | Sounds Forest walkway, The Hyundai Seoul — the paper-bear sculpture, the firs and the glass roof of the atrium; paid detail of entry no. 17 | 2021-11-06 (file name) | Original photograph (© Korea Travel Bible) | owner photo |
 | spot-43-cheonggyecheon.webp | Seoul Lantern Festival on Cheonggyecheon — the lantern floats along the stream and the crowds on both banks; paid detail of entry no. 43 | not recorded (received 2026-12-13) | Original photograph (© Korea Travel Bible) | owner photo |
 | spot-46-seongsu-gamjatang.webp | Gamjatang pot with perilla leaves and enoki — Seongsu-dong; paid detail of entry no. 46 | 2020-10-18 (file name) | Original photograph (© Korea Travel Bible) | owner photo |
@@ -190,3 +190,13 @@ These 25 places have no photograph we may publish (individual restaurants and ca
 | spot-94-seomyeon-milmyeon.webp | #94 Seomyeon Milmyeon (서면밀면) | in-house illustration (© Korea Travel Bible) |
 | spot-101-jamae-guksu.webp | #101 Jamae Guksu (자매국수) | in-house illustration (© Korea Travel Bible) |
 | spot-102-kim-hee-seon-momguk.webp | #102 Kim Hee-seon Jeju Momguk (김희선제주몸국) | in-house illustration (© Korea Travel Bible) |
+
+
+## Gyeongbokgung — four-season owner photos (received 2026-12-20)
+
+Two photographs the owner sent on 2026-12-20 for the Gyeongbokgung representative photo (entry no. 14). Both were re-saved from their pixels (EXIF/GPS stripped), cropped to 4:5, resized to 640x800 and encoded as WebP (quality 78, under 100 KB). No third-party licence and no attribution obligation. Both carry the file-name date 2020-09-26. No identifiable face: the royal guards wear masks and hats, and the passers-by at the far left of the haetae photo are only a few pixels tall at 640x800, so no blur was applied.
+
+| file | place | capture date | licence | source |
+|---|---|---|---|---|
+| spot-14-gyeongbokgung.webp | Gwanghwamun front under a clear September sky — the 光化門 signboard over the three stone arches with the royal guards in hanbok at the doors; 4:5 (640x800) — live representative photo of entry no. 14 since 2026-12-20 (photoUrl ?v=1220a) | 2020-09-26 (file name) | Original photograph (© Korea Travel Bible) | owner photo |
+| spot-14-gyeongbokgung-haetae.webp | Gwanghwamun behind the stone haetae statue on its pedestal under a blue sky — 4:5 (640x800) — archive asset for content, shorts and blog use; no page references it (2026-12-20) | 2020-09-26 (file name) | Original photograph (© Korea Travel Bible) | owner photo |
