@@ -49,7 +49,7 @@
       skinGold: 'Gold city stamp', skinHangul: 'Hangul calligraphy',
       skinsHintLocked: '\uD83D\uDD12 Share once to unlock', skinsHintOpen: 'Unlocked \u2713',
       noteLocked: 'Save or share once to unlock the 3 special designs.',
-      noteUnlocked: '3 special designs unlocked \u2014 pick one!',
+      noteUnlocked: '3 special designs unlocked \u2014 pick one!', nextCard: 'Make the next card: {name}', checkedOn: 'KTB checked {d}',
       s_flag: 'Taegukgi', s_seori: 'Seori',
       s_namsan: 'N Seoul Tower', s_hanok: 'Hanok roof', s_tteok: 'Tteokbokki',
       s_cafe: 'Seoul cafe', s_2026: '2026',
@@ -70,7 +70,7 @@
       skinGold: '金の街スタンプ', skinHangul: 'ハングル書道',
       skinsHintLocked: '\uD83D\uDD12 1回シェアで解放', skinsHintOpen: '解放済み \u2713',
       noteLocked: '保存かシェアを1回すると、スペシャルデザイン3種が解放されます。',
-      noteUnlocked: 'スペシャルデザイン3種を解放しました！',
+      noteUnlocked: 'スペシャルデザイン3種を解放しました！', nextCard: '次のカードを作る: {name}', checkedOn: 'KTB確認日 {d}',
       s_flag: '太極旗', s_seori: 'ソリ',
       s_namsan: 'Nソウルタワー', s_hanok: '韓屋の瓦', s_tteok: 'トッポッキ',
       s_cafe: 'ソウルカフェ', s_2026: '2026',
@@ -91,7 +91,7 @@
       skinGold: '金色城市章', skinHangul: '韓文書法',
       skinsHintLocked: '\uD83D\uDD12 分享一次解鎖', skinsHintOpen: '已解鎖 \u2713',
       noteLocked: '儲存或分享一次，即可解鎖3款特別設計。',
-      noteUnlocked: '已解鎖3款特別設計，選一款試試！',
+      noteUnlocked: '已解鎖3款特別設計，選一款試試！', nextCard: '做下一張卡: {name}', checkedOn: 'KTB確認日 {d}',
       s_flag: '太極旗', s_seori: '서리',
       s_namsan: '南山塔', s_hanok: '韓屋屋瓦', s_tteok: '辣炒年糕',
       s_cafe: '首爾咖啡', s_2026: '2026',
@@ -112,7 +112,7 @@
       skinGold: '金色城市章', skinHangul: '韩文书法',
       skinsHintLocked: '\uD83D\uDD12 分享一次解锁', skinsHintOpen: '已解锁 \u2713',
       noteLocked: '保存或分享一次，即可解锁3款特别设计。',
-      noteUnlocked: '已解锁3款特别设计，选一款试试！',
+      noteUnlocked: '已解锁3款特别设计，选一款试试！', nextCard: '做下一张卡: {name}', checkedOn: 'KTB确认日 {d}',
       s_flag: '太极旗', s_seori: '서리',
       s_namsan: '南山塔', s_hanok: '韩屋屋瓦', s_tteok: '辣炒年糕',
       s_cafe: '首尔咖啡', s_2026: '2026',
@@ -133,7 +133,7 @@
       skinGold: 'Sello dorado', skinHangul: 'Caligrafía hangul',
       skinsHintLocked: '\uD83D\uDD12 Comparte 1 vez', skinsHintOpen: 'Desbloqueado \u2713',
       noteLocked: 'Guarda o comparte una vez para desbloquear los 3 diseños especiales.',
-      noteUnlocked: '¡3 diseños especiales desbloqueados! Elige uno.',
+      noteUnlocked: '¡3 diseños especiales desbloqueados! Elige uno.', nextCard: 'Haz la siguiente postal: {name}', checkedOn: 'KTB comprobado el {d}',
       s_flag: 'Taegukgi', s_seori: 'Seori',
       s_namsan: 'Torre N', s_hanok: 'Tejado hanok', s_tteok: 'Tteokbokki',
       s_cafe: 'Café de Seúl', s_2026: '2026',
@@ -1383,12 +1383,44 @@
     var u = location.origin + '/hub/nearby/?utm_source=passport_card' +
       '&utm_medium=share&utm_campaign=postcard&utm_content=' +
       state.type + '#spot-' + (state.spot && state.spot.no ? state.spot.no : '');
-    return spotName() + ' · ' + cityName() + '\n' + u;
+    var vd = state.spot && state.spot.verified;
+    return spotName() + ' · ' + cityName() + (vd ? '\n' + t('checkedOn', { d: vd }) : '') + '\n' + u;
   }
   /* postcard_share_click = the attempt; postcard_share = the outcome, with
      method (webshare|copy) and result, so a cancelled share sheet or a
      failed copy is never counted as a share. The skins unlock on a
      completed share/copy, not on the click. */
+
+  /* B3: after a completed share, suggest the next card — a saved place in
+     the same city first (local favs only), else any open place there.
+     Reads spot-status.json for names; failure is silent. */
+  function suggestNext() {
+    try {
+      fetch('/hub/data/spot-status.json').then(function (r) { return r.json(); })
+      .then(function (doc) {
+        var favs = [];
+        try { favs = JSON.parse(localStorage.getItem('ktbhub.favs.v1') || '[]'); } catch (e) {}
+        var cur = state.spot && state.spot.no, city = cityOf(), best = null;
+        Object.keys(doc.spots || {}).forEach(function (k) {
+          var e = doc.spots[k], no = Number(k);
+          if (no === cur || e.city !== city || e.status === 'closed_today' || e.status === 'unknown') return;
+          var score = (favs.indexOf(no) >= 0 ? 2 : 0) + (e.grp === (state.spot && state.spot.grp) ? 1 : 0);
+          if (!best || score > best.score) best = { no: no, e: e, score: score };
+        });
+        if (!best || !el) return;
+        var nm = (best.e.name && (best.e.name[state.lang === 'zh' ? 'zh' : state.lang] || best.e.name.en)) || '';
+        var a = document.createElement('a');
+        a.href = '/hub/nearby/#spot-' + best.no;
+        a.textContent = t('nextCard', { name: nm });
+        a.style.cssText = 'display:inline-flex;min-height:44px;align-items:center;margin-top:6px;' +
+          'padding:0 14px;border-radius:999px;background:#ffe9e1;color:#d93b28;font-weight:700;text-decoration:none';
+        a.addEventListener('click', function () {
+          track('postcard_next_suggest_click', Object.assign(evParams(), { next_spot_no: best.no }));
+        });
+        el.live.appendChild(document.createElement('br')); el.live.appendChild(a);
+      }).catch(function () {});
+    } catch (e) {}
+  }
   function share() {
     if (shareBusy) return;
     /* unlock stays on the click, as shipped: measurement splits click from
@@ -1415,6 +1447,7 @@
       track('postcard_share', Object.assign(evParams(),
         { method: 'webshare', entry: 'share_button',
           result: 'success', with_file: withFile ? 'yes' : 'no' }));
+      suggestNext();
     }, function (err) {
       shareBusy = false;
       track('postcard_share', Object.assign(evParams(),
@@ -1436,6 +1469,7 @@
         { method: 'copy', entry: entry,
           result: ok ? 'copy_success' : 'copy_fail' }));
       say(ok ? t('noteCopied') : t('noteFail'), !ok);
+      if (ok) suggestNext();
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(
@@ -1479,7 +1513,7 @@
     el.back.querySelectorAll('.ktb-pc-ratio button').forEach(function (o) {
       o.setAttribute('aria-pressed', o.getAttribute('data-r') === '3x4' ? 'true' : 'false');
     });
-    say('', false);
+    say(isIAB() ? t('note') : '', false);
     el.back.hidden = false;
     state.open = true;
     document.documentElement.style.overflow = 'hidden';

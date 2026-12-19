@@ -124,7 +124,7 @@
           affK: 'Affiliate',
           resv: 'Reservation', resvAsk: 'Ask at the door — no booking line published',
           soloLbl: 'Eating alone', minLbl: 'Minimum order', priceLbl: 'Price',
-          barMap: 'Map', barSave: 'Save', barSaved: 'Saved', barOrder: 'Order card', barRoute: 'To my route',
+          barMap: 'Map', barSave: 'Save', barSaved: 'Saved', barOrder: 'Order card', barRoute: 'To my route', barSaveHint: 'If it changes, this device will tell you here.',
           barCard: 'I was here · Photo postcard',
           barRouteOn: "Saved · in today's route", barRouteGo: 'Open my route →',
           rep: "Something's wrong?", repSub: 'Hours, price, a closed day — tell us and we re-check it.',
@@ -139,7 +139,7 @@
           affK: '提携',
           resv: '予約', resvAsk: '予約は店頭で — 予約窓口の記載なし',
           soloLbl: 'お一人様', minLbl: '最低注文', priceLbl: '価格',
-          barMap: '地図', barSave: '保存', barSaved: '保存済み', barOrder: '注文カード', barRoute: '動線に入れる',
+          barMap: '地図', barSave: '保存', barSaved: '保存済み', barOrder: '注文カード', barRoute: '動線に入れる', barSaveHint: '変更があれば、この端末でここにお知らせします。',
           barCard: '来たよ · 写真ポストカード',
           barRouteOn: '保存しました · 今日の動線に追加', barRouteGo: '動線を見る →',
           rep: '情報が違う？', repSub: '営業時間・価格・休みの日、教えていただければ確認し直します。',
@@ -154,7 +154,7 @@
           affK: '合作',
           resv: '訂位', resvAsk: '現場候位 — 未公布訂位方式',
           soloLbl: '一人用餐', minLbl: '低消', priceLbl: '價格',
-          barMap: '地圖', barSave: '儲存', barSaved: '已存', barOrder: '點餐卡', barRoute: '加入動線',
+          barMap: '地圖', barSave: '儲存', barSaved: '已存', barOrder: '點餐卡', barRoute: '加入動線', barSaveHint: '若有變化，會在這台裝置上於此提醒你。',
           barCard: '我來過 · 照片明信片',
           barRouteOn: '已存 · 已加入今日動線', barRouteGo: '看我的動線 →',
           rep: '資訊有誤？', repSub: '營業時間、價格、公休日，告訴我們就重新查核。',
@@ -169,7 +169,7 @@
           affK: '合作',
           resv: '预订', resvAsk: '到店候位 — 未公布预订方式',
           soloLbl: '一人用餐', minLbl: '低消', priceLbl: '价格',
-          barMap: '地图', barSave: '保存', barSaved: '已存', barOrder: '点餐卡', barRoute: '加入动线',
+          barMap: '地图', barSave: '保存', barSaved: '已存', barOrder: '点餐卡', barRoute: '加入动线', barSaveHint: '若有变化，会在这台设备上于此提醒你。',
           barCard: '我来过 · 照片明信片',
           barRouteOn: '已保存 · 已加入今日动线', barRouteGo: '看我的动线 →',
           rep: '信息不对？', repSub: '营业时间、价格、休息日，告诉我们就会重新核实。',
@@ -184,7 +184,7 @@
           affK: 'Afiliado',
           resv: 'Reserva', resvAsk: 'Se pregunta en la puerta — no publican reservas',
           soloLbl: 'Comer solo', minLbl: 'Mínimo', priceLbl: 'Precio',
-          barMap: 'Mapa', barSave: 'Guardar', barSaved: 'Guardado', barOrder: 'Tarjeta de pedido', barRoute: 'A mi ruta',
+          barMap: 'Mapa', barSave: 'Guardar', barSaved: 'Guardado', barOrder: 'Tarjeta de pedido', barRoute: 'A mi ruta', barSaveHint: 'Si cambia, este dispositivo te lo dirá aquí.',
           barCard: 'Estuve aquí · Postal',
           barRouteOn: 'Guardado · en la ruta de hoy', barRouteGo: 'Ver mi ruta →',
           rep: '¿Algo no cuadra?', repSub: 'Horario, precio o día de cierre: dínoslo y lo revisamos.',
@@ -858,6 +858,11 @@
   function paintBar(spot) {
     if (!bar) return;
     bar.innerHTML = barHTML(spot);
+    var hint = document.createElement('p');
+    hint.className = 'ds-sd-savehint';
+    hint.textContent = T2('barSaveHint');
+    hint.style.cssText = 'margin:6px 2px 0;font-size:12px;color:#7a6e68';
+    bar.parentNode.insertBefore(hint, bar.nextSibling);
     var cardBtn = bar.querySelector('[data-sd-card]');
     if (cardBtn) {
       /* the postcard is its own sheet; the place sheet stays behind it.

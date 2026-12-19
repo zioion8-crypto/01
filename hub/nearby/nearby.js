@@ -891,7 +891,7 @@
     });
 
     el.clear.addEventListener('click', function () {
-      H.del(KEY_FAV); H.del(KEY_FIL);
+      H.del(KEY_FAV); H.del(KEY_FIL); H.del('ktb.saved.snapshot.v1'); H.del('ktb.saved.alertSeen.v1');
       st.favs = {}; st.city = ''; st.grp = ''; st.cat = ''; st.q = ''; st.flag = ''; paintFlag();
       el.q.value = ''; el.city.value = '';
       buildAreas(); buildChips(); paintSaved();
@@ -1293,6 +1293,13 @@
          behind a shut one. The reader's own sort holds inside each group. */
       rows = rows.map(function (s, i) { return { s: s, i: i, o: openState(s.no, now).st === 'open' ? 0 : 1 }; })
         .sort(function (a, b) { return a.o - b.o || a.i - b.i; })
+        .map(function (x) { return x.s; });
+    }
+    /* B2: in Saved-only view, places whose status changed today lead */
+    if (st.savedOnly && window.__ktbSavedChanges && window.__ktbSavedChanges.length) {
+      var chg = {}; window.__ktbSavedChanges.forEach(function (n) { chg[n] = 1; });
+      rows = rows.map(function (s2, i) { return { s: s2, i: i, c: chg[s2.no] ? 0 : 1 }; })
+        .sort(function (a, b) { return a.c - b.c || a.i - b.i; })
         .map(function (x) { return x.s; });
     }
     paintHero(now);

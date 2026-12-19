@@ -100,7 +100,8 @@
     "tw": "官方入口網站 12 月 14 日 21:30（韓國時間）起維護（時間可能變動），2027 年 1 月 6 日重開。在那之前落地的人要在機上或機場填寫紙本入境申報表：帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或居留卡的人兩種表格都不需要；SES 自動通關登錄者通常也不需要，但被引導到人工櫃檯或新登錄後的首次入境要填紙本。K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免不變。",
     "cn": "官方网站 12 月 14 日 21:30（韩国时间）起维护（时间可能变动），2027 年 1 月 6 日重开。在那之前落地的人要在机上或机场填写纸本入境申报表：带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或居留卡的人两种表格都不需要；SES 自动通关登记者通常也不需要，但被引导到人工柜台或新登记后的首次入境要填纸本。K-ETA 制度与到 2027 年 12 月 31 日的临时豁免不变。",
     "es": "El portal oficial cerró por mantenimiento a las 21:30 del 14 de diciembre (hora de Corea; el horario puede variar) y reabre el 6 de enero de 2027. Si aterrizas antes, rellena la tarjeta en papel en el avión o en el aeropuerto: bolígrafo, dirección del alojamiento en coreano o inglés, y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen de ambos formularios; el registro SES suele eximir también, pero se rellena el papel si te envían a una ventanilla atendida o en la primera entrada con un registro nuevo. La K-ETA y la exención hasta el 31 de diciembre de 2027 no cambian."
-   }
+   },
+   "spotNo": null
   },
   {
    "id": "christmas-day-seoul-2026-12-25",
@@ -149,7 +150,8 @@
     "tw": "宮殿依宮殿規則開放，市場與店家依各自公告營業；已核對的 109 處中，有 1 處（晉州家）把 2026 年 12 月 25 日列為公休日。營業時間、排隊與付款方式都在各卡片上，聖誕清單免費、不用註冊。",
     "cn": "宫殿按宫殿规则开放，市场和店家按各自公告营业；已核对的 109 处中，有 1 处（晋州家）把 2026 年 12 月 25 日列为公休日。营业时间、排队和付款方式都在各卡片上，圣诞清单免费、不用注册。",
     "es": "Los palacios abren por la regla de palacios y los mercados y tiendas por su propio aviso, y uno de los 109 lugares comprobados, Jinju-jip, marca el 25 de diciembre de 2026 como día de cierre. El horario, la cola y cómo pagar están en cada tarjeta; la lista de Navidad es gratis y sin cuenta."
-   }
+   },
+   "spotNo": null
   },
   {
    "id": "seoul-light-gwanghwamun",
@@ -198,7 +200,8 @@
     "tw": "即日起至 1/10，每晚 18:00–23:00 在光化門與廣場登場：6 件媒體立面作品，18:00 起每 30 分鐘一場、每晚 10 場（最後 22:30，演出只到 1/3），南側聖誕市集開到 22:00（週五、六 22:30）。市廳觀景台夜間開放到 2/9，週日也開。免門票、免預約。",
     "cn": "即日起至 1/10，每晚 18:00–23:00 在光化门与广场登场：6 件媒体立面作品，18:00 起每 30 分钟一场、每晚 10 场（最后 22:30，演出只到 1/3），南侧圣诞市集开到 22:00（周五、六 22:30）。市厅观景台夜间开放到 2/9，周日也开。免门票、免预约。",
     "es": "Cada noche de 18:00 a 23:00 hasta el 10 de enero en la plaza y la puerta: seis obras de fachada, diez pases desde las 18:00 con el último a las 22:30 (la fachada solo hasta el 3 de enero) y el mercado navideño hasta las 22:00, 22:30 viernes y sábado. El mirador del Ayuntamiento abre de noche hasta el 9 de febrero, domingos incluidos. Sin entrada ni reserva."
-   }
+   },
+   "spotNo": null
   },
   {
    "id": "seoul-plaza-ice-rink-2026-12-18",
@@ -247,7 +250,8 @@
     "cn": "开到 2/9，每天营业：周日–四 10:00–21:30，周五、六到 00:30。入场 ₩1,000，含冰鞋与头盔。首尔广场就在首尔市政府前。",
     "es": "Funciona todos los días hasta el 9 de febrero: 10:00–21:30 de domingo a jueves y hasta las 00:30 viernes y sábado. La entrada son ₩1.000 con patines y casco incluidos. Seoul Plaza es la plaza frente al Ayuntamiento."
    },
-   "source": "Seoul City and Seoul Plaza rink operator notice, 18 Dec opening 10:00, ₩1,000 with skates and helmet, to 9 Feb — added 14 Dec"
+   "source": "Seoul City and Seoul Plaza rink operator notice, 18 Dec opening 10:00, ₩1,000 with skates and helmet, to 9 Feb — added 14 Dec",
+   "spotNo": null
   },
   {
    "id": "airport-app-taxi-30-off-2026-12-31",
@@ -296,7 +300,8 @@
     "cn": "用 k.ride 或 GoHanpass 叫车，折扣码在「Ride App Pickup」告示牌上。7 座机场、11/5–12/31 适用，优惠券可能提前用完。",
     "es": "Reserva en k.ride o GoHanpass y usa el código del cartel en el punto Ride App Pickup: cubre siete aeropuertos, del 5 de noviembre al 31 de diciembre. Los cupones pueden agotarse antes."
    },
-   "source": "Korea Tourism Organization airport-taxi promotion, 5 Nov – 31 Dec 2026, k.ride / GoHanpass — added 14 Dec"
+   "source": "Korea Tourism Organization airport-taxi promotion, 5 Nov – 31 Dec 2026, k.ride / GoHanpass — added 14 Dec",
+   "spotNo": null
   },
   {
    "id": "seoul-year-end-late-night",
@@ -345,7 +350,8 @@
     "tw": "12/11、17、18、24 的 23:30–01:00 在首爾站、龍山站、江南站、水西站設臨時計程車站，全市增 1,000 輛計程車。12/17–31，行經 11 個據點的 87 條路線末班公車到 01:00（週日、公休日除外），貓頭鷹公車每晚 140 輛增為 168 輛（週二–六）。",
     "cn": "12/11、17、18、24 的 23:30–01:00 在首尔站、龙山站、江南站、水西站设临时出租车点，全市增 1,000 辆出租车。12/17–31，经过 11 个据点的 87 条线路末班公交到 01:00（周日、公休日除外），夜猫子公交每晚 140 辆增为 168 辆（周二–六）。",
     "es": "Paradas temporales en Seúl, Yongsan, Gangnam y Suseo, 23:30–01:00, los días 11, 17, 18 y 24 de diciembre, con 1.000 taxis más en la ciudad. Del 17 al 31 de diciembre el último bus llega al punto a la 01:00 en las 87 rutas por 11 puntos, salvo domingos y festivos, y los búho suben de 140 a 168 por noche, de martes a sábado."
-   }
+   },
+   "spotNo": null
   },
   {
    "id": "seoul-winter-festival",
@@ -394,7 +400,8 @@
     "tw": "12/11 至 1/31、7 個會場同步登場。今晚光化門（到 1/10）與清溪川（到 1/31）18:00–23:00 點燈，DDP 18:00–22:00（主秀 12/17 起）；光化門市集 17:30–22:00（週五、六 22:30），首爾廣場溜冰場 12/18 開幕、1,000 韓元，SEOULCon 12/29–1/1，普信閣跨年鐘聲 12/31 23:15–00:25。燈區免門票。",
     "cn": "12/11 至 1/31、7 个会场同步登场。今晚光化门（到 1/10）与清溪川（到 1/31）18:00–23:00 亮灯，DDP 18:00–22:00（主秀 12/17 起）；光化门市集 17:30–22:00（周五、六 22:30），首尔广场溜冰场 12/18 开幕、1,000 韩元，SEOULCon 12/29–1/1，普信阁跨年钟声 12/31 23:15–00:25。灯区免门票。",
     "es": "Siete sedes, del 11 de diciembre al 31 de enero. Esta noche las luces van de 18:00 a 23:00 en Gwanghwamun (hasta el 10 de enero) y en Cheonggyecheon (hasta el 31 de enero), y la fachada del DDP de 18:00 a 22:00, con su espectáculo principal desde el 17. El mercado de Gwanghwamun abre 17:30–22:00, 22:30 viernes y sábado; la pista de Seúl abre el 18 de diciembre por 1.000 wones; SEOULCon va del 29 de diciembre al 1 de enero y las campanadas de Bosingak el 31, de 23:15 a 00:25. Las luces no necesitan entrada."
-   }
+   },
+   "spotNo": null
   },
   {
    "id": "korail-strike-notice",
@@ -443,7 +450,8 @@
     "tw": "KORAIL 與工會於 12/9 23:55 達成暫定協議，原訂 12/10 的罷工取消：KTX、SRT、一般列車與首都圈電鐵都依正常時刻表行駛。工會會員 12/21–23 投票表決協議；在結果出爐前，罷工是取消但尚未最終確定，若否決，工會可再次預告，長途 KTX 前一天請看 KORAIL 公告。",
     "cn": "KORAIL 与工会于 12/9 23:55 达成临时协议，原定 12/10 的罢工取消：KTX、SRT、普通列车与首都圈电铁均按正常时刻表运行。工会会员 12/21–23 投票表决协议；结果出来前，罢工是取消但尚未最终确定，若否决，工会可再次预告，长途 KTX 前一天请看 KORAIL 公告。",
     "es": "KORAIL y el sindicato alcanzaron un acuerdo provisional el 9 de diciembre a las 23:55, así que la huelga del 10 quedó suspendida: KTX, SRT, trenes convencionales y el metro de Seúl circulan con su horario normal. Los afiliados votan el acuerdo del 21 al 23 de diciembre. Hasta esa votación la huelga está desconvocada, pero no cerrada: si se rechaza, el sindicato puede convocarla otra vez, así que mira el aviso de KORAIL el día antes de un trayecto largo en KTX."
-   }
+   },
+   "spotNo": null
   }
  ],
  "weather": {

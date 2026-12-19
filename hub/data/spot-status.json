@@ -1,0 +1,1445 @@
+{
+ "meta": {
+  "updated": "2026-12-19",
+  "checkedAt": "2026-12-19T21:23+09:00",
+  "coverage": {
+   "checked": 105,
+   "total": 109
+  },
+  "rule": "open|closed_today|notice|unknown; unknown = unobserved, never alerts. Built by scripts/build_spot_status.py from spot-closures + spots notices + today-alerts spotNo."
+ },
+ "spots": {
+  "1": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "name": {
+    "en": "Euljiro Golden Pork Belly Alley",
+    "ja": "乙支路（ウルジロ）サンスカプサン＆路地サムギョプサル",
+    "zh": "乙支路 山水甲山 & 小巷五花肉",
+    "cn": "乙支路 山水甲山 & 小巷五花肉",
+    "es": "Euljiro Golden Pork Belly Alley"
+   }
+  },
+  "2": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "name": {
+    "en": "Gwangjang Market Netflix Street Food Alley",
+    "ja": "広蔵市場 屋台横丁（ピンデトク・麻薬キンパ）",
+    "zh": "廣藏市場 美食巷（綠豆煎餅・麻藥紫菜包飯）",
+    "cn": "广藏市场 美食巷（绿豆煎饼・麻药紫菜包饭）",
+    "es": "Mercado Gwangjang, callejón de comida callejera"
+   }
+  },
+  "3": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "name": {
+    "en": "Han River Instant Ramyeon Cooker Experience",
+    "ja": "漢江公園 即席ラーメン調理器＆ピクニック",
+    "zh": "漢江公園 泡麵煮麵機 & 野餐區",
+    "cn": "汉江公园 泡面煮面机 & 野餐区",
+    "es": "Han River Instant Ramyeon Cooker Experience"
+   }
+  },
+  "4": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Myeongdong & Namdaemun",
+   "name": {
+    "en": "Myeongdong Kyoja (Handmade Kalguksu & Dumplings)",
+    "ja": "明洞餃子（ミョンドンギョジャ）本店",
+    "zh": "明洞餃子 本店（米其林必比登）",
+    "cn": "明洞饺子 本店（米其林必比登）",
+    "es": "Myeongdong Kyoja (Handmade Kalguksu & Dumplings)"
+   }
+  },
+  "5": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Daelim Changgo Gallery & Bakery",
+    "ja": "大林倉庫（テリムチャンゴ）ギャラリー＆ベーカリー",
+    "zh": "大林倉庫 畫廊烘焙",
+    "cn": "大林仓库 画廊烘焙",
+    "es": "Daelim Changgo Gallery & Bakery"
+   }
+  },
+  "6": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "name": {
+    "en": "Ikseondong Hanok Alley",
+    "ja": "益善洞（イクソンドン）韓屋通り",
+    "zh": "益善洞 韓屋街",
+    "cn": "益善洞 韩屋街",
+    "es": "Callejón hanok de Ikseondong"
+   }
+  },
+  "7": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Seongsu-dong Cafe Street",
+    "ja": "聖水洞（ソンスドン）カフェ通り",
+    "zh": "聖水洞 咖啡街",
+    "cn": "圣水洞 咖啡街",
+    "es": "Calle de cafés de Seongsu-dong"
+   }
+  },
+  "8": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Gangnam",
+   "name": {
+    "en": "Starfield Library (Coex Mall)",
+    "ja": "スターフィールド図書館（COEXモール）",
+    "zh": "星院圖書館（COEX Mall）",
+    "cn": "星院图书馆（COEX Mall）",
+    "es": "Biblioteca Starfield (COEX Mall)"
+   }
+  },
+  "9": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Myeongdong & Namdaemun",
+   "name": {
+    "en": "Olive Young Myeongdong Town (Global flagship)",
+    "ja": "オリーブヤング 明洞タウン店",
+    "zh": "Olive Young 明洞城 旗艦店",
+    "cn": "Olive Young 明洞城 旗舰店",
+    "es": "Olive Young Myeongdong Town (tienda insignia global)"
+   }
+  },
+  "10": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Myeongdong & Namdaemun",
+   "name": {
+    "en": "Namdaemun Market",
+    "ja": "南大門市場",
+    "zh": "南大門市場",
+    "cn": "南大门市场",
+    "es": "Mercado Namdaemun"
+   }
+  },
+  "11": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Gangnam",
+   "name": {
+    "en": "Banpo Hangang Park (Rainbow Fountain)",
+    "ja": "盤浦漢江公園（月光の虹噴水）",
+    "zh": "盤浦漢江公園 月光彩虹噴泉",
+    "cn": "盘浦汉江公园 月光彩虹喷泉",
+    "es": "Parque Banpo Hangang (fuente arcoíris)"
+   }
+  },
+  "12": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "name": {
+    "en": "Bukchon Hanok Village",
+    "ja": "北村韓屋村",
+    "zh": "北村韓屋村",
+    "cn": "北村韩屋村",
+    "es": "Aldea hanok de Bukchon"
+   }
+  },
+  "13": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Dongdaemun",
+   "name": {
+    "en": "Dongdaemun Design Plaza (DDP)",
+    "ja": "東大門デザインプラザ（DDP）",
+    "zh": "東大門設計廣場（DDP）",
+    "cn": "东大门设计广场（DDP）",
+    "es": "Dongdaemun Design Plaza (DDP)"
+   }
+  },
+  "14": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "name": {
+    "en": "Gyeongbokgung Palace (Free Hanbok Entry)",
+    "ja": "景福宮（キョンボックン）— 韓服で無料入場",
+    "zh": "景福宮（穿韓服免門票）",
+    "cn": "景福宫（穿韩服免门票）",
+    "es": "Palacio Gyeongbokgung (entrada gratis con hanbok)"
+   }
+  },
+  "15": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "name": {
+    "en": "Hongdae Walking Street & K-Pop Busking",
+    "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
+    "zh": "弘大「想走的路」步行街 & 街頭表演區",
+    "cn": "弘大「想走的路」步行街 & 街头表演区",
+    "es": "Calle peatonal de Hongdae y busking K-pop"
+   }
+  },
+  "16": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Itaewon & Yongsan",
+   "name": {
+    "en": "N Seoul Tower & Namsan Cable Car",
+    "ja": "Nソウルタワー＆南山ケーブルカー",
+    "zh": "N首爾塔 & 南山纜車",
+    "cn": "N首尔塔 & 南山缆车",
+    "es": "Torre N de Seúl y teleférico de Namsan"
+   }
+  },
+  "17": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "name": {
+    "en": "The Hyundai Seoul: Sounds Forest (5F)",
+    "ja": "ザ・ヒュンダイ・ソウル「サウンズ・フォレスト」",
+    "zh": "The Hyundai Seoul 聲音森林（5樓）",
+    "cn": "The Hyundai Seoul 声音森林（5楼）",
+    "es": "The Hyundai Seoul: Sounds Forest (5F)"
+   }
+  },
+  "18": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Daehangno & Seongbuk",
+   "name": {
+    "en": "Naksan Park Fortress Wall",
+    "ja": "駱山（ナクサン）公園 漢陽都城の城郭道",
+    "zh": "駱山公園 漢陽都城城牆路",
+    "cn": "骆山公园 汉阳都城城墙路",
+    "es": "Parque Naksan y muralla de la fortaleza"
+   }
+  },
+  "19": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Gangnam",
+   "name": {
+    "en": "Yoojung Sikdang (BTS Trainee Diner)",
+    "ja": "ユジョン食堂（論峴洞・BTSゆかりの店）",
+    "zh": "論峴洞 裕貞食堂（BTS 練習生時期常去的店）",
+    "cn": "论岘洞 裕贞食堂（BTS 练习生时期常去的店）",
+    "es": "Yoojung Sikdang (BTS Trainee Diner)"
+   }
+  },
+  "20": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Incheon Airport",
+   "name": {
+    "en": "Incheon Airport T1 — Bag Storage & Airport Railroad",
+    "ja": "仁川空港 第1ターミナル 手荷物預かり所",
+    "zh": "仁川機場 第1航站樓 行李寄存 & 機場鐵路",
+    "cn": "仁川机场 第1航站楼 行李寄存 & 机场铁路",
+    "es": "Incheon Airport T1 — Bag Storage & Airport Railroad"
+   }
+  },
+  "21": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seoul Station",
+   "name": {
+    "en": "Seoul Station Lockers (Subway Level B1)",
+    "ja": "ソウル駅 コインロッカー（地下1階）",
+    "zh": "首爾站 儲物櫃（地鐵 B1）",
+    "cn": "首尔站 储物柜（地铁 B1）",
+    "es": "Seoul Station Lockers (Subway Level B1)"
+   }
+  },
+  "22": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Nampo & Jung",
+   "name": {
+    "en": "Jagalchi Fish Market Center",
+    "ja": "チャガルチ市場 刺身センター",
+    "zh": "札嘎其市場 生魚片中心",
+    "cn": "札嘎其市场 生鱼片中心",
+    "es": "Mercado de pescado Jagalchi"
+   }
+  },
+  "23": {
+   "status": "unknown",
+   "verified": "2026-12-13",
+   "city": "Busan",
+   "grp": "Seomyeon & Jeonpo",
+   "name": {
+    "en": "Traditional Busan Dwaeji Gukbap",
+    "ja": "元祖 釜山テジクッパ通り",
+    "zh": "元祖 釜山豬肉湯飯巷",
+    "cn": "元祖 釜山猪肉汤饭巷",
+    "es": "Traditional Busan Dwaeji Gukbap"
+   }
+  },
+  "24": {
+   "status": "notice",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "name": {
+    "en": "Huinnyeoul Culture Village & Coastal Tunnel",
+    "ja": "影島（ヨンド）ヒンニョル文化村・海岸トンネル",
+    "zh": "影島 白淺灘文化村 & 海邊隧道",
+    "cn": "影岛 白浅滩文化村 & 海边隧道",
+    "es": "Huinnyeoul Culture Village & Coastal Tunnel"
+   },
+   "reason": "hours_change",
+   "from": "2026-01-15",
+   "to": "2026-12-19"
+  },
+  "25": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Nampo & Jung",
+   "name": {
+    "en": "Gukje Market & Bupyeong Kkangtong Night Market",
+    "ja": "国際市場・富平（プピョン）缶詰夜市",
+    "zh": "國際市場 · 富平罐頭夜市",
+    "cn": "国际市场 · 富平罐头夜市",
+    "es": "Gukje Market & Bupyeong Kkangtong Night Market"
+   }
+  },
+  "26": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Gamcheon",
+   "name": {
+    "en": "Gamcheon Culture Village",
+    "ja": "甘川（カムチョン）文化村",
+    "zh": "甘川文化村",
+    "cn": "甘川文化村",
+    "es": "Aldea Cultural Gamcheon"
+   }
+  },
+  "27": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Haeundae & Suyeong",
+   "name": {
+    "en": "Gwangalli Beach M Drone Light Show",
+    "ja": "広安里（クァンアンリ）ドローンライトショー",
+    "zh": "廣安裡海水浴場 無人機燈光秀",
+    "cn": "广安里海水浴场 无人机灯光秀",
+    "es": "Playa Gwangalli y espectáculo de drones"
+   }
+  },
+  "28": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Haeundae & Suyeong",
+   "name": {
+    "en": "Haeundae Blueline Park (Sky Capsule)",
+    "ja": "海雲台（ヘウンデ）ブルーラインパーク",
+    "zh": "海雲臺 Blue Line Park（尾浦站・天空膠囊）",
+    "cn": "海云台 Blue Line Park（尾浦站・天空胶囊）",
+    "es": "Haeundae Blueline Park (Sky Capsule)"
+   }
+  },
+  "29": {
+   "status": "unknown",
+   "verified": "2026-12-13",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "name": {
+    "en": "Jeju Authentic Black Pork (Geun-Gogi)",
+    "ja": "済州（チェジュ）黒豚クンコギの店",
+    "zh": "濟州黑豬肉 厚切烤肉店",
+    "cn": "济州黑猪肉 厚切烤肉店",
+    "es": "Jeju Authentic Black Pork (Geun-Gogi)"
+   }
+  },
+  "30": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Aewol",
+   "name": {
+    "en": "Aewol Handam Coastal Trail & Cafe Street",
+    "ja": "涯月（エウォル）ハンダム海岸カフェ通り",
+    "zh": "濟州 涯月 漢潭海邊咖啡街",
+    "cn": "济州 涯月 汉潭海边咖啡街",
+    "es": "Aewol Handam Coastal Trail & Cafe Street"
+   }
+  },
+  "31": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "name": {
+    "en": "Osulloc Tea Museum",
+    "ja": "オソルロク ティーミュージアム",
+    "zh": "Osulloc 茶園博物館",
+    "cn": "Osulloc 茶园博物馆",
+    "es": "Museo del Té Osulloc"
+   }
+  },
+  "32": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "name": {
+    "en": "Jungmun Duty Free & Sanbangsan Springs",
+    "ja": "中文（チュンムン）免税店＆山房山炭酸温泉",
+    "zh": "中文 內國人免稅店 & 山房山碳酸溫泉",
+    "cn": "中文 内国人免税店 & 山房山碳酸温泉",
+    "es": "Jungmun Duty Free & Sanbangsan Springs"
+   }
+  },
+  "33": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "name": {
+    "en": "Dongmun Night Market & Sashimi Alley",
+    "ja": "東門（トンムン）在来市場 夜市・刺身横丁",
+    "zh": "濟州 東門傳統市場 夜市（8號門）",
+    "cn": "济州 东门传统市场 夜市（8号门）",
+    "es": "Mercado nocturno Dongmun y callejón del sashimi"
+   }
+  },
+  "34": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "name": {
+    "en": "Hyeopjae Beach",
+    "ja": "挟才（ヒョプチェ）海水浴場",
+    "zh": "挾才海水浴場",
+    "cn": "挾才海水浴场",
+    "es": "Playa Hyeopjae"
+   }
+  },
+  "35": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "name": {
+    "en": "Seongsan Ilchulbong Peak (Sunrise Crater)",
+    "ja": "城山日出峰（ソンサンイルチュルボン）",
+    "zh": "城山日出峰（UNESCO 世界自然遺產）",
+    "cn": "城山日出峰（UNESCO 世界自然遗产）",
+    "es": "Pico Seongsan Ilchulbong (cráter del amanecer)"
+   }
+  },
+  "36": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "name": {
+    "en": "Seopjikoji",
+    "ja": "涉地可支（ソプチコジ）",
+    "zh": "涉地可支",
+    "cn": "涉地可支",
+    "es": "Seopjikoji"
+   }
+  },
+  "37": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "name": {
+    "en": "Euljiro Nogari Alley",
+    "ja": "乙支路（ウルジロ）ノガリ横丁",
+    "zh": "乙支路 下酒菜巷（노가리골목）",
+    "cn": "乙支路 下酒菜巷（노가리골목）",
+    "es": "Euljiro Nogari Alley"
+   }
+  },
+  "38": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "name": {
+    "en": "Manseon Hof (Draft Beer & Dried Pollack)",
+    "ja": "万善ホフ（生ビール・干しスケトウダラ）",
+    "zh": "萬善 Hof 乙支路（生啤・烤明太魚）",
+    "cn": "万善 Hof 乙支路（生啤・烤明太鱼）",
+    "es": "Manseon Hof (Draft Beer & Dried Pollack)"
+   }
+  },
+  "39": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "name": {
+    "en": "Yangdaejang (Euljiro Gopchang, 2F)",
+    "ja": "両大腸（ヤンデジャン）ホルモン（2階）",
+    "zh": "乙支路 梁大醬（烤腸・2樓）",
+    "cn": "乙支路 梁大酱（烤肠・2楼）",
+    "es": "Yangdaejang (Euljiro Gopchang, 2F)"
+   }
+  },
+  "40": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "name": {
+    "en": "Coffee Hanyakbang (Old Pharmacy Cafe)",
+    "ja": "コーヒー漢薬房（旧薬局カフェ）",
+    "zh": "Coffee Hanyakbang（舊藥房咖啡）",
+    "cn": "Coffee Hanyakbang（旧药房咖啡）",
+    "es": "Coffee Hanyakbang (Old Pharmacy Cafe)"
+   }
+  },
+  "41": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "name": {
+    "en": "Yukhoe Jamaejip (Gwangjang Raw Beef)",
+    "ja": "ユクフェジャメジプ（広蔵市場のユッケ）",
+    "zh": "肉膾姊妹店（廣藏市場 生牛肉）",
+    "cn": "肉脍姊妹店（广藏市场 生牛肉）",
+    "es": "Yukhoe Jamaejip (Gwangjang Raw Beef)"
+   }
+  },
+  "42": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "name": {
+    "en": "Bangsan Market (Kitchenware & Packing)",
+    "ja": "芳山（パンサン）総合市場（厨房用品・梱包資材）",
+    "zh": "芳山綜合市場（廚房用品・包裝）",
+    "cn": "芳山综合市场（厨房用品・包装）",
+    "es": "Bangsan Market (Kitchenware & Packing)"
+   }
+  },
+  "43": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "name": {
+    "en": "Cheonggyecheon Stream Walk",
+    "ja": "清渓川（チョンゲチョン）散歩道",
+    "zh": "清溪川 散步道",
+    "cn": "清溪川 散步道",
+    "es": "Paseo del arroyo Cheonggyecheon"
+   }
+  },
+  "44": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Myeongdong & Namdaemun",
+   "name": {
+    "en": "Miseong-og (Beef Bone Soup, Myeongdong)",
+    "ja": "ミソンオク（明洞のソルロンタン）",
+    "zh": "美成屋（明洞 雪濃湯）",
+    "cn": "美成屋（明洞 雪浓汤）",
+    "es": "Miseong-og (Beef Bone Soup, Myeongdong)"
+   }
+  },
+  "45": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Onion Seongsu (Warehouse Bakery)",
+    "ja": "オニオン 聖水（倉庫ベーカリー）",
+    "zh": "Onion 聖水（倉庫烘焙）",
+    "cn": "Onion 圣水（仓库烘焙）",
+    "es": "Onion Seongsu (Warehouse Bakery)"
+   }
+  },
+  "46": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Somunnan Seongsu Gamjatang (24h Pork Bone Soup)",
+    "ja": "ソムンナン聖水カムジャタン（24時間）",
+    "zh": "有名的聖水 豬骨湯（24小時）",
+    "cn": "有名的圣水 猪骨汤（24小时）",
+    "es": "Somunnan Seongsu Gamjatang (24h Pork Bone Soup)"
+   }
+  },
+  "47": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Seongsu Handmade Shoe Street",
+    "ja": "聖水洞 手作り靴通り",
+    "zh": "聖水洞 手工鞋街",
+    "cn": "圣水洞 手工鞋街",
+    "es": "Seongsu Handmade Shoe Street"
+   }
+  },
+  "48": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Seoul Forest Park",
+    "ja": "ソウルの森",
+    "zh": "首爾林",
+    "cn": "首尔林",
+    "es": "Bosque de Seúl (Seoul Forest)"
+   }
+  },
+  "49": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Daesong Galbi (Charcoal Pork Ribs)",
+    "ja": "テソンカルビ（炭火豚カルビ）",
+    "zh": "大成排骨（炭火豬排骨）",
+    "cn": "大成排骨（炭火猪排骨）",
+    "es": "Daesong Galbi (Charcoal Pork Ribs)"
+   }
+  },
+  "50": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Ttukseom Hangang Park",
+    "ja": "トゥクソム漢江公園",
+    "zh": "纛島漢江公園",
+    "cn": "纛岛汉江公园",
+    "es": "Ttukseom Hangang Park"
+   }
+  },
+  "51": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Seoul Brewery Seongsu (Taproom)",
+    "ja": "ソウルブルワリー 聖水（タップルーム）",
+    "zh": "首爾釀酒廠 聖水（Taproom）",
+    "cn": "首尔酿酒厂 圣水（Taproom）",
+    "es": "Seoul Brewery Seongsu (Taproom)"
+   }
+  },
+  "52": {
+   "status": "unknown",
+   "verified": "2026-12-13",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "name": {
+    "en": "Yeonmujang-gil (Seongsu Shopping Street)",
+    "ja": "練武場（ヨンムジャン）通り",
+    "zh": "練兵場街（聖水購物街）",
+    "cn": "练兵场街（圣水购物街）",
+    "es": "Yeonmujang-gil (Seongsu Shopping Street)"
+   }
+  },
+  "53": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "name": {
+    "en": "Jinju-jip (Kongguksu in a Basement)",
+    "ja": "晋州家（チンジュジプ）コングクス",
+    "zh": "晉州家（地下 豆漿面）",
+    "cn": "晋州家（地下 豆浆面）",
+    "es": "Jinju-jip (Kongguksu in a Basement)"
+   }
+  },
+  "54": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "name": {
+    "en": "Sohojeong (Andong Guksi, Yeouido)",
+    "ja": "ソホジョン 汝矣島（安東ククス）",
+    "zh": "素湖亭 汝矣島（安東湯麵）",
+    "cn": "素湖亭 汝矣岛（安东汤面）",
+    "es": "Sohojeong (Andong Guksi, Yeouido)"
+   }
+  },
+  "55": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "name": {
+    "en": "IFC Mall (Rain-Proof Lunch Court)",
+    "ja": "IFCモール（雨の日も濡れない食堂街）",
+    "zh": "IFC Mall 汝矣島（雨天午餐）",
+    "cn": "IFC Mall 汝矣岛（雨天午餐）",
+    "es": "IFC Mall (Rain-Proof Lunch Court)"
+   }
+  },
+  "56": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Daehangno & Seongbuk",
+   "name": {
+    "en": "Bugak Skyway Palgakjeong (Night-View Pavilion)",
+    "ja": "北岳（プガク）スカイウェイ八角亭",
+    "zh": "北嶽 Skyway 八角亭（夜景）",
+    "cn": "北岳 Skyway 八角亭（夜景）",
+    "es": "Bugak Skyway Palgakjeong (Night-View Pavilion)"
+   }
+  },
+  "57": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "name": {
+    "en": "Yeouido Saetgang Eco Park",
+    "ja": "汝矣島 セッカン生態公園",
+    "zh": "汝矣島 細江生態公園",
+    "cn": "汝矣岛 细江生态公园",
+    "es": "Yeouido Saetgang Eco Park"
+   }
+  },
+  "58": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "name": {
+    "en": "Yeouiseo-ro (Yeouido Riverside Cherry Road)",
+    "ja": "汝矣西路（ユウィソロ）桜並木",
+    "zh": "汝矣島 輪中路（櫻花路）",
+    "cn": "汝矣岛 轮中路（樱花路）",
+    "es": "Yeouiseo-ro (Yeouido Riverside Cherry Road)"
+   }
+  },
+  "59": {
+   "status": "notice",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "name": {
+    "en": "Gwanghwamun Square & King Sejong Statue",
+    "ja": "光化門広場＆世宗大王像",
+    "zh": "光化門廣場 & 世宗大王像",
+    "cn": "光化门广场 & 世宗大王像",
+    "es": "Plaza Gwanghwamun y estatua del rey Sejong"
+   },
+   "reason": "notice",
+   "from": "2026-12-11",
+   "to": "2027-01-10"
+  },
+  "60": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "name": {
+    "en": "Kyobo Book Centre Gwanghwamun",
+    "ja": "教保文庫 光化門店",
+    "zh": "教保文庫 光化門（B1）",
+    "cn": "教保文库 光化门（B1）",
+    "es": "Kyobo Book Centre Gwanghwamun"
+   }
+  },
+  "61": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "name": {
+    "en": "Deoksugung Palace & Jeongdong-gil",
+    "ja": "徳寿宮＆貞洞（チョンドン）通り",
+    "zh": "德壽宮 & 貞洞街",
+    "cn": "德寿宫 & 贞洞街",
+    "es": "Palacio Deoksugung y Jeongdong-gil"
+   }
+  },
+  "62": {
+   "status": "notice",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "name": {
+    "en": "Tongin Market (Coin Lunchbox)",
+    "ja": "通仁（トンイン）市場（銅銭の弁当）",
+    "zh": "通仁市場（銅錢盒飯）",
+    "cn": "通仁市场（铜钱盒饭）",
+    "es": "Tongin Market (Coin Lunchbox)"
+   },
+   "reason": "hours_change",
+   "from": "2026-09-29",
+   "to": "2027-01-30"
+  },
+  "63": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "name": {
+    "en": "Daeo Bookstore (Seochon)",
+    "ja": "テオ書店（西村）",
+    "zh": "大悟書店（西村）",
+    "cn": "大悟书店（西村）",
+    "es": "Daeo Bookstore (Seochon)"
+   }
+  },
+  "64": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "name": {
+    "en": "Tosokchon Samgyetang",
+    "ja": "土俗村（トソクチョン）サムゲタン",
+    "zh": "土俗村 參雞湯",
+    "cn": "土俗村 参鸡汤",
+    "es": "Tosokchon Samgyetang"
+   }
+  },
+  "65": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "name": {
+    "en": "Mijin (Buckwheat Noodles since 1954)",
+    "ja": "光化門ミジン（1954年創業の蕎麦）",
+    "zh": "光化門 美進（1954年開業 蕎麥麵）",
+    "cn": "光化门 美进（1954年开业 荞麦面）",
+    "es": "Mijin (Buckwheat Noodles since 1954)"
+   }
+  },
+  "66": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Itaewon & Yongsan",
+   "name": {
+    "en": "National Museum of Korea (Free)",
+    "ja": "国立中央博物館（無料）",
+    "zh": "國立中央博物館（免費）",
+    "cn": "国立中央博物馆（免费）",
+    "es": "Museo Nacional de Corea (gratis)"
+   }
+  },
+  "67": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "name": {
+    "en": "Jongmyo Royal Shrine",
+    "ja": "宗廟（チョンミョ）",
+    "zh": "宗廟",
+    "cn": "宗庙",
+    "es": "Santuario Jongmyo"
+   }
+  },
+  "68": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "name": {
+    "en": "Ssamziegil (Insadong Craft Mall)",
+    "ja": "サムジギル（仁寺洞の工芸モール）",
+    "zh": "Ssamziegil（仁寺洞文創商場）",
+    "cn": "Ssamziegil（仁寺洞文创商场）",
+    "es": "Ssamziegil (centro artesanal de Insadong)"
+   }
+  },
+  "69": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "name": {
+    "en": "Onion Anguk (Hanok Cafe)",
+    "ja": "オニオン 安国（韓屋カフェ）",
+    "zh": "Onion 安國（韓屋咖啡）",
+    "cn": "Onion 安国（韩屋咖啡）",
+    "es": "Onion Anguk (Hanok Cafe)"
+   }
+  },
+  "70": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "name": {
+    "en": "Gyeongui Line Forest Park (Yeonnam)",
+    "ja": "京義線（キョンウィソン）森の道",
+    "zh": "京義線林蔭道（延南洞）",
+    "cn": "京义线林荫道（延南洞）",
+    "es": "Gyeongui Line Forest Park (Yeonnam)"
+   }
+  },
+  "71": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "name": {
+    "en": "Mangwon Market (Kalguksu & Hongeo)",
+    "ja": "望遠（マンウォン）市場（カルグクス・干しエイ）",
+    "zh": "望遠市場（刀削麵・烤鰩魚）",
+    "cn": "望远市场（刀削面・烤鳐鱼）",
+    "es": "Mangwon Market (Kalguksu & Hongeo)"
+   }
+  },
+  "72": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "name": {
+    "en": "Mangwon Hangang Park (Sunset Deck)",
+    "ja": "望遠漢江公園（夕日のデッキ）",
+    "zh": "望遠漢江公園（日落平臺）",
+    "cn": "望远汉江公园（日落平台）",
+    "es": "Mangwon Hangang Park (Sunset Deck)"
+   }
+  },
+  "73": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "name": {
+    "en": "Anthracite Coffee Seogyo (Former Sock Factory)",
+    "ja": "アントラサイト 西橋（旧靴下工場）",
+    "zh": "Anthracite 西橋（舊襪子工廠咖啡）",
+    "cn": "Anthracite 西桥（旧袜子工厂咖啡）",
+    "es": "Anthracite Coffee Seogyo (Former Sock Factory)"
+   }
+  },
+  "74": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "name": {
+    "en": "Mapo Galmaegi (Skirt Meat on Charcoal)",
+    "ja": "麻浦カルメギ（炭火のハラミ）",
+    "zh": "麻浦烤肉（炭火裙邊肉）",
+    "cn": "麻浦烤肉（炭火裙边肉）",
+    "es": "Mapo Galmaegi (Skirt Meat on Charcoal)"
+   }
+  },
+  "75": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "name": {
+    "en": "Haneul Park (Silver Grass Field)",
+    "ja": "空（ハヌル）公園（ススキ畑）",
+    "zh": "天空公園（紫芒草）",
+    "cn": "天空公园（紫芒草）",
+    "es": "Haneul Park (Silver Grass Field)"
+   }
+  },
+  "76": {
+   "status": "unknown",
+   "verified": "2026-12-13",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "name": {
+    "en": "Sangsu-dong Cafe Street",
+    "ja": "上水（サンス）洞カフェ通り",
+    "zh": "上水洞 咖啡街",
+    "cn": "上水洞 咖啡街",
+    "es": "Sangsu-dong Cafe Street"
+   }
+  },
+  "77": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Itaewon & Yongsan",
+   "name": {
+    "en": "Gyeongnidan-gil (Itaewon Backstreet)",
+    "ja": "經理団（キョンニダン）通り",
+    "zh": "經理團路（梨泰院後街）",
+    "cn": "经理团路（梨泰院后街）",
+    "es": "Gyeongnidan-gil (callejón trasero de Itaewon)"
+   }
+  },
+  "78": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Itaewon & Yongsan",
+   "name": {
+    "en": "Leeum Museum of Art",
+    "ja": "リーウム美術館",
+    "zh": "Leeum 美術館",
+    "cn": "Leeum 美术馆",
+    "es": "Museo de Arte Leeum"
+   }
+  },
+  "79": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Jamsil",
+   "name": {
+    "en": "Seoul Sky (Lotte World Tower 118F)",
+    "ja": "ソウルスカイ（ロッテワールドタワー118F）",
+    "zh": "樂天世界塔 首爾天空（118樓）",
+    "cn": "乐天世界塔 首尔天空（118楼）",
+    "es": "Seoul Sky (Lotte World Tower, planta 118)"
+   }
+  },
+  "80": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Gangnam",
+   "name": {
+    "en": "SEA LIFE Coex Aquarium",
+    "ja": "COEXアクアリウム",
+    "zh": "COEX 水族館",
+    "cn": "COEX 水族馆",
+    "es": "SEA LIFE Coex Aquarium"
+   }
+  },
+  "81": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "name": {
+    "en": "MMCA Seoul (National Museum of Modern Art)",
+    "ja": "国立現代美術館 ソウル",
+    "zh": "國立現代美術館 首爾",
+    "cn": "国立现代美术馆 首尔",
+    "es": "MMCA Seúl (Museo Nacional de Arte Moderno)"
+   }
+  },
+  "82": {
+   "status": "notice",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "name": {
+    "en": "Taejongdae Park (Coastal Cliffs)",
+    "ja": "太宗台（テジョンデ）公園",
+    "zh": "太宗臺（海岸絕壁）",
+    "cn": "太宗台（海岸绝壁）",
+    "es": "Parque Taejongdae (acantilados costeros)"
+   },
+   "reason": "hours_change",
+   "from": "2026-07-03",
+   "to": "2026-12-19"
+  },
+  "83": {
+   "status": "notice",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "name": {
+    "en": "Jeoryeong Coastal Walk (Yeongdo)",
+    "ja": "絶影（チョリョン）海岸散歩道",
+    "zh": "絕影海岸散步路（影島）",
+    "cn": "绝影海岸散步路（影岛）",
+    "es": "Jeoryeong Coastal Walk (Yeongdo)"
+   },
+   "reason": "hours_change",
+   "from": "2026-01-15",
+   "to": "2026-12-19"
+  },
+  "84": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "name": {
+    "en": "Songdo Beach & Marine Cable Car",
+    "ja": "松島（ソンド）海水浴場＆マリンケーブルカー",
+    "zh": "松島海水浴場 & 海上纜車",
+    "cn": "松岛海水浴场 & 海上缆车",
+    "es": "Playa Songdo y teleférico marino"
+   }
+  },
+  "85": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Nampo & Jung",
+   "name": {
+    "en": "BIFF Square Seed Hotteok Row",
+    "ja": "BIFF広場 種入りホットク通り",
+    "zh": "BIFF廣場 瓜子糖餅",
+    "cn": "BIFF广场 瓜子糖饼",
+    "es": "BIFF Square Seed Hotteok Row"
+   }
+  },
+  "86": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Seomyeon & Jeonpo",
+   "name": {
+    "en": "Jeonpo Cafe Street (Seomyeon)",
+    "ja": "田浦（チョンポ）カフェ通り",
+    "zh": "田浦咖啡街（西面）",
+    "cn": "田浦咖啡街（西面）",
+    "es": "Jeonpo Cafe Street (Seomyeon)"
+   }
+  },
+  "87": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "name": {
+    "en": "Samjin Eomuk (Fish Cake Flagship)",
+    "ja": "サムジン練り物 影島本店",
+    "zh": "三進魚餅 影島本店",
+    "cn": "三进鱼饼 影岛本店",
+    "es": "Samjin Eomuk (Fish Cake Flagship)"
+   }
+  },
+  "88": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Hwangryeong",
+   "name": {
+    "en": "Hwangnyeong Mountain Beacon (Night View)",
+    "ja": "荒嶺山（ファンニョンサン）烽燧台（夜景）",
+    "zh": "荒嶺山 烽燧臺（夜景）",
+    "cn": "荒岭山 烽燧台（夜景）",
+    "es": "Hwangnyeong Mountain Beacon (Night View)"
+   }
+  },
+  "89": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Bumin",
+   "name": {
+    "en": "Busan Citizens Park",
+    "ja": "釜山市民公園",
+    "zh": "釜山市民公園",
+    "cn": "釜山市民公园",
+    "es": "Busan Citizens Park"
+   }
+  },
+  "90": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Haeundae & Suyeong",
+   "name": {
+    "en": "Haeundae Traditional Market",
+    "ja": "海雲台伝統市場",
+    "zh": "海雲臺傳統市場",
+    "cn": "海云台传统市场",
+    "es": "Mercado tradicional de Haeundae"
+   }
+  },
+  "91": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Haeundae & Suyeong",
+   "name": {
+    "en": "Haeundae Amso Galbi (Hanwoo Short Rib, since 1964)",
+    "ja": "海雲台アムソカルビ（1964年創業）",
+    "zh": "海雲臺 韓牛排骨店（1964年）",
+    "cn": "海云台 韩牛排骨店（1964年）",
+    "es": "Haeundae Amso Galbi (Hanwoo Short Rib, since 1964)"
+   }
+  },
+  "92": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Busan Station",
+   "name": {
+    "en": "Busan Station (KTX Lockers & SIM)",
+    "ja": "釜山駅（KTXロッカー＆SIM）",
+    "zh": "釜山站（KTX 儲物櫃・SIM）",
+    "cn": "釜山站（KTX 储物柜・SIM）",
+    "es": "Busan Station (KTX Lockers & SIM)"
+   }
+  },
+  "93": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Gijang",
+   "name": {
+    "en": "Songjeong Beach (Surf Side)",
+    "ja": "松亭（ソンジョン）海水浴場",
+    "zh": "松亭海水浴場（衝浪）",
+    "cn": "松亭海水浴场（冲浪）",
+    "es": "Playa Songjeong (zona de surf)"
+   }
+  },
+  "94": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Busan",
+   "grp": "Seomyeon & Jeonpo",
+   "name": {
+    "en": "Seomyeon Milmyeon (Cold Wheat Noodles)",
+    "ja": "西面（ソミョン）ミルミョン",
+    "zh": "西面 冷麥面",
+    "cn": "西面 冷麦面",
+    "es": "Seomyeon Milmyeon (Cold Wheat Noodles)"
+   }
+  },
+  "95": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "name": {
+    "en": "Hamdeok Beach (Emerald Water)",
+    "ja": "咸徳（ハムドク）海水浴場",
+    "zh": "鹹德海水浴場（翡翠海）",
+    "cn": "咸德海水浴场（翡翠海）",
+    "es": "Playa Hamdeok (agua esmeralda)"
+   }
+  },
+  "96": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "name": {
+    "en": "Manjanggul Lava Tube",
+    "ja": "万丈窟（マンジャングル）",
+    "zh": "萬丈窟（熔岩洞窟）",
+    "cn": "万丈窟（熔岩洞窟）",
+    "es": "Tubo de lava Manjanggul"
+   }
+  },
+  "97": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "name": {
+    "en": "Saryeoni Forest Path",
+    "ja": "沙羅尼（サラニ）森の道",
+    "zh": "思連尼林道",
+    "cn": "思连尼林道",
+    "es": "Saryeoni Forest Path"
+   }
+  },
+  "98": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "name": {
+    "en": "Yongnuni Oreum (Volcanic Hill)",
+    "ja": "龍眼（ヨンヌンイ）オルム",
+    "zh": "龍眼嶽（火山丘）",
+    "cn": "龙眼岳（火山丘）",
+    "es": "Yongnuni Oreum (Volcanic Hill)"
+   }
+  },
+  "99": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "name": {
+    "en": "Seogwipo Maeil Olle Market",
+    "ja": "西帰浦（ソグィポ）毎日オレ市場",
+    "zh": "西歸浦 每日偶來市場",
+    "cn": "西归浦 每日偶来市场",
+    "es": "Seogwipo Maeil Olle Market"
+   }
+  },
+  "100": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "name": {
+    "en": "Cheonjiyeon Waterfall (Night Walk)",
+    "ja": "天地淵（チョンジヨン）滝（夜の散歩）",
+    "zh": "天地淵瀑布（夜間散步）",
+    "cn": "天地渊瀑布（夜间散步）",
+    "es": "Cascada Cheonjiyeon (paseo nocturno)"
+   }
+  },
+  "101": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "name": {
+    "en": "Jamae Guksu (Jeju Pork Noodle Soup)",
+    "ja": "チャメグクス（済州の豚骨麺）",
+    "zh": "姊妹麵條（濟州 豬肉湯麵）",
+    "cn": "姊妹面条（济州 猪肉汤面）",
+    "es": "Jamae Guksu (Jeju Pork Noodle Soup)"
+   }
+  },
+  "102": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "name": {
+    "en": "Kim Hee-seon Jeju Momguk",
+    "ja": "キム・ヒソン済州モムグク",
+    "zh": "金喜善 濟州 몸국（海藻湯）",
+    "cn": "金喜善 济州 몸국（海藻汤）",
+    "es": "Kim Hee-seon Jeju Momguk"
+   }
+  },
+  "103": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "name": {
+    "en": "Ujin Haejangguk (Fern Yukgaejang)",
+    "ja": "ウジン・ヘジャングク（ワラビのユッケジャン）",
+    "zh": "宇進解酒湯（蕨菜牛肉湯）",
+    "cn": "宇进解酒汤（蕨菜牛肉汤）",
+    "es": "Ujin Haejangguk (Fern Yukgaejang)"
+   }
+  },
+  "104": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "name": {
+    "en": "Cafe Delmoondo (Hamdeok Ocean View)",
+    "ja": "カフェ・デルムンド（咸徳のオーシャンビュー）",
+    "zh": "Cafe Delmoondo（鹹德海景）",
+    "cn": "Cafe Delmoondo（咸德海景）",
+    "es": "Cafe Delmoondo (Hamdeok Ocean View)"
+   }
+  },
+  "105": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "name": {
+    "en": "Gimnyeong Beach (Clear Water)",
+    "ja": "金寧（キムニョン）海岸",
+    "zh": "金寧海水浴場",
+    "cn": "金宁海水浴场",
+    "es": "Gimnyeong Beach (Clear Water)"
+   }
+  },
+  "106": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "name": {
+    "en": "Bijarim Forest (Ancient Nutmeg Trees)",
+    "ja": "榧子林（ピジャリム）",
+    "zh": "榧子林（千年榧樹）",
+    "cn": "榧子林（千年榧树）",
+    "es": "Bijarim Forest (Ancient Nutmeg Trees)"
+   }
+  },
+  "107": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "name": {
+    "en": "Jeju International Airport (Car Rental House)",
+    "ja": "済州国際空港（レンタカー棟）",
+    "zh": "濟州國際機場（租車中心）",
+    "cn": "济州国际机场（租车中心）",
+    "es": "Jeju International Airport (Car Rental House)"
+   }
+  },
+  "108": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "name": {
+    "en": "Darangswi Oreum",
+    "ja": "ダランシオルム",
+    "zh": "達朗希嶽（다랑쉬오름）",
+    "cn": "达朗希岳（다랑쉬오름）",
+    "es": "Darangswi Oreum"
+   }
+  },
+  "109": {
+   "status": "open",
+   "verified": "2026-12-19",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "name": {
+    "en": "Pyoseon Haevichi Beach",
+    "ja": "表善（ピョソン）ヘビチ海岸",
+    "zh": "表善 Haevichi 海邊",
+    "cn": "表善 Haevichi 海边",
+    "es": "Pyoseon Haevichi Beach"
+   }
+  }
+ }
+}
