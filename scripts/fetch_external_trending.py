@@ -609,6 +609,29 @@ def _previous_is_fresh(previous, now):
     return timedelta(0) <= age <= timedelta(hours=48)
 
 
+def _period_within_48h(previous_market, now):
+    """48h guard keyed on the market's own period (supply date).
+
+    meta.updatedAt is re-stamped on every run, so it cannot bound how
+    long a preserved supply-only market (cn) may be carried forward.
+    The period is a date (or a range ending in a date); the last ISO
+    date in it is the supply date. A date-only period is treated as
+    covering that whole day, so preservation is allowed while the
+    supply date is at most 2 calendar days before today and stops
+    after that, even if updatedAt keeps being refreshed.
+    """
+    if not isinstance(previous_market, dict):
+        return False
+    dates = re.findall(r"\d{4}-\d{2}-\d{2}", str(previous_market.get("period") or ""))
+    if not dates:
+        return False
+    try:
+        supply_date = datetime.fromisoformat(dates[-1]).date()
+    except ValueError:
+        return False
+    return timedelta(0) <= (now.date() - supply_date) <= timedelta(days=2)
+
+
 def main():
     started = time.monotonic()
     now = datetime.now(KST)
@@ -714,7 +737,18 @@ def main():
                 else {}
             )
             preserved = False
-            if not merged and direct_error and previous_fresh:
+            # Supply-only markets (cn: no direct comparison, no RSS geo)
+            # have no error signal when supply is late, so an empty merge
+            # alone triggers preservation for them. The period-based 48h
+            # guard bounds carry-forward; direct markets keep the
+            # previous_fresh (updatedAt) check as well.
+            supply_only = market not in DIRECT_GEO and not geos
+            if (
+                not merged
+                and (direct_error or supply_only)
+                and _period_within_48h(previous_market, now)
+                and (supply_only or previous_fresh)
+            ):
                 previous_spots = previous_market.get("spots", [])
                 if isinstance(previous_spots, list) and previous_spots:
                     preserved = True
@@ -760,6 +794,7 @@ def main():
                 "supply": len(supplied),
                 "rss": len(rss),
                 "shown": len(merged),
+                "preserved": preserved,
                 "error": "; ".join(errors) if errors else None,
                 "top": [
                     {
