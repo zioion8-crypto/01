@@ -86,8 +86,8 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
 <!--KTB-FEED-SITUATION-->
 <section class="ktb-situation" aria-label="Of the 72 Korean-picked places (72/109), which need a check before you go?" style="margin:12px 0;padding:14px 16px;border:1px solid rgba(201,79,38,.35);border-radius:14px;background:rgba(255,138,101,.10);font-size:.95rem;line-height:1.55;overflow-wrap:anywhere">
 <h2 style="margin:0 0 6px;font-size:1.05rem;line-height:1.4">Of the 72 Korean-picked places (72/109), which need a check before you go?</h2>
-<p style="margin:0 0 6px">By city: Seoul 41/66 · Busan 15/20 · Jeju 16/23. Checked 2026-12-19: 100/109 marked open, 5/109 with a notice to check, 4/109 unconfirmed (weekly-checked anchors), and 0 marked closed that day. 105 of 109 were re-checked on 2026-12-19; the other 4 are checked weekly. The full list expands with the filters on this page; this summary is the static verdict readers and search engines see first.</p>
-<ul style="margin:0 0 6px;padding-left:1.2em"><li>Huinnyeoul Culture Village &amp; Coastal Tunnel — Notice — check before going</li><li>Gwanghwamun Square &amp; King Sejong Statue — Notice — check before going</li><li>Tongin Market (Coin Lunchbox) — Notice — check before going</li><li>Taejongdae Park (Coastal Cliffs) — Notice — check before going</li><li>Jeoryeong Coastal Walk (Yeongdo) — Notice — check before going</li></ul>
+<p style="margin:0 0 6px">By city: Seoul 41/66 · Busan 15/20 · Jeju 16/23. Checked 2026-12-20: 93/109 marked open, 4/109 with a notice to check, 4/109 unconfirmed (weekly-checked anchors), and 8 marked closed that day. 105 of 109 were re-checked on 2026-12-20; the other 4 are checked weekly. The full list expands with the filters on this page; this summary is the static verdict readers and search engines see first.</p>
+<ul style="margin:0 0 6px;padding-left:1.2em"><li>Huinnyeoul Culture Village &amp; Coastal Tunnel — Notice — check before going</li><li>Gwanghwamun Square &amp; King Sejong Statue — Notice — check before going</li><li>Taejongdae Park (Coastal Cliffs) — Notice — check before going</li><li>Jeoryeong Coastal Walk (Yeongdo) — Notice — check before going</li></ul>
 <p style="margin:0"><a href="/hub/nearby/">All 109 nearby, with status</a> · <a href="/near/">Area guides: Seoul · Busan · Jeju</a> · <a href="/alerts/">Today&#x27;s notices and closures</a></p>
 </section>
 <!--/KTB-FEED-SITUATION-->
@@ -217,8 +217,8 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
     return false;
   }
   Promise.all([
-    fetch('/hub/data/spots.json?v=20261219a').then(function (r) { return r.json(); }),
-    fetch('/hub/data/home-open.json?v=20261219a').then(function (r) { return r.json(); })
+    fetch('/hub/data/spots.json?v=20261220a').then(function (r) { return r.json(); }),
+    fetch('/hub/data/home-open.json?v=20261220a').then(function (r) { return r.json(); })
   ]).then(function (res) {
     var byNo = {}, open = {};
     (res[0].spots || []).forEach(function (s) { byNo[s.no] = s; });
