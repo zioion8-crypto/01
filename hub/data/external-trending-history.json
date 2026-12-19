@@ -3,23 +3,23 @@
   "2026-12-18": {
    "en": [
     {
-     "term": "austin reaves",
+     "term": "quinn finley",
      "termRank": 1,
-     "approxTraffic": "500+",
+     "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "US",
      "url": "https://trends.google.com/trending?geo=US"
     },
     {
-     "term": "boston blue",
+     "term": "emma stone",
      "termRank": 2,
-     "approxTraffic": "500+",
+     "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "US",
      "url": "https://trends.google.com/trending?geo=US"
     },
     {
-     "term": "elizabeth olsen",
+     "term": "lindsay lohan",
      "termRank": 3,
      "approxTraffic": "200+",
      "source": "Google Trends",
@@ -27,7 +27,7 @@
      "url": "https://trends.google.com/trending?geo=US"
     },
     {
-     "term": "wild hockey",
+     "term": "southern university basketball",
      "termRank": 4,
      "approxTraffic": "200+",
      "source": "Google Trends",
@@ -35,49 +35,49 @@
      "url": "https://trends.google.com/trending?geo=US"
     },
     {
-     "term": "ladera ranch cancer cluster",
+     "term": "who won?",
      "termRank": 5,
-     "approxTraffic": "200+",
+     "approxTraffic": "1000+",
      "source": "Google Trends",
      "geo": "US",
      "url": "https://trends.google.com/trending?geo=US"
     },
     {
-     "term": "iona basketball",
+     "term": "simu liu",
      "termRank": 6,
-     "approxTraffic": "200+",
+     "approxTraffic": "500+",
      "source": "Google Trends",
      "geo": "US",
      "url": "https://trends.google.com/trending?geo=US"
     },
     {
-     "term": "eternals",
+     "term": "내일 날씨",
      "termRank": 7,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "marvel secret wars release date",
+     "termRank": 8,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "matt weiner",
+     "termRank": 9,
      "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "US",
      "url": "https://trends.google.com/trending?geo=US"
     },
     {
-     "term": "timberwolves",
-     "termRank": 8,
-     "approxTraffic": "5000+",
-     "source": "Google Trends",
-     "geo": "US",
-     "url": "https://trends.google.com/trending?geo=US"
-    },
-    {
-     "term": "nhl standings",
-     "termRank": 9,
-     "approxTraffic": "2000+",
-     "source": "Google Trends",
-     "geo": "US",
-     "url": "https://trends.google.com/trending?geo=US"
-    },
-    {
-     "term": "mn wild",
+     "term": "kagurabachi",
      "termRank": 10,
-     "approxTraffic": "2000+",
+     "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "US",
      "url": "https://trends.google.com/trending?geo=US"
@@ -85,15 +85,15 @@
    ],
    "ja": [
     {
-     "term": "千葉 対 c大阪",
+     "term": "神戸 対 横浜fm",
      "termRank": 1,
-     "approxTraffic": "1000+",
+     "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "JP",
      "url": "https://trends.google.com/trending?geo=JP"
     },
     {
-     "term": "阪神タイガース",
+     "term": "鹿島 対 東京v",
      "termRank": 2,
      "approxTraffic": "1000+",
      "source": "Google Trends",
@@ -101,7 +101,7 @@
      "url": "https://trends.google.com/trending?geo=JP"
     },
     {
-     "term": "池谷直樹",
+     "term": "トンテキ食ってる場合じゃない",
      "termRank": 3,
      "approxTraffic": "200+",
      "source": "Google Trends",
@@ -109,57 +109,57 @@
      "url": "https://trends.google.com/trending?geo=JP"
     },
     {
-     "term": "timberwolves vs lakers",
+     "term": "アンハサウェイ",
      "termRank": 4,
-     "approxTraffic": "100+",
+     "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "JP",
      "url": "https://trends.google.com/trending?geo=JP"
     },
     {
-     "term": "京都 対 岡山",
+     "term": "栃木シティfc",
      "termRank": 5,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "アベンジャーズ/シークレットウォーズ",
+     "termRank": 6,
      "approxTraffic": "2000+",
      "source": "Google Trends",
      "geo": "JP",
      "url": "https://trends.google.com/trending?geo=JP"
     },
     {
-     "term": "三井住友銀行 不正アクセス",
-     "termRank": 6,
-     "approxTraffic": "1000+",
-     "source": "Google Trends",
-     "geo": "JP",
-     "url": "https://trends.google.com/trending?geo=JP"
-    },
-    {
-     "term": "ドラクエ 福袋",
+     "term": "教頭",
      "termRank": 7,
-     "approxTraffic": "200+",
+     "approxTraffic": "100+",
      "source": "Google Trends",
      "geo": "JP",
      "url": "https://trends.google.com/trending?geo=JP"
     },
     {
-     "term": "静岡 地震",
+     "term": "長崎 対 浦和",
      "termRank": 8,
-     "approxTraffic": "500+",
+     "approxTraffic": "5000+",
      "source": "Google Trends",
      "geo": "JP",
      "url": "https://trends.google.com/trending?geo=JP"
     },
     {
-     "term": "競輪グランプリ",
+     "term": "雫香",
      "termRank": 9,
-     "approxTraffic": "200+",
+     "approxTraffic": "100+",
      "source": "Google Trends",
      "geo": "JP",
      "url": "https://trends.google.com/trending?geo=JP"
     },
     {
-     "term": "熱海富士朔太郎",
+     "term": "田口麗斗",
      "termRank": 10,
-     "approxTraffic": "200+",
+     "approxTraffic": "500+",
      "source": "Google Trends",
      "geo": "JP",
      "url": "https://trends.google.com/trending?geo=JP"
@@ -167,15 +167,15 @@
    ],
    "tw": [
     {
-     "term": "盧卡·唐西奇",
+     "term": "拓元",
      "termRank": 1,
-     "approxTraffic": "100+",
+     "approxTraffic": "5000+",
      "source": "Google Trends",
      "geo": "TW",
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "貝克 宇",
+     "term": "txt 演唱會",
      "termRank": 2,
      "approxTraffic": "500+",
      "source": "Google Trends",
@@ -183,7 +183,7 @@
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "timberwolves vs lakers",
+     "term": "諾曼·鮑威爾",
      "termRank": 3,
      "approxTraffic": "100+",
      "source": "Google Trends",
@@ -191,7 +191,7 @@
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "希拉蕊·柯林頓",
+     "term": "黃敏珊",
      "termRank": 4,
      "approxTraffic": "500+",
      "source": "Google Trends",
@@ -199,23 +199,23 @@
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "紅包",
+     "term": "冷鋒",
      "termRank": 5,
-     "approxTraffic": "5000+",
+     "approxTraffic": "100+",
      "source": "Google Trends",
      "geo": "TW",
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "凶宅",
+     "term": "傑倫·薩格斯",
      "termRank": 6,
-     "approxTraffic": "500+",
+     "approxTraffic": "100+",
      "source": "Google Trends",
      "geo": "TW",
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "伺服器",
+     "term": "每股盈餘",
      "termRank": 7,
      "approxTraffic": "500+",
      "source": "Google Trends",
@@ -223,7 +223,7 @@
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "史蒂芬·柯瑞",
+     "term": "茶湯會",
      "termRank": 8,
      "approxTraffic": "100+",
      "source": "Google Trends",
@@ -231,23 +231,23 @@
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "智邦",
+     "term": "前megaspeed高層黃樂現身上海並遭限制出境的詳細經過與最新情況",
      "termRank": 9,
-     "approxTraffic": "500+",
+     "approxTraffic": "1000+",
      "source": "Google Trends",
      "geo": "TW",
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "籃網 對 魔術",
+     "term": "李四川小內閣",
      "termRank": 10,
-     "approxTraffic": "200+",
+     "approxTraffic": "100+",
      "source": "Google Trends",
      "geo": "TW",
      "url": "https://trends.google.com/trending?geo=TW"
     },
     {
-     "term": "廖伟雄",
+     "term": "翁嘉穗",
      "termRank": 1,
      "approxTraffic": "100+",
      "source": "Google Trends",
@@ -255,8 +255,40 @@
      "url": "https://trends.google.com/trending?geo=HK"
     },
     {
-     "term": "timberwolves vs lakers",
+     "term": "黄仁勋",
      "termRank": 2,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "诈骗",
+     "termRank": 3,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "梁傑財",
+     "termRank": 4,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "廖伟雄",
+     "termRank": 5,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "timberwolves vs lakers",
+     "termRank": 6,
      "approxTraffic": "100+",
      "source": "Google Trends",
      "geo": "HK",
@@ -264,23 +296,23 @@
     },
     {
      "term": "鄭秀文",
-     "termRank": 3,
-     "approxTraffic": "1000+",
+     "termRank": 7,
+     "approxTraffic": "2000+",
      "source": "Google Trends",
      "geo": "HK",
      "url": "https://trends.google.com/trending?geo=HK"
     },
     {
      "term": "灰狼對湖人",
-     "termRank": 4,
-     "approxTraffic": "100+",
+     "termRank": 8,
+     "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "HK",
      "url": "https://trends.google.com/trending?geo=HK"
     },
     {
      "term": "raptors vs warriors",
-     "termRank": 5,
+     "termRank": 9,
      "approxTraffic": "100+",
      "source": "Google Trends",
      "geo": "HK",
@@ -288,40 +320,8 @@
     },
     {
      "term": "洗錢",
-     "termRank": 6,
-     "approxTraffic": "200+",
-     "source": "Google Trends",
-     "geo": "HK",
-     "url": "https://trends.google.com/trending?geo=HK"
-    },
-    {
-     "term": "暴龍對勇士",
-     "termRank": 7,
-     "approxTraffic": "200+",
-     "source": "Google Trends",
-     "geo": "HK",
-     "url": "https://trends.google.com/trending?geo=HK"
-    },
-    {
-     "term": "儲蓄",
-     "termRank": 8,
-     "approxTraffic": "200+",
-     "source": "Google Trends",
-     "geo": "HK",
-     "url": "https://trends.google.com/trending?geo=HK"
-    },
-    {
-     "term": "李嘉欣",
-     "termRank": 9,
-     "approxTraffic": "500+",
-     "source": "Google Trends",
-     "geo": "HK",
-     "url": "https://trends.google.com/trending?geo=HK"
-    },
-    {
-     "term": "josie ho",
      "termRank": 10,
-     "approxTraffic": "500+",
+     "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "HK",
      "url": "https://trends.google.com/trending?geo=HK"
@@ -329,23 +329,23 @@
    ],
    "es": [
     {
-     "term": "dinero",
+     "term": "bonoloto hoy",
      "termRank": 1,
-     "approxTraffic": "5000+",
+     "approxTraffic": "1000+",
      "source": "Google Trends",
      "geo": "ES",
      "url": "https://trends.google.com/trending?geo=ES"
     },
     {
-     "term": "spurs - bulls",
+     "term": "microplástico",
      "termRank": 2,
-     "approxTraffic": "200+",
+     "approxTraffic": "500+",
      "source": "Google Trends",
      "geo": "ES",
      "url": "https://trends.google.com/trending?geo=ES"
     },
     {
-     "term": "timberwolves - lakers",
+     "term": "dinero",
      "termRank": 3,
      "approxTraffic": "500+",
      "source": "Google Trends",
@@ -353,7 +353,7 @@
      "url": "https://trends.google.com/trending?geo=ES"
     },
     {
-     "term": "celtics - jazz",
+     "term": "spurs - bulls",
      "termRank": 4,
      "approxTraffic": "200+",
      "source": "Google Trends",
@@ -361,15 +361,15 @@
      "url": "https://trends.google.com/trending?geo=ES"
     },
     {
-     "term": "wizards - knicks",
+     "term": "timberwolves - lakers",
      "termRank": 5,
-     "approxTraffic": "200+",
+     "approxTraffic": "1000+",
      "source": "Google Trends",
      "geo": "ES",
      "url": "https://trends.google.com/trending?geo=ES"
     },
     {
-     "term": "hornets - thunder",
+     "term": "celtics - jazz",
      "termRank": 6,
      "approxTraffic": "500+",
      "source": "Google Trends",
@@ -377,23 +377,23 @@
      "url": "https://trends.google.com/trending?geo=ES"
     },
     {
-     "term": "ud ibiza contra real murcia",
+     "term": "wizards - knicks",
      "termRank": 7,
-     "approxTraffic": "1000+",
-     "source": "Google Trends",
-     "geo": "ES",
-     "url": "https://trends.google.com/trending?geo=ES"
-    },
-    {
-     "term": "secret wars",
-     "termRank": 8,
      "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "ES",
      "url": "https://trends.google.com/trending?geo=ES"
     },
     {
-     "term": "raptors - warriors",
+     "term": "hornets - thunder",
+     "termRank": 8,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "ud ibiza - real murcia",
      "termRank": 9,
      "approxTraffic": "1000+",
      "source": "Google Trends",
@@ -401,9 +401,9 @@
      "url": "https://trends.google.com/trending?geo=ES"
     },
     {
-     "term": "amaral",
+     "term": "secret wars",
      "termRank": 10,
-     "approxTraffic": "500+",
+     "approxTraffic": "200+",
      "source": "Google Trends",
      "geo": "ES",
      "url": "https://trends.google.com/trending?geo=ES"
