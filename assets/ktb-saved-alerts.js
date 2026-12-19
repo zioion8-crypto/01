@@ -3,8 +3,10 @@
    /hub/data/spot-status.json against the last status this browser saw for
    each saved place (ktbhub.favs.v1). Only real transitions alert:
    open->closed_today, open->notice, closed_today->open, notice->open.
-   unknown and verified-date refreshes never alert. Snapshots older than
-   48h hide the UI. The chatbot badge is NOT touched (separate meaning). */
+   unknown and verified-date refreshes never alert. A spot-status snapshot
+   whose meta.updated is not today (KST) never alerts either, so a stale
+   deploy cannot announce yesterday's changes as today's. Snapshots older
+   than 48h hide the UI. The chatbot badge is NOT touched (separate meaning). */
 (function () {
   'use strict';
   if (window.KTBSavedAlerts) return;
@@ -165,10 +167,14 @@
 
   function run(doc) {
     if (!doc || !doc.meta || !doc.spots) return;
-    var updated = doc.meta.updated || '';
-    if (Date.now() - Date.parse(updated + 'T04:10:00+09:00') > 48 * 3600 * 1000) return; // stale: hide
+    var updated = doc.meta.updated || '', today = todayKST();
     state.spots = doc.spots; state.updated = updated;
-    var snap = get(SNAP, {}), today = todayKST(), seen = get(SEEN, {});
+    if (updated !== today) { // not today's snapshot: suppress change alerts
+      window.__ktbSavedChanges = [];
+      return;
+    }
+    if (Date.now() - Date.parse(updated + 'T04:10:00+09:00') > 48 * 3600 * 1000) return; // stale: hide
+    var snap = get(SNAP, {}), seen = get(SEEN, {});
     var seenIds = seen.date === today ? (seen.ids || []) : [];
     var changed = false;
     favs().forEach(function (no) {

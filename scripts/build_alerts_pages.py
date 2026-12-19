@@ -2913,6 +2913,16 @@ for _lg, _fields in DAY_COPY.items():
     for _key, _value in _fields.items():
         if _key == 'status_rows':
             _p['status_rows'][0:4] = _value
+            # drop any older row with the same name further down (e.g. the
+            # pre-19-Dec Christmas row contradicted the day copy's Jinju-jip row)
+            _seen = set()
+            _deduped = []
+            for _row in _p['status_rows']:
+                if _row[0] in _seen:
+                    continue
+                _seen.add(_row[0])
+                _deduped.append(_row)
+            _p['status_rows'] = _deduped
         elif _key in ('faq', 'src', 'city'):
             _col = 1 if _key == 'src' else 0
             for _name, _row in _value:

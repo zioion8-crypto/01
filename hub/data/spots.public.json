@@ -715,7 +715,7 @@
    "rain": false,
    "addrCn": "首尔 城东区 圣水二路",
    "addrZh": "首爾 城東區 聖水二路",
-   "photoUrl": "/img/ktb/seongsu-original.webp?v=20261213g",
+   "photoUrl": "/img/ktb/seongsu-original.webp?v=20261219a",
    "photoCredit": "Original photograph (Korea Travel Bible editorial archive)",
    "photoLicense": "Original photograph (© Korea Travel Bible)",
    "photoSpot": {
@@ -2576,6 +2576,10 @@
    "photoUrl": "/img/ktb/gukje-market.webp",
    "photoLicense": "CC0 1.0",
    "photoCredit": "Photo: Hankook12 / Wikimedia Commons",
+   "photoAuthor": "Hankook12",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Gukje_Market_Busan_South_Korea_02.jpg",
+   "photoKind": "photo",
+   "photoNote": "Photograph of the place",
    "discrepancy": {
     "ko": "야시장 마감은 한국관광공사 23:30, 비짓부산·중구청 계열 안내 24:00으로 갈린다. 국제시장 휴무는 '매주 일요일'과 '첫째·셋째 일요일' 표기가 공존한다.",
     "en": "Night market closing differs: Korea Tourism Organization 23:30, Visit Busan / Jung-gu Office guides 24:00. Gukje Market closing is listed both as 'every Sunday' and '1st and 3rd Sunday'.",
@@ -3163,6 +3167,10 @@
    "photoUrl": "/img/ktb/dongmun-market.webp",
    "photoLicense": "CC BY-SA 4.0",
    "photoCredit": "Photo: Grapesurgeon / Wikimedia Commons (cropped)",
+   "photoAuthor": "Grapesurgeon",
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Jeju_Dongmun_Traditional_Market_01.jpg",
+   "photoKind": "photo",
+   "photoNote": "Photograph of the place",
    "discrepancy": {
     "ko": "주간 시장 개장 표기가 자료마다 07:00과 08:00으로 다름",
     "en": "Daytime market opening is listed as 07:00 in some sources and 08:00 in others",
