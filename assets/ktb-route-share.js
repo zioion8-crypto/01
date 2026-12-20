@@ -1,0 +1,140 @@
+/* KTB 767 P1 — 동선 공유(#r=1.) + 원클릭 복제 + 패키지 배지 (2026-12-20 회장님 승인)
+   100% 무료·무가입·서버 전송 없음. 해시는 서버로 가지 않는다.
+   기존 ?spots= 링크와 day_route_share 이벤트는 그대로 둔다(하위호환). */
+(function () {
+  'use strict';
+  var FAV = 'ktbhub.favs.v1', PLAN = 'ktb.dayPlan.v1', KIT = 'ktb.routeKit.v1', UNDO = 'ktb.routeKit.undo.v1';
+  var AFF = { /* assets/ktb-day-plan.js 검증 링크 재사용 */
+    esim: 'https://airalo.tp.st/xsyqoCch', pickup: 'https://tp.st/UGLqaGLU',
+    arex: 'https://klook.tp.st/Sk58hvPT', luggage: 'https://radicalstorage.tp.st/t9WlSEgQ',
+    towerKlook: 'https://klook.tp.st/FrECEveT', towerKkday: 'https://kkday.tp.st/WRTFqVzn',
+    todo: 'https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-dayplan-todo&url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fexperiences%2Fseoul%2F'
+  };
+  var path = location.pathname;
+  var lang = /\/ja\//.test(path) ? 'ja' : /\/tw\//.test(path) ? 'tw' : /\/es\//.test(path) ? 'es' : /\/cn\//.test(path) ? 'cn' : 'en';
+  var lp = lang === 'en' || lang === 'cn' ? '' : '/' + lang;
+  var L = {
+    en: { title: 'My 3-Day Seoul Trip', shared: 'Shared route', days: '{d} days · {n} places', clone: 'Save & apply to my plan', merge: 'Add & merge', fresh: 'Start fresh with this route', cur: 'You have {a} saved · {o} overlap → merge {m} / fresh {f}', done: 'Saved to your plan.', undo: 'Undo', share: 'Share this route', copied: 'Link copied', bad: 'This link could not be read.', board: 'See the 109-place live board', closed: 'Closed today in this route: {list}', src: 'Source: {src}', kit: 'Tools & kit that travel with this route', shareMine: 'Share my saved route', day: 'Day {n}' },
+    ja: { title: '私のソウル3日間コース', shared: '共有されたコース', days: '{d}日間 · {n}か所', clone: '自分の予定に保存・適用', merge: '追加して合体', fresh: 'このコースで新規開始', cur: '保存済み{a}か所 · 重複{o} → 合体{m} / 新規{f}', done: '予定に保存しました。', undo: '元に戻す', share: 'このコースを共有', copied: 'リンクをコピーしました', bad: 'このリンクは読み取れませんでした。', board: '109か所ライブ表を見る', closed: 'このコースで本日休業：{list}', src: '出典：{src}', kit: 'このコースについてくる道具・準備物', shareMine: '保存したコースを共有', day: 'Day {n}' },
+    tw: { title: '我的首爾3天2夜路線', shared: '分享的路線', days: '{d} 天 · {n} 處', clone: '儲存並套用到我的行程', merge: '加入合併', fresh: '用這條路線重新開始', cur: '已儲存 {a} 處 · 重疊 {o} → 合併 {m} / 重新 {f}', done: '已儲存到你的行程。', undo: '復原', share: '分享這條路線', copied: '已複製連結', bad: '無法讀取這個連結。', board: '看109處即時表', closed: '這條路線今天休息：{list}', src: '來源：{src}', kit: '跟著這條路線走的工具與準備物', shareMine: '分享我儲存的路線', day: 'Day {n}' },
+    cn: { title: '我的首尔3天2夜路线', shared: '分享的路线', days: '{d} 天 · {n} 处', clone: '保存并应用到我的行程', merge: '加入合并', fresh: '用这条路线重新开始', cur: '已保存 {a} 处 · 重叠 {o} → 合并 {m} / 重新 {f}', done: '已保存到你的行程。', undo: '撤销', share: '分享这条路线', copied: '已复制链接', bad: '无法读取这个链接。', board: '看109处实时表', closed: '这条路线今天休息：{list}', src: '来源：{src}', kit: '跟着这条路线走的工具与准备物', shareMine: '分享我保存的路线', day: 'Day {n}' },
+    es: { title: 'Mi viaje de 3 días a Seúl', shared: 'Ruta compartida', days: '{d} días · {n} lugares', clone: 'Guardar y aplicar a mi plan', merge: 'Añadir y fusionar', fresh: 'Empezar de nuevo con esta ruta', cur: 'Tienes {a} guardados · {o} repetidos → fusionar {m} / nuevo {f}', done: 'Guardado en tu plan.', undo: 'Deshacer', share: 'Compartir esta ruta', copied: 'Enlace copiado', bad: 'No se pudo leer este enlace.', board: 'Ver el tablero en vivo de 109 lugares', closed: 'Cerrado hoy en esta ruta: {list}', src: 'Fuente: {src}', kit: 'Herramientas y kit que viajan con esta ruta', shareMine: 'Compartir mi ruta guardada', day: 'Día {n}' }
+  };
+  var KITL = {
+    esim: ['eSIM', AFF.esim], arex: ['AREX', AFF.arex], pickup: ['Airport pickup', AFF.pickup],
+    luggage: ['Luggage storage', AFF.luggage], tickets: ['Tickets', AFF.todo],
+    tmoney: ['T-money calc', lp + '/tools/subway-cost-calc/'],
+    speak: ['39 phrases', '/hub/speak/'],
+    order: ['Order card', lp + '/tools/order-card/'],
+    night: ['Night arrival', '/tools/night-arrival/'], rain: ['Rain plan', lp + '/tools/day-route/?rain=1']
+  };
+  function t(k, o) { var s = (L[lang] && L[lang][k]) || L.en[k] || k; if (o) for (var i in o) s = s.replace('{' + i + '}', o[i]); return s; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function track(name, p) { try { if (/[?&]qa=1(?:&|$)/.test(location.search) || window.__KTB_QA_BLOCKED) return; if (typeof window.gtag === 'function') window.gtag('event', name, p || {}); } catch (e) {} }
+  function b64uEnc(o) { return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
+  function b64uDec(s) { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; return JSON.parse(decodeURIComponent(escape(atob(s)))); }
+  function favs() { try { var a = JSON.parse(localStorage.getItem(FAV) || '[]'); return Array.isArray(a) ? a.map(Number).filter(function (n) { return n > 0; }) : []; } catch (e) { return []; } }
+  function parse() {
+    var m = location.hash.match(/#r=([^&]+)/); if (!m) return null;
+    if (m[1].indexOf('1.') !== 0) return { bad: true };
+    try {
+      var p = b64uDec(m[1].slice(2));
+      if (!p || !Array.isArray(p.d)) return { bad: true };
+      p.d = p.d.slice(0, 7).map(function (day) { return (Array.isArray(day) ? day : []).map(Number).filter(function (n) { return n >= 1 && n <= 109; }).slice(0, 12); }).filter(function (day) { return day.length; });
+      if (!p.d.length) return { bad: true };
+      p.k = (Array.isArray(p.k) ? p.k : []).filter(function (k) { return KITL[k]; }).slice(0, 10);
+      p.t = String(p.t || '').slice(0, 40); p.src = String(p.src || 'shared').slice(0, 40);
+      return p;
+    } catch (e) { return { bad: true }; }
+  }
+  function shareLink(p) { return location.origin + lp + '/tools/day-route/#r=1.' + b64uEnc(p); }
+  function doShare(p) {
+    var url = shareLink(p), stops = p.d.reduce(function (a, d) { return a + d.length; }, 0);
+    function ok(method) { track('route_share', { method: method, days: p.d.length, stops: stops, lang: lang, src: p.src || '' }); }
+    if (navigator.share) navigator.share({ title: p.t || t('title'), url: url }).then(function () { ok('web_share'); }).catch(function () {});
+    else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { ok('clipboard'); alert(t('copied')); });
+    else { prompt(t('share'), url); ok('manual'); }
+  }
+  function apply(p, mode) {
+    var before = favs(), flat = []; p.d.forEach(function (d) { d.forEach(function (n) { if (flat.indexOf(n) < 0) flat.push(n); }); });
+    try { localStorage.setItem(UNDO, JSON.stringify({ favs: before, kit: localStorage.getItem(KIT) })); } catch (e) {}
+    var after = mode === 'merge' ? before.concat(flat.filter(function (n) { return before.indexOf(n) < 0; })) : flat.slice();
+    try {
+      localStorage.setItem(FAV, JSON.stringify(after));
+      var plan = {}; try { plan = JSON.parse(localStorage.getItem(PLAN) || '{}') || {}; } catch (e) {}
+      plan.days = p.d.length <= 1 ? 1 : (p.d.length <= 3 ? 3 : 7);
+      localStorage.setItem(PLAN, JSON.stringify(plan));
+      localStorage.setItem(KIT, JSON.stringify({ k: p.k, src: p.src, l: p.l || lang, days: p.d.length, stops: flat.length, appliedAt: new Date().toISOString() }));
+    } catch (e) {}
+    track('route_clone_apply', { mode: before.length ? mode : 'empty', places_before: before.length, places_after: after.length, days: p.d.length, lang: lang, src: p.src || '' });
+    return after.length;
+  }
+  var css = '#ktbRouteShare{max-width:720px;margin:12px auto;padding:16px;border:2px solid #f0643c;border-radius:18px;background:#fff7f2;color:#2b2118;font-family:inherit}' +
+    '#ktbRouteShare h2{margin:4px 0;font-size:22px}#ktbRouteShare .rs-day{margin:8px 0;font-size:15px;line-height:1.5}' +
+    '#ktbRouteShare .rs-kit a{display:inline-block;margin:3px;padding:6px 10px;border:1px solid #f0643c;border-radius:999px;color:#c2410c;text-decoration:none;font-size:13px;background:#fff}' +
+    '#ktbRouteShare button{margin:6px 6px 0 0;padding:12px 16px;border:0;border-radius:999px;background:#f0643c;color:#fff;font-weight:700;cursor:pointer}' +
+    '#ktbRouteShare button.rs-sub{background:#fff;color:#c2410c;border:1px solid #f0643c}' +
+    '#ktbRouteShare .rs-warn{background:#fff1f2;border-radius:10px;padding:8px 10px;margin:8px 0}';
+  function mount(html) {
+    var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+    var box = document.createElement('section'); box.id = 'ktbRouteShare'; box.innerHTML = html;
+    document.body.insertBefore(box, document.body.firstChild);
+    return box;
+  }
+  function nameOf(spots, no) { var s = spots[no]; if (!s) return '#' + no; return s[lang] || (lang === 'tw' ? s.zh : '') || s.en || ('#' + no); }
+  function render(p) {
+    var flat = []; p.d.forEach(function (d) { d.forEach(function (n) { flat.push(n); }); });
+    var box = mount('<div>' + esc(t('shared')) + ' · ' + esc(t('days', { d: p.d.length, n: flat.length })) + '</div>' +
+      '<h2>' + esc(p.t || t('title')) + '</h2><div class="rs-days"></div><div class="rs-warn" hidden></div>' +
+      (p.k.length ? '<div><strong>' + esc(t('kit')) + '</strong><div class="rs-kit">' + p.k.map(function (k) {
+        return '<a href="' + esc(KITL[k][1]) + '" data-kit="' + k + '" target="_blank" rel="noopener">' + esc(KITL[k][0]) + '</a>';
+      }).join('') + '</div></div>' : '') +
+      '<div class="rs-act"><button type="button" class="rs-clone">' + esc(t('clone')) + '</button>' +
+      '<button type="button" class="rs-sub rs-share">' + esc(t('share')) + '</button></div>' +
+      '<div class="rs-msg" role="status"></div><small>' + esc(t('src', { src: p.src })) + '</small>');
+    box.querySelectorAll('[data-kit]').forEach(function (a) {
+      a.addEventListener('click', function () { track('route_kit_affiliate_click', { item: a.getAttribute('data-kit'), lang: lang, src: p.src || '' }); });
+    });
+    box.querySelector('.rs-share').addEventListener('click', function () { doShare(p); });
+    box.querySelector('.rs-clone').addEventListener('click', function () {
+      var cur = favs(), uniq = []; flat.forEach(function (n) { if (uniq.indexOf(n) < 0) uniq.push(n); });
+      var overlap = uniq.filter(function (n) { return cur.indexOf(n) >= 0; }).length;
+      var act = box.querySelector('.rs-act'), msg = box.querySelector('.rs-msg');
+      if (!cur.length) { apply(p, 'overwrite'); msg.textContent = t('done'); act.innerHTML = undoBtn(); bindUndo(box); return; }
+      act.innerHTML = '<p>' + esc(t('cur', { a: cur.length, o: overlap, m: cur.length + uniq.length - overlap, f: uniq.length })) + '</p>' +
+        '<button type="button" class="rs-merge">' + esc(t('merge')) + '</button><button type="button" class="rs-sub rs-fresh">' + esc(t('fresh')) + '</button>';
+      act.querySelector('.rs-merge').addEventListener('click', function () { apply(p, 'merge'); msg.textContent = t('done'); act.innerHTML = undoBtn(); bindUndo(box); });
+      act.querySelector('.rs-fresh').addEventListener('click', function () { apply(p, 'overwrite'); msg.textContent = t('done'); act.innerHTML = undoBtn(); bindUndo(box); });
+    });
+    function undoBtn() { return '<button type="button" class="rs-sub rs-undo">' + esc(t('undo')) + '</button>'; }
+    function bindUndo(b) { var u = b.querySelector('.rs-undo'); if (u) u.addEventListener('click', function () {
+      try { var s = JSON.parse(localStorage.getItem(UNDO) || 'null'); if (s) { localStorage.setItem(FAV, JSON.stringify(s.favs || [])); if (s.kit) localStorage.setItem(KIT, s.kit); else localStorage.removeItem(KIT); } } catch (e) {}
+      b.querySelector('.rs-msg').textContent = t('undo'); u.remove();
+    }); }
+    fetch('/hub/data/spots.json').then(function (r) { return r.json(); }).then(function (d) {
+      var spots = {}; (d.spots || []).forEach(function (s) { spots[s.no] = s; });
+      box.querySelector('.rs-days').innerHTML = p.d.map(function (day, i) {
+        return '<div class="rs-day"><strong>' + esc(t('day', { n: i + 1 })) + '</strong> ' + day.map(function (n) { return esc(nameOf(spots, n)); }).join(' → ') + '</div>';
+      }).join('');
+      return fetch('/hub/data/spot-status.json').then(function (r) { return r.json(); }).then(function (st) {
+        var closed = flat.filter(function (n) { return st.spots && st.spots[n] && st.spots[n].status === 'closed_today'; });
+        if (closed.length) { var w = box.querySelector('.rs-warn'); w.hidden = false; w.textContent = t('closed', { list: closed.map(function (n) { return nameOf(spots, n); }).join(', ') }); }
+      });
+    }).catch(function () {
+      box.querySelector('.rs-days').innerHTML = p.d.map(function (day, i) { return '<div class="rs-day"><strong>' + esc(t('day', { n: i + 1 })) + '</strong> ' + day.map(function (n) { return '#' + n; }).join(' → ') + '</div>'; }).join('');
+    });
+  }
+  function init() {
+    var p = parse();
+    if (p && p.bad) { mount('<h2>' + esc(t('bad')) + '</h2><p><a href="' + (lp || '') + '/open-today/">' + esc(t('board')) + '</a></p>'); return; }
+    if (p) { render(p); return; }
+    var saved = favs();
+    if (saved.length >= 2) {
+      var box = mount('<button type="button" class="rs-mine">' + esc(t('shareMine')) + ' (' + saved.length + ')</button>');
+      box.querySelector('.rs-mine').addEventListener('click', function () {
+        doShare({ d: [saved.slice(0, 12)], k: ['esim', 'arex', 'tmoney', 'speak', 'order'], l: lang, src: 'shared_' + lang });
+      });
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
