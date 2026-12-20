@@ -86,8 +86,8 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
 <!--KTB-FEED-SITUATION-->
 <section class="ktb-situation" aria-label="韩国人票选的72处（72/109）中，出发前要先确认哪些？" style="margin:12px 0;padding:14px 16px;border:1px solid rgba(201,79,38,.35);border-radius:14px;background:rgba(255,138,101,.10);font-size:.95rem;line-height:1.55;overflow-wrap:anywhere">
 <h2 style="margin:0 0 6px;font-size:1.05rem;line-height:1.4">韩国人票选的72处（72/109）中，出发前要先确认哪些？</h2>
-<p style="margin:0 0 6px">按城市：首尔41/66・釜山15/20・济州16/23。2026-12-20核验：标示营业中93/109、有注意事项要确认4/109、未确认4/109（每周核验的锚点），当天被标示休息的有8处。109处中有105处在2026-12-20重新核验，其余4处每周核验。完整列表可用本页筛选展开，这段摘要是读者与搜索引擎先看到的静态判定。</p>
-<ul style="margin:0 0 6px;padding-left:1.2em"><li>影岛 白浅滩文化村 &amp; 海边隧道 — 注意 — 出发前先确认</li><li>光化门广场 &amp; 世宗大王像 — 注意 — 出发前先确认</li><li>太宗台（海岸绝壁） — 注意 — 出发前先确认</li><li>绝影海岸散步路（影岛） — 注意 — 出发前先确认</li></ul>
+<p style="margin:0 0 6px">按城市：首尔41/66・釜山15/20・济州16/23。2026-12-21核验：标示营业中97/109、有注意事项要确认5/109、未确认4/109（每周核验的锚点），当天被标示休息的有3处。109处中有105处在2026-12-21重新核验，其余4处每周核验。完整列表可用本页筛选展开，这段摘要是读者与搜索引擎先看到的静态判定。</p>
+<ul style="margin:0 0 6px;padding-left:1.2em"><li>影岛 白浅滩文化村 &amp; 海边隧道 — 注意 — 出发前先确认</li><li>光化门广场 &amp; 世宗大王像 — 注意 — 出发前先确认</li><li>通仁市场（铜钱盒饭） — 注意 — 出发前先确认</li><li>太宗台（海岸绝壁） — 注意 — 出发前先确认</li><li>绝影海岸散步路（影岛） — 注意 — 出发前先确认</li></ul>
 <p style="margin:0"><a href="/hub/nearby/cn/">109处全部・含状态</a> · <a href="/cn/near/">地区指南：首尔・釜山・济州</a> · <a href="/cn/alerts/">今日通知与休息</a></p>
 </section>
 <!--/KTB-FEED-SITUATION-->
@@ -217,8 +217,8 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
     return false;
   }
   Promise.all([
-    fetch('/hub/data/spots.json?v=20261220a').then(function (r) { return r.json(); }),
-    fetch('/hub/data/home-open.json?v=20261220a').then(function (r) { return r.json(); })
+    fetch('/hub/data/spots.json?v=20261221a').then(function (r) { return r.json(); }),
+    fetch('/hub/data/home-open.json?v=20261221a').then(function (r) { return r.json(); })
   ]).then(function (res) {
     var byNo = {}, open = {};
     (res[0].spots || []).forEach(function (s) { byNo[s.no] = s; });

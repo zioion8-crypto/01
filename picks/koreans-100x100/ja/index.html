@@ -86,8 +86,8 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
 <!--KTB-FEED-SITUATION-->
 <section class="ktb-situation" aria-label="韓国人が選んだ72か所（72/109）のうち、出かける前に確認すべき場所はどこですか？" style="margin:12px 0;padding:14px 16px;border:1px solid rgba(201,79,38,.35);border-radius:14px;background:rgba(255,138,101,.10);font-size:.95rem;line-height:1.55;overflow-wrap:anywhere">
 <h2 style="margin:0 0 6px;font-size:1.05rem;line-height:1.4">韓国人が選んだ72か所（72/109）のうち、出かける前に確認すべき場所はどこですか？</h2>
-<p style="margin:0 0 6px">都市別：ソウル41/66・釜山15/20・済州16/23。2026-12-20確認：営業中93/109、注意・変更の確認が必要4/109、未確認4/109（週1回確認のアンカー）、その日に休業と表示された場所は8か所でした。109か所中105か所を2026-12-20に再確認し、残り4か所は週1回確認します。一覧全体はこのページの絞り込みで広がり、この要約が読者と検索エンジンが最初に見る静的な判定です。</p>
-<ul style="margin:0 0 6px;padding-left:1.2em"><li>影島（ヨンド）ヒンニョル文化村・海岸トンネル — 注意 — 出かける前に確認</li><li>光化門広場＆世宗大王像 — 注意 — 出かける前に確認</li><li>太宗台（テジョンデ）公園 — 注意 — 出かける前に確認</li><li>絶影（チョリョン）海岸散歩道 — 注意 — 出かける前に確認</li></ul>
+<p style="margin:0 0 6px">都市別：ソウル41/66・釜山15/20・済州16/23。2026-12-21確認：営業中97/109、注意・変更の確認が必要5/109、未確認4/109（週1回確認のアンカー）、その日に休業と表示された場所は3か所でした。109か所中105か所を2026-12-21に再確認し、残り4か所は週1回確認します。一覧全体はこのページの絞り込みで広がり、この要約が読者と検索エンジンが最初に見る静的な判定です。</p>
+<ul style="margin:0 0 6px;padding-left:1.2em"><li>影島（ヨンド）ヒンニョル文化村・海岸トンネル — 注意 — 出かける前に確認</li><li>光化門広場＆世宗大王像 — 注意 — 出かける前に確認</li><li>通仁（トンイン）市場（銅銭の弁当） — 注意 — 出かける前に確認</li><li>太宗台（テジョンデ）公園 — 注意 — 出かける前に確認</li><li>絶影（チョリョン）海岸散歩道 — 注意 — 出かける前に確認</li></ul>
 <p style="margin:0"><a href="/hub/nearby/ja/">109か所すべて・状態つき</a> · <a href="/ja/near/">エリアガイド：ソウル・釜山・済州</a> · <a href="/ja/alerts/">今日のお知らせと休業</a></p>
 </section>
 <!--/KTB-FEED-SITUATION-->
@@ -217,8 +217,8 @@ footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-si
     return false;
   }
   Promise.all([
-    fetch('/hub/data/spots.json?v=20261220a').then(function (r) { return r.json(); }),
-    fetch('/hub/data/home-open.json?v=20261220a').then(function (r) { return r.json(); })
+    fetch('/hub/data/spots.json?v=20261221a').then(function (r) { return r.json(); }),
+    fetch('/hub/data/home-open.json?v=20261221a').then(function (r) { return r.json(); })
   ]).then(function (res) {
     var byNo = {}, open = {};
     (res[0].spots || []).forEach(function (s) { byNo[s.no] = s; });

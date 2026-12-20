@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updatedAt": "2026-12-20T08:09:24+09:00",
-  "asOf": "2026-12-20",
+  "updatedAt": "2026-12-21T04:17:14+09:00",
+  "asOf": "2026-12-21",
   "sources": [
    "Google Trends explore/multiline direct comparison",
    "external-trending-supply.json",
@@ -12,16 +12,16 @@
  "markets": {
   "en": {
    "window": "weekly",
-   "period": "2026-12-20",
+   "period": "2026-12-21",
    "spots": [
     {
-     "term": "Gyeongbokgung Palace",
+     "term": "Gyeongbokgung Palace (Free Hanbok Entry)",
      "termRank": 1,
      "approxTraffic": "",
      "source": "tripadvisor",
      "geo": "US",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
      "spotNo": 14,
      "no": 14,
@@ -37,13 +37,13 @@
      "photoUrl": "/img/ktb/spot-14-gyeongbokgung.webp?v=1220a"
     },
     {
-     "term": "N Seoul Tower",
+     "term": "N Seoul Tower & Namsan Cable Car",
      "termRank": 2,
      "approxTraffic": "",
      "source": "tripadvisor",
      "geo": "US",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
      "spotNo": 16,
      "no": 16,
@@ -59,13 +59,13 @@
      "photoUrl": "/img/ktb/spot-16-n-seoul-tower-16x10.webp?v=1213i"
     },
     {
-     "term": "National Museum of Korea",
+     "term": "National Museum of Korea (Free)",
      "termRank": 3,
      "approxTraffic": "",
      "source": "tripadvisor",
      "geo": "US",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
      "spotNo": 66,
      "no": 66,
@@ -81,13 +81,13 @@
      "photoUrl": "/img/ktb/spot-66-national-museum-of-korea.webp?v=1213d"
     },
     {
-     "term": "Cheonggyecheon Stream",
+     "term": "Cheonggyecheon Stream Walk",
      "termRank": 4,
      "approxTraffic": "",
      "source": "tripadvisor",
      "geo": "US",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
      "spotNo": 43,
      "no": 43,
@@ -109,7 +109,7 @@
      "source": "tripadvisor",
      "geo": "US",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
      "spotNo": 12,
      "no": 12,
@@ -128,17 +128,17 @@
   },
   "ja": {
    "window": "weekly",
-   "period": "2026-12-20",
+   "period": "2026-12-21",
    "spots": [
     {
-     "term": "景福宮",
+     "term": "景福宮（キョンボックン）— 韓服で無料入場",
      "termRank": 1,
      "approxTraffic": "",
-     "source": "kbizin_ja",
+     "source": "korearian_ja",
      "geo": "JP",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "period": "2026-12-21",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
      "spotNo": 14,
      "no": 14,
      "matchedBy": "spotNo",
@@ -156,11 +156,11 @@
      "term": "北村韓屋村",
      "termRank": 2,
      "approxTraffic": "",
-     "source": "kbizin_ja",
+     "source": "korearian_ja",
      "geo": "JP",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "period": "2026-12-21",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
      "spotNo": 12,
      "no": 12,
      "matchedBy": "spotNo",
@@ -175,14 +175,14 @@
      "photoUrl": "/img/ktb/bukchon-original.webp"
     },
     {
-     "term": "広蔵市場",
+     "term": "広蔵市場 屋台横丁（ピンデトク・麻薬キンパ）",
      "termRank": 3,
      "approxTraffic": "",
-     "source": "kbizin_ja",
+     "source": "korearian_ja",
      "geo": "JP",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "period": "2026-12-21",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
      "spotNo": 2,
      "no": 2,
      "matchedBy": "spotNo",
@@ -197,18 +197,40 @@
      "photoUrl": "/img/ktb/gwangjang-original.webp"
     },
     {
-     "term": "聖水洞",
+     "term": "Nソウルタワー＆南山ケーブルカー",
      "termRank": 4,
      "approxTraffic": "",
-     "source": "tabi_route",
+     "source": "korearian_ja",
      "geo": "JP",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://tabi-route.com/seoul-kanko.html",
+     "period": "2026-12-21",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 16,
+     "no": 16,
+     "matchedBy": "spotNo",
+     "rank": 4,
+     "name": {
+      "en": "N Seoul Tower & Namsan Cable Car",
+      "ja": "Nソウルタワー＆南山ケーブルカー",
+      "tw": "N首爾塔 & 南山纜車",
+      "cn": "N首尔塔 & 南山缆车",
+      "es": "Torre N de Seúl y teleférico de Namsan"
+     },
+     "photoUrl": "/img/ktb/spot-16-n-seoul-tower-16x10.webp?v=1213i"
+    },
+    {
+     "term": "聖水洞（ソンスドン）カフェ通り",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-21",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
      "spotNo": 7,
      "no": 7,
      "matchedBy": "spotNo",
-     "rank": 4,
+     "rank": 5,
      "name": {
       "en": "Seongsu-dong Cafe Street",
       "ja": "聖水洞（ソンスドン）カフェ通り",
@@ -217,114 +239,26 @@
       "es": "Calle de cafés de Seongsu-dong"
      },
      "photoUrl": "/img/ktb/seongsu-original.webp?v=20261219a"
-    },
-    {
-     "term": "光化門広場",
-     "termRank": 5,
-     "approxTraffic": "",
-     "source": "kbizin_ja",
-     "geo": "JP",
-     "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://trip.kbizin.com/ja/region/seoul",
-     "spotNo": 59,
-     "no": 59,
-     "matchedBy": "spotNo",
-     "rank": 5,
-     "name": {
-      "en": "Gwanghwamun Square & King Sejong Statue",
-      "ja": "光化門広場＆世宗大王像",
-      "tw": "光化門廣場 & 世宗大王像",
-      "cn": "光化门广场 & 世宗大王像",
-      "es": "Plaza Gwanghwamun y estatua del rey Sejong"
-     },
-     "photoUrl": "/img/ktb/spot-59-gwanghwamun-square.webp?v=1213c"
     }
    ]
   },
   "tw": {
    "window": "weekly",
-   "period": "2026-12-20",
+   "period": "2026-12-21",
    "spots": [
     {
-     "term": "聖水洞",
+     "term": "景福宮（穿韓服免門票）",
      "termRank": 1,
      "approxTraffic": "",
-     "source": "dailyview",
+     "source": "korearian_tw",
      "geo": "TW",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://news.tvbs.com.tw/life/4054815",
-     "spotNo": 7,
-     "no": 7,
-     "matchedBy": "spotNo",
-     "rank": 1,
-     "name": {
-      "en": "Seongsu-dong Cafe Street",
-      "ja": "聖水洞（ソンスドン）カフェ通り",
-      "tw": "聖水洞 咖啡街",
-      "cn": "圣水洞 咖啡街",
-      "es": "Calle de cafés de Seongsu-dong"
-     },
-     "photoUrl": "/img/ktb/seongsu-original.webp?v=20261219a"
-    },
-    {
-     "term": "江南 (COEX 星空圖書館)",
-     "termRank": 2,
-     "approxTraffic": "",
-     "source": "dailyview",
-     "geo": "TW",
-     "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://news.tvbs.com.tw/life/4054815",
-     "spotNo": 8,
-     "no": 8,
-     "matchedBy": "spotNo",
-     "rank": 2,
-     "name": {
-      "en": "Starfield Library (Coex Mall)",
-      "ja": "スターフィールド図書館（COEXモール）",
-      "tw": "星院圖書館（COEX Mall）",
-      "cn": "星院图书馆（COEX Mall）",
-      "es": "Biblioteca Starfield (COEX Mall)"
-     },
-     "photoUrl": "/img/ktb/spot-8-starfield-library.webp"
-    },
-    {
-     "term": "弘大",
-     "termRank": 3,
-     "approxTraffic": "",
-     "source": "dailyview",
-     "geo": "TW",
-     "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://news.tvbs.com.tw/life/4054815",
-     "spotNo": 15,
-     "no": 15,
-     "matchedBy": "spotNo",
-     "rank": 3,
-     "name": {
-      "en": "Hongdae Walking Street & K-Pop Busking",
-      "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
-      "tw": "弘大「想走的路」步行街 & 街頭表演區",
-      "cn": "弘大「想走的路」步行街 & 街头表演区",
-      "es": "Calle peatonal de Hongdae y busking K-pop"
-     },
-     "photoUrl": "/img/ktb/spot-15-hongdae-walking-street-16x10.webp?v=1213i"
-    },
-    {
-     "term": "景福宮",
-     "termRank": 4,
-     "approxTraffic": "",
-     "source": "dailyview",
-     "geo": "TW",
-     "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://news.tvbs.com.tw/life/4054815",
+     "period": "2026-12-21",
+     "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
      "spotNo": 14,
      "no": 14,
      "matchedBy": "spotNo",
-     "rank": 4,
+     "rank": 1,
      "name": {
       "en": "Gyeongbokgung Palace (Free Hanbok Entry)",
       "ja": "景福宮（キョンボックン）— 韓服で無料入場",
@@ -335,18 +269,62 @@
      "photoUrl": "/img/ktb/spot-14-gyeongbokgung.webp?v=1220a"
     },
     {
-     "term": "廣藏市場",
-     "termRank": 5,
+     "term": "北村韓屋村",
+     "termRank": 2,
      "approxTraffic": "",
-     "source": "dailyview",
+     "source": "utravel_hk",
      "geo": "TW",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://news.tvbs.com.tw/life/4054815",
+     "period": "2026-12-21",
+     "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
+     "spotNo": 12,
+     "no": 12,
+     "matchedBy": "spotNo",
+     "rank": 2,
+     "name": {
+      "en": "Bukchon Hanok Village",
+      "ja": "北村韓屋村",
+      "tw": "北村韓屋村",
+      "cn": "北村韩屋村",
+      "es": "Aldea hanok de Bukchon"
+     },
+     "photoUrl": "/img/ktb/bukchon-original.webp"
+    },
+    {
+     "term": "N首爾塔 & 南山纜車",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "utravel_hk",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-21",
+     "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
+     "spotNo": 16,
+     "no": 16,
+     "matchedBy": "spotNo",
+     "rank": 3,
+     "name": {
+      "en": "N Seoul Tower & Namsan Cable Car",
+      "ja": "Nソウルタワー＆南山ケーブルカー",
+      "tw": "N首爾塔 & 南山纜車",
+      "cn": "N首尔塔 & 南山缆车",
+      "es": "Torre N de Seúl y teleférico de Namsan"
+     },
+     "photoUrl": "/img/ktb/spot-16-n-seoul-tower-16x10.webp?v=1213i"
+    },
+    {
+     "term": "廣藏市場 美食巷（綠豆煎餅・麻藥紫菜包飯）",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "korearian_tw",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-21",
+     "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
      "spotNo": 2,
      "no": 2,
      "matchedBy": "spotNo",
-     "rank": 5,
+     "rank": 4,
      "name": {
       "en": "Gwangjang Market Netflix Street Food Alley",
       "ja": "広蔵市場 屋台横丁（ピンデトク・麻薬キンパ）",
@@ -355,21 +333,43 @@
       "es": "Mercado Gwangjang, callejón de comida callejera"
      },
      "photoUrl": "/img/ktb/gwangjang-original.webp"
+    },
+    {
+     "term": "清溪川 散步道",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "korearian_tw",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-21",
+     "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
+     "spotNo": 43,
+     "no": 43,
+     "matchedBy": "spotNo",
+     "rank": 5,
+     "name": {
+      "en": "Cheonggyecheon Stream Walk",
+      "ja": "清渓川（チョンゲチョン）散歩道",
+      "tw": "清溪川 散步道",
+      "cn": "清溪川 散步道",
+      "es": "Paseo del arroyo Cheonggyecheon"
+     },
+     "photoUrl": "/img/ktb/spot-43-cheonggyecheon.webp"
     }
    ]
   },
   "es": {
    "window": "weekly",
-   "period": "2026-12-20",
+   "period": "2026-12-21",
    "spots": [
     {
-     "term": "Palacio de Gyeongbokgung",
+     "term": "Palacio Gyeongbokgung (entrada gratis con hanbok)",
      "termRank": 1,
      "approxTraffic": "",
      "source": "traveltheworld_es",
      "geo": "ES",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
      "spotNo": 14,
      "no": 14,
@@ -385,14 +385,14 @@
      "photoUrl": "/img/ktb/spot-14-gyeongbokgung.webp?v=1220a"
     },
     {
-     "term": "Bukchon Hanok Village",
+     "term": "Aldea hanok de Bukchon",
      "termRank": 2,
      "approxTraffic": "",
-     "source": "dosviajeros",
+     "source": "viviendodeviaje",
      "geo": "ES",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://dosviajerosviajando.es/que-ver-en-seul/",
+     "period": "2026-12-21",
+     "url": "https://www.viviendodeviaje.com/que-ver-y-hacer-en-seul/",
      "spotNo": 12,
      "no": 12,
      "matchedBy": "spotNo",
@@ -407,14 +407,14 @@
      "photoUrl": "/img/ktb/bukchon-original.webp"
     },
     {
-     "term": "Seoul Sky (Lotte World Tower)",
+     "term": "Seoul Sky (Lotte World Tower, planta 118)",
      "termRank": 3,
      "approxTraffic": "",
-     "source": "dosviajeros",
+     "source": "creatrip_es",
      "geo": "ES",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://dosviajerosviajando.es/que-ver-en-seul/",
+     "period": "2026-12-21",
+     "url": "https://creatrip.com/es/blog/15439",
      "spotNo": 79,
      "no": 79,
      "matchedBy": "spotNo",
@@ -429,63 +429,63 @@
      "photoUrl": "/img/ktb/spot-79-seoul-sky.webp?v=1213e"
     },
     {
-     "term": "Dongdaemun Design Plaza (DDP)",
-     "termRank": 5,
+     "term": "Plaza Gwanghwamun y estatua del rey Sejong",
+     "termRank": 4,
      "approxTraffic": "",
-     "source": "traveltheworld_es",
+     "source": "wonderkorea_es",
      "geo": "ES",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
-     "spotNo": 13,
-     "no": 13,
+     "period": "2026-12-21",
+     "url": "https://www.wonderkorea.kr/es-es/articles/417",
+     "spotNo": 59,
+     "no": 59,
      "matchedBy": "spotNo",
      "rank": 4,
      "name": {
-      "en": "Dongdaemun Design Plaza (DDP)",
-      "ja": "東大門デザインプラザ（DDP）",
-      "tw": "東大門設計廣場（DDP）",
-      "cn": "东大门设计广场（DDP）",
-      "es": "Dongdaemun Design Plaza (DDP)"
+      "en": "Gwanghwamun Square & King Sejong Statue",
+      "ja": "光化門広場＆世宗大王像",
+      "tw": "光化門廣場 & 世宗大王像",
+      "cn": "光化门广场 & 世宗大王像",
+      "es": "Plaza Gwanghwamun y estatua del rey Sejong"
      },
-     "photoUrl": "/img/ktb/spot-13-ddp-design-market.webp"
+     "photoUrl": "/img/ktb/spot-59-gwanghwamun-square.webp?v=1213c"
     },
     {
-     "term": "Museo Nacional de Corea",
-     "termRank": 6,
+     "term": "Paseo del arroyo Cheonggyecheon",
+     "termRank": 5,
      "approxTraffic": "",
-     "source": "traveltheworld_es",
+     "source": "daebak_es",
      "geo": "ES",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
-     "spotNo": 66,
-     "no": 66,
+     "period": "2026-12-21",
+     "url": "https://daebak.co/es/blogs/daebak-daily/christmas-in-seoul-a-guide-to-markets-lights-festive-activities",
+     "spotNo": 43,
+     "no": 43,
      "matchedBy": "spotNo",
      "rank": 5,
      "name": {
-      "en": "National Museum of Korea (Free)",
-      "ja": "国立中央博物館（無料）",
-      "tw": "國立中央博物館（免費）",
-      "cn": "国立中央博物馆（免费）",
-      "es": "Museo Nacional de Corea (gratis)"
+      "en": "Cheonggyecheon Stream Walk",
+      "ja": "清渓川（チョンゲチョン）散歩道",
+      "tw": "清溪川 散步道",
+      "cn": "清溪川 散步道",
+      "es": "Paseo del arroyo Cheonggyecheon"
      },
-     "photoUrl": "/img/ktb/spot-66-national-museum-of-korea.webp?v=1213d"
+     "photoUrl": "/img/ktb/spot-43-cheonggyecheon.webp"
     }
    ]
   },
   "cn": {
    "window": "weekly",
-   "period": "2026-12-20",
+   "period": "2026-12-21",
    "spots": [
     {
-     "term": "景福宫",
+     "term": "景福宫（穿韩服免门票）",
      "termRank": 1,
      "approxTraffic": "",
      "source": "trip_cn",
      "geo": "CN",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://gs.ctrip.com/html5/you/sight/234.html",
      "spotNo": 14,
      "no": 14,
@@ -501,13 +501,13 @@
      "photoUrl": "/img/ktb/spot-14-gyeongbokgung.webp?v=1220a"
     },
     {
-     "term": "N首尔塔",
+     "term": "N首尔塔 & 南山缆车",
      "termRank": 2,
      "approxTraffic": "",
      "source": "trip_cn",
      "geo": "CN",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://gs.ctrip.com/html5/you/sight/234.html",
      "spotNo": 16,
      "no": 16,
@@ -529,7 +529,7 @@
      "source": "trip_cn",
      "geo": "CN",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://gs.ctrip.com/html5/you/sight/234.html",
      "spotNo": 12,
      "no": 12,
@@ -545,13 +545,13 @@
      "photoUrl": "/img/ktb/bukchon-original.webp"
     },
     {
-     "term": "乐天世界塔",
+     "term": "乐天世界塔 首尔天空（118楼）",
      "termRank": 4,
      "approxTraffic": "",
      "source": "trip_cn",
      "geo": "CN",
      "window": "weekly",
-     "period": "2026-12-20",
+     "period": "2026-12-21",
      "url": "https://gs.ctrip.com/html5/you/sight/234.html",
      "spotNo": 79,
      "no": 79,
@@ -567,26 +567,26 @@
      "photoUrl": "/img/ktb/spot-79-seoul-sky.webp?v=1213e"
     },
     {
-     "term": "弘益大学 (弘大)",
+     "term": "广安里海水浴场 无人机灯光秀",
      "termRank": 5,
      "approxTraffic": "",
-     "source": "qunar",
+     "source": "mk_cn",
      "geo": "CN",
      "window": "weekly",
-     "period": "2026-12-20",
-     "url": "https://touch.travel.qunar.com/smartlist/5600130",
-     "spotNo": 15,
-     "no": 15,
+     "period": "2026-12-21",
+     "url": "https://www.mk.co.kr/cn/culture/12234286",
+     "spotNo": 27,
+     "no": 27,
      "matchedBy": "spotNo",
      "rank": 5,
      "name": {
-      "en": "Hongdae Walking Street & K-Pop Busking",
-      "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
-      "tw": "弘大「想走的路」步行街 & 街頭表演區",
-      "cn": "弘大「想走的路」步行街 & 街头表演区",
-      "es": "Calle peatonal de Hongdae y busking K-pop"
+      "en": "Gwangalli Beach M Drone Light Show",
+      "ja": "広安里（クァンアンリ）ドローンライトショー",
+      "tw": "廣安裡海水浴場 無人機燈光秀",
+      "cn": "广安里海水浴场 无人机灯光秀",
+      "es": "Playa Gwangalli y espectáculo de drones"
      },
-     "photoUrl": "/img/ktb/spot-15-hongdae-walking-street-16x10.webp?v=1213i"
+     "photoUrl": "/img/ktb/spot-27-gwangalli-beach.webp?v=1213g"
     }
    ]
   }
