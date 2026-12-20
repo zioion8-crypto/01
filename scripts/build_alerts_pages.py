@@ -2459,7 +2459,7 @@ DAY_COPY = {'en': {'calm': False,
         'h1': 'Seoul, {en_day}: Yukhoe Jamaejip, Deoksugung and Leeum shut on the Monday closing day',
         'sub': 'Checked {en_long}, {time} KST. Three of the checked 109 are shut today, Monday 21 December: Yukhoe '
                'Jamaejip in Gwangjang Market (open again Tuesday 10:30), Deoksugung (Tuesday 09:00) and Leeum Museum '
-               'of Art (Tuesday 10:00). The other 103 are open, and Tongin Market is open too — its street and shops '
+               'of Art (Tuesday 10:00). The other 106 are open, and Tongin Market is open too — its street and shops '
                'run to their own hours (07:00–21:00 guide), though its coin lunchbox cafe and coin sale shut every '
                'Monday. Monday hours: the National Museum of Korea 09:30–17:30 (night opening to 21:00 Wednesday and '
                'Saturday), MMCA Seoul 10:00–18:00 (21:00 Wednesday and Saturday), N Seoul Tower 10:00–22:30 on '
@@ -2473,7 +2473,7 @@ DAY_COPY = {'en': {'calm': False,
                'around 16:00 (41% chance over the day). Sunset 17:17.',
         'badge': 'TODAY — 3 CLOSED: YUKHOE JAMAEJIP, DEOKSUGUNG, LEEUM',
         'status_b': 'Three of the checked 109 are shut today, Monday 21 December: Yukhoe Jamaejip, Deoksugung and '
-                    'Leeum (all open again Tuesday). The other 103 are open; Tongin Market is open but its coin '
+                    'Leeum (all open again Tuesday). The other 106 are open; Tongin Market is open but its coin '
                     'lunchbox cafe closes every Monday. The National Museum is open 09:30–17:30 and MMCA Seoul '
                     '10:00–18:00. Tomorrow, Tuesday, Gyeongbokgung and Jongmyo close. Everything the winter plan '
                     'carries runs as scheduled — the Gwanghwamun lights and market every night to 10 January, the '
@@ -2495,7 +2495,7 @@ DAY_COPY = {'en': {'calm': False,
                    'Leeum. Tomorrow only two close, and on Christmas Day only Jinju-jip does.',
         'go': [('Today, Monday 21 December',
                 'Three places close: Yukhoe Jamaejip in Gwangjang Market (open again Tuesday 10:30), Deoksugung '
-                '(Tuesday 09:00) and Leeum Museum of Art (Tuesday 10:00). The other 103 are open. Tongin Market is '
+                '(Tuesday 09:00) and Leeum Museum of Art (Tuesday 10:00). The other 106 are open. Tongin Market is '
                 'open today — its street and shops run to their own hours — but its coin lunchbox cafe and coin sale '
                 'shut every Monday.'),
                ('The week ahead',
@@ -2581,9 +2581,9 @@ DAY_COPY = {'en': {'calm': False,
         'title': '3か所休み：ユッケジャメチプ・徳寿宮・リウム',
         'desc': '確認済み109か所のうち本日12月21日（月）は3か所が休み：ユッケジャメチプ、徳寿宮、リウム美術館。ソウルは−6/3℃、午後に小雪が舞う。',
         'h1': '{cjk_day}ソウル：ユッケジャメチプ・徳寿宮・リウム美術館が月曜定休で本日休み',
-        'sub': '{cjk_date} {time}（韓国時間）確認。確認済み109か所のうち3か所が本日12月21日（月）休みです：広蔵市場のユッケジャメチプ（明日10:30に開店）、徳寿宮（明日09:00）、リウム美術館（明日10:00）。残り103か所は開いており、通仁市場も開いています — 市場の路地と各店舗はそれぞれの時間（目安07:00〜21:00）で営業しますが、銅銭の弁当カフェと葉銭の販売は毎週月曜に休みます。月曜の時間：国立中央博物館09:30〜17:30（21:00までの夜間開館は水・土）、国立現代美術館ソウル10:00〜18:00（水・土は21:00）、Nソウルタワーは平日10:00〜22:30（週末・祝日23:00）、宗廟は本日は時間制観覧のみ（一般観覧不可）。ソウル広場のスケートリンクは10:00〜21:30（₩1,000）。今週：明日12月22日（火）は景福宮と宗廟が休み、水曜12月23日はチャメグクスが休み、金曜12月25日のクリスマスは晋州家が休みでソウルの18か所がこの日を営業日として公表、土曜12月26日は広安里のドローンショーが19:00・21:00、日曜12月27日は日曜定休の7か所が休みで通仁市場は営業（11:00〜16:00、第四日曜）。ソウルは明け方は晴れ、午前はおおむね晴れ、午後は晴れ時々曇りで、日の出前−6℃・最高3℃、16時ごろに小雪が舞い（一日の降水確率41%）。日の入り17:17。',
+        'sub': '{cjk_date} {time}（韓国時間）確認。確認済み109か所のうち3か所が本日12月21日（月）休みです：広蔵市場のユッケジャメチプ（明日10:30に開店）、徳寿宮（明日09:00）、リウム美術館（明日10:00）。残り106か所は開いており、通仁市場も開いています — 市場の路地と各店舗はそれぞれの時間（目安07:00〜21:00）で営業しますが、銅銭の弁当カフェと葉銭の販売は毎週月曜に休みます。月曜の時間：国立中央博物館09:30〜17:30（21:00までの夜間開館は水・土）、国立現代美術館ソウル10:00〜18:00（水・土は21:00）、Nソウルタワーは平日10:00〜22:30（週末・祝日23:00）、宗廟は本日は時間制観覧のみ（一般観覧不可）。ソウル広場のスケートリンクは10:00〜21:30（₩1,000）。今週：明日12月22日（火）は景福宮と宗廟が休み、水曜12月23日はチャメグクスが休み、金曜12月25日のクリスマスは晋州家が休みでソウルの18か所がこの日を営業日として公表、土曜12月26日は広安里のドローンショーが19:00・21:00、日曜12月27日は日曜定休の7か所が休みで通仁市場は営業（11:00〜16:00、第四日曜）。ソウルは明け方は晴れ、午前はおおむね晴れ、午後は晴れ時々曇りで、日の出前−6℃・最高3℃、16時ごろに小雪が舞い（一日の降水確率41%）。日の入り17:17。',
         'badge': '本日 — 3か所休み：ユッケジャメチプ・徳寿宮・リウム',
-        'status_b': '確認済み109か所のうち3か所が本日12月21日（月）休みです：ユッケジャメチプ、徳寿宮、リウム美術館（いずれも明日再開）。残り103か所は開いており、通仁市場は開きますが銅銭の弁当カフェは毎週月曜休み。国立中央博物館は09:30〜17:30、国立現代美術館ソウルは10:00〜18:00で開いています。明日火曜は景福宮と宗廟が休み。冬の予定はすべて予定どおり：光化門のライトとマーケットは1月10日まで毎晩、最終バスは12月31日まで87路線で01:00（日曜・祝日は除く）、臨時タクシー乗り場は12月24日が最後です。',
+        'status_b': '確認済み109か所のうち3か所が本日12月21日（月）休みです：ユッケジャメチプ、徳寿宮、リウム美術館（いずれも明日再開）。残り106か所は開いており、通仁市場は開きますが銅銭の弁当カフェは毎週月曜休み。国立中央博物館は09:30〜17:30、国立現代美術館ソウルは10:00〜18:00で開いています。明日火曜は景福宮と宗廟が休み。冬の予定はすべて予定どおり：光化門のライトとマーケットは1月10日まで毎晩、最終バスは12月31日まで87路線で01:00（日曜・祝日は除く）、臨時タクシー乗り場は12月24日が最後です。',
         'status_rows': [('本日 12/21（月）',
                          '3か所休み：ユッケジャメチプ・徳寿宮・リウム美術館。通仁市場は営業（銅銭の弁当カフェは毎週月曜休み）'),
                         ('明日 12/22（火）', '景福宮・宗廟が休み。太宗台の無料シャトルは運休'),
@@ -2592,7 +2592,7 @@ DAY_COPY = {'en': {'calm': False,
         'go_h': '本日の休みと、今週の予定',
         'go_lead': '12月21日（月）：確認済み109か所のうち3か所が本日休み — ユッケジャメチプ、徳寿宮、リウム美術館です。明日は2か所だけ、クリスマスは晋州家1か所だけが休みます。',
         'go': [('本日 12月21日（月）',
-                '3か所が休みます：広蔵市場のユッケジャメチプ（明日10:30開店）、徳寿宮（明日09:00）、リウム美術館（明日10:00）。残り103か所は開いています。通仁市場は本日営業 — 路地と各店舗はそれぞれの時間で営業しますが、銅銭の弁当カフェと葉銭の販売は毎週月曜に休みます。'),
+                '3か所が休みます：広蔵市場のユッケジャメチプ（明日10:30開店）、徳寿宮（明日09:00）、リウム美術館（明日10:00）。残り106か所は開いています。通仁市場は本日営業 — 路地と各店舗はそれぞれの時間で営業しますが、銅銭の弁当カフェと葉銭の販売は毎週月曜に休みます。'),
                ('今週の予定',
                 '火曜12/22：景福宮と宗廟が休み、太宗台の無料シャトルは運休（水〜日のみ）。水曜12/23：チャメグクスが休み、国立中央博物館（09:30〜21:00）と国立現代美術館ソウル（10:00〜21:00）は水曜夜間開館。金曜12/25：クリスマスで晋州家が休み、ソウルの18か所と宮殿はクリスマス一覧へ。6か所は特別時間（#40 11:00〜20:00、#49 11:00〜21:00、#62 11:00〜16:00、#67 09:00〜17:30・最終入場16:30、#69 09:00〜22:00、#104 06:00〜24:00）。土曜12/26：広安里のドローンショーが19:00・21:00。日曜12/27：日曜定休の7か所（乙支路サンスカプサン、南大門市場、万善ホフ、両大腸、テソンカルビ、晋州家、キム・ヒソン済州モムグク）が休み、通仁市場は11:00〜16:00営業（第四日曜）。火曜12/29：景福宮、宗廟、チャガルチ市場が休み。'),
                ('通仁市場と第三日曜',
@@ -2635,13 +2635,13 @@ DAY_COPY = {'en': {'calm': False,
         'desc': '已核對的 109 處今天（12 月 21 日週一）有 3 處休息：肉膾姊妹家、德壽宮、Leeum 美術館。首爾 −6/3°C，午後小陣雪。',
         'h1': '{cjk_day}首爾：肉膾姊妹家、德壽宮、Leeum 美術館在週一固定公休今天休息',
         'sub': '{cjk_date} {time}（韓國時間）核對。已核對的 109 處裡有 3 處今天（12 月 21 日週一）休息：廣藏市場的肉膾姊妹家（明天 10:30 開）、德壽宮（明天 09:00）、Leeum '
-               '美術館（明天 10:00）。其餘 103 處都有開，通仁市場也有開 — 市場巷弄與各店舖照自己的時間營業（參考 07:00–21:00），但銅錢便當咖啡館與銅錢販售每週一休息。週一時間：國立中央博物館 '
+               '美術館（明天 10:00）。其餘 106 處都有開，通仁市場也有開 — 市場巷弄與各店舖照自己的時間營業（參考 07:00–21:00），但銅錢便當咖啡館與銅錢販售每週一休息。週一時間：國立中央博物館 '
                '09:30–17:30（開到 21:00 的夜間開放是週三、週六）、國立現代美術館首爾 10:00–18:00（週三、週六 21:00）、N 首爾塔平日 10:00–22:30（週末與國定假日 '
                '23:00）、宗廟今天只接受定時導覽（不能自由參觀）。首爾廣場溜冰場 10:00–21:30（₩1,000）。本週：明天 12 月 22 日（週二）景福宮與宗廟休息；週三 12 月 23 '
                '日姊妹麵條休息；週五 12 月 25 日聖誕節晉州家休息，首爾 18 處公告這天營業；週六 12 月 26 日廣安里無人機秀 19:00、21:00；週日 12 月 27 日固定公休 7 處休息，通仁市場營業（11:00–16:00，第四個週日）。首爾清晨晴朗、上午大致晴朗、下午多雲時晴，日出前 −6°C、最高 3°C，16 '
                '時前後有小陣雪（整天降水機率 41%）。日落 17:17。',
         'badge': '今日 — 3 處休息：肉膾姊妹家・德壽宮・Leeum',
-        'status_b': '已核對的 109 處有 3 處今天（12 月 21 日週一）休息：肉膾姊妹家、德壽宮、Leeum 美術館（三處明天都開）。其餘 103 處有開；通仁市場有開，但銅錢便當咖啡館每週一休。國立中央博物館 09:30–17:30、國立現代美術館首爾 '
+        'status_b': '已核對的 109 處有 3 處今天（12 月 21 日週一）休息：肉膾姊妹家、德壽宮、Leeum 美術館（三處明天都開）。其餘 106 處有開；通仁市場有開，但銅錢便當咖啡館每週一休。國立中央博物館 09:30–17:30、國立現代美術館首爾 '
                     '10:00–18:00 有開。明天週二景福宮與宗廟休息。冬季行程都照計畫：光化門燈光與市集每晚到 1 月 10 日，末班公車到 12 月 31 日止 87 條路線 01:00（週日與國定假日除外），臨時計程車站最後一天是 12 月 24 日。',
         'status_rows': [('今天 12/21（一）', '3 處休息：肉膾姊妹家、德壽宮、Leeum 美術館；通仁市場有開（銅錢便當咖啡館每週一休）'),
                         ('明天 12/22（二）', '景福宮、宗廟休息；太宗臺免費接駁車停駛'),
@@ -2650,7 +2650,7 @@ DAY_COPY = {'en': {'calm': False,
         'go_h': '今天的店休，以及本週預定',
         'go_lead': '12 月 21 日（週一）：已核對的 109 處有 3 處今天休息 — 肉膾姊妹家、德壽宮、Leeum 美術館。明天只有 2 處、聖誕節只有晉州家 1 處休息。',
         'go': [('今天 12 月 21 日（週一）',
-                '3 處休息：廣藏市場的肉膾姊妹家（明天 10:30 開）、德壽宮（明天 09:00）、Leeum 美術館（明天 10:00）。其餘 103 處有開。通仁市場今天有開 — 巷弄與各店舖照自己的時間營業 — 但銅錢便當咖啡館與銅錢販售每週一休。'),
+                '3 處休息：廣藏市場的肉膾姊妹家（明天 10:30 開）、德壽宮（明天 09:00）、Leeum 美術館（明天 10:00）。其餘 106 處有開。通仁市場今天有開 — 巷弄與各店舖照自己的時間營業 — 但銅錢便當咖啡館與銅錢販售每週一休。'),
                ('本週預定',
                 '週二 12/22：景福宮與宗廟休息，太宗臺免費接駁車停駛（只有週三至週日行駛）。週三 12/23：姊妹麵條休息；國立中央博物館（09:30–21:00）與國立現代美術館首爾（10:00–21:00）有週三夜間開放。週五 12/25：聖誕節晉州家休息，首爾 18 處與宮殿列在聖誕清單，6 處有特別時間（#40 11:00–20:00、#49 11:00–21:00、#62 11:00–16:00、#67 09:00–17:30（最後入場 16:30）、#69 09:00–22:00、#104 06:00–24:00）。週六 12/26：廣安里無人機秀 19:00、21:00。週日 12/27：固定公休 7 處（乙支路山水甲山、南大門市場、萬善 Hof、梁大醬、大成排骨、晉州家、金喜善濟州海藻湯）休息，通仁市場 11:00–16:00 營業（第四個週日）。週二 12/29：景福宮、宗廟、札嘎其市場休息。'),
                ('通仁市場與第三個週日',
@@ -2689,13 +2689,13 @@ DAY_COPY = {'en': {'calm': False,
         'desc': '已核对的 109 处今天（12 月 21 日周一）有 3 处休息：肉脍姊妹家、德寿宫、Leeum 美术馆。首尔 −6/3°C，午后小阵雪。',
         'h1': '{cjk_day}首尔：肉脍姊妹家、德寿宫、Leeum 美术馆在周一固定公休今天休息',
         'sub': '{cjk_date} {time}（韩国时间）核对。已核对的 109 处里有 3 处今天（12 月 21 日周一）休息：广藏市场的肉脍姊妹家（明天 10:30 开）、德寿宫（明天 09:00）、Leeum '
-               '美术馆（明天 10:00）。其余 103 处都有开，通仁市场也有开 — 市场巷弄与各店铺照自己的时间营业（参考 07:00–21:00），但铜钱便当咖啡馆与铜钱售卖每周一休息。周一时间：国立中央博物馆 '
+               '美术馆（明天 10:00）。其余 106 处都有开，通仁市场也有开 — 市场巷弄与各店铺照自己的时间营业（参考 07:00–21:00），但铜钱便当咖啡馆与铜钱售卖每周一休息。周一时间：国立中央博物馆 '
                '09:30–17:30（开到 21:00 的夜间开放是周三、周六）、国立现代美术馆首尔 10:00–18:00（周三、周六 21:00）、N 首尔塔平日 10:00–22:30（周末与法定节假日 '
                '23:00）、宗庙今天只接受定时导览（不能自由参观）。首尔广场滑冰场 10:00–21:30（₩1,000）。本周：明天 12 月 22 日（周二）景福宫与宗庙休息；周三 12 月 23 '
                '日姊妹面条休息；周五 12 月 25 日圣诞节晋州家休息，首尔 18 处公告这天营业；周六 12 月 26 日广安里无人机秀 19:00、21:00；周日 12 月 27 日固定公休 7 处休息，通仁市场营业（11:00–16:00，第四个周日）。首尔清晨晴朗、上午大致晴朗、下午多云间晴，日出前 −6°C、最高 3°C，16 '
                '时前后有小阵雪（整天降水概率 41%）。日落 17:17。',
         'badge': '今日 — 3 处休息：肉脍姊妹家・德寿宫・Leeum',
-        'status_b': '已核对的 109 处有 3 处今天（12 月 21 日周一）休息：肉脍姊妹家、德寿宫、Leeum 美术馆（三处明天都开）。其余 103 处有开；通仁市场有开，但铜钱便当咖啡馆每周一休。国立中央博物馆 09:30–17:30、国立现代美术馆首尔 '
+        'status_b': '已核对的 109 处有 3 处今天（12 月 21 日周一）休息：肉脍姊妹家、德寿宫、Leeum 美术馆（三处明天都开）。其余 106 处有开；通仁市场有开，但铜钱便当咖啡馆每周一休。国立中央博物馆 09:30–17:30、国立现代美术馆首尔 '
                     '10:00–18:00 有开。明天周二景福宫与宗庙休息。冬季行程都按计划：光化门灯光与市集每晚到 1 月 10 日，末班公交到 12 月 31 日止 87 条线路 01:00（周日与法定节假日除外），临时出租车站最后一天是 12 月 24 日。',
         'status_rows': [('今天 12/21（一）', '3 处休息：肉脍姊妹家、德寿宫、Leeum 美术馆；通仁市场有开（铜钱便当咖啡馆每周一休）'),
                         ('明天 12/22（二）', '景福宫、宗庙休息；太宗台免费接驳车停运'),
@@ -2704,7 +2704,7 @@ DAY_COPY = {'en': {'calm': False,
         'go_h': '今天的店休，以及本周安排',
         'go_lead': '12 月 21 日（周一）：已核对的 109 处有 3 处今天休息 — 肉脍姊妹家、德寿宫、Leeum 美术馆。明天只有 2 处、圣诞节只有晋州家 1 处休息。',
         'go': [('今天 12 月 21 日（周一）',
-                '3 处休息：广藏市场的肉脍姊妹家（明天 10:30 开）、德寿宫（明天 09:00）、Leeum 美术馆（明天 10:00）。其余 103 处有开。通仁市场今天有开 — 巷弄与各店铺照自己的时间营业 — 但铜钱便当咖啡馆与铜钱售卖每周一休。'),
+                '3 处休息：广藏市场的肉脍姊妹家（明天 10:30 开）、德寿宫（明天 09:00）、Leeum 美术馆（明天 10:00）。其余 106 处有开。通仁市场今天有开 — 巷弄与各店铺照自己的时间营业 — 但铜钱便当咖啡馆与铜钱售卖每周一休。'),
                ('本周安排',
                 '周二 12/22：景福宫与宗庙休息，太宗台免费接驳车停运（只有周三至周日行驶）。周三 12/23：姊妹面条休息；国立中央博物馆（09:30–21:00）与国立现代美术馆首尔（10:00–21:00）有周三夜间开放。周五 12/25：圣诞节晋州家休息，首尔 18 处与宫殿列在圣诞清单，6 处有特别时间（#40 11:00–20:00、#49 11:00–21:00、#62 11:00–16:00、#67 09:00–17:30（最后入场 16:30）、#69 09:00–22:00、#104 06:00–24:00）。周六 12/26：广安里无人机秀 19:00、21:00。周日 12/27：固定公休 7 处（乙支路山水甲山、南大门市场、万善 Hof、梁大酱、大成排骨、晋州家、金喜善济州海藻汤）休息，通仁市场 11:00–16:00 营业（第四个周日）。周二 12/29：景福宫、宗庙、札嘎其市场休息。'),
                ('通仁市场与第三个周日',
@@ -2745,7 +2745,7 @@ DAY_COPY = {'en': {'calm': False,
         'h1': 'Seúl, {es_day}: Yukhoe Jamaejip, Deoksugung y Leeum cierran en el día de cierre del lunes',
         'sub': 'Revisado el {es_long}, {time} KST. Tres de los 109 comprobados están cerrados hoy, lunes 21 de '
                'diciembre: Yukhoe Jamaejip en Gwangjang Market (reabre el martes a las 10:30), Deoksugung (martes '
-               '09:00) y el Museo Leeum (martes 10:00). Los otros 103 están abiertos, y Tongin Market también — su '
+               '09:00) y el Museo Leeum (martes 10:00). Los otros 106 están abiertos, y Tongin Market también — su '
                'calle y sus tiendas siguen sus propios horarios (guía 07:00–21:00), aunque su cafetería del lunchbox '
                'y la venta de monedas cierran todos los lunes. Horario del lunes: Museo Nacional de Corea 09:30–17:30 '
                '(apertura nocturna hasta las 21:00 miércoles y sábado), MMCA Seúl 10:00–18:00 (21:00 miércoles y '
@@ -2760,7 +2760,7 @@ DAY_COPY = {'en': {'calm': False,
                '(41% de probabilidad en el día). El sol se pone a las 17:17.',
         'badge': 'HOY — 3 CERRADOS: YUKHOE JAMAEJIP, DEOKSUGUNG Y LEEUM',
         'status_b': 'Tres de los 109 comprobados están cerrados hoy, lunes 21 de diciembre: Yukhoe Jamaejip, Deoksugung '
-                    'y Leeum (los tres reabren el martes). Los otros 103 están abiertos; Tongin Market abre, pero su '
+                    'y Leeum (los tres reabren el martes). Los otros 106 están abiertos; Tongin Market abre, pero su '
                     'cafetería del lunchbox cierra todos los lunes. El Museo Nacional abre 09:30–17:30 y MMCA Seúl '
                     '10:00–18:00. Mañana, martes, cierran Gyeongbokgung y Jongmyo. Todo lo que lleva el plan de '
                     'invierno sigue en pie — las luces y el mercado de Gwanghwamun cada noche hasta el 10 de enero, el '
@@ -2783,7 +2783,7 @@ DAY_COPY = {'en': {'calm': False,
                    'Deoksugung y Leeum. Mañana solo cierran dos lugares y en Navidad solo Jinju-jip.',
         'go': [('Hoy, lunes 21 de diciembre',
                 'Cierran tres lugares: Yukhoe Jamaejip en Gwangjang Market (reabre el martes a las 10:30), '
-                'Deoksugung (martes 09:00) y el Museo Leeum (martes 10:00). Los otros 103 están abiertos. Tongin '
+                'Deoksugung (martes 09:00) y el Museo Leeum (martes 10:00). Los otros 106 están abiertos. Tongin '
                 'Market abre hoy — su calle y sus tiendas siguen sus propios horarios — pero su cafetería del '
                 'lunchbox y la venta de monedas cierran todos los lunes.'),
                ('La semana que viene',
@@ -2893,7 +2893,7 @@ for _lg, _fields in DAY_COPY.items():
             _p[_key] = _value
 
 # ---------------------------------------------------------------- 2026-12-16
-# The e-Arrival Card portal went down for maintenance on 14 December (22:30) and
+# The e-Arrival Card portal went down for maintenance on 14 December (21:30) and
 # stays down to 6 January 2027, so the online arrival card cannot be filed and the
 # paper card is back. The notice sits under the status block on every edition, in
 # each language, and keeps today's stamp. There is no official link between this
@@ -2915,7 +2915,7 @@ EAC_NOTICE = {
         'the day you fly: the dates can move.'),
     'ja': (
         '電子入国申告（e-Arrival Card）は2027年1月6日まで停止中 — 紙のカードで入国',
-        '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日22:30（韓国時間）からメンテナンスで閉じています（時間は状況により変動することがあります）。'
+        '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日21:30（韓国時間）からメンテナンスで閉じています（時間は状況により変動することがあります）。'
         '2027年1月6日に再開します。この期間はオンラインで'
         '入国申告を出せないため、1月6日より前に到着する人は機内か空港で紙の入国申告書を'
         '記入します。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号の3つ。'
@@ -2926,7 +2926,7 @@ EAC_NOTICE = {
         '動くことがあります）。'),
     'tw': (
         '電子入境卡暫停至 2027 年 1 月 6 日 — 改填紙本入境卡',
-        '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系統維護（韓國時間，時間可能變動），'
+        '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系統維護（韓國時間，時間可能變動），'
         '2027 年 1 月 6 日重新開放。這段期間無法線上提交電子入境卡，'
         '所以 1 月 6 日前落地的人要在飛機上或機場填寫紙本入境申報表。請準備三樣：'
         '一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或韓國居留卡的人兩種'
@@ -2935,7 +2935,7 @@ EAC_NOTICE = {
         '12 月 31 日的臨時豁免。出發當天請再確認入口網站，日期可能調整。'),
     'cn': (
         '电子入境卡暂停至 2027 年 1 月 6 日 — 改填纸本入境卡',
-        '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 22:30 起系统维护（韩国时间，时间可能变动），'
+        '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系统维护（韩国时间，时间可能变动），'
         '2027 年 1 月 6 日重新开放。这段时间无法在线提交电子入境卡，'
         '所以 1 月 6 日前落地的人要在飞机上或机场填写纸本入境申报表。请准备三样：'
         '一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或韩国居留卡的人两种'
@@ -2959,6 +2959,28 @@ EAC_NOTICE = {
 }
 for _lang, _pair in EAC_NOTICE.items():
     PAGES[_lang]['eac_h'], PAGES[_lang]['eac_b'] = _pair
+
+
+# The official portal notice reads '26. 12. 14.(Mon) 21:30 ~ '27. 1. 6.(Wed); all
+# five editions quote one clock. On 21 December (P1-ALERTS-EAC-TIME) a hand patch
+# fixed only the ja/tw/cn HTML back to 21:30 while this source still said 22:30, so
+# the next 04:10 rebuild brought 22:30 back on those three pages. This guard fails
+# the build before anything is written when the editions disagree or drift from
+# the portal clock; change EAC_PORTAL_CLOCK only against the portal's own notice.
+EAC_PORTAL_CLOCK = '21:30'
+
+
+def eac_notice_guard():
+    """Every edition of the e-Arrival notice must quote the portal's one clock."""
+    if not EAC_NOTICE:
+        return []
+    problems = []
+    for _lang2, _pair2 in EAC_NOTICE.items():
+        _found = re.findall(r'\d{1,2}:\d{2}', _pair2[1])
+        if _found != [EAC_PORTAL_CLOCK]:
+            problems.append('e-Arrival notice %s quotes %s, not the portal clock %s'
+                            % (_lang2, ', '.join(_found) or 'no time', EAC_PORTAL_CLOCK))
+    return problems
 
 
 CSS = """
@@ -3571,6 +3593,13 @@ def main():
         print('FAIL nothing written: reconcile hub/data/today-alerts.json for %s first, '
               'then rebuild' % STAMP['date'])
         return 1
+
+    eac_problems = eac_notice_guard()
+    if eac_problems:
+        print('\n'.join('FAIL ' + p for p in eac_problems))
+        print('FAIL nothing written: the five e-Arrival notices must quote the same '
+              'portal clock (%s)' % EAC_PORTAL_CLOCK)
+        return 2
 
     if args.check_fresh:
         on_disk = disk_stamp()
