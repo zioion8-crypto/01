@@ -11,8 +11,8 @@ Priority:
   3. Google Trends RSS as an auxiliary source.
 
 Spots closed today are excluded and the next candidate is pulled up.
-On HTTP 429 the run stops without changing files, preserving the previous
-snapshot. Hiding a snapshot stale for more than 48 hours is the home JS's
+On HTTP 429 (759 D3) Trends requests stop for this run but the supply
+file is still merged on its own, so a rate limit never blocks cn. Hiding a snapshot stale for more than 48 hours is the home JS's
 responsibility.
 
 Supply schema:
@@ -22,6 +22,7 @@ Supply schema:
 
 import http.cookiejar
 import json
+import os
 import re
 import sys
 import time
@@ -522,6 +523,20 @@ def match_terms(terms, aliases, window, period):
         normalized_term = norm(term.get("term", ""))
         if not normalized_term:
             continue
+        # 759 D3: supply rows carry spotNo — direct match beats alias text.
+        try:
+            direct_no = int(term.get("spotNo"))
+        except (TypeError, ValueError):
+            direct_no = None
+        if direct_no is not None and 1 <= direct_no <= 109:
+            candidate = {**term, "no": direct_no,
+                         "window": term.get("window") or window,
+                         "period": term.get("period") or period,
+                         "matchedBy": "spotNo"}
+            current = found.get(direct_no)
+            if current is None or candidate.get("termRank", 10**9) < current.get("termRank", 10**9):
+                found[direct_no] = candidate
+            continue
         for no, spot_aliases in normalized_aliases.items():
             if not any(alias in normalized_term for alias in spot_aliases):
                 continue
@@ -659,6 +674,7 @@ def main():
     previous_markets = previous.get("markets", {}) if isinstance(previous, dict) else {}
 
     trends = Trends()
+    trends_dead = os.environ.get("KTB_TRENDING_SUPPLY_ONLY")=="1"  # 759 D3: after a 429 / forced, supply-only merge
     markets = {}
     summary = {}
 
@@ -666,11 +682,12 @@ def main():
         for market, geos in MARKETS.items():
             direct = []
             direct_error = None
-            if market in DIRECT_GEO:
+            if market in DIRECT_GEO and not trends_dead:
                 try:
                     direct = direct_candidates(trends, market, today)
-                except RateLimited:
-                    raise
+                except RateLimited as error:
+                    trends_dead = True
+                    direct_error = f"RateLimited: {error} (supply-only fallback)"
                 except Exception as error:
                     direct_error = f"{type(error).__name__}: {error}"
 
@@ -700,17 +717,20 @@ def main():
                         "window": window,
                         "period": row.get("date") or yesterday,
                         "url": row.get("url", ""),
+                        "spotNo": row.get("spotNo"),
                     }
                 )
             supplied = match_terms(supply_terms, aliases, "daily", yesterday)
 
             rss_terms = []
             rss_errors = []
-            for geo in geos:
+            for geo in ([] if trends_dead else geos):
                 try:
                     rss_terms.extend(fetch_rss(geo))
-                except RateLimited:
-                    raise
+                except RateLimited as error:
+                    trends_dead = True
+                    rss_errors.append(f"{geo}: RateLimited: {error} (supply-only fallback)")
+                    break
                 except Exception as error:
                     rss_errors.append(f"{geo}: {type(error).__name__}: {error}")
             rss = match_terms(rss_terms, aliases, "daily", yesterday)

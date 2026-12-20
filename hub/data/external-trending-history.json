@@ -410,6 +410,843 @@
     }
    ],
    "cn": []
+  },
+  "2026-12-19": {
+   "en": [
+    {
+     "term": "Gyeongbokgung Palace",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 14
+    },
+    {
+     "term": "N Seoul Tower",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 16
+    },
+    {
+     "term": "National Museum of Korea",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 66
+    },
+    {
+     "term": "Cheonggyecheon Stream",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 43
+    },
+    {
+     "term": "Bukchon Hanok Village",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 12
+    },
+    {
+     "term": "Namdaemun Market",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 10
+    },
+    {
+     "term": "Lotte World Tower & Seoul Sky",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 79
+    },
+    {
+     "term": "Starfield Library (COEX)",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 8
+    },
+    {
+     "term": "Dongdaemun Design Plaza (DDP)",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 13
+    },
+    {
+     "term": "Hongdae (Hongik University Street)",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 15
+    },
+    {
+     "term": "Leeum Museum of Art",
+     "termRank": 11,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 78
+    },
+    {
+     "term": "Gwangjang Market",
+     "termRank": 12,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 2
+    },
+    {
+     "term": "SEA LIFE COEX Aquarium",
+     "termRank": 13,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 80
+    },
+    {
+     "term": "Ikseondong Hanok Alley",
+     "termRank": 14,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 6
+    },
+    {
+     "term": "Seoul Forest Park",
+     "termRank": 15,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 48
+    },
+    {
+     "term": "Lotte World Tower & Seoul Sky",
+     "termRank": 16,
+     "approxTraffic": "",
+     "source": "tripsapien",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripsapien.com/things-to-do/seoul-kr/december-2026",
+     "spotNo": 79
+    },
+    {
+     "term": "Cheonggyecheon Stream",
+     "termRank": 17,
+     "approxTraffic": "",
+     "source": "tripsapien",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripsapien.com/things-to-do/seoul-kr/december-2026",
+     "spotNo": 43
+    },
+    {
+     "term": "Namsan Seoul Tower",
+     "termRank": 18,
+     "approxTraffic": "",
+     "source": "tripsapien",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripsapien.com/things-to-do/seoul-kr/december-2026",
+     "spotNo": 16
+    },
+    {
+     "term": "Bukchon Hanok Village & Insa-dong",
+     "termRank": 19,
+     "approxTraffic": "",
+     "source": "tripsapien",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripsapien.com/things-to-do/seoul-kr/december-2026",
+     "spotNo": 12
+    },
+    {
+     "term": "Hongdae & Hongik University streets",
+     "termRank": 20,
+     "approxTraffic": "",
+     "source": "tripsapien",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripsapien.com/things-to-do/seoul-kr/december-2026",
+     "spotNo": 15
+    }
+   ],
+   "ja": [
+    {
+     "term": "景福宮",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 14
+    },
+    {
+     "term": "北村韓屋村",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 12
+    },
+    {
+     "term": "広蔵市場",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 2
+    },
+    {
+     "term": "聖水洞",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "tabi_route",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://tabi-route.com/seoul-kanko.html",
+     "spotNo": 7
+    },
+    {
+     "term": "光化門広場",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 59
+    },
+    {
+     "term": "ピョルマダン図書館 (Starfield Library)",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 8
+    },
+    {
+     "term": "南山ソウルタワー",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 16
+    },
+    {
+     "term": "弘大",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "tabi_route",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://tabi-route.com/seoul-kanko.html",
+     "spotNo": 15
+    },
+    {
+     "term": "東大門デザインプラザ (DDP)",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 13
+    },
+    {
+     "term": "清渓川",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 43
+    },
+    {
+     "term": "盤浦漢江公園",
+     "termRank": 11,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 11
+    },
+    {
+     "term": "ソウルの森",
+     "termRank": 12,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 48
+    },
+    {
+     "term": "徳寿宮",
+     "termRank": 13,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 61
+    },
+    {
+     "term": "国立中央博物館",
+     "termRank": 14,
+     "approxTraffic": "",
+     "source": "kbizin_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://trip.kbizin.com/ja/region/seoul",
+     "spotNo": 66
+    },
+    {
+     "term": "ソウルスカイ (ロッテワールドタワー)",
+     "termRank": 15,
+     "approxTraffic": "",
+     "source": "shortcuttraveler",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.shortcuttraveler.com/seoul-top10-spots-beginners/",
+     "spotNo": 79
+    },
+    {
+     "term": "景福宮",
+     "termRank": 16,
+     "approxTraffic": "",
+     "source": "4travel",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://4travel.jp/overseas/area/asia/korea/seoul/kankospot",
+     "spotNo": 14
+    }
+   ],
+   "tw": [
+    {
+     "term": "聖水洞",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "dailyview",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://news.tvbs.com.tw/life/4054815",
+     "spotNo": 7
+    },
+    {
+     "term": "江南 (COEX 星空圖書館)",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "dailyview",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://news.tvbs.com.tw/life/4054815",
+     "spotNo": 8
+    },
+    {
+     "term": "弘大",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "dailyview",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://news.tvbs.com.tw/life/4054815",
+     "spotNo": 15
+    },
+    {
+     "term": "景福宮",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "dailyview",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://news.tvbs.com.tw/life/4054815",
+     "spotNo": 14
+    },
+    {
+     "term": "廣藏市場",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "dailyview",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://news.tvbs.com.tw/life/4054815",
+     "spotNo": 2
+    },
+    {
+     "term": "漢江公園 (盤浦 月光彩虹噴泉)",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "dailyview",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://news.tvbs.com.tw/life/4054815",
+     "spotNo": 11
+    },
+    {
+     "term": "延南洞 (京義線林蔭道)",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "dailyview",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://news.tvbs.com.tw/life/4054815",
+     "spotNo": 70
+    },
+    {
+     "term": "N首爾塔",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "wingontravel",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.wingontravel.com/discovery/toplist/sight/seoul-city-274/top-attractions-theme-11",
+     "spotNo": 16
+    },
+    {
+     "term": "北村韓屋村",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "wingontravel",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.wingontravel.com/discovery/toplist/sight/seoul-city-274/top-attractions-theme-11",
+     "spotNo": 12
+    },
+    {
+     "term": "景福宮",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "wingontravel",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.wingontravel.com/discovery/toplist/sight/seoul-city-274/top-attractions-theme-11",
+     "spotNo": 14
+    },
+    {
+     "term": "樂天世界塔 (Seoul Sky 觀景台)",
+     "termRank": 11,
+     "approxTraffic": "",
+     "source": "wingontravel",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.wingontravel.com/discovery/toplist/sight/seoul-city-274/top-attractions-theme-11",
+     "spotNo": 79
+    },
+    {
+     "term": "Sea Life COEX 水族館",
+     "termRank": 12,
+     "approxTraffic": "",
+     "source": "wingontravel",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.wingontravel.com/discovery/toplist/sight/seoul-city-274/top-attractions-theme-11",
+     "spotNo": 80
+    },
+    {
+     "term": "清溪川",
+     "termRank": 13,
+     "approxTraffic": "",
+     "source": "wingontravel",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.wingontravel.com/discovery/toplist/sight/seoul-city-274/top-attractions-theme-11",
+     "spotNo": 43
+    },
+    {
+     "term": "東大門設計廣場 (DDP)",
+     "termRank": 14,
+     "approxTraffic": "",
+     "source": "ryumokmin",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://tw.ryumokmin.com/posts/seoul-attractions-map-winter-2026/",
+     "spotNo": 13
+    },
+    {
+     "term": "望遠市場",
+     "termRank": 15,
+     "approxTraffic": "",
+     "source": "ptt",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://pttfoodtravel.com/Korea_Travel/1gzdSP7S",
+     "spotNo": 71
+    }
+   ],
+   "es": [
+    {
+     "term": "Palacio de Gyeongbokgung",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 14
+    },
+    {
+     "term": "Bukchon Hanok Village",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "dosviajeros",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://dosviajerosviajando.es/que-ver-en-seul/",
+     "spotNo": 12
+    },
+    {
+     "term": "Seoul Sky (Lotte World Tower)",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "dosviajeros",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://dosviajerosviajando.es/que-ver-en-seul/",
+     "spotNo": 79
+    },
+    {
+     "term": "Mercado de Namdaemun",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 10
+    },
+    {
+     "term": "Dongdaemun Design Plaza (DDP)",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 13
+    },
+    {
+     "term": "Museo Nacional de Corea",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 66
+    },
+    {
+     "term": "Acuario de COEX",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 80
+    },
+    {
+     "term": "Cheonggyecheon",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "viviendodeviaje",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.viviendodeviaje.com/que-ver-y-hacer-en-seul/",
+     "spotNo": 43
+    },
+    {
+     "term": "Mercado de Gwangjang",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "viajeroscallejeros",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.viajeroscallejeros.com/que-ver-en-seul/",
+     "spotNo": 2
+    },
+    {
+     "term": "N Seoul Tower",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "viviendodeviaje",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.viviendodeviaje.com/que-ver-y-hacer-en-seul/",
+     "spotNo": 16
+    }
+   ],
+   "cn": [
+    {
+     "term": "景福宫",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "trip_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://gs.ctrip.com/html5/you/sight/234.html",
+     "spotNo": 14
+    },
+    {
+     "term": "N首尔塔",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "trip_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://gs.ctrip.com/html5/you/sight/234.html",
+     "spotNo": 16
+    },
+    {
+     "term": "北村韩屋村",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "trip_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://gs.ctrip.com/html5/you/sight/234.html",
+     "spotNo": 12
+    },
+    {
+     "term": "乐天世界塔",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "trip_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://gs.ctrip.com/html5/you/sight/234.html",
+     "spotNo": 79
+    },
+    {
+     "term": "弘益大学 (弘大)",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "qunar",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://touch.travel.qunar.com/smartlist/5600130",
+     "spotNo": 15
+    },
+    {
+     "term": "清溪川",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "qunar",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://touch.travel.qunar.com/smartlist/5600130",
+     "spotNo": 43
+    },
+    {
+     "term": "圣水洞 (圣水一条街)",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "weibo",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.sina.cn/weibo/detail/5373472507429950.html",
+     "spotNo": 7
+    },
+    {
+     "term": "星空图书馆 (COEX)",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "weibo",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.sina.cn/weibo/detail/5373472507429950.html",
+     "spotNo": 8
+    },
+    {
+     "term": "南大门市场",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "tripadvisor_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.cn/Tourism-g294197-Seoul-Vacations.html",
+     "spotNo": 10
+    },
+    {
+     "term": "东大门设计广场 (DDP)",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "tripadvisor_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.tripadvisor.cn/Tourism-g294197-Seoul-Vacations.html",
+     "spotNo": 13
+    },
+    {
+     "term": "广安里海水浴场",
+     "termRank": 11,
+     "approxTraffic": "",
+     "source": "mk_cn",
+     "geo": "KR",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.mk.co.kr/cn/culture/12234286",
+     "spotNo": 27
+    },
+    {
+     "term": "城山日出峰",
+     "termRank": 12,
+     "approxTraffic": "",
+     "source": "mk_cn",
+     "geo": "KR",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.mk.co.kr/cn/culture/12234286",
+     "spotNo": 35
+    },
+    {
+     "term": "首尔林",
+     "termRank": 13,
+     "approxTraffic": "",
+     "source": "mk_cn",
+     "geo": "KR",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.mk.co.kr/cn/culture/12234286",
+     "spotNo": 48
+    },
+    {
+     "term": "德寿宫 & 贞洞街",
+     "termRank": 14,
+     "approxTraffic": "",
+     "source": "mk_cn",
+     "geo": "KR",
+     "window": "weekly",
+     "period": "2026-12-20",
+     "url": "https://www.mk.co.kr/cn/culture/12234286",
+     "spotNo": 61
+    }
+   ]
   }
  }
 }

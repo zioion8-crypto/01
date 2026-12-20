@@ -411,6 +411,8 @@ const CN_PAGES = [
      the English /hub/booking/) are listed in the main sitemap; this entry names all
      five as alternates so a Chinese search engine sees the cluster. */
   { path: '/hub/booking/cn/', lastmod: '2026-12-15', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-19: /open-today/ five-language table (757); zh-Hans canonical is this host. */
+  { path: '/open-today/', lastmod: '2026-12-20', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
 
 const LANG_PATH = {
@@ -435,6 +437,13 @@ const LANG_PATH = {
     'zh-Hant': '/tw/arrival/',
     'zh-Hans': '/arrival/',
     es: '/es/arrival/',
+  },
+  '/open-today/': {
+    en: '/open-today/',
+    ja: '/ja/open-today/',
+    'zh-Hant': '/tw/open-today/',
+    'zh-Hans': '/open-today/',
+    es: '/es/open-today/',
   },
   '/alerts/': {
     en: '/en/alerts/',
