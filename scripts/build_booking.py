@@ -133,6 +133,43 @@ ALT_CARDS = {
     ],
 }
 
+# 771 (2026-12-21): every edition used to send ja/cn/tw/es readers to the English
+# landing of Klook, KKday and Creatrip. Each language edition now uses the short
+# link for that language (the same links the language /hub/nearby/ pages and the
+# language homes already carry; all checked 200/302 to the target-language
+# landing — the 403s are bot walls, not broken links). Keys are CARDS / ALT_CARDS
+# keys. A language absent here keeps the English href: es has no Spanish Klook
+# product, and GetYourGuide blocks server IPs (403 on the whole domain), so the
+# language landings could not be confirmed and that link stays as it was.
+LINK_OVERRIDES = {
+    "ja": {
+        "tAk": "https://klook.tp.st/dZosoqEC",
+        "tAd": "https://kkday.tp.st/0ud3VVOK",
+        "tEk": "https://klook.tp.st/iPbZEc6y",
+        "tEd": "https://kkday.tp.st/u1I3i8Dq",
+        "tB": "https://creatrip.com/ja/k-beauty?utm_source=AFF-2yll1an&aff_id=AFF-2yll1an",
+    },
+    "tw": {
+        "tAk": "https://klook.tp.st/zzaH4nKj",
+        "tAd": "https://kkday.tp.st/FzAvYQAh",
+        "tEk": "https://klook.tp.st/TdPfDgTi",
+        "tEd": "https://kkday.tp.st/kUmHm9qt",
+        "tB": "https://creatrip.com/zh-TW/k-beauty?utm_source=AFF-2yll1an&aff_id=AFF-2yll1an",
+    },
+    "cn": {
+        "tAk": "https://klook.tp.st/xpKoGyd4",
+        "tAd": "https://kkday.tp.st/Ysvk7HVg",
+        "tEk": "https://klook.tp.st/u8L6UsVN",
+        "tEd": "https://kkday.tp.st/4xkMpqcj",
+        "tB": "https://creatrip.com/zh-CN/k-beauty?utm_source=AFF-2yll1an&aff_id=AFF-2yll1an",
+    },
+    "es": {
+        "tAd": "https://kkday.tp.st/s716WAy2",
+        "tEd": "https://kkday.tp.st/HTw3srCJ",
+        "tB": "https://creatrip.com/es/k-beauty?utm_source=AFF-2yll1an&aff_id=AFF-2yll1an",
+    },
+}
+
 # Partner name printed on the card (a proper noun, the same in every language).
 PARTNER_NAME = {
     "trip.com": "Trip.com",
@@ -393,15 +430,18 @@ def build(lang: str) -> str:
             f'<a href="{path}" hreflang="{hl}" lang="{hl}"{current}>{label}</a>')
     bar = "".join(bar_parts)
 
+    ov = LINK_OVERRIDES.get(lang, {})
     secs = []
     for n in (1, 2, 3, 4, 5):
         cards = [c for c in CARDS if c[1] == n]
         lis = []
         for key, sec, partner, category, href, stamp in cards:
+            href = ov.get(key, href)
             alt = ""
             if key in ALT_CARDS:
                 links = []
                 for akey, apartner, ahref in ALT_CARDS[key]:
+                    ahref = ov.get(akey, ahref)
                     links.append(
                         '<a href="{href}" target="_blank" rel="sponsored noopener"'
                         ' data-partner="{partner}" data-category="{category}" data-lang="{lang}"'

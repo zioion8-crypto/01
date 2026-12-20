@@ -92,6 +92,40 @@ CTA={
 'cn':dict(near='找附近地点',tool='用韩语点餐（免费卡）',book='预订与门票',brand='首尔攻略（Korea Travel Bible）— 105个地点每日核对＋4个地点每周核对。首尔攻略只写核对过的营业与休息信息。',faq_q='「未确认」是什么意思？'),
 'es':dict(near='Buscar lugares cercanos',tool='Pedir en coreano (tarjeta gratis)',book='Reservas y entradas',brand='Korea Travel Bible — 105 lugares comprobados a diario + 4 semanales.',faq_q='¿Qué significa «Sin confirmar»?')}
 
+# 771 (2026-12-21): the table had no outbound partner CTA, only the internal /hub/booking/
+# link (it appeared twice). Below the table now sits a three-card partner strip reusing the
+# links /hub/nearby/ already carries: CJ·Trip.com Seoul hotels (5 languages), Klook eSIM and
+# Klook AREX (per-language short links; en/es share the English landing). The page's own
+# /hub/booking/ link stays once, in the top flow CTA.
+TRIP_HOTEL='https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-nearby-hotels&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274'
+KLOOK_ESIM={'en':'https://klook.tp.st/6tnZ3KWJ','ja':'https://klook.tp.st/iPbZEc6y','cn':'https://klook.tp.st/u8L6UsVN','tw':'https://klook.tp.st/TdPfDgTi','es':'https://klook.tp.st/6tnZ3KWJ'}
+KLOOK_AREX={'en':'https://klook.tp.st/Sk58hvPT','ja':'https://klook.tp.st/dZosoqEC','cn':'https://klook.tp.st/xpKoGyd4','tw':'https://klook.tp.st/zzaH4nKj','es':'https://klook.tp.st/Sk58hvPT'}
+PC={
+'en':dict(h='Staying, data and the airport train',ref='Affiliate links (Trip.com · Klook): the price you pay is the same.',
+ c1b='Seoul hotels — Trip.com',c1s='Pick your dates and see the map and the price on one screen.',
+ c2b='Korean data eSIM — ~$3–5 · Klook',c2s='The map, the queue app and the camera translator all need data.',
+ c3b='AREX express, Incheon → Seoul Station — ~$8–9 · Klook',c3s='43 minutes non-stop; the counter fare is ₩13,000.'),
+'ja':dict(h='宿・通信・空港列車',ref='アフィリエイトリンク（Trip.com・Klook）：支払額は変わりません。',
+ c1b='ソウルのホテル — Trip.com',c1s='日付を選ぶと、地図と料金が同じ画面に並びます。',
+ c2b='韓国データeSIM — 約$3–5 · Klook',c2s='地図・順番待ちアプリ・カメラ翻訳にはデータが必要です。',
+ c3b='AREX直通 仁川→ソウル駅 — 約$8–9 · Klook',c3s='ノンストップ43分。窓口運賃は₩13,000。'),
+'tw':dict(h='住宿、網路與機場直達車',ref='聯盟連結（Trip.com・Klook）：你付的價格不變。',
+ c1b='首爾住宿 — Trip.com',c1s='選好日期，地圖與價格就在同一個畫面。',
+ c2b='韓國上網 eSIM — 約 $3–5 · Klook',c2s='地圖、候位 App、相機翻譯都需要網路。',
+ c3b='AREX 直達車 仁川→首爾站 — 約 $8–9 · Klook',c3s='直達 43 分鐘，窗口票價 ₩13,000。'),
+'cn':dict(h='住宿、网络与机场直达车',ref='联盟链接（Trip.com・Klook）：你付的价格不变。',
+ c1b='首尔住宿 — Trip.com',c1s='选好日期，地图和价格就在同一个画面。',
+ c2b='韩国上网 eSIM — 约 $3–5 · Klook',c2s='地图、排队 App、相机翻译都需要网络。',
+ c3b='AREX 直达列车 仁川→首尔站 — 约 $8–9 · Klook',c3s='直达 43 分钟，窗口票价 ₩13,000。'),
+'es':dict(h='Alojamiento, datos y el tren del aeropuerto',ref='Enlaces de afiliado (Trip.com · Klook): pagas el mismo precio.',
+ c1b='Hoteles en Seúl — Trip.com',c1s='Elige las fechas y el mapa y el precio aparecen en la misma pantalla.',
+ c2b='eSIM de datos para Corea — unos US$3–5 · Klook',c2s='El mapa, la app de cola y el traductor de cámara necesitan datos.',
+ c3b='AREX exprés, Incheon → Estación de Seúl — unos US$8–9 · Klook',c3s='43 minutos sin paradas; en taquilla ₩13.000.')}
+PC_CSS='''.ktb-pc-sec{margin:22px 0 8px}.ktb-pc-sec h2{font-size:1.15rem;margin:0 0 10px}.ktb-pc{display:grid;gap:8px}.ktb-pc a{display:block;border:1px solid #f0d8c8;border-radius:12px;padding:12px 14px;text-decoration:none;color:inherit;background:#fff8f3}.ktb-pc a b{display:block;font-size:15px;line-height:1.35;margin-bottom:4px}.ktb-pc a span{display:block;font-size:13px;line-height:1.45;opacity:.82}.ktb-pc-ref{font-size:12px;opacity:.78;margin:6px 0 0}@media(min-width:720px){.ktb-pc{grid-template-columns:repeat(3,1fr)}.ktb-pc a{padding:14px 16px}}'''
+# 771 P3-3: same Travelpayouts Drive snippet as /hub/booking/ and /hub/nearby/ (account 613450);
+# cn stays without it (existing cn-exclusion policy — Baidu does not wait on blocked domains).
+TP_SCRIPT='''<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjEzNDUw.js?t=613450'; document.head.appendChild(script); })(); </script>'''
+
 def esc(x):return html.escape(html.unescape(str(x or '')),quote=True)  # name data may already carry &amp; — never double-escape
 def field(v,lg):
  if isinstance(v,dict):return v.get(lg) or v.get('en') or ''
@@ -130,6 +164,12 @@ for lg,cfg in L.items():
        f'<a href="{_nb}">{esc(CTA[lg]["near"])}</a> · '
        f'<a href="/tools/order-card/?lang={lg}">{esc(CTA[lg]["tool"])}</a> · '
        f'<a href="{_bk}">{esc(CTA[lg]["book"])}</a></aside>')
+ _pc=(f'<section class="ktb-pc-sec" aria-labelledby="ktb-pc-h"><h2 id="ktb-pc-h">{esc(PC[lg]["h"])}</h2><div class="ktb-pc">'
+      f'<a href="{esc(TRIP_HOTEL)}" target="_blank" rel="sponsored noopener" data-ktb-partner="trip"><b>{esc(PC[lg]["c1b"])}</b><span>{esc(PC[lg]["c1s"])}</span></a>'
+      f'<a href="{esc(KLOOK_ESIM[lg])}" target="_blank" rel="sponsored noopener" data-ktb-partner="klook"><b>{esc(PC[lg]["c2b"])}</b><span>{esc(PC[lg]["c2s"])}</span></a>'
+      f'<a href="{esc(KLOOK_AREX[lg])}" target="_blank" rel="sponsored noopener" data-ktb-partner="klook"><b>{esc(PC[lg]["c3b"])}</b><span>{esc(PC[lg]["c3s"])}</span></a>'
+      f'</div><p class="ktb-pc-ref">{esc(PC[lg]["ref"])}</p></section>')
+ _tp='' if lg=='cn' else TP_SCRIPT+'\n'
  _ld=json.dumps({"@context":"https://schema.org","@graph":[
    {"@type":"WebPage","name":cfg['title'],"url":canon,"inLanguage":cfg['lang'],"dateModified":checked,
     "isPartOf":{"@type":"WebSite","name":"Korea Travel Bible","alternateName":["首尔攻略","首尔自由行攻略"],"url":"https://koreatravelbible.com/"}},
@@ -142,12 +182,12 @@ for lg,cfg in L.items():
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-LZJCQWM2YS');</script><link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
-<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}</style></head>
+{_tp}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}</style></head>
 <body><p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
 <h1>{esc(cfg['h1'])}</h1><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">
 <div class="tw"><table><thead><tr>{''.join(f'<th>{esc(h)}</th>' for h in cfg['heads'])}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
-{_cta}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
+{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
 <p><a href="/stats/">{esc(X[lg]['stats'])}</a> · <a href="{X[lg]['nb']}">{esc(X[lg]['nbl'])}</a></p>
 <script>document.getElementById('q').addEventListener('input',function(e){{var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){{r.style.display=r.dataset.search.includes(q)?'':'none'}})}});</script>
 </body></html>'''
