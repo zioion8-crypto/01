@@ -86,11 +86,11 @@ HREFLANG='''<link rel="alternate" hreflang="en" href="https://koreatravelbible.c
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/open-today/">'''
 # 759 D4 3-step CTA + D2 cn brand + JSON-LD labels
 CTA={
-'en':dict(near='Find nearby places',tool='Order in Korean (free card)',book='Booking & tickets',brand='Korea Travel Bible — 109 places checked daily.',faq_q='What does “Not confirmed” mean?'),
-'ja':dict(near='近くを探す',tool='韓国語で注文（無料カード）',book='予約・チケット',brand='Korea Travel Bible — 109スポットを毎日確認。',faq_q='「未確認」とは？'),
-'tw':dict(near='找附近景點',tool='用韓文點餐（免費卡）',book='預訂與門票',brand='Korea Travel Bible — 109景點每日核對。',faq_q='「未確認」是什麼意思？'),
-'cn':dict(near='找附近地点',tool='用韩语点餐（免费卡）',book='预订与门票',brand='首尔攻略（Korea Travel Bible）— 109个地点每日核对。首尔攻略只写核对过的营业与休息信息。',faq_q='「未确认」是什么意思？'),
-'es':dict(near='Buscar lugares cercanos',tool='Pedir en coreano (tarjeta gratis)',book='Reservas y entradas',brand='Korea Travel Bible — 109 lugares comprobados a diario.',faq_q='¿Qué significa «Sin confirmar»?')}
+'en':dict(near='Find nearby places',tool='Order in Korean (free card)',book='Booking & tickets',brand='Korea Travel Bible — 105 places checked daily + 4 weekly.',faq_q='What does “Not confirmed” mean?'),
+'ja':dict(near='近くを探す',tool='韓国語で注文（無料カード）',book='予約・チケット',brand='Korea Travel Bible — 105スポットを毎日確認＋4スポットを毎週確認。',faq_q='「未確認」とは？'),
+'tw':dict(near='找附近景點',tool='用韓文點餐（免費卡）',book='預訂與門票',brand='Korea Travel Bible — 105景點每日核對＋4景點每週核對。',faq_q='「未確認」是什麼意思？'),
+'cn':dict(near='找附近地点',tool='用韩语点餐（免费卡）',book='预订与门票',brand='首尔攻略（Korea Travel Bible）— 105个地点每日核对＋4个地点每周核对。首尔攻略只写核对过的营业与休息信息。',faq_q='「未确认」是什么意思？'),
+'es':dict(near='Buscar lugares cercanos',tool='Pedir en coreano (tarjeta gratis)',book='Reservas y entradas',brand='Korea Travel Bible — 105 lugares comprobados a diario + 4 semanales.',faq_q='¿Qué significa «Sin confirmar»?')}
 
 def esc(x):return html.escape(html.unescape(str(x or '')),quote=True)  # name data may already carry &amp; — never double-escape
 def field(v,lg):
@@ -141,7 +141,7 @@ for lg,cfg in L.items():
 <link rel="canonical" href="{canon}">
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
-<link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-LZJCQWM2YS');</script><link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
 <style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}</style></head>
 <body><p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
 <h1>{esc(cfg['h1'])}</h1><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}
