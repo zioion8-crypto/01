@@ -1,9 +1,11 @@
-/* KTB 767 P1 — 동선 공유(#r=1.) + 원클릭 복제 + 패키지 배지 (2026-12-20 회장님 승인)
+/* KTB 767 P1+내앱저장 A안 — 동선·구매·도구 공유(#r=1.) + 원클릭 복제 + 패키지 배지 (2026-12-20 회장님 승인)
    100% 무료·무가입·서버 전송 없음. 해시는 서버로 가지 않는다.
    기존 ?spots= 링크와 day_route_share 이벤트는 그대로 둔다(하위호환). */
 (function () {
   'use strict';
-  var FAV = 'ktbhub.favs.v1', PLAN = 'ktb.dayPlan.v1', KIT = 'ktb.routeKit.v1', UNDO = 'ktb.routeKit.undo.v1';
+  var FAV='ktbhub.favs.v1',PLAN='ktb.dayPlan.v1',KIT='ktb.routeKit.v1',UNDO='ktb.routeKit.undo.v1',BUY='ktb.myapp.buy.v1',TOOLS='ktb.tools.recent.v1';
+  var BUYL={esim:'eSIM',arex:'AREX',pickup:'Airport pickup',luggage:'Luggage storage',tickets:'Tickets',tower:'N Seoul Tower ticket',climate:'Climate Card',locker:'Locker'};
+  var TOOLSL={tmoney:'T-money calc',speak:'39 phrases',order:'Order card',night:'Night arrival',rain:'Rain plan',arrival:'Arrival checklist',subway:'Subway fare'};
   var AFF = { /* assets/ktb-day-plan.js 검증 링크 재사용 */
     esim: 'https://airalo.tp.st/xsyqoCch', pickup: 'https://tp.st/UGLqaGLU',
     arex: 'https://klook.tp.st/Sk58hvPT', luggage: 'https://radicalstorage.tp.st/t9WlSEgQ',
@@ -20,6 +22,7 @@
     cn: { title: '我的首尔3天2夜路线', shared: '分享的路线', days: '{d} 天 · {n} 处', clone: '保存并应用到我的行程', merge: '加入合并', fresh: '用这条路线重新开始', cur: '已保存 {a} 处 · 重叠 {o} → 合并 {m} / 重新 {f}', done: '已保存到你的行程。', undo: '撤销', share: '分享这条路线', copied: '已复制链接', bad: '无法读取这个链接。', board: '看109处实时表', closed: '这条路线今天休息：{list}', src: '来源：{src}', kit: '跟着这条路线走的工具与准备物', shareMine: '分享我保存的路线', day: 'Day {n}' },
     es: { title: 'Mi viaje de 3 días a Seúl', shared: 'Ruta compartida', days: '{d} días · {n} lugares', clone: 'Guardar y aplicar a mi plan', merge: 'Añadir y fusionar', fresh: 'Empezar de nuevo con esta ruta', cur: 'Tienes {a} guardados · {o} repetidos → fusionar {m} / nuevo {f}', done: 'Guardado en tu plan.', undo: 'Deshacer', share: 'Compartir esta ruta', copied: 'Enlace copiado', bad: 'No se pudo leer este enlace.', board: 'Ver el tablero en vivo de 109 lugares', closed: 'Cerrado hoy en esta ruta: {list}', src: 'Fuente: {src}', kit: 'Herramientas y kit que viajan con esta ruta', shareMine: 'Compartir mi ruta guardada', day: 'Día {n}' }
   };
+  var BX={en:['Buy & prep','Went to book','Bought ✓ (self-checked)','Prep item','Tools used on this route','Save to my app'],ja:['購入・準備','予約しに行った項目','購入完了 ✓（自己チェック）','準備物','このコースで使った道具','自分のアプリに保存'],tw:['購買·準備','去預訂的項目','已購買 ✓（自行勾選）','準備物','這條路線用過的工具','儲存到我的App'],cn:['购买·准备','去预订的项目','已购买 ✓（自行勾选）','准备物','这条路线用过的工具','保存到我的App'],es:['Compra y preparación','Fuiste a reservar','Comprado ✓ (marcado por ti)','Para preparar','Herramientas usadas en esta ruta','Guardar en mi app']};
   var KITL = {
     esim: ['eSIM', AFF.esim], arex: ['AREX', AFF.arex], pickup: ['Airport pickup', AFF.pickup],
     luggage: ['Luggage storage', AFF.luggage], tickets: ['Tickets', AFF.todo],
@@ -43,6 +46,8 @@
       p.d = p.d.slice(0, 7).map(function (day) { return (Array.isArray(day) ? day : []).map(Number).filter(function (n) { return n >= 1 && n <= 109; }).slice(0, 12); }).filter(function (day) { return day.length; });
       if (!p.d.length) return { bad: true };
       p.k = (Array.isArray(p.k) ? p.k : []).filter(function (k) { return KITL[k]; }).slice(0, 10);
+      p.b=(Array.isArray(p.b)?p.b:[]).filter(function(x){return Array.isArray(x)&&BUYL[x[0]];}).map(function(x){return [x[0],Math.min(2,Math.max(0,Number(x[1])||0))];}).slice(0,12);
+      p.u=(Array.isArray(p.u)?p.u:[]).filter(function(x){return TOOLSL[x];}).slice(0,10);
       p.t = String(p.t || '').slice(0, 40); p.src = String(p.src || 'shared').slice(0, 40);
       return p;
     } catch (e) { return { bad: true }; }
@@ -55,18 +60,22 @@
     else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { ok('clipboard'); alert(t('copied')); });
     else { prompt(t('share'), url); ok('manual'); }
   }
+  function loadArr(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a:[];}catch(e){return[];}}
+  function recordBuy(code){if(!BUYL[code])return;var a=loadArr(BUY).filter(function(x){return x&&x[0]!==code;});var old=loadArr(BUY).filter(function(x){return x&&x[0]===code;})[0];a.push([code,old&&old[1]===2?2:1]);try{localStorage.setItem(BUY,JSON.stringify(a.slice(-12)));}catch(e){}}
   function apply(p, mode) {
     var before = favs(), flat = []; p.d.forEach(function (d) { d.forEach(function (n) { if (flat.indexOf(n) < 0) flat.push(n); }); });
-    try { localStorage.setItem(UNDO, JSON.stringify({ favs: before, kit: localStorage.getItem(KIT) })); } catch (e) {}
+    try { localStorage.setItem(UNDO, JSON.stringify({ favs: before, kit: localStorage.getItem(KIT), buy: localStorage.getItem(BUY), tools: localStorage.getItem(TOOLS) })); } catch (e) {}
     var after = mode === 'merge' ? before.concat(flat.filter(function (n) { return before.indexOf(n) < 0; })) : flat.slice();
     try {
       localStorage.setItem(FAV, JSON.stringify(after));
       var plan = {}; try { plan = JSON.parse(localStorage.getItem(PLAN) || '{}') || {}; } catch (e) {}
       plan.days = p.d.length <= 1 ? 1 : (p.d.length <= 3 ? 3 : 7);
       localStorage.setItem(PLAN, JSON.stringify(plan));
+      var buy=mode==='merge'?loadArr(BUY):[];(p.b||[]).forEach(function(x){if(!buy.some(function(y){return y[0]===x[0];}))buy.push([x[0],x[1]===2?0:x[1]]);});localStorage.setItem(BUY,JSON.stringify(buy.slice(-12)));
+      var tools=mode==='merge'?loadArr(TOOLS):[];(p.u||[]).forEach(function(x){if(tools.indexOf(x)<0)tools.push(x);});localStorage.setItem(TOOLS,JSON.stringify(tools.slice(-10)));
       localStorage.setItem(KIT, JSON.stringify({ k: p.k, src: p.src, l: p.l || lang, days: p.d.length, stops: flat.length, appliedAt: new Date().toISOString() }));
     } catch (e) {}
-    track('route_clone_apply', { mode: before.length ? mode : 'empty', places_before: before.length, places_after: after.length, days: p.d.length, lang: lang, src: p.src || '' });
+    track('route_clone_apply', { mode: before.length ? mode : 'empty', places_before: before.length, places_after: after.length, days: p.d.length, buy_count:(p.b||[]).length, tools_count:(p.u||[]).length, lang: lang, src: p.src || '' });
     return after.length;
   }
   var css = '#ktbRouteShare{max-width:720px;margin:12px auto;padding:16px;border:2px solid #f0643c;border-radius:18px;background:#fff7f2;color:#2b2118;font-family:inherit}' +
@@ -86,14 +95,16 @@
     var flat = []; p.d.forEach(function (d) { d.forEach(function (n) { flat.push(n); }); });
     var box = mount('<div>' + esc(t('shared')) + ' · ' + esc(t('days', { d: p.d.length, n: flat.length })) + '</div>' +
       '<h2>' + esc(p.t || t('title')) + '</h2><div class="rs-days"></div><div class="rs-warn" hidden></div>' +
+      ((p.b&&p.b.length)?'<div><strong>'+esc(BX[lang][0])+' ('+p.b.length+')</strong><div class="rs-kit">'+p.b.map(function(x){return '<span>'+esc(BUYL[x[0]])+' · '+esc(BX[lang][x[1]===2?2:x[1]===1?1:3])+'</span>';}).join(' ')+'</div></div>':'')+
+      ((p.u&&p.u.length)?'<div><strong>'+esc(BX[lang][4])+' ('+p.u.length+')</strong><div class="rs-kit">'+p.u.map(function(x){return '<span>'+esc(TOOLSL[x])+'</span>';}).join(' ')+'</div></div>':'')+
       (p.k.length ? '<div><strong>' + esc(t('kit')) + '</strong><div class="rs-kit">' + p.k.map(function (k) {
         return '<a href="' + esc(KITL[k][1]) + '" data-kit="' + k + '" target="_blank" rel="noopener">' + esc(KITL[k][0]) + '</a>';
       }).join('') + '</div></div>' : '') +
-      '<div class="rs-act"><button type="button" class="rs-clone">' + esc(t('clone')) + '</button>' +
+      '<div class="rs-act"><button type="button" class="rs-clone">' + esc(BX[lang][5]) + '</button>' +
       '<button type="button" class="rs-sub rs-share">' + esc(t('share')) + '</button></div>' +
       '<div class="rs-msg" role="status"></div><small>' + esc(t('src', { src: p.src })) + '</small>');
     box.querySelectorAll('[data-kit]').forEach(function (a) {
-      a.addEventListener('click', function () { track('route_kit_affiliate_click', { item: a.getAttribute('data-kit'), lang: lang, src: p.src || '' }); });
+      a.addEventListener('click', function () { recordBuy(a.getAttribute('data-kit')); track('route_kit_affiliate_click', { item: a.getAttribute('data-kit'), lang: lang, src: p.src || '' }); });
     });
     box.querySelector('.rs-share').addEventListener('click', function () { doShare(p); });
     box.querySelector('.rs-clone').addEventListener('click', function () {
@@ -108,7 +119,7 @@
     });
     function undoBtn() { return '<button type="button" class="rs-sub rs-undo">' + esc(t('undo')) + '</button>'; }
     function bindUndo(b) { var u = b.querySelector('.rs-undo'); if (u) u.addEventListener('click', function () {
-      try { var s = JSON.parse(localStorage.getItem(UNDO) || 'null'); if (s) { localStorage.setItem(FAV, JSON.stringify(s.favs || [])); if (s.kit) localStorage.setItem(KIT, s.kit); else localStorage.removeItem(KIT); } } catch (e) {}
+      try { var s = JSON.parse(localStorage.getItem(UNDO) || 'null'); if (s) { localStorage.setItem(FAV, JSON.stringify(s.favs || [])); if(s.kit)localStorage.setItem(KIT,s.kit);else localStorage.removeItem(KIT); if(s.buy)localStorage.setItem(BUY,s.buy);else localStorage.removeItem(BUY); if(s.tools)localStorage.setItem(TOOLS,s.tools);else localStorage.removeItem(TOOLS); } } catch (e) {}
       b.querySelector('.rs-msg').textContent = t('undo'); u.remove();
     }); }
     fetch('/hub/data/spots.json').then(function (r) { return r.json(); }).then(function (d) {
@@ -132,7 +143,7 @@
     if (saved.length >= 2) {
       var box = mount('<button type="button" class="rs-mine">' + esc(t('shareMine')) + ' (' + saved.length + ')</button>');
       box.querySelector('.rs-mine').addEventListener('click', function () {
-        doShare({ d: [saved.slice(0, 12)], k: ['esim', 'arex', 'tmoney', 'speak', 'order'], l: lang, src: 'shared_' + lang });
+        doShare({ d:[saved.slice(0,12)], k:['esim','arex','tmoney','speak','order'], b:loadArr(BUY), u:loadArr(TOOLS), l:lang, src:'shared_'+lang });
       });
     }
   }
