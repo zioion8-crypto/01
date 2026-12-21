@@ -26,6 +26,7 @@
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/seoul-transit-map/">
 <link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/seoul-transit-map/">
 <link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/seoul-transit-map/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/seoul-transit-map/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/seoul-transit-map/">
 <meta property="og:title" id="ogTitle" content="首爾地鐵路線圖2026中文版｜機場鐵道・2–6號線">
 <meta property="og:description" id="ogDesc" content="只畫觀光客真正會搭的首爾路線。仁川出發的 AREX、2 號線環狀線、宮殿與明洞的 3·4 號線、5·6 號線，以及 6001/6002/6015 與深夜巴士 N 的發車時刻。站名中英日韓併記。">
@@ -700,6 +701,7 @@ try{
     else if(nl.indexOf("zh")===0)lang=(nl.indexOf("tw")>-1||nl.indexOf("hk")>-1||nl.indexOf("hant")>-1)?"tw":"cn";
     else if(nl.indexOf("es")===0)lang="es";}
 }catch(e){}
+if(location.hostname==='cn.koreatravelbible.com')lang='cn';
 function t(k){return (T[lang]&&T[lang][k]!=null)?T[lang][k]:(T.en[k]||"");}
 function stName(s){return s[lang]||s.en||s.ko;}
 
