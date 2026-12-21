@@ -187,7 +187,7 @@ for lg,cfg in L.items():
 <h1>{esc(cfg['h1'])}</h1><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">
 <div class="tw"><table><thead><tr>{''.join(f'<th>{esc(h)}</th>' for h in cfg['heads'])}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
-{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
+{_pc}{_cta}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
 <p><a href="/stats/">{esc(X[lg]['stats'])}</a> · <a href="{X[lg]['nb']}">{esc(X[lg]['nbl'])}</a></p>
 <script>document.getElementById('q').addEventListener('input',function(e){{var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){{r.style.display=r.dataset.search.includes(q)?'':'none'}})}});</script>
 </body></html>'''

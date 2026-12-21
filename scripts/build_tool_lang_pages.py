@@ -57,7 +57,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://koreatravelbible.com"
 CN = "https://cn.koreatravelbible.com"
-TODAY = "2026-12-17"
+TODAY = "2026-12-21"  # 769: stamp regenerated language pages with the change date, never regress
 
 TOOLS = [
     "airport-transfer", "arrival-checklist", "booking-app-check", "day-route",
@@ -66,6 +66,11 @@ TOOLS = [
 ]
 # Tools with a static Simplified Chinese mirror on the cn host.
 CN_MIRRORS = {"airport-transfer", "booking-app-check", "locker-fit", "night-arrival"}
+# 769: the other five tools live on the cn host under /tools/<slug>/ (the main
+# /cn/tools/<slug>/ address is a static redirect there), so zh-Hans joins
+# every tool cluster.
+CN_TOOL_PATHS = {"arrival-checklist", "day-route", "order-card",
+                 "seoul-transit-map", "subway-cost-calc"}
 LANGS = ["ja", "tw", "es"]
 HTML_LANG = {"ja": "ja", "tw": "zh-Hant", "es": "es"}
 HREFLANG = {"en": "en", "ja": "ja", "tw": "zh-Hant", "es": "es", "cn": "zh-Hans"}
@@ -127,15 +132,14 @@ def tool_url(slug: str, lang: str) -> str:
     if lang == "en":
         return f"{SITE}/tools/{slug}/"
     if lang == "cn":
-        return f"{CN}/{slug}/"
+        return f"{CN}/tools/{slug}/" if slug in CN_TOOL_PATHS else f"{CN}/{slug}/"
     return f"{SITE}/{lang}/tools/{slug}/"
 
 
 def cluster(slug: str) -> list[tuple[str, str]]:
     """(hreflang, url) pairs every member of the cluster declares."""
     pairs = [(HREFLANG[l], tool_url(slug, l)) for l in ("en", "ja", "tw", "es")]
-    if slug in CN_MIRRORS:
-        pairs.append((HREFLANG["cn"], tool_url(slug, "cn")))
+    pairs.append((HREFLANG["cn"], tool_url(slug, "cn")))
     pairs.append(("x-default", tool_url(slug, "en")))
     return pairs
 
@@ -283,6 +287,17 @@ def build_lang_page(source: str, slug: str, lang: str) -> str:
     # rendered canonical still matches the static one.
     page = page.replace(
         f'var base="{tool_url(slug, "en")}";', f'var base="{url}";')
+    if slug == "arrival-checklist":
+        # 769: the static e-Arrival banner must be in the page language, not
+        # the English source text (JA/TW shipped English). Text comes from
+        # the page's own EAC dictionary, never re-typed here.
+        m = re.search(r'\n' + lang + r':\{h:"([^"]+)",\nb:"([^"]+)"\}', source)
+        if not m:
+            raise SystemExit(f"arrival-checklist {lang}: EAC banner text not found")
+        page = re.sub(
+            r'(<section class="eacNote"[^>]*>\s*<b>).*?(</b>\s*<span>).*?(</span>)',
+            lambda mm: mm.group(1) + m.group(1) + mm.group(2) + m.group(2) + mm.group(3),
+            page, count=1, flags=re.S)
     page = lock_language(page, slug, lang)
     page = fix_json_ld(page, slug, lang, title, desc)
     return page

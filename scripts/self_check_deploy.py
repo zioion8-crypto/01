@@ -62,6 +62,18 @@ try:
         print("SKIP sitemap HEAD~1 comparison (git history unavailable)")
 except Exception as _e:
     print("SKIP sitemap HEAD~1 comparison", _e)
+
+# 762: rich notice copies must match spots.json canonical (sync_rich_notices.py)
+_spots = {s["no"]: s for s in json.loads((ROOT/"hub/data/spots.json").read_text())["spots"]}
+_mismatch = []
+for _no, _s in _spots.items():
+    _r = json.loads((ROOT/f"hub/data/rich/{_no}.json").read_text())["rich"]
+    if _r.get("notice") != _s.get("notice"): _mismatch.append(str(_no))
+check("rich notice sync with spots.json", not _mismatch, ",".join(_mismatch[:5]))
+# 769: cn tool redirects + home visible KTB + Dataset license
+for _slug in ["airport-transfer","arrival-checklist","booking-app-check","day-route","locker-fit","night-arrival","order-card","seoul-transit-map","subway-cost-calc"]:
+    check(f"cn/tools/{_slug} redirect", (ROOT/f"cn/tools/{_slug}/index.html").exists())
+check("Dataset license CC BY 4.0", "creativecommons.org/licenses/by/4.0" in (ROOT/"stats/index.html").read_text())
 print("SKIP 390px overflow (needs browser; run check_pages_390.py)")
 if "--live" in sys.argv:
     for url in ["https://koreatravelbible.com/open-today/",
