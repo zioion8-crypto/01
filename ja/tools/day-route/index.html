@@ -28,6 +28,7 @@
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/day-route/">
 <link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/day-route/">
 <link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/day-route/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/day-route/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/day-route/">
 <meta property="og:title" content="ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動">
 <meta property="og:description" content="ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。">
@@ -737,6 +738,7 @@ try {
   }
 } catch (e) {}
 
+if (location.hostname === 'cn.koreatravelbible.com') lang = 'cn';
 var S = {sel: [], stay: null, rain: false, open: null, pickOpen: true, opt: {}};
 (function initFromURL(){
   try {
