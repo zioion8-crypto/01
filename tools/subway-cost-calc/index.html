@@ -27,6 +27,7 @@
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/subway-cost-calc/">
 <link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/subway-cost-calc/">
 <link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/subway-cost-calc/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/subway-cost-calc/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/subway-cost-calc/">
 <meta property="og:title" content="Seoul subway &amp; airport bus fare calculator (2026) — Climate Card or T-money?">
 <meta property="og:description" content="Bus ₩17,000–18,000, AREX ₩13,000, subway ₩1,550. Pick your days and rides: the cheaper plan, in one second. 2026 fares, free.">
@@ -1137,6 +1138,7 @@ var nl=(navigator.language||"").toLowerCase();
 if(q)lang=q;else if(nl.indexOf("ja")===0)lang="ja";
 else if(nl.indexOf("zh")===0)lang=(nl.indexOf("tw")>0||nl.indexOf("hk")>0||nl.indexOf("hant")>0)?"tw":"cn";
 else if(nl.indexOf("es")===0)lang="es";}catch(e){}
+if(location.hostname==='cn.koreatravelbible.com')lang='cn';
 function t(k){return (T[lang]&&T[lang][k])||T.en[k]||"";}
 
 var F={base:1550,ticket:1650,card:3000,all1:4750,all2:5350,express:13000,limo:17000,

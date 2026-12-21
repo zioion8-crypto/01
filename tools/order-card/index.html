@@ -27,6 +27,7 @@
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/order-card/">
 <link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/order-card/">
 <link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/order-card/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/order-card/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/order-card/">
 <meta property="og:title" content="Korean cards to show: taxi, bus, pharmacy, Olive Young — free web tool">
 <meta property="og:description" content="Tap what you need and show the Korean line: your address to the taxi driver, your stop to the bus driver, a top-up request at the counter, a symptom at the pharmacy, a product at Olive Young, or a dish and an allergy at a restaurant.">
@@ -835,6 +836,7 @@ try{var q=(location.search.match(/[?&]lang=(en|es|ja|tw|cn)\b/)||[])[1]||(functi
 if(q){lang=q;}else{var n=(navigator.language||"en").toLowerCase();
 if(n.indexOf("es")===0)lang="es";else if(n.indexOf("ja")===0)lang="ja";
 else if(n.indexOf("zh")===0)lang=(n.indexOf("hant")>-1||n.indexOf("tw")>-1||n.indexOf("hk")>-1)?"tw":"cn";}}catch(e){}
+if(location.hostname==='cn.koreatravelbible.com')lang='cn';
 
 var sel={};
 var cardEl=document.getElementById("card");

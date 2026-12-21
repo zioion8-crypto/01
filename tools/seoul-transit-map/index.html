@@ -26,6 +26,7 @@
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/seoul-transit-map/">
 <link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/seoul-transit-map/">
 <link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/seoul-transit-map/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/seoul-transit-map/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/seoul-transit-map/">
 <meta property="og:title" id="ogTitle" content="Seoul transit map for tourists — the lines you actually use">
 <meta property="og:description" id="ogDesc" content="AREX, the Line 2 loop, the palace and Myeongdong axis, plus 6001/6002/6015 and the N night buses with departure times.">
@@ -755,6 +756,7 @@ try{
     else if(nl.indexOf("zh")===0)lang=(nl.indexOf("tw")>-1||nl.indexOf("hk")>-1||nl.indexOf("hant")>-1)?"tw":"cn";
     else if(nl.indexOf("es")===0)lang="es";}
 }catch(e){}
+if(location.hostname==='cn.koreatravelbible.com')lang='cn';
 function t(k){return (T[lang]&&T[lang][k]!=null)?T[lang][k]:(T.en[k]||"");}
 function stName(s){return s[lang]||s.en||s.ko;}
 
