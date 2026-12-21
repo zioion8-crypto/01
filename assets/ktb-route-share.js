@@ -13,8 +13,10 @@
     todo: 'https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-dayplan-todo&url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fexperiences%2Fseoul%2F'
   };
   var path = location.pathname;
-  var lang = /\/ja\//.test(path) ? 'ja' : /\/tw\//.test(path) ? 'tw' : /\/es\//.test(path) ? 'es' : /\/cn\//.test(path) ? 'cn' : 'en';
+  var isCnHost = location.hostname === 'cn.koreatravelbible.com';
+  var lang = isCnHost || /\/cn\//.test(path) || /^zh-(cn|hans)/i.test(document.documentElement.lang || '') ? 'cn' : /\/ja\//.test(path) ? 'ja' : /\/tw\//.test(path) ? 'tw' : /\/es\//.test(path) ? 'es' : 'en';
   var lp = lang === 'en' || lang === 'cn' ? '' : '/' + lang;
+  var toolBase = lang === 'cn' ? 'https://cn.koreatravelbible.com' : lp;
   var L = {
     en: { title: 'My 3-Day Seoul Trip', shared: 'Shared route', days: '{d} days · {n} places', clone: 'Save & apply to my plan', merge: 'Add & merge', fresh: 'Start fresh with this route', cur: 'You have {a} saved · {o} overlap → merge {m} / fresh {f}', done: 'Saved to your plan.', undo: 'Undo', share: 'Share this route', copied: 'Link copied', bad: 'This link could not be read.', board: 'See the 109-place live board', closed: 'Closed today in this route: {list}', src: 'Source: {src}', kit: 'Tools & kit that travel with this route', shareMine: 'Share my saved route', day: 'Day {n}' },
     ja: { title: '私のソウル3日間コース', shared: '共有されたコース', days: '{d}日間 · {n}か所', clone: '自分の予定に保存・適用', merge: '追加して合体', fresh: 'このコースで新規開始', cur: '保存済み{a}か所 · 重複{o} → 合体{m} / 新規{f}', done: '予定に保存しました。', undo: '元に戻す', share: 'このコースを共有', copied: 'リンクをコピーしました', bad: 'このリンクは読み取れませんでした。', board: '109か所ライブ表を見る', closed: 'このコースで本日休業：{list}', src: '出典：{src}', kit: 'このコースについてくる道具・準備物', shareMine: '保存したコースを共有', day: 'Day {n}' },
@@ -26,10 +28,10 @@
   var KITL = {
     esim: ['eSIM', AFF.esim], arex: ['AREX', AFF.arex], pickup: ['Airport pickup', AFF.pickup],
     luggage: ['Luggage storage', AFF.luggage], tickets: ['Tickets', AFF.todo],
-    tmoney: ['T-money calc', lp + '/tools/subway-cost-calc/'],
+    tmoney: ['T-money calc', toolBase + '/tools/subway-cost-calc/'],
     speak: ['39 phrases', '/hub/speak/'],
-    order: ['Order card', lp + '/tools/order-card/'],
-    night: ['Night arrival', '/tools/night-arrival/'], rain: ['Rain plan', lp + '/tools/day-route/?rain=1']
+    order: ['Order card', toolBase + '/tools/order-card/'],
+    night: ['Night arrival', '/tools/night-arrival/'], rain: ['Rain plan', toolBase + '/tools/day-route/?rain=1']
   };
   function t(k, o) { var s = (L[lang] && L[lang][k]) || L.en[k] || k; if (o) for (var i in o) s = s.replace('{' + i + '}', o[i]); return s; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -52,7 +54,7 @@
       return p;
     } catch (e) { return { bad: true }; }
   }
-  function shareLink(p) { return location.origin + lp + '/tools/day-route/#r=1.' + b64uEnc(p); }
+  function shareLink(p) { p.l = lang; return (lang === 'cn' ? 'https://cn.koreatravelbible.com' : location.origin + lp) + '/tools/day-route/#r=1.' + b64uEnc(p); }
   function doShare(p) {
     var url = shareLink(p), stops = p.d.reduce(function (a, d) { return a + d.length; }, 0);
     function ok(method) { track('route_share', { method: method, days: p.d.length, stops: stops, lang: lang, src: p.src || '' }); }
@@ -71,7 +73,7 @@
       var plan = {}; try { plan = JSON.parse(localStorage.getItem(PLAN) || '{}') || {}; } catch (e) {}
       plan.days = p.d.length <= 1 ? 1 : (p.d.length <= 3 ? 3 : 7);
       localStorage.setItem(PLAN, JSON.stringify(plan));
-      var buy=mode==='merge'?loadArr(BUY):[];(p.b||[]).forEach(function(x){if(!buy.some(function(y){return y[0]===x[0];}))buy.push([x[0],x[1]===2?0:x[1]]);});localStorage.setItem(BUY,JSON.stringify(buy.slice(-12)));
+      var buy=mode==='merge'?loadArr(BUY):[];(p.b||[]).forEach(function(x){var old=buy.filter(function(y){return y[0]===x[0];})[0];if(old)old[1]=Math.max(Number(old[1])||0,Number(x[1])||0);else buy.push([x[0],x[1]]);});localStorage.setItem(BUY,JSON.stringify(buy.slice(-12)));
       var tools=mode==='merge'?loadArr(TOOLS):[];(p.u||[]).forEach(function(x){if(tools.indexOf(x)<0)tools.push(x);});localStorage.setItem(TOOLS,JSON.stringify(tools.slice(-10)));
       localStorage.setItem(KIT, JSON.stringify({ k: p.k, src: p.src, l: p.l || lang, days: p.d.length, stops: flat.length, appliedAt: new Date().toISOString() }));
     } catch (e) {}

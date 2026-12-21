@@ -199,7 +199,8 @@ class HeadRewriter {
   constructor(originPath, isRootPage) {
     this.originPath = originPath;
     this.isRootPage = isRootPage;
-    this.isCn = /^\/cn(\/|$)/.test(originPath) || /^\/hub\/(?:nearby|booking)\/cn(\/|$)/.test(originPath);
+    this.isCn = /^\/cn(\/|$)/.test(originPath) || /^\/hub\/(?:nearby|booking)\/cn(\/|$)/.test(originPath)
+      || /^\/tools\/(?:arrival-checklist|day-route|order-card|seoul-transit-map|subway-cost-calc)\/$/.test(originPath); // 769: zh-Hans tool editions live at cn/tools/<slug>/
     this.canon = canonFor(originPath);
   }
   element(el) {
@@ -413,6 +414,12 @@ const CN_PAGES = [
   { path: '/hub/booking/cn/', lastmod: '2026-12-15', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-19: /open-today/ five-language table (757); zh-Hans canonical is this host. */
   { path: '/open-today/', lastmod: '2026-12-20', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-21 (769): zh-Hans tool editions at /tools/<slug>/ on this host. */
+  { path: '/tools/arrival-checklist/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/day-route/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/order-card/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/seoul-transit-map/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/subway-cost-calc/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
 
 const LANG_PATH = {
@@ -452,6 +459,11 @@ const LANG_PATH = {
     'zh-Hans': '/alerts/',
     es: '/es/alerts/',
   },
+  '/tools/arrival-checklist/': { en: '/tools/arrival-checklist/', ja: '/ja/tools/arrival-checklist/', 'zh-Hant': '/tw/tools/arrival-checklist/', 'zh-Hans': '/tools/arrival-checklist/', es: '/es/tools/arrival-checklist/' },
+  '/tools/day-route/': { en: '/tools/day-route/', ja: '/ja/tools/day-route/', 'zh-Hant': '/tw/tools/day-route/', 'zh-Hans': '/tools/day-route/', es: '/es/tools/day-route/' },
+  '/tools/order-card/': { en: '/tools/order-card/', ja: '/ja/tools/order-card/', 'zh-Hant': '/tw/tools/order-card/', 'zh-Hans': '/tools/order-card/', es: '/es/tools/order-card/' },
+  '/tools/seoul-transit-map/': { en: '/tools/seoul-transit-map/', ja: '/ja/tools/seoul-transit-map/', 'zh-Hant': '/tw/tools/seoul-transit-map/', 'zh-Hans': '/tools/seoul-transit-map/', es: '/es/tools/seoul-transit-map/' },
+  '/tools/subway-cost-calc/': { en: '/tools/subway-cost-calc/', ja: '/ja/tools/subway-cost-calc/', 'zh-Hant': '/tw/tools/subway-cost-calc/', 'zh-Hans': '/tools/subway-cost-calc/', es: '/es/tools/subway-cost-calc/' },
 };
 
 /*
