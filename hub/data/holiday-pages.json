@@ -1,5 +1,5 @@
 {
- "verifiedDate": "2026-12-21",
+ "verifiedDate": "2026-12-22",
  "pages": [
   {
    "path": "/near/busan/busan-open-christmas/",
@@ -51,7 +51,7 @@
    "city": "Jeju",
    "holiday": "christmas",
    "date": "2026-12-25",
-   "open_count": 5,
+   "open_count": 6,
    "closed_count": 0,
    "label": {
     "en": "Christmas Day · 2026-12-25",
@@ -96,7 +96,7 @@
    "city": "Seoul",
    "holiday": "christmas",
    "date": "2026-12-25",
-   "open_count": 18,
+   "open_count": 20,
    "closed_count": 1,
    "label": {
     "en": "Christmas Day · 2026-12-25",

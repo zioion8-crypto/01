@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-21",
-  "checkedAt": "2026-12-21T12:22+09:00",
+  "updated": "2026-12-22",
+  "checkedAt": "2026-12-22T04:27+09:00",
   "coverage": {
    "checked": 105,
    "total": 109
@@ -11,7 +11,7 @@
  "spots": {
   "1": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Euljiro",
    "name": {
@@ -24,7 +24,7 @@
   },
   "2": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jongno & Gwanghwamun",
    "name": {
@@ -37,7 +37,7 @@
   },
   "3": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Yeouido",
    "name": {
@@ -50,7 +50,7 @@
   },
   "4": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Myeongdong & Namdaemun",
    "name": {
@@ -63,7 +63,7 @@
   },
   "5": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seongsu",
    "name": {
@@ -76,7 +76,7 @@
   },
   "6": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jongno & Gwanghwamun",
    "name": {
@@ -89,7 +89,7 @@
   },
   "7": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seongsu",
    "name": {
@@ -102,7 +102,7 @@
   },
   "8": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Gangnam",
    "name": {
@@ -115,7 +115,7 @@
   },
   "9": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Myeongdong & Namdaemun",
    "name": {
@@ -128,7 +128,7 @@
   },
   "10": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Myeongdong & Namdaemun",
    "name": {
@@ -141,7 +141,7 @@
   },
   "11": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Gangnam",
    "name": {
@@ -154,7 +154,7 @@
   },
   "12": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Bukchon & Samcheong",
    "name": {
@@ -167,7 +167,7 @@
   },
   "13": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Dongdaemun",
    "name": {
@@ -179,8 +179,8 @@
    }
   },
   "14": {
-   "status": "open",
-   "verified": "2026-12-21",
+   "status": "closed_today",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Bukchon & Samcheong",
    "name": {
@@ -189,11 +189,14 @@
     "zh": "景福宮（穿韓服免門票）",
     "cn": "景福宫（穿韩服免门票）",
     "es": "Palacio Gyeongbokgung (entrada gratis con hanbok)"
-   }
+   },
+   "reason": "regular_tue",
+   "from": "2026-12-22",
+   "to": "2026-12-22"
   },
   "15": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Hongdae & Mapo",
    "name": {
@@ -206,7 +209,7 @@
   },
   "16": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Itaewon & Yongsan",
    "name": {
@@ -219,7 +222,7 @@
   },
   "17": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Yeouido",
    "name": {
@@ -232,7 +235,7 @@
   },
   "18": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Daehangno & Seongbuk",
    "name": {
@@ -245,7 +248,7 @@
   },
   "19": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Gangnam",
    "name": {
@@ -258,7 +261,7 @@
   },
   "20": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Incheon Airport",
    "name": {
@@ -271,7 +274,7 @@
   },
   "21": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seoul Station",
    "name": {
@@ -284,7 +287,7 @@
   },
   "22": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Nampo & Jung",
    "name": {
@@ -310,7 +313,7 @@
   },
   "24": {
    "status": "notice",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Yeongdo",
    "name": {
@@ -322,11 +325,11 @@
    },
    "reason": "hours_change",
    "from": "2026-01-15",
-   "to": "2026-12-21"
+   "to": "2026-12-22"
   },
   "25": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Nampo & Jung",
    "name": {
@@ -339,7 +342,7 @@
   },
   "26": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Gamcheon",
    "name": {
@@ -352,7 +355,7 @@
   },
   "27": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Haeundae & Suyeong",
    "name": {
@@ -365,7 +368,7 @@
   },
   "28": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Haeundae & Suyeong",
    "name": {
@@ -391,7 +394,7 @@
   },
   "30": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Aewol",
    "name": {
@@ -404,7 +407,7 @@
   },
   "31": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Seogwipo & Jungmun",
    "name": {
@@ -417,7 +420,7 @@
   },
   "32": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Seogwipo & Jungmun",
    "name": {
@@ -430,7 +433,7 @@
   },
   "33": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Jeju City",
    "name": {
@@ -443,7 +446,7 @@
   },
   "34": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Jeju City",
    "name": {
@@ -456,7 +459,7 @@
   },
   "35": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Seogwipo & Jungmun",
    "name": {
@@ -469,7 +472,7 @@
   },
   "36": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Seogwipo & Jungmun",
    "name": {
@@ -482,7 +485,7 @@
   },
   "37": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Euljiro",
    "name": {
@@ -495,7 +498,7 @@
   },
   "38": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Euljiro",
    "name": {
@@ -508,7 +511,7 @@
   },
   "39": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Euljiro",
    "name": {
@@ -521,7 +524,7 @@
   },
   "40": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Euljiro",
    "name": {
@@ -533,8 +536,8 @@
    }
   },
   "41": {
-   "status": "closed_today",
-   "verified": "2026-12-21",
+   "status": "open",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Euljiro",
    "name": {
@@ -543,14 +546,11 @@
     "zh": "肉膾姊妹店（廣藏市場 生牛肉）",
     "cn": "肉脍姊妹店（广藏市场 生牛肉）",
     "es": "Yukhoe Jamaejip (Gwangjang Raw Beef)"
-   },
-   "reason": "regular_mon",
-   "from": "2026-12-21",
-   "to": "2026-12-21"
+   }
   },
   "42": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Euljiro",
    "name": {
@@ -563,7 +563,7 @@
   },
   "43": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Euljiro",
    "name": {
@@ -576,7 +576,7 @@
   },
   "44": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Myeongdong & Namdaemun",
    "name": {
@@ -589,7 +589,7 @@
   },
   "45": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seongsu",
    "name": {
@@ -602,7 +602,7 @@
   },
   "46": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seongsu",
    "name": {
@@ -615,7 +615,7 @@
   },
   "47": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seongsu",
    "name": {
@@ -628,7 +628,7 @@
   },
   "48": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seongsu",
    "name": {
@@ -641,7 +641,7 @@
   },
   "49": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seongsu",
    "name": {
@@ -654,7 +654,7 @@
   },
   "50": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seongsu",
    "name": {
@@ -667,7 +667,7 @@
   },
   "51": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Seongsu",
    "name": {
@@ -693,7 +693,7 @@
   },
   "53": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Yeouido",
    "name": {
@@ -706,7 +706,7 @@
   },
   "54": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Yeouido",
    "name": {
@@ -719,7 +719,7 @@
   },
   "55": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Yeouido",
    "name": {
@@ -732,7 +732,7 @@
   },
   "56": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Daehangno & Seongbuk",
    "name": {
@@ -745,7 +745,7 @@
   },
   "57": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Yeouido",
    "name": {
@@ -758,7 +758,7 @@
   },
   "58": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Yeouido",
    "name": {
@@ -771,7 +771,7 @@
   },
   "59": {
    "status": "notice",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jongno & Gwanghwamun",
    "name": {
@@ -787,7 +787,7 @@
   },
   "60": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jongno & Gwanghwamun",
    "name": {
@@ -799,8 +799,8 @@
    }
   },
   "61": {
-   "status": "closed_today",
-   "verified": "2026-12-21",
+   "status": "open",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jongno & Gwanghwamun",
    "name": {
@@ -809,14 +809,11 @@
     "zh": "德壽宮 & 貞洞街",
     "cn": "德寿宫 & 贞洞街",
     "es": "Palacio Deoksugung y Jeongdong-gil"
-   },
-   "reason": "regular_mon",
-   "from": "2026-12-21",
-   "to": "2026-12-21"
+   }
   },
   "62": {
    "status": "notice",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Bukchon & Samcheong",
    "name": {
@@ -832,7 +829,7 @@
   },
   "63": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Bukchon & Samcheong",
    "name": {
@@ -845,7 +842,7 @@
   },
   "64": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jongno & Gwanghwamun",
    "name": {
@@ -858,7 +855,7 @@
   },
   "65": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jongno & Gwanghwamun",
    "name": {
@@ -871,7 +868,7 @@
   },
   "66": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Itaewon & Yongsan",
    "name": {
@@ -883,8 +880,8 @@
    }
   },
   "67": {
-   "status": "open",
-   "verified": "2026-12-21",
+   "status": "closed_today",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jongno & Gwanghwamun",
    "name": {
@@ -893,11 +890,14 @@
     "zh": "宗廟",
     "cn": "宗庙",
     "es": "Santuario Jongmyo"
-   }
+   },
+   "reason": "regular_tue",
+   "from": "2026-12-22",
+   "to": "2026-12-22"
   },
   "68": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jongno & Gwanghwamun",
    "name": {
@@ -910,7 +910,7 @@
   },
   "69": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Bukchon & Samcheong",
    "name": {
@@ -923,7 +923,7 @@
   },
   "70": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Hongdae & Mapo",
    "name": {
@@ -936,7 +936,7 @@
   },
   "71": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Hongdae & Mapo",
    "name": {
@@ -949,7 +949,7 @@
   },
   "72": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Hongdae & Mapo",
    "name": {
@@ -962,7 +962,7 @@
   },
   "73": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Hongdae & Mapo",
    "name": {
@@ -975,7 +975,7 @@
   },
   "74": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Hongdae & Mapo",
    "name": {
@@ -988,7 +988,7 @@
   },
   "75": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Hongdae & Mapo",
    "name": {
@@ -1014,7 +1014,7 @@
   },
   "77": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Itaewon & Yongsan",
    "name": {
@@ -1026,8 +1026,8 @@
    }
   },
   "78": {
-   "status": "closed_today",
-   "verified": "2026-12-21",
+   "status": "open",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Itaewon & Yongsan",
    "name": {
@@ -1036,14 +1036,11 @@
     "zh": "Leeum 美術館",
     "cn": "Leeum 美术馆",
     "es": "Museo de Arte Leeum"
-   },
-   "reason": "regular_mon",
-   "from": "2026-12-21",
-   "to": "2026-12-21"
+   }
   },
   "79": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Jamsil",
    "name": {
@@ -1056,7 +1053,7 @@
   },
   "80": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Gangnam",
    "name": {
@@ -1069,7 +1066,7 @@
   },
   "81": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Seoul",
    "grp": "Bukchon & Samcheong",
    "name": {
@@ -1082,7 +1079,7 @@
   },
   "82": {
    "status": "notice",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Yeongdo",
    "name": {
@@ -1094,11 +1091,11 @@
    },
    "reason": "hours_change",
    "from": "2026-07-03",
-   "to": "2026-12-21"
+   "to": "2026-12-22"
   },
   "83": {
    "status": "notice",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Yeongdo",
    "name": {
@@ -1110,11 +1107,11 @@
    },
    "reason": "hours_change",
    "from": "2026-01-15",
-   "to": "2026-12-21"
+   "to": "2026-12-22"
   },
   "84": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Yeongdo",
    "name": {
@@ -1127,7 +1124,7 @@
   },
   "85": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Nampo & Jung",
    "name": {
@@ -1140,7 +1137,7 @@
   },
   "86": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Seomyeon & Jeonpo",
    "name": {
@@ -1153,7 +1150,7 @@
   },
   "87": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Yeongdo",
    "name": {
@@ -1166,7 +1163,7 @@
   },
   "88": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Hwangryeong",
    "name": {
@@ -1179,7 +1176,7 @@
   },
   "89": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Bumin",
    "name": {
@@ -1192,7 +1189,7 @@
   },
   "90": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Haeundae & Suyeong",
    "name": {
@@ -1205,7 +1202,7 @@
   },
   "91": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Haeundae & Suyeong",
    "name": {
@@ -1218,7 +1215,7 @@
   },
   "92": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Busan Station",
    "name": {
@@ -1231,7 +1228,7 @@
   },
   "93": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Gijang",
    "name": {
@@ -1244,7 +1241,7 @@
   },
   "94": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Busan",
    "grp": "Seomyeon & Jeonpo",
    "name": {
@@ -1257,7 +1254,7 @@
   },
   "95": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "East Jeju",
    "name": {
@@ -1270,7 +1267,7 @@
   },
   "96": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "East Jeju",
    "name": {
@@ -1283,7 +1280,7 @@
   },
   "97": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Jeju City",
    "name": {
@@ -1296,7 +1293,7 @@
   },
   "98": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "East Jeju",
    "name": {
@@ -1309,7 +1306,7 @@
   },
   "99": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Seogwipo & Jungmun",
    "name": {
@@ -1322,7 +1319,7 @@
   },
   "100": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Seogwipo & Jungmun",
    "name": {
@@ -1335,7 +1332,7 @@
   },
   "101": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Jeju City",
    "name": {
@@ -1348,7 +1345,7 @@
   },
   "102": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Jeju City",
    "name": {
@@ -1361,7 +1358,7 @@
   },
   "103": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Jeju City",
    "name": {
@@ -1374,7 +1371,7 @@
   },
   "104": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "East Jeju",
    "name": {
@@ -1387,7 +1384,7 @@
   },
   "105": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "East Jeju",
    "name": {
@@ -1400,7 +1397,7 @@
   },
   "106": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "East Jeju",
    "name": {
@@ -1413,7 +1410,7 @@
   },
   "107": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "Jeju City",
    "name": {
@@ -1426,7 +1423,7 @@
   },
   "108": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "East Jeju",
    "name": {
@@ -1439,7 +1436,7 @@
   },
   "109": {
    "status": "open",
-   "verified": "2026-12-21",
+   "verified": "2026-12-22",
    "city": "Jeju",
    "grp": "East Jeju",
    "name": {

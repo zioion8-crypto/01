@@ -412,12 +412,15 @@ const CN_PAGES = [
      the English /hub/booking/) are listed in the main sitemap; this entry names all
      five as alternates so a Chinese search engine sees the cluster. */
   { path: '/hub/booking/cn/', lastmod: '2026-12-15', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  /* 2026-12-19: /open-today/ five-language table (757); zh-Hans canonical is this host. */
-  { path: '/open-today/', lastmod: '2026-12-20', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-19: /open-today/ five-language table (757); zh-Hans canonical is this host.
+     2026-12-22 (P3-OPEN-TODAY-LASTMOD): the table is rebuilt every morning from the
+     spot-status pass, so its lastmod follows the spot pass like / and /hub/nearby/cn/
+     (live: 'spots') instead of staying on the literal date it was first written. */
+  { path: '/open-today/', lastmod: '2026-12-22', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-21 (769): zh-Hans tool editions at /tools/<slug>/ on this host. */
   { path: '/tools/arrival-checklist/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/day-route/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/tools/order-card/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/order-card/', lastmod: '2026-12-22', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/seoul-transit-map/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/subway-cost-calc/', lastmod: '2026-12-21', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
