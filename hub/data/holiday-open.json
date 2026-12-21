@@ -1,13 +1,25 @@
 {
  "meta": {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-20",
   "title": "Holiday opening status the operator publishes — the input to the /near/ holiday pages",
-  "rule": "A place appears on a holiday page only when its operator publishes the status: 'open all year', published holiday hours, an explicit closing-day list that does not include the date, or the palace rule (a closing day that falls on a public holiday opens, and the first non-holiday after it closes instead). Holiday dates and kinds come from spot-closures.json 'holidays'; a place with no entry here is on no holiday page and is never called open or closed. Hours and prices are not reproduced — those stay behind the paid pass.",
-  "order": ["christmas", "newyear", "seollal"],
+  "rule": "A place appears on a holiday page only when its operator publishes the status: 'open all year', published holiday hours, an explicit closing-day list that does not include the date, or the palace rule (a closing day that falls on a public holiday opens, and the first non-holiday after it closes instead). Holiday dates and kinds come from spot-closures.json 'holidays'; a place with no entry here is on no holiday page and is never called open or closed. Christmas Day hours checked 2026-12-20 are carried in each place's rich record; all 109 places are free.",
+  "order": [
+   "christmas",
+   "newyear",
+   "seollal"
+  ],
   "kinds": {
-   "christmas": ["xmas"],
-   "newyear": ["newyear"],
-   "seollal": ["lunar", "lunar_day", "lunar_sub"]
+   "christmas": [
+    "xmas"
+   ],
+   "newyear": [
+    "newyear"
+   ],
+   "seollal": [
+    "lunar",
+    "lunar_day",
+    "lunar_sub"
+   ]
   },
   "singleDay": {
    "christmas": "xmas",
@@ -182,67 +194,585 @@
     "url": "https://place.map.kakao.com/8094563",
     "checked": "2026-12-19",
     "say": "The place's own Kakao listing marks Christmas Day, 25 December 2026, as a closing day."
+   },
+   "coffeehanyakbang": {
+    "name": "Coffee Hanyakbang — official about page (coffeehanyakbang.com/about)",
+    "url": "https://coffeehanyakbang.com/about",
+    "checked": "2026-12-20",
+    "say": "Mon-Fri 10:00-22:00, Sat 11:00-22:00, Sundays and public holidays 11:00-20:00. Christmas Day 2026: 11:00-20:00."
+   },
+   "onion": {
+    "name": "Cafe Onion Anguk — official site (onionkr.com)",
+    "url": "https://onionkr.com",
+    "checked": "2026-12-20",
+    "say": "Weekends and holidays 09:00-22:00, last order 21:30. Christmas Day 2026: 09:00-22:00."
+   },
+   "daesong": {
+    "name": "Korea Tourism Organization TourAPI-based public listing — Daesong Galbi",
+    "url": "https://english.visitkorea.or.kr/",
+    "checked": "2026-12-20",
+    "say": "11:00-21:00, break 14:30-16:30, last order 19:30, closed Sundays (read 2026-12-16 to 12-20). No separate Christmas notice found; 25 Dec 2026 is a Friday, not a closing day."
+   },
+   "delmoondo": {
+    "name": "Cafe Delmoondo Hamdeok — official site (delmoondo.com); Visit Jeju (updated 2026-12-20)",
+    "url": "https://delmoondo.com",
+    "checked": "2026-12-20",
+    "say": "Cafe every day 06:00-24:00, open all year. No Christmas 24-hour extension notice found."
+   },
+   "jongmyo_hours": {
+    "name": "Royal Palaces and Tombs Center — Jongmyo viewing hours (royal.khs.go.kr)",
+    "url": "https://royal.khs.go.kr/",
+    "checked": "2026-12-20",
+    "say": "General admission (Sat, Sun, public holidays, Culture Day) Nov-Jan 09:00-17:30, last admission 16:30. No 25 Dec extension notice (latest notice 2026-12-10)."
    }
   }
  },
  "spots": {
-  "14": {"rank": 1, "src": "palaces",
-         "h": {"christmas": {"st": "open", "why": "palace"}, "newyear": {"st": "open", "why": "palace"}, "seollal": {"st": "open", "why": "palace"}}},
-  "67": {"rank": 2, "src": "palaces",
-         "h": {"christmas": {"st": "open", "why": "palace"}, "newyear": {"st": "open", "why": "palace"}, "seollal": {"st": "open", "why": "palace"}}},
-  "61": {"rank": 3, "src": "palaces",
-         "h": {"christmas": {"st": "open", "why": "palace"}, "newyear": {"st": "open", "why": "palace"}, "seollal": {"st": "open", "why": "palace"}}},
-  "2": {"rank": 4, "src": "gwangjang",
-        "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "10": {"rank": 5, "src": "namdaemun",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "closed", "why": "published"}}},
-  "8": {"rank": 6, "src": "starfield",
-        "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "16": {"rank": 7, "src": "nseoultower",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "79": {"rank": 8, "src": "seoulsky",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "80": {"rank": 9, "src": "coexaqua",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "66": {"rank": 10, "src": "nmok",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "closed", "why": "published"}, "seollal": {"st": "closed", "why": "published"}}},
-  "78": {"rank": 11, "src": "leeum",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "closed", "why": "published"}, "seollal": {"st": "closed", "why": "published"}}},
-  "81": {"rank": 12, "src": "mmca",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "closed", "why": "published"}, "seollal": {"st": "closed", "why": "published"}}},
-  "13": {"rank": 13, "src": "ddp",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "closed", "why": "published"}, "seollal": {"st": "closed", "why": "published"}}},
-  "4": {"rank": 14, "src": "kyoja",
-        "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "closed", "why": "published"}}},
-  "60": {"rank": 15, "src": "kyobo",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "closed", "why": "published"}}},
-  "9": {"rank": 16, "src": "oliveyoung",
-        "h": {"christmas": {"st": "open", "why": "holiday_hours"}, "newyear": {"st": "open", "why": "holiday_hours"}, "seollal": {"st": "open", "why": "holiday_hours"}}},
-  "62": {"rank": 17, "src": "tongin",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}}},
-  "71": {"rank": 18, "src": "mangwon",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}}},
-  "26": {"rank": 1, "src": "gamcheon",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "82": {"rank": 2, "src": "taejongdae",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "24": {"rank": 3, "src": "huinnyeoul",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "84": {"rank": 4, "src": "songdo",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "28": {"rank": 5, "src": "blueline",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "33": {"rank": 1, "src": "dongmun",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "99": {"rank": 2, "src": "olle",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "31": {"rank": 3, "src": "osulloc",
-         "h": {"christmas": {"st": "open", "why": "always"}, "newyear": {"st": "open", "why": "always"}, "seollal": {"st": "open", "why": "always"}}},
-  "35": {"rank": 4, "src": "seongsan",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "open", "why": "not_closing_day"}}},
-  "96": {"rank": 5, "src": "manjanggul",
-         "h": {"christmas": {"st": "open", "why": "not_closing_day"}, "newyear": {"st": "open", "why": "not_closing_day"}, "seollal": {"st": "open", "why": "not_closing_day"}}},
-  "53": {"rank": 1, "src": "kakao",
-         "h": {"christmas": {"st": "closed", "why": "published"}}}
+  "14": {
+   "rank": 1,
+   "src": "palaces",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "palace"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "palace"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "palace"
+    }
+   }
+  },
+  "67": {
+   "rank": 2,
+   "src": "palaces",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "palace"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "palace"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "palace"
+    }
+   }
+  },
+  "61": {
+   "rank": 3,
+   "src": "palaces",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "palace"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "palace"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "palace"
+    }
+   }
+  },
+  "2": {
+   "rank": 4,
+   "src": "gwangjang",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "10": {
+   "rank": 5,
+   "src": "namdaemun",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "seollal": {
+     "st": "closed",
+     "why": "published"
+    }
+   }
+  },
+  "8": {
+   "rank": 6,
+   "src": "starfield",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "16": {
+   "rank": 7,
+   "src": "nseoultower",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "79": {
+   "rank": 8,
+   "src": "seoulsky",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "80": {
+   "rank": 9,
+   "src": "coexaqua",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "66": {
+   "rank": 10,
+   "src": "nmok",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "closed",
+     "why": "published"
+    },
+    "seollal": {
+     "st": "closed",
+     "why": "published"
+    }
+   }
+  },
+  "78": {
+   "rank": 11,
+   "src": "leeum",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "closed",
+     "why": "published"
+    },
+    "seollal": {
+     "st": "closed",
+     "why": "published"
+    }
+   }
+  },
+  "81": {
+   "rank": 12,
+   "src": "mmca",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "closed",
+     "why": "published"
+    },
+    "seollal": {
+     "st": "closed",
+     "why": "published"
+    }
+   }
+  },
+  "13": {
+   "rank": 13,
+   "src": "ddp",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "closed",
+     "why": "published"
+    },
+    "seollal": {
+     "st": "closed",
+     "why": "published"
+    }
+   }
+  },
+  "4": {
+   "rank": 14,
+   "src": "kyoja",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "seollal": {
+     "st": "closed",
+     "why": "published"
+    }
+   }
+  },
+  "60": {
+   "rank": 15,
+   "src": "kyobo",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "seollal": {
+     "st": "closed",
+     "why": "published"
+    }
+   }
+  },
+  "9": {
+   "rank": 16,
+   "src": "oliveyoung",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "holiday_hours"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "holiday_hours"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "holiday_hours"
+    }
+   }
+  },
+  "62": {
+   "rank": 17,
+   "src": "tongin",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "not_closing_day"
+    }
+   }
+  },
+  "71": {
+   "rank": 18,
+   "src": "mangwon",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "26": {
+   "rank": 1,
+   "src": "gamcheon",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "82": {
+   "rank": 2,
+   "src": "taejongdae",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "24": {
+   "rank": 3,
+   "src": "huinnyeoul",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "84": {
+   "rank": 4,
+   "src": "songdo",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "28": {
+   "rank": 5,
+   "src": "blueline",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "33": {
+   "rank": 1,
+   "src": "dongmun",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "99": {
+   "rank": 2,
+   "src": "olle",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "31": {
+   "rank": 3,
+   "src": "osulloc",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "always"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  },
+  "35": {
+   "rank": 4,
+   "src": "seongsan",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "not_closing_day"
+    }
+   }
+  },
+  "96": {
+   "rank": 5,
+   "src": "manjanggul",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "newyear": {
+     "st": "open",
+     "why": "not_closing_day"
+    },
+    "seollal": {
+     "st": "open",
+     "why": "not_closing_day"
+    }
+   }
+  },
+  "53": {
+   "rank": 1,
+   "src": "kakao",
+   "h": {
+    "christmas": {
+     "st": "closed",
+     "why": "published"
+    }
+   }
+  },
+  "40": {
+   "rank": 19,
+   "src": "coffeehanyakbang",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "holiday_hours"
+    }
+   }
+  },
+  "49": {
+   "rank": 20,
+   "src": "daesong",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "not_closing_day"
+    }
+   }
+  },
+  "69": {
+   "rank": 21,
+   "src": "onion",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "holiday_hours"
+    }
+   }
+  },
+  "104": {
+   "rank": 22,
+   "src": "delmoondo",
+   "h": {
+    "christmas": {
+     "st": "open",
+     "why": "always"
+    }
+   }
+  }
  }
 }
