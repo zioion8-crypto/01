@@ -28,6 +28,7 @@
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/day-route/">
 <link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/day-route/">
 <link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/day-route/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/day-route/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/day-route/">
 <meta property="og:title" content="首爾一日行程怎麼排？選2–5個景點自動排順序2026">
 <meta property="og:description" content="選 2〜5 個首爾景點，免費排出順序：地鐵路線與站數、公車、所需時間、每一站的免費 1 處，還有回飯店的路。不用登入。">
@@ -737,6 +738,7 @@ try {
   }
 } catch (e) {}
 
+if (location.hostname === 'cn.koreatravelbible.com') lang = 'cn';
 var S = {sel: [], stay: null, rain: false, open: null, pickOpen: true, opt: {}};
 (function initFromURL(){
   try {
