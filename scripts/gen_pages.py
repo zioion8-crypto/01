@@ -386,17 +386,18 @@ DISTRICT = {
                   "地图链接都在卡片上；其中{solo}处一人也能点餐。"
                   "109 处与地图文件（.kml）全部免费。")),
         "es": dict(
-            gq="Distrito de Mapo",
+            gq="Mapo District",
             land="Hongdae, el mercado de Mangwon y el parque Haneul",
-            title=["{gq} (Hongdae), {c}: {n} lugares, gratis",
+            title=["{gq} (Hongdae), {c}: metro y horarios",
                    "{gq} (Hongdae), {c}: {n} lugares"],
-            desc=("{gq} (Hongdae), {c}: {land}. {n} lugares comprobados el {d}: "
-                  "horario, precio y para uno. Gratis."),
+            desc=("{gq} (Hongdae y Yeonnam), {c}: Línea 2 y AREX. {n} lugares "
+                  "comprobados el {d} con horario, precio y para uno. Gratis."),
             h1="{gq} (Hongdae), {c}: {n} lugares comprobados",
-            lead=("{n} lugares del distrito de Mapo (Hongdae), en {c}. Cada uno se "
-                  "comprobó con su ficha oficial el {d}: horario, precio y mapa en cada "
-                  "ficha, y {solo} donde se puede pedir para una persona. Los 109 "
-                  "lugares y el archivo .kml son gratis.")),
+            lead=("Mapo District (마포구) reúne Hongdae, Yeonnam-dong y Sangsu, a 1 "
+                  "parada de AREX desde la estación de Seúl o directo por la Línea 2. "
+                  "{n} lugares comprobados el {d}: horario, estación más cercana y "
+                  "precios en cada ficha, y {solo} donde se puede pedir para una "
+                  "persona. Los 109 lugares y el archivo .kml son gratis.")),
     },
     ("Seoul", "Itaewon & Yongsan"): {
         "en": dict(
@@ -443,17 +444,18 @@ DISTRICT = {
                   "地图链接都在卡片上；{n}处中有{rain}处雨天也能去。"
                   "109 处与地图文件（.kml）全部免费。")),
         "es": dict(
-            gq="Distrito de Yongsan",
+            gq="Yongsan District",
             land="N Seoul Tower, Leeum y el Museo Nacional",
-            title=["{gq} (Itaewon), {c}: {n} lugares, gratis",
+            title=["{gq} (Itaewon), {c}: metro y horarios",
                    "{gq} (Itaewon), {c}: {n} lugares"],
-            desc=("{gq} (Itaewon), {c}: {land}. {n} lugares comprobados el {d}: "
-                  "horario, precio, {rain} bajo techo. Gratis."),
+            desc=("{gq} (Itaewon, Namsan y Samgakji), {c}: líneas 6 y 4. {n} lugares "
+                  "comprobados el {d} con horario y precio. Gratis, sin registro."),
             h1="{gq} (Itaewon), {c}: {n} lugares comprobados",
-            lead=("{n} lugares del distrito de Yongsan (Itaewon), en {c}. Cada uno se "
-                  "comprobó con su ficha oficial el {d}: horario, precio y mapa en cada "
-                  "ficha; {rain} de los {n} son bajo techo si llueve. Los 109 lugares y "
-                  "el archivo .kml son gratis.")),
+            lead=("Yongsan District (용산구) conecta Itaewon, N Seoul Tower (Namsan) y "
+                  "la estación Yongsan (KTX) por las líneas 4 y 6. {n} lugares "
+                  "comprobados el {d}: horario, salidas de metro y precios en cada "
+                  "ficha; {rain} de los {n} son bajo techo si llueve. Los 109 lugares "
+                  "y el archivo .kml son gratis.")),
     },
 }
 

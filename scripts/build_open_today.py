@@ -60,23 +60,23 @@ L={
 X={
 'en':dict(nb='/hub/nearby/',home='/',crumb='109 places free · 105 daily + 4 weekly',stats='109 places in numbers',nbl='Nearby & 14-day schedules',
  desc='Checked {checked} ({cov}/109): {o} open today, {c} closed, {n} notice, {u} not confirmed; {tn} closed tomorrow. Hours for all 109 places.',
- head='Checked {checked} ({cov}/109). Today: {o} open, {c} closed, {n} notice, {u} not confirmed.',tom='Tomorrow closed ({tn}/109): ',
+ head='Checked {checked} ({cov}/109). Today: {o} open, {c} closed, {n} notice, {u} not confirmed.',tom='Tomorrow closed ({tn}/109): ',tom_none='Tomorrow: no regular closures (0/109).',
  faq='Not confirmed = not observed; never shown as open. Tomorrow follows published closing rules and is confirmed by the dawn check.'),
 'ja':dict(nb='/hub/nearby/ja/',home='/ja/',crumb='109スポット無料 · 毎日105＋週1回4',stats='数字で見る109スポット',nbl='近くを探す・14日間の予定',
  desc='確認{checked}（{cov}/109）。今日は営業{o}・休み{c}・告知{n}・未確認{u}。明日の定休は{tn}/109。109スポットの営業時間。',
- head='確認 {checked}（{cov}/109）。今日は営業{o}・休み{c}・告知{n}・未確認{u}。',tom='明日の定休（{tn}/109）：',
+ head='確認 {checked}（{cov}/109）。今日は営業{o}・休み{c}・告知{n}・未確認{u}。',tom='明日の定休（{tn}/109）：',tom_none='明日の定休はありません（0/109）。',
  faq='未確認＝観測できていないもの。営業中とは表示しません。明日は公表された定休ルールに基づき、早朝確認で確定します。'),
 'tw':dict(nb='/hub/nearby/tw/',home='/tw/',crumb='109景點免費 · 每日105＋每週4',stats='用數字看109景點',nbl='找附近・14天行程',
  desc='核對{checked}（{cov}/109）。今天營業{o}・公休{c}・公告{n}・未確認{u}。明天公休{tn}/109。109景點營業時間。',
- head='核對 {checked}（{cov}/109）。今天營業{o}・公休{c}・公告{n}・未確認{u}。',tom='明天公休（{tn}/109）：',
+ head='核對 {checked}（{cov}/109）。今天營業{o}・公休{c}・公告{n}・未確認{u}。',tom='明天公休（{tn}/109）：',tom_none='明天沒有固定公休（0/109）。',
  faq='未確認＝尚未觀測到，絕不顯示為營業中。明天依已公布的公休規則，並由清晨核對確認。'),
 'cn':dict(nb='/hub/nearby/cn/',home='/cn/',crumb='109个地点免费 · 每日105＋每周4',stats='用数字看109个地点',nbl='找附近·14天安排',
  desc='核对{checked}（{cov}/109）。今天营业{o}·休息{c}·公告{n}·未确认{u}。明天休息{tn}/109。109个地点营业时间。',
- head='核对 {checked}（{cov}/109）。今天营业{o}·休息{c}·公告{n}·未确认{u}。',tom='明天休息（{tn}/109）：',
+ head='核对 {checked}（{cov}/109）。今天营业{o}·休息{c}·公告{n}·未确认{u}。',tom='明天休息（{tn}/109）：',tom_none='明天没有固定休息（0/109）。',
  faq='未确认＝尚未观测到，绝不显示为营业中。明天按已公布的休息规则，并由清晨核对确认。'),
 'es':dict(nb='/hub/nearby/es/',home='/es/',crumb='109 lugares gratis · 105 a diario + 4 semanal',stats='Los 109 lugares en cifras',nbl='Cerca de ti y horarios de 14 días',
  desc='Comprobado el {checked} ({cov}/109): hoy {o} abiertos, {c} cerrados, {n} avisos, {u} sin confirmar; mañana cierran {tn}. Horarios de los 109.',
- head='Comprobado el {checked} ({cov}/109). Hoy: {o} abiertos, {c} cerrados, {n} avisos, {u} sin confirmar.',tom='Mañana cerrados ({tn}/109): ',
+ head='Comprobado el {checked} ({cov}/109). Hoy: {o} abiertos, {c} cerrados, {n} avisos, {u} sin confirmar.',tom='Mañana cerrados ({tn}/109): ',tom_none='Mañana no hay cierres regulares (0/109).',
  faq='Sin confirmar = no observado; nunca se muestra como abierto. Mañana sigue las reglas de cierre publicadas y se confirma en la revisión del amanecer.')}
 HREFLANG='''<link rel="alternate" hreflang="en" href="https://koreatravelbible.com/open-today/">
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/open-today/">
@@ -156,7 +156,7 @@ for lg,cfg in L.items():
  assert len(rows)==109
  tom_names=', '.join(html.unescape(s.get(cfg['name']) or s['en']) for s in tom_closed)
  vals=dict(checked=checked,cov=cov,o=counts['open'],c=counts['closed'],n=counts['notice'],u=counts['unknown'],tn=len(tom_closed))
- summary=X[lg]['head'].format(**vals)+' '+X[lg]['tom'].format(**vals)+tom_names+'. '+cfg['note']
+ summary=X[lg]['head'].format(**vals)+' '+((X[lg]['tom'].format(**vals)+tom_names+'.') if tom_closed else X[lg]['tom_none'])+' '+cfg['note']
  desc=X[lg]['desc'].format(**vals); assert len(desc)<=160,desc
  canon='https://cn.koreatravelbible.com/open-today/' if lg=='cn' else f"https://koreatravelbible.com/{cfg['path']}/"
  _nb=X[lg]['nb']; _bk='/hub/booking/' if lg=='en' else f'/hub/booking/{lg}/'
@@ -182,7 +182,7 @@ for lg,cfg in L.items():
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-LZJCQWM2YS');</script><link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
-{_tp}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}</style></head>
+{_tp}<script defer src="/assets/ktb-analytics.js?v=20261223a"></script><style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}</style></head>
 <body><p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
 <h1>{esc(cfg['h1'])}</h1><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">

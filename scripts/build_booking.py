@@ -113,7 +113,7 @@ CARDS = [
     ("tEa", 3, "airalo", "esim",
      "https://airalo.tp.st/xsyqoCch", "live"),
     ("tK", 4, "trip.com", "rail",
-     "https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-ktx-sb&url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020", "read"),
+     "https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-ktx-sb&url=https%3A%2F%2Fwww.trip.com%2Ftrains%2Ftt-common%2Fttlist%3Fdeparturecitycode%3DKR0001%26arrivalcitycode%3DKR0020", "live"),
     ("tX", 5, "trip.com", "tour",
      "https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-seoul-todo&url=https%3A%2F%2Fwww.trip.com%2Fthings-to-do%2Fexperiences%2Fseoul%2F", "live"),
     ("tT", 5, "getyourguide", "attraction",

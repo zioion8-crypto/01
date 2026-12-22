@@ -3201,6 +3201,8 @@ def build_page(lang):
         head.append(_json.dumps(ld, ensure_ascii=False, indent=1))
         head.append('</script>')
     head.append('<style>' + CSS.strip() + '</style>')
+    # 780 P2: fixed in the template so daily regeneration keeps unified events
+    head.append('<script defer src="/assets/ktb-analytics.js?v=20261223a"></script>')
     head.append('</head>')
 
     b = []
