@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
-    "updated": "2026-12-22",
-    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 22 Dec: the issue turned over — Tuesday 22 December is a closing day for two of the checked 109: Gyeongbokgung Palace (hanbok free entry) and Jongmyo Shrine, both open again Wednesday; Jagalchi Market is open today (it closes on the 1st, 3rd and 5th Tuesdays of the month; next closed 29 Dec); Deoksugung and Leeum Museum of Art are back open after Monday. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 21st; Jinju-jip's Christmas Day (25 Dec) closing stays in the closing-day ledger. Seoul: partly cloudy, −1/6 °C, no precipitation.",
+    "updated": "2026-12-23",
+    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 23 Dec: the issue turned over — Wednesday 23 December is the closing day of one of the checked 109: Jamae Guksu in Jeju (closed every Wednesday, back Thursday 09:00). Gyeongbokgung and Jongmyo reopen after their Tuesday closing, and the National Museum of Korea (09:30–21:00) and MMCA Seoul (10:00–21:00) keep their Wednesday night hours; Taejongdae's free shuttle runs again today (09:30–17:30). Jagalchi Market in Busan is open (it closes on the 1st, 3rd and 5th Tuesdays; next closed 29 Dec). Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 22nd; Jinju-jip's Christmas Day (25 Dec) closing stays in the closing-day ledger. Seoul: drizzle, 1/8 °C, 43% chance of rain.",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-22 04:25 KST"
+    "issueChecked": "2026-12-23 04:35 KST"
   },
   "freshness": {
     "id": "checked",
@@ -455,29 +455,29 @@
     }
   ],
   "weather": {
-    "for": "2026-12-22",
-    "fetched": "2026-12-22T04:31+09:00",
+    "for": "2026-12-23",
+    "fetched": "2026-12-23T04:31+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
-      "date": "2026-12-22",
-      "condition": "Partly Cloudy",
-      "icon": "⛅",
-      "high": 6,
-      "low": -1,
+      "date": "2026-12-23",
+      "condition": "Drizzle",
+      "icon": "🌦",
+      "high": 8,
+      "low": 1,
       "word": {
-        "en": "partly cloudy",
-        "ja": "晴れ時々くもり",
-        "tw": "多雲時晴",
-        "cn": "多云间晴",
-        "es": "parcialmente nublado"
+        "en": "drizzle",
+        "ja": "小雨",
+        "tw": "小雨",
+        "cn": "小雨",
+        "es": "llovizna"
       }
     },
     "tomorrow": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "condition": "Cloudy",
       "icon": "☁️",
-      "high": 8,
-      "low": 2,
+      "high": 5,
+      "low": -1,
       "word": {
         "en": "cloudy",
         "ja": "くもり",

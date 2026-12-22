@@ -21,7 +21,7 @@
 
   var FAV = 'ktbhub.favs.v1';
   var SOLO_KEY = 'ktb.p2.solo';
-  var DATA = '/hub/data/home-open.json?v=20261222a';
+  var DATA = '/hub/data/home-open.json?v=20261223a';
 
   /* ---------- language ---------- */
   function lang() {
