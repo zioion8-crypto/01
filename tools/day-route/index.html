@@ -1583,6 +1583,7 @@ $('#copied').addEventListener('click', function(e){ var i = e.target.closest('in
 
 /* ---------------------------------------------------------------- boot */
 function paintAll(){
+  setLangButtons(); /* 776 P3-2: aria-pressed follows in-place language switch */
   paintStatic();
   paintPrep();
   paintPick();

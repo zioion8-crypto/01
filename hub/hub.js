@@ -226,7 +226,7 @@
           var htmlP = '';
           for (var ep = 0; ep < edsP.length; ep++) {
             htmlP += '<a href="' + edsP[ep][1] + '" hreflang="' + edsP[ep][3] + '" lang="' + edsP[ep][3] + '"' +
-              (cur2 === edsP[ep][0] ? ' aria-current="page"' : '') + ' data-nolang>' + edsP[ep][2] + '</a>';
+              (cur2 === edsP[ep][0] ? ' aria-current="page"' : '') + ' data-nolang data-lang="' + (edsP[ep][0] === 'zh' ? 'tw' : edsP[ep][0]) + '">' + edsP[ep][2] + '</a>'; /* 776 P2-3: clicking EN overwrites stored language, ending the switch loop */
           }
           bars[i].innerHTML = htmlP;
           continue;
@@ -429,6 +429,12 @@
      ?lang= and the language this browser picked earlier. */
   var lock = document.documentElement.getAttribute('data-lang-lock');
   var fixed = document.documentElement.getAttribute('data-lang-fixed');
+  if (lock && qp && qp !== 'en' && /^\/hub\/(booking|nearby)\/$/.test(location.pathname)) {
+    /* 776 P2-4: ?lang=cn|ja|tw|es on the EN-locked booking hub goes to that language path */
+    var qpath = qp === 'zh' ? 'tw' : qp;
+    try { var kq = new URLSearchParams(location.search); kq.delete('lang'); var rq = kq.toString();
+      location.replace(location.pathname + qpath + '/' + (rq ? '?' + rq : '') + location.hash); return; } catch (e) {}
+  }
   if (lock) {
     var lk = lock.toLowerCase().replace(/_/g, '-');
     if (lk === 'zh-hant' || lk === 'tw' || lk === 'zh') lk = 'zh';
