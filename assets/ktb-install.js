@@ -387,3 +387,6 @@
     boot();
   }
 })();
+
+/* Analytics repair 2026-12-22: load GA4/CF beacon + unified events once. */
+(function(){if(window.__ktbAnalytics)return;var s=document.createElement('script');s.defer=true;s.src='/assets/ktb-analytics.js?v=20261222a';document.head.appendChild(s);})();
