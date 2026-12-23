@@ -424,7 +424,7 @@ PAGES['en'] = {
         ('Last bus', '01:00 on 87 routes from 17 Dec — not Sundays or public holidays'),
         (
             'Rest of the network',
-            'normal — the 10 Dec rail strike is still off, the union votes 21–23 Dec'
+            'normal — rail strike plan withdrawn; the deal was ratified on 23 Dec (78.42% in favour) and trains run normally (checked 2026-12-23)'
         ),
     ],
     'go_h': 'The two places, and the days around them',
@@ -798,8 +798,12 @@ PAGES['en'] = {
             (
             'No. The strike set for 10 December was called off at 23:55 on 9 '
             'December and every train has run to its normal timetable since. Union '
-            'members vote on the deal from 21 to 23 December, so a new notice is '
-            'possible; this page would carry it.'
+            'members ratified the deal on 23 December with 78.42% in favour, so '
+            'the general strike plan is withdrawn and trains run to their normal '
+            'timetable (checked 2026-12-23). Separately, the vote on moving to an '
+            'industrial union was rejected (43.82% in favour, 55.50% against), and a '
+            'separate dispute at three Korail Networks branches is not a confirmed '
+            'stoppage of main-line trains.'
             )
         ),
         (
@@ -1025,7 +1029,7 @@ PAGES['ja'] = {
         ('入場', 'チケットも予約もアプリも不要 — 広場は誰でも歩けます'),
         ('タクシー乗り場', '23:30〜01:00、ソウル駅・龍山・江南・水西 — 12/17・18・24のみ'),
         ('最終バス', '12/17から87路線が01:00まで — 日曜と祝日は除く'),
-        ('他路線', '平常 — 12/10の鉄道ストは中止のまま、組合投票は12/21〜23'),
+        ('他路線', '平常 — 鉄道スト計画は撤回、協定は12/23に賛成78.42%で可決、平常運転確定（2026-12-23確認）'),
     ],
     'go_h': '2か所と、その前後の日',
     'go_lead': '聖水の醸造所は本日終日休み、済州の麺処は本日から営業。どちらの休みも1日を超えません。'
@@ -1222,7 +1226,7 @@ PAGES['ja'] = {
          '国立現代美術館ソウル（21:00まで、18:00以降無料）が今日の答えです。'),
         ('鉄道ストはまだありますか？',
          'ありません。12月10日予定のストは12月9日23:55に中止され、以来すべての列車が平常どおり'
-         '運転しています。組合員の投票は12月21〜23日で、新しい告知が出る可能性はあります。'
+         '運転しています。組合員は12月23日に賛成78.42%で協定を可決し、総スト計画は撤回され、列車は平常ダイヤで運転しています（2026-12-23確認）。別件として、産別労組への転換投票は否決され（賛成43.82%・反対55.50%）、コレイルネートワークス3支部の争議は本線列車の運休確定ではありません。'
          'そのときはこのページに載せます。'),
         ('韓国入国にK-ETAは必要ですか？',
          '一時免除の対象国なら不要です。免除は法務部が11月23日に2027年12月31日まで延長しました。'
@@ -1340,7 +1344,7 @@ PAGES['tw'] = {
         ('入場', '不用票、不用預約、不用 App — 廣場任何人都能走進去'),
         ('計程車站', '23:30–01:00，首爾站、龍山、江南、水西 — 僅 12/17、18、24'),
         ('末班公車', '12/17 起 87 條路線開到 01:00 — 週日與公休日除外'),
-        ('其他路線', '正常 — 12/10 鐵路罷工仍取消，工會 12/21–23 表決'),
+        ('其他路線', '正常 — 鐵路罷工計畫已撤回，協議 12/23 以 78.42% 贊成通過，列車正常行駛確定（2026-12-23 確認）'),
     ],
     'go_h': '兩處，以及前後的幾天',
     'go_lead': '聖水釀酒廠今天整日休店，濟州麵店今天起照常營業；兩邊的休息都不超過一天。冬季行程其餘一切照計畫。',
@@ -1519,7 +1523,7 @@ PAGES['tw'] = {
          '國立中央博物館（週三到 21:00）與國立現代美術館首爾（到 21:00，18:00 後免費）。'),
         ('鐵路罷工還在嗎？',
          '沒有。原定 12 月 10 日的罷工在 12 月 9 日 23:55 取消，之後所有列車照正常時刻行駛。'
-         '工會 12 月 21 至 23 日表決協議，仍可能有新公告，屆時會放在這頁。'),
+         '工會會員 12 月 23 日以 78.42% 贊成通過協議，總罷工計畫已撤回，列車依正常時刻表行駛（2026-12-23 確認）。另，產別工會轉換表決遭否決（贊成 43.82%・反對 55.50%）；KORAIL Networks 3 個分會的另一爭議，並非本線列車停駛確定。'),
         ('入境韓國需要 K-ETA 嗎？',
          '適用暫時免簽的國家不需要，免簽已由法務部於 11 月 23 日延長至 2027 年 12 月 31 日。'
          '沒有 K-ETA 入境者，須在抵達前 3 天內提交 e-Arrival Card；有效的 K-ETA 可替代。'),
@@ -1630,7 +1634,7 @@ PAGES['cn'] = {
         ('入场', '不用票、不用预约、不用 App — 广场任何人都能走进去'),
         ('出租车站', '23:30–01:00，首尔站、龙山、江南、水西 — 仅 12/17、18、24'),
         ('末班公交', '12/17 起 87 条线路开到 01:00 — 周日与公休日除外'),
-        ('其他线路', '正常 — 12/10 铁路罢工仍取消，工会 12/21–23 表决'),
+        ('其他线路', '正常 — 铁路罢工计划已撤回，协议 12/23 以 78.42% 赞成通过，列车正常运行确定（2026-12-23 确认）'),
     ],
     'go_h': '两处，以及前后的几天',
     'go_lead': '圣水酿酒厂今天整日歇店，济州面店今天起照常营业；两边的休息都不超过一天。冬季行程其余一切照计划。',
@@ -1809,7 +1813,7 @@ PAGES['cn'] = {
          '国立中央博物馆（周三到 21:00）与国立现代美术馆首尔（到 21:00，18:00 后免费）。'),
         ('铁路罢工还在吗？',
          '没有。原定 12 月 10 日的罢工在 12 月 9 日 23:55 取消，之后所有列车按正常时刻运行。'
-         '工会 12 月 21 至 23 日表决协议，仍可能有新公告，届时会放在这页。'),
+         '工会会员 12 月 23 日以 78.42% 赞成通过协议，总罢工计划已撤回，列车按正常时刻表运行（2026-12-23 确认）。另，产业工会转换表决遭否决（赞成 43.82%・反对 55.50%）；KORAIL Networks 3 个分会的另一争议，并非干线列车停运确定。'),
         ('入境韩国需要 K-ETA 吗？',
          '适用暂时免签的国家不需要，免签已由法务部于 11 月 23 日延长至 2027 年 12 月 31 日。'
          '没有 K-ETA 入境者，须在抵达前 3 天内提交 e-Arrival Card；有效的 K-ETA 可替代。'),
@@ -1984,7 +1988,7 @@ PAGES['es'] = {
         ('Último bus', '01:00 en 87 rutas desde el 17 — no los domingos ni festivos'),
         (
             'Resto de la red',
-            'normal — la huelga del 10 dic sigue desconvocada, el voto sindical es 21–23 dic'
+            'normal — plan de huelga ferroviaria retirado; el acuerdo se ratificó el 23 dic (78,42% a favor) y los trenes circulan con normalidad (comprobado el 2026-12-23)'
         ),
     ],
     'go_h': 'Los dos lugares y los días de alrededor',
@@ -2312,8 +2316,13 @@ PAGES['es'] = {
             (
             'No. La huelga prevista para el 10 de diciembre se desconvocó a las 23:55 del 9 '
             'de diciembre y desde entonces todos los trenes circulan con su horario normal. '
-            'Los afiliados votan el acuerdo del 21 al 23 de diciembre, así que puede haber '
-            'un aviso nuevo; esta página lo llevaría.'
+            'Los afiliados ratificaron el acuerdo el 23 de diciembre con un 78,42% a '
+            'favor, así que el plan de huelga general queda retirado y los trenes '
+            'circulan con su horario normal (comprobado el 2026-12-23). Por separado, '
+            'el voto para pasar a un sindicato industrial fue rechazado (43,82% a '
+            'favor, 55,50% en contra), y un conflicto aparte en tres secciones de '
+            'Korail Networks no es una suspensión confirmada de los trenes de línea '
+            'principal.'
             )
         ),
         (
