@@ -1928,6 +1928,83 @@ NEXT_STEP = {
            '<li><a href="/hub/nearby/es/">Ver los 109 lugares en el mapa</a></li></ul></aside>'),
 }
 
+# ---------------------------------------------------------------------------
+# 2026-12-23: Agoda Global (CJ advertiser 7865252, evergreen 17364407) stay
+# card on the five core area pages, one per page in each of the five languages.
+# The click URL is the verified CJ click; the deep link lands on the Agoda city
+# page for that edition's language (2 cities x 5 prefixes checked: 302 ->
+# agoda.com 200, publisher=8140918&pid=101945522 kept). Copy only says what
+# the link does — no discount, no price claim. The line under the card is the
+# partner disclosure for these /near/ pages (they carry no other affiliate link).
+# ---------------------------------------------------------------------------
+AGODA_EVERGREEN = "https://www.dpbolvw.net/click-101945522-17364407"
+AGODA_NEAR = {
+    "/near/seoul/myeongdong-namdaemun/": ("myeongdong-namdaemun", "seoul"),
+    "/near/seoul/hongdae-mapo/": ("hongdae-mapo", "seoul"),
+    "/near/seoul/seongsu/": ("seongsu", "seoul"),
+    "/near/busan/haeundae-suyeong/": ("haeundae-suyeong", "busan"),
+    "/near/busan/seomyeon-jeonpo/": ("seomyeon-jeonpo", "busan"),
+}
+AGODA_PREFIX = {"en": "", "ja": "ja-jp/", "tw": "zh-tw/", "cn": "zh-cn/", "es": "es-es/"}
+AGODA_T = {
+    "en": dict(aff="Partner", chk="live rates on Agoda",
+               title="Stay near {area} — check live rates on Agoda",
+               sub="Hotels near {area} · search and see rates directly on Agoda",
+               cta="Check live rates on Agoda",
+               note="Partner disclosure: the Agoda link on this page is an affiliate link — if you book through it, Korea Travel Bible may earn a small commission at no extra cost to you."),
+    "ja": dict(aff="提携", chk="Agodaで料金を確認",
+               title="{area}の近くに泊まる — Agodaで最新の料金を確認",
+               sub="{area}周辺のホテル · Agodaで直接検索・料金確認",
+               cta="Agodaで料金を確認",
+               note="提携の開示：このページのAgodaリンクはアフィリエイトリンクです。こちらから予約すると、追加料金なしでKorea Travel Bibleに少額の手数料が入ることがあります。"),
+    "tw": dict(aff="合作", chk="Agoda 即時房價",
+               title="住在{area}附近 — 在 Agoda 查看即時房價",
+               sub="{area}附近的飯店 · 直接在 Agoda 搜尋並查看房價",
+               cta="在 Agoda 查看即時房價",
+               note="合作揭露：本頁的 Agoda 連結為聯盟行銷連結，透過此連結預訂，Korea Travel Bible 可能獲得少量佣金，不會增加您的費用。"),
+    "cn": dict(aff="合作", chk="Agoda 实时房价",
+               title="住在{area}附近 — 在 Agoda 查看实时房价",
+               sub="{area}附近的酒店 · 直接在 Agoda 搜索并查看房价",
+               cta="在 Agoda 查看实时房价",
+               note="合作披露：本页的 Agoda 链接为联盟营销链接，通过此链接预订，Korea Travel Bible 可能获得少量佣金，不会增加您的费用。"),
+    "es": dict(aff="Socio", chk="tarifas en Agoda",
+               title="Alójate cerca de {area} — consulta tarifas actualizadas en Agoda",
+               sub="Hoteles cerca de {area} · busca y consulta tarifas directamente en Agoda",
+               cta="Ver tarifas en Agoda",
+               note="Aviso de afiliación: el enlace de Agoda en esta página es un enlace de afiliado; si reservas a través de él, Korea Travel Bible puede recibir una pequeña comisión sin coste adicional para ti."),
+}
+
+
+def agoda_near_card(lang, path, area):
+    """The Agoda stay card + partner disclosure for the five core area pages."""
+    ent = AGODA_NEAR.get(path)
+    if not ent:
+        return ""
+    from urllib.parse import quote
+    key, city = ent
+    target = "https://www.agoda.com/%scity/%s-kr.html" % (AGODA_PREFIX[lang], city)
+    href = "%s?sid=ktb-near-%s&url=%s" % (AGODA_EVERGREEN, key, quote(target, safe=""))
+    t = AGODA_T[lang]
+    title = t["title"].format(area=area)
+    return (
+        '<section class="ds-bk-sec" aria-label="%s">'
+        '<ul class="ds-bk-list">'
+        '<li class="ds-bk-c">'
+        '<div class="ds-bk-top"><span class="ds-bk-aff">%s</span>'
+        '<span class="ds-bk-op">Agoda</span>'
+        '<span class="ds-bk-chk">%s</span></div>'
+        '<p class="ds-bk-t">%s</p>'
+        '<p class="ds-bk-s">%s</p>'
+        '<a class="ds-bk-go" href="%s" target="_blank" rel="sponsored noopener" '
+        'data-partner="agoda" data-category="hotel" data-lang="%s" '
+        'data-placement="near-%s-agoda">%s</a>'
+        '</li></ul>'
+        '<p class="ds-bk-note">%s</p>'
+        '</section>'
+    ) % (E(title), E(t["aff"]), E(t["chk"]), E(title), E(t["sub"].format(area=area)),
+         E(href), lang, E(key), E(t["cta"]), E(t["note"]))
+
+
 HEART_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
              '<path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 '
              '1.4 0 2.8.7 3.7 1.9 1.1-1.2 2.4-1.9 3.8-1.9 2.5 0 4.5 2 4.5 4.6 0 3.8-3.8 7-7.8 '
@@ -1967,7 +2044,7 @@ def _attr_json(o):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose, idx_lbl=None):
+def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose, idx_lbl=None, stay=""):
     """The document every /near/ page is made of (stage 1, 2026-12-15).
 
     head (title · description · canonical · hreflang · og · JSON-LD · the one
@@ -1998,7 +2075,7 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 <p class="ds-crumb"><a href="%(home)s">%(brand)s</a> &#8250; <a href="%(idx)s">%(idx_lbl)s</a></p>
 </div>
 %(hero)s
-%(feed)s
+%(feed)s%(stay)s
 %(prose)s
 <a class="ds-cta" href="%(hub)s">%(cta)s</a>
 <a class="ds-cta ds-cta--ghost" href="%(hub)s">%(cta2)s</a>
@@ -2006,7 +2083,7 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 <p class="ds-foot"><a href="%(pack)s">%(packline)s</a></p>
 """ % dict(home=E(HOME[lang]), logo=E(logo), brand=E(BRAND[lang]), langbar=langbar,
            idx=E(BASE[lang] + "/near/"), idx_lbl=E(idx_lbl or STR_EXTRA[lang]["near"]),
-           hero=hero, feed=feed, prose=prose, hub=E(HUB[lang]), cta=E(t["cta"]),
+           hero=hero, feed=feed, stay=("\n" + stay if stay else ""), prose=prose, hub=E(HUB[lang]), cta=E(t["cta"]),
            cta2=E(t["cta2"]), aside=NEXT_STEP[lang], pack=E(PACK[lang]),
            packline=E(t["pack"]))
     return ("""<!doctype html><html lang="%s"><head><meta charset="utf-8">
@@ -2348,8 +2425,9 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
             '<p class="ds-hero-sub">%s</p>%s</header>'
             % (E(CITY[lang][p["c"]]), E(DS_T[lang]["checked"].format(d=d)), E(head),
                ds_stats(lang, n, n_solo), E(lead), kml_line))
+    stay_html = agoda_near_card(lang, path, short_label(fill["g"])) if k == "area" else ""
     return ds_shell(lang, path, title, desc, url, alts, og, ld, hero,
-                    feed_html, prose_html, idx_lbl=ac["idx"])
+                    feed_html, prose_html, idx_lbl=ac["idx"], stay=stay_html)
 
 
 # The tools index is one English page; the query-string per-language view is
