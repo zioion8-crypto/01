@@ -118,6 +118,7 @@ const NON_CN_PREFIXES = [
   '/ja/', '/tw/', '/es/', '/en/', '/korea-japan/',
   '/hub/nearby/ja/', '/hub/nearby/tw/', '/hub/nearby/es/',
   '/hub/booking/ja/', '/hub/booking/tw/', '/hub/booking/es/',
+  '/hub/shop/ja/', '/hub/shop/tw/', '/hub/shop/es/',
 ];
 const NON_CN_EXACT = new Set(['/ja', '/tw', '/es', '/en', '/korea-japan', '/korea-japan/index.html']);
 
@@ -199,7 +200,7 @@ class HeadRewriter {
   constructor(originPath, isRootPage) {
     this.originPath = originPath;
     this.isRootPage = isRootPage;
-    this.isCn = /^\/cn(\/|$)/.test(originPath) || /^\/hub\/(?:nearby|booking)\/cn(\/|$)/.test(originPath)
+    this.isCn = /^\/cn(\/|$)/.test(originPath) || /^\/hub\/(?:nearby|booking|shop)\/cn(\/|$)/.test(originPath)
       || /^\/tools\/(?:arrival-checklist|day-route|order-card|seoul-transit-map|subway-cost-calc)\/$/.test(originPath); // 769: zh-Hans tool editions live at cn/tools/<slug>/
     this.canon = canonFor(originPath);
   }
@@ -412,6 +413,12 @@ const CN_PAGES = [
      the English /hub/booking/) are listed in the main sitemap; this entry names all
      five as alternates so a Chinese search engine sees the cluster. */
   { path: '/hub/booking/cn/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-23 (784 · 785): the Shop Korea page's Simplified Chinese edition
+     (/hub/shop/cn/ on the origin, written by scripts/build_shop.py). This host is
+     its canonical home, like /hub/nearby/cn/ and /hub/booking/cn/; the other four
+     editions are in the main sitemap and named here as alternates. Needs a Worker
+     deploy (wrangler) to appear in this host's sitemap. */
+  { path: '/hub/shop/cn/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-19: /open-today/ five-language table (757); zh-Hans canonical is this host.
      2026-12-22 (P3-OPEN-TODAY-LASTMOD): the table is rebuilt every morning from the
      spot-status pass, so its lastmod follows the spot pass like / and /hub/nearby/cn/
@@ -440,6 +447,13 @@ const LANG_PATH = {
     'zh-Hant': '/hub/booking/tw/',
     'zh-Hans': '/hub/booking/cn/',
     es: '/hub/booking/es/',
+  },
+  '/hub/shop/cn/': {
+    en: '/hub/shop/',
+    ja: '/hub/shop/ja/',
+    'zh-Hant': '/hub/shop/tw/',
+    'zh-Hans': '/hub/shop/cn/',
+    es: '/hub/shop/es/',
   },
   '/arrival/': {
     en: '/en/arrival/',

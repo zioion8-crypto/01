@@ -680,6 +680,58 @@
   </url>
 
   <url>
+    <loc>https://koreatravelbible.com/hub/shop/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/shop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/shop/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/hub/shop/tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/hub/shop/cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/hub/shop/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/hub/shop/"/>
+  </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/hub/shop/ja/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/shop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/shop/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/hub/shop/tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/hub/shop/cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/hub/shop/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/hub/shop/"/>
+  </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/hub/shop/tw/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/shop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/shop/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/hub/shop/tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/hub/shop/cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/hub/shop/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/hub/shop/"/>
+  </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/hub/shop/es/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/hub/shop/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/hub/shop/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/hub/shop/tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/hub/shop/cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/hub/shop/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/hub/shop/"/>
+  </url>
+
+  <url>
     <loc>https://koreatravelbible.com/hub/nearby/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
