@@ -100,6 +100,13 @@ CARDS = [
      "https://www.anrdoezrs.net/click-101945522-15735051?sid=ktb-flights&url=https%3A%2F%2Fwww.trip.com%2Fflights%2F", "live"),
     ("tH", 1, "trip.com", "hotel",
      "https://www.kqzyfj.com/click-101945522-15735051?sid=ktb-seoul-hotels&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274", "live"),
+    # 2026-12-23: Agoda Global (CJ advertiser 7865252, offer accepted 19:24 KST) —
+    # CJ Click URL issued from Links & Products: Evergreen link 17364407
+    # (https://www.dpbolvw.net/click-101945522-17364407), deep-linked to Agoda's
+    # Seoul city page under publisher PID 101945522 (checked 302 -> agoda.com, 200).
+    # No iframe; the card states only what the link does (rates are shown on Agoda).
+    ("tAg", 1, "agoda", "hotel",
+     "https://www.dpbolvw.net/click-101945522-17364407?sid=ktb-agoda-hotels&url=https%3A%2F%2Fwww.agoda.com%2Fcity%2Fseoul-kr.html", "live"),
     ("tAk", 2, "klook", "airport-rail",
      "https://klook.tp.st/Sk58hvPT", "read"),
     ("tPt", 2, "trip.com", "airport-transfer",
@@ -148,6 +155,9 @@ LINK_OVERRIDES = {
         "tEk": "https://klook.tp.st/iPbZEc6y",
         "tEd": "https://kkday.tp.st/u1I3i8Dq",
         "tB": "https://creatrip.com/ja/k-beauty?utm_source=AFF-2yll1an&aff_id=AFF-2yll1an",
+        # 2026-12-23: the Agoda Global evergreen link, deep-linked to the same city page
+        # in the edition's language (each checked 200 through the CJ click: 302 -> agoda.com).
+        "tAg": "https://www.dpbolvw.net/click-101945522-17364407?sid=ktb-agoda-hotels&url=https%3A%2F%2Fwww.agoda.com%2Fja-jp%2Fcity%2Fseoul-kr.html",
     },
     "tw": {
         "tAk": "https://klook.tp.st/zzaH4nKj",
@@ -155,6 +165,7 @@ LINK_OVERRIDES = {
         "tEk": "https://klook.tp.st/TdPfDgTi",
         "tEd": "https://kkday.tp.st/kUmHm9qt",
         "tB": "https://creatrip.com/zh-TW/k-beauty?utm_source=AFF-2yll1an&aff_id=AFF-2yll1an",
+        "tAg": "https://www.dpbolvw.net/click-101945522-17364407?sid=ktb-agoda-hotels&url=https%3A%2F%2Fwww.agoda.com%2Fzh-tw%2Fcity%2Fseoul-kr.html",
     },
     "cn": {
         "tAk": "https://klook.tp.st/xpKoGyd4",
@@ -162,11 +173,13 @@ LINK_OVERRIDES = {
         "tEk": "https://klook.tp.st/u8L6UsVN",
         "tEd": "https://kkday.tp.st/4xkMpqcj",
         "tB": "https://creatrip.com/zh-CN/k-beauty?utm_source=AFF-2yll1an&aff_id=AFF-2yll1an",
+        "tAg": "https://www.dpbolvw.net/click-101945522-17364407?sid=ktb-agoda-hotels&url=https%3A%2F%2Fwww.agoda.com%2Fzh-cn%2Fcity%2Fseoul-kr.html",
     },
     "es": {
         "tAd": "https://kkday.tp.st/s716WAy2",
         "tEd": "https://kkday.tp.st/HTw3srCJ",
         "tB": "https://creatrip.com/es/k-beauty?utm_source=AFF-2yll1an&aff_id=AFF-2yll1an",
+        "tAg": "https://www.dpbolvw.net/click-101945522-17364407?sid=ktb-agoda-hotels&url=https%3A%2F%2Fwww.agoda.com%2Fes-es%2Fcity%2Fseoul-kr.html",
     },
 }
 
@@ -180,7 +193,11 @@ PARTNER_NAME = {
     "getyourguide": "GetYourGuide",
     "creatrip": "Creatrip",
     "radicalstorage": "Radical Storage",
+    "agoda": "Agoda",
 }
+
+# Cards whose GA4 placement label is not the section default booking-s{n}.
+PLACEMENT_OVERRIDE = {"tAg": "booking-agoda"}
 
 # ---- a closure warning line under a partner card (2026-12-23) ------------------
 # The N Seoul Tower observatory (GetYourGuide t1210829): YTN Seoul Tower's notice of
@@ -205,6 +222,7 @@ CTA = {
     "en": {
         "tF": "Book a flight (Trip.com)",
         "tH": "Book a Seoul hotel (Trip.com)",
+        "tAg": "Compare hotels on Agoda",
         "tAk": "Book AREX Express (Klook)",
         "tAd": "Book the AREX ticket (KKday)",
         "tAt": "Book the AREX ticket (Trip.com)",
@@ -222,6 +240,7 @@ CTA = {
     "ja": {
         "tF": "航空券を検索（Trip.com）",
         "tH": "ソウルのホテルを予約（Trip.com）",
+        "tAg": "Agodaでホテルを比較",
         "tAk": "AREX 直通列車を予約（Klook）",
         "tAd": "AREX チケットを予約（KKday）",
         "tAt": "AREX チケットを予約（Trip.com）",
@@ -239,6 +258,7 @@ CTA = {
     "tw": {
         "tF": "搜尋機票（Trip.com）",
         "tH": "預訂首爾住宿（Trip.com）",
+        "tAg": "在 Agoda 比較飯店",
         "tAk": "預訂 AREX 直達車（Klook）",
         "tAd": "預訂 AREX 車票（KKday）",
         "tAt": "預訂 AREX 車票（Trip.com）",
@@ -256,6 +276,7 @@ CTA = {
     "cn": {
         "tF": "搜索机票（Trip.com）",
         "tH": "预订首尔住宿（Trip.com）",
+        "tAg": "在 Agoda 比较酒店",
         "tAk": "预订机场快线 AREX（Klook）",
         "tAd": "预订 AREX 车票（KKday）",
         "tAt": "预订 AREX 车票（Trip.com）",
@@ -273,6 +294,7 @@ CTA = {
     "es": {
         "tF": "Buscar un vuelo (Trip.com)",
         "tH": "Reservar un hotel en Seúl (Trip.com)",
+        "tAg": "Comparar hoteles en Agoda",
         "tAk": "Reservar el AREX Express (Klook)",
         "tAd": "Reservar el billete AREX (KKday)",
         "tAt": "Reservar el billete AREX (Trip.com)",
@@ -296,31 +318,31 @@ LEGAL = {
     "en": {
         "navA": "Site information",
         "privacy": "Privacy Policy", "terms": "Terms", "about": "About", "contact": "Contact",
-        "aff": "<b>Affiliate disclosure:</b> the partner links on this page (Trip.com, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on these affiliate links.",
+        "aff": "<b>Affiliate disclosure:</b> the partner links on this page (Trip.com, Agoda, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on these affiliate links.",
         "ads": "<b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie. Details in the <a href=\"/privacy.html\">Privacy Policy</a>.",
     },
     "ja": {
         "navA": "サイト情報",
         "privacy": "プライバシーポリシー", "terms": "利用規約", "about": "運営について", "contact": "お問い合わせ",
-        "aff": "<b>アフィリエイト表記：</b>このページの提携リンク（Trip.com・Klook・KKday・Airalo・Welcome Pickups・GetYourGuide・Creatrip・Radical Storage・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに少額の手数料が入り、あなたの支払う価格は変わりません。すべて無料です。109か所、韓国語39フレーズ、地図ファイル、すべてのツール——パス不要・アカウント不要・支払い不要。運営はこのアフィリエイトリンクで成り立っています。",
+        "aff": "<b>アフィリエイト表記：</b>このページの提携リンク（Trip.com・Agoda・Klook・KKday・Airalo・Welcome Pickups・GetYourGuide・Creatrip・Radical Storage・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに少額の手数料が入り、あなたの支払う価格は変わりません。すべて無料です。109か所、韓国語39フレーズ、地図ファイル、すべてのツール——パス不要・アカウント不要・支払い不要。運営はこのアフィリエイトリンクで成り立っています。",
         "ads": "<b>広告スクリプトなし：</b>当サイトは広告ネットワークを持たず、広告Cookieも書きません。詳細は<a href=\"/privacy.html\">プライバシーポリシー</a>へ。",
     },
     "tw": {
         "navA": "網站資訊",
         "privacy": "隱私權政策", "terms": "服務條款", "about": "關於本站", "contact": "聯絡我們",
-        "aff": "<b>聯盟連結說明：</b>本頁的合作連結（Trip.com、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）為聯盟連結，透過它們預訂時本站可能獲得少量佣金，你付的價格不變。全部免費：109 處、39 句韓語、地圖檔與所有工具——免通行證、免帳號、免付款。本站靠這些聯盟連結維持運作。",
+        "aff": "<b>聯盟連結說明：</b>本頁的合作連結（Trip.com、Agoda、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）為聯盟連結，透過它們預訂時本站可能獲得少量佣金，你付的價格不變。全部免費：109 處、39 句韓語、地圖檔與所有工具——免通行證、免帳號、免付款。本站靠這些聯盟連結維持運作。",
         "ads": "<b>沒有廣告腳本：</b>本站沒有廣告聯播網，也不寫廣告 Cookie。詳見<a href=\"/privacy.html\">隱私權政策</a>。",
     },
     "cn": {
         "navA": "网站信息",
         "privacy": "隐私政策", "terms": "服务条款", "about": "关于本站", "contact": "联系我们",
-        "aff": "<b>联盟链接说明：</b>本页的合作链接（Trip.com、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）为联盟链接，通过这些链接预订时本站可能获得少量佣金，你付的价格不变。全部免费：109 处、39 句韩语、地图文件与所有工具——免通行证、免账号、免付款。本站依靠这些联盟链接维持运营。",
+        "aff": "<b>联盟链接说明：</b>本页的合作链接（Trip.com、Agoda、Klook、KKday、Airalo、Welcome Pickups、GetYourGuide、Creatrip、Radical Storage、Rakuten Advertising）为联盟链接，通过这些链接预订时本站可能获得少量佣金，你付的价格不变。全部免费：109 处、39 句韩语、地图文件与所有工具——免通行证、免账号、免付款。本站依靠这些联盟链接维持运营。",
         "ads": "<b>没有广告脚本：</b>本站没有广告网络，也不写广告 Cookie。详见<a href=\"/privacy.html\">隐私政策</a>。",
     },
     "es": {
         "navA": "Información del sitio",
         "privacy": "Privacidad", "terms": "Condiciones", "about": "Quiénes somos", "contact": "Contacto",
-        "aff": "<b>Aviso de afiliación:</b> los enlaces de socio de esta página (Trip.com, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) son enlaces de afiliado: si reservas desde uno, podemos ganar una pequeña comisión y el precio que pagas sigue siendo el mismo. Todo es gratis: los 109 lugares, las 39 frases en coreano, el archivo de mapa y todas las herramientas — sin pase, sin cuenta y sin pago. El sitio funciona con estos enlaces de afiliado.",
+        "aff": "<b>Aviso de afiliación:</b> los enlaces de socio de esta página (Trip.com, Agoda, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) son enlaces de afiliado: si reservas desde uno, podemos ganar una pequeña comisión y el precio que pagas sigue siendo el mismo. Todo es gratis: los 109 lugares, las 39 frases en coreano, el archivo de mapa y todas las herramientas — sin pase, sin cuenta y sin pago. El sitio funciona con estos enlaces de afiliado.",
         "ads": "<b>Sin scripts de publicidad:</b> este sitio no tiene red publicitaria ni escribe cookies de anuncios. Detalles en la <a href=\"/privacy.html\">política de privacidad</a>.",
     },
 }
@@ -480,12 +502,13 @@ def build(lang: str) -> str:
                 '{warn}'
                 '        <a class="ds-bk-go" href="{href}" target="_blank" rel="sponsored noopener"'
                 ' data-partner="{partner}" data-category="{category}" data-lang="{lang}"'
-                ' data-placement="booking-s{n}">{cta}</a>\n'
+                ' data-placement="{placement}">{cta}</a>\n'
                 '{alt}'
                 '      </li>'.format(
                     sec=sec, aff=esc(T["aff"]), op=PARTNER_NAME[partner],
                     stamp=esc(T[stamp]), t=esc(C[key]), s=esc(C["f" + key[1:]]),
                     href=esc(href), partner=partner, category=category, lang=lang, n=n,
+                    placement=PLACEMENT_OVERRIDE.get(key, f"booking-s{n}"),
                     cta=esc(cta[key]), alt=alt, warn=warn))
         secs.append(
             '  <section class="ds-bk-sec" id="s{n}">\n'

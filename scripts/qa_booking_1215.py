@@ -5,7 +5,7 @@ Serves this checkout over http and drives a 390×844 Chromium through the pages 
 patch touched:
 
   * the five /hub/booking/ addresses — <html lang>, canonical, the six hreflang
-    alternates, the H1, all fifteen partner anchors (data-partner · data-category ·
+    alternates, the H1, all fourteen partner anchors (data-partner · data-category ·
     data-lang · data-placement, and a label that is not just "Book"), the language
     bar, and no sideways scroll at 390 px
   * the language actually arriving: a tap on a tool link from a Japanese page opens
@@ -154,14 +154,14 @@ def main() -> int:
             check(len(m["alternates"]) == 6, f"{tag} {len(m['alternates'])} alternates: {m['alternates']}")
             check(m["titleLen"] <= 60, f"{tag} title {m['titleLen']} chars")
             check(m["descLen"] <= 160, f"{tag} description {m['descLen']} chars")
-            check(len(m["cards"]) == 15, f"{tag} {len(m['cards'])} partner cards")
+            check(len(m["cards"]) == 14, f"{tag} {len(m['cards'])} partner cards")
             for c in m["cards"]:
                 check(all(c[k] for k in ("partner", "category", "lang", "placement")),
                       f"{tag} card missing labels: {c}")
                 check(c["lang"] == code, f"{tag} card data-lang {c['lang']}")
                 check(c["sponsored"], f"{tag} card not marked sponsored: {c['href']}")
                 check(c["label"] and c["label"] != "Book", f"{tag} card label is '{c['label']}'")
-                check(c["placement"].startswith("booking-s"), f"{tag} placement {c['placement']}")
+                check(c["placement"].startswith("booking-"), f"{tag} placement {c['placement']}")
             expected_labels[code] = {c["label"] for c in m["cards"]}
             check(len(m["langLinks"]) == 5, f"{tag} {len(m['langLinks'])} language links")
             check(sum(1 for l in m["langLinks"] if l["current"] == "page") == 1,
