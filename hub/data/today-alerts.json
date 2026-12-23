@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
-    "updated": "2026-12-23",
-    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 23 Dec: the issue turned over — Wednesday 23 December is the closing day of one of the checked 109: Jamae Guksu in Jeju (closed every Wednesday, back Thursday 09:00). Gyeongbokgung and Jongmyo reopen after their Tuesday closing, and the National Museum of Korea (09:30–21:00) and MMCA Seoul (10:00–21:00) keep their Wednesday night hours; Taejongdae's free shuttle runs again today (09:30–17:30). Jagalchi Market in Busan is open (it closes on the 1st, 3rd and 5th Tuesdays; next closed 29 Dec). Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 22nd; Jinju-jip's Christmas Day (25 Dec) closing stays in the closing-day ledger. Seoul: drizzle, 1/8 °C, 43% chance of rain.",
+    "updated": "2026-12-24",
+    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 24 Dec: the issue turned over — Thursday 24 December has no regular closure among the checked 109, so all 109 are open; Jamae Guksu in Jeju is back at 09:00 after its Wednesday (closed every Wednesday, next on 30 December). Jongmyo runs timed tours only today (timed-tour day: Monday, Thursday, Friday); Gyeongbokgung 09:00–17:00, National Museum of Korea 09:30–17:30, MMCA Seoul 10:00–18:00, Taejongdae's free shuttle 09:30–17:30 — the N Seoul Tower cable car runs to 24:00 tonight. Tonight is the last night of the temporary taxi stands (23:30–01:00). Tomorrow, Christmas Day 25 December: Jinju-jip closes and six places keep special hours (#40 11:00–20:00, #49 11:00–21:00, #62 11:00–16:00, #67 09:00–17:30, #69 09:00–22:00, #104 06:00–24:00). Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 23rd. Seoul: mostly cloudy, 0/6 °C, no precipitation. The KORAIL strike row retired after its 23 December end date; the strike-off answer stays in the FAQ of /alerts/.",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-23 04:35 KST"
+    "issueChecked": "2026-12-24 04:30 KST"
   },
   "freshness": {
     "id": "checked",
@@ -402,88 +402,38 @@
         "es": "Siete sedes, del 11 de diciembre al 31 de enero. Esta noche las luces van de 18:00 a 23:00 en Gwanghwamun (hasta el 10 de enero) y en Cheonggyecheon (hasta el 31 de enero), y la fachada del DDP de 18:00 a 22:00, con su espectáculo principal desde el 17. El mercado de Gwanghwamun abre 17:30–22:00, 21:30 viernes y sábado; la pista de Seúl abre el 18 de diciembre por 1.000 wones; SEOULCon va del 29 de diciembre al 1 de enero y las campanadas de Bosingak el 31, de 23:15 a 00:25. Las luces no necesitan entrada."
       },
       "spotNo": null
-    },
-    {
-      "id": "korail-strike-notice",
-      "priority": 7,
-      "from": "2026-12-05",
-      "to": "2026-12-23",
-      "href": {
-        "en": "/en/alerts/",
-        "ja": "/ja/alerts/",
-        "tw": "/tw/alerts/",
-        "cn": "/cn/alerts/",
-        "es": "/es/alerts/"
-      },
-      "linkText": {
-        "en": "the strike timeline",
-        "ja": "ストの経過",
-        "tw": "罷工時間軸",
-        "cn": "罢工时间轴",
-        "es": "la cronología de la huelga"
-      },
-      "source": "Yonhap AKR20261210000251063 (00:54 KST 10 Dec) and YTN (03:52 KST 10 Dec): tentative agreement at 23:55 on 9 Dec, strike suspended, all trains normal on 10 Dec; Chosun Ilbo times the deal at 23:50. Status: suspended, not yet ratified. The ratification vote window (21–23 Dec) was added on 12 Dec from the desk's own KORAIL check; the strike stays off until a No vote is announced.",
-      "when": {
-        "en": "10–23 Dec",
-        "ja": "12/10〜23",
-        "tw": "12/10–23",
-        "cn": "12/10–23",
-        "es": "10–23 dic"
-      },
-      "brief": {
-        "en": "rail strike is off · union vote 21–23 Dec",
-        "ja": "鉄道スト中止・21〜23日に組合投票",
-        "tw": "鐵路罷工取消・12/21–23 工會投票",
-        "cn": "铁路罢工取消 · 12/21–23 工会投票",
-        "es": "huelga desconvocada · voto sindical 21–23 dic"
-      },
-      "title": {
-        "en": "Every train runs normally: the rail strike is suspended and the union votes on the deal from 21 to 23 December",
-        "ja": "全列車が平常運転：鉄道ストは中止、組合は12/21〜23に協定案を投票",
-        "tw": "列車全部照常：鐵路罷工已取消，工會 12/21–23 表決協議",
-        "cn": "列车全部照常：铁路罢工已取消，工会 12/21–23 表决协议",
-        "es": "Todo circula con normalidad: la huelga está desconvocada y el sindicato vota el acuerdo del 21 al 23 de diciembre"
-      },
-      "text": {
-        "en": "KORAIL and the union reached a tentative agreement at 23:55 on 9 December, so the strike set for 10 December was suspended: KTX, SRT, conventional trains and the Seoul metro lines run to their normal timetable. Union members vote on the agreement from 21 to 23 December. Until that vote is in, the strike is off but not finally settled — if it is rejected the union can call one again, so look at KORAIL's own notice the day before a long KTX trip.",
-        "ja": "コレイルと労組が12/9 23:55に暫定合意し、12/10予定のストは見送られました。KTX・SRT・在来線・首都圏電鉄は平常ダイヤで運転しています。組合員の投票は12/21〜23。否決されれば労組は再びストを予告できるため、KTXの長距離移動の前日にはコレイルの告知を見ておくと安心です。",
-        "tw": "KORAIL 與工會於 12/9 23:55 達成暫定協議，原訂 12/10 的罷工取消：KTX、SRT、一般列車與首都圈電鐵都依正常時刻表行駛。工會會員 12/21–23 投票表決協議；在結果出爐前，罷工是取消但尚未最終確定，若否決，工會可再次預告，長途 KTX 前一天請看 KORAIL 公告。",
-        "cn": "KORAIL 与工会于 12/9 23:55 达成临时协议，原定 12/10 的罢工取消：KTX、SRT、普通列车与首都圈电铁均按正常时刻表运行。工会会员 12/21–23 投票表决协议；结果出来前，罢工是取消但尚未最终确定，若否决，工会可再次预告，长途 KTX 前一天请看 KORAIL 公告。",
-        "es": "KORAIL y el sindicato alcanzaron un acuerdo provisional el 9 de diciembre a las 23:55, así que la huelga del 10 quedó suspendida: KTX, SRT, trenes convencionales y el metro de Seúl circulan con su horario normal. Los afiliados votan el acuerdo del 21 al 23 de diciembre. Hasta esa votación la huelga está desconvocada, pero no cerrada: si se rechaza, el sindicato puede convocarla otra vez, así que mira el aviso de KORAIL el día antes de un trayecto largo en KTX."
-      },
-      "spotNo": null
     }
   ],
   "weather": {
-    "for": "2026-12-23",
-    "fetched": "2026-12-23T04:31+09:00",
+    "for": "2026-12-24",
+    "fetched": "2026-12-24T04:29+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
-      "date": "2026-12-23",
-      "condition": "Drizzle",
-      "icon": "🌦",
-      "high": 8,
-      "low": 1,
+      "date": "2026-12-24",
+      "condition": "Mostly Cloudy",
+      "icon": "☁️",
+      "high": 5,
+      "low": 0,
       "word": {
-        "en": "drizzle",
-        "ja": "小雨",
-        "tw": "小雨",
-        "cn": "小雨",
-        "es": "llovizna"
+        "en": "mostly cloudy",
+        "ja": "くもり時々晴れ",
+        "tw": "多雲",
+        "cn": "多云",
+        "es": "mayormente nublado"
       }
     },
     "tomorrow": {
-      "date": "2026-12-24",
-      "condition": "Cloudy",
-      "icon": "☁️",
-      "high": 5,
-      "low": -1,
+      "date": "2026-12-25",
+      "condition": "Partly Cloudy",
+      "icon": "⛅",
+      "high": 2,
+      "low": -10,
       "word": {
-        "en": "cloudy",
-        "ja": "くもり",
-        "tw": "陰天",
-        "cn": "阴天",
-        "es": "nublado"
+        "en": "partly cloudy",
+        "ja": "晴れ時々くもり",
+        "tw": "多雲時晴",
+        "cn": "多云间晴",
+        "es": "parcialmente nublado"
       }
     }
   }
