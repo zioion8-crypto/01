@@ -49,11 +49,11 @@ PAGES = [
 ]
 
 KLOOK_URLS = {
-    "olive": "https://www.klook.com/activity/126803-olive-young-cash-voucher/",
-    "daiso": "https://www.klook.com/activity/138143-daiso-mobile-coupon-cash-voucher-in-korea/",
-    "gs25": "https://www.klook.com/activity/158146-korea-gs25-convenience-store-cash-voucher/",
-    "shin": "https://www.klook.com/activity/100312-shinsegae-duty-free-myeongdong-busan-incheon-airport-store-voucher-fit-seoul/",
-    "shin2": "https://www.klook.com/activity/112263-shinsegae-duty-free-myeongdong-busan/",
+    "olive": "https://tp.media/r?campaign_id=137&marker=818623&p=4110&sub_id=ktb-shop-olive&trs=613450&u=https%3A%2F%2Fwww.klook.com%2Factivity%2F126803-olive-young-cash-voucher%2F",
+    "daiso": "https://tp.media/r?campaign_id=137&marker=818623&p=4110&sub_id=ktb-shop-daiso&trs=613450&u=https%3A%2F%2Fwww.klook.com%2Factivity%2F138143-daiso-mobile-coupon-cash-voucher-in-korea%2F",
+    "gs25": "https://tp.media/r?campaign_id=137&marker=818623&p=4110&sub_id=ktb-shop-gs25&trs=613450&u=https%3A%2F%2Fwww.klook.com%2Factivity%2F158146-korea-gs25-convenience-store-cash-voucher%2F",
+    "shin": "https://tp.media/r?campaign_id=137&marker=818623&p=4110&sub_id=ktb-shop-shin&trs=613450&u=https%3A%2F%2Fwww.klook.com%2Factivity%2F100312-shinsegae-duty-free-myeongdong-busan-incheon-airport-store-voucher-fit-seoul%2F",
+    "shin2": "https://tp.media/r?campaign_id=137&marker=818623&p=4110&sub_id=ktb-shop-shin2&trs=613450&u=https%3A%2F%2Fwww.klook.com%2Factivity%2F112263-shinsegae-duty-free-myeongdong-busan%2F",
 }
 
 PROBE = r"""

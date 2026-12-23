@@ -1930,7 +1930,7 @@ NEXT_STEP = {
 
 # ---------------------------------------------------------------------------
 # 2026-12-23: Agoda Global (CJ advertiser 7865252, evergreen 17364407) stay
-# card on the five core area pages, one per page in each of the five languages.
+# card on the sixteen area pages, one per page in each of the five languages.
 # The click URL is the verified CJ click; the deep link lands on the Agoda city
 # page for that edition's language (2 cities x 5 prefixes checked: 302 ->
 # agoda.com 200, publisher=8140918&pid=101945522 kept). Copy only says what
@@ -1944,6 +1944,18 @@ AGODA_NEAR = {
     "/near/seoul/seongsu/": ("seongsu", "seoul"),
     "/near/busan/haeundae-suyeong/": ("haeundae-suyeong", "busan"),
     "/near/busan/seomyeon-jeonpo/": ("seomyeon-jeonpo", "busan"),
+    # 2026-12-23 instruction 788: the remaining eleven area pages, same card.
+    "/near/seoul/bukchon-samcheong/": ("bukchon-samcheong", "seoul"),
+    "/near/seoul/euljiro/": ("euljiro", "seoul"),
+    "/near/seoul/gangnam/": ("gangnam", "seoul"),
+    "/near/seoul/itaewon-yongsan/": ("itaewon-yongsan", "seoul"),
+    "/near/seoul/jongno-gwanghwamun/": ("jongno-gwanghwamun", "seoul"),
+    "/near/seoul/yeouido/": ("yeouido", "seoul"),
+    "/near/busan/nampo-jung/": ("nampo-jung", "busan"),
+    "/near/busan/yeongdo/": ("yeongdo", "busan"),
+    "/near/jeju/east-jeju/": ("east-jeju", "jeju"),
+    "/near/jeju/jeju-city/": ("jeju-city", "jeju"),
+    "/near/jeju/seogwipo-jungmun/": ("seogwipo-jungmun", "jeju"),
 }
 AGODA_PREFIX = {"en": "", "ja": "ja-jp/", "tw": "zh-tw/", "cn": "zh-cn/", "es": "es-es/"}
 AGODA_T = {
@@ -1976,7 +1988,7 @@ AGODA_T = {
 
 
 def agoda_near_card(lang, path, area):
-    """The Agoda stay card + partner disclosure for the five core area pages."""
+    """The Agoda stay card + partner disclosure for the sixteen area pages."""
     ent = AGODA_NEAR.get(path)
     if not ent:
         return ""
