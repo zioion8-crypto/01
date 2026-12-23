@@ -162,6 +162,10 @@ KST = timezone(timedelta(hours=9))
 # The subject changed on 11 December but the URL did not, so datePublished keeps the
 # day the page appeared and dateModified moves with the stamp.
 PUB_DATE = '2026-12-10'
+# 780 P2: the unified analytics tag (GA4 + Cloudflare beacon). Template-owned so a
+# daily regeneration of any of the five pages keeps it; the last page (en) lost it
+# because the tag was only hand-added after a build.
+ANALYTICS_TAG = '<script defer src="/assets/ktb-analytics.js?v=20261223a"></script>'
 
 # --------------------------------------------------------------- the check stamp
 # One value, every surface. Until 14 December the date was four hand-edited
@@ -3202,7 +3206,7 @@ def build_page(lang):
         head.append('</script>')
     head.append('<style>' + CSS.strip() + '</style>')
     # 780 P2: fixed in the template so daily regeneration keeps unified events
-    head.append('<script defer src="/assets/ktb-analytics.js?v=20261223a"></script>')
+    head.append(ANALYTICS_TAG)
     head.append('</head>')
 
     b = []
@@ -3529,9 +3533,12 @@ def check(lang, html):
     if lang != 'cn' and re.search(r'[\uac00-\ud7a3]', html):
         errs.append(f'{lang}: Hangul on a non-Korean page')
     if lang == 'cn':
-        n = html.count('<script')
+        # 2026-12-22 unified analytics (GA4 + Cloudflare beacon) is the one shared
+        # tag every page carries, cn included; anything else stays out of cn.
+        rest = html.replace(ANALYTICS_TAG, '')
+        n = rest.count('<script')
         if n:
-            errs.append(f'cn: {n} <script> tags, must be 0')
+            errs.append(f'cn: {n} <script> tags, must be 0 (only the shared analytics tag)')
         for bad in ('fonts.googleapis', 'fonts.gstatic', 'cdn.', 'unpkg', 'jsdelivr',
                     'googletagmanager', 'tp-em.com', 'klook', 'kkday', 'airalo.com'):
             if bad in html.lower():

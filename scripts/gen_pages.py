@@ -2123,7 +2123,8 @@ def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html="", show_min=False
     # the closure notice rides in the tag row, so the card says why the pin is shut
     # without a second empty tag paragraph above it.
     if notice and notice.get("kind") == "closure":
-        msg = notice.get(lang) or notice.get("en") or ""
+        # spots.json stores the Traditional Chinese copy under "zh" (NAMEKEY tw->zh)
+        msg = notice.get(NAMEKEY.get(lang, lang)) or notice.get("en") or ""
         if msg:
             tags.append('<span class="ds-tag ds-tag--shut">%s: %s</span>' % (E(dt["notice"]), E(msg)))
 

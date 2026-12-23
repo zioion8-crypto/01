@@ -182,6 +182,21 @@ PARTNER_NAME = {
     "radicalstorage": "Radical Storage",
 }
 
+# ---- a closure warning line under a partner card (2026-12-23) ------------------
+# The N Seoul Tower observatory (GetYourGuide t1210829): YTN Seoul Tower's notice of
+# 2026-12-22 says the observatory closes temporarily Jan–Mar 2027, reopening planned
+# April 2027. GetYourGuide's page carries no closure wording yet its calendar blocks
+# Jan–May 2027 — the card says so before a reader buys a non-refundable ticket.
+CARD_WARN = {
+    "en": "⚠ Observatory temporarily closed January–March 2027 (reopening planned April 2027). GetYourGuide blocks January–May — check the date before buying.",
+    "ja": "⚠ 展望台は2027年1〜3月臨時休業（4月再開予定）。GetYourGuideは1〜5月を予約不可にしています — 購入前に日付をご確認ください。",
+    "tw": "⚠ 觀景台 2027 年 1–3 月臨時休館（預計 4 月重開）。GetYourGuide 把 1–5 月設為不可預約 — 購買前請確認日期。",
+    "cn": "⚠ 观景台 2027 年 1–3 月临时闭馆（预计 4 月重新开放）。GetYourGuide 把 1–5 月设为不可预约 — 购买前请确认日期。",
+    "es": "⚠ Mirador cerrado temporalmente de enero a marzo de 2027 (reapertura prevista en abril). GetYourGuide bloquea de enero a mayo — confirma la fecha antes de comprar.",
+}
+CARD_WARN_KEYS = {"tT"}
+
+
 # ---- the call-to-action label on each card, per language ------------------------
 # Red Team P1-4 (2026-12-15): fifteen identical "Book" anchors told a reader on a
 # 390 px screen nothing about what they were about to open. Each label now names
@@ -450,6 +465,11 @@ def build(lang: str) -> str:
                             n=n, name=esc(PARTNER_NAME[apartner])))
                 alt = ('        <p class="ds-bk-alt">{label} {links}</p>\n'
                        .format(label=esc(T["alt"]), links=" · ".join(links)))
+            warn = ""
+            if key in CARD_WARN_KEYS:
+                warn = ('        <p class="ds-bk-warn" style="margin:5px 0 0;font-size:12px;'
+                        'font-weight:700;line-height:1.42;color:#9a3b12">{w}</p>\n'
+                        .format(w=esc(CARD_WARN[lang])))
             lis.append(
                 '      <li class="ds-bk-c" data-sec="{sec}">\n'
                 '        <div class="ds-bk-top"><span class="ds-bk-aff">{aff}</span>'
@@ -457,6 +477,7 @@ def build(lang: str) -> str:
                 '<span class="ds-bk-chk">{stamp}</span></div>\n'
                 '        <p class="ds-bk-t">{t}</p>\n'
                 '        <p class="ds-bk-s">{s}</p>\n'
+                '{warn}'
                 '        <a class="ds-bk-go" href="{href}" target="_blank" rel="sponsored noopener"'
                 ' data-partner="{partner}" data-category="{category}" data-lang="{lang}"'
                 ' data-placement="booking-s{n}">{cta}</a>\n'
@@ -465,7 +486,7 @@ def build(lang: str) -> str:
                     sec=sec, aff=esc(T["aff"]), op=PARTNER_NAME[partner],
                     stamp=esc(T[stamp]), t=esc(C[key]), s=esc(C["f" + key[1:]]),
                     href=esc(href), partner=partner, category=category, lang=lang, n=n,
-                    cta=esc(cta[key]), alt=alt))
+                    cta=esc(cta[key]), alt=alt, warn=warn))
         secs.append(
             '  <section class="ds-bk-sec" id="s{n}">\n'
             '    <h2 class="ds-bk-sec-h">{h}</h2>\n'

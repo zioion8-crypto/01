@@ -1854,12 +1854,12 @@
     "es": "Entre semana 10:00–22:30 · Fines de semana y festivos 10:00–23:00 (última entrada 30 minutos antes del cierre)"
    },
    "closed": {
-    "ko": "연중무휴 · 단 2027-01~03 리뉴얼 휴장 예정",
-    "en": "Open year-round · However, scheduled to close for renovation Jan–Mar 2027",
-    "ja": "年中無休・ただし2027年1〜3月リニューアル休館予定",
-    "tw": "全年無休・但預計2027年1至3月整修休館",
-    "cn": "全年无休·但预计2027年1至3月整修休馆",
-    "es": "Abierto todo el año · Sin embargo, cierre previsto por renovación de enero a marzo de 2027"
+    "en": "Open year-round · Observatory temporarily closed Jan–Mar 2027 (reopening planned Apr 2027)",
+    "ja": "年中無休・ただし2027年1〜3月は展望台が臨時休業（2027年4月再開予定）",
+    "tw": "全年無休・但 2027 年 1–3 月觀景台臨時休館（預計 2027 年 4 月重開）",
+    "cn": "全年无休·但 2027 年 1–3 月观景台临时闭馆（预计 2027 年 4 月重新开放）",
+    "es": "Abierto todo el año · Mirador cerrado temporalmente de enero a marzo de 2027 (reapertura prevista en abril de 2027)",
+    "ko": "연중무휴 · 단 2027년 1~3월 전망대 임시 휴장(2027년 4월 재개장 예정)"
    },
    "break": null,
    "sourceUrl": "https://www.seoultower.co.kr/intro/faq",
@@ -1867,7 +1867,8 @@
     "https://www.seoultower.co.kr/intro/faq",
     "https://www.nseoultower.co.kr/visit/use2.asp",
     "https://www.namsancablecar.com/usage",
-    "https://inside.ytn.co.kr/news/view.php?id=1082&page=1&sort=3"
+    "https://inside.ytn.co.kr/news/view.php?id=1082&page=1&sort=3",
+    "https://www.seoultower.co.kr/intro/notice?ncd=N261222160609920217&"
    ],
    "subway": {
     "ko": "4호선 명동역 3번 출구에서 케이블카 승강장까지 도보 18분(1.0km) · 명동역 1번 출구 무료 셔틀 12:00~20:30",
@@ -1947,25 +1948,25 @@
     "es": "Los billetes del teleférico se venden hasta las 22:30 (ida y vuelta) y 22:45 (solo ida). El shuttle gratis desde la salida 1 de Myeongdong (12:00–20:30) evita 1 km de subida."
    },
    "uniqueInsight": {
-    "en": "The whole tower area is smoke-free and the fine is 100,000 won. From January to March 2027 the observatory closes for its first full renovation in 50 years, the love locks are being removed for good, and only the plaza restaurants and cafés stay open.",
-    "ja": "タワー全域は禁煙で違反は10万ウォンの過料。2027年1~3月は50年ぶりの全面改修で展望台が休館し、愛の鍵も完全撤去される。プラザの飲食店・カフェのみ営業。",
-    "tw": "全塔區禁菸，違者罰10萬韓元。2027年1~3月進行50年來首次全面整修，觀景台休館、愛情鎖永久拆除，只有廣場餐廳與咖啡店照常營業。",
-    "cn": "全塔区禁烟，违者罚10万韩元。2027年1~3月进行50年来首次全面整修，观景台闭馆、爱情锁永久拆除，只有广场餐厅与咖啡店照常营业。",
-    "es": "Toda la zona es libre de humo, multa de 100.000 wones. De enero a marzo de 2027 el observatorio cierra por su primera gran reforma en 50 años, retiran los candados para siempre y solo siguen abiertos los restaurantes y cafés de la plaza."
+    "en": "The whole tower area is smoke-free and the fine is 100,000 won. From January to March 2027 the observatory is temporarily closed for renovation (reopening planned April 2027). Locks of Love in the YTN-managed area are removed first — kept for a period, then disposed — and the plaza restaurants and cafés are reported to stay open.",
+    "ja": "タワー全域は禁煙で違反は10万ウォンの過料。2027年1〜3月は改修のため展望台が臨時休業（2027年4月再開予定）。YTN管理区域内の愛の南京錠は優先的に撤去され、一定期間保管後に廃棄されます。プラザの飲食店・カフェは営業との報道です。",
+    "tw": "全塔區禁菸，違者罰10萬韓元。2027 年 1–3 月觀景台因整修臨時休館（預計 4 月重開）。YTN 管理區域內的愛情鎖優先拆除、保管一段時間後廢棄，廣場餐廳與咖啡店照常營業（報導）。",
+    "cn": "全塔区禁烟，违者罚10万韩元。2027 年 1–3 月观景台因整修临时闭馆（预计 4 月重新开放）。YTN 管理区域内的爱情锁优先拆除、保管一段时间后废弃，广场餐厅与咖啡店照常营业（报道）。",
+    "es": "Toda la zona es libre de humo, multa de 100.000 wones. De enero a marzo de 2027 el mirador cierra temporalmente por reforma (reapertura prevista en abril); los candados del área gestionada por YTN se retiran (se guardan un tiempo y luego se eliminan) y los restaurantes y cafés de la plaza siguen abiertos según la prensa."
    },
    "history": {
-    "en": "Completed in 1975 as Seoul's broadcasting tower on Namsan. CJ Foodville's outsourced operation ends on 31 December 2026 and YTN takes over directly from 2027, starting with a three-month renovation.",
-    "ja": "1975年に南山の電波塔として竣工。2026年12月31日でCJフードビルの委託運営が終わり、2027年からYTN直営に。3か月のリニューアルから始まる。",
-    "tw": "1975年作為南山電波塔完工。CJ Foodville的委外經營於2026年12月31日結束，2027年起由YTN直營，並先進行三個月整修。",
-    "cn": "1975年作为南山电波塔完工。CJ Foodville的委外经营于2026年12月31日结束，2027年起由YTN直营，并先进行三个月整修。",
-    "es": "Terminada en 1975 como torre de radiodifusión en Namsan. El 31 de diciembre de 2026 acaba la gestión de CJ Foodville y desde 2027 YTN la opera directamente, empezando por tres meses de reforma."
+    "en": "Completed in 1975 as Seoul's broadcasting tower on Namsan. CJ Foodville's outsourced operation ends on 31 December 2026 and YTN takes over directly from 2027; the observatory closes for renovation from January to March 2027, reopening is planned for April 2027.",
+    "ja": "1975年に南山の電波塔として竣工。2026年12月31日でCJフードビルの委託運営が終わり、2027年からYTN直営に。2027年1〜3月は改修のため展望台が臨時休業し、4月の再開が予定されています。",
+    "tw": "1975年作為南山電波塔完工。CJ Foodville的委外經營於2026年12月31日結束，2027年起由YTN直營；觀景台於 2027 年 1–3 月因整修臨時休館，預計 4 月重開。",
+    "cn": "1975年作为南山电波塔完工。CJ Foodville的委外经营于2026年12月31日结束，2027年起由YTN直营；观景台于 2027 年 1–3 月因整修临时闭馆，预计 4 月重新开放。",
+    "es": "Terminada en 1975 como torre de radiodifusión en Namsan. El 31 de diciembre de 2026 acaba la gestión de CJ Foodville y desde 2027 YTN la opera directamente; el mirador cierra por reforma de enero a marzo de 2027, con reapertura prevista en abril."
    },
    "kCulture": {
-    "en": "Where Do Min-jun and Cheon Song-yi locked their padlock in the drama My Love from the Star (2014). High Kick Through the Roof (2010) also used the Namsan cable car. The padlocked fence itself is removed in the 2027 renovation.",
-    "ja": "ドラマ「星から来たあなた」（2014）でト・ミンジュンとチョン・ソンイが鍵をかけた場所。「屋根部屋のハイキック」も南山ケーブルカーを舞台にした。鍵のフェンス自体は2027年の改修で撤去される。",
-    "tw": "韓劇《來自星星的你》(2014) 都敏俊與千頌伊掛鎖的地方；《穿透屋頂的High Kick》也以南山纜車為場景。掛鎖圍欄本身將在2027年整修時拆除。",
-    "cn": "韩剧《来自星星的你》(2014) 都敏俊与千颂伊挂锁的地方；《穿透屋顶的High Kick》也以南山缆车为场景。挂锁围栏本身将在2027年整修时拆除。",
-    "es": "Donde Do Min-jun y Cheon Song-yi colgaron su candado en «My Love from the Star» (2014). «High Kick Through the Roof» también usó el teleférico de Namsan. La propia valla de candados se retira en la reforma de 2027."
+    "en": "Where Do Min-jun and Cheon Song-yi locked their padlock in the drama My Love from the Star (2014). High Kick Through the Roof (2010) also used the Namsan cable car. Locks of Love in the YTN-managed area are being removed in the 2027 works — kept for a period, then disposed.",
+    "ja": "ドラマ「星から来たあなた」（2014）でト・ミンジュンとチョン・ソンイが鍵をかけた場所。「屋根部屋のハイキック」も南山ケーブルカーを舞台にした。YTN管理区域内の愛の南京錠は2027年の工事で撤去されます（一定期間保管後に廃棄）。",
+    "tw": "韓劇《來自星星的你》(2014) 都敏俊與千頌伊掛鎖的地方；《穿透屋頂的High Kick》也以南山纜車為場景。YTN 管理區域內的愛情鎖將在 2027 年整修時拆除（保管一段時間後廢棄）。",
+    "cn": "韩剧《来自星星的你》(2014) 都敏俊与千颂伊挂锁的地方；《穿透屋顶的High Kick》也以南山缆车为场景。YTN 管理区域内的爱情锁将在 2027 年整修时拆除（保管一段时间后废弃）。",
+    "es": "Donde Do Min-jun y Cheon Song-yi colgaron su candado en «My Love from the Star» (2014). «High Kick Through the Roof» también usó el teleférico de Namsan. Los candados del área gestionada por YTN se retiran en las obras de 2027 (se guardan un tiempo y luego se eliminan)."
    },
    "photoSpot": {
     "en": "N Seoul Tower on the Namsan ridge under a clear blue sky, the older red-and-white mast beside it and autumn foliage on the slope in front.",
@@ -1990,11 +1991,11 @@
     "es": "Prohibido fumar en todo el recinto, multa de 100.000 wones. Perros con correa y recogida; cada local decide si admite mascotas."
    },
    "souvenir": {
-    "en": "The 1F gift shop and cafés stay open during the renovation. Starbucks opened on 4–5F on 27 Nov 2026 with about 200 seats and hanok-style interiors. The love locks are removed in 2027 and replaced by a new eco-friendly content.",
-    "ja": "1階ギフトショップとカフェは改修中も営業。2026年11月27日、4~5階に約200席の韓屋風スターバックスが開店。愛の鍵は2027年に完全撤去され、環境に配慮した新コンテンツに代替される。",
-    "tw": "一樓禮品店與咖啡店整修期間照常營業；2026年11月27日4~5樓新開約200席的韓屋風星巴克。愛情鎖2027年永久拆除，改以環保新內容取代。",
-    "cn": "一楼礼品店与咖啡店整修期间照常营业；2026年11月27日4~5楼新开约200席的韩屋风星巴克。爱情锁2027年永久拆除，改以环保新内容取代。",
-    "es": "La tienda de la planta 1 y los cafés siguen abiertos durante la reforma. El 27-11-2026 abrió un Starbucks de 200 asientos en las plantas 4–5. Los candados se retiran en 2027 y se sustituyen por un contenido sostenible."
+    "en": "The 1F gift shop and cafés stay open during the renovation. Starbucks opened on 4–5F on 27 Nov 2026 with about 200 seats and hanok-style interiors. Locks of Love in the YTN-managed area are removed first — kept for a period, then disposed — and the tower says a new memory-making item will follow.",
+    "ja": "1階ギフトショップとカフェは改修中も営業。2026年11月27日、4~5階に約200席の韓屋風スターバックスが開店。愛の南京錠はYTN管理区域内を優先的に撤去し、一定期間保管後に廃棄。タワーは今後新しい思い出コンテンツを用意するとしています。",
+    "tw": "一樓禮品店與咖啡店整修期間照常營業；2026年11月27日4~5樓新開約200席的韓屋風星巴克。愛情鎖優先拆除 YTN 管理區域內的鎖，保管一段時間後廢棄；塔方表示將推出新的回憶體驗內容。",
+    "cn": "一楼礼品店与咖啡店整修期间照常营业；2026年11月27日4~5楼新开约200席的韩屋风星巴克。爱情锁优先拆除 YTN 管理区域内的锁，保管一段时间后废弃；塔方表示将推出新的回忆体验内容。",
+    "es": "La tienda de la planta 1 y los cafés siguen abiertos durante la reforma. El 27-11-2026 abrió un Starbucks de 200 asientos en las plantas 4–5. Los candados del área gestionada por YTN se retiran primero (se guardan un tiempo y luego se eliminan) y la torre anuncia nuevas experiencias de recuerdo."
    },
    "walkCourse": {
     "en": "Myeongdong Stn Exit 3 → Namsan Cable Car (18 min, 1.0 km) → observatory → walk down the Namsan trail to Myeongdong or Hoehyeon.",
@@ -2004,11 +2005,11 @@
     "es": "Salida 3 de Myeongdong → teleférico (18 min, 1 km) → observatorio → baja por el sendero a Myeongdong o Hoehyeon."
    },
    "tip": {
-    "en": "If your trip falls in Jan–Mar 2027, the observatory is closed: check before buying the cable car. The free plaza view is still open.",
-    "ja": "2027年1~3月の旅行なら展望台は休館。ケーブルカー購入前に確認を。塔下広場からの眺めは無料で楽しめる。",
-    "tw": "若行程在2027年1~3月，觀景台休館，買纜車票前務必確認；塔下廣場的景觀仍免費。",
-    "cn": "若行程在2027年1~3月，观景台闭馆，买缆车票前务必确认；塔下广场的景观仍免费。",
-    "es": "Si viajas entre enero y marzo de 2027 el observatorio estará cerrado: compruébalo antes de comprar el teleférico. La vista de la plaza sigue gratis."
+    "en": "If your trip falls in January–March 2027, the observatory is temporarily closed (reopening planned April 2027): the cable car runs as usual and the free plaza view is still open. Klook and KKday block 1 Jan–31 Mar 2027; GetYourGuide blocks Jan–May — check the date before buying.",
+    "ja": "2027年1〜3月の旅行なら展望台は臨時休業（4月再開予定）。ケーブルカーは通常運航で、塔下広場からの眺めは無料で楽しめます。Klook・KKdayは1月1日〜3月31日、GetYourGuideは1〜5月を予約不可にしているので、購入前に日付を確認してください。",
+    "tw": "若行程在 2027 年 1–3 月，觀景台臨時休館（預計 4 月重開）；纜車照常行駛，塔下廣場的景觀仍免費。Klook、KKday 封鎖 1/1–3/31，GetYourGuide 封鎖 1–5 月，購票前務必確認日期。",
+    "cn": "若行程在 2027 年 1–3 月，观景台临时闭馆（预计 4 月重新开放）；缆车照常运行，塔下广场的景观仍免费。Klook、KKday 封锁 1/1–3/31，GetYourGuide 封锁 1–5 月，买票前务必确认日期。",
+    "es": "Si viajas entre enero y marzo de 2027 el mirador cierra temporalmente (reapertura prevista en abril): el teleférico funciona con normalidad y la vista de la plaza sigue gratis. Klook y KKday bloquean del 1 ene al 31 mar de 2027; GetYourGuide bloquea de enero a mayo: comprueba la fecha antes de comprar."
    },
    "regionalReferences": {
     "zh": "中文首尔指南把南山首尔塔列为「一天行程的收尾」：日落前上山看夜景",
@@ -2069,13 +2070,19 @@
     "kind": "closure",
     "from": "2027-01-01",
     "to": "2027-03-31",
-    "asOf": "2026-12-20",
-    "en": "The observatory closes for renovation from 1 January to 31 March 2027 (the tower’s own notice says January–March; the ticketing page gives these exact dates). The restaurants and cafés in the lower Seoul Tower Plaza stay open, the cable car is a separate operator and outside this notice, and the love-lock fence is removed in the same works and replaced with eco-friendly content. A December 2026 visit is unaffected.",
-    "ja": "展望台は2027年1月1日〜3月31日、改装のため休館します（タワー側の告知は1〜3月、チケット販売ページはこの正確な日程）。下層のソウルタワープラザのレストラン・カフェは営業を続け、ケーブルカーは別運営でこの告知の対象外です。同じ工事で愛の鍵フェンスは撤去され、環境に配慮した新しいコンテンツに替わります。2026年12月の訪問には影響ありません。",
-    "zh": "觀景台因整修於 2027 年 1 月 1 日至 3 月 31 日休館（塔方公告為 1–3 月，售票頁為此確定日期）。下方首爾塔廣場的餐廳與咖啡店照常營業，纜車為另一家營運、不在此公告範圍。同項工程會拆除愛情鎖圍欄，改以環保內容取代。2026 年 12 月前往不受影響。",
-    "cn": "观景台因整修于 2027 年 1 月 1 日至 3 月 31 日闭馆（塔方公告为 1–3 月，售票页为此确定日期）。下方首尔塔广场的餐厅与咖啡店照常营业，缆车为另一家运营、不在此公告范围。同一工程会拆除爱情锁围栏，改以环保内容取代。2026 年 12 月前往不受影响。",
-    "es": "El mirador cierra por reforma del 1 de enero al 31 de marzo de 2027 (el aviso de la torre dice enero–marzo; la página de venta da estas fechas exactas). Los restaurantes y cafés de la plaza inferior siguen abiertos, el teleférico es otro operador y queda fuera de este aviso, y en la misma obra se retira la valla de los candados y se sustituye por contenido sostenible. Una visita en diciembre de 2026 no se ve afectada.",
-    "kr": "전망대는 2027년 1월 1일~3월 31일 리뉴얼로 휴장합니다(타워 공지는 1~3월, 판매처는 이 정확한 일정). 하부 서울타워플라자 식당·카페는 정상 운영하고, 케이블카는 별도 운영으로 이 공지 대상이 아닙니다. 같은 공사에서 사랑의 자물쇠 펜스는 철거되어 친환경 콘텐츠로 대체됩니다. 2026년 12월 방문은 영향 없습니다."
+    "asOf": "2026-12-23",
+    "officialBasis": "month",
+    "officialFrom": "2027-01",
+    "officialTo": "2027-03",
+    "officialReopen": "2027-04",
+    "officialSource": "https://www.seoultower.co.kr/intro/notice?ncd=N261222160609920217&",
+    "officialPosted": "2026-12-22",
+    "en": "The observatory at YTN Seoul Tower is temporarily closed for renovation from January to March 2027, with reopening planned in April 2027 — the tower's own notice of 22 December 2026 gives months, not exact dates. Booking calendars show the blocked dates: Klook and KKday list 1 January–31 March 2027, and GetYourGuide blocks January–May 2027 without any closure wording on its page. Only the observatory is named: the Namsan cable car has no closure notice (daily 10:00–23:00; to 24:00 on 24 and 31 December; from 06:00 on 1 January), the tower plaza restaurants and cafés are reported to stay open, and Locks of Love in the YTN-managed area are being removed first (kept for a period, then disposed). Platform tickets are usually non-refundable — check the date before you buy.",
+    "ja": "YTNソウルタワーの展望台は、改修のため2027年1月〜3月に臨時休業し、2027年4月の再開が予定されています（YTNソウルタワー2026年12月22日告知。月単位の表記で、正確な日付は未発表）。予約カレンダーは、Klook・KKdayが2027年1月1日〜3月31日を、GetYourGuideはページに休業の記載がないまま1月〜5月を予約不可にしています。休業の対象は展望台のみで、南山ケーブルカーは休業の告知がなく通常運航（毎日10:00〜23:00、12月24日・31日は24:00まで、1月1日は06:00から）。タワープラザの飲食店・カフェは営業との報道、YTN管理区域内の愛の南京錠は優先的に撤去（一定期間保管後に廃棄）です。各社のチケットは払い戻し不可が多く、購入前に日付と条件をご確認ください。",
+    "zh": "YTN首爾塔觀景台因整修，於 2027 年 1–3 月臨時休館，預計 2027 年 4 月重開（YTN首爾塔 2026 年 12 月 22 日公告；只寫月份，確切日期未公布）。預訂平台的日曆：Klook、KKday 封鎖 2027 年 1 月 1 日至 3 月 31 日，GetYourGuide 頁面沒有休館說明，卻把 1–5 月全部設為不可預約。休館範圍只有觀景台：南山纜車沒有休館公告、照常行駛（每日 10:00–23:00，12/24、12/31 至 24:00，1/1 自 06:00 起）；塔廣場餐廳與咖啡店照常營業的報導；YTN 管理區域內的愛情鎖優先拆除（保管一段時間後廢棄）。各平台票券多為不可退款，購買前請確認日期與條款。",
+    "cn": "YTN首尔塔观景台因整修，于 2027 年 1–3 月临时闭馆，预计 2027 年 4 月重新开放（YTN首尔塔 2026 年 12 月 22 日公告；只写月份，确切日期未公布）。预订平台的日历：Klook、KKday 封锁 2027 年 1 月 1 日至 3 月 31 日，GetYourGuide 页面没有闭馆说明，却把 1–5 月全部设为不可预约。闭馆范围只有观景台：南山缆车没有闭馆公告、照常运行（每日 10:00–23:00，12/24、12/31 至 24:00，1/1 自 06:00 起）；塔广场餐厅与咖啡店照常营业的报道；YTN 管理区域内的爱情锁优先拆除（保管一段时间后废弃）。各平台票券大多不可退款，购买前请确认日期与条款。",
+    "es": "El mirador de YTN Seoul Tower cierra temporalmente por reforma de enero a marzo de 2027, con reapertura prevista en abril de 2027 (aviso de YTN Seoul Tower del 22 de diciembre de 2026: da meses, no fechas exactas). Los calendarios de reserva: Klook y KKday bloquean del 1 de enero al 31 de marzo de 2027, y GetYourGuide bloquea de enero a mayo sin ningún aviso de cierre en su página. Solo el mirador: el teleférico de Namsan no tiene aviso de cierre (diario 10:00–23:00; el 24 y el 31 de diciembre hasta las 24:00, y el 1 de enero desde las 06:00), los restaurantes y cafés de la plaza de la torre siguen abiertos según la prensa, y los candados del área gestionada por YTN se retiran primero (se guardan un tiempo y luego se eliminan). Muchas entradas de plataforma no son reembolsables: confirma fecha y condiciones antes de comprar.",
+    "kr": "YTN서울타워 전망대는 리노베이션으로 2027년 1월~3월 임시 휴장하며 2027년 4월 재개장 예정입니다(YTN서울타워 2026년 12월 22일 공지, 월 단위 표기로 정확한 일자는 미발표). 예매처 캘린더는 Klook·KKday가 2027년 1월 1일~3월 31일, GetYourGuide는 페이지에 휴장 문구 없이 1~5월을 예약 불가로 막아 두었습니다. 휴장 대상은 전망대만이며 남산케이블카는 휴장 공지 없이 정상 운행(매일 10:00~23:00, 12/24·12/31 24:00까지, 1/1 06:00부터), 타워플라자 식당·카페는 정상 운영 보도, YTN 관리구역 내 사랑의 자물쇠는 우선 철거(일정 기간 보관 후 폐기)입니다. 플랫폼 티켓은 환불 불가가 많아 구매 전 날짜를 확인하세요."
    },
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
