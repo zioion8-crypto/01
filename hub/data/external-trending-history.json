@@ -5740,6 +5740,1254 @@
      "spotNo": 59
     }
    ]
+  },
+  "2026-12-24": {
+   "en": [
+    {
+     "term": "ford suv toxic fumes recall",
+     "termRank": 1,
+     "approxTraffic": "1000+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "scarlett johansson netflix sci-fi movie",
+     "termRank": 2,
+     "approxTraffic": "1000+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "bears injury report",
+     "termRank": 3,
+     "approxTraffic": "2000+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "bitcoin zcash price rally anthropic",
+     "termRank": 4,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "pete hegseth",
+     "termRank": 5,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "msp airport",
+     "termRank": 6,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "nba games today",
+     "termRank": 7,
+     "approxTraffic": "5000+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "meghan markle princess lilibet video",
+     "termRank": 8,
+     "approxTraffic": "2000+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "xo kitty season 4",
+     "termRank": 9,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "ceramica cleopatra vs al ahly",
+     "termRank": 10,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "US",
+     "url": "https://trends.google.com/trending?geo=US"
+    },
+    {
+     "term": "Gyeongbokgung Palace (Free Hanbok Entry)",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 14
+    },
+    {
+     "term": "N Seoul Tower & Namsan Cable Car",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 16
+    },
+    {
+     "term": "National Museum of Korea (Free)",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 66
+    },
+    {
+     "term": "Cheonggyecheon Stream Walk",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 43
+    },
+    {
+     "term": "Bukchon Hanok Village",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 12
+    },
+    {
+     "term": "Namdaemun Market",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 10
+    },
+    {
+     "term": "Seoul Sky (Lotte World Tower 118F)",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 79
+    },
+    {
+     "term": "Dongdaemun Design Plaza (DDP)",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 13
+    },
+    {
+     "term": "Gwanghwamun Square & King Sejong Statue",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "stripes_korea",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korea.stripes.com/travel/korea-holiday-illumination.html",
+     "spotNo": 59
+    },
+    {
+     "term": "The Hyundai Seoul: Sounds Forest (5F)",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "stripes_korea",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korea.stripes.com/travel/korea-holiday-illumination.html",
+     "spotNo": 17
+    },
+    {
+     "term": "Starfield Library (Coex Mall)",
+     "termRank": 11,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 8
+    },
+    {
+     "term": "Hongdae Walking Street & K-Pop Busking",
+     "termRank": 12,
+     "approxTraffic": "",
+     "source": "tripadvisor",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
+     "spotNo": 15
+    },
+    {
+     "term": "Gwangjang Market Netflix Street Food Alley",
+     "termRank": 13,
+     "approxTraffic": "",
+     "source": "stripes_korea",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korea.stripes.com/travel/korea-holiday-illumination.html",
+     "spotNo": 2
+    },
+    {
+     "term": "Ttukseom Hangang Park",
+     "termRank": 14,
+     "approxTraffic": "",
+     "source": "hallyuroute",
+     "geo": "US",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://hallyuroute.com/guides/seoul-winter-festival-2026-stay-guide",
+     "spotNo": 50
+    }
+   ],
+   "ja": [
+    {
+     "term": "四千頭身",
+     "termRank": 1,
+     "approxTraffic": "2000+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "nike",
+     "termRank": 2,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "矢口真里",
+     "termRank": 3,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "高橋成美",
+     "termRank": 4,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "山梨県立中央病院",
+     "termRank": 5,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "贋作",
+     "termRank": 6,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "八木亜希子",
+     "termRank": 7,
+     "approxTraffic": "2000+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "平野歩夢",
+     "termRank": 8,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "時計",
+     "termRank": 9,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "ゲオ初売り",
+     "termRank": 10,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "JP",
+     "url": "https://trends.google.com/trending?geo=JP"
+    },
+    {
+     "term": "景福宮（キョンボックン）— 韓服で無料入場",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 14
+    },
+    {
+     "term": "北村韓屋村",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 12
+    },
+    {
+     "term": "広蔵市場 屋台横丁（ピンデトク・麻薬キンパ）",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 2
+    },
+    {
+     "term": "Nソウルタワー＆南山ケーブルカー",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 16
+    },
+    {
+     "term": "聖水洞（ソンスドン）カフェ通り",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 7
+    },
+    {
+     "term": "清渓川（チョンゲチョン）散歩道",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 43
+    },
+    {
+     "term": "東大門デザインプラザ（DDP）",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 13
+    },
+    {
+     "term": "スターフィールド図書館（COEXモール）",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 8
+    },
+    {
+     "term": "国立中央博物館（無料）",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "korearian_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/ja/things-to-do-in-seoul/",
+     "spotNo": 66
+    },
+    {
+     "term": "徳寿宮＆貞洞（チョンドン）通り",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "mk_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.mk.co.kr/jp/culture/12234286",
+     "spotNo": 61
+    },
+    {
+     "term": "弘大（ホンデ）歩きたい通り＆バスキング",
+     "termRank": 11,
+     "approxTraffic": "",
+     "source": "francejp",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://francejp.com/kr/seoul-tourist-ranking-foreign-visitors/",
+     "spotNo": 15
+    },
+    {
+     "term": "広安里（クァンアンリ）ドローンライトショー",
+     "termRank": 12,
+     "approxTraffic": "",
+     "source": "mk_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.mk.co.kr/jp/culture/12234286",
+     "spotNo": 27
+    },
+    {
+     "term": "城山日出峰（ソンサンイルチュルボン）",
+     "termRank": 13,
+     "approxTraffic": "",
+     "source": "mk_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.mk.co.kr/jp/culture/12234286",
+     "spotNo": 35
+    },
+    {
+     "term": "ソウルの森",
+     "termRank": 14,
+     "approxTraffic": "",
+     "source": "mk_ja",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.mk.co.kr/jp/culture/12234286",
+     "spotNo": 48
+    },
+    {
+     "term": "景福宮（キョンボックン）— 韓服で無料入場",
+     "termRank": 15,
+     "approxTraffic": "",
+     "source": "information_pb",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
+     "spotNo": 14
+    },
+    {
+     "term": "北村韓屋村",
+     "termRank": 16,
+     "approxTraffic": "",
+     "source": "information_pb",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
+     "spotNo": 12
+    },
+    {
+     "term": "Nソウルタワー＆南山ケーブルカー",
+     "termRank": 17,
+     "approxTraffic": "",
+     "source": "information_pb",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
+     "spotNo": 16
+    },
+    {
+     "term": "広蔵市場 屋台横丁（ピンデトク・麻薬キンパ）",
+     "termRank": 18,
+     "approxTraffic": "",
+     "source": "information_pb",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
+     "spotNo": 2
+    },
+    {
+     "term": "東大門デザインプラザ（DDP）",
+     "termRank": 19,
+     "approxTraffic": "",
+     "source": "information_pb",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
+     "spotNo": 13
+    },
+    {
+     "term": "ソウルの森",
+     "termRank": 20,
+     "approxTraffic": "",
+     "source": "information_pb",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
+     "spotNo": 48
+    },
+    {
+     "term": "弘大（ホンデ）歩きたい通り＆バスキング",
+     "termRank": 21,
+     "approxTraffic": "",
+     "source": "information_pb",
+     "geo": "JP",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
+     "spotNo": 15
+    }
+   ],
+   "tw": [
+    {
+     "term": "iu 演唱會搶票",
+     "termRank": 1,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "母親",
+     "termRank": 2,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "台中市政府",
+     "termRank": 3,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "高雄市政府",
+     "termRank": 4,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "台南市長",
+     "termRank": 5,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "swift",
+     "termRank": 6,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "張硯卿",
+     "termRank": 7,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "李稻葵",
+     "termRank": 8,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "翁章梁",
+     "termRank": 9,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "鄭朝方",
+     "termRank": 10,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "TW",
+     "url": "https://trends.google.com/trending?geo=TW"
+    },
+    {
+     "term": "justin bieber",
+     "termRank": 1,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "christmas greetings",
+     "termRank": 2,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "女神配對計劃",
+     "termRank": 3,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "emily in paris",
+     "termRank": 4,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "india vs sri lanka",
+     "termRank": 5,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "蔡思貝",
+     "termRank": 6,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "警察",
+     "termRank": 7,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "警是個大佬",
+     "termRank": 8,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "cuaca besok",
+     "termRank": 9,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "aris yeager",
+     "termRank": 10,
+     "approxTraffic": "1000+",
+     "source": "Google Trends",
+     "geo": "HK",
+     "url": "https://trends.google.com/trending?geo=HK"
+    },
+    {
+     "term": "景福宮（穿韓服免門票）",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "korearian_tw",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
+     "spotNo": 14
+    },
+    {
+     "term": "北村韓屋村",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "utravel_hk",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
+     "spotNo": 12
+    },
+    {
+     "term": "N首爾塔 & 南山纜車",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "utravel_hk",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
+     "spotNo": 16
+    },
+    {
+     "term": "廣藏市場 美食巷（綠豆煎餅・麻藥紫菜包飯）",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "korearian_tw",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
+     "spotNo": 2
+    },
+    {
+     "term": "清溪川 散步道",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "korearian_tw",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
+     "spotNo": 43
+    },
+    {
+     "term": "東大門設計廣場（DDP）",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "utravel_hk",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
+     "spotNo": 13
+    },
+    {
+     "term": "聖水洞 咖啡街",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "utravel_hk",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
+     "spotNo": 7
+    },
+    {
+     "term": "星院圖書館（COEX Mall）",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "utravel_hk",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
+     "spotNo": 8
+    },
+    {
+     "term": "首爾林",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "korearian_tw",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
+     "spotNo": 48
+    },
+    {
+     "term": "弘大「想走的路」步行街 & 街頭表演區",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "korearian_tw",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
+     "spotNo": 15
+    },
+    {
+     "term": "The Hyundai Seoul 聲音森林（5樓）",
+     "termRank": 11,
+     "approxTraffic": "",
+     "source": "utravel_hk",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
+     "spotNo": 17
+    },
+    {
+     "term": "樂天世界塔 首爾天空（118樓）",
+     "termRank": 12,
+     "approxTraffic": "",
+     "source": "korearian_tw",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
+     "spotNo": 79
+    },
+    {
+     "term": "京義線林蔭道（延南洞）",
+     "termRank": 13,
+     "approxTraffic": "",
+     "source": "utravel_hk",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
+     "spotNo": 70
+    },
+    {
+     "term": "南大門市場",
+     "termRank": 14,
+     "approxTraffic": "",
+     "source": "ryumokmin",
+     "geo": "TW",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://tw.ryumokmin.com/posts/seoul-attractions-map-winter-2026/",
+     "spotNo": 10
+    }
+   ],
+   "es": [
+    {
+     "term": "pago",
+     "termRank": 1,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "ceramica cleopatra fc - al-ahly",
+     "termRank": 2,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "afonso figueiredo",
+     "termRank": 3,
+     "approxTraffic": "200+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "jake paul",
+     "termRank": 4,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "detención",
+     "termRank": 5,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "beşiktaş - eskişehirspor",
+     "termRank": 6,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "natale",
+     "termRank": 7,
+     "approxTraffic": "100+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "david manzur",
+     "termRank": 8,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "roberto fernández jaén",
+     "termRank": 9,
+     "approxTraffic": "500+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "sensación térmica",
+     "termRank": 10,
+     "approxTraffic": "2000+",
+     "source": "Google Trends",
+     "geo": "ES",
+     "url": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+     "term": "Palacio Gyeongbokgung (entrada gratis con hanbok)",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 14
+    },
+    {
+     "term": "Aldea hanok de Bukchon",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "viviendodeviaje",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.viviendodeviaje.com/que-ver-y-hacer-en-seul/",
+     "spotNo": 12
+    },
+    {
+     "term": "Seoul Sky (Lotte World Tower, planta 118)",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "creatrip_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://creatrip.com/es/blog/15439",
+     "spotNo": 79
+    },
+    {
+     "term": "Plaza Gwanghwamun y estatua del rey Sejong",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "wonderkorea_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.wonderkorea.kr/es-es/articles/417",
+     "spotNo": 59
+    },
+    {
+     "term": "Paseo del arroyo Cheonggyecheon",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "daebak_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://daebak.co/es/blogs/daebak-daily/christmas-in-seoul-a-guide-to-markets-lights-festive-activities",
+     "spotNo": 43
+    },
+    {
+     "term": "The Hyundai Seoul: Sounds Forest (5F)",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "creatrip_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://creatrip.com/es/blog/15439",
+     "spotNo": 17
+    },
+    {
+     "term": "Mercado Namdaemun",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 10
+    },
+    {
+     "term": "Dongdaemun Design Plaza (DDP)",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 13
+    },
+    {
+     "term": "Museo Nacional de Corea (gratis)",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 66
+    },
+    {
+     "term": "Torre N de Seúl y teleférico de Namsan",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "viviendodeviaje",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.viviendodeviaje.com/que-ver-y-hacer-en-seul/",
+     "spotNo": 16
+    },
+    {
+     "term": "Mercado Gwangjang, callejón de comida callejera",
+     "termRank": 11,
+     "approxTraffic": "",
+     "source": "viajeroscallejeros",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.viajeroscallejeros.com/que-ver-en-seul/",
+     "spotNo": 2
+    },
+    {
+     "term": "SEA LIFE Coex Aquarium",
+     "termRank": 12,
+     "approxTraffic": "",
+     "source": "traveltheworld_es",
+     "geo": "ES",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
+     "spotNo": 80
+    }
+   ],
+   "cn": [
+    {
+     "term": "景福宫（穿韩服免门票）",
+     "termRank": 1,
+     "approxTraffic": "",
+     "source": "trip_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://gs.ctrip.com/html5/you/sight/234.html",
+     "spotNo": 14
+    },
+    {
+     "term": "N首尔塔 & 南山缆车",
+     "termRank": 2,
+     "approxTraffic": "",
+     "source": "trip_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://gs.ctrip.com/html5/you/sight/234.html",
+     "spotNo": 16
+    },
+    {
+     "term": "北村韩屋村",
+     "termRank": 3,
+     "approxTraffic": "",
+     "source": "trip_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://gs.ctrip.com/html5/you/sight/234.html",
+     "spotNo": 12
+    },
+    {
+     "term": "乐天世界塔 首尔天空（118楼）",
+     "termRank": 4,
+     "approxTraffic": "",
+     "source": "trip_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://gs.ctrip.com/html5/you/sight/234.html",
+     "spotNo": 79
+    },
+    {
+     "term": "广安里海水浴场 无人机灯光秀",
+     "termRank": 5,
+     "approxTraffic": "",
+     "source": "mk_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.mk.co.kr/cn/culture/12234286",
+     "spotNo": 27
+    },
+    {
+     "term": "城山日出峰（UNESCO 世界自然遗产）",
+     "termRank": 6,
+     "approxTraffic": "",
+     "source": "mk_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.mk.co.kr/cn/culture/12234286",
+     "spotNo": 35
+    },
+    {
+     "term": "首尔林",
+     "termRank": 7,
+     "approxTraffic": "",
+     "source": "mk_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.mk.co.kr/cn/culture/12234286",
+     "spotNo": 48
+    },
+    {
+     "term": "德寿宫 & 贞洞街",
+     "termRank": 8,
+     "approxTraffic": "",
+     "source": "mk_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.mk.co.kr/cn/culture/12234286",
+     "spotNo": 61
+    },
+    {
+     "term": "弘大「想走的路」步行街 & 街头表演区",
+     "termRank": 9,
+     "approxTraffic": "",
+     "source": "qunar",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://touch.travel.qunar.com/smartlist/5600130",
+     "spotNo": 15
+    },
+    {
+     "term": "清溪川 散步道",
+     "termRank": 10,
+     "approxTraffic": "",
+     "source": "qunar",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://touch.travel.qunar.com/smartlist/5600130",
+     "spotNo": 43
+    },
+    {
+     "term": "南大门市场",
+     "termRank": 11,
+     "approxTraffic": "",
+     "source": "tripadvisor_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.cn/Tourism-g294197-Seoul-Vacations.html",
+     "spotNo": 10
+    },
+    {
+     "term": "东大门设计广场（DDP）",
+     "termRank": 12,
+     "approxTraffic": "",
+     "source": "tripadvisor_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.tripadvisor.cn/Tourism-g294197-Seoul-Vacations.html",
+     "spotNo": 13
+    },
+    {
+     "term": "圣水洞 咖啡街",
+     "termRank": 13,
+     "approxTraffic": "",
+     "source": "weibo",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.sina.cn/weibo/detail/5373472507429950.html",
+     "spotNo": 7
+    },
+    {
+     "term": "星院图书馆（COEX Mall）",
+     "termRank": 14,
+     "approxTraffic": "",
+     "source": "weibo",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://www.sina.cn/weibo/detail/5373472507429950.html",
+     "spotNo": 8
+    },
+    {
+     "term": "光化门广场 & 世宗大王像",
+     "termRank": 15,
+     "approxTraffic": "",
+     "source": "walkertour_cn",
+     "geo": "CN",
+     "window": "weekly",
+     "period": "2026-12-25",
+     "url": "https://walkertour.net/a/seoul-christmas-map-2026/",
+     "spotNo": 59
+    }
+   ]
   }
  }
 }

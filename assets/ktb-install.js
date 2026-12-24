@@ -389,6 +389,6 @@
 })();
 
 /* Analytics repair 2026-12-22: load GA4/CF beacon + unified events once. */
-(function(){if(window.__ktbAnalytics)return;var s=document.createElement('script');s.defer=true;s.src='/assets/ktb-analytics.js?v=20261224a';document.head.appendChild(s);})();
+(function(){if(window.__ktbAnalytics)return;var s=document.createElement('script');s.defer=true;s.src='/assets/ktb-analytics.js?v=20261225a';document.head.appendChild(s);})();
 
 (function(){if(window.__ktbShare)return;var s=document.createElement('script');s.defer=true;s.src='/assets/ktb-share.js?v=20261225a';document.head.appendChild(s);})();

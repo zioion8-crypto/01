@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
-    "updated": "2026-12-24",
-    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 24 Dec: the issue turned over — Thursday 24 December has no regular closure among the checked 109, so all 109 are open; Jamae Guksu in Jeju is back at 09:00 after its Wednesday (closed every Wednesday, next on 30 December). Jongmyo runs timed tours only today (timed-tour day: Monday, Thursday, Friday); Gyeongbokgung 09:00–17:00, National Museum of Korea 09:30–17:30, MMCA Seoul 10:00–18:00, Taejongdae's free shuttle 09:30–17:30 — the N Seoul Tower cable car runs to 24:00 tonight. Tonight is the last night of the temporary taxi stands (23:30–01:00). Tomorrow, Christmas Day 25 December: Jinju-jip closes and six places keep special hours (#40 11:00–20:00, #49 11:00–21:00, #62 11:00–16:00, #67 09:00–17:30, #69 09:00–22:00, #104 06:00–24:00). Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 23rd. Seoul: mostly cloudy, 0/6 °C, no precipitation. The KORAIL strike row retired after its 23 December end date; the strike-off answer stays in the FAQ of /alerts/.",
+    "updated": "2026-12-25",
+    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 25 Dec: Christmas Day — one of the checked 109 closes today, Jinju-jip in Yeouido (closed every Sunday and on public holidays; back Saturday 10:00–19:00); the other 108 are open. Six places keep special Christmas hours (#40 11:00–20:00, #49 11:00–21:00, #62 11:00–16:00, #67 09:00–17:30 last entry 16:30, #69 09:00–22:00, #104 06:00–24:00) and 18 Seoul places publish the day as open. Jongmyo opens on general-viewing hours 09:00–17:30, not on timed tours. Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, the National Museum 09:30–17:30, MMCA Seoul 10:00–18:00, Taejongdae's shuttle 09:30–17:30, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 24th. Seoul: mostly clear, −11/3 °C, no precipitation. Tomorrow, Saturday 26: no closure, and the Gwangalli drone show flies at 19:00 and 21:00.",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-24 04:30 KST"
+    "issueChecked": "2026-12-25 04:37 KST"
   },
   "freshness": {
     "id": "checked",
@@ -405,35 +405,35 @@
     }
   ],
   "weather": {
-    "for": "2026-12-24",
-    "fetched": "2026-12-24T04:29+09:00",
+    "for": "2026-12-25",
+    "fetched": "2026-12-25T04:38+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
-      "date": "2026-12-24",
-      "condition": "Mostly Cloudy",
-      "icon": "☁️",
-      "high": 5,
-      "low": 0,
+      "date": "2026-12-25",
+      "condition": "Mostly Clear",
+      "icon": "🌤",
+      "high": 3,
+      "low": -11,
       "word": {
-        "en": "mostly cloudy",
-        "ja": "くもり時々晴れ",
-        "tw": "多雲",
-        "cn": "多云",
-        "es": "mayormente nublado"
+        "en": "mostly clear",
+        "ja": "おおむね晴れ",
+        "tw": "大致晴朗",
+        "cn": "大致晴朗",
+        "es": "mayormente despejado"
       }
     },
     "tomorrow": {
-      "date": "2026-12-25",
-      "condition": "Partly Cloudy",
-      "icon": "⛅",
-      "high": 2,
-      "low": -10,
+      "date": "2026-12-26",
+      "condition": "Clear",
+      "icon": "☀️",
+      "high": -7,
+      "low": -14,
       "word": {
-        "en": "partly cloudy",
-        "ja": "晴れ時々くもり",
-        "tw": "多雲時晴",
-        "cn": "多云间晴",
-        "es": "parcialmente nublado"
+        "en": "clear",
+        "ja": "晴れ",
+        "tw": "晴",
+        "cn": "晴",
+        "es": "despejado"
       }
     }
   }
