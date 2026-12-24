@@ -46,8 +46,8 @@
     var el = document.createElement('div');
     el.textContent = msg;
     el.setAttribute('role', 'status');
-    el.style.cssText = 'position:fixed;left:50%;bottom:84px;transform:translateX(-50%);z-index:9999;' +
-      'background:#2b2118;color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;box-shadow:0 4px 16px rgba(0,0,0,.25)';
+    el.style.cssText = 'position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:9999;pointer-events:none;' +
+      'height:32px;line-height:32px;background:#2b2118;color:#fff;padding:0 16px;border-radius:999px;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.25)';
     document.body.appendChild(el);
     setTimeout(function () { el.remove(); }, 2400);
   }
@@ -85,8 +85,14 @@
     b.setAttribute('data-ktb-share', '');
     b.setAttribute('data-placement', placement);
     if (area) b.setAttribute('data-area', area);
-    b.style.cssText = 'display:inline-flex;align-items:center;gap:6px;margin:10px 0;padding:12px 20px;' +
-      'border:0;border-radius:999px;background:#f0643c;color:#fff;font-weight:700;font-size:15px;cursor:pointer;min-height:44px';
+    if (placement === 'near') {
+      /* 800 P1: compact inline share so the first affiliate card stays above the fold */
+      b.style.cssText = 'display:flex;width:fit-content;align-items:center;gap:4px;margin:6px 0 6px auto;padding:0 12px;' +
+        'border:1px solid #f0643c;border-radius:999px;background:#fff;color:#c2410c;font-weight:700;font-size:13px;cursor:pointer;height:36px;min-height:36px';
+    } else {
+      b.style.cssText = 'display:inline-flex;align-items:center;gap:6px;margin:10px 0;padding:12px 20px;' +
+        'border:0;border-radius:999px;background:#f0643c;color:#fff;font-weight:700;font-size:15px;cursor:pointer;min-height:44px';
+    }
     return b;
   }
 
@@ -171,6 +177,17 @@
       }, true);
       var verdict = document.getElementById('verdict');
       if (verdict && verdict.parentNode) verdict.parentNode.insertBefore(cb, verdict.nextSibling); else document.body.appendChild(cb);
+    }
+    /* 800 P1/P2: booking/shop share stays Secondary so affiliate CTAs keep
+       the Primary fill; shop keeps bottom clearance for the last card. */
+    if (/\/hub\/(booking|shop)\//.test(path)) {
+      document.querySelectorAll('[data-ktb-share]').forEach(function (el) {
+        el.style.background = '#fff';
+        el.style.color = '#c2410c';
+        el.style.border = '1px solid #f0643c';
+        el.style.boxShadow = 'none';
+      });
+      if (/\/hub\/shop\//.test(path)) document.body.style.paddingBottom = '72px';
     }
     bind(document);
   }

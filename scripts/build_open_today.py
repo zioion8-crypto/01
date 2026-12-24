@@ -179,6 +179,7 @@ for lg,cfg in L.items():
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(cfg['title'])}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canon}">
+<meta property="og:title" content="{esc(cfg['title'])}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-{lg}-1200x630.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(cfg['title'])}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://koreatravelbible.com/assets/og/ktb-og-{lg}-1200x630.png">
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-LZJCQWM2YS');</script><link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
