@@ -18,11 +18,11 @@
   var lp = lang === 'en' || lang === 'cn' ? '' : '/' + lang;
   var toolBase = lang === 'cn' ? 'https://cn.koreatravelbible.com' : lp;
   var L = {
-    en: { title: 'My 3-Day Seoul Trip', shared: 'Shared route', days: '{d} days · {n} places', clone: 'Save & apply to my plan', merge: 'Add & merge', fresh: 'Start fresh with this route', cur: 'You have {a} saved · {o} overlap → merge {m} / fresh {f}', done: 'Saved to your plan.', undo: 'Undo', share: 'Share this route', copied: 'Link copied', bad: 'This link could not be read.', board: 'See the 109-place live board', closed: 'Closed today in this route: {list}', src: 'Source: {src}', kit: 'Tools & kit that travel with this route', shareMine: 'Share my saved route', day: 'Day {n}' },
-    ja: { title: '私のソウル3日間コース', shared: '共有されたコース', days: '{d}日間 · {n}か所', clone: '自分の予定に保存・適用', merge: '追加して合体', fresh: 'このコースで新規開始', cur: '保存済み{a}か所 · 重複{o} → 合体{m} / 新規{f}', done: '予定に保存しました。', undo: '元に戻す', share: 'このコースを共有', copied: 'リンクをコピーしました', bad: 'このリンクは読み取れませんでした。', board: '109か所ライブ表を見る', closed: 'このコースで本日休業：{list}', src: '出典：{src}', kit: 'このコースについてくる道具・準備物', shareMine: '保存したコースを共有', day: 'Day {n}' },
-    tw: { title: '我的首爾3天2夜路線', shared: '分享的路線', days: '{d} 天 · {n} 處', clone: '儲存並套用到我的行程', merge: '加入合併', fresh: '用這條路線重新開始', cur: '已儲存 {a} 處 · 重疊 {o} → 合併 {m} / 重新 {f}', done: '已儲存到你的行程。', undo: '復原', share: '分享這條路線', copied: '已複製連結', bad: '無法讀取這個連結。', board: '看109處即時表', closed: '這條路線今天休息：{list}', src: '來源：{src}', kit: '跟著這條路線走的工具與準備物', shareMine: '分享我儲存的路線', day: 'Day {n}' },
-    cn: { title: '我的首尔3天2夜路线', shared: '分享的路线', days: '{d} 天 · {n} 处', clone: '保存并应用到我的行程', merge: '加入合并', fresh: '用这条路线重新开始', cur: '已保存 {a} 处 · 重叠 {o} → 合并 {m} / 重新 {f}', done: '已保存到你的行程。', undo: '撤销', share: '分享这条路线', copied: '已复制链接', bad: '无法读取这个链接。', board: '看109处实时表', closed: '这条路线今天休息：{list}', src: '来源：{src}', kit: '跟着这条路线走的工具与准备物', shareMine: '分享我保存的路线', day: 'Day {n}' },
-    es: { title: 'Mi viaje de 3 días a Seúl', shared: 'Ruta compartida', days: '{d} días · {n} lugares', clone: 'Guardar y aplicar a mi plan', merge: 'Añadir y fusionar', fresh: 'Empezar de nuevo con esta ruta', cur: 'Tienes {a} guardados · {o} repetidos → fusionar {m} / nuevo {f}', done: 'Guardado en tu plan.', undo: 'Deshacer', share: 'Compartir esta ruta', copied: 'Enlace copiado', bad: 'No se pudo leer este enlace.', board: 'Ver el tablero en vivo de 109 lugares', closed: 'Cerrado hoy en esta ruta: {list}', src: 'Fuente: {src}', kit: 'Herramientas y kit que viajan con esta ruta', shareMine: 'Compartir mi ruta guardada', day: 'Día {n}' }
+    en: { title: 'My 3-Day Seoul Trip', shared: 'Route sent by your travel buddy', days: '{d} days · {n} places', clone: 'Save & apply to my plan', merge: 'Add & merge', fresh: 'Start fresh with this route', cur: 'You have {a} saved · {o} overlap → merge {m} / fresh {f}', done: 'Saved to your plan.', undo: 'Undo', share: 'Share this route', copied: 'Link copied', bad: 'This link could not be read.', board: 'See the 109-place live board', closed: 'Closed today in this route: {list}', src: 'Source: {src}', kit: 'Tools & kit that travel with this route', shareMine: 'Share my saved route', day: 'Day {n}' },
+    ja: { title: '私のソウル3日間コース', shared: '同行者が送ったコース', days: '{d}日間 · {n}か所', clone: '自分の予定に保存・適用', merge: '追加して合体', fresh: 'このコースで新規開始', cur: '保存済み{a}か所 · 重複{o} → 合体{m} / 新規{f}', done: '予定に保存しました。', undo: '元に戻す', share: 'このコースを共有', copied: 'リンクをコピーしました', bad: 'このリンクは読み取れませんでした。', board: '109か所ライブ表を見る', closed: 'このコースで本日休業：{list}', src: '出典：{src}', kit: 'このコースについてくる道具・準備物', shareMine: '保存したコースを共有', day: 'Day {n}' },
+    tw: { title: '我的首爾3天2夜路線', shared: '同行者傳來的路線', days: '{d} 天 · {n} 處', clone: '儲存並套用到我的行程', merge: '加入合併', fresh: '用這條路線重新開始', cur: '已儲存 {a} 處 · 重疊 {o} → 合併 {m} / 重新 {f}', done: '已儲存到你的行程。', undo: '復原', share: '分享這條路線', copied: '已複製連結', bad: '無法讀取這個連結。', board: '看109處即時表', closed: '這條路線今天休息：{list}', src: '來源：{src}', kit: '跟著這條路線走的工具與準備物', shareMine: '分享我儲存的路線', day: 'Day {n}' },
+    cn: { title: '我的首尔3天2夜路线', shared: '同行者发来的路线', days: '{d} 天 · {n} 处', clone: '保存并应用到我的行程', merge: '加入合并', fresh: '用这条路线重新开始', cur: '已保存 {a} 处 · 重叠 {o} → 合并 {m} / 重新 {f}', done: '已保存到你的行程。', undo: '撤销', share: '分享这条路线', copied: '已复制链接', bad: '无法读取这个链接。', board: '看109处实时表', closed: '这条路线今天休息：{list}', src: '来源：{src}', kit: '跟着这条路线走的工具与准备物', shareMine: '分享我保存的路线', day: 'Day {n}' },
+    es: { title: 'Mi viaje de 3 días a Seúl', shared: 'Ruta enviada por tu acompañante', days: '{d} días · {n} lugares', clone: 'Guardar y aplicar a mi plan', merge: 'Añadir y fusionar', fresh: 'Empezar de nuevo con esta ruta', cur: 'Tienes {a} guardados · {o} repetidos → fusionar {m} / nuevo {f}', done: 'Guardado en tu plan.', undo: 'Deshacer', share: 'Compartir esta ruta', copied: 'Enlace copiado', bad: 'No se pudo leer este enlace.', board: 'Ver el tablero en vivo de 109 lugares', closed: 'Cerrado hoy en esta ruta: {list}', src: 'Fuente: {src}', kit: 'Herramientas y kit que viajan con esta ruta', shareMine: 'Compartir mi ruta guardada', day: 'Día {n}' }
   };
   var BX={en:['Buy & prep','Went to book','Bought ✓ (self-checked)','Prep item','Tools used on this route','Save to my app'],ja:['購入・準備','予約しに行った項目','購入完了 ✓（自己チェック）','準備物','このコースで使った道具','自分のアプリに保存'],tw:['購買·準備','去預訂的項目','已購買 ✓（自行勾選）','準備物','這條路線用過的工具','儲存到我的App'],cn:['购买·准备','去预订的项目','已购买 ✓（自行勾选）','准备物','这条路线用过的工具','保存到我的App'],es:['Compra y preparación','Fuiste a reservar','Comprado ✓ (marcado por ti)','Para preparar','Herramientas usadas en esta ruta','Guardar en mi app']};
   var KITL = {
@@ -54,7 +54,7 @@
       return p;
     } catch (e) { return { bad: true }; }
   }
-  function shareLink(p) { p.l = lang; return (lang === 'cn' ? 'https://cn.koreatravelbible.com' : location.origin + lp) + '/tools/day-route/#r=1.' + b64uEnc(p); }
+  function shareLink(p) { p.l = lang; return (lang === 'cn' ? 'https://cn.koreatravelbible.com' : location.origin + lp) + '/tools/day-route/?utm_source=share&utm_medium=route&utm_campaign=route_share#r=1.' + b64uEnc(p); }
   function doShare(p) {
     var url = shareLink(p), stops = p.d.reduce(function (a, d) { return a + d.length; }, 0);
     function ok(method) { track('route_share', { method: method, days: p.d.length, stops: stops, lang: lang, src: p.src || '' }); }
@@ -103,12 +103,16 @@
         return '<a href="' + esc(KITL[k][1]) + '" data-kit="' + k + '" target="_blank" rel="noopener">' + esc(KITL[k][0]) + '</a>';
       }).join('') + '</div></div>' : '') +
       '<div class="rs-act"><button type="button" class="rs-clone">' + esc(BX[lang][5]) + '</button>' +
-      '<button type="button" class="rs-sub rs-share">' + esc(t('share')) + '</button></div>' +
+      '<button type="button" class="rs-sub rs-share">' + esc(t('share')) + '</button>' +
+      '<button type="button" class="rs-sub rs-share-day">Day 1</button>' +
+      '<button type="button" class="rs-sub rs-share-spot">1 spot</button></div>' +
       '<div class="rs-msg" role="status"></div><small>' + esc(t('src', { src: p.src })) + '</small>');
     box.querySelectorAll('[data-kit]').forEach(function (a) {
       a.addEventListener('click', function () { recordBuy(a.getAttribute('data-kit')); track('route_kit_affiliate_click', { item: a.getAttribute('data-kit'), lang: lang, src: p.src || '' }); });
     });
     box.querySelector('.rs-share').addEventListener('click', function () { doShare(p); });
+    box.querySelector('.rs-share-day').addEventListener('click', function () { doShare({ d: [p.d[0]], k: p.k, b: p.b, u: p.u, t: p.t, src: p.src }); });
+    box.querySelector('.rs-share-spot').addEventListener('click', function () { doShare({ d: [[p.d[0][0]]], k: [], b: [], u: [], t: p.t, src: p.src }); });
     box.querySelector('.rs-clone').addEventListener('click', function () {
       var cur = favs(), uniq = []; flat.forEach(function (n) { if (uniq.indexOf(n) < 0) uniq.push(n); });
       var overlap = uniq.filter(function (n) { return cur.indexOf(n) >= 0; }).length;
