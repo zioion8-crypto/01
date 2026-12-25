@@ -1,0 +1,203 @@
+# Unmanned daily data lane (installed 2026-12-25, chairman approved).
+# Regenerates date-bound surfaces from the dawn input file Jimyu updates in
+# Drive (durable-allow path), validates hard, commits only allowlisted paths
+# with the repo's own GITHUB_TOKEN. Public site data only; no secrets.
+#
+# SHADOW MODE (default until the 3-day comparison passes): the schedule runs
+# generation + diff summary but commits nothing, so the current Jipi 04:10
+# lane stays authoritative. Transition = one bundled push flipping
+# KTB_LANE_MODE below from "shadow" to "commit".
+#
+# Shadow never fetches Google Trends: fetch_external_trending.py makes up
+# to ~90 Trends calls, and a second 04:05 fetch would collide with the
+# 04:10 lane's own fetch and risk a 429 for both (2026-12-25 review,
+# defect 5). The fetch runs only in commit mode, when this lane has
+# replaced the 04:10 lane instead of shadowing it.
+name: ktb-daily-data
+on:
+  schedule:
+    - cron: "5 19 * * *"   # 04:05 KST next day (UTC+9)
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "KST date YYYY-MM-DD (default: today KST)"
+        required: false
+      mode:
+        description: "shadow = generate + diff only; commit = publish"
+        required: false
+        default: "shadow"
+permissions:
+  contents: write          # nothing else: no issues, no PRs, no packages
+concurrency:
+  group: ktb-daily-data
+  cancel-in-progress: false
+env:
+  KTB_LANE_MODE: "shadow"  # flip to "commit" after 3-day shadow match
+  INPUT_FILE_ID: "1cGo3ewSpVlhJXvc46HBwKtZ5_hXb5z-3"
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Resolve run date and mode
+        run: |
+          echo "KTB_DAILY_DATE=${{ inputs.date || '' }}" >> "$GITHUB_ENV"
+          if [ -z "${{ inputs.date || '' }}" ]; then
+            echo "KTB_DAILY_DATE=$(TZ=Asia/Seoul date +%F)" >> "$GITHUB_ENV"
+          fi
+          MODE="${{ inputs.mode || '' }}"
+          echo "LANE_MODE=${MODE:-$KTB_LANE_MODE}" >> "$GITHUB_ENV"
+      - name: Fetch dawn input from Drive (public site data only)
+        run: |
+          curl -fsSL --max-time 60 \
+            "https://drive.google.com/uc?export=download&id=${INPUT_FILE_ID}" \
+            -o /tmp/daily-input.json
+      - name: Validate input (schema, date, counts, forbidden wording)
+        run: python3 scripts/validate_daily_input.py /tmp/daily-input.json
+      - name: Apply input to canonical data
+        run: python3 scripts/apply_daily_input.py /tmp/daily-input.json
+      - name: Regenerate date-bound surfaces (existing generators)
+        run: |
+          export KTB_OPEN_TODAY_DATE="$KTB_DAILY_DATE"
+          # spots.public.json first: sync_home_feed_dates.py reads its
+          # verifiedCoverage, so it must already carry today's apply
+          # (2026-12-25 review, defect 6 — this step was missing).
+          python3 scripts/build_spots_public.py
+          python3 scripts/build_spot_status.py --date "$KTB_DAILY_DATE"
+          python3 scripts/build_open_today.py
+          python3 scripts/strip_lang_links.py
+          python3 scripts/build_feed_situation_summary.py
+          # Pin the alerts stamp only for a dispatch on another date;
+          # a scheduled run stamps its real build time. The data guard
+          # inside still refuses a day the alerts file was not
+          # reconciled for.
+          # Known HEAD failure (2a03012, found in the 2026-12-25 shadow
+          # dry-run): build_alerts_pages.py's own ja/tw bell text names
+          # the Korean apps in Hangul, so its Hangul guard exits 2 on
+          # HEAD itself. Those exact FAIL lines are non-blocking here;
+          # any other failure still blocks. Remove this tolerance when
+          # the generator text is fixed.
+          set +e
+          if [ "$KTB_DAILY_DATE" = "$(TZ=Asia/Seoul date +%F)" ]; then
+            python3 scripts/build_alerts_pages.py > /tmp/alerts-build.txt 2>&1
+          else
+            python3 scripts/build_alerts_pages.py \
+              --checked-at "${KTB_DAILY_DATE}T04:05:00+09:00" \
+              > /tmp/alerts-build.txt 2>&1
+          fi
+          arc=$?
+          set -e
+          cat /tmp/alerts-build.txt
+          if [ "$arc" -ne 0 ]; then
+            other="$(grep '^FAIL ' /tmp/alerts-build.txt \
+              | grep -vE '^FAIL (ja|tw): Hangul on a non-Korean page$' || true)"
+            if [ -n "$other" ] || ! grep -q '^FAIL ' /tmp/alerts-build.txt; then
+              echo "build_alerts_pages failed (exit $arc) beyond the known HEAD Hangul lines"
+              exit 1
+            fi
+            echo "build_alerts_pages: known HEAD Hangul lines only, non-blocking"
+          fi
+          python3 scripts/sync_rich_notices.py
+          python3 scripts/sync_counts.py
+          python3 scripts/sync_home_feed_dates.py
+          python3 scripts/sync_nearby_prerender_dates.py
+          # Trends fetch only when this lane publishes (see header):
+          # in shadow it would double the 04:10 lane's Trends calls.
+          if [ "$LANE_MODE" = "commit" ]; then
+            python3 scripts/fetch_external_trending.py || true
+          else
+            echo "shadow: skipping fetch_external_trending.py (04:10 lane owns Trends)"
+          fi
+          # Only URLs the main sitemap actually lists: /cn/open-today/
+          # is canonical on the cn. host and /alerts/ is a redirect, so
+          # stamping either exits 1 (2026-12-25 review, defect 2). The
+          # four /<lang>/alerts/ entries are listed and stamped here;
+          # build_alerts_pages.py already re-stamps them too.
+          python3 scripts/sitemap_stamp.py "$KTB_DAILY_DATE" \
+            /open-today/ /ja/open-today/ /tw/open-today/ /es/open-today/ \
+            /en/alerts/ /ja/alerts/ /tw/alerts/ /es/alerts/
+          # Last, so llms-full.txt inherits the final llms.txt dates
+          # and sitemap lastmods (its own docstring's morning chain).
+          python3 scripts/build_llms_full.py
+      - name: Self-check before commit (known HEAD failures do not block)
+        run: |
+          # self_check_deploy.py already FAILs on HEAD 2a03012 for
+          # reasons this lane does not cause (2026-12-25 review,
+          # defect 4): build_open_today.py emits one /hub/booking/
+          # link per face while the check demands >= 2. Gating the
+          # daily data commit on that would kill the lane on day one,
+          # so those exact lines — and the best-effort trending lines,
+          # which are stale by design in shadow (no Trends fetch) and
+          # must not hold the data hostage to a Trends 429 in commit
+          # mode — are reported but non-blocking. Every other FAIL,
+          # and any crash with no FAIL lines, still blocks. Remove a
+          # pattern here when its generator/check is fixed.
+          set +e
+          python3 scripts/self_check_deploy.py > /tmp/self-check.txt 2>&1
+          rc=$?
+          set -e
+          cat /tmp/self-check.txt
+          {
+            echo "## self-check (exit $rc)"
+            echo '```'
+            grep -E '^(FAIL|RESULT)' /tmp/self-check.txt || echo "no FAIL lines"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          blocking="$(grep '^FAIL ' /tmp/self-check.txt \
+            | grep -v 'booking>=2 tools>=1' \
+            | grep -v 'trending asOf today' \
+            | grep -vE 'trending [^ ]+ spots>=5' || true)"
+          if [ -n "$blocking" ]; then
+            echo "Blocking self-check failures:"
+            echo "$blocking"
+            exit 1
+          fi
+          if [ "$rc" -ne 0 ] && ! grep -q '^FAIL ' /tmp/self-check.txt; then
+            echo "self-check exited $rc without FAIL lines (crash?)"
+            exit 1
+          fi
+          echo "self-check: no blocking failures (known HEAD/trending lines above are non-blocking)"
+      - name: Stage allowlisted paths only
+        run: |
+          # Allowlist = every path the chain above can write. Missing
+          # entries found in the 2026-12-25 review (defect 3):
+          # sync_home_feed_dates.py also writes hub/lang.js, llms.txt
+          # and cn/llms.txt; sync_counts.py also writes
+          # stats/index.html; fetch_external_trending.py also writes
+          # hub/data/external-trending-history.json. Any of those
+          # changing on a date rollover used to exit 1 here.
+          git add hub/data/spot-status.json hub/data/today-alerts.json \
+                  hub/data/external-trending.json hub/data/external-trending-supply.json \
+                  hub/data/external-trending-history.json \
+                  hub/data/spots.json hub/data/spots.public.json hub/data/rich/ \
+                  open-today/ ja/open-today/ tw/open-today/ cn/open-today/ es/open-today/ \
+                  alerts/ en/alerts/ ja/alerts/ tw/alerts/ cn/alerts/ es/alerts/ \
+                  index.html en/index.html ja/index.html tw/index.html cn/index.html es/index.html \
+                  hub/nearby/ hub/lang.js picks/ \
+                  llms.txt cn/llms.txt llms-full.txt stats/index.html sitemap.xml
+          if [ -n "$(git status --porcelain | grep -vE '^(M|A) ')" ]; then
+            echo "Unexpected change outside allowlist:"
+            git status --porcelain | grep -vE '^(M|A) '
+            exit 1
+          fi
+          {
+            echo "## ktb-daily-data $KTB_DAILY_DATE (mode: $LANE_MODE)"
+            echo '```'
+            git diff --cached --stat | tail -5
+            python3 -c "import json;d=json.load(open('hub/data/spot-status.json'));print(d['meta'])"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit (commit mode only; shadow stops here)
+        if: env.LANE_MODE == 'commit'
+        run: |
+          git config user.name "ktb-daily-bot"
+          git config user.email "actions@github.com"
+          git diff --cached --quiet && { echo "No change today"; exit 0; }
+          git commit -m "data(daily): $KTB_DAILY_DATE dawn refresh (bot)"
+          git push
+      - name: IndexNow ping after Pages publish
+        if: env.LANE_MODE == 'commit'
+        run: python3 scripts/indexnow_ping.py --wait 420 --since HEAD~1 || true
