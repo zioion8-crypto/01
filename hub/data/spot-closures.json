@@ -1,25 +1,25 @@
 {
  "meta": {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "title": "Closing days the operator publishes — the input to the /hub/nearby/ date filter",
   "rule": "Only a day the operator itself writes down goes in this file. A place with no entry keeps its hours in the pack, and the card says nothing rather than guessing. 'w' is the weekday the place closes (0 Sunday … 6 Saturday), 'nth' narrows that to the 1st/3rd/5th weekday of the month, 'hol' lists the holidays it closes on ('ph' = any public holiday), 'shift' follows the palace rule: when the closing day falls on a public holiday the palace opens and the next non-holiday becomes the closing day.",
   "sources": {
-   "palaces": "Royal Palaces and Tombs Center (royal.khs.go.kr), viewing hours, checked 2026-12-25",
-   "leeum": "Leeum Museum of Art, visit page (leeumhoam.org), checked 2026-12-25",
-   "mmca": "MMCA Seoul, viewing information (mmca.go.kr), checked 2026-12-25",
-   "nmok": "National Museum of Korea closure notice carried in spots.json #66, checked 2026-12-25",
-   "manjanggul": "Jeju Special Self-Governing Province, World Heritage Division (jeju.go.kr), checked 2026-12-25",
-   "jagalchi": "Busan Facilities Corporation / Visit Busan market detail, checked 2026-12-25",
+   "palaces": "Royal Palaces and Tombs Center (royal.khs.go.kr), viewing hours, checked 2026-12-26",
+   "leeum": "Leeum Museum of Art, visit page (leeumhoam.org), checked 2026-12-26",
+   "mmca": "MMCA Seoul, viewing information (mmca.go.kr), checked 2026-12-26",
+   "nmok": "National Museum of Korea closure notice carried in spots.json #66, checked 2026-12-26",
+   "manjanggul": "Jeju Special Self-Governing Province, World Heritage Division (jeju.go.kr), checked 2026-12-26",
+   "jagalchi": "Busan Facilities Corporation / Visit Busan market detail, checked 2026-12-26",
    "namdaemun": "Visit Seoul market page (updated 2026-11-20), carried on the day-1 route",
    "kyoja": "Visit Seoul listing (updated 2026-04-30), carried on the day-1 route",
    "holidays": "Public holidays: 관공서의 공휴일에 관한 규정 (Presidential Decree 36290) and the 2027 calendar released by the Korea AeroSpace Administration, 2026-06-29",
-   "ddp": "Dongdaemun Design Plaza operating information (ddp.or.kr), checked 2026-12-25",
-   "kyobo": "Visit Seoul listing (updated 2026-10-31) and store.kyobobook.co.kr, checked 2026-12-25",
-   "jamae": "Jamae Guksu, Jeju — Visit Jeju detail (CNTS_200000000012575, closed every Wednesday, 09:00-18:00, break 14:30-16:10) and jejumap.kr, checked 2026-12-25",
-   "tongin": "Tongin Market, Seoul — the market's operating notice carried in spots.json #62 (the dosirak lunchbox cafe shuts every Monday; the whole market shuts on the third Sunday), checked 2026-12-25",
-   "kakao": "Kakao Map place panel — the weekday closing the business lists on its own place page (place.map.kakao.com, e.g. #38 659317471), checked 2026-12-25"
+   "ddp": "Dongdaemun Design Plaza operating information (ddp.or.kr), checked 2026-12-26",
+   "kyobo": "Visit Seoul listing (updated 2026-10-31) and store.kyobobook.co.kr, checked 2026-12-26",
+   "jamae": "Jamae Guksu, Jeju — Visit Jeju detail (CNTS_200000000012575, closed every Wednesday, 09:00-18:00, break 14:30-16:10) and jejumap.kr, checked 2026-12-26",
+   "tongin": "Tongin Market, Seoul — the market's operating notice carried in spots.json #62 (the dosirak lunchbox cafe shuts every Monday; the whole market shuts on the third Sunday), checked 2026-12-26",
+   "kakao": "Kakao Map place panel — the weekday closing the business lists on its own place page (place.map.kakao.com, e.g. #38 659317471), checked 2026-12-26"
   },
-  "holidayWindow": "2026-12-25 ~ 2027-03-25 (the range the date picker offers)"
+  "holidayWindow": "2026-12-26 ~ 2027-03-26 (the range the date picker offers)"
  },
  "holidays": [
   {

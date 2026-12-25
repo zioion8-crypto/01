@@ -436,7 +436,7 @@ const CN_PAGES = [
   /* 2026-12-21 (769): zh-Hans tool editions at /tools/<slug>/ on this host. */
   { path: '/tools/arrival-checklist/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/day-route/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/tools/order-card/', lastmod: '2026-12-25', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/order-card/', lastmod: '2026-12-26', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/seoul-transit-map/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/subway-cost-calc/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];

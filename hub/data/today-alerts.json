@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
-    "updated": "2026-12-25",
-    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 25 Dec: Christmas Day — one of the checked 109 closes today, Jinju-jip in Yeouido (closed every Sunday and on public holidays; back Saturday 10:00–19:00); the other 108 are open. Six places keep special Christmas hours (#40 11:00–20:00, #49 11:00–21:00, #62 11:00–16:00, #67 09:00–17:30 last entry 16:30, #69 09:00–22:00, #104 06:00–24:00) and 18 Seoul places publish the day as open. Jongmyo opens on general-viewing hours 09:00–17:30, not on timed tours. Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, the National Museum 09:30–17:30, MMCA Seoul 10:00–18:00, Taejongdae's shuttle 09:30–17:30, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 24th. Seoul: mostly clear, −11/3 °C, no precipitation. Tomorrow, Saturday 26: no closure, and the Gwangalli drone show flies at 19:00 and 21:00.",
+    "updated": "2026-12-26",
+    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 26 Dec: Saturday 26 December has no regular closure among the checked 109, so all 109 are open — Jinju-jip is back at 10:00–19:00 after Christmas Day (closed tomorrow, Sunday). The Gwangalli drone show flies tonight at 19:00 and 21:00 (1,100 drones, Santa and Friends); the National Museum of Korea opens 09:30–21:00 for its Saturday night opening and MMCA Seoul 10:00–21:00 on the museum's own Saturday hours (the top Kakao match for MMCA is a different place — its 10:30–18:30 is not used). Jongmyo runs general-viewing hours 09:00–17:30 (last entry 16:30), Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00, Taejongdae's shuttle 09:30–17:30. The DDP media-facade extension to 23:00 ends tonight. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 25th. Seoul: clear, −13/−6 °C, no precipitation; Sunday brings a chance of snow. Tomorrow, Sunday 27: seven places close (#1, #10, #38, #39, #49, #53, #102). New Year's Day 1 January: #13, #53, #66, #78 and #81 close. The Christmas Day row retired after its 25 December end date.",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-25 04:37 KST"
+    "issueChecked": "2026-12-26 04:23 KST"
   },
   "freshness": {
     "id": "checked",
@@ -100,56 +100,6 @@
         "tw": "官方入口網站 12 月 14 日 21:30（韓國時間）起維護（時間可能變動），2027 年 1 月 6 日重開。在那之前落地的人要在機上或機場填寫紙本入境申報表：帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或居留卡的人兩種表格都不需要；SES 自動通關登錄者通常也不需要，但被引導到人工櫃檯或新登錄後的首次入境要填紙本。K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免不變。",
         "cn": "官方网站 12 月 14 日 21:30（韩国时间）起维护（时间可能变动），2027 年 1 月 6 日重开。在那之前落地的人要在机上或机场填写纸本入境申报表：带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或居留卡的人两种表格都不需要；SES 自动通关登记者通常也不需要，但被引导到人工柜台或新登记后的首次入境要填纸本。K-ETA 制度与到 2027 年 12 月 31 日的临时豁免不变。",
         "es": "El portal oficial cerró por mantenimiento a las 21:30 del 14 de diciembre (hora de Corea; el horario puede variar) y reabre el 6 de enero de 2027. Si aterrizas antes, rellena la tarjeta en papel en el avión o en el aeropuerto: bolígrafo, dirección del alojamiento en coreano o inglés, y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen de ambos formularios; el registro SES suele eximir también, pero se rellena el papel si te envían a una ventanilla atendida o en la primera entrada con un registro nuevo. La K-ETA y la exención hasta el 31 de diciembre de 2027 no cambian."
-      },
-      "spotNo": null
-    },
-    {
-      "id": "christmas-day-seoul-2026-12-25",
-      "priority": 2,
-      "from": "2026-12-15",
-      "to": "2026-12-26",
-      "href": {
-        "en": "/near/seoul/seoul-open-christmas/",
-        "ja": "/ja/near/seoul/seoul-open-christmas/",
-        "tw": "/tw/near/seoul/seoul-open-christmas/",
-        "cn": "/cn/near/seoul/seoul-open-christmas/",
-        "es": "/es/near/seoul/seoul-open-christmas/"
-      },
-      "linkText": {
-        "en": "what is open on 25 Dec",
-        "ja": "12/25に開いている場所",
-        "tw": "12/25 有開的地點",
-        "cn": "12/25 开放的地点",
-        "es": "qué abre el 25 dic"
-      },
-      "source": "hub/data/holiday-open.json — the operator-published holiday status (palace rule from royal.khs.go.kr, checked 2026-12-09; each other place from its own notice) rendered into /near/seoul/seoul-open-christmas/ and its four language twins, all stamped checked 2026-12-19 by the 04:10 KST place pass. The page lists 18 Seoul places that publish 25 Dec 2026 as an opening day, and one place in the checked list, #53 Jinju-jip, lists 25 Dec as a closing day (its Kakao place panel, place.map.kakao.com/8094563, re-read 2026-12-19; added to the closing-day ledger and holiday-open.json the same morning).",
-      "when": {
-        "en": "25 Dec",
-        "ja": "12/25",
-        "tw": "12/25",
-        "cn": "12/25",
-        "es": "25 dic"
-      },
-      "brief": {
-        "en": "Christmas Day in Seoul · 18 places open",
-        "ja": "ソウルのクリスマス・18か所が営業",
-        "tw": "首爾聖誕節・18 處開放",
-        "cn": "首尔圣诞节 · 18 处开放",
-        "es": "Navidad en Seúl · 18 lugares abiertos"
-      },
-      "title": {
-        "en": "Christmas Day in Seoul: 18 places publish 25 December as an open day",
-        "ja": "ソウルのクリスマス：12月25日を営業日と公表している18か所",
-        "tw": "首爾聖誕節：18 處把 12/25 公告為營業日",
-        "cn": "首尔圣诞节：18 处把 12/25 公告为营业日",
-        "es": "Navidad en Seúl: 18 lugares publican el 25 de diciembre como día abierto"
-      },
-      "text": {
-        "en": "The palaces open on the palace rule and the markets and shops on their own notice, and one place in the checked list, Jinju-jip, lists 25 December 2026 as a closing day. Hours, the queue and how to pay are on each card — the Christmas list is free and needs no account.",
-        "ja": "宮殿は宮殿ルール、市場や店は各店の告知どおりに営業し、確認済み109か所のうち晋州家1か所が12月25日を休業日としています。営業時間・待ち時間・支払い方法は各カードにあります。クリスマス一覧は無料で登録も不要です。",
-        "tw": "宮殿依宮殿規則開放，市場與店家依各自公告營業；已核對的 109 處中，有 1 處（晉州家）把 2026 年 12 月 25 日列為公休日。營業時間、排隊與付款方式都在各卡片上，聖誕清單免費、不用註冊。",
-        "cn": "宫殿按宫殿规则开放，市场和店家按各自公告营业；已核对的 109 处中，有 1 处（晋州家）把 2026 年 12 月 25 日列为公休日。营业时间、排队和付款方式都在各卡片上，圣诞清单免费、不用注册。",
-        "es": "Los palacios abren por la regla de palacios y los mercados y tiendas por su propio aviso, y uno de los 109 lugares comprobados, Jinju-jip, marca el 25 de diciembre de 2026 como día de cierre. El horario, la cola y cómo pagar están en cada tarjeta; la lista de Navidad es gratis y sin cuenta."
       },
       "spotNo": null
     },
@@ -405,35 +355,35 @@
     }
   ],
   "weather": {
-    "for": "2026-12-25",
-    "fetched": "2026-12-25T04:38+09:00",
+    "for": "2026-12-26",
+    "fetched": "2026-12-26T04:22+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
-      "date": "2026-12-25",
-      "condition": "Mostly Clear",
-      "icon": "🌤",
-      "high": 3,
-      "low": -11,
-      "word": {
-        "en": "mostly clear",
-        "ja": "おおむね晴れ",
-        "tw": "大致晴朗",
-        "cn": "大致晴朗",
-        "es": "mayormente despejado"
-      }
-    },
-    "tomorrow": {
       "date": "2026-12-26",
       "condition": "Clear",
       "icon": "☀️",
-      "high": -7,
-      "low": -14,
+      "high": -6,
+      "low": -13,
       "word": {
         "en": "clear",
         "ja": "晴れ",
         "tw": "晴",
         "cn": "晴",
         "es": "despejado"
+      }
+    },
+    "tomorrow": {
+      "date": "2026-12-27",
+      "condition": "Snow",
+      "icon": "❄️",
+      "high": -2,
+      "low": -11,
+      "word": {
+        "en": "snow",
+        "ja": "雪",
+        "tw": "雪",
+        "cn": "雪",
+        "es": "nieve"
       }
     }
   }
