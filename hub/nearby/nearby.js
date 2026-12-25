@@ -696,6 +696,12 @@
     var flag = p.get('flag');
     if (flag === 'rain' || flag === 'night') st.flag = flag;
     if (p.get('saved') === '1') { st.savedOnly = true; paintSaved(); }
+    var grp = p.get('grp');
+    if (grp) {
+      var foundCity = '';
+      Object.keys(st.groups).forEach(function (c) { if (st.groups[c][grp]) foundCity = c; });
+      if (foundCity) { st.city = foundCity; el.city.value = foundCity; st.grp = grp; buildAreas(); el.area.value = grp; }
+    }
     var q = p.get('q');
     if (q) { st.q = q.trim().toLowerCase(); el.q.value = q; }
     paintFlag();
@@ -738,6 +744,7 @@
       loadRich: loadRich,
       state: openState(s.no, seoulNow()),
       sameArea: areaNos,
+      areaHref: location.pathname + '?grp=' + encodeURIComponent(s.grp),
       onFav: function (no, on) {
         if (on) st.favs[no] = true; else delete st.favs[no];
         var b = el.list && el.list.querySelector('.fav[data-no="' + no + '"]');

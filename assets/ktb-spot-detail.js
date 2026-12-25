@@ -494,7 +494,7 @@
     var area = curOpts.groupName || s.grp || '';
     return '<section class="ds-sd-feedsec"><h3>' + esc(T2('feedT')) + '</h3>' +
       '<div class="ds-sd-feed">' + cards + '</div>' +
-      (area ? '<a class="ds-sd-feedall" href="/hub/nearby/">' + esc(T2('feedAll', { n: nos.length })) + '</a>' : '') +
+      (area ? '<a class="ds-sd-feedall" href="' + esc(curOpts.areaHref || '/hub/nearby/') + '">' + esc(T2('feedAll', { n: nos.length })) + '</a>' : '') +
       '</section>';
   }
 

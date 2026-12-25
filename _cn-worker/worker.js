@@ -442,6 +442,7 @@ const CN_PAGES = [
 ];
 
 const LANG_PATH = {
+  '/cheat-sheet/': { en: '/cheat-sheet/', 'zh-Hans': '/cheat-sheet/', es: '/es/cheat-sheet/' },
   '/': { en: '/en/', ja: '/ja/', 'zh-Hant': '/tw/', 'zh-Hans': '/', es: '/es/' },
   '/hub/nearby/cn/': {
     en: '/hub/nearby/',

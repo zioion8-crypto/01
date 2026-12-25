@@ -115,7 +115,7 @@ PAGES = [
                     ('Last trains', 'express 22:48, all-stop 23:38 — after that a night bus or a taxi'),
                     ('Card note', 'the Climate Card cannot be used to board at Incheon T1 or T2'),
                 ],
-                'link': ('/tools/subway-cost-calc/?lang=en', 'Airport to your hotel: time and fare ↗'),
+                'link': ('/tools/subway-cost-calc/?lang=en', 'Airport transit fare calculator ↗'),
             },
             {
                 'n': '5', 'h': 'Google Maps will not give you directions here',
@@ -252,7 +252,7 @@ PAGES = [
                     '地図の文字が同じ言葉になります。場所カードからコピーすれば、'
                     'お店までのラスト300mも迷わず着けます。',
                 ],
-                'link': ('/hub/nearby/?lang=ja', '無料109か所マップ・第一天ルート（韓国語名つき）↗'),
+                'link': ('/hub/nearby/?lang=ja', '無料109か所マップ・初日のルート（韓国語名つき）↗'),
             },
         ],
         'cal': {

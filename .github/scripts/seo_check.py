@@ -95,7 +95,7 @@ STALE_DATASET_COPY = (
 # Ordinary URLs that must stay out of every hreflang cluster. The cheat sheet is a
 # standalone page in Simplified Chinese, not the zh-Hans entry of the language roots, so
 # declaring it as an alternate (the 2026-11-27 GSC conflict) would split the signals again.
-CLUSTER_EXCLUDED = ("/cheat-sheet/",)
+CLUSTER_EXCLUDED = ()  # 824: cheat-sheet is a formal EN/ES/CN cluster since 819 (b6cd0c2)
 
 # A link a crawler can follow must be a URL, not a line of copy. The 2026-12-06 crawl
 # produced five 404s of this shape (GSC, reported 2026-12-11): /ja/￼￼写真,

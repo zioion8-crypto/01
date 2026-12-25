@@ -1131,7 +1131,8 @@ function spotDeepLink(){
         var s = (d.spots || []).filter(function(x){ return x.no === no; })[0];
         if (!s) return;
         var kr = s.kr || "";
-        if (kr && destEl && !destEl.value) destEl.value = kr;
+        /* 824 P-09: taxi card takes the Korean street address (addrKo, 109/109) first */
+        if (destEl && !destEl.value && (s.addrKo || kr)) { destEl.value = s.addrKo || kr; destIsAddr = !!s.addrKo; }
         show(kr || nm);
         paintQuick();
       })

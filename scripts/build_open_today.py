@@ -154,13 +154,15 @@ def loc_out(v,lg):
  if lg=='cn' and isinstance(v,str):
   return v.replace('公休日','休息日').replace('營業狀態','营业状态').replace('一人用餐','一个人吃饭')
  return v
+SOLO_LBL={'en':('Fine for one','Better for 2+','Not confirmed'),'ja':('一人でもOK','2人以上がおすすめ','未確認'),'tw':('可1人用餐','建議2人以上','資訊確認中'),'cn':('可1人用餐','建议2人以上','信息确认中'),'es':('Bien para uno','Mejor para 2+','Sin confirmar')}
 counts=Counter(status_on(s,today) for s in spots); tom_closed=[s for s in spots if status_on(s,tomorrow)=='closed']
 for lg,cfg in L.items():
  rows=[]
  for s in spots:
   r=rich[s['no']]; name=s.get(cfg['name']) or s['en']
-  solo=field(r.get('soloDining'),lg)
-  if s['no']==29:solo=''  # 돔베돈 solo unconfirmed: never label possible
+  _sd=r.get('soloDining') or {}
+  solo=SOLO_LBL[lg][0] if _sd.get('ok') is True else (SOLO_LBL[lg][1] if _sd.get('ok') is False else SOLO_LBL[lg][2])
+  if s['no']==29:solo=SOLO_LBL[lg][2]  # 돔베돈 solo unconfirmed: never label possible
   nearby=r.get('nearbyNos') or [x['no'] for x in spots if x['grp']==s['grp'] and x['no']!=s['no']][:3]
   near=' · '.join(f'<a href="#spot-{n}">{esc(next(x.get(cfg["name"]) or x["en"] for x in spots if x["no"]==n))}</a>' for n in nearby[:3])
   tags=f"{s['city']} {s['grp']} {s.get('area','')} {s['kr']} {s['en']}"
@@ -210,6 +212,7 @@ for lg,cfg in L.items():
 {_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
 <p><a href="/stats/">{esc(X[lg]['stats'])}</a> · <a href="{X[lg]['nb']}">{esc(X[lg]['nbl'])}</a> · <a href="{_bk}">{esc(CTA[lg]['book'])}</a></p>
 <script>document.getElementById('q').addEventListener('input',function(e){{var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){{r.style.display=r.dataset.search.includes(q)?'':'none'}})}});</script>
+<script>(function(){{var d=new URLSearchParams(location.search).get('day');if(!d)return;var days=['sun','mon','tue','wed','thu','fri','sat'];var i=days.indexOf(d.toLowerCase().slice(0,3));if(i<0)return;var wd=new Intl.DateTimeFormat('en-US',{{timeZone:'Asia/Seoul',weekday:'short'}}).format(new Date()).toLowerCase();var today=days.indexOf(wd);var col=i===today?3:(i===(today+1)%7?4:0);var t=document.querySelector('table');if(!t)return;t.setAttribute('data-day-selected',days[i]);if(col){{t.querySelectorAll('tr').forEach(function(r){{var c=r.children[col-1];if(c){{c.style.background='#ffe9d6';c.style.fontWeight='700';}}}});}}}})();</script>
 </body></html>'''
  out=os.path.join(ROOT,cfg['path'],'index.html');os.makedirs(os.path.dirname(out),exist_ok=True)
  open(out,'w',encoding='utf-8').write(page)

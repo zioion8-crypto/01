@@ -681,7 +681,7 @@ PAGES['en'] = {
     'free': [
         ("Tonight's route, stop by stop", L('en', 'dayroute')),
         ('The subway map with fares', L('en', 'transit')),
-        ('Airport to your hotel: time and fare', L('en', 'calc')),
+        ('Airport transit fare calculator', L('en', 'calc')),
         ('Where Seoul stays open at night', L('en', 'night')),
         ('What is open near you now — 109 verified places', L('en', 'nearby')),
     ],
