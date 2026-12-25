@@ -115,6 +115,15 @@
   }
 
   function autoInject() {
+    /* B0: open-today / alerts — these surfaces carry no ktb-install loader,
+       so they load this module directly; one share button under the heading. */
+    if (/\/(open-today|alerts)\//.test(path) && !document.querySelector('[data-ktb-share]')) {
+      var hh = document.querySelector('h1');
+      if (hh) {
+        var placement = /\/open-today\//.test(path) ? 'open_today' : 'alerts';
+        hh.parentNode.insertBefore(makeButton(placement, ''), hh.nextSibling);
+      }
+    }
     /* B: /near/ 280 surfaces — one share button under the first heading. */
     if (/\/near\//.test(path) && !document.querySelector('[data-ktb-share]')) {
       var h = document.querySelector('h1');
