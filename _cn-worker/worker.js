@@ -133,6 +133,10 @@ function isRootPath(p) {
 
 function originCandidates(p) {
   if (p === '/' || p === '/index.html') return ['/cn/'];
+  // 818: the G2N Transfer Chinese edition is a static page of its own at
+  // origin /cn/tools/map-bridge/ (script-free), so this host must serve it
+  // instead of the shared English /tools/map-bridge/.
+  if (p === '/tools/map-bridge/' || p === '/tools/map-bridge') return ['/cn/tools/map-bridge/'];
   if (isRootPath(p)) return [p, '/cn' + p];
   return ['/cn' + p, p];
 }
@@ -419,6 +423,8 @@ const CN_PAGES = [
      editions are in the main sitemap and named here as alternates. Needs a Worker
      deploy (wrangler) to appear in this host's sitemap. */
   { path: '/hub/shop/cn/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-25 (818): G2N Transfer static Chinese edition. */
+  { path: '/tools/map-bridge/', lastmod: '2026-12-25', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-19: /open-today/ five-language table (757); zh-Hans canonical is this host.
      2026-12-22 (P3-OPEN-TODAY-LASTMOD): the table is rebuilt every morning from the
      spot-status pass, so its lastmod follows the spot pass like / and /hub/nearby/cn/
@@ -454,6 +460,13 @@ const LANG_PATH = {
     'zh-Hant': '/hub/shop/tw/',
     'zh-Hans': '/hub/shop/cn/',
     es: '/hub/shop/es/',
+  },
+  '/tools/map-bridge/': {
+    en: '/tools/map-bridge/',
+    ja: '/ja/tools/map-bridge/',
+    'zh-Hant': '/tw/tools/map-bridge/',
+    'zh-Hans': '/tools/map-bridge/',
+    es: '/es/tools/map-bridge/',
   },
   '/arrival/': {
     en: '/en/arrival/',
