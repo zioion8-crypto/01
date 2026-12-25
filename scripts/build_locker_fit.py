@@ -545,7 +545,7 @@ def build_global():
      between ?lang= and navigator.language — so a reader who came from /ja/ still
      lands on Japanese, and a first visit still follows the browser. -->
 <script src="/assets/ktb-lang-link.js?v=20261217a" defer></script>
-<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
+<script src="/assets/ktb-install.js?v=20261226a" defer></script></body>
 </html>
 """
     path = os.path.join(ROOT, "tools", "locker-fit", "index.html")
@@ -755,7 +755,7 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 
 <footer>{c["foot"]}</footer>
 </div>
-<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
+<script src="/assets/ktb-install.js?v=20261226a" defer></script></body>
 </html>
 """
     path = os.path.join(ROOT, "cn", "locker-fit", "index.html")

@@ -982,7 +982,7 @@ def render(p):
     html += '<div class="kicker">%s</div></div>\n' % p['kicker']
     html += '  <h1>%s</h1>\n  <p>%s</p>\n</div></header>\n' % (p['h1'], p['sub'].format(stamp=STAMP))
     html += '<main class="wrap">\n' + '\n'.join(body) + '\n</main>\n'
-    html += ('<script src="%sassets/ktb-install.js?v=20261225a" defer></script>\n'
+    html += ('<script src="%sassets/ktb-install.js?v=20261226a" defer></script>\n'
              '<script src="%sassets/ktb-ics.js?v=20261225a" defer></script>\n'
              '<script src="%sassets/ktb-track.js?v=20261225a" defer></script>\n'
              '</body>\n</html>\n') % (root, root, root)

@@ -11,7 +11,7 @@
     en: { moved: 'moved', open: 'Open today', closed: 'Closed today', notice: 'Notice today', unknown: 'Not confirmed', detail: 'Spot details', done: 'Saved ✓', cap200: 'Showing the first 200 places only.', cap30: 'Only the first 30 places fit in the share link.', badHash: 'That share link could not be read — paste your list instead.', tooBig: 'File is over 2MB — please use a smaller CSV.', empty: 'Add a CSV file or paste place names first.', savedList: 'Saved to My Seoul List', myList: 'My Seoul List', remove: 'Remove', clearAll: 'Clear all', confirmClear: 'Clear the whole list?', confirmReset: 'Reset progress?', shareText: function (d, t) { return 'G2N Transfer · ' + d + ' / ' + t + ' Seoul spots moved from Google Maps to Naver in 1 min — free & zero upload!'; }, copied: 'Link copied' },
     ja: { moved: '件完了', open: '本日営業', closed: '本日休み', notice: '本日お知らせ', unknown: '未確認', detail: 'スポット詳細', done: '保存済み ✓', cap200: '最初の200件だけ表示しています。', cap30: '共有リンクには最初の30件だけ入りました。', badHash: '共有リンクを読み取れませんでした。リストを貼り付けてください。', tooBig: '2MBを超えています。小さいCSVを使ってください。', empty: 'CSVファイルを追加するか、場所名を貼り付けてください。', savedList: 'My Seoul Listに保存しました', myList: 'My Seoul List', remove: '削除', clearAll: '全部消す', confirmClear: 'リストを全部消しますか？', confirmReset: '進み具合をリセットしますか？', shareText: function (d, t) { return 'G2N Transfer · GoogleマップからNaverへ ' + d + ' / ' + t + ' 件を1分で転送 — 無料・送信ゼロ！'; }, copied: 'リンクをコピーしました' },
     tw: { moved: '已完成', open: '今日營業', closed: '今日休息', notice: '今日公告', unknown: '未確認', detail: '地點詳情', done: '已儲存 ✓', cap200: '只顯示前 200 個地點。', cap30: '分享連結只放得下前 30 個地點。', badHash: '無法讀取該分享連結，請改貼上你的清單。', tooBig: '檔案超過 2MB，請使用較小的 CSV。', empty: '請先加入 CSV 檔案或貼上地點名稱。', savedList: '已存到 My Seoul List', myList: 'My Seoul List', remove: '刪除', clearAll: '全部清除', confirmClear: '要清除整個清單嗎？', confirmReset: '要重設進度嗎？', shareText: function (d, t) { return 'G2N Transfer · 已把 ' + d + ' / ' + t + ' 個首爾地點從 Google地圖 轉到 Naver — 免費・零上傳！'; }, copied: '連結已複製' },
-    cn: { moved: '已完成', open: '今日营业', closed: '今日休息', notice: '今日公告', unknown: '未确认', detail: '地点详情', done: '已保存 ✓', cap200: '只显示前 200 个地点。', cap30: '分享链接只放得下前 30 个地点。', badHash: '无法读取该分享链接，请改贴上你的清单。', tooBig: '文件超过 2MB，请使用较小的 CSV。', empty: '请先添加 CSV 文件或贴上地点名称。', savedList: '已存到 My Seoul List', myList: 'My Seoul List', remove: '删除', clearAll: '全部清除', confirmClear: '要清除整个清单吗？', confirmReset: '要重置进度吗？', shareText: function (d, t) { return 'G2N Transfer · 已把 ' + d + ' / ' + t + ' 个首尔地点从 Google地图 转到 Naver — 免费・零上传！'; }, copied: '链接已复制' },
+    cn: { moved: '已完成', open: '今日营业', closed: '今日休息', notice: '今日公告', unknown: '未确认', detail: '地点详情', done: '已保存 ✓', cap200: '只显示前 200 个地点。', cap30: '分享链接只放得下前 30 个地点。', badHash: '无法读取该分享链接，请改贴上你的清单。', tooBig: '文件超过 2MB，请使用较小的 CSV。', empty: '请先添加 CSV 文件或贴上地点名称。', savedList: '已存到 My Seoul List', myList: 'My Seoul List', remove: '删除', clearAll: '全部清除', confirmClear: '要清除整个清单吗？', confirmReset: '要重置进度吗？', shareText: function (d, t) { return '小红书清单 → 高德/百度 一键转入 · 已把 ' + d + ' / ' + t + ' 个首尔地点转到高德/百度/Naver — 免费・零上传！'; }, copied: '链接已复制' },
     es: { moved: 'listos', open: 'Abierto hoy', closed: 'Cerrado hoy', notice: 'Aviso hoy', unknown: 'Sin confirmar', detail: 'Ver detalle', done: 'Guardado ✓', cap200: 'Mostrando solo los primeros 200 lugares.', cap30: 'Solo los primeros 30 lugares caben en el enlace.', badHash: 'No se pudo leer ese enlace — pega tu lista.', tooBig: 'El archivo supera 2MB — usa un CSV más pequeño.', empty: 'Añade un CSV o pega nombres de lugares primero.', savedList: 'Guardado en My Seoul List', myList: 'My Seoul List', remove: 'Quitar', clearAll: 'Borrar todo', confirmClear: '¿Borrar toda la lista?', confirmReset: '¿Reiniciar el progreso?', shareText: function (d, t) { return 'G2N Transfer · ' + d + ' / ' + t + ' lugares de Seúl de Google Maps a Naver en 1 min — gratis y sin subir nada!'; }, copied: 'Enlace copiado' }
   };
   var t = L[lang];
@@ -21,8 +21,17 @@
   function track(name, p) {
     try {
       if (/[?&]qa=1(?:&|$)/.test(location.search)) return;
-      if (window.gtag) { p = p || {}; p.lang = lang; gtag('event', name, p); }
+      if (window.gtag) { p = p || {}; p.lang = lang; p.page_path = path; gtag('event', name, p); }
     } catch (e) {}
+  }
+  var inputSeen = {};
+  function g2nInput(method) {
+    if (inputSeen[method]) return;
+    inputSeen[method] = 1;
+    track('g2n_input', { method: method });
+  }
+  function g2nConvert(count, matched, method) {
+    track('g2n_convert', { count: Math.min(count, 200), matched_109: Math.min(matched, 109), method: method });
   }
   function norm(s) { return String(s || '').toLowerCase().replace(/[\s\p{P}\p{S}]/gu, ''); }
   function enc(s) { return encodeURIComponent(s || ''); }
@@ -74,6 +83,7 @@
   }
   function render() {
     var box = $('g2n-results'); if (!box) return;
+    box.setAttribute('data-clarity-mask', 'true');
     box.textContent = '';
     var done = doneSet();
     items.forEach(function (item) {
@@ -106,6 +116,9 @@
         a.textContent = pair[0]; a.className = 'g2n-btn' + (i === 0 ? ' g2n-btn-main' : '');
         a.addEventListener('click', function () {
           track('cta_click', { placement: 'takeout_bridge', destination: pair[2] });
+          var op = { target: pair[2] };
+          if (item.spot) op.spotNo = item.spot.no;
+          track('g2n_open_map', op);
         });
         btns.appendChild(a);
       });
@@ -128,6 +141,19 @@
           track('cta_click', { placement: 'takeout_bridge', destination: 'detail' });
         });
         btns.appendChild(d);
+      }
+      if (item.spot && item.spot.addrKo) {
+        var cp = document.createElement('button');
+        cp.type = 'button'; cp.className = 'g2n-btn';
+        cp.textContent = item.spot.addrKo;
+        cp.setAttribute('data-addr-copy', 'map_bridge');
+        cp.setAttribute('data-spot-no', item.spot.no);
+        cp.addEventListener('click', function () {
+          track('addr_copy', { spotNo: item.spot.no, surface: 'map_bridge' });
+          if (navigator.clipboard && navigator.clipboard.writeText)
+            navigator.clipboard.writeText(item.spot.addrKo).then(function () { msg(t.copied); }, function () {});
+        });
+        btns.appendChild(cp);
       }
       row.appendChild(btns);
       box.appendChild(row);
@@ -159,6 +185,7 @@
     msg(capped ? t.cap200 : '');
     render();
     var n = items.length;
+    g2nConvert(n, items.filter(function (i) { return !!i.spot; }).length, bucket);
     track('tool_result', {
       tool_id: 'g2n_transfer', placement: 'takeout_bridge', bucket: bucket,
       count_bucket: n <= 5 ? '1-5' : n <= 20 ? '6-20' : n <= 50 ? '21-50' : '51+',
@@ -213,7 +240,8 @@
   }
   function handleFile(file) {
     if (!file) return;
-    if (file.size > 2 * 1024 * 1024) { msg(t.tooBig); return; }
+    g2nInput('csv');
+    if (file.size > 2 * 1024 * 1024) { msg(t.tooBig); g2nConvert(0, 0, 'csv'); return; }
     var reader = new FileReader();
     reader.onload = function () { setItems(parseCsv(String(reader.result || '')), 'csv'); };
     reader.readAsText(file, 'UTF-8');
@@ -256,6 +284,7 @@
   function renderMyList() {
     var wrap = $('g2n-my-list-wrap'), box = $('g2n-my-list');
     if (!wrap || !box) return;
+    wrap.setAttribute('data-clarity-mask', 'true');
     var list = loadJSON('ktb_my_seoul_list_v1', []);
     wrap.hidden = !list.length;
     box.textContent = '';
@@ -308,12 +337,14 @@
     }
     var convert = $('g2n-convert');
     if (convert) convert.addEventListener('click', function () {
+      g2nInput('paste');
       var names = paste ? parsePaste(paste.value) : [];
-      if (!names.length) { msg(t.empty); return; }
+      if (!names.length) { msg(t.empty); g2nConvert(0, 0, 'paste'); return; }
       setItems(names, 'paste');
     });
     var demo = $('g2n-demo');
     if (demo) demo.addEventListener('click', function () {
+      g2nInput('demo');
       track('cta_click', { placement: 'takeout_bridge', destination: 'demo' });
       var picks = [4, 45, 15, 44, 5];
       var names = picks.map(function (no) {
@@ -335,6 +366,7 @@
     });
     var shareList = $('g2n-share-list');
     if (shareList) shareList.addEventListener('click', function () {
+      track('g2n_share_hash', { count: Math.min(items.length, 30) });
       var done = updateProgress();
       doShare(shareUrl(items.map(function (i) { return i.name; })), t.shareText(done, items.length), 'share_list');
     });
@@ -349,6 +381,7 @@
         cur.push({ name: item.name, no: item.spot ? item.spot.no : null });
       });
       try { localStorage.setItem('ktb_my_seoul_list_v1', JSON.stringify(cur)); } catch (e) {}
+      track('g2n_save_my_list', { count: items.length });
       track('cta_click', { placement: 'takeout_bridge', destination: 'save_trip_list' });
       track('tool_result', { tool_id: 'g2n_transfer', placement: 'takeout_bridge', bucket: 'save_list', count_bucket: items.length <= 5 ? '1-5' : items.length <= 20 ? '6-20' : items.length <= 50 ? '21-50' : '51+', saved_to_list: true });
       msg(t.savedList);

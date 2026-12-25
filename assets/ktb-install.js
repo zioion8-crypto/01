@@ -24,7 +24,7 @@
  * <html lang> from the language pills.
  *
  * Two events, so the funnel can be read per environment:
- *   install_button_tap   {prompt_available, env, placement}
+ *   add_to_home_click    {prompt_available, env, placement}
  *   install_howto_shown  {env, prompt_available}
  */
 (function () {
@@ -275,7 +275,7 @@
 
   function tap() {
     var e = env();
-    track('install_button_tap', {
+    track('add_to_home_click', {
       prompt_available: !!deferred,
       env: e,
       placement: slot ? 'slot' : 'pill'
@@ -389,7 +389,7 @@
 })();
 
 /* Analytics repair 2026-12-22: load GA4/CF beacon + unified events once. */
-(function(){if(window.__ktbAnalytics)return;var s=document.createElement('script');s.defer=true;s.src='/assets/ktb-analytics.js?v=20261225a';document.head.appendChild(s);})();
+(function(){if(window.__ktbAnalytics)return;var s=document.createElement('script');s.defer=true;s.src='/assets/ktb-analytics.js?v=20261226a';document.head.appendChild(s);})();
 
 (function(){if(window.__ktbShare)return;var s=document.createElement('script');s.defer=true;s.src='/assets/ktb-share.js?v=20261225a';document.head.appendChild(s);})();
 

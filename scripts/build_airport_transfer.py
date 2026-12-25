@@ -763,7 +763,7 @@ paint();
      between ?lang= and navigator.language — so a reader who came from /ja/ still
      lands on Japanese, and a first visit still follows the browser. -->
 <script src="/assets/ktb-lang-link.js?v=20261217a" defer></script>
-<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
+<script src="/assets/ktb-install.js?v=20261226a" defer></script></body>
 </html>
 """
 
@@ -985,7 +985,7 @@ footer{{margin-top:22px;font-size:.76rem;color:var(--ink2);border-top:1px solid 
 
 <footer>Korea Travel Bible・独立媒体，与任何运营商或政府机关无关。票价为各运营方公布的成人价格（2026 年 12 月 9 日核对）。票价会变动，最终以运营方页面为准。</footer>
 </div>
-<script src="/assets/ktb-install.js?v=20261217a" defer></script></body>
+<script src="/assets/ktb-install.js?v=20261226a" defer></script></body>
 </html>
 """
 

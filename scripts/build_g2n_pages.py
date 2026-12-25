@@ -103,15 +103,15 @@ LANGS = {
    cards=["109 個驗證地點＆今日營業","韓文點餐卡・39 句會話","氣候同行卡 1 日券計算機（iOS）","仁川機場末班車檢查","首爾交通・檢疫提醒","預訂・合作中心（含 2027 韓國大促）","主題 KML（匯入 Google My Maps）","免費嵌入小工具"],
    brand="Korea Travel Bible"),
  "cn": dict(html_lang="zh-CN", path="/tools/map-bridge/", home="/",
-   official="韩国 Google地图 → Naver地图 一键转入",
-   title="韩国 Google地图 → Naver地图 一键转入（CSV批量・免费）",
-   desc="把 Google地图 保存地点批量转到 Naver地图：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按钮的清单。100%免费・免登录・零上传。",
+   official="小红书清单 → 高德/百度 一键转入",
+   title="小红书清单 → 高德/百度 一键转入（CSV批量・免费）",
+   desc="把小红书收藏清单整段粘贴，或拖入 Google Takeout CSV，一键用高德、百度、Naver 打开每个地点。100%免费・免登录・零上传。",
    trust="100%免费・免登录・零服务器上传（你的清单只留在手机里）",
    intro="小红书收藏清单粘贴 → 高德/百度/Naver 一键打开。在韩国，Google地图的保存地点步行导航不好用：把小红书收藏的店名整段粘贴进来，或拖入 Google Takeout CSV（Saved Places.csv），一键把每个地点转到高德、百度或 Naver地图打开。",
    drop="把 Saved Places.csv 拖到这里，或点选文件",
    paste_label="或粘贴小红书收藏清单 / 地点名称 / Google地图链接（一行一家）",
    paste_ph="把小红书收藏的店名清单整段粘贴到这里（一行一家）→ 一键打开高德・百度・Naver\n明洞饺子\nOnion 圣水",
-   convert="转换我的清单", demo="试试首尔热门 5 个地点",
+   convert="一键转入我的清单", demo="试试首尔热门 5 个地点",
    save_list="在网页 App 内继续用（存到 My Seoul List）",
    share="分享我的进度", share_list="把这份清单发给朋友", reset="重置进度",
    clear_list="全部清除",
@@ -242,9 +242,9 @@ def page(lang, d):
 <p class="trust">{esc(d['trust'])}</p>
 <p>{esc(d['intro'])}</p>
 <label class="drop" id="g2n-drop" for="g2n-file">{esc(d['drop'])}</label>
-<input id="g2n-file" type="file" accept=".csv,text/csv" style="position:absolute;left:-9999px">
+<input id="g2n-file" data-clarity-mask="true" type="file" accept=".csv,text/csv" style="position:absolute;left:-9999px">
 <label for="g2n-paste">{esc(d['paste_label'])}</label>
-<textarea id="g2n-paste" placeholder="{esc(d['paste_ph'])}"></textarea>
+<textarea id="g2n-paste" data-clarity-mask="true" placeholder="{esc(d['paste_ph'])}"></textarea>
 <p style="font-size:14px">{esc(d['short_note'])}</p>
 <div class="btnrow">
 <button class="big go" id="g2n-convert" type="button">{esc(d['convert'])}</button>
@@ -260,8 +260,8 @@ def page(lang, d):
 <button class="big" id="g2n-share-list" type="button">{esc(d['share_list'])}</button>
 <button class="big" id="g2n-reset" type="button">{esc(d['reset'])}</button>
 </div></div>
-<div id="g2n-results" aria-live="polite"></div>
-<section id="g2n-my-list-wrap" hidden>
+<div id="g2n-results" data-clarity-mask="true" aria-live="polite"></div>
+<section id="g2n-my-list-wrap" data-clarity-mask="true" hidden>
 <h2 id="g2n-my-list-count">My Seoul List</h2>
 <div id="g2n-my-list"></div>
 <div class="btnrow"><button class="big" id="g2n-clear-list" type="button">{esc(d['clear_list'])}</button></div>
@@ -274,15 +274,15 @@ def page(lang, d):
 <p>{esc(d['short_note'])}</p>
 <p><a class="big go" href="{BASE}/tools/map-bridge/">{esc(d['convert'])} →</a></p>"""
     scripts = "" if static_only else f"""
-<script src="/assets/ktb-share.js?v=20261225d" defer></script>
-<script src="/assets/ktb-g2n-transfer.min.js?v=20261225d" defer></script>
+<script src="/assets/ktb-share.js?v=20261226a" defer></script>
+<script src="/assets/ktb-g2n-transfer.min.js?v=20261226a" defer></script>
 <script>document.addEventListener('click',function(e){{var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'{lang}'}});}});</script>"""
     ga = """
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261225d">
-<script defer src="/assets/ktb-analytics.js?v=20261225d"></script>
-<script defer src="/assets/ktb-install.js?v=20261225d"></script>
-<script defer src="/assets/ktb-tabbar.js?v=20261225d"></script>
-<script defer src="/assets/ktb-lang-link.js?v=20261225d"></script>"""
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261226a">
+<script defer src="/assets/ktb-analytics.js?v=20261226a"></script>
+<script defer src="/assets/ktb-install.js?v=20261226a"></script>
+<script defer src="/assets/ktb-tabbar.js?v=20261226a"></script>
+<script defer src="/assets/ktb-lang-link.js?v=20261226a"></script>"""
     return f"""<!DOCTYPE html>
 <html lang="{d['html_lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -300,7 +300,7 @@ def page(lang, d):
 <script type="application/ld+json">{json.dumps(faq, ensure_ascii=False)}</script>{ga}
 <style>{CSS}</style>
 </head><body><main>
-<span class="badge">G2N Transfer</span>
+<span class="badge">{"高德 / 百度 / Naver" if lang == "cn" else "G2N Transfer"}</span>
 <h1>{esc(d['official'])}</h1>
 {converter}
 <h2>{esc(d['how_title'])}</h2>

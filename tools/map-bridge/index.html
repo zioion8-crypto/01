@@ -13,11 +13,11 @@
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Korea Google Maps → Naver Map Transfer", "totalTime": "PT1M", "step": [{"@type": "HowToStep", "name": "Export from Google Takeout", "text": "Go to Google Takeout, choose Maps (your places), and download the archive."}, {"@type": "HowToStep", "name": "Find Saved Places.csv", "text": "Unzip it and find Saved Places.csv or Want to go.csv."}, {"@type": "HowToStep", "name": "Drop it here", "text": "Drop the CSV on this page — you get a checklist with one-tap Naver, Kakao, Amap and Baidu buttons for every place."}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — 100% free, no login, no account."}}, {"@type": "Question", "name": "Does my list go to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser (Zero Server Upload). Your CSV never leaves your phone."}}, {"@type": "Question", "name": "How do I get my Google Maps saved places as CSV?", "acceptedAnswer": {"@type": "Answer", "text": "Use Google Takeout: select Maps (your places), download, unzip, and use Saved Places.csv."}}, {"@type": "Question", "name": "Does it open in Naver and KakaoMap?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — every row has Naver, Kakao, Amap and Baidu one-tap buttons."}}, {"@type": "Question", "name": "Will Google Maps work in Korea in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "Map data export was conditionally approved on 2026-02-27, security conditions were confirmed on 2026-11-13, and export is expected to start in Q1 2027. A walking-directions launch date is not announced yet."}}, {"@type": "Question", "name": "What if a place matches the 109 checked spots?", "acceptedAnswer": {"@type": "Answer", "text": "You also get its Korean name, today's open/closed badge, and a link to the spot details."}}]}</script>
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261225d">
-<script defer src="/assets/ktb-analytics.js?v=20261225d"></script>
-<script defer src="/assets/ktb-install.js?v=20261225d"></script>
-<script defer src="/assets/ktb-tabbar.js?v=20261225d"></script>
-<script defer src="/assets/ktb-lang-link.js?v=20261225d"></script>
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261226a">
+<script defer src="/assets/ktb-analytics.js?v=20261226a"></script>
+<script defer src="/assets/ktb-install.js?v=20261226a"></script>
+<script defer src="/assets/ktb-tabbar.js?v=20261226a"></script>
+<script defer src="/assets/ktb-lang-link.js?v=20261226a"></script>
 <style>body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#fdf8f3;color:#241d16;line-height:1.55}
 main{max-width:760px;margin:0 auto;padding:20px 16px 56px;box-sizing:border-box}
 h1{font-size:28px;line-height:1.25;margin:8px 0}
@@ -55,9 +55,9 @@ footer{color:#8a7a68;font-size:14px;margin-top:36px}</style>
 <p class="trust">100% Free · No Login · Zero Server Upload (Your list stays on your phone)</p>
 <p>Google Maps saved places do not open well for walking in Korea. Drop your Google Takeout CSV (Saved Places.csv) or paste place names, and move each pin to Naver Map with one tap.</p>
 <label class="drop" id="g2n-drop" for="g2n-file">Drop your Saved Places.csv here, or tap to choose a file</label>
-<input id="g2n-file" type="file" accept=".csv,text/csv" style="position:absolute;left:-9999px">
+<input id="g2n-file" data-clarity-mask="true" type="file" accept=".csv,text/csv" style="position:absolute;left:-9999px">
 <label for="g2n-paste">Or paste place names / Google Maps links (one per line)</label>
-<textarea id="g2n-paste" placeholder="Myeongdong Kyoja
+<textarea id="g2n-paste" data-clarity-mask="true" placeholder="Myeongdong Kyoja
 Onion Seongsu
 https://www.google.com/maps/place/..."></textarea>
 <p style="font-size:14px">Short maps.app.goo.gl links cannot be read here — open the link, copy the place name, paste it above.</p>
@@ -75,8 +75,8 @@ https://www.google.com/maps/place/..."></textarea>
 <button class="big" id="g2n-share-list" type="button">Share this list with a friend</button>
 <button class="big" id="g2n-reset" type="button">Reset progress</button>
 </div></div>
-<div id="g2n-results" aria-live="polite"></div>
-<section id="g2n-my-list-wrap" hidden>
+<div id="g2n-results" data-clarity-mask="true" aria-live="polite"></div>
+<section id="g2n-my-list-wrap" data-clarity-mask="true" hidden>
 <h2 id="g2n-my-list-count">My Seoul List</h2>
 <div id="g2n-my-list"></div>
 <div class="btnrow"><button class="big" id="g2n-clear-list" type="button">Clear all</button></div>
@@ -96,7 +96,7 @@ https://www.google.com/maps/place/..."></textarea>
 <div class="cards"><a class="card" href="/open-today/" data-g2n-card="open_today">109 checked spots &amp; open today</a><a class="card" href="/tools/order-card/" data-g2n-card="order_card">Korean order card · 39 phrases</a><a class="card" href="/tools/subway-cost-calc/?mode=ios-1day" data-g2n-card="subway_calc">Climate Card 1-day calculator (iOS)</a><a class="card" href="/tools/night-arrival/?mode=last-train" data-g2n-card="night_arrival">Incheon Airport last-train checker</a><a class="card" href="/alerts/" data-g2n-card="alerts">Seoul transit &amp; quarantine alerts</a><a class="card" href="/hub/booking/" data-g2n-card="booking_hub">Booking · affiliate hub (incl. Korea Grand Sale 2027)</a><a class="card" href="/free/" data-g2n-card="kml">Theme KML packs (Google My Maps import)</a><a class="card" href="/embed/" data-g2n-card="embed">Free embed widget</a></div>
 <footer>Korea Google Maps → Naver Map Transfer — Korea Travel Bible · koreatravelbible.com · 109 · 100% free · no login</footer>
 </main>
-<script src="/assets/ktb-share.js?v=20261225d" defer></script>
-<script src="/assets/ktb-g2n-transfer.min.js?v=20261225d" defer></script>
+<script src="/assets/ktb-share.js?v=20261226a" defer></script>
+<script src="/assets/ktb-g2n-transfer.min.js?v=20261226a" defer></script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'en'});});</script>
 </body></html>

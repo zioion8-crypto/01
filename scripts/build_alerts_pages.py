@@ -199,7 +199,7 @@ PUB_DATE = '2026-12-10'
 # 780 P2: the unified analytics tag (GA4 + Cloudflare beacon). Template-owned so a
 # daily regeneration of any of the five pages keeps it; the last page (en) lost it
 # because the tag was only hand-added after a build.
-ANALYTICS_TAG = '<script defer src="/assets/ktb-analytics.js?v=20261223a"></script>'
+ANALYTICS_TAG = '<script defer src="/assets/ktb-analytics.js?v=20261226a"></script>'
 # 809 share recovery: alerts carry no ktb-install loader, so load the share
 # module directly (cn stays script-free apart from the shared analytics tag).
 SHARE_TAG = '<script defer src="/assets/ktb-share.js?v=20261225b"></script>'

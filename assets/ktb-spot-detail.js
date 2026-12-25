@@ -512,8 +512,8 @@
        place with a street address hands that address over; only a place without one
        falls back to the Korean name (and the card says "this place" there). */
     var tabOf = orderTabOf(s.cat);
-    var street = addrOf(s) || '';
-    if (!/^\d/.test(street)) street = '';
+    var street = (tabOf === 'taxi' && s.addrKo) ? s.addrKo : (addrOf(s) || '');
+    if (tabOf === 'taxi' && !s.addrKo && !/^\d/.test(street)) street = '';
     var order = '/tools/order-card/?spot=' + s.no + '&tab=' + tabOf +
       (kr ? '&name=' + encodeURIComponent(kr) : '') +
       (tabOf === 'taxi' && street ? '&addr=' + encodeURIComponent(street) : '');
@@ -662,6 +662,14 @@
     if (s.city) where.push(cityName(s.city));
     if (where.length) out += '<p class="ktb-sd-where">' + esc(where.join(' · ')) + '</p>';
     if (addr) out += '<p class="ktb-sd-addr">' + esc(addr) + '</p>';
+    if (s.addrKo) {
+      var copyLbl = { en: 'Copy Korean address', ja: '韓国語住所をコピー', tw: '複製韓文地址', cn: '复制韩文地址', es: 'Copiar dirección en coreano' }[lg] || 'Copy Korean address';
+      out += '<p class="ktb-sd-addrko" lang="ko" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">' +
+        '<span>' + esc(s.addrKo) + '</span>' +
+        '<button type="button" data-addr-copy="detail" data-spot-no="' + s.no + '" data-addrko="' + esc(s.addrKo) + '" ' +
+        'style="min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #d8cfc4;background:transparent;color:inherit;cursor:pointer">' +
+        esc(copyLbl) + '</button></p>';
+    }
     out += '</div>';
 
     /* 3 · today, in one line */
@@ -856,6 +864,24 @@
     });
   }
 
+  if (!window.__ktbAddrCopyWired) {
+    window.__ktbAddrCopyWired = 1;
+    document.addEventListener('click', function (ev) {
+      var b = ev.target.closest ? ev.target.closest('[data-addrko]') : null;
+      if (!b) return;
+      var v = b.getAttribute('data-addrko') || '';
+      function done() { b.textContent = '✓'; }
+      if (navigator.clipboard && navigator.clipboard.writeText)
+        navigator.clipboard.writeText(v).then(done, done);
+      else {
+        var ta = document.createElement('textarea');
+        ta.value = v; ta.setAttribute('data-clarity-mask', 'true');
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        ta.remove(); done();
+      }
+    });
+  }
   /* the fixed bar under the sheet: map · save · order card · my route */
   function paintBar(spot) {
     if (!bar) return;

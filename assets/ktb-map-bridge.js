@@ -24,10 +24,10 @@ function links(spot){
   ["高德","https://uri.amap.com/search?keyword="+enc(name)+"&src=koreatravelbible"],
   ["百度","https://map.baidu.com/search/"+enc(name)]];
 }
-function track(dest,surface){try{if(window.gtag)gtag("event","cta_click",{placement:"map_bridge_"+surface,destination:dest});}catch(e){}}
+function track(dest,surface){try{if(window.gtag&&!/[?&]qa=1(?:&|$)/.test(location.search))gtag("event","cta_click",{placement:"map_bridge_"+surface,destination:dest,lang:lang(),page_path:location.pathname});}catch(e){}}
 function sheet(spot,surface){
  var t=L[lang()],d=document.createElement("details");
- d.className="ktb-map-bridge";d.setAttribute("data-map-bridge-sheet","");
+ d.className="ktb-map-bridge";d.setAttribute("data-map-bridge-sheet","");if(spot&&spot.no)d.setAttribute("data-spot-no",spot.no);
  d.style.cssText="margin:8px 0;font-size:15px";
  var sum=document.createElement("summary");sum.textContent="🗺 "+t.open;
  sum.style.cssText="min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700";
@@ -40,7 +40,8 @@ function sheet(spot,surface){
  var addr=spot.addrKo||((spot.kr||"")+" "+(spot.addr||"")).trim();
  if(addr){var b=document.createElement("button");b.type="button";b.textContent=t.copy;
   b.style.cssText="min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #d8cfc4;background:transparent;color:inherit;cursor:pointer";
-  b.addEventListener("click",function(){track("copy_addr",surface);
+  b.setAttribute("data-addr-copy",surface);if(spot&&spot.no)b.setAttribute("data-spot-no",spot.no);
+  b.addEventListener("click",function(){try{if(window.ktbTrack){var p={surface:surface};if(spot&&spot.no)p.spotNo=spot.no;window.ktbTrack("addr_copy",p);}}catch(e){}
    function done(){b.textContent=t.copied;}
    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(addr).then(done,done);
    else{var ta=document.createElement("textarea");ta.value=addr;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(e){}ta.remove();done();}});

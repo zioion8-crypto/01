@@ -961,7 +961,7 @@ def build(lang: str) -> str:
 <script src="/assets/ktb-pass-config.js?v=20261223a" defer></script>
 <script src="/assets/ktb-track.js?v=20261223a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261223a" defer></script>
-<script defer src="/assets/ktb-analytics.js?v=20261223a"></script>
+<script defer src="/assets/ktb-analytics.js?v=20261226a"></script>
 {TRACK}
 <script>
 /* ?lang= on an old link -> the address of that edition (same rule as /hub/booking/). */
@@ -987,7 +987,7 @@ def build(lang: str) -> str:
   else go();
 }})();
 </script>
-<script src="/assets/ktb-install.js?v=20261223a" defer></script></body>
+<script src="/assets/ktb-install.js?v=20261226a" defer></script></body>
 </html>
 """
 
