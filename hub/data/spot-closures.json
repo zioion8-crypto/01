@@ -17,7 +17,8 @@
    "kyobo": "Visit Seoul listing (updated 2026-10-31) and store.kyobobook.co.kr, checked 2026-12-26",
    "jamae": "Jamae Guksu, Jeju — Visit Jeju detail (CNTS_200000000012575, closed every Wednesday, 09:00-18:00, break 14:30-16:10) and jejumap.kr, checked 2026-12-26",
    "tongin": "Tongin Market, Seoul — the market's operating notice carried in spots.json #62 (the dosirak lunchbox cafe shuts every Monday; the whole market shuts on the third Sunday), checked 2026-12-26",
-   "kakao": "Kakao Map place panel — the weekday closing the business lists on its own place page (place.map.kakao.com, e.g. #38 659317471), checked 2026-12-26"
+   "kakao": "Kakao Map place panel — the weekday closing the business lists on its own place page (place.map.kakao.com, e.g. #38 659317471), checked 2026-12-26",
+   "jinjujip": "Jinjujip, Yeouido — Kakao Map place panel (2027-01-01 closed) cross-checked with Visit Seoul listing KOP005413 (closed Sundays and public holidays), checked 2026-12-26"
   },
   "holidayWindow": "2026-12-26 ~ 2027-03-26 (the range the date picker offers)"
  },
@@ -175,7 +176,8 @@
     0
    ],
    "hol": [
-    "xmas"
+    "xmas",
+    "newyear"
    ],
    "src": "kakao"
   },

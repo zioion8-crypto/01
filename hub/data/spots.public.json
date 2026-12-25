@@ -7133,13 +7133,14 @@
      "es": "El panel está donde se abren las rutas, así que lee la línea de color antes de salir: cada panel da solo distancia y tiempo, no dificultad. El tejado de madera mantiene el letrero legible con lluvia, que es cuando el sendero está más tranquilo."
     }
    },
-   "addrKo": "",
-   "addrKoStatus": "unconfirmed",
+   "addrKo": "제주특별자치도 서귀포시 표선면 남조로 1487-73",
+   "addrKoStatus": "verified",
    "kakao": "https://map.kakao.com/?q=%EC%82%AC%EB%A0%A4%EB%8B%88%EC%88%B2%EA%B8%B8",
    "amap": "https://uri.amap.com/search?keyword=%EC%82%AC%EB%A0%A4%EB%8B%88%EC%88%B2%EA%B8%B8&src=koreatravelbible",
    "baidu": "https://map.baidu.com/search/%EC%82%AC%EB%A0%A4%EB%8B%88%EC%88%B2%EA%B8%B8",
-   "addrKoConfidence": "unconfirmed",
-   "addrKoCheckedAt": "2026-12-25"
+   "addrKoConfidence": "medium",
+   "addrKoCheckedAt": "2026-12-26",
+   "noteForTaxi": "택시 기사님께 '사려니숲길 붉은오름 입구 주차장'이라고 하거나 내비에 '제주특별자치도 서귀포시 표선면 가시리 산 158-4'를 입력하세요. 남조로 1487-73은 입구 주차장에서 약 1.1km 떨어져 있습니다."
   },
   {
    "no": 98,
@@ -7176,13 +7177,14 @@
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84_(2018.05.08).jpg",
    "photoAuthor": "Y-S.Ko",
-   "addrKo": "",
-   "addrKoStatus": "unconfirmed",
+   "addrKo": "제주특별자치도 제주시 구좌읍 종달리 4650",
+   "addrKoStatus": "verified",
    "kakao": "https://map.kakao.com/?q=%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84",
    "amap": "https://uri.amap.com/search?keyword=%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84&src=koreatravelbible",
    "baidu": "https://map.baidu.com/search/%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84",
-   "addrKoConfidence": "unconfirmed",
-   "addrKoCheckedAt": "2026-12-25"
+   "addrKoConfidence": "high",
+   "addrKoCheckedAt": "2026-12-26",
+   "noteForTaxi": "택시 기사님께 '용눈이오름 주차장'이라고 하거나 내비에 '제주특별자치도 제주시 구좌읍 종달리 4650'을 입력하세요. 종달리 산 28은 오름 산지 지번이라 주차장과 다릅니다."
   },
   {
    "no": 99,
@@ -7661,13 +7663,14 @@
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84.JPG",
    "photoAuthor": "Commekiss",
    "notice": null,
-   "addrKo": "",
-   "addrKoStatus": "unconfirmed",
+   "addrKo": "제주특별자치도 제주시 구좌읍 세화리 2705",
+   "addrKoStatus": "verified",
    "kakao": "https://map.kakao.com/?q=%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84",
    "amap": "https://uri.amap.com/search?keyword=%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84&src=koreatravelbible",
    "baidu": "https://map.baidu.com/search/%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84",
-   "addrKoConfidence": "unconfirmed",
-   "addrKoCheckedAt": "2026-12-25"
+   "addrKoConfidence": "high",
+   "addrKoCheckedAt": "2026-12-26",
+   "noteForTaxi": "택시 기사님께 '다랑쉬오름 주차장'이라고 하거나 내비에 '제주특별자치도 제주시 구좌읍 세화리 2705'를 입력하세요. 세화리 산 6은 오름 산지 지번이라 주차장과 다릅니다."
   },
   {
    "no": 109,

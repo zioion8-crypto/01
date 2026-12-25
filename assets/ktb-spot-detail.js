@@ -669,6 +669,7 @@
         '<button type="button" data-addr-copy="detail" data-spot-no="' + s.no + '" data-addrko="' + esc(s.addrKo) + '" ' +
         'style="min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #d8cfc4;background:transparent;color:inherit;cursor:pointer">' +
         esc(copyLbl) + '</button></p>';
+      if (s.noteForTaxi) out += '<p class="ktb-sd-taxinote" lang="ko" style="margin:8px 0 0;line-height:1.55">🚕 ' + esc(s.noteForTaxi) + '</p>';
     }
     out += '</div>';
 
