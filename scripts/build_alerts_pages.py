@@ -171,6 +171,26 @@ drone show, the seven Sunday closers on 27, Yukhoe Jamaejip·Deoksugung·Leeum o
 28, Gyeongbokgung·Jongmyo·Jagalchi Market on 29, Jamae Guksu on 30, and the
 Gwangalli countdown on 31.
 
+On 26 December, Saturday, the ledger's Saturday row is empty: none of the checked
+109 closes, so the issue returns to calm. Jinju-jip is back at 10:00–19:00 after
+its holiday closure (closed again tomorrow, Sunday). The Gwangalli Beach drone
+show flies tonight at 19:00 and 21:00 ("Santa and Friends, Mission Clear!", 1,100
+drones). The National Museum of Korea opens 09:30–21:00 for its Saturday night
+opening and MMCA Seoul 10:00–21:00 on the museum's own Saturday hours (the top
+Kakao match is a different place — its 10:30–18:30 is not used). Jongmyo runs
+general viewing 09:00–17:30 (last entry 16:30); Saturday is not a timed-tour day.
+Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, N Seoul
+Tower 10:00–23:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (last entry
+19:00), DDP 10:00–20:00; Taejongdae's shuttle 09:30–17:30. The DDP media-facade
+extension to 23:00 ends tonight. Gwanghwamun lights 18:00–23:00 with the market
+17:30–22:30 tonight; Cheonggyecheon lanterns 18:00–23:00; Seoul Plaza ice rink
+10:00–00:30. Seoul: clear, −13/−6 °C, no precipitation (sunrise 07:45, sunset
+17:19); Sunday snow −2/−11 °C (39%), Monday flurries 2/−3 °C (35%). Tomorrow
+Sunday 27: seven places close (#1, #10, #38, #39, #49, #53, #102); 1 January:
+#13, #53, #66, #78, #81 close. 105 of the 109 pins were re-read this morning (the
+four street-level anchors #23, #29, #52, #76 keep their weekly date). The
+Christmas Day row retired after its 25 December end date.
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
     python3 scripts/build_alerts_pages.py --check-fresh  # exit 3 if the page is not stamped today
@@ -401,13 +421,6 @@ PAGES['en'] = {
             'OZ becomes KE today: award tickets, upgrades, Cash & Miles and '
             'e-coupons cannot be issued from 17 Dec 00:00 to 18 Dec 14:00 (38 '
             'hours). The 16 Dec mileage deadlines have closed.'
-            )
-        ),
-        (
-            '25 Dec Christmas',
-            (
-            '18 Seoul places publish 25 December as an open day, and nothing in the '
-            'checked 109 lists it as a closing day'
             )
         ),
         (
@@ -773,7 +786,7 @@ PAGES['en'] = {
             )
         ),
         (
-            'What is open on Christmas Day?',
+            'Is anything closed today?',
             (
             '18 Seoul places publish 25 December as an open day, and none of the 109 '
             'checked places lists it as a closing day — the palaces follow the palace '
@@ -1035,13 +1048,6 @@ PAGES['ja'] = {
             '12/17 00:00〜12/18 14:00の38時間、発行できません。12/16のマイル締切は終了'
             )
         ),
-        (
-            '12/25 クリスマス',
-            (
-            'ソウルの18か所が12月25日を営業日として公表。確認済み109か所のうち、この日を'
-            '休業日とする場所はありません'
-            )
-        ),
         ('12/17 仁川T2', 'チェジュ航空のチェックインがE列からJ列へ、セルフバゲッジドロップがFからLへ。'),
         ('12/18 スケート', 'ソウル広場のスケートリンクが12月18日（金）10:00オープン、₩1,000（靴とヘルメット込み）、2/9まで。'),
         (
@@ -1238,7 +1244,7 @@ PAGES['ja'] = {
          '今日が切り替えの日です。便名がOZからKEに変わり、本日00:00から12月18日14:00までは、'
          '特典航空券・アップグレード・Cash & Miles・電子優待券を発行できません。発券済みの'
          '航空券は有効で、12月16日のマイル締切は終了しています。'),
-        ('クリスマスに開いているのは？',
+        ('今日休みの場所はありますか？',
          'ソウルの18か所が12月25日を営業日として公表しており、確認済み109か所のうちこの日を'
          '休業日とする場所はありません。宮殿は祝日の規則で、休館日が祝日に当たれば開館します。'
          '一覧は無料で登録も要りません。'),
@@ -1364,7 +1370,6 @@ PAGES['tw'] = {
             '12/17 韓亞',
             '今日 OZ 改為 KE：酬賓機票、升等、Cash & Miles 與電子優惠券 12/17 00:00 至 12/18 14:00 的 38 小時內無法開立；12/16 的里程截止已過',
         ),
-        ('12/25 聖誕', '首爾 18 處把 12 月 25 日公告為營業日；已核對的 109 處中沒有任何一處把這天列為公休'),
         ('12/17 仁川T2', '真航空報到由 E 列移到 J 列，自助行李託運由 F 移到 L。'),
         ('12/18 滑冰', '首爾廣場滑冰場 12 月 18 日（週五）10:00 開幕，₩1,000 含冰鞋與頭盔，開到 2/9。'),
         (
@@ -1539,7 +1544,7 @@ PAGES['tw'] = {
         '韓亞的變動，今天要注意什麼？',
         '今天就是切換日：班號由 OZ 改為 KE，今天 00:00 至 12 月 18 日 14:00，酬賓機票、升等、Cash & Miles 與電子優惠券都無法開立。已開立的機票照常有效，12 月 16 日的里程截止已結束。',
     ),
-        ('聖誕節哪裡有開？',
+        ('今天有公休的地方嗎？',
          '首爾 18 處把 12 月 25 日公告為營業日，已核對的 109 處中沒有任何一處把這天列為公休；'
          '宮殿依宮殿規則，休館日遇公休日改為開館。清單免費、不用註冊。'),
         ('燈光要門票嗎？',
@@ -1654,7 +1659,6 @@ PAGES['cn'] = {
             '12/17 韩亚',
             '今日 OZ 改为 KE：奖励机票、升舱、Cash & Miles 与电子优惠券 12/17 00:00 至 12/18 14:00 的 38 小时内无法开具；12/16 的里程截止已过',
         ),
-        ('12/25 圣诞', '首尔 18 处把 12 月 25 日公告为营业日；已核对的 109 处中没有任何一处把这天列为公休'),
         ('12/17 仁川T2', '真航空值机由 E 列移到 J 列，自助行李托运由 F 移到 L。'),
         ('12/18 滑冰', '首尔广场滑冰场 12 月 18 日（周五）10:00 开幕，₩1,000 含冰鞋与头盔，开到 2/9。'),
         (
@@ -1829,7 +1833,7 @@ PAGES['cn'] = {
         '韩亚的变动，今天要注意什么？',
         '今天就是切换日：班号由 OZ 改为 KE，今天 00:00 至 12 月 18 日 14:00，奖励机票、升舱、Cash & Miles 与电子优惠券都无法开具。已开具的机票照常有效，12 月 16 日的里程截止已结束。',
     ),
-        ('圣诞节哪里有开？',
+        ('今天有公休的地方吗？',
          '首尔 18 处把 12 月 25 日公告为营业日，已核对的 109 处中没有任何一处把这天列为公休；'
          '宫殿按宫殿规则，休馆日遇公休日改为开馆。清单免费、不用注册。'),
         ('灯光要门票吗？',
@@ -1959,13 +1963,6 @@ PAGES['es'] = {
         (
             '17 dic Asiana',
             'OZ pasa a KE hoy: billetes premio, upgrades, Cash & Miles y e-coupons no se emiten desde las 00:00 del 17 dic hasta las 14:00 del 18 dic (38 horas). Los plazos de millas del 16 dic ya cerraron.',
-        ),
-        (
-            '25 dic Navidad',
-            (
-            '18 lugares de Seúl publican el 25 de diciembre como día abierto, y ninguno '
-            'de los 109 comprobados lo marca como día de cierre'
-            )
         ),
         (
             '17 dic Incheon T2',
@@ -2291,7 +2288,7 @@ PAGES['es'] = {
         'Hoy es el día del cambio: los números de vuelo pasan de OZ a KE y, desde las 00:00 de hoy hasta las 14:00 del 18 de diciembre, no se pueden emitir billetes premio, upgrades, Cash & Miles ni e-coupons. Los billetes ya emitidos siguen volando y los plazos de millas del 16 de diciembre ya cerraron.',
     ),
         (
-            '¿Qué abre el día de Navidad?',
+            '¿Hay algún cierre hoy?',
             (
             '18 lugares de Seúl publican el 25 de diciembre como día abierto y ninguno de '
             'los 109 comprobados lo marca como cierre; los palacios siguen la regla de '
@@ -2494,30 +2491,34 @@ PAGES['es'] = {
              'página. Si la ciudad o el organizador dicen otra cosa, tienen razón.'),
 }
 
-# ---------------------------------------------------------------- 2026-12-25
+# ---------------------------------------------------------------- 2026-12-26
 # The day's own copy. These are the fields that say something about *today*, so
 # they are re-written each morning for the day the pages are stamped with; the
 # long-lived calendar sections above (lights, market, taxi stops, last bus,
 # K-ETA, Incheon T2, airport taxi) do not move.
 #
-# 25 December (Friday, Christmas Day): #53 Jinju-jip in Yeouido is the one
-# closure among the checked 109 (closed every Sunday and on public holidays;
-# back Saturday 10:00–19:00). Six places keep special Christmas hours: #40
-# 11:00–20:00, #49 11:00–21:00, #62 11:00–16:00, #67 09:00–17:30 (last entry
-# 16:30 — a public holiday is a general-viewing day, not the Monday/Thursday/
-# Friday timed tours; the Kakao 18:00 is not used), #69 09:00–22:00, #104
-# 06:00–24:00. 18 Seoul places publish the day as open. Holiday hours:
-# Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00 (last
-# entry 20:00), National Museum 09:30–17:30 (last entry 17:00), MMCA Seoul
-# 10:00–18:00, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–23:00, Coex Aquarium
-# 10:00–20:00 (last entry 19:00), DDP 10:00–20:00; the Seoul Plaza ice rink
-# 10:00–00:30. Taejongdae's free shuttle runs 09:30–17:30; no Gwangalli drone
-# show today (Saturday 26, 19:00 and 21:00). Gwanghwamun lights 18:00–23:00 and
-# the market 17:30–22:30 today; the DDP facade is extended to 23:00 on 25–26
-# December; Cheonggyecheon lanterns 18:00–23:00. Seoul: mostly clear, −11/3 °C,
-# no precipitation (sunrise 07:44, sunset 17:19); Saturday clear −7/−14 °C,
-# Sunday snow −2/−11 °C (51%). 105 of the 109 pins were re-read this morning
-# (the four street-level anchors #23, #29, #52, #76 keep their weekly date).
+# 26 December (Saturday): none of the checked 109 closes — all 109 are open.
+# #53 Jinju-jip in Yeouido is back at 10:00–19:00 after its holiday closure
+# (closed every Sunday and public holiday; closed again tomorrow, Sunday).
+# Gwangalli Beach drone show tonight 19:00 and 21:00 ("Santa and Friends,
+# Mission Clear!", 1,100 drones); next round the countdown on 31 December 23:50.
+# Saturday hours: National Museum of Korea 09:30–21:00 (Saturday night opening),
+# MMCA Seoul 10:00–21:00 (the museum's own Saturday hours — the top Kakao match
+# is a different place, its 10:30–18:30 is not used), Jongmyo general viewing
+# 09:00–17:30 (last entry 16:30; Saturday is not a timed-tour day), Gyeongbokgung
+# 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, N Seoul Tower
+# 10:00–23:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (last entry
+# 19:00), DDP 10:00–20:00, Leeum 10:00–18:00; Seoul Plaza ice rink 10:00–00:30.
+# Taejongdae's free shuttle 09:30–17:30. The DDP media-facade extension to 23:00
+# ends tonight; Gwanghwamun lights 18:00–23:00 and the market 17:30–22:30
+# tonight; Cheonggyecheon lanterns 18:00–23:00. Seoul: clear, −13/−6 °C, no
+# precipitation (sunrise 07:45, sunset 17:19); Sunday snow −2/−11 °C (39%),
+# Monday flurries 2/−3 °C (35%). Tomorrow Sunday 27: seven places close (#1,
+# #10, #38, #39, #49, #53, #102) and Tongin Market is open 11:00–16:00 (fourth
+# Sunday); 1 January: #13, #53, #66, #78 and #81 close. 105 of the 109 pins were
+# re-read this morning (the four street-level anchors #23, #29, #52, #76 keep
+# their weekly date). The Christmas Day row retired after its 25 December end
+# date.
 # Keep this block and the module docstring in step.
 
 def _day_row(rows, name, col=0):
@@ -2527,120 +2528,119 @@ def _day_row(rows, name, col=0):
     raise KeyError('no row named %r' % name)
 
 
-DAY_COPY = {'en': {'calm': False,
-        'title': 'Christmas Day: Jinju-jip closes; six places on special hours',
-        'desc': 'Christmas Day, Friday 25 December: Jinju-jip is the one closure among the checked 109, and six '
-                'places keep special hours. Seoul: mostly clear, 3/−11 °C.',
-        'h1': 'Seoul, {en_day}: Christmas Day — Jinju-jip closes and six places keep special hours',
-        'sub': 'Checked {en_long}, {time} KST. One of the checked 109 closes today, Friday 25 December, Christmas '
-               'Day: Jinju-jip in Yeouido (closed every Sunday and on public holidays; back tomorrow, Saturday, '
-               '10:00–19:00). The other 108 are open. Six places keep special Christmas hours: Coffee Hanyakbang '
-               '11:00–20:00 (#40), Daesong Galbi 11:00–21:00 (#49), the Tongin Market lunchbox cafe 11:00–16:00 '
-               '(#62), Onion Anguk 09:00–22:00 (#69) and Delmoondo 06:00–24:00 (#104); Jongmyo opens on its '
-               'general-viewing hours 09:00–17:30 (last entry 16:30), because a public holiday is a general-viewing '
-               'day, not a timed-tour day (the Kakao listing says 18:00 — the palace rule wins). Gyeongbokgung '
-               '09:00–17:00 (last entry 16:00), the National Museum of Korea 09:30–17:30 (last entry 17:00), MMCA '
-               'Seoul 10:00–18:00 and Deoksugung 09:00–21:00 (last entry 20:00). Taejongdae’s free shuttle runs '
-               'today (09:30–17:30, tickets from 09:10). N Seoul Tower 10:00–23:00 today; Seoul Sky 10:30–23:00 and '
-               'the Coex Aquarium 10:00–20:00 (last entry 19:00). The Seoul Plaza ice rink runs 10:00–00:30 at '
-               '₩1,000. This week: Saturday 26, the Gwangalli drone show flies at 19:00 and 21:00 and the National '
-               'Museum opens to 21:00; Sunday 27, the seven Sunday closers shut and Tongin Market is open '
-               '(11:00–16:00, fourth Sunday); Monday 28, Yukhoe Jamaejip, Deoksugung and Leeum close; Tuesday 29, '
-               'Gyeongbokgung, Jongmyo and Jagalchi Market close; Wednesday 30, Jamae Guksu closes and MMCA Seoul is '
-               'free for Culture Day; Thursday 31, the Gwangalli countdown at 23:50 and the N Seoul Tower cable car '
-               'runs to 24:00. Seoul is mostly clear, −11 °C before dawn and 3 °C at its warmest, no precipitation; '
-               'Saturday is clear and colder at −7/−14 °C, and Sunday brings snow (−2/−11 °C, 51%). Sunset 17:19.',
-        'badge': 'TODAY — 1 CLOSED: JINJU-JIP',
-        'status_b': 'One of the checked 109 closes today, Christmas Day, Friday 25 December: Jinju-jip in Yeouido, '
-                    'closed every Sunday and on public holidays (back tomorrow, Saturday 10:00–19:00). Six places '
-                    'keep special Christmas hours (#40 11:00–20:00, #49 11:00–21:00, #62 11:00–16:00, #67 '
-                    '09:00–17:30 last entry 16:30, #69 09:00–22:00, #104 06:00–24:00), and 18 Seoul places publish '
-                    'the day as open. Jongmyo opens as a general-viewing day, not timed tours; Gyeongbokgung '
-                    '09:00–17:00, the National Museum 09:30–17:30, MMCA Seoul 10:00–18:00, Deoksugung 09:00–21:00. '
-                    'Everything the winter plan carries runs as scheduled — the Gwanghwamun lights nightly '
-                    '18:00–23:00 and the market to 10 January, Seoul Light at the DDP 18:00–23:00 to 3 January (the '
-                    'facade to 23:00 on 25 and 26 December), the lantern festival on Cheonggyecheon 18:00–23:00 to '
-                    '31 January, and the last bus at 01:00 on 87 routes to 31 December (not on Sundays or public '
-                    'holidays).',
-        'status_rows': [('Today, Fri 25 Dec',
-                         'Christmas Day: Jinju-jip closed (back Sat 10:00); six places on special hours '
-                         '(#40·49·62·67·69·104); Jongmyo general viewing 09:00–17:30; 18 Seoul places open'),
-                        ('Tomorrow, Sat 26 Dec',
-                         'No closure; Gwangalli drone show 19:00 and 21:00; National Museum to 21:00; Seoul Light '
-                         'DDP to 23:00'),
+DAY_COPY = {'en': {'calm': True,
+        'title': 'Saturday 26 December: no closures; Gwangalli drone show',
+        'desc': 'No place of the checked 109 closes today, Saturday 26 December. Jinju-jip is back 10:00–19:00; Gwangalli drone show 19:00 and 21:00. Seoul: clear, −6/−13 °C.',
+        'h1': 'Seoul, {en_day}: nobody closes, and the Gwangalli drone show flies tonight',
+        'sub': 'Checked {en_long}, {time} KST. None of the checked 109 closes today, Saturday 26 December: all 109 '
+               'are open. Jinju-jip in Yeouido (#53) is back at 10:00–19:00 after its holiday closure (closed every '
+               'Sunday and public holiday; it closes again tomorrow, Sunday). The Gwangalli Beach drone show flies '
+               'tonight at 19:00 and 21:00 (“Santa and Friends, Mission Clear!”, 1,100 drones). The National Museum '
+               'of Korea opens 09:30–21:00 for its Saturday night opening, and MMCA Seoul 10:00–21:00 on the '
+               'museum’s own Saturday hours (the top Kakao match for MMCA is a different place — its 10:30–18:30 is '
+               'not used). Jongmyo runs general-viewing hours 09:00–17:30 (last entry 16:30); Saturday is not a '
+               'timed-tour day. Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, N Seoul Tower '
+               '10:00–23:00, Seoul Sky 10:30–23:00, the Coex Aquarium 10:00–20:00 (last entry 19:00) and DDP '
+               '10:00–20:00. Taejongdae’s free shuttle runs today (09:30–17:30, tickets from 09:10). The DDP '
+               'media-facade extension to 23:00 ends tonight, and the Seoul Plaza ice rink runs 10:00–00:30 at '
+               '₩1,000. This week: Sunday 27, the seven Sunday closers shut — Euljiro Golden Pork Belly Alley, '
+               'Namdaemun Market, Manseon Hof, Yangdaejang, Daesong Galbi, Jinju-jip and Kim Hee-seon Jeju Momguk — '
+               'and Tongin Market is open 11:00–16:00 (fourth Sunday); Monday 28, Yukhoe Jamaejip, Deoksugung and '
+               'Leeum close; Tuesday 29, Gyeongbokgung, Jongmyo and Jagalchi Market close; Wednesday 30, Jamae '
+               'Guksu closes and MMCA Seoul is free for Culture Day; Thursday 31, the Gwangalli countdown at 23:50 '
+               'and the N Seoul Tower cable car runs to 24:00; Friday 1 January, DDP, Jinju-jip, the National '
+               'Museum, Leeum and MMCA Seoul close for New Year’s Day. Seoul is clear, −13 °C before dawn and '
+               '−6 °C at its warmest, no precipitation; Sunday brings snow, −2/−11 °C (39%). Sunrise 07:45, sunset '
+               '17:19.',
+        'badge': 'TODAY — NO CLOSURE: ALL 109 OPEN',
+        'status_b': 'None of the checked 109 closes today, Saturday 26 December — all 109 are open, and Jinju-jip in '
+                    'Yeouido is back at 10:00–19:00 after its holiday closure (closed every Sunday and public '
+                    'holiday; closed again tomorrow). The Gwangalli Beach drone show flies tonight at 19:00 and '
+                    '21:00 (“Santa and Friends, Mission Clear!”, 1,100 drones). Saturday hours: the National Museum '
+                    'of Korea 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry '
+                    '16:30), Gyeongbokgung 09:00–17:00, Deoksugung 09:00–21:00. The DDP media-facade extension to '
+                    '23:00 ends tonight. Everything the winter plan carries runs as scheduled — the Gwanghwamun '
+                    'lights nightly 18:00–23:00 and the market to 10 January (today 17:30–22:30), Seoul Light at the '
+                    'DDP 18:00–23:00 to 3 January, the lantern festival on Cheonggyecheon 18:00–23:00 to 31 January, '
+                    'and the last bus at 01:00 on 87 routes to 31 December (not on Sundays or public holidays).',
+        'status_rows': [('Today, Sat 26 Dec',
+                         'No regular closure: all 109 open; Jinju-jip back 10:00–19:00; Gwangalli drone show 19:00 '
+                         'and 21:00; National Museum to 21:00, MMCA Seoul to 21:00; DDP facade to 23:00, last night'),
+                        ('Tomorrow, Sun 27 Dec',
+                         'Seven Sunday closers shut (#1·10·38·39·49·53·102); Tongin Market open 11:00–16:00 (fourth '
+                         'Sunday)'),
                         ('Seoul today',
-                         'Mostly clear, −11 °C before dawn and 3 °C at its warmest, no precipitation; sunrise 07:44, '
+                         'Clear, −13 °C before dawn and −6 °C at its warmest, no precipitation; sunrise 07:45, '
                          'sunset 17:19'),
-                        ('Sun 27 – Tue 29 Dec',
-                         'Sun: seven Sunday closers shut, Tongin Market open 11:00–16:00. Mon: Yukhoe Jamaejip, '
-                         'Deoksugung, Leeum. Tue: Gyeongbokgung, Jongmyo, Jagalchi Market')],
+                        ('Mon 28 – Wed 30 Dec',
+                         'Mon: Yukhoe Jamaejip, Deoksugung, Leeum. Tue: Gyeongbokgung, Jongmyo, Jagalchi Market. '
+                         'Wed: Jamae Guksu; MMCA Seoul free for Culture Day')],
         'go_h': "Today's hours, and the week ahead",
-        'go_lead': 'Christmas Day, Friday 25 December: Jinju-jip is the only closure among the 109, six places keep '
-                   'special hours, and the palaces, the National Museum and MMCA Seoul open.',
-        'go': [('Today, Friday 25 December',
-                'One place closes: Jinju-jip in Yeouido (#53), closed every Sunday and on public holidays — today is '
-                'Christmas Day, so it is shut, and it reopens tomorrow, Saturday, 10:00–19:00. The other 108 are '
-                'open. Special hours today: Coffee Hanyakbang 11:00–20:00 (#40), Daesong Galbi 11:00–21:00 (#49), '
-                'the Tongin Market lunchbox cafe 11:00–16:00 (#62), Onion Anguk 09:00–22:00 (#69) and Delmoondo '
-                '06:00–24:00 (#104). Jongmyo is open 09:00–17:30 (last entry 16:30) — on a public holiday it runs '
-                'general viewing, not timed tours. Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung '
-                '09:00–21:00 (last entry 20:00), the National Museum of Korea 09:30–17:30 (last entry 17:00), MMCA '
-                'Seoul 10:00–18:00, Leeum 10:00–18:00. Taejongdae’s free shuttle runs 09:30–17:30 (tickets 09:10) '
-                'and Jagalchi Market in Busan is open (next closed Tuesday 29 December).'),
+        'go_lead': 'Saturday 26 December: nobody closes today — all 109 are open, Jinju-jip is back at 10:00–19:00, '
+                   'and the Gwangalli drone show flies tonight at 19:00 and 21:00.',
+        'go': [('Today, Saturday 26 December',
+                'No place closes: all 109 are open, and Jinju-jip in Yeouido (#53) is back at 10:00–19:00 after its '
+                'holiday closure (closed every Sunday and public holiday, so it closes again tomorrow). The '
+                'Gwangalli Beach drone show flies tonight at 19:00 and 21:00 (“Santa and Friends, Mission Clear!”, '
+                '1,100 drones). Jongmyo is on general-viewing hours 09:00–17:30 (last entry 16:30) — Saturday is not '
+                'a timed-tour day. Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, the '
+                'National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00 (the museum’s '
+                'own Saturday hours — the top Kakao match is a different place), Leeum 10:00–18:00. Taejongdae’s '
+                'free shuttle runs 09:30–17:30 (tickets 09:10) and Jagalchi Market in Busan is open (next closed '
+                'Tuesday 29 December).'),
                ('The week ahead',
-                'Saturday 26: no place closes — the Gwangalli drone show flies at 19:00 and 21:00 (“Santa and '
-                'friends”, 1,100 drones), the National Museum opens to 21:00, and Seoul Light at the DDP runs to '
-                '23:00 again. Sunday 27: the seven Sunday closers shut — Euljiro SanSuGapSan and alley pork belly, '
-                'Namdaemun Market, Manseon Hof, Yangdaejang, Daesong Galbi, Jinju-jip and Kim Hee-seon Jeju Momguk; '
-                'Tongin Market is open 11:00–16:00 (fourth Sunday). Monday 28: Yukhoe Jamaejip, Deoksugung and Leeum '
-                'close, and Tongin’s lunchbox cafe shuts. Tuesday 29: Gyeongbokgung, Jongmyo and Jagalchi Market '
-                'close (the fifth Tuesday). Wednesday 30: Jamae Guksu closes; MMCA Seoul is free for Culture Day; '
-                'the National Museum keeps its night hours to 21:00. Thursday 31: no closure among the 69 places '
-                'that publish the day — the Gwangalli countdown at 23:50 (3,000 drones and lasers) and the N Seoul '
-                'Tower cable car running to 24:00. Friday 1 January: the National Museum and MMCA Seoul are shut for '
-                'New Year’s Day.'),
+                'Sunday 27: the seven Sunday closers shut — Euljiro Golden Pork Belly Alley, Namdaemun Market, '
+                'Manseon Hof, Yangdaejang, Daesong Galbi, Jinju-jip and Kim Hee-seon Jeju Momguk; Tongin Market is '
+                'open 11:00–16:00 (fourth Sunday). Monday 28: Yukhoe Jamaejip, Deoksugung and Leeum close, and '
+                'Tongin’s lunchbox cafe shuts. Tuesday 29: Gyeongbokgung, Jongmyo and Jagalchi Market close (the '
+                'fifth Tuesday). Wednesday 30: Jamae Guksu closes; MMCA Seoul is free for Culture Day; the National '
+                'Museum keeps its night hours to 21:00. Thursday 31: no closure among the places that publish the '
+                'day — the Gwangalli countdown at 23:50 (3,000 drones and lasers), the Bosingak bell-ringing '
+                '23:15–00:25 and the N Seoul Tower cable car running to 24:00. Friday 1 January: five places close '
+                'for New Year’s Day — DDP, Jinju-jip, the National Museum of Korea, Leeum and MMCA Seoul.'),
                ('Tongin Market and the third Sunday',
                 'The market itself shuts on the third Sunday of each month (20 December, then 17 January and 21 '
                 'February); its coin lunchbox cafe also closes every Monday. On any other day coins are sold '
-                '11:00–15:00 on weekdays and 11:00–16:00 at weekends; today, Christmas Day, the lunchbox cafe is '
-                'open 11:00–16:00. The customer centre is under rebuilding work to 30 January 2027.'),
+                '11:00–15:00 on weekdays and 11:00–16:00 at weekends; today, Saturday, the lunchbox cafe is open '
+                '11:00–16:00, and tomorrow (fourth Sunday) the market is open 11:00–16:00 too. The customer centre '
+                'is under rebuilding work to 30 January 2027.'),
                ('Today in Seoul',
-                'Christmas Day hours: National Museum of Korea 09:30–17:30 (last entry 17:00), MMCA Seoul '
-                '10:00–18:00, N Seoul Tower 10:00–23:00 on public holidays, Seoul Sky 10:30–23:00, Coex Aquarium '
+                'Saturday hours: National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul '
+                '10:00–21:00, N Seoul Tower 10:00–23:00 at weekends, Seoul Sky 10:30–23:00, Coex Aquarium '
                 '10:00–20:00 (last entry 19:00), DDP 10:00–20:00. Deoksugung 09:00–21:00. Seoul Plaza ice rink '
                 '10:00–00:30 at ₩1,000. Seoul Light Gwanghwamun 18:00–23:00 with the Gwanghwamun Market 17:30–22:30 '
-                'today; the DDP media facade is extended to 23:00 on 25 and 26 December; the Seoul Lantern Festival '
+                'tonight; the DDP media facade is extended to 23:00 for its last night; the Seoul Lantern Festival '
                 'on Cheonggyecheon runs 18:00–23:00. Sunset 17:19. The 01:00 last-bus extension runs on 87 routes '
-                'through 31 December, except Sundays and public holidays (so not tonight).'),
+                'through 31 December, except Sundays and public holidays — so it runs tonight.'),
                ('Today in Busan and Jeju',
-                'Taejongdae’s free shuttle runs today (Wednesday to Sunday, 09:30–17:30, tickets from 09:10; the '
-                'Danubi train stays off while safety work continues). No drone show at Gwangalli today: the December '
-                'rounds are Saturday 26 December, 19:00 and 21:00, and the countdown on 31 December. Jamae Guksu in '
-                'Jeju is open today 09:00–18:00 (closed every Wednesday, next on 30 December). Manjanggul opens '
-                '09:00–17:00 (its first Wednesday closure next falls on 6 January 2027).'),
+                'The Gwangalli Beach drone show flies tonight at 19:00 and 21:00 (“Santa and Friends, Mission '
+                'Clear!”, 1,100 drones); the next round is the countdown on 31 December at 23:50. Taejongdae’s free '
+                'shuttle runs today (Wednesday to Sunday, 09:30–17:30, tickets from 09:10; the Danubi train stays '
+                'off while safety work continues). Jamae Guksu in Jeju is open today 09:00–18:00 (closed every '
+                'Wednesday, next on 30 December). Manjanggul opens 09:00–17:00 (its first Wednesday closure next '
+                'falls on 6 January 2027).'),
                ('Where to check',
-                'The Tongin notice carried in the spot, the palace rule behind the Christmas list, and the '
+                'The Tongin notice carried in the spot, the palace rule behind the holiday list, and the '
                 'closing-day ledger the date filter reads — all linked under Check it yourself.')],
-        'wx_h': 'Seoul today: mostly clear, 3/−11 °C, no precipitation',
-        'wx_b': 'Mostly clear all day, −11 °C before dawn and 3 °C at its warmest in the afternoon, no precipitation '
-                'and a light wind. Saturday is clear and colder, −7 °C with a −14 °C morning; Sunday brings snow, '
-                '−2/−11 °C (51%), and Monday flurries, 2/−3 °C (47%). Sunset 17:19, sunrise 07:44.',
+        'wx_h': 'Seoul today: clear, −6/−13 °C, no precipitation',
+        'wx_b': 'Clear all day, −13 °C before dawn and −6 °C at its warmest in the afternoon, no precipitation and '
+                'a light wind. Sunday brings snow, −2/−11 °C (39%), and Monday flurries, 2/−3 °C (35%). Sunrise '
+                '07:45, sunset 17:19.',
         'act': [('In Seoul today',
-                 'A crisp, clear Christmas Day and the city is open: Gyeongbokgung (09:00–17:00), the National '
-                 'Museum to 17:30, MMCA Seoul to 18:00, Deoksugung to 21:00, the rink 10:00–00:30, the 18 places on '
-                 'the Christmas list — and Jongmyo on general-viewing hours 09:00–17:30 (not timed tours today). '
-                 'Lights 18:00–23:00 and the Gwanghwamun market 17:30–22:30. Line 5 to Gwanghwamun — a warm coat, '
-                 '−11 °C before dawn.'),
-                ('Tomorrow, Saturday',
-                 'No place closes. The Gwangalli drone show flies at 19:00 and 21:00 (“Santa and friends”, 1,100 '
-                 'drones), the National Museum opens to 21:00, and Seoul Light at the DDP runs to 23:00 again. Clear '
-                 'and cold, −7/−14 °C.'),
+                 'A clear, cold Saturday and the city is open: Gyeongbokgung (09:00–17:00), the National Museum to '
+                 '21:00, MMCA Seoul to 21:00, Deoksugung to 21:00, Jongmyo on general-viewing hours 09:00–17:30, '
+                 'the rink 10:00–00:30. Lights 18:00–23:00 and the Gwanghwamun market 17:30–22:30; the DDP media '
+                 'facade runs to 23:00 for its last night. Line 5 to Gwanghwamun — a warm coat, −13 °C before dawn.'),
+                ('Tomorrow, Sunday',
+                 'Seven places close for their Sunday day off — Euljiro Golden Pork Belly Alley, Namdaemun Market, '
+                 'Manseon Hof, Yangdaejang, Daesong Galbi, Jinju-jip and Kim Hee-seon Jeju Momguk; Tongin Market is '
+                 'open 11:00–16:00 (fourth Sunday). Snow, −2/−11 °C.'),
                 ('Jeju and Busan',
-                 'Jamae Guksu is open today 09:00–18:00 (next Wednesday closure 30 December). Manjanggul opens '
-                 '09:00–17:00 today (next first-Wednesday closure 6 January 2027). Taejongdae’s free shuttle runs '
-                 '09:30–17:30 today; no Gwangalli drone show tonight — next on Saturday 26 at 19:00 and 21:00.')],
+                 'The Gwangalli drone show flies tonight at 19:00 and 21:00. Taejongdae’s free shuttle runs '
+                 '09:30–17:30 today. Jamae Guksu is open today 09:00–18:00 (next Wednesday closure 30 December). '
+                 'Manjanggul opens 09:00–17:00 today (next first-Wednesday closure 6 January 2027).')],
         'faq': [('Is Jamae Guksu open today?',
-                 'Yes. Jamae Guksu closes every Wednesday, so it is open today, Friday 25 December, 09:00–18:00, '
+                 'Yes. Jamae Guksu closes every Wednesday, so it is open today, Saturday 26 December, 09:00–18:00, '
                  'with a break from 14:30 to 16:10 and the last order at 17:50; its next Wednesday closure is 30 '
                  'December. The queue is shortest outside the lunch hour.'),
                 ('Is the Seongsu brewery open today?',
@@ -2648,393 +2648,329 @@ DAY_COPY = {'en': {'calm': False,
                  'notice is open now.'),
                 ('What does the Asiana change mean today?',
                  'Nothing changes today: the OZ-to-KE switch finished at 14:00 on 18 December, so award tickets, '
-                 "upgrades, Cash & Miles and e-coupons are issued normally, and OZ flight numbers are Korean Air's "
+                 'upgrades, Cash & Miles and e-coupons are issued normally, and OZ flight numbers are Korean Air’s '
                  'KE. Tickets already issued still fly.'),
-                ('What is open on Christmas Day?',
-                 'Everything except Jinju-jip. 18 Seoul places publish 25 December as an open day and the palaces '
-                 'open on the palace rule — Gyeongbokgung opens on 25 December because its Tuesday closing shifts '
-                 'off a public holiday (09:00–17:00, last entry 16:00), Deoksugung 09:00–21:00 (last entry 20:00) — '
-                 'and Jongmyo opens on its general-viewing hours 09:00–17:30 (last entry 16:30). One place in the '
-                 'checked list is closed today: Jinju-jip (#53), closed every Sunday and on public holidays; it '
-                 'reopens Saturday 10:00–19:00. Six places keep special hours today (#40 11:00–20:00, #49 '
-                 '11:00–21:00, #62 11:00–16:00, #67 09:00–17:30, #69 09:00–22:00, #104 06:00–24:00). The list is '
-                 'free and needs no account.')],
+                ('Is anything closed today?',
+                 'No. None of the checked 109 closes today, Saturday 26 December — all 109 are open. Jinju-jip '
+                 '(#53) in Yeouido is back at 10:00–19:00 after its holiday closure; it closes every Sunday and '
+                 'public holiday, so it closes again tomorrow, Sunday 27. Saturday hours: the National Museum of '
+                 'Korea 09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00, Jongmyo on general-viewing '
+                 'hours 09:00–17:30 (last entry 16:30), Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung '
+                 '09:00–21:00. The Gwangalli Beach drone show flies tonight at 19:00 and 21:00. The list is free '
+                 'and needs no account.')],
         'city': [('What to wear',
-                  'About 3 °C at its warmest and −11 °C before dawn, clear and dry: a warm winter coat, gloves and a '
-                  'scarf. Saturday is colder still at −7 °C with a −14 °C morning, and Sunday brings snow (−2/−11 '
-                  '°C, 51%), so bring waterproof shoes for the weekend.')],
+                  'About −6 °C at its warmest and −13 °C before dawn, clear and dry: a warm winter coat, gloves and '
+                  'a scarf. Sunday brings snow (−2/−11 °C, 39%), so bring waterproof shoes for the weekend.')],
         'src': [('Seoul Brewery',
-                 ['25 Dec',
+                 ['26 Dec',
                   'Seoul Brewery',
                   'https://www.seoulbrewery.com/',
                   'its December notice — temporary closures 1–3 and 17 December and 12:00–24:00 otherwise, no '
-                  'regular closing day; the 25 December pass confirms 12:00–24:00 today']),
+                  'regular closing day; the 26 December pass confirms 12:00–24:00 today']),
                 ('Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  'the Seoul forecast for today: mostly clear, 3 °C high and −11 °C low, 0% chance of '
-                  'precipitation'])]},
- 'ja': {'calm': False,
-        'title': 'クリスマス：晋州家が休み・6か所は特別時間',
-        'desc': '12月25日（金）クリスマス：確認済み109か所のうち休みは晋州家1か所、6か所は特別時間。ソウルは晴れ、3/−11℃。',
-        'h1': '{cjk_day}ソウル：クリスマス — 晋州家が休み、6か所は特別時間',
+                  'the Seoul forecast for today: clear, −6 °C high and −13 °C low, 0% chance of precipitation'])]},
+ 'ja': {'calm': True,
+        'title': '本日休みなし：広安里ドローンショー19:00・21:00',
+        'desc': '確認済み109か所のうち本日12月26日（土）の休みはありません。晋州家は10:00〜19:00で営業再開、広安里のドローンショーは19:00・21:00。ソウルは晴れ、−6/−13℃。',
+        'h1': '{cjk_day}ソウル：本日休みなし、広安里のドローンショーは今夜',
         'sub': '{cjk_date} '
-               '{time}（韓国時間）確認。確認済み109か所のうち本日12月25日（金）クリスマスに休みなのは晋州家（ヨイド）1か所だけです（毎週日曜と祝日が休み、明日土曜10:00〜19:00に営業再開）。ほかの108か所は営業しています。クリスマス特別時間は6か所：コーヒー漢薬房（#40）11:00〜20:00、テソンカルビ（#49）11:00〜21:00、通仁市場の弁当カフェ（#62）11:00〜16:00、オニオン安国（#69）09:00〜22:00、カフェ・デルムンド（#104）06:00〜24:00。宗廟は祝日が一般観覧日（時間制観覧日ではない）のため一般観覧09:00〜17:30（最終入場16:30）です（カカオの18:00表記より宮殿ルールを優先）。景福宮09:00〜17:00（最終入場16:00）、国立中央博物館09:30〜17:30（最終入場17:00）、国立現代美術館ソウル10:00〜18:00、徳寿宮09:00〜21:00（最終入場20:00）。太宗台の無料シャトルは本日運行（09:30〜17:30、乗車券09:10〜）。Nソウルタワーは本日10:00〜23:00。ソウルスカイ10:30〜23:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）。ソウル広場のスケートリンクは10:00〜00:30（₩1,000）。今週：土曜12月26日は広安里のドローンショーが19:00・21:00で国立中央博物館は21:00まで、日曜12月27日は日曜定休の7か所が休みで通仁市場は営業（11:00〜16:00、第四日曜）、月曜12月28日はユッケジャメチプ・徳寿宮・リウムが休み、火曜12月29日は景福宮・宗廟・チャガルチ市場が休み、水曜12月30日はチャメグクスが休みで国立現代美術館ソウルは文化の日で無料、木曜12月31日は広安里のカウントダウン23:50とNソウルタワーのケーブルカーが24:00までです。ソウルは晴れ、明け方−11℃・最高3℃、降水なし。土曜は晴れてさらに寒く−7/−14℃、日曜は雪（−2/−11℃、51%）。日の入り17:19。',
-        'badge': '本日 — 休み1か所：晋州家',
-        'status_b': '確認済み109か所のうち本日クリスマス（12月25日・金）に休みなのは晋州家（ヨイド）1か所です（毎週日曜と祝日が休み、明日土曜10:00〜19:00に再開）。6か所はクリスマス特別時間（#40 '
-                    '11:00〜20:00、#49 11:00〜21:00、#62 11:00〜16:00、#67 09:00〜17:30・最終入場16:30、#69 09:00〜22:00、#104 '
-                    '06:00〜24:00）で、ソウルの18か所が本日を営業日として公表しています。宗廟は時間制観覧ではなく一般観覧日で、景福宮09:00〜17:00、国立中央博物館09:30〜17:30、国立現代美術館ソウル10:00〜18:00、徳寿宮09:00〜21:00。冬の予定はすべて予定どおり：光化門のライトは18:00〜23:00・マーケットとともに1月10日まで毎晩、DDPのソウルライトは18:00〜23:00で1月3日まで（ファサードは12月25・26日23:00まで延長）、清渓川のソウル灯籠祭は18:00〜23:00で1月31日まで、最終バスは12月31日まで87路線で01:00（日曜・祝日は除く）。',
-        'status_rows': [('本日 12/25（金）クリスマス',
-                         '晋州家が休み（土10:00に再開）、6か所は特別時間（#40・49・62・67・69・104）、宗廟は一般観覧09:00〜17:30、ソウルの18か所が営業'),
-                        ('明日 12/26（土）', '定休なし。広安里ドローンショー19:00・21:00、国立中央博物館は21:00まで、DDPソウルライトは23:00まで'),
-                        ('ソウル天気', '晴れ、明け方−11℃・最高3℃、降水なし。日の出07:44、日の入り17:19'),
-                        ('12/27（日）〜29（火）', '日：日曜定休7か所が休み、通仁市場は11:00〜16:00営業。月：ユッケジャメチプ・徳寿宮・リウム。火：景福宮・宗廟・チャガルチ市場')],
+               '{time}（韓国時間）確認。確認済み109か所のうち本日12月26日（土）に休みの場所はなく、109か所すべて営業しています。ヨイドの晋州家（#53）は祝日の休みが明けて本日10:00〜19:00で営業再開（毎週日曜と祝日が休みのため、明日日曜はまた休み）。広安里海水浴場のドローンライトショーは今夜19:00・21:00（「サンタと仲間たち、ミッションクリア！」1,100機）。国立中央博物館は土曜夜間開館で09:30〜21:00、国立現代美術館ソウルは同館の土曜時間で10:00〜21:00（カカオ上位の一致は別の場所で、その10:30〜18:30は使いません）。宗廟は一般観覧09:00〜17:30（最終入場16:30）— '
+               '土曜は時間制観覧日ではありません。景福宮09:00〜17:00（最終入場16:00）、徳寿宮09:00〜21:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜23:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
+               '10:00〜20:00。太宗台の無料シャトルは本日運行（09:30〜17:30、乗車券09:10〜）。DDPのメディアファサード23:00延長は今夜が最終日、ソウル広場のスケートリンクは10:00〜00:30（₩1,000）。今週：日曜12月27日は日曜定休の7か所（乙支路サンスカプサンと路地サムギョプサル、南大門市場、万善ホフ、両大腸、テソンカルビ、晋州家、キム・ヒソン済州モムグク）が休みで、通仁市場は営業（11:00〜16:00、第四日曜）、月曜12月28日はユッケジャメチプ・徳寿宮・リウムが休み、火曜12月29日は景福宮・宗廟・チャガルチ市場が休み、水曜12月30日はチャメグクスが休みで国立現代美術館ソウルは文化の日で無料、木曜12月31日は広安里のカウントダウン23:50とNソウルタワーのケーブルカーが24:00まで、金曜1月1日は元日でDDP・晋州家・国立中央博物館・リウム・国立現代美術館ソウルの5か所が休みです。ソウルは晴れ、明け方−13℃・最高−6℃、降水なし。日曜は雪で−2/−11℃（39%）。日の出07:45、日の入り17:19。',
+        'badge': '本日 — 休みなし：109か所すべて営業',
+        'status_b': '確認済み109か所のうち本日12月26日（土）に休みの場所はなく、109か所すべてが開いています。ヨイドの晋州家は祝日の休みが明けて本日10:00〜19:00で再開（毎週日曜と祝日が休みのため、明日日曜はまた休み）。広安里海水浴場のドローンライトショーは今夜19:00・21:00（「サンタと仲間たち、ミッションクリア！」1,100機）。土曜の時間：国立中央博物館09:30〜21:00、国立現代美術館ソウル10:00〜21:00、宗廟は一般観覧09:00〜17:30（最終入場16:30）、景福宮09:00〜17:00、徳寿宮09:00〜21:00。DDPのメディアファサード23:00延長は今夜まで。冬の予定はすべて予定どおり：光化門のライトは毎晩18:00〜23:00・マーケットとともに1月10日まで（本日は17:30〜22:30）、DDPのソウルライトは18:00〜23:00で1月3日まで、清渓川のソウル灯籠祭は18:00〜23:00で1月31日まで、最終バスは12月31日まで87路線で01:00（日曜・祝日は除く）。',
+        'status_rows': [('本日 12/26（土）',
+                         '定休なし：109か所すべて営業。晋州家は10:00〜19:00で再開、広安里ドローンショー19:00・21:00、国立中央博物館は21:00まで、国立現代美術館ソウルは21:00まで、DDPファサード23:00は今夜が最終日'),
+                        ('明日 12/27（日）',
+                         '日曜定休7か所が休み（#1・10・38・39・49・53・102）、通仁市場は11:00〜16:00営業（第四日曜）'),
+                        ('ソウル天気',
+                         '晴れ、明け方−13℃・最高−6℃、降水なし。日の出07:45、日の入り17:19'),
+                        ('12/28（月）〜30（水）',
+                         '月：ユッケジャメチプ・徳寿宮・リウム。火：景福宮・宗廟・チャガルチ市場。水：チャメグクス、国立現代美術館ソウルは文化の日で無料')],
         'go_h': '本日の営業時間と、今週の予定',
-        'go_lead': '12月25日（金）クリスマス：確認済み109か所のうち休みは晋州家1か所だけ、6か所は特別時間で、宮殿・国立中央博物館・国立現代美術館ソウルは開いています。',
-        'go': [('本日 12月25日（金）クリスマス',
-                '休みは1か所：ヨイドの晋州家（#53）で、毎週日曜と祝日が休みです — '
-                '本日はクリスマスなので休みで、明日土曜10:00〜19:00に再開します。ほかの108か所は営業しています。本日の特別時間：コーヒー漢薬房11:00〜20:00（#40）、テソンカルビ11:00〜21:00（#49）、通仁市場の弁当カフェ11:00〜16:00（#62）、オニオン安国09:00〜22:00（#69）、カフェ・デルムンド06:00〜24:00（#104）。宗廟は09:00〜17:30（最終入場16:30）— '
-                '祝日は時間制観覧ではなく一般観覧日です。景福宮09:00〜17:00（最終入場16:00）、徳寿宮09:00〜21:00（最終入場20:00）、国立中央博物館09:30〜17:30（最終入場17:00）、国立現代美術館ソウル10:00〜18:00、リウム10:00〜18:00。太宗台の無料シャトルは09:30〜17:30（乗車券09:10〜）、釜山のチャガルチ市場も営業（次の休みは12月29日火曜）。'),
+        'go_lead': '12月26日（土）：確認済み109か所に本日の休みはなく、すべて営業しています。晋州家は10:00〜19:00で再開、広安里のドローンショーは今夜19:00・21:00です。',
+        'go': [('本日 12月26日（土）',
+                '休みの場所はなく、109か所すべてが営業しています。ヨイドの晋州家（#53）は祝日の休みが明けて本日10:00〜19:00で再開（毎週日曜と祝日が休みのため、明日は休み）。広安里海水浴場のドローンライトショーは今夜19:00・21:00（「サンタと仲間たち、ミッションクリア！」1,100機）。宗廟は一般観覧09:00〜17:30（最終入場16:30）— '
+                '土曜は時間制観覧日ではありません。景福宮09:00〜17:00（最終入場16:00）、徳寿宮09:00〜21:00、国立中央博物館09:30〜21:00（土曜夜間開館）、国立現代美術館ソウル10:00〜21:00（同館の土曜時間 — '
+                'カカオ上位の一致は別の場所）、リウム10:00〜18:00。太宗台の無料シャトルは09:30〜17:30（乗車券09:10〜）、釜山のチャガルチ市場も営業（次の休みは12月29日火曜）。'),
                ('今週の予定',
-                '土曜12/26：休みの場所はなく、広安里のドローンショーが19:00・21:00（「サンタと仲間たち」1,100機）、国立中央博物館は21:00まで、DDPのソウルライトも23:00までです。日曜12/27：日曜定休の7か所（乙支路サンスカプサンと路地サムギョプサル、南大門市場、万善ホフ、両大腸、テソンカルビ、晋州家、キム・ヒソン済州モムグク）が休み、通仁市場は11:00〜16:00営業（第四日曜）。月曜12/28：ユッケジャメチプ・徳寿宮・リウムが休み、通仁の弁当カフェも休み。火曜12/29：景福宮、宗廟、チャガルチ市場（第五火曜）が休み。水曜12/30：チャメグクスが休み、国立現代美術館ソウルは文化の日で無料、国立中央博物館は夜間開館で21:00まで。木曜12/31：この日を公表している69か所に休みはなく、広安里のカウントダウン23:50（3,000機とレーザー）、Nソウルタワーのケーブルカーは24:00まで。1月1日（金）：国立中央博物館と国立現代美術館ソウルは元日休館です。'),
+                '日曜12/27：日曜定休の7か所（乙支路サンスカプサンと路地サムギョプサル、南大門市場、万善ホフ、両大腸、テソンカルビ、晋州家、キム・ヒソン済州モムグク）が休み、通仁市場は11:00〜16:00営業（第四日曜）。月曜12/28：ユッケジャメチプ・徳寿宮・リウムが休み、通仁の弁当カフェも休み。火曜12/29：景福宮、宗廟、チャガルチ市場（第五火曜）が休み。水曜12/30：チャメグクスが休み、国立現代美術館ソウルは文化の日で無料、国立中央博物館は夜間開館で21:00まで。木曜12/31：この日を公表している場所に休みはなく、広安里のカウントダウン23:50（3,000機とレーザー）、普信閣の除夜の鐘23:15〜00:25、Nソウルタワーのケーブルカーは24:00まで。1月1日（金）：元日でDDP・晋州家・国立中央博物館・リウム・国立現代美術館ソウルの5か所が休みです。'),
                ('通仁市場と第三日曜',
-                '市場全体は毎月第三日曜に休みます（12月20日、続いて1月17日・2月21日）。銅銭の弁当カフェも毎週月曜に休み。それ以外の日は平日11:00〜15:00・週末11:00〜16:00に銅銭が買え、本日クリスマスは弁当カフェが11:00〜16:00営業です。顧客センターは2027年1月30日まで改修中です。'),
+                '市場全体は毎月第三日曜に休みます（12月20日、続いて1月17日・2月21日）。銅銭の弁当カフェも毎週月曜に休み。それ以外の日は平日11:00〜15:00・週末11:00〜16:00に銅銭が買え、本日土曜は弁当カフェが11:00〜16:00営業、明日（第四日曜）も市場は11:00〜16:00で開いています。顧客センターは2027年1月30日まで改修中です。'),
                ('本日のソウル',
-                'クリスマスの時間：国立中央博物館09:30〜17:30（最終入場17:00）、国立現代美術館ソウル10:00〜18:00、Nソウルタワーは祝日10:00〜23:00、ソウルスカイ10:30〜23:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
-                '10:00〜20:00。徳寿宮09:00〜21:00。ソウル広場のスケートリンク10:00〜00:30（₩1,000）。光化門ライト18:00〜23:00・光化門マーケットは本日17:30〜22:30、DDPのメディアファサードは12月25・26日23:00まで延長、清渓川のソウル灯籠祭は18:00〜23:00。日の入り17:19。01:00までの最終バス延長は12月31日まで87路線で運行します（日曜・祝日は除くため今夜は運休）。'),
+                '土曜の時間：国立中央博物館09:30〜21:00（土曜夜間開館）、国立現代美術館ソウル10:00〜21:00、Nソウルタワーは週末10:00〜23:00、ソウルスカイ10:30〜23:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
+                '10:00〜20:00。徳寿宮09:00〜21:00。ソウル広場のスケートリンク10:00〜00:30（₩1,000）。光化門ライト18:00〜23:00・光化門マーケットは本日17:30〜22:30、DDPのメディアファサードは今夜23:00まで延長、清渓川のソウル灯籠祭は18:00〜23:00。日の入り17:19。01:00までの最終バス延長は12月31日まで87路線で運行します（日曜・祝日は除くため今夜は運行）。'),
                ('本日の釜山・済州',
-                '太宗台の無料シャトルは本日運行します（水〜日09:30〜17:30、乗車券09:10〜。ダヌビ列車は安全点検のため運休中）。広安里のドローンショーは本日なし：12月の回は12月26日（土）19:00・21:00と12月31日のカウントダウンです。済州のチャメグクスは本日09:00〜18:00で営業（毎週水曜休み、次回は12月30日）。万丈窟は09:00〜17:00（最初の水曜休館は次の2027年1月6日）。'),
-               ('確認するなら', 'スポットに載せた通仁市場の告知、クリスマス一覧の背景の宮殿ルール、日付フィルターが読む休館日台帳 — すべて下の「自分で確認」にリンクしています。')],
-        'wx_h': '本日のソウル：晴れ、3/−11℃、降水なし',
-        'wx_b': '一日を通して晴れ、明け方−11℃・午後最高3℃、降水なしで風は弱い。土曜は晴れてさらに寒く−7℃・朝は−14℃、日曜は雪（−2/−11℃、51%）、月曜は小雪が舞う見込みです（2/−3℃、47%）。日の入り17:19、日の出07:44。',
+                '広安里海水浴場のドローンライトショーは今夜19:00・21:00（「サンタと仲間たち、ミッションクリア！」1,100機）、次の回は12月31日23:50のカウントダウンです。太宗台の無料シャトルは本日運行します（水〜日09:30〜17:30、乗車券09:10〜。ダヌビ列車は安全点検のため運休中）。済州のチャメグクスは本日09:00〜18:00で営業（毎週水曜休み、次回は12月30日）。万丈窟は09:00〜17:00（最初の水曜休館は次の2027年1月6日）。'),
+               ('確認するなら',
+                'スポットに載せた通仁市場の告知、祝日一覧の背景の宮殿ルール、日付フィルターが読む休館日台帳 — すべて下の「自分で確認」にリンクしています。')],
+        'wx_h': '本日のソウル：晴れ、−6/−13℃、降水なし',
+        'wx_b': '一日を通して晴れ、明け方−13℃・午後最高−6℃、降水なしで風は弱い。日曜は雪で−2/−11℃（39%）、月曜は小雪が舞う見込みです（2/−3℃、35%）。日の出07:45、日の入り17:19。',
         'act': [('本日ソウル',
-                 '澄んだ晴れのクリスマスで、街は開いています：景福宮（09:00〜17:00）、国立中央博物館は17:30まで、国立現代美術館ソウルは18:00まで、徳寿宮は21:00まで、スケートリンクは10:00〜00:30、クリスマス一覧の18か所 '
-                 '— そして宗廟は一般観覧09:00〜17:30（本日は時間制観覧ではありません）。ライト18:00〜23:00、光化門マーケットは17:30〜22:30。5号線で光化門へ — '
-                 '厚めのコートを、明け方は−11℃です。'),
-                ('明日、土曜',
-                 '休みの場所はありません。広安里のドローンショーが19:00・21:00（「サンタと仲間たち」1,100機）、国立中央博物館は21:00まで、DDPのソウルライトも23:00までです。晴れて寒く、−7/−14℃。'),
+                 '晴れて厳しい寒さの土曜で、街は開いています：景福宮（09:00〜17:00）、国立中央博物館は21:00まで、国立現代美術館ソウルは21:00まで、徳寿宮は21:00まで、宗廟は一般観覧09:00〜17:30、スケートリンクは10:00〜00:30。ライト18:00〜23:00、光化門マーケットは17:30〜22:30、DDPのメディアファサードは今夜が最終日の23:00まで。5号線で光化門へ — '
+                 '厚めのコートを、明け方は−13℃です。'),
+                ('明日、日曜',
+                 '日曜定休の7か所（乙支路サンスカプサンと路地サムギョプサル、南大門市場、万善ホフ、両大腸、テソンカルビ、晋州家、キム・ヒソン済州モムグク）が休み、通仁市場は11:00〜16:00営業（第四日曜）。雪、−2/−11℃。'),
                 ('済州・釜山',
-                 'チャメグクスは本日09:00〜18:00で営業（次の水曜休みは12月30日）。万丈窟は本日09:00〜17:00開放（最初の水曜休館は2027年1月6日）。太宗台の無料シャトルは本日09:30〜17:30運行、広安里のドローンショーは今夜なし '
-                 '— 次は12月26日（土）19:00・21:00。')],
+                 '広安里のドローンショーは今夜19:00・21:00。太宗台の無料シャトルは本日09:30〜17:30運行。チャメグクスは本日09:00〜18:00で営業（次の水曜休みは12月30日）。万丈窟は本日09:00〜17:00開放（最初の水曜休館は2027年1月6日）。')],
         'faq': [('チャメグクスは今日開いていますか？',
-                 'はい。毎週水曜休みなので、本日12月25日（金）は営業しています。09:00〜18:00、14:30〜16:10が休憩、ラストオーダー17:50で、次の水曜休みは12月30日。列が最も短いのは昼どきを外した時間です。'),
-                ('聖水の醸造所は今日開いていますか？', 'はい。ソウルブルワリー聖水は毎日12:00〜24:00、定休日はなく、臨時休業の告知もありません。'),
+                 'はい。毎週水曜休みなので、本日12月26日（土）は営業しています。09:00〜18:00、14:30〜16:10が休憩、ラストオーダー17:50で、次の水曜休みは12月30日。列が最も短いのは昼どきを外した時間です。'),
+                ('聖水の醸造所は今日開いていますか？',
+                 'はい。ソウルブルワリー聖水は毎日12:00〜24:00、定休日はなく、臨時休業の告知もありません。'),
                 ('アシアナの変更で今日気をつけることは？',
                  '今日はもう変わりません：OZからKEへの切り替えは12月18日14:00に完了し、特典航空券・アップグレード・Cash & '
                  'Miles・電子優待券は通常どおり発行できます。OZ便名は大韓航空のKEになりました。発券済みの航空券は有効です。'),
-                ('クリスマスに開いているのは？',
-                 '晋州家以外はすべてです。ソウルの18か所が12月25日を営業日として公表し、宮殿は祝日ルールで開きます — '
-                 '景福宮は火曜休みが祝日にずれるため12月25日も開き（09:00〜17:00、最終入場16:00）、徳寿宮は09:00〜21:00（最終入場20:00）、宗廟は一般観覧日として09:00〜17:30（最終入場16:30）です。確認済み一覧で本日休みなのは晋州家（#53）1か所だけで、毎週日曜と祝日が休み、土曜10:00〜19:00に再開します。本日は6か所が特別時間（#40 '
-                 '11:00〜20:00、#49 11:00〜21:00、#62 11:00〜16:00、#67 09:00〜17:30、#69 09:00〜22:00、#104 '
-                 '06:00〜24:00）。一覧は無料で登録も要りません。')],
+                ('今日休みの場所はありますか？',
+                 'いいえ。確認済み109か所のうち本日12月26日（土）に休みの場所はなく、すべて営業しています。ヨイドの晋州家（#53）は祝日の休みが明けて10:00〜19:00で再開しました（毎週日曜と祝日が休みのため、明日日曜27日はまた休み）。土曜の時間：国立中央博物館09:30〜21:00（土曜夜間開館）、国立現代美術館ソウル10:00〜21:00、宗廟は一般観覧09:00〜17:30（最終入場16:30）、景福宮09:00〜17:00（最終入場16:00）、徳寿宮09:00〜21:00。広安里海水浴場のドローンライトショーは今夜19:00・21:00です。一覧は無料で登録も要りません。')],
         'city': [('服装',
-                  '最高3℃、明け方−11℃、晴れて乾燥：暖かい冬のコート、手袋、マフラーを。土曜は最高−7℃・朝−14℃とさらに冷え、日曜は雪（−2/−11℃、51%）なので、週末は防水の靴を持ってください。')],
+                  '最高−6℃、明け方−13℃、晴れて乾燥：暖かい冬のコート、手袋、マフラーを。日曜は雪（−2/−11℃、39%）なので、週末は防水の靴を持ってください。')],
         'src': [('ソウルブルワリー',
-                 ['25 Dec',
+                 ['26 Dec',
                   'ソウルブルワリー',
                   'https://www.seoulbrewery.com/',
-                  '12月の告知 — 1〜3日と17日の臨時休業、それ以外は12:00〜24:00で定休日なし。25日の確認で本日も12:00〜24:00']),
+                  '12月の告知 — 1〜3日と17日の臨時休業、それ以外は12:00〜24:00で定休日なし。26日の確認で本日も12:00〜24:00']),
                 ('Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '本日のソウル予報：晴れ、最高3℃・最低−11℃、降水確率0%'])]},
- 'tw': {'calm': False,
-        'title': '聖誕節：晉州家公休・6 處特別時間',
-        'desc': '12 月 25 日（週五）聖誕節：已核對的 109 處只有晉州家公休，6 處有特別時間。首爾晴，3/−11°C。',
-        'h1': '{cjk_day}首爾：聖誕節 — 晉州家公休，6 處有特別時間',
-        'sub': '{cjk_date} {time}（韓國時間）核對。已核對的 109 處裡今天（12 月 25 日週五）聖誕節公休的只有晉州家（汝矣島）1 處（每週日與國定假日公休，明天週六 10:00–19:00 '
-               '恢復營業），其他 108 處都開放。聖誕特別時間 6 處：Coffee '
-               'Hanyakbang（#40）11:00–20:00、大成排骨（#49）11:00–21:00、通仁市場便當咖啡館（#62）11:00–16:00、Onion '
-               '安國（#69）09:00–22:00、Cafe Delmoondo（#104）06:00–24:00。宗廟今天是國定假日＝一般參觀日（不是定時參觀日），一般參觀 09:00–17:30（最後入場 '
-               '16:30）（Kakao 寫 18:00，以宮殿規則為準）。景福宮 09:00–17:00（最後入場 16:00）、國立中央博物館 09:30–17:30（最後入場 17:00）、國立現代美術館首爾 '
-               '10:00–18:00、德壽宮 09:00–21:00（最後入場 20:00）。太宗臺免費接駁車今天行駛（09:30–17:30，票券 09:10 起）。N 首爾塔今天 '
-               '10:00–23:00；首爾天空 10:30–23:00、COEX 水族館 10:00–20:00（最後入場 19:00）。首爾廣場溜冰場 10:00–00:30（₩1,000）。本週：週六 12 月 '
-               '26 日廣安里無人機秀 19:00、21:00，國立中央博物館開到 21:00；週日 12 月 27 日固定公休 7 處休息，通仁市場營業（11:00–16:00，第四個週日）；週一 12 月 28 '
-               '日肉膾姊妹家、德壽宮、Leeum 休息；週二 12 月 29 日景福宮、宗廟、札嘎其市場休息；週三 12 月 30 日姊妹麵條休息、國立現代美術館首爾文化日免費；週四 12 月 31 日廣安里倒數 '
-               '23:50，N 首爾塔纜車開到 24:00。首爾晴，日出前 −11°C、最高 3°C，沒有降水；週六晴且更冷 −7/−14°C，週日下雪（−2/−11°C，51%）。日落 17:19。',
-        'badge': '今日 — 公休 1 處：晉州家',
-        'status_b': '已核對的 109 處裡今天聖誕節（12 月 25 日週五）公休的只有晉州家（汝矣島）1 處（每週日與國定假日公休，明天週六 10:00–19:00 恢復營業）。6 處有聖誕特別時間（#40 '
-                    '11:00–20:00、#49 11:00–21:00、#62 11:00–16:00、#67 09:00–17:30（最後入場 16:30）、#69 09:00–22:00、#104 '
-                    '06:00–24:00），首爾 18 處公告這天營業。宗廟是一般參觀日而非定時參觀，景福宮 09:00–17:00、國立中央博物館 09:30–17:30、國立現代美術館首爾 '
-                    '10:00–18:00、德壽宮 09:00–21:00。冬季行程都照計畫：光化門燈光每晚 18:00–23:00 到 1 月 10 日、市集到 1 月 10 日，DDP 首爾之光 '
-                    '18:00–23:00 到 1 月 3 日（光雕 12/25–26 延長到 23:00），清溪川首爾燈節 18:00–23:00 到 1 月 31 日，末班公車 12 月 31 日止 87 '
-                    '條路線 01:00（週日與國定假日除外）。',
-        'status_rows': [('今天 12/25（五）聖誕',
-                         '晉州家公休（週六 10:00 恢復）；6 處特別時間（#40・49・62・67・69・104）；宗廟一般參觀 09:00–17:30；首爾 18 處營業'),
-                        ('明天 12/26（六）', '沒有公休；廣安里無人機秀 19:00、21:00；國立中央博物館到 21:00；DDP 首爾之光到 23:00'),
-                        ('首爾天氣', '晴，日出前 −11°C・最高 3°C，沒有降水；日出 07:44、日落 17:19'),
-                        ('12/27（日）至 29（二）', '週日：固定公休 7 處休息，通仁市場 11:00–16:00 營業。週一：肉膾姊妹家、德壽宮、Leeum。週二：景福宮、宗廟、札嘎其市場')],
+                  '本日のソウル予報：晴れ、最高−6℃・最低−13℃、降水確率0%'])]},
+ 'tw': {'calm': True,
+        'title': '週六 12/26：無公休・廣安里無人機秀今晚',
+        'desc': '已核對的 109 處今天（12 月 26 日週六）沒有公休，全部開放。晉州家恢復 10:00–19:00 營業，廣安里無人機秀今晚 19:00、21:00。首爾晴，−6/−13°C。',
+        'h1': '{cjk_day}首爾：今天沒有公休，廣安里無人機秀今晚登場',
+        'sub': '{cjk_date} {time}（韓國時間）核對。已核對的 109 處裡今天（12 月 26 日週六）沒有公休，109 處全部開放。汝矣島的晉州家（#53）在假日公休後今天 10:00–19:00 恢復營業（每週日與國定假日公休，明天週日再休）。廣安里海水浴場無人機燈光秀今晚 19:00、21:00（「聖誕老人與朋友們」1,100 架）。國立中央博物館為週六夜間開放 09:30–21:00，國立現代美術館首爾依館方週六時間 10:00–21:00（Kakao 搜尋第一筆是別的地方，其 10:30–18:30 不採用）。宗廟一般參觀 09:00–17:30（最後入場 16:30）— 週六不是定時參觀日。景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、N 首爾塔 10:00–23:00、首爾天空 10:30–23:00、COEX 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。太宗臺免費接駁車今天行駛（09:30–17:30，票券 09:10 起）。DDP 光雕延長到 23:00 今晚最後一天；首爾廣場溜冰場 10:00–00:30（₩1,000）。本週：週日 12 月 27 日固定公休 7 處（乙支路山水甲山・巷弄五花肉、南大門市場、萬善 Hof、梁大醬、大成排骨、晉州家、金喜善濟州海藻湯）休息，通仁市場營業（11:00–16:00，第四個週日）；週一 12 月 28 日肉膾姊妹家、德壽宮、Leeum 休息；週二 12 月 29 日景福宮、宗廟、札嘎其市場休息；週三 12 月 30 日姊妹麵條休息、國立現代美術館首爾文化日免費；週四 12 月 31 日廣安里倒數 23:50、普信閣跨年鐘 23:15–00:25、N 首爾塔纜車開到 24:00；週五 1 月 1 日元旦 DDP、晉州家、國立中央博物館、Leeum、國立現代美術館首爾 5 處休息。首爾晴，日出前 −13°C、最高 −6°C，沒有降水；週日下雪 −2/−11°C（39%）。日出 07:45、日落 17:19。',
+        'badge': '今日 — 沒有公休：109 處全開',
+        'status_b': '已核對的 109 處裡今天（12 月 26 日週六）沒有公休，109 處全部開放；汝矣島的晉州家假日公休後今天 10:00–19:00 恢復營業（每週日與國定假日公休，明天週日再休）。廣安里海水浴場無人機燈光秀今晚 19:00、21:00（「聖誕老人與朋友們」1,100 架）。週六時間：國立中央博物館 09:30–21:00、國立現代美術館首爾 10:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、景福宮 09:00–17:00、德壽宮 09:00–21:00。DDP 光雕延長到 23:00 今晚最後一天。冬季行程都照計畫：光化門燈光每晚 18:00–23:00 到 1 月 10 日、市集到 1 月 10 日（今天 17:30–22:30），DDP 首爾之光 18:00–23:00 到 1 月 3 日，清溪川首爾燈節 18:00–23:00 到 1 月 31 日，末班公車 12 月 31 日止 87 條路線 01:00（週日與國定假日除外）。',
+        'status_rows': [('今天 12/26（六）',
+                         '沒有固定公休：109 處全開；晉州家 10:00–19:00 恢復營業；廣安里無人機秀 19:00、21:00；國立中央博物館到 21:00、國立現代美術館首爾到 21:00；DDP 光雕 23:00 今晚最終夜'),
+                        ('明天 12/27（日）',
+                         '固定公休 7 處休息（#1・10・38・39・49・53・102）；通仁市場 11:00–16:00 營業（第四個週日）'),
+                        ('首爾天氣',
+                         '晴，日出前 −13°C・最高 −6°C，沒有降水；日出 07:45、日落 17:19'),
+                        ('12/28（一）至 30（三）',
+                         '週一：肉膾姊妹家、德壽宮、Leeum。週二：景福宮、宗廟、札嘎其市場。週三：姊妹麵條；國立現代美術館首爾文化日免費')],
         'go_h': '今天的營業時間，以及本週預定',
-        'go_lead': '12 月 25 日（週五）聖誕節：已核對的 109 處只有晉州家 1 處公休，6 處有特別時間，宮殿、國立中央博物館與國立現代美術館首爾都開放。',
-        'go': [('今天 12 月 25 日（週五）聖誕節',
-                '公休 1 處：汝矣島的晉州家（#53），每週日與國定假日公休 — 今天是聖誕節所以休息，明天週六 10:00–19:00 恢復營業。其他 108 處都開放。今天的特別時間：Coffee '
-                'Hanyakbang 11:00–20:00（#40）、大成排骨 11:00–21:00（#49）、通仁市場便當咖啡館 11:00–16:00（#62）、Onion 安國 '
-                '09:00–22:00（#69）、Cafe Delmoondo 06:00–24:00（#104）。宗廟 09:00–17:30（最後入場 16:30）— 國定假日是一般參觀日，不是定時參觀。景福宮 '
-                '09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00（最後入場 20:00）、國立中央博物館 09:30–17:30（最後入場 17:00）、國立現代美術館首爾 '
-                '10:00–18:00、Leeum 10:00–18:00。太宗臺免費接駁車 09:30–17:30（票券 09:10 起），釜山札嘎其市場也營業（下次休息 12 月 29 日週二）。'),
+        'go_lead': '12 月 26 日（週六）：已核對的 109 處今天沒有公休，全部開放 — 晉州家 10:00–19:00 恢復營業，廣安里無人機秀今晚 19:00、21:00。',
+        'go': [('今天 12 月 26 日（週六）',
+                '沒有公休，109 處全部開放。汝矣島的晉州家（#53）假日公休後今天 10:00–19:00 恢復營業（每週日與國定假日公休，明天再休）。廣安里海水浴場無人機燈光秀今晚 19:00、21:00（「聖誕老人與朋友們」1,100 架）。宗廟是一般參觀 09:00–17:30（最後入場 16:30）— '
+                '週六不是定時參觀日。景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、國立中央博物館 09:30–21:00（週六夜間開放）、國立現代美術館首爾 10:00–21:00（館方週六時間 — '
+                'Kakao 第一筆是別的地方）、Leeum 10:00–18:00。太宗臺免費接駁車 09:30–17:30（票券 09:10 起），釜山札嘎其市場也營業（下次休息 12 月 29 日週二）。'),
                ('本週預定',
-                '週六 12/26：沒有公休 — 廣安里無人機秀 19:00、21:00（「聖誕老人與朋友們」1,100 架）、國立中央博物館開到 21:00、DDP 首爾之光也到 23:00。週日 '
-                '12/27：固定公休 7 處（乙支路山水甲山・巷弄五花肉、南大門市場、萬善 Hof、梁大醬、大成排骨、晉州家、金喜善濟州海藻湯）休息，通仁市場 11:00–16:00 營業（第四個週日）。週一 '
-                '12/28：肉膾姊妹家、德壽宮、Leeum 休息，通仁便當咖啡館也休息。週二 12/29：景福宮、宗廟、札嘎其市場（第五個週二）休息。週三 '
-                '12/30：姊妹麵條休息、國立現代美術館首爾文化日免費、國立中央博物館夜間開放開到 21:00。週四 12/31：公告這天的 69 處都沒有公休，廣安里倒數 23:50（3,000 架與雷射）、N '
-                '首爾塔纜車開到 24:00。1 月 1 日（週五）：國立中央博物館與國立現代美術館首爾元旦休館。'),
+                '週日 12/27：固定公休 7 處（乙支路山水甲山・巷弄五花肉、南大門市場、萬善 Hof、梁大醬、大成排骨、晉州家、金喜善濟州海藻湯）休息，通仁市場 11:00–16:00 營業（第四個週日）。週一 12/28：肉膾姊妹家、德壽宮、Leeum 休息，通仁便當咖啡館也休息。週二 12/29：景福宮、宗廟、札嘎其市場（第五個週二）休息。週三 12/30：姊妹麵條休息、國立現代美術館首爾文化日免費、國立中央博物館夜間開放開到 21:00。週四 12/31：公告這天的地點都沒有公休，廣安里倒數 23:50（3,000 架與雷射）、普信閣跨年鐘 23:15–00:25、N 首爾塔纜車開到 24:00。週五 1 月 1 日元旦：DDP、晉州家、國立中央博物館、Leeum、國立現代美術館首爾 5 處休息。'),
                ('通仁市場與第三個週日',
-                '市場整個在每月第三個週日休息（12 月 20 日，接著 1 月 17 日、2 月 21 日）；銅錢便當咖啡館也每週一休。其他日子銅錢平日 11:00–15:00、週末 11:00–16:00 '
-                '販售；今天聖誕節便當咖啡館 11:00–16:00 營業。顧客中心整修到 2027 年 1 月 30 日。'),
+                '市場整個在每月第三個週日休息（12 月 20 日，接著 1 月 17 日、2 月 21 日）；銅錢便當咖啡館也每週一休。其他日子銅錢平日 11:00–15:00、週末 11:00–16:00 販售；今天週六便當咖啡館 11:00–16:00 營業，明天（第四個週日）市場也開 11:00–16:00。顧客中心整修到 2027 年 1 月 30 日。'),
                ('今天在首爾',
-                '聖誕節時間：國立中央博物館 09:30–17:30（最後入場 17:00）、國立現代美術館首爾 10:00–18:00、N 首爾塔國定假日 10:00–23:00、首爾天空 '
-                '10:30–23:00、COEX 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。德壽宮 09:00–21:00。首爾廣場溜冰場 '
-                '10:00–00:30（₩1,000）。光化門燈光 18:00–23:00、光化門市集今天 17:30–22:30，DDP 光雕 12 月 25–26 日延長到 23:00，清溪川首爾燈節 '
-                '18:00–23:00。日落 17:19。到 01:00 的末班公車延長 12 月 31 日止在 87 條路線運行（週日與國定假日除外，所以今晚沒有）。'),
+                '週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、國立現代美術館首爾 10:00–21:00、N 首爾塔週末 10:00–23:00、首爾天空 10:30–23:00、COEX 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。德壽宮 09:00–21:00。首爾廣場溜冰場 10:00–00:30（₩1,000）。光化門燈光 18:00–23:00、光化門市集今天 17:30–22:30；DDP 光雕延長到 23:00 今晚最後一天；清溪川首爾燈節 18:00–23:00。日落 17:19。到 01:00 的末班公車延長 12 月 31 日止在 87 條路線運行（週日與國定假日除外，所以今晚有）。'),
                ('今天在釜山與濟州',
-                '太宗臺免費接駁車今天行駛（週三至週日 09:30–17:30，票券 09:10 起；達努比列車因安全檢查停駛中）。廣安里今天沒有無人機秀：12 月的場次是 12 月 26 '
-                '日（週六）19:00、21:00 與 12 月 31 日倒數。濟州姊妹麵條今天 09:00–18:00 營業（每週三公休，下次 12 月 30 日）。萬丈窟 '
-                '09:00–17:00（第一個週三休館下次是 2027 年 1 月 6 日）。'),
-               ('要確認的話', '各景點附帶的通仁市場公告、聖誕清單背後的宮殿規則、日期篩選讀取的休館日清冊 — 都在下方「自己確認」有連結。')],
-        'wx_h': '今日首爾：晴，3/−11°C，沒有降水',
-        'wx_b': '整天晴朗，日出前 −11°C、午後最高 3°C，沒有降水，風不大。週六晴且更冷，最高 −7°C、早晨 −14°C；週日下雪（−2/−11°C，51%），週一飄小雪（2/−3°C，47%）。日落 '
-                '17:19、日出 07:44。',
+                '廣安里海水浴場無人機燈光秀今晚 19:00、21:00（「聖誕老人與朋友們」1,100 架）；下一場是 12 月 31 日 23:50 的倒數。太宗臺免費接駁車今天行駛（週三至週日 09:30–17:30，票券 09:10 起；達努比列車因安全檢查停駛中）。濟州姊妹麵條今天 09:00–18:00 營業（每週三公休，下次 12 月 30 日）。萬丈窟 09:00–17:00（第一個週三休館下次是 2027 年 1 月 6 日）。'),
+               ('要確認的話', '各景點附帶的通仁市場公告、假日清單背後的宮殿規則、日期篩選讀取的休館日清冊 — 都在下方「自己確認」有連結。')],
+        'wx_h': '今日首爾：晴，−6/−13°C，沒有降水',
+        'wx_b': '整天晴朗，日出前 −13°C、午後最高 −6°C，沒有降水，風不大。週日下雪 −2/−11°C（39%），週一飄小雪（2/−3°C，35%）。日出 07:45、日落 17:19。',
         'act': [('今天在首爾',
-                 '晴朗乾爽的聖誕節，城市照常開放：景福宮（09:00–17:00）、國立中央博物館到 17:30、國立現代美術館首爾到 18:00、德壽宮到 21:00、溜冰場 10:00–00:30、聖誕清單上的 '
-                 '18 處 — 宗廟則是一般參觀 09:00–17:30（今天不是定時參觀）。燈光 18:00–23:00、光化門市集 17:30–22:30。搭 5 號線到光化門 — 帶件厚外套，清晨 '
-                 '−11°C。'),
-                ('明天，週六',
-                 '沒有公休。廣安里無人機秀 19:00、21:00（「聖誕老人與朋友們」1,100 架）、國立中央博物館到 21:00、DDP 首爾之光再到 23:00。晴且冷，−7/−14°C。'),
+                 '晴朗寒冷的週六，城市照常開放：景福宮（09:00–17:00）、國立中央博物館到 21:00、國立現代美術館首爾到 21:00、德壽宮到 21:00、宗廟一般參觀 09:00–17:30、溜冰場 10:00–00:30。燈光 18:00–23:00、光化門市集 17:30–22:30；DDP 光雕到 23:00 今晚最後一天。搭 5 號線到光化門 — '
+                 '帶件厚外套，清晨 −13°C。'),
+                ('明天，週日',
+                 '固定公休 7 處（乙支路山水甲山・巷弄五花肉、南大門市場、萬善 Hof、梁大醬、大成排骨、晉州家、金喜善濟州海藻湯）休息，通仁市場 11:00–16:00 營業（第四個週日）。雪，−2/−11°C。'),
                 ('濟州・釜山',
-                 '姊妹麵條今天 09:00–18:00 營業（下次週三公休 12 月 30 日）。萬丈窟今天 09:00–17:00 開放（下一個第一個週三休館 2027 年 1 月 6 日）。太宗臺免費接駁車今天 '
-                 '09:30–17:30 行駛；廣安里今晚沒有無人機秀 — 下次是 12 月 26 日（週六）19:00、21:00。')],
+                 '廣安里無人機秀今晚 19:00、21:00。太宗臺免費接駁車今天 09:30–17:30 行駛。姊妹麵條今天 09:00–18:00 營業（下次週三公休 12 月 30 日）。萬丈窟今天 09:00–17:00 開放（下一個第一個週三休館 2027 年 1 月 6 日）。')],
         'faq': [('姊妹麵條今天有開嗎？',
-                 '有。它每週三公休，所以今天 12 月 25 日（週五）有開，09:00–18:00、14:30–16:10 休息、最後點餐 17:50，下次週三公休是 12 月 30 '
-                 '日。排隊最短的是午餐時段以外的時間。'),
+                 '有。它每週三公休，所以今天 12 月 26 日（週六）有開，09:00–18:00、14:30–16:10 休息、最後點餐 17:50，下次週三公休是 12 月 30 日。排隊最短的是午餐時段以外的時間。'),
                 ('聖水釀酒廠今天有開嗎？', '有。首爾釀酒廠聖水每天 12:00–24:00，沒有固定公休日，現在也沒有臨時公告。'),
                 ('韓亞的變動，今天要注意什麼？',
                  '今天沒有變動：OZ 改 KE 已在 12 月 18 日 14:00 完成，酬賓機票、升等、Cash & Miles 與電子優惠券照常開立，OZ 班號已是大韓航空 KE。已開立的機票照常有效。'),
-                ('聖誕節哪裡有開？',
-                 '除了晉州家以外全部都開。首爾 18 處把 12 月 25 日公告為營業日，宮殿依宮殿規則開放 — 景福宮的週二公休在國定假日順延，所以 12 月 25 日有開（09:00–17:00，最後入場 '
-                 '16:00），德壽宮 09:00–21:00（最後入場 20:00），宗廟依一般參觀日時間 09:00–17:30（最後入場 16:30）。已核對清單中今天公休的只有晉州家（#53）1 '
-                 '處，每週日與國定假日公休，週六 10:00–19:00 恢復營業。今天有 6 處特別時間（#40 11:00–20:00、#49 11:00–21:00、#62 11:00–16:00、#67 '
-                 '09:00–17:30、#69 09:00–22:00、#104 06:00–24:00）。清單免費、不用註冊。')],
-        'city': [('穿著', '最高 3°C、清晨 −11°C，晴朗乾燥：帶件暖和的冬季外套、手套和圍巾。週六最高 −7°C、早晨 −14°C 更冷，週日下雪（−2/−11°C，51%），週末帶雙防水鞋。')],
+                ('今天有公休的地方嗎？',
+                 '沒有。已核對的 109 處今天（12 月 26 日週六）沒有公休，全部開放。汝矣島的晉州家（#53）在假日公休後 10:00–19:00 恢復營業（每週日與國定假日公休，明天週日 27 日再休）。週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、國立現代美術館首爾 10:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00。廣安里海水浴場無人機燈光秀今晚 19:00、21:00。清單免費、不用註冊。')],
+        'city': [('穿著', '最高 −6°C、清晨 −13°C，晴朗乾燥：帶件暖和的冬季外套、手套和圍巾。週日下雪（−2/−11°C，39%），週末帶雙防水鞋。')],
         'src': [('首爾釀酒廠',
-                 ['25 Dec',
+                 ['26 Dec',
                   '首爾釀酒廠',
                   'https://www.seoulbrewery.com/',
-                  '12 月公告 — 12 月 1–3 日與 17 日臨時休業，其他日子 12:00–24:00，沒有固定公休日；25 日確認今天也是 12:00–24:00']),
+                  '12 月公告 — 12 月 1–3 日與 17 日臨時休業，其他日子 12:00–24:00，沒有固定公休日；26 日確認今天也是 12:00–24:00']),
                 ('Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '今日首爾預報：晴，最高 3°C・最低 −11°C，整天降水機率 0%'])]},
- 'cn': {'calm': False,
-        'title': '圣诞节：晋州家公休・6 处特别时间',
-        'desc': '12 月 25 日（周五）圣诞节：已核对的 109 处只有晋州家公休，6 处有特别时间。首尔晴，3/−11°C。',
-        'h1': '{cjk_day}首尔：圣诞节 — 晋州家公休，6 处有特别时间',
-        'sub': '{cjk_date} {time}（韩国时间）核对。已核对的 109 处里今天（12 月 25 日周五）圣诞节公休的只有晋州家（汝矣岛）1 处（每周日与法定节假日公休，明天周六 10:00–19:00 '
-               '恢复营业），其他 108 处都开放。圣诞特别时间 6 处：Coffee '
-               'Hanyakbang（#40）11:00–20:00、大成排骨（#49）11:00–21:00、通仁市场便当咖啡馆（#62）11:00–16:00、Onion '
-               '安国（#69）09:00–22:00、Cafe Delmoondo（#104）06:00–24:00。宗庙今天是法定节假日＝一般参观日（不是定时参观日），一般参观 09:00–17:30（最后入场 '
-               '16:30）（Kakao 写 18:00，以宫殿规则为准）。景福宫 09:00–17:00（最后入场 16:00）、国立中央博物馆 09:30–17:30（最后入场 17:00）、国立现代美术馆首尔 '
-               '10:00–18:00、德寿宫 09:00–21:00（最后入场 20:00）。太宗台免费接驳车今天行驶（09:30–17:30，票券 09:10 起）。N 首尔塔今天 '
-               '10:00–23:00；首尔天空 10:30–23:00、COEX 水族馆 10:00–20:00（最后入场 19:00）。首尔广场滑冰场 10:00–00:30（₩1,000）。本周：周六 12 月 '
-               '26 日广安里无人机秀 19:00、21:00，国立中央博物馆开到 21:00；周日 12 月 27 日固定公休 7 处休息，通仁市场营业（11:00–16:00，第四个周日）；周一 12 月 28 '
-               '日肉脍姊妹家、德寿宫、Leeum 休息；周二 12 月 29 日景福宫、宗庙、札嘎其市场休息；周三 12 月 30 日姊妹面条休息、国立现代美术馆首尔文化日免费；周四 12 月 31 日广安里倒数 '
-               '23:50，N 首尔塔缆车开到 24:00。首尔晴，日出前 −11°C、最高 3°C，没有降水；周六晴且更冷 −7/−14°C，周日下雪（−2/−11°C，51%）。日落 17:19。',
-        'badge': '今日 — 公休 1 处：晋州家',
-        'status_b': '已核对的 109 处里今天圣诞节（12 月 25 日周五）公休的只有晋州家（汝矣岛）1 处（每周日与法定节假日公休，明天周六 10:00–19:00 恢复营业）。6 处有圣诞特别时间（#40 '
-                    '11:00–20:00、#49 11:00–21:00、#62 11:00–16:00、#67 09:00–17:30（最后入场 16:30）、#69 09:00–22:00、#104 '
-                    '06:00–24:00），首尔 18 处公告这天营业。宗庙是一般参观日而非定时参观，景福宫 09:00–17:00、国立中央博物馆 09:30–17:30、国立现代美术馆首尔 '
-                    '10:00–18:00、德寿宫 09:00–21:00。冬季行程都按计划：光化门灯光每晚 18:00–23:00 到 1 月 10 日、市集到 1 月 10 日，DDP 首尔之光 '
-                    '18:00–23:00 到 1 月 3 日（光雕 12/25–26 延长到 23:00），清溪川首尔灯节 18:00–23:00 到 1 月 31 日，末班公交 12 月 31 日止 87 '
-                    '条线路 01:00（周日与法定节假日除外）。',
-        'status_rows': [('今天 12/25（五）圣诞',
-                         '晋州家公休（周六 10:00 恢复）；6 处特别时间（#40・49・62・67・69・104）；宗庙一般参观 09:00–17:30；首尔 18 处营业'),
-                        ('明天 12/26（六）', '没有公休；广安里无人机秀 19:00、21:00；国立中央博物馆到 21:00；DDP 首尔之光到 23:00'),
-                        ('首尔天气', '晴，日出前 −11°C・最高 3°C，没有降水；日出 07:44、日落 17:19'),
-                        ('12/27（日）至 29（二）', '周日：固定公休 7 处休息，通仁市场 11:00–16:00 营业。周一：肉脍姊妹家、德寿宫、Leeum。周二：景福宫、宗庙、札嘎其市场')],
+                  '今日首爾預報：晴，最高 −6°C・最低 −13°C，整天降水機率 0%'])]},
+ 'cn': {'calm': True,
+        'title': '周六 12/26：无公休・广安里无人机秀今晚',
+        'desc': '已核对的 109 处今天（12 月 26 日周六）没有公休，全部开放。晋州家恢复 10:00–19:00 营业，广安里无人机秀今晚 19:00、21:00。首尔晴，−6/−13°C。',
+        'h1': '{cjk_day}首尔：今天没有公休，广安里无人机秀今晚登场',
+        'sub': '{cjk_date} {time}（韩国时间）核对。已核对的 109 处里今天（12 月 26 日周六）没有公休，109 处全部开放。汝矣岛的晋州家（#53）在节假日公休后今天 10:00–19:00 恢复营业（每周日与法定节假日公休，明天周日再休）。广安里海水浴场无人机灯光秀今晚 19:00、21:00（“圣诞老人与朋友们”1,100 架）。国立中央博物馆为周六夜间开放 09:30–21:00，国立现代美术馆首尔按馆方周六时间 10:00–21:00（Kakao 搜索第一笔是别的地方，其 10:30–18:30 不采用）。宗庙一般参观 09:00–17:30（最后入场 16:30）— 周六不是定时参观日。景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、N 首尔塔 10:00–23:00、首尔天空 10:30–23:00、COEX 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。太宗台免费接驳车今天行驶（09:30–17:30，票券 09:10 起）。DDP 光雕延长到 23:00 今晚最后一天；首尔广场滑冰场 10:00–00:30（₩1,000）。本周：周日 12 月 27 日固定公休 7 处（乙支路山水甲山・巷弄五花肉、南大门市场、万善 Hof、梁大酱、大成排骨、晋州家、金喜善济州海藻汤）休息，通仁市场营业（11:00–16:00，第四个周日）；周一 12 月 28 日肉脍姊妹家、德寿宫、Leeum 休息；周二 12 月 29 日景福宫、宗庙、札嘎其市场休息；周三 12 月 30 日姊妹面条休息、国立现代美术馆首尔文化日免费；周四 12 月 31 日广安里倒数 23:50、普信阁跨年钟 23:15–00:25、N 首尔塔缆车开到 24:00；周五 1 月 1 日元旦 DDP、晋州家、国立中央博物馆、Leeum、国立现代美术馆首尔 5 处休息。首尔晴，日出前 −13°C、最高 −6°C，没有降水；周日下雪 −2/−11°C（39%）。日出 07:45、日落 17:19。',
+        'badge': '今日 — 没有公休：109 处全开',
+        'status_b': '已核对的 109 处里今天（12 月 26 日周六）没有公休，109 处全部开放；汝矣岛的晋州家节假日公休后今天 10:00–19:00 恢复营业（每周日与法定节假日公休，明天周日再休）。广安里海水浴场无人机灯光秀今晚 19:00、21:00（“圣诞老人与朋友们”1,100 架）。周六时间：国立中央博物馆 09:30–21:00、国立现代美术馆首尔 10:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、景福宫 09:00–17:00、德寿宫 09:00–21:00。DDP 光雕延长到 23:00 今晚最后一天。冬季行程都按计划：光化门灯光每晚 18:00–23:00 到 1 月 10 日、市集到 1 月 10 日（今天 17:30–22:30），DDP 首尔之光 18:00–23:00 到 1 月 3 日，清溪川首尔灯节 18:00–23:00 到 1 月 31 日，末班公交 12 月 31 日止 87 条线路 01:00（周日与法定节假日除外）。',
+        'status_rows': [('今天 12/26（六）',
+                         '没有固定公休：109 处全开；晋州家 10:00–19:00 恢复营业；广安里无人机秀 19:00、21:00；国立中央博物馆到 21:00、国立现代美术馆首尔到 21:00；DDP 光雕 23:00 今晚最终夜'),
+                        ('明天 12/27（日）',
+                         '固定公休 7 处休息（#1・10・38・39・49・53・102）；通仁市场 11:00–16:00 营业（第四个周日）'),
+                        ('首尔天气',
+                         '晴，日出前 −13°C・最高 −6°C，没有降水；日出 07:45、日落 17:19'),
+                        ('12/28（一）至 30（三）',
+                         '周一：肉脍姊妹家、德寿宫、Leeum。周二：景福宫、宗庙、札嘎其市场。周三：姊妹面条；国立现代美术馆首尔文化日免费')],
         'go_h': '今天的营业时间，以及本周安排',
-        'go_lead': '12 月 25 日（周五）圣诞节：已核对的 109 处只有晋州家 1 处公休，6 处有特别时间，宫殿、国立中央博物馆与国立现代美术馆首尔都开放。',
-        'go': [('今天 12 月 25 日（周五）圣诞节',
-                '公休 1 处：汝矣岛的晋州家（#53），每周日与法定节假日公休 — 今天是圣诞节所以休息，明天周六 10:00–19:00 恢复营业。其他 108 处都开放。今天的特别时间：Coffee '
-                'Hanyakbang 11:00–20:00（#40）、大成排骨 11:00–21:00（#49）、通仁市场便当咖啡馆 11:00–16:00（#62）、Onion 安国 '
-                '09:00–22:00（#69）、Cafe Delmoondo 06:00–24:00（#104）。宗庙 09:00–17:30（最后入场 16:30）— '
-                '法定节假日是一般参观日，不是定时参观。景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00（最后入场 20:00）、国立中央博物馆 09:30–17:30（最后入场 '
-                '17:00）、国立现代美术馆首尔 10:00–18:00、Leeum 10:00–18:00。太宗台免费接驳车 09:30–17:30（票券 09:10 起），釜山札嘎其市场也营业（下次休息 12 '
-                '月 29 日周二）。'),
+        'go_lead': '12 月 26 日（周六）：已核对的 109 处今天没有公休，全部开放 — 晋州家 10:00–19:00 恢复营业，广安里无人机秀今晚 19:00、21:00。',
+        'go': [('今天 12 月 26 日（周六）',
+                '没有公休，109 处全部开放。汝矣岛的晋州家（#53）节假日公休后今天 10:00–19:00 恢复营业（每周日与法定节假日公休，明天再休）。广安里海水浴场无人机灯光秀今晚 19:00、21:00（“圣诞老人与朋友们”1,100 架）。宗庙是一般参观 09:00–17:30（最后入场 16:30）— '
+                '周六不是定时参观日。景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、国立中央博物馆 09:30–21:00（周六夜间开放）、国立现代美术馆首尔 10:00–21:00（馆方周六时间 — '
+                'Kakao 第一笔是别的地方）、Leeum 10:00–18:00。太宗台免费接驳车 09:30–17:30（票券 09:10 起），釜山札嘎其市场也营业（下次休息 12 月 29 日周二）。'),
                ('本周安排',
-                '周六 12/26：没有公休 — 广安里无人机秀 19:00、21:00（“圣诞老人与朋友们”1,100 架）、国立中央博物馆开到 21:00、DDP 首尔之光也到 23:00。周日 '
-                '12/27：固定公休 7 处（乙支路山水甲山・巷弄五花肉、南大门市场、万善 Hof、梁大酱、大成排骨、晋州家、金喜善济州海藻汤）休息，通仁市场 11:00–16:00 营业（第四个周日）。周一 '
-                '12/28：肉脍姊妹家、德寿宫、Leeum 休息，通仁便当咖啡馆也休息。周二 12/29：景福宫、宗庙、札嘎其市场（第五个周二）休息。周三 '
-                '12/30：姊妹面条休息、国立现代美术馆首尔文化日免费、国立中央博物馆夜间开放开到 21:00。周四 12/31：公告这天的 69 处都没有公休，广安里倒数 23:50（3,000 架与激光）、N '
-                '首尔塔缆车开到 24:00。1 月 1 日（周五）：国立中央博物馆与国立现代美术馆首尔元旦休馆。'),
+                '周日 12/27：固定公休 7 处（乙支路山水甲山・巷弄五花肉、南大门市场、万善 Hof、梁大酱、大成排骨、晋州家、金喜善济州海藻汤）休息，通仁市场 11:00–16:00 营业（第四个周日）。周一 12/28：肉脍姊妹家、德寿宫、Leeum 休息，通仁便当咖啡馆也休息。周二 12/29：景福宫、宗庙、札嘎其市场（第五个周二）休息。周三 12/30：姊妹面条休息、国立现代美术馆首尔文化日免费、国立中央博物馆夜间开放开到 21:00。周四 12/31：公告这天的地点都没有公休，广安里倒数 23:50（3,000 架与激光）、普信阁跨年钟 23:15–00:25、N 首尔塔缆车开到 24:00。周五 1 月 1 日元旦：DDP、晋州家、国立中央博物馆、Leeum、国立现代美术馆首尔 5 处休息。'),
                ('通仁市场与第三个周日',
-                '市场整个在每月第三个周日休息（12 月 20 日，接着 1 月 17 日、2 月 21 日）；铜钱便当咖啡馆也每周一休。其他日子铜钱平日 11:00–15:00、周末 11:00–16:00 '
-                '售卖；今天圣诞节便当咖啡馆 11:00–16:00 营业。顾客中心整修到 2027 年 1 月 30 日。'),
+                '市场整个在每月第三个周日休息（12 月 20 日，接着 1 月 17 日、2 月 21 日）；铜钱便当咖啡馆也每周一休。其他日子铜钱平日 11:00–15:00、周末 11:00–16:00 售卖；今天周六便当咖啡馆 11:00–16:00 营业，明天（第四个周日）市场也开 11:00–16:00。顾客中心整修到 2027 年 1 月 30 日。'),
                ('今天在首尔',
-                '圣诞节时间：国立中央博物馆 09:30–17:30（最后入场 17:00）、国立现代美术馆首尔 10:00–18:00、N 首尔塔法定节假日 10:00–23:00、首尔天空 '
-                '10:30–23:00、COEX 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。德寿宫 09:00–21:00。首尔广场滑冰场 '
-                '10:00–00:30（₩1,000）。光化门灯光 18:00–23:00、光化门市集今天 17:30–22:30，DDP 光雕 12 月 25–26 日延长到 23:00，清溪川首尔灯节 '
-                '18:00–23:00。日落 17:19。到 01:00 的末班公交延长 12 月 31 日止在 87 条线路运行（周日与法定节假日除外，所以今晚没有）。'),
+                '周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、国立现代美术馆首尔 10:00–21:00、N 首尔塔周末 10:00–23:00、首尔天空 10:30–23:00、COEX 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。德寿宫 09:00–21:00。首尔广场滑冰场 10:00–00:30（₩1,000）。光化门灯光 18:00–23:00、光化门市集今天 17:30–22:30；DDP 光雕延长到 23:00 今晚最后一天；清溪川首尔灯节 18:00–23:00。日落 17:19。到 01:00 的末班公交延长 12 月 31 日止在 87 条线路运行（周日与法定节假日除外，所以今晚有）。'),
                ('今天在釜山与济州',
-                '太宗台免费接驳车今天行驶（周三至周日 09:30–17:30，票券 09:10 起；达努比列车因安全检查停驶中）。广安里今天没有无人机秀：12 月的场次是 12 月 26 '
-                '日（周六）19:00、21:00 与 12 月 31 日倒数。济州姊妹面条今天 09:00–18:00 营业（每周三公休，下次 12 月 30 日）。万丈窟 '
-                '09:00–17:00（第一个周三休馆下次是 2027 年 1 月 6 日）。'),
-               ('要确认的话', '各景点附带的通仁市场公告、圣诞清单背后的宫殿规则、日期筛选读取的休馆日清册 — 都在下方「自己确认」有链接。')],
-        'wx_h': '今日首尔：晴，3/−11°C，没有降水',
-        'wx_b': '整天晴朗，日出前 −11°C、午后最高 3°C，没有降水，风不大。周六晴且更冷，最高 −7°C、早晨 −14°C；周日下雪（−2/−11°C，51%），周一飘小雪（2/−3°C，47%）。日落 '
-                '17:19、日出 07:44。',
+                '广安里海水浴场无人机灯光秀今晚 19:00、21:00（“圣诞老人与朋友们”1,100 架）；下一场是 12 月 31 日 23:50 的倒数。太宗台免费接驳车今天行驶（周三至周日 09:30–17:30，票券 09:10 起；达努比列车因安全检查停驶中）。济州姊妹面条今天 09:00–18:00 营业（每周三公休，下次 12 月 30 日）。万丈窟 09:00–17:00（第一个周三休馆下次是 2027 年 1 月 6 日）。'),
+               ('要确认的话', '各景点附带的通仁市场公告、节假日清单背后的宫殿规则、日期筛选读取的休馆日清册 — 都在下方「自己确认」有链接。')],
+        'wx_h': '今日首尔：晴，−6/−13°C，没有降水',
+        'wx_b': '整天晴朗，日出前 −13°C、午后最高 −6°C，没有降水，风不大。周日下雪 −2/−11°C（39%），周一飘小雪（2/−3°C，35%）。日出 07:45、日落 17:19。',
         'act': [('今天在首尔',
-                 '晴朗干爽的圣诞节，城市照常开放：景福宫（09:00–17:00）、国立中央博物馆到 17:30、国立现代美术馆首尔到 18:00、德寿宫到 21:00、滑冰场 10:00–00:30、圣诞清单上的 '
-                 '18 处 — 宗庙则是一般参观 09:00–17:30（今天不是定时参观）。灯光 18:00–23:00、光化门市集 17:30–22:30。搭 5 号线到光化门 — 带件厚外套，清晨 '
-                 '−11°C。'),
-                ('明天，周六',
-                 '没有公休。广安里无人机秀 19:00、21:00（“圣诞老人与朋友们”1,100 架）、国立中央博物馆到 21:00、DDP 首尔之光再到 23:00。晴且冷，−7/−14°C。'),
+                 '晴朗寒冷的周六，城市照常开放：景福宫（09:00–17:00）、国立中央博物馆到 21:00、国立现代美术馆首尔到 21:00、德寿宫到 21:00、宗庙一般参观 09:00–17:30、滑冰场 10:00–00:30。灯光 18:00–23:00、光化门市集 17:30–22:30；DDP 光雕到 23:00 今晚最后一天。搭 5 号线到光化门 — '
+                 '带件厚外套，清晨 −13°C。'),
+                ('明天，周日',
+                 '固定公休 7 处（乙支路山水甲山・巷弄五花肉、南大门市场、万善 Hof、梁大酱、大成排骨、晋州家、金喜善济州海藻汤）休息，通仁市场 11:00–16:00 营业（第四个周日）。雪，−2/−11°C。'),
                 ('济州・釜山',
-                 '姊妹面条今天 09:00–18:00 营业（下次周三公休 12 月 30 日）。万丈窟今天 09:00–17:00 开放（下一个第一个周三休馆 2027 年 1 月 6 日）。太宗台免费接驳车今天 '
-                 '09:30–17:30 行驶；广安里今晚没有无人机秀 — 下次是 12 月 26 日（周六）19:00、21:00。')],
+                 '广安里无人机秀今晚 19:00、21:00。太宗台免费接驳车今天 09:30–17:30 行驶。姊妹面条今天 09:00–18:00 营业（下次周三公休 12 月 30 日）。万丈窟今天 09:00–17:00 开放（下一个第一个周三休馆 2027 年 1 月 6 日）。')],
         'faq': [('姊妹面条今天有开吗？',
-                 '有。它每周三公休，所以今天 12 月 25 日（周五）有开，09:00–18:00、14:30–16:10 休息、最后点餐 17:50，下次周三公休是 12 月 30 '
-                 '日。排队最短的是午餐时段以外的时间。'),
+                 '有。它每周三公休，所以今天 12 月 26 日（周六）有开，09:00–18:00、14:30–16:10 休息、最后点餐 17:50，下次周三公休是 12 月 30 日。排队最短的是午餐时段以外的时间。'),
                 ('圣水酿酒厂今天有开吗？', '有。首尔酿酒厂圣水每天 12:00–24:00，没有固定公休日，现在也没有临时公告。'),
                 ('韩亚的变动，今天要注意什么？',
                  '今天没有变动：OZ 改 KE 已在 12 月 18 日 14:00 完成，奖励机票、升舱、Cash & Miles 与电子优惠券照常开具，OZ 班号已是大韩航空 KE。已开立的机票照常有效。'),
-                ('圣诞节哪里有开？',
-                 '除了晋州家以外全部都开。首尔 18 处把 12 月 25 日公告为营业日，宫殿按宫殿规则开放 — 景福宫的周二公休在法定节假日顺延，所以 12 月 25 日有开（09:00–17:00，最后入场 '
-                 '16:00），德寿宫 09:00–21:00（最后入场 20:00），宗庙按一般参观日时间 09:00–17:30（最后入场 16:30）。已核对清单中今天公休的只有晋州家（#53）1 '
-                 '处，每周日与法定节假日公休，周六 10:00–19:00 恢复营业。今天有 6 处特别时间（#40 11:00–20:00、#49 11:00–21:00、#62 11:00–16:00、#67 '
-                 '09:00–17:30、#69 09:00–22:00、#104 06:00–24:00）。清单免费、不用注册。')],
-        'city': [('穿着', '最高 3°C、清晨 −11°C，晴朗干燥：带件暖和的冬季外套、手套和围巾。周六最高 −7°C、早晨 −14°C 更冷，周日下雪（−2/−11°C，51%），周末带双防水鞋。')],
+                ('今天有公休的地方吗？',
+                 '没有。已核对的 109 处今天（12 月 26 日周六）没有公休，全部开放。汝矣岛的晋州家（#53）在节假日公休后 10:00–19:00 恢复营业（每周日与法定节假日公休，明天周日 27 日再休）。周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、国立现代美术馆首尔 10:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00。广安里海水浴场无人机灯光秀今晚 19:00、21:00。清单免费、不用注册。')],
+        'city': [('穿着', '最高 −6°C、清晨 −13°C，晴朗干燥：带件暖和的冬季外套、手套和围巾。周日下雪（−2/−11°C，39%），周末带双防水鞋。')],
         'src': [('首尔酿酒厂',
-                 ['25 Dec',
+                 ['26 Dec',
                   '首尔酿酒厂',
                   'https://www.seoulbrewery.com/',
-                  '12 月公告 — 12 月 1–3 日与 17 日临时休业，其他日子 12:00–24:00，没有固定公休日；25 日确认今天也是 12:00–24:00']),
+                  '12 月公告 — 12 月 1–3 日与 17 日临时休业，其他日子 12:00–24:00，没有固定公休日；26 日确认今天也是 12:00–24:00']),
                 ('Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '今日首尔预报：晴，最高 3°C・最低 −11°C，整天降水概率 0%'])]},
- 'es': {'calm': False,
-        'title': 'Navidad: cierra Jinju-jip; seis lugares con horario especial',
-        'desc': 'Navidad, viernes 25 de diciembre: Jinju-jip es el único cierre entre los 109 comprobados y seis '
-                'lugares mantienen horario especial. Seúl: despejado, 3/−11 °C.',
-        'h1': 'Seúl, {es_day}: Navidad — cierra Jinju-jip y seis lugares mantienen horario especial',
-        'sub': 'Revisado el {es_long}, {time} KST. Uno de los 109 comprobados cierra hoy, viernes 25 de diciembre, '
-               'Navidad: Jinju-jip en Yeouido (cierra todos los domingos y los festivos; vuelve mañana sábado, '
-               '10:00–19:00). Los otros 108 abren. Seis lugares mantienen horario especial de Navidad: Coffee '
-               'Hanyakbang 11:00–20:00 (#40), Daesong Galbi 11:00–21:00 (#49), la cafetería del lunchbox de Tongin '
-               'Market 11:00–16:00 (#62), Onion Anguk 09:00–22:00 (#69) y Delmoondo 06:00–24:00 (#104); Jongmyo abre '
-               'en horario de visita general 09:00–17:30 (última entrada 16:30), porque un festivo es día de visita '
-               'general y no de visitas por horas (la ficha de Kakao dice 18:00; manda la regla palaciega). '
-               'Gyeongbokgung 09:00–17:00 (última entrada 16:00), el Museo Nacional de Corea 09:30–17:30 (última '
-               'entrada 17:00), MMCA Seúl 10:00–18:00 y Deoksugung 09:00–21:00 (última entrada 20:00). El shuttle '
-               'gratuito de Taejongdae funciona hoy (09:30–17:30, billetes desde las 09:10). N Seoul Tower '
-               '10:00–23:00 hoy; Seoul Sky 10:30–23:00 y el acuario de Coex 10:00–20:00 (última entrada 19:00). La '
-               'pista de hielo de la Plaza de Seúl funciona 10:00–00:30 por ₩1.000. Esta semana: el sábado 26 el '
-               'espectáculo de drones de Gwangalli vuela a las 19:00 y 21:00 y el Museo Nacional abre hasta las '
-               '21:00; el domingo 27 vuelven a cerrar los siete cierres del domingo y Tongin Market abre '
-               '(11:00–16:00, cuarto domingo); el lunes 28 cierran Yukhoe Jamaejip, Deoksugung y Leeum; el martes 29 '
-               'cierran Gyeongbokgung, Jongmyo y el mercado Jagalchi; el miércoles 30 cierra Jamae Guksu y MMCA Seúl '
-               'es gratis por el Día de la Cultura; el jueves 31 la cuenta atrás de Gwangalli a las 23:50 y el '
-               'teleférico de N Seoul Tower funciona hasta las 24:00. Seúl está despejado, −11 °C antes de amanecer '
-               'y 3 °C de máxima, sin precipitación; el sábado sigue despejado y más frío, −7/−14 °C, y el domingo '
-               'llega nieve (−2/−11 °C, 51%). El sol se pone a las 17:19.',
-        'badge': 'HOY — 1 CERRADO: JINJU-JIP',
-        'status_b': 'Uno de los 109 comprobados cierra hoy, Navidad, viernes 25 de diciembre: Jinju-jip en Yeouido, '
-                    'cerrado todos los domingos y los festivos (vuelve mañana sábado, 10:00–19:00). Seis lugares '
-                    'mantienen horario especial de Navidad (#40 11:00–20:00, #49 11:00–21:00, #62 11:00–16:00, #67 '
-                    '09:00–17:30 última entrada 16:30, #69 09:00–22:00, #104 06:00–24:00) y 18 lugares de Seúl '
-                    'publican el día como abierto. Jongmyo abre como día de visita general, no con visitas por '
-                    'horas; Gyeongbokgung 09:00–17:00, el Museo Nacional 09:30–17:30, MMCA Seúl 10:00–18:00, '
-                    'Deoksugung 09:00–21:00. Todo lo que lleva el plan de invierno sigue en pie — las luces de '
-                    'Gwanghwamun cada noche 18:00–23:00 y el mercado hasta el 10 de enero, Seoul Light en el DDP '
-                    '18:00–23:00 hasta el 3 de enero (la fachada hasta las 23:00 el 25 y 26 de diciembre), el '
-                    'festival de faroles de Cheonggyecheon 18:00–23:00 hasta el 31 de enero, y el último autobús a '
-                    'la 01:00 en 87 rutas hasta el 31 de diciembre (no los domingos ni festivos).',
-        'status_rows': [('Hoy, vie 25 dic',
-                         'Navidad: cierra Jinju-jip (vuelve sáb 10:00); seis lugares con horario especial '
-                         '(#40·49·62·67·69·104); Jongmyo visita general 09:00–17:30; 18 lugares de Seúl abiertos'),
-                        ('Mañana, sáb 26 dic',
-                         'Sin cierres; drones de Gwangalli a las 19:00 y 21:00; Museo Nacional hasta las 21:00; '
-                         'Seoul Light DDP hasta las 23:00'),
+                  '今日首尔预报：晴，最高 −6°C・最低 −13°C，整天降水概率 0%'])]},
+ 'es': {'calm': True,
+        'title': 'Sábado 26: no cierra ninguno; drones de Gwangalli',
+        'desc': 'Ninguno de los 109 comprobados cierra hoy, sábado 26 de diciembre. Jinju-jip vuelve 10:00–19:00; drones de Gwangalli 19:00 y 21:00. Seúl: despejado, −6/−13 °C.',
+        'h1': 'Seúl, {es_day}: hoy no cierra nadie y vuelan los drones de Gwangalli',
+        'sub': 'Revisado el {es_long}, {time} KST. Ninguno de los 109 comprobados cierra hoy, sábado 26 de diciembre: '
+               'los 109 están abiertos, y Jinju-jip en Yeouido vuelve a abrir 10:00–19:00 tras su cierre festivo '
+               '(cierra todos los domingos y festivos; vuelve a cerrar mañana domingo). El espectáculo de drones de '
+               'la playa de Gwangalli vuela esta noche a las 19:00 y 21:00 («Papá Noel y sus amigos», 1.100 drones). '
+               'El Museo Nacional de Corea abre 09:30–21:00 por su apertura nocturna del sábado, y MMCA Seúl '
+               '10:00–21:00 con el horario propio del museo para el sábado (la primera ficha de Kakao para MMCA es '
+               'otro lugar: su 10:30–18:30 no se usa). Jongmyo abre en horario de visita general 09:00–17:30 '
+               '(última entrada 16:30): el sábado no es día de visitas por horas. Gyeongbokgung 09:00–17:00 (última '
+               'entrada 16:00), Deoksugung 09:00–21:00, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–23:00, el '
+               'acuario de Coex 10:00–20:00 (última entrada 19:00) y el DDP 10:00–20:00. El shuttle gratuito de '
+               'Taejongdae funciona hoy (09:30–17:30, billetes desde las 09:10). La extensión de la fachada del DDP '
+               'hasta las 23:00 termina esta noche, y la pista de hielo de la Plaza de Seúl funciona 10:00–00:30 por '
+               '₩1.000. Esta semana: el domingo 27 vuelven a cerrar los siete cierres del domingo — Euljiro Golden '
+               'Pork Belly Alley, Namdaemun Market, Manseon Hof, Yangdaejang, Daesong Galbi, Jinju-jip y Kim '
+               'Hee-seon Jeju Momguk — y Tongin Market abre 11:00–16:00 (cuarto domingo); el lunes 28 cierran '
+               'Yukhoe Jamaejip, Deoksugung y Leeum; el martes 29 cierran Gyeongbokgung, Jongmyo y el mercado '
+               'Jagalchi; el miércoles 30 cierra Jamae Guksu y MMCA Seúl es gratis por el Día de la Cultura; el '
+               'jueves 31 la cuenta atrás de Gwangalli a las 23:50 y el teleférico de N Seoul Tower funciona hasta '
+               'las 24:00; el viernes 1 de enero cierran por Año Nuevo el DDP, Jinju-jip, el Museo Nacional, Leeum '
+               'y MMCA Seúl. Seúl está despejado, −13 °C antes de amanecer y −6 °C de máxima, sin precipitación; el '
+               'domingo llega nieve, −2/−11 °C (39%). El sol sale a las 07:45 y se pone a las 17:19.',
+        'badge': 'HOY — SIN CIERRES: LOS 109 ABIERTOS',
+        'status_b': 'Ninguno de los 109 comprobados cierra hoy, sábado 26 de diciembre: los 109 están abiertos, y '
+                    'Jinju-jip en Yeouido vuelve a abrir 10:00–19:00 tras su cierre festivo (cierra todos los domingos '
+                    'y festivos; vuelve a cerrar mañana). El espectáculo de drones de la playa de Gwangalli vuela '
+                    'esta noche a las 19:00 y 21:00 («Papá Noel y sus amigos», 1.100 drones). Horario del sábado: '
+                    'Museo Nacional de Corea 09:30–21:00, MMCA Seúl 10:00–21:00, Jongmyo visita general 09:00–17:30 '
+                    '(última entrada 16:30), Gyeongbokgung 09:00–17:00, Deoksugung 09:00–21:00. La extensión de la '
+                    'fachada del DDP hasta las 23:00 termina esta noche. Todo lo que lleva el plan de invierno sigue '
+                    'en pie — las luces de Gwanghwamun cada noche 18:00–23:00 y el mercado hasta el 10 de enero (hoy '
+                    '17:30–22:30), Seoul Light en el DDP 18:00–23:00 hasta el 3 de enero, el festival de faroles de '
+                    'Cheonggyecheon 18:00–23:00 hasta el 31 de enero, y el último autobús a la 01:00 en 87 rutas '
+                    'hasta el 31 de diciembre (no los domingos ni festivos).',
+        'status_rows': [('Hoy, sáb 26 dic',
+                         'Sin cierre regular: los 109 abren; Jinju-jip vuelve 10:00–19:00; drones de Gwangalli 19:00 '
+                         'y 21:00; Museo Nacional hasta las 21:00, MMCA Seúl hasta las 21:00; fachada del DDP hasta '
+                         'las 23:00, última noche'),
+                        ('Mañana, dom 27 dic',
+                         'Cierran los siete del domingo (#1·10·38·39·49·53·102); Tongin Market abre 11:00–16:00 '
+                         '(cuarto domingo)'),
                         ('Seúl hoy',
-                         'Despejado, −11 °C antes de salir el sol y 3 °C de máxima, sin precipitación; sol 07:44, '
+                         'Despejado, −13 °C antes de salir el sol y −6 °C de máxima, sin precipitación; sol 07:45, '
                          'puesta 17:19'),
-                        ('Dom 27 – mar 29 dic',
-                         'Dom: cierran los siete del domingo, Tongin Market abre 11:00–16:00. Lun: Yukhoe Jamaejip, '
-                         'Deoksugung, Leeum. Mar: Gyeongbokgung, Jongmyo, mercado Jagalchi')],
+                        ('Lun 28 – mié 30 dic',
+                         'Lun: Yukhoe Jamaejip, Deoksugung, Leeum. Mar: Gyeongbokgung, Jongmyo, mercado Jagalchi. '
+                         'Mié: Jamae Guksu; MMCA Seúl gratis por el Día de la Cultura')],
         'go_h': 'El horario de hoy y la semana que viene',
-        'go_lead': 'Navidad, viernes 25 de diciembre: Jinju-jip es el único cierre entre los 109, seis lugares '
-                   'mantienen horario especial y los palacios, el Museo Nacional y MMCA Seúl abren.',
-        'go': [('Hoy, viernes 25 de diciembre',
-                'Cierra un lugar: Jinju-jip en Yeouido (#53), cerrado todos los domingos y los festivos — hoy es '
-                'Navidad, así que está cerrado, y reabre mañana sábado 10:00–19:00. Los otros 108 abren. Horario '
-                'especial de hoy: Coffee Hanyakbang 11:00–20:00 (#40), Daesong Galbi 11:00–21:00 (#49), la cafetería '
-                'del lunchbox de Tongin Market 11:00–16:00 (#62), Onion Anguk 09:00–22:00 (#69) y Delmoondo '
-                '06:00–24:00 (#104). Jongmyo abre 09:00–17:30 (última entrada 16:30) — en un festivo funciona la '
-                'visita general, no las visitas por horas. Gyeongbokgung 09:00–17:00 (última entrada 16:00), '
-                'Deoksugung 09:00–21:00 (última entrada 20:00), el Museo Nacional de Corea 09:30–17:30 (última '
-                'entrada 17:00), MMCA Seúl 10:00–18:00, Leeum 10:00–18:00. El shuttle gratuito de Taejongdae '
-                'funciona 09:30–17:30 (billetes desde las 09:10) y el mercado Jagalchi en Busan está abierto '
-                '(próximo cierre el martes 29 de diciembre).'),
+        'go_lead': 'Sábado 26 de diciembre: hoy no cierra nadie — los 109 están abiertos, Jinju-jip vuelve a las '
+                   '10:00–19:00 y los drones de Gwangalli vuelan esta noche a las 19:00 y 21:00.',
+        'go': [('Hoy, sábado 26 de diciembre',
+                'No cierra ningún lugar: los 109 están abiertos, y Jinju-jip en Yeouido (#53) vuelve a abrir '
+                '10:00–19:00 tras su cierre festivo (cierra todos los domingos y festivos, así que vuelve a cerrar '
+                'mañana). El espectáculo de drones de la playa de Gwangalli vuela esta noche a las 19:00 y 21:00 '
+                '(«Papá Noel y sus amigos», 1.100 drones). Jongmyo abre en horario de visita general 09:00–17:30 '
+                '(última entrada 16:30): el sábado no es día de visitas por horas. Gyeongbokgung 09:00–17:00 (última '
+                'entrada 16:00), Deoksugung 09:00–21:00, Museo Nacional de Corea 09:30–21:00 (apertura nocturna del '
+                'sábado), MMCA Seúl 10:00–21:00 (horario propio del museo para el sábado: la primera ficha de Kakao '
+                'es otro lugar), Leeum 10:00–18:00. El shuttle gratuito de Taejongdae funciona 09:30–17:30 '
+                '(billetes desde las 09:10) y el mercado Jagalchi en Busan está abierto (próximo cierre el martes 29 '
+                'de diciembre).'),
                ('La semana que viene',
-                'Sábado 26: no cierra ningún lugar — el espectáculo de drones de Gwangalli vuela a las 19:00 y 21:00 '
-                '(«Papá Noel y sus amigos», 1.100 drones), el Museo Nacional abre hasta las 21:00 y Seoul Light en '
-                'el DDP llega otra vez a las 23:00. Domingo 27: vuelven a cerrar los siete cierres del domingo — '
-                'Euljiro SanSuGapSan y el callejón de panceta, Namdaemun Market, Manseon Hof, Yangdaejang, Daesong '
-                'Galbi, Jinju-jip y Kim Hee-seon Jeju Momguk; Tongin Market abre 11:00–16:00 (cuarto domingo). Lunes '
-                '28: cierran Yukhoe Jamaejip, Deoksugung y Leeum, y la cafetería del lunchbox de Tongin cierra. '
-                'Martes 29: cierran Gyeongbokgung, Jongmyo y el mercado Jagalchi (el quinto martes). Miércoles 30: '
-                'cierra Jamae Guksu; MMCA Seúl es gratis por el Día de la Cultura; el Museo Nacional abre hasta las '
-                '21:00. Jueves 31: ninguno de los 69 lugares que publican el día cierra — la cuenta atrás de '
-                'Gwangalli a las 23:50 (3.000 drones y láseres) y el teleférico de N Seoul Tower funciona hasta las '
-                '24:00. Viernes 1 de enero: el Museo Nacional y MMCA Seúl están cerrados por Año Nuevo.'),
+                'Domingo 27: vuelven a cerrar los siete cierres del domingo — Euljiro Golden Pork Belly Alley, '
+                'Namdaemun Market, Manseon Hof, Yangdaejang, Daesong Galbi, Jinju-jip y Kim Hee-seon Jeju Momguk; '
+                'Tongin Market abre 11:00–16:00 (cuarto domingo). Lunes 28: cierran Yukhoe Jamaejip, Deoksugung y '
+                'Leeum, y la cafetería del lunchbox de Tongin cierra. Martes 29: cierran Gyeongbokgung, Jongmyo y el '
+                'mercado Jagalchi (el quinto martes). Miércoles 30: cierra Jamae Guksu; MMCA Seúl es gratis por el '
+                'Día de la Cultura; el Museo Nacional abre hasta las 21:00. Jueves 31: no cierra ninguno de los '
+                'lugares que publican el día — la cuenta atrás de Gwangalli a las 23:50 (3.000 drones y láseres), '
+                'las campanadas de Bosingak 23:15–00:25 y el teleférico de N Seoul Tower funciona hasta las 24:00. '
+                'Viernes 1 de enero: cinco lugares cierran por Año Nuevo — el DDP, Jinju-jip, el Museo Nacional de '
+                'Corea, Leeum y MMCA Seúl.'),
                ('Tongin Market y el tercer domingo',
                 'El mercado entero cierra el tercer domingo de cada mes (20 de diciembre, luego 17 de enero y 21 de '
                 'febrero); su cafetería del lunchbox también cierra todos los lunes. Los demás días las monedas se '
-                'venden 11:00–15:00 entre semana y 11:00–16:00 fines de semana; hoy, Navidad, la cafetería del '
-                'lunchbox abre 11:00–16:00. El centro de visitantes está en obras hasta el 30 de enero de 2027.'),
+                'venden 11:00–15:00 entre semana y 11:00–16:00 fines de semana; hoy, sábado, la cafetería del '
+                'lunchbox abre 11:00–16:00, y mañana (cuarto domingo) el mercado también abre 11:00–16:00. El '
+                'centro de visitantes está en obras hasta el 30 de enero de 2027.'),
                ('Hoy en Seúl',
-                'Horario de Navidad: Museo Nacional de Corea 09:30–17:30 (última entrada 17:00), MMCA Seúl '
-                '10:00–18:00, N Seoul Tower 10:00–23:00 en festivos, Seoul Sky 10:30–23:00, acuario de Coex '
+                'Horario del sábado: Museo Nacional de Corea 09:30–21:00 (apertura nocturna del sábado), MMCA Seúl '
+                '10:00–21:00, N Seoul Tower 10:00–23:00 los fines de semana, Seoul Sky 10:30–23:00, acuario de Coex '
                 '10:00–20:00 (última entrada 19:00), DDP 10:00–20:00. Deoksugung 09:00–21:00. Pista de la Plaza de '
                 'Seúl 10:00–00:30 por ₩1.000. Luces de Gwanghwamun 18:00–23:00 con el mercado de Gwanghwamun hoy '
-                '17:30–22:30; la fachada del DDP se extiende hasta las 23:00 el 25 y 26 de diciembre; el festival de '
+                '17:30–22:30; la fachada del DDP se extiende hasta las 23:00 en su última noche; el festival de '
                 'faroles de Cheonggyecheon funciona 18:00–23:00. Sol a las 17:19. El último autobús extendido a la '
-                '01:00 funciona en 87 rutas hasta el 31 de diciembre, salvo domingos y festivos (así que hoy no).'),
+                '01:00 funciona en 87 rutas hasta el 31 de diciembre, salvo domingos y festivos: hoy sí funciona.'),
                ('Hoy en Busan y Jeju',
-                'El shuttle gratuito de Taejongdae funciona hoy (miércoles a domingo, 09:30–17:30, billetes desde '
-                'las 09:10; el tren Danubi sigue fuera de servicio por revisión de seguridad). Hoy no hay '
-                'espectáculo de drones en Gwangalli: las rondas de diciembre son el sábado 26 de diciembre, a las '
-                '19:00 y 21:00, y la cuenta atrás del 31 de diciembre. Jamae Guksu en Jeju está abierto hoy '
-                '09:00–18:00 (cierra todos los miércoles, el próximo el 30 de diciembre). Manjanggul abre '
-                '09:00–17:00 (su primer miércoles de cierre es el 6 de enero de 2027).'),
+                'El espectáculo de drones de la playa de Gwangalli vuela esta noche a las 19:00 y 21:00 («Papá Noel '
+                'y sus amigos», 1.100 drones); la siguiente ronda es la cuenta atrás del 31 de diciembre a las '
+                '23:50. El shuttle gratuito de Taejongdae funciona hoy (miércoles a domingo, 09:30–17:30, billetes '
+                'desde las 09:10; el tren Danubi sigue fuera de servicio por revisión de seguridad). Jamae Guksu en '
+                'Jeju está abierto hoy 09:00–18:00 (cierra todos los miércoles, el próximo el 30 de diciembre). '
+                'Manjanggul abre 09:00–17:00 (su primer miércoles de cierre es el 6 de enero de 2027).'),
                ('Dónde comprobarlo',
-                'El aviso de Tongin que lleva el spot, la regla palaciega detrás de la lista de Navidad y el '
+                'El aviso de Tongin que lleva el spot, la regla palaciega detrás de la lista de festivos y el '
                 'registro de días de cierre que lee el filtro: todo enlazado en Compruébalo tú.')],
-        'wx_h': 'Seúl hoy: despejado, 3/−11 °C, sin precipitación',
-        'wx_b': 'Despejado todo el día, −11 °C antes de amanecer y 3 °C de máxima por la tarde, sin precipitación y '
-                'con viento flojo. El sábado sigue despejado y más frío, −7 °C con una mañana de −14 °C; el domingo '
-                'llega nieve, −2/−11 °C (51%), y el lunes, aguanieve, 2/−3 °C (47%). El sol se pone a las 17:19 y '
-                'sale a las 07:44.',
+        'wx_h': 'Seúl hoy: despejado, −6/−13 °C, sin precipitación',
+        'wx_b': 'Despejado todo el día, −13 °C antes de amanecer y −6 °C de máxima por la tarde, sin precipitación y '
+                'con viento flojo. El domingo llega nieve, −2/−11 °C (39%), y el lunes, aguanieve, 2/−3 °C (35%). '
+                'El sol sale a las 07:45 y se pone a las 17:19.',
         'act': [('En Seúl hoy',
-                 'Un día de Navidad despejado y fresco, y la ciudad está abierta: Gyeongbokgung (09:00–17:00), el '
-                 'Museo Nacional hasta las 17:30, MMCA Seúl hasta las 18:00, Deoksugung hasta las 21:00, la pista '
-                 '10:00–00:30, los 18 lugares de la lista de Navidad — y Jongmyo en horario de visita general '
-                 '09:00–17:30 (hoy no hay visitas por horas). Luces 18:00–23:00 y el mercado de Gwanghwamun '
-                 '17:30–22:30. Línea 5 hasta Gwanghwamun — un abrigo de invierno, −11 °C antes de amanecer.'),
-                ('Mañana, sábado',
-                 'No cierra ningún lugar. El espectáculo de drones de Gwangalli vuela a las 19:00 y 21:00 («Papá '
-                 'Noel y sus amigos», 1.100 drones), el Museo Nacional abre hasta las 21:00 y Seoul Light en el DDP '
-                 'llega otra vez a las 23:00. Despejado y frío, −7/−14 °C.'),
+                 'Un sábado despejado y frío, y la ciudad está abierta: Gyeongbokgung (09:00–17:00), el Museo Nacional '
+                 'hasta las 21:00, MMCA Seúl hasta las 21:00, Deoksugung hasta las 21:00, Jongmyo en horario de '
+                 'visita general 09:00–17:30, la pista 10:00–00:30. Luces 18:00–23:00 y el mercado de Gwanghwamun '
+                 '17:30–22:30; la fachada del DDP llega a las 23:00 en su última noche. Línea 5 hasta Gwanghwamun — '
+                 'un abrigo de invierno, −13 °C antes de amanecer.'),
+                ('Mañana, domingo',
+                 'Cierran los siete del domingo — Euljiro Golden Pork Belly Alley, Namdaemun Market, Manseon Hof, '
+                 'Yangdaejang, Daesong Galbi, Jinju-jip y Kim Hee-seon Jeju Momguk; Tongin Market abre 11:00–16:00 '
+                 '(cuarto domingo). Nieve, −2/−11 °C.'),
                 ('Jeju y Busan',
-                 'Jamae Guksu está abierto hoy 09:00–18:00 (próximo cierre de miércoles, el 30 de diciembre). '
-                 'Manjanggul abre 09:00–17:00 hoy (próximo primer miércoles de cierre, el 6 de enero de 2027). El '
-                 'shuttle gratuito de Taejongdae funciona hoy 09:30–17:30; esta noche no hay drones en Gwangalli: el '
-                 'próximo, el sábado 26 a las 19:00 y 21:00.')],
+                 'Los drones de Gwangalli vuelan esta noche a las 19:00 y 21:00. El shuttle gratuito de Taejongdae '
+                 'funciona hoy 09:30–17:30. Jamae Guksu está abierto hoy 09:00–18:00 (próximo cierre de miércoles, '
+                 'el 30 de diciembre). Manjanggul abre 09:00–17:00 hoy (próximo primer miércoles de cierre, el 6 de '
+                 'enero de 2027).')],
         'faq': [('¿Jamae Guksu está abierto hoy?',
-                 'Sí. Cierra todos los miércoles, así que hoy, viernes 25 de diciembre, está abierto 09:00–18:00, '
+                 'Sí. Cierra todos los miércoles, así que hoy, sábado 26 de diciembre, está abierto 09:00–18:00, '
                  'con una pausa de 14:30 a 16:10 y el último pedido a las 17:50; su próximo cierre de miércoles es '
                  'el 30 de diciembre. La cola es más corta fuera de la hora de comer.'),
                 ('¿La cervecería de Seongsu está abierta hoy?',
@@ -3044,30 +2980,29 @@ DAY_COPY = {'en': {'calm': False,
                  'Hoy no cambia nada: el cambio de OZ a KE terminó a las 14:00 del 18 de diciembre, así que billetes '
                  'premio, upgrades, Cash & Miles y e-coupons se emiten con normalidad, y los números de vuelo OZ son '
                  'los KE de Korean Air. Los billetes ya emitidos siguen volando.'),
-                ('¿Qué abre el día de Navidad?',
-                 'Todo salvo Jinju-jip. 18 lugares de Seúl publican el 25 de diciembre como día abierto y los '
-                 'palacios abren por la regla palaciega — Gyeongbokgung abre el 25 de diciembre porque su cierre del '
-                 'martes se corre en un festivo (09:00–17:00, última entrada 16:00), Deoksugung 09:00–21:00 (última '
-                 'entrada 20:00) — y Jongmyo abre en su horario de visita general 09:00–17:30 (última entrada '
-                 '16:30). Un lugar de la lista comprobada cierra hoy: Jinju-jip (#53), cerrado todos los domingos y '
-                 'los festivos; vuelve el sábado 10:00–19:00. Seis lugares tienen horario especial hoy (#40 '
-                 '11:00–20:00, #49 11:00–21:00, #62 11:00–16:00, #67 09:00–17:30, #69 09:00–22:00, #104 '
-                 '06:00–24:00). La lista es gratis y sin cuenta.')],
+                ('¿Hay algún cierre hoy?',
+                 'No. Ninguno de los 109 comprobados cierra hoy, sábado 26 de diciembre: los 109 están abiertos. '
+                 'Jinju-jip (#53) en Yeouido vuelve a abrir 10:00–19:00 tras su cierre festivo; cierra todos los '
+                 'domingos y festivos, así que vuelve a cerrar mañana, domingo 27. Horario del sábado: Museo '
+                 'Nacional de Corea 09:30–21:00 (apertura nocturna), MMCA Seúl 10:00–21:00, Jongmyo en visita '
+                 'general 09:00–17:30 (última entrada 16:30), Gyeongbokgung 09:00–17:00 (última entrada 16:00), '
+                 'Deoksugung 09:00–21:00. El espectáculo de drones de la playa de Gwangalli vuela esta noche a las '
+                 '19:00 y 21:00. La lista es gratis y sin cuenta.')],
         'city': [('Qué ponerse',
-                  'Unos 3 °C de máxima y −11 °C antes de amanecer, despejado y seco: un abrigo de invierno, guantes '
-                  'y bufanda. El sábado es aún más frío, −7 °C con una mañana de −14 °C, y el domingo llega nieve '
-                  '(−2/−11 °C, 51%), así que lleva calzado impermeable para el fin de semana.')],
+                  'Unos −6 °C de máxima y −13 °C antes de amanecer, despejado y seco: un abrigo de invierno, '
+                  'guantes y bufanda. El domingo llega nieve (−2/−11 °C, 39%), así que lleva calzado impermeable '
+                  'para el fin de semana.')],
         'src': [('Seoul Brewery',
-                 ['25 dic',
+                 ['26 dic',
                   'Seoul Brewery',
                   'https://www.seoulbrewery.com/',
                   'su aviso de diciembre — cierres temporales del 1 al 3 y el 17 de diciembre y 12:00–24:00 el '
-                  'resto, sin día de cierre regular; el pase del 25 confirma 12:00–24:00 hoy']),
+                  'resto, sin día de cierre regular; el pase del 26 confirma 12:00–24:00 hoy']),
                 ('Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  'el pronóstico de Seúl para hoy: despejado, 3 °C de máxima y −11 °C de mínima, 0% de probabilidad '
+                  'el pronóstico de Seúl para hoy: despejado, −6 °C de máxima y −13 °C de mínima, 0% de probabilidad '
                   'de precipitación'])]}}
 
 # The day copy replaces whole fields, and only the named rows of the lists, so a
