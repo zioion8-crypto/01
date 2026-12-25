@@ -1,43 +1,96 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Puente de mapas: Naver, Kakao, Amap | Korea Travel Bible</title><meta name="description" content="Pega un nombre de lugar o enlace y ábrelo en Naver, Kakao, Amap, Baidu o Google. Gratis, sin registro, nada se envía a un servidor.">
+<title>Transferir Google Maps → Naver Map Corea (CSV, gratis) | Korea Travel Bible</title>
+<meta name="description" content="Pasa tus lugares guardados de Google Maps a Naver Map en lote: suelta un CSV de Google Takeout y obtén una lista con botones de Naver, Kakao, Amap y Baidu. 100% gratis, sin registro, sin subir nada.">
 <link rel="canonical" href="https://koreatravelbible.com/es/tools/map-bridge/"><link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/map-bridge/"><link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/map-bridge/">
-<meta property="og:title" content="Puente de mapas: Naver, Kakao, Amap | Korea Travel Bible"><meta property="og:description" content="Pega un nombre de lugar o enlace y ábrelo en Naver, Kakao, Amap, Baidu o Google. Gratis, sin registro, nada se envía a un servidor.">
+<meta property="og:title" content="Transferir Google Maps → Naver Map Corea — Korea Travel Bible">
+<meta property="og:description" content="Pasa tus lugares guardados de Google Maps a Naver Map en lote: suelta un CSV de Google Takeout y obtén una lista con botones de Naver, Kakao, Amap y Baidu. 100% gratis, sin registro, sin subir nada.">
 <meta property="og:url" content="https://koreatravelbible.com/es/tools/map-bridge/"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Transferir Google Maps → Naver Map Corea", "totalTime": "PT1M", "step": [{"@type": "HowToStep", "name": "Exporta desde Google Takeout", "text": "En Google Takeout elige Maps (tus lugares) y descarga el archivo."}, {"@type": "HowToStep", "name": "Busca Saved Places.csv", "text": "Descomprímelo y busca Saved Places.csv o Want to go.csv."}, {"@type": "HowToStep", "name": "Suéltalo aquí", "text": "Suelta el CSV en esta página y obtén una lista con botones de Naver, Kakao, Amap y Baidu."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí — 100% gratis, sin registro."}}, {"@type": "Question", "name": "¿Mi lista va a un servidor?", "acceptedAnswer": {"@type": "Answer", "text": "No. Todo funciona en tu navegador (cero subida). Tu CSV nunca sale de tu móvil."}}, {"@type": "Question", "name": "¿Cómo consigo el CSV de lugares guardados?", "acceptedAnswer": {"@type": "Answer", "text": "Con Google Takeout: elige Maps (tus lugares), descarga, descomprime y usa Saved Places.csv."}}, {"@type": "Question", "name": "¿Se abre en Naver y KakaoMap?", "acceptedAnswer": {"@type": "Answer", "text": "Sí — cada fila tiene botones de Naver, Kakao, Amap y Baidu."}}, {"@type": "Question", "name": "¿Funcionará Google Maps en Corea en 2027?", "acceptedAnswer": {"@type": "Answer", "text": "Exportación aprobada condicionalmente el 2026-02-27, seguridad confirmada el 2026-11-13, inicio previsto en el primer trimestre de 2027. Sin fecha para direcciones a pie."}}, {"@type": "Question", "name": "¿Y si coincide con los 109 lugares verificados?", "acceptedAnswer": {"@type": "Answer", "text": "Verás su nombre en coreano, si abre hoy, y un enlace al detalle."}}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/[?&]qa=1(?:&|$)/.test(location.search))gtag('config','G-LZJCQWM2YS');</script>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#fcfaf7;color:#1c1917}main{max-width:720px;margin:0 auto;padding:20px 16px 48px}input{width:100%;min-height:52px;font-size:18px;padding:0 12px;border:1px solid #d8cfc4;border-radius:12px;box-sizing:border-box}button,a.btn{min-height:48px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:1px solid #d8cfc4;background:#fff;color:inherit;text-decoration:none;font-size:16px;cursor:pointer;margin:4px}button.go{background:#ff5a3c;color:#fff;border:0;font-weight:700}</style>
+<style>body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#fdf8f3;color:#241d16;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding:20px 16px 56px;box-sizing:border-box}
+h1{font-size:28px;line-height:1.25;margin:8px 0}
+.badge{display:inline-block;background:#ff5a3c;color:#fff;font-weight:700;border-radius:999px;padding:4px 12px;font-size:14px}
+.trust{font-size:19px;font-weight:800;background:#fff3ec;border:1px solid #ffd9c9;border-radius:14px;padding:12px 14px}
+.drop{display:flex;align-items:center;justify-content:center;min-height:88px;border:2px dashed #e8b79d;border-radius:16px;background:#fff;padding:16px;text-align:center;cursor:pointer;font-size:17px;font-weight:700}
+.drop.is-over{background:#fff0e6;border-color:#ff5a3c}
+textarea{width:100%;min-height:110px;font-size:17px;padding:12px;border:1px solid #d8cfc4;border-radius:14px;box-sizing:border-box}
+label{font-weight:700;display:block;margin:18px 0 8px}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+button.big,a.big{min-height:52px;display:inline-flex;align-items:center;padding:0 20px;border-radius:999px;border:1px solid #d8cfc4;background:#fff;color:inherit;font-size:17px;font-weight:700;cursor:pointer;text-decoration:none}
+button.go{background:#ff5a3c;color:#fff;border:0}
+.g2n-row{background:#fff;border:1px solid #eadfce;border-radius:16px;padding:14px;margin:10px 0}
+.g2n-row.is-done{opacity:.55}.g2n-row.is-done strong{text-decoration:line-through}
+.g2n-sub{display:block;color:#6b5d4f;font-size:15px}
+.g2n-note{display:block;color:#8a7a68;font-size:14px}
+.g2n-badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;margin-top:6px;background:#eee}
+.g2n-badge-open{background:#e2f4e4}.g2n-badge-closed_today{background:#fbe3e0}.g2n-badge-notice{background:#fff1cf}
+.g2n-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.g2n-btn{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1px solid #d8cfc4;background:#fff;color:inherit;text-decoration:none;font-size:16px;cursor:pointer}
+.g2n-btn-main{background:#03c75a;color:#fff;border-color:#03c75a;font-weight:800}
+.progress{height:12px;background:#f0e4d6;border-radius:999px;overflow:hidden;margin:8px 0}
+#g2n-progress-bar{height:100%;width:0;background:#ff5a3c;transition:width .3s}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+.card{display:block;background:#fff;border:1px solid #eadfce;border-radius:16px;padding:16px;min-height:44px;color:inherit;text-decoration:none;font-weight:700;font-size:17px}
+table{border-collapse:collapse;width:100%;background:#fff}
+td,th{border:1px solid #eadfce;padding:10px;text-align:left}
+.tblwrap{overflow-x:auto}
+footer{color:#8a7a68;font-size:14px;margin-top:36px}</style>
 </head><body><main>
-<h1>Puente de mapas</h1><p>Pega un nombre, una URL larga de Google Maps o texto compartido. Los enlaces cortos maps.app.goo.gl no se pueden leer aquí (CORS): ábrelo, copia el nombre y pégalo abajo.</p>
-<label for="q">Nombre o enlace</label>
-<input id="q" type="text" autocomplete="off" placeholder="Nombre o enlace">
-<p><button class="go" id="go" type="button">Convertir</button></p>
-<div id="out" aria-live="polite"></div>
-<p style="font-size:14px">Korea Travel Bible · 109 · 100% free · no login</p>
+<span class="badge">G2N Transfer</span>
+<h1>Transferir Google Maps → Naver Map Corea</h1>
+
+<p class="trust">100% gratis · Sin registro · Cero subida al servidor (tu lista se queda en tu móvil)</p>
+<p>En Corea, los lugares guardados de Google Maps no sirven bien para caminar. Suelta tu CSV de Google Takeout (Saved Places.csv) o pega nombres y pasa cada pin a Naver Map con un toque.</p>
+<label class="drop" id="g2n-drop" for="g2n-file">Suelta tu Saved Places.csv aquí, o toca para elegir un archivo</label>
+<input id="g2n-file" type="file" accept=".csv,text/csv" style="position:absolute;left:-9999px">
+<label for="g2n-paste">O pega nombres / enlaces de Google Maps (uno por línea)</label>
+<textarea id="g2n-paste" placeholder="Myeongdong Kyoja
+Onion Seongsu
+https://www.google.com/maps/place/..."></textarea>
+<p style="font-size:14px">Los enlaces cortos maps.app.goo.gl no se pueden leer aquí: abre el enlace, copia el nombre y pégalo arriba.</p>
+<div class="btnrow">
+<button class="big go" id="g2n-convert" type="button">Convertir mi lista</button>
+<button class="big" id="g2n-demo" type="button">Probar 5 lugares populares de Seúl</button>
+</div>
+<p id="g2n-msg" role="status"></p>
+<div id="g2n-actions" hidden>
+<p id="g2n-count" style="font-weight:800;font-size:19px"></p>
+<div class="progress"><div id="g2n-progress-bar"></div></div>
+<div class="btnrow">
+<button class="big go" id="g2n-save-list" type="button">Seguir dentro de la web app (Guardar en My Trip List)</button>
+<button class="big" id="g2n-share" type="button">Compartir mi progreso</button>
+<button class="big" id="g2n-share-list" type="button">Compartir esta lista con una amiga</button>
+<button class="big" id="g2n-reset" type="button">Reiniciar progreso</button>
+</div></div>
+<div id="g2n-results" aria-live="polite"></div>
+<section id="g2n-my-list-wrap" hidden>
+<h2 id="g2n-my-list-count">My Seoul List</h2>
+<div id="g2n-my-list"></div>
+<div class="btnrow"><button class="big" id="g2n-clear-list" type="button">Borrar todo</button></div>
+</section>
+<h2>Cómo funciona (1 minuto)</h2>
+<ol><li><strong>Exporta desde Google Takeout</strong> — En Google Takeout elige Maps (tus lugares) y descarga el archivo.</li><li><strong>Busca Saved Places.csv</strong> — Descomprímelo y busca Saved Places.csv o Want to go.csv.</li><li><strong>Suéltalo aquí</strong> — Suelta el CSV en esta página y obtén una lista con botones de Naver, Kakao, Amap y Baidu.</li></ol>
+<h2>¿Funcionará Google Maps en Corea en 2027?</h2>
+<p>Todavía no para caminar. El 2026-02-27 Corea aprobó condicionalmente exportar datos de mapas 1:5,000, y el 2026-11-13 el ministerio confirmó las condiciones de seguridad. La exportación empezaría en el primer trimestre de 2027; no hay fecha anunciada para direcciones a pie.</p><p>Hasta entonces, Naver Map y KakaoMap siguen siendo las apps para caminar en Corea, por eso conviene mover tus pines guardados.</p>
+<div class="tblwrap"><table>
+<tr><th>Google Maps</th><th>Naver Map / KakaoMap</th></tr>
+<tr><td>2027 Q1 data export expected; walking directions not announced</td><td>Walking directions available now in Korea</td></tr>
+</table></div>
+<h3>¿Es gratis?</h3><p>Sí — 100% gratis, sin registro.</p><h3>¿Mi lista va a un servidor?</h3><p>No. Todo funciona en tu navegador (cero subida). Tu CSV nunca sale de tu móvil.</p><h3>¿Cómo consigo el CSV de lugares guardados?</h3><p>Con Google Takeout: elige Maps (tus lugares), descarga, descomprime y usa Saved Places.csv.</p><h3>¿Se abre en Naver y KakaoMap?</h3><p>Sí — cada fila tiene botones de Naver, Kakao, Amap y Baidu.</p><h3>¿Funcionará Google Maps en Corea en 2027?</h3><p>Exportación aprobada condicionalmente el 2026-02-27, seguridad confirmada el 2026-11-13, inicio previsto en el primer trimestre de 2027. Sin fecha para direcciones a pie.</p><h3>¿Y si coincide con los 109 lugares verificados?</h3><p>Verás su nombre en coreano, si abre hoy, y un enlace al detalle.</p>
+<h2>Más herramientas gratis de Seúl — Korea Travel Bible</h2>
+<p><a class="big go" href="/es/">Abrir la web app Korea Travel Bible →</a></p>
+<p>Consejo: Añadir a pantalla de inicio para usarla como app — gratis, sin instalar.</p>
+<div class="cards"><a class="card" href="/es/open-today/" data-g2n-card="open_today">109 lugares verificados y abiertos hoy</a><a class="card" href="/es/tools/order-card/" data-g2n-card="order_card">Tarjeta de pedido en coreano · 39 frases</a><a class="card" href="/es/tools/subway-cost-calc/?mode=ios-1day" data-g2n-card="subway_calc">Calculadora Climate Card 1 día (iOS)</a><a class="card" href="/es/tools/night-arrival/?mode=last-train" data-g2n-card="night_arrival">Último tren desde Incheon</a><a class="card" href="/es/alerts/" data-g2n-card="alerts">Alertas de transporte y cuarentena</a><a class="card" href="/hub/booking/es/" data-g2n-card="booking_hub">Reservas · hub de afiliados (incl. Korea Grand Sale 2027)</a><a class="card" href="/free/" data-g2n-card="kml">KML por temas (importar a Google My Maps)</a><a class="card" href="/embed/" data-g2n-card="embed">Widget gratis para incrustar</a></div>
+<footer>Transferir Google Maps → Naver Map Corea — Korea Travel Bible · koreatravelbible.com · 109 · 100% free · no login</footer>
 </main>
-<script src="/assets/ktb-map-bridge.js?v=20261225c" defer></script>
 <script src="/assets/ktb-share.js?v=20261225c" defer></script>
-<script>
-var SPOTS=null;
-fetch('/hub/data/spots.json').then(function(r){return r.json();}).then(function(d){SPOTS=d.spots;}).catch(function(){});
-function parseName(raw){
-  var s=(raw||'').trim(); if(!s) return '';
-  var m=s.match(/[?&]q=([^&]+)/)||s.match(/\/place\/([^/]+)/)||s.match(/query=([^&]+)/);
-  if(m) { try{return decodeURIComponent(m[1].replace(/\+/g,' '));}catch(e){return m[1];} }
-  if(/^https?:\/\//.test(s)) return '';
-  return s.split('\n')[0].trim();
-}
-document.getElementById('go').addEventListener('click',function(){
-  var raw=document.getElementById('q').value, out=document.getElementById('out'); out.innerHTML='';
-  if(/maps\.app\.goo\.gl/.test(raw)){ out.textContent='maps.app.goo.gl: open the link, copy the place name, paste it here.'; return; }
-  var name=parseName(raw); if(!name){ out.textContent='?'; return; }
-  var spot=null;
-  if(SPOTS){ var low=name.toLowerCase();
-    spot=SPOTS.find(function(x){return (x.kr&&name.indexOf(x.kr)>-1)||(x.en&&low.indexOf(x.en.toLowerCase())>-1)||(x.cn&&name.indexOf(x.cn)>-1);}); }
-  var data=spot||{name:name};
-  if(spot){ var p=document.createElement('p'); p.textContent='#'+spot.no+' '+(spot.kr||'')+' · '+(spot.addrKo||spot.addr||''); out.appendChild(p); }
-  out.appendChild(window.KTBMapBridge.sheet(data,'converter'));
-  try{ if(window.gtag) gtag('event','cta_click',{placement:'map_bridge_converter',destination:'convert'}); }catch(e){}
-});
-</script></body></html>
+<script src="/assets/ktb-g2n-transfer.min.js?v=20261225a" defer></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'es'});});</script>
+</body></html>

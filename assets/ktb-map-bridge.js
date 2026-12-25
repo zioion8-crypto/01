@@ -2,11 +2,17 @@
    No server, no paid API. Amap/Baidu use name search (coordinate offset). */
 (function(){
 "use strict";
-var L={en:{open:"Open in maps",copy:"Copy Korean address",copied:"Copied"},
-ja:{open:"地図で開く",copy:"韓国語住所をコピー",copied:"コピーしました"},
-tw:{open:"用地圖開啟",copy:"複製韓文地址",copied:"已複製"},
-cn:{open:"用地图打开",copy:"复制韩文地址",copied:"已复制"},
-es:{open:"Abrir en mapas",copy:"Copiar dirección en coreano",copied:"Copiado"}};
+var L={en:{open:"Open in maps",copy:"Copy Korean address",copied:"Copied",pins:"Move your Google pins →"},
+ja:{open:"地図で開く",copy:"韓国語住所をコピー",copied:"コピーしました",pins:"Googleのピンを移す →"},
+tw:{open:"用地圖開啟",copy:"複製韓文地址",copied:"已複製",pins:"把 Google 圖釘轉過來 →"},
+cn:{open:"用地图打开",copy:"复制韩文地址",copied:"已复制",pins:"把 Google 图钉转过来 →"},
+es:{open:"Abrir en mapas",copy:"Copiar dirección en coreano",copied:"Copiado",pins:"Mueve tus pines de Google →"}};
+function bridgeUrl(){var l=lang();return l==="en"?"/tools/map-bridge/":l==="cn"?"https://cn.koreatravelbible.com/tools/map-bridge/":"/"+l+"/tools/map-bridge/";}
+function pinsLink(placement){var a=document.createElement("a");a.href=bridgeUrl();a.textContent=L[lang()].pins;
+ a.setAttribute("data-g2n-pins-link","");
+ a.style.cssText="min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1px solid #ffd9c9;background:#fff3ec;text-decoration:none;color:inherit;font-weight:700";
+ a.addEventListener("click",function(){try{if(window.gtag&&!/[?&]qa=1(?:&|$)/.test(location.search))gtag("event","cta_click",{placement:placement,destination:"map_bridge",lang:lang()});}catch(e){}});
+ return a;}
 function lang(){var p=location.pathname;if(p.indexOf("/ja/")===0)return"ja";if(p.indexOf("/tw/")===0)return"tw";if(p.indexOf("/es/")===0)return"es";if(location.hostname.indexOf("cn.")===0||p.indexOf("/cn/")===0)return"cn";var q=new URLSearchParams(location.search).get("lang");return L[q]?q:"en";}
 function enc(s){return encodeURIComponent(s||"");}
 function links(spot){
@@ -39,6 +45,7 @@ function sheet(spot,surface){
    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(addr).then(done,done);
    else{var ta=document.createElement("textarea");ta.value=addr;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(e){}ta.remove();done();}});
   row.appendChild(b);}
+ row.appendChild(pinsLink("g2n_map_sheet_link"));
  d.appendChild(row);return d;
 }
 function surfaceOf(){var p=location.pathname;
@@ -47,6 +54,12 @@ function surfaceOf(){var p=location.pathname;
  if(p.indexOf("order-card")>-1)return"order_card";
  if(p.indexOf("/near/")>-1)return"near";return"detail";}
 function init(){
+ var p=location.pathname;
+ if((p.indexOf("/hub/nearby/")>-1||p.indexOf("/near/")>-1)&&!document.querySelector("[data-g2n-pins-link]")){
+  var wrap=document.createElement("div");
+  wrap.style.cssText="max-width:760px;margin:16px auto;padding:0 16px";
+  wrap.appendChild(pinsLink("g2n_nearby_link"));
+  document.body.appendChild(wrap);}
  if(document.querySelector("[data-map-bridge-sheet]"))return;
  var surface=surfaceOf(),seen=[];
  document.querySelectorAll('a[href*="map.naver.com"],a[href*="google.com/maps"]').forEach(function(a){

@@ -393,4 +393,4 @@
 
 (function(){if(window.__ktbShare)return;var s=document.createElement('script');s.defer=true;s.src='/assets/ktb-share.js?v=20261225a';document.head.appendChild(s);})();
 
-;(function(){var s=document.createElement('script');s.src='/assets/ktb-map-bridge.js?v=20261225c';s.defer=true;document.head.appendChild(s);})();
+;(function(){var s=document.createElement('script');s.src='/assets/ktb-map-bridge.js?v=20261225d';s.defer=true;document.head.appendChild(s);})();

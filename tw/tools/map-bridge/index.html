@@ -1,43 +1,96 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>地圖橋：用 Naver、Kakao、高德、百度開啟 | Korea Travel Bible</title><meta name="description" content="貼上地點名稱或地圖連結，即可用 Naver、Kakao、高德、百度或 Google 開啟。免費、免登入、不傳送到伺服器。">
+<title>韓國 Google地圖 → Naver地圖 一鍵轉入（CSV批量・免費） | Korea Travel Bible</title>
+<meta name="description" content="把 Google地圖 儲存地點批量轉到 Naver地圖：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按鈕的清單。100%免費・免登入・零上傳。">
 <link rel="canonical" href="https://koreatravelbible.com/tw/tools/map-bridge/"><link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/map-bridge/"><link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/map-bridge/">
-<meta property="og:title" content="地圖橋：用 Naver、Kakao、高德、百度開啟 | Korea Travel Bible"><meta property="og:description" content="貼上地點名稱或地圖連結，即可用 Naver、Kakao、高德、百度或 Google 開啟。免費、免登入、不傳送到伺服器。">
+<meta property="og:title" content="韓國 Google地圖 → Naver地圖 一鍵轉入 — Korea Travel Bible">
+<meta property="og:description" content="把 Google地圖 儲存地點批量轉到 Naver地圖：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按鈕的清單。100%免費・免登入・零上傳。">
 <meta property="og:url" content="https://koreatravelbible.com/tw/tools/map-bridge/"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "韓國 Google地圖 → Naver地圖 一鍵轉入", "totalTime": "PT1M", "step": [{"@type": "HowToStep", "name": "從 Google Takeout 匯出", "text": "到 Google Takeout 選擇地圖（你的地點）並下載。"}, {"@type": "HowToStep", "name": "找到 Saved Places.csv", "text": "解壓縮後找到 Saved Places.csv 或 Want to go.csv。"}, {"@type": "HowToStep", "name": "拖到這裡", "text": "把 CSV 拖到本頁，即得附 Naver、Kakao、高德、百度 一鍵按鈕的清單。"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "免費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "是的，100%免費・免登入。"}}, {"@type": "Question", "name": "我的清單會傳到伺服器嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。全部在瀏覽器內處理（零上傳），CSV 不會離開你的手機。"}}, {"@type": "Question", "name": "如何取得儲存地點 CSV？", "acceptedAnswer": {"@type": "Answer", "text": "用 Google Takeout 選擇地圖（你的地點），下載解壓後使用 Saved Places.csv。"}}, {"@type": "Question", "name": "能在 Naver、KakaoMap 開啟嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，每列都有 Naver、Kakao、高德、百度 一鍵按鈕。"}}, {"@type": "Question", "name": "2027年韓國能用 Google地圖嗎？", "acceptedAnswer": {"@type": "Answer", "text": "2026-02-27 有條件批准、2026-11-13 安全條件確認、輸出預計 2027 年第一季開始；步行導航日期未公布。"}}, {"@type": "Question", "name": "若與 109 個驗證地點相符？", "acceptedAnswer": {"@type": "Answer", "text": "會附上韓文名稱、今日營業/休息標籤與地點詳情連結。"}}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/[?&]qa=1(?:&|$)/.test(location.search))gtag('config','G-LZJCQWM2YS');</script>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#fcfaf7;color:#1c1917}main{max-width:720px;margin:0 auto;padding:20px 16px 48px}input{width:100%;min-height:52px;font-size:18px;padding:0 12px;border:1px solid #d8cfc4;border-radius:12px;box-sizing:border-box}button,a.btn{min-height:48px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:1px solid #d8cfc4;background:#fff;color:inherit;text-decoration:none;font-size:16px;cursor:pointer;margin:4px}button.go{background:#ff5a3c;color:#fff;border:0;font-weight:700}</style>
+<style>body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#fdf8f3;color:#241d16;line-height:1.55}
+main{max-width:760px;margin:0 auto;padding:20px 16px 56px;box-sizing:border-box}
+h1{font-size:28px;line-height:1.25;margin:8px 0}
+.badge{display:inline-block;background:#ff5a3c;color:#fff;font-weight:700;border-radius:999px;padding:4px 12px;font-size:14px}
+.trust{font-size:19px;font-weight:800;background:#fff3ec;border:1px solid #ffd9c9;border-radius:14px;padding:12px 14px}
+.drop{display:flex;align-items:center;justify-content:center;min-height:88px;border:2px dashed #e8b79d;border-radius:16px;background:#fff;padding:16px;text-align:center;cursor:pointer;font-size:17px;font-weight:700}
+.drop.is-over{background:#fff0e6;border-color:#ff5a3c}
+textarea{width:100%;min-height:110px;font-size:17px;padding:12px;border:1px solid #d8cfc4;border-radius:14px;box-sizing:border-box}
+label{font-weight:700;display:block;margin:18px 0 8px}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+button.big,a.big{min-height:52px;display:inline-flex;align-items:center;padding:0 20px;border-radius:999px;border:1px solid #d8cfc4;background:#fff;color:inherit;font-size:17px;font-weight:700;cursor:pointer;text-decoration:none}
+button.go{background:#ff5a3c;color:#fff;border:0}
+.g2n-row{background:#fff;border:1px solid #eadfce;border-radius:16px;padding:14px;margin:10px 0}
+.g2n-row.is-done{opacity:.55}.g2n-row.is-done strong{text-decoration:line-through}
+.g2n-sub{display:block;color:#6b5d4f;font-size:15px}
+.g2n-note{display:block;color:#8a7a68;font-size:14px}
+.g2n-badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;margin-top:6px;background:#eee}
+.g2n-badge-open{background:#e2f4e4}.g2n-badge-closed_today{background:#fbe3e0}.g2n-badge-notice{background:#fff1cf}
+.g2n-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.g2n-btn{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1px solid #d8cfc4;background:#fff;color:inherit;text-decoration:none;font-size:16px;cursor:pointer}
+.g2n-btn-main{background:#03c75a;color:#fff;border-color:#03c75a;font-weight:800}
+.progress{height:12px;background:#f0e4d6;border-radius:999px;overflow:hidden;margin:8px 0}
+#g2n-progress-bar{height:100%;width:0;background:#ff5a3c;transition:width .3s}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+.card{display:block;background:#fff;border:1px solid #eadfce;border-radius:16px;padding:16px;min-height:44px;color:inherit;text-decoration:none;font-weight:700;font-size:17px}
+table{border-collapse:collapse;width:100%;background:#fff}
+td,th{border:1px solid #eadfce;padding:10px;text-align:left}
+.tblwrap{overflow-x:auto}
+footer{color:#8a7a68;font-size:14px;margin-top:36px}</style>
 </head><body><main>
-<h1>地圖橋</h1><p>貼上地點名稱、長版 Google 地圖網址或分享文字。maps.app.goo.gl 短連結在此無法讀取（CORS）— 請開啟連結、複製地點名稱再貼上。</p>
-<label for="q">地點名稱或連結</label>
-<input id="q" type="text" autocomplete="off" placeholder="地點名稱或連結">
-<p><button class="go" id="go" type="button">轉換</button></p>
-<div id="out" aria-live="polite"></div>
-<p style="font-size:14px">Korea Travel Bible · 109 · 100% free · no login</p>
+<span class="badge">G2N Transfer</span>
+<h1>韓國 Google地圖 → Naver地圖 一鍵轉入</h1>
+
+<p class="trust">100%免費・免登入・零伺服器上傳（你的清單只留在手機裡）</p>
+<p>在韓國，Google地圖的儲存地點步行導航不好用。拖入 Google Takeout CSV（Saved Places.csv）或貼上地點名稱，一鍵把每個圖釘轉到 Naver地圖。</p>
+<label class="drop" id="g2n-drop" for="g2n-file">把 Saved Places.csv 拖到這裡，或點選檔案</label>
+<input id="g2n-file" type="file" accept=".csv,text/csv" style="position:absolute;left:-9999px">
+<label for="g2n-paste">或貼上地點名稱 / Google地圖連結（一行一個）</label>
+<textarea id="g2n-paste" placeholder="明洞餃子
+Onion 聖水
+https://www.google.com/maps/place/..."></textarea>
+<p style="font-size:14px">maps.app.goo.gl 短連結無法在此讀取 — 請開啟連結、複製地點名稱，再貼到上方。</p>
+<div class="btnrow">
+<button class="big go" id="g2n-convert" type="button">轉換我的清單</button>
+<button class="big" id="g2n-demo" type="button">試試首爾人氣 5 個地點</button>
+</div>
+<p id="g2n-msg" role="status"></p>
+<div id="g2n-actions" hidden>
+<p id="g2n-count" style="font-weight:800;font-size:19px"></p>
+<div class="progress"><div id="g2n-progress-bar"></div></div>
+<div class="btnrow">
+<button class="big go" id="g2n-save-list" type="button">在網頁 App 內繼續用（存到 My Trip List）</button>
+<button class="big" id="g2n-share" type="button">分享我的進度</button>
+<button class="big" id="g2n-share-list" type="button">把這份清單傳給朋友</button>
+<button class="big" id="g2n-reset" type="button">重設進度</button>
+</div></div>
+<div id="g2n-results" aria-live="polite"></div>
+<section id="g2n-my-list-wrap" hidden>
+<h2 id="g2n-my-list-count">My Seoul List</h2>
+<div id="g2n-my-list"></div>
+<div class="btnrow"><button class="big" id="g2n-clear-list" type="button">全部清除</button></div>
+</section>
+<h2>使用方法（1分鐘）</h2>
+<ol><li><strong>從 Google Takeout 匯出</strong> — 到 Google Takeout 選擇地圖（你的地點）並下載。</li><li><strong>找到 Saved Places.csv</strong> — 解壓縮後找到 Saved Places.csv 或 Want to go.csv。</li><li><strong>拖到這裡</strong> — 把 CSV 拖到本頁，即得附 Naver、Kakao、高德、百度 一鍵按鈕的清單。</li></ol>
+<h2>2027年韓國能用 Google地圖嗎？</h2>
+<p>步行導航還不行。2026-02-27 韓國有條件批准 1:5,000 高精度地圖資料輸出，2026-11-13 國土交通部確認安全條件已履行。資料輸出預計 2027 年第一季開始，步行導航上線日期尚未公布。</p><p>在此之前，Naver地圖與 KakaoMap 仍是韓國步行主力，所以先把儲存圖釘轉過去最實用。</p>
+<div class="tblwrap"><table>
+<tr><th>Google Maps</th><th>Naver Map / KakaoMap</th></tr>
+<tr><td>2027 Q1 data export expected; walking directions not announced</td><td>Walking directions available now in Korea</td></tr>
+</table></div>
+<h3>免費嗎？</h3><p>是的，100%免費・免登入。</p><h3>我的清單會傳到伺服器嗎？</h3><p>不會。全部在瀏覽器內處理（零上傳），CSV 不會離開你的手機。</p><h3>如何取得儲存地點 CSV？</h3><p>用 Google Takeout 選擇地圖（你的地點），下載解壓後使用 Saved Places.csv。</p><h3>能在 Naver、KakaoMap 開啟嗎？</h3><p>可以，每列都有 Naver、Kakao、高德、百度 一鍵按鈕。</p><h3>2027年韓國能用 Google地圖嗎？</h3><p>2026-02-27 有條件批准、2026-11-13 安全條件確認、輸出預計 2027 年第一季開始；步行導航日期未公布。</p><h3>若與 109 個驗證地點相符？</h3><p>會附上韓文名稱、今日營業/休息標籤與地點詳情連結。</p>
+<h2>更多免費首爾工具 — Korea Travel Bible</h2>
+<p><a class="big go" href="/tw/">開啟 Korea Travel Bible 網頁 App →</a></p>
+<p>小提示：加入主畫面就能像 App 一樣用（免費・免安裝）。</p>
+<div class="cards"><a class="card" href="/tw/open-today/" data-g2n-card="open_today">109 個驗證地點＆今日營業</a><a class="card" href="/tw/tools/order-card/" data-g2n-card="order_card">韓文點餐卡・39 句會話</a><a class="card" href="/tw/tools/subway-cost-calc/?mode=ios-1day" data-g2n-card="subway_calc">氣候同行卡 1 日券計算機（iOS）</a><a class="card" href="/tw/tools/night-arrival/?mode=last-train" data-g2n-card="night_arrival">仁川機場末班車檢查</a><a class="card" href="/tw/alerts/" data-g2n-card="alerts">首爾交通・檢疫提醒</a><a class="card" href="/hub/booking/tw/" data-g2n-card="booking_hub">預訂・合作中心（含 2027 韓國大促）</a><a class="card" href="/free/" data-g2n-card="kml">主題 KML（匯入 Google My Maps）</a><a class="card" href="/embed/" data-g2n-card="embed">免費嵌入小工具</a></div>
+<footer>韓國 Google地圖 → Naver地圖 一鍵轉入 — Korea Travel Bible · koreatravelbible.com · 109 · 100% free · no login</footer>
 </main>
-<script src="/assets/ktb-map-bridge.js?v=20261225c" defer></script>
 <script src="/assets/ktb-share.js?v=20261225c" defer></script>
-<script>
-var SPOTS=null;
-fetch('/hub/data/spots.json').then(function(r){return r.json();}).then(function(d){SPOTS=d.spots;}).catch(function(){});
-function parseName(raw){
-  var s=(raw||'').trim(); if(!s) return '';
-  var m=s.match(/[?&]q=([^&]+)/)||s.match(/\/place\/([^/]+)/)||s.match(/query=([^&]+)/);
-  if(m) { try{return decodeURIComponent(m[1].replace(/\+/g,' '));}catch(e){return m[1];} }
-  if(/^https?:\/\//.test(s)) return '';
-  return s.split('\n')[0].trim();
-}
-document.getElementById('go').addEventListener('click',function(){
-  var raw=document.getElementById('q').value, out=document.getElementById('out'); out.innerHTML='';
-  if(/maps\.app\.goo\.gl/.test(raw)){ out.textContent='maps.app.goo.gl: open the link, copy the place name, paste it here.'; return; }
-  var name=parseName(raw); if(!name){ out.textContent='?'; return; }
-  var spot=null;
-  if(SPOTS){ var low=name.toLowerCase();
-    spot=SPOTS.find(function(x){return (x.kr&&name.indexOf(x.kr)>-1)||(x.en&&low.indexOf(x.en.toLowerCase())>-1)||(x.cn&&name.indexOf(x.cn)>-1);}); }
-  var data=spot||{name:name};
-  if(spot){ var p=document.createElement('p'); p.textContent='#'+spot.no+' '+(spot.kr||'')+' · '+(spot.addrKo||spot.addr||''); out.appendChild(p); }
-  out.appendChild(window.KTBMapBridge.sheet(data,'converter'));
-  try{ if(window.gtag) gtag('event','cta_click',{placement:'map_bridge_converter',destination:'convert'}); }catch(e){}
-});
-</script></body></html>
+<script src="/assets/ktb-g2n-transfer.min.js?v=20261225a" defer></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'tw'});});</script>
+</body></html>
