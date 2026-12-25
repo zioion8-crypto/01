@@ -219,7 +219,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9D%84%EC%A7%80%EB%A1%9C%20%EC%82%B0%EC%88%98%EA%B0%91%EC%82%B0%20%26%20%EA%B3%A8%EB%AA%A9%20%EC%82%BC%EA%B2%B9%EC%82%B4",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9D%84%EC%A7%80%EB%A1%9C%20%EC%82%B0%EC%88%98%EA%B0%91%EC%82%B0%20%26%20%EA%B3%A8%EB%AA%A9%20%EC%82%BC%EA%B2%B9%EC%82%B4&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9D%84%EC%A7%80%EB%A1%9C%20%EC%82%B0%EC%88%98%EA%B0%91%EC%82%B0%20%26%20%EA%B3%A8%EB%AA%A9%20%EC%82%BC%EA%B2%B9%EC%82%B4"
   },
   {
    "no": 2,
@@ -270,7 +275,12 @@
      "cn": "10 点开门，中午后通道挤满人。站在队伍后方几步，屋顶、招牌与人潮能一起入镜。",
      "es": "Abre a las 10:00 y al mediodía el pasillo está lleno. Unos pasos detrás de la cola mantienen la bóveda, el cartel y la fila en la misma foto."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%20%EA%B3%A8%EB%AA%A9%20%28%EB%B9%88%EB%8C%80%EB%96%A1%C2%B7%EB%A7%88%EC%95%BD%EA%B9%80%EB%B0%A5%29",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%20%EA%B3%A8%EB%AA%A9%20%28%EB%B9%88%EB%8C%80%EB%96%A1%C2%B7%EB%A7%88%EC%95%BD%EA%B9%80%EB%B0%A5%29&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%20%EB%A8%B9%EA%B1%B0%EB%A6%AC%20%EA%B3%A8%EB%AA%A9%20%28%EB%B9%88%EB%8C%80%EB%96%A1%C2%B7%EB%A7%88%EC%95%BD%EA%B9%80%EB%B0%A5%29"
   },
   {
    "no": 3,
@@ -320,7 +330,12 @@
      "ja": "夕方、ムルビッ広場近くで湯気の丼と川・橋を一緒に。芝生の小型三脚は通路を塞がなければ可。",
      "tw": "日落時在水光廣場附近，讓冒煙的碗與河、橋同框；草地小腳架不擋路即可。"
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%20%EC%A6%89%EC%84%9D%EB%9D%BC%EB%A9%B4%20%EC%A1%B0%EB%A6%AC%EA%B8%B0%20%26%20%ED%94%BC%ED%81%AC%EB%8B%89",
+   "amap": "https://uri.amap.com/search?keyword=%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%20%EC%A6%89%EC%84%9D%EB%9D%BC%EB%A9%B4%20%EC%A1%B0%EB%A6%AC%EA%B8%B0%20%26%20%ED%94%BC%ED%81%AC%EB%8B%89&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%20%EC%A6%89%EC%84%9D%EB%9D%BC%EB%A9%B4%20%EC%A1%B0%EB%A6%AC%EA%B8%B0%20%26%20%ED%94%BC%ED%81%AC%EB%8B%89"
   },
   {
    "no": 4,
@@ -593,7 +608,12 @@
    "photoNote": "Dish served here · not the storefront",
    "photoKind": "photo",
    "photoAuthor": "Mobius6",
-   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Kalguksu_20230430_002.jpg"
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Kalguksu_20230430_002.jpg",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90%20%EB%B3%B8%EC%A0%90%20%28%EB%AF%B8%EC%89%90%EB%A6%B0%20%EB%B9%95%EA%B5%AC%EB%A5%B4%EB%A7%9D%29",
+   "amap": "https://uri.amap.com/search?keyword=%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90%20%EB%B3%B8%EC%A0%90%20%28%EB%AF%B8%EC%89%90%EB%A6%B0%20%EB%B9%95%EA%B5%AC%EB%A5%B4%EB%A7%9D%29&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%AA%85%EB%8F%99%EA%B5%90%EC%9E%90%20%EB%B3%B8%EC%A0%90%20%28%EB%AF%B8%EC%89%90%EB%A6%B0%20%EB%B9%95%EA%B5%AC%EB%A5%B4%EB%A7%9D%29"
   },
   {
    "no": 5,
@@ -643,7 +663,12 @@
      "cn": "外观从街道这一侧最好拍：直招牌、门边标示与砖墙一次入镜。平日下午最清静，周末墙内的中庭会坐满。",
      "es": "La fachada se lee mejor desde la calle: el cartel vertical, los rótulos de la puerta y el muro de ladrillo en una foto. Las tardes entre semana son tranquilas; los fines de semana se llena el patio interior."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%8C%80%EB%A6%BC%EC%B0%BD%EA%B3%A0%20%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC",
+   "amap": "https://uri.amap.com/search?keyword=%EB%8C%80%EB%A6%BC%EC%B0%BD%EA%B3%A0%20%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%8C%80%EB%A6%BC%EC%B0%BD%EA%B3%A0%20%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC"
   },
   {
    "no": 6,
@@ -694,7 +719,12 @@
      "cn": "灯亮时拍瓦屋顶层叠在咖啡馆窗上的窄巷；巷子窄，人多时收起脚架。",
      "es": "Fotografía el callejón estrecho con tejados apilados sobre los cafés al encenderse las luces; con gente, mantén el trípode plegado."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9D%B5%EC%84%A0%EB%8F%99%20%ED%95%9C%EC%98%A5%EA%B1%B0%EB%A6%AC",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9D%B5%EC%84%A0%EB%8F%99%20%ED%95%9C%EC%98%A5%EA%B1%B0%EB%A6%AC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9D%B5%EC%84%A0%EB%8F%99%20%ED%95%9C%EC%98%A5%EA%B1%B0%EB%A6%AC"
   },
   {
    "no": 7,
@@ -747,7 +777,12 @@
      "cn": "喷泉正前方人物会拍得很大，站在广场边缘低角度取景更干净。这里是店铺正面，请留在广场拍摄、不要走进入口取景。",
      "es": "Junto a la fuente la gente sale muy grande: dispara bajo desde el borde de la plaza. Es la fachada de un local, así que quédate en la plaza en vez de entrar al portal para encuadrar."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%84%B1%EC%88%98%EB%8F%99%20%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC",
+   "amap": "https://uri.amap.com/search?keyword=%EC%84%B1%EC%88%98%EB%8F%99%20%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%84%B1%EC%88%98%EB%8F%99%20%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC"
   },
   {
    "no": 8,
@@ -820,7 +855,12 @@
      "cn": "非官方 · 无合作关系",
      "es": "No oficial · sin vínculo"
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%20%EB%B3%84%EB%A7%88%EB%8B%B9%20%EB%8F%84%EC%84%9C%EA%B4%80",
+   "amap": "https://uri.amap.com/search?keyword=%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%20%EB%B3%84%EB%A7%88%EB%8B%B9%20%EB%8F%84%EC%84%9C%EA%B4%80&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0%20%EB%B3%84%EB%A7%88%EB%8B%B9%20%EB%8F%84%EC%84%9C%EA%B4%80"
   },
   {
    "no": 9,
@@ -1080,7 +1120,12 @@
    "photoNote": "Representative storefront · branch not confirmed",
    "photoKind": "photo",
    "photoAuthor": "Pkccccj",
-   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:OliveYoung_store.png"
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:OliveYoung_store.png",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4%20%ED%94%8C%EB%9E%98%EA%B7%B8%EC%8B%AD",
+   "amap": "https://uri.amap.com/search?keyword=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4%20%ED%94%8C%EB%9E%98%EA%B7%B8%EC%8B%AD&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EB%AA%85%EB%8F%99%ED%83%80%EC%9A%B4%20%ED%94%8C%EB%9E%98%EA%B7%B8%EC%8B%AD"
   },
   {
    "no": 10,
@@ -1339,7 +1384,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoAuthor": "Adbar",
-   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Alley.jpg"
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Alley.jpg",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%82%A8%EB%8C%80%EB%AC%B8%EC%8B%9C%EC%9E%A5"
   },
   {
    "no": 11,
@@ -1401,7 +1451,12 @@
      "cn": "在 Some Sevit 对岸河滨步道拍夜景，浮岛、桥与水面倒影可同框；喷泉季的 19:30 场次，从桥南端月光广场看最完整。步道空旷处可架三脚架，避开人群即可。",
      "es": "La vista nocturna desde el paseo frente a Some Sevit reúne la isla flotante, el puente y los reflejos; en temporada de fuentes, la sesión de las 19:30 se ve mejor desde la plaza Dalbit, al sur del puente. El trípode va bien en el paseo abierto, fuera de la línea de gente."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%B0%98%ED%8F%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%20%EB%8B%AC%EB%B9%9B%EB%AC%B4%EC%A7%80%EA%B0%9C%EB%B6%84%EC%88%98",
+   "amap": "https://uri.amap.com/search?keyword=%EB%B0%98%ED%8F%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%20%EB%8B%AC%EB%B9%9B%EB%AC%B4%EC%A7%80%EA%B0%9C%EB%B6%84%EC%88%98&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%B0%98%ED%8F%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%20%EB%8B%AC%EB%B9%9B%EB%AC%B4%EC%A7%80%EA%B0%9C%EB%B6%84%EC%88%98"
   },
   {
    "no": 12,
@@ -1452,7 +1507,12 @@
      "cn": "这里是有人居住的街区：放低音量，从巷子取景、不要朝门内拍。镜头保持水平，向下倾会压扁屋脊线。",
      "es": "Es un barrio habitado: habla bajo y dispara desde el callejón, no hacia las puertas. Mantén la cámara nivelada; inclinarla hacia abajo aplana la línea del tejado."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
+   "amap": "https://uri.amap.com/search?keyword=%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%B6%81%EC%B4%8C%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84"
   },
   {
    "no": 13,
@@ -1503,7 +1563,12 @@
      "cn": "DDP 设计市集的旗海长廊就是画面：站在通道中央，顶棚、旗帜与人潮会排成一线。傍晚与周末最热闹；银色外观曲面另从草坡拍。",
      "es": "La galería de banderas del mercado de diseño del DDP es el encuadre: sitúate en el centro del pasillo para que la marquesina, las banderas y la gente se alineen. Las tardes y los fines de semana son lo más concurrido; las curvas plateadas del exterior son otra foto, desde la colina de césped."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90",
+   "amap": "https://uri.amap.com/search?keyword=%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%8F%99%EB%8C%80%EB%AC%B8%EB%94%94%EC%9E%90%EC%9D%B8%ED%94%8C%EB%9D%BC%EC%9E%90"
   },
   {
    "no": 14,
@@ -1575,7 +1640,12 @@
      "cn": "非官方 · 无合作关系",
      "es": "No oficial · sin vínculo"
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B2%BD%EB%B3%B5%EA%B6%81%20%26%20%ED%95%9C%EB%B3%B5%20%EB%AC%B4%EB%A3%8C%EC%9E%85%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B2%BD%EB%B3%B5%EA%B6%81%20%26%20%ED%95%9C%EB%B3%B5%20%EB%AC%B4%EB%A3%8C%EC%9E%85%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B2%BD%EB%B3%B5%EA%B6%81%20%26%20%ED%95%9C%EB%B3%B5%20%EB%AC%B4%EB%A3%8C%EC%9E%85%EC%9E%A5"
   },
   {
    "no": 15,
@@ -1821,7 +1891,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoAuthor": "lumoplank",
-   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg"
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC%20%26%20%EB%B2%84%EC%8A%A4%ED%82%B9%EC%A1%B4",
+   "amap": "https://uri.amap.com/search?keyword=%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC%20%26%20%EB%B2%84%EC%8A%A4%ED%82%B9%EC%A1%B4&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%99%8D%EB%8C%80%20%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC%20%26%20%EB%B2%84%EC%8A%A4%ED%82%B9%EC%A1%B4"
   },
   {
    "no": 16,
@@ -2086,7 +2161,12 @@
    },
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
-   "photoAuthor": "Korea Travel Bible editorial archive"
+   "photoAuthor": "Korea Travel Bible editorial archive",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C%20%26%20%EB%82%A8%EC%82%B0%20%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4",
+   "amap": "https://uri.amap.com/search?keyword=N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C%20%26%20%EB%82%A8%EC%82%B0%20%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/N%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C%20%26%20%EB%82%A8%EC%82%B0%20%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4"
   },
   {
    "no": 17,
@@ -2137,7 +2217,12 @@
      "cn": "步道构图任何时段都成立：纸熊、冷杉与玻璃屋顶排成一路，天黑后中庭亮灯。第二张可从 6 楼俯瞰横拍庭园；三脚架规定未确认，先问店员。",
      "es": "El encuadre del paseo funciona a cualquier hora: el oso de papel, los abetos y el techo de vidrio en una línea, y al anochecer se encienden las luces del atrio. Para la segunda foto, cruza el jardín desde el mirador de la 6.ª planta; las normas del trípode no están confirmadas: pregunta al personal."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%8D%94%ED%98%84%EB%8C%80%20%EC%84%9C%EC%9A%B8%20%EC%82%AC%EC%9A%B4%EC%A6%88%20%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8",
+   "amap": "https://uri.amap.com/search?keyword=%EB%8D%94%ED%98%84%EB%8C%80%20%EC%84%9C%EC%9A%B8%20%EC%82%AC%EC%9A%B4%EC%A6%88%20%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%8D%94%ED%98%84%EB%8C%80%20%EC%84%9C%EC%9A%B8%20%EC%82%AC%EC%9A%B4%EC%A6%88%20%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8"
   },
   {
    "no": 18,
@@ -2174,7 +2259,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_Seoul_Fortress_20130924_04_(9910962205).jpg",
-   "photoAuthor": "Korea.net / Korean Culture and Information Service (Jeon Han)"
+   "photoAuthor": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%82%99%EC%82%B0%EA%B3%B5%EC%9B%90%20%ED%95%9C%EC%96%91%EB%8F%84%EC%84%B1%20%EC%84%B1%EA%B3%BD%EA%B8%B8",
+   "amap": "https://uri.amap.com/search?keyword=%EB%82%99%EC%82%B0%EA%B3%B5%EC%9B%90%20%ED%95%9C%EC%96%91%EB%8F%84%EC%84%B1%20%EC%84%B1%EA%B3%BD%EA%B8%B8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%82%99%EC%82%B0%EA%B3%B5%EC%9B%90%20%ED%95%9C%EC%96%91%EB%8F%84%EC%84%B1%20%EC%84%B1%EA%B3%BD%EA%B8%B8"
   },
   {
    "no": 19,
@@ -2229,7 +2319,12 @@
      "cn": "非官方 · 无合作关系",
      "es": "No oficial · sin vínculo"
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%85%BC%ED%98%84%EB%8F%99%20%EC%9C%A0%EC%A0%95%EC%8B%9D%EB%8B%B9%20%28%EB%B0%A9%ED%83%84%20%EC%84%B1%EC%A7%80%29",
+   "amap": "https://uri.amap.com/search?keyword=%EB%85%BC%ED%98%84%EB%8F%99%20%EC%9C%A0%EC%A0%95%EC%8B%9D%EB%8B%B9%20%28%EB%B0%A9%ED%83%84%20%EC%84%B1%EC%A7%80%29&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%85%BC%ED%98%84%EB%8F%99%20%EC%9C%A0%EC%A0%95%EC%8B%9D%EB%8B%B9%20%28%EB%B0%A9%ED%83%84%20%EC%84%B1%EC%A7%80%29"
   },
   {
    "no": 20,
@@ -2265,7 +2360,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:ICN_T1_Terminal.jpg",
-   "photoAuthor": "AirportTerminalGuy"
+   "photoAuthor": "AirportTerminalGuy",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90%20%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%EC%86%8C",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90%20%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%EC%86%8C&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90%20%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%EC%86%8C"
   },
   {
    "no": 21,
@@ -2301,7 +2401,12 @@
    "photoNote": "Area view · not this shop's storefront",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Seoul_Station_Building_1925_front_20240219.jpg",
-   "photoAuthor": "Sean Young (@assanges)"
+   "photoAuthor": "Sean Young (@assanges)",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%EC%97%AD%20%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%ED%95%A8",
+   "amap": "https://uri.amap.com/search?keyword=%EC%84%9C%EC%9A%B8%EC%97%AD%20%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%ED%95%A8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%84%9C%EC%9A%B8%EC%97%AD%20%EB%AC%BC%ED%92%88%EB%B3%B4%EA%B4%80%ED%95%A8"
   },
   {
    "no": 22,
@@ -2339,7 +2444,12 @@
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Jagalchi_Market_01.jpg",
    "photoAuthor": "Bernard Gagnon",
-   "notice": null
+   "notice": null,
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9E%90%EA%B0%88%EC%B9%98%EC%8B%9C%EC%9E%A5%20%ED%9A%8C%EC%84%BC%ED%84%B0",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9E%90%EA%B0%88%EC%B9%98%EC%8B%9C%EC%9E%A5%20%ED%9A%8C%EC%84%BC%ED%84%B0&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9E%90%EA%B0%88%EC%B9%98%EC%8B%9C%EC%9E%A5%20%ED%9A%8C%EC%84%BC%ED%84%B0"
   },
   {
    "no": 23,
@@ -2373,7 +2483,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de sopa con arroz dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9B%90%EC%A1%B0%20%EB%B6%80%EC%82%B0%20%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EA%B3%A8%EB%AA%A9",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9B%90%EC%A1%B0%20%EB%B6%80%EC%82%B0%20%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EA%B3%A8%EB%AA%A9&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9B%90%EC%A1%B0%20%EB%B6%80%EC%82%B0%20%EB%8F%BC%EC%A7%80%EA%B5%AD%EB%B0%A5%20%EA%B3%A8%EB%AA%A9"
   },
   {
    "no": 24,
@@ -2420,7 +2535,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Huinnyeoul_culture_village,_Busan_on_October_25th,_2019.jpg",
-   "photoAuthor": "Choi2451"
+   "photoAuthor": "Choi2451",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%98%81%EB%8F%84%20%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84%20%ED%95%B4%EC%95%88%ED%84%B0%EB%84%90",
+   "amap": "https://uri.amap.com/search?keyword=%EC%98%81%EB%8F%84%20%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84%20%ED%95%B4%EC%95%88%ED%84%B0%EB%84%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%98%81%EB%8F%84%20%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84%20%ED%95%B4%EC%95%88%ED%84%B0%EB%84%90"
   },
   {
    "no": 25,
@@ -2691,7 +2811,12 @@
      "cn": "非官方 · 无合作关系",
      "es": "No oficial · sin vínculo"
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5%20%C2%B7%20%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%95%BC%EC%8B%9C%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5%20%C2%B7%20%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%95%BC%EC%8B%9C%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5%20%C2%B7%20%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%95%BC%EC%8B%9C%EC%9E%A5"
   },
   {
    "no": 26,
@@ -2763,7 +2888,12 @@
      "cn": "非官方 · 无合作关系",
      "es": "No oficial · sin vínculo"
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B0%90%EC%B2%9C%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B0%90%EC%B2%9C%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B0%90%EC%B2%9C%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84"
   },
   {
    "no": 27,
@@ -2812,7 +2942,12 @@
     "cn": "12 月特别演出：12 月 26 日（周六）19:00、21:00「圣诞老人与朋友们，任务完成！」（1,100 台无人机），12 月 31 日（周四）23:50「2027 跨年倒数」一场（3,000 台无人机＋激光）。10～2 月每周六常规演出 19:00、21:00。遇雨或强风可能前一天或当天取消。",
     "es": "Funciones especiales de diciembre: sáb. 26 dic. 19:00 y 21:00 «Santa y sus amigos, ¡misión cumplida!» (1.100 drones) y jue. 31 dic. 23:50 una única función «Cuenta atrás 2027» (3.000 drones más láser). Las funciones regulares de los sábados son oct.–feb. 19:00 y 21:00. La lluvia o el viento fuerte pueden cancelar una función el día anterior o el mismo día.",
     "kr": "12월 특별 공연: 12월 26일(토) 19:00·21:00 「산타와 친구들, 미션 클리어!」(드론 1,100대), 12월 31일(목) 23:50 「2027 카운트다운」 1회(드론 3,000대+레이저). 토요일 정기 공연은 10~2월 19:00·21:00. 비·강풍 시 전날 또는 당일 취소 가능."
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B4%91%EC%95%88%EB%A6%AC%20%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%20%EB%93%9C%EB%A1%A0%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%87%BC",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B4%91%EC%95%88%EB%A6%AC%20%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%20%EB%93%9C%EB%A1%A0%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%87%BC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B4%91%EC%95%88%EB%A6%AC%20%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%20%EB%93%9C%EB%A1%A0%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%87%BC"
   },
   {
    "no": 28,
@@ -2849,7 +2984,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg",
-   "photoAuthor": "VN.NguyenDucDuy"
+   "photoAuthor": "VN.NguyenDucDuy",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%95%B4%EC%9A%B4%EB%8C%80%20%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EB%AF%B8%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%ED%95%B4%EC%9A%B4%EB%8C%80%20%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EB%AF%B8%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%95%B4%EC%9A%B4%EB%8C%80%20%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B8%ED%8C%8C%ED%81%AC%20%EB%AF%B8%ED%8F%AC%EC%A0%95%EA%B1%B0%EC%9E%A5"
   },
   {
    "no": 29,
@@ -2883,7 +3023,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%20%ED%9D%91%EB%8F%BC%EC%A7%80%20%EA%B7%BC%EA%B3%A0%EA%B8%B0%20%EC%A0%84%EB%AC%B8%EC%A0%90",
+   "amap": "https://uri.amap.com/search?keyword=%EC%A0%9C%EC%A3%BC%20%ED%9D%91%EB%8F%BC%EC%A7%80%20%EA%B7%BC%EA%B3%A0%EA%B8%B0%20%EC%A0%84%EB%AC%B8%EC%A0%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%A0%9C%EC%A3%BC%20%ED%9D%91%EB%8F%BC%EC%A7%80%20%EA%B7%BC%EA%B3%A0%EA%B8%B0%20%EC%A0%84%EB%AC%B8%EC%A0%90"
   },
   {
    "no": 30,
@@ -2933,7 +3078,12 @@
      "cn": "这只熊是拍照点而不是店面，等人潮空档再拍，并退到椰子在画面上缘的位置。午后初段光线从背后过来，熊的脸不会落进阴影。",
      "es": "El oso es un punto de foto, no una tienda: espera un hueco entre visitantes y retrocede hasta que las palmeras entren en la parte alta del encuadre. A primera hora de la tarde la luz viene de detrás y la cara del oso no queda en sombra."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%20%EC%95%A0%EC%9B%94%20%ED%95%9C%EB%8B%B4%ED%95%B4%EB%B3%80%20%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC",
+   "amap": "https://uri.amap.com/search?keyword=%EC%A0%9C%EC%A3%BC%20%EC%95%A0%EC%9B%94%20%ED%95%9C%EB%8B%B4%ED%95%B4%EB%B3%80%20%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%A0%9C%EC%A3%BC%20%EC%95%A0%EC%9B%94%20%ED%95%9C%EB%8B%B4%ED%95%B4%EB%B3%80%20%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC"
   },
   {
    "no": 31,
@@ -2984,7 +3134,12 @@
      "cn": "杯子才是重点，所以拿它对着建筑与塔，而不是天空；步道旁的石墙让背景干净，阴天光线也让标志清楚。",
      "es": "El vaso es el motivo, así que colócalo contra el edificio y la torre en vez del cielo; el muro de piedra del camino deja un fondo limpio y la luz nublada mantiene legible el logotipo."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%98%A4%EC%84%A4%EB%A1%9D%20%ED%8B%B0%EB%AE%A4%EC%A7%80%EC%97%84",
+   "amap": "https://uri.amap.com/search?keyword=%EC%98%A4%EC%84%A4%EB%A1%9D%20%ED%8B%B0%EB%AE%A4%EC%A7%80%EC%97%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%98%A4%EC%84%A4%EB%A1%9D%20%ED%8B%B0%EB%AE%A4%EC%A7%80%EC%97%84"
   },
   {
    "no": 32,
@@ -3020,7 +3175,12 @@
    "photoNote": "Area view · not this shop's storefront",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Sanbangsan_Mountain_01.jpg",
-   "photoAuthor": "Bernard Gagnon"
+   "photoAuthor": "Bernard Gagnon",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%A4%91%EB%AC%B8%20%EB%82%B4%EA%B5%AD%EC%9D%B8%EB%A9%B4%EC%84%B8%EC%A0%90%20%26%20%EC%82%B0%EB%B0%A9%EC%82%B0%20%ED%83%84%EC%82%B0%EC%98%A8%EC%B2%9C",
+   "amap": "https://uri.amap.com/search?keyword=%EC%A4%91%EB%AC%B8%20%EB%82%B4%EA%B5%AD%EC%9D%B8%EB%A9%B4%EC%84%B8%EC%A0%90%20%26%20%EC%82%B0%EB%B0%A9%EC%82%B0%20%ED%83%84%EC%82%B0%EC%98%A8%EC%B2%9C&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%A4%91%EB%AC%B8%20%EB%82%B4%EA%B5%AD%EC%9D%B8%EB%A9%B4%EC%84%B8%EC%A0%90%20%26%20%EC%82%B0%EB%B0%A9%EC%82%B0%20%ED%83%84%EC%82%B0%EC%98%A8%EC%B2%9C"
   },
   {
    "no": 33,
@@ -3278,7 +3438,12 @@
      "cn": "开场后拍8号门标示与夜市巷第一排烤架，趁人潮堵住通道前。",
      "es": "El letrero de la puerta 8 y las primeras parrillas tras la apertura, antes de que la gente bloquee el pasillo."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%20%EB%8F%99%EB%AC%B8%EC%9E%AC%EB%9E%98%EC%8B%9C%EC%9E%A5%20%EC%95%BC%EC%8B%9C%EC%9E%A5%208%EB%B2%88%EA%B2%8C%EC%9D%B4%ED%8A%B8",
+   "amap": "https://uri.amap.com/search?keyword=%EC%A0%9C%EC%A3%BC%20%EB%8F%99%EB%AC%B8%EC%9E%AC%EB%9E%98%EC%8B%9C%EC%9E%A5%20%EC%95%BC%EC%8B%9C%EC%9E%A5%208%EB%B2%88%EA%B2%8C%EC%9D%B4%ED%8A%B8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%A0%9C%EC%A3%BC%20%EB%8F%99%EB%AC%B8%EC%9E%AC%EB%9E%98%EC%8B%9C%EC%9E%A5%20%EC%95%BC%EC%8B%9C%EC%9E%A5%208%EB%B2%88%EA%B2%8C%EC%9D%B4%ED%8A%B8"
   },
   {
    "no": 34,
@@ -3315,7 +3480,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Hyeopjae_Beach_Scenery.jpg",
-   "photoAuthor": "Lcarrion88"
+   "photoAuthor": "Lcarrion88",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%98%91%EC%9E%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%ED%98%91%EC%9E%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%98%91%EC%9E%AC%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
   },
   {
    "no": 35,
@@ -3366,7 +3536,12 @@
      "cn": "山顶路线要购票（在售票亭买），绕山脚的海岸步道（往广峻其海滩与西侧崖边）免费。这张是免费广场侧，上午或正午拍，太阳在背后，丘体受光。",
      "es": "El sendero a la cima es el recorrido de pago (billete en la taquilla); el camino costero que rodea la base, hacia la playa de Gwangchigi y el acantilado oeste, es gratis. Esta foto es del lado libre de la pradera: hazla por la mañana o al mediodía, con el sol detrás."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89%20%EC%9C%A0%EB%84%A4%EC%8A%A4%EC%BD%94%20%EC%84%B8%EA%B3%84%EC%9E%90%EC%97%B0%EC%9C%A0%EC%82%B0",
+   "amap": "https://uri.amap.com/search?keyword=%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89%20%EC%9C%A0%EB%84%A4%EC%8A%A4%EC%BD%94%20%EC%84%B8%EA%B3%84%EC%9E%90%EC%97%B0%EC%9C%A0%EC%82%B0&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89%20%EC%9C%A0%EB%84%A4%EC%8A%A4%EC%BD%94%20%EC%84%B8%EA%B3%84%EC%9E%90%EC%97%B0%EC%9C%A0%EC%82%B0"
   },
   {
    "no": 36,
@@ -3416,7 +3591,12 @@
      "cn": "木栅步道沿着岬一路通到尖端，走到那里才有崖边的画面：砾石与黄色油菜花落在步道左侧，前方是东边的海。风直接从海上吹来，站在崖边时手别离开相机。",
      "es": "La pasarela de valla recorre el cabo hasta la punta, así que camina hasta allí para el encuadre del borde: los bloques y la colza amarilla quedan a la izquierda del camino y el mar del este se abre más allá. El viento llega directo del agua: no sueltes la cámara en el borde."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80",
+   "amap": "https://uri.amap.com/search?keyword=%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%84%AD%EC%A7%80%EC%BD%94%EC%A7%80"
   },
   {
    "no": 37,
@@ -3450,7 +3630,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de pescado seco y cerveza dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9D%84%EC%A7%80%EB%A1%9C%20%EB%85%B8%EA%B0%80%EB%A6%AC%EA%B3%A8%EB%AA%A9",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9D%84%EC%A7%80%EB%A1%9C%20%EB%85%B8%EA%B0%80%EB%A6%AC%EA%B3%A8%EB%AA%A9&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9D%84%EC%A7%80%EB%A1%9C%20%EB%85%B8%EA%B0%80%EB%A6%AC%EA%B3%A8%EB%AA%A9"
   },
   {
    "no": 38,
@@ -3484,7 +3669,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de jarra de cerveza dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%A7%8C%EC%84%A0%ED%98%B8%ED%94%84%20%EC%9D%84%EC%A7%80%EB%A1%9C",
+   "amap": "https://uri.amap.com/search?keyword=%EB%A7%8C%EC%84%A0%ED%98%B8%ED%94%84%20%EC%9D%84%EC%A7%80%EB%A1%9C&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%A7%8C%EC%84%A0%ED%98%B8%ED%94%84%20%EC%9D%84%EC%A7%80%EB%A1%9C"
   },
   {
    "no": 39,
@@ -3518,7 +3708,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9D%84%EC%A7%80%EB%A1%9C%20%EC%96%91%EB%8C%80%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9D%84%EC%A7%80%EB%A1%9C%20%EC%96%91%EB%8C%80%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9D%84%EC%A7%80%EB%A1%9C%20%EC%96%91%EB%8C%80%EC%9E%A5"
   },
   {
    "no": 40,
@@ -3552,7 +3747,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%BB%A4%ED%94%BC%ED%95%9C%EC%95%BD%EB%B0%A9",
+   "amap": "https://uri.amap.com/search?keyword=%EC%BB%A4%ED%94%BC%ED%95%9C%EC%95%BD%EB%B0%A9&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%BB%A4%ED%94%BC%ED%95%9C%EC%95%BD%EB%B0%A9"
   },
   {
    "no": 41,
@@ -3588,7 +3788,12 @@
    "photoNote": "Area view · not this shop's storefront",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_2.jpg",
-   "photoAuthor": "kallerna"
+   "photoAuthor": "kallerna",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9C%A1%ED%9A%8C%EC%9E%90%EB%A7%A4%EC%A7%91%20%28%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%29",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9C%A1%ED%9A%8C%EC%9E%90%EB%A7%A4%EC%A7%91%20%28%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%29&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9C%A1%ED%9A%8C%EC%9E%90%EB%A7%A4%EC%A7%91%20%28%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5%29"
   },
   {
    "no": 42,
@@ -3624,7 +3829,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5_(3).jpg",
-   "photoAuthor": "UniCon"
+   "photoAuthor": "UniCon",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%B0%A9%EC%82%B0%EC%A2%85%ED%95%A9%EC%8B%9C%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EB%B0%A9%EC%82%B0%EC%A2%85%ED%95%A9%EC%8B%9C%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%B0%A9%EC%82%B0%EC%A2%85%ED%95%A9%EC%8B%9C%EC%9E%A5"
   },
   {
    "no": 43,
@@ -3675,7 +3885,12 @@
      "cn": "从溪上步道往上游拍，天黑后颜色映在水面最漂亮。不挡步道可用小脚架；周末夜晚两岸挤满人。",
      "es": "Las figuras flotantes se ven mejor desde el paseo sobre el arroyo, mirando río arriba, cuando ya es de noche y los colores se reflejan. Un trípode pequeño va bien si no bloquea el paso; las noches de fin de semana las orillas están llenas."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%B2%AD%EA%B3%84%EC%B2%9C",
+   "amap": "https://uri.amap.com/search?keyword=%EC%B2%AD%EA%B3%84%EC%B2%9C&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%B2%AD%EA%B3%84%EC%B2%9C"
   },
   {
    "no": 44,
@@ -3711,7 +3926,12 @@
    "photoNote": "Area view · not this shop's storefront",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Seoul-Myeongdong-02.jpg",
-   "photoAuthor": "by thelearnr"
+   "photoAuthor": "by thelearnr",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%AF%B8%EC%84%B1%EC%98%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EB%AF%B8%EC%84%B1%EC%98%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%AF%B8%EC%84%B1%EC%98%A5"
   },
   {
    "no": 45,
@@ -3745,7 +3965,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de croissant y café dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%96%B4%EB%8B%88%EC%96%B8%20%EC%84%B1%EC%88%98",
+   "amap": "https://uri.amap.com/search?keyword=%EC%96%B4%EB%8B%88%EC%96%B8%20%EC%84%B1%EC%88%98&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%96%B4%EB%8B%88%EC%96%B8%20%EC%84%B1%EC%88%98"
   },
   {
    "no": 46,
@@ -3795,7 +4020,12 @@
      "cn": "开吃前从侧面拍冒泡的锅；店内拥挤无脚架空间。",
      "es": "Fotografía la olla burbujeante de lado antes de comer; sin sitio para trípode."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%86%8C%EB%AC%B8%EB%82%9C%20%EC%84%B1%EC%88%98%20%EA%B0%90%EC%9E%90%ED%83%95",
+   "amap": "https://uri.amap.com/search?keyword=%EC%86%8C%EB%AC%B8%EB%82%9C%20%EC%84%B1%EC%88%98%20%EA%B0%90%EC%9E%90%ED%83%95&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%86%8C%EB%AC%B8%EB%82%9C%20%EC%84%B1%EC%88%98%20%EA%B0%90%EC%9E%90%ED%83%95"
   },
   {
    "no": 47,
@@ -3829,7 +4059,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de zapatilla artesanal dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%84%B1%EC%88%98%EB%8F%99%20%EC%88%98%EC%A0%9C%ED%99%94%EA%B1%B0%EB%A6%AC",
+   "amap": "https://uri.amap.com/search?keyword=%EC%84%B1%EC%88%98%EB%8F%99%20%EC%88%98%EC%A0%9C%ED%99%94%EA%B1%B0%EB%A6%AC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%84%B1%EC%88%98%EB%8F%99%20%EC%88%98%EC%A0%9C%ED%99%94%EA%B1%B0%EB%A6%AC"
   },
   {
    "no": 48,
@@ -3901,7 +4136,12 @@
      "cn": "非官方 · 无合作关系",
      "es": "No oficial · sin vínculo"
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%EC%88%B2",
+   "amap": "https://uri.amap.com/search?keyword=%EC%84%9C%EC%9A%B8%EC%88%B2&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%84%9C%EC%9A%B8%EC%88%B2"
   },
   {
    "no": 49,
@@ -3935,7 +4175,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%8C%80%EC%84%B1%EA%B0%88%EB%B9%84",
+   "amap": "https://uri.amap.com/search?keyword=%EB%8C%80%EC%84%B1%EA%B0%88%EB%B9%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%8C%80%EC%84%B1%EA%B0%88%EB%B9%84"
   },
   {
    "no": 50,
@@ -3985,7 +4230,12 @@
      "cn": "日落前20~30分钟拍，粉红天空正好在雕塑剪影后方。下方是自行车道，请在草坡上拍。手机就够，不挡人的话小脚架也行。",
      "es": "Dispara 20–30 minutos antes del atardecer y el cielo rosado queda tras las siluetas de las esculturas. Quédate en la hierba: el camino de abajo es carril bici. Basta el móvil; un trípode pequeño vale si no estorba."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%9A%9D%EC%84%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90",
+   "amap": "https://uri.amap.com/search?keyword=%EB%9A%9D%EC%84%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%9A%9D%EC%84%AC%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90"
   },
   {
    "no": 51,
@@ -4020,7 +4270,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de jarra de cerveza dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%EB%B8%8C%EB%A3%A8%EC%96%B4%EB%A6%AC%20%EC%84%B1%EC%88%98",
+   "amap": "https://uri.amap.com/search?keyword=%EC%84%9C%EC%9A%B8%EB%B8%8C%EB%A3%A8%EC%96%B4%EB%A6%AC%20%EC%84%B1%EC%88%98&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%84%9C%EC%9A%B8%EB%B8%8C%EB%A3%A8%EC%96%B4%EB%A6%AC%20%EC%84%B1%EC%88%98"
   },
   {
    "no": 52,
@@ -4056,7 +4311,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%84%B1%EC%88%98_%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8_%EA%B1%B0%EB%A6%AC.jpg",
-   "photoAuthor": "Hyoin (WMKR)"
+   "photoAuthor": "Hyoin (WMKR)",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8",
+   "amap": "https://uri.amap.com/search?keyword=%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%97%B0%EB%AC%B4%EC%9E%A5%EA%B8%B8"
   },
   {
    "no": 53,
@@ -4106,7 +4366,12 @@
      "cn": "在搅动豆浆面之前，从上方拍整张桌；一搅就没了白色表面，识别度会下降。店里翻桌快，脚架会碍事，手机举高就够。",
      "es": "Fotografía toda la mesa desde arriba antes de remover el kongguksu: al mezclarlo se pierde la superficie blanca que hace legible la foto. La sala mueve mesas rápido, así que un trípode estorba: basta con levantar el móvil."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%A7%84%EC%A3%BC%EC%A7%91",
+   "amap": "https://uri.amap.com/search?keyword=%EC%A7%84%EC%A3%BC%EC%A7%91&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%A7%84%EC%A3%BC%EC%A7%91"
   },
   {
    "no": 54,
@@ -4140,7 +4405,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de fideos dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%86%8C%ED%98%B8%EC%A0%95%20%EB%8F%99%EC%97%AC%EC%9D%98%EB%8F%84",
+   "amap": "https://uri.amap.com/search?keyword=%EC%86%8C%ED%98%B8%EC%A0%95%20%EB%8F%99%EC%97%AC%EC%9D%98%EB%8F%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%86%8C%ED%98%B8%EC%A0%95%20%EB%8F%99%EC%97%AC%EC%9D%98%EB%8F%84"
   },
   {
    "no": 55,
@@ -4190,7 +4460,12 @@
      "cn": "站在广场中央把手机往上抽，三栋才能同框；曝光以天空为准，玻幕的颜色才不会歪。平日上午最空，广场不用票就能进。",
      "es": "Ponte en el centro de la plaza e inclina el móvil hacia arriba para que entren las tres torres; mide la luz en el cielo para que el cristal conserve su color. Las mañanas de diario son lo más vacío, y la plaza no necesita entrada."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=IFC%EB%AA%B0%20%EC%97%AC%EC%9D%98%EB%8F%84",
+   "amap": "https://uri.amap.com/search?keyword=IFC%EB%AA%B0%20%EC%97%AC%EC%9D%98%EB%8F%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/IFC%EB%AA%B0%20%EC%97%AC%EC%9D%98%EB%8F%84"
   },
   {
    "no": 56,
@@ -4240,7 +4515,12 @@
      "cn": "站在露台栏杆边、凉亭在左：棱线在上半、右边是住宅区。把地平线放在上三分之一，露台与灯柱才会入镜。人很小不影响画面，但三脚架规定未见同告示，请向凉亭确认。",
      "es": "Ponte en la barandilla de la terraza con la pérgola a la izquierda: la cresta ocupa la mitad superior y los barrios caen a la derecha. Sube el horizonte al tercio superior para que la terraza y las farolas entren en el encuadre. Aquí la gente sale pequeña, pero no hay cartel sobre trípodes: pregunta en el pabellón."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%B6%81%EC%95%85%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%9B%A8%EC%9D%B4%20%ED%8C%94%EA%B0%81%EC%A0%95",
+   "amap": "https://uri.amap.com/search?keyword=%EB%B6%81%EC%95%85%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%9B%A8%EC%9D%B4%20%ED%8C%94%EA%B0%81%EC%A0%95&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%B6%81%EC%95%85%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%9B%A8%EC%9D%B4%20%ED%8C%94%EA%B0%81%EC%A0%95"
   },
   {
    "no": 57,
@@ -4276,7 +4556,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%97%AC%EC%9D%98%EB%8F%84%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90%EC%83%9B%EA%B0%95%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90%EB%AC%B8%ED%99%94%EB%8B%A4%EB%A6%AC_12.jpg",
-   "photoAuthor": "Sunghyun"
+   "photoAuthor": "Sunghyun",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%97%AC%EC%9D%98%EB%8F%84%20%EC%83%9B%EA%B0%95%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90",
+   "amap": "https://uri.amap.com/search?keyword=%EC%97%AC%EC%9D%98%EB%8F%84%20%EC%83%9B%EA%B0%95%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%97%AC%EC%9D%98%EB%8F%84%20%EC%83%9B%EA%B0%95%EC%83%9D%ED%83%9C%EA%B3%B5%EC%9B%90"
   },
   {
    "no": 58,
@@ -4326,7 +4611,12 @@
      "cn": "路灯亮起后的半小时最好：深蓝天色把花冠映成粉白，步道比祭典周末空得多。站在步道边缘，树干就会排成隧道状；祭典封路前仍有车辆通行，别站到中央线。",
      "es": "Ven en la media hora siguiente al encendido: la copa se ve rosa y blanca contra un cielo azul profundo y el paseo está mucho más vacío que un fin de semana de festival. Colócate al borde del paseo para que los troncos se alineen en túnel; hasta que el festival corte la calzada siguen pasando coches, así que no te pongas en la línea central."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%97%AC%EC%9D%98%EB%8F%84%20%EC%9C%A4%EC%A4%91%EB%A1%9C",
+   "amap": "https://uri.amap.com/search?keyword=%EC%97%AC%EC%9D%98%EB%8F%84%20%EC%9C%A4%EC%A4%91%EB%A1%9C&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%97%AC%EC%9D%98%EB%8F%84%20%EC%9C%A4%EC%A4%91%EB%A1%9C"
   },
   {
    "no": 59,
@@ -4389,7 +4679,12 @@
      "cn": "灯笼挂在步道上方约一人高，手机拿到视线高度就能把整排收进画面；退到花圃边，人潮上方会有一条干净的灯笼线。12月18点就天黑，灯光节到1月10日（亮灯18:00~23:00），19~21点最拥挤。",
      "es": "Los farolillos cuelgan a la altura de la cabeza sobre el paseo, así que un móvil a la altura de los ojos recoge toda la fila; retrocede hacia los parterres para una línea limpia por encima de la gente. En diciembre oscurece a las 18:00 y el festival de luz sigue hasta el 10 de enero con las luces de 18:00 a 23:00, así que la plaza se llena entre las 19:00 y las 21:00."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B4%91%ED%99%94%EB%AC%B8%EA%B4%91%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B4%91%ED%99%94%EB%AC%B8%EA%B4%91%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B4%91%ED%99%94%EB%AC%B8%EA%B4%91%EC%9E%A5"
   },
   {
    "no": 60,
@@ -4439,7 +4734,12 @@
      "cn": "看板由内打光，比外墙亮得多，曝光以白板为准：诗句读得清楚，窗户也保持明亮。从对街拍可把整个看板与上方外墙收进一张。书店在这栋楼B1，与光化门站4号出口地下连通，每日09:30~22:00。",
      "es": "El panel está iluminado por dentro y es mucho más brillante que el edificio, así que expón para el tablero blanco: el poema se lee y las ventanas quedan encendidas. Desde la acera de enfrente entran el panel completo y la fachada de arriba. La librería está en la B1 de este edificio, conectada bajo tierra con la salida 4 de la estación Gwanghwamun, y abre todos los días de 09:30 a 22:00."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B5%90%EB%B3%B4%EB%AC%B8%EA%B3%A0%20%EA%B4%91%ED%99%94%EB%AC%B8%EC%A0%90",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B5%90%EB%B3%B4%EB%AC%B8%EA%B3%A0%20%EA%B4%91%ED%99%94%EB%AC%B8%EC%A0%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B5%90%EB%B3%B4%EB%AC%B8%EA%B3%A0%20%EA%B4%91%ED%99%94%EB%AC%B8%EC%A0%90"
   },
   {
    "no": 61,
@@ -4490,7 +4790,12 @@
      "cn": "站在车道正中而不是人行道，石墙与路灯横幅才会像画框一样夹住两侧。路面在深荫里，与贞洞方向的亮处反差大，曝光以路面为准、让远处保持明亮；雨后铺石间的水洼会映出树影。行人与偶尔经过的车辆共用这条路，请靠石墙一侧走，石墙转弯的尽头就是宫门。",
      "es": "Ponte en la calzada, no en la acera, para que el muro y las banderolas de las farolas enmarquen los dos lados. El firme está en sombra profunda frente a la salida luminosa hacia Jeongdong-gil: expón para el suelo y deja que el fondo siga claro; tras la lluvia los charcos entre las losas reflejan los árboles. La calzada la comparten los peatones y algún coche, así que camina junto al muro; la puerta del palacio queda al fondo, donde gira el muro."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%8D%95%EC%88%98%EA%B6%81",
+   "amap": "https://uri.amap.com/search?keyword=%EB%8D%95%EC%88%98%EA%B6%81&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%8D%95%EC%88%98%EA%B6%81"
   },
   {
    "no": 62,
@@ -4552,7 +4857,12 @@
      "cn": "走道只有几米宽，要从屋顶线条还保持笔直的入口处拍。光从玻璃屋顶下来、摊位都在阴影里，曝光以招牌为准、让地面暗下去。平日近中午最空，11点起铜钱排队人潮会占满中间。顾客中心整修至2027年1月30日，铜钱在临时柜台售卖、在户外桌用餐。",
      "es": "El pasillo mide solo unos metros, así que dispara desde la entrada, donde la línea del tejado sigue recta. La luz entra por la bóveda de cristal y los puestos quedan en sombra: expón para los carteles y deja que el suelo se oscurezca. A media mañana entre semana está más tranquilo; desde las 11:00 la cola de las monedas llena el centro. El centro de visitantes está en obras hasta el 30 de enero de 2027: las monedas se venden en un mostrador provisional y se come en las mesas de fuera."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5"
   },
   {
    "no": 63,
@@ -4586,7 +4896,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de libro abierto y café dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%8C%80%EC%98%A4%EC%84%9C%EC%A0%90",
+   "amap": "https://uri.amap.com/search?keyword=%EB%8C%80%EC%98%A4%EC%84%9C%EC%A0%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%8C%80%EC%98%A4%EC%84%9C%EC%A0%90"
   },
   {
    "no": 64,
@@ -4622,7 +4937,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Malbok_Tosokchon_Samgyetang_04_(28730504880).jpg",
-   "photoAuthor": "Republic of Korea from Seoul, Republic of Korea"
+   "photoAuthor": "Republic of Korea from Seoul, Republic of Korea",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%86%A0%EC%86%8D%EC%B4%8C%20%EC%82%BC%EA%B3%84%ED%83%95",
+   "amap": "https://uri.amap.com/search?keyword=%ED%86%A0%EC%86%8D%EC%B4%8C%20%EC%82%BC%EA%B3%84%ED%83%95&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%86%A0%EC%86%8D%EC%B4%8C%20%EC%82%BC%EA%B3%84%ED%83%95"
   },
   {
    "no": 65,
@@ -4672,7 +4992,12 @@
      "cn": "从座位正上方往下拍，木桌会填满画面，每个碗都清楚。店内光源在上方，注意别让自己的影子落在盘子上，曝光以白亮的面条为准、不是深色的木盒。炸猪排拍完再切，切开的猪排看起来像吃剩的。",
      "es": "Dispara desde tu asiento hacia abajo: la mesa de madera llena el encuadre y se ve cada cuenco. La luz viene de arriba, así que no dejes tu propia sombra sobre el plato y expón para los fideos claros, no para las cajas oscuras. No cortes la milanesa antes de la foto: el plato es el ancla del encuadre y una milanesa cortada parece comida de otro."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B4%91%ED%99%94%EB%AC%B8%20%EB%AF%B8%EC%A7%84",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B4%91%ED%99%94%EB%AC%B8%20%EB%AF%B8%EC%A7%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B4%91%ED%99%94%EB%AC%B8%20%EB%AF%B8%EC%A7%84"
   },
   {
    "no": 66,
@@ -4744,7 +5069,12 @@
      "cn": "非官方 · 无合作关系",
      "es": "No oficial · sin vínculo"
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80"
   },
   {
    "no": 67,
@@ -4795,7 +5125,12 @@
      "cn": "站在广场一端、把相机放低：石板会把视线带进画面，屋顶线也保持水平。正殿长达十九间，站在中间用广角就能把整面立面收进一张；再近就只剩一道墙。正午光线会让石板变得平板，上午较好。平日是分时导览参观，一般参观在周六、日与假日，想自由走动就安排在周末。",
      "es": "Ponte en un extremo del patio y baja la cámara: las losas guían la mirada y la línea del tejado queda recta. El salón tiene diecinueve crujías, así que un gran angular desde el centro recoge toda la fachada en un encuadre; más cerca solo hay un muro. La luz del mediodía aplana la piedra, así que mejor por la mañana. Entre semana la entrada es por visita guiada con horario; el patio se abre al público general los sábados, domingos y festivos, así que programa la foto en fin de semana si quieres recorrerlo libremente."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%A2%85%EB%AC%98",
+   "amap": "https://uri.amap.com/search?keyword=%EC%A2%85%EB%AC%98&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%A2%85%EB%AC%98"
   },
   {
    "no": 68,
@@ -4832,7 +5167,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Ssamzigil_in_Insadong.jpg",
-   "photoAuthor": "Christian Bolz (크리스티안 볼츠)"
+   "photoAuthor": "Christian Bolz (크리스티안 볼츠)",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%8C%88%EC%A7%80%EA%B8%B8",
+   "amap": "https://uri.amap.com/search?keyword=%EC%8C%88%EC%A7%80%EA%B8%B8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%8C%88%EC%A7%80%EA%B8%B8"
   },
   {
    "no": 69,
@@ -4866,7 +5206,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%96%B4%EB%8B%88%EC%96%B8%20%EC%95%88%EA%B5%AD",
+   "amap": "https://uri.amap.com/search?keyword=%EC%96%B4%EB%8B%88%EC%96%B8%20%EC%95%88%EA%B5%AD&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%96%B4%EB%8B%88%EC%96%B8%20%EC%95%88%EA%B5%AD"
   },
   {
    "no": 70,
@@ -5105,7 +5450,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoAuthor": "Brit in Seoul",
-   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Yeontral_Park,_Hongdae.png"
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Yeontral_Park,_Hongdae.png",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B2%BD%EC%9D%98%EC%84%A0%EC%88%B2%EA%B8%B8"
   },
   {
    "no": 71,
@@ -5141,7 +5491,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Mercado_Mangwon_en_Se%C3%BAl.jpg",
-   "photoAuthor": "Enamoradadecorea"
+   "photoAuthor": "Enamoradadecorea",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5"
   },
   {
    "no": 72,
@@ -5177,7 +5532,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Mangwon_Hangang_Park.png",
-   "photoAuthor": "Brit in Seoul"
+   "photoAuthor": "Brit in Seoul",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%A7%9D%EC%9B%90%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90",
+   "amap": "https://uri.amap.com/search?keyword=%EB%A7%9D%EC%9B%90%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%A7%9D%EC%9B%90%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90"
   },
   {
    "no": 73,
@@ -5211,7 +5571,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%95%88%ED%8A%B8%EB%9F%AC%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%84%9C%EA%B5%90",
+   "amap": "https://uri.amap.com/search?keyword=%EC%95%88%ED%8A%B8%EB%9F%AC%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%84%9C%EA%B5%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%95%88%ED%8A%B8%EB%9F%AC%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%84%9C%EA%B5%90"
   },
   {
    "no": 74,
@@ -5481,7 +5846,12 @@
    "photoNote": "Representative dish · not this restaurant",
    "photoKind": "photo",
    "photoAuthor": "egg (Hong, Yun Seon)",
-   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_barbecue-Dwaeji_galbi-01.jpg"
+   "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_barbecue-Dwaeji_galbi-01.jpg",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0",
+   "amap": "https://uri.amap.com/search?keyword=%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%A7%88%ED%8F%AC%EA%B0%88%EB%A7%A4%EA%B8%B0"
   },
   {
    "no": 75,
@@ -5531,7 +5901,12 @@
      "cn": "临河侧的展望台在紫芒环状步道的尽头，桥面在很下方，画面里没有平视高度的东西，手机可以靠在观景台的栏杆上。曝光以桥灯为准，让前景的树木暗成黑色——提高曝光只会多出噪点。等晴朗的夜或雨后前来，主塔的颜色过一阵会转换。公园在日落前后闭园，时间按月调整，上山前先确认，丘上风大要带防风外套。",
      "es": "El mirador del lado del río queda al final del sendero de hierba plateada y la calzada del puente está muy por debajo: no hay nada a la altura de los ojos, así que puedes apoyar el móvil en la barandilla. Mide la luz en las lámparas del puente y deja que los árboles del primer plano se hundan en negro; subir la exposición solo añade ruido. Busca una noche limpia o el día después de la lluvia y fíjate en que el pilono mantiene un color un rato antes de cambiar. El parque cierra hacia el atardecer y la hora cambia mes a mes: compruébala antes de subir y lleva una capa cortavientos, que en la colina corre aire."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%95%98%EB%8A%98%EA%B3%B5%EC%9B%90",
+   "amap": "https://uri.amap.com/search?keyword=%ED%95%98%EB%8A%98%EA%B3%B5%EC%9B%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%95%98%EB%8A%98%EA%B3%B5%EC%9B%90"
   },
   {
    "no": 76,
@@ -5565,7 +5940,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%83%81%EC%88%98%EB%8F%99%20%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC",
+   "amap": "https://uri.amap.com/search?keyword=%EC%83%81%EC%88%98%EB%8F%99%20%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%83%81%EC%88%98%EB%8F%99%20%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC"
   },
   {
    "no": 77,
@@ -5602,7 +5982,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Itaewon_Gyeongnidan-gil.JPG",
-   "photoAuthor": "Shinae Hyun"
+   "photoAuthor": "Shinae Hyun",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B2%BD%EB%A6%AC%EB%8B%A8%EA%B8%B8",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B2%BD%EB%A6%AC%EB%8B%A8%EA%B8%B8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B2%BD%EB%A6%AC%EB%8B%A8%EA%B8%B8"
   },
   {
    "no": 78,
@@ -5637,7 +6022,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de obra enmarcada dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%A6%AC%EC%9B%80%EB%AF%B8%EC%88%A0%EA%B4%80",
+   "amap": "https://uri.amap.com/search?keyword=%EB%A6%AC%EC%9B%80%EB%AF%B8%EC%88%A0%EA%B4%80&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%A6%AC%EC%9B%80%EB%AF%B8%EC%88%A0%EA%B4%80"
   },
   {
    "no": 79,
@@ -5688,7 +6078,12 @@
      "cn": "555米高的塔，站在塔下人行道用手机拍不进整个画面——这张是在正下方往上拍，用广角勉强收到塔尖。想拍到整座塔与水面倒影，要退到石村湖环湖步道。阴天的日光会让玻璃变成一片灰，午后晚些才有颜色。若要上楼，首尔天空的售票处与入口在地下一层，Sky Shuttle约1分钟到观景层：周日至周四10:30~22:00、周五、周六与节假日前一天10:30~23:00，售票与入场在闭馆前1小时截止，成人₩33,000、儿童₩29,000。玻璃地板在118楼，户外露台在120楼。",
      "es": "Con 555 m, la torre no cabe en el encuadre de un móvil desde la acera de su pie: esta foto está tomada desde abajo, donde un gran angular apenas alcanza la corona. Para tener la torre entera con su reflejo hay que retroceder hasta el paseo del lago Seokchon. La luz gris aplana el cristal; a media tarde aparece el color. Si vas a subir, la taquilla y la entrada de Seoul Sky están en la planta B1 y el Sky Shuttle llega al mirador en un minuto: dom-jue 10:30-22:00, vie, sáb y vísperas de festivo 10:30-23:00, con venta y entrada hasta una hora antes; adulto ₩33,000 y niño ₩29,000. El suelo de cristal está en la planta 118 y la terraza exterior en la 120."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C%20%EC%84%9C%EC%9A%B8%EC%8A%A4%EC%B9%B4%EC%9D%B4",
+   "amap": "https://uri.amap.com/search?keyword=%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C%20%EC%84%9C%EC%9A%B8%EC%8A%A4%EC%B9%B4%EC%9D%B4&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C%20%EC%84%9C%EC%9A%B8%EC%8A%A4%EC%B9%B4%EC%9D%B4"
   },
   {
    "no": 80,
@@ -5738,7 +6133,12 @@
      "cn": "在隧道里拍，把手机贴近玻璃、镜头上仰，让水面的波纹占满画面上半，下方只留窄窄的步道。光线又暗又蓝，把手机靠在栏杆上、让快门多开一会儿，不要开闪光灯——会直接从玻璃弹回来。平日刚开馆最空，近中午起学校团体和家庭会把步道填满。路线是单向的，空隧道只有进场这一段。",
      "es": "Dispara desde dentro del túnel con el móvil pegado al cristal e inclinado hacia arriba, para que las ondas llenen la parte alta y el pasillo quede estrecho abajo. La luz es escasa y azul: apoya el móvil en la barandilla y deja el obturador abierto un momento en lugar de usar flash, que rebota en el cristal. A la apertura entre semana está vacío; desde media mañana los grupos escolares y las familias llenan el pasillo. La ruta es de un solo sentido, así que el túnel vacío solo lo ves al entrar."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%BD%94%EC%97%91%EC%8A%A4%20%EC%95%84%EC%BF%A0%EC%95%84%EB%A6%AC%EC%9B%80",
+   "amap": "https://uri.amap.com/search?keyword=%EC%BD%94%EC%97%91%EC%8A%A4%20%EC%95%84%EC%BF%A0%EC%95%84%EB%A6%AC%EC%9B%80&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%BD%94%EC%97%91%EC%8A%A4%20%EC%95%84%EC%BF%A0%EC%95%84%EB%A6%AC%EC%9B%80"
   },
   {
    "no": 81,
@@ -5789,7 +6189,12 @@
      "cn": "中庭夹在馆舍之间，冬夜里只有外墙与步道灯，加上雪的反射光。曝光以建筑为准，让天空暗成紫黑，与其拉亮不如把手机固定住，拉太亮雪会变灰。步道的雪清得快，下雪的当晚就来。闭馆多为18:00，周三、周六到21:00，18:00~21:00免费。",
      "es": "El patio queda entre los bloques del museo, así que de noche solo alumbran la fachada y las farolas del camino, y la nieve devuelve la luz: expón para el edificio y deja el cielo en violeta oscuro, y sujeta el móvil en vez de subir el brillo, o la nieve se vuelve gris. Las sendas se limpian pronto, así que ven la misma noche de la nevada. El recinto cierra a las 18:00 la mayoría de los días y a las 21:00 miércoles y sábados, cuando la franja de 18:00 a 21:00 es gratis."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80%20%EC%84%9C%EC%9A%B8",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80%20%EC%84%9C%EC%9A%B8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80%20%EC%84%9C%EC%9A%B8"
   },
   {
    "no": 82,
@@ -5851,7 +6256,12 @@
      "cn": "字牌在栏杆的胸口高度，可让相机稳定；但午后太阳在正前方的海面上，请对亮的海面测光，松树会偏暗。这里是 Danubi 道路上方海岸步道的展望处，不在火口边。",
      "es": "El cartel queda a la altura del pecho en la barandilla y estabiliza la cámara, pero el sol de la tarde está al frente sobre el agua: expón para el mar brillante y deja que los pinos queden oscuros. Es un mirador del sendero costero sobre la carretera Danubi, no el borde del cráter."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%83%9C%EC%A2%85%EB%8C%80",
+   "amap": "https://uri.amap.com/search?keyword=%ED%83%9C%EC%A2%85%EB%8C%80&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%83%9C%EC%A2%85%EB%8C%80"
   },
   {
    "no": 83,
@@ -5896,7 +6306,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de sendero costero dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%A0%88%EC%98%81%ED%95%B4%EC%95%88%EC%82%B0%EC%B1%85%EB%A1%9C",
+   "amap": "https://uri.amap.com/search?keyword=%EC%A0%88%EC%98%81%ED%95%B4%EC%95%88%EC%82%B0%EC%B1%85%EB%A1%9C&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%A0%88%EC%98%81%ED%95%B4%EC%95%88%EC%82%B0%EC%B1%85%EB%A1%9C"
   },
   {
    "no": 84,
@@ -5954,7 +6369,12 @@
      "cn": "非官方 · 无合作关系",
      "es": "No oficial · sin vínculo"
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%86%A1%EB%8F%84%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EC%86%A1%EB%8F%84%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%86%A1%EB%8F%84%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
   },
   {
    "no": 85,
@@ -5990,7 +6410,12 @@
    "photoNote": "Area view · not this shop's storefront",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:BIFF_Square_in_Busan.jpg",
-   "photoAuthor": "Christophe95"
+   "photoAuthor": "Christophe95",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=BIFF%EA%B4%91%EC%9E%A5%20%EC%94%A8%EC%95%97%ED%98%B8%EB%96%A1",
+   "amap": "https://uri.amap.com/search?keyword=BIFF%EA%B4%91%EC%9E%A5%20%EC%94%A8%EC%95%97%ED%98%B8%EB%96%A1&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/BIFF%EA%B4%91%EC%9E%A5%20%EC%94%A8%EC%95%97%ED%98%B8%EB%96%A1"
   },
   {
    "no": 86,
@@ -6024,7 +6449,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de taza de café dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%A0%84%ED%8F%AC%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC",
+   "amap": "https://uri.amap.com/search?keyword=%EC%A0%84%ED%8F%AC%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%A0%84%ED%8F%AC%EC%B9%B4%ED%8E%98%EA%B1%B0%EB%A6%AC"
   },
   {
    "no": 87,
@@ -6058,7 +6488,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de brocheta de pastel de pescado dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%82%BC%EC%A7%84%EC%96%B4%EB%AC%B5%20%EC%98%81%EB%8F%84%EB%B3%B8%EC%A0%90",
+   "amap": "https://uri.amap.com/search?keyword=%EC%82%BC%EC%A7%84%EC%96%B4%EB%AC%B5%20%EC%98%81%EB%8F%84%EB%B3%B8%EC%A0%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%82%BC%EC%A7%84%EC%96%B4%EB%AC%B5%20%EC%98%81%EB%8F%84%EB%B3%B8%EC%A0%90"
   },
   {
    "no": 88,
@@ -6094,7 +6529,12 @@
    "photoNote": "Area view · not this shop's storefront",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_of_Busan_from_Hwangryeongsan.jpg",
-   "photoAuthor": "Choi2451"
+   "photoAuthor": "Choi2451",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%99%A9%EB%A0%B9%EC%82%B0%20%EB%B4%89%EC%88%98%EB%8C%80",
+   "amap": "https://uri.amap.com/search?keyword=%ED%99%A9%EB%A0%B9%EC%82%B0%20%EB%B4%89%EC%88%98%EB%8C%80&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%99%A9%EB%A0%B9%EC%82%B0%20%EB%B4%89%EC%88%98%EB%8C%80"
   },
   {
    "no": 89,
@@ -6130,7 +6570,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Busan_Citizens_Park_%22mirror_pond%22.jpg",
-   "photoAuthor": "Vichycombo"
+   "photoAuthor": "Vichycombo",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%EC%8B%9C%EB%AF%BC%EA%B3%B5%EC%9B%90",
+   "amap": "https://uri.amap.com/search?keyword=%EB%B6%80%EC%82%B0%EC%8B%9C%EB%AF%BC%EA%B3%B5%EC%9B%90&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%B6%80%EC%82%B0%EC%8B%9C%EB%AF%BC%EA%B3%B5%EC%9B%90"
   },
   {
    "no": 90,
@@ -6167,7 +6612,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Haeundae_market_(%ED%95%B4%EC%9A%B4%EB%8C%80%EC%8B%9C%EC%9E%A5).JPG",
-   "photoAuthor": "HappyMidnight"
+   "photoAuthor": "HappyMidnight",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%95%B4%EC%9A%B4%EB%8C%80%20%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%ED%95%B4%EC%9A%B4%EB%8C%80%20%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%95%B4%EC%9A%B4%EB%8C%80%20%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5"
   },
   {
    "no": 91,
@@ -6201,7 +6651,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de parrilla de samgyeopsal dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%95%B4%EC%9A%B4%EB%8C%80%EC%95%94%EC%86%8C%EA%B0%88%EB%B9%84%EC%A7%91",
+   "amap": "https://uri.amap.com/search?keyword=%ED%95%B4%EC%9A%B4%EB%8C%80%EC%95%94%EC%86%8C%EA%B0%88%EB%B9%84%EC%A7%91&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EC%95%94%EC%86%8C%EA%B0%88%EB%B9%84%EC%A7%91"
   },
   {
    "no": 92,
@@ -6251,7 +6706,12 @@
      "cn": "在广场往后退几步，横幅与站名才能同时入镜。KTX 检票口在同一层，釜山地铁1号线在地下，认这个正面入口就对了。傍晚 LED 与站名都够亮，手持可拍。",
      "es": "Da unos pasos atrás en la plaza para que entren la pancarta y el rótulo. Las puertas del KTX están en esta planta y la línea 1 de Busan queda abajo, así que esta entrada es la referencia. A mano basta: la pantalla y el rótulo siguen brillantes al anochecer."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%EC%97%AD",
+   "amap": "https://uri.amap.com/search?keyword=%EB%B6%80%EC%82%B0%EC%97%AD&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%B6%80%EC%82%B0%EC%97%AD"
   },
   {
    "no": 93,
@@ -6288,7 +6748,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Songjeong_Beach.jpg",
-   "photoAuthor": "Andrewssi2"
+   "photoAuthor": "Andrewssi2",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%86%A1%EC%A0%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EC%86%A1%EC%A0%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%86%A1%EC%A0%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
   },
   {
    "no": 94,
@@ -6322,7 +6787,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de fideos dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%84%9C%EB%A9%B4%EB%B0%80%EB%A9%B4",
+   "amap": "https://uri.amap.com/search?keyword=%EC%84%9C%EB%A9%B4%EB%B0%80%EB%A9%B4&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%84%9C%EB%A9%B4%EB%B0%80%EB%A9%B4"
   },
   {
    "no": 95,
@@ -6373,7 +6843,12 @@
      "cn": "海滩东端的熔岩步道是上犀牛峰的入口；山坡上可俯瞰整个湾漫，所以这张水边的照片留到上山前拍。水浅且清，才会看起来这么翡翠。",
      "es": "El paseo de basalto del extremo este de la playa es la entrada a Seowubong; desde su ladera se ve toda la bahía, así que esta foto de orilla va antes de subir. El agua es tan poco profunda y clara que por eso se ve esmeralda."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%95%A8%EB%8D%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5"
   },
   {
    "no": 96,
@@ -6410,7 +6885,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Jeju-Manjanggul_Lava_Tube.jpg",
-   "photoAuthor": "Olga Lipunova"
+   "photoAuthor": "Olga Lipunova",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%A7%8C%EC%9E%A5%EA%B5%B4",
+   "amap": "https://uri.amap.com/search?keyword=%EB%A7%8C%EC%9E%A5%EA%B5%B4&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%A7%8C%EC%9E%A5%EA%B5%B4"
   },
   {
    "no": 97,
@@ -6460,7 +6940,12 @@
      "cn": "看板站在路线分岔处，出发前先看清颜色路线；各面板只写距离与所需时间，没有难度。木屋顶让看板在雨天也读得清楚，而雨天正是步道最安静的时候。",
      "es": "El panel está donde se abren las rutas, así que lee la línea de color antes de salir: cada panel da solo distancia y tiempo, no dificultad. El tejado de madera mantiene el letrero legible con lluvia, que es cuando el sendero está más tranquilo."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%82%AC%EB%A0%A4%EB%8B%88%EC%88%B2%EA%B8%B8",
+   "amap": "https://uri.amap.com/search?keyword=%EC%82%AC%EB%A0%A4%EB%8B%88%EC%88%B2%EA%B8%B8&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%82%AC%EB%A0%A4%EB%8B%88%EC%88%B2%EA%B8%B8"
   },
   {
    "no": 98,
@@ -6496,7 +6981,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84_(2018.05.08).jpg",
-   "photoAuthor": "Y-S.Ko"
+   "photoAuthor": "Y-S.Ko",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9A%A9%EB%88%88%EC%9D%B4%EC%98%A4%EB%A6%84"
   },
   {
    "no": 99,
@@ -6532,7 +7022,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Seogwipo_Maeil_Olle_Market_09.jpg",
-   "photoAuthor": "Seefooddiet"
+   "photoAuthor": "Seefooddiet",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%84%9C%EA%B7%80%ED%8F%AC%20%EB%A7%A4%EC%9D%BC%EC%98%AC%EB%A0%88%EC%8B%9C%EC%9E%A5",
+   "amap": "https://uri.amap.com/search?keyword=%EC%84%9C%EA%B7%80%ED%8F%AC%20%EB%A7%A4%EC%9D%BC%EC%98%AC%EB%A0%88%EC%8B%9C%EC%9E%A5&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%84%9C%EA%B7%80%ED%8F%AC%20%EB%A7%A4%EC%9D%BC%EC%98%AC%EB%A0%88%EC%8B%9C%EC%9E%A5"
   },
   {
    "no": 100,
@@ -6569,7 +7064,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:Cheonjiyeon_Waterfall.JPG",
-   "photoAuthor": "Abasaa"
+   "photoAuthor": "Abasaa",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%B2%9C%EC%A7%80%EC%97%B0%ED%8F%AD%ED%8F%AC",
+   "amap": "https://uri.amap.com/search?keyword=%EC%B2%9C%EC%A7%80%EC%97%B0%ED%8F%AD%ED%8F%AC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%B2%9C%EC%A7%80%EC%97%B0%ED%8F%AD%ED%8F%AC"
   },
   {
    "no": 101,
@@ -6604,7 +7104,12 @@
    },
    "photoNote": "Illustrative icon · not a storefront photo",
    "photoKind": "illustration",
-   "notice": null
+   "notice": null,
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9E%90%EB%A7%A4%EA%B5%AD%EC%88%98",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9E%90%EB%A7%A4%EA%B5%AD%EC%88%98&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9E%90%EB%A7%A4%EA%B5%AD%EC%88%98"
   },
   {
    "no": 102,
@@ -6638,7 +7143,12 @@
     "es": "Icono ilustrado · no es una foto del local. Una ilustración de cuenco de sopa con arroz dibujada para esta ficha."
    },
    "photoNote": "Illustrative icon · not a storefront photo",
-   "photoKind": "illustration"
+   "photoKind": "illustration",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B9%80%ED%9D%AC%EC%84%A0%EC%A0%9C%EC%A3%BC%EB%AA%B8%EA%B5%AD",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B9%80%ED%9D%AC%EC%84%A0%EC%A0%9C%EC%A3%BC%EB%AA%B8%EA%B5%AD&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B9%80%ED%9D%AC%EC%84%A0%EC%A0%9C%EC%A3%BC%EB%AA%B8%EA%B5%AD"
   },
   {
    "no": 103,
@@ -6688,7 +7198,12 @@
      "cn": "这里是三道洞本店，点的就是蕨菜牛肉汤，白饭另附。在拌饭之前从锅沿略上方拍，汤面的葱花与辣椒才会清楚；汤色深，曝光稍微加一点。",
      "es": "Esta es la sede principal de Samdo-dong y el plato es el yukgaejang de helecho; el arroz va aparte. Dispara justo por encima del borde antes de añadir el arroz, para que la cebolleta y el chile queden nítidos, y sube un poco la exposición porque el caldo es oscuro."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%9A%B0%EC%A7%84%ED%95%B4%EC%9E%A5%EA%B5%AD",
+   "amap": "https://uri.amap.com/search?keyword=%EC%9A%B0%EC%A7%84%ED%95%B4%EC%9E%A5%EA%B5%AD&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%9A%B0%EC%A7%84%ED%95%B4%EC%9E%A5%EA%B5%AD"
   },
   {
    "no": 104,
@@ -6738,7 +7253,12 @@
      "cn": "从海滩上来的石阶才是夜景主角：圆球路灯与亮着的露台撑起画面，所以等天黑再来，而不是日落时。这个时间从上层露台看，海湾只是灯光外的一条暗线，记得把招牌与石阶留在画面里。",
      "es": "La escalera que sube desde la playa es la que hace la foto nocturna: las lámparas de globo y la terraza iluminada la sostienen, así que ven cuando ya ha oscurecido y no al atardecer. A esta hora, desde la terraza alta la bahía es solo una línea oscura tras las luces: mantén el rótulo y la escalera en el encuadre."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%8D%B8%EB%AC%B8%EB%8F%84",
+   "amap": "https://uri.amap.com/search?keyword=%EB%8D%B8%EB%AC%B8%EB%8F%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%8D%B8%EB%AC%B8%EB%8F%84"
   },
   {
    "no": 105,
@@ -6774,7 +7294,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%ED%99%A9%ED%99%80%ED%96%88%EB%8D%98_%EA%B9%80%EB%85%95%EC%9D%98_%ED%95%98%EB%8A%98_1.jpg",
-   "photoAuthor": "SEUNGMIN WOO"
+   "photoAuthor": "SEUNGMIN WOO",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EA%B9%80%EB%85%95%ED%95%B4%EB%B3%80",
+   "amap": "https://uri.amap.com/search?keyword=%EA%B9%80%EB%85%95%ED%95%B4%EB%B3%80&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EA%B9%80%EB%85%95%ED%95%B4%EB%B3%80"
   },
   {
    "no": 106,
@@ -6824,7 +7349,12 @@
      "cn": "红土是主角，让步道从画面下角延伸进来，由木栅把视线带过弯道。树冠下的光整日柔和，不必用脚架；最老的树在栅栏之外，请站在步道上拍，别踩到树根。",
      "es": "La tierra roja es el motivo: deja que el sendero entre desde la esquina inferior y que la valla lleve la mirada a la curva. Bajo las copas la luz es suave todo el día y no hace falta trípode; los árboles más viejos quedan tras la valla, así que dispara desde el camino y no pises las raíces."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%B9%84%EC%9E%90%EB%A6%BC",
+   "amap": "https://uri.amap.com/search?keyword=%EB%B9%84%EC%9E%90%EB%A6%BC&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%B9%84%EC%9E%90%EB%A6%BC"
   },
   {
    "no": 107,
@@ -6874,7 +7404,12 @@
      "cn": "步道与正面之间的庭园才是画面的关键，所以越过棕榈树冠拍，而不是隔着马路。招牌在桶形屋顶左端，登机口编号在下方正面，庭园底下的马路边就是巴士站。",
      "es": "El jardín entre la pasarela y la fachada es lo que hace la foto: dispara por encima de las copas de las palmeras y no a través de la calle. El rótulo está en el extremo izquierdo de la bóveda y los números de puerta recorren la fachada debajo; las paradas de bus quedan en la calle al pie del jardín."
     }
-   }
+   },
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD",
+   "amap": "https://uri.amap.com/search?keyword=%EC%A0%9C%EC%A3%BC%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EC%A0%9C%EC%A3%BC%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD"
   },
   {
    "no": 108,
@@ -6911,7 +7446,12 @@
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84.JPG",
    "photoAuthor": "Commekiss",
-   "notice": null
+   "notice": null,
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84",
+   "amap": "https://uri.amap.com/search?keyword=%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%EB%8B%A4%EB%9E%91%EC%89%AC%EC%98%A4%EB%A6%84"
   },
   {
    "no": 109,
@@ -6947,7 +7487,12 @@
    "photoNote": "Photograph of the place",
    "photoKind": "photo",
    "photoSourceUrl": "https://commons.wikimedia.org/wiki/File:%ED%91%9C%EC%84%A0%ED%95%B4%EB%B9%84%EC%B9%98%ED%95%B4%EB%B3%80_(3).jpg",
-   "photoAuthor": "Jocelyndurrey"
+   "photoAuthor": "Jocelyndurrey",
+   "addrKo": "",
+   "addrKoStatus": "unconfirmed",
+   "kakao": "https://map.kakao.com/?q=%ED%91%9C%EC%84%A0%ED%95%B4%EB%B9%84%EC%B9%98%ED%95%B4%EB%B3%80",
+   "amap": "https://uri.amap.com/search?keyword=%ED%91%9C%EC%84%A0%ED%95%B4%EB%B9%84%EC%B9%98%ED%95%B4%EB%B3%80&src=koreatravelbible",
+   "baidu": "https://map.baidu.com/search/%ED%91%9C%EC%84%A0%ED%95%B4%EB%B9%84%EC%B9%98%ED%95%B4%EB%B3%80"
   }
  ],
  "locked": []

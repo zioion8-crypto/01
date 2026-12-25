@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地图桥：用 Naver、Kakao、高德、百度打开 | 首尔攻略</title><meta name="description" content="粘贴地点名称或地图链接，即可用 Naver、Kakao、高德、百度或 Google 打开。免费、免登录、不发送到服务器。">
+<link rel="canonical" href="https://cn.koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/map-bridge/"><link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/map-bridge/">
+<meta property="og:title" content="地图桥：用 Naver、Kakao、高德、百度打开 | 首尔攻略"><meta property="og:description" content="粘贴地点名称或地图链接，即可用 Naver、Kakao、高德、百度或 Google 打开。免费、免登录、不发送到服务器。">
+<meta property="og:url" content="https://cn.koreatravelbible.com/tools/map-bridge/"><meta property="og:type" content="website">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/[?&]qa=1(?:&|$)/.test(location.search))gtag('config','G-LZJCQWM2YS');</script>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#fcfaf7;color:#1c1917}main{max-width:720px;margin:0 auto;padding:20px 16px 48px}input{width:100%;min-height:52px;font-size:18px;padding:0 12px;border:1px solid #d8cfc4;border-radius:12px;box-sizing:border-box}button,a.btn{min-height:48px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:1px solid #d8cfc4;background:#fff;color:inherit;text-decoration:none;font-size:16px;cursor:pointer;margin:4px}button.go{background:#ff5a3c;color:#fff;border:0;font-weight:700}</style>
+</head><body><main>
+<h1>地图桥</h1><p>粘贴地点名称、长版 Google 地图链接或分享文字。maps.app.goo.gl 短链接在此无法读取（CORS）— 请打开链接、复制地点名称再粘贴。</p>
+<label for="q">地点名称或链接</label>
+<input id="q" type="text" autocomplete="off" placeholder="地点名称或链接">
+<p><button class="go" id="go" type="button">转换</button></p>
+<div id="out" aria-live="polite"></div>
+<p style="font-size:14px">首尔攻略 / Korea Travel Bible · 109 · 100% free · no login</p>
+</main>
+<script src="/assets/ktb-map-bridge.js?v=20261225c" defer></script>
+<script src="/assets/ktb-share.js?v=20261225c" defer></script>
+<script>
+var SPOTS=null;
+fetch('/hub/data/spots.json').then(function(r){return r.json();}).then(function(d){SPOTS=d.spots;}).catch(function(){});
+function parseName(raw){
+  var s=(raw||'').trim(); if(!s) return '';
+  var m=s.match(/[?&]q=([^&]+)/)||s.match(/\/place\/([^/]+)/)||s.match(/query=([^&]+)/);
+  if(m) { try{return decodeURIComponent(m[1].replace(/\+/g,' '));}catch(e){return m[1];} }
+  if(/^https?:\/\//.test(s)) return '';
+  return s.split('\n')[0].trim();
+}
+document.getElementById('go').addEventListener('click',function(){
+  var raw=document.getElementById('q').value, out=document.getElementById('out'); out.innerHTML='';
+  if(/maps\.app\.goo\.gl/.test(raw)){ out.textContent='maps.app.goo.gl: open the link, copy the place name, paste it here.'; return; }
+  var name=parseName(raw); if(!name){ out.textContent='?'; return; }
+  var spot=null;
+  if(SPOTS){ var low=name.toLowerCase();
+    spot=SPOTS.find(function(x){return (x.kr&&name.indexOf(x.kr)>-1)||(x.en&&low.indexOf(x.en.toLowerCase())>-1)||(x.cn&&name.indexOf(x.cn)>-1);}); }
+  var data=spot||{name:name};
+  if(spot){ var p=document.createElement('p'); p.textContent='#'+spot.no+' '+(spot.kr||'')+' · '+(spot.addrKo||spot.addr||''); out.appendChild(p); }
+  out.appendChild(window.KTBMapBridge.sheet(data,'converter'));
+  try{ if(window.gtag) gtag('event','cta_click',{placement:'map_bridge_converter',destination:'convert'}); }catch(e){}
+});
+</script></body></html>
