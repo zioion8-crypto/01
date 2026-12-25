@@ -32,7 +32,7 @@ import strip_lang_links  # one definition of how a ?lang= link is rewritten
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 BASE = 'https://koreatravelbible.com'
 CN_HOST = 'https://cn.koreatravelbible.com'
-STAMP = '2026-12-06'
+STAMP = '2026-12-25'
 
 HREFLANG = [
     ('en', BASE + '/en/arrival/'),
@@ -170,7 +170,7 @@ PAGES = [
                 'this page; Google Analytics 4 counts visits anonymously, and what you type in the '
                 'calendar box never leaves your phone.',
         'nav': [('/en/', 'The Korea travel guide'), ('/tools/', 'All free tools'),
-                ('/free/', 'Free 18-place map'), ('/hub/nearby/?lang=en', 'Nearby: 109 places')],
+                ('/free/', 'Free 109-place map'), ('/hub/nearby/?lang=en', 'Nearby: 109 places')],
         'tools_link': ('/tools/arrival-checklist/?lang=en', 'The interactive arrival checklist ↗'),
     },
     # ------------------------------------------------------------------ Japanese
@@ -184,7 +184,7 @@ PAGES = [
         'desc': '電子入国申告書は到着の3日前から無料で提出でき、提出後72時間有効。K-ETA・eSIM・AREX・'
                 '韓国で動く地図 — そして、このページをホーム画面に置くボタンまで。',
         'kicker': 'Korea Travel Bible · 到着72時間前',
-        'h1': '韓国到着まで3日。この5つだけ済ませる。',
+        'h1': '韓国到着3日前に、これだけ済ませておけば安心です。',
         'sub': '数字はすべて公式ページで確認し、{stamp} 時点のものです。無料・登録なし。',
         'install': {
             't': '出発前に、このページをホーム画面へ',
@@ -239,7 +239,7 @@ PAGES = [
                     ('AREX 直通', '仁川 T1 → ソウル駅 43分・₩13,000・ノンストップ'),
                     ('AREX 各駅停車', '₩4,750（T2 からは ₩5,350）・59分・座席指定なし'),
                     ('終電', '直通 22:48、各駅停車 23:38。それ以降は深夜バスかタクシー'),
-                    ('カードの注意', '気候同行カードでは仁川 T1・T2 から乗れません'),
+                    ('カードの注意', '気候同行カードは仁川空港T1・T2からの乗車不可（※市内からの降車のみ可）'),
                 ],
                 'link': ('/tools/subway-cost-calc/?lang=ja', '空港からホテルまでの時間と運賃 ↗'),
             },
@@ -249,10 +249,10 @@ PAGES = [
                     'Google マップは韓国で徒歩・車のルートを出しません。場所は出るのに、ついていける'
                     '道順が出ないということです。<b>Naver マップ</b> と <b>KakaoMap</b> は出ます。',
                     '英語名ではなく<b>韓国語の店名</b>で検索してください。店頭の看板、地下鉄の出口、'
-                    '地図の文字が同じ言葉になります。場所カードからコピーすれば、最後の300mが'
-                    '当てずっぽうでなくなります。',
+                    '地図の文字が同じ言葉になります。場所カードからコピーすれば、'
+                    'お店までのラスト300mも迷わず着けます。',
                 ],
-                'link': ('/hub/nearby/?lang=ja', '無料7か所・第一天ルート（韓国語名つき）↗'),
+                'link': ('/hub/nearby/?lang=ja', '無料109か所マップ・第一天ルート（韓国語名つき）↗'),
             },
         ],
         'cal': {
@@ -290,7 +290,7 @@ PAGES = [
                 'immigration.go.kr と e-arrivalcard.go.kr です。このページに広告はありません。訪問数は '
                 'Google Analytics 4 が匿名で数え、カレンダー欄に入力した日付は端末の外に出ません。',
         'nav': [('/ja/', '韓国旅行ガイド'), ('/tools/', '無料ツール一覧'),
-                ('/free/', '無料7か所の地図'), ('/hub/nearby/?lang=ja', '近くの109か所')],
+                ('/free/', '無料109か所マップの地図'), ('/hub/nearby/?lang=ja', '近くの109か所')],
         'tools_link': ('/tools/arrival-checklist/?lang=ja', '操作できる入国チェックリスト ↗'),
     },
     # ------------------------------------------------------------------ 繁體中文
@@ -305,10 +305,10 @@ PAGES = [
                 '真的能用的地圖 — 以及把這頁放進手機主畫面的按鈕。',
         'kicker': 'Korea Travel Bible · 落地前72小時',
         'h1': '距離落地韓國還有 3 天，先把這 5 件事做完。',
-        'sub': '以下數字都在官方頁面核對過，日期為 {stamp}。免費、不用註冊。',
+        'sub': '以下數字都在官方頁面核對過，日期為 {stamp}。完全免費・免註冊登入。',
         'install': {
             't': '出發前，把這頁加到主畫面',
-            'sub': '在行李轉盤前單手操作時，按一下圖示比找瀏覽器分頁快得多。',
+            'sub': '在行李轉盤前單手操作時，單手點桌捷徑，比重新找分頁快超多。',
             'note': '不用 App Store、不用帳號、不用下載 — 同一頁，只是從主畫面打開。',
             'cta': '加到主畫面',
             'steps': ['點 Safari 下方的<b>分享</b>。',
@@ -346,7 +346,7 @@ PAGES = [
                 'n': '3', 'h': '網路先買好',
                 'body': [
                     'eSIM 在出發前買好，在家用 Wi-Fi 先裝：掃 QR 碼本身就需要連線。',
-                    '純上網的方案沒有韓國電話號碼（010）。有些餐廳候位系統和叫車 App 會要號碼，'
+                    '純流量 eSIM 沒有韓國門號（010），候位或叫車時可能派不上用場。有些餐廳候位系統和叫車 App 會要號碼，'
                     '如果要排隊吃飯或叫車，多一點錢選有號碼的方案比較省事。',
                     '機場櫃檯也買得到，但早上 7 點的隊伍是真的。早班機抵達的話，在家先辦好就是排隊和上車的差別。',
                 ],
@@ -369,7 +369,7 @@ PAGES = [
                     '用<b>韓文店名</b>搜尋，不是英文名。招牌、地鐵出口和地圖上是同一個詞。從地點卡'
                     '複製韓文名，最後 300 公尺就不用猜。',
                 ],
-                'link': ('/hub/nearby/?lang=tw', '每個區域 1 處・免費 18 處（附韓文名）↗'),
+                'link': ('/hub/nearby/?lang=tw', '每個區域 1 處・免費 109 處地圖（附韓文名）↗'),
             },
         ],
         'cal': {
@@ -407,7 +407,7 @@ PAGES = [
                 'e-arrivalcard.go.kr 為準。本頁沒有廣告；Google Analytics 4 匿名統計瀏覽次數，'
                 '日曆欄輸入的日期不會離開你的手機。',
         'nav': [('/tw/', '韓國自由行指南'), ('/tools/', '免費工具一覽'),
-                ('/free/', '免費 18 處地圖'), ('/hub/nearby/?lang=tw', '附近的 109 處')],
+                ('/free/', '免費 109 處地圖'), ('/hub/nearby/?lang=tw', '附近的 109 處')],
         'tools_link': ('/tools/arrival-checklist/?lang=tw', '可以操作的入境檢查清單 ↗'),
     },
     # ------------------------------------------------------------------ 简体中文
@@ -417,7 +417,7 @@ PAGES = [
         'lang_attr': 'zh-CN',
         'canon': CN_HOST + '/arrival/',
         'locale': 'zh_CN',
-        'title': '韩国电子入境卡 e-Arrival Card 2026｜落地前3天填写・免费・72小时有效',
+        'title': '韩国电子入境卡 e-Arrival 2026｜入境前72小时填・免费免打印（首尔攻略）',
         'desc': '电子入境卡在落地前3天开放、免费、提交后72小时有效。K-ETA、eSIM、AREX，还有在韩国'
                 '真能用的地图 — 以及把这页放进手机主屏幕的按钮。',
         'kicker': 'Korea Travel Bible · 落地前72小时',
@@ -692,7 +692,7 @@ HEAD = '''<!DOCTYPE html>
 <script type="application/ld+json">
 {jsonld}
 </script>
-<link rel="stylesheet" href="{root}assets/ktb-install.css?v=20261217a">
+<link rel="stylesheet" href="{root}assets/ktb-install.css?v=20261225a">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;
 --brand:#3f6b55;--brand2:#4f8167;--amber:#8a5a12;--amberbg:#fdf6e6;--hot:#b8421b;--hotbg:#fdf0ea}}
@@ -875,8 +875,8 @@ def jsonld(p):
             "url": p['canon'],
             "description": p['desc'],
             "inLanguage": p['lang'],
-            "datePublished": "2026-12-06",
-            "dateModified": "2026-12-06",
+            "datePublished": "2026-12-25",
+            "dateModified": "2026-12-25",
             "isAccessibleForFree": True,
             "publisher": {"@type": "Organization", "name": "Korea Travel Bible"},
             "about": ["e-Arrival Card", "K-ETA", "Incheon Airport Railroad", "Korea travel"],
@@ -982,9 +982,9 @@ def render(p):
     html += '<div class="kicker">%s</div></div>\n' % p['kicker']
     html += '  <h1>%s</h1>\n  <p>%s</p>\n</div></header>\n' % (p['h1'], p['sub'].format(stamp=STAMP))
     html += '<main class="wrap">\n' + '\n'.join(body) + '\n</main>\n'
-    html += ('<script src="%sassets/ktb-install.js?v=20261217a" defer></script>\n'
-             '<script src="%sassets/ktb-ics.js?v=20261206e" defer></script>\n'
-             '<script src="%sassets/ktb-track.js?v=20261206e" defer></script>\n'
+    html += ('<script src="%sassets/ktb-install.js?v=20261225a" defer></script>\n'
+             '<script src="%sassets/ktb-ics.js?v=20261225a" defer></script>\n'
+             '<script src="%sassets/ktb-track.js?v=20261225a" defer></script>\n'
              '</body>\n</html>\n') % (root, root, root)
     return clean_lang_links(html, p['lang'])
 

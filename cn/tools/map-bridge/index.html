@@ -1,15 +1,23 @@
 <!DOCTYPE html>
-<html lang="zh-Hans"><head><meta charset="utf-8">
+<html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>韩国 Google地图 → Naver地图 一键转入（CSV批量・免费） | 首尔攻略</title>
 <meta name="description" content="把 Google地图 保存地点批量转到 Naver地图：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按钮的清单。100%免费・免登录・零上传。">
 <link rel="canonical" href="https://cn.koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/map-bridge/"><link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/map-bridge/">
-<meta property="og:title" content="韩国 Google地图 → Naver地图 一键转入 — 首尔攻略">
+<meta property="og:title" content="韩国 Google地图 → Naver地图 一键转入（CSV批量・免费） | 首尔攻略">
+<meta property="og:site_name" content="首尔攻略">
+<meta name="twitter:title" content="韩国 Google地图 → Naver地图 一键转入（CSV批量・免费） | 首尔攻略">
+<meta name="twitter:description" content="把 Google地图 保存地点批量转到 Naver地图：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按钮的清单。100%免费・免登录・零上传。">
 <meta property="og:description" content="把 Google地图 保存地点批量转到 Naver地图：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按钮的清单。100%免费・免登录・零上传。">
 <meta property="og:url" content="https://cn.koreatravelbible.com/tools/map-bridge/"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "韩国 Google地图 → Naver地图 一键转入", "totalTime": "PT1M", "step": [{"@type": "HowToStep", "name": "从 Google Takeout 导出", "text": "到 Google Takeout 选择地图（你的地点）并下载。"}, {"@type": "HowToStep", "name": "找到 Saved Places.csv", "text": "解压后找到 Saved Places.csv 或 Want to go.csv。"}, {"@type": "HowToStep", "name": "拖到这里", "text": "把 CSV 拖到本页，即得附 Naver、Kakao、高德、百度 一键按钮的清单。"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "免费吗？", "acceptedAnswer": {"@type": "Answer", "text": "是的，100%免费・免登录。"}}, {"@type": "Question", "name": "我的清单会传到服务器吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。全部在浏览器内处理（零上传），CSV 不会离开你的手机。"}}, {"@type": "Question", "name": "如何取得保存地点 CSV？", "acceptedAnswer": {"@type": "Answer", "text": "用 Google Takeout 选择地图（你的地点），下载解压后使用 Saved Places.csv。"}}, {"@type": "Question", "name": "能在 Naver、KakaoMap 打开吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，每列都有 Naver、Kakao、高德、百度 一键按钮。"}}, {"@type": "Question", "name": "2027年韩国能用 Google地图吗？", "acceptedAnswer": {"@type": "Answer", "text": "2026-02-27 有条件批准、2026-11-13 安全条件确认、输出预计 2027 年第一季开始；步行导航日期未公布。"}}, {"@type": "Question", "name": "若与 109 个验证地点相符？", "acceptedAnswer": {"@type": "Answer", "text": "会附上韩文名称、今日营业/休息标签与地点详情链接。"}}]}</script>
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261225d">
+<script defer src="/assets/ktb-analytics.js?v=20261225d"></script>
+<script defer src="/assets/ktb-install.js?v=20261225d"></script>
+<script defer src="/assets/ktb-tabbar.js?v=20261225d"></script>
+<script defer src="/assets/ktb-lang-link.js?v=20261225d"></script>
 <style>body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#fdf8f3;color:#241d16;line-height:1.55}
 main{max-width:760px;margin:0 auto;padding:20px 16px 56px;box-sizing:border-box}
 h1{font-size:28px;line-height:1.25;margin:8px 0}
@@ -45,10 +53,34 @@ footer{color:#8a7a68;font-size:14px;margin-top:36px}</style>
 <h1>韩国 Google地图 → Naver地图 一键转入</h1>
 
 <p class="trust">100%免费・免登录・零服务器上传（你的清单只留在手机里）</p>
-<p>在韩国，Google地图的保存地点步行导航不好用。拖入 Google Takeout CSV（Saved Places.csv）或贴上地点名称，一键把每个图钉转到 Naver地图。</p>
-<p>把 Saved Places.csv 拖到这里，或点选文件 · 试试首尔热门 5 个地点</p>
-<p>maps.app.goo.gl 短链接无法在此读取 — 请打开链接、复制地点名称，再贴到上方。</p>
-<p><a class="big go" href="https://koreatravelbible.com/tools/map-bridge/">转换我的清单 →</a></p>
+<p>小红书收藏清单粘贴 → 高德/百度/Naver 一键打开。在韩国，Google地图的保存地点步行导航不好用：把小红书收藏的店名整段粘贴进来，或拖入 Google Takeout CSV（Saved Places.csv），一键把每个地点转到高德、百度或 Naver地图打开。</p>
+<label class="drop" id="g2n-drop" for="g2n-file">把 Saved Places.csv 拖到这里，或点选文件</label>
+<input id="g2n-file" type="file" accept=".csv,text/csv" style="position:absolute;left:-9999px">
+<label for="g2n-paste">或粘贴小红书收藏清单 / 地点名称 / Google地图链接（一行一家）</label>
+<textarea id="g2n-paste" placeholder="把小红书收藏的店名清单整段粘贴到这里（一行一家）→ 一键打开高德・百度・Naver
+明洞饺子
+Onion 圣水"></textarea>
+<p style="font-size:14px">maps.app.goo.gl 短链接无法在此读取 — 请打开链接、复制地点名称，再贴到上方。</p>
+<div class="btnrow">
+<button class="big go" id="g2n-convert" type="button">转换我的清单</button>
+<button class="big" id="g2n-demo" type="button">试试首尔热门 5 个地点</button>
+</div>
+<p id="g2n-msg" role="status"></p>
+<div id="g2n-actions" hidden>
+<p id="g2n-count" style="font-weight:800;font-size:19px"></p>
+<div class="progress"><div id="g2n-progress-bar"></div></div>
+<div class="btnrow">
+<button class="big go" id="g2n-save-list" type="button">在网页 App 内继续用（存到 My Seoul List）</button>
+<button class="big" id="g2n-share" type="button">分享我的进度</button>
+<button class="big" id="g2n-share-list" type="button">把这份清单发给朋友</button>
+<button class="big" id="g2n-reset" type="button">重置进度</button>
+</div></div>
+<div id="g2n-results" aria-live="polite"></div>
+<section id="g2n-my-list-wrap" hidden>
+<h2 id="g2n-my-list-count">My Seoul List</h2>
+<div id="g2n-my-list"></div>
+<div class="btnrow"><button class="big" id="g2n-clear-list" type="button">全部清除</button></div>
+</section>
 <h2>使用方法（1分钟）</h2>
 <ol><li><strong>从 Google Takeout 导出</strong> — 到 Google Takeout 选择地图（你的地点）并下载。</li><li><strong>找到 Saved Places.csv</strong> — 解压后找到 Saved Places.csv 或 Want to go.csv。</li><li><strong>拖到这里</strong> — 把 CSV 拖到本页，即得附 Naver、Kakao、高德、百度 一键按钮的清单。</li></ol>
 <h2>2027年韩国能用 Google地图吗？</h2>
@@ -64,4 +96,7 @@ footer{color:#8a7a68;font-size:14px;margin-top:36px}</style>
 <div class="cards"><a class="card" href="https://cn.koreatravelbible.com/open-today/" data-g2n-card="open_today">109 个验证地点＆今日营业</a><a class="card" href="https://cn.koreatravelbible.com/tools/order-card/" data-g2n-card="order_card">韩文点餐卡・39 句会话</a><a class="card" href="https://cn.koreatravelbible.com/tools/subway-cost-calc/?mode=ios-1day" data-g2n-card="subway_calc">气候同行卡 1 日券计算器（iOS）</a><a class="card" href="https://cn.koreatravelbible.com/tools/night-arrival/?mode=last-train" data-g2n-card="night_arrival">仁川机场末班车检查</a><a class="card" href="https://cn.koreatravelbible.com/alerts/" data-g2n-card="alerts">首尔交通・检疫提醒</a><a class="card" href="https://cn.koreatravelbible.com/hub/booking/" data-g2n-card="booking_hub">预订・合作中心（含 2027 韩国大促）</a><a class="card" href="https://koreatravelbible.com/free/" data-g2n-card="kml">主题 KML（导入 Google My Maps）</a><a class="card" href="https://cn.koreatravelbible.com/embed/" data-g2n-card="embed">免费嵌入小工具</a></div>
 <footer>韩国 Google地图 → Naver地图 一键转入 — 首尔攻略 · koreatravelbible.com · 109 · 100% free · no login</footer>
 </main>
+<script src="/assets/ktb-share.js?v=20261225d" defer></script>
+<script src="/assets/ktb-g2n-transfer.min.js?v=20261225d" defer></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'cn'});});</script>
 </body></html>

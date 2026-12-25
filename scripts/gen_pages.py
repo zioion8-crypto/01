@@ -380,7 +380,7 @@ DISTRICT = {
             land="弘大、望远市场、天空公园",
             title=["{gq}{n}处·营业时间与价格｜免费", "{gq}{n}处｜免费"],
             desc=("{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。"
-                  "营业时间、价格、一人用餐信息全部免费。"),
+                  "营业时间、价格、一个人吃饭信息全部免费。"),
             h1="{c}・{gq}已核实{n}处",
             lead=("{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与"
                   "地图链接都在卡片上；其中{solo}处一人也能点餐。"
@@ -525,13 +525,13 @@ DISTRICT_T = {
         "both": dict(
             title=["{gq}{n}处·营业时间与价格｜免费",
                    "{gq}{n}处｜免费"],
-            desc="{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。营业时间、价格、一人用餐{solo}处、雨天{rain}处全部免费。",
+            desc="{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。营业时间、价格、一个人吃饭{solo}处、雨天{rain}处全部免费。",
             h1="{c}・{gq}已核实{n}处",
             lead="{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与地图链接都在卡片上；其中{solo}处一人也能点餐，{rain}处雨天也能去。109 处与地图文件（.kml）全部免费。"),
         "solo": dict(
             title=["{gq}{n}处·营业时间与价格｜免费",
                    "{gq}{n}处｜免费"],
-            desc="{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。营业时间、价格、一人用餐{solo}处全部免费。",
+            desc="{c}・{gq}的{n}处：{land}等，全部于{d}对照运营方公开信息核实。营业时间、价格、一个人吃饭{solo}处全部免费。",
             h1="{c}・{gq}已核实{n}处",
             lead="{c}・{gq}的{n}处，全部于{d}对照运营方公开信息核实。营业时间、价格与地图链接都在卡片上；其中{solo}处一人也能点餐。109 处与地图文件（.kml）全部免费。"),
     },
@@ -1029,8 +1029,8 @@ CCOPY = {
         title_short="{place}{day}闭馆・附近{n}个替代",
         desc="{place}{day}闭馆。以下{n}处当天照常开放，已于{d}对照运营方公开信息核实；只列名称、地址和地图链接，营业时间与价格全部免费。",
         lead="{place}{day}闭馆。以下{n}处（{km}以内）当天照常开放，已于{d}核实；点击“Naver地图”即可打开。",
-        rule="宫殿规则：如{day}遇公休日则照常开放，并以之后第一个非公休日为闭馆日。",
-        hol="{date}（{hname}）是{day}的公休日，{place}当天开放，改以{next}为闭馆日。",
+        rule="宫殿规则：如{day}遇休息日则照常开放，并以之后第一个非休息日为闭馆日。",
+        hol="{date}（{hname}）是{day}的休息日，{place}当天开放，改以{next}为闭馆日。",
         kind="想要同类地点，{name}（{km}）{day}也开放。",
         alts="{place}附近{days}开放的地点",
         about="关于这个地点",
@@ -1039,7 +1039,7 @@ CCOPY = {
         faqh="常见问题",
         q1="{place}{days}开放吗？",
         a1="不开放。{place}{day}闭馆。",
-        a1b="不开放。{place}{day}闭馆（遇公休日例外）。",
+        a1b="不开放。{place}{day}闭馆（遇休息日例外）。",
         q2="{day}附近有哪些开放的地点？",
         a2="{names}等，即上面{n}处；全部在{km}以内，已于{d}核实。",
     ),
@@ -1099,7 +1099,7 @@ HOL_SLUG = {"christmas": "christmas", "newyear": "new-years-day", "seollal": "se
 # The kind a closure entry uses for each holiday (spot-closures.json 'hol').
 HOL_CLOSE_KIND = {"newyear": "newyear", "seollal": "lunar_day", "christmas": "xmas"}
 HPUB = {"en": "Public holidays", "ja": "祝日の営業", "tw": "國定假日",
-        "cn": "公休日", "es": "Festivos"}
+        "cn": "休息日", "es": "Festivos"}
 
 HCOPY = {
     "en": dict(
@@ -1209,7 +1209,7 @@ HCOPY = {
         closed_lead_one="同一份已核实清单中有1个公告{date}闭馆，列在最后。",
         closed_lead_none="同一份清单里没有地点把{date}列为闭馆日。",
         open_h="{date}开放的地点", closed_h="{date}闭馆的地点",
-        why={"palace": "宫殿规则：公休日开门",
+        why={"palace": "宫殿规则：休息日开门",
              "always": "运营方：全年无休",
              "holiday_hours": "运营方公告假日营业",
              "not_closing_day": "不在其闭馆日",
@@ -1218,7 +1218,7 @@ HCOPY = {
         q_open="{c}在{hol}有哪些地方开放？",
         a_open="{names}等{n}个，全部于{d}对照运营方页面核实。",
         q_palace="{hol}宫殿开放吗？",
-        a_palace="{palaces}。按宫殿规则，即使公休日落在每周闭馆日也照常开放。",
+        a_palace="{palaces}。按宫殿规则，即使休息日落在每周闭馆日也照常开放。",
         q_closed="{c}在{date}哪里闭馆？",
         a_closed="{names}。",
         a_closed_none="这份已核实清单里，没有地点把{date}列为闭馆日。",
@@ -2478,10 +2478,10 @@ IDXCOPY = {
     "cn": dict(
         title="分区清单：首尔・釜山・济州｜Korea Travel Bible",
         h1="首尔・釜山・济州已核实地点清单",
-        lead="{np}份清单、{n}个地点，全部于{d}对照运营方公开信息核实。可按城市、分区、雨天、夜间或公休日挑选，每一项都有地图坐标和核实日。",
-        desc="{np}份已核实清单（{d}）：分区、雨天与夜间、公休日营业、每周闭馆，覆盖首尔・釜山・济州。",
+        lead="{np}份清单、{n}个地点，全部于{d}对照运营方公开信息核实。可按城市、分区、雨天、夜间或休息日挑选，每一项都有地图坐标和核实日。",
+        desc="{np}份已核实清单（{d}）：分区、雨天与夜间、休息日营业、每周闭馆，覆盖首尔・釜山・济州。",
         weather="天气与时段", bycat="类别",
-        hol="公休日", clos="每周闭馆",
+        hol="休息日", clos="每周闭馆",
         map="打开免费附近地图", tools="免费工具",
     ),
     "es": dict(

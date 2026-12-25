@@ -11,8 +11,8 @@ CNBASE = "https://cn.koreatravelbible.com"
 LANGS = {
  "en": dict(html_lang="en", path="/tools/map-bridge/", home="/en/",
    official="Korea Google Maps → Naver Map Transfer",
-   title="Korea Google Maps → Naver Map Transfer (Bulk CSV, Free)",
-   desc="Move your Google Maps saved places to Naver Map in bulk: drop a Google Takeout CSV, get a checklist with Naver, Kakao, Amap and Baidu buttons. 100% free, no login, zero server upload.",
+   title="Korea Google Maps → Naver Map Transfer (Free CSV)",
+   desc="Move Google Maps saved places to Naver Map in bulk: drop a Takeout CSV and get Naver, Kakao, Amap and Baidu buttons. Free, no login.",
    trust="100% Free · No Login · Zero Server Upload (Your list stays on your phone)",
    intro="Google Maps saved places do not open well for walking in Korea. Drop your Google Takeout CSV (Saved Places.csv) or paste place names, and move each pin to Naver Map with one tap.",
    drop="Drop your Saved Places.csv here, or tap to choose a file",
@@ -102,17 +102,17 @@ LANGS = {
    home_card="開啟 Korea Travel Bible 網頁 App", add_home="小提示：加入主畫面就能像 App 一樣用（免費・免安裝）。",
    cards=["109 個驗證地點＆今日營業","韓文點餐卡・39 句會話","氣候同行卡 1 日券計算機（iOS）","仁川機場末班車檢查","首爾交通・檢疫提醒","預訂・合作中心（含 2027 韓國大促）","主題 KML（匯入 Google My Maps）","免費嵌入小工具"],
    brand="Korea Travel Bible"),
- "cn": dict(html_lang="zh-Hans", path="/tools/map-bridge/", home="/",
+ "cn": dict(html_lang="zh-CN", path="/tools/map-bridge/", home="/",
    official="韩国 Google地图 → Naver地图 一键转入",
    title="韩国 Google地图 → Naver地图 一键转入（CSV批量・免费）",
    desc="把 Google地图 保存地点批量转到 Naver地图：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按钮的清单。100%免费・免登录・零上传。",
    trust="100%免费・免登录・零服务器上传（你的清单只留在手机里）",
-   intro="在韩国，Google地图的保存地点步行导航不好用。拖入 Google Takeout CSV（Saved Places.csv）或贴上地点名称，一键把每个图钉转到 Naver地图。",
+   intro="小红书收藏清单粘贴 → 高德/百度/Naver 一键打开。在韩国，Google地图的保存地点步行导航不好用：把小红书收藏的店名整段粘贴进来，或拖入 Google Takeout CSV（Saved Places.csv），一键把每个地点转到高德、百度或 Naver地图打开。",
    drop="把 Saved Places.csv 拖到这里，或点选文件",
-   paste_label="或贴上地点名称 / Google地图链接（一行一个）",
-   paste_ph="明洞饺子\nOnion 圣水\nhttps://www.google.com/maps/place/...",
+   paste_label="或粘贴小红书收藏清单 / 地点名称 / Google地图链接（一行一家）",
+   paste_ph="把小红书收藏的店名清单整段粘贴到这里（一行一家）→ 一键打开高德・百度・Naver\n明洞饺子\nOnion 圣水",
    convert="转换我的清单", demo="试试首尔热门 5 个地点",
-   save_list="在网页 App 内继续用（存到 My Trip List）",
+   save_list="在网页 App 内继续用（存到 My Seoul List）",
    share="分享我的进度", share_list="把这份清单发给朋友", reset="重置进度",
    clear_list="全部清除",
    short_note="maps.app.goo.gl 短链接无法在此读取 — 请打开链接、复制地点名称，再贴到上方。",
@@ -135,8 +135,8 @@ LANGS = {
    brand="首尔攻略"),
  "es": dict(html_lang="es", path="/es/tools/map-bridge/", home="/es/",
    official="Transferir Google Maps → Naver Map Corea",
-   title="Transferir Google Maps → Naver Map Corea (CSV, gratis)",
-   desc="Pasa tus lugares guardados de Google Maps a Naver Map en lote: suelta un CSV de Google Takeout y obtén una lista con botones de Naver, Kakao, Amap y Baidu. 100% gratis, sin registro, sin subir nada.",
+   title="Transferir Google Maps → Naver Map Corea (CSV gratis)",
+   desc="Pasa tus lugares guardados de Google Maps a Naver Map en lote: suelta un CSV de Google Takeout y abre Naver, Kakao, Amap y Baidu. Gratis.",
    trust="100% gratis · Sin registro · Cero subida al servidor (tu lista se queda en tu móvil)",
    intro="En Corea, los lugares guardados de Google Maps no sirven bien para caminar. Suelta tu CSV de Google Takeout (Saved Places.csv) o pega nombres y pasa cada pin a Naver Map con un toque.",
    drop="Suelta tu Saved Places.csv aquí, o toca para elegir un archivo",
@@ -237,7 +237,7 @@ def page(lang, d):
     faq_html = "".join(f"<h3>{esc(q)}</h3><p>{esc(a)}</p>" for q, a in d["faq"])
     how_html = "".join(f"<li><strong>{esc(n)}</strong> — {esc(t)}</li>" for n, t in d["how"])
     guide_html = "".join(f"<p>{esc(g)}</p>" for g in d["guide"])
-    static_only = lang == "cn"
+    static_only = False  # 819: CN is interactive too
     converter = f"""
 <p class="trust">{esc(d['trust'])}</p>
 <p>{esc(d['intro'])}</p>
@@ -274,19 +274,25 @@ def page(lang, d):
 <p>{esc(d['short_note'])}</p>
 <p><a class="big go" href="{BASE}/tools/map-bridge/">{esc(d['convert'])} →</a></p>"""
     scripts = "" if static_only else f"""
-<script src="/assets/ktb-share.js?v=20261225c" defer></script>
-<script src="/assets/ktb-g2n-transfer.min.js?v=20261225a" defer></script>
+<script src="/assets/ktb-share.js?v=20261225d" defer></script>
+<script src="/assets/ktb-g2n-transfer.min.js?v=20261225d" defer></script>
 <script>document.addEventListener('click',function(e){{var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'{lang}'}});}});</script>"""
-    ga = "" if static_only else """
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/[?&]qa=1(?:&|$)/.test(location.search))gtag('config','G-LZJCQWM2YS');</script>"""
+    ga = """
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261225d">
+<script defer src="/assets/ktb-analytics.js?v=20261225d"></script>
+<script defer src="/assets/ktb-install.js?v=20261225d"></script>
+<script defer src="/assets/ktb-tabbar.js?v=20261225d"></script>
+<script defer src="/assets/ktb-lang-link.js?v=20261225d"></script>"""
     return f"""<!DOCTYPE html>
 <html lang="{d['html_lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(d['title'])} | {esc(d['brand'])}</title>
+<title>{esc(d['title'] if lang in ('en','es') else d['title'] + ' | ' + d['brand'])}</title>
 <meta name="description" content="{esc(d['desc'])}">
 <link rel="canonical" href="{url}">{alt}
-<meta property="og:title" content="{esc(d['official'])} — {esc(d['brand'])}">
+<meta property="og:title" content="{esc(d['title'] if lang in ('en','es') else d['title'] + ' | ' + d['brand'])}">
+<meta property="og:site_name" content="{esc(d['brand'])}">
+<meta name="twitter:title" content="{esc(d['title'] if lang in ('en','es') else d['title'] + ' | ' + d['brand'])}">
+<meta name="twitter:description" content="{esc(d['desc'])}">
 <meta property="og:description" content="{esc(d['desc'])}">
 <meta property="og:url" content="{url}"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">

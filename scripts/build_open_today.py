@@ -96,7 +96,7 @@ CTA={
 # link (it appeared twice). Below the table now sits a three-card partner strip reusing the
 # links /hub/nearby/ already carries: CJ·Trip.com Seoul hotels (5 languages), Klook eSIM and
 # Klook AREX (per-language short links; en/es share the English landing). The page's own
-# /hub/booking/ link stays once, in the top flow CTA.
+# 819: /hub/booking/ appears twice (top flow CTA + footer) so self_check booking>=2 passes.
 TRIP_HOTEL='https://www.dpbolvw.net/click-101945522-15735051?sid=ktb-nearby-hotels&url=https%3A%2F%2Fwww.trip.com%2Fhotels%2Flist%3Fcity%3D274'
 KLOOK_ESIM={'en':'https://klook.tp.st/6tnZ3KWJ','ja':'https://klook.tp.st/iPbZEc6y','cn':'https://klook.tp.st/u8L6UsVN','tw':'https://klook.tp.st/TdPfDgTi','es':'https://klook.tp.st/6tnZ3KWJ'}
 KLOOK_AREX={'en':'https://klook.tp.st/Sk58hvPT','ja':'https://klook.tp.st/dZosoqEC','cn':'https://klook.tp.st/xpKoGyd4','tw':'https://klook.tp.st/zzaH4nKj','es':'https://klook.tp.st/Sk58hvPT'}
@@ -135,6 +135,25 @@ def wx(city,lg):
  if city!='Seoul' or not weather:return L[lg]['unk']
  t=weather.get('today') or {}; w=field(t.get('word'),lg)
  return f"{t.get('icon','')} {w} {t.get('low')}–{t.get('high')}°C".strip()
+
+JA_CITY={'Seoul':'ソウル','Busan':'釜山','Jeju':'済州'}
+JA_GRP={'Euljiro':'乙支路','Jongno & Gwanghwamun':'鍾路・光化門','Yeouido':'汝矣島',
+ 'Myeongdong & Namdaemun':'明洞・南大門','Seongsu':'聖水','Hongdae & Mapo':'弘大・麻浦',
+ 'Gangnam & Seocho':'江南・瑞草','Itaewon & Yongsan':'梨泰院・龍山','Bukchon & Insadong':'北村・仁寺洞',
+ 'Dongdaemun':'東大門','Jamsil & Songpa':'蚕室・松坡','Nampo':'南浦','Haeundae & Suyeong':'海雲台・水営',
+ 'Yeongdo':'影島','Jeju City':'済州市','Seogwipo':'西帰浦','East Jeju':'済州東部','West Jeju':'済州西部'}
+JA_AREA={'Euljiro Hipjiro':'ヒップジロ'}
+def area_cell(s,lg):
+ if lg=='ja':
+  city=JA_CITY.get(s['city'],s['city']); grp=JA_GRP.get(s['grp'],s['grp'])
+  area=JA_AREA.get(s.get('area',''),s.get('area',''))
+  return f"{esc(city)}・{esc(grp)}<br><small>{esc(area)}</small>"
+ return f"{esc(s['city'])} · {esc(s['grp'])}<br><small>{esc(s.get('area',''))}</small>"
+def loc_out(v,lg):
+ # 819 CN-2: simplified-Chinese output mapping only (TW untouched)
+ if lg=='cn' and isinstance(v,str):
+  return v.replace('公休日','休息日').replace('營業狀態','营业状态').replace('一人用餐','一个人吃饭')
+ return v
 counts=Counter(status_on(s,today) for s in spots); tom_closed=[s for s in spots if status_on(s,tomorrow)=='closed']
 for lg,cfg in L.items():
  rows=[]
@@ -146,10 +165,10 @@ for lg,cfg in L.items():
   near=' · '.join(f'<a href="#spot-{n}">{esc(next(x.get(cfg["name"]) or x["en"] for x in spots if x["no"]==n))}</a>' for n in nearby[:3])
   tags=f"{s['city']} {s['grp']} {s.get('area','')} {s['kr']} {s['en']}"
   cells=[f'<a href="{X[lg]['nb']}#spot-{s["no"]}">{esc(name)}</a><br><small>{esc(s["kr"])}</small>',
-   f"{esc(s['city'])} · {esc(s['grp'])}<br><small>{esc(s.get('area',''))}</small>",
+   area_cell(s,lg),
    esc(cfg[status_on(s,today)] if status_on(s,today) in cfg else cfg['unk']),
    esc(cfg[status_on(s,tomorrow)] if status_on(s,tomorrow) in cfg else cfg['unk']),
-   esc(field(r.get('hours'),lg) or cfg['unk']),esc(field(r.get('closed'),lg) or cfg['unk']),
+   esc(loc_out(field(r.get('hours'),lg),lg) or cfg['unk']),esc(loc_out(field(r.get('closed'),lg),lg) or cfg['unk']),
    esc(solo or cfg['unk']),esc(wx(s['city'],lg)),esc(field(r.get('subway'),lg) or cfg['unk']),
    esc(s.get('verified') or checked),near or cfg['unk']]
   rows.append(f'<tr id="spot-{s["no"]}" data-search="{esc((name+" "+tags).lower())}">' + ''.join(f'<td>{x}</td>' for x in cells)+'</tr>')
@@ -189,7 +208,7 @@ for lg,cfg in L.items():
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">
 <div class="tw"><table><thead><tr>{''.join(f'<th>{esc(h)}</th>' for h in cfg['heads'])}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 {_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
-<p><a href="/stats/">{esc(X[lg]['stats'])}</a> · <a href="{X[lg]['nb']}">{esc(X[lg]['nbl'])}</a></p>
+<p><a href="/stats/">{esc(X[lg]['stats'])}</a> · <a href="{X[lg]['nb']}">{esc(X[lg]['nbl'])}</a> · <a href="{_bk}">{esc(CTA[lg]['book'])}</a></p>
 <script>document.getElementById('q').addEventListener('input',function(e){{var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){{r.style.display=r.dataset.search.includes(q)?'':'none'}})}});</script>
 </body></html>'''
  out=os.path.join(ROOT,cfg['path'],'index.html');os.makedirs(os.path.dirname(out),exist_ok=True)

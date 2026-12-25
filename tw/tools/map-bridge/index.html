@@ -4,14 +4,20 @@
 <title>韓國 Google地圖 → Naver地圖 一鍵轉入（CSV批量・免費） | Korea Travel Bible</title>
 <meta name="description" content="把 Google地圖 儲存地點批量轉到 Naver地圖：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按鈕的清單。100%免費・免登入・零上傳。">
 <link rel="canonical" href="https://koreatravelbible.com/tw/tools/map-bridge/"><link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/map-bridge/"><link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/map-bridge/">
-<meta property="og:title" content="韓國 Google地圖 → Naver地圖 一鍵轉入 — Korea Travel Bible">
+<meta property="og:title" content="韓國 Google地圖 → Naver地圖 一鍵轉入（CSV批量・免費） | Korea Travel Bible">
+<meta property="og:site_name" content="Korea Travel Bible">
+<meta name="twitter:title" content="韓國 Google地圖 → Naver地圖 一鍵轉入（CSV批量・免費） | Korea Travel Bible">
+<meta name="twitter:description" content="把 Google地圖 儲存地點批量轉到 Naver地圖：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按鈕的清單。100%免費・免登入・零上傳。">
 <meta property="og:description" content="把 Google地圖 儲存地點批量轉到 Naver地圖：拖入 Google Takeout CSV，即得附 Naver、Kakao、高德、百度 按鈕的清單。100%免費・免登入・零上傳。">
 <meta property="og:url" content="https://koreatravelbible.com/tw/tools/map-bridge/"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "韓國 Google地圖 → Naver地圖 一鍵轉入", "totalTime": "PT1M", "step": [{"@type": "HowToStep", "name": "從 Google Takeout 匯出", "text": "到 Google Takeout 選擇地圖（你的地點）並下載。"}, {"@type": "HowToStep", "name": "找到 Saved Places.csv", "text": "解壓縮後找到 Saved Places.csv 或 Want to go.csv。"}, {"@type": "HowToStep", "name": "拖到這裡", "text": "把 CSV 拖到本頁，即得附 Naver、Kakao、高德、百度 一鍵按鈕的清單。"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "免費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "是的，100%免費・免登入。"}}, {"@type": "Question", "name": "我的清單會傳到伺服器嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。全部在瀏覽器內處理（零上傳），CSV 不會離開你的手機。"}}, {"@type": "Question", "name": "如何取得儲存地點 CSV？", "acceptedAnswer": {"@type": "Answer", "text": "用 Google Takeout 選擇地圖（你的地點），下載解壓後使用 Saved Places.csv。"}}, {"@type": "Question", "name": "能在 Naver、KakaoMap 開啟嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，每列都有 Naver、Kakao、高德、百度 一鍵按鈕。"}}, {"@type": "Question", "name": "2027年韓國能用 Google地圖嗎？", "acceptedAnswer": {"@type": "Answer", "text": "2026-02-27 有條件批准、2026-11-13 安全條件確認、輸出預計 2027 年第一季開始；步行導航日期未公布。"}}, {"@type": "Question", "name": "若與 109 個驗證地點相符？", "acceptedAnswer": {"@type": "Answer", "text": "會附上韓文名稱、今日營業/休息標籤與地點詳情連結。"}}]}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/[?&]qa=1(?:&|$)/.test(location.search))gtag('config','G-LZJCQWM2YS');</script>
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261225d">
+<script defer src="/assets/ktb-analytics.js?v=20261225d"></script>
+<script defer src="/assets/ktb-install.js?v=20261225d"></script>
+<script defer src="/assets/ktb-tabbar.js?v=20261225d"></script>
+<script defer src="/assets/ktb-lang-link.js?v=20261225d"></script>
 <style>body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#fdf8f3;color:#241d16;line-height:1.55}
 main{max-width:760px;margin:0 auto;padding:20px 16px 56px;box-sizing:border-box}
 h1{font-size:28px;line-height:1.25;margin:8px 0}
@@ -90,7 +96,7 @@ https://www.google.com/maps/place/..."></textarea>
 <div class="cards"><a class="card" href="/tw/open-today/" data-g2n-card="open_today">109 個驗證地點＆今日營業</a><a class="card" href="/tw/tools/order-card/" data-g2n-card="order_card">韓文點餐卡・39 句會話</a><a class="card" href="/tw/tools/subway-cost-calc/?mode=ios-1day" data-g2n-card="subway_calc">氣候同行卡 1 日券計算機（iOS）</a><a class="card" href="/tw/tools/night-arrival/?mode=last-train" data-g2n-card="night_arrival">仁川機場末班車檢查</a><a class="card" href="/tw/alerts/" data-g2n-card="alerts">首爾交通・檢疫提醒</a><a class="card" href="/hub/booking/tw/" data-g2n-card="booking_hub">預訂・合作中心（含 2027 韓國大促）</a><a class="card" href="/free/" data-g2n-card="kml">主題 KML（匯入 Google My Maps）</a><a class="card" href="/embed/" data-g2n-card="embed">免費嵌入小工具</a></div>
 <footer>韓國 Google地圖 → Naver地圖 一鍵轉入 — Korea Travel Bible · koreatravelbible.com · 109 · 100% free · no login</footer>
 </main>
-<script src="/assets/ktb-share.js?v=20261225c" defer></script>
-<script src="/assets/ktb-g2n-transfer.min.js?v=20261225a" defer></script>
+<script src="/assets/ktb-share.js?v=20261225d" defer></script>
+<script src="/assets/ktb-g2n-transfer.min.js?v=20261225d" defer></script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'tw'});});</script>
 </body></html>

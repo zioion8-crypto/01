@@ -1,17 +1,23 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Korea Google Maps → Naver Map Transfer (Bulk CSV, Free) | Korea Travel Bible</title>
-<meta name="description" content="Move your Google Maps saved places to Naver Map in bulk: drop a Google Takeout CSV, get a checklist with Naver, Kakao, Amap and Baidu buttons. 100% free, no login, zero server upload.">
+<title>Korea Google Maps → Naver Map Transfer (Free CSV)</title>
+<meta name="description" content="Move Google Maps saved places to Naver Map in bulk: drop a Takeout CSV and get Naver, Kakao, Amap and Baidu buttons. Free, no login.">
 <link rel="canonical" href="https://koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/map-bridge/"><link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/map-bridge/"><link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/map-bridge/"><link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/map-bridge/">
-<meta property="og:title" content="Korea Google Maps → Naver Map Transfer — Korea Travel Bible">
-<meta property="og:description" content="Move your Google Maps saved places to Naver Map in bulk: drop a Google Takeout CSV, get a checklist with Naver, Kakao, Amap and Baidu buttons. 100% free, no login, zero server upload.">
+<meta property="og:title" content="Korea Google Maps → Naver Map Transfer (Free CSV)">
+<meta property="og:site_name" content="Korea Travel Bible">
+<meta name="twitter:title" content="Korea Google Maps → Naver Map Transfer (Free CSV)">
+<meta name="twitter:description" content="Move Google Maps saved places to Naver Map in bulk: drop a Takeout CSV and get Naver, Kakao, Amap and Baidu buttons. Free, no login.">
+<meta property="og:description" content="Move Google Maps saved places to Naver Map in bulk: drop a Takeout CSV and get Naver, Kakao, Amap and Baidu buttons. Free, no login.">
 <meta property="og:url" content="https://koreatravelbible.com/tools/map-bridge/"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Korea Google Maps → Naver Map Transfer", "totalTime": "PT1M", "step": [{"@type": "HowToStep", "name": "Export from Google Takeout", "text": "Go to Google Takeout, choose Maps (your places), and download the archive."}, {"@type": "HowToStep", "name": "Find Saved Places.csv", "text": "Unzip it and find Saved Places.csv or Want to go.csv."}, {"@type": "HowToStep", "name": "Drop it here", "text": "Drop the CSV on this page — you get a checklist with one-tap Naver, Kakao, Amap and Baidu buttons for every place."}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — 100% free, no login, no account."}}, {"@type": "Question", "name": "Does my list go to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser (Zero Server Upload). Your CSV never leaves your phone."}}, {"@type": "Question", "name": "How do I get my Google Maps saved places as CSV?", "acceptedAnswer": {"@type": "Answer", "text": "Use Google Takeout: select Maps (your places), download, unzip, and use Saved Places.csv."}}, {"@type": "Question", "name": "Does it open in Naver and KakaoMap?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — every row has Naver, Kakao, Amap and Baidu one-tap buttons."}}, {"@type": "Question", "name": "Will Google Maps work in Korea in 2027?", "acceptedAnswer": {"@type": "Answer", "text": "Map data export was conditionally approved on 2026-02-27, security conditions were confirmed on 2026-11-13, and export is expected to start in Q1 2027. A walking-directions launch date is not announced yet."}}, {"@type": "Question", "name": "What if a place matches the 109 checked spots?", "acceptedAnswer": {"@type": "Answer", "text": "You also get its Korean name, today's open/closed badge, and a link to the spot details."}}]}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/[?&]qa=1(?:&|$)/.test(location.search))gtag('config','G-LZJCQWM2YS');</script>
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261225d">
+<script defer src="/assets/ktb-analytics.js?v=20261225d"></script>
+<script defer src="/assets/ktb-install.js?v=20261225d"></script>
+<script defer src="/assets/ktb-tabbar.js?v=20261225d"></script>
+<script defer src="/assets/ktb-lang-link.js?v=20261225d"></script>
 <style>body{font-family:system-ui,-apple-system,sans-serif;margin:0;background:#fdf8f3;color:#241d16;line-height:1.55}
 main{max-width:760px;margin:0 auto;padding:20px 16px 56px;box-sizing:border-box}
 h1{font-size:28px;line-height:1.25;margin:8px 0}
@@ -90,7 +96,7 @@ https://www.google.com/maps/place/..."></textarea>
 <div class="cards"><a class="card" href="/open-today/" data-g2n-card="open_today">109 checked spots &amp; open today</a><a class="card" href="/tools/order-card/" data-g2n-card="order_card">Korean order card · 39 phrases</a><a class="card" href="/tools/subway-cost-calc/?mode=ios-1day" data-g2n-card="subway_calc">Climate Card 1-day calculator (iOS)</a><a class="card" href="/tools/night-arrival/?mode=last-train" data-g2n-card="night_arrival">Incheon Airport last-train checker</a><a class="card" href="/alerts/" data-g2n-card="alerts">Seoul transit &amp; quarantine alerts</a><a class="card" href="/hub/booking/" data-g2n-card="booking_hub">Booking · affiliate hub (incl. Korea Grand Sale 2027)</a><a class="card" href="/free/" data-g2n-card="kml">Theme KML packs (Google My Maps import)</a><a class="card" href="/embed/" data-g2n-card="embed">Free embed widget</a></div>
 <footer>Korea Google Maps → Naver Map Transfer — Korea Travel Bible · koreatravelbible.com · 109 · 100% free · no login</footer>
 </main>
-<script src="/assets/ktb-share.js?v=20261225c" defer></script>
-<script src="/assets/ktb-g2n-transfer.min.js?v=20261225a" defer></script>
+<script src="/assets/ktb-share.js?v=20261225d" defer></script>
+<script src="/assets/ktb-g2n-transfer.min.js?v=20261225d" defer></script>
 <script>document.addEventListener('click',function(e){var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'en'});});</script>
 </body></html>

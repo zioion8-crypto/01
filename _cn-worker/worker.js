@@ -46,7 +46,7 @@
 const ORIGIN = 'https://koreatravelbible.com';
 const SITE = 'https://cn.koreatravelbible.com';
 
-const ROOT_DIRS = ['/hub/', '/tools/', '/free/', '/cheat-sheet/', '/assets/', '/icons/', '/img/'];
+const ROOT_DIRS = ['/hub/', '/tools/', '/free/', '/assets/', '/icons/', '/img/'];
 const ROOT_FILES = new Set([
   '/favicon.ico', '/manifest.json', '/sw.js', '/ads.txt', '/llms.txt', '/index.html',
   '/privacy.html', '/about.html', '/contact.html', '/terms.html',
@@ -137,6 +137,8 @@ function originCandidates(p) {
   // origin /cn/tools/map-bridge/ (script-free), so this host must serve it
   // instead of the shared English /tools/map-bridge/.
   if (p === '/tools/map-bridge/' || p === '/tools/map-bridge') return ['/cn/tools/map-bridge/'];
+  // 819: root /cheat-sheet/ is English now; Chinese cheat sheet lives at /cn/cheat-sheet/.
+  if (p === '/cheat-sheet/' || p === '/cheat-sheet') return ['/cn/cheat-sheet/'];
   if (isRootPath(p)) return [p, '/cn' + p];
   return ['/cn' + p, p];
 }
@@ -425,6 +427,7 @@ const CN_PAGES = [
   { path: '/hub/shop/cn/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-25 (818): G2N Transfer static Chinese edition. */
   { path: '/tools/map-bridge/', lastmod: '2026-12-25', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/cheat-sheet/', lastmod: '2026-12-25', priority: '0.85', langs: ['en', 'zh-Hans', 'es'] },
   /* 2026-12-19: /open-today/ five-language table (757); zh-Hans canonical is this host.
      2026-12-22 (P3-OPEN-TODAY-LASTMOD): the table is rebuilt every morning from the
      spot-status pass, so its lastmod follows the spot pass like / and /hub/nearby/cn/
