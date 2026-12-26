@@ -95,16 +95,22 @@ def main():
         log.append(("cn mirror", r.status if r else None, st))
         assert st["sw"] <= st["cw"] + 1, st
         raw = pg.request.get(CN + "/locker-fit/").text()
-        # 2026-12-26 (2149757): every cn mirror now carries the one shared install
-        # script (/assets/ktb-install.js, which loads the GA4/Clarity analytics);
-        # the mirror itself must still be script-free apart from that external tag.
+        # 2026-12-26 (2149757) and 2026-12-27: every cn page carries the one shared
+        # install script (/assets/ktb-install.js), which pulls the shared analytics
+        # (GA4 gtag + ktb-analytics.js; Clarity itself must stay off the cn host)
+        # and the site-wide ktb-share/ktb-map-bridge assets. The mirror's own markup
+        # is still script-free apart from that one external tag: no inline script.
         ext = re.findall(r'<script[^>]*src="([^"]+)"', raw)
         inline = re.findall(r'<script(?![^>]*\bsrc=)', raw)
         assert not inline, "cn mirror carries an inline script"
         assert all(x.startswith("/assets/ktb-install.js") for x in ext), ext
+        allowed = ("cloudflareinsights", "ktb-install.js", "ktb-analytics.js",
+                   "ktb-share.js", "ktb-map-bridge.js", "googletagmanager.com/gtag")
         injected = [x for x in pg.evaluate("() => Array.from(document.scripts).map(s => s.src || 'inline')")
-                    if "cloudflareinsights" not in x and "ktb-install.js" not in x]
+                    if not any(a in x for a in allowed)]
         assert not injected, injected
+        clarity = pg.evaluate("() => Array.from(document.scripts).some(s => (s.src || '').indexOf('clarity.ms') >= 0)")
+        assert not clarity, "Clarity must not load on the cn host"
         if shots:
             pg.screenshot(path="/workspace/downloads/live-locker-390-cn-mirror.png", full_page=True)
 
