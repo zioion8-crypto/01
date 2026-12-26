@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Build static /open-today/ tables (5 languages) from spot-status contract."""
 import json, html, os, sys
+
+# Cache-bust stamp derived from run date (same rule as gen_pages ASSET_VER);
+# a hardcoded stamp regresses pages when regenerated after the daily bump.
+VER = __import__('datetime').date.today().strftime('%Y%m%d') + 'a'
+
 from datetime import date, timedelta, datetime, timezone
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def load(p):
@@ -204,7 +209,7 @@ for lg,cfg in L.items():
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-LZJCQWM2YS');</script><link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
-{_tp}<script defer src="/assets/ktb-analytics.js?v=20261226a"></script><script defer src="/assets/ktb-share.js?v=20261225b"></script><style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}</style></head>
+{_tp}<script defer src="/assets/ktb-analytics.js?v={VER}"></script><script defer src="/assets/ktb-share.js?v={VER}"></script><style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}</style></head>
 <body><p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
 <h1>{esc(cfg['h1'])}</h1><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">

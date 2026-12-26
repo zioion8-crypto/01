@@ -2108,8 +2108,8 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 %s%s
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=%s">%s
-<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s"></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=%s" defer></script></body></html>"""
-            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, man, apptitle, INSTALL_VER, body, INSTALL_VER))
+<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s"><script defer src="/assets/ktb-analytics.js?v=%s"></script></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=%s" defer></script></body></html>"""
+            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, man, apptitle, INSTALL_VER, ASSET_VER, body, INSTALL_VER))
 
 
 def ds_stats(lang, n, n_solo):
@@ -2595,7 +2595,7 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
 <link rel="canonical" href="%s">%s
 %s
 <style>%s</style>
-<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s"></head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
+<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s"><script defer src="/assets/ktb-analytics.js?v=%s"></script></head><body><p class="crumb"><a href="%s">%s</a> › %s</p>
 <h1>%s</h1><p class="lead">%s</p>
 %s
 %s
@@ -2604,7 +2604,7 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
         HREFLANG[lang], E(t["title"]), E(t["title"]), lang,
         E(t["desc"].format(np=npages, n=n_places, d=d)),
         E(t["desc"].format(np=npages, n=n_places, d=d)), url, alts, ld, CSS_BASE, man, apptitle,
-        INSTALL_VER,
+        INSTALL_VER, ASSET_VER,
         E(HOME[lang]), E(BRAND[lang]), E(ac["idx"]), E(t["h1"]),
         E(t["lead"].format(np=npages, n=n_places, d=d)),
         top + "".join(secs), bottom, INSTALL_VER, NEXT_STEP[lang])

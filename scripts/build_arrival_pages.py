@@ -21,6 +21,11 @@ page is written in its own language, and the build fails if Hangul appears in a
 page whose <html lang> is not Korean.
 """
 import argparse
+
+# Cache-bust stamp derived from run date (same rule as gen_pages ASSET_VER);
+# a hardcoded stamp regresses pages when regenerated after the daily bump.
+VER = __import__('datetime').date.today().strftime('%Y%m%d') + 'a'
+
 import os
 import re
 import sys
@@ -692,7 +697,7 @@ HEAD = '''<!DOCTYPE html>
 <script type="application/ld+json">
 {jsonld}
 </script>
-<link rel="stylesheet" href="{root}assets/ktb-install.css?v=20261225a">
+<link rel="stylesheet" href="{root}assets/ktb-install.css?v={VER}">
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;
 --brand:#3f6b55;--brand2:#4f8167;--amber:#8a5a12;--amberbg:#fdf6e6;--hot:#b8421b;--hotbg:#fdf0ea}}
@@ -972,7 +977,7 @@ def render(p):
              'zh-Hans': STAMP + ' 核对', 'es': 'Revisado el ' + STAMP}[p['lang']],
             p['foot'].format(stamp=STAMP), root, root, root, root, root, p['tools_link'][1]))
 
-    html = HEAD.format(
+    html = HEAD.format(VER=VER,
         lang_attr=p['lang_attr'], title=p['title'].format(stamp=STAMP), desc=p['desc'],
         root=root, manifest=('/cn/manifest-cn.json' if p['lang'] == 'zh-Hans' else root + 'manifest.json'),
         canon=p['canon'], hreflang=hreflang_block(), locale=p['locale'], og_lang={'zh-Hans':'cn','zh-Hant':'tw'}.get(p['lang'], p['lang'][:2]),
@@ -982,9 +987,9 @@ def render(p):
     html += '<div class="kicker">%s</div></div>\n' % p['kicker']
     html += '  <h1>%s</h1>\n  <p>%s</p>\n</div></header>\n' % (p['h1'], p['sub'].format(stamp=STAMP))
     html += '<main class="wrap">\n' + '\n'.join(body) + '\n</main>\n'
-    html += ('<script src="%sassets/ktb-install.js?v=20261226a" defer></script>\n'
-             '<script src="%sassets/ktb-ics.js?v=20261225a" defer></script>\n'
-             '<script src="%sassets/ktb-track.js?v=20261225a" defer></script>\n'
+    html += ('<script src="%sassets/ktb-install.js?v=' + VER + '" defer></script>\n'
+             '<script src="%sassets/ktb-ics.js?v=' + VER + '" defer></script>\n'
+             '<script src="%sassets/ktb-track.js?v=' + VER + '" defer></script>\n'
              '</body>\n</html>\n') % (root, root, root)
     return clean_lang_links(html, p['lang'])
 

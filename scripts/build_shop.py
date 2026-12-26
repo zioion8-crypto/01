@@ -34,6 +34,11 @@ Usage:  python scripts/build_shop.py [--root .]
 
 from __future__ import annotations
 
+# Cache-bust stamp derived from run date (same rule as gen_pages ASSET_VER);
+# a hardcoded stamp regresses pages when regenerated after the daily bump.
+VER = __import__('datetime').date.today().strftime('%Y%m%d') + 'a'
+
+
 import argparse
 import html
 import sys
@@ -884,11 +889,11 @@ def build(lang: str) -> str:
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="{man_href}">
-<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261223a">
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261223a">
-<link rel="stylesheet" href="/assets/ktb-seori.css?v=20261223a">
-<link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261223a">
-{tp}<meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261223a">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v={VER}">
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v={VER}">
+<link rel="stylesheet" href="/assets/ktb-seori.css?v={VER}">
+<link rel="stylesheet" href="/assets/ktb-house-banner.css?v={VER}">
+{tp}<meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v={VER}">
 {SHOP_CSS}
 </head>
 <body class="ds-page ds-hub">
@@ -957,11 +962,11 @@ def build(lang: str) -> str:
   <p>{T_['aff']}</p>
   <p>{T_['ads']}</p>
 </footer>
-<script src="/assets/ktb-lang-link.js?v=20261223a" defer></script>
-<script src="/assets/ktb-pass-config.js?v=20261223a" defer></script>
-<script src="/assets/ktb-track.js?v=20261223a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261223a" defer></script>
-<script defer src="/assets/ktb-analytics.js?v=20261226a"></script>
+<script src="/assets/ktb-lang-link.js?v={VER}" defer></script>
+<script src="/assets/ktb-pass-config.js?v={VER}" defer></script>
+<script src="/assets/ktb-track.js?v={VER}" defer></script>
+<script src="/assets/ktb-tabbar.js?v={VER}" defer></script>
+<script defer src="/assets/ktb-analytics.js?v={VER}"></script>
 {TRACK}
 <script>
 /* ?lang= on an old link -> the address of that edition (same rule as /hub/booking/). */
@@ -987,7 +992,7 @@ def build(lang: str) -> str:
   else go();
 }})();
 </script>
-<script src="/assets/ktb-install.js?v=20261226a" defer></script></body>
+<script src="/assets/ktb-install.js?v={VER}" defer></script></body>
 </html>
 """
 

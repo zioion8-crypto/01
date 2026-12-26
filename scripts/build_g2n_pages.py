@@ -4,6 +4,11 @@ Static text only; the converter logic lives in assets/ktb-g2n-transfer.js.
 """
 import json, os, html
 
+# Cache-bust stamp derived from run date (same rule as gen_pages ASSET_VER);
+# a hardcoded stamp regresses pages when regenerated after the daily bump.
+VER = __import__('datetime').date.today().strftime('%Y%m%d') + 'a'
+
+
 STAGE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://koreatravelbible.com"
 CNBASE = "https://cn.koreatravelbible.com"
@@ -274,15 +279,15 @@ def page(lang, d):
 <p>{esc(d['short_note'])}</p>
 <p><a class="big go" href="{BASE}/tools/map-bridge/">{esc(d['convert'])} →</a></p>"""
     scripts = "" if static_only else f"""
-<script src="/assets/ktb-share.js?v=20261226a" defer></script>
-<script src="/assets/ktb-g2n-transfer.min.js?v=20261226a" defer></script>
+<script src="/assets/ktb-share.js?v={VER}" defer></script>
+<script src="/assets/ktb-g2n-transfer.min.js?v={VER}" defer></script>
 <script>document.addEventListener('click',function(e){{var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'{lang}'}});}});</script>"""
-    ga = """
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261226a">
-<script defer src="/assets/ktb-analytics.js?v=20261226a"></script>
-<script defer src="/assets/ktb-install.js?v=20261226a"></script>
-<script defer src="/assets/ktb-tabbar.js?v=20261226a"></script>
-<script defer src="/assets/ktb-lang-link.js?v=20261226a"></script>"""
+    ga = f"""
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v={VER}">
+<script defer src="/assets/ktb-analytics.js?v={VER}"></script>
+<script defer src="/assets/ktb-install.js?v={VER}"></script>
+<script defer src="/assets/ktb-tabbar.js?v={VER}"></script>
+<script defer src="/assets/ktb-lang-link.js?v={VER}"></script>"""
     return f"""<!DOCTYPE html>
 <html lang="{d['html_lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
