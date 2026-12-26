@@ -58,9 +58,23 @@
     var url = withUtm(opts.url || location.href, opts.medium, opts.campaign);
     var title = opts.title || document.title;
     var text = opts.text || (title + ' — ' + t.brand);
-    track('share_click', { placement: placement, area: opts.area || '', lang: lang, page_path: path });
+    /* 830: optional content/tool/method params; absent on legacy calls. */
+    var extra = {};
+    if (opts.content) extra.content = opts.content;
+    if (opts.tool) extra.tool = opts.tool;
+    if (opts.method) extra.method = opts.method;
+    track('share_click', Object.assign({ placement: placement, area: opts.area || '', lang: lang, page_path: path }, extra));
     function done(method) {
-      track('share_complete', { placement: placement, method: method, area: opts.area || '', lang: lang, page_path: path });
+      track('share_complete', Object.assign({ placement: placement, method: method, area: opts.area || '', lang: lang, page_path: path }, extra));
+    }
+    if (opts.trackOnly) return; /* 830: event only (e.g. card PNG download) */
+    if (opts.copyOnly) { /* 830: Copy link — URL only to clipboard */
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url)
+          .then(function () { done('clipboard'); toast(t.copied); })
+          .catch(function () { prompt(t.send, url); done('manual'); });
+      } else { prompt(t.send, url); done('manual'); }
+      return;
     }
     if (navigator.share) {
       navigator.share({ title: title, text: text, url: url })

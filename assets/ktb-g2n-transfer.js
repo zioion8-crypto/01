@@ -15,6 +15,8 @@
     es: { moved: 'listos', open: 'Abierto hoy', closed: 'Cerrado hoy', notice: 'Aviso hoy', unknown: 'Sin confirmar', detail: 'Ver detalle', done: 'Guardado ✓', cap200: 'Mostrando solo los primeros 200 lugares.', cap30: 'Solo los primeros 30 lugares caben en el enlace.', badHash: 'No se pudo leer ese enlace — pega tu lista.', tooBig: 'El archivo supera 2MB — usa un CSV más pequeño.', empty: 'Añade un CSV o pega nombres de lugares primero.', savedList: 'Guardado en My Seoul List', myList: 'My Seoul List', remove: 'Quitar', clearAll: 'Borrar todo', confirmClear: '¿Borrar toda la lista?', confirmReset: '¿Reiniciar el progreso?', shareText: function (d, t) { return 'G2N Transfer · ' + d + ' / ' + t + ' lugares de Seúl de Google Maps a Naver en 1 min — gratis y sin subir nada!'; }, copied: 'Enlace copiado' }
   };
   var t = L[lang];
+  var pilot = lang === 'en' || lang === 'tw'; /* 830 Make Yours pilot; JA/ES/CN switch off */
+  var sharedCount = 0, makeYoursTracked = false;
   var $ = function (id) { return document.getElementById(id); };
   var spots = null, status = null, statusDate = '';
   var items = []; // {name, note, spot}
@@ -161,6 +163,42 @@
     updateProgress();
     var actions = $('g2n-actions');
     if (actions) actions.hidden = items.length === 0;
+    updateCard();
+  }
+  function cardCounts() {
+    var matched = items.filter(function (i) { return !!i.spot; });
+    var open = matched.filter(function (i) {
+      return status && status[String(i.spot.no)] && status[String(i.spot.no)].status === 'open';
+    }).length;
+    return { n: items.length, k: matched.length, o: open };
+  }
+  function cardData() {
+    var sec = $('g2n-result-card');
+    if (!sec) return null;
+    var c = cardCounts();
+    var fill = function (tpl) {
+      return tpl.replace('{n}', c.n).replace('{k}', c.k).replace('{o}', c.o)
+        .replace('{date}', statusDate || '');
+    };
+    var q = function (sel) { var el = sec.querySelector(sel); return el ? el.textContent.trim() : ''; };
+    return {
+      badge: q('.my-badge'), headline: q('h2'),
+      result: fill(sec.getAttribute('data-result-template') || ''),
+      trust: q('.my-trust'), watermark: q('.my-watermark'),
+      checked: statusDate ? fill(sec.getAttribute('data-checked-template') || '') : ''
+    };
+  }
+  function updateCard() {
+    if (!pilot) return;
+    var sec = $('g2n-result-card');
+    if (!sec) return;
+    sec.hidden = items.length === 0;
+    if (sec.hidden) return;
+    var d = cardData();
+    var r = $('g2n-card-result'); if (r) r.textContent = d.result;
+    var ch = $('g2n-card-checked'); if (ch) ch.textContent = d.checked;
+    var sc = $('g2n-share-card');
+    if (sc) sc.hidden = !(navigator.share && navigator.canShare);
   }
   function updateProgress() {
     var done = doneSet().filter(function (n) {
@@ -259,14 +297,13 @@
     for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
     return JSON.parse(new TextDecoder().decode(bytes));
   }
-  function shareUrl(names) {
+  function shareUrl(names, query) {
     var capped = names.slice(0, 30);
-    var url = location.origin + location.pathname + '#m=' +
-      b64urlEncode({ v: 1, lang: lang, names: capped });
+    var base = location.origin + location.pathname + (query || '') + '#m=';
+    var url = base + b64urlEncode({ v: 1, lang: lang, names: capped });
     while (url.length > 1800 && capped.length > 1) {
       capped.pop();
-      url = location.origin + location.pathname + '#m=' +
-        b64urlEncode({ v: 1, lang: lang, names: capped });
+      url = base + b64urlEncode({ v: 1, lang: lang, names: capped });
     }
     if (capped.length < names.length) msg(t.cap30);
     return url;
@@ -370,6 +407,56 @@
       var done = updateProgress();
       doShare(shareUrl(items.map(function (i) { return i.name; })), t.shareText(done, items.length), 'share_list');
     });
+    if (pilot) {
+      var copyLink = $('g2n-copy-link');
+      if (copyLink) copyLink.addEventListener('click', function () {
+        track('g2n_share_hash', { count: Math.min(items.length, 30) });
+        var url = shareUrl(items.map(function (i) { return i.name; }),
+          '?utm_source=share&utm_medium=map_bridge&utm_campaign=make_yours');
+        if (window.ktbShare) {
+          window.ktbShare({ placement: 'map_bridge_result', content: 'list_link', tool: 'map_bridge',
+            medium: 'map_bridge', campaign: 'make_yours', url: url, copyOnly: true });
+        } else if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () { msg(t.copied); });
+        }
+      });
+      var dl = $('g2n-download-card');
+      if (dl) dl.addEventListener('click', function () {
+        if (window.ktbShare) window.ktbShare({ placement: 'map_bridge_result', content: 'card_png',
+          tool: 'map_bridge', method: 'download', trackOnly: true });
+        if (window.ktbShareCard) window.ktbShareCard.download(cardData(), 'seoul-map-bridge-109.png');
+      });
+      var scBtn = $('g2n-share-card');
+      if (scBtn) scBtn.addEventListener('click', function () {
+        var data = cardData();
+        var done = function (method) {
+          if (window.ktbShare) window.ktbShare({ placement: 'map_bridge_result', content: 'card_share',
+            tool: 'map_bridge', method: method, trackOnly: true });
+        };
+        if (window.ktbShareCard) {
+          window.ktbShareCard.share(data, 'seoul-map-bridge-109.png').then(function (ok) {
+            if (ok) done('web_share');
+            else { window.ktbShareCard.download(data, 'seoul-map-bridge-109.png'); done('download_fallback'); }
+          });
+        }
+      });
+      var cta = $('g2n-make-yours-cta');
+      if (cta) cta.addEventListener('click', function () {
+        if (!makeYoursTracked) {
+          makeYoursTracked = true;
+          track('make_yours_click', { n_places: Math.min(sharedCount, 30) });
+        }
+        var target = $('g2n-paste') || $('g2n-drop');
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          if (target.focus) setTimeout(function () { target.focus({ preventScroll: true }); }, 350);
+        }
+      });
+      var closeBtn = $('g2n-make-yours-close');
+      if (closeBtn) closeBtn.addEventListener('click', function () {
+        var b = $('g2n-make-yours'); if (b) b.hidden = true;
+      });
+    }
     var saveList = $('g2n-save-list');
     if (saveList) saveList.addEventListener('click', function () {
       var cur = loadJSON('ktb_my_seoul_list_v1', []);
@@ -399,11 +486,18 @@
     ]).then(function (res) {
       if (res[0] && res[0].spots) spots = res[0].spots;
       if (res[1] && res[1].spots) { status = res[1].spots; statusDate = (res[1].meta && res[1].meta.updated) || ''; }
+      if (items.length && location.hash.indexOf('#m=') !== 0) render();
       if (location.hash.indexOf('#m=') === 0) {
         try {
           var data = b64urlDecode(location.hash.slice(3));
           if (data && data.names && data.names.length) {
             setItems(data.names.slice(0, 200).map(function (n) { return { name: String(n) }; }), 'paste');
+            if (pilot) {
+              sharedCount = Math.min(data.names.length, 30);
+              track('list_open_shared', { n_places: sharedCount });
+              var banner = $('g2n-make-yours');
+              if (banner) banner.hidden = false;
+            }
           } else msg(t.badHash);
         } catch (e) { msg(t.badHash); }
       }

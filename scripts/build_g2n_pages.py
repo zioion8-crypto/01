@@ -171,6 +171,43 @@ LANGS = {
    brand="Korea Travel Bible"),
 }
 
+# 830 Make Yours share-loop pilot: EN/TW exposed, JA/ES/CN design-ready (switch off).
+MAKE_YOURS_PILOT = {"en", "tw"}
+MAKE_YOURS = {
+ "en": dict(badge="Seoul trip prep · 2 min", headline="Google Maps not working in Korea?",
+   result="My list: {n} places → Naver ✓ · {k} are among 109 checked spots · {o} open today",
+   trust="Free · No login · Your list never leaves your phone",
+   watermark="koreatravelbible.com · Korea Travel Bible", checked="checked {date}",
+   copy="Copy link", download="Download card", share_card="Share card",
+   cta="Make yours →", cta_sub="Google Maps → Naver in 1 tap · free, no login"),
+ "tw": dict(badge="首爾行前準備 · 2分鐘", headline="韓國 Google 地圖不能導航？",
+   result="我的清單：{n} 個地點 → Naver ✓ ・{k} 個在 109 個實測景點內・今天營業 {o} 個",
+   trust="免費・免登入・清單只存在你的手機",
+   watermark="koreatravelbible.com · 首爾攻略", checked="確認日 {date}",
+   copy="複製連結", download="下載卡片", share_card="分享卡片",
+   cta="我也來做一份 →", cta_sub="Google 地圖 → Naver 一鍵轉入 · 免費・免登入"),
+ "ja": dict(badge="ソウル旅行準備 · 2分", headline="韓国でGoogleマップが使えない？",
+   result="私のリスト：{n}件 → Naver ✓ ・{k}件は109検証スポット内・本日営業 {o}件",
+   trust="無料・ログイン不要・リストは端末内だけ",
+   watermark="koreatravelbible.com · ソウル攻略", checked="確認日 {date}",
+   copy="リンクをコピー", download="カードを保存", share_card="カードをシェア",
+   cta="私も作る →", cta_sub="Googleマップ → Naver ワンタップ転送 · 無料・ログイン不要"),
+ "es": dict(badge="Preparación Seúl · 2 min", headline="¿Google Maps no funciona en Corea?",
+   result="Mi lista: {n} lugares → Naver ✓ · {k} están entre los 109 verificados · {o} abiertos hoy",
+   trust="Gratis · Sin registro · Tu lista nunca sale de tu móvil",
+   watermark="koreatravelbible.com · Korea Travel Bible", checked="verificado {date}",
+   copy="Copiar enlace", download="Descargar tarjeta", share_card="Compartir tarjeta",
+   cta="Haz la tuya →", cta_sub="Google Maps → Naver en 1 toque · gratis, sin registro"),
+ "cn": dict(badge="首尔行前必做 · 1分钟", headline="小红书收藏的店，到了首尔怎么导航？",
+   result="我的清单：{n} 家 → 一键转入 ✓ ・{k} 家在 109 个验证地点内・今天营业 {o} 家",
+   trust="免费・免登录・清单只留在手机里",
+   watermark="首尔攻略", checked="确认日 {date}",
+   copy="复制链接", download="下载卡片", share_card="分享卡片",
+   cta="我也来做一份 →", cta_sub="小红书清单 → 高德/百度 一键转入 · 免费・免登录"),
+}
+for _k, _v in MAKE_YOURS.items():
+    LANGS[_k]["make_yours"] = _v
+
 def card_links(lang):
     p = {"en":"", "ja":"/ja", "tw":"/tw", "es":"/es"}.get(lang, "")
     if lang == "cn":
@@ -216,7 +253,23 @@ button.go{background:#ff5a3c;color:#fff;border:0}
 table{border-collapse:collapse;width:100%;background:#fff}
 td,th{border:1px solid #eadfce;padding:10px;text-align:left}
 .tblwrap{overflow-x:auto}
-footer{color:#8a7a68;font-size:14px;margin-top:36px}"""
+footer{color:#8a7a68;font-size:14px;margin-top:36px}
+.my-banner{display:flex;align-items:center;gap:10px;max-height:72px;box-sizing:border-box;background:#3f6b55;color:#fff;border-radius:16px;padding:10px 14px;margin:0 0 14px}
+.my-banner[hidden]{display:none}
+.my-banner button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;text-align:left}
+.my-cta{font-size:19px;font-weight:800;min-height:44px}
+.my-sub{display:block;font-size:13px;font-weight:600;opacity:.92}
+.my-close{margin-left:auto;font-size:20px;min-width:44px;min-height:44px;text-align:center}
+.my-card{background:#FAF7F2;border:2px solid #3f6b55;border-radius:22px;padding:20px;max-width:350px;width:calc(100% - 40px);box-sizing:border-box;overflow-wrap:anywhere;margin:14px 0}
+.my-card .my-badge{display:inline-block;background:#3f6b55;color:#fff;font-weight:700;border-radius:999px;padding:4px 12px;font-size:14px}
+.my-card h2{font-size:24px;line-height:1.3;margin:12px 0 8px;color:#241d16}
+.my-result{color:#a9512c;font-weight:700;font-size:17px;display:flex;flex-wrap:wrap;gap:4px}
+.my-trust{color:#3f6b55;font-weight:600;font-size:15px}
+.my-checked{color:#6b5d4f;font-size:14px}
+.my-watermark{font-weight:800;font-size:15px;color:#241d16}
+.my-btns{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.my-btns button{min-height:48px;padding:0 18px;border-radius:999px;border:1px solid #3f6b55;background:#fff;color:#3f6b55;font-size:16px;font-weight:700;cursor:pointer}
+.my-btns button.my-primary{background:#a9512c;border-color:#a9512c;color:#fff}"""
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -243,7 +296,29 @@ def page(lang, d):
     how_html = "".join(f"<li><strong>{esc(n)}</strong> — {esc(t)}</li>" for n, t in d["how"])
     guide_html = "".join(f"<p>{esc(g)}</p>" for g in d["guide"])
     static_only = False  # 819: CN is interactive too
-    converter = f"""
+    my = d["make_yours"] if lang in MAKE_YOURS_PILOT else None
+    banner_html = f"""
+<div class="my-banner" id="g2n-make-yours" hidden>
+<button class="my-cta" id="g2n-make-yours-cta" type="button">{esc(my['cta'])}<span class="my-sub">{esc(my['cta_sub'])}</span></button>
+<button class="my-close" id="g2n-make-yours-close" type="button" aria-label="Close">×</button>
+</div>""" if my else ""
+    card_html = f"""
+<section id="g2n-result-card" hidden data-result-template="{esc(my['result'])}" data-checked-template="{esc(my['checked'])}">
+<div class="my-card">
+<span class="my-badge">{esc(my['badge'])}</span>
+<h2>{esc(my['headline'])}</h2>
+<p class="my-result" id="g2n-card-result"></p>
+<p class="my-trust">{esc(my['trust'])}</p>
+<p class="my-checked" id="g2n-card-checked"></p>
+<p class="my-watermark">{esc(my['watermark'])}</p>
+</div>
+<div class="my-btns">
+<button class="my-primary" id="g2n-copy-link" type="button">{esc(my['copy'])}</button>
+<button id="g2n-download-card" type="button">{esc(my['download'])}</button>
+<button id="g2n-share-card" type="button" hidden>{esc(my['share_card'])}</button>
+</div></section>""" if my else ""
+    share_list_btn = "" if my else f'<button class="big" id="g2n-share-list" type="button">{esc(d["share_list"])}</button>'
+    converter = f"""{banner_html}
 <p class="trust">{esc(d['trust'])}</p>
 <p>{esc(d['intro'])}</p>
 <label class="drop" id="g2n-drop" for="g2n-file">{esc(d['drop'])}</label>
@@ -262,9 +337,9 @@ def page(lang, d):
 <div class="btnrow">
 <button class="big go" id="g2n-save-list" type="button">{esc(d['save_list'])}</button>
 <button class="big" id="g2n-share" type="button">{esc(d['share'])}</button>
-<button class="big" id="g2n-share-list" type="button">{esc(d['share_list'])}</button>
+{share_list_btn}
 <button class="big" id="g2n-reset" type="button">{esc(d['reset'])}</button>
-</div></div>
+</div></div>{card_html}
 <div id="g2n-results" data-clarity-mask="true" aria-live="polite"></div>
 <section id="g2n-my-list-wrap" data-clarity-mask="true" hidden>
 <h2 id="g2n-my-list-count">My Seoul List</h2>
@@ -278,8 +353,9 @@ def page(lang, d):
 <p>{esc(d['drop'])} · {esc(d['demo'])}</p>
 <p>{esc(d['short_note'])}</p>
 <p><a class="big go" href="{BASE}/tools/map-bridge/">{esc(d['convert'])} →</a></p>"""
+    card_script = f'\n<script src="/assets/ktb-share-card.js?v={VER}" defer></script>' if my else ""
     scripts = "" if static_only else f"""
-<script src="/assets/ktb-share.js?v={VER}" defer></script>
+<script src="/assets/ktb-share.js?v={VER}" defer></script>{card_script}
 <script src="/assets/ktb-g2n-transfer.min.js?v={VER}" defer></script>
 <script>document.addEventListener('click',function(e){{var a=e.target.closest('[data-g2n-card]');if(a&&window.gtag&&!/[?&]qa=1/.test(location.search))gtag('event','cta_click',{{placement:'g2n_bottom_cards',destination:a.getAttribute('data-g2n-card'),lang:'{lang}'}});}});</script>"""
     ga = f"""
