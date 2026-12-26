@@ -86,27 +86,42 @@ def main():
             pg.wait_for_timeout(120)
             log.append(("preset " + inch, pg.inner_text("#out")))
 
-        # a 20-inch case must be the S box; the fee has to be the published one
+        # Seoul Metro T-Locker fares from 2026-12-01: base 3 h, +10 min steps, 12-24 h cap
         pg.click('#presets button[data-inch="20"]')
         pg.wait_for_timeout(100)
         out = pg.inner_text("#out")
         assert "S" in out, out
-        assert "\u20a92,200" in out, out
-        # 24 inches: only L, and six hours costs 4,400 + 2 x 1,000
+        assert "\u20a92,000" in out, out          # S weekday, 3 h base
+        # 24 inches: only L; weekday 4 h = 4,000 + 6 x 350 = 6,100
         pg.click('#presets button[data-inch="24"]')
-        pg.select_option("#hours", "6")
-        pg.wait_for_timeout(150)
-        out = pg.inner_text("#out")
-        log.append(("24in 6h", out))
-        assert "\u20a96,400" in out, out
-        # weekend price for the same case: 6,100 + 2,000
+        pg.wait_for_timeout(120)
+        for hours, want in (("3", "\u20a94,000"), ("4", "\u20a96,100"), ("6", "\u20a910,300"),
+                            ("12", "\u20a922,900"), ("24", "\u20a922,900")):
+            pg.select_option("#hours", hours)
+            pg.wait_for_timeout(120)
+            out = pg.inner_text("#out")
+            log.append(("24in L weekday %sh" % hours, out))
+            assert want in out, (hours, want, out)
+        # weekend: 3 h 5,500; 4 h 7,600; 6 h 11,800; 24 h 24,400
         pg.click('#when button[data-we="1"]')
-        pg.wait_for_timeout(150)
-        out = pg.inner_text("#out")
-        log.append(("24in 6h weekend", out))
-        assert "\u20a98,100" in out, out
+        pg.wait_for_timeout(120)
+        for hours, want in (("3", "\u20a95,500"), ("4", "\u20a97,600"), ("6", "\u20a911,800"),
+                            ("24", "\u20a924,400")):
+            pg.select_option("#hours", hours)
+            pg.wait_for_timeout(120)
+            out = pg.inner_text("#out")
+            log.append(("24in L weekend %sh" % hours, out))
+            assert want in out, (hours, want, out)
         pg.click('#when button[data-we="0"]')
         pg.select_option("#hours", "4")
+        # 10-minute steps: 4 h 30 min weekday L = 4,000 + 9 x 350 = 7,150
+        pg.select_option("#mins", "30")
+        pg.wait_for_timeout(120)
+        out = pg.inner_text("#out")
+        log.append(("24in L weekday 4h30", out))
+        assert "\u20a97,150" in out, out
+        pg.select_option("#mins", "0")
+        pg.wait_for_timeout(120)
 
         # hand-typed case longer than the L box is deep: no box, the counter is named
         for fid, val in (("w", "100"), ("d", "45"), ("h", "55")):

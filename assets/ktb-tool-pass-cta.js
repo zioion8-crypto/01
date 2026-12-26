@@ -22,7 +22,7 @@
    Pages call window.KTB_TOOL_CTA.update({...}) after their own render():
      day-route        {n: 3}                        number of stops picked
      subway-cost-calc {plan: 'Climate Card · 5 days', total: '₩24,800'}
-     locker-fit       {box: 'L', price: '₩4,400', hours: 4}
+     locker-fit       {box: 'L', price: '₩4,000', hours: 3}
      night-arrival    {area: 'Myeongdong · Euljiro'}
    A value that is not supplied drops the sentence that needed it, never a word
    from the middle of one.

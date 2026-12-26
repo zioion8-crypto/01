@@ -408,7 +408,7 @@ const CN_PAGES = [
   /* 2026-12-09: the suitcase-to-locker size page (A-plan Top 2), static and
      script-free. Its Simplified Chinese edition is the canonical zh-Hans page;
      the interactive five-language tool is /tools/locker-fit/ on the main domain. */
-  { path: '/locker-fit/', lastmod: '2026-12-09', priority: '0.9' },
+  { path: '/locker-fit/', lastmod: '2026-12-27', priority: '0.9' }, /* fares checked 2026-12-27 */
   /* 2026-12-09: the restaurant booking-app page (A-plan Top 3), static and
      script-free in its Chinese edition. Which app books a Korean table without
      a Korean phone number; the interactive five-language checker is

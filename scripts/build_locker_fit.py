@@ -18,7 +18,8 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 from locker_data import (  # noqa: E402
-    LOCKERS, FEES, BASE_HOURS, INCHES, TLUGGAGE, TL_EXTRA, STATIONS,
+    LOCKERS, FEES, BASE_HOURS, STEP_MIN, CAP_HOURS, TL_BASE_HOURS, INCHES,
+    TLUGGAGE, TL_EXTRA, STATIONS,
     fits, judge, smallest, blocked_by, fee, tl_size_for_inch,
     tl_size_for_length, tl_fee, verdict_code, won,
 )
@@ -29,6 +30,20 @@ T = {"en": EN["en"]}
 T.update(OTHER)
 LANGS = ["en", "ja", "tw", "cn", "es"]
 STATION_KEYS = ["st1", "st2", "st3", "st4", "st5", "st6"]
+
+
+def money(n, lang):
+    """2,000 for most languages; Spanish writes the thousands point: 2.000."""
+    txt = format(n, ",d")
+    return "\u20a9" + (txt.replace(",", ".") if lang == "es" else txt)
+
+
+def cap_note(lang):
+    """The 1-day cap line (12-24 h) with the figures from FEES."""
+    d = {"csw": money(FEES["S"]["cap_weekday"], lang), "cse": money(FEES["S"]["cap_weekend"], lang),
+         "cmw": money(FEES["M"]["cap_weekday"], lang), "cme": money(FEES["M"]["cap_weekend"], lang),
+         "clw": money(FEES["L"]["cap_weekday"], lang), "cle": money(FEES["L"]["cap_weekend"], lang)}
+    return T[lang]["cap_note"].format(**d)
 
 
 def inch_rows():
@@ -68,6 +83,7 @@ def body_en():
                  % (code, w, d, h, won(f["weekday"]), won(f["weekend"]), won(f["extra"])))
     P.append("</tbody></table>")
     P.append('<p class="note" data-k="tab_note">%s</p>' % t["tab_note"])
+    P.append('<p class="note" data-k="cap_note">%s</p>' % cap_note("en"))
     P.append('<div class="tip"><b data-k="dims_note">%s</b></div>' % t["dims_note"])
     P.append("</section>")
 
@@ -105,12 +121,20 @@ def body_en():
              '<button type="button" data-we="0" aria-pressed="true" data-k="wd_weekday">%s</button>'
              '<button type="button" data-we="1" aria-pressed="false" data-k="wd_weekend">%s</button></div>'
              % (t["wd_weekday"], t["wd_weekend"]))
-    P.append('<label class="lbl" for="hours" data-k="l_hours">%s</label>' % t["l_hours"])
+    P.append('<div class="pair">')
+    P.append('<div><label class="lbl" for="hours" data-k="l_hours">%s</label>' % t["l_hours"])
     P.append('<select id="hours">')
-    for hv in (4, 6, 8, 12, 24):
+    for hv in (3, 4, 5, 6, 8, 12, 24):
         P.append('<option value="%d"%s data-k="h%d">%s</option>'
-                 % (hv, " selected" if hv == 4 else "", hv, t["h%d" % hv]))
-    P.append("</select>")
+                 % (hv, " selected" if hv == BASE_HOURS else "", hv, t["h%d" % hv]))
+    P.append("</select></div>")
+    P.append('<div><label class="lbl" for="mins" data-k="l_mins">%s</label>' % t["l_mins"])
+    P.append('<select id="mins">')
+    for mv in (0, 10, 20, 30, 40, 50):
+        P.append('<option value="%d"%s data-k="m%d">%s</option>'
+                 % (mv, " selected" if mv == 0 else "", mv, t["m%d" % mv]))
+    P.append("</select></div>")
+    P.append("</div>")
     P.append('<div class="out" id="out" aria-live="polite"></div>')
     P.append('<!-- KTB-TOOLCTA (2026-12-13, Jije audit §3): the tool had no pass link at all.\n     The three tiers that used to live here opened a Creem checkout; since 2026-12-14\n     the slot is a free card (assets/ktb-tool-pass-cta.js). -->\n<section id="ktbToolCta" data-ktb-cta="locker-fit" hidden></section>')
     P.append("</section>")
@@ -125,6 +149,7 @@ def body_en():
         P.append('<tr><td><b>%s</b></td><td>%s in</td><td>%s</td><td>%s</td><td>+%s</td></tr>'
                  % (code, inch, won(wd), won(we), won(TL_EXTRA)))
     P.append("</tbody></table>")
+    P.append('<p class="note" data-k="tl_fee_note">%s</p>' % t["tl_fee_note"])
     P.append('<h3 data-k="tl_loc_h">%s</h3><ul class="bul small">' % t["tl_loc_h"])
     for i in range(1, 7):
         P.append('<li data-k="loc%d">%s</li>' % (i, t["loc%d" % i]))
@@ -221,6 +246,7 @@ h3{font-size:.9rem;margin:14px 0 6px;color:var(--brand)}
 .seg button{flex:1;font:inherit;font-size:.85rem;padding:9px 4px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;color:var(--ink)}
 .seg button[aria-pressed=true]{border-color:var(--brand);background:#eef4f0;font-weight:700;box-shadow:inset 0 0 0 1px var(--brand)}
 .three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 select,input[type=number]{width:100%;font:inherit;font-size:.9rem;padding:9px 8px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
 .out{margin:14px 0 0}
 .best{background:linear-gradient(135deg,#3f6b55,#2f5343);color:#fff;border-radius:13px;padding:12px 13px;margin:0 0 8px}
@@ -278,12 +304,13 @@ footer{font-size:.74rem;color:var(--ink2);line-height:1.55;padding:4px 2px 0}
 
 JS = r"""
 (function(){
-var LOCKERS=__LOCKERS__, FEES=__FEES__, BASE=__BASE__, INCHES=__INCHES__, TL=__TL__, TLEXTRA=__TLEXTRA__,
+var LOCKERS=__LOCKERS__, FEES=__FEES__, BASE=__BASE__, STEP=__STEP__, CAP=__CAP__,
+    INCHES=__INCHES__, TL=__TL__, TLEXTRA=__TLEXTRA__, TLBASE=__TLBASE__,
     I18N=__I18N__, META=__META__;
-var LANG='en', st={w:42,d:27,h:65,weekend:0,hours:4};
+var LANG='en', st={w:42,d:27,h:65,weekend:0,hours:3,mins:0};
 function T(k){var d=I18N[LANG]||{};return d[k]!==undefined?d[k]:(I18N.en[k]!==undefined?I18N.en[k]:k);}
 function rep(s,o){return String(s).replace(/\{(\w+)\}/g,function(m,k){return o[k]!==undefined?o[k]:m;});}
-function won(n){return '\u20a9'+Number(n).toLocaleString(LANG==='es'?'es-ES':'en-US');}
+function won(n){var s=String(Math.round(Number(n))),d=LANG==='es'?'.':',';return '\u20a9'+s.replace(/\B(?=(\d{3})+(?!\d))/g,d);}
 function sorted(a){return a.slice().sort(function(x,y){return x-y;});}
 function judge(box,l){var w=box[0],d=box[1],h=box[2],W=l[1],D=l[2],H=l[3],b,c,m=0,i;
   if(w<=W&&d<=D&&h<=H)return {ok:1,how:'how_stand',t:Math.max(w/W,d/D,h/H)};
@@ -297,25 +324,33 @@ function smallestBox(box){for(var i=0;i<LOCKERS.length;i++){var j=judge(box,LOCK
   if(j.ok)return {l:LOCKERS[i],t:j.t,how:j.how};}return null;}
 function blocked(box,l){var b=sorted(box),d=sorted([l[1],l[2],l[3]]);
   for(var i=0;i<3;i++)if(b[i]>d[i])return [b[i],d[i]];return null;}
-function feeOf(code,weekend,hours){var f=FEES[code],base=weekend?f.weekend:f.weekday;
-  return {base:base,total:base+Math.max(0,hours-BASE)*f.extra,extra:f.extra};}
+function feeOf(code,weekend,hours,mins){
+  var f=FEES[code],base=weekend?f.weekend:f.weekday,cap=weekend?f.cap_weekend:f.cap_weekday;
+  var totalMin=(+hours||0)*60+(+mins||0),over=Math.max(0,totalMin-BASE*60);
+  var steps=Math.ceil(over/STEP),raw=base+steps*f.extra,capped=totalMin>=CAP*60;
+  return {base:base,extra:f.extra,cap:cap,capw:f.cap_weekday,cape:f.cap_weekend,
+          steps:steps,capped:capped,total:capped?Math.min(raw,cap):raw};}
+function durStr(h,m){return m?rep(T('dur_hm'),{h:h,m:m}):rep(T('dur_h'),{h:h});}
 function tlSize(inch){return inch<=20?'S':(inch<=23?'M':(inch<=27?'L':'XL'));}
 function tlFee(size,weekend,hours){
   var row=null;for(var i=0;i<TL.length;i++)if(TL[i][0]===size)row=TL[i];
-  var base=weekend?row[3]:row[2];return {base:base,total:base+Math.max(0,hours-BASE)*TLEXTRA};}
+  var base=weekend?row[3]:row[2];return {base:base,total:base+Math.max(0,hours-TLBASE)*TLEXTRA};}
 
 function render(){
   var out=document.getElementById('out');if(!out)return;
   var box=[+st.w||0,+st.d||0,+st.h||0];
   var best=smallestBox(box), h='';
   if(best){
-    var code=best.l[0], f=feeOf(code,st.weekend,st.hours), hw=best.how;
+    var code=best.l[0], f=feeOf(code,st.weekend,st.hours,st.mins), hw=best.how, dur=durStr(st.hours,st.mins);
     h+='<div class="best"><div class="k">'+T('res_k')+'</div><div class="v">'
       +rep(T('res_fit'),{size:code})+'</div>'
       +(code!=='S'?'<div class="s">'+rep(T('res_fit_alt'),{size:code})+'</div>':'')+'</div>';
-    h+='<p class="price">'+(st.hours>BASE
-      ?rep(T('res_total'),{total:won(f.total),hours:st.hours,base:won(f.base),extra:won(f.extra)})
-      :rep(T('res_total_s'),{total:won(f.total),hours:st.hours}))+'</p>';
+    h+='<p class="price">'+(f.capped
+      ?rep(T('res_total_cap'),{total:won(f.total),dur:dur,base:won(f.base),steps:f.steps})
+      :(f.steps>0
+        ?rep(T('res_total'),{total:won(f.total),dur:dur,base:won(f.base),extra:won(f.extra),steps:f.steps})
+        :rep(T('res_total_s'),{total:won(f.total),dur:dur})))+'</p>';
+    h+='<p class="how">'+rep(T('res_cap'),{w:won(f.capw),e:won(f.cape)})+'</p>';
     h+='<p class="how">'+rep(T('res_how'),{how:T(hw)})+'</p>';
     if(best.t>=0.995)h+='<p class="how">'+T('res_tight')+'</p>';
     if(code==='L'&&Math.max(box[0],box[1],box[2])>=78)h+='<p class="how">'+T('res_big')+'</p>';
@@ -347,7 +382,7 @@ function render(){
   /* the pass CTA under the box quotes the box and the price just computed */
   try{
     if(window.KTB_TOOL_CTA){
-      if(best) window.KTB_TOOL_CTA.update({box:best.l[0], price:won(feeOf(best.l[0],st.weekend,st.hours).total), hours:st.hours});
+      if(best) window.KTB_TOOL_CTA.update({box:best.l[0], price:won(feeOf(best.l[0],st.weekend,st.hours,st.mins).total), hours:st.mins?Math.round((st.hours+st.mins/60)*100)/100:st.hours});
       else window.KTB_TOOL_CTA.update({box:'', price:'', hours:st.hours});
     }
   }catch(e){}
@@ -408,7 +443,9 @@ function init(){
     render();
   });
   var hs=document.getElementById('hours');
-  if(hs)hs.addEventListener('change',function(){st.hours=+this.value||4;render();});
+  if(hs)hs.addEventListener('change',function(){st.hours=+this.value||BASE;render();});
+  var ms=document.getElementById('mins');
+  if(ms)ms.addEventListener('change',function(){st.mins=+this.value||0;render();});
   var lb=document.querySelectorAll('.langs button');
   for(var l=0;l<lb.length;l++)lb[l].addEventListener('click',function(){
     LANG=this.getAttribute('data-lang');paint();
@@ -428,12 +465,16 @@ def build_global():
     i18n = {}
     for lg in LANGS:
         i18n[lg] = {k: v for k, v in T[lg].items() if k not in ("title", "desc", "og")}
+        i18n[lg]["cap_note"] = cap_note(lg)
     meta = {lg: {"title": T[lg]["title"], "desc": T[lg]["desc"], "og": T[lg]["og"],
                  "locale": {"en": "en_US", "ja": "ja_JP", "tw": "zh_TW", "cn": "zh_CN", "es": "es_ES"}[lg]}
             for lg in LANGS}
     js = (JS.replace("__LOCKERS__", json.dumps(LOCKERS, ensure_ascii=False))
             .replace("__FEES__", json.dumps(FEES))
             .replace("__BASE__", str(BASE_HOURS))
+            .replace("__STEP__", str(STEP_MIN))
+            .replace("__CAP__", str(CAP_HOURS))
+            .replace("__TLBASE__", str(TL_BASE_HOURS))
             .replace("__INCHES__", json.dumps(INCHES))
             .replace("__TL__", json.dumps(TLUGGAGE))
             .replace("__TLEXTRA__", str(TL_EXTRA))
@@ -448,7 +489,8 @@ def build_global():
              "name": "Seoul subway locker size check: does your suitcase fit? (2026)",
              "url": "https://koreatravelbible.com/tools/locker-fit/",
              "description": "Enter the width, depth and height of a suitcase and the page says which Seoul Metro T-Locker box takes it "
-                            "(S 50x30x60, M 50x45x60, L 50x90x60 cm), how it goes in, the price for four hours and each extra hour, "
+                            "(S 50x30x60, M 50x45x60, L 50x90x60 cm), how it goes in, the fare since 1 December 2026 "
+                            "(first 3 hours, each extra 10 minutes, the 12-24 h cap), "
                             "and when the staffed T-Luggage counter or a luggage shop is the better answer.",
              "applicationCategory": "TravelApplication",
              "operatingSystem": "Any (web browser)",
@@ -457,7 +499,7 @@ def build_global():
              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
              "featureList": ["Which T-Locker box takes a 20, 24, 28 or 32-inch suitcase",
                              "The way in (upright or on its back) for each box",
-                             "The fee for four hours, weekday or weekend, plus each extra hour",
+                             "The fee for the first 3 hours, weekday or weekend, each extra 10 minutes and the 12-24 h cap",
                              "When the staffed T-Luggage counter or a luggage shop is the answer"]},
             {"@type": "BreadcrumbList",
              "itemListElement": [
@@ -598,7 +640,7 @@ def build_cn():
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Korea Travel Bible · 首尔攻略">
 <meta property="og:title" content="{c["og"]}">
-<meta property="og:description" content="S／M／L 尺寸、平日与周末 4 小时价格、24 寸放不放得下、T-Luggage 柜台在哪（2026 年 12 月 9 日核对）">
+<meta property="og:description" content="S／M／L 尺寸、2026年12月1日起平日3小时₩2,000／3,000／4,000、每10分钟追加与1日上限、24寸放不放得下（2026年12月27日核对）">
 <meta property="og:url" content="https://cn.koreatravelbible.com/locker-fit/">
 <meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
 <meta property="og:locale" content="zh_CN">
@@ -658,12 +700,14 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 <div class="panel">
 <h2>三种柜子与费用</h2>
 <table>
-<thead><tr><th>柜子</th><th>内尺寸（宽×深×高）</th><th>平日 4 小时</th><th>周末 4 小时</th><th>每小时追加</th></tr></thead>
+<thead><tr><th>柜子</th><th>内尺寸（宽×深×高）</th><th>{c["th_wd"]}</th><th>{c["th_we"]}</th><th>{c["th_add"]}</th></tr></thead>
 <tbody>
 {''.join(rows)}
 </tbody>
 </table>
-<p class="tip">{c["tab_note"]} {c["dims_note"]}</p>
+<p class="tip">{c["tab_note"]}</p>
+<p class="tip">{cap_note("cn")}</p>
+<p class="tip">{c["dims_note"]}</p>
 </div>
 
 <div class="panel">
@@ -692,11 +736,12 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 <h2>{c["tl_h"]}</h2>
 <p class="lead">{c["tl_note"]}</p>
 <table>
-<thead><tr><th>尺寸</th><th>行李箱</th><th>平日 4 小时</th><th>周末 4 小时</th><th>每小时追加</th></tr></thead>
+<thead><tr><th>尺寸</th><th>行李箱</th><th>{c["tl_th_wd"]}</th><th>{c["tl_th_we"]}</th><th>{c["tl_th_add"]}</th></tr></thead>
 <tbody>
 {tl_rows}
 </tbody>
 </table>
+<p class="tip">{c["tl_fee_note"]}</p>
 <h3 style="font-size:.92rem;margin:14px 0 4px;color:var(--brand)">{c["tl_loc_h"]}</h3>
 <ul>
 {loc_items}
