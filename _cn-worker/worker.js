@@ -248,7 +248,7 @@ async function fetchOrigin(path, request) {
   const init = {
     method: request.method,
     headers: {
-      'user-agent': request.headers.get('user-agent') || 'Mozilla/5.0 (compatible; KTB-cn/1.0)',
+      'user-agent': (request.headers.get('user-agent') || 'Mozilla/5.0') + ' KTB-cn/1.0', /* 836: redirect rule exempts this marker so origin /cn/ fetch does not loop */
       'accept-language': 'zh-CN,zh;q=0.9',
     },
     redirect: 'follow',
