@@ -273,6 +273,9 @@ def build_lang_page(source: str, slug: str, lang: str) -> str:
         page = re.sub(
             r'(<meta property="' + prop + r'"(?: id="[^"]*")? content=")[^"]*(">)',
             lambda m, v=val: m.group(1) + esc_attr(v) + m.group(2), page, count=1)
+    if 'name="twitter:card"' not in page:  # 836 twitter:card restore
+        page = page.replace('<meta property="og:title"',
+                            '<meta name="twitter:card" content="summary">\n<meta property="og:title"', 1)
     for name, val in (("twitter:title", title), ("twitter:description", desc)):
         page = re.sub(
             r'(<meta name="' + name + r'" content=")[^"]*(">)',

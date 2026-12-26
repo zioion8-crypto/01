@@ -59,7 +59,9 @@
 
   var GA_ID = 'G-LZJCQWM2YS';
   window.dataLayer = window.dataLayer || [];
-  if (typeof window.gtag !== 'function') {
+  /* 836 google-zero: CN never requests googletagmanager.com; Cloudflare beacon below is the CN counter. */
+  if (lang === 'cn' && typeof window.gtag !== 'function') window.gtag = function () {};
+  if (lang !== 'cn' && typeof window.gtag !== 'function') {
     window.gtag = function () { window.dataLayer.push(arguments); };
     var s = document.createElement('script');
     s.async = true;

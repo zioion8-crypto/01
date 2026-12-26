@@ -542,7 +542,7 @@
       var local = p.kind === 'l';
       return '<li class="pk ' + (local ? 'local' : 'comm') + '">' +
         '<span class="pk-b">' + H.esc(local ? g.badgeL : g.badgeC) + '</span>' +
-        '<h3><a href="' + H.esc(s.google) + '" target="_blank" rel="noopener">' + H.esc(nameOf(s)) + '</a> ' +
+        '<h3><a href="' + H.esc(H.lang()==='zh'?(s.amap||s.baidu||s.naver||s.google):s.google) + '" target="_blank" rel="noopener">' + H.esc(nameOf(s)) + '</a> ' +
         '<span class="pk-kr" lang="ko">' + H.esc(s.kr) + '</span></h3>' +
         '<p class="pk-why">' + H.esc(p.why) + '</p>' +
         (p.src ? '<p class="pk-ref">' + H.esc(p.src) + '</p>' : '') + '</li>';
@@ -576,7 +576,7 @@
     var name = s ? nameOf(s) : (p.name || '');
     var kr = s ? s.kr : (p.kr || '');
     if (!name) return '';
-    var href = s ? s.google : mapSearch(p.addr || p.loc || name);
+    var href = s ? (H.lang()==='zh'?(s.amap||s.baidu||s.naver||s.google):s.google) : mapSearch(p.addr || p.loc || name);
     var loc = p.loc || (s ? (grpName(s.grp) + ' · ' + cityName(s.city)) : '');
     var addr = p.addr || (s ? addrOf(s) : '');
     return '<li class="pk ' + (local ? 'local' : 'comm') + '">' +
@@ -591,6 +591,7 @@
   }
 
   function mapSearch(q) {
+    if (H.lang() === 'zh') return 'https://uri.amap.com/search?keyword=' + encodeURIComponent(q || '') + '&src=koreatravelbible';
     return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q || '');
   }
 

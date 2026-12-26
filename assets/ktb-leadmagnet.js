@@ -10,6 +10,8 @@
   var qa=/[?&]qa=1(?:&|$)/.test(location.search);
   var ENTRY_EMAIL="1741963952";
   function fire(name,params){ if(qa||typeof gtag!=="function")return; gtag("event",name,params||{}); }
+  /* 836 google-zero: CN never opens Google Forms. */
+  if(location.hostname.indexOf("cn.")===0||location.pathname.indexOf("/cn/")===0)return;
   document.querySelectorAll("form[data-ktb-lead]").forEach(function(f){
     if(f.dataset.source==="checklist_page") fire("checklist_view",{lang:f.dataset.lang,source_page:location.pathname});
     f.addEventListener("submit",function(e){

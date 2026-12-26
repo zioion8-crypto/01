@@ -380,6 +380,14 @@ const CN_PAGES = [
   { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-23', priority: '0.85' },
   { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-23', priority: '0.85' },
   { path: '/seoul-3d2n-first-timer/', lastmod: '2026-12-26', priority: '0.85' },
+  { path: '/seoul-5d4n-family-kids/', lastmod: '2026-12-27', priority: '0.85' },
+  { path: '/seoul-4d3n-food-map/', lastmod: '2026-12-27', priority: '0.85' },
+  { path: '/seoul-seongsu-1day-guide/', lastmod: '2026-12-27', priority: '0.85' },
+  { path: '/seoul-solo-travel-3days/', lastmod: '2026-12-27', priority: '0.85' },
+  { path: '/busan-3d2n-coastal-guide/', lastmod: '2026-12-27', priority: '0.85' },
+  { path: '/seoul-cherry-blossom-april/', lastmod: '2026-12-27', priority: '0.85' },
+  { path: '/seoul-autumn-foliage-november/', lastmod: '2026-12-27', priority: '0.85' },
+  { path: '/seoul-where-to-stay-5areas/', lastmod: '2026-12-27', priority: '0.85' },
   { path: '/seoul-winter-january/', lastmod: '2026-12-26', priority: '0.85' },
   { path: '/hub/nearby/cn/', lastmod: '2026-12-11', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/arrival/', lastmod: '2026-12-20', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
@@ -440,7 +448,7 @@ const CN_PAGES = [
   { path: '/tools/day-route/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/order-card/', lastmod: '2026-12-27', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/seoul-transit-map/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/tools/subway-cost-calc/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/subway-cost-calc/', lastmod: '2026-12-27', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-26 (828 P1-B): beyond-seoul 17 provinces hub, zh-Hans canonical here. */
   { path: '/beyond-seoul/', lastmod: '2026-12-26', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
 ];
