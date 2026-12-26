@@ -3,14 +3,14 @@
  * codes/numbers/internal paths are sent — never pasted text, search terms,
  * emails, free-input addresses, filenames, CSV contents, hash list contents,
  * map URLs or clipboard contents.
- * Microsoft Clarity: prepared, global edition only. CLARITY_ID empty means
- * zero clarity.ms requests; CN host / /cn/ path never loads it.
+ * Microsoft Clarity: global edition only (project zz01yoxh4v, 2026-12-26).
+ * CN host / /cn/ path never loads it; inputs/results stay masked.
  * ?qa=1 disables every event. */
 (function () {
   if (window.__ktbAnalytics) return;
   window.__ktbAnalytics = 1;
   var QA = /[?&]qa=1(?:&|$)/.test(location.search);
-  window.__KTB_CLARITY_ID = window.__KTB_CLARITY_ID || '';
+  window.__KTB_CLARITY_ID = window.__KTB_CLARITY_ID || 'zz01yoxh4v';
   var CLARITY_ID = window.__KTB_CLARITY_ID;
   var path = location.pathname;
   var lang = location.hostname.indexOf('cn.') === 0 || path.indexOf('/cn/') === 0 ? 'cn'
