@@ -154,7 +154,7 @@ TEXT["en"] = {
     "q5": "Which stations have lockers?",
     "a5": "Seoul Metro's own stations: 273 stations, 344 banks, 5,657 boxes (Seoul Metro T-Locker page, 27 December 2026). Seoul Station and Hongik Univ. have the most large boxes. A locker on a Korail or Airport Railroad platform belongs to another operator, at another price.",
     "src_h": "Where these numbers come from",
-    "src1": "Seoul Metro, T-Locker (또타라커) page: 273 stations, 344 banks, 5,657 boxes; sizes; the fares in force from 1 December 2026 (3-hour base, each extra 10 minutes, 12–24 h cap); 05:00–24:00 hours.",
+    "src1": "Seoul Metro, T-Locker page (seoulmetro.co.kr): 273 stations, 344 banks, 5,657 boxes; sizes; the fares in force from 1 December 2026 (3-hour base, each extra 10 minutes, 12–24 h cap); 05:00–24:00 hours.",
     "src2": "Seoul Metro press release, 7 September 2026: the QR web page without an app, applied to every locker station in August 2026.",
     "src3": "Seoul Metro locker location data, 30 September 2026: banks of boxes and large boxes per station.",
     "src4": "Operator terms of use (Seoul Metro Engineering): five days, 30 kg, prohibited items, compensation capped at ₩100,000, call centre 06:00–24:00.",
