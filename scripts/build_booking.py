@@ -544,7 +544,7 @@ def build(lang: str) -> str:
             '{stay}'
             '    <ul class="ds-bk-list">\n{cards}\n    </ul>\n'
             '  </section>'.format(n=n, h=esc(T[f"s{n}"]), s=esc(T[f"s{n}s"]),
-                                 cards="\n".join(lis), stay=stay_block if n == 1 else ""))
+                                 cards="\n".join(lis), stay=stay_block if n == 1 else (f'    <p class="ds-bk-alt"><a href="{"https://cn.koreatravelbible.com/beyond-seoul/" if lang=="cn" else ("/beyond-seoul/" if lang=="en" else f"/{lang}/beyond-seoul/")}" style="display:inline-block;min-height:44px;line-height:44px">All 17 provinces by KTX →</a></p>\n' if n == 4 else "")))
 
     jsonld = (
         '{\n'

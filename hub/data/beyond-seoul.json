@@ -1,0 +1,157 @@
+{
+ "updated": "2026-12-28",
+ "fares": [
+  [
+   "Seoul → Busan",
+   "서울→부산",
+   "₩54,400",
+   "2h15–2h45"
+  ],
+  [
+   "Yongsan → GwangjuSongjeong",
+   "용산→광주송정",
+   "₩42,000",
+   "check"
+  ],
+  [
+   "Seoul → Daejeon",
+   "서울→대전",
+   "check",
+   "check"
+  ],
+  [
+   "Seoul → Dongdaegu",
+   "서울→동대구",
+   "check",
+   "check"
+  ],
+  [
+   "Seoul → Gangneung",
+   "서울→강릉",
+   "check",
+   "check"
+  ],
+  [
+   "Seoul → Jeonju",
+   "서울→전주",
+   "check",
+   "check"
+  ],
+  [
+   "Seoul → Yeosu EXPO",
+   "서울→여수EXPO",
+   "check",
+   "check"
+  ],
+  [
+   "Suseo → Busan",
+   "수서→부산",
+   "check",
+   "check"
+  ]
+ ],
+ "provinces": [
+  [
+   "Seoul",
+   "서울",
+   "Seoul · Yongsan · Suseo",
+   "ktx"
+  ],
+  [
+   "Busan",
+   "부산",
+   "Busan",
+   "ktx"
+  ],
+  [
+   "Daegu",
+   "대구",
+   "Dongdaegu",
+   "ktx"
+  ],
+  [
+   "Incheon",
+   "인천",
+   "Incheon Airport (AREX)",
+   "noktx"
+  ],
+  [
+   "Gwangju",
+   "광주",
+   "GwangjuSongjeong",
+   "ktx"
+  ],
+  [
+   "Daejeon",
+   "대전",
+   "Daejeon",
+   "ktx"
+  ],
+  [
+   "Ulsan",
+   "울산",
+   "Ulsan (Tongdosa)",
+   "ktx"
+  ],
+  [
+   "Sejong",
+   "세종",
+   "Osong / Jochiwon nearby",
+   "near"
+  ],
+  [
+   "Gyeonggi",
+   "경기",
+   "Suwon · Gwangmyeong",
+   "ktx"
+  ],
+  [
+   "Gangwon",
+   "강원",
+   "Gangneung (KTX-Eum)",
+   "ktx"
+  ],
+  [
+   "Chungbuk",
+   "충북",
+   "Osong · Cheongju",
+   "ktx"
+  ],
+  [
+   "Chungnam",
+   "충남",
+   "Cheonan-Asan",
+   "ktx"
+  ],
+  [
+   "Jeonbuk",
+   "전북",
+   "Jeonju · Iksan",
+   "ktx"
+  ],
+  [
+   "Jeonnam",
+   "전남",
+   "Suncheon · Yeosu EXPO",
+   "ktx"
+  ],
+  [
+   "Gyeongbuk",
+   "경북",
+   "Pohang · Gyeongju (Singyeongju)",
+   "ktx"
+  ],
+  [
+   "Gyeongnam",
+   "경남",
+   "Changwon Jungang · Jinju",
+   "ktx"
+  ],
+  [
+   "Jeju",
+   "제주",
+   "flight / ferry",
+   "noRail"
+  ]
+ ]
+}
