@@ -191,6 +191,19 @@ Sunday 27: seven places close (#1, #10, #38, #39, #49, #53, #102); 1 January:
 four street-level anchors #23, #29, #52, #76 keep their weekly date). The
 Christmas Day row retired after its 25 December end date.
 
+Also on 26 December the KDCA notice of 24 December was updated: its attachment
+is now the Q1 2027 list (file 270101, posted 26 December), so the five editions'
+KDCA notice no longer says the general Quarantine Inspection Area list is not
+yet published (P3-ALERT-KDCA-ATTACH-STALE). The notice carries the published
+counts — Asia & Middle East 42, Africa 54, the Americas & Oceania 57, Europe 18
+countries and territories (171) — and the Q-CODE rule the notice states. The
+same day the P1 got its own guard: each DAY_COPY edition names the day its
+words were written for in a `for` field, and day_copy_guard() refuses the build
+(exit 1) when that date is not the stamp date and the hub/data/today-alerts.json
+meta.updated date — the check alerts_data_guard() could not make, because the
+data file had already moved to 26 December while DAY_COPY still told the
+Christmas Day story.
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
     python3 scripts/build_alerts_pages.py --check-fresh  # exit 3 if the page is not stamped today
@@ -2528,7 +2541,7 @@ def _day_row(rows, name, col=0):
     raise KeyError('no row named %r' % name)
 
 
-DAY_COPY = {'en': {'calm': True,
+DAY_COPY = {'en': {'for': '2026-12-26', 'calm': True,
         'title': 'Saturday 26 December: no closures; Gwangalli drone show',
         'desc': 'No place of the checked 109 closes today, Saturday 26 December. Jinju-jip is back 10:00–19:00; Gwangalli drone show 19:00 and 21:00. Seoul: clear, −6/−13 °C.',
         'h1': 'Seoul, {en_day}: nobody closes, and the Gwangalli drone show flies tonight',
@@ -2672,7 +2685,7 @@ DAY_COPY = {'en': {'calm': True,
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   'the Seoul forecast for today: clear, −6 °C high and −13 °C low, 0% chance of precipitation'])]},
- 'ja': {'calm': True,
+ 'ja': {'for': '2026-12-26', 'calm': True,
         'title': '本日休みなし：広安里ドローンショー19:00・21:00',
         'desc': '確認済み109か所のうち本日12月26日（土）の休みはありません。晋州家は10:00〜19:00で営業再開、広安里のドローンショーは19:00・21:00。ソウルは晴れ、−6/−13℃。',
         'h1': '{cjk_day}ソウル：本日休みなし、広安里のドローンショーは今夜',
@@ -2737,7 +2750,7 @@ DAY_COPY = {'en': {'calm': True,
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   '本日のソウル予報：晴れ、最高−6℃・最低−13℃、降水確率0%'])]},
- 'tw': {'calm': True,
+ 'tw': {'for': '2026-12-26', 'calm': True,
         'title': '週六 12/26：無公休・廣安里無人機秀今晚',
         'desc': '已核對的 109 處今天（12 月 26 日週六）沒有公休，全部開放。晉州家恢復 10:00–19:00 營業，廣安里無人機秀今晚 19:00、21:00。首爾晴，−6/−13°C。',
         'h1': '{cjk_day}首爾：今天沒有公休，廣安里無人機秀今晚登場',
@@ -2794,7 +2807,7 @@ DAY_COPY = {'en': {'calm': True,
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   '今日首爾預報：晴，最高 −6°C・最低 −13°C，整天降水機率 0%'])]},
- 'cn': {'calm': True,
+ 'cn': {'for': '2026-12-26', 'calm': True,
         'title': '周六 12/26：无公休・广安里无人机秀今晚',
         'desc': '已核对的 109 处今天（12 月 26 日周六）没有公休，全部开放。晋州家恢复 10:00–19:00 营业，广安里无人机秀今晚 19:00、21:00。首尔晴，−6/−13°C。',
         'h1': '{cjk_day}首尔：今天没有公休，广安里无人机秀今晚登场',
@@ -2851,7 +2864,7 @@ DAY_COPY = {'en': {'calm': True,
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   '今日首尔预报：晴，最高 −6°C・最低 −13°C，整天降水概率 0%'])]},
- 'es': {'calm': True,
+ 'es': {'for': '2026-12-26', 'calm': True,
         'title': 'Sábado 26: no cierra ninguno; drones de Gwangalli',
         'desc': 'Ninguno de los 109 comprobados cierra hoy, sábado 26 de diciembre. Jinju-jip vuelve 10:00–19:00; drones de Gwangalli 19:00 y 21:00. Seúl: despejado, −6/−13 °C.',
         'h1': 'Seúl, {es_day}: hoy no cierra nadie y vuelan los drones de Gwangalli',
@@ -3099,15 +3112,19 @@ for _lang, _pair in EAC_NOTICE.items():
     PAGES[_lang]['eac_h'], PAGES[_lang]['eac_b'] = _pair
 
 # ---------------------------------------------------------------- 2026-12-25 (800)
-# Seoul New Year's Eve bell transport plan + KDCA Q1 2027 strict quarantine
-# areas, five editions. Delete after 2027-01-01 (bell) / when KDCA publishes
-# the Q1 general list and the notice is folded into the entry guidance.
+# Seoul New Year's Eve bell transport plan + KDCA Q1 2027 quarantine areas,
+# five editions. Delete after 2027-01-01 (bell) / when the notice is folded
+# into the entry guidance. Updated 2026-12-26: the KDCA notice's attachment is
+# now the Q1 2027 edition (file 270101, posted 26 December) — the general
+# Quarantine Inspection Area list is published: Asia & Middle East 42, Africa
+# 54, the Americas & Oceania 57, Europe 18 (171). The earlier "not yet
+# published" caveat came out (P3-ALERT-KDCA-ATTACH-STALE).
 NOTICES_800 = {
-    'en': ("New Year's Eve bell, 31 Dec – 1 Jan: roads closed, last trains to 02:00", "Seoul's official Bosingak bell plan (checked 2026-12-25, seoul.go.kr): the ceremony runs 23:15 on 31 December to 00:25 on 1 January (70 minutes, 33 strikes). Roads around Jongno, Cheonggyecheon-ro and Ujeongguk-ro are fully closed 18:00 on 31 December to 07:00 on 1 January. Subway lines 1–9 (Seoul Metro sections), the Ui–Sinseol and Sillim lines run last trains extended from 01:00 to 02:00 (99 extra trains, every 10–30 minutes); the 02:00 last train is the arrival time at the terminus, so check your station's own last train in the Ttota app or TOPIS. Jonggak station is non-stop with entrances controlled from 23:00 until the event ends — use Anguk, Jongno 3-ga, Euljiro 1-ga or Gwanghwamun instead (extra safety staff at 12 stations). Buses: 56 routes detour, 25 stops close, and 44 routes extend last buses to 02:00. Ttareungi bike docks: 15 close 09:00 on 31 December to 09:00 on 1 January; shared e-scooters from 7 operators pause 18:00 on 31 December to 09:00 on 1 January; parking enforcement runs 19:00 on 31 December to 01:00 on 1 January. On line 8, Guri City Corporation's extended trains (announced 24 December) leave Jangja Lake Park at 25:01 and 25:35, Guri at 25:04 and 25:38, and Donggureung at 25:06 and 25:40 toward Byeollae. AI-assisted summary checked against the official Seoul notice · Korea Travel Bible", 'Korea quarantine update from 1 January 2027 (KDCA)', "According to the Korea Disease Control and Prevention Agency (KDCA, registered 24 December 2026, travelhealth.kdca.go.kr), South Korea's Q1 2027 Strict Quarantine Inspection Areas change on 1 January 2027: MERS narrows from 14 to 4 areas (Saudi Arabia, UAE, Qatar, and the Xinjiang Uygur Autonomous Region, China); Ebola expands from 13 to 16 countries (adding Somalia, Sudan and Djibouti); and plague, human infection with animal influenza, and Nipah virus infection are lifted. Important gap: the attached general Quarantine Inspection Area list still shows Q4 2026 data (23 December), so the Q1 2027 general list is not yet published and remains unconfirmed. Check the official notice before you fly. AI-assisted summary verified against the public KDCA notice · Korea Travel Bible"),
-    'ja': ('除夜の鐘 12月31日〜1月1日：道路通行止め・終電は02:00まで延長', 'ソウル市の公式交通対策（2026-12-25確認、seoul.go.kr）：式典は12月31日23:15〜1月1日00:25（70分、33回）。鍾路・清渓川路・郵政局路周辺は12月31日18:00〜1月1日07:00全面通行止め。地下鉄1〜9号線（ソウル交通公社区間）・牛耳新設線・新林線は終電を01:00から02:00へ延長（10〜30分間隔、計99回増発）。02:00は終着駅到着基準のため、各駅の終電はTtotaアプリやTOPISで確認してください。鍾閣駅は23:00〜行事終了まで無停車・出入口統制（代替駅：安国・鍾路3街・乙支路入口・光化門、12駅に安全要員増員）。バスは56路線が迂回、25停留所が閉鎖、44路線が終バスを02:00まで延長。Ttareungi15か所は12月31日09:00〜1月1日09:00閉鎖、共有PM7社は12月31日18:00〜1月1日09:00停止、駐停車取締りは12月31日19:00〜1月1日01:00。8号線の九里都市公社延長運転（12月24日発表）は長者湖水公園25:01・25:35、九里25:04・25:38、東九陵25:06・25:40（別内行き）。AI補助で整理し公式発表と照合 · Korea Travel Bible', '韓国・2027年第1四半期 重点検疫管理地域の変更（2027年1月1日施行）', '韓国疾病管理庁（KDCA、2026年12月24日登録、travelhealth.kdca.go.kr）の発表により、2027年1月1日からMERS対象は14か所から4か所（サウジアラビア・UAE・カタール・中国新疆ウイグル自治区）へ縮小、エボラは13か国から16か国（ソマリア・スーダン・ジブチ追加）へ拡大され、ペスト・動物インフルエンザのヒト感染・ニパウイルス感染症は解除されます。未確認の注意点：添付の「一般検疫管理地域」一覧は第4四半期（12月23日）資料のままで、2027年第1四半期の改訂版は未掲載のため未確認です。渡航前に公式案内をご確認ください。AI補助で整理し公的発表と照合 · Korea Travel Bible'),
-    'tw': ('除夕敲鐘 12月31日～1月1日：道路封閉、末班車延至02:00', '首爾市官方交通對策（2026-12-25確認，seoul.go.kr）：儀式於12月31日23:15至1月1日00:25（70分鐘、33響）。鍾路、清溪川路、郵政局路周邊自12月31日18:00至1月1日07:00全面封閉。地鐵1～9號線（首爾交通公社區間）、牛耳新設線、新林線末班車由01:00延至02:00（每10～30分鐘一班，共增開99班）；02:00以抵達終點站為準，各站末班車請在Ttota App或TOPIS確認。鍾閣站23:00至活動結束不停靠並管制出入口，改用安國、鍾路3街、乙支路入口或光化門站（12站增派安全人員）。公車56條路線改道、25站停用、44條路線末班延至02:00。Ttareungi 15處自12月31日09:00至1月1日09:00關閉；7家共享電動滑板車12月31日18:00至1月1日09:00暫停；違停取締12月31日19:00至1月1日01:00。8號線九里都市公社延長班次（12月24日公告）：長者湖水公園25:01、25:35，九里25:04、25:38，東九陵25:06、25:40（往別內）。內容由 AI 輔助整理並對照官方公告 · Korea Travel Bible', '韓國 2027 年第 1 季重點檢疫管理地區更新（2027-01-01 生效）', '依據韓國疾病管理廳（KDCA，2026-12-24 公告，travelhealth.kdca.go.kr），自 2027-01-01 起 MERS 由 14 處縮減為 4 處（沙烏地阿拉伯、阿拉伯聯合大公國、卡達、中國新疆維吾爾自治區）；伊波拉由 13 國增至 16 國（新增索馬利亞、蘇丹、吉布地）；鼠疫、動物流感人類感染及立百病毒感染症解除列管。資訊限制：公告附件中的「一般檢疫管理地區」仍為 2026 年第 4 季（12-23）資料，2027 第 1 季一般名單尚未發布、未確認，出發前請再查官方最新公告。內容由 AI 輔助整理並對照公開來源 · Korea Travel Bible'),
-    'cn': ('除夕敲钟 12月31日～1月1日：道路封闭、末班车延至02:00', '首尔市官方交通对策（2026-12-25确认，seoul.go.kr）：仪式于12月31日23:15至1月1日00:25（70分钟、33响）。钟路、清溪川路、邮政局路周边自12月31日18:00至1月1日07:00全面封闭。地铁1～9号线（首尔交通公社区间）、牛耳新设线、新林线末班车由01:00延至02:00（每10～30分钟一班，共增开99班）；02:00以抵达终点站为准，各站末班车请在Ttota App或TOPIS确认。钟阁站23:00至活动结束不停靠并管制出入口，改用安国、钟路3街、乙支路入口或光化门站（12站增派安全人员）。公交56条线路绕行、25站停用、44条线路末班延至02:00。Ttareungi 15处自12月31日09:00至1月1日09:00关闭；7家共享电动滑板车12月31日18:00至1月1日09:00暂停；违停执法12月31日19:00至1月1日01:00。8号线九里都市公社延长班次（12月24日公告）：长者湖水公园25:01、25:35，九里25:04、25:38，东九陵25:06、25:40（往别内）。AI辅助整理并核对官方公告 · 首尔攻略 / Korea Travel Bible', '韩国2027年第1季度重点检疫管理地区更新（2027-01-01起施行）', '据韩国疾病管理厅（KDCA，2026-12-24发布，travelhealth.kdca.go.kr），自2027-01-01起，中东呼吸综合征（MERS）重点地区由14个缩减至4个（沙特阿拉伯、阿联酋、卡塔尔、中国新疆维吾尔自治区）；埃博拉由13国增至16国（新增索马里、苏丹、吉布提）；鼠疫、动物流感人感染及尼帕病毒感染解除。未确认提示：附件中“一般检疫管理地区”清单仍为2026年第4季度（12-23）旧版，2027年第1季度一般清单尚未发布、未确认，出行前请以官方最新通知为准。AI辅助整理并核对公开公告 · 首尔攻略 / Korea Travel Bible'),
-    'es': ('Campana de Nochevieja, 31 dic – 1 ene: calles cerradas y últimos trenes hasta las 02:00', 'Plan oficial de Seúl (comprobado el 2026-12-25, seoul.go.kr): la ceremonia es de 23:15 del 31 de diciembre a 00:25 del 1 de enero (70 minutos, 33 toques). Las calles Jongno, Cheonggyecheon-ro y Ujeongguk-ro se cierran por completo de 18:00 del 31 de diciembre a 07:00 del 1 de enero. Las líneas 1–9 del metro (tramos de Seoul Metro), Ui–Sinseol y Sillim amplían los últimos trenes de 01:00 a 02:00 (99 trenes extra, cada 10–30 minutos); las 02:00 es la llegada a la terminal, así que comprueba el último tren de tu estación en la app Ttota o en TOPIS. La estación Jonggak no para y controla sus entradas desde las 23:00 hasta el fin del acto: usa Anguk, Jongno 3-ga, Euljiro 1-ga o Gwanghwamun (personal de seguridad extra en 12 estaciones). Buses: 56 rutas se desvían, 25 paradas cierran y 44 rutas amplían el último bus a las 02:00. Ttareungi: 15 estaciones cierran de 09:00 del 31 de diciembre a 09:00 del 1 de enero; los patinetes compartidos de 7 operadores paran de 18:00 del 31 de diciembre a 09:00 del 1 de enero; el control de aparcamiento va de 19:00 del 31 de diciembre a 01:00 del 1 de enero. En la línea 8, los trenes ampliados de Guri City Corporation (anunciados el 24 de diciembre) salen de Jangja Lake Park a las 25:01 y 25:35, de Guri a las 25:04 y 25:38 y de Donggureung a las 25:06 y 25:40 hacia Byeollae. Resumen con ayuda de IA contrastado con el aviso oficial · Korea Travel Bible', 'Actualización de cuarentena de Corea desde el 1 de enero de 2027 (KDCA)', 'Según la Agencia Coreana de Control y Prevención de Enfermedades (KDCA, registrado el 24 de diciembre de 2026, travelhealth.kdca.go.kr), las zonas de inspección estricta de cuarentena del primer trimestre de 2027 cambian el 1 de enero de 2027: MERS se reduce de 14 a 4 zonas (Arabia Saudí, EAU, Catar y la Región Autónoma Uigur de Xinjiang, China); el ébola pasa de 13 a 16 países (se añaden Somalia, Sudán y Yibuti); y se levantan la peste, la infección humana por gripe animal y la infección por el virus Nipah. Limitación importante: la lista adjunta de zonas generales de inspección sigue siendo la del cuarto trimestre de 2026 (23 de diciembre), así que la lista general del primer trimestre de 2027 aún no se ha publicado y queda sin confirmar. Comprueba el aviso oficial antes de volar. Resumen con ayuda de IA contrastado con el aviso público de la KDCA · Korea Travel Bible'),
+    'en': ("New Year's Eve bell, 31 Dec – 1 Jan: roads closed, last trains to 02:00", "Seoul's official Bosingak bell plan (checked 2026-12-25, seoul.go.kr): the ceremony runs 23:15 on 31 December to 00:25 on 1 January (70 minutes, 33 strikes). Roads around Jongno, Cheonggyecheon-ro and Ujeongguk-ro are fully closed 18:00 on 31 December to 07:00 on 1 January. Subway lines 1–9 (Seoul Metro sections), the Ui–Sinseol and Sillim lines run last trains extended from 01:00 to 02:00 (99 extra trains, every 10–30 minutes); the 02:00 last train is the arrival time at the terminus, so check your station's own last train in the Ttota app or TOPIS. Jonggak station is non-stop with entrances controlled from 23:00 until the event ends — use Anguk, Jongno 3-ga, Euljiro 1-ga or Gwanghwamun instead (extra safety staff at 12 stations). Buses: 56 routes detour, 25 stops close, and 44 routes extend last buses to 02:00. Ttareungi bike docks: 15 close 09:00 on 31 December to 09:00 on 1 January; shared e-scooters from 7 operators pause 18:00 on 31 December to 09:00 on 1 January; parking enforcement runs 19:00 on 31 December to 01:00 on 1 January. On line 8, Guri City Corporation's extended trains (announced 24 December) leave Jangja Lake Park at 25:01 and 25:35, Guri at 25:04 and 25:38, and Donggureung at 25:06 and 25:40 toward Byeollae. AI-assisted summary checked against the official Seoul notice · Korea Travel Bible", 'Korea quarantine update from 1 January 2027 (KDCA)', "According to the Korea Disease Control and Prevention Agency (KDCA, notice of 24 December 2026, updated 26 December, travelhealth.kdca.go.kr), South Korea's Q1 2027 Strict Quarantine Inspection Areas change on 1 January 2027: MERS narrows from 14 to 4 areas (Saudi Arabia, UAE, Qatar, and the Xinjiang Uygur Autonomous Region, China); Ebola expands from 13 to 16 countries (adding Somalia, Sudan and Djibouti); and plague, human infection with animal influenza, and Nipah virus infection are lifted. The attached general Quarantine Inspection Area list is now the Q1 2027 edition (file 270101, posted 26 December 2026): Asia & Middle East 42, Africa 54, the Americas & Oceania 57 and Europe 18 countries and territories — 171 in total. A stay in a strict area requires a Q-CODE whatever the symptoms; a general-area traveller files one only with symptoms. Check the official notice before you fly. AI-assisted summary verified against the public KDCA notice · Korea Travel Bible"),
+    'ja': ('除夜の鐘 12月31日〜1月1日：道路通行止め・終電は02:00まで延長', 'ソウル市の公式交通対策（2026-12-25確認、seoul.go.kr）：式典は12月31日23:15〜1月1日00:25（70分、33回）。鍾路・清渓川路・郵政局路周辺は12月31日18:00〜1月1日07:00全面通行止め。地下鉄1〜9号線（ソウル交通公社区間）・牛耳新設線・新林線は終電を01:00から02:00へ延長（10〜30分間隔、計99回増発）。02:00は終着駅到着基準のため、各駅の終電はTtotaアプリやTOPISで確認してください。鍾閣駅は23:00〜行事終了まで無停車・出入口統制（代替駅：安国・鍾路3街・乙支路入口・光化門、12駅に安全要員増員）。バスは56路線が迂回、25停留所が閉鎖、44路線が終バスを02:00まで延長。Ttareungi15か所は12月31日09:00〜1月1日09:00閉鎖、共有PM7社は12月31日18:00〜1月1日09:00停止、駐停車取締りは12月31日19:00〜1月1日01:00。8号線の九里都市公社延長運転（12月24日発表）は長者湖水公園25:01・25:35、九里25:04・25:38、東九陵25:06・25:40（別内行き）。AI補助で整理し公式発表と照合 · Korea Travel Bible', '韓国・2027年第1四半期 重点検疫管理地域の変更（2027年1月1日施行）', '韓国疾病管理庁（KDCA、2026年12月24日登録・12月26日更新、travelhealth.kdca.go.kr）の発表により、2027年1月1日からMERS対象は14か所から4か所（サウジアラビア・UAE・カタール・中国新疆ウイグル自治区）へ縮小、エボラは13か国から16か国（ソマリア・スーダン・ジブチ追加）へ拡大され、ペスト・動物インフルエンザのヒト感染・ニパウイルス感染症は解除されます。添付の「検疫管理地域」一覧は2027年第1四半期版（ファイル270101、2026年12月26日掲載）が公開済みです。アジア・中東42、アフリカ54、米州・オセアニア57、欧州18の計171の国・地域。重点検疫管理地域の滞在・経由者は症状の有無を問わずQ-CODEの提出が義務で、検疫管理地域の滞在・経由者は症状がある場合に提出します。渡航前に公式案内をご確認ください。AI補助で整理し公的発表と照合 · Korea Travel Bible'),
+    'tw': ('除夕敲鐘 12月31日～1月1日：道路封閉、末班車延至02:00', '首爾市官方交通對策（2026-12-25確認，seoul.go.kr）：儀式於12月31日23:15至1月1日00:25（70分鐘、33響）。鍾路、清溪川路、郵政局路周邊自12月31日18:00至1月1日07:00全面封閉。地鐵1～9號線（首爾交通公社區間）、牛耳新設線、新林線末班車由01:00延至02:00（每10～30分鐘一班，共增開99班）；02:00以抵達終點站為準，各站末班車請在Ttota App或TOPIS確認。鍾閣站23:00至活動結束不停靠並管制出入口，改用安國、鍾路3街、乙支路入口或光化門站（12站增派安全人員）。公車56條路線改道、25站停用、44條路線末班延至02:00。Ttareungi 15處自12月31日09:00至1月1日09:00關閉；7家共享電動滑板車12月31日18:00至1月1日09:00暫停；違停取締12月31日19:00至1月1日01:00。8號線九里都市公社延長班次（12月24日公告）：長者湖水公園25:01、25:35，九里25:04、25:38，東九陵25:06、25:40（往別內）。內容由 AI 輔助整理並對照官方公告 · Korea Travel Bible', '韓國 2027 年第 1 季重點檢疫管理地區更新（2027-01-01 生效）', '依據韓國疾病管理廳（KDCA，2026-12-24 公告、12-26 更新，travelhealth.kdca.go.kr），自 2027-01-01 起 MERS 由 14 處縮減為 4 處（沙烏地阿拉伯、阿拉伯聯合大公國、卡達、中國新疆維吾爾自治區）；伊波拉由 13 國增至 16 國（新增索馬利亞、蘇丹、吉布地）；鼠疫、動物流感人類感染及立百病毒感染症解除列管。公告附件的「檢疫管理地區」清單已更新為 2027 年第 1 季版（檔案 270101，2026-12-26 上架）：亞洲・中東 42、非洲 54、美洲・大洋洲 57、歐洲 18，合計 171 個國家與地區。重點檢疫管理地區的停留或過境者，無論有無症狀都須提交 Q-CODE；檢疫管理地區的停留或過境者，出現症狀時才須提交。出發前請再查官方最新公告。內容由 AI 輔助整理並對照公開來源 · Korea Travel Bible'),
+    'cn': ('除夕敲钟 12月31日～1月1日：道路封闭、末班车延至02:00', '首尔市官方交通对策（2026-12-25确认，seoul.go.kr）：仪式于12月31日23:15至1月1日00:25（70分钟、33响）。钟路、清溪川路、邮政局路周边自12月31日18:00至1月1日07:00全面封闭。地铁1～9号线（首尔交通公社区间）、牛耳新设线、新林线末班车由01:00延至02:00（每10～30分钟一班，共增开99班）；02:00以抵达终点站为准，各站末班车请在Ttota App或TOPIS确认。钟阁站23:00至活动结束不停靠并管制出入口，改用安国、钟路3街、乙支路入口或光化门站（12站增派安全人员）。公交56条线路绕行、25站停用、44条线路末班延至02:00。Ttareungi 15处自12月31日09:00至1月1日09:00关闭；7家共享电动滑板车12月31日18:00至1月1日09:00暂停；违停执法12月31日19:00至1月1日01:00。8号线九里都市公社延长班次（12月24日公告）：长者湖水公园25:01、25:35，九里25:04、25:38，东九陵25:06、25:40（往别内）。AI辅助整理并核对官方公告 · 首尔攻略 / Korea Travel Bible', '韩国2027年第1季度重点检疫管理地区更新（2027-01-01起施行）', '据韩国疾病管理厅（KDCA，2026-12-24发布、12-26更新，travelhealth.kdca.go.kr），自2027-01-01起，中东呼吸综合征（MERS）重点地区由14个缩减至4个（沙特阿拉伯、阿联酋、卡塔尔、中国新疆维吾尔自治区）；埃博拉由13国增至16国（新增索马里、苏丹、吉布提）；鼠疫、动物流感人感染及尼帕病毒感染解除。公告附件中的“检疫管理地区”清单已更新为2027年第1季度版（文件270101，2026-12-26上传）：亚洲·中东42、非洲54、美洲·大洋洲57、欧洲18，共171个国家和地区。重点检疫管理地区停留或过境者，无论有无症状均须提交Q-CODE；检疫管理地区停留或过境者，出现症状时须提交。出行前请以官方最新通知为准。AI辅助整理并核对公开公告 · 首尔攻略 / Korea Travel Bible'),
+    'es': ('Campana de Nochevieja, 31 dic – 1 ene: calles cerradas y últimos trenes hasta las 02:00', 'Plan oficial de Seúl (comprobado el 2026-12-25, seoul.go.kr): la ceremonia es de 23:15 del 31 de diciembre a 00:25 del 1 de enero (70 minutos, 33 toques). Las calles Jongno, Cheonggyecheon-ro y Ujeongguk-ro se cierran por completo de 18:00 del 31 de diciembre a 07:00 del 1 de enero. Las líneas 1–9 del metro (tramos de Seoul Metro), Ui–Sinseol y Sillim amplían los últimos trenes de 01:00 a 02:00 (99 trenes extra, cada 10–30 minutos); las 02:00 es la llegada a la terminal, así que comprueba el último tren de tu estación en la app Ttota o en TOPIS. La estación Jonggak no para y controla sus entradas desde las 23:00 hasta el fin del acto: usa Anguk, Jongno 3-ga, Euljiro 1-ga o Gwanghwamun (personal de seguridad extra en 12 estaciones). Buses: 56 rutas se desvían, 25 paradas cierran y 44 rutas amplían el último bus a las 02:00. Ttareungi: 15 estaciones cierran de 09:00 del 31 de diciembre a 09:00 del 1 de enero; los patinetes compartidos de 7 operadores paran de 18:00 del 31 de diciembre a 09:00 del 1 de enero; el control de aparcamiento va de 19:00 del 31 de diciembre a 01:00 del 1 de enero. En la línea 8, los trenes ampliados de Guri City Corporation (anunciados el 24 de diciembre) salen de Jangja Lake Park a las 25:01 y 25:35, de Guri a las 25:04 y 25:38 y de Donggureung a las 25:06 y 25:40 hacia Byeollae. Resumen con ayuda de IA contrastado con el aviso oficial · Korea Travel Bible', 'Actualización de cuarentena de Corea desde el 1 de enero de 2027 (KDCA)', 'Según la Agencia Coreana de Control y Prevención de Enfermedades (KDCA, aviso del 24 de diciembre de 2026, actualizado el 26 de diciembre, travelhealth.kdca.go.kr), las zonas de inspección estricta de cuarentena del primer trimestre de 2027 cambian el 1 de enero de 2027: MERS se reduce de 14 a 4 zonas (Arabia Saudí, EAU, Catar y la Región Autónoma Uigur de Xinjiang, China); el ébola pasa de 13 a 16 países (se añaden Somalia, Sudán y Yibuti); y se levantan la peste, la infección humana por gripe animal y la infección por el virus Nipah. La lista adjunta de zonas generales de inspección ya es la del primer trimestre de 2027 (archivo 270101, publicado el 26 de diciembre de 2026): Asia y Oriente Medio 42, África 54, América y Oceanía 57, Europa 18: 171 países y territorios. Quien estuvo en una zona de inspección estricta presenta el Q-CODE tenga o no síntomas; quien estuvo en una zona general lo presenta solo si tiene síntomas. Comprueba el aviso oficial antes de volar. Resumen con ayuda de IA contrastado con el aviso público de la KDCA · Korea Travel Bible'),
 }
 for _lang, _n in NOTICES_800.items():
     PAGES[_lang]['bell_h'], PAGES[_lang]['bell_b'], PAGES[_lang]['kdca_h'], PAGES[_lang]['kdca_b'] = _n
@@ -3737,6 +3754,46 @@ def alerts_data_guard(day):
     return problems
 
 
+def day_copy_guard(day):
+    """Refuse to build when the day's words were written for another day.
+
+    P1-ALERT-TODAY-1226 (26 December): the 04:22 rollover rebuilt the five pages
+    with a fresh 12-26 stamp while DAY_COPY still carried 25 December's Christmas
+    Day story, and alerts_data_guard() passed because hub/data/today-alerts.json
+    had already been reconciled for the 26th. Each edition now names the day its
+    copy was written for in its own `for` field; the build stops (exit 1) when
+    any edition lacks one, the editions disagree, or the date is not the stamp
+    date and the today-alerts.json meta.updated date.
+    """
+    problems = []
+    stamp = day.isoformat()
+    data_date = None
+    try:
+        with open(DATA, encoding='utf-8') as f:
+            data_date = (json.load(f).get('meta') or {}).get('updated')
+    except (OSError, ValueError):
+        data_date = None  # alerts_data_guard() reports the missing/unparsable file
+    seen = {}
+    for lang in LANGS:
+        copy = DAY_COPY.get(lang)
+        value = copy.get('for') if isinstance(copy, dict) else None
+        value = str(value).strip() if value is not None else ''
+        if not value:
+            problems.append("DAY_COPY['%s'] has no 'for' date — name the day its words were written for" % lang)
+            continue
+        seen[lang] = value
+    for value in sorted(set(seen.values())):
+        langs = ', '.join(l for l in LANGS if seen.get(l) == value)
+        if value != stamp:
+            problems.append("DAY_COPY (%s) is written for %s, not the stamp date %s — rewrite the day's copy before rebuilding" % (langs, value, stamp))
+        if data_date and value != data_date:
+            problems.append("DAY_COPY (%s) is written for %s but hub/data/today-alerts.json meta.updated is %s" % (langs, value, data_date))
+    if len(set(seen.values())) > 1:
+        problems.append('the DAY_COPY editions disagree on their date: '
+                        + ', '.join('%s=%s' % (l, seen[l]) for l in LANGS if l in seen))
+    return problems
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--check', action='store_true',
@@ -3756,6 +3813,14 @@ def main():
             set_stamp(on_disk)
     global STAMP_DATE, STAMP_TIME, RSS_DATE
     STAMP_DATE, STAMP_TIME, RSS_DATE = STAMP['date'], STAMP['time'], STAMP['rss']
+
+    # The day's words must have been written for the day the page is stamped for
+    # (2026-12-26 P1-ALERT-TODAY-1226: the clock moved on, DAY_COPY did not).
+    day_copy_problems = day_copy_guard(datetime.strptime(STAMP['date'], '%Y-%m-%d').date())
+    if day_copy_problems:
+        print('\n'.join('FAIL ' + p for p in day_copy_problems))
+        print('FAIL nothing written: rewrite DAY_COPY for %s before rebuilding' % STAMP['date'])
+        return 1
 
     # The stamp and the facts must belong to the same day (2026-12-16 P1-ALERT-TODAY).
     problems = alerts_data_guard(datetime.strptime(STAMP['date'], '%Y-%m-%d').date())
