@@ -379,6 +379,8 @@ const CN_PAGES = [
   { path: '/alipay-wechat-korea-2026/', lastmod: '2026-12-23', priority: '0.85' },
   { path: '/ktx-korail-booking-2026/', lastmod: '2026-12-23', priority: '0.85' },
   { path: '/seoul-tax-refund-myeongdong-seongsu-2026/', lastmod: '2026-12-23', priority: '0.85' },
+  { path: '/seoul-3d2n-first-timer/', lastmod: '2026-12-26', priority: '0.85' },
+  { path: '/seoul-winter-january/', lastmod: '2026-12-26', priority: '0.85' },
   { path: '/hub/nearby/cn/', lastmod: '2026-12-11', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/arrival/', lastmod: '2026-12-20', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/checklist/', lastmod: '2026-12-12', priority: '0.8', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] }, /* 2098 lead magnet; needs Worker redeploy */
