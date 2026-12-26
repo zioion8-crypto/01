@@ -1,0 +1,339 @@
+{
+ "meta": {
+  "updated": "2026-12-28",
+  "disclaimer_key": "kpop.disclaimer",
+  "rule": "status unverified is never rendered; verified requires official source for address and coordinates"
+ },
+ "places": [
+  {
+   "id": "kpop-kspo-dome",
+   "cat": "venue",
+   "name": {
+    "en": "KSPO Dome (Olympic Gymnastics Arena)",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  },
+  {
+   "id": "kpop-gocheok",
+   "cat": "venue",
+   "name": {
+    "en": "Gocheok Sky Dome",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  },
+  {
+   "id": "kpop-worldcup",
+   "cat": "venue",
+   "name": {
+    "en": "Seoul World Cup Stadium",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  },
+  {
+   "id": "kpop-yes24",
+   "cat": "venue",
+   "name": {
+    "en": "YES24 Live Hall",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  },
+  {
+   "id": "kpop-bluesquare",
+   "cat": "venue",
+   "name": {
+    "en": "Blue Square",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  },
+  {
+   "id": "kpop-inspire",
+   "cat": "venue",
+   "name": {
+    "en": "Inspire Arena (Incheon)",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  },
+  {
+   "id": "kpop-kbs-musicbank",
+   "cat": "music_show",
+   "name": {
+    "en": "KBS Music Bank (Yeouido)",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  },
+  {
+   "id": "kpop-mbc-musiccore",
+   "cat": "music_show",
+   "name": {
+    "en": "MBC Show! Music Core (Sangam)",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  },
+  {
+   "id": "kpop-sbs-inkigayo",
+   "cat": "music_show",
+   "name": {
+    "en": "SBS Inkigayo (Sangam)",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  },
+  {
+   "id": "kpop-mnet-mcountdown",
+   "cat": "music_show",
+   "name": {
+    "en": "Mnet M Countdown (Sangam)",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   },
+   "addrKo": "",
+   "addrEn": "",
+   "lat": null,
+   "lng": null,
+   "maps": {
+    "naver": "",
+    "kakao": "",
+    "google": "",
+    "amap": "",
+    "baidu": ""
+   },
+   "official": "",
+   "source": "",
+   "verifiedDate": "",
+   "status": "unverified",
+   "note": {
+    "en": "",
+    "ja": "",
+    "tw": "",
+    "cn": "",
+    "es": ""
+   }
+  }
+ ]
+}
