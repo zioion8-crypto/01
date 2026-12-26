@@ -12,6 +12,7 @@ reaches GA4 as affiliate_click, and that the new page is reachable from
 """
 import json
 import os
+import re
 import sys
 
 os.environ["LD_LIBRARY_PATH"] = ":".join([
@@ -94,9 +95,15 @@ def main():
         log.append(("cn mirror", r.status if r else None, st))
         assert st["sw"] <= st["cw"] + 1, st
         raw = pg.request.get(CN + "/locker-fit/").text()
+        # 2026-12-26 (2149757): every cn mirror now carries the one shared install
+        # script (/assets/ktb-install.js, which loads the GA4/Clarity analytics);
+        # the mirror itself must still be script-free apart from that external tag.
+        ext = re.findall(r'<script[^>]*src="([^"]+)"', raw)
+        inline = re.findall(r'<script(?![^>]*\bsrc=)', raw)
+        assert not inline, "cn mirror carries an inline script"
+        assert all(x.startswith("/assets/ktb-install.js") for x in ext), ext
         injected = [x for x in pg.evaluate("() => Array.from(document.scripts).map(s => s.src || 'inline')")
-                    if "cloudflareinsights" not in x]
-        assert "<script" not in raw, "cn mirror markup carries a script"
+                    if "cloudflareinsights" not in x and "ktb-install.js" not in x]
         assert not injected, injected
         if shots:
             pg.screenshot(path="/workspace/downloads/live-locker-390-cn-mirror.png", full_page=True)
