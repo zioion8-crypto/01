@@ -2,7 +2,7 @@
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
     "updated": "2026-12-26",
-    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 26 Dec: Saturday 26 December has no regular closure among the checked 109, so all 109 are open — Jinju-jip is back at 10:00–19:00 after Christmas Day (closed tomorrow, Sunday). The Gwangalli drone show flies tonight at 19:00 and 21:00 (1,100 drones, Santa and Friends); the National Museum of Korea opens 09:30–21:00 for its Saturday night opening and MMCA Seoul 10:00–21:00 on the museum's own Saturday hours (the top Kakao match for MMCA is a different place — its 10:30–18:30 is not used). Jongmyo runs general-viewing hours 09:00–17:30 (last entry 16:30), Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00, Taejongdae's shuttle 09:30–17:30. The DDP media-facade extension to 23:00 ends tonight. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 25th. Seoul: clear, −13/−6 °C, no precipitation; Sunday brings a chance of snow. Tomorrow, Sunday 27: seven places close (#1, #10, #38, #39, #49, #53, #102). New Year's Day 1 January: #13, #53, #66, #78 and #81 close. The Christmas Day row retired after its 25 December end date.",
+    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 26 Dec: Saturday 26 December has no regular closure among the checked 109, so all 109 are open — Jinju-jip is back at 10:00–19:00 after Christmas Day (closed tomorrow, Sunday). The Gwangalli drone show flies tonight at 19:00 and 21:00 (1,100 drones, Santa and Friends); the National Museum of Korea opens 09:30–21:00 for its Saturday night opening and MMCA Seoul 10:00–21:00 on the museum's own Saturday hours (the top Kakao match for MMCA is a different place — its 10:30–18:30 is not used). Jongmyo runs general-viewing hours 09:00–17:30 (last entry 16:30), Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00, Taejongdae's shuttle 09:30–17:30. The DDP media-facade extension to 23:00 ends tonight. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 25th. Seoul: clear, −13/−6 °C, no precipitation; Sunday brings a chance of snow. Tomorrow, Sunday 27: seven places close (#1, #10, #38, #39, #49, #53, #102). New Year's Day 1 January: #13, #53, #66, #78 and #81 close. The Christmas Day row retired after its 25 December end date. · 18:55 KST urgent add: Jeju heavy snow warning (KMA special report 12-123, 17:40, eff. 17:30) and Jeju International Airport cancellations (16:00 report: 66 of 504 flights cancelled, 143 of 232 delayed) — the day's top alert.",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-26 04:23 KST"
+    "issueChecked": "2026-12-26 18:55 KST"
   },
   "freshness": {
     "id": "checked",
@@ -53,6 +53,56 @@
     }
   },
   "alerts": [
+    {
+      "id": "jeju-heavy-snow-airport-2026-12-26",
+      "priority": -2,
+      "from": "2026-12-26",
+      "to": "2026-12-28",
+      "href": {
+        "en": "/en/alerts/",
+        "ja": "/ja/alerts/",
+        "tw": "/tw/alerts/",
+        "cn": "/cn/alerts/",
+        "es": "/es/alerts/"
+      },
+      "linkText": {
+        "en": "the full Jeju update",
+        "ja": "済州の詳細",
+        "tw": "濟州最新整理",
+        "cn": "济州最新整理",
+        "es": "la actualización de Jeju"
+      },
+      "when": {
+        "en": "26–28 Dec 2026",
+        "ja": "2026年12月26〜28日",
+        "tw": "2026 年 12 月 26–28 日",
+        "cn": "2026 年 12 月 26–28 日",
+        "es": "26–28 dic 2026"
+      },
+      "brief": {
+        "en": "Jeju heavy snow · 66 of 504 flights cancelled · check your flight",
+        "ja": "済州 大雪・66便欠航 · 出発前に運航確認",
+        "tw": "濟州 大雪・取消 66 班 · 出發前先查航班",
+        "cn": "济州 大雪・取消 66 班 · 出发前先查航班",
+        "es": "Jeju nevada · 66 vuelos cancelados · comprueba tu vuelo"
+      },
+      "title": {
+        "en": "Jeju heavy snow warnings and Jeju Airport cancellations — 26 December, 17:40 KST",
+        "ja": "済州に大雪警報・済州国際空港で欠航 — 12月26日 17:40 KST",
+        "tw": "濟州大雪警報・濟州國際機場航班取消 — 12 月 26 日 17:40 KST",
+        "cn": "济州大雪警报・济州国际机场航班取消 — 12 月 26 日 17:40 KST",
+        "es": "Avisos de nevada intensa en Jeju y cancelaciones en el aeropuerto de Jeju — 26 dic, 17:40 KST"
+      },
+      "text": {
+        "en": "Korea's weather agency (KMA special report 12-123, issued 17:40 on 26 December 2026, effective 17:30) has a heavy snow warning for the Jeju highlands — 24-hour fresh snow 19.7 cm at Sajebi, 19.0 cm at Samgakbong, 18.5 cm at Eorimok and 17.6 cm at Yeongsil — and a heavy snow advisory for Jeju mid-mountain, Seogwipo (south and east) and northern Jeju City (newly issued at 17:30). A strong-wind advisory covers all of Jeju, expected to lift between 09:00 and 12:00 on 27 December; wind and wave alerts for Jeju waters are expected to lift from the afternoon of 28 December into the early hours of the 29th. Snow expected on Sunday 27 December: highlands 5–10 cm, mid-mountain 3–8 cm, coast 1–3 cm. Jeju International Airport (reported at 16:00 on 26 December): the strong-wind and two-way windshear warnings are extended to 08:00 on 27 December; 66 of 504 planned flights (13.1%) are cancelled — 58 domestic and 8 international; 143 of the 232 flights operated by 16:00 (61.6%) were delayed (70 on Gimpo routes); on the three Honam routes (Gwangju, Yeosu, Gunsan) 33 of 44 flights (75%) are cancelled. Road 1100, Road 5.16 and the Hallasan trails are closed. Check your airline and the airport's official channel before you leave for the airport. (KMA weather.go.kr · FNN fnnews.com)",
+        "ja": "韓国気象庁（KMA 特報第12-123号、2026年12月26日17:40発表・17:30基準）は済州道山地に大雪警報を発令中です。24時間の最深新積雪はサジェビ19.7cm、サムガクボン19.0cm、オリモク18.5cm、ヨンシル17.6cm。済州道中山間、西帰浦市（南部・東部）、済州市北部（17:30に新たに発令）には大雪注意報が出ています。済州道全域に強風注意報（12月27日09〜12時に解除の見込み）、済州の海上に風浪警報・注意報（12月28日午後〜29日未明に解除の見込み）が出ています。27日（日）の予想降雪は山地5〜10cm、中山間3〜8cm、海岸1〜3cm。済州国際空港（26日16:00基準の報道）：強風警報と双方向のウインドシア警報は12月27日08:00まで延長。予定504便のうち66便（13.1%＝国内線58・国際線8）が欠航、16時までに運航した232便のうち143便（61.6%）が遅延（金浦線70便）、湖南3路線（光州・麗水・群山）は44便中33便（75%）が欠航しています。1100道路・5・16道路と漢拏山の探勝路は通行止めです。空港へ向かう前に航空会社と空港の公式発表を確認してください。（気象庁 weather.go.kr・FNN fnnews.com）",
+        "tw": "韓國氣象廳（KMA 第 12-123 號特報，2026 年 12 月 26 日 17:40 發布、17:30 為準）對濟州道山地發布大雪警報——24 小時最深新積雪：Sajebi 19.7 公分、Samgakbong 19.0 公分、Eorimok 18.5 公分、Yeongsil 17.6 公分；濟州道中山間、西歸浦市（南部・東部）、濟州市北部（17:30 新增生效）發布大雪注意報。濟州道全境強風注意報（預計 12 月 27 日 09〜12 時解除），濟州海域風浪警報・注意報（預計 12 月 28 日下午至 29 日凌晨解除）。27 日（日）預估降雪：山地 5〜10 公分、中山間 3〜8 公分、海岸 1〜3 公分。濟州國際機場（26 日 16:00 基準報導）：強風警報及雙向風切警報延長至 12 月 27 日 08:00；原定 504 班中 66 班（13.1%，國內線 58・國際線 8）取消，截至 16 時運行的 232 班中 143 班（61.6%）延誤（金浦航線 70 班）；湖南 3 條航線（光州・麗水・群山）44 班中 33 班（75%）取消。1100 道路、5・16 道路及漢拏山步道封閉管制。前往機場前請先向航空公司與機場官方管道確認。（氣象廳 weather.go.kr・FNN fnnews.com）",
+        "cn": "韩国气象厅（KMA 第 12-123 号特报，2026 年 12 月 26 日 17:40 发布、17:30 为准）对济州道山地发布大雪警报——24 小时最深新积雪：Sajebi 19.7 厘米、Samgakbong 19.0 厘米、Eorimok 18.5 厘米、Yeongsil 17.6 厘米；济州道中山间、西归浦市（南部・东部）、济州市北部（17:30 新增生效）发布大雪注意报。济州道全境强风注意报（预计 12 月 27 日 09〜12 时解除），济州海域风浪警报・注意报（预计 12 月 28 日下午至 29 日凌晨解除）。27 日（周日）预计降雪：山地 5〜10 厘米、中山间 3〜8 厘米、海岸 1〜3 厘米。济州国际机场（26 日 16:00 基准报道）：强风警报及双向风切变警报延长至 12 月 27 日 08:00；原定 504 班中 66 班（13.1%，国内线 58・国际线 8）取消，截至 16 时运行的 232 班中 143 班（61.6%）延误（金浦航线 70 班）；湖南 3 条航线（光州・丽水・群山）44 班中 33 班（75%）取消。1100 道路、5・16 道路及汉拏山步道封闭管制。前往机场前请先向航空公司与机场官方渠道确认。（气象厅 weather.go.kr・FNN fnnews.com）",
+        "es": "La agencia meteorológica de Corea (KMA, aviso especial 12-123, emitido el 26 de diciembre de 2026 a las 17:40, con efectos desde las 17:30) mantiene un aviso de nevada intensa para la zona alta de Jeju: nieve nueva en 24 horas de 19,7 cm en Sajebi, 19,0 cm en Samgakbong, 18,5 cm en Eorimok y 17,6 cm en Yeongsil; un aviso de nevada intensa cubre la zona media de Jeju, Seogwipo (sur y este) y el norte de la ciudad de Jeju (emitido a las 17:30). Un aviso de viento fuerte cubre toda la isla, con levantamiento previsto entre las 09:00 y las 12:00 del 27 de diciembre, y las alertas de viento y oleaje para las aguas de Jeju se levantarían desde la tarde del 28 de diciembre hasta la madrugada del 29. Nieve prevista para el domingo 27 de diciembre: zona alta 5–10 cm, zona media 3–8 cm, costa 1–3 cm. Aeropuerto Internacional de Jeju (publicado a las 16:00 del 26 de diciembre): los avisos de viento fuerte y de cizalladura en ambos sentidos se amplían hasta las 08:00 del 27 de diciembre; 66 de los 504 vuelos previstos (13,1 %) están cancelados —58 nacionales y 8 internacionales—; 143 de los 232 vuelos operados hasta las 16:00 (61,6 %) sufrieron retrasos (70 en rutas a Gimpo); en las tres rutas de Honam (Gwangju, Yeosu, Gunsan) hay 33 cancelados de 44 (75 %). La carretera 1100, la carretera 5.16 y los senderos del Hallasan están cerrados. Consulta con tu aerolínea y el canal oficial del aeropuerto antes de salir hacia el aeropuerto. (KMA weather.go.kr · FNN fnnews.com)"
+      },
+      "source": "KMA special report 12-123 (weather.go.kr, issued 2026-12-26 17:40 KST, effective 17:30): heavy snow warning Jeju highlands (24h fresh snow Sajebi 19.7 cm, Samgakbong 19.0 cm, Eorimok 18.5 cm, Yeongsil 17.6 cm), heavy snow advisory Jeju mid-mountain/Seogwipo/northern Jeju City, strong-wind advisory all Jeju (lift expected 27 Dec 09:00–12:00), wind/wave alerts Jeju waters (lift expected 28 Dec afternoon – 29 Dec early hours), 27 Dec snowfall 5–10/3–8/1–3 cm. Jeju International Airport via KAC/MOLIT report of 2026-12-26 16:00 (fnnews.com/news/202612261641175078): strong-wind and two-way windshear warnings extended to 27 Dec 08:00, 66/504 flights cancelled (13.1%; domestic 58, international 8), 143/232 operated by 16:00 delayed (61.6%; 70 Gimpo routes), 33/44 Honam routes cancelled (Gwangju/Yeosu/Gunsan, 75%), Road 1100 / Road 5.16 / Hallasan trails closed. Numbers taken from the 18:54 KST chairman briefing; no further figures added.",
+      "spotNo": null
+    },
     {
       "id": "eac-portal-maintenance-2026-12-16",
       "priority": -1,

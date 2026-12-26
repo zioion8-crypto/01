@@ -204,6 +204,17 @@ meta.updated date — the check alerts_data_guard() could not make, because the
 data file had already moved to 26 December while DAY_COPY still told the
 Christmas Day story.
 
+Also on 26 December, at 18:54 KST, the chairman asked for the day's urgent Jeju item:
+the KMA heavy snow warning for the Jeju highlands (special report 12-123, issued
+17:40, effective 17:30) and the Jeju International Airport cancellations (16:00
+report: 66 of 504 flights cancelled, 143 of 232 delayed, 33 of 44 on the three
+Honam routes; strong-wind and windshear warnings extended to 08:00 on 27 December;
+Road 1100, Road 5·16 and the Hallasan trails closed). It is the first block of the
+five editions (JEJU_NOTICES, wired into PAGES after DAY_COPY), the two sources are
+prepended to each edition's src list (JEJU_SRC), and the same facts lead
+hub/data/today-alerts.json as priority -2 so the home line and the feed carry
+them too. Delete or refresh it when the warnings lift.
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
     python3 scripts/build_alerts_pages.py --check-fresh  # exit 3 if the page is not stamped today
@@ -3131,6 +3142,95 @@ for _lang, _n in NOTICES_800.items():
     PAGES[_lang]['bell_h'], PAGES[_lang]['bell_b'], PAGES[_lang]['kdca_h'], PAGES[_lang]['kdca_b'] = _n
 
 
+# ---------------------------------------------------------------- 2026-12-26 18:54
+# Jeju heavy snow warnings + Jeju International Airport cancellations, added at the
+# chairman's 18:54 KST instruction as the top item of the five editions. Figures are
+# the ones supplied and frozen as of the KMA report (special report 12-123, issued
+# 17:40, effective 17:30) and the airport report (16:00); no further numbers added.
+# Strong wind is expected to lift 27 Dec 09:00–12:00 and the sea warnings from the
+# afternoon of 28 Dec into the early hours of the 29th — refresh or delete then.
+JEJU_NOTICES = {
+    'en': ("Jeju heavy snow and flight cancellations — updated 26 December, 17:40 KST", [
+        ("Heavy snow warning and advisories (KMA, 17:40)",
+         "Korea's weather agency (KMA special report 12-123, issued 17:40 on 26 December 2026, effective 17:30) has a heavy snow warning for the Jeju highlands — 24-hour fresh snow of 19.7 cm at Sajebi, 19.0 cm at Samgakbong, 18.5 cm at Eorimok and 17.6 cm at Yeongsil. A heavy snow advisory covers Jeju mid-mountain, Seogwipo (south and east) and northern Jeju City (newly issued at 17:30). A strong-wind advisory covers all of Jeju, expected to lift between 09:00 and 12:00 on 27 December, and wind and wave alerts are in force for Jeju waters, expected to lift from the afternoon of 28 December into the early hours of the 29th."),
+        ("Snow expected on Sunday 27 December",
+         "Highlands 5–10 cm, mid-mountain 3–8 cm, coast 1–3 cm."),
+        ("Jeju International Airport, reported 16:00 on 26 December",
+         "KAC and the Ministry of Land, Infrastructure and Transport: the strong-wind warning and the two-way windshear warning are extended to 08:00 on 27 December; 66 of 504 planned flights (13.1%) are cancelled — 58 domestic and 8 international — and 143 of the 232 flights operated by 16:00 (61.6%) were delayed, 70 of them on Gimpo routes; on the three Honam routes (Gwangju, Yeosu, Gunsan) 33 of 44 flights (75%) are cancelled."),
+        ("Closed roads, and before you go",
+         "Road 1100, Road 5·16 and the Hallasan trails are closed. Check your airline and the airport's official channel before you leave for the airport. Sources: KMA weather.go.kr · FNN fnnews.com."),
+    ]),
+    'ja': ("済州に大雪警報・済州国際空港で欠航 — 12月26日 17:40 KST 更新", [
+        ("大雪警報・注意報（気象庁 17:40）",
+         "韓国気象庁（KMA 特報第12-123号、2026年12月26日17:40発表・17:30基準）は済州道山地に大雪警報を発令中です。24時間の最深新積雪はサジェビ19.7cm、サムガクボン19.0cm、オリモク18.5cm、ヨンシル17.6cm。済州道中山間、西帰浦市（南部・東部）、済州市北部（17:30に新たに発令）には大雪注意報が出ています。済州道全域に強風注意報（12月27日09〜12時に解除の見込み）、済州の海上に風浪警報・注意報（12月28日午後〜29日未明に解除の見込み）が出ています。"),
+        ("27日（日）の予想降雪",
+         "山地5〜10cm、中山間3〜8cm、海岸1〜3cm。"),
+        ("済州国際空港（26日16:00基準の報道）",
+         "韓国空港公社・国土交通部：強風警報と双方向のウインドシア警報は12月27日08:00まで延長。予定504便のうち66便（13.1%＝国内線58・国際線8）が欠航、16時までに運航した232便のうち143便（61.6%）が遅延（金浦線70便）、湖南3路線（光州・麗水・群山）は44便中33便（75%）が欠航しています。"),
+        ("通行止め・出発前の確認",
+         "1100道路・5・16道路と漢拏山の探勝路は通行止めです。空港へ向かう前に航空会社と空港の公式発表を確認してください。出典：気象庁 weather.go.kr・FNN fnnews.com。"),
+    ]),
+    'tw': ("濟州大雪警報・濟州國際機場航班取消 — 12 月 26 日 17:40 KST 更新", [
+        ("大雪警報・注意報（氣象廳 17:40）",
+         "韓國氣象廳（KMA 第 12-123 號特報，2026 年 12 月 26 日 17:40 發布、17:30 為準）對濟州道山地發布大雪警報——24 小時最深新積雪：Sajebi 19.7 公分、Samgakbong 19.0 公分、Eorimok 18.5 公分、Yeongsil 17.6 公分。濟州道中山間、西歸浦市（南部・東部）、濟州市北部（17:30 新增生效）發布大雪注意報。濟州道全境強風注意報（預計 12 月 27 日 09〜12 時解除），濟州海域風浪警報・注意報（預計 12 月 28 日下午至 29 日凌晨解除）。"),
+        ("27 日（日）預估降雪",
+         "山地 5〜10 公分、中山間 3〜8 公分、海岸 1〜3 公分。"),
+        ("濟州國際機場（26 日 16:00 基準報導）",
+         "韓國空港公社・國土交通部：強風警報及雙向風切警報延長至 12 月 27 日 08:00；原定 504 班中 66 班（13.1%，國內線 58・國際線 8）取消，截至 16 時運行的 232 班中 143 班（61.6%）延誤（金浦航線 70 班）；湖南 3 條航線（光州・麗水・群山）44 班中 33 班（75%）取消。"),
+        ("封閉路段・出發前確認",
+         "1100 道路、5・16 道路及漢拏山步道封閉管制。前往機場前請先向航空公司與機場官方管道確認。來源：氣象廳 weather.go.kr・FNN fnnews.com。"),
+    ]),
+    'cn': ("济州大雪警报・济州国际机场航班取消 — 12 月 26 日 17:40 KST 更新", [
+        ("大雪警报・注意报（气象厅 17:40）",
+         "韩国气象厅（KMA 第 12-123 号特报，2026 年 12 月 26 日 17:40 发布、17:30 为准）对济州道山地发布大雪警报——24 小时最深新积雪：Sajebi 19.7 厘米、Samgakbong 19.0 厘米、Eorimok 18.5 厘米、Yeongsil 17.6 厘米。济州道中山间、西归浦市（南部・东部）、济州市北部（17:30 新增生效）发布大雪注意报。济州道全境强风注意报（预计 12 月 27 日 09〜12 时解除），济州海域风浪警报・注意报（预计 12 月 28 日下午至 29 日凌晨解除）。"),
+        ("27 日（周日）预计降雪",
+         "山地 5〜10 厘米、中山间 3〜8 厘米、海岸 1〜3 厘米。"),
+        ("济州国际机场（26 日 16:00 基准报道）",
+         "韩国机场公社・国土交通部：强风警报及双向风切变警报延长至 12 月 27 日 08:00；原定 504 班中 66 班（13.1%，国内线 58・国际线 8）取消，截至 16 时运行的 232 班中 143 班（61.6%）延误（金浦航线 70 班）；湖南 3 条航线（光州・丽水・群山）44 班中 33 班（75%）取消。"),
+        ("封闭路段・出发前确认",
+         "1100 道路、5・16 道路及汉拏山步道封闭管制。前往机场前请先向航空公司与机场官方渠道确认。来源：气象厅 weather.go.kr・FNN fnnews.com。"),
+    ]),
+    'es': ("Jeju: nevada intensa y vuelos cancelados — actualizado 26 dic, 17:40 KST", [
+        ("Avisos de nevada (KMA, 17:40)",
+         "La agencia meteorológica de Corea (KMA, aviso especial 12-123, emitido el 26 de diciembre de 2026 a las 17:40, con efectos desde las 17:30) mantiene un aviso de nevada intensa para la zona alta de Jeju: nieve nueva en 24 horas de 19,7 cm en Sajebi, 19,0 cm en Samgakbong, 18,5 cm en Eorimok y 17,6 cm en Yeongsil. Un aviso de nevada intensa cubre la zona media de Jeju, Seogwipo (sur y este) y el norte de la ciudad de Jeju (emitido a las 17:30). Un aviso de viento fuerte cubre toda la isla, con levantamiento previsto entre las 09:00 y las 12:00 del 27 de diciembre, y hay alertas de viento y oleaje para las aguas de Jeju, con levantamiento previsto desde la tarde del 28 de diciembre hasta la madrugada del 29."),
+        ("Nieve prevista para el domingo 27 de diciembre",
+         "Zona alta 5–10 cm, zona media 3–8 cm, costa 1–3 cm."),
+        ("Aeropuerto Internacional de Jeju (publicado a las 16:00 del 26 de diciembre)",
+         "KAC y el Ministerio de Tierra, Infraestructura y Transporte: el aviso de viento fuerte y el de cizalladura del viento en ambos sentidos se amplían hasta las 08:00 del 27 de diciembre; 66 de los 504 vuelos previstos (13,1 %) están cancelados —58 nacionales y 8 internacionales— y 143 de los 232 vuelos operados hasta las 16:00 (61,6 %) sufrieron retrasos, 70 de ellos en rutas a Gimpo; en las tres rutas de Honam (Gwangju, Yeosu, Gunsan) hay 33 cancelados de 44 (75 %)."),
+        ("Cortes y antes de salir",
+         "La carretera 1100, la carretera 5·16 y los senderos del Hallasan están cerrados. Consulta con tu aerolínea y el canal oficial del aeropuerto antes de salir hacia el aeropuerto. Fuentes: KMA weather.go.kr · FNN fnnews.com."),
+    ]),
+}
+for _lang, _pair in JEJU_NOTICES.items():
+    PAGES[_lang]['jeju_h'], PAGES[_lang]['jeju_rows'] = _pair
+
+# The two sources of the Jeju item, first in each edition's "Where this comes from".
+JEJU_SRC = {
+    'en': [('KMA special report', ['{src_short}', 'KMA (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?stn=184',
+                                     'special report 12-123, issued 17:40 on 26 December 2026, effective 17:30 — heavy snow warning for the Jeju highlands (24h fresh snow Sajebi 19.7 cm, Samgakbong 19.0 cm, Eorimok 18.5 cm, Yeongsil 17.6 cm), heavy snow advisory for Jeju mid-mountain, Seogwipo and northern Jeju City, strong-wind advisory across Jeju, wind and wave alerts for Jeju waters, 27 December snowfall forecast']),
+           ('FNN', ['{src_short}', 'FNN', 'https://www.fnnews.com/news/202612261641175078',
+                    'Jeju International Airport report as of 16:00 on 26 December — strong-wind and windshear warnings extended to 08:00 on 27 December, 66 of 504 flights cancelled, 143 of 232 delayed, 33 of 44 on the three Honam routes cancelled, Road 1100 and 5·16 and the Hallasan trails closed'])],
+    'ja': [('気象庁 特報', ['{src_short}', '気象庁 (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?stn=184',
+                              '特報第12-123号、2026年12月26日17:40発表・17:30基準 — 済州道山地に大雪警報（24時間最深新積雪 サジェビ19.7cm・サムガクボン19.0cm・オリモク18.5cm・ヨンシル17.6cm）、済州道中山間・西帰浦市・済州市北部に大雪注意報、済州道全域に強風注意報、済州海上に風浪警報・注意報、27日の予想降雪']),
+           ('FNN', ['{src_short}', 'FNN', 'https://www.fnnews.com/news/202612261641175078',
+                    '済州国際空港の26日16:00基準の報道 — 強風警報・双方向ウインドシア警報を27日08:00まで延長、504便中66便欠航、232便中143便遅延、湖南3路線44便中33便欠航、1100道路・5・16道路・漢拏山探勝路の通行止め'])],
+    'tw': [('氣象廳 特報', ['{src_short}', '氣象廳 (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?stn=184',
+                              '第 12-123 號特報，2026 年 12 月 26 日 17:40 發布、17:30 為準 — 濟州道山地大雪警報（24 小時最深新積雪 Sajebi 19.7 公分・Samgakbong 19.0 公分・Eorimok 18.5 公分・Yeongsil 17.6 公分）、濟州道中山間・西歸浦市・濟州市北部大雪注意報、濟州道全境強風注意報、濟州海域風浪警報・注意報、27 日預估降雪']),
+           ('FNN', ['{src_short}', 'FNN', 'https://www.fnnews.com/news/202612261641175078',
+                    '濟州國際機場 26 日 16:00 基準報導 — 強風警報與雙向風切警報延長至 27 日 08:00、504 班中 66 班取消、232 班中 143 班延誤、湖南 3 條航線 44 班中 33 班取消、1100 道路・5・16 道路・漢拏山步道封閉'])],
+    'cn': [('气象厅 特报', ['{src_short}', '气象厅 (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?stn=184',
+                              '第 12-123 号特报，2026 年 12 月 26 日 17:40 发布、17:30 为准 — 济州道山地大雪警报（24 小时最深新积雪 Sajebi 19.7 厘米・Samgakbong 19.0 厘米・Eorimok 18.5 厘米・Yeongsil 17.6 厘米）、济州道中山间・西归浦市・济州市北部大雪注意报、济州道全境强风注意报、济州海域风浪警报・注意报、27 日预计降雪']),
+           ('FNN', ['{src_short}', 'FNN', 'https://www.fnnews.com/news/202612261641175078',
+                    '济州国际机场 26 日 16:00 基准报道 — 强风警报与双向风切变警报延长至 27 日 08:00、504 班中 66 班取消、232 班中 143 班延误、湖南 3 条航线 44 班中 33 班取消、1100 道路・5・16 道路・汉拏山步道封闭'])],
+    'es': [('Aviso KMA', ['{src_short}', 'KMA (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?stn=184',
+                            'aviso especial 12-123, emitido el 26 de diciembre de 2026 a las 17:40, con efectos desde las 17:30 — aviso de nevada intensa para la zona alta de Jeju (nieve nueva en 24 h: Sajebi 19,7 cm, Samgakbong 19,0 cm, Eorimok 18,5 cm, Yeongsil 17,6 cm), aviso de nevada intensa para la zona media, Seogwipo y el norte de la ciudad de Jeju, aviso de viento fuerte en toda la isla, alertas de viento y oleaje para las aguas de Jeju, previsión de nieve para el 27 de diciembre']),
+           ('FNN', ['{src_short}', 'FNN', 'https://www.fnnews.com/news/202612261641175078',
+                    'informe del Aeropuerto Internacional de Jeju a las 16:00 del 26 de diciembre — avisos de viento fuerte y cizalladura ampliados hasta las 08:00 del 27 de diciembre, 66 de 504 vuelos cancelados, 143 de 232 retrasados, 33 de 44 cancelados en las tres rutas de Honam, carretera 1100 y 5·16 y senderos del Hallasan cerrados'])],
+}
+for _lang, _rows in JEJU_SRC.items():
+    DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
+
+
 # The official portal notice reads '26. 12. 14.(Mon) 21:30 ~ '27. 1. 6.(Wed); all
 # five editions quote one clock. On 21 December (P1-ALERTS-EAC-TIME) a hand patch
 # fixed only the ja/tw/cn HTML back to 21:30 while this source still said 22:30, so
@@ -3176,6 +3276,8 @@ h2{font-size:16.5px;line-height:1.35;margin:0 0 8px;display:flex;gap:8px;align-i
 h2 .n{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;
 background:var(--brand);color:#fff;font-size:11.5px;font-weight:800}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px}
+.urgent .card{border:1.5px solid #f0c9b8;border-left:5px solid var(--hot);background:#fffaf7}
+.urgent h2{color:#8d3413}
 .status{border:1.5px solid #f0d6bd;border-left:5px solid var(--hot);background:#fffdf9;border-radius:14px;padding:12px 13px}
 .badge{display:inline-block;margin:0 0 7px;padding:3px 9px;border-radius:999px;background:var(--hotbg);
 color:#8d3413;font-size:10.8px;font-weight:800;letter-spacing:.04em}
@@ -3341,6 +3443,16 @@ def build_page(lang):
     b.append(f'  <p>{esc(fill(p["sub"]))}</p>')
     b.append('</div></header>')
     b.append('<main class="wrap">')
+    # 2026-12-26 18:54: the day's urgent item — Jeju heavy snow and Jeju Airport
+    # cancellations, above the status box in all five editions.
+    if p.get('jeju_rows'):
+        b.append('<section class="eac urgent">')
+        b.append(f'  <h2>❄️ {esc(p["jeju_h"])}</h2>')
+        b.append('  <div class="card"><ul class="list aff">')
+        for nm, tx in p['jeju_rows']:
+            b.append(f'    <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
+        b.append('  </ul></div>')
+        b.append('</section>')
 
     # status
     b.append('<section class="status%s">' % (' calm' if p.get('calm') else ''))
@@ -3869,7 +3981,9 @@ def main():
                         errs.append(f'{lang}: file on disk differs from the build')
 
     if not args.check:
-        write('alerts/index.html', REDIRECT)
+        # The redirect page carried the shared analytics tag since 781-783; keep it
+        # in the template so a rebuild does not drop it (it did on 26 December).
+        write('alerts/index.html', REDIRECT.replace('</head>', ANALYTICS_TAG + '</head>', 1))
         print('wrote alerts/index.html')
         write('alerts/feed.xml', build_feed(RSS_DATE, STAMP['date']))
         print('wrote alerts/feed.xml')

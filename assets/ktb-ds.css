@@ -668,10 +668,13 @@ body.ds-cards #btnCopy,body.ds-cards #btnSpeak,body.ds-cards #btnClear{font-size
 body.ds-cards #btnClear{border-color:var(--ds-line);color:var(--ds-ink-2)}
 @media(max-width:359px){body.ds-cards .line .ko{font-size:25px}}
 
-/* pickers: a heart sits inside each phrase chip (chip stays a button, heart is its
-   sibling, so no button nests in a button) */
-.ds-pick{position:relative;display:block;min-width:0}
-.ds-pick .chip{width:100%;padding-right:30px;align-items:flex-start}
+/* pickers: a heart sits inside each phrase chip and the 44px play button sits on the
+   same row to its right (chip stays a button, heart and audio are its siblings, so no
+   button nests in a button). 2026-12-26: the audio button was below the chip box */
+.ds-pick{position:relative;display:flex;align-items:stretch;gap:4px;min-width:0}
+.ds-pick .chip{flex:1 1 auto;width:auto;min-width:0;padding-right:30px;align-items:flex-start}
+.ds-pick .ds-audiobtn{flex:0 0 auto;align-self:center}
+.ds-pick .ds-favchip{right:52px}
 .ds-favchip{position:absolute;top:4px;right:4px;display:flex;align-items:center;justify-content:center;
   width:26px;height:26px;padding:0;border:1px solid var(--ds-line);border-radius:50%;background:#fff;
   color:var(--ds-ink-2);cursor:pointer;z-index:1}

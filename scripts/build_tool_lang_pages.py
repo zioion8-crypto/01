@@ -361,7 +361,25 @@ def update_sitemap(text: str) -> str:
 
 # ------------------------------------------------------------------- main
 
+# 2026-12-26 (828 report): the live assets/ktb-analytics.js carries the Microsoft
+# Clarity loader (project zz01yoxh4v, global edition only, CN host and /cn/ path
+# excluded, inputs kept masked).  This script never writes that asset, but a
+# regenerated tree must not go out with a Clarity-less copy of it, so fail fast.
+CLARITY_ASSET = ROOT / "assets" / "ktb-analytics.js"
+CLARITY_PIECES = ("zz01yoxh4v", "data-clarity-mask", "location.hostname.indexOf('cn.') !== 0")
+
+
+def check_clarity_asset() -> None:
+    text = CLARITY_ASSET.read_text(encoding="utf-8") if CLARITY_ASSET.is_file() else ""
+    missing = [piece for piece in CLARITY_PIECES if piece not in text]
+    if missing:
+        raise SystemExit(
+            "assets/ktb-analytics.js lost the live Clarity loader pieces: " + ", ".join(missing)
+        )
+
+
 def planned() -> dict[Path, str]:
+    check_clarity_asset()
     out: dict[Path, str] = {}
     for slug in TOOLS:
         en_path = ROOT / "tools" / slug / "index.html"
