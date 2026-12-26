@@ -468,6 +468,33 @@ def build(lang: str) -> str:
     bar = "".join(bar_parts)
 
     ov = LINK_OVERRIDES.get(lang, {})
+
+    # 828 P1-A: stay check cards inside s1, before the partner cards.
+    ST = BT.STAY[lang]
+    agoda_href = ov.get("tAg", [c[4] for c in CARDS if c[0] == "tAg"][0])
+    tool_prefix = {"en": "", "ja": "/ja", "tw": "/tw", "es": "/es", "cn": ""}[lang]
+    def stay_card(tkey, bkey, extra=""):
+        body = esc(ST[bkey]).replace("\n", "<br>")
+        return ('      <li class="ds-bk-c">\n'
+                f'        <p class="ds-bk-t">{esc(ST[tkey])}</p>\n'
+                f'        <p class="ds-bk-s">{body}</p>\n{extra}      </li>')
+    stay_block = (
+        f'    <h3 class="ds-bk-sec-h" style="font-size:17px;margin-top:18px">{esc(ST["title"])}</h3>\n'
+        '    <ul class="ds-bk-list">\n'
+        + stay_card("c1t", "c1b",
+            '        <p class="ds-bk-alt"><a href="https://safestay.visitkorea.or.kr/usr/mbkinfo/mbkinfo/mbkInfoSelectList.kto?currentMenuSn=16"'
+            f' target="_blank" rel="noopener" style="display:inline-block;min-height:44px;line-height:44px">{esc(ST["safe"])}</a></p>\n')
+        + "\n"
+        + stay_card("c2t", "c2b",
+            f'        <p class="ds-bk-alt"><a href="/hub/speak/" style="display:inline-block;min-height:44px;line-height:44px">{esc(ST["speak"])}</a></p>\n')
+        + "\n"
+        + stay_card("c3t", "c3b",
+            f'        <p class="ds-bk-alt"><a href="{tool_prefix}/tools/night-arrival/" style="display:inline-block;min-height:44px;line-height:44px">{esc(ST["night"])}</a> · '
+            f'<a href="{tool_prefix}/tools/airport-transfer/" style="display:inline-block;min-height:44px;line-height:44px">airport-transfer</a></p>\n'
+            f'        <a class="ds-bk-go" href="{esc(agoda_href)}" target="_blank" rel="sponsored noopener"'
+            f' data-partner="agoda" data-category="hotel" data-lang="{lang}"'
+            f' data-placement="booking-staycheck">{esc(ST["agoda"])}</a>\n')
+        + '\n    </ul>\n')
     secs = []
     for n in (1, 2, 3, 4, 5):
         cards = [c for c in CARDS if c[1] == n]
@@ -514,9 +541,10 @@ def build(lang: str) -> str:
             '  <section class="ds-bk-sec" id="s{n}">\n'
             '    <h2 class="ds-bk-sec-h">{h}</h2>\n'
             '    <p class="ds-bk-sec-s">{s}</p>\n'
+            '{stay}'
             '    <ul class="ds-bk-list">\n{cards}\n    </ul>\n'
             '  </section>'.format(n=n, h=esc(T[f"s{n}"]), s=esc(T[f"s{n}s"]),
-                                 cards="\n".join(lis)))
+                                 cards="\n".join(lis), stay=stay_block if n == 1 else ""))
 
     jsonld = (
         '{\n'
