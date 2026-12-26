@@ -57,7 +57,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://koreatravelbible.com"
 CN = "https://cn.koreatravelbible.com"
-TODAY = "2026-12-21"  # 769: stamp regenerated language pages with the change date, never regress
+import datetime as _dt
+TODAY = _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=9))).date().isoformat()  # 836: dynamic KST date, never hardcode/regress
 
 TOOLS = [
     "airport-transfer", "arrival-checklist", "booking-app-check", "day-route",
@@ -280,6 +281,8 @@ def build_lang_page(source: str, slug: str, lang: str) -> str:
         page = re.sub(
             r'(<meta name="' + name + r'" content=")[^"]*(">)',
             lambda m, v=val: m.group(1) + esc_attr(v) + m.group(2), page, count=1)
+    # 836: LT city FAQ is EN-only; strip section + its FAQPage JSON-LD
+    page = re.sub(r'<section id="lt-city-faq".*?</section>\s*<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "FAQPage".*?</script>\s*', "", page, flags=re.S)
     page, n = re.subn(r"(<h1[^>]*>).*?(</h1>)",
                       lambda m: m.group(1) + esc_attr(h1) + m.group(2),
                       page, count=1, flags=re.S)

@@ -545,6 +545,7 @@ def build_global():
 <link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/locker-fit/">
 <link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/locker-fit/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/locker-fit/">
+<meta name="twitter:card" content="summary">
 <meta property="og:title" content="{t["og"]}">
 <meta property="og:description" content="{t["desc"]}">
 <meta property="og:type" content="website">
@@ -639,6 +640,7 @@ def build_cn():
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/locker-fit/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Korea Travel Bible · 首尔攻略">
+<meta name="twitter:card" content="summary">
 <meta property="og:title" content="{c["og"]}">
 <meta property="og:description" content="S／M／L 尺寸、2026年12月1日起平日3小时₩2,000／3,000／4,000、每10分钟追加与1日上限、24寸放不放得下（2026年12月27日核对）">
 <meta property="og:url" content="https://cn.koreatravelbible.com/locker-fit/">
