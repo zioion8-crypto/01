@@ -1,0 +1,911 @@
+{
+ "generated": "2026-12-26",
+ "voice": "ko-kr female (MAI_01_ko_kr)",
+ "order_card": [
+  {
+   "id": "bibimbap",
+   "g": "dish",
+   "ko": "비빔밥 하나 주세요",
+   "file": "order-card/bibimbap.mp3",
+   "dur": 1.78
+  },
+  {
+   "id": "kimchijjigae",
+   "g": "dish",
+   "ko": "김치찌개 하나 주세요",
+   "file": "order-card/kimchijjigae.mp3",
+   "dur": 1.77
+  },
+  {
+   "id": "doenjang",
+   "g": "dish",
+   "ko": "된장찌개 하나 주세요",
+   "file": "order-card/doenjang.mp3",
+   "dur": 2.0
+  },
+  {
+   "id": "bulgogi",
+   "g": "dish",
+   "ko": "소불고기 하나 주세요",
+   "file": "order-card/bulgogi.mp3",
+   "dur": 2.13
+  },
+  {
+   "id": "samgyeopsal",
+   "g": "dish",
+   "ko": "삼겹살 2인분 주세요",
+   "file": "order-card/samgyeopsal.mp3",
+   "dur": 2.2
+  },
+  {
+   "id": "naengmyeon",
+   "g": "dish",
+   "ko": "물냉면 하나 주세요",
+   "file": "order-card/naengmyeon.mp3",
+   "dur": 1.78
+  },
+  {
+   "id": "kalguksu",
+   "g": "dish",
+   "ko": "칼국수 하나 주세요",
+   "file": "order-card/kalguksu.mp3",
+   "dur": 1.98
+  },
+  {
+   "id": "sundubu",
+   "g": "dish",
+   "ko": "순두부찌개 하나 주세요",
+   "file": "order-card/sundubu.mp3",
+   "dur": 2.26
+  },
+  {
+   "id": "tteokbokki",
+   "g": "dish",
+   "ko": "떡볶이 하나 주세요",
+   "file": "order-card/tteokbokki.mp3",
+   "dur": 1.75
+  },
+  {
+   "id": "gimbap",
+   "g": "dish",
+   "ko": "김밥 하나 주세요",
+   "file": "order-card/gimbap.mp3",
+   "dur": 1.83
+  },
+  {
+   "id": "mandu",
+   "g": "dish",
+   "ko": "군만두 하나 주세요",
+   "file": "order-card/mandu.mp3",
+   "dur": 1.89
+  },
+  {
+   "id": "chicken",
+   "g": "dish",
+   "ko": "후라이드 치킨 하나 주세요",
+   "file": "order-card/chicken.mp3",
+   "dur": 1.97
+  },
+  {
+   "id": "mild",
+   "g": "taste",
+   "ko": "안 맵게 해주세요",
+   "file": "order-card/mild.mp3",
+   "dur": 1.79
+  },
+  {
+   "id": "spicy",
+   "g": "taste",
+   "ko": "아주 맵게 해주세요",
+   "file": "order-card/spicy.mp3",
+   "dur": 2.22
+  },
+  {
+   "id": "nochili",
+   "g": "taste",
+   "ko": "고추 빼주세요",
+   "file": "order-card/nochili.mp3",
+   "dur": 1.54
+  },
+  {
+   "id": "sidesauce",
+   "g": "taste",
+   "ko": "양념은 따로 주세요",
+   "file": "order-card/sidesauce.mp3",
+   "dur": 1.98
+  },
+  {
+   "id": "lesssalt",
+   "g": "taste",
+   "ko": "싱겁게 해주세요",
+   "file": "order-card/lesssalt.mp3",
+   "dur": 1.72
+  },
+  {
+   "id": "nomsg",
+   "g": "taste",
+   "ko": "조미료 안 넣어 주세요",
+   "file": "order-card/nomsg.mp3",
+   "dur": 2.06
+  },
+  {
+   "id": "nopork",
+   "g": "avoid",
+   "ko": "돼지고기 빼주세요",
+   "file": "order-card/nopork.mp3",
+   "dur": 1.78
+  },
+  {
+   "id": "nobeef",
+   "g": "avoid",
+   "ko": "소고기 빼주세요",
+   "file": "order-card/nobeef.mp3",
+   "dur": 1.73
+  },
+  {
+   "id": "noseafood",
+   "g": "avoid",
+   "ko": "해산물 빼주세요",
+   "file": "order-card/noseafood.mp3",
+   "dur": 1.81
+  },
+  {
+   "id": "noshellfish",
+   "g": "avoid",
+   "ko": "조개류 빼주세요",
+   "file": "order-card/noshellfish.mp3",
+   "dur": 1.58
+  },
+  {
+   "id": "noegg",
+   "g": "avoid",
+   "ko": "계란 빼주세요",
+   "file": "order-card/noegg.mp3",
+   "dur": 1.66
+  },
+  {
+   "id": "nodairy",
+   "g": "avoid",
+   "ko": "우유·버터 빼주세요",
+   "file": "order-card/nodairy.mp3",
+   "dur": 2.34
+  },
+  {
+   "id": "nowheat",
+   "g": "avoid",
+   "ko": "밀가루 빼주세요",
+   "file": "order-card/nowheat.mp3",
+   "dur": 1.62
+  },
+  {
+   "id": "nonuts",
+   "g": "avoid",
+   "ko": "견과류 빼주세요",
+   "file": "order-card/nonuts.mp3",
+   "dur": 1.69
+  },
+  {
+   "id": "nosesame",
+   "g": "avoid",
+   "ko": "참깨 빼주세요",
+   "file": "order-card/nosesame.mp3",
+   "dur": 1.5
+  },
+  {
+   "id": "nocilantro",
+   "g": "avoid",
+   "ko": "고수 빼주세요",
+   "file": "order-card/nocilantro.mp3",
+   "dur": 1.9
+  },
+  {
+   "id": "noonion",
+   "g": "avoid",
+   "ko": "양파·마늘 빼주세요",
+   "file": "order-card/noonion.mp3",
+   "dur": 2.1
+  },
+  {
+   "id": "vegetarian",
+   "g": "avoid",
+   "ko": "채식으로 주세요. 고기·해산물·육수 모두 빼주세요",
+   "file": "order-card/vegetarian.mp3",
+   "dur": 5.06
+  },
+  {
+   "id": "alnuts",
+   "g": "allergy",
+   "ko": "견과류 알레르기가 있습니다. 먹으면 위험합니다.",
+   "file": "order-card/alnuts.mp3",
+   "dur": 3.57
+  },
+  {
+   "id": "alpeanut",
+   "g": "allergy",
+   "ko": "땅콩 알레르기가 있습니다. 먹으면 위험합니다.",
+   "file": "order-card/alpeanut.mp3",
+   "dur": 3.43
+  },
+  {
+   "id": "alshell",
+   "g": "allergy",
+   "ko": "조개류 알레르기가 있습니다. 먹으면 위험합니다.",
+   "file": "order-card/alshell.mp3",
+   "dur": 3.47
+  },
+  {
+   "id": "alegg",
+   "g": "allergy",
+   "ko": "계란 알레르기가 있습니다. 먹으면 위험합니다.",
+   "file": "order-card/alegg.mp3",
+   "dur": 3.52
+  },
+  {
+   "id": "almilk",
+   "g": "allergy",
+   "ko": "우유 알레르기가 있습니다. 먹으면 위험합니다.",
+   "file": "order-card/almilk.mp3",
+   "dur": 3.5
+  },
+  {
+   "id": "alwheat",
+   "g": "allergy",
+   "ko": "밀가루(글루텐) 알레르기가 있습니다. 먹으면 위험합니다.",
+   "file": "order-card/alwheat.mp3",
+   "dur": 4.41
+  },
+  {
+   "id": "alsesame",
+   "g": "allergy",
+   "ko": "참깨 알레르기가 있습니다. 먹으면 위험합니다.",
+   "file": "order-card/alsesame.mp3",
+   "dur": 3.57
+  },
+  {
+   "id": "alfish",
+   "g": "allergy",
+   "ko": "생선 알레르기가 있습니다. 먹으면 위험합니다.",
+   "file": "order-card/alfish.mp3",
+   "dur": 3.66
+  },
+  {
+   "id": "water",
+   "g": "extra",
+   "ko": "물 주세요",
+   "file": "order-card/water.mp3",
+   "dur": 1.1
+  },
+  {
+   "id": "refill",
+   "g": "extra",
+   "ko": "반찬 더 주세요",
+   "file": "order-card/refill.mp3",
+   "dur": 1.83
+  },
+  {
+   "id": "noricelist",
+   "g": "extra",
+   "ko": "얼음 빼주세요",
+   "file": "order-card/noricelist.mp3",
+   "dur": 1.6
+  },
+  {
+   "id": "bill",
+   "g": "extra",
+   "ko": "계산서 주세요",
+   "file": "order-card/bill.mp3",
+   "dur": 1.54
+  },
+  {
+   "id": "card",
+   "g": "extra",
+   "ko": "카드로 계산할게요",
+   "file": "order-card/card.mp3",
+   "dur": 1.71
+  },
+  {
+   "id": "togo",
+   "g": "extra",
+   "ko": "포장해 주세요",
+   "file": "order-card/togo.mp3",
+   "dur": 1.38
+  },
+  {
+   "id": "two",
+   "g": "extra",
+   "ko": "두 명이요",
+   "file": "order-card/two.mp3",
+   "dur": 0.91
+  },
+  {
+   "id": "toilet",
+   "g": "extra",
+   "ko": "화장실 어디예요?",
+   "file": "order-card/toilet.mp3",
+   "dur": 1.73
+  },
+  {
+   "id": "taddr",
+   "g": "taxi",
+   "ko": "이 주소로 가 주세요",
+   "file": "order-card/taddr.mp3",
+   "dur": 1.99
+  },
+  {
+   "id": "tstop",
+   "g": "taxi",
+   "ko": "여기서 세워 주세요",
+   "file": "order-card/tstop.mp3",
+   "dur": 1.8
+  },
+  {
+   "id": "ttrunk",
+   "g": "taxi",
+   "ko": "트렁크 좀 열어 주세요",
+   "file": "order-card/ttrunk.mp3",
+   "dur": 2.02
+  },
+  {
+   "id": "tcard",
+   "g": "taxi",
+   "ko": "해외 카드(비자·마스터)로 결제되나요?",
+   "file": "order-card/tcard.mp3",
+   "dur": 3.17
+  },
+  {
+   "id": "ttmoney",
+   "g": "taxi",
+   "ko": "티머니(교통카드)로 결제되나요?",
+   "file": "order-card/ttmoney.mp3",
+   "dur": 2.77
+  },
+  {
+   "id": "ttoll",
+   "g": "taxi",
+   "ko": "고속도로 통행료는 따로 내나요?",
+   "file": "order-card/ttoll.mp3",
+   "dur": 2.69
+  },
+  {
+   "id": "bst_seoul",
+   "g": "busstop",
+   "ko": "이 버스 서울역 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_seoul.mp3",
+   "dur": 3.46
+  },
+  {
+   "id": "bst_myeong",
+   "g": "busstop",
+   "ko": "이 버스 명동 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_myeong.mp3",
+   "dur": 3.42
+  },
+  {
+   "id": "bst_gwang",
+   "g": "busstop",
+   "ko": "이 버스 광화문 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_gwang.mp3",
+   "dur": 3.58
+  },
+  {
+   "id": "bst_gyeong",
+   "g": "busstop",
+   "ko": "이 버스 경복궁 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_gyeong.mp3",
+   "dur": 3.4
+  },
+  {
+   "id": "bst_hong",
+   "g": "busstop",
+   "ko": "이 버스 홍대입구역 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_hong.mp3",
+   "dur": 3.79
+  },
+  {
+   "id": "bst_gangnam",
+   "g": "busstop",
+   "ko": "이 버스 강남역 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_gangnam.mp3",
+   "dur": 3.48
+  },
+  {
+   "id": "bst_ddp",
+   "g": "busstop",
+   "ko": "이 버스 동대문역사문화공원(DDP) 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_ddp.mp3",
+   "dur": 4.74
+  },
+  {
+   "id": "bst_itaewon",
+   "g": "busstop",
+   "ko": "이 버스 이태원 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_itaewon.mp3",
+   "dur": 3.47
+  },
+  {
+   "id": "bst_jamsil",
+   "g": "busstop",
+   "ko": "이 버스 잠실역 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_jamsil.mp3",
+   "dur": 3.56
+  },
+  {
+   "id": "bst_seongsu",
+   "g": "busstop",
+   "ko": "이 버스 성수 가나요? 내릴 때 알려주세요.",
+   "file": "order-card/bst_seongsu.mp3",
+   "dur": 3.57
+  },
+  {
+   "id": "bnext",
+   "g": "bus",
+   "ko": "다음 정류장에서 내릴게요",
+   "file": "order-card/bnext.mp3",
+   "dur": 2.55
+  },
+  {
+   "id": "bhere",
+   "g": "bus",
+   "ko": "여기서 내릴게요",
+   "file": "order-card/bhere.mp3",
+   "dur": 1.74
+  },
+  {
+   "id": "bstops",
+   "g": "bus",
+   "ko": "몇 정거장 남았어요?",
+   "file": "order-card/bstops.mp3",
+   "dur": 2.08
+  },
+  {
+   "id": "bnumber",
+   "g": "bus",
+   "ko": "서울역에 가려면 몇 번 버스를 타야 해요?",
+   "file": "order-card/bnumber.mp3",
+   "dur": 3.33
+  },
+  {
+   "id": "btapoff",
+   "g": "bus",
+   "ko": "내릴 때 카드 다시 태그해야 하나요?",
+   "file": "order-card/btapoff.mp3",
+   "dur": 3.17
+  },
+  {
+   "id": "ucash",
+   "g": "topup",
+   "ko": "교통카드 현금으로 충전해 주세요.",
+   "file": "order-card/ucash.mp3",
+   "dur": 2.9
+  },
+  {
+   "id": "u10",
+   "g": "topup",
+   "ko": "교통카드에 만 원 충전해 주세요.",
+   "file": "order-card/u10.mp3",
+   "dur": 2.86
+  },
+  {
+   "id": "u20",
+   "g": "topup",
+   "ko": "교통카드에 이만 원 충전해 주세요.",
+   "file": "order-card/u20.mp3",
+   "dur": 2.96
+  },
+  {
+   "id": "uatm",
+   "g": "topup",
+   "ko": "가까운 ATM이 어디에 있나요?",
+   "file": "order-card/uatm.mp3",
+   "dur": 2.82
+  },
+  {
+   "id": "ucard",
+   "g": "topup",
+   "ko": "티머니 카드 한 장 주세요.",
+   "file": "order-card/ucard.mp3",
+   "dur": 2.33
+  },
+  {
+   "id": "uhere",
+   "g": "topup",
+   "ko": "여기서 교통카드 충전할 수 있나요?",
+   "file": "order-card/uhere.mp3",
+   "dur": 2.95
+  },
+  {
+   "id": "pdig",
+   "g": "pharm",
+   "ko": "속이 더부룩하고 소화가 안 됩니다. 소화제 주세요.",
+   "file": "order-card/pdig.mp3",
+   "dur": 3.86
+  },
+  {
+   "id": "pcold",
+   "g": "pharm",
+   "ko": "감기 기운이 있고 열이 납니다. 감기약과 해열진통제 주세요.",
+   "file": "order-card/pcold.mp3",
+   "dur": 4.93
+  },
+  {
+   "id": "pperiod",
+   "g": "pharm",
+   "ko": "생리통이 심합니다. 진통제 주세요.",
+   "file": "order-card/pperiod.mp3",
+   "dur": 3.41
+  },
+  {
+   "id": "pallergy",
+   "g": "pharm",
+   "ko": "두드러기가 나고 가렵습니다. 알레르기약 주세요.",
+   "file": "order-card/pallergy.mp3",
+   "dur": 3.59
+  },
+  {
+   "id": "ppain",
+   "g": "pharm",
+   "ko": "어꺠와 허리가 뭉치고 아픕니다. 파스 주세요.",
+   "file": "order-card/ppain.mp3",
+   "dur": 3.94
+  },
+  {
+   "id": "pwound",
+   "g": "pharm",
+   "ko": "상처가 났습니다. 연고와 밴드 주세요.",
+   "file": "order-card/pwound.mp3",
+   "dur": 3.3
+  },
+  {
+   "id": "pnotpreg",
+   "g": "pharmopt",
+   "ko": "임신 중이 아닙니다.",
+   "file": "order-card/pnotpreg.mp3",
+   "dur": 1.81
+  },
+  {
+   "id": "pnodrowsy",
+   "g": "pharmopt",
+   "ko": "졸리지 않는 약으로 주세요.",
+   "file": "order-card/pnodrowsy.mp3",
+   "dur": 2.33
+  },
+  {
+   "id": "pnores",
+   "g": "pharmopt",
+   "ko": "처방전 없이 살 수 있는 약으로 주세요.",
+   "file": "order-card/pnores.mp3",
+   "dur": 2.78
+  },
+  {
+   "id": "bacne",
+   "g": "beauty",
+   "ko": "여드름 패치 주세요.",
+   "file": "order-card/bacne.mp3",
+   "dur": 1.78
+  },
+  {
+   "id": "bcica",
+   "g": "beauty",
+   "ko": "피부가 붉고 예민해졌어요. 시카(진정) 크림 추천해 주세요.",
+   "file": "order-card/bcica.mp3",
+   "dur": 4.85
+  },
+  {
+   "id": "bampoule",
+   "g": "beauty",
+   "ko": "수분 앱플(세럼) 추천해 주세요. 건성 피부입니다.",
+   "file": "order-card/bampoule.mp3",
+   "dur": 3.85
+  },
+  {
+   "id": "bsun",
+   "g": "beauty",
+   "ko": "백탁 없는 선크림 주세요. SPF 50이면 좋습니다.",
+   "file": "order-card/bsun.mp3",
+   "dur": 4.1
+  },
+  {
+   "id": "bmask",
+   "g": "beauty",
+   "ko": "수분 마스크팩 주세요. 10장짜리로 주세요.",
+   "file": "order-card/bmask.mp3",
+   "dur": 3.49
+  },
+  {
+   "id": "btax",
+   "g": "beautyopt",
+   "ko": "세금 환급(Tax Refund) 받을 수 있나요? 여권 여기 있습니다.",
+   "file": "order-card/btax.mp3",
+   "dur": 4.65
+  },
+  {
+   "id": "btester",
+   "g": "beautyopt",
+   "ko": "테스터 써 봐도 되나요?",
+   "file": "order-card/btester.mp3",
+   "dur": 2.09
+  },
+  {
+   "id": "bmini",
+   "g": "beautyopt",
+   "ko": "여행용 미니 사이즈 있나요?",
+   "file": "order-card/bmini.mp3",
+   "dur": 2.86
+  }
+ ],
+ "speak": [
+  {
+   "n": 1,
+   "g": "restaurant",
+   "kr": "이거 하나 주세요.",
+   "file": "speak/01.mp3",
+   "dur": 1.54
+  },
+  {
+   "n": 2,
+   "g": "restaurant",
+   "kr": "메뉴 추천해 주세요.",
+   "file": "speak/02.mp3",
+   "dur": 2.05
+  },
+  {
+   "n": 3,
+   "g": "restaurant",
+   "kr": "이거 맵나요?",
+   "file": "speak/03.mp3",
+   "dur": 1.41
+  },
+  {
+   "n": 4,
+   "g": "restaurant",
+   "kr": "덜 맵게 해 주세요.",
+   "file": "speak/04.mp3",
+   "dur": 2.25
+  },
+  {
+   "n": 5,
+   "g": "restaurant",
+   "kr": "물 주세요.",
+   "file": "speak/05.mp3",
+   "dur": 1.06
+  },
+  {
+   "n": 6,
+   "g": "restaurant",
+   "kr": "계산해 주세요.",
+   "file": "speak/06.mp3",
+   "dur": 1.4
+  },
+  {
+   "n": 7,
+   "g": "restaurant",
+   "kr": "포장 돼요?",
+   "file": "speak/07.mp3",
+   "dur": 1.12
+  },
+  {
+   "n": 8,
+   "g": "allergy",
+   "kr": "이거에 땅콩 들어가요?",
+   "file": "speak/08.mp3",
+   "dur": 2.01
+  },
+  {
+   "n": 9,
+   "g": "allergy",
+   "kr": "저는 견과류 알레르기가 있어요.",
+   "file": "speak/09.mp3",
+   "dur": 3.09
+  },
+  {
+   "n": 10,
+   "g": "allergy",
+   "kr": "저는 새우 알레르기가 있어요.",
+   "file": "speak/10.mp3",
+   "dur": 2.55
+  },
+  {
+   "n": 11,
+   "g": "allergy",
+   "kr": "유제품을 못 먹어요.",
+   "file": "speak/11.mp3",
+   "dur": 2.22
+  },
+  {
+   "n": 12,
+   "g": "allergy",
+   "kr": "저는 글루텐을 못 먹어요.",
+   "file": "speak/12.mp3",
+   "dur": 3.02
+  },
+  {
+   "n": 13,
+   "g": "allergy",
+   "kr": "돼지고기 빼 주세요.",
+   "file": "speak/13.mp3",
+   "dur": 1.81
+  },
+  {
+   "n": 14,
+   "g": "allergy",
+   "kr": "고수 빼 주세요.",
+   "file": "speak/14.mp3",
+   "dur": 2.02
+  },
+  {
+   "n": 15,
+   "g": "allergy",
+   "kr": "채식 메뉴 있어요?",
+   "file": "speak/15.mp3",
+   "dur": 1.67
+  },
+  {
+   "n": 16,
+   "g": "taxi",
+   "kr": "여기로 가 주세요.",
+   "file": "speak/16.mp3",
+   "dur": 1.56
+  },
+  {
+   "n": 17,
+   "g": "taxi",
+   "kr": "카드로 계산할 수 있어요?",
+   "file": "speak/17.mp3",
+   "dur": 2.16
+  },
+  {
+   "n": 18,
+   "g": "taxi",
+   "kr": "미터기 켜 주세요.",
+   "file": "speak/18.mp3",
+   "dur": 1.77
+  },
+  {
+   "n": 19,
+   "g": "taxi",
+   "kr": "여기서 세워 주세요.",
+   "file": "speak/19.mp3",
+   "dur": 1.85
+  },
+  {
+   "n": 20,
+   "g": "taxi",
+   "kr": "짐 좀 도와주실 수 있어요?",
+   "file": "speak/20.mp3",
+   "dur": 2.27
+  },
+  {
+   "n": 21,
+   "g": "hotel",
+   "kr": "체크인 하려고 합니다.",
+   "file": "speak/21.mp3",
+   "dur": 1.88
+  },
+  {
+   "n": 22,
+   "g": "hotel",
+   "kr": "예약은 (이름)으로 했어요.",
+   "file": "speak/22.mp3",
+   "dur": 2.46
+  },
+  {
+   "n": 23,
+   "g": "hotel",
+   "kr": "짐을 맡길 수 있어요?",
+   "file": "speak/23.mp3",
+   "dur": 1.88
+  },
+  {
+   "n": 24,
+   "g": "hotel",
+   "kr": "와이파이 비밀번호가 뭐예요?",
+   "file": "speak/24.mp3",
+   "dur": 2.38
+  },
+  {
+   "n": 25,
+   "g": "hotel",
+   "kr": "온수가 안 나와요.",
+   "file": "speak/25.mp3",
+   "dur": 1.86
+  },
+  {
+   "n": 26,
+   "g": "pharmacy",
+   "kr": "머리가 아파요. 진통제 주세요.",
+   "file": "speak/26.mp3",
+   "dur": 2.82
+  },
+  {
+   "n": 27,
+   "g": "pharmacy",
+   "kr": "배가 아파요.",
+   "file": "speak/27.mp3",
+   "dur": 1.74
+  },
+  {
+   "n": 28,
+   "g": "pharmacy",
+   "kr": "감기약 주세요.",
+   "file": "speak/28.mp3",
+   "dur": 1.44
+  },
+  {
+   "n": 29,
+   "g": "pharmacy",
+   "kr": "이 약은 어떻게 먹어요?",
+   "file": "speak/29.mp3",
+   "dur": 2.44
+  },
+  {
+   "n": 30,
+   "g": "pharmacy",
+   "kr": "처방전 없이 살 수 있어요?",
+   "file": "speak/30.mp3",
+   "dur": 2.41
+  },
+  {
+   "n": 31,
+   "g": "pharmacy",
+   "kr": "가까운 병원이 어디예요?",
+   "file": "speak/31.mp3",
+   "dur": 2.18
+  },
+  {
+   "n": 32,
+   "g": "pay",
+   "kr": "카드 돼요?",
+   "file": "speak/32.mp3",
+   "dur": 1.3
+  },
+  {
+   "n": 33,
+   "g": "pay",
+   "kr": "택스리펀드 돼요?",
+   "file": "speak/33.mp3",
+   "dur": 1.46
+  },
+  {
+   "n": 34,
+   "g": "pay",
+   "kr": "영수증 주세요.",
+   "file": "speak/34.mp3",
+   "dur": 1.42
+  },
+  {
+   "n": 35,
+   "g": "pay",
+   "kr": "이거 얼마예요?",
+   "file": "speak/35.mp3",
+   "dur": 1.66
+  },
+  {
+   "n": 36,
+   "g": "emergency",
+   "kr": "도와주세요.",
+   "file": "speak/36.mp3",
+   "dur": 1.18
+  },
+  {
+   "n": 37,
+   "g": "emergency",
+   "kr": "경찰에 신고해 주세요.",
+   "file": "speak/37.mp3",
+   "dur": 2.07
+  },
+  {
+   "n": 38,
+   "g": "emergency",
+   "kr": "지갑을 잃어버렸어요.",
+   "file": "speak/38.mp3",
+   "dur": 2.38
+  },
+  {
+   "n": 39,
+   "g": "emergency",
+   "kr": "영어 하시는 분 계세요?",
+   "file": "speak/39.mp3",
+   "dur": 2.38
+  }
+ ]
+}

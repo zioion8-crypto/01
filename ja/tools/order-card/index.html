@@ -63,7 +63,10 @@ box-shadow:0 2px 10px rgba(63,107,85,.09)}
 letter-spacing:.1em;text-transform:uppercase;color:var(--brand);font-weight:700;padding-bottom:8px;border-bottom:1px dashed var(--line)}
 .cardbody{min-height:96px;padding:8px 0 4px}
 .cardhead #count{white-space:nowrap}
-.line{padding:7px 0;border-bottom:1px solid #f0f4f2}
+.line{padding:7px 0;border-bottom:1px solid #f0f4f2;position:relative;padding-right:52px}
+.ds-audiobtn{min-width:44px;min-height:44px;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:18px;cursor:pointer;flex:0 0 auto}
+.ds-audiobtn[aria-pressed="true"]{background:#f6ece0;border-color:var(--brand)}
+.line .ds-audiobtn{position:absolute;right:0;top:50%;transform:translateY(-50%)}
 .line:last-child{border-bottom:0}
 .line .ko{font-size:22px;font-weight:800;line-height:1.35;letter-spacing:-.01em;overflow-wrap:anywhere;word-break:keep-all}
 .line .tr{font-size:12.5px;color:var(--ink2);margin-top:2px}
@@ -227,6 +230,7 @@ footer a{color:var(--brand);font-weight:600}
       <button type="button" id="btnSpeak" data-i18n="speak">Play Korean</button>
       <button type="button" id="btnClear" data-i18n="clear">Clear</button>
     </div>
+    <p class="hint" data-i18n="audioHint">Tap 🔊 to hear the Korean — turn the sound on.</p>
     <p class="hint" data-i18n="hint">Copy puts the plain Korean text on your clipboard; play reads it with the phone's Korean voice. No account, nothing leaves the phone.</p>
     <p class="ktb-affline"><span data-i18n="affLine">Before you fly:</span> <a data-ktb-placement="card_footer" href="https://klook.tp.st/6tnZ3KWJ" target="_blank" rel="sponsored noopener" data-i18n="affEsim">eSIM ~$3–5 ↗</a> · <a data-ktb-placement="card_footer" href="https://klook.tp.st/Sk58hvPT" target="_blank" rel="sponsored noopener" data-i18n="affArex">AREX Express ~$8–9 ↗</a> <span class="ktb-affdis" data-i18n="affDis">(affiliate — you pay the same)</span></p>
   </section>
@@ -318,7 +322,7 @@ footer a{color:var(--brand);font-weight:600}
     <a class="nsb-a local" id="nsMap" href="/hub/nearby/">
       <b data-i18n="nsE3">109 checked places — all free</b>
       <span data-i18n="nsE3d">Between meals: 109 places sorted by area, each one opening in Naver Map with hours, prices and how to pay — all free, no pass.</span>
-      <em data-i18n="nsE3r">Naver Map is what 56.2% of foreign visitors use for directions (MCST · Korea Tourism Organization, 2024). 109 of 109 pins verified — 105 re-checked on 2026-12-21 against the operator's own page, the remaining 4 street-level anchors weekly.</em>
+      <em data-i18n="nsE3r">Naver Map is what 56.2% of foreign visitors use for directions (MCST · Korea Tourism Organization, 2024). 109 of 109 pins verified — 105 re-checked on 2026-12-26 against the operator's own page, the remaining 4 street-level anchors weekly.</em>
     </a>
     <p class="nsb-src"><span data-i18n="nsSrc">Sources</span>: <a href="https://www.arex.or.kr" target="_blank" rel="noopener">AREX</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1y5mhwc/" target="_blank" rel="noopener">r/koreatravel 25 Nov 2026</a> · <a href="https://www.reddit.com/r/koreatravel/comments/1xvbfb0/" target="_blank" rel="noopener">r/koreatravel 13 Nov 2026</a></p>
   </section>
@@ -525,7 +529,7 @@ nsE2d:"43 minutes non-stop from Incheon; the counter fare is ₩13,000. Useful i
 nsE2r:"Airport Railroad (AREX) press release, 21 Oct 2026: 79.8% of last year's express riders were foreign visitors. Fare on arex.or.kr. Klook price checked 2026-12-23.",
 nsE3:"109 checked places — all free",
 nsE3d:"Between meals: 109 places sorted by area, each one opening in Naver Map with hours, prices and how to pay — all free, no pass.",
-nsE3r:"Naver Map is what 56.2% of foreign visitors use for directions (MCST · Korea Tourism Organization, 2024). 109 of 109 pins verified — 105 re-checked on 2026-12-21 against the operator's own page, the remaining 4 street-level anchors weekly.",
+nsE3r:"Naver Map is what 56.2% of foreign visitors use for directions (MCST · Korea Tourism Organization, 2024). 109 of 109 pins verified — 105 re-checked on 2026-12-26 against the operator's own page, the remaining 4 street-level anchors weekly.",
 nsSrc:"Sources",
 langLabel:"Interface language",
 legal:"Korea Travel Bible · independent page, not affiliated with any restaurant, operator or government body. No advertising network runs on this page: no ad script, no ad cookie. Google Analytics 4 counts visits anonymously; a site-wide partner-link script (see /privacy.html) reports the clicks on the affiliate links we build by hand (its automatic link switching is off, so no link on the page is rewritten); nothing you type into this tool is stored or sent anywhere. Phrases checked 2026-11-28.",
@@ -581,7 +585,7 @@ nsE2d:"43 minutos sin paradas desde Incheon; en taquilla cuesta ₩13.000. Útil
 nsE2r:"Nota de prensa de Airport Railroad (AREX), 21 oct 2026: el 79,8% de los usuarios del exprés el año pasado fueron extranjeros. Tarifa en arex.or.kr. Precio Klook comprobado el 2026-12-23.",
 nsE3:"109 lugares comprobados — todos gratis",
 nsE3d:"Entre comidas: los 109 lugares abren gratis, por zona, y cada uno se abre en Naver Map con horario, precio y cómo pagar.",
-nsE3r:"Naver Map es la app que usa el 56,2% de los visitantes extranjeros para orientarse (MCST · KTO, 2024). 109 de 109 puntos comprobados: 105 revisados el 2026-12-21 en la página del propio operador y los 4 puntos de calle restantes, cada semana.",
+nsE3r:"Naver Map es la app que usa el 56,2% de los visitantes extranjeros para orientarse (MCST · KTO, 2024). 109 de 109 puntos comprobados: 105 revisados el 2026-12-26 en la página del propio operador y los 4 puntos de calle restantes, cada semana.",
 nsSrc:"Fuentes",
 langLabel:"Idioma de la interfaz",
 legal:"Korea Travel Bible · página independiente, sin relación con ningún restaurante, operador ni organismo público. Esta página no carga ninguna red publicitaria: ni script de anuncios ni cookies de publicidad. Google Analytics 4 cuenta las visitas de forma anónima y un script del sitio mide los clics de los enlaces de afiliado que creamos a mano (la sustitución automática está desactivada, así que no se reescribe ningún enlace) (ver /privacy.html); nada de lo que escribes aquí se guarda ni se envía. Frases revisadas el 2026-11-28.",
@@ -637,7 +641,7 @@ nsE2d:"仁川からノンストップ43分。窓口運賃は₩13,000。帰り�
 nsE2r:"空港鉄道（AREX）お知らせ 2026-10-21：昨年の直通列車利用者の79.8%が外国人。運賃はarex.or.kr。Klook価格 2026-12-23確認。",
 nsE3:"109か所すべて無料（確認済み）",
 nsE3d:"食事の合間に。109か所をエリア順に、各地点はNaver Mapで開きます（営業時間・料金・支払い方まで全部無料）。",
-nsE3r:"道案内にNaver Mapを使う訪韓外国人は56.2%（文化体育観光部・韓国観光公社 2024）。109か所すべて確認済み（109/109）。105か所は2026-12-21に運営者ページで再確認、残り4か所は週1回。",
+nsE3r:"道案内にNaver Mapを使う訪韓外国人は56.2%（文化体育観光部・韓国観光公社 2024）。109か所すべて確認済み（109/109）。105か所は2026-12-26に運営者ページで再確認、残り4か所は週1回。",
 nsSrc:"出典",
 langLabel:"表示言語",
 legal:"Korea Travel Bible · 独立したページで、どの飲食店・事業者・公的機関とも関係ありません。広告ネットワークのスクリプトは読み込みません（広告 Cookie もありません）。訪問数は Google Analytics 4 が匿名で集計し、サイト共通の提携リンクのスクリプトは、手作業で置いたアフィリエイトリンクのクリックを記録します（自動のリンク書き換えは停止しているので、このページのリンクは変わりません。詳細は /privacy.html）。入力した内容は保存も送信もされません。文言確認日 2026-11-28。",
@@ -693,7 +697,7 @@ nsE2d:"仁川出發直達 43 分鐘，窗口票價 ₩13,000。回程班機還�
 nsE2r:"機場鐵道（AREX）新聞稿 2026-10-21：去年直達車乘客 79.8% 是外國旅客。票價見 arex.or.kr。Klook 價格 2026-12-23 核對。",
 nsE3:"109 處全部免費（已核對）",
 nsE3d:"吃飯空檔用：109 處免費全開、依區域排，每個地點都用 Naver Map 打開（營業時間・價格・怎麼付錢）。",
-nsE3r:"用 Naver Map 找路的訪韓外國旅客占 56.2%（文化體育觀光部・韓國觀光公社 2024）。109 處全部核對完成（109/109）：105 處於 2026-12-21 以營運者頁面重新核對，其餘 4 處每週。",
+nsE3r:"用 Naver Map 找路的訪韓外國旅客占 56.2%（文化體育觀光部・韓國觀光公社 2024）。109 處全部核對完成（109/109）：105 處於 2026-12-26 以營運者頁面重新核對，其餘 4 處每週。",
 nsSrc:"出處",
 langLabel:"介面語言",
 legal:"Korea Travel Bible · 獨立頁面，與任何餐廳、業者或政府機關無關。本頁不載入廣告聯播網腳本，也不寫廣告 Cookie。Google Analytics 4 以匿名方式統計瀏覽次數；全站合作連結腳本只記錄我們手動放上的聯盟連結點擊（自動換連結已關閉，頁面上的連結不會被改變；詳見 /privacy.html）；你在這裡輸入的內容不會被儲存或傳送。用語確認日 2026-11-28。",
@@ -749,7 +753,7 @@ nsE2d:"仁川出发直达 43 分钟，窗口票价 ₩13,000。回程航班还�
 nsE2r:"机场铁道（AREX）新闻稿 2026-10-21：去年直达车乘客 79.8% 是外国旅客。票价见 arex.or.kr。Klook 价格 2026-12-23 核对。",
 nsE3:"109 处全部免费（已核对）",
 nsE3d:"吃饭间隙用：109 处免费全开、按区域排，每个地点都用 Naver Map 打开（营业时间・价格・怎么付钱）。",
-nsE3r:"用 Naver Map 找路的访韩外国旅客占 56.2%（文化体育观光部・韩国观光公社 2024）。109 处全部核对完成（109/109）：105 处于 2026-12-21 用运营者页面重新核对，其余 4 处每周。",
+nsE3r:"用 Naver Map 找路的访韩外国旅客占 56.2%（文化体育观光部・韩国观光公社 2024）。109 处全部核对完成（109/109）：105 处于 2026-12-26 用运营者页面重新核对，其余 4 处每周。",
 nsSrc:"出处",
 langLabel:"界面语言",
 legal:"Korea Travel Bible · 独立页面，与任何餐厅、业者或政府机关无关。本页不加载广告联播网脚本，也不写广告 Cookie。Google Analytics 4 以匿名方式统计浏览次数；全站合作链接脚本只记录我们手动放上的联盟链接点击（自动替换已关闭，页面上的链接不会被改变；详见 /privacy.html）；你在这里输入的内容不会被储存或传送。用语确认日 2026-11-28。",
@@ -804,11 +808,11 @@ function t(k){
 }
 
 var EXTRA4={
-  en:{hbK:"109 places · 39 lines · all free",hbT:"Seoul, Busan, Jeju — every place free, no sign-up",hbS:"No pass · no account · the 109-pin map file (.kml) is free too",hbGo:"Open the 109 →",lfPriv:"Privacy Policy",lfTerms:"Terms",lfAbout:"About",lfContact:"Contact",lfAffT:"Affiliate disclosure:",lfAff:"some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.",lfAdsT:"No ad scripts:",lfAds:"this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the",lfPrivL:"Privacy Policy"},
-  ja:{hbK:"109か所 · 韓国語39フレーズ · すべて無料",hbT:"ソウル・釜山・済州 — どの場所もそのまま開けます。登録なし",hbS:"パス不要 · アカウント不要 · 109ピン地図ファイル（.kml）も無料",hbGo:"109か所を開く →",lfPriv:"プライバシーポリシー",lfTerms:"利用規約",lfAbout:"運営について",lfContact:"お問い合わせ",lfAffT:"アフィリエイト表記：",lfAff:"このページの予約リンク（Klook・KKday・Trip.com・GetYourGuide・Creatrip・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに紹介料が入ることがありますが、支払う金額は変わりません。109か所・韓国語39フレーズ・地図ファイルはすべて無料です。",lfAdsT:"広告スクリプトなし：",lfAds:"当サイトは広告配信ネットワークを読み込まず、広告 Cookie も書きません。収益はスポンサー表記のあるアフィリエイトリンクで支えています。詳細は",lfPrivL:"プライバシーポリシー"},
-  tw:{hbK:"109 處 · 39 句韓語 · 全部免費",hbT:"首爾、釜山、濟州 — 每個地方都能直接打開，免註冊",hbS:"免通行證 · 免帳號 · 109 釘點地圖檔（.kml）也免費",hbGo:"打開 109 處 →",lfPriv:"隱私政策",lfTerms:"服務條款",lfAbout:"關於我們",lfContact:"聯絡我們",lfAffT:"聯盟行銷說明：",lfAff:"本頁的預訂連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）為聯盟連結；透過連結預訂時本站可能獲得少量佣金，你支付的價格不變。109 處地點、39 句韓語與地圖檔全部免費。",lfAdsT:"沒有廣告腳本：",lfAds:"本站不載入廣告聯播網、不寫廣告 Cookie；營運靠標示為贊助的聯盟連結。詳見",lfPrivL:"隱私政策"},
-  cn:{hbK:"109 处 · 39 句韩语 · 全部免费",hbT:"首尔、釜山、济州 — 每个地方都能直接打开，免注册",hbS:"免通行证 · 免账号 · 109 钉点地图文件（.kml）也免费",hbGo:"打开 109 处 →",lfPriv:"隐私政策",lfTerms:"服务条款",lfAbout:"关于我们",lfContact:"联系我们",lfAffT:"联盟营销说明：",lfAff:"本页的预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）为联盟链接；通过链接预订时本站可能获得少量佣金，你支付的价格不变。109 处地点、39 句韩语与地图文件全部免费。",lfAdsT:"没有广告脚本：",lfAds:"本站不加载广告联播网、不写广告 Cookie；运营靠标注为赞助的联盟链接。详见",lfPrivL:"隐私政策"},
-  es:{hbK:"109 lugares · 39 frases · todo gratis",hbT:"Seúl, Busan y Jeju — cada lugar se abre completo, sin registro",hbS:"Sin pase · sin cuenta · el archivo de mapa con 109 pines (.kml) también es gratis",hbGo:"Abrir los 109 →",lfPriv:"Política de privacidad",lfTerms:"Términos",lfAbout:"Sobre nosotros",lfContact:"Contacto",lfAffT:"Divulgación de afiliados:",lfAff:"algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son enlaces de afiliado: si reservas por uno, podemos ganar una pequeña comisión y el precio que pagas no cambia. Los 109 lugares, las 39 frases y el archivo de mapa son gratis.",lfAdsT:"Sin scripts de anuncios:",lfAds:"este sitio no carga ninguna red publicitaria ni escribe cookies de anuncios; se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la",lfPrivL:"Política de privacidad"}
+  en:{playKo:"Play Korean",audioHint:"Tap 🔊 to hear the Korean — turn the sound on.",audioNa:"Audio is not available on this device",hbK:"109 places · 39 lines · all free",hbT:"Seoul, Busan, Jeju — every place free, no sign-up",hbS:"No pass · no account · the 109-pin map file (.kml) is free too",hbGo:"Open the 109 →",lfPriv:"Privacy Policy",lfTerms:"Terms",lfAbout:"About",lfContact:"Contact",lfAffT:"Affiliate disclosure:",lfAff:"some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on the affiliate partner links above.",lfAdsT:"No ad scripts:",lfAds:"this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the",lfPrivL:"Privacy Policy"},
+  ja:{playKo:"韓国語を再生",audioHint:"🔊をタップすると韓国語が流れます。音をオンにしてください。",audioNa:"この端末では音声を再生できません",hbK:"109か所 · 韓国語39フレーズ · すべて無料",hbT:"ソウル・釜山・済州 — どの場所もそのまま開けます。登録なし",hbS:"パス不要 · アカウント不要 · 109ピン地図ファイル（.kml）も無料",hbGo:"109か所を開く →",lfPriv:"プライバシーポリシー",lfTerms:"利用規約",lfAbout:"運営について",lfContact:"お問い合わせ",lfAffT:"アフィリエイト表記：",lfAff:"このページの予約リンク（Klook・KKday・Trip.com・GetYourGuide・Creatrip・Rakuten Advertising）はアフィリエイトリンクです。そこから予約すると当サイトに紹介料が入ることがありますが、支払う金額は変わりません。109か所・韓国語39フレーズ・地図ファイルはすべて無料です。",lfAdsT:"広告スクリプトなし：",lfAds:"当サイトは広告配信ネットワークを読み込まず、広告 Cookie も書きません。収益はスポンサー表記のあるアフィリエイトリンクで支えています。詳細は",lfPrivL:"プライバシーポリシー"},
+  tw:{playKo:"播放韓語",audioHint:"點 🔊 就能聽韓語發音 — 請打開聲音。",audioNa:"此裝置無法播放音訊",hbK:"109 處 · 39 句韓語 · 全部免費",hbT:"首爾、釜山、濟州 — 每個地方都能直接打開，免註冊",hbS:"免通行證 · 免帳號 · 109 釘點地圖檔（.kml）也免費",hbGo:"打開 109 處 →",lfPriv:"隱私政策",lfTerms:"服務條款",lfAbout:"關於我們",lfContact:"聯絡我們",lfAffT:"聯盟行銷說明：",lfAff:"本頁的預訂連結（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）為聯盟連結；透過連結預訂時本站可能獲得少量佣金，你支付的價格不變。109 處地點、39 句韓語與地圖檔全部免費。",lfAdsT:"沒有廣告腳本：",lfAds:"本站不載入廣告聯播網、不寫廣告 Cookie；營運靠標示為贊助的聯盟連結。詳見",lfPrivL:"隱私政策"},
+  cn:{playKo:"播放韩语",audioHint:"点 🔊 就能听韩语发音 — 请打开声音。",audioNa:"此设备无法播放音频",hbK:"109 处 · 39 句韩语 · 全部免费",hbT:"首尔、釜山、济州 — 每个地方都能直接打开，免注册",hbS:"免通行证 · 免账号 · 109 钉点地图文件（.kml）也免费",hbGo:"打开 109 处 →",lfPriv:"隐私政策",lfTerms:"服务条款",lfAbout:"关于我们",lfContact:"联系我们",lfAffT:"联盟营销说明：",lfAff:"本页的预订链接（Klook、KKday、Trip.com、GetYourGuide、Creatrip、Rakuten Advertising）为联盟链接；通过链接预订时本站可能获得少量佣金，你支付的价格不变。109 处地点、39 句韩语与地图文件全部免费。",lfAdsT:"没有广告脚本：",lfAds:"本站不加载广告联播网、不写广告 Cookie；运营靠标注为赞助的联盟链接。详见",lfPrivL:"隐私政策"},
+  es:{playKo:"Escuchar coreano",audioHint:"Toca 🔊 para oír el coreano — activa el sonido.",audioNa:"El audio no está disponible en este dispositivo",hbK:"109 lugares · 39 frases · todo gratis",hbT:"Seúl, Busan y Jeju — cada lugar se abre completo, sin registro",hbS:"Sin pase · sin cuenta · el archivo de mapa con 109 pines (.kml) también es gratis",hbGo:"Abrir los 109 →",lfPriv:"Política de privacidad",lfTerms:"Términos",lfAbout:"Sobre nosotros",lfContact:"Contacto",lfAffT:"Divulgación de afiliados:",lfAff:"algunos enlaces de reserva de esta página (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) son enlaces de afiliado: si reservas por uno, podemos ganar una pequeña comisión y el precio que pagas no cambia. Los 109 lugares, las 39 frases y el archivo de mapa son gratis.",lfAdsT:"Sin scripts de anuncios:",lfAds:"este sitio no carga ninguna red publicitaria ni escribe cookies de anuncios; se mantiene gratis con los enlaces de afiliado, marcados como patrocinados donde aparecen. Detalles en la",lfPrivL:"Política de privacidad"}
 };
 var META = {
 en:{title:"Korean phrases to show: taxi, pharmacy, restaurant order",
@@ -1110,7 +1114,12 @@ function buildChips(){
       e.preventDefault();e.stopPropagation();
       toggleFavPhrase(p.id);markUsed(p.id);
     });
-    wrap.appendChild(b);wrap.appendChild(hb);
+    var ab=document.createElement("button");
+    ab.type="button";ab.className="ds-audiobtn";ab.textContent="🔊";
+    ab.setAttribute("aria-label",t("playKo"));ab.setAttribute("aria-pressed","false");
+    ab.setAttribute("data-audio-id",p.id);
+    ab.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();playOne(p,ab,"card");});
+    wrap.appendChild(b);wrap.appendChild(ab);wrap.appendChild(hb);
     host.appendChild(wrap);
   });
 }
@@ -1154,7 +1163,7 @@ function render(){
   }
   list.forEach(function(p){
     html+='<div class="line'+(p.g==="allergy"?" hot":"")+'"><div class="ko">'+esc(p.ko)+
-    '</div><div class="tr">'+esc(p[lang]||p.en)+"</div></div>";
+    '</div><div class="tr">'+esc(p[lang]||p.en)+'</div><button type="button" class="ds-audiobtn" data-audio-id="'+p.id+'" aria-label="'+esc(t("playKo"))+'" aria-pressed="false">🔊</button></div>';
   });
   cardEl.innerHTML=html;
   countEl.textContent=n+" "+t(n===1?"picked1":"pickedN");
@@ -1205,15 +1214,53 @@ if("speechSynthesis" in window){
   window.speechSynthesis.onvoiceschanged=function(){koVoice=pickVoice();};
 }
 
-function speak(){
-  if(!("speechSynthesis" in window)){flash(btnSpeak,"—");return;}
-  var txt=plainText();if(!txt)return;
-  var u=new SpeechSynthesisUtterance(txt);
-  u.lang="ko-KR";u.rate=0.88;
-  if(!koVoice)koVoice=pickVoice();
-  if(koVoice)u.voice=koVoice;
-  try{window.speechSynthesis.cancel();window.speechSynthesis.speak(u);flash(btnSpeak,"▶");}catch(e){flash(btnSpeak,"—");}
+var curAudio=null,curBtn=null,playQueue=[];
+function stopAudio(){
+  playQueue=[];
+  if(curAudio){try{curAudio.pause();}catch(e){} curAudio=null;}
+  if(curBtn){curBtn.setAttribute("aria-pressed","false");curBtn.textContent="🔊";curBtn=null;}
+  if("speechSynthesis" in window){try{window.speechSynthesis.cancel();}catch(e){}}
 }
+function ttsFallback(p,btn,surface){
+  if(!("speechSynthesis" in window)){if(btn)flash(btn,"—");return;}
+  var u=new SpeechSynthesisUtterance(p.ko);u.lang="ko-KR";u.rate=0.88;
+  if(!koVoice)koVoice=pickVoice(); if(koVoice)u.voice=koVoice;
+  u.onstart=function(){ga("order_card_audio_play",{item_id:p.id,group:p.g,tab:TAB_OF[p.g],src:"tts",surface:surface});};
+  u.onend=function(){if(curBtn===btn&&btn){btn.setAttribute("aria-pressed","false");btn.textContent="🔊";curBtn=null;}nextInQueue();};
+  u.onerror=function(){if(btn){btn.setAttribute("aria-pressed","false");btn.textContent="🔊";}nextInQueue();};
+  try{window.speechSynthesis.speak(u);}catch(e){nextInQueue();}
+}
+function nextInQueue(){
+  if(!playQueue.length)return;
+  var nx=playQueue.shift();playOne(nx.p,nx.btn,nx.surface,true);
+}
+function playOne(p,btn,surface,fromQueue){
+  if(!fromQueue)stopAudio();
+  if(btn){btn.setAttribute("aria-pressed","true");btn.textContent="⏸";curBtn=btn;}
+  var a=new Audio();a.preload="none";curAudio=a;
+  var started=false;
+  a.addEventListener("playing",function(){if(!started){started=true;ga("order_card_audio_play",{item_id:p.id,group:p.g,tab:TAB_OF[p.g],src:"mp3",surface:surface});}});
+  a.addEventListener("ended",function(){if(btn){btn.setAttribute("aria-pressed","false");btn.textContent="🔊";}if(curAudio===a)curAudio=null;if(curBtn===btn)curBtn=null;nextInQueue();});
+  a.addEventListener("error",function(){if(!started)ttsFallback(p,btn,surface);});
+  fetch("/assets/audio/order-card/"+p.id+".mp3.b64").then(function(r){if(!r.ok)throw 0;return r.text();}).then(function(b64){
+    var bin=atob(b64.trim()),bytes=new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+    a.src=URL.createObjectURL(new Blob([bytes],{type:"audio/mpeg"}));
+    var pr=a.play();if(pr&&pr.catch)pr.catch(function(){if(!started)ttsFallback(p,btn,surface);});
+  }).catch(function(){if(!started)ttsFallback(p,btn,surface);});
+}
+function speak(){
+  var list=selectedList();if(!list.length)return;
+  stopAudio();
+  playQueue=list.slice(1).map(function(p){return{p:p,btn:null,surface:"all"};});
+  playOne(list[0],null,"all",true);
+}
+cardEl.addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest("[data-audio-id]"):null;
+  if(!b)return;
+  var p=byId(b.getAttribute("data-audio-id"));if(p)playOne(p,b,"card");
+});
+window.addEventListener("pagehide",stopAudio);
 
 btnCopy.addEventListener("click",function(){copyText(plainText());});
 btnSpeak.addEventListener("click",function(){speak();});

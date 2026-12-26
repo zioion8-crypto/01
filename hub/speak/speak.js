@@ -8,11 +8,11 @@
   var el = {
     chips: $('#groupChips'), list: $('#list'),
     ov: $('#ov'), kr: $('#ovKr'), mean: $('#ovMean'), rom: $('#ovRom'),
-    close: $('#ovClose'), copy: $('#ovCopy'), note: $('#ovNote')
+    close: $('#ovClose'), copy: $('#ovCopy'), say: $('#ovSay'), note: $('#ovNote')
   };
   /* 2026-12-14 P1 (#111224) — all 39 lines are free. The six-free boundary is gone:
      every card is a line the reader can open, copy and show. */
-  var st = { g: '', cur: null, lastFocus: null };
+  var st = { g: '', cur: null, curI: -1, lastFocus: null };
 
   function T(k, v) { return H.t(k, v); }
   function meaning(p) {
@@ -67,7 +67,7 @@
   function open(i, from) {
     var p = P[i];
     if (!p) return;
-    st.cur = p;
+    st.cur = p; st.curI = i;
     st.lastFocus = from || null;
     el.kr.textContent = p.kr;
     el.mean.textContent = meaning(p);
@@ -85,7 +85,53 @@
     if (st.lastFocus && st.lastFocus.focus) st.lastFocus.focus();
   }
 
-  el.close.addEventListener('click', close);
+
+  var curAudio = null;
+  function gaAudio(i, p, src) {
+    try {
+      if (!window.gtag || /[?&]qa=1(?:&|$)/.test(location.search)) return;
+      gtag('event', 'order_card_audio_play', { page_path: location.pathname, lang: H.lang(), tool: 'speak',
+        item_id: 'sp-' + ('0' + (i + 1)).slice(-2), group: p.g, tab: 'speak', src: src, surface: 'speak' });
+    } catch (e) {}
+  }
+  function stopSay() {
+    if (curAudio) { try { curAudio.pause(); } catch (e) {} curAudio = null; }
+    if ('speechSynthesis' in window) { try { window.speechSynthesis.cancel(); } catch (e) {} }
+    if (el.say) { el.say.setAttribute('aria-pressed', 'false'); el.say.textContent = T('sp.say'); }
+  }
+  function ttsSay(i, p) {
+    if (!('speechSynthesis' in window)) { stopSay(); return; }
+    var u = new SpeechSynthesisUtterance(p.kr); u.lang = 'ko-KR'; u.rate = 0.88;
+    var vs = window.speechSynthesis.getVoices() || [];
+    for (var k = 0; k < vs.length; k++) { if (/^ko([-_]|$)/i.test(vs[k].lang)) { u.voice = vs[k]; break; } }
+    u.onstart = function () { gaAudio(i, p, 'tts'); };
+    u.onend = stopSay; u.onerror = stopSay;
+    try { window.speechSynthesis.speak(u); } catch (e) { stopSay(); }
+  }
+  if (el.say) el.say.addEventListener('click', function () {
+    if (!st.cur) return;
+    var i = st.curI, p = st.cur;
+    stopSay();
+    el.say.setAttribute('aria-pressed', 'true'); el.say.textContent = '⏸';
+    var a = new Audio(); a.preload = 'none'; curAudio = a;
+    var started = false;
+    a.addEventListener('playing', function () { if (!started) { started = true; gaAudio(i, p, 'mp3'); } });
+    a.addEventListener('ended', stopSay);
+    a.addEventListener('error', function () { if (!started) ttsSay(i, p); });
+    fetch('/assets/audio/speak/' + ('0' + (i + 1)).slice(-2) + '.mp3.b64')
+      .then(function (r) { if (!r.ok) throw 0; return r.text(); })
+      .then(function (b64) {
+        var bin = atob(b64.trim()), bytes = new Uint8Array(bin.length);
+        for (var k = 0; k < bin.length; k++) bytes[k] = bin.charCodeAt(k);
+        a.src = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+        var pr = a.play();
+        if (pr && pr.catch) pr.catch(function () { if (!started) ttsSay(i, p); });
+      })
+      .catch(function () { if (!started) ttsSay(i, p); });
+  });
+  window.addEventListener('pagehide', stopSay);
+
+  el.close.addEventListener('click', function () { stopSay(); close(); });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && !el.ov.hidden) close();
   });
