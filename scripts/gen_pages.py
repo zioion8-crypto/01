@@ -386,14 +386,14 @@ DISTRICT = {
                   "地图链接都在卡片上；其中{solo}处一人也能点餐。"
                   "109 处与地图文件（.kml）全部免费。")),
         "es": dict(
-            gq="Mapo District",
+            gq="Distrito de Mapo",
             land="Hongdae, el mercado de Mangwon y el parque Haneul",
             title=["{gq} (Hongdae), {c}: metro y horarios",
                    "{gq} (Hongdae), {c}: {n} lugares"],
             desc=("{gq} (Hongdae y Yeonnam), {c}: Línea 2 y AREX. {n} lugares "
                   "comprobados el {d} con horario, precio y para uno. Gratis."),
             h1="{gq} (Hongdae), {c}: {n} lugares comprobados",
-            lead=("Mapo District (마포구) reúne Hongdae, Yeonnam-dong y Sangsu, a 1 "
+            lead=("El distrito de Mapo (마포구) reúne Hongdae, Yeonnam-dong y Sangsu, a 1 "
                   "parada de AREX desde la estación de Seúl o directo por la Línea 2. "
                   "{n} lugares comprobados el {d}: horario, estación más cercana y "
                   "precios en cada ficha, y {solo} donde se puede pedir para una "
@@ -444,14 +444,14 @@ DISTRICT = {
                   "地图链接都在卡片上；{n}处中有{rain}处雨天也能去。"
                   "109 处与地图文件（.kml）全部免费。")),
         "es": dict(
-            gq="Yongsan District",
+            gq="Distrito de Yongsan",
             land="N Seoul Tower, Leeum y el Museo Nacional",
             title=["{gq} (Itaewon), {c}: metro y horarios",
                    "{gq} (Itaewon), {c}: {n} lugares"],
             desc=("{gq} (Itaewon, Namsan y Samgakji), {c}: líneas 6 y 4. {n} lugares "
                   "comprobados el {d} con horario y precio. Gratis, sin registro."),
             h1="{gq} (Itaewon), {c}: {n} lugares comprobados",
-            lead=("Yongsan District (용산구) conecta Itaewon, N Seoul Tower (Namsan) y "
+            lead=("El distrito de Yongsan (용산구) conecta Itaewon, N Seoul Tower (Namsan) y "
                   "la estación Yongsan (KTX) por las líneas 4 y 6. {n} lugares "
                   "comprobados el {d}: horario, salidas de metro y precios en cada "
                   "ficha; {rain} de los {n} son bajo techo si llueve. Los 109 lugares "
