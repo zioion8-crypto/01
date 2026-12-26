@@ -1,0 +1,111 @@
+/* KTB first-party measurement layer (2026-12-27, chairman instruction).
+ * Endpoint: POST /__ktb/e  (route koreatravelbible.com/__ktb/*)
+ * Storage: D1 binding DB (database ktb-measure). Free plan only.
+ * Privacy: raw IP is never stored. Visitor id = SHA-256(salt + KST date +
+ * IP + UA) truncated, so it rotates daily and cannot track across days.
+ * Referrer query strings are dropped. Params are whitelist-filtered.
+ * Bot score: request.cf.botManagement is Enterprise-only; on Free we use
+ * UA heuristics + client webdriver signal + verified-bot category if present.
+ */
+const ALLOWED = new Set([
+  'page_view','open_today_view','cta_click','save_spot','affiliate_click',
+  'outbound_affiliate','share_click','share_complete','kml_download',
+  'scroll_depth','map_bridge_open','addr_copy','order_card_open',
+  'order_card_audio_play','list_open_shared','make_yours_click',
+  'install_prompt','feedback_click'
+]);
+const PARAM_KEYS = ['partner','surface','spot_no','spotNo','percent','page_type',
+  'tab','link_url','placement','method','orig_event','lang','page_path'];
+const BOT_UA = /(bot|crawler|spider|slurp|headless|phantom|puppeteer|playwright|selenium|curl|wget|python-requests|go-http|java\/|libwww|scrapy|ahrefs|semrush|mj12|dotbot|petalbot|bytespider|gptbot|claudebot|ccbot|facebookexternalhit|twitterbot|telegrambot|whatsapp|preview|monitor|uptime)/i;
+
+function kstParts(d) {
+  const k = new Date(d.getTime() + 9 * 3600 * 1000);
+  const p = (n) => String(n).padStart(2, '0');
+  return {
+    date: `${k.getUTCFullYear()}-${p(k.getUTCMonth() + 1)}-${p(k.getUTCDate())}`,
+    ts: `${k.getUTCFullYear()}-${p(k.getUTCMonth() + 1)}-${p(k.getUTCDate())} ${p(k.getUTCHours())}:${p(k.getUTCMinutes())}:${p(k.getUTCSeconds())}`
+  };
+}
+async function sha16(s) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 16);
+}
+function cap(v, n) { return v == null ? null : String(v).slice(0, n); }
+function uaFamily(ua) {
+  const dev = /Mobile|Android|iPhone|iPad/i.test(ua) ? 'mobile' : 'desktop';
+  let fam = 'other';
+  if (/Edg\//.test(ua)) fam = 'edge';
+  else if (/OPR\//.test(ua)) fam = 'opera';
+  else if (/SamsungBrowser/.test(ua)) fam = 'samsung';
+  else if (/Chrome\//.test(ua)) fam = 'chrome';
+  else if (/Firefox\//.test(ua)) fam = 'firefox';
+  else if (/Safari\//.test(ua)) fam = 'safari';
+  return fam + '/' + dev;
+}
+const CORS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'POST, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type',
+  'Cache-Control': 'no-store'
+};
+
+export default {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    if (url.pathname === '/__ktb/health') return new Response('ok', { headers: CORS });
+    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+    if (url.pathname !== '/__ktb/e' || request.method !== 'POST')
+      return new Response('not found', { status: 404, headers: CORS });
+
+    let body;
+    try { body = JSON.parse(await request.text()); } catch { return new Response(null, { status: 204, headers: CORS }); }
+    let event = cap(body.event, 40) || '';
+    if (!ALLOWED.has(event)) return new Response(null, { status: 204, headers: CORS });
+    const params = {};
+    const rawParams = (body.params && typeof body.params === 'object') ? body.params : {};
+    for (const k of PARAM_KEYS) if (rawParams[k] != null) params[k] = cap(rawParams[k], 100);
+    if (event === 'outbound_affiliate') { params.orig_event = 'outbound_affiliate'; event = 'affiliate_click'; }
+
+    const ua = request.headers.get('user-agent') || '';
+    const ip = request.headers.get('cf-connecting-ip') || '';
+    const cf = request.cf || {};
+    const now = new Date();
+    const kst = kstParts(now);
+
+    let bot = 0, botReason = null;
+    if (BOT_UA.test(ua)) { bot = 1; botReason = 'ua'; }
+    else if (body.webdriver) { bot = 1; botReason = 'webdriver'; }
+    else if (cf.verifiedBotCategory) { bot = 1; botReason = 'verified:' + cap(cf.verifiedBotCategory, 30); }
+    else if (!ua) { bot = 1; botReason = 'no_ua'; }
+
+    const cookie = request.headers.get('cookie') || '';
+    const internal = /(?:^|;\s*)ktb_internal=1(?:;|$)/.test(cookie) || body.internal === 1 ? 1 : 0;
+
+    let refHost = null, refPath = null;
+    try {
+      const r = new URL(body.ref || '');
+      refHost = cap(r.hostname, 80); refPath = cap(r.pathname, 120);
+    } catch {}
+    const utm = (body.utm && typeof body.utm === 'object') ? body.utm : {};
+    const path = cap(String(body.path || '/').split('?')[0], 200);
+    const lang = /^(en|ja|tw|es|cn)$/.test(body.lang || '') ? body.lang : null;
+    const host = cap(body.host, 60) || url.hostname;
+
+    const visitor = await sha16(`${env.SALT || 'ktb'}|${kst.date}|${ip}|${ua}`);
+    const session = body.sid ? await sha16(`${env.SALT || 'ktb'}|s|${cap(body.sid, 64)}`) : null;
+
+    const insert = env.DB.prepare(
+      `INSERT INTO events (ts_kst, date_kst, event, path, host, lang, ref_host, ref_path,
+        utm_source, utm_medium, utm_campaign, country, asn, ua_family,
+        visitor_hash, session_hash, bot, bot_reason, internal, params_json)
+       VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`
+    ).bind(
+      kst.ts, kst.date, event, path, host, lang, refHost, refPath,
+      cap(utm.utm_source, 60), cap(utm.utm_medium, 60), cap(utm.utm_campaign, 80),
+      cap(cf.country, 4), cf.asn || null, uaFamily(ua),
+      visitor, session, bot, botReason, internal, JSON.stringify(params)
+    );
+    ctx.waitUntil(insert.run().catch(() => {}));
+    return new Response(null, { status: 204, headers: CORS });
+  }
+};

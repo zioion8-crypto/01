@@ -5,7 +5,10 @@
  * map URLs or clipboard contents.
  * Microsoft Clarity: global edition only (project zz01yoxh4v, 2026-12-26).
  * CN host / /cn/ path never loads it; inputs/results stay masked.
- * ?qa=1 disables every event. */
+ * ?qa=1 disables every event. ?internal=1 marks this browser internal
+ * (cookie ktb_internal, 180d) so staff traffic is separable, not hidden.
+ * First-party measurement (2026-12-27): every event is also beaconed to
+ * /__ktb/e (own Worker + D1, no raw IP stored, daily-rotating hash). */
 (function () {
   if (window.__ktbAnalytics) return;
   window.__ktbAnalytics = 1;
@@ -26,7 +29,33 @@
     if (path.indexOf('/hub') > -1 || path === '/' || /^\/(en|ja|tw|es|cn)\/$/.test(path)) return 'hub';
     return 'other';
   }
+  try {
+    if (/[?&]internal=1(?:&|$)/.test(location.search))
+      document.cookie = 'ktb_internal=1; path=/; max-age=15552000; SameSite=Lax';
+    if (/[?&]internal=0(?:&|$)/.test(location.search))
+      document.cookie = 'ktb_internal=; path=/; max-age=0; SameSite=Lax';
+  } catch (e) {}
   if (QA) { window.ktbTrack = function () {}; return; }
+  var INTERNAL = /(?:^|;\s*)ktb_internal=1(?:;|$)/.test(document.cookie || '') ? 1 : 0;
+  var SID = '';
+  try {
+    SID = sessionStorage.getItem('ktb_sid') || '';
+    if (!SID) { SID = Math.random().toString(36).slice(2) + Date.now().toString(36); sessionStorage.setItem('ktb_sid', SID); }
+  } catch (e) {}
+  var UTM = {};
+  try { new URLSearchParams(location.search).forEach(function (v, k) { if (k.indexOf('utm_') === 0) UTM[k] = v.slice(0, 80); }); } catch (e) {}
+  function beacon(name, params) {
+    try {
+      var payload = JSON.stringify({
+        event: name, path: path, host: location.hostname, lang: lang,
+        ref: document.referrer || '', utm: UTM, params: params || {},
+        sid: SID, internal: INTERNAL, webdriver: navigator.webdriver ? 1 : 0
+      });
+      var ep = 'https://koreatravelbible.com/__ktb/e';
+      if (navigator.sendBeacon && navigator.sendBeacon(ep, new Blob([payload], { type: 'text/plain' }))) return;
+      fetch(ep, { method: 'POST', body: payload, keepalive: true, headers: { 'Content-Type': 'text/plain' } }).catch(function () {});
+    } catch (e) {}
+  }
 
   var GA_ID = 'G-LZJCQWM2YS';
   window.dataLayer = window.dataLayer || [];
@@ -51,6 +80,7 @@
     if (!params.lang) params.lang = lang;
     if (!params.page_path) params.page_path = path;
     try { window.gtag('event', name, params); } catch (e) {}
+    beacon(name, params);
   }
   window.ktbTrack = send;
 
@@ -84,6 +114,7 @@
     })(window, document, 'clarity', 'script', CLARITY_ID);
   }
 
+  beacon('page_view', { page_type: pageType() });
   if (path.indexOf('/open-today') > -1) send('open_today_view', {});
 
   /* scroll_depth 25/50/75/90, once each per page. */
