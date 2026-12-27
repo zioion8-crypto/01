@@ -265,7 +265,8 @@ for lg,cfg in L.items():
  _tp='' if lg=='cn' else TP_SCRIPT+'\n'
  _qa=qa_section(lg,cfg)
  _gtag='' if lg=='cn' else '<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag(\'js\',new Date());gtag(\'config\',\'G-LZJCQWM2YS\');</script>'
- _ext='' if lg=='cn' else f'<script defer src="/assets/ktb-analytics.js?v={VER}"></script><script defer src="/assets/ktb-share.js?v={VER}"></script>'
+ # 836 google-zero removes gtag on cn only; first-party /assets/ktb-*.js stays on every language (838 regression fix).
+ _ext=f'<script defer src="/assets/ktb-analytics.js?v={VER}"></script><script defer src="/assets/ktb-share.js?v={VER}"></script>'
  _ld=json.dumps({"@context":"https://schema.org","@graph":[
    {"@type":"WebPage","name":cfg['title'],"url":canon,"inLanguage":cfg['lang'],"dateModified":checked,
     "isPartOf":{"@type":"WebSite","name":"Korea Travel Bible","alternateName":["首尔攻略","首尔自由行攻略"],"url":"https://koreatravelbible.com/"}},
