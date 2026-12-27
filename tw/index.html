@@ -394,6 +394,7 @@ footer a{color:var(--brand)}
 <div class="wrap">
 
 <!-- KTB-P2:HOME-START · 시안 B · 지금 문 연 곳 + 혼밥 OK + 3대 작업 -->
+<style id="ktbOtlinkCss">/* KTB-OT 2026-12-27: the one direct /open-today/ chip in the home rail */body.p2-home .p2-rail>a.p2-otlink{background:#fff1e9;border-color:#ffd0bd;color:#c2410c}@media (prefers-color-scheme:dark){body.p2-home .p2-rail>a.p2-otlink{background:#3a2418;border-color:#6b3d26;color:#ffb38f}}</style>
 <header class="kh-top">
   <div class="kh-head">
     <a class="kh-brand" href="/tw/" aria-label="Korea Travel Bible — home"><img class="kh-logo" src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="30" height="30" decoding="async"><span class="kh-name">Korea Travel Bible</span></a>
@@ -417,7 +418,7 @@ footer a{color:var(--brand)}
     <button type="submit" aria-label="搜尋"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4 4"/></svg></button>
   </form>
   <a class="ktb-pcg" href="/hub/nearby/tw/?postcard=1" data-pc-guide="1"><span class="ktb-pcg-ic" aria-hidden="true">📸</span><span class="ktb-pcg-t">走訪景點後，做一張旅行照片明信片</span><span class="ktb-pcg-go" aria-hidden="true">→</span></a>
-  <nav class="p2-rail" aria-label="收藏 · 第一次來 · 獨自旅行 · 再次到訪"><button type="button" class="p2-chip-save" id="ktbSavedChip" aria-pressed="false" data-empty="Tap the heart on a place you like — it lands here." data-none="None of your saved places are in today's free row — they are all on the map.">❤ <span class="kb-n" data-p2-savedn>0</span> 收藏</button><a href="#p-first">第一次來</a><a href="#p-solo">獨自旅行</a><a href="#p-return">再次到訪</a><a href="/hub/nearby/tw/?flag=rain">雨天</a><a href="/hub/nearby/tw/?flag=night">營業到深夜</a><a href="/hub/nearby/tw/?cat=food">餐飲</a><a href="/hub/nearby/tw/?cat=cafe">咖啡</a><a href="/hub/nearby/tw/?cat=market">市場</a><a href="/hub/nearby/tw/?cat=kpop">K-POP</a><a href="/tw/arrival/">抵達</a><a href="/tw/checklist/">清單</a><a href="/tw/alerts/">今日變更</a></nav>
+  <nav class="p2-rail" aria-label="收藏 · 第一次來 · 獨自旅行 · 再次到訪"><!-- KTB-OTLINK:START --><a class="p2-otlink" href="/tw/open-today/" data-ktb-opentoday="1"><span aria-hidden="true">📅</span>今天・明天有開</a><!-- KTB-OTLINK:END --><button type="button" class="p2-chip-save" id="ktbSavedChip" aria-pressed="false" data-empty="Tap the heart on a place you like — it lands here." data-none="None of your saved places are in today's free row — they are all on the map.">❤ <span class="kb-n" data-p2-savedn>0</span> 收藏</button><a href="#p-first">第一次來</a><a href="#p-solo">獨自旅行</a><a href="#p-return">再次到訪</a><a href="/hub/nearby/tw/?flag=rain">雨天</a><a href="/hub/nearby/tw/?flag=night">營業到深夜</a><a href="/hub/nearby/tw/?cat=food">餐飲</a><a href="/hub/nearby/tw/?cat=cafe">咖啡</a><a href="/hub/nearby/tw/?cat=market">市場</a><a href="/hub/nearby/tw/?cat=kpop">K-POP</a><a href="/tw/arrival/">抵達</a><a href="/tw/checklist/">清單</a><a href="/tw/alerts/">今日變更</a></nav>
 </header>
 <div id="ktb-install-slot"></div>
 <!-- KTB-P2:HOME-END -->
@@ -463,14 +464,23 @@ function toast(t){var el=document.getElementById('ktsToast');if(!el)return;if(t)
 function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
   ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();
   try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
-function copy(text,ok){function done(){if(ok)toast(ok);}
+/* 2026-12-27: the home share bar reports through ktb-analytics.js (window.ktbTrack ->
+   GA4 on global + first-party /__ktb/e on every edition, CN included); gtag() is only the fallback. */
+function ktrk(ev,p){try{if(/[?&]qa=1(?:&|$)/.test(location.search))return;
+  if(typeof window.ktbTrack==='function'){window.ktbTrack(ev,p);return;}
+  if(typeof window.gtag==='function')window.gtag('event',ev,Object.assign({lang:document.documentElement.getAttribute('lang')||'',page_path:location.pathname},p));}catch(e){}}
+function kch(b){return b.classList.contains('wa')?'whatsapp':b.classList.contains('li')?'line':b.classList.contains('x')?'x':b.classList.contains('pm')?'native':b.classList.contains('dc')?'dcard':b.classList.contains('xhs')?'xiaohongshu':b.classList.contains('wx')?'wechat':'copy';}
+function copy(text,ok,ch){function done(){if(ok)toast(ok);ktrk('share_complete',{placement:'home_sharebar',channel:ch||'copy',method:'clipboard'});}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){legacy(text);done();});}
   else{legacy(text);done();}}
 function msg(el){var n=el;while(n&&!(n.getAttribute&&n.getAttribute('data-kts-msg'))){n=n.parentNode;}return (n&&n.getAttribute('data-kts-msg'))||'';}
-window.ktsCopy=function(el){copy(msg(el),el.getAttribute('data-ok'));};
+window.ktsCopy=function(el){copy(msg(el),el.getAttribute('data-ok'),kch(el));};
 window.ktsShare=function(el){var m=msg(el);
-  if(navigator.share){navigator.share({title:document.title,text:m}).catch(function(){copy(m,el.getAttribute('data-ok'));});}
-  else{copy(m,el.getAttribute('data-ok'));}};
+  if(navigator.share){navigator.share({title:document.title,text:m}).then(function(){ktrk('share_complete',{placement:'home_sharebar',channel:'native',method:'web_share'});}).catch(function(){copy(m,el.getAttribute('data-ok'),'native');});}
+  else{copy(m,el.getAttribute('data-ok'),'native');}};
+var bar=document.getElementById('ktbShare');
+if(bar)bar.addEventListener('click',function(e){var b=e.target&&e.target.closest?e.target.closest('.kts-b'):null;if(!b)return;
+  ktrk('share_click',{placement:'home_sharebar',channel:kch(b)});},true);
 })();</script>
 <!-- KTB-SHARE:END -->
 
@@ -625,7 +635,6 @@ var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hi
 </style>
 
   <div class="ktb-top-actions" id="ktb-top-actions">
-
 
     <section class="ktb-partners" aria-labelledby="partnersT">
       <h2 class="kp-t" id="partnersT">出發前先訂好這四樣</h2>

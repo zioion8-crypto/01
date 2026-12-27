@@ -16,7 +16,11 @@
   window.__KTB_CLARITY_ID = window.__KTB_CLARITY_ID || 'zz01yoxh4v';
   var CLARITY_ID = window.__KTB_CLARITY_ID;
   var path = location.pathname;
-  var lang = location.hostname.indexOf('cn.') === 0 || path.indexOf('/cn/') === 0 ? 'cn'
+  /* 2026-12-27: the Chinese edition also lives under /hub/booking/cn/, /hub/shop/cn/,
+     /hub/nearby/cn/ — a cn segment anywhere in the path, not only the /cn/ root. */
+  var cnPath = /(^|\/)cn(\/|$)/.test(path);
+  var isCn = location.hostname.indexOf('cn.') === 0 || cnPath;
+  var lang = isCn ? 'cn'
     : path.indexOf('/ja/') === 0 ? 'ja' : path.indexOf('/tw/') === 0 ? 'tw'
     : path.indexOf('/es/') === 0 ? 'es' : 'en';
   function pageType() {
@@ -108,7 +112,7 @@
   else startMasking();
 
   /* Clarity loader: global edition only, never CN, never with empty ID. */
-  if (CLARITY_ID && location.hostname.indexOf('cn.') !== 0 && path.indexOf('/cn/') !== 0) {
+  if (CLARITY_ID && location.hostname.indexOf('cn.') !== 0 && !cnPath) {
     (function (c, l, a, r, i) {
       c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
       var t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
@@ -163,10 +167,23 @@
     ['creatrip', /(^|\.)creatrip\.com$/]
   ];
   function partnerOf(href) {
-    var host = '';
-    try { host = new URL(href, location.href).hostname; } catch (e) { return null; }
-    for (var i = 0; i < PARTNERS.length; i++) if (PARTNERS[i][1].test(host)) return PARTNERS[i][0];
-    if (/(^|\.)(tp\.st|tp\.media|travelpayouts\.com)$/.test(host)) return 'other';
+    var u;
+    try { u = new URL(href, location.href); } catch (e) { return null; }
+    var host = u.hostname;
+    var i;
+    /* 2026-12-27: a wrapped link keeps its destination in ?url= (CJ) or ?u=
+       (Travelpayouts, incl. tp-em.com/re which Drive writes into /hub/shop/
+       links after load). Read it to name the partner behind the wrapper — and to
+       tell a Trip.com click apart from Agoda on the same CJ domain. */
+    var target = '';
+    try { target = u.searchParams.get('url') || u.searchParams.get('u') || ''; } catch (e1) {}
+    if (target) {
+      var th = '';
+      try { th = new URL(target).hostname; } catch (e2) {}
+      if (th) for (i = 0; i < PARTNERS.length; i++) if (PARTNERS[i][1].test(th)) return PARTNERS[i][0];
+    }
+    for (i = 0; i < PARTNERS.length; i++) if (PARTNERS[i][1].test(host)) return PARTNERS[i][0];
+    if (/(^|\.)(tp\.st|tp\.media|tp-em\.com|travelpayouts\.com)$/.test(host)) return 'other';
     return null;
   }
   function cleanUrl(href) {

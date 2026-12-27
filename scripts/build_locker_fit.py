@@ -573,6 +573,7 @@ def build_global():
 <button type="button" data-lang="cn" aria-pressed="false">简中</button>
 <button type="button" data-lang="es" aria-pressed="false">Español</button>
 </div>
+<div class="share-row" style="margin:0 0 14px"><button type="button" class="ktb-share-btn" data-ktb-share data-placement="locker_fit" data-k="share" style="display:inline-flex;align-items:center;gap:6px;margin:0;padding:10px 18px;border:0;border-radius:999px;background:#f0643c;color:#fff;font-weight:700;font-size:14px;cursor:pointer;min-height:44px">{t["share"]}</button></div>
 {body_en()}
 <footer data-k="foot">{t["foot"]}</footer>
 </div>
@@ -691,6 +692,7 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 <div class="kicker">{c["kick"]}</div>
 <h1>{c["h1"]}</h1>
 <p class="sub">{c["sub"]}</p>
+<div class="share-row" style="margin:0 0 12px"><button type="button" class="ktb-share-btn" data-ktb-share data-placement="locker_fit" data-share-url="https://cn.koreatravelbible.com/locker-fit/" style="display:inline-flex;align-items:center;gap:6px;margin:0;padding:10px 18px;border:0;border-radius:999px;background:#f0643c;color:#fff;font-weight:700;font-size:14px;cursor:pointer;min-height:44px">{c["share"]}</button></div>
 
 <div class="panel">
 <h2>先看三行</h2>

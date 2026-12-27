@@ -18,9 +18,10 @@ The language bar is real anchors, not buttons: a crawler follows it, and a reade
 lands on the address of their language.
 
 The Simplified Chinese page is the one Baidu reads, so nothing on its render path
-waits for a blocked domain: gtag.js is requested after load, and the Travelpayouts
-Drive script (tp-em.com) is not included at all — its plain affiliate links need
-no script.
+waits for a blocked domain: it is google-zero (no gtag.js, no Clarity — 2026-12-27,
+the 836 rule), events go to the first-party /__ktb/e beacon through ktb-analytics.js,
+and the Travelpayouts Drive script (tp-em.com) is not included at all — its plain
+affiliate links need no script.
 
 Card copy lives in scripts/booking_text.py (the five-language string table); the
 partner links and their call-to-action labels live here. Re-running this file
@@ -41,6 +42,11 @@ import booking_text as BT  # noqa: E402  (the five-language string table)
 
 SITE = "https://koreatravelbible.com"
 CN = "https://cn.koreatravelbible.com"
+
+# 2026-12-27: date-derived cache key (same rule as build_open_today / build_shop).
+# sync_hub_spots.py bumps every ?v= key to <run date>a each morning; a hardcoded
+# stamp here would roll the pages back to an older cache key on regeneration.
+VER = __import__("datetime").date.today().strftime("%Y%m%d") + "a"
 
 # language -> (directory under /hub/booking/, <html lang>, canonical URL, og:locale)
 LANGS = {
@@ -384,34 +390,10 @@ GA_HEAD = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZ
   if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
 </script>"""
 
-# The Chinese page requests gtag.js only after load and idle: googletagmanager.com is
-# blocked in the mainland, and nothing on the render path may wait for it.
-GA_CN = """<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  /* ?qa=1 — a test load (390 px checks, screenshots) must not land in GA4 */
-  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
-  (function(){
-    function fetchTag(){
-      try{
-        if (window.__ktbGtagLoaded) return;
-        if (navigator.connection && navigator.connection.saveData) return;
-        window.__ktbGtagLoaded = true;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS';
-        document.head.appendChild(s);
-      }catch(e){}
-    }
-    function whenIdle(){
-      if (window.requestIdleCallback) requestIdleCallback(fetchTag, {timeout: 2500});
-      else setTimeout(fetchTag, 800);
-    }
-    if (document.readyState === 'complete') whenIdle();
-    else window.addEventListener('load', whenIdle, {once: true});
-  })();
-</script>"""
+# The Chinese edition is google-zero (2026-12-27, same rule as 836 on the cn home):
+# no googletagmanager.com request, no Clarity — the events go to the first-party
+# /__ktb/e beacon (own Worker + D1) through ktb-analytics.js only.
+GA_CN = """<!-- google-zero on the Simplified Chinese edition: no Google tag, first-party /__ktb/e beacon only -->"""
 
 TRAVELPAYOUTS = """<!-- Travelpayouts Drive (affiliate link automation, account 613450) -->
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjEzNDUw.js?t=613450'; document.head.appendChild(script); })(); </script>"""
@@ -419,21 +401,37 @@ TRAVELPAYOUTS = """<!-- Travelpayouts Drive (affiliate link automation, account 
 TRACK = """<script>
 /* One event per tap on a partner card: which situation, which partner, which slot —
    and never who. The labels on the anchors (data-partner · data-category ·
-   data-placement · data-lang) are what GA4 groups by (Red Team P1-4, 2026-12-15). */
+   data-placement · data-lang) are what GA4 groups by (Red Team P1-4, 2026-12-15).
+   2026-12-27: send through ktb-analytics.js (window.ktbTrack -> GA4 on global +
+   first-party /__ktb/e on every edition) so the same click also lands in D1 and
+   survives the CN gtag stub; gtag() is only the fallback. */
 (function(){
 document.addEventListener("click",function(e){
-  var a=e.target.closest&&e.target.closest("a.ds-bk-go");if(!a||!window.gtag)return;
+  var a=e.target.closest&&e.target.closest("a.ds-bk-go");if(!a)return;
   var li=a.closest(".ds-bk-c");
-  try{gtag("event","affiliate_click",{
+  var d={
     partner:a.getAttribute("data-partner")||a.hostname.replace(/^www\\./,""),
     category:a.getAttribute("data-category")||"",
     placement:a.getAttribute("data-placement")||"booking",
     section:li?li.getAttribute("data-sec"):"",
     lang:a.getAttribute("data-lang")||document.documentElement.lang,
-    page_path:location.pathname});}catch(err){}
+    page_path:location.pathname};
+  try{
+    if(typeof window.ktbTrack==="function"){window.ktbTrack("affiliate_click",d);}
+    else if(typeof window.gtag==="function"){window.gtag("event","affiliate_click",d);}
+  }catch(err){}
 },true);
 })();
 </script>"""
+
+# The one share button under the hero (2026-12-27): same labels as ktb-share.js.
+SHARE_LABEL = {
+    "en": "Send to a friend",
+    "ja": "友だちに送る",
+    "tw": "傳給朋友",
+    "cn": "发给朋友",
+    "es": "Enviar a un amigo",
+}
 
 
 def esc(s: str) -> str:
@@ -596,10 +594,10 @@ def build(lang: str) -> str:
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="{man_href}">
-<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261216a">
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261215e">
-<link rel="stylesheet" href="/assets/ktb-seori.css?v=20261215a">
-<link rel="stylesheet" href="/assets/ktb-house-banner.css?v=20261215a">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v={VER}">
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v={VER}">
+<link rel="stylesheet" href="/assets/ktb-seori.css?v={VER}">
+<link rel="stylesheet" href="/assets/ktb-house-banner.css?v={VER}">
 {tp}</head>
 <body class="ds-page ds-hub">
 <header class="ds-top">
@@ -614,6 +612,7 @@ def build(lang: str) -> str:
     <h1 class="ds-hero-h">{esc(T['h1'])}</h1>
     <p class="ds-hero-sub">{esc(T['sub'])}</p>
     <span class="ds-pill"><b>{esc(T['free'])}</b> · <span>{esc(T['pill'])}</span></span>
+    <div class="ds-bk-share" style="margin-top:10px"><button type="button" class="ktb-share-btn" data-ktb-share data-placement="booking" data-share-url="{canon}" style="display:inline-flex;align-items:center;gap:6px;margin:0;padding:10px 18px;border:0;border-radius:999px;background:#f0643c;color:#fff;font-weight:700;font-size:14px;cursor:pointer;min-height:44px">↗ {esc(SHARE_LABEL[lang])}</button></div>
   </section>
 
   <p class="ds-bk-note">{esc(T['affTop'])}</p>
@@ -661,10 +660,12 @@ def build(lang: str) -> str:
   <p>{legal['aff']}</p>
   <p>{legal['ads']}</p>
 </footer>
-<script src="/assets/ktb-lang-link.js?v=20261215a" defer></script>
-<script src="/assets/ktb-pass-config.js?v=20261215a" defer></script>
-<script src="/assets/ktb-track.js?v=20261215a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261215h" defer></script>
+<script src="/assets/ktb-lang-link.js?v={VER}" defer></script>
+<script src="/assets/ktb-pass-config.js?v={VER}" defer></script>
+<script src="/assets/ktb-track.js?v={VER}" defer></script>
+<script src="/assets/ktb-tabbar.js?v={VER}" defer></script>
+<script src="/assets/ktb-analytics.js?v={VER}" defer></script>
+<script src="/assets/ktb-share.js?v={VER}" defer></script>
 {TRACK}
 <script>
 /* 2026-12-15 (P2-1) — an old ?lang= link to this hub used to leave the body in English

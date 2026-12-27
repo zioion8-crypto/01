@@ -162,6 +162,7 @@ TEXT["ja"] = {
     "rel4": "着いた日の乙支路",
     "rel5": "今日、ホテルの近くで開いている場所",
     "rel6": "韓国入国チェックリスト2026–2027",
+    "share": "↗ 友だちに送る",
     "foot": "Korea Travel Bible · 無料ツール、ログイン不要、計算は端末内。料金と規則は告知で変わります。最終的な判断は運営者のページで。2026年12月27日作成・確認。",
 }
 
@@ -323,6 +324,7 @@ TEXT["tw"] = {
     "rel4": "抵達當天的乙支路",
     "rel5": "今天飯店附近有開的地方",
     "rel6": "韓國入境檢查表2026–2027",
+    "share": "↗ 傳給朋友",
     "foot": "Korea Travel Bible · 免費工具，免登入，計算都在手機上。費用與規則隨時公告調整，最終仍以營運方頁面為準。2026年12月27日製作與查核。",
 }
 
@@ -484,6 +486,7 @@ TEXT["cn"] = {
     "rel4": "到达当天的乙支路",
     "rel5": "今天酒店附近开着的地方",
     "rel6": "韩国入境检查表2026–2027",
+    "share": "↗ 发给朋友",
     "foot": "Korea Travel Bible · 免费工具，免登录，计算都在手机上完成。费用与规则随时公告调整，最终以运营方页面为准。2026年12月27日制作与核对。",
 }
 
@@ -645,5 +648,6 @@ TEXT["es"] = {
     "rel4": "Euljiro, el día que llegas",
     "rel5": "Qué está abierto hoy cerca de tu hotel",
     "rel6": "Lista de llegada a Corea 2026–2027",
+    "share": "↗ Enviar a un amigo",
     "foot": "Korea Travel Bible · herramientas gratis, sin registro, calculadas en tu teléfono. Precios y normas cambian por anuncio: la página del operador es la última palabra. Escrito y comprobado el 27 de diciembre de 2026.",
 }

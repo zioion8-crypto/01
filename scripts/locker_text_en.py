@@ -168,5 +168,6 @@ TEXT["en"] = {
     "rel4": "Euljiro, the day you arrive",
     "rel5": "What is open near your hotel today",
     "rel6": "Korea arrival checklist 2026–2027",
+    "share": "↗ Send to a friend",
     "foot": "Korea Travel Bible · free tools, no login, computed on your phone. Prices and rules change by announcement — the operator's page is the final word. Written and checked on 27 December 2026.",
 }

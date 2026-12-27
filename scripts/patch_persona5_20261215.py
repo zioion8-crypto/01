@@ -56,7 +56,7 @@ DEP = {
         '  <p><b>¿Desde Sudamérica?</b> No hay vuelo directo: casi todo pasa por EE. UU., Europa o '
         'el Golfo. La escala en EE. UU. cuenta como entrada al país, así que hace falta ESTA o '
         'visado C-1/B aunque solo cambies de avión.</p>\n'
-        '  <p class="more">¿Vienes 3–5 días? <a href="/tools/day-route/">Arma la ruta día por día</a> — '
+        '  <p class="more">¿Vienes 3–5 días? <a href="/es/tools/day-route/">Arma la ruta día por día</a> — '
         'Seúl y luego Busan o Jeju en KTX, avión o ferry — y las dos ciudades están en '
         '<a href="/free/">los mismos 109 lugares</a>.</p>'
     ),
@@ -235,14 +235,23 @@ function toast(t){var el=document.getElementById('ktsToast');if(!el)return;if(t)
 function legacy(text){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
   ta.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(ta);ta.select();
   try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
-function copy(text,ok){function done(){if(ok)toast(ok);}
+/* 2026-12-27: the home share bar reports through ktb-analytics.js (window.ktbTrack ->
+   GA4 on global + first-party /__ktb/e on every edition, CN included); gtag() is only the fallback. */
+function ktrk(ev,p){try{if(/[?&]qa=1(?:&|$)/.test(location.search))return;
+  if(typeof window.ktbTrack==='function'){window.ktbTrack(ev,p);return;}
+  if(typeof window.gtag==='function')window.gtag('event',ev,Object.assign({lang:document.documentElement.getAttribute('lang')||'',page_path:location.pathname},p));}catch(e){}}
+function kch(b){return b.classList.contains('wa')?'whatsapp':b.classList.contains('li')?'line':b.classList.contains('x')?'x':b.classList.contains('pm')?'native':b.classList.contains('dc')?'dcard':b.classList.contains('xhs')?'xiaohongshu':b.classList.contains('wx')?'wechat':'copy';}
+function copy(text,ok,ch){function done(){if(ok)toast(ok);ktrk('share_complete',{placement:'home_sharebar',channel:ch||'copy',method:'clipboard'});}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){legacy(text);done();});}
   else{legacy(text);done();}}
 function msg(el){var n=el;while(n&&!(n.getAttribute&&n.getAttribute('data-kts-msg'))){n=n.parentNode;}return (n&&n.getAttribute('data-kts-msg'))||'';}
-window.ktsCopy=function(el){copy(msg(el),el.getAttribute('data-ok'));};
+window.ktsCopy=function(el){copy(msg(el),el.getAttribute('data-ok'),kch(el));};
 window.ktsShare=function(el){var m=msg(el);
-  if(navigator.share){navigator.share({title:document.title,text:m}).catch(function(){copy(m,el.getAttribute('data-ok'));});}
-  else{copy(m,el.getAttribute('data-ok'));}};
+  if(navigator.share){navigator.share({title:document.title,text:m}).then(function(){ktrk('share_complete',{placement:'home_sharebar',channel:'native',method:'web_share'});}).catch(function(){copy(m,el.getAttribute('data-ok'),'native');});}
+  else{copy(m,el.getAttribute('data-ok'),'native');}};
+var bar=document.getElementById('ktbShare');
+if(bar)bar.addEventListener('click',function(e){var b=e.target&&e.target.closest?e.target.closest('.kts-b'):null;if(!b)return;
+  ktrk('share_click',{placement:'home_sharebar',channel:kch(b)});},true);
 })();</script>"""
 
 

@@ -69,6 +69,7 @@
     <h1 class="ds-hero-h">航空券・宿・到着ロビーからの移動を予約する</h1>
     <p class="ds-hero-sub">旅と同じ順番の5場面に、提携先の価格をカードに書いて並べました。パスも登録もポップアップもなく、最後は提携先のページで完結します。</p>
     <span class="ds-pill"><b>利用は無料</b> · <span>支払う価格は提携先の価格のまま</span></span>
+    <div class="ds-bk-share" style="margin-top:10px"><button type="button" class="ktb-share-btn" data-ktb-share data-placement="booking" data-share-url="https://koreatravelbible.com/hub/booking/ja/" style="display:inline-flex;align-items:center;gap:6px;margin:0;padding:10px 18px;border:0;border-radius:999px;background:#f0643c;color:#fff;font-weight:700;font-size:14px;cursor:pointer;min-height:44px">↗ 友だちに送る</button></div>
   </section>
 
   <p class="ds-bk-note">提携カード：予約が成立すると少額の手数料を受け取ることがあります。支払う価格は提携先のサイトと同じです。提携先の価格は通貨・日付・キャンペーンで動くため、以下の数字は目安の範囲です — 最終金額は決済画面で確認してください。</p>
@@ -255,21 +256,30 @@
 <script src="/assets/ktb-pass-config.js?v=20261227a" defer></script>
 <script src="/assets/ktb-track.js?v=20261227a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261227a" defer></script>
+<script src="/assets/ktb-analytics.js?v=20261227a" defer></script>
+<script src="/assets/ktb-share.js?v=20261227a" defer></script>
 <script>
 /* One event per tap on a partner card: which situation, which partner, which slot —
    and never who. The labels on the anchors (data-partner · data-category ·
-   data-placement · data-lang) are what GA4 groups by (Red Team P1-4, 2026-12-15). */
+   data-placement · data-lang) are what GA4 groups by (Red Team P1-4, 2026-12-15).
+   2026-12-27: send through ktb-analytics.js (window.ktbTrack -> GA4 on global +
+   first-party /__ktb/e on every edition) so the same click also lands in D1 and
+   survives the CN gtag stub; gtag() is only the fallback. */
 (function(){
 document.addEventListener("click",function(e){
-  var a=e.target.closest&&e.target.closest("a.ds-bk-go");if(!a||!window.gtag)return;
+  var a=e.target.closest&&e.target.closest("a.ds-bk-go");if(!a)return;
   var li=a.closest(".ds-bk-c");
-  try{gtag("event","affiliate_click",{
+  var d={
     partner:a.getAttribute("data-partner")||a.hostname.replace(/^www\./,""),
     category:a.getAttribute("data-category")||"",
     placement:a.getAttribute("data-placement")||"booking",
     section:li?li.getAttribute("data-sec"):"",
     lang:a.getAttribute("data-lang")||document.documentElement.lang,
-    page_path:location.pathname});}catch(err){}
+    page_path:location.pathname};
+  try{
+    if(typeof window.ktbTrack==="function"){window.ktbTrack("affiliate_click",d);}
+    else if(typeof window.gtag==="function"){window.gtag("event","affiliate_click",d);}
+  }catch(err){}
 },true);
 })();
 </script>

@@ -26,9 +26,16 @@
   var t = L[lang] || L.en;
 
   function track(name, p) {
+    p = p || {};
     try {
       if (/[?&]qa=1(?:&|$)/.test(location.search) || window.__KTB_QA_BLOCKED) return;
-      if (typeof window.gtag === 'function') window.gtag('event', name, p || {});
+      /* 2026-12-27: ktb-analytics.js exposes window.ktbTrack(name, params), which
+         sends the event to GA4 (non-CN) and to the first-party /__ktb/e beacon.
+         Use it when present so share_click/share_complete reach D1 and survive the
+         CN gtag stub; fall back to gtag() only without ktbTrack, so GA4 never gets
+         the same event twice (ktbTrack calls gtag itself). */
+      if (typeof window.ktbTrack === 'function') { window.ktbTrack(name, p); return; }
+      if (typeof window.gtag === 'function') window.gtag('event', name, p);
     } catch (e) {}
   }
 

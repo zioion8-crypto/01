@@ -2,32 +2,7 @@
 <html lang="zh-Hans" data-lang-lock="cn">
 <head>
 <meta charset="utf-8">
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  /* ?qa=1 — a test load (390 px checks, screenshots) must not land in GA4 */
-  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
-  (function(){
-    function fetchTag(){
-      try{
-        if (window.__ktbGtagLoaded) return;
-        if (navigator.connection && navigator.connection.saveData) return;
-        window.__ktbGtagLoaded = true;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS';
-        document.head.appendChild(s);
-      }catch(e){}
-    }
-    function whenIdle(){
-      if (window.requestIdleCallback) requestIdleCallback(fetchTag, {timeout: 2500});
-      else setTimeout(fetchTag, 800);
-    }
-    if (document.readyState === 'complete') whenIdle();
-    else window.addEventListener('load', whenIdle, {once: true});
-  })();
-</script>
+<!-- google-zero on the Simplified Chinese edition: no Google tag, first-party /__ktb/e beacon only -->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fff7f2">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -86,6 +61,7 @@
     <h1 class="ds-hero-h">订机票、订房、订落地后的车</h1>
     <p class="ds-hero-sub">按旅行发生的五个状况排好，卡片上写着合作方的价格。免通行证、免登录、没有弹窗，最后在合作方网站完成。</p>
     <span class="ds-pill"><b>使用免费</b> · <span>你付的价格就是合作方的价格</span></span>
+    <div class="ds-bk-share" style="margin-top:10px"><button type="button" class="ktb-share-btn" data-ktb-share data-placement="booking" data-share-url="https://cn.koreatravelbible.com/hub/booking/cn/" style="display:inline-flex;align-items:center;gap:6px;margin:0;padding:10px 18px;border:0;border-radius:999px;background:#f0643c;color:#fff;font-weight:700;font-size:14px;cursor:pointer;min-height:44px">↗ 发给朋友</button></div>
   </section>
 
   <p class="ds-bk-note">合作卡片：通过链接完成预订，我们可能获得少量佣金，你付的价格与合作方网站相同。平台价格会随币种、日期与活动变动，以下数字是范围，最终金额以结账页为准。</p>
@@ -272,21 +248,30 @@
 <script src="/assets/ktb-pass-config.js?v=20261227a" defer></script>
 <script src="/assets/ktb-track.js?v=20261227a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261227a" defer></script>
+<script src="/assets/ktb-analytics.js?v=20261227a" defer></script>
+<script src="/assets/ktb-share.js?v=20261227a" defer></script>
 <script>
 /* One event per tap on a partner card: which situation, which partner, which slot —
    and never who. The labels on the anchors (data-partner · data-category ·
-   data-placement · data-lang) are what GA4 groups by (Red Team P1-4, 2026-12-15). */
+   data-placement · data-lang) are what GA4 groups by (Red Team P1-4, 2026-12-15).
+   2026-12-27: send through ktb-analytics.js (window.ktbTrack -> GA4 on global +
+   first-party /__ktb/e on every edition) so the same click also lands in D1 and
+   survives the CN gtag stub; gtag() is only the fallback. */
 (function(){
 document.addEventListener("click",function(e){
-  var a=e.target.closest&&e.target.closest("a.ds-bk-go");if(!a||!window.gtag)return;
+  var a=e.target.closest&&e.target.closest("a.ds-bk-go");if(!a)return;
   var li=a.closest(".ds-bk-c");
-  try{gtag("event","affiliate_click",{
+  var d={
     partner:a.getAttribute("data-partner")||a.hostname.replace(/^www\./,""),
     category:a.getAttribute("data-category")||"",
     placement:a.getAttribute("data-placement")||"booking",
     section:li?li.getAttribute("data-sec"):"",
     lang:a.getAttribute("data-lang")||document.documentElement.lang,
-    page_path:location.pathname});}catch(err){}
+    page_path:location.pathname};
+  try{
+    if(typeof window.ktbTrack==="function"){window.ktbTrack("affiliate_click",d);}
+    else if(typeof window.gtag==="function"){window.gtag("event","affiliate_click",d);}
+  }catch(err){}
 },true);
 })();
 </script>
