@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://koreatravelbible.com/tw/tools/map-bridge/"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "如何把 Google地圖儲存地點轉到 Naver地圖", "totalTime": "PT1M", "step": [{"@type": "HowToStep", "name": "從 Google Takeout 匯出", "text": "到 Google Takeout 選擇地圖（你的地點）並下載。"}, {"@type": "HowToStep", "name": "找到 Saved Places.csv", "text": "解壓縮後找到 Saved Places.csv 或 Want to go.csv。"}, {"@type": "HowToStep", "name": "拖到這裡", "text": "把 CSV 拖到本頁，即得附 Naver、Kakao、高德、百度 一鍵按鈕的清單。"}], "dateModified": "2026-12-27"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "如何把 Google地圖儲存地點轉到 Naver地圖？", "acceptedAnswer": {"@type": "Answer", "text": "從 Google Takeout 匯出地點（Saved Places.csv），把 CSV 拖到本頁，再點每個地點旁的 Naver地圖按鈕，就會以韓文名稱與地址開啟 Naver地圖。免費・免登入，檔案不會離開瀏覽器。"}}, {"@type": "Question", "name": "免費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "是的，100%免費・免登入。"}}, {"@type": "Question", "name": "我的清單會傳到伺服器嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。全部在瀏覽器內處理（零上傳），CSV 不會離開你的手機。"}}, {"@type": "Question", "name": "如何取得儲存地點 CSV？", "acceptedAnswer": {"@type": "Answer", "text": "用 Google Takeout 選擇地圖（你的地點），下載解壓後使用 Saved Places.csv。"}}, {"@type": "Question", "name": "能在 Naver、KakaoMap 開啟嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，每列都有 Naver、Kakao、高德、百度 一鍵按鈕。"}}, {"@type": "Question", "name": "2027年韓國能用 Google地圖嗎？", "acceptedAnswer": {"@type": "Answer", "text": "2026-02-27 有條件批准、2026-11-13 安全條件確認、輸出預計 2027 年第一季開始；步行導航日期未公布。"}}, {"@type": "Question", "name": "若與 109 個驗證地點相符？", "acceptedAnswer": {"@type": "Answer", "text": "會附上韓文名稱、今日營業/休息標籤與地點詳情連結。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "如何把 Google地圖儲存地點轉到 Naver地圖？", "acceptedAnswer": {"@type": "Answer", "text": "從 Google Takeout 匯出地點（Saved Places.csv），把 CSV 拖到本頁，再點每個地點旁的 Naver地圖按鈕，就會以韓文名稱與地址開啟 Naver地圖。免費・免登入，檔案不會離開瀏覽器。"}}, {"@type": "Question", "name": "免費嗎？", "acceptedAnswer": {"@type": "Answer", "text": "是的，100%免費・免登入。"}}, {"@type": "Question", "name": "我的清單會傳到伺服器嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。全部在瀏覽器內處理（零上傳），CSV 不會離開你的手機。"}}, {"@type": "Question", "name": "如何取得儲存地點 CSV？", "acceptedAnswer": {"@type": "Answer", "text": "用 Google Takeout 選擇地圖（你的地點），下載解壓後使用 Saved Places.csv。"}}, {"@type": "Question", "name": "能在 Naver、KakaoMap 開啟嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以，每列都有 Naver、Kakao、高德、百度 一鍵按鈕。"}}, {"@type": "Question", "name": "2027年韓國能用 Google地圖嗎？", "acceptedAnswer": {"@type": "Answer", "text": "2026-02-27 有條件批准、2026-11-13 安全條件確認；步行與開車路線導航的目標是在 2027 年第一季開通，截至 2026-12-27 尚未上線。開通後，每天核對的營業時間、休息時間與公休日休息，仍建議在 Korea Travel Bible 確認。"}}, {"@type": "Question", "name": "若與 109 個驗證地點相符？", "acceptedAnswer": {"@type": "Answer", "text": "會附上韓文名稱、今日營業/休息標籤與地點詳情連結。"}}]}</script>
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261227a">
 <script defer src="/assets/ktb-analytics.js?v=20261227a"></script>
 <script defer src="/assets/ktb-install.js?v=20261227a"></script>
@@ -63,11 +63,13 @@ footer{color:#8a7a68;font-size:14px;margin-top:36px}
 .my-watermark{font-weight:800;font-size:15px;color:#241d16}
 .my-btns{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 .my-btns button{min-height:48px;padding:0 18px;border-radius:999px;border:1px solid #3f6b55;background:#fff;color:#3f6b55;font-size:16px;font-weight:700;cursor:pointer}
-.my-btns button.my-primary{background:#a9512c;border-color:#a9512c;color:#fff}</style>
+.my-btns button.my-primary{background:#a9512c;border-color:#a9512c;color:#fff}
+.ktb-q1{margin:12px 0 0;padding:10px 14px;border:1px solid #ffd9c9;border-left:4px solid #ff5a3c;border-radius:12px;background:#fff6f0;font-size:15px;line-height:1.55}</style>
 </head><body><main>
 <span class="badge">G2N Transfer</span>
 <h1>如何把 Google地圖儲存地點轉到 Naver地圖</h1>
 <p class="ktb-lead">如何把 Google地圖儲存地點轉到 Naver地圖：從 Google Takeout 匯出地點（Saved Places.csv），把 CSV 拖到下方，再點每個地點旁的 Naver地圖按鈕，就會以韓文名稱與地址開啟 Naver地圖。免費・免登入，檔案不會離開瀏覽器。核對 2026-12-27 KST。</p>
+<p class="ktb-q1" id="maps-status"><strong>韓國 Google地圖 — 2026-12-27 狀態：</strong>2026-11-13 國土交通部確認安全條件已履行；步行與開車路線導航目標在 2027 年第一季開通，目前尚未上線。開通後，每天核對的營業時間、休息時間與公休日休息，仍建議在 Korea Travel Bible 確認。</p>
 
 <div class="my-banner" id="g2n-make-yours" hidden>
 <button class="my-cta" id="g2n-make-yours-cta" type="button">我也來做一份 →<span class="my-sub">Google 地圖 → Naver 一鍵轉入 · 免費・免登入</span></button>
@@ -119,12 +121,12 @@ https://www.google.com/maps/place/..."></textarea>
 <h2>使用方法（1分鐘）</h2>
 <ol><li><strong>從 Google Takeout 匯出</strong> — 到 Google Takeout 選擇地圖（你的地點）並下載。</li><li><strong>找到 Saved Places.csv</strong> — 解壓縮後找到 Saved Places.csv 或 Want to go.csv。</li><li><strong>拖到這裡</strong> — 把 CSV 拖到本頁，即得附 Naver、Kakao、高德、百度 一鍵按鈕的清單。</li></ol>
 <h2>2027年韓國能用 Google地圖嗎？</h2>
-<p>步行導航還不行。2026-02-27 韓國有條件批准 1:5,000 高精度地圖資料輸出，2026-11-13 國土交通部確認安全條件已履行。資料輸出預計 2027 年第一季開始，步行導航上線日期尚未公布。</p><p>在此之前，Naver地圖與 KakaoMap 仍是韓國步行主力，所以先把儲存圖釘轉過去最實用。</p>
+<p>步行與開車路線導航還不行。2026-02-27 韓國有條件批准 1:5,000 高精度地圖資料輸出，2026-11-13 國土交通部確認安全條件已履行。步行與開車路線導航的目標是在 2027 年第一季開通，截至 2026-12-27 尚未上線。</p><p>在此之前，Naver地圖與 KakaoMap 仍是韓國步行主力，所以先把儲存圖釘轉過去最實用。</p>
 <div class="tblwrap"><table>
 <tr><th>Google Maps</th><th>Naver Map / KakaoMap</th></tr>
-<tr><td>2027 Q1 data export expected; walking directions not announced</td><td>Walking directions available now in Korea</td></tr>
+<tr><td>Directions targeted for Q1 2027; not live yet (checked 2026-12-27)</td><td>Walking directions available now in Korea</td></tr>
 </table></div>
-<h3>如何把 Google地圖儲存地點轉到 Naver地圖？</h3><p>從 Google Takeout 匯出地點（Saved Places.csv），把 CSV 拖到本頁，再點每個地點旁的 Naver地圖按鈕，就會以韓文名稱與地址開啟 Naver地圖。免費・免登入，檔案不會離開瀏覽器。</p><h3>免費嗎？</h3><p>是的，100%免費・免登入。</p><h3>我的清單會傳到伺服器嗎？</h3><p>不會。全部在瀏覽器內處理（零上傳），CSV 不會離開你的手機。</p><h3>如何取得儲存地點 CSV？</h3><p>用 Google Takeout 選擇地圖（你的地點），下載解壓後使用 Saved Places.csv。</p><h3>能在 Naver、KakaoMap 開啟嗎？</h3><p>可以，每列都有 Naver、Kakao、高德、百度 一鍵按鈕。</p><h3>2027年韓國能用 Google地圖嗎？</h3><p>2026-02-27 有條件批准、2026-11-13 安全條件確認、輸出預計 2027 年第一季開始；步行導航日期未公布。</p><h3>若與 109 個驗證地點相符？</h3><p>會附上韓文名稱、今日營業/休息標籤與地點詳情連結。</p>
+<h3>如何把 Google地圖儲存地點轉到 Naver地圖？</h3><p>從 Google Takeout 匯出地點（Saved Places.csv），把 CSV 拖到本頁，再點每個地點旁的 Naver地圖按鈕，就會以韓文名稱與地址開啟 Naver地圖。免費・免登入，檔案不會離開瀏覽器。</p><h3>免費嗎？</h3><p>是的，100%免費・免登入。</p><h3>我的清單會傳到伺服器嗎？</h3><p>不會。全部在瀏覽器內處理（零上傳），CSV 不會離開你的手機。</p><h3>如何取得儲存地點 CSV？</h3><p>用 Google Takeout 選擇地圖（你的地點），下載解壓後使用 Saved Places.csv。</p><h3>能在 Naver、KakaoMap 開啟嗎？</h3><p>可以，每列都有 Naver、Kakao、高德、百度 一鍵按鈕。</p><h3>2027年韓國能用 Google地圖嗎？</h3><p>2026-02-27 有條件批准、2026-11-13 安全條件確認；步行與開車路線導航的目標是在 2027 年第一季開通，截至 2026-12-27 尚未上線。開通後，每天核對的營業時間、休息時間與公休日休息，仍建議在 Korea Travel Bible 確認。</p><h3>若與 109 個驗證地點相符？</h3><p>會附上韓文名稱、今日營業/休息標籤與地點詳情連結。</p>
 <h2>更多免費首爾工具 — Korea Travel Bible</h2>
 <p><a class="big go" href="/tw/">開啟 Korea Travel Bible 網頁 App →</a></p>
 <p>小提示：加入主畫面就能像 App 一樣用（免費・免安裝）。</p>

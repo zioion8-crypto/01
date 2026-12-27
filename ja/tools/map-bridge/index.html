@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://koreatravelbible.com/ja/tools/map-bridge/"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Googleマップの保存スポットをNaverマップへ移す方法", "totalTime": "PT1M", "step": [{"@type": "HowToStep", "name": "Google Takeoutで書き出す", "text": "Google Takeoutでマップ（保存した場所）を選んでダウンロードします。"}, {"@type": "HowToStep", "name": "Saved Places.csvを探す", "text": "解凍して Saved Places.csv または Want to go.csv を探します。"}, {"@type": "HowToStep", "name": "ここにドロップ", "text": "CSVをこのページにドロップすると、Naver・Kakao・高德・百度ボタン付きチェックリストになります。"}], "dateModified": "2026-12-27"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Googleマップの保存スポットをNaverマップへ移すには？", "acceptedAnswer": {"@type": "Answer", "text": "Google Takeoutでスポットを書き出し（Saved Places.csv）、このページにCSVをドロップして、各スポットのNaverマップボタンをタップすると韓国語名と住所でNaverマップが開きます。無料・ログイン不要、ファイルはブラウザの外に出ません。"}}, {"@type": "Question", "name": "無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、100%無料・ログイン不要です。"}}, {"@type": "Question", "name": "リストはサーバーに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。すべてブラウザ内で処理します（サーバー送信ゼロ）。CSVは端末から出ません。"}}, {"@type": "Question", "name": "保存スポットのCSVはどう取得しますか？", "acceptedAnswer": {"@type": "Answer", "text": "Google Takeoutでマップ（保存した場所）を選び、ダウンロード・解凍して Saved Places.csv を使います。"}}, {"@type": "Question", "name": "NaverやKakaoMapで開けますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。各行にNaver・Kakao・高德・百度のワンタップボタンがあります。"}}, {"@type": "Question", "name": "2027年に韓国でGoogleマップは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "2026-02-27に条件付き許可、2026-11-13にセキュリティ条件の履行確認、持ち出しは2027年第1四半期開始予定です。徒歩案内の開始日は未発表です。"}}, {"@type": "Question", "name": "109の検証スポットに一致すると？", "acceptedAnswer": {"@type": "Answer", "text": "韓国語名・本日の営業/休みバッジ・スポット詳細リンクが付きます。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Googleマップの保存スポットをNaverマップへ移すには？", "acceptedAnswer": {"@type": "Answer", "text": "Google Takeoutでスポットを書き出し（Saved Places.csv）、このページにCSVをドロップして、各スポットのNaverマップボタンをタップすると韓国語名と住所でNaverマップが開きます。無料・ログイン不要、ファイルはブラウザの外に出ません。"}}, {"@type": "Question", "name": "無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、100%無料・ログイン不要です。"}}, {"@type": "Question", "name": "リストはサーバーに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。すべてブラウザ内で処理します（サーバー送信ゼロ）。CSVは端末から出ません。"}}, {"@type": "Question", "name": "保存スポットのCSVはどう取得しますか？", "acceptedAnswer": {"@type": "Answer", "text": "Google Takeoutでマップ（保存した場所）を選び、ダウンロード・解凍して Saved Places.csv を使います。"}}, {"@type": "Question", "name": "NaverやKakaoMapで開けますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。各行にNaver・Kakao・高德・百度のワンタップボタンがあります。"}}, {"@type": "Question", "name": "2027年に韓国でGoogleマップは使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "2026-02-27に条件付き許可、2026-11-13にセキュリティ条件の履行確認。徒歩・車のルート案内は2027年第1四半期の開始目標で、2026-12-27時点ではまだ未提供です。開始後も、毎日確認している営業時間・休憩時間・祝日の休業は Korea Travel Bible で確認してください。"}}, {"@type": "Question", "name": "109の検証スポットに一致すると？", "acceptedAnswer": {"@type": "Answer", "text": "韓国語名・本日の営業/休みバッジ・スポット詳細リンクが付きます。"}}]}</script>
 <link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261227a">
 <script defer src="/assets/ktb-analytics.js?v=20261227a"></script>
 <script defer src="/assets/ktb-install.js?v=20261227a"></script>
@@ -63,11 +63,13 @@ footer{color:#8a7a68;font-size:14px;margin-top:36px}
 .my-watermark{font-weight:800;font-size:15px;color:#241d16}
 .my-btns{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 .my-btns button{min-height:48px;padding:0 18px;border-radius:999px;border:1px solid #3f6b55;background:#fff;color:#3f6b55;font-size:16px;font-weight:700;cursor:pointer}
-.my-btns button.my-primary{background:#a9512c;border-color:#a9512c;color:#fff}</style>
+.my-btns button.my-primary{background:#a9512c;border-color:#a9512c;color:#fff}
+.ktb-q1{margin:12px 0 0;padding:10px 14px;border:1px solid #ffd9c9;border-left:4px solid #ff5a3c;border-radius:12px;background:#fff6f0;font-size:15px;line-height:1.55}</style>
 </head><body><main>
 <span class="badge">G2N Transfer</span>
 <h1>Googleマップの保存スポットをNaverマップへ移す方法</h1>
 <p class="ktb-lead">Googleマップの保存スポットをNaverマップへ移す方法：Google Takeoutでスポットを書き出し（Saved Places.csv）、下にCSVをドロップして、各スポットのNaverマップボタンをタップすると韓国語名と住所でNaverマップが開きます。無料・ログイン不要、ファイルはブラウザの外に出ません。確認 2026-12-27 KST。</p>
+<p class="ktb-q1" id="maps-status"><strong>韓国のGoogleマップ — 2026-12-27 時点の状況：</strong>2026-11-13 に国土交通部がセキュリティ条件の履行を確認しました。徒歩・車のルート案内は 2027 年第1四半期の開始目標で、まだ未提供です。開始後も、毎日確認している営業時間・休憩時間・祝日の休業は Korea Travel Bible での確認がおすすめです。</p>
 
 <p class="trust">100%無料・ログイン不要・サーバー送信ゼロ（リストは端末内だけで処理）</p>
 <p>韓国ではGoogleマップの保存スポットが徒歩案内で使いにくいことがあります。Google TakeoutのCSV（Saved Places.csv）をドロップするか場所名を貼り付けて、ワンタップでNaverマップへ移しましょう。</p>
@@ -101,12 +103,12 @@ https://www.google.com/maps/place/..."></textarea>
 <h2>使い方（1分）</h2>
 <ol><li><strong>Google Takeoutで書き出す</strong> — Google Takeoutでマップ（保存した場所）を選んでダウンロードします。</li><li><strong>Saved Places.csvを探す</strong> — 解凍して Saved Places.csv または Want to go.csv を探します。</li><li><strong>ここにドロップ</strong> — CSVをこのページにドロップすると、Naver・Kakao・高德・百度ボタン付きチェックリストになります。</li></ol>
 <h2>2027年に韓国でGoogleマップは使える？</h2>
-<p>徒歩案内はまだです。2026-02-27に1:5,000高精度地図データの国外持ち出しが条件付きで許可され、2026-11-13に国土交通部がセキュリティ条件の履行を最終確認しました。データ持ち出しは2027年第1四半期開始予定で、徒歩案内の開始日は未発表です。</p><p>それまではNaverマップとKakaoMapが韓国の徒歩アプリです。だから保存ピンの転送が役立ちます。</p>
+<p>徒歩・車のルート案内はまだです。2026-02-27に1:5,000高精度地図データの国外持ち出しが条件付きで許可され、2026-11-13に国土交通部がセキュリティ条件の履行を最終確認しました。徒歩・車のルート案内は2027年第1四半期の開始目標で、2026-12-27時点ではまだ未提供です。</p><p>それまではNaverマップとKakaoMapが韓国の徒歩アプリです。だから保存ピンの転送が役立ちます。</p>
 <div class="tblwrap"><table>
 <tr><th>Google Maps</th><th>Naver Map / KakaoMap</th></tr>
-<tr><td>2027 Q1 data export expected; walking directions not announced</td><td>Walking directions available now in Korea</td></tr>
+<tr><td>Directions targeted for Q1 2027; not live yet (checked 2026-12-27)</td><td>Walking directions available now in Korea</td></tr>
 </table></div>
-<h3>Googleマップの保存スポットをNaverマップへ移すには？</h3><p>Google Takeoutでスポットを書き出し（Saved Places.csv）、このページにCSVをドロップして、各スポットのNaverマップボタンをタップすると韓国語名と住所でNaverマップが開きます。無料・ログイン不要、ファイルはブラウザの外に出ません。</p><h3>無料ですか？</h3><p>はい、100%無料・ログイン不要です。</p><h3>リストはサーバーに送られますか？</h3><p>いいえ。すべてブラウザ内で処理します（サーバー送信ゼロ）。CSVは端末から出ません。</p><h3>保存スポットのCSVはどう取得しますか？</h3><p>Google Takeoutでマップ（保存した場所）を選び、ダウンロード・解凍して Saved Places.csv を使います。</p><h3>NaverやKakaoMapで開けますか？</h3><p>はい。各行にNaver・Kakao・高德・百度のワンタップボタンがあります。</p><h3>2027年に韓国でGoogleマップは使えますか？</h3><p>2026-02-27に条件付き許可、2026-11-13にセキュリティ条件の履行確認、持ち出しは2027年第1四半期開始予定です。徒歩案内の開始日は未発表です。</p><h3>109の検証スポットに一致すると？</h3><p>韓国語名・本日の営業/休みバッジ・スポット詳細リンクが付きます。</p>
+<h3>Googleマップの保存スポットをNaverマップへ移すには？</h3><p>Google Takeoutでスポットを書き出し（Saved Places.csv）、このページにCSVをドロップして、各スポットのNaverマップボタンをタップすると韓国語名と住所でNaverマップが開きます。無料・ログイン不要、ファイルはブラウザの外に出ません。</p><h3>無料ですか？</h3><p>はい、100%無料・ログイン不要です。</p><h3>リストはサーバーに送られますか？</h3><p>いいえ。すべてブラウザ内で処理します（サーバー送信ゼロ）。CSVは端末から出ません。</p><h3>保存スポットのCSVはどう取得しますか？</h3><p>Google Takeoutでマップ（保存した場所）を選び、ダウンロード・解凍して Saved Places.csv を使います。</p><h3>NaverやKakaoMapで開けますか？</h3><p>はい。各行にNaver・Kakao・高德・百度のワンタップボタンがあります。</p><h3>2027年に韓国でGoogleマップは使えますか？</h3><p>2026-02-27に条件付き許可、2026-11-13にセキュリティ条件の履行確認。徒歩・車のルート案内は2027年第1四半期の開始目標で、2026-12-27時点ではまだ未提供です。開始後も、毎日確認している営業時間・休憩時間・祝日の休業は Korea Travel Bible で確認してください。</p><h3>109の検証スポットに一致すると？</h3><p>韓国語名・本日の営業/休みバッジ・スポット詳細リンクが付きます。</p>
 <h2>無料ソウルツールをもっと — Korea Travel Bible</h2>
 <p><a class="big go" href="/ja/">Korea Travel Bibleウェブアプリを開く →</a></p>
 <p>ヒント：ホーム画面に追加するとアプリのように使えます（無料・インストール不要）。</p>

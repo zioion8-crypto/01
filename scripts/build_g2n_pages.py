@@ -32,14 +32,15 @@ LANGS = {
    how=[("Export from Google Takeout","Go to Google Takeout, choose Maps (your places), and download the archive."),
         ("Find Saved Places.csv","Unzip it and find Saved Places.csv or Want to go.csv."),
         ("Drop it here","Drop the CSV on this page — you get a checklist with one-tap Naver, Kakao, Amap and Baidu buttons for every place.")],
+   q1='<p class="ktb-q1" id="maps-status"><strong>Google Maps in Korea — status 2026-12-27:</strong> On 2026-11-13 the Ministry of Land, Infrastructure and Transport confirmed the security conditions were met; Google&#x27;s target is to start walking and driving directions in Q1 2027, and they are not live yet. Even after launch, check the hours, break times and public-holiday closures we verify daily on Korea Travel Bible.</p>',
    guide_title="Will Google Maps work in Korea in 2027?",
-   guide=["Not yet for walking directions. On 2026-02-27 Korea conditionally approved exporting 1:5,000 high-precision map data, and on 2026-11-13 the transport ministry confirmed the security conditions were met. Data export is expected to start in Q1 2027 — a directions launch date has not been announced.",
+   guide=["Not yet for walking or driving directions. On 2026-02-27 Korea conditionally approved exporting 1:5,000 high-precision map data, and on 2026-11-13 the transport ministry confirmed the security conditions were met. Google&#x27;s target is to launch walking and driving directions in Q1 2027 — not live yet as of 2026-12-27.",
           "Until then, Naver Map and KakaoMap remain the walking apps in Korea, which is why moving your saved pins matters."],
    faq=[("Is it free?","Yes — 100% free, no login, no account."),
         ("Does my list go to a server?","No. Everything runs in your browser (Zero Server Upload). Your CSV never leaves your phone."),
         ("How do I get my Google Maps saved places as CSV?","Use Google Takeout: select Maps (your places), download, unzip, and use Saved Places.csv."),
         ("Does it open in Naver and KakaoMap?","Yes — every row has Naver, Kakao, Amap and Baidu one-tap buttons."),
-        ("Will Google Maps work in Korea in 2027?","Map data export was conditionally approved on 2026-02-27, security conditions were confirmed on 2026-11-13, and export is expected to start in Q1 2027. A walking-directions launch date is not announced yet."),
+        ("Will Google Maps work in Korea in 2027?","Map data export was conditionally approved on 2026-02-27 and security conditions were confirmed on 2026-11-13. Google's target is to launch walking and driving directions in Q1 2027; as of 2026-12-27 they are not live yet. After launch, check daily-verified hours, break times and public-holiday closures on Korea Travel Bible."),
         ("What if a place matches the 109 checked spots?","You also get its Korean name, today's open/closed badge, and a link to the spot details.")],
    cards_title="More Free Seoul Tools — Korea Travel Bible",
    home_card="Open the Korea Travel Bible web app", add_home="Tip: Add to Home Screen to use it like an app — free, no install.",
@@ -63,14 +64,15 @@ LANGS = {
    how=[("Google Takeoutで書き出す","Google Takeoutでマップ（保存した場所）を選んでダウンロードします。"),
         ("Saved Places.csvを探す","解凍して Saved Places.csv または Want to go.csv を探します。"),
         ("ここにドロップ","CSVをこのページにドロップすると、Naver・Kakao・高德・百度ボタン付きチェックリストになります。")],
+   q1='<p class="ktb-q1" id="maps-status"><strong>韓国のGoogleマップ — 2026-12-27 時点の状況：</strong>2026-11-13 に国土交通部がセキュリティ条件の履行を確認しました。徒歩・車のルート案内は 2027 年第1四半期の開始目標で、まだ未提供です。開始後も、毎日確認している営業時間・休憩時間・祝日の休業は Korea Travel Bible での確認がおすすめです。</p>',
    guide_title="2027年に韓国でGoogleマップは使える？",
-   guide=["徒歩案内はまだです。2026-02-27に1:5,000高精度地図データの国外持ち出しが条件付きで許可され、2026-11-13に国土交通部がセキュリティ条件の履行を最終確認しました。データ持ち出しは2027年第1四半期開始予定で、徒歩案内の開始日は未発表です。",
+   guide=["徒歩・車のルート案内はまだです。2026-02-27に1:5,000高精度地図データの国外持ち出しが条件付きで許可され、2026-11-13に国土交通部がセキュリティ条件の履行を最終確認しました。徒歩・車のルート案内は2027年第1四半期の開始目標で、2026-12-27時点ではまだ未提供です。",
           "それまではNaverマップとKakaoMapが韓国の徒歩アプリです。だから保存ピンの転送が役立ちます。"],
    faq=[("無料ですか？","はい、100%無料・ログイン不要です。"),
         ("リストはサーバーに送られますか？","いいえ。すべてブラウザ内で処理します（サーバー送信ゼロ）。CSVは端末から出ません。"),
         ("保存スポットのCSVはどう取得しますか？","Google Takeoutでマップ（保存した場所）を選び、ダウンロード・解凍して Saved Places.csv を使います。"),
         ("NaverやKakaoMapで開けますか？","はい。各行にNaver・Kakao・高德・百度のワンタップボタンがあります。"),
-        ("2027年に韓国でGoogleマップは使えますか？","2026-02-27に条件付き許可、2026-11-13にセキュリティ条件の履行確認、持ち出しは2027年第1四半期開始予定です。徒歩案内の開始日は未発表です。"),
+        ("2027年に韓国でGoogleマップは使えますか？","2026-02-27に条件付き許可、2026-11-13にセキュリティ条件の履行確認。徒歩・車のルート案内は2027年第1四半期の開始目標で、2026-12-27時点ではまだ未提供です。開始後も、毎日確認している営業時間・休憩時間・祝日の休業は Korea Travel Bible で確認してください。"),
         ("109の検証スポットに一致すると？","韓国語名・本日の営業/休みバッジ・スポット詳細リンクが付きます。")],
    cards_title="無料ソウルツールをもっと — Korea Travel Bible",
    home_card="Korea Travel Bibleウェブアプリを開く", add_home="ヒント：ホーム画面に追加するとアプリのように使えます（無料・インストール不要）。",
@@ -94,14 +96,15 @@ LANGS = {
    how=[("從 Google Takeout 匯出","到 Google Takeout 選擇地圖（你的地點）並下載。"),
         ("找到 Saved Places.csv","解壓縮後找到 Saved Places.csv 或 Want to go.csv。"),
         ("拖到這裡","把 CSV 拖到本頁，即得附 Naver、Kakao、高德、百度 一鍵按鈕的清單。")],
+   q1='<p class="ktb-q1" id="maps-status"><strong>韓國 Google地圖 — 2026-12-27 狀態：</strong>2026-11-13 國土交通部確認安全條件已履行；步行與開車路線導航目標在 2027 年第一季開通，目前尚未上線。開通後，每天核對的營業時間、休息時間與公休日休息，仍建議在 Korea Travel Bible 確認。</p>',
    guide_title="2027年韓國能用 Google地圖嗎？",
-   guide=["步行導航還不行。2026-02-27 韓國有條件批准 1:5,000 高精度地圖資料輸出，2026-11-13 國土交通部確認安全條件已履行。資料輸出預計 2027 年第一季開始，步行導航上線日期尚未公布。",
+   guide=["步行與開車路線導航還不行。2026-02-27 韓國有條件批准 1:5,000 高精度地圖資料輸出，2026-11-13 國土交通部確認安全條件已履行。步行與開車路線導航的目標是在 2027 年第一季開通，截至 2026-12-27 尚未上線。",
           "在此之前，Naver地圖與 KakaoMap 仍是韓國步行主力，所以先把儲存圖釘轉過去最實用。"],
    faq=[("免費嗎？","是的，100%免費・免登入。"),
         ("我的清單會傳到伺服器嗎？","不會。全部在瀏覽器內處理（零上傳），CSV 不會離開你的手機。"),
         ("如何取得儲存地點 CSV？","用 Google Takeout 選擇地圖（你的地點），下載解壓後使用 Saved Places.csv。"),
         ("能在 Naver、KakaoMap 開啟嗎？","可以，每列都有 Naver、Kakao、高德、百度 一鍵按鈕。"),
-        ("2027年韓國能用 Google地圖嗎？","2026-02-27 有條件批准、2026-11-13 安全條件確認、輸出預計 2027 年第一季開始；步行導航日期未公布。"),
+        ("2027年韓國能用 Google地圖嗎？","2026-02-27 有條件批准、2026-11-13 安全條件確認；步行與開車路線導航的目標是在 2027 年第一季開通，截至 2026-12-27 尚未上線。開通後，每天核對的營業時間、休息時間與公休日休息，仍建議在 Korea Travel Bible 確認。"),
         ("若與 109 個驗證地點相符？","會附上韓文名稱、今日營業/休息標籤與地點詳情連結。")],
    cards_title="更多免費首爾工具 — Korea Travel Bible",
    home_card="開啟 Korea Travel Bible 網頁 App", add_home="小提示：加入主畫面就能像 App 一樣用（免費・免安裝）。",
@@ -125,14 +128,15 @@ LANGS = {
    how=[("从 Google Takeout 导出","到 Google Takeout 选择地图（你的地点）并下载。"),
         ("找到 Saved Places.csv","解压后找到 Saved Places.csv 或 Want to go.csv。"),
         ("拖到这里","把 CSV 拖到本页，即得附 Naver、Kakao、高德、百度 一键按钮的清单。")],
+   q1='<p class="ktb-q1" id="maps-status"><strong>韩国地图数据开放状态（2026-12-27）：</strong>2026-11-13 韩国国土交通部确认安全条件已履行；步行・驾车路线导航目标在 2027 年第一季度开通，目前尚未开通。开通后，每天核验的营业时间・休息时间・公休日休息，仍建议在首尔攻略确认。</p>',
    guide_title="2027年韩国能用 Google地图吗？",
-   guide=["步行导航还不行。2026-02-27 韩国有条件批准 1:5,000 高精度地图数据输出，2026-11-13 国土交通部确认安全条件已履行。数据输出预计 2027 年第一季开始，步行导航上线日期尚未公布。",
+   guide=["步行与驾车路线导航还不行。2026-02-27 韩国有条件批准 1:5,000 高精度地图数据输出，2026-11-13 国土交通部确认安全条件已履行。步行与驾车路线导航目标在 2027 年第一季度开通，截至 2026-12-27 尚未开通。",
           "在此之前，Naver地图与 KakaoMap 仍是韩国步行主力，所以先把保存图钉转过去最实用。"],
    faq=[("免费吗？","是的，100%免费・免登录。"),
         ("我的清单会传到服务器吗？","不会。全部在浏览器内处理（零上传），CSV 不会离开你的手机。"),
         ("如何取得保存地点 CSV？","用 Google Takeout 选择地图（你的地点），下载解压后使用 Saved Places.csv。"),
         ("能在 Naver、KakaoMap 打开吗？","可以，每列都有 Naver、Kakao、高德、百度 一键按钮。"),
-        ("2027年韩国能用 Google地图吗？","2026-02-27 有条件批准、2026-11-13 安全条件确认、输出预计 2027 年第一季开始；步行导航日期未公布。"),
+        ("2027年韩国能用 Google地图吗？","2026-02-27 有条件批准、2026-11-13 安全条件确认；步行与驾车路线导航目标在 2027 年第一季度开通，截至 2026-12-27 尚未开通。开通后，每天核验的营业时间・休息时间・公休日休息，仍建议在首尔攻略确认。"),
         ("若与 109 个验证地点相符？","会附上韩文名称、今日营业/休息标签与地点详情链接。")],
    cards_title="更多免费首尔工具 — 首尔攻略",
    home_card="打开首尔攻略网页 App", add_home="小提示：加入主屏幕就能像 App 一样用（免费・免安装）。",
@@ -156,14 +160,15 @@ LANGS = {
    how=[("Exporta desde Google Takeout","En Google Takeout elige Maps (tus lugares) y descarga el archivo."),
         ("Busca Saved Places.csv","Descomprímelo y busca Saved Places.csv o Want to go.csv."),
         ("Suéltalo aquí","Suelta el CSV en esta página y obtén una lista con botones de Naver, Kakao, Amap y Baidu.")],
+   q1='<p class="ktb-q1" id="maps-status"><strong>Google Maps en Corea — estado al 2026-12-27:</strong> El 2026-11-13 el Ministerio de Tierra, Infraestructura y Transporte confirmó las condiciones de seguridad; las direcciones a pie y en coche tienen como objetivo abrir en el primer trimestre de 2027 y todavía no están disponibles. Aun después de abrir, conviene confirmar en Korea Travel Bible los horarios, las pausas y los cierres en festivos que verificamos a diario.</p>',
    guide_title="¿Funcionará Google Maps en Corea en 2027?",
-   guide=["Todavía no para caminar. El 2026-02-27 Corea aprobó condicionalmente exportar datos de mapas 1:5,000, y el 2026-11-13 el ministerio confirmó las condiciones de seguridad. La exportación empezaría en el primer trimestre de 2027; no hay fecha anunciada para direcciones a pie.",
+   guide=["Todavía no para direcciones a pie ni en coche. El 2026-02-27 Corea aprobó condicionalmente exportar datos de mapas 1:5,000, y el 2026-11-13 el ministerio confirmó las condiciones de seguridad. El objetivo es abrir las direcciones a pie y en coche en el primer trimestre de 2027; al 2026-12-27 todavía no están disponibles.",
           "Hasta entonces, Naver Map y KakaoMap siguen siendo las apps para caminar en Corea, por eso conviene mover tus pines guardados."],
    faq=[("¿Es gratis?","Sí — 100% gratis, sin registro."),
         ("¿Mi lista va a un servidor?","No. Todo funciona en tu navegador (cero subida). Tu CSV nunca sale de tu móvil."),
         ("¿Cómo consigo el CSV de lugares guardados?","Con Google Takeout: elige Maps (tus lugares), descarga, descomprime y usa Saved Places.csv."),
         ("¿Se abre en Naver y KakaoMap?","Sí — cada fila tiene botones de Naver, Kakao, Amap y Baidu."),
-        ("¿Funcionará Google Maps en Corea en 2027?","Exportación aprobada condicionalmente el 2026-02-27, seguridad confirmada el 2026-11-13, inicio previsto en el primer trimestre de 2027. Sin fecha para direcciones a pie."),
+        ("¿Funcionará Google Maps en Corea en 2027?","Exportación aprobada condicionalmente el 2026-02-27 y seguridad confirmada el 2026-11-13. El objetivo es abrir las direcciones a pie y en coche en el primer trimestre de 2027; al 2026-12-27 todavía no están disponibles. Después de abrir, conviene confirmar en Korea Travel Bible los horarios, las pausas y los cierres en festivos que verificamos a diario."),
         ("¿Y si coincide con los 109 lugares verificados?","Verás su nombre en coreano, si abre hoy, y un enlace al detalle.")],
    cards_title="Más herramientas gratis de Seúl — Korea Travel Bible",
    home_card="Abrir la web app Korea Travel Bible", add_home="Consejo: Añadir a pantalla de inicio para usarla como app — gratis, sin instalar.",
@@ -269,7 +274,8 @@ footer{color:#8a7a68;font-size:14px;margin-top:36px}
 .my-watermark{font-weight:800;font-size:15px;color:#241d16}
 .my-btns{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 .my-btns button{min-height:48px;padding:0 18px;border-radius:999px;border:1px solid #3f6b55;background:#fff;color:#3f6b55;font-size:16px;font-weight:700;cursor:pointer}
-.my-btns button.my-primary{background:#a9512c;border-color:#a9512c;color:#fff}"""
+.my-btns button.my-primary{background:#a9512c;border-color:#a9512c;color:#fff}
+.ktb-q1{margin:12px 0 0;padding:10px 14px;border:1px solid #ffd9c9;border-left:4px solid #ff5a3c;border-radius:12px;background:#fff6f0;font-size:15px;line-height:1.55}"""
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -383,6 +389,7 @@ def page(lang, d):
 </head><body><main>
 <span class="badge">{"高德 / 百度 / Naver" if lang == "cn" else "G2N Transfer"}</span>
 <h1>{esc(d['official'])}</h1>
+{d['q1']}
 {converter}
 <h2>{esc(d['how_title'])}</h2>
 <ol>{how_html}</ol>
@@ -390,7 +397,7 @@ def page(lang, d):
 {guide_html}
 <div class="tblwrap"><table>
 <tr><th>Google Maps</th><th>Naver Map / KakaoMap</th></tr>
-<tr><td>2027 Q1 data export expected; walking directions not announced</td><td>Walking directions available now in Korea</td></tr>
+<tr><td>Directions targeted for Q1 2027; not live yet (checked 2026-12-27)</td><td>Walking directions available now in Korea</td></tr>
 </table></div>
 {faq_html}
 <h2>{esc(d['cards_title'])}</h2>
