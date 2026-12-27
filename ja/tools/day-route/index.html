@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動">
 <meta name="twitter:description" content="ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動", "url": "https://koreatravelbible.com/ja/tools/day-route/", "description": "ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。", "applicationCategory": "TravelApplication", "operatingSystem": "Any (web browser)", "inLanguage": "ja", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["18 Seoul areas, 2–5 picked at a time, ordered by distance", "Subway line, stop count and minutes for every hop, with the transfer station", "The 01A, 01B, 402, 405, 401 and 143 buses where they actually stop", "One verified place at each stop, with hours, price and both map links", "Rain plan and a T-money checklist", "The way back to the hotel area with the last-train warning", "A shareable link that restores the same route", "English, Japanese, Chinese (traditional and simplified) and Spanish"], "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動", "url": "https://koreatravelbible.com/ja/tools/day-route/", "description": "ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。", "applicationCategory": "TravelApplication", "operatingSystem": "Any (web browser)", "inLanguage": "ja", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["18 Seoul areas, 2–5 picked at a time, ordered by distance", "Subway line, stop count and minutes for every hop, with the transfer station", "The 01A, 01B, 402, 405, 401 and 143 buses where they actually stop", "One verified place at each stop, with hours, price and both map links", "Rain plan and a T-money checklist", "The way back to the hotel area with the last-train warning", "A shareable link that restores the same route", "English, Japanese, Chinese (traditional and simplified) and Spanish"], "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}, "dateModified": "2026-12-27"}</script>
 <style>
 :root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167;--sage:#f2f7f3;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
@@ -1555,6 +1555,7 @@ $('#copied').addEventListener('click', function(e){ var i = e.target.closest('in
 
 /* ---------------------------------------------------------------- boot */
 function paintAll(){
+  setLangButtons(); /* 776 P3-2: aria-pressed follows in-place language switch */
   paintStatic();
   paintPrep();
   paintPick();
@@ -1660,5 +1661,5 @@ else repaintBottom();
      between ?lang= and navigator.language — so a reader who came from /ja/ still
      lands on Japanese, and a first visit still follows the browser. -->
 <script src="/assets/ktb-lang-link.js?v=20261227a" defer></script>
-<script src="/assets/ktb-install.js?v=20261227a" defer></script><script src="/assets/ktb-route-share.js?v=20261227a" defer></script></body>
+<script src="/assets/ktb-install.js?v=20261227a" defer></script><script src="/assets/ktb-route-share.js?v=20261227a" defer></script><section class="ktb-checked" data-838="1"><p>確認 2026-12-27 KST</p><p>出典</p><ul><li><a href="https://royal.khs.go.kr/ROYAL/contents/R702000000.do/" rel="nofollow noopener">Royal Palaces and Tombs Center (royal.khs.go.kr)</a> — 2026-12-27</li></ul></section></body>
 </html>

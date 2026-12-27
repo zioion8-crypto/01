@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build static /open-today/ tables (5 languages) from spot-status contract."""
 import json, html, os, sys
+from urllib.parse import quote as _urlquote, urlparse
 
 # Cache-bust stamp derived from run date (same rule as gen_pages ASSET_VER);
 # a hardcoded stamp regresses pages when regenerated after the daily bump.
@@ -131,6 +132,72 @@ PC_CSS='''.ktb-pc-sec{margin:22px 0 8px}.ktb-pc-sec h2{font-size:1.15rem;margin:
 # cn stays without it (existing cn-exclusion policy — Baidu does not wait on blocked domains).
 TP_SCRIPT='''<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjEzNDUw.js?t=613450'; document.head.appendChild(script); })(); </script>'''
 
+
+# 838 P0-2: question-form H2 + first-sentence answer per spot (AI search), 5 languages.
+# 838 P1-2: public hub/data/open-today.json (CC BY 4.0) generated below after the loop.
+QA={
+'en':dict(city_q='Which {city} places are open today?',city_a='Of {total} {city} places, {o} are open today, {c} closed, {n} with a notice, {u} not confirmed.',
+ q='Is {name} open today?',open='Yes \u2014 open today, {date}.',closed='No \u2014 closed today, {date}.',
+ notice='Open today, with a notice \u2014 {date}.',unknown='Not confirmed for today, {date} \u2014 we have not observed it; it is never shown as open.',
+ hours='Hours',closed_lbl='Regular closing',tom='Tomorrow, {date}: {status}.',source='Source',checked='Checked'),
+'ja':dict(city_q='{city}で今日開いているスポットは？',city_a='{city}の{total}スポットのうち、今日は営業{o}・休み{c}・告知{n}・未確認{u}です。',
+ q='{name}は今日開いていますか？',open='はい \u2014 {date}は営業しています。',closed='いいえ \u2014 {date}は休みです。',
+ notice='営業していますが告知があります \u2014 {date}。',unknown='{date}は未確認です \u2014 観測できていないため、営業中とは表示しません。',
+ hours='営業時間',closed_lbl='定休日',tom='明日{date}：{status}。',source='出典',checked='確認'),
+'tw':dict(city_q='{city}今天有哪些景點有開？',city_a='{city}{total}個景點中，今天營業{o}・公休{c}・公告{n}・未確認{u}。',
+ q='{name}今天有開嗎？',open='有 \u2014 {date}營業中。',closed='沒有 \u2014 {date}公休。',
+ notice='今天營業，但有公告 \u2014 {date}。',unknown='{date}尚未確認 \u2014 尚未觀測到，絕不顯示為營業中。',
+ hours='營業時間',closed_lbl='固定公休',tom='明天{date}：{status}。',source='來源',checked='核對'),
+'cn':dict(city_q='{city}今天有哪些地点开门？',city_a='{city}{total}个地点中，今天营业{o}·休息{c}·公告{n}·未确认{u}。',
+ q='{name}今天开门吗？',open='开 \u2014 {date}营业中。',closed='不开 \u2014 {date}休息。',
+ notice='今天营业，但有公告 \u2014 {date}。',unknown='{date}尚未确认 \u2014 尚未观测到，绝不显示为营业中。',
+ hours='营业时间',closed_lbl='固定休息',tom='明天{date}：{status}。',source='来源',checked='核对'),
+'es':dict(city_q='\u00bfQu\u00e9 lugares de {city} abren hoy?',city_a='De {total} lugares de {city}, hoy {o} est\u00e1n abiertos, {c} cerrados, {n} con aviso y {u} sin confirmar.',
+ q='\u00bfAbre hoy {name}?',open='S\u00ed \u2014 abre hoy, {date}.',closed='No \u2014 hoy est\u00e1 cerrado, {date}.',
+ notice='Abre hoy, con un aviso \u2014 {date}.',unknown='Sin confirmar para hoy, {date} \u2014 no lo hemos observado; nunca se muestra como abierto.',
+ hours='Horario',closed_lbl='Cierre regular',tom='Ma\u00f1ana, {date}: {status}.',source='Fuente',checked='Comprobado')}
+CITY_L={'en':{'Seoul':'Seoul','Busan':'Busan','Jeju':'Jeju'},'ja':{'Seoul':'\u30bd\u30a6\u30eb','Busan':'\u91dc\u5c71','Jeju':'\u6e08\u5dde'},
+ 'tw':{'Seoul':'\u9996\u723e','Busan':'\u91dc\u5c71','Jeju':'\u6fdf\u5dde'},'cn':{'Seoul':'\u9996\u5c14','Busan':'\u91dc\u5c71','Jeju':'\u6d4e\u5dde'},
+ 'es':{'Seoul':'Se\u00fal','Busan':'Bus\u00e1n','Jeju':'Jeju'}}
+def qa_date(d,lg):
+ wd=d.weekday()  # Mon=0
+ if lg=='en':return d.strftime('%A %-d %B %Y')
+ if lg=='ja':return f"{d.year}\u5e74{d.month}\u6708{d.day}\u65e5\uff08{'\u6708\u706b\u6c34\u6728\u91d1\u571f\u65e5'[wd]}\uff09"
+ if lg=='tw':return f"{d.year}\u5e74{d.month}\u6708{d.day}\u65e5\uff08\u9031{'\u4e00\u4e8c\u4e09\u56db\u4e94\u516d\u65e5'[wd]}\uff09"
+ if lg=='cn':return f"{d.year}\u5e74{d.month}\u6708{d.day}\u65e5\uff08\u5468{'\u4e00\u4e8c\u4e09\u56db\u4e94\u516d\u65e5'[wd]}\uff09"
+ months=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
+ days=['lunes','martes','mi\u00e9rcoles','jueves','viernes','s\u00e1bado','domingo']
+ return f"{days[wd]} {d.day} de {months[d.month-1]} de {d.year}"
+def qa_section(lg,cfg):
+ from urllib.parse import urlparse
+ q=QA[lg]; parts=['<section class="ktb-ot-qa">']
+ for city in ('Seoul','Busan','Jeju'):
+  cs=[s for s in spots if s['city']==city]
+  cc=Counter(status_on(s,today) for s in cs)
+  parts.append(f'<h2>{esc(q["city_q"].format(city=CITY_L[lg][city]))}</h2><p>'
+   +esc(q['city_a'].format(city=CITY_L[lg][city],total=len(cs),o=cc['open'],c=cc['closed'],n=cc['notice'],u=cc['unknown'])
+        +f" {q['checked']} {checked} KST.")+'</p>')
+ for s in spots:
+  r=rich[s['no']]; name=s.get(cfg['name']) or s['en']
+  st=status_on(s,today); tom_st=status_on(s,tomorrow)
+  first=q[st].format(date=qa_date(today,lg))
+  hrs=loc_out(field(r.get('hours'),lg),lg); cls=loc_out(field(r.get('closed'),lg),lg)
+  extra=''
+  if hrs:extra+=f" {q['hours']}: {hrs}."
+  if cls:extra+=f" {q['closed_lbl']}: {cls}."
+  first=first+extra+f" {q['checked']} {checked} KST."
+  tom_lbl=cfg[tom_st] if tom_st in cfg else cfg['unk']
+  second=q['tom'].format(date=qa_date(tomorrow,lg),status=tom_lbl)
+  src=_urlquote(r.get('sourceUrl') or '', safe=":/?#[]@!$&'()*+,;=%")
+  src_html=''
+  if src and not (lg=='cn' and 'google.' in urlparse(src).netloc):
+   src_html=f' {esc(q["source"])}: <a href="{esc(src)}" rel="noopener">{esc(urlparse(src).netloc)}</a>'
+  parts.append(f'<article class="ktb-ot-a" id="spot-{s["no"]}-a"><h2>{esc(q["q"].format(name=name))}</h2>'
+   f'<p>{esc(first)}</p><p>{esc(second)}{src_html} <a href="#spot-{s["no"]}">#{s["no"]}</a></p></article>')
+ parts.append('</section>')
+ return ''.join(parts)
+QA_CSS='.ktb-ot-qa{margin:28px 0}.ktb-ot-qa h2{font-size:1.05rem;margin:18px 0 6px}.ktb-ot-a{border-top:1px solid #f0d8c8;padding:2px 0 8px}.ktb-ot-a p{margin:4px 0}'
+
 def esc(x):return html.escape(html.unescape(str(x or '')),quote=True)  # name data may already carry &amp; — never double-escape
 def field(v,lg):
  if isinstance(v,dict):return v.get(lg) or v.get('en') or ''
@@ -196,6 +263,9 @@ for lg,cfg in L.items():
       f'<a href="{esc(KLOOK_AREX[lg])}" target="_blank" rel="sponsored noopener" data-ktb-partner="klook"><b>{esc(PC[lg]["c3b"])}</b><span>{esc(PC[lg]["c3s"])}</span></a>'
       f'</div><p class="ktb-pc-ref">{esc(PC[lg]["ref"])}</p></section>')
  _tp='' if lg=='cn' else TP_SCRIPT+'\n'
+ _qa=qa_section(lg,cfg)
+ _gtag='' if lg=='cn' else '<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag(\'js\',new Date());gtag(\'config\',\'G-LZJCQWM2YS\');</script>'
+ _ext='' if lg=='cn' else f'<script defer src="/assets/ktb-analytics.js?v={VER}"></script><script defer src="/assets/ktb-share.js?v={VER}"></script>'
  _ld=json.dumps({"@context":"https://schema.org","@graph":[
    {"@type":"WebPage","name":cfg['title'],"url":canon,"inLanguage":cfg['lang'],"dateModified":checked,
     "isPartOf":{"@type":"WebSite","name":"Korea Travel Bible","alternateName":["首尔攻略","首尔自由行攻略"],"url":"https://koreatravelbible.com/"}},
@@ -208,13 +278,13 @@ for lg,cfg in L.items():
 <meta property="og:title" content="{esc(cfg['title'])}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{canon}"><meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-{lg}-1200x630.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(cfg['title'])}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:image" content="https://koreatravelbible.com/assets/og/ktb-og-{lg}-1200x630.png">
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-LZJCQWM2YS');</script><link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
-{_tp}<script defer src="/assets/ktb-analytics.js?v={VER}"></script><script defer src="/assets/ktb-share.js?v={VER}"></script><style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}</style></head>
+{_gtag}<link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
+{_tp}{_ext}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}{QA_CSS}</style></head>
 <body><p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
 <h1>{esc(cfg['h1'])}</h1><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">
 <div class="tw"><table><thead><tr>{''.join(f'<th>{esc(h)}</th>' for h in cfg['heads'])}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
-{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
+{_qa}{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
 <p><a href="/stats/">{esc(X[lg]['stats'])}</a> · <a href="{X[lg]['nb']}">{esc(X[lg]['nbl'])}</a> · <a href="{_bk}">{esc(CTA[lg]['book'])}</a></p>
 <script>document.getElementById('q').addEventListener('input',function(e){{var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){{r.style.display=r.dataset.search.includes(q)?'':'none'}})}});</script>
 <script>(function(){{var d=new URLSearchParams(location.search).get('day');if(!d)return;var days=['sun','mon','tue','wed','thu','fri','sat'];var i=days.indexOf(d.toLowerCase().slice(0,3));if(i<0)return;var wd=new Intl.DateTimeFormat('en-US',{{timeZone:'Asia/Seoul',weekday:'short'}}).format(new Date()).toLowerCase();var today=days.indexOf(wd);var col=i===today?3:(i===(today+1)%7?4:0);var t=document.querySelector('table');if(!t)return;t.setAttribute('data-day-selected',days[i]);if(col){{t.querySelectorAll('tr').forEach(function(r){{var c=r.children[col-1];if(c){{c.style.background='#ffe9d6';c.style.fontWeight='700';}}}});}}}})();</script>
@@ -222,3 +292,34 @@ for lg,cfg in L.items():
  out=os.path.join(ROOT,cfg['path'],'index.html');os.makedirs(os.path.dirname(out),exist_ok=True)
  open(out,'w',encoding='utf-8').write(page)
  print(cfg['path'],len(rows),counts,'tomorrow_closed',len(tom_closed))
+
+
+# 838 P1-2: public open-today.json (CC BY 4.0), regenerated daily with the pages.
+import re as _re
+def _slug(en):
+ base=_re.sub(r'\([^)]*\)','',en).lower()
+ return _re.sub(r'[^a-z0-9]+','-',base).strip('-')
+_ot={"meta":{"title":"Korea Travel Bible \u2014 109 places open today",
+ "source":"https://koreatravelbible.com/open-today/","updated":checked,
+ "checkedAt":meta.get('checkedAt'),"timezone":"Asia/Seoul","total":109,
+ "coverage":{"checked":cov,"daily":105,"weekly":4},
+ "license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0/",
+ "citation":f"Korea Travel Bible \u2014 109 places open today (checked {checked} KST). https://koreatravelbible.com/open-today/",
+ "rule":"open|closed_today|notice|unknown; unknown = not observed, never shown as open. Tomorrow follows published closing rules."},
+ "spots":[]}
+for s in spots:
+ r=rich[s['no']]
+ def _f(key):
+  v=r.get(key) or {}
+  return {"en":v.get('en',''),"ja":v.get('ja',''),"zh":v.get('tw',''),"cn":v.get('cn',''),"es":v.get('es','')} if isinstance(v,dict) else {"en":str(v)}
+ _ot['spots'].append({"no":s['no'],"slug":_slug(s['en']),"city":s['city'],"grp":s['grp'],"area":s.get('area',''),
+  "name":{"en":s.get('en',''),"ja":s.get('ja',''),"zh":s.get('zh',''),"cn":s.get('cn',''),"es":s.get('es','')},
+  "statusToday":status['spots'][str(s['no'])]['status'],
+  "statusTomorrow":'closed_today' if status_on(s,tomorrow)=='closed' else status_on(s,tomorrow),
+  "hours":_f('hours'),"closed":_f('closed'),"verified":s.get('verified') or checked,
+  "sourceUrl":r.get('sourceUrl',''),
+  "page":f"https://koreatravelbible.com/open-today/#spot-{s['no']}"})
+assert len(_ot['spots'])==109
+with open(os.path.join(ROOT,'hub/data/open-today.json'),'w',encoding='utf-8') as _fh:
+ json.dump(_ot,_fh,ensure_ascii=False,indent=1)
+print('hub/data/open-today.json',len(_ot['spots']))

@@ -1132,6 +1132,7 @@ HCOPY = {
         period="Seollal runs {a} to {b}; the day itself is {day}.",
         palace_seollal="At the last Seollal the palace office opened the four palaces and Jongmyo free for the five-day holiday (14–18 Feb 2026); the notice for this one is published closer to the date.",
         shift="{place} would close on {wd}, which is a holiday: it opens that day and takes {next} as its closing day instead.",
+        q_h2="Is {c} open on {hol} {year}?", a_h2="Yes \u2014 {n} of the {total} checked {c} places publish themselves open on {hol} day, {datewd}; {k} publish that day as closed. Checked {d} KST.", day_line="{date}: {k} of {total} checked places close by their published rules.", days_h="The four Seollal days",
         back="All checked places in {c}",
     ),
     "ja": dict(
@@ -1164,6 +1165,7 @@ HCOPY = {
         period="旧正月の連休は{a}から{b}まで、当日は{day}です。",
         palace_seollal="前回の旧正月（2026年）は、宮殿当局が4大宮と宗廟を5日間無料開放しました。今回の告知は近づいてから出ます。",
         shift="{place}の定休日{wd}が祝日に重なるため、その日は開館し、代わりに{next}が休館日になります。",
+        q_h2="{c}は{year}年の{hol}に開いていますか？", a_h2="はい \u2014 確認済み{total}か所のうち{n}か所が{hol}当日（{datewd}）に開くと公表し、{k}か所が当日休みと公表しています。確認 {d} KST。", day_line="{date}：確認済み{total}か所のうち{k}か所が公表ルールで休み。", days_h="旧正月の4日間",
         back="{c}の確認済みスポット一覧",
     ),
     "tw": dict(
@@ -1196,6 +1198,7 @@ HCOPY = {
         period="舊正月連假為{a}至{b}，當天是{day}。",
         palace_seollal="上一次舊正月（2026年）宮殿當局開放四大宮與宗廟五天免費參觀；這次的公告會在接近時發布。",
         shift="{place}的每週休館日{wd}遇上假日，當天開放，改以{next}為休館日。",
+        q_h2="{c}在{year}年{hol}有開放嗎？", a_h2="有 \u2014 已查證{total}處中有{n}處公告{hol}當天（{datewd}）開放，{k}處公告當天休息。核對 {d} KST。", day_line="{date}：已查證{total}處中有{k}處依公告規則休息。", days_h="舊正月四天",
         back="{c}已查證景點一覽",
     ),
     "cn": dict(
@@ -1228,6 +1231,7 @@ HCOPY = {
         period="旧正月连假为{a}至{b}，当天是{day}。",
         palace_seollal="上一次旧正月（2026年）宫殿当局开放四大宫和宗庙五天免费参观；这次的公告会在临近时发布。",
         shift="{place}的每周闭馆日{wd}遇上假日，当天开放，改以{next}为闭馆日。",
+        q_h2="{c}在{year}年{hol}开放吗？", a_h2="开放 \u2014 已核实{total}个地点中有{n}个公告{hol}当天（{datewd}）开放，{k}个公告当天闭馆。核对 {d} KST。", day_line="{date}：已核实{total}个地点中有{k}个按公告规则闭馆。", days_h="旧正月四天",
         back="{c}已核实地点一览",
     ),
     "es": dict(
@@ -1260,6 +1264,7 @@ HCOPY = {
         period="Seollal va del {a} al {b}; el día propio es el {day}.",
         palace_seollal="En el Seollal de 2026 la oficina de palacios abrió gratis los cuatro palacios y Jongmyo durante los cinco días de fiesta; el aviso de este año se publica más cerca de la fecha.",
         shift="{place} cerraría el {wd}, que es festivo: abre ese día y pasa su cierre al {next}.",
+        q_h2="¿Está abierto {c} en {hol} {year}?", a_h2="Sí \u2014 {n} de los {total} lugares comprobados de {c} se publican abiertos el día de {hol}, {datewd}; {k} publican ese día como cierre. Comprobado {d} KST.", day_line="{date}: {k} de {total} lugares comprobados cierran según sus reglas publicadas.", days_h="Los cuatro días de Seollal",
         back="Todos los lugares comprobados de {c}",
     ),
 }
@@ -1473,11 +1478,11 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
           '<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-%s-1200x630.png">'
           % (E(title), E(desc), E(url), E(BRAND[lang]), lang))
 
-    ld = ""
-    if lang != "cn":  # a mainland browser must not parse a single script
-        ld = ('<script type="application/ld+json">%s</script>' % json.dumps({
+    ld = ('<script type="application/ld+json">%s</script>' % json.dumps({
             "@context": "https://schema.org",
             "@graph": [
+                {"@type": "WebPage", "name": c["h1"].format(**fill), "url": url,
+                 "dateModified": d, "inLanguage": HREFLANG[lang]},
                 {"@type": "BreadcrumbList", "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": BRAND[lang], "item": HOME[lang]},
                     {"@type": "ListItem", "position": 2, "name": STR_EXTRA[lang]["near"], "item": HUB[lang]},
@@ -1518,6 +1523,34 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
                       '<div class="ds-feed-h"><div><h2 id="ds-shut-h">%s</h2></div></div>'
                       '<div class="ds-grid">%s</div></section>'
                       % (E(c["closed_h"].format(**fill)), "".join(closed_cards)))
+    total = sum(1 for _s in data["spots"] if _s["city"] == city)
+    fill.update(total=total, year=win["day"].year)
+    qa_html = ""
+    if key == "seollal":
+        day_lines = []
+        kinds_by_date = {}
+        for _h in (clos.get("holidays") or []):
+            kinds_by_date[_h["date"]] = _h.get("kind")
+        _dt = win["first"]
+        while _dt <= win["last"]:
+            _wd = (_dt.weekday() + 1) % 7
+            _kind = kinds_by_date.get(_dt.isoformat())
+            _k = 0
+            for _s in data["spots"]:
+                if _s["city"] != city:
+                    continue
+                _ce = (clos.get("spots") or {}).get(str(_s["no"])) or {}
+                if _kind and _kind in (_ce.get("hol") or []):
+                    _k += 1
+                elif _wd in (_ce.get("w") or []) and not _ce.get("shift"):
+                    _k += 1
+            day_lines.append(c["day_line"].format(date=fmt_dateday(lang, _dt), k=_k, total=total))
+            _dt += datetime.timedelta(days=1)
+        qa_html = ('<section class="ktb-hol-qa"><h2>%s</h2><p>%s</p>'
+                   '<h3>%s</h3><ul>%s</ul></section>'
+                   % (E(c["q_h2"].format(**fill)), E(c["a_h2"].format(**fill)),
+                      E(c["days_h"]),
+                      "".join("<li>%s</li>" % E(x) for x in day_lines)))
     hero = ('<header class="ds-hero">'
             '<span class="ds-hero-k">%s &#183; %s</span>'
             '<h1 class="ds-hero-h">%s</h1>%s'
@@ -1525,7 +1558,7 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
             '<a class="ds-kml" href="%s" download="Korea_Local_Guide_Spots_109.kml">'
             '<i aria-hidden="true">\U0001F5FA\uFE0F</i><span>%s</span></a></header>'
             % (E(CITY[lang][city]), E(hol), E(c["h1"].format(**fill)),
-               ds_stats(lang, n, n_solo), E(lead), E(KML_URL), E(DS_T[lang]["kml"])))
+               ds_stats(lang, n, n_solo), E(lead), E(KML_URL), E(DS_T[lang]["kml"]))) + qa_html
     return ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero,
                     feed_html, prose_html, idx_lbl=STR_EXTRA[lang]["near"])
 

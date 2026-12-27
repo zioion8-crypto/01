@@ -207,6 +207,82 @@ def lock_language(page: str, slug: str, lang: str) -> str:
     raise SystemExit(f"{slug}: language init pattern not found")
 
 
+# 838 P0-3/P0-4: per-tool fact-check date (the day its facts were last
+# actually re-read against the operator; never bump without re-reading) and
+# official sources for the pages that had none.  Sources were fetched and
+# returned HTTP 200 on 2026-12-27; subway/transit/day-route therefore carry
+# that date, the rest keep the date already stated in their body copy.
+CHECKED = {
+    "airport-transfer": "2026-12-09",
+    "arrival-checklist": "2026-12-17",
+    "booking-app-check": "2026-12-09",
+    "day-route": "2026-12-27",
+    "locker-fit": "2026-12-27",
+    "night-arrival": "2026-12-09",
+    "order-card": "2026-12-23",
+    "seoul-transit-map": "2026-12-27",
+    "subway-cost-calc": "2026-12-27",
+}
+SOURCES = {
+    "subway-cost-calc": [
+        ("AREX (airportrailroad.com)", "https://www.airportrailroad.com/train/express/introduce"),
+        ("Airport Limousine (airportlimousine.co.kr)", "https://www.airportlimousine.co.kr/sub/sub02_01.php"),
+        ("Seoul Metropolitan Government (news.seoul.go.kr)", "https://news.seoul.go.kr/traffic/archives/1659"),
+    ],
+    "seoul-transit-map": [
+        ("AREX (airportrailroad.com)", "https://www.airportrailroad.com/train/express/introduce"),
+        ("Airport Limousine (airportlimousine.co.kr)", "https://www.airportlimousine.co.kr/sub/sub02_01.php"),
+        ("Seoul Metropolitan Government (news.seoul.go.kr)", "https://news.seoul.go.kr/traffic/archives/1659"),
+    ],
+    "day-route": [
+        ("Royal Palaces and Tombs Center (royal.khs.go.kr)", "https://royal.khs.go.kr/ROYAL/contents/R702000000.do/"),
+    ],
+}
+CHECKED_WORD = {"en": "Checked", "ja": "確認", "tw": "核對", "es": "Comprobado"}
+SOURCES_WORD = {"en": "Sources", "ja": "出典", "tw": "來源", "es": "Fuentes"}
+
+
+def checked_block(slug: str, lang: str) -> str:
+    d = CHECKED[slug]
+    src = ""
+    if slug in SOURCES:
+        items = "".join(
+            f'<li><a href="{u}" rel="nofollow noopener">{n}</a> — {d}</li>'
+            for n, u in SOURCES[slug])
+        src = f"<p>{SOURCES_WORD[lang]}</p><ul>{items}</ul>"
+    return (f'<section class="ktb-checked" data-838="1">'
+            f"<p>{CHECKED_WORD[lang]} {d} KST</p>{src}</section>")
+
+
+def inject_checked(page: str, slug: str, lang: str) -> str:
+    page = re.sub(r'<section class="ktb-checked" data-838="1">.*?</section>\s*',
+                  "", page, flags=re.S)
+    if "</body>" in page:
+        return page.replace("</body>", checked_block(slug, lang) + "</body>", 1)
+    return page + checked_block(slug, lang)
+
+
+def inject_date_modified(page: str, slug: str) -> str:
+    def repl(m: re.Match) -> str:
+        try:
+            data = json.loads(m.group(1))
+        except json.JSONDecodeError:
+            return m.group(0)
+        def walk(node):
+            if isinstance(node, dict):
+                if node.get("@type") in ("WebApplication", "WebPage", "HowTo"):
+                    node["dateModified"] = CHECKED[slug]
+                for v in node.values():
+                    walk(v)
+            elif isinstance(node, list):
+                for v in node:
+                    walk(v)
+        walk(data)
+        return ('<script type="application/ld+json">'
+                + json.dumps(data, ensure_ascii=False) + "</script>")
+    return re.sub(r'<script type="application/ld\+json">(.*?)</script>',
+                  repl, page, flags=re.S)
+
 def fix_json_ld(page: str, slug: str, lang: str, title: str, desc: str) -> str:
     en_url, lang_url = tool_url(slug, "en"), tool_url(slug, lang)
 
@@ -234,6 +310,16 @@ def fix_json_ld(page: str, slug: str, lang: str, title: str, desc: str) -> str:
         except json.JSONDecodeError:
             return m.group(0)
         walk(data)
+        def _stamp(node):
+            if isinstance(node, dict):
+                if node.get("@type") in ("WebApplication", "WebPage", "HowTo"):
+                    node["dateModified"] = CHECKED[slug]
+                for v in node.values():
+                    _stamp(v)
+            elif isinstance(node, list):
+                for v in node:
+                    _stamp(v)
+        _stamp(data)
         return '<script type="application/ld+json">' + json.dumps(
             data, ensure_ascii=False
         ) + "</script>"
@@ -306,6 +392,7 @@ def build_lang_page(source: str, slug: str, lang: str) -> str:
             page, count=1, flags=re.S)
     page = lock_language(page, slug, lang)
     page = fix_json_ld(page, slug, lang, title, desc)
+    page = inject_checked(page, slug, lang)
     return page
 
 
@@ -390,10 +477,11 @@ def planned() -> dict[Path, str]:
     for slug in TOOLS:
         en_path = ROOT / "tools" / slug / "index.html"
         source = en_path.read_text(encoding="utf-8")
-        out[en_path] = set_hreflang(source, slug)
         for lang in LANGS:
             out[ROOT / lang / "tools" / slug / "index.html"] = build_lang_page(
                 source, slug, lang)
+        en_page = inject_date_modified(set_hreflang(source, slug), slug)
+        out[en_path] = inject_checked(en_page, slug, "en")
         if slug in CN_MIRRORS:
             cn_path = ROOT / "cn" / slug / "index.html"
             out[cn_path] = set_hreflang(cn_path.read_text(encoding="utf-8"), slug)
