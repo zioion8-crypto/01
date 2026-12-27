@@ -2,7 +2,7 @@
   "meta": {
     "title": "Korea Travel Bible — today's live changes in Seoul",
     "updated": "2026-12-27",
-    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 27 Dec: Sunday 27 December is the Sunday closure day among the checked 109 — seven places close (Euljiro Golden Pork Belly Alley #1, Namdaemun Market #10, Manseon Hof #38, Yangdaejang #39, Daesong Galbi #49, Jinju-jip #53, Kim Hee-seon Jeju Momguk #102), and the other 102 are open. Manseon Hof's Saturday-night session runs to 06:00 this morning. Tongin Market is open 11:00–16:00 (fourth Sunday; the market closes as a whole only on the third Sunday, next 17 January). Sunday hours: National Museum of Korea 09:30–17:30 (last entry 17:00), MMCA Seoul 10:00–18:00 (the top Kakao match for MMCA is a different place — its Sunday closure and 10:30–18:30 are not used), Jongmyo general viewing 09:00–17:30 (last entry 16:30), Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00 (last entry 20:00), Coffee Hanyakbang 11:00–20:00, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–22:00, Coex Aquarium 10:00–20:00, DDP 10:00–20:00. The Han River Christmas Market at Ttukseom is on its last day (14:00–21:00); the DDP media-facade extension to 23:00 ended on 26 December. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 26th. Seoul: snow, −12/−1 °C, 48% chance of precipitation; Monday snow 0/−5 °C (40%). Tomorrow, Monday 28: Yukhoe Jamaejip, Deoksugung and Leeum close, and Tongin's lunchbox cafe shuts. New Year's Day 1 January: #13, #53, #66, #78 and #81 close, The Hyundai Seoul is closed, and the N Seoul Tower observatory closure starts. · 02:40 KST: Jeju heavy snow warning (KMA special report 12-126) refreshed, and the Jeju International Airport board at 02:03 forecasts no cancellations or delays — the day's top alert. · 09:00 KST: KMA special report 12-301 issued a heavy snow advisory for western Jeju City and western Seogwipo, lifted the strong-wind advisory for the highlands and Seogwipo south, east and mid-mountain, and set the southern outer-sea wind-wave lift for 28 December late afternoon (15:00–18:00) — the day's top alert refreshed.",
+    "checkedBy": "Korea Travel Bible daily check (04:1x KST) · 27 Dec: Sunday 27 December is the Sunday closure day among the checked 109 — seven places close (Euljiro Golden Pork Belly Alley #1, Namdaemun Market #10, Manseon Hof #38, Yangdaejang #39, Daesong Galbi #49, Jinju-jip #53, Kim Hee-seon Jeju Momguk #102), and the other 102 are open. Manseon Hof's Saturday-night session runs to 06:00 this morning. Tongin Market is open 11:00–16:00 (fourth Sunday; the market closes as a whole only on the third Sunday, next 17 January). Sunday hours: National Museum of Korea 09:30–17:30 (last entry 17:00), MMCA Seoul 10:00–18:00 (the top Kakao match for MMCA is a different place — its Sunday closure and 10:30–18:30 are not used), Jongmyo general viewing 09:00–17:30 (last entry 16:30), Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00 (last entry 20:00), Coffee Hanyakbang 11:00–20:00, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–22:00, Coex Aquarium 10:00–20:00, DDP 10:00–20:00. The Han River Christmas Market at Ttukseom is on its last day (14:00–21:00); the DDP media-facade extension to 23:00 ended on 26 December. Coverage 105 of 109 pins (the four street-level anchors #23, #29, #52, #76 stay on their own weekly date); no hours or menu-price change against the 26th. Seoul: snow, −12/−1 °C, 48% chance of precipitation; Monday snow 0/−5 °C (40%). Tomorrow, Monday 28: Yukhoe Jamaejip, Deoksugung and Leeum close, and Tongin's lunchbox cafe shuts. New Year's Day 1 January: #13, #53, #66, #78 and #81 close, The Hyundai Seoul is closed, and the N Seoul Tower observatory closure starts. · 02:40 KST: Jeju heavy snow warning (KMA special report 12-126) refreshed, and the Jeju International Airport board at 02:03 forecasts no cancellations or delays — the day's top alert. · 09:00 KST: KMA special report 12-301 issued a heavy snow advisory for western Jeju City and western Seogwipo, lifted the strong-wind advisory for the highlands and Seogwipo south, east and mid-mountain, and set the southern outer-sea wind-wave lift for 28 December late afternoon (15:00–18:00) — the day's top alert refreshed. · 10:00 KST: KMA special report 12-302 lifted the cold-wave warning and advisory across Seoul, Incheon and Gyeonggi and issued dry-air advisories for Gangwon and Gyeongbuk and a heavy snow advisory for the five West Sea islands; KMA preliminary report 12-63 (10:00) gives a heavy snow preliminary advisory for northern Gyeonggi and Ganghwa (15:00–18:00) and Yeoncheon, Pocheon, Gapyeong, Cheorwon and Hwacheon (18:00–24:00) tonight — the day’s second top alert.",
     "render": "Static — sync_today_alerts.py writes the KTB-ALERTS block into the six language homes; no script and no fetch, so cn.koreatravelbible.com needs nothing extra.",
     "rules": [
       "One line, always true today: an item shows only between its 'from' and 'to' dates (both inclusive), so a closure or a strike notice removes itself the morning after it ends.",
@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-27 09:24 KST"
+    "issueChecked": "2026-12-27 10:26 KST"
   },
   "freshness": {
     "id": "checked",
@@ -101,6 +101,56 @@
         "es": "La agencia meteorológica de Corea (KMA, aviso especial 12-301, emitido el 27 de diciembre de 2026 a las 09:00) emitió a las 09:00 un aviso de nevada intensa para el oeste de la ciudad de Jeju y el oeste de Seogwipo. Toda la isla está ya bajo alerta de nieve: aviso de nevada intensa para la zona alta de Jeju y avisos para el oeste, el norte y la zona media de la ciudad de Jeju, y el oeste, el sur, el este y la zona media de Seogwipo. El aviso de viento fuerte se levantó a las 09:00 en la zona alta y en el sur, este y zona media de Seogwipo; sigue en el resto de la isla, con levantamiento previsto entre las 09:00 y las 12:00. El aviso de viento y oleaje para las aguas exteriores del sureste y del suroeste se modificó a las 12:00, con levantamiento previsto a última hora de la tarde del 28 de diciembre (15:00–18:00). Nieve nueva más espesa del 25 al 27 de diciembre a las 08:00 (KMA): Sajebi 28,8 cm, Samgakbong 27,9 cm, Pyoseon 9,9 cm y Hannam 9,0 cm; la nieve sigue en Jeju hasta la noche y en la zona alta hasta el amanecer del 28. Aeropuerto Internacional de Jeju a las 09:00: aguanieve, viento del noroeste de 13 nudos, visibilidad superior a 10 km; el aviso de viento fuerte llega hasta las 15:00 y los avisos de cizalladura en ambos sentidos hasta las 19:00. La pista opera con normalidad; hasta el informe de las 08:07 se cancelaron 26 vuelos nacionales y dos salidas internacionales (Hangzhou y Ningbo) se cancelaron con antelación. Están cerradas la carretera 1100, la 5·16 y la primera de Sanrok, y los siete senderos del Hallasan (informe de las 08:07). Consulta con tu aerolínea y el canal oficial del aeropuerto antes de salir. (KMA weather.go.kr · tiempo del aeropuerto amo.go.kr)"
       },
       "source": "KMA special report 12-301 (weather.go.kr, issued 2026-12-27 09:00 KST, effective 09:00): heavy snow advisory issued Jeju City west, Seogwipo west; strong-wind advisory lifted Jeju highlands, Seogwipo south, east and mid-mountain; wind-wave warning changed for the outer south-eastern and outer south-western seas (lift expected 28 Dec late afternoon 15:00–18:00). KMA warning table 09:00: heavy snow warning Jeju highlands; heavy snow advisory Jeju City west, north, mid-mountain; Seogwipo west, south, east, mid-mountain; strong-wind advisory Jeju City west, north, east, mid-mountain, Seogwipo west, Chuja (lift 09:00–12:00). KMA 08:10 bulletin: deepest fresh snow 25–27 Dec 08:00 Sajebi 28.8 cm, Samgakbong 27.9, Pyoseon 9.9, Hannam 9.0; snow on Jeju to tonight, highlands to 28 Dec dawn. Airport weather amo.go.kr 09:00: sleet, 3.4 °C, NW 13 kt, visibility 10 km+, ceiling 2,500 ft; strong-wind warning 25 Dec 12:00 – 27 Dec 15:00; take-off and landing windshear warnings 25 Dec 12:00 – 27 Dec 19:00. Newsis 08:07: 26 domestic flights cancelled, runway normal; Road 1100, 5·16 and 1st Sanrok closed, all seven Hallasan trails shut. Financial News 08:48: 2 international departures cancelled (Hangzhou, Ningbo), 3 arrivals delayed; 28 ferries on three southern routes suspended at 08:26.",
+      "spotNo": null
+    },
+    {
+      "id": "seoul-cold-wave-lifted-snow-prelim-2026-12-27",
+      "priority": -2,
+      "from": "2026-12-27",
+      "to": "2026-12-28",
+      "href": {
+        "en": "/en/alerts/",
+        "ja": "/ja/alerts/",
+        "tw": "/tw/alerts/",
+        "cn": "/cn/alerts/",
+        "es": "/es/alerts/"
+      },
+      "linkText": {
+        "en": "the full weather update",
+        "ja": "ソウル圏の詳細",
+        "tw": "首爾圈最新整理",
+        "cn": "首尔圈最新整理",
+        "es": "la actualización del tiempo"
+      },
+      "when": {
+        "en": "27 Dec 2026",
+        "ja": "2026年12月27日",
+        "tw": "2026 年 12 月 27 日",
+        "cn": "2026 年 12 月 27 日",
+        "es": "27 dic 2026"
+      },
+      "brief": {
+        "en": "Seoul cold wave lifted 10:00 · heavy snow prelim in north Gyeonggi tonight",
+        "ja": "ソウル寒波特報 10:00解除・今夜は京畿北部に大雪予備特報",
+        "tw": "首爾寒流特報 10:00 解除・今晚京畿北部大雪預備特報",
+        "cn": "首尔寒流特报 10:00 解除 · 今晚京畿北部大雪预备特报",
+        "es": "Seúl: ola de frío levantada 10:00 · nevada preliminar en el norte de Gyeonggi"
+      },
+      "title": {
+        "en": "Seoul, Gyeonggi and Incheon cold wave lifted at 10:00 — snow prelim for northern Gyeonggi tonight",
+        "ja": "ソウル・京畿・仁川の寒波特報を10:00に解除 — 今夜、京畿北部に大雪予備特報",
+        "tw": "首爾・京畿・仁川寒流特報 10:00 解除 — 京畿北部今晚發布大雪預備特報",
+        "cn": "首尔·京畿·仁川寒流特报 10:00 解除 — 京畿北部今晚发布大雪预备特报",
+        "es": "Levantada la ola de frío en Seúl, Gyeonggi e Incheon a las 10:00 — nevada preliminar en el norte de Gyeonggi"
+      },
+      "text": {
+        "en": "Korea's weather agency (KMA special report 12-302, issued 10:00 on 27 December 2026) lifted the cold wave at 10:00: the cold-wave warning for Gyeonggi (Yeoncheon, Pocheon, Gapyeong, north-east and north-west Paju) and the cold-wave advisory for Seoul (except south-east Seoul), Incheon (Ganghwa, Yeongjong, northern Incheon) and Gyeonggi (Gwacheon, Ansan, Siheung, Gimpo, Dongducheon, Goyang, Yangju, Uijeongbu, Guri, Namyangju, Gunpo, Uiwang, Hanam, Icheon, Anseong, Gwangju, southern Paju, Yongin north-east, north-west and south, Yeoju south-east and west, Yangpyeong east and west) are lifted — no cold-wave advisory remains in Seoul, Incheon or Gyeonggi. A KMA preliminary special report (12-63, issued 10:00) gives a heavy snow preliminary advisory: 27 December late afternoon (15:00–18:00) for Gyeonggi (Gimpo, Dongducheon, Yangju, north-east, north-west and southern Paju) and Incheon (Ganghwa); 27 December night (18:00–24:00) for Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, Hwacheon). KMA expects rain or snow from this afternoon to tomorrow morning across the central region, except the east coast of Gangwon. The same 12-302 report issued a heavy snow advisory for the five West Sea islands (Baengnyeong, Daecheong, Yeonpyeong, Udo), dry-air advisories for Gangwon and Gyeongbuk, and lifts the wind-wave advisory at 12:00. This morning at 06:00: Seoul −12.6 °C, Pocheon Idong −17.3 °C, Yeoncheon Sinseo −17.0 °C, Paju Panmunjeom −16.6 °C, Suwon −11.1 °C, Incheon −10.9 °C; temperatures return to near or above normal tomorrow. The 109 checked places keep their normal Sunday hours. Sources: KMA weather.go.kr.",
+        "ja": "韓国気象庁（KMA 特報第12-302号、2026年12月27日10:00発表）は10:00、寒波特報を解除しました：京畿道（漣川・抱川・加平・坡州北東部・北西部）の寒波警報、ソウル（ソウル東南部を除く）、仁川（江華・仁川永宗・仁川北部）、京畿道（果川・安山・始興・金浦・東豆川・高陽・楊州・議政府・九里・南楊州・軍浦・義王・河南・利川・安城・広州・坡州南部・龍仁北東部・北西部・南部・驪州東南部・西部・楊平東部・西部）の寒波注意報が解除され、ソウル・仁川・京畿に寒波特報は残っていません。KMA の予備特報（第12-63号、10:00発表）は大雪予備特報を出しています：12月27日遅い午後（15:00〜18:00）に京畿道（金浦・東豆川・楊州・坡州北東部・北西部・南部）と仁川（江華）、12月27日夜（18:00〜24:00）に京畿道（漣川・抱川・加平）と江原道（鉄原・華川）。気象庁は今日の午後から明日の朝にかけて、中部地方（江原道東海岸を除く）で雨か雪が降ると見込んでいます。同じ第12-302号で西海5島（白翎島・大青島・延坪島・隅島）に大雪注意報、江原道・慶尚北道に乾燥注意報が発表され、風浪注意報は12:00に解除されます。今朝06:00の最低気温：ソウル−12.6℃、抱川・二東−17.3℃、漣川・新西−17.0℃、坡州・板門店−16.6℃、水原−11.1℃、仁川−10.9℃。明日は平年並みか平年より高くなる見込みです。確認済み109か所は通常の日曜営業のままです。出典：気象庁 weather.go.kr。",
+        "tw": "韓國氣象廳（KMA 第 12-302 號特報，2026 年 12 月 27 日 10:00 發布）於 10:00 解除寒流特報：京畿道（漣川、抱川、加平、坡州東北部・西北部）的寒流警報，以及首爾（首爾東南部除外）、仁川（江華、仁川永宗、仁川北部）、京畿道（果川、安山、始興、金浦、東豆川、高陽、楊州、議政府、九里、南楊州、軍浦、義王、河南、利川、安城、廣州、坡州南部、龍仁東北部・西北部・南部、驪州東南部・西部、楊平東部・西部）的寒流注意報都已解除 — 首爾、仁川、京畿已無寒流特報。KMA 預備特報（第 12-63 號，10:00 發布）發布大雪預備特報：12 月 27 日午後晚些（15:00〜18:00）京畿道（金浦、東豆川、楊州、坡州東北部・西北部・南部）與仁川（江華）；12 月 27 日夜間（18:00〜24:00）京畿道（漣川、抱川、加平）與江原道（鐵原、華川）。氣象廳預估今天午後到明天早上，中部地方（江原道東海岸除外）會下雨或雪。同一份第 12-302 號也對西海五島（白翎島、大青島、延坪島、隅島）發布大雪注意報、對江原道與慶尚北道發布乾燥注意報，風浪注意報於 12:00 解除。今晨 06:00 最低氣溫：首爾 −12.6°C、抱川二東 −17.3°C、漣川新西 −17.0°C、坡州板門店 −16.6°C、水原 −11.1°C、仁川 −10.9°C；明天接近或高於平年。已核對的 109 處照常週日營業。來源：氣象廳 weather.go.kr。",
+        "cn": "韩国气象厅（KMA 第 12-302 号特报，2026 年 12 月 27 日 10:00 发布）于 10:00 解除寒流特报：京畿道（涟川、抱川、加平、坡州东北部・西北部）的寒流警报，以及首尔（首尔东南部除外）、仁川（江华、仁川永宗、仁川北部）、京畿道（果川、安山、始兴、金浦、东豆川、高阳、杨州、议政府、九里、南杨州、军浦、义王、河南、利川、安城、广州、坡州南部、龙仁东北部・西北部・南部、骊州东南部・西部、杨平东部・西部）的寒流注意报都已解除 — 首尔、仁川、京畿已无寒流特报。KMA 预备特报（第 12-63 号，10:00 发布）发布大雪预备特报：12 月 27 日午后晚些（15:00〜18:00）京畿道（金浦、东豆川、杨州、坡州东北部・西北部・南部）与仁川（江华）；12 月 27 日夜间（18:00〜24:00）京畿道（涟川、抱川、加平）与江原道（铁原、华川）。气象厅预估今天午后到明天早上，中部地方（江原道东海岸除外）会下雨或雪。同一份第 12-302 号也对西海五岛（白翎岛、大青岛、延坪岛、隅岛）发布大雪注意报、对江原道与庆尚北道发布干燥注意报，风浪注意报于 12:00 解除。今晨 06:00 最低气温：首尔 −12.6°C、抱川二东 −17.3°C、涟川新西 −17.0°C、坡州板门店 −16.6°C、水原 −11.1°C、仁川 −10.9°C；明天接近或高于平年。已核对的 109 处照常周日营业。来源：气象厅 weather.go.kr。",
+        "es": "La agencia meteorológica de Corea (KMA, aviso especial 12-302, emitido el 27 de diciembre de 2026 a las 10:00) levantó la ola de frío a las 10:00: el aviso de frío intenso para Gyeonggi (Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju) y el aviso de ola de frío para Seúl (salvo el sureste), Incheon (Ganghwa, Yeongjong, norte de Incheon) y Gyeonggi (Gwacheon, Ansan, Siheung, Gimpo, Dongducheon, Goyang, Yangju, Uijeongbu, Guri, Namyangju, Gunpo, Uiwang, Hanam, Icheon, Anseong, Gwangju, sur de Paju, noreste, noroeste y sur de Yongin, sureste y oeste de Yeoju, este y oeste de Yangpyeong) quedan levantados: no queda ningún aviso de frío en Seúl, Incheon ni Gyeonggi. Un aviso preliminar de la KMA (12-63, emitido a las 10:00) anuncia nevada intensa: el 27 de diciembre a última hora de la tarde (15:00–18:00) para Gyeonggi (Gimpo, Dongducheon, Yangju, noreste, noroeste y sur de Paju) e Incheon (Ganghwa); el 27 de diciembre por la noche (18:00–24:00) para Gyeonggi (Yeoncheon, Pocheon, Gapyeong) y Gangwon (Cheorwon, Hwacheon). La KMA espera lluvia o nieve desde esta tarde hasta mañana por la mañana en la región central, salvo la costa este de Gangwon. El mismo aviso 12-302 emitió un aviso de nevada intensa para las cinco islas del Mar Occidental (Baengnyeong, Daecheong, Yeonpyeong, Udo), avisos de aire seco para Gangwon y Gyeongbuk, y levanta el aviso de viento y oleaje a las 12:00. Mínimas de esta mañana a las 06:00: Seúl −12,6 °C, Pocheon Idong −17,3 °C, Yeoncheon Sinseo −17,0 °C, Paju Panmunjeom −16,6 °C, Suwon −11,1 °C, Incheon −10,9 °C; mañana las temperaturas vuelven a valores normales o algo superiores. Los 109 lugares comprobados mantienen su horario normal de domingo. Fuentes: KMA weather.go.kr."
+      },
+      "source": "KMA special report 12-302 (weather.go.kr, issued 2026-12-27 10:00 KST, effective 10:00): cold-wave warning lifted Gyeonggi (Yeoncheon, Pocheon, Gapyeong, Paju north-east, north-west); cold-wave advisory lifted Seoul (except south-east Seoul), Incheon (Ganghwa, Yeongjong, northern Incheon), Gyeonggi (Gwacheon, Ansan, Siheung, Gimpo, Dongducheon, Goyang, Yangju, Uijeongbu, Guri, Namyangju, Gunpo, Uiwang, Hanam, Icheon, Anseong, Gwangju, southern Paju, Yongin north-east, north-west, south, Yeoju south-east, west, Yangpyeong east, west); heavy snow advisory issued West Sea five islands (Baengnyeong, Daecheong, Yeonpyeong, Udo); dry-air advisory Gangwon (Donghae, Samcheok, Sokcho, Goseong, Yangyang, Gangneung plains), Gyeongbuk (Yeongdeok, Pohang, Uljin plains, Uljin mountains); wind-wave advisory lifted 12:00. KMA preliminary special report 12-63 (issued 2026-12-27 10:00): heavy snow preliminary advisory — 27 Dec late afternoon (15:00–18:00) Gyeonggi (Gimpo, Dongducheon, Yangju, Paju north-east, north-west, south), Incheon (Ganghwa); 27 Dec night (18:00–24:00) Gyeonggi (Yeoncheon, Pocheon, Gapyeong), Gangwon (Cheorwon, Hwacheon). KMA warning table 10:00: no cold-wave row remains for Seoul, Incheon or Gyeonggi; heavy snow rows for the two preliminary Gyeonggi areas (effective 27 Dec late afternoon 15–18 h / night 18–24 h). KMA 08:10 bulletin: rain or snow from this afternoon to tomorrow morning across the central region (except Gangwon east coast); 06:20 bulletin: 06:00 lows Seoul −12.6 °C, Pocheon Idong −17.3, Yeoncheon Sinseo −17.0, Paju Panmunjeom −16.6, Suwon −11.1, Incheon −10.9; today below normal, tomorrow near or above normal.",
       "spotNo": null
     },
     {
@@ -406,13 +456,13 @@
   ],
   "weather": {
     "for": "2026-12-27",
-    "fetched": "2026-12-27T09:28+09:00",
+    "fetched": "2026-12-27T10:26+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
       "date": "2026-12-27",
       "condition": "Snow",
       "icon": "❄️",
-      "high": -1,
+      "high": -2,
       "low": -13,
       "word": {
         "en": "snow",
@@ -426,7 +476,7 @@
       "date": "2026-12-28",
       "condition": "Snow",
       "icon": "❄️",
-      "high": 0,
+      "high": 1,
       "low": -4,
       "word": {
         "en": "snow",

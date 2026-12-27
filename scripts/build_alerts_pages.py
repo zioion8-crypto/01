@@ -248,6 +248,17 @@ Sajebi 28.8 cm, Samgakbong 27.9 cm, Pyoseon 9.9 cm, Hannam 9.0 cm) and the morni
 domestic flights cancelled by 08:07, two international departures cancelled, 28 island ferries
 suspended at 08:26, Road 1100, 5·16 and 1st Sanrok closed, all seven Hallasan trails shut).
 
+At 10:00 the KMA issued special report 12-302: it lifted the cold-wave warning and the
+cold-wave advisory across Seoul, Incheon and Gyeonggi (effective 10:00), issued a heavy snow
+advisory for the five West Sea islands and dry-air advisories for Gangwon and Gyeongbuk, and
+lifts the wind-wave advisory at 12:00. A preliminary special report 12-63 (10:00) gives a
+heavy snow preliminary advisory for Gyeonggi (Gimpo, Dongducheon, Yangju, Paju north-east,
+north-west and south) and Incheon (Ganghwa) on 27 December 15:00–18:00 and for Gyeonggi
+(Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, Hwacheon) 18:00–24:00. METRO_NOTICES
+sits above the Jeju block on all five editions, its two source rows lead the src list
+(METRO_SRC), and the day copy's sub, status and action rows carry the lift and the snow
+timing. The Jeju block stays as written for the 09:00 report.
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
     python3 scripts/build_alerts_pages.py --check-fresh  # exit 3 if the page is not stamped today
@@ -2592,7 +2603,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
         'desc': 'Seven of the checked 109 close today, Sunday 27 December: #1, #10, #38, #39, #49, #53, #102. Tongin '
                 'Market is open 11:00–16:00. Seoul: snow, −1/−12 °C.',
         'h1': 'Seoul, {en_day}: seven Sunday closures, and Tongin Market is open',
-        'sub': 'Checked {en_long}, {time} KST. Seven of the checked 109 close today, Sunday 27 December: Euljiro '
+        'sub': 'Checked {en_long}, {time} KST. Seoul, Incheon and Gyeonggi: the cold-wave warning and advisory lifted at 10:00, and a heavy snow preliminary advisory runs for northern Gyeonggi (Gimpo, Dongducheon, Yangju, Paju) and Incheon (Ganghwa) 15:00–18:00 today and Yeoncheon, Pocheon, Gapyeong (Gyeonggi) and Cheorwon, Hwacheon (Gangwon) 18:00–24:00 tonight. Seven of the checked 109 close today, Sunday 27 December: Euljiro '
                'Golden Pork Belly Alley (#1), Namdaemun Market (#10), Manseon Hof (#38), Yangdaejang (#39), Daesong '
                'Galbi (#49), Jinju-jip (#53) and Kim Hee-seon Jeju Momguk (#102) — all closed every Sunday. The '
                'other 102 are open. Manseon Hof’s Saturday-night session runs until 06:00 this morning, then it '
@@ -2612,7 +2623,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                'is closed as a department store. Seoul: snow, −1 °C at its warmest and −12 °C before dawn, 48% '
                'chance of precipitation; sunrise 07:45, sunset 17:20.',
         'badge': 'TODAY — 7 SUNDAY CLOSURES · TONGIN OPEN',
-        'status_b': 'Seven of the checked 109 close today, Sunday 27 December — Euljiro Golden Pork Belly Alley, '
+        'status_b': 'The cold wave is over in Seoul, Incheon and Gyeonggi: the warning and advisory lifted at 10:00, and a heavy snow preliminary advisory runs for northern Gyeonggi and Ganghwa 15:00–18:00 today and Yeoncheon, Pocheon and Gapyeong 18:00–24:00 tonight. Seven of the checked 109 close today, Sunday 27 December — Euljiro Golden Pork Belly Alley, '
                     'Namdaemun Market, Manseon Hof, Yangdaejang, Daesong Galbi, Jinju-jip and Kim Hee-seon Jeju '
                     'Momguk, all closed every Sunday — and the other 102 are open. Manseon Hof’s Saturday-night '
                     'session runs until 06:00 this morning. Tongin Market is open 11:00–16:00 (fourth Sunday). '
@@ -2628,7 +2639,8 @@ DAY_COPY = {'en': {'for': '2026-12-27',
         'status_rows': [('Today, Sun 27 Dec',
                          'Seven Sunday closers shut (#1·10·38·39·49·53·102); Tongin Market open 11:00–16:00 (fourth '
                          'Sunday); National Museum 09:30–17:30, MMCA Seoul 10:00–18:00; Han River Christmas Market '
-                         'last day 14:00–21:00'),
+                         'last day 14:00–21:00; cold wave lifted 10:00, snow prelim 15:00–18:00 (northern '
+                         'Gyeonggi·Ganghwa) and 18:00–24:00 (Yeoncheon·Pocheon·Gapyeong)'),
                         ('Tomorrow, Mon 28 Dec',
                          'Yukhoe Jamaejip, Deoksugung and Leeum close; Tongin lunchbox cafe shut (market open); snow '
                          '0/−5 °C'),
@@ -2656,6 +2668,16 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 '(last entry 19:00), DDP 10:00–20:00. The Han River Christmas Market at Ttukseom runs 14:00–21:00 '
                 'for its last day today. Taejongdae’s free shuttle runs 09:30–17:30; Jamae Guksu in Jeju is open '
                 '09:00–18:00 (next closed Wednesday 30 December).'),
+               ('Seoul, Incheon and Gyeonggi: cold wave lifted, snow tonight',
+                'KMA special report 12-302 (10:00) lifted the cold-wave warning for Gyeonggi (Yeoncheon, Pocheon, '
+                'Gapyeong, north-east and north-west Paju) and the cold-wave advisory for Seoul (except south-east '
+                'Seoul), Incheon (Ganghwa, Yeongjong, north) and Gyeonggi — no cold-wave advisory remains in the '
+                'capital area. KMA preliminary report 12-63 (10:00) gives a heavy snow preliminary advisory: late '
+                'afternoon (15:00–18:00) for Gimpo, Dongducheon, Yangju, north-east, north-west and southern Paju '
+                'and Incheon Ganghwa; night (18:00–24:00) for Yeoncheon, Pocheon, Gapyeong and Gangwon Cheorwon '
+                'and Hwacheon. KMA expects rain or snow in the central region (except the east coast of Gangwon) '
+                'from this afternoon to tomorrow morning. Seoul was −12.6 °C at 06:00 this morning. The 109 '
+                'checked places run their normal Sunday hours.'),
                ('The week ahead',
                 'Monday 28: Yukhoe Jamaejip, Deoksugung and Leeum close, and Tongin’s lunchbox cafe shuts (the '
                 'market itself is open). Tuesday 29: Gyeongbokgung, Jongmyo and Jagalchi Market close (the fifth '
@@ -2705,7 +2727,13 @@ DAY_COPY = {'en': {'for': '2026-12-27',
         'wx_b': 'Snow through the day, −12 °C before dawn and −1 °C at its warmest in the afternoon, 48% chance of '
                 'precipitation and a light wind. Monday brings snow early, 0/−5 °C (40%), and Tuesday clears, mostly '
                 'clear 1/−7 °C. Sunrise 07:45, sunset 17:20.',
-        'act': [('In Seoul today',
+        'act': [('Seoul, Incheon and Gyeonggi weather',
+                 'The cold wave is over in the capital: the warning and advisory lifted at 10:00. Snow is expected '
+                 'in northern Gyeonggi and Ganghwa late this afternoon (15:00–18:00) and in Yeoncheon, Pocheon, '
+                 'Gapyeong, Cheorwon and Hwacheon at night (18:00–24:00) — a preliminary advisory, so watch for a '
+                 'formal advisory to follow. Seoul stays below freezing all day, so keep the '
+                 'warm coat and take care on the roads if you drive out of the city tonight.'),
+                ('In Seoul today',
                  'A snowy Sunday and the city is open where it matters: Gyeongbokgung (09:00–17:00), the National '
                  'Museum to 17:30, MMCA Seoul to 18:00, Deoksugung to 21:00, Jongmyo on general-viewing hours '
                  '09:00–17:30, the rink 10:00–00:30. Seven places are closed for their Sunday day off, and Tongin '
@@ -2761,15 +2789,15 @@ DAY_COPY = {'en': {'for': '2026-12-27',
         'title': '本日12/27（日）：日曜定休7か所・通仁市場は営業',
         'desc': '確認済み109か所のうち本日12月27日（日）は日曜定休の7か所が休み、残る102か所は営業。通仁市場は第四日曜で11:00〜16:00営業。ソウルは雪、−1/−12℃。',
         'h1': '{cjk_day}ソウル：日曜定休の7か所が休み、通仁市場は営業',
-        'sub': '{cjk_date} {time}（韓国時間）確認。確認済み109か所のうち本日12月27日（日）に休みなのは、毎週日曜が定休の7か所 — '
+        'sub': '{cjk_date} {time}（韓国時間）確認。ソウル・仁川・京畿は10:00に寒波警報・注意報が解除され、大雪予備特報が北西ギョンギ（金浦・東豆川・楊州・坡州）と仁川（江華）に15:00〜18:00、漣川・抱川・加平と鉄原・華川に18:00〜24:00出ています。確認済み109か所のうち本日12月27日（日）に休みなのは、毎週日曜が定休の7か所 — '
                '乙支路サンスカプサンと路地サムギョプサル（#1）、南大門市場（#10）、万善ホフ（#38）、両大腸（#39）、テソンカルビ（#49）、晋州家（#53）、キム・ヒソン済州モムグク（#102）— '
                'です。残る102か所は開いています。万善ホフは土曜の夜の営業が今朝06:00まで続いたあと、日曜は休みです。通仁市場は本日、第四日曜なので11:00〜16:00で開いています（市場全体が休むのは第三日曜のみ、次は1月17日）。日曜の時間：国立中央博物館09:30〜17:30（最終入場17:00）、国立現代美術館ソウル10:00〜18:00（カカオ上位の一致は別の場所で、その日曜休みと10:30〜18:30は使いません）、宗廟は一般観覧09:00〜17:30（最終入場16:30）、景福宮09:00〜17:00（最終入場16:00）、徳寿宮09:00〜21:00（最終入場20:00）、コーヒー漢薬房11:00〜20:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
                '10:00〜20:00。トゥクソム漢江公園の漢江クリスマスマーケットは本日が最終日（14:00〜21:00）。DDPのメディアファサードは昨日の延長が終わり、通常時間に戻りました。今週：月曜12月28日はユクフェジャメジプ・徳寿宮・リウムが休みで、通仁の弁当カフェも休み。火曜12月29日は景福宮・宗廟・チャガルチ市場が休み。水曜12月30日はチャメグクスが休み、国立中央博物館と国立現代美術館ソウルは水曜夜間開館で21:00まで。木曜12月31日はこの日を公表している場所に休みはありません。金曜1月1日は元日でDDP・晋州家・国立中央博物館・リウム・国立現代美術館ソウルの5か所が休館し、ザ・ヒュンダイ・ソウルは百貨店の休店日です。ソウルは雪、明け方−12℃・最高−1℃、降水確率48%。日の出07:45、日の入り17:20。',
         'badge': '本日 — 日曜定休7か所・通仁市場は営業',
-        'status_b': '確認済み109か所のうち本日12月27日（日）は日曜定休の7か所（乙支路サンスカプサンと路地サムギョプサル、南大門市場、万善ホフ、両大腸、テソンカルビ、晋州家、キム・ヒソン済州モムグク）が休み、残る102か所が開いています。万善ホフは土曜の夜の営業が今朝06:00まで続いたあと休みです。通仁市場は第四日曜で11:00〜16:00営業。日曜の時間：国立中央博物館09:30〜17:30（最終入場17:00）、国立現代美術館ソウル10:00〜18:00、宗廟は一般観覧09:00〜17:30（最終入場16:30）、景福宮09:00〜17:00（最終入場16:00）、徳寿宮09:00〜21:00、コーヒー漢薬房11:00〜20:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
+        'status_b': 'ソウル・仁川・京畿の寒波警報・注意報は10:00に解除され、大雪予備特報が北西ギョンギ（金浦・東豆川・楊州・坡州）と仁川（江華）に15:00〜18:00、漣川・抱川・加平と鉄原・華川に18:00〜24:00出ています。確認済み109か所のうち本日12月27日（日）は日曜定休の7か所（乙支路サンスカプサンと路地サムギョプサル、南大門市場、万善ホフ、両大腸、テソンカルビ、晋州家、キム・ヒソン済州モムグク）が休み、残る102か所が開いています。万善ホフは土曜の夜の営業が今朝06:00まで続いたあと休みです。通仁市場は第四日曜で11:00〜16:00営業。日曜の時間：国立中央博物館09:30〜17:30（最終入場17:00）、国立現代美術館ソウル10:00〜18:00、宗廟は一般観覧09:00〜17:30（最終入場16:30）、景福宮09:00〜17:00（最終入場16:00）、徳寿宮09:00〜21:00、コーヒー漢薬房11:00〜20:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
                     '10:00〜20:00。トゥクソム漢江公園の漢江クリスマスマーケットは本日が最終日（14:00〜21:00）。冬の予定は予定どおり：光化門のライトは毎晩18:00〜23:00・マーケットとともに1月10日まで（本日は17:30〜22:00）、DDPのソウルライトは18:00〜23:00で1月3日まで、清渓川のソウル灯籠祭は18:00〜23:00で1月31日まで。最終バス01:00の延長は日曜・祝日を除くため今夜はありません。',
         'status_rows': [('本日 12/27（日）',
-                         '日曜定休7か所が休み（#1・10・38・39・49・53・102）、通仁市場は11:00〜16:00営業（第四日曜）。国立中央博物館は17:30まで、国立現代美術館ソウルは18:00まで。漢江クリスマスマーケット最終日14:00〜21:00'),
+                         '日曜定休7か所が休み（#1・10・38・39・49・53・102）、通仁市場は11:00〜16:00営業（第四日曜）。国立中央博物館は17:30まで、国立現代美術館ソウルは18:00まで。漢江クリスマスマーケット最終日14:00〜21:00。寒波警報・注意報は10:00解除、大雪予備特報は北西ギョンギ・江華15:00〜18:00、漣川・抱川・加平18:00〜24:00'),
                         ('明日 12/28（月）', 'ユクフェジャメジプ・徳寿宮・リウムが休み、通仁の弁当カフェも休み（市場は営業）。雪、0/−5℃'),
                         ('ソウル天気', '雪、明け方−12℃・最高−1℃、降水確率48%。日の出07:45、日の入り17:20'),
                         ('12/29（火）〜31（木）',
@@ -2783,6 +2811,8 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 '— '
                 'カカオ上位の一致は別の場所で、その日曜休みと10:30〜18:30は使いません）、宗廟は一般観覧09:00〜17:30（最終入場16:30）、景福宮09:00〜17:00（最終入場16:00）、徳寿宮09:00〜21:00（最終入場20:00）、コーヒー漢薬房11:00〜20:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
                 '10:00〜20:00。トゥクソム漢江公園の漢江クリスマスマーケットは本日14:00〜21:00で最終日です。太宗台の無料シャトルは09:30〜17:30運行、済州のチャメグクスは09:00〜18:00で営業（次の水曜休みは12月30日）。'),
+               ('ソウル・仁川・京畿：寒波解除、今夜は雪',
+                'KMA 特報第12-302号（10:00）が京畿道（漣川・抱川・加平・坡州北東部・北西部）の寒波警報と、ソウル（ソウル東南部を除く）、仁川（江華・仁川永宗・仁川北部）、京畿道の寒波注意報を解除しました — 首都圏に寒波特報は残っていません。KMA 予備特報第12-63号（10:00）は大雪予備特報を出しています：遅い午後（15:00〜18:00）は金浦・東豆川・楊州・坡州北東部・北西部・南部と仁川江華、夜（18:00〜24:00）は漣川・抱川・加平と江原道の鉄原・華川。気象庁は今日の午後から明日の朝にかけて、中部地方（江原道東海岸を除く）で雨か雪が降ると見込んでいます。今朝06:00のソウルは−12.6℃。確認済み109か所は通常の日曜営業のままです。'),
                ('今週の予定',
                 '月曜12/28：ユクフェジャメジプ・徳寿宮・リウムが休み、通仁の弁当カフェも休み（市場は営業）。火曜12/29：景福宮、宗廟、チャガルチ市場（第五火曜）が休み。水曜12/30：チャメグクスが休み、国立中央博物館と国立現代美術館ソウルは水曜夜間開館で21:00まで、宗廟は文化の日で一般観覧。木曜12/31：この日を公表している場所に休みはなく、広安里のカウントダウン23:50（3,000機とレーザー）、普信閣の除夜の鐘23:15〜00:25、Nソウルタワーのケーブルカーは24:00まで、宗廟は時間制観覧日。1月1日（金）：元日でDDP・晋州家・国立中央博物館・リウム・国立現代美術館ソウルの5か所が休館。ザ・ヒュンダイ・ソウルは百貨店の休店、ヒンニョル文化村の案内センターは休み（村の路地は開放）、Nソウルタワー展望台は3月31日まで休館が始まります（ケーブルカーは06:00から運行）。1月1日に営業：景福宮09:00〜17:00、徳寿宮09:00〜21:00、宗廟09:00〜17:30、コーヒー漢薬房11:00〜20:00、テソンカルビ11:00〜21:00、通仁市場11:00〜16:00、オニオン安国09:00〜22:00、カフェ・デルムンド06:00〜24:00、ソウルスカイ10:30〜23:00、コエックス・アクアリウム10:00〜20:00。'),
                ('通仁市場と第三日曜',
@@ -2795,7 +2825,9 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                ('確認するなら', 'スポットに載せた通仁市場の告知、祝日一覧の背景の宮殿ルール、日付フィルターが読む休館日台帳 — すべて下の「自分で確認」にリンクしています。')],
         'wx_h': '本日のソウル：雪、−1/−12℃、降水確率48%',
         'wx_b': '一日を通して雪、明け方−12℃・午後最高−1℃、降水確率48%で風は弱い。月曜は朝のうち雪で0/−5℃（40%）、火曜は晴れて1/−7℃。日の出07:45、日の入り17:20。',
-        'act': [('本日ソウル',
+        'act': [('ソウル・仁川・京畿の天気',
+                 '首都圏の寒波は終わりました：10:00に寒波警報・注意報が解除されました。今日の遅い午後（15:00〜18:00）は北西ギョンギと江華、夜（18:00〜24:00）は漣川・抱川・加平と鉄原・華川で雪が予想されます（予備特報なので、正式な注意報が続くか確認を）。ソウルは今日一日氷点下なので、暖かくして、夜に車で郊外へ出るなら路面の凍結に注意してください。'),
+                ('本日ソウル',
                  '雪の日曜で、街は開いています：景福宮（09:00〜17:00）、国立中央博物館は17:30まで、国立現代美術館ソウルは18:00まで、徳寿宮は21:00まで、宗廟は一般観覧09:00〜17:30、スケートリンクは10:00〜00:30。日曜定休の7か所が休み、通仁市場は11:00〜16:00で営業。ライト18:00〜23:00、光化門マーケット17:30〜22:00。5号線で光化門へ '
                  '— 厚めのコートと防水の靴を、明け方は−12℃です。'),
                 ('明日、月曜', 'ユクフェジャメジプ・徳寿宮・リウムが定休で休み、通仁の弁当カフェは休みで市場は営業。雪、0/−5℃。'),
@@ -2826,7 +2858,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
         'title': '週日 12/27：固定公休 7 處・通仁市場營業',
         'desc': '已核對的 109 處今天（12 月 27 日週日）有 7 處固定公休，其餘 102 處開放。通仁市場第四個週日 11:00–16:00 營業。首爾雪，−1/−12°C。',
         'h1': '{cjk_day}首爾：週日固定公休 7 處，通仁市場照常營業',
-        'sub': '{cjk_date} {time}（韓國時間）核對。已核對的 109 處今天（12 月 27 日週日）公休的是每週日固定休的 7 處 — 乙支路山水甲山・巷弄五花肉（#1）、南大門市場（#10）、萬善 '
+        'sub': '{cjk_date} {time}（韓國時間）核對。首爾、仁川、京畿於 10:00 解除寒流警報與注意報；大雪預備特報涵蓋京畿西北部（金浦、東豆川、楊州、坡州）與仁川（江華）今天 15:00〜18:00，以及漣川、抱川、加平與鐵原、華川 18:00〜24:00。已核對的 109 處今天（12 月 27 日週日）公休的是每週日固定休的 7 處 — 乙支路山水甲山・巷弄五花肉（#1）、南大門市場（#10）、萬善 '
                'Hof（#38）、梁大醬（#39）、大成排骨（#49）、晉州家（#53）、金喜善濟州海藻湯（#102）— 其餘 102 處都開放。萬善 Hof 週六夜的營業到今天早上 06:00 '
                '結束後，週日公休。通仁市場今天是第四個週日，11:00–16:00 營業（整個市場只在第三個週日休息，下次 1 月 17 日）。週日時間：國立中央博物館 09:30–17:30（最後入場 '
                '17:00）、國立現代美術館首爾 10:00–18:00（Kakao 第一筆是別的地方，其週日公休與 10:30–18:30 不採用）、宗廟一般參觀 09:00–17:30（最後入場 '
@@ -2837,7 +2869,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                '日公告這天的地點都沒有公休；週五 1 月 1 日元旦 DDP、晉州家、國立中央博物館、Leeum、國立現代美術館首爾 5 處休息，The Hyundai Seoul 百貨休店。首爾雪，日出前 '
                '−12°C、最高 −1°C，降水機率 48%。日出 07:45、日落 17:20。',
         'badge': '今日 — 固定公休 7 處・通仁市場營業',
-        'status_b': '已核對的 109 處今天（12 月 27 日週日）有 7 處固定公休 — 乙支路山水甲山・巷弄五花肉、南大門市場、萬善 Hof、梁大醬、大成排骨、晉州家、金喜善濟州海藻湯，都是每週日休息 — '
+        'status_b': '首爾、仁川、京畿的寒流警報與注意報於 10:00 解除；大雪預備特報涵蓋京畿西北部（金浦、東豆川、楊州、坡州）與仁川（江華）今天 15:00〜18:00，以及漣川、抱川、加平與鐵原、華川 18:00〜24:00。已核對的 109 處今天（12 月 27 日週日）有 7 處固定公休 — 乙支路山水甲山・巷弄五花肉、南大門市場、萬善 Hof、梁大醬、大成排骨、晉州家、金喜善濟州海藻湯，都是每週日休息 — '
                     '其餘 102 處開放。萬善 Hof 週六夜的營業到今天早上 06:00 結束。通仁市場 11:00–16:00 營業（第四個週日）。週日時間：國立中央博物館 09:30–17:30（最後入場 '
                     '17:00）、國立現代美術館首爾 10:00–18:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
                     '09:00–21:00（最後入場 20:00）、咖啡韓藥房 11:00–20:00、N 首爾塔 10:00–23:00、首爾天空 10:30–22:00、COEX 水族館 '
@@ -2846,7 +2878,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                     '31 日。末班公車 01:00 延長不包含週日與國定假日，所以今晚沒有。',
         'status_rows': [('今天 12/27（日）',
                          '固定公休 7 處休息（#1・10・38・39・49・53・102）；通仁市場 11:00–16:00 營業（第四個週日）；國立中央博物館 09:30–17:30、國立現代美術館首爾 '
-                         '10:00–18:00；漢江聖誕市集最後一天 14:00–21:00'),
+                         '10:00–18:00；漢江聖誕市集最後一天 14:00–21:00；寒流警報・注意報 10:00 解除，大雪預備特報 京畿西北部・江華 15:00〜18:00、漣川・抱川・加平 18:00〜24:00'),
                         ('明天 12/28（一）', '肉膾姊妹店、德壽宮、Leeum 休息；通仁便當咖啡館休息（市場營業）；雪 0/−5°C'),
                         ('首爾天氣', '雪，日出前 −12°C・最高 −1°C，降水機率 48%；日出 07:45、日落 17:20'),
                         ('12/29（二）至 31（四）',
@@ -2861,6 +2893,8 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 '20:00）、咖啡韓藥房 11:00–20:00、N 首爾塔 10:00–23:00、首爾天空 10:30–22:00、COEX 水族館 10:00–20:00（最後入場 19:00）、DDP '
                 '10:00–20:00。纛島漢江公園的漢江聖誕市集今天 14:00–21:00 最後一天。太宗臺免費接駁車 09:30–17:30 行駛；濟州姊妹麵條 09:00–18:00 營業（下次週三公休 '
                 '12 月 30 日）。'),
+               ('首爾・仁川・京畿：寒流解除、今晚有雪',
+                'KMA 第 12-302 號特報（10:00）解除京畿道（漣川、抱川、加平、坡州東北部・西北部）的寒流警報，以及首爾（首爾東南部除外）、仁川（江華、仁川永宗、仁川北部）、京畿道的寒流注意報 — 首都圈已無寒流特報。KMA 預備特報第 12-63 號（10:00）發布大雪預備特報：午後晚些（15:00〜18:00）金浦、東豆川、楊州、坡州東北部・西北部・南部與仁川江華；夜間（18:00〜24:00）漣川、抱川、加平與江原道鐵原、華川。氣象廳預估今天午後到明天早上，中部地方（江原道東海岸除外）會下雨或雪。今晨 06:00 首爾 −12.6°C。已核對的 109 處照常週日營業。'),
                ('本週預定',
                 '週一 12/28：肉膾姊妹店、德壽宮、Leeum 休息，通仁便當咖啡館也休息（市場營業）。週二 12/29：景福宮、宗廟、札嘎其市場（第五個週二）休息。週三 '
                 '12/30：姊妹麵條休息；國立中央博物館與國立現代美術館首爾維持週三夜間開放至 21:00；宗廟文化日一般參觀。週四 12/31：公告這天的地點都沒有公休 — 廣安里倒數 23:50（3,000 '
@@ -2885,7 +2919,9 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                ('要確認的話', '各景點附帶的通仁市場公告、假日清單背後的宮殿規則、日期篩選讀取的休館日清冊 — 都在下方「自己確認」有連結。')],
         'wx_h': '今日首爾：雪，−1/−12°C，降水機率 48%',
         'wx_b': '整天有雪，日出前 −12°C、午後最高 −1°C，降水機率 48%，風不大。週一清晨有雪 0/−5°C（40%），週二轉晴 1/−7°C。日出 07:45、日落 17:20。',
-        'act': [('今天在首爾',
+        'act': [('首爾・仁川・京畿的天氣',
+                 '首都圈的寒流結束了：10:00 解除寒流警報與注意報。今天午後晚些（15:00〜18:00）京畿西北部與江華、夜間（18:00〜24:00）漣川、抱川、加平與鐵原、華川預計下雪（這是預備特報，留意後續是否發布正式注意報）。首爾今天整天在冰點以下，請穿暖；今晚若開車離開市區，注意路面結冰。'),
+                ('今天在首爾',
                  '下雪的週日，該開的都開著：景福宮（09:00–17:00）、國立中央博物館到 17:30、國立現代美術館首爾到 18:00、德壽宮到 21:00、宗廟一般參觀 09:00–17:30、溜冰場 '
                  '10:00–00:30。固定公休 7 處休息，通仁市場 11:00–16:00 營業。燈光 18:00–23:00、光化門市集 17:30–22:00。搭 5 號線到光化門 — '
                  '帶厚外套和防水鞋，清晨 −12°C。'),
@@ -2921,7 +2957,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
         'title': '周日 12/27：固定公休 7 处・通仁市场营业',
         'desc': '已核对的 109 处今天（12 月 27 日周日）有 7 处固定公休，其余 102 处开放。通仁市场第四个周日 11:00–16:00 营业。首尔雪，−1/−12°C。',
         'h1': '{cjk_day}首尔：周日固定公休 7 处，通仁市场照常营业',
-        'sub': '{cjk_date} {time}（韩国时间）核对。已核对的 109 处今天（12 月 27 日周日）公休的是每周日固定休的 7 处 — 乙支路山水甲山・巷弄五花肉（#1）、南大门市场（#10）、万善 '
+        'sub': '{cjk_date} {time}（韩国时间）核对。首尔、仁川、京畿于 10:00 解除寒流警报与注意报；大雪预备特报涵盖京畿西北部（金浦、东豆川、杨州、坡州）与仁川（江华）今天 15:00〜18:00，以及涟川、抱川、加平与铁原、华川 18:00〜24:00。已核对的 109 处今天（12 月 27 日周日）公休的是每周日固定休的 7 处 — 乙支路山水甲山・巷弄五花肉（#1）、南大门市场（#10）、万善 '
                'Hof（#38）、梁大酱（#39）、大成排骨（#49）、晋州家（#53）、金喜善济州海藻汤（#102）— 其余 102 处都开放。万善 Hof 周六夜的营业到今天早上 06:00 '
                '结束后，周日公休。通仁市场今天是第四个周日，11:00–16:00 营业（整个市场只在第三个周日休息，下次 1 月 17 日）。周日时间：国立中央博物馆 09:30–17:30（最后入场 '
                '17:00）、国立现代美术馆首尔 10:00–18:00（Kakao 第一笔是别的地方，其周日公休与 10:30–18:30 不采用）、宗庙一般参观 09:00–17:30（最后入场 '
@@ -2932,7 +2968,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                '日公告这天的地点都没有公休；周五 1 月 1 日元旦 DDP、晋州家、国立中央博物馆、Leeum、国立现代美术馆首尔 5 处休息，The Hyundai Seoul 百货休店。首尔雪，日出前 '
                '−12°C、最高 −1°C，降水概率 48%。日出 07:45、日落 17:20。',
         'badge': '今日 — 固定公休 7 处・通仁市场营业',
-        'status_b': '已核对的 109 处今天（12 月 27 日周日）有 7 处固定公休 — 乙支路山水甲山・巷弄五花肉、南大门市场、万善 Hof、梁大酱、大成排骨、晋州家、金喜善济州海藻汤，都是每周日休息 — '
+        'status_b': '首尔、仁川、京畿的寒流警报与注意报于 10:00 解除；大雪预备特报涵盖京畿西北部（金浦、东豆川、杨州、坡州）与仁川（江华）今天 15:00〜18:00，以及涟川、抱川、加平与铁原、华川 18:00〜24:00。已核对的 109 处今天（12 月 27 日周日）有 7 处固定公休 — 乙支路山水甲山・巷弄五花肉、南大门市场、万善 Hof、梁大酱、大成排骨、晋州家、金喜善济州海藻汤，都是每周日休息 — '
                     '其余 102 处开放。万善 Hof 周六夜的营业到今天早上 06:00 结束。通仁市场 11:00–16:00 营业（第四个周日）。周日时间：国立中央博物馆 09:30–17:30（最后入场 '
                     '17:00）、国立现代美术馆首尔 10:00–18:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
                     '09:00–21:00（最后入场 20:00）、咖啡韩药房 11:00–20:00、N 首尔塔 10:00–23:00、首尔天空 10:30–22:00、COEX 水族馆 '
@@ -2941,7 +2977,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                     '31 日。末班公交 01:00 延长不包含周日与法定节假日，所以今晚没有。',
         'status_rows': [('今天 12/27（日）',
                          '固定公休 7 处休息（#1・10・38・39・49・53・102）；通仁市场 11:00–16:00 营业（第四个周日）；国立中央博物馆 09:30–17:30、国立现代美术馆首尔 '
-                         '10:00–18:00；汉江圣诞市集最后一天 14:00–21:00'),
+                         '10:00–18:00；汉江圣诞市集最后一天 14:00–21:00；寒流警报・注意报 10:00 解除，大雪预备特报 京畿西北部・江华 15:00〜18:00、涟川・抱川・加平 18:00〜24:00'),
                         ('明天 12/28（一）', '肉脍姊妹家、德寿宫、Leeum 休息；通仁便当咖啡馆休息（市场营业）；雪 0/−5°C'),
                         ('首尔天气', '雪，日出前 −12°C・最高 −1°C，降水概率 48%；日出 07:45、日落 17:20'),
                         ('12/29（二）至 31（四）',
@@ -2956,6 +2992,8 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 '20:00）、咖啡韩药房 11:00–20:00、N 首尔塔 10:00–23:00、首尔天空 10:30–22:00、COEX 水族馆 10:00–20:00（最后入场 19:00）、DDP '
                 '10:00–20:00。纛岛汉江公园的汉江圣诞市集今天 14:00–21:00 最后一天。太宗台免费接驳车 09:30–17:30 行驶；济州姊妹面条 09:00–18:00 营业（下次周三公休 '
                 '12 月 30 日）。'),
+               ('首尔・仁川・京畿：寒流解除、今晚有雪',
+                'KMA 第 12-302 号特报（10:00）解除京畿道（涟川、抱川、加平、坡州东北部・西北部）的寒流警报，以及首尔（首尔东南部除外）、仁川（江华、仁川永宗、仁川北部）、京畿道的寒流注意报 — 首都圈已无寒流特报。KMA 预备特报第 12-63 号（10:00）发布大雪预备特报：午后晚些（15:00〜18:00）金浦、东豆川、杨州、坡州东北部・西北部・南部与仁川江华；夜间（18:00〜24:00）涟川、抱川、加平与江原道铁原、华川。气象厅预估今天午后到明天早上，中部地方（江原道东海岸除外）会下雨或雪。今晨 06:00 首尔 −12.6°C。已核对的 109 处照常周日营业。'),
                ('本周安排',
                 '周一 12/28：肉脍姊妹家、德寿宫、Leeum 休息，通仁便当咖啡馆也休息（市场营业）。周二 12/29：景福宫、宗庙、札嘎其市场（第五个周二）休息。周三 '
                 '12/30：姊妹面条休息；国立中央博物馆与国立现代美术馆首尔维持周三夜间开放至 21:00；宗庙文化日一般参观。周四 12/31：公告这天的地点都没有公休 — 广安里倒数 23:50（3,000 '
@@ -2980,7 +3018,9 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                ('要确认的话', '各景点附带的通仁市场公告、节假日清单背后的宫殿规则、日期筛选读取的休馆日清册 — 都在下方「自己确认」有链接。')],
         'wx_h': '今日首尔：雪，−1/−12°C，降水概率 48%',
         'wx_b': '整天有雪，日出前 −12°C、午后最高 −1°C，降水概率 48%，风不大。周一清晨有雪 0/−5°C（40%），周二转晴 1/−7°C。日出 07:45、日落 17:20。',
-        'act': [('今天在首尔',
+        'act': [('首尔・仁川・京畿的天气',
+                 '首都圈的寒流结束了：10:00 解除寒流警报与注意报。今天午后晚些（15:00〜18:00）京畿西北部与江华、夜间（18:00〜24:00）涟川、抱川、加平与铁原、华川预计下雪（这是预备特报，留意后续是否发布正式注意报）。首尔今天整天在冰点以下，请穿暖；今晚若开车离开市区，注意路面结冰。'),
+                ('今天在首尔',
                  '下雪的周日，该开的都开着：景福宫（09:00–17:00）、国立中央博物馆到 17:30、国立现代美术馆首尔到 18:00、德寿宫到 21:00、宗庙一般参观 09:00–17:30、滑冰场 '
                  '10:00–00:30。固定公休 7 处休息，通仁市场 11:00–16:00 营业。灯光 18:00–23:00、光化门市集 17:30–22:00。搭 5 号线到光化门 — '
                  '带厚外套和防水鞋，清晨 −12°C。'),
@@ -3017,7 +3057,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
         'desc': 'Siete de los 109 comprobados cierran hoy, domingo 27 de diciembre: #1, #10, #38, #39, #49, #53, '
                 '#102. Tongin Market abre 11:00–16:00. Seúl: nieve, −1/−12 °C.',
         'h1': 'Seúl, {es_day}: siete cierres del domingo y Tongin Market abierto',
-        'sub': 'Revisado el {es_long}, {time} KST. Siete de los 109 comprobados cierran hoy, domingo 27 de '
+        'sub': 'Revisado el {es_long}, {time} KST. Seúl, Incheon y Gyeonggi: el aviso de frío intenso y el aviso de ola de frío se levantaron a las 10:00, y un aviso preliminar de nevada intensa cubre el norte de Gyeonggi (Gimpo, Dongducheon, Yangju, Paju) e Incheon (Ganghwa) hoy 15:00–18:00 y Yeoncheon, Pocheon, Gapyeong, Cheorwon y Hwacheon 18:00–24:00. Siete de los 109 comprobados cierran hoy, domingo 27 de '
                'diciembre: Euljiro Golden Pork Belly Alley (#1), Namdaemun Market (#10), Manseon Hof (#38), '
                'Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) y Kim Hee-seon Jeju Momguk (#102) — todos '
                'cerrados todos los domingos. Los otros 102 están abiertos. La sesión de noche del sábado de Manseon '
@@ -3038,7 +3078,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                'Seúl: nieve, −1 °C de máxima y −12 °C antes de amanecer, 48% de probabilidad de precipitación; sol a '
                'las 07:45, puesta a las 17:20.',
         'badge': 'HOY — 7 CIERRES DEL DOMINGO · TONGIN ABIERTO',
-        'status_b': 'Siete de los 109 comprobados cierran hoy, domingo 27 de diciembre — Euljiro Golden Pork Belly '
+        'status_b': 'En Seúl, Incheon y Gyeonggi la ola de frío terminó: el aviso se levantó a las 10:00, y un aviso preliminar de nevada intensa cubre el norte de Gyeonggi y Ganghwa hoy 15:00–18:00 y Yeoncheon, Pocheon y Gapyeong 18:00–24:00. Siete de los 109 comprobados cierran hoy, domingo 27 de diciembre — Euljiro Golden Pork Belly '
                     'Alley, Namdaemun Market, Manseon Hof, Yangdaejang, Daesong Galbi, Jinju-jip y Kim Hee-seon Jeju '
                     'Momguk, todos cerrados todos los domingos — y los otros 102 están abiertos. La sesión de noche '
                     'del sábado de Manseon Hof dura hasta las 06:00 de esta mañana. Tongin Market abre 11:00–16:00 '
@@ -3055,7 +3095,8 @@ DAY_COPY = {'en': {'for': '2026-12-27',
         'status_rows': [('Hoy, dom 27 dic',
                          'Cierran los siete del domingo (#1·10·38·39·49·53·102); Tongin Market abre 11:00–16:00 '
                          '(cuarto domingo); Museo Nacional 09:30–17:30, MMCA Seúl 10:00–18:00; mercado navideño del '
-                         'río Han, último día 14:00–21:00'),
+                         'río Han, último día 14:00–21:00; ola de frío levantada 10:00, nevada preliminar '
+                         '15:00–18:00 (norte de Gyeonggi·Ganghwa) y 18:00–24:00 (Yeoncheon·Pocheon·Gapyeong)'),
                         ('Mañana, lun 28 dic',
                          'Cierran Yukhoe Jamaejip, Deoksugung y Leeum; cafetería del lunchbox de Tongin cerrada '
                          '(mercado abierto); nieve 0/−5 °C'),
@@ -3085,6 +3126,16 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 '10:00–20:00. El mercado navideño del río Han en Ttukseom funciona 14:00–21:00 en su último día hoy. '
                 'El shuttle gratuito de Taejongdae funciona 09:30–17:30; Jamae Guksu en Jeju abre 09:00–18:00 '
                 '(próximo cierre de miércoles, el 30 de diciembre).'),
+               ('Seúl, Incheon y Gyeonggi: ola de frío levantada, nieve esta noche',
+                'El aviso especial 12-302 de la KMA (10:00) levantó el aviso de frío intenso de Gyeonggi '
+                '(Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju) y el aviso de ola de frío de Seúl '
+                '(salvo el sureste), Incheon (Ganghwa, Yeongjong, norte) y Gyeonggi: no queda ningún aviso de '
+                'frío en la capital. El aviso preliminar 12-63 de la KMA (10:00) anuncia nevada intensa: a última '
+                'hora de la tarde (15:00–18:00) Gimpo, Dongducheon, Yangju, noreste, noroeste y sur de Paju y '
+                'Ganghwa; por la noche (18:00–24:00) Yeoncheon, Pocheon, Gapyeong y Cheorwon y Hwacheon '
+                '(Gangwon). La KMA espera lluvia o nieve en la región central (salvo la costa este de Gangwon) '
+                'desde esta tarde hasta mañana por la mañana. Seúl marcó −12,6 °C a las 06:00. Los 109 lugares '
+                'comprobados mantienen su horario normal de domingo.'),
                ('La semana que viene',
                 'Lunes 28: cierran Yukhoe Jamaejip, Deoksugung y Leeum, y la cafetería del lunchbox de Tongin (el '
                 'mercado sigue abierto). Martes 29: cierran Gyeongbokgung, Jongmyo y el mercado Jagalchi (el quinto '
@@ -3136,7 +3187,13 @@ DAY_COPY = {'en': {'for': '2026-12-27',
         'wx_b': 'Nieve todo el día, −12 °C antes de amanecer y −1 °C de máxima por la tarde, 48% de probabilidad de '
                 'precipitación y viento flojo. El lunes llega nieve temprano, 0/−5 °C (40%), y el martes despeja, '
                 '1/−7 °C. El sol sale a las 07:45 y se pone a las 17:20.',
-        'act': [('En Seúl hoy',
+        'act': [('El tiempo en Seúl, Incheon y Gyeonggi',
+                 'La ola de frío terminó en la capital: el aviso se levantó a las 10:00. Se espera nieve en el '
+                 'norte de Gyeonggi y Ganghwa a última hora de esta tarde (15:00–18:00) y en Yeoncheon, '
+                 'Pocheon, Gapyeong, Cheorwon y Hwacheon por la noche (18:00–24:00): es un aviso preliminar, así '
+                 'que hay que ver si sigue un aviso formal. Seúl sigue bajo cero hoy: abrígate '
+                 'y, si sales de la ciudad esta noche en coche, vigila el hielo en la calzada.'),
+                ('En Seúl hoy',
                  'Un domingo nevado y la ciudad abierta donde importa: Gyeongbokgung (09:00–17:00), el Museo '
                  'Nacional hasta las 17:30, MMCA Seúl hasta las 18:00, Deoksugung hasta las 21:00, Jongmyo en '
                  'horario de visita general 09:00–17:30, la pista 10:00–00:30. Siete lugares cierran por su día '
@@ -3474,6 +3531,175 @@ JEJU_SRC = {'en': [('KMA special report',
           'retrasadas; 28 ferrys de tres rutas del sur suspendidos a las 08:26; carretera 1100, 5·16 y 1.ª de '
           'Sanrok cerradas y los siete senderos del Hallasan cerrados'])]}
 for _lang, _rows in JEJU_SRC.items():
+    PAGES[_lang]['src'] = [list(_r) for _n, _r in _rows] + list(PAGES[_lang]['src'])
+    DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
+
+
+# ---------------------------------------------------------------- 2026-12-27 10:00
+# KMA special report 12-302 (issued 10:00) lifted the cold-wave warning and advisory across
+# Seoul, Incheon and Gyeonggi, and preliminary report 12-63 (10:00) gives a heavy snow
+# preliminary advisory for northern Gyeonggi and Ganghwa (15:00–18:00) and Yeoncheon,
+# Pocheon, Gapyeong, Cheorwon and Hwacheon (18:00–24:00). Refresh or delete when it lifts.
+METRO_NOTICES = {
+    'en': ('Seoul, Gyeonggi and Incheon: cold wave lifted at 10:00 — heavy snow preliminary advisory tonight',
+        [('Cold-wave warning and advisory lifted — KMA 10:00',
+          "Korea's weather agency (KMA special report 12-302, issued 10:00 on 27 December 2026) lifted the cold "
+          'wave at 10:00: the cold-wave warning for Gyeonggi (Yeoncheon, Pocheon, Gapyeong, north-east and '
+          'north-west Paju) and the cold-wave advisory for Seoul (except south-east Seoul), Incheon (Ganghwa, '
+          'Yeongjong, northern Incheon) and Gyeonggi (Gwacheon, Ansan, Siheung, Gimpo, Dongducheon, Goyang, '
+          'Yangju, Uijeongbu, Guri, Namyangju, Gunpo, Uiwang, Hanam, Icheon, Anseong, Gwangju, southern Paju, '
+          'Yongin north-east, north-west and south, Yeoju south-east and west, Yangpyeong east and west). No '
+          'cold-wave advisory remains in Seoul, Incheon or Gyeonggi.'),
+         ('Heavy snow preliminary advisory: 15:00–18:00 and 18:00–24:00 today',
+          'A KMA preliminary special report (12-63, issued 10:00) gives a heavy snow preliminary advisory — a '
+          'heads-up that a heavy snow advisory may follow, not yet an advisory. 27 December late afternoon '
+          '(15:00–18:00): Gyeonggi (Gimpo, Dongducheon, Yangju, north-east, north-west and southern Paju) and '
+          'Incheon (Ganghwa). 27 December night (18:00–24:00): Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and '
+          'Gangwon (Cheorwon, Hwacheon). KMA expects rain or snow from this afternoon to tomorrow morning '
+          'across the central region, except the east coast of Gangwon.'),
+         ('Also in the 10:00 report, and this morning\u2019s cold',
+          'The same report 12-302 issued a heavy snow advisory for the five West Sea islands (Baengnyeong, '
+          'Daecheong, Yeonpyeong, Udo), dry-air advisories for Gangwon and Gyeongbuk, and lifts the wind-wave '
+          'advisory at 12:00. This morning at 06:00: Seoul −12.6 °C, Pocheon Idong −17.3 °C, Yeoncheon Sinseo '
+          '−17.0 °C, Paju Panmunjeom −16.6 °C, Suwon −11.1 °C, Incheon −10.9 °C. Temperatures return to near '
+          'or above normal tomorrow; pavements can still be icy today.'),
+         ('Before you go out',
+          'The 109 checked places keep their normal Sunday hours. Seoul stays below freezing today, so dress '
+          'warm, and watch for snow and icy roads tonight if you drive in northern Gyeonggi or Incheon. '
+          'Sources: KMA weather.go.kr (special report 12-302, preliminary report 12-63).')]),
+    'ja': ('ソウル・京畿・仁川：10:00に寒波特報を解除 — 今夜は大雪予備特報',
+        [('寒波警報・注意報の解除（気象庁 10:00）',
+          '韓国気象庁（KMA 特報第12-302号、2026年12月27日10:00発表）は10:00、寒波特報を解除しました：京畿道（漣川・抱川・加平・坡州北東部・北西部）の寒波警報と、ソウル（ソウル東南部を除く）、仁川（江華・仁川永宗・仁川北部）、京畿道（果川・安山・始興・金浦・東豆川・高陽・楊州・議政府・九里・南楊州・軍浦・義王・河南・利川・安城・広州・坡州南部・龍仁北東部・北西部・南部・驪州東南部・西部・楊平東部・西部）の寒波注意報。ソウル・仁川・京畿に寒波特報は残っていません。'),
+         ('大雪予備特報：今日15:00〜18:00と18:00〜24:00',
+          'KMA の予備特報（第12-63号、10:00発表）は大雪予備特報を出しています（大雪注意報につながる可能性の事前情報で、まだ注意報ではありません）。12月27日遅い午後（15:00〜18:00）：京畿道（金浦・東豆川・楊州・坡州北東部・北西部・南部）と仁川（江華）。12月27日夜（18:00〜24:00）：京畿道（漣川・抱川・加平）と江原道（鉄原・華川）。気象庁は今日の午後から明日の朝にかけて、中部地方（江原道東海岸を除く）で雨か雪が降ると見込んでいます。'),
+         ('同じ通報のほかの内容と今朝の寒さ',
+          '同じ第12-302号は西海5島に大雪注意報、江原道・慶尚北道に乾燥注意報を発表し、風浪注意報は12:00に解除されます。今朝06:00の最低気温：ソウル−12.6℃、抱川・二東−17.3℃、漣川・新西−17.0℃、坡州・板門店−16.6℃、水原−11.1℃、仁川−10.9℃。明日は平年並みか平年より高くなる見込みで、今日は一日を通して路面が凍ることがあります。'),
+         ('出かける前に',
+          '確認済み109か所は通常の日曜営業のままです。ソウルは今日一日氷点下なので、暖かくして出かけてください。今夜、京畿北部や仁川を車で走る場合は雪と凍結に注意を。出典：気象庁 weather.go.kr（特報第12-302号・予備特報第12-63号）。')]),
+    'tw': ('首爾・京畿・仁川：10:00 解除寒流特報 — 今晚大雪預備特報',
+        [('寒流警報・注意報解除（氣象廳 10:00）',
+          '韓國氣象廳（KMA 第 12-302 號特報，2026 年 12 月 27 日 10:00 發布）於 10:00 解除寒流特報：京畿道（漣川、抱川、加平、坡州東北部・西北部）的寒流警報，以及首爾（首爾東南部除外）、仁川（江華、仁川永宗、仁川北部）、京畿道（果川、安山、始興、金浦、東豆川、高陽、楊州、議政府、九里、南楊州、軍浦、義王、河南、利川、安城、廣州、坡州南部、龍仁東北部・西北部・南部、驪州東南部・西部、楊平東部・西部）的寒流注意報。首爾、仁川、京畿已無寒流特報。'),
+         ('大雪預備特報：今天 15:00〜18:00 與 18:00〜24:00',
+          'KMA 預備特報（第 12-63 號，10:00 發布）發布大雪預備特報（可能接著發布大雪注意報的事前通知，還不是注意報）。12 月 27 日午後晚些（15:00〜18:00）：京畿道（金浦、東豆川、楊州、坡州東北部・西北部・南部）與仁川（江華）。12 月 27 日夜間（18:00〜24:00）：京畿道（漣川、抱川、加平）與江原道（鐵原、華川）。氣象廳預估今天午後到明天早上，中部地方（江原道東海岸除外）會下雨或雪。'),
+         ('同一份特報的其他內容與今晨低溫',
+          '同一份第 12-302 號也對西海五島發布大雪注意報、對江原道與慶尚北道發布乾燥注意報，風浪注意報於 12:00 解除。今晨 06:00 最低氣溫：首爾 −12.6°C、抱川二東 −17.3°C、漣川新西 −17.0°C、坡州板門店 −16.6°C、水原 −11.1°C、仁川 −10.9°C。明天接近或高於平年，今天整天路面可能結冰。'),
+         ('出門前',
+          '已核對的 109 處照常週日營業。首爾今天整天在冰點以下，請穿暖；今晚在京畿北部或仁川開車請注意積雪與結冰路面。來源：氣象廳 weather.go.kr（第 12-302 號、預備特報第 12-63 號）。')]),
+    'cn': ('首尔·京畿·仁川：10:00 解除寒流特报 — 今晚大雪预备特报',
+        [('寒流警报・注意报解除（气象厅 10:00）',
+          '韩国气象厅（KMA 第 12-302 号特报，2026 年 12 月 27 日 10:00 发布）于 10:00 解除寒流特报：京畿道（涟川、抱川、加平、坡州东北部・西北部）的寒流警报，以及首尔（首尔东南部除外）、仁川（江华、仁川永宗、仁川北部）、京畿道（果川、安山、始兴、金浦、东豆川、高阳、杨州、议政府、九里、南杨州、军浦、义王、河南、利川、安城、广州、坡州南部、龙仁东北部・西北部・南部、骊州东南部・西部、杨平东部・西部）的寒流注意报。首尔、仁川、京畿已无寒流特报。'),
+         ('大雪预备特报：今天 15:00〜18:00 与 18:00〜24:00',
+          'KMA 预备特报（第 12-63 号，10:00 发布）发布大雪预备特报（可能接着发布大雪注意报的事前通知，还不是注意报）。12 月 27 日午后晚些（15:00〜18:00）：京畿道（金浦、东豆川、杨州、坡州东北部・西北部・南部）与仁川（江华）。12 月 27 日夜间（18:00〜24:00）：京畿道（涟川、抱川、加平）与江原道（铁原、华川）。气象厅预估今天午后到明天早上，中部地方（江原道东海岸除外）会下雨或雪。'),
+         ('同一份特报的其他内容与今晨低温',
+          '同一份第 12-302 号也对西海五岛发布大雪注意报、对江原道与庆尚北道发布干燥注意报，风浪注意报于 12:00 解除。今晨 06:00 最低气温：首尔 −12.6°C、抱川二东 −17.3°C、涟川新西 −17.0°C、坡州板门店 −16.6°C、水原 −11.1°C、仁川 −10.9°C。明天接近或高于平年，今天整天路面可能结冰。'),
+         ('出门前',
+          '已核对的 109 处照常周日营业。首尔今天整天在冰点以下，请穿暖；今晚在京畿北部或仁川开车请注意积雪与结冰路面。来源：气象厅 weather.go.kr（第 12-302 号、预备特报第 12-63 号）。')]),
+    'es': ('Seúl, Gyeonggi e Incheon: ola de frío levantada a las 10:00 — nevada preliminar esta noche',
+        [('Levantados el aviso de frío intenso y el de ola de frío (KMA, 10:00)',
+          'La agencia meteorológica de Corea (KMA, aviso especial 12-302, emitido el 27 de diciembre de 2026 a las '
+          '10:00) levantó la ola de frío a las 10:00: el aviso de frío intenso para Gyeonggi (Yeoncheon, Pocheon, '
+          'Gapyeong, noreste y noroeste de Paju) y el aviso de ola de frío para Seúl (salvo el sureste), Incheon '
+          '(Ganghwa, Yeongjong, norte de Incheon) y Gyeonggi (Gwacheon, Ansan, Siheung, Gimpo, Dongducheon, '
+          'Goyang, Yangju, Uijeongbu, Guri, Namyangju, Gunpo, Uiwang, Hanam, Icheon, Anseong, Gwangju, sur de '
+          'Paju, noreste, noroeste y sur de Yongin, sureste y oeste de Yeoju, este y oeste de Yangpyeong). No '
+          'queda ningún aviso de frío en Seúl, Incheon ni Gyeonggi.'),
+         ('Aviso preliminar de nevada intensa: 15:00–18:00 y 18:00–24:00',
+          'Un aviso preliminar de la KMA (12-63, emitido a las 10:00) anuncia nevada intensa: es un aviso previo, '
+          'y el aviso de nevada intensa puede seguir; todavía no lo es. El 27 de diciembre a última hora de la '
+          'tarde (15:00–18:00): Gyeonggi (Gimpo, Dongducheon, Yangju, noreste, noroeste y sur de Paju) e Incheon '
+          '(Ganghwa). El 27 de diciembre por la noche (18:00–24:00): Gyeonggi (Yeoncheon, Pocheon, Gapyeong) y '
+          'Gangwon (Cheorwon, Hwacheon). La KMA espera lluvia o nieve desde esta tarde hasta mañana por la '
+          'mañana en la región central, salvo la costa este de Gangwon.'),
+         ('También en el aviso de las 10:00 y el frío de esta mañana',
+          'El mismo aviso 12-302 emitió un aviso de nevada intensa para las cinco islas del Mar Occidental '
+          '(Baengnyeong, Daecheong, Yeonpyeong, Udo), avisos de aire seco para Gangwon y Gyeongbuk, y levanta el '
+          'aviso de viento y oleaje a las 12:00. Mínimas de esta mañana a las 06:00: Seúl −12,6 °C, Pocheon Idong '
+          '−17,3 °C, Yeoncheon Sinseo −17,0 °C, Paju Panmunjeom −16,6 °C, Suwon −11,1 °C, Incheon −10,9 °C. '
+          'Mañana las temperaturas vuelven a valores normales o algo superiores; hoy las aceras pueden seguir '
+          'heladas.'),
+         ('Antes de salir',
+          'Los 109 lugares comprobados mantienen su horario normal de domingo. Seúl sigue bajo cero todo el día: '
+          'abrígate y, si conduces esta noche por el norte de Gyeonggi o Incheon, vigila la nieve y el hielo en '
+          'la calzada. Fuentes: KMA weather.go.kr (aviso especial 12-302, aviso preliminar 12-63).')]),
+}
+for _lang, _pair in METRO_NOTICES.items():
+    PAGES[_lang]['metro_h'], PAGES[_lang]['metro_rows'] = _pair
+
+METRO_SRC = {
+    'en': [('KMA special report',
+            ['{src_short}',
+             'KMA (weather.go.kr)',
+             'https://www.weather.go.kr/w/special-report/list.do',
+             'special report 12-302, issued 10:00 on 27 December 2026 (effective 10:00) — cold-wave warning '
+             'lifted Gyeonggi (Yeoncheon, Pocheon, Gapyeong, north-east and north-west Paju); cold-wave '
+             'advisory lifted Seoul (except south-east Seoul), Incheon (Ganghwa, Yeongjong, north) and '
+             'Gyeonggi; heavy snow advisory issued for the five West Sea islands (Baengnyeong, Daecheong, '
+             'Yeonpyeong, Udo); dry-air advisory for Gangwon and Gyeongbuk; wind-wave advisory lifted 12:00']),
+           ('KMA preliminary report',
+            ['{src_short}',
+             'KMA (weather.go.kr)',
+             'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
+             'preliminary special report 12-63, issued 10:00 on 27 December 2026 — heavy snow preliminary '
+             'advisory: 27 December late afternoon (15:00–18:00) Gyeonggi (Gimpo, Dongducheon, Yangju, '
+             'north-east, north-west and southern Paju), Incheon (Ganghwa); night (18:00–24:00) Gyeonggi '
+             '(Yeoncheon, Pocheon, Gapyeong), Gangwon (Cheorwon, Hwacheon). KMA 08:10 bulletin: rain or snow '
+             'from this afternoon to tomorrow morning across the central region (except Gangwon east coast). '
+             '06:20 bulletin: 06:00 lows Seoul −12.6 °C, Pocheon Idong −17.3, Yeoncheon Sinseo −17.0, Paju '
+             'Panmunjeom −16.6, Suwon −11.1, Incheon −10.9'])],
+    'ja': [('気象庁 特報',
+            ['{src_short}',
+             '気象庁 (weather.go.kr)',
+             'https://www.weather.go.kr/w/special-report/list.do',
+             '特報第12-302号、2026年12月27日10:00発表（発効10:00）— 京畿道（漣川・抱川・加平・坡州北東部・北西部）の寒波警報を解除、ソウル（ソウル東南部を除く）・仁川（江華・仁川永宗・仁川北部）・京畿道の寒波注意報を解除、西海5島（白翎島・大青島・延坪島・隅島）に大雪注意報、江原道・慶尚北道に乾燥注意報を発表、風浪注意報は12:00に解除']),
+           ('気象庁 予備特報',
+            ['{src_short}',
+             '気象庁 (weather.go.kr)',
+             'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
+             '予備特報第12-63号、2026年12月27日10:00発表 — 大雪予備特報：27日遅い午後（15:00〜18:00）京畿道（金浦・東豆川・楊州・坡州北東部・北西部・南部）・仁川（江華）、夜（18:00〜24:00）京畿道（漣川・抱川・加平）・江原道（鉄原・華川）。気象庁08:10の気象速報：今日の午後から明日の朝にかけて中部地方（江原道東海岸を除く）で雨か雪。06:20の気象速報：06:00の最低気温 ソウル−12.6℃・抱川二東−17.3・漣川新西−17.0・坡州板門店−16.6・水原−11.1・仁川−10.9'])],
+    'tw': [('氣象廳 特報',
+            ['{src_short}',
+             '氣象廳 (weather.go.kr)',
+             'https://www.weather.go.kr/w/special-report/list.do',
+             '第 12-302 號特報，2026 年 12 月 27 日 10:00 發布（發效 10:00）— 解除京畿道（漣川、抱川、加平、坡州東北部・西北部）寒流警報；解除首爾（首爾東南部除外）、仁川（江華、仁川永宗、仁川北部）、京畿道寒流注意報；發布西海五島（白翎島、大青島、延坪島、隅島）大雪注意報、江原道與慶尚北道乾燥注意報；風浪注意報 12:00 解除']),
+           ('氣象廳 預備特報',
+            ['{src_short}',
+             '氣象廳 (weather.go.kr)',
+             'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
+             '第 12-63 號預備特報，2026 年 12 月 27 日 10:00 發布 — 大雪預備特報：27 日午後晚些（15:00〜18:00）京畿道（金浦、東豆川、楊州、坡州東北部・西北部・南部）與仁川（江華）；夜間（18:00〜24:00）京畿道（漣川、抱川、加平）與江原道（鐵原、華川）。氣象廳 08:10 氣象速報：今午後至明晨中部地方（江原道東海岸除外）有雨或雪。06:20 氣象速報：06:00 最低氣溫 首爾 −12.6°C・抱川二東 −17.3・漣川新西 −17.0・坡州板門店 −16.6・水原 −11.1・仁川 −10.9'])],
+    'cn': [('气象厅 特报',
+            ['{src_short}',
+             '气象厅 (weather.go.kr)',
+             'https://www.weather.go.kr/w/special-report/list.do',
+             '第 12-302 号特报，2026 年 12 月 27 日 10:00 发布（生效 10:00）— 解除京畿道（涟川、抱川、加平、坡州东北部・西北部）寒流警报；解除首尔（首尔东南部除外）、仁川（江华、仁川永宗、仁川北部）、京畿道寒流注意报；发布西海五岛（白翎岛、大青岛、延坪岛、隅岛）大雪注意报、江原道与庆尚北道干燥注意报；风浪注意报 12:00 解除']),
+           ('气象厅 预备特报',
+            ['{src_short}',
+             '气象厅 (weather.go.kr)',
+             'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
+             '第 12-63 号预备特报，2026 年 12 月 27 日 10:00 发布 — 大雪预备特报：27 日午后晚些（15:00〜18:00）京畿道（金浦、东豆川、杨州、坡州东北部・西北部・南部）与仁川（江华）；夜间（18:00〜24:00）京畿道（涟川、抱川、加平）与江原道（铁原、华川）。气象厅 08:10 气象速报：今午后至明晨中部地方（江原道东海岸除外）有雨或雪。06:20 气象速报：06:00 最低气温 首尔 −12.6°C・抱川二东 −17.3・涟川新西 −17.0・坡州板门店 −16.6・水原 −11.1・仁川 −10.9'])],
+    'es': [('Aviso KMA',
+            ['{src_short}',
+             'KMA (weather.go.kr)',
+             'https://www.weather.go.kr/w/special-report/list.do',
+             'aviso especial 12-302, emitido el 27 de diciembre de 2026 a las 10:00 (efectivo 10:00): levantado el '
+             'aviso de frío intenso de Gyeonggi (Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju); '
+             'levantado el aviso de ola de frío de Seúl (salvo el sureste), Incheon (Ganghwa, Yeongjong, norte) y '
+             'Gyeonggi; aviso de nevada intensa para las cinco islas del Mar Occidental (Baengnyeong, Daecheong, '
+             'Yeonpyeong, Udo); aviso de aire seco para Gangwon y Gyeongbuk; aviso de viento y oleaje levantado a '
+             'las 12:00']),
+           ('Aviso preliminar KMA',
+            ['{src_short}',
+             'KMA (weather.go.kr)',
+             'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
+             'aviso preliminar 12-63, emitido el 27 de diciembre de 2026 a las 10:00 — aviso preliminar de nevada '
+             'intensa: 27 de diciembre a última hora de la tarde (15:00–18:00) Gyeonggi (Gimpo, Dongducheon, '
+             'Yangju, noreste, noroeste y sur de Paju), Incheon (Ganghwa); noche (18:00–24:00) Gyeonggi '
+             '(Yeoncheon, Pocheon, Gapyeong), Gangwon (Cheorwon, Hwacheon). Boletín KMA 08:10: lluvia o nieve '
+             'desde esta tarde hasta mañana por la mañana en la región central (salvo costa este de Gangwon). '
+             'Boletín 06:20: mínimas de las 06:00 Seúl −12,6 °C, Pocheon Idong −17,3, Yeoncheon Sinseo −17,0, '
+             'Paju Panmunjeom −16,6, Suwon −11,1, Incheon −10,9'])],
+}
+for _lang, _rows in METRO_SRC.items():
+    PAGES[_lang]['src'] = [list(_r) for _n, _r in _rows] + list(PAGES[_lang]['src'])
     DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
 
 
@@ -3689,6 +3915,16 @@ def build_page(lang):
     b.append(f'  <p>{esc(fill(p["sub"]))}</p>')
     b.append('</div></header>')
     b.append('<main class="wrap">')
+    # 2026-12-27 10:00: the capital area — cold wave lifted, heavy snow prelim tonight
+    if p.get('metro_rows'):
+        b.append('<section class="eac urgent">')
+        b.append(f'  <h2>🌨️ {esc(p["metro_h"])}</h2>')
+        b.append('  <div class="card"><ul class="list aff">')
+        for nm, tx in p['metro_rows']:
+            b.append(f'    <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
+        b.append('  </ul></div>')
+        b.append('</section>')
+
     # 2026-12-26 18:54: the day's urgent item — Jeju heavy snow and Jeju Airport
     # cancellations, above the status box in all five editions.
     if p.get('jeju_rows'):
