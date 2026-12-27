@@ -160,8 +160,8 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 ## Editions, cheat sheet and editorial pages (52)
 
 - [Korea Cheat Sheet 2026 — Subway, Payment, Tax Refund](https://koreatravelbible.com/cheat-sheet/) — Korea essentials on one page: arrival, subway, payment, tax refund and the 109 checked spots. Free, no login. (updated 2026-12-26)
-- [Seoul travel 2026: Incheon Airport, T-money, tax refund](https://koreatravelbible.com/en/) — Incheon Airport to Seoul four ways, T-money vs the Climate Card, the ₩15,000 tax refund and what to try when a card fails. Free, no sign-up. Korea Travel Bible. (updated 2026-12-27)
-- [¿Cómo viajar a Corea del Sur gratis? Guía 2026 (K-ETA, Seúl)](https://koreatravelbible.com/es/) — Guía gratis de Corea del Sur 2026: K-ETA exenta hasta 2027, tarjeta de llegada gratis, Climate Card frente a T-money, y mapas, tarifas y frases. (updated 2026-12-27)
+- [Korea Travel Guide 2027: Seoul, Busan & Jeju Live Map](https://koreatravelbible.com/en/) — Incheon Airport to Seoul four ways, T-money vs the Climate Card, the ₩15,000 tax refund and what to try when a card fails. Free, no sign-up. Korea Travel Bible. (updated 2026-12-27)
+- [Guía de Corea del Sur 2027: Seúl, Busan y Jeju, mapa en vivo](https://koreatravelbible.com/es/) — Guía gratis de Corea del Sur 2026: K-ETA exenta hasta 2027, tarjeta de llegada gratis, Climate Card frente a T-money, y mapas, tarifas y frases. (updated 2026-12-27)
 - [Más allá de Seúl: 17 provincias en KTX](https://koreatravelbible.com/es/beyond-seoul/) — KTX y SRT unificados desde el 1 sep 2026: Seúl a Busan ₩54.400, reserva 2 meses antes a las 07:00 KST. Las 17 provincias, gratis. (updated 2026-12-26)
 - [Guía rápida de Corea en español](https://koreatravelbible.com/es/cheat-sheet/) — Lo esencial de Corea en una página: llegada, transporte, dinero y los 109 lugares comprobados. (updated 2026-12-26)
 - [Lista para Corea: 3 días antes de volar (gratis)](https://koreatravelbible.com/es/checklist/) — Lista gratis de 12 puntos para los 3 días antes de Corea: K-ETA, eSIM, tarjetas, T-money, medicamentos, hotel en coreano, traslado. Sin registro. (updated 2026-12-12)
@@ -178,7 +178,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [Mapa del metro de Seúl 2026 en español: AREX, líneas 2–6](https://koreatravelbible.com/es/tools/seoul-transit-map/) — Un mapa de una pantalla con las líneas que un visitante usa: AREX desde Incheon, la línea 2, el eje de palacios y Myeongdong en 3 y 4, 5 y 6, y los buses. (updated 2026-12-27)
 - [Precio del metro de Seúl 2026: Climate Card o T-money](https://koreatravelbible.com/es/tools/subway-cost-calc/) — Tarifas de Seúl 2026: bus del aeropuerto ₩17.000–18.000, AREX ₩13.000, metro ₩1.550. Elige días, trayectos y aeropuerto: el total más barato en un segundo. (updated 2026-12-27)
 - [Free Korea map 2026: all 109 verified places, one per area](https://koreatravelbible.com/free/) — All 109 verified Korea places are free — Seoul 66, Busan 20, Jeju 23 — with hours, prices, the Korean name and a Naver link. One card per area plus a free .kml. (updated 2026-12-27)
-- [韓国旅行2026｜空港からソウル・T-money・免税｜ソウル攻略 · Korea Travel Bible](https://koreatravelbible.com/ja/) — 韓国旅行：109か所すべて無料（105か所毎日確認・4か所は2026-12-13確認）。カード一覧、空港アクセス、交通カード、免税を1ページに。Korea Travel Bible。 (updated 2026-12-27)
+- [韓国旅行ガイド2027｜ソウル・釜山・済州 ライブ地図｜ソウル攻略 · Korea Travel Bible](https://koreatravelbible.com/ja/) — 韓国旅行：109か所すべて無料（105か所毎日確認・4か所は2026-12-13確認）。カード一覧、空港アクセス、交通カード、免税を1ページに。Korea Travel Bible。 (updated 2026-12-27)
 - [ソウル以外へ：17の広域自治体とKTX運賃](https://koreatravelbible.com/ja/beyond-seoul/) — 2026年9月1日からKTXとSRTが統合。ソウル→釜山54,400ウォン、予約は2か月前7時開始。17の広域自治体の玄関駅を無料で。 (updated 2026-12-26)
 - [韓国出発3日前チェックリスト（無料12項目）](https://koreatravelbible.com/ja/checklist/) — 韓国出発の3日前に確認する12項目：K-ETA、eSIM、決済カード、T-money、変換プラグ、常備薬、ホテル住所の韓国語保存、空港移動、休業日チェック。登録不要。 (updated 2026-12-12)
 - [仁川空港 深夜到着2026｜最終列車22:48・深夜バス](https://koreatravelbible.com/ja/incheon-midnight-transport-2026/) — 仁川空港に22時以降に着いたときの全選択肢：AREX最終T1 22:48・各駅停車T2 23:32／T1 23:38、深夜バスN4路線の時刻と料金、タクシー公式乗り場と深夜割増。確認日 2026-11-28。 (updated 2026-12-23)
@@ -194,7 +194,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [ソウル地下鉄路線図2026 日本語｜空港鉄道・2〜6号線](https://koreatravelbible.com/ja/tools/seoul-transit-map/) — 観光客が実際に使うソウルの路線だけを1画面に。仁川からのAREX、2号線環状線、古宮と明洞の3・4号線、5・6号線、そして6001/6002/6015と深夜バスNの時刻。駅名は英語・日本語・中国語・韓国語併記。 (updated 2026-12-27)
 - [ソウル地下鉄 運賃2026｜気候同行カードとT-money比較](https://koreatravelbible.com/ja/tools/subway-cost-calc/) — ソウル空港バスはいくら？2026年の運賃：リムジン₩17,000–18,000、AREX直通₩13,000、地下鉄₩1,550。気候同行カードはあなたの日程で得か？日数・乗車回数・空港往復を選ぶと1秒で安い方が出ます。無料・ログイン不要。 (updated 2026-12-27)
 - [Korea + Japan in one trip 2026: flights, ferry, tax refund](https://koreatravelbible.com/korea-japan/) — Korea and Japan in one trip, checked 2026: ICN–NRT and PUS–FUK LCC fares, the Busan–Hakata ferry, T-money vs Suica and the two tax-refund systems. (updated 2026-12-13)
-- [韓國自由行2026｜機場到首爾・T-money・退稅｜首爾攻略 · Korea Travel Bible](https://koreatravelbible.com/tw/) — 韓國自由行：109處全部免費（105處每天核對、4處最後查核 2026-12-13）。卡片清單、機場交通、交通卡、退稅一頁看完。Korea Travel Bible。 (updated 2026-12-27)
+- [韓國自由行指南2027｜首爾・釜山・濟州 即時地圖｜首爾攻略 · Korea Travel Bible](https://koreatravelbible.com/tw/) — 韓國自由行：109處全部免費（105處每天核對、4處最後查核 2026-12-13）。卡片清單、機場交通、交通卡、退稅一頁看完。Korea Travel Bible。 (updated 2026-12-27)
 - [首爾以外：17 個行政區與 KTX 票價](https://koreatravelbible.com/tw/beyond-seoul/) — 2026年9月1日起 KTX 與 SRT 整合。首爾→釜山 54,400 韓元，訂票於出發前 2 個月 07:00 開放。17 個行政區門戶站，免費。 (updated 2026-12-26)
 - [出發韓國前3天檢查清單（免費12項）| 首爾攻略 Korea Travel Bible](https://koreatravelbible.com/tw/checklist/) — 出發韓國前3天要確認的12件事：K-ETA、eSIM、付款卡、T-money、轉接頭、常備藥、韓文飯店地址、機場交通、公休日檢查。不需註冊，不需信用卡。 (updated 2026-12-12)
 - [2026 仁川機場深夜到首爾：AREX末班＋深夜巴士](https://koreatravelbible.com/tw/incheon-midnight-transport-2026/) — 紅眼班機、深夜抵達仁川機場怎麼辦？AREX 末班車（直達 T1 22:48／普通 T1 23:38）、N6000・N6002・N6701・N6703 四條深夜巴士的 T1 發車時刻與票價（₩17,000～18,000）、02:10～03:40 的空窗、計程車夜間加價與指定乘車處。2026-11-28 核對。 (updated 2026-12-23)
@@ -230,7 +230,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ## Korea Travel Bible Hub — nearby, around, speak (17)
 
-- [Korea Travel Bible: 109 places in Korea, all free](https://koreatravelbible.com/) — Korea travel guide 2026, free: all 109 places in Seoul, Busan and Jeju free in full — hours, prices, map links — plus fares and 39 Korean phrases. No sign-up. (updated 2026-12-27)
+- [Korea Travel Guide 2027: Seoul, Busan & Jeju Live Map](https://koreatravelbible.com/) — Korea travel guide 2026, free: all 109 places in Seoul, Busan and Jeju free in full — hours, prices, map links — plus fares and 39 Korean phrases. No sign-up. (updated 2026-12-27)
 - [Get around Korea: AREX fares, limousine & night bus](https://koreatravelbible.com/hub/around/) — Incheon Airport to Seoul: both AREX route cards (Express ₩13,000, all-stop ₩4,750), the limousine and late-night fares and any two points, all free. (updated 2026-12-14)
 - [Book Korea 2026: flights, hotels, AREX, eSIM — partner rates](https://koreatravelbible.com/hub/booking/) — Five booking steps for a Korea trip in one page: flights, Seoul hotels, AREX, an Incheon pickup, an eSIM and the KTX — price and read date on each card. (updated 2026-12-23)
 - [韩国 2026 预订：机票・酒店・AREX・eSIM 合作价格](https://koreatravelbible.com/hub/booking/cn/) — 韩国旅行的五个预订步骤集中在一页：机票与首尔住宿、AREX 直达车、仁川接送、eSIM、KTX，附合作方价格与核对日期。
@@ -612,7 +612,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ## Simplified Chinese edition (canonical home: cn.koreatravelbible.com) (7)
 
-- [首尔自由行攻略2026｜仁川机场到首尔・T-money・退税](https://cn.koreatravelbible.com/) — 首尔自由行：109处全部免费（105处每天核对、4处最后核对于 2026-12-13）。卡片清单、仁川机场交通、交通卡、退税一页看完。首尔攻略。 (updated 2026-12-27)
+- [韩国自由行攻略2027｜首尔・釜山・济州 实时地图](https://cn.koreatravelbible.com/) — 首尔自由行：109处全部免费（105处每天核对、4处最后核对于 2026-12-13）。卡片清单、仁川机场交通、交通卡、退税一页看完。首尔攻略。 (updated 2026-12-27)
 - [仁川机场到明洞怎么走？AREX・大巴・出租车多少钱](https://cn.koreatravelbible.com/airport-transfer/) — 仁川机场到明洞、首尔站、弘大、江南等 9 个住宿区的交通费静态对照：AREX 直达 ₩13,000、普通车 ₩4,750、机场大巴 ₩17,000、出租车定额 ₩75,000–95,000，含计算方式。 (updated 2026-12-09)
 - [首尔支付宝微信2026：扫码失败救援・即时退税](https://cn.koreatravelbible.com/alipay-wechat-korea-2026/) — 首尔攻略｜首尔支付宝微信避坑：扫码失败按换通道→换介质→现金三阶处理，闸机不收付款码；Olive Young 即时退税门槛与级距陷阱。核对 2026-11-28。 (updated 2026-11-28)
 - [仁川机场深夜大巴2026：AREX末班・4条深夜巴士](https://cn.koreatravelbible.com/incheon-midnight-bus-2026/) — 首尔攻略｜仁川机场深夜大巴：AREX 末班 22:48、T1 23:38 后 N6701/N6703/N6000/N6002（₩17,000–18,000）、出租车官方乘车点与深夜加价。核对 2026-11-28。 (updated 2026-11-28)

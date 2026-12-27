@@ -46,6 +46,18 @@ FEND = '<!-- KTB-P2:FEED-END -->'
 CARD_NOS = list(dict.fromkeys([4, 9, 10, 15, 16, 70, 74, 25, 33, 1, 62, 7]))
 assert len(CARD_NOS) == 12, CARD_NOS
 
+# 2026-12-27: a card whose place already has its own /spot/{slug}/ page links
+# straight to that page instead of the /hub/nearby/#spot-N anchor. The slug is
+# the one build_spot_pilot.py writes (the English name without parentheses, ASCII
+# slug) and the file must exist in the checkout — a place without a page keeps
+# the anchor. load() fills this map before build_card() runs.
+SPOT_PAGE: dict[int, str] = {}
+
+
+def spot_slug(name: str) -> str:
+    name = re.sub(r"\(.*?\)", "", name)
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
 HEART = ('<svg class="ic-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
          '<path d="M12 20.3c-.3 0-.58-.1-.8-.3C7.2 16.7 3.4 13.5 3.4 9.7c0-2.6 2-4.6 4.5-4.6 '
          '1.4 0 2.8.7 3.7 1.9 1.1-1.2 2.4-1.9 3.8-1.9 2.5 0 4.5 2 4.5 4.6 0 3.8-3.8 7-7.8 '
@@ -75,6 +87,7 @@ L = {
         feed_h="Today's checked picks", feed_p='109 places · all open free',
         viewall='See all 109', checked='Checked 14 Dec', save='Save: ',
         open_in='Open {} in the nearby list', credit_rep='Representative photo', credit_ill='Illustration',
+        open_spot="Open {} — hours, price and today's status",
         solo_note='Showing the places one person can order at.',
         openn='{n} of 109', openn_static='109 checked',
         route_saved='{n} saved', route_sub='Free · no sign-up', route_btn="Make tonight's route",
@@ -102,6 +115,7 @@ L = {
         feed_h='今日の確認済みピック', feed_p='109か所 · すべて無料',
         viewall='109か所すべて', checked='12月14日 確認', save='保存: ',
         open_in='「{}」を近くの場所リストで開く', credit_rep='代表写真', credit_ill='イラスト',
+        open_spot='「{}」を開く — 営業時間・料金・今日の状況',
         solo_note='1人でも注文できる場所だけを表示しています。',
         openn='109か所中 {n}か所', openn_static='109か所 確認済み',
         route_saved='{n}件保存', route_sub='無料・登録なし', route_btn='今夜のルートを作る',
@@ -129,6 +143,7 @@ L = {
         feed_h='今日核對精選', feed_p='109 處 · 全部免費',
         viewall='109 處全部', checked='12月14日 已確認', save='儲存: ',
         open_in='在地點列表中開啟 {}', credit_rep='示意照片', credit_ill='插畫',
+        open_spot='開啟「{}」— 營業時間、票價與今日狀態',
         solo_note='只顯示一個人也能點的地方。',
         openn='109 處中 {n} 處', openn_static='109 處已核對',
         route_saved='已存 {n} 處', route_sub='免費・不用註冊', route_btn='排今晚的路線',
@@ -155,6 +170,7 @@ L = {
         feed_h='今日核对精选', feed_p='109 处 · 全部免费',
         viewall='109 处全部', checked='12月14日 已确认', save='收藏: ',
         open_in='在地点列表中打开 {}', credit_rep='示意照片', credit_ill='插画',
+        open_spot='打开「{}」— 营业时间、票价与今日状态',
         solo_note='只显示一个人也能点的地方。',
         openn='免费 · 免注册', openn_static='免费 · 免注册',
         route_saved='已存 {n} 处', route_sub='免费・不用注册', route_btn='排今晚的路线',
@@ -181,6 +197,7 @@ L = {
         feed_h='Selección verificada de hoy', feed_p='109 lugares · todo gratis',
         viewall='Ver los 109', checked='Revisado el 14 dic', save='Guardar: ',
         open_in='Abrir {} en la lista de lugares cercanos', credit_rep='Foto representativa', credit_ill='Ilustración',
+        open_spot='Abrir {}: horario, precio y estado de hoy',
         solo_note='Solo los lugares donde una persona puede pedir.',
         openn='{n} de 109', openn_static='109 comprobados',
         route_saved='{n} guardados', route_sub='Gratis · sin registro', route_btn='Armar la ruta de esta noche',
@@ -329,9 +346,14 @@ def build_card(d: dict, no: int, spots: dict, rich: dict, op: dict) -> str:
     elif s.get('photoKind') == 'illustration' or 'illustr' in note:
         credit = f'<span class="ktb-fcard-credit">{d["credit_ill"]}</span>'
     aria_save = esc(d['save'] + name)
-    aria_open = esc(d['open_in'].format(name))
+    if no in SPOT_PAGE:
+        card_href = SPOT_PAGE[no]
+        aria_open = esc(d['open_spot'].format(name))
+    else:
+        card_href = f'{d["nearby"]}#spot-{no}'
+        aria_open = esc(d['open_in'].format(name))
     return (f'<article class="ktb-fcard" data-no="{no}" data-solo="{1 if op.get("solo") else 0}">'
-            f'<a class="ktb-fcard-link" href="{d["nearby"]}#spot-{no}" aria-label="{aria_open}"></a>'
+            f'<a class="ktb-fcard-link" href="{card_href}" aria-label="{aria_open}"></a>'
             f'<div class="ktb-fcard-media" data-photo-slot="spot-{no}">'
             f'<img class="ktb-fcard-photo" src="{esc(img)}" alt="{esc(alt)}" width="720" height="900" loading="lazy" decoding="async">'
             f'<span class="p2-st" aria-hidden="true"></span>{credit}'
@@ -393,6 +415,7 @@ L_EN_EDITION = dict(
     feed_h="Today's checked picks", feed_p='109 places · all open free',
     viewall='See all 109', checked='Checked 14 Dec', save='Save: ',
     open_in='Open {} in the nearby list', credit_rep='Representative photo', credit_ill='Illustration',
+    open_spot="Open {} — hours, price and today's status",
     solo_note='Showing the places one person can order at.',
     openn='{n} of 109', openn_static='109 checked',
     route_saved='{n} saved', route_sub='Free · no sign-up', route_btn="Make tonight's route",
@@ -423,6 +446,11 @@ def load():
     spots = {s['no']: s for s in spots_doc['spots']}
     GEO = {'groupsJa': spots_doc.get('groupsJa') or {}, 'groupsZh': spots_doc.get('groupsZh') or {},
            'groupsCn': spots_doc.get('groupsCn') or {}}
+    SPOT_PAGE.clear()
+    for no in CARD_NOS:
+        slug = spot_slug(spots[no]['en'])
+        if (ROOT / 'spot' / slug / 'index.html').is_file():
+            SPOT_PAGE[no] = f'/spot/{slug}/'
     ops = {}
     ho = ROOT / 'hub/data/home-open.json'
     if ho.exists():
