@@ -12,10 +12,12 @@ const ALLOWED = new Set([
   'outbound_affiliate','share_click','share_complete','kml_download',
   'scroll_depth','map_bridge_open','addr_copy','order_card_open',
   'order_card_audio_play','list_open_shared','make_yours_click',
-  'install_prompt','feedback_click'
+  'install_prompt','feedback_click',
+  'save_bundle_click','save_bundle_complete','save_bundle_undo'
 ]);
 const PARAM_KEYS = ['partner','surface','spot_no','spotNo','percent','page_type',
-  'tab','link_url','placement','method','orig_event','lang','page_path'];
+  'tab','link_url','placement','method','orig_event','lang','page_path',
+  'bundle_size','added_count'];
 const BOT_UA = /(bot|crawler|spider|slurp|headless|phantom|puppeteer|playwright|selenium|curl|wget|python-requests|go-http|java\/|libwww|scrapy|ahrefs|semrush|mj12|dotbot|petalbot|bytespider|gptbot|claudebot|ccbot|facebookexternalhit|twitterbot|telegrambot|whatsapp|preview|monitor|uptime)/i;
 
 function kstParts(d) {

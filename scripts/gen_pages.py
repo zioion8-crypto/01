@@ -2178,8 +2178,8 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 %s%s
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=%s">%s
-<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s"><script defer src="/assets/ktb-analytics.js?v=%s"></script></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=%s" defer></script></body></html>"""
-            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, man, apptitle, INSTALL_VER, ASSET_VER, body, INSTALL_VER))
+<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s"><script defer src="/assets/ktb-analytics.js?v=%s"></script><script defer src="/assets/ktb-save-bundle.js?v=%s"></script></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=%s" defer></script></body></html>"""
+            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, man, apptitle, INSTALL_VER, ASSET_VER, ASSET_VER, body, INSTALL_VER))
 
 
 def ds_stats(lang, n, n_solo):

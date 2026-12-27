@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2"><Document>
-<name>Korea 1-Tap Map Pack — Seoul · Busan · Jeju · 109 spots · Updated 2026-12-14</name>
-<description><![CDATA[<b>Last Verified & Updated: 2026-12-14</b><br><b>109 spots</b> — addresses, coordinates, opening hours and closing days checked against Google Maps and Kakao Map on 14 Dec 2026 (101 of 109 pins re-read today; 8 pins without a public place record are re-checked weekly). Every placemark carries a Naver Map deep link, a Google Maps link and the Korean name to copy — as of Nov 2026 Google still cannot walk you to a Korean address, so the Korean name is the key that opens the door on Naver and in a taxi. Static books go stale in weeks — these pins are re-checked every day a public record exists, and this file is free to download and stays current. Edition 2026. Korea Travel Bible.]]></description>
+<name>Korea 1-Tap Map Pack — Seoul · Busan · Jeju · 109 spots · Updated 2026-12-28</name>
+<description><![CDATA[<b>Last Verified & Updated: 2026-12-28</b><br><b>109 spots</b> — addresses, coordinates, opening hours and closing days checked against Google Maps and Kakao Map on 28 Dec 2026 (105 of 109 pins re-checked daily (2026-12-28); 4 pins (#23, #29, #52, #76) checked weekly; 105 checked daily + 4 weekly (109 total)). Every placemark carries a Naver Map deep link, a Google Maps link and the Korean name to copy — as of Nov 2026 Google still cannot walk you to a Korean address, so the Korean name is the key that opens the door on Naver and in a taxi. Static books go stale in weeks — these pins are re-checked every day a public record exists, and this file is free to download and stays current. Edition 2026. Korea Travel Bible.]]></description>
 
     <Style id="pin-food">
       <IconStyle><color>ff2f6bff</color><scale>1.0</scale></IconStyle>
