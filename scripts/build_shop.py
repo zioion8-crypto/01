@@ -259,7 +259,7 @@ T = {
   "wait4": "Lip tint & cushion — the shade you can't get home",
   "waitNote": "When a shop is approved it will appear on this shelf with its name, the price we saw and the day we checked — the same card as above.",
 
-  "note": "How this page stays free: when a partner link earns a small commission it costs you nothing extra, and the 109 checked places, the 39 Korean lines and every tool stay free without an account. No ad network, no pop-up.",
+  "note": "How this page stays free: when a partner link earns a small commission it costs you nothing extra, and the 109 checked places, the 39 Korean phrases and every tool stay free without an account. No ad network, no pop-up.",
   "back": "Not shopping yet? Start with the free part:",
   "places": "The 109 places — free",
   "kv": "109 places · 39 lines · ₩0",

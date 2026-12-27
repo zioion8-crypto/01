@@ -1,7 +1,7 @@
 {
   "name": "Korea Travel Bible",
   "short_name": "Korea 109",
-  "description": "Free Korea travel tools from Korea Travel Bible: 109 checked places nearby, 2026 airport fares and A-to-B routes, and Korean lines in big type to show staff. No login, no payment.",
+  "description": "Free Korea travel tools from Korea Travel Bible: 109 checked places nearby, 2026 airport fares and A-to-B routes, and Korean phrases in big type to show staff. No login, no payment.",
   "id": "/",
   "start_url": "/?utm_source=home_screen&utm_medium=pwa",
   "scope": "/",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "name": "39 Korean lines to show",
+      "name": "39 Korean phrases to show",
       "short_name": "Speak",
       "url": "/hub/speak/?utm_source=home_screen",
       "icons": [

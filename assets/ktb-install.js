@@ -39,7 +39,7 @@
   var T = {
     en: {
       label: 'Add to Home Screen',
-      value: '109 places with a checked date · today\'s closures · saved places → route · 39 Korean lines to show',
+      value: '109 places with a checked date · today\'s closures · saved places → route · 39 Korean phrases to show',
       dismiss: 'Not now',
       lead: 'iPhone / iPad',
       steps: [

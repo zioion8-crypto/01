@@ -11,7 +11,7 @@
                  'live' on 2026-12-12 with the four live Creem tiers.
 
    2026-12-14 P1 (#111224): the chairman ended the paywall. All 109 places, the
-   39 Korean lines, every tool and the 109-pin .kml are free with no sign-up, so
+   39 Korean phrases, every tool and the 109-pin .kml are free with no sign-up, so
    the switch is back to 'off'. Nothing is deleted: the Worker, its KV data and the
    four Creem products stay as they are, dormant, and rollback is this one value.
 

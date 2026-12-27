@@ -206,7 +206,7 @@
     alerts: { t: { en: "Today's list", ja: '今日の一覧', tw: '今日清單', cn: '今日清单', es: 'La lista de hoy' },
       hm: { en: '/en/alerts/', ja: '/ja/alerts/', tw: '/tw/alerts/', cn: '/cn/alerts/', es: '/es/alerts/' } },
     restaurants: { t: { en: 'Which app books which table', ja: 'どのアプリで予約できるか', tw: '哪個 App 訂得到', cn: '哪个 App 能订到', es: 'Qué app reserva qué mesa' }, h: '/tools/booking-app-check/?lang={l}' },
-    speak: { t: { en: 'Korean lines to show', ja: '見せる韓国語', tw: '給店員看的韓語', cn: '给店员看的韩语', es: 'Frases coreanas para mostrar' }, h: '/hub/speak/?lang={l}' },
+    speak: { t: { en: 'Korean phrases to show', ja: '見せる韓国語', tw: '給店員看的韓語', cn: '给店员看的韩语', es: 'Frases coreanas para mostrar' }, h: '/hub/speak/?lang={l}' },
     orderCard: { t: { en: 'Build the order card', ja: '注文カードを作る', tw: '建立點餐卡', cn: '生成点餐卡', es: 'Crear la tarjeta de pedido' }, h: '/tools/order-card/?lang={l}' },
     taxrefund: { t: { en: 'The full refund page', ja: '還付の詳細', tw: '退稅全文', cn: '退税全文', es: 'La guía de reembolsos' },
       hm: { en: '/en/#refund', ja: '/ja/#refund', tw: '/tw/#refund', cn: '/cn/seoul-tax-refund-myeongdong-seongsu-2026/', es: '/es/' } },
@@ -320,7 +320,7 @@
           'coreano', 'como se dice', 'taxi', 'conductor', 'farmacia', 'alergia', 'sin cacahuetes', 'picante']
       },
       a: {
-        en: '39 reviewed Korean lines you point at instead of saying. The order card builds the dish, the spice level and the allergy line — the first 6 lines are free.',
+        en: '39 reviewed Korean phrases you point at instead of saying. The order card builds the dish, the spice level and the allergy line — the first 6 lines are free.',
         ja: '声に出すかわりに指さす、確認済みの韓国語39文。注文カードは料理・辛さ・アレルギーの文を作ってくれ、最初の6文は無料です。',
         tw: '39 句已核對的韓語，用手指給對方看。點餐卡會組出料理、辣度與過敏句，前 6 句免費。',
         cn: '39 句已核对的韩语，用手指给对方看。点餐卡会组出菜、辣度与过敏句，前 6 句免费。',

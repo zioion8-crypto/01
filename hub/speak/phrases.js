@@ -1,4 +1,4 @@
-/* Speak & Show — fixed, reviewed Korean lines. No translation API, no network calls.
+/* Speak & Show — fixed, reviewed Korean phrases. No translation API, no network calls.
    Each line: Korean, romanisation, meaning in en / ja / zh-Hant (zh) / zh-Hans (cn) / es.
    cn was added 2026-11-24: before that a Simplified-Chinese reader saw the English line.
    es was added 2026-12-15: the Español button on /hub/speak/ had no Spanish meaning on

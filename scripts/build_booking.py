@@ -324,7 +324,7 @@ LEGAL = {
     "en": {
         "navA": "Site information",
         "privacy": "Privacy Policy", "terms": "Terms", "about": "About", "contact": "Contact",
-        "aff": "<b>Affiliate disclosure:</b> the partner links on this page (Trip.com, Agoda, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on these affiliate links.",
+        "aff": "<b>Affiliate disclosure:</b> the partner links on this page (Trip.com, Agoda, Klook, KKday, Airalo, Welcome Pickups, GetYourGuide, Creatrip, Radical Storage, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean phrases, the map file and every tool — no pass, no account, no payment. The site runs on these affiliate links.",
         "ads": "<b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie. Details in the <a href=\"/privacy.html\">Privacy Policy</a>.",
     },
     "ja": {

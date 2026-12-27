@@ -89,8 +89,8 @@ COPY = {
         "q": "Which of the {total} checked places were open on {date}, and which need a check first?",
         "q_picks": "Of the {picked} Korean-picked places ({picked}/{total}), which need a check before you go?",
         "body": "Checked {date}: {open}/{total} marked open, {notice}/{total} with a notice to check, "
-                "{unknown}/{total} unconfirmed (weekly-checked anchors), and {closed} marked closed that day. "
-                "{checked} of {total} were re-checked on {date}; the other {weekly} are checked weekly. "
+                "{unknown}/{total} unconfirmed (street-level anchors last checked {wdate}), and {closed} marked closed that day. "
+                "{checked} of {total} were re-checked on {date}; the other {weekly} were last checked on {wdate}. "
                 "The full list expands with the filters on this page; this summary is the static verdict "
                 "readers and search engines see first.",
         "city": "By city: Seoul {seoul} · Busan {busan} · Jeju {jeju}. ",
@@ -103,8 +103,8 @@ COPY = {
         "q": "{total}か所のうち、{date}に営業中だったのは何か所で、事前確認が必要なのはどこですか？",
         "q_picks": "韓国人が選んだ{picked}か所（{picked}/{total}）のうち、出かける前に確認すべき場所はどこですか？",
         "body": "{date}確認：営業中{open}/{total}、注意・変更の確認が必要{notice}/{total}、"
-                "未確認{unknown}/{total}（週1回確認のアンカー）、その日に休業と表示された場所は{closed}か所でした。"
-                "{total}か所中{checked}か所を{date}に再確認し、残り{weekly}か所は週1回確認します。"
+                "未確認{unknown}/{total}（路上アンカー、直近の確認は{wdate}）、その日に休業と表示された場所は{closed}か所でした。"
+                "{total}か所中{checked}か所を{date}に再確認し、残り{weekly}か所は{wdate}が直近の確認です。"
                 "一覧全体はこのページの絞り込みで広がり、この要約が読者と検索エンジンが最初に見る静的な判定です。",
         "city": "都市別：ソウル{seoul}・釜山{busan}・済州{jeju}。",
         "notice_label": "注意 — 出かける前に確認",
@@ -116,8 +116,8 @@ COPY = {
         "q": "{total}個地點中，{date}有開的是幾處，哪些要先確認？",
         "q_picks": "韓國人票選的{picked}處（{picked}/{total}）中，出發前要先確認哪些？",
         "body": "{date}查核：標示營業中{open}/{total}、有注意事項要確認{notice}/{total}、"
-                "未確認{unknown}/{total}（每週查核的錨點），當天被標示休息的有{closed}處。"
-                "{total}處中有{checked}處在{date}重新查核，其餘{weekly}處每週查核。"
+                "未確認{unknown}/{total}（街邊點位，最後查核 {wdate}），當天被標示休息的有{closed}處。"
+                "{total}處中有{checked}處在{date}重新查核，其餘{weekly}處最後查核 {wdate}。"
                 "完整清單可用本頁篩選展開，這段摘要是讀者與搜尋引擎先看到的靜態判定。",
         "city": "依城市：首爾{seoul}・釜山{busan}・濟州{jeju}。",
         "notice_label": "注意 — 出發前先確認",
@@ -129,8 +129,8 @@ COPY = {
         "q": "{total}个地点中，{date}营业的是几处，哪些要先确认？",
         "q_picks": "韩国人票选的{picked}处（{picked}/{total}）中，出发前要先确认哪些？",
         "body": "{date}核验：标示营业中{open}/{total}、有注意事项要确认{notice}/{total}、"
-                "未确认{unknown}/{total}（每周核验的锚点），当天被标示休息的有{closed}处。"
-                "{total}处中有{checked}处在{date}重新核验，其余{weekly}处每周核验。"
+                "未确认{unknown}/{total}（街边点位，最后核对 {wdate}），当天被标示休息的有{closed}处。"
+                "{total}处中有{checked}处在{date}重新核验，其余{weekly}处最后核验 {wdate}。"
                 "完整列表可用本页筛选展开，这段摘要是读者与搜索引擎先看到的静态判定。",
         "city": "按城市：首尔{seoul}・釜山{busan}・济州{jeju}。",
         "notice_label": "注意 — 出发前先确认",
@@ -142,8 +142,8 @@ COPY = {
         "q": "¿Cuáles de los {total} lugares comprobados estaban abiertos el {date} y cuáles hay que revisar antes de ir?",
         "q_picks": "¿Cuáles de los {picked} lugares elegidos por coreanos ({picked}/{total}) hay que revisar antes de ir?",
         "body": "Comprobado el {date}: {open}/{total} marcados abiertos, {notice}/{total} con un aviso por revisar, "
-                "{unknown}/{total} sin confirmar (anclas de revisión semanal) y {closed} marcados cerrados ese día. "
-                "{checked} de {total} se volvieron a comprobar el {date}; los otros {weekly} se comprueban cada semana. "
+                "{unknown}/{total} sin confirmar (puntos de calle, última revisión {wdate}) y {closed} marcados cerrados ese día. "
+                "{checked} de {total} se volvieron a comprobar el {date}; los otros {weekly} se comprobaron por última vez el {wdate}. "
                 "La lista completa se amplía con los filtros de esta página; este resumen es el veredicto estático "
                 "que ven primero lectores y buscadores.",
         "city": "Por ciudad: Seúl {seoul} · Busan {busan} · Jeju {jeju}. ",
@@ -210,8 +210,14 @@ def main():
     city_picked = collections.Counter(by_no[n]["city"] for n in picked)
     notice_nos = [int(n) for n, v in sorted(status["spots"].items(), key=lambda kv: int(kv[0]))
                   if v["status"] == "notice"]
+    # the street-level anchors that stay on their own date: the latest date they hold
+    # (2026-12-13 today) is written with the date the daily pass carries, not rolled up
+    behind_dates = sorted(v.get("verified") for v in status["spots"].values()
+                          if v.get("status") == "unknown" and v.get("verified"))
+    wdate = behind_dates[-1] if behind_dates else ""
     facts = {
         "date": status["meta"]["updated"],
+        "wdate": wdate,
         "total": total, "checked": checked, "weekly": total - checked,
         "open": counts.get("open", 0), "notice": counts.get("notice", 0),
         "unknown": counts.get("unknown", 0), "closed": counts.get("closed_today", 0),

@@ -64,23 +64,23 @@ L={
 
 # 757: language paths, localized summary/description/FAQ/footer (P3 5건)
 X={
-'en':dict(nb='/hub/nearby/',home='/',crumb='109 places free · 105 daily + 4 weekly',stats='109 places in numbers',nbl='Nearby & 14-day schedules',
+'en':dict(nb='/hub/nearby/',home='/',crumb='109 places free · 105 daily + 4 street-level anchors',stats='109 places in numbers',nbl='Nearby & 14-day schedules',
  desc='Checked {checked} ({cov}/109): {o} open today, {c} closed, {n} notice, {u} not confirmed; {tn} closed tomorrow. Hours for all 109 places.',
  head='Checked {checked} ({cov}/109). Today: {o} open, {c} closed, {n} notice, {u} not confirmed.',tom='Tomorrow closed ({tn}/109): ',tom_none='Tomorrow: no regular closures (0/109).',
  faq='Not confirmed = not observed; never shown as open. Tomorrow follows published closing rules and is confirmed by the dawn check.'),
-'ja':dict(nb='/hub/nearby/ja/',home='/ja/',crumb='109スポット無料 · 毎日105＋週1回4',stats='数字で見る109スポット',nbl='近くを探す・14日間の予定',
+'ja':dict(nb='/hub/nearby/ja/',home='/ja/',crumb='109スポット無料 · 毎日105＋路上4',stats='数字で見る109スポット',nbl='近くを探す・14日間の予定',
  desc='確認{checked}（{cov}/109）。今日は営業{o}・休み{c}・告知{n}・未確認{u}。明日の定休は{tn}/109。109スポットの営業時間。',
  head='確認 {checked}（{cov}/109）。今日は営業{o}・休み{c}・告知{n}・未確認{u}。',tom='明日の定休（{tn}/109）：',tom_none='明日の定休はありません（0/109）。',
  faq='未確認＝観測できていないもの。営業中とは表示しません。明日は公表された定休ルールに基づき、早朝確認で確定します。'),
-'tw':dict(nb='/hub/nearby/tw/',home='/tw/',crumb='109景點免費 · 每日105＋每週4',stats='用數字看109景點',nbl='找附近・14天行程',
+'tw':dict(nb='/hub/nearby/tw/',home='/tw/',crumb='109景點免費 · 每日105＋街邊4',stats='用數字看109景點',nbl='找附近・14天行程',
  desc='核對{checked}（{cov}/109）。今天營業{o}・公休{c}・公告{n}・未確認{u}。明天公休{tn}/109。109景點營業時間。',
  head='核對 {checked}（{cov}/109）。今天營業{o}・公休{c}・公告{n}・未確認{u}。',tom='明天公休（{tn}/109）：',tom_none='明天沒有固定公休（0/109）。',
  faq='未確認＝尚未觀測到，絕不顯示為營業中。明天依已公布的公休規則，並由清晨核對確認。'),
-'cn':dict(nb='/hub/nearby/cn/',home='/cn/',crumb='109个地点免费 · 每日105＋每周4',stats='用数字看109个地点',nbl='找附近·14天安排',
+'cn':dict(nb='/hub/nearby/cn/',home='/cn/',crumb='109个地点免费 · 每日105＋街边4',stats='用数字看109个地点',nbl='找附近·14天安排',
  desc='核对{checked}（{cov}/109）。今天营业{o}·休息{c}·公告{n}·未确认{u}。明天休息{tn}/109。109个地点营业时间。',
  head='核对 {checked}（{cov}/109）。今天营业{o}·休息{c}·公告{n}·未确认{u}。',tom='明天休息（{tn}/109）：',tom_none='明天没有固定休息（0/109）。',
  faq='未确认＝尚未观测到，绝不显示为营业中。明天按已公布的休息规则，并由清晨核对确认。'),
-'es':dict(nb='/hub/nearby/es/',home='/es/',crumb='109 lugares gratis · 105 a diario + 4 semanal',stats='Los 109 lugares en cifras',nbl='Cerca de ti y horarios de 14 días',
+'es':dict(nb='/hub/nearby/es/',home='/es/',crumb='109 lugares gratis · 105 a diario + 4 puntos de calle',stats='Los 109 lugares en cifras',nbl='Cerca de ti y horarios de 14 días',
  desc='Comprobado el {checked} ({cov}/109): hoy {o} abiertos, {c} cerrados, {n} avisos, {u} sin confirmar; mañana cierran {tn}. Horarios de los 109.',
  head='Comprobado el {checked} ({cov}/109). Hoy: {o} abiertos, {c} cerrados, {n} avisos, {u} sin confirmar.',tom='Mañana cerrados ({tn}/109): ',tom_none='Mañana no hay cierres regulares (0/109).',
  faq='Sin confirmar = no observado; nunca se muestra como abierto. Mañana sigue las reglas de cierre publicadas y se confirma en la revisión del amanecer.')}
@@ -92,11 +92,11 @@ HREFLANG='''<link rel="alternate" hreflang="en" href="https://koreatravelbible.c
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/open-today/">'''
 # 759 D4 3-step CTA + D2 cn brand + JSON-LD labels
 CTA={
-'en':dict(near='Find nearby places',tool='Order in Korean (free card)',book='Booking & tickets',brand='Korea Travel Bible — 105 places checked daily + 4 weekly.',faq_q='What does “Not confirmed” mean?'),
-'ja':dict(near='近くを探す',tool='韓国語で注文（無料カード）',book='予約・チケット',brand='Korea Travel Bible — 105スポットを毎日確認＋4スポットを毎週確認。',faq_q='「未確認」とは？'),
-'tw':dict(near='找附近景點',tool='用韓文點餐（免費卡）',book='預訂與門票',brand='Korea Travel Bible — 105景點每日核對＋4景點每週核對。',faq_q='「未確認」是什麼意思？'),
-'cn':dict(near='找附近地点',tool='用韩语点餐（免费卡）',book='预订与门票',brand='首尔攻略（Korea Travel Bible）— 105个地点每日核对＋4个地点每周核对。首尔攻略只写核对过的营业与休息信息。',faq_q='「未确认」是什么意思？'),
-'es':dict(near='Buscar lugares cercanos',tool='Pedir en coreano (tarjeta gratis)',book='Reservas y entradas',brand='Korea Travel Bible — 105 lugares comprobados a diario + 4 semanales.',faq_q='¿Qué significa «Sin confirmar»?')}
+'en':dict(near='Find nearby places',tool='Order in Korean (free card)',book='Booking & tickets',brand='Korea Travel Bible — 105 places checked daily + 4 street-level anchors on their own date.',faq_q='What does “Not confirmed” mean?'),
+'ja':dict(near='近くを探す',tool='韓国語で注文（無料カード）',book='予約・チケット',brand='Korea Travel Bible — 105スポットを毎日確認＋路上アンカー4スポット（直近の確認 2026-12-13）。',faq_q='「未確認」とは？'),
+'tw':dict(near='找附近景點',tool='用韓文點餐（免費卡）',book='預訂與門票',brand='Korea Travel Bible — 105景點每日核對＋街邊點位4處（最後查核 2026-12-13）。',faq_q='「未確認」是什麼意思？'),
+'cn':dict(near='找附近地点',tool='用韩语点餐（免费卡）',book='预订与门票',brand='首尔攻略（Korea Travel Bible）— 105个地点每日核对＋街边点位4处（最后核对 2026-12-13）。首尔攻略只写核对过的营业与休息信息。',faq_q='「未确认」是什么意思？'),
+'es':dict(near='Buscar lugares cercanos',tool='Pedir en coreano (tarjeta gratis)',book='Reservas y entradas',brand='Korea Travel Bible — 105 lugares comprobados a diario + 4 puntos de calle con su propia fecha.',faq_q='¿Qué significa «Sin confirmar»?')}
 
 # 771 (2026-12-21): the table had no outbound partner CTA, only the internal /hub/booking/
 # link (it appeared twice). Below the table now sits a three-card partner strip reusing the

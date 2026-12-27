@@ -1,7 +1,7 @@
 /* Pass boundary for speak / day-route / nearby (2094 C, 2091 A-3).
 
    2026-12-14 P1 (#111224) — this file no longer gates anything. The chairman ended
-   the paywall: all 109 places, the 39 Korean lines and every tool are free with no
+   the paywall: all 109 places, the 39 Korean phrases and every tool are free with no
    sign-up and no payment, so hiding a card or printing a "free preview ends here"
    notice would now be the wrong thing to do.
 

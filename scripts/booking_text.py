@@ -63,7 +63,7 @@ T = {
   "read": "price read 23 Dec 2026",
   "live": "price on your dates",
   "go": "Book",
-  "note": "How this page stays free: the partner links carry a small commission when you book through them, and nothing is added to your price. No advertising network runs here, no pop-up asks for your email, and the 109 checked places, the 39 Korean lines and every tool are free without an account.",
+  "note": "How this page stays free: the partner links carry a small commission when you book through them, and nothing is added to your price. No advertising network runs here, no pop-up asks for your email, and the 109 checked places, the 39 Korean phrases and every tool are free without an account.",
   "kv": "109 places · 39 lines · ₩0",
   "tools": "All free tools",
   "places": "The 109 places — free",

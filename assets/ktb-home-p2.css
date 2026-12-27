@@ -219,6 +219,7 @@ body.p2-home .p2-tag--solo{background:#ffeaf3;color:#c22d6a}
 body.p2-home .p2-tag--night{background:#eceafc;color:#5540b8}
 body.p2-home .p2-tag--rain{background:#e8f2fb;color:#2b6a9c}
 body.p2-home .p2-tag--photo{background:#fff1ea;color:#b04a2c}
+body.p2-home .p2-tag--closed{background:#fde8e3;color:#a32a1c;height:auto;min-height:22px;white-space:normal;line-height:1.3;padding:3px 7px}
 body.p2-home .ktb-fcard-status{margin:4px 0 0;font-size:11.5px;font-weight:700;color:#d2653f}
 /* the 1-column layout keeps the same board, just wider */
 body.p2-home .ktb-feed[data-cols="1"] .ktb-fcard-media{aspect-ratio:4/5;max-height:70vh}
@@ -314,4 +315,5 @@ body.p2-home .p2-toast.show{opacity:1;transform:translate(-50%,0)}
   body.p2-home .p2-tag--solo{background:#3d2130;color:#f7a8c6}
   body.p2-home .p2-tag--night{background:#2b2748;color:#b9aef7}
   body.p2-home .p2-tag--rain{background:#1f2f3d;color:#9dc6e6}
+  body.p2-home .p2-tag--closed{background:#4a221a;color:#ffb4a1}
 }

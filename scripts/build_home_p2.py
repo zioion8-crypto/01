@@ -31,7 +31,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VER = '20261215i'
+VER = '20261227b'
 
 START = '<!-- KTB-P2:HOME-START · 시안 B · 지금 문 연 곳 + 혼밥 OK + 3대 작업 -->'
 END = '<!-- KTB-P2:HOME-END -->'
@@ -61,8 +61,8 @@ L = {
         order='/tools/order-card/?lang=en', order_s='Order card',
         date='SEOUL · 14 DEC', h1tpl='{n} places open right now', h1static='Places open right now',
         h1k='Seoul · Busan · Jeju · 109 checked places, all free',
-        basis=('Open now = the hours each place publishes &mdash; re-read every morning for 105 places and '
-               'weekly for the 4 street anchors. Times are Seoul time<span data-p2-clockwrap hidden>, read at '
+        basis=('Open now = the hours each place publishes &mdash; re-read every morning for 105 places; '
+               'the 4 street anchors were last checked 13 Dec 2026. Times are Seoul time<span data-p2-clockwrap hidden>, read at '
                '<b data-p2-clock style="font-weight:700;color:#5a5346">—</b></span>.'),
         solo_b='Solo OK', solo_s='Counter seats · one person can order',
         tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
@@ -90,7 +90,7 @@ L = {
         date='ソウル · 12月14日', h1tpl='{n}か所 いま営業中', h1static='いま営業中',
         h1k='ソウル・釜山・済州 109か所（確認済み）・すべて無料',
         basis=('「いま営業中」＝各店が公開している営業時間をソウル時間で判定したものです &mdash; '
-               '105か所は毎朝、路上アンカー4か所は毎週読み直しています。'),
+               '105か所は毎朝読み直し、路上アンカー4か所は2026年12月13日が直近の確認です。'),
         solo_b='お一人様OK', solo_s='カウンター席・1人で注文できます',
         tile1='いま営業中', tile2='行き方', tile3='話し方', tile2s='路線図', tile3s='39フレーズ',
         ph='今日はどこへ行きますか？', search='検索',
@@ -117,7 +117,7 @@ L = {
         date='首爾 · 12月14日', h1tpl='現在營業 {n} 處', h1static='現在營業中',
         h1k='首爾・釜山・濟州 109 處（已查核）・全部免費',
         basis=('「現在營業中」＝各店公開的營業時間，以首爾時間判斷 &mdash; '
-               '109 處中 105 處每天早上重讀，其餘 4 處街邊點位每週一次。'),
+               '109 處中 105 處每天早上重讀，其餘 4 處街邊點位最後查核為 2026年12月13日。'),
         solo_b='一人也可', solo_s='吧台座位・一個人也能點',
         tile1='現在營業', tile2='怎麼去', tile3='怎麼說', tile2s='路線圖', tile3s='39 句',
         ph='今天想去哪裡？', search='搜尋',
@@ -143,7 +143,7 @@ L = {
         date='首尔 · 12月14日', h1tpl='现在营业 {n} 处', h1static='现在营业中',
         h1k='首尔・釜山・济州 109 处（已核验）・全部免费',
         basis=('「现在营业中」＝各店公开的营业时间，按首尔时间判断 &mdash; '
-               '109 处中 105 处每天早上重读，其余 4 处街边点位每周一次。'),
+               '109 处中 105 处每天早上重读，其余 4 处街边点位最后核对于 2026年12月13日。'),
         solo_b='一人也能吃', solo_s='吧台座位・一个人也能点',
         tile1='现在营业', tile2='怎么去', tile3='怎么说', tile2s='线路图', tile3s='39 句',
         ph='今天想去哪里？', search='搜索',
@@ -169,7 +169,7 @@ L = {
         date='SEÚL · 14 DIC', h1tpl='{n} lugares abiertos ahora', h1static='Abiertos ahora',
         h1k='Seúl · Busan · Jeju · 109 lugares comprobados, gratis',
         basis=('«Abiertos ahora» = el horario que publica cada lugar, en hora de Seúl &mdash; '
-               '105 lugares se releen cada mañana y los otros 4 puntos de calle, cada semana.'),
+               '105 lugares se releen cada mañana y los otros 4 puntos de calle se comprobaron por última vez el 13 dic 2026.'),
         solo_b='Para uno', solo_s='Barra · puedes pedir solo',
         tile1='Abierto ahora', tile2='Cómo llegar', tile3='Qué decir', tile2s='Mapa', tile3s='39 frases',
         ph='¿Adónde vamos hoy?', search='Buscar',
@@ -316,6 +316,12 @@ def build_card(d: dict, no: int, spots: dict, rich: dict, op: dict) -> str:
     elif op.get('rain'):
         tags.append(f'<span class="p2-tag p2-tag--rain">☔ {TAG[lang]["rain"]}</span>')
     tags = tags[:2]
+    # 2026-12-27: a dated closure notice on the spot (spots.json notice, e.g. the
+    # N Seoul Tower observatory Jan–Mar 2027) rides on the card as its own badge,
+    # so the closure the detail page states is visible on the home card too.
+    nt = s.get('notice') or {}
+    if nt.get('kind') == 'closure' and (nt.get('to') or '') >= '2026-12-27':
+        tags.append(f'<span class="p2-tag p2-tag--closed">🚫 {TAG[lang]["closed"]}</span>')
     credit = ''
     note = (s.get('photoNote') or '').lower()
     if 'representative' in note:
@@ -372,8 +378,8 @@ L_EN_EDITION = dict(
     order='/tools/order-card/?lang=en', order_s='Order card',
     date='SEOUL · 14 DEC', h1tpl='{n} places open right now', h1static='Places open right now',
     h1k='Seoul, without the guesswork — 109 checked places, all free',
-    basis=('Open now = the hours each place publishes &mdash; re-read every morning for 105 places and '
-           'weekly for the 4 street anchors. Times are Seoul time<span data-p2-clockwrap hidden>, read at '
+    basis=('Open now = the hours each place publishes &mdash; re-read every morning for 105 places; '
+           'the 4 street anchors were last checked 13 Dec 2026. Times are Seoul time<span data-p2-clockwrap hidden>, read at '
            '<b data-p2-clock style="font-weight:700;color:#5a5346">—</b></span>.'),
     solo_b='Solo OK', solo_s='Counter seats · one person can order',
     tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
@@ -396,11 +402,16 @@ L_EN_EDITION = dict(
 )
 
 TAG = {
-    'en': dict(solo='Solo OK', photo='Photo spot', night='Night OK', rain='Rain proof'),
-    'ja': dict(solo='お一人様OK', photo='フォトスポット', night='夜も安心', rain='雨でもOK'),
-    'zh-Hant': dict(solo='一人也可', photo='拍照點', night='晚上安心', rain='雨天可'),
-    'zh-Hans': dict(solo='一人也能吃', photo='拍照点', night='晚上安心', rain='雨天可'),
-    'es': dict(solo='Para uno', photo='Para fotos', night='De noche', rain='Lluvia'),
+    'en': dict(solo='Solo OK', photo='Photo spot', night='Night OK', rain='Rain proof',
+               closed='Observatory closed Jan–Mar 2027'),
+    'ja': dict(solo='お一人様OK', photo='フォトスポット', night='夜も安心', rain='雨でもOK',
+               closed='展望台 2027年1–3月 休館'),
+    'zh-Hant': dict(solo='一人也可', photo='拍照點', night='晚上安心', rain='雨天可',
+                    closed='觀景台 2027年1–3月 休館'),
+    'zh-Hans': dict(solo='一人也能吃', photo='拍照点', night='晚上安心', rain='雨天可',
+                    closed='观景台 2027年1–3月 闭馆'),
+    'es': dict(solo='Para uno', photo='Para fotos', night='De noche', rain='Lluvia',
+               closed='Observatorio cerrado ene–mar 2027'),
 }
 
 GEO = {}

@@ -33,7 +33,7 @@
      52,
      76
     ],
-    "note": "Street-level anchors with no single operator: re-checked weekly, so their own date can stay behind the daily stamp."
+    "note": "Street-level anchors with no single operator: checked less often, so their own date can stay behind the daily stamp."
    }
   },
   "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week are public on every place page. A festival a place hosts uses kind 'event': the card says the festival is on and the reader gets the dates, not a closure warning (Seoul Light Gwanghwamun, spot 59, from 2026-12-11).",

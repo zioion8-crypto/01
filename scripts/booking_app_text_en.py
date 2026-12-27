@@ -160,7 +160,7 @@ TEXT = {
         "ask2": "Day, time, number of people — in that order, then the name.",
         "ask3": "Ask whether they keep tables for walk-ins when they open, and how long they hold a table after the hour you booked.",
         "ask4": "Instagram DM is the last resort: many restaurants read it after service, and a DM reserves nothing.",
-        "ask5": "If English is not understood, show the Korean lines from the free order card instead of repeating yourself.",
+        "ask5": "If English is not understood, show the Korean phrases from the free order card instead of repeating yourself.",
 
         "faq_h": "Questions travellers ask",
         "fq1": "Can I book a Korean restaurant without a Korean phone number?",

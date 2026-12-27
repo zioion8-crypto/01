@@ -113,7 +113,7 @@ DATE_RULES = [
     # /llms.txt — the line the audit caught, plus the lines that quote the same date
     ('llms.txt', r'^(Last verified: )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
     ('llms.txt', r'(the place data behind this page is )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
-    ('llms.txt', r'(carry the date of the daily check, )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    ('llms.txt', r'(each carries the daily check date, )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
     ('llms.txt', r'(public fields, verifiedDate )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
     ('llms.txt', r'(open in full with no pass? \()\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
     ('llms.txt', r'(与关键数字，核对日 )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
@@ -151,7 +151,7 @@ COVERAGE_RULES = [
 # The 15 December date pass found the spot data on 2026-12-15 while six more
 # surfaces still said 14 December: the /hub/nearby/ link card in each of the six
 # homes ("free · checked 2026-12-14"), the footer line under each home ("101
-# re-checked daily, the other 4 street-level anchors weekly (last 14 Dec 2026)" —
+# re-checked daily, the other 4 street-level anchors last checked 13 Dec 2026 (last 14 Dec 2026)" —
 # a count and a date that no script owned), the no-JS first-screen date chip, the
 # five /hub/nearby/ hero lines ("CHECKED 14 DEC 2026"), and the Spanish ARMY route
 # card. They are the same fact the feed cards already roll, so they roll here too.
@@ -161,49 +161,28 @@ COVERAGE_RULES = [
 # the count is verifiedCoverage.checked (daily) and len(weekly.behind) (the
 # street-level anchors whose own date sits behind the daily stamp).
 NOTE_RULES = [
-    # the footer note under each home
+    # the footer note under each home — the 4 street-level anchors carry their own
+    # last-checked date (the latest `verified` among verifiedCoverage.weekly.behind),
+    # never the daily stamp: on 2026-12-27 the note said "(last 27 Dec 2026)" while
+    # the same page's news line said the anchors were last checked on 13 Dec.
     ('index.html', r'(109 of 109 verified — )(\d+)( re-checked daily, the other )(\d+)'
-                   r'( street-level anchors weekly \(last )([^)]+)(\))', 'note_en'),
+                   r'( street-level anchors last checked )([^.<]+)(\.)', 'note_en'),
     ('en/index.html', r'(109 of 109 verified — )(\d+)( re-checked daily, the other )(\d+)'
-                      r'( street-level anchors weekly \(last )([^)]+)(\))', 'note_en'),
-    ('ja/index.html', r'(\d+)(か所は毎日、残り)(\d+)(か所の路上アンカーは毎週（最終 )'
-                      r'(\d{4}-\d{2}-\d{2})(）)', 'note_ja'),
-    ('tw/index.html', r'(\d+)( 處每日、其餘 )(\d+)( 處街邊點位每週（最後 )'
-                      r'(\d{4}-\d{2}-\d{2})(）)', 'note_tw'),
-    ('cn/index.html', r'(\d+)( 处每日、其余 )(\d+)( 处街边点位每周（最后 )'
-                      r'(\d{4}-\d{2}-\d{2})(）)', 'note_cn'),
-    ('es/index.html', r'(\d+)( revisados a diario y los otros )(\d+)( puntos de calle cada semana '
-                      r'\(último )(\d{4}-\d{2}-\d{2})(\))', 'note_es'),
-    # /en/ — "105 re-checked daily, the other 4 weekly" (the numbers move with the pass;
+                      r'( street-level anchors last checked )([^.<]+)(\.)', 'note_en'),
+    ('ja/index.html', r'(\d+)(か所は毎日、残り)(\d+)(か所の路上アンカーは)'
+                      r'(\d{4}年\d{2}月\d{2}日)(が直近の確認)', 'note_ja'),
+    ('tw/index.html', r'(\d+)( 處每日、其餘 )(\d+)( 處街邊點位最後查核為 )'
+                      r'(\d{4}年\d{2}月\d{2}日)(。)', 'note_tw'),
+    ('cn/index.html', r'(\d+)( 处每日、其余 )(\d+)( 处街边点位最后核对于 )'
+                      r'(\d{4}年\d{2}月\d{2}日)(。)', 'note_cn'),
+    ('es/index.html', r'(\d+)( revisados a diario y los otros )(\d+)( puntos de calle, '
+                      r'comprobados por última vez el )(\d{1,2} [a-z]{3} \d{4})(\.)', 'note_es'),
+    # /en/ — "105 re-checked daily, the other 4 last checked 13 Dec 2026" (the numbers move with the pass;
     # the pair was 101 + 8 until 14 Dec 2026, and this line explains the pattern, not the values)
-    ('en/index.html', r'(\d+)( re-checked daily, the other )(\d+)( weekly)', 'note_en_counts'),
-    # / — its meta description repeats both numbers and the date
+    ('en/index.html', r'(\d+)( re-checked daily, the other )(\d+)( last checked )([^<]+)(</li>)', 'note_en_counts'),
+    # / — its no-JS line repeats both numbers and the weekly anchors' own date
     ('index.html', r'(Last checked )(\d{4}-\d{2}-\d{2})( \()(\d+)( places daily, the other )'
-                   r'(\d+)( weekly\))', 'meta_en'),
-    # the /hub/nearby/ card in all six homes
-    ('index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
-    ('en/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
-    ('ja/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
-    ('tw/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
-    ('cn/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
-    ('es/index.html', r'(class="ktb-jn-v">[^<]*?)(\d{4}-\d{2}-\d{2})', 'iso'),
-    # the first-screen date chip's no-JS fallback (ktb-home-p2.js repaints it)
-    ('index.html', r'(data-p2-date>[^<]*· )(\d{1,2} (?:DEC|DIC))', 'chip_en'),
-    ('en/index.html', r'(data-p2-date>[^<]*· )(\d{1,2} (?:DEC|DIC))', 'chip_en'),
-    ('es/index.html', r'(data-p2-date>[^<]*· )(\d{1,2} (?:DEC|DIC))', 'chip_es'),
-    ('ja/index.html', r'(data-p2-date>[^<]*· )\d{1,2}月\d{1,2}日', 'chip_cjk'),
-    ('tw/index.html', r'(data-p2-date>[^<]*· )\d{1,2}月\d{1,2}日', 'chip_cjk'),
-    ('cn/index.html', r'(data-p2-date>[^<]*· )\d{1,2}月\d{1,2}日', 'chip_cjk'),
-    # the /hub/nearby/ hero line in five editions
-    ('hub/nearby/index.html', r'(· CHECKED )\d{1,2} [A-Z]{3} \d{4}', 'hero_en'),
-    ('hub/nearby/es/index.html', r'(· COMPROBADO )\d{1,2} [A-Z]{3} \d{4}', 'hero_es'),
-    ('hub/nearby/ja/index.html', r'(class="ds-hero-k">[^<]*?)\d{4}-\d{2}-\d{2}', 'hero_iso'),
-    ('hub/nearby/tw/index.html', r'(class="ds-hero-k">[^<]*?)\d{4}-\d{2}-\d{2}', 'hero_iso'),
-    ('hub/nearby/cn/index.html', r'(class="ds-hero-k">[^<]*?)\d{4}-\d{2}-\d{2}', 'hero_iso'),
-    # the Spanish ARMY route card
-    ('es/ruta-army/index.html', r'(revisado )(\d{4}-\d{2}-\d{2})', 'iso'),
-    # /hub/nearby/es/ — the check date at the head of its meta description
-    ('hub/nearby/es/index.html', r'(Jeju \()\d{4}-\d{2}-\d{2}(?=\): gratis)', 'iso'),
+                   r'(\d+)( last checked )([^)]+)(\))', 'meta_en'),
 ]
 
 # ------------------------------------------------------------------ 2026-12-16
@@ -218,53 +197,55 @@ NOTE_RULES = [
 # places re-checked that morning) and w (the street-level anchors behind the stamp),
 # so a rule rewrites the numbers and never the wording.
 COV_SENTENCE_RULES = [
-    # /hub/nearby/ (English) — the sub line, the note and the map-reference line
+    # /hub/nearby/ (English) — the sub line, the note and the map-reference line.
+    # 2026-12-27: the "weekly" claim is gone — the 4 street-level anchors carry their
+    # own last-checked date (wd, the latest `verified` among weekly.behind), so the
+    # sentence states that date instead of a cadence the data does not keep.
     ('hub/nearby/index.html',
-     r'\((?P<c>\d+) re-checked on (?P<d>\d{4}-\d{2}-\d{2}), the other (?P<w>\d+) street-level anchors weekly\)'),
+     r'\((?P<c>\d+) re-checked on (?P<d>\d{4}-\d{2}-\d{2}), the other (?P<w>\d+) street-level anchors last checked (?P<wd>\d{4}-\d{2}-\d{2})\)'),
     ('hub/nearby/index.html',
-     r'(?P<c>\d+) re-checked on (?P<d>\d{4}-\d{2}-\d{2}), the other (?P<w>\d+) street-level anchors weekly'),
+     r'(?P<c>\d+) re-checked on (?P<d>\d{4}-\d{2}-\d{2}), the other (?P<w>\d+) street-level anchors last checked (?P<wd>\d{4}-\d{2}-\d{2})'),
     ('hub/nearby/index.html',
-     r'(?P<c>\d+) on (?P<d>\d{4}-\d{2}-\d{2}), the remaining (?P<w>\d+) street-level anchors weekly'),
+     r'(?P<c>\d+) on (?P<d>\d{4}-\d{2}-\d{2}), the other (?P<w>\d+) street-level anchors last checked (?P<wd>\d{4}-\d{2}-\d{2})'),
     # /hub/nearby/ja/ — the sub line and the "すべて無料です" note
     ('hub/nearby/ja/index.html',
-     r'（(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所は週1回）'),
+     r'（(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所は(?P<wd>\d{4}-\d{2}-\d{2})が直近の確認）'),
     ('hub/nearby/ja/index.html',
-     r'(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所の路上アンカーは週1回'),
+     r'(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所の路上アンカーは(?P<wd>\d{4}-\d{2}-\d{2})が直近の確認'),
     # /hub/nearby/tw/
     ('hub/nearby/tw/index.html',
-     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處，其餘 (?P<w>\d+) 處每週）'),
+     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處，其餘 (?P<w>\d+) 處最後查核 (?P<wd>\d{4}-\d{2}-\d{2})）'),
     ('hub/nearby/tw/index.html',
-     r'(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處、其餘 (?P<w>\d+) 處街邊點位每週'),
+     r'(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處、其餘 (?P<w>\d+) 處街邊點位最後查核 (?P<wd>\d{4}-\d{2}-\d{2})'),
     # /hub/nearby/cn/
     ('hub/nearby/cn/index.html',
-     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处，其余 (?P<w>\d+) 处每周）'),
+     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处，其余 (?P<w>\d+) 处最后核对 (?P<wd>\d{4}-\d{2}-\d{2})）'),
     ('hub/nearby/cn/index.html',
-     r'(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处、其余 (?P<w>\d+) 处街边点位每周'),
+     r'(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处、其余 (?P<w>\d+) 处街边点位最后核对 (?P<wd>\d{4}-\d{2}-\d{2})'),
     # /hub/nearby/es/
     ('hub/nearby/es/index.html',
-     r'\((?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}), los otros (?P<w>\d+) puntos de calle cada semana\)'),
+     r'\((?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}); los otros (?P<w>\d+) puntos de calle, por última vez el (?P<wd>\d{4}-\d{2}-\d{2})\)'),
     ('hub/nearby/es/index.html',
-     r'(?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}) y los otros (?P<w>\d+) puntos de calle cada semana'),
+     r'(?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}) y los otros (?P<w>\d+) puntos de calle, por última vez el (?P<wd>\d{4}-\d{2}-\d{2})'),
     # the same sentences in hub/lang.js, which repaints them on a language switch
     ('hub/lang.js',
-     r'（(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所は週1回）'),
+     r'（(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所は(?P<wd>\d{4}-\d{2}-\d{2})が直近の確認）'),
     ('hub/lang.js',
-     r'(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所の路上アンカーは週1回'),
+     r'(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認、残り(?P<w>\d+)か所の路上アンカーは(?P<wd>\d{4}-\d{2}-\d{2})が直近の確認'),
     ('hub/lang.js',
-     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處，其餘 (?P<w>\d+) 處每週）'),
+     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處，其餘 (?P<w>\d+) 處最後查核 (?P<wd>\d{4}-\d{2}-\d{2})）'),
     ('hub/lang.js',
-     r'(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處、其餘 (?P<w>\d+) 處街邊點位每週'),
+     r'(?P<d>\d{4}-\d{2}-\d{2}) 核對 (?P<c>\d+) 處、其餘 (?P<w>\d+) 處街邊點位最後查核 (?P<wd>\d{4}-\d{2}-\d{2})'),
     ('hub/lang.js',
-     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处，其余 (?P<w>\d+) 处每周）'),
+     r'（(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处，其余 (?P<w>\d+) 处最后核对 (?P<wd>\d{4}-\d{2}-\d{2})）'),
     ('hub/lang.js',
-     r'(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处、其余 (?P<w>\d+) 处街边点位每周'),
+     r'(?P<d>\d{4}-\d{2}-\d{2}) 核对 (?P<c>\d+) 处、其余 (?P<w>\d+) 处街边点位最后核对 (?P<wd>\d{4}-\d{2}-\d{2})'),
     ('hub/lang.js',
-     r'\((?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}), los otros (?P<w>\d+) puntos de calle cada semana\)'),
+     r'\((?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}); los otros (?P<w>\d+) puntos de calle, por última vez el (?P<wd>\d{4}-\d{2}-\d{2})\)'),
     ('hub/lang.js',
-     r'(?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}) y los otros (?P<w>\d+) puntos de calle cada semana'),
+     r'(?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}) y los otros (?P<w>\d+) puntos de calle, por última vez el (?P<wd>\d{4}-\d{2}-\d{2})'),
     # the home subtitle that quotes the same morning count
-    ('hub/lang.js', r'(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認した109か所（残り(?P<w>\d+)か所は週1回）'),
-    ('hub/lang.js', r'(?P<c>\d+) revisados el (?P<d>\d{4}-\d{2}-\d{2}) y los otros (?P<w>\d+) puntos de calle, cada semana'),
+    ('hub/lang.js', r'(?P<d>\d{4}-\d{2}-\d{2})に(?P<c>\d+)か所を再確認した109か所（残り(?P<w>\d+)か所は(?P<wd>\d{4}-\d{2}-\d{2})が直近の確認）'),
 ]
 
 MONTH_EN_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
@@ -273,29 +254,44 @@ MONTH_ES_SHORT = ['ene', 'feb', 'mar', 'abr', 'may', 'jun',
                   'jul', 'ago', 'sep', 'oct', 'nov', 'dic']
 
 
+def weekly_date(data):
+    """The street-level anchors' own last-checked date (ISO): the latest `verified`
+    among the spots listed in meta.verifiedCoverage.weekly.behind. None when the
+    record carries no behind list or no date."""
+    cov = (data.get("meta") or {}).get("verifiedCoverage") or {}
+    behind = set((cov.get("weekly") or {}).get("behind") or [])
+    vs = [s.get("verified") for s in (data.get("free") or [])
+          if s.get("no") in behind and s.get("verified")]
+    return max(vs) if vs else None
+
+
 def note_repl(kind, m, ctx):
-    """Rebuild one NOTE_RULES match from the verified date and its counts."""
+    """Rebuild one NOTE_RULES match from the verified date and its counts.
+
+    The daily date is ctx['iso']; the street-level anchors' own date is ctx['wiso']
+    (never the daily stamp — they are not re-checked every morning)."""
     iso = ctx['iso']
+    wiso = ctx.get('wiso') or iso
     y, mo, d = (int(x) for x in iso.split('-'))
+    wy, wmo, wd = (int(x) for x in wiso.split('-'))
     daily, weekly = ctx['daily'], ctx['weekly']
     if kind == 'iso':
         return m.group(1) + iso + (m.group(3) if m.lastindex and m.lastindex >= 3 else '')
-    if kind in ('note_en', 'note_en_counts'):
+    if kind == 'note_en':
         g = m.groups()
-        if len(g) == 7:
-            return f'{g[0]}{daily}{g[2]}{weekly}{g[4]}{d} {MONTH_EN_SHORT[mo - 1]} {y}{g[6]}'
-        return f'{daily}{g[1]}{weekly}{g[3]}'
+        return f'{g[0]}{daily}{g[2]}{weekly}{g[4]}{wd} {MONTH_EN_SHORT[wmo - 1]} {wy}{g[6]}'
+    if kind == 'note_en_counts':
+        g = m.groups()
+        return f'{daily}{g[1]}{weekly}{g[3]}{wd} {MONTH_EN_SHORT[wmo - 1]} {wy}{g[5]}'
     if kind == 'meta_en':
         g = m.groups()
-        return f'{g[0]}{iso}{g[2]}{daily}{g[4]}{weekly}{g[6]}'
-    if kind.startswith('note_'):
-        lang = kind[-2:]
+        return f'{g[0]}{iso}{g[2]}{daily}{g[4]}{weekly}{g[6]}{wd} {MONTH_EN_SHORT[wmo - 1]} {wy}{g[8]}'
+    if kind in ('note_ja', 'note_tw', 'note_cn'):
         g = m.groups()
-        if lang == 'en':
-            return f'{g[0]}{daily}{g[2]}{weekly}{g[4]}{d} {MONTH_EN_SHORT[mo - 1]} {y}{g[6]}'
-        if lang == 'es':
-            return f'{daily}{g[1]}{weekly}{g[3]}{iso}{g[5]}'
-        return f'{daily}{g[1]}{weekly}{g[3]}{iso}{g[5]}'
+        return f'{daily}{g[1]}{weekly}{g[3]}{wy}年{wmo:02d}月{wd:02d}日{g[5]}'
+    if kind == 'note_es':
+        g = m.groups()
+        return f'{daily}{g[1]}{weekly}{g[3]}{wd} {MONTH_ES_SHORT[wmo - 1]} {wy}{g[5]}'
     if kind in ('chip_en', 'chip_es'):
         mon = MONTH_EN_SHORT[mo - 1] if kind == 'chip_en' else MONTH_ES_SHORT[mo - 1]
         return f'{m.group(1)}{d} {mon.upper()}'
@@ -315,7 +311,8 @@ def sync_notes(iso, dry=False, check=False):
     data = json.loads((REPO / "hub" / "data" / "spots.public.json").read_text(encoding="utf-8"))
     cov = (data.get("meta") or {}).get("verifiedCoverage") or {}
     behind = (cov.get("weekly") or {}).get("behind") or []
-    ctx = {'iso': iso, 'daily': checked or cov.get('daily') or 0, 'weekly': len(behind)}
+    ctx = {'iso': iso, 'wiso': weekly_date(data) or iso,
+           'daily': checked or cov.get('daily') or 0, 'weekly': len(behind)}
     miss = []
     for rel, pat, kind in NOTE_RULES:
         p = REPO / rel
@@ -356,7 +353,8 @@ def sync_coverage_sentences(iso, dry=False):
     data = json.loads((REPO / "hub" / "data" / "spots.public.json").read_text(encoding="utf-8"))
     cov = (data.get("meta") or {}).get("verifiedCoverage") or {}
     behind = (cov.get("weekly") or {}).get("behind") or []
-    vals = {'d': iso, 'c': checked or cov.get('daily') or 0, 'w': len(behind)}
+    vals = {'d': iso, 'wd': weekly_date(data) or iso,
+            'c': checked or cov.get('daily') or 0, 'w': len(behind)}
     miss = []
     for rel, pat in COV_SENTENCE_RULES:
         p = REPO / rel

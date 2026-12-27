@@ -48,7 +48,7 @@
       listNote: 'Hours, the queue, the photo spot, how to pay',
       kmlBtn: 'Download the 109-pin map file (.kml)',
       kmlNote: 'Google Maps or Google Earth · no sign-up',
-      foot: 'All 109 places, the 39 Korean lines and every tool are free — no account, no payment.'
+      foot: 'All 109 places, the 39 Korean phrases and every tool are free — no account, no payment.'
     },
     ja: {
       listBtn: '109か所を開く — 無料',
@@ -136,7 +136,7 @@
     },
     'order-card': {
       en: {h: 'The Korean line is on screen. Everything around it is free too.',
-           s2: 'All 109 checked places open free — hours, the queue, how to pay — with the 39 Korean lines and the 109-pin map file.'},
+           s2: 'All 109 checked places open free — hours, the queue, how to pay — with the 39 Korean phrases and the 109-pin map file.'},
       ja: {h: '韓国語の一文ができました。その周りも、すべて無料です。',
            s2: '109か所はすべて無料で開きます — 営業時間・行列・支払い方。韓国語39フレーズと109ピン地図ファイルも。'},
       tw: {h: '韓語那句已經出來了，周邊也全部免費。',
@@ -172,7 +172,7 @@
     },
     'tools-index': {
       en: {h: 'Every tool, and every place — free.',
-           s2: 'All 109 checked places, the 39 Korean lines and the 109-pin map file: no account, no payment.'},
+           s2: 'All 109 checked places, the 39 Korean phrases and the 109-pin map file: no account, no payment.'},
       ja: {h: '全ツール、全地点 — 無料です。',
            s2: '109か所・韓国語39フレーズ・109ピン地図ファイル — 登録も支払いも不要。'},
       tw: {h: '全部工具、全部地點 — 免費。',

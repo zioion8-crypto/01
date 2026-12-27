@@ -137,14 +137,14 @@ SHARE = {
     # lang: (url, message, [(class, label, kind, payload)], copy-toast, extra-toast map)
     "en": ("https://koreatravelbible.com/en/",
            "Free Korea travel web app from Korea Travel Bible — 109 checked places, transit, maps "
-           "and the 39 Korean lines: ",
+           "and the 39 Korean phrases: ",
            [("pm", "📤 Share", "native", ""),
             ("wa", "WhatsApp", "wa", ""),
             ("cp", "🔗 Copy link", "copy", "")],
            "Link copied — paste it to your buddy", {}),
     "root": ("https://koreatravelbible.com/",
              "Free Korea travel web app from Korea Travel Bible — 109 checked places, transit, maps "
-             "and the 39 Korean lines: ",
+             "and the 39 Korean phrases: ",
              [("pm", "📤 Share", "native", ""),
               ("wa", "WhatsApp", "wa", ""),
               ("cp", "🔗 Copy link", "copy", "")],

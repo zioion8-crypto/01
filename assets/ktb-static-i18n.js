@@ -27,7 +27,7 @@
       privacy: 'Privacy Policy', terms: 'Terms', about: 'About', contact: 'Contact',
       navA: 'Site information',
       sitB: 'Booking — flight, bed, ride', sitP: 'The 109 places', sitT: 'All free tools',
-      aff: '<b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean lines, the map file and every tool — no pass, no account, no payment. The site runs on these affiliate links.',
+      aff: '<b>Affiliate disclosure:</b> some booking links on this page (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Rakuten Advertising) are affiliate links — if you book through one, we may earn a small commission and the price you pay stays the same. Everything is free: all 109 places, the 39 Korean phrases, the map file and every tool — no pass, no account, no payment. The site runs on these affiliate links.',
       ads: '<b>No ad scripts:</b> this site carries no advertising network and writes no ad cookie — no page loads an ad script. It stays free through the affiliate links, each marked as sponsored where it appears. Details in the <a href="/privacy.html">Privacy Policy</a>.'
     },
     es: {

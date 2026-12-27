@@ -2,7 +2,7 @@
 """Replace the last of the paid-PDF wording (Creem) with the 2026-12-14 model.
 
 The site stopped selling anything on 2026-12-14: every guide, the 109 places, the
-thirty-nine Korean lines, the map file and every tool are free, and what pays for
+thirty-nine Korean phrases, the map file and every tool are free, and what pays for
 them is the affiliate partner links. The footers, the per-page affiliate notices
 and the legal pages still said "digital guides are sold through Creem", which the
 09:50 blind QA on 2026-12-15 raised as P1-2.
@@ -19,7 +19,7 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-EN = ("Everything is free: all 109 places, the 39 Korean lines, the map file and every "
+EN = ("Everything is free: all 109 places, the 39 Korean phrases, the map file and every "
       "tool — no pass, no account, no payment. The site runs on the affiliate partner links above.")
 ES = ("Todo es gratis: los 109 lugares, las 39 frases en coreano, el archivo de mapa y todas "
       "las herramientas — sin pase, sin cuenta y sin pago. El sitio funciona con los enlaces "
@@ -35,9 +35,9 @@ CN = ("全部免费：109 处、39 句韩语、地图文件与所有工具——
 PAIRS = [
     # --- English footers -----------------------------------------------------------
     ("Digital guides are sold through Creem; the web app, all 109 places and the map file are free.", EN),
-    ("Digital guides are sold through Creem; all 109 places, the 39 Korean lines and the map file are free.", EN),
+    ("Digital guides are sold through Creem; all 109 places, the 39 Korean phrases and the map file are free.", EN),
     ("The digital guides are sold through Creem; all 109 places, the 39 lines and the map file are free.", EN),
-    ("All 109 places, the 39 Korean lines and the map file are free.", EN),
+    ("All 109 places, the 39 Korean phrases and the map file are free.", EN),
     ("All 109 places, the 39 lines and the map file are free.", EN),
     # --- Japanese ------------------------------------------------------------------
     ("デジタル商品の販売は Creem が行います。", JA),
