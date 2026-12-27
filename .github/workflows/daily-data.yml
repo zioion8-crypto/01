@@ -32,7 +32,7 @@ concurrency:
   group: ktb-daily-data
   cancel-in-progress: false
 env:
-  KTB_LANE_MODE: "shadow"  # flip to "commit" after 3-day shadow match
+  KTB_LANE_MODE: "commit"  # flip to "commit" after 3-day shadow match
   INPUT_FILE_ID: "1cGo3ewSpVlhJXvc46HBwKtZ5_hXb5z-3"
 jobs:
   daily:
@@ -169,7 +169,7 @@ jobs:
           # stats/index.html; fetch_external_trending.py also writes
           # hub/data/external-trending-history.json. Any of those
           # changing on a date rollover used to exit 1 here.
-          git add hub/data/spot-status.json hub/data/today-alerts.json \
+          git add hub/data/spot-status.json hub/data/open-today.json hub/data/today-alerts.json \
                   hub/data/external-trending.json hub/data/external-trending-supply.json \
                   hub/data/external-trending-history.json \
                   hub/data/spots.json hub/data/spots.public.json hub/data/rich/ \
