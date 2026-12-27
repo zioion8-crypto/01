@@ -237,6 +237,17 @@ morning (the four street-level anchors #23, #29, #52, #76 keep their weekly date
 block was refreshed for the KMA 12-126 report (02:40) and the airport's 02:03 board: heavy
 snow warning for the highlands, no cancellations or delays forecast.
 
+At 09:00 the same morning the KMA issued special report 12-301: a heavy snow advisory for western
+Jeju City and western Seogwipo (all of Jeju now under a snow alert), the strong-wind advisory
+lifted for the highlands and Seogwipo south, east and mid-mountain, and a wind-wave notice change
+for the outer south-eastern and south-western seas (lift expected 28 December, 15:00–18:00). The
+Jeju block, its two source rows and the Jeju rows of the day copy were refreshed to the 09:00
+report, the airport weather of 09:00 (sleet, north-west 13 kt, visibility over 10 km, strong-wind
+warning to 15:00 and windshear warnings to 19:00), the 08:10 snow bulletin (deepest fresh snow
+Sajebi 28.8 cm, Samgakbong 27.9 cm, Pyoseon 9.9 cm, Hannam 9.0 cm) and the morning reports (26
+domestic flights cancelled by 08:07, two international departures cancelled, 28 island ferries
+suspended at 08:26, Road 1100, 5·16 and 1st Sanrok closed, all seven Hallasan trails shut).
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
     python3 scripts/build_alerts_pages.py --check-fresh  # exit 3 if the page is not stamped today
@@ -2682,10 +2693,11 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 'continues), and Jagalchi Market is open (next closed Tuesday 29 December). Jamae Guksu in Jeju is '
                 'open today 09:00–18:00; Manjanggul opens 09:00–17:00 (its first Wednesday closure next falls on 6 '
                 'January 2027). Jeju is under a heavy snow warning for the highlands and heavy snow advisories for '
-                'the mid-mountain and the north and south-east coast, with a strong-wind advisory expected to lift '
-                'this morning (09:00–12:00); Jeju International Airport is under a strong-wind and windshear warning '
-                'to 08:00 and at 02:03 showed no cancellations or delays forecast (the Jeju block above has the '
-                'details).'),
+                'the whole island — western Jeju City and western Seogwipo were added at 09:00. The strong-wind '
+                'advisory was lifted at 09:00 for the highlands and Seogwipo south, east and mid-mountain and stays '
+                'on for the rest of the island (lift expected 09:00–12:00). Jeju International Airport has a '
+                'strong-wind warning to 15:00 and windshear warnings to 19:00, and 26 domestic flights were cancelled '
+                'by the 08:07 report (the Jeju block above has the details).'),
                ('Where to check',
                 'The Tongin notice carried in the spot, the palace rule behind the holiday list, and the closing-day '
                 'ledger the date filter reads — all linked under Check it yourself.')],
@@ -2706,8 +2718,10 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                  'The Gwangalli drone show does not fly tonight; the next round is the countdown on 31 December at '
                  '23:50. Taejongdae’s free shuttle runs 09:30–17:30 today. Jamae Guksu is open today 09:00–18:00 '
                  '(next Wednesday closure 30 December). Manjanggul opens 09:00–17:00 today (next first-Wednesday '
-                 'closure 6 January 2027). Jeju: heavy snow warning for the highlands, strong wind until about '
-                 'midday; the airport’s 02:03 board showed no cancellations or delays.')],
+                 'closure 6 January 2027). Jeju: heavy snow warning for the highlands and advisories across the '
+                 'whole island, with the west coast added at 09:00; the strong-wind advisory was lifted in part at '
+                 '09:00 and the airport has a strong-wind warning to 15:00 and windshear warnings to 19:00; 26 '
+                 'domestic flights were cancelled by the 08:07 report.')],
         'faq': [('Is Jamae Guksu open today?',
                  'Yes. Jamae Guksu closes every Wednesday, so it is open today, Sunday 27 December, 09:00–18:00, '
                  'with a break from 14:30 to 16:10 and the last order at 17:50; its next Wednesday closure is 30 '
@@ -2777,7 +2791,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 '日曜の時間：国立中央博物館09:30〜17:30（最終入場17:00）、国立現代美術館ソウル10:00〜18:00、宗廟は一般観覧09:00〜17:30（最終入場16:30）、景福宮09:00〜17:00（最終入場16:00）、徳寿宮09:00〜21:00（最終入場20:00）、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
                 '10:00〜20:00、コーヒー漢薬房11:00〜20:00。ソウル広場のスケートリンク10:00〜00:30（₩1,000）。光化門ライト18:00〜23:00・光化門マーケットは本日17:30〜22:00（日〜木）、清渓川のソウル灯籠祭は18:00〜23:00。DDPのメディアファサードは昨日の延長が終わり通常時間に戻りました。日の入り17:20。01:00までの最終バス延長は12月31日まで87路線で運行（日曜・祝日は除くため今夜はありません）。'),
                ('本日の釜山・済州',
-                '広安里海水浴場のドローンライトショーは今夜は飛びません（定期は土曜19:00・21:00）、次の回は12月31日23:50のカウントダウンです。太宗台の無料シャトルは本日運行（水〜日09:30〜17:30、乗車券09:10〜。ダヌビ列車は安全点検のため運休中）、チャガルチ市場は営業（次の休みは12月29日火曜）。済州のチャメグクスは本日09:00〜18:00で営業、万丈窟は09:00〜17:00（最初の水曜休館は次の2027年1月6日）。済州は山地に大雪警報、中山間・北部・南東部に大雪注意報、強風注意報（解除は本日09:00〜12時ごろの見込み）。済州国際空港は強風・ウインドシア警報が08:00までで、02:03時点の出発便案内に欠航・遅延の予報はありません（詳細は上の済州ブロック）。'),
+                '広安里海水浴場のドローンライトショーは今夜は飛びません（定期は土曜19:00・21:00）、次の回は12月31日23:50のカウントダウンです。太宗台の無料シャトルは本日運行（水〜日09:30〜17:30、乗車券09:10〜。ダヌビ列車は安全点検のため運休中）、チャガルチ市場は営業（次の休みは12月29日火曜）。済州のチャメグクスは本日09:00〜18:00で営業、万丈窟は09:00〜17:00（最初の水曜休館は次の2027年1月6日）。済州は山地に大雪警報、済州道全地域に大雪注意報（09:00に済州市西部・西帰浦市西部を追加）。強風注意報は09:00に山地・西帰浦市南部・東部・中山間で解除され、残りは本日09:00〜12:00の解除見込み。済州国際空港は強風警報が15:00まで、ウインドシア警報が19:00までで、08:07時点までに国内線26便が欠航しました（詳細は上の済州ブロック）。'),
                ('確認するなら', 'スポットに載せた通仁市場の告知、祝日一覧の背景の宮殿ルール、日付フィルターが読む休館日台帳 — すべて下の「自分で確認」にリンクしています。')],
         'wx_h': '本日のソウル：雪、−1/−12℃、降水確率48%',
         'wx_b': '一日を通して雪、明け方−12℃・午後最高−1℃、降水確率48%で風は弱い。月曜は朝のうち雪で0/−5℃（40%）、火曜は晴れて1/−7℃。日の出07:45、日の入り17:20。',
@@ -2786,7 +2800,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                  '— 厚めのコートと防水の靴を、明け方は−12℃です。'),
                 ('明日、月曜', 'ユクフェジャメジプ・徳寿宮・リウムが定休で休み、通仁の弁当カフェは休みで市場は営業。雪、0/−5℃。'),
                 ('済州・釜山',
-                 '広安里のドローンショーは今夜は飛びません、次の回は12月31日23:50のカウントダウン。太宗台の無料シャトルは本日09:30〜17:30運行。チャメグクスは本日09:00〜18:00で営業（次の水曜休みは12月30日）。万丈窟は本日09:00〜17:00開放（次の最初の水曜休館は2027年1月6日）。済州：山地に大雪警報、強風は昼ごろまで。空港の02:03時点の案内に欠航・遅延はありません。')],
+                 '広安里のドローンショーは今夜は飛びません、次の回は12月31日23:50のカウントダウン。太宗台の無料シャトルは本日09:30〜17:30運行。チャメグクスは本日09:00〜18:00で営業（次の水曜休みは12月30日）。万丈窟は本日09:00〜17:00開放（次の最初の水曜休館は2027年1月6日）。済州：山地に大雪警報、全地域に大雪注意報（09:00に西部を追加）。強風注意報は一部解除。空港は強風警報が15:00まで・ウインドシア警報が19:00までで、08:07時点までに国内線26便が欠航。')],
         'faq': [('チャメグクスは今日開いていますか？',
                  'はい。毎週水曜休みなので、本日12月27日（日）は営業しています。09:00〜18:00、14:30〜16:10が休憩、ラストオーダー17:50で、次の水曜休みは12月30日。列が最も短いのは昼どきを外した時間です。'),
                 ('聖水の醸造所は今日開いていますか？', 'はい。ソウルブルワリー聖水は毎日12:00〜24:00、定休日はなく、臨時休業の告知もありません。'),
@@ -2866,8 +2880,8 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                ('今天在釜山與濟州',
                 '廣安里海水浴場無人機燈光秀今晚不飛（定期是週六 19:00、21:00）；下一場是 12 月 31 日 23:50 的倒數。太宗臺免費接駁車今天行駛（週三至週日 09:30–17:30，票券 '
                 '09:10 起；達努比列車因安全檢查停駛中），札嘎其市場營業（下次休息 12 月 29 日週二）。濟州姊妹麵條今天 09:00–18:00 營業；萬丈窟 09:00–17:00 '
-                '開放（第一個週三休館下次 2027 年 1 月 6 日）。濟州山地發布大雪警報，中山間與北部・東南部發布大雪注意報，強風注意報預計今天 09:00–12:00 解除；濟州國際機場強風與風切警報到 '
-                '08:00，02:03 時點沒有取消或延誤預報（詳見上方濟州區塊）。'),
+                '開放（第一個週三休館下次 2027 年 1 月 6 日）。濟州山地發布大雪警報，濟州道全境都發布大雪注意報（09:00 新增濟州市西部、西歸浦市西部）；強風注意報 09:00 解除山地與西歸浦市南部・東部・中山間，其餘預計今天 09:00–12:00 解除；濟州國際機場強風警報到 '
+                '15:00、風切警報到 19:00，08:07 時點為止國內線 26 班取消（詳見上方濟州區塊）。'),
                ('要確認的話', '各景點附帶的通仁市場公告、假日清單背後的宮殿規則、日期篩選讀取的休館日清冊 — 都在下方「自己確認」有連結。')],
         'wx_h': '今日首爾：雪，−1/−12°C，降水機率 48%',
         'wx_b': '整天有雪，日出前 −12°C、午後最高 −1°C，降水機率 48%，風不大。週一清晨有雪 0/−5°C（40%），週二轉晴 1/−7°C。日出 07:45、日落 17:20。',
@@ -2878,7 +2892,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 ('明天，週一', '肉膾姊妹店、德壽宮、Leeum 公休；通仁便當咖啡館休息、市場營業。雪，0/−5°C。'),
                 ('濟州・釜山',
                  '廣安里無人機秀今晚不飛；下一場是 12 月 31 日 23:50 倒數。太宗臺免費接駁車今天 09:30–17:30 行駛。姊妹麵條今天 09:00–18:00 營業（下次週三公休 12 月 30 '
-                 '日）。萬丈窟今天 09:00–17:00 開放（下一個第一個週三休館 2027 年 1 月 6 日）。濟州：山地大雪警報，強風到中午前後；機場 02:03 時點的航班看板沒有取消或延誤。')],
+                 '日）。萬丈窟今天 09:00–17:00 開放（下一個第一個週三休館 2027 年 1 月 6 日）。濟州：山地大雪警報、全境大雪注意報（09:00 新增西部）；強風部分解除；機場強風警報到 15:00、風切警報到 19:00，08:07 時點為止國內線 26 班取消。')],
         'faq': [('姊妹麵條今天有開嗎？',
                  '有。它每週三公休，所以今天 12 月 27 日（週日）有開，09:00–18:00、14:30–16:10 休息、最後點餐 17:50，下次週三公休是 12 月 30 '
                  '日。排隊最短的是午餐時段以外的時間。'),
@@ -2961,8 +2975,8 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                ('今天在釜山与济州',
                 '广安里海水浴场无人机灯光秀今晚不飞（定期是周六 19:00、21:00）；下一场是 12 月 31 日 23:50 的倒数。太宗台免费接驳车今天行驶（周三至周日 09:30–17:30，票券 '
                 '09:10 起；达努比列车因安全检查停驶中），札嘎其市场营业（下次休息 12 月 29 日周二）。济州姊妹面条今天 09:00–18:00 营业；万丈窟 09:00–17:00 '
-                '开放（第一个周三休馆下次 2027 年 1 月 6 日）。济州山地发布大雪警报，中山间与北部・东南部发布大雪注意报，强风注意报预计今天 09:00–12:00 解除；济州国际机场强风与风切变警报到 '
-                '08:00，02:03 时点没有取消或延误预报（详见上方济州区段）。'),
+                '开放（第一个周三休馆下次 2027 年 1 月 6 日）。济州山地发布大雪警报，济州道全境都发布大雪注意报（09:00 新增济州市西部、西归浦市西部）；强风注意报 09:00 解除山地与西归浦市南部・东部・中山间，其余预计今天 09:00–12:00 解除；济州国际机场强风警报到 '
+                '15:00、风切变警报到 19:00，08:07 时点为止国内线 26 班取消（详见上方济州区段）。'),
                ('要确认的话', '各景点附带的通仁市场公告、节假日清单背后的宫殿规则、日期筛选读取的休馆日清册 — 都在下方「自己确认」有链接。')],
         'wx_h': '今日首尔：雪，−1/−12°C，降水概率 48%',
         'wx_b': '整天有雪，日出前 −12°C、午后最高 −1°C，降水概率 48%，风不大。周一清晨有雪 0/−5°C（40%），周二转晴 1/−7°C。日出 07:45、日落 17:20。',
@@ -2973,7 +2987,7 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 ('明天，周一', '肉脍姊妹家、德寿宫、Leeum 公休；通仁便当咖啡馆休息、市场营业。雪，0/−5°C。'),
                 ('济州・釜山',
                  '广安里无人机秀今晚不飞；下一场是 12 月 31 日 23:50 倒数。太宗台免费接驳车今天 09:30–17:30 行驶。姊妹面条今天 09:00–18:00 营业（下次周三公休 12 月 30 '
-                 '日）。万丈窟今天 09:00–17:00 开放（下一个第一个周三休馆 2027 年 1 月 6 日）。济州：山地大雪警报，强风到中午前后；机场 02:03 时点的航班看板没有取消或延误。')],
+                 '日）。万丈窟今天 09:00–17:00 开放（下一个第一个周三休馆 2027 年 1 月 6 日）。济州：山地大雪警报、全境大雪注意报（09:00 新增西部）；强风部分解除；机场强风警报到 15:00、风切变警报到 19:00，08:07 时点为止国内线 26 班取消。')],
         'faq': [('姊妹面条今天有开吗？',
                  '有。它每周三公休，所以今天 12 月 27 日（周日）有开，09:00–18:00、14:30–16:10 休息、最后点餐 17:50，下次周三公休是 12 月 30 '
                  '日。排队最短的是午餐时段以外的时间。'),
@@ -3109,11 +3123,12 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                 'desde las 09:10; el tren Danubi sigue fuera de servicio por revisión de seguridad) y el mercado '
                 'Jagalchi está abierto (próximo cierre el martes 29 de diciembre). Jamae Guksu en Jeju está abierto '
                 'hoy 09:00–18:00; Manjanggul abre 09:00–17:00 (su primer miércoles de cierre es el 6 de enero de '
-                '2027). Jeju está bajo aviso de nevada intensa en la zona alta y avisos en la zona media y la costa '
-                'norte y sur-este, con aviso de viento fuerte que se espera levante esta mañana (09:00–12:00); el '
-                'Aeropuerto Internacional de Jeju tiene aviso de viento fuerte y de cizalladura hasta las 08:00 y a '
-                'las 02:03 no mostraba cancelaciones ni retrasos previstos (el bloque de Jeju de arriba tiene los '
-                'detalles).'),
+                '2027). Jeju está bajo aviso de nevada intensa en la zona alta y avisos en toda la isla — el oeste de '
+                'la ciudad de Jeju y el oeste de Seogwipo se añadieron a las 09:00. El aviso de viento fuerte se '
+                'levantó a las 09:00 en la zona alta y en el sur, este y zona media de Seogwipo y sigue en el resto '
+                'de la isla (levantamiento previsto 09:00–12:00). El Aeropuerto Internacional de Jeju tiene aviso de '
+                'viento fuerte hasta las 15:00 y de cizalladura hasta las 19:00, y 26 vuelos nacionales se cancelaron '
+                'hasta el informe de las 08:07 (el bloque de Jeju de arriba tiene los detalles).'),
                ('Dónde comprobarlo',
                 'El aviso de Tongin que lleva el spot, la regla palaciega detrás de la lista de festivos y el '
                 'registro de días de cierre que lee el filtro: todo enlazado en Compruébalo tú.')],
@@ -3136,8 +3151,9 @@ DAY_COPY = {'en': {'for': '2026-12-27',
                  'diciembre a las 23:50. El shuttle gratuito de Taejongdae funciona hoy 09:30–17:30. Jamae Guksu '
                  'está abierto hoy 09:00–18:00 (próximo cierre de miércoles, el 30 de diciembre). Manjanggul abre '
                  '09:00–17:00 hoy (próximo primer miércoles de cierre, el 6 de enero de 2027). Jeju: aviso de nevada '
-                 'intensa en la zona alta, viento fuerte hasta mediodía; el panel del aeropuerto a las 02:03 no '
-                 'mostraba cancelaciones ni retrasos.')],
+                 'intensa en la zona alta y avisos en toda la isla (oeste añadido a las 09:00); viento fuerte '
+                 'levantado en parte; el aeropuerto tiene aviso de viento fuerte hasta las 15:00 y de cizalladura '
+                 'hasta las 19:00, y 26 vuelos nacionales cancelados hasta el informe de las 08:07.')],
         'faq': [('¿Jamae Guksu está abierto hoy?',
                  'Sí. Cierra todos los miércoles, así que hoy, domingo 27 de diciembre, está abierto 09:00–18:00, '
                  'con una pausa de 14:30 a 16:10 y el último pedido a las 17:50; su próximo cierre de miércoles es '
@@ -3287,106 +3303,103 @@ for _lang, _n in NOTICES_800.items():
     PAGES[_lang]['bell_h'], PAGES[_lang]['bell_b'], PAGES[_lang]['kdca_h'], PAGES[_lang]['kdca_b'] = _n
 
 
-# ---------------------------------------------------------------- 2026-12-27 02:40
+# ---------------------------------------------------------------- 2026-12-27 09:00
 # Jeju heavy snow warnings + Jeju International Airport status, refreshed for the
-# 27 December KMA special report 12-126 (issued 02:40) and the airport board of
-# 02:03 KST. The KMA figures were re-read on weather.go.kr the same morning; the
-# airport weather (03:19 / 04:00) on amo.go.kr. Strong wind is expected to lift
-# 27 Dec 09:00–12:00; the sea warnings lift 28 Dec late afternoon to 29 Dec early
-# hours — refresh or delete then.
-JEJU_NOTICES = {'en': ('Jeju heavy snow and flight status — updated 27 December, 02:40 KST',
-        [('Heavy snow warning and advisories (KMA, 02:40)',
-          "Korea's weather agency (KMA special report 12-126, issued 02:40 on 27 December 2026) has a heavy snow "
-          'warning for the Jeju highlands, with heavy snow advisories for Jeju mid-mountain, northern Jeju City and '
-          'Seogwipo (south and east). Twenty-four-hour fresh snow at 02:30: Sajebi 25.4 cm, Yeongsil 23.6 cm, '
-          'Eorimok 22.5 cm, Samgakbong 21.7 cm, Pyoseon 8.0 cm and Hannam 7.3 cm. A strong-wind advisory covers all '
-          'of Jeju, expected to lift this morning (09:00–12:00). A wind-wave warning for the southern outer waters '
-          'is expected to lift in the early hours of 29 December, and advisories for the near-shore and inner '
-          'southern waters late in the afternoon of 28 December.'),
-         ('Heavy snow still falling this morning',
-          'Heavy snow — up to 1–3 cm an hour — is expected in the highlands until 09:00–12:00 and in the '
-          'mid-mountain until 06:00–09:00, and the coast may come under a heavy snow advisory too between 02:00 and '
-          '06:00. Graupel (soft hail), under 0.5 cm, can fall as well.'),
-         ('Jeju International Airport, as of 02:03 KST',
-          "The airport's departures board at 02:03 showed no cancellations and no delays forecast among the day's "
-          'remaining flights — 213 domestic departures and 212 arrivals still scheduled. The airport weather station '
-          'at 03:19: snow, wind 22 kt, visibility 3,000 m, ceiling 1,500 ft. The strong-wind and two-way windshear '
-          'warnings run to 08:00 on 27 December. On Saturday 26 December, 60 of the 216 scheduled domestic '
-          'departures were cancelled and 2 delayed.'),
-         ('Closed roads, and before you go',
-          'Road 1100, Road 5·16 and the Sanrok Road (Road 1) are closed, and all seven Hallasan trails are shut '
-          '(Seongpanak, Gwaneumsa, Eorimok, Yeongsil, Donnaeko, Eoseungsaengak, Seokgulam). Winter equipment is '
-          'required on the Byeongyeong, Namjo and Bijarim roads and others. The 109 checked places on the map keep '
-          "their normal hours. Check your airline and the airport's official channel before you leave for the "
-          'airport. Sources: KMA weather.go.kr · airport weather, Korea Airports Corporation amo.go.kr.')]),
- 'ja': ('済州に大雪警報・済州国際空港の運航状況 — 12月27日 02:40 KST 更新',
-        [('大雪警報・注意報（気象庁 02:40）',
-          '韓国気象庁（KMA '
-          '特報第12-126号、2026年12月27日02:40発表）は済州道山地に大雪警報、済州道中山間・済州市北部・西帰浦市（南部・東部）に大雪注意報を発令中です。27日02:30までの24時間新積雪はサジェビ25.4cm、ヨンシル23.6cm、オリモク22.5cm、サムガクボン21.7cm、ピョソン8.0cm、ハンナム7.3cm。済州道全域に強風注意報（解除は本日09:00〜12:00の見込み）。風浪警報は済州道南側沖合（解除は29日明け方03:00〜06:00の見込み）、風浪注意報は済州道沿岸・南側内側沖合・南海南西沖合（解除は28日夕方15:00〜18:00の見込み）です。'),
-         ('今朝も強い雪',
-          '山岳地帯は27日09:00〜12:00まで、中山間は06:00〜09:00まで時間当たり1〜3cmの強い雪が降る見込みです。27日未明02:00〜06:00に他の済州道沿岸にも大雪注意報が拡大する可能性があります。直径0.5cm未満の雹（ヒョウ）が混じることもあります。'),
-         ('済州国際空港（27日02:03時点）',
-          '出発案内では、この日残る便に欠航・遅延の予報はありません（予定の国内線出発213便・到着212便）。空港の気象観測（03:19）は雪、風速22ノット、視程3,000m、雲底1,500フィート。強風警報と双方向のウインドシア警報は27日08:00までです。前日26日は予定の国内線出発216便のうち60便が欠航、2便が遅延しました。'),
-         ('通行止め・出発前の確認',
-          '1100道路・5・16道路・第1山麓道路（1号線）は通行止め、漢拏山の7つの探勝路（城板岳・観音寺・御里牧・霊室・頓乃古・御乗生岳・石窟庵）は全面閉鎖です。繁栄路・南朝路・榧子林路などは冬用装備が必要です。地図の109か所は通常時間のままです。空港へ向かう前に航空会社と空港の公式発表を確認してください。出典：気象庁 '
-          'weather.go.kr・韓国空港公社 航空気象 amo.go.kr。')]),
- 'tw': ('濟州大雪警報・濟州國際機場航班狀況 — 12 月 27 日 02:40 KST 更新',
-        [('大雪警報・注意報（氣象廳 02:40）',
-          '韓國氣象廳（KMA 第 12-126 號特報，2026 年 12 月 27 日 02:40 發布）對濟州道山地發布大雪警報，濟州道中山間、濟州市北部、西歸浦市（南部・東部）發布大雪注意報。27 日 02:30 '
-          '為止 24 小時新積雪：Sajebi 25.4 公分、Yeongsil 23.6 公分、Eorimok 22.5 公分、Samgakbong 21.7 公分、Pyoseon 8.0 公分、Hannam 7.3 '
-          '公分。濟州道全境強風注意報（預計今天 09:00〜12:00 解除）。濟州道南側外海風浪警報（預計 29 日凌晨 03:00〜06:00 解除）、濟州道近海與南側內側外海風浪注意報（預計 28 日傍晚 '
-          '15:00〜18:00 解除）。'),
-         ('今晨仍有大雪',
-          '山地到 27 日 09:00〜12:00、中山間到 06:00〜09:00 每小時可能降下 1〜3 公分大雪。27 日凌晨 02:00〜06:00 其他濟州道海岸也可能擴大大雪注意報。直徑 0.5 '
-          '公分以下的軟雹也可能落下。'),
-         ('濟州國際機場（27 日 02:03 時點）',
-          '出發看板顯示，今天剩餘的航班沒有取消或延誤預報（尚餘國內線出發 213 班、抵達 212 班）。機場氣象站（03:19）：雪、風速 22 節、能見度 3,000 公尺、雲底 1,500 '
-          '英尺。強風警報與雙向風切警報到 27 日 08:00。前一日 26 日預定國內線出發 216 班中 60 班取消、2 班延誤。'),
-         ('封閉路段・出發前確認',
-          '1100 道路、5・16 道路、第 1 山麓道路（1 號線）封閉，漢拏山 7 條步道（城板岳・觀音寺・御里牧・靈室・頓乃古・御乘生岳・石窟庵）全面封閉。繁榮路・南朝路・榧子林路等需要冬季裝備。地圖上的 109 '
-          '處照常。前往機場前請先向航空公司與機場官方管道確認。來源：氣象廳 weather.go.kr・韓國空港公社 航空氣象 amo.go.kr。')]),
- 'cn': ('济州大雪警报・济州国际机场航班状况 — 12 月 27 日 02:40 KST 更新',
-        [('大雪警报・注意报（气象厅 02:40）',
-          '韩国气象厅（KMA 第 12-126 号特报，2026 年 12 月 27 日 02:40 发布）对济州道山地发布大雪警报，济州道中山间、济州市北部、西归浦市（南部・东部）发布大雪注意报。27 日 02:30 '
-          '为止 24 小时新积雪：Sajebi 25.4 厘米、Yeongsil 23.6 厘米、Eorimok 22.5 厘米、Samgakbong 21.7 厘米、Pyoseon 8.0 厘米、Hannam 7.3 '
-          '厘米。济州道全境强风注意报（预计今天 09:00〜12:00 解除）。济州道南侧外海风浪警报（预计 29 日凌晨 03:00〜06:00 解除）、济州道近海与南侧内侧外海风浪注意报（预计 28 日傍晚 '
-          '15:00〜18:00 解除）。'),
-         ('今晨仍有大雪',
-          '山地到 27 日 09:00〜12:00、中山间到 06:00〜09:00 每小时可能降下 1〜3 厘米大雪。27 日凌晨 02:00〜06:00 其他济州道海岸也可能扩大大雪注意报。直径 0.5 '
-          '厘米以下的软雹也可能落下。'),
-         ('济州国际机场（27 日 02:03 时点）',
-          '出发看板显示，今天剩余的航班没有取消或延误预报（尚余国内线出发 213 班、抵达 212 班）。机场气象站（03:19）：雪、风速 22 节、能见度 3,000 米、云底 1,500 '
-          '英尺。强风警报与双向风切变警报到 27 日 08:00。前一日 26 日预定国内线出发 216 班中 60 班取消、2 班延误。'),
-         ('封闭路段・出发前确认',
-          '1100 道路、5・16 道路、第 1 山麓道路（1 号线）封闭，汉拏山 7 条步道（城板岳・观音寺・御里牧・灵室・顿乃古・御乘生岳・石窟庵）全面封闭。繁荣路・南朝路・榧子林路等需要冬季装备。地图上的 109 '
-          '处照常。前往机场前请先向航空公司与机场官方渠道确认。来源：气象厅 weather.go.kr・韩国机场公社 航空气象 amo.go.kr。')]),
- 'es': ('Jeju: nevada intensa y vuelos — actualizado 27 dic, 02:40 KST',
-        [('Avisos de nevada (KMA, 02:40)',
-          'La agencia meteorológica de Corea (KMA, aviso especial 12-126, emitido el 27 de diciembre de 2026 a las '
-          '02:40) mantiene un aviso de nevada intensa para la zona alta de Jeju, y avisos de nevada intensa para la '
-          'zona media, el norte de la ciudad de Jeju y Seogwipo (sur y este). Nieve nueva en 24 horas a las 02:30: '
-          'Sajebi 25,4 cm, Yeongsil 23,6 cm, Eorimok 22,5 cm, Samgakbong 21,7 cm, Pyoseon 8,0 cm y Hannam 7,3 cm. Un '
-          'aviso de viento fuerte cubre toda la isla, con levantamiento previsto esta mañana (09:00–12:00). La '
-          'alerta de viento y oleaje para las aguas exteriores del sur se levantaría en la madrugada del 29 de '
-          'diciembre, y los avisos para las aguas cercanas y las interiores del sur, a última hora de la tarde del '
-          '28.'),
-         ('Aún cae nieve intensa esta mañana',
-          'Se espera nieve intensa —de hasta 1–3 cm por hora— en la zona alta hasta las 09:00–12:00 y en la zona '
-          'media hasta las 06:00–09:00, y la costa podría sumarse a los avisos de nevada intensa entre las 02:00 y '
-          'las 06:00. También puede caer granizo blando (graupel) de menos de 0,5 cm.'),
-         ('Aeropuerto Internacional de Jeju, a las 02:03 KST',
-          'El panel de salidas a las 02:03 no mostraba cancelaciones ni retrasos previstos entre los vuelos que '
-          'quedan del día: 213 salidas y 212 llegadas nacionales todavía programadas. La estación meteorológica del '
-          'aeropuerto a las 03:19: nieve, viento de 22 nudos, visibilidad 3.000 m, techo 1.500 pies. Los avisos de '
-          'viento fuerte y de cizalladura en ambos sentidos llegan hasta las 08:00 del 27 de diciembre. El sábado 26 '
-          'de diciembre se cancelaron 60 de las 216 salidas nacionales previstas y 2 sufrieron retraso.'),
-         ('Cortes y antes de salir',
-          'Están cerradas la carretera 1100, la carretera 5·16 y la carretera de Sanrok (carretera 1), y los siete '
-          'senderos del Hallasan (Seongpanak, Gwaneumsa, Eorimok, Yeongsil, Donnaeko, Eoseungsaengak, Seokgulam). En '
-          'las carreteras de Byeongyeong, Namjo y Bijarim, entre otras, hace falta equipamiento de invierno. Los 109 '
-          'lugares comprobados del mapa mantienen su horario normal. Consulta con tu aerolínea y el canal oficial '
-          'del aeropuerto antes de salir hacia el aeropuerto. Fuentes: KMA weather.go.kr · meteorología '
-          'aeroportuaria, Korea Airports Corporation amo.go.kr.')])}
+# 27 December KMA special report 12-301 (issued 09:00) and the airport weather of
+# 09:00 KST. The KMA figures were re-read on weather.go.kr the same morning (the
+# 09:00 special report and its 08:10 snow bulletin); the airport weather on
+# amo.go.kr. A heavy snow advisory was added for western Jeju City and western
+# Seogwipo, the strong-wind advisory lifted for the highlands and Seogwipo south,
+# east and mid-mountain, and the sea warning for the outer south-eastern and
+# south-western seas lifts 28 Dec 15:00–18:00 — refresh or delete then.
+JEJU_NOTICES = {'en': ('Jeju heavy snow and flight status — updated 27 December, 09:00 KST',
+        [('Heavy snow advisory issued for west Jeju (KMA 09:00)',
+          "Korea's weather agency (KMA special report 12-301, issued 09:00 on 27 December 2026) issued a heavy snow "
+          'advisory for Jeju City west and Seogwipo west at 09:00. All of Jeju is now under a snow alert — a heavy '
+          'snow warning for the Jeju highlands, and heavy snow advisories for Jeju City west, north and mid-mountain, '
+          'and Seogwipo west, south, east and mid-mountain. Snow falls on Jeju until tonight and in the highlands to '
+          'dawn on 28 December (KMA 08:10 bulletin). Deepest fresh snow 25–27 December, 08:00: Sajebi 28.8 cm, '
+          'Samgakbong 27.9 cm, Pyoseon 9.9 cm and Hannam 9.0 cm.'),
+         ('High wind lifted in part at 09:00; sea warning changed',
+          'At 09:00 the KMA lifted the strong-wind advisory for the Jeju highlands, Seogwipo south, Seogwipo east and '
+          'Seogwipo mid-mountain. It stays on for Jeju City west, north, east and mid-mountain, Seogwipo west and the '
+          'Chuja Islands, expected to lift this morning (09:00–12:00). A wind-wave warning covers all Jeju waters; for '
+          'the outer south-eastern and outer south-western seas the KMA changed the notice at 12:00 and expects the '
+          'lift in the late afternoon of 28 December (15:00–18:00).'),
+         ('Jeju International Airport at 09:00, and flights today',
+          'The airport weather station at 09:00 reported sleet, 3.4 °C, north-west wind 13 kt, visibility over 10 km '
+          'and a ceiling of 2,500 ft. The airport’s strong-wind warning runs to 15:00 and its two-way windshear '
+          'warnings to 19:00 (extended from 08:00). Runway operations are normal and snow clearing is under way. By '
+          'the 08:07 report 26 domestic flights were cancelled (Newsis), and two international departures, to '
+          'Hangzhou and Ningbo, were cancelled in advance (Financial News, 08:48). At sea, 28 ferries on the three '
+          'southern island routes — Moseulpo–Gapado, Moseulpo–Marado and Sanisudo–Marado — were suspended at 08:26.'),
+         ('Closed roads, Hallasan trails, and before you go',
+          'At 08:07 Road 1100 (Eoseungsaeng three-way to Gutamra intersection), Road 5·16 and the 1st Sanrok road (all '
+          'sections) were closed to all vehicles; the 2nd Sanrok road (Gwangpyeong to Gutamra rotary) is closed to '
+          'large vehicles and needs winter gear for cars, as do the Byeongyeong, Pyeonghwa, Hanchang, Namjo, '
+          'Bijarim, Seoseong, Myeongnim and Cheomdan roads. All seven Hallasan trails are shut. The 109 checked '
+          'places on the map keep their normal hours. Check your airline and the airport’s official channel before '
+          'you leave for the airport. Sources: KMA weather.go.kr · airport weather, Korea Airports Corporation '
+          'amo.go.kr.')]),
+ 'ja': ('済州に大雪警報・済州国際空港の運航状況 — 12月27日 09:00 KST 更新',
+        [('西部に大雪注意報を追加（気象庁 09:00）',
+          '韓国気象庁（KMA 特報第12-301号、2026年12月27日09:00発表）は09:00、済州市西部と西帰浦市西部に大雪注意報を発令しました。これで済州道は全地域が大雪特報の対象です — 済州道山地は大雪警報、済州市西部・北部・中山間、西帰浦市西部・南部・東部・中山間は大雪注意報。済州道の雪は今夜まで、山地は28日明け方まで続きます（気象庁08:10の気象速報）。25日〜27日08:00の最深積雪：サジェビ28.8cm、サムガクボン27.9cm、ピョソン9.9cm、ハンナム9.0cm。'),
+         ('09:00に強風注意報を一部解除・海上は変更',
+          '気象庁は09:00、済州道山地・西帰浦市南部・東部・中山間の強風注意報を解除しました。済州市西部・北部・東部・中山間、西帰浦市西部、楸子島には強風注意報が残り、本日09:00〜12:00の解除見込みです。済州道の全海域に風浪注意報が続いており、南東側外海と南西側外海は12:00付で変更、解除は28日夕方（15:00〜18:00）の見込みです。'),
+         ('済州国際空港（27日09:00時点）と本日の運航',
+          '空港の気象観測（09:00）はみぞれ、3.4℃、北西の風13ノット、視程10km以上、雲底2,500フィート。空港の強風警報は15:00まで、離着陸双方向のウインドシア警報は19:00まで（08:00から延長）です。滑走路は通常どおり運用され、除雪作業中。08:07時点で国内線26便が欠航、国際線2便（杭州・寧波行き）が事前欠航しました（08:48時点）。海路はモスルポ〜加波島、モスルポ〜馬羅島、山伊水洞〜馬羅島の3航路28便が08:26時点で運休しています。'),
+         ('通行止め・漢拏山の探勝路・出発前の確認',
+          '08:07時点で1100道路・5・16道路・第1山麓道路（全区間）は全車両が通行止め、第2山麓道路は大型車が通行止めで小型車は冬用装備が必要です。繁栄路・平和路・漢昌路・南朝路・榧子林路・西成路・明林路・尖端路も小型車は冬用装備が必要です。漢拏山の7つの探勝路は全面閉鎖です。地図の109か所は通常時間のままです。空港へ向かう前に航空会社と空港の公式発表を確認してください。出典：気象庁 weather.go.kr・韓国空港公社 航空気象 amo.go.kr。')]),
+ 'tw': ('濟州大雪警報・濟州國際機場航班狀況 — 12 月 27 日 09:00 KST 更新',
+        [('西部新增發布大雪注意報（氣象廳 09:00）',
+          '韓國氣象廳（KMA 第 12-301 號特報，2026 年 12 月 27 日 09:00 發布）於 09:00 對濟州市西部與西歸浦市西部發布大雪注意報。濟州道全境現皆在大雪特報之下 — 濟州道山地為大雪警報，濟州市西部・北部・中山間、西歸浦市西部・南部・東部・中山間為大雪注意報。濟州道的雪下到今晚、山地到 28 日清晨（氣象廳 08:10 氣象速報）。25 日至 27 日 08:00 最深積雪：Sajebi 28.8 公分、Samgakbong 27.9 公分、Pyoseon 9.9 公分、Hannam 9.0 公分。'),
+         ('09:00 強風注意報部分解除・海上變更',
+          '氣象廳於 09:00 解除濟州道山地、西歸浦市南部・東部・中山間的強風注意報。濟州市西部・北部・東部・中山間、西歸浦市西部與楸子島的強風注意報仍在，預計今天 09:00〜12:00 解除。濟州道全部海域持續風浪注意報；東南方外海與西南方外海於 12:00 變更，解除預計在 28 日傍晚（15:00〜18:00）。'),
+         ('濟州國際機場（27 日 09:00 時點）與今日航班',
+          '機場氣象站（09:00）：雨雪交雜、3.4°C、西北風 13 節、能見度 10 公里以上、雲底 2,500 英尺。機場強風警報到 15:00，雙向風切警報延長到 19:00（原到 08:00）。跑道正常運作、正在除雪。08:07 時點已有國內線 26 班取消，國際線 2 班（杭州、寧波）事前取消（08:48 時點）。海路方面，摹瑟浦〜加波島、摹瑟浦〜馬羅島、山伊水洞〜馬羅島三條航線共 28 班於 08:26 時點停航。'),
+         ('封閉路段・漢拏山步道・出發前確認',
+          '08:07 時點，1100 道路、5・16 道路、第 1 山麓道路（全段）所有車輛禁止通行；第 2 山麓道路大型車禁止通行，小型車需冬季裝備。繁榮路、和平路、漢昌路、南朝路、榧子林路、西成路、明林路、尖端路的小型車也需冬季裝備。漢拏山 7 條步道全面封閉。地圖上的 109 處照常。前往機場前請先向航空公司與機場官方管道確認。來源：氣象廳 weather.go.kr・韓國空港公社 航空氣象 amo.go.kr。')]),
+ 'cn': ('济州大雪警报・济州国际机场航班状况 — 12 月 27 日 09:00 KST 更新',
+        [('西部新增发布大雪注意报（气象厅 09:00）',
+          '韩国气象厅（KMA 第 12-301 号特报，2026 年 12 月 27 日 09:00 发布）于 09:00 对济州市西部与西归浦市西部发布大雪注意报。济州道全境现在都在大雪特报之下 — 济州道山地为大雪警报，济州市西部・北部・中山间、西归浦市西部・南部・东部・中山间为大雪注意报。济州道的雪下到今晚、山地到 28 日清晨（气象厅 08:10 气象速报）。25 日至 27 日 08:00 最深积雪：Sajebi 28.8 厘米、Samgakbong 27.9 厘米、Pyoseon 9.9 厘米、Hannam 9.0 厘米。'),
+         ('09:00 强风注意报部分解除・海上变更',
+          '气象厅于 09:00 解除济州道山地、西归浦市南部・东部・中山间的强风注意报。济州市西部・北部・东部・中山间、西归浦市西部与楸子岛的强风注意报仍在，预计今天 09:00〜12:00 解除。济州道全部海域持续风浪注意报；东南方外海与西南方外海于 12:00 变更，解除预计在 28 日傍晚（15:00〜18:00）。'),
+         ('济州国际机场（27 日 09:00 时点）与今日航班',
+          '机场气象站（09:00）：雨雪交杂、3.4°C、西北风 13 节、能见度 10 公里以上、云底 2,500 英尺。机场强风警报到 15:00，双向风切变警报延长到 19:00（原到 08:00）。跑道正常运作、正在除雪。08:07 时点已有国内线 26 班取消，国际线 2 班（杭州、宁波）事前取消（08:48 时点）。海路方面，摹瑟浦〜加波岛、摹瑟浦〜马罗岛、山伊水洞〜马罗岛三条航线共 28 班于 08:26 时点停航。'),
+         ('封闭路段・汉拏山步道・出发前确认',
+          '08:07 时点，1100 道路、5・16 道路、第 1 山麓道路（全段）所有车辆禁止通行；第 2 山麓道路大型车禁止通行，小型车需冬季装备。繁荣路、和平路、汉昌路、南朝路、榧子林路、西成路、明林路、尖端路的小型车也需冬季装备。汉拏山 7 条步道全面封闭。地图上的 109 处照常。前往机场前请先向航空公司与机场官方渠道确认。来源：气象厅 weather.go.kr・韩国机场公社 航空气象 amo.go.kr。')]),
+ 'es': ('Jeju: nevada intensa y vuelos — actualizado 27 dic, 09:00 KST',
+        [('Aviso de nevada intensa para el oeste de Jeju (KMA, 09:00)',
+          'La agencia meteorológica de Corea (KMA, aviso especial 12-301, emitido el 27 de diciembre de 2026 a las '
+          '09:00) emitió a las 09:00 un aviso de nevada intensa para el oeste de la ciudad de Jeju y el oeste de '
+          'Seogwipo. Toda la isla está ya bajo alerta de nieve: aviso de nevada intensa para la zona alta de Jeju y '
+          'avisos para el oeste, el norte y la zona media de la ciudad de Jeju, y el oeste, el sur, el este y la zona '
+          'media de Seogwipo. La nieve cae en Jeju hasta la noche y en la zona alta hasta el amanecer del 28 de '
+          'diciembre (boletín KMA de las 08:10). Nieve nueva más espesa del 25 al 27 de diciembre a las 08:00: '
+          'Sajebi 28,8 cm, Samgakbong 27,9 cm, Pyoseon 9,9 cm y Hannam 9,0 cm.'),
+         ('Viento fuerte levantado en parte a las 09:00; cambio en el mar',
+          'A las 09:00 la KMA levantó el aviso de viento fuerte para la zona alta de Jeju y el sur, el este y la zona '
+          'media de Seogwipo. Sigue en el oeste, el norte, el este y la zona media de la ciudad de Jeju, el oeste de '
+          'Seogwipo y las islas Chuja, con levantamiento previsto esta mañana (09:00–12:00). Todas las aguas de Jeju '
+          'siguen con aviso de viento y oleaje; para las aguas exteriores del sureste y del suroeste la KMA modificó '
+          'el aviso a las 12:00, con levantamiento previsto a última hora de la tarde del 28 de diciembre '
+          '(15:00–18:00).'),
+         ('Aeropuerto Internacional de Jeju a las 09:00 y vuelos de hoy',
+          'La estación meteorológica del aeropuerto a las 09:00 registraba aguanieve, 3,4 °C, viento del noroeste de '
+          '13 nudos, visibilidad superior a 10 km y techo de 2.500 pies. El aviso de viento fuerte del aeropuerto '
+          'llega a las 15:00 y los avisos de cizalladura en ambos sentidos a las 19:00 (prorrogados desde las '
+          '08:00). La pista opera con normalidad y se está limpiando la nieve. Hasta el informe de las 08:07 se '
+          'cancelaron 26 vuelos nacionales, y dos salidas internacionales, a Hangzhou y Ningbo, se cancelaron con '
+          'antelación (informe de las 08:48). En el mar, 28 ferrys de las tres rutas del sur de la isla '
+          '(Moseulpo–Gapado, Moseulpo–Marado y Sanisudo–Marado) estaban suspendidos a las 08:26.'),
+         ('Carreteras cortadas, senderos del Hallasan y antes de salir',
+          'A las 08:07 estaban cerradas a todo vehículo la carretera 1100 (cruce de Eoseungsaeng a la intersección '
+          'de Gutamra), la 5·16 y la primera de Sanrok (todos sus tramos); la segunda de Sanrok está cerrada a '
+          'vehículos grandes y exige equipamiento de invierno a los coches, igual que las carreteras de Byeongyeong, '
+          'Pyeonghwa, Hanchang, Namjo, Bijarim, Seoseong, Myeongnim y Cheomdan. Los siete senderos del Hallasan '
+          'están cerrados. Los 109 lugares comprobados del mapa mantienen su horario normal. Consulta con tu '
+          'aerolínea y el canal oficial del aeropuerto antes de salir hacia el aeropuerto. Fuentes: KMA '
+          'weather.go.kr · meteorología aeroportuaria, Korea Airports Corporation amo.go.kr.')])}
 for _lang, _pair in JEJU_NOTICES.items():
     PAGES[_lang]['jeju_h'], PAGES[_lang]['jeju_rows'] = _pair
 
@@ -3394,74 +3407,72 @@ JEJU_SRC = {'en': [('KMA special report',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=184',
-          'special report 12-126, issued 02:40 on 27 December 2026 — heavy snow warning for the Jeju highlands, '
-          'heavy snow advisory for Jeju mid-mountain, northern Jeju City and Seogwipo (south and east), strong-wind '
-          'advisory all Jeju (lift 09:00–12:00), wind-wave warning southern outer waters, advisories near-shore and '
-          'inner southern waters; 24h fresh snow at 02:30 Sajebi 25.4 cm, Yeongsil 23.6, Eorimok 22.5, Samgakbong '
-          '21.7, Pyoseon 8.0, Hannam 7.3']),
+          'special report 12-301, issued 09:00 on 27 December 2026 — heavy snow advisory issued for Jeju City west '
+          'and Seogwipo west (effective 09:00); strong-wind advisory lifted for the Jeju highlands, Seogwipo south, '
+          'east and mid-mountain (09:00); wind-wave warning changed for the outer south-eastern and south-western '
+          'seas, lift expected 28 December late afternoon (15:00–18:00); KMA 08:10 bulletin: deepest fresh snow '
+          '25–27 December 08:00 Sajebi 28.8 cm, Samgakbong 27.9, Pyoseon 9.9, Hannam 9.0; snow to 28 December dawn '
+          'in the highlands']),
         ('KAC airport weather',
          ['{src_short}',
           'Korea Airports Corporation (amo.go.kr)',
           'http://amo.go.kr/weather/airport.do?icaoCode=RKPC',
-          'Jeju Airport weather 03:19 and 04:00 KST — snow, wind 19–22 kt, visibility 3,000 m, ceiling 1,200–1,500 '
-          'ft; strong-wind and two-way windshear warnings 12:00 on 25 December to 08:00 on 27 December; airport '
-          'board 02:03: no cancellations or delays forecast, 213 departures and 212 arrivals remaining'])],
+          'Jeju Airport weather 09:00 KST — sleet, 3.4 °C, NW 13 kt, visibility 10 km+, ceiling 2,500 ft; '
+          'strong-wind warning to 15:00 and two-way windshear warnings to 19:00 (from 12:00 on 25 December); '
+          'Newsis 08:07: 26 domestic flights cancelled, runway normal; Financial News 08:48: 2 international '
+          'departures cancelled (Hangzhou, Ningbo), 3 arrivals delayed; 28 ferries on three southern routes '
+          'suspended at 08:26; Road 1100, 5·16 and 1st Sanrok closed and all seven Hallasan trails shut'])],
  'ja': [('気象庁 特報',
          ['{src_short}',
           '気象庁 (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=184',
-          '特報第12-126号、2026年12月27日02:40発表 — '
-          '済州道山地に大雪警報、済州道中山間・済州市北部・西帰浦市（南部・東部）に大雪注意報、済州道全域に強風注意報（解除09:00〜12:00）、済州道南側沖合に風浪警報、沿岸・南側内側沖合に風浪注意報。27日02:30の24時間新積雪 '
-          'サジェビ25.4cm・ヨンシル23.6・オリモク22.5・サムガクボン21.7・ピョソン8.0・ハンナム7.3']),
+          '特報第12-301号、2026年12月27日09:00発表 — 済州市西部・西帰浦市西部に大雪注意報を発令（発効09:00）、済州道山地・西帰浦市南部・東部・中山間の強風注意報を解除（09:00）、済州道南東側外海・南西側外海の風浪注意報を変更（解除は28日夕方15:00〜18:00の見込み）。気象庁08:10の気象速報：25日〜27日08:00の最深積雪 サジェビ28.8cm・サムガクボン27.9・ピョソン9.9・ハンナム9.0。山地の雪は28日明け方まで']),
         ('空港公社 航空気象',
          ['{src_short}',
           '韓国空港公社 (amo.go.kr)',
           'http://amo.go.kr/weather/airport.do?icaoCode=RKPC',
-          '済州空港の気象（03:19・04:00時点）— '
-          '雪、風速19〜22ノット、視程3,000m、雲底1,200〜1,500フィート。強風・双方向ウインドシア特報は12月25日12:00〜27日08:00。空港案内02:03時点：欠航・遅延の予報なし、出発213便・到着212便が残り'])],
+          '済州空港の気象（09:00時点）— みぞれ、3.4℃、北西の風13ノット、視程10km以上、雲底2,500フィート。強風警報は15:00まで、双方向ウインドシア警報は19:00まで（12月25日12:00から）。Newsis 08:07：国内線26便欠航、滑走路は通常運用。ファイナンシャルニュース 08:48：国際線2便（杭州・寧波行き）事前欠航、到着3便遅延。3航路28便の旅客船が08:26時点で運休。1100道路・5・16道路・第1山麓道路は通行止め、漢拏山の7つの探勝路は全面閉鎖'])],
  'tw': [('氣象廳 特報',
          ['{src_short}',
           '氣象廳 (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=184',
-          '第 12-126 號特報，2026 年 12 月 27 日 02:40 發布 — 濟州道山地大雪警報、濟州道中山間・濟州市北部・西歸浦市（南部・東部）大雪注意報、濟州道全境強風注意報（解除 '
-          '09:00〜12:00）、濟州道南側外海風浪警報、近海・南側內側外海風浪注意報。27 日 02:30 的 24 小時新積雪 Sajebi 25.4 公分・Yeongsil 23.6・Eorimok '
-          '22.5・Samgakbong 21.7・Pyoseon 8.0・Hannam 7.3']),
+          '第 12-301 號特報，2026 年 12 月 27 日 09:00 發布 — 對濟州市西部、西歸浦市西部發布大雪注意報（發效 09:00）；解除濟州道山地、西歸浦市南部・東部・中山間的強風注意報（09:00）；濟州道東南方外海與西南方外海的風浪注意報變更（解除預計 28 日傍晚 15:00〜18:00）。氣象廳 08:10 氣象速報：25 日至 27 日 08:00 最深積雪 Sajebi 28.8 公分・Samgakbong 27.9・Pyoseon 9.9・Hannam 9.0；山地雪勢到 28 日清晨']),
         ('空港公社 航空氣象',
          ['{src_short}',
           '韓國空港公社 (amo.go.kr)',
           'http://amo.go.kr/weather/airport.do?icaoCode=RKPC',
-          '濟州機場氣象（03:19・04:00 時點）— 雪、風速 19〜22 節、能見度 3,000 公尺、雲底 1,200〜1,500 英尺。強風・雙向風切特報 12 月 25 日 12:00〜27 日 '
-          '08:00。機場看板 02:03 時點：無取消或延誤預報，剩餘出發 213 班・抵達 212 班'])],
+          '濟州機場氣象（09:00 時點）— 雨雪交雜、3.4°C、西北風 13 節、能見度 10 公里以上、雲底 2,500 英尺。強風警報到 15:00、雙向風切警報到 19:00（12 月 25 日 12:00 起）。Newsis 08:07：國內線 26 班取消、跑道正常運作。Financial News 08:48：國際線 2 班（杭州・寧波）事前取消、3 班抵達延誤。3 條航線 28 班客船 08:26 時點停航。1100 道路・5・16 道路・第 1 山麓道路封閉，漢拏山 7 條步道全面封閉'])],
  'cn': [('气象厅 特报',
          ['{src_short}',
           '气象厅 (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=184',
-          '第 12-126 号特报，2026 年 12 月 27 日 02:40 发布 — 济州道山地大雪警报、济州道中山间・济州市北部・西归浦市（南部・东部）大雪注意报、济州道全境强风注意报（解除 '
-          '09:00〜12:00）、济州道南侧外海风浪警报、近海・南侧内侧外海风浪注意报。27 日 02:30 的 24 小时新积雪 Sajebi 25.4 厘米・Yeongsil 23.6・Eorimok '
-          '22.5・Samgakbong 21.7・Pyoseon 8.0・Hannam 7.3']),
+          '第 12-301 号特报，2026 年 12 月 27 日 09:00 发布 — 对济州市西部、西归浦市西部发布大雪注意报（生效 09:00）；解除济州道山地、西归浦市南部・东部・中山间的强风注意报（09:00）；济州道东南方外海与西南方外海的风浪注意报变更（解除预计 28 日傍晚 15:00〜18:00）。气象厅 08:10 气象速报：25 日至 27 日 08:00 最深积雪 Sajebi 28.8 厘米・Samgakbong 27.9・Pyoseon 9.9・Hannam 9.0；山地雪势到 28 日清晨']),
         ('机场公社 航空气象',
          ['{src_short}',
           '韩国机场公社 (amo.go.kr)',
           'http://amo.go.kr/weather/airport.do?icaoCode=RKPC',
-          '济州机场气象（03:19・04:00 时点）— 雪、风速 19〜22 节、能见度 3,000 米、云底 1,200〜1,500 英尺。强风・双向风切变特报 12 月 25 日 12:00〜27 日 '
-          '08:00。机场看板 02:03 时点：无取消或延误预报，剩余出发 213 班・抵达 212 班'])],
+          '济州机场气象（09:00 时点）— 雨雪交杂、3.4°C、西北风 13 节、能见度 10 公里以上、云底 2,500 英尺。强风警报到 15:00、双向风切变警报到 19:00（12 月 25 日 12:00 起）。Newsis 08:07：国内线 26 班取消、跑道正常运作。Financial News 08:48：国际线 2 班（杭州・宁波）事前取消、3 班抵达延误。3 条航线 28 班客船 08:26 时点停航。1100 道路・5・16 道路・第 1 山麓道路封闭，汉拏山 7 条步道全面封闭'])],
  'es': [('Aviso KMA',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=184',
-          'aviso especial 12-126, emitido el 27 de diciembre de 2026 a las 02:40 — aviso de nevada intensa para la '
-          'zona alta de Jeju, aviso para la zona media, el norte de la ciudad de Jeju y Seogwipo (sur y este), aviso '
-          'de viento fuerte en toda la isla (levantamiento 09:00–12:00), alerta de viento y oleaje en las aguas '
-          'exteriores del sur y avisos en las cercanas e interiores; nieve nueva en 24 h a las 02:30: Sajebi 25,4 '
-          'cm, Yeongsil 23,6, Eorimok 22,5, Samgakbong 21,7, Pyoseon 8,0, Hannam 7,3']),
+          'aviso especial 12-301, emitido el 27 de diciembre de 2026 a las 09:00 — aviso de nevada intensa para el '
+          'oeste de la ciudad de Jeju y el oeste de Seogwipo (efectivo 09:00); levantamiento del aviso de viento '
+          'fuerte para la zona alta de Jeju y el sur, este y zona media de Seogwipo (09:00); cambio del aviso de '
+          'viento y oleaje para las aguas exteriores del sureste y del suroeste, levantamiento previsto el 28 de '
+          'diciembre a última hora de la tarde (15:00–18:00); boletín KMA de las 08:10: nieve nueva más espesa del '
+          '25 al 27 de diciembre a las 08:00 Sajebi 28,8 cm, Samgakbong 27,9, Pyoseon 9,9, Hannam 9,0; nieve hasta '
+          'el amanecer del 28 en la zona alta']),
         ('Meteorología aeroportuaria KAC',
          ['{src_short}',
           'Korea Airports Corporation (amo.go.kr)',
           'http://amo.go.kr/weather/airport.do?icaoCode=RKPC',
-          'tiempo en el aeropuerto de Jeju a las 03:19 y 04:00 KST — nieve, viento de 19–22 nudos, visibilidad 3.000 '
-          'm, techo 1.200–1.500 pies; avisos de viento fuerte y de cizalladura de 12:00 del 25 de diciembre a 08:00 '
-          'del 27 de diciembre; panel del aeropuerto 02:03: sin cancelaciones ni retrasos previstos, 213 salidas y '
-          '212 llegadas restantes'])]}
+          'tiempo en el aeropuerto de Jeju a las 09:00 KST — aguanieve, 3,4 °C, NW 13 nudos, visibilidad 10 km+, '
+          'techo 2.500 pies; aviso de viento fuerte hasta las 15:00 y de cizalladura en ambos sentidos hasta las '
+          '19:00 (desde las 12:00 del 25 de diciembre); Newsis 08:07: 26 vuelos nacionales cancelados, pista '
+          'normal; Financial News 08:48: 2 salidas internacionales canceladas (Hangzhou, Ningbo), 3 llegadas '
+          'retrasadas; 28 ferrys de tres rutas del sur suspendidos a las 08:26; carretera 1100, 5·16 y 1.ª de '
+          'Sanrok cerradas y los siete senderos del Hallasan cerrados'])]}
 for _lang, _rows in JEJU_SRC.items():
     DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
 
