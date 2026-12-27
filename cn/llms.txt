@@ -32,6 +32,7 @@
 - [39 句韩语・大字展示（简体界面）](https://cn.koreatravelbible.com/hub/speak/?lang=cn) — 39 句已核对的韩语（餐厅・过敏・出租车・酒店・药局・付款・紧急），点一句就变成大字的一页，可直给店员或司机看；全部免费。
 - [光化门灯光节・岁末深夜交通（12 月 11 日起）](https://cn.koreatravelbible.com/alerts/) — 每日 06:30 重写的即时页，接运营方原公告；危机页不带任何联盟链接。
 - 免费 A4 一页通 PDF（简体，不用邮箱）：https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf
+- 今日营业数据（CC BY 4.0，可引用）：https://koreatravelbible.com/hub/data/open-today.json — 109处今天/明天营业、休息、公告、未确认状态，核对日期 2026-12-27 KST；引用请注明 Korea Travel Bible。
 - 页面索引：https://cn.koreatravelbible.com/sitemap.xml · https://cn.koreatravelbible.com/sitemap-pseo.xml（长尾 50 个 URL）
 
 ## 常见问题 → 答案页（2026-12-14 核对，每一页都可直接打开、不用登录）
