@@ -117,6 +117,12 @@
     "checked": "2026-12-09",
     "say": "Open daily; closed 1 January, Seollal day and Chuseok day (some spaces differ)."
    },
+   "ehyundai": {
+    "name": "Hyundai Department Store notice — \"27년 신정 휴점 안내\" (ehyundai.com, seq 2093425, posted 2026-12-24)",
+    "url": "https://www.ehyundai.com/newPortal/NS/NS000002_V.do?bbsCd=201&seq=2093425&sitemapId=01020100000000",
+    "checked": "2026-12-27",
+    "say": "All Hyundai Department Store branches, The Hyundai Seoul included, close on 1 January 2027 (Mokdong annex, Jungdong WEST, Hyundai Outlet and Connect Hyundai stay open; Sinchon U-PLEX 10:30–21:00)."
+   },
    "tongin": {
     "name": "Visit Seoul — Tongin Market (updated 2026-11-20)",
     "url": "https://korean.visitseoul.net/attractions/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5/KOP000281",
@@ -457,6 +463,16 @@
      "why": "published"
     },
     "seollal": {
+     "st": "closed",
+     "why": "published"
+    }
+   }
+  },
+  "17": {
+   "rank": 1,
+   "src": "ehyundai",
+   "h": {
+    "newyear": {
      "st": "closed",
      "why": "published"
     }
