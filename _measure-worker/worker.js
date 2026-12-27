@@ -42,6 +42,50 @@ function uaFamily(ua) {
   else if (/Safari\//.test(ua)) fam = 'safari';
   return fam + '/' + dev;
 }
+/* 841 §4 anonymous one-tap field report pilot (2026-12-27).
+ * POST /__ktb/report {spot, answer, date} -> D1 spot_reports.
+ * Stores only date_kst, spot_no, answer, created_at: no IP, UA, cookie,
+ * hash or referrer. Rate limit is isolate memory only (never stored).
+ * Submissions accepted only 2026-12-31..2027-01-02 KST for 2027-01-01. */
+const REPORT_PILOT = new Set([14, 61, 67, 13, 66, 2, 10, 17, 9, 8]);
+const REPORT_ANSWERS = new Set(['open', 'closed', 'different']);
+const reportHits = new Map(); // ip -> [timestamps], memory only, not stored
+function reportRateLimited(ip) {
+  const now = Date.now();
+  const arr = (reportHits.get(ip) || []).filter((t) => now - t < 60000);
+  arr.push(now);
+  reportHits.set(ip, arr);
+  if (reportHits.size > 5000) reportHits.clear();
+  return arr.length > 20;
+}
+async function handleReport(request, env) {
+  const json = (obj, status) => new Response(JSON.stringify(obj),
+    { status, headers: { ...CORS, 'Content-Type': 'application/json' } });
+  if (request.method !== 'POST') return json({ ok: false }, 400);
+  if (!/application\/json/.test(request.headers.get('content-type') || ''))
+    return json({ ok: false }, 400);
+  const raw = await request.text();
+  if (raw.length > 200) return json({ ok: false }, 400);
+  let body;
+  try { body = JSON.parse(raw); } catch { return json({ ok: false }, 400); }
+  const kst = kstParts(new Date());
+  if (body.date !== '2027-01-01' || kst.date < '2026-12-31' || kst.date > '2027-01-02')
+    return json({ ok: false }, 400);
+  if (!REPORT_PILOT.has(body.spot) || !REPORT_ANSWERS.has(body.answer))
+    return json({ ok: false }, 400);
+  if (reportRateLimited(request.headers.get('cf-connecting-ip') || ''))
+    return json({ ok: false }, 429);
+  await env.DB.prepare(
+    `CREATE TABLE IF NOT EXISTS spot_reports (
+       id INTEGER PRIMARY KEY AUTOINCREMENT,
+       date_kst TEXT NOT NULL, spot_no INTEGER NOT NULL,
+       answer TEXT NOT NULL, created_at TEXT NOT NULL)`).run();
+  await env.DB.prepare(
+    `INSERT INTO spot_reports (date_kst, spot_no, answer, created_at)
+     VALUES (?, ?, ?, ?)`).bind(body.date, body.spot, body.answer, kst.ts).run();
+  return json({ ok: true }, 200);
+}
+
 const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'POST, OPTIONS',
@@ -54,6 +98,7 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === '/__ktb/health') return new Response('ok', { headers: CORS });
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
+    if (url.pathname === '/__ktb/report') return handleReport(request, env);
     if (url.pathname !== '/__ktb/e' || request.method !== 'POST')
       return new Response('not found', { status: 404, headers: CORS });
 
