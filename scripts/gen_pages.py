@@ -2295,6 +2295,9 @@ def ds_card(lang, s, t, d, extra_tag="", shut=False, why_html="", show_min=False
 
 
 def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=None):
+    if path == "/near/jeju/seogwipo-jungmun/":  # 841 §1-3 Jungmun-first order
+        _ord = {no: i for i, no in enumerate(SEOGWIPO_ORDER)}
+        spots = sorted(spots, key=lambda s: _ord.get(int(s["no"]), 99))
     n = len(spots)
     d = data["meta"].get("verifiedDate", "")
     t = STR[lang]
@@ -2388,7 +2391,9 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
     # (a mainland browser must not parse or fetch a single script), so JSON-LD is
     # limited to the four hosts that can render it.
     ld = ""
-    if lang != "cn":
+    # 841: cn Jeju pages carry JSON-LD too (inline data block, no external
+    # script, no Google host — cn. google-zero is about fetched resources).
+    if lang != "cn" or path.startswith("/near/jeju/"):
         ld = ('<script type="application/ld+json">%s</script>'
               % json.dumps({
                   "@context": "https://schema.org", "@type": "ItemList",
@@ -2471,6 +2476,16 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
             % (E(CITY[lang][p["c"]]), E(DS_T[lang]["checked"].format(d=d)), E(head),
                ds_stats(lang, n, n_solo), E(lead), kml_line))
     stay_html = agoda_near_card(lang, path, short_label(fill["g"])) if k == "area" else ""
+    if path in ("/near/jeju/seogwipo-jungmun/", "/near/jeju/jeju-city/"):
+        hero = hero + jeju_alert_card(lang, d)  # 841 §1-2 data-driven, may be ""
+    if path == "/near/jeju/seogwipo-jungmun/":  # 841 §1-3 Jungmun stay links first
+        _links = " · ".join('<a href="%s">%s</a>' % (E(BASE[lang] + p), E(x)) for p, x in [
+            ("/near/jeju/jeju-city/food/", CAT_SHORT[lang]["food"]),
+            ("/near/jeju/night/", AREACOPY[lang]["nightq"]),
+            ("/near/jeju/rainy-day/", AREACOPY[lang]["rainq"]),
+            ("/near/jeju/solo-dining/", AREACOPY[lang]["soloq"]),
+            ("/near/jeju/", JEJU_HUB[lang]["h1"])])
+        prose_html = ('<div class="ds-prose"><p>%s</p></div>' % _links) + prose_html
     return ds_shell(lang, path, title, desc, url, alts, og, ld, hero,
                     feed_html, prose_html, idx_lbl=ac["idx"], stay=stay_html)
 
@@ -2529,6 +2544,182 @@ IDXCOPY = {
 }
 
 
+
+# ---------------------------------------------------------------------------
+# 841 (2026-12-27): Jeju city hub /near/jeju/ (was 404) + data-driven Jeju
+# alert card. Alert copy comes only from hub/data/today-alerts.json entries
+# whose id starts with "jeju-" and whose from/to window covers the verified
+# date; no active entry -> no card (nothing hard-coded here).
+# ---------------------------------------------------------------------------
+ALERTS_PATH = os.path.join(HERE, "..", "hub", "data", "today-alerts.json")
+SEOGWIPO_ORDER = [32, 31, 100, 99, 36, 35]  # Jungmun first (841 §1-3)
+
+def jeju_alert_card(lang, d):
+    try:
+        alerts = json.load(open(ALERTS_PATH, encoding="utf-8")).get("alerts") or []
+    except (OSError, ValueError):
+        return ""
+    for a in alerts:
+        if not str(a.get("id", "")).startswith("jeju-"):
+            continue
+        if not (str(a.get("from", "")) <= d <= str(a.get("to", ""))):
+            continue
+        brief = (a.get("brief") or {}).get(lang) or (a.get("title") or {}).get(lang) or ""
+        text = (a.get("text") or {}).get(lang) or ""
+        link_text = (a.get("linkText") or {}).get(lang) or brief
+        # same-host alerts page (cn. stays on cn. host)
+        href = {"en": ORIGIN + "/alerts/", "ja": ORIGIN + "/ja/alerts/",
+                "tw": ORIGIN + "/tw/alerts/", "cn": CN_HOST + "/alerts/",
+                "es": ORIGIN + "/es/alerts/"}[lang]
+        return ('<section class="ds-prose" aria-label="Jeju alert">'
+                '<p class="ds-note"><b>%s</b></p><p>%s</p>'
+                '<p><a href="%s">%s</a></p></section>'
+                % (E(brief), E(text), E(href), E(link_text)))
+    return ""
+
+JEJU_HUB = {
+ "en": dict(h1="What to see in Jeju: 23 checked places",
+   title="What to see in Jeju: 23 checked places",
+   desc="23 checked places in Jeju, Seogwipo & Jungmun first, re-checked on {d}: duty free, Osulloc, Cheonjiyeon, Olle Market, Seongsan. Hours and prices free.",
+   lead="Start with Seogwipo & Jungmun in the south — duty free, tea fields, a waterfall and the market — then Jeju City, the east coast and Aewol. All 23 were checked on {d}; hours, prices and map links are free, no account.",
+   food="Jeju food & cafes", hol="Jeju on public holidays",
+   q1="What should I see first in Jeju?",
+   a1="Seogwipo & Jungmun first: Jungmun Duty Free & Sanbangsan Springs, Osulloc Tea Museum, Cheonjiyeon Waterfall, Seogwipo Maeil Olle Market, Seopjikoji and Seongsan Ilchulbong — 6 of the 23 checked places, checked {d}.",
+   q2="How many checked places are there in Jeju?",
+   a2="23: Seogwipo & Jungmun 6, Jeju City 8, East Jeju 8 and Aewol 1, each re-checked on {d}."),
+ "ja": dict(h1="済州で何を見る？確認済み23か所",
+   title="済州で何を見る？確認済み23か所",
+   desc="済州の確認済み23か所、西帰浦・中文を先頭に{d}照合。免税店・オソルロク・天地淵・オルレ市場・城山日出峰。時間・料金は無料。",
+   lead="まずは南の西帰浦・中文（免税店・茶畑・滝・市場）から。次に済州市内、東部、涯月へ。23か所すべて{d}に照合済みで、時間・料金・地図は無料、アカウント不要です。",
+   food="済州グルメ・カフェ", hol="祝日の済州",
+   q1="済州でまず見るべきは？",
+   a1="西帰浦・中文の6か所が先です：中文免税店＆山房山炭酸温泉、オソルロク茶博物館、天地淵瀑布、西帰浦毎日オルレ市場、渉地可支、城山日出峰（{d}照合）。",
+   q2="済州の確認済みスポットは何か所？",
+   a2="23か所です：西帰浦・中文6、済州市内8、済州東部8、涯月1。すべて{d}に照合しています。"),
+ "tw": dict(h1="濟州有什麼可去？23處已查證",
+   title="濟州有什麼可去？23處已查證",
+   desc="濟州已查證23處，西歸浦・中文優先，於{d}查證：免稅店、Osulloc、天地淵、偶來市場、城山日出峰。時間與價格免費。",
+   lead="先從南邊的西歸浦・中文開始——免稅店、茶園、瀑布與市場，再走濟州市、東部與涯月。23處全部於{d}查證，時間、價格與地圖連結免費，不用帳號。",
+   food="濟州美食・咖啡", hol="國定假日的濟州",
+   q1="濟州先去哪裡？",
+   a1="先去西歸浦・中文6處：中文內國人免稅店與山房山碳酸溫泉、Osulloc 茶園博物館、天地淵瀑布、西歸浦每日偶來市場、涉地可支、城山日出峰（{d}查證）。",
+   q2="濟州已查證地點有幾處？",
+   a2="23處：西歸浦・中文6處、濟州市8處、濟州東部8處、涯月1處，全部於{d}查證。"),
+ "cn": dict(h1="济州有什么可去？23处已核实",
+   title="济州有什么可去？23处已核实",
+   desc="济州已核实23处，西归浦・中文优先，于{d}核实：中文免税店、Osulloc、天地渊、偶来市场、城山日出峰。时间与价格免费。",
+   lead="先从南边的西归浦・中文开始——中文 内国人免税店、茶园、瀑布与市场，再走济州市、东部与涯月。23处全部于{d}核实，时间、价格与地图链接免费，不用账号。",
+   food="济州美食・咖啡", hol="休息日的济州",
+   q1="济州先去哪里？",
+   a1="先去西归浦・中文6处：中文 内国人免税店 & 山房山碳酸温泉、Osulloc 茶园博物馆、天地渊瀑布、西归浦 每日偶来市场、涉地可支、城山日出峰（{d}核实）。",
+   q2="济州已核实地点有几处？",
+   a2="23处：西归浦・中文6处、济州市8处、济州东部8处、涯月1处，全部于{d}核实。"),
+ "es": dict(h1="Qué ver en Jeju: 23 lugares comprobados",
+   title="Qué ver en Jeju: 23 lugares comprobados",
+   desc="23 lugares comprobados en Jeju, Seogwipo y Jungmun primero, revisados el {d}: duty free, Osulloc, Cheonjiyeon, mercado Olle y Seongsan. Gratis.",
+   lead="Empieza por Seogwipo y Jungmun, en el sur — duty free, campos de té, una cascada y el mercado — y sigue por la ciudad de Jeju, la costa este y Aewol. Los 23 se comprobaron el {d}; horarios, precios y mapas son gratis, sin cuenta.",
+   food="Comida y cafés de Jeju", hol="Jeju en festivos",
+   q1="¿Qué ver primero en Jeju?",
+   a1="Seogwipo y Jungmun primero: Jungmun Duty Free y Sanbangsan Springs, Osulloc Tea Museum, Cheonjiyeon, el mercado Maeil Olle, Seopjikoji y Seongsan Ilchulbong — 6 de los 23 lugares, comprobados el {d}.",
+   q2="¿Cuántos lugares comprobados hay en Jeju?",
+   a2="23: Seogwipo y Jungmun 6, ciudad de Jeju 8, este de Jeju 8 y Aewol 1, comprobados el {d}."),
+}
+
+def jeju_hub_page(lang, data):
+    t = JEJU_HUB[lang]
+    d = data["meta"].get("verifiedDate", "")
+    path = "/near/jeju/"
+    url = BASE[lang] + path
+    by_no = {int(s["no"]): s for s in data["spots"]}
+    groups = [("Seogwipo & Jungmun", [by_no[n] for n in SEOGWIPO_ORDER if n in by_no]),
+              ("Jeju City", [s for s in data["spots"] if s["grp"] == "Jeju City"]),
+              ("East Jeju", [s for s in data["spots"] if s["grp"] == "East Jeju"]),
+              ("Aewol", [s for s in data["spots"] if s["grp"] == "Aewol"])]
+    all_spots = [s for _g, L in groups for s in L]
+    n = len(all_spots)
+    title = fit_title([t["title"] + "｜" + BRAND[lang], t["title"]])
+    desc = t["desc"].format(d=d)
+    alts = "".join('<link rel="alternate" hreflang="%s" href="%s%s">'
+                   % (HREFLANG[l], BASE[l], path) for l in LANGS)
+    alts += '<link rel="alternate" hreflang="x-default" href="%s%s">' % (BASE["en"], path)
+    og = ('<meta property="og:type" content="article">'
+          '<meta property="og:title" content="%s">'
+          '<meta property="og:description" content="%s">'
+          '<meta property="og:url" content="%s">'
+          '<meta property="og:site_name" content="%s">'
+          '<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-%s-1200x630.png">'
+          % (E(title), E(desc), E(url), E(BRAND[lang]), lang))
+    qa = [(t["q1"], t["a1"].format(d=d)), (t["q2"], t["a2"].format(d=d))]
+    ld = ('<script type="application/ld+json">%s</script>' % json.dumps({
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "WebPage", "name": t["h1"], "url": url,
+             "dateModified": d, "inLanguage": HREFLANG[lang]},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": BRAND[lang], "item": HOME[lang]},
+                {"@type": "ListItem", "position": 2, "name": STR_EXTRA[lang]["near"],
+                 "item": BASE[lang] + "/near/"},
+                {"@type": "ListItem", "position": 3, "name": t["h1"], "item": url}]},
+            {"@type": "ItemList", "name": t["h1"], "url": url, "dateModified": d,
+             "numberOfItems": n,
+             "itemListElement": [
+                 {"@type": "ListItem", "position": i + 1,
+                  "item": {"@type": "Place",
+                           "name": s.get(NAMEKEY[lang]) or s["en"],
+                           "address": s.get(ADDRKEY[lang]) or s["addr"],
+                           "geo": {"@type": "GeoCoordinates",
+                                   "latitude": s["lat"], "longitude": s["lng"]}}}
+                 for i, s in enumerate(all_spots)]},
+            {"@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q,
+                 "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]},
+        ]}, ensure_ascii=False))
+    feed_parts, n_solo = [], 0
+    area_slug = {"Seogwipo & Jungmun": "seogwipo-jungmun", "Jeju City": "jeju-city",
+                 "East Jeju": "east-jeju"}
+    for g, L in groups:
+        cards = []
+        for s in L:
+            c, solo = ds_card(lang, s, STR[lang], d)
+            cards.append(c); n_solo += solo
+        lbl = grp_label(data, lang, g)
+        more = ('<p><a href="%s">%s</a></p>' % (E(BASE[lang] + "/near/jeju/" + area_slug[g] + "/"), E(lbl))
+                if g in area_slug else "")
+        feed_parts.append(
+            '<section class="ktb-ds-feed"><div class="ds-feed-h"><div><h2>%s · %d</h2></div></div>'
+            '<div class="ds-grid" data-ds-grid>%s</div>%s</section>'
+            % (E(lbl), len(L), "".join(cards), more))
+    food_links = " · ".join('<a href="%s">%s</a>' % (E(BASE[lang] + p), E(x)) for p, x in [
+        ("/near/jeju/jeju-city/food/", grp_label(data, lang, "Jeju City") + " · " + CAT_SHORT[lang]["food"]),
+        ("/near/jeju/seogwipo-jungmun/culture/", grp_label(data, lang, "Seogwipo & Jungmun") + " · " + CAT_SHORT[lang]["culture"]),
+        ("/near/jeju/night/", AREACOPY[lang]["nightq"]),
+        ("/near/jeju/rainy-day/", AREACOPY[lang]["rainq"]),
+        ("/near/jeju/solo-dining/", AREACOPY[lang]["soloq"])])
+    hol_links = " · ".join('<a href="%s">%s</a>' % (E(BASE[lang] + p), E(x)) for p, x in [
+        ("/near/jeju/jeju-open-new-years-day/", HOLNAME[lang]["newyear"]),
+        ("/near/jeju/jeju-open-seollal/", HOLNAME[lang]["seollal"]),
+        ("/near/jeju/jeju-open-christmas/", HOLNAME[lang]["christmas"])])
+    alerts_href = {"en": ORIGIN + "/alerts/", "ja": ORIGIN + "/ja/alerts/",
+                   "tw": ORIGIN + "/tw/alerts/", "cn": CN_HOST + "/alerts/",
+                   "es": ORIGIN + "/es/alerts/"}[lang]
+    prose = ('<div class="ds-prose"><section class="br"><h2>%s</h2><p>%s</p></section>'
+             '<section class="br"><h2>%s</h2><p>%s · <a href="%s">%s</a></p></section>'
+             '<section class="qa"><h2>%s</h2><dl>%s</dl></section></div>'
+             % (E(t["food"]), food_links, E(t["hol"]), hol_links, E(alerts_href),
+                E(CITY[lang]["Jeju"] + " alerts" if lang == "en" else CITY[lang]["Jeju"]),
+                E(AREACOPY[lang]["faq_h"]),
+                "".join("<dt>%s</dt><dd>%s</dd>" % (E(q), E(a)) for q, a in qa)))
+    hero = ('<header class="ds-hero"><span class="ds-hero-k">%s &#183; %s</span>'
+            '<h1 class="ds-hero-h">%s</h1>%s<p class="ds-hero-sub">%s</p>'
+            '<a class="ds-kml" href="%s" download="Korea_Local_Guide_Spots_109.kml">'
+            '<i aria-hidden="true">\U0001F5FA\uFE0F</i><span>%s</span></a></header>'
+            % (E(CITY[lang]["Jeju"]), E(DS_T[lang]["checked"].format(d=d)), E(t["h1"]),
+               ds_stats(lang, n, n_solo), E(t["lead"].format(d=d)), E(KML_URL),
+               E(DS_T[lang]["kml"])))
+    return ds_shell(lang, path, title, desc, url, alts, og, ld,
+                    hero + jeju_alert_card(lang, d), "".join(feed_parts), prose,
+                    idx_lbl=AREACOPY[lang]["idx"])
+
 def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
     """The /near/ index: every list in this language, one click from the home page.
 
@@ -2555,7 +2746,7 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
 
     secs = []
     top_hol, top_clos = [], []
-    for c in ("Seoul", "Busan", "Jeju"):
+    for c in ("Jeju", "Seoul", "Busan"):  # 841: Jeju first
         area, areacat, rain, night, solo, early, hols, clos = [], [], None, None, None, None, [], []
         for path, (kind, params, L) in sorted(defs.items()):
             if params.get("c") != c:
@@ -2586,6 +2777,9 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
         clos.sort(key=lambda x: x[1])
         rows = "".join('<li><a href="%s">%s</a> <span class="n">· %d</span></li>'
                        % (E(BASE[lang] + p), E(lbl), n) for p, lbl, n in area)
+        if c == "Jeju":  # 841: city hub first inside the Jeju block
+            rows = ('<li><a href="%s">%s</a> <span class="n">· 23</span></li>'
+                    % (E(BASE[lang] + "/near/jeju/"), E(JEJU_HUB[lang]["h1"]))) + rows
         if c == "Seoul":
             # 2092 A안: 시즌 3유형 + 휴무 5유형을 인덱스 최상단에 먼저 둔다
             # (GSC 미관측 유형이라 내부 순환의 입구를 위로 올린다).
@@ -2796,6 +2990,25 @@ def main():
             if old != html_out:
                 open(fp, "w", encoding="utf-8").write(html_out)
                 written.append(rel)
+
+    # 841: /near/jeju/ city hub, five languages (cn. host for Simplified).
+    for lang in LANGS:
+        fp = os.path.join(out_root, LANGDIR[lang], "near", "jeju", "index.html")
+        rel = os.path.relpath(fp, out_root).replace(os.sep, "/")
+        produced.add(rel)
+        html_out = jeju_hub_page(lang, data)
+        per_lang[lang] += 1
+        urls.append((BASE[lang] + "/near/jeju/",
+                     [(HREFLANG[l], BASE[l] + "/near/jeju/") for l in LANGS]
+                     + [("x-default", BASE["en"] + "/near/jeju/")]))
+        if a.dry_run:
+            written.append(rel)
+            continue
+        os.makedirs(os.path.dirname(fp), exist_ok=True)
+        old = open(fp, encoding="utf-8").read() if os.path.exists(fp) else None
+        if old != html_out:
+            open(fp, "w", encoding="utf-8").write(html_out)
+            written.append(rel)
 
     # /near/ index per language: the page that gives every list above one inlink
     # and gives a reader a way in by city, by category, by weather and by date.

@@ -2378,6 +2378,50 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/near/seoul/seoul-open-seollal/"/>
   </url>
   <url>
+    <loc>https://koreatravelbible.com/near/jeju/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/near/jeju/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/ja/near/jeju/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/near/jeju/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/tw/near/jeju/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/near/jeju/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/es/near/jeju/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/near/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/near/jeju/"/>
+  </url>
+  <url>
     <loc>https://koreatravelbible.com/near/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
