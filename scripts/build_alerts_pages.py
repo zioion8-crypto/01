@@ -295,6 +295,14 @@ Seogwipo east, Seogwipo south). JEJU_NOTICES leads with the 14:00 lift, its sour
 refreshed (JEJU_SRC), the airport observation is refreshed to 14:00 (rain, 4.2 °C), and the
 day copy's Jeju sentences carry the lift.
 
+At 15:35 the 13:30 KST delay and cancellation counts passed the two-hour TTL and were
+withdrawn from the airport block (the third bring-down rule): AIRPORT_LIVE and AIRPORT_SRC now
+carry the expired notice, the official airport links (airport.kr / airport.co.kr), the fresh
+aerodrome observations read 15:00–15:30 KST (Incheon snow −3.1 °C, Gimhae clear 2.0 °C, Jeju
+sleet 3.3 °C), the forecast caution windows (Incheon 15:00–16:00, 17:00–19:00, 20:00–01:00 and
+02:00–05:00; Jeju windshear and strong-wind warnings to 19:00) and no live flight-board counts.
+The nowboarding.kr source rows are removed.
+
     python3 scripts/build_alerts_pages.py            # write the five pages + feed + redirect
     python3 scripts/build_alerts_pages.py --check    # verify the files on disk, write nothing
     python3 scripts/build_alerts_pages.py --check-fresh  # exit 3 if the page is not stamped today
@@ -3160,59 +3168,61 @@ for _lang, _rows in METRO_SRC.items():
     DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
 
 
-# ---------------------------------------------------------------- 2026-12-27 13:30
-# Live airport status — Incheon (ICN/RKSI), Gimhae (PUS/RKPK) and Jeju (CJU/RKPC).
-# Aerodrome weather read 13:28–13:30 KST on 27 December 2026 (RKSI 13:30, RKPK
-# 13:00, RKPC 13:26) with the same agency's short-term aerodrome forecast; live
-# Incheon delay/cancellation counts from nowboarding.kr's board (departures 13:29,
-# arrivals 13:30). That tracker has no board for Gimhae or Jeju — its airport pages
-# give today's confirmed flights only, so no delay or cancellation count is stated
-# for them. Refresh or delete when the snow, wind and windshear windows pass.
+# ---------------------------------------------------------------- 2026-12-27 15:35
+# Airport status — Incheon (ICN/RKSI), Gimhae (PUS/RKPK) and Jeju (CJU/RKPC).
+# The 13:29–13:30 KST delay/cancellation counts (nowboarding.kr) passed the
+# two-hour TTL at 15:30 KST and were withdrawn: the block now carries only the
+# expiry notice, the official airport links (airport.kr / airport.co.kr), the
+# fresh aerodrome observations read 15:00–15:30 KST (RKSI 15:30, RKPK 15:00,
+# RKPC 15:29, amo.kma.go.kr) and the forecast caution windows (Incheon
+# 15:00–16:00, 17:00–19:00, 20:00–01:00, 02:00–05:00; Jeju windshear and
+# strong-wind warnings to 19:00, sleet/rain to 22:00). No delay or cancellation
+# count is stated without a live source. Refresh or delete when the windows pass.
 AIRPORT_LIVE = {
- 'en': ('Live airport status at 13:30 KST — Incheon (ICN), Gimhae (PUS) and Jeju (CJU): snow and delays at Incheon, rain and wind at Jeju',
+ 'en': ('Airport status — Incheon (ICN), Gimhae (PUS) and Jeju (CJU): the 13:30 KST delay and cancellation counts have expired',
         [
-         ('Incheon ICN (RKSI) — snow, −3.9 °C, 260 of 585 departures delayed',
-          'Observed 13:30 KST: snow, −3.9 °C (feels −10.3 °C), wind S 11 kt, visibility 3,500 m, ceiling 1,700 ft; no airport warning in effect. Live board 13:29–13:30: departures 585 — 260 delayed, 3 cancelled; arrivals 589 — 125 delayed, 1 cancelled (nowboarding.kr, Korean public data). Caution windows in the airport forecast: 15:00–16:00 snow, visibility 1,600 m, ceiling 800 ft, crosswind R 12 kt; 17:00–19:00 snow, visibility 3,500 m, ceiling 1,200 ft; 20:00–01:00 wind 260° 15 kt, gusts 25 kt, crosswind R 14 kt, with snow 21:00–22:00 at 4,000 m visibility; 02:00–05:00 on 28 December snow, visibility 2,500 m, ceiling 1,200 ft. A heavy snow advisory covers Incheon Yeongjong (the airport area) from 13:00 (KMA 12-305), and KMA’s short-term outlook has 2–7 cm for Seoul·Incheon·Gyeonggi to 28 December, with 1–3 cm an hour possible 15:00–18:00 and 03:00–06:00. Check your airline and Incheon Airport’s official channel before you leave.'),
-         ('Gimhae PUS (RKPK) — clear, 1.0 °C, no delay count published',
-          'Observed 13:00 KST: clear, 1.0 °C (feels −2.4 °C), wind WNW 7 kt, visibility over 10 km, no ceiling reported; no airport warning in effect. The airport forecast to tonight and 28 December is clear to mostly cloudy with no rain or snow — wind 270° 10 kt now, easing to 6 kt overnight, visibility over 10 km and ceiling 3,000 ft — so there is no caution window. nowboarding.kr publishes no delay or cancellation count for Gimhae; its airport page listed 184 departures and 180 arrivals for today at 13:31 KST. Check your airline and Gimhae Airport’s official channel before you leave.'),
-         ('Jeju CJU (RKPC) — rain, 2.8 °C, strong-wind warning to 15:00 and windshear to 19:00',
-          'Observed 13:26 KST: rain, 2.8 °C (feels −2.9 °C), wind WNW 15 kt, visibility 4,000 m, ceiling 600 ft, daily precipitation 0.4 mm. Airport warnings in effect: strong wind to 15:00 and take-off and landing windshear warnings to 19:00 (both from 25 December 12:00). Airport forecast: 14:00 rain, wind 310° 18 kt gusting 35 kt temporarily, visibility 3,500 m, ceiling 1,000 ft, crosswind L 16 kt; 15:00–16:00 sleet; 17:00–23:00 rain, wind 300° 15 kt gusting 25 kt, visibility 6,000 m; from 00:00 on 28 December mostly cloudy with visibility over 10 km. nowboarding.kr publishes no delay or cancellation count for Jeju; its airport page listed 273 departures and 265 arrivals for today at 13:32 KST. Check your airline and Jeju Airport’s official channel before you leave.'),
+         ('Incheon ICN (RKSI) — 13:30 KST counts expired; snow and low visibility in the forecast',
+          'Delay and cancellation counts from 13:30 KST have expired — check live flight boards directly on Incheon Airport (airport.kr). Observed 15:30 KST: snow, −3.1 °C (feels −8.7 °C), wind SSE 10 kt, visibility 2,000 m, ceiling 700 ft. Forecast caution windows: 15:00–16:00 snow, visibility 1,600 m, ceiling 800 ft, crosswind R 12 kt (temporarily variable); 17:00–19:00 snow, visibility 3,500 m, ceiling 1,200 ft; 20:00–01:00 wind 260° 15 kt, gusts 25 kt, crosswind R 14 kt, with snow 21:00–22:00 at 4,000 m visibility; 02:00–05:00 on 28 December snow, visibility 2,500 m, ceiling 1,200 ft. A heavy snow advisory covers Incheon Yeongjong (the airport area) from 13:00 (KMA 12-305). Check your airline and Incheon Airport’s official channel before you leave.'),
+         ('Gimhae PUS (RKPK) — no live delay count published; clear, no caution window',
+          'No live delay or cancellation count is published for Gimhae — check live flight boards directly on Gimhae Airport (airport.co.kr). Observed 15:00 KST: clear, 2.0 °C (feels 2.2 °C), wind W 2 kt, visibility over 10 km. The airport forecast to tonight and 28 December is clear to mostly cloudy with no rain or snow, so there is no caution window. Check your airline and Gimhae Airport’s official channel before you leave.'),
+         ('Jeju CJU (RKPC) — 13:30 KST counts expired; wind and windshear warnings to 19:00',
+          'Delay and cancellation counts from 13:30 KST have expired — check live flight boards directly on Jeju Airport (airport.co.kr). Observed 15:29 KST: sleet, 3.3 °C (feels −0.4 °C), wind NW 13 kt, visibility 4,000 m, ceiling 1,500 ft, 0.9 mm precipitation today. Airport warnings in effect to 19:00: take-off and landing windshear (from 25 December 12:00) and strong wind (from 15:19). Airport forecast: 16:00–18:00 sleet, wind 290° 17 kt, visibility 6,000 m, ceiling 1,500 ft; 19:00–22:00 rain, wind 280° 15 kt, visibility over 10 km; mostly cloudy from 23:00. Check your airline and Jeju Airport’s official channel before you leave.'),
         ]),
- 'ja': ('3空港の運航状況（13:30 KST）— 仁川（ICN）・金海（PUS）・済州（CJU）：仁川は雪と遅延、済州は雨と強風',
+ 'ja': ('3空港の運航状況 — 仁川（ICN）・金海（PUS）・済州（CJU）：13:30 KSTの遅延・欠航便数は期限切れ',
         [
-         ('仁川 ICN（RKSI）— 雪、−3.9℃、出発585便中260便が遅延',
-          '13:30 KST観測：雪、−3.9℃（体感−10.3℃）、南の風11ノット、視程3,500m、雲底1,700フィート、空港特報の発効なし。13:29〜13:30の運航状況：出発585便のうち遅延260便・欠航3便、到着589便のうち遅延125便・欠航1便（nowboarding.kr、韓国の公共データ）。空港予報の注意時間帯：15:00〜16:00 雪・視程1,600m・雲底800フィート・右横風12ノット／17:00〜19:00 雪・視程3,500m・雲底1,200フィート／20:00〜01:00 風260°15ノット（突風25ノット）・右横風14ノット、21:00〜22:00は雪で視程4,000m／28日02:00〜05:00 雪・視程2,500m・雲底1,200フィート。仁川永宗（仁川国際空港一帯）に13:00から大雪注意報（KMA第12-305号）。気象庁の短期展望は27〜28日のソウル・仁川・京畿道の降雪を2〜7cmとし、15:00〜18:00と03:00〜06:00に1時間1〜3cmの雪のおそれがあるとしています。出発前に航空会社と仁川国際空港の公式発表を確認してください。'),
-         ('金海 PUS（RKPK）— 晴れ、1.0℃、遅延の集計なし',
-          '13:00 KST観測：晴れ、1.0℃（体感−2.4℃）、西北西の風7ノット、視程10km以上、雲底の報告なし、空港特報の発効なし。今夜から28日にかけての空港予報は晴れから曇りで雨雪はなく、風は270°10ノット（夜間は6ノットに弱まる）、視程10km以上、雲底3,000フィートで、注意時間帯はありません。nowboarding.krは金海の遅延・欠航便数を公表していません（空港ページの確認済み便数は13:31時点で出発184便・到着180便）。出発前に航空会社と金海国際空港の公式発表を確認してください。'),
-         ('済州 CJU（RKPC）— 雨、2.8℃、強風警報は15:00まで・ウインドシア警報は19:00まで',
-          '13:26 KST観測：雨、2.8℃（体感−2.9℃）、西北西の風15ノット、視程4,000m、雲底600フィート、日降水量0.4mm。空港特報：強風（25日12:00〜27日15:00）と離着陸双方向のウインドシア（25日12:00〜27日19:00）が発効中。空港予報：14:00は雨、風310°18ノット（突風35ノット・一時的）、視程3,500m、雲底1,000フィート、左横風16ノット／15:00〜16:00はみぞれ／17:00〜23:00は雨、風300°15ノット（突風25ノット）、視程6,000m／28日00:00以降は雲が多く視程10km以上。nowboarding.krは済州の遅延・欠航便数を公表していません（空港ページの確認済み便数は13:32時点で出発273便・到着265便）。出発前に航空会社と済州国際空港の公式発表を確認してください。'),
+         ('仁川 ICN（RKSI）— 13:30 KSTの便数は期限切れ・予報に雪と低視程',
+          '13:30 KSTの遅延・欠航便数は期限切れとなりました — 仁川国際空港の公式運航ボード（airport.kr）で直接確認してください。15:30 KST観測：雪、−3.1℃（体感−8.7℃）、南南東の風10ノット、視程2,000m、雲底700フィート。予報の注意時間帯：15:00〜16:00 雪・視程1,600m・雲底800フィート・右横風12ノット（一時的変動）／17:00〜19:00 雪・視程3,500m・雲底1,200フィート／20:00〜01:00 風260°15ノット（突風25ノット）・右横風14ノット、21:00〜22:00は雪で視程4,000m／28日02:00〜05:00 雪・視程2,500m・雲底1,200フィート。仁川永宗（仁川国際空港一帯）に13:00から大雪注意報（KMA第12-305号）。出発前に航空会社と仁川国際空港の公式発表を確認してください。'),
+         ('金海 PUS（RKPK）— 遅延便数の集計なし・晴れ、注意時間帯なし',
+          '金海の遅延・欠航便数の集計は公表されていません — 金海国際空港の公式運航ボード（airport.co.kr）で直接確認してください。15:00 KST観測：晴れ、2.0℃（体感2.2℃）、西の風2ノット、視程10km以上。今夜から28日にかけての空港予報は晴れから曇りで雨雪はなく、注意時間帯はありません。出発前に航空会社と金海国際空港の公式発表を確認してください。'),
+         ('済州 CJU（RKPC）— 13:30 KSTの便数は期限切れ・強風とウインドシアは19:00まで',
+          '13:30 KSTの遅延・欠航便数は期限切れとなりました — 済州国際空港の公式運航ボード（airport.co.kr）で直接確認してください。15:29 KST観測：みぞれ、3.3℃（体感−0.4℃）、北西の風13ノット、視程4,000m、雲底1,500フィート、本日の降水量0.9mm。空港特報は19:00まで発効中：離着陸双方向のウインドシア（25日12:00から）と強風（15:19から）。空港予報：16:00〜18:00 みぞれ・風290°17ノット・視程6,000m・雲底1,500フィート／19:00〜22:00 雨・風280°15ノット・視程10km以上／23:00以降は雲が多く。出発前に航空会社と済州国際空港の公式発表を確認してください。'),
         ]),
- 'tw': ('3 座機場即時運航狀況（13:30 KST）— 仁川（ICN）・金海（PUS）・濟州（CJU）：仁川下雪與延誤、濟州有雨與強風',
+ 'tw': ('3 座機場運航狀況 — 仁川（ICN）・金海（PUS）・濟州（CJU）：13:30 KST 的延誤・取消班次數已過期',
         [
-         ('仁川 ICN（RKSI）— 雪、−3.9°C、出發 585 班中 260 班延誤',
-          '13:30 KST 觀測：雪、−3.9°C（體感 −10.3°C）、南風 11 節、能見度 3,500 公尺、雲底 1,700 英尺，機場特報未生效。13:29〜13:30 運航統計：出發 585 班中延誤 260 班、取消 3 班；抵達 589 班中延誤 125 班、取消 1 班（nowboarding.kr，韓國公共資料）。機場預報的注意時段：15:00〜16:00 雪、能見度 1,600 公尺、雲底 800 英尺、右側風 12 節／17:00〜19:00 雪、能見度 3,500 公尺、雲底 1,200 英尺／20:00〜01:00 風 260° 15 節（陣風 25 節）、右側風 14 節，21:00〜22:00 下雪、能見度 4,000 公尺／28 日 02:00〜05:00 雪、能見度 2,500 公尺、雲底 1,200 英尺。仁川永宗（仁川國際機場一帶）自 13:00 起發布大雪注意報（KMA 第 12-305 號）。氣象廳短期展望預估 27〜28 日首爾・仁川・京畿道降雪 2〜7 公分，15:00〜18:00 與 03:00〜06:00 可能每小時下 1〜3 公分。出發前請先向航空公司與仁川國際機場官方管道確認。'),
-         ('金海 PUS（RKPK）— 晴朗、1.0°C、未公布延誤數',
-          '13:00 KST 觀測：晴朗、1.0°C（體感 −2.4°C）、西北西風 7 節、能見度 10 公里以上、無雲底回報，機場特報未生效。今晚至 28 日的機場預報為晴到多雲，無雨雪；風 270° 10 節（夜間減至 6 節），能見度 10 公里以上、雲底 3,000 英尺，沒有注意時段。nowboarding.kr 未公布金海的延誤・取消班次數（其機場頁面 13:31 時點列出的今日確認班次為出發 184 班、抵達 180 班）。出發前請先向航空公司與金海國際機場官方管道確認。'),
-         ('濟州 CJU（RKPC）— 雨、2.8°C、強風警報至 15:00・風切警報至 19:00',
-          '13:26 KST 觀測：雨、2.8°C（體感 −2.9°C）、西北西風 15 節、能見度 4,000 公尺、雲底 600 英尺、日降水量 0.4 公釐。機場特報生效中：強風（25 日 12:00〜27 日 15:00）、起飛與降落雙向風切（25 日 12:00〜27 日 19:00）。機場預報：14:00 雨，風 310° 18 節（陣風 35 節・暫時性），能見度 3,500 公尺、雲底 1,000 英尺、左側風 16 節／15:00〜16:00 雨夾雪／17:00〜23:00 雨，風 300° 15 節（陣風 25 節），能見度 6,000 公尺／28 日 00:00 起多雲、能見度 10 公里以上。nowboarding.kr 未公布濟州的延誤・取消班次數（其機場頁面 13:32 時點列出的今日確認班次為出發 273 班、抵達 265 班）。出發前請先向航空公司與濟州國際機場官方管道確認。'),
+         ('仁川 ICN（RKSI）— 13:30 KST 班次數已過期・預報有雪與低能見度',
+          '13:30 KST 的延誤・取消班次數已過期 — 請直接到仁川國際機場官方運航看板（airport.kr）確認。15:30 KST 觀測：雪、−3.1°C（體感 −8.7°C）、南南東風 10 節、能見度 2,000 公尺、雲底 700 英尺。預報注意時段：15:00〜16:00 雪・能見度 1,600 公尺・雲底 800 英尺・右側風 12 節（暫時性變動）／17:00〜19:00 雪・能見度 3,500 公尺・雲底 1,200 英尺／20:00〜01:00 風 260° 15 節（陣風 25 節）・右側風 14 節，21:00〜22:00 下雪、能見度 4,000 公尺／28 日 02:00〜05:00 雪・能見度 2,500 公尺・雲底 1,200 英尺。仁川永宗（仁川國際機場一帶）自 13:00 起發布大雪注意報（KMA 第 12-305 號）。出發前請先向航空公司與仁川國際機場官方管道確認。'),
+         ('金海 PUS（RKPK）— 未公布延誤數・晴朗，無注意時段',
+          '金海未公布延誤・取消班次數 — 請直接到金海國際機場官方運航看板（airport.co.kr）確認。15:00 KST 觀測：晴朗、2.0°C（體感 2.2°C）、西風 2 節、能見度 10 公里以上。今晚至 28 日的機場預報為晴到多雲、無雨雪，沒有注意時段。出發前請先向航空公司與金海國際機場官方管道確認。'),
+         ('濟州 CJU（RKPC）— 13:30 KST 班次數已過期・強風與風切警報至 19:00',
+          '13:30 KST 的延誤・取消班次數已過期 — 請直接到濟州國際機場官方運航看板（airport.co.kr）確認。15:29 KST 觀測：雨夾雪、3.3°C（體感 −0.4°C）、西北風 13 節、能見度 4,000 公尺、雲底 1,500 英尺、今日降水量 0.9 公釐。機場特報生效至 19:00：起飛與降落雙向風切（25 日 12:00 起）與強風（15:19 起）。機場預報：16:00〜18:00 雨夾雪・風 290° 17 節・能見度 6,000 公尺・雲底 1,500 英尺／19:00〜22:00 雨・風 280° 15 節・能見度 10 公里以上／23:00 起多雲。出發前請先向航空公司與濟州國際機場官方管道確認。'),
         ]),
- 'cn': ('3 座机场即时运航状况（13:30 KST）— 仁川（ICN）・金海（PUS）・济州（CJU）：仁川下雪与延误、济州有雨与强风',
+ 'cn': ('3 座机场运航状况 — 仁川（ICN）・金海（PUS）・济州（CJU）：13:30 KST 的延误・取消班次数已过期',
         [
-         ('仁川 ICN（RKSI）— 雪、−3.9°C、出发 585 班中 260 班延误',
-          '13:30 KST 观测：雪、−3.9°C（体感 −10.3°C）、南风 11 节、能见度 3,500 米、云底 1,700 英尺，机场特报未生效。13:29〜13:30 运航统计：出发 585 班中延误 260 班、取消 3 班；抵达 589 班中延误 125 班、取消 1 班（nowboarding.kr，韩国公共数据）。机场预报的注意时段：15:00〜16:00 雪、能见度 1,600 米、云底 800 英尺、右侧风 12 节／17:00〜19:00 雪、能见度 3,500 米、云底 1,200 英尺／20:00〜01:00 风 260° 15 节（阵风 25 节）、右侧风 14 节，21:00〜22:00 下雪、能见度 4,000 米／28 日 02:00〜05:00 雪、能见度 2,500 米、云底 1,200 英尺。仁川永宗（仁川国际机场一带）自 13:00 起发布大雪注意报（KMA 第 12-305 号）。气象厅短期展望预估 27〜28 日首尔・仁川・京畿道降雪 2〜7 厘米，15:00〜18:00 与 03:00〜06:00 可能每小时下 1〜3 厘米。出发前请先向航空公司与仁川国际机场官方渠道确认。'),
-         ('金海 PUS（RKPK）— 晴朗、1.0°C、未公布延误数',
-          '13:00 KST 观测：晴朗、1.0°C（体感 −2.4°C）、西北西风 7 节、能见度 10 公里以上、无云底回报，机场特报未生效。今晚至 28 日的机场预报为晴到多云，无雨雪；风 270° 10 节（夜间减至 6 节），能见度 10 公里以上、云底 3,000 英尺，没有注意时段。nowboarding.kr 未公布金海的延误・取消班次数（其机场页面 13:31 时点列出的今日确认班次为出发 184 班、抵达 180 班）。出发前请先向航空公司与金海国际机场官方渠道确认。'),
-         ('济州 CJU（RKPC）— 雨、2.8°C、强风警报到 15:00・风切警报到 19:00',
-          '13:26 KST 观测：雨、2.8°C（体感 −2.9°C）、西北西风 15 节、能见度 4,000 米、云底 600 英尺、日降水量 0.4 毫米。机场特报生效中：强风（25 日 12:00〜27 日 15:00）、起飞与降落双向风切（25 日 12:00〜27 日 19:00）。机场预报：14:00 雨，风 310° 18 节（阵风 35 节・暂时性），能见度 3,500 米、云底 1,000 英尺、左侧风 16 节／15:00〜16:00 雨夹雪／17:00〜23:00 雨，风 300° 15 节（阵风 25 节），能见度 6,000 米／28 日 00:00 起多云、能见度 10 公里以上。nowboarding.kr 未公布济州的延误・取消班次数（其机场页面 13:32 时点列出的今日确认班次为出发 273 班、抵达 265 班）。出发前请先向航空公司与济州国际机场官方渠道确认。'),
+         ('仁川 ICN（RKSI）— 13:30 KST 班次数已过期・预报有雪与低能见度',
+          '13:30 KST 的延误・取消班次数已过期 — 请直接到仁川国际机场官方运航看板（airport.kr）确认。15:30 KST 观测：雪、−3.1°C（体感 −8.7°C）、南南东风 10 节、能见度 2,000 米、云底 700 英尺。预报注意时段：15:00〜16:00 雪・能见度 1,600 米・云底 800 英尺・右侧风 12 节（暂时性变动）／17:00〜19:00 雪・能见度 3,500 米・云底 1,200 英尺／20:00〜01:00 风 260° 15 节（阵风 25 节）・右侧风 14 节，21:00〜22:00 下雪、能见度 4,000 米／28 日 02:00〜05:00 雪・能见度 2,500 米・云底 1,200 英尺。仁川永宗（仁川国际机场一带）自 13:00 起发布大雪注意报（KMA 第 12-305 号）。出发前请先向航空公司与仁川国际机场官方渠道确认。'),
+         ('金海 PUS（RKPK）— 未公布延误数・晴朗，无注意时段',
+          '金海未公布延误・取消班次数 — 请直接到金海国际机场官方运航看板（airport.co.kr）确认。15:00 KST 观测：晴朗、2.0°C（体感 2.2°C）、西风 2 节、能见度 10 公里以上。今晚至 28 日的机场预报为晴到多云、无雨雪，没有注意时段。出发前请先向航空公司与金海国际机场官方渠道确认。'),
+         ('济州 CJU（RKPC）— 13:30 KST 班次数已过期・强风与风切警报至 19:00',
+          '13:30 KST 的延误・取消班次数已过期 — 请直接到济州国际机场官方运航看板（airport.co.kr）确认。15:29 KST 观测：雨夹雪、3.3°C（体感 −0.4°C）、西北风 13 节、能见度 4,000 米、云底 1,500 英尺、今日降水量 0.9 毫米。机场特报生效至 19:00：起飞与降落双向风切（25 日 12:00 起）与强风（15:19 起）。机场预报：16:00〜18:00 雨夹雪・风 290° 17 节・能见度 6,000 米・云底 1,500 英尺／19:00〜22:00 雨・风 280° 15 节・能见度 10 公里以上／23:00 起多云。出发前请先向航空公司与济州国际机场官方渠道确认。'),
         ]),
- 'es': ('Estado de los aeropuertos a las 13:30 KST — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): nieve y retrasos en Incheon, lluvia y viento en Jeju',
+ 'es': ('Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): los recuentos de retrasos y cancelaciones de las 13:30 KST han caducado',
         [
-         ('Incheon ICN (RKSI) — nieve, −3,9 °C, 260 de 585 salidas con retraso',
-          'Observado a las 13:30 KST: nieve, −3,9 °C (sensación −10,3 °C), viento del sur de 11 nudos, visibilidad 3.500 m, techo 1.700 pies; sin aviso aeronáutico en vigor. Panel en directo 13:29–13:30: salidas 585 — 260 con retraso, 3 canceladas; llegadas 589 — 125 con retraso, 1 cancelada (nowboarding.kr, datos públicos de Corea). Ventanas de atención del pronóstico aeronáutico: 15:00–16:00 nieve, visibilidad 1.600 m, techo 800 pies, viento cruzado R 12 nudos; 17:00–19:00 nieve, visibilidad 3.500 m, techo 1.200 pies; 20:00–01:00 viento 260° 15 nudos con rachas de 25, viento cruzado R 14 nudos, con nieve 21:00–22:00 y visibilidad 4.000 m; 02:00–05:00 del 28 de diciembre nieve, visibilidad 2.500 m, techo 1.200 pies. Un aviso de nevada intensa cubre Incheon Yeongjong (la zona del aeropuerto) desde las 13:00 (KMA 12-305), y la perspectiva a corto plazo de la KMA da 2–7 cm para Seúl·Incheon·Gyeonggi hasta el 28 de diciembre, con 1–3 cm por hora posibles de 15:00 a 18:00 y de 03:00 a 06:00. Consulta con tu aerolínea y el canal oficial del Aeropuerto de Incheon antes de salir.'),
-         ('Gimhae PUS (RKPK) — despejado, 1,0 °C, sin recuento de retrasos publicado',
-          'Observado a las 13:00 KST: despejado, 1,0 °C (sensación −2,4 °C), viento ONO de 7 nudos, visibilidad superior a 10 km, sin techo informado; sin aviso aeronáutico en vigor. El pronóstico aeronáutico hasta esta noche y el 28 de diciembre es despejado a nubosidad mayor, sin lluvia ni nieve: viento 270° 10 nudos ahora, que baja a 6 nudos de noche, visibilidad superior a 10 km y techo de 3.000 pies, sin ventana de atención. nowboarding.kr no publica recuento de retrasos ni cancelaciones para Gimhae; su página del aeropuerto listaba 184 salidas y 180 llegadas para hoy a las 13:31 KST. Consulta con tu aerolínea y el canal oficial del Aeropuerto de Gimhae antes de salir.'),
-         ('Jeju CJU (RKPC) — lluvia, 2,8 °C, aviso de viento fuerte hasta 15:00 y de cizalladura hasta 19:00',
-          'Observado a las 13:26 KST: lluvia, 2,8 °C (sensación −2,9 °C), viento ONO de 15 nudos, visibilidad 4.000 m, techo 600 pies, precipitación diaria 0,4 mm. Avisos aeronáuticos en vigor: viento fuerte hasta las 15:00 y cizalladura en despegue y aterrizaje hasta las 19:00 (ambos desde el 25 de diciembre a las 12:00). Pronóstico aeronáutico: 14:00 lluvia, viento 310° 18 nudos con rachas de 35 de forma temporal, visibilidad 3.500 m, techo 1.000 pies, viento cruzado L 16 nudos; 15:00–16:00 aguanieve; 17:00–23:00 lluvia, viento 300° 15 nudos con rachas de 25, visibilidad 6.000 m; desde las 00:00 del 28 de diciembre nubosidad mayor con visibilidad superior a 10 km. nowboarding.kr no publica recuento de retrasos ni cancelaciones para Jeju; su página del aeropuerto listaba 273 salidas y 265 llegadas para hoy a las 13:32 KST. Consulta con tu aerolínea y el canal oficial del Aeropuerto de Jeju antes de salir.'),
+         ('Incheon ICN (RKSI) — recuentos de las 13:30 KST caducados; nieve y baja visibilidad en el pronóstico',
+          'Los recuentos de retrasos y cancelaciones de las 13:30 KST han caducado — consulta los paneles de vuelos en directo directamente en el Aeropuerto de Incheon (airport.kr). Observado a las 15:30 KST: nieve, −3,1 °C (sensación −8,7 °C), viento SSE de 10 nudos, visibilidad 2.000 m, techo 700 pies. Ventanas de atención del pronóstico: 15:00–16:00 nieve, visibilidad 1.600 m, techo 800 pies, viento cruzado R 12 nudos (variación temporal); 17:00–19:00 nieve, visibilidad 3.500 m, techo 1.200 pies; 20:00–01:00 viento 260° 15 nudos con rachas de 25, viento cruzado R 14 nudos, con nieve 21:00–22:00 y visibilidad 4.000 m; 02:00–05:00 del 28 de diciembre nieve, visibilidad 2.500 m, techo 1.200 pies. Un aviso de nevada intensa cubre Incheon Yeongjong (la zona del aeropuerto) desde las 13:00 (KMA 12-305). Consulta con tu aerolínea y el canal oficial del Aeropuerto de Incheon antes de salir.'),
+         ('Gimhae PUS (RKPK) — sin recuento de retrasos publicado; despejado, sin ventana de atención',
+          'No hay recuento de retrasos ni cancelaciones publicado para Gimhae — consulta los paneles de vuelos en directo directamente en el Aeropuerto de Gimhae (airport.co.kr). Observado a las 15:00 KST: despejado, 2,0 °C (sensación 2,2 °C), viento O de 2 nudos, visibilidad superior a 10 km. El pronóstico aeronáutico hasta esta noche y el 28 de diciembre es despejado a nubosidad mayor, sin lluvia ni nieve, sin ventana de atención. Consulta con tu aerolínea y el canal oficial del Aeropuerto de Gimhae antes de salir.'),
+         ('Jeju CJU (RKPC) — recuentos de las 13:30 KST caducados; avisos de viento fuerte y cizalladura hasta las 19:00',
+          'Los recuentos de retrasos y cancelaciones de las 13:30 KST han caducado — consulta los paneles de vuelos en directo directamente en el Aeropuerto de Jeju (airport.co.kr). Observado a las 15:29 KST: aguanieve, 3,3 °C (sensación −0,4 °C), viento NO de 13 nudos, visibilidad 4.000 m, techo 1.500 pies, precipitación de hoy 0,9 mm. Avisos aeronáuticos en vigor hasta las 19:00: cizalladura en despegue y aterrizaje (desde el 25 de diciembre a las 12:00) y viento fuerte (desde las 15:19). Pronóstico aeronáutico: 16:00–18:00 aguanieve, viento 290° 17 nudos, visibilidad 6.000 m, techo 1.500 pies; 19:00–22:00 lluvia, viento 280° 15 nudos, visibilidad superior a 10 km; nubosidad mayor desde las 23:00. Consulta con tu aerolínea y el canal oficial del Aeropuerto de Jeju antes de salir.'),
         ]),
 }
 for _lang, _pair in AIRPORT_LIVE.items():
@@ -3221,103 +3231,83 @@ for _lang, _pair in AIRPORT_LIVE.items():
 AIRPORT_SRC = {
  'en': [
   ('KAC airport weather — Incheon',
-   ['{src_short}, 13:30 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', 'Incheon Airport observation 13:30 KST — snow, −3.9 °C (feels −10.3 °C), wind S 11 kt, visibility 3,500 m, ceiling 1,700 ft; no airport warning in effect. Forecast: 15:00–16:00 snow, 230° 12 kt, ceiling 800 ft, visibility 1,600 m, crosswind R 12 kt (temporarily variable); 17:00–19:00 snow, 170° 8 kt, ceiling 1,200 ft, visibility 3,500 m, crosswind R 3 kt; 20:00–01:00 260° 15 kt gusting 25 kt, ceiling 1,200 ft, visibility 6,000 m, crosswind R 14 kt (snow 21:00–22:00, visibility 4,000 m); 02:00–05:00 on 28 Dec snow, 290° 12 kt, ceiling 1,200 ft, visibility 2,500 m, crosswind R 8 kt.']),
+   ['{src_short}, 15:30 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', 'Incheon Airport observation 15:30 KST — snow, −3.1 °C (feels −8.7 °C), wind SSE 10 kt, visibility 2,000 m, ceiling 700 ft; no airport warning in effect. Forecast: 16:00 snow, 230° 12 kt, ceiling 800 ft, visibility 1,600 m, crosswind R 12 kt (temporarily variable); 17:00–19:00 snow, 170° 10 kt, ceiling 1,200 ft, visibility 3,500 m, crosswind R 3 kt; 20:00–01:00 260° 15 kt gusting 25 kt, ceiling 1,200 ft, visibility 6,000 m, crosswind R 14 kt (snow 21:00–22:00, visibility 4,000 m); 02:00–05:00 on 28 Dec snow, 290° 12 kt, ceiling 1,200 ft, visibility 2,500 m, crosswind R 8 kt.']),
   ('KAC airport weather — Gimhae',
-   ['{src_short}, 13:00 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', 'Gimhae Airport observation 13:00 KST — clear, 1.0 °C (feels −2.4 °C), wind WNW 7 kt, visibility over 10 km, no ceiling reported; no airport warning in effect. Forecast: 14:00–21:00 clear, 270° 10 kt, ceiling 3,000 ft, visibility over 10 km, crosswind L 10 kt; 22:00–08:00 on 28 Dec mostly cloudy, 270° 6 kt after 00:00, ceiling 3,000 ft, visibility over 10 km; no rain or snow in the forecast to 31 Dec.']),
+   ['{src_short}, 15:00 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', 'Gimhae Airport observation 15:00 KST — clear, 2.0 °C (feels 2.2 °C), wind W 2 kt, visibility over 10 km; no airport warning in effect. Forecast: 16:00–21:00 few clouds, 300° 6 kt, ceiling 3,000 ft, visibility over 10 km, crosswind L 5 kt; 22:00–08:00 on 28 Dec mostly cloudy, 270° 6 kt, ceiling 3,000 ft, visibility over 10 km; no rain or snow in the forecast to 31 Dec.']),
   ('KAC airport weather — Jeju',
-   ['{src_short}, 13:26 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', 'Jeju Airport observation 13:26 KST — rain, 2.8 °C (feels −2.9 °C), wind WNW 15 kt, visibility 4,000 m, ceiling 600 ft, daily precipitation 0.4 mm. Airport warnings in effect: strong wind 25 Dec 12:00 – 27 Dec 15:00; windshear climb-out and approach 25 Dec 12:00 – 27 Dec 19:00. Forecast: 14:00 rain, 310° 18 kt gusting 35 kt (temporarily variable), ceiling 1,000 ft, visibility 3,500 m, crosswind L 16 kt; 15:00–16:00 sleet, 300° 15 kt gusting 25 kt, ceiling 1,000 ft, visibility over 10 km; 17:00–23:00 rain, 300° 15 kt gusting 25 kt, ceiling 1,000 ft, visibility 6,000 m, crosswind L 11 kt; from 00:00 on 28 Dec mostly cloudy, 270° 11 kt, ceiling 1,000 ft, visibility over 10 km.']),
-  ('Live flight board — ICN departures',
-   ['{src_short}, 13:29 KST', 'nowboarding.kr (Korean public data)', 'https://nowboarding.kr/airport/icn/departures', 'Incheon departures 13:29 KST — 585 flights: 260 delayed, 3 cancelled.']),
-  ('Live flight board — ICN arrivals, and the other two airports',
-   ['{src_short}, 13:30 KST', 'nowboarding.kr (Korean public data)', 'https://nowboarding.kr/airport/icn/arrivals', 'Incheon arrivals 13:30 KST — 589 flights: 125 delayed, 1 cancelled. The tracker publishes no live departure or arrival board for Gimhae or Jeju: its airport pages listed 184 departures / 180 arrivals (Gimhae, 13:31 KST) and 273 / 265 (Jeju, 13:32 KST) confirmed for today, with no delay or cancellation counts.']),
+   ['{src_short}, 15:29 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', 'Jeju Airport observation 15:29 KST — sleet, 3.3 °C (feels −0.4 °C), wind NW 13 kt, visibility 4,000 m, ceiling 1,500 ft, daily precipitation 0.9 mm. Airport warnings in effect to 19:00: windshear climb-out and approach 25 Dec 12:00 – 27 Dec 19:00; strong wind 27 Dec 15:19 – 19:00. Forecast: 16:00–18:00 sleet, 290° 17 kt, ceiling 1,500 ft, visibility 6,000 m, crosswind L 11 kt (temporarily variable); 19:00–22:00 rain, 280° 15 kt, ceiling 1,500 ft, visibility over 10 km; from 23:00 mostly cloudy, 270° 11 kt, ceiling 1,500 ft, visibility over 10 km.']),
   ('KMA short-term outlook',
    ['{src_short}, 04:50 KST', 'KMA (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?date=2026-12-27&kind=cmt&stn=109', 'short-term outlook 12-53 (issued 04:50 on 27 December 2026, Seoul·Incheon·Gyeonggi, to 30 December): snow 2–7 cm (27–28 Dec); heavy snow 15:00–18:00 in Seoul·Incheon·north-west Gyeonggi, 15:00–18:00 to 00:00–03:00 in north-east Gyeonggi, and 03:00–06:00 in Seoul·Incheon·Gyeonggi except the north-east, at 1–3 cm an hour possible. KMA 11:00 short-term forecast: Seoul·Incheon·Gyeonggi 2–7 cm to 28 December.']),
   ('Incheon Airport — official',
-   ['{src_short}', 'Incheon International Airport (airport.kr)', 'https://www.airport.kr/ap_en/index.do', 'official airport channel — flight status and airline notices before departing.']),
+   ['{src_short}', 'Incheon International Airport (airport.kr)', 'https://www.airport.kr/ap_en/index.do', 'official airport channel — check live flight boards, flight status and airline notices before departing.']),
   ('Gimhae Airport — official',
-   ['{src_short}', 'Gimhae International Airport (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', 'official airport channel — departures and arrivals before departing.']),
+   ['{src_short}', 'Gimhae International Airport (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', 'official airport channel — check live departures and arrivals before departing.']),
   ('Jeju Airport — official',
-   ['{src_short}', 'Jeju International Airport (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', 'official airport channel — departures and arrivals before departing.']),
+   ['{src_short}', 'Jeju International Airport (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', 'official airport channel — check live departures and arrivals before departing.']),
  ],
  'ja': [
   ('空港公社 航空気象 — 仁川',
-   ['{src_short}, 13:30 KST', '韓国空港公社 — 航空気象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', '仁川空港の観測（13:30 KST）— 雪、−3.9℃（体感−10.3℃）、南の風11ノット、視程3,500m、雲底1,700フィート、空港特報の発効なし。予報：15:00〜16:00 雪・230°12ノット・雲底800フィート・視程1,600m・右横風12ノット（一時的変動）／17:00〜19:00 雪・170°8ノット・雲底1,200フィート・視程3,500m・右横風3ノット／20:00〜01:00 260°15ノット（突風25ノット）・雲底1,200フィート・視程6,000m・右横風14ノット（21:00〜22:00は雪で視程4,000m）／28日02:00〜05:00 雪・290°12ノット・雲底1,200フィート・視程2,500m・右横風8ノット。']),
+   ['{src_short}, 15:30 KST', '韓国空港公社 — 航空気象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', '仁川空港の観測（15:30 KST）— 雪、−3.1℃（体感−8.7℃）、南南東の風10ノット、視程2,000m、雲底700フィート、空港特報の発効なし。予報：16:00 雪・230°12ノット・雲底800フィート・視程1,600m・右横風12ノット（一時的変動）／17:00〜19:00 雪・170°10ノット・雲底1,200フィート・視程3,500m・右横風3ノット／20:00〜01:00 260°15ノット（突風25ノット）・雲底1,200フィート・視程6,000m・右横風14ノット（21:00〜22:00は雪で視程4,000m）／28日02:00〜05:00 雪・290°12ノット・雲底1,200フィート・視程2,500m・右横風8ノット。']),
   ('空港公社 航空気象 — 金海',
-   ['{src_short}, 13:00 KST', '韓国空港公社 — 航空気象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', '金海空港の観測（13:00 KST）— 晴れ、1.0℃（体感−2.4℃）、西北西の風7ノット、視程10km以上、雲底の報告なし、空港特報の発効なし。予報：14:00〜21:00 晴れ・270°10ノット・雲底3,000フィート・視程10km以上・左横風10ノット／22:00〜28日08:00 曇り・00:00以降は270°6ノット・雲底3,000フィート・視程10km以上／31日までの予報に雨雪なし。']),
+   ['{src_short}, 15:00 KST', '韓国空港公社 — 航空気象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', '金海空港の観測（15:00 KST）— 晴れ、2.0℃（体感2.2℃）、西の風2ノット、視程10km以上、空港特報の発効なし。予報：16:00〜21:00 雲少なく・300°6ノット・雲底3,000フィート・視程10km以上・左横風5ノット／22:00〜28日08:00 曇り・270°6ノット・雲底3,000フィート・視程10km以上／31日までの予報に雨雪なし。']),
   ('空港公社 航空気象 — 済州',
-   ['{src_short}, 13:26 KST', '韓国空港公社 — 航空気象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', '済州空港の観測（13:26 KST）— 雨、2.8℃（体感−2.9℃）、西北西の風15ノット、視程4,000m、雲底600フィート、日降水量0.4mm。空港特報：強風 25日12:00〜27日15:00、ウインドシア（離陸・着陸）25日12:00〜27日19:00。予報：14:00 雨・310°18ノット（突風35ノット・一時的）・雲底1,000フィート・視程3,500m・左横風16ノット／15:00〜16:00 みぞれ・300°15ノット（突風25ノット）・雲底1,000フィート・視程10km以上／17:00〜23:00 雨・300°15ノット（突風25ノット）・雲底1,000フィート・視程6,000m・左横風11ノット／28日00:00以降 曇り・270°11ノット・雲底1,000フィート・視程10km以上。']),
-  ('運航状況 — 仁川 出発',
-   ['{src_short}, 13:29 KST', 'nowboarding.kr（韓国の公共データ）', 'https://nowboarding.kr/airport/icn/departures', '仁川 出発（13:29 KST）— 585便のうち遅延260便・欠航3便。']),
-  ('運航状況 — 仁川 到着ほか2空港',
-   ['{src_short}, 13:30 KST', 'nowboarding.kr（韓国の公共データ）', 'https://nowboarding.kr/airport/icn/arrivals', '仁川 到着（13:30 KST）— 589便のうち遅延125便・欠航1便。金海・済州の運航ボードは未提供で、空港ページの確認済み便数は金海が184便/180便（13:31）、済州が273便/265便（13:32）。遅延・欠航の内訳は公表されていません。']),
+   ['{src_short}, 15:29 KST', '韓国空港公社 — 航空気象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', '済州空港の観測（15:29 KST）— みぞれ、3.3℃（体感−0.4℃）、北西の風13ノット、視程4,000m、雲底1,500フィート、日降水量0.9mm。空港特報（19:00まで）：ウインドシア（離陸・着陸）25日12:00〜27日19:00、強風 27日15:19〜19:00。予報：16:00〜18:00 みぞれ・290°17ノット・雲底1,500フィート・視程6,000m・左横風11ノット（一時的変動）／19:00〜22:00 雨・280°15ノット・雲底1,500フィート・視程10km以上／23:00以降 曇り・270°11ノット・雲底1,500フィート・視程10km以上。']),
   ('気象庁 短期展望',
    ['{src_short}, 04:50 KST', '気象庁 (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?date=2026-12-27&kind=cmt&stn=109', '短期展望 第12-53号（2026年12月27日04:50発表、ソウル・仁川・京畿道、30日まで）：降雪2〜7cm（27〜28日）。大雪の時間帯は、ソウル・仁川・京畿北西部が15:00〜18:00、京畿北東部が15:00〜18:00〜00:00〜03:00、それ以外のソウル・仁川・京畿道が03:00〜06:00で、1時間1〜3cmの雪のおそれ。気象庁11:00の短期予報：ソウル・仁川・京畿道 2〜7cm（28日まで）。']),
   ('仁川国際空港 — 公式',
-   ['{src_short}', '仁川国際空港 (airport.kr)', 'https://www.airport.kr/ap_en/index.do', '空港の公式発表 — 出発前に運航状況と航空会社のお知らせを確認。']),
+   ['{src_short}', '仁川国際空港 (airport.kr)', 'https://www.airport.kr/ap_en/index.do', '空港の公式発表 — 出発前に最新の運航ボード・運航状況と航空会社のお知らせを確認。']),
   ('金海国際空港 — 公式',
-   ['{src_short}', '金海国際空港 (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', '空港の公式発表 — 出発前に出発・到着案内を確認。']),
+   ['{src_short}', '金海国際空港 (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', '空港の公式発表 — 出発前に最新の出発・到着案内を確認。']),
   ('済州国際空港 — 公式',
-   ['{src_short}', '済州国際空港 (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', '空港の公式発表 — 出発前に出発・到着案内を確認。']),
+   ['{src_short}', '済州国際空港 (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', '空港の公式発表 — 出発前に最新の出発・到着案内を確認。']),
  ],
  'tw': [
   ('空港公社 航空氣象 — 仁川',
-   ['{src_short}, 13:30 KST', '韓國空港公社 — 航空氣象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', '仁川機場觀測（13:30 KST）— 雪、−3.9°C（體感 −10.3°C）、南風 11 節、能見度 3,500 公尺、雲底 1,700 英尺，機場特報未生效。預報：15:00〜16:00 雪・230° 12 節・雲底 800 英尺・能見度 1,600 公尺・右側風 12 節（暫時性變動）／17:00〜19:00 雪・170° 8 節・雲底 1,200 英尺・能見度 3,500 公尺・右側風 3 節／20:00〜01:00 260° 15 節（陣風 25 節）・雲底 1,200 英尺・能見度 6,000 公尺・右側風 14 節（21:00〜22:00 下雪、能見度 4,000 公尺）／28 日 02:00〜05:00 雪・290° 12 節・雲底 1,200 英尺・能見度 2,500 公尺・右側風 8 節。']),
+   ['{src_short}, 15:30 KST', '韓國空港公社 — 航空氣象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', '仁川機場觀測（15:30 KST）— 雪、−3.1°C（體感 −8.7°C）、南南東風 10 節、能見度 2,000 公尺、雲底 700 英尺，機場特報未生效。預報：16:00 雪・230° 12 節・雲底 800 英尺・能見度 1,600 公尺・右側風 12 節（暫時性變動）／17:00〜19:00 雪・170° 10 節・雲底 1,200 英尺・能見度 3,500 公尺・右側風 3 節／20:00〜01:00 260° 15 節（陣風 25 節）・雲底 1,200 英尺・能見度 6,000 公尺・右側風 14 節（21:00〜22:00 下雪、能見度 4,000 公尺）／28 日 02:00〜05:00 雪・290° 12 節・雲底 1,200 英尺・能見度 2,500 公尺・右側風 8 節。']),
   ('空港公社 航空氣象 — 金海',
-   ['{src_short}, 13:00 KST', '韓國空港公社 — 航空氣象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', '金海機場觀測（13:00 KST）— 晴朗、1.0°C（體感 −2.4°C）、西北西風 7 節、能見度 10 公里以上、無雲底回報，機場特報未生效。預報：14:00〜21:00 晴朗・270° 10 節・雲底 3,000 英尺・能見度 10 公里以上・左側風 10 節／22:00〜28 日 08:00 多雲・00:00 以後 270° 6 節・雲底 3,000 英尺・能見度 10 公里以上／至 31 日預報無雨雪。']),
+   ['{src_short}, 15:00 KST', '韓國空港公社 — 航空氣象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', '金海機場觀測（15:00 KST）— 晴朗、2.0°C（體感 2.2°C）、西風 2 節、能見度 10 公里以上，機場特報未生效。預報：16:00〜21:00 少雲・300° 6 節・雲底 3,000 英尺・能見度 10 公里以上・左側風 5 節／22:00〜28 日 08:00 多雲・270° 6 節・雲底 3,000 英尺・能見度 10 公里以上／至 31 日預報無雨雪。']),
   ('空港公社 航空氣象 — 濟州',
-   ['{src_short}, 13:26 KST', '韓國空港公社 — 航空氣象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', '濟州機場觀測（13:26 KST）— 雨、2.8°C（體感 −2.9°C）、西北西風 15 節、能見度 4,000 公尺、雲底 600 英尺、日降水量 0.4 公釐。機場特報：強風 25 日 12:00〜27 日 15:00、風切（起飛・降落）25 日 12:00〜27 日 19:00。預報：14:00 雨・310° 18 節（陣風 35 節・暫時性）・雲底 1,000 英尺・能見度 3,500 公尺・左側風 16 節／15:00〜16:00 雨夾雪・300° 15 節（陣風 25 節）・雲底 1,000 英尺・能見度 10 公里以上／17:00〜23:00 雨・300° 15 節（陣風 25 節）・雲底 1,000 英尺・能見度 6,000 公尺・左側風 11 節／28 日 00:00 以後 多雲・270° 11 節・雲底 1,000 英尺・能見度 10 公里以上。']),
-  ('運航狀況 — 仁川 出發',
-   ['{src_short}, 13:29 KST', 'nowboarding.kr（韓國公共資料）', 'https://nowboarding.kr/airport/icn/departures', '仁川 出發（13:29 KST）— 585 班中延誤 260 班、取消 3 班。']),
-  ('運航狀況 — 仁川 抵達與另兩座機場',
-   ['{src_short}, 13:30 KST', 'nowboarding.kr（韓國公共資料）', 'https://nowboarding.kr/airport/icn/arrivals', '仁川 抵達（13:30 KST）— 589 班中延誤 125 班、取消 1 班。金海與濟州未提供運航看板，機場頁面的今日確認班次為金海 184/180 班（13:31）、濟州 273/265 班（13:32），未公布延誤・取消明細。']),
+   ['{src_short}, 15:29 KST', '韓國空港公社 — 航空氣象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', '濟州機場觀測（15:29 KST）— 雨夾雪、3.3°C（體感 −0.4°C）、西北風 13 節、能見度 4,000 公尺、雲底 1,500 英尺、日降水量 0.9 公釐。機場特報（至 19:00）：風切（起飛・降落）25 日 12:00〜27 日 19:00、強風 27 日 15:19〜19:00。預報：16:00〜18:00 雨夾雪・290° 17 節・雲底 1,500 英尺・能見度 6,000 公尺・左側風 11 節（暫時性變動）／19:00〜22:00 雨・280° 15 節・雲底 1,500 英尺・能見度 10 公里以上／23:00 以後 多雲・270° 11 節・雲底 1,500 英尺・能見度 10 公里以上。']),
   ('氣象廳 短期展望',
    ['{src_short}, 04:50 KST', '氣象廳 (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?date=2026-12-27&kind=cmt&stn=109', '短期展望第 12-53 號（2026 年 12 月 27 日 04:50 發布，首爾・仁川・京畿道，至 30 日）：降雪 2〜7 公分（27〜28 日）。大雪時段：首爾・仁川・京畿西北部 15:00〜18:00、京畿東北部 15:00〜18:00〜00:00〜03:00、其餘首爾・仁川・京畿道 03:00〜06:00，可能每小時 1〜3 公分。氣象廳 11:00 短期預報：首爾・仁川・京畿道 2〜7 公分（至 28 日）。']),
   ('仁川國際機場 — 官方',
-   ['{src_short}', '仁川國際機場 (airport.kr)', 'https://www.airport.kr/ap_en/index.do', '機場官方管道 — 出發前確認航班狀況與航空公司公告。']),
+   ['{src_short}', '仁川國際機場 (airport.kr)', 'https://www.airport.kr/ap_en/index.do', '機場官方管道 — 出發前確認最新運航看板、航班狀況與航空公司公告。']),
   ('金海國際機場 — 官方',
-   ['{src_short}', '金海國際機場 (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', '機場官方管道 — 出發前確認出發・抵達資訊。']),
+   ['{src_short}', '金海國際機場 (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', '機場官方管道 — 出發前確認最新出發・抵達資訊。']),
   ('濟州國際機場 — 官方',
-   ['{src_short}', '濟州國際機場 (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', '機場官方管道 — 出發前確認出發・抵達資訊。']),
+   ['{src_short}', '濟州國際機場 (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', '機場官方管道 — 出發前確認最新出發・抵達資訊。']),
  ],
  'cn': [
   ('机场公社 航空气象 — 仁川',
-   ['{src_short}, 13:30 KST', '韩国机场公社 — 航空气象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', '仁川机场观测（13:30 KST）— 雪、−3.9°C（体感 −10.3°C）、南风 11 节、能见度 3,500 米、云底 1,700 英尺，机场特报未生效。预报：15:00〜16:00 雪・230° 12 节・云底 800 英尺・能见度 1,600 米・右侧风 12 节（暂时性变动）／17:00〜19:00 雪・170° 8 节・云底 1,200 英尺・能见度 3,500 米・右侧风 3 节／20:00〜01:00 260° 15 节（阵风 25 节）・云底 1,200 英尺・能见度 6,000 米・右侧风 14 节（21:00〜22:00 下雪、能见度 4,000 米）／28 日 02:00〜05:00 雪・290° 12 节・云底 1,200 英尺・能见度 2,500 米・右侧风 8 节。']),
+   ['{src_short}, 15:30 KST', '韩国机场公社 — 航空气象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', '仁川机场观测（15:30 KST）— 雪、−3.1°C（体感 −8.7°C）、南南东风 10 节、能见度 2,000 米、云底 700 英尺，机场特报未生效。预报：16:00 雪・230° 12 节・云底 800 英尺・能见度 1,600 米・右侧风 12 节（暂时性变动）／17:00〜19:00 雪・170° 10 节・云底 1,200 英尺・能见度 3,500 米・右侧风 3 节／20:00〜01:00 260° 15 节（阵风 25 节）・云底 1,200 英尺・能见度 6,000 米・右侧风 14 节（21:00〜22:00 下雪、能见度 4,000 米）／28 日 02:00〜05:00 雪・290° 12 节・云底 1,200 英尺・能见度 2,500 米・右侧风 8 节。']),
   ('机场公社 航空气象 — 金海',
-   ['{src_short}, 13:00 KST', '韩国机场公社 — 航空气象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', '金海机场观测（13:00 KST）— 晴朗、1.0°C（体感 −2.4°C）、西北西风 7 节、能见度 10 公里以上、无云底回报，机场特报未生效。预报：14:00〜21:00 晴朗・270° 10 节・云底 3,000 英尺・能见度 10 公里以上・左侧风 10 节／22:00〜28 日 08:00 多云・00:00 以后 270° 6 节・云底 3,000 英尺・能见度 10 公里以上／至 31 日预报无雨雪。']),
+   ['{src_short}, 15:00 KST', '韩国机场公社 — 航空气象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', '金海机场观测（15:00 KST）— 晴朗、2.0°C（体感 2.2°C）、西风 2 节、能见度 10 公里以上，机场特报未生效。预报：16:00〜21:00 少云・300° 6 节・云底 3,000 英尺・能见度 10 公里以上・左侧风 5 节／22:00〜28 日 08:00 多云・270° 6 节・云底 3,000 英尺・能见度 10 公里以上／至 31 日预报无雨雪。']),
   ('机场公社 航空气象 — 济州',
-   ['{src_short}, 13:26 KST', '韩国机场公社 — 航空气象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', '济州机场观测（13:26 KST）— 雨、2.8°C（体感 −2.9°C）、西北西风 15 节、能见度 4,000 米、云底 600 英尺、日降水量 0.4 毫米。机场特报：强风 25 日 12:00〜27 日 15:00、风切（起飞・降落）25 日 12:00〜27 日 19:00。预报：14:00 雨・310° 18 节（阵风 35 节・暂时性）・云底 1,000 英尺・能见度 3,500 米・左侧风 16 节／15:00〜16:00 雨夹雪・300° 15 节（阵风 25 节）・云底 1,000 英尺・能见度 10 公里以上／17:00〜23:00 雨・300° 15 节（阵风 25 节）・云底 1,000 英尺・能见度 6,000 米・左侧风 11 节／28 日 00:00 以后 多云・270° 11 节・云底 1,000 英尺・能见度 10 公里以上。']),
-  ('运航状况 — 仁川 出发',
-   ['{src_short}, 13:29 KST', 'nowboarding.kr（韩国公共数据）', 'https://nowboarding.kr/airport/icn/departures', '仁川 出发（13:29 KST）— 585 班中延误 260 班、取消 3 班。']),
-  ('运航状况 — 仁川 抵达与另两座机场',
-   ['{src_short}, 13:30 KST', 'nowboarding.kr（韩国公共数据）', 'https://nowboarding.kr/airport/icn/arrivals', '仁川 抵达（13:30 KST）— 589 班中延误 125 班、取消 1 班。金海与济州未提供运航看板，机场页面的今日确认班次为金海 184/180 班（13:31）、济州 273/265 班（13:32），未公布延误・取消明细。']),
+   ['{src_short}, 15:29 KST', '韩国机场公社 — 航空气象 (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', '济州机场观测（15:29 KST）— 雨夹雪、3.3°C（体感 −0.4°C）、西北风 13 节、能见度 4,000 米、云底 1,500 英尺、日降水量 0.9 毫米。机场特报（至 19:00）：风切（起飞・降落）25 日 12:00〜27 日 19:00、强风 27 日 15:19〜19:00。预报：16:00〜18:00 雨夹雪・290° 17 节・云底 1,500 英尺・能见度 6,000 米・左侧风 11 节（暂时性变动）／19:00〜22:00 雨・280° 15 节・云底 1,500 英尺・能见度 10 公里以上／23:00 以后 多云・270° 11 节・云底 1,500 英尺・能见度 10 公里以上。']),
   ('气象厅 短期展望',
    ['{src_short}, 04:50 KST', '气象厅 (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?date=2026-12-27&kind=cmt&stn=109', '短期展望第 12-53 号（2026 年 12 月 27 日 04:50 发布，首尔・仁川・京畿道，至 30 日）：降雪 2〜7 厘米（27〜28 日）。大雪时段：首尔・仁川・京畿西北部 15:00〜18:00、京畿东北部 15:00〜18:00〜00:00〜03:00、其余首尔・仁川・京畿道 03:00〜06:00，可能每小时 1〜3 厘米。气象厅 11:00 短期预报：首尔・仁川・京畿道 2〜7 厘米（至 28 日）。']),
   ('仁川国际机场 — 官方',
-   ['{src_short}', '仁川国际机场 (airport.kr)', 'https://www.airport.kr/ap_en/index.do', '机场官方渠道 — 出发前确认航班状况与航空公司公告。']),
+   ['{src_short}', '仁川国际机场 (airport.kr)', 'https://www.airport.kr/ap_en/index.do', '机场官方渠道 — 出发前确认最新运航看板、航班状况与航空公司公告。']),
   ('金海国际机场 — 官方',
-   ['{src_short}', '金海国际机场 (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', '机场官方渠道 — 出发前确认出发・抵达信息。']),
+   ['{src_short}', '金海国际机场 (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', '机场官方渠道 — 出发前确认最新出发・抵达信息。']),
   ('济州国际机场 — 官方',
-   ['{src_short}', '济州国际机场 (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', '机场官方渠道 — 出发前确认出发・抵达信息。']),
+   ['{src_short}', '济州国际机场 (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', '机场官方渠道 — 出发前确认最新出发・抵达信息。']),
  ],
  'es': [
   ('Meteorología aeroportuaria KAC — Incheon',
-   ['{src_short}, 13:30 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', 'Observación del Aeropuerto de Incheon a las 13:30 KST — nieve, −3,9 °C (sensación −10,3 °C), viento del sur de 11 nudos, visibilidad 3.500 m, techo 1.700 pies; sin aviso aeronáutico en vigor. Pronóstico: 15:00–16:00 nieve, 230° 12 nudos, techo 800 pies, visibilidad 1.600 m, viento cruzado R 12 nudos (variación temporal); 17:00–19:00 nieve, 170° 8 nudos, techo 1.200 pies, visibilidad 3.500 m, viento cruzado R 3 nudos; 20:00–01:00 260° 15 nudos con rachas de 25, techo 1.200 pies, visibilidad 6.000 m, viento cruzado R 14 nudos (nieve 21:00–22:00, visibilidad 4.000 m); 02:00–05:00 del 28 dic nieve, 290° 12 nudos, techo 1.200 pies, visibilidad 2.500 m, viento cruzado R 8 nudos.']),
+   ['{src_short}, 15:30 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKSI', 'Observación del Aeropuerto de Incheon a las 15:30 KST — nieve, −3,1 °C (sensación −8,7 °C), viento SSE de 10 nudos, visibilidad 2.000 m, techo 700 pies; sin aviso aeronáutico en vigor. Pronóstico: 16:00 nieve, 230° 12 nudos, techo 800 pies, visibilidad 1.600 m, viento cruzado R 12 nudos (variación temporal); 17:00–19:00 nieve, 170° 10 nudos, techo 1.200 pies, visibilidad 3.500 m, viento cruzado R 3 nudos; 20:00–01:00 260° 15 nudos con rachas de 25, techo 1.200 pies, visibilidad 6.000 m, viento cruzado R 14 nudos (nieve 21:00–22:00, visibilidad 4.000 m); 02:00–05:00 del 28 dic nieve, 290° 12 nudos, techo 1.200 pies, visibilidad 2.500 m, viento cruzado R 8 nudos.']),
   ('Meteorología aeroportuaria KAC — Gimhae',
-   ['{src_short}, 13:00 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', 'Observación del Aeropuerto de Gimhae a las 13:00 KST — despejado, 1,0 °C (sensación −2,4 °C), viento ONO de 7 nudos, visibilidad superior a 10 km, sin techo informado; sin aviso aeronáutico en vigor. Pronóstico: 14:00–21:00 despejado, 270° 10 nudos, techo 3.000 pies, visibilidad superior a 10 km, viento cruzado L 10 nudos; 22:00–08:00 del 28 dic nubosidad mayor, 270° 6 nudos desde las 00:00, techo 3.000 pies, visibilidad superior a 10 km; sin lluvia ni nieve hasta el 31 dic.']),
+   ['{src_short}, 15:00 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPK', 'Observación del Aeropuerto de Gimhae a las 15:00 KST — despejado, 2,0 °C (sensación 2,2 °C), viento O de 2 nudos, visibilidad superior a 10 km; sin aviso aeronáutico en vigor. Pronóstico: 16:00–21:00 pocas nubes, 300° 6 nudos, techo 3.000 pies, visibilidad superior a 10 km, viento cruzado L 5 nudos; 22:00–08:00 del 28 dic nubosidad mayor, 270° 6 nudos, techo 3.000 pies, visibilidad superior a 10 km; sin lluvia ni nieve hasta el 31 dic.']),
   ('Meteorología aeroportuaria KAC — Jeju',
-   ['{src_short}, 13:26 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', 'Observación del Aeropuerto de Jeju a las 13:26 KST — lluvia, 2,8 °C (sensación −2,9 °C), viento ONO de 15 nudos, visibilidad 4.000 m, techo 600 pies, precipitación diaria 0,4 mm. Avisos aeronáuticos en vigor: viento fuerte 25 dic 12:00 – 27 dic 15:00; cizalladura en despegue y aproximación 25 dic 12:00 – 27 dic 19:00. Pronóstico: 14:00 lluvia, 310° 18 nudos con rachas de 35 (variación temporal), techo 1.000 pies, visibilidad 3.500 m, viento cruzado L 16 nudos; 15:00–16:00 aguanieve, 300° 15 nudos con rachas de 25, techo 1.000 pies, visibilidad superior a 10 km; 17:00–23:00 lluvia, 300° 15 nudos con rachas de 25, techo 1.000 pies, visibilidad 6.000 m, viento cruzado L 11 nudos; desde las 00:00 del 28 dic nubosidad mayor, 270° 11 nudos, techo 1.000 pies, visibilidad superior a 10 km.']),
-  ('Panel en directo — salidas ICN',
-   ['{src_short}, 13:29 KST', 'nowboarding.kr (datos públicos de Corea)', 'https://nowboarding.kr/airport/icn/departures', 'Incheon salidas 13:29 KST — 585 vuelos: 260 con retraso, 3 cancelados.']),
-  ('Panel en directo — llegadas ICN y los otros dos aeropuertos',
-   ['{src_short}, 13:30 KST', 'nowboarding.kr (datos públicos de Corea)', 'https://nowboarding.kr/airport/icn/arrivals', 'Incheon llegadas 13:30 KST — 589 vuelos: 125 con retraso, 1 cancelado. El sitio no publica panel en directo para Gimhae ni Jeju: sus páginas de aeropuerto listaban 184 salidas / 180 llegadas (Gimhae, 13:31 KST) y 273 / 265 (Jeju, 13:32 KST) confirmadas para hoy, sin desglose de retrasos ni cancelaciones.']),
+   ['{src_short}, 15:29 KST', 'Korea Airports Corporation — AMO (amo.kma.go.kr)', 'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC', 'Observación del Aeropuerto de Jeju a las 15:29 KST — aguanieve, 3,3 °C (sensación −0,4 °C), viento NO de 13 nudos, visibilidad 4.000 m, techo 1.500 pies, precipitación diaria 0,9 mm. Avisos aeronáuticos en vigor hasta las 19:00: cizalladura en despegue y aproximación 25 dic 12:00 – 27 dic 19:00; viento fuerte 27 dic 15:19 – 19:00. Pronóstico: 16:00–18:00 aguanieve, 290° 17 nudos, techo 1.500 pies, visibilidad 6.000 m, viento cruzado L 11 nudos (variación temporal); 19:00–22:00 lluvia, 280° 15 nudos, techo 1.500 pies, visibilidad superior a 10 km; desde las 23:00 nubosidad mayor, 270° 11 nudos, techo 1.500 pies, visibilidad superior a 10 km.']),
   ('Perspectiva a corto plazo KMA',
    ['{src_short}, 04:50 KST', 'KMA (weather.go.kr)', 'https://www.weather.go.kr/w/special-report/list.do?date=2026-12-27&kind=cmt&stn=109', 'perspectiva a corto plazo 12-53 (emitida el 27 de diciembre de 2026 a las 04:50, Seúl·Incheon·Gyeonggi, hasta el 30 de diciembre): nieve 2–7 cm (27–28 dic); nieve intensa 15:00–18:00 en Seúl·Incheon·noroeste de Gyeonggi, 15:00–18:00 a 00:00–03:00 en el noreste de Gyeonggi y 03:00–06:00 en Seúl·Incheon·Gyeonggi salvo el noreste, con 1–3 cm por hora posibles. Pronóstico a corto plazo de la KMA de las 11:00: Seúl·Incheon·Gyeonggi 2–7 cm hasta el 28 de diciembre.']),
   ('Aeropuerto de Incheon — oficial',
-   ['{src_short}', 'Aeropuerto Internacional de Incheon (airport.kr)', 'https://www.airport.kr/ap_en/index.do', 'canal oficial del aeropuerto — estado de vuelos y avisos de las aerolíneas antes de salir.']),
+   ['{src_short}', 'Aeropuerto Internacional de Incheon (airport.kr)', 'https://www.airport.kr/ap_en/index.do', 'canal oficial del aeropuerto — consulta los paneles de vuelos en directo, el estado de vuelos y los avisos de las aerolíneas antes de salir.']),
   ('Aeropuerto de Gimhae — oficial',
-   ['{src_short}', 'Aeropuerto Internacional de Gimhae (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', 'canal oficial del aeropuerto — salidas y llegadas antes de salir.']),
+   ['{src_short}', 'Aeropuerto Internacional de Gimhae (airport.co.kr)', 'https://www.airport.co.kr/gimhae/index.do', 'canal oficial del aeropuerto — consulta las salidas y llegadas en directo antes de salir.']),
   ('Aeropuerto de Jeju — oficial',
-   ['{src_short}', 'Aeropuerto Internacional de Jeju (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', 'canal oficial del aeropuerto — salidas y llegadas antes de salir.']),
+   ['{src_short}', 'Aeropuerto Internacional de Jeju (airport.co.kr)', 'https://www.airport.co.kr/jeju/index.do', 'canal oficial del aeropuerto — consulta las salidas y llegadas en directo antes de salir.']),
  ],
 }
 for _lang, _rows in AIRPORT_SRC.items():
