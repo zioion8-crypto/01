@@ -2662,9 +2662,9 @@ def _day_row(rows, name, col=0):
 
 DAY_COPY = {'en': {'for': '2026-12-28',
         'calm': False,
-        'title': 'Monday 28 Dec: three closures; north Gyeonggi snow advisory',
+        'title': 'Monday 28 Dec: 3 closures; capital snow advisories lifted',
         'desc': 'Three of the checked 109 close today (Mon 28 Dec: #41, #61, #78). Tongin Market open; lunchbox cafe '
-                'shut. Heavy snow advisory in north Gyeonggi.',
+                'shut. No snow advisory in Seoul·Incheon·Gyeonggi.',
         'h1': 'Seoul, {en_day}: three Monday closures — and Tongin Market stays open',
         'sub': 'Checked {en_long}, {time} KST. Three of the checked 109 close today, Monday 28 December, for their '
                'regular Monday day off: Yukhoe Jamaejip (#41) in Gwangjang Market, Deoksugung (#61) and Leeum Museum '
@@ -2682,20 +2682,21 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                'bus does not run on Mondays; the Gwangalli drone show has no show today (next: countdown 31 December '
                '23:50); the Han River Christmas Market at Ttukseom ended on 27 December (night sauna 24–31 '
                'December). Gwanghwamun Market 17:30–22:00 and Seoul Light Gwanghwamun 18:00–23:00; Cheonggyecheon '
-               'lanterns 18:00–23:00. Weather: a heavy snow advisory for Gyeonggi (Pocheon, Gapyeong) only, issued '
-               "04:10 (KMA 12-335, 04:10); Yeoncheon's advisory was lifted at 05:50 (KMA 12-337) and Gangwon "
-               '(Cheorwon) at 06:00 (12-338) — no advisory in Seoul or Incheon and no preliminary advisory (KMA '
-               '12-66, 04:20). Snow ends around 06:00, heavy in north-east Gyeonggi at 1–3 cm/h (KMA commentary '
-               '12-136, 04:40), and Seoul is 2 °C at its warmest. In Jeju all land weather warnings were lifted at '
-               '00:00 (KMA 12-328 / Jeju 12-87); a wind-wave advisory stays for the Jeju sea zones (the wind-wave '
-               'advisory for Jeju northern and western coastal waters and the South Sea western far sea is lifted at '
-               '08:00, KMA 12-338), and Jeju Airport windshear runs to 18:00 and strong wind to 09:00 with four '
-               'flights pre-cancelled today. Ahead: Tuesday 29 December Gyeongbokgung, Jongmyo and Jagalchi Market '
-               '(fifth Tuesday) close; Wednesday 30 December Jamae Guksu closes, the National Museum and MMCA Seoul '
-               'open to 21:00; Thursday 31 December no closures (Gwangalli countdown 23:50, N Seoul Tower cable car '
-               'to 24:00); Friday 1 January DDP, The Hyundai Seoul, Jinju-jip, the National Museum, Leeum and MMCA '
-               'Seoul close (6), plus the Heuinyeoul info centre and the N Seoul Tower observatory from 1 January.',
-        'badge': 'TODAY — 3 MONDAY CLOSURES · NORTH GYEONGGI SNOW ADVISORY',
+               'lanterns 18:00–23:00. Weather: no heavy snow advisory is in effect in Seoul, Incheon or Gyeonggi — '
+               'the Gyeonggi (Pocheon, Gapyeong) advisory was lifted at 06:30 (KMA 12-339), after Yeoncheon at 05:50 '
+               '(KMA 12-337) — and no preliminary advisory (KMA 12-66, 04:20); heavy snow advisories remain only '
+               'outside the regions this page tracks (Gangwon, Jeonbuk). Snow ends around 06:00, heavy in north-east '
+               'Gyeonggi at 1–3 cm/h (KMA commentary 12-136, 04:40), and Seoul is 2 °C at its warmest. In Jeju all '
+               'land weather warnings were lifted at 00:00 (KMA 12-328 / Jeju 12-87); a wind-wave advisory stays for '
+               'the Jeju sea zones (the wind-wave advisory for Jeju northern and western coastal waters and the '
+               'South Sea western far sea is lifted at 08:00, KMA 12-338), and Jeju Airport windshear runs to 18:00 '
+               'and strong wind to 09:00 with four flights pre-cancelled today. Ahead: Tuesday 29 December '
+               'Gyeongbokgung, Jongmyo and Jagalchi Market (fifth Tuesday) close; Wednesday 30 December Jamae Guksu '
+               'closes, the National Museum and MMCA Seoul open to 21:00; Thursday 31 December no closures '
+               '(Gwangalli countdown 23:50, N Seoul Tower cable car to 24:00); Friday 1 January DDP, The Hyundai '
+               'Seoul, Jinju-jip, the National Museum, Leeum and MMCA Seoul close (6), plus the Heuinyeoul info '
+               'centre and the N Seoul Tower observatory from 1 January.',
+        'badge': 'TODAY — 3 MONDAY CLOSURES · CAPITAL AREA SNOW ADVISORIES LIFTED',
         'status_b': 'Three places close today for their Monday day off: Yukhoe Jamaejip (#41) in Gwangjang Market, '
                     'Deoksugung (#61) and Leeum Museum (#78); all three reopen on Tuesday. Tongin Market is open '
                     '07:00–21:00 (shop by shop): only its lunchbox cafe and coin sales are shut on Mondays, and the '
@@ -2703,24 +2704,24 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                     '12:00–05:00. Monday hours: the National Museum of Korea 09:30–17:30 (last entry 17:00), MMCA '
                     'Seoul 10:00–18:00, Jongmyo timed-entry tours 09:20–16:20, Gyeongbokgung 09:00–17:00 (last entry '
                     '16:00), Coffee Hanyakbang 10:00–22:00, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–22:00, Coex '
-                    'Aquarium 10:00–20:00 (last entry 19:00), DDP 10:00–20:00. Weather: heavy snow advisory for '
-                    'Gyeonggi (Pocheon·Gapyeong) only (KMA 12-335, 04:10) — Yeoncheon lifted 05:50 (KMA 12-337); no '
-                    'advisory in Seoul or Incheon, no preliminary advisory (KMA 12-66, 04:20); snow ends around '
-                    '06:00, heavy in north-east Gyeonggi at 1–3 cm/h (KMA commentary 12-136, 04:40), so roads can be '
-                    'icy. In Jeju all land weather warnings were lifted at 00:00 (KMA 12-328 / Jeju 12-87); a '
-                    'wind-wave advisory stays for the Jeju sea zones (Jeju northern and western coastal waters and '
-                    'the South Sea western far sea lifted at 08:00, KMA 12-338) and Jeju Airport windshear runs to '
-                    '18:00 and strong wind to 09:00, with four flights pre-cancelled today. The winter calendar runs '
-                    'as planned: Gwanghwamun lights and market every night to 10 January, the Seoul Plaza ice rink '
-                    'to 9 February, the year-end late-night bus and taxi plan through 31 December, and the Bosingak '
-                    'bell on 31 December.',
+                    'Aquarium 10:00–20:00 (last entry 19:00), DDP 10:00–20:00. Weather: no heavy snow advisory is in '
+                    'effect in Seoul, Incheon or Gyeonggi — Pocheon·Gapyeong lifted 06:30 (KMA 12-339), Yeoncheon '
+                    '05:50 (KMA 12-337); no preliminary advisory (KMA 12-66, 04:20); snow ends around 06:00, heavy '
+                    'in north-east Gyeonggi at 1–3 cm/h (KMA commentary 12-136, 04:40), so roads can be icy. In Jeju '
+                    'all land weather warnings were lifted at 00:00 (KMA 12-328 / Jeju 12-87); a wind-wave advisory '
+                    'stays for the Jeju sea zones (Jeju northern and western coastal waters and the South Sea '
+                    'western far sea lifted at 08:00, KMA 12-338) and Jeju Airport windshear runs to 18:00 and '
+                    'strong wind to 09:00, with four flights pre-cancelled today. The winter calendar runs as '
+                    'planned: Gwanghwamun lights and market every night to 10 January, the Seoul Plaza ice rink to 9 '
+                    'February, the year-end late-night bus and taxi plan through 31 December, and the Bosingak bell '
+                    'on 31 December.',
         'status_rows': [['Today, Mon 28 Dec',
                          'Three Monday closers shut (#41·61·78); Tongin Market lanes open 07:00–21:00, lunchbox cafe '
                          '& coins shut; Manseon Hof (#38) open 12:00–05:00; National Museum 09:30–17:30, MMCA Seoul '
-                         '10:00–18:00, Jongmyo timed-entry tours 09:20–16:20, Coffee Hanyakbang 10:00–22:00; heavy '
-                         'snow advisory in Gyeonggi (Pocheon·Gapyeong) only (KMA 12-335, 04:10) — Yeoncheon lifted '
-                         '05:50 (KMA 12-337); none in Seoul·Incheon; no preliminary advisory (KMA 12-66, 04:20); '
-                         'snow ends around 06:00; Jeju land warnings all lifted 00:00 (KMA 12-328), sea wind-wave '
+                         '10:00–18:00, Jongmyo timed-entry tours 09:20–16:20, Coffee Hanyakbang 10:00–22:00; no '
+                         'heavy snow advisory in Seoul·Incheon·Gyeonggi — Pocheon·Gapyeong lifted 06:30 (KMA '
+                         '12-339), Yeoncheon 05:50 (KMA 12-337); no preliminary advisory (KMA 12-66, 04:20); snow '
+                         'ends around 06:00; Jeju land warnings all lifted 00:00 (KMA 12-328), sea wind-wave '
                          'advisory stays, Jeju Airport windshear to 18:00 & strong wind to 09:00, 4 flights '
                          'pre-cancelled'],
                         ['Tomorrow, Tue 29 Dec',
@@ -2750,17 +2751,21 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                 'Tower 10:00–23:00, Seoul Sky 10:30–22:00, Coex Aquarium 10:00–20:00 (last entry 19:00), DDP '
                 '10:00–20:00, The Hyundai Seoul 10:30–20:00 (official weekday). Taejongdae’s loop bus does not run '
                 'on Mondays; Jamae Guksu in Jeju is open 09:00–18:00 (next closed Wednesday 30 December).'],
-               ['Northern Gyeonggi: heavy snow advisory for Pocheon·Gapyeong — snow ending around 06:00',
-                'KMA special report 12-335 (issued 04:10 on 28 December 2026, effective 04:10) keeps a heavy snow '
-                'advisory for Gyeonggi (Pocheon, Gapyeong); the same report also covers Jeonbuk (Muju), outside the '
-                'regions this page tracks, and 12-336 (issued 05:45) added Jeonbuk (Wanju). Special report 12-337 '
-                '(issued 05:50, effective 05:50) lifted the heavy snow advisory for Gyeonggi (Yeoncheon) that 12-330 '
-                'had issued at 01:00, and 12-338 (issued 06:00) lifted Gangwon (Cheorwon) at 06:00 and the wind-wave '
-                'advisory for the South Sea western far sea and the northern and western Jeju coastal waters at '
-                '08:00. No heavy snow advisory is in effect in Seoul or Incheon; the advisories that had covered the '
-                'rest of Gyeonggi and Seoul were lifted by 20:30 on 27 December (12-321, 12-323) and the cold-wave '
-                'warning and advisory at 10:00 (12-302). Preliminary report 12-66 (issued 04:20) lists no '
-                'preliminary advisory: the heavy snow preliminary advisory planned for early this morning for '
+               ['Capital area: heavy snow advisories all lifted — Pocheon·Gapyeong at 06:30 (KMA 12-339); snow '
+                'ending around 06:00',
+                'KMA special report 12-339 (issued 06:30 on 28 December 2026, effective 06:30) lifted the heavy snow '
+                'advisory for Gyeonggi (Pocheon, Gapyeong) — no heavy snow advisory is now in effect in Seoul, '
+                'Incheon or Gyeonggi (the capital area: 0). It follows 12-337 (issued 05:50, effective 05:50), which '
+                'lifted Gyeonggi (Yeoncheon) that 12-330 had issued at 01:00, and 12-338 (issued 06:00), which '
+                'lifted Gangwon (Cheorwon) at 06:00 and the wind-wave advisory for the South Sea western far sea and '
+                'the northern and western Jeju coastal waters at 08:00. Special report 12-335 (issued 04:10) had '
+                'issued the advisory for Gyeonggi (Pocheon, Gapyeong) and Jeonbuk (Muju), outside the regions this '
+                'page tracks, and 12-336 (issued 05:45) added Jeonbuk (Wanju). Heavy snow advisories remain outside '
+                'the regions this page tracks: Gangwon (Yanggu plain at warning level; Chuncheon, Hwacheon, Goseong '
+                'highlands, Hongcheon, Inje, Yanggu highlands) and Jeonbuk (Wanju, Jinan, Muju). The advisories that '
+                'had covered the rest of Gyeonggi and Seoul were lifted by 20:30 on 27 December (12-321, 12-323) and '
+                'the cold-wave warning and advisory at 10:00 (12-302). Preliminary report 12-66 (issued 04:20) lists '
+                'no preliminary advisory: the heavy snow preliminary advisory planned for early this morning for '
                 'Gyeonggi (Dongducheon, Yangju, north-east and north-west Paju) was lifted as the chance of a formal '
                 'advisory fell. KMA commentary 12-136 (issued 04:40): snow ends around 06:00 at 1–3 cm an hour in '
                 'north-east Gyeonggi, with 1–5 cm expected today in north-east Gyeonggi and 1–3 cm elsewhere in the '
@@ -2797,24 +2802,25 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                 'wind to 09:00, and four flights are pre-cancelled today.'],
                ['Where to check',
                 'The Tongin notice carried in the spot, the palace rule behind the holiday list, KMA special reports '
-                '12-330, 12-335, 12-336, 12-337, 12-338, 12-321, 12-323 and 12-328, preliminary report 12-66, '
-                'commentary 12-136 and weather information 12-73, and the airport weather at amo.go.kr — each row '
-                'links its own source at the foot of this page.']],
+                '12-330, 12-335, 12-336, 12-337, 12-338, 12-339, 12-321, 12-323 and 12-328, preliminary report '
+                '12-66, commentary 12-136 and weather information 12-73, and the airport weather at amo.go.kr — each '
+                'row links its own source at the foot of this page.']],
         'wx_h': 'Seoul today: snow, 2/−3 °C, 67% precipitation',
         'wx_b': 'Snow ending around 06:00, −3 °C before dawn and 2 °C at its warmest in the afternoon, 67% chance of '
                 'precipitation. Tuesday clears: mostly clear 1/−6 °C; Wednesday mostly cloudy 2/−6 °C. Sunrise '
                 '07:45, sunset 17:21.',
         'act': [['Seoul, Incheon and Gyeonggi weather',
-                 'Northern Gyeonggi keeps a heavy snow advisory for Gyeonggi (Pocheon, Gapyeong) from 04:10 (KMA '
-                 '12-335); the advisory for Gyeonggi (Yeoncheon), issued at 01:00 (KMA 12-330), was lifted at 05:50 '
-                 '(KMA 12-337). No heavy snow, cold-wave or preliminary advisory is in effect in Seoul or Incheon; '
-                 'the other capital-area advisories were lifted by 20:30 on 27 December (12-321, 12-323) and the '
-                 'cold-wave warning and advisory at 10:00 (12-302), and the preliminary advisory planned for '
-                 'Gyeonggi (Paju north-west, Paju north-east, Yangju, Dongducheon) was lifted at 04:20 (preliminary '
-                 'report 12-66). Snow ends around 06:00 (KMA commentary 12-136, 04:40) at 1–3 cm an hour in '
-                 'north-east Gyeonggi; 1–5 cm more is expected there today and 1–3 cm elsewhere in the capital area. '
-                 'Snow that fell overnight can freeze, so watch for icy roads and pavements on the way out and to '
-                 'the airport.'],
+                 'No heavy snow advisory is in effect in Seoul, Incheon or Gyeonggi: the advisory for Gyeonggi '
+                 '(Pocheon, Gapyeong) was lifted at 06:30 (KMA 12-339), after Gyeonggi (Yeoncheon), issued at 01:00 '
+                 '(KMA 12-330), at 05:50 (KMA 12-337) — the capital area is at 0. Heavy snow advisories remain only '
+                 'outside the regions this page tracks (Gangwon and Jeonbuk). No heavy snow, cold-wave or '
+                 'preliminary advisory is in effect in Seoul or Incheon; the other capital-area advisories were '
+                 'lifted by 20:30 on 27 December (12-321, 12-323) and the cold-wave warning and advisory at 10:00 '
+                 '(12-302), and the preliminary advisory planned for Gyeonggi (Paju north-west, Paju north-east, '
+                 'Yangju, Dongducheon) was lifted at 04:20 (preliminary report 12-66). Snow ends around 06:00 (KMA '
+                 'commentary 12-136, 04:40) at 1–3 cm an hour in north-east Gyeonggi; 1–5 cm more is expected there '
+                 'today and 1–3 cm elsewhere in the capital area. Snow that fell overnight can freeze, so watch for '
+                 'icy roads and pavements on the way out and to the airport.'],
                 ['In Seoul today',
                  'A Monday when the city is mostly open: three places close for their Monday day off (Yukhoe '
                  'Jamaejip, Deoksugung, Leeum), Tongin Market lanes run 07:00–21:00 with only the lunchbox cafe '
@@ -2864,24 +2870,24 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                   'the Seoul forecast for today: snow, 2 °C high and −3 °C low, 67% chance of precipitation']]]},
  'ja': {'for': '2026-12-28',
         'calm': False,
-        'title': '12/28（月）：月曜定休3か所・京畿北東部大雪注意報',
-        'desc': '確認済み109か所のうち12月28日（月）は月曜定休の3か所（#41・#61・#78）が休み、残る106か所は営業。京畿道（抱川・加平）に大雪注意報（漣川は05:50解除）、ソウル・仁川は特報なし。ソウルは雪、2/−3℃。',
+        'title': '12/28（月）：月曜定休3か所・大雪注意報解除',
+        'desc': '確認済み109か所のうち12月28日（月）は月曜定休の3か所（#41・#61・#78）が休み、残る106か所は営業。抱川・加平の大雪注意報は06:30に解除（第12-339号）、ソウル・仁川・京畿は特報なし。ソウルは雪、2/−3℃。',
         'h1': '{cjk_day}ソウル：月曜定休の3か所が休み、通仁市場は営業',
         'sub': '{cjk_date} {time}（韓国時間）確認。確認済み109か所のうち本日12月28日（月）は、月曜の定休日で3か所が休みます — '
                '広蔵市場のユクフェジャメジプ（#41）、徳寿宮（#61）、リウム美術館（#78）で、いずれも12月29日（火）に再開します。通仁市場は07:00〜21:00（店舗により異なる）に営業し、月曜は弁当カフェと両替販売だけが休みです（市場全体の休みは第三日曜のみ、次回2027年1月17日）。乙支路の万善ホフ（#38）は本日も12:00〜05:00営業（乙支路本店、カカオ8332362、定休日なし）。残る106か所は営業しています。月曜の営業時間：国立中央博物館09:30〜17:30（入場17:00まで）、MMCAソウル10:00〜18:00（美術館公式値。カカオ上位の「ソウルソウルソウル」は別施設で10:30〜18:30は使わない）、宗廟は本日（月）時間制観覧日で韓国語解説が09:20・10:20・11:20・12:20・13:20・14:20・15:20・16:20（各約50分・各200人）、景福宮09:00〜17:00（入場16:00まで）、コーヒーハニャクバン10:00〜22:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
-               '10:00〜20:00、ザ・ヒュンダイ・ソウル10:30〜20:00（平日公式）、チャメグクス09:00〜18:00、万丈窟09:00〜17:00、デルモンド06:00〜24:00。太宗台の周遊バスは月曜運休、広安里ドローンショーは本日なく次回は12月31日23:50のカウントダウン、トゥクソム漢江のクリスマスマーケットは27日に終了（ナイトサウナは12/24〜31）。光化門マーケット17:30〜22:00・ソウルライト18:00〜23:00、清渓川の灯りは18:00〜23:00。天気：大雪注意報は京畿道（抱川・加平）のみ '
-               '— 第12-335号（04:10発表・04:10発効）。漣川（第12-330号 '
-               '01:00）は05:50に解除（第12-337号）、江原道（鉄原）は06:00に解除（第12-338号）。ソウル・仁川は特報なし、予備特報もなし（第12-66号 '
-               '04:20）。雪は06:00ごろまで、京畿北東部では1時間に1〜3cmの強い雪（気象庁解説第12-136号 '
+               '10:00〜20:00、ザ・ヒュンダイ・ソウル10:30〜20:00（平日公式）、チャメグクス09:00〜18:00、万丈窟09:00〜17:00、デルモンド06:00〜24:00。太宗台の周遊バスは月曜運休、広安里ドローンショーは本日なく次回は12月31日23:50のカウントダウン、トゥクソム漢江のクリスマスマーケットは27日に終了（ナイトサウナは12/24〜31）。光化門マーケット17:30〜22:00・ソウルライト18:00〜23:00、清渓川の灯りは18:00〜23:00。天気：ソウル・仁川・京畿に大雪注意報はありません '
+               '— 京畿道（抱川・加平）は06:30に解除（第12-339号）、漣川は05:50に解除（第12-337号）。予備特報もなし（第12-66号 '
+               '04:20）。大雪注意報は当ページ対象外の江原道・全北に残っています。雪は06:00ごろまで、京畿北東部では1時間に1〜3cmの強い雪（気象庁解説第12-136号 '
                '04:40）、ソウルは最高2℃。済州は00:00に陸上の気象特報がすべて解除され（第12-328号・済州第12-87号）、海上の波高注意報は継続（済州北部・西部前海と南海南西部沖は08:00に解除、第12-338号）、済州空港のウインドシアは18:00まで、強風は09:00までで本日4便が事前欠航。先の予定：12月29日（火）景福宮・宗廟・チャガルチ市場（第5火曜）が休み、12月30日（水）チャメグクス休み・国立中央博物館とMMCAソウルは21:00まで夜間開館、12月31日（木）休み0か所（広安里カウントダウン23:50、Nソウルタワーのケーブルカーは24:00まで）、2027年1月1日（金）はDDP・ザ・ヒュンダイ・ソウル・晋州家・国立中央博物館・リウム美術館・MMCAソウルの6か所が休み、ほかにヒヌル文化村案内センター休みとNソウルタワー展望台の1月1日〜3月31日休業開始。',
-        'badge': '本日 — 月曜定休3か所・抱川・加平の大雪注意報',
+        'badge': '本日 — 月曜定休3か所・大雪注意報は解除',
         'status_b': '本日12月28日（月）は月曜の定休日で3か所が休みます：広蔵市場のユクフェジャメジプ（#41）、徳寿宮（#61）、リウム美術館（#78）で、3か所とも火曜に再開します。通仁市場は07:00〜21:00（店舗により異なる）に営業し、月曜は弁当カフェと両替販売だけが休みです（市場全体の休みは第三日曜のみ、次回1月17日）。万善ホフ（#38）は12:00〜05:00営業。月曜の営業時間：国立中央博物館09:30〜17:30（入場17:00まで）、MMCAソウル10:00〜18:00、宗廟は時間制観覧日で09:20〜16:20、景福宮09:00〜17:00（入場16:00まで）、コーヒーハニャクバン10:00〜22:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
-                    '10:00〜20:00。天気：大雪注意報は京畿道（抱川・加平）のみ（第12-335号 04:10）— '
-                    '漣川は05:50に解除（第12-337号）。ソウル・仁川は特報なし、予備特報なし（第12-66号 04:20）。雪は06:00ごろまで、京畿北東部では1時間に1〜3cm（解説第12-136号 '
+                    '10:00〜20:00。天気：ソウル・仁川・京畿に大雪注意報はありません — '
+                    '抱川・加平は06:30に解除（第12-339号）、漣川は05:50に解除（第12-337号）。予備特報なし（第12-66号 '
+                    '04:20）。雪は06:00ごろまで、京畿北東部では1時間に1〜3cm（解説第12-136号 '
                     '04:40）で、道路が凍ることがあります。済州は00:00に陸上の特報がすべて解除され（第12-328号・済州第12-87号）、海上の波高注意報は継続（済州北部・西部前海などは08:00に解除、第12-338号）、済州空港のウインドシアは18:00まで、強風は09:00までで、本日4便が事前欠航しています。冬のカレンダーは予定通り：光化門のライトとマーケットは1月10日まで毎晩、ソウル広場アイスリンクは2月9日まで、年末の深夜バス・タクシー対策は12月31日まで、除夜の鐘は12月31日です。',
         'status_rows': [['本日 12/28（月）',
-                         '月曜定休3か所（#41・61・78）が休み。通仁市場は07:00〜21:00で市場のみ営業（弁当カフェ・両替は休み）。万善ホフ（#38）は12:00〜05:00営業。国立中央博物館09:30〜17:30、MMCAソウル10:00〜18:00、宗廟は時間制観覧日09:20〜16:20、コーヒーハニャクバン10:00〜22:00。大雪注意報は京畿道（抱川・加平）のみ（第12-335号 '
-                         '04:10）— 漣川は05:50解除（第12-337号）。ソウル・仁川は特報なし、予備特報なし（第12-66号 '
+                         '月曜定休3か所（#41・61・78）が休み。通仁市場は07:00〜21:00で市場のみ営業（弁当カフェ・両替は休み）。万善ホフ（#38）は12:00〜05:00営業。国立中央博物館09:30〜17:30、MMCAソウル10:00〜18:00、宗廟は時間制観覧日09:20〜16:20、コーヒーハニャクバン10:00〜22:00。ソウル・仁川・京畿は大雪注意報なし '
+                         '— 抱川・加平は06:30解除（第12-339号）、漣川は05:50解除（第12-337号）。予備特報なし（第12-66号 '
                          '04:20）。雪は06:00ごろまで。済州は00:00に陸上特報すべて解除（第12-328号）、海上の波高注意報継続、済州空港のウインドシアは18:00まで・強風は09:00まで、4便が事前欠航'],
                         ['明日 12/29（火）', '景福宮・宗廟・チャガルチ市場（第5火曜）が休み。晴れ、1/−6℃'],
                         ['ソウル天気', '雪は06:00ごろまで、明け方−3℃・最高2℃、降水確率67%。日の出07:45、日の入り17:21'],
@@ -2893,9 +2899,9 @@ DAY_COPY = {'en': {'for': '2026-12-28',
         'go': [['本日 12月28日（月）',
                 '月曜の定休日で3か所が休みます：ユクフェジャメジプ（#41、広蔵市場）、徳寿宮（#61）、リウム美術館（#78）で、いずれも12月29日（火）に再開します。通仁市場の路地と店舗は07:00〜21:00（店舗により異なる）に営業し、月曜は弁当カフェと両替販売だけが休みです（市場全体の休みは第三日曜のみ、次回1月17日）。万善ホフ（#38）は本日も12:00〜05:00営業、残る106か所は営業しています。月曜の営業時間：国立中央博物館09:30〜17:30（入場17:00まで）、MMCAソウル10:00〜18:00（美術館公式値。カカオ上位の「ソウルソウルソウル」は別施設で10:30〜18:30は使わない）、宗廟は本日時間制観覧日で韓国語解説09:20・10:20・11:20・12:20・13:20・14:20・15:20・16:20（各約50分・各200人）、景福宮09:00〜17:00（入場16:00まで）、コーヒーハニャクバン10:00〜22:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、コエックス・アクアリウム10:00〜20:00（最終入場19:00）、DDP '
                 '10:00〜20:00、ザ・ヒュンダイ・ソウル10:30〜20:00（平日公式）。太宗台の周遊バスは月曜運休、済州のチャメグクスは09:00〜18:00営業（次の水曜休みは12月30日）。'],
-               ['京畿北東部：大雪注意報 — 雪は06:00ごろまで',
-                '気象庁特報第12-335号（2026年12月28日04:10発表・04:10発効）は京畿道（抱川、加平）に大雪注意報を継続しています（同じ特報は全北（茂朱）にも発効中で、当ページの対象外。第12-336号 '
-                '05:45は全北（完州）に発表）。特報第12-337号（05:50発表・05:50発効）は01:00に第12-330号で発表された京畿道（漣川）の大雪注意報を解除し、第12-338号（06:00発表）は江原道（鉄原）の大雪注意報を06:00に、南海南西部沖と済州北部・西部前海の波高注意報を08:00に解除しました。ソウル・仁川に大雪注意報はなく、ソウル・京畿の他の地域の注意報は前日20:30までに（第12-321号・第12-323号）、寒波警報・注意報は10:00に（第12-302号）解除されています。予備特報第12-66号（04:20発表）は予備特報なし：今朝早くに予定されていた京畿道（東豆川、楊州、坡州北東部・北西部）の大雪予備特報は、正式な特報の発表可能性が下がり解除されました。気象庁解説第12-136号（04:40発表）：京畿北東部の雪は06:00ごろまで1時間に1〜3cm。夜間に積もった雪が凍ることがあるため、凍結した道路や歩道に注意してください。'],
+               ['首都圏：大雪注意報はすべて解除 — 抱川・加平は06:30解除（第12-339号）、雪は06:00ごろまで',
+                '気象庁特報第12-339号（2026年12月28日06:30発表・06:30発効）は京畿道（抱川、加平）の大雪注意報を解除しました — '
+                'ソウル・仁川・京畿に発効中の大雪注意報はなく、首都圏は0です。第12-337号（05:50発表・05:50発効）は01:00に第12-330号で発表した京畿道（漣川）の大雪注意報を解除し、第12-338号（06:00発表）は江原道（鉄原）の大雪注意報を06:00に、南海南西部沖と済州北部・西部前海の波高注意報を08:00に解除しました。第12-335号（04:10発表）は京畿道（抱川、加平）と全北（茂朱）に大雪注意報を発表しており（全北は当ページの対象外）、第12-336号（05:45発表）は全北（完州）に発表しました。大雪注意報は当ページの対象外である江原道（楊口平地は警報、春川、華川、高城山地、洪川、麟蹄、楊口山地）と全北（完州、鎮安、茂朱）に残っています。ソウル・京畿の他の地域の注意報は前日20:30までに（第12-321号・第12-323号）、寒波警報・注意報は10:00に（第12-302号）解除されています。予備特報第12-66号（04:20発表）は予備特報なし：今朝早くに予定されていた京畿道（東豆川、楊州、坡州北東部・北西部）の大雪予備特報は、正式な特報の発表可能性が下がり解除されました。気象庁解説第12-136号（04:40発表）：京畿北東部の雪は06:00ごろまで1時間に1〜3cm、今日の予想降雪量は京畿北東部1〜5cm、首都圏のその他1〜3cm。夜間に積もった雪が凍ることがあるため、凍結した道路や歩道に注意してください。'],
                ['今週の予定',
                 '12月29日（火）：景福宮・宗廟・チャガルチ市場（12月の第5火曜）が休み。12月30日（水）：チャメグクス休み、国立中央博物館とMMCAソウルは21:00まで夜間開館、宗廟は文化がある日で一般観覧。12月31日（木）：休み0か所 '
                 '— '
@@ -2908,13 +2914,13 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                ['今日の釜山・済州',
                 '太宗台の周遊バスは月曜運休（公園は05:00〜24:00開園）。広安里ドローンショーは本日なく（定期は土曜、次回は12月31日23:50のカウントダウン）。チャメグクスは09:00〜18:00営業（次の水曜休みは12月30日）、万丈窟は09:00〜17:00営業（次の第1水曜休館は2027年1月6日）。済州は00:00に陸上の気象特報がすべて解除され（第12-328号・済州第12-87号）、海上の波高注意報は継続（済州北部・西部前海は08:00に解除、第12-338号）、済州空港のウインドシアは18:00まで、強風は09:00までで本日4便が事前欠航。'],
                ['確認先',
-                '通仁の案内、休館日一覧の根拠となる宮殿の規則、気象庁特報第12-330号・第12-335号・第12-336号・第12-337号・第12-338号・第12-321号・第12-323号・第12-328号、予備特報第12-66号、解説第12-136号と気象情報第12-73号、amo.go.krの空港気象 '
+                '通仁の案内、休館日一覧の根拠となる宮殿の規則、気象庁特報第12-330号・第12-335号・第12-336号・第12-337号・第12-338号・第12-339号・第12-321号・第12-323号・第12-328号、予備特報第12-66号、解説第12-136号と気象情報第12-73号、amo.go.krの空港気象 '
                 '— 各行の出典はこのページ末尾にリンクしています。']],
         'wx_h': '本日のソウル：雪、2/−3℃、降水確率67%',
         'wx_b': '雪は06:00ごろまで、明け方−3℃・午後最高2℃、降水確率67%。火曜は晴れて1/−6℃、水曜はくもり時々晴れ2/−6℃。日の出07:45、日の入り17:21。',
         'act': [['ソウル・仁川・京畿の天気',
-                 '京畿道（抱川、加平）に大雪注意報が発効中です（第12-335号 04:10）。京畿道（漣川）の大雪注意報（第12-330号 '
-                 '01:00）は05:50に解除されました（第12-337号）。ソウル・仁川に大雪・寒波・予備特報はありません：その他の首都圏の注意報は前日20:30までに（第12-321号・第12-323号）、寒波警報・注意報は10:00に（第12-302号）解除され、京畿道（坡州北西部・北東部、楊州、東豆川）に予定されていた大雪予備特報も04:20に解除されました（予備特報第12-66号）。雪は06:00ごろまで、京畿北東部では1時間に1〜3cm続きます（気象庁解説第12-136号 '
+                 'ソウル・仁川・京畿に大雪注意報は発効していません：京畿道（抱川、加平）の大雪注意報は06:30に解除され（第12-339号）、01:00に第12-330号で発表された京畿道（漣川）の大雪注意報も05:50に解除されました（第12-337号）— '
+                 '首都圏は0です。大雪注意報は当ページの対象外の江原道・全北にのみ残っています。ソウル・仁川に大雪・寒波・予備特報はありません：その他の首都圏の注意報は前日20:30までに（第12-321号・第12-323号）、寒波警報・注意報は10:00に（第12-302号）解除され、京畿道（坡州北西部・北東部、楊州、東豆川）に予定されていた大雪予備特報も04:20に解除されました（予備特報第12-66号）。雪は06:00ごろまで、京畿北東部では1時間に1〜3cm続きます（気象庁解説第12-136号 '
                  '04:40）。追加の予想降雪量は京畿北東部1〜5cm、首都圏のその他1〜3cm。夜間に積もった雪が凍ることがあるため、外出時や空港への移動では凍結した道路と歩道に注意してください。'],
                 ['今日のソウル',
                  '街はほぼ通常どおりの月曜です：月曜定休で3か所（ユクフェジャメジプ・徳寿宮・リウム）が休み、通仁市場は07:00〜21:00で弁当カフェだけ休み、景福宮09:00〜17:00、国立中央博物館は17:30まで、MMCAソウルは18:00まで、宗廟は時間制観覧09:20〜16:20、コーヒーハニャクバン10:00〜22:00、Nソウルタワーは23:00まで。ライトは18:00〜23:00、光化門マーケットは17:30〜22:00。5号線で光化門へ '
@@ -2940,9 +2946,9 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                   '本日のソウル予報：雪、最高2℃・最低−3℃、降水確率67%']]]},
  'tw': {'for': '2026-12-28',
         'calm': False,
-        'title': '週一 12/28：週一公休 3 處・京畿東北大雪注意報',
-        'desc': '已核對的 109 處今天（12 月 28 日週一）有 3 處固定公休（#41、#61、#78），其餘 106 處開放。通仁市場市場區營業、便當咖啡館休。京畿道（抱川・加平）大雪注意報（漣川 '
-                '05:50 解除），首爾・仁川無特報。首爾雪，2/−3°C。',
+        'title': '週一 12/28：週一公休 3 處・首都圈大雪注意報解除',
+        'desc': '已核對的 109 處今天（12 月 28 日週一）有 3 處固定公休（#41、#61、#78），其餘 106 處開放。通仁市場市場區營業、便當咖啡館休。抱川・加平大雪注意報 06:30 解除（第 '
+                '12-339 號），首爾・仁川・京畿無特報。首爾雪，2/−3°C。',
         'h1': '{cjk_day}首爾：週一公休 3 處，通仁市場照常營業',
         'sub': '{cjk_date} {time}（韓國時間）核對。已核對的 109 處中，今天 12 月 28 日（週一）有 3 處因週一固定公休而休息 — '
                '廣藏市場的肉膾姊妹店（#41）、德壽宮（#61）、Leeum 美術館（#78），三處都在 12 月 29 日（週二）重新開放。通仁市場 '
@@ -2953,27 +2959,27 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                '16:00）、咖啡韓藥房 10:00–22:00、N首爾塔 10:00–23:00、首爾天空 10:30–22:00、COEX 水族館 10:00–20:00（最後入場 19:00）、DDP '
                '10:00–20:00、The Hyundai Seoul 10:30–20:00（平日官方）、姊妹麵條 09:00–18:00、萬丈窟 09:00–17:00、Del Mondo '
                '06:00–24:00。太宗台循環巴士週一停駛；廣安里無人機秀今天沒有演出（下次是 12 月 31 日 23:50 跨年倒數）；纛島漢江公園的聖誕市集已於 27 日結束（夜間三溫暖 '
-               '12/24–31）。光化門市集 17:30–22:00、首爾光 18:00–23:00，清溪川燈飾 18:00–23:00。天氣：大雪注意報只在京畿道（抱川・加平）— 第 12-335 號（04:10 '
-               '發布・04:10 生效）；漣川（第 12-330 號 01:00）已於 05:50 解除（第 12-337 號），江原道（鐵原）於 06:00 解除（第 12-338 '
-               '號）。首爾、仁川無特報，也無預備特報（第 12-66 號 04:20）。降雪到約 06:00，京畿東北每小時 1〜3 公分（氣象廳解說第 12-136 號 04:40），首爾最高 2°C。濟州在 '
-               '00:00 解除所有陸上天氣特報（第 12-328 號、濟州第 12-87 號）；海上風浪注意報持續（濟州北部・西部前海與南海南西部遠海於 08:00 解除，第 12-338 號），濟州機場風切到 '
-               '18:00、強風到 09:00，今天有 4 班預先取消。接下來：12 月 29 日（二）景福宮、宗廟、札嘎其市場（第五個週二）休息；12 月 30 日（三）姊妹麵條休息、國立中央博物館與 MMCA '
-               '首爾夜間開館到 21:00；12 月 31 日（四）無公休（廣安里倒數 23:50、N首爾塔纜車到 24:00）；2027 年 1 月 1 日（五）DDP、The Hyundai '
-               'Seoul、晉州家、國立中央博物館、Leeum、MMCA 首爾 6 處休息，另有白淺灘文化村服務中心休息，以及 N首爾塔觀景台 1 月 1 日–3 月 31 日休館開始。',
-        'badge': '今日 — 週一公休 3 處・抱川・加平大雪注意報',
+               '12/24–31）。光化門市集 17:30–22:00、首爾光 18:00–23:00，清溪川燈飾 18:00–23:00。天氣：首爾、仁川、京畿沒有大雪注意報 — 京畿道（抱川・加平）於 06:30 '
+               '解除（第 12-339 號），漣川於 05:50 解除（第 12-337 號）；也無預備特報（第 12-66 號 04:20）。大雪注意報只留在本頁範圍外的江原道、全北。降雪到約 '
+               '06:00，京畿東北每小時 1〜3 公分（氣象廳解說第 12-136 號 04:40），首爾最高 2°C。濟州在 00:00 解除所有陸上天氣特報（第 12-328 號、濟州第 12-87 '
+               '號）；海上風浪注意報持續（濟州北部・西部前海與南海南西部遠海於 08:00 解除，第 12-338 號），濟州機場風切到 18:00、強風到 09:00，今天有 4 班預先取消。接下來：12 月 29 '
+               '日（二）景福宮、宗廟、札嘎其市場（第五個週二）休息；12 月 30 日（三）姊妹麵條休息、國立中央博物館與 MMCA 首爾夜間開館到 21:00；12 月 31 日（四）無公休（廣安里倒數 '
+               '23:50、N首爾塔纜車到 24:00）；2027 年 1 月 1 日（五）DDP、The Hyundai Seoul、晉州家、國立中央博物館、Leeum、MMCA 首爾 6 '
+               '處休息，另有白淺灘文化村服務中心休息，以及 N首爾塔觀景台 1 月 1 日–3 月 31 日休館開始。',
+        'badge': '今日 — 週一公休 3 處・大雪注意報解除',
         'status_b': '今天 12 月 28 日（週一）有 3 處因週一固定公休而休息：廣藏市場的肉膾姊妹店（#41）、德壽宮（#61）、Leeum 美術館（#78），三處週二都會重新開放。通仁市場 '
                     '07:00–21:00（各店不同）營業，週一只有便當咖啡館與銅錢販售休息（整個市場只在第三個週日公休，下一次 1 月 17 日）。萬善 Hof（#38）12:00–05:00 '
                     '營業。週一營業時間：國立中央博物館 09:30–17:30（最後入場 17:00）、MMCA 首爾 10:00–18:00、宗廟時間制觀覽 09:20–16:20、景福宮 '
                     '09:00–17:00（最後入場 16:00）、咖啡韓藥房 10:00–22:00、N首爾塔 10:00–23:00、首爾天空 10:30–22:00、COEX 水族館 '
-                    '10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。天氣：大雪注意報只在京畿道（抱川・加平）（第 12-335 號 04:10）— 漣川已於 05:50 解除（第 '
-                    '12-337 號）；首爾、仁川無特報、無預備特報（第 12-66 號 04:20）；降雪到約 06:00，京畿東北每小時 1〜3 公分（解說第 12-136 號 '
+                    '10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。天氣：首爾、仁川、京畿沒有大雪注意報 — 抱川・加平於 06:30 解除（第 12-339 號）、漣川於 '
+                    '05:50 解除（第 12-337 號）；無預備特報（第 12-66 號 04:20）；降雪到約 06:00，京畿東北每小時 1〜3 公分（解說第 12-136 號 '
                     '04:40），路面可能結冰。濟州在 00:00 解除所有陸上天氣特報（第 12-328 號、濟州第 12-87 號）；海上風浪注意報持續（濟州北部・西部前海於 08:00 解除，第 '
                     '12-338 號），濟州機場風切到 18:00、強風到 09:00，今天有 4 班預先取消。冬季行程照常：光化門燈光與市集每晚到 1 月 10 日、首爾廣場溜冰場到 2 月 9 '
                     '日、年末深夜公車與計程車對策到 12 月 31 日、除夕敲鐘在 12 月 31 日。',
         'status_rows': [['今天 12/28（一）',
                          '週一公休 3 處（#41・61・78）休息；通仁市場 07:00–21:00 市場區營業（便當咖啡館・銅錢休息）；萬善 Hof（#38）12:00–05:00 營業；國立中央博物館 '
-                         '09:30–17:30、MMCA 首爾 10:00–18:00、宗廟時間制觀覽 09:20–16:20、咖啡韓藥房 10:00–22:00；大雪注意報只在京畿道（抱川・加平）（第 '
-                         '12-335 號 04:10）— 漣川 05:50 解除（第 12-337 號）；首爾・仁川無特報；無預備特報（第 12-66 號 04:20）；降雪到約 06:00；濟州 '
+                         '09:30–17:30、MMCA 首爾 10:00–18:00、宗廟時間制觀覽 09:20–16:20、咖啡韓藥房 10:00–22:00；首爾・仁川・京畿無大雪注意報 — '
+                         '抱川・加平 06:30 解除（第 12-339 號）、漣川 05:50 解除（第 12-337 號）；無預備特報（第 12-66 號 04:20）；降雪到約 06:00；濟州 '
                          '00:00 陸上特報全部解除（第 12-328 號），海上風浪注意報持續，濟州機場風切到 18:00・強風到 09:00、4 班預先取消'],
                         ['明天 12/29（二）', '景福宮、宗廟、札嘎其市場（第五個週二）休息。晴，1/−6°C'],
                         ['首爾天氣', '降雪到約 06:00，清晨 −3°C、最高 2°C，降水機率 67%；日出 07:45、日落 17:21'],
@@ -2991,12 +2997,13 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                 '50 分鐘、每場 200 人）、景福宮 09:00–17:00（最後入場 16:00）、咖啡韓藥房 10:00–22:00、N首爾塔 10:00–23:00、首爾天空 '
                 '10:30–22:00、COEX 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00、The Hyundai Seoul '
                 '10:30–20:00（平日官方）。太宗台循環巴士週一停駛；濟州姊妹麵條 09:00–18:00 營業（下次週三公休 12 月 30 日）。'],
-               ['京畿東北：大雪注意報 — 降雪到約 06:00',
-                '氣象廳特報第 12-335 號（2026 年 12 月 28 日 04:10 發布・04:10 生效）維持京畿道（抱川、加平）大雪注意報（同份特報也涵蓋全北（茂朱），不在本頁範圍；第 12-336 '
-                '號 05:45 另對全北（完州）發布）。特報第 12-337 號（05:50 發布・05:50 生效）解除 01:00 由第 12-330 號發布的京畿道（漣川）大雪注意報；第 12-338 '
-                '號（06:00 發布）於 06:00 解除江原道（鐵原）大雪注意報，並於 08:00 '
-                '解除南海南西部遠海與濟州北部・西部前海的風浪注意報。首爾、仁川沒有大雪注意報；首爾與京畿其餘地區的注意報已於前一日 20:30 前解除（第 12-321 號・第 12-323 '
-                '號），寒流警報與注意報於 10:00 解除（第 12-302 號）。預備特報第 12-66 號（04:20 '
+               ['首都圈：大雪注意報全部解除 — 抱川・加平 06:30 解除（第 12-339 號）、降雪到約 06:00',
+                '氣象廳特報第 12-339 號（2026 年 12 月 28 日 06:30 發布・06:30 生效）解除京畿道（抱川、加平）大雪注意報 — 首爾、仁川、京畿已沒有生效中的大雪注意報（首都圈 '
+                '0）。第 12-337 號（05:50 發布・05:50 生效）解除 01:00 由第 12-330 號發布的京畿道（漣川）大雪注意報；第 12-338 號（06:00 發布）於 06:00 '
+                '解除江原道（鐵原）大雪注意報，並於 08:00 解除南海南西部遠海與濟州北部・西部前海的風浪注意報。第 12-335 號（04:10 '
+                '發布）曾對京畿道（抱川、加平）與全北（茂朱）發布大雪注意報（全北不在本頁範圍），第 12-336 號（05:45 '
+                '發布）另對全北（完州）發布。大雪注意報只留在本頁範圍外的江原道（楊口平地為警報，春川、華川、高城山地、洪川、麟蹄、楊口山地）與全北（完州、鎮安、茂朱）。首爾與京畿其餘地區的注意報已於前一日 '
+                '20:30 前解除（第 12-321 號・第 12-323 號），寒流警報與注意報於 10:00 解除（第 12-302 號）。預備特報第 12-66 號（04:20 '
                 '發布）表示沒有預備特報：原定今晨京畿道（東豆川、楊州、坡州東北部・西北部）的大雪預備特報，因正式特報發布可能性下降而解除。氣象廳解說第 12-136 號（04:40 發布）：京畿東北的降雪到約 '
                 '06:00，每小時 1〜3 公分。夜間積雪可能結冰，請注意結冰道路與人行道。'],
                ['本週預定',
@@ -3018,15 +3025,15 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                 '營業（下次週三公休 12 月 30 日）；萬丈窟 09:00–17:00 營業（下次第一個週三休館 2027 年 1 月 6 日）。濟州 00:00 解除所有陸上天氣特報（第 12-328 '
                 '號、濟州第 12-87 號）；海上風浪注意報持續（濟州北部・西部前海於 08:00 解除，第 12-338 號）；濟州機場風切到 18:00、強風到 09:00，今天 4 班預先取消。'],
                ['查證來源',
-                '通仁公告、休館日清單背後的宮殿規則、氣象廳特報第 12-330 號・第 12-335 號・第 12-336 號・第 12-337 號・第 12-338 號・第 12-321 號・第 12-323 '
-                '號・第 12-328 號、預備特報第 12-66 號、解說第 12-136 號與氣象資訊第 12-73 號、amo.go.kr 機場氣象 — 每列來源都連結於本頁下方。']],
+                '通仁公告、休館日清單背後的宮殿規則、氣象廳特報第 12-330 號・第 12-335 號・第 12-336 號・第 12-337 號・第 12-338 號・第 12-339 號・第 12-321 '
+                '號・第 12-323 號・第 12-328 號、預備特報第 12-66 號、解說第 12-136 號與氣象資訊第 12-73 號、amo.go.kr 機場氣象 — 每列來源都連結於本頁下方。']],
         'wx_h': '今日首爾：雪，2/−3°C，降水機率 67%',
         'wx_b': '降雪到約 06:00，清晨 −3°C、午後最高 2°C，降水機率 67%。週二轉晴：大致晴朗 1/−6°C；週三多雲 2/−6°C。日出 07:45、日落 17:21。',
         'act': [['首爾・仁川・京畿天氣',
-                 '京畿道（抱川、加平）大雪注意報生效中（第 12-335 號 04:10）；01:00 由第 12-330 號發布的京畿道（漣川）大雪注意報已於 05:50 解除（第 12-337 '
-                 '號）。首爾、仁川沒有生效中的大雪、寒流或預備特報：首都圈其他注意報已於前一日 20:30 前解除（第 12-321 號・第 12-323 號），寒流警報與注意報於 10:00 解除（第 '
-                 '12-302 號），原定京畿道（坡州西北部・東北部、楊州、東豆川）的大雪預備特報也於 04:20 解除（預備特報第 12-66 號）。降雪到約 06:00，京畿東北每小時 1〜3 '
-                 '公分（氣象廳解說第 12-136 號 04:40）。夜間積雪可能結冰，外出或前往機場時請注意結冰的道路與人行道。'],
+                 '首爾、仁川、京畿已沒有生效中的大雪注意報：京畿道（抱川、加平）的大雪注意報已於 06:30 解除（第 12-339 號），01:00 由第 12-330 號發布的京畿道（漣川）大雪注意報也已於 '
+                 '05:50 解除（第 12-337 號）— 首都圈 0。大雪注意報只留在本頁範圍外的江原道、全北。首爾、仁川沒有生效中的大雪、寒流或預備特報：首都圈其他注意報已於前一日 20:30 前解除（第 '
+                 '12-321 號・第 12-323 號），寒流警報與注意報於 10:00 解除（第 12-302 號），原定京畿道（坡州西北部・東北部、楊州、東豆川）的大雪預備特報也於 04:20 '
+                 '解除（預備特報第 12-66 號）。降雪到約 06:00，京畿東北每小時 1〜3 公分（氣象廳解說第 12-136 號 04:40）。夜間積雪可能結冰，外出或前往機場時請注意結冰的道路與人行道。'],
                 ['今天在首爾',
                  '大致正常營業的週一：週一公休 3 處（肉膾姊妹店、德壽宮、Leeum）休息，通仁市場 07:00–21:00 只有便當咖啡館休，景福宮 09:00–17:00、國立中央博物館到 '
                  '17:30、MMCA 首爾到 18:00、宗廟時間制觀覽 09:20–16:20、咖啡韓藥房 10:00–22:00、N首爾塔到 23:00。燈光 18:00–23:00、光化門市集 '
@@ -3057,9 +3064,9 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                   '今日首爾預報：雪，最高 2°C・最低 −3°C，降水機率 67%']]]},
  'cn': {'for': '2026-12-28',
         'calm': False,
-        'title': '周一 12/28：周一公休 3 处・京畿东北大雪注意报',
-        'desc': '已核对的 109 处今天（12 月 28 日周一）有 3 处固定公休（#41、#61、#78），其余 106 处开放。通仁市场市场区营业、便当咖啡馆休。京畿道（抱川・加平）大雪注意报（涟川 '
-                '05:50 解除），首尔・仁川无特报。首尔雪，2/−3°C。',
+        'title': '周一 12/28：周一公休 3 处・首都圈大雪注意报解除',
+        'desc': '已核对的 109 处今天（12 月 28 日周一）有 3 处固定公休（#41、#61、#78），其余 106 处开放。通仁市场市场区营业、便当咖啡馆休。抱川・加平大雪注意报 06:30 解除（第 '
+                '12-339 号），首尔・仁川・京畿无特报。首尔雪，2/−3°C。',
         'h1': '{cjk_day}首尔：周一公休 3 处，通仁市场照常营业',
         'sub': '{cjk_date} {time}（韩国时间）核对。已核对的 109 处中，今天 12 月 28 日（周一）有 3 处因周一固定公休而休息 — '
                '广藏市场的肉脍姊妹家（#41）、德寿宫（#61）、Leeum 美术馆（#78），三处都在 12 月 29 日（周二）重新开放。通仁市场 '
@@ -3070,27 +3077,27 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                '16:00）、咖啡韩药房 10:00–22:00、N首尔塔 10:00–23:00、首尔天空 10:30–22:00、COEX 水族馆 10:00–20:00（最后入场 19:00）、DDP '
                '10:00–20:00、The Hyundai Seoul 10:30–20:00（平日官方）、姊妹面条 09:00–18:00、万丈窟 09:00–17:00、Del Mondo '
                '06:00–24:00。太宗台循环巴士周一停运；广安里无人机秀今天没有演出（下次是 12 月 31 日 23:50 跨年倒数）；纛岛汉江公园的圣诞市集已于 27 日结束（夜间桑拿 '
-               '12/24–31）。光化门市集 17:30–22:00、首尔光 18:00–23:00，清溪川灯饰 18:00–23:00。天气：大雪注意报只在京畿道（抱川・加平）— 第 12-335 号（04:10 '
-               '发布・04:10 生效）；涟川（第 12-330 号 01:00）已于 05:50 解除（第 12-337 号），江原道（铁原）于 06:00 解除（第 12-338 '
-               '号）。首尔、仁川无特报，也无预备特报（第 12-66 号 04:20）。降雪到约 06:00，京畿东北每小时 1〜3 厘米（气象厅解说第 12-136 号 04:40），首尔最高 2°C。济州在 '
-               '00:00 解除所有陆地天气特报（第 12-328 号、济州第 12-87 号）；海上风浪注意报持续（济州北部・西部前海与南海南西部远海于 08:00 解除，第 12-338 号），济州机场风切到 '
-               '18:00、强风到 09:00，今天有 4 班预先取消。接下来：12 月 29 日（二）景福宫、宗庙、扎嘎其市场（第五个周二）休息；12 月 30 日（三）姊妹面条休息、国立中央博物馆与 MMCA '
-               '首尔夜间开馆到 21:00；12 月 31 日（四）无公休（广安里倒数 23:50、N首尔塔缆车到 24:00）；2027 年 1 月 1 日（五）DDP、The Hyundai '
-               'Seoul、晋州家、国立中央博物馆、Leeum、MMCA 首尔 6 处休息，另有白浅滩文化村服务中心休息，以及 N首尔塔观景台 1 月 1 日–3 月 31 日休馆开始。',
-        'badge': '今日 — 周一公休 3 处・抱川・加平大雪注意报',
+               '12/24–31）。光化门市集 17:30–22:00、首尔光 18:00–23:00，清溪川灯饰 18:00–23:00。天气：首尔、仁川、京畿没有大雪注意报 — 京畿道（抱川・加平）于 06:30 '
+               '解除（第 12-339 号），涟川于 05:50 解除（第 12-337 号）；也无预备特报（第 12-66 号 04:20）。大雪注意报只留在本页范围外的江原道、全北。降雪到约 '
+               '06:00，京畿东北每小时 1〜3 厘米（气象厅解说第 12-136 号 04:40），首尔最高 2°C。济州在 00:00 解除所有陆地天气特报（第 12-328 号、济州第 12-87 '
+               '号）；海上风浪注意报持续（济州北部・西部前海与南海南西部远海于 08:00 解除，第 12-338 号），济州机场风切到 18:00、强风到 09:00，今天有 4 班预先取消。接下来：12 月 29 '
+               '日（二）景福宫、宗庙、扎嘎其市场（第五个周二）休息；12 月 30 日（三）姊妹面条休息、国立中央博物馆与 MMCA 首尔夜间开馆到 21:00；12 月 31 日（四）无公休（广安里倒数 '
+               '23:50、N首尔塔缆车到 24:00）；2027 年 1 月 1 日（五）DDP、The Hyundai Seoul、晋州家、国立中央博物馆、Leeum、MMCA 首尔 6 '
+               '处休息，另有白浅滩文化村服务中心休息，以及 N首尔塔观景台 1 月 1 日–3 月 31 日休馆开始。',
+        'badge': '今日 — 周一公休 3 处・大雪注意报解除',
         'status_b': '今天 12 月 28 日（周一）有 3 处因周一固定公休而休息：广藏市场的肉脍姊妹家（#41）、德寿宫（#61）、Leeum 美术馆（#78），三处周二都会重新开放。通仁市场 '
                     '07:00–21:00（各店不同）营业，周一只有便当咖啡馆与铜钱销售休息（整个市场只在第三个周日公休，下一次 1 月 17 日）。万善 Hof（#38）12:00–05:00 '
                     '营业。周一营业时间：国立中央博物馆 09:30–17:30（最后入场 17:00）、MMCA 首尔 10:00–18:00、宗庙时间制观览 09:20–16:20、景福宫 '
                     '09:00–17:00（最后入场 16:00）、咖啡韩药房 10:00–22:00、N首尔塔 10:00–23:00、首尔天空 10:30–22:00、COEX 水族馆 '
-                    '10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。天气：大雪注意报只在京畿道（抱川・加平）（第 12-335 号 04:10）— 涟川已于 05:50 解除（第 '
-                    '12-337 号）；首尔、仁川无特报、无预备特报（第 12-66 号 04:20）；降雪到约 06:00，京畿东北每小时 1〜3 厘米（解说第 12-136 号 '
+                    '10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。天气：首尔、仁川、京畿没有大雪注意报 — 抱川・加平于 06:30 解除（第 12-339 号）、涟川于 '
+                    '05:50 解除（第 12-337 号）；无预备特报（第 12-66 号 04:20）；降雪到约 06:00，京畿东北每小时 1〜3 厘米（解说第 12-136 号 '
                     '04:40），路面可能结冰。济州在 00:00 解除所有陆地天气特报（第 12-328 号、济州第 12-87 号）；海上风浪注意报持续（济州北部・西部前海于 08:00 解除，第 '
                     '12-338 号），济州机场风切到 18:00、强风到 09:00，今天有 4 班预先取消。冬季行程照常：光化门灯光与市集每晚到 1 月 10 日、首尔广场溜冰场到 2 月 9 '
                     '日、年末深夜公交与出租车对策到 12 月 31 日、除夕敲钟在 12 月 31 日。',
         'status_rows': [['今天 12/28（一）',
                          '周一公休 3 处（#41・61・78）休息；通仁市场 07:00–21:00 市场区营业（便当咖啡馆・铜钱休息）；万善 Hof（#38）12:00–05:00 营业；国立中央博物馆 '
-                         '09:30–17:30、MMCA 首尔 10:00–18:00、宗庙时间制观览 09:20–16:20、咖啡韩药房 10:00–22:00；大雪注意报只在京畿道（抱川・加平）（第 '
-                         '12-335 号 04:10）— 涟川 05:50 解除（第 12-337 号）；首尔・仁川无特报；无预备特报（第 12-66 号 04:20）；降雪到约 06:00；济州 '
+                         '09:30–17:30、MMCA 首尔 10:00–18:00、宗庙时间制观览 09:20–16:20、咖啡韩药房 10:00–22:00；首尔・仁川・京畿无大雪注意报 — '
+                         '抱川・加平 06:30 解除（第 12-339 号）、涟川 05:50 解除（第 12-337 号）；无预备特报（第 12-66 号 04:20）；降雪到约 06:00；济州 '
                          '00:00 陆地特报全部解除（第 12-328 号），海上风浪注意报持续，济州机场风切到 18:00・强风到 09:00、4 班预先取消'],
                         ['明天 12/29（二）', '景福宫、宗庙、扎嘎其市场（第五个周二）休息。晴，1/−6°C'],
                         ['首尔天气', '降雪到约 06:00，清晨 −3°C、最高 2°C，降水概率 67%；日出 07:45、日落 17:21'],
@@ -3108,12 +3115,13 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                 '50 分钟、每场 200 人）、景福宫 09:00–17:00（最后入场 16:00）、咖啡韩药房 10:00–22:00、N首尔塔 10:00–23:00、首尔天空 '
                 '10:30–22:00、COEX 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00、The Hyundai Seoul '
                 '10:30–20:00（平日官方）。太宗台循环巴士周一停运；济州姊妹面条 09:00–18:00 营业（下次周三公休 12 月 30 日）。'],
-               ['京畿东北：大雪注意报 — 降雪到约 06:00',
-                '气象厅特报第 12-335 号（2026 年 12 月 28 日 04:10 发布・04:10 生效）维持京畿道（抱川、加平）大雪注意报（同份特报也涵盖全北（茂朱），不在本页范围；第 12-336 '
-                '号 05:45 另对全北（完州）发布）。特报第 12-337 号（05:50 发布・05:50 生效）解除 01:00 由第 12-330 号发布的京畿道（涟川）大雪注意报；第 12-338 '
-                '号（06:00 发布）于 06:00 解除江原道（铁原）大雪注意报，并于 08:00 '
-                '解除南海南西部远海与济州北部・西部前海的风浪注意报。首尔、仁川没有大雪注意报；首尔与京畿其余地区的注意报已在前一日 20:30 前解除（第 12-321 号・第 12-323 '
-                '号），寒潮警报与注意报于 10:00 解除（第 12-302 号）。预备特报第 12-66 号（04:20 '
+               ['首都圈：大雪注意报全部解除 — 抱川・加平 06:30 解除（第 12-339 号）、降雪到约 06:00',
+                '气象厅特报第 12-339 号（2026 年 12 月 28 日 06:30 发布・06:30 生效）解除京畿道（抱川、加平）大雪注意报 — 首尔、仁川、京畿已没有生效中的大雪注意报（首都圈 '
+                '0）。第 12-337 号（05:50 发布・05:50 生效）解除 01:00 由第 12-330 号发布的京畿道（涟川）大雪注意报；第 12-338 号（06:00 发布）于 06:00 '
+                '解除江原道（铁原）大雪注意报，并于 08:00 解除南海南西部远海与济州北部・西部前海的风浪注意报。第 12-335 号（04:10 '
+                '发布）曾对京畿道（抱川、加平）与全北（茂朱）发布大雪注意报（全北不在本页范围），第 12-336 号（05:45 '
+                '发布）另对全北（完州）发布。大雪注意报只留在本页范围外的江原道（杨口平地为警报，春川、华川、高城山地、洪川、麟蹄、杨口山地）与全北（完州、镇安、茂朱）。首尔与京畿其余地区的注意报已在前一日 '
+                '20:30 前解除（第 12-321 号・第 12-323 号），寒潮警报与注意报于 10:00 解除（第 12-302 号）。预备特报第 12-66 号（04:20 '
                 '发布）表示没有预备特报：原定今晨京畿道（东豆川、杨州、坡州东北部・西北部）的大雪预备特报，因正式特报发布可能性下降而解除。气象厅解说第 12-136 号（04:40 发布）：京畿东北的降雪到约 '
                 '06:00，每小时 1〜3 厘米。夜间积雪可能结冰，请注意结冰道路与人行道。'],
                ['本周预定',
@@ -3135,15 +3143,15 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                 '营业（下次周三公休 12 月 30 日）；万丈窟 09:00–17:00 营业（下次第一个周三休馆 2027 年 1 月 6 日）。济州 00:00 解除所有陆地天气特报（第 12-328 '
                 '号、济州第 12-87 号）；海上风浪注意报持续（济州北部・西部前海于 08:00 解除，第 12-338 号）；济州机场风切到 18:00、强风到 09:00，今天 4 班预先取消。'],
                ['查证来源',
-                '通仁公告、休馆日清单背后的宫殿规则、气象厅特报第 12-330 号・第 12-335 号・第 12-336 号・第 12-337 号・第 12-338 号・第 12-321 号・第 12-323 '
-                '号・第 12-328 号、预备特报第 12-66 号、解说第 12-136 号与气象信息第 12-73 号、amo.go.kr 机场气象 — 每列来源都链接于本页下方。']],
+                '通仁公告、休馆日清单背后的宫殿规则、气象厅特报第 12-330 号・第 12-335 号・第 12-336 号・第 12-337 号・第 12-338 号・第 12-339 号・第 12-321 '
+                '号・第 12-323 号・第 12-328 号、预备特报第 12-66 号、解说第 12-136 号与气象信息第 12-73 号、amo.go.kr 机场气象 — 每列来源都链接于本页下方。']],
         'wx_h': '今日首尔：雪，2/−3°C，降水概率 67%',
         'wx_b': '降雪到约 06:00，清晨 −3°C、午后最高 2°C，降水概率 67%。周二转晴：大致晴朗 1/−6°C；周三多云 2/−6°C。日出 07:45、日落 17:21。',
         'act': [['首尔・仁川・京畿天气',
-                 '京畿道（抱川、加平）大雪注意报生效中（第 12-335 号 04:10）；01:00 由第 12-330 号发布的京畿道（涟川）大雪注意报已于 05:50 解除（第 12-337 '
-                 '号）。首尔、仁川没有生效中的大雪、寒潮或预备特报：首都圈其他注意报已在前一日 20:30 前解除（第 12-321 号・第 12-323 号），寒潮警报与注意报于 10:00 解除（第 '
-                 '12-302 号），原定京畿道（坡州西北部・东北部、杨州、东豆川）的大雪预备特报也于 04:20 解除（预备特报第 12-66 号）。降雪到约 06:00，京畿东北每小时 1〜3 '
-                 '厘米（气象厅解说第 12-136 号 04:40）。夜间积雪可能结冰，外出或前往机场时请注意结冰的道路与人行道。'],
+                 '首尔、仁川、京畿已没有生效中的大雪注意报：京畿道（抱川、加平）的大雪注意报已于 06:30 解除（第 12-339 号），01:00 由第 12-330 号发布的京畿道（涟川）大雪注意报也于 '
+                 '05:50 解除（第 12-337 号）— 首都圈 0。大雪注意报只留在本页范围外的江原道、全北。首尔、仁川没有生效中的大雪、寒潮或预备特报：首都圈其他注意报已在前一日 20:30 前解除（第 '
+                 '12-321 号・第 12-323 号），寒潮警报与注意报于 10:00 解除（第 12-302 号），原定京畿道（坡州西北部・东北部、杨州、东豆川）的大雪预备特报也于 04:20 '
+                 '解除（预备特报第 12-66 号）。降雪到约 06:00，京畿东北每小时 1〜3 厘米（气象厅解说第 12-136 号 04:40）。夜间积雪可能结冰，外出或前往机场时请注意结冰的道路与人行道。'],
                 ['今天在首尔',
                  '大致正常营业的周一：周一公休 3 处（肉脍姊妹家、德寿宫、Leeum）休息，通仁市场 07:00–21:00 只有便当咖啡馆休，景福宫 09:00–17:00、国立中央博物馆到 '
                  '17:30、MMCA 首尔到 18:00、宗庙时间制观览 09:20–16:20、咖啡韩药房 10:00–22:00、N首尔塔到 23:00。灯光 18:00–23:00、光化门市集 '
@@ -3174,9 +3182,9 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                   '今日首尔预报：雪，最高 2°C・最低 −3°C，降水概率 67%']]]},
  'es': {'for': '2026-12-28',
         'calm': False,
-        'title': 'Lunes 28: 3 cierres; aviso de nevada en el norte de Gyeonggi',
-        'desc': 'Tres de los 109 cierran hoy (lun 28 dic: #41, #61, #78). Tongin Market abre; lunchbox cerrada. '
-                'Aviso de nevada en el norte de Gyeonggi.',
+        'title': 'Lunes 28: 3 cierres; sin avisos de nieve en la capital',
+        'desc': 'Tres de los 109 cierran hoy (lun 28 dic: #41, #61, #78). Tongin Market abre; lunchbox cerrada. Sin '
+                'aviso de nieve en Seúl·Incheon·Gyeonggi.',
         'h1': 'Seúl, {es_day}: tres cierres del lunes y Tongin Market abierto',
         'sub': 'Revisado el {es_long}, {time} KST. Tres de los 109 comprobados cierran hoy, lunes 28 de diciembre, '
                'por su descanso semanal: Yukhoe Jamaejip (#41) en el Mercado Gwangjang, Deoksugung (#61) y el Leeum '
@@ -3195,22 +3203,22 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                'Taejongdae no funciona los lunes; el espectáculo de drones de Gwangalli no vuela hoy (próximo: '
                'cuenta atrás el 31 de diciembre a las 23:50); el mercado navideño de Ttukseom terminó el 27 de '
                'diciembre (sauna nocturna 24–31 de diciembre). Gwanghwamun Market 17:30–22:00 y Seoul Light '
-               'Gwanghwamun 18:00–23:00; farolillos de Cheonggyecheon 18:00–23:00. Tiempo: el aviso de nevada '
-               'intensa queda solo en Gyeonggi (Pocheon, Gapyeong) — KMA 12-335 (04:10); el de Gyeonggi (Yeoncheon; '
-               'KMA 12-330, 01:00) se levantó a las 05:50 (KMA 12-337) y el de Gangwon (Cheorwon) a las 06:00 '
-               '(12-338); ni en Seúl ni en Incheon hay aviso, y no hay aviso preliminar (KMA 12-66, 04:20). La nieve '
-               'termina cerca de las 06:00, fuerte en el noreste de Gyeonggi a 1–3 cm por hora (KMA, comentario '
-               '12-136, 04:40), y Seúl marca 2 °C de máxima. En Jeju se levantaron todos los avisos de tierra a las '
-               '00:00 (KMA 12-328 / Jeju 12-87); sigue un aviso marítimo de olas (el de las aguas costeras del norte '
-               'y oeste de Jeju y el del sur del mar del Sur occidental lejano se levanta a las 08:00, KMA 12-338), '
-               'y en el aeropuerto de Jeju la cizalladura llega hasta las 18:00 y el viento fuerte hasta las 09:00, '
-               'con cuatro vuelos precancelados hoy. Próximos días: martes 29 Gyeongbokgung, Jongmyo y el Mercado '
-               'Jagalchi (quinto martes) cierran; miércoles 30 cierra Jamae Guksu y el Museo Nacional y MMCA Seúl '
-               'abren hasta las 21:00; jueves 31 no hay cierres (cuenta atrás de Gwangalli 23:50, teleférico de N '
-               'Seoul Tower hasta las 24:00); viernes 1 de enero DDP, The Hyundai Seoul, Jinju-jip, el Museo '
-               'Nacional, Leeum y MMCA Seúl cierran (6), además del centro de información de Heuinyeoul y el '
-               'observatorio de N Seoul Tower desde el 1 de enero.',
-        'badge': 'HOY — 3 CIERRES DEL LUNES · AVISO DE NIEVE EN NORTE DE GYEONGGI',
+               'Gwanghwamun 18:00–23:00; farolillos de Cheonggyecheon 18:00–23:00. Tiempo: no hay aviso de nevada '
+               'intensa en Seúl, Incheon ni Gyeonggi — el de Gyeonggi (Pocheon, Gapyeong) se levantó a las 06:30 '
+               '(KMA 12-339), tras el de Yeoncheon a las 05:50 (KMA 12-337) — y no hay aviso preliminar (KMA 12-66, '
+               '04:20); los avisos de nevada intensa quedan solo fuera de las regiones que sigue esta página '
+               '(Gangwon, Jeonbuk). La nieve termina cerca de las 06:00, fuerte en el noreste de Gyeonggi a 1–3 cm '
+               'por hora (KMA, comentario 12-136, 04:40), y Seúl marca 2 °C de máxima. En Jeju se levantaron todos '
+               'los avisos de tierra a las 00:00 (KMA 12-328 / Jeju 12-87); sigue un aviso marítimo de olas (el de '
+               'las aguas costeras del norte y oeste de Jeju y el del sur del mar del Sur occidental lejano se '
+               'levanta a las 08:00, KMA 12-338), y en el aeropuerto de Jeju la cizalladura llega hasta las 18:00 y '
+               'el viento fuerte hasta las 09:00, con cuatro vuelos precancelados hoy. Próximos días: martes 29 '
+               'Gyeongbokgung, Jongmyo y el Mercado Jagalchi (quinto martes) cierran; miércoles 30 cierra Jamae '
+               'Guksu y el Museo Nacional y MMCA Seúl abren hasta las 21:00; jueves 31 no hay cierres (cuenta atrás '
+               'de Gwangalli 23:50, teleférico de N Seoul Tower hasta las 24:00); viernes 1 de enero DDP, The '
+               'Hyundai Seoul, Jinju-jip, el Museo Nacional, Leeum y MMCA Seúl cierran (6), además del centro de '
+               'información de Heuinyeoul y el observatorio de N Seoul Tower desde el 1 de enero.',
+        'badge': 'HOY — 3 CIERRES DEL LUNES · AVISOS DE NIEVE LEVANTADOS',
         'status_b': 'Hoy, lunes 28 de diciembre, cierran tres lugares por su descanso del lunes: Yukhoe Jamaejip '
                     '(#41) en el Mercado Gwangjang, Deoksugung (#61) y el Leeum Museum (#78); los tres reabren el '
                     'martes. Tongin Market abre de 07:00 a 21:00 (según la tienda): solo la cafetería del lunchbox y '
@@ -3219,11 +3227,11 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                     'de Corea 09:30–17:30 (última entrada 17:00), MMCA Seúl 10:00–18:00, Jongmyo en visitas con '
                     'horario 09:20–16:20, Gyeongbokgung 09:00–17:00 (última entrada 16:00), Coffee Hanyakbang '
                     '10:00–22:00, N Seoul Tower 10:00–23:00, Seoul Sky 10:30–22:00, Coex Aquarium 10:00–20:00 '
-                    '(última entrada 19:00), DDP 10:00–20:00. Tiempo: aviso de nevada intensa solo en Gyeonggi '
-                    '(Pocheon·Gapyeong) (KMA 12-335, 04:10) — Yeoncheon se levantó a las 05:50 (KMA 12-337); sin '
-                    'aviso en Seúl ni en Incheon, sin aviso preliminar (KMA 12-66, 04:20); la nieve termina cerca de '
-                    'las 06:00, fuerte en el noreste de Gyeonggi a 1–3 cm por hora (comentario KMA 12-136, 04:40), '
-                    'así que las calles pueden helarse. En Jeju se levantaron todos los avisos de tierra a las 00:00 '
+                    '(última entrada 19:00), DDP 10:00–20:00. Tiempo: no hay aviso de nevada intensa en Seúl, '
+                    'Incheon ni Gyeonggi — Pocheon·Gapyeong se levantó a las 06:30 (KMA 12-339) y Yeoncheon a las '
+                    '05:50 (KMA 12-337); sin aviso preliminar (KMA 12-66, 04:20); la nieve termina cerca de las '
+                    '06:00, fuerte en el noreste de Gyeonggi a 1–3 cm por hora (comentario KMA 12-136, 04:40), así '
+                    'que las calles pueden helarse. En Jeju se levantaron todos los avisos de tierra a las 00:00 '
                     '(KMA 12-328 / Jeju 12-87); sigue un aviso marítimo de olas (aguas costeras del norte y oeste de '
                     'Jeju y sur del mar del Sur occidental lejano, 08:00, KMA 12-338) y en el aeropuerto de Jeju la '
                     'cizalladura llega hasta las 18:00 y el viento fuerte hasta las 09:00, con cuatro vuelos '
@@ -3235,11 +3243,11 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                          'Tres cierres del lunes (#41·61·78); callejones de Tongin Market 07:00–21:00, cafetería del '
                          'lunchbox y monedas cerradas; Manseon Hof (#38) 12:00–05:00; Museo Nacional 09:30–17:30, '
                          'MMCA Seúl 10:00–18:00, Jongmyo visitas con horario 09:20–16:20, Coffee Hanyakbang '
-                         '10:00–22:00; aviso de nevada solo en Gyeonggi (Pocheon·Gapyeong) (KMA 12-335, 04:10) — '
-                         'Yeoncheon levantado 05:50 (KMA 12-337); ninguno en Seúl·Incheon; sin aviso preliminar (KMA '
-                         '12-66, 04:20); nieve hasta cerca de las 06:00; en Jeju avisos de tierra todos levantados '
-                         '00:00 (KMA 12-328), sigue el aviso marítimo de olas, aeropuerto de Jeju: cizalladura hasta '
-                         '18:00 y viento fuerte hasta 09:00, 4 vuelos precancelados'],
+                         '10:00–22:00; sin aviso de nevada en Seúl·Incheon·Gyeonggi — Pocheon·Gapyeong levantado '
+                         '06:30 (KMA 12-339), Yeoncheon 05:50 (KMA 12-337); sin aviso preliminar (KMA 12-66, 04:20); '
+                         'nieve hasta cerca de las 06:00; en Jeju avisos de tierra todos levantados 00:00 (KMA '
+                         '12-328), sigue el aviso marítimo de olas, aeropuerto de Jeju: cizalladura hasta 18:00 y '
+                         'viento fuerte hasta 09:00, 4 vuelos precancelados'],
                         ['Mañana, mar 29 dic',
                          'Cierran Gyeongbokgung, Jongmyo y el Mercado Jagalchi (quinto martes). Despejado, 1/−6 °C'],
                         ['Seúl hoy',
@@ -3270,22 +3278,27 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                 'Sky 10:30–22:00, Coex Aquarium 10:00–20:00 (última entrada 19:00), DDP 10:00–20:00, The Hyundai '
                 'Seoul 10:30–20:00 (oficial entre semana). El bus circular de Taejongdae no funciona los lunes; '
                 'Jamae Guksu en Jeju abre 09:00–18:00 (próximo cierre de miércoles 30 de diciembre).'],
-               ['Norte de Gyeonggi: aviso de nevada intensa — nieve hasta las 06:00',
-                'El aviso especial 12-335 de la KMA (emitido a las 04:10 del 28 de diciembre de 2026, efectivo '
-                '04:10) mantiene un aviso de nevada intensa para Gyeonggi (Pocheon, Gapyeong); el mismo aviso cubre '
-                'también Jeonbuk (Muju), fuera de la región que sigue esta página, y el 12-336 (emitido a las 05:45) '
-                'añadió Jeonbuk (Wanju). El aviso especial 12-337 (emitido y efectivo a las 05:50) levantó el aviso '
-                'de nevada intensa para Gyeonggi (Yeoncheon), emitido a la 01:00 en el 12-330, y el 12-338 (emitido '
-                'a las 06:00) levantó Gangwon (Cheorwon) a las 06:00 y el aviso marítimo de olas del sur del mar del '
-                'Sur occidental lejano y de las aguas costeras del norte y oeste de Jeju a las 08:00. No hay aviso '
-                'de nevada intensa en Seúl ni en Incheon; los avisos del resto de Gyeonggi y de Seúl se levantaron '
-                'antes de las 20:30 del 27 de diciembre (12-321, 12-323) y el aviso y la alerta de ola de frío a las '
-                '10:00 (12-302). El aviso preliminar 12-66 (emitido a las 04:20) no lista ningún aviso preliminar: '
-                'el aviso preliminar de nevada intensa previsto esta madrugada para Gyeonggi (Dongducheon, Yangju, '
-                'noreste y noroeste de Paju) se levantó al bajar la probabilidad de un aviso formal. El comentario '
-                'KMA 12-136 (emitido a las 04:40): la nieve termina cerca de las 06:00 a 1–3 cm por hora en el '
-                'noreste de Gyeonggi, con 1–5 cm previstos hoy en el noreste de Gyeonggi y 1–3 cm en el resto del '
-                'área capitalina. La nieve puede helarse durante la noche: cuidado con calzadas y aceras heladas.'],
+               ['Área capitalina: avisos de nevada intensa todos levantados — Pocheon·Gapyeong a las 06:30 (KMA '
+                '12-339); nieve hasta cerca de las 06:00',
+                'El aviso especial 12-339 de la KMA (emitido a las 06:30 del 28 de diciembre de 2026, efectivo '
+                '06:30) levantó el aviso de nevada intensa para Gyeonggi (Pocheon, Gapyeong) — no hay aviso de '
+                'nevada intensa en vigor en Seúl, Incheon ni Gyeonggi (el área capitalina: 0). Le siguen el 12-337 '
+                '(emitido y efectivo a las 05:50), que levantó Gyeonggi (Yeoncheon) emitido a la 01:00 en el 12-330, '
+                'y el 12-338 (emitido a las 06:00), que levantó Gangwon (Cheorwon) a las 06:00 y el aviso marítimo '
+                'de olas del sur del mar del Sur occidental lejano y de las aguas costeras del norte y oeste de Jeju '
+                'a las 08:00. El aviso especial 12-335 (emitido a las 04:10) había emitido el aviso para Gyeonggi '
+                '(Pocheon, Gapyeong) y Jeonbuk (Muju), fuera de las regiones que sigue esta página, y el 12-336 '
+                '(emitido a las 05:45) añadió Jeonbuk (Wanju). Los avisos de nevada intensa quedan fuera de las '
+                'regiones que sigue esta página: Gangwon (Yanggu llanura en nivel de alerta; Chuncheon, Hwacheon, '
+                'tierras altas de Goseong, Hongcheon, Inje, tierras altas de Yanggu) y Jeonbuk (Wanju, Jinan, Muju). '
+                'Los avisos que cubrían el resto de Gyeonggi y Seúl se levantaron antes de las 20:30 del 27 de '
+                'diciembre (12-321, 12-323) y el aviso y la alerta de ola de frío a las 10:00 (12-302). El aviso '
+                'preliminar 12-66 (emitido a las 04:20) no lista ningún aviso preliminar: el aviso preliminar de '
+                'nevada intensa previsto esta madrugada para Gyeonggi (Dongducheon, Yangju, noreste y noroeste de '
+                'Paju) se levantó al bajar la probabilidad de un aviso formal. El comentario KMA 12-136 (emitido a '
+                'las 04:40): la nieve termina cerca de las 06:00 a 1–3 cm por hora en el noreste de Gyeonggi, con '
+                '1–5 cm previstos hoy en el noreste de Gyeonggi y 1–3 cm en el resto del área capitalina. La nieve '
+                'puede helarse durante la noche: cuidado con calzadas y aceras heladas.'],
                ['La semana que viene',
                 'Martes 29: cierran Gyeongbokgung, Jongmyo y el Mercado Jagalchi (quinto martes de diciembre). '
                 'Miércoles 30: cierra Jamae Guksu; el Museo Nacional y MMCA Seúl abren hasta las 21:00; Jongmyo, '
@@ -3320,24 +3333,26 @@ DAY_COPY = {'en': {'for': '2026-12-28',
                 'las 09:00, y hoy hay cuatro vuelos precancelados.'],
                ['Dónde comprobarlo',
                 'El aviso de Tongin que lleva el lugar, la regla de palacios tras la lista de festivos, los avisos '
-                'especiales KMA 12-330, 12-335, 12-336, 12-337, 12-338, 12-321, 12-323 y 12-328, el aviso preliminar '
-                '12-66, el comentario 12-136 y la información meteorológica 12-73, y el tiempo aeroportuario en '
-                'amo.go.kr — cada fila enlaza su fuente al pie de esta página.']],
+                'especiales KMA 12-330, 12-335, 12-336, 12-337, 12-338, 12-339, 12-321, 12-323 y 12-328, el aviso '
+                'preliminar 12-66, el comentario 12-136 y la información meteorológica 12-73, y el tiempo '
+                'aeroportuario en amo.go.kr — cada fila enlaza su fuente al pie de esta página.']],
         'wx_h': 'Seúl hoy: nieve, 2/−3 °C, 67% de precipitación',
         'wx_b': 'Nieve hasta cerca de las 06:00, −3 °C antes de amanecer y 2 °C de máxima por la tarde, 67% de '
                 'probabilidad de precipitación. El martes despeja: mayormente despejado 1/−6 °C; el miércoles, '
                 'nubosidad mayor 2/−6 °C. Amanecer 07:45, atardecer 17:21.',
         'act': [['Tiempo en Seúl, Incheon y Gyeonggi',
-                 'El noreste de Gyeonggi mantiene aviso de nevada intensa para Gyeonggi (Pocheon, Gapyeong) desde '
-                 'las 04:10 (KMA 12-335); el aviso para Gyeonggi (Yeoncheon), emitido a la 01:00 (KMA 12-330), se '
-                 'levantó a las 05:50 (KMA 12-337). En Seúl e Incheon no hay aviso de nevada intensa, de ola de frío '
-                 'ni preliminar: los demás avisos del área capitalina se levantaron antes de las 20:30 del 27 de '
-                 'diciembre (12-321, 12-323) y el aviso y la alerta de ola de frío a las 10:00 (12-302); el aviso '
-                 'preliminar previsto para Gyeonggi (Paju noroeste, Paju noreste, Yangju, Dongducheon) se levantó a '
-                 'las 04:20 (aviso preliminar 12-66). La nieve termina cerca de las 06:00 (comentario KMA 12-136, '
-                 '04:40) a 1–3 cm por hora en el noreste de Gyeonggi; se esperan 1–5 cm más allí hoy y 1–3 cm en el '
-                 'resto del área capitalina. La nieve caída durante la noche puede helarse, así que vigila calzadas '
-                 'y aceras heladas al salir y camino al aeropuerto.'],
+                 'No hay aviso de nevada intensa en vigor en Seúl, Incheon ni Gyeonggi: el aviso para Gyeonggi '
+                 '(Pocheon, Gapyeong) se levantó a las 06:30 (KMA 12-339), tras el de Gyeonggi (Yeoncheon), emitido '
+                 'a la 01:00 (KMA 12-330), a las 05:50 (KMA 12-337) — el área capitalina está en 0. Los avisos de '
+                 'nevada intensa quedan solo fuera de las regiones que sigue esta página (Gangwon y Jeonbuk). En '
+                 'Seúl e Incheon no hay aviso de nevada intensa, de ola de frío ni preliminar: los demás avisos del '
+                 'área capitalina se levantaron antes de las 20:30 del 27 de diciembre (12-321, 12-323) y el aviso y '
+                 'la alerta de ola de frío a las 10:00 (12-302); el aviso preliminar previsto para Gyeonggi (Paju '
+                 'noroeste, Paju noreste, Yangju, Dongducheon) se levantó a las 04:20 (aviso preliminar 12-66). La '
+                 'nieve termina cerca de las 06:00 (comentario KMA 12-136, 04:40) a 1–3 cm por hora en el noreste de '
+                 'Gyeonggi; se esperan 1–5 cm más allí hoy y 1–3 cm en el resto del área capitalina. La nieve caída '
+                 'durante la noche puede helarse, así que vigila calzadas y aceras heladas al salir y camino al '
+                 'aeropuerto.'],
                 ['Hoy en Seúl',
                  'Un lunes con la ciudad casi abierta: tres lugares cierran por su descanso del lunes (Yukhoe '
                  'Jamaejip, Deoksugung, Leeum), los callejones de Tongin Market abren 07:00–21:00 con solo la '
@@ -3525,34 +3540,37 @@ for _lang, _row in BELL_SRC.items():
     PAGES[_lang]['src'].append(list(_row))
 
 
-# ---------------------------------------------------------------- 2026-12-28 06:00
-# 06:00 KST warning table: heavy snow advisory remains for Gyeonggi (Pocheon, Gapyeong)
-# (12-335, 04:10); Gyeonggi (Yeoncheon) lifted 05:50 (12-337); Gangwon (Cheorwon) lifted
-# 06:00 and the wind-wave advisory for the South Sea western far sea and the northern and
-# western Jeju coastal waters lifted at 08:00 (12-338). Jeonbuk (Wanju) added 05:45 (12-336);
-# Jeonbuk (Muju) in 12-335 — both outside the tracked regions. No advisory in Seoul or
-# Incheon, no preliminary advisory (12-66, 04:20). KMA commentary 12-136 (04:40): snow ends
-# around 06:00, 1-3 cm/h in north-east Gyeonggi. Jeju land advisories stay lifted (12-328,
-# 00:00). Airport observations 06:00 KST (AMO): ICN sleet 1.1 C, NW 10 kt, vis 8,000 m,
-# ceiling 800 ft, windshear warning ended 06:00 (none in effect); PUS mostly cloudy
-# -1.0 C, no warning; CJU mostly cloudy 8.2 C, W 12 kt, windshear extended to 18:00, strong
-# wind extended to 09:00, four flights pre-cancelled. Refresh or delete when these lift.
+# ---------------------------------------------------------------- 2026-12-28 06:30
+# The 28 December morning weather story closed at 06:30: special report 12-339
+# lifted the heavy snow advisory for Gyeonggi (Pocheon, Gapyeong), the last one in
+# the capital area (12-337 had lifted Yeoncheon at 05:50, 12-338 Gangwon (Cheorwon)
+# at 06:00). No heavy snow advisory is in effect in Seoul, Incheon or Gyeonggi — the
+# capital area is at 0; heavy snow advisories remain outside the tracked regions in
+# Gangwon and Jeonbuk. Preliminary report 12-66 (04:20) lists none. The airport block
+# keeps the 06:00 readings (ICN windshear ended; CJU windshear to 18:00, strong wind
+# to 09:00, four flights pre-cancelled).
 JEJU_NOTICES = {}
 JEJU_SRC = {}
-METRO_NOTICES = {'en': ['Northern Gyeonggi: heavy snow advisory for Pocheon·Gapyeong (04:10) — Yeoncheon lifted 05:50 (KMA 12-337); '
-        'no advisory in Seoul or Incheon, no preliminary advisory (12-66)',
-        [['Heavy snow advisory for Gyeonggi (Pocheon, Gapyeong) — KMA 12-335 (04:10); Yeoncheon lifted 05:50 '
-          '(12-337)',
-          "Korea's weather agency (KMA) keeps a heavy snow advisory for Gyeonggi (Pocheon, Gapyeong), issued at "
-          '04:10 on 28 December 2026 (special report 12-335, issued 04:10, effective 04:10); the same report also '
-          'covers Jeonbuk (Muju), outside the regions this page tracks, and 12-336 (issued 05:45) added Jeonbuk '
-          '(Wanju). Special report 12-337 (issued 05:50, effective 05:50) lifted the heavy snow advisory for '
-          'Gyeonggi (Yeoncheon) that 12-330 had issued at 01:00, and 12-338 (issued 06:00) lifted Gangwon (Cheorwon) '
+METRO_NOTICES = {'en': ['Capital area: heavy snow advisories all lifted — Pocheon·Gapyeong 06:30 (KMA 12-339); no advisory in '
+        'Seoul·Incheon·Gyeonggi, no preliminary advisory (12-66)',
+        [['Heavy snow advisory lifted for Gyeonggi (Pocheon, Gapyeong) — KMA 12-339 (06:30); capital area at 0',
+          'KMA special report 12-339 (issued 06:30 on 28 December 2026, effective 06:30) lifted the heavy snow '
+          'advisory for Gyeonggi (Pocheon, Gapyeong) — no heavy snow advisory is now in effect in Seoul, Incheon or '
+          'Gyeonggi (the capital area: 0). It follows 12-337 (issued 05:50, effective 05:50), which lifted Gyeonggi '
+          '(Yeoncheon) that 12-330 had issued at 01:00, and 12-338 (issued 06:00), which lifted Gangwon (Cheorwon) '
           'at 06:00 and the wind-wave advisory for the South Sea western far sea and the northern and western Jeju '
-          'coastal waters at 08:00. No heavy snow advisory is in effect in Seoul or Incheon; the advisories that had '
-          'covered the rest of Gyeonggi and Seoul were lifted by 20:30 on 27 December (12-321, 12-323) and the '
-          'cold-wave warning and advisory at 10:00 (12-302). KMA commentary 12-136 (issued 04:40) says snow ends '
-          'around 06:00, with 1–3 cm an hour in north-east Gyeonggi.'],
+          'coastal waters at 08:00. Special report 12-335 (issued 04:10) had issued the advisory for Gyeonggi '
+          '(Pocheon, Gapyeong) and Jeonbuk (Muju), outside the regions this page tracks, and 12-336 (issued 05:45) '
+          'added Jeonbuk (Wanju). Heavy snow advisories remain outside the regions this page tracks: Gangwon (Yanggu '
+          'plain at warning level; Chuncheon, Hwacheon, Goseong highlands, Hongcheon, Inje, Yanggu highlands) and '
+          'Jeonbuk (Wanju, Jinan, Muju). The advisories that had covered the rest of Gyeonggi and Seoul were lifted '
+          'by 20:30 on 27 December (12-321, 12-323) and the cold-wave warning and advisory at 10:00 (12-302). '
+          'Preliminary report 12-66 (issued 04:20) lists no preliminary advisory: the heavy snow preliminary '
+          'advisory planned for early this morning for Gyeonggi (Dongducheon, Yangju, north-east and north-west '
+          'Paju) was lifted as the chance of a formal advisory fell. KMA commentary 12-136 (issued 04:40): snow ends '
+          'around 06:00 at 1–3 cm an hour in north-east Gyeonggi, with 1–5 cm expected today in north-east Gyeonggi '
+          'and 1–3 cm elsewhere in the capital area. Melted snow can freeze overnight — take care on icy roads and '
+          'pavements.'],
          ['No preliminary advisory — KMA preliminary report 12-66 (04:20)',
           'KMA preliminary report 12-66 (issued 04:20 on 28 December 2026) lists no preliminary special report. It '
           'lifted the heavy snow preliminary advisory planned for early this morning for Gyeonggi (Dongducheon, '
@@ -3566,27 +3584,33 @@ METRO_NOTICES = {'en': ['Northern Gyeonggi: heavy snow advisory for Pocheon·Gap
           'cloudy, 8.2 °C, west wind 12 kt, visibility over 10 km, ceiling 3,500 ft; airport windshear (take-off and '
           'landing) runs to 18:00 and the strong-wind warning to 09:00, and four flights are pre-cancelled today.'],
          ['Before you go out',
-          'Seoul is at 2 °C at its warmest with snow ending around 06:00; Gyeonggi (Pocheon, Gapyeong) is under a '
-          'heavy snow advisory with 1–3 cm an hour possible until about 06:00. Snow that fell overnight can freeze — '
-          'watch for icy roads and pavements. Incheon (ICN) at 06:00 shows sleet 1.1 °C with no airport warning (the '
-          'windshear warning ended at 06:00); Gimhae (PUS) at 06:00 is mostly cloudy −1.0 °C with no airport '
-          'warning; Jeju (CJU) at 06:00 is mostly cloudy 8.2 °C with windshear to 18:00 and strong wind to 09:00.']]],
- 'ja': ['京畿道（抱川・加平）に大雪注意報（04:10）— 漣川は05:50に解除（気象庁第12-337号）。ソウル・仁川は特報なし、予備特報なし（第12-66号）',
-        [['京畿道（抱川、加平）に大雪注意報 — 気象庁第12-335号（04:10）、漣川は05:50に解除（第12-337号）',
-          '韓国気象庁は2026年12月28日04:10、京畿道（抱川、加平）に大雪注意報を発表し継続中です（特報第12-335号、04:10発表・04:10発効）。同じ特報は全北（茂朱）にも発表しており、当ページの対象外です。第12-336号（05:45発表）は全北（完州）に大雪注意報を発表しました。特報第12-337号（05:50発表・05:50発効）は01:00に第12-330号で発表した京畿道（漣川）の大雪注意報を解除し、第12-338号（06:00発表）は江原道（鉄原）の大雪注意報を06:00に、南海南西部沖と済州北部・西部前海の波高注意報を08:00に解除しました。ソウル・仁川に大雪注意報はなく、ソウル・京畿の他の地域の注意報は前日20:30までに（第12-321号・第12-323号）、寒波警報・注意報は10:00に（第12-302号）解除されています。気象庁解説第12-136号（04:40発表）：雪は06:00ごろまで、京畿北東部では1時間に1〜3cm。'],
+          'Seoul is at 2 °C at its warmest with snow ending around 06:00; no weather advisory is in effect in Seoul, '
+          'Incheon or Gyeonggi — the Gyeonggi (Pocheon, Gapyeong) heavy snow advisory was lifted at 06:30 (KMA '
+          '12-339). Snow that fell overnight can freeze — watch for icy roads and pavements. Incheon (ICN) at 06:00 '
+          'shows sleet 1.1 °C with no airport warning (the windshear warning ended at 06:00); Gimhae (PUS) at 06:00 '
+          'is mostly cloudy −1.0 °C with no airport warning; Jeju (CJU) at 06:00 is mostly cloudy 8.2 °C with '
+          'windshear to 18:00 and strong wind to 09:00.']]],
+ 'ja': ['首都圏：大雪注意報はすべて解除 — 抱川・加平 06:30（気象庁第12-339号）。ソウル・仁川・京畿は特報なし、予備特報なし（第12-66号）',
+        [['京畿道（抱川、加平）の大雪注意報を解除 — 気象庁第12-339号（06:30）、首都圏0',
+          '気象庁特報第12-339号（2026年12月28日06:30発表・06:30発効）は京畿道（抱川、加平）の大雪注意報を解除しました — '
+          'ソウル・仁川・京畿に発効中の大雪注意報はなく、首都圏は0です。第12-337号（05:50発表・05:50発効）は01:00に第12-330号で発表した京畿道（漣川）の大雪注意報を解除し、第12-338号（06:00発表）は江原道（鉄原）の大雪注意報を06:00に、南海南西部沖と済州北部・西部前海の波高注意報を08:00に解除しました。第12-335号（04:10発表）は京畿道（抱川、加平）と全北（茂朱）に大雪注意報を発表しており（全北は当ページの対象外）、第12-336号（05:45発表）は全北（完州）に発表しました。大雪注意報は当ページの対象外である江原道（楊口平地は警報、春川、華川、高城山地、洪川、麟蹄、楊口山地）と全北（完州、鎮安、茂朱）に残っています。ソウル・京畿の他の地域の注意報は前日20:30までに（第12-321号・第12-323号）、寒波警報・注意報は10:00に（第12-302号）解除されています。予備特報第12-66号（04:20発表）は予備特報なし：今朝早くに予定されていた京畿道（東豆川、楊州、坡州北東部・北西部）の大雪予備特報は、正式な特報の発表可能性が下がり解除されました。気象庁解説第12-136号（04:40発表）：京畿北東部の雪は06:00ごろまで1時間に1〜3cm、今日の予想降雪量は京畿北東部1〜5cm、首都圏のその他1〜3cm。夜間に積もった雪が凍ることがあるため、凍結した道路や歩道に注意してください。'],
          ['予備特報なし — 気象庁予備特報第12-66号（04:20）',
           '気象庁予備特報第12-66号（2026年12月28日04:20発表）は予備特報なしとしています。今朝早くに予定されていた京畿道（東豆川、楊州、坡州北東部・北西部）の大雪予備特報は、正式な特報の発表可能性が下がり解除されました。確認済みのソウル109か所は月曜の営業時間どおりで、臨時休業の告知は確認されていません。'],
          ['済州：00:00に陸上特報すべて解除 — 第12-328号・済州第12-87号',
           '済州道（済州道山地・済州市中山間・西帰浦市中山間）の大雪注意報は28日00:00に解除されました（気象庁第12-328号、済州地域第12-87号）。済州の陸上に気象特報は残っていません。済州の残る海域には波高注意報が継続し、済州北部・西部前海は08:00に解除されます（第12-338号）。済州国際空港06:00：くもり、8.2℃、西の風12ノット、視程10km以上、雲底3,500フィート。離着陸のウインドシアは18:00まで、強風は09:00までで、本日4便が事前欠航です。'],
          ['外出前に',
-          'ソウルは最高2℃で雪は06:00ごろまで、京畿道（抱川、加平）は大雪注意報が発効中で06:00ごろまで1時間に1〜3cmの雪が降る可能性があります。夜間に積もった雪が凍ることがあるため、凍結した道路と歩道に注意してください。仁川（ICN）06:00はみぞれ1.1℃で空港特報なし（ウインドシア特報は06:00に終了）、金海（PUS）06:00はくもり−1.0℃で空港特報なし、済州（CJU）06:00はくもり8.2℃でウインドシアは18:00まで、強風は09:00まで。']]],
- 'tw': ['京畿道（抱川・加平）大雪注意報（04:10）— 漣川已於 05:50 解除（第 12-337 號）。首爾、仁川無特報，無預備特報（第 12-66 號）',
-        [['京畿道（抱川、加平）大雪注意報 — 氣象廳第 12-335 號（04:10）；漣川 05:50 解除（第 12-337 號）',
-          '韓國氣象廳於 2026 年 12 月 28 日 04:10 對京畿道（抱川、加平）發布大雪注意報並持續生效（特報第 12-335 號，04:10 發布・04:10 '
-          '生效）。同份特報也涵蓋全北（茂朱），不在本頁範圍。第 12-336 號（05:45 發布）另對全北（完州）發布大雪注意報。特報第 12-337 號（05:50 發布・05:50 生效）解除 01:00 由第 '
-          '12-330 號發布的京畿道（漣川）大雪注意報；第 12-338 號（06:00 發布）於 06:00 解除江原道（鐵原）大雪注意報，並於 08:00 '
-          '解除南海南西部遠海與濟州北部・西部前海的風浪注意報。首爾、仁川沒有大雪注意報；首爾與京畿其餘地區的注意報已於前一日 20:30 前解除（第 12-321 號・第 12-323 號），寒流警報與注意報於 '
-          '10:00 解除（第 12-302 號）。氣象廳解說第 12-136 號（04:40 發布）：降雪到約 06:00，京畿東北每小時 1〜3 公分。'],
+          'ソウルは最高2℃で雪は06:00ごろまで、ソウル・仁川・京畿に発効中の気象特報はありません — '
+          '京畿道（抱川、加平）の大雪注意報は06:30に解除されました（第12-339号）。夜間に積もった雪が凍ることがあるため、凍結した道路と歩道に注意してください。仁川（ICN）06:00はみぞれ1.1℃で空港特報なし（ウインドシア特報は06:00に終了）、金海（PUS）06:00はくもり−1.0℃で空港特報なし、済州（CJU）06:00はくもり8.2℃でウインドシアは18:00まで、強風は09:00まで。']]],
+ 'tw': ['首都圈：大雪注意報全部解除 — 抱川・加平 06:30（第 12-339 號）。首爾・仁川・京畿無特報、無預備特報（第 12-66 號）',
+        [['京畿道（抱川、加平）大雪注意報解除 — 氣象廳第 12-339 號（06:30），首都圈 0',
+          '氣象廳特報第 12-339 號（2026 年 12 月 28 日 06:30 發布・06:30 生效）解除京畿道（抱川、加平）大雪注意報 — 首爾、仁川、京畿已沒有生效中的大雪注意報（首都圈 0）。第 '
+          '12-337 號（05:50 發布・05:50 生效）解除 01:00 由第 12-330 號發布的京畿道（漣川）大雪注意報；第 12-338 號（06:00 發布）於 06:00 '
+          '解除江原道（鐵原）大雪注意報，並於 08:00 解除南海南西部遠海與濟州北部・西部前海的風浪注意報。第 12-335 號（04:10 '
+          '發布）曾對京畿道（抱川、加平）與全北（茂朱）發布大雪注意報（全北不在本頁範圍），第 12-336 號（05:45 '
+          '發布）另對全北（完州）發布。大雪注意報只留在本頁範圍外的江原道（楊口平地為警報，春川、華川、高城山地、洪川、麟蹄、楊口山地）與全北（完州、鎮安、茂朱）。首爾與京畿其餘地區的注意報已於前一日 20:30 '
+          '前解除（第 12-321 號・第 12-323 號），寒流警報與注意報於 10:00 解除（第 12-302 號）。預備特報第 12-66 號（04:20 '
+          '發布）表示沒有預備特報：原定今晨京畿道（東豆川、楊州、坡州東北部・西北部）的大雪預備特報，因正式特報發布可能性下降而解除。氣象廳解說第 12-136 號（04:40 發布）：京畿東北的降雪到約 '
+          '06:00，每小時 1〜3 公分。夜間積雪可能結冰，請注意結冰道路與人行道。'],
          ['無預備特報 — 氣象廳預備特報第 12-66 號（04:20）',
           '氣象廳預備特報第 12-66 號（2026 年 12 月 28 日 04:20 '
           '發布）表示沒有預備特報。原定今晨京畿道（東豆川、楊州、坡州東北部・西北部）的大雪預備特報，因正式特報發布可能性下降而解除。已核對的首爾 109 處維持週一營業時間，未確認臨時休業公告。'],
@@ -3595,15 +3619,19 @@ METRO_NOTICES = {'en': ['Northern Gyeonggi: heavy snow advisory for Pocheon·Gap
           '號），濟州陸地已無氣象特報。濟州其餘海域仍有風浪注意報，濟州北部・西部前海於 08:00 解除（第 12-338 號）。濟州國際機場 06:00：多雲、8.2°C、西風 12 節、能見度 10 公里以上、雲底 '
           '3,500 英尺；起降風切到 18:00、強風到 09:00，本日 4 班預先取消。'],
          ['出門前',
-          '首爾最高 2°C，降雪到約 06:00；京畿道（抱川、加平）生效中大雪注意報，到約 06:00 可能每小時降 1〜3 公分。夜間積雪可能結冰，請注意結冰道路與人行道。仁川（ICN）06:00 雨夾雪 '
-          '1.1°C，無機場警報（風切警報已於 06:00 結束）；金海（PUS）06:00 多雲 −1.0°C，無機場警報；濟州（CJU）06:00 多雲 8.2°C，風切到 18:00、強風到 09:00。']]],
- 'cn': ['京畿道（抱川・加平）大雪注意报（04:10）— 涟川已于 05:50 解除（第 12-337 号）。首尔、仁川无特报，无预备特报（第 12-66 号）',
-        [['京畿道（抱川、加平）大雪注意报 — 气象厅第 12-335 号（04:10）；涟川 05:50 解除（第 12-337 号）',
-          '韩国气象厅于 2026 年 12 月 28 日 04:10 对京畿道（抱川、加平）发布大雪注意报并持续生效（特报第 12-335 号，04:10 发布・04:10 '
-          '生效）。同份特报也涵盖全北（茂朱），不在本页范围。第 12-336 号（05:45 发布）另对全北（完州）发布大雪注意报。特报第 12-337 号（05:50 发布・05:50 生效）解除 01:00 由第 '
-          '12-330 号发布的京畿道（涟川）大雪注意报；第 12-338 号（06:00 发布）于 06:00 解除江原道（铁原）大雪注意报，并于 08:00 '
-          '解除南海南西部远海与济州北部・西部前海的风浪注意报。首尔、仁川没有大雪注意报；首尔与京畿其余地区的注意报已在前一日 20:30 前解除（第 12-321 号・第 12-323 号），寒潮警报与注意报于 '
-          '10:00 解除（第 12-302 号）。气象厅解说第 12-136 号（04:40 发布）：降雪到约 06:00，京畿东北每小时 1〜3 厘米。'],
+          '首爾最高 2°C，降雪到約 06:00；首爾、仁川、京畿沒有生效中的天氣特報 — 京畿道（抱川、加平）大雪注意報已於 06:30 解除（第 12-339 '
+          '號）。夜間積雪可能結冰，請注意結冰道路與人行道。仁川（ICN）06:00 雨夾雪 1.1°C，無機場警報（風切警報已於 06:00 結束）；金海（PUS）06:00 多雲 '
+          '−1.0°C，無機場警報；濟州（CJU）06:00 多雲 8.2°C，風切到 18:00、強風到 09:00。']]],
+ 'cn': ['首都圈：大雪注意报全部解除 — 抱川・加平 06:30（第 12-339 号）。首尔・仁川・京畿无特报、无预备特报（第 12-66 号）',
+        [['京畿道（抱川、加平）大雪注意报解除 — 气象厅第 12-339 号（06:30），首都圈 0',
+          '气象厅特报第 12-339 号（2026 年 12 月 28 日 06:30 发布・06:30 生效）解除京畿道（抱川、加平）大雪注意报 — 首尔、仁川、京畿已没有生效中的大雪注意报（首都圈 0）。第 '
+          '12-337 号（05:50 发布・05:50 生效）解除 01:00 由第 12-330 号发布的京畿道（涟川）大雪注意报；第 12-338 号（06:00 发布）于 06:00 '
+          '解除江原道（铁原）大雪注意报，并于 08:00 解除南海南西部远海与济州北部・西部前海的风浪注意报。第 12-335 号（04:10 '
+          '发布）曾对京畿道（抱川、加平）与全北（茂朱）发布大雪注意报（全北不在本页范围），第 12-336 号（05:45 '
+          '发布）另对全北（完州）发布。大雪注意报只留在本页范围外的江原道（杨口平地为警报，春川、华川、高城山地、洪川、麟蹄、杨口山地）与全北（完州、镇安、茂朱）。首尔与京畿其余地区的注意报已在前一日 20:30 '
+          '前解除（第 12-321 号・第 12-323 号），寒潮警报与注意报于 10:00 解除（第 12-302 号）。预备特报第 12-66 号（04:20 '
+          '发布）表示没有预备特报：原定今晨京畿道（东豆川、杨州、坡州东北部・西北部）的大雪预备特报，因正式特报发布可能性下降而解除。气象厅解说第 12-136 号（04:40 发布）：京畿东北的降雪到约 '
+          '06:00，每小时 1〜3 厘米。夜间积雪可能结冰，请注意结冰道路与人行道。'],
          ['无预备特报 — 气象厅预备特报第 12-66 号（04:20）',
           '气象厅预备特报第 12-66 号（2026 年 12 月 28 日 04:20 发布）表示没有预备特报。原定今晨京畿道（东豆川、杨州、坡州东北部・西北部）的大雪预备特报，因正式特报发布可能性下降而解除。已核对的 '
           '109 处首尔地点维持周一营业时间，未确认临时休业公告。'],
@@ -3612,23 +3640,31 @@ METRO_NOTICES = {'en': ['Northern Gyeonggi: heavy snow advisory for Pocheon·Gap
           '号），济州陆地已无气象特报。济州其余海域仍有风浪注意报，济州北部・西部前海于 08:00 解除（第 12-338 号）。济州国际机场 06:00：多云、8.2°C、西风 12 节、能见度 10 公里以上、云底 '
           '3,500 英尺；起降风切到 18:00、强风到 09:00，本日 4 班预先取消。'],
          ['出门前',
-          '首尔最高 2°C，降雪到约 06:00；京畿道（抱川、加平）生效中大雪注意报，到约 06:00 可能每小时降 1〜3 厘米。夜间积雪可能结冰，请注意结冰道路与人行道。仁川（ICN）06:00 雨夹雪 '
-          '1.1°C，无机场警报（风切警报已于 06:00 结束）；金海（PUS）06:00 多云 −1.0°C，无机场警报；济州（CJU）06:00 多云 8.2°C，风切到 18:00、强风到 09:00。']]],
- 'es': ['Norte de Gyeonggi: aviso de nevada intensa para Pocheon·Gapyeong (04:10) — Yeoncheon levantado a las 05:50 '
-        '(KMA 12-337); sin aviso en Seúl ni Incheon, sin aviso preliminar (12-66)',
-        [['Aviso de nevada intensa para Gyeonggi (Pocheon, Gapyeong) — KMA 12-335 (04:10); Yeoncheon levantado a las '
-          '05:50 (12-337)',
-          'El aviso especial 12-335 de la KMA (emitido a las 04:10 del 28 de diciembre de 2026, efectivo 04:10) '
-          'mantiene un aviso de nevada intensa para Gyeonggi (Pocheon, Gapyeong); el mismo aviso cubre también '
-          'Jeonbuk (Muju), fuera de las regiones de esta página, y el 12-336 (emitido a las 05:45) añadió Jeonbuk '
-          '(Wanju). El aviso especial 12-337 (emitido y efectivo a las 05:50) levantó el aviso de nevada intensa '
-          'para Gyeonggi (Yeoncheon) que el 12-330 había emitido a la 01:00, y el 12-338 (emitido a las 06:00) '
-          'levantó Gangwon (Cheorwon) a las 06:00 y el aviso marítimo de olas del sur del mar del Sur occidental '
-          'lejano y de las aguas costeras del norte y oeste de Jeju a las 08:00. No hay aviso de nevada intensa en '
-          'Seúl ni en Incheon; los avisos que cubrían el resto de Gyeonggi y Seúl se levantaron antes de las 20:30 '
-          'del 27 de diciembre (12-321, 12-323) y el aviso y la alerta de ola de frío a las 10:00 (12-302). El '
-          'comentario KMA 12-136 (emitido a las 04:40) dice que la nieve termina cerca de las 06:00, a 1–3 cm por '
-          'hora en el noreste de Gyeonggi.'],
+          '首尔最高 2°C，降雪到约 06:00；首尔、仁川、京畿没有生效中的天气特报 — 京畿道（抱川、加平）大雪注意报已于 06:30 解除（第 12-339 '
+          '号）。夜间积雪可能结冰，请注意结冰道路与人行道。仁川（ICN）06:00 雨夹雪 1.1°C，无机场警报（风切警报已于 06:00 结束）；金海（PUS）06:00 多云 '
+          '−1.0°C，无机场警报；济州（CJU）06:00 多云 8.2°C，风切到 18:00、强风到 09:00。']]],
+ 'es': ['Área capitalina: avisos de nevada intensa todos levantados — Pocheon·Gapyeong 06:30 (KMA 12-339); sin aviso '
+        'en Seúl·Incheon·Gyeonggi, sin aviso preliminar (12-66)',
+        [['Aviso de nevada intensa levantado para Gyeonggi (Pocheon, Gapyeong) — KMA 12-339 (06:30); área capitalina '
+          'en 0',
+          'El aviso especial 12-339 de la KMA (emitido a las 06:30 del 28 de diciembre de 2026, efectivo 06:30) '
+          'levantó el aviso de nevada intensa para Gyeonggi (Pocheon, Gapyeong) — no hay aviso de nevada intensa en '
+          'vigor en Seúl, Incheon ni Gyeonggi (el área capitalina: 0). Le siguen el 12-337 (emitido y efectivo a las '
+          '05:50), que levantó Gyeonggi (Yeoncheon) emitido a la 01:00 en el 12-330, y el 12-338 (emitido a las '
+          '06:00), que levantó Gangwon (Cheorwon) a las 06:00 y el aviso marítimo de olas del sur del mar del Sur '
+          'occidental lejano y de las aguas costeras del norte y oeste de Jeju a las 08:00. El aviso especial 12-335 '
+          '(emitido a las 04:10) había emitido el aviso para Gyeonggi (Pocheon, Gapyeong) y Jeonbuk (Muju), fuera de '
+          'las regiones que sigue esta página, y el 12-336 (emitido a las 05:45) añadió Jeonbuk (Wanju). Los avisos '
+          'de nevada intensa quedan fuera de las regiones que sigue esta página: Gangwon (Yanggu llanura en nivel de '
+          'alerta; Chuncheon, Hwacheon, tierras altas de Goseong, Hongcheon, Inje, tierras altas de Yanggu) y '
+          'Jeonbuk (Wanju, Jinan, Muju). Los avisos que cubrían el resto de Gyeonggi y Seúl se levantaron antes de '
+          'las 20:30 del 27 de diciembre (12-321, 12-323) y el aviso y la alerta de ola de frío a las 10:00 '
+          '(12-302). El aviso preliminar 12-66 (emitido a las 04:20) no lista ningún aviso preliminar: el aviso '
+          'preliminar de nevada intensa previsto esta madrugada para Gyeonggi (Dongducheon, Yangju, noreste y '
+          'noroeste de Paju) se levantó al bajar la probabilidad de un aviso formal. El comentario KMA 12-136 '
+          '(emitido a las 04:40): la nieve termina cerca de las 06:00 a 1–3 cm por hora en el noreste de Gyeonggi, '
+          'con 1–5 cm previstos hoy en el noreste de Gyeonggi y 1–3 cm en el resto del área capitalina. La nieve '
+          'puede helarse durante la noche: cuidado con calzadas y aceras heladas.'],
          ['Sin aviso preliminar — aviso preliminar KMA 12-66 (04:20)',
           'El aviso preliminar KMA 12-66 (emitido a las 04:20 del 28 de diciembre de 2026) no lista ningún aviso '
           'preliminar. Levantó el aviso preliminar de nevada intensa previsto esta madrugada para Gyeonggi '
@@ -3643,12 +3679,12 @@ METRO_NOTICES = {'en': ['Northern Gyeonggi: heavy snow advisory for Pocheon·Gap
           'visibilidad superior a 10 km, techo de 3.500 pies; los avisos de cizalladura (despegue y aterrizaje) y '
           'viento fuerte del aeropuerto llegan hasta las 18:00 y las 09:00, y hoy hay cuatro vuelos precancelados.'],
          ['Antes de salir',
-          'Seúl marca 2 °C de máxima con nieve hasta cerca de las 06:00; Gyeonggi (Pocheon, Gapyeong) está bajo '
-          'aviso de nevada intensa, con 1–3 cm por hora posibles hasta cerca de las 06:00. La nieve caída durante la '
-          'noche puede helarse: vigila calzadas y aceras heladas. Incheon (ICN) a las 06:00 muestra aguanieve 1,1 °C '
-          'sin aviso del aeropuerto (el aviso de cizalladura terminó a las 06:00); Gimhae (PUS) a las 06:00, '
-          'nubosidad mayor −1,0 °C sin aviso; Jeju (CJU) a las 06:00, nubosidad mayor 8,2 °C con cizalladura hasta '
-          'las 18:00 y viento fuerte hasta las 09:00.']]]}
+          'Seúl marca 2 °C de máxima con nieve hasta cerca de las 06:00; no hay aviso meteorológico en vigor en '
+          'Seúl, Incheon ni Gyeonggi — el aviso de nevada intensa de Gyeonggi (Pocheon, Gapyeong) se levantó a las '
+          '06:30 (KMA 12-339). La nieve caída durante la noche puede helarse: vigila calzadas y aceras heladas. '
+          'Incheon (ICN) a las 06:00 muestra aguanieve 1,1 °C sin aviso del aeropuerto (el aviso de cizalladura '
+          'terminó a las 06:00); Gimhae (PUS) a las 06:00, nubosidad mayor −1,0 °C sin aviso; Jeju (CJU) a las '
+          '06:00, nubosidad mayor 8,2 °C con cizalladura hasta las 18:00 y viento fuerte hasta las 09:00.']]]}
 
 for _lang, _pair in METRO_NOTICES.items():
     PAGES[_lang]['metro_h'], PAGES[_lang]['metro_rows'] = _pair
@@ -3657,13 +3693,17 @@ METRO_SRC = {'en': [['KMA special reports — northern Gyeonggi',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          'special report 12-335 (national, issued 04:10 on 28 December 2026, effective 04:10) — heavy snow advisory '
-          'for Gyeonggi (Pocheon, Gapyeong) and Jeonbuk (Muju); special report 12-336 (issued 05:45) — heavy snow '
-          'advisory for Jeonbuk (Wanju); special report 12-337 (issued and effective 05:50) — heavy snow advisory '
-          'lifted for Gyeonggi (Yeoncheon; issued 01:00 in 12-330); special report 12-338 (issued 06:00) — heavy '
-          'snow advisory lifted for Gangwon (Cheorwon) at 06:00 and wind-wave advisory lifted for the South Sea '
-          'western far sea and the northern and western Jeju coastal waters at 08:00; special report 12-328 (00:00) '
-          '— heavy snow advisory lifted for Jeju Island (Jeju highlands, Jeju City mid-mountain, Seogwipo '
+          'special report 12-339 (national, issued and effective 06:30 on 28 December 2026) — heavy snow advisory '
+          'lifted for Gyeonggi (Pocheon, Gapyeong); no heavy snow advisory remains in Seoul, Incheon or Gyeonggi '
+          '(capital area 0), with advisories staying outside the tracked regions in Gangwon (Yanggu plain at warning '
+          'level; Chuncheon, Hwacheon, Goseong highlands, Hongcheon, Inje, Yanggu highlands) and Jeonbuk (Wanju, '
+          'Jinan, Muju); special report 12-335 (national, issued 04:10 on 28 December 2026, effective 04:10) — heavy '
+          'snow advisory for Gyeonggi (Pocheon, Gapyeong) and Jeonbuk (Muju); special report 12-336 (issued 05:45) — '
+          'heavy snow advisory for Jeonbuk (Wanju); special report 12-337 (issued and effective 05:50) — heavy snow '
+          'advisory lifted for Gyeonggi (Yeoncheon; issued 01:00 in 12-330); special report 12-338 (issued 06:00) — '
+          'heavy snow advisory lifted for Gangwon (Cheorwon) at 06:00 and wind-wave advisory lifted for the South '
+          'Sea western far sea and the northern and western Jeju coastal waters at 08:00; special report 12-328 '
+          '(00:00) — heavy snow advisory lifted for Jeju Island (Jeju highlands, Jeju City mid-mountain, Seogwipo '
           'mid-mountain); preliminary report 12-66 (issued 04:20) — no preliminary special report, the Gyeonggi '
           '(Dongducheon, Yangju, Paju north-east, north-west) preliminary lifted; commentary 12-136 (issued 04:40) — '
           'snow ends around 06:00, 1–3 cm/h in north-east Gyeonggi; weather information 12-73 (00:30) — snow or rain '
@@ -3672,8 +3712,10 @@ METRO_SRC = {'en': [['KMA special reports — northern Gyeonggi',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          '特報第12-335号（全国、2026年12月28日04:10発表・04:10発効）— 京畿道（抱川、加平）と全北（茂朱）に大雪注意報。特報第12-336号（05:45発表）— '
-          '全北（完州）に大雪注意報。特報第12-337号（05:50発表・05:50発効）— 01:00の第12-330号で発表した京畿道（漣川）の大雪注意報を解除。特報第12-338号（06:00発表）— '
+          '特報第12-339号（全国、2026年12月28日06:30発表・06:30発効）— '
+          '京畿道（抱川、加平）の大雪注意報を解除。ソウル・仁川・京畿に大雪注意報なし（首都圏0）、大雪注意報は対象外の江原道（楊口平地は警報、春川、華川、高城山地、洪川、麟蹄、楊口山地）と全北（完州、鎮安、茂朱）に残る。特報第12-335号（全国、2026年12月28日04:10発表・04:10発効）— '
+          '京畿道（抱川、加平）と全北（茂朱）に大雪注意報。特報第12-336号（05:45発表）— 全北（完州）に大雪注意報。特報第12-337号（05:50発表・05:50発効）— '
+          '01:00の第12-330号で発表した京畿道（漣川）の大雪注意報を解除。特報第12-338号（06:00発表）— '
           '江原道（鉄原）の大雪注意報を06:00に、南海南西部沖と済州北部・西部前海の波高注意報を08:00に解除。特報第12-328号（00:00）— '
           '済州道（済州道山地・済州市中山間・西帰浦市中山間）の大雪注意報を解除。予備特報第12-66号（04:20発表）— 予備特報なし（京畿道 '
           '東豆川・楊州・坡州北東部・北西部の予備特報を解除）。気象庁解説第12-136号（04:40発表）— 雪は06:00ごろまで、京畿北東部で毎時1〜3cm。気象庁気象情報第12-73号（00:30）— '
@@ -3682,8 +3724,10 @@ METRO_SRC = {'en': [['KMA special reports — northern Gyeonggi',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          '第 12-335 號（全國，2026 年 12 月 28 日 04:10 發布・04:10 生效）— 京畿道（抱川、加平）與全北（茂朱）大雪注意報。第 12-336 號（05:45 發布）— '
-          '全北（完州）大雪注意報。第 12-337 號（05:50 發布・05:50 生效）— 解除京畿道（漣川；01:00 第 12-330 號發布）大雪注意報。第 12-338 號（06:00 發布）— '
+          '第 12-339 號（全國，2026 年 12 月 28 日 06:30 發布・06:30 生效）— 解除京畿道（抱川、加平）大雪注意報。首爾、仁川、京畿已無大雪注意報（首都圈 '
+          '0），大雪注意報留在範圍外的江原道（楊口平地為警報，春川、華川、高城山地、洪川、麟蹄、楊口山地）與全北（完州、鎮安、茂朱）。第 12-335 號（全國，2026 年 12 月 28 日 04:10 '
+          '發布・04:10 生效）— 京畿道（抱川、加平）與全北（茂朱）大雪注意報。第 12-336 號（05:45 發布）— 全北（完州）大雪注意報。第 12-337 號（05:50 發布・05:50 生效）— '
+          '解除京畿道（漣川；01:00 第 12-330 號發布）大雪注意報。第 12-338 號（06:00 發布）— '
           '解除江原道（鐵原）大雪注意報（06:00）與南海南西部遠海、濟州北部・西部前海風浪注意報（08:00）。第 12-328 號（00:00）— '
           '解除濟州道（濟州道山地、濟州市中山間、西歸浦市中山間）大雪注意報。預備特報第 12-66 號（04:20 發布）— 無預備特報（京畿道 東豆川・楊州・坡州東北部・西北部解除）。氣象廳解說第 12-136 '
           '號（04:40 發布）— 降雪到約 06:00，京畿東北每小時 1〜3 公分。氣象廳氣象資訊第 12-73 號（00:30）— 濟州的雪或雨到約 06:00。']]],
@@ -3691,8 +3735,10 @@ METRO_SRC = {'en': [['KMA special reports — northern Gyeonggi',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          '第 12-335 号（全国，2026 年 12 月 28 日 04:10 发布・04:10 生效）— 京畿道（抱川、加平）与全北（茂朱）大雪注意报。第 12-336 号（05:45 发布）— '
-          '全北（完州）大雪注意报。第 12-337 号（05:50 发布・05:50 生效）— 解除京畿道（涟川；01:00 第 12-330 号发布）大雪注意报。第 12-338 号（06:00 发布）— '
+          '第 12-339 号（全国，2026 年 12 月 28 日 06:30 发布・06:30 生效）— 解除京畿道（抱川、加平）大雪注意报。首尔、仁川、京畿已无大雪注意报（首都圈 '
+          '0），大雪注意报留在范围外的江原道（杨口平地为警报，春川、华川、高城山地、洪川、麟蹄、杨口山地）与全北（完州、镇安、茂朱）。第 12-335 号（全国，2026 年 12 月 28 日 04:10 '
+          '发布・04:10 生效）— 京畿道（抱川、加平）与全北（茂朱）大雪注意报。第 12-336 号（05:45 发布）— 全北（完州）大雪注意报。第 12-337 号（05:50 发布・05:50 生效）— '
+          '解除京畿道（涟川；01:00 第 12-330 号发布）大雪注意报。第 12-338 号（06:00 发布）— '
           '解除江原道（铁原）大雪注意报（06:00）与南海南西部远海、济州北部・西部前海风浪注意报（08:00）。第 12-328 号（00:00）— '
           '解除济州道（济州道山地、济州市中山间、西归浦市中山间）大雪注意报。预备特报第 12-66 号（04:20 发布）— 无预备特报（京畿道 东豆川・杨州・坡州东北部・西北部解除）。气象厅解说第 12-136 '
           '号（04:40 发布）— 降雪到约 06:00，京畿东北每小时 1〜3 厘米。气象厅气象信息第 12-73 号（00:30）— 济州的雪或雨到约 06:00。']]],
@@ -3700,18 +3746,22 @@ METRO_SRC = {'en': [['KMA special reports — northern Gyeonggi',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          'aviso especial 12-335 (nacional, emitido a las 04:10 del 28 de diciembre de 2026, efectivo 04:10) — aviso '
-          'de nevada intensa para Gyeonggi (Pocheon, Gapyeong) y Jeonbuk (Muju); aviso especial 12-336 (emitido a '
-          'las 05:45) — aviso de nevada intensa para Jeonbuk (Wanju); aviso especial 12-337 (emitido y efectivo a '
-          'las 05:50) — aviso de nevada intensa levantado para Gyeonggi (Yeoncheon; emitido a la 01:00 en el '
-          '12-330); aviso especial 12-338 (emitido a las 06:00) — aviso de nevada intensa levantado para Gangwon '
-          '(Cheorwon) a las 06:00 y aviso marítimo de olas levantado para el sur del mar del Sur occidental lejano y '
-          'las aguas costeras del norte y oeste de Jeju a las 08:00; aviso especial 12-328 (00:00) — aviso de nevada '
-          'intensa levantado para la isla de Jeju (zona alta de Jeju, zona media de la ciudad de Jeju y zona media '
-          'de Seogwipo); aviso preliminar 12-66 (emitido a las 04:20) — sin aviso preliminar, levantado el de '
-          'Gyeonggi (Dongducheon, Yangju, noreste y noroeste de Paju); comentario KMA 12-136 (emitido a las 04:40) — '
-          'la nieve termina cerca de las 06:00, 1–3 cm/h en el noreste de Gyeonggi; información meteorológica 12-73 '
-          '(00:30) — nieve o lluvia en Jeju hasta cerca de las 06:00.']]]}
+          'aviso especial 12-339 (nacional, emitido y efectivo a las 06:30 del 28 de diciembre de 2026) — aviso de '
+          'nevada intensa levantado para Gyeonggi (Pocheon, Gapyeong); sin aviso de nevada intensa en Seúl, Incheon '
+          'ni Gyeonggi (área capitalina 0), con avisos que quedan fuera de las regiones seguidas en Gangwon (Yanggu '
+          'llanura en nivel de alerta; Chuncheon, Hwacheon, tierras altas de Goseong, Hongcheon, Inje, tierras altas '
+          'de Yanggu) y Jeonbuk (Wanju, Jinan, Muju); aviso especial 12-335 (nacional, emitido a las 04:10 del 28 de '
+          'diciembre de 2026, efectivo 04:10) — aviso de nevada intensa para Gyeonggi (Pocheon, Gapyeong) y Jeonbuk '
+          '(Muju); aviso especial 12-336 (emitido a las 05:45) — aviso de nevada intensa para Jeonbuk (Wanju); aviso '
+          'especial 12-337 (emitido y efectivo a las 05:50) — aviso de nevada intensa levantado para Gyeonggi '
+          '(Yeoncheon; emitido a la 01:00 en el 12-330); aviso especial 12-338 (emitido a las 06:00) — aviso de '
+          'nevada intensa levantado para Gangwon (Cheorwon) a las 06:00 y aviso marítimo de olas levantado para el '
+          'sur del mar del Sur occidental lejano y las aguas costeras del norte y oeste de Jeju a las 08:00; aviso '
+          'especial 12-328 (00:00) — aviso de nevada intensa levantado para la isla de Jeju (zona alta de Jeju, zona '
+          'media de la ciudad de Jeju y zona media de Seogwipo); aviso preliminar 12-66 (emitido a las 04:20) — sin '
+          'aviso preliminar, levantado el de Gyeonggi (Dongducheon, Yangju, noreste y noroeste de Paju); comentario '
+          'KMA 12-136 (emitido a las 04:40) — la nieve termina cerca de las 06:00, 1–3 cm/h en el noreste de '
+          'Gyeonggi; información meteorológica 12-73 (00:30) — nieve o lluvia en Jeju hasta cerca de las 06:00.']]]}
 
 for _lang, _rows in METRO_SRC.items():
     PAGES[_lang]['src'] = [list(_r) for _n, _r in _rows] + list(PAGES[_lang]['src'])
@@ -3735,10 +3785,10 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           'domestic arrivals 215 with BX8763 13:55 cancelled, international departures 38 with 9C7048 19:55 '
           'cancelled, international arrivals 36 with 9C7047 18:55 cancelled.'],
          ['Seoul, Incheon and Gyeonggi',
-          'Heavy snow advisory for Gyeonggi (Pocheon·Gapyeong) only (KMA 12-335, 04:10) — Yeoncheon lifted 05:50 '
-          '(KMA 12-337); no advisory in Seoul or Incheon and no preliminary advisory (KMA 12-66, 04:20). Snow ends '
-          'around 06:00, heavy in north-east Gyeonggi at 1–3 cm/h (KMA commentary 12-136, 04:40), so allow extra '
-          'time to the airport and watch for icy roads.']]],
+          'No weather advisory is in effect in Seoul, Incheon or Gyeonggi — the heavy snow advisory for Gyeonggi '
+          '(Pocheon·Gapyeong) was lifted at 06:30 (KMA 12-339), after Yeoncheon at 05:50 (KMA 12-337); no '
+          'preliminary advisory (KMA 12-66, 04:20). Snow ends around 06:00, heavy in north-east Gyeonggi at 1–3 cm/h '
+          '(KMA commentary 12-136, 04:40), so allow extra time to the airport and watch for icy roads.']]],
  'ja': ['空港の運航状況 — 仁川（ICN）・金海（PUS）・済州（CJU）：06:00 KST観測、仁川のウインドシアは解除、済州のウインドシアは18:00まで・強風は09:00まで',
         [['仁川（ICN）— 06:00 KST',
           'みぞれ、1.1℃（体感−3.4℃）、北西の風10ノット、視程8,000m、雲底800フィート。発効中の空港特報はありません：12月27日22:12からの離着陸双方向のウインドシア特報は06:00に終了し、延長されませんでした。2時間以内の最新値がない限り遅延・欠航便数は記しません '
@@ -3749,7 +3799,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           'くもり、8.2℃（体感5.0℃）、西の風12ノット、視程10km以上、雲底3,500フィート。空港特報：離着陸のウインドシアは12月25日12:00から12月28日18:00までに、強風は12月27日15:19から12月28日09:00までに延長。本日の運航計画（韓国空港公社）：4便が事前欠航 '
           '— 国内線出発214便中BX8768 14:35、国内線到着215便中BX8763 13:55、国際線出発38便中9C7048 19:55、国際線到着36便中9C7047 18:55。'],
          ['ソウル・仁川・京畿',
-          '大雪注意報は京畿道（抱川・加平）のみ（第12-335号 04:10）— 漣川は05:50に解除（第12-337号）。ソウル・仁川は特報なし、予備特報なし（第12-66号 '
+          'ソウル・仁川・京畿に発効中の気象特報はありません — 京畿道（抱川・加平）の大雪注意報は06:30に解除（第12-339号）、漣川は05:50に解除（第12-337号）。予備特報なし（第12-66号 '
           '04:20）。雪は06:00ごろまで、京畿北東部では1時間に1〜3cm（気象庁解説第12-136号 04:40）続くため、空港へは時間に余裕を持って、凍結した道路に注意してください。']]],
  'tw': ['機場運航狀況 — 仁川（ICN）、金海（PUS）、濟州（CJU）：06:00 KST 觀測；仁川風切已解除，濟州風切到 18:00、強風到 09:00',
         [['仁川（ICN）— 06:00 KST',
@@ -3762,8 +3812,8 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           '12 月 27 日 15:19 起，延長至 12 月 28 日 09:00。本日運航計畫（韓國機場公社）：4 班預先取消 — 國內線出發 214 班中 BX8768 14:35、國內線抵達 215 班中 '
           'BX8763 13:55、國際線出發 38 班中 9C7048 19:55、國際線抵達 36 班中 9C7047 18:55。'],
          ['首爾・仁川・京畿',
-          '大雪注意報只在京畿道（抱川・加平）（第 12-335 號 04:10）— 漣川已於 05:50 解除（第 12-337 號）；首爾・仁川無特報、無預備特報（第 12-66 號 04:20）。降雪到約 '
-          '06:00，京畿東北每小時 1〜3 公分（氣象廳解說第 12-136 號 04:40），前往機場請預留時間並注意結冰道路。']]],
+          '首爾、仁川、京畿沒有生效中的天氣特報 — 京畿道（抱川・加平）大雪注意報已於 06:30 解除（第 12-339 號）、漣川已於 05:50 解除（第 12-337 號）；無預備特報（第 12-66 號 '
+          '04:20）。降雪到約 06:00，京畿東北每小時 1〜3 公分（氣象廳解說第 12-136 號 04:40），前往機場請預留時間並注意結冰道路。']]],
  'cn': ['机场运航状况 — 仁川（ICN）、金海（PUS）、济州（CJU）：06:00 KST 观测；仁川风切已解除，济州风切到 18:00、强风到 09:00',
         [['仁川（ICN）— 06:00 KST',
           '雨夹雪、1.1°C（体感 −3.4°C）、西北风 10 节、能见度 8,000 米、云底 800 英尺。目前没有生效中的机场警报：12 月 27 日 22:12 起的起降双向风切警报已于 06:00 '
@@ -3775,8 +3825,8 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           '12 月 27 日 15:19 起，延长至 12 月 28 日 09:00。本日运航计划（韩国机场公社）：4 班预先取消 — 国内线出发 214 班中 BX8768 14:35、国内线到达 215 班中 '
           'BX8763 13:55、国际线出发 38 班中 9C7048 19:55、国际线到达 36 班中 9C7047 18:55。'],
          ['首尔・仁川・京畿',
-          '大雪注意报只在京畿道（抱川・加平）（第 12-335 号 04:10）— 涟川已于 05:50 解除（第 12-337 号）；首尔・仁川无特报、无预备特报（第 12-66 号 04:20）。降雪到约 '
-          '06:00，京畿东北每小时 1〜3 厘米（气象厅解说第 12-136 号 04:40），前往机场请预留时间并注意结冰道路。']]],
+          '首尔、仁川、京畿没有生效中的天气特报 — 京畿道（抱川・加平）大雪注意报已于 06:30 解除（第 12-339 号）、涟川已于 05:50 解除（第 12-337 号）；无预备特报（第 12-66 号 '
+          '04:20）。降雪到约 06:00，京畿东北每小时 1〜3 厘米（气象厅解说第 12-136 号 04:40），前往机场请预留时间并注意结冰道路。']]],
  'es': ['Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): observaciones 06:00 KST; en Incheon '
         'levanta la cizalladura; en Jeju, cizalladura hasta las 18:00 y viento fuerte hasta las 09:00',
         [['Incheon (ICN) — 06:00 KST',
@@ -3798,10 +3848,11 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           'salidas internacionales 38 con 9C7048 19:55 cancelada, llegadas internacionales 36 con 9C7047 18:55 '
           'cancelada.'],
          ['Seúl, Incheon y Gyeonggi',
-          'Aviso de nevada intensa solo en Gyeonggi (Pocheon·Gapyeong) (KMA 12-335, 04:10) — Yeoncheon se levantó a '
-          'las 05:50 (KMA 12-337); sin aviso en Seúl ni Incheon y sin aviso preliminar (KMA 12-66, 04:20). La nieve '
-          'termina cerca de las 06:00, fuerte en el noreste de Gyeonggi a 1–3 cm/h (comentario KMA 12-136, 04:40), '
-          'así que deja tiempo extra hasta el aeropuerto y cuidado con las carreteras heladas.']]]}
+          'No hay aviso meteorológico en vigor en Seúl, Incheon ni Gyeonggi — el aviso de nevada intensa para '
+          'Gyeonggi (Pocheon·Gapyeong) se levantó a las 06:30 (KMA 12-339), tras Yeoncheon a las 05:50 (KMA 12-337); '
+          'sin aviso preliminar (KMA 12-66, 04:20). La nieve termina cerca de las 06:00, fuerte en el noreste de '
+          'Gyeonggi a 1–3 cm/h (comentario KMA 12-136, 04:40), así que deja tiempo extra hasta el aeropuerto y '
+          'cuidado con las carreteras heladas.']]]}
 
 for _lang, _pair in AIRPORT_LIVE.items():
     PAGES[_lang]['airport_h'], PAGES[_lang]['airport_rows'] = _pair
@@ -3831,14 +3882,18 @@ AIRPORT_SRC = {'en': [['KAC airport weather — Incheon',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          'special report 12-335 (national, issued 04:10 on 28 December 2026, effective 04:10) — heavy snow advisory '
-          'for Gyeonggi (Pocheon, Gapyeong) and Jeonbuk (Muju); special report 12-336 (issued 05:45) — heavy snow '
-          'advisory for Jeonbuk (Wanju); special report 12-337 (issued and effective 05:50) — heavy snow advisory '
-          'lifted for Gyeonggi (Yeoncheon; 12-330, 01:00); special report 12-338 (issued 06:00) — Gangwon (Cheorwon) '
-          'heavy snow lifted 06:00, wind-wave advisory lifted 08:00 (South Sea western far sea, northern and western '
-          'Jeju coastal waters); preliminary report 12-66 (issued 04:20) — no preliminary special report in effect '
-          '(Gyeonggi Dongducheon, Yangju, Paju north-east and north-west lifted); KMA commentary 12-136 (issued '
-          '04:40) — snow ends around 06:00, 1–3 cm/h in north-east Gyeonggi; KMA weather information 12-73 '
+          'special report 12-339 (national, issued and effective 06:30 on 28 December 2026) — heavy snow advisory '
+          'lifted for Gyeonggi (Pocheon, Gapyeong); no heavy snow advisory in effect in Seoul, Incheon or Gyeonggi '
+          '(capital area 0); advisories stay outside the tracked regions in Gangwon (Yanggu plain at warning level; '
+          'Chuncheon, Hwacheon, Goseong highlands, Hongcheon, Inje, Yanggu highlands) and Jeonbuk (Wanju, Jinan, '
+          'Muju); special report 12-335 (national, issued 04:10 on 28 December 2026, effective 04:10) — heavy snow '
+          'advisory for Gyeonggi (Pocheon, Gapyeong) and Jeonbuk (Muju); special report 12-336 (issued 05:45) — '
+          'heavy snow advisory for Jeonbuk (Wanju); special report 12-337 (issued and effective 05:50) — heavy snow '
+          'advisory lifted for Gyeonggi (Yeoncheon; 12-330, 01:00); special report 12-338 (issued 06:00) — Gangwon '
+          '(Cheorwon) heavy snow lifted 06:00, wind-wave advisory lifted 08:00 (South Sea western far sea, northern '
+          'and western Jeju coastal waters); preliminary report 12-66 (issued 04:20) — no preliminary special report '
+          'in effect (Gyeonggi Dongducheon, Yangju, Paju north-east and north-west lifted); KMA commentary 12-136 '
+          '(issued 04:40) — snow ends around 06:00, 1–3 cm/h in north-east Gyeonggi; KMA weather information 12-73 '
           '(00:30).']],
         ['KMA special report — Jeju',
          ['{src_short}',
@@ -3893,8 +3948,10 @@ AIRPORT_SRC = {'en': [['KAC airport weather — Incheon',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          '特報第12-335号（全国、2026年12月28日04:10発表・04:10発効）— 京畿道（抱川、加平）と全北（茂朱）に大雪注意報。特報第12-336号（05:45発表）— '
-          '全北（完州）に大雪注意報。特報第12-337号（05:50発表・05:50発効）— 京畿道（漣川、01:00の第12-330号）の大雪注意報を解除。特報第12-338号（06:00発表）— '
+          '特報第12-339号（全国、2026年12月28日06:30発表・06:30発効）— '
+          '京畿道（抱川、加平）の大雪注意報を解除、ソウル・仁川・京畿に大雪注意報なし（首都圏0）。大雪注意報は対象外の江原道（楊口平地は警報、春川、華川、高城山地、洪川、麟蹄、楊口山地）と全北（完州、鎮安、茂朱）に残る。特報第12-335号（全国、2026年12月28日04:10発表・04:10発効）— '
+          '京畿道（抱川、加平）と全北（茂朱）に大雪注意報。特報第12-336号（05:45発表）— 全北（完州）に大雪注意報。特報第12-337号（05:50発表・05:50発効）— '
+          '京畿道（漣川、01:00の第12-330号）の大雪注意報を解除。特報第12-338号（06:00発表）— '
           '江原道（鉄原）の大雪注意報を06:00に、南海南西部沖と済州北部・西部前海の波高注意報を08:00に解除。予備特報第12-66号（04:20発表）— 発効中の予備特報なし（京畿道 '
           '東豆川・楊州・坡州北東部・北西部を解除）。気象庁解説第12-136号（04:40発表）— 雪は06:00ごろまで、京畿北東部で毎時1〜3cm。気象庁気象情報第12-73号（00:30）。']],
         ['KMA special report — 済州',
@@ -3946,8 +4003,10 @@ AIRPORT_SRC = {'en': [['KAC airport weather — Incheon',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          '第 12-335 號（全國，2026 年 12 月 28 日 04:10 發布・04:10 生效）— 京畿道（抱川、加平）與全北（茂朱）大雪注意報。第 12-336 號（05:45 發布）— '
-          '全北（完州）大雪注意報。第 12-337 號（05:50 發布・05:50 生效）— 解除京畿道（漣川；01:00 第 12-330 號）大雪注意報。第 12-338 號（06:00 發布）— '
+          '第 12-339 號（全國，2026 年 12 月 28 日 06:30 發布・06:30 生效）— 解除京畿道（抱川、加平）大雪注意報，首爾、仁川、京畿無大雪注意報（首都圈 '
+          '0）；大雪注意報留在範圍外的江原道（楊口平地為警報，春川、華川、高城山地、洪川、麟蹄、楊口山地）與全北（完州、鎮安、茂朱）。第 12-335 號（全國，2026 年 12 月 28 日 04:10 '
+          '發布・04:10 生效）— 京畿道（抱川、加平）與全北（茂朱）大雪注意報。第 12-336 號（05:45 發布）— 全北（完州）大雪注意報。第 12-337 號（05:50 發布・05:50 生效）— '
+          '解除京畿道（漣川；01:00 第 12-330 號）大雪注意報。第 12-338 號（06:00 發布）— '
           '解除江原道（鐵原）大雪注意報（06:00）與南海南西部遠海、濟州北部・西部前海風浪注意報（08:00）。預備特報第 12-66 號（04:20 發布）— 無生效中的預備特報（京畿道 '
           '東豆川・楊州・坡州東北部・西北部解除）。氣象廳解說第 12-136 號（04:40 發布）— 降雪到約 06:00，京畿東北每小時 1〜3 公分。氣象廳氣象資訊第 12-73 號（00:30）。']],
         ['KMA special report — 濟州',
@@ -3999,8 +4058,10 @@ AIRPORT_SRC = {'en': [['KAC airport weather — Incheon',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          '第 12-335 号（全国，2026 年 12 月 28 日 04:10 发布・04:10 生效）— 京畿道（抱川、加平）与全北（茂朱）大雪注意报。第 12-336 号（05:45 发布）— '
-          '全北（完州）大雪注意报。第 12-337 号（05:50 发布・05:50 生效）— 解除京畿道（涟川；01:00 第 12-330 号）大雪注意报。第 12-338 号（06:00 发布）— '
+          '第 12-339 号（全国，2026 年 12 月 28 日 06:30 发布・06:30 生效）— 解除京畿道（抱川、加平）大雪注意报，首尔、仁川、京畿无大雪注意报（首都圈 '
+          '0）；大雪注意报留在范围外的江原道（杨口平地为警报，春川、华川、高城山地、洪川、麟蹄、杨口山地）与全北（完州、镇安、茂朱）。第 12-335 号（全国，2026 年 12 月 28 日 04:10 '
+          '发布・04:10 生效）— 京畿道（抱川、加平）与全北（茂朱）大雪注意报。第 12-336 号（05:45 发布）— 全北（完州）大雪注意报。第 12-337 号（05:50 发布・05:50 生效）— '
+          '解除京畿道（涟川；01:00 第 12-330 号）大雪注意报。第 12-338 号（06:00 发布）— '
           '解除江原道（铁原）大雪注意报（06:00）与南海南西部远海、济州北部・西部前海风浪注意报（08:00）。预备特报第 12-66 号（04:20 发布）— 无生效中的预备特报（京畿道 '
           '东豆川・杨州・坡州东北部・西北部解除）。气象厅解说第 12-136 号（04:40 发布）— 降雪到约 06:00，京畿东北每小时 1〜3 厘米。气象厅气象信息第 12-73 号（00:30）。']],
         ['KMA special report — 济州',
@@ -4057,16 +4118,20 @@ AIRPORT_SRC = {'en': [['KAC airport weather — Incheon',
          ['{src_short}',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/special-report/list.do?stn=109',
-          'aviso especial 12-335 (nacional, emitido a las 04:10 del 28 de diciembre de 2026, efectivo 04:10) — aviso '
-          'de nevada intensa para Gyeonggi (Pocheon, Gapyeong) y Jeonbuk (Muju); aviso especial 12-336 (emitido a '
-          'las 05:45) — aviso de nevada intensa para Jeonbuk (Wanju); aviso especial 12-337 (emitido y efectivo a '
-          'las 05:50) — aviso de nevada intensa levantado para Gyeonggi (Yeoncheon; 12-330, 01:00); aviso especial '
-          '12-338 (emitido a las 06:00) — aviso de nevada intensa levantado para Gangwon (Cheorwon) a las 06:00 y '
-          'aviso marítimo de olas levantado a las 08:00 (sur del mar del Sur occidental lejano, aguas costeras del '
-          'norte y oeste de Jeju); aviso preliminar 12-66 (emitido a las 04:20) — sin aviso preliminar en vigor '
-          '(Gyeonggi Dongducheon, Yangju, noreste y noroeste de Paju levantados); comentario KMA 12-136 (emitido a '
-          'las 04:40) — la nieve termina cerca de las 06:00, 1–3 cm/h en el noreste de Gyeonggi; información '
-          'meteorológica KMA 12-73 (00:30).']],
+          'aviso especial 12-339 (nacional, emitido y efectivo a las 06:30 del 28 de diciembre de 2026) — aviso de '
+          'nevada intensa levantado para Gyeonggi (Pocheon, Gapyeong); sin aviso de nevada intensa en vigor en Seúl, '
+          'Incheon ni Gyeonggi (área capitalina 0); avisos fuera de las regiones seguidas en Gangwon (Yanggu llanura '
+          'en nivel de alerta; Chuncheon, Hwacheon, tierras altas de Goseong, Hongcheon, Inje, tierras altas de '
+          'Yanggu) y Jeonbuk (Wanju, Jinan, Muju); aviso especial 12-335 (nacional, emitido a las 04:10 del 28 de '
+          'diciembre de 2026, efectivo 04:10) — aviso de nevada intensa para Gyeonggi (Pocheon, Gapyeong) y Jeonbuk '
+          '(Muju); aviso especial 12-336 (emitido a las 05:45) — aviso de nevada intensa para Jeonbuk (Wanju); aviso '
+          'especial 12-337 (emitido y efectivo a las 05:50) — aviso de nevada intensa levantado para Gyeonggi '
+          '(Yeoncheon; 12-330, 01:00); aviso especial 12-338 (emitido a las 06:00) — aviso de nevada intensa '
+          'levantado para Gangwon (Cheorwon) a las 06:00 y aviso marítimo de olas levantado a las 08:00 (sur del mar '
+          'del Sur occidental lejano, aguas costeras del norte y oeste de Jeju); aviso preliminar 12-66 (emitido a '
+          'las 04:20) — sin aviso preliminar en vigor (Gyeonggi Dongducheon, Yangju, noreste y noroeste de Paju '
+          'levantados); comentario KMA 12-136 (emitido a las 04:40) — la nieve termina cerca de las 06:00, 1–3 cm/h '
+          'en el noreste de Gyeonggi; información meteorológica KMA 12-73 (00:30).']],
         ['KMA special report — Jeju',
          ['{src_short}',
           'KMA (weather.go.kr)',
@@ -4100,6 +4165,7 @@ AIRPORT_SRC = {'en': [['KAC airport weather — Incheon',
           'Jeju International Airport (airport.co.kr)',
           'https://www.airport.co.kr/jeju/index.do',
           'canal oficial del aeropuerto — consulta salidas y llegadas en directo antes de salir.']]]}
+
 for _lang, _rows in AIRPORT_SRC.items():
     PAGES[_lang]['src'] = [list(_r) for _n, _r in _rows] + list(PAGES[_lang]['src'])
     DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
