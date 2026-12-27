@@ -1368,10 +1368,17 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
     hol = hol_name(lang, p)
     fill = dict(c=CITY[lang][city], hol=hol, date=date, datewd=datewd, n=n, k=k, d=d)
     url = BASE[lang] + path
+    # 841 §3 pilot: EN Seoul Seollal only — question H1/title, city-pattern
+    # first answer. Every other language/city/holiday is untouched.
+    seollal_en = (lang == "en" and key == "seollal" and city == "Seoul")
+    h1_text = "Is Seoul open on Seollal 2027?" if seollal_en else c["h1"].format(**fill)
     t_full = c["title"].format(**fill)
     t_short = c["title_short"].format(**fill)
     title = fit_title([t_full + "｜" + BRAND[lang], t_full,
                        t_short + "｜" + BRAND[lang], t_short])
+    if seollal_en:
+        title = fit_title(["Is Seoul open on Seollal 2027?｜" + BRAND[lang],
+                           "Is Seoul open on Seollal 2027?"])
     desc = c["desc"].format(**fill)
     palaces = [(_s.get(NAMEKEY[lang]) or _s["en"]) for _r, _s, _st, _e in p["opens"]
                if _st.get("why") == "palace"]
@@ -1481,12 +1488,12 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
     ld = ('<script type="application/ld+json">%s</script>' % json.dumps({
             "@context": "https://schema.org",
             "@graph": [
-                {"@type": "WebPage", "name": c["h1"].format(**fill), "url": url,
+                {"@type": "WebPage", "name": h1_text, "url": url,
                  "dateModified": d, "inLanguage": HREFLANG[lang]},
                 {"@type": "BreadcrumbList", "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": BRAND[lang], "item": HOME[lang]},
                     {"@type": "ListItem", "position": 2, "name": STR_EXTRA[lang]["near"], "item": HUB[lang]},
-                    {"@type": "ListItem", "position": 3, "name": c["h1"].format(**fill), "item": url}]},
+                    {"@type": "ListItem", "position": 3, "name": h1_text, "item": url}]},
                 {"@type": "ItemList", "name": c["open_h"].format(**fill), "url": url,
                  "dateModified": d, "numberOfItems": n,
                  "itemListElement": [
@@ -1546,19 +1553,49 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
                     _k += 1
             day_lines.append(c["day_line"].format(date=fmt_dateday(lang, _dt), k=_k, total=total))
             _dt += datetime.timedelta(days=1)
-        qa_html = ('<section class="ktb-hol-qa"><h2>%s</h2><p>%s</p>'
-                   '<h3>%s</h3><ul>%s</ul></section>'
-                   % (E(c["q_h2"].format(**fill)), E(c["a_h2"].format(**fill)),
-                      E(c["days_h"]),
-                      "".join("<li>%s</li>" % E(x) for x in day_lines)))
+        if seollal_en:
+            # 841 §3: city-pattern 5 lines first (2026 precedent / 2027 rule /
+            # not yet announced labels are mandatory; copy pending Jije 842).
+            _lines = [
+                ("Banks & government offices",
+                 "closed on Seollal day",
+                 "2026 precedent: banks and government offices closed for the Seollal holiday, 16–18 Feb 2026"),
+                ("Department stores",
+                 "each store closes for two days around Seollal day, store by store",
+                 "2026 precedent: most closed 16–17 or 17–18 Feb 2026"),
+                ("Small restaurants & traditional markets",
+                 "open or closed shop by shop on the day; many close on Seollal day",
+                 "2026 precedent"),
+                ("Palaces & Jongmyo",
+                 "open through the Seollal holiday under the palace rule; Gyeongbokgung and Jongmyo take Wed 10 Feb 2027 as their closing day instead",
+                 "2027 published rule"),
+                ("Subway & bus",
+                 "last-train extension for Seollal 2027: not yet announced",
+                 "2026 precedent: Seoul extended last trains to 01:00 on Seollal day and the next day"),
+            ]
+            _five = "".join("<li><b>%s</b> — %s <em>(%s).</em></li>"
+                            % (E(a), E(b), E(cc)) for a, b, cc in _lines)
+            qa_html = ('<section class="ktb-hol-qa"><h2>%s</h2><ul>%s</ul>'
+                       '<p>What we checked: %d of %d Seoul places publish a Seollal-day '
+                       'status — %d open, %d closed. Checked %s KST.</p>'
+                       '<h3>%s</h3><ul>%s</ul></section>'
+                       % (E(c["q_h2"].format(**fill)), _five, n + k, total, n, k, E(d),
+                          E(c["days_h"]),
+                          "".join("<li>%s</li>" % E(x) for x in day_lines)))
+        else:
+            qa_html = ('<section class="ktb-hol-qa"><h2>%s</h2><p>%s</p>'
+                       '<h3>%s</h3><ul>%s</ul></section>'
+                       % (E(c["q_h2"].format(**fill)), E(c["a_h2"].format(**fill)),
+                          E(c["days_h"]),
+                          "".join("<li>%s</li>" % E(x) for x in day_lines)))
     hero = ('<header class="ds-hero">'
             '<span class="ds-hero-k">%s &#183; %s</span>'
             '<h1 class="ds-hero-h">%s</h1>%s'
             '<p class="ds-hero-sub">%s</p>'
             '<a class="ds-kml" href="%s" download="Korea_Local_Guide_Spots_109.kml">'
             '<i aria-hidden="true">\U0001F5FA\uFE0F</i><span>%s</span></a></header>'
-            % (E(CITY[lang][city]), E(hol), E(c["h1"].format(**fill)),
-               ds_stats(lang, n, n_solo), E(lead), E(KML_URL), E(DS_T[lang]["kml"]))) + qa_html
+            % (E(CITY[lang][city]), E(hol), E(h1_text),
+               ds_stats(lang, n, n_solo), E("" if seollal_en else lead), E(KML_URL), E(DS_T[lang]["kml"]))) + qa_html
     return ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero,
                     feed_html, prose_html, idx_lbl=STR_EXTRA[lang]["near"])
 
