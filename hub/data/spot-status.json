@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-27",
-  "checkedAt": "2026-12-27T04:20+09:00",
+  "checkedAt": "2026-12-27T10:42+09:00",
   "coverage": {
    "checked": 105,
    "total": 109
@@ -503,7 +503,7 @@
    }
   },
   "38": {
-   "status": "closed_today",
+   "status": "open",
    "verified": "2026-12-27",
    "city": "Seoul",
    "grp": "Euljiro",
@@ -513,10 +513,7 @@
     "zh": "萬善 Hof 乙支路（生啤・烤明太魚）",
     "cn": "万善 Hof 乙支路（生啤・烤明太鱼）",
     "es": "Manseon Hof (Draft Beer & Dried Pollack)"
-   },
-   "reason": "regular_sun",
-   "from": "2026-12-27",
-   "to": "2026-12-27"
+   }
   },
   "39": {
    "status": "closed_today",

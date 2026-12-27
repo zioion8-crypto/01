@@ -17,8 +17,9 @@
    "kyobo": "Visit Seoul listing (updated 2026-10-31) and store.kyobobook.co.kr, checked 2026-12-27",
    "jamae": "Jamae Guksu, Jeju — Visit Jeju detail (CNTS_200000000012575, closed every Wednesday, 09:00-18:00, break 14:30-16:10) and jejumap.kr, checked 2026-12-27",
    "tongin": "Tongin Market, Seoul — the market's operating notice carried in spots.json #62 (the dosirak lunchbox cafe shuts every Monday; the whole market shuts on the third Sunday), checked 2026-12-27",
-   "kakao": "Kakao Map place panel — the weekday closing the business lists on its own place page (place.map.kakao.com, e.g. #38 659317471), checked 2026-12-27",
-   "jinjujip": "Jinjujip, Yeouido — Kakao Map place panel (2027-01-01 closed) cross-checked with Visit Seoul listing KOP005413 (closed Sundays and public holidays), checked 2026-12-26"
+   "kakao": "Kakao Map place panel — the weekday closing the business lists on its own place page (place.map.kakao.com, e.g. #39 1833059878), checked 2026-12-27 — #38 Manseon Hof is the Euljiro main shop (원조만선호프 노가리체인본점, 8332362), not the Gangnam branch (659317471) that closed Sundays",
+   "jinjujip": "Jinjujip, Yeouido — Kakao Map place panel (2027-01-01 closed) cross-checked with Visit Seoul listing KOP005413 (closed Sundays and public holidays), checked 2026-12-26",
+   "ehyundai": "Hyundai Department Store notice board (ehyundai.com, notice seq 2093425 \"27년 신정 휴점 안내\", posted 2026-12-24): all Hyundai Department Store branches, The Hyundai Seoul included, close on 1 January 2027 (Mokdong annex, Jungdong WEST, Hyundai Outlet and Connect Hyundai stay open; Sinchon U-PLEX 10:30–21:00), checked 2026-12-27"
   },
   "holidayWindow": "2026-12-27 ~ 2027-03-27 (the range the date picker offers)"
  },
@@ -136,6 +137,12 @@
    "shift": true,
    "src": "palaces"
   },
+  "17": {
+   "hol": [
+    "newyear"
+   ],
+   "src": "ehyundai"
+  },
   "22": {
    "w": [
     2
@@ -146,12 +153,6 @@
     5
    ],
    "src": "jagalchi"
-  },
-  "38": {
-   "w": [
-    0
-   ],
-   "src": "kakao"
   },
   "39": {
    "w": [

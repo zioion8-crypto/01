@@ -3,7 +3,7 @@
   "title": "Korea Travel Bible — 109 places open today",
   "source": "https://koreatravelbible.com/open-today/",
   "updated": "2026-12-27",
-  "checkedAt": "2026-12-27T04:20+09:00",
+  "checkedAt": "2026-12-27T10:42+09:00",
   "timezone": "Asia/Seoul",
   "total": 109,
   "coverage": {
@@ -568,11 +568,11 @@
     "es": "lun.–jue. 10:30–20:00 · vie.–dom. 10:30–20:30 (planta de restaurantes 6F 10:30–22:00)"
    },
    "closed": {
-    "en": "Closing days vary by month (check the official calendar)",
-    "ja": "月により休店日が異なる（公式カレンダーを確認）",
-    "zh": "每月公休日不同（請查看官方行事曆）",
-    "cn": "每月休息日不同（请查看官方日历）",
-    "es": "Los días de cierre varían según el mes (consultar el calendario oficial)"
+    "en": "Closing days vary by month (check the official calendar) · Closed on 1 January (Hyundai Department Store notice, 24 Dec 2026)",
+    "ja": "月により休店日が異なる（公式カレンダーを確認）・1月1日は休店（現代百貨店 2026年12月24日告知）",
+    "zh": "每月公休日不同（請查看官方行事曆）· 1 月 1 日休店（現代百貨店 2026-12-24 公告）",
+    "cn": "每月休息日不同（请查看官方日历）· 1 月 1 日休店（现代百货 2026-12-24 公告）",
+    "es": "Los días de cierre varían según el mes (consultar el calendario oficial) · Cierre el 1 de enero (aviso de Hyundai Department Store, 24 dic 2026)"
    },
    "verified": "2026-12-27",
    "sourceUrl": "https://thehyundaiseoul.ehyundai.com/iconic/sounds-forest",
@@ -1251,14 +1251,14 @@
     "cn": "万善 Hof 乙支路（生啤・烤明太鱼）",
     "es": ""
    },
-   "statusToday": "closed_today",
+   "statusToday": "open",
    "statusTomorrow": "open",
    "hours": {
-    "en": "12:00–24:00 (daily)",
-    "ja": "12:00–24:00（毎日）",
-    "zh": "12:00–24:00（每日）",
-    "cn": "12:00–24:00（每日）",
-    "es": "12:00–24:00 (todos los días)"
+    "en": "12:00–05:00 (daily, to 5:00 the next morning)",
+    "ja": "12:00–05:00（毎日、翌朝5時まで）",
+    "zh": "12:00–05:00（每日，至隔日清晨 5:00）",
+    "cn": "12:00–05:00（每日，至次日清晨 5:00）",
+    "es": "12:00–05:00 (todos los días, hasta las 5:00 del día siguiente)"
    },
    "closed": {
     "en": "Open year-round",
