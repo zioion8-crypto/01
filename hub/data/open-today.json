@@ -1,0 +1,3618 @@
+{
+ "meta": {
+  "title": "Korea Travel Bible — 109 places open today",
+  "source": "https://koreatravelbible.com/open-today/",
+  "updated": "2026-12-27",
+  "checkedAt": "2026-12-27T04:20+09:00",
+  "timezone": "Asia/Seoul",
+  "total": 109,
+  "coverage": {
+   "checked": 105,
+   "daily": 105,
+   "weekly": 4
+  },
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Korea Travel Bible — 109 places open today (checked 2026-12-27 KST). https://koreatravelbible.com/open-today/",
+  "rule": "open|closed_today|notice|unknown; unknown = not observed, never shown as open. Tomorrow follows published closing rules."
+ },
+ "spots": [
+  {
+   "no": 1,
+   "slug": "euljiro-golden-pork-belly-alley",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "area": "Euljiro Hipjiro",
+   "name": {
+    "en": "Euljiro Golden Pork Belly Alley",
+    "ja": "乙支路（ウルジロ）サンスカプサン＆路地サムギョプサル",
+    "zh": "乙支路 山水甲山 & 小巷五花肉",
+    "cn": "乙支路 山水甲山 & 小巷五花肉",
+    "es": ""
+   },
+   "statusToday": "closed_today",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Mon–Sat 11:00–21:30",
+    "ja": "月〜土 11:00–21:30",
+    "zh": "週一至週六 11:00–21:30",
+    "cn": "周一至周六 11:00–21:30",
+    "es": "lun.–sáb. 11:00–21:30"
+   },
+   "closed": {
+    "en": "Every Sunday",
+    "ja": "毎週日曜日",
+    "zh": "每週日",
+    "cn": "每周日",
+    "es": "Todos los domingos"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://food.lovizu.com/posts/meogeultende-euljiro-sansugapsan/",
+   "page": "https://koreatravelbible.com/open-today/#spot-1"
+  },
+  {
+   "no": 2,
+   "slug": "gwangjang-market-netflix-street-food-alley",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "area": "Jongno 5-ga",
+   "name": {
+    "en": "Gwangjang Market Netflix Street Food Alley",
+    "ja": "広蔵市場 屋台横丁（ピンデトク・麻薬キンパ）",
+    "zh": "廣藏市場 美食巷（綠豆煎餅・麻藥紫菜包飯）",
+    "cn": "广藏市场 美食巷（绿豆煎饼・麻药紫菜包饭）",
+    "es": "Mercado Gwangjang, callejón de comida callejera"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Food alley daily 09:00–23:00 · General shops 09:00–18:00 · Secondhand shops 10:00–19:00",
+    "ja": "食べ物横丁 毎日09:00–23:00・一般商店 09:00–18:00・古着商店 10:00–19:00",
+    "zh": "美食巷每日 09:00–23:00・一般商場 09:00–18:00・二手商場 10:00–19:00",
+    "cn": "美食巷每日 09:00–23:00·一般商场 09:00–18:00·二手商场 10:00–19:00",
+    "es": "Callejón de comida todos los días 09:00–23:00 · Tiendas generales 09:00–18:00 · Tiendas de segunda mano 10:00–19:00"
+   },
+   "closed": {
+    "en": "Food alley open year-round · General shops and secondhand shops closed on Sundays",
+    "ja": "食べ物横丁は年中無休・一般商店・古着商店は日曜日休業",
+    "zh": "美食巷全年無休・一般商場與二手商場週日休息",
+    "cn": "美食巷全年无休·一般商场与二手商场周日休息",
+    "es": "Callejón de comida abierto todo el año · Tiendas generales y de segunda mano cerradas los domingos"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/Tourist-Attractions-list1/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5/KOP000286",
+   "page": "https://koreatravelbible.com/open-today/#spot-2"
+  },
+  {
+   "no": 3,
+   "slug": "han-river-instant-ramyeon-cooker-experience",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "area": "Yeouido / Ttukseom",
+   "name": {
+    "en": "Han River Instant Ramyeon Cooker Experience",
+    "ja": "漢江公園 即席ラーメン調理器＆ピクニック",
+    "zh": "漢江公園 泡麵煮麵機 & 野餐區",
+    "cn": "汉江公园 泡面煮面机 & 野餐区",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Always open (park 24 hours; snack bars and cooker use vary by shop)",
+    "ja": "常時開放（公園は24時間、売店・調理器の利用は店により異なる）",
+    "zh": "全天開放（公園24小時，小賣部與煮麵機使用依店家而異）",
+    "cn": "全天开放（公园24小时，小卖部与煮面机使用依店家而异）",
+    "es": "Siempre abierto (parque 24 horas; el uso de tiendas y cocedores varía según el local)"
+   },
+   "closed": {
+    "en": "No regular closing days (park)",
+    "ja": "定期休業なし（公園）",
+    "zh": "無定期公休（公園）",
+    "cn": "无定期公休（公园）",
+    "es": "Sin días de cierre regular (parque)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://culture.seoul.go.kr/night/sub/viewSpot/view.do?viewId=44&pageIndex=1&listType=list",
+   "page": "https://koreatravelbible.com/open-today/#spot-3"
+  },
+  {
+   "no": 4,
+   "slug": "myeongdong-kyoja",
+   "city": "Seoul",
+   "grp": "Myeongdong & Namdaemun",
+   "area": "Myeongdong Main",
+   "name": {
+    "en": "Myeongdong Kyoja (Handmade Kalguksu & Dumplings)",
+    "ja": "明洞餃子（ミョンドンギョジャ）本店",
+    "zh": "明洞餃子 本店（米其林必比登）",
+    "cn": "明洞饺子 本店（米其林必比登）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "10:30–21:00 (daily)",
+    "ja": "10:30–21:00（毎日）",
+    "zh": "10:30–21:00（每日）",
+    "cn": "10:30–21:00（每日）",
+    "es": "10:30–21:00 (todos los días)"
+   },
+   "closed": {
+    "en": "Closed only on Seollal (Lunar New Year) and Chuseok day itself",
+    "ja": "ソルラル（旧正月）・チュソク当日のみ休業",
+    "zh": "僅春節（설날）與中秋節（추석）當天休息",
+    "cn": "仅春节（설날）与中秋节（추석）当天休息",
+    "es": "Cerrado solo el día de Seollal (Año Nuevo lunar) y de Chuseok"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "http://www.mdkj.co.kr/restaurant/head.php",
+   "page": "https://koreatravelbible.com/open-today/#spot-4"
+  },
+  {
+   "no": 5,
+   "slug": "daelim-changgo-gallery-bakery",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongsu",
+   "name": {
+    "en": "Daelim Changgo Gallery & Bakery",
+    "ja": "大林倉庫（テリムチャンゴ）ギャラリー＆ベーカリー",
+    "zh": "大林倉庫 畫廊烘焙",
+    "cn": "大林仓库 画廊烘焙",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "11:00–22:00 (daily)",
+    "ja": "11:00–22:00（毎日）",
+    "zh": "11:00–22:00（每日）",
+    "cn": "11:00–22:00（每日）",
+    "es": "11:00–22:00 (todos los días)"
+   },
+   "closed": {
+    "en": "Closed on Seollal (Lunar New Year) and Chuseok day itself",
+    "ja": "ソルラル（旧正月）・チュソク当日休業",
+    "zh": "春節（설날）與中秋節（추석）當天休息",
+    "cn": "春节（설날）与中秋节（추석）当天休息",
+    "es": "Cerrado el día de Seollal (Año Nuevo lunar) y de Chuseok"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112805",
+   "page": "https://koreatravelbible.com/open-today/#spot-5"
+  },
+  {
+   "no": 6,
+   "slug": "ikseondong-hanok-alley",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "area": "Jongno / Ikseon",
+   "name": {
+    "en": "Ikseondong Hanok Alley",
+    "ja": "益善洞（イクソンドン）韓屋通り",
+    "zh": "益善洞 韓屋街",
+    "cn": "益善洞 韩屋街",
+    "es": "Callejón hanok de Ikseondong"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Always open (street) · Shops usually 11:00–22:00",
+    "ja": "常時開放（通り）・店は通常11:00–22:00",
+    "zh": "全天開放（街道）・店家通常 11:00–22:00",
+    "cn": "全天开放（街道）·店家通常 11:00–22:00",
+    "es": "Siempre abierto (calle) · Locales normalmente 11:00–22:00"
+   },
+   "closed": {
+    "en": "Open year-round (street; varies by shop)",
+    "ja": "年中無休（通り、店により異なる）",
+    "zh": "全年無休（街道，依店家而異）",
+    "cn": "全年无休（街道，依店家而异）",
+    "es": "Abierto todo el año (calle; varía según el local)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/editorspicks/2026-seoulnight/KON3bjkpz",
+   "page": "https://koreatravelbible.com/open-today/#spot-6"
+  },
+  {
+   "no": 7,
+   "slug": "seongsu-dong-cafe-street",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongdong / Seongsu",
+   "name": {
+    "en": "Seongsu-dong Cafe Street",
+    "ja": "聖水洞（ソンスドン）カフェ通り",
+    "zh": "聖水洞 咖啡街",
+    "cn": "圣水洞 咖啡街",
+    "es": "Calle de cafés de Seongsu-dong"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Always open (street) · Varies by cafe",
+    "ja": "常時開放（通り）・カフェにより異なる",
+    "zh": "全天開放（街道）・依咖啡廳而異",
+    "cn": "全天开放（街道）·依咖啡厅而异",
+    "es": "Siempre abierto (calle) · Varía según el café"
+   },
+   "closed": {
+    "en": "No regular closing days for the street itself · Varies by shop",
+    "ja": "通り自体の定期休業なし・店により異なる",
+    "zh": "街道本身無定期公休・依店家而異",
+    "cn": "街道本身无定期公休·依店家而异",
+    "es": "La calle en sí no tiene días de cierre regular · Varía según el local"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korearian.com/en/seongsu-cafe-street/",
+   "page": "https://koreatravelbible.com/open-today/#spot-7"
+  },
+  {
+   "no": 8,
+   "slug": "starfield-library",
+   "city": "Seoul",
+   "grp": "Gangnam",
+   "area": "Samseong Gangnam",
+   "name": {
+    "en": "Starfield Library (Coex Mall)",
+    "ja": "スターフィールド図書館（COEXモール）",
+    "zh": "星院圖書館（COEX Mall）",
+    "cn": "星院图书馆（COEX Mall）",
+    "es": "Biblioteca Starfield (COEX Mall)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "10:30–22:00 (daily)",
+    "ja": "10:30–22:00（毎日）",
+    "zh": "10:30–22:00（每日）",
+    "cn": "10:30–22:00（每日）",
+    "es": "10:30–22:00 (todos los días)"
+   },
+   "closed": {
+    "en": "No regular closing days (open year-round)",
+    "ja": "定期休業なし（年中無休）",
+    "zh": "無定期公休（全年無休）",
+    "cn": "无定期公休（全年无休）",
+    "es": "Sin días de cierre regular (abierto todo el año)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/editorspicks/‘몰캉스-투어’로-여름나기_/31266",
+   "page": "https://koreatravelbible.com/open-today/#spot-8"
+  },
+  {
+   "no": 9,
+   "slug": "olive-young-myeongdong-town",
+   "city": "Seoul",
+   "grp": "Myeongdong & Namdaemun",
+   "area": "Myeongdong",
+   "name": {
+    "en": "Olive Young Myeongdong Town (Global flagship)",
+    "ja": "オリーブヤング 明洞タウン店",
+    "zh": "Olive Young 明洞城 旗艦店",
+    "cn": "Olive Young 明洞城 旗舰店",
+    "es": "Olive Young Myeongdong Town (tienda insignia global)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "10:00–22:30 (same on weekdays, Sat, Sun and public holidays)",
+    "ja": "10:00–22:30（平日・土・日・祝日共通）",
+    "zh": "10:00–22:30（平日、週六、週日、國定假日相同）",
+    "cn": "10:00–22:30（平日、周六、周日、法定假日相同）",
+    "es": "10:00–22:30 (igual entre semana, sábados, domingos y festivos)"
+   },
+   "closed": {
+    "en": "No regular closing days",
+    "ja": "定期休業なし",
+    "zh": "無定期公休",
+    "cn": "无定期公休",
+    "es": "Sin días de cierre regular"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://myeongdongtown.oliveyoung.com/ko/",
+   "page": "https://koreatravelbible.com/open-today/#spot-9"
+  },
+  {
+   "no": 10,
+   "slug": "namdaemun-market",
+   "city": "Seoul",
+   "grp": "Myeongdong & Namdaemun",
+   "area": "Jung / Namdaemun",
+   "name": {
+    "en": "Namdaemun Market",
+    "ja": "南大門市場",
+    "zh": "南大門市場",
+    "cn": "南大门市场",
+    "es": "Mercado Namdaemun"
+   },
+   "statusToday": "closed_today",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Varies by shopping arcade (main market 06:00~23:00, shops at their own discretion)",
+    "ja": "商店街により異なる（本市場06:00~23:00、店は自主営業）",
+    "zh": "依商場而異（本市場06:00~23:00，店家自行營業）",
+    "cn": "依商场而异（本市场06:00~23:00，店家自行营业）",
+    "es": "Varía según la galería comercial (mercado principal 06:00~23:00, tiendas por decisión propia)"
+   },
+   "closed": {
+    "en": "Regular closing day every Sunday (outward-facing shops may open at their own discretion)",
+    "ja": "毎週日曜日が定期休日（外向きの店は自主営業）",
+    "zh": "每週日定期公休（外圍店家可自行營業）",
+    "cn": "每周日定期公休（外围店家可自行营业）",
+    "es": "Día de cierre regular todos los domingos (las tiendas orientadas hacia fuera pueden abrir por decisión propia)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.namdaemunmarket.co.kr/01_int/04.php",
+   "page": "https://koreatravelbible.com/open-today/#spot-10"
+  },
+  {
+   "no": 11,
+   "slug": "banpo-hangang-park",
+   "city": "Seoul",
+   "grp": "Gangnam",
+   "area": "Seocho / Banpo",
+   "name": {
+    "en": "Banpo Hangang Park (Rainbow Fountain)",
+    "ja": "盤浦漢江公園（月光の虹噴水）",
+    "zh": "盤浦漢江公園 月光彩虹噴泉",
+    "cn": "盘浦汉江公园 月光彩虹喷泉",
+    "es": "Parque Banpo Hangang (fuente arcoíris)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Always open (park) · Fountain off-season (March 15–May, October) 12:00, 19:30, 20:00, 20:30, 21:00; peak season (June–September) adds a 21:30 show (20 minutes each)",
+    "ja": "常時開放（公園）・噴水は閑散期（3月15日〜5月、10月）12:00・19:30・20:00・20:30・21:00、繁忙期（6〜9月）は21:30の回を追加（各回20分）",
+    "zh": "全天開放（公園）・噴泉淡季（3月15日至5月、10月）12:00、19:30、20:00、20:30、21:00，旺季（6至9月）加開21:30場次（每場20分鐘）",
+    "cn": "全天开放（公园）·喷泉淡季（3月15日至5月、10月）12:00、19:30、20:00、20:30、21:00，旺季（6至9月）加开21:30场次（每场20分钟）",
+    "es": "Siempre abierto (parque) · Fuente en temporada baja (15 de marzo–mayo, octubre) 12:00, 19:30, 20:00, 20:30, 21:00; en temporada alta (junio–septiembre) se añade una sesión a las 21:30 (20 minutos cada una)"
+   },
+   "closed": {
+    "en": "Fountain not operated in winter (2026 season ended October 31; reopening date not announced)",
+    "ja": "噴水は冬季未稼働（2026年シーズンは10月31日終了、再開日未発表）",
+    "zh": "噴泉冬季不運作（2026年季於10月31日結束，重開日期未公布）",
+    "cn": "喷泉冬季不运作（2026年季于10月31日结束，重开日期未公布）",
+    "es": "Fuente sin funcionar en invierno (la temporada 2026 terminó el 31 de octubre; fecha de reapertura no anunciada)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+   "page": "https://koreatravelbible.com/open-today/#spot-11"
+  },
+  {
+   "no": 12,
+   "slug": "bukchon-hanok-village",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "area": "Jongno / Bukchon",
+   "name": {
+    "en": "Bukchon Hanok Village",
+    "ja": "北村韓屋村",
+    "zh": "北村韓屋村",
+    "cn": "北村韩屋村",
+    "es": "Aldea hanok de Bukchon"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Red Zone (around Bukchon-ro 11-gil) tourist visits 10:00–17:00 (other areas are residential alleys)",
+    "ja": "レッドゾーン（北村路11キル一帯）観光客訪問10:00–17:00（その他の地域は住宅路地）",
+    "zh": "紅區（北村路11街一帶）遊客參觀 10:00–17:00（其他區域為住宅巷弄）",
+    "cn": "红区（北村路11街一带）游客参观 10:00–17:00（其他区域为住宅巷弄）",
+    "es": "Zona Roja (alrededor de Bukchon-ro 11-gil): visitas turísticas 10:00–17:00 (las demás zonas son callejones residenciales)"
+   },
+   "closed": {
+    "en": "No regular closing days (Red Zone time restrictions apply daily)",
+    "ja": "定期休業なし（レッドゾーンの時間制限は毎日適用）",
+    "zh": "無定期公休（紅區時間限制每日適用）",
+    "cn": "无定期公休（红区时间限制每日适用）",
+    "es": "Sin días de cierre regular (las restricciones horarias de la Zona Roja se aplican a diario)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://koreatravelatlas.com/seoul/bukchon-hanok-village/",
+   "page": "https://koreatravelbible.com/open-today/#spot-12"
+  },
+  {
+   "no": 13,
+   "slug": "dongdaemun-design-plaza",
+   "city": "Seoul",
+   "grp": "Dongdaemun",
+   "area": "Jung / Dongdaemun",
+   "name": {
+    "en": "Dongdaemun Design Plaza (DDP)",
+    "ja": "東大門デザインプラザ（DDP）",
+    "zh": "東大門設計廣場（DDP）",
+    "cn": "东大门设计广场（DDP）",
+    "es": "Dongdaemun Design Plaza (DDP)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "10:00–20:00 (varies by space and program)",
+    "ja": "10:00–20:00（空間・プログラムにより異なる）",
+    "zh": "10:00–20:00（依空間與節目而異）",
+    "cn": "10:00–20:00（依空间与节目而异）",
+    "es": "10:00–20:00 (varía según el espacio y el programa)"
+   },
+   "closed": {
+    "en": "January 1, Seollal (Lunar New Year) and Chuseok day itself",
+    "ja": "1月1日、ソルラル（旧正月）・チュソク当日",
+    "zh": "1月1日、春節（설날）與中秋節（추석）當天",
+    "cn": "1月1日、春节（설날）与中秋节（추석）当天",
+    "es": "1 de enero, día de Seollal (Año Nuevo lunar) y de Chuseok"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://ddp.or.kr/?menuno=340",
+   "page": "https://koreatravelbible.com/open-today/#spot-13"
+  },
+  {
+   "no": 14,
+   "slug": "gyeongbokgung-palace",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "area": "Jongno Bukchon",
+   "name": {
+    "en": "Gyeongbokgung Palace (Free Hanbok Entry)",
+    "ja": "景福宮（キョンボックン）— 韓服で無料入場",
+    "zh": "景福宮（穿韓服免門票）",
+    "cn": "景福宫（穿韩服免门票）",
+    "es": "Palacio Gyeongbokgung (entrada gratis con hanbok)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Jan–Feb and Nov–Dec 09:00–17:00 (last entry 16:00) · Mar–May and Sep–Oct 09:00–18:00 (17:00) · Jun–Aug 09:00–18:30 (17:30)",
+    "ja": "1〜2月・11〜12月09:00–17:00（入場締切16:00）・3〜5月・9〜10月09:00–18:00（17:00）・6〜8月09:00–18:30（17:30）",
+    "zh": "1至2月・11至12月 09:00–17:00（最後入場16:00）・3至5月・9至10月 09:00–18:00（17:00）・6至8月 09:00–18:30（17:30）",
+    "cn": "1至2月·11至12月 09:00–17:00（最后入场16:00）·3至5月·9至10月 09:00–18:00（17:00）·6至8月 09:00–18:30（17:30）",
+    "es": "Ene.–feb. y nov.–dic. 09:00–17:00 (última entrada 16:00) · Mar.–may. y sep.–oct. 09:00–18:00 (17:00) · Jun.–ago. 09:00–18:30 (17:30)"
+   },
+   "closed": {
+    "en": "Every Tuesday (if Tuesday is a public holiday, it opens and closes on the next non-holiday)",
+    "ja": "毎週火曜日（火曜日が祝日の場合は開放し、次の祝日でない日に休宮）",
+    "zh": "每週二（若週二為國定假日則開放，改於下一個非假日休宮）",
+    "cn": "每周二（若周二为法定假日则开放，改于下一个非假日休宫）",
+    "es": "Todos los martes (si el martes es festivo, abre y cierra el siguiente día no festivo)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
+   "page": "https://koreatravelbible.com/open-today/#spot-14"
+  },
+  {
+   "no": 15,
+   "slug": "hongdae-walking-street-k-pop-busking",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "area": "Hongdae",
+   "name": {
+    "en": "Hongdae Walking Street & K-Pop Busking",
+    "ja": "弘大（ホンデ）歩きたい通り＆バスキング",
+    "zh": "弘大「想走的路」步行街 & 街頭表演區",
+    "cn": "弘大「想走的路」步行街 & 街头表演区",
+    "es": "Calle peatonal de Hongdae y busking K-pop"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Passable 24 hours (street) · Shop hours vary",
+    "ja": "24時間通行可能（通り）・店の営業時間は異なる",
+    "zh": "24小時可通行（街道）・店家營業時間各異",
+    "cn": "24小时可通行（街道）·店家营业时间各异",
+    "es": "Transitable las 24 horas (calle) · El horario de las tiendas varía"
+   },
+   "closed": {
+    "en": "None (varies by shop)",
+    "ja": "なし（店により異なる）",
+    "zh": "無（依店家而異）",
+    "cn": "无（依店家而异）",
+    "es": "Ninguno (varía según el local)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/attractions/%ED%99%8D%EB%8C%80%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC/KON033071",
+   "page": "https://koreatravelbible.com/open-today/#spot-15"
+  },
+  {
+   "no": 16,
+   "slug": "n-seoul-tower-namsan-cable-car",
+   "city": "Seoul",
+   "grp": "Itaewon & Yongsan",
+   "area": "Namsan Mountain",
+   "name": {
+    "en": "N Seoul Tower & Namsan Cable Car",
+    "ja": "Nソウルタワー＆南山ケーブルカー",
+    "zh": "N首爾塔 & 南山纜車",
+    "cn": "N首尔塔 & 南山缆车",
+    "es": "Torre N de Seúl y teleférico de Namsan"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Weekdays 10:00–22:30 · Weekends and public holidays 10:00–23:00 (last entry 30 minutes before closing)",
+    "ja": "平日10:00–22:30・週末・祝日10:00–23:00（入場締切は30分前）",
+    "zh": "平日 10:00–22:30・週末與國定假日 10:00–23:00（最後入場為閉館前30分鐘）",
+    "cn": "平日 10:00–22:30·周末与法定假日 10:00–23:00（最后入场为闭馆前30分钟）",
+    "es": "Entre semana 10:00–22:30 · Fines de semana y festivos 10:00–23:00 (última entrada 30 minutos antes del cierre)"
+   },
+   "closed": {
+    "en": "Open year-round · Observatory temporarily closed Jan–Mar 2027 (reopening planned Apr 2027)",
+    "ja": "年中無休・ただし2027年1〜3月は展望台が臨時休業（2027年4月再開予定）",
+    "zh": "全年無休・但 2027 年 1–3 月觀景台臨時休館（預計 2027 年 4 月重開）",
+    "cn": "全年无休·但 2027 年 1–3 月观景台临时闭馆（预计 2027 年 4 月重新开放）",
+    "es": "Abierto todo el año · Mirador cerrado temporalmente de enero a marzo de 2027 (reapertura prevista en abril de 2027)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.seoultower.co.kr/intro/faq",
+   "page": "https://koreatravelbible.com/open-today/#spot-16"
+  },
+  {
+   "no": 17,
+   "slug": "the-hyundai-seoul-sounds-forest",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "area": "Yeouido",
+   "name": {
+    "en": "The Hyundai Seoul: Sounds Forest (5F)",
+    "ja": "ザ・ヒュンダイ・ソウル「サウンズ・フォレスト」",
+    "zh": "The Hyundai Seoul 聲音森林（5樓）",
+    "cn": "The Hyundai Seoul 声音森林（5楼）",
+    "es": "The Hyundai Seoul: Sounds Forest (5F)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Mon–Thu 10:30–20:00 · Fri–Sun 10:30–20:30 (6F restaurant floor 10:30–22:00)",
+    "ja": "月〜木10:30–20:00・金〜日10:30–20:30（6階レストラン街10:30–22:00）",
+    "zh": "週一至週四 10:30–20:00・週五至週日 10:30–20:30（6樓餐廳層 10:30–22:00）",
+    "cn": "周一至周四 10:30–20:00·周五至周日 10:30–20:30（6楼餐厅层 10:30–22:00）",
+    "es": "lun.–jue. 10:30–20:00 · vie.–dom. 10:30–20:30 (planta de restaurantes 6F 10:30–22:00)"
+   },
+   "closed": {
+    "en": "Closing days vary by month (check the official calendar)",
+    "ja": "月により休店日が異なる（公式カレンダーを確認）",
+    "zh": "每月公休日不同（請查看官方行事曆）",
+    "cn": "每月休息日不同（请查看官方日历）",
+    "es": "Los días de cierre varían según el mes (consultar el calendario oficial)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://thehyundaiseoul.ehyundai.com/iconic/sounds-forest",
+   "page": "https://koreatravelbible.com/open-today/#spot-17"
+  },
+  {
+   "no": 18,
+   "slug": "naksan-park-fortress-wall",
+   "city": "Seoul",
+   "grp": "Daehangno & Seongbuk",
+   "area": "Daehangno / Naksan",
+   "name": {
+    "en": "Naksan Park Fortress Wall",
+    "ja": "駱山（ナクサン）公園 漢陽都城の城郭道",
+    "zh": "駱山公園 漢陽都城城牆路",
+    "cn": "骆山公园 汉阳都城城墙路",
+    "es": "Parque Naksan y muralla de la fortaleza"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Always open (daily 00:00–24:00)",
+    "ja": "常時開放（毎日00:00–24:00）",
+    "zh": "全天開放（每日 00:00–24:00）",
+    "cn": "全天开放（每日 00:00–24:00）",
+    "es": "Siempre abierto (todos los días 00:00–24:00)"
+   },
+   "closed": {
+    "en": "No regular closing days",
+    "ja": "定期休業なし",
+    "zh": "無定期公休",
+    "cn": "无定期公休",
+    "es": "Sin días de cierre regular"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/nature/%EC%84%9C%EC%9A%B8-%EB%8F%84%EB%B3%B4%EA%B4%80%EA%B4%91-%EC%86%8C%EA%B0%9C-%EB%82%99%EC%82%B0%EA%B3%B5%EC%9B%90-%EA%B1%B7%EA%B8%B0_/31917",
+   "page": "https://koreatravelbible.com/open-today/#spot-18"
+  },
+  {
+   "no": 19,
+   "slug": "yoojung-sikdang",
+   "city": "Seoul",
+   "grp": "Gangnam",
+   "area": "Nonhyeon Gangnam",
+   "name": {
+    "en": "Yoojung Sikdang (BTS Trainee Diner)",
+    "ja": "ユジョン食堂（論峴洞・BTSゆかりの店）",
+    "zh": "論峴洞 裕貞食堂（BTS 練習生時期常去的店）",
+    "cn": "论岘洞 裕贞食堂（BTS 练习生时期常去的店）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Weekdays 10:00–21:30 · Weekends 10:00–20:00",
+    "ja": "平日10:00–21:30・週末10:00–20:00",
+    "zh": "平日 10:00–21:30・週末 10:00–20:00",
+    "cn": "平日 10:00–21:30·周末 10:00–20:00",
+    "es": "Entre semana 10:00–21:30 · Fines de semana 10:00–20:00"
+   },
+   "closed": {
+    "en": "Seollal and Chuseok holidays",
+    "ja": "ソルラル・チュソク連休",
+    "zh": "春節・中秋節連假",
+    "cn": "春节·中秋节连假",
+    "es": "Vacaciones de Seollal y Chuseok"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=199571",
+   "page": "https://koreatravelbible.com/open-today/#spot-19"
+  },
+  {
+   "no": 20,
+   "slug": "incheon-airport-t1-bag-storage-airport-railroad",
+   "city": "Seoul",
+   "grp": "Incheon Airport",
+   "area": "Incheon / ICN T1",
+   "name": {
+    "en": "Incheon Airport T1 — Bag Storage & Airport Railroad",
+    "ja": "仁川空港 第1ターミナル 手荷物預かり所",
+    "zh": "仁川機場 第1航站樓 行李寄存 & 機場鐵路",
+    "cn": "仁川机场 第1航站楼 行李寄存 & 机场铁路",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "West side (near N counter) 24 hours · East side (near B counter) 07:00–21:00 · Airport Railroad B1 07:00–22:00",
+    "ja": "西側（Nカウンター付近）24時間・東側（Bカウンター付近）07:00–21:00・空港鉄道B1 07:00–22:00",
+    "zh": "西側（N櫃檯附近）24小時・東側（B櫃檯附近）07:00–21:00・機場鐵路B1 07:00–22:00",
+    "cn": "西侧（N柜台附近）24小时・东侧（B柜台附近）07:00–21:00・机场铁路B1 07:00–22:00",
+    "es": "Lado oeste (cerca del mostrador N) 24 horas · Lado este (cerca del mostrador B) 07:00–21:00 · Airport Railroad B1 07:00–22:00"
+   },
+   "closed": {
+    "en": "No regular closing days (West counter open 24 hours)",
+    "ja": "定休日なし（西側カウンターは24時間営業）",
+    "zh": "無定期公休（西側櫃檯24小時營業）",
+    "cn": "无定期休息日（西侧柜台24小时营业）",
+    "es": "Sin días de cierre regulares (mostrador oeste abierto 24 horas)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.airport.kr/ap_en/1511/subview.do",
+   "page": "https://koreatravelbible.com/open-today/#spot-20"
+  },
+  {
+   "no": 21,
+   "slug": "seoul-station-lockers",
+   "city": "Seoul",
+   "grp": "Seoul Station",
+   "area": "Jung / Seoul Station",
+   "name": {
+    "en": "Seoul Station Lockers (Subway Level B1)",
+    "ja": "ソウル駅 コインロッカー（地下1階）",
+    "zh": "首爾站 儲物櫃（地鐵 B1）",
+    "cn": "首尔站 储物柜（地铁 B1）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "또타러기지 (staffed) 09:00–22:00 · 또타라커 (unmanned lockers) 05:00–24:00",
+    "ja": "또타러기지（有人）09:00–22:00・또타라커（無人ロッカー）05:00–24:00",
+    "zh": "또타러기지（有人服務）09:00–22:00・또타라커（無人置物櫃）05:00–24:00",
+    "cn": "또타러기지（有人服务）09:00–22:00・또타라커（无人储物柜）05:00–24:00",
+    "es": "또타러기지 (con personal) 09:00–22:00 · 또타라커 (taquillas sin personal) 05:00–24:00"
+   },
+   "closed": {
+    "en": "No regular closing days (또타러기지 Ttota Luggage open year-round)",
+    "ja": "定休日なし（또타러기지は年中無休）",
+    "zh": "無定期公休（또타러기지全年無休）",
+    "cn": "无定期休息日（또타러기지全年无休）",
+    "es": "Sin días de cierre regulares (또타러기지 abierto todo el año)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://english.seoul.go.kr/service/movement/public-transportation/subway-storage-facilities/",
+   "page": "https://koreatravelbible.com/open-today/#spot-21"
+  },
+  {
+   "no": 22,
+   "slug": "jagalchi-fish-market-center",
+   "city": "Busan",
+   "grp": "Nampo & Jung",
+   "area": "Nampo Busan",
+   "name": {
+    "en": "Jagalchi Fish Market Center",
+    "ja": "チャガルチ市場 刺身センター",
+    "zh": "札嘎其市場 生魚片中心",
+    "cn": "札嘎其市场 生鱼片中心",
+    "es": "Mercado de pescado Jagalchi"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "05:00–22:00 (1F seafood market approx. 05:00–21:00 · 2F sashimi center approx. 09:00–21:00)",
+    "ja": "05:00–22:00（1階水産市場 約05:00–21:00・2階刺身センター 約09:00–21:00）",
+    "zh": "05:00–22:00（1樓水產市場約05:00–21:00・2樓生魚片中心約09:00–21:00）",
+    "cn": "05:00–22:00（1楼水产市场约05:00–21:00・2楼生鱼片中心约09:00–21:00）",
+    "es": "05:00–22:00 (mercado de mariscos 1.ª planta aprox. 05:00–21:00 · centro de sashimi 2.ª planta aprox. 09:00–21:00)"
+   },
+   "closed": {
+    "en": "1st, 3rd and 5th Tuesday of each month · Seollal and Chuseok day and the following day",
+    "ja": "毎月第1・3・5火曜日・旧正月（설날）・秋夕（추석）当日と翌日",
+    "zh": "每月第1・3・5個週二・春節（설날）・中秋節（추석）當天及隔天",
+    "cn": "每月第1・3・5个周二・春节（설날）・中秋节（추석）当天及次日",
+    "es": "1.º, 3.º y 5.º martes de cada mes · día de Seollal y Chuseok y el día siguiente"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201003001000&uc_seq=412&lang_cd=en",
+   "page": "https://koreatravelbible.com/open-today/#spot-22"
+  },
+  {
+   "no": 23,
+   "slug": "traditional-busan-dwaeji-gukbap",
+   "city": "Busan",
+   "grp": "Seomyeon & Jeonpo",
+   "area": "Seomyeon Busan",
+   "name": {
+    "en": "Traditional Busan Dwaeji Gukbap",
+    "ja": "元祖 釜山テジクッパ通り",
+    "zh": "元祖 釜山豬肉湯飯巷",
+    "cn": "元祖 釜山猪肉汤饭巷",
+    "es": ""
+   },
+   "statusToday": "unknown",
+   "statusTomorrow": "unknown",
+   "hours": {
+    "en": "24 hours (based on main gukbap restaurants in the alley; varies by shop)",
+    "ja": "24時間（路地内の主なクッパ店基準、店舗により異なる）",
+    "zh": "24小時（以巷內主要湯飯店為準，依店家而異）",
+    "cn": "24小时（以巷内主要汤饭店为准，依店家而异）",
+    "es": "24 horas (según los principales restaurantes de gukbap del callejón; varía según el local)"
+   },
+   "closed": {
+    "en": "No regular closing days (varies by shop)",
+    "ja": "定休日なし（店舗により異なる）",
+    "zh": "無定期公休（依店家而異）",
+    "cn": "无定期休息日（依店家而异）",
+    "es": "Sin días de cierre regulares (varía según el local)"
+   },
+   "verified": "2026-12-13",
+   "sourceUrl": "https://asiaseat.com/food/seomyeon/",
+   "page": "https://koreatravelbible.com/open-today/#spot-23"
+  },
+  {
+   "no": 24,
+   "slug": "huinnyeoul-culture-village-coastal-tunnel",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "area": "Yeongdo Busan",
+   "name": {
+    "en": "Huinnyeoul Culture Village & Coastal Tunnel",
+    "ja": "影島（ヨンド）ヒンニョル文化村・海岸トンネル",
+    "zh": "影島 白淺灘文化村 & 海邊隧道",
+    "cn": "影岛 白浅滩文化村 & 海边隧道",
+    "es": ""
+   },
+   "statusToday": "notice",
+   "statusTomorrow": "notice",
+   "hours": {
+    "en": "Village open at all times · Information center village archive 10:00–18:00 · Jeoryeong Coastal Walkway, some sections 09:00–16:00 (partially open due to construction)",
+    "ja": "村は常時開放・案内センター村記録館10:00–18:00・절영해안산책로（絶影海岸散策路）一部区間09:00–16:00（工事により部分開放）",
+    "zh": "村莊全天開放・안내센터 마을기록관 10:00–18:00・절영해안산책로 部分路段09:00–16:00（工程部分開放）",
+    "cn": "村庄全天开放・안내센터 마을기록관 10:00–18:00・절영해안산책로 部分路段09:00–16:00（工程部分开放）",
+    "es": "Pueblo abierto siempre · archivo del pueblo del centro de información 10:00–18:00 · paseo costero 절영해안산책로, algunos tramos 09:00–16:00 (apertura parcial por obras)"
+   },
+   "closed": {
+    "en": "No regular closing days (the information center village archive is closed on 1/1, Seollal and Chuseok day)",
+    "ja": "定休日なし（案内センター村記録館は1月1日・旧正月・秋夕当日休館）",
+    "zh": "無定期公休（ 안내센터 마을기록관 於1月1日・春節・中秋節當天休館）",
+    "cn": "无定期休息日（안내센터 마을기록관 于1月1日・春节・中秋节当天闭馆）",
+    "es": "Sin días de cierre regulares (el archivo del pueblo del centro de información cierra el 1/1 y el día de Seollal y Chuseok)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=32037",
+   "page": "https://koreatravelbible.com/open-today/#spot-24"
+  },
+  {
+   "no": 25,
+   "slug": "gukje-market-bupyeong-kkangtong-night-market",
+   "city": "Busan",
+   "grp": "Nampo & Jung",
+   "area": "Jung / Nampo",
+   "name": {
+    "en": "Gukje Market & Bupyeong Kkangtong Night Market",
+    "ja": "国際市場・富平（プピョン）缶詰夜市",
+    "zh": "國際市場 · 富平罐頭夜市",
+    "cn": "国际市场 · 富平罐头夜市",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Gukje Market 09:00–20:00 (varies by shop) · Bupyeong Kkangtong Market 08:00–20:00 · Night market 19:30–23:30",
+    "ja": "국제시장 09:00–20:00（店舗により異なる）・부평깡통시장 08:00–20:00・夜市19:30–23:30",
+    "zh": "국제시장 09:00–20:00（依店家而異）・부평깡통시장 08:00–20:00・夜市19:30–23:30",
+    "cn": "국제시장 09:00–20:00（依店家而异）・부평깡통시장 08:00–20:00・夜市19:30–23:30",
+    "es": "국제시장 09:00–20:00 (varía según el local) · 부평깡통시장 08:00–20:00 · mercado nocturno 19:30–23:30"
+   },
+   "closed": {
+    "en": "Many Gukje Market shops closed every Sunday · Bupyeong Kkangtong Night Market open year-round (may be adjusted during holidays)",
+    "ja": "국제시장（国際市場）は毎週日曜休業の店舗が多い・부평깡통야시장（富平カントン夜市）は年中無休（祝日は調整の場合あり）",
+    "zh": "국제시장 許多店家每週日公休・부평깡통야시장 全年無休（節假日可能調整）",
+    "cn": "국제시장 许多店家每周日休息・부평깡통야시장 全年无休（节假日可能调整）",
+    "es": "Muchos locales de 국제시장 cierran cada domingo · 부평깡통야시장 abierto todo el año (puede ajustarse en festivos)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=96189",
+   "page": "https://koreatravelbible.com/open-today/#spot-25"
+  },
+  {
+   "no": 26,
+   "slug": "gamcheon-culture-village",
+   "city": "Busan",
+   "grp": "Gamcheon",
+   "area": "Saha / Gamcheon",
+   "name": {
+    "en": "Gamcheon Culture Village",
+    "ja": "甘川（カムチョン）文化村",
+    "zh": "甘川文化村",
+    "cn": "甘川文化村",
+    "es": "Aldea Cultural Gamcheon"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Touring hours Mar–Oct 09:00–18:00 · Nov–Feb 09:00–17:00 (information center 09:00–18:00)",
+    "ja": "観光時間3~10月09:00–18:00・11~2月09:00–17:00（案内センター09:00–18:00）",
+    "zh": "觀光時間3~10月09:00–18:00・11~2月09:00–17:00（안내센터 09:00–18:00）",
+    "cn": "观光时间3~10月09:00–18:00・11~2月09:00–17:00（안내센터 09:00–18:00）",
+    "es": "Horario de visita mar–oct 09:00–18:00 · nov–feb 09:00–17:00 (centro de información 09:00–18:00)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.gamcheon.or.kr/",
+   "page": "https://koreatravelbible.com/open-today/#spot-26"
+  },
+  {
+   "no": 27,
+   "slug": "gwangalli-beach-m-drone-light-show",
+   "city": "Busan",
+   "grp": "Haeundae & Suyeong",
+   "area": "Suyeong Busan",
+   "name": {
+    "en": "Gwangalli Beach M Drone Light Show",
+    "ja": "広安里（クァンアンリ）ドローンライトショー",
+    "zh": "廣安裡海水浴場 無人機燈光秀",
+    "cn": "广安里海水浴场 无人机灯光秀",
+    "es": "Playa Gwangalli y espectáculo de drones"
+   },
+   "statusToday": "notice",
+   "statusTomorrow": "notice",
+   "hours": {
+    "en": "Every Saturday Oct–Feb 19:00·21:00 / Mar–Sep 20:00·22:00 (about 12 minutes per show) · Sat 26 Dec 19:00·21:00 'Santa and Friends, Mission Clear!' · Thu 31 Dec 23:50 '2027 Countdown', one show",
+    "ja": "毎週土曜日10~2月19:00・21:00 / 3~9月20:00・22:00（1回約12分）・12月26日（土）19:00・21:00「サンタと友だち、ミッションクリア！」・12月31日（木）23:50「2027カウントダウン」1回",
+    "zh": "每週六10~2月19:00・21:00 / 3~9月20:00・22:00（每場約12分鐘）・12月26日（週六）19:00・21:00「聖誕老人與朋友們，任務完成！」・12月31日（週四）23:50「2027跨年倒數」一場",
+    "cn": "每周六10~2月19:00・21:00 / 3~9月20:00・22:00（每场约12分钟）・12月26日（周六）19:00・21:00「圣诞老人与朋友们，任务完成！」・12月31日（周四）23:50「2027跨年倒数」一场",
+    "es": "Cada sábado oct–feb 19:00·21:00 / mar–sep 20:00·22:00 (unos 12 minutos por función) · Sáb. 26 dic. 19:00·21:00 «Santa y sus amigos, ¡misión cumplida!» · Jue. 31 dic. 23:50 «Cuenta atrás 2027», una función"
+   },
+   "closed": {
+    "en": "Saturday regular shows plus one special countdown show Thu 31 Dec 23:50 · may be cancelled the day before or same day due to rain, strong wind or communications issues",
+    "ja": "土曜の通常公演に加え、12月31日（木）23:50にカウントダウン特別公演1回・雨・強風・通信事情により前日または当日取消の場合あり",
+    "zh": "除週六常規演出外，12月31日（週四）23:50另有跨年倒數特別場一場・因雨、強風、通訊問題可能前一天或當天取消",
+    "cn": "除周六常规演出外，12月31日（周四）23:50另有跨年倒数特别场一场・因雨、强风、通讯问题可能前一天或当天取消",
+    "es": "Funciones regulares los sábados más una especial de cuenta atrás el jue. 31 dic. 23:50 · puede cancelarse el día anterior o el mismo día por lluvia, viento fuerte o problemas de comunicación"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.gwangallimdrone.co.kr/",
+   "page": "https://koreatravelbible.com/open-today/#spot-27"
+  },
+  {
+   "no": 28,
+   "slug": "haeundae-blueline-park",
+   "city": "Busan",
+   "grp": "Haeundae & Suyeong",
+   "area": "Haeundae Busan",
+   "name": {
+    "en": "Haeundae Blueline Park (Sky Capsule)",
+    "ja": "海雲台（ヘウンデ）ブルーラインパーク",
+    "zh": "海雲臺 Blue Line Park（尾浦站・天空膠囊）",
+    "cn": "海云台 Blue Line Park（尾浦站・天空胶囊）",
+    "es": "Haeundae Blueline Park (Sky Capsule)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Sky Capsule Nov–Feb 08:30–18:00 · Beach Train Nov–Feb 09:00–19:00 (varies by season: Capsule Mar·Apr·Oct ~18:30, May·Jun·Sep ~19:30, Jul·Aug ~20:30)",
+    "ja": "スカイカプセル11~2月08:30–18:00・海辺列車11~2月09:00–19:00（季節により異なる：カプセル3・4・10月~18:30、5・6・9月~19:30、7・8月~20:30）",
+    "zh": "天空膠囊11~2月08:30–18:00・海邊列車11~2月09:00–19:00（依季節而異：膠囊3・4・10月~18:30，5・6・9月~19:30，7・8月~20:30）",
+    "cn": "天空胶囊11~2月08:30–18:00・海边列车11~2月09:00–19:00（依季节而异：胶囊3・4・10月~18:30，5・6・9月~19:30，7・8月~20:30）",
+    "es": "Sky Capsule nov–feb 08:30–18:00 · Beach Train nov–feb 09:00–19:00 (varía por temporada: Capsule mar·abr·oct ~18:30, may·jun·sep ~19:30, jul·ago ~20:30)"
+   },
+   "closed": {
+    "en": "No regular closing days (operation may change in heavy rain, typhoons or safety inspections)",
+    "ja": "定休日なし（大雨・台風・安全点検時に運行変動の場合あり）",
+    "zh": "無定期公休（暴雨・颱風・安全檢查時可能變動）",
+    "cn": "无定期休息日（暴雨・台风・安全检查时可能变动）",
+    "es": "Sin días de cierre regulares (la operación puede cambiar por lluvia intensa, tifones o inspecciones de seguridad)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.bluelinepark.com/eng/fare.do",
+   "page": "https://koreatravelbible.com/open-today/#spot-28"
+  },
+  {
+   "no": 29,
+   "slug": "jeju-authentic-black-pork",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "area": "Jeju Island",
+   "name": {
+    "en": "Jeju Authentic Black Pork (Geun-Gogi)",
+    "ja": "済州（チェジュ）黒豚クンコギの店",
+    "zh": "濟州黑豬肉 厚切烤肉店",
+    "cn": "济州黑猪肉 厚切烤肉店",
+    "es": ""
+   },
+   "statusToday": "unknown",
+   "statusTomorrow": "unknown",
+   "hours": {
+    "en": "11:00–22:50 (daily)",
+    "ja": "11:00–22:50（毎日）",
+    "zh": "11:00–22:50（每日）",
+    "cn": "11:00–22:50（每日）",
+    "es": "11:00–22:50 (todos los días)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-13",
+   "sourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=86091",
+   "page": "https://koreatravelbible.com/open-today/#spot-29"
+  },
+  {
+   "no": 30,
+   "slug": "aewol-handam-coastal-trail-cafe-street",
+   "city": "Jeju",
+   "grp": "Aewol",
+   "area": "Aewol Jeju",
+   "name": {
+    "en": "Aewol Handam Coastal Trail & Cafe Street",
+    "ja": "涯月（エウォル）ハンダム海岸カフェ通り",
+    "zh": "濟州 涯月 漢潭海邊咖啡街",
+    "cn": "济州 涯月 汉潭海边咖啡街",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times (trail)",
+    "ja": "常時開放（散策路）",
+    "zh": "全天開放（步道）",
+    "cn": "全天开放（步道）",
+    "es": "Abierto siempre (sendero)"
+   },
+   "closed": {
+    "en": "No regular closing days",
+    "ja": "定休日なし",
+    "zh": "無定期公休",
+    "cn": "无定期休息日",
+    "es": "Sin días de cierre regulares"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.guide-korea.com/jeju/aewol/",
+   "page": "https://koreatravelbible.com/open-today/#spot-30"
+  },
+  {
+   "no": 31,
+   "slug": "osulloc-tea-museum",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "area": "Seogwipo / Andeok",
+   "name": {
+    "en": "Osulloc Tea Museum",
+    "ja": "オソルロク ティーミュージアム",
+    "zh": "Osulloc 茶園博物館",
+    "cn": "Osulloc 茶园博物馆",
+    "es": "Museo del Té Osulloc"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "09:00–18:00 (daily, until 19:00 in summer)",
+    "ja": "09:00–18:00（毎日、夏季19:00まで）",
+    "zh": "09:00–18:00（每日，夏季至19:00）",
+    "cn": "09:00–18:00（每日，夏季至19:00）",
+    "es": "09:00–18:00 (todos los días, hasta 19:00 en verano)"
+   },
+   "closed": {
+    "en": "Open year-round (may change in bad weather)",
+    "ja": "年中無休（悪天候時変動の場合あり）",
+    "zh": "全年無休（惡劣天氣可能變動）",
+    "cn": "全年无休（恶劣天气可能变动）",
+    "es": "Abierto todo el año (puede cambiar con mal tiempo)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.osulloc.com/kr/ko/store-introduction/2",
+   "page": "https://koreatravelbible.com/open-today/#spot-31"
+  },
+  {
+   "no": 32,
+   "slug": "jungmun-duty-free-sanbangsan-springs",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "area": "Jungmun Jeju",
+   "name": {
+    "en": "Jungmun Duty Free & Sanbangsan Springs",
+    "ja": "中文（チュンムン）免税店＆山房山炭酸温泉",
+    "zh": "中文 內國人免稅店 & 山房山碳酸溫泉",
+    "cn": "中文 内国人免税店 & 山房山碳酸温泉",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Jungmun duty-free shop 10:00–19:00 (daily) · Sanbangsan carbonated hot spring indoor 06:00–23:00, open-air bath 10:00–22:00, jjimjilbang 06:00–22:00",
+    "ja": "中門免税店10:00–19:00（毎日）・산방산탄산온천（山房山炭酸温泉）室内06:00–23:00、露天風呂10:00–22:00、チムジルバン06:00–22:00",
+    "zh": "中門免稅店10:00–19:00（每日）・산방산탄산온천 室內06:00–23:00，露天浴10:00–22:00，汗蒸幕06:00–22:00",
+    "cn": "中门免税店10:00–19:00（每日）・산방산탄산온천 室内06:00–23:00，露天浴10:00–22:00，汗蒸幕06:00–22:00",
+    "es": "Tienda duty free de Jungmun 10:00–19:00 (todos los días) · aguas termales carbonatadas 산방산탄산온천 interior 06:00–23:00, baño al aire libre 10:00–22:00, jjimjilbang 06:00–22:00"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.iccjeju.co.kr/eng/guide/01.php",
+   "page": "https://koreatravelbible.com/open-today/#spot-32"
+  },
+  {
+   "no": 33,
+   "slug": "dongmun-night-market-sashimi-alley",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "area": "Jeju City",
+   "name": {
+    "en": "Dongmun Night Market & Sashimi Alley",
+    "ja": "東門（トンムン）在来市場 夜市・刺身横丁",
+    "zh": "濟州 東門傳統市場 夜市（8號門）",
+    "cn": "济州 东门传统市场 夜市（8号门）",
+    "es": "Mercado nocturno Dongmun y callejón del sashimi"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Night market Nov–Apr 18:00–24:00, May–Oct 19:00–24:00 · the covered day market 07:00–21:00 (varies by shop)",
+    "ja": "夜市11–4月18:00–24:00、5–10月19:00–24:00・常設市場07:00–21:00（店舗により異なる）",
+    "zh": "夜市11–4月18:00–24:00、5–10月19:00–24:00・固定市場07:00–21:00（依店家而異）",
+    "cn": "夜市11–4月18:00–24:00，5–10月19:00–24:00・固定市场07:00–21:00（依店家而异）",
+    "es": "mercado nocturno nov–abr 18:00–24:00, may–oct 19:00–24:00 · mercado diario cubierto 07:00–21:00 (varía según el local)"
+   },
+   "closed": {
+    "en": "Open year-round (including holidays; individual shops may close)",
+    "ja": "年中無休（祝日含む、店舗別休業の場合あり）",
+    "zh": "全年無休（含節假日，個別店家可能休息）",
+    "cn": "全年无休（含节假日，个别店家可能休息）",
+    "es": "Abierto todo el año (incluidos festivos; locales individuales pueden cerrar)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://koreatravelatlas.com/jeju/dongmun-market/",
+   "page": "https://koreatravelbible.com/open-today/#spot-33"
+  },
+  {
+   "no": 34,
+   "slug": "hyeopjae-beach",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "area": "Jeju City / Hallim",
+   "name": {
+    "en": "Hyeopjae Beach",
+    "ja": "挟才（ヒョプチェ）海水浴場",
+    "zh": "挾才海水浴場",
+    "cn": "挾才海水浴场",
+    "es": "Playa Hyeopjae"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times · 2026 safety-managed swimming 6/24–9/6 10:00–19:00 (7/15–8/15 until 21:00)",
+    "ja": "常時開放・2026安全管理海水浴6/24–9/6 10:00–19:00（7/15–8/15 21:00まで）",
+    "zh": "全天開放・2026安全管理游泳6/24–9/6 10:00–19:00（7/15–8/15至21:00）",
+    "cn": "全天开放・2026安全管理游泳6/24–9/6 10:00–19:00（7/15–8/15至21:00）",
+    "es": "Abierto siempre · baño con gestión de seguridad 2026 6/24–9/6 10:00–19:00 (7/15–8/15 hasta 21:00)"
+   },
+   "closed": {
+    "en": "No regular closing days",
+    "ja": "定休日なし",
+    "zh": "無定期公休",
+    "cn": "无定期休息日",
+    "es": "Sin días de cierre regulares"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://koreatravellist.com/en/travel/jeju/jeju-west-three-what-the-clock-measures",
+   "page": "https://koreatravelbible.com/open-today/#spot-34"
+  },
+  {
+   "no": 35,
+   "slug": "seongsan-ilchulbong-peak",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "area": "Seogwipo Jeju",
+   "name": {
+    "en": "Seongsan Ilchulbong Peak (Sunrise Crater)",
+    "ja": "城山日出峰（ソンサンイルチュルボン）",
+    "zh": "城山日出峰（UNESCO 世界自然遺產）",
+    "cn": "城山日出峰（UNESCO 世界自然遗产）",
+    "es": "Pico Seongsan Ilchulbong (cráter del amanecer)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Nov–Feb 06:00–18:00 · Mar·Apr·Sep·Oct 05:00–19:00 · May–Aug 04:30–20:00 (ticket sales close 1 hour before)",
+    "ja": "11–2月06:00–18:00・3・4・9・10月05:00–19:00・5–8月04:30–20:00（チケット販売は1時間前まで）",
+    "zh": "11–2月06:00–18:00・3・4・9・10月05:00–19:00・5–8月04:30–20:00（售票於前1小時截止）",
+    "cn": "11–2月06:00–18:00・3・4・9・10月05:00–19:00・5–8月04:30–20:00（售票于前1小时截止）",
+    "es": "Nov–feb 06:00–18:00 · mar·abr·sep·oct 05:00–19:00 · may–ago 04:30–20:00 (venta de entradas cierra 1 hora antes)"
+   },
+   "closed": {
+    "en": "First Monday of each month (if a holiday, the next non-holiday)",
+    "ja": "毎月第1月曜日（祝日の場合は次の非祝日）",
+    "zh": "每月第1個週一（若為假日則順延至下一個非假日）",
+    "cn": "每月第1个周一（若为假日则顺延至下一个非假日）",
+    "es": "Primer lunes de cada mes (si es festivo, el siguiente día no festivo)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://koreatravelatlas.com/jeju/seongsan-ilchulbong/",
+   "page": "https://koreatravelbible.com/open-today/#spot-35"
+  },
+  {
+   "no": 36,
+   "slug": "seopjikoji",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "area": "Seogwipo / Seongsan",
+   "name": {
+    "en": "Seopjikoji",
+    "ja": "涉地可支（ソプチコジ）",
+    "zh": "涉地可支",
+    "cn": "涉地可支",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times (24 hours)",
+    "ja": "常時開放（24時間）",
+    "zh": "全天開放（24小時）",
+    "cn": "全天开放（24小时）",
+    "es": "Abierto siempre (24 horas)"
+   },
+   "closed": {
+    "en": "No regular closing days (open year-round)",
+    "ja": "定休日なし（年中無休）",
+    "zh": "無定期公休（全年無休）",
+    "cn": "无定期休息日（全年无休）",
+    "es": "Sin días de cierre regulares (abierto todo el año)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://encykorea.aks.ac.kr/Article/E0074985",
+   "page": "https://koreatravelbible.com/open-today/#spot-36"
+  },
+  {
+   "no": 37,
+   "slug": "euljiro-nogari-alley",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "area": "Euljiro",
+   "name": {
+    "en": "Euljiro Nogari Alley",
+    "ja": "乙支路（ウルジロ）ノガリ横丁",
+    "zh": "乙支路 下酒菜巷（노가리골목）",
+    "cn": "乙支路 下酒菜巷（노가리골목）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Varies by shop · evening-focused (representative 만선호프 12:00–24:00)",
+    "ja": "店舗により異なる・夕方中心（代表만선호프 12:00–24:00）",
+    "zh": "依店家而異・以晚間為主（代表만선호프 12:00–24:00）",
+    "cn": "依店家而异・以晚间为主（代表만선호프 12:00–24:00）",
+    "es": "Varía según el local · centrado en la noche (representativo 만선호프 12:00–24:00)"
+   },
+   "closed": {
+    "en": "No alley-wide regular closing days · check by shop",
+    "ja": "路地単位の定休日なし・店舗ごとに確認",
+    "zh": "巷子整體無定期公休・依店家確認",
+    "cn": "巷子整体无定期休息日・依店家确认",
+    "es": "Sin días de cierre regulares para todo el callejón · comprobar por local"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=2579",
+   "page": "https://koreatravelbible.com/open-today/#spot-37"
+  },
+  {
+   "no": 38,
+   "slug": "manseon-hof",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "area": "Euljiro",
+   "name": {
+    "en": "Manseon Hof (Draft Beer & Dried Pollack)",
+    "ja": "万善ホフ（生ビール・干しスケトウダラ）",
+    "zh": "萬善 Hof 乙支路（生啤・烤明太魚）",
+    "cn": "万善 Hof 乙支路（生啤・烤明太鱼）",
+    "es": ""
+   },
+   "statusToday": "closed_today",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "12:00–24:00 (daily)",
+    "ja": "12:00–24:00（毎日）",
+    "zh": "12:00–24:00（每日）",
+    "cn": "12:00–24:00（每日）",
+    "es": "12:00–24:00 (todos los días)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=47089",
+   "page": "https://koreatravelbible.com/open-today/#spot-38"
+  },
+  {
+   "no": 39,
+   "slug": "yangdaejang",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "area": "Euljiro",
+   "name": {
+    "en": "Yangdaejang (Euljiro Gopchang, 2F)",
+    "ja": "両大腸（ヤンデジャン）ホルモン（2階）",
+    "zh": "乙支路 梁大醬（烤腸・2樓）",
+    "cn": "乙支路 梁大酱（烤肠・2楼）",
+    "es": ""
+   },
+   "statusToday": "closed_today",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Weekdays 16:00–24:00 · Saturdays 15:00–24:00",
+    "ja": "平日 16:00–24:00 · 土曜 15:00–24:00",
+    "zh": "平日 16:00–24:00 · 週六 15:00–24:00",
+    "cn": "平日 16:00–24:00 · 周六 15:00–24:00",
+    "es": "Entre semana 16:00–24:00 · Sábados 15:00–24:00"
+   },
+   "closed": {
+    "en": "Closed on Sundays",
+    "ja": "日曜定休",
+    "zh": "週日公休",
+    "cn": "周日休息",
+    "es": "Cerrado los domingos"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://kr.trip.com/blog/euljiro-restaurants/",
+   "page": "https://koreatravelbible.com/open-today/#spot-39"
+  },
+  {
+   "no": 40,
+   "slug": "coffee-hanyakbang",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "area": "Euljiro",
+   "name": {
+    "en": "Coffee Hanyakbang (Old Pharmacy Cafe)",
+    "ja": "コーヒー漢薬房（旧薬局カフェ）",
+    "zh": "Coffee Hanyakbang（舊藥房咖啡）",
+    "cn": "Coffee Hanyakbang（旧药房咖啡）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Weekdays 10:00–22:00 · Saturdays 11:00–22:00 · Sundays 11:00–20:00 (closing times vary by floor) · Christmas Day, Fri 25 Dec 11:00–20:00 (public-holiday hours)",
+    "ja": "平日 10:00–22:00 · 土曜 11:00–22:00 · 日曜 11:00–20:00（階ごとに閉店時刻が異なる）・クリスマス12月25日（金）11:00–20:00（祝日営業）",
+    "zh": "平日 10:00–22:00 · 週六 11:00–22:00 · 週日 11:00–20:00（各樓層打烊時間不同）・聖誕節12月25日（週五）11:00–20:00（假日時間）",
+    "cn": "平日 10:00–22:00 · 周六 11:00–22:00 · 周日 11:00–20:00（各楼层打烊时间不同）・圣诞节12月25日（周五）11:00–20:00（假日时间）",
+    "es": "Entre semana 10:00–22:00 · Sábados 11:00–22:00 · Domingos 11:00–20:00 (el cierre varía según la planta) · Navidad, vie. 25 dic. 11:00–20:00 (horario de festivo)"
+   },
+   "closed": {
+    "en": "Open year-round (per official tourism information)",
+    "ja": "年中無休（公式観光案内による）",
+    "zh": "全年無休（依官方觀光資訊）",
+    "cn": "全年无休（据官方观光信息）",
+    "es": "Abierto todo el año (según la información turística oficial)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/restaurants/coffeehanyakbang/KOPyiaqhs",
+   "page": "https://koreatravelbible.com/open-today/#spot-40"
+  },
+  {
+   "no": 41,
+   "slug": "yukhoe-jamaejip",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "area": "Euljiro",
+   "name": {
+    "en": "Yukhoe Jamaejip (Gwangjang Raw Beef)",
+    "ja": "ユクフェジャメジプ（広蔵市場のユッケ）",
+    "zh": "肉膾姊妹店（廣藏市場 生牛肉）",
+    "cn": "肉脍姊妹店（广藏市场 生牛肉）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "closed_today",
+   "hours": {
+    "en": "Tuesday–Sunday 10:00–21:30 (based on the main branch, Branch 1)",
+    "ja": "火～日 10:00–21:30（本店1号店基準）",
+    "zh": "週二至週日 10:00–21:30（以本店1號店為準）",
+    "cn": "周二至周日 10:00–21:30（以本店1号店为准）",
+    "es": "Martes a domingo 10:00–21:30 (según la sucursal principal, sucursal 1)"
+   },
+   "closed": {
+    "en": "Every Monday (based on the main branch, Branch 1)",
+    "ja": "毎週月曜（本店1号店基準）",
+    "zh": "每週一（以本店1號店為準）",
+    "cn": "每周一（以本店1号店为准）",
+    "es": "Todos los lunes (según la sucursal principal, sucursal 1)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://gajaseoul.com/ko/store/yukhoe_jamaejip_bonjeom",
+   "page": "https://koreatravelbible.com/open-today/#spot-41"
+  },
+  {
+   "no": 42,
+   "slug": "bangsan-market",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "area": "Euljiro",
+   "name": {
+    "en": "Bangsan Market (Kitchenware & Packing)",
+    "ja": "芳山（パンサン）総合市場（厨房用品・梱包資材）",
+    "zh": "芳山綜合市場（廚房用品・包裝）",
+    "cn": "芳山综合市场（厨房用品・包装）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Weekdays 09:00–18:00 · Saturdays 09:00–15:00 (varies by shop)",
+    "ja": "平日 09:00–18:00 · 土曜 09:00–15:00（店舗により異なる）",
+    "zh": "平日 09:00–18:00 · 週六 09:00–15:00（各店不同）",
+    "cn": "平日 09:00–18:00 · 周六 09:00–15:00（各店不同）",
+    "es": "Entre semana 09:00–18:00 · Sábados 09:00–15:00 (varía según la tienda)"
+   },
+   "closed": {
+    "en": "Sundays and holiday periods (varies by shop)",
+    "ja": "日曜・祝日連休（店舗により異なる）",
+    "zh": "週日、節日連假（各店不同）",
+    "cn": "周日、节日连假（各店不同）",
+    "es": "Domingos y periodos festivos (varía según la tienda)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=73337",
+   "page": "https://koreatravelbible.com/open-today/#spot-42"
+  },
+  {
+   "no": 43,
+   "slug": "cheonggyecheon-stream-walk",
+   "city": "Seoul",
+   "grp": "Euljiro",
+   "area": "Euljiro",
+   "name": {
+    "en": "Cheonggyecheon Stream Walk",
+    "ja": "清渓川（チョンゲチョン）散歩道",
+    "zh": "清溪川 散步道",
+    "cn": "清溪川 散步道",
+    "es": "Paseo del arroyo Cheonggyecheon"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open 24 hours (access restricted in rain or when rain is forecast)",
+    "ja": "24時間常時開放（雨天・降雨予報時は立入制限）",
+    "zh": "24小時開放（下雨或預報有雨時管制通行）",
+    "cn": "24小时开放（下雨或预报有雨时管制通行）",
+    "es": "Abierto las 24 horas (acceso restringido con lluvia o previsión de lluvia)"
+   },
+   "closed": {
+    "en": "Open year-round (access restricted when it rains)",
+    "ja": "年中無休（雨天時は立入制限）",
+    "zh": "全年無休（下雨時管制通行）",
+    "cn": "全年无休（下雨时管制通行）",
+    "es": "Abierto todo el año (acceso restringido cuando llueve)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://english.visitseoul.net/nature/CheonggyecheonStream/ENP000034",
+   "page": "https://koreatravelbible.com/open-today/#spot-43"
+  },
+  {
+   "no": 44,
+   "slug": "miseong-og",
+   "city": "Seoul",
+   "grp": "Myeongdong & Namdaemun",
+   "area": "Myeongdong",
+   "name": {
+    "en": "Miseong-og (Beef Bone Soup, Myeongdong)",
+    "ja": "ミソンオク（明洞のソルロンタン）",
+    "zh": "美成屋（明洞 雪濃湯）",
+    "cn": "美成屋（明洞 雪浓汤）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 06:00–21:00",
+    "ja": "毎日 06:00–21:00",
+    "zh": "每日 06:00–21:00",
+    "cn": "每日 06:00–21:00",
+    "es": "Todos los días 06:00–21:00"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/restaurants/%EB%AF%B8%EC%84%B1%EC%98%A5/KOP002876",
+   "page": "https://koreatravelbible.com/open-today/#spot-44"
+  },
+  {
+   "no": 45,
+   "slug": "onion-seongsu",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongsu",
+   "name": {
+    "en": "Onion Seongsu (Warehouse Bakery)",
+    "ja": "オニオン 聖水（倉庫ベーカリー）",
+    "zh": "Onion 聖水（倉庫烘焙）",
+    "cn": "Onion 圣水（仓库烘焙）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Weekdays 08:00–22:00 · Weekends 09:00–22:00",
+    "ja": "平日 08:00–22:00 · 週末 09:00–22:00",
+    "zh": "平日 08:00–22:00 · 週末 09:00–22:00",
+    "cn": "平日 08:00–22:00 · 周末 09:00–22:00",
+    "es": "Entre semana 08:00–22:00 · Fines de semana 09:00–22:00"
+   },
+   "closed": {
+    "en": "Open year-round (announced as open as usual on holidays and during holiday periods)",
+    "ja": "年中無休（祝日当日・連休も通常営業と案内）",
+    "zh": "全年無休（公告節日當天、連假正常營業）",
+    "cn": "全年无休（公告节日当天、连假正常营业）",
+    "es": "Abierto todo el año (se anuncia abierto con normalidad en festivos y periodos festivos)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/area/%EC%B9%B4%ED%8E%98-%EC%96%B4%EB%8B%88%EC%96%B8/KOP020587",
+   "page": "https://koreatravelbible.com/open-today/#spot-45"
+  },
+  {
+   "no": 46,
+   "slug": "somunnan-seongsu-gamjatang",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongsu",
+   "name": {
+    "en": "Somunnan Seongsu Gamjatang (24h Pork Bone Soup)",
+    "ja": "ソムンナン聖水カムジャタン（24時間）",
+    "zh": "有名的聖水 豬骨湯（24小時）",
+    "cn": "有名的圣水 猪骨汤（24小时）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "24 hours (open year-round)",
+    "ja": "24時間（年中無休）",
+    "zh": "24小時（全年無休）",
+    "cn": "24小时（全年无休）",
+    "es": "24 horas (abierto todo el año)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/area/SeongsuGamjatang/KOPlceoxk",
+   "page": "https://koreatravelbible.com/open-today/#spot-46"
+  },
+  {
+   "no": 47,
+   "slug": "seongsu-handmade-shoe-street",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongsu",
+   "name": {
+    "en": "Seongsu Handmade Shoe Street",
+    "ja": "聖水洞 手作り靴通り",
+    "zh": "聖水洞 手工鞋街",
+    "cn": "圣水洞 手工鞋街",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Varies by shop",
+    "ja": "店舗により異なる",
+    "zh": "各店不同",
+    "cn": "各店不同",
+    "es": "Varía según la tienda"
+   },
+   "closed": {
+    "en": "Varies by shop",
+    "ja": "店舗により異なる",
+    "zh": "各店不同",
+    "cn": "各店不同",
+    "es": "Varía según la tienda"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://english.visitseoul.net/other/Seongsu-Handmade-Shoes-Street/ENP027649",
+   "page": "https://koreatravelbible.com/open-today/#spot-47"
+  },
+  {
+   "no": 48,
+   "slug": "seoul-forest-park",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongsu",
+   "name": {
+    "en": "Seoul Forest Park",
+    "ja": "ソウルの森",
+    "zh": "首爾林",
+    "cn": "首尔林",
+    "es": "Bosque de Seúl (Seoul Forest)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Park open 24 hours year-round (Ecological Forest 05:30–21:30; some facilities closed Mondays)",
+    "ja": "公園は24時間年中無休（生態の森 05:30–21:30、一部施設は月曜休館）",
+    "zh": "公園24小時全年無休（生態森林 05:30–21:30，部分設施週一休館）",
+    "cn": "公园24小时全年无休（生态森林 05:30–21:30，部分设施周一闭馆）",
+    "es": "Parque abierto las 24 horas todo el año (Bosque Ecológico 05:30–21:30; algunas instalaciones cierran los lunes)"
+   },
+   "closed": {
+    "en": "Park open year-round · Some facilities such as the Insect and Plant Center and Butterfly Garden are closed Mondays",
+    "ja": "公園は年中無休 · 昆虫植物園・蝶の庭園など一部施設は月曜休館",
+    "zh": "公園全年無休 · 昆蟲植物園、蝴蝶庭園等部分設施週一休館",
+    "cn": "公园全年无休 · 昆虫植物园、蝴蝶庭园等部分设施周一闭馆",
+    "es": "Parque abierto todo el año · Algunas instalaciones, como el Centro de Insectos y Plantas y el Jardín de Mariposas, cierran los lunes"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://seoulforest.or.kr/english",
+   "page": "https://koreatravelbible.com/open-today/#spot-48"
+  },
+  {
+   "no": 49,
+   "slug": "daesong-galbi",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongsu",
+   "name": {
+    "en": "Daesong Galbi (Charcoal Pork Ribs)",
+    "ja": "テソンカルビ（炭火豚カルビ）",
+    "zh": "大成排骨（炭火豬排骨）",
+    "cn": "大成排骨（炭火猪排骨）",
+    "es": ""
+   },
+   "statusToday": "closed_today",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Monday–Saturday 11:00–21:00 · Christmas Day, Fri 25 Dec 11:00–21:00, break 14:30–16:30",
+    "ja": "月～土 11:00–21:00・クリスマス12月25日（金）11:00–21:00、休憩14:30–16:30",
+    "zh": "週一至週六 11:00–21:00・聖誕節12月25日（週五）11:00–21:00，休息14:30–16:30",
+    "cn": "周一至周六 11:00–21:00・圣诞节12月25日（周五）11:00–21:00，休息14:30–16:30",
+    "es": "Lunes a sábado 11:00–21:00 · Navidad, vie. 25 dic. 11:00–21:00, pausa 14:30–16:30"
+   },
+   "closed": {
+    "en": "Every Sunday",
+    "ja": "毎週日曜",
+    "zh": "每週日",
+    "cn": "每周日",
+    "es": "Todos los domingos"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://hongsi.io/place/p/48daf4ac-b1fc-453c-bd1d-be4731d12a07",
+   "page": "https://koreatravelbible.com/open-today/#spot-49"
+  },
+  {
+   "no": 50,
+   "slug": "ttukseom-hangang-park",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongsu",
+   "name": {
+    "en": "Ttukseom Hangang Park",
+    "ja": "トゥクソム漢江公園",
+    "zh": "纛島漢江公園",
+    "cn": "纛岛汉江公园",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Always open (park) · Musical fountain months 4–10 · Swimming pool 6/19–8/30",
+    "ja": "常時開放（公園）· 音楽噴水 4～10月 · プール 6/19～8/30",
+    "zh": "隨時開放（公園）· 音樂噴泉 4~10月 · 泳池 6/19~8/30",
+    "cn": "随时开放（公园）· 音乐喷泉 4~10月 · 泳池 6/19~8/30",
+    "es": "Siempre abierto (parque) · Fuente musical meses 4–10 · Piscina 6/19–8/30"
+   },
+   "closed": {
+    "en": "No regular closing day (the musical fountain is suspended on Mondays and in months 11–3)",
+    "ja": "定休日なし（音楽噴水は月曜と11～3月は休止）",
+    "zh": "無固定公休（音樂噴泉週一及11~3月停演）",
+    "cn": "无固定休息日（音乐喷泉周一及11~3月停演）",
+    "es": "Sin día de cierre regular (la fuente musical se suspende los lunes y en los meses 11–3)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://hangang.seoul.go.kr/www/contents/654.do?mid=449",
+   "page": "https://koreatravelbible.com/open-today/#spot-50"
+  },
+  {
+   "no": 51,
+   "slug": "seoul-brewery-seongsu",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongsu",
+   "name": {
+    "en": "Seoul Brewery Seongsu (Taproom)",
+    "ja": "ソウルブルワリー 聖水（タップルーム）",
+    "zh": "首爾釀酒廠 聖水（Taproom）",
+    "cn": "首尔酿酒厂 圣水（Taproom）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 12:00–24:00",
+    "ja": "毎日 12:00–24:00",
+    "zh": "每日 12:00–24:00",
+    "cn": "每日 12:00–24:00",
+    "es": "Todos los días 12:00–24:00"
+   },
+   "closed": {
+    "en": "No regular closing day (may change during private rental events)",
+    "ja": "定休日なし（貸切イベント時は変更の可能性あり）",
+    "zh": "無固定公休（包場活動時可能變動）",
+    "cn": "无固定休息日（包场活动时可能变动）",
+    "es": "Sin día de cierre regular (puede cambiar durante eventos de alquiler privado)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "http://www.seoulbrewery.com/",
+   "page": "https://koreatravelbible.com/open-today/#spot-51"
+  },
+  {
+   "no": 52,
+   "slug": "yeonmujang-gil",
+   "city": "Seoul",
+   "grp": "Seongsu",
+   "area": "Seongsu",
+   "name": {
+    "en": "Yeonmujang-gil (Seongsu Shopping Street)",
+    "ja": "練武場（ヨンムジャン）通り",
+    "zh": "練兵場街（聖水購物街）",
+    "cn": "练兵场街（圣水购物街）",
+    "es": ""
+   },
+   "statusToday": "unknown",
+   "statusTomorrow": "unknown",
+   "hours": {
+    "en": "Varies by store (the street itself is always passable)",
+    "ja": "各店舗により異なる（通り自体は常時通行可能）",
+    "zh": "各店不同（街道本身隨時可通行）",
+    "cn": "各店不同（街道本身随时可通行）",
+    "es": "Varía según la tienda (la calle en sí siempre es transitable)"
+   },
+   "closed": {
+    "en": "Varies by store",
+    "ja": "店舗により異なる",
+    "zh": "各店不同",
+    "cn": "各店不同",
+    "es": "Varía según la tienda"
+   },
+   "verified": "2026-12-13",
+   "sourceUrl": "https://korean.visitseoul.net/area/Yeonmujang-gil/KOP7u7jrk",
+   "page": "https://koreatravelbible.com/open-today/#spot-52"
+  },
+  {
+   "no": 53,
+   "slug": "jinju-jip",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "area": "Yeouido",
+   "name": {
+    "en": "Jinju-jip (Kongguksu in a Basement)",
+    "ja": "晋州家（チンジュジプ）コングクス",
+    "zh": "晉州家（地下 豆漿面）",
+    "cn": "晋州家（地下 豆浆面）",
+    "es": ""
+   },
+   "statusToday": "closed_today",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Monday–Friday 10:00–20:00 · Saturdays 10:00–19:00",
+    "ja": "月～金 10:00–20:00 · 土曜 10:00–19:00",
+    "zh": "週一至週五 10:00–20:00 · 週六 10:00–19:00",
+    "cn": "周一至周五 10:00–20:00 · 周六 10:00–19:00",
+    "es": "Lunes a viernes 10:00–20:00 · Sábados 10:00–19:00"
+   },
+   "closed": {
+    "en": "Every Sunday and public holidays (announced closed 12/25 and 1/1)",
+    "ja": "毎週日曜・祝日（12/25・1/1休業と案内）",
+    "zh": "每週日、國定假日（公告12/25、1/1公休）",
+    "cn": "每周日、法定假日（公告12/25、1/1休息）",
+    "es": "Todos los domingos y festivos (se anuncia cerrado el 12/25 y el 1/1)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/restaurants/%EC%A7%84%EC%A3%BC%EC%A7%91/KOP005413",
+   "page": "https://koreatravelbible.com/open-today/#spot-53"
+  },
+  {
+   "no": 54,
+   "slug": "sohojeong",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "area": "Yeouido",
+   "name": {
+    "en": "Sohojeong (Andong Guksi, Yeouido)",
+    "ja": "ソホジョン 汝矣島（安東ククス）",
+    "zh": "素湖亭 汝矣島（安東湯麵）",
+    "cn": "素湖亭 汝矣岛（安东汤面）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 11:00–21:00",
+    "ja": "毎日 11:00–21:00",
+    "zh": "每日 11:00–21:00",
+    "cn": "每日 11:00–21:00",
+    "es": "Todos los días 11:00–21:00"
+   },
+   "closed": {
+    "en": "Regular closing day unconfirmed (no closing day listed in official information)",
+    "ja": "定休日未確認（公式案内に休業表記なし）",
+    "zh": "固定公休未確認（官方資訊未標示公休日）",
+    "cn": "固定休息日未确认（官方信息未标注休息日）",
+    "es": "Día de cierre regular sin confirmar (sin día de cierre en la información oficial)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.sohojung.kr/default/franchise/franchise1.php?com_board_category_code=c4",
+   "page": "https://koreatravelbible.com/open-today/#spot-54"
+  },
+  {
+   "no": 55,
+   "slug": "ifc-mall",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "area": "Yeouido",
+   "name": {
+    "en": "IFC Mall (Rain-Proof Lunch Court)",
+    "ja": "IFCモール（雨の日も濡れない食堂街）",
+    "zh": "IFC Mall 汝矣島（雨天午餐）",
+    "cn": "IFC Mall 汝矣岛（雨天午餐）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "10:00–22:00 (varies by store)",
+    "ja": "10:00–22:00（店舗により異なる）",
+    "zh": "10:00–22:00（各店不同）",
+    "cn": "10:00–22:00（各店不同）",
+    "es": "10:00–22:00 (varía según la tienda)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.ifcmallseoul.com/kr/visit/location",
+   "page": "https://koreatravelbible.com/open-today/#spot-55"
+  },
+  {
+   "no": 56,
+   "slug": "bugak-skyway-palgakjeong",
+   "city": "Seoul",
+   "grp": "Daehangno & Seongbuk",
+   "area": "Bugaksan / Seongbuk",
+   "name": {
+    "en": "Bugak Skyway Palgakjeong (Night-View Pavilion)",
+    "ja": "北岳（プガク）スカイウェイ八角亭",
+    "zh": "北嶽 Skyway 八角亭（夜景）",
+    "cn": "北岳 Skyway 八角亭（夜景）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Viewpoint and plaza always open · Commercial facilities 11:00–23:00 (open year-round)",
+    "ja": "展望・広場は常時開放 · 営業施設 11:00–23:00（年中無休）",
+    "zh": "觀景台、廣場隨時開放 · 營業設施 11:00–23:00（全年無休）",
+    "cn": "观景台、广场随时开放 · 营业设施 11:00–23:00（全年无休）",
+    "es": "Mirador y plaza siempre abiertos · Instalaciones comerciales 11:00–23:00 (abiertas todo el año)"
+   },
+   "closed": {
+    "en": "Open year-round (based on commercial facilities)",
+    "ja": "年中無休（営業施設基準）",
+    "zh": "全年無休（以營業設施為準）",
+    "cn": "全年无休（以营业设施为准）",
+    "es": "Abierto todo el año (según las instalaciones comerciales)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.ijongno.co.kr/www/125",
+   "page": "https://koreatravelbible.com/open-today/#spot-56"
+  },
+  {
+   "no": 57,
+   "slug": "yeouido-saetgang-eco-park",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "area": "Yeouido",
+   "name": {
+    "en": "Yeouido Saetgang Eco Park",
+    "ja": "汝矣島 セッカン生態公園",
+    "zh": "汝矣島 細江生態公園",
+    "cn": "汝矣岛 细江生态公园",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Always open (park) · Ecological programs run on their own schedules",
+    "ja": "常時開放（公園）· 生態プログラムは日程ごとに運営",
+    "zh": "隨時開放（公園）· 生態活動依各日程舉行",
+    "cn": "随时开放（公园）· 生态活动依各日程举行",
+    "es": "Siempre abierto (parque) · Los programas ecológicos funcionan según sus propios horarios"
+   },
+   "closed": {
+    "en": "No regular closing day (program and information center hours are separate)",
+    "ja": "定休日なし（プログラム・案内センターの時間は別）",
+    "zh": "無固定公休（活動、遊客中心時間另計）",
+    "cn": "无固定休息日（活动、游客中心时间另计）",
+    "es": "Sin día de cierre regular (el horario de los programas y del centro de información es aparte)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/yongsan-yeouido/%EC%97%AC%EC%9D%98%EB%8F%84%EC%83%9B%EA%B0%95%EC%83%9C%ED%83%9C%EA%B3%B5%EC%9B%90/KOP005032",
+   "page": "https://koreatravelbible.com/open-today/#spot-57"
+  },
+  {
+   "no": 58,
+   "slug": "yeouiseo-ro",
+   "city": "Seoul",
+   "grp": "Yeouido",
+   "area": "Yeouido",
+   "name": {
+    "en": "Yeouiseo-ro (Yeouido Riverside Cherry Road)",
+    "ja": "汝矣西路（ユウィソロ）桜並木",
+    "zh": "汝矣島 輪中路（櫻花路）",
+    "cn": "汝矣岛 轮中路（樱花路）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times (road) · Cherry blossoms peak in early April",
+    "ja": "常時開放（道路）・桜の見頃は4月初旬",
+    "zh": "全天開放（道路）· 櫻花盛開期為4月初",
+    "cn": "全天开放（道路）· 樱花盛开期为4月初",
+    "es": "Abierto en todo momento (calle) · Los cerezos están en su apogeo a principios de abril"
+   },
+   "closed": {
+    "en": "Open year-round (road)",
+    "ja": "年中無休（道路）",
+    "zh": "全年無休（道路）",
+    "cn": "全年无休（道路）",
+    "es": "Abierto todo el año (calle)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://mediahub.seoul.go.kr/archives/2017319",
+   "page": "https://koreatravelbible.com/open-today/#spot-58"
+  },
+  {
+   "no": 59,
+   "slug": "gwanghwamun-square-king-sejong-statue",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "area": "Gwanghwamun",
+   "name": {
+    "en": "Gwanghwamun Square & King Sejong Statue",
+    "ja": "光化門広場＆世宗大王像",
+    "zh": "光化門廣場 & 世宗大王像",
+    "cn": "光化门广场 & 世宗大王像",
+    "es": "Plaza Gwanghwamun y estatua del rey Sejong"
+   },
+   "statusToday": "notice",
+   "statusTomorrow": "notice",
+   "hours": {
+    "en": "Open 24 hours (square) · Gwanghwamun Lounge 10:00–19:00",
+    "ja": "24時間常時開放（広場）・光化門ラウンジ10:00–19:00",
+    "zh": "24小時全天開放（廣場）· 光化門休憩廳10:00–19:00",
+    "cn": "24小时全天开放（广场）· 光化门休息厅10:00–19:00",
+    "es": "Abierto las 24 horas (plaza) · Salón Gwanghwamun 10:00–19:00"
+   },
+   "closed": {
+    "en": "Open year-round (square) · Lounge closed on statutory holidays except Sundays",
+    "ja": "年中無休（広場）・ラウンジは日曜を除く法定祝日休業",
+    "zh": "全年無休（廣場）· 休憩廳除週日外，法定假日休息",
+    "cn": "全年无休（广场）· 休息厅除周日外，法定假日休息",
+    "es": "Abierto todo el año (plaza) · El salón cierra los festivos legales excepto los domingos"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://gwanghwamun.seoul.go.kr/ghm/main.do",
+   "page": "https://koreatravelbible.com/open-today/#spot-59"
+  },
+  {
+   "no": 60,
+   "slug": "kyobo-book-centre-gwanghwamun",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "area": "Gwanghwamun",
+   "name": {
+    "en": "Kyobo Book Centre Gwanghwamun",
+    "ja": "教保文庫 光化門店",
+    "zh": "教保文庫 光化門（B1）",
+    "cn": "教保文库 光化门（B1）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 09:30–22:00",
+    "ja": "毎日09:30–22:00",
+    "zh": "每日09:30–22:00",
+    "cn": "每日09:30–22:00",
+    "es": "Todos los días 09:30–22:00"
+   },
+   "closed": {
+    "en": "Lunar New Year and Chuseok day",
+    "ja": "旧正月・秋夕当日",
+    "zh": "春節、秋夕當天",
+    "cn": "春节、秋夕当天",
+    "es": "Día del Año Nuevo Lunar y de Chuseok"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://store.kyobobook.co.kr/store-info/001",
+   "page": "https://koreatravelbible.com/open-today/#spot-60"
+  },
+  {
+   "no": 61,
+   "slug": "deoksugung-palace-jeongdong-gil",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "area": "Gwanghwamun",
+   "name": {
+    "en": "Deoksugung Palace & Jeongdong-gil",
+    "ja": "徳寿宮＆貞洞（チョンドン）通り",
+    "zh": "德壽宮 & 貞洞街",
+    "cn": "德寿宫 & 贞洞街",
+    "es": "Palacio Deoksugung y Jeongdong-gil"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "closed_today",
+   "hours": {
+    "en": "09:00–21:00 (last admission 20:00, same year-round) · Seokjojeon Hall 09:30–17:30, reservation only",
+    "ja": "09:00–21:00（入場締切20:00、年間同一）・石造殿09:30–17:30予約制",
+    "zh": "09:00–21:00（最晚入場20:00，全年相同）· 石造殿09:30–17:30預約制",
+    "cn": "09:00–21:00（最晚入场20:00，全年相同）· 石造殿09:30–17:30预约制",
+    "es": "09:00–21:00 (última entrada 20:00, igual todo el año) · Pabellón Seokjojeon 09:30–17:30, solo con reserva"
+   },
+   "closed": {
+    "en": "Every Monday (if Monday is a public holiday, open that day and closed on the next non-holiday)",
+    "ja": "毎週月曜（月曜が祝日の場合は開放し、次の祝日でない日に休宮）",
+    "zh": "每週一（若週一為假日則開放，改於下一個非假日休宮）",
+    "cn": "每周一（若周一为假日则开放，改于下一个非假日休宫）",
+    "es": "Todos los lunes (si el lunes es festivo, abre ese día y cierra el siguiente día no festivo)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=dsg",
+   "page": "https://koreatravelbible.com/open-today/#spot-61"
+  },
+  {
+   "no": 62,
+   "slug": "tongin-market",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "area": "Seochon",
+   "name": {
+    "en": "Tongin Market (Coin Lunchbox)",
+    "ja": "通仁（トンイン）市場（銅銭の弁当）",
+    "zh": "通仁市場（銅錢盒飯）",
+    "cn": "通仁市场（铜钱盒饭）",
+    "es": ""
+   },
+   "statusToday": "notice",
+   "statusTomorrow": "notice",
+   "hours": {
+    "en": "Market 07:00–21:00 (varies by stall) · Coin sales weekdays 11:00–15:00, weekends 11:00–16:00 · Christmas Day, Fri 25 Dec: not a closing day; lunchbox cafe and coin sales 11:00–16:00 (weekend/holiday hours)",
+    "ja": "市場07:00–21:00（店舗により異なる）・葉銭販売 平日11:00–15:00、週末11:00–16:00・クリスマス12月25日（金）は休みではなく、弁当カフェ・葉銭販売11:00–16:00（週末・祝日時間）",
+    "zh": "市場07:00–21:00（店鋪各異）· 銅錢販售 平日11:00–15:00、週末11:00–16:00・聖誕節12月25日（週五）不休息，便當咖啡廳與銅錢販售11:00–16:00（週末／假日時間）",
+    "cn": "市场07:00–21:00（店铺各异）· 铜钱贩售 工作日11:00–15:00、周末11:00–16:00・圣诞节12月25日（周五）不休息，便当咖啡厅与铜钱贩售11:00–16:00（周末／假日时间）",
+    "es": "Mercado 07:00–21:00 (varía según el puesto) · Venta de monedas entre semana 11:00–15:00, fines de semana 11:00–16:00 · Navidad, vie. 25 dic.: no cierra; café lunchbox y venta de monedas 11:00–16:00 (horario de fin de semana/festivo)"
+   },
+   "closed": {
+    "en": "Dosirak Cafe closed every Monday and on the third Sunday of each month (varies by market stall)",
+    "ja": "弁当カフェは毎週月曜・毎月第3日曜休業（市場の店舗により異なる）",
+    "zh": "便當咖啡廳每週一與每月第三個週日休息（市場店鋪各異）",
+    "cn": "便当咖啡厅每周一与每月第三个周日休息（市场店铺各异）",
+    "es": "El Dosirak Cafe cierra todos los lunes y el tercer domingo de cada mes (varía según el puesto del mercado)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/attractions/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5/KOP000281",
+   "page": "https://koreatravelbible.com/open-today/#spot-62"
+  },
+  {
+   "no": 63,
+   "slug": "daeo-bookstore",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "area": "Seochon",
+   "name": {
+    "en": "Daeo Bookstore (Seochon)",
+    "ja": "テオ書店（西村）",
+    "zh": "大悟書店（西村）",
+    "cn": "大悟书店（西村）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 12:00–21:00",
+    "ja": "毎日12:00–21:00",
+    "zh": "每日12:00–21:00",
+    "cn": "每日12:00–21:00",
+    "es": "Todos los días 12:00–21:00"
+   },
+   "closed": {
+    "en": "Listed as open year-round",
+    "ja": "年中無休と案内されている",
+    "zh": "標示為全年無休",
+    "cn": "标示为全年无休",
+    "es": "Indicado como abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/palace/%EB%8C%80%EC%98%A4%EC%84%9C%EC%A0%9D/KOP010928",
+   "page": "https://koreatravelbible.com/open-today/#spot-63"
+  },
+  {
+   "no": 64,
+   "slug": "tosokchon-samgyetang",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "area": "Gwanghwamun",
+   "name": {
+    "en": "Tosokchon Samgyetang",
+    "ja": "土俗村（トソクチョン）サムゲタン",
+    "zh": "土俗村 參雞湯",
+    "cn": "土俗村 参鸡汤",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 10:00–22:00 (last order 21:00)",
+    "ja": "毎日10:00–22:00（ラストオーダー21:00）",
+    "zh": "每日10:00–22:00（最後點餐21:00）",
+    "cn": "每日10:00–22:00（最后点餐21:00）",
+    "es": "Todos los días 10:00–22:00 (último pedido 21:00)"
+   },
+   "closed": {
+    "en": "Listed as open year-round",
+    "ja": "年中無休と案内されている",
+    "zh": "標示為全年無休",
+    "cn": "标示为全年无休",
+    "es": "Indicado como abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/restaurants/TosokchonSamgyetang/KOPywjsmm",
+   "page": "https://koreatravelbible.com/open-today/#spot-64"
+  },
+  {
+   "no": 65,
+   "slug": "mijin",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "area": "Gwanghwamun",
+   "name": {
+    "en": "Mijin (Buckwheat Noodles since 1954)",
+    "ja": "光化門ミジン（1954年創業の蕎麦）",
+    "zh": "光化門 美進（1954年開業 蕎麥麵）",
+    "cn": "光化门 美进（1954年开业 荞麦面）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 10:30–21:00 (last order 20:30)",
+    "ja": "毎日10:30–21:00（ラストオーダー20:30）",
+    "zh": "每日10:30–21:00（最後點餐20:30）",
+    "cn": "每日10:30–21:00（最后点餐20:30）",
+    "es": "Todos los días 10:30–21:00 (último pedido 20:30)"
+   },
+   "closed": {
+    "en": "Listed as open year-round",
+    "ja": "年中無休と案内されている",
+    "zh": "標示為全年無休",
+    "cn": "标示为全年无休",
+    "es": "Indicado como abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.tabling.co.kr/restaurant/ocfpx4r9ge8ikmupdb5ru",
+   "page": "https://koreatravelbible.com/open-today/#spot-65"
+  },
+  {
+   "no": 66,
+   "slug": "national-museum-of-korea",
+   "city": "Seoul",
+   "grp": "Itaewon & Yongsan",
+   "area": "Yongsan",
+   "name": {
+    "en": "National Museum of Korea (Free)",
+    "ja": "国立中央博物館（無料）",
+    "zh": "國立中央博物館（免費）",
+    "cn": "国立中央博物馆（免费）",
+    "es": "Museo Nacional de Corea (gratis)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Mon, Tue, Thu, Fri, Sun 09:30–17:30 (last admission 17:00) · Wed, Sat 09:30–21:00 (last admission 20:30) · Outdoor garden 07:00–22:00",
+    "ja": "月・火・木・金・日09:30–17:30（入場締切17:00）・水・土09:30–21:00（入場締切20:30）・屋外庭園07:00–22:00",
+    "zh": "週一、二、四、五、日09:30–17:30（最晚入場17:00）· 週三、六09:30–21:00（最晚入場20:30）· 戶外庭園07:00–22:00",
+    "cn": "周一、二、四、五、日09:30–17:30（最晚入场17:00）· 周三、六09:30–21:00（最晚入场20:30）· 户外庭园07:00–22:00",
+    "es": "Lun, mar, jue, vie, dom 09:30–17:30 (última entrada 17:00) · Mié, sáb 09:30–21:00 (última entrada 20:30) · Jardín exterior 07:00–22:00"
+   },
+   "closed": {
+    "en": "Closed January 1, Lunar New Year and Chuseok day · Permanent exhibition halls regularly closed on the first Monday of March, June, September and December (in 2026: June 1, September 7, December 7; none in March)",
+    "ja": "1月1日・旧正月・秋夕当日休館・3・6・9・12月第1月曜は常設展示館定期休室（2026年は6.1・9.7・12.7、3月なし）",
+    "zh": "1月1日、春節、秋夕當天休館 · 3、6、9、12月第一個週一常設展廳定期休館（2026年為6.1、9.7、12.7，3月無）",
+    "cn": "1月1日、春节、秋夕当天休馆 · 3、6、9、12月第一个周一常设展厅定期休馆（2026年为6.1、9.7、12.7，3月无）",
+    "es": "Cerrado el 1 de enero, el Año Nuevo Lunar y el día de Chuseok · Salas de exposición permanente cerradas regularmente el primer lunes de marzo, junio, septiembre y diciembre (en 2026: 1 de junio, 7 de septiembre, 7 de diciembre; ninguno en marzo)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do?menuId=facilities",
+   "page": "https://koreatravelbible.com/open-today/#spot-66"
+  },
+  {
+   "no": 67,
+   "slug": "jongmyo-royal-shrine",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "area": "Jongno",
+   "name": {
+    "en": "Jongmyo Royal Shrine",
+    "ja": "宗廟（チョンミョ）",
+    "zh": "宗廟",
+    "cn": "宗庙",
+    "es": "Santuario Jongmyo"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Timed admission Mon, Thu, Fri (entry by guided-tour timetable) · General admission Sat, Sun, public holidays and Culture Day: Feb–May and Sep–Oct 09:00–18:00, Jun–Aug 09:00–18:30, Nov–Jan 09:00–17:30 (last admission 1 hour before closing) · Christmas Day, Fri 25 Dec general admission 09:00–17:30 (last admission 16:30)",
+    "ja": "時間制観覧 月・木・金（解説時間表で入場）・一般観覧 土・日・祝日・文化のある日：2〜5・9〜10月09:00–18:00、6〜8月09:00–18:30、11〜1月09:00–17:30（入場締切1時間前）・クリスマス12月25日（金）一般観覧09:00–17:30（入場締切16:30）",
+    "zh": "分時參觀 週一、四、五（依導覽時間表入場）· 一般參觀 週六、日、假日與文化日：2～5月、9～10月09:00–18:00，6～8月09:00–18:30，11～1月09:00–17:30（最晚入場為閉館前1小時）・聖誕節12月25日（週五）一般參觀09:00–17:30（最晚入場16:30）",
+    "cn": "分时参观 周一、四、五（依导览时间表入场）· 一般参观 周六、日、假日与文化日：2～5月、9～10月09:00–18:00，6～8月09:00–18:30，11～1月09:00–17:30（最晚入场为闭馆前1小时）・圣诞节12月25日（周五）一般参观09:00–17:30（最晚入场16:30）",
+    "es": "Visita por horarios lun, jue, vie (entrada según el horario de visitas guiadas) · Visita general sáb, dom, festivos y Día de la Cultura: feb–may y sep–oct 09:00–18:00, jun–ago 09:00–18:30, nov–ene 09:00–17:30 (última entrada 1 hora antes del cierre) · Navidad, vie. 25 dic. visita general 09:00–17:30 (última entrada 16:30)"
+   },
+   "closed": {
+    "en": "Every Tuesday (if it falls on a public holiday, open that day and closed on the next non-holiday)",
+    "ja": "毎週火曜（祝日と重なれば開放し、次の最初の祝日でない日に休館）",
+    "zh": "每週二（若與假日重疊則開放，改於下一個非假日休館）",
+    "cn": "每周二（若与假日重叠则开放，改于下一个非假日休馆）",
+    "es": "Todos los martes (si coincide con un festivo, abre ese día y cierra el siguiente día no festivo)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=jms",
+   "page": "https://koreatravelbible.com/open-today/#spot-67"
+  },
+  {
+   "no": 68,
+   "slug": "ssamziegil",
+   "city": "Seoul",
+   "grp": "Jongno & Gwanghwamun",
+   "area": "Insadong",
+   "name": {
+    "en": "Ssamziegil (Insadong Craft Mall)",
+    "ja": "サムジギル（仁寺洞の工芸モール）",
+    "zh": "Ssamziegil（仁寺洞文創商場）",
+    "cn": "Ssamziegil（仁寺洞文创商场）",
+    "es": "Ssamziegil (centro artesanal de Insadong)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 10:30–20:30",
+    "ja": "毎日10:30–20:30",
+    "zh": "每日10:30–20:30",
+    "cn": "每日10:30–20:30",
+    "es": "Todos los días 10:30–20:30"
+   },
+   "closed": {
+    "en": "Closed on Lunar New Year and Chuseok day (some sources list it as open year-round)",
+    "ja": "旧正月・秋夕当日休業（一部資料は年中無休と表記）",
+    "zh": "春節、秋夕當天休息（部分資料標示全年無休）",
+    "cn": "春节、秋夕当天休息（部分资料标示全年无休）",
+    "es": "Cerrado el Año Nuevo Lunar y el día de Chuseok (algunas fuentes lo indican abierto todo el año)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://ssamzi-gil.com/",
+   "page": "https://koreatravelbible.com/open-today/#spot-68"
+  },
+  {
+   "no": 69,
+   "slug": "onion-anguk",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "area": "Bukchon",
+   "name": {
+    "en": "Onion Anguk (Hanok Cafe)",
+    "ja": "オニオン 安国（韓屋カフェ）",
+    "zh": "Onion 安國（韓屋咖啡）",
+    "cn": "Onion 安国（韩屋咖啡）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Mon–Fri 07:00–22:00 · Sat–Sun 09:00–22:00 · Christmas Day, Fri 25 Dec 09:00–22:00 (weekend/holiday hours, last order 21:30)",
+    "ja": "月〜金07:00–22:00・土〜日09:00–22:00・クリスマス12月25日（金）09:00–22:00（週末・祝日時間、ラストオーダー21:30）",
+    "zh": "週一至週五07:00–22:00 · 週六至週日09:00–22:00・聖誕節12月25日（週五）09:00–22:00（週末／假日時間，最後點餐21:30）",
+    "cn": "周一至周五07:00–22:00 · 周六至周日09:00–22:00・圣诞节12月25日（周五）09:00–22:00（周末／假日时间，最后点餐21:30）",
+    "es": "Lun–vie 07:00–22:00 · Sáb–dom 09:00–22:00 · Navidad, vie. 25 dic. 09:00–22:00 (horario de fin de semana/festivo, último pedido 21:30)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://m.place.naver.com/restaurant/1240190178/home",
+   "page": "https://koreatravelbible.com/open-today/#spot-69"
+  },
+  {
+   "no": 70,
+   "slug": "gyeongui-line-forest-park",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "area": "Yeonnam",
+   "name": {
+    "en": "Gyeongui Line Forest Park (Yeonnam)",
+    "ja": "京義線（キョンウィソン）森の道",
+    "zh": "京義線林蔭道（延南洞）",
+    "cn": "京义线林荫道（延南洞）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times (24 hours)",
+    "ja": "常時開放（24時間）",
+    "zh": "全天開放（24小時）",
+    "cn": "全天开放（24小时）",
+    "es": "Abierto en todo momento (24 horas)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://parks.seoul.go.kr/content.do?key=2604300008",
+   "page": "https://koreatravelbible.com/open-today/#spot-70"
+  },
+  {
+   "no": 71,
+   "slug": "mangwon-market",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "area": "Mangwon",
+   "name": {
+    "en": "Mangwon Market (Kalguksu & Hongeo)",
+    "ja": "望遠（マンウォン）市場（カルグクス・干しエイ）",
+    "zh": "望遠市場（刀削麵・烤鰩魚）",
+    "cn": "望远市场（刀削面・烤鳐鱼）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "10:00–21:00 (varies by individual stall)",
+    "ja": "10:00–21:00（個別店舗により異なる）",
+    "zh": "10:00–21:00（個別店鋪各異）",
+    "cn": "10:00–21:00（个别店铺各异）",
+    "es": "10:00–21:00 (varía según cada puesto)"
+   },
+   "closed": {
+    "en": "Listed as open year-round · Closing days vary by individual stall",
+    "ja": "年中無休と案内・休業は個別店舗により異なる",
+    "zh": "標示為全年無休 · 休息日因個別店鋪而異",
+    "cn": "标示为全年无休 · 休息日因个别店铺而异",
+    "es": "Indicado abierto todo el año · Los días de cierre varían según cada puesto"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.mangwonmarket.com/",
+   "page": "https://koreatravelbible.com/open-today/#spot-71"
+  },
+  {
+   "no": 72,
+   "slug": "mangwon-hangang-park",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "area": "Mangwon",
+   "name": {
+    "en": "Mangwon Hangang Park (Sunset Deck)",
+    "ja": "望遠漢江公園（夕日のデッキ）",
+    "zh": "望遠漢江公園（日落平臺）",
+    "cn": "望远汉江公园（日落平台）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times (park)",
+    "ja": "常時開放（公園）",
+    "zh": "全天開放（公園）",
+    "cn": "全天开放（公园）",
+    "es": "Abierto en todo momento (parque)"
+   },
+   "closed": {
+    "en": "Open year-round (park)",
+    "ja": "年中無休（公園）",
+    "zh": "全年無休（公園）",
+    "cn": "全年无休（公园）",
+    "es": "Abierto todo el año (parque)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://hangang.seoul.go.kr/www/contents/666.do?mid=468",
+   "page": "https://koreatravelbible.com/open-today/#spot-72"
+  },
+  {
+   "no": 73,
+   "slug": "anthracite-coffee-seogyo",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "area": "Seogyo",
+   "name": {
+    "en": "Anthracite Coffee Seogyo (Former Sock Factory)",
+    "ja": "アントラサイト 西橋（旧靴下工場）",
+    "zh": "Anthracite 西橋（舊襪子工廠咖啡）",
+    "cn": "Anthracite 西桥（旧袜子工厂咖啡）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Mon–Fri 10:00–21:30 · Sat–Sun 09:00–22:00 (as listed on the official site)",
+    "ja": "月〜金10:00–21:30・土〜日09:00–22:00（公式サイト表記）",
+    "zh": "週一至週五10:00–21:30 · 週六至週日09:00–22:00（官方網站標示）",
+    "cn": "周一至周五10:00–21:30 · 周六至周日09:00–22:00（官方网站标示）",
+    "es": "Lun–vie 10:00–21:30 · Sáb–dom 09:00–22:00 (según el sitio oficial)"
+   },
+   "closed": {
+    "en": "",
+    "ja": "",
+    "zh": "",
+    "cn": "",
+    "es": ""
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://anthracitecoffee.com/216",
+   "page": "https://koreatravelbible.com/open-today/#spot-73"
+  },
+  {
+   "no": 74,
+   "slug": "mapo-galmaegi",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "area": "Mapo",
+   "name": {
+    "en": "Mapo Galmaegi (Skirt Meat on Charcoal)",
+    "ja": "麻浦カルメギ（炭火のハラミ）",
+    "zh": "麻浦烤肉（炭火裙邊肉）",
+    "cn": "麻浦烤肉（炭火裙边肉）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "11:30–22:00 (daily)",
+    "ja": "11:30–22:00（毎日）",
+    "zh": "11:30–22:00（每日）",
+    "cn": "11:30–22:00（每日）",
+    "es": "11:30–22:00 (todos los días)"
+   },
+   "closed": {
+    "en": "No regular closing day",
+    "ja": "定休日なし",
+    "zh": "無固定休息日",
+    "cn": "无固定休息日",
+    "es": "Sin día de cierre regular"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://maps.google.com/?cid=11726693871265592580",
+   "page": "https://koreatravelbible.com/open-today/#spot-74"
+  },
+  {
+   "no": 75,
+   "slug": "haneul-park",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "area": "World Cup",
+   "name": {
+    "en": "Haneul Park (Silver Grass Field)",
+    "ja": "空（ハヌル）公園（ススキ畑）",
+    "zh": "天空公園（紫芒草）",
+    "cn": "天空公园（紫芒草）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "06:00–21:00 (Oct–Mar) · 06:00–22:00 (Apr–Sep) (official World Cup Park listing; monthly restrictions vary)",
+    "ja": "06:00–21:00（10〜3月）・06:00–22:00（4〜9月）（ワールドカップ公園公式表記、月別規制は異なる）",
+    "zh": "06:00–21:00（10～3月）· 06:00–22:00（4～9月）（世界盃公園官方標示，每月管制不同）",
+    "cn": "06:00–21:00（10～3月）· 06:00–22:00（4～9月）（世界杯公园官方标示，每月管制不同）",
+    "es": "06:00–21:00 (oct–mar) · 06:00–22:00 (abr–sep) (indicación oficial del Parque de la Copa Mundial; las restricciones mensuales varían)"
+   },
+   "closed": {
+    "en": "Open year-round (nighttime entry restricted)",
+    "ja": "年中無休（夜間出入り規制）",
+    "zh": "全年無休（夜間出入管制）",
+    "cn": "全年无休（夜间出入管制）",
+    "es": "Abierto todo el año (entrada nocturna restringida)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://parks.seoul.go.kr/park/detailView.do?pIdx=6",
+   "page": "https://koreatravelbible.com/open-today/#spot-75"
+  },
+  {
+   "no": 76,
+   "slug": "sangsu-dong-cafe-street",
+   "city": "Seoul",
+   "grp": "Hongdae & Mapo",
+   "area": "Sangsu",
+   "name": {
+    "en": "Sangsu-dong Cafe Street",
+    "ja": "上水（サンス）洞カフェ通り",
+    "zh": "上水洞 咖啡街",
+    "cn": "上水洞 咖啡街",
+    "es": ""
+   },
+   "statusToday": "unknown",
+   "statusTomorrow": "unknown",
+   "hours": {
+    "en": "Street open at all times · Cafes generally 11:00–22:00 (varies by shop)",
+    "ja": "通り常時開放・カフェは概ね11:00–22:00（店により異なる）",
+    "zh": "街道全天開放 · 咖啡廳大致11:00–22:00（各店不同）",
+    "cn": "街道全天开放 · 咖啡厅大致11:00–22:00（各店不同）",
+    "es": "Calle abierta en todo momento · Cafeterías generalmente 11:00–22:00 (varía según el local)"
+   },
+   "closed": {
+    "en": "No regular closing day (street) · Closing days vary by cafe",
+    "ja": "定休日なし（通り）・店ごとに休業日は異なる",
+    "zh": "無固定休息日（街道）· 各店休息日不同",
+    "cn": "无固定休息日（街道）· 各店休息日不同",
+    "es": "Sin día de cierre regular (calle) · Los días de cierre varían según la cafetería"
+   },
+   "verified": "2026-12-13",
+   "sourceUrl": "https://www.mapo.go.kr/site/culture/tour/culture_onstop_tour_list",
+   "page": "https://koreatravelbible.com/open-today/#spot-76"
+  },
+  {
+   "no": 77,
+   "slug": "gyeongnidan-gil",
+   "city": "Seoul",
+   "grp": "Itaewon & Yongsan",
+   "area": "Itaewon",
+   "name": {
+    "en": "Gyeongnidan-gil (Itaewon Backstreet)",
+    "ja": "經理団（キョンニダン）通り",
+    "zh": "經理團路（梨泰院後街）",
+    "cn": "经理团路（梨泰院后街）",
+    "es": "Gyeongnidan-gil (callejón trasero de Itaewon)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Street open at all times · Restaurants, cafés and bars generally 11:00–23:00 (varies by shop)",
+    "ja": "通りは常時開放・飲食店・カフェ・バーは概ね11:00–23:00（店舗により異なる）",
+    "zh": "街道全天開放 · 餐廳、咖啡廳與酒吧大致為11:00–23:00（各店不同）",
+    "cn": "街道全天开放 · 餐厅、咖啡厅与酒吧大致为11:00–23:00（各店不同）",
+    "es": "Calle abierta en todo momento · Restaurantes, cafés y bares generalmente 11:00–23:00 (varía según la tienda)"
+   },
+   "closed": {
+    "en": "No regular closing day (street) · Closing days vary by shop",
+    "ja": "定休日なし（通り）・休業日は店舗により異なる",
+    "zh": "無固定公休（街道）· 各店休假日不同",
+    "cn": "无固定休息日（街道）· 各店休息日不同",
+    "es": "Sin día de cierre regular (calle) · Los días de cierre varían según la tienda"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://korean.visitseoul.net/area/%EA%B2%BD%EB%A6%AC%EB%8B%A8%EA%B8%B8/KOP041784",
+   "page": "https://koreatravelbible.com/open-today/#spot-77"
+  },
+  {
+   "no": 78,
+   "slug": "leeum-museum-of-art",
+   "city": "Seoul",
+   "grp": "Itaewon & Yongsan",
+   "area": "Hannam",
+   "name": {
+    "en": "Leeum Museum of Art",
+    "ja": "リーウム美術館",
+    "zh": "Leeum 美術館",
+    "cn": "Leeum 美术馆",
+    "es": "Museo de Arte Leeum"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "closed_today",
+   "hours": {
+    "en": "Tue–Sun 10:00–18:00 (ticket office closes 17:30)",
+    "ja": "火～日10:00–18:00（発券締切17:30）",
+    "zh": "週二至週日10:00–18:00（售票至17:30）",
+    "cn": "周二至周日10:00–18:00（售票至17:30）",
+    "es": "Mar–dom 10:00–18:00 (taquilla hasta las 17:30)"
+   },
+   "closed": {
+    "en": "Every Monday, January 1, Lunar New Year's Day and Chuseok day",
+    "ja": "毎週月曜日・1月1日・旧正月・秋夕当日",
+    "zh": "每週一、1月1日、春節與中秋節當天",
+    "cn": "每周一、1月1日、春节与中秋节当天",
+    "es": "Todos los lunes, 1 de enero, día del Año Nuevo Lunar y día de Chuseok"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.leeumhoam.org/leeum/info/visit",
+   "page": "https://koreatravelbible.com/open-today/#spot-78"
+  },
+  {
+   "no": 79,
+   "slug": "seoul-sky",
+   "city": "Seoul",
+   "grp": "Jamsil",
+   "area": "Jamsil",
+   "name": {
+    "en": "Seoul Sky (Lotte World Tower 118F)",
+    "ja": "ソウルスカイ（ロッテワールドタワー118F）",
+    "zh": "樂天世界塔 首爾天空（118樓）",
+    "cn": "乐天世界塔 首尔天空（118楼）",
+    "es": "Seoul Sky (Lotte World Tower, planta 118)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Sun–Thu 10:30–22:00 · Fri, Sat and days before public holidays 10:30–23:00 (last entry 1 hour before closing)",
+    "ja": "日～木10:30–22:00・金・土・祝前日10:30–23:00（入場締切1時間前）",
+    "zh": "週日至週四10:30–22:00 · 週五、週六及國定假日前一天10:30–23:00（閉館前1小時停止入場）",
+    "cn": "周日至周四10:30–22:00 · 周五、周六及法定假日前一天10:30–23:00（闭馆前1小时停止入场）",
+    "es": "Dom–jue 10:30–22:00 · Vie, sáb y vísperas de festivo 10:30–23:00 (última entrada 1 hora antes del cierre)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://seoulsky.lotteworld.com/price/info/ticket",
+   "page": "https://koreatravelbible.com/open-today/#spot-79"
+  },
+  {
+   "no": 80,
+   "slug": "sea-life-coex-aquarium",
+   "city": "Seoul",
+   "grp": "Gangnam",
+   "area": "Samseong",
+   "name": {
+    "en": "SEA LIFE Coex Aquarium",
+    "ja": "COEXアクアリウム",
+    "zh": "COEX 水族館",
+    "cn": "COEX 水族馆",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 10:00–20:00 (last entry 19:00)",
+    "ja": "毎日10:00–20:00（入場締切19:00）",
+    "zh": "每日10:00–20:00（19:00停止入場）",
+    "cn": "每日10:00–20:00（19:00停止入场）",
+    "es": "Todos los días 10:00–20:00 (última entrada 19:00)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitsealife.com/coex-seoul/plan-your-visit/before-you-visit/opening-hours/",
+   "page": "https://koreatravelbible.com/open-today/#spot-80"
+  },
+  {
+   "no": 81,
+   "slug": "mmca-seoul",
+   "city": "Seoul",
+   "grp": "Bukchon & Samcheong",
+   "area": "Samcheong",
+   "name": {
+    "en": "MMCA Seoul (National Museum of Modern Art)",
+    "ja": "国立現代美術館 ソウル",
+    "zh": "國立現代美術館 首爾",
+    "cn": "国立现代美术馆 首尔",
+    "es": "MMCA Seúl (Museo Nacional de Arte Moderno)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Mon, Tue, Thu, Fri, Sun 10:00–18:00 · Wed, Sat 10:00–21:00",
+    "ja": "月・火・木・金・日10:00–18:00・水・土10:00–21:00",
+    "zh": "週一、週二、週四、週五、週日10:00–18:00 · 週三、週六10:00–21:00",
+    "cn": "周一、周二、周四、周五、周日10:00–18:00 · 周三、周六10:00–21:00",
+    "es": "Lun, mar, jue, vie, dom 10:00–18:00 · Mié, sáb 10:00–21:00"
+   },
+   "closed": {
+    "en": "Closed January 1, Lunar New Year's Day and Chuseok (temporary closures announced separately)",
+    "ja": "1月1日・旧正月・秋夕休館（臨時休館は別途告知）",
+    "zh": "1月1日、春節與中秋節休館（臨時休館另行公告）",
+    "cn": "1月1日、春节与中秋节闭馆（临时闭馆另行公告）",
+    "es": "Cerrado el 1 de enero, el día del Año Nuevo Lunar y Chuseok (cierres temporales anunciados por separado)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://mmca.go.kr/seoul/viewingInfo/information.do",
+   "page": "https://koreatravelbible.com/open-today/#spot-81"
+  },
+  {
+   "no": 82,
+   "slug": "taejongdae-park",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "area": "Yeongdo",
+   "name": {
+    "en": "Taejongdae Park (Coastal Cliffs)",
+    "ja": "太宗台（テジョンデ）公園",
+    "zh": "太宗臺（海岸絕壁）",
+    "cn": "太宗台（海岸绝壁）",
+    "es": "Parque Taejongdae (acantilados costeros)"
+   },
+   "statusToday": "notice",
+   "statusTomorrow": "notice",
+   "hours": {
+    "en": "Winter 11–2 (Nov–Feb) 05:00–24:00 · Summer 3–10 (Mar–Oct) 04:00–24:00",
+    "ja": "冬期11~2月05:00–24:00・夏期3~10月04:00–24:00",
+    "zh": "冬季11~2月05:00–24:00 · 夏季3~10月04:00–24:00",
+    "cn": "冬季11~2月05:00–24:00 · 夏季3~10月04:00–24:00",
+    "es": "Invierno 11–2 (nov–feb) 05:00–24:00 · Verano 3–10 (mar–oct) 04:00–24:00"
+   },
+   "closed": {
+    "en": "Open year-round (free shuttle bus does not run Mon–Tue)",
+    "ja": "年中無休（無料循環バスは月・火運休）",
+    "zh": "全年無休（免費循環巴士週一、週二不運行）",
+    "cn": "全年无休（免费循环巴士周一、周二不运行）",
+    "es": "Abierto todo el año (el autobús circular gratuito no circula lun–mar)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://bto.or.kr/kor/CMS/Contents/Contents.do?mCode=MN030",
+   "page": "https://koreatravelbible.com/open-today/#spot-82"
+  },
+  {
+   "no": 83,
+   "slug": "jeoryeong-coastal-walk",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "area": "Yeongdo",
+   "name": {
+    "en": "Jeoryeong Coastal Walk (Yeongdo)",
+    "ja": "絶影（チョリョン）海岸散歩道",
+    "zh": "絕影海岸散步路（影島）",
+    "cn": "绝影海岸散步路（影岛）",
+    "es": ""
+   },
+   "statusToday": "notice",
+   "statusTomorrow": "notice",
+   "hours": {
+    "en": "Daily 09:00–16:00 (partially open section; controlled in bad weather)",
+    "ja": "毎日09:00–16:00（部分開放区間、悪天候時は規制）",
+    "zh": "每日09:00–16:00（部分開放路段，天氣惡劣時管制）",
+    "cn": "每日09:00–16:00（部分开放路段，天气恶劣时管制）",
+    "es": "Todos los días 09:00–16:00 (tramo de apertura parcial; controlado con mal tiempo)"
+   },
+   "closed": {
+    "en": "No regular closing day (based on partial opening; construction section beyond the tunnel is blocked)",
+    "ja": "定休日なし（部分開放基準、トンネル先の工事区間は遮断）",
+    "zh": "無固定公休（以部分開放為準，隧道後方施工區封閉）",
+    "cn": "无固定休息日（以部分开放为准，隧道后方施工区封闭）",
+    "es": "Sin día de cierre regular (según apertura parcial; el tramo en obras tras el túnel está bloqueado)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.yeongdo.go.kr/00000/00007/00008.web?amode=view&gcode=1025&idx=330905",
+   "page": "https://koreatravelbible.com/open-today/#spot-83"
+  },
+  {
+   "no": 84,
+   "slug": "songdo-beach-marine-cable-car",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "area": "Yeongdo",
+   "name": {
+    "en": "Songdo Beach & Marine Cable Car",
+    "ja": "松島（ソンド）海水浴場＆マリンケーブルカー",
+    "zh": "松島海水浴場 & 海上纜車",
+    "cn": "松岛海水浴场 & 海上缆车",
+    "es": "Playa Songdo y teleférico marino"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Beach open at all times · Cable car 12–2 (Dec–Feb) 09:00–20:00, 3–6 and 9–11 (Mar–Jun, Sep–Nov) 09:00–21:00, 7–8 (Jul–Aug) 09:00–22:00",
+    "ja": "海岸は常時開放・ケーブルカー12~2月09:00–20:00、3~6月・9~11月09:00–21:00、7~8月09:00–22:00",
+    "zh": "海灘全天開放 · 纜車12~2月09:00–20:00、3~6月與9~11月09:00–21:00、7~8月09:00–22:00",
+    "cn": "海滩全天开放 · 缆车12~2月09:00–20:00、3~6月与9~11月09:00–21:00、7~8月09:00–22:00",
+    "es": "Playa abierta en todo momento · Teleférico 12–2 (dic–feb) 09:00–20:00, 3–6 y 9–11 (mar–jun, sep–nov) 09:00–21:00, 7–8 (jul–ago) 09:00–22:00"
+   },
+   "closed": {
+    "en": "Open year-round (cable car suspended in bad weather such as strong wind)",
+    "ja": "年中無休（ケーブルカーは強風など悪天候時運休）",
+    "zh": "全年無休（纜車在強風等惡劣天氣時停駛）",
+    "cn": "全年无休（缆车在强风等恶劣天气时停驶）",
+    "es": "Abierto todo el año (teleférico suspendido con mal tiempo, como viento fuerte)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.busanaircruise.co.kr/info/time?rank=2",
+   "page": "https://koreatravelbible.com/open-today/#spot-84"
+  },
+  {
+   "no": 85,
+   "slug": "biff-square-seed-hotteok-row",
+   "city": "Busan",
+   "grp": "Nampo & Jung",
+   "area": "Nampo",
+   "name": {
+    "en": "BIFF Square Seed Hotteok Row",
+    "ja": "BIFF広場 種入りホットク通り",
+    "zh": "BIFF廣場 瓜子糖餅",
+    "cn": "BIFF广场 瓜子糖饼",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "11:00–22:00 (varies by stall)",
+    "ja": "11:00–22:00（屋台により異なる）",
+    "zh": "11:00–22:00（各攤位不同）",
+    "cn": "11:00–22:00（各摊位不同）",
+    "es": "11:00–22:00 (varía según el puesto)"
+   },
+   "closed": {
+    "en": "Open year-round (varies by stall)",
+    "ja": "年中無休（屋台により異なる）",
+    "zh": "全年無休（各攤位不同）",
+    "cn": "全年无休（各摊位不同）",
+    "es": "Abierto todo el año (varía según el puesto)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000202003001000&uc_seq=324",
+   "page": "https://koreatravelbible.com/open-today/#spot-85"
+  },
+  {
+   "no": 86,
+   "slug": "jeonpo-cafe-street",
+   "city": "Busan",
+   "grp": "Seomyeon & Jeonpo",
+   "area": "Jeonpo",
+   "name": {
+    "en": "Jeonpo Cafe Street (Seomyeon)",
+    "ja": "田浦（チョンポ）カフェ通り",
+    "zh": "田浦咖啡街（西面）",
+    "cn": "田浦咖啡街（西面）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times (café hours vary)",
+    "ja": "常時開放（カフェごとに営業時間は異なる）",
+    "zh": "全天開放（各咖啡廳營業時間不同）",
+    "cn": "全天开放（各咖啡厅营业时间不同）",
+    "es": "Abierto en todo momento (los horarios de los cafés varían)"
+   },
+   "closed": {
+    "en": "Open year-round (closing days vary by café)",
+    "ja": "年中無休（カフェにより休業日は異なる）",
+    "zh": "全年無休（各咖啡廳休假日不同）",
+    "cn": "全年无休（各咖啡厅休息日不同）",
+    "es": "Abierto todo el año (los días de cierre varían según el café)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.busanjin.go.kr/index.busanjin?menuCd=DOM_000001004001003000",
+   "page": "https://koreatravelbible.com/open-today/#spot-86"
+  },
+  {
+   "no": 87,
+   "slug": "samjin-eomuk",
+   "city": "Busan",
+   "grp": "Yeongdo",
+   "area": "Yeongdo",
+   "name": {
+    "en": "Samjin Eomuk (Fish Cake Flagship)",
+    "ja": "サムジン練り物 影島本店",
+    "zh": "三進魚餅 影島本店",
+    "cn": "三进鱼饼 影岛本店",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "09:00–19:00 (daily)",
+    "ja": "09:00–19:00（毎日）",
+    "zh": "09:00–19:00（每日）",
+    "cn": "09:00–19:00（每日）",
+    "es": "09:00–19:00 (todos los días)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.samjinfood.com/service/store_view.php?store=30",
+   "page": "https://koreatravelbible.com/open-today/#spot-87"
+  },
+  {
+   "no": 88,
+   "slug": "hwangnyeong-mountain-beacon",
+   "city": "Busan",
+   "grp": "Hwangryeong",
+   "area": "Hwangryeong",
+   "name": {
+    "en": "Hwangnyeong Mountain Beacon (Night View)",
+    "ja": "荒嶺山（ファンニョンサン）烽燧台（夜景）",
+    "zh": "荒嶺山 烽燧臺（夜景）",
+    "cn": "荒岭山 烽燧台（夜景）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times (viewing shelter café operates separately)",
+    "ja": "常時開放（展望シェルターカフェは別途運営）",
+    "zh": "全天開放（展望休息處咖啡廳另行營運）",
+    "cn": "全天开放（展望休息处咖啡厅另行运营）",
+    "es": "Abierto en todo momento (el café del refugio de observación funciona por separado)"
+   },
+   "closed": {
+    "en": "Open year-round (per official tourist information)",
+    "ja": "年中無休（公式観光案内基準）",
+    "zh": "全年無休（依官方旅遊資訊）",
+    "cn": "全年无休（依官方旅游资讯）",
+    "es": "Abierto todo el año (según la información turística oficial)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "http://www.busanjin.go.kr/tour/index.busanjin?menuCd=DOM_000001002004001000",
+   "page": "https://koreatravelbible.com/open-today/#spot-88"
+  },
+  {
+   "no": 89,
+   "slug": "busan-citizens-park",
+   "city": "Busan",
+   "grp": "Bumin",
+   "area": "Bumin",
+   "name": {
+    "en": "Busan Citizens Park",
+    "ja": "釜山市民公園",
+    "zh": "釜山市民公園",
+    "cn": "釜山市民公园",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "05:00–24:00 (daily)",
+    "ja": "05:00–24:00（毎日）",
+    "zh": "05:00–24:00（每日）",
+    "cn": "05:00–24:00（每日）",
+    "es": "05:00–24:00 (todos los días)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.citizenpark.or.kr/03_com/com03.asp",
+   "page": "https://koreatravelbible.com/open-today/#spot-89"
+  },
+  {
+   "no": 90,
+   "slug": "haeundae-traditional-market",
+   "city": "Busan",
+   "grp": "Haeundae & Suyeong",
+   "area": "Haeundae",
+   "name": {
+    "en": "Haeundae Traditional Market",
+    "ja": "海雲台伝統市場",
+    "zh": "海雲臺傳統市場",
+    "cn": "海云台传统市场",
+    "es": "Mercado tradicional de Haeundae"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "09:00–22:00 (varies by shop)",
+    "ja": "09:00–22:00（店舗により異なる）",
+    "zh": "09:00–22:00（各店不同）",
+    "cn": "09:00–22:00（各店不同）",
+    "es": "09:00–22:00 (varía según la tienda)"
+   },
+   "closed": {
+    "en": "Open year-round (varies by shop)",
+    "ja": "年中無休（店舗により異なる）",
+    "zh": "全年無休（各店不同）",
+    "cn": "全年无休（各店不同）",
+    "es": "Abierto todo el año (varía según la tienda)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=294",
+   "page": "https://koreatravelbible.com/open-today/#spot-90"
+  },
+  {
+   "no": 91,
+   "slug": "haeundae-amso-galbi",
+   "city": "Busan",
+   "grp": "Haeundae & Suyeong",
+   "area": "Haeundae",
+   "name": {
+    "en": "Haeundae Amso Galbi (Hanwoo Short Rib, since 1964)",
+    "ja": "海雲台アムソカルビ（1964年創業）",
+    "zh": "海雲臺 韓牛排骨店（1964年）",
+    "cn": "海云台 韩牛排骨店（1964年）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "11:30–15:00 · 17:00–22:00 (lunch last order 14:00 · dinner last order 21:00)",
+    "ja": "11:30–15:00・17:00–22:00（昼ラストオーダー14:00・夜ラストオーダー21:00）",
+    "zh": "11:30–15:00 · 17:00–22:00（午餐最後點餐14:00 · 晚餐最後點餐21:00）",
+    "cn": "11:30–15:00 · 17:00–22:00（午餐最后点餐14:00 · 晚餐最后点餐21:00）",
+    "es": "11:30–15:00 · 17:00–22:00 (último pedido del almuerzo 14:00 · último pedido de la cena 21:00)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201002001000&uc_seq=2370",
+   "page": "https://koreatravelbible.com/open-today/#spot-91"
+  },
+  {
+   "no": 92,
+   "slug": "busan-station",
+   "city": "Busan",
+   "grp": "Busan Station",
+   "area": "Busan Station",
+   "name": {
+    "en": "Busan Station (KTX Lockers & SIM)",
+    "ja": "釜山駅（KTXロッカー＆SIM）",
+    "zh": "釜山站（KTX 儲物櫃・SIM）",
+    "cn": "釜山站（KTX 储物柜・SIM）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "05:00–24:00 (based on station building and lockers; varies by train)",
+    "ja": "05:00–24:00（駅舎・物置ロッカー基準、列車により異なる）",
+    "zh": "05:00–24:00（以車站與置物櫃為準，依列車而異）",
+    "cn": "05:00–24:00（以车站与储物柜为准，依列车而异）",
+    "es": "05:00–24:00 (según el edificio de la estación y las taquillas; varía según el tren)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://m.blog.naver.com/korailblog/223266844645",
+   "page": "https://koreatravelbible.com/open-today/#spot-92"
+  },
+  {
+   "no": 93,
+   "slug": "songjeong-beach",
+   "city": "Busan",
+   "grp": "Gijang",
+   "area": "Gijang",
+   "name": {
+    "en": "Songjeong Beach (Surf Side)",
+    "ja": "松亭（ソンジョン）海水浴場",
+    "zh": "松亭海水浴場（衝浪）",
+    "cn": "松亭海水浴场（冲浪）",
+    "es": "Playa Songjeong (zona de surf)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times (beach)",
+    "ja": "常時開放（海岸）",
+    "zh": "全天開放（海灘）",
+    "cn": "全天开放（海滩）",
+    "es": "Abierto en todo momento (playa)"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=47",
+   "page": "https://koreatravelbible.com/open-today/#spot-93"
+  },
+  {
+   "no": 94,
+   "slug": "seomyeon-milmyeon",
+   "city": "Busan",
+   "grp": "Seomyeon & Jeonpo",
+   "area": "Seomyeon",
+   "name": {
+    "en": "Seomyeon Milmyeon (Cold Wheat Noodles)",
+    "ja": "西面（ソミョン）ミルミョン",
+    "zh": "西面 冷麥面",
+    "cn": "西面 冷麦面",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 10:30–20:30 (last order 20:00)",
+    "ja": "毎日10:30–20:30（ラストオーダー20:00）",
+    "zh": "每日10:30–20:30（最後點餐20:00）",
+    "cn": "每日10:30–20:30（最后点餐20:00）",
+    "es": "Todos los días 10:30–20:30 (último pedido 20:00)"
+   },
+   "closed": {
+    "en": "No regular closing day (based on daily operation guidance)",
+    "ja": "定休日なし（毎日営業案内基準）",
+    "zh": "無固定公休（依每日營業資訊）",
+    "cn": "无固定休息日（依每日营业资讯）",
+    "es": "Sin día de cierre regular (según la guía de apertura diaria)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.siksinhot.com/P/448863",
+   "page": "https://koreatravelbible.com/open-today/#spot-94"
+  },
+  {
+   "no": 95,
+   "slug": "hamdeok-beach",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "area": "Hamdeok",
+   "name": {
+    "en": "Hamdeok Beach (Emerald Water)",
+    "ja": "咸徳（ハムドク）海水浴場",
+    "zh": "鹹德海水浴場（翡翠海）",
+    "cn": "咸德海水浴场（翡翠海）",
+    "es": "Playa Hamdeok (agua esmeralda)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times (swimming during beach opening season 10:00–19:00)",
+    "ja": "常時開放（海水浴開場期間の水遊び10:00–19:00）",
+    "zh": "全天開放（海水浴場開放期間戲水10:00–19:00）",
+    "cn": "全天开放（海水浴场开放期间戏水10:00–19:00）",
+    "es": "Abierto en todo momento (baño durante la temporada de apertura de la playa 10:00–19:00)"
+   },
+   "closed": {
+    "en": "Open year-round (per official tourist information)",
+    "ja": "年中無休（公式観光案内基準）",
+    "zh": "全年無休（依官方旅遊資訊）",
+    "cn": "全年无休（依官方旅游资讯）",
+    "es": "Abierto todo el año (según la información turística oficial)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500693",
+   "page": "https://koreatravelbible.com/open-today/#spot-95"
+  },
+  {
+   "no": 96,
+   "slug": "manjanggul-lava-tube",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "area": "Gujwa",
+   "name": {
+    "en": "Manjanggul Lava Tube",
+    "ja": "万丈窟（マンジャングル）",
+    "zh": "萬丈窟（熔岩洞窟）",
+    "cn": "万丈窟（熔岩洞窟）",
+    "es": "Tubo de lava Manjanggul"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "09:00–18:00 (ticket sales and last entry 17:00)",
+    "ja": "09:00–18:00（チケット販売・入場締切17:00）",
+    "zh": "09:00–18:00（售票・入場截止17:00）",
+    "cn": "09:00–18:00（售票·入场截止17:00）",
+    "es": "09:00–18:00 (venta de entradas y última entrada 17:00)"
+   },
+   "closed": {
+    "en": "Closed on the first Wednesday of every month",
+    "ja": "毎月第1水曜日休館",
+    "zh": "每月第一個星期三休館",
+    "cn": "每月第一个星期三闭馆",
+    "es": "Cerrado el primer miércoles de cada mes"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.jeju.go.kr/jejuwnh/heritage/lavatube/manjanggul.htm",
+   "page": "https://koreatravelbible.com/open-today/#spot-96"
+  },
+  {
+   "no": 97,
+   "slug": "saryeoni-forest-path",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "area": "Jeju City",
+   "name": {
+    "en": "Saryeoni Forest Path",
+    "ja": "沙羅尼（サラニ）森の道",
+    "zh": "思連尼林道",
+    "cn": "思连尼林道",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "09:00–17:00 (exit by 17:00 · separate winter mountain-entry control hours apply)",
+    "ja": "09:00–17:00（17:00までに退出 · 冬季は入山規制時間が別途あり）",
+    "zh": "09:00–17:00（17:00前離開 · 冬季另有入山管制時間）",
+    "cn": "09:00–17:00（17:00前离开 · 冬季另有入山管制时间）",
+    "es": "09:00–17:00 (salida antes de las 17:00 · en invierno rigen horarios separados de control de acceso)"
+   },
+   "closed": {
+    "en": "Open year-round (access may be restricted in rain or heavy snow)",
+    "ja": "年中無休（雨天・大雪時は通行制限の場合あり）",
+    "zh": "全年無休（下雨・大雪時可能限制通行）",
+    "cn": "全年无休（下雨·大雪时可能限制通行）",
+    "es": "Abierto todo el año (el acceso puede restringirse con lluvia o nieve intensa)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500281",
+   "page": "https://koreatravelbible.com/open-today/#spot-97"
+  },
+  {
+   "no": 98,
+   "slug": "yongnuni-oreum",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "area": "Gujwa",
+   "name": {
+    "en": "Yongnuni Oreum (Volcanic Hill)",
+    "ja": "龍眼（ヨンヌンイ）オルム",
+    "zh": "龍眼嶽（火山丘）",
+    "cn": "龙眼岳（火山丘）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times",
+    "ja": "常時開放",
+    "zh": "全天開放",
+    "cn": "全天开放",
+    "es": "Abierto siempre"
+   },
+   "closed": {
+    "en": "Open year-round (per official tourism information)",
+    "ja": "年中無休（公式観光案内基準）",
+    "zh": "全年無休（依官方觀光資訊）",
+    "cn": "全年无休（据官方观光信息）",
+    "es": "Abierto todo el año (según la información turística oficial)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://visitjeju.net/kr/detail/view?contentsid=CONT_000000000500466",
+   "page": "https://koreatravelbible.com/open-today/#spot-98"
+  },
+  {
+   "no": 99,
+   "slug": "seogwipo-maeil-olle-market",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "area": "Seogwipo",
+   "name": {
+    "en": "Seogwipo Maeil Olle Market",
+    "ja": "西帰浦（ソグィポ）毎日オレ市場",
+    "zh": "西歸浦 每日偶來市場",
+    "cn": "西归浦 每日偶来市场",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Summer 07:00–21:00 · Winter 07:00–20:00 (varies by shop)",
+    "ja": "夏季07:00–21:00 · 冬季07:00–20:00（店舗により異なる）",
+    "zh": "夏季07:00–21:00 · 冬季07:00–20:00（依店家而異）",
+    "cn": "夏季07:00–21:00 · 冬季07:00–20:00（视店铺而定）",
+    "es": "Verano 07:00–21:00 · Invierno 07:00–20:00 (varía según la tienda)"
+   },
+   "closed": {
+    "en": "Open year-round (varies by shop)",
+    "ja": "年中無休（店舗により異なる）",
+    "zh": "全年無休（依店家而異）",
+    "cn": "全年无休（视店铺而定）",
+    "es": "Abierto todo el año (varía según la tienda)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.seogwipo-maeilollemarket.com/",
+   "page": "https://koreatravelbible.com/open-today/#spot-99"
+  },
+  {
+   "no": 100,
+   "slug": "cheonjiyeon-waterfall",
+   "city": "Jeju",
+   "grp": "Seogwipo & Jungmun",
+   "area": "Seogwipo",
+   "name": {
+    "en": "Cheonjiyeon Waterfall (Night Walk)",
+    "ja": "天地淵（チョンジヨン）滝（夜の散歩）",
+    "zh": "天地淵瀑布（夜間散步）",
+    "cn": "天地渊瀑布（夜间散步）",
+    "es": "Cascada Cheonjiyeon (paseo nocturno)"
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "09:00–22:00 (last entry 21:20)",
+    "ja": "09:00–22:00（入場締切21:20）",
+    "zh": "09:00–22:00（入場截止21:20）",
+    "cn": "09:00–22:00（入场截止21:20）",
+    "es": "09:00–22:00 (última entrada 21:20)"
+   },
+   "closed": {
+    "en": "Open year-round (per official tourism information)",
+    "ja": "年中無休（公式観光案内基準）",
+    "zh": "全年無休（依官方觀光資訊）",
+    "cn": "全年无休（据官方观光信息）",
+    "es": "Abierto todo el año (según la información turística oficial)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://eticket.seogwipo.go.kr/contents?bmcode=cheonjiyeon",
+   "page": "https://koreatravelbible.com/open-today/#spot-100"
+  },
+  {
+   "no": 101,
+   "slug": "jamae-guksu",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "area": "Jeju City",
+   "name": {
+    "en": "Jamae Guksu (Jeju Pork Noodle Soup)",
+    "ja": "チャメグクス（済州の豚骨麺）",
+    "zh": "姊妹麵條（濟州 豬肉湯麵）",
+    "cn": "姊妹面条（济州 猪肉汤面）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "09:00–18:00 (last order 17:50)",
+    "ja": "09:00–18:00（ラストオーダー17:50）",
+    "zh": "09:00–18:00（最後點餐17:50）",
+    "cn": "09:00–18:00（最后点餐17:50）",
+    "es": "09:00–18:00 (último pedido 17:50)"
+   },
+   "closed": {
+    "en": "Closed every Wednesday",
+    "ja": "毎週水曜日定休",
+    "zh": "每週三公休",
+    "cn": "每周三休息",
+    "es": "Cerrado todos los miércoles"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://wingsh.tistory.com/453",
+   "page": "https://koreatravelbible.com/open-today/#spot-101"
+  },
+  {
+   "no": 102,
+   "slug": "kim-hee-seon-jeju-momguk",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "area": "Jeju City",
+   "name": {
+    "en": "Kim Hee-seon Jeju Momguk",
+    "ja": "キム・ヒソン済州モムグク",
+    "zh": "金喜善 濟州 몸국（海藻湯）",
+    "cn": "金喜善 济州 몸국（海藻汤）",
+    "es": ""
+   },
+   "statusToday": "closed_today",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Monday to Saturday 07:00–15:00 (last order 14:40)",
+    "ja": "月曜日から土曜日07:00–15:00（ラストオーダー14:40）",
+    "zh": "週一至週六07:00–15:00（最後點餐14:40）",
+    "cn": "周一至周六07:00–15:00（最后点餐14:40）",
+    "es": "De lunes a sábado 07:00–15:00 (último pedido 14:40)"
+   },
+   "closed": {
+    "en": "Closed every Sunday · On Seollal and Chuseok day",
+    "ja": "毎週日曜日 · 旧正月・秋夕当日休業",
+    "zh": "每週日 · 春節・中秋節當天公休",
+    "cn": "每周日 · 春节·中秋节当天休息",
+    "es": "Cerrado todos los domingos · El día de Seollal y Chuseok"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000020142",
+   "page": "https://koreatravelbible.com/open-today/#spot-102"
+  },
+  {
+   "no": 103,
+   "slug": "ujin-haejangguk",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "area": "Jeju City",
+   "name": {
+    "en": "Ujin Haejangguk (Fern Yukgaejang)",
+    "ja": "ウジン・ヘジャングク（ワラビのユッケジャン）",
+    "zh": "宇進解酒湯（蕨菜牛肉湯）",
+    "cn": "宇进解酒汤（蕨菜牛肉汤）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Main building daily 06:00–22:00 · Annex 08:00–16:00",
+    "ja": "本館毎日06:00–22:00 · 別館08:00–16:00",
+    "zh": "本館每日06:00–22:00 · 別館08:00–16:00",
+    "cn": "本馆每日06:00–22:00 · 别馆08:00–16:00",
+    "es": "Edificio principal todos los días 06:00–22:00 · Anexo 08:00–16:00"
+   },
+   "closed": {
+    "en": "Main building closed during Seollal and Chuseok holidays · Annex closed every Tuesday",
+    "ja": "本館は旧正月・秋夕連休休業 · 別館は毎週火曜日休業",
+    "zh": "本館春節・中秋連假公休 · 別館每週二公休",
+    "cn": "本馆春节·中秋假期休息 · 别馆每周二休息",
+    "es": "Edificio principal cerrado en las vacaciones de Seollal y Chuseok · Anexo cerrado todos los martes"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000018375",
+   "page": "https://koreatravelbible.com/open-today/#spot-103"
+  },
+  {
+   "no": 104,
+   "slug": "cafe-delmoondo",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "area": "Hamdeok",
+   "name": {
+    "en": "Cafe Delmoondo (Hamdeok Ocean View)",
+    "ja": "カフェ・デルムンド（咸徳のオーシャンビュー）",
+    "zh": "Cafe Delmoondo（鹹德海景）",
+    "cn": "Cafe Delmoondo（咸德海景）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Cafe daily 06:00–24:00 · Beach Wave pub 18:00–24:00 · Christmas Day, Fri 25 Dec: cafe 06:00–24:00 as usual (open all year)",
+    "ja": "カフェ毎日06:00–24:00 · ビーチウェーブ・パブ18:00–24:00・クリスマス12月25日（金）もカフェ06:00–24:00のまま（年中無休）",
+    "zh": "咖啡廳每日06:00–24:00 · Beach Wave酒吧18:00–24:00・聖誕節12月25日（週五）咖啡廳仍為06:00–24:00（全年無休）",
+    "cn": "咖啡厅每日06:00–24:00 · Beach Wave酒吧18:00–24:00・圣诞节12月25日（周五）咖啡厅仍为06:00–24:00（全年无休）",
+    "es": "Café todos los días 06:00–24:00 · Pub Beach Wave 18:00–24:00 · Navidad, vie. 25 dic.: café 06:00–24:00 como siempre (abierto todo el año)"
+   },
+   "closed": {
+    "en": "Open year-round (per official tourism information)",
+    "ja": "年中無休（公式観光案内基準）",
+    "zh": "全年無休（依官方觀光資訊）",
+    "cn": "全年无休（据官方观光信息）",
+    "es": "Abierto todo el año (según la información turística oficial)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001501",
+   "page": "https://koreatravelbible.com/open-today/#spot-104"
+  },
+  {
+   "no": 105,
+   "slug": "gimnyeong-beach",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "area": "Gujwa",
+   "name": {
+    "en": "Gimnyeong Beach (Clear Water)",
+    "ja": "金寧（キムニョン）海岸",
+    "zh": "金寧海水浴場",
+    "cn": "金宁海水浴场",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times · Swimming during summer opening period 10:00–19:00 (June 24 to September 6, 2026)",
+    "ja": "常時開放 · 夏の開場期間の水遊び10:00–19:00（2026年6月24日から9月6日まで）",
+    "zh": "全天開放 · 夏季開放期間戲水10:00–19:00（2026年6月24日至9月6日）",
+    "cn": "全天开放 · 夏季开放期间戏水10:00–19:00（2026年6月24日至9月6日）",
+    "es": "Abierto siempre · Baño en el periodo de apertura de verano 10:00–19:00 (del 24 de junio al 6 de septiembre de 2026)"
+   },
+   "closed": {
+    "en": "No regular closing day · Swimming and showers operate only during the summer opening period",
+    "ja": "定休日なし · 水遊びとシャワー場は夏の開場期間のみ運営",
+    "zh": "無固定公休日 · 戲水與淋浴場僅在夏季開放期間營運",
+    "cn": "无固定休息日 · 戏水与淋浴场仅在夏季开放期间运营",
+    "es": "Sin día de cierre regular · El baño y las duchas funcionan solo durante el periodo de apertura de verano"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500083",
+   "page": "https://koreatravelbible.com/open-today/#spot-105"
+  },
+  {
+   "no": 106,
+   "slug": "bijarim-forest",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "area": "Jocheon",
+   "name": {
+    "en": "Bijarim Forest (Ancient Nutmeg Trees)",
+    "ja": "榧子林（ピジャリム）",
+    "zh": "榧子林（千年榧樹）",
+    "cn": "榧子林（千年榧树）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Daily 09:00–18:00 (last entry 17:00)",
+    "ja": "毎日09:00–18:00（入場締切17:00）",
+    "zh": "每日09:00–18:00（入場截止17:00）",
+    "cn": "每日09:00–18:00（入场截止17:00）",
+    "es": "Todos los días 09:00–18:00 (última entrada 17:00)"
+   },
+   "closed": {
+    "en": "Open year-round (per official tourism information)",
+    "ja": "年中無休（公式観光案内基準）",
+    "zh": "全年無休（依官方觀光資訊）",
+    "cn": "全年无休（据官方观光信息）",
+    "es": "Abierto todo el año (según la información turística oficial)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500270&menuId=DOM_000001718000000000",
+   "page": "https://koreatravelbible.com/open-today/#spot-106"
+  },
+  {
+   "no": 107,
+   "slug": "jeju-international-airport",
+   "city": "Jeju",
+   "grp": "Jeju City",
+   "area": "Jeju Airport",
+   "name": {
+    "en": "Jeju International Airport (Car Rental House)",
+    "ja": "済州国際空港（レンタカー棟）",
+    "zh": "濟州國際機場（租車中心）",
+    "cn": "济州国际机场（租车中心）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Operates daily in line with flights · Information center open year-round 06:00–23:00",
+    "ja": "航空便の運航に合わせて毎日運営 · 案内センター年中無休06:00–23:00",
+    "zh": "配合航班每日營運 · 服務中心全年無休06:00–23:00",
+    "cn": "配合航班每日运营 · 服务中心全年无休06:00–23:00",
+    "es": "Funciona a diario según los vuelos · Centro de información abierto todo el año 06:00–23:00"
+   },
+   "closed": {
+    "en": "Open year-round",
+    "ja": "年中無休",
+    "zh": "全年無休",
+    "cn": "全年无休",
+    "es": "Abierto todo el año"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://www.airport.co.kr/jeju/index.do",
+   "page": "https://koreatravelbible.com/open-today/#spot-107"
+  },
+  {
+   "no": 108,
+   "slug": "darangswi-oreum",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "area": "Gujwa",
+   "name": {
+    "en": "Darangswi Oreum",
+    "ja": "ダランシオルム",
+    "zh": "達朗希嶽（다랑쉬오름）",
+    "cn": "达朗希岳（다랑쉬오름）",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times · Mountain entry controlled during forest-fire caution periods (spring February 1 to May 15, autumn November 1 to December 15)",
+    "ja": "常時開放 · 山火事注意期間は入山規制（春2月1日から5月15日、秋11月1日から12月15日まで）",
+    "zh": "全天開放 · 山火警戒期間入山管制（春季2月1日至5月15日，秋季11月1日至12月15日）",
+    "cn": "全天开放 · 山火警戒期间入山管制（春季2月1日至5月15日，秋季11月1日至12月15日）",
+    "es": "Abierto siempre · Acceso controlado en periodos de precaución por incendios forestales (primavera del 1 de febrero al 15 de mayo, otoño del 1 de noviembre al 15 de diciembre)"
+   },
+   "closed": {
+    "en": "No regular closing day · The autumn forest-fire entry control runs to 15 December 2026 — the trail reopens on 16 December unless the province extends it (follow the notice at the entrance)",
+    "ja": "定休日なし · 秋の山火事注意期間の入山規制は2026年12月15日まで——12月16日から再び登れます（道が期間を延長した場合は入口の案内に従ってください）",
+    "zh": "無固定公休日 · 秋季山火警戒期間入山管制至 2026 年 12 月 15 日——12 月 16 日起可再攀登（道廳若延長，請依入口公告）",
+    "cn": "无固定休息日 · 秋季山火警戒期间入山管制至 2026 年 12 月 15 日——12 月 16 日起可再攀登（道厅若延长，请依入口公告）",
+    "es": "Sin día de cierre regular · El control de acceso por el periodo otoñal de precaución de incendios llega hasta el 15 de diciembre de 2026 — desde el 16 de diciembre se puede subir de nuevo, salvo que la provincia lo prorrogue (mira el aviso en la entrada)"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://visitjeju.net/kr/detail/view?contentsid=CONT_000000000500118",
+   "page": "https://koreatravelbible.com/open-today/#spot-108"
+  },
+  {
+   "no": 109,
+   "slug": "pyoseon-haevichi-beach",
+   "city": "Jeju",
+   "grp": "East Jeju",
+   "area": "Pyoseon",
+   "name": {
+    "en": "Pyoseon Haevichi Beach",
+    "ja": "表善（ピョソン）ヘビチ海岸",
+    "zh": "表善 Haevichi 海邊",
+    "cn": "表善 Haevichi 海边",
+    "es": ""
+   },
+   "statusToday": "open",
+   "statusTomorrow": "open",
+   "hours": {
+    "en": "Open at all times · Swimming during summer opening period 10:00–19:00 (June 24 to September 6, 2026)",
+    "ja": "常時開放 · 夏の開場期間の水遊び10:00–19:00（2026年6月24日から9月6日まで）",
+    "zh": "全天開放 · 夏季開放期間戲水10:00–19:00（2026年6月24日至9月6日）",
+    "cn": "全天开放 · 夏季开放期间戏水10:00–19:00（2026年6月24日至9月6日）",
+    "es": "Abierto siempre · Baño en el periodo de apertura de verano 10:00–19:00 (del 24 de junio al 6 de septiembre de 2026)"
+   },
+   "closed": {
+    "en": "No regular closing day · Swimming and showers operate only during the summer opening period",
+    "ja": "定休日なし · 水遊びとシャワー場は夏の開場期間のみ運営",
+    "zh": "無固定公休日 · 戲水與淋浴場僅在夏季開放期間營運",
+    "cn": "无固定休息日 · 戏水与淋浴场仅在夏季开放期间运营",
+    "es": "Sin día de cierre regular · El baño y las duchas funcionan solo durante el periodo de apertura de verano"
+   },
+   "verified": "2026-12-27",
+   "sourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=90866",
+   "page": "https://koreatravelbible.com/open-today/#spot-109"
+  }
+ ]
+}
