@@ -250,11 +250,11 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ## Travel alerts — the dated issue timeline (5)
 
-- [周一 12/28：周一公休 3 处・通仁市场营业](https://cn.koreatravelbible.com/alerts/) — 已核对的 109 处今天（12 月 28 日周一）有 3 处固定公休（#41、#61、#78），其余 106 处开放（万善 Hof #38 今天营业）。通仁市场市场区营业、便当咖啡馆休。首尔雪，2/−3°C。 (updated 2026-12-28)
-- [Monday 28 December: three closures; Tongin Market open](https://koreatravelbible.com/en/alerts/) — Three of the checked 109 close today, Mon 28 Dec: #41, #61, #78. Tongin Market lanes open; lunchbox cafe shut. Manseon Hof (#38) open. Seoul: snow, 2/−3 °C. (updated 2026-12-28)
-- [Lunes 28: tres cierres del lunes; Tongin Market abre](https://koreatravelbible.com/es/alerts/) — Tres de los 109 cierran hoy, lunes 28 dic: #41, #61, #78. Tongin Market abre; cafetería del lunchbox cerrada. Manseon Hof (#38) abre. Seúl: nieve, 2/−3 °C. (updated 2026-12-28)
-- [本日12/28（月）：月曜定休3か所・通仁市場は営業](https://koreatravelbible.com/ja/alerts/) — 確認済み109か所のうち12月28日（月）は月曜定休の3か所（#41・#61・#78）が休み、残る106か所は営業。通仁市場は市場のみ営業（弁当カフェ休）。ソウルは雪、2/−3℃。 (updated 2026-12-28)
-- [週一 12/28：週一公休 3 處・通仁市場營業](https://koreatravelbible.com/tw/alerts/) — 已核對的 109 處今天（12 月 28 日週一）有 3 處固定公休（#41、#61、#78），其餘 106 處開放（萬善 Hof #38 今天營業）。通仁市場市場區營業、便當咖啡館休。首爾雪，2/−3°C。 (updated 2026-12-28)
+- [周一 12/28：周一公休 3 处・首都圈大雪注意报解除](https://cn.koreatravelbible.com/alerts/) — 已核对的 109 处今天（12 月 28 日周一）有 3 处固定公休（#41、#61、#78），其余 106 处开放。通仁市场市场区营业、便当咖啡馆休。抱川・加平大雪注意报 06:30 解除（第 12-339 号），首尔・仁川・京畿无特报。首尔雪，2/−3°C。 (updated 2026-12-28)
+- [Monday 28 Dec: 3 closures; capital snow advisories lifted](https://koreatravelbible.com/en/alerts/) — Three of the checked 109 close today (Mon 28 Dec: #41, #61, #78). Tongin Market open; lunchbox cafe shut. No snow advisory in Seoul·Incheon·Gyeonggi. (updated 2026-12-28)
+- [Lunes 28: 3 cierres; sin avisos de nieve en la capital](https://koreatravelbible.com/es/alerts/) — Tres de los 109 cierran hoy (lun 28 dic: #41, #61, #78). Tongin Market abre; lunchbox cerrada. Sin aviso de nieve en Seúl·Incheon·Gyeonggi. (updated 2026-12-28)
+- [12/28（月）：月曜定休3か所・大雪注意報解除](https://koreatravelbible.com/ja/alerts/) — 確認済み109か所のうち12月28日（月）は月曜定休の3か所（#41・#61・#78）が休み、残る106か所は営業。抱川・加平の大雪注意報は06:30に解除（第12-339号）、ソウル・仁川・京畿は特報なし。ソウルは雪、2/−3℃。 (updated 2026-12-28)
+- [週一 12/28：週一公休 3 處・首都圈大雪注意報解除](https://koreatravelbible.com/tw/alerts/) — 已核對的 109 處今天（12 月 28 日週一）有 3 處固定公休（#41、#61、#78），其餘 106 處開放。通仁市場市場區營業、便當咖啡館休。抱川・加平大雪注意報 06:30 解除（第 12-339 號），首爾・仁川・京畿無特報。首爾雪，2/−3°C。 (updated 2026-12-28)
 
 ## Arrival guides in five languages (8)
 
@@ -658,7 +658,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [Is Namdaemun Market open today?](https://koreatravelbible.com/spot/namdaemun-market/) — No — Namdaemun Market was closed on Sunday 27 December 2026 (regular closing day). Hours, closing days and price, checked 2026-12-27 KST — with the official sou (updated 2026-12-27)
 - [Is Osulloc Tea Museum open today?](https://koreatravelbible.com/spot/osulloc-tea-museum/) — Yes — Osulloc Tea Museum was open on Sunday 27 December 2026. Hours, closing days and price, checked 2026-12-27 KST — with the official source. (updated 2026-12-27)
 - [Is Seongsan Ilchulbong Peak open today?](https://koreatravelbible.com/spot/seongsan-ilchulbong-peak/) — Yes — Seongsan Ilchulbong Peak was open on Sunday 27 December 2026. Hours, closing days and price, checked 2026-12-27 KST — with the official source. (updated 2026-12-27)
-- [Korea closing days & solo dining: 109 places in numbers](https://koreatravelbible.com/stats/) — Only 13 of 109 checked places in Seoul, Busan and Jeju close the same weekday weekly. Solo dining: 38 of 40 checked accept one person. Checked 2026-12-18. (updated 2026-12-23)
+- [Korea closing days & solo dining: 109 places in numbers](https://koreatravelbible.com/stats/) — Only 12 of 109 checked places in Seoul, Busan and Jeju close the same weekday weekly. Solo dining: 38 of 40 checked accept one person. Checked 2026-12-28. (updated 2026-12-23)
 
 ## Not in this file
 
