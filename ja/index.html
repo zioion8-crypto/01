@@ -537,7 +537,7 @@ fetch('/hub/data/external-trending.json').then(function(r){return r.json()}).the
 if(!d.meta||Date.now()-new Date(d.meta.updatedAt).getTime()>48*3600*1000)return;
 var mk=(d.markets||{})[m];if(!mk||!mk.spots||!mk.spots.length)return;
 var esc=function(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
-var h='<h2 style="font-size:22px;margin:8px 0 12px">'+esc(T[m])+'</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">';
+var ttl=esc(T[m]||'');var h='<h2 style="font-size:22px;margin:8px 0 12px">'+ttl+'</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px">';
 mk.spots.forEach(function(s){var name=(s.name&&(s.name[m]||s.name.en))||('#'+s.no);
 h+='<a href="'+L[m]+'#spot-'+s.no+'" style="text-decoration:none;color:inherit;border:1px solid #eee;border-radius:16px;overflow:hidden;background:#fff">'
 +(s.photoUrl?'<img src="'+esc(s.photoUrl)+'" alt="" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block">':'')

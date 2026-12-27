@@ -32,6 +32,9 @@ MAIN = "https://koreatravelbible.com"
 CN = "https://cn.koreatravelbible.com"
 ALERTS_DATE = '2026-12-12'   # fallback only: the page's own footer stamp is read first
 OUT = os.path.join(ROOT, "llms-full.txt")
+# 2026-12-27: /llms.txt was slimmed under 15 KB for AI readers; the hand-written
+# detail it used to carry is kept here and appended to this file verbatim.
+ARCHIVE = os.path.join(ROOT, "scripts", "llms_full_archive.md")
 KST = timezone(timedelta(hours=9))
 
 # A page that no sitemap dates (the Simplified Chinese main pages) states its own check
@@ -189,6 +192,19 @@ def canonical_facts():
     return (m.group(0).strip() if m else "").rstrip()
 
 
+def archive_notes():
+    """Hand-written detail moved out of /llms.txt (2026-12-27 slimming).
+
+    /llms.txt is the short file an AI reads to the end (under 15 KB); the
+    long-form notes it used to carry live in this file and are appended verbatim
+    so nothing citable is lost.
+    """
+    if not os.path.isfile(ARCHIVE):
+        return ""
+    with open(ARCHIVE, encoding="utf-8") as fh:
+        return fh.read().strip()
+
+
 def build():
     entries = {}  # url -> (date, title, desc)
 
@@ -293,6 +309,12 @@ def build():
             w("carries unless its own line says otherwise.")
             w("")
         w(facts)
+        w("")
+    arch = archive_notes()
+    if arch:
+        w("## Detailed notes moved out of /llms.txt (2026-12-27 slimming)")
+        w("")
+        w(arch)
         w("")
     for key, heading in SECTION_ORDER:
         group = [r for r in rows if r[0] == key]

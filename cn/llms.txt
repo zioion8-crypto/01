@@ -12,7 +12,7 @@
 ## 本版页面（canonical 为 cn.koreatravelbible.com，主域 /cn/ 是同内容镜像）
 
 - [首尔自由行攻略 2026（首页）](https://cn.koreatravelbible.com/) — 仁川机场到首尔市区四种方式、T-money 与气候同行卡买哪个、退税在柜台退还是机场退、扫码刷不过怎么办。附 4 篇深页、3 个免费工具与 A4 一页通入口。
-- [仁川机场到酒店：每种交通到底多少钱](https://cn.koreatravelbible.com/airport-transfer/) — 9 个住宿区（明洞・首尔站・弘大・光化门・东大门・江南・蚕室・梨泰院・汝矣岛）× 航站楼 × 人数 × 落地时刻的静态对照：AREX 直达 ₩13,000、普通车 ₩4,750（T2 ₩5,350）、机场大巴 ₩17,000–18,000、出租车定额与打表区间，含「这些数字怎么算的」说明。无脚本、无外部请求。
+- [仁川机场到酒店：每种交通到底多少钱](https://cn.koreatravelbible.com/airport-transfer/) — 9 个住宿区 × 航站楼 × 人数 × 落地时刻的静态对照：AREX 直达 ₩13,000、普通车 ₩4,750（T2 ₩5,350）、机场大巴 ₩17,000–18,000、出租车定额与打表区间，含「这些数字怎么算的」说明。无脚本、无外部请求。
 - [仁川机场深夜到达：末班车、深夜巴士、不被宰的出租车](https://cn.koreatravelbible.com/incheon-midnight-bus-2026/) — AREX 末班（直达 T1 22:48／T2 22:40，普通 T1 23:38／T2 23:32 到首尔站）、四条 N 深夜巴士时刻、01:40–03:45 的空档、出租车指定乘车点与夜间加价。
 - [首尔到釜山 KTX 订票 2026](https://cn.koreatravelbible.com/ktx-korail-booking-2026/) — 一般室 ₩54,400、korail.com 外文版订票、支付宝／微信在官网尚未开通、Trip.com 与 Klook 的加价与退票规则。
 - [首尔支付宝微信 2026：扫码失败救援・即时退税](https://cn.koreatravelbible.com/alipay-wechat-korea-2026/) — 支付宝（Alipay+）／微信／银联三条独立通道、失败后的三阶处理、地铁闸机不收付款码、Olive Young 即时退税与级距陷阱。
@@ -28,7 +28,7 @@
 - [首尔红叶11月攻略｜4大古宫半日游](https://cn.koreatravelbible.com/seoul-autumn-foliage-november/) — 简体中文攻略，核对日期 2026-12-27，100% 免费、免注册。
 - [首尔住宿怎么选｜5大商圈优缺点表](https://cn.koreatravelbible.com/seoul-where-to-stay-5areas/) — 简体中文攻略，核对日期 2026-12-27，100% 免费、免注册。
 - [落地前 3 天要做的 5 件事](https://cn.koreatravelbible.com/arrival/) — 电子入境卡（免费、落地前 3 天开放、72 小时有效）、K-ETA、eSIM、AREX、在韩国真能用的地图。
-- [109 处已核实地点地图（简体界面）](https://cn.koreatravelbible.com/hub/nearby/cn/) — 首尔 66・釜山 20・济州 23，按地区与类型筛选；109 处全部免费全开（名称、地址、两个地图链接、营业时间・价格・提示），109 钉点地图文件也可免费下载：https://koreatravelbible.com/free/Korea_Local_Guide_Spots_109.kml ；/near/ 地区页会写出每处已核实地点的名称。
+- [109 处已核实地点地图（简体界面）](https://cn.koreatravelbible.com/hub/nearby/cn/) — 首尔 66・釜山 20・济州 23，按地区与类型筛选；109 处全部免费全开（名称、地址、两个地图链接、营业时间・价格・提示），109 钉点地图文件也可免费下载：https://koreatravelbible.com/free/Korea_Local_Guide_Spots_109.kml 。
 - [39 句韩语・大字展示（简体界面）](https://cn.koreatravelbible.com/hub/speak/?lang=cn) — 39 句已核对的韩语（餐厅・过敏・出租车・酒店・药局・付款・紧急），点一句就变成大字的一页，可直给店员或司机看；全部免费。
 - [光化门灯光节・岁末深夜交通（12 月 11 日起）](https://cn.koreatravelbible.com/alerts/) — 每日 06:30 重写的即时页，接运营方原公告；危机页不带任何联盟链接。
 - 免费 A4 一页通 PDF（简体，不用邮箱）：https://koreatravelbible.com/cn/Korea-Travel-Bible-CN-1pager-2026-11.pdf
