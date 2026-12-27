@@ -41,6 +41,7 @@ VER = __import__('datetime').date.today().strftime('%Y%m%d') + 'a'
 
 import argparse
 import html
+import json
 import sys
 from pathlib import Path
 
@@ -608,33 +609,10 @@ GA_HEAD = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZ
   if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
 </script>"""
 
-# The Simplified Chinese page requests gtag.js only after load and idle (see build_booking.py).
-GA_CN = """<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  /* ?qa=1 — a test load (390 px checks, screenshots) must not land in GA4 */
-  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
-  (function(){
-    function fetchTag(){
-      try{
-        if (window.__ktbGtagLoaded) return;
-        if (navigator.connection && navigator.connection.saveData) return;
-        window.__ktbGtagLoaded = true;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS';
-        document.head.appendChild(s);
-      }catch(e){}
-    }
-    function whenIdle(){
-      if (window.requestIdleCallback) requestIdleCallback(fetchTag, {timeout: 2500});
-      else setTimeout(fetchTag, 800);
-    }
-    if (document.readyState === 'complete') whenIdle();
-    else window.addEventListener('load', whenIdle, {once: true});
-  })();
-</script>"""
+# The Chinese edition is google-zero (2026-12-27, same rule as 836 on the cn home,
+# and as build_booking.py): no googletagmanager.com request, no Clarity — events go
+# to the first-party /__ktb/e beacon (own Worker + D1) through ktb-analytics.js only.
+GA_CN = """<!-- google-zero on the Simplified Chinese edition: no Google tag, first-party /__ktb/e beacon only -->"""
 
 TRAVELPAYOUTS = """<!-- Travelpayouts Drive (affiliate link automation, account 613450) -->
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjEzNDUw.js?t=613450'; document.head.appendChild(script); })(); </script>"""
@@ -658,6 +636,127 @@ document.addEventListener("click",function(e){
 })();
 </script>"""
 
+
+# ---- 849 (2026-12-27): cosmetic-clinic VAT refund ended + safe-clinic checklist ------
+# Facts checked 2026-12-27 from the statute text and the 849 source pack:
+#   Restriction of Special Taxation Act Art. 107-3 — the special VAT refund for
+#   cosmetic medical services to foreign tourists ended for services supplied on
+#   2025-12-31; claims were due within 3 months (last day 2026-03-31);
+#   Act No. 22152 (passed 2026-12-02, promulgated 2026-12-22, effective 2027-01-01)
+#   has no reinstatement clause; two reinstatement bills (2026-04-10, 2026-08-13)
+#   are pending. Medical Korea Registered Hospitals is the official registration check.
+# Guard: no clinic names, no prices/discounts, no booking or referral, no effect claims.
+STATUTE_URL = "https://www.law.go.kr/lsLinkProc.do?joNo=010703000&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=2"
+MEDKOREA_URL = "https://www.medicalkorea.or.kr/en/registeredhospitals"
+
+CLINIC = {
+ "en": {
+  "h": "Can tourists still get a VAT refund for cosmetic procedures in Korea in 2026–2027?",
+  "lead": "As of 2026-12-27, no. The special VAT refund for cosmetic medical services given to foreign tourists ended for services supplied on 2025-12-31, and the claim window for 2025 procedures closed on 2026-03-31. Act No. 22152 (promulgated 2026-12-22, effective 2027-01-01) has no reinstatement clause, so 2027 has no refund either.",
+  "head": "Cosmetic clinic VAT refund — 5 questions",
+  "q": [
+   "If I have a cosmetic skin or plastic surgery procedure in Korea in 2026 or 2027, can I get the VAT back?",
+   "Can I still claim a refund for a procedure I had in 2025?",
+   "Did the December 2026 tax amendment bring the refund back for 2027?",
+   "With no refund, what should I check on a written quote before paying?",
+   "How is this different from disease treatment or regular shopping tax refunds?"
+  ],
+  "a": [
+   "No. Under Article 107-3 of the Restriction of Special Taxation Act, the refund applied only to services supplied through 2025-12-31. Services received on or after 2026-01-01 are not eligible.",
+   "No. Claims had to be filed within 3 months of the service supply date, so 2025-12-31 was the last service date and 2026-03-31 the final deadline. That deadline has passed as of 2026-12-27.",
+   "No. Act No. 22152, passed 2026-12-02 and promulgated 2026-12-22 (effective 2027-01-01), neither restores nor extends Article 107-3. Two reinstatement bills (introduced 2026-04-10 and 2026-08-13) are still pending in the National Assembly and are not confirmed.",
+   "Confirm in writing the final total including 10% VAT, any extra charges (interpretation, anesthesia, consumables, add-ons), and the cancellation and refund rules. Keep the receipt, a copy of the medical record and your signed consent form. Check whether the clinic is registered as a foreign-patient-attracting medical institution on Medical Korea (registration only, not a quality guarantee).",
+   "Medical care for disease treatment is VAT-exempt under separate rules, and the departure tax refund on cosmetics, clothing and other retail goods is a different system. Confirm the tax treatment with the clinic."
+  ],
+  "src": 'Official statute (Article 107-3, Restriction of Special Taxation Act, checked 2026-12-27): <a href="' + STATUTE_URL + '" target="_blank" rel="noopener">National Law Information Center</a> · Registered foreign-patient medical institutions: <a href="' + MEDKOREA_URL + '" target="_blank" rel="noopener">Medical Korea Registered Hospitals</a> (registration check only, not a quality guarantee).',
+  "note": "As of 2026-12-27 · Prepared with AI assistance by Korea Travel Bible. Travel information only — not medical or legal advice."
+ },
+ "ja": {
+  "h": "2026〜2027年の韓国で、美容医療の付加価値税（VAT）還付はまだ受けられますか？",
+  "lead": "2026-12-27 時点では受けられません。外国人観光客の美容医療サービスに対する付加価値税還付特例は 2025-12-31 提供分で終了し、2025年分の申請期限（2026-03-31）もすでに過ぎています。2026-12-22 公布・2027-01-01 施行の改正法（法律第22152号）にも再導入の規定はなく、2027年も還付はありません。",
+  "head": "美容医療の還付に関するよくある質問 5",
+  "q": [
+   "2026年に韓国で美容皮膚・整形の施術を受けた場合、付加価値税は戻りますか？",
+   "2025年に受けた施術の還付は、今からでも申請できますか？",
+   "2026年12月の税制改正で、2027年の美容医療還付は復活しましたか？",
+   "還付がない分、支払い前に見積書で何を確認すべきですか？",
+   "病気の治療や一般の買い物の免税とはどう違いますか？"
+  ],
+  "a": [
+   "いいえ。租税特例制限法第107条の3の還付特例は、2025-12-31 までに提供された医療サービスが対象でした。2026-01-01 以降の施術は対象外です。",
+   "できません。申請はサービス提供日から3か月以内で、2025-12-31 の施術の最終期限は 2026-03-31 でした。2026-12-27 時点で期限は過ぎています。",
+   "していません。2026-12-02 に国会を通過し 2026-12-22 に公布された法律第22152号（2027-01-01 施行）に、第107条の3の延長・再導入はありません。再導入を求める2法案（2026-04-10・2026-08-13 提出）は国会で審議中で、確定していません。",
+   "10% の付加価値税を含む最終金額、追加費用（通訳費・麻酔費・消耗品費・追加施術）、キャンセルと返金の規定を書面で確認し、領収書・同意書・診療記録の写しを保管してください。施術機関が外国人患者誘致医療機関として登録されているかは Medical Korea で確認できます（登録の確認のみで、品質の保証ではありません）。",
+   "疾病の治療を目的とする診療は別のルールで免税、化粧品や衣類などの購入品の出国時還付は別制度です。課税区分は医療機関に確認してください。"
+  ],
+  "src": '法令原文（租税特例制限法 第107条の3、2026-12-27 確認）：<a href="' + STATUTE_URL + '" target="_blank" rel="noopener">韓国法令情報センター</a> · 外国人患者誘致医療機関の登録検索：<a href="' + MEDKOREA_URL + '" target="_blank" rel="noopener">Medical Korea Registered Hospitals</a>（登録の確認のみで、品質の保証ではありません）。',
+  "note": "2026-12-27 時点 · 本内容はソウル攻略 · Korea Travel Bible が AI の補助で整理した旅行情報です。医療・法律上の助言ではありません。"
+ },
+ "tw": {
+  "h": "2026–2027 年外國旅客在韓國做美容醫療項目還能退增值稅嗎？",
+  "lead": "截至 2026-12-27，不行。外國旅客美容醫療服務的增值稅退稅特例已於 2025-12-31 截止，2025 年項目的最終申請期限（2026-03-31）也已屆滿。2026-12-22 公布、2027-01-01 施行的第22152號修正法未納入再導入條款，2027 年同樣沒有退稅。",
+  "head": "醫美退稅常見問題 5 題",
+  "q": [
+   "2026 年在韓國做美容皮膚或整形項目，還能申請退增值稅嗎？",
+   "2025 年底完成的項目，現在還能補辦退稅嗎？",
+   "2026 年底通過的稅法修正有恢復 2027 年醫美退稅嗎？",
+   "既然沒有退稅，付款前應在報價單上確認哪些重點？",
+   "這和疾病治療免稅或一般購物退稅有何不同？"
+  ],
+  "a": [
+   "不能。依《租稅特例限制法》第107條之3，退稅特例僅適用於 2025-12-31 前提供的醫療服務，2026-01-01 起接受的項目均不適用。",
+   "不能。申請須於醫療服務提供日起 3 個月內辦理，2025-12-31 施作項目的最終期限為 2026-03-31，截至 2026-12-27 已過期。",
+   "沒有。2026-12-02 國會通過、2026-12-22 公布的第22152號修正法（2027-01-01 施行）未恢復或延長第107條之3。國會另有兩項再導入提案（2026-04-10、2026-08-13 提出）仍在審議中，尚未確定。",
+   "請取得書面報價單，確認包含 10% 增值稅的最終應付金額、額外費用（翻譯費、麻醉費、耗材費與追加項目）、取消與退款規定，並妥善保存收據、同意書與病歷影本。也可在 Medical Korea 查詢該機構是否為官方登錄的外國人患者招攬醫療機構（僅核對登錄狀態，非品質保證）。",
+   "以疾病治療為目的的醫療屬免稅，與美容目的不同；化妝品與服飾等一般商品的購物退稅則是另一套獨立制度。個別項目是否課稅，請向醫療機構確認。"
+  ],
+  "src": '法規原文（《租稅特例限制法》第107條之3，2026-12-27 確認）：<a href="' + STATUTE_URL + '" target="_blank" rel="noopener">韓國國家法令情報中心</a> · 外國人患者招攬醫療機構登錄查詢：<a href="' + MEDKOREA_URL + '" target="_blank" rel="noopener">Medical Korea Registered Hospitals</a>（僅核對登錄狀態，非品質保證）。',
+  "note": "截至 2026-12-27 · 本內容由首爾攻略 · Korea Travel Bible 在 AI 輔助下整理，僅供旅遊資訊參考，不構成醫療或法律建議。"
+ },
+ "cn": {
+  "h": "2026–2027 年外国游客在韩国做医美项目还能办理增值税退税吗？",
+  "lead": "截至 2026-12-27，不能。外国游客美容医疗服务的增值税退税特例已于 2025-12-31 截止，2025 年项目的最终申请期限（2026-03-31）也已过期。2026-12-22 公布、2027-01-01 施行的第22152号修正法未包含再导入条款，2027 年同样没有退税。",
+  "head": "医美退税常见问题 5 题",
+  "q": [
+   "2026 年去韩国做美容皮肤或整形项目，还能退增值税吗？",
+   "2025 年底做的项目，现在还能补办退税申请吗？",
+   "2026 年底的新税法修正案是否恢复了 2027 年医美退税？",
+   "没有退税的情况下，付款前报价单需要核对什么？",
+   "这与疾病治疗免税及普通购物退税有什么区别？"
+  ],
+  "a": [
+   "不能。依据《租税特例限制法》第107条之3，退税仅适用于 2025-12-31 前提供的医疗服务，2026-01-01 起接受的项目均不享受退税。",
+   "不能。申请须在服务提供日起 3 个月内完成，2025-12-31 项目的最晚申请日为 2026-03-31，截至 2026-12-27 已过期。",
+   "没有。2026-12-02 国会通过、2026-12-22 公布的第22152号修正法（2027-01-01 施行）未恢复或延长第107条之3。国会另有两项再导入提案（2026-04-10、2026-08-13 提出）仍处审议阶段，尚未确定。",
+   "请索取书面报价单，确认包含 10% 增值税的最终结算金额、额外费用（翻译费、麻醉费、耗材费及追加项目）、取消与退款规则，并保留收据、同意书和诊疗记录复印件。也可在 Medical Korea 查询该机构是否为官方登记的外国患者招揽医疗机构（仅确认登记状态，不代表品质保证）。",
+   "出于疾病治疗目的的诊疗原本属于免税范围；化妆品、服饰等普通商品的购物退税属于独立制度，请勿混淆。具体税务处理请向医疗机构确认。"
+  ],
+  "src": '法规原文（《租税特例限制法》第107条之3，2026-12-27 确认）：<a href="' + STATUTE_URL + '" target="_blank" rel="noopener">韩国国家法令信息中心</a> · 外国患者招揽医疗机构登记查询：<a href="' + MEDKOREA_URL + '" target="_blank" rel="noopener">Medical Korea Registered Hospitals</a>（仅确认登记状态，不代表品质保证）。',
+  "note": "截至 2026-12-27 · 本内容由首尔攻略（Korea Travel Bible）在 AI 辅助下整理，仅供旅行信息参考，不构成医疗或法律建议。"
+ },
+ "es": {
+  "h": "¿Pueden los turistas recuperar el IVA de un tratamiento estético en Corea en 2026–2027?",
+  "lead": "A 2026-12-27, no. La devolución especial del IVA para servicios médicos estéticos a turistas extranjeros terminó con los servicios prestados el 2025-12-31, y el plazo para reclamar los de 2025 venció el 2026-03-31. La Ley n.º 22152 (promulgada el 2026-12-22, vigente desde el 2027-01-01) no la restablece, así que en 2027 tampoco hay devolución.",
+  "head": "Devolución del IVA en clínicas estéticas: 5 preguntas",
+  "q": [
+   "Si me hago un tratamiento estético o de cirugía plástica en Corea en 2026 o 2027, ¿puedo recuperar el IVA?",
+   "¿Puedo reclamar todavía la devolución de un tratamiento de 2025?",
+   "¿La reforma tributaria de diciembre de 2026 recuperó la devolución para 2027?",
+   "Sin devolución, ¿qué debo revisar en el presupuesto por escrito antes de pagar?",
+   "¿En qué se diferencia del tratamiento de enfermedades o de la devolución por compras?"
+  ],
+  "a": [
+   "No. Según el artículo 107-3 de la Ley de Restricción de Exenciones Tributarias (Restriction of Special Taxation Act), la devolución solo cubría servicios prestados hasta el 2025-12-31. Los recibidos desde el 2026-01-01 no son elegibles.",
+   "No. La solicitud debía presentarse en los 3 meses siguientes a la fecha del servicio: el último servicio fue el 2025-12-31 y el plazo final, el 2026-03-31. A 2026-12-27 ya venció.",
+   "No. La Ley n.º 22152, aprobada el 2026-12-02 y promulgada el 2026-12-22 (vigente desde el 2027-01-01), no restablece ni prorroga el artículo 107-3. Dos proyectos para restablecerla (presentados el 2026-04-10 y el 2026-08-13) siguen en trámite en la Asamblea Nacional y no están aprobados.",
+   "Confirma por escrito el importe final con el 10 % de IVA incluido, los cargos adicionales (intérprete, anestesia, consumibles, tratamientos añadidos) y las reglas de cancelación y reembolso. Guarda el recibo, una copia del historial médico y el consentimiento firmado. Puedes comprobar si el centro figura como institución médica registrada para captar pacientes extranjeros en Medical Korea (solo confirma el registro; no garantiza la calidad).",
+   "La atención médica para tratar una enfermedad está exenta bajo otras reglas, y la devolución del IVA por cosméticos, ropa y otras compras es un sistema aparte. Confirma el tratamiento fiscal con el centro médico."
+  ],
+  "src": 'Texto de la ley (artículo 107-3, Ley de Restricción de Exenciones Tributarias, consultado el 2026-12-27): <a href="' + STATUTE_URL + '" target="_blank" rel="noopener">Centro de Información de Leyes de Corea</a> · Instituciones médicas registradas para pacientes extranjeros: <a href="' + MEDKOREA_URL + '" target="_blank" rel="noopener">Medical Korea Registered Hospitals</a> (solo confirma el registro; no garantiza la calidad).',
+  "note": "A 2026-12-27 · Preparado con asistencia de IA por Korea Travel Bible. Solo información de viaje, no asesoramiento médico ni legal."
+ },
+}
+
 SHOP_CSS = """<style>
 /* /hub/shop/ — a few pieces that /hub/booking/ does not already style. The card,
    hero, note and button classes all come from ktb-ds.css · §20. */
@@ -679,7 +778,14 @@ SHOP_CSS = """<style>
 .ds-sh-wait li::before{content:"\\00b7";position:absolute;left:2px;top:-1px;font-weight:900;
   color:var(--ds-coral)}
 .ds-sh-sec-note{margin:9px 0 0}
+.ds-sh-faq{margin:9px 0 0;display:grid;gap:8px}
+.ds-sh-faq-i{margin:0}
+.ds-sh-faq dt{font-size:12.4px;font-weight:800;line-height:1.45;color:var(--ds-ink)}
+.ds-sh-faq dd{margin:2px 0 0;font-size:11.9px;font-weight:600;line-height:1.52;color:#473a30}
+.ds-sh-faq a{color:var(--ds-coral-deep);font-weight:700}
 @media (prefers-color-scheme:dark){
+  .ds-sh-faq dt{color:#f6ece5}
+  .ds-sh-faq dd{color:#c3b0a6}
   .ds-sh-check li{color:#c3b0a6}
   .ds-sh-wait li{color:#f6ece5}
   .ds-sh-h{color:#f6ece5}
@@ -838,6 +944,31 @@ def build(lang: str) -> str:
             h=esc(T_["s4"]), s=esc(T_["s4s"]), wh=esc(T_["waitHead"]),
             wb=esc(T_["waitBody"]), items=wait_items, wn=esc(T_["waitNote"])))
 
+    c = CLINIC[lang]
+    faq_items = "\n".join(
+        '        <div class="ds-sh-faq-i"><dt>{q}</dt><dd>{a}</dd></div>'.format(q=esc(q), a=esc(a))
+        for q, a in zip(c["q"], c["a"]))
+    sec_clinic = (
+        '  <section class="ds-bk-sec" id="clinic-vat">\n'
+        '    <h2 class="ds-bk-sec-h">{h}</h2>\n'
+        '    <p class="ds-bk-sec-s">{lead}</p>\n'
+        '    <div class="ds-bk-note">\n'
+        '      <span class="ds-sh-h">{head}</span>\n'
+        '      <dl class="ds-sh-faq">\n{items}\n      </dl>\n'
+        '    </div>\n'
+        '    <p class="ds-bk-s" style="margin-top:8px">{src}</p>\n'
+        '    <p class="ds-sh-sec-note ds-bk-s">{note}</p>\n'
+        '  </section>'.format(h=esc(c["h"]), lead=esc(c["lead"]), head=esc(c["head"]),
+                             items=faq_items, src=c["src"], note=esc(c["note"])))
+    faq_jsonld = (
+        '{\n  "@context": "https://schema.org",\n  "@type": "FAQPage",\n'
+        '  "inLanguage": "%s",\n  "mainEntity": [\n' % html_lang
+        + ",\n".join(
+            '    {"@type": "Question", "name": %s, "acceptedAnswer": {"@type": "Answer", "text": %s}}'
+            % (json.dumps(q, ensure_ascii=False), json.dumps(a, ensure_ascii=False))
+            for q, a in zip(c["q"], c["a"]))
+        + '\n  ]\n}')
+
     jsonld = (
         '{\n'
         '  "@context": "https://schema.org",\n'
@@ -884,6 +1015,9 @@ def build(lang: str) -> str:
 <script type="application/ld+json">
 {jsonld}
 </script>
+<script type="application/ld+json">
+{faq_jsonld}
+</script>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
@@ -917,6 +1051,8 @@ def build(lang: str) -> str:
 {chr(10).join(secs)}
 
 {sec3}
+
+{sec_clinic}
 
 {sec4}
 

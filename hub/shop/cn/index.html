@@ -2,32 +2,7 @@
 <html lang="zh-Hans" data-lang-lock="cn">
 <head>
 <meta charset="utf-8">
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  /* ?qa=1 — a test load (390 px checks, screenshots) must not land in GA4 */
-  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
-  (function(){
-    function fetchTag(){
-      try{
-        if (window.__ktbGtagLoaded) return;
-        if (navigator.connection && navigator.connection.saveData) return;
-        window.__ktbGtagLoaded = true;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS';
-        document.head.appendChild(s);
-      }catch(e){}
-    }
-    function whenIdle(){
-      if (window.requestIdleCallback) requestIdleCallback(fetchTag, {timeout: 2500});
-      else setTimeout(fetchTag, 800);
-    }
-    if (document.readyState === 'complete') whenIdle();
-    else window.addEventListener('load', whenIdle, {once: true});
-  })();
-</script>
+<!-- google-zero on the Simplified Chinese edition: no Google tag, first-party /__ktb/e beacon only -->
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fff7f2">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -63,6 +38,20 @@
   "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "zh-Hans",
+  "mainEntity": [
+    {"@type": "Question", "name": "2026 年去韩国做美容皮肤或整形项目，还能退增值税吗？", "acceptedAnswer": {"@type": "Answer", "text": "不能。依据《租税特例限制法》第107条之3，退税仅适用于 2025-12-31 前提供的医疗服务，2026-01-01 起接受的项目均不享受退税。"}},
+    {"@type": "Question", "name": "2025 年底做的项目，现在还能补办退税申请吗？", "acceptedAnswer": {"@type": "Answer", "text": "不能。申请须在服务提供日起 3 个月内完成，2025-12-31 项目的最晚申请日为 2026-03-31，截至 2026-12-27 已过期。"}},
+    {"@type": "Question", "name": "2026 年底的新税法修正案是否恢复了 2027 年医美退税？", "acceptedAnswer": {"@type": "Answer", "text": "没有。2026-12-02 国会通过、2026-12-22 公布的第22152号修正法（2027-01-01 施行）未恢复或延长第107条之3。国会另有两项再导入提案（2026-04-10、2026-08-13 提出）仍处审议阶段，尚未确定。"}},
+    {"@type": "Question", "name": "没有退税的情况下，付款前报价单需要核对什么？", "acceptedAnswer": {"@type": "Answer", "text": "请索取书面报价单，确认包含 10% 增值税的最终结算金额、额外费用（翻译费、麻醉费、耗材费及追加项目）、取消与退款规则，并保留收据、同意书和诊疗记录复印件。也可在 Medical Korea 查询该机构是否为官方登记的外国患者招揽医疗机构（仅确认登记状态，不代表品质保证）。"}},
+    {"@type": "Question", "name": "这与疾病治疗免税及普通购物退税有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "出于疾病治疗目的的诊疗原本属于免税范围；化妆品、服饰等普通商品的购物退税属于独立制度，请勿混淆。具体税务处理请向医疗机构确认。"}}
+  ]
+}
+</script>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
@@ -94,7 +83,14 @@
 .ds-sh-wait li::before{content:"\00b7";position:absolute;left:2px;top:-1px;font-weight:900;
   color:var(--ds-coral)}
 .ds-sh-sec-note{margin:9px 0 0}
+.ds-sh-faq{margin:9px 0 0;display:grid;gap:8px}
+.ds-sh-faq-i{margin:0}
+.ds-sh-faq dt{font-size:12.4px;font-weight:800;line-height:1.45;color:var(--ds-ink)}
+.ds-sh-faq dd{margin:2px 0 0;font-size:11.9px;font-weight:600;line-height:1.52;color:#473a30}
+.ds-sh-faq a{color:var(--ds-coral-deep);font-weight:700}
 @media (prefers-color-scheme:dark){
+  .ds-sh-faq dt{color:#f6ece5}
+  .ds-sh-faq dd{color:#c3b0a6}
   .ds-sh-check li{color:#c3b0a6}
   .ds-sh-wait li{color:#f6ece5}
   .ds-sh-h{color:#f6ece5}
@@ -118,6 +114,74 @@
   </section>
 
   <p class="ds-bk-note">关于链接：Klook 按钮是连到 Klook 商品页的合作（联盟营销）链接。通过此链接预订，Korea Travel Bible 可能获得少量佣金，不会增加您的费用；您付的是 Klook 的价格。价格和库存是 2026-12-23 以 USD 查看 Klook 的结果；会随汇率和活动变动，结账页的总额才是真正的价格。售罄与停售是查看当天 Klook 的显示。</p>
+
+  <section class="ds-bk-sec" id="grand-sale">
+    <h2 class="ds-bk-sec-h">2027 韩国大促销（Korea Grand Sale）— 已核对优惠</h2>
+    <p class="ds-bk-sec-s">2026年12月23日–2027年2月13日，面向外国游客。2026年12月25日依官方公告核对。迎宾中心：首尔明洞 Noon Square 1F 每日 11:00–20:00；釜山南浦站7号出口前光复路喷泉广场 每日 12:00–20:00。「最高」是上限不是保证，出发前请再看官方网站。</p>
+    <ul class="ds-bk-list">
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">Olive Young</p>
+        <p class="ds-bk-s">消费满10万韩元享5%折扣，最高2万韩元；优惠券最多3万5千张，全国所有门店。</p>
+        <p class="ds-bk-s">迎宾中心专用优惠券 · 尚未确认: 每人张数、能否与其他折扣叠加</p>
+      </li>
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">Musinsa</p>
+        <p class="ds-bk-s">Musinsa Store 最高78% off，Musinsa Standard 季末清仓最高80% off。</p>
+        <p class="ds-bk-s">线上／线下细节尚未确认 · 尚未确认: 是否外国人专属、各品项实际折扣</p>
+      </li>
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">Ktown4u</p>
+        <p class="ds-bk-s">热门商品最高90% off。</p>
+        <p class="ds-bk-s">线上与线下 · 尚未确认: 品项与库存、是否外国人专属</p>
+      </li>
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">乐天免税店</p>
+        <p class="ds-bk-s">迎宾中心访客专用优惠券2万5千份。</p>
+        <p class="ds-bk-s">在迎宾中心领取 · 尚未确认: 优惠券面额与使用条件</p>
+      </li>
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">新罗免税店</p>
+        <p class="ds-bk-s">依消费金额最高折4万韩元的专用优惠券3万张。</p>
+        <p class="ds-bk-s">发放优惠券 · 尚未确认: 金额级距与领取地点</p>
+      </li>
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">乐天・新世界・现代・Galleria 百货</p>
+        <p class="ds-bk-s">依消费金额折扣、赠商品券、外国人会员，各店不同。</p>
+        <p class="ds-bk-s">依百货公司而异 · 尚未确认: 各分店级距与赠送条件全部</p>
+      </li>
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">乐天超市</p>
+        <p class="ds-bk-s">依消费金额折扣券；Zettaplex 首尔站与光复店有不倒翁、农心泡面优惠。</p>
+        <p class="ds-bk-s">泡面优惠限该2店 · 尚未确认: 优惠券级距与泡面折扣率</p>
+      </li>
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">银联 UnionPay</p>
+        <p class="ds-bk-s">在主要门店以 App 登记卡付款最高20% off。</p>
+        <p class="ds-bk-s">App 登记卡付款 · 尚未确认: 参加门店名单与每笔上限</p>
+      </li>
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">WOWPASS</p>
+        <p class="ds-bk-s">釜山365家餐厅消费满1万韩元，最高即时返现3千韩元。</p>
+        <p class="ds-bk-s">外国人专用预付卡，限釜山 · 尚未确认: 参加餐厅名单与返现次数限制</p>
+      </li>
+      <li class="ds-bk-c" data-sec="grand-sale">
+        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
+        <p class="ds-bk-t">Catch Table Global</p>
+        <p class="ds-bk-s">全国10个地区130多家餐厅；预约并到店的外国游客可获主餐或饮品赠送等。</p>
+        <p class="ds-bk-s">App 预约后到店 · 尚未确认: 各店赠送条件、一人能否预约</p>
+      </li>
+    </ul>
+    <p class="ds-sh-sec-note"><a class="ds-sh-go" href="https://en.koreagrandsale.co.kr/?utm_source=koreatravelbible&utm_medium=referral&utm_campaign=grand_sale" target="_blank" rel="noopener">Korea Grand Sale 官方网站</a></p>
+  </section>
 
   <section class="ds-bk-sec" id="s1">
     <h2 class="ds-bk-sec-h">在韩国 — 现场就能用的门店优惠券</h2>
@@ -216,6 +280,23 @@
     </ul>
   </section>
 
+  <section class="ds-bk-sec" id="clinic-vat">
+    <h2 class="ds-bk-sec-h">2026–2027 年外国游客在韩国做医美项目还能办理增值税退税吗？</h2>
+    <p class="ds-bk-sec-s">截至 2026-12-27，不能。外国游客美容医疗服务的增值税退税特例已于 2025-12-31 截止，2025 年项目的最终申请期限（2026-03-31）也已过期。2026-12-22 公布、2027-01-01 施行的第22152号修正法未包含再导入条款，2027 年同样没有退税。</p>
+    <div class="ds-bk-note">
+      <span class="ds-sh-h">医美退税常见问题 5 题</span>
+      <dl class="ds-sh-faq">
+        <div class="ds-sh-faq-i"><dt>2026 年去韩国做美容皮肤或整形项目，还能退增值税吗？</dt><dd>不能。依据《租税特例限制法》第107条之3，退税仅适用于 2025-12-31 前提供的医疗服务，2026-01-01 起接受的项目均不享受退税。</dd></div>
+        <div class="ds-sh-faq-i"><dt>2025 年底做的项目，现在还能补办退税申请吗？</dt><dd>不能。申请须在服务提供日起 3 个月内完成，2025-12-31 项目的最晚申请日为 2026-03-31，截至 2026-12-27 已过期。</dd></div>
+        <div class="ds-sh-faq-i"><dt>2026 年底的新税法修正案是否恢复了 2027 年医美退税？</dt><dd>没有。2026-12-02 国会通过、2026-12-22 公布的第22152号修正法（2027-01-01 施行）未恢复或延长第107条之3。国会另有两项再导入提案（2026-04-10、2026-08-13 提出）仍处审议阶段，尚未确定。</dd></div>
+        <div class="ds-sh-faq-i"><dt>没有退税的情况下，付款前报价单需要核对什么？</dt><dd>请索取书面报价单，确认包含 10% 增值税的最终结算金额、额外费用（翻译费、麻醉费、耗材费及追加项目）、取消与退款规则，并保留收据、同意书和诊疗记录复印件。也可在 Medical Korea 查询该机构是否为官方登记的外国患者招揽医疗机构（仅确认登记状态，不代表品质保证）。</dd></div>
+        <div class="ds-sh-faq-i"><dt>这与疾病治疗免税及普通购物退税有什么区别？</dt><dd>出于疾病治疗目的的诊疗原本属于免税范围；化妆品、服饰等普通商品的购物退税属于独立制度，请勿混淆。具体税务处理请向医疗机构确认。</dd></div>
+      </dl>
+    </div>
+    <p class="ds-bk-s" style="margin-top:8px">法规原文（《租税特例限制法》第107条之3，2026-12-27 确认）：<a href="https://www.law.go.kr/lsLinkProc.do?joNo=010703000&lsNm=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95&mode=2" target="_blank" rel="noopener">韩国国家法令信息中心</a> · 外国患者招揽医疗机构登记查询：<a href="https://www.medicalkorea.or.kr/en/registeredhospitals" target="_blank" rel="noopener">Medical Korea Registered Hospitals</a>（仅确认登记状态，不代表品质保证）。</p>
+    <p class="ds-sh-sec-note ds-bk-s">截至 2026-12-27 · 本内容由首尔攻略（Korea Travel Bible）在 AI 辅助下整理，仅供旅行信息参考，不构成医疗或法律建议。</p>
+  </section>
+
   <section class="ds-bk-sec" id="s4">
     <h2 class="ds-bk-sec-h">回国之后 — 在世界各地补货 K-Beauty</h2>
     <p class="ds-bk-sec-s">下个月还想再买的防晒、面膜和安瓶。这一格是预留的——现在故意空着。</p>
@@ -249,73 +330,6 @@
     </div>
     <p>Korea Travel Bible · 独立页面，不是旅行社：优惠券与卡片上标示的合作方成立，按其条款与退款规则办理。价格与库存为卡片标示日期从合作方读取，可能变动。Google Analytics 4 匿名统计流量；链接点击脚本记录我们手写的链接。</p>
   </footer>
-  <section class="ds-bk-sec" id="grand-sale">
-    <h2 class="ds-bk-sec-h">2027 韩国大促销（Korea Grand Sale）— 已核对优惠</h2>
-    <p class="ds-bk-sec-s">2026年12月23日–2027年2月13日，面向外国游客。2026年12月25日依官方公告核对。迎宾中心：首尔明洞 Noon Square 1F 每日 11:00–20:00；釜山南浦站7号出口前光复路喷泉广场 每日 12:00–20:00。「最高」是上限不是保证，出发前请再看官方网站。</p>
-    <ul class="ds-bk-list">
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">Olive Young</p>
-        <p class="ds-bk-s">消费满10万韩元享5%折扣，最高2万韩元；优惠券最多3万5千张，全国所有门店。</p>
-        <p class="ds-bk-s">迎宾中心专用优惠券 · 尚未确认: 每人张数、能否与其他折扣叠加</p>
-      </li>
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">Musinsa</p>
-        <p class="ds-bk-s">Musinsa Store 最高78% off，Musinsa Standard 季末清仓最高80% off。</p>
-        <p class="ds-bk-s">线上／线下细节尚未确认 · 尚未确认: 是否外国人专属、各品项实际折扣</p>
-      </li>
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">Ktown4u</p>
-        <p class="ds-bk-s">热门商品最高90% off。</p>
-        <p class="ds-bk-s">线上与线下 · 尚未确认: 品项与库存、是否外国人专属</p>
-      </li>
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">乐天免税店</p>
-        <p class="ds-bk-s">迎宾中心访客专用优惠券2万5千份。</p>
-        <p class="ds-bk-s">在迎宾中心领取 · 尚未确认: 优惠券面额与使用条件</p>
-      </li>
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">新罗免税店</p>
-        <p class="ds-bk-s">依消费金额最高折4万韩元的专用优惠券3万张。</p>
-        <p class="ds-bk-s">发放优惠券 · 尚未确认: 金额级距与领取地点</p>
-      </li>
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">乐天・新世界・现代・Galleria 百货</p>
-        <p class="ds-bk-s">依消费金额折扣、赠商品券、外国人会员，各店不同。</p>
-        <p class="ds-bk-s">依百货公司而异 · 尚未确认: 各分店级距与赠送条件全部</p>
-      </li>
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">乐天超市</p>
-        <p class="ds-bk-s">依消费金额折扣券；Zettaplex 首尔站与光复店有不倒翁、农心泡面优惠。</p>
-        <p class="ds-bk-s">泡面优惠限该2店 · 尚未确认: 优惠券级距与泡面折扣率</p>
-      </li>
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">银联 UnionPay</p>
-        <p class="ds-bk-s">在主要门店以 App 登记卡付款最高20% off。</p>
-        <p class="ds-bk-s">App 登记卡付款 · 尚未确认: 参加门店名单与每笔上限</p>
-      </li>
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">WOWPASS</p>
-        <p class="ds-bk-s">釜山365家餐厅消费满1万韩元，最高即时返现3千韩元。</p>
-        <p class="ds-bk-s">外国人专用预付卡，限釜山 · 尚未确认: 参加餐厅名单与返现次数限制</p>
-      </li>
-      <li class="ds-bk-c" data-sec="grand-sale">
-        <div class="ds-bk-top"><span class="ds-bk-op">Korea Grand Sale</span><span class="ds-bk-chk">2026年12月25日核对</span></div>
-        <p class="ds-bk-t">Catch Table Global</p>
-        <p class="ds-bk-s">全国10个地区130多家餐厅；预约并到店的外国游客可获主餐或饮品赠送等。</p>
-        <p class="ds-bk-s">App 预约后到店 · 尚未确认: 各店赠送条件、一人能否预约</p>
-      </li>
-    </ul>
-    <p class="ds-sh-sec-note"><a class="ds-sh-go" href="https://en.koreagrandsale.co.kr/?utm_source=koreatravelbible&utm_medium=referral&utm_campaign=grand_sale" target="_blank" rel="noopener">Korea Grand Sale 官方网站</a></p>
-  </section>
 </main>
 
 <!-- KTB-HOUSEBANNER · pure HTML + CSS: no script, no iframe, no third-party domain -->

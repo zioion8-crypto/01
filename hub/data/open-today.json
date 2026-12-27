@@ -1221,11 +1221,11 @@
    "statusToday": "open",
    "statusTomorrow": "open",
    "hours": {
-    "en": "Varies by shop · evening-focused (representative 만선호프 12:00–24:00)",
-    "ja": "店舗により異なる・夕方中心（代表만선호프 12:00–24:00）",
-    "zh": "依店家而異・以晚間為主（代表만선호프 12:00–24:00）",
-    "cn": "依店家而异・以晚间为主（代表만선호프 12:00–24:00）",
-    "es": "Varía según el local · centrado en la noche (representativo 만선호프 12:00–24:00)"
+    "en": "Varies by shop · evening-focused (representative 만선호프 12:00–05:00, to 5:00 the next morning)",
+    "ja": "店舗により異なる・夕方中心（代表만선호프 12:00–05:00、翌朝5時まで）",
+    "zh": "依店家而異・以晚間為主（代表만선호프 12:00–05:00，至隔日清晨 5:00）",
+    "cn": "依店家而异・以晚间为主（代表만선호프 12:00–05:00，至次日清晨 5:00）",
+    "es": "Varía según el local · centrado en la noche (representativo 만선호프 12:00–05:00, hasta las 5:00 del día siguiente)"
    },
    "closed": {
     "en": "No alley-wide regular closing days · check by shop",
