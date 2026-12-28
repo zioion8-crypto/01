@@ -213,6 +213,16 @@
     if (v) Object.keys(v).forEach(function (n) { s = s.replace('{' + n + '}', v[n]); });
     return s;
   }
+  /* 2026-12-28: the saved-route link follows the reader's language (it was
+     hard-coded to the English /tools/day-route/?saved=1 on every edition). */
+  function savedRouteHref() {
+    var l = lang();
+    if (l === 'ja') return '/ja/tools/day-route/?saved=1';
+    if (l === 'zh') return '/tw/tools/day-route/?saved=1';
+    if (l === 'es') return '/es/tools/day-route/?saved=1';
+    if (l === 'cn') return 'https://cn.koreatravelbible.com/tools/day-route/?saved=1';
+    return '/tools/day-route/?saved=1';
+  }
   function pick(v) {
     if (v == null) return '';
     if (typeof v === 'string') return v;
@@ -932,7 +942,7 @@
         note.className = 'ds-sd-bartip';
         bar.parentNode.insertBefore(note, bar);
       }
-      note.innerHTML = '<span>' + esc(T2('barRouteOn')) + '</span><a href="/tools/day-route/?saved=1">' + esc(T2('barRouteGo')) + '</a>';
+      note.innerHTML = '<span>' + esc(T2('barRouteOn')) + '</span><a href="' + savedRouteHref() + '">' + esc(T2('barRouteGo')) + '</a>';
       try { window.dispatchEvent(new Event('ktb:favs')); } catch (e) {}
     });
   }

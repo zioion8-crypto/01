@@ -23,11 +23,11 @@
     : path.indexOf('/es/') === 0 ? 'es' : 'en';
   var surface = isOpenToday ? 'open_today' : 'near';
   var T = {
-    en: { btn: 'Save {n} open today to my list', excl: '{c} closed · {u} not confirmed — excluded', done: 'Saved {n} places to my list.', undo: 'Undo', view: 'View my list', already: 'Already in your list', free: 'Free · saved on this device only' },
-    ja: { btn: '今日営業中の{n}か所をマイリストに保存', excl: '休み{c}か所・未確認{u}か所は除外', done: '{n}か所をマイリストに保存しました。', undo: '取り消す', view: 'マイリストを見る', already: 'すでに保存済みです', free: '無料 · この端末にのみ保存' },
-    tw: { btn: '把今天營業中的{n}處存到我的清單', excl: '休息{c}處・未確認{u}處已排除', done: '已把{n}處存到我的清單。', undo: '復原', view: '查看我的清單', already: '已在你的清單中', free: '免費 · 只存在這台裝置' },
-    es: { btn: 'Guardar {n} lugares abiertos hoy en mi lista', excl: '{c} cerrados · {u} sin confirmar — excluidos', done: 'Guardados {n} lugares en mi lista.', undo: 'Deshacer', view: 'Ver mi lista', already: 'Ya está en tu lista', free: 'Gratis · solo en este dispositivo' },
-    cn: { btn: '把今天营业中的{n}处存到我的清单', excl: '休息{c}处・未确认{u}处已排除', done: '已把{n}处存到我的清单。', undo: '撤销', view: '查看我的清单', already: '已在你的清单中', free: '免费 · 只存在这台设备' }
+    en: { btn: 'Save {n} open today to my list', excl: '{c} closed · {n} notice · {u} not confirmed — excluded', done: 'Saved {n} places to my list.', undo: 'Undo', view: 'View my list', already: 'Already in your list', free: 'Free · saved on this device only' },
+    ja: { btn: '今日営業中の{n}か所をマイリストに保存', excl: '休み{c}か所・告知{n}か所・未確認{u}か所は除外', done: '{n}か所をマイリストに保存しました。', undo: '取り消す', view: 'マイリストを見る', already: 'すでに保存済みです', free: '無料 · この端末にのみ保存' },
+    tw: { btn: '把今天營業中的{n}處存到我的清單', excl: '休息{c}處・公告{n}處・未確認{u}處已排除', done: '已把{n}處存到我的清單。', undo: '復原', view: '查看我的清單', already: '已在你的清單中', free: '免費 · 只存在這台裝置' },
+    es: { btn: 'Guardar {n} lugares abiertos hoy en mi lista', excl: '{c} cerrados · {n} avisos · {u} sin confirmar — excluidos', done: 'Guardados {n} lugares en mi lista.', undo: 'Deshacer', view: 'Ver mi lista', already: 'Ya está en tu lista', free: 'Gratis · solo en este dispositivo' },
+    cn: { btn: '把今天营业中的{n}处存到我的清单', excl: '休息{c}处・公告{n}处・未确认{u}处已排除', done: '已把{n}处存到我的清单。', undo: '撤销', view: '查看我的清单', already: '已在你的清单中', free: '免费 · 只存在这台设备' }
   }[lang];
   var FAV = 'ktbhub.favs.v1';
   function favs() { try { var a = JSON.parse(localStorage.getItem(FAV) || '[]'); return Array.isArray(a) ? a.map(Number).filter(function (n) { return n > 0; }) : []; } catch (e) { return []; } }
@@ -44,7 +44,7 @@
     return out;
   }
 
-  function render(openNos, closedN, unknownN) {
+  function render(openNos, closedN, noticeN, unknownN) {
     if (!openNos.length) return;
     var host = document.querySelector('h1');
     if (!host || !host.parentNode) return;
@@ -62,7 +62,7 @@
     btn.textContent = fresh.length ? fill(T.btn, { n: openNos.length }) : T.already;
     btn.disabled = !fresh.length;
     if (!fresh.length) btn.style.opacity = '.55';
-    note.textContent = fill(T.excl, { c: closedN, u: unknownN }) + ' · ' + T.free;
+    note.textContent = fill(T.excl, { c: closedN, n: noticeN, u: unknownN }) + ' · ' + T.free;
     box.appendChild(btn); box.appendChild(note);
     host.parentNode.insertBefore(box, host.nextSibling);
 
@@ -78,7 +78,9 @@
       msg.style.cssText = 'margin:0 0 10px;font-size:15px;font-weight:700;color:#3d2c25';
       msg.textContent = fill(T.done, { n: added.length });
       var view = document.createElement('a');
-      view.href = (lang === 'en' ? '' : '/' + lang) + '/hub/nearby/#saved';
+      /* The saved list lives at /hub/nearby/ (en) and /hub/nearby/{ja,tw,es,cn}/;
+         ?saved=1 is what nearby.js reads to show only the saved places (2026-12-28). */
+      view.href = (lang === 'en' ? '/hub/nearby/' : '/hub/nearby/' + lang + '/') + '?saved=1';
       view.textContent = T.view;
       view.style.cssText = 'display:inline-block;margin-right:10px;padding:10px 16px;border-radius:10px;background:#ff6b4a;color:#fff;font-weight:700;text-decoration:none';
       var undo = document.createElement('button');
@@ -104,16 +106,17 @@
         if (!data || !data.spots) return;
         var scope = isOpenToday ? null : pageSpotNos();
         if (scope && !scope.length) return;
-        var open = [], closed = 0, unknown = 0;
+        var open = [], closed = 0, notice = 0, unknown = 0;
         var nos = scope || Object.keys(data.spots).map(Number);
         nos.forEach(function (n) {
           var s = data.spots[String(n)];
           if (!s) { unknown++; return; }
           if (s.status === 'open') open.push(n);
           else if (s.status === 'unknown') unknown++;
-          else closed++; /* closed_today + notice: excluded, never shown as open */
+          else if (s.status === 'notice') notice++; /* excluded from the bundle, but never counted as closed */
+          else closed++; /* closed_today: excluded, never shown as open */
         });
-        render(open, closed, unknown);
+        render(open, closed, notice, unknown);
       })
       .catch(function () { /* fail silent: judgment page must never break */ });
   }

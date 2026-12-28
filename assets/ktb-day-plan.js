@@ -269,6 +269,15 @@
     if (o) s = s.replace(/\{(\w+)\}/g, function (m, x) { return o[x] != null ? o[x] : m; });
     return s;
   }
+  /* 2026-12-28: the saved-list link follows the page language (it was always the
+     English /hub/nearby/?saved=1 on the ja/tw/es day-route pages). */
+  function savedNearbyHref() {
+    if (lang === 'ja') return '/hub/nearby/ja/?saved=1';
+    if (lang === 'tw') return '/hub/nearby/tw/?saved=1';
+    if (lang === 'es') return '/hub/nearby/es/?saved=1';
+    if (lang === 'cn') return 'https://cn.koreatravelbible.com/hub/nearby/cn/?saved=1';
+    return '/hub/nearby/?saved=1';
+  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
@@ -585,7 +594,7 @@
 
     if (!shown.length) {
       out.push('<p class="kdp-empty">' + esc(t('noSaved')) + '</p><p class="kdp-hint">' + esc(t('noSavedHint')) + '</p>' +
-        '<a class="kdp-cta ghost" href="/hub/nearby/?saved=1">' + esc(t('goNearby')) + '</a>');
+        '<a class="kdp-cta ghost" href="' + savedNearbyHref() + '">' + esc(t('goNearby')) + '</a>');
       if (paidSpots.length && !pass) out.push('<p class="kdp-note">🔒 ' + esc(t('passOnly', { n: paidSpots.length })) + '</p>');
       return out.join('');
     }
