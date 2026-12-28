@@ -642,6 +642,7 @@
       var h = ymdShift(iso, -k);
       if (!holidayOf(h)) continue;
       if (c.w.indexOf(dowOf(h)) === -1) continue;
+      if (c.nth && c.nth.indexOf(nthOf(h)) === -1) continue;
       var all = true;
       for (var j = 1; j < k; j++) { if (!holidayOf(ymdShift(iso, -j))) { all = false; break; } }
       return all;

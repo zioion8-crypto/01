@@ -2714,7 +2714,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                          'Wed 30: Jamae Guksu; National Museum and MMCA Seoul to 21:00; Jongmyo Culture Day. Thu 31: '
                          'no closure; Gwangalli countdown 23:50; N Seoul Tower cable car to 24:00. Fri 1 Jan: six '
                          'closed (#13·17·53·66·78·81); N Seoul Tower observatory closed from 1 Jan. Sun 3 Jan: six '
-                         'Sunday closers. Mon 4 Jan: #41·61·78 + Tongin lunchbox cafe.']],
+                         'Sunday closers. Mon 4 Jan: #41·61·78 + Tongin lunchbox cafe + #35 Seongsan Ilchulbong.']],
         'go_h': "Today's hours, and the week ahead",
         'go_lead': 'Tuesday 29 December: Gyeongbokgung, Jongmyo and Jagalchi Market close; the other 106 of the 109 '
                    'are open.',
@@ -2738,8 +2738,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 'and MMCA Seoul close (6); the Heuinyeoul info centre closes and the N Seoul Tower observatory '
                 'begins its closure to 31 March. Sunday 3 January: six Sunday closers (#1, #10, #39, #49, #53, '
                 '#102). Monday 4 January: Yukhoe Jamaejip, Deoksugung, Leeum and Tongin’s lunchbox cafe close; '
-                'Seongsan Ilchulbong’s Kakao listing shows a first-Monday closure (official confirmation pending — '
-                'the ledger does not list it yet).'],
+                'Seongsan Ilchulbong closes for its first-Monday day off (Visit Jeju official — the ledger lists it).'],
                ['Palace Tuesday: what closes and what is open',
                 'Gyeongbokgung and Jongmyo close every Tuesday; Deoksugung closes every Monday, so it is open today '
                 '09:00–21:00 (last entry 20:00). Jongmyo ordinary viewing days are weekends, public holidays and '
@@ -2760,7 +2759,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 'order 17:50) and closes Wednesday. Manjanggul 09:00–17:00 (first-Wednesday closure 6 January 2027), '
                 'Seongsan Ilchulbong 06:00–18:00, Del Mondo 06:00–24:00. Jeju has no weather advisory on land or at '
                 'sea. Jeju Airport has no airport warning, but ten flights are pre-cancelled today: eight Air Seoul '
-                'Gimpo flights (four departures, four arrivals) and two China Eastern Nanjing flights (HO1632 12:10 '
+                'Gimpo flights (four departures, four arrivals) and two Juneyao Air Nanjing flights (HO1632 12:10 '
                 'departure, HO1631 11:10 arrival).'],
                ['Where to check',
                 'The palace rule (royal.khs.go.kr), the Kakao place panel, the Jeju closure ledger, KMA special '
@@ -2788,7 +2787,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                  'Jagalchi Market’s fish centre (#22) closes today (fifth Tuesday). Taejongdae’s loop bus does not '
                  'run on Tuesdays; the park is open 05:00–24:00. The Gwangalli drone show has no show tonight (next '
                  '31 December 23:50). Jeju: no land or sea advisory; Jeju Airport has no airport warning but 10 '
-                 'pre-cancelled flights today (Air Seoul Gimpo 8, China Eastern Nanjing 2).']],
+                 'pre-cancelled flights today (Air Seoul Gimpo 8, Juneyao Air Nanjing 2).']],
         'faq': [['Is Jamae Guksu open today?',
                  'Yes. Jamae Guksu (#101) is open today, Tuesday 29 December, 09:00–18:00, with a break from 14:30 '
                  'to 16:10 and the last order at 17:50. It closes every Wednesday, so its next closure is Wednesday '
@@ -2835,7 +2834,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                          'チャメグクス（#101）が水曜定休。国立中央博物館とMMCAソウルは21:00まで。宗廟は文化がある日一般観覧日09:00〜17:30。曇り4/−4℃'],
                         ['ソウル天気', '本日のソウル：晴れ、04:40時点−5℃、最高3℃・最低−6℃、降水確率0%。日の出07:46、日の入り17:21'],
                         ['12/29（火）〜1/4（月）',
-                         '30日（水）：チャメグクス、国立中央博物館・MMCAソウル21:00、宗廟文化がある日。31日（木）：休みゼロ、広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00。1月1日（金）：6か所休み（#13·17·53·66·78·81）、Nソウルタワー展望台休館開始。1月3日（日）：6か所。1月4日（月）：#41·61·78＋通仁市場弁当カフェ。']],
+                         '30日（水）：チャメグクス、国立中央博物館・MMCAソウル21:00、宗廟文化がある日。31日（木）：休みゼロ、広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00。1月1日（金）：6か所休み（#13·17·53·66·78·81）、Nソウルタワー展望台休館開始。1月3日（日）：6か所。1月4日（月）：#41·61·78＋通仁市場弁当カフェ＋#35城山日出峰。']],
         'go_h': '今日の営業時間と今週の予定',
         'go_lead': '12月29日（火）：景福宮・宗廟・チャガルチ市場が休み。109か所のうち残り106か所は営業。',
         'go': [['本日12月29日（火）',
@@ -2845,15 +2844,14 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 'KST時点の気象庁特報現況（weather.go.kr、12月28日13:00発表）でソウル・仁川・京畿・釜山・済州に発効中の特報行はなく、予備特報もありません。江原8地域には12月28日21:00から寒波注意報（第12-347号）が発効中。江原東海岸・慶北に乾燥注意報、東海4海域に風浪注意報、鬱陵島・独島に強風注意報。済州は陸上・海上とも特報なし。'],
                ['今週の予定',
                 '12月30日（水）：チャメグクス（#101）が休み、国立中央博物館とMMCAソウルは21:00まで、宗廟は文化がある日一般観覧日（09:00〜17:30）。12月31日（木）：休みゼロ — '
-                '広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00まで、普信閣の除夜の鐘、宗廟は時間制観覧。2027年1月1日（金）：DDP・ザ・現代ソウル・真珠屋・国立中央博物館・リーウム・MMCAソウルが休み（6か所）、白浅灘案内センター休み、Nソウルタワー展望台は3月31日まで一時閉鎖開始。1月3日（日）：日曜定休6か所（#1·10·39·49·53·102）。1月4日（月）：ユクフェジャメジプ・徳寿宮・リーウム・通仁市場の弁当カフェが休み、城山日出峰はカカオ上で第1月曜休み表示（公式確認待ち '
-                '— 台帳未登録）。'],
+                '広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00まで、普信閣の除夜の鐘、宗廟は時間制観覧。2027年1月1日（金）：DDP・ザ・現代ソウル・真珠屋・国立中央博物館・リーウム・MMCAソウルが休み（6か所）、白浅灘案内センター休み、Nソウルタワー展望台は3月31日まで一時閉鎖開始。1月3日（日）：日曜定休6か所（#1·10·39·49·53·102）。1月4日（月）：ユクフェジャメジプ・徳寿宮・リーウム・通仁市場の弁当カフェが休み、城山日出峰は第1月曜定休（ビジット済州公式・台帳登録済み）。'],
                ['宮殿の火曜日：どこが休み、どこが開くか',
                 '景福宮と宗廟は毎週火曜定休、徳寿宮は毎週月曜定休のため、本日は09:00〜21:00（入場20:00まで）営業。宗廟の一般観覧日は週末・祝日・文化がある日（水曜）で、11〜1月は09:00〜17:30（入場16:30まで）。月・木・金は時間制の韓国語ツアー（09:20〜16:20、8回、各200人）。'],
                ['本日のソウル',
                 '火曜日の営業時間：国立中央博物館09:30〜17:30（入場17:00）、MMCAソウル10:00〜18:00（美術館公式。カカオ上位の一致は別施設で10:30〜18:30は使わない）、コーヒー韓薬房10:00〜22:00、Nソウルタワー10:00〜23:00（公式平日22:30）、ソウルスカイ10:30〜22:00、コエックス水族館10:00〜20:00（入場19:00）、DDP10:00〜20:00、ザ・現代ソウル10:30〜20:00（公式平日）、通仁市場07:00〜21:00（弁当カフェは本日11:00〜15:00）、光化門マーケット17:30〜22:00、ソウルライト光化門18:00〜23:00、清渓川ランタン18:00〜23:00。'],
                ['本日の釜山・済州',
                 'チャガルチ市場センタービルは本日休み（第5火曜）。太宗台は05:00〜24:00開園ですが、周回バスは火曜運休。広安里ドローンショーは本日の上映なし — '
-                '次回は12月31日23:50のカウントダウン。チャメグクスは09:00〜18:00（休憩14:30〜16:10、ラストオーダー17:50）で水曜定休。万丈窟09:00〜17:00（最初の水曜は2027年1月6日休）、城山日出峰06:00〜18:00、デルモンド06:00〜24:00。済州は陸上・海上とも気象特報なし。済州空港は空港特報なしですが、本日10便が事前欠航：エアソウル金浦線8便（出発4・到着4）、中国東方航空南京線2便（HO1632 '
+                '次回は12月31日23:50のカウントダウン。チャメグクスは09:00〜18:00（休憩14:30〜16:10、ラストオーダー17:50）で水曜定休。万丈窟09:00〜17:00（最初の水曜は2027年1月6日休）、城山日出峰06:00〜18:00、デルモンド06:00〜24:00。済州は陸上・海上とも気象特報なし。済州空港は空港特報なしですが、本日10便が事前欠航：エアソウル金浦線8便（出発4・到着4）、吉祥航空南京線2便（HO1632 '
                 '12:10発、HO1631 11:10着）。'],
                ['確認先',
                 '宮殿の観覧規則（royal.khs.go.kr）、カカオのプレースパネル、済州休館台帳、気象庁特報（weather.go.kr）、空港気象（amo.kma.go.kr）、済州空港の運航情報（airport.co.kr/jeju）— '
@@ -2867,7 +2865,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                  '景福宮と宗廟は火曜定休。徳寿宮は09:00〜21:00で再開。国立中央博物館09:30〜17:30（入場17:00）、MMCAソウル10:00〜18:00、コエックス水族館10:00〜20:00、コーヒー韓薬房10:00〜22:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、DDP10:00〜20:00、通仁市場は弁当カフェ（11:00〜15:00）とも営業。'],
                 ['明日（水曜）', 'チャメグクス（#101）が休み。国立中央博物館とMMCAソウルは21:00まで、宗廟は文化がある日一般観覧日09:00〜17:30（入場16:30）。ソウルは曇り4/−4℃。'],
                 ['済州・釜山',
-                 'チャガルチ市場センタービル（#22）は本日休み（第5火曜）。太宗台の周回バスは火曜運休、公園は05:00〜24:00開園。広安里ドローンショーは本日なし（次回12月31日23:50）。済州は陸上・海上とも特報なし。済州空港は空港特報なしですが本日10便が事前欠航（エアソウル金浦8、中国東方航空南京2）。']],
+                 'チャガルチ市場センタービル（#22）は本日休み（第5火曜）。太宗台の周回バスは火曜運休、公園は05:00〜24:00開園。広安里ドローンショーは本日なし（次回12月31日23:50）。済州は陸上・海上とも特報なし。済州空港は空港特報なしですが本日10便が事前欠航（エアソウル金浦8、吉祥航空南京2）。']],
         'faq': [['チャメグクスは今日開いていますか？',
                  'はい。チャメグクス（#101）は本日12月29日（火）09:00〜18:00営業（休憩14:30〜16:10、ラストオーダー17:50）。毎週水曜定休のため、次の休みは12月30日（水）です。'],
                 ['聖水の醸造所は今日開いていますか？', 'はい。ソウルブルワリー聖水は毎日12:00〜24:00営業で定休日はなく、休業告知も出ていません。'],
@@ -2907,7 +2905,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                         ['明天 12/30（三）', '姊妹麵條（#101）休；國立中央博物館與首爾館至21:00；宗廟文化日一般觀覽09:00〜17:30。多雲4/−4°C'],
                         ['首爾天氣', '今日首爾：晴，04:40 −5°C，高3°C、低−6°C，降水機率0%；日出07:46，日落17:21'],
                         ['12/29（二）至 1/4（一）',
-                         '30日（三）：姊妹麵條；博物館・首爾館21:00；宗廟文化日。31日（四）：無休；廣安里倒數23:50；N首爾塔纜車24:00。1月1日（五）：6處休（#13·17·53·66·78·81）；N首爾塔觀景台休館開始。1月3日（日）：6處。1月4日（一）：#41·61·78＋通仁市場便當咖啡館。']],
+                         '30日（三）：姊妹麵條；博物館・首爾館21:00；宗廟文化日。31日（四）：無休；廣安里倒數23:50；N首爾塔纜車24:00。1月1日（五）：6處休（#13·17·53·66·78·81）；N首爾塔觀景台休館開始。1月3日（日）：6處。1月4日（一）：#41·61·78＋通仁市場便當咖啡館＋#35城山日出峰。']],
         'go_h': '今日營業時間與本週預定',
         'go_lead': '12月29日（二）：景福宮、宗廟、札嘎其市場休；109處中其餘106處開放。',
         'go': [['今日 12月29日（二）',
@@ -2918,8 +2916,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 '氣象廳特報現況（weather.go.kr，12月28日13:00發布）首爾、仁川、京畿、釜山、濟州均無生效特報，亦無預備特報。江原8地區自12月28日21:00起寒流注意報（第12-347號）；江原東海岸・慶北乾燥注意報；東海4海域風浪注意報；鬱陵島・獨島強風注意報。濟州陸上・海上均無特報。'],
                ['本週預定',
                 '12月30日（三）：姊妹麵條（#101）休；國立中央博物館與首爾館至21:00；宗廟文化日一般觀覽（09:00〜17:30）。12月31日（四）：無休 — '
-                '廣安里倒數23:50、N首爾塔纜車至24:00、普信閣跨年鐘、宗廟限時導覽。2027年1月1日（五）：DDP、現代百貨首爾、真珠屋、國立中央博物館、Leeum、首爾館休（6處）；白淺灘遊客中心休；N首爾塔觀景台休至3月31日。1月3日（日）：週日休6處（#1·10·39·49·53·102）。1月4日（一）：肉膾姊妹店、德壽宮、Leeum、通仁市場便當咖啡館休；城山日出峰在 '
-                'Kakao 顯示第1個週一休（官方確認待 — 名冊未登錄）。'],
+                '廣安里倒數23:50、N首爾塔纜車至24:00、普信閣跨年鐘、宗廟限時導覽。2027年1月1日（五）：DDP、現代百貨首爾、真珠屋、國立中央博物館、Leeum、首爾館休（6處）；白淺灘遊客中心休；N首爾塔觀景台休至3月31日。1月3日（日）：週日休6處（#1·10·39·49·53·102）。1月4日（一）：肉膾姊妹店、德壽宮、Leeum、通仁市場便當咖啡館休；城山日出峰第1個週一公休（Visit Jeju 官方確認・名冊已登錄）。'],
                ['宮殿的週二：哪些休、哪些開',
                 '景福宮與宗廟每週二休；德壽宮每週一休，故今日09:00〜21:00（入場至20:00）開放。宗廟一般觀覽日為週末、公休日與文化日（週三），11〜1月為09:00〜17:30（入場至16:30）；週一、四、五為韓語限時導覽（09:20〜16:20，8場，每場200人）。'],
                ['今日首爾',
@@ -2929,7 +2926,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                ['今日釜山・濟州',
                 '札嘎其市場水產中心今日休（第5個週二）；太宗臺公園05:00〜24:00開放，但循環巴士週二停駛。廣安里無人機秀今晚無演出 — '
                 '下一次為12月31日23:50倒數。姊妹麵條09:00〜18:00（休息14:30〜16:10，最後點餐17:50），週三休。萬丈窟09:00〜17:00（首個週三2027年1月6日休）、城山日出峰06:00〜18:00、Del '
-                'Mondo 06:00〜24:00。濟州陸上・海上均無氣象特報。濟州機場無機場特報，但今日10航班預先取消：易斯達航空金浦8班（出發4、抵達4）、中國東方航空南京2班（HO1632 '
+                'Mondo 06:00〜24:00。濟州陸上・海上均無氣象特報。濟州機場無機場特報，但今日10航班預先取消：易斯達航空金浦8班（出發4、抵達4）、吉祥航空南京2班（HO1632 '
                 '12:10出發、HO1631 11:10抵達）。'],
                ['查證來源',
                 '宮殿觀覽規則（royal.khs.go.kr）、Kakao '
@@ -2946,7 +2943,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                  '10:00〜20:00；通仁市場與便當咖啡館（11:00〜15:00）開放。'],
                 ['明天（週三）', '姊妹麵條（#101）休。國立中央博物館與首爾館至21:00；宗廟文化日一般觀覽09:00〜17:30（入場至16:30）。首爾多雲4/−4°C。'],
                 ['濟州・釜山',
-                 '札嘎其市場水產中心（#22）今日休（第5個週二）。太宗臺循環巴士週二停駛，公園05:00〜24:00開放。廣安里無人機秀今晚無（下次12月31日23:50）。濟州陸上・海上無特報；濟州機場無機場特報，今日10航班預先取消（易斯達金浦8、東方航空南京2）。']],
+                 '札嘎其市場水產中心（#22）今日休（第5個週二）。太宗臺循環巴士週二停駛，公園05:00〜24:00開放。廣安里無人機秀今晚無（下次12月31日23:50）。濟州陸上・海上無特報；濟州機場無機場特報，今日10航班預先取消（易斯達金浦8、吉祥航空南京2）。']],
         'faq': [['姊妹麵條今天有開嗎？', '有。姊妹麵條（#101）今日12月29日（二）09:00〜18:00營業（休息14:30〜16:10，最後點餐17:50）。每週三休，下次公休為12月30日（三）。'],
                 ['聖水釀酒廠今天有開嗎？', '有。Seoul Brewery 聖水每日12:00〜24:00營業、無定休日，目前也沒有休業公告。'],
                 ['韓亞的變動，今天要注意什麼？', '今天沒有變化：OZ 改 KE 已於12月18日14:00完成，獎勵機票、升等、Cash & Miles 與 e 券照常發行，OZ 班號即大韓航空 KE 班號。'],
@@ -2983,7 +2980,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                         ['明天 12/30（三）', '姊妹面条（#101）休；国立中央博物馆与首尔馆至21:00；宗庙文化日一般观览09:00〜17:30。多云4/−4°C'],
                         ['首尔天气', '今日首尔：晴，04:40 −5°C，高3°C、低−6°C，降水概率0%；日出07:46，日落17:21'],
                         ['12/29（二）至 1/4（一）',
-                         '30日（三）：姊妹面条；博物馆・首尔馆21:00；宗庙文化日。31日（四）：无休；广安里倒计时23:50；N首尔塔缆车24:00。1月1日（五）：6处休（#13·17·53·66·78·81）；N首尔塔观景台休馆开始。1月3日（日）：6处。1月4日（一）：#41·61·78＋通仁市场便当咖啡馆。']],
+                         '30日（三）：姊妹面条；博物馆・首尔馆21:00；宗庙文化日。31日（四）：无休；广安里倒计时23:50；N首尔塔缆车24:00。1月1日（五）：6处休（#13·17·53·66·78·81）；N首尔塔观景台休馆开始。1月3日（日）：6处。1月4日（一）：#41·61·78＋通仁市场便当咖啡馆＋#35城山日出峰。']],
         'go_h': '今日营业时间与本周预定',
         'go_lead': '12月29日（周二）：景福宫、宗庙、扎嘎其市场休；109处中其余106处开放。',
         'go': [['今日 12月29日（周二）',
@@ -2994,8 +2991,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 '气象厅特报现况（weather.go.kr，12月28日13:00发布）首尔、仁川、京畿、釜山、济州均无生效特报，亦无预备特报。江原8地区自12月28日21:00起寒潮注意报（第12-347号）；江原东海岸・庆北干燥注意报；东海4海域风浪注意报；郁陵岛・独岛强风注意报。济州陆上・海上均无特报。'],
                ['本周预定',
                 '12月30日（周三）：姊妹面条（#101）休；国立中央博物馆与首尔馆至21:00；宗庙文化日一般观览（09:00〜17:30）。12月31日（周四）：无休 — '
-                '广安里倒计时23:50、N首尔塔缆车至24:00、普信阁跨年钟、宗庙限时导览。2027年1月1日（周五）：DDP、现代百货首尔、真珠屋、国立中央博物馆、Leeum、首尔馆休（6处）；白浅滩游客中心休；N首尔塔观景台休至3月31日。1月3日（周日）：周日休6处（#1·10·39·49·53·102）。1月4日（周一）：肉脍姊妹家、德寿宫、Leeum、通仁市场便当咖啡馆休；城山日出峰在 '
-                'Kakao 显示第1个周一休（官方确认待 — 名册未登记）。'],
+                '广安里倒计时23:50、N首尔塔缆车至24:00、普信阁跨年钟、宗庙限时导览。2027年1月1日（周五）：DDP、现代百货首尔、真珠屋、国立中央博物馆、Leeum、首尔馆休（6处）；白浅滩游客中心休；N首尔塔观景台休至3月31日。1月3日（周日）：周日休6处（#1·10·39·49·53·102）。1月4日（周一）：肉脍姊妹家、德寿宫、Leeum、通仁市场便当咖啡馆休；城山日出峰第1个周一公休（Visit Jeju 官方确认・名册已登记）。'],
                ['宫殿的周二：哪些休、哪些开',
                 '景福宫与宗庙每周二休；德寿宫每周一休，故今日09:00〜21:00（入场至20:00）开放。宗庙一般观览日为周末、公休日与文化日（周三），11〜1月为09:00〜17:30（入场至16:30）；周一、四、五为韩语限时导览（09:20〜16:20，8场，每场200人）。'],
                ['今日首尔',
@@ -3005,7 +3001,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                ['今日釜山・济州',
                 '扎嘎其市场水产中心今日休（第5个周二）；太宗台公园05:00〜24:00开放，但循环巴士周二停驶。广安里无人机秀今晚无演出 — '
                 '下一次为12月31日23:50倒计时。姊妹面条09:00〜18:00（休息14:30〜16:10，最后点餐17:50），周三休。万丈窟09:00〜17:00（首个周三2027年1月6日休）、城山日出峰06:00〜18:00、Del '
-                'Mondo 06:00〜24:00。济州陆上・海上均无气象特报。济州机场无机场特报，但今日10航班预先取消：易斯达航空金浦8班（出发4、到达4）、中国东方航空南京2班（HO1632 '
+                'Mondo 06:00〜24:00。济州陆上・海上均无气象特报。济州机场无机场特报，但今日10航班预先取消：易斯达航空金浦8班（出发4、到达4）、吉祥航空南京2班（HO1632 '
                 '12:10出发、HO1631 11:10到达）。'],
                ['查证来源',
                 '宫殿观览规则（royal.khs.go.kr）、Kakao '
@@ -3022,7 +3018,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                  '10:00〜20:00；通仁市场与便当咖啡馆（11:00〜15:00）开放。'],
                 ['明天（周三）', '姊妹面条（#101）休。国立中央博物馆与首尔馆至21:00；宗庙文化日一般观览09:00〜17:30（入场至16:30）。首尔多云4/−4°C。'],
                 ['济州・釜山',
-                 '扎嘎其市场水产中心（#22）今日休（第5个周二）。太宗台循环巴士周二停驶，公园05:00〜24:00开放。广安里无人机秀今晚无（下次12月31日23:50）。济州陆上・海上无特报；济州机场无机场特报，今日10航班预先取消（易斯达金浦8、东方航空南京2）。']],
+                 '扎嘎其市场水产中心（#22）今日休（第5个周二）。太宗台循环巴士周二停驶，公园05:00〜24:00开放。广安里无人机秀今晚无（下次12月31日23:50）。济州陆上・海上无特报；济州机场无机场特报，今日10航班预先取消（易斯达金浦8、吉祥航空南京2）。']],
         'faq': [['姊妹面条今天有开吗？',
                  '有。姊妹面条（#101）今日12月29日（周二）09:00〜18:00营业（休息14:30〜16:10，最后点餐17:50）。每周三休，下次公休为12月30日（周三）。'],
                 ['圣水酿酒厂今天有开吗？', '有。Seoul Brewery 圣水每日12:00〜24:00营业、无定休日，目前也没有休业公告。'],
@@ -3092,7 +3088,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                          'Cultura. Jue 31: sin cierres; cuenta atrás de Gwangalli 23:50; teleférico de N Seoul Tower '
                          'hasta las 24:00. Vie 1 ene: seis cerrados (#13·17·53·66·78·81); mirador de N Seoul Tower '
                          'cerrado desde el 1 de enero. Dom 3 ene: seis cierres de domingo. Lun 4 ene: #41·61·78 + '
-                         'cafetería de Tongin.']],
+                         'cafetería de Tongin + #35 Seongsan Ilchulbong.']],
         'go_h': 'Horario de hoy y la semana que viene',
         'go_lead': 'Martes 29 de diciembre: cierran Gyeongbokgung, Jongmyo y el mercado Jagalchi; los otros 106 de '
                    'los 109 están abiertos.',
@@ -3116,9 +3112,8 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 'cierran DDP, The Hyundai Seoul, Jinju-jip, el Museo Nacional, Leeum y el MMCA Seúl (6); cierra el '
                 'centro de información de Heuinyeoul y el mirador de N Seoul Tower inicia su cierre hasta el 31 de '
                 'marzo. Domingo 3 de enero: seis cierres de domingo (#1, #10, #39, #49, #53, #102). Lunes 4 de '
-                'enero: cierran Yukhoe Jamaejip, Deoksugung, Leeum y la cafetería de Tongin; el perfil de Kakao de '
-                'Seongsan Ilchulbong muestra cierre el primer lunes (pendiente de confirmación oficial — aún no está '
-                'en el registro).'],
+                'enero: cierran Yukhoe Jamaejip, Deoksugung, Leeum y la cafetería de Tongin; Seongsan Ilchulbong cierra '
+                'el primer lunes (oficial de Visit Jeju — ya está en el registro).'],
                ['Martes de palacio: qué cierra y qué abre',
                 'Gyeongbokgung y Jongmyo cierran todos los martes; Deoksugung cierra todos los lunes, así que hoy '
                 'abre 09:00–21:00 (última entrada 20:00). Los días de visita general de Jongmyo son fines de semana, '
@@ -3141,7 +3136,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 '09:00–17:00 (cierra el primer miércoles, 6 de enero de 2027), Seongsan Ilchulbong 06:00–18:00, Del '
                 'Mondo 06:00–24:00. Jeju no tiene aviso de tiempo ni en tierra ni en el mar. El aeropuerto de Jeju '
                 'no tiene aviso aeronáutico, pero hoy hay diez vuelos precancelados: ocho de Air Seoul a Gimpo '
-                '(cuatro salidas, cuatro llegadas) y dos de China Eastern a Nankín (HO1632 salida 12:10, HO1631 '
+                '(cuatro salidas, cuatro llegadas) y dos de Juneyao Air a Nankín (HO1632 salida 12:10, HO1631 '
                 'llegada 11:10).'],
                ['Dónde comprobar',
                 'La regla de los palacios (royal.khs.go.kr), el panel de Kakao, el registro de cierres de Jeju, los '
@@ -3170,7 +3165,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                  'El centro de pescado del mercado Jagalchi (#22) cierra hoy (quinto martes). El autobús circular de '
                  'Taejongdae no funciona los martes; el parque abre 05:00–24:00. El dron de Gwangalli no vuela hoy '
                  '(próximo 31 de diciembre 23:50). Jeju: sin aviso en tierra ni en el mar; el aeropuerto de Jeju no '
-                 'tiene aviso aeronáutico pero hoy hay 10 vuelos precancelados (Air Seoul Gimpo 8, China Eastern '
+                 'tiene aviso aeronáutico pero hoy hay 10 vuelos precancelados (Air Seoul Gimpo 8, Juneyao Air '
                  'Nankín 2).']],
         'faq': [['¿Jamae Guksu está abierto hoy?',
                  'Sí. Jamae Guksu (#101) abre hoy, martes 29 de diciembre, 09:00–18:00, con descanso de 14:30 a '
@@ -3344,7 +3339,7 @@ for _lang, _row in BELL_SRC.items():
 # The KMA warning table (issued 13:00 on 28 Dec, in effect 21:00) has no advisory row for
 # Seoul, Incheon, Gyeonggi, Busan or Jeju — a cold-wave advisory only for 8 Gangwon districts;
 # Jeju land and sea clear. Jeju Airport observed 03:00 (no airport warning), 10 pre-cancelled
-# flights today (8 Air Seoul Gimpo, 2 China Eastern Nanjing). ICN/PUS carry links only (2 h TTL).
+# flights today (8 Air Seoul Gimpo, 2 Juneyao Air Nanjing). ICN/PUS carry links only (2 h TTL).
 JEJU_NOTICES = {}
 JEJU_SRC = {}
 METRO_NOTICES = {'en': ['Capital area: no weather advisory — cold-wave advisory only for Gangwon (KMA 13:00, 28 Dec); Jeju clear on '
@@ -3436,7 +3431,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           'Airports Corporation): ten flights pre-cancelled — domestic departures 4 (RS6306 08:05, RS6408 11:45, '
           'RS6356 16:05, RS6502 20:40, Air Seoul to Gimpo), domestic arrivals 4 (RS6347 07:15, RS6407 11:15, RS6419 '
           '14:55, RS6439 19:55), international departures 1 (HO1632 12:10 Nanjing), international arrivals 1 (HO1631 '
-          '11:10 Nanjing, China Eastern).'],
+          '11:10 Nanjing, Juneyao Air).'],
          ['Incheon (ICN) and Gimhae (PUS)',
           'No delay or cancellation count is quoted without a live reading two hours old or less — check the '
           'official boards: Incheon at airport.kr, Gimhae at airport.co.kr.'],
@@ -3447,21 +3442,21 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
         [['済州（CJU）— 03:00 KST',
           'くもり、8.6℃（体感6.5℃）、北西7ノット、視程10km以上、雲底4,000フィート。空港特報なし（ウインドシア・強風特報は28日に終了）。本日の運航計画（韓国空港公社）：10便が事前欠航 — '
           '国内線出発4（RS6306 08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40、エアソウル金浦行き）、国内線到着4（RS6347 07:15、RS6407 '
-          '11:15、RS6419 14:55、RS6439 19:55）、国際線出発1（HO1632 12:10 南京）、国際線到着1（HO1631 11:10 南京、中国東方航空）。'],
+          '11:15、RS6419 14:55、RS6439 19:55）、国際線出発1（HO1632 12:10 南京）、国際線到着1（HO1631 11:10 南京、吉祥航空）。'],
          ['仁川（ICN）・金海（PUS）', '2時間以内の最新値がない限り遅延・欠航便数は記しません — 各空港の公式ボード（仁川：airport.kr、金海：airport.co.kr）で確認してください。'],
          ['ソウル・仁川・京畿', 'ソウル・仁川・京畿に気象特報はありません（寒波注意報は江原8地域のみ）。ソウル：晴れ、04:40時点−5℃、最高3℃・最低−6℃。']]],
  'tw': ['機場運航狀況 — 仁川（ICN）、金海（PUS）、濟州（CJU）：濟州 03:00 KST 觀測，無機場特報；今日10航班預先取消（國內8、國際2）',
         [['濟州（CJU）— 03:00 KST',
           '多雲、8.6°C（體感6.5°C）、西北風7節、能見度10公里以上、雲底4,000英尺。無機場特報（風切與強風特報已於28日結束）。本日運航計畫（韓國機場公社）：10航班預先取消 — 國內線出發4（RS6306 '
           '08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40，易斯達金浦）、國內線抵達4（RS6347 07:15、RS6407 11:15、RS6419 14:55、RS6439 '
-          '19:55）、國際線出發1（HO1632 12:10 南京）、國際線抵達1（HO1631 11:10 南京，中國東方航空）。'],
+          '19:55）、國際線出發1（HO1632 12:10 南京）、國際線抵達1（HO1631 11:10 南京，吉祥航空）。'],
          ['仁川（ICN）與金海（PUS）', '沒有兩小時內的最新實測就不列延誤・取消班次數 — 請查各機場官方看板（仁川：airport.kr，金海：airport.co.kr）。'],
          ['首爾・仁川・京畿', '首爾・仁川・京畿無氣象特報（寒流注意報僅江原8地區）。首爾：晴，04:40 −5°C，高3°C、低−6°C。']]],
  'cn': ['机场运航状况 — 仁川（ICN）、金海（PUS）、济州（CJU）：济州 03:00 KST 观测，无机场特报；今日10航班预先取消（国内8、国际2）',
         [['济州（CJU）— 03:00 KST',
           '多云、8.6°C（体感6.5°C）、西北风7节、能见度10公里以上、云底4,000英尺。无机场特报（风切与强风特报已于28日结束）。本日运航计划（韩国机场公社）：10航班预先取消 — 国内线出发4（RS6306 '
           '08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40，易斯达金浦）、国内线到达4（RS6347 07:15、RS6407 11:15、RS6419 14:55、RS6439 '
-          '19:55）、国际线出发1（HO1632 12:10 南京）、国际线到达1（HO1631 11:10 南京，中国东方航空）。'],
+          '19:55）、国际线出发1（HO1632 12:10 南京）、国际线到达1（HO1631 11:10 南京，吉祥航空）。'],
          ['仁川（ICN）与金海（PUS）', '没有两小时内的最新实测就不列延误・取消班次数 — 请查各机场官方看板（仁川：airport.kr，金海：airport.co.kr）。'],
          ['首尔・仁川・京畿', '首尔・仁川・京畿无气象特报（寒潮注意报仅江原8地区）。首尔：晴，04:40 −5°C，高3°C、低−6°C。']]],
  'es': ['Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): observación de Jeju 03:00 KST, sin '
@@ -3472,7 +3467,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           'de diciembre). Plan de hoy (Korea Airports Corporation): diez vuelos precancelados — salidas nacionales 4 '
           '(RS6306 08:05, RS6408 11:45, RS6356 16:05, RS6502 20:40, Air Seoul a Gimpo), llegadas nacionales 4 '
           '(RS6347 07:15, RS6407 11:15, RS6419 14:55, RS6439 19:55), salidas internacionales 1 (HO1632 12:10 '
-          'Nankín), llegadas internacionales 1 (HO1631 11:10 Nankín, China Eastern).'],
+          'Nankín), llegadas internacionales 1 (HO1631 11:10 Nankín, Juneyao Air).'],
          ['Incheon (ICN) y Gimhae (PUS)',
           'No se cita ningún recuento de retrasos o cancelaciones sin una lectura en vivo de dos horas o menos — '
           'consulta los paneles oficiales: Incheon en airport.kr, Gimhae en airport.co.kr.'],

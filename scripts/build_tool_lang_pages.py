@@ -87,9 +87,9 @@ H1 = {
         "es": "Del aeropuerto de Incheon a tu hotel: lo que cuesta de verdad",
     },
     "arrival-checklist": {
-        "ja": "2026–2027 韓国 入国チェックリスト",
-        "tw": "2026–2027 韓國入境檢查清單",
-        "es": "Lista de llegada a Corea 2026–2027",
+        "ja": "2027 韓国 入国チェックリスト",
+        "tw": "2027 韓國入境檢查清單",
+        "es": "Lista de llegada a Corea 2027",
     },
     "booking-app-check": {
         "ja": "韓国のレストラン予約、韓国の電話番号なしで使えるアプリはどれ？",

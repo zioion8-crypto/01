@@ -1121,6 +1121,7 @@
       var h = shiftDay(d, -k);
       if (!holidayOf(ymd(h))) continue;
       if (c.w.indexOf(h.getDay()) === -1) continue;
+      if (c.nth && c.nth.indexOf(nthOfMonth(h)) === -1) continue;
       var all = true;
       for (var j = 1; j < k; j++) { if (!holidayOf(ymd(shiftDay(d, -j)))) { all = false; break; } }
       return all;
