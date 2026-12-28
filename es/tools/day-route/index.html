@@ -17,11 +17,11 @@
 <title>Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro</title>
 <meta name="description" content="Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta.">
 <!-- KTB icons: Seori, the Korea Travel Bible mascot (favicon / Apple touch / PWA) -->
-<link rel="icon" href="../../favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="../../icons/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="../../icons/favicon-16x16.png">
-<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
-<link rel="manifest" href="../../manifest.json">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=20261228a">
 <link rel="canonical" href="https://koreatravelbible.com/es/tools/day-route/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/day-route/">
@@ -40,7 +40,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro">
 <meta name="twitter:description" content="Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta.">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro", "url": "https://koreatravelbible.com/es/tools/day-route/", "description": "Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta.", "applicationCategory": "TravelApplication", "operatingSystem": "Any (web browser)", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["18 Seoul areas, 2–5 picked at a time, ordered by distance", "Subway line, stop count and minutes for every hop, with the transfer station", "The 01A, 01B, 402, 405, 401 and 143 buses where they actually stop", "One verified place at each stop, with hours, price and both map links", "Rain plan and a T-money checklist", "The way back to the hotel area with the last-train warning", "A shareable link that restores the same route", "English, Japanese, Chinese (traditional and simplified) and Spanish"], "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}, "dateModified": "2026-12-27"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro", "url": "https://koreatravelbible.com/es/tools/day-route/", "description": "Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta.", "applicationCategory": "TravelApplication", "operatingSystem": "Any (web browser)", "inLanguage": "es", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["18 Seoul areas, 2–5 picked at a time, ordered by distance", "Subway line, stop count and minutes for every hop, with the transfer station", "The 01A, 01B, 402, 405, 401 and 143 buses where they actually stop", "One verified place at each stop, with hours, price and both map links", "Rain plan and a T-money checklist", "The way back to the hotel area with the last-train warning", "A shareable link that restores the same route", "English, Japanese, Chinese (traditional and simplified) and Spanish"], "publisher": {"@type": "Organization", "name": "Korea Travel Bible"}, "dateModified": "2026-12-28"}</script>
 <style>
 :root{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167;--sage:#f2f7f3;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
@@ -345,8 +345,8 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
   </section>
 </main>
 
-<script src="route-data.js?v=20261228a"></script>
-<script src="route-cards.js?v=20261228a"></script>
+<script src="/tools/day-route/route-data.js?v=20261228a"></script>
+<script src="/tools/day-route/route-cards.js?v=20261228a"></script>
 <script>
 (function(){
 "use strict";
@@ -1571,7 +1571,7 @@ function boot(){
   if (/[?&]mode=saved(?:&|$)/.test(location.search)) {
     var pf = $('#dayPlanFold'); if (pf) pf.open = true;
   }
-  fetch('../../hub/data/spots.json?v=' + (D.v || '1'))
+  fetch('/hub/data/spots.json?v=' + (D.v || '1'))
     .then(function(r){ return r.json(); })
     .then(function(d){
       if (!d || !d.spots) return;
@@ -1609,7 +1609,7 @@ else repaintBottom();
 <script src="/assets/ktb-pdf-track.js?v=20261228a" defer></script>
 <script src="/assets/ktb-pass-config.js?v=20261228a" defer></script>
 <script src="/assets/ktb-tool-pass-cta.js?v=20261228a" defer></script>
-<script src="/assets/ktb-day-plan.js?v=20261228a" defer></script>
+<script src="/assets/ktb-day-plan.js?v=20261228b" defer></script>
 <script src="/assets/ktb-ds.js?v=20261228a" defer></script>
 <script src="/assets/ktb-tabbar.js?v=20261228a" defer></script>
 
@@ -1661,5 +1661,5 @@ else repaintBottom();
      between ?lang= and navigator.language — so a reader who came from /ja/ still
      lands on Japanese, and a first visit still follows the browser. -->
 <script src="/assets/ktb-lang-link.js?v=20261228a" defer></script>
-<script src="/assets/ktb-install.js?v=20261228a" defer></script><script src="/assets/ktb-route-share.js?v=20261228b" defer></script><section class="ktb-checked" data-838="1"><p>Comprobado 2026-12-27 KST</p><p>Fuentes</p><ul><li><a href="https://royal.khs.go.kr/ROYAL/contents/R702000000.do/" rel="nofollow noopener">Royal Palaces and Tombs Center (royal.khs.go.kr)</a> — 2026-12-27</li></ul></section></body>
+<script src="/assets/ktb-install.js?v=20261228a" defer></script><script src="/assets/ktb-route-share.js?v=20261228b" defer></script><section class="ktb-checked" data-838="1"><p>Comprobado 2026-12-28 KST</p><p>Fuentes</p><ul><li><a href="https://royal.khs.go.kr/ROYAL/contents/R702000000.do/" rel="nofollow noopener">Royal Palaces and Tombs Center (royal.khs.go.kr)</a> — 2026-12-28</li></ul></section></body>
 </html>

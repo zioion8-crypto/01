@@ -4,7 +4,7 @@
     "built": "2026-12-09",
     "source": "All-season: global/strategy/expert-intersection/courses_v6_mixed.csv (stops verified 2026-11-20/24) + hub/data/spots.json. Winter: 해피 winter regional research 2026-12-01 (CN/JA/EN), cross-checked against the 109-spot master list. Four card facts corrected 2026-12-09 after the Hark cross-audit (Jongmyo November–January hours, Onion Anguk weekend hours, Euljiro nogari alley street seating/hours, LOCAL_PICK source counts removed).",
     "rule": "GUIDE_CONSENSUS = the place is named by 2+ sources in that market and passed a Korean local check. LOCAL_PICK = a place Koreans go that the market sources do not list; it never gets a 'N sources' number.",
-    "renewal": "Seasonal. Picks are renewed once a quarter (Mar / Jun / Sep / Dec). Between renewals only hours / closed-day changes on the 109 places are re-checked daily.",
+    "renewal": "Seasonal. Picks are renewed once a quarter (Mar / Jun / Sep / Dec). Between renewals only hours / closed-day changes at the 105 daily-checked places (the other 4 checked weekly) are re-checked daily.",
     "renewalNext": "2027-03",
     "winterScope": "Winter picks run 2026-12-01 – 2027-02-28 and are replaced at the 2027-03 renewal.",
     "winterExcluded": "Three winter sets were dropped before publishing because the winter evidence was not specific to that market: the Myeongdong set (no winter-specific source), the Gangneung set (Korean Tourism Organization page in Japanese, not Japanese press) and the Hwagyesa set (the English guide's temple-stay example is another temple).",
@@ -528,7 +528,7 @@
         "legend": "🔥 Seoul local pick ＝ a place Koreans go that the English guides do not list, so it carries no source count.",
         "showAll": "Show {n} more",
         "showLess": "Show less",
-        "foot": "Hours and closed days were checked on 2026-11-20/24 and are re-checked daily. The list changes once a season (Mar · Jun · Sep · Dec).",
+        "foot": "Hours and closed days were checked on 2026-11-20/24 and are re-checked daily at the 105 daily-checked places (the other 4 weekly). The list changes once a season (Mar · Jun · Sep · Dec).",
         "localSrc": "109-place field check (2026-12-01)",
         "commSrc": "Tara O'Reilly ／ Away to the City",
         "picks": [

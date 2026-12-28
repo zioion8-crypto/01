@@ -210,13 +210,14 @@ def lock_language(page: str, slug: str, lang: str) -> str:
 # 838 P0-3/P0-4: per-tool fact-check date (the day its facts were last
 # actually re-read against the operator; never bump without re-reading) and
 # official sources for the pages that had none.  Sources were fetched and
-# returned HTTP 200 on 2026-12-27; subway/transit/day-route therefore carry
-# that date, the rest keep the date already stated in their body copy.
+# returned HTTP 200 on 2026-12-27; subway/transit carry that date.  day-route
+# follows the daily 105-place check date (2026-12-28, 105 checked daily + 4
+# checked weekly, 109 total); the rest keep the date stated in their body copy.
 CHECKED = {
     "airport-transfer": "2026-12-09",
     "arrival-checklist": "2026-12-17",
     "booking-app-check": "2026-12-09",
-    "day-route": "2026-12-27",
+    "day-route": "2026-12-28",
     "locker-fit": "2026-12-27",
     "night-arrival": "2026-12-09",
     "order-card": "2026-12-23",

@@ -282,7 +282,7 @@
   }
   function load() {
     var v = (window.KTB_ROUTE && window.KTB_ROUTE.v) || '1';
-    var a = fetch('../../hub/data/spots.json?v=' + v).then(function (r) { return r.json(); });
+    var a = fetch('/hub/data/spots.json?v=' + v).then(function (r) { return r.json(); });
     /* 2026-12-14: the split public file (9 full + 100 area-only) is no longer read.
        Every place is free, so the route builder uses the one index for all 109. */
     var b = Promise.resolve(null);
@@ -300,7 +300,7 @@
       paint();
     }).catch(function () { ready = true; paint(); });
     /* #101393·#101413: the same Apple Weather block the home banner draws, per city */
-    fetch('../../hub/data/today-alerts.json?d=' + kstToday())
+    fetch('/hub/data/today-alerts.json?d=' + kstToday())
       .then(function (r) { return r.json(); })
       .then(function (d) { WX = (d && d.weather) || null; paint(); })
       .catch(function () {});
