@@ -1,6 +1,7 @@
 /* KTB 767 P1+내앱저장 A안 — 동선·구매·도구 공유(#r=1.) + 원클릭 복제 + 패키지 배지 (2026-12-20 회장님 승인)
    100% 무료·무가입·서버 전송 없음. 해시는 서버로 가지 않는다.
-   기존 ?spots= 링크와 day_route_share 이벤트는 그대로 둔다(하위호환). */
+   기존 ?spots= 링크와 day_route_share 이벤트는 그대로 둔다(하위호환).
+   798 2단계(2026-12-28): 동행자 수정·재전송(fork) + 동선 카드 PNG(1080x1350/1080x1920, 5개 언어). */
 (function () {
   'use strict';
   var FAV='ktbhub.favs.v1',PLAN='ktb.dayPlan.v1',KIT='ktb.routeKit.v1',UNDO='ktb.routeKit.undo.v1',BUY='ktb.myapp.buy.v1',TOOLS='ktb.tools.recent.v1';
@@ -33,9 +34,62 @@
     order: ['Order card', toolBase + '/tools/order-card/'],
     night: ['Night arrival', '/tools/night-arrival/'], rain: ['Rain plan', toolBase + '/tools/day-route/?rain=1']
   };
+
+  /* 798 stage 2 copy: fork editor + route card. */
+  var FL = {
+    en: { fork:'Edit & resend', forkShare:'Share my version', forkNote:'Your edit makes a new link. The original stays as sent.', remove:'Remove', up:'Up', down:'Down', addSaved:'Add from my saved places', card45:'Route card 4:5', card916:'Route card 9:16', badge:'Korea Travel Bible', head:'{d}-day Korea route · {n} places', trust:'109 places checked daily (105) + weekly (4). Free, no sign-up.', more:'+{n} more places', checked:'Checked {date} KST' },
+    ja: { fork:'直して送り直す', forkShare:'私の版を共有', forkNote:'編集すると新しいリンクになります。元のリンクはそのままです。', remove:'外す', up:'上へ', down:'下へ', addSaved:'保存した場所から追加', card45:'ルートカード 4:5', card916:'ルートカード 9:16', badge:'Korea Travel Bible', head:'韓国{d}日間ルート · {n}か所', trust:'109か所を毎日105・毎週4確認。無料・登録不要。', more:'ほか{n}か所', checked:'{date} KST 確認' },
+    tw: { fork:'改一改再傳', forkShare:'分享我的版本', forkNote:'修改後會產生新連結，原連結不變。', remove:'移除', up:'上移', down:'下移', addSaved:'從我儲存的地點加入', card45:'路線卡 4:5', card916:'路線卡 9:16', badge:'Korea Travel Bible', head:'韓國{d}天路線 · {n}處', trust:'109處每日核對105・每週4。免費免註冊。', more:'還有{n}處', checked:'{date} KST 核對' },
+    cn: { fork:'改一改再发', forkShare:'分享我的版本', forkNote:'修改后会生成新链接，原链接不变。', remove:'移除', up:'上移', down:'下移', addSaved:'从我保存的地点加入', card45:'路线卡 4:5', card916:'路线卡 9:16', badge:'首尔攻略 · Korea Travel Bible', head:'韩国{d}天路线 · {n}处', trust:'109处每日核对105·每周4。免费免注册。', more:'还有{n}处', checked:'{date} KST 核对' },
+    es: { fork:'Editar y reenviar', forkShare:'Compartir mi versión', forkNote:'Tu edición crea un enlace nuevo. El original queda como se envió.', remove:'Quitar', up:'Subir', down:'Bajar', addSaved:'Añadir de mis guardados', card45:'Tarjeta 4:5', card916:'Tarjeta 9:16', badge:'Korea Travel Bible', head:'Ruta de {d} días · {n} lugares', trust:'109 lugares: 105 revisados a diario y 4 cada semana. Gratis, sin registro.', more:'+{n} lugares más', checked:'Revisado {date} KST' }
+  };
+  function ft(k, o) { var v = (FL[lang] && FL[lang][k]) || FL.en[k] || k; if (o) for (var i in o) v = v.replace('{' + i + '}', o[i]); return v; }
+  var SPOTS = {}, CHECKED = '';
+  function ensureSpots() {
+    if (Object.keys(SPOTS).length) return Promise.resolve(SPOTS);
+    return fetch('/hub/data/spots.json').then(function (r) { return r.json(); }).then(function (d) {
+      (d.spots || []).forEach(function (sp) { SPOTS[sp.no] = sp; });
+      return SPOTS;
+    }).catch(function () { return SPOTS; });
+  }
+  function ensureCardModule() {
+    if (window.ktbShareCard) return Promise.resolve(true);
+    return new Promise(function (resolve) {
+      var sc = document.createElement('script');
+      sc.src = '/assets/ktb-share-card.js?v=20261228';
+      sc.onload = function () { resolve(!!window.ktbShareCard); };
+      sc.onerror = function () { resolve(false); };
+      document.head.appendChild(sc);
+    });
+  }
+  function routeCard(p, size) {
+    return Promise.all([ensureSpots(), ensureCardModule()]).then(function (res) {
+      if (!res[1]) return false;
+      var stops = p.d.reduce(function (a, d) { return a + d.length; }, 0);
+      var data = {
+        size: size,
+        badge: ft('badge'),
+        headline: p.t || ft('head', { d: p.d.length, n: stops }),
+        days: p.d.map(function (day, i) {
+          return { label: t('day', { n: i + 1 }), stops: day.map(function (n) { return nameOf(SPOTS, n); }) };
+        }),
+        trust: ft('trust'),
+        moreLabel: ft('more'),
+        checked: CHECKED ? ft('checked', { date: CHECKED }) : '',
+        url: 'koreatravelbible.com',
+        watermark: 'Korea Travel Bible'
+      };
+      var fname = 'korea-route-' + size.replace(':', 'x') + '.png';
+      track('route_card_png', { size: size, days: p.d.length, stops: stops, lang: lang, src: p.src || '' });
+      return window.ktbShareCard.share(data, fname, data.headline, shareLink(p)).then(function (ok) {
+        if (!ok) window.ktbShareCard.download(data, fname);
+        return true;
+      });
+    });
+  }
   function t(k, o) { var s = (L[lang] && L[lang][k]) || L.en[k] || k; if (o) for (var i in o) s = s.replace('{' + i + '}', o[i]); return s; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function track(name, p) { try { if (/[?&]qa=1(?:&|$)/.test(location.search) || window.__KTB_QA_BLOCKED) return; if (typeof window.gtag === 'function') window.gtag('event', name, p || {}); } catch (e) {} }
+  function track(name, p) { try { if (/[?&]qa=1(?:&|$)/.test(location.search) || window.__KTB_QA_BLOCKED) return; if (typeof window.ktbTrack === 'function') { window.ktbTrack(name, p || {}); return; } if (typeof window.gtag === 'function') window.gtag('event', name, p || {}); } catch (e) {} }
   function b64uEnc(o) { return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
   function b64uDec(s) { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; return JSON.parse(decodeURIComponent(escape(atob(s)))); }
   function favs() { try { var a = JSON.parse(localStorage.getItem(FAV) || '[]'); return Array.isArray(a) ? a.map(Number).filter(function (n) { return n > 0; }) : []; } catch (e) { return []; } }
@@ -85,7 +139,12 @@
     '#ktbRouteShare .rs-kit a{display:inline-block;margin:3px;padding:6px 10px;border:1px solid #f0643c;border-radius:999px;color:#c2410c;text-decoration:none;font-size:13px;background:#fff}' +
     '#ktbRouteShare button{margin:6px 6px 0 0;padding:12px 16px;border:0;border-radius:999px;background:#f0643c;color:#fff;font-weight:700;cursor:pointer}' +
     '#ktbRouteShare button.rs-sub{background:#fff;color:#c2410c;border:1px solid #f0643c}' +
-    '#ktbRouteShare .rs-warn{background:#fff1f2;border-radius:10px;padding:8px 10px;margin:8px 0}';
+    '#ktbRouteShare .rs-warn{background:#fff1f2;border-radius:10px;padding:8px 10px;margin:8px 0}' +
+    '#ktbRouteShare .rs-editor{margin:10px 0;padding:10px;border:1px dashed #f0643c;border-radius:12px}' +
+    '#ktbRouteShare .rs-chip{display:flex;align-items:center;gap:6px;margin:6px 0;font-size:15px}' +
+    '#ktbRouteShare .rs-chip span{flex:1}' +
+    '#ktbRouteShare .rs-chip button{margin:0;padding:6px 10px;font-size:13px}' +
+    '#ktbRouteShare select{max-width:100%;padding:10px;border-radius:10px;margin:6px 0}';
   function mount(html) {
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     var box = document.createElement('section'); box.id = 'ktbRouteShare'; box.innerHTML = html;
@@ -105,7 +164,11 @@
       '<div class="rs-act"><button type="button" class="rs-clone">' + esc(BX[lang][5]) + '</button>' +
       '<button type="button" class="rs-sub rs-share">' + esc(t('share')) + '</button>' +
       '<button type="button" class="rs-sub rs-share-day">Day 1</button>' +
-      '<button type="button" class="rs-sub rs-share-spot">1 spot</button></div>' +
+      '<button type="button" class="rs-sub rs-share-spot">1 spot</button>' +
+      '<button type="button" class="rs-sub rs-fork">' + esc(ft('fork')) + '</button>' +
+      '<button type="button" class="rs-sub rs-card45">' + esc(ft('card45')) + '</button>' +
+      '<button type="button" class="rs-sub rs-card916">' + esc(ft('card916')) + '</button></div>' +
+      '<div class="rs-editor" hidden></div>' +
       '<div class="rs-msg" role="status"></div><small>' + esc(t('src', { src: p.src })) + '</small>');
     box.querySelectorAll('[data-kit]').forEach(function (a) {
       a.addEventListener('click', function () { recordBuy(a.getAttribute('data-kit')); track('route_kit_affiliate_click', { item: a.getAttribute('data-kit'), lang: lang, src: p.src || '' }); });
@@ -113,6 +176,54 @@
     box.querySelector('.rs-share').addEventListener('click', function () { doShare(p); });
     box.querySelector('.rs-share-day').addEventListener('click', function () { doShare({ d: [p.d[0]], k: p.k, b: p.b, u: p.u, t: p.t, src: p.src }); });
     box.querySelector('.rs-share-spot').addEventListener('click', function () { doShare({ d: [[p.d[0][0]]], k: [], b: [], u: [], t: p.t, src: p.src }); });
+
+    box.querySelector('.rs-card45').addEventListener('click', function () { routeCard(p, '4:5'); });
+    box.querySelector('.rs-card916').addEventListener('click', function () { routeCard(p, '9:16'); });
+    box.querySelector('.rs-fork').addEventListener('click', function () {
+      var ed = box.querySelector('.rs-editor');
+      if (!ed.hidden) { ed.hidden = true; return; }
+      ensureSpots().then(function () {
+        var draft = p.d.map(function (day) { return day.slice(); });
+        var stats = { removed: 0, added: 0, moved: 0 };
+        function paint() {
+          var inRoute = {};
+          draft.forEach(function (day) { day.forEach(function (n) { inRoute[n] = 1; }); });
+          var addable = favs().filter(function (n) { return !inRoute[n] && SPOTS[n]; });
+          ed.innerHTML = '<p>' + esc(ft('forkNote')) + '</p>' + draft.map(function (day, di) {
+            return '<div><strong>' + esc(t('day', { n: di + 1 })) + '</strong>' + day.map(function (n, si) {
+              return '<div class="rs-chip"><span>' + esc(nameOf(SPOTS, n)) + '</span>' +
+                '<button type="button" class="rs-sub" data-act="up" data-d="' + di + '" data-i="' + si + '" aria-label="' + esc(ft('up')) + '">↑</button>' +
+                '<button type="button" class="rs-sub" data-act="down" data-d="' + di + '" data-i="' + si + '" aria-label="' + esc(ft('down')) + '">↓</button>' +
+                '<button type="button" class="rs-sub" data-act="del" data-d="' + di + '" data-i="' + si + '">' + esc(ft('remove')) + '</button></div>';
+            }).join('') + '</div>';
+          }).join('') +
+          (addable.length ? '<label>' + esc(ft('addSaved')) + '<br><select class="rs-add"><option value="">—</option>' +
+            addable.map(function (n) { return '<option value="' + n + '">' + esc(nameOf(SPOTS, n)) + '</option>'; }).join('') +
+            '</select></label>' : '') +
+          '<div><button type="button" class="rs-fork-share">' + esc(ft('forkShare')) + '</button></div>';
+          ed.querySelectorAll('[data-act]').forEach(function (b) {
+            b.addEventListener('click', function () {
+              var di = Number(b.getAttribute('data-d')), si = Number(b.getAttribute('data-i')), act = b.getAttribute('data-act');
+              if (act === 'del' && draft[di].length > 1) { draft[di].splice(si, 1); stats.removed++; }
+              if (act === 'up' && si > 0) { var a = draft[di][si - 1]; draft[di][si - 1] = draft[di][si]; draft[di][si] = a; stats.moved++; }
+              if (act === 'down' && si < draft[di].length - 1) { var c = draft[di][si + 1]; draft[di][si + 1] = draft[di][si]; draft[di][si] = c; stats.moved++; }
+              paint();
+            });
+          });
+          var sel = ed.querySelector('.rs-add');
+          if (sel) sel.addEventListener('change', function () {
+            var n = Number(sel.value);
+            if (n && draft[draft.length - 1].length < 12) { draft[draft.length - 1].push(n); stats.added++; paint(); }
+          });
+          ed.querySelector('.rs-fork-share').addEventListener('click', function () {
+            track('route_fork_share', { removed: stats.removed, added: stats.added, moved: stats.moved, days: draft.length, lang: lang, src: p.src || '' });
+            doShare({ d: draft, k: p.k, b: p.b, u: p.u, t: p.t, src: 'fork_' + lang });
+          });
+        }
+        paint();
+        ed.hidden = false;
+      });
+    });
     box.querySelector('.rs-clone').addEventListener('click', function () {
       var cur = favs(), uniq = []; flat.forEach(function (n) { if (uniq.indexOf(n) < 0) uniq.push(n); });
       var overlap = uniq.filter(function (n) { return cur.indexOf(n) >= 0; }).length;
@@ -129,11 +240,12 @@
       b.querySelector('.rs-msg').textContent = t('undo'); u.remove();
     }); }
     fetch('/hub/data/spots.json').then(function (r) { return r.json(); }).then(function (d) {
-      var spots = {}; (d.spots || []).forEach(function (s) { spots[s.no] = s; });
+      var spots = {}; (d.spots || []).forEach(function (s) { spots[s.no] = s; }); SPOTS = spots;
       box.querySelector('.rs-days').innerHTML = p.d.map(function (day, i) {
         return '<div class="rs-day"><strong>' + esc(t('day', { n: i + 1 })) + '</strong> ' + day.map(function (n) { return esc(nameOf(spots, n)); }).join(' → ') + '</div>';
       }).join('');
       return fetch('/hub/data/spot-status.json').then(function (r) { return r.json(); }).then(function (st) {
+        CHECKED = String((st.meta && (st.meta.updated || st.meta.checkedAt)) || st.date || st.updatedAt || '').slice(0, 10);
         var closed = flat.filter(function (n) { return st.spots && st.spots[n] && st.spots[n].status === 'closed_today'; });
         if (closed.length) { var w = box.querySelector('.rs-warn'); w.hidden = false; w.textContent = t('closed', { list: closed.map(function (n) { return nameOf(spots, n); }).join(', ') }); }
       });
