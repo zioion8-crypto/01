@@ -282,22 +282,22 @@
       "brief": {
         "en": "Jeju Airport: no airport warning, 10 flights pre-cancelled today — Air Seoul Gimpo 8, Juneyao Air Nanjing 2",
         "ja": "済州空港：空港特報なし、本日10便が事前欠航 — エアソウル金浦8・吉祥航空南京2",
-        "tw": "濟州機場：無機場特報，今日 10 航班預先取消 — 易斯達金浦 8、吉祥航空南京 2",
-        "cn": "济州机场：无机场特报，今日 10 航班预先取消 — 易斯达金浦 8、吉祥航空南京 2",
+        "tw": "濟州機場：無機場特報，今日 10 航班預先取消 — 首爾航空金浦 8、吉祥航空南京 2",
+        "cn": "济州机场：无机场特报，今日 10 航班预先取消 — 首尔航空金浦 8、吉祥航空南京 2",
         "es": "Aeropuerto de Jeju: sin aviso aeronáutico, 10 vuelos precancelados hoy — Air Seoul Gimpo 8, Juneyao Air Nankín 2"
       },
       "title": {
         "en": "Jeju Airport on 29 December: no weather warning, ten flights pre-cancelled (Air Seoul to Gimpo 8, Juneyao Air to Nanjing 2)",
         "ja": "12月29日の済州空港：気象特報なし、10便が事前欠航（エアソウル金浦8便・吉祥航空南京2便）",
-        "tw": "12 月 29 日濟州機場：無氣象特報，10 航班預先取消（易斯達金浦 8 班、吉祥航空南京 2 班）",
-        "cn": "12 月 29 日济州机场：无气象特报，10 航班预先取消（易斯达金浦 8 班、吉祥航空南京 2 班）",
+        "tw": "12 月 29 日濟州機場：無氣象特報，10 航班預先取消（首爾航空金浦 8 班、吉祥航空南京 2 班）",
+        "cn": "12 月 29 日济州机场：无气象特报，10 航班预先取消（首尔航空金浦 8 班、吉祥航空南京 2 班）",
         "es": "Aeropuerto de Jeju el 29 de diciembre: sin aviso meteorológico, diez vuelos precancelados (Air Seoul a Gimpo 8, Juneyao Air a Nankín 2)"
       },
       "text": {
         "en": "Jeju has no weather advisory on land or at sea, and Jeju Airport has no airport warning in effect. Today’s operations (Korea Airports Corporation): 10 flights pre-cancelled — Air Seoul to Gimpo departures RS6306 08:05, RS6408 11:45, RS6356 16:05, RS6502 20:40; arrivals RS6347 07:15, RS6407 11:15, RS6419 14:55, RS6439 19:55; Juneyao Air to Nanjing departure HO1632 12:10 and arrival HO1631 11:10. Check the airline notice before heading to the airport.",
         "ja": "済州は陸上・海上とも気象特報がなく、済州空港にも空港特報は出ていません。本日の運航（韓国空港公社）：10便が事前欠航 — エアソウル金浦線の出発RS6306 08:05・RS6408 11:45・RS6356 16:05・RS6502 20:40、到着RS6347 07:15・RS6407 11:15・RS6419 14:55・RS6439 19:55、吉祥航空南京線の出発HO1632 12:10・到着HO1631 11:10。空港へ向かう前に航空会社の案内を確認してください。",
-        "tw": "濟州陸上・海上均無氣象特報，濟州機場也無機場特報生效。今日運航（韓國機場公社）：10 航班預先取消 — 易斯達金浦線出發 RS6306 08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40，抵達 RS6347 07:15、RS6407 11:15、RS6419 14:55、RS6439 19:55；吉祥航空南京線出發 HO1632 12:10、抵達 HO1631 11:10。前往機場前請先確認航空公司通知。",
-        "cn": "济州陆上・海上均无气象特报，济州机场也无机场特报生效。今日运航（韩国机场公社）：10 航班预先取消 — 易斯达金浦线出发 RS6306 08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40，到达 RS6347 07:15、RS6407 11:15、RS6419 14:55、RS6439 19:55；吉祥航空南京线出发 HO1632 12:10、到达 HO1631 11:10。前往机场前请先确认航空公司通知。",
+        "tw": "濟州陸上・海上均無氣象特報，濟州機場也無機場特報生效。今日運航（韓國機場公社）：10 航班預先取消 — 首爾航空金浦線出發 RS6306 08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40，抵達 RS6347 07:15、RS6407 11:15、RS6419 14:55、RS6439 19:55；吉祥航空南京線出發 HO1632 12:10、抵達 HO1631 11:10。前往機場前請先確認航空公司通知。",
+        "cn": "济州陆上・海上均无气象特报，济州机场也无机场特报生效。今日运航（韩国机场公社）：10 航班预先取消 — 首尔航空金浦线出发 RS6306 08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40，到达 RS6347 07:15、RS6407 11:15、RS6419 14:55、RS6439 19:55；吉祥航空南京线出发 HO1632 12:10、到达 HO1631 11:10。前往机场前请先确认航空公司通知。",
         "es": "Jeju no tiene aviso meteorológico en tierra ni en el mar, y el aeropuerto de Jeju no tiene aviso aeronáutico en efecto. Operaciones de hoy (Korea Airports Corporation): 10 vuelos precancelados — Air Seoul a Gimpo salidas RS6306 08:05, RS6408 11:45, RS6356 16:05, RS6502 20:40; llegadas RS6347 07:15, RS6407 11:15, RS6419 14:55, RS6439 19:55; Juneyao Air a Nankín salida HO1632 12:10 y llegada HO1631 11:10. Consulta el aviso de la aerolínea antes de ir al aeropuerto."
       },
       "source": "Korea Airports Corporation — Jeju Airport operations (airport.co.kr/jeju) 2026-12-29 · AMO RKPC 03:00 observation, no airport warning · KMA Jeju special reports (stn=184) 0 — 해피 1차 검증 정본 2026-12-29 03:15–04:15 KST",
