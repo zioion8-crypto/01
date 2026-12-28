@@ -105,6 +105,28 @@ def page_date(path):
     return ""
 
 
+def canonical_date():
+    """The daily input date (발견개선-1228): spot-status.json meta.updated, else the
+    /llms.txt "Last verified" date, else today KST.
+
+    The header line "this copy was written on YYYY-MM-DD (KST)" is the day the place
+    data was checked, not the wall clock of the machine that ran the build: a manual
+    run a day late, or a 00:05 run on the next calendar day, used to print a date the
+    data could not carry.
+    """
+    try:
+        with open(os.path.join(ROOT, "hub", "data", "spot-status.json"), encoding="utf-8") as fh:
+            d = (json.load(fh).get("meta") or {}).get("updated") or ""
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+            return d
+    except (OSError, ValueError):
+        pass
+    m = re.search(r"^Last verified: (\d{4}-\d{2}-\d{2})", read("/llms.txt"), re.M)
+    if m:
+        return m.group(1)
+    return datetime.now(KST).strftime("%Y-%m-%d")
+
+
 def alerts_date():
     """The date build_alerts_pages.py stamped on the alerts pages.
 
@@ -255,7 +277,7 @@ def build():
                              lang_rank[lang_of(r[1])] if r[0] == "near" else 0,
                              r[1]))
 
-    started = datetime.now(KST).strftime("%Y-%m-%d")
+    started = canonical_date()
     out = []
     w = out.append
     w("# Korea Travel Bible — full page inventory and canonical facts")

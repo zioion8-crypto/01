@@ -133,6 +133,100 @@ DATE_RULES = [
     ('cn/index.html', r'(核对 )\d{4}-\d{2}-\d{2}(。)', r'\g<1>{d}\g<2>'),
 ]
 
+# ------------------------------------------------------------------ 2026-12-28
+# llms daily check-date injection (발견개선-1228). The date tokens below were typed by
+# hand each morning: the open-today bullet and the stats bullet in /llms.txt, the quote
+# example under "How to cite", and the two facts-footer lines in /cn/llms.txt (that one
+# drifted — it still said 2026-12-27 on the morning of 2026-12-28). They all state one
+# fact: the day the place data was checked. That day is the daily input date, recorded
+# by hub/data/spot-status.json meta.updated (apply_daily_input -> spots.json
+# verifiedDate -> spots.public.json), and the counts are verifiedCoverage — so they roll
+# here from the canonical data, never from a hand edit.
+#
+# Each entry is (file, pattern, dsrc). Every named group in the match is rewritten in
+# place (d = the check date, c/t = checked/total, w/wd = street-level anchors and their
+# own last-checked date); dsrc 'stats' takes the date from the stats page's own
+# "Checked YYYY-MM-DD" because its figures are editorial and the llms line must not run
+# ahead of the page it quotes.
+LLMS_DAILY_RULES = [
+    # "109 of 109 places verified (105 re-checked that day; 4 street-level
+    #  anchors last checked 2026-12-13)" (the heading date is DATE_RULES' job)
+    ('llms.txt', r'\((?P<c>\d+) re-checked that day; (?P<w>\d+) street-level\s+'
+                 r'anchors last checked (?P<wd>\d{4}-\d{2}-\d{2})\)', 'daily'),
+    # open-today bullet: "checked D (105/109 re-checked that day)" and "(checked D KST)"
+    ('llms.txt', r'checked (?P<d>\d{4}-\d{2}-\d{2}) \((?P<c>\d+)/(?P<t>\d+) re-checked that day\)', 'daily'),
+    ('llms.txt', r'109 places open today \(checked (?P<d>\d{4}-\d{2}-\d{2}) KST\)', 'daily'),
+    # stats bullet — date from the stats page itself
+    ('llms.txt', r'Busan \(20\); checked (?P<d>\d{4}-\d{2}-\d{2})\.', 'stats'),
+    # the quote example under "How to cite"
+    ('llms.txt', r'Quote the figure with its date, e\.g\. "as of (?P<d>\d{4}-\d{2}-\d{2})"', 'daily'),
+    # /cn/llms.txt — the open-today data line and the facts footer
+    ('cn/llms.txt', r'核对日期 (?P<d>\d{4}-\d{2}-\d{2}) KST', 'daily'),
+    ('cn/llms.txt', r'（(?P<d>\d{4}-\d{2}-\d{2})：当天上午核对 (?P<c>\d+) 处，其余 (?P<w>\d+) 处'
+                   r'街区型地点最后核对于 (?P<wd>\d{4}-\d{2}-\d{2})）', 'daily'),
+]
+
+
+def canonical_iso(fallback):
+    """The daily input date as spot-status.json records it, else the fallback."""
+    p = REPO / "hub" / "data" / "spot-status.json"
+    if p.exists():
+        try:
+            d = (json.loads(p.read_text(encoding="utf-8")).get("meta") or {}).get("updated") or ""
+        except ValueError:
+            d = ""
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+            return d
+    return fallback
+
+
+def stats_checked_date():
+    """The stats page's own \"Checked YYYY-MM-DD\" (meta description), or ''."""
+    p = REPO / "stats" / "index.html"
+    if not p.exists():
+        return ""
+    m = re.search(r'<meta name="description" content="[^"]*Checked (\d{4}-\d{2}-\d{2})',
+                  p.read_text(encoding="utf-8"))
+    return m.group(1) if m else ""
+
+
+def sync_llms_daily(iso, dry=False):
+    """Roll the daily-check date tokens in /llms.txt and /cn/llms.txt. Returns misses."""
+    data = json.loads((REPO / "hub" / "data" / "spots.public.json").read_text(encoding="utf-8"))
+    cov = (data.get("meta") or {}).get("verifiedCoverage") or {}
+    behind = (cov.get("weekly") or {}).get("behind") or []
+    day = canonical_iso(iso)
+    stats_d = stats_checked_date() or day
+    base = {'d': day, 'c': cov.get('checked') or cov.get('daily') or 0,
+            't': cov.get('total') or 109, 'w': len(behind),
+            'wd': weekly_date(data) or day}
+    miss = []
+    for rel, pat, dsrc in LLMS_DAILY_RULES:
+        p = REPO / rel
+        if not p.exists():
+            miss.append((rel, 'MISSING'))
+            continue
+        text = p.read_text(encoding="utf-8")
+
+        def repl(m):
+            vals = {k: v for k, v in base.items() if m.groupdict().get(k) is not None}
+            if dsrc == 'stats' and 'd' in vals:
+                vals['d'] = stats_d
+            return _rewrite_named(m, vals)
+
+        new, n = re.subn(pat, repl, text, flags=re.S)
+        if n == 0:
+            miss.append((rel, pat[:44]))
+            continue
+        if new == text:
+            print(f"  {rel}: {n} llms daily token(s) already current")
+            continue
+        if not dry:
+            p.write_text(new, encoding="utf-8")
+        print(f"  {rel}: {n} llms daily token(s) -> {day}")
+    return miss
+
+
 # The no-JS fallbacks of the coverage sentence carry the morning's count and no date,
 # so no date rule ever reached them: on 2026-12-13 the home footer still said 107
 # re-checked while /en/, /ja/ and llms.txt said 108, and an AI crawler reading the raw
@@ -502,6 +596,10 @@ def main():
     # the dates and counts that no rule above owns (2026-12-15, see NOTE_RULES)
     for rel, why in sync_notes(iso, dry=args.dry_run):
         print(f"  {rel}: no note matched {why}", file=sys.stderr)
+
+    # the daily-check date tokens in the llms files (2026-12-28, see LLMS_DAILY_RULES)
+    for rel, why in sync_llms_daily(iso, dry=args.dry_run):
+        print(f"  {rel}: no llms daily token matched {why}", file=sys.stderr)
 
     # the coverage sentence in the localized hubs and in hub/lang.js (2026-12-16)
     for rel, why in sync_coverage_sentences(iso, dry=args.dry_run):

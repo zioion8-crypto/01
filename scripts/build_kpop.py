@@ -16,6 +16,18 @@ TITLE = {"en":"K-Pop places in Korea — checked, free","ja":"韓国のK-Popス�
  "es":"Lugares K-Pop en Corea — comprobados, gratis"}
 PATHS = {"en":"picks/k-pop/index.html","ja":"ja/picks/k-pop/index.html","tw":"tw/picks/k-pop/index.html",
          "es":"es/picks/k-pop/index.html","cn":"cn/picks/k-pop/index.html"}
+# 2026-12-28 (발견개선-1228): the five skeleton pages were the only served pages with no
+# canonical at all. They stay noindex,follow while no place is verified (hub/data/kpop.json
+# holds only unverified rows), but each still names itself as the canonical URL so the
+# page's identity is settled before it is ever opened to indexing. The Chinese page's
+# canonical home is the cn host, like every other /cn/ page (only the cn Worker rewrites
+# a canonical; it never adds one, so the file must carry it itself). hreflang stays out
+# until the pages are indexable — Google ignores alternates on a noindex page.
+CANON = {"en":"https://koreatravelbible.com/picks/k-pop/",
+         "ja":"https://koreatravelbible.com/ja/picks/k-pop/",
+         "tw":"https://koreatravelbible.com/tw/picks/k-pop/",
+         "es":"https://koreatravelbible.com/es/picks/k-pop/",
+         "cn":"https://cn.koreatravelbible.com/picks/k-pop/"}
 def esc(s): return html.escape(str(s), quote=True)
 def build(lang, places):
     cards = "".join(
@@ -28,6 +40,7 @@ def build(lang, places):
 <head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">
+<link rel="canonical" href="{CANON[lang]}">
 <title>{esc(TITLE[lang])}</title>
 <style>body{{font-family:system-ui,sans-serif;margin:0;background:#fff7f2;color:#223}}
 main{{max-width:760px;margin:0 auto;padding:20px 16px 48px}} li{{margin:12px 0}}</style>
