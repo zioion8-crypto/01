@@ -9,14 +9,14 @@
 # KTB_LANE_MODE below from "shadow" to "commit".
 #
 # Shadow never fetches Google Trends: fetch_external_trending.py makes up
-# to ~90 Trends calls, and a second 04:05 fetch would collide with the
+# to ~90 Trends calls, and a second 04:40 fetch would collide with the
 # 04:10 lane's own fetch and risk a 429 for both (2026-12-25 review,
 # defect 5). The fetch runs only in commit mode, when this lane has
 # replaced the 04:10 lane instead of shadowing it.
 name: ktb-daily-data
 on:
   schedule:
-    - cron: "5 19 * * *"   # 04:05 KST next day (UTC+9)
+    - cron: "40 19 * * *"   # 04:40 KST next day (UTC+9)
   workflow_dispatch:
     inputs:
       date:
@@ -69,37 +69,32 @@ jobs:
           python3 scripts/build_spot_status.py --date "$KTB_DAILY_DATE"
           python3 scripts/build_open_today.py
           python3 scripts/build_spot_pilot.py
+          # 1228 scan: date-bound surfaces the lane did not own yet.
+          # gen_pages.py rewrites the 280 /near/ pages (5 languages) from
+          # spots.json meta.verifiedDate, plus sitemap-pseo.xml,
+          # cn/sitemap-pseo.xml and the two index JSONs it feeds.
+          python3 scripts/gen_pages.py
+          # day-1 route JSON + the KTB-DAY1 block in hub/nearby/.
+          python3 scripts/build_day1_course.py
+          # hub/nearby/ area chips follow the fresh sitemap-pseo.xml.
+          python3 scripts/build_nearby_links.py
+          # /free/ card dates from each spot's own verified date.
+          python3 scripts/sync_free_card_dates.py
           python3 scripts/strip_lang_links.py
           python3 scripts/build_feed_situation_summary.py
           # Pin the alerts stamp only for a dispatch on another date;
           # a scheduled run stamps its real build time. The data guard
           # inside still refuses a day the alerts file was not
           # reconciled for.
-          # Known HEAD failure (2a03012, found in the 2026-12-25 shadow
-          # dry-run): build_alerts_pages.py's own ja/tw bell text names
-          # the Korean apps in Hangul, so its Hangul guard exits 2 on
-          # HEAD itself. Those exact FAIL lines are non-blocking here;
-          # any other failure still blocks. Remove this tolerance when
-          # the generator text is fixed.
-          set +e
+          # The old ja/tw Hangul tolerance is gone: f89c0e1 (12-25, 816)
+          # replaced the Hangul app names in the bell text with
+          # Ttota / Ttareungi, and at HEAD the build exits 0 with
+          # "OK — titles, descriptions, no Hangul ..." — no bypass.
           if [ "$KTB_DAILY_DATE" = "$(TZ=Asia/Seoul date +%F)" ]; then
-            python3 scripts/build_alerts_pages.py > /tmp/alerts-build.txt 2>&1
+            python3 scripts/build_alerts_pages.py
           else
             python3 scripts/build_alerts_pages.py \
-              --checked-at "${KTB_DAILY_DATE}T04:05:00+09:00" \
-              > /tmp/alerts-build.txt 2>&1
-          fi
-          arc=$?
-          set -e
-          cat /tmp/alerts-build.txt
-          if [ "$arc" -ne 0 ]; then
-            other="$(grep '^FAIL ' /tmp/alerts-build.txt \
-              | grep -vE '^FAIL (ja|tw): Hangul on a non-Korean page$' || true)"
-            if [ -n "$other" ] || ! grep -q '^FAIL ' /tmp/alerts-build.txt; then
-              echo "build_alerts_pages failed (exit $arc) beyond the known HEAD Hangul lines"
-              exit 1
-            fi
-            echo "build_alerts_pages: known HEAD Hangul lines only, non-blocking"
+              --checked-at "${KTB_DAILY_DATE}T04:40:00+09:00"
           fi
           python3 scripts/sync_rich_notices.py
           python3 scripts/sync_counts.py
@@ -123,19 +118,14 @@ jobs:
           # Last, so llms-full.txt inherits the final llms.txt dates
           # and sitemap lastmods (its own docstring's morning chain).
           python3 scripts/build_llms_full.py
-      - name: Self-check before commit (known HEAD failures do not block)
+      - name: Self-check before commit
         run: |
-          # self_check_deploy.py already FAILs on HEAD 2a03012 for
-          # reasons this lane does not cause (2026-12-25 review,
-          # defect 4): build_open_today.py emits one /hub/booking/
-          # link per face while the check demands >= 2. Gating the
-          # daily data commit on that would kill the lane on day one,
-          # so those exact lines — and the best-effort trending lines,
-          # which are stale by design in shadow (no Trends fetch) and
-          # must not hold the data hostage to a Trends 429 in commit
-          # mode — are reported but non-blocking. Every other FAIL,
-          # and any crash with no FAIL lines, still blocks. Remove a
-          # pattern here when its generator/check is fixed.
+          # At HEAD 35f769f self_check_deploy.py is RESULT ALL PASS (the old
+          # known-HEAD lines, booking>=2 tools>=1 and the Hangul guard, are
+          # fixed), so no tolerance is kept for them. The trending lines are
+          # the one exception: fetch_external_trending.py is best-effort
+          # (Trends can 429), and a missed fetch must not hold the day's data
+          # hostage — every other FAIL, and a crash with no FAIL lines, blocks.
           set +e
           python3 scripts/self_check_deploy.py > /tmp/self-check.txt 2>&1
           rc=$?
@@ -148,7 +138,6 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           blocking="$(grep '^FAIL ' /tmp/self-check.txt \
-            | grep -v 'booking>=2 tools>=1' \
             | grep -v 'trending asOf today' \
             | grep -vE 'trending [^ ]+ spots>=5' || true)"
           if [ -n "$blocking" ]; then
@@ -160,7 +149,7 @@ jobs:
             echo "self-check exited $rc without FAIL lines (crash?)"
             exit 1
           fi
-          echo "self-check: no blocking failures (known HEAD/trending lines above are non-blocking)"
+          echo "self-check: no blocking failures (trending lines above may be stale)"
       - name: Stage allowlisted paths only
         run: |
           # Allowlist = every path the chain above can write. Missing
@@ -174,15 +163,21 @@ jobs:
                   hub/data/external-trending.json hub/data/external-trending-supply.json \
                   hub/data/external-trending-history.json \
                   hub/data/spots.json hub/data/spots.public.json hub/data/rich/ \
+                  hub/data/closure-pages.json hub/data/holiday-pages.json hub/data/day1-course.json \
                   open-today/ ja/open-today/ tw/open-today/ cn/open-today/ es/open-today/ \
                   alerts/ en/alerts/ ja/alerts/ tw/alerts/ cn/alerts/ es/alerts/ \
+                  near/ ja/near/ tw/near/ cn/near/ es/near/ \
+                  sitemap-pseo.xml cn/sitemap-pseo.xml \
+                  free/index.html \
                   index.html en/index.html ja/index.html tw/index.html cn/index.html es/index.html \
                   hub/nearby/ hub/lang.js picks/ \
-          spot/ \
+                  spot/ \
                   llms.txt cn/llms.txt llms-full.txt stats/index.html sitemap.xml
-          if [ -n "$(git status --porcelain | grep -vE '^(M|A) ')" ]; then
+          # M/A plus D: gen_pages.py prunes a /near/ page whose group fell away
+          # (git add above stages that deletion inside the allowlisted tree only).
+          if [ -n "$(git status --porcelain | grep -vE '^(M|A|D) ')" ]; then
             echo "Unexpected change outside allowlist:"
-            git status --porcelain | grep -vE '^(M|A) '
+            git status --porcelain | grep -vE '^(M|A|D) '
             exit 1
           fi
           {
