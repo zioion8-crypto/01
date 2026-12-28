@@ -68,6 +68,7 @@ jobs:
           python3 scripts/build_spots_public.py
           python3 scripts/build_spot_status.py --date "$KTB_DAILY_DATE"
           python3 scripts/build_open_today.py
+          python3 scripts/build_spot_pilot.py
           python3 scripts/strip_lang_links.py
           python3 scripts/build_feed_situation_summary.py
           # Pin the alerts stamp only for a dispatch on another date;
@@ -177,6 +178,7 @@ jobs:
                   alerts/ en/alerts/ ja/alerts/ tw/alerts/ cn/alerts/ es/alerts/ \
                   index.html en/index.html ja/index.html tw/index.html cn/index.html es/index.html \
                   hub/nearby/ hub/lang.js picks/ \
+          spot/ \
                   llms.txt cn/llms.txt llms-full.txt stats/index.html sitemap.xml
           if [ -n "$(git status --porcelain | grep -vE '^(M|A) ')" ]; then
             echo "Unexpected change outside allowlist:"
