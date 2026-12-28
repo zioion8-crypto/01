@@ -2708,7 +2708,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                          'Jamae Guksu (#101) closes; National Museum and MMCA Seoul open to 21:00; Jongmyo Culture '
                          'Day general viewing 09:00–17:30. Mostly cloudy, 4/−4 °C'],
                         ['Seoul today',
-                         'Seoul today: clear, −5 °C at {time}, high 3 °C and low −6 °C, 0% precipitation; sunrise '
+                         'Seoul today: clear, −5 °C at 04:40, high 3 °C and low −6 °C, 0% precipitation; sunrise '
                          '07:46, sunset 17:21'],
                         ['Tue 29 – Mon 4 Jan',
                          'Wed 30: Jamae Guksu; National Museum and MMCA Seoul to 21:00; Jongmyo Culture Day. Thu 31: '
@@ -2725,11 +2725,11 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 'the fifth Tuesday of December). Deoksugung, Leeum and Yukhoe Jamaejip are back after Monday, and '
                 'Manseon Hof (#38) is open 12:00–05:00.'],
                ['Capital area: no advisory — cold wave only in Gangwon (KMA 13:00, 28 Dec)',
-                'At {time} KST the KMA warning table (weather.go.kr, issued 13:00 on 28 December) has no advisory '
-                'row for Seoul, Incheon, Gyeonggi, Busan or Jeju and no preliminary advisory. A cold-wave advisory '
-                'is in effect for eight districts of Gangwon from 21:00 on 28 December (12-347); dry advisory for '
-                'the Gangwon east coast and Gyeongbuk; wind-wave advisory on four East Sea far-sea zones; strong '
-                'wind Ulleung·Dokdo. Jeju has no advisory on land or at sea.'],
+                'At 04:40 KST the KMA warning table (weather.go.kr, issued 13:00 on 28 December) has no advisory row '
+                'for Seoul, Incheon, Gyeonggi, Busan or Jeju and no preliminary advisory. A cold-wave advisory is in '
+                'effect for eight districts of Gangwon from 21:00 on 28 December (12-347); dry advisory for the '
+                'Gangwon east coast and Gyeongbuk; wind-wave advisory on four East Sea far-sea zones; strong wind '
+                'Ulleung·Dokdo. Jeju has no advisory on land or at sea.'],
                ['The week ahead',
                 'Wednesday 30 December: Jamae Guksu (#101) closes; the National Museum and MMCA Seoul open to 21:00; '
                 'Jongmyo is a Culture Day general-viewing day (09:00–17:30). Thursday 31 December: no closures — the '
@@ -2767,14 +2767,14 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 'reports (weather.go.kr), the airport weather at amo.kma.go.kr and Jeju Airport’s operations at '
                 'airport.co.kr/jeju — each row links its source at the foot of this page.']],
         'wx_h': 'Seoul today: clear, 3/−6 °C, 0% precipitation',
-        'wx_b': 'Clear at {time}, −5 °C (feels −6 °C), wind light from the north-west. Today is clear with a high of '
+        'wx_b': 'Clear at 04:40, −5 °C (feels −6 °C), wind light from the north-west. Today is clear with a high of '
                 '3 °C and a low of −6 °C and no precipitation. Wednesday mostly cloudy 4/−4 °C; Thursday snow 3/−6 '
                 '°C (65%); Friday 1 January clear, −6/−12 °C. Sunrise 07:46, sunset 17:21.',
         'act': [['Seoul, Incheon and Gyeonggi weather',
-                 'At {time} KST the KMA warning table lists no advisory row for Seoul, Incheon, Gyeonggi, Busan or '
+                 'At 04:40 KST the KMA warning table lists no advisory row for Seoul, Incheon, Gyeonggi, Busan or '
                  'Jeju and no preliminary advisory. A cold-wave advisory applies to eight districts of Gangwon from '
                  '21:00 on 28 December; dry advisory for the Gangwon east coast and Gyeongbuk; wind-wave advisory on '
-                 'four East Sea far-sea zones; strong wind Ulleung·Dokdo. Seoul: clear, −5 °C at {time}, high 3 °C, '
+                 'four East Sea far-sea zones; strong wind Ulleung·Dokdo. Seoul: clear, −5 °C at 04:40, high 3 °C, '
                  'low −6 °C, no precipitation.'],
                 ['In Seoul today',
                  'Gyeongbokgung and Jongmyo close for their Tuesday day off; Deoksugung is back 09:00–21:00; the '
@@ -2806,7 +2806,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                  '1st, 3rd and 5th Tuesdays (today is December’s fifth). The other 106 of the checked 109 are open; '
                  'Deoksugung, Leeum and Yukhoe Jamaejip are back after Monday.']],
         'city': [['What to wear',
-                  '−5 °C at {time} (feels −6 °C), rising to a high of 3 °C and falling to −6 °C overnight, clear all '
+                  '−5 °C at 04:40 (feels −6 °C), rising to a high of 3 °C and falling to −6 °C overnight, clear all '
                   'day with no precipitation: a warm winter coat, gloves, a scarf and grip shoes for morning ice. '
                   'Snow is due on Thursday 31 December (65%), then New Year’s Day is clear but sharply colder: high '
                   '−6 °C, low −12 °C.']],
@@ -2815,8 +2815,8 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   'the Seoul forecast for today: clear, 3 °C high and −6 °C low, 0% chance of precipitation; now −5 '
-                  '°C at {time}; Wednesday mostly cloudy 4/−4 °C, Thursday snow 3/−6 °C (65%), Friday 1 January '
-                  'clear −6/−12 °C']]]},
+                  '°C at 04:40; Wednesday mostly cloudy 4/−4 °C, Thursday snow 3/−6 °C (65%), Friday 1 January clear '
+                  '−6/−12 °C']]]},
  'ja': {'for': '2026-12-29',
         'calm': False,
         'title': '29日(火): 景福宮・宗廟・チャガルチ市場が休み',
@@ -2833,7 +2833,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                          '本日12/29（火）：景福宮（#14）・宗廟（#67）が火曜定休、チャガルチ市場（#22、12月第5火曜）も休み。109か所中106か所営業。国立中央博物館09:30〜17:30、MMCAソウル10:00〜18:00、徳寿宮09:00〜21:00。ソウル・釜山・済州に気象特報なし。'],
                         ['明日 12/30（水）',
                          'チャメグクス（#101）が水曜定休。国立中央博物館とMMCAソウルは21:00まで。宗廟は文化がある日一般観覧日09:00〜17:30。曇り4/−4℃'],
-                        ['ソウル天気', '本日のソウル：晴れ、{time}時点−5℃、最高3℃・最低−6℃、降水確率0%。日の出07:46、日の入り17:21'],
+                        ['ソウル天気', '本日のソウル：晴れ、04:40時点−5℃、最高3℃・最低−6℃、降水確率0%。日の出07:46、日の入り17:21'],
                         ['12/29（火）〜1/4（月）',
                          '30日（水）：チャメグクス、国立中央博物館・MMCAソウル21:00、宗廟文化がある日。31日（木）：休みゼロ、広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00。1月1日（金）：6か所休み（#13·17·53·66·78·81）、Nソウルタワー展望台休館開始。1月3日（日）：6か所。1月4日（月）：#41·61·78＋通仁市場弁当カフェ。']],
         'go_h': '今日の営業時間と今週の予定',
@@ -2841,7 +2841,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
         'go': [['本日12月29日（火）',
                 '火曜定休で3か所が休み：景福宮（#14）と宗廟（#67）は12月30日（水）09:00に再開（入場16:00・16:30）、釜山のチャガルチ市場センタービル（#22）は第1・3・5火曜休み（今日は12月の第5火曜）。徳寿宮・リーウム・ユクフェジャメジプは月曜休み明けで営業、万善ホフ（#38）は12:00〜05:00営業。'],
                ['首都圏：特報なし — 寒波注意報は江原のみ（気象庁13:00、28日発表）',
-                '{time} '
+                '04:40 '
                 'KST時点の気象庁特報現況（weather.go.kr、12月28日13:00発表）でソウル・仁川・京畿・釜山・済州に発効中の特報行はなく、予備特報もありません。江原8地域には12月28日21:00から寒波注意報（第12-347号）が発効中。江原東海岸・慶北に乾燥注意報、東海4海域に風浪注意報、鬱陵島・独島に強風注意報。済州は陸上・海上とも特報なし。'],
                ['今週の予定',
                 '12月30日（水）：チャメグクス（#101）が休み、国立中央博物館とMMCAソウルは21:00まで、宗廟は文化がある日一般観覧日（09:00〜17:30）。12月31日（木）：休みゼロ — '
@@ -2859,10 +2859,10 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 '宮殿の観覧規則（royal.khs.go.kr）、カカオのプレースパネル、済州休館台帳、気象庁特報（weather.go.kr）、空港気象（amo.kma.go.kr）、済州空港の運航情報（airport.co.kr/jeju）— '
                 '各出典は本ページ末尾のリンクから。']],
         'wx_h': '本日のソウル：晴れ、3/−6℃、降水確率0%',
-        'wx_b': '{time}時点は晴れ、−5℃（体感−6℃）、北西の弱い風。本日は晴れ、最高3℃・最低−6℃、降水なし。水曜は曇り4/−4℃、木曜は雪3/−6℃（65%）、1月1日（金）は晴れ−6/−12℃。日の出07:46、日の入り17:21。',
+        'wx_b': '04:40時点は晴れ、−5℃（体感−6℃）、北西の弱い風。本日は晴れ、最高3℃・最低−6℃、降水なし。水曜は曇り4/−4℃、木曜は雪3/−6℃（65%）、1月1日（金）は晴れ−6/−12℃。日の出07:46、日の入り17:21。',
         'act': [['ソウル・仁川・京畿の天気',
-                 '{time} '
-                 'KST時点の気象庁特報現況でソウル・仁川・京畿・釜山・済州に特報行はなく、予備特報もありません。江原8地域に12月28日21:00から寒波注意報、江原東海岸・慶北に乾燥注意報、東海4海域に風浪注意報、鬱陵島・独島に強風注意報。ソウル：晴れ、{time}時点−5℃、最高3℃・最低−6℃、降水なし。'],
+                 '04:40 '
+                 'KST時点の気象庁特報現況でソウル・仁川・京畿・釜山・済州に特報行はなく、予備特報もありません。江原8地域に12月28日21:00から寒波注意報、江原東海岸・慶北に乾燥注意報、東海4海域に風浪注意報、鬱陵島・独島に強風注意報。ソウル：晴れ、04:40時点−5℃、最高3℃・最低−6℃、降水なし。'],
                 ['本日のソウル',
                  '景福宮と宗廟は火曜定休。徳寿宮は09:00〜21:00で再開。国立中央博物館09:30〜17:30（入場17:00）、MMCAソウル10:00〜18:00、コエックス水族館10:00〜20:00、コーヒー韓薬房10:00〜22:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、DDP10:00〜20:00、通仁市場は弁当カフェ（11:00〜15:00）とも営業。'],
                 ['明日（水曜）', 'チャメグクス（#101）が休み。国立中央博物館とMMCAソウルは21:00まで、宗廟は文化がある日一般観覧日09:00〜17:30（入場16:30）。ソウルは曇り4/−4℃。'],
@@ -2877,12 +2877,12 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 ['今日休みの場所はありますか？',
                  '本日12月29日（火）は3か所が休みです：景福宮（#14）と宗廟（#67）が火曜定休、釜山のチャガルチ市場センタービル（#22）が第1・3・5火曜休み（今日は12月の第5火曜）。確認した109か所のうち残り106か所は営業、徳寿宮・リーウム・ユクフェジャメジプは月曜休み明けで営業しています。']],
         'city': [['服装',
-                  '{time}時点−5℃（体感−6℃）、最高3℃・最低−6℃、終日晴れで降水なし：暖かい冬用コート、手袋、マフラー、朝の凍結に滑りにくい靴を。12月31日（木）は雪（65%）、元日は晴れますが急に寒くなり最高−6℃・最低−12℃です。']],
+                  '04:40時点−5℃（体感−6℃）、最高3℃・最低−6℃、終日晴れで降水なし：暖かい冬用コート、手袋、マフラー、朝の凍結に滑りにくい靴を。12月31日（木）は雪（65%）、元日は晴れますが急に寒くなり最高−6℃・最低−12℃です。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '本日のソウルの予報：晴れ、最高3℃・最低−6℃、降水確率0%、{time}時点−5℃。水曜は曇り4/−4℃、木曜は雪3/−6℃（65%）、1月1日（金）は晴れ−6/−12℃']]]},
+                  '本日のソウルの予報：晴れ、最高3℃・最低−6℃、降水確率0%、04:40時点−5℃。水曜は曇り4/−4℃、木曜は雪3/−6℃（65%）、1月1日（金）は晴れ−6/−12℃']]]},
  'tw': {'for': '2026-12-29',
         'calm': False,
         'title': '12/29(二): 景福宮・宗廟・札嘎其市場休館',
@@ -2905,7 +2905,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
         'status_rows': [['今天 12/29（二）',
                          '今天12/29（二）：景福宮（#14）與宗廟（#67）週二定休，札嘎其市場（#22，12月第5個週二）休市；109處中106處開放；國立中央博物館09:30〜17:30、首爾館10:00〜18:00、德壽宮09:00〜21:00；首爾、釜山、濟州無氣象特報。'],
                         ['明天 12/30（三）', '姊妹麵條（#101）休；國立中央博物館與首爾館至21:00；宗廟文化日一般觀覽09:00〜17:30。多雲4/−4°C'],
-                        ['首爾天氣', '今日首爾：晴，{time} −5°C，高3°C、低−6°C，降水機率0%；日出07:46，日落17:21'],
+                        ['首爾天氣', '今日首爾：晴，04:40 −5°C，高3°C、低−6°C，降水機率0%；日出07:46，日落17:21'],
                         ['12/29（二）至 1/4（一）',
                          '30日（三）：姊妹麵條；博物館・首爾館21:00；宗廟文化日。31日（四）：無休；廣安里倒數23:50；N首爾塔纜車24:00。1月1日（五）：6處休（#13·17·53·66·78·81）；N首爾塔觀景台休館開始。1月3日（日）：6處。1月4日（一）：#41·61·78＋通仁市場便當咖啡館。']],
         'go_h': '今日營業時間與本週預定',
@@ -2914,7 +2914,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 '週二定休3處：景福宮（#14）與宗廟（#67）12月30日（三）09:00重開（入場16:00、16:30）；釜山札嘎其市場水產中心（#22）第1、3、5個週二休市（今日為12月第5個週二）。德壽宮、Leeum、肉膾姊妹店週一休後重開；萬善 '
                 'Hof（#38）12:00〜05:00營業。'],
                ['首都圈：無特報 — 寒流注意報僅江原（氣象廳13:00，28日發布）',
-                '{time} KST '
+                '04:40 KST '
                 '氣象廳特報現況（weather.go.kr，12月28日13:00發布）首爾、仁川、京畿、釜山、濟州均無生效特報，亦無預備特報。江原8地區自12月28日21:00起寒流注意報（第12-347號）；江原東海岸・慶北乾燥注意報；東海4海域風浪注意報；鬱陵島・獨島強風注意報。濟州陸上・海上均無特報。'],
                ['本週預定',
                 '12月30日（三）：姊妹麵條（#101）休；國立中央博物館與首爾館至21:00；宗廟文化日一般觀覽（09:00〜17:30）。12月31日（四）：無休 — '
@@ -2935,11 +2935,11 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 '宮殿觀覽規則（royal.khs.go.kr）、Kakao '
                 '商家面板、濟州休館名冊、氣象廳特報（weather.go.kr）、機場氣象（amo.kma.go.kr）、濟州機場運航資訊（airport.co.kr/jeju）— 各列於本頁末尾連結。']],
         'wx_h': '今日首爾：晴，3/−6°C，降水機率0%',
-        'wx_b': '{time} 晴，−5°C（體感−6°C），西北微風。今日晴，高3°C、低−6°C，無降水。週三多雲4/−4°C；週四雪3/−6°C（65%）；1月1日（五）晴 '
+        'wx_b': '04:40 晴，−5°C（體感−6°C），西北微風。今日晴，高3°C、低−6°C，無降水。週三多雲4/−4°C；週四雪3/−6°C（65%）；1月1日（五）晴 '
                 '−6/−12°C。日出07:46，日落17:21。',
         'act': [['首爾、仁川、京畿天氣',
-                 '{time} KST '
-                 '氣象廳特報現況首爾、仁川、京畿、釜山、濟州無特報，亦無預備特報。江原8地區自12月28日21:00起寒流注意報；江原東海岸・慶北乾燥注意報；東海4海域風浪注意報；鬱陵島・獨島強風注意報。首爾：晴，{time} '
+                 '04:40 KST '
+                 '氣象廳特報現況首爾、仁川、京畿、釜山、濟州無特報，亦無預備特報。江原8地區自12月28日21:00起寒流注意報；江原東海岸・慶北乾燥注意報；東海4海域風浪注意報；鬱陵島・獨島強風注意報。首爾：晴，04:40 '
                  '−5°C，高3°C、低−6°C，無降水。'],
                 ['今日首爾',
                  '景福宮與宗廟週二定休；德壽宮09:00〜21:00重開；國立中央博物館09:30〜17:30（入場17:00）；首爾館10:00〜18:00；Coex水族館10:00〜20:00；咖啡韓藥房10:00〜22:00；N首爾塔10:00〜23:00；首爾天空10:30〜22:00；DDP '
@@ -2953,12 +2953,12 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 ['今天有公休的地方嗎？',
                  '今日12月29日（二）有3處公休：景福宮（#14）與宗廟（#67）週二定休，釜山札嘎其市場水產中心（#22）第1、3、5個週二休市（今日為12月第5個週二）。已查109處中其餘106處開放；德壽宮、Leeum、肉膾姊妹店週一休後重開。']],
         'city': [['穿著',
-                  '{time} −5°C（體感−6°C），高3°C、低−6°C，全日晴無降水：保暖冬季外套、手套、圍巾與防滑鞋。12月31日（四）有雪（65%），元旦晴但更冷：高−6°C、低−12°C。']],
+                  '04:40 −5°C（體感−6°C），高3°C、低−6°C，全日晴無降水：保暖冬季外套、手套、圍巾與防滑鞋。12月31日（四）有雪（65%），元旦晴但更冷：高−6°C、低−12°C。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '今日首爾預報：晴，高3°C、低−6°C，降水機率0%，{time} −5°C；週三多雲4/−4°C，週四雪3/−6°C（65%），1月1日晴 −6/−12°C']]]},
+                  '今日首爾預報：晴，高3°C、低−6°C，降水機率0%，04:40 −5°C；週三多雲4/−4°C，週四雪3/−6°C（65%），1月1日晴 −6/−12°C']]]},
  'cn': {'for': '2026-12-29',
         'calm': False,
         'title': '12/29(周二): 景福宫・宗庙・扎嘎其市场休馆',
@@ -2981,7 +2981,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
         'status_rows': [['今天 12/29（二）',
                          '今天12/29（二）：景福宫（#14）与宗庙（#67）周二定休，扎嘎其市场（#22，12月第5个周二）休市；109处中106处开放；国立中央博物馆09:30〜17:30、首尔馆10:00〜18:00、德寿宫09:00〜21:00；首尔、釜山、济州无气象特报。'],
                         ['明天 12/30（三）', '姊妹面条（#101）休；国立中央博物馆与首尔馆至21:00；宗庙文化日一般观览09:00〜17:30。多云4/−4°C'],
-                        ['首尔天气', '今日首尔：晴，{time} −5°C，高3°C、低−6°C，降水概率0%；日出07:46，日落17:21'],
+                        ['首尔天气', '今日首尔：晴，04:40 −5°C，高3°C、低−6°C，降水概率0%；日出07:46，日落17:21'],
                         ['12/29（二）至 1/4（一）',
                          '30日（三）：姊妹面条；博物馆・首尔馆21:00；宗庙文化日。31日（四）：无休；广安里倒计时23:50；N首尔塔缆车24:00。1月1日（五）：6处休（#13·17·53·66·78·81）；N首尔塔观景台休馆开始。1月3日（日）：6处。1月4日（一）：#41·61·78＋通仁市场便当咖啡馆。']],
         'go_h': '今日营业时间与本周预定',
@@ -2990,7 +2990,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 '周二定休3处：景福宫（#14）与宗庙（#67）12月30日（周三）09:00重开（入场16:00、16:30）；釜山扎嘎其市场水产中心（#22）第1、3、5个周二休市（今日为12月第5个周二）。德寿宫、Leeum、肉脍姊妹家周一休后重开；万善 '
                 'Hof（#38）12:00〜05:00营业。'],
                ['首都圈：无特报 — 寒潮注意报仅江原（气象厅13:00，28日发布）',
-                '{time} KST '
+                '04:40 KST '
                 '气象厅特报现况（weather.go.kr，12月28日13:00发布）首尔、仁川、京畿、釜山、济州均无生效特报，亦无预备特报。江原8地区自12月28日21:00起寒潮注意报（第12-347号）；江原东海岸・庆北干燥注意报；东海4海域风浪注意报；郁陵岛・独岛强风注意报。济州陆上・海上均无特报。'],
                ['本周预定',
                 '12月30日（周三）：姊妹面条（#101）休；国立中央博物馆与首尔馆至21:00；宗庙文化日一般观览（09:00〜17:30）。12月31日（周四）：无休 — '
@@ -3011,11 +3011,11 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 '宫殿观览规则（royal.khs.go.kr）、Kakao '
                 '商家面板、济州休馆名册、气象厅特报（weather.go.kr）、机场气象（amo.kma.go.kr）、济州机场运航信息（airport.co.kr/jeju）— 各列于本页末尾链接。']],
         'wx_h': '今日首尔：晴，3/−6°C，降水概率0%',
-        'wx_b': '{time} 晴，−5°C（体感−6°C），西北微风。今日晴，高3°C、低−6°C，无降水。周三多云4/−4°C；周四雪3/−6°C（65%）；1月1日（五）晴 '
+        'wx_b': '04:40 晴，−5°C（体感−6°C），西北微风。今日晴，高3°C、低−6°C，无降水。周三多云4/−4°C；周四雪3/−6°C（65%）；1月1日（五）晴 '
                 '−6/−12°C。日出07:46，日落17:21。',
         'act': [['首尔、仁川、京畿天气',
-                 '{time} KST '
-                 '气象厅特报现况首尔、仁川、京畿、釜山、济州无特报，亦无预备特报。江原8地区自12月28日21:00起寒潮注意报；江原东海岸・庆北干燥注意报；东海4海域风浪注意报；郁陵岛・独岛强风注意报。首尔：晴，{time} '
+                 '04:40 KST '
+                 '气象厅特报现况首尔、仁川、京畿、釜山、济州无特报，亦无预备特报。江原8地区自12月28日21:00起寒潮注意报；江原东海岸・庆北干燥注意报；东海4海域风浪注意报；郁陵岛・独岛强风注意报。首尔：晴，04:40 '
                  '−5°C，高3°C、低−6°C，无降水。'],
                 ['今日首尔',
                  '景福宫与宗庙周二定休；德寿宫09:00〜21:00重开；国立中央博物馆09:30〜17:30（入场17:00）；首尔馆10:00〜18:00；Coex水族馆10:00〜20:00；咖啡韩药房10:00〜22:00；N首尔塔10:00〜23:00；首尔天空10:30〜22:00；DDP '
@@ -3030,12 +3030,12 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 ['今天有公休的地方吗？',
                  '今日12月29日（周二）有3处公休：景福宫（#14）与宗庙（#67）周二定休，釜山扎嘎其市场水产中心（#22）第1、3、5个周二休市（今日为12月第5个周二）。已查109处中其余106处开放；德寿宫、Leeum、肉脍姊妹家周一休后重开。']],
         'city': [['穿着',
-                  '{time} −5°C（体感−6°C），高3°C、低−6°C，全日晴无降水：保暖冬季外套、手套、围巾与防滑鞋。12月31日（四）有雪（65%），元旦晴但更冷：高−6°C、低−12°C。']],
+                  '04:40 −5°C（体感−6°C），高3°C、低−6°C，全日晴无降水：保暖冬季外套、手套、围巾与防滑鞋。12月31日（四）有雪（65%），元旦晴但更冷：高−6°C、低−12°C。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '今日首尔预报：晴，高3°C、低−6°C，降水概率0%，{time} −5°C；周三多云4/−4°C，周四雪3/−6°C（65%），1月1日晴 −6/−12°C']]]},
+                  '今日首尔预报：晴，高3°C、低−6°C，降水概率0%，04:40 −5°C；周三多云4/−4°C，周四雪3/−6°C（65%），1月1日晴 −6/−12°C']]]},
  'es': {'for': '2026-12-29',
         'calm': False,
         'title': 'Mar 29 dic: cierran Gyeongbokgung, Jongmyo y Jagalchi',
@@ -3085,7 +3085,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                          'Cierra Jamae Guksu (#101); Museo Nacional y MMCA Seúl hasta las 21:00; Jongmyo, Día de la '
                          'Cultura, visita general 09:00–17:30. Nubosidad mayor, 4/−4 °C'],
                         ['Seúl hoy',
-                         'Seúl hoy: despejado, −5 °C a las {time}, máxima 3 °C y mínima −6 °C, 0% de precipitación; '
+                         'Seúl hoy: despejado, −5 °C a las 04:40, máxima 3 °C y mínima −6 °C, 0% de precipitación; '
                          'amanecer 07:46, atardecer 17:21'],
                         ['Mar 29 – lun 4 ene',
                          'Mié 30: Jamae Guksu; Museo Nacional y MMCA Seúl hasta las 21:00; Jongmyo, Día de la '
@@ -3103,7 +3103,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 '3.er y 5.º martes (hoy, quinto martes de diciembre). Deoksugung, Leeum y Yukhoe Jamaejip vuelven '
                 'tras el lunes, y Manseon Hof (#38) abre 12:00–05:00.'],
                ['Área capital: sin aviso — ola de frío solo en Gangwon (KMA 13:00, 28 dic)',
-                'A las {time} KST la tabla de avisos de la KMA (weather.go.kr, emitida el 28 de diciembre a las '
+                'A las 04:40 KST la tabla de avisos de la KMA (weather.go.kr, emitida el 28 de diciembre a las '
                 '13:00) no tiene fila para Seúl, Incheon, Gyeonggi, Busan ni Jeju, y no hay aviso preliminar. Aviso '
                 'de ola de frío para ocho distritos de Gangwon desde las 21:00 del 28 de diciembre (12-347); aviso '
                 'de sequedad para la costa este de Gangwon y Gyeongbuk; aviso de oleaje en cuatro zonas del mar del '
@@ -3148,15 +3148,15 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                 'boletines KMA (weather.go.kr), el tiempo en los aeropuertos (amo.kma.go.kr) y las operaciones del '
                 'aeropuerto de Jeju (airport.co.kr/jeju) — cada fila enlaza su fuente al pie de esta página.']],
         'wx_h': 'Seúl hoy: despejado, 3/−6 °C, 0% de precipitación',
-        'wx_b': 'Despejado a las {time}, −5 °C (sensación −6 °C), viento flojo del noroeste. Hoy despejado, máxima 3 '
+        'wx_b': 'Despejado a las 04:40, −5 °C (sensación −6 °C), viento flojo del noroeste. Hoy despejado, máxima 3 '
                 '°C y mínima −6 °C, sin precipitación. Miércoles nubosidad mayor 4/−4 °C; jueves nieve 3/−6 °C '
                 '(65%); viernes 1 de enero despejado, −6/−12 °C. Amanecer 07:46, atardecer 17:21.',
         'act': [['Tiempo en Seúl, Incheon y Gyeonggi',
-                 'A las {time} KST la tabla de avisos de la KMA no tiene fila para Seúl, Incheon, Gyeonggi, Busan ni '
+                 'A las 04:40 KST la tabla de avisos de la KMA no tiene fila para Seúl, Incheon, Gyeonggi, Busan ni '
                  'Jeju, y no hay aviso preliminar. Aviso de ola de frío para ocho distritos de Gangwon desde las '
                  '21:00 del 28 de diciembre; aviso de sequedad para la costa este de Gangwon y Gyeongbuk; aviso de '
                  'oleaje en cuatro zonas del mar del Este; viento fuerte en Ulleung·Dokdo. Seúl: despejado, −5 °C a '
-                 'las {time}, máxima 3 °C, mínima −6 °C, sin precipitación.'],
+                 'las 04:40, máxima 3 °C, mínima −6 °C, sin precipitación.'],
                 ['Hoy en Seúl',
                  'Gyeongbokgung y Jongmyo cierran por su descanso de martes; Deoksugung vuelve 09:00–21:00; Museo '
                  'Nacional de Corea 09:30–17:30 (última entrada 17:00); MMCA Seúl 10:00–18:00; Coex Aquarium '
@@ -3189,7 +3189,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                  '1.er, 3.er y 5.º martes (hoy es el quinto martes de diciembre). Los otros 106 de los 109 '
                  'comprobados están abiertos; Deoksugung, Leeum y Yukhoe Jamaejip vuelven tras el lunes.']],
         'city': [['Qué ponerse',
-                  '−5 °C a las {time} (sensación −6 °C), máxima de 3 °C y mínima de −6 °C, despejado todo el día sin '
+                  '−5 °C a las 04:40 (sensación −6 °C), máxima de 3 °C y mínima de −6 °C, despejado todo el día sin '
                   'precipitación: abrigo de invierno, guantes, bufanda y calzado con agarre para el hielo de la '
                   'mañana. El jueves 31 de diciembre hay nieve (65%) y el día de Año Nuevo sale despejado pero mucho '
                   'más frío: máxima −6 °C, mínima −12 °C.']],
@@ -3198,7 +3198,7 @@ DAY_COPY = {'en': {'for': '2026-12-29',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   'la previsión de Seúl para hoy: despejado, máxima 3 °C y mínima −6 °C, 0% de precipitación; ahora '
-                  '−5 °C a las {time}; miércoles nubosidad mayor 4/−4 °C, jueves nieve 3/−6 °C (65%), viernes 1 de '
+                  '−5 °C a las 04:40; miércoles nubosidad mayor 4/−4 °C, jueves nieve 3/−6 °C (65%), viernes 1 de '
                   'enero despejado −6/−12 °C']]]}}
 
 # The day copy replaces whole fields, and only the named rows of the lists, so a
@@ -3350,38 +3350,38 @@ JEJU_SRC = {}
 METRO_NOTICES = {'en': ['Capital area: no weather advisory — cold-wave advisory only for Gangwon (KMA 13:00, 28 Dec); Jeju clear on '
         'land and at sea',
         [['Capital area at 0 — no advisory in Seoul·Incheon·Gyeonggi·Busan·Jeju (KMA 13:00, 28 Dec)',
-          'At {time} KST the KMA warning table (weather.go.kr, issued 13:00 on 28 December) lists no advisory row '
-          'for Seoul, Incheon, Gyeonggi, Busan or Jeju, and no preliminary advisory. A cold-wave advisory is in '
-          'effect for eight districts of Gangwon from 21:00 on 28 December (12-347); dry advisory for the Gangwon '
-          'east coast and Gyeongbuk; wind-wave advisory on four East Sea far-sea zones; strong wind Ulleung·Dokdo.'],
+          'At 04:40 KST the KMA warning table (weather.go.kr, issued 13:00 on 28 December) lists no advisory row for '
+          'Seoul, Incheon, Gyeonggi, Busan or Jeju, and no preliminary advisory. A cold-wave advisory is in effect '
+          'for eight districts of Gangwon from 21:00 on 28 December (12-347); dry advisory for the Gangwon east '
+          'coast and Gyeongbuk; wind-wave advisory on four East Sea far-sea zones; strong wind Ulleung·Dokdo.'],
          ['Seoul today',
-          'Clear, −5 °C at {time} (feels −6 °C), high 3 °C, low −6 °C, no precipitation. Wednesday mostly cloudy '
-          '4/−4 °C; Thursday snow 3/−6 °C (65%).']]],
+          'Clear, −5 °C at 04:40 (feels −6 °C), high 3 °C, low −6 °C, no precipitation. Wednesday mostly cloudy 4/−4 '
+          '°C; Thursday snow 3/−6 °C (65%).']]],
  'ja': ['首都圏：気象特報なし — 寒波注意報は江原のみ（気象庁13:00、28日発表）。済州は陸上・海上とも特報なし',
         [['首都圏は0 — ソウル・仁川・京畿・釜山・済州に発効中の特報なし（気象庁13:00、28日発表）',
-          '{time} '
+          '04:40 '
           'KST時点の気象庁特報現況（weather.go.kr、12月28日13:00発表）でソウル・仁川・京畿・釜山・済州に特報行はなく、予備特報もありません。江原8地域に12月28日21:00から寒波注意報（第12-347号）が発効中。江原東海岸・慶北に乾燥注意報、東海4海域に風浪注意報、鬱陵島・独島に強風注意報。'],
-         ['本日のソウル', '晴れ、{time}時点−5℃（体感−6℃）、最高3℃・最低−6℃、降水なし。水曜は曇り4/−4℃、木曜は雪3/−6℃（65%）。']]],
+         ['本日のソウル', '晴れ、04:40時点−5℃（体感−6℃）、最高3℃・最低−6℃、降水なし。水曜は曇り4/−4℃、木曜は雪3/−6℃（65%）。']]],
  'tw': ['首都圈：無特報 — 寒流注意報僅江原（氣象廳13:00，28日發布）。濟州陸上・海上均無特報',
         [['首都圈為0 — 首爾、仁川、京畿、釜山、濟州無生效特報（氣象廳13:00，28日發布）',
-          '{time} KST '
+          '04:40 KST '
           '氣象廳特報現況（weather.go.kr，12月28日13:00發布）首爾、仁川、京畿、釜山、濟州均無特報，亦無預備特報。江原8地區自12月28日21:00起寒流注意報（第12-347號）；江原東海岸・慶北乾燥注意報；東海4海域風浪注意報；鬱陵島・獨島強風注意報。'],
-         ['今日首爾', '晴，{time} −5°C（體感−6°C），高3°C、低−6°C，無降水。週三多雲4/−4°C，週四雪3/−6°C（65%）。']]],
+         ['今日首爾', '晴，04:40 −5°C（體感−6°C），高3°C、低−6°C，無降水。週三多雲4/−4°C，週四雪3/−6°C（65%）。']]],
  'cn': ['首都圈：无特报 — 寒潮注意报仅江原（气象厅13:00，28日发布）。济州陆上・海上均无特报',
         [['首都圈为0 — 首尔、仁川、京畿、釜山、济州无生效特报（气象厅13:00，28日发布）',
-          '{time} KST '
+          '04:40 KST '
           '气象厅特报现况（weather.go.kr，12月28日13:00发布）首尔、仁川、京畿、釜山、济州均无特报，亦无预备特报。江原8地区自12月28日21:00起寒潮注意报（第12-347号）；江原东海岸・庆北干燥注意报；东海4海域风浪注意报；郁陵岛・独岛强风注意报。'],
-         ['今日首尔', '晴，{time} −5°C（体感−6°C），高3°C、低−6°C，无降水。周三多云4/−4°C，周四雪3/−6°C（65%）。']]],
+         ['今日首尔', '晴，04:40 −5°C（体感−6°C），高3°C、低−6°C，无降水。周三多云4/−4°C，周四雪3/−6°C（65%）。']]],
  'es': ['Área capital: sin aviso — ola de frío solo en Gangwon (KMA 13:00, 28 dic); Jeju sin aviso en tierra ni en '
         'el mar',
         [['Área capital en 0 — sin aviso en Seúl·Incheon·Gyeonggi·Busan·Jeju (KMA 13:00, 28 dic)',
-          'A las {time} KST la tabla de avisos de la KMA (weather.go.kr, emitida el 28 de diciembre a las 13:00) no '
+          'A las 04:40 KST la tabla de avisos de la KMA (weather.go.kr, emitida el 28 de diciembre a las 13:00) no '
           'tiene fila para Seúl, Incheon, Gyeonggi, Busan ni Jeju, y no hay aviso preliminar. Aviso de ola de frío '
           'para ocho distritos de Gangwon desde las 21:00 del 28 de diciembre (12-347); aviso de sequedad para la '
           'costa este de Gangwon y Gyeongbuk; aviso de oleaje en cuatro zonas del mar del Este; viento fuerte en '
           'Ulleung·Dokdo.'],
          ['Seúl hoy',
-          'Despejado, −5 °C a las {time} (sensación −6 °C), máxima 3 °C, mínima −6 °C, sin precipitación. Miércoles '
+          'Despejado, −5 °C a las 04:40 (sensación −6 °C), máxima 3 °C, mínima −6 °C, sin precipitación. Miércoles '
           'nubosidad mayor 4/−4 °C; jueves nieve 3/−6 °C (65%).']]]}
 
 for _lang, _pair in METRO_NOTICES.items():
@@ -3391,7 +3391,7 @@ METRO_SRC = {'en': [['KMA special reports — capital area',
          ['{src_short}, {time} KST',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          'KMA warning table at {time} KST on 29 December 2026 (issued 13:00 on 28 December): no row for Seoul, '
+          'KMA warning table at 04:40 KST on 29 December 2026 (issued 13:00 on 28 December): no row for Seoul, '
           'Incheon, Gyeonggi, Busan or Jeju; no preliminary advisory. In effect from 21:00 on 28 December: cold-wave '
           'advisory Gangwon (Cheorwon, Hwacheon, Pyeongchang·Hongcheon·Yanggu·Inje highlands, Yanggu·Inje plains); '
           'strong wind Ulleung·Dokdo; wind-wave advisory on four East Sea far-sea zones; dry advisory Gangwon east '
@@ -3400,25 +3400,25 @@ METRO_SRC = {'en': [['KMA special reports — capital area',
          ['{src_short}, {time} KST',
           '気象庁 (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          '2026年12月29日{time} KST時点の気象庁特報現況（12月28日13:00発表）：ソウル・仁川・京畿・釜山・済州の行なし、予備特報なし。12月28日21:00から発効：寒波注意報 '
+          '2026年12月29日04:40 KST時点の気象庁特報現況（12月28日13:00発表）：ソウル・仁川・京畿・釜山・済州の行なし、予備特報なし。12月28日21:00から発効：寒波注意報 '
           '江原（鉄原・華川・平昌・洪川・楊口・麟蹄の山地、楊口・麟蹄の平地）、強風注意報 鬱陵島・独島、風浪注意報 東海4海域、乾燥注意報 江原東海岸・慶北。']]],
  'tw': [['氣象廳特報 — 首都圈',
          ['{src_short}, {time} KST',
           '氣象廳 (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          '2026年12月29日{time} KST 氣象廳特報現況（12月28日13:00發布）：首爾、仁川、京畿、釜山、濟州無列、無預備特報。自12月28日21:00生效：寒流注意報 '
+          '2026年12月29日04:40 KST 氣象廳特報現況（12月28日13:00發布）：首爾、仁川、京畿、釜山、濟州無列、無預備特報。自12月28日21:00生效：寒流注意報 '
           '江原（鐵原・華川・平昌・洪川・楊口・麟蹄山區，楊口・麟蹄平地）、強風注意報 鬱陵島・獨島、風浪注意報 東海4海域、乾燥注意報 江原東海岸・慶北。']]],
  'cn': [['气象厅特报 — 首都圈',
          ['{src_short}, {time} KST',
           '气象厅 (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          '2026年12月29日{time} KST 气象厅特报现况（12月28日13:00发布）：首尔、仁川、京畿、釜山、济州无列、无预备特报。自12月28日21:00生效：寒潮注意报 '
+          '2026年12月29日04:40 KST 气象厅特报现况（12月28日13:00发布）：首尔、仁川、京畿、釜山、济州无列、无预备特报。自12月28日21:00生效：寒潮注意报 '
           '江原（铁原・华川・平昌・洪川・杨口・麟蹄山区，杨口・麟蹄平地）、强风注意报 郁陵岛・独岛、风浪注意报 东海4海域、干燥注意报 江原东海岸・庆北。']]],
  'es': [['Boletines KMA — área capital',
          ['{src_short}, {time} KST',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          'tabla de avisos de la KMA a las {time} KST del 29 de diciembre de 2026 (emitida el 28 de diciembre a las '
+          'tabla de avisos de la KMA a las 04:40 KST del 29 de diciembre de 2026 (emitida el 28 de diciembre a las '
           '13:00): sin fila para Seúl, Incheon, Gyeonggi, Busan ni Jeju; sin aviso preliminar. En efecto desde las '
           '21:00 del 28 de diciembre: aviso de ola de frío Gangwon (Cheorwon, Hwacheon, tierras altas de '
           'Pyeongchang·Hongcheon·Yanggu·Inje, llanuras de Yanggu·Inje); viento fuerte Ulleung·Dokdo; aviso de oleaje '
@@ -3442,28 +3442,28 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           'official boards: Incheon at airport.kr, Gimhae at airport.co.kr.'],
          ['Seoul, Incheon and Gyeonggi',
           'No weather advisory is in effect in Seoul, Incheon or Gyeonggi; a cold-wave advisory applies only to '
-          'eight districts of Gangwon. Seoul: clear, −5 °C at {time}, high 3 °C, low −6 °C.']]],
+          'eight districts of Gangwon. Seoul: clear, −5 °C at 04:40, high 3 °C, low −6 °C.']]],
  'ja': ['空港の運航状況 — 仁川（ICN）・金海（PUS）・済州（CJU）：済州は03:00 KST観測、空港特報なし。本日10便が事前欠航（国内8・国際2）',
         [['済州（CJU）— 03:00 KST',
           'くもり、8.6℃（体感6.5℃）、北西7ノット、視程10km以上、雲底4,000フィート。空港特報なし（ウインドシア・強風特報は28日に終了）。本日の運航計画（韓国空港公社）：10便が事前欠航 — '
           '国内線出発4（RS6306 08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40、エアソウル金浦行き）、国内線到着4（RS6347 07:15、RS6407 '
           '11:15、RS6419 14:55、RS6439 19:55）、国際線出発1（HO1632 12:10 南京）、国際線到着1（HO1631 11:10 南京、中国東方航空）。'],
          ['仁川（ICN）・金海（PUS）', '2時間以内の最新値がない限り遅延・欠航便数は記しません — 各空港の公式ボード（仁川：airport.kr、金海：airport.co.kr）で確認してください。'],
-         ['ソウル・仁川・京畿', 'ソウル・仁川・京畿に気象特報はありません（寒波注意報は江原8地域のみ）。ソウル：晴れ、{time}時点−5℃、最高3℃・最低−6℃。']]],
+         ['ソウル・仁川・京畿', 'ソウル・仁川・京畿に気象特報はありません（寒波注意報は江原8地域のみ）。ソウル：晴れ、04:40時点−5℃、最高3℃・最低−6℃。']]],
  'tw': ['機場運航狀況 — 仁川（ICN）、金海（PUS）、濟州（CJU）：濟州 03:00 KST 觀測，無機場特報；今日10航班預先取消（國內8、國際2）',
         [['濟州（CJU）— 03:00 KST',
           '多雲、8.6°C（體感6.5°C）、西北風7節、能見度10公里以上、雲底4,000英尺。無機場特報（風切與強風特報已於28日結束）。本日運航計畫（韓國機場公社）：10航班預先取消 — 國內線出發4（RS6306 '
           '08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40，易斯達金浦）、國內線抵達4（RS6347 07:15、RS6407 11:15、RS6419 14:55、RS6439 '
           '19:55）、國際線出發1（HO1632 12:10 南京）、國際線抵達1（HO1631 11:10 南京，中國東方航空）。'],
          ['仁川（ICN）與金海（PUS）', '沒有兩小時內的最新實測就不列延誤・取消班次數 — 請查各機場官方看板（仁川：airport.kr，金海：airport.co.kr）。'],
-         ['首爾・仁川・京畿', '首爾・仁川・京畿無氣象特報（寒流注意報僅江原8地區）。首爾：晴，{time} −5°C，高3°C、低−6°C。']]],
+         ['首爾・仁川・京畿', '首爾・仁川・京畿無氣象特報（寒流注意報僅江原8地區）。首爾：晴，04:40 −5°C，高3°C、低−6°C。']]],
  'cn': ['机场运航状况 — 仁川（ICN）、金海（PUS）、济州（CJU）：济州 03:00 KST 观测，无机场特报；今日10航班预先取消（国内8、国际2）',
         [['济州（CJU）— 03:00 KST',
           '多云、8.6°C（体感6.5°C）、西北风7节、能见度10公里以上、云底4,000英尺。无机场特报（风切与强风特报已于28日结束）。本日运航计划（韩国机场公社）：10航班预先取消 — 国内线出发4（RS6306 '
           '08:05、RS6408 11:45、RS6356 16:05、RS6502 20:40，易斯达金浦）、国内线到达4（RS6347 07:15、RS6407 11:15、RS6419 14:55、RS6439 '
           '19:55）、国际线出发1（HO1632 12:10 南京）、国际线到达1（HO1631 11:10 南京，中国东方航空）。'],
          ['仁川（ICN）与金海（PUS）', '没有两小时内的最新实测就不列延误・取消班次数 — 请查各机场官方看板（仁川：airport.kr，金海：airport.co.kr）。'],
-         ['首尔・仁川・京畿', '首尔・仁川・京畿无气象特报（寒潮注意报仅江原8地区）。首尔：晴，{time} −5°C，高3°C、低−6°C。']]],
+         ['首尔・仁川・京畿', '首尔・仁川・京畿无气象特报（寒潮注意报仅江原8地区）。首尔：晴，04:40 −5°C，高3°C、低−6°C。']]],
  'es': ['Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): observación de Jeju 03:00 KST, sin '
         'aviso aeronáutico; 10 vuelos de Jeju precancelados hoy (8 nacionales, 2 internacionales)',
         [['Jeju (CJU) — 03:00 KST',
@@ -3478,7 +3478,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           'consulta los paneles oficiales: Incheon en airport.kr, Gimhae en airport.co.kr.'],
          ['Seúl, Incheon y Gyeonggi',
           'Sin aviso meteorológico en Seúl, Incheon ni Gyeonggi; el aviso de ola de frío es solo para ocho distritos '
-          'de Gangwon. Seúl: despejado, −5 °C a las {time}, máxima 3 °C, mínima −6 °C.']]]}
+          'de Gangwon. Seúl: despejado, −5 °C a las 04:40, máxima 3 °C, mínima −6 °C.']]]}
 
 for _lang, _pair in AIRPORT_LIVE.items():
     PAGES[_lang]['airport_h'], PAGES[_lang]['airport_rows'] = _pair
