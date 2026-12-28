@@ -5,7 +5,7 @@ Static checks on the repo tree; --live also fetches the public URLs.
 Exit 1 on any failure so a scheduler/CI step can alert.
 390px overflow needs a real browser and is reported as SKIP here.
 """
-import json, re, sys, urllib.request
+import ast, json, re, sys, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
@@ -74,6 +74,172 @@ check("rich notice sync with spots.json", not _mismatch, ",".join(_mismatch[:5])
 for _slug in ["airport-transfer","arrival-checklist","booking-app-check","day-route","locker-fit","night-arrival","order-card","seoul-transit-map","subway-cost-calc"]:
     check(f"cn/tools/{_slug} redirect", (ROOT/f"cn/tools/{_slug}/index.html").exists())
 check("Dataset license CC BY 4.0", "creativecommons.org/licenses/by/4.0" in (ROOT/"stats/index.html").read_text())
+
+# ── 1229 pre-deploy guards ─────────────────────────────────────────────────
+# (1) airline flight code ↔ multilingual airline name. On 12-29 Air Seoul (RS)
+# was written as 易斯达 (Eastar, ZE) and Juneyao (HO) as China Eastern (MU).
+_AIRLINE_ALIASES = {
+    "RS": ["Air Seoul", "에어서울", "エアソウル", "首爾航空", "首尔航空"],
+    "ZE": ["Eastar Jet", "Eastar", "이스타항공", "イースター航空", "イースター", "易斯達航空", "易斯达航空", "易斯達", "易斯达"],
+    "HO": ["Juneyao Air", "Juneyao", "吉祥航空"],
+    "MU": ["China Eastern", "中國東方航空", "中国東方航空", "東方航空", "东方航空"],
+    "KE": ["Korean Air", "大韓航空", "大韩航空"],
+    "OZ": ["Asiana Airlines", "Asiana", "アシアナ航空", "アシアナ", "韓亞航空", "韩亚航空"],
+    "7C": ["Jeju Air", "チェジュ航空", "濟州航空", "济州航空"],
+    "TW": ["T'way Air", "T'way", "Tway Air", "Tway", "ティーウェイ航空", "ティーウェイ", "德威航空"],
+    "LJ": ["Jin Air", "ジンエアー", "真航空"],
+}
+_ALIAS_LIST = sorted([(a, c) for c, arr in _AIRLINE_ALIASES.items() for a in arr],
+                     key=lambda x: -len(x[0]))
+_AIR_NAME_RE = re.compile("|".join(re.escape(a) for a, _ in _ALIAS_LIST), re.I)
+_AIR_ALIAS_CODE = {a.lower(): c for a, c in _ALIAS_LIST}
+_AIR_CODE_RE = re.compile(r"(?<![A-Za-z0-9])(RS|ZE|HO|MU|KE|OZ|7C|TW|LJ)\s?(\d{2,4})(?![0-9])")
+
+def _air_segments(text):
+    """Split into sentence / parenthesis clauses (full-width punctuation normalised)."""
+    text = text.translate(str.maketrans({"（": "(", "）": ")", "；": ";", "．": ".", "！": "!", "？": "?"}))
+    out = []
+    for part in re.split(r"[。！？!?;；\n]|(?<=\.)(?=\s|$)", text):
+        buf, cur, depth = "", "", 0
+        for ch in part:
+            if ch == "(":
+                out.append(buf); buf, cur, depth = "", "", depth + 1
+            elif ch == ")" and depth > 0:
+                out.append(cur); cur, depth = "", depth - 1
+            elif depth > 0:
+                cur += ch
+            else:
+                buf += ch
+        out.append(cur if depth > 0 else buf)
+    return out
+
+def _airline_mismatch(label, text):
+    bad = []
+    for seg in _air_segments(text):
+        codes = {m.group(1) for m in _AIR_CODE_RE.finditer(seg)}
+        names = {_AIR_ALIAS_CODE[m.group(0).lower()] for m in _AIR_NAME_RE.finditer(seg)}
+        if codes and names and codes != names:
+            bad.append(f"{label} codes={sorted(codes)} names={sorted(names)} «{seg.strip()[:110]}»")
+    return bad
+
+_alert_srcs, _air_docs = [], []
+_ta = json.loads((ROOT/"hub/data/today-alerts.json").read_text())
+def _walk_alerts(o, p=""):
+    if isinstance(o, dict):
+        for k, v in o.items(): _walk_alerts(v, f"{p}.{k}")
+    elif isinstance(o, list):
+        for i, v in enumerate(o): _walk_alerts(v, f"{p}[{i}]")
+    elif isinstance(o, str):
+        _alert_srcs.append((f"today-alerts.json{p}", o))
+_walk_alerts(_ta)
+_air_docs.append(("today-alerts.json", json.dumps(_ta, ensure_ascii=False)))
+# build script: AST string constants (implicit '...' '...' concatenations are merged)
+_py_strs = [n.value for n in ast.walk(ast.parse((ROOT/"scripts/build_alerts_pages.py").read_text()))
+            if isinstance(n, ast.Constant) and isinstance(n.value, str)]
+for _i, _ps in enumerate(_py_strs):
+    _alert_srcs.append((f"build_alerts_pages.py#{_i}", _ps))
+_air_docs.append(("build_alerts_pages.py", "\n".join(_py_strs)))
+def _html_text(t):
+    t = re.sub(r"<!--.*?-->|<script.*?</script>|<style.*?</style>", " ", t, flags=re.S)
+    return re.sub(r"<[^>]+>", " ", t)
+for _lf in ["en/alerts/index.html", "ja/alerts/index.html", "tw/alerts/index.html",
+            "cn/alerts/index.html", "es/alerts/index.html"]:
+    _lt2 = _html_text((ROOT/_lf).read_text())
+    _alert_srcs.append((_lf, _lt2)); _air_docs.append((_lf, _lt2))
+for _hf in ["index.html", "en/index.html", "ja/index.html", "tw/index.html",
+            "cn/index.html", "es/index.html"]:
+    _ht = (ROOT/_hf).read_text()
+    _hm = re.search(r"<!-- KTB-ALERTS:START.*?<!-- KTB-ALERTS:END.*?-->", _ht, re.S)
+    if not _hm:
+        check(f"{_hf} KTB-ALERTS block present", False)
+        continue
+    _bt = _html_text(_hm.group(0))
+    _alert_srcs.append((_hf + " KTB-ALERTS", _bt)); _air_docs.append((_hf + " KTB-ALERTS", _bt))
+_air_bad, _air_codes = [], 0
+for _lbl, _txt in _alert_srcs:
+    _air_codes += len(_AIR_CODE_RE.findall(_txt))
+    _air_bad += _airline_mismatch(_lbl, _txt)
+    if _lbl.rsplit(".", 1)[-1] in ("cn", "tw"):  # today-alerts.json cn/tw fields
+        if re.search(r"(Air Seoul|首尔航空|首爾航空|에어서울|RS\s?\d)", _txt) and re.search(r"易斯达|易斯達", _txt):
+            _air_bad.append(_lbl + ": Air Seoul context mixed with 易斯达/易斯達")
+        if re.search(r"(Juneyao|吉祥航空|HO\s?\d)", _txt) and re.search(r"东方航空|東方航空", _txt):
+            _air_bad.append(_lbl + ": Juneyao/HO context mixed with 东方航空/東方航空")
+# document level: RS/ZE/HO/MU names (the four coded airlines in the alert set)
+# may appear only where that airline's flight code also appears in the document.
+for _lbl, _dt in _air_docs:
+    _dc = {m.group(1) for m in _AIR_CODE_RE.finditer(_dt)}
+    _dn = {_AIR_ALIAS_CODE[m.group(0).lower()] for m in _AIR_NAME_RE.finditer(_dt)}
+    for _a in sorted((_dn & {"RS", "ZE", "HO", "MU"}) - _dc):
+        _air_bad.append(f"{_lbl}: {_a} name present with no {_a} flight code in the document")
+check("airline code↔name consistency (alerts json/script/5 pages/6 homes)",
+      not _air_bad, f"{len(_alert_srcs)} sources, {_air_codes} flight-code tokens" if not _air_bad
+      else " | ".join(_air_bad[:3]))
+
+# (2) localized pages: <title>+<h1> must carry the page's own language script.
+# Known pre-existing exceptions (cn. Worker relays the shared /tools/ pages with
+# an English static head) are allowlisted as WARN; any new page is FAIL.
+_LOCALE_RE = {"ja": re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]"),
+              "tw": re.compile(r"[\u4e00-\u9fff]"),
+              "cn": re.compile(r"[\u4e00-\u9fff]")}
+_ES_ACCENT = re.compile(r"[áéíóúñü¿¡]")
+_ES_WORDS = set("de la el en y los las del al para con por qué cómo cuándo gratis hoy guía viaje seúl corea un una es son a su sus más o lugares comida cerca".split())
+_LANG_ALLOW = {
+    "cn/tools/arrival-checklist/index.html",
+    "cn/tools/day-route/index.html",
+    "cn/tools/order-card/index.html",
+    "cn/tools/seoul-transit-map/index.html",
+    "cn/tools/subway-cost-calc/index.html",
+}
+_lang_pages, _lang_new, _lang_known = 0, [], []
+for _d in ("ja", "tw", "cn", "es"):
+    for _p in sorted((ROOT/_d).rglob("*.html")):
+        _lang_pages += 1
+        _lt = _p.read_text(errors="ignore")
+        _tm = re.search(r"<title[^>]*>(.*?)</title>", _lt, re.S | re.I)
+        _h1m = re.search(r"<h1[^>]*>(.*?)</h1>", _lt, re.S | re.I)
+        _head = re.sub(r"<[^>]+>", " ", ((_tm.group(1) if _tm else "") + " " + (_h1m.group(1) if _h1m else ""))).strip()
+        if _d == "es":
+            _hl = _head.lower()
+            _ok = bool(_ES_ACCENT.search(_hl)) or bool(set(re.findall(r"[a-z]+", _hl)) & _ES_WORDS)
+        else:
+            _ok = bool(_LOCALE_RE[_d].search(_head))
+        if not _ok:
+            _rel = _p.relative_to(ROOT).as_posix()
+            if _rel in _LANG_ALLOW: _lang_known.append(_rel)
+            else: _lang_new.append(_rel + " :: " + re.sub(r"\s+", " ", _head)[:70])
+print(f"INFO locale title/h1 scan: {_lang_pages} pages · allowlisted WARN {len(_lang_known)} · new {len(_lang_new)}")
+for _w in _lang_known: print("WARN locale title/h1 known limitation:", _w)
+check("locale title/h1 language (ja/tw/cn/es, new inflow only)", not _lang_new,
+      f"{_lang_pages} pages · known WARN {len(_lang_known)}" if not _lang_new else " | ".join(_lang_new[:5]))
+
+# (3a) arrival-checklist link cards must not carry a stale single-year 2026
+# label (2026–2027 range labels such as locker-fit are period labels, allowed).
+_OLD_2026 = re.compile(r"(?<![\d–—-])2026(?!\s*[–—-]\s*2027|\d)")
+_ARR_A = re.compile(r'<a\b([^>]*href=["\'][^"\']*arrival-checklist[^"\']*["\'][^>]*)>(.*?)</a>', re.S | re.I)
+_label_bad, _anchor_n = [], 0
+for _p in sorted(ROOT.rglob("*.html")):
+    if ".git" in _p.parts: continue
+    _t = _p.read_text(errors="ignore")
+    for _m in _ARR_A.finditer(_t):
+        _anchor_n += 1
+        _inner = re.sub(r"<[^>]+>", " ", _m.group(2))
+        _attrs = " ".join(re.findall(r'(?:title|aria-label)=["\']([^"\']*)["\']', _m.group(1), re.I))
+        _txt = re.sub(r"\s+", " ", _inner + " " + _attrs).strip()
+        if _OLD_2026.search(_txt):
+            _label_bad.append(_p.relative_to(ROOT).as_posix() + " :: " + _txt[:90])
+check("arrival-checklist card label no stale 2026", not _label_bad,
+      f"{_anchor_n} anchors" if not _label_bad else " | ".join(_label_bad[:5]))
+
+# (3b) sitemap lastmod for the 10 spot pages must not lag spot-status meta.updated
+# (open-today 4 locales are already checked above; 1752c19 fixed a stale one).
+_spot_slugs = sorted(_d.name for _d in (ROOT/"spot").iterdir() if _d.is_dir())
+_spot_stale = [s + "=" + _entries.get("https://koreatravelbible.com/spot/" + s + "/", "missing")
+               for s in _spot_slugs
+               if _entries.get("https://koreatravelbible.com/spot/" + s + "/", "") < status["meta"]["updated"]]
+check("sitemap spot(10) lastmod>=spot-status date",
+      len(_spot_slugs) == 10 and not _spot_stale,
+      f"{len(_spot_slugs)} spot pages, updated={status['meta']['updated']}" if not _spot_stale
+      else ",".join(_spot_stale[:5]))
 print("SKIP 390px overflow (needs browser; run check_pages_390.py)")
 if "--live" in sys.argv:
     for url in ["https://koreatravelbible.com/open-today/",
