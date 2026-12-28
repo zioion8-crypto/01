@@ -53,6 +53,31 @@ assert len(CARD_NOS) == 12, CARD_NOS
 # the anchor. load() fills this map before build_card() runs.
 SPOT_PAGE: dict[int, str] = {}
 
+# 2026-12-28: the p2 date chip is derived from spot-status.json meta.updated at
+# build time (the hand-typed 'SEOUL · 14 DEC' default froze the static chip).
+_MON_EN = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC']
+_MON_ES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC']
+
+
+def date_chip(lang: str) -> str:
+    """The static p2 date chip from hub/data/spot-status.json meta.updated."""
+    try:
+        iso = json.loads((ROOT / 'hub/data/spot-status.json').read_text(encoding='utf-8'))['meta']['updated']
+        _y, m, d = (int(x) for x in iso.split('-'))
+    except Exception:
+        return ''
+    if lang == 'en':
+        return f'SEOUL · {d} {_MON_EN[m - 1]}'
+    if lang == 'es':
+        return f'SEÚL · {d} {_MON_ES[m - 1]}'
+    if lang == 'ja':
+        return f'ソウル · {m}月{d}日'
+    if lang == 'tw':
+        return f'首爾 · {m}月{d}日'
+    if lang == 'cn':
+        return f'首尔 · {m}月{d}日'
+    return ''
+
 
 def spot_slug(name: str) -> str:
     name = re.sub(r"\(.*?\)", "", name)
@@ -562,10 +587,12 @@ def patch_en(path: Path, d: dict, spots: dict, rich: dict, ops: dict) -> str:
 def main():
     spots, rich, ops = load()
     for key, d in L.items():
+        d['date'] = date_chip(d.get('lang', '')) or d['date']
         p = ROOT / d['file']
         print(patch(p, d, spots, rich, ops))
     en = ROOT / 'en/index.html'
     if en.exists():
+        L_EN_EDITION['date'] = date_chip('en') or L_EN_EDITION['date']
         print(patch_en(en, L_EN_EDITION, spots, rich, ops))
 
 

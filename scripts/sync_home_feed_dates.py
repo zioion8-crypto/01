@@ -469,6 +469,79 @@ def sync_coverage_sentences(iso, dry=False):
     return miss
 
 
+# ------------------------------------------------------------------ 2026-12-28
+# The P2 header date chip (<span class="p2-date" data-p2-date>) and the /hub/nearby/
+# button's "checked" label (ktb-jn-v) are the last two hand-typed date stamps on the
+# six homes. On 2026-12-28 both still read 27 Dec / 2026-12-27 while the same page's
+# feed cards and footer already said 2026-12-28. ktb-home-p2.js repaints the chip for
+# browsers, but crawlers and AI readers read the static HTML, so it rolls here from the
+# same canonical date (spot-status.json meta.updated) as every other rule.
+P2_DATE_RULES = [
+    ('index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'en'),
+    ('en/index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'en'),
+    ('ja/index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'ja'),
+    ('tw/index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'tw'),
+    ('cn/index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'cn'),
+    ('es/index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'es'),
+]
+JN_CHECK_RULES = [
+    ('index.html', r'(<span class="ktb-jn-v">free · checked )(?P<d>\d{4}-\d{2}-\d{2})'),
+    ('en/index.html', r'(<span class="ktb-jn-v">free · checked )(?P<d>\d{4}-\d{2}-\d{2})'),
+    ('ja/index.html', r'(<span class="ktb-jn-v">無料 · )(?P<d>\d{4}-\d{2}-\d{2})( 確認)'),
+    ('tw/index.html', r'(<span class="ktb-jn-v">免費 · )(?P<d>\d{4}-\d{2}-\d{2})( 核對)'),
+    ('cn/index.html', r'(<span class="ktb-jn-v">免费 · )(?P<d>\d{4}-\d{2}-\d{2})( 核对)'),
+    ('es/index.html', r'(<span class="ktb-jn-v">gratis · revisado )(?P<d>\d{4}-\d{2}-\d{2})'),
+]
+
+
+def p2_date_text(lang, iso):
+    """The date half of the p2 chip in the page's own format ("28 DEC", "12月28日")."""
+    _y, m, d = (int(x) for x in iso.split('-'))
+    if lang == 'en':
+        return f'{d} {MONTH_EN_SHORT[m - 1].upper()}'
+    if lang == 'es':
+        return f'{d} {MONTH_ES_SHORT[m - 1].upper()}'
+    return f'{m}月{d}日'
+
+
+def sync_p2_dates(iso, dry=False):
+    """Roll the p2 header date chip and the ktb-jn "checked" label. Returns misses."""
+    miss = []
+    for rel, pat, lang in P2_DATE_RULES:
+        p = REPO / rel
+        if not p.exists():
+            miss.append((rel, 'MISSING'))
+            continue
+        text = p.read_text(encoding='utf-8')
+        new, n = re.subn(pat, lambda m: _rewrite_named(m, {'t': p2_date_text(lang, iso)}), text)
+        if n == 0:
+            miss.append((rel, pat[:40]))
+            continue
+        if new == text:
+            print(f"  {rel}: {n} p2 date chip(s) already {iso}")
+            continue
+        if not dry:
+            p.write_text(new, encoding='utf-8')
+        print(f"  {rel}: {n} p2 date chip(s) -> {p2_date_text(lang, iso)}")
+    for rel, pat in JN_CHECK_RULES:
+        p = REPO / rel
+        if not p.exists():
+            miss.append((rel, 'MISSING'))
+            continue
+        text = p.read_text(encoding='utf-8')
+        new, n = re.subn(pat, lambda m: _rewrite_named(m, {'d': iso}), text)
+        if n == 0:
+            miss.append((rel, pat[:40]))
+            continue
+        if new == text:
+            print(f"  {rel}: {n} checked label(s) already {iso}")
+            continue
+        if not dry:
+            p.write_text(new, encoding='utf-8')
+        print(f"  {rel}: {n} checked label(s) -> {iso}")
+    return miss
+
+
 def _set_count(m, n):
     """Rebuild a match with only its 'c' group replaced by n."""
     a, b = m.span('c')
@@ -604,6 +677,10 @@ def main():
     # the coverage sentence in the localized hubs and in hub/lang.js (2026-12-16)
     for rel, why in sync_coverage_sentences(iso, dry=args.dry_run):
         print(f"  {rel}: no coverage sentence matched {why}", file=sys.stderr)
+
+    # the p2 header date chip and the ktb-jn "checked" label (2026-12-28)
+    for rel, why in sync_p2_dates(iso, dry=args.dry_run):
+        print(f"  {rel}: no p2 date/label matched {why}", file=sys.stderr)
 
     if bad:
         for rel, why in bad:
