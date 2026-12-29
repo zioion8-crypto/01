@@ -451,6 +451,10 @@ const CN_PAGES = [
   { path: '/tools/subway-cost-calc/', lastmod: '2026-12-27', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-26 (828 P1-B): beyond-seoul 17 provinces hub, zh-Hans canonical here. */
   { path: '/beyond-seoul/', lastmod: '2026-12-26', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-29 (1262, Jiha regional-gate pilot): Gimhae airport first-30-min
+     page, zh-Hans edition. Source file cn/arrive/gimhae/index.html; the TW twin
+     /tw/arrive/gimhae/ is in the main sitemap.xml. Needs a Worker deploy. */
+  { path: '/arrive/gimhae/', lastmod: '2026-12-29', priority: '0.85' },
 ];
 
 const LANG_PATH = {
