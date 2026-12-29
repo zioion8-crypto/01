@@ -1,6 +1,6 @@
 {
  "meta": {
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-30",
   "title": "Holiday opening status the operator publishes — the input to the /near/ holiday pages",
   "rule": "A place appears on a holiday page only when its operator publishes the status: 'open all year', published holiday hours, an explicit closing-day list that does not include the date, or the palace rule (a closing day that falls on a public holiday opens, and the first non-holiday after it closes instead). Holiday dates and kinds come from spot-closures.json 'holidays'; a place with no entry here is on no holiday page and is never called open or closed. Christmas Day hours checked 2026-12-20 are carried in each place's rich record; all 109 places are free.",
   "order": [
@@ -195,11 +195,11 @@
     "checked": "2026-12-07",
     "say": "Closed the first and third Wednesday of each month."
    },
-   "kakao": {
-    "name": "Kakao Map — Jinju-jip place panel, carried in spot-closures.json #53",
-    "url": "https://place.map.kakao.com/8094563",
-    "checked": "2026-12-19",
-    "say": "The place's own Kakao listing marks Christmas Day, 25 December 2026, as a closing day."
+   "jinjujip": {
+    "name": "Visit Seoul — Jinju-jip (KOP005413); Kakao Map place panel",
+    "url": "https://korean.visitseoul.net/restaurants/%EC%A7%84%EC%A3%BC%EC%A7%91/KOP005413",
+    "checked": "2026-12-30",
+    "say": "Visit Seoul lists closed Sundays and public holidays; the Kakao Map place panel marks Christmas Day, 25 December 2026, and New Year's Day, 1 January 2027, as closing days (Naver Place also marks 1 January closed)."
    },
    "coffeehanyakbang": {
     "name": "Coffee Hanyakbang — official about page (coffeehanyakbang.com/about)",
@@ -742,9 +742,13 @@
   },
   "53": {
    "rank": 1,
-   "src": "kakao",
+   "src": "jinjujip",
    "h": {
     "christmas": {
+     "st": "closed",
+     "why": "published"
+    },
+    "newyear": {
      "st": "closed",
      "why": "published"
     }

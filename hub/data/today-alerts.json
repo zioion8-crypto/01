@@ -10,7 +10,7 @@
       "Weather: the short Seoul chip in front of the line comes from this file's `weather` block, which `sync_today_alerts.py --weather` rewrites from the `weather` CLI (Apple Weather) on each 06:32 pass; a block whose `for` is not today is not drawn at all, so a frozen temperature never reads as current.",
       "A date is a fact, not decoration: change an item's wording only with a source, and never publish a strike as confirmed while it is still a notice."
     ],
-    "issueChecked": "2026-12-30 04:35 KST"
+    "issueChecked": "2026-12-30 06:05 KST"
   },
   "freshness": {
     "id": "checked",
@@ -53,6 +53,106 @@
     }
   },
   "alerts": [
+    {
+      "id": "seongsan-festival-weather-change-2026-12-31",
+      "priority": -2,
+      "from": "2026-12-30",
+      "to": "2027-01-01",
+      "href": {
+        "en": "/en/alerts/",
+        "ja": "/ja/alerts/",
+        "tw": "/tw/alerts/",
+        "cn": "/cn/alerts/",
+        "es": "/es/alerts/"
+      },
+      "linkText": {
+        "en": "the festival notice and sources",
+        "ja": "祭りの告知と出典",
+        "tw": "祭典公告與來源",
+        "cn": "节庆公告与来源",
+        "es": "el aviso del festival y las fuentes"
+      },
+      "when": {
+        "en": "31 Dec 2026 – 1 Jan 2027",
+        "ja": "2026年12月31日〜2027年1月1日",
+        "tw": "2026 年 12 月 31 日〜2027 年 1 月 1 日",
+        "cn": "2026 年 12 月 31 日〜2027 年 1 月 1 日",
+        "es": "31 dic 2026 – 1 ene 2027"
+      },
+      "brief": {
+        "en": "Seongsan Ilchul Festival: New Year fireworks moved to 31 Dec 18:00 · 1 Jan 08:00 tteokguk sharing cancelled · 06:10 hike may be cancelled in strong wind",
+        "ja": "城山日出祭：新年の花火を12/31 18:00に前倒し · 1/1 08:00トックク配布は中止 · 06:10登山は強風で中止の場合あり",
+        "tw": "城山日出祭：新年煙火改至12/31 18:00 · 1/1 08:00年糕湯分享取消 · 06:10登山遇強風可能取消",
+        "cn": "城山日出节：新年烟火改至12/31 18:00 · 1/1 08:00年糕汤分享取消 · 06:10登山遇强风可能取消",
+        "es": "Festival Seongsan Ilchul: fuegos de Año Nuevo al 31 dic 18:00 · reparto de tteokguk del 1 ene 08:00 cancelado · subida 06:10 puede cancelarse por viento"
+      },
+      "title": {
+        "en": "Seongsan Ilchul Festival, 31 Dec – 1 Jan: fireworks moved to 31 Dec 18:00; 1 Jan 08:00 tteokguk sharing cancelled; sunrise hike may be cancelled in strong wind",
+        "ja": "城山日出祭（12/31〜1/1）：花火は12/31 18:00に変更、1/1 08:00トックク配布は中止、日の出登山は強風で中止の場合あり",
+        "tw": "城山日出祭（12/31〜1/1）：煙火改至12/31 18:00、1/1 08:00年糕湯分享取消、迎日出登山遇強風可能取消",
+        "cn": "城山日出节（12/31〜1/1）：烟火改至12/31 18:00、1/1 08:00年糕汤分享取消、迎日出登山遇强风可能取消",
+        "es": "Festival Seongsan Ilchul (31 dic – 1 ene): fuegos al 31 dic 18:00; reparto de tteokguk del 1 ene 08:00 cancelado; subida al amanecer puede cancelarse por viento"
+      },
+      "text": {
+        "en": "The 34th Seongsan Ilchul Festival (Seongsan Ilchulbong, Seogwipo, Jeju; 31 December – 1 January; free) posted a weather change on 29 December at 20:23 KST (modified 21:25): the New Year fireworks move from 1 January 00:00 to 31 December 18:00 (eve), right after the 18:00 opening ceremony — 31 December: gilteugi 11:00, performances 16:00–21:00, opening ceremony 18:00, eve fireworks 18:00. The 1 January 08:00 hope tteokguk sharing is cancelled, and the 06:10 sunrise hike goes ahead unless strong winds cancel it (10 m/s or more restricts outdoor programmes, 16 m/s or more postpones or cancels). Hike for 600 confirmed participants (pass pickup 05:00–06:00). Check the festival notice before you go (sunrisefestival.kr, re-read 06:10 KST).",
+        "ja": "第34回城山日出祭（済州・西帰浦の城山日出峰一帯、12月31日〜1月1日、無料）は12月29日20:23 KST（21:25修正）に悪天候による変更を発表：新年の花火は1月1日00:00から12月31日18:00（前夜、18:00の開会式の直後）に前倒し。31日：道切り11:00、公演16:00〜21:00、開会式18:00、前夜花火18:00。1月1日08:00の希望トックク配布は中止、1月1日06:10の日の出登山は強風の場合中止されることがあります（10m/s以上で屋外プログラム制限、16m/s以上で延期・中止）。登山は確定者600人（登山券配布05:00〜06:00）。出発前に祭りの告知を確認してください（sunrisefestival.kr、06:10 KST再確認）。",
+        "tw": "第34屆城山日出祭（濟州西歸浦城山日出峰一帶，12月31日至1月1日，免費）於12月29日20:23 KST（21:25修改）公告天候調整：新年煙火由1月1日00:00改為12月31日18:00（前夜、18:00開幕式之後）。31日：傳統農樂巡遊11:00、表演16:00〜21:00、開幕式18:00、前夜煙火18:00。1月1日08:00的希望年糕湯分享取消，1月1日06:10的迎日出登山遇強風可能取消（10m/s以上戶外節目受限、16m/s以上延期或取消）。登山限確定者600人（登山券領取05:00〜06:00）。出發前請確認祭典公告（sunrisefestival.kr，06:10 KST 再查）。",
+        "cn": "第34届城山日出节（济州西归浦城山日出峰一带，12月31日至1月1日，免费）于12月29日20:23 KST（21:25修改）公告天气调整：新年烟火由1月1日00:00改为12月31日18:00（前夜、18:00开幕式之后）。31日：传统农乐巡游11:00、表演16:00〜21:00、开幕式18:00、前夜烟火18:00。1月1日08:00的希望年糕汤分享取消，1月1日06:10的迎日出登山遇强风可能取消（10m/s以上户外节目受限、16m/s以上延期或取消）。登山限确定者600人（登山券领取05:00〜06:00）。出发前请确认节庆公告（sunrisefestival.kr，06:10 KST 再查）。",
+        "es": "El 34.º Festival Seongsan Ilchul (Seongsan Ilchulbong, Seogwipo, Jeju; 31 de diciembre – 1 de enero; gratis) publicó un cambio por el tiempo el 29 de diciembre a las 20:23 KST (modificado 21:25): los fuegos artificiales de Año Nuevo pasan del 1 de enero 00:00 al 31 de diciembre 18:00 (víspera), justo después de la ceremonia de apertura de las 18:00 — 31 de diciembre: gilteugi 11:00, espectáculos 16:00–21:00, ceremonia de apertura 18:00, fuegos de víspera 18:00. El reparto de tteokguk del 1 de enero a las 08:00 queda cancelado y la subida al amanecer del 1 de enero a las 06:10 se celebra salvo que el viento fuerte la cancele (10 m/s o más restringe los programas al aire libre, 16 m/s o más los aplaza o cancela). Subida para 600 personas confirmadas (retirada del pase 05:00–06:00). Consulta el aviso del festival antes de ir (sunrisefestival.kr, releído 06:10 KST)."
+      },
+      "source": "Seongsan Ilchul Festival official notice — sunrisefestival.kr post \"제34회 성산일출축제 기상악화에 따른 행사 일정 변경 및 현장 운영안내\" (posted 2026-12-29 20:23 KST, modified 21:25), notice image re-read 2026-12-30 06:10 KST; programme page [시간변경12/31]/[취소] markers",
+      "spotNo": null
+    },
+    {
+      "id": "incheon-t1-congestion-2026-12-30",
+      "priority": -1,
+      "from": "2026-12-30",
+      "to": "2026-12-30",
+      "href": {
+        "en": "/en/alerts/",
+        "ja": "/ja/alerts/",
+        "tw": "/tw/alerts/",
+        "cn": "/cn/alerts/",
+        "es": "/es/alerts/"
+      },
+      "linkText": {
+        "en": "the airport forecast",
+        "ja": "空港の混雑予想",
+        "tw": "機場混雜預估",
+        "cn": "机场拥挤度预估",
+        "es": "la previsión del aeropuerto"
+      },
+      "when": {
+        "en": "30 Dec 2026",
+        "ja": "2026年12月30日",
+        "tw": "2026 年 12 月 30 日",
+        "cn": "2026 年 12 月 30 日",
+        "es": "30 dic 2026"
+      },
+      "brief": {
+        "en": "Incheon T1 today: 08–09h 5,574 people — RED (peak, up from 5,335); quieter 07–08h 4,692 and 10–11h 4,538 · 31 Dec peak 4,685 BLUE",
+        "ja": "仁川T1本日：08〜09時5,574人でレッド（ピーク、5,335人から上昇）。07〜08時4,692人・10〜11時4,538人が比較的楽 · 31日ピーク4,685人ブルー",
+        "tw": "仁川T1今日：08〜09時5,574人＝紅色（尖峰，由5,335上調）；07〜08時4,692人・10〜11時4,538人較鬆 · 31日尖峰4,685人藍色",
+        "cn": "仁川T1今日：08〜09时5,574人＝红色（高峰，由5,335上调）；07〜08时4,692人・10〜11时4,538人较松 · 31日高峰4,685人蓝色",
+        "es": "Incheon T1 hoy: 08–09 h 5.574 personas — ROJO (pico, sube de 5.335); más tranquilo 07–08 h 4.692 y 10–11 h 4.538 · 31 dic pico 4.685 AZUL"
+      },
+      "title": {
+        "en": "Incheon T1 on 30 December: 64,138 departures, 08–09h 5,574 RED (peak, up from 5,335); 31 December 60,312, peak 4,685 BLUE",
+        "ja": "12月30日の仁川T1：出国64,138人、08〜09時5,574人レッド（ピーク、5,335人から引き上げ）。31日は60,312人、ピーク4,685人ブルー",
+        "tw": "12 月 30 日仁川 T1：出境 64,138 人，08〜09時 5,574 人紅色（尖峰，由 5,335 上調）；31 日 60,312 人，尖峰 4,685 人藍色",
+        "cn": "12 月 30 日仁川 T1：出境 64,138 人，08〜09时 5,574 人红色（高峰，由 5,335 上调）；31 日 60,312 人，高峰 4,685 人蓝色",
+        "es": "Incheon T1 el 30 de diciembre: 64.138 salidas, 08–09 h 5.574 ROJO (pico, sube de 5.335); 31 de diciembre 60.312, pico 4.685 AZUL"
+      },
+      "text": {
+        "en": "Incheon Airport congestion forecast (airport.kr, read 30 December 06:10 KST; updated daily at 17:00): today, 30 December, T1 has 64,138 departing passengers; the busiest hour is 08–09h with 5,574 — RED (top band, 5,500+), up from yesterday's forecast of 5,335 (ORANGE). Quieter: 07–08h 4,692 (BLUE), 09–10h 4,785 (YELLOW), 10–11h 4,538 (BLUE). Tomorrow, 31 December: T1 60,312, peak 08–09h 4,685 (BLUE). T2 today 46,482 (06–07h 4,979); 31 December 45,840 (06–07h 4,780, 07–08h 4,838). T1 bands: BLUE 4,300–4,699, YELLOW 4,700–5,099, ORANGE 5,100–5,499, RED 5,500+.",
+        "ja": "仁川空港の公式混雑予想（airport.kr、12月30日06:10 KST確認、毎日17:00更新）：本日12月30日のT1出国は64,138人で、最も多い08〜09時が5,574人＝レッド（最上位、5,500人〜）。昨日の予想5,335人（オレンジ）から引き上げられました。比較的落ち着く時間帯：07〜08時4,692人（ブルー）、09〜10時4,785人（イエロー）、10〜11時4,538人（ブルー）。明日12月31日：T1は60,312人、ピークは08〜09時4,685人（ブルー）。T2は本日46,482人（06〜07時4,979人）、31日45,840人（06〜07時4,780人、07〜08時4,838人）。T1の区分：ブルー4,300〜4,699人、イエロー4,700〜5,099人、オレンジ5,100〜5,499人、レッド5,500人〜。",
+        "tw": "仁川機場官方預估擁擠度（airport.kr，12月30日06:10 KST 讀取，每日17:00更新）：今日12月30日T1出境64,138人，最尖峰08〜09時5,574人＝紅色（最高級，5,500人以上），比昨日預估5,335人（橘色）上調。較鬆的時段：07〜08時4,692人（藍色）、09〜10時4,785人（黃色）、10〜11時4,538人（藍色）。明日12月31日：T1 60,312人，尖峰08〜09時4,685人（藍色）。T2今日46,482人（06〜07時4,979人），31日45,840人（06〜07時4,780人、07〜08時4,838人）。T1分級：藍色4,300〜4,699人、黃色4,700〜5,099人、橘色5,100〜5,499人、紅色5,500人以上。",
+        "cn": "仁川机场官方预估拥挤度（airport.kr，12月30日06:10 KST 读取，每日17:00更新）：今日12月30日T1出境64,138人，最高峰08〜09时5,574人＝红色（最高级，5,500人以上），比昨日预估5,335人（橙色）上调。较松的时段：07〜08时4,692人（蓝色）、09〜10时4,785人（黄色）、10〜11时4,538人（蓝色）。明日12月31日：T1 60,312人，高峰08〜09时4,685人（蓝色）。T2今日46,482人（06〜07时4,979人），31日45,840人（06〜07时4,780人、07〜08时4,838人）。T1分级：蓝色4,300〜4,699人、黄色4,700〜5,099人、橙色5,100〜5,499人、红色5,500人以上。",
+        "es": "Previsión de congestión de Incheon (airport.kr, leída el 30 de diciembre a las 06:10 KST; se actualiza cada día a las 17:00): hoy, 30 de diciembre, la T1 tiene 64.138 pasajeros de salida; la hora punta es 08–09 h con 5.574 — ROJO (la banda más alta, 5.500+), por encima de la previsión de ayer de 5.335 (NARANJA). Más tranquilo: 07–08 h 4.692 (AZUL), 09–10 h 4.785 (AMARILLO), 10–11 h 4.538 (AZUL). Mañana, 31 de diciembre: T1 60.312, pico 08–09 h 4.685 (AZUL). T2 hoy 46.482 (06–07 h 4.979); 31 de diciembre 45.840 (06–07 h 4.780, 07–08 h 4.838). Bandas de la T1: AZUL 4.300–4.699, AMARILLO 4.700–5.099, NARANJA 5.100–5.499, ROJO 5.500+."
+      },
+      "source": "Incheon International Airport — departure congestion forecast (airport.kr, /pni/ap_ko/statisticPredictCrowdedOfInout.do, T1/T2 20261230 & 20261231) read 2026-12-30 06:10 KST; bands as printed on the page (T1 BLUE 4,300–4,699 / YELLOW 4,700–5,099 / ORANGE 5,100–5,499 / RED 5,500+)",
+      "spotNo": null
+    },
     {
       "id": "seoul-bosingak-bell-2026-12-31",
       "priority": -1,

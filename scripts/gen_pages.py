@@ -1434,8 +1434,11 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
     # FAQ: what opens, the palace rule where palaces are on the page, what closes
     names_open = ("、" if lang in ("ja", "tw", "cn") else ", ").join(
         (s.get(NAMEKEY[lang]) or s["en"]) for _r, s, _st, _e in p["opens"][:4])
+    # Every closed place is named: the lead says how many close (k), so a cap
+    # would make the FAQ answer shorter than the count (2026-12-30: #53 added,
+    # 6 closed in Seoul on 1 January).
     names_closed = ("、" if lang in ("ja", "tw", "cn") else ", ").join(
-        (s.get(NAMEKEY[lang]) or s["en"]) for _r, s, _st, _e in p["closeds"][:5])
+        (s.get(NAMEKEY[lang]) or s["en"]) for _r, s, _st, _e in p["closeds"])
     faqs = [(c["q_open"].format(**fill), c["a_open"].format(names=names_open, **fill))]
     if palaces:
         faqs.append((c["q_palace"].format(**fill),

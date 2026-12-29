@@ -2683,17 +2683,25 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                'temporary closure (1 January–31 March, cable car normal from 06:00). Open on 1 January: '
                'Gyeongbokgung 09:00–17:00, Deoksugung 09:00–21:00, Jongmyo 09:00–17:30, Coffee Hanyakbang '
                '11:00–20:00, Daeseong Galbi 11:00–21:00, Tongin Market 11:00–16:00, Onion Anguk 09:00–22:00, Del '
-               'Mondo 06:00–24:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. Weather (KMA warning table '
-               're-read {time} KST, issued 02:00, effective 04:00): no advisory is in effect in Seoul, Incheon, '
-               'Busan or Jeju. A cold-wave advisory covers northern Gyeonggi — Yeoncheon, Pocheon, Gapyeong, '
-               'north-east and north-west Paju — and eight districts of Gangwon (Cheorwon, Hwacheon, Pyeongchang and '
-               'Hongcheon highlands, Yanggu and Inje plains and highlands); a dry advisory covers the Gangwon east '
-               'coast and Uljin in Gyeongbuk. The wind-wave and strong-wind advisories of yesterday have all been '
-               'lifted — 12-351 (22:00 on 29 December) lifted the strong wind for Ulleung·Dokdo and the East Sea '
-               'inner far-sea wind-wave notice, and 12-352 (02:00 today) lifted the rest; a wind-wave preliminary '
-               'notice (12-67, 04:00) is out for 31 December. Seoul is clear, −3 °C at {time}, high 4 °C and low −5 '
-               '°C, no precipitation; today mostly cloudy, Thursday a wintry mix 3/−9 °C (53%), Friday 1 January '
-               'clear −6/−13 °C.',
+               'Mondo 06:00–24:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. Two late changes today. Incheon '
+               "Airport's own congestion forecast (airport.kr, read 06:10 KST) puts today's T1 departures at 08–09h "
+               "at 5,574 people — RED, the top band (5,500+), raised from yesterday's 5,335 forecast; 07–08h is "
+               '4,692 (BLUE), 09–10h 4,785 (YELLOW) and 10–11h 4,538 (BLUE); on 31 December T1 peaks at 4,685 (BLUE) '
+               'at 08–09h. And the 34th Seongsan Ilchul Festival (Seongsan Ilchulbong, Jeju, 31 December – 1 '
+               'January) has moved its New Year fireworks for the weather: from 1 January 00:00 to 31 December '
+               '18:00, after the 18:00 opening ceremony (31 December: gilteugi 11:00, performances 16:00–21:00). The '
+               '1 January 08:00 tteokguk sharing is cancelled, and the 06:10 sunrise hike goes ahead unless strong '
+               'winds cancel it (10 m/s restricts outdoor programmes, 16 m/s postpones or cancels). Weather (KMA '
+               'warning table re-read {time} KST, issued 02:00, effective 04:00): no advisory is in effect in Seoul, '
+               'Incheon, Busan or Jeju. A cold-wave advisory covers northern Gyeonggi — Yeoncheon, Pocheon, '
+               'Gapyeong, north-east and north-west Paju — and eight districts of Gangwon (Cheorwon, Hwacheon, '
+               'Pyeongchang and Hongcheon highlands, Yanggu and Inje plains and highlands); a dry advisory covers '
+               'the Gangwon east coast and Uljin in Gyeongbuk. The wind-wave and strong-wind advisories of yesterday '
+               'have all been lifted — 12-351 (22:00 on 29 December) lifted the strong wind for Ulleung·Dokdo and '
+               'the East Sea inner far-sea wind-wave notice, and 12-352 (02:00 today) lifted the rest; a wind-wave '
+               'preliminary notice (12-67, 04:00) is out for 31 December. Seoul is clear, −4 °C at {time}, high 4 °C '
+               'and low −5 °C, no precipitation; today mostly cloudy, Thursday a wintry mix 3/−9 °C (53%), Friday 1 '
+               'January clear −6/−13 °C.',
         'status_b': 'One place closes today, Wednesday 30 December: Jamae Guksu (#101) in Jeju for its regular '
                     'Wednesday day off, back Thursday 31 December 09:00–18:00 (last order 17:50). The other 108 of '
                     'the checked 109 are open, and tonight is Culture Day: the National Museum of Korea 09:30–21:00 '
@@ -2713,15 +2721,17 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                          '09:00–17:30; Gyeongbokgung and Jagalchi back; no advisory in Seoul.'],
                         ['Tomorrow, Thu 31 Dec',
                          'No closures; Gwangalli countdown 23:50; N Seoul Tower cable car to 24:00; Jongmyo timed '
-                         'tours 09:20–16:20. Wintry mix, 3/−9 °C'],
+                         'tours 09:20–16:20; Seongsan Ilchul Festival eve fireworks 18:00 (moved from 1 Jan 00:00). '
+                         'Wintry mix, 3/−9 °C'],
                         ['Seoul today',
-                         'Seoul today: clear, −3 °C at 04:40, high 4 °C and low −5 °C, no precipitation; sunrise '
+                         'Seoul today: clear, −4 °C at 06:10, high 4 °C and low −5 °C, no precipitation; sunrise '
                          '07:46, sunset 17:22'],
                         ['Wed 30 Dec – Tue 5 Jan',
-                         'Thu 31: no closure; Gwangalli countdown 23:50; N Seoul Tower cable car to 24:00. Fri 1 '
-                         'Jan: six closed (#13·17·53·66·78·81); N Seoul Tower observatory closed from 1 Jan. Sun 3 '
-                         'Jan: six Sunday closers. Mon 4 Jan: #35·41·61·78 + Tongin lunchbox cafe. Tue 5 Jan: '
-                         '#14·22·67.']],
+                         'Thu 31: no closure; Gwangalli countdown 23:50; N Seoul Tower cable car to 24:00; Seongsan '
+                         'festival eve fireworks 18:00. Fri 1 Jan: six closed (#13·17·53·66·78·81); Seongsan '
+                         'tteokguk sharing cancelled, 06:10 hike may be cancelled; N Seoul Tower observatory closed '
+                         'from 1 Jan. Sun 3 Jan: six Sunday closers. Mon 4 Jan: #35·41·61·78 + Tongin lunchbox cafe. '
+                         'Tue 5 Jan: #14·22·67.']],
         'go_h': "Today's hours, and the week ahead",
         'go_lead': 'Wednesday 30 December: Jamae Guksu (#101) closes; the other 108 of the 109 are open — Culture '
                    'Day night openings at the National Museum and MMCA Seoul, and Jongmyo open for general viewing.',
@@ -2732,7 +2742,7 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 'Korea 09:30–21:00, MMCA Seoul 10:00–21:00 with free entry, Jongmyo a general-viewing day '
                 '09:00–17:30. Manseon Hof (#38) is open 12:00–05:00.'],
                ['Capital area and Korea: what the warning table says now',
-                'At 04:35 KST the KMA warning table (weather.go.kr, issued 02:00, effective 04:00) lists no advisory '
+                'At 06:05 KST the KMA warning table (weather.go.kr, issued 02:00, effective 04:00) lists no advisory '
                 'row for Seoul, Incheon, Busan or Jeju. A cold-wave advisory is in effect for northern Gyeonggi — '
                 'Yeoncheon, Pocheon, Gapyeong, north-east and north-west Paju (issued 11:00 on 29 December, '
                 'effective 21:00) — and for eight districts of Gangwon — Cheorwon, Hwacheon, Pyeongchang and '
@@ -2784,17 +2794,17 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 'reports (weather.go.kr), the airport weather at amo.kma.go.kr and Jeju Airport’s operations at '
                 'airport.co.kr/jeju — each row links its source at the foot of this page.']],
         'wx_h': 'Seoul today: mostly cloudy, 4/−5 °C, 0% precipitation',
-        'wx_b': 'Clear at 04:40, −3 °C (feels −4 °C), wind light from the north-east (4 km/h). Today is mostly '
+        'wx_b': 'Clear at 06:10, −4 °C (feels −5 °C), wind light from the north-east (4 km/h). Today is mostly '
                 'cloudy with a high of 4 °C and a low of −5 °C and no precipitation. Thursday a wintry mix 3/−9 °C '
                 '(53%); Friday 1 January clear −6/−13 °C; Saturday partly cloudy −3/−9 °C; Sunday flurries −2/−12 °C '
                 '(34%). Sunrise 07:46, sunset 17:22.',
         'act': [['Seoul, Incheon and Gyeonggi weather',
-                 'At 04:35 KST the KMA warning table (issued 02:00, effective 04:00) lists no advisory row for '
+                 'At 06:05 KST the KMA warning table (issued 02:00, effective 04:00) lists no advisory row for '
                  'Seoul, Incheon, Busan or Jeju. A cold-wave advisory applies to northern Gyeonggi — Yeoncheon, '
                  'Pocheon, Gapyeong, north-east and north-west Paju — and to eight districts of Gangwon; a dry '
                  'advisory covers the Gangwon east coast and Uljin. All strong-wind and wind-wave advisories are '
                  'lifted (12-351 at 22:00 on 29 December; 12-352 at 02:00 today), and a wind-wave preliminary notice '
-                 'is out for 31 December. Seoul: clear, −3 °C at 04:40, high 4 °C, low −5 °C, no precipitation.'],
+                 'is out for 31 December. Seoul: clear, −4 °C at 06:10, high 4 °C, low −5 °C, no precipitation.'],
                 ['In Seoul today',
                  'Gyeongbokgung is back after Tuesday: 09:00–17:00 (last entry 16:00); Deoksugung 09:00–21:00; the '
                  'National Museum of Korea 09:30–21:00 (last entry 20:30); MMCA Seoul 10:00–21:00 (free evening '
@@ -2827,9 +2837,20 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                  'Yes, one place: Jamae Guksu (#101) in Jeju, for its regular Wednesday day off (back Thursday '
                  '09:00–18:00). The other 108 of the checked 109 are open, with Culture Day tonight: the National '
                  'Museum of Korea and MMCA Seoul open to 21:00 and Jongmyo is a general-viewing day 09:00–17:30 '
-                 '(last entry 16:30). Gyeongbokgung and Jagalchi Market are back after Tuesday.']],
+                 '(last entry 16:30). Gyeongbokgung and Jagalchi Market are back after Tuesday.'],
+                ['What time are the Seongsan Ilchul Festival fireworks?',
+                 "At 18:00 on 31 December (eve), not at midnight on 1 January. The festival's weather notice of 29 "
+                 'December 20:23 KST moved the New Year fireworks from 1 January 00:00 to 31 December 18:00, after '
+                 'the 18:00 opening ceremony (performances 16:00–21:00, gilteugi 11:00). The 1 January 08:00 hope '
+                 'tteokguk sharing is cancelled, and the 06:10 sunrise hike may be cancelled in strong winds (10 m/s '
+                 'or more restricts outdoor programmes, 16 m/s or more postpones or cancels them).'],
+                ['How busy is Incheon Airport today?',
+                 "Incheon T1's busiest hour today (30 December) is 08–09h — 5,574 departing passengers, the RED band "
+                 "(5,500+), up from yesterday's 5,335 forecast. Quieter: 07–08h 4,692 (BLUE) and 10–11h 4,538 "
+                 "(BLUE); 09–10h is 4,785 (YELLOW). On 31 December T1's peak is 4,685 (BLUE) at 08–09h. (airport.kr "
+                 'congestion forecast, read 06:10 KST)']],
         'city': [['What to wear',
-                  '−3 °C at 04:40 (feels −4 °C), rising to a high of 4 °C and falling to −5 °C overnight, mostly '
+                  '−4 °C at 06:10 (feels −5 °C), rising to a high of 4 °C and falling to −5 °C overnight, mostly '
                   'cloudy with no precipitation: a warm winter coat, gloves, a scarf and grip shoes for morning ice. '
                   'Thursday brings a wintry mix (53%), then New Year’s Day is clear but sharply colder: high −6 °C, '
                   'low −13 °C.']],
@@ -2838,7 +2859,7 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   'the Seoul forecast for today: mostly cloudy, 4 °C high and −5 °C low, 0% chance of precipitation; '
-                  'now −3 °C at 04:40; Thursday wintry mix 3/−9 °C (53%), Friday 1 January clear −6/−13 °C']]]},
+                  'now −4 °C at 06:10; Thursday wintry mix 3/−9 °C (53%), Friday 1 January clear −6/−13 °C']]]},
  'ja': {'for': '2026-12-30',
         'calm': False,
         'title': '30日(水): チャメグクス休み・108か所営業',
@@ -2849,22 +2870,24 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                'KST確認。確認した109か所のうち1か所、チャメグクス（#101、済州）が本日の水曜定休で休みです。12月31日（木）09:00〜18:00（休憩14:30〜16:10、ラストオーダー17:50）に再開します。残り108か所は営業中。今夜は文化がある日（12月最後の水曜）で、国立中央博物館（#66）は09:30〜21:00（入場20:30まで）、MMCAソウル（#81）は10:00〜21:00（18:00〜21:00は夜間開館無料、文化がある日は無料）、宗廟（#67）は文化がある日の一般観覧日で09:00〜17:30（入場16:30まで）。景福宮（#14）とチャガルチ市場（#22）は火曜休み明けで通常営業（景福宮09:00〜17:00、入場16:00まで）。乙支路の万善ホフ（#38）は通常どおり12:00〜05:00営業。明日12月31日（木）は109か所で休みゼロ '
                '— '
                '広安里ドローンショーのカウントダウンが23:50、Nソウルタワーケーブルカーは24:00まで、宗廟は時間制観覧日（09:20〜16:20、8回）。2027年1月1日（金・元日）は6か所が休み：DDP（#13）、ザ・現代ソウル（#17）、真珠屋（#53）、国立中央博物館（#66）、リーウム（#78）、MMCAソウル（#81）。白浅灘（#24）案内センターは休みで集落は開放、Nソウルタワー展望台は1月1日〜3月31日一時閉鎖（ケーブルカーは1/1 '
-               '06:00から正常）。1月1日開館：景福宮09:00〜17:00、徳寿宮09:00〜21:00、宗廟09:00〜17:30、コーヒー韓薬房11:00〜20:00、大成カルビ11:00〜21:00、通仁市場11:00〜16:00、オニオン安国09:00〜22:00、デルモンド06:00〜24:00、ソウルスカイ10:30〜23:00、コエックス水族館10:00〜20:00。天気（気象庁特報現況を{time} '
-               'KSTに再確認、02:00発表・04:00発効）：ソウル・仁川・釜山・済州に発効中の特報なし。京畿北部（漣川・抱川・加平・坡州北東部・坡州北西部）と江原8地域（鉄原・華川・平昌山間・洪川山間・楊口平地・楊口山間・麟蹄平地・麟蹄山間）に寒波注意報、江原東海岸と慶北蔚珍平地に乾燥注意報。昨日の強風・風浪注意報はすべて解除：第12-351号（12月29日22:00）が鬱陵島・独島の強風注意報と東海内側遠洋の風浪注意報（30日00:00）を、第12-352号（本日02:00）が残りの風浪注意報を解除しました。12月31日には風浪予備特報（第12-67号、04:00）が出ています。ソウルは晴れ、{time}時点で−3℃、最高4℃・最低−5℃、降水なし。今日は曇り時々晴れ、木曜は雨雪混じり3/−9℃（53%）、1月1日（金）は晴れ−6/−13℃。',
+               '06:00から正常）。1月1日開館：景福宮09:00〜17:00、徳寿宮09:00〜21:00、宗廟09:00〜17:30、コーヒー韓薬房11:00〜20:00、大成カルビ11:00〜21:00、通仁市場11:00〜16:00、オニオン安国09:00〜22:00、デルモンド06:00〜24:00、ソウルスカイ10:30〜23:00、コエックス水族館10:00〜20:00。本日遅い時間帯の変更が2件。仁川空港の公式混雑予想（airport.kr、06:10 '
+               'KST確認）では、本日の第1ターミナル出国は08〜09時が5,574人＝レッド（最上級、5,500人〜）で、昨日予想の5,335人から引き上げられました。07〜08時4,692人（ブルー）、09〜10時4,785人（イエロー）、10〜11時4,538人（ブルー）、12月31日のT1ピークは08〜09時4,685人（ブルー）。また第34回城山日出祭（済州・城山日出峰、12月31日〜1月1日）は悪天候により、新年の花火を1月1日00:00から12月31日18:00（18:00の開会式の直後）に前倒ししました（31日：道切り11:00、公演16:00〜21:00）。1月1日08:00のトックク配布は中止、1月1日06:10の日の出登山は強風の場合中止されることがあります（風速10m/s以上で屋外プログラム制限、16m/s以上で延期・中止）。天気（気象庁特報現況を{time} '
+               'KSTに再確認、02:00発表・04:00発効）：ソウル・仁川・釜山・済州に発効中の特報なし。京畿北部（漣川・抱川・加平・坡州北東部・坡州北西部）と江原8地域（鉄原・華川・平昌山間・洪川山間・楊口平地・楊口山間・麟蹄平地・麟蹄山間）に寒波注意報、江原東海岸と慶北蔚珍平地に乾燥注意報。昨日の強風・風浪注意報はすべて解除：第12-351号（12月29日22:00）が鬱陵島・独島の強風注意報と東海内側遠洋の風浪注意報（30日00:00）を、第12-352号（本日02:00）が残りの風浪注意報を解除しました。12月31日には風浪予備特報（第12-67号、04:00）が出ています。ソウルは晴れ、{time}時点で−4℃、最高4℃・最低−5℃、降水なし。今日は曇り時々晴れ、木曜は雨雪混じり3/−9℃（53%）、1月1日（金）は晴れ−6/−13℃。',
         'status_b': '本日12月30日（水）は1か所が休み：済州のチャメグクス（#101）が水曜定休で、12月31日（木）09:00〜18:00に再開（ラストオーダー17:50）。確認した109か所のうち残り108か所は営業中。今夜は文化がある日：国立中央博物館09:30〜21:00（入場20:30まで）、MMCAソウル10:00〜21:00（18:00〜21:00夜間開館無料・文化がある日は無料）、宗廟は一般観覧日09:00〜17:30（入場16:30まで）。景福宮とチャガルチ市場は火曜休み明けで、景福宮09:00〜17:00（入場16:00まで）。徳寿宮09:00〜21:00、コエックス水族館10:00〜20:00（入場19:00）、DDP10:00〜20:00、コーヒー韓薬房10:00〜22:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、万善ホフ12:00〜05:00、城山日出峰06:00〜18:00、デルモンド06:00〜24:00も営業。天気：ソウル・仁川・釜山・済州に特報なし。京畿北部（5市郡）と江原8地域に寒波注意報、江原東海岸・蔚珍に乾燥注意報。昨日の強風・風浪注意報はすべて解除済み。ソウルは晴れ、最高4℃・最低−5℃、降水なし。',
         'status_rows': [['本日 12/30（水）',
                          '本日12/30（水）：チャメグクス（#101）が水曜定休、109か所中108か所営業。文化がある日 — '
                          '国立中央博物館09:30〜21:00、MMCAソウル10:00〜21:00、宗廟一般観覧09:00〜17:30。景福宮・チャガルチは火曜休み明け。ソウルに気象特報なし。'],
-                        ['明日 12/31（木）', '休みゼロ。広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00まで、宗廟は時間制観覧09:20〜16:20。雨雪混じり3/−9℃'],
-                        ['ソウル天気', '本日のソウル：晴れ、04:40時点−3℃、最高4℃・最低−5℃、降水なし。日の出07:46、日の入り17:22'],
+                        ['明日 12/31（木）',
+                         '休みゼロ。広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00まで、宗廟は時間制観覧09:20〜16:20、城山日出祭の前夜花火18:00（1月1日00:00から変更）。雨雪混じり3/−9℃'],
+                        ['ソウル天気', '本日のソウル：晴れ、06:10時点−4℃、最高4℃・最低−5℃、降水なし。日の出07:46、日の入り17:22'],
                         ['12/30（水）〜1/5（火）',
-                         '31日（木）：休みゼロ、広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00。1月1日（金）：6か所休み（#13·17·53·66·78·81）、Nソウルタワー展望台休館開始。1月3日（日）：日曜定休6か所。1月4日（月）：#35·41·61·78＋通仁市場弁当カフェ。1月5日（火）：#14·22·67。']],
+                         '31日（木）：休みゼロ、広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00、城山日出祭の前夜花火18:00。1月1日（金）：6か所休み（#13·17·53·66·78·81）、城山日出祭のトックク配布中止・06:10登山は中止の場合あり、Nソウルタワー展望台休館開始。1月3日（日）：日曜定休6か所。1月4日（月）：#35·41·61·78＋通仁市場弁当カフェ。1月5日（火）：#14·22·67。']],
         'go_h': '今日の営業時間と今週の予定',
         'go_lead': '12月30日（水）：チャメグクス（#101）が休み、109か所のうち残り108か所は営業。今夜は文化がある日で、国立中央博物館とMMCAソウルは21:00まで、宗廟は一般観覧日。',
         'go': [['本日12月30日（水）',
                 '水曜定休で1か所が休み：済州のチャメグクス（#101）は12月31日（木）09:00〜18:00に再開（休憩14:30〜16:10、ラストオーダー17:50）。景福宮とチャガルチ市場は火曜休み明け。今夜は文化がある日（12月最後の水曜）：国立中央博物館09:30〜21:00、MMCAソウル10:00〜21:00（無料）、宗廟は一般観覧日09:00〜17:30。万善ホフ（#38）は12:00〜05:00営業。'],
                ['首都圏・全国：特報現況のいま',
-                '04:35 '
+                '06:05 '
                 'KST時点の気象庁特報現況（weather.go.kr、02:00発表・04:00発効）でソウル・仁川・釜山・済州に発効中の特報行はなく、予備特報もありません。京畿北部（漣川・抱川・加平・坡州北東部・坡州北西部、12月29日11:00発表・21:00発効）と江原8地域（鉄原・華川・平昌山間・洪川山間・楊口平地・楊口山間・麟蹄平地・麟蹄山間、12月28日21:00から）に寒波注意報。江原東海岸（東海・三陟・束草・高城・襄陽・江陵）と慶北蔚珍に乾燥注意報。強風・風浪注意報はすべて解除：第12-351号（12月29日22:00）が鬱陵島・独島の強風注意報と東海内側遠洋の風浪注意報（30日00:00）を、第12-352号（本日02:00）が残りを解除しました。12月31日には風浪予備特報（第12-67号、04:00）——南海東部の外側遠洋と済州南東・南西の外側遠洋が00:00〜06:00、西海中部の外側遠洋と済州南東・南西の内側遠洋が06:00〜12:00。済州に発効中の特報はありません。'],
                ['今週の予定',
                 '12月31日（木）：休みゼロ — '
@@ -2882,11 +2905,11 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 '宮殿の観覧規則（royal.khs.go.kr）、カカオのプレースパネル、済州休館台帳、気象庁特報（weather.go.kr）、空港気象（amo.kma.go.kr）、済州空港の運航情報（airport.co.kr/jeju）— '
                 '各出典は本ページ末尾のリンクから。']],
         'wx_h': '本日のソウル：曇り時々晴れ、4/−5℃、降水確率0%',
-        'wx_b': '04:40時点は晴れ、−3℃（体感−4℃）、北東の弱い風（4km/h）。本日は曇り時々晴れ、最高4℃・最低−5℃、降水なし。木曜は雨雪混じり3/−9℃（53%）、1月1日（金）は晴れ−6/−13℃、土曜は曇り時々晴れ−3/−9℃、日曜は雪のち晴れ−2/−12℃（34%）。日の出07:46、日の入り17:22。',
+        'wx_b': '06:10時点は晴れ、−4℃（体感−5℃）、北東の弱い風（4km/h）。本日は曇り時々晴れ、最高4℃・最低−5℃、降水なし。木曜は雨雪混じり3/−9℃（53%）、1月1日（金）は晴れ−6/−13℃、土曜は曇り時々晴れ−3/−9℃、日曜は雪のち晴れ−2/−12℃（34%）。日の出07:46、日の入り17:22。',
         'act': [['ソウル・仁川・京畿の天気',
-                 '04:35 '
+                 '06:05 '
                  'KST時点の気象庁特報現況（02:00発表・04:00発効）でソウル・仁川・釜山・済州に特報行はなく、予備特報もありません。京畿北部（漣川・抱川・加平・坡州北東部・坡州北西部）と江原8地域に寒波注意報、江原東海岸・蔚珍に乾燥注意報。強風・風浪注意報はすべて解除され（第12-351号 '
-                 '12月29日22:00、第12-352号 本日02:00）、12月31日には風浪予備特報。ソウル：晴れ、04:40時点−3℃、最高4℃・最低−5℃、降水なし。'],
+                 '12月29日22:00、第12-352号 本日02:00）、12月31日には風浪予備特報。ソウル：晴れ、06:10時点−4℃、最高4℃・最低−5℃、降水なし。'],
                 ['本日のソウル',
                  '景福宮は火曜休み明けで09:00〜17:00（入場16:00まで）、徳寿宮09:00〜21:00、国立中央博物館09:30〜21:00（入場20:30）、MMCAソウル10:00〜21:00（夜間開館無料・文化がある日で無料）、宗廟一般観覧09:00〜17:30（入場16:30まで）、コエックス水族館10:00〜20:00、コーヒー韓薬房10:00〜22:00、Nソウルタワー10:00〜23:00、ソウルスカイ10:30〜22:00、DDP10:00〜20:00、通仁市場は弁当カフェ（11:00〜15:00）とも営業。'],
                 ['明日（木曜）',
@@ -2900,14 +2923,21 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                  '本日は変わりません：OZからKEへの切替は12月18日14:00に完了し、特典航空券・アップグレード・Cash & '
                  'Miles・eクーポンは通常どおり発行、OZ便名は大韓航空のKE便名になります。'],
                 ['今日休みの場所はありますか？',
-                 'はい、1か所だけです：済州のチャメグクス（#101）が毎週水曜の定休で休み（木曜09:00〜18:00に再開）。確認した109か所のうち残り108か所は営業中で、今夜は文化がある日：国立中央博物館とMMCAソウルは21:00まで、宗廟は一般観覧日09:00〜17:30（入場16:30まで）。景福宮とチャガルチ市場は火曜休み明けです。']],
+                 'はい、1か所だけです：済州のチャメグクス（#101）が毎週水曜の定休で休み（木曜09:00〜18:00に再開）。確認した109か所のうち残り108か所は営業中で、今夜は文化がある日：国立中央博物館とMMCAソウルは21:00まで、宗廟は一般観覧日09:00〜17:30（入場16:30まで）。景福宮とチャガルチ市場は火曜休み明けです。'],
+                ['城山日出祭の花火は何時ですか？',
+                 '12月31日18:00（前夜）です。1月1日00:00ではありません。祭りの12月29日20:23 '
+                 'KSTの悪天候告知により、新年の花火は1月1日00:00から12月31日18:00（18:00の開会式の直後）に前倒しされました（公演16:00〜21:00、道切り11:00）。1月1日08:00の希望トックク配布は中止、1月1日06:10の日の出登山は強風の場合中止されることがあります（風速10m/s以上で屋外プログラム制限、16m/s以上で延期・中止）。'],
+                ['今日の仁川空港は混んでいますか？',
+                 '仁川第1ターミナルの本日（12月30日）の最多時間帯は08〜09時で5,574人＝レッド（5,500人〜）— '
+                 '昨日予想の5,335人から引き上げ。07〜08時4,692人（ブルー）、10〜11時4,538人（ブルー）、09〜10時4,785人（イエロー）は比較的落ち着いています。12月31日のT1ピークは08〜09時4,685人（ブルー）。（airport.kr '
+                 '混雑予想、06:10 KST確認）']],
         'city': [['服装',
-                  '04:40時点−3℃（体感−4℃）、最高4℃・最低−5℃、曇り時々晴れで降水なし：暖かい冬用コート、手袋、マフラー、朝の凍結に滑りにくい靴を。12月31日（木）は雨雪混じり（53%）、元日は晴れますが急に寒くなり最高−6℃・最低−13℃です。']],
+                  '06:10時点−4℃（体感−5℃）、最高4℃・最低−5℃、曇り時々晴れで降水なし：暖かい冬用コート、手袋、マフラー、朝の凍結に滑りにくい靴を。12月31日（木）は雨雪混じり（53%）、元日は晴れますが急に寒くなり最高−6℃・最低−13℃です。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '本日のソウルの予報：曇り時々晴れ、最高4℃・最低−5℃、降水確率0%、04:40時点−3℃。木曜は雨雪混じり3/−9℃（53%）、1月1日（金）は晴れ−6/−13℃']]]},
+                  '本日のソウルの予報：曇り時々晴れ、最高4℃・最低−5℃、降水確率0%、06:10時点−4℃。木曜は雨雪混じり3/−9℃（53%）、1月1日（金）は晴れ−6/−13℃']]]},
  'tw': {'for': '2026-12-30',
         'calm': False,
         'title': '12/30(三): 姊妹麵條休・108處開放・文化日',
@@ -2920,9 +2950,14 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                '廣安里無人機秀跨年倒數23:50、N首爾塔纜車至24:00、宗廟為限時導覽日（09:20〜16:20，8場）。2027年1月1日（五・元旦）：6處休館 — '
                'DDP（#13）、現代百貨首爾（#17）、真珠屋（#53）、國立中央博物館（#66）、Leeum（#78）、首爾館（#81）；白淺灘文化村（#24）遊客中心休、村莊開放；N首爾塔觀景台1月1日至3月31日暫停開放（纜車1/1 '
                '06:00起正常）。1月1日開放：景福宮09:00〜17:00、德壽宮09:00〜21:00、宗廟09:00〜17:30、咖啡韓藥房11:00〜20:00、大成排骨11:00〜21:00、通仁市場11:00〜16:00、Onion安國09:00〜22:00、Del '
-               'Mondo 06:00〜24:00、首爾天空10:30〜23:00、Coex水族館10:00〜20:00。天氣（氣象廳特報現況 {time} KST '
+               'Mondo 06:00〜24:00、首爾天空10:30〜23:00、Coex水族館10:00〜20:00。今日另有兩項最新變動。仁川機場官方混雜預估（airport.kr，06:10 KST '
+               '讀取）顯示，今日第1航廈出境 08〜09時為 5,574 人＝紅色（最高級，5,500 人以上），比昨日預估 5,335 人上調；07〜08時 4,692 人（藍色）、09〜10時 4,785 '
+               '人（黃色）、10〜11時 4,538 人（藍色）；12月31日 T1 尖峰為 08〜09時 4,685 '
+               '人（藍色）。另外，第34屆城山日出祭（濟州城山日出峰，12月31日〜1月1日）因天候調整：新年煙火由 1月1日 00:00 改到 12月31日 18:00（18:00 開幕式後；31日：傳統農樂巡遊 '
+               '11:00、表演 16:00〜21:00），1月1日 08:00 年糕湯分享取消，1月1日 06:10 迎日出登山遇強風可能取消（10m/s 以上戶外節目受限、16m/s '
+               '以上延期或取消）。天氣（氣象廳特報現況 {time} KST '
                '再確認，02:00發布・04:00生效）：首爾、仁川、釜山、濟州無生效特報。京畿北部（漣川郡、抱川市、加平郡、坡州市東北部、坡州市西北部）與江原8地區（鐵原・華川・平昌山區・洪川山區・楊口平地・楊口山區・麟蹄平地・麟蹄山區）寒流注意報，江原東海岸與慶北蔚珍平地乾燥注意報。昨日的強風・風浪注意報已全部解除：第12-351號（12月29日22:00）解除鬱陵島・獨島強風注意報與東海內側遠洋風浪注意報（30日00:00），第12-352號（今日02:00）解除其餘風浪注意報。12月31日另有風浪預備特報（第12-67號，04:00）。首爾晴，{time} '
-               '−3°C，高4°C、低−5°C，無降水；今日多雲，週四雨雪3/−9°C（53%），1月1日（五）晴 −6/−13°C。',
+               '−4°C，高4°C、低−5°C，無降水；今日多雲，週四雨雪3/−9°C（53%），1月1日（五）晴 −6/−13°C。',
         'status_b': '今日12月30日（三）1處公休：濟州姊妹麵條（#101）週三定休，12月31日（四）09:00〜18:00 '
                     '重開（最後點餐17:50）。已查109處中其餘108處開放。今晚是文化日：國立中央博物館09:30〜21:00（入場20:30）、首爾館10:00〜21:00（18:00〜21:00夜間開館免費、文化日免費）、宗廟為一般觀覽日09:00〜17:30（入場至16:30）。景福宮與札嘎其市場週二休後重開：景福宮09:00〜17:00（入場至16:00）。德壽宮09:00〜21:00、Coex水族館10:00〜20:00（入場19:00）、DDP '
                     '10:00〜20:00、咖啡韓藥房10:00〜22:00、N首爾塔10:00〜23:00、首爾天空10:30〜22:00、萬善 Hof '
@@ -2931,10 +2966,11 @@ DAY_COPY = {'en': {'for': '2026-12-30',
         'status_rows': [['今天 12/30（三）',
                          '今天12/30（三）：姊妹麵條（#101）週三定休，109處中108處開放；文化日 — '
                          '國立中央博物館09:30〜21:00、首爾館10:00〜21:00、宗廟一般觀覽09:00〜17:30；景福宮・札嘎其週二休後重開；首爾無特報。'],
-                        ['明天 12/31（四）', '無休；廣安里倒數23:50；N首爾塔纜車至24:00；宗廟限時導覽09:20〜16:20。雨雪3/−9°C'],
-                        ['首爾天氣', '今日首爾：晴，04:40 −3°C，高4°C、低−5°C，無降水；日出07:46，日落17:22'],
+                        ['明天 12/31（四）',
+                         '無休；廣安里倒數23:50；N首爾塔纜車至24:00；宗廟限時導覽09:20〜16:20；城山日出祭前夜煙火18:00（原1/1 00:00）。雨雪3/−9°C'],
+                        ['首爾天氣', '今日首爾：晴，06:10 −4°C，高4°C、低−5°C，無降水；日出07:46，日落17:22'],
                         ['12/30（三）至 1/5（二）',
-                         '31日（四）：無休；廣安里倒數23:50；N首爾塔纜車24:00。1月1日（五）：6處休（#13·17·53·66·78·81）；N首爾塔觀景台休館開始。1月3日（日）：6處。1月4日（一）：#35·41·61·78＋通仁市場便當咖啡館。1月5日（二）：#14·22·67。']],
+                         '31日（四）：無休；廣安里倒數23:50；N首爾塔纜車24:00；城山日出祭前夜煙火18:00。1月1日（五）：6處休（#13·17·53·66·78·81）；城山日出祭年糕湯分享取消、06:10登山可能取消；N首爾塔觀景台休館開始。1月3日（日）：6處。1月4日（一）：#35·41·61·78＋通仁市場便當咖啡館。1月5日（二）：#14·22·67。']],
         'go_h': '今日營業時間與本週預定',
         'go_lead': '12月30日（三）：姊妹麵條（#101）休；109處中其餘108處開放 — 文化日夜間開館至21:00、宗廟一般觀覽。',
         'go': [['今日 12月30日（三）',
@@ -2942,7 +2978,7 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 '重開（休息14:30〜16:10、最後點餐17:50）。景福宮與札嘎其市場週二休後重開。今晚是文化日（12月最後一個週三）：國立中央博物館09:30〜21:00、首爾館10:00〜21:00（免費）、宗廟一般觀覽09:00〜17:30。萬善 '
                 'Hof（#38）12:00〜05:00營業。'],
                ['首都圈與全國：現在的特報現況',
-                '04:35 KST '
+                '06:05 KST '
                 '氣象廳特報現況（weather.go.kr，02:00發布・04:00生效）首爾、仁川、釜山、濟州均無生效特報，亦無預備特報。京畿北部（漣川郡、抱川市、加平郡、坡州市東北部、坡州市西北部，12月29日11:00發布・21:00生效）與江原8地區（鐵原・華川・平昌山區・洪川山區・楊口平地・楊口山區・麟蹄平地・麟蹄山區，12月28日21:00起）寒流注意報。江原東海岸（東海・三陟・束草・高城・襄陽・江陵）與慶北蔚珍乾燥注意報。強風・風浪注意報全部解除：第12-351號（12月29日22:00）解除鬱陵島・獨島強風注意報與東海內側遠洋風浪注意報（30日00:00），第12-352號（今日02:00）解除其餘。12月31日有風浪預備特報（第12-67號，04:00）— '
                 '南海東部外側遠洋與濟州東南・西南外側遠洋 00:00〜06:00，西海中部外側遠洋與濟州東南・西南內側遠洋 06:00〜12:00。濟州無生效特報。'],
                ['本週預定',
@@ -2966,12 +3002,12 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 '宮殿觀覽規則（royal.khs.go.kr）、Kakao '
                 '商家面板、濟州休館名冊、氣象廳特報（weather.go.kr）、機場氣象（amo.kma.go.kr）、濟州機場運航資訊（airport.co.kr/jeju）— 各列於本頁末尾連結。']],
         'wx_h': '今日首爾：多雲，4/−5°C，降水機率0%',
-        'wx_b': '04:40 晴，−3°C（體感−4°C），東北微風（4km/h）。今日多雲，高4°C、低−5°C，無降水。週四雨雪3/−9°C（53%）；1月1日（五）晴 '
+        'wx_b': '06:10 晴，−4°C（體感−5°C），東北微風（4km/h）。今日多雲，高4°C、低−5°C，無降水。週四雨雪3/−9°C（53%）；1月1日（五）晴 '
                 '−6/−13°C；週六多雲−3/−9°C；週日陣雪−2/−12°C（34%）。日出07:46，日落17:22。',
         'act': [['首爾、仁川、京畿天氣',
-                 '04:35 KST '
+                 '06:05 KST '
                  '氣象廳特報現況（02:00發布・04:00生效）：首爾、仁川、釜山、濟州無特報，亦無預備特報。京畿北部（漣川郡、抱川市、加平郡、坡州市東北部、坡州市西北部）與江原8地區寒流注意報；江原東海岸・蔚珍乾燥注意報。強風・風浪注意報全部解除（第12-351號 '
-                 '12月29日22:00、第12-352號 今日02:00），12月31日有風浪預備特報。首爾：晴，04:40 −3°C，高4°C、低−5°C，無降水。'],
+                 '12月29日22:00、第12-352號 今日02:00），12月31日有風浪預備特報。首爾：晴，06:10 −4°C，高4°C、低−5°C，無降水。'],
                 ['今日首爾',
                  '景福宮週二休後重開09:00〜17:00（入場至16:00）；德壽宮09:00〜21:00；國立中央博物館09:30〜21:00（入場20:30）；首爾館10:00〜21:00（夜間開館免費、文化日免費）；宗廟一般觀覽09:00〜17:30（入場至16:30）；Coex水族館10:00〜20:00；咖啡韓藥房10:00〜22:00；N首爾塔10:00〜23:00；首爾天空10:30〜22:00；DDP '
                  '10:00〜20:00；通仁市場與便當咖啡館（11:00〜15:00）開放。'],
@@ -2984,14 +3020,21 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 ['聖水釀酒廠今天有開嗎？', '有。Seoul Brewery 聖水每日12:00〜24:00營業、無定休日，目前也沒有休業公告。'],
                 ['韓亞的變動，今天要注意什麼？', '今天沒有變化：OZ 改 KE 已於12月18日14:00完成，獎勵機票、升等、Cash & Miles 與 e 券照常發行，OZ 班號即大韓航空 KE 班號。'],
                 ['今天有公休的地方嗎？',
-                 '有，僅1處：濟州姊妹麵條（#101）每週三定休（週四09:00〜18:00重開）。已查109處中其餘108處開放，今晚文化日：國立中央博物館與首爾館至21:00、宗廟一般觀覽09:00〜17:30（入場至16:30）。景福宮與札嘎其市場週二休後重開。']],
+                 '有，僅1處：濟州姊妹麵條（#101）每週三定休（週四09:00〜18:00重開）。已查109處中其餘108處開放，今晚文化日：國立中央博物館與首爾館至21:00、宗廟一般觀覽09:00〜17:30（入場至16:30）。景福宮與札嘎其市場週二休後重開。'],
+                ['城山日出祭的煙火幾點？',
+                 '12月31日 18:00（前夜），不是1月1日 00:00。祭典12月29日 20:23 KST 的天候公告把新年煙火由 1月1日 00:00 改為 12月31日 18:00（18:00 '
+                 '開幕式後；表演 16:00〜21:00、傳統農樂巡遊 11:00）。1月1日 08:00 的希望年糕湯分享取消，1月1日 06:10 的迎日出登山遇強風可能取消（10m/s '
+                 '以上戶外節目受限、16m/s 以上延期或取消）。'],
+                ['今天仁川機場擁擠嗎？',
+                 '仁川第1航廈今日（12月30日）最尖峰為 08〜09時 5,574 人＝紅色（5,500 人以上），比昨日預估 5,335 人上調。07〜08時 4,692 人（藍色）、10〜11時 4,538 '
+                 '人（藍色）、09〜10時 4,785 人（黃色）較鬆。12月31日 T1 尖峰為 08〜09時 4,685 人（藍色）。（airport.kr 混雜預估，06:10 KST 讀取）']],
         'city': [['穿著',
-                  '04:40 −3°C（體感−4°C），高4°C、低−5°C，多雲無降水：保暖冬季外套、手套、圍巾與防滑鞋。12月31日（四）雨雪（53%），元旦晴但更冷：高−6°C、低−13°C。']],
+                  '06:10 −4°C（體感−5°C），高4°C、低−5°C，多雲無降水：保暖冬季外套、手套、圍巾與防滑鞋。12月31日（四）雨雪（53%），元旦晴但更冷：高−6°C、低−13°C。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '今日首爾預報：多雲，高4°C、低−5°C，降水機率0%，04:40 −3°C；週四雨雪3/−9°C（53%），1月1日晴 −6/−13°C']]]},
+                  '今日首爾預報：多雲，高4°C、低−5°C，降水機率0%，06:10 −4°C；週四雨雪3/−9°C（53%），1月1日晴 −6/−13°C']]]},
  'cn': {'for': '2026-12-30',
         'calm': False,
         'title': '12/30(周三): 姊妹面条休 · 108处开放 · 文化日',
@@ -3004,9 +3047,14 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                '广安里无人机秀跨年倒计时23:50、N首尔塔缆车至24:00、宗庙为限时导览日（09:20〜16:20，8场）。2027年1月1日（周五・元旦）：6处休馆 — '
                'DDP（#13）、现代百货首尔（#17）、真珠屋（#53）、国立中央博物馆（#66）、Leeum（#78）、首尔馆（#81）；白浅滩文化村（#24）游客中心休、村庄开放；N首尔塔观景台1月1日至3月31日暂停开放（缆车1/1 '
                '06:00起正常）。1月1日开放：景福宫09:00〜17:00、德寿宫09:00〜21:00、宗庙09:00〜17:30、咖啡韩药房11:00〜20:00、大成排骨11:00〜21:00、通仁市场11:00〜16:00、Onion安国09:00〜22:00、Del '
-               'Mondo 06:00〜24:00、首尔天空10:30〜23:00、Coex水族馆10:00〜20:00。天气（气象厅特报现况 {time} KST '
+               'Mondo 06:00〜24:00、首尔天空10:30〜23:00、Coex水族馆10:00〜20:00。今日另有两项最新变动。仁川机场官方拥挤度预估（airport.kr，06:10 KST '
+               '读取）显示，今日第1航站楼出境 08〜09时 5,574 人＝红色（最高级，5,500 人以上），比昨日预估 5,335 人上调；07〜08时 4,692 人（蓝色）、09〜10时 4,785 '
+               '人（黄色）、10〜11时 4,538 人（蓝色）；12月31日 T1 高峰为 08〜09时 4,685 '
+               '人（蓝色）。另外，第34届城山日出节（济州城山日出峰，12月31日〜1月1日）因天气调整：新年烟火由 1月1日 00:00 改到 12月31日 18:00（18:00 开幕式后；31日：传统农乐巡游 '
+               '11:00、表演 16:00〜21:00），1月1日 08:00 年糕汤分享取消，1月1日 06:10 迎日出登山遇强风可能取消（10m/s 以上户外节目受限、16m/s '
+               '以上延期或取消）。天气（气象厅特报现况 {time} KST '
                '再确认，02:00发布・04:00生效）：首尔、仁川、釜山、济州无生效特报。京畿北部（涟川郡、抱川市、加平郡、坡州市东北部、坡州市西北部）与江原8地区（铁原・华川・平昌山区・洪川山区・杨口平地・杨口山区・麟蹄平地・麟蹄山区）寒潮注意报，江原东海岸与庆北蔚珍平地干燥注意报。昨日的强风・风浪注意报已全部解除：第12-351号（12月29日22:00）解除郁陵岛・独岛强风注意报与东海内侧远洋风浪注意报（30日00:00），第12-352号（今日02:00）解除其余风浪注意报。12月31日另有风浪预备特报（第12-67号，04:00）。首尔晴，{time} '
-               '−3°C，高4°C、低−5°C，无降水；今日多云，周四雨雪3/−9°C（53%），1月1日（周五）晴 −6/−13°C。',
+               '−4°C，高4°C、低−5°C，无降水；今日多云，周四雨雪3/−9°C（53%），1月1日（周五）晴 −6/−13°C。',
         'status_b': '今日12月30日（周三）1处公休：济州姊妹面条（#101）周三定休，12月31日（周四）09:00〜18:00 '
                     '重开（最后点餐17:50）。已查109处中其余108处开放。今晚是文化日：国立中央博物馆09:30〜21:00（入场20:30）、首尔馆10:00〜21:00（18:00〜21:00夜间开放免费、文化日免费）、宗庙为一般观览日09:00〜17:30（入场至16:30）。景福宫与扎嘎其市场周二休后重开：景福宫09:00〜17:00（入场至16:00）。德寿宫09:00〜21:00、Coex水族馆10:00〜20:00（入场19:00）、DDP '
                     '10:00〜20:00、咖啡韩药房10:00〜22:00、N首尔塔10:00〜23:00、首尔天空10:30〜22:00、万善 Hof '
@@ -3015,10 +3063,11 @@ DAY_COPY = {'en': {'for': '2026-12-30',
         'status_rows': [['今天 12/30（周三）',
                          '今天12/30（周三）：姊妹面条（#101）周三定休，109处中108处开放；文化日 — '
                          '国立中央博物馆09:30〜21:00、首尔馆10:00〜21:00、宗庙一般观览09:00〜17:30；景福宫・扎嘎其周二休后重开；首尔无特报。'],
-                        ['明天 12/31（周四）', '无休；广安里倒计时23:50；N首尔塔缆车至24:00；宗庙限时导览09:20〜16:20。雨雪3/−9°C'],
-                        ['首尔天气', '今日首尔：晴，04:40 −3°C，高4°C、低−5°C，无降水；日出07:46，日落17:22'],
+                        ['明天 12/31（周四）',
+                         '无休；广安里倒计时23:50；N首尔塔缆车至24:00；宗庙限时导览09:20〜16:20；城山日出节前夜烟火18:00（原1/1 00:00）。雨雪3/−9°C'],
+                        ['首尔天气', '今日首尔：晴，06:10 −4°C，高4°C、低−5°C，无降水；日出07:46，日落17:22'],
                         ['12/30（周三）至 1/5（周二）',
-                         '31日（周四）：无休；广安里倒计时23:50；N首尔塔缆车24:00。1月1日（周五）：6处休（#13·17·53·66·78·81）；N首尔塔观景台休馆开始。1月3日（周日）：6处。1月4日（周一）：#35·41·61·78＋通仁市场便当咖啡馆。1月5日（周二）：#14·22·67。']],
+                         '31日（周四）：无休；广安里倒计时23:50；N首尔塔缆车24:00；城山日出节前夜烟火18:00。1月1日（周五）：6处休（#13·17·53·66·78·81）；城山日出节年糕汤分享取消、06:10登山可能取消；N首尔塔观景台休馆开始。1月3日（周日）：6处。1月4日（周一）：#35·41·61·78＋通仁市场便当咖啡馆。1月5日（周二）：#14·22·67。']],
         'go_h': '今日营业时间与本周预定',
         'go_lead': '12月30日（周三）：姊妹面条（#101）休；109处中其余108处开放 — 文化日夜间开馆至21:00、宗庙一般观览。',
         'go': [['今日 12月30日（周三）',
@@ -3026,7 +3075,7 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 '重开（休息14:30〜16:10、最后点餐17:50）。景福宫与扎嘎其市场周二休后重开。今晚是文化日（12月最后一个周三）：国立中央博物馆09:30〜21:00、首尔馆10:00〜21:00（免费）、宗庙一般观览09:00〜17:30。万善 '
                 'Hof（#38）12:00〜05:00营业。'],
                ['首都圈与全国：现在的特报现况',
-                '04:35 KST '
+                '06:05 KST '
                 '气象厅特报现况（weather.go.kr，02:00发布・04:00生效）首尔、仁川、釜山、济州均无生效特报，亦无预备特报。京畿北部（涟川郡、抱川市、加平郡、坡州市东北部、坡州市西北部，12月29日11:00发布・21:00生效）与江原8地区（铁原・华川・平昌山区・洪川山区・杨口平地・杨口山区・麟蹄平地・麟蹄山区，12月28日21:00起）寒潮注意报。江原东海岸（东海・三陟・束草・高城・襄阳・江陵）与庆北蔚珍干燥注意报。强风・风浪注意报全部解除：第12-351号（12月29日22:00）解除郁陵岛・独岛强风注意报与东海内侧远洋风浪注意报（30日00:00），第12-352号（今日02:00）解除其余。12月31日有风浪预备特报（第12-67号，04:00）— '
                 '南海东部外侧远洋与济州东南・西南外侧远洋 00:00〜06:00，西海中部外侧远洋与济州东南・西南内侧远洋 06:00〜12:00。济州无生效特报。'],
                ['本周预定',
@@ -3050,12 +3099,12 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 '宫殿观览规则（royal.khs.go.kr）、Kakao '
                 '商家面板、济州休馆名册、气象厅特报（weather.go.kr）、机场气象（amo.kma.go.kr）、济州机场运航信息（airport.co.kr/jeju）— 各列于本页末尾链接。']],
         'wx_h': '今日首尔：多云，4/−5°C，降水概率0%',
-        'wx_b': '04:40 晴，−3°C（体感−4°C），东北微风（4km/h）。今日多云，高4°C、低−5°C，无降水。周四雨雪3/−9°C（53%）；1月1日（周五）晴 '
+        'wx_b': '06:10 晴，−4°C（体感−5°C），东北微风（4km/h）。今日多云，高4°C、低−5°C，无降水。周四雨雪3/−9°C（53%）；1月1日（周五）晴 '
                 '−6/−13°C；周六多云−3/−9°C；周日阵雪−2/−12°C（34%）。日出07:46，日落17:22。',
         'act': [['首尔、仁川、京畿天气',
-                 '04:35 KST '
+                 '06:05 KST '
                  '气象厅特报现况（02:00发布・04:00生效）：首尔、仁川、釜山、济州无特报，亦无预备特报。京畿北部（涟川郡、抱川市、加平郡、坡州市东北部、坡州市西北部）与江原8地区寒潮注意报；江原东海岸・蔚珍干燥注意报。强风・风浪注意报全部解除（第12-351号 '
-                 '12月29日22:00、第12-352号 今日02:00），12月31日有风浪预备特报。首尔：晴，04:40 −3°C，高4°C、低−5°C，无降水。'],
+                 '12月29日22:00、第12-352号 今日02:00），12月31日有风浪预备特报。首尔：晴，06:10 −4°C，高4°C、低−5°C，无降水。'],
                 ['今日首尔',
                  '景福宫周二休后重开09:00〜17:00（入场至16:00）；德寿宫09:00〜21:00；国立中央博物馆09:30〜21:00（入场20:30）；首尔馆10:00〜21:00（夜间开馆免费、文化日免费）；宗庙一般观览09:00〜17:30（入场至16:30）；Coex水族馆10:00〜20:00；咖啡韩药房10:00〜22:00；N首尔塔10:00〜23:00；首尔天空10:30〜22:00；DDP '
                  '10:00〜20:00；通仁市场与便当咖啡馆（11:00〜15:00）开放。'],
@@ -3068,19 +3117,26 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 ['圣水酿酒厂今天有开吗？', '有。Seoul Brewery 圣水每日12:00〜24:00营业、无定休日，目前也没有休业公告。'],
                 ['韩亚的变动，今天要注意什么？', '今天没有变化：OZ 改 KE 已于12月18日14:00完成，奖励机票、升等、Cash & Miles 与 e 券照常发行，OZ 班号即大韩航空 KE 班号。'],
                 ['今天有公休的地方吗？',
-                 '有，仅1处：济州姊妹面条（#101）每周三定休（周四09:00〜18:00重开）。已查109处中其余108处开放，今晚文化日：国立中央博物馆与首尔馆至21:00、宗庙一般观览09:00〜17:30（入场至16:30）。景福宫与扎嘎其市场周二休后重开。']],
+                 '有，仅1处：济州姊妹面条（#101）每周三定休（周四09:00〜18:00重开）。已查109处中其余108处开放，今晚文化日：国立中央博物馆与首尔馆至21:00、宗庙一般观览09:00〜17:30（入场至16:30）。景福宫与扎嘎其市场周二休后重开。'],
+                ['城山日出节的烟火几点？',
+                 '12月31日 18:00（前夜），不是1月1日 00:00。节庆12月29日 20:23 KST 的天气公告把新年烟火由 1月1日 00:00 改为 12月31日 18:00（18:00 '
+                 '开幕式后；表演 16:00〜21:00、传统农乐巡游 11:00）。1月1日 08:00 的希望年糕汤分享取消，1月1日 06:10 的迎日出登山遇强风可能取消（10m/s '
+                 '以上户外节目受限、16m/s 以上延期或取消）。'],
+                ['今天仁川机场拥挤吗？',
+                 '仁川第1航站楼今日（12月30日）最高峰为 08〜09时 5,574 人＝红色（5,500 人以上），比昨日预估 5,335 人上调。07〜08时 4,692 人（蓝色）、10〜11时 4,538 '
+                 '人（蓝色）、09〜10时 4,785 人（黄色）较松。12月31日 T1 高峰为 08〜09时 4,685 人（蓝色）。（airport.kr 拥挤度预估，06:10 KST 读取）']],
         'city': [['穿着',
-                  '04:40 −3°C（体感−4°C），高4°C、低−5°C，多云无降水：保暖冬季外套、手套、围巾与防滑鞋。12月31日（周四）雨雪（53%），元旦晴但更冷：高−6°C、低−13°C。']],
+                  '06:10 −4°C（体感−5°C），高4°C、低−5°C，多云无降水：保暖冬季外套、手套、围巾与防滑鞋。12月31日（周四）雨雪（53%），元旦晴但更冷：高−6°C、低−13°C。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '今日首尔预报：多云，高4°C、低−5°C，降水概率0%，04:40 −3°C；周四雨雪3/−9°C（53%），1月1日晴 −6/−13°C']]]},
+                  '今日首尔预报：多云，高4°C、低−5°C，降水概率0%，06:10 −4°C；周四雨雪3/−9°C（53%），1月1日晴 −6/−13°C']]]},
  'es': {'for': '2026-12-30',
         'calm': False,
         'title': 'Mié 30 dic: cierra Jamae Guksu; 108 abiertos, Cultura',
-        'desc': 'Cierra hoy 1 de los 109 (mié 30: #101 Jamae Guksu); 108 abiertos. Día de la Cultura: Museo '
-                'Nacional y MMCA Seúl hasta las 21:00, Jongmyo visita general.',
+        'desc': 'Cierra hoy 1 de los 109 (mié 30: #101 Jamae Guksu); 108 abiertos. Día de la Cultura: Museo Nacional '
+                'y MMCA Seúl hasta las 21:00, Jongmyo visita general.',
         'h1': 'Seúl, {es_day}: cierra Jamae Guksu — 108 de 109 abiertos, aperturas nocturnas hasta las 21:00 por el '
               'Día de la Cultura',
         'badge': 'HOY — 1 CIERRE DE MIÉRCOLES · 108 DE 109 ABIERTOS · DÍA DE LA CULTURA · SIN AVISO EN SEÚL',
@@ -3101,15 +3157,25 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                'enero–31 de marzo, teleférico normal desde las 06:00). Abiertos el 1 de enero: Gyeongbokgung '
                '09:00–17:00, Deoksugung 09:00–21:00, Jongmyo 09:00–17:30, Coffee Hanyakbang 11:00–20:00, Daeseong '
                'Galbi 11:00–21:00, Tongin Market 11:00–16:00, Onion Anguk 09:00–22:00, Del Mondo 06:00–24:00, Seoul '
-               'Sky 10:30–23:00, Coex Aquarium 10:00–20:00. Tiempo (tabla de avisos de la KMA releída a las {time} '
-               'KST, emitida a las 02:00, en vigor a las 04:00): no hay aviso en Seúl, Incheon, Busan ni Jeju. Aviso '
-               'de ola de frío para el norte de Gyeonggi — Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju '
-               '— y para ocho distritos de Gangwon (Cheorwon, Hwacheon, tierras altas de Pyeongchang y Hongcheon, '
-               'llanuras y tierras altas de Yanggu e Inje); aviso de sequedad para la costa este de Gangwon y Uljin '
+               'Sky 10:30–23:00, Coex Aquarium 10:00–20:00. Dos cambios de última hora. La previsión oficial de '
+               'congestión de Incheon (airport.kr, leída a las 06:10 KST) sitúa la salida de la T1 de hoy a las '
+               '08–09 h en 5.574 personas — ROJO, la banda superior (5.500+), por encima de la previsión de ayer de '
+               '5.335; a las 07–08 h son 4.692 (AZUL), 09–10 h 4.785 (AMARILLO) y 10–11 h 4.538 (AZUL); el 31 de '
+               'diciembre la T1 tiene su pico a las 08–09 h con 4.685 (AZUL). Y el 34.º Festival Seongsan Ilchul '
+               '(Seongsan Ilchulbong, Jeju, 31 de diciembre – 1 de enero) ha trasladado sus fuegos artificiales de '
+               'Año Nuevo por el tiempo: de las 00:00 del 1 de enero a las 18:00 del 31 de diciembre, tras la '
+               'ceremonia de apertura de las 18:00 (31 de diciembre: gilteugi 11:00, espectáculos 16:00–21:00). El '
+               'reparto de tteokguk del 1 de enero a las 08:00 queda cancelado, y la subida al amanecer de las 06:10 '
+               'se celebra salvo que el viento fuerte la cancele (10 m/s restringe los programas al aire libre, 16 '
+               'm/s los aplaza o cancela). Tiempo (tabla de avisos de la KMA releída a las {time} KST, emitida a las '
+               '02:00, en vigor a las 04:00): no hay aviso en Seúl, Incheon, Busan ni Jeju. Aviso de ola de frío '
+               'para el norte de Gyeonggi — Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju — y para ocho '
+               'distritos de Gangwon (Cheorwon, Hwacheon, tierras altas de Pyeongchang y Hongcheon, llanuras y '
+               'tierras altas de Yanggu e Inje); aviso de sequedad para la costa este de Gangwon y Uljin '
                '(Gyeongbuk). Los avisos de oleaje y viento fuerte de ayer están todos levantados: el 12-351 (22:00 '
                'del 29 de diciembre) levantó el viento fuerte de Ulleung·Dokdo y el oleaje de las zonas interiores '
                'del mar del Este, y el 12-352 (02:00 de hoy) levantó el resto; hay un aviso preliminar de oleaje '
-               '(12-67, 04:00) para el 31 de diciembre. Seúl: despejado, −3 °C a las {time}, máxima 4 °C y mínima −5 '
+               '(12-67, 04:00) para el 31 de diciembre. Seúl: despejado, −4 °C a las {time}, máxima 4 °C y mínima −5 '
                '°C, sin precipitación; hoy nubosidad mayor, jueves aguanieve 3/−9 °C (53%), viernes 1 de enero '
                'despejado −6/−13 °C.',
         'status_b': 'Un lugar cierra hoy, miércoles 30 de diciembre: Jamae Guksu (#101) en Jeju por su descanso de '
@@ -3132,15 +3198,17 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                          '09:00–17:30; Gyeongbokgung y Jagalchi de vuelta; sin aviso en Seúl.'],
                         ['Mañana, jue 31 dic',
                          'Sin cierres; cuenta atrás de Gwangalli 23:50; teleférico de N Seoul Tower hasta las 24:00; '
-                         'visitas por turnos de Jongmyo 09:20–16:20. Aguanieve, 3/−9 °C'],
+                         'visitas por turnos de Jongmyo 09:20–16:20; fuegos de víspera del Festival Seongsan Ilchul '
+                         '18:00 (antes 1 ene 00:00). Aguanieve, 3/−9 °C'],
                         ['Seúl hoy',
-                         'Seúl hoy: despejado, −3 °C a las 04:40, máxima 4 °C y mínima −5 °C, sin precipitación; '
+                         'Seúl hoy: despejado, −4 °C a las 06:10, máxima 4 °C y mínima −5 °C, sin precipitación; '
                          'amanecer 07:46, atardecer 17:22'],
                         ['Mié 30 dic – mar 5 ene',
                          'Jue 31: sin cierres; cuenta atrás de Gwangalli 23:50; teleférico de N Seoul Tower hasta '
-                         'las 24:00. Vie 1 ene: seis cerrados (#13·17·53·66·78·81); mirador de N Seoul Tower cerrado '
-                         'desde el 1 de enero. Dom 3 ene: seis cierres de domingo. Lun 4 ene: #35·41·61·78 + '
-                         'cafetería de Tongin. Mar 5 ene: #14·22·67.']],
+                         'las 24:00; fuegos de víspera del Festival Seongsan Ilchul 18:00. Vie 1 ene: seis cerrados '
+                         '(#13·17·53·66·78·81); reparto de tteokguk del festival cancelado y subida de las 06:10 '
+                         'puede cancelarse; mirador de N Seoul Tower cerrado desde el 1 de enero. Dom 3 ene: seis '
+                         'cierres de domingo. Lun 4 ene: #35·41·61·78 + cafetería de Tongin. Mar 5 ene: #14·22·67.']],
         'go_h': 'Horario de hoy y la semana que viene',
         'go_lead': 'Miércoles 30 de diciembre: cierra Jamae Guksu (#101); los otros 108 de los 109 están abiertos — '
                    'aperturas nocturnas del Día de la Cultura en el Museo Nacional y MMCA Seúl, y Jongmyo abierto '
@@ -3152,7 +3220,7 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 'diciembre): el Museo Nacional de Corea 09:30–21:00, MMCA Seúl 10:00–21:00 con entrada libre, '
                 'Jongmyo día de visita general 09:00–17:30. Manseon Hof (#38) abre 12:00–05:00.'],
                ['Área capital y Corea: qué dice ahora la tabla de avisos',
-                'A las 04:35 KST la tabla de avisos de la KMA (weather.go.kr, emitida a las 02:00, en vigor a las '
+                'A las 06:05 KST la tabla de avisos de la KMA (weather.go.kr, emitida a las 02:00, en vigor a las '
                 '04:00) no tiene fila para Seúl, Incheon, Busan ni Jeju. Aviso de ola de frío para el norte de '
                 'Gyeonggi — Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju (emitido a las 11:00 del 29 de '
                 'diciembre, en vigor a las 21:00) — y para ocho distritos de Gangwon — Cheorwon, Hwacheon, tierras '
@@ -3209,17 +3277,17 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                 'boletines KMA (weather.go.kr), el tiempo en los aeropuertos (amo.kma.go.kr) y las operaciones del '
                 'aeropuerto de Jeju (airport.co.kr/jeju) — cada fila enlaza su fuente al pie de esta página.']],
         'wx_h': 'Seúl hoy: nubosidad mayor, 4/−5 °C, 0% de precipitación',
-        'wx_b': 'Despejado a las 04:40, −3 °C (sensación −4 °C), viento flojo del noreste (4 km/h). Hoy nubosidad '
+        'wx_b': 'Despejado a las 06:10, −4 °C (sensación −5 °C), viento flojo del noreste (4 km/h). Hoy nubosidad '
                 'mayor, máxima 4 °C y mínima −5 °C, sin precipitación. Jueves aguanieve 3/−9 °C (53%); viernes 1 de '
                 'enero despejado, −6/−13 °C; sábado nubosidad mayor −3/−9 °C; domingo nevadas débiles −2/−12 °C '
                 '(34%). Amanecer 07:46, atardecer 17:22.',
         'act': [['Tiempo en Seúl, Incheon y Gyeonggi',
-                 'A las 04:35 KST la tabla de avisos de la KMA (emitida a las 02:00, en vigor a las 04:00) no tiene '
+                 'A las 06:05 KST la tabla de avisos de la KMA (emitida a las 02:00, en vigor a las 04:00) no tiene '
                  'fila para Seúl, Incheon, Busan ni Jeju. Aviso de ola de frío para el norte de Gyeonggi — '
                  'Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju — y para ocho distritos de Gangwon; aviso '
                  'de sequedad para la costa este de Gangwon y Uljin. Todos los avisos de viento fuerte y oleaje '
                  'están levantados (12-351 a las 22:00 del 29 de diciembre; 12-352 a las 02:00 de hoy), y hay un '
-                 'aviso preliminar de oleaje para el 31 de diciembre. Seúl: despejado, −3 °C a las 04:40, máxima 4 '
+                 'aviso preliminar de oleaje para el 31 de diciembre. Seúl: despejado, −4 °C a las 06:10, máxima 4 '
                  '°C, mínima −5 °C, sin precipitación.'],
                 ['Hoy en Seúl',
                  'Gyeongbokgung vuelve tras el martes: 09:00–17:00 (última entrada 16:00); Deoksugung 09:00–21:00; '
@@ -3255,9 +3323,21 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                  '09:00–18:00). Los otros 108 de los 109 comprobados están abiertos, con el Día de la Cultura esta '
                  'noche: el Museo Nacional de Corea y el MMCA Seúl abren hasta las 21:00 y Jongmyo es día de visita '
                  'general 09:00–17:30 (última entrada 16:30). Gyeongbokgung y el mercado Jagalchi vuelven tras el '
-                 'martes.']],
+                 'martes.'],
+                ['¿A qué hora son los fuegos artificiales del Festival Seongsan Ilchul?',
+                 'A las 18:00 del 31 de diciembre (víspera), no a las 00:00 del 1 de enero. El aviso por el tiempo '
+                 'del festival del 29 de diciembre a las 20:23 KST trasladó los fuegos de Año Nuevo de las 00:00 del '
+                 '1 de enero a las 18:00 del 31 de diciembre (tras la ceremonia de apertura de las 18:00; '
+                 'espectáculos 16:00–21:00, gilteugi 11:00). El reparto de tteokguk del 1 de enero a las 08:00 está '
+                 'cancelado y la subida al amanecer de las 06:10 puede cancelarse por viento fuerte (10 m/s o más '
+                 'restringe los programas al aire libre; 16 m/s o más los aplaza o cancela).'],
+                ['¿Hay mucha gente hoy en el aeropuerto de Incheon?',
+                 'La hora punta de la T1 hoy (30 de diciembre) es 08–09 h: 5.574 pasajeros de salida, banda ROJA '
+                 '(5.500+), por encima de la previsión de ayer de 5.335. Más tranquilas: 07–08 h 4.692 (AZUL) y '
+                 '10–11 h 4.538 (AZUL); 09–10 h 4.785 (AMARILLO). El 31 de diciembre el pico de la T1 es 4.685 '
+                 '(AZUL) a las 08–09 h. (previsión de congestión de airport.kr, leída a las 06:10 KST)']],
         'city': [['Qué ponerse',
-                  '−3 °C a las 04:40 (sensación −4 °C), máxima de 4 °C y mínima de −5 °C, nubosidad mayor sin '
+                  '−4 °C a las 06:10 (sensación −5 °C), máxima de 4 °C y mínima de −5 °C, nubosidad mayor sin '
                   'precipitación: abrigo de invierno, guantes, bufanda y calzado con agarre para el hielo de la '
                   'mañana. El jueves hay aguanieve (53%) y el día de Año Nuevo sale despejado pero mucho más frío: '
                   'máxima −6 °C, mínima −13 °C.']],
@@ -3266,7 +3346,7 @@ DAY_COPY = {'en': {'for': '2026-12-30',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   'la previsión de Seúl para hoy: nubosidad mayor, máxima 4 °C y mínima −5 °C, 0% de precipitación; '
-                  'ahora −3 °C a las 04:40; jueves aguanieve 3/−9 °C (53%), viernes 1 de enero despejado −6/−13 '
+                  'ahora −4 °C a las 06:10; jueves aguanieve 3/−9 °C (53%), viernes 1 de enero despejado −6/−13 '
                   '°C']]]}}
 
 # The day copy replaces whole fields, and only the named rows of the lists, so a
@@ -3289,7 +3369,11 @@ for _lg, _fields in DAY_COPY.items():
         elif _key in ('faq', 'src', 'city'):
             _col = 1 if _key == 'src' else 0
             for _name, _row in _value:
-                _i = _day_row(_p[_key], _name, _col)
+                try:
+                    _i = _day_row(_p[_key], _name, _col)
+                except KeyError:
+                    _p[_key].append(_row if _key == 'src' else (_name, _row))
+                    continue
                 _p[_key][_i] = _row if _key == 'src' else (_name, _row)
         else:
             _p[_key] = _value
@@ -3420,8 +3504,8 @@ JEJU_SRC = {}
 METRO_NOTICES = {'en': ['Capital area: cold-wave advisory for northern Gyeonggi (5 districts) and 8 districts of Gangwon — none in '
         'Seoul, Incheon, Busan or Jeju; all wind-wave advisories lifted',
         [['Capital area: cold wave in northern Gyeonggi and 8 Gangwon districts — no advisory in '
-          'Seoul·Incheon·Busan·Jeju (KMA 02:00, effective 04:00; table re-read 04:35)',
-          'At 04:35 KST the KMA warning table (weather.go.kr, issued 02:00, effective 04:00) lists no advisory row '
+          'Seoul·Incheon·Busan·Jeju (KMA 02:00, effective 04:00; table re-read 06:05)',
+          'At 06:05 KST the KMA warning table (weather.go.kr, issued 02:00, effective 04:00) lists no advisory row '
           'for Seoul, Incheon, Busan or Jeju and no preliminary advisory. A cold-wave advisory is in effect for '
           'northern Gyeonggi — Yeoncheon, Pocheon, Gapyeong, north-east and north-west Paju (issued 11:00 on 29 '
           'December, effective 21:00) — and for eight districts of Gangwon — Cheorwon, Hwacheon, Pyeongchang and '
@@ -3434,31 +3518,31 @@ METRO_NOTICES = {'en': ['Capital area: cold-wave advisory for northern Gyeonggi 
           '00:00–06:00; West Sea central outer far sea and Jeju south-east and south-west inner far sea '
           '06:00–12:00.'],
          ['Seoul today',
-          'Clear, −3 °C at 04:40 (feels −4 °C), high 4 °C, low −5 °C, no precipitation. Today mostly cloudy; '
+          'Clear, −4 °C at 06:10 (feels −5 °C), high 4 °C, low −5 °C, no precipitation. Today mostly cloudy; '
           'Thursday wintry mix 3/−9 °C (53%).']]],
  'ja': ['首都圏：京畿北部（5市郡）と江原8地域に寒波注意報 — ソウル・仁川・釜山・済州は特報なし。強風・風浪注意報はすべて解除',
-        [['首都圏：京畿北部と江原8地域に寒波注意報 — ソウル・仁川・釜山・済州に発効中の特報なし（気象庁 02:00発表・04:00発効、04:35再確認）',
-          '04:35 '
+        [['首都圏：京畿北部と江原8地域に寒波注意報 — ソウル・仁川・釜山・済州に発効中の特報なし（気象庁 02:00発表・04:00発効、06:05再確認）',
+          '06:05 '
           'KST時点の気象庁特報現況（weather.go.kr、02:00発表・04:00発効）でソウル・仁川・釜山・済州に発効中の特報行はなく、予備特報もありません。京畿北部（漣川・抱川・加平・坡州北東部・坡州北西部、12月29日11:00発表・21:00発効）と江原8地域（鉄原・華川・平昌山間・洪川山間・楊口平地・楊口山間・麟蹄平地・麟蹄山間、12月28日21:00から）に寒波注意報。江原東海岸（東海・三陟・束草・高城・襄陽・江陵）と慶北蔚珍に乾燥注意報。強風・風浪注意報はすべて解除：第12-351号（12月29日22:00）が鬱陵島・独島の強風注意報と東海内側遠洋の風浪注意報（30日00:00）を、第12-352号（本日02:00）が残りを解除しました。12月31日には風浪予備特報（第12-67号、04:00）— '
           '南海東部の外側遠洋と済州南東・南西の外側遠洋が00:00〜06:00、西海中部の外側遠洋と済州南東・南西の内側遠洋が06:00〜12:00。'],
-         ['本日のソウル', '晴れ、04:40時点−3℃（体感−4℃）、最高4℃・最低−5℃、降水なし。本日は曇り時々晴れ、木曜は雨雪混じり3/−9℃（53%）。']]],
+         ['本日のソウル', '晴れ、06:10時点−4℃（体感−5℃）、最高4℃・最低−5℃、降水なし。本日は曇り時々晴れ、木曜は雨雪混じり3/−9℃（53%）。']]],
  'tw': ['首都圈：京畿北部（5市郡）與江原8地區寒流注意報 — 首爾、仁川、釜山、濟州無特報；強風・風浪注意報全部解除',
-        [['首都圈：京畿北部與江原8地區寒流注意報 — 首爾、仁川、釜山、濟州無生效特報（氣象廳 02:00發布・04:00生效，04:35 再確認）',
-          '04:35 KST '
+        [['首都圈：京畿北部與江原8地區寒流注意報 — 首爾、仁川、釜山、濟州無生效特報（氣象廳 02:00發布・04:00生效，06:05 再確認）',
+          '06:05 KST '
           '氣象廳特報現況（weather.go.kr，02:00發布・04:00生效）：首爾、仁川、釜山、濟州均無生效特報，亦無預備特報。京畿北部（漣川郡、抱川市、加平郡、坡州市東北部、坡州市西北部，12月29日11:00發布・21:00生效）與江原8地區（鐵原・華川・平昌山區・洪川山區・楊口平地・楊口山區・麟蹄平地・麟蹄山區，12月28日21:00起）寒流注意報。江原東海岸（東海・三陟・束草・高城・襄陽・江陵）與慶北蔚珍乾燥注意報。強風・風浪注意報全部解除：第12-351號（12月29日22:00）解除鬱陵島・獨島強風注意報與東海內側遠洋風浪注意報（30日00:00），第12-352號（今日02:00）解除其餘。12月31日有風浪預備特報（第12-67號，04:00）— '
           '南海東部外側遠洋與濟州東南・西南外側遠洋 00:00〜06:00，西海中部外側遠洋與濟州東南・西南內側遠洋 06:00〜12:00。'],
-         ['今日首爾', '晴，04:40 −3°C（體感−4°C），高4°C、低−5°C，無降水。今日多雲，週四雨雪3/−9°C（53%）。']]],
+         ['今日首爾', '晴，06:10 −4°C（體感−5°C），高4°C、低−5°C，無降水。今日多雲，週四雨雪3/−9°C（53%）。']]],
  'cn': ['首都圈：京畿北部（5市郡）与江原8地区寒潮注意报 — 首尔、仁川、釜山、济州无特报；强风・风浪注意报全部解除',
-        [['首都圈：京畿北部与江原8地区寒潮注意报 — 首尔、仁川、釜山、济州无生效特报（气象厅 02:00发布・04:00生效，04:35 再确认）',
-          '04:35 KST '
+        [['首都圈：京畿北部与江原8地区寒潮注意报 — 首尔、仁川、釜山、济州无生效特报（气象厅 02:00发布・04:00生效，06:05 再确认）',
+          '06:05 KST '
           '气象厅特报现况（weather.go.kr，02:00发布・04:00生效）：首尔、仁川、釜山、济州均无生效特报，亦无预备特报。京畿北部（涟川郡、抱川市、加平郡、坡州市东北部、坡州市西北部，12月29日11:00发布・21:00生效）与江原8地区（铁原・华川・平昌山区・洪川山区・杨口平地・杨口山区・麟蹄平地・麟蹄山区，12月28日21:00起）寒潮注意报。江原东海岸（东海・三陟・束草・高城・襄阳・江陵）与庆北蔚珍干燥注意报。强风・风浪注意报全部解除：第12-351号（12月29日22:00）解除郁陵岛・独岛强风注意报与东海内侧远洋风浪注意报（30日00:00），第12-352号（今日02:00）解除其余。12月31日有风浪预备特报（第12-67号，04:00）— '
           '南海东部外侧远洋与济州东南・西南外侧远洋 00:00〜06:00，西海中部外侧远洋与济州东南・西南内侧远洋 06:00〜12:00。'],
-         ['今日首尔', '晴，04:40 −3°C（体感−4°C），高4°C、低−5°C，无降水。今日多云，周四雨雪3/−9°C（53%）。']]],
+         ['今日首尔', '晴，06:10 −4°C（体感−5°C），高4°C、低−5°C，无降水。今日多云，周四雨雪3/−9°C（53%）。']]],
  'es': ['Área capital: ola de frío en el norte de Gyeonggi (5 distritos) y 8 distritos de Gangwon — sin aviso en '
         'Seúl, Incheon, Busan ni Jeju; todos los avisos de oleaje levantados',
         [['Área capital: ola de frío en el norte de Gyeonggi y 8 distritos de Gangwon — sin aviso en '
-          'Seúl·Incheon·Busan·Jeju (KMA 02:00, en vigor 04:00; tabla releída a las 04:35)',
-          'A las 04:35 KST la tabla de avisos de la KMA (weather.go.kr, emitida a las 02:00, en vigor a las 04:00) '
+          'Seúl·Incheon·Busan·Jeju (KMA 02:00, en vigor 04:00; tabla releída a las 06:05)',
+          'A las 06:05 KST la tabla de avisos de la KMA (weather.go.kr, emitida a las 02:00, en vigor a las 04:00) '
           'no tiene fila para Seúl, Incheon, Busan ni Jeju, y no hay aviso preliminar. Aviso de ola de frío para el '
           'norte de Gyeonggi — Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju (emitido a las 11:00 del 29 '
           'de diciembre, en vigor a las 21:00) — y para ocho distritos de Gangwon — Cheorwon, Hwacheon, tierras '
@@ -3471,7 +3555,7 @@ METRO_NOTICES = {'en': ['Capital area: cold-wave advisory for northern Gyeonggi 
           'exteriores sureste y suroeste de Jeju 00:00–06:00; mar del Oeste central exterior y aguas interiores '
           'sureste y suroeste de Jeju 06:00–12:00.'],
          ['Seúl hoy',
-          'Despejado, −3 °C a las 04:40 (sensación −4 °C), máxima 4 °C, mínima −5 °C, sin precipitación. Hoy '
+          'Despejado, −4 °C a las 06:10 (sensación −5 °C), máxima 4 °C, mínima −5 °C, sin precipitación. Hoy '
           'nubosidad mayor; jueves aguanieve 3/−9 °C (53%).']]]}
 
 for _lang, _pair in METRO_NOTICES.items():
@@ -3481,7 +3565,7 @@ METRO_SRC = {'en': [['KMA special reports — capital area',
          ['{src_short}, {time} KST',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          'KMA warning table at 04:35 KST on 30 December 2026 (issued 02:00, effective 04:00): no row for Seoul, '
+          'KMA warning table at 06:05 KST on 30 December 2026 (issued 02:00, effective 04:00): no row for Seoul, '
           'Incheon, Busan or Jeju; no preliminary advisory. Cold-wave advisory: northern Gyeonggi (Yeoncheon, '
           'Pocheon, Gapyeong, north-east and north-west Paju; issued 11:00 on 29 Dec, effective 21:00) and Gangwon '
           '(Cheorwon, Hwacheon, Pyeongchang and Hongcheon highlands, Yanggu and Inje plains and highlands; effective '
@@ -3495,7 +3579,7 @@ METRO_SRC = {'en': [['KMA special reports — capital area',
          ['{src_short}, {time} KST',
           '気象庁 (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          '2026年12月30日04:35 '
+          '2026年12月30日06:05 '
           'KST時点の気象庁特報現況（02:00発表・04:00発効）：ソウル・仁川・釜山・済州の行なし、予備特報なし。寒波注意報：京畿北部（漣川・抱川・加平・坡州北東部・坡州北西部、12月29日11:00発表・21:00発効）と江原（鉄原・華川・平昌山間・洪川山間・楊口平地・楊口山間・麟蹄平地・麟蹄山間、12月28日21:00から）。乾燥注意報：江原東海岸（東海・三陟・束草・高城・襄陽・江陵）と慶北蔚珍。解除：第12-351号（12月29日22:00）— '
           '鬱陵島・独島の強風（22:00）と東海内側遠洋の風浪（30日00:00）、第12-352号（30日02:00）— 残りの風浪注意報。風浪予備特報 '
           '第12-67号（30日04:00）対象12月31日：南海東部外側遠洋・済州南東/南西外側遠洋 00:00〜06:00、西海中部外側遠洋・済州南東/南西内側遠洋 06:00〜12:00。']]],
@@ -3503,7 +3587,7 @@ METRO_SRC = {'en': [['KMA special reports — capital area',
          ['{src_short}, {time} KST',
           '氣象廳 (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          '2026年12月30日04:35 KST '
+          '2026年12月30日06:05 KST '
           '氣象廳特報現況（02:00發布・04:00生效）：首爾、仁川、釜山、濟州無列、無預備特報。寒流注意報：京畿北部（漣川郡、抱川市、加平郡、坡州市東北部、坡州市西北部，12月29日11:00發布・21:00生效）與江原（鐵原・華川・平昌山區・洪川山區・楊口平地・楊口山區・麟蹄平地・麟蹄山區，12月28日21:00起）。乾燥注意報：江原東海岸（東海・三陟・束草・高城・襄陽・江陵）與慶北蔚珍。解除：第12-351號（12月29日22:00）— '
           '鬱陵島・獨島強風（22:00）與東海內側遠洋風浪（30日00:00）；第12-352號（30日02:00）— 其餘風浪注意報。風浪預備特報 '
           '第12-67號（30日04:00）對象12月31日：南海東部外側遠洋・濟州東南/西南外側遠洋 00:00〜06:00，西海中部外側遠洋・濟州東南/西南內側遠洋 06:00〜12:00。']]],
@@ -3511,7 +3595,7 @@ METRO_SRC = {'en': [['KMA special reports — capital area',
          ['{src_short}, {time} KST',
           '气象厅 (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          '2026年12月30日04:35 KST '
+          '2026年12月30日06:05 KST '
           '气象厅特报现况（02:00发布・04:00生效）：首尔、仁川、釜山、济州无列、无预备特报。寒潮注意报：京畿北部（涟川郡、抱川市、加平郡、坡州市东北部、坡州市西北部，12月29日11:00发布・21:00生效）与江原（铁原・华川・平昌山区・洪川山区・杨口平地・杨口山区・麟蹄平地・麟蹄山区，12月28日21:00起）。干燥注意报：江原东海岸（东海・三陟・束草・高城・襄阳・江陵）与庆北蔚珍。解除：第12-351号（12月29日22:00）— '
           '郁陵岛・独岛强风（22:00）与东海内侧远洋风浪（30日00:00）；第12-352号（30日02:00）— 其余风浪注意报。风浪预备特报 '
           '第12-67号（30日04:00）对象12月31日：南海东部外侧远洋・济州东南/西南外侧远洋 00:00〜06:00，西海中部外侧远洋・济州东南/西南内侧远洋 06:00〜12:00。']]],
@@ -3519,7 +3603,7 @@ METRO_SRC = {'en': [['KMA special reports — capital area',
          ['{src_short}, {time} KST',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          'tabla de avisos de la KMA a las 04:35 KST del 30 de diciembre de 2026 (emitida a las 02:00, en vigor a '
+          'tabla de avisos de la KMA a las 06:05 KST del 30 de diciembre de 2026 (emitida a las 02:00, en vigor a '
           'las 04:00): sin fila para Seúl, Incheon, Busan ni Jeju; sin aviso preliminar. Aviso de ola de frío: norte '
           'de Gyeonggi (Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju; emitido a las 11:00 del 29 dic, en '
           'vigor a las 21:00) y Gangwon (Cheorwon, Hwacheon, tierras altas de Pyeongchang y Hongcheon, llanuras y '
@@ -3552,7 +3636,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
          ['Seoul, Incheon and Gyeonggi',
           'No weather advisory in Seoul or Incheon; a cold-wave advisory is in effect for northern Gyeonggi — '
           'Yeoncheon, Pocheon, Gapyeong, north-east and north-west Paju — and for eight districts of Gangwon. Seoul: '
-          'clear, −3 °C at 04:40, high 4 °C, low −5 °C.']]],
+          'clear, −4 °C at 06:10, high 4 °C, low −5 °C.']]],
  'ja': ['空港の運航状況 — 仁川（ICN）・金海（PUS）・済州（CJU）：04:00 KST観測、3空港とも空港特報なし。本日6便が事前欠航（すべて国内線）',
         [['済州（CJU）— 04:00 KST',
           '晴れ、2.1℃（体感−0.7℃）、南6ノット、視程10km以上。空港特報なし。本日の運航計画（韓国空港公社の運航ボード、04:30 KST確認）：国内線6便が事前欠航 — エアソウル金浦線 出発RS6306 '
@@ -3561,7 +3645,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
          ['仁川（ICN）・金海（PUS）',
           '仁川は04:00時点で晴れ−2.2℃（体感−5.0℃）、北東5ノット、視程10km以上、金海は04:00時点で晴れ−1.0℃（体感−5.0℃）、北北西5ノット、視程10km以上 — '
           'いずれも空港特報なし。2時間以内の最新値がない限り遅延・欠航便数は記しません — 各空港の公式ボード（仁川：airport.kr、金海：airport.co.kr）で確認してください。'],
-         ['ソウル・仁川・京畿', 'ソウル・仁川に気象特報はありません。京畿北部（漣川・抱川・加平・坡州北東部・坡州北西部）と江原8地域に寒波注意報。ソウル：晴れ、04:40時点−3℃、最高4℃・最低−5℃。']]],
+         ['ソウル・仁川・京畿', 'ソウル・仁川に気象特報はありません。京畿北部（漣川・抱川・加平・坡州北東部・坡州北西部）と江原8地域に寒波注意報。ソウル：晴れ、06:10時点−4℃、最高4℃・最低−5℃。']]],
  'tw': ['機場運航狀況 — 仁川（ICN）、金海（PUS）、濟州（CJU）：04:00 KST 觀測，三機場皆無機場特報；今日 6 航班預先取消（全為國內線）',
         [['濟州（CJU）— 04:00 KST',
           '晴、2.1°C（體感−0.7°C）、南風6節、能見度10公里以上。無機場特報。本日運航計畫（韓國機場公社運航看板，04:30 KST 確認）：國內線6航班預先取消 — 首爾航空金浦線出發RS6306 '
@@ -3571,7 +3655,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           '仁川 04:00 晴 −2.2°C（體感−5.0°C）、東北風5節、能見度10公里以上；金海 04:00 晴 '
           '−1.0°C（體感−5.0°C）、北北西風5節、能見度10公里以上；均無機場特報。沒有兩小時內的最新實測就不列延誤・取消班次數 — '
           '請查各機場官方看板（仁川：airport.kr，金海：airport.co.kr）。'],
-         ['首爾・仁川・京畿', '首爾・仁川無氣象特報；京畿北部（漣川郡、抱川市、加平郡、坡州市東北部、坡州市西北部）與江原8地區寒流注意報。首爾：晴，04:40 −3°C，高4°C、低−5°C。']]],
+         ['首爾・仁川・京畿', '首爾・仁川無氣象特報；京畿北部（漣川郡、抱川市、加平郡、坡州市東北部、坡州市西北部）與江原8地區寒流注意報。首爾：晴，06:10 −4°C，高4°C、低−5°C。']]],
  'cn': ['机场运航状况 — 仁川（ICN）、金海（PUS）、济州（CJU）：04:00 KST 观测，三机场皆无机场特报；今日 6 航班预先取消（全为国内线）',
         [['济州（CJU）— 04:00 KST',
           '晴、2.1°C（体感−0.7°C）、南风6节、能见度10公里以上。无机场特报。本日运航计划（韩国机场公社运航看板，04:30 KST 确认）：国内线6航班预先取消 — 首尔航空金浦线出发RS6306 '
@@ -3581,7 +3665,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           '仁川 04:00 晴 −2.2°C（体感−5.0°C）、东北风5节、能见度10公里以上；金海 04:00 晴 '
           '−1.0°C（体感−5.0°C）、北北西风5节、能见度10公里以上；均无机场特报。没有两小时内的最新实测就不列延误・取消班次数 — '
           '请查各机场官方看板（仁川：airport.kr，金海：airport.co.kr）。'],
-         ['首尔・仁川・京畿', '首尔・仁川无气象特报；京畿北部（涟川郡、抱川市、加平郡、坡州市东北部、坡州市西北部）与江原8地区寒潮注意报。首尔：晴，04:40 −3°C，高4°C、低−5°C。']]],
+         ['首尔・仁川・京畿', '首尔・仁川无气象特报；京畿北部（涟川郡、抱川市、加平郡、坡州市东北部、坡州市西北部）与江原8地区寒潮注意报。首尔：晴，06:10 −4°C，高4°C、低−5°C。']]],
  'es': ['Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): observaciones 04:00 KST, sin aviso '
         'aeronáutico en ninguno de los tres; 6 vuelos de Jeju precancelados hoy (todos nacionales)',
         [['Jeju (CJU) — 04:00 KST',
@@ -3599,8 +3683,8 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           'airport.kr, Gimhae en airport.co.kr.'],
          ['Seúl, Incheon y Gyeonggi',
           'Sin aviso meteorológico en Seúl ni Incheon; aviso de ola de frío para el norte de Gyeonggi — Yeoncheon, '
-          'Pocheon, Gapyeong, noreste y noroeste de Paju — y para ocho distritos de Gangwon. Seúl: despejado, −3 °C '
-          'a las 04:40, máxima 4 °C, mínima −5 °C.']]]}
+          'Pocheon, Gapyeong, noreste y noroeste de Paju — y para ocho distritos de Gangwon. Seúl: despejado, −4 °C '
+          'a las 06:10, máxima 4 °C, mínima −5 °C.']]]}
 
 for _lang, _pair in AIRPORT_LIVE.items():
     PAGES[_lang]['airport_h'], PAGES[_lang]['airport_rows'] = _pair
@@ -3702,6 +3786,176 @@ AIRPORT_SRC = {'en': [['KAC airport weather — Jeju',
 for _lang, _rows in AIRPORT_SRC.items():
     PAGES[_lang]['src'] = [list(_r) for _n, _r in _rows] + list(PAGES[_lang]['src'])
     DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
+
+# ---------------------------------------------------------------- 2026-12-30 06:05
+# Seongsan Ilchul Festival (34th; 31 Dec - 1 Jan, Seongsan Ilchulbong, Seogwipo, Jeju):
+# the festival's official notice (sunrisefestival.kr, posted 29 Dec 20:23 KST, modified
+# 21:25) changes the programme for the weather: New Year fireworks 1 Jan 00:00 ->
+# 31 Dec 18:00 (eve); 1 Jan 08:00 hope tteokguk sharing cancelled; 1 Jan 06:10 sunrise
+# hike may be cancelled in strong winds (10 m/s+ restricts outdoor programmes, 16 m/s+
+# postpones or cancels). 31 Dec adjusted: gilteugi 11:00, performances 16:00-21:00,
+# opening 18:00, eve fireworks 18:00. Re-read 30 Dec 06:10 KST.
+# Incheon Airport departure congestion forecast (airport.kr, read 30 Dec 06:10 KST,
+# updated daily 17:00): T1 30 Dec 64,138 (08-09h 5,574 RED; 07-08h 4,692 BLUE; 09-10h
+# 4,785 YELLOW; 10-11h 4,538 BLUE); 31 Dec T1 60,312 (08-09h 4,685 BLUE); T2 30 Dec
+# 46,482 (06-07h 4,979); 31 Dec 45,840 (06-07h 4,780, 07-08h 4,838). T1 bands: BLUE
+# 4,300-4,699, YELLOW 4,700-5,099, ORANGE 5,100-5,499, RED 5,500+.
+FEST_NOTICES = {'en': ['Seongsan Ilchul Festival, 31 Dec – 1 Jan: New Year fireworks moved to 31 Dec 18:00 · 1 Jan 08:00 tteokguk '
+        'sharing cancelled · sunrise hike may be cancelled in strong winds',
+        [['Fireworks now 31 December 18:00',
+          'The 34th Seongsan Ilchul Festival (Seongsan Ilchulbong, Seogwipo, Jeju; 31 December – 1 January; free) '
+          'posted a weather change on 29 December at 20:23 KST (modified 21:25). The New Year fireworks, set for 1 '
+          'January 00:00, now run on 31 December at 18:00 as eve fireworks, right after the 18:00 opening ceremony. '
+          'Adjusted 31 December programme: gilteugi 11:00, performances 16:00–21:00, opening ceremony 18:00, eve '
+          'fireworks 18:00.'],
+         ['Tteokguk sharing cancelled; 06:10 hike may be cancelled',
+          'The 1 January 08:00 hope tteokguk sharing is cancelled. The 1 January 06:10 sunrise hike goes ahead '
+          'unless strong winds cancel it: wind of 10 m/s or more restricts outdoor programmes (they may be reduced) '
+          'and 16 m/s or more postpones or cancels them, with any change announced on the festival website. The hike '
+          'is for the 600 people who received a confirmation message (pass pickup 05:00–06:00); the rest of the '
+          'festival is free to everyone.']]],
+ 'ja': ['城山日出祭（12/31〜1/1）：新年の花火は12/31 18:00に変更 · 1/1 08:00のトックク配布は中止 · 日の出登山は強風で中止の場合あり',
+        [['花火は31日18:00に前倒し',
+          '第34回城山日出祭（済州・西帰浦の城山日出峰一帯、12月31日〜1月1日、無料）は12月29日20:23 '
+          'KST（21:25修正）に悪天候による変更を発表しました。1月1日00:00予定だった新年の花火は、12月31日18:00の前夜花火に変更（18:00の開会式の直後）。31日の変更後プログラム：道切り（ギルトゥギ）11:00、公演16:00〜21:00、開会式18:00、前夜花火18:00。'],
+         ['トックク配布は中止・06:10の登山は中止の場合あり',
+          '1月1日08:00の希望トックク配布は中止です。1月1日06:10の日の出登山は、強風の場合中止されることがあります：風速10m/s以上で屋外プログラムが制限（一部縮小の場合あり）、16m/s以上で延期または中止となり、変更は公式サイトで告知されます。登山は確定通知を受けた600人が対象（登山券配布05:00〜06:00）で、それ以外のプログラムは誰でも無料です。']]],
+ 'tw': ['城山日出祭（12/31〜1/1）：新年煙火改至12/31 18:00 · 1/1 08:00年糕湯分享取消 · 迎日出登山可能因強風取消',
+        [['煙火提前至31日18:00',
+          '第34屆城山日出祭（濟州西歸浦城山日出峰一帶，12月31日至1月1日，免費）於12月29日20:23 '
+          'KST（21:25修改）公告天候調整：原定1月1日00:00的新年煙火，改為12月31日18:00的前夜煙火（18:00開幕式之後）。31日調整後節目：傳統農樂巡遊（gilteugi）11:00、表演16:00〜21:00、開幕式18:00、前夜煙火18:00。'],
+         ['年糕湯分享取消・06:10登山可能取消',
+          '1月1日08:00的希望年糕湯分享（tteokguk）取消。1月1日06:10的迎日出登山，遇強風可能取消：風速10m/s以上戶外節目受限（可能部分縮小）、16m/s以上延期或取消，並在官網公告。登山僅限收到確定訊息的600人（登山券領取05:00〜06:00）；其他節目任何人皆可免費參加。']]],
+ 'cn': ['城山日出节（12/31〜1/1）：新年烟火改至12/31 18:00 · 1/1 08:00年糕汤分享取消 · 迎日出登山可能因强风取消',
+        [['烟火提前至31日18:00',
+          '第34届城山日出节（济州西归浦城山日出峰一带，12月31日至1月1日，免费）于12月29日20:23 '
+          'KST（21:25修改）公告天气调整：原定1月1日00:00的新年烟火，改为12月31日18:00的前夜烟火（18:00开幕式之后）。31日调整后节目：传统农乐巡游（gilteugi）11:00、表演16:00〜21:00、开幕式18:00、前夜烟火18:00。'],
+         ['年糕汤分享取消・06:10登山可能取消',
+          '1月1日08:00的希望年糕汤分享（tteokguk）取消。1月1日06:10的迎日出登山，遇强风可能取消：风速10m/s以上户外节目受限（可能部分缩小）、16m/s以上延期或取消，并在官网公告。登山仅限收到确认信息的600人（登山券领取05:00〜06:00）；其他节目任何人皆可免费参加。']]],
+ 'es': ['Festival Seongsan Ilchul (31 dic – 1 ene): fuegos artificiales al 31 dic 18:00 · reparto de tteokguk del 1 '
+        'ene a las 08:00 cancelado · la subida al amanecer puede cancelarse por viento fuerte',
+        [['Fuegos artificiales ahora el 31 dic a las 18:00',
+          'El 34.º Festival Seongsan Ilchul (Seongsan Ilchulbong, Seogwipo, Jeju; 31 de diciembre – 1 de enero; '
+          'gratis) publicó un cambio por el tiempo el 29 de diciembre a las 20:23 KST (modificado 21:25). Los fuegos '
+          'artificiales de Año Nuevo, previstos para el 1 de enero a las 00:00, pasan al 31 de diciembre a las 18:00 '
+          'como fuegos de víspera, justo después de la ceremonia de apertura de las 18:00. Programa ajustado del 31 '
+          'de diciembre: gilteugi 11:00, espectáculos 16:00–21:00, ceremonia de apertura 18:00, fuegos de víspera '
+          '18:00.'],
+         ['Reparto de tteokguk cancelado; la subida de las 06:10 puede cancelarse',
+          'El reparto de tteokguk de la esperanza del 1 de enero a las 08:00 queda cancelado. La subida al amanecer '
+          'del 1 de enero a las 06:10 se celebra salvo que el viento fuerte la cancele: viento de 10 m/s o más '
+          'restringe los programas al aire libre (pueden reducirse) y 16 m/s o más los aplaza o cancela; el festival '
+          'anunciará los cambios en su web. La subida es para las 600 personas con mensaje de confirmación (retirada '
+          'del pase 05:00–06:00); el resto del festival es gratis para todos.']]]}
+for _lang, _pair in FEST_NOTICES.items():
+    PAGES[_lang]['fest_h'], PAGES[_lang]['fest_rows'] = _pair
+
+T1_CONGESTION = {'en': ['Incheon T1 departures — today 08–09h 5,574 (RED)',
+        'Incheon Airport congestion forecast (airport.kr, read 30 December 06:10 KST; updated daily at 17:00): '
+        'today, 30 December, T1 has 64,138 departing passengers; the busiest hour is 08–09h with 5,574 — RED (top '
+        "band, 5,500+), up from yesterday's forecast of 5,335 (ORANGE). Quieter: 07–08h 4,692 (BLUE), 09–10h 4,785 "
+        '(YELLOW), 10–11h 4,538 (BLUE). Tomorrow, 31 December: T1 60,312, peak 08–09h 4,685 (BLUE). T2 today 46,482 '
+        '(06–07h 4,979); 31 December 45,840 (06–07h 4,780, 07–08h 4,838). T1 bands: BLUE 4,300–4,699, YELLOW '
+        '4,700–5,099, ORANGE 5,100–5,499, RED 5,500+.',
+        ' · T1 congestion today 08–09h 5,574 RED (peak); 31 Dec 08–09h 4,685 BLUE'],
+ 'ja': ['仁川第1ターミナル出国 — 本日08〜09時5,574人（レッド）',
+        '仁川空港の公式混雑予想（airport.kr、12月30日06:10 '
+        'KST確認、毎日17:00更新）：本日12月30日のT1出国は64,138人で、最も多い08〜09時が5,574人＝レッド（最上位、5,500人〜）。昨日の予想5,335人（オレンジ）から引き上げられました。比較的落ち着く時間帯：07〜08時4,692人（ブルー）、09〜10時4,785人（イエロー）、10〜11時4,538人（ブルー）。明日12月31日：T1は60,312人、ピークは08〜09時4,685人（ブルー）。T2は本日46,482人（06〜07時4,979人）、31日45,840人（06〜07時4,780人、07〜08時4,838人）。T1の区分：ブルー4,300〜4,699人、イエロー4,700〜5,099人、オレンジ5,100〜5,499人、レッド5,500人〜。',
+        ' · 本日T1混雑 08〜09時5,574人レッド（ピーク）、31日08〜09時4,685人ブルー'],
+ 'tw': ['仁川第一航廈出境 — 今日08〜09時5,574人（紅色）',
+        '仁川機場官方預估擁擠度（airport.kr，12月30日06:10 KST '
+        '讀取，每日17:00更新）：今日12月30日T1出境64,138人，最尖峰08〜09時5,574人＝紅色（最高級，5,500人以上），比昨日預估5,335人（橘色）上調。較鬆的時段：07〜08時4,692人（藍色）、09〜10時4,785人（黃色）、10〜11時4,538人（藍色）。明日12月31日：T1 '
+        '60,312人，尖峰08〜09時4,685人（藍色）。T2今日46,482人（06〜07時4,979人），31日45,840人（06〜07時4,780人、07〜08時4,838人）。T1分級：藍色4,300〜4,699人、黃色4,700〜5,099人、橘色5,100〜5,499人、紅色5,500人以上。',
+        ' · 今日T1擁擠 08〜09時5,574人紅色（尖峰）；31日08〜09時4,685人藍色'],
+ 'cn': ['仁川第一航站楼出境 — 今日08〜09时5,574人（红色）',
+        '仁川机场官方预估拥挤度（airport.kr，12月30日06:10 KST '
+        '读取，每日17:00更新）：今日12月30日T1出境64,138人，最高峰08〜09时5,574人＝红色（最高级，5,500人以上），比昨日预估5,335人（橙色）上调。较松的时段：07〜08时4,692人（蓝色）、09〜10时4,785人（黄色）、10〜11时4,538人（蓝色）。明日12月31日：T1 '
+        '60,312人，高峰08〜09时4,685人（蓝色）。T2今日46,482人（06〜07时4,979人），31日45,840人（06〜07时4,780人、07〜08时4,838人）。T1分级：蓝色4,300〜4,699人、黄色4,700〜5,099人、橙色5,100〜5,499人、红色5,500人以上。',
+        ' · 今日T1拥挤 08〜09时5,574人红色（高峰）；31日08〜09时4,685人蓝色'],
+ 'es': ['Incheon T1 salidas — hoy 08–09 h 5.574 (ROJO)',
+        'Previsión de congestión de Incheon (airport.kr, leída el 30 de diciembre a las 06:10 KST; se actualiza cada '
+        'día a las 17:00): hoy, 30 de diciembre, la T1 tiene 64.138 pasajeros de salida; la hora punta es 08–09 h '
+        'con 5.574 — ROJO (la banda más alta, 5.500+), por encima de la previsión de ayer de 5.335 (NARANJA). Más '
+        'tranquilo: 07–08 h 4.692 (AZUL), 09–10 h 4.785 (AMARILLO), 10–11 h 4.538 (AZUL). Mañana, 31 de diciembre: '
+        'T1 60.312, pico 08–09 h 4.685 (AZUL). T2 hoy 46.482 (06–07 h 4.979); 31 de diciembre 45.840 (06–07 h 4.780, '
+        '07–08 h 4.838). Bandas de la T1: AZUL 4.300–4.699, AMARILLO 4.700–5.099, NARANJA 5.100–5.499, ROJO 5.500+.',
+        ' · congestión T1 hoy 08–09 h 5.574 ROJO (pico); 31 dic 08–09 h 4.685 AZUL']}
+for _lang, _t1 in T1_CONGESTION.items():
+    PAGES[_lang]['airport_h'] = PAGES[_lang]['airport_h'].rstrip() + _t1[2]
+    PAGES[_lang]['airport_rows'].append(list(_t1[:2]))
+
+FEST_SRC = {'en': [['{src_short}, 06:10 KST',
+         'Seongsan Ilchul Festival — notice (sunrisefestival.kr)',
+         'https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%EA%B8%B0%EC%83%81%EC%95%85%ED%99%94%EC%97%90-%EB%94%B0%EB%A5%B8-%ED%96%89%EC%82%AC-%EC%9D%BC%EC%A0%95-%EB%B3%80%EA%B2%BD-%EB%B0%8F-%ED%98%84%EC%9E%A5-%EC%9A%B4%EC%98%81%EC%95%88%EB%82%B4',
+         "the festival's weather notice, posted 29 December 20:23 KST (modified 21:25), re-read 30 December 06:10 "
+         'KST: New Year fireworks moved from 1 January 00:00 to 31 December 18:00 (eve); 31 December — gilteugi '
+         '11:00, performances 16:00–21:00, opening ceremony 18:00, eve fireworks 18:00; 1 January 08:00 hope '
+         'tteokguk sharing cancelled; 1 January 06:10 sunrise hike may be cancelled in strong winds (10 m/s+ '
+         'restricts outdoor programmes, 16 m/s+ postpones or cancels); hike for 600 confirmed participants (pass '
+         'pickup 05:00–06:00); free.'],
+        ['{src_short}, 06:10 KST',
+         'Incheon International Airport — congestion forecast (airport.kr)',
+         'https://www.airport.kr/ap_ko/883/subview.do',
+         'Incheon Airport departure congestion forecast, read 30 December 06:10 KST (updated daily at 17:00) — T1 30 '
+         'Dec total 64,138 (07–08h 4,692; 08–09h 5,574; 09–10h 4,785; 10–11h 4,538); T1 31 Dec total 60,312 (08–09h '
+         '4,685); T2 30 Dec 46,482 (06–07h 4,979); T2 31 Dec 45,840 (06–07h 4,780, 07–08h 4,838). T1 bands: BLUE '
+         '4,300–4,699, YELLOW 4,700–5,099, ORANGE 5,100–5,499, RED 5,500+.']],
+ 'ja': [['{src_short}, 06:10 KST',
+         '城山日出祭 — 告知 (sunrisefestival.kr)',
+         'https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%EA%B8%B0%EC%83%81%EC%95%85%ED%99%94%EC%97%90-%EB%94%B0%EB%A5%B8-%ED%96%89%EC%82%AC-%EC%9D%BC%EC%A0%95-%EB%B3%80%EA%B2%BD-%EB%B0%8F-%ED%98%84%EC%9E%A5-%EC%9A%B4%EC%98%81%EC%95%88%EB%82%B4',
+         '城山日出祭の悪天候告知（12月29日20:23 KST掲載・21:25修正、12月30日06:10 '
+         'KST再確認）：新年の花火を1月1日00:00から12月31日18:00（前夜）へ変更。31日：道切り11:00、公演16:00〜21:00、開会式18:00、前夜花火18:00。1月1日08:00の希望トックク配布は中止。1月1日06:10の日の出登山は強風で中止の場合あり（10m/s以上で屋外プログラム制限、16m/s以上で延期・中止）。登山は確定者600人（登山券配布05:00〜06:00）、観覧無料。'],
+        ['{src_short}, 06:10 KST',
+         '仁川国際空港 — 混雑予想 (airport.kr)',
+         'https://www.airport.kr/ap_ko/883/subview.do',
+         '仁川空港の出国混雑予想、12月30日06:10 KST確認（毎日17:00更新）— T1 '
+         '30日計64,138人（07〜08時4,692、08〜09時5,574、09〜10時4,785、10〜11時4,538）、T1 31日計60,312人（08〜09時4,685）、T2 '
+         '30日46,482人（06〜07時4,979）、T2 '
+         '31日45,840人（06〜07時4,780、07〜08時4,838）。T1区分：ブルー4,300〜4,699、イエロー4,700〜5,099、オレンジ5,100〜5,499、レッド5,500人〜。']],
+ 'tw': [['{src_short}, 06:10 KST',
+         '城山日出祭 — 公告 (sunrisefestival.kr)',
+         'https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%EA%B8%B0%EC%83%81%EC%95%85%ED%99%94%EC%97%90-%EB%94%B0%EB%A5%B8-%ED%96%89%EC%82%AC-%EC%9D%BC%EC%A0%95-%EB%B3%80%EA%B2%BD-%EB%B0%8F-%ED%98%84%EC%9E%A5-%EC%9A%B4%EC%98%81%EC%95%88%EB%82%B4',
+         '城山日出祭天候公告（12月29日20:23 KST發布・21:25修改，12月30日06:10 KST '
+         '再查）：新年煙火由1月1日00:00改至12月31日18:00（前夜）。31日：傳統農樂巡遊11:00、表演16:00〜21:00、開幕式18:00、前夜煙火18:00。1月1日08:00希望年糕湯分享取消。1月1日06:10迎日出登山遇強風可能取消（10m/s以上戶外節目受限、16m/s以上延期或取消）。登山限確定者600人（登山券領取05:00〜06:00），觀覽免費。'],
+        ['{src_short}, 06:10 KST',
+         '仁川國際機場 — 混雜預估 (airport.kr)',
+         'https://www.airport.kr/ap_ko/883/subview.do',
+         '仁川機場出境混雜預估，12月30日06:10 KST 讀取（每日17:00更新）— T1 '
+         '30日計64,138人（07〜08時4,692、08〜09時5,574、09〜10時4,785、10〜11時4,538）、T1 31日計60,312人（08〜09時4,685）、T2 '
+         '30日46,482人（06〜07時4,979）、T2 '
+         '31日45,840人（06〜07時4,780、07〜08時4,838）。T1分級：藍色4,300〜4,699、黃色4,700〜5,099、橘色5,100〜5,499、紅色5,500人以上。']],
+ 'cn': [['{src_short}, 06:10 KST',
+         '城山日出节 — 公告 (sunrisefestival.kr)',
+         'https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%EA%B8%B0%EC%83%81%EC%95%85%ED%99%94%EC%97%90-%EB%94%B0%EB%A5%B8-%ED%96%89%EC%82%AC-%EC%9D%BC%EC%A0%95-%EB%B3%80%EA%B2%BD-%EB%B0%8F-%ED%98%84%EC%9E%A5-%EC%9A%B4%EC%98%81%EC%95%88%EB%82%B4',
+         '城山日出节天气公告（12月29日20:23 KST发布・21:25修改，12月30日06:10 KST '
+         '再查）：新年烟火由1月1日00:00改至12月31日18:00（前夜）。31日：传统农乐巡游11:00、表演16:00〜21:00、开幕式18:00、前夜烟火18:00。1月1日08:00希望年糕汤分享取消。1月1日06:10迎日出登山遇强风可能取消（10m/s以上户外节目受限、16m/s以上延期或取消）。登山限确定者600人（登山券领取05:00〜06:00），观览免费。'],
+        ['{src_short}, 06:10 KST',
+         '仁川国际机场 — 拥挤度预估 (airport.kr)',
+         'https://www.airport.kr/ap_ko/883/subview.do',
+         '仁川机场出境拥挤度预估，12月30日06:10 KST 读取（每日17:00更新）— T1 '
+         '30日计64,138人（07〜08时4,692、08〜09时5,574、09〜10时4,785、10〜11时4,538）、T1 31日计60,312人（08〜09时4,685）、T2 '
+         '30日46,482人（06〜07时4,979）、T2 '
+         '31日45,840人（06〜07时4,780、07〜08时4,838）。T1分级：蓝色4,300〜4,699、黄色4,700〜5,099、橙色5,100〜5,499、红色5,500人以上。']],
+ 'es': [['{src_short}, 06:10 KST',
+         'Festival Seongsan Ilchul — aviso (sunrisefestival.kr)',
+         'https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%EA%B8%B0%EC%83%81%EC%95%85%ED%99%94%EC%97%90-%EB%94%B0%EB%A5%B8-%ED%96%89%EC%82%AC-%EC%9D%BC%EC%A0%95-%EB%B3%80%EA%B2%BD-%EB%B0%8F-%ED%98%84%EC%9E%A5-%EC%9A%B4%EC%98%81%EC%95%88%EB%82%B4',
+         'aviso del festival por el tiempo (publicado el 29 de diciembre a las 20:23 KST, modificado 21:25; releído '
+         'el 30 de diciembre a las 06:10 KST): fuegos artificiales de Año Nuevo del 1 de enero 00:00 al 31 de '
+         'diciembre 18:00 (víspera); 31 de diciembre: gilteugi 11:00, espectáculos 16:00–21:00, ceremonia de '
+         'apertura 18:00, fuegos de víspera 18:00; reparto de tteokguk del 1 de enero 08:00 cancelado; subida al '
+         'amanecer del 1 de enero 06:10 puede cancelarse por viento fuerte (10 m/s+ restringe, 16 m/s+ aplaza o '
+         'cancela); subida para 600 personas confirmadas (retirada de pase 05:00–06:00); gratis.'],
+        ['{src_short}, 06:10 KST',
+         'Aeropuerto Internacional de Incheon — congestión (airport.kr)',
+         'https://www.airport.kr/ap_ko/883/subview.do',
+         'previsión de congestión de salidas del aeropuerto de Incheon, leída el 30 de diciembre a las 06:10 KST (se '
+         'actualiza cada día a las 17:00) — T1 30 dic total 64.138 (07–08 h 4.692; 08–09 h 5.574; 09–10 h 4.785; '
+         '10–11 h 4.538); T1 31 dic total 60.312 (08–09 h 4.685); T2 30 dic 46.482 (06–07 h 4.979); T2 31 dic 45.840 '
+         '(06–07 h 4.780, 07–08 h 4.838). Bandas T1: AZUL 4.300–4.699, AMARILLO 4.700–5.099, NARANJA 5.100–5.499, '
+         'ROJO 5.500+.']]}
+for _lang, _rows in FEST_SRC.items():
+    PAGES[_lang]['src'] = [list(_r) for _r in _rows] + list(PAGES[_lang]['src'])
+    DAY_COPY[_lang]['src'] = [list(_r) for _r in _rows] + list(DAY_COPY[_lang]['src'])
 
 # The official portal notice reads '26. 12. 14.(Mon) 21:30 ~ '27. 1. 6.(Wed); all
 # five editions quote one clock. On 21 December (P1-ALERTS-EAC-TIME) a hand patch
@@ -3943,6 +4197,16 @@ def build_page(lang):
         b.append(f'  <h2>✈️ {esc(p["airport_h"])}</h2>')
         b.append('  <div class="card"><ul class="list aff">')
         for nm, tx in p['airport_rows']:
+            b.append(f'    <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
+        b.append('  </ul></div>')
+        b.append('</section>')
+
+    # 2026-12-30 06:05: Seongsan Ilchul Festival weather change
+    if p.get('fest_rows'):
+        b.append('<section class="eac urgent">')
+        b.append(f'  <h2>🎆 {esc(p["fest_h"])}</h2>')
+        b.append('  <div class="card"><ul class="list aff">')
+        for nm, tx in p['fest_rows']:
             b.append(f'    <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
         b.append('  </ul></div>')
         b.append('</section>')
