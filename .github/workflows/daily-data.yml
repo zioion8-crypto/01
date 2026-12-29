@@ -187,14 +187,45 @@ jobs:
             python3 -c "import json;d=json.load(open('hub/data/spot-status.json'));print(d['meta'])"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-      - name: Commit (commit mode only; shadow stops here)
+      - name: Commit and push (commit mode only; shadow stops here)
         if: env.LANE_MODE == 'commit'
         run: |
           git config user.name "ktb-daily-bot"
           git config user.email "actions@github.com"
-          git diff --cached --quiet && { echo "No change today"; exit 0; }
+          # Idempotent guard: nothing staged means today's data already matches
+          # HEAD (rerun after the same date landed, or a date already applied).
+          # Clean success — no empty commit, no false failure.
+          if git diff --cached --quiet; then
+            echo "No change today — nothing staged; idempotent no-op."
+            exit 0
+          fi
           git commit -m "data(daily): $KTB_DAILY_DATE dawn refresh (bot)"
-          git push
+          # Push race guard: run 52434334672 (2026-12-29 11:36 KST, delayed
+          # schedule) was rejected non-fast-forward because 7364787 and
+          # 60648ff landed while the generators were running. Rebase onto
+          # origin/main before pushing; retry once if origin moves again.
+          pushed=0
+          for attempt in 1 2; do
+            if ! git pull --rebase origin main; then
+              echo "::error::git pull --rebase origin main failed on attempt $attempt (conflict with origin/main?) — aborting rebase"
+              git rebase --abort 2>/dev/null || true
+              exit 1
+            fi
+            if [ -z "$(git log --oneline origin/main..HEAD)" ]; then
+              echo "Already up to date on origin/main — nothing to push; idempotent no-op."
+              exit 0
+            fi
+            if git push origin HEAD:main; then
+              pushed=1
+              echo "Pushed $(git rev-parse --short HEAD) to origin/main (attempt $attempt)."
+              break
+            fi
+            echo "git push rejected on attempt $attempt — origin/main moved again; rebasing and retrying."
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "::error::git push origin main failed after 2 attempts"
+            exit 1
+          fi
       - name: IndexNow ping after Pages publish
         if: env.LANE_MODE == 'commit'
         run: python3 scripts/indexnow_ping.py --wait 420 --since HEAD~1 || true
