@@ -56,7 +56,7 @@
     if (window.ktbShareCard) return Promise.resolve(true);
     return new Promise(function (resolve) {
       var sc = document.createElement('script');
-      sc.src = '/assets/ktb-share-card.js?v=20261229a';
+      sc.src = '/assets/ktb-share-card.js?v=20261230a';
       sc.onload = function () { resolve(!!window.ktbShareCard); };
       sc.onerror = function () { resolve(false); };
       document.head.appendChild(sc);

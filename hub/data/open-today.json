@@ -2,8 +2,8 @@
  "meta": {
   "title": "Korea Travel Bible — 109 places open today",
   "source": "https://koreatravelbible.com/open-today/",
-  "updated": "2026-12-29",
-  "checkedAt": "2026-12-29T11:47+09:00",
+  "updated": "2026-12-30",
+  "checkedAt": "2026-12-30T04:22+09:00",
   "timezone": "Asia/Seoul",
   "total": 109,
   "coverage": {
@@ -13,7 +13,7 @@
   },
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "citation": "Korea Travel Bible — 109 places open today (checked 2026-12-29 KST). https://koreatravelbible.com/open-today/",
+  "citation": "Korea Travel Bible — 109 places open today (checked 2026-12-30 KST). https://koreatravelbible.com/open-today/",
   "rule": "open|closed_today|notice|unknown; unknown = not observed, never shown as open. Tomorrow follows published closing rules."
  },
  "spots": [
@@ -46,7 +46,7 @@
     "cn": "每周日",
     "es": "Todos los domingos"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://food.lovizu.com/posts/meogeultende-euljiro-sansugapsan/",
    "page": "https://koreatravelbible.com/open-today/#spot-1"
   },
@@ -79,7 +79,7 @@
     "cn": "美食巷全年无休·一般商场与二手商场周日休息",
     "es": "Callejón de comida abierto todo el año · Tiendas generales y de segunda mano cerradas los domingos"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/Tourist-Attractions-list1/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5/KOP000286",
    "page": "https://koreatravelbible.com/open-today/#spot-2"
   },
@@ -112,7 +112,7 @@
     "cn": "无定期公休（公园）",
     "es": "Sin días de cierre regular (parque)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://culture.seoul.go.kr/night/sub/viewSpot/view.do?viewId=44&pageIndex=1&listType=list",
    "page": "https://koreatravelbible.com/open-today/#spot-3"
   },
@@ -145,7 +145,7 @@
     "cn": "仅春节（설날）与中秋节（추석）当天休息",
     "es": "Cerrado solo el día de Seollal (Año Nuevo lunar) y de Chuseok"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "http://www.mdkj.co.kr/restaurant/head.php",
    "page": "https://koreatravelbible.com/open-today/#spot-4"
   },
@@ -178,7 +178,7 @@
     "cn": "春节（설날）与中秋节（추석）当天休息",
     "es": "Cerrado el día de Seollal (Año Nuevo lunar) y de Chuseok"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112805",
    "page": "https://koreatravelbible.com/open-today/#spot-5"
   },
@@ -211,7 +211,7 @@
     "cn": "全年无休（街道，依店家而异）",
     "es": "Abierto todo el año (calle; varía según el local)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/editorspicks/2026-seoulnight/KON3bjkpz",
    "page": "https://koreatravelbible.com/open-today/#spot-6"
   },
@@ -244,7 +244,7 @@
     "cn": "街道本身无定期公休·依店家而异",
     "es": "La calle en sí no tiene días de cierre regular · Varía según el local"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korearian.com/en/seongsu-cafe-street/",
    "page": "https://koreatravelbible.com/open-today/#spot-7"
   },
@@ -277,7 +277,7 @@
     "cn": "无定期公休（全年无休）",
     "es": "Sin días de cierre regular (abierto todo el año)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/editorspicks/‘몰캉스-투어’로-여름나기_/31266",
    "page": "https://koreatravelbible.com/open-today/#spot-8"
   },
@@ -310,7 +310,7 @@
     "cn": "无定期公休",
     "es": "Sin días de cierre regular"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://myeongdongtown.oliveyoung.com/ko/",
    "page": "https://koreatravelbible.com/open-today/#spot-9"
   },
@@ -343,7 +343,7 @@
     "cn": "每周日定期公休（外围店家可自行营业）",
     "es": "Día de cierre regular todos los domingos (las tiendas orientadas hacia fuera pueden abrir por decisión propia)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.namdaemunmarket.co.kr/01_int/04.php",
    "page": "https://koreatravelbible.com/open-today/#spot-10"
   },
@@ -376,7 +376,7 @@
     "cn": "喷泉冬季不运作（2026年季于10月31日结束，重开日期未公布）",
     "es": "Fuente sin funcionar en invierno (la temporada 2026 terminó el 31 de octubre; fecha de reapertura no anunciada)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
    "page": "https://koreatravelbible.com/open-today/#spot-11"
   },
@@ -409,7 +409,7 @@
     "cn": "无定期公休（红区时间限制每日适用）",
     "es": "Sin días de cierre regular (las restricciones horarias de la Zona Roja se aplican a diario)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://koreatravelatlas.com/seoul/bukchon-hanok-village/",
    "page": "https://koreatravelbible.com/open-today/#spot-12"
   },
@@ -442,7 +442,7 @@
     "cn": "1月1日、春节（설날）与中秋节（추석）当天",
     "es": "1 de enero, día de Seollal (Año Nuevo lunar) y de Chuseok"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://ddp.or.kr/?menuno=340",
    "page": "https://koreatravelbible.com/open-today/#spot-13"
   },
@@ -459,7 +459,7 @@
     "cn": "景福宫（穿韩服免门票）",
     "es": "Palacio Gyeongbokgung (entrada gratis con hanbok)"
    },
-   "statusToday": "closed_today",
+   "statusToday": "open",
    "statusTomorrow": "open",
    "hours": {
     "en": "Jan–Feb and Nov–Dec 09:00–17:00 (last entry 16:00) · Mar–May and Sep–Oct 09:00–18:00 (17:00) · Jun–Aug 09:00–18:30 (17:30)",
@@ -475,7 +475,7 @@
     "cn": "每周二（若周二为法定假日则开放，改于下一个非假日休宫）",
     "es": "Todos los martes (si el martes es festivo, abre y cierra el siguiente día no festivo)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
    "page": "https://koreatravelbible.com/open-today/#spot-14"
   },
@@ -508,7 +508,7 @@
     "cn": "无（依店家而异）",
     "es": "Ninguno (varía según el local)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/attractions/%ED%99%8D%EB%8C%80%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC/KON033071",
    "page": "https://koreatravelbible.com/open-today/#spot-15"
   },
@@ -541,7 +541,7 @@
     "cn": "全年无休·但 2027 年 1–3 月观景台临时闭馆（预计 2027 年 4 月重新开放）",
     "es": "Abierto todo el año · Mirador cerrado temporalmente de enero a marzo de 2027 (reapertura prevista en abril de 2027)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.seoultower.co.kr/intro/faq",
    "page": "https://koreatravelbible.com/open-today/#spot-16"
   },
@@ -574,7 +574,7 @@
     "cn": "每月休息日不同（请查看官方日历）· 1 月 1 日休店（现代百货 2026-12-24 公告）",
     "es": "Los días de cierre varían según el mes (consultar el calendario oficial) · Cierre el 1 de enero (aviso de Hyundai Department Store, 24 dic 2026)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://thehyundaiseoul.ehyundai.com/iconic/sounds-forest",
    "page": "https://koreatravelbible.com/open-today/#spot-17"
   },
@@ -607,7 +607,7 @@
     "cn": "无定期公休",
     "es": "Sin días de cierre regular"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/nature/%EC%84%9C%EC%9A%B8-%EB%8F%84%EB%B3%B4%EA%B4%80%EA%B4%91-%EC%86%8C%EA%B0%9C-%EB%82%99%EC%82%B0%EA%B3%B5%EC%9B%90-%EA%B1%B7%EA%B8%B0_/31917",
    "page": "https://koreatravelbible.com/open-today/#spot-18"
   },
@@ -640,7 +640,7 @@
     "cn": "春节·中秋节连假",
     "es": "Vacaciones de Seollal y Chuseok"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=199571",
    "page": "https://koreatravelbible.com/open-today/#spot-19"
   },
@@ -673,7 +673,7 @@
     "cn": "无定期休息日（西侧柜台24小时营业）",
     "es": "Sin días de cierre regulares (mostrador oeste abierto 24 horas)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.airport.kr/ap_en/1511/subview.do",
    "page": "https://koreatravelbible.com/open-today/#spot-20"
   },
@@ -706,7 +706,7 @@
     "cn": "无定期休息日（또타러기지全年无休）",
     "es": "Sin días de cierre regulares (또타러기지 abierto todo el año)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://english.seoul.go.kr/service/movement/public-transportation/subway-storage-facilities/",
    "page": "https://koreatravelbible.com/open-today/#spot-21"
   },
@@ -723,7 +723,7 @@
     "cn": "札嘎其市场 生鱼片中心",
     "es": "Mercado de pescado Jagalchi"
    },
-   "statusToday": "closed_today",
+   "statusToday": "open",
    "statusTomorrow": "open",
    "hours": {
     "en": "05:00–22:00 (1F seafood market approx. 05:00–21:00 · 2F sashimi center approx. 09:00–21:00)",
@@ -739,7 +739,7 @@
     "cn": "每月第1・3・5个周二・春节（설날）・中秋节（추석）当天及次日",
     "es": "1.º, 3.º y 5.º martes de cada mes · día de Seollal y Chuseok y el día siguiente"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201003001000&uc_seq=412&lang_cd=en",
    "page": "https://koreatravelbible.com/open-today/#spot-22"
   },
@@ -805,7 +805,7 @@
     "cn": "无定期休息日（안내센터 마을기록관 于1月1日・春节・中秋节当天闭馆）",
     "es": "Sin días de cierre regulares (el archivo del pueblo del centro de información cierra el 1/1 y el día de Seollal y Chuseok)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=32037",
    "page": "https://koreatravelbible.com/open-today/#spot-24"
   },
@@ -838,7 +838,7 @@
     "cn": "국제시장 许多店家每周日休息・부평깡통야시장 全年无休（节假日可能调整）",
     "es": "Muchos locales de 국제시장 cierran cada domingo · 부평깡통야시장 abierto todo el año (puede ajustarse en festivos)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=96189",
    "page": "https://koreatravelbible.com/open-today/#spot-25"
   },
@@ -871,7 +871,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.gamcheon.or.kr/",
    "page": "https://koreatravelbible.com/open-today/#spot-26"
   },
@@ -904,7 +904,7 @@
     "cn": "除周六常规演出外，12月31日（周四）23:50另有跨年倒数特别场一场・因雨、强风、通讯问题可能前一天或当天取消",
     "es": "Funciones regulares los sábados más una especial de cuenta atrás el jue. 31 dic. 23:50 · puede cancelarse el día anterior o el mismo día por lluvia, viento fuerte o problemas de comunicación"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.gwangallimdrone.co.kr/",
    "page": "https://koreatravelbible.com/open-today/#spot-27"
   },
@@ -937,7 +937,7 @@
     "cn": "无定期休息日（暴雨・台风・安全检查时可能变动）",
     "es": "Sin días de cierre regulares (la operación puede cambiar por lluvia intensa, tifones o inspecciones de seguridad)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.bluelinepark.com/eng/fare.do",
    "page": "https://koreatravelbible.com/open-today/#spot-28"
   },
@@ -1003,7 +1003,7 @@
     "cn": "无定期休息日",
     "es": "Sin días de cierre regulares"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.guide-korea.com/jeju/aewol/",
    "page": "https://koreatravelbible.com/open-today/#spot-30"
   },
@@ -1036,7 +1036,7 @@
     "cn": "全年无休（恶劣天气可能变动）",
     "es": "Abierto todo el año (puede cambiar con mal tiempo)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.osulloc.com/kr/ko/store-introduction/2",
    "page": "https://koreatravelbible.com/open-today/#spot-31"
   },
@@ -1069,7 +1069,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.iccjeju.co.kr/eng/guide/01.php",
    "page": "https://koreatravelbible.com/open-today/#spot-32"
   },
@@ -1102,7 +1102,7 @@
     "cn": "全年无休（含节假日，个别店家可能休息）",
     "es": "Abierto todo el año (incluidos festivos; locales individuales pueden cerrar)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://koreatravelatlas.com/jeju/dongmun-market/",
    "page": "https://koreatravelbible.com/open-today/#spot-33"
   },
@@ -1135,7 +1135,7 @@
     "cn": "无定期休息日",
     "es": "Sin días de cierre regulares"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://koreatravellist.com/en/travel/jeju/jeju-west-three-what-the-clock-measures",
    "page": "https://koreatravelbible.com/open-today/#spot-34"
   },
@@ -1168,7 +1168,7 @@
     "cn": "每月第1个周一（若为假日则顺延至下一个非假日）",
     "es": "Primer lunes de cada mes (si es festivo, el siguiente día no festivo)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://koreatravelatlas.com/jeju/seongsan-ilchulbong/",
    "page": "https://koreatravelbible.com/open-today/#spot-35"
   },
@@ -1201,7 +1201,7 @@
     "cn": "无定期休息日（全年无休）",
     "es": "Sin días de cierre regulares (abierto todo el año)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://encykorea.aks.ac.kr/Article/E0074985",
    "page": "https://koreatravelbible.com/open-today/#spot-36"
   },
@@ -1234,7 +1234,7 @@
     "cn": "巷子整体无定期休息日・依店家确认",
     "es": "Sin días de cierre regulares para todo el callejón · comprobar por local"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=2579",
    "page": "https://koreatravelbible.com/open-today/#spot-37"
   },
@@ -1267,7 +1267,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=47089",
    "page": "https://koreatravelbible.com/open-today/#spot-38"
   },
@@ -1300,7 +1300,7 @@
     "cn": "周日休息",
     "es": "Cerrado los domingos"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://kr.trip.com/blog/euljiro-restaurants/",
    "page": "https://koreatravelbible.com/open-today/#spot-39"
   },
@@ -1333,7 +1333,7 @@
     "cn": "全年无休（据官方观光信息）",
     "es": "Abierto todo el año (según la información turística oficial)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/restaurants/coffeehanyakbang/KOPyiaqhs",
    "page": "https://koreatravelbible.com/open-today/#spot-40"
   },
@@ -1366,7 +1366,7 @@
     "cn": "每周一（以本店1号店为准）",
     "es": "Todos los lunes (según la sucursal principal, sucursal 1)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://gajaseoul.com/ko/store/yukhoe_jamaejip_bonjeom",
    "page": "https://koreatravelbible.com/open-today/#spot-41"
   },
@@ -1399,7 +1399,7 @@
     "cn": "周日、节日连假（各店不同）",
     "es": "Domingos y periodos festivos (varía según la tienda)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=73337",
    "page": "https://koreatravelbible.com/open-today/#spot-42"
   },
@@ -1432,7 +1432,7 @@
     "cn": "全年无休（下雨时管制通行）",
     "es": "Abierto todo el año (acceso restringido cuando llueve)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://english.visitseoul.net/nature/CheonggyecheonStream/ENP000034",
    "page": "https://koreatravelbible.com/open-today/#spot-43"
   },
@@ -1465,7 +1465,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/restaurants/%EB%AF%B8%EC%84%B1%EC%98%A5/KOP002876",
    "page": "https://koreatravelbible.com/open-today/#spot-44"
   },
@@ -1498,7 +1498,7 @@
     "cn": "全年无休（公告节日当天、连假正常营业）",
     "es": "Abierto todo el año (se anuncia abierto con normalidad en festivos y periodos festivos)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/area/%EC%B9%B4%ED%8E%98-%EC%96%B4%EB%8B%88%EC%96%B8/KOP020587",
    "page": "https://koreatravelbible.com/open-today/#spot-45"
   },
@@ -1531,7 +1531,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/area/SeongsuGamjatang/KOPlceoxk",
    "page": "https://koreatravelbible.com/open-today/#spot-46"
   },
@@ -1564,7 +1564,7 @@
     "cn": "各店不同",
     "es": "Varía según la tienda"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://english.visitseoul.net/other/Seongsu-Handmade-Shoes-Street/ENP027649",
    "page": "https://koreatravelbible.com/open-today/#spot-47"
   },
@@ -1597,7 +1597,7 @@
     "cn": "公园全年无休 · 昆虫植物园、蝴蝶庭园等部分设施周一闭馆",
     "es": "Parque abierto todo el año · Algunas instalaciones, como el Centro de Insectos y Plantas y el Jardín de Mariposas, cierran los lunes"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://seoulforest.or.kr/english",
    "page": "https://koreatravelbible.com/open-today/#spot-48"
   },
@@ -1630,7 +1630,7 @@
     "cn": "每周日",
     "es": "Todos los domingos"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://hongsi.io/place/p/48daf4ac-b1fc-453c-bd1d-be4731d12a07",
    "page": "https://koreatravelbible.com/open-today/#spot-49"
   },
@@ -1663,7 +1663,7 @@
     "cn": "无固定休息日（音乐喷泉周一及11~3月停演）",
     "es": "Sin día de cierre regular (la fuente musical se suspende los lunes y en los meses 11–3)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://hangang.seoul.go.kr/www/contents/654.do?mid=449",
    "page": "https://koreatravelbible.com/open-today/#spot-50"
   },
@@ -1696,7 +1696,7 @@
     "cn": "无固定休息日（包场活动时可能变动）",
     "es": "Sin día de cierre regular (puede cambiar durante eventos de alquiler privado)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "http://www.seoulbrewery.com/",
    "page": "https://koreatravelbible.com/open-today/#spot-51"
   },
@@ -1762,7 +1762,7 @@
     "cn": "每周日、法定假日（公告12/25、1/1休息）",
     "es": "Todos los domingos y festivos (se anuncia cerrado el 12/25 y el 1/1)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/restaurants/%EC%A7%84%EC%A3%BC%EC%A7%91/KOP005413",
    "page": "https://koreatravelbible.com/open-today/#spot-53"
   },
@@ -1795,7 +1795,7 @@
     "cn": "固定休息日未确认（官方信息未标注休息日）",
     "es": "Día de cierre regular sin confirmar (sin día de cierre en la información oficial)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.sohojung.kr/default/franchise/franchise1.php?com_board_category_code=c4",
    "page": "https://koreatravelbible.com/open-today/#spot-54"
   },
@@ -1828,7 +1828,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.ifcmallseoul.com/kr/visit/location",
    "page": "https://koreatravelbible.com/open-today/#spot-55"
   },
@@ -1861,7 +1861,7 @@
     "cn": "全年无休（以营业设施为准）",
     "es": "Abierto todo el año (según las instalaciones comerciales)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.ijongno.co.kr/www/125",
    "page": "https://koreatravelbible.com/open-today/#spot-56"
   },
@@ -1894,7 +1894,7 @@
     "cn": "无固定休息日（活动、游客中心时间另计）",
     "es": "Sin día de cierre regular (el horario de los programas y del centro de información es aparte)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/yongsan-yeouido/%EC%97%AC%EC%9D%98%EB%8F%84%EC%83%9B%EA%B0%95%EC%83%9C%ED%83%9C%EA%B3%B5%EC%9B%90/KOP005032",
    "page": "https://koreatravelbible.com/open-today/#spot-57"
   },
@@ -1927,7 +1927,7 @@
     "cn": "全年无休（道路）",
     "es": "Abierto todo el año (calle)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://mediahub.seoul.go.kr/archives/2017319",
    "page": "https://koreatravelbible.com/open-today/#spot-58"
   },
@@ -1960,7 +1960,7 @@
     "cn": "全年无休（广场）· 休息厅除周日外，法定假日休息",
     "es": "Abierto todo el año (plaza) · El salón cierra los festivos legales excepto los domingos"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://gwanghwamun.seoul.go.kr/ghm/main.do",
    "page": "https://koreatravelbible.com/open-today/#spot-59"
   },
@@ -1993,7 +1993,7 @@
     "cn": "春节、秋夕当天",
     "es": "Día del Año Nuevo Lunar y de Chuseok"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://store.kyobobook.co.kr/store-info/001",
    "page": "https://koreatravelbible.com/open-today/#spot-60"
   },
@@ -2026,7 +2026,7 @@
     "cn": "每周一（若周一为假日则开放，改于下一个非假日休宫）",
     "es": "Todos los lunes (si el lunes es festivo, abre ese día y cierra el siguiente día no festivo)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=dsg",
    "page": "https://koreatravelbible.com/open-today/#spot-61"
   },
@@ -2059,7 +2059,7 @@
     "cn": "便当咖啡厅每周一与每月第三个周日休息（市场店铺各异）",
     "es": "El Dosirak Cafe cierra todos los lunes y el tercer domingo de cada mes (varía según el puesto del mercado)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/attractions/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5/KOP000281",
    "page": "https://koreatravelbible.com/open-today/#spot-62"
   },
@@ -2092,7 +2092,7 @@
     "cn": "标示为全年无休",
     "es": "Indicado como abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/palace/%EB%8C%80%EC%98%A4%EC%84%9C%EC%A0%9D/KOP010928",
    "page": "https://koreatravelbible.com/open-today/#spot-63"
   },
@@ -2125,7 +2125,7 @@
     "cn": "标示为全年无休",
     "es": "Indicado como abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/restaurants/TosokchonSamgyetang/KOPywjsmm",
    "page": "https://koreatravelbible.com/open-today/#spot-64"
   },
@@ -2158,7 +2158,7 @@
     "cn": "标示为全年无休",
     "es": "Indicado como abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.tabling.co.kr/restaurant/ocfpx4r9ge8ikmupdb5ru",
    "page": "https://koreatravelbible.com/open-today/#spot-65"
   },
@@ -2191,7 +2191,7 @@
     "cn": "1月1日、春节、秋夕当天休馆 · 3、6、9、12月第一个周一常设展厅定期休馆（2026年为6.1、9.7、12.7，3月无）",
     "es": "Cerrado el 1 de enero, el Año Nuevo Lunar y el día de Chuseok · Salas de exposición permanente cerradas regularmente el primer lunes de marzo, junio, septiembre y diciembre (en 2026: 1 de junio, 7 de septiembre, 7 de diciembre; ninguno en marzo)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do?menuId=facilities",
    "page": "https://koreatravelbible.com/open-today/#spot-66"
   },
@@ -2208,7 +2208,7 @@
     "cn": "宗庙",
     "es": "Santuario Jongmyo"
    },
-   "statusToday": "closed_today",
+   "statusToday": "open",
    "statusTomorrow": "open",
    "hours": {
     "en": "Timed admission Mon, Thu, Fri (entry by guided-tour timetable) · General admission Sat, Sun, public holidays and Culture Day: Feb–May and Sep–Oct 09:00–18:00, Jun–Aug 09:00–18:30, Nov–Jan 09:00–17:30 (last admission 1 hour before closing) · Christmas Day, Fri 25 Dec general admission 09:00–17:30 (last admission 16:30)",
@@ -2224,7 +2224,7 @@
     "cn": "每周二（若与假日重叠则开放，改于下一个非假日休馆）",
     "es": "Todos los martes (si coincide con un festivo, abre ese día y cierra el siguiente día no festivo)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=jms",
    "page": "https://koreatravelbible.com/open-today/#spot-67"
   },
@@ -2257,7 +2257,7 @@
     "cn": "春节、秋夕当天休息（部分资料标示全年无休）",
     "es": "Cerrado el Año Nuevo Lunar y el día de Chuseok (algunas fuentes lo indican abierto todo el año)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://ssamzi-gil.com/",
    "page": "https://koreatravelbible.com/open-today/#spot-68"
   },
@@ -2290,7 +2290,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://m.place.naver.com/restaurant/1240190178/home",
    "page": "https://koreatravelbible.com/open-today/#spot-69"
   },
@@ -2323,7 +2323,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://parks.seoul.go.kr/content.do?key=2604300008",
    "page": "https://koreatravelbible.com/open-today/#spot-70"
   },
@@ -2356,7 +2356,7 @@
     "cn": "标示为全年无休 · 休息日因个别店铺而异",
     "es": "Indicado abierto todo el año · Los días de cierre varían según cada puesto"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.mangwonmarket.com/",
    "page": "https://koreatravelbible.com/open-today/#spot-71"
   },
@@ -2389,7 +2389,7 @@
     "cn": "全年无休（公园）",
     "es": "Abierto todo el año (parque)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://hangang.seoul.go.kr/www/contents/666.do?mid=468",
    "page": "https://koreatravelbible.com/open-today/#spot-72"
   },
@@ -2422,7 +2422,7 @@
     "cn": "",
     "es": ""
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://anthracitecoffee.com/216",
    "page": "https://koreatravelbible.com/open-today/#spot-73"
   },
@@ -2455,7 +2455,7 @@
     "cn": "无固定休息日",
     "es": "Sin día de cierre regular"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://maps.google.com/?cid=11726693871265592580",
    "page": "https://koreatravelbible.com/open-today/#spot-74"
   },
@@ -2488,7 +2488,7 @@
     "cn": "全年无休（夜间出入管制）",
     "es": "Abierto todo el año (entrada nocturna restringida)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://parks.seoul.go.kr/park/detailView.do?pIdx=6",
    "page": "https://koreatravelbible.com/open-today/#spot-75"
   },
@@ -2554,7 +2554,7 @@
     "cn": "无固定休息日（街道）· 各店休息日不同",
     "es": "Sin día de cierre regular (calle) · Los días de cierre varían según la tienda"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://korean.visitseoul.net/area/%EA%B2%BD%EB%A6%AC%EB%8B%A8%EA%B8%B8/KOP041784",
    "page": "https://koreatravelbible.com/open-today/#spot-77"
   },
@@ -2587,7 +2587,7 @@
     "cn": "每周一、1月1日、春节与中秋节当天",
     "es": "Todos los lunes, 1 de enero, día del Año Nuevo Lunar y día de Chuseok"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.leeumhoam.org/leeum/info/visit",
    "page": "https://koreatravelbible.com/open-today/#spot-78"
   },
@@ -2620,7 +2620,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://seoulsky.lotteworld.com/price/info/ticket",
    "page": "https://koreatravelbible.com/open-today/#spot-79"
   },
@@ -2653,7 +2653,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitsealife.com/coex-seoul/plan-your-visit/before-you-visit/opening-hours/",
    "page": "https://koreatravelbible.com/open-today/#spot-80"
   },
@@ -2686,7 +2686,7 @@
     "cn": "1月1日、春节与中秋节闭馆（临时闭馆另行公告）",
     "es": "Cerrado el 1 de enero, el día del Año Nuevo Lunar y Chuseok (cierres temporales anunciados por separado)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://mmca.go.kr/seoul/viewingInfo/information.do",
    "page": "https://koreatravelbible.com/open-today/#spot-81"
   },
@@ -2719,7 +2719,7 @@
     "cn": "全年无休（免费循环巴士周一、周二不运行）",
     "es": "Abierto todo el año (el autobús circular gratuito no circula lun–mar)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://bto.or.kr/kor/CMS/Contents/Contents.do?mCode=MN030",
    "page": "https://koreatravelbible.com/open-today/#spot-82"
   },
@@ -2752,7 +2752,7 @@
     "cn": "无固定休息日（以部分开放为准，隧道后方施工区封闭）",
     "es": "Sin día de cierre regular (según apertura parcial; el tramo en obras tras el túnel está bloqueado)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.yeongdo.go.kr/00000/00007/00008.web?amode=view&gcode=1025&idx=330905",
    "page": "https://koreatravelbible.com/open-today/#spot-83"
   },
@@ -2785,7 +2785,7 @@
     "cn": "全年无休（缆车在强风等恶劣天气时停驶）",
     "es": "Abierto todo el año (teleférico suspendido con mal tiempo, como viento fuerte)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.busanaircruise.co.kr/info/time?rank=2",
    "page": "https://koreatravelbible.com/open-today/#spot-84"
   },
@@ -2818,7 +2818,7 @@
     "cn": "全年无休（各摊位不同）",
     "es": "Abierto todo el año (varía según el puesto)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000202003001000&uc_seq=324",
    "page": "https://koreatravelbible.com/open-today/#spot-85"
   },
@@ -2851,7 +2851,7 @@
     "cn": "全年无休（各咖啡厅休息日不同）",
     "es": "Abierto todo el año (los días de cierre varían según el café)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.busanjin.go.kr/index.busanjin?menuCd=DOM_000001004001003000",
    "page": "https://koreatravelbible.com/open-today/#spot-86"
   },
@@ -2884,7 +2884,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.samjinfood.com/service/store_view.php?store=30",
    "page": "https://koreatravelbible.com/open-today/#spot-87"
   },
@@ -2917,7 +2917,7 @@
     "cn": "全年无休（依官方旅游资讯）",
     "es": "Abierto todo el año (según la información turística oficial)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "http://www.busanjin.go.kr/tour/index.busanjin?menuCd=DOM_000001002004001000",
    "page": "https://koreatravelbible.com/open-today/#spot-88"
   },
@@ -2950,7 +2950,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.citizenpark.or.kr/03_com/com03.asp",
    "page": "https://koreatravelbible.com/open-today/#spot-89"
   },
@@ -2983,7 +2983,7 @@
     "cn": "全年无休（各店不同）",
     "es": "Abierto todo el año (varía según la tienda)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=294",
    "page": "https://koreatravelbible.com/open-today/#spot-90"
   },
@@ -3016,7 +3016,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201002001000&uc_seq=2370",
    "page": "https://koreatravelbible.com/open-today/#spot-91"
   },
@@ -3049,7 +3049,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://m.blog.naver.com/korailblog/223266844645",
    "page": "https://koreatravelbible.com/open-today/#spot-92"
   },
@@ -3082,7 +3082,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=47",
    "page": "https://koreatravelbible.com/open-today/#spot-93"
   },
@@ -3115,7 +3115,7 @@
     "cn": "无固定休息日（依每日营业资讯）",
     "es": "Sin día de cierre regular (según la guía de apertura diaria)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.siksinhot.com/P/448863",
    "page": "https://koreatravelbible.com/open-today/#spot-94"
   },
@@ -3148,7 +3148,7 @@
     "cn": "全年无休（依官方旅游资讯）",
     "es": "Abierto todo el año (según la información turística oficial)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500693",
    "page": "https://koreatravelbible.com/open-today/#spot-95"
   },
@@ -3181,7 +3181,7 @@
     "cn": "每月第一个星期三闭馆",
     "es": "Cerrado el primer miércoles de cada mes"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.jeju.go.kr/jejuwnh/heritage/lavatube/manjanggul.htm",
    "page": "https://koreatravelbible.com/open-today/#spot-96"
   },
@@ -3214,7 +3214,7 @@
     "cn": "全年无休（下雨·大雪时可能限制通行）",
     "es": "Abierto todo el año (el acceso puede restringirse con lluvia o nieve intensa)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500281",
    "page": "https://koreatravelbible.com/open-today/#spot-97"
   },
@@ -3247,7 +3247,7 @@
     "cn": "全年无休（据官方观光信息）",
     "es": "Abierto todo el año (según la información turística oficial)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://visitjeju.net/kr/detail/view?contentsid=CONT_000000000500466",
    "page": "https://koreatravelbible.com/open-today/#spot-98"
   },
@@ -3280,7 +3280,7 @@
     "cn": "全年无休（视店铺而定）",
     "es": "Abierto todo el año (varía según la tienda)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.seogwipo-maeilollemarket.com/",
    "page": "https://koreatravelbible.com/open-today/#spot-99"
   },
@@ -3313,7 +3313,7 @@
     "cn": "全年无休（据官方观光信息）",
     "es": "Abierto todo el año (según la información turística oficial)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://eticket.seogwipo.go.kr/contents?bmcode=cheonjiyeon",
    "page": "https://koreatravelbible.com/open-today/#spot-100"
   },
@@ -3330,8 +3330,8 @@
     "cn": "姊妹面条（济州 猪肉汤面）",
     "es": ""
    },
-   "statusToday": "open",
-   "statusTomorrow": "closed_today",
+   "statusToday": "closed_today",
+   "statusTomorrow": "open",
    "hours": {
     "en": "09:00–18:00 (last order 17:50)",
     "ja": "09:00–18:00（ラストオーダー17:50）",
@@ -3346,7 +3346,7 @@
     "cn": "每周三休息",
     "es": "Cerrado todos los miércoles"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://wingsh.tistory.com/453",
    "page": "https://koreatravelbible.com/open-today/#spot-101"
   },
@@ -3379,7 +3379,7 @@
     "cn": "每周日 · 春节·中秋节当天休息",
     "es": "Cerrado todos los domingos · El día de Seollal y Chuseok"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000020142",
    "page": "https://koreatravelbible.com/open-today/#spot-102"
   },
@@ -3412,7 +3412,7 @@
     "cn": "本馆春节·中秋假期休息 · 别馆每周二休息",
     "es": "Edificio principal cerrado en las vacaciones de Seollal y Chuseok · Anexo cerrado todos los martes"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000018375",
    "page": "https://koreatravelbible.com/open-today/#spot-103"
   },
@@ -3445,7 +3445,7 @@
     "cn": "全年无休（据官方观光信息）",
     "es": "Abierto todo el año (según la información turística oficial)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001501",
    "page": "https://koreatravelbible.com/open-today/#spot-104"
   },
@@ -3478,7 +3478,7 @@
     "cn": "无固定休息日 · 戏水与淋浴场仅在夏季开放期间运营",
     "es": "Sin día de cierre regular · El baño y las duchas funcionan solo durante el periodo de apertura de verano"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500083",
    "page": "https://koreatravelbible.com/open-today/#spot-105"
   },
@@ -3511,7 +3511,7 @@
     "cn": "全年无休（据官方观光信息）",
     "es": "Abierto todo el año (según la información turística oficial)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500270&menuId=DOM_000001718000000000",
    "page": "https://koreatravelbible.com/open-today/#spot-106"
   },
@@ -3544,7 +3544,7 @@
     "cn": "全年无休",
     "es": "Abierto todo el año"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://www.airport.co.kr/jeju/index.do",
    "page": "https://koreatravelbible.com/open-today/#spot-107"
   },
@@ -3577,7 +3577,7 @@
     "cn": "无固定休息日 · 秋季山火警戒期间入山管制至 2026 年 12 月 15 日——12 月 16 日起可再攀登（道厅若延长，请依入口公告）",
     "es": "Sin día de cierre regular · El control de acceso por el periodo otoñal de precaución de incendios llega hasta el 15 de diciembre de 2026 — desde el 16 de diciembre se puede subir de nuevo, salvo que la provincia lo prorrogue (mira el aviso en la entrada)"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://visitjeju.net/kr/detail/view?contentsid=CONT_000000000500118",
    "page": "https://koreatravelbible.com/open-today/#spot-108"
   },
@@ -3610,7 +3610,7 @@
     "cn": "无固定休息日 · 戏水与淋浴场仅在夏季开放期间运营",
     "es": "Sin día de cierre regular · El baño y las duchas funcionan solo durante el periodo de apertura de verano"
    },
-   "verified": "2026-12-29",
+   "verified": "2026-12-30",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=90866",
    "page": "https://koreatravelbible.com/open-today/#spot-109"
   }

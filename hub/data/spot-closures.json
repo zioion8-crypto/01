@@ -1,28 +1,28 @@
 {
  "meta": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "title": "Closing days the operator publishes — the input to the /hub/nearby/ date filter",
   "rule": "Only a day the operator itself writes down goes in this file. A place with no entry keeps its hours in the pack, and the card says nothing rather than guessing. 'w' is the weekday the place closes (0 Sunday … 6 Saturday), 'nth' narrows that to the 1st/3rd/5th weekday of the month, 'hol' lists the holidays it closes on ('ph' = any public holiday), 'shift' follows the palace rule: when the closing day falls on a public holiday the palace opens and the next non-holiday becomes the closing day.",
   "sources": {
-   "palaces": "Royal Palaces and Tombs Center (royal.khs.go.kr), viewing hours, checked 2026-12-29",
-   "leeum": "Leeum Museum of Art, visit page (leeumhoam.org), checked 2026-12-29",
-   "mmca": "MMCA Seoul, viewing information (mmca.go.kr), checked 2026-12-29",
-   "nmok": "National Museum of Korea closure notice carried in spots.json #66, checked 2026-12-29",
-   "manjanggul": "Jeju Special Self-Governing Province, World Heritage Division (jeju.go.kr), checked 2026-12-29",
-   "jagalchi": "Busan Facilities Corporation / Visit Busan market detail, checked 2026-12-29",
+   "palaces": "Royal Palaces and Tombs Center (royal.khs.go.kr), viewing hours, checked 2026-12-30",
+   "leeum": "Leeum Museum of Art, visit page (leeumhoam.org), checked 2026-12-30",
+   "mmca": "MMCA Seoul, viewing information (mmca.go.kr), checked 2026-12-30",
+   "nmok": "National Museum of Korea closure notice carried in spots.json #66, checked 2026-12-30",
+   "manjanggul": "Jeju Special Self-Governing Province, World Heritage Division (jeju.go.kr), checked 2026-12-30",
+   "jagalchi": "Busan Facilities Corporation / Visit Busan market detail, checked 2026-12-30",
    "namdaemun": "Visit Seoul market page (updated 2026-11-20), carried on the day-1 route",
    "kyoja": "Visit Seoul listing (updated 2026-04-30), carried on the day-1 route",
    "holidays": "Public holidays: 관공서의 공휴일에 관한 규정 (Presidential Decree 36290) and the 2027 calendar released by the Korea AeroSpace Administration, 2026-06-29",
-   "ddp": "Dongdaemun Design Plaza operating information (ddp.or.kr), checked 2026-12-29",
-   "kyobo": "Visit Seoul listing (updated 2026-10-31) and store.kyobobook.co.kr, checked 2026-12-29",
-   "jamae": "Jamae Guksu, Jeju — Visit Jeju detail (CNTS_200000000012575, closed every Wednesday, 09:00-18:00, break 14:30-16:10) and jejumap.kr, checked 2026-12-29",
-   "tongin": "Tongin Market, Seoul — the market's operating notice carried in spots.json #62 (the dosirak lunchbox cafe shuts every Monday; the whole market shuts on the third Sunday), checked 2026-12-29",
-   "kakao": "Kakao Map place panel — the weekday closing the business lists on its own place page (place.map.kakao.com, e.g. #39 1833059878), checked 2026-12-29 — #38 Manseon Hof is the Euljiro main shop (원조만선호프 노가리체인본점, 8332362), not the Gangnam branch (659317471) that closed Sundays",
+   "ddp": "Dongdaemun Design Plaza operating information (ddp.or.kr), checked 2026-12-30",
+   "kyobo": "Visit Seoul listing (updated 2026-10-31) and store.kyobobook.co.kr, checked 2026-12-30",
+   "jamae": "Jamae Guksu, Jeju — Visit Jeju detail (CNTS_200000000012575, closed every Wednesday, 09:00-18:00, break 14:30-16:10) and jejumap.kr, checked 2026-12-30",
+   "tongin": "Tongin Market, Seoul — the market's operating notice carried in spots.json #62 (the dosirak lunchbox cafe shuts every Monday; the whole market shuts on the third Sunday), checked 2026-12-30",
+   "kakao": "Kakao Map place panel — the weekday closing the business lists on its own place page (place.map.kakao.com, e.g. #39 1833059878), checked 2026-12-30 — #38 Manseon Hof is the Euljiro main shop (원조만선호프 노가리체인본점, 8332362), not the Gangnam branch (659317471) that closed Sundays",
    "jinjujip": "Jinjujip, Yeouido — Kakao Map place panel (2027-01-01 closed) cross-checked with Visit Seoul listing KOP005413 (closed Sundays and public holidays), checked 2026-12-26",
-   "ehyundai": "Hyundai Department Store notice board (ehyundai.com, notice seq 2093425 \"27년 신정 휴점 안내\", posted 2026-12-24): all Hyundai Department Store branches, The Hyundai Seoul included, close on 1 January 2027 (Mokdong annex, Jungdong WEST, Hyundai Outlet and Connect Hyundai stay open; Sinchon U-PLEX 10:30–21:00), checked 2026-12-29",
+   "ehyundai": "Hyundai Department Store notice board (ehyundai.com, notice seq 2093425 \"27년 신정 휴점 안내\", posted 2026-12-24): all Hyundai Department Store branches, The Hyundai Seoul included, close on 1 January 2027 (Mokdong annex, Jungdong WEST, Hyundai Outlet and Connect Hyundai stay open; Sinchon U-PLEX 10:30–21:00), checked 2026-12-30",
    "visitjeju": "Visit Jeju (m.visitjeju.net, contentsid CONT_000000000500349, page dated 2026-12-29) — Seongsan Ilchulbong: closed the first Monday of each month (when that Monday is a public holiday, the next day instead); Nov–Feb 06:00–18:00 (tickets to 17:00), checked 2026-12-29"
   },
-  "holidayWindow": "2026-12-29 ~ 2027-03-29 (the range the date picker offers)"
+  "holidayWindow": "2026-12-30 ~ 2027-03-30 (the range the date picker offers)"
  },
  "holidays": [
   {
