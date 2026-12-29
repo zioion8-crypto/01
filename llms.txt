@@ -108,7 +108,7 @@ The daily place check is also published as articles under one editorial name, **
 - AREX airport railroad: express ₩13,000 (T1 ↔ Seoul Station, 43 min, assigned seat); all-stop ₩4,750 (from T2 ₩5,350), 59 min, subway rules.
 - Airport limousine: 6001/6015 ₩17,000; 6701 ₩18,000; night N6000/N6002 ₩17,000; N6701/N6703 ₩18,000.
 - Climate Card short-term pass: 1/2/3/5/7 days ₩5,000/8,000/10,000/15,000/20,000 plus a ₩3,000 card; unlimited Seoul subway and city buses; not on GTX, Shinbundang Line or red intercity buses, and no boarding at Incheon T1/T2 (exit only).
-- T-money: card ₩3,000 (designs ₩4,000–5,000); subway fare ₩1,550 with a card (₩1,650 single ticket); subway↔bus transfer free within 30 min; tapping out is mandatory — since 2026-03-07 a metro-only trip with no exit tap is charged the basic fare again on the next boarding .
+- T-money: card ₩3,000–5,000 (design and shop vary); subway fare ₩1,550 with a card (₩1,650 single ticket); subway↔bus transfer free within 30 min; tapping out is mandatory — since 2026-03-07 a metro-only trip with no exit tap is charged the basic fare again on the next boarding .
 - Subway ticket machines: since 2026-03-17, 273 stations / 440 machines on lines 1–8 take foreign Visa/Mastercard (average 3.7% surcharge), KakaoPay and NaverPay.
 - WOWPASS: issue ₩6,000 (₩5,500 pre-booked); to T-money pocket ₩500; cash-out ₩1,000, max ₩100,000; foreign passports only.
 - Apple Wallet T-money (prepaid; iPhone XS/XR or later, iOS 17.2+): live nationwide since 2025-07-22. Topping up in Wallet needs a Korean card (Hyundai Card); the MobileTmoney iOS app's Foreigner mode tops up the same card with an overseas Mastercard, Amex, UnionPay or JCB (no Visa, as of 2026-12-12). No Google Pay version. It cannot hold a Climate Card.

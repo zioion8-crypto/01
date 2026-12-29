@@ -455,6 +455,12 @@ const CN_PAGES = [
      page, zh-Hans edition. Source file cn/arrive/gimhae/index.html; the TW twin
      /tw/arrive/gimhae/ is in the main sitemap.xml. Needs a Worker deploy. */
   { path: '/arrive/gimhae/', lastmod: '2026-12-29', priority: '0.85' },
+  /* 2026-12-29 (1265, regional-gate expansion): Jeju/CJU, Cheongju/CJJ, Daegu/TAE
+     first-30-min pages, zh-Hans editions (source cn/arrive/<slug>/index.html; the
+     TW twins live in the main sitemap.xml). Needs a Worker deploy. */
+  { path: '/arrive/jeju/', lastmod: '2026-12-29', priority: '0.85' },
+  { path: '/arrive/cheongju/', lastmod: '2026-12-29', priority: '0.85' },
+  { path: '/arrive/daegu/', lastmod: '2026-12-29', priority: '0.85' },
 ];
 
 const LANG_PATH = {

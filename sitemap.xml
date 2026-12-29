@@ -1231,6 +1231,33 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tw/arrive/gimhae/"/>
   </url>
   <url>
+    <loc>https://koreatravelbible.com/tw/arrive/jeju/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/arrive/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/arrive/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tw/arrive/jeju/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/tw/arrive/cheongju/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/arrive/cheongju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/arrive/cheongju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tw/arrive/cheongju/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/tw/arrive/daegu/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/arrive/daegu/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/arrive/daegu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tw/arrive/daegu/"/>
+  </url>
+  <url>
     <loc>https://koreatravelbible.com/spot/gyeongbokgung-palace/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
