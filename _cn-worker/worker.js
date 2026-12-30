@@ -456,17 +456,17 @@ const CN_PAGES = [
   { path: '/tools/seoul-transit-map/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/subway-cost-calc/', lastmod: '2026-12-27', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-30 (1300, KTX booking-open calculator pilot): EN·TW·CN only — no ja/es editions. */
-  { path: '/tools/ktx-open/', lastmod: '2026-12-30', priority: '0.85', langs: ['en', 'zh-Hant', 'zh-Hans'] },
+  { path: '/tools/ktx-open/', lastmod: '2026-12-30', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans'] },
   /* 2026-12-26 (828 P1-B): beyond-seoul 17 provinces hub, zh-Hans canonical here. */
   { path: '/beyond-seoul/', lastmod: '2026-12-26', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-29 (1262, Jiha regional-gate pilot): Gimhae airport first-30-min
      page, zh-Hans edition. Source file cn/arrive/gimhae/index.html; the TW twin
      /tw/arrive/gimhae/ is in the main sitemap.xml. Needs a Worker deploy. */
-  { path: '/arrive/gimhae/', lastmod: '2026-12-29', priority: '0.85' },
+  { path: '/arrive/gimhae/', lastmod: '2026-12-30', priority: '0.85', langs: ['ja', 'zh-Hant', 'zh-Hans'] },
   /* 2026-12-29 (1265, regional-gate expansion): Jeju/CJU, Cheongju/CJJ, Daegu/TAE
      first-30-min pages, zh-Hans editions (source cn/arrive/<slug>/index.html; the
      TW twins live in the main sitemap.xml). Needs a Worker deploy. */
-  { path: '/arrive/jeju/', lastmod: '2026-12-29', priority: '0.85' },
+  { path: '/arrive/jeju/', lastmod: '2026-12-30', priority: '0.85', langs: ['ja', 'zh-Hant', 'zh-Hans'] },
   { path: '/arrive/cheongju/', lastmod: '2026-12-29', priority: '0.85' },
   { path: '/arrive/daegu/', lastmod: '2026-12-29', priority: '0.85' },
 ];
@@ -529,7 +529,9 @@ const LANG_PATH = {
   '/tools/order-card/': { en: '/tools/order-card/', ja: '/ja/tools/order-card/', 'zh-Hant': '/tw/tools/order-card/', 'zh-Hans': '/tools/order-card/', es: '/es/tools/order-card/' },
   '/tools/seoul-transit-map/': { en: '/tools/seoul-transit-map/', ja: '/ja/tools/seoul-transit-map/', 'zh-Hant': '/tw/tools/seoul-transit-map/', 'zh-Hans': '/tools/seoul-transit-map/', es: '/es/tools/seoul-transit-map/' },
   '/tools/subway-cost-calc/': { en: '/tools/subway-cost-calc/', ja: '/ja/tools/subway-cost-calc/', 'zh-Hant': '/tw/tools/subway-cost-calc/', 'zh-Hans': '/tools/subway-cost-calc/', es: '/es/tools/subway-cost-calc/' },
-  '/tools/ktx-open/': { en: '/tools/ktx-open/', 'zh-Hant': '/tw/tools/ktx-open/', 'zh-Hans': '/tools/ktx-open/' },
+  '/tools/ktx-open/': { en: '/tools/ktx-open/', ja: '/ja/tools/ktx-open/', 'zh-Hant': '/tw/tools/ktx-open/', 'zh-Hans': '/tools/ktx-open/' },
+  '/arrive/gimhae/': { ja: '/ja/arrive/gimhae/', 'zh-Hant': '/tw/arrive/gimhae/', 'zh-Hans': '/arrive/gimhae/', 'x-default': '/tw/arrive/gimhae/' },
+  '/arrive/jeju/': { ja: '/ja/arrive/jeju/', 'zh-Hant': '/tw/arrive/jeju/', 'zh-Hans': '/arrive/jeju/', 'x-default': '/tw/arrive/jeju/' },
 };
 
 /*
@@ -626,7 +628,7 @@ function sitemapXml(live) {
         const href = l === 'zh-Hans' ? SITE + map[l] : ORIGIN + map[l];
         lines.push(`    <xhtml:link rel="alternate" hreflang="${l}" href="${href}"/>`);
       }
-      lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${map.en}"/>`);
+      lines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${map['x-default'] || map.en}"/>`);
     }
     lines.push(`  </url>`);
     return lines.join('\n');

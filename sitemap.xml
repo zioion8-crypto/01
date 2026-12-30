@@ -121,6 +121,15 @@
   </url>
 
   <url>
+    <loc>https://koreatravelbible.com/ja/seoul-coming-of-age-3days/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/seoul-coming-of-age-3days/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/ja/seoul-coming-of-age-3days/"/>
+  </url>
+
+  <url>
     <loc>https://koreatravelbible.com/tw/twqr-linepay-korea-2026/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -1180,6 +1189,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/ktx-open/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/ktx-open/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/ktx-open/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/ktx-open/"/>
@@ -1191,6 +1201,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/ktx-open/"/>
+  </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/ja/tools/ktx-open/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/ktx-open/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/ktx-open/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/ktx-open/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/ktx-open/"/>
@@ -1246,22 +1269,48 @@
   </url>
   <url>
     <loc>https://koreatravelbible.com/tw/arrive/gimhae/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/arrive/gimhae/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/arrive/gimhae/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/arrive/gimhae/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tw/arrive/gimhae/"/>
   </url>
+
   <url>
-    <loc>https://koreatravelbible.com/tw/arrive/jeju/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <loc>https://koreatravelbible.com/ja/arrive/gimhae/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/arrive/gimhae/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/arrive/gimhae/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/arrive/gimhae/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tw/arrive/gimhae/"/>
+  </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/tw/arrive/jeju/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/arrive/jeju/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/arrive/jeju/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/arrive/jeju/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tw/arrive/jeju/"/>
   </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/ja/arrive/jeju/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/arrive/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/arrive/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/arrive/jeju/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tw/arrive/jeju/"/>
+  </url>
+
   <url>
     <loc>https://koreatravelbible.com/tw/arrive/cheongju/</loc>
     <lastmod>2026-12-29</lastmod>

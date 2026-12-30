@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Build the KTX booking-open calculator — pilot: EN · TW · CN (1300 · 2026-12-30).
+"""Build the KTX booking-open calculator — EN · TW · CN · JA (1300 · 2026-12-30).
 
-회장님 승인 #148154 (안1 파일럿 GO) + #148177 (설 연휴 배너를 외국인 여객 실용 관점으로).
+회장님 승인 #148154 (안1 파일럿 GO) + #148177 (설 연휴 배너를 외국인 여객 실용 관점으로)
++ 1307 오후판 안1 (JA 4면 확장, 2026-12-30).
 
 Single source of truth for every rule, date, notice link and time zone:
     hub/data/ktx-open-rules.json
-This file carries only the page template and the en / tw / cn dictionaries.
+This file carries only the page template and the en / tw / cn / ja dictionaries.
 
 Outputs (all written by this script, never hand-edited):
     tools/ktx-open/index.html      EN address.
@@ -16,7 +17,10 @@ Outputs (all written by this script, never hand-edited):
                                    .ics labels), not an in-place JS swap over the
                                    English file. The ktb-cn worker serves this
                                    file at cn.koreatravelbible.com/tools/ktx-open/.
-    sitemap.xml                    the two <loc> entries + hreflang cluster.
+    ja/tools/ktx-open/index.html   Japanese, language locked — the whole page is
+                                   Japanese in the served HTML. Asia/Tokyo is the
+                                   first time-zone option (JST = KST, no difference).
+    sitemap.xml                    the three <loc> entries + hreflang cluster.
 
 Usage:  python3 scripts/build_ktx_open.py [--check]
         --check  build in memory, list the files that would change, exit 1 if any.
@@ -39,6 +43,7 @@ CN = "https://cn.koreatravelbible.com"
 EN_URL = SITE + "/tools/ktx-open/"
 TW_URL = SITE + "/tw/tools/ktx-open/"
 CN_URL = CN + "/tools/ktx-open/"
+JA_URL = SITE + "/ja/tools/ktx-open/"
 
 V = "20261230a"          # shared asset cache bust (same as the rest of the site)
 LAST_MOD = "2026-12-30"   # the day the page and the rules were written
@@ -347,6 +352,107 @@ D = {
             "2027 春节（2月5–9日）：普通预售 1月11–13日 07:00–13:00 KST，按线路分三天（KORAIL 2026-12-30 公告）"
         ],
     },
+    "ja": {
+        "metaTitle": "KTXの予約開始はいつ？出発2か月前07:00 KSTを時差で",
+        "metaDesc": "KTXに乗る日を選ぶと、KORAILの予約開始（出発2か月前07:00 KST）を自分のタイムゾーンで表示。.icsカレンダー通知付き。無料・登録不要。",
+        "ogTitle": "KTX予約開始時間計算機：出発2か月前07:00 KST",
+        "ogDesc": "日付を選ぶと、KORAILのKTX予約開始の瞬間をタイムゾーン変換して表示。カレンダーにも追加できます。無料・登録不要。",
+        "siteName": "Korea Travel Bible",
+        "kicker": "Korea Travel Bible · 無料ツール",
+        "h1": "乗る日のKTX切符、いつから予約できる？",
+        "sub": "乗る日を選んでください。KORAILの一般切符は出発の2か月前07:00（韓国時間）に発売。その瞬間をあなたのタイムゾーンで表示し、カレンダー通知も作れます。",
+        "langAria": "表示言語",
+        "skip": "計算機へスキップ",
+        "peakKicker": "旧正月（ソルラル）ピーク · 2027年2月5日〜9日",
+        "peakTitle": "この週の切符はすぐ売り切れ — 代替案を先に",
+        "peakBody": "韓国の旧正月（ソルラル）は1年でいちばん混む鉄道週です。2月5日〜9日のKTX切符は数分で売り切れるので、この期間が旅の日なら代替を今から用意しましょう。国内線か高速バス、または2月4日・2月10日の移動に変えるのも手です。",
+        "peakFootTpl": "ソルラル特別販売：一般予約 {range}、{open}–{close} KST、路線ごとに3日間 —",
+        "peakLocalTpl": "あなたのタイムゾーン（{city}）：{start} – {end}",
+        "seolRangeTpl": "{year}年{a}–{b}",
+        "seolLocalLbl": "あなたのタイムゾーン：",
+        "peakLink": "KORAILのお知らせ（2026-12-30、韓国語）",
+        "calcH": "あなたの日付",
+        "dateLabel": "乗車日",
+        "dateHint": "電車に乗る日を選んでください。",
+        "tzLabel": "タイムゾーン",
+        "tzHint": "端末のタイムゾーンを選択しています。予約する都市に合わせて切り替えてください。東京とソウルは同じUTC+9（時差なし）です。",
+        "tzDevice": "この端末",
+        "resK": "予約開始",
+        "resKAlready": "販売中",
+        "resTimeS": "KST · 韓国時間",
+        "resTzK": "あなたのタイムゾーン",
+        "resDays": "あと{n}日",
+        "resToday": "今日",
+        "resAlreadyP": "この日の切符は{when}（韓国時間）に販売開始済みです。KORAILの英語サイトかKORAIL+アプリで予約してください。",
+        "resClamp": "{travel}には2か月前の同じ日がありません。月末の日は、2か月前の月の最終日にKORAILが発売します（{open}）。",
+        "icsBtn": ".icsカレンダー通知を追加",
+        "icsSub": "カレンダーファイル · 07:00 KSTの10分前に通知",
+        "shareBtn": "この日付を共有",
+        "copied": "リンクをコピーしました — 一緒に旅行する人へ送ってください",
+        "shareTpl": "KTX {travel}の切符は{open} 07:00（KST）発売 → {url}",
+        "shareExcTpl": "KTX {travel}の切符：{big} → {url}",
+        "seolK": "ソルラル特別販売 · 2027年2月5日〜9日",
+        "seolBigTpl": "一般予約 {range} · {open}–{close} KST",
+        "seolBody": "2027年2月5日〜9日に運行するすべての列車がKORAILのソルラル特別販売で発売され、路線ごとに3日間に分かれます（下記）。KORAIL会員が必要で、駅窓口ではソルラルの切符を販売しません。予約開始日より前に検索しても列車が出ないのは、売り切れという意味ではありません。",
+        "seolPayTpl": "支払い期限：{from} 00:00 – {to} 24:00 KST（KORAIL+アプリまたは公式サイト）。",
+        "seolLeftoverTpl": "残席：{when} KSTからアプリ・公式サイト・駅窓口で発売。",
+        "seolPriorityTpl": "優先予約（障害者・高齢者・妊婦・国家有功者）：{range}、{open}–{close} KST（妊婦はオンラインのみ）。",
+        "seolLimitTpl": "1人最大{n}枚（1回の予約で{m}枚まで）。",
+        "seolNotice": "KORAILのお知らせ（2026-12-30、韓国語）",
+        "seolContact": "KORAILカスタマーセンター 1588-7788 · +82-1599-7777",
+        "altH": "この週は代替プランを",
+        "altBody": "この5日間の席はすぐ売り切れます。並行して国内線（例：ソウル–釜山、ソウル–済州）と高速バスも確認しましょう。それらは独自の時刻・販売で、KORAILの発売カレンダーには従いません。または2月4日・2月10日に乗る：この2日は通常の2か月ルールです。",
+        "postK": "予約開始日が延期 · 2027年2月19日以降の列車",
+        "postBig": "まだ販売していません — 新しい販売日は別途お知らせ",
+        "postBody": "KORAILは2026年12月18日、2027年2月19日以降に運行する列車は通常の2か月前の日付では販売しないと発表しました。新しい販売日は別途お知らせされます。検索しても列車が出ないのは売り切れではなく、まだ販売していないためです。",
+        "postNotice": "KORAILのお知らせ（2026-12-18）",
+        "refK": "通常の2か月ルールの日付 — 参考のみ・未確認",
+        "refNote": "上のKORAILのお知らせで、2027年2月19日以降の列車の予約開始は延期されています。この日付は通常ルールで計算したものなので、お知らせを確認するための目安として使い、販売日として扱わないでください。",
+        "icsBtnRef": ".icsを追加：この日に通知",
+        "icsSummaryRef": "KORAILのお知らせを確認：KTX {travel}の予約（通常日・未確認）",
+        "icsDescRef": "KORAILは2027年2月19日以降の列車の予約開始を延期しました（2026年12月18日付お知らせ）。通常ルールでは{travel}は07:00 KST（UTC+9）＝{tz}の{local}に販売開始です。予約前にこちらでお知らせを確認してください：{noticeEn}\\n予約：{bookEn} {bookKo}\\nルール：{ruleEn}",
+        "icsAlarmRef": "KORAILのお知らせを確認（通常の予約開始は07:00 KST）",
+        "pastK": "過去の日付",
+        "pastBody": "その日はもう過ぎています。今日以降の日付を選んでください。",
+        "faqH": "ルールのしくみ",
+        "faq1q": "KTXの切符はいつから予約できますか？",
+        "faq1a": "KORAILの一般切符は、出発日の2暦月前の07:00（韓国標準時／UTC+9）に発売されます。4月30日の切符は2月28日に発売——2か月前の同じ日、その月に30日がなければその月の最終日です。",
+        "faq2q": "07:00 KSTは日本では何時？",
+        "faq2a": "韓国は年中UTC+9で、夏時間はありません。07:00 KSTは東京でも07:00（時差なし＝ソウルと同じ）、台北・北京・香港・シンガポールは06:00、バンコクは05:00。ヨーロッパとアメリカでは前日の夜：ロンドン（冬）22:00、ニューヨーク17:00、ロサンゼルス14:00。シドニーは（夏）当日09:00です。",
+        "faq3q": "旧正月（ソルラル）の切符も同じルールですか？",
+        "faq3a": "いいえ。2027年2月5日〜9日に運行するすべての列車はKORAILのソルラル特別販売で発売されます。一般予約は1月11日（KTX 湖南線・全羅線・中央線・江陵線・中部内陸線）、1月12日（KTX 京釜線・慶全線・東海線）、1月13日（ITX-セマウル・ITX-マウム・ITX-チョンチュン・ムグンファ号など全路線）に、それぞれ07:00〜13:00 KST。支払いは1月17日まで、残席は1月13日15:00 KSTから。2027年2月19日以降の列車は予約開始が延期されています（KORAIL 2026年12月18日お知らせ）。2月10日〜18日は通常の2か月ルールです。",
+        "faq4q": "この計算機は公式ですか？",
+        "faq4a": "いいえ。Korea Travel Bibleの無料ツールで、KORAILが公表したルールを当てはめたものです。予約前にKORAILのお知らせと予約ページで確認してください。そちらが最終的な判断です。",
+        "legal": "Korea Travel Bible · KORAILとは関係のない独立ページです。時刻はKORAILが公表したルールと下のリンク先のお知らせから計算しています。最終的な判断はKORAILの公式ページによります。ログインもアカウントも不要 — すべてあなたのブラウザ内で計算し、どこにも送信しません。",
+        "srcH": "出典",
+        "srcGuide": "KORAIL — 予約ガイド：「ご希望の出発日の2か月前07:00から購入できます。」",
+        "srcSeol": "KORAIL — 2027年ソルラル休暇の切符予約お知らせ（2026-12-30、韓国語）",
+        "srcSeolSched": "KORAIL — 2027年ソルラル切符販売日程表（2026-12-30、韓国語）",
+        "srcPost": "KORAIL — 列車切符の予約日程変更のお知らせ（2026-12-19）",
+        "checked": "確認日 2026-12-30 KST",
+        "lfPriv": "プライバシーポリシー",
+        "lfTerms": "利用規約",
+        "lfAbout": "このサイトについて",
+        "lfContact": "お問い合わせ",
+        "navAria": "サイト情報",
+        "icsSummary": "KTX切符 販売開始 · 07:00 KST · 乗車 {travel}",
+        "icsDesc": "KORAIL {travel}の一般切符は07:00 KST（UTC+9）＝{tz}の{local}に販売開始。\\n予約：{bookEn} {bookKo}\\nルール：{ruleEn}",
+        "icsAlarm": "KTX切符の販売開始まであと10分（07:00 KST）",
+        "icsRail": "KORAIL（オンライン）",
+        "dz": "タイムゾーン",
+        "appName": "KTX予約開始時間計算機",
+        "brandAria": "Korea Travel Bible — ホーム",
+        "brandAlt": "Seori — Korea Travel Bible",
+        "shareAria": "リンク",
+        "homeHref": "/ja/",
+        "featureList": [
+            "KORAILの一般切符は出発日の2か月前07:00 KSTに販売開始",
+            "販売開始の瞬間を自分のタイムゾーンで表示",
+            "月末の日付は2か月前の月の最終日に販売開始",
+            ".icsカレンダー通知（10分前・アカウント不要・サーバー不要）",
+            "2027年ソルラル（2月5日〜9日）：一般予約1月11日〜13日 07:00〜13:00 KST、路線ごとに3日間（KORAIL 2026-12-30お知らせ）"
+        ]
+    },
 }
 
 # The style block (design-system tokens from /assets/ktb-ds.css; bright peach tone).
@@ -546,7 +652,7 @@ function t(k) {
   if (v == null) v = T.en && T.en[k];
   return v == null ? "" : v;
 }
-var LOCALE = lang === "tw" ? "zh-TW" : lang === "cn" ? "zh-CN" : "en-US";
+var LOCALE = lang === "tw" ? "zh-TW" : lang === "cn" ? "zh-CN" : lang === "ja" ? "ja-JP" : "en-US";
 function pad2(n) { return (n < 10 ? "0" : "") + n; }
 function isoOf(y, m, d) { return y + "-" + pad2(m) + "-" + pad2(d); }
 function parseISO(s) {
@@ -721,6 +827,12 @@ function tzList(sel) {
   for (i = 0; i < R.timezones.length; i++) if (R.timezones[i].id === DetectedTZ) found = true;
   if (!found) out.push({ id: DetectedTZ, city: null });
   for (i = 0; i < R.timezones.length; i++) out.push(R.timezones[i]);
+  if (lang === "ja") {
+    /* JA page: Asia/Tokyo at the top of the list (JST = KST, no time difference). */
+    var tokyo = null, rest = [];
+    for (i = 0; i < out.length; i++) { if (out[i].id === "Asia/Tokyo") tokyo = out[i]; else rest.push(out[i]); }
+    if (tokyo) out = [tokyo].concat(rest);
+  }
   if (sel && validTz(sel)) {
     var has = false;
     for (i = 0; i < out.length; i++) if (out[i].id === sel) has = true;
@@ -734,7 +846,7 @@ function buildTzOptions(sel) {
   for (i = 0; i < list.length; i++) {
     o = document.createElement("option");
     o.value = list[i].id;
-    o.textContent = (list[i].city ? (list[i].city[lang] || list[i].city.en) + " · " : "") + list[i].id + (list[i].id === DetectedTZ ? " (" + t("tzDevice") + ")" : "");
+    o.textContent = (list[i].city ? (list[i].city[lang] || list[i].city.en) + " · " : "") + list[i].id + (lang === "ja" && list[i].id === "Asia/Tokyo" ? " (JST)" : "") + (list[i].id === DetectedTZ ? " (" + t("tzDevice") + ")" : "");
     TZ.appendChild(o);
   }
   TZ.value = sel || DetectedTZ;
@@ -755,7 +867,7 @@ function paint() {
       else ls[i].removeAttribute("aria-current");
     }
   }
-  try { document.documentElement.lang = lang === "tw" ? "zh-Hant" : lang === "cn" ? "zh-CN" : "en"; } catch (e) {}
+  try { document.documentElement.lang = lang === "tw" ? "zh-Hant" : lang === "cn" ? "zh-CN" : lang === "ja" ? "ja" : "en"; } catch (e) {}
   if (lang === "cn") {
     try {
       document.title = t("metaTitle");
@@ -917,7 +1029,7 @@ function buildICS() {
   var lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Korea Travel Bible//KTX booking open time//" + (lang === "en" ? "EN" : lang === "tw" ? "zh-Hant" : "zh-Hans"),
+    "PRODID:-//Korea Travel Bible//KTX booking open time//" + (lang === "en" ? "EN" : lang === "tw" ? "zh-Hant" : lang === "cn" ? "zh-Hans" : "JA"),
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VTIMEZONE",
@@ -1058,23 +1170,26 @@ def esc(s: str) -> str:
 
 def head_for(lang: str, rules: dict) -> str:
     d = D[lang]
-    alts = [("en", EN_URL), ("zh-Hant", TW_URL), ("zh-Hans", CN_URL), ("x-default", EN_URL)]
+    alts = [("en", EN_URL), ("ja", JA_URL), ("zh-Hant", TW_URL), ("zh-Hans", CN_URL), ("x-default", EN_URL)]
     if lang == "en":
         canonical, ogimg, ogloc, htmllang = EN_URL, "ktb-og-en-1200x630.png", "en_US", 'lang="en"'
-        ogalts = ["zh_TW", "zh_CN"]
+        ogalts = ["ja_JP", "zh_TW", "zh_CN"]
     elif lang == "tw":
         canonical, ogimg, ogloc, htmllang = TW_URL, "ktb-og-tw-1200x630.png", "zh_TW", 'lang="zh-Hant" data-lang-lock="tw"'
-        ogalts = ["en_US", "zh_CN"]
+        ogalts = ["en_US", "ja_JP", "zh_CN"]
+    elif lang == "ja":
+        canonical, ogimg, ogloc, htmllang = JA_URL, "ktb-og-ja-1200x630.png", "ja_JP", 'lang="ja" data-lang-lock="ja"'
+        ogalts = ["en_US", "zh_TW", "zh_CN"]
     else:  # cn — a zh-Hans page of its own, canonical on the cn host
         canonical, ogimg, ogloc, htmllang = CN_URL, "ktb-og-cn-1200x630.png", "zh_CN", 'lang="zh-CN" data-lang-lock="cn"'
-        ogalts = ["en_US", "zh_TW"]
+        ogalts = ["en_US", "ja_JP", "zh_TW"]
     alt_html = "\n".join(
         f'<link rel="alternate" hreflang="{hl}" href="{href}">' for hl, href in alts
     )
     ogalt_html = "\n".join(
         f'<meta property="og:locale:alternate" content="{a}">' for a in ogalts
     )
-    inlang = {"en": ["en", "zh-Hant", "zh-Hans"], "tw": ["zh-Hant"], "cn": ["zh-Hans"]}[lang]
+    inlang = {"en": ["en", "ja", "zh-Hant", "zh-Hans"], "tw": ["zh-Hant"], "cn": ["zh-Hans"], "ja": ["ja"]}[lang]
     app_ld = {
         "@context": "https://schema.org",
         "@type": "WebApplication",
@@ -1082,13 +1197,13 @@ def head_for(lang: str, rules: dict) -> str:
         "url": canonical,
         "description": d["metaDesc"],
         "applicationCategory": "TravelApplication",
-        "operatingSystem": {"en": "Any (web browser)", "tw": "任何（網頁瀏覽器）", "cn": "任意（网页浏览器）"}[lang],
+        "operatingSystem": {"en": "Any (web browser)", "tw": "任何（網頁瀏覽器）", "cn": "任意（网页浏览器）", "ja": "任意（ウェブブラウザ）"}[lang],
         "inLanguage": inlang,
         "isAccessibleForFree": True,
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
         "dateModified": LAST_MOD,
         "featureList": d["featureList"],
-        "publisher": {"@type": "Organization", "name": "Korea Travel Bible" if lang == "en" else ("首爾攻略" if lang == "tw" else "首尔攻略")},
+        "publisher": {"@type": "Organization", "name": "Korea Travel Bible" if lang in ("en", "ja") else ("首爾攻略" if lang == "tw" else "首尔攻略")},
     }
     faq_ld = {
         "@context": "https://schema.org",
@@ -1139,6 +1254,7 @@ def head_for(lang: str, rules: dict) -> str:
 def lang_links(active: str) -> str:
     rows = [
         ("en", "EN", EN_URL),
+        ("ja", "日本語", JA_URL),
         ("tw", "繁體", TW_URL),
         ("cn", "简体", CN_URL),
     ]
@@ -1161,6 +1277,12 @@ def build_page(lang: str, rules: dict) -> str:
         # fallback dictionary rides along in the script — every key exists in cn.
         tdict = {"cn": D["cn"]}
         lock = '"cn"'
+    elif page_lang == "ja":
+        # Japanese page of its own: the served HTML is already Japanese (title,
+        # description, h1, body, banner, buttons, .ics labels). The script carries
+        # only the ja dictionary — every key exists in ja.
+        tdict = {"ja": D["ja"]}
+        lock = '"ja"'
     else:  # shared EN page
         tdict = {"en": D["en"]}
         lock = "null"
@@ -1201,6 +1323,7 @@ def build_page(lang: str, rules: dict) -> str:
 
 SITEMAP_ALTS = (
     f'    <xhtml:link rel="alternate" hreflang="en" href="{EN_URL}"/>\n'
+    f'    <xhtml:link rel="alternate" hreflang="ja" href="{JA_URL}"/>\n'
     f'    <xhtml:link rel="alternate" hreflang="zh-Hant" href="{TW_URL}"/>\n'
     f'    <xhtml:link rel="alternate" hreflang="zh-Hans" href="{CN_URL}"/>\n'
     f'    <xhtml:link rel="alternate" hreflang="x-default" href="{EN_URL}"/>\n'
@@ -1220,14 +1343,14 @@ def sitemap_block(loc: str) -> str:
 
 
 def update_sitemap(text: str) -> str:
-    # drop our two entries if a previous build added them, then re-insert after the last
+    # drop our three entries if a previous build added them, then re-insert after the last
     # /tools/ <url> block so the cluster stays in one place.
-    for loc in (EN_URL, TW_URL):
+    for loc in (EN_URL, TW_URL, JA_URL):
         text = re.sub(r"  <url>\n    <loc>" + re.escape(loc) + r"</loc>.*?  </url>\n\n?", "", text, flags=re.S)
     blocks = list(re.finditer(r"  <url>\n    <loc>https://koreatravelbible\.com/(?:tw/|ja/|es/)?tools/[^<]+</loc>.*?  </url>\n", text, flags=re.S))
     ins = blocks[-1].end() if blocks else len(text)
     return (text[:ins].rstrip("\n") + "\n\n" + sitemap_block(EN_URL) + "\n"
-            + sitemap_block(TW_URL) + "\n" + text[ins:].lstrip("\n"))
+            + sitemap_block(TW_URL) + "\n" + sitemap_block(JA_URL) + "\n" + text[ins:].lstrip("\n"))
 
 
 def main() -> int:
@@ -1238,7 +1361,7 @@ def main() -> int:
     rules = json.loads(RULES_PATH.read_text(encoding="utf-8"))
     # dictionary key sets must match across languages
     k_en = set(D["en"])
-    for l in ("tw", "cn"):
+    for l in ("tw", "cn", "ja"):
         miss = k_en - set(D[l])
         extra = set(D[l]) - k_en
         assert not miss and not extra, (l, miss, extra)
@@ -1247,6 +1370,7 @@ def main() -> int:
         ROOT / "tools/ktx-open/index.html": build_page("en", rules),
         ROOT / "tw/tools/ktx-open/index.html": build_page("tw", rules),
         ROOT / "cn/tools/ktx-open/index.html": build_page("cn", rules),
+        ROOT / "ja/tools/ktx-open/index.html": build_page("ja", rules),
     }
     sm_path = ROOT / "sitemap.xml"
     sm_old = sm_path.read_text(encoding="utf-8")
@@ -1266,7 +1390,7 @@ def main() -> int:
             sm_path.write_text(sm_new, encoding="utf-8")
 
     # title / description length guard (seo_check.py: 60 / 160)
-    for l in ("en", "tw", "cn"):
+    for l in ("en", "tw", "cn", "ja"):
         assert len(D[l]["metaTitle"]) <= 60, (l, len(D[l]["metaTitle"]), D[l]["metaTitle"])
         assert len(D[l]["metaDesc"]) <= 160, (l, len(D[l]["metaDesc"]), D[l]["metaDesc"])
 
