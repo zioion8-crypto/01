@@ -62,6 +62,7 @@ Disallow: /*?discount_code=
 
 Sitemap: https://koreatravelbible.com/sitemap.xml
 Sitemap: https://koreatravelbible.com/sitemap-pseo.xml
+Sitemap: https://koreatravelbible.com/sitemap-images.xml
 Sitemap: https://cn.koreatravelbible.com/sitemap.xml
 Sitemap: https://cn.koreatravelbible.com/sitemap-pseo.xml
 
