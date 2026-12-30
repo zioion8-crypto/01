@@ -137,6 +137,12 @@ function originCandidates(p) {
   // origin /cn/tools/map-bridge/ (script-free), so this host must serve it
   // instead of the shared English /tools/map-bridge/.
   if (p === '/tools/map-bridge/' || p === '/tools/map-bridge') return ['/cn/tools/map-bridge/'];
+  // 1310 (2026-12-30 evening): /tools/ktx-open/ is a static Simplified Chinese
+  // page of its own at origin /cn/tools/ktx-open/ — its <title>, description, h1
+  // and whole body are zh-CN in the served HTML. Serving the shared English file
+  // here left the page with an English title/h1/body (only <html lang> was
+  // rewritten), which is what the 18:00 QA caught (P2-CN-TOOLS-EN-TITLE).
+  if (p === '/tools/ktx-open/' || p === '/tools/ktx-open' || p === '/tools/ktx-open/index.html') return ['/cn/tools/ktx-open/'];
   // 819: root /cheat-sheet/ is English now; Chinese cheat sheet lives at /cn/cheat-sheet/.
   if (p === '/cheat-sheet/' || p === '/cheat-sheet') return ['/cn/cheat-sheet/'];
   if (isRootPath(p)) return [p, '/cn' + p];

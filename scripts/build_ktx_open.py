@@ -8,12 +8,14 @@ Single source of truth for every rule, date, notice link and time zone:
 This file carries only the page template and the en / tw / cn dictionaries.
 
 Outputs (all written by this script, never hand-edited):
-    tools/ktx-open/index.html      EN address. On cn.koreatravelbible.com the same
-                                   file switches itself to Simplified Chinese
-                                   (the 769 pattern used by the five existing
-                                   /tools/ pages that have a cn edition).
+    tools/ktx-open/index.html      EN address.
     tw/tools/ktx-open/index.html   zh-Hant address, language locked.
-    cn/tools/ktx-open/index.html   redirect stub to the cn host page (769).
+    cn/tools/ktx-open/index.html   zh-Hans address, language locked — the whole
+                                   page is Simplified Chinese in the served HTML
+                                   (title, description, h1, body, banner, buttons,
+                                   .ics labels), not an in-place JS swap over the
+                                   English file. The ktb-cn worker serves this
+                                   file at cn.koreatravelbible.com/tools/ktx-open/.
     sitemap.xml                    the two <loc> entries + hreflang cluster.
 
 Usage:  python3 scripts/build_ktx_open.py [--check]
@@ -129,6 +131,10 @@ D = {
         "icsRail": "KORAIL (online)",
         "dz": "Your time zone",
         "appName": "KTX Booking Open Time Calculator",
+        "brandAria": "Korea Travel Bible — home",
+        "brandAlt": "Seori — Korea Travel Bible",
+        "shareAria": "link",
+        "homeHref": "/",
         "featureList": [
             "KORAIL general booking opens 07:00 KST two months before the travel date",
             "The opening moment converted to your own time zone",
@@ -215,6 +221,10 @@ D = {
         "icsRail": "KORAIL（網路）",
         "dz": "你的時區",
         "appName": "KTX 車票開賣時間計算機",
+        "brandAria": "首爾攻略 — 首頁",
+        "brandAlt": "Seori — 首爾攻略",
+        "shareAria": "連結",
+        "homeHref": "/",
         "featureList": [
             "KORAIL 一般車票在出發前 2 個月 07:00（KST）開賣",
             "開賣時間換算成你自己的時區",
@@ -251,7 +261,7 @@ D = {
         "resTzK": "你的时区",
         "resDays": "还有 {n} 天",
         "resToday": "今天",
-        "resAlreadyP": "这一天的车票已于 {when}（韩国时间）开卖。请在 KORAIL 英文网站或 KORAIL+ App 订票。",
+        "resAlreadyP": "这一天的车票已于 {when}（韩国时间）开卖。请在 KORAIL 英文网站或 KORAIL+ 应用订票。",
         "resClamp": "{travel} 没有对应的“两个月前的同一天”——月底日期由 KORAIL 在两个月前那个月的最后一天开卖（{open}）。",
         "icsBtn": "加入 .ics 日历提醒",
         "icsSub": "日历文件 · 07:00 KST 前 10 分钟提醒",
@@ -289,9 +299,9 @@ D = {
         "faq4a": "不是。这是首尔攻略的免费工具，按 KORAIL 公布的规则计算。订票前请以 KORAIL 公告和订票页面为准。",
         "legal": "首尔攻略（Korea Travel Bible）· 独立页面，与 KORAIL 无关。时间按 KORAIL 公布的规则与下方链接的公告计算；以 KORAIL 官方页面为准。免登录、免账号——全部在你的浏览器里计算，不会上传任何数据。",
         "srcH": "出处",
-        "srcGuide": "KORAIL — Ticketing Guide：“You can buy tickets from 07:00 two months before your desired departure date.”",
-        "srcSeol": "KORAIL — 2027 Seollal Holiday Ticket Reservation Notice（2026-12-04）",
-        "srcPost": "KORAIL — Changes to Train Ticket Reservation Schedule（2026-12-19）",
+        "srcGuide": "KORAIL — 购票指南：“出发日期两个月前 07:00 起可购票。”",
+        "srcSeol": "KORAIL — 2027 年春节假期车票预售公告（2026-12-04）",
+        "srcPost": "KORAIL — 列车车票预售日程变更公告（2026-12-19）",
         "checked": "核对日 2026-12-30 KST",
         "lfPriv": "隐私政策", "lfTerms": "服务条款", "lfAbout": "关于本站", "lfContact": "联系我们",
         "navAria": "网站信息",
@@ -301,6 +311,10 @@ D = {
         "icsRail": "KORAIL（网上）",
         "dz": "你的时区",
         "appName": "KTX 车票开卖时间计算器",
+        "brandAria": "首尔攻略 — 首页",
+        "brandAlt": "Seori — 首尔攻略",
+        "shareAria": "链接",
+        "homeHref": "https://cn.koreatravelbible.com/",
         "featureList": [
             "KORAIL 普通车票在出发前 2 个月 07:00（KST）开卖",
             "开卖时间换算成你自己的时区",
@@ -381,10 +395,10 @@ BODY = r"""<body class="ds-page ds-tool">
 <a class="ds-skip" href="#calc">@@skip@@</a>
 <header>
   <div class="wrap">
-    <div class="ktb-brandrow"><a class="ktb-seori" href="/" aria-label="Korea Travel Bible — home"><img src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="54" height="54" decoding="async"></a><div class="kicker" data-t="kicker">@@kicker@@</div></div>
+    <div class="ktb-brandrow"><a class="ktb-seori" href="@@homeHref@@" aria-label="@@brandAria@@"><img src="/assets/seori-logo.png" alt="@@brandAlt@@" width="54" height="54" decoding="async"></a><div class="kicker" data-t="kicker">@@kicker@@</div></div>
     <h1 data-t="h1">@@h1@@</h1>
     <p class="sub" data-t="sub">@@sub@@</p>
-    <div class="langs" id="langs" role="group" aria-label="Interface language">
+    <div class="langs" id="langs" role="group" aria-label="@@langAria@@">
 @@LANGLINKS@@
     </div>
   </div>
@@ -425,7 +439,7 @@ BODY = r"""<body class="ds-page ds-tool">
       <p class="res-sub" id="icsSub" data-t="icsSub">@@icsSub@@</p>
       <button type="button" class="cta ghost" id="shareBtn"><span aria-hidden="true">🔗</span> <span data-t="shareBtn">@@shareBtn@@</span></button>
     </div>
-    <p class="copied" id="copied" hidden><span data-t="copied">@@copied@@</span><input id="shareUrl" readonly type="text" aria-label="link"></p>
+    <p class="copied" id="copied" hidden><span data-t="copied">@@copied@@</span><input id="shareUrl" readonly type="text" aria-label="@@shareAria@@"></p>
   </section>
 
   <section class="card res" id="excResult" hidden aria-live="polite">
@@ -447,7 +461,7 @@ BODY = r"""<body class="ds-page ds-tool">
       <button type="button" class="cta" id="excIcsBtn" hidden><span aria-hidden="true">📅</span> <span id="excIcsLbl"></span></button>
       <button type="button" class="cta ghost" id="excShareBtn"><span aria-hidden="true">🔗</span> <span data-t="shareBtn">@@shareBtn@@</span></button>
     </div>
-    <p class="copied" id="copied2" hidden><span data-t="copied">@@copied@@</span><input id="shareUrl2" readonly type="text" aria-label="link"></p>
+    <p class="copied" id="copied2" hidden><span data-t="copied">@@copied@@</span><input id="shareUrl2" readonly type="text" aria-label="@@shareAria@@"></p>
   </section>
 
   <section class="faq" id="faq" aria-labelledby="faqH">
@@ -460,7 +474,7 @@ BODY = r"""<body class="ds-page ds-tool">
 </main>
 
 <footer class="ds-foot">
-  <nav aria-label="Site information"><a href="/privacy.html" data-t="lfPriv">@@lfPriv@@</a> · <a href="/terms.html" data-t="lfTerms">@@lfTerms@@</a> · <a href="/about.html" data-t="lfAbout">@@lfAbout@@</a> · <a href="/contact.html" data-t="lfContact">@@lfContact@@</a></nav>
+  <nav aria-label="@@navAria@@"><a href="/privacy.html" data-t="lfPriv">@@lfPriv@@</a> · <a href="/terms.html" data-t="lfTerms">@@lfTerms@@</a> · <a href="/about.html" data-t="lfAbout">@@lfAbout@@</a> · <a href="/contact.html" data-t="lfContact">@@lfContact@@</a></nav>
   <p data-t="legal">@@legal@@</p>
   <p><b data-t="srcH">@@srcH@@</b>: <a href="https://www.korail.com/global/eng/passengerGuide/ticketTypes" target="_blank" rel="noopener" data-t="srcGuide">@@srcGuide@@</a> · <a href="https://www.korail.com/global/eng/siteInfo/notice/26981" target="_blank" rel="noopener" data-t="srcSeol">@@srcSeol@@</a> · <a href="https://www.korail.com/global/eng/siteInfo/notice/27181" target="_blank" rel="noopener" data-t="srcPost">@@srcPost@@</a></p>
   <p class="chk" data-t="checked">@@checked@@</p>
@@ -921,14 +935,21 @@ def esc(s: str) -> str:
 
 def head_for(lang: str, rules: dict) -> str:
     d = D[lang]
+    alts = [("en", EN_URL), ("zh-Hant", TW_URL), ("zh-Hans", CN_URL), ("x-default", EN_URL)]
     if lang == "en":
         canonical, ogimg, ogloc, htmllang = EN_URL, "ktb-og-en-1200x630.png", "en_US", 'lang="en"'
-        alts = [("en", EN_URL), ("zh-Hant", TW_URL), ("zh-Hans", CN_URL), ("x-default", EN_URL)]
-    else:
+        ogalts = ["zh_TW", "zh_CN"]
+    elif lang == "tw":
         canonical, ogimg, ogloc, htmllang = TW_URL, "ktb-og-tw-1200x630.png", "zh_TW", 'lang="zh-Hant" data-lang-lock="tw"'
-        alts = [("en", EN_URL), ("zh-Hant", TW_URL), ("zh-Hans", CN_URL), ("x-default", EN_URL)]
+        ogalts = ["en_US", "zh_CN"]
+    else:  # cn — a zh-Hans page of its own, canonical on the cn host
+        canonical, ogimg, ogloc, htmllang = CN_URL, "ktb-og-cn-1200x630.png", "zh_CN", 'lang="zh-CN" data-lang-lock="cn"'
+        ogalts = ["en_US", "zh_TW"]
     alt_html = "\n".join(
         f'<link rel="alternate" hreflang="{hl}" href="{href}">' for hl, href in alts
+    )
+    ogalt_html = "\n".join(
+        f'<meta property="og:locale:alternate" content="{a}">' for a in ogalts
     )
     inlang = {"en": ["en", "zh-Hant", "zh-Hans"], "tw": ["zh-Hant"], "cn": ["zh-Hans"]}[lang]
     app_ld = {
@@ -938,7 +959,7 @@ def head_for(lang: str, rules: dict) -> str:
         "url": canonical,
         "description": d["metaDesc"],
         "applicationCategory": "TravelApplication",
-        "operatingSystem": "Any (web browser)",
+        "operatingSystem": {"en": "Any (web browser)", "tw": "任何（網頁瀏覽器）", "cn": "任意（网页浏览器）"}[lang],
         "inLanguage": inlang,
         "isAccessibleForFree": True,
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
@@ -980,8 +1001,7 @@ def head_for(lang: str, rules: dict) -> str:
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="https://koreatravelbible.com/assets/og/{ogimg}">
 <meta property="og:locale" content="{ogloc}">
-<meta property="og:locale:alternate" content="zh_TW">
-<meta property="og:locale:alternate" content="zh_CN">
+{ogalt_html}
 <meta property="og:site_name" content="{esc(d['siteName'])}">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{esc(d['ogTitle'])}">
@@ -1011,8 +1031,15 @@ def build_page(lang: str, rules: dict) -> str:
     if page_lang == "tw":
         tdict = {"tw": D["tw"], "en": D["en"]}
         lock = '"tw"'
-    else:  # shared EN page — also carries the cn dictionary for the cn host
-        tdict = {"en": D["en"], "cn": D["cn"]}
+    elif page_lang == "cn":
+        # zh-Hans page of its own: the served HTML is already Chinese (title,
+        # description, h1, body, banner, buttons, .ics labels). The ktb-cn worker
+        # serves this file at cn.koreatravelbible.com/tools/ktx-open/. No English
+        # fallback dictionary rides along in the script — every key exists in cn.
+        tdict = {"cn": D["cn"]}
+        lock = '"cn"'
+    else:  # shared EN page
+        tdict = {"en": D["en"]}
         lock = "null"
     body = BODY
     d = D[lang]
@@ -1026,26 +1053,14 @@ def build_page(lang: str, rules: dict) -> str:
     t_js = json.dumps(tdict, ensure_ascii=False).replace("</", "<\\/")
     script = SCRIPT.replace("__RULES__", rules_js).replace("__T__", t_js).replace("__LOCK__", lock)
     body = body.replace("__SCRIPT__", script)
-    return head_for(lang, rules) + body
-
-
-def cn_stub() -> str:
-    d = D["cn"]
-    return (
-        '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">'
-        '<meta name="viewport" content="width=device-width,initial-scale=1">'
-        f'<title>{esc(d["metaTitle"])}</title>'
-        f'<meta name="description" content="{esc(d["metaDesc"])}">'
-        f'<meta property="og:title" content="{esc(d["ogTitle"])}">'
-        f'<meta property="og:description" content="{esc(d["ogDesc"])}">'
-        '<meta property="og:site_name" content="首尔攻略">'
-        f'<link rel="canonical" href="{CN_URL}">'
-        f'<meta http-equiv="refresh" content="0;url={CN_URL}">'
-        f'<script>location.replace("{CN_URL}"+location.search+location.hash);</script>'
-        f'<script defer src="/assets/ktb-analytics.js?v={V}"></script>'
-        '<meta name="twitter:card" content="summary_large_image"></head>'
-        f'<body><p><a href="{CN_URL}">首尔攻略（Korea Travel Bible）</a></p></body></html>\n'
-    )
+    page = head_for(lang, rules) + body
+    if page_lang == "cn":
+        # cn/ pages stay free of the ktb-lang-link helper (scripts/strip_lang_links.py:
+        # SCRIPT_FREE = cn/), so the language bar is plain static links. Keep the
+        # builder's output identical to what that pass leaves behind.
+        page = re.sub(r' data-lang="[a-z]+"', '', page)
+        page = page.replace(f'<script src="/assets/ktb-lang-link.js?v={V}" defer></script>\n', '')
+    return page
 
 
 SITEMAP_ALTS = (
@@ -1095,7 +1110,7 @@ def main() -> int:
     targets = {
         ROOT / "tools/ktx-open/index.html": build_page("en", rules),
         ROOT / "tw/tools/ktx-open/index.html": build_page("tw", rules),
-        ROOT / "cn/tools/ktx-open/index.html": cn_stub(),
+        ROOT / "cn/tools/ktx-open/index.html": build_page("cn", rules),
     }
     sm_path = ROOT / "sitemap.xml"
     sm_old = sm_path.read_text(encoding="utf-8")
