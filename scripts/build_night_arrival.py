@@ -9,6 +9,7 @@ English is written into the HTML so the page says something without JavaScript;
 the ja/tw/cn/es editions are swapped in by the page script from the same copy
 table, the way /tools/airport-transfer/ does it.
 """
+import datetime
 import json
 import os
 import sys
@@ -26,6 +27,17 @@ from night_arrival_text_ja_tw_cn_es import TEXT as OTHER  # noqa: E402
 T = {"en": EN["en"]}
 T.update(OTHER)
 LANGS = ["en", "ja", "tw", "cn", "es"]
+
+# date-derived browser cache stamp, same rule as the other tool generators
+# (ASSET_VER = <run date>a).  The daily rollover bumps older stamps to the day's.
+VER = datetime.date.today().strftime("%Y%m%d") + "a"
+# 816: the transit-fare banner reads window.KTB_TRANSIT_DATA; both appends were
+# made to the live pages by hand and are kept here so a rebuild does not drop them.
+TRANSIT_JS = ('<script>window.KTB_TRANSIT_DATA={"baseFare":1550,"climate1Day":5000,'
+              '"breakEvenRides":4,"asOf":"2026-12-25",'
+              '"source":"official fare notice (check before travel)"};</script>')
+TOOL_TOP_JS = '<script src="/assets/ktb-tool-top.js?v=%s" defer></script>' % VER
+ANALYTICS_JS = '<script defer src="/assets/ktb-analytics.js?v=%s"></script>' % VER
 
 STOP = {
     "en": {"mapo": "Mapo Station", "seoul": "Seoul Station", "euljiro": "Euljiro 1-ga",
@@ -238,6 +250,12 @@ def body_en():
     P.append('<div class="warn"><b style="display:block;margin-bottom:3px" data-k="myeongdong_h">%s</b>'
              '<span data-k="myeongdong_p">%s</span></div>'
              % (t["myeongdong_h"], t["myeongdong_p"]))
+    # a landing just past midnight belongs to the previous night's room; the
+    # written hold request sits next to the night bus guidance.
+    P.append('<div class="warn"><b style="display:block;margin-bottom:3px" data-k="midnight_h">%s</b>'
+             '<span data-k="midnight_p">%s</span></div>'
+             % (t["midnight_h"], t["midnight_p"]))
+    P.append('<div class="warn hold" data-k="hold_line">%s</div>' % t["hold_line"])
     P.append("</section>")
 
     # gap + affiliate CTA
@@ -355,6 +373,7 @@ table.mt tr.k-bus td:first-child b{color:var(--brand)}
 .route .rl b{font-weight:600;letter-spacing:.01em}
 .route .rs{font-size:.74rem;color:var(--ink2);margin-top:5px;border-top:1px dashed var(--line);padding-top:5px}
 .warn{background:var(--warnbg);border:1px solid #f0d3c2;border-radius:10px;padding:10px;font-size:.82rem;color:#6d2f10;margin:11px 0 0}
+.warn.hold{margin-top:7px;border-left:4px solid var(--warn);padding:8px 10px;background:#fdf7f2}
 .two-col{display:grid;gap:8px}
 .opt{border:1px solid var(--line);border-radius:11px;padding:10px 11px;background:#fffdfa}
 .opt h3{margin:0 0 4px}
@@ -710,8 +729,8 @@ def build_global():
 <meta property="og:locale:alternate" content="es_ES">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style>
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261217a">
-<meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v={VER}">
+<meta name="apple-mobile-web-app-title" content="Korea 109"><link rel="stylesheet" href="/assets/ktb-install.css?v={VER}"><meta name="twitter:card" content="summary_large_image"></head>
 <body>
 <div class="wrap">
 <div class="kicker" data-k="kick">{t["kick"]}</div>
@@ -727,19 +746,19 @@ def build_global():
 {body_en()}
 <footer data-k="foot">{t["foot"]}</footer>
 </div>
-<script src="/assets/ktb-pdf-track.js?v=20261217a"></script>
-<script src="/assets/ktb-pass-config.js?v=20261217a"></script>
-<script src="/assets/ktb-tool-pass-cta.js?v=20261217a"></script>
+<script src="/assets/ktb-pdf-track.js?v={VER}"></script>
+<script src="/assets/ktb-pass-config.js?v={VER}"></script>
+<script src="/assets/ktb-tool-pass-cta.js?v={VER}"></script>
 <script>{js}</script>
-<script src="/assets/ktb-tabbar.js?v=20261217a" defer></script>
-<script src="/assets/ktb-static-i18n.js?v=20261217a" defer></script>
+<script src="/assets/ktb-tabbar.js?v={VER}" defer></script>
+<script src="/assets/ktb-static-i18n.js?v={VER}" defer></script>
 <!-- 2026-12-15 (P0-1): this page keeps one address, so no link to it carries ?lang=
      any more (robots.txt disallows the query). The language the reader last read is
      remembered in this browser by assets/ktb-lang-link.js, and the tool reads it
      between ?lang= and navigator.language — so a reader who came from /ja/ still
      lands on Japanese, and a first visit still follows the browser. -->
-<script src="/assets/ktb-lang-link.js?v=20261217a" defer></script>
-<script src="/assets/ktb-install.js?v=20261226a" defer></script></body>
+<script src="/assets/ktb-lang-link.js?v={VER}" defer></script>
+<script src="/assets/ktb-install.js?v={VER}" defer></script>{TRANSIT_JS}{TOOL_TOP_JS}</body>
 </html>
 """
     path = os.path.join(ROOT, "tools", "night-arrival", "index.html")
@@ -833,6 +852,7 @@ td b{{color:var(--brand)}}
 ul{{margin:6px 0 0;padding-left:18px;font-size:.85rem}}
 li{{margin:5px 0}}
 .warn{{background:var(--warnbg);border:1px solid #f0d3c2;border-radius:10px;padding:10px;font-size:.82rem;color:#6d2f10;margin:10px 0 0}}
+.warn.hold{{margin-top:7px;border-left:4px solid var(--warn);padding:8px 10px}}
 .cta{{display:block;text-decoration:none;background:var(--brand);color:#fff;border-radius:10px;padding:11px 13px;margin:10px 0 0}}
 .cta b{{display:block;font-size:.95rem}}
 .cta span{{display:block;font-size:.75rem;opacity:.93;margin-top:3px}}
@@ -844,7 +864,7 @@ li{{margin:5px 0}}
 .rel a{{display:inline-block;margin:4px 10px 0 0;font-size:.82rem;color:var(--brand)}}
 footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 </style>
-<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
+<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v={VER}"><meta name="twitter:card" content="summary_large_image">{ANALYTICS_JS}</head>
 <body>
 <div class="wrap">
 <div class="kicker">{c["kick"]}</div>
@@ -900,6 +920,8 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 <p class="lead">机场官方发车表（2026 年 12 月 9 日核对）。买票在入境层 1 层售票处或自助机；N6701、N6703 也能用 T-money GO App 买。</p>
 {''.join(bus_html)}
 <div class="warn"><b>N6001 已经停运。</b>去首尔站的 N6001 在 2025 年 8 月 1 日并入 N6002，改走弘大和光化门，不再经过明洞。去明洞请坐 N6701 到乙支路入口（65 分钟）再走 10 分钟，或打车。</div>
+<div class="warn"><b>{c["midnight_h"]}</b><br>{c["midnight_p"]}</div>
+<div class="warn hold">{c["hold_line"]}</div>
 </div>
 
 <div class="panel">
@@ -966,7 +988,7 @@ footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 
 <footer>{c["foot"]}</footer>
 </div>
-<script src="/assets/ktb-install.js?v=20261226a" defer></script></body>
+<script src="/assets/ktb-install.js?v={VER}" defer></script></body>
 </html>
 """
     path = os.path.join(ROOT, "cn", "night-arrival", "index.html")

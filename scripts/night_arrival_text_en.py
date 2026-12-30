@@ -96,6 +96,9 @@ TEXT["en"] = {
     "bus_b4": "The Korean name of your stop is printed on the ticket. Show it to the driver if you are unsure the bus is yours.",
     "myeongdong_h": "N6001 no longer runs — and Myeongdong lost its night bus",
     "myeongdong_p": "N6001, the Seoul Station route, was merged into N6002 on 1 August 2025 and now passes Hongdae and Gwanghwamun instead of Myeongdong. For Myeongdong, take N6701 to Euljiro 1-ga (65 minutes) and walk about 10 minutes, or take a taxi. Anyone still quoting N6001 is quoting a bus that has not run since that summer.",
+    "midnight_h": "Landing after midnight? Book the night before",
+    "midnight_p": "To walk straight into your room after a landing just past midnight, book the night before you arrive: a 00:05 arrival on a Tuesday needs Monday night's check-in. Airport pickup and hotel shuttles are still booked for Tuesday, the day your flight lands.",
+    "hold_line": "Arriving late at night? Email or message your hotel before you fly and ask them to hold the room for your late arrival.",
 
     "gap_h": "The empty hours: no bus 02:10–03:40 at T1, 01:50–03:20 at T2",
     "gap_p": "At T1 the last bus before the gap is N6000 at 02:10 and the first one after it is N6000 at 03:40; at T2 the same route closes the gap, 01:50 to 03:20. Every other route stops earlier — 01:40 or 01:45 at T1, 01:20 or 01:25 at T2. That is the window where the taxi is the only vehicle leaving the airport.",
@@ -114,7 +117,7 @@ TEXT["en"] = {
     "chk2t": "Expect 40–60 minutes to the platform",
     "chk2b": "Immigration plus baggage on a 21:00–23:00 arrival; the airport's own guidance is 1–2 hours to the bus or train.",
     "chk3t": "Buy a T-money card in arrivals",
-    "chk3b": "₩3,000 at any convenience store, top up with cash. The all-stop train and the subway need it; the Express does not take it.",
+    "chk3b": "₩3,000–₩5,000 at any convenience store, top up with cash. The all-stop train and the subway need it; the Express does not take it.",
     "chk4t": "Know your night bus number",
     "chk4b": "N6701 for Seoul Station, Euljiro and DDP; N6002 for Hongdae, Gwanghwamun and Cheongnyangni; N6703 for COEX, Jamsil and Gangbyeon; N6000 for Gangnam.",
     "chk5t": "Keep some cash for the taxi",
