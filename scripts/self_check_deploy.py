@@ -146,6 +146,13 @@ for _lf in ["en/alerts/index.html", "ja/alerts/index.html", "tw/alerts/index.htm
             "cn/alerts/index.html", "es/alerts/index.html"]:
     _lt2 = _html_text((ROOT/_lf).read_text())
     _alert_srcs.append((_lf, _lt2)); _air_docs.append((_lf, _lt2))
+# P1-ALERTS-TIME-LITERAL (2026-12-31): a copy placeholder ({time}, {en_day} …) left
+# unfilled in the visible text means the daily copy used a STAMP placeholder the
+# renderer never filled (34a90614 shipped {time} on all five /alerts/ pages).
+for _lf in ["en/alerts/index.html", "ja/alerts/index.html", "tw/alerts/index.html",
+            "cn/alerts/index.html", "es/alerts/index.html"]:
+    _ph = sorted(set(re.findall(r"\{[a-z_]+\}", _html_text((ROOT/_lf).read_text()))))
+    check(_lf + " no unfilled copy placeholder", not _ph, ",".join(_ph[:5]))
 for _hf in ["index.html", "en/index.html", "ja/index.html", "tw/index.html",
             "cn/index.html", "es/index.html"]:
     _ht = (ROOT/_hf).read_text()

@@ -4088,22 +4088,30 @@ GA4 = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQW
 
 
 
+_PLACEHOLDER_RE = re.compile(r'\{([a-z_]+)\}')
+
+
+def fill(s):
+    """A date in the copy is a placeholder ({en_day}, {cjk_day}, {time} …), never typed
+    in by hand, so changing the check date changes the headline with it.
+
+    Only names in STAMP are substituted; any other brace is left as written, so
+    JSON-LD, CSS and script text are never touched."""
+    if '{' not in s:
+        return s
+    return _PLACEHOLDER_RE.sub(
+        lambda m: str(STAMP[m.group(1)]) if m.group(1) in STAMP else m.group(0), s)
+
+
 def esc(s):
+    s = fill(s)
     return (s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
              .replace('"', '&quot;'))
 
 
 def plain(s):
     """Copy carries <b> in a few places; keep it, escape only quotes."""
-    return s.replace('"', '&quot;')
-
-
-def fill(s):
-    """A date in the copy is a placeholder ({en_day}, {cjk_day}, {time} …), never typed
-    in by hand, so changing the check date changes the headline with it."""
-    if '{' not in s:
-        return s
-    return s.format(**STAMP)
+    return fill(s).replace('"', '&quot;')
 
 
 def build_page(lang):
@@ -4553,6 +4561,13 @@ def check(lang, html):
                 'partner_id', 'aid=143459', 'ktbweek20'):
         if bad in html.lower():
             errs.append(f'{lang}: affiliate reference "{bad}" on a crisis page')
+    # P1-ALERTS-TIME-LITERAL (2026-12-31): a copy placeholder left unfilled in the
+    # rendered HTML ({time}, {en_day}, …) is a shipped defect, not copy. 34a90614
+    # put {time} in body fields and the build wrote the literal on all five pages.
+    leftover = sorted(set('{' + n + '}' for n in _PLACEHOLDER_RE.findall(html)))
+    if leftover:
+        errs.append(f'{lang}: unfilled copy placeholder(s) in the HTML: '
+                    + ', '.join(leftover[:5]))
     return errs
 
 
