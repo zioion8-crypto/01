@@ -3,7 +3,8 @@
     "id": "ktx-open-rules",
     "title": "KORAIL (KTX) booking-open rules for /tools/ktx-open/",
     "checkedAt": "2026-12-30",
-    "note": "Single source of truth for the KTX booking-open calculator (1300, 2026-12-30). scripts/build_ktx_open.py reads this file and embeds it into tools/ktx-open/index.html and tw/tools/ktx-open/index.html — never hardcode a rule or a date in the page. Edit here, rerun the builder, commit. Only what KORAIL has officially published goes in; an unannounced date stays a notice link, never an estimate."
+    "note": "Single source of truth for the KTX booking-open calculator (1300, 2026-12-30). scripts/build_ktx_open.py reads this file and embeds it into tools/ktx-open/index.html, tw/tools/ktx-open/index.html and cn/tools/ktx-open/index.html — never hardcode a rule or a date in the page. Edit here, rerun the builder, commit. Only what KORAIL has officially published goes in; an unannounced date stays a notice link, never an estimate. 2026-12-30 evening: KORAIL published the 2027 Seollal ticket sale notices (korail.com 27267 notice / 27266 timetable, smart.letskorail.com 1936 / 1935) — general sale Jan 11–13, 2027, 07:00–13:00 KST by line; no English edition yet, so urlEn stays null and links fall back to urlKo.",
+    "checkedAtKst": "2026-12-30 20:50 KST"
   },
   "general": {
     "advanceMonths": 2,
@@ -28,13 +29,72 @@
       "to": "2027-02-09",
       "saleMonth": "2027-01",
       "notice": {
-        "date": "2026-12-04",
+        "date": "2026-12-30",
         "titleEn": "2027 Seollal Holiday Ticket Reservation Notice",
-        "urlEn": "https://www.korail.com/global/eng/siteInfo/notice/26981",
-        "urlKo": "https://www.korail.com/ticket/guest/notice"
+        "urlEn": null,
+        "urlKo": "https://www.korail.com/ticket/guest/notice/27267",
+        "urlScheduleKo": "https://www.korail.com/ticket/guest/notice/27266",
+        "urlNoticeListEn": "https://www.korail.com/global/eng/siteInfo/notice"
       },
       "contact": "+82-1599-7777",
-      "eligibleNote": "All trains operating from Friday, February 5 to Tuesday, February 9, 2027"
+      "eligibleNote": "All trains operating from Friday, February 5 to Tuesday, February 9, 2027",
+      "sale": {
+        "window": {
+          "from": "2027-01-11",
+          "to": "2027-01-13",
+          "openKst": "07:00",
+          "closeKst": "13:00"
+        },
+        "days": [
+          {
+            "date": "2027-01-11",
+            "openKst": "07:00",
+            "closeKst": "13:00",
+            "routes": {
+              "en": "KTX Honam · Jeolla · Jungang · Gangneung · Jungbunaeryuk lines",
+              "tw": "KTX 湖南線、全羅線、中央線、江陵線、中部內陸線",
+              "cn": "KTX 湖南线、全罗线、中央线、江陵线、中部内陆线"
+            }
+          },
+          {
+            "date": "2027-01-12",
+            "openKst": "07:00",
+            "closeKst": "13:00",
+            "routes": {
+              "en": "KTX Gyeongbu · Gyeongjeon · Donghae lines",
+              "tw": "KTX 京釜線、慶全線、東海線",
+              "cn": "KTX 京釜线、庆全线、东海线"
+            }
+          },
+          {
+            "date": "2027-01-13",
+            "openKst": "07:00",
+            "closeKst": "13:00",
+            "routes": {
+              "en": "ITX-Saemaeul · ITX-Maum · ITX-Cheongchun · Mugunghwa-ho — all other routes",
+              "tw": "ITX-Saemaeul、ITX-Maum、ITX-Cheongchun、無窮花號等所有路線",
+              "cn": "ITX-Saemaeul、ITX-Maum、ITX-Cheongchun、无穷花号等所有线路"
+            }
+          }
+        ],
+        "payment": {
+          "from": "2027-01-14",
+          "to": "2027-01-17"
+        },
+        "leftover": {
+          "date": "2027-01-13",
+          "timeKst": "15:00"
+        },
+        "priority": {
+          "from": "2027-01-07",
+          "to": "2027-01-08",
+          "openKst": "09:00",
+          "closeKst": "15:00"
+        },
+        "maxTickets": 12,
+        "maxPerBooking": 6,
+        "membershipRequired": true
+      }
     },
     {
       "id": "after-2027-02-19",
@@ -51,15 +111,85 @@
     }
   ],
   "timezones": [
-    { "id": "Asia/Seoul", "city": { "en": "Seoul", "tw": "首爾", "cn": "首尔" } },
-    { "id": "Asia/Taipei", "city": { "en": "Taipei", "tw": "台北", "cn": "台北" } },
-    { "id": "Asia/Shanghai", "city": { "en": "Beijing", "tw": "北京", "cn": "北京" } },
-    { "id": "Asia/Singapore", "city": { "en": "Singapore", "tw": "新加坡", "cn": "新加坡" } },
-    { "id": "Asia/Tokyo", "city": { "en": "Tokyo", "tw": "東京", "cn": "东京" } },
-    { "id": "Asia/Bangkok", "city": { "en": "Bangkok", "tw": "曼谷", "cn": "曼谷" } },
-    { "id": "Europe/London", "city": { "en": "London", "tw": "倫敦", "cn": "伦敦" } },
-    { "id": "America/New_York", "city": { "en": "New York", "tw": "紐約", "cn": "纽约" } },
-    { "id": "America/Los_Angeles", "city": { "en": "Los Angeles", "tw": "洛杉磯", "cn": "洛杉矶" } },
-    { "id": "Australia/Sydney", "city": { "en": "Sydney", "tw": "雪梨", "cn": "悉尼" } }
+    {
+      "id": "Asia/Seoul",
+      "city": {
+        "en": "Seoul",
+        "tw": "首爾",
+        "cn": "首尔"
+      }
+    },
+    {
+      "id": "Asia/Taipei",
+      "city": {
+        "en": "Taipei",
+        "tw": "台北",
+        "cn": "台北"
+      }
+    },
+    {
+      "id": "Asia/Shanghai",
+      "city": {
+        "en": "Beijing",
+        "tw": "北京",
+        "cn": "北京"
+      }
+    },
+    {
+      "id": "Asia/Singapore",
+      "city": {
+        "en": "Singapore",
+        "tw": "新加坡",
+        "cn": "新加坡"
+      }
+    },
+    {
+      "id": "Asia/Tokyo",
+      "city": {
+        "en": "Tokyo",
+        "tw": "東京",
+        "cn": "东京"
+      }
+    },
+    {
+      "id": "Asia/Bangkok",
+      "city": {
+        "en": "Bangkok",
+        "tw": "曼谷",
+        "cn": "曼谷"
+      }
+    },
+    {
+      "id": "Europe/London",
+      "city": {
+        "en": "London",
+        "tw": "倫敦",
+        "cn": "伦敦"
+      }
+    },
+    {
+      "id": "America/New_York",
+      "city": {
+        "en": "New York",
+        "tw": "紐約",
+        "cn": "纽约"
+      }
+    },
+    {
+      "id": "America/Los_Angeles",
+      "city": {
+        "en": "Los Angeles",
+        "tw": "洛杉磯",
+        "cn": "洛杉矶"
+      }
+    },
+    {
+      "id": "Australia/Sydney",
+      "city": {
+        "en": "Sydney",
+        "tw": "雪梨",
+        "cn": "悉尼"
+      }
+    }
   ]
 }

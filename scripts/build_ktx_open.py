@@ -67,8 +67,11 @@ D = {
         "peakKicker": "Seollal peak · Feb 5–9, 2027",
         "peakTitle": "Train tickets sell out fast this week — have a plan B",
         "peakBody": "Korea's Lunar New Year (Seollal) is the busiest train week of the year. KTX seats for Feb 5–9 sell out within minutes, so if your date is in this window, line up a backup now: a domestic flight or an express bus, or ride on Feb 4 or Feb 10 instead.",
-        "peakFoot": "KORAIL sells these five days in a separate January 2027 sale; the exact day is not announced yet —",
-        "peakLink": "KORAIL notice (2026-12-04)",
+        "peakFootTpl": "Seollal sale: general booking {range}, {open}–{close} KST, by line —",
+        "peakLocalTpl": "Your time zone ({city}): {start} – {end}",
+        "seolRangeTpl": "{a}–{b}, {year}",
+        "seolLocalLbl": "Your time zone: ",
+        "peakLink": "KORAIL notice (2026-12-30, Korean)",
         "calcH": "Your date",
         "dateLabel": "Travel date",
         "dateHint": "The day you want to ride the train.",
@@ -90,10 +93,14 @@ D = {
         "shareTpl": "KTX tickets for {travel} open {open} at 07:00 KST → {url}",
         "shareExcTpl": "KTX tickets for {travel}: {big} → {url}",
         "seolK": "Seollal holiday sale · Feb 5–9, 2027",
-        "seolBig": "Separate sale in January 2027",
-        "seolBody": "Every train running Feb 5–9, 2027 goes on sale in KORAIL's Seollal sale in January 2027. The exact day and hour have not been announced yet, so the usual two-month date does not apply to these five days. An empty search does not mean sold out.",
-        "seolNotice": "KORAIL notice (2026-12-04)",
-        "seolContact": "Railway customer service +82-1599-7777",
+        "seolBigTpl": "General sale {range} · {open}–{close} KST",
+        "seolBody": "Every train running Feb 5–9, 2027 is sold in KORAIL's Seollal sale, and each line opens on one of three days (below). KORAIL membership is required and station counters do not sell Seollal tickets. A search that shows no trains before your sale day does not mean sold out.",
+        "seolPayTpl": "Payment: {from} 00:00 – {to} 24:00 KST (KORAIL+ app or website).",
+        "seolLeftoverTpl": "Leftover seats: from {when} KST (app, website and station counters).",
+        "seolPriorityTpl": "Priority pre-sale (disabled, senior, pregnant and veteran passengers): {range}, {open}–{close} KST (pregnant passengers online only).",
+        "seolLimitTpl": "Up to {n} tickets per person ({m} per booking).",
+        "seolNotice": "KORAIL notice (2026-12-30, Korean)",
+        "seolContact": "KORAIL customer service 1588-7788 · +82-1599-7777",
         "altH": "Have a plan B for this week",
         "altBody": "Seats on these five days sell out fast. In parallel, check a domestic flight (e.g. Seoul–Busan, Seoul–Jeju) and express buses — they run on their own schedules, not KORAIL's sale calendar. Or ride on Feb 4 or Feb 10: those dates follow the normal two-month rule.",
         "postK": "Booking date postponed · rides from Feb 19, 2027",
@@ -114,13 +121,14 @@ D = {
         "faq2q": "What time is 07:00 KST where I live?",
         "faq2a": "Korea is UTC+9 all year, with no daylight saving. 07:00 KST is 06:00 in Taipei, Beijing, Hong Kong and Singapore, 07:00 in Tokyo and 05:00 in Bangkok. In Europe and the Americas it is the evening before: 22:00 in London (winter), 17:00 in New York and 14:00 in Los Angeles. Sydney is 09:00 the same day in summer.",
         "faq3q": "Do Seollal (Lunar New Year) tickets follow the same rule?",
-        "faq3a": "No. Every train running from February 5 to February 9, 2027 is sold in KORAIL's separate Seollal sale in January 2027 — the exact date is not announced yet. Trains on or after February 19, 2027 have a postponed opening date (KORAIL notice, 18 December 2026). Trains from February 10 to 18 follow the normal two-month rule.",
+        "faq3a": "No. Every train running from February 5 to February 9, 2027 is sold in KORAIL's Seollal sale: general booking opens 07:00–13:00 KST on January 11 (KTX Honam, Jeolla, Jungang, Gangneung, Jungbunaeryuk lines), January 12 (KTX Gyeongbu, Gyeongjeon, Donghae lines) and January 13 (ITX-Saemaeul, ITX-Maum, ITX-Cheongchun and Mugunghwa-ho, all routes). Pay by January 17; leftover seats go on sale from January 13, 15:00 KST. Trains on or after February 19, 2027 have a postponed opening date (KORAIL notice, 18 December 2026). Trains from February 10 to 18 follow the normal two-month rule.",
         "faq4q": "Is this calculator official?",
         "faq4a": "No. It is a free tool from Korea Travel Bible that applies KORAIL's published rule. Check the KORAIL notice and the booking page before you book — they are the final word.",
         "legal": "Korea Travel Bible · independent page, not affiliated with KORAIL. Times are calculated from KORAIL's published rule and the notices linked below; KORAIL's own page is the final word. No login, no account — everything is computed in your browser and nothing is uploaded.",
         "srcH": "Sources",
         "srcGuide": "KORAIL — Ticketing Guide: “You can buy tickets from 07:00 two months before your desired departure date.”",
-        "srcSeol": "KORAIL — 2027 Seollal Holiday Ticket Reservation Notice (2026-12-04)",
+        "srcSeol": "KORAIL — 2027 Seollal Holiday Ticket Reservation Notice (2026-12-30, Korean)",
+        "srcSeolSched": "KORAIL — 2027 Seollal Ticket Sale Timetable (2026-12-30, Korean)",
         "srcPost": "KORAIL — Changes to Train Ticket Reservation Schedule (2026-12-19)",
         "checked": "Checked 2026-12-30 KST",
         "lfPriv": "Privacy Policy", "lfTerms": "Terms", "lfAbout": "About", "lfContact": "Contact",
@@ -140,7 +148,7 @@ D = {
             "The opening moment converted to your own time zone",
             "Month-end dates open on the last day of the earlier month",
             ".ics calendar reminder 10 minutes before (no account, no server)",
-            "Seollal 2027 (Feb 5–9) and the postponed Feb 19+ schedule flagged from KORAIL notices"
+            "Seollal 2027 (Feb 5–9): general sale Jan 11–13, 2027, 07:00–13:00 KST by line (2026-12-30 notice); postponed Feb 19+ flagged"
         ],
     },
     "tw": {
@@ -157,8 +165,11 @@ D = {
         "peakKicker": "春節尖峰 · 2027年2月5–9日",
         "peakTitle": "這週車票很快就賣完 — 先準備 B 計畫",
         "peakBody": "韓國農曆新年（春節）是一年中最擠的火車週。2 月 5–9 日的 KTX 車票幾分鐘內就賣完，如果你的日期落在這段期間，請現在就準備備案：國內線航班或高速巴士，或改在 2 月 4 日、2 月 10 日搭車。",
-        "peakFoot": "這五天由 KORAIL 在 2027 年 1 月另外特別販售，確切日期還沒公布 —",
-        "peakLink": "KORAIL 公告（2026-12-04）",
+        "peakFootTpl": "春節特別販售：一般預售 {range}、{open}–{close} KST，依路線分三天 —",
+        "peakLocalTpl": "你的時區（{city}）：{start} – {end}",
+        "seolRangeTpl": "{year}年{a}–{b}",
+        "seolLocalLbl": "你的時區：",
+        "peakLink": "KORAIL 公告（2026-12-30，韓文原文）",
         "calcH": "你的日期",
         "dateLabel": "搭車日期",
         "dateHint": "你想搭火車的那一天。",
@@ -180,10 +191,14 @@ D = {
         "shareTpl": "KTX {travel} 的車票在 {open} 07:00（KST）開賣 → {url}",
         "shareExcTpl": "KTX {travel} 的車票：{big} → {url}",
         "seolK": "春節特別販售 · 2027年2月5–9日",
-        "seolBig": "2027 年 1 月另行開賣",
-        "seolBody": "2027 年 2 月 5 日至 9 日行駛的所有列車，在 KORAIL 2027 年 1 月的春節特別販售中另行開賣。確切日期與時間尚未公布，所以這五天不適用一般的「兩個月前」規則。查不到列車不代表賣完。",
-        "seolNotice": "KORAIL 公告（2026-12-04）",
-        "seolContact": "鐵道客服 +82-1599-7777",
+        "seolBigTpl": "一般預售 {range} · {open}–{close} KST",
+        "seolBody": "2027 年 2 月 5 日至 9 日行駛的所有列車都在 KORAIL 春節特別販售中開賣，依路線分三天預售（見下方）。需加入 KORAIL 會員，車站窗口不販售春節車票。在預售日之前查不到列車，不代表賣完。",
+        "seolPayTpl": "付款期間：{from} 00:00 – {to} 24:00 KST（KORAIL+ App 或官網）。",
+        "seolLeftoverTpl": "剩餘座位：{when} KST 起於 App、官網及車站窗口發售。",
+        "seolPriorityTpl": "優先預售（身心障礙者、敬老、孕婦、國家有功者）：{range}，{open}–{close} KST（孕婦僅限線上預購）。",
+        "seolLimitTpl": "每人最多 {n} 張（每次預訂 {m} 張以內）。",
+        "seolNotice": "KORAIL 公告（2026-12-30，韓文原文）",
+        "seolContact": "鐵道客服 1588-7788 · +82-1599-7777",
         "altH": "這週要有 B 計畫",
         "altBody": "這五天的座位很快就賣完。可以同時查國內線航班（例如首爾–釜山、首爾–濟州）和高速巴士——它們有自己的時刻與售票，不跟 KORAIL 的開賣行事曆走。或改在 2 月 4 日、2 月 10 日搭車：那兩天照一般的兩個月規則。",
         "postK": "開賣日延後 · 2027年2月19日以後的列車",
@@ -204,13 +219,14 @@ D = {
         "faq2q": "07:00 KST 是我這邊幾點？",
         "faq2a": "韓國全年固定 UTC+9，沒有日光節約時間。07:00 KST 等於台北、北京、香港、新加坡的 06:00，東京 07:00，曼谷 05:00；歐洲與美洲是前一天晚上：倫敦（冬季）22:00、紐約 17:00、洛杉磯 14:00；雪梨（夏季）是當天 09:00。",
         "faq3q": "春節（農曆新年）車票也照這個規則嗎？",
-        "faq3a": "不是。2027 年 2 月 5 日至 9 日行駛的所有列車，在 2027 年 1 月的 KORAIL 春節特別販售中另行開賣，確切日期尚未公布。2027 年 2 月 19 日以後的列車開賣日已延後（KORAIL 2026 年 12 月 18 日公告）。2 月 10 日至 18 日則照一般兩個月規則。",
+        "faq3a": "不是。2027 年 2 月 5 日至 9 日行駛的所有列車在 KORAIL 春節特別販售中開賣：一般預售於 1 月 11 日（KTX 湖南線、全羅線、中央線、江陵線、中部內陸線）、1 月 12 日（KTX 京釜線、慶全線、東海線）、1 月 13 日（ITX-Saemaeul、ITX-Maum、ITX-Cheongchun、無窮花號等所有路線）每日 07:00–13:00 KST 開賣。付款至 1 月 17 日；剩餘座位 1 月 13 日 15:00 KST 起發售。2027 年 2 月 19 日以後的列車開賣日已延後（KORAIL 2026 年 12 月 18 日公告）。2 月 10 日至 18 日則照一般兩個月規則。",
         "faq4q": "這個計算機是官方的嗎？",
         "faq4a": "不是。這是首爾攻略的免費工具，依 KORAIL 公布的規則計算。訂票前請以 KORAIL 公告與訂票頁面為準。",
         "legal": "首爾攻略（Korea Travel Bible）· 獨立頁面，與 KORAIL 無關。時間依 KORAIL 公布的規則與下方連結的公告計算；以 KORAIL 官方頁面為準。免登入、免帳號——全部在你的瀏覽器裡計算，不會上傳任何資料。",
         "srcH": "出處",
         "srcGuide": "KORAIL — Ticketing Guide：「You can buy tickets from 07:00 two months before your desired departure date.」",
-        "srcSeol": "KORAIL — 2027 Seollal Holiday Ticket Reservation Notice（2026-12-04）",
+        "srcSeol": "KORAIL — 2027 年春節假期車票預售公告（2026-12-30，韓文原文）",
+        "srcSeolSched": "KORAIL — 2027 年春節車票預售日程表（2026-12-30，韓文原文）",
         "srcPost": "KORAIL — Changes to Train Ticket Reservation Schedule（2026-12-19）",
         "checked": "核對日 2026-12-30 KST",
         "lfPriv": "隱私政策", "lfTerms": "服務條款", "lfAbout": "關於本站", "lfContact": "聯絡我們",
@@ -230,7 +246,7 @@ D = {
             "開賣時間換算成你自己的時區",
             "月底日期在兩個月前那個月的最後一天開賣",
             ".ics 行事曆提醒（開賣前 10 分鐘，免帳號、免伺服器）",
-            "2027 春節（2月5–9日）與 2 月 19 日以後延後開賣，依 KORAIL 公告標示"
+            "2027 春節（2月5–9日）：一般預售 1月11–13日 07:00–13:00 KST，依路線分三天（KORAIL 2026-12-30 公告）"
         ],
     },
     "cn": {
@@ -247,8 +263,11 @@ D = {
         "peakKicker": "春节高峰 · 2027年2月5–9日",
         "peakTitle": "这一周车票很快卖完 — 先准备好 B 计划",
         "peakBody": "韩国农历新年（春节）是一年中最挤的火车周。2 月 5–9 日的 KTX 车票几分钟内就会卖完，如果你的日期正好在这段期间，请现在就准备备选：国内航班或高速巴士，或改在 2 月 4 日、2 月 10 日坐车。",
-        "peakFoot": "这五天由 KORAIL 在 2027 年 1 月另外特别预售，确切日期还没公布 —",
-        "peakLink": "KORAIL 公告（2026-12-04）",
+        "peakFootTpl": "春节特别预售：普通预售 {range}、{open}–{close} KST，按线路分三天 —",
+        "peakLocalTpl": "你的时区（{city}）：{start} – {end}",
+        "seolRangeTpl": "{year}年{a}–{b}",
+        "seolLocalLbl": "你的时区：",
+        "peakLink": "KORAIL 公告（2026-12-30，韩文原文）",
         "calcH": "你的日期",
         "dateLabel": "乘车日期",
         "dateHint": "你想坐火车的那一天。",
@@ -270,10 +289,14 @@ D = {
         "shareTpl": "KTX {travel} 的车票在 {open} 07:00（KST）开卖 → {url}",
         "shareExcTpl": "KTX {travel} 的车票：{big} → {url}",
         "seolK": "春节特别预售 · 2027年2月5–9日",
-        "seolBig": "2027 年 1 月另行开卖",
-        "seolBody": "2027 年 2 月 5 日至 9 日运行的所有列车，在 KORAIL 2027 年 1 月的春节特别预售中另行开卖。确切日期和时间尚未公布，所以这五天不适用普通的“两个月前”规则。查不到列车不代表卖完。",
-        "seolNotice": "KORAIL 公告（2026-12-04）",
-        "seolContact": "铁道客服 +82-1599-7777",
+        "seolBigTpl": "普通预售 {range} · {open}–{close} KST",
+        "seolBody": "2027 年 2 月 5 日至 9 日运行的所有列车都在 KORAIL 春节特别预售中开卖，按线路分三天预售（见下方）。需加入 KORAIL 会员，车站窗口不发售春节车票。在预售日之前查不到列车，不代表卖完。",
+        "seolPayTpl": "付款时间：{from} 00:00 – {to} 24:00 KST（KORAIL+ 应用或官网）。",
+        "seolLeftoverTpl": "剩余座位：{when} KST 起在应用、官网及车站窗口发售。",
+        "seolPriorityTpl": "优先预售（残疾人、老年人、孕妇、国家有功者）：{range}，{open}–{close} KST（孕妇仅限线上预售）。",
+        "seolLimitTpl": "每人最多 {n} 张（每次预订 {m} 张以内）。",
+        "seolNotice": "KORAIL 公告（2026-12-30，韩文原文）",
+        "seolContact": "铁道客服 1588-7788 · +82-1599-7777",
         "altH": "这一周要有 B 计划",
         "altBody": "这五天的座位很快卖完。可以同时查国内航班（例如首尔–釜山、首尔–济州）和高速巴士——它们有自己的时刻与售票，不跟 KORAIL 的开卖日历走。或改在 2 月 4 日、2 月 10 日坐车：那两天按普通的两个月规则。",
         "postK": "开卖日推迟 · 2027年2月19日以后的列车",
@@ -294,13 +317,14 @@ D = {
         "faq2q": "07:00 KST 是我这边几点？",
         "faq2a": "韩国全年固定 UTC+9，没有夏令时。07:00 KST 等于台北、北京、香港、新加坡的 06:00，东京 07:00，曼谷 05:00；欧洲与美洲是前一天晚上：伦敦（冬季）22:00、纽约 17:00、洛杉矶 14:00；悉尼（夏季）是当天 09:00。",
         "faq3q": "春节（农历新年）车票也按这个规则吗？",
-        "faq3a": "不是。2027 年 2 月 5 日至 9 日运行的所有列车，在 2027 年 1 月的 KORAIL 春节特别预售中另行开卖，确切日期尚未公布。2027 年 2 月 19 日以后运行的列车开卖日已推迟（KORAIL 2026 年 12 月 18 日公告）。2 月 10 日至 18 日按普通两个月规则。",
+        "faq3a": "不是。2027 年 2 月 5 日至 9 日运行的所有列车在 KORAIL 春节特别预售中开卖：普通预售于 1 月 11 日（KTX 湖南线、全罗线、中央线、江陵线、中部内陆线）、1 月 12 日（KTX 京釜线、庆全线、东海线）、1 月 13 日（ITX-Saemaeul、ITX-Maum、ITX-Cheongchun、无穷花号等所有线路）每日 07:00–13:00 KST 开卖。付款至 1 月 17 日；剩余座位 1 月 13 日 15:00 KST 起发售。2027 年 2 月 19 日以后运行的列车开卖日已推迟（KORAIL 2026 年 12 月 18 日公告）。2 月 10 日至 18 日按普通两个月规则。",
         "faq4q": "这个计算器是官方的吗？",
         "faq4a": "不是。这是首尔攻略的免费工具，按 KORAIL 公布的规则计算。订票前请以 KORAIL 公告和订票页面为准。",
         "legal": "首尔攻略（Korea Travel Bible）· 独立页面，与 KORAIL 无关。时间按 KORAIL 公布的规则与下方链接的公告计算；以 KORAIL 官方页面为准。免登录、免账号——全部在你的浏览器里计算，不会上传任何数据。",
         "srcH": "出处",
         "srcGuide": "KORAIL — 购票指南：“出发日期两个月前 07:00 起可购票。”",
-        "srcSeol": "KORAIL — 2027 年春节假期车票预售公告（2026-12-04）",
+        "srcSeol": "KORAIL — 2027 年春节假期车票预售公告（2026-12-30，韩文原文）",
+        "srcSeolSched": "KORAIL — 2027 年春节车票预售日程表（2026-12-30，韩文原文）",
         "srcPost": "KORAIL — 列车车票预售日程变更公告（2026-12-19）",
         "checked": "核对日 2026-12-30 KST",
         "lfPriv": "隐私政策", "lfTerms": "服务条款", "lfAbout": "关于本站", "lfContact": "联系我们",
@@ -320,7 +344,7 @@ D = {
             "开卖时间换算成你自己的时区",
             "月底日期在两个月前那个月的最后一天开卖",
             ".ics 日历提醒（开卖前 10 分钟，免账号、免服务器）",
-            "2027 春节（2月5–9日）与 2 月 19 日以后推迟开卖，按 KORAIL 公告标示"
+            "2027 春节（2月5–9日）：普通预售 1月11–13日 07:00–13:00 KST，按线路分三天（KORAIL 2026-12-30 公告）"
         ],
     },
 }
@@ -378,6 +402,14 @@ body.ds-tool .cta.ghost{background:#fff;border-color:var(--ds-coral,#f0643c);col
 .alt{margin:12px 0 0;padding:11px 12px;border-radius:12px;background:#fff7f2;border:1px solid #ffd9c9}
 .alt-h{margin:0 0 4px;font-size:13.5px;font-weight:800;color:var(--ds-ink,#2b2320)}
 .alt-b{margin:0;font-size:13px;line-height:1.5;color:#473a30}
+.sale-days{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.sale-days li{padding:9px 11px;border-radius:11px;border:1px solid #f3d9c9;background:#fffaf6}
+.sd-date{display:block;font-size:13.5px;font-weight:800;line-height:1.35;color:var(--ds-ink,#2b2320)}
+.sd-kst{display:inline-block;margin-top:1px;font-size:12.5px;font-weight:800;color:var(--ds-coral-deep,#d93b28)}
+.sd-l{display:block;margin-top:1px;font-size:12px;font-weight:600;line-height:1.4;color:var(--ds-ink-2,#7a6e68);overflow-wrap:anywhere}
+.sd-r{display:block;margin-top:4px;font-size:13px;line-height:1.45;color:#473a30;overflow-wrap:anywhere}
+.sale-line{margin:8px 0 0;font-size:13px;line-height:1.5;color:#473a30}
+.sale-note{margin:6px 0 0;font-size:12px;line-height:1.5;color:var(--ds-ink-2,#7a6e68)}
 .faq{margin:18px 0 0}
 .faq h2{font-size:18px;font-weight:800;letter-spacing:-.02em;margin:0 0 4px;color:var(--ds-ink,#2b2320)}
 .faq h3{font-size:14.5px;font-weight:800;margin:13px 0 3px;color:var(--ds-ink,#2b2320)}
@@ -409,7 +441,8 @@ BODY = r"""<body class="ds-page ds-tool">
     <p class="peak-k"><span aria-hidden="true">🌸</span> <b id="peakH" data-t="peakKicker">@@peakKicker@@</b></p>
     <p class="peak-t" data-t="peakTitle">@@peakTitle@@</p>
     <p class="peak-b" data-t="peakBody">@@peakBody@@</p>
-    <p class="peak-s"><span data-t="peakFoot">@@peakFoot@@</span> <a id="peakLink" href="https://www.korail.com/global/eng/siteInfo/notice/26981" target="_blank" rel="noopener" data-t="peakLink">@@peakLink@@</a></p>
+    <p class="peak-s"><span id="peakFoot"></span> <a id="peakLink" href="@@peakNoticeUrl@@" target="_blank" rel="noopener" data-t="peakLink">@@peakLink@@</a></p>
+    <p class="peak-s" id="peakLocal" hidden></p>
   </section>
 
   <section class="card calc" id="calc" aria-labelledby="calcH">
@@ -446,6 +479,11 @@ BODY = r"""<body class="ds-page ds-tool">
     <p class="res-k" id="excK"></p>
     <p class="res-big" id="excBig"></p>
     <p class="res-p" id="excBody"></p>
+    <ul class="sale-days" id="excDays" hidden></ul>
+    <p class="sale-line" id="excPay" hidden></p>
+    <p class="sale-line" id="excLeft" hidden></p>
+    <p class="sale-note" id="excPri" hidden></p>
+    <p class="sale-note" id="excLimit" hidden></p>
     <div class="refbox" id="refBox" hidden>
       <p class="ref-k" id="refK"></p>
       <p class="ref-big" id="refBig"></p>
@@ -476,7 +514,7 @@ BODY = r"""<body class="ds-page ds-tool">
 <footer class="ds-foot">
   <nav aria-label="@@navAria@@"><a href="/privacy.html" data-t="lfPriv">@@lfPriv@@</a> · <a href="/terms.html" data-t="lfTerms">@@lfTerms@@</a> · <a href="/about.html" data-t="lfAbout">@@lfAbout@@</a> · <a href="/contact.html" data-t="lfContact">@@lfContact@@</a></nav>
   <p data-t="legal">@@legal@@</p>
-  <p><b data-t="srcH">@@srcH@@</b>: <a href="https://www.korail.com/global/eng/passengerGuide/ticketTypes" target="_blank" rel="noopener" data-t="srcGuide">@@srcGuide@@</a> · <a href="https://www.korail.com/global/eng/siteInfo/notice/26981" target="_blank" rel="noopener" data-t="srcSeol">@@srcSeol@@</a> · <a href="https://www.korail.com/global/eng/siteInfo/notice/27181" target="_blank" rel="noopener" data-t="srcPost">@@srcPost@@</a></p>
+  <p><b data-t="srcH">@@srcH@@</b>: <a href="@@srcGuideUrl@@" target="_blank" rel="noopener" data-t="srcGuide">@@srcGuide@@</a> · <a href="@@srcSeolUrl@@" target="_blank" rel="noopener" data-t="srcSeol">@@srcSeol@@</a> · <a href="@@srcSeolSchedUrl@@" target="_blank" rel="noopener" data-t="srcSeolSched">@@srcSeolSched@@</a> · <a href="@@srcPostUrl@@" target="_blank" rel="noopener" data-t="srcPost">@@srcPost@@</a></p>
   <p class="chk" data-t="checked">@@checked@@</p>
 </footer>
 
@@ -551,6 +589,89 @@ function tzAbbr(ms, tz) {
 function cityOf(tz) {
   for (var i = 0; i < R.timezones.length; i++) if (R.timezones[i].id === tz) { var c = R.timezones[i].city; return (c && (c[lang] || c.en)) || tz; }
   return tz;
+}
+/* KST = UTC+9 all year: the UTC instant of a Korean date + HH:MM. */
+function kstInstant(dateISO, hhmm) {
+  var p = parseISO(dateISO); if (!p) return 0;
+  var t = String(hhmm || "07:00").split(":");
+  return Date.UTC(p.y, p.m - 1, p.d, (+t[0] || 0) - 9, (+t[1] || 0), 0);
+}
+function fmtTime(ms, tz) {
+  try { return new Intl.DateTimeFormat(LOCALE, { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(ms)); } catch (e) { return new Date(ms).toISOString().slice(11, 16); }
+}
+function fmtShortDate(iso) {
+  var p = parseISO(iso); if (!p) return iso || "";
+  try { return new Intl.DateTimeFormat(LOCALE, { timeZone: "UTC", month: "short", day: "numeric" }).format(new Date(Date.UTC(p.y, p.m - 1, p.d))); } catch (e) { return iso; }
+}
+function fmtDayNum(iso) {
+  var p = parseISO(iso); if (!p) return "";
+  try { return new Intl.DateTimeFormat(LOCALE, { timeZone: "UTC", day: "numeric" }).format(new Date(Date.UTC(p.y, p.m - 1, p.d))); } catch (e) { return String(p.d); }
+}
+function dateRangeText(fromISO, toISO) {
+  var pa = parseISO(fromISO), pb = parseISO(toISO) || pa || {};
+  var b = (pa && pb.y === pa.y && pb.m === pa.m) ? fmtDayNum(toISO) : fmtShortDate(toISO);
+  return t("seolRangeTpl").replace("{a}", fmtShortDate(fromISO)).replace("{b}", b).replace("{year}", pb.y || "");
+}
+function dayLong(iso) { var p = parseISO(iso); return p ? fmtDateOnly(p.y, p.m, p.d) : (iso || ""); }
+function specialEx() {
+  for (var i = 0; i < R.exceptions.length; i++) if (R.exceptions[i].sale) return R.exceptions[i];
+  return null;
+}
+function specialBig(ex) {
+  var s = ex && ex.sale; if (!s || !s.window) return "";
+  var w = s.window;
+  return t("seolBigTpl").replace("{range}", dateRangeText(w.from, w.to)).replace("{open}", w.openKst || "07:00").replace("{close}", w.closeKst || "13:00");
+}
+/* Top banner: confirmed Seollal sale window, converted to the reader's time zone. */
+function paintPeak() {
+  var ex = specialEx(), el = document.getElementById("peakFoot"), pl = document.getElementById("peakLocal");
+  if (!ex || !el) return;
+  var w = ex.sale.window;
+  el.textContent = t("peakFootTpl").replace("{range}", dateRangeText(w.from, w.to)).replace("{open}", w.openKst || "07:00").replace("{close}", w.closeKst || "13:00");
+  if (pl) {
+    var sm = kstInstant(w.from, w.openKst || "07:00"), em = kstInstant(w.from, w.closeKst || "13:00");
+    pl.textContent = t("peakLocalTpl").replace("{city}", cityOf(state.tz)).replace("{start}", fmtMoment(sm, state.tz)).replace("{end}", fmtTime(em, state.tz) + " " + tzAbbr(sm, state.tz));
+    pl.hidden = false;
+  }
+}
+function hideSale() {
+  var ids = ["excDays", "excPay", "excLeft", "excPri", "excLimit"], i, el;
+  for (i = 0; i < ids.length; i++) { el = document.getElementById(ids[i]); if (el) { el.hidden = true; if (el.tagName === "UL") el.innerHTML = ""; } }
+}
+function renderSale(s) {
+  if (!s || !s.days || !s.days.length) return;
+  var ul = document.getElementById("excDays"), i;
+  for (i = 0; i < s.days.length; i++) {
+    var d = s.days[i], li = document.createElement("li");
+    var o = d.openKst || s.window.openKst || "07:00", c = d.closeKst || s.window.closeKst || "13:00";
+    var sm = kstInstant(d.date, o), em = kstInstant(d.date, c);
+    var e1 = document.createElement("span"); e1.className = "sd-date"; e1.textContent = dayLong(d.date);
+    var e2 = document.createElement("span"); e2.className = "sd-kst"; e2.textContent = o + "–" + c + " KST";
+    var e3 = document.createElement("span"); e3.className = "sd-l";
+    e3.textContent = t("seolLocalLbl") + fmtMoment(sm, state.tz) + " – " + fmtTime(em, state.tz) + " " + tzAbbr(sm, state.tz) + " (" + cityOf(state.tz) + ")";
+    var e4 = document.createElement("span"); e4.className = "sd-r";
+    var routes = d.routes || {}; e4.textContent = routes[lang] || routes.en || "";
+    li.appendChild(e1); li.appendChild(e2); li.appendChild(e3); li.appendChild(e4);
+    ul.appendChild(li);
+  }
+  ul.hidden = false;
+  var pay = document.getElementById("excPay"), left = document.getElementById("excLeft"), pri = document.getElementById("excPri"), lim = document.getElementById("excLimit");
+  if (s.payment) {
+    pay.textContent = t("seolPayTpl").replace("{from}", dayLong(s.payment.from)).replace("{to}", dayLong(s.payment.to));
+    pay.hidden = false;
+  }
+  if (s.leftover) {
+    left.textContent = t("seolLeftoverTpl").replace("{when}", dayLong(s.leftover.date) + " " + (s.leftover.timeKst || "15:00"));
+    left.hidden = false;
+  }
+  if (s.priority) {
+    pri.textContent = t("seolPriorityTpl").replace("{range}", dateRangeText(s.priority.from, s.priority.to)).replace("{open}", s.priority.openKst || "09:00").replace("{close}", s.priority.closeKst || "15:00");
+    pri.hidden = false;
+  }
+  if (s.maxTickets) {
+    lim.textContent = t("seolLimitTpl").replace("{n}", s.maxTickets).replace("{m}", s.maxPerBooking || s.maxTickets);
+    lim.hidden = false;
+  }
 }
 
 /* The rule itself: general = 07:00 KST, advanceMonths calendar months before, day clamped
@@ -709,16 +830,18 @@ function showExc(kind, ex, ref) {
   var travelLong = travelP ? fmtDateOnly(travelP.y, travelP.m, travelP.d) : "";
   state.travelLong = travelLong;
   refBox.hidden = true; icsBtn.hidden = true;
+  hideSale();
   if (kind === "special") {
-    k.textContent = t("seolK"); big.textContent = t("seolBig"); body.textContent = t("seolBody");
-    a.href = ex.notice.urlEn; a.textContent = t("seolNotice"); a.hidden = false;
+    k.textContent = t("seolK"); big.textContent = specialBig(ex); body.textContent = t("seolBody");
+    a.href = ex.notice.urlEn || ex.notice.urlKo; a.textContent = t("seolNotice"); a.hidden = false;
     ct.textContent = "· " + t("seolContact");
+    renderSale(ex.sale);
     document.getElementById("altH").textContent = t("altH");
     document.getElementById("altB").textContent = t("altBody");
     alt.hidden = false;
   } else if (kind === "postponed") {
     k.textContent = t("postK"); big.textContent = t("postBig"); body.textContent = t("postBody");
-    a.href = ex.notice.urlEn; a.textContent = t("postNotice"); a.hidden = false;
+    a.href = ex.notice.urlEn || ex.notice.urlKo; a.textContent = t("postNotice"); a.hidden = false;
     ct.textContent = "";
     alt.hidden = true;
     if (ref && ref.openParts) {
@@ -743,6 +866,7 @@ function render(fromUser) {
   var v = DATE.value || "";
   state.travel = v;
   state.tz = TZ.value || DetectedTZ;
+  paintPeak();
   writeUrl();
   if (!v || !parseISO(v)) {
     document.getElementById("result").hidden = true;
@@ -858,7 +982,7 @@ function shareText(url) {
   }
   var tp = parseISO(state.travel);
   var tl = tp ? fmtDateOnly(tp.y, tp.m, tp.d) : state.travel;
-  var big = state.kind === "special" ? t("seolBig") : state.kind === "postponed" ? t("postBig") : t("pastK");
+  var big = state.kind === "special" ? specialBig(state.ex) : state.kind === "postponed" ? t("postBig") : t("pastK");
   return t("shareExcTpl").replace("{travel}", tl).replace("{big}", big).replace("{url}", url);
 }
 function copyText(txt, inputEl) {
@@ -913,7 +1037,6 @@ function init() {
   document.getElementById("excIcsBtn").addEventListener("click", downloadICS);
   document.getElementById("shareBtn").addEventListener("click", function () { doShare("copied", "shareUrl"); });
   document.getElementById("excShareBtn").addEventListener("click", function () { doShare("copied2", "shareUrl2"); });
-  if (lang === "cn") document.getElementById("peakLink").href = R.exceptions[0].notice.urlEn;
 }
 
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
@@ -1048,6 +1171,19 @@ def build_page(lang: str, rules: dict) -> str:
     for k, v in d.items():
         if isinstance(v, str):
             body = body.replace("@@" + k + "@@", esc(v))
+    # notice / source URLs come from the rules JSON, never from the template
+    ex_by_id = {e.get("id"): e for e in rules.get("exceptions", [])}
+    seol_n = (ex_by_id.get("seollal-2027") or {}).get("notice") or {}
+    post_n = (ex_by_id.get("after-2027-02-19") or {}).get("notice") or {}
+    url_tokens = {
+        "@@peakNoticeUrl@@": seol_n.get("urlEn") or seol_n.get("urlKo") or "",
+        "@@srcGuideUrl@@": rules["general"].get("urlRuleEn", ""),
+        "@@srcSeolUrl@@": seol_n.get("urlEn") or seol_n.get("urlKo") or "",
+        "@@srcSeolSchedUrl@@": seol_n.get("urlScheduleKo") or seol_n.get("urlKo") or "",
+        "@@srcPostUrl@@": post_n.get("urlEn") or post_n.get("urlKo") or "",
+    }
+    for k, v in url_tokens.items():
+        body = body.replace(k, _html.escape(v, quote=True))
     assert "@@" not in body, re.findall(r"@@[a-zA-Z0-9_]+@@", body)[:10]
     rules_js = json.dumps(rules, ensure_ascii=False).replace("</", "<\\/")
     t_js = json.dumps(tdict, ensure_ascii=False).replace("</", "<\\/")
