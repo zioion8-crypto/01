@@ -1173,6 +1173,29 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/map-bridge/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/map-bridge/"/>
   </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/tools/ktx-open/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/ktx-open/"/>
+  </url>
+
+  <url>
+    <loc>https://koreatravelbible.com/tw/tools/ktx-open/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/ktx-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/ktx-open/"/>
+  </url>
+
   <url>
     <loc>https://koreatravelbible.com/beyond-seoul/</loc>
     <lastmod>2026-12-26</lastmod>

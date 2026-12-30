@@ -207,7 +207,7 @@ class HeadRewriter {
     this.originPath = originPath;
     this.isRootPage = isRootPage;
     this.isCn = /^\/cn(\/|$)/.test(originPath) || /^\/hub\/(?:nearby|booking|shop)\/cn(\/|$)/.test(originPath)
-      || /^\/tools\/(?:arrival-checklist|day-route|order-card|seoul-transit-map|subway-cost-calc)\/$/.test(originPath); // 769: zh-Hans tool editions live at cn/tools/<slug>/
+      || /^\/tools\/(?:arrival-checklist|day-route|ktx-open|order-card|seoul-transit-map|subway-cost-calc)\/$/.test(originPath); // 769: zh-Hans tool editions live at cn/tools/<slug>/ (ktx-open added 1300, 2026-12-30)
     this.canon = canonFor(originPath);
   }
   element(el) {
@@ -449,6 +449,8 @@ const CN_PAGES = [
   { path: '/tools/order-card/', lastmod: '2026-12-30', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/seoul-transit-map/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/subway-cost-calc/', lastmod: '2026-12-27', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-30 (1300, KTX booking-open calculator pilot): EN·TW·CN only — no ja/es editions. */
+  { path: '/tools/ktx-open/', lastmod: '2026-12-30', priority: '0.85', langs: ['en', 'zh-Hant', 'zh-Hans'] },
   /* 2026-12-26 (828 P1-B): beyond-seoul 17 provinces hub, zh-Hans canonical here. */
   { path: '/beyond-seoul/', lastmod: '2026-12-26', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-29 (1262, Jiha regional-gate pilot): Gimhae airport first-30-min
@@ -521,6 +523,7 @@ const LANG_PATH = {
   '/tools/order-card/': { en: '/tools/order-card/', ja: '/ja/tools/order-card/', 'zh-Hant': '/tw/tools/order-card/', 'zh-Hans': '/tools/order-card/', es: '/es/tools/order-card/' },
   '/tools/seoul-transit-map/': { en: '/tools/seoul-transit-map/', ja: '/ja/tools/seoul-transit-map/', 'zh-Hant': '/tw/tools/seoul-transit-map/', 'zh-Hans': '/tools/seoul-transit-map/', es: '/es/tools/seoul-transit-map/' },
   '/tools/subway-cost-calc/': { en: '/tools/subway-cost-calc/', ja: '/ja/tools/subway-cost-calc/', 'zh-Hant': '/tw/tools/subway-cost-calc/', 'zh-Hans': '/tools/subway-cost-calc/', es: '/es/tools/subway-cost-calc/' },
+  '/tools/ktx-open/': { en: '/tools/ktx-open/', 'zh-Hant': '/tw/tools/ktx-open/', 'zh-Hans': '/tools/ktx-open/' },
 };
 
 /*

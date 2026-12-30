@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "ktx-open-rules",
+    "title": "KORAIL (KTX) booking-open rules for /tools/ktx-open/",
+    "checkedAt": "2026-12-30",
+    "note": "Single source of truth for the KTX booking-open calculator (1300, 2026-12-30). scripts/build_ktx_open.py reads this file and embeds it into tools/ktx-open/index.html and tw/tools/ktx-open/index.html — never hardcode a rule or a date in the page. Edit here, rerun the builder, commit. Only what KORAIL has officially published goes in; an unannounced date stays a notice link, never an estimate."
+  },
+  "general": {
+    "advanceMonths": 2,
+    "openTimeKst": "07:00",
+    "kstZone": "Asia/Seoul",
+    "since": "2026-10-01",
+    "monthEnd": "clamp-to-last-day",
+    "contact": "+82-1599-7777",
+    "urlRuleEn": "https://www.korail.com/global/eng/passengerGuide/ticketTypes",
+    "urlRuleEnTitle": "KORAIL — Ticketing Guide (07:00, two months before departure)",
+    "urlBookEn": "https://www.korail.com/global/eng",
+    "urlBookKo": "https://www.korail.com/ticket/main",
+    "urlNoticeEn": "https://www.korail.com/global/eng/siteInfo/notice",
+    "urlNoticeKo": "https://www.korail.com/ticket/guest/notice"
+  },
+  "exceptions": [
+    {
+      "id": "seollal-2027",
+      "kind": "special-sale",
+      "peak": true,
+      "from": "2027-02-05",
+      "to": "2027-02-09",
+      "saleMonth": "2027-01",
+      "notice": {
+        "date": "2026-12-04",
+        "titleEn": "2027 Seollal Holiday Ticket Reservation Notice",
+        "urlEn": "https://www.korail.com/global/eng/siteInfo/notice/26981",
+        "urlKo": "https://www.korail.com/ticket/guest/notice"
+      },
+      "contact": "+82-1599-7777",
+      "eligibleNote": "All trains operating from Friday, February 5 to Tuesday, February 9, 2027"
+    },
+    {
+      "id": "after-2027-02-19",
+      "kind": "postponed",
+      "peak": false,
+      "from": "2027-02-19",
+      "to": null,
+      "notice": {
+        "date": "2026-12-18",
+        "titleEn": "Changes to Train Ticket Reservation Schedule",
+        "urlEn": "https://www.korail.com/global/eng/siteInfo/notice/27181",
+        "urlKo": "https://www.korail.com/ticket/guest/notice/27161"
+      }
+    }
+  ],
+  "timezones": [
+    { "id": "Asia/Seoul", "city": { "en": "Seoul", "tw": "首爾", "cn": "首尔" } },
+    { "id": "Asia/Taipei", "city": { "en": "Taipei", "tw": "台北", "cn": "台北" } },
+    { "id": "Asia/Shanghai", "city": { "en": "Beijing", "tw": "北京", "cn": "北京" } },
+    { "id": "Asia/Singapore", "city": { "en": "Singapore", "tw": "新加坡", "cn": "新加坡" } },
+    { "id": "Asia/Tokyo", "city": { "en": "Tokyo", "tw": "東京", "cn": "东京" } },
+    { "id": "Asia/Bangkok", "city": { "en": "Bangkok", "tw": "曼谷", "cn": "曼谷" } },
+    { "id": "Europe/London", "city": { "en": "London", "tw": "倫敦", "cn": "伦敦" } },
+    { "id": "America/New_York", "city": { "en": "New York", "tw": "紐約", "cn": "纽约" } },
+    { "id": "America/Los_Angeles", "city": { "en": "Los Angeles", "tw": "洛杉磯", "cn": "洛杉矶" } },
+    { "id": "Australia/Sydney", "city": { "en": "Sydney", "tw": "雪梨", "cn": "悉尼" } }
+  ]
+}
