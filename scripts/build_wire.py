@@ -144,6 +144,25 @@ def parse_checked(s: str, fallback: str) -> str:
     return fallback
 
 
+ALERTS_PAGE = ROOT / "en/alerts/index.html"
+PAGE_STAMP_RE = re.compile(r'<span class="stamp">(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}) KST</span>')
+
+
+def alerts_page_stamp(day: str):
+    """The Checked stamp written on /alerts/ by build_alerts_pages.py, if it is for today.
+
+    P3-WIRE-CHECKED-SKEW: _wire.checked must equal the /alerts/ Checked time, so a
+    rebuild of the alerts pages moves the wire clock with it even if meta.issueChecked
+    has not been rewritten yet.  Falls back to None (then meta.issueChecked is used).
+    """
+    if not ALERTS_PAGE.is_file():
+        return None
+    m = PAGE_STAMP_RE.search(ALERTS_PAGE.read_text(encoding="utf-8"))
+    if not m or m.group(1) != day:
+        return None
+    return f"{m.group(1)}T{m.group(2)}:00+09:00"
+
+
 def t_label(iso_s: str) -> str:
     """'2026-12-31T20:15:00+09:00' -> '2026-12-31 20:15'."""
     return iso_s[:16].replace("T", " ")
@@ -271,6 +290,9 @@ def main() -> int:
     meta = alerts_doc.get("meta") or {}
     day = meta.get("updated") or now.date().isoformat()
     issue_checked = parse_checked(meta.get("issueChecked") or "", now.strftime("%Y-%m-%dT%H:%M:00+09:00"))
+    _page_stamp = alerts_page_stamp(day)
+    if _page_stamp:
+        issue_checked = _page_stamp
 
     live = [a for a in (alerts_doc.get("alerts") or [])
             if (not a.get("from") or a["from"] <= day) and (not a.get("to") or day <= a["to"])]
