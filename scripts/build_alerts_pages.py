@@ -399,6 +399,8 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 
+import seori_stamp  # 서리 확인 도장 (Seori & World stage 1, 2026-12-31)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 BASE = 'https://koreatravelbible.com'
@@ -4512,6 +4514,8 @@ footer .stamp{display:block;margin:0 0 6px;font-weight:800;color:#14563a}
 .cl-link a{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700}
 """
 
+CSS = CSS + seori_stamp.CSS
+
 GA4 = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -4558,9 +4562,41 @@ CL_LINK = {
     'es': ('/es/changelog/', 'Ver los cambios y correcciones de hoy y de esta semana →'),
 }
 
+# 서리 확인 도장 (2026-12-31): sub line under the alert stamp — count of live dated rows
+_STAMP_ACTIVE_N = {
+    'en': '{n} active notices',
+    'ja': '発令中 {n} 件',
+    'tw': '生效中 {n} 則',
+    'cn': '生效中 {n} 条',
+    'es': '{n} avisos activos',
+}
+
+
+def _active_alerts(day_iso):
+    """The dated rows of hub/data/today-alerts.json that are live on day_iso."""
+    path = os.path.join(ROOT, 'hub', 'data', 'today-alerts.json')
+    try:
+        with open(path, encoding='utf-8') as f:
+            doc = json.load(f)
+    except (OSError, ValueError):
+        return []
+    out = []
+    for a in doc.get('alerts') or []:
+        fr, to = a.get('from'), a.get('to')
+        if (not fr or fr <= day_iso) and (not to or day_iso <= to):
+            out.append(a)
+    return out
+
 
 def build_page(lang):
     p = PAGES[lang]
+    # 서리 확인 도장 (2026-12-31): alert when a dated alert is live on the stamp date;
+    # a quiet 'calm' day keeps 'checked'. A stale stamp date forces 'unknown'.
+    _sr_active = _active_alerts(STAMP_DATE)
+    _sr_kind = 'alert' if _sr_active else ('checked' if p.get('calm') else 'alert')
+    _sr_state = seori_stamp.resolve(_sr_kind, STAMP_DATE, seori_stamp.kst_today())
+    _sr_sub = _STAMP_ACTIVE_N[lang].format(n=len(_sr_active)) if _sr_active else None
+    _sr_html = seori_stamp.render(lang, _sr_state, STAMP_DATE, STAMP_TIME, _sr_sub)
     canon = (CN_HOST + '/alerts/') if lang == 'cn' else (BASE + f'/{lang}/alerts/')
     head = []
     head.append('<!DOCTYPE html>')
@@ -4619,6 +4655,7 @@ def build_page(lang):
 
     b = []
     b.append('<body>')
+    b.append(seori_stamp.SPRITE)
     b.append('<header><div class="wrap">')
     b.append(f'  <div class="brandrow"><a href="/" aria-label="Korea Travel Bible">'
              f'<img src="../../assets/seori-logo.png" alt="" width="46" height="46" decoding="async"></a>'
@@ -4672,7 +4709,8 @@ def build_page(lang):
         b.append('  </ul></div>')
         b.append('</section>')
 
-    # status
+    # status — 서리 확인 도장 (2026-12-31) sits right above the status box
+    b.append(_sr_html)
     b.append('<section class="status%s">' % (' calm' if p.get('calm') else ''))
     b.append(f'  <p class="badge">{esc(p["badge"])}</p>')
     b.append(f'  <p class="sb">{plain(p["status_b"])}</p>')

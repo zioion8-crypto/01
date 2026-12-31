@@ -3,6 +3,8 @@
 import json, html, os, sys
 from urllib.parse import quote as _urlquote, urlparse
 
+import seori_stamp  # 서리 확인 도장 (Seori & World stage 1, 2026-12-31)
+
 # Cache-bust stamp derived from run date (same rule as gen_pages ASSET_VER);
 # a hardcoded stamp regresses pages when regenerated after the daily bump.
 VER = __import__('datetime').date.today().strftime('%Y%m%d') + 'a'
@@ -92,6 +94,8 @@ CL_LINK={
 'cn':('/cn/changelog/','查看今日与本周的变更与更正记录 →'),
 'es':('/es/changelog/','Ver los cambios y correcciones de hoy y de esta semana →')}
 
+# 서리 확인 도장 (2026-12-31): the stamp's sub line under '105/109 confirmed today'
+STAMP_SUB={'en':'{cov}/109 confirmed today','ja':'{cov}/109 本日確認','tw':'今日已核對 {cov}/109','cn':'今日已核对 {cov}/109','es':'{cov}/109 confirmados hoy'}
 HREFLANG='''<link rel="alternate" hreflang="en" href="https://koreatravelbible.com/open-today/">
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/open-today/">
 <link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/open-today/">
@@ -278,6 +282,13 @@ for lg,cfg in L.items():
  # 2026-12-31 (1332·1336·1337·1338): fact-type 1-tap pilot mount (4 languages; cn stays without it)
  _fv_mount='' if lg=='cn' else '<div data-ktb-fact-vote="open-today"></div>'
  _fv_script='' if lg=='cn' else f'<script defer src="/assets/ktb-fact-vote.js?v={VER}"></script>'
+ # 서리 확인 도장 (2026-12-31): build-time state; a stale data date (checked != today KST) forces 'unknown'
+ _sr_state=seori_stamp.resolve('checked', checked, _today_kst)
+ _ca=str(meta.get('checkedAt') or '')
+ _sr_time=_ca[11:16] if len(_ca)>=16 and _ca[:10]==checked else None
+ _sr_html=seori_stamp.render(lg, _sr_state, checked, _sr_time, STAMP_SUB[lg].format(cov=cov))
+ _sr_css=seori_stamp.CSS
+ _sr_sprite=seori_stamp.SPRITE
  _ld=json.dumps({"@context":"https://schema.org","@graph":[
    {"@type":"WebPage","name":cfg['title'],"url":canon,"inLanguage":cfg['lang'],"dateModified":checked,
     "isPartOf":{"@type":"WebSite","name":"Korea Travel Bible","alternateName":["首尔攻略","首尔自由行攻略"],"url":"https://koreatravelbible.com/"}},
@@ -291,9 +302,9 @@ for lg,cfg in L.items():
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
 {_gtag}<link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
-{_tp}{_ext}{_fv_script}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}.ktb-cl-link a{{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700;font-size:13.5px}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}{QA_CSS}</style></head>
-<body><p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
-<h1>{esc(cfg['h1'])}</h1><p class="ktb-cl-link"><a href="{CL_LINK[lg][0]}">{esc(CL_LINK[lg][1])}</a></p><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}{_fv_mount}
+{_tp}{_ext}{_fv_script}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}.ktb-cl-link a{{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700;font-size:13.5px}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}{QA_CSS}{_sr_css}</style></head>
+<body>{_sr_sprite}<p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
+<h1>{esc(cfg['h1'])}</h1><p class="ktb-cl-link"><a href="{CL_LINK[lg][0]}">{esc(CL_LINK[lg][1])}</a></p>{_sr_html}<p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}{_fv_mount}
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">
 <div class="tw"><table><thead><tr>{''.join(f'<th>{esc(h)}</th>' for h in cfg['heads'])}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 {_qa}{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>

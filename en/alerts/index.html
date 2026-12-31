@@ -286,12 +286,46 @@ footer .stamp{display:block;margin:0 0 6px;font-weight:800;color:#14563a}
   .list .tx,.act .tx{font-size:12.9px}
 }
 .cl-link{margin:0 0 12px;font-size:13px}
-.cl-link a{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700}</style>
+.cl-link a{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700}
+
+.ktb-sr-defs{position:absolute;width:0;height:0;overflow:hidden}
+.ktb-sr{--ktb-sr-disk:#fff;display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:8px 12px 8px 9px;border:1px solid #e6dccb;border-radius:14px;background:#fffdf9;color:#2b2620;max-width:100%}
+.ktb-sr-stamp{flex:0 0 56px;width:56px;height:56px}
+.ktb-sr-txt{display:flex;flex-direction:column;min-width:0;gap:1px}
+.ktb-sr-main{font-size:14.5px;font-weight:800;line-height:1.3}
+.ktb-sr-sub{font-size:12px;line-height:1.35;color:#5c5348;overflow-wrap:anywhere}
+.ktb-sr-ai{font-size:10.5px;line-height:1.3;color:#8a8175}
+.ktb-sr--checked{border-color:#cfe7d9;background:#f4faf6;--ktb-sr-disk:#f4faf6}
+.ktb-sr--checked .ktb-sr-stamp{color:#2a8a66}
+.ktb-sr--alert{border-color:#f2d3ba;background:#fef6ee;--ktb-sr-disk:#fef6ee}
+.ktb-sr--alert .ktb-sr-stamp{color:#b45a1f}
+.ktb-sr--corrected{border-color:#cddced;background:#f3f8fd;--ktb-sr-disk:#f3f8fd}
+.ktb-sr--corrected .ktb-sr-stamp{color:#356a9e}
+.ktb-sr--unknown{border-color:#ddd8cf;background:#f6f4f0;--ktb-sr-disk:#f6f4f0}
+.ktb-sr--unknown .ktb-sr-stamp{color:#7f786e}
+@media (prefers-color-scheme:dark){
+.ktb-sr{background:#1c1a17;border-color:#3a352e;color:#f1ece4}
+.ktb-sr-sub{color:#bdb5a8}.ktb-sr-ai{color:#938b7f}
+.ktb-sr--checked{background:#16231d;border-color:#264a3a;--ktb-sr-disk:#16231d}
+.ktb-sr--checked .ktb-sr-stamp{color:#59c795}
+.ktb-sr--alert{background:#241b14;border-color:#54371f;--ktb-sr-disk:#241b14}
+.ktb-sr--alert .ktb-sr-stamp{color:#f0a05a}
+.ktb-sr--corrected{background:#151e2a;border-color:#2a415a;--ktb-sr-disk:#151e2a}
+.ktb-sr--corrected .ktb-sr-stamp{color:#82b3e3}
+.ktb-sr--unknown{background:#1d1c1a;border-color:#3a3833;--ktb-sr-disk:#1d1c1a}
+.ktb-sr--unknown .ktb-sr-stamp{color:#a9a196}
+}
+@media (prefers-reduced-motion:no-preference){
+.ktb-sr-stamp{animation:ktb-sr-in .24s ease-out}
+@keyframes ktb-sr-in{from{transform:scale(1.2);opacity:0}to{transform:scale(1);opacity:1}}
+}
+@media (max-width:359px){.ktb-sr-stamp{flex-basis:48px;width:48px;height:48px}}</style>
 <script defer src="/assets/ktb-analytics.js?v=20261231a"></script>
 <script defer src="/assets/ktb-share.js?v=20261231a"></script>
 <script defer src="/assets/ktb-fact-vote.js?v=20261231a"></script>
 </head>
 <body>
+<svg class="ktb-sr-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><g id="ktb-sr-ring"><circle cx="28" cy="28" r="25" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="28" cy="28" r="21" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 2.6" opacity=".45"/></g><g id="ktb-sr-ring-dash"><circle cx="28" cy="28" r="25" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="3.4 2.8"/></g><g id="ktb-sr-face"><circle cx="19.8" cy="20.4" r="4.2" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width="1.5"/><circle cx="36.2" cy="20.4" r="4.2" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width="1.5"/><circle cx="28" cy="29" r="11.5" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.6"/><path d="M24.3 21.3l1.4 2.4M28 20.3v2.7M31.7 21.3l-1.4 2.4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="23.9" cy="28.7" r="1.7" fill="currentColor"/><circle cx="32.1" cy="28.7" r="1.7" fill="currentColor"/><path d="M26.6 31.3h2.8l-1.4 1.6z" fill="currentColor"/></g><g id="ktb-sr-disk"><circle cx="42.6" cy="42.6" r="8.4" fill="var(--ktb-sr-disk,#fff)" stroke="currentColor" stroke-width="1.9"/></g><g id="ktb-sr-mouth-happy"><path d="M28 32.9c0 1.5-1.5 1.8-2.4 1.3M28 32.9c0 1.5 1.5 1.8 2.4 1.3" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></g><g id="ktb-sr-mouth-o"><circle cx="28" cy="34.2" r="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/></g></defs><symbol id="ktb-sr-stamp-checked" viewBox="0 0 56 56"><use href="#ktb-sr-ring"/><use href="#ktb-sr-face"/><use href="#ktb-sr-mouth-happy"/><use href="#ktb-sr-disk"/><path d="M38.6 42.9l2.7 2.7 5-5.3" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ktb-sr-stamp-alert" viewBox="0 0 56 56"><use href="#ktb-sr-ring"/><use href="#ktb-sr-face"/><use href="#ktb-sr-mouth-o"/><use href="#ktb-sr-disk"/><path d="M42.6 38.2v5.3" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><circle cx="42.6" cy="46.4" r="1.35" fill="currentColor"/></symbol><symbol id="ktb-sr-stamp-corrected" viewBox="0 0 56 56"><use href="#ktb-sr-ring"/><use href="#ktb-sr-face"/><use href="#ktb-sr-mouth-happy"/><use href="#ktb-sr-disk"/><path d="M46.1 41.1a4.3 4.3 0 1 0 .6 3.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M45.9 38.7l.3 2.6-2.6.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ktb-sr-stamp-unknown" viewBox="0 0 56 56"><use href="#ktb-sr-ring-dash"/><use href="#ktb-sr-face"/><use href="#ktb-sr-disk"/><path d="M40.2 40.6a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="42.6" cy="46.5" r="1.3" fill="currentColor"/></symbol></svg>
 <header><div class="wrap">
   <div class="brandrow"><a href="/" aria-label="Korea Travel Bible"><img src="../../assets/seori-logo.png" alt="" width="46" height="46" decoding="async"></a><div class="kicker">Korea Travel Bible · travel alerts</div></div>
   <h1>Seoul, 31 December: no closure on New Year's Eve — 105/109 confirmed, countdown tonight</h1>
@@ -322,6 +356,7 @@ footer .stamp{display:block;margin:0 0 6px;font-weight:800;color:#14563a}
     <li><span class="nm">Tteokguk sharing cancelled; 06:10 hike may be cancelled</span><span class="tx">The 1 January 08:00 hope tteokguk sharing is cancelled. The 1 January 06:10 sunrise hike goes ahead unless strong winds cancel it: wind of 10 m/s or more restricts outdoor programmes and 16 m/s or more postpones or cancels them, with any change announced on the festival website. The hike is for the 600 people who received a confirmation message (pass pickup 05:00–06:00); the rest of the festival is free to everyone.</span></li>
   </ul></div>
 </section>
+<div class="ktb-sr ktb-sr--alert" role="img" aria-label="Seori checked — alerts active today. 12 active notices · Checked 2026-12-31 17:17 KST. Stylized AI-assisted mascot badge."><svg class="ktb-sr-stamp" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" focusable="false"><use href="#ktb-sr-stamp-alert"></use></svg><span class="ktb-sr-txt"><strong class="ktb-sr-main">Seori checked — alerts active today.</strong><span class="ktb-sr-sub">12 active notices · Checked 2026-12-31 17:17 KST</span><span class="ktb-sr-ai">Stylized AI-assisted mascot badge</span></span></div>
 <section class="status">
   <p class="badge">TODAY — NO CLOSURE · 105/109 CONFIRMED (4 WEEKLY CHECKED) · NEW YEAR'S EVE: GWANGALLI COUNTDOWN 23:50 · N SEOUL TOWER CABLE CAR TO 24:00 · JONGMYO TIMED TOURS · COLD-WAVE ADVISORY FROM 21:00 (SEOUL·INCHEON·GYEONGGI·BUSAN·JEJU) · HEAVY-SNOW ADVISORY JEJU HIGHLANDS FROM 17:00 (12-359) · SNOW PRELIMINARY JEJU MID-MOUNTAIN 1 JAN 00:00–06:00 (12-71)</p>
   <p class="sb">Checked today, Thursday 31 December: 105 of the 109 (105/109) are confirmed — 99 open, 6 open with a notice, none closed; the other 4 are street-level anchors checked weekly. Tonight: Gwangalli drone × laser '2027 Countdown' at 23:50 (roads closed 23:00–01:00, cancelled if the weather turns), N Seoul Tower cable car to 24:00, Jongmyo timed-entry tours, the last day of the DDP media facade and the Ttukseom night sauna, and the Bosingak bell with Jongno closed 18:00–07:00 and last trains to 02:00. Seoul Metro warns of a protest at Hyehwa station (Line 4) from 23:30 tonight — possible delays or no-stop passing (Hyehwa → Dongdaemun History & Culture Park Exit 4 → Hyehwa); it also lists Seoul Station (Line 4) 08:00 and City Hall (Line 2) 14:00 on 4 January. Tomorrow, Friday 1 January: six close — DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), the National Museum (#66), Leeum (#78) and MMCA Seoul (#81) — plus the Heuinyeoul info centre; the N Seoul Tower observatory closes 1 January–31 March. Weather: KMA special report 12-355 (issued 11:00) puts Seoul, Incheon (except Ongjin), Gyeonggi, Busan and seven Jeju districts under a cold-wave advisory from 21:00 tonight; a cold-wave warning covers the Gangwon mountain districts and Bonghwa (Gyeongbuk) from 21:00. A strong-wind advisory for the West Sea five islands (Baengnyeong·Daecheong) runs from 11:00 and wind-wave advisories for the West Central north and south outer seas from 13:00; the 12-354 wind-wave advisory stays on the South Sea east and Jeju south-east/south-west outer seas, and the dry advisory remains for the Gangwon east coast and Uljin. KMA special report 12-359 (issued 17:00) issues a heavy-snow advisory for the Jeju highlands, effective 17:00 today (no lift time given); a snow preliminary notice covers the Jeju mid-mountain districts (Jeju City, Seogwipo) for 1 January 00:00–06:00 (KMA preliminary report 12-71, 16:00 — the Gyeonggi and Gangwon snow preliminary is lifted), and strong-wind preliminary notices stay for tonight (Incheon, Gyeonggi 5 cities, Jeju) and 1 January 00:00–06:00 (Busan, Ulsan and others). Seoul has snow, 2 °C at 17:17 (feels −1 °C), high 3 °C, low −8 °C, 79%.</p>

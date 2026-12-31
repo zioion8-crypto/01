@@ -286,12 +286,46 @@ footer .stamp{display:block;margin:0 0 6px;font-weight:800;color:#14563a}
   .list .tx,.act .tx{font-size:12.9px}
 }
 .cl-link{margin:0 0 12px;font-size:13px}
-.cl-link a{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700}</style>
+.cl-link a{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700}
+
+.ktb-sr-defs{position:absolute;width:0;height:0;overflow:hidden}
+.ktb-sr{--ktb-sr-disk:#fff;display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:8px 12px 8px 9px;border:1px solid #e6dccb;border-radius:14px;background:#fffdf9;color:#2b2620;max-width:100%}
+.ktb-sr-stamp{flex:0 0 56px;width:56px;height:56px}
+.ktb-sr-txt{display:flex;flex-direction:column;min-width:0;gap:1px}
+.ktb-sr-main{font-size:14.5px;font-weight:800;line-height:1.3}
+.ktb-sr-sub{font-size:12px;line-height:1.35;color:#5c5348;overflow-wrap:anywhere}
+.ktb-sr-ai{font-size:10.5px;line-height:1.3;color:#8a8175}
+.ktb-sr--checked{border-color:#cfe7d9;background:#f4faf6;--ktb-sr-disk:#f4faf6}
+.ktb-sr--checked .ktb-sr-stamp{color:#2a8a66}
+.ktb-sr--alert{border-color:#f2d3ba;background:#fef6ee;--ktb-sr-disk:#fef6ee}
+.ktb-sr--alert .ktb-sr-stamp{color:#b45a1f}
+.ktb-sr--corrected{border-color:#cddced;background:#f3f8fd;--ktb-sr-disk:#f3f8fd}
+.ktb-sr--corrected .ktb-sr-stamp{color:#356a9e}
+.ktb-sr--unknown{border-color:#ddd8cf;background:#f6f4f0;--ktb-sr-disk:#f6f4f0}
+.ktb-sr--unknown .ktb-sr-stamp{color:#7f786e}
+@media (prefers-color-scheme:dark){
+.ktb-sr{background:#1c1a17;border-color:#3a352e;color:#f1ece4}
+.ktb-sr-sub{color:#bdb5a8}.ktb-sr-ai{color:#938b7f}
+.ktb-sr--checked{background:#16231d;border-color:#264a3a;--ktb-sr-disk:#16231d}
+.ktb-sr--checked .ktb-sr-stamp{color:#59c795}
+.ktb-sr--alert{background:#241b14;border-color:#54371f;--ktb-sr-disk:#241b14}
+.ktb-sr--alert .ktb-sr-stamp{color:#f0a05a}
+.ktb-sr--corrected{background:#151e2a;border-color:#2a415a;--ktb-sr-disk:#151e2a}
+.ktb-sr--corrected .ktb-sr-stamp{color:#82b3e3}
+.ktb-sr--unknown{background:#1d1c1a;border-color:#3a3833;--ktb-sr-disk:#1d1c1a}
+.ktb-sr--unknown .ktb-sr-stamp{color:#a9a196}
+}
+@media (prefers-reduced-motion:no-preference){
+.ktb-sr-stamp{animation:ktb-sr-in .24s ease-out}
+@keyframes ktb-sr-in{from{transform:scale(1.2);opacity:0}to{transform:scale(1);opacity:1}}
+}
+@media (max-width:359px){.ktb-sr-stamp{flex-basis:48px;width:48px;height:48px}}</style>
 <script defer src="/assets/ktb-analytics.js?v=20261231a"></script>
 <script defer src="/assets/ktb-share.js?v=20261231a"></script>
 <script defer src="/assets/ktb-fact-vote.js?v=20261231a"></script>
 </head>
 <body>
+<svg class="ktb-sr-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><g id="ktb-sr-ring"><circle cx="28" cy="28" r="25" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="28" cy="28" r="21" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 2.6" opacity=".45"/></g><g id="ktb-sr-ring-dash"><circle cx="28" cy="28" r="25" fill="none" stroke="currentColor" stroke-width="2.6" stroke-dasharray="3.4 2.8"/></g><g id="ktb-sr-face"><circle cx="19.8" cy="20.4" r="4.2" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width="1.5"/><circle cx="36.2" cy="20.4" r="4.2" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width="1.5"/><circle cx="28" cy="29" r="11.5" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.6"/><path d="M24.3 21.3l1.4 2.4M28 20.3v2.7M31.7 21.3l-1.4 2.4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="23.9" cy="28.7" r="1.7" fill="currentColor"/><circle cx="32.1" cy="28.7" r="1.7" fill="currentColor"/><path d="M26.6 31.3h2.8l-1.4 1.6z" fill="currentColor"/></g><g id="ktb-sr-disk"><circle cx="42.6" cy="42.6" r="8.4" fill="var(--ktb-sr-disk,#fff)" stroke="currentColor" stroke-width="1.9"/></g><g id="ktb-sr-mouth-happy"><path d="M28 32.9c0 1.5-1.5 1.8-2.4 1.3M28 32.9c0 1.5 1.5 1.8 2.4 1.3" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></g><g id="ktb-sr-mouth-o"><circle cx="28" cy="34.2" r="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/></g></defs><symbol id="ktb-sr-stamp-checked" viewBox="0 0 56 56"><use href="#ktb-sr-ring"/><use href="#ktb-sr-face"/><use href="#ktb-sr-mouth-happy"/><use href="#ktb-sr-disk"/><path d="M38.6 42.9l2.7 2.7 5-5.3" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ktb-sr-stamp-alert" viewBox="0 0 56 56"><use href="#ktb-sr-ring"/><use href="#ktb-sr-face"/><use href="#ktb-sr-mouth-o"/><use href="#ktb-sr-disk"/><path d="M42.6 38.2v5.3" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><circle cx="42.6" cy="46.4" r="1.35" fill="currentColor"/></symbol><symbol id="ktb-sr-stamp-corrected" viewBox="0 0 56 56"><use href="#ktb-sr-ring"/><use href="#ktb-sr-face"/><use href="#ktb-sr-mouth-happy"/><use href="#ktb-sr-disk"/><path d="M46.1 41.1a4.3 4.3 0 1 0 .6 3.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M45.9 38.7l.3 2.6-2.6.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="ktb-sr-stamp-unknown" viewBox="0 0 56 56"><use href="#ktb-sr-ring-dash"/><use href="#ktb-sr-face"/><use href="#ktb-sr-disk"/><path d="M40.2 40.6a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="42.6" cy="46.5" r="1.3" fill="currentColor"/></symbol></svg>
 <header><div class="wrap">
   <div class="brandrow"><a href="/" aria-label="Korea Travel Bible"><img src="../../assets/seori-logo.png" alt="" width="46" height="46" decoding="async"></a><div class="kicker">Korea Travel Bible · 韓国交通アラート</div></div>
   <h1>ソウル、12月31日：大晦日の休みゼロ — 105/109確認、今夜カウントダウン</h1>
@@ -322,6 +356,7 @@ footer .stamp{display:block;margin:0 0 6px;font-weight:800;color:#14563a}
     <li><span class="nm">トックク配布は中止・06:10の登山は中止の場合あり</span><span class="tx">1月1日08:00の希望トックク配布は中止です。1月1日06:10の日の出登山は強風の場合中止されることがあります：風速10m/s以上で屋外プログラムが制限、16m/s以上で延期または中止となり、変更は公式サイトで告知されます。登山は確定通知を受けた600人が対象（登山券配布05:00〜06:00）で、それ以外のプログラムは誰でも無料です。</span></li>
   </ul></div>
 </section>
+<div class="ktb-sr ktb-sr--alert" role="img" aria-label="ソリが本日確認 — 発令中の注意報あり 発令中 12 件 · 確認 2026-12-31 17:17 KST. AI 支援で制作したキャラクター風バッジ."><svg class="ktb-sr-stamp" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" focusable="false"><use href="#ktb-sr-stamp-alert"></use></svg><span class="ktb-sr-txt"><strong class="ktb-sr-main">ソリが本日確認 — 発令中の注意報あり</strong><span class="ktb-sr-sub">発令中 12 件 · 確認 2026-12-31 17:17 KST</span><span class="ktb-sr-ai">AI 支援で制作したキャラクター風バッジ</span></span></div>
 <section class="status">
   <p class="badge">本日 — 休みゼロ・105/109確認（4か所週次） · 大晦日：広安里カウントダウン23:50 · Nソウルタワーケーブルカー24:00 · 宗廟時間制観覧 · 今夜21:00から寒波注意報（ソウル・仁川・京畿・釜山・済州） · 済州道山間 17:00から大雪注意報（第12-359号） · 済州中山間 大雪予備特報（1日00:00〜06:00、第12-71号）</p>
   <p class="sb">本日12月31日（木）は105/109か所を確認、休みはなく（営業99・告知ありの営業6）、残り4か所は週次確認の路上アンカーです。今夜：広安里ドローン×レーザー「2027カウントダウン」23:50（交通規制23:00〜01:00、悪天候で中止の可能性）、Nソウルタワーケーブルカー24:00まで、宗廟は時間制観覧、DDPメディアファサードとトゥクソム夜間サウナは最終日、普信閣の除夜の鐘（鍾路18:00〜07:00通行止め・終電02:00まで）。ソウル交通公社は今夜23:30から4号線恵化駅（恵化→東大門歴史文化公園4番出口→恵化）で集会が予定され、列車の遅延や無停車通過の可能性があると告知しています。1月4日08:00ソウル駅（4号線）、14:00市庁駅（2号線）にも集会が予告されています。明日1月1日（金）は6か所が休み：DDP（#13）、ザ・現代ソウル（#17）、真珠屋（#53）、国立中央博物館（#66）、リーウム（#78）、MMCAソウル（#81）、加えて白浅灘案内センター。Nソウルタワー展望台は1月1日〜3月31日休止。天気：気象庁特報第12-355号（11:00発表）は、今夜21:00からソウル・仁川（甕津を除く）・京畿・釜山・済州7地区に寒波注意報を、21:00から江原道山間部と奉化山間部に寒波警報を発効します。西海5島（白翎島・大青島）の強風注意報は11:00から、西海中部北・南外海の風浪注意報は13:00から。第12-354号の南海東部外海・済州島南東部・南西部外海の風浪注意報は継続し、江原東海岸・蔚珍の乾燥注意報も残ります。気象庁特報第12-359号（17:00発表）は済州道山間に17:00から大雪注意報を発効しました（解除予想なし）。1月1日00:00〜06:00の済州中山間（済州市・西帰浦市）大雪予備特報（気象庁 予備特報第12-71号、16:00。京畿・江原の大雪予備特報は解除）、今夜（仁川・京畿5市・済州）と1月1日00:00〜06:00（釜山・蔚山など）の強風予備特報も継続しています。ソウルは雪、17:17時点2℃（体感−1℃）、最高3℃・最低−8℃、降水確率79%。</p>

@@ -31,6 +31,8 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 
+import seori_stamp  # 서리 확인 도장 (Seori & World stage 1, 2026-12-31)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'hub', 'data', 'changelog.json')
 SITE = 'https://koreatravelbible.com'
@@ -61,6 +63,7 @@ COPY = {
         'src': 'Source',
         'open': 'What is open today →', 'alerts': 'Travel alerts →', 'home': 'Korea Travel Bible',
         'updated': 'Last updated',
+        'stamp_sub': '{n} entries in 7 days',
     },
     'ja': {
         'lang_attr': 'ja', 'locale': 'ja_JP',
@@ -72,6 +75,7 @@ COPY = {
         'src': '出典',
         'open': '今日の109スポットを見る →', 'alerts': '旅行の最新情報 →', 'home': 'Korea Travel Bible',
         'updated': '最終更新',
+        'stamp_sub': '過去7日 {n} 件',
     },
     'tw': {
         'lang_attr': 'zh-Hant', 'locale': 'zh_TW',
@@ -83,6 +87,7 @@ COPY = {
         'src': '來源',
         'open': '看今天 109 處 →', 'alerts': '旅遊最新提醒 →', 'home': 'Korea Travel Bible',
         'updated': '最後更新',
+        'stamp_sub': '近 7 天 {n} 筆',
     },
     'cn': {
         'lang_attr': 'zh-CN', 'locale': 'zh_CN',
@@ -94,6 +99,7 @@ COPY = {
         'src': '来源',
         'open': '看今天 109 个地点 →', 'alerts': '旅游最新提醒 →', 'home': 'Korea Travel Bible',
         'updated': '最后更新',
+        'stamp_sub': '近 7 天 {n} 条',
     },
     'es': {
         'lang_attr': 'es', 'locale': 'es_ES',
@@ -105,6 +111,7 @@ COPY = {
         'src': 'Fuente',
         'open': 'Qué está abierto hoy →', 'alerts': 'Avisos de viaje →', 'home': 'Korea Travel Bible',
         'updated': 'Última actualización',
+        'stamp_sub': '{n} entradas en 7 días',
     },
 }
 
@@ -226,14 +233,17 @@ def build_page(doc, lang):
         f'<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-{lang}-1200x630.png">',
         '<meta name="twitter:card" content="summary">',
         '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>',
-        '<style>' + CSS.strip() + '</style>',
+        '<style>' + (CSS + seori_stamp.CSS).strip() + '</style>',
         ANALYTICS_TAG,
     ]
     if lang != 'cn':
         head.append(SHARE_TAG)
     head.append('</head>')
 
-    b = ['<body>', '<div class="wrap">', '<header>',
+    _sr_state = seori_stamp.resolve('corrected', meta['updated'], seori_stamp.kst_today())
+    _sr_sub = c['stamp_sub'].format(n=len(items))
+    _sr_html = seori_stamp.render(lang, _sr_state, meta['updated'], None, _sr_sub)
+    b = ['<body>', seori_stamp.SPRITE, '<div class="wrap">', '<header>',
          f'  <p class="brand"><a href="{lk["home"]}">{esc(c["home"])}</a></p>',
          f'  <h1>{esc(c["h1"])}</h1>',
          f'  <p class="lead">{esc(c["intro"])}</p>',
@@ -242,6 +252,7 @@ def build_page(doc, lang):
          f'<a href="{lk["open"]}">{esc(c["open"])}</a>'
          f'<a href="{lk["alerts"]}">{esc(c["alerts"])}</a></nav>',
          f'  <p class="updated">{esc(c["updated"])}: {esc(meta["updated"])} KST</p>',
+         '  ' + _sr_html,
          '</header>', '<main>', '<ol class="cl">']
     for it in items:
         typ = it['type'] if it['type'] in ('change', 'correction', 'new', 'warning') else 'change'
