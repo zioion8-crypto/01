@@ -1,13 +1,13 @@
 {
  "meta": {
-  "purpose": "External-platform popular-spot supply rows from Haepi/Jije research (752) — round 12 (2026-12-31). Main source for the cn market, which has no Google Trends geo.",
+  "purpose": "External-platform popular-spot supply rows from Haepi/Jije research (752) — round 13 (2027-01-01). Main source for the cn market, which has no Google Trends geo.",
   "rule": "Public external rankings only, with source URL, date and original rank. No internal data.",
   "schema": "rows[]: {market: en|ja|tw|cn|es, term: spots.json canonical name in the market language (en / ja / zh field for tw / cn / es (en fallback when es is null)), spotNo: 109-spot list number, platform, geo: country/region code, window: 7d, date: YYYY-MM-DD, rank: 1.. within market, sourceRank: original rank on the platform when published, url: source link, note: Korean memo incl. original wording and today status}",
-  "generatedAt": "2026-12-31T04:00:00+09:00",
-  "date": "2026-12-31",
-  "round": 12,
-  "aliasFix": "문서번호 758 — every term equals the exact spots.json field for the market language (tw=zh, cn=cn, ja=ja, en=en, es=es else en); all rows carry integer spotNo (validated against spots.json fetched 2026-12-31 03:15 KST, verifiedDate 2026-12-30).",
-  "method": "Non-logged-in public web only, checked 2026-12-31 03:15-04:05 KST. Round-11 source URLs re-checked today (22 URLs: 21 HTTP 200, 1 HTTP 403 — tripadvisor.com 403 as before). Source freshness re-read today: hallyuroute.com Updated 2026-12-30 (round 11: 12-29; body text unchanged, date only); utravel.com.hk dateModified 2026-12-29 16:30 HKT (unchanged); korearian.com ja/zh-tw dateModified 2026-12-28 (unchanged); information-pb.com 情報確認日 2026-12-20, dateModified 12-27 (unchanged); walkertour.net 2026-12-18; creatrip.com/es 2026-12-04; ryumokmin 2026-12-18; mk.co.kr 2026-12-15 (all unchanged). No new published ranking or numbered list for the 109 map-pack spots was found on this check (Baidu captcha, Xiaohongshu login wall, TripAdvisor 403 as before), so the 76 round-11 rows are retained with date and Thursday status notes refreshed for 2026-12-31 (Thu). Today 12-31 Thu closed 0 spots among the 109; none of the 76 rows is closed. #27 Gwangalli countdown 23:50 (3,000 drones + laser) tonight; #16 Namsan cable car extended to midnight; #67 Jongmyo timed-entry day; #35 Seongsan Ilchulbong 06:00-18:00 and the 34th Seongsan Sunrise Festival opens today (reduced: fireworks moved to 18:00, midnight countdown and Jan 1 rice-cake soup cancelled, Jan 1 06:10 climb may be cancelled by strong wind; strong-wind preliminary advisory for 12-31 night).",
+  "generatedAt": "2027-01-01T04:00:00+09:00",
+  "date": "2027-01-01",
+  "round": 13,
+  "aliasFix": "문서번호 758 — every term equals the exact spots.json field for the market language (tw=zh, cn=cn, ja=ja, en=en, es=es else en); all rows carry integer spotNo (validated against spots.json fetched 2027-01-01 03:15 KST, verifiedDate 2026-12-31).",
+  "method": "Non-logged-in public web only, checked 2027-01-01 03:15-04:05 KST. Round-12 source URLs re-checked today (22 URLs: 21 HTTP 200, 1 HTTP 403 — tripadvisor.com 403 as before). Source freshness re-read today: hallyuroute.com Updated 2026-12-31 (round 12: 12-30; body text unchanged, date only); utravel.com.hk dateModified 2026-12-29 16:30 HKT; korearian.com ja/zh-tw dateModified 2026-12-28; information-pb.com 情報確認日 2026-12-20, dateModified 12-27; walkertour.net 2026-12-18; creatrip.com/es 2026-12-04; ryumokmin 2026-12-18; mk.co.kr 2026-12-15 (all unchanged). No new published ranking or numbered list for the 109 map-pack spots was found on this check (Baidu captcha, Xiaohongshu login wall, TripAdvisor 403 as before); new within-7-day January-2027 articles seen on public web (e.g. nowinkorea 12-30, secretseoul 12-29, the-frequent-traveler 12-29, trvlogue 12-31) carry no external search-ranking list of the 109 spots, so the 76 round-12 rows are retained with date and New Year holiday status notes refreshed for 2027-01-01 (Fri, New Year holiday). Today 2027-01-01 New Year holiday closed spots among the 109: #13 DDP, #17 The Hyundai Seoul, #53 Jinjujip, #66 National Museum of Korea, #78 Leeum, #81 MMCA Seoul (operator newyear entries; Kakao Friday DAY_OFF #13, #24, #53, #66, #78); #16 N Seoul Tower observatory closed 2027-01-01~03-31 (cable car runs 06:00-23:00). Rows containing #13 (6), #17 (3), #66 (3) carry the New Year holiday closure in note; #16 (6) carries the observatory closure; #14, #61 open; #35 Seongsan Ilchulbong 06:00-18:00, the 34th Seongsan Sunrise Festival sunrise climb cancelled (official notice 12-31 15:58 KST, no 05:00-06:00 ticket handout), Jeju strong-wind warning effective.",
   "round10": "Round 10 keeps 76 rows (cn 15, en 14, ja 21, tw 14, es 12) with 2026-12-29 date and Tuesday status notes; #14 rows (6) marked closed today (Tuesday day-off — Gyeongbokgung, #22 Jagalchi 5th Tue and #67 Jongmyo also closed but not in the 76 rows); #61 rows (2: cn 8, ja 10) open again 09:00~21:00; #10 rows (4) normal today; #66 rows Tue 09:30~17:30; #79 rows 10:30~22:00; #50 rows market ended 12-27, night sauna to 12-31; #16 rows observatory closure from 2027-01-01; #17 rows 2027-01-01 closure registered; #27 rows next show 12-31 23:50; hallyuroute.com updated 2026-12-28."
  },
  "rows": [
@@ -18,10 +18,10 @@
    "platform": "trip_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 1,
    "url": "https://gs.ctrip.com/html5/you/sight/234.html",
-   "note": "携程攻略 首尔景点人气榜 4위(원문 표기 景福宫). koreafactbook 5일行程 第1天 최상단. 오늘(12-31 목) 정상(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) 일치 · 카카오 목 09:00~17:00) · 2027-01-01 개방(09:00~17:00, 입장 16:00).",
+   "note": "携程攻略 首尔景点人气榜 4위(원문 표기 景福宫). koreafactbook 5일行程 第1天 최상단. 오늘(2027-01-01 금·신정) 개방(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) · 카카오 금 09:00~17:00).",
    "sourceRank": 4
   },
   {
@@ -31,10 +31,10 @@
    "platform": "trip_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 2,
    "url": "https://gs.ctrip.com/html5/you/sight/234.html",
-   "note": "携程攻略 首尔景点人气榜 6위(원문 표기 N首尔塔). 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(12-31 목) 정상(카카오 10:00~23:00, 공식 평일 10:00~22:30) · 남산케이블카 오늘(12-31) 10:00~24:00 해넘이 연장운행·2027-01-01 06:00~23:00 해맞이 조기운행(연말 공지) · 2027-01-01~03-31 전망대 임시 휴장(공식 공지 12-22, 2027-04 재개장 예정).",
+   "note": "携程攻略 首尔景点人气榜 6위(원문 표기 N首尔塔). 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(2027-01-01 금·신정) 전망대 임시 휴장 시작(2027-01-01~03-31, 공식 공지 12-22·2027-04 재개장 예정 · 1/1부터 YTN서울타워가 직접 운영) · 남산케이블카는 정상(1/1 06:00~23:00 해맞이 조기운행 공지 · 카카오 금 10:00~23:00).",
    "sourceRank": 6
   },
   {
@@ -44,10 +44,10 @@
    "platform": "trip_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 3,
    "url": "https://gs.ctrip.com/html5/you/sight/234.html",
-   "note": "携程攻略 首尔景点人气榜 8위. koreafactbook 第1天 포함. 오늘(12-31 목) 10:00~17:00.",
+   "note": "携程攻略 首尔景点人气榜 8위. koreafactbook 第1天 포함. 오늘(2027-01-01 금·신정) 10:00~17:00.",
    "sourceRank": 8
   },
   {
@@ -57,10 +57,10 @@
    "platform": "trip_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 4,
    "url": "https://gs.ctrip.com/html5/you/sight/234.html",
-   "note": "携程攻略 首尔景点人气榜 10위(원문 표기 乐天世界塔). 오늘(12-31 목) 10:30~22:00.",
+   "note": "携程攻略 首尔景点人气榜 10위(원문 표기 乐天世界塔). 오늘(2027-01-01 금·신정) 10:30~23:00(금·토 23:00).",
    "sourceRank": 10
   },
   {
@@ -70,10 +70,10 @@
    "platform": "mk_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 5,
    "url": "https://www.mk.co.kr/cn/culture/12234286",
-   "note": "MK中文 2026-12-14 보도(얀놀자리서치 2026 한국관광명소 500) 종합 1위(2년 연속). 오늘(12-31 목) 23:50 「2027 카운트다운」 1회(3,000대+레이저, 30분) — 공식 공지(광안리M드론 공식·Visit Busan, 12-22) 확인 · 교통통제 23:00~01:00 · 와이파이 21:00~01:00 중단 · 우천·강풍 시 취소·지연 가능.",
+   "note": "MK中文 2026-12-14 보도(얀놀자리서치 2026 한국관광명소 500) 종합 1위(2년 연속). 오늘(2027-01-01 금·신정) 정규 드론쇼 공지 없음 — 12-31 「2027 카운트다운」 23:50 1회 종료(카카오 이벤트 페이지 삭제 확인).",
    "sourceRank": 1
   },
   {
@@ -83,10 +83,10 @@
    "platform": "mk_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 6,
    "url": "https://www.mk.co.kr/cn/culture/12234286",
-   "note": "MK中文 같은 보도 종합 5위(전년 10위→5위). 오늘(12-31 목) 06:00~18:00(동절기, 매표 06:00~17:00) · 다음 휴관 2027-01-04(월, 첫째 월요일 — 공휴일이면 다음 날) — Visit Jeju 12-31 02:02 갱신·원장 등재(w:[1], nth:[1], shift) 확인 · 제34회 성산일출축제 오늘 개막(12/31~1/1) — 기상악화로 축소: 불꽃놀이 12/31 18:00 개막식과 함께(보도 18:30)·자정 카운트다운 취소, 1/1 떡국 나눔 취소, 1/1 06:10 해맞이 등반 강풍 시 취소 가능 · 강풍 예비특보(12/31 밤).",
+   "note": "MK中文 같은 보도 종합 5위(전년 10위→5위). 오늘(2027-01-01 금·신정) 06:00~18:00(동절기, 매표 06:00~17:00) — Visit Jeju 01-01 02:02 갱신·원장 등재(w:[1], nth:[1], shift) 확인 · 제34회 성산일출축제 해맞이 등반 취소(공식 공지 12-31 15:58 KST: 1/1 해맞이 등반 취소·05:00~06:00 등반권 배부 미실시) · 제주 강풍경보·대설주의보 발효.",
    "sourceRank": 5
   },
   {
@@ -96,10 +96,10 @@
    "platform": "mk_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 7,
    "url": "https://www.mk.co.kr/cn/culture/12234286",
-   "note": "MK中文 같은 보도 종합 9위(신규 1티어). 오늘(12-31 목) 정상(24시간 개방).",
+   "note": "MK中文 같은 보도 종합 9위(신규 1티어). 오늘(2027-01-01 금·신정) 정상(24시간 개방).",
    "sourceRank": 9
   },
   {
@@ -109,10 +109,10 @@
    "platform": "mk_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 8,
    "url": "https://www.mk.co.kr/cn/culture/12234286",
-   "note": "MK中文 같은 보도 종합 11위(전년 9위→11위). 오늘(12-31 목) 정상(09:00~21:00 · 궁능유적본부 1~12월 09:00~21:00) · 2027-01-01 개방(09:00~21:00).",
+   "note": "MK中文 같은 보도 종합 11위(전년 9위→11위). 오늘(2027-01-01 금·신정) 정상(09:00~21:00 · 궁능유적본부 1~12월 09:00~21:00 · 카카오 금 09:00~21:00).",
    "sourceRank": 11
   },
   {
@@ -122,10 +122,10 @@
    "platform": "qunar",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 9,
    "url": "https://touch.travel.qunar.com/smartlist/5600130",
-   "note": "去哪儿攻略 首尔必玩榜 榜单提及(원문 표기 弘益大学(弘大), 254点评·3篇榜单提及). 오늘(12-31 목) 정상."
+   "note": "去哪儿攻略 首尔必玩榜 榜单提及(원문 표기 弘益大学(弘大), 254点评·3篇榜单提及). 오늘(2027-01-01 금·신정) 정상."
   },
   {
    "market": "cn",
@@ -134,10 +134,10 @@
    "platform": "qunar",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 10,
    "url": "https://touch.travel.qunar.com/smartlist/5600130",
-   "note": "去哪儿攻略 首尔必玩榜 榜单提及(148点评·2篇榜单提及). koreafactbook 第1天 포함. 오늘(12-31 목) 서울빛초롱축제 18:00~23:00(12/11~1/31)."
+   "note": "去哪儿攻略 首尔必玩榜 榜单提及(148点评·2篇榜单提及). koreafactbook 第1天 포함. 오늘(2027-01-01 금·신정) 서울빛초롱축제 18:00~23:00(12/11~1/31)."
   },
   {
    "market": "cn",
@@ -146,10 +146,10 @@
    "platform": "tripadvisor_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 11,
    "url": "https://www.tripadvisor.cn/Tourism-g294197-Seoul-Vacations.html",
-   "note": "TripAdvisor 中文版 首尔景点 목록 상위(2번째 표시). koreafactbook 第2天 南大门市场 포함. 오늘(12-31 목) 정상(일요일 휴무, 목요일 영업).",
+   "note": "TripAdvisor 中文版 首尔景点 목록 상위(2번째 표시). koreafactbook 第2天 南大门市场 포함. 오늘(2027-01-01 금·신정) 정상(일요일 휴무, 금요일 영업 · 카카오 NO_DAY_OFF_INFO).",
    "sourceRank": 2
   },
   {
@@ -159,10 +159,10 @@
    "platform": "tripadvisor_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 12,
    "url": "https://www.tripadvisor.cn/Tourism-g294197-Seoul-Vacations.html",
-   "note": "TripAdvisor 中文版 首尔景点 목록. DDP 미디어파사드 12/17~31. 오늘(12-31 목) 정상(10:00~20:00) · Seoul Light DDP 주요 미디어파사드 쇼 오늘(12/31) 마지막 날(행사 자체는 1/31까지) · 2027-01-01 휴무."
+   "note": "TripAdvisor 中文版 首尔景点 목록. DDP 미디어파사드 12/17~31. 오늘(2027-01-01 금·신정) 신정 휴무(원장 hol:newyear · 카카오 금 DAY_OFF) · 1/2 재개 10:00~20:00(주요 미디어파사드 쇼는 12-31 종료)."
   },
   {
    "market": "cn",
@@ -171,10 +171,10 @@
    "platform": "weibo",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 13,
    "url": "https://www.sina.cn/weibo/detail/5373472507429950.html",
-   "note": "新浪微博 旅游博主 2026-12-07 「首尔圣诞别去明洞」 5개 기지 중 圣水一条街(원문 표기 圣水洞). 오늘(12-31 목) 정상."
+   "note": "新浪微博 旅游博主 2026-12-07 「首尔圣诞别去明洞」 5개 기지 중 圣水一条街(원문 표기 圣水洞). 오늘(2027-01-01 금·신정) 정상."
   },
   {
    "market": "cn",
@@ -183,10 +183,10 @@
    "platform": "weibo",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 14,
    "url": "https://www.sina.cn/weibo/detail/5373472507429950.html",
-   "note": "같은 2026-12-07 微博 글 COEX星空图书馆(크리스마스 테마) 언급. 오늘(12-31 목) 10:30~22:00."
+   "note": "같은 2026-12-07 微博 글 COEX星空图书馆(크리스마스 테마) 언급. 오늘(2027-01-01 금·신정) 10:30~22:00."
   },
   {
    "market": "cn",
@@ -195,10 +195,10 @@
    "platform": "walkertour_cn",
    "geo": "CN",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 15,
    "url": "https://walkertour.net/a/seoul-christmas-map-2026/",
-   "note": "Walkertour 中文 서울 크리스마스 지도(2026-12-18 갱신) 「首尔光·光化门」「光化门圣诞市集」 12/11~1/10 언급. 서울시 2026 서울윈터페스티벌 안내(12-18)와 일치. 오늘(12-31 목) 광화문마켓 17:30~22:00(일~목, 금·토 22:30), 서울라이트 18:00~23:00(12/11~1/10) · notice asOf 12-23 유지."
+   "note": "Walkertour 中文 서울 크리스마스 지도(2026-12-18 갱신) 「首尔光·光化门」「光化门圣诞市集」 12/11~1/10 언급. 서울시 2026 서울윈터페스티벌 안내(12-18)와 일치. 오늘(2027-01-01 금·신정) 광화문마켓 17:30~22:00(일~목, 금·토 22:30), 서울라이트 18:00~23:00(12/11~1/10) · notice asOf 12-23 유지."
   },
   {
    "market": "en",
@@ -207,10 +207,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 1,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor Things to Do 서울 1위(리뷰 11,170). 오늘(12-31 목) 정상(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) 일치 · 카카오 목 09:00~17:00) · 2027-01-01 개방(09:00~17:00, 입장 16:00).",
+   "note": "TripAdvisor Things to Do 서울 1위(리뷰 11,170). 오늘(2027-01-01 금·신정) 개방(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) · 카카오 금 09:00~17:00).",
    "sourceRank": 1
   },
   {
@@ -220,10 +220,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 2,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor 서울 3위(리뷰 9,694). The Seoulist 12-17 겨울 가이드 언급. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(12-31 목) 정상(카카오 10:00~23:00, 공식 평일 10:00~22:30) · 남산케이블카 오늘(12-31) 10:00~24:00 해넘이 연장운행·2027-01-01 06:00~23:00 해맞이 조기운행(연말 공지) · 2027-01-01~03-31 전망대 임시 휴장(공식 공지 12-22, 2027-04 재개장 예정).",
+   "note": "TripAdvisor 서울 3위(리뷰 9,694). The Seoulist 12-17 겨울 가이드 언급. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(2027-01-01 금·신정) 전망대 임시 휴장 시작(2027-01-01~03-31, 공식 공지 12-22·2027-04 재개장 예정 · 1/1부터 YTN서울타워가 직접 운영) · 남산케이블카는 정상(1/1 06:00~23:00 해맞이 조기운행 공지 · 카카오 금 10:00~23:00).",
    "sourceRank": 3
   },
   {
@@ -233,10 +233,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 3,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor 서울 6위(리뷰 2,529). The Seoulist 12-17 관람시간·휴관일 언급(무료). 오늘(12-31 목) 09:30~17:30(공식 '오늘 관람 시간 9:30 - 17:30', 입장 마감 17:00) · 2027-01-01 휴관.",
+   "note": "TripAdvisor 서울 6위(리뷰 2,529). The Seoulist 12-17 관람시간·휴관일 언급(무료). 오늘(2027-01-01 금·신정) 신정 휴관(공식 museum.go.kr '오늘 관람 시간 휴관'·휴관일 2027년 1월1일 · 카카오 금 DAY_OFF · 원장 hol:newyear) · 1/2 재개 09:30~21:00.",
    "sourceRank": 6
   },
   {
@@ -246,10 +246,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 4,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor 서울 7위(리뷰 4,049). Stripes Korea(12-18)·yourfriendinkorea(12-04) 서울 등불축제(12/11~1/31) 언급. 오늘(12-31 목) 서울빛초롱축제 18:00~23:00(12/11~1/31).",
+   "note": "TripAdvisor 서울 7위(리뷰 4,049). Stripes Korea(12-18)·yourfriendinkorea(12-04) 서울 등불축제(12/11~1/31) 언급. 오늘(2027-01-01 금·신정) 서울빛초롱축제 18:00~23:00(12/11~1/31).",
    "sourceRank": 7
   },
   {
@@ -259,10 +259,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 5,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor 서울 9위(리뷰 5,434). 오늘(12-31 목) 10:00~17:00.",
+   "note": "TripAdvisor 서울 9위(리뷰 5,434). 오늘(2027-01-01 금·신정) 10:00~17:00.",
    "sourceRank": 9
   },
   {
@@ -272,10 +272,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 6,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor 서울 11위(리뷰 2,971). 오늘(12-31 목) 정상(일요일 휴무, 목요일 영업).",
+   "note": "TripAdvisor 서울 11위(리뷰 2,971). 오늘(2027-01-01 금·신정) 정상(일요일 휴무, 금요일 영업 · 카카오 NO_DAY_OFF_INFO).",
    "sourceRank": 11
   },
   {
@@ -285,10 +285,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 7,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor 서울 12위(리뷰 911). TripSapien 12월 적합도 1위(12-18 갱신)·Seoulist 12-17 언급. 오늘(12-31 목) 10:30~22:00.",
+   "note": "TripAdvisor 서울 12위(리뷰 911). TripSapien 12월 적합도 1위(12-18 갱신)·Seoulist 12-17 언급. 오늘(2027-01-01 금·신정) 10:30~23:00(금·토 23:00).",
    "sourceRank": 12
   },
   {
@@ -298,10 +298,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 8,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor 서울 14위(리뷰 2,274). The Seoulist 12-17 Seoul Light DDP 12/17~31 언급. 오늘(12-31 목) 정상(10:00~20:00) · Seoul Light DDP 주요 미디어파사드 쇼 오늘(12/31) 마지막 날(행사 자체는 1/31까지) · 2027-01-01 휴무.",
+   "note": "TripAdvisor 서울 14위(리뷰 2,274). The Seoulist 12-17 Seoul Light DDP 12/17~31 언급. 오늘(2027-01-01 금·신정) 신정 휴무(원장 hol:newyear · 카카오 금 DAY_OFF) · 1/2 재개 10:00~20:00(주요 미디어파사드 쇼는 12-31 종료).",
    "sourceRank": 14
   },
   {
@@ -311,10 +311,10 @@
    "platform": "stripes_korea",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 9,
    "url": "https://korea.stripes.com/travel/korea-holiday-illumination.html",
-   "note": "Stripes Korea 2026-12-18 서울 겨울 조명 기사 Gwanghwamun Square 언급(광화문마켓·Seoul Light 12/11~1/10). The Seoulist 12-17 동일. Hallyu Route 2026-12-29 갱신 가이드도 동일 일정 기재. 오늘(12-31 목) 광화문마켓 17:30~22:00(일~목, 금·토 22:30), 서울라이트 18:00~23:00(12/11~1/10) · notice asOf 12-23 유지."
+   "note": "Stripes Korea 2026-12-18 서울 겨울 조명 기사 Gwanghwamun Square 언급(광화문마켓·Seoul Light 12/11~1/10). The Seoulist 12-17 동일. Hallyu Route 2026-12-29 갱신 가이드도 동일 일정 기재. 오늘(2027-01-01 금·신정) 광화문마켓 17:30~22:00(일~목, 금·토 22:30), 서울라이트 18:00~23:00(12/11~1/10) · notice asOf 12-23 유지."
   },
   {
    "market": "en",
@@ -323,10 +323,10 @@
    "platform": "stripes_korea",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 10,
    "url": "https://korea.stripes.com/travel/korea-holiday-illumination.html",
-   "note": "Stripes Korea 2026-12-18 The Hyundai Seoul 크리스마스 빌리지 언급. Inside Seoul 12-13 H-Village(12/31까지). 오늘(12-31 목) 카카오 행사 페이지 10:30~19:30(오매칭 — 오늘 12/31까지만 표시) — 백화점 공식 평일 10:30~20:00 · 2027-01-01 휴점(현대백화점 공식 공지 12-24 · 원장 newyear 등재)."
+   "note": "Stripes Korea 2026-12-18 The Hyundai Seoul 크리스마스 빌리지 언급. Inside Seoul 12-13 H-Village(12/31까지). 오늘(2027-01-01 금·신정) 신정 휴점(현대백화점 공식 공지 12-24 · 원장 hol:newyear 등재) · 카카오 금 값 없음(NO_DAY_OFF_INFO — 12-31까지 표시되던 오매칭 행사 페이지 종료)."
   },
   {
    "market": "en",
@@ -335,10 +335,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 11,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor 서울 13위(리뷰 487). 오늘(12-31 목) 10:30~22:00.",
+   "note": "TripAdvisor 서울 13위(리뷰 487). 오늘(2027-01-01 금·신정) 10:30~22:00.",
    "sourceRank": 13
   },
   {
@@ -348,10 +348,10 @@
    "platform": "tripadvisor",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 12,
    "url": "https://www.tripadvisor.com/Attractions-g294197-Activities-Seoul.html",
-   "note": "TripAdvisor 서울 19위(리뷰 2,314). 오늘(12-31 목) 정상.",
+   "note": "TripAdvisor 서울 19위(리뷰 2,314). 오늘(2027-01-01 금·신정) 정상.",
    "sourceRank": 19
   },
   {
@@ -361,10 +361,10 @@
    "platform": "stripes_korea",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 13,
    "url": "https://korea.stripes.com/travel/korea-holiday-illumination.html",
-   "note": "Stripes Korea 2026-12-18 Gwangjang Market 먹거리 언급. TripAdvisor 서울 25위(리뷰 2,369). 오늘(12-31 목) 정상."
+   "note": "Stripes Korea 2026-12-18 Gwangjang Market 먹거리 언급. TripAdvisor 서울 25위(리뷰 2,369). 오늘(2027-01-01 금·신정) 정상."
   },
   {
    "market": "en",
@@ -373,10 +373,10 @@
    "platform": "hallyuroute",
    "geo": "US",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 14,
    "url": "https://hallyuroute.com/guides/seoul-winter-festival-2026-stay-guide",
-   "note": "Hallyu Route 2026-12-30 갱신 서울윈터페스티벌 가이드 Ttukseom Hangang Park 언급(12/24~27 한강 크리스마스마켓·12/24~31 야간 사우나). Walkertour(2026-12-18 갱신) 서울 크리스마스 지도도 동일 언급. 오늘(12-31 목) 한강 크리스마스 마켓은 12-27 종료 · 야간 사우나 12/24~31(오늘 마지막 날)."
+   "note": "Hallyu Route 2026-12-31 갱신 서울윈터페스티벌 가이드 Ttukseom Hangang Park 언급(12/24~27 한강 크리스마스마켓·12/24~31 야간 사우나). Walkertour(2026-12-18 갱신) 서울 크리스마스 지도도 동일 언급. 오늘(2027-01-01 금·신정) 한강 크리스마스 마켓·야간 사우나 모두 종료(12/31)."
   },
   {
    "market": "ja",
@@ -385,10 +385,10 @@
    "platform": "korearian_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 1,
    "url": "https://korearian.com/ja/things-to-do-in-seoul/",
-   "note": "Korearian 日本語版 2026-12-28 갱신(발행 12-18) 18곳 중 1위. 4travel 쿠치쿠미 1위·트립인(10-22) 1위·MK(12-15) 25위. 오늘(12-31 목) 정상(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) 일치 · 카카오 목 09:00~17:00) · 2027-01-01 개방(09:00~17:00, 입장 16:00).",
+   "note": "Korearian 日本語版 2026-12-28 갱신(발행 12-18) 18곳 중 1위. 4travel 쿠치쿠미 1위·트립인(10-22) 1위·MK(12-15) 25위. 오늘(2027-01-01 금·신정) 개방(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) · 카카오 금 09:00~17:00).",
    "sourceRank": 1
   },
   {
@@ -398,10 +398,10 @@
    "platform": "korearian_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 2,
    "url": "https://korearian.com/ja/things-to-do-in-seoul/",
-   "note": "Korearian 18곳 중 3위. MK 2026 한국관광명소 500 6위·트립인 7위. 오늘(12-31 목) 10:00~17:00.",
+   "note": "Korearian 18곳 중 3위. MK 2026 한국관광명소 500 6위·트립인 7위. 오늘(2027-01-01 금·신정) 10:00~17:00.",
    "sourceRank": 3
   },
   {
@@ -411,10 +411,10 @@
    "platform": "korearian_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 3,
    "url": "https://korearian.com/ja/things-to-do-in-seoul/",
-   "note": "Korearian 18곳 중 5위. 트립인 5위. MK에서는 300위권 밖(전년 89위→하락) 보도. 오늘(12-31 목) 정상.",
+   "note": "Korearian 18곳 중 5위. 트립인 5위. MK에서는 300위권 밖(전년 89위→하락) 보도. 오늘(2027-01-01 금·신정) 정상.",
    "sourceRank": 5
   },
   {
@@ -424,10 +424,10 @@
    "platform": "korearian_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 4,
    "url": "https://korearian.com/ja/things-to-do-in-seoul/",
-   "note": "Korearian 8위. 트립인 13위·타비루트 11위. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(12-31 목) 정상(카카오 10:00~23:00, 공식 평일 10:00~22:30) · 남산케이블카 오늘(12-31) 10:00~24:00 해넘이 연장운행·2027-01-01 06:00~23:00 해맞이 조기운행(연말 공지) · 2027-01-01~03-31 전망대 임시 휴장(공식 공지 12-22, 2027-04 재개장 예정).",
+   "note": "Korearian 8위. 트립인 13위·타비루트 11위. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(2027-01-01 금·신정) 전망대 임시 휴장 시작(2027-01-01~03-31, 공식 공지 12-22·2027-04 재개장 예정 · 1/1부터 YTN서울타워가 직접 운영) · 남산케이블카는 정상(1/1 06:00~23:00 해맞이 조기운행 공지 · 카카오 금 10:00~23:00).",
    "sourceRank": 8
   },
   {
@@ -437,10 +437,10 @@
    "platform": "korearian_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 5,
    "url": "https://korearian.com/ja/things-to-do-in-seoul/",
-   "note": "Korearian 13위(聖水とソウルの森). 타비루트 체험기 2위(12-11 집계). 오늘(12-31 목) 정상.",
+   "note": "Korearian 13위(聖水とソウルの森). 타비루트 체험기 2위(12-11 집계). 오늘(2027-01-01 금·신정) 정상.",
    "sourceRank": 13
   },
   {
@@ -450,10 +450,10 @@
    "platform": "korearian_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 6,
    "url": "https://korearian.com/ja/things-to-do-in-seoul/",
-   "note": "Korearian 6위(清渓川 산책로). 서울 등불축제 12/11~1/31. 오늘(12-31 목) 서울빛초롱축제 18:00~23:00(12/11~1/31).",
+   "note": "Korearian 6위(清渓川 산책로). 서울 등불축제 12/11~1/31. 오늘(2027-01-01 금·신정) 서울빛초롱축제 18:00~23:00(12/11~1/31).",
    "sourceRank": 6
   },
   {
@@ -463,10 +463,10 @@
    "platform": "korearian_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 7,
    "url": "https://korearian.com/ja/things-to-do-in-seoul/",
-   "note": "Korearian 17위(DDP). 트립인 15위. 오늘(12-31 목) 정상(10:00~20:00) · Seoul Light DDP 주요 미디어파사드 쇼 오늘(12/31) 마지막 날(행사 자체는 1/31까지) · 2027-01-01 휴무.",
+   "note": "Korearian 17위(DDP). 트립인 15위. 오늘(2027-01-01 금·신정) 신정 휴무(원장 hol:newyear · 카카오 금 DAY_OFF) · 1/2 재개 10:00~20:00(주요 미디어파사드 쇼는 12-31 종료).",
    "sourceRank": 17
   },
   {
@@ -476,10 +476,10 @@
    "platform": "korearian_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 8,
    "url": "https://korearian.com/ja/things-to-do-in-seoul/",
-   "note": "Korearian 16위(ピョルマダン図書館). 트립인 9위. 오늘(12-31 목) 10:30~22:00.",
+   "note": "Korearian 16위(ピョルマダン図書館). 트립인 9위. 오늘(2027-01-01 금·신정) 10:30~22:00.",
    "sourceRank": 16
   },
   {
@@ -489,10 +489,10 @@
    "platform": "korearian_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 9,
    "url": "https://korearian.com/ja/things-to-do-in-seoul/",
-   "note": "Korearian 10위(国立中央博物館, 무료). 트립인 17위. 오늘(12-31 목) 09:30~17:30(공식 '오늘 관람 시간 9:30 - 17:30', 입장 마감 17:00) · 2027-01-01 휴관.",
+   "note": "Korearian 10위(国立中央博物館, 무료). 트립인 17위. 오늘(2027-01-01 금·신정) 신정 휴관(공식 museum.go.kr '오늘 관람 시간 휴관'·휴관일 2027년 1월1일 · 카카오 금 DAY_OFF · 원장 hol:newyear) · 1/2 재개 09:30~21:00.",
    "sourceRank": 10
   },
   {
@@ -502,10 +502,10 @@
    "platform": "mk_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 10,
    "url": "https://www.mk.co.kr/jp/culture/12234286",
-   "note": "MK 日本語版 2026-12-15 얀놀자리서치 2026 한국관광명소 500 11위(전년 9위→11위). 오늘(12-31 목) 정상(09:00~21:00 · 궁능유적본부 1~12월 09:00~21:00) · 2027-01-01 개방(09:00~21:00).",
+   "note": "MK 日本語版 2026-12-15 얀놀자리서치 2026 한국관광명소 500 11위(전년 9위→11위). 오늘(2027-01-01 금·신정) 정상(09:00~21:00 · 궁능유적본부 1~12월 09:00~21:00 · 카카오 금 09:00~21:00).",
    "sourceRank": 11
   },
   {
@@ -515,10 +515,10 @@
    "platform": "francejp",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 11,
    "url": "https://francejp.com/kr/seoul-tourist-ranking-foreign-visitors/",
-   "note": "韓国タイムズ/フランスJP 2026-12-16 外国人訪問者データ 기사 弘大 언급. Korearian 12위. 오늘(12-31 목) 정상."
+   "note": "韓国タイムズ/フランスJP 2026-12-16 外国人訪問者データ 기사 弘大 언급. Korearian 12위. 오늘(2027-01-01 금·신정) 정상."
   },
   {
    "market": "ja",
@@ -527,10 +527,10 @@
    "platform": "mk_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 12,
    "url": "https://www.mk.co.kr/jp/culture/12234286",
-   "note": "MK 日本語版 2026-12-15 얀놀자리서치 종합 1위(2년 연속). 오늘(12-31 목) 23:50 「2027 카운트다운」 1회(3,000대+레이저, 30분) — 공식 공지(광안리M드론 공식·Visit Busan, 12-22) 확인 · 교통통제 23:00~01:00 · 와이파이 21:00~01:00 중단 · 우천·강풍 시 취소·지연 가능.",
+   "note": "MK 日本語版 2026-12-15 얀놀자리서치 종합 1위(2년 연속). 오늘(2027-01-01 금·신정) 정규 드론쇼 공지 없음 — 12-31 「2027 카운트다운」 23:50 1회 종료(카카오 이벤트 페이지 삭제 확인).",
    "sourceRank": 1
   },
   {
@@ -540,10 +540,10 @@
    "platform": "mk_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 13,
    "url": "https://www.mk.co.kr/jp/culture/12234286",
-   "note": "MK 日本語版 같은 보도 5위(전년 10위→5위). 오늘(12-31 목) 06:00~18:00(동절기, 매표 06:00~17:00) · 다음 휴관 2027-01-04(월, 첫째 월요일 — 공휴일이면 다음 날) — Visit Jeju 12-31 02:02 갱신·원장 등재(w:[1], nth:[1], shift) 확인 · 제34회 성산일출축제 오늘 개막(12/31~1/1) — 기상악화로 축소: 불꽃놀이 12/31 18:00 개막식과 함께(보도 18:30)·자정 카운트다운 취소, 1/1 떡국 나눔 취소, 1/1 06:10 해맞이 등반 강풍 시 취소 가능 · 강풍 예비특보(12/31 밤).",
+   "note": "MK 日本語版 같은 보도 5위(전년 10위→5위). 오늘(2027-01-01 금·신정) 06:00~18:00(동절기, 매표 06:00~17:00) — Visit Jeju 01-01 02:02 갱신·원장 등재(w:[1], nth:[1], shift) 확인 · 제34회 성산일출축제 해맞이 등반 취소(공식 공지 12-31 15:58 KST: 1/1 해맞이 등반 취소·05:00~06:00 등반권 배부 미실시) · 제주 강풍경보·대설주의보 발효.",
    "sourceRank": 5
   },
   {
@@ -553,10 +553,10 @@
    "platform": "mk_ja",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 14,
    "url": "https://www.mk.co.kr/jp/culture/12234286",
-   "note": "MK 日本語版 같은 보도 9위(「ソウルの森」). 오늘(12-31 목) 정상(24시간 개방).",
+   "note": "MK 日本語版 같은 보도 9위(「ソウルの森」). 오늘(2027-01-01 금·신정) 정상(24시간 개방).",
    "sourceRank": 9
   },
   {
@@ -566,10 +566,10 @@
    "platform": "information_pb",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 15,
    "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
-   "note": "Information-PB 日本語 ソウル観光おすすめ10選(情報確認日 2026-12-20, 검색메타 최종수정 12-27) 10곳 중 1위 景福宮. 오늘(12-31 목) 정상(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) 일치 · 카카오 목 09:00~17:00) · 2027-01-01 개방(09:00~17:00, 입장 16:00).",
+   "note": "Information-PB 日本語 ソウル観光おすすめ10選(情報確認日 2026-12-20, 검색메타 최종수정 12-27) 10곳 중 1위 景福宮. 오늘(2027-01-01 금·신정) 개방(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) · 카카오 금 09:00~17:00).",
    "sourceRank": 1
   },
   {
@@ -579,10 +579,10 @@
    "platform": "information_pb",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 16,
    "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
-   "note": "Information-PB 日本語 10곳 중 2위 北村韓屋村. 오늘(12-31 목) 10:00~17:00.",
+   "note": "Information-PB 日本語 10곳 중 2위 北村韓屋村. 오늘(2027-01-01 금·신정) 10:00~17:00.",
    "sourceRank": 2
   },
   {
@@ -592,10 +592,10 @@
    "platform": "information_pb",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 17,
    "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
-   "note": "Information-PB 日本語 10곳 중 5위 Nソウルタワー. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(12-31 목) 정상(카카오 10:00~23:00, 공식 평일 10:00~22:30) · 남산케이블카 오늘(12-31) 10:00~24:00 해넘이 연장운행·2027-01-01 06:00~23:00 해맞이 조기운행(연말 공지) · 2027-01-01~03-31 전망대 임시 휴장(공식 공지 12-22, 2027-04 재개장 예정).",
+   "note": "Information-PB 日本語 10곳 중 5위 Nソウルタワー. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(2027-01-01 금·신정) 전망대 임시 휴장 시작(2027-01-01~03-31, 공식 공지 12-22·2027-04 재개장 예정 · 1/1부터 YTN서울타워가 직접 운영) · 남산케이블카는 정상(1/1 06:00~23:00 해맞이 조기운행 공지 · 카카오 금 10:00~23:00).",
    "sourceRank": 5
   },
   {
@@ -605,10 +605,10 @@
    "platform": "information_pb",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 18,
    "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
-   "note": "Information-PB 日本語 10곳 중 6위 広蔵市場. 오늘(12-31 목) 정상.",
+   "note": "Information-PB 日本語 10곳 중 6위 広蔵市場. 오늘(2027-01-01 금·신정) 정상.",
    "sourceRank": 6
   },
   {
@@ -618,10 +618,10 @@
    "platform": "information_pb",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 19,
    "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
-   "note": "Information-PB 日本語 10곳 중 7위 DDP. 오늘(12-31 목) 정상(10:00~20:00) · Seoul Light DDP 주요 미디어파사드 쇼 오늘(12/31) 마지막 날(행사 자체는 1/31까지) · 2027-01-01 휴무.",
+   "note": "Information-PB 日本語 10곳 중 7위 DDP. 오늘(2027-01-01 금·신정) 신정 휴무(원장 hol:newyear · 카카오 금 DAY_OFF) · 1/2 재개 10:00~20:00(주요 미디어파사드 쇼는 12-31 종료).",
    "sourceRank": 7
   },
   {
@@ -631,10 +631,10 @@
    "platform": "information_pb",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 20,
    "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
-   "note": "Information-PB 日本語 10곳 중 8위 聖水洞・ソウルの森(서울숲). 오늘(12-31 목) 정상(24시간 개방).",
+   "note": "Information-PB 日本語 10곳 중 8위 聖水洞・ソウルの森(서울숲). 오늘(2027-01-01 금·신정) 정상(24시간 개방).",
    "sourceRank": 8
   },
   {
@@ -644,10 +644,10 @@
    "platform": "information_pb",
    "geo": "JP",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 21,
    "url": "https://information-pb.com/seoul-top-10-travel-guide-japanese/",
-   "note": "Information-PB 日本語 10곳 중 10위 弘大・延南洞. 오늘(12-31 목) 정상.",
+   "note": "Information-PB 日本語 10곳 중 10위 弘大・延南洞. 오늘(2027-01-01 금·신정) 정상.",
    "sourceRank": 10
   },
   {
@@ -657,10 +657,10 @@
    "platform": "korearian_tw",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 1,
    "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
-   "note": "Korearian 繁體版 2026-12-28 갱신(발행 12-18) 18곳 중 1위. Utravel(12-29) 4위·永安旅遊 TOP6. 오늘(12-31 목) 정상(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) 일치 · 카카오 목 09:00~17:00) · 2027-01-01 개방(09:00~17:00, 입장 16:00).",
+   "note": "Korearian 繁體版 2026-12-28 갱신(발행 12-18) 18곳 중 1위. Utravel(12-29) 4위·永安旅遊 TOP6. 오늘(2027-01-01 금·신정) 개방(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) · 카카오 금 09:00~17:00).",
    "sourceRank": 1
   },
   {
@@ -670,10 +670,10 @@
    "platform": "utravel_hk",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 2,
    "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
-   "note": "Utravel 2026-12-29 首爾必去景點 2위. Korearian 3위·永安旅遊 TOP5. 오늘(12-31 목) 10:00~17:00.",
+   "note": "Utravel 2026-12-29 首爾必去景點 2위. Korearian 3위·永安旅遊 TOP5. 오늘(2027-01-01 금·신정) 10:00~17:00.",
    "sourceRank": 2
   },
   {
@@ -683,10 +683,10 @@
    "platform": "utravel_hk",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 3,
    "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
-   "note": "Utravel 2026-12-29 1위(南山首爾塔). Korearian 8위·永安旅遊 TOP2. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(12-31 목) 정상(카카오 10:00~23:00, 공식 평일 10:00~22:30) · 남산케이블카 오늘(12-31) 10:00~24:00 해넘이 연장운행·2027-01-01 06:00~23:00 해맞이 조기운행(연말 공지) · 2027-01-01~03-31 전망대 임시 휴장(공식 공지 12-22, 2027-04 재개장 예정).",
+   "note": "Utravel 2026-12-29 1위(南山首爾塔). Korearian 8위·永安旅遊 TOP2. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(2027-01-01 금·신정) 전망대 임시 휴장 시작(2027-01-01~03-31, 공식 공지 12-22·2027-04 재개장 예정 · 1/1부터 YTN서울타워가 직접 운영) · 남산케이블카는 정상(1/1 06:00~23:00 해맞이 조기운행 공지 · 카카오 금 10:00~23:00).",
    "sourceRank": 1
   },
   {
@@ -696,10 +696,10 @@
    "platform": "korearian_tw",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 4,
    "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
-   "note": "Korearian 5위(廣藏市場). Utravel 5위. 오늘(12-31 목) 정상.",
+   "note": "Korearian 5위(廣藏市場). Utravel 5위. 오늘(2027-01-01 금·신정) 정상.",
    "sourceRank": 5
   },
   {
@@ -709,10 +709,10 @@
    "platform": "korearian_tw",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 5,
    "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
-   "note": "Korearian 6위(清溪川). ryumokmin(12-18) 清溪川 등불축제 12/11~1/31. 오늘(12-31 목) 서울빛초롱축제 18:00~23:00(12/11~1/31).",
+   "note": "Korearian 6위(清溪川). ryumokmin(12-18) 清溪川 등불축제 12/11~1/31. 오늘(2027-01-01 금·신정) 서울빛초롱축제 18:00~23:00(12/11~1/31).",
    "sourceRank": 6
   },
   {
@@ -722,10 +722,10 @@
    "platform": "utravel_hk",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 6,
    "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
-   "note": "Utravel 3위(東大門設計廣場 DDP). Korearian 17위·ryumokmin(12-18) DDP 光雕 12/17~31. 오늘(12-31 목) 정상(10:00~20:00) · Seoul Light DDP 주요 미디어파사드 쇼 오늘(12/31) 마지막 날(행사 자체는 1/31까지) · 2027-01-01 휴무.",
+   "note": "Utravel 3위(東大門設計廣場 DDP). Korearian 17위·ryumokmin(12-18) DDP 光雕 12/17~31. 오늘(2027-01-01 금·신정) 신정 휴무(원장 hol:newyear · 카카오 금 DAY_OFF) · 1/2 재개 10:00~20:00(주요 미디어파사드 쇼는 12-31 종료).",
    "sourceRank": 3
   },
   {
@@ -735,10 +735,10 @@
    "platform": "utravel_hk",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 7,
    "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
-   "note": "Utravel 27위 聖水洞. Korearian 13위(聖水和首爾林)·ryumokmin(12-18) 聖水洞. 오늘(12-31 목) 정상.",
+   "note": "Utravel 27위 聖水洞. Korearian 13위(聖水和首爾林)·ryumokmin(12-18) 聖水洞. 오늘(2027-01-01 금·신정) 정상.",
    "sourceRank": 27
   },
   {
@@ -748,10 +748,10 @@
    "platform": "utravel_hk",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 8,
    "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
-   "note": "Utravel 7위 星空圖書館. Korearian 16위(COEX星空圖書館). 오늘(12-31 목) 10:30~22:00.",
+   "note": "Utravel 7위 星空圖書館. Korearian 16위(COEX星空圖書館). 오늘(2027-01-01 금·신정) 10:30~22:00.",
    "sourceRank": 7
   },
   {
@@ -761,10 +761,10 @@
    "platform": "korearian_tw",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 9,
    "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
-   "note": "Korearian 13위「聖水和首爾林」(首爾林). Utravel 3회 언급. 오늘(12-31 목) 정상(24시간 개방).",
+   "note": "Korearian 13위「聖水和首爾林」(首爾林). Utravel 3회 언급. 오늘(2027-01-01 금·신정) 정상(24시간 개방).",
    "sourceRank": 13
   },
   {
@@ -774,10 +774,10 @@
    "platform": "korearian_tw",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 10,
    "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
-   "note": "Korearian 12위 弘大. Utravel 16위·ryumokmin(12-18) ⑤ 홍대. 오늘(12-31 목) 정상.",
+   "note": "Korearian 12위 弘大. Utravel 16위·ryumokmin(12-18) ⑤ 홍대. 오늘(2027-01-01 금·신정) 정상.",
    "sourceRank": 12
   },
   {
@@ -787,10 +787,10 @@
    "platform": "utravel_hk",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 11,
    "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
-   "note": "Utravel 「汝矣島現代百貨」 항목 — 크리스마스 빌리지(11/10~12/31). 오늘(12-31 목) 카카오 행사 페이지 10:30~19:30(오매칭 — 오늘 12/31까지만 표시) — 백화점 공식 평일 10:30~20:00 · 2027-01-01 휴점(현대백화점 공식 공지 12-24 · 원장 newyear 등재)."
+   "note": "Utravel 「汝矣島現代百貨」 항목 — 크리스마스 빌리지(11/10~12/31). 오늘(2027-01-01 금·신정) 신정 휴점(현대백화점 공식 공지 12-24 · 원장 hol:newyear 등재) · 카카오 금 값 없음(NO_DAY_OFF_INFO — 12-31까지 표시되던 오매칭 행사 페이지 종료)."
   },
   {
    "market": "tw",
@@ -799,10 +799,10 @@
    "platform": "korearian_tw",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 12,
    "url": "https://korearian.com/zh-tw/things-to-do-in-seoul/",
-   "note": "Korearian 15위(樂天世界塔首爾天空步道). Utravel SEOUL SKY 항목·ryumokmin ⑦. 오늘(12-31 목) 10:30~22:00.",
+   "note": "Korearian 15위(樂天世界塔首爾天空步道). Utravel SEOUL SKY 항목·ryumokmin ⑦. 오늘(2027-01-01 금·신정) 10:30~23:00(금·토 23:00).",
    "sourceRank": 15
   },
   {
@@ -812,10 +812,10 @@
    "platform": "utravel_hk",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 13,
    "url": "https://utravel.com.hk/news/detail/20029378/%E9%A6%96%E7%88%BE%E5%A5%BD%E5%8E%BB%E8%99%95-%E9%80%BE25%E5%80%8B%E6%8E%A8%E4%BB%8B%E9%99%84%E4%BA%A4%E9%80%9A-%E6%96%B0%E6%99%AF%E9%BB%9E-%E8%A6%AA%E5%AD%90%E9%81%8A-%E8%B3%BC%E7%89%A9-%E8%BF%91%E9%83%8A%E5%BF%85%E5%8E%BB%E5%9C%B0%E6%96%B9",
-   "note": "Utravel 24위 延南洞(京義線林道公園). ryumokmin ⑤ 延南洞·dailyview(12-07) No.9 延南洞. 오늘(12-31 목) 정상.",
+   "note": "Utravel 24위 延南洞(京義線林道公園). ryumokmin ⑤ 延南洞·dailyview(12-07) No.9 延南洞. 오늘(2027-01-01 금·신정) 정상.",
    "sourceRank": 22
   },
   {
@@ -825,10 +825,10 @@
    "platform": "ryumokmin",
    "geo": "TW",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 14,
    "url": "https://tw.ryumokmin.com/posts/seoul-attractions-map-winter-2026/",
-   "note": "ryumokmin 2026-12-18 겨울 지도 ③ 南大門市場. Visit Seoul 繁體(12-08) 남대문 시장 언급. 오늘(12-31 목) 정상(일요일 휴무, 목요일 영업)."
+   "note": "ryumokmin 2026-12-18 겨울 지도 ③ 南大門市場. Visit Seoul 繁體(12-08) 남대문 시장 언급. 오늘(2027-01-01 금·신정) 정상(일요일 휴무, 금요일 영업 · 카카오 NO_DAY_OFF_INFO)."
   },
   {
    "market": "es",
@@ -837,10 +837,10 @@
    "platform": "traveltheworld_es",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 1,
    "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
-   "note": "Top 10 cosas que hacer en Seúl #1(2026-02 게재, 2026-12-25 재열람). viviendodeviaje·viajeroscallejeros 목록 상위. 오늘(12-31 목) 정상(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) 일치 · 카카오 목 09:00~17:00) · 2027-01-01 개방(09:00~17:00, 입장 16:00).",
+   "note": "Top 10 cosas que hacer en Seúl #1(2026-02 게재, 2026-12-25 재열람). viviendodeviaje·viajeroscallejeros 목록 상위. 오늘(2027-01-01 금·신정) 개방(09:00~17:00, 입장 16:00 · 궁능유적본부 경복궁 1·2·11·12월 09:00~17:00(입장 16:00) · 카카오 금 09:00~17:00).",
    "sourceRank": 1
   },
   {
@@ -850,10 +850,10 @@
    "platform": "viviendodeviaje",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 2,
    "url": "https://www.viviendodeviaje.com/que-ver-y-hacer-en-seul/",
-   "note": "viviendodeviaje 「Qué ver en Seúl」 목록(2026-12-06 갱신) Bukchon Hanok Village. viajeroscallejeros 2위. 오늘(12-31 목) 10:00~17:00."
+   "note": "viviendodeviaje 「Qué ver en Seúl」 목록(2026-12-06 갱신) Bukchon Hanok Village. viajeroscallejeros 2위. 오늘(2027-01-01 금·신정) 10:00~17:00."
   },
   {
    "market": "es",
@@ -862,10 +862,10 @@
    "platform": "creatrip_es",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 3,
    "url": "https://creatrip.com/es/blog/15439",
-   "note": "Creatrip 2026-12-04 圣诞市集 기사 Seoul Sky 언급. viviendodeviaje·viajeroscallejeros 서울 스카이 항목. 오늘(12-31 목) 10:30~22:00."
+   "note": "Creatrip 2026-12-04 圣诞市集 기사 Seoul Sky 언급. viviendodeviaje·viajeroscallejeros 서울 스카이 항목. 오늘(2027-01-01 금·신정) 10:30~23:00(금·토 23:00)."
   },
   {
    "market": "es",
@@ -874,10 +874,10 @@
    "platform": "wonderkorea_es",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 4,
    "url": "https://www.wonderkorea.kr/es-es/articles/417",
-   "note": "Wonderkorea 2026-12-07 Mercado de Gwanghwamun·Luces 12/11~1/10. Creatrip 12-04 동일. 오늘(12-31 목) 광화문마켓 17:30~22:00(일~목, 금·토 22:30), 서울라이트 18:00~23:00(12/11~1/10) · notice asOf 12-23 유지."
+   "note": "Wonderkorea 2026-12-07 Mercado de Gwanghwamun·Luces 12/11~1/10. Creatrip 12-04 동일. 오늘(2027-01-01 금·신정) 광화문마켓 17:30~22:00(일~목, 금·토 22:30), 서울라이트 18:00~23:00(12/11~1/10) · notice asOf 12-23 유지."
   },
   {
    "market": "es",
@@ -886,10 +886,10 @@
    "platform": "daebak_es",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 5,
    "url": "https://daebak.co/es/blogs/daebak-daily/christmas-in-seoul-a-guide-to-markets-lights-festive-activities",
-   "note": "Daebak 2026-12-15 Cheonggyecheon 등불축제 12/11~1/31. Wonderkorea 12-07·viviendodeviaje 목록. 오늘(12-31 목) 서울빛초롱축제 18:00~23:00(12/11~1/31)."
+   "note": "Daebak 2026-12-15 Cheonggyecheon 등불축제 12/11~1/31. Wonderkorea 12-07·viviendodeviaje 목록. 오늘(2027-01-01 금·신정) 서울빛초롱축제 18:00~23:00(12/11~1/31)."
   },
   {
    "market": "es",
@@ -898,10 +898,10 @@
    "platform": "creatrip_es",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 6,
    "url": "https://creatrip.com/es/blog/15439",
-   "note": "Creatrip 2026-12-04 The Hyundai Seoul Christmas Village(11/10~12/31). Daebak 12-15 동일. 오늘(12-31 목) 카카오 행사 페이지 10:30~19:30(오매칭 — 오늘 12/31까지만 표시) — 백화점 공식 평일 10:30~20:00 · 2027-01-01 휴점(현대백화점 공식 공지 12-24 · 원장 newyear 등재)."
+   "note": "Creatrip 2026-12-04 The Hyundai Seoul Christmas Village(11/10~12/31). Daebak 12-15 동일. 오늘(2027-01-01 금·신정) 신정 휴점(현대백화점 공식 공지 12-24 · 원장 hol:newyear 등재) · 카카오 금 값 없음(NO_DAY_OFF_INFO — 12-31까지 표시되던 오매칭 행사 페이지 종료)."
   },
   {
    "market": "es",
@@ -910,10 +910,10 @@
    "platform": "traveltheworld_es",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 7,
    "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
-   "note": "Top 10 #10 Mercado de Namdaemun. Wonderkorea 12-07 Namdaemun 상인 언급. 오늘(12-31 목) 정상(일요일 휴무, 목요일 영업).",
+   "note": "Top 10 #10 Mercado de Namdaemun. Wonderkorea 12-07 Namdaemun 상인 언급. 오늘(2027-01-01 금·신정) 정상(일요일 휴무, 금요일 영업 · 카카오 NO_DAY_OFF_INFO).",
    "sourceRank": 10
   },
   {
@@ -923,10 +923,10 @@
    "platform": "traveltheworld_es",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 8,
    "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
-   "note": "Top 10 #3 Dongdaemun Design Plaza. Wonderkorea 12-07 DDP 미디어파사드 12/17~31. 오늘(12-31 목) 정상(10:00~20:00) · Seoul Light DDP 주요 미디어파사드 쇼 오늘(12/31) 마지막 날(행사 자체는 1/31까지) · 2027-01-01 휴무.",
+   "note": "Top 10 #3 Dongdaemun Design Plaza. Wonderkorea 12-07 DDP 미디어파사드 12/17~31. 오늘(2027-01-01 금·신정) 신정 휴무(원장 hol:newyear · 카카오 금 DAY_OFF) · 1/2 재개 10:00~20:00(주요 미디어파사드 쇼는 12-31 종료).",
    "sourceRank": 3
   },
   {
@@ -936,10 +936,10 @@
    "platform": "traveltheworld_es",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 9,
    "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
-   "note": "Top 10 #7 Museo Nacional. 오늘(12-31 목) 09:30~17:30(공식 '오늘 관람 시간 9:30 - 17:30', 입장 마감 17:00) · 2027-01-01 휴관.",
+   "note": "Top 10 #7 Museo Nacional. 오늘(2027-01-01 금·신정) 신정 휴관(공식 museum.go.kr '오늘 관람 시간 휴관'·휴관일 2027년 1월1일 · 카카오 금 DAY_OFF · 원장 hol:newyear) · 1/2 재개 09:30~21:00.",
    "sourceRank": 7
   },
   {
@@ -949,10 +949,10 @@
    "platform": "viviendodeviaje",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 10,
    "url": "https://www.viviendodeviaje.com/que-ver-y-hacer-en-seul/",
-   "note": "viviendodeviaje 목록 N Seoul Tower·Teleférico de Namsan. viajeroscallejeros 16위. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(12-31 목) 정상(카카오 10:00~23:00, 공식 평일 10:00~22:30) · 남산케이블카 오늘(12-31) 10:00~24:00 해넘이 연장운행·2027-01-01 06:00~23:00 해맞이 조기운행(연말 공지) · 2027-01-01~03-31 전망대 임시 휴장(공식 공지 12-22, 2027-04 재개장 예정)."
+   "note": "viviendodeviaje 목록 N Seoul Tower·Teleférico de Namsan. viajeroscallejeros 16위. 2027-01~03 전망대 임시 휴장 공지(공식 12-22·asOf 12-23, 2027-04 재개장 예정). 오늘(2027-01-01 금·신정) 전망대 임시 휴장 시작(2027-01-01~03-31, 공식 공지 12-22·2027-04 재개장 예정 · 1/1부터 YTN서울타워가 직접 운영) · 남산케이블카는 정상(1/1 06:00~23:00 해맞이 조기운행 공지 · 카카오 금 10:00~23:00)."
   },
   {
    "market": "es",
@@ -961,10 +961,10 @@
    "platform": "viajeroscallejeros",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 11,
    "url": "https://www.viajeroscallejeros.com/que-ver-en-seul/",
-   "note": "viajeroscallejeros 「32 lugares que ver en Seúl」 9번 청계천 설명 중 Mercado Gwangjang 언급(viviendodeviaje 목록에도 수록). 오늘(12-31 목) 정상."
+   "note": "viajeroscallejeros 「32 lugares que ver en Seúl」 9번 청계천 설명 중 Mercado Gwangjang 언급(viviendodeviaje 목록에도 수록). 오늘(2027-01-01 금·신정) 정상."
   },
   {
    "market": "es",
@@ -973,10 +973,10 @@
    "platform": "traveltheworld_es",
    "geo": "ES",
    "window": "7d",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "rank": 12,
    "url": "https://traveltheworld.es/corea-del-sur/top-10-cosas-que-hacer-en-seul",
-   "note": "Top 10 #9 Acuario de Coex. (es 명칭 없어 영문 정본 사용). 오늘(12-31 목) 10:00~20:00(공식 금일 운영시간, 마지막 입장 19:00).",
+   "note": "Top 10 #9 Acuario de Coex. (es 명칭 없어 영문 정본 사용). 오늘(2027-01-01 금·신정) 10:00~20:00(공식 금일 운영시간, 마지막 입장 19:00 · 연중무휴).",
    "sourceRank": 9
   }
  ]

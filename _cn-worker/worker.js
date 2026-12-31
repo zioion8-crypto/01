@@ -426,7 +426,7 @@ const CN_PAGES = [
      It is not tied to the daily spot pass — on a quiet day the page does not change
      and its lastmod must not claim it did. */
   /* 2026-12-31 (1337 · 1336): the public verified change log (/cn/changelog/ on the origin, canonical on this host like /alerts/). */
-  { path: '/changelog/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/changelog/', lastmod: '2027-01-01', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/alerts/', lastmod: '2026-12-11', live: 'alerts', priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-31: /help/ — night pharmacies, foreign-language clinics, 112/119 (origin /cn/help/, script-free, 5 languages). */
   { path: '/help/', lastmod: '2026-12-31', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
@@ -476,7 +476,7 @@ const CN_PAGES = [
      origin /cn/tools/<slug>/ now (title·h1·og:title Chinese), so their lastmod moves. */
   { path: '/tools/arrival-checklist/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/day-route/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/tools/order-card/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/order-card/', lastmod: '2027-01-01', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/seoul-transit-map/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/subway-cost-calc/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-30 (1300, KTX booking-open calculator pilot): EN·TW·CN only — no ja/es editions. */
