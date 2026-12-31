@@ -38,6 +38,29 @@
  },
  "items": [
   {
+   "id": "2026-12-31-kma-12-359-jeju-heavy-snow",
+   "date": "2026-12-31",
+   "time": "17:00 KST",
+   "type": "warning",
+   "text": {
+    "en": "KMA special report 12-359 (issued 17:00): a heavy-snow advisory for the Jeju highlands (Jeju-do mountain districts), in force from 17:00 — upgraded from the snow preliminary notice that had covered the highlands tonight 18:00–24:00 (no lift time given). The rest of the board stays: cold-wave advisory from 21:00 tonight for Seoul, Incheon (except Ongjin), Gyeonggi, Busan and seven Jeju districts; snow preliminary for Jeju City and Seogwipo mid-mountain on 1 January 00:00–06:00. Re-read at 17:05 KST: AMO 17:00 (METAR 310800Z) ICN light snow-rain 0.1 °C with an airport strong-wind advisory 19:00–10:00, PUS mostly cloudy 6.0 °C, CJU cloudy 10.0 °C (no warning at Gimhae or Jeju); Jeju Airport board 17:05 KST: the same 9 international flights cancelled (5 pre-cancelled Spring Airlines 9C, 4 Juneyao HO) and 4 domestic cancelled, with 14 domestic departures and 13 domestic arrivals delayed, none international.",
+    "ja": "気象庁特報第12-359号（17:00発表）：済州道山間（済州道山間地域）に17:00から大雪注意報を発効 — 今夜18:00〜24:00の済州道山間大雪予備特報からの引き上げ（解除予想なし）。その他の特報は維持：今夜21:00からソウル・仁川（甕津を除く）・京畿・釜山・済州7地区に寒波注意報、1月1日00:00〜06:00の済州市中山間・西帰浦市中山間大雪予備特報。17:05 KST再確認：AMO 17:00（METAR 310800Z）仁川は弱い雪混じりの雨0.1℃で空港強風特報19:00〜10:00、金海はくもり6.0℃、済州はくもり10.0℃（金海・済州は空港特報なし）。済州空港ボード17:05 KST：国際線9便欠航（春秋航空9C 5便が事前欠航、吉祥航空HO 4便）・国内線4便欠航は変わらず、国内線は出発14便・到着13便が遅延（国際線の遅延なし）。",
+    "tw": "氣象廳特報第12-359號（17:00發布）：濟州道山區（濟州道山區地域）17:00起大雪注意報 — 由今晚18:00〜24:00濟州道山區大雪預備特報升格（未發布解除預報）。其餘維持：今晚21:00起首爾・仁川（除甕津）・京畿・釜山・濟州7地區寒流注意報；1月1日00:00〜06:00濟州市中山間・西歸浦市中山間大雪預備特報。17:05 KST 再查：AMO 17:00（METAR 310800Z）仁川 弱雨夾雪0.1°C、機場強風特報19:00〜10:00；金海 多雲6.0°C；濟州 陰天10.0°C（金海・濟州無機場特報）。濟州機場看板17:05 KST：國際線9班取消（春秋航空 9C 5班預先取消、吉祥航空 HO 4班）、國內線4班取消不變，國內線出發14班・抵達13班延誤（國際線無延誤）。",
+    "cn": "气象厅特报第12-359号（17:00发布）：济州道山区（济州道山区地域）17:00起大雪注意报 — 由今晚18:00〜24:00济州道山区大雪预备特报升格（未发布解除预报）。其余维持：今晚21:00起首尔・仁川（除瓮津）・京畿・釜山・济州7地区寒潮注意报；1月1日00:00〜06:00济州市中山间・西归浦市中山间大雪预备特报。17:05 KST 再查：AMO 17:00（METAR 310800Z）仁川 弱雨夹雪0.1°C、机场强风特报19:00〜10:00；金海 多云6.0°C；济州 阴天10.0°C（金海・济州无机场特报）。济州机场看板17:05 KST：国际线9班取消（春秋航空 9C 5班预先取消、吉祥航空 HO 4班）、国内线4班取消不变，国内线出发14班・到达13班延误（国际线无延误）。",
+    "es": "Boletín especial 12-359 de la KMA (emitido a las 17:00): aviso de nevadas fuertes para la montaña de Jeju (distritos de montaña de Jeju-do), en vigor desde las 17:00 — eleva el aviso preliminar de nevadas que cubría la montaña esta noche 18:00–24:00 (sin hora de levantamiento). El resto no cambia: aviso de ola de frío desde las 21:00 para Seúl, Incheon (salvo Ongjin), Gyeonggi, Busan y siete distritos de Jeju; aviso preliminar de nevadas para la media montaña de Jeju-si y Seogwipo el 1 de enero 00:00–06:00. Releído a las 17:05 KST: AMO 17:00 (METAR 310800Z) ICN lluvia con nieve débil 0.1 °C con aviso aeronáutico de viento fuerte 19:00–10:00, PUS mayormente nublado 6.0 °C, CJU nublado 10.0 °C (sin aviso en Gimhae ni Jeju); panel de Jeju 17:05 KST: los mismos 9 vuelos internacionales cancelados (5 precancelados de Spring Airlines 9C, 4 de Juneyao HO) y 4 nacionales cancelados, con 14 salidas y 13 llegadas nacionales retrasadas y ninguna internacional."
+   },
+   "source": {
+    "label": {
+     "en": "KMA special report 12-359 (weather.go.kr)",
+     "ja": "気象庁 特報 第12-359号（weather.go.kr）",
+     "tw": "氣象廳 特報 第12-359號（weather.go.kr）",
+     "cn": "气象厅 特报 第12-359号（weather.go.kr）",
+     "es": "Boletín especial 12-359 de la KMA (weather.go.kr)"
+    },
+    "url": "https://www.weather.go.kr/w/special-report/list.do"
+   }
+  },
+  {
    "id": "2026-12-31-kma-12-71-preliminary",
    "date": "2026-12-31",
    "time": "16:00 KST",
