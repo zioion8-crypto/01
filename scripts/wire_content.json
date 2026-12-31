@@ -57,30 +57,30 @@
         {
           "name": "Korea Meteorological Administration (KMA)",
           "url": "https://www.weather.go.kr/w/special-report/list.do",
-          "ref": "Special report 12-355 (11:00) cold-wave advisory; 12-359 (17:00) heavy snow, Jeju highlands; preliminary 12-71 (16:00)",
-          "checkedAt": "2026-12-31T20:15:00+09:00"
+          "ref": "Special report 12-355 (11:00) cold-wave advisory incl. West Sea five islands; 12-359 (17:00) heavy snow, Jeju highlands",
+          "checkedAt": "2027-01-01T04:22:00+09:00"
         }
       ],
       "title": {
-        "en": "KMA 12-355: cold-wave advisory from 21:00 for Seoul, Incheon, Gyeonggi, Busan, 7 Jeju districts; heavy snow in Jeju highlands",
-        "ja": "気象庁 第12-355号：今夜21:00から寒波注意報 ソウル・仁川・京畿・釜山・済州7地区、済州道山間は大雪注意報",
-        "tw": "氣象廳第12-355號：今晚21:00起寒流注意報 首爾·仁川·京畿·釜山·濟州7地區，濟州山區大雪注意報",
-        "cn": "气象厅第12-355号：今晚21:00起寒潮注意报 首尔·仁川·京畿·釜山·济州7地区，济州山区大雪注意报",
-        "es": "KMA 12-355: aviso de ola de frío desde las 21:00 en Seúl, Incheon, Gyeonggi, Busan y 7 zonas de Jeju; nieve en la montaña de Jeju"
+        "en": "KMA 12-355: cold-wave advisory Seoul·Incheon·Gyeonggi·Busan·West Sea five islands·7 Jeju districts; snow in Jeju highlands",
+        "ja": "気象庁 第12-355号：寒波注意報 ソウル・仁川・京畿・釜山・西海5島・済州7地区、済州道山間は大雪注意報",
+        "tw": "氣象廳第12-355號：寒流注意報 首爾·仁川·京畿·釜山·西海5島·濟州7地區，濟州山區大雪注意報",
+        "cn": "气象厅第12-355号：寒潮注意报 首尔·仁川·京畿·釜山·西海5岛·济州7地区，济州山区大雪注意报",
+        "es": "KMA 12-355: ola de frío en Seúl·Incheon·Gyeonggi·Busan·cinco islas del mar del Oeste·7 distritos de Jeju; nieve en la montaña de Jeju"
       },
       "summary": {
-        "en": "KMA special report 12-355 (11:00) puts Seoul, Incheon, Gyeonggi, Busan and seven Jeju districts under a cold-wave advisory from 21:00; 12-359 adds a heavy-snow advisory for the Jeju highlands from 17:00.",
-        "ja": "気象庁特報第12-355号（11:00）は今夜21:00からソウル・仁川・京畿・釜山・済州7地区に寒波注意報、第12-359号は17:00から済州道山間に大雪注意報を発効しました。",
-        "tw": "氣象廳特報第12-355號（11:00）今晚21:00起對首爾、仁川、京畿、釜山及濟州7個地區發布寒流注意報；第12-359號17:00起對濟州島山區發布大雪注意報。",
-        "cn": "气象厅特报第12-355号（11:00）今晚21:00起对首尔、仁川、京畿、釜山及济州7个地区发布寒潮注意报；第12-359号17:00起对济州岛山区发布大雪注意报。",
-        "es": "El boletín especial 12-355 de la KMA (11:00) pone Seúl, Incheon, Gyeonggi, Busan y siete zonas de Jeju en aviso de ola de frío desde las 21:00; el 12-359 añade aviso de nieve fuerte en la montaña de Jeju desde las 17:00."
+        "en": "KMA special report 12-355 (issued 31 December 11:00) keeps Seoul, Incheon (except Ongjin), Gyeonggi, Busan, the West Sea five islands (Baengnyeong·Daecheong, Yeonpyeong·Udo) and seven Jeju districts under a cold-wave advisory from 21:00; 12-359 keeps the heavy-snow advisory for the Jeju highlands from 17:00.",
+        "ja": "気象庁特報第12-355号（12月31日11:00発表）はソウル・仁川（甕津を除く）・京畿・釜山・西海5島（白翎島・大青島・延坪島・隅島）・済州7地区の寒波注意報（21:00から）を継続。第12-359号は済州道山間の大雪注意報（17:00から）を継続します。",
+        "tw": "氣象廳特報第12-355號（12月31日11:00發布）持續首爾·仁川（除甕津）·京畿·釜山·西海5島（白翎島·大青島·延坪島·隅島）·濟州7地區自21:00起寒流注意報；第12-359號持續濟州山區17:00起大雪注意報。",
+        "cn": "气象厅特报第12-355号（12月31日11:00发布）持续首尔·仁川（除瓮津）·京畿·釜山·西海5岛（白翎岛·大青岛·延坪岛·隅岛）·济州7个地区自21:00起寒潮注意报；第12-359号持续济州山区17:00起大雪注意报。",
+        "es": "El boletín especial 12-355 (31 de diciembre, 11:00) mantiene el aviso de ola de frío desde las 21:00 para Seúl, Incheon (salvo Ongjin), Gyeonggi, Busan, las cinco islas del mar del Oeste (Baengnyeong·Daecheong, Yeonpyeong·Udo) y siete distritos de Jeju; el 12-359 mantiene el aviso de nevadas fuertes para la montaña de Jeju desde las 17:00."
       },
       "glance": {
-        "en": "Cold-wave advisory from 21:00: Seoul·Gyeonggi·Busan·Jeju",
-        "ja": "21:00から寒波注意報 — ソウル・京畿・釜山・済州",
-        "tw": "21:00起寒流注意報 — 首爾·京畿·釜山·濟州",
-        "cn": "21:00起寒潮注意报 — 首尔·京畿·釜山·济州",
-        "es": "Ola de frío 21:00: Seúl·Gyeonggi·Busan·Jeju"
+        "en": "Cold-wave advisory: Seoul·Gyeonggi·Busan·Jeju, West Sea",
+        "ja": "寒波注意報 ソウル・京畿・釜山・済州・西海5島",
+        "tw": "寒流注意報 首爾·京畿·釜山·濟州·西海5島",
+        "cn": "寒潮注意报 首尔·京畿·釜山·济州·西海5岛",
+        "es": "Ola de frío: Seúl·Gyeonggi·Busan·Jeju e islas del Oeste"
       },
       "speak": {
         "en": "Cold-wave advisory from nine P.M. for Seoul, Gyeonggi, Busan and Jeju. Dress warm.",
@@ -92,53 +92,53 @@
     },
     "kma-strong-wind-2026-12-31": {
       "axis": "weather",
-      "flashId": "2026-12-31-kma-12-363-busan-strong-wind",
+      "flashId": "2027-01-01-kma-01-9-jeju-midmountain-heavy-snow",
       "kind": "warning",
-      "asOf": "2026-12-31T23:00:00+09:00",
+      "asOf": "2027-01-01T03:30:00+09:00",
       "verification": "confirmed",
       "verificationNote": null,
       "sources": [
         {
           "name": "Korea Meteorological Administration (KMA)",
           "url": "https://www.weather.go.kr/w/special-report/list.do",
-          "ref": "Special report 12-363 (23:00) Busan·Ulsan strong-wind advisory; 12-362 (22:00) Jeju strong-wind warning; 12-361 (20:00) Jeju·Jeonnam advisory; 12-360 (18:00) Incheon·Gyeonggi·West Sea islands",
-          "checkedAt": "2026-12-31T23:45:00+09:00"
+          "ref": "Special report 01-9 (03:30) heavy snow Jeju City·Seogwipo mid-mountain; 01-5 (01:40) strong-wind warning Jeju City north, heavy snow Ulleungdo·Dokdo; 12-363·12-362·12-361·12-360",
+          "checkedAt": "2027-01-01T04:22:00+09:00"
         }
       ],
       "title": {
-        "en": "KMA 12-363: strong-wind advisory 1 Jan 01:00 Busan, 02:00 Ulsan; Jeju warning stays",
-        "ja": "気象庁 第12-363号：1日01:00から釜山・02:00から蔚山に強風注意報、済州は警報継続",
-        "tw": "氣象廳第12-363號：1日01:00起釜山·02:00起蔚山強風注意報，濟州警報持續",
-        "cn": "气象厅第12-363号：1日01:00起釜山·02:00起蔚山强风注意报，济州警报持续",
-        "es": "KMA 12-363: aviso de viento fuerte 1 ene 01:00 Busan, 02:00 Ulsan; Jeju sigue en alerta"
+        "en": "KMA 01-9: heavy-snow advisory Jeju mid-mountain from 03:30; 01-5: strong-wind warning Jeju City north",
+        "ja": "気象庁 第01-9号：03:30から済州中山間大雪注意報、第01-5号：済州市北部強風警報",
+        "tw": "氣象廳第01-9號：03:30起濟州中山間大雪注意報，第01-5號：濟州市北部強風警報",
+        "cn": "气象厅第01-9号：03:30起济州中山间大雪注意报，第01-5号：济州市北部强风警报",
+        "es": "KMA 01-9: aviso de nevadas fuertes en la media montaña de Jeju desde las 03:30; 01-5: alerta Jeju-si norte"
       },
       "summary": {
-        "en": "KMA special report 12-363 (issued 23:00) puts Busan (east·central·west) under a strong-wind advisory from 01:00 on 1 January (lift expected 2 January dawn 03:00–06:00), replacing the Busan strong-wind preliminary, and Ulsan from 02:00 on 1 January; it adds advisories for Haenam south·Wando (23:00), 16 Jeonnam·Gwangju districts (1 Jan 00:00), Yeongju, 11 Gyeongnam districts, 9 Gyeongbuk districts and Ulleungdo·Dokdo (1 Jan 01:00), with wind-wave advisories from 01:00–02:00. Jeju stays under a strong-wind warning from 22:00 for Seogwipo mid-mountain and Jeju City west·east·Seogwipo west, with an advisory for the other six districts (12-362, 12-361).",
-        "ja": "気象庁特報第12-363号（23:00発表）は、釜山（東部・中部・西部）に1月1日01:00から強風注意報（解除予想2日未明03:00〜06:00、強風予備特報を置き換え）、蔚山に1日02:00から強風注意報を発効します。今日23:00から海南南部・莞島、1日00:00から全南光州16地区、1日01:00から慶北栄州・慶南11地区・慶北9地区・鬱陵島・独島に強風注意報、1日01:00〜02:00から風浪注意報。済州は22:00から西帰浦市中山間・済州市西部・東部・西帰浦市西部に強風警報、残り6地区は強風注意報（第12-362号・第12-361号）。",
-        "tw": "氣象廳特報第12-363號（23:00發布）自1月1日01:00起對釜山（東部·中部·西部）發布強風注意報（預計2日清晨03:00〜06:00解除，取代強風預備特報）、對蔚山自1日02:00起強風注意報；今日23:00起海南南部·莞島、1日00:00起全南光州16地區、1日01:00起慶北榮州·慶南11地區·慶北9地區·鬱陵島·獨島強風注意報，1日01:00〜02:00起風浪注意報。濟州22:00起西歸浦市中山間·濟州市西部·東部·西歸浦市西部強風警報，其餘6地區強風注意報（第12-362號·第12-361號）。",
-        "cn": "气象厅特报第12-363号（23:00发布）自1月1日01:00起对釜山（东部·中部·西部）发布强风注意报（预计2日清晨03:00〜06:00解除，取代强风预备特报）、对蔚山自1日02:00起强风注意报；今日23:00起海南南部·莞岛、1日00:00起全南光州16个地区、1日01:00起庆北荣州·庆南11个地区·庆北9个地区·郁陵岛·独岛强风注意报，1日01:00〜02:00起风浪注意报。济州22:00起西归浦市中山间·济州市西部·东部·西归浦市西部强风警报，其余6个地区强风注意报（第12-362号·第12-361号）。",
-        "es": "El boletín especial 12-363 de la KMA (23:00) pone a Busan (este·centro·oeste) bajo aviso de viento fuerte desde la 01:00 del 1 de enero (levantamiento 2 de enero al amanecer 03:00–06:00), en lugar del aviso preliminar, y a Ulsan desde las 02:00; añade avisos para Haenam sur·Wando (23:00), 16 distritos de Jeonnam·Gwangju (1 ene 00:00), Yeongju, 11 distritos de Gyeongnam, 9 de Gyeongbuk y Ulleungdo·Dokdo (1 ene 01:00), con avisos de oleaje desde la 01:00–02:00. Jeju sigue en alerta desde las 22:00 para Seogwipo media montaña y Jeju-si oeste·este·Seogwipo oeste, con aviso para los otros seis distritos (12-362, 12-361)."
+        "en": "KMA special report 01-9 (issued 03:30) puts Jeju City mid-mountain and Seogwipo mid-mountain under a heavy-snow advisory from 03:30; 01-5 (01:40) raises Jeju City north to a strong-wind warning (lift 2 January night 21:00–24:00), adds a heavy-snow advisory for Ulleungdo·Dokdo and changes the South Sea east outer sea wind-wave warning (04:00). The 22:00 strong-wind warnings stay for Seogwipo mid-mountain·Jeju City west·east·Seogwipo west; Busan is under a strong-wind advisory from 01:00 (12-363).",
+        "ja": "気象庁特報第01-9号（03:30発表）は済州市中山間・西帰浦市中山間を03:30から大雪注意報に、第01-5号（01:40）は済州市北部を強風警報に変更（解除予想2日21:00〜24:00）、鬱陵島・独島を大雪注意報に、南海東部外側遠海を04:00から風浪警報に変更しました。22:00の強風警報は西帰浦市中山間・済州市西部・東部・西帰浦市西部で継続、釜山は01:00から強風注意報（第12-363号）。",
+        "tw": "氣象廳特報第01-9號（03:30發布）對濟州市中山間·西歸浦市中山間自03:30起大雪注意報，第01-5號（01:40）將濟州市北部升為強風警報（預計2日21:00〜24:00解除）、鬱陵島·獨島大雪注意報、南海東部外側遠海04:00起風浪警報。22:00強風警報持續於西歸浦市中山間·濟州市西部·東部·西歸浦市西部；釜山01:00起強風注意報（第12-363號）。",
+        "cn": "气象厅特报第01-9号（03:30发布）对济州市中山间·西归浦市中山间自03:30起大雪注意报，第01-5号（01:40）将济州市北部升为强风警报（预计2日21:00〜24:00解除）、郁陵岛·独岛大雪注意报、南海东部外侧远海04:00起风浪警报。22:00强风警报持续于西归浦市中山间·济州市西部·东部·西归浦市西部；釜山01:00起强风注意报（第12-363号）。",
+        "es": "El boletín especial 01-9 (03:30) pone a la media montaña de Jeju-si y Seogwipo bajo aviso de nevadas fuertes desde las 03:30; el 01-5 (01:40) sube Jeju-si norte a alerta de viento fuerte (levantamiento 2 de enero noche 21:00–24:00), añade aviso de nevadas fuertes para Ulleungdo·Dokdo y cambia a alerta de oleaje el mar exterior este del mar del Sur (04:00). Siguen las alertas de las 22:00 para Seogwipo media montaña·Jeju-si oeste·este·Seogwipo oeste; Busan está bajo aviso de viento fuerte desde las 01:00 (12-363)."
       },
       "glance": {
-        "en": "Strong-wind advisory 1 Jan 01:00: Busan; Jeju warning stays",
-        "ja": "1日01:00から強風注意報 釜山·済州は警報継続",
-        "tw": "1日01:00起強風注意報 釜山·濟州警報持續",
-        "cn": "1日01:00起强风注意报 釜山·济州警报持续",
-        "es": "Viento fuerte 1 ene 01:00: Busan; Jeju sigue en alerta"
+        "en": "Jeju mid-mountain heavy snow 03:30; Jeju City north wind",
+        "ja": "済州中山間大雪注意報 03:30・済州市北部強風警報",
+        "tw": "濟州中山間大雪注意報 03:30·濟州市北部強風警報",
+        "cn": "济州中山间大雪注意报 03:30·济州市北部强风警报",
+        "es": "Nieve media montaña Jeju 03:30; alerta Jeju-si norte"
       },
       "speak": {
-        "en": "Strong-wind advisory from one A.M. on January first for Busan, with a strong-wind warning staying in Jeju.",
-        "ja": "1月1日深夜1時から釜山に強風注意報です。済州は強風警報が続きます。",
-        "tw": "1月1日凌晨一點起釜山有強風注意報。濟州強風警報持續。",
-        "cn": "1月1日凌晨一点起釜山有强风注意报。济州强风警报持续。",
-        "es": "Aviso de viento fuerte desde la una de la madrugada del primero de enero en Busan; Jeju sigue en alerta."
+        "en": "A heavy snow advisory for mid-mountain Jeju from three thirty. A strong wind warning for northern Jeju City.",
+        "ja": "済州中山間は3時30分から大雪注意報、済州市北部は強風警報です。",
+        "tw": "濟州中山間自三點三十分起大雪注意報，濟州市北部強風警報。",
+        "cn": "济州中山间自三点三十分起大雪注意报，济州市北部强风警报。",
+        "es": "Aviso de nevadas fuertes en la media montaña de Jeju desde las tres y media. Alerta de viento fuerte en el norte de Jeju."
       }
     },
     "seoul-bosingak-bell-2026-12-31": {
       "axis": "transport",
       "flashId": null,
       "kind": "change",
-      "asOf": "2026-12-27T12:50:00+09:00",
+      "asOf": "2027-01-01T00:25:00+09:00",
       "verification": "confirmed",
       "verificationNote": null,
       "sources": [
@@ -150,25 +150,25 @@
         }
       ],
       "title": {
-        "en": "Bosingak New Year's Eve bell 31 Dec: Jongno roads closed 18:00–07:00; Jonggak station closed from 23:00; last trains 02:00",
-        "ja": "普信閣 除夜の鐘 12/31：鍾路は18:00〜07:00通行止め、鍾閣駅は23:00から通過、終電は02:00",
-        "tw": "普信閣跨年鐘 12/31：鍾路18:00–07:00封閉、鍾閣站23:00起不停靠、末班車02:00",
-        "cn": "普信阁跨年钟 12/31：钟路18:00–07:00封闭、钟阁站23:00起不停靠、末班车02:00",
-        "es": "Campana de Bosingak 31 dic: Jongno cerrado 18:00–07:00; Jonggak sin parada desde las 23:00; últimos trenes 02:00"
+        "en": "Bosingak bell done: Jongno roads stay closed until 07:00 on 1 January",
+        "ja": "普信閣の鐘は終了：鍾路の通行止めは1月1日07:00まで",
+        "tw": "普信閣跨年鐘已結束：鍾路封閉至1月1日07:00",
+        "cn": "普信阁跨年钟已结束：钟路封闭至1月1日07:00",
+        "es": "Campana de Bosingak terminada: Jongno sigue cerrado hasta las 07:00 del 1 de enero"
       },
       "summary": {
-        "en": "The Bosingak bell ceremony runs 23:15–00:25 with Jongno roads closed 18:00–07:00, Jonggak station (Line 1) passing without stopping from 23:00, and last trains extended to 02:00 on lines 1–9.",
-        "ja": "普信閣の除夜の鐘は23:15〜00:25。鍾路は18:00〜07:00通行止め、鍾閣駅（1号線）は23:00から通過運転、1〜9号線の終電は02:00まで延長されます。",
-        "tw": "普信閣跨年鐘於23:15–00:25舉行；鍾路18:00–07:00封閉，鍾閣站（1號線）23:00起不停靠，1~9號線末班車延長至02:00。",
-        "cn": "普信阁跨年钟于23:15–00:25举行；钟路18:00–07:00封闭，钟阁站（1号线）23:00起不停靠，1~9号线末班车延长至02:00。",
-        "es": "La campana de Bosingak suena de 23:15 a 00:25 con Jongno cerrado 18:00–07:00, la estación Jonggak (línea 1) sin parada desde las 23:00 y los últimos trenes de las líneas 1–9 ampliados hasta las 02:00."
+        "en": "The Bosingak bell ran 23:15–00:25; Jongno roads remain closed until 07:00 on 1 January, and the 02:00 last-train extension is over.",
+        "ja": "普信閣の除夜の鐘は23:15〜00:25に終了。鍾路の通行止めは1月1日07:00まで続き、終電の02:00延長は終わりました。",
+        "tw": "普信閣跨年鐘已於23:15〜00:25結束；鍾路封閉持續至1月1日07:00，末班車延至02:00已結束。",
+        "cn": "普信阁跨年钟已于23:15〜00:25结束；钟路封闭持续至1月1日07:00，末班车延至02:00已结束。",
+        "es": "La campana de Bosingak sonó 23:15–00:25; Jongno sigue cerrado hasta las 07:00 del 1 de enero y la ampliación de los últimos trenes a las 02:00 ya terminó."
       },
       "glance": {
-        "en": "Bosingak bell tonight: Jongno closed, last trains 02:00",
-        "ja": "普信閣の鐘：鍾路通行止め、終電は02:00",
-        "tw": "普信閣跨年鐘：鍾路封閉、末班車02:00",
-        "cn": "普信阁跨年钟：钟路封闭、末班车02:00",
-        "es": "Campana de Bosingak: Jongno cerrado, trenes 02:00"
+        "en": "Bosingak done; Jongno closed until 07:00 on 1 Jan",
+        "ja": "普信閣は終了、鍾路は1日07:00まで通行止め",
+        "tw": "普信閣已結束，鍾路封閉至1日07:00",
+        "cn": "普信阁已结束，钟路封闭至1日07:00",
+        "es": "Bosingak terminada; Jongno cerrado hasta las 07:00 del 1 ene"
       },
       "speak": {
         "en": "Bosingak bell tonight. Jongno roads closed from six P.M. Last trains at two A.M.",
@@ -548,9 +548,9 @@
     },
     "seoulmetro-protest-2026-12-31": {
       "axis": "transport",
-      "flashId": "2026-12-31-seoulmetro-hyehwa-protest",
+      "flashId": "2027-01-01-seoulmetro-4jan-protest",
       "kind": "change",
-      "asOf": "2026-12-31T11:05:00+09:00",
+      "asOf": "2027-01-01T04:00:00+09:00",
       "verification": "confirmed",
       "verificationNote": null,
       "sources": [
@@ -562,25 +562,25 @@
         }
       ],
       "title": {
-        "en": "Seoul Metro: protest at Hyehwa (Line 4) tonight 23:30 — trains may be delayed or pass without stopping; also 4 Jan",
-        "ja": "ソウル交通公社：今夜23:30 4号線恵化駅で集会 — 遅延・無停車の可能性、1/4も",
-        "tw": "首爾交通公社：今晚23:30 4號線惠化站集會 — 可能延誤或不停靠，1/4也有",
-        "cn": "首尔交通公社：今晚23:30 4号线惠化站集会 — 可能延误或不停靠，1/4也有",
-        "es": "Metro de Seúl: concentración en Hyehwa (línea 4) hoy 23:30 — trenes con retrasos o sin parada; también el 4 ene"
+        "en": "Seoul Metro: protests on 4 January — Seoul Station (Line 4) 08:00, City Hall (Line 2) 14:00",
+        "ja": "ソウル交通公社：1月4日 ソウル駅（4号線）08:00・市庁（2号線）14:00で集会",
+        "tw": "首爾交通公社：1月4日 首爾站（4號線）08:00·市廳（2號線）14:00集會",
+        "cn": "首尔交通公社：1月4日 首尔站（4号线）08:00·市厅（2号线）14:00集会",
+        "es": "Metro de Seúl: protestas el 4 de enero — estación de Seúl (línea 4) 08:00, City Hall (línea 2) 14:00"
       },
       "summary": {
-        "en": "Seoul Metro notices 2222236 and 2222237 warn of a protest at Hyehwa station (Line 4) from 23:30 tonight, with trains delayed or passing without stopping, and further protests on 4 January at 08:00 Seoul Station (Line 4) and 14:00 City Hall (Line 2).",
-        "ja": "ソウル交通公社の告知2222236・2222237によると、今夜23:30から4号線恵化駅で集会が予想され、列車の遅延や通過の可能性があります。1月4日08:00ソウル駅（4号線）、14:00市庁駅（2号線）にも集会の予告があります。",
-        "tw": "首爾交通公社公告2222236、2222237指出，今晚23:30起4號線惠化站可能有集會，列車可能延誤或不停靠；1月4日08:00首爾站（4號線）、14:00市廳站（2號線）也有集會預告。",
-        "cn": "首尔交通公社公告2222236、2222237指出，今晚23:30起4号线惠化站可能有集会，列车可能延误或不停靠；1月4日08:00首尔站（4号线）、14:00市厅站（2号线）也有集会预告。",
-        "es": "Los avisos 2222236 y 2222237 de Seoul Metro anuncian una concentración en la estación Hyehwa (línea 4) desde las 23:30 de hoy, con trenes retrasados o sin parada, y más concentraciones el 4 de enero a las 08:00 en Seúl (línea 4) y a las 14:00 en City Hall (línea 2)."
+        "en": "Seoul Metro notice 2222237 (posted 31 December) warns of protests on Monday 4 January at 08:00 Seoul Station (Line 4) and 14:00 City Hall (Line 2) — trains may be delayed or pass without stopping. The 31 December Hyehwa notice has passed.",
+        "ja": "ソウル交通公社 告知2222237（12月31日掲載）は1月4日（月）08:00ソウル駅（4号線）・14:00市庁（2号線）の集会で遅延・無停車の可能性があると告知。12月31日の恵化駅の告知は終了しました。",
+        "tw": "首爾交通公社公告2222237（12月31日發布）警告1月4日（一）08:00首爾站（4號線）·14:00市廳（2號線）集會可能造成延誤或不停靠；12月31日惠化站公告已過。",
+        "cn": "首尔交通公社公告2222237（12月31日发布）警告1月4日（周一）08:00首尔站（4号线）·14:00市厅（2号线）集会可能造成延误或不停靠；12月31日惠化站公告已过。",
+        "es": "El aviso 2222237 de Seoul Metro (publicado el 31 de diciembre) advierte de protestas el lunes 4 de enero a las 08:00 en la estación de Seúl (línea 4) y a las 14:00 en City Hall (línea 2): trenes con retrasos o sin parada. El aviso de Hyehwa del 31 de diciembre ya pasó."
       },
       "glance": {
-        "en": "Hyehwa (Line 4) protest 23:30 tonight — trains may skip",
-        "ja": "今夜23:30 恵化駅で集会 — 4号線は通過の可能性",
-        "tw": "今晚23:30 惠化站集會 — 4號線可能不停靠",
-        "cn": "今晚23:30 惠化站集会 — 4号线可能不停靠",
-        "es": "Hyehwa (línea 4) 23:30 hoy — trenes sin parada"
+        "en": "Seoul Metro: 4 Jan protests at Seoul Stn·City Hall",
+        "ja": "ソウル交通公社：1月4日 ソウル駅・市庁で集会",
+        "tw": "首爾交通公社：1月4日 首爾站·市廳集會",
+        "cn": "首尔交通公社：1月4日 首尔站·市厅集会",
+        "es": "Metro de Seúl: protestas 4 ene en estación de Seúl·City Hall"
       },
       "speak": {
         "en": "Protest at Hyehwa station tonight at eleven thirty. Line four trains may not stop.",
@@ -588,6 +588,100 @@
         "tw": "今晚十一點半惠化站有集會。四號線列車可能不停靠。",
         "cn": "今晚十一点半惠化站有集会。四号线列车可能不停靠。",
         "es": "Concentración en Hyehwa esta noche a las once y media. La línea cuatro puede no parar."
+      }
+    },
+    "mappack-closures-2027-01-01": {
+      "axis": "venue",
+      "flashId": null,
+      "kind": "change",
+      "asOf": "2027-01-01T04:10:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Korea Travel Bible — Open Today (109 places, daily check)",
+          "url": "https://koreatravelbible.com/open-today/",
+          "ref": "Daily check, 105/109 confirmed, 1 Jan 2027",
+          "checkedAt": "2027-01-01T04:10:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Today, 1 Jan: 105/109 places confirmed — 93 open, 6 with a notice, 6 closed",
+        "ja": "本日1/1：105/109確認 — 営業93・告知6・休み6",
+        "tw": "今日1/1：105/109已核對 — 營業93·公告6·休息6",
+        "cn": "今日1/1：105/109已核对 — 营业93·公告6·休息6",
+        "es": "Hoy, 1 ene: 105/109 confirmados — 93 abiertos, 6 con aviso, 6 cerrados"
+      },
+      "summary": {
+        "en": "The daily check confirmed 105 of 109 places on Friday 1 January 2027: 93 open, 6 open with a notice, 6 closed (DDP, The Hyundai Seoul, Jinju-jip, National Museum, Leeum, MMCA Seoul); 4 street-level anchors are checked weekly.",
+        "ja": "2027年1月1日（金）の毎日確認では109か所中105か所を確認：営業93、告知あり6、休み6（DDP・ザ・現代ソウル・真珠屋・国立中央博物館・リーウム・MMCAソウル）。残り4か所は毎週確認です。",
+        "tw": "2027年1月1日（五）的每日核對確認109處中的105處：營業93、有公告6、休息6（DDP、現代首爾、真珠屋、國立中央博物館、Leeum、MMCA首爾）；其餘4處每週核對。",
+        "cn": "2027年1月1日（周五）的每日核对确认109处中的105处：营业93、有公告6、休息6（DDP、现代首尔、真珠屋、国立中央博物馆、Leeum、MMCA首尔）；其余4处每周核对。",
+        "es": "La comprobación diaria confirmó 105 de 109 lugares el viernes 1 de enero de 2027: 93 abiertos, 6 con aviso, 6 cerrados (DDP, The Hyundai Seoul, Jinju-jip, Museo Nacional, Leeum, MMCA Seúl); 4 puntos se comprueban cada semana."
+      },
+      "glance": {
+        "en": "Today: 93 open, 6 notice, 6 closed (105/109 checked)",
+        "ja": "今日：営業93・告知6・休み6（105/109確認）",
+        "tw": "今日：營業93·公告6·休息6（105/109核對）",
+        "cn": "今日：营业93·公告6·休息6（105/109核对）",
+        "es": "Hoy: 93 abiertos, 6 con aviso, 6 cerrados (105/109)"
+      },
+      "speak": {
+        "en": "Today one hundred five of one hundred nine places checked. Ninety-three open, six closed.",
+        "ja": "今日は109か所中105か所を確認しました。営業93、休み6です。",
+        "tw": "今天核對了一百零九處中的一百零五處。九十三處營業，六處休息。",
+        "cn": "今天核对了一百零九处中的一百零五处。九十三处营业，六处休息。",
+        "es": "Hoy se comprobaron ciento cinco de ciento nueve lugares. Noventa y tres abiertos, seis cerrados."
+      }
+    },
+    "jeju-airport-2027-01-01": {
+      "axis": "transport",
+      "flashId": "2027-01-01-jeju-airport-0400",
+      "kind": "change",
+      "asOf": "2027-01-01T04:07:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Korea Airports Corporation — Jeju Airport",
+          "url": "https://www.airport.co.kr/jeju/",
+          "ref": "Flight board, read 04:07 KST",
+          "checkedAt": "2027-01-01T04:07:00+09:00"
+        },
+        {
+          "name": "Aviation Meteorological Office (AMO)",
+          "url": "https://global.amo.go.kr/control/metar-metreport.do",
+          "ref": "METAR RKPC 311900Z — 04:00 KST observation",
+          "checkedAt": "2027-01-01T04:05:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Jeju Airport: 54 domestic and 3 international flights pre-cancelled; 04:00 rain-snow, wind shear all runways",
+        "ja": "済州空港：国内54便・国際3便が事前欠航、04:00は雨雪・全滑走路ウィンドシアー",
+        "tw": "濟州機場：國內54班·國際3班預先取消，04:00雨雪·全跑道風切",
+        "cn": "济州机场：国内54班·国际3班预先取消，04:00雨雪·全跑道风切",
+        "es": "Aeropuerto de Jeju: 54 vuelos nacionales y 3 internacionales precancelados; 04:00 lluvia-nieve, cizalladura en todas las pistas"
+      },
+      "summary": {
+        "en": "Jeju Airport at 04:00 KST: light rain-snow showers, 2.6 °C, wind 330° 22 kt gust 35 kt, visibility 6,000 m, wind shear all runways. The KAC Jeju board at 04:07 KST showed 54 domestic flights pre-cancelled (26 departures, 28 arrivals) and 3 international (Spring Airlines 9C); no delays marked.",
+        "ja": "済州空港04:00 KST：弱い雨雪2.6℃、風330°22kt（瞬間35kt）、視程6,000m、全滑走路ウィンドシアー。KACボード04:07 KSTでは国内54便（出発26・到着28）・国際3便（春秋航空9C）が事前欠航、遅延表示なし。",
+        "tw": "濟州機場04:00 KST：弱雨雪2.6°C、風330°22kt（陣風35kt）、能見度6,000m、全跑道風切。KAC看板04:07 KST顯示國內54班（出發26·到達28）·國際3班（春秋航空9C）預先取消，無延誤標示。",
+        "cn": "济州机场04:00 KST：弱雨雪2.6°C、风330°22kt（阵风35kt）、能见度6,000m、全跑道风切。KAC看板04:07 KST显示国内54班（出发26·到达28）·国际3班（春秋航空9C）预先取消，无延误标示。",
+        "es": "Aeropuerto de Jeju 04:00 KST: lluvia-nieve débil, 2,6 °C, viento 330° 22 kt racha 35 kt, visibilidad 6.000 m, cizalladura en todas las pistas. Panel KAC 04:07 KST: 54 nacionales (26 salidas, 28 llegadas) y 3 internacionales (Spring Airlines 9C) precancelados; sin retrasos marcados."
+      },
+      "glance": {
+        "en": "Jeju Airport: 57 flights pre-cancelled; rain-snow, wind",
+        "ja": "済州空港：57便事前欠航、雨雪・ウィンドシアー",
+        "tw": "濟州機場：57班預先取消，雨雪·風切",
+        "cn": "济州机场：57班预先取消，雨雪·风切",
+        "es": "Jeju: 57 vuelos precancelados; lluvia-nieve y cizalladura"
+      },
+      "speak": {
+        "en": "Jeju Airport pre-cancelled fifty-four domestic and three international flights. Light rain and snow, wind shear all runways.",
+        "ja": "済州空港は国内54便・国際3便が事前欠航です。弱い雨雪で、全滑走路ウィンドシアーです。",
+        "tw": "濟州機場預先取消了國內五十四班和國際三班。弱雨雪，全跑道風切。",
+        "cn": "济州机场预先取消了国内五十四班和国际三班。弱雨雪，全跑道风切。",
+        "es": "El aeropuerto de Jeju precanceló cincuenta y cuatro vuelos nacionales y tres internacionales. Lluvia-nieve débil y cizalladura en todas las pistas."
       }
     }
   }

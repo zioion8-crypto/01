@@ -626,6 +626,15 @@ def build_policy_page(feeds: dict, checked_iso: str, day: str) -> str:
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://koreatravelbible.com/wire/">
 <link rel="alternate" type="application/feed+json" href="https://koreatravelbible.com/wire/en.json">
+<!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
+</script>
+<script defer src="/assets/ktb-analytics.js?v=20261231a"></script>
 <style>
 :root{{--ink:#2b2620;--mut:#5c5348;--bg:#fcfaf7;--line:#e2d6c3;--acc:#14563a}}
 *{{box-sizing:border-box}}

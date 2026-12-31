@@ -343,6 +343,7 @@ def build() -> str:
   gtag('js', new Date());
   if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
 </script>
+<script defer src="/assets/ktb-analytics.js?v=20261231a"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f7f4ee">
 <meta name="robots" content="index,follow,max-image-preview:large">

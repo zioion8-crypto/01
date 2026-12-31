@@ -26,6 +26,7 @@ Run:  python3 scripts/build_help_pages.py
 """
 from __future__ import annotations
 
+import re
 import json
 import sys
 from pathlib import Path
@@ -524,6 +525,16 @@ def build_page(lang: str) -> str:
     out.append(f'<meta property="og:locale" content="{LOCALE[lang]}">')
     out.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + '</script>')
     out.append('<style>' + CSS.strip() + '</style>')
+    if lang != 'cn':
+        out.append('<!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->')
+        out.append('<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>')
+        out.append('<script>')
+        out.append('  window.dataLayer = window.dataLayer || [];')
+        out.append('  function gtag(){dataLayer.push(arguments);}')
+        out.append("  gtag('js', new Date());")
+        out.append("  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');")
+        out.append('</script>')
+    out.append('<script defer src="/assets/ktb-analytics.js?v=20261231a"></script>')
     out.append('</head>')
     out.append('<body>')
     out.append('<header>')
@@ -680,9 +691,13 @@ def main() -> int:
             errs.append(f"{lg}: desc {len(d['desc'])} > 160")
         if "@@" in html:
             errs.append(f"{lg}: unfilled @@ token")
-        if lg != "cn" and "<script" in html.replace('<script type="application/ld+json">', ""):
+        _stripped = html.replace('<script type="application/ld+json">', "")
+        _stripped = re.sub(r'<script async src="https://www\.googletagmanager\.com/gtag/js\?id=G-LZJCQWM2YS"></script>', "", _stripped)
+        _stripped = re.sub(r'<script>\s*window\.dataLayer.*?</script>', "", _stripped, flags=re.S)
+        _stripped = _stripped.replace('<script defer src="/assets/ktb-analytics.js?v=20261231a"></script>', "")
+        if "<script" in _stripped:
             errs.append(f"{lg}: unexpected <script>")
-        if "fonts.googleapis" in html or "googletagmanager" in html:
+        if "fonts.googleapis" in html or ("googletagmanager" in html and lg == "cn"):
             errs.append(f"{lg}: external script/font reference")
         out = ROOT / lg / "help" / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
