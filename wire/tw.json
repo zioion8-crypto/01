@@ -15,8 +15,8 @@
     "schemaVersion": "1.0",
     "lang": "tw",
     "canonical": "https://koreatravelbible.com/tw/alerts/",
-    "updated": "2026-12-31T20:15:00+09:00",
-    "checked": "2026-12-31T22:35:00+09:00",
+    "updated": "2026-12-31T23:00:00+09:00",
+    "checked": "2026-12-31T23:45:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
     "updateFrequency": "Daily morning check plus breaking updates (KST)",
@@ -55,11 +55,54 @@
   },
   "items": [
     {
+      "id": "tag:koreatravelbible.com,2026:wire/2026-12-31-kma-12-363-busan-strong-wind/tw",
+      "url": "https://koreatravelbible.com/tw/alerts/#kma-strong-wind-2026-12-31",
+      "title": "氣象廳第12-363號：1日01:00起釜山·02:00起蔚山強風注意報，濟州警報持續",
+      "summary": "氣象廳特報第12-363號（23:00發布）自1月1日01:00起對釜山（東部·中部·西部）發布強風注意報（預計2日清晨03:00〜06:00解除，取代強風預備特報）、對蔚山自1日02:00起強風注意報；今日23:00起海南南部·莞島、1日00:00起全南光州16地區、1日01:00起慶北榮州·慶南11地區·慶北9地區·鬱陵島·獨島強風注意報，1日01:00〜02:00起風浪注意報。濟州22:00起西歸浦市中山間·濟州市西部·東部·西歸浦市西部強風警報，其餘6地區強風注意報（第12-362號·第12-361號）。",
+      "content_text": "氣象廳第12-363號：1日01:00起釜山·02:00起蔚山強風注意報，濟州警報持續\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#kma-strong-wind-2026-12-31",
+      "date_published": "2026-12-31T23:00:00+09:00",
+      "date_modified": "2026-12-31T23:00:00+09:00",
+      "language": "zh-Hant-TW",
+      "tags": [
+        "weather"
+      ],
+      "glance": "1日01:00起強風注意報 釜山·濟州警報持續",
+      "speak": "1月1日凌晨一點起釜山有強風注意報。濟州強風警報持續。",
+      "_wire": {
+        "eventId": "kma-strong-wind-2026-12-31",
+        "flashId": "2026-12-31-kma-12-363-busan-strong-wind",
+        "kind": "warning",
+        "axis": "weather",
+        "asOf": "2026-12-31T23:00:00+09:00",
+        "validFrom": "2026-12-31",
+        "validTo": "2027-01-02",
+        "status": "active",
+        "verification": "confirmed",
+        "verificationNote": null,
+        "sources": [
+          {
+            "name": "Korea Meteorological Administration (KMA)",
+            "url": "https://www.weather.go.kr/w/special-report/list.do",
+            "ref": "Special report 12-363 (23:00) Busan·Ulsan strong-wind advisory; 12-362 (22:00) Jeju strong-wind warning; 12-361 (20:00) Jeju·Jeonnam advisory; 12-360 (18:00) Incheon·Gyeonggi·West Sea islands",
+            "checkedAt": "2026-12-31T23:45:00+09:00",
+            "official": true
+          }
+        ],
+        "citation": {
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#kma-strong-wind-2026-12-31",
+          "long": "氣象廳特報第12-363號（23:00發布）自1月1日01:00起對釜山（東部·中部·西部）發布強風注意報（預計2日清晨03:00〜06:00解除，取代強風預備特報）、對蔚山自1日02:00起強風注意報；今日23:00起海南南部·莞島、1日00:00起全南光州16地區、1日01:00起慶北榮州·慶南11地區·慶北9地區·鬱陵島·獨島強風注意報，1日01:00〜02:00起風浪注意報。濟州22:00起西歸浦市中山間·濟州市西部·東部·西歸浦市西部強風警報，其餘6地區強風注意報（第12-362號·第12-361號）。 官方來源：Korea Meteorological Administration (KMA)・Special report 12-363 (23:00) Busan·Ulsan strong-wind advisory; 12-362 (22:00) Jeju strong-wind warning; 12-361 (20:00) Jeju·Jeonnam advisory; 12-360 (18:00) Incheon·Gyeonggi·West Sea islands（2026-12-31 23:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#kma-strong-wind-2026-12-31"
+        },
+        "corrections": [],
+        "rev": 1,
+        "contentHash": "sha256:f82fc5d1c1f1c4f2a46c0f0b90b6ffcf2bac75cfe7234fb4ad9dd480b04776d3"
+      }
+    },
+    {
       "id": "tag:koreatravelbible.com,2026:wire/mappack-closures-2026-12-31/tw",
       "url": "https://koreatravelbible.com/tw/alerts/#mappack-closures-2026-12-31",
       "title": "今日12/31：105/109已核對 — 營業99·公告6·無休息（4處每週核對）",
       "summary": "2026年12月31日（四）的每日核對確認109處中的105處：營業99、有公告6、無休息；其餘4處每週核對，不計入營業。",
-      "content_text": "今日12/31：105/109已核對 — 營業99·公告6·無休息（4處每週核對）\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#mappack-closures-2026-12-31",
+      "content_text": "今日12/31：105/109已核對 — 營業99·公告6·無休息（4處每週核對）\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#mappack-closures-2026-12-31",
       "date_published": "2026-12-31T20:15:00+09:00",
       "date_modified": "2026-12-31T20:15:00+09:00",
       "language": "zh-Hant-TW",
@@ -89,8 +132,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#mappack-closures-2026-12-31",
-          "long": "2026年12月31日（四）的每日核對確認109處中的105處：營業99、有公告6、無休息；其餘4處每週核對，不計入營業。 官方來源：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 31 Dec 2026（2026-12-31 20:15 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#mappack-closures-2026-12-31"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#mappack-closures-2026-12-31",
+          "long": "2026年12月31日（四）的每日核對確認109處中的105處：營業99、有公告6、無休息；其餘4處每週核對，不計入營業。 官方來源：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 31 Dec 2026（2026-12-31 20:15 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#mappack-closures-2026-12-31"
         },
         "corrections": [],
         "rev": 1,
@@ -102,7 +145,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#jeju-airport-precancel-2026-12-31",
       "title": "濟州機場：機場強風特報 31日21:00〜1日21:00，今日國際線9班・國內線4班取消",
       "summary": "濟州機場運航看板（20:08 KST）顯示今日國際線9班、國內線4班取消，國內線13班出發、10班抵達及國際線1班延誤；機場強風特報為31日21:00〜1日21:00。",
-      "content_text": "濟州機場：機場強風特報 31日21:00〜1日21:00，今日國際線9班・國內線4班取消\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#jeju-airport-precancel-2026-12-31",
+      "content_text": "濟州機場：機場強風特報 31日21:00〜1日21:00，今日國際線9班・國內線4班取消\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#jeju-airport-precancel-2026-12-31",
       "date_published": "2026-12-31T20:08:00+09:00",
       "date_modified": "2026-12-31T20:08:00+09:00",
       "language": "zh-Hant-TW",
@@ -139,8 +182,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#jeju-airport-precancel-2026-12-31",
-          "long": "濟州機場運航看板（20:08 KST）顯示今日國際線9班、國內線4班取消，國內線13班出發、10班抵達及國際線1班延誤；機場強風特報為31日21:00〜1日21:00。 官方來源：Korea Airports Corporation — Jeju Airport・Flight board, read 20:08 KST（2026-12-31 20:08 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#jeju-airport-precancel-2026-12-31"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#jeju-airport-precancel-2026-12-31",
+          "long": "濟州機場運航看板（20:08 KST）顯示今日國際線9班、國內線4班取消，國內線13班出發、10班抵達及國際線1班延誤；機場強風特報為31日21:00〜1日21:00。 官方來源：Korea Airports Corporation — Jeju Airport・Flight board, read 20:08 KST（2026-12-31 20:08 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#jeju-airport-precancel-2026-12-31"
         },
         "corrections": [
           {
@@ -159,54 +202,11 @@
       }
     },
     {
-      "id": "tag:koreatravelbible.com,2026:wire/2026-12-31-kma-12-361-jeju-strong-wind/tw",
-      "url": "https://koreatravelbible.com/tw/alerts/#kma-strong-wind-2026-12-31",
-      "title": "氣象廳第12-361號：20:00起濟州道全境·全南光州13地區強風注意報，12-360為仁川·京畿·西海5島",
-      "summary": "氣象廳特報第12-361號（20:00）自20:00起對濟州道全境及全南光州13個地區發布強風注意報（預計1~2日夜晚解除），第12-360號維持仁川、京畿5市、西海5島的強風注意報與警報。",
-      "content_text": "氣象廳第12-361號：20:00起濟州道全境·全南光州13地區強風注意報，12-360為仁川·京畿·西海5島\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#kma-strong-wind-2026-12-31",
-      "date_published": "2026-12-31T20:00:00+09:00",
-      "date_modified": "2026-12-31T20:00:00+09:00",
-      "language": "zh-Hant-TW",
-      "tags": [
-        "weather"
-      ],
-      "glance": "20:00起強風注意報 — 濟州道全境·全南光州13地區",
-      "speak": "晚上八點起濟州和全南有強風注意報。請小心不要被風吹倒。",
-      "_wire": {
-        "eventId": "kma-strong-wind-2026-12-31",
-        "flashId": "2026-12-31-kma-12-361-jeju-strong-wind",
-        "kind": "warning",
-        "axis": "weather",
-        "asOf": "2026-12-31T20:00:00+09:00",
-        "validFrom": "2026-12-31",
-        "validTo": "2027-01-02",
-        "status": "active",
-        "verification": "confirmed",
-        "verificationNote": null,
-        "sources": [
-          {
-            "name": "Korea Meteorological Administration (KMA)",
-            "url": "https://www.weather.go.kr/w/special-report/list.do",
-            "ref": "Special report 12-361 (20:00) strong-wind advisory; 12-360 (18:00) Incheon·Gyeonggi·West Sea islands; 12-354 (06:00) wind-wave advisory",
-            "checkedAt": "2026-12-31T20:15:00+09:00",
-            "official": true
-          }
-        ],
-        "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#kma-strong-wind-2026-12-31",
-          "long": "氣象廳特報第12-361號（20:00）自20:00起對濟州道全境及全南光州13個地區發布強風注意報（預計1~2日夜晚解除），第12-360號維持仁川、京畿5市、西海5島的強風注意報與警報。 官方來源：Korea Meteorological Administration (KMA)・Special report 12-361 (20:00) strong-wind advisory; 12-360 (18:00) Incheon·Gyeonggi·West Sea islands; 12-354 (06:00) wind-wave advisory（2026-12-31 20:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#kma-strong-wind-2026-12-31"
-        },
-        "corrections": [],
-        "rev": 1,
-        "contentHash": "sha256:1cf6172fd38bf88c57587855f067383226654e08b08fa08ed8ba5bf9e5dba368"
-      }
-    },
-    {
       "id": "tag:koreatravelbible.com,2026:wire/2026-12-31-seongsan-hike-cancelled/tw",
       "url": "https://koreatravelbible.com/tw/alerts/#seongsan-festival-weather-change-2026-12-31",
       "title": "城山日出祭：新年煙火改至12/31 18:00、1/1 06:10登山與08:00年糕湯分享取消",
       "summary": "城山日出祭12/31 15:58 KST公告取消1/1 06:10迎日出登山，煙火改至12/31 18:00，1/1 08:00年糕湯分享也取消。",
-      "content_text": "城山日出祭：新年煙火改至12/31 18:00、1/1 06:10登山與08:00年糕湯分享取消\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seongsan-festival-weather-change-2026-12-31",
+      "content_text": "城山日出祭：新年煙火改至12/31 18:00、1/1 06:10登山與08:00年糕湯分享取消\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seongsan-festival-weather-change-2026-12-31",
       "date_published": "2026-12-31T15:58:00+09:00",
       "date_modified": "2026-12-31T15:58:00+09:00",
       "language": "zh-Hant-TW",
@@ -236,8 +236,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seongsan-festival-weather-change-2026-12-31",
-          "long": "城山日出祭12/31 15:58 KST公告取消1/1 06:10迎日出登山，煙火改至12/31 18:00，1/1 08:00年糕湯分享也取消。 官方來源：Seongsan Ilchul Festival・Official notice, 31 Dec 15:58 KST (schedule change posted 29 Dec 20:23, updated 21:25)（2026-12-31 15:58 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#seongsan-festival-weather-change-2026-12-31"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seongsan-festival-weather-change-2026-12-31",
+          "long": "城山日出祭12/31 15:58 KST公告取消1/1 06:10迎日出登山，煙火改至12/31 18:00，1/1 08:00年糕湯分享也取消。 官方來源：Seongsan Ilchul Festival・Official notice, 31 Dec 15:58 KST (schedule change posted 29 Dec 20:23, updated 21:25)（2026-12-31 15:58 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#seongsan-festival-weather-change-2026-12-31"
         },
         "corrections": [],
         "rev": 1,
@@ -249,7 +249,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#seoulmetro-protest-2026-12-31",
       "title": "首爾交通公社：今晚23:30 4號線惠化站集會 — 可能延誤或不停靠，1/4也有",
       "summary": "首爾交通公社公告2222236、2222237指出，今晚23:30起4號線惠化站可能有集會，列車可能延誤或不停靠；1月4日08:00首爾站（4號線）、14:00市廳站（2號線）也有集會預告。",
-      "content_text": "首爾交通公社：今晚23:30 4號線惠化站集會 — 可能延誤或不停靠，1/4也有\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoulmetro-protest-2026-12-31",
+      "content_text": "首爾交通公社：今晚23:30 4號線惠化站集會 — 可能延誤或不停靠，1/4也有\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoulmetro-protest-2026-12-31",
       "date_published": "2026-12-31T11:05:00+09:00",
       "date_modified": "2026-12-31T11:05:00+09:00",
       "language": "zh-Hant-TW",
@@ -279,8 +279,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoulmetro-protest-2026-12-31",
-          "long": "首爾交通公社公告2222236、2222237指出，今晚23:30起4號線惠化站可能有集會，列車可能延誤或不停靠；1月4日08:00首爾站（4號線）、14:00市廳站（2號線）也有集會預告。 官方來源：Seoul Metro・Notices 2222236 and 2222237（2026-12-31 11:05 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#seoulmetro-protest-2026-12-31"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoulmetro-protest-2026-12-31",
+          "long": "首爾交通公社公告2222236、2222237指出，今晚23:30起4號線惠化站可能有集會，列車可能延誤或不停靠；1月4日08:00首爾站（4號線）、14:00市廳站（2號線）也有集會預告。 官方來源：Seoul Metro・Notices 2222236 and 2222237（2026-12-31 11:05 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#seoulmetro-protest-2026-12-31"
         },
         "corrections": [],
         "rev": 1,
@@ -292,7 +292,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#kma-cold-wave-2026-12-31",
       "title": "氣象廳第12-355號：今晚21:00起寒流注意報 首爾·仁川·京畿·釜山·濟州7地區，濟州山區大雪注意報",
       "summary": "氣象廳特報第12-355號（11:00）今晚21:00起對首爾、仁川、京畿、釜山及濟州7個地區發布寒流注意報；第12-359號17:00起對濟州島山區發布大雪注意報。",
-      "content_text": "氣象廳第12-355號：今晚21:00起寒流注意報 首爾·仁川·京畿·釜山·濟州7地區，濟州山區大雪注意報\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#kma-cold-wave-2026-12-31",
+      "content_text": "氣象廳第12-355號：今晚21:00起寒流注意報 首爾·仁川·京畿·釜山·濟州7地區，濟州山區大雪注意報\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#kma-cold-wave-2026-12-31",
       "date_published": "2026-12-31T11:00:00+09:00",
       "date_modified": "2026-12-31T11:00:00+09:00",
       "language": "zh-Hant-TW",
@@ -322,8 +322,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#kma-cold-wave-2026-12-31",
-          "long": "氣象廳特報第12-355號（11:00）今晚21:00起對首爾、仁川、京畿、釜山及濟州7個地區發布寒流注意報；第12-359號17:00起對濟州島山區發布大雪注意報。 官方來源：Korea Meteorological Administration (KMA)・Special report 12-355 (11:00) cold-wave advisory; 12-359 (17:00) heavy snow, Jeju highlands; preliminary 12-71 (16:00)（2026-12-31 11:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#kma-cold-wave-2026-12-31"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#kma-cold-wave-2026-12-31",
+          "long": "氣象廳特報第12-355號（11:00）今晚21:00起對首爾、仁川、京畿、釜山及濟州7個地區發布寒流注意報；第12-359號17:00起對濟州島山區發布大雪注意報。 官方來源：Korea Meteorological Administration (KMA)・Special report 12-355 (11:00) cold-wave advisory; 12-359 (17:00) heavy snow, Jeju highlands; preliminary 12-71 (16:00)（2026-12-31 11:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#kma-cold-wave-2026-12-31"
         },
         "corrections": [],
         "rev": 1,
@@ -335,7 +335,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#seoul-bosingak-bell-2026-12-31",
       "title": "普信閣跨年鐘 12/31：鍾路18:00–07:00封閉、鍾閣站23:00起不停靠、末班車02:00",
       "summary": "普信閣跨年鐘於23:15–00:25舉行；鍾路18:00–07:00封閉，鍾閣站（1號線）23:00起不停靠，1~9號線末班車延長至02:00。",
-      "content_text": "普信閣跨年鐘 12/31：鍾路18:00–07:00封閉、鍾閣站23:00起不停靠、末班車02:00\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-bosingak-bell-2026-12-31",
+      "content_text": "普信閣跨年鐘 12/31：鍾路18:00–07:00封閉、鍾閣站23:00起不停靠、末班車02:00\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-bosingak-bell-2026-12-31",
       "date_published": "2026-12-27T12:50:00+09:00",
       "date_modified": "2026-12-27T12:50:00+09:00",
       "language": "zh-Hant-TW",
@@ -365,8 +365,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-bosingak-bell-2026-12-31",
-          "long": "普信閣跨年鐘於23:15–00:25舉行；鍾路18:00–07:00封閉，鍾閣站（1號線）23:00起不停靠，1~9號線末班車延長至02:00。 官方來源：Seoul Metropolitan Government・2026 Bosingak New Year's Eve bell traffic plan（2026-12-27 12:50 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-bosingak-bell-2026-12-31"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-bosingak-bell-2026-12-31",
+          "long": "普信閣跨年鐘於23:15–00:25舉行；鍾路18:00–07:00封閉，鍾閣站（1號線）23:00起不停靠，1~9號線末班車延長至02:00。 官方來源：Seoul Metropolitan Government・2026 Bosingak New Year's Eve bell traffic plan（2026-12-27 12:50 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-bosingak-bell-2026-12-31"
         },
         "corrections": [],
         "rev": 1,
@@ -378,7 +378,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#seoul-plaza-ice-rink-2026-12-18",
       "title": "首爾廣場溜冰場開放中：到2/9・₩1,000（含冰鞋與頭盔）",
       "summary": "首爾廣場溜冰場自2026年12月18日開放到2027年2月9日，費用₩1,000，含冰鞋與頭盔。",
-      "content_text": "首爾廣場溜冰場開放中：到2/9・₩1,000（含冰鞋與頭盔）\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-plaza-ice-rink-2026-12-18",
+      "content_text": "首爾廣場溜冰場開放中：到2/9・₩1,000（含冰鞋與頭盔）\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-plaza-ice-rink-2026-12-18",
       "date_published": "2026-12-18T10:00:00+09:00",
       "date_modified": "2026-12-18T10:00:00+09:00",
       "language": "zh-Hant-TW",
@@ -408,8 +408,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-plaza-ice-rink-2026-12-18",
-          "long": "首爾廣場溜冰場自2026年12月18日開放到2027年2月9日，費用₩1,000，含冰鞋與頭盔。 官方來源：Seoul Metropolitan Government — Seoul Plaza ice rink notice・Seoul Plaza ice rink, 18 Dec 2026 – 9 Feb 2027, ₩1,000（2026-12-18 10:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-plaza-ice-rink-2026-12-18"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-plaza-ice-rink-2026-12-18",
+          "long": "首爾廣場溜冰場自2026年12月18日開放到2027年2月9日，費用₩1,000，含冰鞋與頭盔。 官方來源：Seoul Metropolitan Government — Seoul Plaza ice rink notice・Seoul Plaza ice rink, 18 Dec 2026 – 9 Feb 2027, ₩1,000（2026-12-18 10:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-plaza-ice-rink-2026-12-18"
         },
         "corrections": [],
         "rev": 1,
@@ -421,7 +421,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#eac-portal-maintenance-2026-12-16",
       "title": "電子入境卡暫停至1/6：請在機上或入境時填寫紙本入境卡",
       "summary": "電子入境卡（e-Arrival Card）網站因系統維護，自2026年12月14日21:30起暫停至2027年1月6日（KST，時間可能變動），此前請填寫紙本入境卡。",
-      "content_text": "電子入境卡暫停至1/6：請在機上或入境時填寫紙本入境卡\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#eac-portal-maintenance-2026-12-16",
+      "content_text": "電子入境卡暫停至1/6：請在機上或入境時填寫紙本入境卡\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#eac-portal-maintenance-2026-12-16",
       "date_published": "2026-12-17T00:00:00+09:00",
       "date_modified": "2026-12-17T00:00:00+09:00",
       "language": "zh-Hant-TW",
@@ -451,8 +451,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#eac-portal-maintenance-2026-12-16",
-          "long": "電子入境卡（e-Arrival Card）網站因系統維護，自2026年12月14日21:30起暫停至2027年1月6日（KST，時間可能變動），此前請填寫紙本入境卡。 官方來源：Ministry of Justice — e-Arrival Card・First-screen maintenance notice (re-read 17 Dec 2026)（2026-12-17 00:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#eac-portal-maintenance-2026-12-16"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#eac-portal-maintenance-2026-12-16",
+          "long": "電子入境卡（e-Arrival Card）網站因系統維護，自2026年12月14日21:30起暫停至2027年1月6日（KST，時間可能變動），此前請填寫紙本入境卡。 官方來源：Ministry of Justice — e-Arrival Card・First-screen maintenance notice (re-read 17 Dec 2026)（2026-12-17 00:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#eac-portal-maintenance-2026-12-16"
         },
         "corrections": [],
         "rev": 1,
@@ -464,7 +464,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#seoul-winter-festival",
       "title": "首爾冬季慶典 2026–27：7個會場、12/11〜1/31，燈光18:00〜23:00",
       "summary": "2026首爾冬季慶典於2026年12月11日至2027年1月31日在7個會場（光化門、DDP、首爾廣場、SEOULCon、普信閣等）舉行，燈光18:00〜23:00、DDP 18:00〜22:00。",
-      "content_text": "首爾冬季慶典 2026–27：7個會場、12/11〜1/31，燈光18:00〜23:00\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-winter-festival",
+      "content_text": "首爾冬季慶典 2026–27：7個會場、12/11〜1/31，燈光18:00〜23:00\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-winter-festival",
       "date_published": "2026-12-12T00:00:00+09:00",
       "date_modified": "2026-12-12T00:00:00+09:00",
       "language": "zh-Hant-TW",
@@ -494,8 +494,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-winter-festival",
-          "long": "2026首爾冬季慶典於2026年12月11日至2027年1月31日在7個會場（光化門、DDP、首爾廣場、SEOULCon、普信閣等）舉行，燈光18:00〜23:00、DDP 18:00〜22:00。 官方來源：Seoul Metropolitan Government — Seoul Winter Festival・2026 Seoul Winter Festival, 11 Dec 2026 – 31 Jan 2027, seven venues（2026-12-12 00:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-winter-festival"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-winter-festival",
+          "long": "2026首爾冬季慶典於2026年12月11日至2027年1月31日在7個會場（光化門、DDP、首爾廣場、SEOULCon、普信閣等）舉行，燈光18:00〜23:00、DDP 18:00〜22:00。 官方來源：Seoul Metropolitan Government — Seoul Winter Festival・2026 Seoul Winter Festival, 11 Dec 2026 – 31 Jan 2027, seven venues（2026-12-12 00:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-winter-festival"
         },
         "corrections": [],
         "rev": 1,
@@ -507,7 +507,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#seoul-light-gwanghwamun",
       "title": "光化門燈光：至1/10每晚18:00〜23:00，媒體立面秀只到1/3",
       "summary": "首爾光化門燈光自2026年12月11日至2027年1月10日每晚18:00〜23:00；媒體立面每30分鐘一場（最後22:30，僅到1月3日）；光化門市集17:30〜22:00。",
-      "content_text": "光化門燈光：至1/10每晚18:00〜23:00，媒體立面秀只到1/3\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-light-gwanghwamun",
+      "content_text": "光化門燈光：至1/10每晚18:00〜23:00，媒體立面秀只到1/3\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-light-gwanghwamun",
       "date_published": "2026-12-10T16:44:00+09:00",
       "date_modified": "2026-12-10T16:44:00+09:00",
       "language": "zh-Hant-TW",
@@ -544,8 +544,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-light-gwanghwamun",
-          "long": "首爾光化門燈光自2026年12月11日至2027年1月10日每晚18:00〜23:00；媒體立面每30分鐘一場（最後22:30，僅到1月3日）；光化門市集17:30〜22:00。 官方來源：Seoul Metropolitan Government — Seoul Winter Festival・Seoul Light Gwanghwamun, 11 Dec 2026 – 10 Jan 2027, 18:00–23:00（2026-12-10 16:44 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-light-gwanghwamun"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-light-gwanghwamun",
+          "long": "首爾光化門燈光自2026年12月11日至2027年1月10日每晚18:00〜23:00；媒體立面每30分鐘一場（最後22:30，僅到1月3日）；光化門市集17:30〜22:00。 官方來源：Seoul Metropolitan Government — Seoul Winter Festival・Seoul Light Gwanghwamun, 11 Dec 2026 – 10 Jan 2027, 18:00–23:00（2026-12-10 16:44 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-light-gwanghwamun"
         },
         "corrections": [],
         "rev": 1,
@@ -557,7 +557,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#seoul-year-end-late-night",
       "title": "歲末首爾：增派1,000輛計程車，87條市區公車延至01:00、夜間公車每晚140–168班（到12/31）",
       "summary": "首爾增派1,000輛計程車，並將87條市區公車末班延至01:00（12月17–31日，週日及公眾假期除外），夜間公車每晚140–168班。",
-      "content_text": "歲末首爾：增派1,000輛計程車，87條市區公車延至01:00、夜間公車每晚140–168班（到12/31）\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-year-end-late-night",
+      "content_text": "歲末首爾：增派1,000輛計程車，87條市區公車延至01:00、夜間公車每晚140–168班（到12/31）\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-year-end-late-night",
       "date_published": "2026-12-10T16:08:00+09:00",
       "date_modified": "2026-12-10T16:08:00+09:00",
       "language": "zh-Hant-TW",
@@ -587,8 +587,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-year-end-late-night",
-          "long": "首爾增派1,000輛計程車，並將87條市區公車末班延至01:00（12月17–31日，週日及公眾假期除外），夜間公車每晚140–168班。 官方來源：Seoul Metropolitan Government — media hub・Year-end late-night transport plan (10 Dec 2026 16:08 KST)（2026-12-10 16:08 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-year-end-late-night"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#seoul-year-end-late-night",
+          "long": "首爾增派1,000輛計程車，並將87條市區公車末班延至01:00（12月17–31日，週日及公眾假期除外），夜間公車每晚140–168班。 官方來源：Seoul Metropolitan Government — media hub・Year-end late-night transport plan (10 Dec 2026 16:08 KST)（2026-12-10 16:08 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#seoul-year-end-late-night"
         },
         "corrections": [],
         "rev": 1,
@@ -600,7 +600,7 @@
       "url": "https://koreatravelbible.com/tw/alerts/#airport-app-taxi-30-off-2026-12-31",
       "title": "機場計程車30%折扣到12/31 — k.ride或GoHanpass，乘車處看板有優惠碼",
       "summary": "韓國觀光公社機場計程車30%優惠券為2026年11月5日至12月31日，適用k.ride或GoHanpass叫車；代碼印在Ride App Pickup乘車處的看板，優惠券用完可能提前結束。",
-      "content_text": "機場計程車30%折扣到12/31 — k.ride或GoHanpass，乘車處看板有優惠碼\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#airport-app-taxi-30-off-2026-12-31",
+      "content_text": "機場計程車30%折扣到12/31 — k.ride或GoHanpass，乘車處看板有優惠碼\n來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#airport-app-taxi-30-off-2026-12-31",
       "date_published": "2026-11-05T00:00:00+09:00",
       "date_modified": "2026-11-05T00:00:00+09:00",
       "language": "zh-Hant-TW",
@@ -630,8 +630,8 @@
           }
         ],
         "citation": {
-          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 22:35 KST 核對）https://koreatravelbible.com/tw/alerts/#airport-app-taxi-30-off-2026-12-31",
-          "long": "韓國觀光公社機場計程車30%優惠券為2026年11月5日至12月31日，適用k.ride或GoHanpass叫車；代碼印在Ride App Pickup乘車處的看板，優惠券用完可能提前結束。 官方來源：Korea Tourism Organization (KTO) — VISITKOREA Deals & Offers・Get 30% Off App-Booked Taxi Rides from the Airport, 5 Nov – 31 Dec 2026（2026-11-05 00:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 22:35 KST 核對：https://koreatravelbible.com/tw/alerts/#airport-app-taxi-30-off-2026-12-31"
+          "short": "來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 23:45 KST 核對）https://koreatravelbible.com/tw/alerts/#airport-app-taxi-30-off-2026-12-31",
+          "long": "韓國觀光公社機場計程車30%優惠券為2026年11月5日至12月31日，適用k.ride或GoHanpass叫車；代碼印在Ride App Pickup乘車處的看板，優惠券用完可能提前結束。 官方來源：Korea Tourism Organization (KTO) — VISITKOREA Deals & Offers・Get 30% Off App-Booked Taxi Rides from the Airport, 5 Nov – 31 Dec 2026（2026-11-05 00:00 KST）。Korea Travel Bible（Korea Now）於 2026-12-31 23:45 KST 核對：https://koreatravelbible.com/tw/alerts/#airport-app-taxi-30-off-2026-12-31"
         },
         "corrections": [],
         "rev": 1,

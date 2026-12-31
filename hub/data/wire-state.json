@@ -101,35 +101,35 @@
     "rev": 1
    }
   },
-  "2026-12-31-kma-12-361-jeju-strong-wind": {
+  "2026-12-31-kma-12-363-busan-strong-wind": {
    "en": {
-    "hash": "sha256:32e304c7e895f069ddc4c23a3e7cdff0ae946ddbec65b4c7c19e664b909c4cb8",
-    "published": "2026-12-31T20:00:00+09:00",
-    "modified": "2026-12-31T20:00:00+09:00",
+    "hash": "sha256:26445e203a0f98afde1da42367deab124f69bac00d7bacbd3e2a7fefcb729e01",
+    "published": "2026-12-31T23:00:00+09:00",
+    "modified": "2026-12-31T23:00:00+09:00",
     "rev": 1
    },
    "ja": {
-    "hash": "sha256:6ce8eb3492c99e4beebdaea4a2ca7f548cfe96a5e9033d647196bc34387ed362",
-    "published": "2026-12-31T20:00:00+09:00",
-    "modified": "2026-12-31T20:00:00+09:00",
+    "hash": "sha256:25111fea5fe2af91c2e3ce06a6e3e91888f4e55b75cae5a3b610ca2d2d60de72",
+    "published": "2026-12-31T23:00:00+09:00",
+    "modified": "2026-12-31T23:00:00+09:00",
     "rev": 1
    },
    "tw": {
-    "hash": "sha256:1cf6172fd38bf88c57587855f067383226654e08b08fa08ed8ba5bf9e5dba368",
-    "published": "2026-12-31T20:00:00+09:00",
-    "modified": "2026-12-31T20:00:00+09:00",
+    "hash": "sha256:f82fc5d1c1f1c4f2a46c0f0b90b6ffcf2bac75cfe7234fb4ad9dd480b04776d3",
+    "published": "2026-12-31T23:00:00+09:00",
+    "modified": "2026-12-31T23:00:00+09:00",
     "rev": 1
    },
    "cn": {
-    "hash": "sha256:344e6c8a4db484b3d8a336a0d2dcbec4f2f6d2867fa3e4c40110d5e20a396b1a",
-    "published": "2026-12-31T20:00:00+09:00",
-    "modified": "2026-12-31T20:00:00+09:00",
+    "hash": "sha256:ac1d0fe93afe199531a85db0cb4cab21f8c614df77eeebe6206d95a1ebc3dd97",
+    "published": "2026-12-31T23:00:00+09:00",
+    "modified": "2026-12-31T23:00:00+09:00",
     "rev": 1
    },
    "es": {
-    "hash": "sha256:ae96d149697659d50379a61bc83ea68cd3b65ac3171a520c69ca2e63cdb4dd64",
-    "published": "2026-12-31T20:00:00+09:00",
-    "modified": "2026-12-31T20:00:00+09:00",
+    "hash": "sha256:42e1e07006e1b0cdcfa6b5ef7fe0490c2fe2bad533585fac40bf4f8e7a59878e",
+    "published": "2026-12-31T23:00:00+09:00",
+    "modified": "2026-12-31T23:00:00+09:00",
     "rev": 1
    }
   },

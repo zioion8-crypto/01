@@ -38,6 +38,29 @@
  },
  "items": [
   {
+   "id": "2026-12-31-kma-12-363-busan-strong-wind-advisory",
+   "date": "2026-12-31",
+   "time": "23:00 KST",
+   "type": "warning",
+   "text": {
+    "en": "KMA special report 12-363 (issued 31 December 23:00) puts Busan (east·central·west) under a strong-wind advisory from 01:00 on 1 January (lift expected 2 January dawn 03:00–06:00), replacing the Busan strong-wind preliminary, and Ulsan (east·west) from 02:00 on 1 January (lift 2 January dawn); it adds strong-wind advisories from 23:00 today for Haenam south and Wando (except Yeoseodo), from 00:00 on 1 January for 16 Jeonnam·Gwangju districts, and from 01:00 on 1 January for Yeongju (Gyeongbuk), 11 Gyeongnam districts, 9 Gyeongbuk districts and Ulleungdo·Dokdo, plus wind-wave advisories from 01:00–02:00 with the South Sea west outer sea raised to a wind-wave warning.",
+    "ja": "気象庁特報第12-363号（12月31日23:00発表）は、釜山（東部・中部・西部）に1月1日01:00から強風注意報（解除予想2日未明03:00〜06:00、釜山の強風予備特報を置き換え）、蔚山（東部・西部）に1月1日02:00から強風注意報（解除予想2日未明）を発効します。今日23:00から海南南部・莞島（麗瑞島を除く）、1日00:00から全南光州16地区、1日01:00から慶北栄州・慶南11地区・慶北9地区・鬱陵島・独島に強風注意報を発効し、1日01:00〜02:00から風浪注意報、南海西部外側外海は風浪警報に変更します。",
+    "tw": "氣象廳特報第12-363號（12月31日23:00發布）自1月1日01:00起對釜山（東部·中部·西部）發布強風注意報（預計2日清晨03:00〜06:00解除，取代釜山強風預備特報）、對蔚山（東部·西部）自1月1日02:00起強風注意報（預計2日清晨解除）；今日23:00起海南南部·莞島（除麗瑞島）、1日00:00起全南光州16地區、1日01:00起慶北榮州·慶南11地區·慶北9地區·鬱陵島·獨島發布強風注意報，1日01:00〜02:00起發布風浪注意報，南海西部外側外海改為風浪警報。",
+    "cn": "气象厅特报第12-363号（12月31日23:00发布）自1月1日01:00起对釜山（东部·中部·西部）发布强风注意报（预计2日清晨03:00〜06:00解除，取代釜山强风预备特报）、对蔚山（东部·西部）自1月1日02:00起强风注意报（预计2日清晨解除）；今日23:00起海南南部·莞岛（除丽瑞岛）、1日00:00起全南光州16个地区、1日01:00起庆北荣州·庆南11个地区·庆北9个地区·郁陵岛·独岛发布强风注意报，1日01:00〜02:00起发布风浪注意报，南海西部外侧外海改为风浪警报。",
+    "es": "El boletín especial 12-363 de la KMA (emitido el 31 de diciembre a las 23:00) pone a Busan (este·centro·oeste) bajo aviso de viento fuerte desde la 01:00 del 1 de enero (levantamiento previsto el 2 de enero al amanecer 03:00–06:00), en lugar del aviso preliminar de Busan, y a Ulsan (este·oeste) desde las 02:00 del 1 de enero (levantamiento 2 de enero al amanecer); añade avisos de viento fuerte desde las 23:00 de hoy para Haenam sur y Wando (excepto Yeoseodo), desde las 00:00 del 1 de enero para 16 distritos de Jeonnam·Gwangju y desde la 01:00 del 1 de enero para Yeongju (Gyeongbuk), 11 distritos de Gyeongnam, 9 distritos de Gyeongbuk y Ulleungdo·Dokdo, además de avisos de oleaje desde la 01:00–02:00 con el mar exterior oeste del mar del Sur en alerta de oleaje."
+   },
+   "source": {
+    "label": {
+     "en": "KMA special report 12-363 (weather.go.kr)",
+     "ja": "気象庁 特報 第12-363号（weather.go.kr）",
+     "tw": "氣象廳 特報 第12-363號（weather.go.kr）",
+     "cn": "气象厅 特报 第12-363号（weather.go.kr）",
+     "es": "Boletín especial 12-363 de la KMA (weather.go.kr)"
+    },
+    "url": "https://www.weather.go.kr/w/special-report/list.do"
+   }
+  },
+  {
    "id": "2026-12-31-kma-12-362-jeju-strong-wind-warning",
    "date": "2026-12-31",
    "time": "22:00 KST",

@@ -92,46 +92,46 @@
     },
     "kma-strong-wind-2026-12-31": {
       "axis": "weather",
-      "flashId": "2026-12-31-kma-12-361-jeju-strong-wind",
+      "flashId": "2026-12-31-kma-12-363-busan-strong-wind",
       "kind": "warning",
-      "asOf": "2026-12-31T20:00:00+09:00",
+      "asOf": "2026-12-31T23:00:00+09:00",
       "verification": "confirmed",
       "verificationNote": null,
       "sources": [
         {
           "name": "Korea Meteorological Administration (KMA)",
           "url": "https://www.weather.go.kr/w/special-report/list.do",
-          "ref": "Special report 12-361 (20:00) strong-wind advisory; 12-360 (18:00) Incheon·Gyeonggi·West Sea islands; 12-354 (06:00) wind-wave advisory",
-          "checkedAt": "2026-12-31T20:15:00+09:00"
+          "ref": "Special report 12-363 (23:00) Busan·Ulsan strong-wind advisory; 12-362 (22:00) Jeju strong-wind warning; 12-361 (20:00) Jeju·Jeonnam advisory; 12-360 (18:00) Incheon·Gyeonggi·West Sea islands",
+          "checkedAt": "2026-12-31T23:45:00+09:00"
         }
       ],
       "title": {
-        "en": "KMA 12-361: strong-wind advisory from 20:00 for all Jeju and 13 Jeonnam·Gwangju districts; 12-360 covers Incheon·Gyeonggi·West Sea islands",
-        "ja": "気象庁 第12-361号：20:00から済州道全域・全南光州13地区に強風注意報、12-360は仁川・京畿・西海5島",
-        "tw": "氣象廳第12-361號：20:00起濟州道全境·全南光州13地區強風注意報，12-360為仁川·京畿·西海5島",
-        "cn": "气象厅第12-361号：20:00起济州道全境·全南光州13地区强风注意报，12-360为仁川·京畿·西海5岛",
-        "es": "KMA 12-361: aviso de viento fuerte desde las 20:00 en todo Jeju y 13 distritos de Jeonnam·Gwangju; 12-360 sigue en Incheon·Gyeonggi"
+        "en": "KMA 12-363: strong-wind advisory 1 Jan 01:00 Busan, 02:00 Ulsan; Jeju warning stays",
+        "ja": "気象庁 第12-363号：1日01:00から釜山・02:00から蔚山に強風注意報、済州は警報継続",
+        "tw": "氣象廳第12-363號：1日01:00起釜山·02:00起蔚山強風注意報，濟州警報持續",
+        "cn": "气象厅第12-363号：1日01:00起釜山·02:00起蔚山强风注意报，济州警报持续",
+        "es": "KMA 12-363: aviso de viento fuerte 1 ene 01:00 Busan, 02:00 Ulsan; Jeju sigue en alerta"
       },
       "summary": {
-        "en": "KMA special report 12-361 (20:00) puts all Jeju and 13 Jeonnam·Gwangju districts under a strong-wind advisory from 20:00 (lift 1–2 January night); 12-360 keeps Incheon, five Gyeonggi cities and the West Sea islands under advisory or warning.",
-        "ja": "気象庁特報第12-361号（20:00）は20:00から済州道全域と全南光州13地区に強風注意報（解除予想1〜2日夜）、第12-360号は仁川・京畿5市・西海5島の強風注意報・警報を継続しています。",
-        "tw": "氣象廳特報第12-361號（20:00）自20:00起對濟州道全境及全南光州13個地區發布強風注意報（預計1~2日夜晚解除），第12-360號維持仁川、京畿5市、西海5島的強風注意報與警報。",
-        "cn": "气象厅特报第12-361号（20:00）自20:00起对济州道全境及全南光州13个地区发布强风注意报（预计1~2日夜间解除），第12-360号维持仁川、京畿5市、西海5岛的强风注意报与警报。",
-        "es": "El boletín especial 12-361 de la KMA (20:00) pone todo Jeju y 13 distritos de Jeonnam·Gwangju en aviso de viento fuerte desde las 20:00 (levantamiento la noche del 1–2 ene); el 12-360 mantiene aviso o alerta en Incheon, cinco ciudades de Gyeonggi y las islas del mar del Oeste."
+        "en": "KMA special report 12-363 (issued 23:00) puts Busan (east·central·west) under a strong-wind advisory from 01:00 on 1 January (lift expected 2 January dawn 03:00–06:00), replacing the Busan strong-wind preliminary, and Ulsan from 02:00 on 1 January; it adds advisories for Haenam south·Wando (23:00), 16 Jeonnam·Gwangju districts (1 Jan 00:00), Yeongju, 11 Gyeongnam districts, 9 Gyeongbuk districts and Ulleungdo·Dokdo (1 Jan 01:00), with wind-wave advisories from 01:00–02:00. Jeju stays under a strong-wind warning from 22:00 for Seogwipo mid-mountain and Jeju City west·east·Seogwipo west, with an advisory for the other six districts (12-362, 12-361).",
+        "ja": "気象庁特報第12-363号（23:00発表）は、釜山（東部・中部・西部）に1月1日01:00から強風注意報（解除予想2日未明03:00〜06:00、強風予備特報を置き換え）、蔚山に1日02:00から強風注意報を発効します。今日23:00から海南南部・莞島、1日00:00から全南光州16地区、1日01:00から慶北栄州・慶南11地区・慶北9地区・鬱陵島・独島に強風注意報、1日01:00〜02:00から風浪注意報。済州は22:00から西帰浦市中山間・済州市西部・東部・西帰浦市西部に強風警報、残り6地区は強風注意報（第12-362号・第12-361号）。",
+        "tw": "氣象廳特報第12-363號（23:00發布）自1月1日01:00起對釜山（東部·中部·西部）發布強風注意報（預計2日清晨03:00〜06:00解除，取代強風預備特報）、對蔚山自1日02:00起強風注意報；今日23:00起海南南部·莞島、1日00:00起全南光州16地區、1日01:00起慶北榮州·慶南11地區·慶北9地區·鬱陵島·獨島強風注意報，1日01:00〜02:00起風浪注意報。濟州22:00起西歸浦市中山間·濟州市西部·東部·西歸浦市西部強風警報，其餘6地區強風注意報（第12-362號·第12-361號）。",
+        "cn": "气象厅特报第12-363号（23:00发布）自1月1日01:00起对釜山（东部·中部·西部）发布强风注意报（预计2日清晨03:00〜06:00解除，取代强风预备特报）、对蔚山自1日02:00起强风注意报；今日23:00起海南南部·莞岛、1日00:00起全南光州16个地区、1日01:00起庆北荣州·庆南11个地区·庆北9个地区·郁陵岛·独岛强风注意报，1日01:00〜02:00起风浪注意报。济州22:00起西归浦市中山间·济州市西部·东部·西归浦市西部强风警报，其余6个地区强风注意报（第12-362号·第12-361号）。",
+        "es": "El boletín especial 12-363 de la KMA (23:00) pone a Busan (este·centro·oeste) bajo aviso de viento fuerte desde la 01:00 del 1 de enero (levantamiento 2 de enero al amanecer 03:00–06:00), en lugar del aviso preliminar, y a Ulsan desde las 02:00; añade avisos para Haenam sur·Wando (23:00), 16 distritos de Jeonnam·Gwangju (1 ene 00:00), Yeongju, 11 distritos de Gyeongnam, 9 de Gyeongbuk y Ulleungdo·Dokdo (1 ene 01:00), con avisos de oleaje desde la 01:00–02:00. Jeju sigue en alerta desde las 22:00 para Seogwipo media montaña y Jeju-si oeste·este·Seogwipo oeste, con aviso para los otros seis distritos (12-362, 12-361)."
       },
       "glance": {
-        "en": "Strong-wind advisory 20:00: all Jeju, 13 Jeonnam districts",
-        "ja": "20:00から強風注意報 — 済州道全域・全南光州13地区",
-        "tw": "20:00起強風注意報 — 濟州道全境·全南光州13地區",
-        "cn": "20:00起强风注意报 — 济州道全境·全南光州13地区",
-        "es": "Viento fuerte 20:00: todo Jeju y 13 distritos de Jeonnam"
+        "en": "Strong-wind advisory 1 Jan 01:00: Busan; Jeju warning stays",
+        "ja": "1日01:00から強風注意報 釜山·済州は警報継続",
+        "tw": "1日01:00起強風注意報 釜山·濟州警報持續",
+        "cn": "1日01:00起强风注意报 釜山·济州警报持续",
+        "es": "Viento fuerte 1 ene 01:00: Busan; Jeju sigue en alerta"
       },
       "speak": {
-        "en": "Strong-wind advisory from eight P.M. for all of Jeju and thirteen Jeonnam districts.",
-        "ja": "夜8時から済州と全南に強風注意報です。飛ばされないよう注意してください。",
-        "tw": "晚上八點起濟州和全南有強風注意報。請小心不要被風吹倒。",
-        "cn": "晚上八点起济州和全南有强风注意报。注意防风。",
-        "es": "Aviso de viento fuerte desde las ocho de la noche en todo Jeju y trece distritos de Jeonnam."
+        "en": "Strong-wind advisory from one A.M. on January first for Busan, with a strong-wind warning staying in Jeju.",
+        "ja": "1月1日深夜1時から釜山に強風注意報です。済州は強風警報が続きます。",
+        "tw": "1月1日凌晨一點起釜山有強風注意報。濟州強風警報持續。",
+        "cn": "1月1日凌晨一点起釜山有强风注意报。济州强风警报持续。",
+        "es": "Aviso de viento fuerte desde la una de la madrugada del primero de enero en Busan; Jeju sigue en alerta."
       }
     },
     "seoul-bosingak-bell-2026-12-31": {
@@ -313,7 +313,10 @@
     "jeju-airport-precancel-2026-12-31": {
       "axis": "transport",
       "flashId": "2026-12-31-jeju-airport-recheck-2008",
-      "correctionIds": ["2026-12-31-jeju-precancel-5-international", "2026-12-31-jeju-airport-recheck-2008"],
+      "correctionIds": [
+        "2026-12-31-jeju-precancel-5-international",
+        "2026-12-31-jeju-airport-recheck-2008"
+      ],
       "kind": "correction",
       "asOf": "2026-12-31T20:08:00+09:00",
       "verification": "confirmed",
