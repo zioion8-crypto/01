@@ -38,6 +38,52 @@
  },
  "items": [
   {
+   "id": "2026-12-31-seongsan-hike-cancelled",
+   "date": "2026-12-31",
+   "time": "15:58 KST",
+   "type": "change",
+   "text": {
+    "en": "Seongsan Ilchul Festival (Jeju, 31 Dec–1 Jan, free): the 1 January 06:10 sunrise hike is cancelled — the festival notice posted 31 December 15:58 KST cites bad weather, and the 05:00–06:00 pass pickup for the 600 confirmed participants is also not run. Still in force: 31 December fireworks 18:00 after the opening ceremony; 1 January 08:00 tteokguk sharing cancelled.",
+    "ja": "城山日出祭（済州、12/31〜1/1、無料）：1月1日06:10の日の出登山は中止 — 祭りの告知（12月31日15:58 KST掲載）は悪天候を理由に挙げ、確定者600人向けの登山券配布（05:00〜06:00）も行いません。継続：31日18:00の開会式直後の前夜花火、1月1日08:00のトックク配布中止。",
+    "tw": "城山日出祭（濟州，12/31～1/1，免費）：1 月 1 日 06:10 迎日出登山取消 — 祭典公告（12 月 31 日 15:58 KST 發布）以天候惡劣為由取消，確定者 600 人的登山券領取（05:00〜06:00）也不舉行。維持：31 日 18:00 開幕式後的前夜煙火、1 月 1 日 08:00 年糕湯分享取消。",
+    "cn": "城山日出节（济州，12/31～1/1，免费）：1 月 1 日 06:10 迎日出登山取消 — 节庆公告（12 月 31 日 15:58 KST 发布）以天气恶劣为由取消，确认者 600 人的登山券领取（05:00〜06:00）也不举行。维持：31 日 18:00 开幕式后的前夜烟火、1 月 1 日 08:00 年糕汤分享取消。",
+    "es": "Festival Seongsan Ilchul (Jeju, 31 dic–1 ene, gratis): la subida al amanecer del 1 de enero a las 06:10 queda cancelada — el aviso del festival (31 de diciembre, 15:58 KST) cita el mal tiempo, y la retirada del pase de 05:00–06:00 para las 600 personas confirmadas tampoco se realiza. Sigue en vigor: fuegos el 31 de diciembre a las 18:00 tras la ceremonia de apertura; reparto de tteokguk del 1 de enero 08:00 cancelado."
+   },
+   "source": {
+    "label": {
+     "en": "Seongsan Ilchul Festival — cancellation notice (sunrisefestival.kr)",
+     "ja": "城山日出祭 — 中止告知 (sunrisefestival.kr)",
+     "tw": "城山日出祭 — 取消公告 (sunrisefestival.kr)",
+     "cn": "城山日出节 — 取消公告 (sunrisefestival.kr)",
+     "es": "Festival Seongsan Ilchul — aviso de cancelación (sunrisefestival.kr)"
+    },
+    "url": "https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%ED%95%B4%EB%A7%9E%EC%9D%B4-%EB%93%B1%EB%B0%98-%EC%B7%A8%EC%86%8C-%EC%95%88%EB%82%B4"
+   }
+  },
+  {
+   "id": "2026-12-31-jeju-airport-strong-wind",
+   "date": "2026-12-31",
+   "time": "18:55 KST",
+   "type": "warning",
+   "text": {
+    "en": "Aviation Meteorological Office (AMO) airport weather now shows an airport strong-wind warning for Jeju Airport (CJU) from 21:00 on 31 December to 21:00 on 1 January — at 18:05 the airport showed no warning. At Incheon, wind-shear advisories (take-off and landing direction) run 18:27–10:00 on 1 January alongside the strong-wind advisory 19:00–10:00; Gimhae has no airport warning. Korea Airports Corporation's Jeju board re-read 18:55 KST: the same 9 international and 4 domestic cancellations; delays 15 domestic departures, 10 domestic arrivals and 1 international departure (KE2067, 22:00).",
+    "ja": "航空気象庁の空港気象で済州空港（CJU）に空港強風特報（12月31日21:00〜1月1日21:00）が表示されました — 18:05時点では空港特報なし。仁川は急変風特報（離陸方向・着陸方向）が18:27〜1日10:00、強風特報が19:00〜1日10:00に発効中。金海は空港特報なし。韓国空港公社の済州運航ボード再確認（18:55 KST）：国際線9便・国内線4便の欠航は同じ、遅延は国内線出発15便・到着10便・国際線出発1便（KE2067、22:00）。",
+    "tw": "航空氣象廳機場氣象顯示濟州機場（CJU）機場強風特報（12 月 31 日 21:00〜1 月 1 日 21:00）生效中 — 18:05 時尚無機場特報。仁川另有急變風特報（起飛方向・降落方向）18:27〜1 日 10:00，與強風特報 19:00〜1 日 10:00 並行；金海無機場特報。韓國機場公社濟州運航看板再讀（18:55 KST）：國際線 9 班、國內線 4 班取消不變；延誤為國內線出發 15 班・抵達 10 班、國際線出發 1 班（KE2067，22:00）。",
+    "cn": "航空气象厅机场气象显示济州机场（CJU）机场强风特报（12 月 31 日 21:00〜1 月 1 日 21:00）生效中 — 18:05 时暂无机场特报。仁川另有急变风特报（起飞方向・降落方向）18:27〜1 日 10:00，与强风特报 19:00〜1 日 10:00 并行；金海无机场特报。韩国机场公社济州运航看板再读（18:55 KST）：国际线 9 班、国内线 4 班取消不变；延误为国内线出发 15 班・到达 10 班、国际线出发 1 班（KE2067，22:00）。",
+    "es": "La meteorología aeronáutica (AMO) muestra ahora aviso aeronáutico de viento fuerte para el aeropuerto de Jeju (CJU) desde las 21:00 del 31 de diciembre hasta las 21:00 del 1 de enero — a las 18:05 no había aviso. En Incheon hay avisos de cizalladura (dirección de despegue y aterrizaje) 18:27–10:00 del 1 de enero junto al aviso de viento fuerte 19:00–10:00; Gimhae no tiene aviso. Panel de Korea Airports Corporation para Jeju releído a las 18:55 KST: mismas 9 cancelaciones internacionales y 4 nacionales; retrasos 15 salidas y 10 llegadas nacionales y 1 salida internacional (KE2067, 22:00)."
+   },
+   "source": {
+    "label": {
+     "en": "Aviation Meteorological Office — airport weather, Jeju (amo.go.kr)",
+     "ja": "航空気象庁 — 済州空港の気象 (amo.go.kr)",
+     "tw": "航空氣象廳 — 濟州機場氣象 (amo.go.kr)",
+     "cn": "航空气象厅 — 济州机场气象 (amo.go.kr)",
+     "es": "Oficina Meteorológica Aeronáutica — meteorología del aeropuerto de Jeju (amo.go.kr)"
+    },
+    "url": "https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC"
+   }
+  },
+  {
    "id": "2026-12-31-kma-12-360-strong-wind",
    "date": "2026-12-31",
    "time": "18:00 KST",
@@ -411,11 +457,11 @@
    "time": "06:19 KST",
    "type": "change",
    "text": {
-    "en": "Seongsan Ilchul Festival (Jeju, 31 Dec–1 Jan, free) moved its New Year fireworks from 1 January 00:00 to 31 December 18:00, right after the 18:00 opening ceremony; the 1 January 08:00 tteokguk sharing is cancelled, and the 06:10 sunrise hike goes ahead unless strong winds cancel it (festival notice of 29 December, 20:23 KST).",
-    "ja": "城山日出祭（済州、12/31〜1/1、無料）は、新年の花火を1月1日00:00から12月31日18:00の開会式直後に前倒し。1月1日08:00のトックク配布は中止、06:10の日の出登山は強風の場合中止（祭りの告知 12月29日20:23 KST）。",
-    "tw": "城山日出祭（濟州，12/31～1/1，免費）把新年煙火從 1 月 1 日 00:00 提前到 12 月 31 日 18:00 開幕式之後；1 月 1 日 08:00 年糕湯分享取消，06:10 迎日出登山遇強風可能取消（活動公告 12 月 29 日 20:23 KST）。",
-    "cn": "城山日出节（济州，12/31～1/1，免费）把新年烟火从 1 月 1 日 00:00 提前到 12 月 31 日 18:00 开幕式之后；1 月 1 日 08:00 年糕汤分享取消，06:10 迎日出登山遇强风可能取消（活动公告 12 月 29 日 20:23 KST）。",
-    "es": "El Festival Seongsan Ilchul (Jeju, 31 dic–1 ene, gratis) adelantó sus fuegos de Año Nuevo del 1 de enero 00:00 al 31 de diciembre 18:00, justo tras la ceremonia de apertura de las 18:00; el reparto de tteokguk del 1 de enero a las 08:00 se cancela y la subida al amanecer de las 06:10 sigue salvo vientos fuertes (aviso del festival, 29 dic 20:23 KST)."
+    "en": "Seongsan Ilchul Festival (Jeju, 31 Dec–1 Jan, free) moved its New Year fireworks from 1 January 00:00 to 31 December 18:00, right after the 18:00 opening ceremony; the 1 January 08:00 tteokguk sharing is cancelled, and the 06:10 sunrise hike was open to wind conditions (festival notice of 29 December, 20:23 KST) — the festival later cancelled the hike on 31 December (15:58 KST).",
+    "ja": "城山日出祭（済州、12/31〜1/1、無料）は、新年の花火を1月1日00:00から12月31日18:00の開会式直後に前倒し。1月1日08:00のトックク配布は中止、06:10の日の出登山は強風の場合中止（祭りの告知 12月29日20:23 KST）→ 祭りは12月31日15:58 KSTに登山の中止を発表。",
+    "tw": "城山日出祭（濟州，12/31～1/1，免費）把新年煙火從 1 月 1 日 00:00 提前到 12 月 31 日 18:00 開幕式之後；1 月 1 日 08:00 年糕湯分享取消，06:10 迎日出登山原為遇強風可能取消（活動公告 12 月 29 日 20:23 KST）→ 祭典於 12 月 31 日 15:58 KST 公告登山取消。",
+    "cn": "城山日出节（济州，12/31～1/1，免费）把新年烟火从 1 月 1 日 00:00 提前到 12 月 31 日 18:00 开幕式之后；1 月 1 日 08:00 年糕汤分享取消，06:10 迎日出登山原为遇强风可能取消（活动公告 12 月 29 日 20:23 KST）→ 节庆于 12 月 31 日 15:58 KST 公告登山取消。",
+    "es": "El Festival Seongsan Ilchul (Jeju, 31 dic–1 ene, gratis) adelantó sus fuegos de Año Nuevo del 1 de enero 00:00 al 31 de diciembre 18:00, justo tras la ceremonia de apertura de las 18:00; el reparto de tteokguk del 1 de enero a las 08:00 se cancela y la subida al amanecer de las 06:10 quedaba sujeta al viento (aviso del festival, 29 dic 20:23 KST); el festival canceló la subida el 31 de diciembre a las 15:58 KST."
    },
    "source": {
     "label": {
