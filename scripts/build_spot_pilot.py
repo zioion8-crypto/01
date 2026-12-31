@@ -100,14 +100,40 @@ def main():
         rich = json.load(open(os.path.join(ROOT, "hub/data/rich/%d.json" % no),
                               encoding="utf-8"))["rich"]
         name = re.sub(r"\s*\(.*?\)\s*", "", s["en"]).strip()
+        # alias (2026-12-31, jiha 1365 · YTN Seoul Tower): the operator's new
+        # official name next to the old one, so "YTN Seoul Tower open" queries
+        # land on the same page. Spot 16 only.
+        alias = (s.get("alias") or {}).get("en") or ""
+        if alias:
+            head, sep, tail = name.partition(" & ")
+            name = ("%s (%s)%s%s" % (head, alias, sep, tail)) if sep else ("%s (%s)" % (name, alias))
         slug = slugify(s["en"])
         st = status[str(no)]["status"]
-        answer = {
+        base_answer = {
             "open": "Yes — %s was open on %s." % (name, day_phrase),
             "closed_today": "No — %s was closed on %s (regular closing day)." % (name, day_phrase),
             "notice": "%s was open with a notice on %s." % (name, day_phrase),
             "unknown": "%s was not confirmed for %s; it is never shown as open without observation." % (name, day_phrase),
         }[st]
+        # 2026-12-31 (jiha 1365 · 2027-01-01 observatory closure): a notice that
+        # is active today or starts within 14 days adds one "heads-up" sentence
+        # to the answer, the FAQPage answer and the page body — the first
+        # sentence a search snippet or AI overview quotes. Texts come from
+        # spots.json notice.headsup (never written here); no notice, no change.
+        notice = s.get("notice") or {}
+        heads_up = ""
+        n_from, n_to = notice.get("from"), notice.get("to")
+        if notice and (n_from or n_to):
+            try:
+                d_from = date.fromisoformat(n_from) if n_from else None
+                d_to = date.fromisoformat(n_to) if n_to else None
+            except ValueError:
+                d_from = d_to = None
+            live_now = (d_from is None or day >= d_from) and (d_to is None or day <= d_to)
+            soon = d_from is not None and 0 <= (d_from - day).days <= 14
+            if (live_now or soon) and not (d_to is not None and day > d_to):
+                heads_up = en(notice.get("headsup") or {})
+        answer = ("%s %s" % (base_answer, heads_up)).strip() if heads_up else base_answer
         facts = []
         for label, key in (("Hours", "hours"), ("Closed", "closed"),
                            ("Price", "priceRange"), ("Nearest station", "subway")):
@@ -118,12 +144,23 @@ def main():
         assert len(facts) >= 3 and rich.get("sourceUrl"), no
         title = "Is %s open today?" % name
         if len(title) > 60:
-            title = title[:57].rstrip() + "?"
+            # keep the whole name + alias; drop "today" before cutting mid-word
+            short_title = "Is %s open?" % name
+            title = short_title if len(short_title) <= 60 else title[:57].rstrip() + "?"
         desc = ("%s Hours, closing days and price, checked %s KST — "
                 "with the official source." % (answer, checked))
         if len(desc) > 160:
-            cut = desc[:160]
-            desc = (cut[:cut.rfind(" ")].rstrip(" ,;—-") + "…") if " " in cut else cut
+            # a heads-up answer is too long for 160 characters: use the base
+            # answer plus the notice's one-line short form and the check stamp.
+            desc_short = ""
+            if heads_up:
+                desc_short = ("%s %s Checked %s KST." % (
+                    base_answer, en(notice.get("headsupShort") or {}), checked)).strip()
+            if desc_short and len(desc_short) <= 160:
+                desc = desc_short
+            else:
+                cut = desc[:160]
+                desc = (cut[:cut.rfind(" ")].rstrip(" ,;—-") + "…") if " " in cut else cut
         url = "https://koreatravelbible.com/spot/%s/" % slug
         faq_q = "Is %s open today?" % name
         faq_a = "%s Checked %s KST. Live status: https://koreatravelbible.com/open-today/#spot-%d" % (

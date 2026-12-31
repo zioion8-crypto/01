@@ -137,12 +137,27 @@ def det_stale_109_daily(text: str, params: dict) -> list[str]:
     return out
 
 
+def det_forbid_regex(text: str, params: dict) -> list[str]:
+    """EVAL-101~108·113 공용 — 금지 정규식이 텍스트에 남아 있으면 위반."""
+    flags = re.IGNORECASE if "i" in str(params.get("flags", "")) else 0
+    rx = re.compile(params["regex"], flags)
+    code = params.get("code", "FORBIDDEN")
+    return [f"{code} {m.group(0)!r} ← …{_ctx(text, m)}…" for m in rx.finditer(text)]
+
+
+def det_require_all_tokens(text: str, params: dict) -> list[str]:
+    """EVAL-110·112 공용 — 계측·공시 토큰이 모두 텍스트에 있어야 한다."""
+    return [f"missing required token {tok!r}" for tok in params.get("tokens", []) if tok not in text]
+
+
 TEXT_DETECTORS = {
     "unfilled_placeholder": det_unfilled_placeholder,
     "brand_token": det_brand_token,
     "head_token": det_head_token,
     "tilde_date_range": det_tilde_date_range,
     "stale_109_daily": det_stale_109_daily,
+    "forbid_regex": det_forbid_regex,
+    "require_all_tokens": det_require_all_tokens,
 }
 
 
@@ -326,6 +341,169 @@ def check_fact_vote_scope(root: Path, params: dict) -> tuple[list[str], str]:
     return viol, detail
 
 
+def check_cn_script_free_scope(root: Path, params: dict) -> tuple[list[str], str]:
+    """EVAL-106: cn. 무스크립트 면은 JSON-LD 외 script 0~1개(공용 자산)·fact-vote 금지,
+    cn 트리 전체에 fact-vote 마운트 0."""
+    viol: list[str] = []
+    allowed_assets = tuple(params.get("allowed_assets") or ("ktb-analytics.js", "ktb-install.js"))
+    ld_re = re.compile(r'<script\b[^>]*type="application/ld\+json"[^>]*>.*?</script>', re.S | re.I)
+    for rel in params["pages"]:
+        p = root / rel
+        if not p.is_file():
+            viol.append(f"missing page {rel}")
+            continue
+        t = p.read_text(encoding="utf-8", errors="ignore")
+        if "ktb-fact-vote" in t or "data-ktb-fact-vote" in t:
+            viol.append(f"{rel}: fact-vote mount on a script-free cn page")
+        rest = ld_re.sub(" ", t)
+        tags = re.findall(r"<script\b[^>]*>", rest, re.I)
+        if len(tags) > 1:
+            viol.append(f"{rel}: {len(tags)} non-JSON-LD <script> tags (max 1 shared asset)")
+        for tag in tags:
+            if not any(a in tag for a in allowed_assets):
+                viol.append(f"{rel}: unexpected script {tag[:90]!r}")
+    scanned = 0
+    for f in sorted(root.glob("cn/**/*.html")):
+        scanned += 1
+        t = f.read_text(encoding="utf-8", errors="ignore")
+        if "data-ktb-fact-vote" in t or "ktb-fact-vote" in t:
+            viol.append(f"{f.relative_to(root).as_posix()}: fact-vote reference inside cn/")
+    return viol, f"{len(params['pages'])} script-free cn pages · {scanned} cn html scanned · fact-vote 0"
+
+
+def check_hangul_ui_chrome(root: Path, params: dict) -> tuple[list[str], str]:
+    """EVAL-109: 비한국어(ja/tw/es/cn) UI 크롬에 한글 상태 토큰 잔존 0.
+    order-card·speak 등 현장 제시용 페이지는 제외(한국어 원문을 보여주는 면)."""
+    token_re = re.compile(params["regex"])
+    exclude = tuple(params.get("exclude_substrings") or ())
+    viol: list[str] = []
+    scanned = 0
+    for d in params.get("dirs") or ("ja", "tw", "es", "cn"):
+        for f in sorted((root / d).rglob("*.html")):
+            rel = f.relative_to(root).as_posix()
+            if any(x in rel for x in exclude):
+                continue
+            scanned += 1
+            raw = f.read_text(encoding="utf-8", errors="ignore")
+            text = visible_text(raw)  # script/style/noscript/comment 제외 본문
+            for m in token_re.finditer(text):
+                viol.append(f"{rel}: Korean UI token {m.group(0)!r} ← …{text[max(0, m.start()-25):m.end()+25]!r}…")
+                break
+    detail = f"{scanned} non-Korean html scanned · Korean UI tokens 0"
+    return viol, detail
+
+
+def check_fact_vote_min_sample(root: Path, params: dict) -> tuple[list[str], str]:
+    """EVAL-111: fact-vote 48h 5표 미만이면 서버도 클라이언트도 숫자를 내지 않는다(hidden:true)."""
+    viol: list[str] = []
+    worker = root / params["worker"]
+    client = root / params["client"]
+    if not worker.is_file():
+        viol.append(f"missing {params['worker']}")
+    else:
+        w = worker.read_text(encoding="utf-8", errors="ignore")
+        for needle in params["worker_tokens"]:
+            if needle not in w:
+                viol.append(f"{params['worker']}: guard token missing: {needle!r}")
+    if not client.is_file():
+        viol.append(f"missing {params['client']}")
+    else:
+        c = client.read_text(encoding="utf-8", errors="ignore")
+        for needle in params["client_tokens"]:
+            if needle not in c:
+                viol.append(f"{params['client']}: guard token missing: {needle!r}")
+    return viol, f"min sample 5 guard · worker + client tokens {len(params['worker_tokens']) + len(params['client_tokens'])}"
+
+
+def check_partner_link_disclosure(root: Path, params: dict) -> tuple[list[str], str]:
+    """EVAL-112: 제휴 파일럿 2면의 외부 제휴 링크는 rel=sponsored + data-ktb-partner 표기,
+    KTX 계산기에는 미표기 제휴(tp.st) 링크 0."""
+    viol: list[str] = []
+    a_re = re.compile(r"<a\b[^>]*>", re.I)
+    href_re = re.compile(r'href="([^"]*)"', re.I)
+    partner_links = 0
+    for rel in params["partner_pages"]:
+        p = root / rel
+        if not p.is_file():
+            viol.append(f"missing page {rel}")
+            continue
+        t = p.read_text(encoding="utf-8", errors="ignore")
+        found = 0
+        for tag in a_re.findall(t):
+            hm = href_re.search(tag)
+            if not hm:
+                continue
+            href = hm.group(1)
+            if not href.startswith("http"):
+                continue
+            if "koreatravelbible.com" in href:
+                continue
+            if ".tp.st/" not in href:
+                continue  # 공식 기관(e-arrivalcard.go.kr 등) 링크는 제휴 아님
+            found += 1
+            if "sponsored" not in tag.lower():
+                viol.append(f"{rel}: affiliate link without rel=sponsored: {href[:60]}")
+            if "data-ktb-partner" not in tag:
+                viol.append(f"{rel}: affiliate link without data-ktb-partner: {href[:60]}")
+            if "data-ktb-placement" not in tag:
+                viol.append(f"{rel}: affiliate link without data-ktb-placement: {href[:60]}")
+        if found == 0:
+            viol.append(f"{rel}: no affiliate link found (pilot link removed?)")
+        partner_links += found
+    for rel in params.get("clean_pages") or []:
+        p = root / rel
+        if not p.is_file():
+            viol.append(f"missing page {rel}")
+            continue
+        t = p.read_text(encoding="utf-8", errors="ignore")
+        if ".tp.st/" in t:
+            viol.append(f"{rel}: unlabeled affiliate link on the KTX calculator")
+        if "www.korail.com" not in t:
+            viol.append(f"{rel}: official KORAIL link missing")
+    detail = (f"{len(params['partner_pages'])} partner pages · {partner_links} sponsored links · "
+              f"{len(params.get('clean_pages') or [])} clean tool pages")
+    return viol, detail
+
+
+def check_fresh_stamp(root: Path, params: dict) -> tuple[list[str], str]:
+    """EVAL-113: open-today·spot-status 의 '오늘 확인' 스탬프가 서로 같은가.
+    주간 점검 4곳(unknown)의 과거 확인일은 정당하므로 제외한다."""
+    viol: list[str] = []
+    st_path = root / params["spot_status"]
+    if not st_path.is_file():
+        return [f"missing {params['spot_status']}"], ""
+    st = json.loads(st_path.read_text(encoding="utf-8"))
+    meta = st.get("meta") or {}
+    updated = str(meta.get("updated") or "")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", updated):
+        viol.append(f"spot-status meta.updated invalid: {updated!r}")
+    spots = st.get("spots") or {}
+    stale, weekly = 0, 0
+    for key, s in spots.items():
+        if (s or {}).get("status") == "unknown":
+            weekly += 1
+            continue
+        if str((s or {}).get("verified") or "") != updated:
+            stale += 1
+            if stale <= 5:
+                viol.append(f"spot {key}: verified={(s or {}).get('verified')!r} != updated {updated}")
+    if stale:
+        viol.append(f"spot-status daily verified stale: {stale} spots")
+    stamp_re = re.compile(r"(\d{4}-\d{2}-\d{2})\s*[（(]\s*105/109")
+    for rel in params["open_today_pages"]:
+        p = root / rel
+        if not p.is_file():
+            viol.append(f"missing page {rel}")
+            continue
+        t = p.read_text(encoding="utf-8", errors="ignore")
+        m = stamp_re.search(t)
+        if not m:
+            viol.append(f"{rel}: no Checked YYYY-MM-DD (105/109) stamp")
+        elif m.group(1) != updated:
+            viol.append(f"{rel}: Checked {m.group(1)} != spot-status updated {updated}")
+    return viol, f"updated {updated} · daily {len(spots) - weekly} verified · weekly {weekly} · 5 open-today stamps"
+
+
 def check_files_exist(root: Path, params: dict) -> tuple[list[str], str]:
     viol: list[str] = []
     min_bytes = int(params.get("min_bytes", 1))
@@ -343,6 +521,11 @@ REPO_CHECKS = {
     "canonical_counts": check_canonical_counts,
     "cn_script_free": check_cn_script_free,
     "fact_vote_scope": check_fact_vote_scope,
+    "cn_script_free_scope": check_cn_script_free_scope,
+    "hangul_ui_chrome": check_hangul_ui_chrome,
+    "fact_vote_min_sample": check_fact_vote_min_sample,
+    "partner_link_disclosure": check_partner_link_disclosure,
+    "fresh_stamp": check_fresh_stamp,
     "files_exist": check_files_exist,
 }
 
@@ -355,7 +538,12 @@ def _collect_live_texts(root: Path, live: dict) -> tuple[list[tuple[str, str]], 
     items: list[tuple[str, str]] = []
     missing: list[str] = []
     kind = live.get("kind", "visible_text")
-    extractor = head_text if kind == "head_text" else visible_text
+    if kind == "head_text":
+        extractor = head_text
+    elif kind == "raw_text":
+        extractor = lambda s: s  # noqa: E731 — href·script 토큰처럼 태그가 곧 내용인 검사용
+    else:
+        extractor = visible_text
     if "files" in live:
         for rel in live["files"]:
             p = root / rel

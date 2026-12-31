@@ -73,9 +73,9 @@ CN_MIRRORS = {"airport-transfer", "booking-app-check", "locker-fit", "night-arri
 CN_TOOL_PATHS = {"arrival-checklist", "day-route", "order-card",
                  "seoul-transit-map", "subway-cost-calc"}
 LANGS = ["ja", "tw", "es"]
-HTML_LANG = {"ja": "ja", "tw": "zh-Hant", "es": "es"}
+HTML_LANG = {"ja": "ja", "tw": "zh-Hant", "es": "es", "cn": "zh-CN"}
 HREFLANG = {"en": "en", "ja": "ja", "tw": "zh-Hant", "es": "es", "cn": "zh-Hans"}
-OG_LOCALE = {"ja": "ja_JP", "tw": "zh_TW", "es": "es_ES"}
+OG_LOCALE = {"ja": "ja_JP", "tw": "zh_TW", "es": "es_ES", "cn": "zh_CN"}
 
 # The static <h1> per language, copied from each tool's own dictionary
 # (asserted present in the source page below, so a dictionary edit that
@@ -90,6 +90,7 @@ H1 = {
         "ja": "2027 韓国 入国チェックリスト",
         "tw": "2027 韓國入境檢查清單",
         "es": "Lista de llegada a Corea 2027",
+        "cn": "2027 韩国入境检查清单",
     },
     "booking-app-check": {
         "ja": "韓国のレストラン予約、韓国の電話番号なしで使えるアプリはどれ？",
@@ -100,6 +101,7 @@ H1 = {
         "ja": "今日のソウル、ワンタップで順路",
         "tw": "今天的首爾路線，一鍵排好",
         "es": "La ruta de hoy por Seúl, en un toque",
+        "cn": "今天的首尔路线，一键排好",
     },
     "locker-fit": {
         "ja": "ソウルの地下鉄ロッカーにスーツケースは入る？3サイズで判定",
@@ -115,16 +117,19 @@ H1 = {
         "ja": "見せる韓国語カード：タクシー・バス・薬局・オリーブヤング",
         "tw": "給韓國人看的韓語卡：計程車、公車、藥局、Olive Young",
         "es": "Tarjetas para enseñar en coreano: taxi, bus, farmacia, Olive Young",
+        "cn": "给韩国人看的韩语卡：出租车、公交、药局、Olive Young",
     },
     "seoul-transit-map": {
         "ja": "観光客のためのソウル路線図",
         "tw": "觀光客的首爾交通路線圖",
         "es": "Mapa de transporte de Seúl para turistas",
+        "cn": "游客版首尔交通线路图",
     },
     "subway-cost-calc": {
         "ja": "空港から市内へ・1日の交通費",
         "tw": "機場到市區・每日交通費",
         "es": "Aeropuerto a la ciudad y coste diario de transporte",
+        "cn": "机场到市区・每天交通费",
     },
 }
 
@@ -239,8 +244,29 @@ SOURCES = {
         ("Royal Palaces and Tombs Center (royal.khs.go.kr)", "https://royal.khs.go.kr/ROYAL/contents/R702000000.do/"),
     ],
 }
-CHECKED_WORD = {"en": "Checked", "ja": "確認", "tw": "核對", "es": "Comprobado"}
-SOURCES_WORD = {"en": "Sources", "ja": "出典", "tw": "來源", "es": "Fuentes"}
+CHECKED_WORD = {"en": "Checked", "ja": "確認", "tw": "核對", "es": "Comprobado", "cn": "核对"}
+SOURCES_WORD = {"en": "Sources", "ja": "出典", "tw": "來源", "es": "Fuentes", "cn": "来源"}
+
+# 2026-12-31 (운영대장 1371행 · P2-CN-TOOLS-EN-TITLE): the five tools whose zh-Hans
+# edition lives at /tools/<slug>/ on the cn host were redirect stubs, so the
+# cn host served the shared ENGLISH page (only <html lang> was rewritten) and
+# its <title>, <h1> and og:title stayed English. They are now built like the
+# ja/tw/es pages, from the tool's own cn dictionary, into cn/tools/<slug>/.
+GTAG_BLOCK_RE = re.compile(
+    r'<!-- Google tag \(gtag\.js\)[^\n]*-->\s*<script\b[^>]*></script>\s*<script>.*?</script>\s*', re.S)
+TP_BLOCK_RE = re.compile(
+    r'<!-- Travelpayouts Drive[^\n]*-->\s*<script\b[^>]*>.*?</script>\s*', re.S)
+
+
+def build_cn_page(source: str, slug: str) -> str:
+    """zh-Hans edition of a shared tool: static Chinese head + body, cn."""
+    page = build_lang_page(source, slug, "cn")
+    # cn. is outside Google's reach: the shared page's GA4 loader and the
+    # Travelpayouts third-party script do not belong on the Chinese edition
+    # (the tool's own window.gtag-guarded calls stay harmless without them).
+    page = GTAG_BLOCK_RE.sub("", page, count=1)
+    page = TP_BLOCK_RE.sub("", page, count=1)
+    return page
 
 
 def checked_block(slug: str, lang: str) -> str:
@@ -486,6 +512,8 @@ def planned() -> dict[Path, str]:
         if slug in CN_MIRRORS:
             cn_path = ROOT / "cn" / slug / "index.html"
             out[cn_path] = set_hreflang(cn_path.read_text(encoding="utf-8"), slug)
+        if slug in CN_TOOL_PATHS:
+            out[ROOT / "cn" / "tools" / slug / "index.html"] = build_cn_page(source, slug)
     sm_path = ROOT / "sitemap.xml"
     out[sm_path] = update_sitemap(sm_path.read_text(encoding="utf-8"))
     return out
@@ -495,9 +523,14 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true",
                     help="exit 1 and list files that would change; write nothing")
+    ap.add_argument("--only-cn", action="store_true",
+                    help="write only the zh-Hans cn/tools/<slug>/ pages (leave ja/tw/es/en and sitemap alone)")
     args = ap.parse_args()
+    cn_prefix = (ROOT / "cn" / "tools").as_posix() + "/"
     changed = []
     for path, content in planned().items():
+        if args.only_cn and not path.as_posix().startswith(cn_prefix):
+            continue
         old = path.read_text(encoding="utf-8") if path.exists() else None
         if old == content:
             continue

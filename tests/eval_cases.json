@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "updated_kst": "2026-12-31",
   "title": "KTB Eval 회귀 테스트 세트 — Pillar 4 현실화 (실제 라이브 사고 기반)",
   "origin": "20261231_지제_KTB_무인자동화_4대고도화_설계및적용팩_v1 · Pillar 4. 설계팩의 evals/ktb_regression_cases.json + run_evals.py 를 이 저장소의 실제 정책·가드에 맞춰 현실화한 세트(tests/eval_cases.json + scripts/ktb_eval_suite.py).",
@@ -9,7 +9,8 @@
     "설계팩의 반각 틸드(U+007E) 전면 금지는 라이브 정책과 다르다 — 라이브 카피 1,241곳이 CJK 수량 범위(1~8호선, 10,000~15,000원)와 근사(약 ~02:00)에 ~를 정상 사용한다. 그래서 틸드 금지는 '날짜 범위 구분자' 한정으로 좁혀 오탐 0을 유지한다.",
     "설계팩의 구 프로젝트 약어 G-2-N 금지는 하이픈 표기(G-2-N)만 차단한다 — 라이브 제품명 'G2N Transfer'(/tools/map-bridge/)는 정상 표기라 오탐이 된다.",
     "설계팩 EVAL-005(₩500 WOWPASS→T-money 이동 수수료 금지)와 EVAL-006(open-today '2026-12-13' 금지)과 37/38호 영업시간 동일성은 라이브와 맞지 않아 넣지 않았다: ₩500 문구는 4언어×2툴 8면에 정본으로 게시 중이고, 2026-12-13은 주간 점검 4곳(#23·#29·#52·#76)의 정당한 확인일이며, spots.json에는 37/38 open_hours 필드가 없다.",
-    "seo_check.py(사이트맵·canonical·hreflang·title/desc)와 self_check_deploy.py(배포 직후 정합성)와 역할이 겹치지 않게, 이 세트는 사고 재발 방지 불변식(플레이스홀더·제주 알림 정합·금지 표기·정본 수치·cn. 스크립트프리·fact-vote 마운트 범위·핵심 정적 경로)만 본다."
+    "seo_check.py(사이트맵·canonical·hreflang·title/desc)와 self_check_deploy.py(배포 직후 정합성)와 역할이 겹치지 않게, 이 세트는 사고 재발 방지 불변식(플레이스홀더·제주 알림 정합·금지 표기·정본 수치·cn. 스크립트프리·fact-vote 마운트 범위·핵심 정적 경로)만 본다.",
+    "v1.1.0 (2026-12-31, 지제 2차 보강 EVAL-101~113 · 운영대장 1371행): 13건은 모두 오프라인·결정론으로 라이브 현실에 맞춰 정합했다. 설계팩 리터럴과 달라진 부분 = (EVAL-101) alerts 6면은 KTB-EVAL-001 이 이미 보므로 홈·/open-today/ 11면으로 넓힘, changelog 5면의 {time} 1회는 사고 설명 문장이라 제외; (EVAL-104) HTML 본문은 KTB-EVAL-003 이 보므로 데이터·llms 표면으로 한정; (EVAL-105) 라이브는 시간 범위 06:00~23:00 과 CJK 수량 범위 1~8호선에 ~ 를 정상 사용하므로 날짜 범위 구분자만 금지하고 페이지군을 /spot/·/changelog/·홈·/open-today/(en·ja·es)로 넓힘 — /tw/·/cn/open-today/ 의 '6/19~8/30' 과 /tw/ 홈의 '2026-09-29~2027-01-30' 은 일지 데이터 문구(별도 데이터 수정 대기)라 이 케이스 범위 밖; (EVAL-106) cn. 전체가 아니라 스크립트프리 cn 면(cn/alerts·cn/changelog·cn/picks/k-pop)에 JSON-LD 外 script 1개 이하·fact-vote 0 을 요구; (EVAL-109) 지명 고유명사 한글(감천문화마을 등)은 콘텐츠라 제외하고 UI 상태 토큰만 봄; (EVAL-112) 라이브 제휴 링크는 rel=\"sponsored noopener noreferrer\" + data-ktb-partner/placement + tp.st 리디렉션(자체 추적 내장)이고 KTX 계산기는 제휴 링크 0·KORAIL 공식 링크만 있음; (EVAL-113) 2026-12-13 은 주간 4곳의 정당한 확인일이라 리터럴 금지 대신 일일 스탬프 == spot-status updated 정합 검사로 정합화."
   ],
   "cases": [
     {
@@ -53,8 +54,18 @@
       "incident": "43f5a1f4 (2026-12-31 12:47 KST, P2-PSEO-JEJU-LOCALE-STALE) — JA·TW·ES·CN 12면이 06:52 빌드 값(12-69·06:52·10.7℃)에 머묾",
       "detector": "jeju_alert_consistency",
       "params": {
-        "lang_prefixes": ["", "ja/", "tw/", "es/", "cn/"],
-        "slugs": ["", "jeju-city/", "seogwipo-jungmun/"],
+        "lang_prefixes": [
+          "",
+          "ja/",
+          "tw/",
+          "es/",
+          "cn/"
+        ],
+        "slugs": [
+          "",
+          "jeju-city/",
+          "seogwipo-jungmun/"
+        ],
         "base": "near/jeju/",
         "section_regex": "<section class=\"ds-prose\" aria-label=\"Jeju alert\">(.*?)</section>",
         "issue_regex": "(?<![0-9-])12-\\d{2,3}(?![0-9])",
@@ -71,9 +82,18 @@
       "detector": "brand_token",
       "params": {
         "patterns": [
-          {"code": "STANDALONE_ABBR", "regex": "(?<![A-Za-z0-9_/-])KTB(?![A-Za-z0-9_/-])"},
-          {"code": "BANNED_RELIGIOUS_HANZI", "regex": "圣经|聖經"},
-          {"code": "OLD_PROJECT_CODE", "regex": "(?<![A-Za-z0-9])G-2-N(?![A-Za-z0-9])"}
+          {
+            "code": "STANDALONE_ABBR",
+            "regex": "(?<![A-Za-z0-9_/-])KTB(?![A-Za-z0-9_/-])"
+          },
+          {
+            "code": "BANNED_RELIGIOUS_HANZI",
+            "regex": "圣经|聖經"
+          },
+          {
+            "code": "OLD_PROJECT_CODE",
+            "regex": "(?<![A-Za-z0-9])G-2-N(?![A-Za-z0-9])"
+          }
         ]
       },
       "fixtures": {
@@ -93,7 +113,13 @@
       "live": {
         "kind": "visible_text",
         "glob": "**/*.html",
-        "exclude_prefixes": ["deliverables/", ".git/", "_cn-worker/", "_measure-worker/", "_shortlink-worker/"],
+        "exclude_prefixes": [
+          "deliverables/",
+          ".git/",
+          "_cn-worker/",
+          "_measure-worker/",
+          "_shortlink-worker/"
+        ],
         "note": "서빙되는 정적 HTML의 보이는 본문만. G2N Transfer 는 하이픈이 없어 패턴에 걸리지 않는다(오탐 0 검증용)."
       }
     },
@@ -184,7 +210,13 @@
       "live": {
         "kind": "visible_text",
         "glob": "**/*.html",
-        "exclude_prefixes": ["deliverables/", ".git/", "_cn-worker/", "_measure-worker/", "_shortlink-worker/"]
+        "exclude_prefixes": [
+          "deliverables/",
+          ".git/",
+          "_cn-worker/",
+          "_measure-worker/",
+          "_shortlink-worker/"
+        ]
       }
     },
     {
@@ -198,7 +230,10 @@
         "cn_alerts_page": "cn/alerts/index.html",
         "allowed_script_regex": "<script defer src=\"/assets/ktb-analytics\\.js\\?v=[^\"]+\"></script>",
         "forbidden_attr": "data-lang=\"cn\"",
-        "attr_scan_dirs": ["cn/", "hub/nearby/cn/"]
+        "attr_scan_dirs": [
+          "cn/",
+          "hub/nearby/cn/"
+        ]
       }
     },
     {
@@ -211,14 +246,38 @@
       "params": {
         "asset": "assets/ktb-fact-vote.js",
         "mounted": [
-          {"page": "en/alerts/index.html", "topic": "alerts-today"},
-          {"page": "ja/alerts/index.html", "topic": "alerts-today"},
-          {"page": "tw/alerts/index.html", "topic": "alerts-today"},
-          {"page": "es/alerts/index.html", "topic": "alerts-today"},
-          {"page": "open-today/index.html", "topic": "open-today"},
-          {"page": "ja/open-today/index.html", "topic": "open-today"},
-          {"page": "tw/open-today/index.html", "topic": "open-today"},
-          {"page": "es/open-today/index.html", "topic": "open-today"}
+          {
+            "page": "en/alerts/index.html",
+            "topic": "alerts-today"
+          },
+          {
+            "page": "ja/alerts/index.html",
+            "topic": "alerts-today"
+          },
+          {
+            "page": "tw/alerts/index.html",
+            "topic": "alerts-today"
+          },
+          {
+            "page": "es/alerts/index.html",
+            "topic": "alerts-today"
+          },
+          {
+            "page": "open-today/index.html",
+            "topic": "open-today"
+          },
+          {
+            "page": "ja/open-today/index.html",
+            "topic": "open-today"
+          },
+          {
+            "page": "tw/open-today/index.html",
+            "topic": "open-today"
+          },
+          {
+            "page": "es/open-today/index.html",
+            "topic": "open-today"
+          }
         ],
         "excluded": [
           "cn/alerts/index.html",
@@ -261,9 +320,18 @@
       "detector": "head_token",
       "params": {
         "patterns": [
-          {"code": "STANDALONE_ABBR", "regex": "(?<![A-Za-z0-9_/-])KTB(?![A-Za-z0-9_/-])"},
-          {"code": "BANNED_RELIGIOUS_HANZI", "regex": "圣经|聖經"},
-          {"code": "OLD_PROJECT_CODE", "regex": "(?<![A-Za-z0-9])G-2-N(?![A-Za-z0-9])"}
+          {
+            "code": "STANDALONE_ABBR",
+            "regex": "(?<![A-Za-z0-9_/-])KTB(?![A-Za-z0-9_/-])"
+          },
+          {
+            "code": "BANNED_RELIGIOUS_HANZI",
+            "regex": "圣经|聖經"
+          },
+          {
+            "code": "OLD_PROJECT_CODE",
+            "regex": "(?<![A-Za-z0-9])G-2-N(?![A-Za-z0-9])"
+          }
         ]
       },
       "fixtures": {
@@ -279,7 +347,416 @@
       "live": {
         "kind": "head_text",
         "glob": "**/*.html",
-        "exclude_prefixes": ["deliverables/", ".git/", "_cn-worker/", "_measure-worker/", "_shortlink-worker/"]
+        "exclude_prefixes": [
+          "deliverables/",
+          ".git/",
+          "_cn-worker/",
+          "_measure-worker/",
+          "_shortlink-worker/"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-101",
+      "priority": "P0",
+      "category": "freshness",
+      "title": "/open-today/·홈 5개 언어(11면) 미치환 템플릿 플레이스홀더 리터럴 잔존 (alerts 6면은 KTB-EVAL-001 담당)",
+      "incident": "ad513a04 (2026-12-31 06:21 KST, P1-ALERTS-TIME-LITERAL) — 04:30 빌드가 {time}을 5개 언어 /alerts/ 56곳에 그대로 출력. 같은 템플릿 문자열이 홈·/open-today/ 로 번지지 않았는지 본다(운영대장 1324행). /changelog/ 5면의 {time} 1회는 사고 설명 문장이라 제외(오탐).",
+      "detector": "forbid_regex",
+      "params": {
+        "code": "UNFILLED_PLACEHOLDER",
+        "regex": "\\{(?:time|date|updated|next_update|count|status|placeholder)\\}"
+      },
+      "fixtures": {
+        "bad": [
+          "Checked today at {time} KST. Next update: {next_update}.",
+          "确认 {date} KST"
+        ],
+        "good": [
+          "Checked today at 18:20 KST. Next update: 06:40 KST.",
+          "제12-360호 강풍주의보 (18:00 발표)"
+        ]
+      },
+      "live": {
+        "kind": "visible_text",
+        "files": [
+          "index.html",
+          "en/index.html",
+          "ja/index.html",
+          "tw/index.html",
+          "es/index.html",
+          "cn/index.html",
+          "open-today/index.html",
+          "ja/open-today/index.html",
+          "tw/open-today/index.html",
+          "es/open-today/index.html",
+          "cn/open-today/index.html"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-102",
+      "priority": "P0",
+      "category": "consistency",
+      "title": "/near/jeju/ 15면 KMA 특보 번호·관측 시각 구버전(12-69·06:52·10.7℃) 혼재 0",
+      "incident": "43f5a1f4 (2026-12-31 12:47 KST, P2-PSEO-JEJU-LOCALE-STALE) — JA·TW·ES·CN 12면이 06:52 빌드 값(제12-69호·06:52·10.7℃)에 머묾. KTB-EVAL-002(집합 일치)와 달리 이 케이스는 구버전 토큰 리터럴 자체를 금지한다.",
+      "detector": "forbid_regex",
+      "params": {
+        "code": "STALE_JEJU_ALERT",
+        "regex": "제12-69호|06:52\\s*읽기|06:00\\s*10\\.7℃"
+      },
+      "fixtures": {
+        "bad": [
+          "제주 예비특보 제12-69호 (06:52 발표, 06:00 10.7℃ 기준)"
+        ],
+        "good": [
+          "제주 대설주의보 제12-359호 · 예비특보 제12-71호 (16:00 발표, 18:00 9.5℃ 기준)"
+        ]
+      },
+      "live": {
+        "kind": "visible_text",
+        "files": [
+          "near/jeju/index.html",
+          "near/jeju/jeju-city/index.html",
+          "near/jeju/seogwipo-jungmun/index.html",
+          "ja/near/jeju/index.html",
+          "ja/near/jeju/jeju-city/index.html",
+          "ja/near/jeju/seogwipo-jungmun/index.html",
+          "tw/near/jeju/index.html",
+          "tw/near/jeju/jeju-city/index.html",
+          "tw/near/jeju/seogwipo-jungmun/index.html",
+          "es/near/jeju/index.html",
+          "es/near/jeju/jeju-city/index.html",
+          "es/near/jeju/seogwipo-jungmun/index.html",
+          "cn/near/jeju/index.html",
+          "cn/near/jeju/jeju-city/index.html",
+          "cn/near/jeju/seogwipo-jungmun/index.html"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-103",
+      "priority": "P0",
+      "category": "consistency",
+      "title": "/alerts/·홈·/open-today/ 5개 언어 '109곳 전부 영업' 과장 문구 0 (105/109 확인 정본)",
+      "incident": "4f1d49c8 (2026-12-31 10:18 KST) — /alerts/ 이전 판의 '109곳 전부 영업' 과장 표기(105/109 확인 정본 위반, 운영대장 1339행).",
+      "detector": "forbid_regex",
+      "params": {
+        "code": "OVERSTATED_109_OPEN",
+        "regex": "109\\s*(?:곳|places|spots)\\s*(?:전부\\s*(?:영업|오픈)|모두\\s*영업|(?:are\\s+)?all\\s+(?:open|영업))",
+        "flags": "i"
+      },
+      "fixtures": {
+        "bad": [
+          "오늘 109곳 전부 영업 중입니다.",
+          "All 109 places are all open today"
+        ],
+        "good": [
+          "105/109 확인(99 영업·6 공지·4곳 주간 확인)",
+          "105 of the 109 places were re-checked today"
+        ]
+      },
+      "live": {
+        "kind": "visible_text",
+        "files": [
+          "alerts/index.html",
+          "en/alerts/index.html",
+          "ja/alerts/index.html",
+          "tw/alerts/index.html",
+          "es/alerts/index.html",
+          "cn/alerts/index.html",
+          "index.html",
+          "en/index.html",
+          "ja/index.html",
+          "tw/index.html",
+          "es/index.html",
+          "cn/index.html",
+          "open-today/index.html",
+          "ja/open-today/index.html",
+          "tw/open-today/index.html",
+          "es/open-today/index.html",
+          "cn/open-today/index.html"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-104",
+      "priority": "P0",
+      "category": "brand_policy",
+      "title": "데이터·llms 표면에 하이픈형 구 프로젝트 약어(G-2-N) 잔존 0 (G2N Transfer 는 정상 허용)",
+      "incident": "운영대장 1349행 · 12-31 정책 정합 — KTB-EVAL-003 은 HTML 보이는 본문을 보므로, 이 케이스는 빌더가 읽는 JSON 데이터와 llms 색인면을 본다.",
+      "detector": "forbid_regex",
+      "params": {
+        "code": "OLD_PROJECT_CODE",
+        "regex": "(?<![A-Za-z0-9])G-2-N(?![A-Za-z0-9])"
+      },
+      "fixtures": {
+        "bad": [
+          "Legacy guide code: G-2-N Seoul Pack"
+        ],
+        "good": [
+          "G2N Transfer — Google Maps to Naver Map (live product name)"
+        ]
+      },
+      "live": {
+        "kind": "raw_text",
+        "files": [
+          "hub/data/spots.json",
+          "hub/data/today-alerts.json",
+          "llms.txt",
+          "cn/llms.txt",
+          "llms-full.txt"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-105",
+      "priority": "P0",
+      "category": "typography",
+      "title": "/spot/ 10·/changelog/ 5·홈·/open-today/ 에서 날짜 범위 반각 틸드(~) 0",
+      "incident": "운영대장 1349행 · 설계팩 §4.2 EVAL-011 현실화 — 라이브 정책은 시간 범위(06:00~23:00)·CJK 수량 범위(1~8호선)의 ~ 를 정상 허용하므로(기존 KTB-EVAL-004 정책 메모) 날짜 범위 구분자만 금지한다. KTB-EVAL-004(/alerts/·제주 15면)와 다른 페이지군을 본다.",
+      "detector": "forbid_regex",
+      "params": {
+        "code": "DATE_RANGE_TILDE",
+        "regex": "(?:\\d{4}-\\d{2}-\\d{2}|\\d{1,2}/\\d{1,2})\\s*~\\s*(?:\\d{4}-\\d{2}-\\d{2}|\\d{1,2}/\\d{1,2})"
+      },
+      "fixtures": {
+        "bad": [
+          "2026-12-30 ~ 2027-01-01",
+          "6/19~8/30"
+        ],
+        "good": [
+          "2026-12-30 – 2027-01-01",
+          "06:00~23:00",
+          "1~8호선 · ₩10,000~15,000"
+        ]
+      },
+      "live": {
+        "kind": "visible_text",
+        "files": [
+          "spot/gyeongbokgung-palace/index.html",
+          "spot/n-seoul-tower-namsan-cable-car/index.html",
+          "spot/jongmyo-royal-shrine/index.html",
+          "spot/namdaemun-market/index.html",
+          "spot/deoksugung-palace-jeongdong-gil/index.html",
+          "spot/gamcheon-culture-village/index.html",
+          "spot/haeundae-blueline-park/index.html",
+          "spot/osulloc-tea-museum/index.html",
+          "spot/seongsan-ilchulbong-peak/index.html",
+          "spot/manjanggul-lava-tube/index.html",
+          "changelog/index.html",
+          "ja/changelog/index.html",
+          "tw/changelog/index.html",
+          "es/changelog/index.html",
+          "cn/changelog/index.html",
+          "index.html",
+          "ja/index.html",
+          "es/index.html",
+          "open-today/index.html",
+          "ja/open-today/index.html",
+          "es/open-today/index.html"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-106",
+      "priority": "P0",
+      "category": "policy_cn",
+      "title": "cn. 무스크립트 면에 fact-vote 마운트 0 · JSON-LD 外 script 최대 1개(공용 자산), cn/ 트리 fact-vote 0",
+      "incident": "834462d3 (2026-12-31 10:18 KST, fact-vote) · 운영대장 1339행 — cn. 은 스크립트프리(중국 내 차단 자산 없음) 정책. KTB-EVAL-007(cn/alerts 1면)을 cn 스크립트프리 면 전체로 넓힌 케이스.",
+      "detector": "cn_script_free_scope",
+      "params": {
+        "pages": [
+          "cn/alerts/index.html",
+          "cn/changelog/index.html",
+          "cn/picks/k-pop/index.html"
+        ],
+        "allowed_assets": [
+          "ktb-analytics.js",
+          "ktb-install.js"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-107",
+      "priority": "P0",
+      "category": "consistency",
+      "title": "2027-01-01 신정 휴무 카운트 불일치(5곳 vs 정본 6곳, #53 진주집 포함) 0",
+      "incident": "운영대장 1287행·1289행 (성산일출축제·인천T1·1/1 정합) — 신정 휴무 정본은 #53 진주집을 포함한 6곳.",
+      "detector": "forbid_regex",
+      "params": {
+        "code": "HOLIDAY_COUNT_5",
+        "regex": "\\b5\\s*(?:closed|곳\\s*휴무|軒休業|處公休)(?!.*\\b6\\s*(?:closed|곳\\s*휴무|軒休業|處公休))"
+      },
+      "fixtures": {
+        "bad": [
+          "Jan 1, 2027 holiday closures: 5 closed across 109 spots"
+        ],
+        "good": [
+          "Jan 1, 2027 holiday closures: 6 closed across 109 spots",
+          "6 closed tomorrow (1 Jan): #13, #17, #53, #66, #78, #81"
+        ]
+      },
+      "live": {
+        "kind": "visible_text",
+        "files": [
+          "alerts/index.html",
+          "en/alerts/index.html",
+          "ja/alerts/index.html",
+          "tw/alerts/index.html",
+          "es/alerts/index.html",
+          "cn/alerts/index.html",
+          "index.html",
+          "en/index.html",
+          "ja/index.html",
+          "tw/index.html",
+          "es/index.html",
+          "cn/index.html",
+          "open-today/index.html",
+          "ja/open-today/index.html",
+          "tw/open-today/index.html",
+          "es/open-today/index.html",
+          "cn/open-today/index.html"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-108",
+      "priority": "P0",
+      "category": "links",
+      "title": "그랜드세일 CTA 상대경로 href(404 위험) 0 — 외부 CTA는 절대주소",
+      "incident": "운영대장 1345행 (그랜드세일CTA-전수확인-1231) — Blogger 글의 상대경로 CTA 가 404 를 만들었다. 저장소 안 /hub/shop/ 5면의 같은 캠페인 CTA 가 절대주소인지 raw href 로 확인한다.",
+      "detector": "forbid_regex",
+      "params": {
+        "code": "RELATIVE_GRAND_SALE_HREF",
+        "regex": "href=[\"']/(?!/)[^\"']*grand_sale[^\"']*[\"']"
+      },
+      "fixtures": {
+        "bad": [
+          "<a href='/hub/shop/tw/?utm_campaign=grand_sale'>Grand Sale</a>"
+        ],
+        "good": [
+          "<a href=\"https://en.koreagrandsale.co.kr/?utm_source=koreatravelbible&amp;utm_campaign=grand_sale\">Grand Sale</a>"
+        ]
+      },
+      "live": {
+        "kind": "raw_text",
+        "files": [
+          "hub/shop/index.html",
+          "hub/shop/ja/index.html",
+          "hub/shop/tw/index.html",
+          "hub/shop/es/index.html",
+          "hub/shop/cn/index.html"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-109",
+      "priority": "P0",
+      "category": "i18n",
+      "title": "비한국어(ja/tw/es/cn) UI 크롬에 한글 상태 토큰(영업중·휴무·미확인·오늘 확인·닫기) 잔존 0 (order-card·speak 제외)",
+      "incident": "12-18 ES Blogger 한글 63건 잔존 사고 · 설계팩 §2.1 — 지명 고유명사 한글은 콘텐츠(예: 甘川文化村 감천문화마을)라 제외하고, UI 상태 어휘만 본다.",
+      "detector": "hangul_ui_chrome",
+      "params": {
+        "regex": "영업\\s?중|영업\\s?종료|휴무일|휴무|미확인|오늘\\s?확인|닫기|열림|준비\\s?중|임시\\s?휴일",
+        "exclude_substrings": [
+          "order-card",
+          "speak"
+        ],
+        "dirs": [
+          "ja",
+          "tw",
+          "es",
+          "cn"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-110",
+      "priority": "P1",
+      "category": "telemetry",
+      "title": "/route/ Live Companion Link 계측(companion_open·companion_share) 및 qa=1 차단 가드 존재",
+      "incident": "943749bf · 9b8944fd / 운영대장 1342행·1354행 — /route/ 공유·열람 이벤트와 내부(qa=1) 트래픽 차단.",
+      "detector": "require_all_tokens",
+      "params": {
+        "tokens": [
+          "companion_open",
+          "companion_share",
+          "qa=1"
+        ]
+      },
+      "fixtures": {
+        "bad": [
+          "function shareRoute(){ navigator.clipboard.writeText(location.href); }"
+        ],
+        "good": [
+          "track('companion_open'); track('companion_share'); if(/[?&]qa=1(?:&|$)/.test(location.search)) return;"
+        ]
+      },
+      "live": {
+        "kind": "raw_text",
+        "files": [
+          "route/index.html"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-111",
+      "priority": "P1",
+      "category": "telemetry",
+      "title": "fact-vote 48h 5표 미만이면 서버·클라이언트 모두 숫자 미노출(hidden:true 가드)",
+      "incident": "834462d3 · 9b8944fd / 운영대장 1339행·1354행 — D1 fact_votes 집계가 48h 5표 미만일 때 0/0 숫자를 내리지 않는다.",
+      "detector": "fact_vote_min_sample",
+      "params": {
+        "worker": "_measure-worker/worker.js",
+        "client": "assets/ktb-fact-vote.js",
+        "worker_tokens": [
+          "const FACT_MIN_SAMPLE = 5;",
+          "if (total < FACT_MIN_SAMPLE) return { hidden: true };",
+          "hidden: true"
+        ],
+        "client_tokens": [
+          "c.hidden !== false",
+          "c.total < 5"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-112",
+      "priority": "P1",
+      "category": "telemetry",
+      "title": "제휴 파일럿 2면(/tw/arrival/·/tw/arrive/gimhae/) 제휴 링크 rel=sponsored·data-ktb-partner 표기, KTX 계산기 미표기 tp.st 링크 0·KORAIL 공식 링크 존재",
+      "incident": "5e99c75 · 9b8944fd / 운영대장 1277행·1303행 — 라이브 제휴 파일럿 2면은 tp.st 리디렉션(Airalo·Klook)에 rel=\"sponsored noopener noreferrer\" + data-ktb-partner/placement 를 붙이고(utm_source 문자열은 리디렉션에 내장), KTX 계산기는 제휴 링크 없이 KORAIL 공식 출처만 싣는다(설계팩의 'rel=\"sponsored\"+utm_source=' 리터럴은 라이브 형식에 맞춰 정합).",
+      "detector": "partner_link_disclosure",
+      "params": {
+        "partner_pages": [
+          "tw/arrival/index.html",
+          "tw/arrive/gimhae/index.html"
+        ],
+        "clean_pages": [
+          "tools/ktx-open/index.html",
+          "ja/tools/ktx-open/index.html",
+          "tw/tools/ktx-open/index.html",
+          "cn/tools/ktx-open/index.html"
+        ]
+      }
+    },
+    {
+      "id": "EVAL-113",
+      "priority": "P0",
+      "category": "freshness",
+      "title": "open-today·spot-status 의 '오늘 확인' 스탬프 정합 — 일일 105곳 verified == meta.updated, 주간 4곳(unknown) 과거일은 정당",
+      "incident": "12-20 P0 감사(758) · 운영대장 1349행 · 설계팩 §4.2 EVAL-006 — '2026-12-13' 은 주간 점검 4곳(#23·#29·#52·#76)의 정당한 확인일이므로 리터럴 금지 대신, 일일 스탬프와 spot-status updated 의 정합으로 정합화.",
+      "detector": "fresh_stamp",
+      "params": {
+        "spot_status": "hub/data/spot-status.json",
+        "open_today_pages": [
+          "open-today/index.html",
+          "ja/open-today/index.html",
+          "tw/open-today/index.html",
+          "es/open-today/index.html",
+          "cn/open-today/index.html"
+        ]
       }
     }
   ]

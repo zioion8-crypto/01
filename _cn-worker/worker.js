@@ -132,6 +132,9 @@ function isRootPath(p) {
 }
 
 function originCandidates(p) {
+  // tool slugs whose zh-Hans edition is a static page at origin /cn/tools/<slug>/
+  const CN_TOOL_PATHS = new Set(['/tools/arrival-checklist/', '/tools/day-route/', '/tools/order-card/',
+                                 '/tools/seoul-transit-map/', '/tools/subway-cost-calc/']);
   if (p === '/' || p === '/index.html') return ['/cn/'];
   // 818: the G2N Transfer Chinese edition is a static page of its own at
   // origin /cn/tools/map-bridge/ (script-free), so this host must serve it
@@ -143,6 +146,14 @@ function originCandidates(p) {
   // here left the page with an English title/h1/body (only <html lang> was
   // rewritten), which is what the 18:00 QA caught (P2-CN-TOOLS-EN-TITLE).
   if (p === '/tools/ktx-open/' || p === '/tools/ktx-open' || p === '/tools/ktx-open/index.html') return ['/cn/tools/ktx-open/'];
+  // 2026-12-31 (트랙1 · P2-CN-TOOLS-EN-TITLE): the five remaining zh-Hans tool
+  // editions are now static Simplified Chinese pages at origin /cn/tools/<slug>/
+  // (scripts/build_tool_lang_pages.py --only-cn; title·h1·og:title in zh-CN).
+  // Serving the shared English /tools/<slug>/ file here left the page with an
+  // English title/h1/og:title (only <html lang> was rewritten) — the 18:00 QA.
+  if (CN_TOOL_PATHS.has(p.replace(/\/index\.html$/, '').replace(/\/$/, '') + '/')) {
+    return ['/cn' + p.replace(/\/index\.html$/, '').replace(/\/$/, '') + '/'];
+  }
   // 819: root /cheat-sheet/ is English now; Chinese cheat sheet lives at /cn/cheat-sheet/.
   if (p === '/cheat-sheet/' || p === '/cheat-sheet') return ['/cn/cheat-sheet/'];
   if (isRootPath(p)) return [p, '/cn' + p];
@@ -451,12 +462,14 @@ const CN_PAGES = [
      spot-status pass, so its lastmod follows the spot pass like / and /hub/nearby/cn/
      (live: 'spots') instead of staying on the literal date it was first written. */
   { path: '/open-today/', lastmod: '2026-12-22', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  /* 2026-12-21 (769): zh-Hans tool editions at /tools/<slug>/ on this host. */
-  { path: '/tools/arrival-checklist/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/tools/day-route/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-21 (769): zh-Hans tool editions at /tools/<slug>/ on this host.
+     2026-12-31 (트랙1 · P2-CN-TOOLS-EN-TITLE): all five are static zh-CN pages at
+     origin /cn/tools/<slug>/ now (title·h1·og:title Chinese), so their lastmod moves. */
+  { path: '/tools/arrival-checklist/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/day-route/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/order-card/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/tools/seoul-transit-map/', lastmod: '2026-12-23', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/tools/subway-cost-calc/', lastmod: '2026-12-27', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/seoul-transit-map/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/subway-cost-calc/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-30 (1300, KTX booking-open calculator pilot): EN·TW·CN only — no ja/es editions. */
   { path: '/tools/ktx-open/', lastmod: '2026-12-30', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans'] },
   /* 2026-12-26 (828 P1-B): beyond-seoul 17 provinces hub, zh-Hans canonical here. */
