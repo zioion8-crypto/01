@@ -198,14 +198,16 @@ def render(lang, state, date, time=None, sub=None):
     aria = f"{main} {plain_sub}. {c['aria_ai']}."
     # only the date + time + KST chunk is nowrap — 'KST' never drops alone, yet the
     # long 'unknown' suffix ('— re-check before you go') can still wrap on 390px
+    dot = '· ' if sub else ''
     if state == 'unknown':
-        when_html = (f'{_esc(prefix)} <span class="ktb-sr-when">{_esc(stamp)}</span>'
+        when_html = (f'{dot}{_esc(prefix)} <span class="ktb-sr-when">{_esc(stamp)}</span>'
                      + (_esc(suffix) if suffix else ''))
     else:
-        when_html = f'<span class="ktb-sr-when">{_esc(prefix)} {_esc(stamp)}</span>'
+        # the middle dot rides with the date so a wrapped line starts '· Checked …'
+        when_html = f'<span class="ktb-sr-when">{dot}{_esc(prefix)} {_esc(stamp)}</span>'
     if sub:
         sub_html = (f'<span class="ktb-sr-sub"><span>{_esc(sub)}</span> '
-                    f'· {when_html}</span>')
+                    f'{when_html}</span>')
     else:
         sub_html = f'<span class="ktb-sr-sub">{when_html}</span>'
     alt = c.get('alt') or 'Seori'
