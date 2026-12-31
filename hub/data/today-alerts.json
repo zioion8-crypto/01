@@ -706,7 +706,7 @@
   ],
   "weather": {
     "for": "2026-12-31",
-    "fetched": "2026-12-31T18:14+09:00",
+    "fetched": "2026-12-31T18:20+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
       "date": "2026-12-31",

@@ -4174,12 +4174,12 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
         'at Gimhae or Jeju; 9 international Jeju flights cancelled (5 pre-cancelled Spring Airlines 9C, 4 '
         'Juneyao HO), 4 domestic cancelled',
         [['Jeju (CJU) — 18:00 KST',
-          'Mostly cloudy, 9.5 °C at 18:00, rain 0.9 mm, wind NNW 7 kt, visibility 10,000 m, ceiling 3,000 ft '
-          '(BKN 7/8). No airport warning is in effect. Today’s flights (Korea Airports Corporation flight '
-          'board, read 18:05 KST): 9 international flights cancelled — 5 pre-cancelled, all Spring Airlines '
-          '(9C): departures 9C7048 to Yangzhou 14:40 and 9C8568 to Shanghai/Pudong 22:20; arrivals 9C7047 '
-          'from Yangzhou 13:40, 9C6171 from Ningbo 22:25 and 9C8573 from Shanghai/Pudong 22:40; 4 cancelled, '
-          'all Juneyao Airlines (HO): departures HO1374 to Shanghai/Pudong 22:25 and HO1646 to Wuxi 22:35; '
+          'Cloudy, 9.5 °C at 18:00, rain 0.9 mm, wind NNW 7 kt, visibility 10,000 m, ceiling 3,000 ft (BKN '
+          '7/8). No airport warning is in effect. Today’s flights (Korea Airports Corporation flight board, '
+          'read 18:05 KST): 9 international flights cancelled — 5 pre-cancelled, all Spring Airlines (9C): '
+          'departures 9C7048 to Yangzhou 14:40 and 9C8568 to Shanghai/Pudong 22:20; arrivals 9C7047 from '
+          'Yangzhou 13:40, 9C6171 from Ningbo 22:25 and 9C8573 from Shanghai/Pudong 22:40; 4 cancelled, all '
+          'Juneyao Airlines (HO): departures HO1374 to Shanghai/Pudong 22:25 and HO1646 to Wuxi 22:35; '
           'arrivals HO1373 from Shanghai/Pudong 21:25 and HO1645 from Wuxi 21:35; and 4 domestic flights '
           'cancelled — departures LJ7368 to Wonju 14:20, KE1334 to Gimpo 20:45 and KE1342 to Gimpo 20:50, '
           'arrival LJ7369 from Wonju 17:35. 210 domestic departures and 210 domestic arrivals, 34 '
@@ -4233,7 +4233,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
  'tw': ['機場運航狀況 — 仁川（ICN）、金海（PUS）、濟州（CJU）：觀測18:00 KST（METAR 09:00 '
         'UTC）；仁川機場強風特報19:00〜1日10:00生效中，金海・濟州無機場特報；濟州國際線9班取消（春秋航空 9C 5班預先取消、吉祥航空 HO 4班），國內線4班取消',
         [['濟州（CJU）— 18:00 KST',
-          '多雲、18:00 9.5°C、雨0.9mm、北北西風7節、能見度10,000公尺、雲高3,000ft（BKN 7/8）。無機場特報。本日運航（韓國機場公社運航看板，18:05 KST '
+          '陰天、18:00 9.5°C、雨0.9mm、北北西風7節、能見度10,000公尺、雲高3,000ft（BKN 7/8）。無機場特報。本日運航（韓國機場公社運航看板，18:05 KST '
           '讀取）：國際線9班取消 — 預先取消5班全為春秋航空（9C）：出發9C7048 揚州14:40・9C8568 上海/浦東22:20，抵達9C7047 揚州13:40・9C6171 '
           '寧波22:25・9C8573 上海/浦東22:40；取消4班全為吉祥航空（HO）：出發HO1374 上海/浦東22:25・HO1646 無錫22:35，抵達HO1373 '
           '上海/浦東21:25・HO1645 無錫21:35；國內線4班取消 — 出發LJ7368 原州14:20・KE1334 首爾/金浦20:45・KE1342 首爾/金浦20:50，抵達LJ7369 '
@@ -4250,7 +4250,7 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
  'cn': ['机场运航状况 — 仁川（ICN）、金海（PUS）、济州（CJU）：观测18:00 KST（METAR 09:00 '
         'UTC）；仁川机场强风特报19:00〜1日10:00生效中，金海・济州无机场特报；济州国际线9班取消（春秋航空 9C 5班预先取消、吉祥航空 HO 4班），国内线4班取消',
         [['济州（CJU）— 18:00 KST',
-          '多云、18:00 9.5°C、雨0.9mm、北北西风7节、能见度10,000米、云高3,000ft（BKN 7/8）。无机场特报。本日运航（韩国机场公社运航看板，18:05 KST '
+          '阴天、18:00 9.5°C、雨0.9mm、北北西风7节、能见度10,000米、云高3,000ft（BKN 7/8）。无机场特报。本日运航（韩国机场公社运航看板，18:05 KST '
           '读取）：国际线9班取消 — 预先取消5班全为春秋航空（9C）：出发9C7048 扬州14:40・9C8568 上海/浦东22:20，到达9C7047 扬州13:40・9C6171 '
           '宁波22:25・9C8573 上海/浦东22:40；取消4班全为吉祥航空（HO）：出发HO1374 上海/浦东22:25・HO1646 无锡22:35，到达HO1373 '
           '上海/浦东21:25・HO1645 无锡21:35；国内线4班取消 — 出发LJ7368 原州14:20・KE1334 首尔/金浦20:45・KE1342 首尔/金浦20:50，到达LJ7369 '
@@ -4269,24 +4269,24 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
         'Jeju; 9 vuelos internacionales de Jeju cancelados (5 precancelados de Spring Airlines 9C, 4 de '
         'Juneyao HO), 4 nacionales cancelados',
         [['Jeju (CJU) — 18:00 KST',
-          'Mayormente nublado, 9.5 °C a las 18:00, lluvia 0.9 mm, viento NNO 7 kt, visibilidad 10.000 m, '
-          'techo 3.000 ft (BKN 7/8). Sin aviso aeronáutico en efecto. Vuelos de hoy (panel de Korea Airports '
-          'Corporation, leído a las 18:05 KST): 9 vuelos internacionales cancelados — 5 precancelados, todos '
-          'de Spring Airlines (9C): salidas 9C7048 a Yangzhou 14:40 y 9C8568 a Shanghái/Pudong 22:20; '
-          'llegadas 9C7047 de Yangzhou 13:40, 9C6171 de Ningbo 22:25 y 9C8573 de Shanghái/Pudong 22:40; 4 '
-          'cancelados, todos de Juneyao Airlines (HO): salidas HO1374 a Shanghái/Pudong 22:25 y HO1646 a '
-          'Wuxi 22:35; llegadas HO1373 de Shanghái/Pudong 21:25 y HO1645 de Wuxi 21:35; y 4 vuelos '
-          'nacionales cancelados — salidas LJ7368 a Wonju 14:20, KE1334 a Gimpo 20:45 y KE1342 a Gimpo '
-          '20:50, llegada LJ7369 de Wonju 17:35. 210 salidas y 210 llegadas nacionales, 34 salidas y 31 '
-          'llegadas internacionales. Retrasos en el mismo panel (18:05 KST): 17 salidas y 9 llegadas '
-          'nacionales, ninguna internacional. Jeju tiene aviso de nevadas fuertes para la montaña desde las '
-          '17:00 de hoy (KMA 12-359, 17:00) y aviso de ola de frío para siete distritos (montaña de Jeju, '
-          'Jeju-si norte·este·media montaña, Seogwipo sur·este·media montaña) desde las 21:00 de hoy (KMA '
-          '12-355); un aviso de oleaje rige en los mares costeros este y oeste de Jeju desde las 21:00 (KMA '
-          '12-360, levantamiento previsto el 3 de enero 03:00–06:00) y sigue el de los mares exteriores '
-          'sureste y suroeste de Jeju (12-354), el aviso preliminar de nevadas para la media montaña de '
-          'Jeju-si y Seogwipo el 1 de enero 00:00–06:00, con aviso preliminar de viento fuerte hoy '
-          '18:00–24:00 (12-71).'],
+          'Nublado, 9.5 °C a las 18:00, lluvia 0.9 mm, viento NNO 7 kt, visibilidad 10.000 m, techo 3.000 ft '
+          '(BKN 7/8). Sin aviso aeronáutico en efecto. Vuelos de hoy (panel de Korea Airports Corporation, '
+          'leído a las 18:05 KST): 9 vuelos internacionales cancelados — 5 precancelados, todos de Spring '
+          'Airlines (9C): salidas 9C7048 a Yangzhou 14:40 y 9C8568 a Shanghái/Pudong 22:20; llegadas 9C7047 '
+          'de Yangzhou 13:40, 9C6171 de Ningbo 22:25 y 9C8573 de Shanghái/Pudong 22:40; 4 cancelados, todos '
+          'de Juneyao Airlines (HO): salidas HO1374 a Shanghái/Pudong 22:25 y HO1646 a Wuxi 22:35; llegadas '
+          'HO1373 de Shanghái/Pudong 21:25 y HO1645 de Wuxi 21:35; y 4 vuelos nacionales cancelados — '
+          'salidas LJ7368 a Wonju 14:20, KE1334 a Gimpo 20:45 y KE1342 a Gimpo 20:50, llegada LJ7369 de '
+          'Wonju 17:35. 210 salidas y 210 llegadas nacionales, 34 salidas y 31 llegadas internacionales. '
+          'Retrasos en el mismo panel (18:05 KST): 17 salidas y 9 llegadas nacionales, ninguna '
+          'internacional. Jeju tiene aviso de nevadas fuertes para la montaña desde las 17:00 de hoy (KMA '
+          '12-359, 17:00) y aviso de ola de frío para siete distritos (montaña de Jeju, Jeju-si '
+          'norte·este·media montaña, Seogwipo sur·este·media montaña) desde las 21:00 de hoy (KMA 12-355); '
+          'un aviso de oleaje rige en los mares costeros este y oeste de Jeju desde las 21:00 (KMA 12-360, '
+          'levantamiento previsto el 3 de enero 03:00–06:00) y sigue el de los mares exteriores sureste y '
+          'suroeste de Jeju (12-354), el aviso preliminar de nevadas para la media montaña de Jeju-si y '
+          'Seogwipo el 1 de enero 00:00–06:00, con aviso preliminar de viento fuerte hoy 18:00–24:00 '
+          '(12-71).'],
          ['Incheon (ICN) y Gimhae (PUS)',
           'Incheon a las 18:00 está mayormente nublado, −0.7 °C, viento ONO 12 kt, visibilidad 10.000 m, '
           'nubes SCT 1.800 ft · BKN 3.000 ft · OVC 7.000 ft, QNH 1015.2 hPa — aviso aeronáutico de viento '
@@ -4317,9 +4317,8 @@ AIRPORT_SRC = {'en': [['Airport weather — Jeju',
          ['18:00 KST',
           'KMA Aviation Meteorological Office — METAR (amo.go.kr)',
           'https://global.amo.go.kr/control/metar-metreport.do',
-          'Jeju Airport observation 18:00 KST (METAR RKPC 310900Z) — mostly cloudy, 9.5 °C, rain 0.9 mm, '
-          'wind NNW 7 kt, visibility 10,000 m, clouds 7/8 at 3,000 ft, QNH 1012.7 hPa; no airport warning in '
-          'effect.']],
+          'Jeju Airport observation 18:00 KST (METAR RKPC 310900Z) — cloudy, 9.5 °C, rain 0.9 mm, wind NNW 7 '
+          'kt, visibility 10,000 m, clouds 7/8 at 3,000 ft, QNH 1012.7 hPa; no airport warning in effect.']],
         ['KAC Jeju operations — 31 Dec',
          ['{src_short}, 18:05 KST',
           'Korea Airports Corporation — Jeju Airport (airport.co.kr/jeju)',
@@ -4364,7 +4363,7 @@ AIRPORT_SRC = {'en': [['Airport weather — Jeju',
          ['18:00 KST',
           '氣象廳 航空氣象 — METAR (amo.go.kr)',
           'https://global.amo.go.kr/control/metar-metreport.do',
-          '濟州機場 18:00 KST 觀測（METAR RKPC 310900Z）— 多雲、9.5°C、雨0.9mm、北北西風7節、能見度10,000公尺、雲 7/8・3,000ft、QNH '
+          '濟州機場 18:00 KST 觀測（METAR RKPC 310900Z）— 陰天、9.5°C、雨0.9mm、北北西風7節、能見度10,000公尺、雲 7/8・3,000ft、QNH '
           '1012.7hPa、無機場特報。']],
         ['濟州機場 運航資訊 — 12月31日',
          ['{src_short}, 18:05 KST',
@@ -4384,7 +4383,7 @@ AIRPORT_SRC = {'en': [['Airport weather — Jeju',
          ['18:00 KST',
           '气象厅 航空气象 — METAR (amo.go.kr)',
           'https://global.amo.go.kr/control/metar-metreport.do',
-          '济州机场 18:00 KST 观测（METAR RKPC 310900Z）— 多云、9.5°C、雨0.9mm、北北西风7节、能见度10,000米、云 7/8・3,000ft、QNH '
+          '济州机场 18:00 KST 观测（METAR RKPC 310900Z）— 阴天、9.5°C、雨0.9mm、北北西风7节、能见度10,000米、云 7/8・3,000ft、QNH '
           '1012.7hPa、无机场特报。']],
         ['济州机场 运航信息 — 12月31日',
          ['{src_short}, 18:05 KST',
@@ -4404,9 +4403,9 @@ AIRPORT_SRC = {'en': [['Airport weather — Jeju',
          ['18:00 KST',
           'Oficina Meteorológica Aeronáutica de la KMA — METAR (amo.go.kr)',
           'https://global.amo.go.kr/control/metar-metreport.do',
-          'observación del aeropuerto de Jeju a las 18:00 KST (METAR RKPC 310900Z) — mayormente nublado, 9.5 '
-          '°C, lluvia 0.9 mm, viento NNO 7 kt, visibilidad 10.000 m, nubes 7/8 a 3.000 ft, QNH 1012.7 hPa; '
-          'sin aviso aeronáutico en efecto.']],
+          'observación del aeropuerto de Jeju a las 18:00 KST (METAR RKPC 310900Z) — nublado, 9.5 °C, lluvia '
+          '0.9 mm, viento NNO 7 kt, visibilidad 10.000 m, nubes 7/8 a 3.000 ft, QNH 1012.7 hPa; sin aviso '
+          'aeronáutico en efecto.']],
         ['Operaciones de Jeju — 31 dic',
          ['{src_short}, 18:05 KST',
           'Korea Airports Corporation — Aeropuerto de Jeju (airport.co.kr/jeju)',
