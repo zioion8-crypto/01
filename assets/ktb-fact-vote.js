@@ -10,12 +10,15 @@
  * rotating daily hash. */
 (function () {
   'use strict';
+  /* ?qa=1 — a test load must never send a vote or lock this browser. */
+  var QA = /[?&]qa=1(?:&|$)/.test(location.search);
   var L = {
     en: {
       alert: "Today's alert — did it match what you saw?",
       table: 'Open-status table — did it match what you saw at the place?',
       match: 'Matched', diff: 'Different',
       thanks: 'Thanks — your tap helps the next traveler.',
+      fail: 'Could not send your tap — please try again.',
       counts: function (m, d) { return 'Last 48 h: matched ' + m + ' · different ' + d; },
       note: 'Anonymous one tap · no login · counts appear once 5 answers arrive in 48 h.'
     },
@@ -24,6 +27,7 @@
       table: '営業状況の表は、実際に現地で見た状況と合っていましたか？',
       match: '合っていた', diff: '違っていた',
       thanks: 'ありがとうございます — 次の旅行者の助けになります。',
+      fail: '送信できませんでした。もう一度お試しください。',
       counts: function (m, d) { return '直近48時間：合っていた ' + m + '・違っていた ' + d; },
       note: '匿名ワンタップ・ログイン不要・48時間に5票以上で件数を表示。'
     },
@@ -32,6 +36,7 @@
       table: '營業狀態表和你實際在現場看到的一致嗎？',
       match: '一致', diff: '不一致',
       thanks: '謝謝 — 你的點擊能幫助下一位旅客。',
+      fail: '傳送失敗，請再試一次。',
       counts: function (m, d) { return '近 48 小時：一致 ' + m + '・不一致 ' + d; },
       note: '匿名一鍵・免登入・48 小時內滿 5 票才顯示件數。'
     },
@@ -40,6 +45,7 @@
       table: '¿La tabla de apertura coincide con lo que viste en el lugar?',
       match: 'Coincide', diff: 'No coincide',
       thanks: 'Gracias — tu toque ayuda al próximo viajero.',
+      fail: 'No se pudo enviar — inténtalo de nuevo.',
       counts: function (m, d) { return 'Últimas 48 h: coincide ' + m + ' · no coincide ' + d; },
       note: 'Un toque anónimo · sin inicio de sesión · el conteo aparece con 5 respuestas en 48 h.'
     }
@@ -102,6 +108,14 @@
         b.style.cursor = 'default';
       });
     }
+    function unlock() {
+      btns.forEach(function (b) {
+        b.disabled = false;
+        b.style.opacity = '';
+        b.style.cursor = 'pointer';
+      });
+    }
+    var sending = false;
     function showCounts(c) {
       if (!c || c.hidden !== false || typeof c.total !== 'number' || c.total < 5) return false;
       status.textContent = t.counts(c.match, c.diff);
@@ -116,20 +130,32 @@
     }
     wrap.addEventListener('click', function (ev) {
       var btn = ev.target.closest ? ev.target.closest('button[data-fv]') : null;
-      if (!btn || voted || btn.disabled) return;
+      if (!btn || voted || btn.disabled || sending) return;
+      if (QA) return;
       var answer = btn.getAttribute('data-fv');
-      voted = answer;
-      try { localStorage.setItem(key, answer); } catch (e) {}
+      /* 2026-12-31: lock and remember only after the server accepts the tap;
+       * a failed POST restores the buttons so the vote is not lost. */
+      sending = true;
       lock();
-      status.textContent = t.thanks;
       fetch(endpoint(), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ topic: topic, answer: answer }),
+        body: JSON.stringify({ topic: topic, answer: answer, webdriver: navigator.webdriver ? 1 : 0 }),
         keepalive: true
-      }).then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (c) { if (c) showCounts(c); })
-        .catch(function () {});
+      }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      }).then(function (c) {
+        sending = false;
+        voted = answer;
+        try { localStorage.setItem(key, answer); } catch (e) {}
+        status.textContent = t.thanks;
+        if (c) showCounts(c);
+      }).catch(function () {
+        sending = false;
+        unlock();
+        status.textContent = t.fail;
+      });
     });
   }
   function scan() {

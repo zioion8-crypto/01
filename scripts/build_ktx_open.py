@@ -1108,15 +1108,23 @@ function doShare(boxId, inputId) {
   var txt = shareText(url);
   var box = document.getElementById(boxId), input = document.getElementById(inputId);
   input.value = url; box.hidden = false;
-  var via = "copy";
-  try {
-    if (navigator.share) {
-      via = "share";
-      navigator.share({ title: t("appName"), text: txt.replace(/\s*→\s*[^\s]+$/, ""), url: url }).catch(function () {});
-    } else copyText(txt, input);
-  } catch (e) { copyText(txt, input); }
-  if (via === "share") copyText(txt, input);
-  track("ktx_share_click", { result_kind: state.kind, via: via });
+  /* 2026-12-31: count one ktx_share_click only after the outcome is known —
+   * a cancelled share sheet (AbortError) is not a share. */
+  function record(via) { track("ktx_share_click", { result_kind: state.kind, via: via }); }
+  if (navigator.share) {
+    try {
+      navigator.share({ title: t("appName"), text: txt.replace(/\s*→\s*[^\s]+$/, ""), url: url })
+        .then(function () { record("share"); })
+        .catch(function (err) {
+          if (err && err.name === "AbortError") return;
+          copyText(txt, input);
+          record("copy");
+        });
+      return;
+    } catch (e) { /* fall through to copy */ }
+  }
+  copyText(txt, input);
+  record("copy");
 }
 
 function writeUrl() {

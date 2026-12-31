@@ -22,7 +22,7 @@
       "success_criteria": "2주 동안 companion_open 대비 companion_share 비율과 2회 이상 재방문(session 기준) 비율을 첫 실측(착수 시 0)과 비교한다. 성공 임계 수치는 회장님 승인 시 확정(임시: 공유 클릭률 ≥ 3%, 재방문 비율 ≥ 5%).",
       "decision_rule": "유지: 공유가 실제로 발생(share/open > 0)하고 재방문이 붙음 · 원복/보류: 2주간 companion_open < 30 또는 share = 0",
       "measurement": {
-        "source": "GA4 이벤트 companion_open · companion_share (assets/ktb-analytics.js ktbTrack, PII 0) + 자체 측정 D1(_measure-worker) session_hash",
+        "source": "GA4 이벤트 companion_open · companion_share · companion_share_fail (assets/ktb-analytics.js ktbTrack, PII 0) + 자체 측정 D1(_measure-worker) — 2026-12-31 D1 허용목록 반영(ALLOWED 3종·PARAM_KEYS stops/changed/date_offset/has_date/source/experiment_id=EXP-2026-1231-ROUTE-EN) · session_hash",
         "auto": false,
         "how": "GA4 탐색/실시간 리포트 또는 Cloudflare D1 조회로 수동 확인(시크릿 미연결)"
       },
@@ -42,7 +42,7 @@
       "success_criteria": "14일간 두 주제의 최근 48시간 표본이 5표를 넘는 날의 비율과 누적 fact_votes 행 수를 D1 조회로 판정. 표본이 계속 5표 미만이면 숫자는 노출되지 않는 설계(의도)이며, 그 자체가 판정 결과가 된다.",
       "decision_rule": "유지·확장: 14일 중 절반 이상의 날에 표본 ≥ 5표 · 원복/보류: 표본 5표 미달이 지속",
       "measurement": {
-        "source": "Cloudflare D1 ktb-measure 테이블 fact_votes · GET /__ktb/report?topic=alerts-today|open-today (5표 미만은 hidden:true)",
+        "source": "Cloudflare D1 ktb-measure 테이블 fact_votes · GET /__ktb/report?topic=alerts-today|open-today (5표 미만은 hidden:true) — 2026-12-31부터 qa=1·internal 쿠키·봇(UA/webdriver/verifiedBot) 투표는 서버에서 저장 전 제외(집계·5표 임계 미포함), localStorage 잠금은 POST 성공 후에만",
         "auto": false,
         "how": "Cloudflare D1 query 또는 공개 GET 엔드포인트 확인(시크릿 미연결)"
       },
@@ -62,7 +62,7 @@
       "success_criteria": "7일 동안 두 면의 제휴 아웃바운드 클릭(affiliate_click) 수와 면 방문 수 대비 클릭률을 기준선 0과 비교한다. 비침해 1줄(rel=\"sponsored\") 원칙 위반·신뢰 훼손 신호가 있으면 클릭이 있어도 중단.",
       "decision_rule": "확장: 클릭 발생 + 방문 대비 클릭률 양호 → 다른 arrival/arrive 면으로 확대 · 보류: 클릭 0 또는 신뢰 우려 → 원복",
       "measurement": {
-        "source": "자체 측정 D1(_measure-worker) affiliate_click · page_view + GA4 outbound_affiliate",
+        "source": "자체 측정 D1(_measure-worker) affiliate_click · page_view + GA4 outbound_affiliate — 2026-12-31 data-ktb-partner/data-ktb-placement 전송, /arrive/ → page_type arrival 매핑, internal=1 GA4 속성 부착",
         "auto": false,
         "how": "Cloudflare D1 query / GA4 탐색으로 수동 확인(시크릿 미연결)"
       },

@@ -28,6 +28,7 @@
     if (path.indexOf('/alerts') > -1) return 'alerts';
     if (path.indexOf('/hub/shop') > -1) return 'shop';
     if (path.indexOf('/arrival') > -1) return 'arrival';
+    if (path.indexOf('/arrive/') > -1 || /\/arrive$/.test(path)) return 'arrival';
     if (path.indexOf('/near') > -1) return 'near';
     if (path.indexOf('/tools') > -1 || path.indexOf('/cheat-sheet') > -1) return 'tool';
     if (path.indexOf('/hub') > -1 || path === '/' || /^\/(en|ja|tw|es|cn)\/$/.test(path)) return 'hub';
@@ -85,6 +86,8 @@
     params = params || {};
     if (!params.lang) params.lang = lang;
     if (!params.page_path) params.page_path = path;
+    /* 2026-12-31: staff traffic stays separable in GA4 too (Was in D1 only). */
+    if (INTERNAL && params.internal == null) params.internal = 1;
     try { window.gtag('event', name, params); } catch (e) {}
     beacon(name, params);
   }
@@ -215,7 +218,15 @@
       return;
     }
     var partner = href ? partnerOf(href) : null;
-    if (partner) { send('outbound_affiliate', { partner: partner, surface: pageType() }); return; }
+    var attrPartner = a.getAttribute('data-ktb-partner');
+    if (attrPartner) partner = attrPartner;
+    if (partner) {
+      var ap = { partner: partner, surface: pageType() };
+      var plc = a.getAttribute('data-ktb-placement');
+      if (plc) ap.placement = plc;
+      send('outbound_affiliate', ap);
+      return;
+    }
     if (a.closest('.ktb-cta-v2') || href.indexOf('open-today') > -1 || href.indexOf('utm_campaign=') > -1) {
       send('cta_click', { link_url: cleanUrl(href) });
     }

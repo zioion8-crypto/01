@@ -18,7 +18,10 @@ page_view, open_today_view, cta_click, save_spot, affiliate_click
 (GA4의 outbound_affiliate를 정규화, params.orig_event에 원명 보존),
 share_click, share_complete, kml_download, scroll_depth, map_bridge_open,
 addr_copy, order_card_open, order_card_audio_play, list_open_shared,
-make_yours_click, install_prompt, feedback_click
+make_yours_click, install_prompt, feedback_click,
+companion_open, companion_share, companion_share_fail (2026-12-31 P0 1352: /route/,
+experiment_id=EXP-2026-1231-ROUTE-EN),
+ktx_calc_complete, ktx_ics_download, ktx_share_click (2026-12-31 P0 1352: /tools/ktx-open/ ×4)
 
 ## 필드와 개인정보
 ts_kst, date_kst, event, path(쿼리 제거), host, lang, ref_host/ref_path
@@ -66,6 +69,7 @@ Cloudflare API D1 query로 조회한다. 공개 통계 엔드포인트는 두지
   `voter_hash = sha16(SALT|'vote'|KST날짜|CF-Connecting-IP|UA)` — 일일 회전, IP 원본 미저장.
   레이트리밋은 isolate 메모리(IP당 분당 20회)이며 저장하지 않는다. 응답은 GET과 같은 형식 +
   `thanks:true`.
+- **QA·내부·봇 차단 (2026-12-31 P0 1352)**: `?qa=1`(쿼리 또는 body `qa=1`)·`ktb_internal=1` 쿠키·body `internal:1`·봇(UA 휴리스틱/webdriver/verifiedBotCategory) 투표는 저장 전에 제외하고 `{ok:true,hidden:true,thanks:true,excluded:true}`를 돌려준다 — 48시간 표본과 5표 임계에 포함되지 않는다. D1 오류는 `console.error`로 로깅한다(IP 원본 미저장·hidden:true 유지).
 - 기존 841 장소 제보(`{spot, answer, date}`)는 변경 없이 그대로 동작한다.
 - 클라이언트: `assets/ktb-fact-vote.js` — `/alerts/` x4(en·ja·tw·es)에 `data-ktb-fact-vote="alerts-today"`,
   `/open-today/` x4에 `data-ktb-fact-vote="open-today"` 마운트. cn 에디션은 스크립트 없는 정책 유지로 제외.

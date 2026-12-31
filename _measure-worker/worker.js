@@ -13,11 +13,15 @@ const ALLOWED = new Set([
   'scroll_depth','map_bridge_open','addr_copy','order_card_open',
   'order_card_audio_play','list_open_shared','make_yours_click',
   'install_prompt','feedback_click',
-  'save_bundle_click','save_bundle_complete','save_bundle_undo'
+  'save_bundle_click','save_bundle_complete','save_bundle_undo',
+  'companion_open','companion_share','companion_share_fail',
+  'ktx_calc_complete','ktx_ics_download','ktx_share_click'
 ]);
 const PARAM_KEYS = ['partner','surface','spot_no','spotNo','percent','page_type',
   'tab','link_url','placement','method','orig_event','lang','page_path',
-  'bundle_size','added_count'];
+  'bundle_size','added_count',
+  'stops','changed','date_offset','has_date','result_kind','tz_changed',
+  'days_ahead','via','source','experiment_id','internal'];
 const BOT_UA = /(bot|crawler|spider|slurp|headless|phantom|puppeteer|playwright|selenium|curl|wget|python-requests|go-http|java\/|libwww|scrapy|ahrefs|semrush|mj12|dotbot|petalbot|bytespider|gptbot|claudebot|ccbot|facebookexternalhit|twitterbot|telegrambot|whatsapp|preview|monitor|uptime)/i;
 
 function kstParts(d) {
@@ -98,8 +102,9 @@ async function handleReport(request, env) {
     try {
       const c = await factCounts(env, topic);
       return json(c.hidden ? { ok: true, hidden: true } : { ok: true, hidden: false, total: c.total, match: c.match, diff: c.diff }, 200);
-    } catch {
+    } catch (e) {
       // no table yet or a D1 hiccup: hide (never send a number the server cannot stand behind)
+      console.error('fact-votes GET failed', topic, e && e.message ? e.message : e);
       return json({ ok: true, hidden: true }, 200);
     }
   }
@@ -117,10 +122,20 @@ async function handleReport(request, env) {
     const ans = (body.answer === 'match' || body.answer === 'diff') ? body.answer
       : ((body.choice === 'match' || body.choice === 'diff') ? body.choice : null);
     if (!ans) return json({ ok: false }, 400);
-    if (reportRateLimited(request.headers.get('cf-connecting-ip') || ''))
-      return json({ ok: false }, 429);
     const ua = request.headers.get('user-agent') || '';
     const ip = request.headers.get('cf-connecting-ip') || '';
+    const cf = request.cf || {};
+    const cookie = request.headers.get('cookie') || '';
+    /* 2026-12-31 P0 (1352): QA, staff and automated taps must never enter the
+     * 48 h sample or count toward the 5-vote threshold. Drop them before insert. */
+    const qs = new URL(request.url).searchParams;
+    const qa = qs.get('qa') === '1' || body.qa === 1 || body.qa === '1' || body.qa === true;
+    const internal = /(?:^|;\s*)ktb_internal=1(?:;|$)/.test(cookie)
+      || body.internal === 1 || body.internal === '1' || body.internal === true;
+    const bot = BOT_UA.test(ua) || !!body.webdriver || !!cf.verifiedBotCategory || !ua;
+    if (qa || internal || bot) return json({ ok: true, hidden: true, thanks: true, excluded: true }, 200);
+    if (reportRateLimited(ip))
+      return json({ ok: false }, 429);
     const voter = await sha16(`${env.SALT || 'ktb'}|vote|${kst.date}|${ip}|${ua}`);
     try {
       await env.DB.prepare(
@@ -136,7 +151,8 @@ async function handleReport(request, env) {
       const c = await factCounts(env, body.topic);
       return json(c.hidden ? { ok: true, hidden: true, thanks: true }
         : { ok: true, hidden: false, thanks: true, total: c.total, match: c.match, diff: c.diff }, 200);
-    } catch {
+    } catch (e) {
+      console.error('fact-votes POST failed', body.topic, e && e.message ? e.message : e);
       return json({ ok: false }, 500);
     }
   }

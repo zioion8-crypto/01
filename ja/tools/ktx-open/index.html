@@ -12,8 +12,8 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261231a">
-<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261231a">
+<link rel="stylesheet" href="/assets/ktb-ds.css?v=20261230a">
+<link rel="stylesheet" href="/assets/ktb-tabbar.css?v=20261230a">
 <link rel="canonical" id="canonical" href="https://koreatravelbible.com/ja/tools/ktx-open/">
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/ktx-open/">
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/ktx-open/">
@@ -206,10 +206,10 @@ body.ds-tool .cta.ghost{background:#fff;border-color:var(--ds-coral,#f0643c);col
   <p class="chk" data-t="checked">確認日 2026-12-30 KST</p>
 </footer>
 
-<script src="/assets/ktb-analytics.js?v=20261231a" defer></script>
-<script src="/assets/ktb-tabbar.js?v=20261231a" defer></script>
-<script src="/assets/ktb-install.js?v=20261231a" defer></script>
-<script src="/assets/ktb-lang-link.js?v=20261231a" defer></script>
+<script src="/assets/ktb-analytics.js?v=20261230a" defer></script>
+<script src="/assets/ktb-tabbar.js?v=20261230a" defer></script>
+<script src="/assets/ktb-install.js?v=20261230a" defer></script>
+<script src="/assets/ktb-lang-link.js?v=20261230a" defer></script>
 <script>
 (function(){
 "use strict";
@@ -681,15 +681,23 @@ function doShare(boxId, inputId) {
   var txt = shareText(url);
   var box = document.getElementById(boxId), input = document.getElementById(inputId);
   input.value = url; box.hidden = false;
-  var via = "copy";
-  try {
-    if (navigator.share) {
-      via = "share";
-      navigator.share({ title: t("appName"), text: txt.replace(/\s*→\s*[^\s]+$/, ""), url: url }).catch(function () {});
-    } else copyText(txt, input);
-  } catch (e) { copyText(txt, input); }
-  if (via === "share") copyText(txt, input);
-  track("ktx_share_click", { result_kind: state.kind, via: via });
+  /* 2026-12-31: count one ktx_share_click only after the outcome is known —
+   * a cancelled share sheet (AbortError) is not a share. */
+  function record(via) { track("ktx_share_click", { result_kind: state.kind, via: via }); }
+  if (navigator.share) {
+    try {
+      navigator.share({ title: t("appName"), text: txt.replace(/\s*→\s*[^\s]+$/, ""), url: url })
+        .then(function () { record("share"); })
+        .catch(function (err) {
+          if (err && err.name === "AbortError") return;
+          copyText(txt, input);
+          record("copy");
+        });
+      return;
+    } catch (e) { /* fall through to copy */ }
+  }
+  copyText(txt, input);
+  record("copy");
 }
 
 function writeUrl() {
