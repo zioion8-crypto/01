@@ -428,6 +428,8 @@ const CN_PAGES = [
   /* 2026-12-31 (1337 · 1336): the public verified change log (/cn/changelog/ on the origin, canonical on this host like /alerts/). */
   { path: '/changelog/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/alerts/', lastmod: '2026-12-11', live: 'alerts', priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-31: /help/ — night pharmacies, foreign-language clinics, 112/119 (origin /cn/help/, script-free, 5 languages). */
+  { path: '/help/', lastmod: '2026-12-31', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-09: the airport-to-hotel fare table (A-plan #1), static and script-free.
      Its Simplified Chinese edition is the canonical one for zh-Hans, so it belongs
      in this list; the English page it mirrors is on the main domain. */
@@ -553,6 +555,13 @@ const LANG_PATH = {
     'zh-Hant': '/tw/alerts/',
     'zh-Hans': '/alerts/',
     es: '/es/alerts/',
+  },
+  '/help/': {
+    en: '/en/help/',
+    ja: '/ja/help/',
+    'zh-Hant': '/tw/help/',
+    'zh-Hans': '/help/',
+    es: '/es/help/',
   },
   '/tools/arrival-checklist/': { en: '/tools/arrival-checklist/', ja: '/ja/tools/arrival-checklist/', 'zh-Hant': '/tw/tools/arrival-checklist/', 'zh-Hans': '/tools/arrival-checklist/', es: '/es/tools/arrival-checklist/' },
   '/tools/day-route/': { en: '/tools/day-route/', ja: '/ja/tools/day-route/', 'zh-Hant': '/tw/tools/day-route/', 'zh-Hans': '/tools/day-route/', es: '/es/tools/day-route/' },

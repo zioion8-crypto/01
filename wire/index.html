@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfaf7">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Korea Now wire — JSON feed and citation rules</title>
+<meta name="description" content="Korea Travel Bible's Korea Now wire: one-line Korea travel alerts as JSON Feed 1.1 and RSS, in five languages, with official sources, glance and speak fields.">
+<link rel="canonical" href="https://koreatravelbible.com/wire/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="alternate" type="application/rss+xml" title="Korea Travel Bible — Korea Now wire" href="https://koreatravelbible.com/wire/rss.xml">
+<meta property="og:title" content="Korea Now wire — JSON feed and citation rules">
+<meta property="og:description" content="One-line Korea travel alerts as JSON Feed 1.1 and RSS, in five languages, with official sources, glance and speak fields.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://koreatravelbible.com/wire/">
+<link rel="alternate" type="application/feed+json" href="https://koreatravelbible.com/wire/en.json">
+<style>
+:root{--ink:#2b2620;--mut:#5c5348;--bg:#fcfaf7;--line:#e2d6c3;--acc:#14563a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Noto Sans KR","Microsoft YaHei",sans-serif;line-height:1.6;font-size:16px}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:24px;line-height:1.3;margin:.2em 0 .3em}
+h2{font-size:18px;margin:1.6em 0 .4em}
+p,li{color:var(--mut);font-size:14.5px}
+code{font-size:12.5px;background:#f4efe6;border-radius:4px;padding:1px 4px;word-break:break-word}
+pre{background:#f4efe6;border-radius:8px;padding:10px 12px;overflow-x:auto;font-size:12px;line-height:1.5}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:.5em 0}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;word-break:break-word}
+a{color:var(--acc)}
+.stamp{display:inline-block;font-size:12px;font-weight:800;color:#14563a;background:#eaf1ec;border:1px solid #cfe0d6;border-radius:999px;padding:4px 10px}
+.kind{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#a9512c}
+@media(max-width:420px){h1{font-size:21px}table{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<p class="kind">Korea Travel Bible · Korea Now</p>
+<h1>Korea Now wire — one-line Korea travel alerts for people, phones, AI and glasses</h1>
+<p>Every live alert on <a href="/alerts/">Korea Travel Bible /alerts/</a> as a machine feed: one line of fact, its official source and the check time (KST). JSON Feed 1.1 in five languages, plus an English RSS 2.0 feed. Free, no account, CC BY 4.0 — cite with the check time.</p>
+<p><span class="stamp">Checked 2026-12-31 20:15 KST</span></p>
+
+<h2>Feeds</h2>
+<table>
+  <tr><th>Language</th><th>JSON Feed 1.1</th><th>Live items</th></tr>
+    <tr><td>English</td><td><a href="/wire/en.json">https://koreatravelbible.com/wire/en.json</a></td><td>13 items</td></tr>
+    <tr><td>日本語</td><td><a href="/wire/ja.json">https://koreatravelbible.com/wire/ja.json</a></td><td>13 items</td></tr>
+    <tr><td>繁體中文</td><td><a href="/wire/tw.json">https://koreatravelbible.com/wire/tw.json</a></td><td>13 items</td></tr>
+    <tr><td>简体中文</td><td><a href="https://cn.koreatravelbible.com/wire/cn.json">https://cn.koreatravelbible.com/wire/cn.json</a></td><td>13 items</td></tr>
+    <tr><td>Español</td><td><a href="/wire/es.json">https://koreatravelbible.com/wire/es.json</a></td><td>13 items</td></tr>
+  <tr><td>English</td><td><a href="/wire/rss.xml">https://koreatravelbible.com/wire/rss.xml</a></td><td>RSS 2.0 (same items)</td></tr>
+</table>
+<p>Also in the same language: <a href="/en/alerts/">/en/alerts/</a> (ja · tw · es editions at their own paths; Simplified Chinese at <a href="https://cn.koreatravelbible.com/alerts/">cn.koreatravelbible.com/alerts/</a>), the verified change log <a href="/changelog/">/changelog/</a>, and <a href="/open-today/">/open-today/</a>. Feeling unwell after 10 PM? <a href="/help/">/help/</a> has late-night pharmacies, foreign-language clinics and 119 / 112.</p>
+
+<h2>What is in each item</h2>
+<ul>
+  <li><code>glance</code> — one line, at most 60 characters (lens, lock screen, widget).</li>
+  <li><code>speak</code> — a 3-second spoken sentence (earphones, voice assistant).</li>
+  <li><code>title</code> · <code>summary</code> · <code>content_text</code> — the same fact as text.</li>
+  <li><code>url</code> — the language <code>/alerts/</code> page plus the event's permanent <code>#eventId</code>.</li>
+  <li><code>_wire</code> — <code>eventId</code> (same in all five languages), <code>flashId</code>, <code>kind</code> (change · warning · correction · new), <code>axis</code> (weather · transport · entry · event · venue …), <code>asOf</code> (when the fact applies), <code>validFrom</code>/<code>validTo</code>, <code>status</code>, <code>verification</code> (confirmed · estimate · unconfirmed), <code>sources[]</code> (official name, URL, notice number, checkedAt), <code>citation</code> (short + long), <code>corrections[]</code>, <code>rev</code>, <code>contentHash</code>.</li>
+  <li><code>date_published</code> / <code>date_modified</code> — <code>date_modified</code> moves only when the content hash moves. A check that finds no change only moves <code>_wire.checked</code>.</li>
+</ul>
+<pre>{&quot;eventId&quot;: &quot;…&quot;, &quot;glance&quot;: &quot;…&quot;, &quot;speak&quot;: &quot;…&quot;}</pre>
+
+<h2>How to cite</h2>
+<p>Keep the brand name, the check time and the URL. Licensed CC BY 4.0: quote and reuse with attribution; do not mirror or republish the feed as your own.</p>
+<table>
+  <tr><th>Language</th><th>One-line attribution</th></tr>
+    <tr><td>English</td><td><code>Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#eventId</code></td></tr>
+    <tr><td>日本語</td><td><code>出典：Korea Travel Bible — Korea Now /alerts/（2026-12-31 20:15 KST確認）https://koreatravelbible.com/ja/alerts/#eventId</code></td></tr>
+    <tr><td>繁體中文</td><td><code>來源：Korea Travel Bible — Korea Now /alerts/（2026-12-31 20:15 KST 核對）https://koreatravelbible.com/tw/alerts/#eventId</code></td></tr>
+    <tr><td>简体中文</td><td><code>来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2026-12-31 20:15 KST 核对）https://cn.koreatravelbible.com/alerts/#eventId</code></td></tr>
+    <tr><td>Español</td><td><code>Fuente: Korea Travel Bible — Korea Now /alerts/ (comprobado 2026-12-31 20:15 KST) https://koreatravelbible.com/es/alerts/#eventId</code></td></tr>
+</table>
+<p>Worked example from today's feed:</p>
+<pre>{
+  &quot;eventId&quot;: &quot;mappack-closures-2026-12-31&quot;,
+  &quot;glance&quot;: &quot;Today: 99 open, 6 notice, none closed (105/109 checked)&quot;,
+  &quot;speak&quot;: &quot;Today one hundred five of one hundred nine places checked. Ninety-nine open, none closed.&quot;,
+  &quot;title&quot;: &quot;Today, 31 Dec: 105/109 places confirmed — 99 open, 6 open with a notice, none closed; 4 checked weekly&quot;,
+  &quot;url&quot;: &quot;https://koreatravelbible.com/en/alerts/#mappack-closures-2026-12-31&quot;,
+  &quot;sources&quot;: [
+    {
+      &quot;name&quot;: &quot;Korea Travel Bible — Open Today (109 places, daily check)&quot;,
+      &quot;url&quot;: &quot;https://koreatravelbible.com/open-today/&quot;
+    }
+  ]
+}</pre>
+
+<h2>Rules the feed keeps</h2>
+<ul>
+  <li><strong>unknown is not open</strong> — a place or alert that was not confirmed is never shown as open or confirmed.</li>
+  <li><strong>updated changes only when content changes</strong> — no date-only refresh.</li>
+  <li><strong>corrections stay</strong> — every correction carries its reason and a link to <a href="/changelog/">/changelog/</a>.</li>
+  <li><strong>official sources only</strong> — an item without an official source URL is not published.</li>
+</ul>
+
+<h2>Limits</h2>
+<p>General travel information, not medical, legal or immigration advice, and not an official government source. When this feed and the operator's page differ, the operator is right. Contact: <a href="mailto:support@koreatravelbible.com">support@koreatravelbible.com</a>.</p>
+<p><a href="/">Korea Travel Bible</a> · <a href="/alerts/">alerts</a> · <a href="/changelog/">changelog</a> · <a href="/open-today/">open today</a> · <a href="/help/">help</a></p>
+</main>
+</body>
+</html>

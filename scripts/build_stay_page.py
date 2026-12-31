@@ -233,6 +233,10 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
 .qbtn b{display:block;margin-top:3px;font-size:11.5px;font-weight:700;color:var(--brand)}
 .msgs{display:grid;gap:8px;margin:10px 0 0}
 .msgbtn{min-height:46px;border:1px solid #cfe0d6;border-radius:12px;background:#fff;color:var(--brand);font-size:14px}
+.briefbtns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.briefb{min-height:46px;flex:1 1 104px;border:1px solid #cfe0d6;border-radius:12px;background:#fff;color:var(--brand);font-size:14px;font-weight:800;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.briefb:active{background:var(--sage)}
+.briefnote{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:var(--ink2);background:#f7f4ee;border:1px dashed #d9cdb9;border-radius:10px;padding:7px 9px}
 .msgbtn:active{background:var(--sage)}
 .msgprev{margin:8px 0 0}
 .msgprev pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.5;color:var(--ink2);background:#fffdf9;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0 0;font-family:inherit}
@@ -363,6 +367,19 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
       </div>
     </div>
 
+    <div class="box" id="briefBox" hidden>
+      <h2>Today's briefing — 3-second listen</h2>
+      <p class="stamp" id="briefStamp"></p>
+      <div class="briefbtns" role="group" aria-label="Listen to today's briefing in your language">
+        <button type="button" class="briefb" data-lg="en">English</button>
+        <button type="button" class="briefb" data-lg="zh">简体中文</button>
+        <button type="button" class="briefb" data-lg="tw">繁體中文</button>
+        <button type="button" class="briefb" data-lg="ja">日本語</button>
+        <button type="button" class="briefb" data-lg="es">Español</button>
+      </div>
+      <p class="briefnote" id="briefNote" hidden aria-live="polite"></p>
+    </div>
+
     <div class="box" id="todayBox">
       <h2>Open near you today</h2>
       <p class="stamp" id="todayStamp"></p>
@@ -442,6 +459,34 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
   var WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var CAT = { food: 'Eat & Drink', cafe: 'Cafe', beauty: 'Beauty', transit: 'Transit', culture: 'Sights & culture', kpop: 'K-pop', market: 'Market', indoor: 'Rain-proof indoors' };
   var AREAS = @@AREAS_JSON@@;
+  var BRIEF = @@BRIEF_JSON@@;
+  var BRIEF_STAMP = @@BRIEF_STAMP@@;
+  var VOICE_LANG = { en: 'en-US', zh: 'zh-CN', tw: 'zh-TW', ja: 'ja-JP', es: 'es-ES' };
+  /* 3-second briefing: the browser's own speechSynthesis only (0 won, nothing sent). */
+  function speakBrief(lg) {
+    var txt = (BRIEF && BRIEF[lg]) || '';
+    var note = $('briefNote');
+    if (!txt) return;
+    if (typeof window.speechSynthesis === 'undefined' || typeof window.SpeechSynthesisUtterance === 'undefined') {
+      if (note) { note.hidden = false; note.className = 'briefnote'; note.textContent = 'This browser has no built-in voice. Briefing: ' + txt; }
+      return;
+    }
+    try {
+      window.speechSynthesis.cancel();
+      var u = new window.SpeechSynthesisUtterance(txt);
+      u.lang = VOICE_LANG[lg] || 'en-US';
+      u.rate = 0.98;
+      var vs = window.speechSynthesis.getVoices() || [];
+      var base = u.lang.toLowerCase().split('-')[0];
+      for (var i = 0; i < vs.length; i++) {
+        if ((vs[i].lang || '').toLowerCase().indexOf(base) === 0) { u.voice = vs[i]; break; }
+      }
+      window.speechSynthesis.speak(u);
+      if (note) { note.hidden = false; note.className = 'briefnote'; note.textContent = 'Reading (' + u.lang + '): ' + txt; }
+    } catch (e) {
+      if (note) { note.hidden = false; note.className = 'briefnote'; note.textContent = 'Voice failed on this browser. Briefing: ' + txt; }
+    }
+  }
 
   var $ = function (id) { return document.getElementById(id); };
   function esc(s) {
@@ -675,6 +720,16 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
     $('stayArea').textContent = 'Area: ' + area.name + ' · ' + area.city + ' · ' + area.station;
     $('stayDate').textContent = 'Today is ' + fmtLong(todayK) + ' (KST). Checked ' + stamp + '.';
     $('urlBox').value = STAY_URL;
+
+    /* ---- today's briefing: one tap, a 3-second sentence, the browser's own voice ---- */
+    if (BRIEF && Object.keys(BRIEF).length) {
+      show('briefBox', true);
+      $('briefStamp').textContent = BRIEF_STAMP || ('Checked ' + stamp + ' · /wire/');
+      Array.prototype.forEach.call(document.querySelectorAll('.briefb'), function (b) {
+        b.addEventListener('click', function () { speakBrief(b.getAttribute('data-lg')); });
+      });
+      try { if (window.speechSynthesis && window.speechSynthesis.getVoices) window.speechSynthesis.getVoices(); } catch (e) {}
+    }
 
     /* ---- open near you today ---- */
     $('todayStamp').textContent = 'Checked ' + stamp + ' · ' + ROWS.length + ' place' + (ROWS.length === 1 ? '' : 's') + ' in ' + area.name;
@@ -914,6 +969,26 @@ def main() -> int:
             f'<small>{esc(a["name"])} · {cnt} place{"s" if cnt != 1 else ""} · {esc(a["station"].split(" (")[0])}</small></a>'
         )
 
+    # ---- today's briefing: the freshest /wire/ item's `speak` (3-second sentence) ----
+    # scripts/build_wire.py writes /wire/{lang}.json; items[0] is the latest fact of the day.
+    # Embedded at build time so the tap speaks inside the same user gesture (iOS Safari).
+    brief, brief_checked = {}, ''
+    for wl, bkey in (('en', 'en'), ('cn', 'zh'), ('tw', 'tw'), ('ja', 'ja'), ('es', 'es')):
+        try:
+            wdoc = json.loads((ROOT / 'wire' / f'{wl}.json').read_text(encoding='utf-8'))
+        except (OSError, ValueError):
+            continue
+        witems = wdoc.get('items') or []
+        if not witems:
+            continue
+        sp = (witems[0].get('speak') or '').strip()
+        if sp:
+            brief[bkey] = sp
+        if not brief_checked:
+            brief_checked = (wdoc.get('_wire') or {}).get('checked') or ''
+    bm = re.match(r'^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})', brief_checked)
+    brief_stamp = ('Today\'s briefing from /wire/ · checked ' + bm.group(1) + ' ' + bm.group(2) + ' KST') if bm else ''
+
     ld = {
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
@@ -935,6 +1010,7 @@ def main() -> int:
             'Live alerts from today-alerts.json with the checked time',
             'Google Maps and Naver Map searches for a convenience store and pharmacy',
             'One-tap check-in message in English, Simplified Chinese and Japanese',
+            'Today\'s briefing — a 3-second spoken sentence (EN · ZH · TW · JA · ES) with the browser\'s own voice; no API, no account',
             'A4 welcome card to print: Wi-Fi blanks, QR space and the live link (no cost, no account)',
         ],
     }
@@ -948,6 +1024,8 @@ def main() -> int:
             .replace('@@SEORI_CSS@@', seori_stamp.CSS.strip())
             .replace('@@LDJSON@@', ld_json)
             .replace('@@AREAS_JSON@@', json.dumps(areas_js, ensure_ascii=True, separators=(',', ':')))
+            .replace('@@BRIEF_JSON@@', json.dumps(brief, ensure_ascii=True, separators=(',', ':')))
+            .replace('@@BRIEF_STAMP@@', json.dumps(brief_stamp, ensure_ascii=True))
             .replace('@@AREA_OPTIONS@@', '\n'.join(opts))
             .replace('@@AREA_CARDS@@', '\n'.join(cards))
             .replace('@@PILOT_CARDS@@', '\n'.join(pilot_cards)))

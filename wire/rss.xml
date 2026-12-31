@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:wire="https://koreatravelbible.com/wire/ns/1.0">
+  <channel>
+    <title>Korea Travel Bible — Korea Now wire</title>
+    <link>https://koreatravelbible.com/en/alerts/</link>
+    <description>One-line travel alerts for Korea, each with its official source and check time (KST).</description>
+    <language>en</language>
+    <copyright>Korea Travel Bible — CC BY 4.0 — cite as: https://koreatravelbible.com/wire/</copyright>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <ttl>30</ttl>
+    <lastBuildDate>Thu, 31 Dec 2026 20:15:00 +0900</lastBuildDate>
+    <atom:link href="https://koreatravelbible.com/wire/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://koreatravelbible.com/wire/en.json" rel="alternate" type="application/feed+json"/>
+    <wire:checked>2026-12-31T20:15:00+09:00</wire:checked>
+    <item>
+      <title>Today, 31 Dec: 105/109 places confirmed — 99 open, 6 open with a notice, none closed; 4 checked weekly</title>
+      <link>https://koreatravelbible.com/en/alerts/#mappack-closures-2026-12-31</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/mappack-closures-2026-12-31/en</guid>
+      <pubDate>Thu, 31 Dec 2026 20:15:00 +0900</pubDate>
+      <atom:updated>2026-12-31T20:15:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">venue</category>
+      <description><![CDATA[The daily check confirmed 105 of 109 places on Thursday 31 December 2026: 99 open, 6 open with a notice, none closed; 4 street-level anchors are checked weekly and not counted as open.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#mappack-closures-2026-12-31]]></description>
+      <dc:source>https://koreatravelbible.com/open-today/</dc:source>
+      <wire:eventId>mappack-closures-2026-12-31</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Today: 99 open, 6 notice, none closed (105/109 checked)</wire:glance>
+      <wire:speak>Today one hundred five of one hundred nine places checked. Ninety-nine open, none closed.</wire:speak>
+    </item>
+    <item>
+      <title>Jeju Airport: airport strong-wind warning 21:00 today – 21:00 1 Jan; 9 international and 4 domestic flights cancelled today</title>
+      <link>https://koreatravelbible.com/en/alerts/#jeju-airport-precancel-2026-12-31</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/2026-12-31-jeju-airport-recheck-2008/en</guid>
+      <pubDate>Thu, 31 Dec 2026 20:08:00 +0900</pubDate>
+      <atom:updated>2026-12-31T20:08:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">transport</category>
+      <description><![CDATA[Jeju Airport's flight board at 20:08 KST showed 9 international and 4 domestic flights cancelled, with 13 domestic departures, 10 domestic arrivals and 1 international departure delayed; an airport strong-wind warning runs 21:00 today to 21:00 1 Jan.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#jeju-airport-precancel-2026-12-31]]></description>
+      <dc:source>https://www.airport.co.kr/jeju/</dc:source>
+      <wire:eventId>jeju-airport-precancel-2026-12-31</wire:eventId>
+      <wire:kind>correction</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Jeju Airport: 13 flights cancelled; wind warning 21:00</wire:glance>
+      <wire:speak>Jeju Airport cancelled thirteen flights today. Strong wind warning from nine tonight.</wire:speak>
+      <wire:correction at="2026-12-31T06:52:00+09:00" changelog="https://koreatravelbible.com/changelog/#2026-12-31-jeju-precancel-5-international">Jeju Airport: our 04:05 read said no flight was pre-cancelled.</wire:correction>
+      <wire:correction at="2026-12-31T20:08:00+09:00" changelog="https://koreatravelbible.com/changelog/#2026-12-31-jeju-airport-recheck-2008">Jeju Airport re-read at 20:08 KST: Korea Airports Corporation's flight board still shows the same 9 international and 4 domestic cancellations, and 13 domestic departures, 10 domestic arrivals and 1 international departure (TW165, Singapore 19:45) delayed — the 18:55 reading listed 15 domestic departures, 10 domestic arrivals and 1 international departure (KE2067, 22:00).</wire:correction>
+    </item>
+    <item>
+      <title>KMA 12-361: strong-wind advisory from 20:00 for all Jeju and 13 Jeonnam·Gwangju districts; 12-360 covers Incheon·Gyeonggi·West Sea islands</title>
+      <link>https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/2026-12-31-kma-12-361-jeju-strong-wind/en</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 +0900</pubDate>
+      <atom:updated>2026-12-31T20:00:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">weather</category>
+      <description><![CDATA[KMA special report 12-361 (20:00) puts all Jeju and 13 Jeonnam·Gwangju districts under a strong-wind advisory from 20:00 (lift 1–2 January night); 12-360 keeps Incheon, five Gyeonggi cities and the West Sea islands under advisory or warning.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31]]></description>
+      <dc:source>https://www.weather.go.kr/w/special-report/list.do</dc:source>
+      <wire:eventId>kma-strong-wind-2026-12-31</wire:eventId>
+      <wire:kind>warning</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Strong-wind advisory 20:00: all Jeju, 13 Jeonnam districts</wire:glance>
+      <wire:speak>Strong-wind advisory from eight P.M. for all of Jeju and thirteen Jeonnam districts.</wire:speak>
+    </item>
+    <item>
+      <title>Seongsan Ilchul Festival: New Year fireworks moved to 31 Dec 18:00; 1 Jan 06:10 hike and 08:00 tteokguk cancelled</title>
+      <link>https://koreatravelbible.com/en/alerts/#seongsan-festival-weather-change-2026-12-31</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/2026-12-31-seongsan-hike-cancelled/en</guid>
+      <pubDate>Thu, 31 Dec 2026 15:58:00 +0900</pubDate>
+      <atom:updated>2026-12-31T15:58:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">event</category>
+      <description><![CDATA[The festival notice posted 31 December 15:58 KST cancelled the 1 January 06:10 sunrise hike; New Year fireworks move to 31 December 18:00 and the 1 January 08:00 tteokguk sharing is cancelled.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#seongsan-festival-weather-change-2026-12-31]]></description>
+      <dc:source>https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%ED%95%B4%EB%A7%9E%EC%9D%B4-%EB%93%B1%EB%B0%98-%EC%B7%A8%EC%86%8C-%EC%95%88%EB%82%B4</dc:source>
+      <wire:eventId>seongsan-festival-weather-change-2026-12-31</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Jeju Seongsan festival: 1 Jan hike off; fireworks 18:00</wire:glance>
+      <wire:speak>Seongsan festival in Jeju cancelled the sunrise hike. Fireworks moved to six P.M. tonight.</wire:speak>
+    </item>
+    <item>
+      <title>Seoul Metro: protest at Hyehwa (Line 4) tonight 23:30 — trains may be delayed or pass without stopping; also 4 Jan</title>
+      <link>https://koreatravelbible.com/en/alerts/#seoulmetro-protest-2026-12-31</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/2026-12-31-seoulmetro-hyehwa-protest/en</guid>
+      <pubDate>Thu, 31 Dec 2026 11:05:00 +0900</pubDate>
+      <atom:updated>2026-12-31T11:05:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">transport</category>
+      <description><![CDATA[Seoul Metro notices 2222236 and 2222237 warn of a protest at Hyehwa station (Line 4) from 23:30 tonight, with trains delayed or passing without stopping, and further protests on 4 January at 08:00 Seoul Station (Line 4) and 14:00 City Hall (Line 2).
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#seoulmetro-protest-2026-12-31]]></description>
+      <dc:source>https://www.seoulmetro.co.kr/kr/board.do?menuIdx=546</dc:source>
+      <wire:eventId>seoulmetro-protest-2026-12-31</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Hyehwa (Line 4) protest 23:30 tonight — trains may skip</wire:glance>
+      <wire:speak>Protest at Hyehwa station tonight at eleven thirty. Line four trains may not stop.</wire:speak>
+    </item>
+    <item>
+      <title>KMA 12-355: cold-wave advisory from 21:00 for Seoul, Incheon, Gyeonggi, Busan, 7 Jeju districts; heavy snow in Jeju highlands</title>
+      <link>https://koreatravelbible.com/en/alerts/#kma-cold-wave-2026-12-31</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/2026-12-31-kma-12-355-cold-wave/en</guid>
+      <pubDate>Thu, 31 Dec 2026 11:00:00 +0900</pubDate>
+      <atom:updated>2026-12-31T11:00:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">weather</category>
+      <description><![CDATA[KMA special report 12-355 (11:00) puts Seoul, Incheon, Gyeonggi, Busan and seven Jeju districts under a cold-wave advisory from 21:00; 12-359 adds a heavy-snow advisory for the Jeju highlands from 17:00.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#kma-cold-wave-2026-12-31]]></description>
+      <dc:source>https://www.weather.go.kr/w/special-report/list.do</dc:source>
+      <wire:eventId>kma-cold-wave-2026-12-31</wire:eventId>
+      <wire:kind>warning</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Cold-wave advisory from 21:00: Seoul·Gyeonggi·Busan·Jeju</wire:glance>
+      <wire:speak>Cold-wave advisory from nine P.M. for Seoul, Gyeonggi, Busan and Jeju. Dress warm.</wire:speak>
+    </item>
+    <item>
+      <title>Bosingak New Year's Eve bell 31 Dec: Jongno roads closed 18:00–07:00; Jonggak station closed from 23:00; last trains 02:00</title>
+      <link>https://koreatravelbible.com/en/alerts/#seoul-bosingak-bell-2026-12-31</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/seoul-bosingak-bell-2026-12-31/en</guid>
+      <pubDate>Sun, 27 Dec 2026 12:50:00 +0900</pubDate>
+      <atom:updated>2026-12-27T12:50:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">transport</category>
+      <description><![CDATA[The Bosingak bell ceremony runs 23:15–00:25 with Jongno roads closed 18:00–07:00, Jonggak station (Line 1) passing without stopping from 23:00, and last trains extended to 02:00 on lines 1–9.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#seoul-bosingak-bell-2026-12-31]]></description>
+      <dc:source>https://www.seoul.go.kr/story/bell/pc.html</dc:source>
+      <wire:eventId>seoul-bosingak-bell-2026-12-31</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Bosingak bell tonight: Jongno closed, last trains 02:00</wire:glance>
+      <wire:speak>Bosingak bell tonight. Jongno roads closed from six P.M. Last trains at two A.M.</wire:speak>
+    </item>
+    <item>
+      <title>Seoul Plaza ice rink open daily to 9 Feb 2027 — ₩1,000 with skates and helmet</title>
+      <link>https://koreatravelbible.com/en/alerts/#seoul-plaza-ice-rink-2026-12-18</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/seoul-plaza-ice-rink-2026-12-18/en</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0900</pubDate>
+      <atom:updated>2026-12-18T10:00:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">event</category>
+      <description><![CDATA[The Seoul Plaza ice rink opened on 18 December 2026 and runs to 9 February 2027; admission is ₩1,000, skates and helmet included.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#seoul-plaza-ice-rink-2026-12-18]]></description>
+      <dc:source>https://winterfestival.co.kr/en</dc:source>
+      <wire:eventId>seoul-plaza-ice-rink-2026-12-18</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Seoul Plaza ice rink open · ₩1,000 · to 9 Feb</wire:glance>
+      <wire:speak>The Seoul Plaza ice rink is open until February ninth. Admission is one thousand won.</wire:speak>
+    </item>
+    <item>
+      <title>e-Arrival Card portal offline to 6 Jan 2027: fill in the paper arrival card on board or on arrival</title>
+      <link>https://koreatravelbible.com/en/alerts/#eac-portal-maintenance-2026-12-16</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/eac-portal-maintenance-2026-12-16/en</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
+      <atom:updated>2026-12-17T00:00:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">entry</category>
+      <description><![CDATA[The e-Arrival Card site is under maintenance from 14 December 2026 21:30 until 6 January 2027 (KST; the time may change) — use the paper arrival card until then.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#eac-portal-maintenance-2026-12-16]]></description>
+      <dc:source>https://www.e-arrivalcard.go.kr/</dc:source>
+      <wire:eventId>eac-portal-maintenance-2026-12-16</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>e-Arrival Card offline to 6 Jan — use the paper card</wire:glance>
+      <wire:speak>The e-Arrival Card website is offline until January sixth. Use the paper arrival card.</wire:speak>
+    </item>
+    <item>
+      <title>Seoul Winter Festival 2026–27: seven venues, 11 Dec–31 Jan, lights 18:00–23:00</title>
+      <link>https://koreatravelbible.com/en/alerts/#seoul-winter-festival</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/seoul-winter-festival/en</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+      <atom:updated>2026-12-12T00:00:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">event</category>
+      <description><![CDATA[The 2026 Seoul Winter Festival runs 11 December 2026 – 31 January 2027 at seven venues — Gwanghwamun, DDP, Seoul Plaza, SEOULCon and the Bosingak bell — with lights 18:00–23:00 and DDP 18:00–22:00.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#seoul-winter-festival]]></description>
+      <dc:source>https://winterfestival.co.kr/en</dc:source>
+      <wire:eventId>seoul-winter-festival</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Seoul Winter Festival: 7 venues, lights 18:00–23:00</wire:glance>
+      <wire:speak>The Seoul Winter Festival is on at seven places until the end of January. Lights from six.</wire:speak>
+    </item>
+    <item>
+      <title>Seoul Light Gwanghwamun: lights nightly 18:00–23:00 to 10 Jan 2027; media facade only to 3 Jan</title>
+      <link>https://koreatravelbible.com/en/alerts/#seoul-light-gwanghwamun</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/seoul-light-gwanghwamun/en</guid>
+      <pubDate>Thu, 10 Dec 2026 16:44:00 +0900</pubDate>
+      <atom:updated>2026-12-10T16:44:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">event</category>
+      <description><![CDATA[Seoul Light Gwanghwamun runs nightly 18:00–23:00 from 11 December 2026 to 10 January 2027, with the media facade every 30 minutes from 18:00 (last show 22:30, only to 3 January); Gwanghwamun Market is 17:30–22:00.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#seoul-light-gwanghwamun]]></description>
+      <dc:source>https://winterfestival.co.kr/en</dc:source>
+      <wire:eventId>seoul-light-gwanghwamun</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Gwanghwamun lights nightly 18:00–23:00 to 10 Jan</wire:glance>
+      <wire:speak>Gwanghwamun lights run every night six to eleven, until January tenth.</wire:speak>
+    </item>
+    <item>
+      <title>Year-end Seoul: 1,000 extra taxis; 87 city bus routes to 01:00 and owl buses 140–168 a night through 31 Dec</title>
+      <link>https://koreatravelbible.com/en/alerts/#seoul-year-end-late-night</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/seoul-year-end-late-night/en</guid>
+      <pubDate>Thu, 10 Dec 2026 16:08:00 +0900</pubDate>
+      <atom:updated>2026-12-10T16:08:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">transport</category>
+      <description><![CDATA[Seoul adds 1,000 taxis and extends 87 city bus routes to a 01:00 last bus (17–31 Dec, not Sundays or holidays) with 140–168 owl buses a night; temporary taxi stands run 23:30–01:00 at Seoul Station, Yongsan, Gangnam and Suseo on 17, 18 and 24 Dec.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#seoul-year-end-late-night]]></description>
+      <dc:source>https://mediahub.seoul.go.kr/archives/2020321</dc:source>
+      <wire:eventId>seoul-year-end-late-night</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Late-night buses and 1,000 extra taxis to year-end</wire:glance>
+      <wire:speak>Late night buses run to one A.M. and a thousand extra taxis are on the street this week.</wire:speak>
+    </item>
+    <item>
+      <title>Airport taxi 30% off until 31 Dec: book on k.ride or GoHanpass, promo code on the sign at the pickup stand</title>
+      <link>https://koreatravelbible.com/en/alerts/#airport-app-taxi-30-off-2026-12-31</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/airport-app-taxi-30-off-2026-12-31/en</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0900</pubDate>
+      <atom:updated>2026-11-05T00:00:00+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">transport</category>
+      <description><![CDATA[KTO's 30% taxi coupon for rides booked in k.ride or GoHanpass from seven airports runs 5 November to 31 December 2026; the code is printed on the sign at the Ride App Pickup stand and can end early when coupons run out.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2026-12-31 20:15 KST) https://koreatravelbible.com/en/alerts/#airport-app-taxi-30-off-2026-12-31]]></description>
+      <dc:source>https://english.visitkorea.or.kr/svc/sub/subdeals.do?menuSn=1064</dc:source>
+      <wire:eventId>airport-app-taxi-30-off-2026-12-31</wire:eventId>
+      <wire:kind>change</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>Airport taxi 30% off to 31 Dec — k.ride / GoHanpass</wire:glance>
+      <wire:speak>Airport taxi thirty percent off today, the last day. Use k.ride or GoHanpass.</wire:speak>
+    </item>
+  </channel>
+</rss>

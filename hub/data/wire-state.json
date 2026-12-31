@@ -1,0 +1,425 @@
+{
+ "meta": {
+  "schemaVersion": "1.0",
+  "updated": null,
+  "note": "wire-state: published/modified/rev/contentHash per flashId+lang (R1-R3). Written by scripts/build_wire.py."
+ },
+ "items": {
+  "2026-12-31-seongsan-hike-cancelled": {
+   "en": {
+    "hash": "sha256:390177a0ff746010a5be20fe3372447928dfa8c8e79bbf59836f4ce3daf38296",
+    "published": "2026-12-31T15:58:00+09:00",
+    "modified": "2026-12-31T15:58:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:824a164e76511bfae9fa9178fe4274cd29ccc3ae1279058e81434b864848b6fb",
+    "published": "2026-12-31T15:58:00+09:00",
+    "modified": "2026-12-31T15:58:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:653d9e6cb2592e52eefc1c97eaca4a6243256bdf2c4f019dc180a8f4f5f303d4",
+    "published": "2026-12-31T15:58:00+09:00",
+    "modified": "2026-12-31T15:58:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:9dfcb7a57a9a24110308ac472fd762894c7f64652a48af77caefaf09550e9a26",
+    "published": "2026-12-31T15:58:00+09:00",
+    "modified": "2026-12-31T15:58:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:e0e65a5ae4ae0607c07ba3c84340a6faad00f442141a0e6792836b86b87ef8c7",
+    "published": "2026-12-31T15:58:00+09:00",
+    "modified": "2026-12-31T15:58:00+09:00",
+    "rev": 1
+   }
+  },
+  "eac-portal-maintenance-2026-12-16": {
+   "en": {
+    "hash": "sha256:c35f24fda4e221e1a506c89b8fb27f70edc6ef518bb3a05529a97e02f57c604a",
+    "published": "2026-12-17T00:00:00+09:00",
+    "modified": "2026-12-17T00:00:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:082a1c52c9eecb63fe3fde8af3d1daebb10a00ca1c6680b7a3830c5c5ed50299",
+    "published": "2026-12-17T00:00:00+09:00",
+    "modified": "2026-12-17T00:00:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:52b36766e8f4952f46c650366244d007898b3c57818d6dafff45528e11bd4a91",
+    "published": "2026-12-17T00:00:00+09:00",
+    "modified": "2026-12-17T00:00:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:618dd32a5a1ef970c4fd51fec4102f1c6cfbfc3f5e044e0690132d827ee77f2f",
+    "published": "2026-12-17T00:00:00+09:00",
+    "modified": "2026-12-17T00:00:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:416752d89cdc7a68a76dcc3ca664a3a51605545edf1c53461960964c9ae17691",
+    "published": "2026-12-17T00:00:00+09:00",
+    "modified": "2026-12-17T00:00:00+09:00",
+    "rev": 1
+   }
+  },
+  "2026-12-31-kma-12-355-cold-wave": {
+   "en": {
+    "hash": "sha256:deb0a0a7a13a2fe9e3be32a3e064fc64338899f181fa9a926a97a03030b8b7b3",
+    "published": "2026-12-31T11:00:00+09:00",
+    "modified": "2026-12-31T11:00:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:4f0dade89c136679729d410142253aac21c20761b0e564974f4678cd7bae6e6c",
+    "published": "2026-12-31T11:00:00+09:00",
+    "modified": "2026-12-31T11:00:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:a9beb04f0cc7c2a59529fefd13ff2014f97754c3290b9f519dd1fb36ba547c95",
+    "published": "2026-12-31T11:00:00+09:00",
+    "modified": "2026-12-31T11:00:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:8a7f2cf1a4c3895cc357d495d5b91dd0d6bea1c6ccf53ca171ad52c954354573",
+    "published": "2026-12-31T11:00:00+09:00",
+    "modified": "2026-12-31T11:00:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:b81869f7a3465fd69aaf7a522143e33a372a894d42177d8ecdaca475cac147d7",
+    "published": "2026-12-31T11:00:00+09:00",
+    "modified": "2026-12-31T11:00:00+09:00",
+    "rev": 1
+   }
+  },
+  "2026-12-31-kma-12-361-jeju-strong-wind": {
+   "en": {
+    "hash": "sha256:32e304c7e895f069ddc4c23a3e7cdff0ae946ddbec65b4c7c19e664b909c4cb8",
+    "published": "2026-12-31T20:00:00+09:00",
+    "modified": "2026-12-31T20:00:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:6ce8eb3492c99e4beebdaea4a2ca7f548cfe96a5e9033d647196bc34387ed362",
+    "published": "2026-12-31T20:00:00+09:00",
+    "modified": "2026-12-31T20:00:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:1cf6172fd38bf88c57587855f067383226654e08b08fa08ed8ba5bf9e5dba368",
+    "published": "2026-12-31T20:00:00+09:00",
+    "modified": "2026-12-31T20:00:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:344e6c8a4db484b3d8a336a0d2dcbec4f2f6d2867fa3e4c40110d5e20a396b1a",
+    "published": "2026-12-31T20:00:00+09:00",
+    "modified": "2026-12-31T20:00:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:ae96d149697659d50379a61bc83ea68cd3b65ac3171a520c69ca2e63cdb4dd64",
+    "published": "2026-12-31T20:00:00+09:00",
+    "modified": "2026-12-31T20:00:00+09:00",
+    "rev": 1
+   }
+  },
+  "mappack-closures-2026-12-31": {
+   "en": {
+    "hash": "sha256:3b92602595f7828a2ca7d11bee81bfd691a6127805c2f5c9b7f86401bbc6efae",
+    "published": "2026-12-31T20:15:00+09:00",
+    "modified": "2026-12-31T20:15:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:421adef70be913458275dcc7793fc669ed79854304f60ac623d7d2d10fdb7ea3",
+    "published": "2026-12-31T20:15:00+09:00",
+    "modified": "2026-12-31T20:15:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:84ff50b5998b812920973e154b8485ba5a52b1baac574e5b795d01c6c71f0077",
+    "published": "2026-12-31T20:15:00+09:00",
+    "modified": "2026-12-31T20:15:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:78f3cd194887777d67c665909deb76c915df8b0d0ea0832fcbe81b579d6ea641",
+    "published": "2026-12-31T20:15:00+09:00",
+    "modified": "2026-12-31T20:15:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:c3fc54a17468465b22788cc8255574e4268a69ccbdc2bc35e10f866f856b4f4a",
+    "published": "2026-12-31T20:15:00+09:00",
+    "modified": "2026-12-31T20:15:00+09:00",
+    "rev": 1
+   }
+  },
+  "seoul-bosingak-bell-2026-12-31": {
+   "en": {
+    "hash": "sha256:099f7b2e9fe2f7894cd5f520d7ab07bcd157b525384f6da2c4ea6f2416428bdc",
+    "published": "2026-12-27T12:50:00+09:00",
+    "modified": "2026-12-27T12:50:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:bc916bff0a1605b2486fe06671bffca9a8c694c9ba7ea6d4dfdf582bcf19af84",
+    "published": "2026-12-27T12:50:00+09:00",
+    "modified": "2026-12-27T12:50:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:3673f02383a9a5d1d67abde95aa349aaecfc7fe6febd9658c1f82226121ba1bb",
+    "published": "2026-12-27T12:50:00+09:00",
+    "modified": "2026-12-27T12:50:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:5d7629bfd63da4e1b323f3732c4425cb2c89de7e35e9d036df4ba09404f7e546",
+    "published": "2026-12-27T12:50:00+09:00",
+    "modified": "2026-12-27T12:50:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:b7c522abb2e43a20ee9e7a441bc88f783c1a3d4db9f0d77df7aee1a2e4a85e19",
+    "published": "2026-12-27T12:50:00+09:00",
+    "modified": "2026-12-27T12:50:00+09:00",
+    "rev": 1
+   }
+  },
+  "2026-12-31-seoulmetro-hyehwa-protest": {
+   "en": {
+    "hash": "sha256:4adde99d9b1f227f6d365d0d089890eb520eaf78c08c5b4b910d80341c3431fc",
+    "published": "2026-12-31T11:05:00+09:00",
+    "modified": "2026-12-31T11:05:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:6d9fb2f439f1fc8ea61590437d25b34943ca0a05c7cbaecc4d228e4114a412a8",
+    "published": "2026-12-31T11:05:00+09:00",
+    "modified": "2026-12-31T11:05:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:3b7e622ae4d4aa1e77067e7041fc335618133b7107bb27eed22a8cb86bbf8524",
+    "published": "2026-12-31T11:05:00+09:00",
+    "modified": "2026-12-31T11:05:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:9b1c99699c8ccd171ff24e0f564f84903da42b6fd224c7bb7c1c33a19b976798",
+    "published": "2026-12-31T11:05:00+09:00",
+    "modified": "2026-12-31T11:05:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:56b260645e3a04e6094db78ce1cd09d5526b45ca9bdb4ddbf635a9626f9bfd25",
+    "published": "2026-12-31T11:05:00+09:00",
+    "modified": "2026-12-31T11:05:00+09:00",
+    "rev": 1
+   }
+  },
+  "seoul-plaza-ice-rink-2026-12-18": {
+   "en": {
+    "hash": "sha256:805d4172a351c9a91a2db2262edf25709ccda7bc7f5e4d42f0fe1f135177d4a5",
+    "published": "2026-12-18T10:00:00+09:00",
+    "modified": "2026-12-18T10:00:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:33a032291884e84492b11c708b675f31d89bdd022371a2ef34b7ffad86ad293b",
+    "published": "2026-12-18T10:00:00+09:00",
+    "modified": "2026-12-18T10:00:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:3c82599876800c10fc7272b2c20120d8c5ad6af03697cf823f201b13889e2a03",
+    "published": "2026-12-18T10:00:00+09:00",
+    "modified": "2026-12-18T10:00:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:a2f915fa5f5bf16359814f21731a352d97161e12e341be451b3d7f5ec5dc7f9f",
+    "published": "2026-12-18T10:00:00+09:00",
+    "modified": "2026-12-18T10:00:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:0e0a238dcf00f48778109ba218541dd4c54896c231f590e4c156674ec05c0a38",
+    "published": "2026-12-18T10:00:00+09:00",
+    "modified": "2026-12-18T10:00:00+09:00",
+    "rev": 1
+   }
+  },
+  "2026-12-31-jeju-airport-recheck-2008": {
+   "en": {
+    "hash": "sha256:d847bf28e4be11e6d3abebd242873e429c31194689c3910665c97545f4d8b0ae",
+    "published": "2026-12-31T20:08:00+09:00",
+    "modified": "2026-12-31T20:08:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:fea74922c8ccac2033fc0d5b0a2a4b98eece757a585676d7603f30799ada3b99",
+    "published": "2026-12-31T20:08:00+09:00",
+    "modified": "2026-12-31T20:08:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:e450616f6de5e9d1347960a5911d1991019b1942a6b3354005a6c0c5d8fb2887",
+    "published": "2026-12-31T20:08:00+09:00",
+    "modified": "2026-12-31T20:08:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:eabb2201283fef00dd1405e7230a31956bf62f3b83c70cb79bef3bcbd9a4a7bd",
+    "published": "2026-12-31T20:08:00+09:00",
+    "modified": "2026-12-31T20:08:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:b110d82171b141e77f418ad926da37e37ef8eb956ad7418a7b1539b4aaa48a2d",
+    "published": "2026-12-31T20:08:00+09:00",
+    "modified": "2026-12-31T20:08:00+09:00",
+    "rev": 1
+   }
+  },
+  "airport-app-taxi-30-off-2026-12-31": {
+   "en": {
+    "hash": "sha256:f1bbc3487597aa6a52a892f27d14c43406641204c39e97bf18e4b349536a66fb",
+    "published": "2026-11-05T00:00:00+09:00",
+    "modified": "2026-11-05T00:00:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:070878842e2e917dcc1f1aa0fa975196fc8b02e59353d3814393a98ffdcf7da3",
+    "published": "2026-11-05T00:00:00+09:00",
+    "modified": "2026-11-05T00:00:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:365918345ad0af76c1b3cb72b37bd3ef2915e03cead91888ec70d955c6d7fb73",
+    "published": "2026-11-05T00:00:00+09:00",
+    "modified": "2026-11-05T00:00:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:637f24e5e37e961eed0a56b98bef99b3b099c1562c1d8f50bc592f3810a82c90",
+    "published": "2026-11-05T00:00:00+09:00",
+    "modified": "2026-11-05T00:00:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:bed284a43be13b13b11ba1293f59899f86b6e65aaab4a70c16ce45f1af9adc19",
+    "published": "2026-11-05T00:00:00+09:00",
+    "modified": "2026-11-05T00:00:00+09:00",
+    "rev": 1
+   }
+  },
+  "seoul-light-gwanghwamun": {
+   "en": {
+    "hash": "sha256:5c7dc676f936a1c75ba6d110d722ebe4218b4ba38b4476014fb97e6f061d6c77",
+    "published": "2026-12-10T16:44:00+09:00",
+    "modified": "2026-12-10T16:44:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:2a8f6c2e073a51c40354c8e36549c4146acf297dcb39431c9b171410c2913d60",
+    "published": "2026-12-10T16:44:00+09:00",
+    "modified": "2026-12-10T16:44:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:34a4e58a44774540e063633a51c1059dbe3efa37687a3745697636b198ddb941",
+    "published": "2026-12-10T16:44:00+09:00",
+    "modified": "2026-12-10T16:44:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:e696e771377a4b63ad07e7130eff2e247f256ef22dc9672ad9b96589fe2e3823",
+    "published": "2026-12-10T16:44:00+09:00",
+    "modified": "2026-12-10T16:44:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:d5c122429f26dc342f464556ea670656ef96de4331eb694cb009b5081c4b2fd3",
+    "published": "2026-12-10T16:44:00+09:00",
+    "modified": "2026-12-10T16:44:00+09:00",
+    "rev": 1
+   }
+  },
+  "seoul-year-end-late-night": {
+   "en": {
+    "hash": "sha256:e73f13874a836fa89e541c4a0f6f6a759d3d2672148a0bf67201d1f16be9b24e",
+    "published": "2026-12-10T16:08:00+09:00",
+    "modified": "2026-12-10T16:08:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:8a98ab7d426e9e6d36853d11f48fe7df1d0a3058c9a2cb27fee19fc6ceb8231a",
+    "published": "2026-12-10T16:08:00+09:00",
+    "modified": "2026-12-10T16:08:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:8b7c58267a19913fa0e3d1a6bfcabc9f4412a2ac837567659f38fb0bd18609e1",
+    "published": "2026-12-10T16:08:00+09:00",
+    "modified": "2026-12-10T16:08:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:640a04b883e8bbf3492d1f7d0a1e23c3228ac3d115b00f49d1e378b924f201a7",
+    "published": "2026-12-10T16:08:00+09:00",
+    "modified": "2026-12-10T16:08:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:c0b1b84ce3676f5d1ae2909581a9b9e7018cf1d3af66ba0182853702eeda52d8",
+    "published": "2026-12-10T16:08:00+09:00",
+    "modified": "2026-12-10T16:08:00+09:00",
+    "rev": 1
+   }
+  },
+  "seoul-winter-festival": {
+   "en": {
+    "hash": "sha256:121e53e88f495a7426ff7320e55159fd3bb692e9b7ecfa9a4c72dbcc3f24a278",
+    "published": "2026-12-12T00:00:00+09:00",
+    "modified": "2026-12-12T00:00:00+09:00",
+    "rev": 1
+   },
+   "ja": {
+    "hash": "sha256:9a216dfc4cbb0e2fe2762f2bf0ff65275d907d1bfe1b5022e975f69e777399ad",
+    "published": "2026-12-12T00:00:00+09:00",
+    "modified": "2026-12-12T00:00:00+09:00",
+    "rev": 1
+   },
+   "tw": {
+    "hash": "sha256:f4ce40caf205e8a4ea68e7b746e0b8e93c74c9a6fa438840d4d529593f08ac3c",
+    "published": "2026-12-12T00:00:00+09:00",
+    "modified": "2026-12-12T00:00:00+09:00",
+    "rev": 1
+   },
+   "cn": {
+    "hash": "sha256:9243aee05f3fd9ef3bafd7fc6fd1598b946e024238fe8d27f1ffe182e7286d04",
+    "published": "2026-12-12T00:00:00+09:00",
+    "modified": "2026-12-12T00:00:00+09:00",
+    "rev": 1
+   },
+   "es": {
+    "hash": "sha256:87434fddd5d0c17614491df47fdd6195c28adb7751fbc324eb5ebaeb4b9b429a",
+    "published": "2026-12-12T00:00:00+09:00",
+    "modified": "2026-12-12T00:00:00+09:00",
+    "rev": 1
+   }
+  }
+ }
+}

@@ -31,7 +31,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Stay one-page generator — Korea Travel Bible","url":"https://koreatravelbible.com/stay/","description":"Enter a stay name and area: a free page with today's open places nearby, live alerts, maps, a check-in message in EN, ZH and JA, and an A4 print card.","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","inLanguage":["en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-31T09:40:00+09:00","isBasedOn":["https://koreatravelbible.com/open-today/","https://koreatravelbible.com/en/alerts/"],"publisher":{"@type":"Organization","name":"Korea Travel Bible"},"featureList":["One-page stay guide from a stay name and an area (?h=&area= in the link only)","Today's open places nearby from the daily check — 109 places checked every morning, with the checked time shown","Live alerts from today-alerts.json with the checked time","Google Maps and Naver Map searches for a convenience store and pharmacy","One-tap check-in message in English, Simplified Chinese and Japanese","A4 welcome card to print: Wi-Fi blanks, QR space and the live link (no cost, no account)"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Stay one-page generator — Korea Travel Bible","url":"https://koreatravelbible.com/stay/","description":"Enter a stay name and area: a free page with today's open places nearby, live alerts, maps, a check-in message in EN, ZH and JA, and an A4 print card.","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","inLanguage":["en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-31T09:40:00+09:00","isBasedOn":["https://koreatravelbible.com/open-today/","https://koreatravelbible.com/en/alerts/"],"publisher":{"@type":"Organization","name":"Korea Travel Bible"},"featureList":["One-page stay guide from a stay name and an area (?h=&area= in the link only)","Today's open places nearby from the daily check — 109 places checked every morning, with the checked time shown","Live alerts from today-alerts.json with the checked time","Google Maps and Naver Map searches for a convenience store and pharmacy","One-tap check-in message in English, Simplified Chinese and Japanese","Today's briefing — a 3-second spoken sentence (EN · ZH · TW · JA · ES) with the browser's own voice; no API, no account","A4 welcome card to print: Wi-Fi blanks, QR space and the live link (no cost, no account)"]}</script>
 <style>
 :root{--ink:#2b2620;--ink2:#5c5348;--ink3:#83786a;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167;--sage:#f2f7f3;--action:#f0643c;--warn:#8c3f18;--warnbg:#fff4ec;--red:#9b2c20;--redbg:#fdeeea;--amber:#7a5400;--amberbg:#fff6d9;--grey:#5c5348;--greybg:#f1ede6;--ok:#2f5744;--okbg:#eaf1ec;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
@@ -117,6 +117,10 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
 .qbtn b{display:block;margin-top:3px;font-size:11.5px;font-weight:700;color:var(--brand)}
 .msgs{display:grid;gap:8px;margin:10px 0 0}
 .msgbtn{min-height:46px;border:1px solid #cfe0d6;border-radius:12px;background:#fff;color:var(--brand);font-size:14px}
+.briefbtns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.briefb{min-height:46px;flex:1 1 104px;border:1px solid #cfe0d6;border-radius:12px;background:#fff;color:var(--brand);font-size:14px;font-weight:800;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.briefb:active{background:var(--sage)}
+.briefnote{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:var(--ink2);background:#f7f4ee;border:1px dashed #d9cdb9;border-radius:10px;padding:7px 9px}
 .msgbtn:active{background:var(--sage)}
 .msgprev{margin:8px 0 0}
 .msgprev pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.5;color:var(--ink2);background:#fffdf9;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0 0;font-family:inherit}
@@ -288,6 +292,19 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
       </div>
     </div>
 
+    <div class="box" id="briefBox" hidden>
+      <h2>Today's briefing — 3-second listen</h2>
+      <p class="stamp" id="briefStamp"></p>
+      <div class="briefbtns" role="group" aria-label="Listen to today's briefing in your language">
+        <button type="button" class="briefb" data-lg="en">English</button>
+        <button type="button" class="briefb" data-lg="zh">简体中文</button>
+        <button type="button" class="briefb" data-lg="tw">繁體中文</button>
+        <button type="button" class="briefb" data-lg="ja">日本語</button>
+        <button type="button" class="briefb" data-lg="es">Español</button>
+      </div>
+      <p class="briefnote" id="briefNote" hidden aria-live="polite"></p>
+    </div>
+
     <div class="box" id="todayBox">
       <h2>Open near you today</h2>
       <p class="stamp" id="todayStamp"></p>
@@ -367,6 +384,34 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
   var WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var CAT = { food: 'Eat & Drink', cafe: 'Cafe', beauty: 'Beauty', transit: 'Transit', culture: 'Sights & culture', kpop: 'K-pop', market: 'Market', indoor: 'Rain-proof indoors' };
   var AREAS = {"hongdae":{"key":"hongdae","name":"Hongdae & Mapo","short":"Hongdae","city":"Seoul","group":"Hongdae & Mapo","station":"Hongik Univ. Station (Line 2 \u00b7 AREX \u00b7 Gyeongui\u2013Jungang)","anchorEn":"Hongik Univ. Station, Seoul","defaultStay":"My Hongdae stay","count":8,"near":"/near/seoul/hongdae-mapo/","night":"/near/seoul/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Hongik%20Univ.%20Station%2C%20Seoul","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Hongik%20Univ.%20Station%2C%20Seoul","naverStore":"https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"myeongdong":{"key":"myeongdong","name":"Myeongdong & Namdaemun","short":"Myeongdong","city":"Seoul","group":"Myeongdong & Namdaemun","station":"Myeongdong Station (Line 4)","anchorEn":"Myeongdong Station, Seoul","defaultStay":"My Myeongdong stay","count":4,"near":"/near/seoul/myeongdong-namdaemun/","night":"/near/seoul/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Myeongdong%20Station%2C%20Seoul","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Myeongdong%20Station%2C%20Seoul","naverStore":"https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"euljiro":{"key":"euljiro","name":"Euljiro","short":"Euljiro","city":"Seoul","group":"Euljiro","station":"Euljiro 3-ga Station (Line 2 \u00b7 Line 3)","anchorEn":"Euljiro 3-ga Station, Seoul","defaultStay":"My Euljiro stay","count":8,"near":"/near/seoul/euljiro/","night":"/near/seoul/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Euljiro%203-ga%20Station%2C%20Seoul","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Euljiro%203-ga%20Station%2C%20Seoul","naverStore":"https://map.naver.com/p/search/%EC%9D%84%EC%A7%80%EB%A1%9C3%EA%B0%80%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%EC%9D%84%EC%A7%80%EB%A1%9C3%EA%B0%80%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"seongsu":{"key":"seongsu","name":"Seongsu","short":"Seongsu","city":"Seoul","group":"Seongsu","station":"Seongsu Station (Line 2)","anchorEn":"Seongsu Station, Seoul","defaultStay":"My Seongsu stay","count":10,"near":"/near/seoul/seongsu/","night":"/near/seoul/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Seongsu%20Station%2C%20Seoul","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Seongsu%20Station%2C%20Seoul","naverStore":"https://map.naver.com/p/search/%EC%84%B1%EC%88%98%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%EC%84%B1%EC%88%98%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"haeundae":{"key":"haeundae","name":"Haeundae & Suyeong","short":"Haeundae","city":"Busan","group":"Haeundae & Suyeong","station":"Haeundae Station (Busan Line 2)","anchorEn":"Haeundae Station, Busan","defaultStay":"My Haeundae stay","count":4,"near":"/near/busan/haeundae-suyeong/","night":"/near/busan/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Haeundae%20Station%2C%20Busan","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Haeundae%20Station%2C%20Busan","naverStore":"https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"jeju":{"key":"jeju","name":"Jeju City","short":"Jeju City","city":"Jeju","group":"Jeju City","station":"Jeju City Hall / Jeju International Airport","anchorEn":"Jeju City Hall, Jeju","defaultStay":"My Jeju City stay","count":8,"near":"/near/jeju/jeju-city/","night":"/near/jeju/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Jeju%20City%20Hall%2C%20Jeju","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Jeju%20City%20Hall%2C%20Jeju","naverStore":"https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%8B%9C%EC%B2%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%8B%9C%EC%B2%AD%20%EC%95%BD%EA%B5%AD"}};
+  var BRIEF = {"en":"Today one hundred five of one hundred nine places checked. Ninety-nine open, none closed.","zh":"\u4eca\u5929\u6838\u5bf9\u4e86\u4e00\u767e\u96f6\u4e5d\u5904\u4e2d\u7684\u4e00\u767e\u96f6\u4e94\u5904\u3002\u4e5d\u5341\u4e5d\u5904\u8425\u4e1a\uff0c\u6ca1\u6709\u4f11\u606f\u3002","tw":"\u4eca\u5929\u6838\u5c0d\u4e86\u4e00\u767e\u96f6\u4e5d\u8655\u4e2d\u7684\u4e00\u767e\u96f6\u4e94\u8655\u3002\u4e5d\u5341\u4e5d\u8655\u71df\u696d\uff0c\u6c92\u6709\u4f11\u606f\u3002","ja":"\u4eca\u65e5\u306f109\u304b\u6240\u4e2d105\u304b\u6240\u3092\u78ba\u8a8d\u3057\u307e\u3057\u305f\u3002\u55b6\u696d99\u3001\u4f11\u307f\u306a\u3057\u3067\u3059\u3002","es":"Hoy se comprobaron ciento cinco de ciento nueve lugares. Noventa y nueve abiertos, ninguno cerrado."};
+  var BRIEF_STAMP = "Today's briefing from /wire/ \u00b7 checked 2026-12-31 20:15 KST";
+  var VOICE_LANG = { en: 'en-US', zh: 'zh-CN', tw: 'zh-TW', ja: 'ja-JP', es: 'es-ES' };
+  /* 3-second briefing: the browser's own speechSynthesis only (0 won, nothing sent). */
+  function speakBrief(lg) {
+    var txt = (BRIEF && BRIEF[lg]) || '';
+    var note = $('briefNote');
+    if (!txt) return;
+    if (typeof window.speechSynthesis === 'undefined' || typeof window.SpeechSynthesisUtterance === 'undefined') {
+      if (note) { note.hidden = false; note.className = 'briefnote'; note.textContent = 'This browser has no built-in voice. Briefing: ' + txt; }
+      return;
+    }
+    try {
+      window.speechSynthesis.cancel();
+      var u = new window.SpeechSynthesisUtterance(txt);
+      u.lang = VOICE_LANG[lg] || 'en-US';
+      u.rate = 0.98;
+      var vs = window.speechSynthesis.getVoices() || [];
+      var base = u.lang.toLowerCase().split('-')[0];
+      for (var i = 0; i < vs.length; i++) {
+        if ((vs[i].lang || '').toLowerCase().indexOf(base) === 0) { u.voice = vs[i]; break; }
+      }
+      window.speechSynthesis.speak(u);
+      if (note) { note.hidden = false; note.className = 'briefnote'; note.textContent = 'Reading (' + u.lang + '): ' + txt; }
+    } catch (e) {
+      if (note) { note.hidden = false; note.className = 'briefnote'; note.textContent = 'Voice failed on this browser. Briefing: ' + txt; }
+    }
+  }
 
   var $ = function (id) { return document.getElementById(id); };
   function esc(s) {
@@ -600,6 +645,16 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
     $('stayArea').textContent = 'Area: ' + area.name + ' · ' + area.city + ' · ' + area.station;
     $('stayDate').textContent = 'Today is ' + fmtLong(todayK) + ' (KST). Checked ' + stamp + '.';
     $('urlBox').value = STAY_URL;
+
+    /* ---- today's briefing: one tap, a 3-second sentence, the browser's own voice ---- */
+    if (BRIEF && Object.keys(BRIEF).length) {
+      show('briefBox', true);
+      $('briefStamp').textContent = BRIEF_STAMP || ('Checked ' + stamp + ' · /wire/');
+      Array.prototype.forEach.call(document.querySelectorAll('.briefb'), function (b) {
+        b.addEventListener('click', function () { speakBrief(b.getAttribute('data-lg')); });
+      });
+      try { if (window.speechSynthesis && window.speechSynthesis.getVoices) window.speechSynthesis.getVoices(); } catch (e) {}
+    }
 
     /* ---- open near you today ---- */
     $('todayStamp').textContent = 'Checked ' + stamp + ' · ' + ROWS.length + ' place' + (ROWS.length === 1 ? '' : 's') + ' in ' + area.name;

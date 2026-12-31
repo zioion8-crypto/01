@@ -1,0 +1,591 @@
+{
+  "_note": "Editorial source for /wire/{lang}.json (2026-12-31). Per eventId: meta (axis, flashId, kind, asOf, verification, sources) and per-language title/summary/glance/speak. title: en/es <= 140 chars, ja/tw/cn <= 70 chars. glance <= 60 chars. speak = a 3-second spoken sentence. Built by scripts/build_wire.py.",
+  "version": "1.0",
+  "events": {
+    "seongsan-festival-weather-change-2026-12-31": {
+      "axis": "event",
+      "flashId": "2026-12-31-seongsan-hike-cancelled",
+      "kind": "change",
+      "asOf": "2026-12-31T15:58:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Seongsan Ilchul Festival",
+          "url": "https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%ED%95%B4%EB%A7%9E%EC%9D%B4-%EB%93%B1%EB%B0%98-%EC%B7%A8%EC%86%8C-%EC%95%88%EB%82%B4",
+          "ref": "Official notice, 31 Dec 15:58 KST (schedule change posted 29 Dec 20:23, updated 21:25)",
+          "checkedAt": "2026-12-31T18:55:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Seongsan Ilchul Festival: New Year fireworks moved to 31 Dec 18:00; 1 Jan 06:10 hike and 08:00 tteokguk cancelled",
+        "ja": "城山日出祭：新年花火を12/31 18:00に前倒し、1/1 06:10登山と08:00トックク配布は中止",
+        "tw": "城山日出祭：新年煙火改至12/31 18:00、1/1 06:10登山與08:00年糕湯分享取消",
+        "cn": "城山日出节：新年烟火改至12/31 18:00、1/1 06:10登山与08:00年糕汤分享取消",
+        "es": "Festival Seongsan Ilchul: fuegos al 31 dic 18:00; cancelados la subida del 1 ene 06:10 y el tteokguk de las 08:00"
+      },
+      "summary": {
+        "en": "The festival notice posted 31 December 15:58 KST cancelled the 1 January 06:10 sunrise hike; New Year fireworks move to 31 December 18:00 and the 1 January 08:00 tteokguk sharing is cancelled.",
+        "ja": "城山日出祭の告知（12/31 15:58 KST）で1/1 06:10の日の出登山が中止、花火は12/31 18:00に変更、1/1 08:00のトックク配布も中止です。",
+        "tw": "城山日出祭12/31 15:58 KST公告取消1/1 06:10迎日出登山，煙火改至12/31 18:00，1/1 08:00年糕湯分享也取消。",
+        "cn": "城山日出节12/31 15:58 KST公告取消1/1 06:10迎日出登山，烟火改至12/31 18:00，1/1 08:00年糕汤分享也取消。",
+        "es": "El aviso del festival (31 dic 15:58 KST) canceló la subida al amanecer del 1 ene 06:10; los fuegos pasan al 31 dic 18:00 y el reparto de tteokguk del 1 ene 08:00 queda cancelado."
+      },
+      "glance": {
+        "en": "Jeju Seongsan festival: 1 Jan hike off; fireworks 18:00",
+        "ja": "城山日出祭：1/1 登山中止、花火は12/31 18:00",
+        "tw": "城山日出祭：1/1登山取消，煙火改12/31 18:00",
+        "cn": "城山日出节：1/1登山取消，烟火改12/31 18:00",
+        "es": "Seongsan: subida del 1 ene cancelada; fuegos 31 dic 18:00"
+      },
+      "speak": {
+        "en": "Seongsan festival in Jeju cancelled the sunrise hike. Fireworks moved to six P.M. tonight.",
+        "ja": "城山日出祭の日の出登山は中止です。花火は今夜6時です。",
+        "tw": "城山日出祭取消了元旦登山。煙火改至今晚六點。",
+        "cn": "城山日出节取消了元旦登山。烟火改到今晚六点。",
+        "es": "El festival de Seongsan canceló la subida del amanecer. Los fuegos son hoy a las seis de la tarde."
+      }
+    },
+    "kma-cold-wave-2026-12-31": {
+      "axis": "weather",
+      "flashId": "2026-12-31-kma-12-355-cold-wave",
+      "kind": "warning",
+      "asOf": "2026-12-31T11:00:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Korea Meteorological Administration (KMA)",
+          "url": "https://www.weather.go.kr/w/special-report/list.do",
+          "ref": "Special report 12-355 (11:00) cold-wave advisory; 12-359 (17:00) heavy snow, Jeju highlands; preliminary 12-71 (16:00)",
+          "checkedAt": "2026-12-31T20:15:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "KMA 12-355: cold-wave advisory from 21:00 for Seoul, Incheon, Gyeonggi, Busan, 7 Jeju districts; heavy snow in Jeju highlands",
+        "ja": "気象庁 第12-355号：今夜21:00から寒波注意報 ソウル・仁川・京畿・釜山・済州7地区、済州道山間は大雪注意報",
+        "tw": "氣象廳第12-355號：今晚21:00起寒流注意報 首爾·仁川·京畿·釜山·濟州7地區，濟州山區大雪注意報",
+        "cn": "气象厅第12-355号：今晚21:00起寒潮注意报 首尔·仁川·京畿·釜山·济州7地区，济州山区大雪注意报",
+        "es": "KMA 12-355: aviso de ola de frío desde las 21:00 en Seúl, Incheon, Gyeonggi, Busan y 7 zonas de Jeju; nieve en la montaña de Jeju"
+      },
+      "summary": {
+        "en": "KMA special report 12-355 (11:00) puts Seoul, Incheon, Gyeonggi, Busan and seven Jeju districts under a cold-wave advisory from 21:00; 12-359 adds a heavy-snow advisory for the Jeju highlands from 17:00.",
+        "ja": "気象庁特報第12-355号（11:00）は今夜21:00からソウル・仁川・京畿・釜山・済州7地区に寒波注意報、第12-359号は17:00から済州道山間に大雪注意報を発効しました。",
+        "tw": "氣象廳特報第12-355號（11:00）今晚21:00起對首爾、仁川、京畿、釜山及濟州7個地區發布寒流注意報；第12-359號17:00起對濟州島山區發布大雪注意報。",
+        "cn": "气象厅特报第12-355号（11:00）今晚21:00起对首尔、仁川、京畿、釜山及济州7个地区发布寒潮注意报；第12-359号17:00起对济州岛山区发布大雪注意报。",
+        "es": "El boletín especial 12-355 de la KMA (11:00) pone Seúl, Incheon, Gyeonggi, Busan y siete zonas de Jeju en aviso de ola de frío desde las 21:00; el 12-359 añade aviso de nieve fuerte en la montaña de Jeju desde las 17:00."
+      },
+      "glance": {
+        "en": "Cold-wave advisory from 21:00: Seoul·Gyeonggi·Busan·Jeju",
+        "ja": "21:00から寒波注意報 — ソウル・京畿・釜山・済州",
+        "tw": "21:00起寒流注意報 — 首爾·京畿·釜山·濟州",
+        "cn": "21:00起寒潮注意报 — 首尔·京畿·釜山·济州",
+        "es": "Ola de frío 21:00: Seúl·Gyeonggi·Busan·Jeju"
+      },
+      "speak": {
+        "en": "Cold-wave advisory from nine P.M. for Seoul, Gyeonggi, Busan and Jeju. Dress warm.",
+        "ja": "今夜9時から寒波注意報です。ソウルと釜山は暖かくしてください。",
+        "tw": "今晚九點起寒流注意報。首爾和釜山請注意保暖。",
+        "cn": "今晚九点起寒潮注意报。首尔和釜山请注意保暖。",
+        "es": "Aviso de ola de frío desde las nueve de esta noche en Seúl, Gyeonggi, Busan y Jeju. Abríguese."
+      }
+    },
+    "kma-strong-wind-2026-12-31": {
+      "axis": "weather",
+      "flashId": "2026-12-31-kma-12-361-jeju-strong-wind",
+      "kind": "warning",
+      "asOf": "2026-12-31T20:00:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Korea Meteorological Administration (KMA)",
+          "url": "https://www.weather.go.kr/w/special-report/list.do",
+          "ref": "Special report 12-361 (20:00) strong-wind advisory; 12-360 (18:00) Incheon·Gyeonggi·West Sea islands; 12-354 (06:00) wind-wave advisory",
+          "checkedAt": "2026-12-31T20:15:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "KMA 12-361: strong-wind advisory from 20:00 for all Jeju and 13 Jeonnam·Gwangju districts; 12-360 covers Incheon·Gyeonggi·West Sea islands",
+        "ja": "気象庁 第12-361号：20:00から済州道全域・全南光州13地区に強風注意報、12-360は仁川・京畿・西海5島",
+        "tw": "氣象廳第12-361號：20:00起濟州道全境·全南光州13地區強風注意報，12-360為仁川·京畿·西海5島",
+        "cn": "气象厅第12-361号：20:00起济州道全境·全南光州13地区强风注意报，12-360为仁川·京畿·西海5岛",
+        "es": "KMA 12-361: aviso de viento fuerte desde las 20:00 en todo Jeju y 13 distritos de Jeonnam·Gwangju; 12-360 sigue en Incheon·Gyeonggi"
+      },
+      "summary": {
+        "en": "KMA special report 12-361 (20:00) puts all Jeju and 13 Jeonnam·Gwangju districts under a strong-wind advisory from 20:00 (lift 1–2 January night); 12-360 keeps Incheon, five Gyeonggi cities and the West Sea islands under advisory or warning.",
+        "ja": "気象庁特報第12-361号（20:00）は20:00から済州道全域と全南光州13地区に強風注意報（解除予想1〜2日夜）、第12-360号は仁川・京畿5市・西海5島の強風注意報・警報を継続しています。",
+        "tw": "氣象廳特報第12-361號（20:00）自20:00起對濟州道全境及全南光州13個地區發布強風注意報（預計1~2日夜晚解除），第12-360號維持仁川、京畿5市、西海5島的強風注意報與警報。",
+        "cn": "气象厅特报第12-361号（20:00）自20:00起对济州道全境及全南光州13个地区发布强风注意报（预计1~2日夜间解除），第12-360号维持仁川、京畿5市、西海5岛的强风注意报与警报。",
+        "es": "El boletín especial 12-361 de la KMA (20:00) pone todo Jeju y 13 distritos de Jeonnam·Gwangju en aviso de viento fuerte desde las 20:00 (levantamiento la noche del 1–2 ene); el 12-360 mantiene aviso o alerta en Incheon, cinco ciudades de Gyeonggi y las islas del mar del Oeste."
+      },
+      "glance": {
+        "en": "Strong-wind advisory 20:00: all Jeju, 13 Jeonnam districts",
+        "ja": "20:00から強風注意報 — 済州道全域・全南光州13地区",
+        "tw": "20:00起強風注意報 — 濟州道全境·全南光州13地區",
+        "cn": "20:00起强风注意报 — 济州道全境·全南光州13地区",
+        "es": "Viento fuerte 20:00: todo Jeju y 13 distritos de Jeonnam"
+      },
+      "speak": {
+        "en": "Strong-wind advisory from eight P.M. for all of Jeju and thirteen Jeonnam districts.",
+        "ja": "夜8時から済州と全南に強風注意報です。飛ばされないよう注意してください。",
+        "tw": "晚上八點起濟州和全南有強風注意報。請小心不要被風吹倒。",
+        "cn": "晚上八点起济州和全南有强风注意报。注意防风。",
+        "es": "Aviso de viento fuerte desde las ocho de la noche en todo Jeju y trece distritos de Jeonnam."
+      }
+    },
+    "seoul-bosingak-bell-2026-12-31": {
+      "axis": "transport",
+      "flashId": null,
+      "kind": "change",
+      "asOf": "2026-12-27T12:50:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Seoul Metropolitan Government",
+          "url": "https://www.seoul.go.kr/story/bell/pc.html",
+          "ref": "2026 Bosingak New Year's Eve bell traffic plan",
+          "checkedAt": "2026-12-27T12:50:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Bosingak New Year's Eve bell 31 Dec: Jongno roads closed 18:00–07:00; Jonggak station closed from 23:00; last trains 02:00",
+        "ja": "普信閣 除夜の鐘 12/31：鍾路は18:00〜07:00通行止め、鍾閣駅は23:00から通過、終電は02:00",
+        "tw": "普信閣跨年鐘 12/31：鍾路18:00–07:00封閉、鍾閣站23:00起不停靠、末班車02:00",
+        "cn": "普信阁跨年钟 12/31：钟路18:00–07:00封闭、钟阁站23:00起不停靠、末班车02:00",
+        "es": "Campana de Bosingak 31 dic: Jongno cerrado 18:00–07:00; Jonggak sin parada desde las 23:00; últimos trenes 02:00"
+      },
+      "summary": {
+        "en": "The Bosingak bell ceremony runs 23:15–00:25 with Jongno roads closed 18:00–07:00, Jonggak station (Line 1) passing without stopping from 23:00, and last trains extended to 02:00 on lines 1–9.",
+        "ja": "普信閣の除夜の鐘は23:15〜00:25。鍾路は18:00〜07:00通行止め、鍾閣駅（1号線）は23:00から通過運転、1〜9号線の終電は02:00まで延長されます。",
+        "tw": "普信閣跨年鐘於23:15–00:25舉行；鍾路18:00–07:00封閉，鍾閣站（1號線）23:00起不停靠，1~9號線末班車延長至02:00。",
+        "cn": "普信阁跨年钟于23:15–00:25举行；钟路18:00–07:00封闭，钟阁站（1号线）23:00起不停靠，1~9号线末班车延长至02:00。",
+        "es": "La campana de Bosingak suena de 23:15 a 00:25 con Jongno cerrado 18:00–07:00, la estación Jonggak (línea 1) sin parada desde las 23:00 y los últimos trenes de las líneas 1–9 ampliados hasta las 02:00."
+      },
+      "glance": {
+        "en": "Bosingak bell tonight: Jongno closed, last trains 02:00",
+        "ja": "普信閣の鐘：鍾路通行止め、終電は02:00",
+        "tw": "普信閣跨年鐘：鍾路封閉、末班車02:00",
+        "cn": "普信阁跨年钟：钟路封闭、末班车02:00",
+        "es": "Campana de Bosingak: Jongno cerrado, trenes 02:00"
+      },
+      "speak": {
+        "en": "Bosingak bell tonight. Jongno roads closed from six P.M. Last trains at two A.M.",
+        "ja": "今夜は普信閣の除夜の鐘です。鍾路は夜6時から通行止め、終電は夜中2時です。",
+        "tw": "今晚是普信閣跨年鐘。鍾路從晚上六點封閉，末班車延到半夜兩點。",
+        "cn": "今晚是普信阁跨年钟。钟路从晚上六点封闭，末班车延到凌晨两点。",
+        "es": "Esta noche es la campana de Bosingak. Jongno cierra a las seis. Los últimos trenes a las dos."
+      }
+    },
+    "eac-portal-maintenance-2026-12-16": {
+      "axis": "entry",
+      "flashId": null,
+      "kind": "change",
+      "asOf": "2026-12-17T00:00:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": "The Korean notice gives the hours; the English notice shows no hour and the time may change.",
+      "sources": [
+        {
+          "name": "Ministry of Justice — e-Arrival Card",
+          "url": "https://www.e-arrivalcard.go.kr/",
+          "ref": "First-screen maintenance notice (re-read 17 Dec 2026)",
+          "checkedAt": "2026-12-17T00:00:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "e-Arrival Card portal offline to 6 Jan 2027: fill in the paper arrival card on board or on arrival",
+        "ja": "電子入国申告が停止中：1/6まで紙の入国カードを使う（システム保守）",
+        "tw": "電子入境卡暫停至1/6：請在機上或入境時填寫紙本入境卡",
+        "cn": "电子入境卡暂停至1/6：请在机上或入境时填写纸本入境卡",
+        "es": "Tarjeta de llegada electrónica fuera de servicio hasta el 6 ene: use la tarjeta de papel"
+      },
+      "summary": {
+        "en": "The e-Arrival Card site is under maintenance from 14 December 2026 21:30 until 6 January 2027 (KST; the time may change) — use the paper arrival card until then.",
+        "ja": "電子入国申告（e-Arrival Card）は2026年12月14日21:30から2027年1月6日までシステム保守で停止中です（時間は変わる場合があります）。航空機内または入国時に紙のカードを記入してください。",
+        "tw": "電子入境卡（e-Arrival Card）網站因系統維護，自2026年12月14日21:30起暫停至2027年1月6日（KST，時間可能變動），此前請填寫紙本入境卡。",
+        "cn": "电子入境卡（e-Arrival Card）网站因系统维护，自2026年12月14日21:30起暂停至2027年1月6日（KST，时间可能变动），之前请填写纸本入境卡。",
+        "es": "El sitio de la e-Arrival Card está en mantenimiento desde el 14 dic 2026 21:30 hasta el 6 ene 2027 (KST; la hora puede cambiar): hasta entonces se rellena la tarjeta de llegada en papel."
+      },
+      "glance": {
+        "en": "e-Arrival Card offline to 6 Jan — use the paper card",
+        "ja": "電子入国申告停止中・1/6まで紙のカード",
+        "tw": "電子入境卡暫停至1/6・改用紙本",
+        "cn": "电子入境卡暂停至1/6·改用纸本",
+        "es": "e-Arrival Card caída hasta el 6 ene — use papel"
+      },
+      "speak": {
+        "en": "The e-Arrival Card website is offline until January sixth. Use the paper arrival card.",
+        "ja": "電子入国申告サイトは1月6日まで停止中です。紙の入国カードを使ってください。",
+        "tw": "電子入境卡網站暫停到一月六日。請填寫紙本入境卡。",
+        "cn": "电子入境卡网站暂停到一月六日。请填写纸本入境卡。",
+        "es": "La tarjeta de llegada electrónica está caída hasta el seis de enero. Use la tarjeta de papel."
+      }
+    },
+    "mappack-closures-2026-12-31": {
+      "axis": "venue",
+      "flashId": null,
+      "kind": "change",
+      "asOf": "2026-12-31T20:15:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Korea Travel Bible — Open Today (109 places, daily check)",
+          "url": "https://koreatravelbible.com/open-today/",
+          "ref": "Daily check, 105/109 confirmed, 31 Dec 2026",
+          "checkedAt": "2026-12-31T20:15:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Today, 31 Dec: 105/109 places confirmed — 99 open, 6 open with a notice, none closed; 4 checked weekly",
+        "ja": "本日12/31：105/109確認 — 営業99・告知6・休みなし（4か所は週次確認）",
+        "tw": "今日12/31：105/109已核對 — 營業99·公告6·無休息（4處每週核對）",
+        "cn": "今日12/31：105/109已核对 — 营业99·公告6·无休息（4处每周核对）",
+        "es": "Hoy, 31 dic: 105/109 lugares confirmados — 99 abiertos, 6 con aviso, ninguno cerrado; 4 semanales"
+      },
+      "summary": {
+        "en": "The daily check confirmed 105 of 109 places on Thursday 31 December 2026: 99 open, 6 open with a notice, none closed; 4 street-level anchors are checked weekly and not counted as open.",
+        "ja": "2026年12月31日（木）の毎日確認では109か所中105か所を確認：営業99、告知あり6、休みなし。残り4か所は毎週確認で営業集計に含めません。",
+        "tw": "2026年12月31日（四）的每日核對確認109處中的105處：營業99、有公告6、無休息；其餘4處每週核對，不計入營業。",
+        "cn": "2026年12月31日（四）的每日核对确认109处中的105处：营业99、有公告6、无休息；其余4处每周核对，不计入营业。",
+        "es": "La comprobación diaria confirmó 105 de 109 lugares el jueves 31 de diciembre de 2026: 99 abiertos, 6 con aviso, ninguno cerrado; 4 puntos se comprueban cada semana y no cuentan como abiertos."
+      },
+      "glance": {
+        "en": "Today: 99 open, 6 notice, none closed (105/109 checked)",
+        "ja": "今日：営業99・告知6・休みなし（105/109確認）",
+        "tw": "今日：營業99·公告6·無休息（105/109核對）",
+        "cn": "今日：营业99·公告6·无休息（105/109核对）",
+        "es": "Hoy: 99 abiertos, 6 con aviso, ninguno cerrado (105/109)"
+      },
+      "speak": {
+        "en": "Today one hundred five of one hundred nine places checked. Ninety-nine open, none closed.",
+        "ja": "今日は109か所中105か所を確認しました。営業99、休みなしです。",
+        "tw": "今天核對了一百零九處中的一百零五處。九十九處營業，沒有休息。",
+        "cn": "今天核对了一百零九处中的一百零五处。九十九处营业，没有休息。",
+        "es": "Hoy se comprobaron ciento cinco de ciento nueve lugares. Noventa y nueve abiertos, ninguno cerrado."
+      }
+    },
+    "seoul-plaza-ice-rink-2026-12-18": {
+      "axis": "event",
+      "flashId": null,
+      "kind": "change",
+      "asOf": "2026-12-18T10:00:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Seoul Metropolitan Government — Seoul Plaza ice rink notice",
+          "url": "https://winterfestival.co.kr/en",
+          "ref": "Seoul Plaza ice rink, 18 Dec 2026 – 9 Feb 2027, ₩1,000",
+          "checkedAt": "2026-12-31T20:15:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Seoul Plaza ice rink open daily to 9 Feb 2027 — ₩1,000 with skates and helmet",
+        "ja": "ソウル広場スケートリンク営業中：2/9まで・₩1,000（スケート靴とヘルメット込み）",
+        "tw": "首爾廣場溜冰場開放中：到2/9・₩1,000（含冰鞋與頭盔）",
+        "cn": "首尔广场溜冰场开放中：到2/9·₩1,000（含冰鞋和头盔）",
+        "es": "Pista de hielo de Seoul Plaza abierta hasta el 9 feb 2027 — ₩1.000 con patines y casco"
+      },
+      "summary": {
+        "en": "The Seoul Plaza ice rink opened on 18 December 2026 and runs to 9 February 2027; admission is ₩1,000, skates and helmet included.",
+        "ja": "ソウル広場のスケートリンクは2026年12月18日から2027年2月9日まで営業中。料金は₩1,000で、スケート靴とヘルメットが含まれます。",
+        "tw": "首爾廣場溜冰場自2026年12月18日開放到2027年2月9日，費用₩1,000，含冰鞋與頭盔。",
+        "cn": "首尔广场溜冰场自2026年12月18日开放到2027年2月9日，费用₩1,000，含冰鞋和头盔。",
+        "es": "La pista de hielo de Seoul Plaza abrió el 18 de diciembre de 2026 y funciona hasta el 9 de febrero de 2027; la entrada cuesta ₩1.000 con patines y casco incluidos."
+      },
+      "glance": {
+        "en": "Seoul Plaza ice rink open · ₩1,000 · to 9 Feb",
+        "ja": "ソウル広場スケート営業中・₩1,000・2/9まで",
+        "tw": "首爾廣場溜冰場開放中・₩1,000・到2/9",
+        "cn": "首尔广场溜冰场开放中·₩1,000·到2/9",
+        "es": "Pista de Seoul Plaza abierta · ₩1.000 · hasta el 9 feb"
+      },
+      "speak": {
+        "en": "The Seoul Plaza ice rink is open until February ninth. Admission is one thousand won.",
+        "ja": "ソウル広場のスケートリンクは2月9日までです。料金は千ウォンです。",
+        "tw": "首爾廣場溜冰場開放到二月九日。費用是一千韓元。",
+        "cn": "首尔广场溜冰场开放到二月九日。费用是一千韩元。",
+        "es": "La pista de hielo de Seoul Plaza está abierta hasta el nueve de febrero. Cuesta mil wones."
+      }
+    },
+    "jeju-airport-precancel-2026-12-31": {
+      "axis": "transport",
+      "flashId": "2026-12-31-jeju-airport-recheck-2008",
+      "correctionIds": ["2026-12-31-jeju-precancel-5-international", "2026-12-31-jeju-airport-recheck-2008"],
+      "kind": "correction",
+      "asOf": "2026-12-31T20:08:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Korea Airports Corporation — Jeju Airport",
+          "url": "https://www.airport.co.kr/jeju/",
+          "ref": "Flight board, read 20:08 KST",
+          "checkedAt": "2026-12-31T20:08:00+09:00"
+        },
+        {
+          "name": "Aviation Meteorological Office (AMO)",
+          "url": "https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC",
+          "ref": "Airport strong-wind warning 21:00 31 Dec – 21:00 1 Jan",
+          "checkedAt": "2026-12-31T20:08:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Jeju Airport: airport strong-wind warning 21:00 today – 21:00 1 Jan; 9 international and 4 domestic flights cancelled today",
+        "ja": "済州空港：空港強風特報 31日21:00〜1日21:00、今日は国際線9便・国内線4便が欠航",
+        "tw": "濟州機場：機場強風特報 31日21:00〜1日21:00，今日國際線9班・國內線4班取消",
+        "cn": "济州机场：机场强风特报 31日21:00〜1日21:00，今日国际线9班·国内线4班取消",
+        "es": "Aeropuerto de Jeju: aviso aeronáutico de viento fuerte 21:00 hoy–21:00 1 ene; 9 vuelos internacionales y 4 nacionales cancelados"
+      },
+      "summary": {
+        "en": "Jeju Airport's flight board at 20:08 KST showed 9 international and 4 domestic flights cancelled, with 13 domestic departures, 10 domestic arrivals and 1 international departure delayed; an airport strong-wind warning runs 21:00 today to 21:00 1 Jan.",
+        "ja": "済州空港の運航ボード（20:08 KST）では今日、国際線9便・国内線4便が欠航し、国内線出発13便・到着10便・国際線1便が遅延。空港強風特報は31日21:00〜1日21:00です。",
+        "tw": "濟州機場運航看板（20:08 KST）顯示今日國際線9班、國內線4班取消，國內線13班出發、10班抵達及國際線1班延誤；機場強風特報為31日21:00〜1日21:00。",
+        "cn": "济州机场运航看板（20:08 KST）显示今日国际线9班、国内线4班取消，国内线13班出发、10班抵达及国际线1班延误；机场强风特报为31日21:00〜1日21:00。",
+        "es": "El panel de vuelos de Jeju (20:08 KST) mostraba 9 vuelos internacionales y 4 nacionales cancelados, con 13 salidas nacionales, 10 llegadas nacionales y 1 salida internacional retrasadas; el aviso aeronáutico de viento fuerte va de 21:00 hoy a 21:00 del 1 ene."
+      },
+      "glance": {
+        "en": "Jeju Airport: 13 flights cancelled; wind warning 21:00",
+        "ja": "済州空港：13便欠航、強風特報 21:00から",
+        "tw": "濟州機場：13班取消，強風特報 21:00起",
+        "cn": "济州机场：13班取消，强风特报 21:00起",
+        "es": "Jeju: 13 vuelos cancelados; viento fuerte desde 21:00"
+      },
+      "speak": {
+        "en": "Jeju Airport cancelled thirteen flights today. Strong wind warning from nine tonight.",
+        "ja": "済州空港は今日13便が欠航しました。夜9時から空港強風特報です。",
+        "tw": "濟州機場今天取消了十三個航班。晚上九點起有強風特報。",
+        "cn": "济州机场今天取消了十三个航班。晚上九点起有强风特报。",
+        "es": "El aeropuerto de Jeju canceló trece vuelos hoy. Aviso de viento fuerte desde las nueve."
+      }
+    },
+    "seoul-light-gwanghwamun": {
+      "axis": "event",
+      "flashId": null,
+      "kind": "change",
+      "asOf": "2026-12-10T16:44:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Seoul Metropolitan Government — Seoul Winter Festival",
+          "url": "https://winterfestival.co.kr/en",
+          "ref": "Seoul Light Gwanghwamun, 11 Dec 2026 – 10 Jan 2027, 18:00–23:00",
+          "checkedAt": "2026-12-31T20:15:00+09:00"
+        },
+        {
+          "name": "Seoul Metropolitan Government — media hub",
+          "url": "https://mediahub.seoul.go.kr/archives/2020319",
+          "ref": "Seoul Light Gwanghwamun announcement (10 Dec 2026 16:44 KST)",
+          "checkedAt": "2026-12-31T20:15:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Seoul Light Gwanghwamun: lights nightly 18:00–23:00 to 10 Jan 2027; media facade only to 3 Jan",
+        "ja": "光化門ライト：1/10まで毎夜18:00〜23:00、メディアファサードは1/3まで",
+        "tw": "光化門燈光：至1/10每晚18:00〜23:00，媒體立面秀只到1/3",
+        "cn": "光化门灯光：至1/10每晚18:00〜23:00，媒体立面秀只到1/3",
+        "es": "Luces de Gwanghwamun: cada noche 18:00–23:00 hasta el 10 ene 2027; la fachada de medios solo hasta el 3 ene"
+      },
+      "summary": {
+        "en": "Seoul Light Gwanghwamun runs nightly 18:00–23:00 from 11 December 2026 to 10 January 2027, with the media facade every 30 minutes from 18:00 (last show 22:30, only to 3 January); Gwanghwamun Market is 17:30–22:00.",
+        "ja": "ソウルライト光化門は2026年12月11日〜2027年1月10日、毎夜18:00〜23:00。メディアファサードは18:00から30分ごと（最終22:30、1月3日まで）。光化門マーケットは17:30〜22:00です。",
+        "tw": "首爾光化門燈光自2026年12月11日至2027年1月10日每晚18:00〜23:00；媒體立面每30分鐘一場（最後22:30，僅到1月3日）；光化門市集17:30〜22:00。",
+        "cn": "首尔光化门灯光自2026年12月11日至2027年1月10日每晚18:00〜23:00；媒体立面每30分钟一场（最后22:30，仅到1月3日）；光化门市集17:30〜22:00。",
+        "es": "Seoul Light Gwanghwamun funciona cada noche de 18:00 a 23:00 del 11 dic 2026 al 10 ene 2027; la fachada de medios tiene pases cada 30 minutos desde las 18:00 (último 22:30, solo hasta el 3 ene) y Gwanghwamun Market abre 17:30–22:00."
+      },
+      "glance": {
+        "en": "Gwanghwamun lights nightly 18:00–23:00 to 10 Jan",
+        "ja": "光化門ライト毎夜18:00〜23:00・1/10まで",
+        "tw": "光化門燈光每晚18:00〜23:00・到1/10",
+        "cn": "光化门灯光每晚18:00〜23:00·到1/10",
+        "es": "Luces de Gwanghwamun cada noche 18:00–23:00 hasta 10 ene"
+      },
+      "speak": {
+        "en": "Gwanghwamun lights run every night six to eleven, until January tenth.",
+        "ja": "光化門のライトは毎晩6時から11時まで。1月10日までです。",
+        "tw": "光化門的燈光每晚六點到十一點。到一月十日為止。",
+        "cn": "光化门的灯光每晚六点到十一点。到一月十日为止。",
+        "es": "Las luces de Gwanghwamun son cada noche de seis a once, hasta el diez de enero."
+      }
+    },
+    "airport-app-taxi-30-off-2026-12-31": {
+      "axis": "transport",
+      "flashId": null,
+      "kind": "change",
+      "asOf": "2026-11-05T00:00:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": "The promotion may end early once the coupons run out; the code is printed only on the sign at the pickup stand.",
+      "sources": [
+        {
+          "name": "Korea Tourism Organization (KTO) — VISITKOREA Deals & Offers",
+          "url": "https://english.visitkorea.or.kr/svc/sub/subdeals.do?menuSn=1064",
+          "ref": "Get 30% Off App-Booked Taxi Rides from the Airport, 5 Nov – 31 Dec 2026",
+          "checkedAt": "2026-12-31T20:15:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Airport taxi 30% off until 31 Dec: book on k.ride or GoHanpass, promo code on the sign at the pickup stand",
+        "ja": "空港タクシー30%引き 12/31まで — k.rideまたはGoHanpass、乗り場の看板のコードが必要",
+        "tw": "機場計程車30%折扣到12/31 — k.ride或GoHanpass，乘車處看板有優惠碼",
+        "cn": "机场出租车30%折扣到12/31 — k.ride或GoHanpass，乘车处看板有优惠码",
+        "es": "Taxi del aeropuerto 30% de descuento hasta el 31 dic — k.ride o GoHanpass, código en el cartel de la parada"
+      },
+      "summary": {
+        "en": "KTO's 30% taxi coupon for rides booked in k.ride or GoHanpass from seven airports runs 5 November to 31 December 2026; the code is printed on the sign at the Ride App Pickup stand and can end early when coupons run out.",
+        "ja": "韓国観光公社の空港タクシー30%クーポンは2026年11月5日〜12月31日、k.rideかGoHanpassで予約した空港からのタクシーが対象。コードは乗り場の看板にあり、クーポンがなくなれば早期終了します。",
+        "tw": "韓國觀光公社機場計程車30%優惠券為2026年11月5日至12月31日，適用k.ride或GoHanpass叫車；代碼印在Ride App Pickup乘車處的看板，優惠券用完可能提前結束。",
+        "cn": "韩国观光公社机场出租车30%优惠券为2026年11月5日至12月31日，适用于k.ride或GoHanpass叫车；代码印在Ride App Pickup乘车处的看板，优惠券用完可能提前结束。",
+        "es": "El cupón del 30% de la KTO para taxis pedidos con k.ride o GoHanpass desde siete aeropuertos va del 5 nov al 31 dic 2026; el código está en el cartel de la parada Ride App Pickup y puede terminar antes si se agotan."
+      },
+      "glance": {
+        "en": "Airport taxi 30% off to 31 Dec — k.ride / GoHanpass",
+        "ja": "空港タクシー30%引き・12/31まで（k.ride等）",
+        "tw": "機場計程車30%折扣到12/31（k.ride等）",
+        "cn": "机场出租车30%折扣到12/31（k.ride等）",
+        "es": "Taxi del aeropuerto 30% menos hasta 31 dic — k.ride"
+      },
+      "speak": {
+        "en": "Airport taxi thirty percent off today, the last day. Use k.ride or GoHanpass.",
+        "ja": "空港タクシーは今日まで3割引きです。k.rideかGoHanpassで予約してください。",
+        "tw": "機場計程車今天最後一天打七折。用k.ride或GoHanpass叫車。",
+        "cn": "机场出租车今天最后一天七折。用k.ride或GoHanpass叫车。",
+        "es": "Taxi del aeropuerto treinta por ciento menos hoy, último día. Use k.ride o GoHanpass."
+      }
+    },
+    "seoul-year-end-late-night": {
+      "axis": "transport",
+      "flashId": null,
+      "kind": "change",
+      "asOf": "2026-12-10T16:08:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Seoul Metropolitan Government — media hub",
+          "url": "https://mediahub.seoul.go.kr/archives/2020321",
+          "ref": "Year-end late-night transport plan (10 Dec 2026 16:08 KST)",
+          "checkedAt": "2026-12-31T20:15:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Year-end Seoul: 1,000 extra taxis; 87 city bus routes to 01:00 and owl buses 140–168 a night through 31 Dec",
+        "ja": "年末のソウル：タクシー1,000台増車、市内バス87路線は01:00まで・夜間バス140〜168本（12/31まで）",
+        "tw": "歲末首爾：增派1,000輛計程車，87條市區公車延至01:00、夜間公車每晚140–168班（到12/31）",
+        "cn": "岁末首尔：增派1,000辆出租车，87条市区公交延至01:00、夜间公交每晚140–168班（到12/31）",
+        "es": "Fin de año en Seúl: 1.000 taxis más; 87 rutas de bus hasta la 01:00 y buses nocturnos 140–168 por noche hasta el 31 dic"
+      },
+      "summary": {
+        "en": "Seoul adds 1,000 taxis and extends 87 city bus routes to a 01:00 last bus (17–31 Dec, not Sundays or holidays) with 140–168 owl buses a night; temporary taxi stands run 23:30–01:00 at Seoul Station, Yongsan, Gangnam and Suseo on 17, 18 and 24 Dec.",
+        "ja": "ソウル市はタクシー1,000台を増やし、市内バス87路線の終発を01:00に延長（12月17〜31日、日曜・祝日を除く）、深夜バスは一夜140〜168本運行します。",
+        "tw": "首爾增派1,000輛計程車，並將87條市區公車末班延至01:00（12月17–31日，週日及公眾假期除外），夜間公車每晚140–168班。",
+        "cn": "首尔增派1,000辆出租车，并将87条市区公交末班延至01:00（12月17–31日，周日及公众假期除外），夜间公交每晚140–168班。",
+        "es": "Seúl suma 1.000 taxis y alarga 87 rutas de bus urbano hasta la última a la 01:00 (17–31 dic, sin domingos ni festivos), con 140–168 buses nocturnos por noche; las paradas de taxi temporales funcionan 23:30–01:00 en Seúl, Yongsan, Gangnam y Suseo los días 17, 18 y 24 de dic."
+      },
+      "glance": {
+        "en": "Late-night buses and 1,000 extra taxis to year-end",
+        "ja": "年末はバス・タクシー延長（市内バス01:00まで）",
+        "tw": "歲末公車、計程車延長（市區公車到01:00）",
+        "cn": "岁末公交、出租车延长（市区公交到01:00）",
+        "es": "Buses y 1.000 taxis extra hasta fin de año"
+      },
+      "speak": {
+        "en": "Late night buses run to one A.M. and a thousand extra taxis are on the street this week.",
+        "ja": "年末は市内バスが半夜1時まで走ります。タクシーも1,000台増えました。",
+        "tw": "歲末年終市區公車開到半夜一點。計程車也增加了千輛。",
+        "cn": "岁末年关市区公交开到半夜一点。出租车也增加了千辆。",
+        "es": "Los buses nocturnos circulan hasta la una y hay mil taxis extra esta semana."
+      }
+    },
+    "seoul-winter-festival": {
+      "axis": "event",
+      "flashId": null,
+      "kind": "change",
+      "asOf": "2026-12-12T00:00:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Seoul Metropolitan Government — Seoul Winter Festival",
+          "url": "https://winterfestival.co.kr/en",
+          "ref": "2026 Seoul Winter Festival, 11 Dec 2026 – 31 Jan 2027, seven venues",
+          "checkedAt": "2026-12-31T20:15:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Seoul Winter Festival 2026–27: seven venues, 11 Dec–31 Jan, lights 18:00–23:00",
+        "ja": "ソウルウィンターフェスティバル 2026–27：7会場、12/11〜1/31、ライトは18:00〜23:00",
+        "tw": "首爾冬季慶典 2026–27：7個會場、12/11〜1/31，燈光18:00〜23:00",
+        "cn": "首尔冬季庆典 2026–27：7个会场、12/11〜1/31，灯光18:00〜23:00",
+        "es": "Festival de Invierno de Seúl 2026–27: siete sedes, 11 dic–31 ene, luces 18:00–23:00"
+      },
+      "summary": {
+        "en": "The 2026 Seoul Winter Festival runs 11 December 2026 – 31 January 2027 at seven venues — Gwanghwamun, DDP, Seoul Plaza, SEOULCon and the Bosingak bell — with lights 18:00–23:00 and DDP 18:00–22:00.",
+        "ja": "2026ソウルウィンターフェスティバルは2026年12月11日〜2027年1月31日、7会場（光化門、DDP、ソウル広場、SEOULCon、普信閣など）で開催。ライトは18:00〜23:00、DDPは18:00〜22:00です。",
+        "tw": "2026首爾冬季慶典於2026年12月11日至2027年1月31日在7個會場（光化門、DDP、首爾廣場、SEOULCon、普信閣等）舉行，燈光18:00〜23:00、DDP 18:00〜22:00。",
+        "cn": "2026首尔冬季庆典于2026年12月11日至2027年1月31日在7个会场（光化门、DDP、首尔广场、SEOULCON、普信阁等）举行，灯光18:00〜23:00、DDP 18:00〜22:00。",
+        "es": "El Festival de Invierno de Seúl 2026 va del 11 dic 2026 al 31 ene 2027 en siete sedes — Gwanghwamun, DDP, Seoul Plaza, SEOULCon y la campana de Bosingak — con luces de 18:00 a 23:00 y DDP de 18:00 a 22:00."
+      },
+      "glance": {
+        "en": "Seoul Winter Festival: 7 venues, lights 18:00–23:00",
+        "ja": "ウィンターフェス開催・7会場・ライト18:00〜23:00",
+        "tw": "首爾冬季慶典・7會場・燈光18:00〜23:00",
+        "cn": "首尔冬季庆典·7会场·灯光18:00〜23:00",
+        "es": "Festival de Invierno: 7 sedes, luces 18:00–23:00"
+      },
+      "speak": {
+        "en": "The Seoul Winter Festival is on at seven places until the end of January. Lights from six.",
+        "ja": "ソウルウィンターフェスティバルは1月末まで7会場で開催中。6時から点灯です。",
+        "tw": "首爾冬季慶典到一月底為止，有七個會場。六點開始點燈。",
+        "cn": "首尔冬季庆典到一月底为止，有七个会场。六点开始亮灯。",
+        "es": "El Festival de Invierno de Seúl sigue en siete sedes hasta finales de enero. Luces desde las seis."
+      }
+    },
+    "seoulmetro-protest-2026-12-31": {
+      "axis": "transport",
+      "flashId": "2026-12-31-seoulmetro-hyehwa-protest",
+      "kind": "change",
+      "asOf": "2026-12-31T11:05:00+09:00",
+      "verification": "confirmed",
+      "verificationNote": null,
+      "sources": [
+        {
+          "name": "Seoul Metro",
+          "url": "https://www.seoulmetro.co.kr/kr/board.do?menuIdx=546",
+          "ref": "Notices 2222236 and 2222237",
+          "checkedAt": "2026-12-31T11:05:00+09:00"
+        }
+      ],
+      "title": {
+        "en": "Seoul Metro: protest at Hyehwa (Line 4) tonight 23:30 — trains may be delayed or pass without stopping; also 4 Jan",
+        "ja": "ソウル交通公社：今夜23:30 4号線恵化駅で集会 — 遅延・無停車の可能性、1/4も",
+        "tw": "首爾交通公社：今晚23:30 4號線惠化站集會 — 可能延誤或不停靠，1/4也有",
+        "cn": "首尔交通公社：今晚23:30 4号线惠化站集会 — 可能延误或不停靠，1/4也有",
+        "es": "Metro de Seúl: concentración en Hyehwa (línea 4) hoy 23:30 — trenes con retrasos o sin parada; también el 4 ene"
+      },
+      "summary": {
+        "en": "Seoul Metro notices 2222236 and 2222237 warn of a protest at Hyehwa station (Line 4) from 23:30 tonight, with trains delayed or passing without stopping, and further protests on 4 January at 08:00 Seoul Station (Line 4) and 14:00 City Hall (Line 2).",
+        "ja": "ソウル交通公社の告知2222236・2222237によると、今夜23:30から4号線恵化駅で集会が予想され、列車の遅延や通過の可能性があります。1月4日08:00ソウル駅（4号線）、14:00市庁駅（2号線）にも集会の予告があります。",
+        "tw": "首爾交通公社公告2222236、2222237指出，今晚23:30起4號線惠化站可能有集會，列車可能延誤或不停靠；1月4日08:00首爾站（4號線）、14:00市廳站（2號線）也有集會預告。",
+        "cn": "首尔交通公社公告2222236、2222237指出，今晚23:30起4号线惠化站可能有集会，列车可能延误或不停靠；1月4日08:00首尔站（4号线）、14:00市厅站（2号线）也有集会预告。",
+        "es": "Los avisos 2222236 y 2222237 de Seoul Metro anuncian una concentración en la estación Hyehwa (línea 4) desde las 23:30 de hoy, con trenes retrasados o sin parada, y más concentraciones el 4 de enero a las 08:00 en Seúl (línea 4) y a las 14:00 en City Hall (línea 2)."
+      },
+      "glance": {
+        "en": "Hyehwa (Line 4) protest 23:30 tonight — trains may skip",
+        "ja": "今夜23:30 恵化駅で集会 — 4号線は通過の可能性",
+        "tw": "今晚23:30 惠化站集會 — 4號線可能不停靠",
+        "cn": "今晚23:30 惠化站集会 — 4号线可能不停靠",
+        "es": "Hyehwa (línea 4) 23:30 hoy — trenes sin parada"
+      },
+      "speak": {
+        "en": "Protest at Hyehwa station tonight at eleven thirty. Line four trains may not stop.",
+        "ja": "今夜11時半、恵化駅で集会です。4号線は通過する場合があります。",
+        "tw": "今晚十一點半惠化站有集會。四號線列車可能不停靠。",
+        "cn": "今晚十一点半惠化站有集会。四号线列车可能不停靠。",
+        "es": "Concentración en Hyehwa esta noche a las once y media. La línea cuatro puede no parar."
+      }
+    }
+  }
+}

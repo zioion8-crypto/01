@@ -5172,6 +5172,10 @@ def build_page(lang):
     b.append(f'  <p>{esc(fill(p["sub"]))}</p>')
     b.append('</div></header>')
     b.append('<main class="wrap">')
+    # 2026-12-31 (지하 로이터와이어 S0): permanent per-event anchors so /wire/ items can
+    # link to /<lang>/alerts/#{eventId}. Invisible, no text, one span per live alert.
+    for _al in _sr_active:
+        b.append(f'  <span id="{esc(_al["id"])}"></span>')
     _cl_href, _cl_text = CL_LINK[lang]
     b.append(f'  <p class="cl-link"><a href="{_cl_href}">{esc(_cl_text)}</a></p>')
     if lang != 'cn':
@@ -5360,9 +5364,11 @@ def build_page(lang):
 
     _shows_pill = ('<a href="/shows/#getting-home">Going to a show tonight? Venues &amp; last trains</a>'
                    if lang == 'en' else '')  # 지하 L3 (2026-12-31)
+    _help_pill = ('<a href="/en/help/">Feeling unwell tonight? Night pharmacies &amp; 119 / 112</a>'
+                  if lang == 'en' else '')  # /help/ 내부링크 (2026-12-31)
     b.append(f'<div class="more"><a href="{L(lang, "home")}">Korea Travel Bible</a>'
              f'<a href="{L(lang, "nearby")}">109 verified places</a>'
-             + _shows_pill +
+             + _shows_pill + _help_pill +
              f'<a href="{BASE}/alerts/feed.xml">RSS</a></div>')
     b.append('<footer>')
     b.append(f'  <span class="stamp">{STAMP_DATE} {STAMP_TIME} KST</span>')
@@ -5474,18 +5480,94 @@ def feed_description(day):
     return ' '.join(parts) or PAGES['en']['desc']
 
 
+def _live_alerts_for_feed(day):
+    """Live rows of hub/data/today-alerts.json on `day`, in priority order."""
+    try:
+        with open(DATA, encoding='utf-8') as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return []
+    live = []
+    for a in data.get('alerts') or []:
+        if a.get('id') == 'checked':
+            continue
+        if a.get('from') and a['from'] > day:
+            continue
+        if a.get('to') and a['to'] < day:
+            continue
+        live.append(a)
+    live.sort(key=lambda a: (a.get('priority', 99), a.get('id') or ''))
+    return live
+
+
+def _wire_en_by_event():
+    """English wire headline and publish time per eventId (scripts/build_wire.py)."""
+    path = os.path.join(ROOT, 'wire', 'en.json')
+    try:
+        with open(path, encoding='utf-8') as f:
+            doc = json.load(f)
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for it in doc.get('items') or []:
+        eid = (it.get('_wire') or {}).get('eventId')
+        if eid:
+            out[eid] = {'title': it.get('title') or '', 'published': it.get('date_published') or ''}
+    return out
+
+
+def _rfc822_of(iso_s, fallback):
+    from datetime import datetime as _dt
+    from email.utils import format_datetime as _fd
+    try:
+        return _fd(_dt.fromisoformat(iso_s))
+    except Exception:
+        return fallback
+
+
 def build_feed(rss_date, day):
-    title = _feed_esc(PAGES['en']['title'])
-    desc = _feed_esc(feed_description(day))
-    return (FEED_HEAD + '  <lastBuildDate>%s</lastBuildDate>\n' % rss_date +
-            '  <item>\n'
-            '    <title>%s</title>\n' % title +
-            '    <link>https://koreatravelbible.com/en/alerts/</link>\n'
-            '    <guid isPermaLink="true">https://koreatravelbible.com/en/alerts/</guid>\n' +
-            '    <pubDate>%s</pubDate>\n' % rss_date +
-            '    <category>seoul</category>\n'
-            '    <description>%s</description>\n' % desc +
-            '  </item>\n</channel>\n</rss>\n')
+    """2026-12-31 (지하 1393행): one <item> per live alert, each with its own guid.
+
+    Until today the feed was one <item> whose guid was the page URL
+    (https://koreatravelbible.com/en/alerts/), so a feed reader never saw a new post
+    and one description glued all the day's alerts together. Now every live alert on
+    `day` is its own item: the permanent event anchor #eventId as the link and a tag
+    URI (isPermaLink="false") as the guid. The title is the wire's one-line headline
+    when /wire/en.json has the event, else the alert's own brief clipped to 140.
+    """
+    wire = _wire_en_by_event()
+    items = []
+    for a in _live_alerts_for_feed(day):
+        aid = a.get('id') or ''
+        t = ((a.get('text') or {}).get('en') or '').strip()
+        if not t:
+            continue
+        if not t.endswith(('.', '!', '?')):
+            t += '.'
+        wt = wire.get(aid) or {}
+        title = wt.get('title') or ((a.get('brief') or {}).get('en') or aid)
+        if len(title) > 140:
+            title = title[:139].rstrip() + '…'
+        pub = _rfc822_of(wt.get('published') or '', rss_date)
+        items.append('  <item>\n'
+                     '    <title>%s</title>\n' % _feed_esc(title) +
+                     '    <link>https://koreatravelbible.com/en/alerts/#%s</link>\n' % _feed_esc(aid) +
+                     '    <guid isPermaLink="false">tag:koreatravelbible.com,%s:alerts/%s/feed</guid>\n' % (str(day)[:4], aid) +
+                     '    <pubDate>%s</pubDate>\n' % pub +
+                     '    <category>seoul</category>\n'
+                     '    <description>%s</description>\n' % _feed_esc(t) +
+                     '  </item>\n')
+    if not items:
+        items.append('  <item>\n'
+                     '    <title>%s</title>\n' % _feed_esc(PAGES['en']['title']) +
+                     '    <link>https://koreatravelbible.com/en/alerts/</link>\n'
+                     '    <guid isPermaLink="false">tag:koreatravelbible.com,%s:alerts/issue/%s/feed</guid>\n' % (str(day)[:4], day) +
+                     '    <pubDate>%s</pubDate>\n' % rss_date +
+                     '    <category>seoul</category>\n'
+                     '    <description>%s</description>\n' % _feed_esc(feed_description(day)) +
+                     '  </item>\n')
+    return FEED_HEAD + '  <lastBuildDate>%s</lastBuildDate>\n' % rss_date + ''.join(items) + '</channel>\n</rss>\n'
+
 
 SITEMAP_BLOCK = """  <url>
     <loc>{loc}</loc>
