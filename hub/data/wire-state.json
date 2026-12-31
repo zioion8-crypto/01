@@ -263,34 +263,34 @@
   },
   "2027-01-01-jeju-airport-0400": {
    "en": {
-    "hash": "sha256:f2ffcfbdc01259a2883fedd2e758bfc1ca52cdec7f40b6fad57b7292c00eb52b",
+    "hash": "sha256:e2f89010751a3bb1cf802bdf0466738165bbc91dee630731f0a0948f8e05d9b7",
     "published": "2027-01-01T04:07:00+09:00",
-    "modified": "2027-01-01T07:13:36+09:00",
-    "rev": 2
+    "modified": "2027-01-01T07:41:30+09:00",
+    "rev": 3
    },
    "ja": {
-    "hash": "sha256:2da54406d80ad847939fdf45a4e79f421ca691c68680aee7626d8bdae1055d1b",
+    "hash": "sha256:13e71691817ac33d88e1e63a842e21af512dc8f36a341028e3dc6ca55e917957",
     "published": "2027-01-01T04:07:00+09:00",
-    "modified": "2027-01-01T07:13:36+09:00",
-    "rev": 2
+    "modified": "2027-01-01T07:41:30+09:00",
+    "rev": 3
    },
    "tw": {
-    "hash": "sha256:959096d628a757e314fc6660b93fa0cbb039b3c5078f54114aa6a355da59a718",
+    "hash": "sha256:3f12448049642d7e49a3e2dd460cd589c81409a4f5afbe6f75277d3810aceb66",
     "published": "2027-01-01T04:07:00+09:00",
-    "modified": "2027-01-01T07:13:36+09:00",
-    "rev": 2
+    "modified": "2027-01-01T07:41:30+09:00",
+    "rev": 3
    },
    "cn": {
-    "hash": "sha256:b3d6c0c1c644423d9e74a0a54516892f67c5321e037b5ff290152be3fd52c67a",
+    "hash": "sha256:d4fff1a4841a57a5b1b16730899ff653c36468b36bd33f5b998bb9797be1efd2",
     "published": "2027-01-01T04:07:00+09:00",
-    "modified": "2027-01-01T07:13:36+09:00",
-    "rev": 2
+    "modified": "2027-01-01T07:41:30+09:00",
+    "rev": 3
    },
    "es": {
-    "hash": "sha256:961d2d8cd41d2bad5ea40d2c6bb9d6c6953dfaa9fa4ae31b07ea4e7a1f01ebef",
+    "hash": "sha256:08a19ead2f8aab853940006d5cebe46883f8214984c313178cf78a281bb3ccf9",
     "published": "2027-01-01T04:07:00+09:00",
-    "modified": "2027-01-01T07:13:36+09:00",
-    "rev": 2
+    "modified": "2027-01-01T07:41:30+09:00",
+    "rev": 3
    }
   },
   "seoul-light-gwanghwamun": {

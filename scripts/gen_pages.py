@@ -36,6 +36,8 @@ import shutil
 import sys
 from collections import defaultdict
 
+import cju_cancel_card  # 제주공항(CJU) 결항 3단계 생존 카드 (2027-01-01)
+
 MIN_SPOTS = 3
 
 # The free map file every page offers (2026-12-15: TRIAL below referenced a name
@@ -2824,8 +2826,13 @@ def jeju_hub_page(lang, data):
             % (E(CITY[lang]["Jeju"]), E(DS_T[lang]["checked"].format(d=d)), E(t["h1"]),
                ds_stats(lang, n, n_solo), E(t["lead"].format(d=d)), E(KML_URL),
                E(DS_T[lang]["kml"])))
+    # 2027-01-01: Jeju Airport (CJU) cancellation — 3-step survival card at the very top
+    # of the /near/jeju/ hub, above the live alert paragraph (chairman approved). The
+    # card carries its own scoped CSS (<style>, not a script — cn stays script-free).
+    cju_card = ('<style>' + cju_cancel_card.CSS + '</style>'
+                + cju_cancel_card.render(lang, cju_cancel_card.HELP_ABS[lang]))
     return ds_shell(lang, path, title, desc, url, alts, og, ld,
-                    hero + jeju_alert_card(lang, d), "".join(feed_parts), prose,
+                    hero + cju_card + jeju_alert_card(lang, d), "".join(feed_parts), prose,
                     idx_lbl=AREACOPY[lang]["idx"])
 
 def idx_page(lang, defs, hol_defs, npages, d, n_places, data):

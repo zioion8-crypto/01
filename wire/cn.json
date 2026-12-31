@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "cn",
     "canonical": "https://cn.koreatravelbible.com/alerts/",
-    "updated": "2027-01-01T07:13:36+09:00",
+    "updated": "2027-01-01T07:41:30+09:00",
     "checked": "2027-01-01T07:14:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -57,23 +57,23 @@
     {
       "id": "tag:koreatravelbible.com,2027:wire/2027-01-01-jeju-airport-0400/cn",
       "url": "https://cn.koreatravelbible.com/alerts/#jeju-airport-2027-01-01",
-      "title": "济州机场：80班取消（国内77·国际3）·21班延误，06:00弱雪·全跑道风切",
-      "summary": "济州机场06:00 KST：弱雪0.9°C、风330°26kt（阵风43kt）、能见度2,500m、全跑道风切。KAC看板06:50 KST显示80班取消 — 国内77班（出发34·到达43；预先取消54班、今日取消23班）与国际3班（春秋航空9C）—，21班延误（国内10·国际11）。仁川06:30：310°17kt、能见度10,000m、−9.4°C，航空气象厅风切（进近·起飞方向）12月31日18:27〜1日10:00·强风12月31日19:00〜1日10:00特报生效中。金海06:00：320°15kt（阵风25kt）、能见度10,000m、−2.0°C，无特报。",
-      "content_text": "济州机场：80班取消（国内77·国际3）·21班延误，06:00弱雪·全跑道风切\n来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-01 07:14 KST 核对）https://cn.koreatravelbible.com/alerts/#jeju-airport-2027-01-01",
+      "title": "济州机场：92班取消（国内89·国际3）·23班延误，06:00弱雪·全跑道风切",
+      "summary": "济州机场06:00 KST：弱雪0.9°C、风330°26kt（阵风43kt）、能见度2,500m、全跑道风切。KAC看板07:26 KST显示92班取消 — 国内89班（出发43·到达46；预先取消54班、今日取消35班）与国际3班（春秋航空9C）—，23班延误（国内13·国际10）。仁川06:30：310°17kt、能见度10,000m、−9.4°C，航空气象厅风切（进近·起飞方向）12月31日18:27〜1日10:00·强风12月31日19:00〜1日10:00特报生效中。金海06:00：320°15kt（阵风25kt）、能见度10,000m、−2.0°C，无特报。",
+      "content_text": "济州机场：92班取消（国内89·国际3）·23班延误，06:00弱雪·全跑道风切\n来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-01 07:14 KST 核对）https://cn.koreatravelbible.com/alerts/#jeju-airport-2027-01-01",
       "date_published": "2027-01-01T04:07:00+09:00",
-      "date_modified": "2027-01-01T07:13:36+09:00",
+      "date_modified": "2027-01-01T07:41:30+09:00",
       "language": "zh-Hans-CN",
       "tags": [
         "transport"
       ],
-      "glance": "济州机场：80班取消，弱雪·风切",
-      "speak": "济州机场取消了国内七十七班和国际三班，共八十班。弱雪，全跑道风切。",
+      "glance": "济州机场：92班取消，弱雪·风切",
+      "speak": "济州机场取消了国内八十九班和国际三班，共九十二班。弱雪，全跑道风切。",
       "_wire": {
         "eventId": "jeju-airport-2027-01-01",
         "flashId": "2027-01-01-jeju-airport-0400",
         "kind": "change",
         "axis": "transport",
-        "asOf": "2027-01-01T06:50:00+09:00",
+        "asOf": "2027-01-01T07:26:00+09:00",
         "validFrom": "2027-01-01",
         "validTo": "2027-01-01",
         "status": "active",
@@ -83,8 +83,8 @@
           {
             "name": "Korea Airports Corporation — Jeju Airport",
             "url": "https://www.airport.co.kr/jeju/",
-            "ref": "Flight board, read 06:50 KST",
-            "checkedAt": "2027-01-01T06:50:00+09:00",
+            "ref": "Flight board, read 07:26 KST",
+            "checkedAt": "2027-01-01T07:26:00+09:00",
             "official": true
           },
           {
@@ -97,11 +97,11 @@
         ],
         "citation": {
           "short": "来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-01 07:14 KST 核对）https://cn.koreatravelbible.com/alerts/#jeju-airport-2027-01-01",
-          "long": "济州机场06:00 KST：弱雪0.9°C、风330°26kt（阵风43kt）、能见度2,500m、全跑道风切。KAC看板06:50 KST显示80班取消 — 国内77班（出发34·到达43；预先取消54班、今日取消23班）与国际3班（春秋航空9C）—，21班延误（国内10·国际11）。仁川06:30：310°17kt、能见度10,000m、−9.4°C，航空气象厅风切（进近·起飞方向）12月31日18:27〜1日10:00·强风12月31日19:00〜1日10:00特报生效中。金海06:00：320°15kt（阵风25kt）、能见度10,000m、−2.0°C，无特报。 官方来源：Korea Airports Corporation — Jeju Airport・Flight board, read 06:50 KST（2027-01-01 06:50 KST）。首尔攻略（Korea Travel Bible · Korea Now）于 2027-01-01 07:14 KST 核对：https://cn.koreatravelbible.com/alerts/#jeju-airport-2027-01-01"
+          "long": "济州机场06:00 KST：弱雪0.9°C、风330°26kt（阵风43kt）、能见度2,500m、全跑道风切。KAC看板07:26 KST显示92班取消 — 国内89班（出发43·到达46；预先取消54班、今日取消35班）与国际3班（春秋航空9C）—，23班延误（国内13·国际10）。仁川06:30：310°17kt、能见度10,000m、−9.4°C，航空气象厅风切（进近·起飞方向）12月31日18:27〜1日10:00·强风12月31日19:00〜1日10:00特报生效中。金海06:00：320°15kt（阵风25kt）、能见度10,000m、−2.0°C，无特报。 官方来源：Korea Airports Corporation — Jeju Airport・Flight board, read 07:26 KST（2027-01-01 07:26 KST）。首尔攻略（Korea Travel Bible · Korea Now）于 2027-01-01 07:14 KST 核对：https://cn.koreatravelbible.com/alerts/#jeju-airport-2027-01-01"
         },
         "corrections": [],
-        "rev": 2,
-        "contentHash": "sha256:b3d6c0c1c644423d9e74a0a54516892f67c5321e037b5ff290152be3fd52c67a"
+        "rev": 3,
+        "contentHash": "sha256:d4fff1a4841a57a5b1b16730899ff653c36468b36bd33f5b998bb9797be1efd2"
       }
     },
     {

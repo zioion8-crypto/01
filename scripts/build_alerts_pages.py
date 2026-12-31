@@ -400,6 +400,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 
 import seori_stamp  # 서리 확인 도장 (Seori & World stage 1, 2026-12-31)
+import cju_cancel_card  # 제주공항(CJU) 결항 3단계 생존 카드 (2027-01-01)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
@@ -2867,9 +2868,9 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                 'strong-wind warning for Jeju City north (01:40) plus Seogwipo mid-mountain·Jeju City '
                 'west·east·Seogwipo west (22:00); strong-wind advisory for the rest. Jeju Airport at 06:00: '
                 'light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all '
-                'runways (METAR RKPC 312100Z, SPECIAL). KAC board 06:50 KST: 80 flights cancelled — 77 '
-                'domestic (34 departures, 43 arrivals; codeshares counted once) and 3 international (Spring '
-                'Airlines 9C), with 21 more marked delayed — check the airline before heading out.'],
+                'runways (METAR RKPC 312100Z, SPECIAL). KAC board 07:26 KST: 92 flights cancelled — 89 '
+                'domestic (43 departures, 46 arrivals; codeshares counted once) and 3 international (Spring '
+                'Airlines 9C), with 23 more marked delayed — check the airline before heading out.'],
                ['Where to check',
                 'The palace rule (royal.khs.go.kr), the Kakao place panel, the Jeju closure ledger, KMA '
                 "special reports (weather.go.kr), the airport weather at amo.go.kr and Jeju Airport's "
@@ -2917,8 +2918,8 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                  'north (01:40) and Seogwipo mid-mountain·Jeju City west·east·Seogwipo west (22:00); '
                  'strong-wind advisory for the rest (20:00); heavy-snow advisory Jeju highlands (12-359). '
                  'Jeju Airport 06:00: light snow showers 0.9 °C, 330° 26 kt gust 43 kt, visibility 2,500 m, '
-                 'wind shear all runways (METAR RKPC 312100Z); KAC board 06:50 KST: 80 flights cancelled (77 '
-                 'domestic, 3 international Spring Airlines 9C), 21 delayed. Incheon 06:30: 310° 17 kt, '
+                 'wind shear all runways (METAR RKPC 312100Z); KAC board 07:26 KST: 92 flights cancelled (89 '
+                 'domestic, 3 international Spring Airlines 9C), 23 delayed. Incheon 06:30: 310° 17 kt, '
                  'visibility 10,000 m, −9.4 °C (METAR RKSI 312130Z); AMO airport advisories: wind shear '
                  '(approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 '
                  'Jan. Busan: strong-wind advisory from 01:00 (lift 2 Jan dawn 03:00–06:00; 12-363); '
@@ -3016,8 +3017,8 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                ['本日の釜山・済州',
                 'チャガルチ市場は営業（次の休みは1月5日）。太宗台05:00〜24:00、周回バス運行（木〜日）。済州：城山日出峰06:00〜18:00（入場券販売17:00まで、第1月曜の1月4日休）——第34回城山日出祭は本日最終日：08:00トックク配布中止、06:10日の出登山中止（12月31日15:58 '
                 'KST告知、05:00〜06:00登山券配布なし）。万丈窟09:00〜17:00（第1水曜の1月6日休）、チャメグクス09:00〜18:00、デルモンド06:00〜24:00。済州の天気：03:30から済州市中山間・西帰浦市中山間大雪注意報（01-9）、済州市北部強風警報（01:40）と西帰浦市中山間・済州市西部・東部・西帰浦市西部強風警報（22:00）、その他は強風注意報。済州空港06:00：弱い雪、0.9℃、風330°26kt（瞬間43kt）、視程2,500m、全滑走路ウィンドシアー（METAR '
-                'RKPC 312100Z、SPECIAL）。KACボード06:50 KST：80便が欠航 — '
-                '国内77便（出発34・到着43、コードシェア重複除く）・国際3便（春秋航空9C）、ほかに21便が遅延表示 — 出発前に航空会社へ確認を。'],
+                'RKPC 312100Z、SPECIAL）。KACボード07:26 KST：92便が欠航 — '
+                '国内89便（出発43・到着46、コードシェア重複除く）・国際3便（春秋航空9C）、ほかに23便が遅延表示 — 出発前に航空会社へ確認を。'],
                ['確認先',
                 '宮殿の規定（royal.khs.go.kr）、カカオプレイスパネル、済州休業台帳、気象庁特報（weather.go.kr）、空港気象（amo.go.kr）、済州空港の運航（airport.co.kr/jeju）— '
                 '各項目にページ下部の出典リンクがあります。']],
@@ -3033,8 +3034,8 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                  '今夜：ソウルライト光化門18:00〜23:00、ソウル広場スケートリンク21:30まで、光化門マーケット17:30〜22:00。明日1月2日（土）：休みゼロ、晴れ−4/−10℃、済州強風警報は2日夜解除予想、釜山強風注意報は2日未明解除予想。'],
                 ['済州・釜山',
                  '済州：03:30から済州市・西帰浦市中山間大雪注意報（01-9）、06:40羅州（01-16）、05:10群山玉島面・咸平・霊光（01-13）、済州市北部強風警報（01:40）と西帰浦市中山間・済州市西部・東部・西帰浦市西部強風警報（22:00）、残りは強風注意報（20:00）、済州山間大雪注意報（12-359）。済州空港06:00：弱い雪0.9℃、330°26kt（瞬間43kt）、視程2,500m、全滑走路ウィンドシアー（METAR '
-                 'RKPC 312100Z）、KACボード06:50 '
-                 'KST：80便欠航（国内77・国際3、春秋航空9C）、21便遅延。仁川06:30：310°17kt、視程10,000m、−9.4℃（METAR RKSI '
+                 'RKPC 312100Z）、KACボード07:26 '
+                 'KST：92便欠航（国内89・国際3、春秋航空9C）、23便遅延。仁川06:30：310°17kt、視程10,000m、−9.4℃（METAR RKSI '
                  '312130Z）、航空気象庁の空港特報：ウィンドシアー（進入・離陸方向）12月31日18:27〜1日10:00、強風 '
                  '12月31日19:00〜1日10:00。釜山：01:00から強風注意報（2日未明解除予想、12-363）、太宗台周回バス運行、チャガルチ市場営業。']],
         'faq': [['チャメグクスは今日開いていますか？',
@@ -3110,8 +3111,8 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                 '札嘎其市場營業（下次休1月5日）。太宗台05:00〜24:00，循環巴士運行（木〜日）。濟州：城山日出峰06:00〜18:00（售票至17:00；第1週一1月4日休）——第34屆城山日出祭今天最後一天：08:00年糕湯分享取消、06:10迎日出登山取消（12月31日15:58 '
                 'KST公告，05:00〜06:00登山券領取不舉行）；萬丈窟09:00〜17:00（第1週三1月6日休）；姊妹麵條09:00〜18:00；Del Mondo '
                 '06:00〜24:00。濟州天氣：03:30濟州市中山間·西歸浦市中山間大雪注意報（01-9）；濟州市北部強風警報（01:40）與西歸浦市中山間·濟州市西部·東部·西歸浦市西部強風警報（22:00）；其餘強風注意報。濟州機場06:00：弱雪、0.9°C、風330°26kt（陣風43kt）、能見度2,500m、全跑道風切（METAR '
-                'RKPC 312100Z，SPECIAL）。KAC 06:50 KST：80班取消 — '
-                '國內77班（出發34·到達43，代碼共享不重複計）·國際3班（春秋航空9C），另有21班標示延誤 — 出發前請向航空公司確認。'],
+                'RKPC 312100Z，SPECIAL）。KAC 07:26 KST：92班取消 — '
+                '國內89班（出發43·到達46，代碼共享不重複計）·國際3班（春秋航空9C），另有23班標示延誤 — 出發前請向航空公司確認。'],
                ['確認來源',
                 '宮殿規定（royal.khs.go.kr）、Kakao地點面板、濟州休業台帳、氣象廳特報（weather.go.kr）、機場氣象（amo.go.kr）、濟州機場運航（airport.co.kr/jeju）— '
                 '各列在頁尾附來源連結。']],
@@ -3131,8 +3132,8 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                  'Light光化門18:00〜23:00、首爾廣場滑冰場至21:30、光化門市集17:30〜22:00。明日1月2日（六）：無休息、晴−4/−10°C；濟州強風警報2日夜21:00〜24:00解除、釜山注意報2日清晨03:00〜06:00解除。'],
                 ['濟州・釜山',
                  '濟州：03:30濟州市·西歸浦市中山間大雪注意報（01-9）、06:40羅州（01-16）、05:10群山玉島面·咸平·靈光（01-13）；濟州市北部強風警報（01:40）與西歸浦市中山間·濟州市西部·東部·西歸浦市西部強風警報（22:00）；其餘強風注意報（20:00）；濟州山區大雪注意報（12-359）。濟州機場06:00：弱雪0.9°C、330°26kt（陣風43kt）、能見度2,500m、全跑道風切（METAR '
-                 'RKPC 312100Z）；KAC 06:50 '
-                 'KST：80班取消（國內77·國際3，春秋航空9C）、21班延誤。仁川06:30：310°17kt、能見度10,000m、−9.4°C（METAR RKSI '
+                 'RKPC 312100Z）；KAC 07:26 '
+                 'KST：92班取消（國內89·國際3，春秋航空9C）、23班延誤。仁川06:30：310°17kt、能見度10,000m、−9.4°C（METAR RKSI '
                  '312130Z），航空氣象廳機場特報：風切（起飛·降落方向）12月31日18:27〜1日10:00、強風12月31日19:00〜1日10:00。釜山：01:00起強風注意報（2日清晨解除，12-363）；太宗台循環巴士運行；札嘎其市場營業。']],
         'faq': [['姊妹麵條今天有開嗎？', '有。濟州姊妹麵條（#101）今天1月1日（五）09:00〜18:00營業（休息14:30〜16:10，最後點餐17:50）；下次休1月6日（三）。'],
                 ['今天有休息的地方嗎？',
@@ -3206,8 +3207,8 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                 '札嘎其市场营业（下次休1月5日）。太宗台05:00〜24:00，循环巴士运行（周四〜周日）。济州：城山日出峰06:00〜18:00（售票至17:00；第1周一1月4日休）——第34届城山日出节今天最后一天：08:00年糕汤分享取消、06:10迎日出登山取消（12月31日15:58 '
                 'KST公告，05:00〜06:00登山券领取不举行）；万丈窟09:00〜17:00（第1周三1月6日休）；姊妹面条09:00〜18:00；Del Mondo '
                 '06:00〜24:00。济州天气：03:30济州市中山间·西归浦市中山间大雪注意报（01-9）；济州市北部强风警报（01:40）与西归浦市中山间·济州市西部·东部·西归浦市西部强风警报（22:00）；其余强风注意报。济州机场06:00：弱雪、0.9°C、风330°26kt（阵风43kt）、能见度2,500m、全跑道风切（METAR '
-                'RKPC 312100Z，SPECIAL）。KAC 06:50 KST：80班取消 — '
-                '国内77班（出发34·到达43，代码共享不重复计）·国际3班（春秋航空9C），另有21班标示延误 — 出发前请向航空公司确认。'],
+                'RKPC 312100Z，SPECIAL）。KAC 07:26 KST：92班取消 — '
+                '国内89班（出发43·到达46，代码共享不重复计）·国际3班（春秋航空9C），另有23班标示延误 — 出发前请向航空公司确认。'],
                ['确认来源',
                 '宫殿规定（royal.khs.go.kr）、Kakao地点面板、济州休业台账、气象厅特报（weather.go.kr）、机场气象（amo.go.kr）、济州机场运航（airport.co.kr/jeju）— '
                 '各列在页尾附来源链接。']],
@@ -3227,8 +3228,8 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                  'Light光化门18:00〜23:00、首尔广场滑冰场至21:30、光化门市集17:30〜22:00。明日1月2日（周六）：无休息、晴−4/−10°C；济州强风警报2日夜21:00〜24:00解除、釜山注意报2日清晨03:00〜06:00解除。'],
                 ['济州・釜山',
                  '济州：03:30济州市·西归浦市中山间大雪注意报（01-9）、06:40罗州（01-16）、05:10群山玉岛面·咸平·灵光（01-13）；济州市北部强风警报（01:40）与西归浦市中山间·济州市西部·东部·西归浦市西部强风警报（22:00）；其余强风注意报（20:00）；济州山区大雪注意报（12-359）。济州机场06:00：弱雪0.9°C、330°26kt（阵风43kt）、能见度2,500m、全跑道风切（METAR '
-                 'RKPC 312100Z）；KAC 06:50 '
-                 'KST：80班取消（国内77·国际3，春秋航空9C）、21班延误。仁川06:30：310°17kt、能见度10,000m、−9.4°C（METAR RKSI '
+                 'RKPC 312100Z）；KAC 07:26 '
+                 'KST：92班取消（国内89·国际3，春秋航空9C）、23班延误。仁川06:30：310°17kt、能见度10,000m、−9.4°C（METAR RKSI '
                  '312130Z），航空气象厅机场特报：风切（起飞·降落方向）12月31日18:27〜1日10:00、强风12月31日19:00〜1日10:00。釜山：01:00起强风注意报（2日清晨解除，12-363）；太宗台循环巴士运行；札嘎其市场营业。']],
         'faq': [['姊妹面条今天有开吗？', '有。济州姊妹面条（#101）今天1月1日（周五）09:00〜18:00营业（休息14:30〜16:10，最后点餐17:50）；下次休1月6日（周三）。'],
                 ['今天有休息的地方吗？',
@@ -3464,8 +3465,8 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                 'media montaña·Jeju-si oeste·este·Seogwipo oeste (22:00); aviso de viento fuerte para el '
                 'resto. Aeropuerto de Jeju a las 06:00: nieve débil, 0,9 °C, viento 330° 26 kt racha 43 kt, '
                 'visibilidad 2.500 m, cizalladura en todas las pistas (METAR RKPC 312100Z, SPECIAL). Panel '
-                'de KAC 06:50 KST: 80 vuelos cancelados — 77 nacionales (34 salidas, 43 llegadas; códigos '
-                'compartidos contados una vez) y 3 internacionales (Spring Airlines 9C), con otros 21 '
+                'de KAC 07:26 KST: 92 vuelos cancelados — 89 nacionales (43 salidas, 46 llegadas; códigos '
+                'compartidos contados una vez) y 3 internacionales (Spring Airlines 9C), con otros 23 '
                 'marcados con retraso — consulta a la aerolínea antes de salir.'],
                ['Dónde consultar',
                 'La regla de los palacios (royal.khs.go.kr), el panel de Kakao, el registro de cierres de '
@@ -3518,7 +3519,7 @@ DAY_COPY = {'en': {'for': '2027-01-01',
                  'oeste (22:00); aviso de viento fuerte para el resto (20:00); aviso de nevadas fuertes '
                  'montaña de Jeju (12-359). Aeropuerto de Jeju 06:00: nieve débil 0,9 °C, 330° 26 kt racha '
                  '43 kt, visibilidad 2.500 m, cizalladura en todas las pistas (METAR RKPC 312100Z); KAC '
-                 '06:50 KST: 80 vuelos cancelados (77 nacionales, 3 internacionales Spring Airlines 9C), 21 '
+                 '07:26 KST: 92 vuelos cancelados (89 nacionales, 3 internacionales Spring Airlines 9C), 23 '
                  'con retraso. Incheon 06:30: 310° 17 kt, visibilidad 10.000 m, −9,4 °C (METAR RKSI '
                  '312130Z); avisos aeronáuticos de la AMO: cizalladura (aproximación y despegue) 18:27 31 '
                  'dic – 10:00 1 ene y viento fuerte 19:00 31 dic – 10:00 1 ene. Busan: aviso de viento '
@@ -3914,17 +3915,17 @@ for _lang, _rows in METRO_SRC.items():
     DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
 
 AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju (CJU): observations 06:00–06:30 KST (METAR '
-        '21:00–21:30 UTC); Jeju 80 flights cancelled — 77 domestic and 3 international (KAC board 06:50 KST)',
+        '21:00–21:30 UTC); Jeju 92 flights cancelled — 89 domestic and 3 international (KAC board 07:26 KST)',
         [['Jeju (CJU) — 06:00 KST',
           'Light snow showers, 0.9 °C at 06:00 (METAR 01/M03), wind 330° 26 kt gust 43 kt (MET REPORT RWY 25 '
           'TDZ 330/30 kt max 44, RWY 31 TDZ 330/27 kt max 38), visibility 2,500 m, clouds SCT 1,000 ft·BKN '
           '2,500 ft, QNH 1023 hPa, wind shear all runways (WS RWY 07·25·13·31; METAR RKPC 312100Z, SPECIAL). '
-          "Today's flights (Korea Airports Corporation flight board, read 06:50 KST): 80 flights cancelled — "
-          '77 domestic (34 departures, 43 arrivals; 54 pre-cancelled — 26 departures, 28 arrivals — and 23 '
-          'cancelled today — 8 departures, 15 arrivals; codeshares counted once) and 3 international, all '
+          "Today's flights (Korea Airports Corporation flight board, read 07:26 KST): 92 flights cancelled — "
+          '89 domestic (43 departures, 46 arrivals; 54 pre-cancelled — 26 departures, 28 arrivals — and 35 '
+          'cancelled today — 17 departures, 18 arrivals; codeshares counted once) and 3 international, all '
           'Spring Airlines (9C): departures 9C8574 to Shanghai/Pudong 07:50 and 9C6172 to Ningbo 08:00; '
-          'arrival 9C8575 from Shanghai/Pudong 08:45. Delayed on the same board: 21 flights — 10 domestic (5 '
-          'departures, 5 arrivals) and 11 international (5 departures, 6 arrivals). Jeju weather: heavy-snow '
+          'arrival 9C8575 from Shanghai/Pudong 08:45. Delayed on the same board: 23 flights — 13 domestic (5 '
+          'departures, 8 arrivals) and 10 international (5 departures, 5 arrivals). Jeju weather: heavy-snow '
           'advisory from 03:30 for Jeju City mid-mountain·Seogwipo mid-mountain (KMA 01-9); strong-wind '
           'warning for Jeju City north from 01:40 (lift 2 January night 21:00–24:00; 01-5) and for Seogwipo '
           'mid-mountain·Jeju City west·east·Seogwipo west from 22:00 on 31 December; strong-wind advisory '
@@ -3951,15 +3952,15 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           'warning for Baengnyeong·Daecheong (12-360; Buyeo·Cheongyang lifted 05:30); cold-wave advisory '
           'from 21:00 on 31 December for Seoul·Incheon (except Ongjin)·Gyeonggi·Busan·West Sea five '
           'islands·seven Jeju districts (12-355); dry advisory for the Gangwon east coast and Uljin.']]],
- 'ja': ['空港の運航状況 — 仁川（ICN）・金海（PUS）・済州（CJU）：観測06:00〜06:30 KST（METAR 21:00〜21:30 UTC）、済州は80便が欠航 — '
-        '国内77便・国際3便（KACボード06:50 KST）',
+ 'ja': ['空港の運航状況 — 仁川（ICN）・金海（PUS）・済州（CJU）：観測06:00〜06:30 KST（METAR 21:00〜21:30 UTC）、済州は92便が欠航 — '
+        '国内89便・国際3便（KACボード07:26 KST）',
         [['済州（CJU）— 06:00 KST',
           '弱い雪、06:00時点0.9℃（METAR 01/M03）、風330°26kt（瞬間43kt。MET REPORT RWY 25 TDZ 330/30kt 最大44、RWY 31 TDZ '
           '330/27kt 最大38）、視程2,500m、雲SCT 1,000ft·BKN 2,500ft、QNH 1023hPa、全滑走路ウィンドシアー（WS RWY 07·25·13·31、METAR '
-          'RKPC 312100Z、SPECIAL）。本日の便（韓国空港公社ボード、06:50 KST読み取り）：80便が欠航 — '
-          '国内77便（出発34・到着43。事前欠航54便＝出発26・到着28、本日欠航23便＝出発8・到着15、コードシェア重複除く）と国際3便はすべて春秋航空（9C）：出発9C8574上海/浦東07:50・9C6172寧波08:00、到着9C8575上海/浦東08:45。同じボードの遅延は21便 '
+          'RKPC 312100Z、SPECIAL）。本日の便（韓国空港公社ボード、07:26 KST読み取り）：92便が欠航 — '
+          '国内89便（出発43・到着46。事前欠航54便＝出発26・到着28、本日欠航35便＝出発17・到着18、コードシェア重複除く）と国際3便はすべて春秋航空（9C）：出発9C8574上海/浦東07:50・9C6172寧波08:00、到着9C8575上海/浦東08:45。同じボードの遅延は23便 '
           '— '
-          '国内10便（出発5・到着5）、国際11便（出発5・到着6）。済州の天気：03:30から済州市中山間・西帰浦市中山間大雪注意報（気象庁第01-9号）、01:40から済州市北部強風警報（解除予想2日21:00〜24:00、第01-5号）と22:00（12月31日）から西帰浦市中山間・済州市西部・東部・西帰浦市西部強風警報、残りは20:00から強風注意報、済州山間大雪注意報（第12-359号）。'],
+          '国内13便（出発5・到着8）、国際10便（出発5・到着5）。済州の天気：03:30から済州市中山間・西帰浦市中山間大雪注意報（気象庁第01-9号）、01:40から済州市北部強風警報（解除予想2日21:00〜24:00、第01-5号）と22:00（12月31日）から西帰浦市中山間・済州市西部・東部・西帰浦市西部強風警報、残りは20:00から強風注意報、済州山間大雪注意報（第12-359号）。'],
          ['仁川（ICN）・金海（PUS）',
           '仁川06:30：310°17kt、視程10,000m、SCT 3,000ft、−9.4℃、QNH 1024hPa（METAR RKSI '
           '312130Z）。航空気象庁の空港特報が発効中：ウィンドシアー（進入・離陸方向）12月31日18:27〜1日10:00、強風12月31日19:00〜1日10:00。金海06:00：320°15kt（瞬間25kt）、視程10,000m、FEW '
@@ -3968,15 +3969,15 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
          ['ソウル・仁川・京畿',
           '{time} '
           'KSTの気象庁特報：03:30から済州市中山間・西帰浦市中山間大雪注意報（01-9）、06:40から羅州（01-16）、05:10から群山玉島面・咸平・霊光（01-13）、01:40から済州市北部強風警報（01-5）、22:00（12月31日）から西帰浦市中山間（1日夜）・済州市西部・東部・西帰浦市西部（2日夜）強風警報、20:00から済州山間・済州市中山間・西帰浦市南部・楸子島・西帰浦市東部強風注意報、06:00から江原（東海・三陟、01-15）、05:30から山清東南部（01-14）、02:40から慶州西部（01-7）、02:30から永同（01-6）強風注意報、01:00から釜山強風注意報（12-363）、19:00から仁川・京畿5市・忠南・西海5島（延坪島・隅島）強風注意報と白翎島・大青島強風警報（12-360、扶餘・青陽は05:30解除）、12月31日21:00からソウル・仁川（甕津を除く）・京畿・釜山・西海5島・済州7地区寒波注意報（12-355）、江原東海岸・蔚珍乾燥注意報。']]],
- 'tw': ['機場運航狀況 — 仁川（ICN）、金海（PUS）、濟州（CJU）：觀測06:00〜06:30 KST（METAR 21:00〜21:30 UTC），濟州國內77班·國際3班取消（KAC看板06:50 '
+ 'tw': ['機場運航狀況 — 仁川（ICN）、金海（PUS）、濟州（CJU）：觀測06:00〜06:30 KST（METAR 21:00〜21:30 UTC），濟州國內89班·國際3班取消（KAC看板07:26 '
         'KST）',
         [['濟州（CJU）— 06:00 KST',
           '弱雪，06:00 0.9°C（METAR 01/M03）、風330°26kt（陣風43kt。MET REPORT RWY 25 TDZ 330/30kt 最大44、RWY 31 TDZ '
           '330/27kt 最大38）、能見度2,500m、雲SCT 1,000ft·BKN 2,500ft、QNH 1023hPa、全跑道風切（WS RWY 07·25·13·31、METAR RKPC '
-          '312100Z、SPECIAL）。今日班機（韓國機場公社看板，06:50 KST讀取）：80班取消 — '
-          '國內77班（出發34·到達43；預先取消54班＝出發26·到達28，今日取消23班＝出發8·到達15，代碼共享不重複計）與國際3班皆春秋航空（9C）：出發9C8574上海/浦東07:50·9C6172寧波08:00、到達9C8575上海/浦東08:45。同看板延誤21班 '
+          '312100Z、SPECIAL）。今日班機（韓國機場公社看板，07:26 KST讀取）：92班取消 — '
+          '國內89班（出發43·到達46；預先取消54班＝出發26·到達28，今日取消35班＝出發17·到達18，代碼共享不重複計）與國際3班皆春秋航空（9C）：出發9C8574上海/浦東07:50·9C6172寧波08:00、到達9C8575上海/浦東08:45。同看板延誤23班 '
           '— '
-          '國內10班（出發5·到達5）、國際11班（出發5·到達6）。濟州天氣：03:30起濟州市中山間·西歸浦市中山間大雪注意報（氣象廳第01-9號）、01:40起濟州市北部強風警報（預計2日21:00〜24:00解除，第01-5號）與22:00（12月31日）起西歸浦市中山間·濟州市西部·東部·西歸浦市西部強風警報、其餘20:00起強風注意報、濟州山區大雪注意報（第12-359號）。'],
+          '國內13班（出發5·到達8）、國際10班（出發5·到達5）。濟州天氣：03:30起濟州市中山間·西歸浦市中山間大雪注意報（氣象廳第01-9號）、01:40起濟州市北部強風警報（預計2日21:00〜24:00解除，第01-5號）與22:00（12月31日）起西歸浦市中山間·濟州市西部·東部·西歸浦市西部強風警報、其餘20:00起強風注意報、濟州山區大雪注意報（第12-359號）。'],
          ['仁川（ICN）與金海（PUS）',
           '仁川06:30：310°17kt、能見度10,000m、SCT 3,000ft、−9.4°C、QNH 1024hPa（METAR RKSI '
           '312130Z）。航空氣象廳機場特報生效中：風切（起飛·降落方向）12月31日18:27〜1日10:00、強風12月31日19:00〜1日10:00。金海06:00：320°15kt（陣風25kt）、能見度10,000m、FEW '
@@ -3985,15 +3986,15 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
          ['首爾・仁川・京畿',
           '{time} '
           'KST氣象廳特報：03:30起濟州市中山間·西歸浦市中山間大雪注意報（01-9）、06:40起羅州（01-16）、05:10起群山玉島面·咸平·靈光（01-13）、01:40起濟州市北部強風警報（01-5）、22:00（12月31日）起西歸浦市中山間（1日夜）·濟州市西部·東部·西歸浦市西部（2日夜）強風警報、20:00起濟州山區·濟州市中山間·西歸浦市南部·楸子島·西歸浦市東部強風注意報、06:00起江原（東海·三陟，01-15）、05:30起山清東南部（01-14）、02:40起慶州西部（01-7）、02:30起永同（01-6）強風注意報、01:00起釜山強風注意報（12-363）、19:00起仁川·京畿5市·忠南·西海5島（延坪島·隅島）強風注意報與白翎島·大青島強風警報（12-360，扶餘·青陽05:30解除）、12月31日21:00起首爾·仁川（除甕津）·京畿·釜山·西海5島·濟州7地區寒流注意報（12-355）、江原東海岸·蔚珍乾燥注意報。']]],
- 'cn': ['机场运航状况 — 仁川（ICN）、金海（PUS）、济州（CJU）：观测06:00〜06:30 KST（METAR 21:00〜21:30 UTC），济州国内77班·国际3班取消（KAC看板06:50 '
+ 'cn': ['机场运航状况 — 仁川（ICN）、金海（PUS）、济州（CJU）：观测06:00〜06:30 KST（METAR 21:00〜21:30 UTC），济州国内89班·国际3班取消（KAC看板07:26 '
         'KST）',
         [['济州（CJU）— 06:00 KST',
           '弱雪，06:00 0.9°C（METAR 01/M03）、风330°26kt（阵风43kt。MET REPORT RWY 25 TDZ 330/30kt 最大44、RWY 31 TDZ '
           '330/27kt 最大38）、能见度2,500m、云SCT 1,000ft·BKN 2,500ft、QNH 1023hPa、全跑道风切（WS RWY 07·25·13·31、METAR RKPC '
-          '312100Z、SPECIAL）。今日班机（韩国机场公社看板，06:50 KST读取）：80班取消 — '
-          '国内77班（出发34·到达43；预先取消54班＝出发26·到达28，今日取消23班＝出发8·到达15，代码共享不重复计）与国际3班皆春秋航空（9C）：出发9C8574上海/浦东07:50·9C6172宁波08:00、到达9C8575上海/浦东08:45。同看板延误21班 '
+          '312100Z、SPECIAL）。今日班机（韩国机场公社看板，07:26 KST读取）：92班取消 — '
+          '国内89班（出发43·到达46；预先取消54班＝出发26·到达28，今日取消35班＝出发17·到达18，代码共享不重复计）与国际3班皆春秋航空（9C）：出发9C8574上海/浦东07:50·9C6172宁波08:00、到达9C8575上海/浦东08:45。同看板延误23班 '
           '— '
-          '国内10班（出发5·到达5）、国际11班（出发5·到达6）。济州天气：03:30起济州市中山间·西归浦市中山间大雪注意报（气象厅第01-9号）、01:40起济州市北部强风警报（预计2日21:00〜24:00解除，第01-5号）与22:00（12月31日）起西归浦市中山间·济州市西部·东部·西归浦市西部强风警报、其余20:00起强风注意报、济州山区大雪注意报（第12-359号）。'],
+          '国内13班（出发5·到达8）、国际10班（出发5·到达5）。济州天气：03:30起济州市中山间·西归浦市中山间大雪注意报（气象厅第01-9号）、01:40起济州市北部强风警报（预计2日21:00〜24:00解除，第01-5号）与22:00（12月31日）起西归浦市中山间·济州市西部·东部·西归浦市西部强风警报、其余20:00起强风注意报、济州山区大雪注意报（第12-359号）。'],
          ['仁川（ICN）与金海（PUS）',
           '仁川06:30：310°17kt、能见度10,000m、SCT 3,000ft、−9.4°C、QNH 1024hPa（METAR RKSI '
           '312130Z）。航空气象厅机场特报生效中：风切（起飞·降落方向）12月31日18:27〜1日10:00、强风12月31日19:00〜1日10:00。金海06:00：320°15kt（阵风25kt）、能见度10,000m、FEW '
@@ -4003,18 +4004,18 @@ AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju 
           '{time} '
           'KST气象厅特报：03:30起济州市中山间·西归浦市中山间大雪注意报（01-9）、06:40起罗州（01-16）、05:10起群山玉岛面·咸平·灵光（01-13）、01:40起济州市北部强风警报（01-5）、22:00（12月31日）起西归浦市中山间（1日夜）·济州市西部·东部·西归浦市西部（2日夜）强风警报、20:00起济州山区·济州市中山间·西归浦市南部·楸子岛·西归浦市东部强风注意报、06:00起江原（东海·三陟，01-15）、05:30起山清东南部（01-14）、02:40起庆州西部（01-7）、02:30起永同（01-6）强风注意报、01:00起釜山强风注意报（12-363）、19:00起仁川·京畿5市·忠南·西海5岛（延坪岛·隅岛）强风注意报与白翎岛·大青岛强风警报（12-360，扶余·青阳05:30解除）、12月31日21:00起首尔·仁川（除瓮津）·京畿·釜山·西海5岛·济州7个地区寒潮注意报（12-355）、江原东海岸·蔚珍干燥注意报。']]],
  'es': ['Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): observaciones 06:00–06:30 KST '
-        '(METAR 21:00–21:30 UTC); Jeju 80 vuelos cancelados — 77 nacionales y 3 internacionales (panel de '
-        'KAC 06:50 KST)',
+        '(METAR 21:00–21:30 UTC); Jeju 92 vuelos cancelados — 89 nacionales y 3 internacionales (panel de '
+        'KAC 07:26 KST)',
         [['Jeju (CJU) — 06:00 KST',
           'Nieve débil, 0,9 °C a las 06:00 (METAR 01/M03), viento 330° 26 kt racha 43 kt (MET REPORT RWY 25 '
           'TDZ 330/30 kt máx 44, RWY 31 TDZ 330/27 kt máx 38), visibilidad 2.500 m, nubes SCT 1.000 ft·BKN '
           '2.500 ft, QNH 1023 hPa, cizalladura en todas las pistas (WS RWY 07·25·13·31; METAR RKPC 312100Z, '
-          'SPECIAL). Vuelos de hoy (panel de Korea Airports Corporation, leído 06:50 KST): 80 vuelos '
-          'cancelados — 77 nacionales (34 salidas, 43 llegadas; 54 precancelados — 26 salidas, 28 llegadas — '
-          'y 23 cancelados hoy — 8 salidas, 15 llegadas; códigos compartidos contados una vez) y 3 '
+          'SPECIAL). Vuelos de hoy (panel de Korea Airports Corporation, leído 07:26 KST): 92 vuelos '
+          'cancelados — 89 nacionales (43 salidas, 46 llegadas; 54 precancelados — 26 salidas, 28 llegadas — '
+          'y 35 cancelados hoy — 17 salidas, 18 llegadas; códigos compartidos contados una vez) y 3 '
           'internacionales, todos Spring Airlines (9C): salidas 9C8574 Shanghái/Pudong 07:50 y 9C6172 Ningbo '
-          '08:00; llegada 9C8575 Shanghái/Pudong 08:45. Retrasados en el mismo panel: 21 vuelos — 10 '
-          'nacionales (5 salidas, 5 llegadas) y 11 internacionales (5 salidas, 6 llegadas). Tiempo en Jeju: '
+          '08:00; llegada 9C8575 Shanghái/Pudong 08:45. Retrasados en el mismo panel: 23 vuelos — 13 '
+          'nacionales (5 salidas, 8 llegadas) y 10 internacionales (5 salidas, 5 llegadas). Tiempo en Jeju: '
           'aviso de nevadas fuertes desde las 03:30 para la media montaña de Jeju-si·Seogwipo (KMA 01-9); '
           'alerta de viento fuerte para Jeju-si norte desde las 01:40 (levantamiento 2 de enero noche '
           '21:00–24:00; 01-5) y para Seogwipo media montaña·Jeju-si oeste·este·Seogwipo oeste desde las '
@@ -4062,19 +4063,20 @@ AIRPORT_SRC = {'en': [['Airport weather — Jeju',
           'December – 10:00 1 January. Gimhae at 06:00 KST (METAR RKPK 312100Z): 320° 15 kt gust 25 kt, '
           'visibility 10,000 m, FEW 4,000 ft, −2.0 °C, QNH 1016 hPa; no airport advisory.']],
         ['KAC Jeju operations — 1 Jan',
-         ['{src_short}, 06:50 KST',
+         ['{src_short}, 07:26 KST',
           'Korea Airports Corporation — Jeju Airport (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          'Jeju Airport operations for 1 January 2027 (Korea Airports Corporation flight board, read 06:50 '
-          'KST): 80 flights cancelled — 77 domestic (34 departures, 43 arrivals; 54 pre-cancelled — 26 '
-          'departures, 28 arrivals — and 23 cancelled today — 8 departures, 15 arrivals; codeshares counted '
+          'Jeju Airport operations for 1 January 2027 (Korea Airports Corporation flight board, read 07:26 '
+          'KST): 92 flights cancelled — 89 domestic (43 departures, 46 arrivals; 54 pre-cancelled — 26 '
+          'departures, 28 arrivals — and 35 cancelled today — 17 departures, 18 arrivals; codeshares counted '
           'once) and 3 international, all Spring Airlines (9C): departures 9C8574 to Shanghai/Pudong 07:50 '
           'and 9C6172 to Ningbo 08:00; arrival 9C8575 from Shanghai/Pudong 08:45. Delayed on the same board: '
-          '21 flights — 10 domestic (5 departures: 7C302 08:20 Gwangju, 7C152 08:25 Gimpo, 7C104 08:40 '
-          'Gimpo, 7C114 11:40 Gimpo, 7C118 12:25 Gimpo; 5 arrivals: 7C151 07:35 Gimpo, 7C101 07:40 Gimpo, '
-          'ZE711 08:00 Cheongju, ZE201 08:00 Gimpo, 7C105 08:05 Gimpo) and 11 international (5 departures: '
+          '23 flights — 13 domestic (5 departures: ZE202 07:50 Gimpo, 7C152 08:25 Gimpo, 7C104 08:40 '
+          'Gimpo, 7C114 11:40 Gimpo, 7C118 12:25 Gimpo; 8 arrivals: 7C151 07:35 Gimpo, 7C101 07:40 Gimpo, '
+          'ZE711 08:00 Cheongju, ZE201 08:00 Gimpo, 7C105 08:05 Gimpo, 7C107 08:55 Gimpo, KE1511 09:10 '
+          'Busan/Gimhae, 7C153 11:45 Gimpo) and 10 international (5 departures: '
           'TR839 Singapore 08:55, 9C8570 Pudong 11:10, HO1632 Nanjing 12:10, 9C6150 Nanjing 13:40, 9C8624 '
-          'Hangzhou 14:00; 6 arrivals: ZE886 Taoyuan 06:05, LJ942 Taoyuan 06:05, KE2068 Beijing 06:30, TR838 '
+          'Hangzhou 14:00; 5 arrivals: LJ942 Taoyuan 06:05, KE2068 Beijing 06:30, TR838 '
           'Singapore 07:20, 9C8569 Pudong 10:05, HO1631 Nanjing 11:10).']],
         ['Airport boards — Incheon·Gimhae',
          ['{src_short}',
@@ -4093,15 +4095,15 @@ AIRPORT_SRC = {'en': [['Airport weather — Jeju',
           '1024hPa。航空気象庁の空港特報：ウィンドシアー（進入・離陸方向）12月31日18:27〜1日10:00、強風12月31日19:00〜1日10:00。金海06:00 KST（METAR '
           'RKPK 312100Z）：320°15kt（瞬間25kt）、視程10,000m、FEW 4,000ft、−2.0℃、QNH 1016hPa、空港特報なし。']],
         ['済州空港 運航情報 — 1月1日',
-         ['{src_short}, 06:50 KST',
+         ['{src_short}, 07:26 KST',
           '韓国空港公社 — 済州空港 (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          '済州空港2027年1月1日の運航（韓国空港公社の運航ボード、06:50 KST確認）：80便が欠航 — '
-          '国内77便（出発34・到着43。事前欠航54便＝出発26・到着28、本日欠航23便＝出発8・到着15、コードシェア重複除く）と国際3便はすべて春秋航空（9C）：出発9C8574 '
-          '上海/浦東07:50・9C6172 寧波08:00、到着9C8575 上海/浦東08:45。同じボードの遅延は21便 — 国内10便（出発5便：7C302 光州08:20・7C152 '
-          '金浦08:25・7C104 金浦08:40・7C114 金浦11:40・7C118 金浦12:25、到着5便：7C151 金浦07:35・7C101 金浦07:40・ZE711 '
-          '清州08:00・ZE201 金浦08:00・7C105 金浦08:05）と国際11便（出発5便：TR839 シンガポール08:55・9C8570 浦東11:10・HO1632 '
-          '南京12:10・9C6150 南京13:40・9C8624 杭州14:00、到着6便：ZE886 台北/桃園06:05・LJ942 台北/桃園06:05・KE2068 北京06:30・TR838 '
+          '済州空港2027年1月1日の運航（韓国空港公社の運航ボード、07:26 KST確認）：92便が欠航 — '
+          '国内89便（出発43・到着46。事前欠航54便＝出発26・到着28、本日欠航35便＝出発17・到着18、コードシェア重複除く）と国際3便はすべて春秋航空（9C）：出発9C8574 '
+          '上海/浦東07:50・9C6172 寧波08:00、到着9C8575 上海/浦東08:45。同じボードの遅延は23便 — 国内13便（出発5便：ZE202 金浦07:50・7C152 '
+          '金浦08:25・7C104 金浦08:40・7C114 金浦11:40・7C118 金浦12:25、到着8便：7C151 金浦07:35・7C101 金浦07:40・ZE711 '
+          '清州08:00・ZE201 金浦08:00・7C105 金浦08:05・7C107 金浦08:55・KE1511 釜山/金海09:10・7C153 金浦11:45）と国際10便（出発5便：TR839 シンガポール08:55・9C8570 浦東11:10・HO1632 '
+          '南京12:10・9C6150 南京13:40・9C8624 杭州14:00、到着5便：LJ942 台北/桃園06:05・KE2068 北京06:30・TR838 '
           'シンガポール07:20・9C8569 浦東10:05・HO1631 南京11:10）。']],
         ['空港ボード — 仁川・金海',
          ['{src_short}',
@@ -4119,15 +4121,15 @@ AIRPORT_SRC = {'en': [['Airport weather — Jeju',
           '1024hPa。航空氣象廳機場特報：風切（起飛·降落方向）12月31日18:27〜1日10:00、強風12月31日19:00〜1日10:00。金海06:00 KST（METAR RKPK '
           '312100Z）：320°15kt（陣風25kt）、能見度10,000m、FEW 4,000ft、−2.0°C、QNH 1016hPa，無機場特報。']],
         ['濟州機場 運航資訊 — 1月1日',
-         ['{src_short}, 06:50 KST',
+         ['{src_short}, 07:26 KST',
           '韓國機場公社 — 濟州機場 (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          '濟州機場2027年1月1日運航（韓國機場公社運航看板，06:50 KST讀取）：80班取消 — '
-          '國內77班（出發34·到達43；預先取消54班＝出發26·到達28，今日取消23班＝出發8·到達15，代碼共享不重複計）與國際3班皆春秋航空（9C）：出發9C8574 '
-          '上海/浦東07:50·9C6172 寧波08:00，到達9C8575 上海/浦東08:45。同看板延誤21班 — 國內10班（出發5班：7C302 光州08:20·7C152 '
-          '金浦08:25·7C104 金浦08:40·7C114 金浦11:40·7C118 金浦12:25；到達5班：7C151 金浦07:35·7C101 金浦07:40·ZE711 '
-          '清州08:00·ZE201 金浦08:00·7C105 金浦08:05）與國際11班（出發5班：TR839 新加坡08:55·9C8570 浦東11:10·HO1632 '
-          '南京12:10·9C6150 南京13:40·9C8624 杭州14:00；到達6班：ZE886 桃園06:05·LJ942 桃園06:05·KE2068 北京06:30·TR838 '
+          '濟州機場2027年1月1日運航（韓國機場公社運航看板，07:26 KST讀取）：92班取消 — '
+          '國內89班（出發43·到達46；預先取消54班＝出發26·到達28，今日取消35班＝出發17·到達18，代碼共享不重複計）與國際3班皆春秋航空（9C）：出發9C8574 '
+          '上海/浦東07:50·9C6172 寧波08:00，到達9C8575 上海/浦東08:45。同看板延誤23班 — 國內13班（出發5班：ZE202 金浦07:50·7C152 '
+          '金浦08:25·7C104 金浦08:40·7C114 金浦11:40·7C118 金浦12:25；到達8班：7C151 金浦07:35·7C101 金浦07:40·ZE711 '
+          '清州08:00·ZE201 金浦08:00·7C105 金浦08:05·7C107 金浦08:55·KE1511 釜山/金海09:10·7C153 金浦11:45）與國際10班（出發5班：TR839 新加坡08:55·9C8570 浦東11:10·HO1632 '
+          '南京12:10·9C6150 南京13:40·9C8624 杭州14:00；到達5班：LJ942 桃園06:05·KE2068 北京06:30·TR838 '
           '新加坡07:20·9C8569 浦東10:05·HO1631 南京11:10）。']],
         ['機場看板 — 仁川・金海',
          ['{src_short}',
@@ -4145,15 +4147,15 @@ AIRPORT_SRC = {'en': [['Airport weather — Jeju',
           '1024hPa。航空气象厅机场特报：风切（起飞·降落方向）12月31日18:27〜1日10:00、强风12月31日19:00〜1日10:00。金海06:00 KST（METAR RKPK '
           '312100Z）：320°15kt（阵风25kt）、能见度10,000m、FEW 4,000ft、−2.0°C、QNH 1016hPa，无机场特报。']],
         ['济州机场 运航信息 — 1月1日',
-         ['{src_short}, 06:50 KST',
+         ['{src_short}, 07:26 KST',
           '韩国机场公社 — 济州机场 (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          '济州机场2027年1月1日运航（韩国机场公社运航看板，06:50 KST读取）：80班取消 — '
-          '国内77班（出发34·到达43；预先取消54班＝出发26·到达28，今日取消23班＝出发8·到达15，代码共享不重复计）与国际3班皆春秋航空（9C）：出发9C8574 '
-          '上海/浦东07:50·9C6172 宁波08:00，到达9C8575 上海/浦东08:45。同看板延误21班 — 国内10班（出发5班：7C302 光州08:20·7C152 '
-          '金浦08:25·7C104 金浦08:40·7C114 金浦11:40·7C118 金浦12:25；到达5班：7C151 金浦07:35·7C101 金浦07:40·ZE711 '
-          '清州08:00·ZE201 金浦08:00·7C105 金浦08:05）与国际11班（出发5班：TR839 新加坡08:55·9C8570 浦东11:10·HO1632 '
-          '南京12:10·9C6150 南京13:40·9C8624 杭州14:00；到达6班：ZE886 桃园06:05·LJ942 桃园06:05·KE2068 北京06:30·TR838 '
+          '济州机场2027年1月1日运航（韩国机场公社运航看板，07:26 KST读取）：92班取消 — '
+          '国内89班（出发43·到达46；预先取消54班＝出发26·到达28，今日取消35班＝出发17·到达18，代码共享不重复计）与国际3班皆春秋航空（9C）：出发9C8574 '
+          '上海/浦东07:50·9C6172 宁波08:00，到达9C8575 上海/浦东08:45。同看板延误23班 — 国内13班（出发5班：ZE202 金浦07:50·7C152 '
+          '金浦08:25·7C104 金浦08:40·7C114 金浦11:40·7C118 金浦12:25；到达8班：7C151 金浦07:35·7C101 金浦07:40·ZE711 '
+          '清州08:00·ZE201 金浦08:00·7C105 金浦08:05·7C107 金浦08:55·KE1511 釜山/金海09:10·7C153 金浦11:45）与国际10班（出发5班：TR839 新加坡08:55·9C8570 浦东11:10·HO1632 '
+          '南京12:10·9C6150 南京13:40·9C8624 杭州14:00；到达5班：LJ942 桃园06:05·KE2068 北京06:30·TR838 '
           '新加坡07:20·9C8569 浦东10:05·HO1631 南京11:10）。']],
         ['机场看板 — 仁川・金海',
          ['{src_short}',
@@ -4175,20 +4177,21 @@ AIRPORT_SRC = {'en': [['Airport weather — Jeju',
           '(METAR RKPK 312100Z): 320° 15 kt racha 25 kt, visibilidad 10.000 m, FEW 4.000 ft, −2,0 °C, QNH '
           '1016 hPa; sin aviso aeronáutico.']],
         ['Operaciones de Jeju — 1 ene',
-         ['{src_short}, 06:50 KST',
+         ['{src_short}, 07:26 KST',
           'Korea Airports Corporation — Aeropuerto de Jeju (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
           'operaciones del aeropuerto de Jeju del 1 de enero de 2027 (panel de Korea Airports Corporation, '
-          'leído a las 06:50 KST): 80 vuelos cancelados — 77 nacionales (34 salidas, 43 llegadas; 54 '
-          'precancelados — 26 salidas, 28 llegadas — y 23 cancelados hoy — 8 salidas, 15 llegadas; códigos '
+          'leído a las 07:26 KST): 92 vuelos cancelados — 89 nacionales (43 salidas, 46 llegadas; 54 '
+          'precancelados — 26 salidas, 28 llegadas — y 35 cancelados hoy — 17 salidas, 18 llegadas; códigos '
           'compartidos contados una vez) y 3 internacionales, todos Spring Airlines (9C): salidas 9C8574 a '
           'Shanghái/Pudong 07:50 y 9C6172 a Ningbo 08:00; llegada 9C8575 de Shanghái/Pudong 08:45. '
-          'Retrasados en el mismo panel: 21 vuelos — 10 nacionales (5 salidas: 7C302 Gwangju 08:20, 7C152 '
-          'Gimpo 08:25, 7C104 Gimpo 08:40, 7C114 Gimpo 11:40, 7C118 Gimpo 12:25; 5 llegadas: 7C151 Gimpo '
-          '07:35, 7C101 Gimpo 07:40, ZE711 Cheongju 08:00, ZE201 Gimpo 08:00, 7C105 Gimpo 08:05) y 11 '
+          'Retrasados en el mismo panel: 23 vuelos — 13 nacionales (5 salidas: ZE202 Gimpo 07:50, 7C152 '
+          'Gimpo 08:25, 7C104 Gimpo 08:40, 7C114 Gimpo 11:40, 7C118 Gimpo 12:25; 8 llegadas: 7C151 Gimpo '
+          '07:35, 7C101 Gimpo 07:40, ZE711 Cheongju 08:00, ZE201 Gimpo 08:00, 7C105 Gimpo 08:05, 7C107 Gimpo '
+          '08:55, KE1511 Busan/Gimhae 09:10, 7C153 Gimpo 11:45) y 10 '
           'internacionales (5 salidas: TR839 Singapur 08:55, 9C8570 Pudong 11:10, HO1632 Nankín 12:10, '
-          '9C6150 Nankín 13:40, 9C8624 Hangzhou 14:00; 6 llegadas: ZE886 Taoyuan 06:05, LJ942 Taoyuan 06:05, '
-          'KE2068 Pekín 06:30, TR838 Singapur 07:20, 9C8569 Pudong 10:05, HO1631 Nankín 11:10).']],
+          '9C6150 Nankín 13:40, 9C8624 Hangzhou 14:00; 5 llegadas: LJ942 Taoyuan 06:05, KE2068 '
+          'Pekín 06:30, TR838 Singapur 07:20, 9C8569 Pudong 10:05, HO1631 Nankín 11:10).']],
         ['Paneles de aeropuerto — Incheon·Gimhae',
          ['{src_short}',
           'Incheon (airport.kr) · Gimhae (airport.co.kr)',
@@ -4368,7 +4371,7 @@ color:#8d3413;font-size:10.8px;font-weight:800;letter-spacing:.04em}
 .list li:last-child{border-bottom:0;padding-bottom:0}
 .list li:first-child{padding-top:0}
 .list .nm{display:block;font-size:13.6px;font-weight:800;line-height:1.4}
-.list .tx{display:block;font-size:13.2px;line-height:1.5;color:#3d362e}
+.list .tx{display:block;font-size:13.2px;line-height:1.5;color:#3d362e;overflow-wrap:anywhere}
 .aff li{border-left:3px solid #f0d6bd;padding-left:9px;margin-bottom:2px}
 .ok li{border-left:3px solid #cfe3d6;padding-left:9px;margin-bottom:2px}
 .wx{border:1px solid #d8e2ea;border-left:5px solid #4a7c95;border-radius:14px;background:#f6fafc;padding:11px 13px}
@@ -4416,7 +4419,7 @@ footer .stamp{display:block;margin:0 0 6px;font-weight:800;color:#14563a}
 .cl-link a{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700}
 """
 
-CSS = CSS + seori_stamp.CSS
+CSS = CSS + seori_stamp.CSS + cju_cancel_card.CSS
 
 GA4 = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
 <script>
@@ -4565,6 +4568,10 @@ def build_page(lang):
     b.append(f'  <h1>{esc(fill(p["h1"]))}</h1>')
     # 서리 확인 도장 (2026-12-31 v2): first screen, right under the title (was above the status box at the very bottom)
     b.append('  ' + _sr_html)
+    # 2027-01-01: Jeju Airport (CJU) cancellation — 3-step survival card at the very top
+    # of all five editions, on the first screen under the check stamp and above the
+    # day's summary paragraph (chairman approved: "아 그럼 추천대로해").
+    b.append('  ' + cju_cancel_card.render(lang, cju_cancel_card.HELP_REL[lang]))
     b.append(f'  <p>{esc(fill(p["sub"]))}</p>')
     b.append('</div></header>')
     b.append('<main class="wrap">')
@@ -5033,7 +5040,11 @@ def check(lang, html):
         errs.append(f'{lang}: title {tb} bytes > 70')
     if len(p['desc']) > 160:
         errs.append(f'{lang}: description {len(p["desc"])} chars > 160')
-    if lang != 'cn' and re.search(r'[\uac00-\ud7a3]', html):
+    # 2027-01-01: one Korean token is allowed on the non-Korean pages — 결항확인서 in
+    # parentheses on the Jeju cancellation card, the word a foreign visitor shows at
+    # the airline desk to ask for the Flight Cancellation Certificate. Any other
+    # Hangul is still a defect.
+    if lang != 'cn' and re.search(r'[\uac00-\ud7a3]', html.replace('\uacb0\ud56d\ud655\uc778\uc11c', '')):
         errs.append(f'{lang}: Hangul on a non-Korean page')
     if lang == 'cn':
         # 2026-12-22 unified analytics (GA4 + Cloudflare beacon) is the one shared

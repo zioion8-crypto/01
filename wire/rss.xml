@@ -11,25 +11,25 @@
     <copyright>Korea Travel Bible — CC BY 4.0 — cite as: https://koreatravelbible.com/wire/</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>30</ttl>
-    <lastBuildDate>Fri, 01 Jan 2027 07:13:36 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:41:30 +0900</lastBuildDate>
     <atom:link href="https://koreatravelbible.com/wire/rss.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://koreatravelbible.com/wire/en.json" rel="alternate" type="application/feed+json"/>
     <wire:checked>2027-01-01T07:14:00+09:00</wire:checked>
     <item>
-      <title>Jeju Airport: 80 flights cancelled — 77 domestic and 3 international, 21 delayed; 06:00 snow, wind shear all runways</title>
+      <title>Jeju Airport: 92 flights cancelled — 89 domestic and 3 international, 23 delayed; 06:00 snow, wind shear all runways</title>
       <link>https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01</link>
       <guid isPermaLink="false">tag:koreatravelbible.com,2027:wire/2027-01-01-jeju-airport-0400/en</guid>
       <pubDate>Fri, 01 Jan 2027 04:07:00 +0900</pubDate>
-      <atom:updated>2027-01-01T07:13:36+09:00</atom:updated>
+      <atom:updated>2027-01-01T07:41:30+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">transport</category>
-      <description><![CDATA[Jeju Airport at 06:00 KST: light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all runways. The KAC Jeju board at 06:50 KST showed 80 flights cancelled — 77 domestic (34 departures, 43 arrivals; 54 pre-cancelled and 23 cancelled today) and 3 international (Spring Airlines 9C) — with 21 delayed (10 domestic, 11 international). Incheon at 06:30: 310° 17 kt, 10,000 m, −9.4 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 Jan. Gimhae at 06:00: 320° 15 kt gust 25 kt, 10,000 m, −2.0 °C, no advisory.
+      <description><![CDATA[Jeju Airport at 06:00 KST: light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all runways. The KAC Jeju board at 07:26 KST showed 92 flights cancelled — 89 domestic (43 departures, 46 arrivals; 54 pre-cancelled and 35 cancelled today) and 3 international (Spring Airlines 9C) — with 23 delayed (13 domestic, 10 international). Incheon at 06:30: 310° 17 kt, 10,000 m, −9.4 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 Jan. Gimhae at 06:00: 320° 15 kt gust 25 kt, 10,000 m, −2.0 °C, no advisory.
 Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 07:14 KST) https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01]]></description>
       <dc:source>https://www.airport.co.kr/jeju/</dc:source>
       <wire:eventId>jeju-airport-2027-01-01</wire:eventId>
       <wire:kind>change</wire:kind>
       <wire:verification>confirmed</wire:verification>
-      <wire:glance>Jeju Airport: 80 flights cancelled; snow, wind shear</wire:glance>
-      <wire:speak>Jeju Airport cancelled eighty flights, seventy-seven domestic and three international. Light snow and wind shear on all runways.</wire:speak>
+      <wire:glance>Jeju Airport: 92 flights cancelled; snow, wind shear</wire:glance>
+      <wire:speak>Jeju Airport cancelled ninety-two flights, eighty-nine domestic and three international. Light snow and wind shear on all runways.</wire:speak>
     </item>
     <item>
       <title>e-Arrival Card portal offline to 25 Jan 2027: fill in the paper arrival card on board or on arrival</title>

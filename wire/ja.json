@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "ja",
     "canonical": "https://koreatravelbible.com/ja/alerts/",
-    "updated": "2027-01-01T07:13:36+09:00",
+    "updated": "2027-01-01T07:41:30+09:00",
     "checked": "2027-01-01T07:14:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -57,23 +57,23 @@
     {
       "id": "tag:koreatravelbible.com,2027:wire/2027-01-01-jeju-airport-0400/ja",
       "url": "https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01",
-      "title": "済州空港：80便欠航（国内77・国際3）・21便遅延、06:00弱い雪・全滑走路ウィンドシアー",
-      "summary": "済州空港06:00 KST：弱い雪0.9℃、風330°26kt（瞬間43kt）、視程2,500m、全滑走路ウィンドシアー。KACボード06:50 KSTでは80便が欠航 — 国内77便（出発34・到着43。事前欠航54便・本日欠航23便）と国際3便（春秋航空9C）—、21便が遅延（国内10・国際11）。仁川06:30：310°17kt、視程10,000m、−9.4℃、航空気象庁のウィンドシアー（進入・離陸方向）12月31日18:27〜1日10:00・強風12月31日19:00〜1日10:00の特報が発効中。金海06:00：320°15kt（瞬間25kt）、視程10,000m、−2.0℃、特報なし。",
-      "content_text": "済州空港：80便欠航（国内77・国際3）・21便遅延、06:00弱い雪・全滑走路ウィンドシアー\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 07:14 KST確認）https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01",
+      "title": "済州空港：92便欠航（国内89・国際3）・23便遅延、06:00弱い雪・全滑走路ウィンドシアー",
+      "summary": "済州空港06:00 KST：弱い雪0.9℃、風330°26kt（瞬間43kt）、視程2,500m、全滑走路ウィンドシアー。KACボード07:26 KSTでは92便が欠航 — 国内89便（出発43・到着46。事前欠航54便・本日欠航35便）と国際3便（春秋航空9C）—、23便が遅延（国内13・国際10）。仁川06:30：310°17kt、視程10,000m、−9.4℃、航空気象庁のウィンドシアー（進入・離陸方向）12月31日18:27〜1日10:00・強風12月31日19:00〜1日10:00の特報が発効中。金海06:00：320°15kt（瞬間25kt）、視程10,000m、−2.0℃、特報なし。",
+      "content_text": "済州空港：92便欠航（国内89・国際3）・23便遅延、06:00弱い雪・全滑走路ウィンドシアー\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 07:14 KST確認）https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01",
       "date_published": "2027-01-01T04:07:00+09:00",
-      "date_modified": "2027-01-01T07:13:36+09:00",
+      "date_modified": "2027-01-01T07:41:30+09:00",
       "language": "ja",
       "tags": [
         "transport"
       ],
-      "glance": "済州空港：80便欠航、弱い雪・ウィンドシアー",
-      "speak": "済州空港は国内77便・国際3便の計80便が欠航です。弱い雪で、全滑走路ウィンドシアーです。",
+      "glance": "済州空港：92便欠航、弱い雪・ウィンドシアー",
+      "speak": "済州空港は国内89便・国際3便の計92便が欠航です。弱い雪で、全滑走路ウィンドシアーです。",
       "_wire": {
         "eventId": "jeju-airport-2027-01-01",
         "flashId": "2027-01-01-jeju-airport-0400",
         "kind": "change",
         "axis": "transport",
-        "asOf": "2027-01-01T06:50:00+09:00",
+        "asOf": "2027-01-01T07:26:00+09:00",
         "validFrom": "2027-01-01",
         "validTo": "2027-01-01",
         "status": "active",
@@ -83,8 +83,8 @@
           {
             "name": "Korea Airports Corporation — Jeju Airport",
             "url": "https://www.airport.co.kr/jeju/",
-            "ref": "Flight board, read 06:50 KST",
-            "checkedAt": "2027-01-01T06:50:00+09:00",
+            "ref": "Flight board, read 07:26 KST",
+            "checkedAt": "2027-01-01T07:26:00+09:00",
             "official": true
           },
           {
@@ -97,11 +97,11 @@
         ],
         "citation": {
           "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 07:14 KST確認）https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01",
-          "long": "済州空港06:00 KST：弱い雪0.9℃、風330°26kt（瞬間43kt）、視程2,500m、全滑走路ウィンドシアー。KACボード06:50 KSTでは80便が欠航 — 国内77便（出発34・到着43。事前欠航54便・本日欠航23便）と国際3便（春秋航空9C）—、21便が遅延（国内10・国際11）。仁川06:30：310°17kt、視程10,000m、−9.4℃、航空気象庁のウィンドシアー（進入・離陸方向）12月31日18:27〜1日10:00・強風12月31日19:00〜1日10:00の特報が発効中。金海06:00：320°15kt（瞬間25kt）、視程10,000m、−2.0℃、特報なし。 公式出典：Korea Airports Corporation — Jeju Airport・Flight board, read 06:50 KST（2027-01-01 06:50 KST）。Korea Travel Bible（Korea Now）が2027-01-01 07:14 KSTに確認：https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01"
+          "long": "済州空港06:00 KST：弱い雪0.9℃、風330°26kt（瞬間43kt）、視程2,500m、全滑走路ウィンドシアー。KACボード07:26 KSTでは92便が欠航 — 国内89便（出発43・到着46。事前欠航54便・本日欠航35便）と国際3便（春秋航空9C）—、23便が遅延（国内13・国際10）。仁川06:30：310°17kt、視程10,000m、−9.4℃、航空気象庁のウィンドシアー（進入・離陸方向）12月31日18:27〜1日10:00・強風12月31日19:00〜1日10:00の特報が発効中。金海06:00：320°15kt（瞬間25kt）、視程10,000m、−2.0℃、特報なし。 公式出典：Korea Airports Corporation — Jeju Airport・Flight board, read 07:26 KST（2027-01-01 07:26 KST）。Korea Travel Bible（Korea Now）が2027-01-01 07:14 KSTに確認：https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01"
         },
         "corrections": [],
-        "rev": 2,
-        "contentHash": "sha256:2da54406d80ad847939fdf45a4e79f421ca691c68680aee7626d8bdae1055d1b"
+        "rev": 3,
+        "contentHash": "sha256:13e71691817ac33d88e1e63a842e21af512dc8f36a341028e3dc6ca55e917957"
       }
     },
     {

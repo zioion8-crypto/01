@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "en",
     "canonical": "https://koreatravelbible.com/en/alerts/",
-    "updated": "2027-01-01T07:13:36+09:00",
+    "updated": "2027-01-01T07:41:30+09:00",
     "checked": "2027-01-01T07:14:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -56,23 +56,23 @@
     {
       "id": "tag:koreatravelbible.com,2027:wire/2027-01-01-jeju-airport-0400/en",
       "url": "https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01",
-      "title": "Jeju Airport: 80 flights cancelled — 77 domestic and 3 international, 21 delayed; 06:00 snow, wind shear all runways",
-      "summary": "Jeju Airport at 06:00 KST: light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all runways. The KAC Jeju board at 06:50 KST showed 80 flights cancelled — 77 domestic (34 departures, 43 arrivals; 54 pre-cancelled and 23 cancelled today) and 3 international (Spring Airlines 9C) — with 21 delayed (10 domestic, 11 international). Incheon at 06:30: 310° 17 kt, 10,000 m, −9.4 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 Jan. Gimhae at 06:00: 320° 15 kt gust 25 kt, 10,000 m, −2.0 °C, no advisory.",
-      "content_text": "Jeju Airport: 80 flights cancelled — 77 domestic and 3 international, 21 delayed; 06:00 snow, wind shear all runways\nSource: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 07:14 KST) https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01",
+      "title": "Jeju Airport: 92 flights cancelled — 89 domestic and 3 international, 23 delayed; 06:00 snow, wind shear all runways",
+      "summary": "Jeju Airport at 06:00 KST: light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all runways. The KAC Jeju board at 07:26 KST showed 92 flights cancelled — 89 domestic (43 departures, 46 arrivals; 54 pre-cancelled and 35 cancelled today) and 3 international (Spring Airlines 9C) — with 23 delayed (13 domestic, 10 international). Incheon at 06:30: 310° 17 kt, 10,000 m, −9.4 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 Jan. Gimhae at 06:00: 320° 15 kt gust 25 kt, 10,000 m, −2.0 °C, no advisory.",
+      "content_text": "Jeju Airport: 92 flights cancelled — 89 domestic and 3 international, 23 delayed; 06:00 snow, wind shear all runways\nSource: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 07:14 KST) https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01",
       "date_published": "2027-01-01T04:07:00+09:00",
-      "date_modified": "2027-01-01T07:13:36+09:00",
+      "date_modified": "2027-01-01T07:41:30+09:00",
       "language": "en",
       "tags": [
         "transport"
       ],
-      "glance": "Jeju Airport: 80 flights cancelled; snow, wind shear",
-      "speak": "Jeju Airport cancelled eighty flights, seventy-seven domestic and three international. Light snow and wind shear on all runways.",
+      "glance": "Jeju Airport: 92 flights cancelled; snow, wind shear",
+      "speak": "Jeju Airport cancelled ninety-two flights, eighty-nine domestic and three international. Light snow and wind shear on all runways.",
       "_wire": {
         "eventId": "jeju-airport-2027-01-01",
         "flashId": "2027-01-01-jeju-airport-0400",
         "kind": "change",
         "axis": "transport",
-        "asOf": "2027-01-01T06:50:00+09:00",
+        "asOf": "2027-01-01T07:26:00+09:00",
         "validFrom": "2027-01-01",
         "validTo": "2027-01-01",
         "status": "active",
@@ -82,8 +82,8 @@
           {
             "name": "Korea Airports Corporation — Jeju Airport",
             "url": "https://www.airport.co.kr/jeju/",
-            "ref": "Flight board, read 06:50 KST",
-            "checkedAt": "2027-01-01T06:50:00+09:00",
+            "ref": "Flight board, read 07:26 KST",
+            "checkedAt": "2027-01-01T07:26:00+09:00",
             "official": true
           },
           {
@@ -96,11 +96,11 @@
         ],
         "citation": {
           "short": "Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 07:14 KST) https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01",
-          "long": "Jeju Airport at 06:00 KST: light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all runways. The KAC Jeju board at 06:50 KST showed 80 flights cancelled — 77 domestic (34 departures, 43 arrivals; 54 pre-cancelled and 23 cancelled today) and 3 international (Spring Airlines 9C) — with 21 delayed (10 domestic, 11 international). Incheon at 06:30: 310° 17 kt, 10,000 m, −9.4 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 Jan. Gimhae at 06:00: 320° 15 kt gust 25 kt, 10,000 m, −2.0 °C, no advisory. Official source: Korea Airports Corporation — Jeju Airport, Flight board, read 06:50 KST (2027-01-01 06:50 KST). Checked by Korea Travel Bible (Korea Now) at 2027-01-01 07:14 KST: https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01"
+          "long": "Jeju Airport at 06:00 KST: light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all runways. The KAC Jeju board at 07:26 KST showed 92 flights cancelled — 89 domestic (43 departures, 46 arrivals; 54 pre-cancelled and 35 cancelled today) and 3 international (Spring Airlines 9C) — with 23 delayed (13 domestic, 10 international). Incheon at 06:30: 310° 17 kt, 10,000 m, −9.4 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 Jan. Gimhae at 06:00: 320° 15 kt gust 25 kt, 10,000 m, −2.0 °C, no advisory. Official source: Korea Airports Corporation — Jeju Airport, Flight board, read 07:26 KST (2027-01-01 07:26 KST). Checked by Korea Travel Bible (Korea Now) at 2027-01-01 07:14 KST: https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01"
         },
         "corrections": [],
-        "rev": 2,
-        "contentHash": "sha256:f2ffcfbdc01259a2883fedd2e758bfc1ca52cdec7f40b6fad57b7292c00eb52b"
+        "rev": 3,
+        "contentHash": "sha256:e2f89010751a3bb1cf802bdf0466738165bbc91dee630731f0a0948f8e05d9b7"
       }
     },
     {

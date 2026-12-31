@@ -638,15 +638,15 @@
       "axis": "transport",
       "flashId": "2027-01-01-jeju-airport-0400",
       "kind": "change",
-      "asOf": "2027-01-01T06:50:00+09:00",
+      "asOf": "2027-01-01T07:26:00+09:00",
       "verification": "confirmed",
       "verificationNote": null,
       "sources": [
         {
           "name": "Korea Airports Corporation — Jeju Airport",
           "url": "https://www.airport.co.kr/jeju/",
-          "ref": "Flight board, read 06:50 KST",
-          "checkedAt": "2027-01-01T06:50:00+09:00"
+          "ref": "Flight board, read 07:26 KST",
+          "checkedAt": "2027-01-01T07:26:00+09:00"
         },
         {
           "name": "Aviation Meteorological Office (AMO)",
@@ -656,32 +656,32 @@
         }
       ],
       "title": {
-        "en": "Jeju Airport: 80 flights cancelled — 77 domestic and 3 international, 21 delayed; 06:00 snow, wind shear all runways",
-        "ja": "済州空港：80便欠航（国内77・国際3）・21便遅延、06:00弱い雪・全滑走路ウィンドシアー",
-        "tw": "濟州機場：80班取消（國內77·國際3）·21班延誤，06:00弱雪·全跑道風切",
-        "cn": "济州机场：80班取消（国内77·国际3）·21班延误，06:00弱雪·全跑道风切",
-        "es": "Aeropuerto de Jeju: 80 vuelos cancelados (77 nacionales, 3 internacionales), 21 con retraso; 06:00 nieve, cizalladura en todas las pistas"
+        "en": "Jeju Airport: 92 flights cancelled — 89 domestic and 3 international, 23 delayed; 06:00 snow, wind shear all runways",
+        "ja": "済州空港：92便欠航（国内89・国際3）・23便遅延、06:00弱い雪・全滑走路ウィンドシアー",
+        "tw": "濟州機場：92班取消（國內89·國際3）·23班延誤，06:00弱雪·全跑道風切",
+        "cn": "济州机场：92班取消（国内89·国际3）·23班延误，06:00弱雪·全跑道风切",
+        "es": "Aeropuerto de Jeju: 92 vuelos cancelados (89 nacionales, 3 internacionales), 23 con retraso; 06:00 nieve, cizalladura en todas las pistas"
       },
       "summary": {
-        "en": "Jeju Airport at 06:00 KST: light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all runways. The KAC Jeju board at 06:50 KST showed 80 flights cancelled — 77 domestic (34 departures, 43 arrivals; 54 pre-cancelled and 23 cancelled today) and 3 international (Spring Airlines 9C) — with 21 delayed (10 domestic, 11 international). Incheon at 06:30: 310° 17 kt, 10,000 m, −9.4 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 Jan. Gimhae at 06:00: 320° 15 kt gust 25 kt, 10,000 m, −2.0 °C, no advisory.",
-        "ja": "済州空港06:00 KST：弱い雪0.9℃、風330°26kt（瞬間43kt）、視程2,500m、全滑走路ウィンドシアー。KACボード06:50 KSTでは80便が欠航 — 国内77便（出発34・到着43。事前欠航54便・本日欠航23便）と国際3便（春秋航空9C）—、21便が遅延（国内10・国際11）。仁川06:30：310°17kt、視程10,000m、−9.4℃、航空気象庁のウィンドシアー（進入・離陸方向）12月31日18:27〜1日10:00・強風12月31日19:00〜1日10:00の特報が発効中。金海06:00：320°15kt（瞬間25kt）、視程10,000m、−2.0℃、特報なし。",
-        "tw": "濟州機場06:00 KST：弱雪0.9°C、風330°26kt（陣風43kt）、能見度2,500m、全跑道風切。KAC看板06:50 KST顯示80班取消 — 國內77班（出發34·到達43；預先取消54班、今日取消23班）與國際3班（春秋航空9C）—，21班延誤（國內10·國際11）。仁川06:30：310°17kt、能見度10,000m、−9.4°C，航空氣象廳風切（進近·離陸方向）12月31日18:27〜1日10:00·強風12月31日19:00〜1日10:00特報生效中。金海06:00：320°15kt（陣風25kt）、能見度10,000m、−2.0°C，無特報。",
-        "cn": "济州机场06:00 KST：弱雪0.9°C、风330°26kt（阵风43kt）、能见度2,500m、全跑道风切。KAC看板06:50 KST显示80班取消 — 国内77班（出发34·到达43；预先取消54班、今日取消23班）与国际3班（春秋航空9C）—，21班延误（国内10·国际11）。仁川06:30：310°17kt、能见度10,000m、−9.4°C，航空气象厅风切（进近·起飞方向）12月31日18:27〜1日10:00·强风12月31日19:00〜1日10:00特报生效中。金海06:00：320°15kt（阵风25kt）、能见度10,000m、−2.0°C，无特报。",
-        "es": "Aeropuerto de Jeju a las 06:00 KST: nieve débil, 0,9 °C, viento 330° 26 kt racha 43 kt, visibilidad 2.500 m, cizalladura en todas las pistas. El panel KAC a las 06:50 KST mostró 80 vuelos cancelados — 77 nacionales (34 salidas, 43 llegadas; 54 precancelados y 23 cancelados hoy) y 3 internacionales (Spring Airlines 9C) — con 21 con retraso (10 nacionales, 11 internacionales). Incheon a las 06:30: 310° 17 kt, 10.000 m, −9,4 °C, con avisos AMO de cizalladura (aproximación y despegue) 18:27 31 dic – 10:00 1 ene y viento fuerte 19:00 31 dic – 10:00 1 ene. Gimhae a las 06:00: 320° 15 kt racha 25 kt, 10.000 m, −2,0 °C, sin aviso."
+        "en": "Jeju Airport at 06:00 KST: light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all runways. The KAC Jeju board at 07:26 KST showed 92 flights cancelled — 89 domestic (43 departures, 46 arrivals; 54 pre-cancelled and 35 cancelled today) and 3 international (Spring Airlines 9C) — with 23 delayed (13 domestic, 10 international). Incheon at 06:30: 310° 17 kt, 10,000 m, −9.4 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 Jan. Gimhae at 06:00: 320° 15 kt gust 25 kt, 10,000 m, −2.0 °C, no advisory.",
+        "ja": "済州空港06:00 KST：弱い雪0.9℃、風330°26kt（瞬間43kt）、視程2,500m、全滑走路ウィンドシアー。KACボード07:26 KSTでは92便が欠航 — 国内89便（出発43・到着46。事前欠航54便・本日欠航35便）と国際3便（春秋航空9C）—、23便が遅延（国内13・国際10）。仁川06:30：310°17kt、視程10,000m、−9.4℃、航空気象庁のウィンドシアー（進入・離陸方向）12月31日18:27〜1日10:00・強風12月31日19:00〜1日10:00の特報が発効中。金海06:00：320°15kt（瞬間25kt）、視程10,000m、−2.0℃、特報なし。",
+        "tw": "濟州機場06:00 KST：弱雪0.9°C、風330°26kt（陣風43kt）、能見度2,500m、全跑道風切。KAC看板07:26 KST顯示92班取消 — 國內89班（出發43·到達46；預先取消54班、今日取消35班）與國際3班（春秋航空9C）—，23班延誤（國內13·國際10）。仁川06:30：310°17kt、能見度10,000m、−9.4°C，航空氣象廳風切（進近·離陸方向）12月31日18:27〜1日10:00·強風12月31日19:00〜1日10:00特報生效中。金海06:00：320°15kt（陣風25kt）、能見度10,000m、−2.0°C，無特報。",
+        "cn": "济州机场06:00 KST：弱雪0.9°C、风330°26kt（阵风43kt）、能见度2,500m、全跑道风切。KAC看板07:26 KST显示92班取消 — 国内89班（出发43·到达46；预先取消54班、今日取消35班）与国际3班（春秋航空9C）—，23班延误（国内13·国际10）。仁川06:30：310°17kt、能见度10,000m、−9.4°C，航空气象厅风切（进近·起飞方向）12月31日18:27〜1日10:00·强风12月31日19:00〜1日10:00特报生效中。金海06:00：320°15kt（阵风25kt）、能见度10,000m、−2.0°C，无特报。",
+        "es": "Aeropuerto de Jeju a las 06:00 KST: nieve débil, 0,9 °C, viento 330° 26 kt racha 43 kt, visibilidad 2.500 m, cizalladura en todas las pistas. El panel KAC a las 07:26 KST mostró 92 vuelos cancelados — 89 nacionales (43 salidas, 46 llegadas; 54 precancelados y 35 cancelados hoy) y 3 internacionales (Spring Airlines 9C) — con 23 con retraso (13 nacionales, 10 internacionales). Incheon a las 06:30: 310° 17 kt, 10.000 m, −9,4 °C, con avisos AMO de cizalladura (aproximación y despegue) 18:27 31 dic – 10:00 1 ene y viento fuerte 19:00 31 dic – 10:00 1 ene. Gimhae a las 06:00: 320° 15 kt racha 25 kt, 10.000 m, −2,0 °C, sin aviso."
       },
       "glance": {
-        "en": "Jeju Airport: 80 flights cancelled; snow, wind shear",
-        "ja": "済州空港：80便欠航、弱い雪・ウィンドシアー",
-        "tw": "濟州機場：80班取消，弱雪·風切",
-        "cn": "济州机场：80班取消，弱雪·风切",
-        "es": "Jeju: 80 vuelos cancelados; nieve y cizalladura"
+        "en": "Jeju Airport: 92 flights cancelled; snow, wind shear",
+        "ja": "済州空港：92便欠航、弱い雪・ウィンドシアー",
+        "tw": "濟州機場：92班取消，弱雪·風切",
+        "cn": "济州机场：92班取消，弱雪·风切",
+        "es": "Jeju: 92 vuelos cancelados; nieve y cizalladura"
       },
       "speak": {
-        "en": "Jeju Airport cancelled eighty flights, seventy-seven domestic and three international. Light snow and wind shear on all runways.",
-        "ja": "済州空港は国内77便・国際3便の計80便が欠航です。弱い雪で、全滑走路ウィンドシアーです。",
-        "tw": "濟州機場取消了國內七十七班和國際三班，共八十班。弱雪，全跑道風切。",
-        "cn": "济州机场取消了国内七十七班和国际三班，共八十班。弱雪，全跑道风切。",
-        "es": "El aeropuerto de Jeju canceló ochenta vuelos, setenta y siete nacionales y tres internacionales. Nieve débil y cizalladura en todas las pistas."
+        "en": "Jeju Airport cancelled ninety-two flights, eighty-nine domestic and three international. Light snow and wind shear on all runways.",
+        "ja": "済州空港は国内89便・国際3便の計92便が欠航です。弱い雪で、全滑走路ウィンドシアーです。",
+        "tw": "濟州機場取消了國內八十九班和國際三班，共九十二班。弱雪，全跑道風切。",
+        "cn": "济州机场取消了国内八十九班和国际三班，共九十二班。弱雪，全跑道风切。",
+        "es": "El aeropuerto de Jeju canceló noventa y dos vuelos, ochenta y nueve nacionales y tres internacionales. Nieve débil y cizalladura en todas las pistas."
       }
     }
   }
