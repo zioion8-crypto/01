@@ -1,0 +1,720 @@
+{
+  "meta": {
+    "title": "Korea Now · Shows — Seoul stages, January 2027",
+    "brand": "Korea Now",
+    "section": "Shows",
+    "language": "en",
+    "checkedISO": "2026-12-31",
+    "checkedKst": "2026-12-31 20:10 KST",
+    "scope": "Seoul stages, 1 January – 31 January 2027 (runs that overlap January)",
+    "method": "Each date, venue, price and product below was read on an official venue or booking page on 31 December 2026 (KST). Items not confirmed on an official page are marked 'not listed' or 'check official' and are left out of the structured data.",
+    "aiDisclosure": "Compiled with AI assistance; every fact was checked against the official pages linked under Sources.",
+    "sourcesChecked": "2026-12-31"
+  },
+  "musicals": [
+    {
+      "id": "hamilton",
+      "title": "Musical HAMILTON — Seoul",
+      "sub": "First Seoul run · performed in English",
+      "dates": "Jan 21 – Mar 20, 2027",
+      "start": "2027-01-21",
+      "end": "2027-03-20",
+      "venue": "Sejong Center for the Performing Arts, Grand Theater",
+      "address": "175 Sejong-daero, Jongno-gu, Seoul",
+      "station": "Gwanghwamun (Line 5) Exit 2, 5 min walk",
+      "times": "Tue–Fri 19:30 · Sat–Sun 14:00 & 19:00 · no Monday",
+      "language": "English (original Broadway production)",
+      "caption": "None listed",
+      "age": "Middle school and up",
+      "runtime": "170 min (20 min interval)",
+      "prices": "VIP ₩220,000 · R ₩180,000 · S ₩140,000 · A ₩100,000 · B ₩70,000",
+      "low": 70000,
+      "high": 220000,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "NOL World (English, KRW)",
+          "url": "https://world.nol.com/en/ticket/products/26015650"
+        },
+        {
+          "label": "Clip Service",
+          "url": "https://m-ticket.clipservice.co.kr/Play/PlayDetail?playNum=79530"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NOL World — Musical HAMILTON, Seoul",
+          "url": "https://world.nol.com/en/ticket/products/26015650"
+        },
+        {
+          "label": "Clip Service — HAMILTON Seoul (dates, times, prices)",
+          "url": "https://m-ticket.clipservice.co.kr/Play/PlayDetail?playNum=79530"
+        },
+        {
+          "label": "NOL World — HAMILTON Korea Tour (Gwanghwamun Stn Exit 2, 5 min)",
+          "url": "https://world.nol.com/en/content/festas/01a18681-5306-7687-ad13-007379a6e292"
+        }
+      ],
+      "subtitles": "Korean subtitles not listed on the official booking page."
+    },
+    {
+      "id": "mozart",
+      "title": "Musical MOZART! (8th season)",
+      "sub": "Korean-language production",
+      "dates": "Jan 16 – Mar 14, 2027",
+      "start": "2027-01-16",
+      "end": "2027-03-14",
+      "venue": "Seoul Arts Center, Opera Theater",
+      "address": "2406 Nambusunhwan-ro, Seocho-gu, Seoul",
+      "station": "Nambu Bus Terminal (Line 3) Exit 5, under 10 min walk",
+      "times": "Tue & Thu 19:30 · Wed, Fri, Sat, holidays 14:00 & 19:30 · Sun 15:00 · no Monday · Jan 16: 19:00 only · Jan 17: 14:00 & 19:30",
+      "language": "Korean",
+      "caption": "None listed",
+      "age": "Elementary school and up",
+      "runtime": "170 min (20 min interval)",
+      "prices": "R ₩180,000 · OP ₩180,000 · S ₩150,000 · A ₩120,000 · B ₩90,000",
+      "low": 90000,
+      "high": 180000,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "NOL World (English, KRW)",
+          "url": "https://world.nol.com/en/ticket/places/26001256/products/26017078"
+        },
+        {
+          "label": "Melon Ticket",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214417"
+        },
+        {
+          "label": "Seoul Arts Center",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=76572"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NOL World — Musical MOZART!",
+          "url": "https://world.nol.com/en/ticket/places/26001256/products/26017078"
+        },
+        {
+          "label": "Melon Ticket — MOZART! (times, prices)",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214417"
+        },
+        {
+          "label": "Seoul Arts Center — MOZART! (age, collection rules)",
+          "url": "https://www.sac.or.kr/site/main/show/show_view?SN=76572"
+        },
+        {
+          "label": "Seoul Arts Center — getting here (Nambu Bus Terminal Exit 5)",
+          "url": "https://www.sac.or.kr/site/eng/content/directionGuide"
+        }
+      ],
+      "subtitles": "No English subtitles listed on the official booking page."
+    },
+    {
+      "id": "phantom",
+      "title": "Musical The Phantom of the Opera — 40th anniversary season",
+      "sub": "Korean-language production · AI caption glasses available",
+      "dates": "Dec 22, 2026 – Feb 28, 2027",
+      "start": "2026-12-22",
+      "end": "2027-02-28",
+      "venue": "Blue Square, Woori Bank Hall",
+      "address": "294 Itaewon-ro, Yongsan-gu, Seoul",
+      "station": "Hangangjin (Line 6) Exit 2–3, underground passage to the theatre",
+      "times": "Weekdays 19:30 (matinees 14:30) · Sat 14:00 & 19:00 · Sun 15:00 · no Monday · Jan 1: 14:00 & 19:30",
+      "language": "Korean",
+      "caption": "AI caption glasses ₩15,000 — NOL World product 26017863",
+      "age": "Elementary school and up (8+)",
+      "runtime": "150 min (20 min interval)",
+      "prices": "VIP ₩190,000 · R ₩160,000 · S ₩130,000 · A ₩90,000",
+      "low": 90000,
+      "high": 190000,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "NOL World (English, KRW)",
+          "url": "https://world.nol.com/en/ticket/products/26013995"
+        },
+        {
+          "label": "Caption glasses — NOL World",
+          "url": "https://world.nol.com/en/ticket/products/26017863"
+        },
+        {
+          "label": "Blue Square",
+          "url": "https://www.bluesquare.kr/pages/whatson/view.php?id=847"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Blue Square — The Phantom of the Opera (dates, times, prices)",
+          "url": "https://www.bluesquare.kr/pages/whatson/view.php?id=847"
+        },
+        {
+          "label": "NOL World — Phantom of The Opera",
+          "url": "https://world.nol.com/en/ticket/products/26013995"
+        },
+        {
+          "label": "NOL World — Caption Glasses Rental, Phantom (₩15,000)",
+          "url": "https://world.nol.com/en/ticket/products/26017863"
+        },
+        {
+          "label": "Blue Square — getting here (Hangangjin Stn underground link)",
+          "url": "https://www.bluesquare.kr/pages/cs/contact.php"
+        }
+      ],
+      "subtitles": "AI caption glasses — see Captions below."
+    },
+    {
+      "id": "wuthering-heights",
+      "title": "Musical Wuthering Heights — World Premiere",
+      "sub": "Korean-language production",
+      "dates": "Jan 26 – Feb 28, 2027",
+      "start": "2027-01-26",
+      "end": "2027-02-28",
+      "venue": "Seoul Arts Center, CJ Towol Theater",
+      "address": "2406 Nambusunhwan-ro, Seocho-gu, Seoul",
+      "station": "Nambu Bus Terminal (Line 3) Exit 5, under 10 min walk",
+      "times": "Tue–Fri 19:30 · Sat–Sun & holidays 14:00 & 19:30 · no Monday · Jan 26: 19:00 only · Feb 3: 14:00 & 19:30",
+      "language": "Korean",
+      "caption": "None listed",
+      "age": "Middle school and up",
+      "runtime": "170 min (20 min interval)",
+      "prices": "R ₩150,000 · S ₩110,000 · A ₩70,000",
+      "low": 70000,
+      "high": 150000,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "NOL World (English, KRW)",
+          "url": "https://world.nol.com/en/ticket/products/26017294"
+        },
+        {
+          "label": "Ticketlink",
+          "url": "https://www.ticketlink.co.kr/product/67611"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ticketlink — Wuthering Heights (dates, times, prices)",
+          "url": "https://www.ticketlink.co.kr/product/67611"
+        },
+        {
+          "label": "NOL World — Wuthering Heights, World Premiere",
+          "url": "https://world.nol.com/en/ticket/products/26017294"
+        }
+      ],
+      "subtitles": "None listed — no caption glasses product on the official pages."
+    },
+    {
+      "id": "along-with-the-gods",
+      "title": "Musical Singwa Hamkke: Jeoseungpyeon (Along with the Gods — The Afterlife)",
+      "sub": "Seoul Performing Arts Company · 6th season · Korean-language production",
+      "dates": "Jan 23 – Feb 6, 2027",
+      "start": "2027-01-23",
+      "end": "2027-02-06",
+      "venue": "National Theater of Korea, Haeoreum Theater",
+      "address": "59 Jangchungdan-ro, Jung-gu, Seoul",
+      "station": "Dongguk Univ. (Line 3) Exit 6, 10–15 min walk; theatre shuttle before and after shows",
+      "times": "Tue, Thu, Fri 19:30 · Wed 14:30 & 19:30 · Sat 14:00 & 19:00 · Sun 14:00 · no Monday",
+      "language": "Korean",
+      "caption": "None listed",
+      "age": "Elementary school and up",
+      "runtime": "155 min (15 min interval)",
+      "prices": "R ₩110,000 · S ₩80,000 · A ₩50,000 · B ₩30,000 (opens later)",
+      "low": 30000,
+      "high": 110000,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "National Theater of Korea",
+          "url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267255"
+        }
+      ],
+      "sources": [
+        {
+          "label": "National Theater of Korea — Singwa Hamkke: Jeoseungpyeon",
+          "url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267255"
+        },
+        {
+          "label": "National Theater of Korea — getting here and shuttle",
+          "url": "https://www.ntok.go.kr/ntok/lm/location/locationMapView.do?mi=21040"
+        }
+      ],
+      "subtitles": "None listed — no caption glasses product on the official page."
+    },
+    {
+      "id": "attorney-woo",
+      "title": "Musical Extraordinary Attorney Woo — premiere",
+      "sub": "New stage musical based on the TV drama · Korean-language production",
+      "dates": "Jan 17 – Feb 6, 2027",
+      "start": "2027-01-17",
+      "end": "2027-02-06",
+      "venue": "Ticketlink 1975 Theater",
+      "address": "441 Gwangnaru-ro, Gwangjin-gu, Seoul",
+      "station": "Children's Grand Park (Line 7) Exit 2, about 200 m",
+      "times": "Wed–Fri 19:30 · Sat–Sun 13:00 & 18:00 · no Monday or Tuesday · Jan 24: 13:00 only",
+      "language": "Korean",
+      "caption": "None listed",
+      "age": "Elementary school and up",
+      "runtime": "160 min (20 min interval)",
+      "prices": "VIP ₩150,000 · R ₩130,000 · S ₩100,000",
+      "low": 100000,
+      "high": 150000,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "Ticketlink 1975 Theater",
+          "url": "https://1975theater.ticketlink.co.kr/product/548"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ticketlink 1975 Theater — Extraordinary Attorney Woo",
+          "url": "https://1975theater.ticketlink.co.kr/product/548"
+        },
+        {
+          "label": "Ticketlink notice — ticket open (dates, times, prices, run time)",
+          "url": "https://www.ticketlink.co.kr/help/notice/66721"
+        },
+        {
+          "label": "Ticketlink 1975 Theater — hall guide (Children's Grand Park Stn Exit 2, 200 m)",
+          "url": "https://1975theater.ticketlink.co.kr/intro/hall"
+        }
+      ],
+      "subtitles": "None listed — no caption glasses product on the official pages."
+    }
+  ],
+  "longRuns": [
+    {
+      "id": "frozen",
+      "title": "Musical Frozen — Korean premiere",
+      "dates": "Aug 13, 2026 – Mar 1, 2027",
+      "start": "2026-08-13",
+      "end": "2027-03-01",
+      "venue": "Charlotte Theater, Jamsil",
+      "address": "240 Olympic-ro, Songpa-gu, Seoul",
+      "station": "Jamsil (Lines 2 & 8) Exit 3, 5 min walk",
+      "times": "Tue–Thu 19:30 · Fri 14:30 & 19:30 · Sat 14:00 & 19:00 · Sun 15:00 · no Monday · Jan 1: 14:00 & 19:00",
+      "language": "Korean",
+      "caption": "Caption glasses: offered — check the official page",
+      "age": "8 and over",
+      "runtime": "135 min (20 min interval)",
+      "prices": "VIP ₩190,000 · R ₩160,000 · S ₩130,000 · A ₩90,000",
+      "low": 90000,
+      "high": 190000,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "NOL World",
+          "url": "https://world.nol.com/en/ticket/products/26007416"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NOL World — Musical Frozen",
+          "url": "https://world.nol.com/en/ticket/products/26007416"
+        },
+        {
+          "label": "Clip Service — Frozen (Jamsil Stn Exit 3, 5 min)",
+          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79228"
+        }
+      ],
+      "subtitles": "Caption glasses offered — price not shown on the NOL World page checked; check official."
+    },
+    {
+      "id": "chicago",
+      "title": "Musical Chicago",
+      "dates": "Dec 5, 2026 – Mar 14, 2027",
+      "start": "2026-12-05",
+      "end": "2027-03-14",
+      "venue": "LG Arts Center Seoul, LG Signature Hall",
+      "address": "136 Magokjungang-ro, Gangseo-gu, Seoul",
+      "station": "Magongnaru (Line 9, Airport Railroad) Exit 3–4, underground link",
+      "times": "Tue–Thu 19:30 · Fri 15:00 & 19:30 · Sat 14:00 & 18:30 · Sun 14:00 · no Monday · Jan 1: 14:00 & 18:30",
+      "language": "Korean",
+      "caption": "No caption glasses listed",
+      "age": "14 and over",
+      "runtime": "145 min (20 min interval)",
+      "prices": "OP/VIP ₩170,000 · Chicago ₩160,000 · R ₩150,000 · S ₩110,000 · A ₩80,000",
+      "low": 80000,
+      "high": 170000,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "NOL World",
+          "url": "https://world.nol.com/en/ticket/products/L0000150"
+        },
+        {
+          "label": "LG Arts Center Seoul",
+          "url": "https://www.lgart.com/product/ko/performance/252983"
+        }
+      ],
+      "sources": [
+        {
+          "label": "LG Arts Center Seoul — Chicago (dates, times, prices)",
+          "url": "https://www.lgart.com/product/ko/performance/252983"
+        },
+        {
+          "label": "NOL World — The Musical CHICAGO",
+          "url": "https://world.nol.com/en/ticket/products/L0000150"
+        },
+        {
+          "label": "LG Arts Center Seoul — getting here (Magongnaru Stn)",
+          "url": "https://www.lgart.com/theaterguide/location"
+        }
+      ],
+      "subtitles": "None listed."
+    },
+    {
+      "id": "sweeney-todd",
+      "title": "Musical Sweeney Todd — 10th anniversary",
+      "dates": "Dec 4, 2026 – May 2, 2027",
+      "start": "2026-12-04",
+      "end": "2027-05-02",
+      "venue": "D Cube Link Art Center, Sindorim",
+      "address": "662 Gyeongin-ro, Guro-gu, Seoul",
+      "station": "Sindorim (Lines 1 & 2) Exit 1, about 1 min",
+      "times": "Tue, Thu, Fri 19:30 · Wed 14:30 & 19:30 · Sat & holidays 14:00 & 19:00 · Sun 13:00 & 18:00 · no Monday · Jan 1: 19:00 only",
+      "language": "Korean",
+      "caption": "No caption glasses listed",
+      "age": "14 and over",
+      "runtime": "170 min (20 min interval)",
+      "prices": "VIP ₩180,000 · R ₩150,000 · S ₩110,000 · A ₩80,000",
+      "low": 80000,
+      "high": 180000,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "Ticketlink",
+          "url": "https://www.ticketlink.co.kr/product/66145"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ticketlink — Sweeney Todd 10th anniversary",
+          "url": "https://www.ticketlink.co.kr/product/66145"
+        },
+        {
+          "label": "D Cube Link Art Center — Sweeney Todd (venue page)",
+          "url": "http://www.d3art.co.kr/oart/OAFRNow.droafr?id=123"
+        }
+      ],
+      "subtitles": "None listed."
+    },
+    {
+      "id": "rebecca",
+      "title": "Musical Rebecca",
+      "dates": "Nov 24, 2026 – Mar 14, 2027",
+      "start": "2026-11-24",
+      "end": "2027-03-14",
+      "venue": "Chungmu Arts Center, Grand Theater",
+      "address": "387 Toegye-ro, Jung-gu, Seoul",
+      "station": "Sindang (Line 6) Exit 9, 50 m · Line 2 Sindang Exit 1, 150 m",
+      "times": "See the official schedule",
+      "language": "Korean",
+      "caption": "AI caption glasses ₩15,000 — NOL World product 26014627",
+      "age": "8 and over",
+      "runtime": "170 min (20 min interval)",
+      "prices": "See the official booking page",
+      "low": null,
+      "high": null,
+      "track": "musical",
+      "booking": [
+        {
+          "label": "Caption glasses — NOL World",
+          "url": "https://world.nol.com/en/ticket/products/26014627"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NOL World — REBECCA Subtitle Glasses (₩15,000)",
+          "url": "https://world.nol.com/en/ticket/products/26014627"
+        },
+        {
+          "label": "Chungmu Arts Center — getting here",
+          "url": "https://www.caci.or.kr/home/display/region/content/JSVFZ1lpQ3hGa1FkKytvenpuOFZtdXNQRmgvdTZ0bTZaM1daL2toU2tkaEVTbz0%3D"
+        }
+      ],
+      "subtitles": "AI caption glasses ₩15,000 — see Captions."
+    }
+  ],
+  "captions": {
+    "intro": "Caption glasses are a separate booking from the show ticket. The two products below show a price of ₩15,000 on the official NOL World pages checked on 31 December 2026; the lenses show subtitles for a Korean-language show. Per-show limits and pick-up rules are set by each venue — read them on the booking screen.",
+    "items": [
+      {
+        "id": "phantom-glasses",
+        "show": "The Phantom of the Opera",
+        "theatre": "Blue Square, Woori Bank Hall",
+        "dates": "Dec 18, 2026 – Feb 28, 2027",
+        "price": "₩15,000",
+        "product": "Caption Glasses Rental — NOL World 26017863",
+        "url": "https://world.nol.com/en/ticket/products/26017863"
+      },
+      {
+        "id": "rebecca-glasses",
+        "show": "Rebecca",
+        "theatre": "Chungmu Arts Center, Grand Theater",
+        "dates": "Nov 24, 2026 – Mar 14, 2027",
+        "price": "₩15,000",
+        "product": "Subtitle Glasses Pre-order — NOL World 26014627",
+        "url": "https://world.nol.com/en/ticket/products/26014627"
+      }
+    ],
+    "tip": "A secondary guide (KONTENX, 30 Dec 2026) adds, for Phantom: about 20 pairs per show, reservations up to three hours before, and pick-up at the lobby from one hour to ten minutes before the curtain; it also lists Frozen caption glasses at ₩20,000. None of those limits was listed on the official pages checked here — confirm on the booking screen."
+  },
+  "concerts": [
+    {
+      "id": "stray-kids",
+      "title": "Stray Kids World Tour — RUN IT SEOUL SPECIAL",
+      "sub": "Gocheok Sky Dome",
+      "dates": "Jan 1 – 2, 2027",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "venue": "Gocheok Sky Dome",
+      "address": "430 Gyeongin-ro, Guro-gu, Seoul",
+      "station": "Guil (Line 1) Exit 2, about 3 min walk",
+      "times": "Jan 1: 18:00 · Jan 2: 17:00",
+      "age": "7 and over",
+      "prices": "SR ₩165,000 · R ₩143,000 · S ₩132,000",
+      "low": 132000,
+      "high": 165000,
+      "track": "concert",
+      "booking": [
+        {
+          "label": "NOL World",
+          "url": "https://world.nol.com/en/ticket/products/26016788"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NOL World — Stray Kids RUN IT SEOUL SPECIAL",
+          "url": "https://world.nol.com/en/ticket/products/26016788"
+        },
+        {
+          "label": "JYP notice — dates and times",
+          "url": "https://straykids.jype.com/notice/b6bj5grg"
+        }
+      ]
+    },
+    {
+      "id": "nct-wish",
+      "title": "NCT WISH 2nd Concert Tour — INTO THE WISH: Face Our WISH in Seoul",
+      "sub": "Gocheok Sky Dome",
+      "dates": "Jan 14 – 16, 2027",
+      "start": "2027-01-14",
+      "end": "2027-01-16",
+      "venue": "Gocheok Sky Dome",
+      "address": "430 Gyeongin-ro, Guro-gu, Seoul",
+      "station": "Guil (Line 1) Exit 2, about 3 min walk",
+      "times": "Jan 14: 19:00 · Jan 15: 18:00 · Jan 16: 17:00",
+      "age": "7 and over",
+      "prices": "VIP ₩220,000 · General ₩165,000",
+      "low": 165000,
+      "high": 220000,
+      "track": "concert",
+      "booking": [
+        {
+          "label": "Melon Ticket",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214071"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Melon Ticket — NCT WISH in Seoul (mobile ticket only)",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214071"
+        }
+      ]
+    },
+    {
+      "id": "taeyeon",
+      "title": "TAEYEON CONCERT — F.L.Y. in Seoul",
+      "sub": "KSPO DOME, Olympic Park",
+      "dates": "Jan 15 – 17, 2027",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "venue": "KSPO DOME (Olympic Gymnastics Arena)",
+      "address": "424 Olympic-ro, Songpa-gu, Seoul",
+      "station": "Olympic Park (Lines 5 & 9) Exit 3",
+      "times": "Jan 15: 19:00 · Jan 16: 17:00 · Jan 17: 17:00",
+      "age": "7 and over",
+      "prices": "All seats ₩165,000 (restricted view the same)",
+      "low": 165000,
+      "high": 165000,
+      "track": "concert",
+      "booking": [
+        {
+          "label": "Melon Ticket",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214353"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Melon Ticket — TAEYEON F.L.Y. in Seoul",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214353"
+        },
+        {
+          "label": "Olympic Park — KSPO DOME transport (Olympic Park Stn Exit 3)",
+          "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?evtSeq=5175&mid=a20301010200"
+        }
+      ]
+    },
+    {
+      "id": "plave",
+      "title": "2026 PLAVE World Tour [KEEP IT MANIC] Encore",
+      "sub": "Gocheok Sky Dome",
+      "dates": "Jan 22 – 24, 2027",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "venue": "Gocheok Sky Dome",
+      "address": "430 Gyeongin-ro, Guro-gu, Seoul",
+      "station": "Guil (Line 1) Exit 2, about 3 min walk",
+      "times": "Jan 22: 19:00 · Jan 23: 18:00 · Jan 24: 17:00",
+      "age": "12 and over",
+      "prices": "VIP ₩198,000 · General ₩154,000",
+      "low": 154000,
+      "high": 198000,
+      "track": "concert",
+      "booking": [
+        {
+          "label": "NOL World",
+          "url": "https://world.nol.com/en/ticket/products/26016784"
+        }
+      ],
+      "sources": [
+        {
+          "label": "NOL World — PLAVE KEEP IT MANIC Encore",
+          "url": "https://world.nol.com/en/ticket/products/26016784"
+        },
+        {
+          "label": "PLAVE Weverse notice — dates, times, prices",
+          "url": "https://weverse.io/plave/notice/41168?hl=ko"
+        }
+      ]
+    },
+    {
+      "id": "epik-high",
+      "title": "2027 Epik High Concert",
+      "sub": "KSPO DOME, Olympic Park",
+      "dates": "Jan 22 – 24, 2027",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "venue": "KSPO DOME (Olympic Gymnastics Arena)",
+      "address": "424 Olympic-ro, Songpa-gu, Seoul",
+      "station": "Olympic Park (Lines 5 & 9) Exit 3",
+      "times": "Jan 22: 20:00 · Jan 23: 18:00 · Jan 24: 16:00",
+      "age": "12 and over",
+      "prices": "R ₩176,000 · S ₩165,000 · A ₩154,000 · restricted view ₩143,000",
+      "low": 143000,
+      "high": 176000,
+      "track": "concert",
+      "booking": [
+        {
+          "label": "Melon Ticket",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=213943"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Melon Ticket — 2027 Epik High Concert (added seats opened 28 Dec)",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=213943"
+        }
+      ]
+    },
+    {
+      "id": "ive",
+      "title": "IVE World Tour — SHOW WHAT I AM, Encore",
+      "sub": "KSPO DOME, Olympic Park",
+      "dates": "Jan 29 – 31, 2027",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "venue": "KSPO DOME (Olympic Gymnastics Arena)",
+      "address": "424 Olympic-ro, Songpa-gu, Seoul",
+      "station": "Olympic Park (Lines 5 & 9) Exit 3",
+      "times": "Jan 29: 19:30 · Jan 30: 18:00 · Jan 31: 16:00",
+      "age": "7 and over",
+      "prices": "VIP ₩198,000 · General ₩154,000 · restricted view ₩154,000",
+      "low": 154000,
+      "high": 198000,
+      "track": "concert",
+      "booking": [
+        {
+          "label": "Melon Ticket",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214368"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Melon Ticket — IVE SHOW WHAT I AM Encore",
+          "url": "https://ticket.melon.com/performance/index.htm?prodId=214368"
+        }
+      ]
+    }
+  ],
+  "venues": [
+    {
+      "id": "gocheok",
+      "name": "Gocheok Sky Dome",
+      "line": "Line 1 · Guil Station",
+      "access": "Guil Station Exit 2, about 3 min on foot. If Guil is packed: Guro Station Exit 2 is about 20 min on foot, Gaebong Station Exit 2 about 15 min, or take a bus (160 and others) from Sindorim Station Exit 1 or 5 for three stops.",
+      "returns": "After a full house the ticket hall and platform at Guil fill quickly. Walk or ride one stop to Guro or Sindorim for a more open train — and check the last train for your direction before the encore.",
+      "source": {
+        "label": "Seoul Facilities Corporation — Gocheok Sky Dome directions",
+        "url": "https://www.sisul.or.kr/open_content/skydome/introduce/location.jsp"
+      }
+    },
+    {
+      "id": "kspo",
+      "name": "KSPO DOME, Olympic Park",
+      "line": "Lines 5 & 9 · Olympic Park Station",
+      "access": "Olympic Park Station Exit 3 (the arena also lists Exit 3–4 on the park's own guide). Nearest park gates: East Gate 2 and North Gate 2. Parking P5 is open 06:00–22:00 with 181 spaces.",
+      "returns": "The walk back through Olympic Park leads to the Line 5 and Line 9 platforms of Olympic Park Station. The last train in each direction differs — check yours before the show.",
+      "source": {
+        "label": "Olympic Park — KSPO DOME transport",
+        "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?evtSeq=5175&mid=a20301010200"
+      }
+    },
+    {
+      "id": "jamsil",
+      "name": "Charlotte Theater, Jamsil",
+      "line": "Lines 2 & 8 · Jamsil Station",
+      "access": "Jamsil Station Exit 3, about 5 min walk past the Lotte Hotel entrance. This is the musical Frozen's theatre through Mar 1.",
+      "returns": "Jamsil is a Line 2 and Line 8 interchange beside Lotte World, so trains stay busy after a show. Check the last train for your line before the final act.",
+      "source": {
+        "label": "Clip Service — Charlotte Theater directions",
+        "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79228"
+      }
+    },
+    {
+      "id": "inspire",
+      "name": "Inspire Arena, Incheon",
+      "line": "Airport Railroad · Airport Cargo Terminal Station",
+      "access": "Free arena shuttle from Airport Cargo Terminal Station Exit 2 before the show (runs from 5 hours before the start until start time). The resort's airport shuttles run every 30 min: Terminal 1 08:15–22:15, Terminal 2 05:00–23:00.",
+      "returns": "After the show a free shuttle runs to Incheon Airport Terminal 2 for up to 1 h 30 after the end, with a final departure at 23:30. Confirm the shuttle on your event's notice, and if you are going on into Seoul late, check the airport's last train before the show.",
+      "source": {
+        "label": "Inspire Resorts — getting here and shuttle times",
+        "url": "https://www.inspireresorts.com/ko/about-us/getting-here"
+      }
+    }
+  ],
+  "tools": [
+    {
+      "label": "Luggage locker sizes",
+      "note": "Will a 28-inch case fit a Seoul subway locker? Sizes and 2026 prices.",
+      "url": "/tools/locker-fit/"
+    },
+    {
+      "label": "Seoul subway map & fares",
+      "note": "Lines 2–6 and the airport railroad, fare basics, and what a late-night ride means.",
+      "url": "/tools/seoul-transit-map/"
+    },
+    {
+      "label": "Climate Card or T-money",
+      "note": "₩1,550 a ride, or a ₩5,000 day pass — which one pays off.",
+      "url": "/tools/subway-cost-calc/"
+    },
+    {
+      "label": "Incheon Airport after the last train",
+      "note": "Night bus, taxi and first train if you fly in or out late.",
+      "url": "/tools/night-arrival/"
+    }
+  ]
+}
