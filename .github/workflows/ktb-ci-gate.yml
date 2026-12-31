@@ -1,0 +1,83 @@
+name: ktb-ci-gate
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ktb-ci-gate-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    name: Static · Policy · Consistency · Eval gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Python syntax check (tracked *.py)
+        run: |
+          git ls-files '*.py' | xargs -r python3 -m py_compile
+          echo "py_compile: $(git ls-files '*.py' | wc -l) files OK"
+
+      - name: SEO signal check (sitemap · canonical · hreflang · title/desc)
+        run: python3 .github/scripts/seo_check.py
+
+      - name: Eval regression suite (Pillar 4 · P0 must be 100%)
+        run: python3 scripts/ktb_eval_suite.py
+
+      - name: Self-check deploy (date-bound freshness lines advisory)
+        run: |
+          set +e
+          python3 scripts/self_check_deploy.py > /tmp/self-check.txt 2>&1
+          rc=$?
+          set -e
+          cat /tmp/self-check.txt
+          {
+            echo "## ktb-ci-gate · self_check_deploy (exit $rc)"
+            echo '```'
+            grep -E '^(FAIL|RESULT|SKIP)' /tmp/self-check.txt || echo "no FAIL lines"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          blocking="$(grep '^FAIL ' /tmp/self-check.txt \
+            | grep -v '^FAIL spot-status today ' \
+            | grep -v '^FAIL trending asOf today' \
+            | grep -vE '^FAIL trending [^ ]+ spots>=5' || true)"
+          if [ -n "$blocking" ]; then
+            echo "::error::blocking self-check failures:"
+            echo "$blocking"
+            exit 1
+          fi
+          if [ "$rc" -ne 0 ] && ! grep -q '^FAIL ' /tmp/self-check.txt; then
+            echo "::error::self_check_deploy exited $rc without FAIL lines (crash?)"
+            exit 1
+          fi
+          echo "self_check_deploy: no blocking failures (date-bound freshness lines advisory in CI)"
+
+      - name: Experiment registry status (Pillar 3 · report only, never blocks)
+        run: |
+          python3 scripts/experiment_status.py | tee -a "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Gate summary
+        if: always()
+        run: |
+          {
+            echo "## ktb-ci-gate summary"
+            echo "- ref: \`${{ github.ref }}\` · event: \`${{ github.event_name }}\` · sha: \`${{ github.sha }}\`"
+            echo "- gates: py_compile · seo_check.py · ktb_eval_suite.py · self_check_deploy.py"
+          } >> "$GITHUB_STEP_SUMMARY"
