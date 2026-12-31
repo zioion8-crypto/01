@@ -1,0 +1,340 @@
+{
+ "meta": {
+  "id": "ktb-changelog",
+  "title": "Korea Travel Bible — verified change log",
+  "updated": "2026-12-31",
+  "windowDays": 7,
+  "rule": "Every entry is a fact checked against an official notice, the repository data or a live reading, with its KST time and source link. Corrections stay after the fact is fixed; nothing is edited out. No speculation, no third-party blog links, no personal data.",
+  "types": {
+   "change": {
+    "en": "Change",
+    "ja": "変更",
+    "tw": "變動",
+    "cn": "变动",
+    "es": "Cambio"
+   },
+   "correction": {
+    "en": "Correction",
+    "ja": "訂正",
+    "tw": "更正",
+    "cn": "更正",
+    "es": "Corrección"
+   },
+   "new": {
+    "en": "New",
+    "ja": "新規",
+    "tw": "新增",
+    "cn": "新增",
+    "es": "Nuevo"
+   },
+   "warning": {
+    "en": "Advisory",
+    "ja": "特報",
+    "tw": "特報",
+    "cn": "特报",
+    "es": "Aviso"
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "2026-12-31-alerts-105-of-109",
+   "date": "2026-12-31",
+   "time": "10:05 KST",
+   "type": "correction",
+   "text": {
+    "en": "Our /alerts/ pages in all five languages said 'all 109 open'. That overstated it: 105 of 109 were confirmed today (99 open, 6 open with a notice) and 4 street-level anchors are checked weekly. Corrected in all five editions, the home banner and the feed.",
+    "ja": "/alerts/ の5言語版が「109か所すべて営業」と表記していました。正しくは本日105/109か所を確認（営業99・告知ありの営業6）、残り4か所は週次確認です。5言語版とホームの見出し、フィードを訂正しました。",
+    "tw": "/alerts/ 五種語言版寫「109 處全開」。正確是今天核對 105/109 處（營業 99、有公告 6），其餘 4 處每週核對。五個版本、首頁標題與 RSS 都已更正。",
+    "cn": "/alerts/ 五个语言版写“109 处全开”。正确的是今天核对 105/109 处（营业 99、有公告 6），其余 4 处每周核对。五个版本、首页标题与 RSS 都已更正。",
+    "es": "Las páginas /alerts/ en los cinco idiomas decían «los 109 abiertos». Lo correcto: hoy están confirmados 105 de 109 (99 abiertos, 6 con aviso) y 4 puntos de calle se revisan cada semana. Corregido en las cinco ediciones, la cabecera de portada y el RSS."
+   },
+   "source": {
+    "label": {
+     "en": "Open Today — 105/109 checked",
+     "ja": "今日の109スポット（105/109確認）",
+     "tw": "今日 109 處清單（105/109 已核對）",
+     "cn": "今日 109 个地点（105/109 已核对）",
+     "es": "Open Today — 105/109 comprobados"
+    },
+    "url": "https://koreatravelbible.com/open-today/"
+   }
+  },
+  {
+   "id": "2026-12-31-kma-12-354-wind-wave",
+   "date": "2026-12-31",
+   "time": "08:00 KST",
+   "type": "warning",
+   "text": {
+    "en": "KMA special report 12-354 (issued 06:00, effective 08:00) puts a wind-wave advisory on three outer sea zones — the South Sea east outer sea, and the Jeju south-east and south-west outer seas. No land advisory is in effect in Seoul, Incheon, Busan or Jeju; the dry advisory remains for the Gangwon east coast and Uljin.",
+    "ja": "気象庁 第12-354号（06:00発表・08:00発効）で、外海3海域 — 南海東部外海、済州道南東遠海、南西遠海に風浪注意報が発効。ソウル・仁川・釜山・済州の陸上に発効中の特報はなく、江原東海岸・蔚珍に乾燥注意報が残ります。",
+    "tw": "氣象廳 第12-354號（06:00 發布、08:00 生效）對 3 處外海發布風浪注意報：南海東部外海、濟州道東南遠海、西南遠海。首爾、仁川、釜山、濟州陸上無生效特報；江原東海岸與蔚珍仍有乾燥注意報。",
+    "cn": "气象厅 第12-354号（06:00 发布、08:00 生效）对 3 处外海发布风浪注意报：南海东部外海、济州道东南远海、西南远海。首尔、仁川、釜山、济州陆地无生效特报；江原东海岸与蔚珍仍有干燥注意报。",
+    "es": "El boletín especial 12-354 de la KMA (emitido 06:00, en vigor 08:00) pone aviso de oleaje en tres zonas exteriores: mar exterior al este del Mar del Sur y las zonas exteriores sureste y suroeste de Jeju. No hay aviso terrestre en Seúl, Incheon, Busan ni Jeju; sigue el aviso de sequedad en la costa este de Gangwon y Uljin."
+   },
+   "source": {
+    "label": {
+     "en": "KMA special report 12-354 (weather.go.kr)",
+     "ja": "気象庁 特報 第12-354号（weather.go.kr）",
+     "tw": "氣象廳 特報 第12-354號（weather.go.kr）",
+     "cn": "气象厅 特报 第12-354号（weather.go.kr）",
+     "es": "Boletín especial 12-354 de la KMA (weather.go.kr)"
+    },
+    "url": "https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do"
+   }
+  },
+  {
+   "id": "2026-12-31-jeju-precancel-5-international",
+   "date": "2026-12-31",
+   "time": "06:52 KST",
+   "type": "correction",
+   "text": {
+    "en": "Jeju Airport: our 04:05 read said no flight was pre-cancelled. The 06:52 KAC flight board showed 5 international flights pre-cancelled, all Spring Airlines (9C) — 2 departures (Yangzhou, Shanghai/Pudong) and 3 arrivals (Yangzhou, Ningbo, Shanghai/Pudong). No domestic flight is pre-cancelled.",
+    "ja": "済州空港：04:05時点の当方の確認では事前欠航なしでしたが、06:52のKAC運航ボードでは国際線5便（すべて春秋航空9C）が事前欠航 — 出発2便（揚州・上海浦東）、到着3便（揚州・寧波・上海浦東）。国内線の事前欠航はありません。",
+    "tw": "濟州機場：我們 04:05 的查看顯示沒有預先取消；06:52 KAC 航班看板顯示國際線 5 班預先取消，全是春秋航空（9C）：出發 2 班（揚州、上海浦東）、抵達 3 班（揚州、寧波、上海浦東）。國內線沒有預先取消。",
+    "cn": "济州机场：我们 04:05 的查看显示没有预先取消；06:52 KAC 航班看板显示国际线 5 班预先取消，全是春秋航空（9C）：出发 2 班（扬州、上海浦东）、抵达 3 班（扬州、宁波、上海浦东）。国内线没有预先取消。",
+    "es": "Aeropuerto de Jeju: nuestra lectura de las 04:05 decía que ningún vuelo estaba precancelado. El panel de KAC de las 06:52 mostró 5 vuelos internacionales precancelados, todos de Spring Airlines (9C): 2 salidas (Yangzhou, Shanghai/Pudong) y 3 llegadas (Yangzhou, Ningbo, Shanghai/Pudong). Ningún vuelo nacional."
+   },
+   "source": {
+    "label": {
+     "en": "Korea Airports Corporation — Jeju Airport board",
+     "ja": "韓国空港公社 済州空港 運航情報",
+     "tw": "韓國空港公社 濟州機場 航班資訊",
+     "cn": "韩国空港公社 济州机场 航班信息",
+     "es": "Korea Airports Corporation — panel de Jeju"
+    },
+    "url": "https://www.airport.co.kr/jeju/"
+   }
+  },
+  {
+   "id": "2026-12-31-alerts-time-placeholder",
+   "date": "2026-12-31",
+   "time": "06:21 KST",
+   "type": "correction",
+   "text": {
+    "en": "The 04:30 build left the placeholder {time} un-filled in 56 places across the five /alerts/ pages (11–12 each). Every copy field now fills the check time, and the build fails if any placeholder is left.",
+    "ja": "04:30のビルドで、/alerts/ 5言語版の56か所（各11〜12か所）に時刻の差し込み記号 {time} がそのまま表示されていました。全項目で確認時刻を差し込むよう修正し、未置換が残るとビルドが失敗する検査を追加しました。",
+    "tw": "/alerts/ 五個語言版各有 11～12 處、合計 56 處，把時間佔位符 {time} 原樣顯示出來（04:30 建置時）。已讓所有文字欄位填入核對時間，並加入殘留佔位符就讓建置失敗的檢查。",
+    "cn": "/alerts/ 五个语言版各有 11～12 处、共 56 处，把时间占位符 {time} 原样显示了出来（04:30 构建时）。已让所有文字栏位填入核对时间，并加入残留占位符就使构建失败的检查。",
+    "es": "La compilación de las 04:30 dejó el marcador {time} sin sustituir en 56 puntos de las cinco páginas /alerts/ (11–12 en cada una). Ahora todos los campos de texto ponen la hora de comprobación y la compilación falla si queda algún marcador."
+   },
+   "source": {
+    "label": {
+     "en": "Korea Travel Bible — /alerts/ (rebuilt)",
+     "ja": "Korea Travel Bible — /alerts/（再ビルド）",
+     "tw": "Korea Travel Bible — /alerts/（重建）",
+     "cn": "Korea Travel Bible — /alerts/（重建）",
+     "es": "Korea Travel Bible — /alerts/ (recompilado)"
+    },
+    "url": "https://koreatravelbible.com/en/alerts/"
+   }
+  },
+  {
+   "id": "2026-12-31-onion-seongsu-weekend-0800",
+   "date": "2026-12-31",
+   "time": "04:30 KST",
+   "type": "change",
+   "text": {
+    "en": "Onion Seongsu (#45) now opens at 08:00 on weekends too — daily 08:00–22:00 (was weekdays 08:00–22:00, weekends 09:00–22:00).",
+    "ja": "オニオン聖水（#45）は週末も08:00開店に — 毎日08:00–22:00（これまでは平日08:00–22:00、週末09:00–22:00）。",
+    "tw": "Onion 聖水（#45）週末也改為 08:00 開門 — 每日 08:00–22:00（原本平日 08:00–22:00、週末 09:00–22:00）。",
+    "cn": "Onion 圣水（#45）周末也改为 08:00 开门 — 每日 08:00–22:00（原本平日 08:00–22:00、周末 09:00–22:00）。",
+    "es": "Onion Seongsu (#45) ahora abre también los fines de semana a las 08:00: todos los días 08:00–22:00 (antes, entre semana 08:00–22:00 y fines de semana 09:00–22:00)."
+   },
+   "source": {
+    "label": {
+     "en": "Visit Seoul — Onion Seongsu",
+     "ja": "ソウル観光公社 Visit Seoul — オニオン聖水",
+     "tw": "首爾觀光公社 Visit Seoul — Onion 聖水",
+     "cn": "首尔观光公社 Visit Seoul — Onion 圣水",
+     "es": "Visit Seoul — Onion Seongsu"
+    },
+    "url": "https://korean.visitseoul.net/area/%EC%B9%B4%ED%8E%98-%EC%96%B4%EB%8B%88%EC%96%B8/KOP020587"
+   }
+  },
+  {
+   "id": "2026-12-31-kma-12-69-preliminary",
+   "date": "2026-12-31",
+   "time": "04:30 KST",
+   "type": "warning",
+   "text": {
+    "en": "KMA preliminary report 12-69 (issued 04:00) gives a strong-wind preliminary notice for today 18:00–24:00 in Incheon, five Gyeonggi cities (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong) and Jeju, and a snow preliminary notice for northern Gyeonggi and inland Gangwon today 12:00–18:00. Preliminary only — no advisory has been issued for them; Seoul is not included.",
+    "ja": "気象庁 予備特報第12-69号（04:00発表）：今日18:00〜24:00の強風予備特報を仁川・京畿5市（安山・始興・金浦・平沢・華城）・済州に、今日12:00〜18:00の大雪予備特報を京畿北部と江原内陸に発表。いずれも予備特報で注意報は未発令、ソウルは含みません。",
+    "tw": "氣象廳 預備特報第12-69號（04:00 發布）：今日 18:00〜24:00 對仁川、京畿 5 市（安山、始興、金浦、平澤、華城）、濟州發布強風預備特報；今日 12:00〜18:00 對京畿北部與江原內陸發布大雪預備特報。僅為預備特報，注意報尚未發布，不含首爾。",
+    "cn": "气象厅 预备特报第12-69号（04:00 发布）：今日 18:00〜24:00 对仁川、京畿 5 市（安山、始兴、金浦、平泽、华城）、济州发布强风预备特报；今日 12:00〜18:00 对京畿北部与江原内陆发布大雪预备特报。仅为预备特报，注意报尚未发布，不含首尔。",
+    "es": "El informe preliminar 12-69 de la KMA (emitido 04:00) da aviso preliminar de viento fuerte para hoy 18:00–24:00 en Incheon, cinco ciudades de Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong) y Jeju, y aviso preliminar de nieve para el norte de Gyeonggi y el interior de Gangwon hoy 12:00–18:00. Solo preliminares: no hay aviso emitido; Seúl no está incluido."
+   },
+   "source": {
+    "label": {
+     "en": "KMA preliminary report 12-69 (weather.go.kr)",
+     "ja": "気象庁 予備特報 第12-69号（weather.go.kr）",
+     "tw": "氣象廳 預備特報 第12-69號（weather.go.kr）",
+     "cn": "气象厅 预备特报 第12-69号（weather.go.kr）",
+     "es": "Informe preliminar 12-69 de la KMA (weather.go.kr)"
+    },
+    "url": "https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do"
+   }
+  },
+  {
+   "id": "2026-12-31-jan-1-closures",
+   "date": "2026-12-31",
+   "time": "04:30 KST",
+   "type": "change",
+   "text": {
+    "en": "Tomorrow, Friday 1 January (New Year's Day), six places close: DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), the National Museum of Korea (#66), Leeum (#78) and MMCA Seoul (#81); the Huinnyeoul info centre is shut too. The N Seoul Tower observatory closes 1 January–31 March (cable car 06:00–23:00 on 1 January).",
+    "ja": "明日1月1日（金）は6か所が休み：DDP（#13）、ザ・現代ソウル（#17）、真珠屋（#53）、国立中央博物館（#66）、リーウム（#78）、MMCAソウル（#81）。ヒンニョル文化村案内センターも休み。Nソウルタワー展望台は1月1日〜3月31日まで閉鎖（1月1日のケーブルカーは06:00〜23:00）。",
+    "tw": "明天 1 月 1 日（五・元旦）6 處休息：DDP（#13）、The Hyundai Seoul（#17）、真珠屋（#53）、國立中央博物館（#66）、Leeum（#78）、MMCA Seoul（#81）；白淺灘服務中心也休息。N首爾塔展望台 1 月 1 日至 3 月 31 日關閉（1 月 1 日纜車 06:00〜23:00）。",
+    "cn": "明天 1 月 1 日（周五·元旦）6 处休息：DDP（#13）、The Hyundai Seoul（#17）、真珠屋（#53）、国立中央博物馆（#66）、Leeum（#78）、MMCA Seoul（#81）；白浅滩服务中心也休息。N首尔塔展望台 1 月 1 日至 3 月 31 日关闭（1 月 1 日缆车 06:00〜23:00）。",
+    "es": "Mañana, viernes 1 de enero (Año Nuevo), cierran seis lugares: DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), Museo Nacional (#66), Leeum (#78) y MMCA Seoul (#81); el centro de información de Huinnyeoul también. El observatorio de N Seoul Tower cierra del 1 de enero al 31 de marzo (teleférico 06:00–23:00 el 1 de enero)."
+   },
+   "source": {
+    "label": {
+     "en": "Open Today — tomorrow's closures (105/109)",
+     "ja": "今日の109スポット — 明日の休み",
+     "tw": "今日 109 處 — 明日公休",
+     "cn": "今日 109 个地点 — 明天休息",
+     "es": "Open Today — cierres de mañana (105/109)"
+    },
+    "url": "https://koreatravelbible.com/open-today/"
+   }
+  },
+  {
+   "id": "2026-12-31-night-arrival-book-night-before",
+   "date": "2026-12-31",
+   "time": "00:46 KST",
+   "type": "new",
+   "text": {
+    "en": "The night-arrival guide now says: landing just after midnight? Book the night before you arrive (a 00:05 arrival on Tuesday needs Monday night's check-in) and message the hotel before you fly to ask them to hold the room for your late arrival. Airport pickup and hotel shuttles are still booked for the day your flight lands.",
+    "ja": "深夜到着ガイドに追記：深夜0時過ぎに着陸するなら、到着前夜から宿を予約（火曜00:05着なら月曜のチェックイン）し、出発前に宿へ連絡して遅い到着でも部屋を確保しておいてもらう。空港送迎・ホテルのシャトルはフライト到着日に予約する。",
+    "tw": "深夜抵達指南新增：若在午夜過後降落，請預訂抵達前一晚的住宿（週二 00:05 抵達要訂週一入住），並在出發前聯絡飯店，請對方為晚到的你保留房間。機場接送與飯店接駁仍預訂在航班降落當天。",
+    "cn": "深夜抵达指南新增：若在午夜过后降落，请预订抵达前一晚的住宿（周二 00:05 抵达要订周一入住），并在出发前联系酒店，请对方为晚到的你保留房间。机场接送与酒店接驳仍预订在航班降落当天。",
+    "es": "La guía de llegada nocturna añade: ¿aterrizas pasada la medianoche? Reserva la noche anterior a tu llegada (un aterrizaje a las 00:05 del martes necesita el check-in del lunes) y escribe al hotel antes de volar para que guarde la habitación a tu llegada tardía. El traslado del aeropuerto y el shuttle del hotel se reservan para el día en que aterriza tu vuelo."
+   },
+   "source": {
+    "label": {
+     "en": "Korea Travel Bible — night arrival guide",
+     "ja": "Korea Travel Bible — 深夜到着ガイド",
+     "tw": "Korea Travel Bible — 深夜抵達指南",
+     "cn": "Korea Travel Bible — 深夜抵达指南",
+     "es": "Korea Travel Bible — guía de llegada nocturna"
+    },
+    "url": "https://koreatravelbible.com/tools/night-arrival/"
+   }
+  },
+  {
+   "id": "2026-12-30-ktx-seollal-2027-schedule",
+   "date": "2026-12-30",
+   "time": "20:46 KST",
+   "type": "new",
+   "text": {
+    "en": "The KTX booking-open calculator now carries KORAIL's confirmed 2027 Seollal schedule (travel 5–9 February): general booking 11–13 January 07:00–13:00 KST by route (11th Honam·Jeolla·Jungang·Gangneung·Jungbunaeryuk; 12th Gyeongbu·Gyeongjeon·Donghae; 13th ITX·Mugunghwa and all other routes), payment 14–17 January, leftover seats from 13 January 15:00 KST (KORAIL notices 27267·27266).",
+    "ja": "KTX予約開始計算ツールに、コレイルが確定した2027年旧正月の予約日程を反映（乗車日2月5〜9日）：一般予約は1月11〜13日の各日07:00〜13:00 KST（11日 湖南・全羅・中央・江陵・中部内陸、12日 京釜・慶全・東海、13日 ITX・ムグンファなど全路線）、決済1月14〜17日、残席は1月13日15:00 KSTから（コレイル告知27267・27266）。",
+    "tw": "KTX 開賣計算器已加入 KORAIL 確認的 2027 年舊正月預訂日程（乘車日 2 月 5～9 日）：一般預訂 1 月 11～13 日每日 07:00～13:00 KST（11 日 湖南・全羅・中央・江陵・中部內陸線，12 日 京釜・慶全・東海線，13 日 ITX・無窮花等全路線），付款 1 月 14～17 日，剩餘座位 1 月 13 日 15:00 KST 起（KORAIL 公告 27267、27266）。",
+    "cn": "KTX 开售计算器已加入 KORAIL 确认的 2027 年春节预订日程（乘车日 2 月 5～9 日）：一般预订 1 月 11～13 日每天 07:00～13:00 KST（11 日 湖南·全罗·中央·江陵·中部内陆线，12 日 京釜·庆全·东海线，13 日 ITX·无穷花等全部线路），付款 1 月 14～17 日，余票 1 月 13 日 15:00 KST 起（KORAIL 公告 27267、27266）。",
+    "es": "La calculadora de apertura de reservas de KTX ya recoge el calendario confirmado de KORAIL para el Año Nuevo Lunar 2027 (viajes del 5 al 9 de febrero): reserva general del 11 al 13 de enero, 07:00–13:00 KST por ruta (día 11: líneas Honam, Jeolla, Jungang, Gangneung y Jungbunaeryuk; día 12: Gyeongbu, Gyeongjeon y Donghae; día 13: ITX y Mugunghwa, todas las rutas), pago del 14 al 17 de enero, asientos sobrantes desde el 13 de enero a las 15:00 KST (avisos de KORAIL 27267 y 27266)."
+   },
+   "source": {
+    "label": {
+     "en": "KORAIL notice 27267 — 2027 Seollal booking",
+     "ja": "コレイル告知 27267 — 2027年旧正月予約",
+     "tw": "KORAIL 公告 27267 — 2027 年春節預訂",
+     "cn": "KORAIL 公告 27267 — 2027 年春节预订",
+     "es": "Aviso de KORAIL 27267 — reservas de Seollal 2027"
+    },
+    "url": "https://www.korail.com/ticket/guest/notice/27267"
+   }
+  },
+  {
+   "id": "2026-12-30-gyeonggi-cold-wave-lifted",
+   "date": "2026-12-30",
+   "time": "10:00 KST",
+   "type": "change",
+   "text": {
+    "en": "KMA special report 12-353 (issued and effective 10:00) lifted the cold-wave advisory for Gyeonggi (Yeoncheon, Pocheon, Gapyeong, north-east and north-west Paju) and eight Gangwon districts (Cheorwon, Hwacheon, Pyeongchang·Hongcheon·Yanggu·Inje mountain and plain). No advisory was in force for Seoul, Incheon, Busan or Jeju.",
+    "ja": "気象庁 第12-353号（10:00発表・発効）で、京畿（連川・抱川・加平・坡州北東部・北西部）と江原8地域（鉄原・華川・平昌山間・洪川山間・楊口平地・楊口山間・麟蹄平地・麟蹄山間）の寒波注意報が解除。ソウル・仁川・釜山・済州に発効中の特報はありません。",
+    "tw": "氣象廳 第12-353號（10:00 發布、生效）解除京畿（漣川、抱川、加平、坡州東北部、西北部）與江原 8 區（鐵原、華川、平昌山區、洪川山區、楊口平地·山區、麟蹄平地·山區）的寒流注意報。首爾、仁川、釜山、濟州無生效特報。",
+    "cn": "气象厅 第12-353号（10:00 发布、生效）解除京畿（涟川、抱川、加平、坡州东北部、西北部）与江原 8 区（铁原、华川、平昌山区、洪川山区、杨口平地·山区、麟蹄平地·山区）的寒潮注意报。首尔、仁川、釜山、济州无生效特报。",
+    "es": "El boletín especial 12-353 de la KMA (emitido y en vigor a las 10:00) levantó el aviso de ola de frío en Gyeonggi (Yeoncheon, Pocheon, Gapyeong, noreste y noroeste de Paju) y ocho distritos de Gangwon (Cheorwon, Hwacheon, Pyeongchang, Hongcheon, Yanggu e Inje, montaña y llanura). No había aviso en Seúl, Incheon, Busan ni Jeju."
+   },
+   "source": {
+    "label": {
+     "en": "KMA special report 12-353 (weather.go.kr)",
+     "ja": "気象庁 特報 第12-353号（weather.go.kr）",
+     "tw": "氣象廳 特報 第12-353號（weather.go.kr）",
+     "cn": "气象厅 特报 第12-353号（weather.go.kr）",
+     "es": "Boletín especial 12-353 de la KMA (weather.go.kr)"
+    },
+    "url": "https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do"
+   }
+  },
+  {
+   "id": "2026-12-30-seongsan-festival-schedule",
+   "date": "2026-12-30",
+   "time": "06:19 KST",
+   "type": "change",
+   "text": {
+    "en": "Seongsan Ilchul Festival (Jeju, 31 Dec–1 Jan, free) moved its New Year fireworks from 1 January 00:00 to 31 December 18:00, right after the 18:00 opening ceremony; the 1 January 08:00 tteokguk sharing is cancelled, and the 06:10 sunrise hike goes ahead unless strong winds cancel it (festival notice of 29 December, 20:23 KST).",
+    "ja": "城山日出祭（済州、12/31〜1/1、無料）は、新年の花火を1月1日00:00から12月31日18:00の開会式直後に前倒し。1月1日08:00のトックク配布は中止、06:10の日の出登山は強風の場合中止（祭りの告知 12月29日20:23 KST）。",
+    "tw": "城山日出祭（濟州，12/31～1/1，免費）把新年煙火從 1 月 1 日 00:00 提前到 12 月 31 日 18:00 開幕式之後；1 月 1 日 08:00 年糕湯分享取消，06:10 迎日出登山遇強風可能取消（活動公告 12 月 29 日 20:23 KST）。",
+    "cn": "城山日出节（济州，12/31～1/1，免费）把新年烟火从 1 月 1 日 00:00 提前到 12 月 31 日 18:00 开幕式之后；1 月 1 日 08:00 年糕汤分享取消，06:10 迎日出登山遇强风可能取消（活动公告 12 月 29 日 20:23 KST）。",
+    "es": "El Festival Seongsan Ilchul (Jeju, 31 dic–1 ene, gratis) adelantó sus fuegos de Año Nuevo del 1 de enero 00:00 al 31 de diciembre 18:00, justo tras la ceremonia de apertura de las 18:00; el reparto de tteokguk del 1 de enero a las 08:00 se cancela y la subida al amanecer de las 06:10 sigue salvo vientos fuertes (aviso del festival, 29 dic 20:23 KST)."
+   },
+   "source": {
+    "label": {
+     "en": "Seongsan Ilchul Festival — official notice",
+     "ja": "城山日出祭 — 公式告知",
+     "tw": "城山日出祭 — 官方公告",
+     "cn": "城山日出节 — 官方公告",
+     "es": "Festival Seongsan Ilchul — aviso oficial"
+    },
+    "url": "https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%EA%B8%B0%EC%83%81%EC%95%85%ED%99%94%EC%97%90-%EB%94%B0%EB%A5%B8-%ED%96%89%EC%82%AC-%EC%9D%BC%EC%A0%95-%EB%B3%80%EA%B2%BD-%EB%B0%8F-%ED%98%84%EC%9E%A5-%EC%9A%B4%EC%98%81%EC%95%88%EB%82%B4"
+   }
+  },
+  {
+   "id": "2026-12-29-air-seoul-name-fix",
+   "date": "2026-12-29",
+   "time": "06:55 KST",
+   "type": "correction",
+   "text": {
+    "en": "On the Simplified and Traditional Chinese editions, Air Seoul was wrongly written as 易斯达 (Eastar Jet's Chinese name). Corrected to 首尔航空 / 首爾航空 in the Jeju pre-cancellation rows and the home banners.",
+    "ja": "簡体字・繁体字版でエアソウルを誤って「易斯达（イースター航空の中国語名）」と表記していました。済州の事前欠航の行とホームの見出しを「首尔航空／首爾航空」に訂正しました。",
+    "tw": "簡體與繁體版把 Air Seoul 誤寫成「易斯达」（易斯達航空的中文名）。已把濟州預先取消的各行與首頁標題更正為「首尔航空／首爾航空」。",
+    "cn": "简体与繁体版把 Air Seoul 误写成“易斯达”（易斯达航空的中文名）。已把济州预先取消的各行与首页标题更正为“首尔航空／首爾航空”。",
+    "es": "En las ediciones en chino simplificado y tradicional, Air Seoul se escribía por error como 易斯达 (el nombre chino de Eastar Jet). Corregido a 首尔航空 / 首爾航空 en las filas de precancelaciones de Jeju y en las cabeceras de portada."
+   },
+   "source": {
+    "label": {
+     "en": "Air Seoul — official site",
+     "ja": "エアソウル — 公式サイト",
+     "tw": "Air Seoul — 官方網站",
+     "cn": "Air Seoul — 官方网站",
+     "es": "Air Seoul — sitio oficial"
+    },
+    "url": "https://www.airseoul.com/"
+   }
+  },
+  {
+   "id": "2026-12-28-105-daily-4-weekly-copy",
+   "date": "2026-12-28",
+   "time": "11:57 KST",
+   "type": "correction",
+   "text": {
+    "en": "We unified the wording on every page: '105 places checked daily + 4 street-level anchors checked weekly (109 total)' instead of saying all 109 were checked daily. The open-today table, day-route tool, about page and dataset notes all use the same sentence.",
+    "ja": "全ページの表記を統一：『毎日確認105か所＋週次確認の路上アンカー4か所（計109か所）』とし、109か所すべてを毎日確認しているかのような表現をやめました。open-today表・day-routeツール・about・データセット注記で同じ文を使っています。",
+    "tw": "全站用語統一為「每日核對 105 處＋每週核對的街邊點位 4 處（合計 109 處）」，不再說 109 處全部每日核對。open-today 表、day-route 工具、about 頁與資料集說明都使用同一句。",
+    "cn": "全站用语统一为“每日核对 105 处＋每周核对的街边点位 4 处（合计 109 处）”，不再说 109 处全部每日核对。open-today 表、day-route 工具、about 页与数据集说明都使用同一句。",
+    "es": "Unificamos la redacción en todas las páginas: «105 lugares comprobados a diario + 4 puntos de calle con revisión semanal (109 en total)» en vez de decir que los 109 se comprueban cada día. La tabla open-today, la herramienta day-route, la página about y las notas del conjunto usan la misma frase."
+   },
+   "source": {
+    "label": {
+     "en": "Open Today — 105 daily + 4 weekly",
+     "ja": "今日の109スポット — 毎日105＋週次4",
+     "tw": "今日 109 處 — 每日 105＋每週 4",
+     "cn": "今日 109 个地点 — 每日 105＋每周 4",
+     "es": "Open Today — 105 diarios + 4 semanales"
+    },
+    "url": "https://koreatravelbible.com/open-today/"
+   }
+  }
+ ]
+}

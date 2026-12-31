@@ -410,6 +410,8 @@ const CN_PAGES = [
      build_alerts_pages.py's one stamp), so an alert rewrite needs no deploy either.
      It is not tied to the daily spot pass — on a quiet day the page does not change
      and its lastmod must not claim it did. */
+  /* 2026-12-31 (1337 · 1336): the public verified change log (/cn/changelog/ on the origin, canonical on this host like /alerts/). */
+  { path: '/changelog/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/alerts/', lastmod: '2026-12-11', live: 'alerts', priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-09: the airport-to-hotel fare table (A-plan #1), static and script-free.
      Its Simplified Chinese edition is the canonical one for zh-Hans, so it belongs
@@ -516,6 +518,13 @@ const LANG_PATH = {
     'zh-Hant': '/tw/open-today/',
     'zh-Hans': '/open-today/',
     es: '/es/open-today/',
+  },
+  '/changelog/': {
+    en: '/changelog/',
+    ja: '/ja/changelog/',
+    'zh-Hant': '/tw/changelog/',
+    'zh-Hans': '/changelog/',
+    es: '/es/changelog/',
   },
   '/alerts/': {
     en: '/en/alerts/',

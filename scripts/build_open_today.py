@@ -84,6 +84,14 @@ X={
  desc='Comprobado el {checked} ({cov}/109): hoy {o} abiertos, {c} cerrados, {n} avisos, {u} sin confirmar; mañana cierran {tn}. Horarios de los 109.',
  head='Comprobado el {checked} ({cov}/109). Hoy: {o} abiertos, {c} cerrados, {n} avisos, {u} sin confirmar.',tom='Mañana cerrados ({tn}/109): ',tom_none='Mañana no hay cierres regulares (0/109).',
  faq='Sin confirmar = no observado; nunca se muestra como abierto. Mañana sigue las reglas de cierre publicadas y se confirma en la revisión del amanecer.')}
+# 2026-12-31: one-line link to the public verified change log near the top (5 languages).
+CL_LINK={
+'en':('/changelog/',"See today's and this week's changes and corrections →"),
+'ja':('/ja/changelog/','本日・今週の変更・訂正の記録を見る →'),
+'tw':('/tw/changelog/','看今日與本週的變更與更正紀錄 →'),
+'cn':('/cn/changelog/','查看今日与本周的变更与更正记录 →'),
+'es':('/es/changelog/','Ver los cambios y correcciones de hoy y de esta semana →')}
+
 HREFLANG='''<link rel="alternate" hreflang="en" href="https://koreatravelbible.com/open-today/">
 <link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/open-today/">
 <link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/open-today/">
@@ -280,9 +288,9 @@ for lg,cfg in L.items():
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
 {_gtag}<link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
-{_tp}{_ext}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}{QA_CSS}</style></head>
+{_tp}{_ext}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}.ktb-cl-link a{{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700;font-size:13.5px}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}{QA_CSS}</style></head>
 <body><p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
-<h1>{esc(cfg['h1'])}</h1><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}
+<h1>{esc(cfg['h1'])}</h1><p class="ktb-cl-link"><a href="{CL_LINK[lg][0]}">{esc(CL_LINK[lg][1])}</a></p><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">
 <div class="tw"><table><thead><tr>{''.join(f'<th>{esc(h)}</th>' for h in cfg['heads'])}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 {_qa}{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>

@@ -2662,270 +2662,234 @@ def _day_row(rows, name, col=0):
 
 DAY_COPY = {'en': {'for': '2026-12-31',
         'calm': False,
-        'title': 'Thu 31 Dec: no closure; 109 open, countdown night',
-        'desc': 'No place of the checked 109 closes on Thu 31 Dec. Tonight Gwangalli countdown 23:50, N '
-                'Seoul Tower cable car to 24:00, Jongmyo timed tours. 1 Jan: 6 close.',
-        'h1': "Seoul, {en_day}: no closure on New Year's Eve — all 109 open, countdown tonight",
-        'badge': "TODAY — NO CLOSURE · 109 OF 109 OPEN · NEW YEAR'S EVE: GWANGALLI COUNTDOWN 23:50 · N SEOUL "
-                 'TOWER CABLE CAR TO 24:00 · JONGMYO TIMED TOURS · STRONG-WIND PRELIMINARY TONIGHT '
-                 '(INCHEON·GYEONGGI·JEJU)',
-        'sub': 'Checked {en_long}, {time} KST. No place of the checked 109 closes today, Thursday 31 '
-               "December — all 109 are open. Tonight is New Year's Eve: the Gwangalli M drone × laser show "
-               "flies its single '2027 Countdown' show at 23:50 (3,000 drones plus laser, 30 minutes; road "
-               'closures 23:00–01:00 around Gwangalli; public Wi-Fi off 21:00–01:00; live on YouTube '
-               "'Suyeong-gu TV'; cancelled or delayed if the weather turns; Busan Metro Line 1 runs 90 "
-               'minutes later). The N Seoul Tower cable car runs to 24:00 tonight (the observatory '
-               '10:00–23:00 on the Kakao listing, official weekday hours 10:00–22:30), and the observatory '
-               'starts its temporary closure tomorrow, 1 January to 31 March (cable car 06:00–23:00 on 1 '
-               'January). Jongmyo runs timed-entry tours today (Korean 09:20–16:20, eight tours of 50 '
-               'minutes, 200 people each; English 10:00, 12:00, 14:00, 16:00). The DDP media-facade shows '
-               'and the Ttukseom night sauna are on their last day. The Bosingak bell ceremony runs '
-               '23:15–00:25 with Jongno roads closed 18:00–07:00, Jonggak station closed from 23:00 and last '
-               "trains extended to 02:00. Tomorrow, Friday 1 January (New Year's Day): six places close — "
-               'DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), the National Museum of Korea (#66), '
-               'Leeum (#78) and MMCA Seoul (#81) — the Heuinyeoul info centre (#24) is shut while the '
-               'village is open, and the N Seoul Tower observatory is closed. Open on 1 January: '
-               'Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, Jongmyo general '
-               'viewing 09:00–17:30 (last entry 16:30), Coffee Hanyakbang 11:00–20:00, Daeseong Galbi '
-               '11:00–21:00, Tongin Market with its lunchbox cafe 11:00–16:00, Onion Anguk 09:00–22:00, Del '
-               'Mondo 06:00–24:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. At Seongsan Ilchulbong '
-               '(Jeju) the 34th Seongsan Ilchul Festival opens today, with its New Year fireworks moved to '
-               '18:00 tonight after the 18:00 opening ceremony; the 1 January 08:00 tteokguk sharing is '
-               'cancelled and the 06:10 sunrise hike goes ahead unless strong winds cancel it. Weather: the '
-               'KMA warning table at {time} KST lists no advisory in force on land for Seoul, Incheon, Busan '
-               'or Jeju; a dry advisory remains for the Gangwon east coast and Uljin, and KMA special report '
-               '12-354 (issued 06:00, effective 08:00) puts a wind-wave advisory on three outer sea zones — '
-               'the South Sea east outer sea, the Jeju south-east outer sea and the Jeju south-west outer '
-               'sea (no land area is included). KMA preliminary report 12-69 (issued 04:00 today) gives a '
-               'strong-wind preliminary notice for today 18:00–24:00 in Incheon, Gyeonggi (Ansan, Siheung, '
-               'Gimpo, Pyeongtaek, Hwaseong), Jeju, the West Sea five islands (Yeonpyeong·Udo), Chungnam, '
-               'Jeonbuk, Gwangju·Jeonnam (except Gokseong, the Gurye plain and Heuksan·Hongdo) and '
-               'Ulleung·Dokdo, and 12:00–18:00 for Baengnyeong·Daecheong and Heuksan·Hongdo; 00:00–06:00 on '
-               '1 January for Gangwon (Donghae, Samcheok), Gyeongbuk, Gyeongnam, Busan and Ulsan. A '
-               "wind-wave preliminary notice covers Korea's seas today and a snow preliminary notice covers "
-               'Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, Hwacheon, Inje mountain) this '
-               'afternoon 12:00–18:00. All are preliminary notices — no advisory has been issued for them, '
-               'and Seoul is not included. Seoul is mostly cloudy, −1 °C at {time} (feels 0 °C), wind light '
-               'from the east; today brings snow, high 3 °C and low −9 °C, 62% chance of precipitation; 1 '
-               'January is clear and colder at −6/−13 °C.',
-        'status_b': 'No place of the checked 109 closes today, Thursday 31 December — all 109 are open. '
-                    "Tonight: Gwangalli drone × laser '2027 Countdown' at 23:50 (roads closed 23:00–01:00, "
-                    'cancelled if the weather turns), N Seoul Tower cable car to 24:00, Jongmyo timed-entry '
-                    'tours, the last day of the DDP media facade and the Ttukseom night sauna, and the '
-                    'Bosingak bell with Jongno closed 18:00–07:00 and last trains to 02:00. Tomorrow, Friday '
-                    '1 January: six close — DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), the '
-                    'National Museum (#66), Leeum (#78) and MMCA Seoul (#81) — plus the Heuinyeoul info '
-                    'centre; the N Seoul Tower observatory closes 1 January–31 March. Weather: no land '
-                    'advisory in Seoul, Incheon, Busan or Jeju; a dry advisory remains for the Gangwon east '
-                    'coast and Uljin; KMA special report 12-354 (issued 06:00, effective 08:00) puts a '
-                    'wind-wave advisory on three outer sea zones — the South Sea east outer sea and the Jeju '
-                    'south-east and south-west outer seas (no land area); KMA preliminary report 12-69 '
-                    '(04:00) gives a strong-wind preliminary notice for today 18:00–24:00 in Incheon, five '
-                    'Gyeonggi cities and Jeju (not Seoul) and a snow preliminary notice for northern '
-                    'Gyeonggi and inland Gangwon this afternoon. Seoul: snow, high 3 °C, low −9 °C, 62%.',
+        'title': 'Thu 31 Dec: no closure; 105/109 checked, countdown night',
+        'desc': '105/109 confirmed (4 checked weekly): no closure Thu 31 Dec. Tonight Gwangalli countdown 23:50, N Seoul Tower '
+                'cable car to 24:00, Jongmyo tours. 1 Jan: 6 close.',
+        'h1': "Seoul, {en_day}: no closure on New Year's Eve — 105/109 confirmed, countdown tonight",
+        'badge': "TODAY — NO CLOSURE · 105/109 CONFIRMED (4 WEEKLY CHECKED) · NEW YEAR'S EVE: GWANGALLI COUNTDOWN 23:50 · N SEOUL "
+                 'TOWER CABLE CAR TO 24:00 · JONGMYO TIMED TOURS · STRONG-WIND PRELIMINARY TONIGHT (INCHEON·GYEONGGI·JEJU)',
+        'sub': 'Checked {en_long}, {time} KST. 105 of the 109 (105/109) are confirmed today: 99 open, 6 open with a notice, none '
+               "closed — the other 4 are street-level anchors checked weekly. Tonight is New Year's Eve: the Gwangalli M drone × "
+               "laser show flies its single '2027 Countdown' show at 23:50 (3,000 drones plus laser, 30 minutes; road closures "
+               "23:00–01:00 around Gwangalli; public Wi-Fi off 21:00–01:00; live on YouTube 'Suyeong-gu TV'; cancelled or delayed "
+               'if the weather turns; Busan Metro Line 1 runs 90 minutes later). The N Seoul Tower cable car runs to 24:00 tonight '
+               '(the observatory 10:00–23:00 on the Kakao listing, official weekday hours 10:00–22:30), and the observatory starts '
+               'its temporary closure tomorrow, 1 January to 31 March (cable car 06:00–23:00 on 1 January). Jongmyo runs '
+               'timed-entry tours today (Korean 09:20–16:20, eight tours of 50 minutes, 200 people each; English 10:00, 12:00, '
+               '14:00, 16:00). The DDP media-facade shows and the Ttukseom night sauna are on their last day. The Bosingak bell '
+               'ceremony runs 23:15–00:25 with Jongno roads closed 18:00–07:00, Jonggak station closed from 23:00 and last trains '
+               "extended to 02:00. Tomorrow, Friday 1 January (New Year's Day): six places close — DDP (#13), The Hyundai Seoul "
+               '(#17), Jinju-jip (#53), the National Museum of Korea (#66), Leeum (#78) and MMCA Seoul (#81) — the Heuinyeoul info '
+               'centre (#24) is shut while the village is open, and the N Seoul Tower observatory is closed. Open on 1 January: '
+               'Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last '
+               'entry 16:30), Coffee Hanyakbang 11:00–20:00, Daeseong Galbi 11:00–21:00, Tongin Market with its lunchbox cafe '
+               '11:00–16:00, Onion Anguk 09:00–22:00, Del Mondo 06:00–24:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. At '
+               'Seongsan Ilchulbong (Jeju) the 34th Seongsan Ilchul Festival opens today, with its New Year fireworks moved to '
+               '18:00 tonight after the 18:00 opening ceremony; the 1 January 08:00 tteokguk sharing is cancelled and the 06:10 '
+               'sunrise hike goes ahead unless strong winds cancel it. Weather: the KMA warning table at {time} KST lists no '
+               'advisory in force on land for Seoul, Incheon, Busan or Jeju; a dry advisory remains for the Gangwon east coast and '
+               'Uljin, and KMA special report 12-354 (issued 06:00, effective 08:00) puts a wind-wave advisory on three outer sea '
+               'zones — the South Sea east outer sea, the Jeju south-east outer sea and the Jeju south-west outer sea (no land '
+               'area is included). KMA preliminary report 12-69 (issued 04:00 today) gives a strong-wind preliminary notice for '
+               'today 18:00–24:00 in Incheon, Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong), Jeju, the West Sea five '
+               'islands (Yeonpyeong·Udo), Chungnam, Jeonbuk, Gwangju·Jeonnam (except Gokseong, the Gurye plain and Heuksan·Hongdo) '
+               'and Ulleung·Dokdo, and 12:00–18:00 for Baengnyeong·Daecheong and Heuksan·Hongdo; 00:00–06:00 on 1 January for '
+               "Gangwon (Donghae, Samcheok), Gyeongbuk, Gyeongnam, Busan and Ulsan. A wind-wave preliminary notice covers Korea's "
+               'seas today and a snow preliminary notice covers Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, '
+               'Hwacheon, Inje mountain) this afternoon 12:00–18:00. All are preliminary notices — no advisory has been issued for '
+               'them, and Seoul is not included. Seoul is mostly cloudy, −1 °C at {time} (feels 0 °C), wind light from the east; '
+               'today brings snow, high 3 °C and low −9 °C, 62% chance of precipitation; 1 January is clear and colder at −6/−13 '
+               '°C.',
+        'status_b': 'Checked today, Thursday 31 December: 105 of the 109 (105/109) are confirmed — 99 open, 6 open with a notice, '
+                    "none closed; the other 4 are street-level anchors checked weekly. Tonight: Gwangalli drone × laser '2027 "
+                    "Countdown' at 23:50 (roads closed 23:00–01:00, cancelled if the weather turns), N Seoul Tower cable car to "
+                    '24:00, Jongmyo timed-entry tours, the last day of the DDP media facade and the Ttukseom night sauna, and the '
+                    'Bosingak bell with Jongno closed 18:00–07:00 and last trains to 02:00. Tomorrow, Friday 1 January: six close '
+                    '— DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), the National Museum (#66), Leeum (#78) and MMCA Seoul '
+                    '(#81) — plus the Heuinyeoul info centre; the N Seoul Tower observatory closes 1 January–31 March. Weather: no '
+                    'land advisory in Seoul, Incheon, Busan or Jeju; a dry advisory remains for the Gangwon east coast and Uljin; '
+                    'KMA special report 12-354 (issued 06:00, effective 08:00) puts a wind-wave advisory on three outer sea zones '
+                    '— the South Sea east outer sea and the Jeju south-east and south-west outer seas (no land area); KMA '
+                    'preliminary report 12-69 (04:00) gives a strong-wind preliminary notice for today 18:00–24:00 in Incheon, '
+                    'five Gyeonggi cities and Jeju (not Seoul) and a snow preliminary notice for northern Gyeonggi and inland '
+                    'Gangwon this afternoon. Seoul: snow, high 3 °C, low −9 °C, 62%.',
         'status_rows': [['Today, Thu 31 Dec',
-                         'Today, Thu 31 Dec: no closure — all 109 of the checked 109 open. Tonight: '
-                         'Gwangalli countdown 23:50, N Seoul Tower cable car to 24:00, Jongmyo timed tours '
-                         '09:20–16:20, DDP media facade last day, Bosingak bell with last trains to 02:00. '
-                         'No land advisory in Seoul; wind-wave advisory on three outer sea zones from 08:00 '
-                         '(KMA 12-354, issued 06:00); strong-wind preliminary notice tonight 18:00–24:00 '
-                         '(Incheon·Gyeonggi·Jeju).'],
+                         'Today, Thu 31 Dec: no closure — 105/109 confirmed today (99 open, 6 notice); 4 weekly. Tonight: '
+                         'Gwangalli countdown 23:50, N Seoul Tower cable car to 24:00, Jongmyo timed tours 09:20–16:20, DDP media '
+                         'facade last day, Bosingak bell with last trains to 02:00. No land advisory in Seoul; wind-wave advisory '
+                         'on three outer sea zones from 08:00 (KMA 12-354, issued 06:00); strong-wind preliminary notice tonight '
+                         '18:00–24:00 (Incheon·Gyeonggi·Jeju).'],
                         ['Tomorrow, Fri 1 Jan',
-                         'Six closed: DDP · The Hyundai Seoul · Jinju-jip · National Museum · Leeum · MMCA '
-                         'Seoul; Heuinyeoul info centre shut; N Seoul Tower observatory closed from today to '
-                         '31 Mar (cable car 06:00–23:00). Open: Gyeongbokgung 09:00–17:00, Deoksugung '
-                         '09:00–21:00, Jongmyo 09:00–17:30, Coffee Hanyakbang 11:00–20:00. Clear, −6/−13 °C'],
+                         'Six closed: DDP · The Hyundai Seoul · Jinju-jip · National Museum · Leeum · MMCA Seoul; Heuinyeoul info '
+                         'centre shut; N Seoul Tower observatory closed from today to 31 Mar (cable car 06:00–23:00). Open: '
+                         'Gyeongbokgung 09:00–17:00, Deoksugung 09:00–21:00, Jongmyo 09:00–17:30, Coffee Hanyakbang 11:00–20:00. '
+                         'Clear, −6/−13 °C'],
                         ['Seoul today',
-                         'Seoul today: snow, −1 °C at {time}, high 3 °C and low −9 °C, 62% precipitation; '
-                         'sunrise 07:46, sunset 17:23'],
+                         'Seoul today: snow, −1 °C at {time}, high 3 °C and low −9 °C, 62% precipitation; sunrise 07:46, sunset '
+                         '17:23'],
                         ['Thu 31 Dec – Wed 6 Jan',
-                         'Fri 1 Jan: six closed (#13·17·53·66·78·81) + Heuinyeoul info centre + N Seoul '
-                         'Tower observatory from 1 Jan. Sun 3 Jan: six Sunday closers. Mon 4 Jan: '
-                         '#35·41·61·78 + Tongin lunchbox cafe. Tue 5 Jan: #14·22·67. Wed 6 Jan: #96·101.']],
+                         'Fri 1 Jan: six closed (#13·17·53·66·78·81) + Heuinyeoul info centre + N Seoul Tower observatory from 1 '
+                         'Jan. Sun 3 Jan: six Sunday closers. Mon 4 Jan: #35·41·61·78 + Tongin lunchbox cafe. Tue 5 Jan: '
+                         '#14·22·67. Wed 6 Jan: #96·101.']],
         'go_h': "Today's hours, and the week ahead",
-        'go_lead': "Thursday 31 December: no place of the checked 109 closes. Tonight is New Year's Eve — "
-                   'Gwangalli countdown 23:50, N Seoul Tower cable car to 24:00, Jongmyo timed tours. '
-                   'Tomorrow six close.',
+        'go_lead': "Thursday 31 December: no place of the 105 confirmed today (105/109) closes. Tonight is New Year's Eve — "
+                   'Gwangalli countdown 23:50, N Seoul Tower cable car to 24:00, Jongmyo timed tours. Tomorrow six close.',
         'go': [['Today, Thursday 31 December',
-                'No place of the checked 109 closes on its Thursday — all 109 are open. Tonight: the '
-                "Gwangalli M drone × laser '2027 Countdown' at 23:50 (3,000 drones plus laser, 30 minutes; "
-                "traffic control 23:00–01:00; public Wi-Fi off 21:00–01:00; live on YouTube 'Suyeong-gu TV'; "
-                'may be cancelled or delayed in bad weather; Busan Metro Line 1 runs 90 minutes later); N '
-                'Seoul Tower cable car to 24:00 (observatory 10:00–23:00); Jongmyo timed-entry tours (Korean '
-                '09:20–16:20, eight tours; English 10:00, 12:00, 14:00, 16:00); the last day of the DDP '
-                'media facade and the Ttukseom night sauna; and the Bosingak bell ceremony 23:15–00:25 with '
-                'Jongno closed 18:00–07:00 and last trains to 02:00. Manseon Hof (#38) is open 12:00–05:00.'],
+                'No place of the 105 confirmed today (105/109; 4 street-level anchors checked weekly) closes on its Thursday — 99 '
+                "open, 6 open with a notice. Tonight: the Gwangalli M drone × laser '2027 Countdown' at 23:50 (3,000 drones plus "
+                "laser, 30 minutes; traffic control 23:00–01:00; public Wi-Fi off 21:00–01:00; live on YouTube 'Suyeong-gu TV'; "
+                'may be cancelled or delayed in bad weather; Busan Metro Line 1 runs 90 minutes later); N Seoul Tower cable car to '
+                '24:00 (observatory 10:00–23:00); Jongmyo timed-entry tours (Korean 09:20–16:20, eight tours; English 10:00, '
+                '12:00, 14:00, 16:00); the last day of the DDP media facade and the Ttukseom night sauna; and the Bosingak bell '
+                'ceremony 23:15–00:25 with Jongno closed 18:00–07:00 and last trains to 02:00. Manseon Hof (#38) is open '
+                '12:00–05:00.'],
                ['Capital area and Korea: what the warning table says now',
-                'At {time} KST the KMA warning table (weather.go.kr) lists no advisory row on land for '
-                'Seoul, Incheon, Busan or Jeju: the only land advisory in force is the dry advisory for the '
-                'Gangwon east coast (Donghae, Samcheok, Sokcho, Goseong, Yangyang, Gangneung) and Uljin in '
-                'Gyeongbuk. KMA special report 12-354 (issued 06:00 today, effective 08:00) puts a wind-wave '
-                'advisory on three outer sea zones — the South Sea east outer sea, the Jeju south-east outer '
-                'sea and the Jeju south-west outer sea (lift expected 3 January late afternoon for the first '
-                'two and 3 January morning for the Jeju south-west; it may be upgraded to a wind-wave '
-                'warning around 1 January 00:00–06:00); no land area is included. All cold-wave advisories '
-                "were lifted on 30 December (12-353), and yesterday's strong-wind and wind-wave advisories "
-                'by 12-351 and 12-352. KMA preliminary report 12-69 (issued 04:00 today) gives a strong-wind '
-                'preliminary notice: today 12:00–18:00 for Baengnyeong·Daecheong and Heuksan·Hongdo; today '
-                '18:00–24:00 for Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong), the West Sea five '
-                'islands (Yeonpyeong·Udo), Chungnam, Jeonbuk, Jeju Island, Incheon, Gwangju·Jeonnam (except '
-                'Gokseong, the Gurye plain and Heuksan·Hongdo) and Ulleung·Dokdo; 1 January 00:00–06:00 for '
-                'Gangwon (Donghae, Samcheok), Gyeongbuk, Gyeongnam, Busan and Ulsan. Seoul is not included. '
-                "A wind-wave preliminary notice covers Korea's seas today and 1 January (12-69) and a snow "
-                'preliminary notice covers Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, '
-                'Hwacheon, Inje mountain) 12:00–18:00 today. A preliminary notice means an advisory is '
-                'expected; it has not been issued. Jeju has no land advisory in effect.'],
+                'At {time} KST the KMA warning table (weather.go.kr) lists no advisory row on land for Seoul, Incheon, Busan or '
+                'Jeju: the only land advisory in force is the dry advisory for the Gangwon east coast (Donghae, Samcheok, Sokcho, '
+                'Goseong, Yangyang, Gangneung) and Uljin in Gyeongbuk. KMA special report 12-354 (issued 06:00 today, effective '
+                '08:00) puts a wind-wave advisory on three outer sea zones — the South Sea east outer sea, the Jeju south-east '
+                'outer sea and the Jeju south-west outer sea (lift expected 3 January late afternoon for the first two and 3 '
+                'January morning for the Jeju south-west; it may be upgraded to a wind-wave warning around 1 January 00:00–06:00); '
+                "no land area is included. All cold-wave advisories were lifted on 30 December (12-353), and yesterday's "
+                'strong-wind and wind-wave advisories by 12-351 and 12-352. KMA preliminary report 12-69 (issued 04:00 today) '
+                'gives a strong-wind preliminary notice: today 12:00–18:00 for Baengnyeong·Daecheong and Heuksan·Hongdo; today '
+                '18:00–24:00 for Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong), the West Sea five islands '
+                '(Yeonpyeong·Udo), Chungnam, Jeonbuk, Jeju Island, Incheon, Gwangju·Jeonnam (except Gokseong, the Gurye plain and '
+                'Heuksan·Hongdo) and Ulleung·Dokdo; 1 January 00:00–06:00 for Gangwon (Donghae, Samcheok), Gyeongbuk, Gyeongnam, '
+                "Busan and Ulsan. Seoul is not included. A wind-wave preliminary notice covers Korea's seas today and 1 January "
+                '(12-69) and a snow preliminary notice covers Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, '
+                'Hwacheon, Inje mountain) 12:00–18:00 today. A preliminary notice means an advisory is expected; it has not been '
+                'issued. Jeju has no land advisory in effect.'],
                ['The week ahead',
-                "Friday 1 January (New Year's Day): DDP, The Hyundai Seoul, Jinju-jip, the National Museum, "
-                'Leeum and MMCA Seoul close (6); the Heuinyeoul info centre closes and the N Seoul Tower '
-                'observatory begins its closure to 31 March (cable car 06:00–23:00); Jongmyo opens as a '
-                'public-holiday general-viewing day 09:00–17:30, Gyeongbokgung 09:00–17:00, Deoksugung '
-                '09:00–21:00. Sunday 3 January: six Sunday closers (#1, #10, #39, #49, #53, #102). Monday 4 '
-                "January: Yukhoe Jamaejip, Deoksugung, Leeum, Tongin's lunchbox cafe and Seongsan Ilchulbong "
-                '(first-Monday day off). Tuesday 5 January: Gyeongbokgung, Jongmyo and Jagalchi Market. '
-                'Wednesday 6 January: Manjanggul and Jamae Guksu.'],
+                "Friday 1 January (New Year's Day): DDP, The Hyundai Seoul, Jinju-jip, the National Museum, Leeum and MMCA Seoul "
+                'close (6); the Heuinyeoul info centre closes and the N Seoul Tower observatory begins its closure to 31 March '
+                '(cable car 06:00–23:00); Jongmyo opens as a public-holiday general-viewing day 09:00–17:30, Gyeongbokgung '
+                '09:00–17:00, Deoksugung 09:00–21:00. Sunday 3 January: six Sunday closers (#1, #10, #39, #49, #53, #102). Monday '
+                "4 January: Yukhoe Jamaejip, Deoksugung, Leeum, Tongin's lunchbox cafe and Seongsan Ilchulbong (first-Monday day "
+                'off). Tuesday 5 January: Gyeongbokgung, Jongmyo and Jagalchi Market. Wednesday 6 January: Manjanggul and Jamae '
+                'Guksu.'],
                ['Palace Thursday: Jongmyo timed-entry tours',
-                "Jongmyo's ordinary viewing days are weekends, public holidays and Culture Day (every "
-                'Wednesday): 09:00–17:30, last entry 16:30, in November–January. On Mondays, Thursdays and '
-                'Fridays it runs timed tours: Korean 09:20–16:20 (8 tours, 50 minutes, 200 people each — 100 '
-                'online and 100 on site), English 10:00, 12:00, 14:00, 16:00, Japanese 09:40, 11:40, 13:40, '
-                '15:40, Chinese 11:00, 15:00. Today is Thursday, so the timed tours apply; it closes on '
-                'Tuesdays. Tomorrow (a public holiday) it is a general-viewing day 09:00–17:30 (last entry '
-                "16:30) — the Kakao listing's 09:00–18:00 is not used. Gyeongbokgung closes Tuesdays and is "
-                'open today 09:00–17:00 (last entry 16:00); Deoksugung closes Mondays and is open today '
-                '09:00–21:00 (last entry 20:00).'],
+                "Jongmyo's ordinary viewing days are weekends, public holidays and Culture Day (every Wednesday): 09:00–17:30, "
+                'last entry 16:30, in November–January. On Mondays, Thursdays and Fridays it runs timed tours: Korean 09:20–16:20 '
+                '(8 tours, 50 minutes, 200 people each — 100 online and 100 on site), English 10:00, 12:00, 14:00, 16:00, Japanese '
+                '09:40, 11:40, 13:40, 15:40, Chinese 11:00, 15:00. Today is Thursday, so the timed tours apply; it closes on '
+                'Tuesdays. Tomorrow (a public holiday) it is a general-viewing day 09:00–17:30 (last entry 16:30) — the Kakao '
+                "listing's 09:00–18:00 is not used. Gyeongbokgung closes Tuesdays and is open today 09:00–17:00 (last entry "
+                '16:00); Deoksugung closes Mondays and is open today 09:00–21:00 (last entry 20:00).'],
                ['Today in Seoul',
-                'Thursday hours: the National Museum of Korea 09:30–17:30 (last entry 17:00), MMCA Seoul '
-                "10:00–18:00 (the museum's own hours; the top Kakao match is a different place), Coffee "
-                'Hanyakbang 10:00–22:00, N Seoul Tower 10:00–23:00 (official weekday 22:30; cable car to '
-                '24:00 tonight), Seoul Sky 10:30–22:00, Coex Aquarium 10:00–20:00 (last entry 19:00), DDP '
-                '10:00–20:00 (media facade last day), The Hyundai Seoul 10:30–20:00 (official weekday), '
-                'Tongin Market 07:00–21:00 with its lunchbox cafe 11:00–15:00, Gwanghwamun Market '
-                '17:30–22:00, Seoul Light Gwanghwamun 18:00–23:00, Cheonggyecheon lanterns 18:00–23:00, '
-                'Seoul Plaza ice rink 10:00–00:30. Onion Seongsu opens 08:00–22:00 on weekends too from '
-                'today.'],
+                "Thursday hours: the National Museum of Korea 09:30–17:30 (last entry 17:00), MMCA Seoul 10:00–18:00 (the museum's "
+                'own hours; the top Kakao match is a different place), Coffee Hanyakbang 10:00–22:00, N Seoul Tower 10:00–23:00 '
+                '(official weekday 22:30; cable car to 24:00 tonight), Seoul Sky 10:30–22:00, Coex Aquarium 10:00–20:00 (last '
+                'entry 19:00), DDP 10:00–20:00 (media facade last day), The Hyundai Seoul 10:30–20:00 (official weekday), Tongin '
+                'Market 07:00–21:00 with its lunchbox cafe 11:00–15:00, Gwanghwamun Market 17:30–22:00, Seoul Light Gwanghwamun '
+                '18:00–23:00, Cheonggyecheon lanterns 18:00–23:00, Seoul Plaza ice rink 10:00–00:30. Onion Seongsu opens '
+                '08:00–22:00 on weekends too from today.'],
                ['Today in Busan and Jeju',
-                "Jagalchi Market's fish centre (#22) is open (next closure 5 January); Taejongdae park is "
-                'open 05:00–24:00 and its loop bus runs today (Wednesday–Sunday, last day of this notice). '
-                "The Gwangalli drone × laser show is on tonight at 23:50 (the '2027 Countdown', 3,000 drones "
-                'plus laser; roads closed 23:00–01:00). Jamae Guksu (#101) is back today 09:00–18:00 (break '
-                '14:30–16:10, last order 17:50; next closure 6 January). Manjanggul 09:00–17:00 '
-                '(first-Wednesday closure 6 January 2027), Seongsan Ilchulbong 06:00–18:00 (tickets to '
-                '17:00; first-Monday closure 4 January), Del Mondo 06:00–24:00. The 34th Seongsan Ilchul '
-                'Festival opens today: New Year fireworks moved to 18:00 tonight after the 18:00 opening '
-                'ceremony; 1 January 08:00 tteokguk sharing cancelled; 1 January 06:10 sunrise hike may be '
-                'cancelled in strong winds. Jeju has no land advisory in effect; KMA special report 12-354 '
-                '(issued 06:00, effective 08:00) puts a wind-wave advisory on the Jeju south-east and '
-                'south-west outer seas (lift expected 3 January), and KMA preliminary report 12-69 (04:00) '
-                'puts Jeju under a strong-wind preliminary notice for today 18:00–24:00. Jeju Airport has no '
-                "airport warning; today's flight board (Korea Airports Corporation, read 06:52 KST) shows 5 "
-                'international flights pre-cancelled, all Spring Airlines (9C) — departures 9C7048 to '
-                'Yangzhou 14:40 and 9C8568 to Shanghai/Pudong 22:20; arrivals 9C7047 from Yangzhou 13:40, '
-                '9C6171 from Ningbo 22:25 and 9C8573 from Shanghai/Pudong 22:40 — and no domestic flight '
-                'pre-cancelled (210 domestic departures and 210 arrivals, 34 international departures and 31 '
-                'arrivals).'],
+                "Jagalchi Market's fish centre (#22) is open (next closure 5 January); Taejongdae park is open 05:00–24:00 and its "
+                'loop bus runs today (Wednesday–Sunday, last day of this notice). The Gwangalli drone × laser show is on tonight '
+                "at 23:50 (the '2027 Countdown', 3,000 drones plus laser; roads closed 23:00–01:00). Jamae Guksu (#101) is back "
+                'today 09:00–18:00 (break 14:30–16:10, last order 17:50; next closure 6 January). Manjanggul 09:00–17:00 '
+                '(first-Wednesday closure 6 January 2027), Seongsan Ilchulbong 06:00–18:00 (tickets to 17:00; first-Monday closure '
+                '4 January), Del Mondo 06:00–24:00. The 34th Seongsan Ilchul Festival opens today: New Year fireworks moved to '
+                '18:00 tonight after the 18:00 opening ceremony; 1 January 08:00 tteokguk sharing cancelled; 1 January 06:10 '
+                'sunrise hike may be cancelled in strong winds. Jeju has no land advisory in effect; KMA special report 12-354 '
+                '(issued 06:00, effective 08:00) puts a wind-wave advisory on the Jeju south-east and south-west outer seas (lift '
+                'expected 3 January), and KMA preliminary report 12-69 (04:00) puts Jeju under a strong-wind preliminary notice '
+                "for today 18:00–24:00. Jeju Airport has no airport warning; today's flight board (Korea Airports Corporation, "
+                'read 06:52 KST) shows 5 international flights pre-cancelled, all Spring Airlines (9C) — departures 9C7048 to '
+                'Yangzhou 14:40 and 9C8568 to Shanghai/Pudong 22:20; arrivals 9C7047 from Yangzhou 13:40, 9C6171 from Ningbo 22:25 '
+                'and 9C8573 from Shanghai/Pudong 22:40 — and no domestic flight pre-cancelled (210 domestic departures and 210 '
+                'arrivals, 34 international departures and 31 arrivals).'],
                ['Where to check',
-                'The palace rule (royal.khs.go.kr), the Kakao place panel, the Jeju closure ledger, KMA '
-                "special reports (weather.go.kr), the airport weather at amo.kma.go.kr and Jeju Airport's "
-                'operations at airport.co.kr/jeju — each row links its source at the foot of this page.']],
+                'The palace rule (royal.khs.go.kr), the Kakao place panel, the Jeju closure ledger, KMA special reports '
+                "(weather.go.kr), the airport weather at amo.kma.go.kr and Jeju Airport's operations at airport.co.kr/jeju — each "
+                'row links its source at the foot of this page.']],
         'wx_h': 'Seoul today: snow, 3/−9 °C, 62% precipitation',
-        'wx_b': 'Mostly cloudy at {time}, −1 °C (feels 0 °C), wind light from the east (3 km/h). Today '
-                'brings snow with a high of 3 °C and a low of −9 °C, 62% chance of precipitation. Friday 1 '
-                'January clear −6/−13 °C; Saturday partly cloudy −3/−9 °C; Sunday partly cloudy −2/−11 °C '
-                '(24%); Monday flurries 0/−5 °C (50%). Sunrise 07:46, sunset 17:23.',
+        'wx_b': 'Mostly cloudy at {time}, −1 °C (feels 0 °C), wind light from the east (3 km/h). Today brings snow with a high of '
+                '3 °C and a low of −9 °C, 62% chance of precipitation. Friday 1 January clear −6/−13 °C; Saturday partly cloudy '
+                '−3/−9 °C; Sunday partly cloudy −2/−11 °C (24%); Monday flurries 0/−5 °C (50%). Sunrise 07:46, sunset 17:23.',
         'act': [['Seoul, Incheon and Gyeonggi weather',
-                 'At {time} KST the KMA warning table (weather.go.kr) lists no advisory row on land for '
-                 'Seoul, Incheon, Busan or Jeju; the only land advisory in force is the dry advisory for the '
-                 'Gangwon east coast and Uljin. KMA special report 12-354 (issued 06:00 today, effective '
-                 '08:00) puts a wind-wave advisory on three outer sea zones — the South Sea east outer sea, '
-                 'the Jeju south-east outer sea and the Jeju south-west outer sea (possible wind-wave '
-                 'warning around 1 January 00:00–06:00); no land area is included. KMA preliminary report '
-                 '12-69 (issued 04:00 today) gives a strong-wind preliminary notice for today: 12:00–18:00 '
-                 'Baengnyeong·Daecheong and Heuksan·Hongdo; 18:00–24:00 Gyeonggi (Ansan, Siheung, Gimpo, '
-                 'Pyeongtaek, Hwaseong), Incheon, Jeju Island, the West Sea five islands (Yeonpyeong·Udo), '
-                 'Chungnam, Jeonbuk, Gwangju·Jeonnam and Ulleung·Dokdo; 1 January 00:00–06:00 Gangwon '
-                 '(Donghae, Samcheok), Gyeongbuk, Gyeongnam, Busan and Ulsan. Seoul is not included. A snow '
-                 'preliminary notice covers Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, '
-                 'Hwacheon, Inje mountain) today 12:00–18:00. Preliminary notices only — no advisory has '
-                 'been issued. Seoul: mostly cloudy, −1 °C at {time}, high 3 °C, low −9 °C, snow 62%.'],
+                 'At {time} KST the KMA warning table (weather.go.kr) lists no advisory row on land for Seoul, Incheon, Busan or '
+                 'Jeju; the only land advisory in force is the dry advisory for the Gangwon east coast and Uljin. KMA special '
+                 'report 12-354 (issued 06:00 today, effective 08:00) puts a wind-wave advisory on three outer sea zones — the '
+                 'South Sea east outer sea, the Jeju south-east outer sea and the Jeju south-west outer sea (possible wind-wave '
+                 'warning around 1 January 00:00–06:00); no land area is included. KMA preliminary report 12-69 (issued 04:00 '
+                 'today) gives a strong-wind preliminary notice for today: 12:00–18:00 Baengnyeong·Daecheong and Heuksan·Hongdo; '
+                 '18:00–24:00 Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong), Incheon, Jeju Island, the West Sea five '
+                 'islands (Yeonpyeong·Udo), Chungnam, Jeonbuk, Gwangju·Jeonnam and Ulleung·Dokdo; 1 January 00:00–06:00 Gangwon '
+                 '(Donghae, Samcheok), Gyeongbuk, Gyeongnam, Busan and Ulsan. Seoul is not included. A snow preliminary notice '
+                 'covers Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, Hwacheon, Inje mountain) today '
+                 '12:00–18:00. Preliminary notices only — no advisory has been issued. Seoul: mostly cloudy, −1 °C at {time}, high '
+                 '3 °C, low −9 °C, snow 62%.'],
                 ['In Seoul today',
-                 'All 109 places are open. Gyeongbokgung 09:00–17:00 (last entry 16:00); Deoksugung '
-                 '09:00–21:00; the National Museum of Korea 09:30–17:30 (last entry 17:00); MMCA Seoul '
-                 '10:00–18:00; Jongmyo timed-entry tours only (Korean 09:20–16:20, 8 tours); N Seoul Tower '
-                 '10:00–23:00 with the cable car to 24:00; Coex Aquarium 10:00–20:00; Coffee Hanyakbang '
-                 '10:00–22:00; Seoul Sky 10:30–22:00; DDP 10:00–20:00; Tongin Market and its lunchbox cafe '
-                 'open (cafe 11:00–15:00).'],
+                 '105/109 confirmed today (99 open, 6 open with a notice), none closed. Gyeongbokgung 09:00–17:00 (last entry '
+                 '16:00); Deoksugung 09:00–21:00; the National Museum of Korea 09:30–17:30 (last entry 17:00); MMCA Seoul '
+                 '10:00–18:00; Jongmyo timed-entry tours only (Korean 09:20–16:20, 8 tours); N Seoul Tower 10:00–23:00 with the '
+                 'cable car to 24:00; Coex Aquarium 10:00–20:00; Coffee Hanyakbang 10:00–22:00; Seoul Sky 10:30–22:00; DDP '
+                 '10:00–20:00; Tongin Market and its lunchbox cafe open (cafe 11:00–15:00).'],
                 ['Tonight and tomorrow, Friday',
-                 'Tonight: Gwangalli countdown 23:50 (roads closed 23:00–01:00), Bosingak bell 23:15–00:25, '
-                 'last trains to 02:00. Tomorrow 1 January six close (DDP, The Hyundai Seoul, Jinju-jip, '
-                 'National Museum, Leeum, MMCA Seoul) plus the Heuinyeoul info centre; the N Seoul Tower '
-                 'observatory closes 1 January–31 March. Clear and cold −6/−13 °C.'],
+                 'Tonight: Gwangalli countdown 23:50 (roads closed 23:00–01:00), Bosingak bell 23:15–00:25, last trains to 02:00. '
+                 'Tomorrow 1 January six close (DDP, The Hyundai Seoul, Jinju-jip, National Museum, Leeum, MMCA Seoul) plus the '
+                 'Heuinyeoul info centre; the N Seoul Tower observatory closes 1 January–31 March. Clear and cold −6/−13 °C.'],
                 ['Jeju and Busan',
-                 "Jamae Guksu (#101) is back today 09:00–18:00. Jagalchi Market's fish centre is open (next "
-                 "closure 5 January). Taejongdae's loop bus runs today (Wednesday–Sunday); the park is open "
-                 '05:00–24:00. The Gwangalli drone × laser show is on tonight at 23:50. Jeju: no land '
-                 'advisory, a strong-wind preliminary notice for today 18:00–24:00 (12-69) and a wind-wave '
-                 'advisory on the Jeju south-east and south-west outer seas from 08:00 (12-354); Jeju '
-                 'Airport has no airport warning and 5 international flights are pre-cancelled today — '
-                 'Spring Airlines 9C7048 (Yangzhou 14:40) and 9C8568 (Shanghai/Pudong 22:20) out, 9C7047 '
-                 '(Yangzhou 13:40), 9C6171 (Ningbo 22:25) and 9C8573 (Shanghai/Pudong 22:40) in — with none '
-                 'domestic (210 domestic departures/210 arrivals, 34 international departures/31 arrivals); '
-                 'no delay count is quoted without a live reading.']],
+                 "Jamae Guksu (#101) is back today 09:00–18:00. Jagalchi Market's fish centre is open (next closure 5 January). "
+                 "Taejongdae's loop bus runs today (Wednesday–Sunday); the park is open 05:00–24:00. The Gwangalli drone × laser "
+                 'show is on tonight at 23:50. Jeju: no land advisory, a strong-wind preliminary notice for today 18:00–24:00 '
+                 '(12-69) and a wind-wave advisory on the Jeju south-east and south-west outer seas from 08:00 (12-354); Jeju '
+                 'Airport has no airport warning and 5 international flights are pre-cancelled today — Spring Airlines 9C7048 '
+                 '(Yangzhou 14:40) and 9C8568 (Shanghai/Pudong 22:20) out, 9C7047 (Yangzhou 13:40), 9C6171 (Ningbo 22:25) and '
+                 '9C8573 (Shanghai/Pudong 22:40) in — with none domestic (210 domestic departures/210 arrivals, 34 international '
+                 'departures/31 arrivals); no delay count is quoted without a live reading.']],
         'faq': [['Is Jamae Guksu open today?',
-                 'Yes. Jamae Guksu (#101) in Jeju is open today, Thursday 31 December, 09:00–18:00 (break '
-                 '14:30–16:10, last order 17:50) after its regular Wednesday day off; it next closes on '
-                 'Wednesday 6 January.'],
+                 'Yes. Jamae Guksu (#101) in Jeju is open today, Thursday 31 December, 09:00–18:00 (break 14:30–16:10, last order '
+                 '17:50) after its regular Wednesday day off; it next closes on Wednesday 6 January.'],
                 ['Is anything closed today?',
-                 'No. None of the checked 109 closes today, Thursday 31 December. Tomorrow, Friday 1 '
-                 'January: six close — DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), the National '
-                 'Museum (#66), Leeum (#78) and MMCA Seoul (#81) — and the Heuinyeoul info centre; the N '
-                 'Seoul Tower observatory begins its closure to 31 March.'],
+                 'No. None of the 105 confirmed today (105/109; 4 street-level anchors checked weekly) closes today, Thursday 31 '
+                 'December. Tomorrow, Friday 1 January: six close — DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), the '
+                 'National Museum (#66), Leeum (#78) and MMCA Seoul (#81) — and the Heuinyeoul info centre; the N Seoul Tower '
+                 'observatory begins its closure to 31 March.'],
                 ['What time are the Seongsan Ilchul Festival fireworks?',
-                 "At 18:00 today, 31 December (eve), not at midnight on 1 January. The festival's weather "
-                 'notice of 29 December 20:23 KST moved the New Year fireworks from 1 January 00:00 to 31 '
-                 'December 18:00, after the 18:00 opening ceremony (performances 16:00–21:00, gilteugi '
-                 '11:00). The 1 January 08:00 hope tteokguk sharing is cancelled, and the 06:10 sunrise hike '
-                 'may be cancelled in strong winds (10 m/s or more restricts outdoor programmes, 16 m/s or '
+                 "At 18:00 today, 31 December (eve), not at midnight on 1 January. The festival's weather notice of 29 December "
+                 '20:23 KST moved the New Year fireworks from 1 January 00:00 to 31 December 18:00, after the 18:00 opening '
+                 'ceremony (performances 16:00–21:00, gilteugi 11:00). The 1 January 08:00 hope tteokguk sharing is cancelled, and '
+                 'the 06:10 sunrise hike may be cancelled in strong winds (10 m/s or more restricts outdoor programmes, 16 m/s or '
                  'more postpones or cancels them).'],
                 ['How busy is Incheon Airport today?',
-                 'Incheon Airport publishes its official departure congestion forecast at airport.kr '
-                 '(updated daily at 17:00); this page quotes no passenger count without a same-morning '
-                 'reading. Live departure and arrival boards are at airport.kr (Incheon) and airport.co.kr '
-                 '(Gimhae).'],
+                 'Incheon Airport publishes its official departure congestion forecast at airport.kr (updated daily at 17:00); '
+                 'this page quotes no passenger count without a same-morning reading. Live departure and arrival boards are at '
+                 'airport.kr (Incheon) and airport.co.kr (Gimhae).'],
                 ['Is there a weather warning for tomorrow (31 December)?',
-                 'Today is 31 December: no land advisory is in effect in Seoul, Incheon, Busan or Jeju (a '
-                 'dry advisory remains for the Gangwon east coast and Uljin); KMA special report 12-354 '
-                 '(issued 06:00, effective 08:00) puts a wind-wave advisory on three outer sea zones — the '
-                 'South Sea east outer sea and the Jeju south-east and south-west outer seas — with no land '
-                 'area included. KMA preliminary report 12-69 (issued 04:00 today) gives a strong-wind '
-                 'preliminary notice for today 18:00–24:00 in Incheon, Gyeonggi (Ansan, Siheung, Gimpo, '
-                 'Pyeongtaek, Hwaseong) and Jeju, and a snow preliminary notice for Gyeonggi (Yeoncheon, '
-                 'Pocheon, Gapyeong) and Gangwon (Cheorwon, Hwacheon, Inje mountain) 12:00–18:00. A '
-                 'preliminary notice means an advisory is expected, not yet issued; Seoul is not included.']],
+                 'Today is 31 December: no land advisory is in effect in Seoul, Incheon, Busan or Jeju (a dry advisory remains for '
+                 'the Gangwon east coast and Uljin); KMA special report 12-354 (issued 06:00, effective 08:00) puts a wind-wave '
+                 'advisory on three outer sea zones — the South Sea east outer sea and the Jeju south-east and south-west outer '
+                 'seas — with no land area included. KMA preliminary report 12-69 (issued 04:00 today) gives a strong-wind '
+                 'preliminary notice for today 18:00–24:00 in Incheon, Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong) and '
+                 'Jeju, and a snow preliminary notice for Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, Hwacheon, '
+                 'Inje mountain) 12:00–18:00. A preliminary notice means an advisory is expected, not yet issued; Seoul is not '
+                 'included.']],
         'city': [['What to wear',
-                  '−1 °C at {time} (feels 0 °C) with snow today, a high of 3 °C and a low of −9 °C, 62% '
-                  'chance of precipitation: a warm winter coat, gloves, a scarf and grip shoes for ice and '
-                  'snow. Friday 1 January is clear but sharply colder, −6/−13 °C.']],
+                  '−1 °C at {time} (feels 0 °C) with snow today, a high of 3 °C and a low of −9 °C, 62% chance of precipitation: a '
+                  'warm winter coat, gloves, a scarf and grip shoes for ice and snow. Friday 1 January is clear but sharply '
+                  'colder, −6/−13 °C.']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  'the Seoul forecast for today: snow, 3 °C high and −9 °C low, 62% chance of precipitation; '
-                  'now −1 °C at {time}; Friday 1 January clear −6/−13 °C']]]},
+                  'the Seoul forecast for today: snow, 3 °C high and −9 °C low, 62% chance of precipitation; now −1 °C at {time}; '
+                  'Friday 1 January clear −6/−13 °C']]]},
  'ja': {'for': '2026-12-31',
         'calm': False,
-        'title': '31日(木): 休みゼロ・109か所全開、カウントダウン',
-        'desc': '確認した109か所は12/31(木)休みゼロで全開。今夜は広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00、宗廟時間制観覧。1/1は6か所休み。',
-        'h1': 'ソウル、{cjk_day}：大晦日の休みゼロ — 109か所すべて営業、今夜カウントダウン',
-        'badge': '本日 — 休みゼロ・109か所全開 · 大晦日：広安里カウントダウン23:50 · Nソウルタワーケーブルカー24:00 · 宗廟時間制観覧 · '
-                 '今夜18:00〜24:00強風予備特報（仁川・京畿・済州）',
+        'title': '31日(木): 休みゼロ・105/109確認、カウントダウン',
+        'desc': '確認した105/109か所（4か所は週次確認）は12/31(木)休みゼロ。今夜は広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00、宗廟時間制観覧。1/1は6か所休み。',
+        'h1': 'ソウル、{cjk_day}：大晦日の休みゼロ — 105/109確認、今夜カウントダウン',
+        'badge': '本日 — 休みゼロ・105/109確認（4か所週次） · 大晦日：広安里カウントダウン23:50 · Nソウルタワーケーブルカー24:00 · 宗廟時間制観覧 · 今夜18:00〜24:00強風予備特報（仁川・京畿・済州）',
         'sub': '2026年12月31日（木）、{time} '
-               'KST確認。確認した109か所のうち本日（木曜）休みの場所はなく、109か所すべて営業中です。今夜は大晦日：広安里Mドローン×レーザーショーが23:50に「2027カウントダウン」を1回だけ開催（ドローン3,000機＋レーザー、30分。広安里周辺の交通規制23:00〜01:00、公共Wi-Fiは21:00〜01:00停止、ユーチューブ「水営区TV」生中継、悪天候で中止・遅延の可能性、釜山都市鉄道1号線は90分延長）。Nソウルタワーのケーブルカーは今夜24:00まで（展望台はカカオ表記で10:00〜23:00、公式平日は10:00〜22:30）、展望台は明日1月1日〜3月31日まで一時閉鎖に入ります（1月1日のケーブルカーは06:00〜23:00）。宗廟は本日時間制観覧日（韓国語09:20〜16:20、50分・各200人の8回、英語10:00・12:00・14:00・16:00）。DDPのメディアファサードショーとトゥクソムの夜間サウナは今日が最終日。普信閣の除夜の鐘は23:15〜00:25、鍾路は18:00〜07:00通行止め、鍾閣駅は23:00から通過、終電は02:00まで延長。明日1月1日（金・元日）は6か所が休み：DDP（#13）、ザ・現代ソウル（#17）、真珠屋（#53）、国立中央博物館（#66）、リーウム（#78）、MMCAソウル（#81）。白浅灘（#24）案内センターは休みで集落は開放、Nソウルタワー展望台は閉鎖中。1月1日開館：景福宮09:00〜17:00（入場16:00まで）、徳寿宮09:00〜21:00、宗廟は一般観覧日09:00〜17:30（入場16:30まで）、コーヒー韓薬房11:00〜20:00、大成カルビ11:00〜21:00、通仁市場と弁当カフェ11:00〜16:00、オニオン安国09:00〜22:00、デルモンド06:00〜24:00、ソウルスカイ10:30〜23:00、コエックス水族館10:00〜20:00。済州・城山日出峰では第34回城山日出祭が今日開幕し、新年の花火は今夜18:00の開会式直後に前倒し（1月1日08:00のトックク配布は中止、06:10の日の出登山は強風の場合中止）。天気：{time} '
+               'KST確認。本日（木曜）は105/109か所を確認、休みはなく（営業99・告知ありの営業6）、残り4か所は週次確認の路上アンカーです。今夜は大晦日：広安里Mドローン×レーザーショーが23:50に「2027カウントダウン」を1回だけ開催（ドローン3,000機＋レーザー、30分。広安里周辺の交通規制23:00〜01:00、公共Wi-Fiは21:00〜01:00停止、ユーチューブ「水営区TV」生中継、悪天候で中止・遅延の可能性、釜山都市鉄道1号線は90分延長）。Nソウルタワーのケーブルカーは今夜24:00まで（展望台はカカオ表記で10:00〜23:00、公式平日は10:00〜22:30）、展望台は明日1月1日〜3月31日まで一時閉鎖に入ります（1月1日のケーブルカーは06:00〜23:00）。宗廟は本日時間制観覧日（韓国語09:20〜16:20、50分・各200人の8回、英語10:00・12:00・14:00・16:00）。DDPのメディアファサードショーとトゥクソムの夜間サウナは今日が最終日。普信閣の除夜の鐘は23:15〜00:25、鍾路は18:00〜07:00通行止め、鍾閣駅は23:00から通過、終電は02:00まで延長。明日1月1日（金・元日）は6か所が休み：DDP（#13）、ザ・現代ソウル（#17）、真珠屋（#53）、国立中央博物館（#66）、リーウム（#78）、MMCAソウル（#81）。白浅灘（#24）案内センターは休みで集落は開放、Nソウルタワー展望台は閉鎖中。1月1日開館：景福宮09:00〜17:00（入場16:00まで）、徳寿宮09:00〜21:00、宗廟は一般観覧日09:00〜17:30（入場16:30まで）、コーヒー韓薬房11:00〜20:00、大成カルビ11:00〜21:00、通仁市場と弁当カフェ11:00〜16:00、オニオン安国09:00〜22:00、デルモンド06:00〜24:00、ソウルスカイ10:30〜23:00、コエックス水族館10:00〜20:00。済州・城山日出峰では第34回城山日出祭が今日開幕し、新年の花火は今夜18:00の開会式直後に前倒し（1月1日08:00のトックク配布は中止、06:10の日の出登山は強風の場合中止）。天気：{time} '
                'KST時点の気象庁特報現況で、陸上ではソウル・仁川・釜山・済州に発効中の特報はなく、江原東海岸と蔚珍に乾燥注意報が残っています。気象庁は特報第12-354号（本日06:00発表・08:00発効）で、南海東部外海・済州島南東部外海・済州島南西部外海の3つの外海に風浪注意報を発表しました（陸上は含まれません）。予備特報第12-69号（本日04:00発表）は、今日18:00〜24:00の強風予備特報を仁川、京畿（安山・始興・金浦・平沢・華城）、済州、西海5島（延坪島・隅島）、忠清南道、全北、光州全南（谷城・求礼平地・黒山島・紅島を除く）、鬱陵島・独島に出し、12:00〜18:00は白翎島・大青島と黒山島・紅島、1月1日00:00〜06:00は江原（東海・三陟）、慶北、慶南、釜山、蔚山に出しています。風浪予備特報は今日の全国の海（12-69）、大雪予備特報は今日12:00〜18:00の京畿（連川・抱川・加平）と江原（鉄原・華川・麟蹄山間）に出ています。いずれも予備特報で、注意報はまだ発令されておらず、ソウルは含まれません。ソウルはくもり、{time}時点で−1℃（体感0℃）、東の弱い風。今日は雪で最高3℃・最低−9℃、降水確率62%、1月1日は晴れで−6/−13℃と一段と寒くなります。',
-        'status_b': '本日12月31日（木）は確認した109か所に休みがなく、すべて営業中です。今夜：広安里ドローン×レーザー「2027カウントダウン」23:50（交通規制23:00〜01:00、悪天候で中止の可能性）、Nソウルタワーケーブルカー24:00まで、宗廟は時間制観覧、DDPメディアファサードとトゥクソム夜間サウナは最終日、普信閣の除夜の鐘（鍾路18:00〜07:00通行止め・終電02:00まで）。明日1月1日（金）は6か所が休み：DDP（#13）、ザ・現代ソウル（#17）、真珠屋（#53）、国立中央博物館（#66）、リーウム（#78）、MMCAソウル（#81）、加えて白浅灘案内センター。Nソウルタワー展望台は1月1日〜3月31日休止。天気：ソウル・仁川・釜山・済州の陸上に発効中の特報なし。江原東海岸・蔚珍に乾燥注意報。気象庁特報第12-354号（06:00発表・08:00発効）は南海東部外海・済州島南東部外海・済州島南西部外海の3外海に風浪注意報を発表（陸上は含まれません）。予備特報第12-69号（04:00）は今日18:00〜24:00の強風予備特報を仁川・京畿5市・済州に（ソウルを含まず）、今日12:00〜18:00の大雪予備特報を京畿北部と江原内陸に出しています。ソウルは雪、最高3℃・最低−9℃、降水確率62%。',
+        'status_b': '本日12月31日（木）は105/109か所を確認、休みはなく（営業99・告知ありの営業6）、残り4か所は週次確認の路上アンカーです。今夜：広安里ドローン×レーザー「2027カウントダウン」23:50（交通規制23:00〜01:00、悪天候で中止の可能性）、Nソウルタワーケーブルカー24:00まで、宗廟は時間制観覧、DDPメディアファサードとトゥクソム夜間サウナは最終日、普信閣の除夜の鐘（鍾路18:00〜07:00通行止め・終電02:00まで）。明日1月1日（金）は6か所が休み：DDP（#13）、ザ・現代ソウル（#17）、真珠屋（#53）、国立中央博物館（#66）、リーウム（#78）、MMCAソウル（#81）、加えて白浅灘案内センター。Nソウルタワー展望台は1月1日〜3月31日休止。天気：ソウル・仁川・釜山・済州の陸上に発効中の特報なし。江原東海岸・蔚珍に乾燥注意報。気象庁特報第12-354号（06:00発表・08:00発効）は南海東部外海・済州島南東部外海・済州島南西部外海の3外海に風浪注意報を発表（陸上は含まれません）。予備特報第12-69号（04:00）は今日18:00〜24:00の強風予備特報を仁川・京畿5市・済州に（ソウルを含まず）、今日12:00〜18:00の大雪予備特報を京畿北部と江原内陸に出しています。ソウルは雪、最高3℃・最低−9℃、降水確率62%。',
         'status_rows': [['本日 12/31（木）',
                          '本日12/31（木）：休みゼロ — '
-                         '確認した109か所すべて営業。今夜：広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00まで、宗廟時間制観覧09:20〜16:20、DDPメディアファサード最終日、普信閣の除夜の鐘（終電02:00）。ソウルの陸上に発効中の気象特報なし（08:00から3外海に風浪注意報 '
+                         '105/109確認（営業99・告知6）、4か所は週次。今夜：広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00まで、宗廟時間制観覧09:20〜16:20、DDPメディアファサード最終日、普信閣の除夜の鐘（終電02:00）。ソウルの陸上に発効中の気象特報なし（08:00から3外海に風浪注意報 '
                          '第12-354号／今夜18:00〜24:00は強風予備特報：仁川・京畿・済州）。'],
                         ['明日 1/1（金）',
                          '6か所休み：DDP・ザ・現代ソウル・真珠屋・国立中央博物館・リーウム・MMCAソウル。白浅灘案内センター休み。Nソウルタワー展望台は本日から3月31日まで閉鎖（ケーブルカー06:00〜23:00）。開館：景福宮09:00〜17:00、徳寿宮09:00〜21:00、宗廟09:00〜17:30、コーヒー韓薬房11:00〜20:00。晴れ−6/−13℃'],
@@ -2933,10 +2897,9 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                         ['12/31（木）〜1/6（水）',
                          '1月1日（金）：6か所休み（#13·17·53·66·78·81）＋白浅灘案内センター＋Nソウルタワー展望台休止開始。1月3日（日）：日曜定休6か所。1月4日（月）：#35·41·61·78＋通仁市場弁当カフェ。1月5日（火）：#14·22·67。1月6日（水）：#96·101。']],
         'go_h': '今日の営業時間と今週の予定',
-        'go_lead': '12月31日（木）：確認した109か所に休みはありません。今夜は大晦日 — '
-                   '広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00まで、宗廟は時間制観覧。明日は6か所が休みです。',
+        'go_lead': '12月31日（木）：確認した105/109か所に休みはありません（4か所は週次確認）。今夜は大晦日 — 広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00まで、宗廟は時間制観覧。明日は6か所が休みです。',
         'go': [['本日12月31日（木）',
-                '木曜日の定休はなく、109か所すべて営業中です。今夜：広安里Mドローン×レーザー「2027カウントダウン」23:50（ドローン3,000機＋レーザー、30分。交通規制23:00〜01:00、公共Wi-Fi '
+                '木曜日の定休はなく、確認した105/109か所はすべて営業（営業99・告知ありの営業6、残り4か所は週次確認）です。今夜：広安里Mドローン×レーザー「2027カウントダウン」23:50（ドローン3,000機＋レーザー、30分。交通規制23:00〜01:00、公共Wi-Fi '
                 '21:00〜01:00停止、ユーチューブ「水営区TV」生中継、悪天候で中止・遅延の可能性、釜山1号線は90分延長）、Nソウルタワーケーブルカー24:00まで（展望台10:00〜23:00）、宗廟の時間制観覧（韓国語09:20〜16:20の8回、英語10:00・12:00・14:00・16:00）、DDPメディアファサードとトゥクソム夜間サウナは最終日、普信閣の除夜の鐘23:15〜00:25（鍾路18:00〜07:00通行止め、終電02:00）。万善ホフ（#38）は12:00〜05:00営業。'],
                ['首都圏・全国：特報現況のいま',
                 '{time} '
@@ -2944,16 +2907,15 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                ['今週の予定',
                 '1月1日（金・元日）：DDP、ザ・現代ソウル、真珠屋、国立中央博物館、リーウム、MMCAソウルが休み（6か所）。白浅灘案内センター休み、Nソウルタワー展望台は3月31日まで一時閉鎖開始（ケーブルカー06:00〜23:00）。宗廟は公休日一般観覧日09:00〜17:30、景福宮09:00〜17:00、徳寿宮09:00〜21:00で開館。1月3日（日）：日曜定休6か所（#1・10・39・49・53・102）。1月4日（月）：ユクフェジャメジプ、徳寿宮、リーウム、通仁市場の弁当カフェ、城山日出峰（第1月曜定休）。1月5日（火）：景福宮、宗廟、チャガルチ市場。1月6日（水）：万丈窟、チャメグクス。'],
                ['宮殿の木曜日：宗廟は時間制観覧',
-                '宗廟の一般観覧日は週末・公休日・文化がある日（毎週水曜）で、11〜1月は09:00〜17:30（入場16:30まで）。月・木・金は時間制観覧：韓国語09:20〜16:20（8回、50分、各200人 '
-                '— '
+                '宗廟の一般観覧日は週末・公休日・文化がある日（毎週水曜）で、11〜1月は09:00〜17:30（入場16:30まで）。月・木・金は時間制観覧：韓国語09:20〜16:20（8回、50分、各200人 — '
                 '事前予約100・現場100）、英語10:00・12:00・14:00・16:00、日本語09:40・11:40・13:40・15:40、中国語11:00・15:00。今日は木曜なので時間制観覧です。火曜は定休。明日（公休日）は一般観覧日09:00〜17:30（入場16:30まで）— '
                 'カカオの09:00〜18:00は使いません。景福宮は火曜定休で本日09:00〜17:00（入場16:00まで）、徳寿宮は月曜定休で本日09:00〜21:00（入場20:00まで）。'],
                ['本日のソウル',
                 '木曜日の営業時間：国立中央博物館09:30〜17:30（入場17:00まで）、MMCAソウル10:00〜18:00（美術館公式。カカオ上位の一致は別施設）、コーヒー韓薬房10:00〜22:00、Nソウルタワー10:00〜23:00（公式平日22:30、ケーブルカー今夜24:00まで）、ソウルスカイ10:30〜22:00、コエックス水族館10:00〜20:00（入場19:00）、DDP10:00〜20:00（メディアファサード最終日）、ザ・現代ソウル10:30〜20:00（公式平日）、通仁市場07:00〜21:00（弁当カフェ11:00〜15:00）、光化門マーケット17:30〜22:00、ソウルライト光化門18:00〜23:00、清渓川ランタン18:00〜23:00、ソウル広場スケートリンク10:00〜00:30。オニオン聖水は今日から土日も08:00〜22:00。'],
                ['本日の釜山・済州',
                 'チャガルチ市場センタービル（#22）は営業（次の休みは1月5日）。太宗台は05:00〜24:00開園、周回バスは本日運行（水〜日、本告知の最終日）。広安里ドローン×レーザーショーは今夜23:50（「2027カウントダウン」、ドローン3,000機＋レーザー、交通規制23:00〜01:00）。チャメグクス（#101）は本日09:00〜18:00に再開（休憩14:30〜16:10、ラストオーダー17:50、次の休みは1月6日）。万丈窟09:00〜17:00（1月6日水曜休）、城山日出峰06:00〜18:00（入場券販売17:00まで、1月4日月曜休）、デルモンド06:00〜24:00。第34回城山日出祭は今日開幕：新年の花火は今夜18:00の開会式直後に前倒し、1月1日08:00のトックク配布は中止、1月1日06:10の日の出登山は強風で中止の場合あり。済州の陸上に発効中の気象特報はありませんが、特報第12-354号（06:00発表・08:00発効）で済州島南東部外海・南西部外海に風浪注意報（解除予想3日）、予備特報第12-69号（04:00）で今日18:00〜24:00の強風予備特報が出ています。済州空港は空港特報なし。本日の運航ボード（韓国空港公社、06:52 '
-                'KST確認）では国際線5便が事前欠航、すべて春秋航空（9C）— 出発：9C7048 揚州14:40、9C8568 上海/浦東22:20、到着：9C7047 '
-                '揚州13:40、9C6171 寧波22:25、9C8573 上海/浦東22:40。国内線の事前欠航はありません（国内線出発210・到着210、国際線出発34・到着31）。'],
+                'KST確認）では国際線5便が事前欠航、すべて春秋航空（9C）— 出発：9C7048 揚州14:40、9C8568 上海/浦東22:20、到着：9C7047 揚州13:40、9C6171 寧波22:25、9C8573 '
+                '上海/浦東22:40。国内線の事前欠航はありません（国内線出発210・到着210、国際線出発34・到着31）。'],
                ['確認先',
                 '宮殿の観覧規則（royal.khs.go.kr）、カカオのプレースパネル、済州休館台帳、気象庁特報（weather.go.kr）、空港気象（amo.kma.go.kr）、済州空港の運航情報（airport.co.kr/jeju）— '
                 '各出典は本ページ末尾のリンクから。']],
@@ -2963,7 +2925,7 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                  '{time} '
                  'KST時点の気象庁特報現況で、陸上ではソウル・仁川・釜山・済州に発効中の特報行はなく、江原東海岸・蔚珍に乾燥注意報が残るだけです。気象庁特報第12-354号（本日06:00発表・08:00発効）は南海東部外海・済州島南東部外海・済州島南西部外海の3外海に風浪注意報を発表（1日00:00〜06:00ごろ風浪警報に変わる可能性、陸上は含まれません）。予備特報第12-69号（本日04:00発表）の強風予備特報：今日12:00〜18:00は白翎島・大青島と黒山島・紅島、18:00〜24:00は京畿（安山・始興・金浦・平沢・華城）、仁川、済州道、西海5島（延坪島・隅島）、忠清南道、全北、光州全南、鬱陵島・独島、1月1日00:00〜06:00は江原（東海・三陟）、慶北、慶南、釜山、蔚山。ソウルは含まれません。大雪予備特報が今日12:00〜18:00の京畿（連川・抱川・加平）と江原（鉄原・華川・麟蹄山間）に出ています。予備特報のみで注意報はまだ発令されていません。ソウル：くもり、{time}時点−1℃、最高3℃・最低−9℃、雪62%。'],
                 ['本日のソウル',
-                 '109か所すべて営業。景福宮09:00〜17:00（入場16:00まで）、徳寿宮09:00〜21:00、国立中央博物館09:30〜17:30（入場17:00まで）、MMCAソウル10:00〜18:00、宗廟は時間制観覧のみ（韓国語09:20〜16:20の8回）、Nソウルタワー10:00〜23:00（ケーブルカー24:00まで）、コエックス水族館10:00〜20:00、コーヒー韓薬房10:00〜22:00、ソウルスカイ10:30〜22:00、DDP10:00〜20:00、通仁市場と弁当カフェ（11:00〜15:00）は営業。'],
+                 '105/109か所を確認（営業99・告知6）、休みなし。景福宮09:00〜17:00（入場16:00まで）、徳寿宮09:00〜21:00、国立中央博物館09:30〜17:30（入場17:00まで）、MMCAソウル10:00〜18:00、宗廟は時間制観覧のみ（韓国語09:20〜16:20の8回）、Nソウルタワー10:00〜23:00（ケーブルカー24:00まで）、コエックス水族館10:00〜20:00、コーヒー韓薬房10:00〜22:00、ソウルスカイ10:30〜22:00、DDP10:00〜20:00、通仁市場と弁当カフェ（11:00〜15:00）は営業。'],
                 ['今夜と明日（金）',
                  '今夜：広安里カウントダウン23:50（交通規制23:00〜01:00）、普信閣の除夜の鐘23:15〜00:25、終電02:00。明日1月1日は6か所休み（DDP、ザ・現代ソウル、真珠屋、国立中央博物館、リーウム、MMCAソウル）＋白浅灘案内センター、Nソウルタワー展望台は1月1日〜3月31日閉鎖。晴れで寒く−6/−13℃。'],
                 ['済州・釜山',
@@ -2973,7 +2935,7 @@ DAY_COPY = {'en': {'for': '2026-12-31',
         'faq': [['チャメグクスは今日開いていますか？',
                  'はい。済州のチャメグクス（#101）は水曜定休明けの本日12月31日（木）09:00〜18:00（休憩14:30〜16:10、ラストオーダー17:50）に営業しています。次の休みは1月6日（水）です。'],
                 ['今日休みの場所はありますか？',
-                 'いいえ。確認した109か所は本日12月31日（木）休みがありません。明日1月1日（金）は6か所が休み：DDP（#13）、ザ・現代ソウル（#17）、真珠屋（#53）、国立中央博物館（#66）、リーウム（#78）、MMCAソウル（#81）、加えて白浅灘案内センター、Nソウルタワー展望台は3月31日まで閉鎖に入ります。'],
+                 'いいえ。確認した105/109か所は本日12月31日（木）休みがありません（残り4か所は週次確認）。明日1月1日（金）は6か所が休み：DDP（#13）、ザ・現代ソウル（#17）、真珠屋（#53）、国立中央博物館（#66）、リーウム（#78）、MMCAソウル（#81）、加えて白浅灘案内センター、Nソウルタワー展望台は3月31日まで閉鎖に入ります。'],
                 ['城山日出祭の花火は何時ですか？',
                  '今日12月31日（大晦日）の18:00です（1月1日00:00ではありません）。12月29日20:23 '
                  'KSTの悪天候告知により、新年の花火は1月1日00:00から12月31日18:00の開会式直後に前倒しされました（公演16:00〜21:00、道切り11:00）。1月1日08:00の希望トックク配布は中止、06:10の日の出登山は強風で中止の場合があります。'],
@@ -2990,12 +2952,12 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                   'ソウルの今日の予報：雪、最高3℃・最低−9℃、降水確率62%、{time}時点−1℃。1月1日（金）は晴れ−6/−13℃']]]},
  'tw': {'for': '2026-12-31',
         'calm': False,
-        'title': '12/31(四)：休園0・109處全開，跨年倒數夜',
-        'desc': '核對的109處在12/31(四)無休息，全數開放。今晚廣安里倒數23:50、N首爾塔纜車到24:00、宗廟定時導覽。1/1有6處休息。',
-        'h1': '首爾，{cjk_day}：跨年夜無休息 — 109處全數開放，今晚倒數',
-        'badge': '今日 — 無休園·109處全開 · 跨年夜：廣安里倒數23:50 · N首爾塔纜車24:00 · 宗廟定時導覽 · 今晚18:00〜24:00強風預備特報（仁川・京畿・濟州）',
+        'title': '12/31(四)：休園0・105/109已核對，跨年倒數夜',
+        'desc': '核對105/109處（4處每週核對）在12/31(四)無休息，全數開放。今晚廣安里倒數23:50、N首爾塔纜車到24:00、宗廟定時導覽。1/1有6處休息。',
+        'h1': '首爾，{cjk_day}：跨年夜無休息 — 105/109已核對，今晚倒數',
+        'badge': '今日 — 無休園·105/109已核對（4處每週） · 跨年夜：廣安里倒數23:50 · N首爾塔纜車24:00 · 宗廟定時導覽 · 今晚18:00〜24:00強風預備特報（仁川・京畿・濟州）',
         'sub': '2026年12月31日（四），{time} KST '
-               '核對。核對的109處今天（週四）沒有休息，全數開放。今晚是跨年夜：廣安里M無人機×雷射秀23:50只演出1場「2027倒數」（3,000台無人機＋雷射，30分鐘；廣安里周邊交通管制23:00〜01:00、公共Wi-Fi '
+               '核對。今天（週四）核對105/109處，沒有休息：營業99、有公告6；其餘4處為每週核對的街邊據點。今晚是跨年夜：廣安里M無人機×雷射秀23:50只演出1場「2027倒數」（3,000台無人機＋雷射，30分鐘；廣安里周邊交通管制23:00〜01:00、公共Wi-Fi '
                '21:00〜01:00中斷、YouTube「水營區TV」直播、天候不佳可能取消或延後、釜山地鐵1號線延長90分鐘）。N首爾塔纜車今晚開到24:00（展望台依 Kakao '
                '為10:00〜23:00，官方平日10:00〜22:30），展望台明天1月1日起至3月31日暫停開放（1月1日纜車06:00〜23:00）。宗廟今天為定時導覽日（韓語09:20〜16:20，50分鐘・每場200人的8場；英語10:00、12:00、14:00、16:00）。DDP '
                '媒體外牆秀與纍島夜間三溫暖今天最後一天。普信閣跨年敲鐘23:15〜00:25，鍾路18:00〜07:00封閉、鍾閣站23:00起不停靠、末班車延至02:00。明天1月1日（五・元旦）有6處休息：DDP（#13）、The '
@@ -3003,18 +2965,16 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                'Seoul（#81）；白淺灘（#24）服務中心休息、村落開放，N首爾塔展望台關閉。1月1日開放：景福宮09:00〜17:00（入場16:00）、德壽宮09:00〜21:00、宗廟一般參觀09:00〜17:30（入場16:30）、Coffee '
                'Hanyakbang 11:00〜20:00、大成排骨11:00〜21:00、通仁市場與便當咖啡11:00〜16:00、Onion 安國09:00〜22:00、Del Mondo '
                '06:00〜24:00、首爾天空10:30〜23:00、COEX '
-               '水族館10:00〜20:00。濟州城山日出峰方面，第34屆城山日出祭今天開幕，新年煙火提前到今晚18:00開幕式之後（1月1日08:00年糕湯分享取消、06:10迎日出登山遇強風可能取消）。天氣：{time} '
-               'KST '
+               '水族館10:00〜20:00。濟州城山日出峰方面，第34屆城山日出祭今天開幕，新年煙火提前到今晚18:00開幕式之後（1月1日08:00年糕湯分享取消、06:10迎日出登山遇強風可能取消）。天氣：{time} KST '
                '氣象廳特報現況顯示，陸上首爾、仁川、釜山、濟州無生效特報，江原東海岸與蔚珍仍有乾燥注意報；氣象廳特報第12-354號（今日06:00發布、08:00生效）對南海東部外海、濟州島東南外海、濟州島西南外海3處外海發布風浪注意報（不含陸上）。預備特報第12-69號（今日04:00發布）對今日18:00〜24:00發布強風預備特報：仁川、京畿（安山、始興、金浦、平澤、華城）、濟州、西海5島（延坪島・隅島）、忠清南道、全北、光州全南（除谷城、求禮平地、黑山島・紅島）、鬱陵島・獨島，12:00〜18:00為白翎島・大青島與黑山島・紅島，1月1日00:00〜06:00為江原（東海・三陟）、慶北、慶南、釜山、蔚山。風浪預備特報涵蓋今日全國海域（12-69），大雪預備特報為今日12:00〜18:00京畿（漣川、抱川、加平）與江原（鐵原、華川、麟蹄山區）。皆為預備特報，注意報尚未發布，不含首爾。首爾陰天，{time} '
                '−1°C（體感0°C），東風微弱；今日有雪，高3°C、低−9°C，降水機率62%；1月1日晴冷−6/−13°C。',
-        'status_b': '今天12月31日（四）核對的109處沒有休息，全數開放。今晚：廣安里無人機×雷射「2027倒數」23:50（交通管制23:00〜01:00，天候不佳可能取消）、N首爾塔纜車到24:00、宗廟定時導覽、DDP '
+        'status_b': '今天12月31日（四）核對105/109處，沒有休息（營業99、有公告6）；其餘4處每週核對。今晚：廣安里無人機×雷射「2027倒數」23:50（交通管制23:00〜01:00，天候不佳可能取消）、N首爾塔纜車到24:00、宗廟定時導覽、DDP '
                     '媒體外牆與纍島夜間三溫暖最後一天、普信閣跨年敲鐘（鍾路18:00〜07:00封閉、末班車02:00）。明天1月1日（五）6處休息：DDP（#13）、The Hyundai '
                     'Seoul（#17）、真珠屋（#53）、國立中央博物館（#66）、Leeum（#78）、MMCA '
                     'Seoul（#81），另有白淺灘服務中心；N首爾塔展望台1月1日〜3月31日關閉。天氣：首爾、仁川、釜山、濟州陸上無生效特報；江原東海岸・蔚珍乾燥注意報。氣象廳特報第12-354號（06:00發布、08:00生效）對南海東部外海、濟州島東南外海、濟州島西南外海3處外海發布風浪注意報（不含陸上）。預備特報第12-69號（04:00）對今日18:00〜24:00仁川、京畿5市、濟州發布強風預備特報（不含首爾），今日12:00〜18:00京畿北部與江原內陸有大雪預備特報。首爾有雪，高3°C、低−9°C，降水機率62%。',
         'status_rows': [['今日 12/31（四）',
-                         '今日12/31（四）：無休園 — 核對的109處全數開放。今晚：廣安里倒數23:50、N首爾塔纜車24:00、宗廟定時導覽09:20〜16:20、DDP '
-                         '媒體外牆最後一天、普信閣敲鐘（末班車02:00）。首爾陸上無生效特報（08:00起3處外海風浪注意報 '
-                         '第12-354號／今晚18:00〜24:00強風預備特報：仁川・京畿・濟州）。'],
+                         '今日12/31（四）：無休園 — 105/109已核對（營業99·公告6），4處每週。今晚：廣安里倒數23:50、N首爾塔纜車24:00、宗廟定時導覽09:20〜16:20、DDP '
+                         '媒體外牆最後一天、普信閣敲鐘（末班車02:00）。首爾陸上無生效特報（08:00起3處外海風浪注意報 第12-354號／今晚18:00〜24:00強風預備特報：仁川・京畿・濟州）。'],
                         ['明日 1/1（五）',
                          '6處休息：DDP・The Hyundai Seoul・真珠屋・國立中央博物館・Leeum・MMCA '
                          'Seoul；白淺灘服務中心休息；N首爾塔展望台今日起至3月31日關閉（纜車06:00〜23:00）。開放：景福宮09:00〜17:00、德壽宮09:00〜21:00、宗廟09:00〜17:30、Coffee '
@@ -3023,9 +2983,9 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                         ['12/31（四）〜1/6（三）',
                          '1月1日（五）：6處休息（#13·17·53·66·78·81）＋白淺灘服務中心＋N首爾塔展望台開始休止。1月3日（日）：週日定休6處。1月4日（一）：#35·41·61·78＋通仁市場便當咖啡。1月5日（二）：#14·22·67。1月6日（三）：#96·101。']],
         'go_h': '今日營業時間與本週預定',
-        'go_lead': '12月31日（四）：核對的109處沒有休息。今晚是跨年夜 — 廣安里倒數23:50、N首爾塔纜車24:00、宗廟定時導覽。明天6處休息。',
+        'go_lead': '12月31日（四）：核對的105/109處沒有休息（4處每週核對）。今晚是跨年夜 — 廣安里倒數23:50、N首爾塔纜車24:00、宗廟定時導覽。明天6處休息。',
         'go': [['今日12月31日（四）',
-                '週四定休 0，109處全數營業。今晚：廣安里M無人機×雷射「2027倒數」23:50（無人機3,000台＋雷射，30分鐘；交通管制23:00〜01:00、公共Wi-Fi '
+                '週四定休 0，核對105/109處全數營業（營業99、有公告6；4處每週核對）。今晚：廣安里M無人機×雷射「2027倒數」23:50（無人機3,000台＋雷射，30分鐘；交通管制23:00〜01:00、公共Wi-Fi '
                 '21:00〜01:00中斷、YouTube「水營區TV」直播、天候不佳可能取消或延後、釜山1號線延長90分鐘）、N首爾塔纜車到24:00（展望台10:00〜23:00）、宗廟定時導覽（韓語09:20〜16:20共8場，英語10:00・12:00・14:00・16:00）、DDP '
                 '媒體外牆與纍島夜間三溫暖最後一天、普信閣敲鐘23:15〜00:25（鍾路18:00〜07:00封閉、末班車02:00）。萬善Hof（#38）12:00〜05:00營業。'],
                ['首都圈與全國：特報現況',
@@ -3035,25 +2995,22 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                 '1月1日（五・元旦）：DDP、The Hyundai Seoul、真珠屋、國立中央博物館、Leeum、MMCA Seoul '
                 '休息（6處）；白淺灘服務中心休息、N首爾塔展望台至3月31日暫停開放（纜車06:00〜23:00）；宗廟公休日一般參觀09:00〜17:30、景福宮09:00〜17:00、德壽宮09:00〜21:00開放。1月3日（日）：週日定休6處（#1・10・39・49・53・102）。1月4日（一）：肉膾姊妹家、德壽宮、Leeum、通仁市場便當咖啡、城山日出峰（第一個週一休）。1月5日（二）：景福宮、宗廟、札嘎其市場。1月6日（三）：萬丈窟、姊妹麵條。'],
                ['宮殿的週四：宗廟定時導覽',
-                '宗廟的一般參觀日為週末、公休日與文化日（每週三）：11〜1月09:00〜17:30（入場16:30）。週一、週四、週五為定時導覽：韓語09:20〜16:20（8場、50分鐘、每場200人 '
-                '— '
+                '宗廟的一般參觀日為週末、公休日與文化日（每週三）：11〜1月09:00〜17:30（入場16:30）。週一、週四、週五為定時導覽：韓語09:20〜16:20（8場、50分鐘、每場200人 — '
                 '網路100＋現場100）、英語10:00・12:00・14:00・16:00、日語09:40・11:40・13:40・15:40、中文11:00・15:00。今天週四適用定時導覽，週二公休。明天（公休日）為一般參觀日09:00〜17:30（入場16:30）— '
                 '不用 Kakao 的09:00〜18:00。景福宮週二休，今日09:00〜17:00（入場16:00）；德壽宮週一休，今日09:00〜21:00（入場20:00）。'],
                ['今日首爾',
-                '週四營業時間：國立中央博物館09:30〜17:30（入場17:00）、MMCA Seoul 10:00〜18:00（美術館官方；Kakao 首位是別處）、Coffee '
-                'Hanyakbang 10:00〜22:00、N首爾塔10:00〜23:00（官方平日22:30；纜車今晚到24:00）、首爾天空10:30〜22:00、COEX '
-                '水族館10:00〜20:00（入場19:00）、DDP 10:00〜20:00（媒體外牆最後一天）、The Hyundai Seoul '
-                '10:30〜20:00（官方平日）、通仁市場07:00〜21:00（便當咖啡11:00〜15:00）、光化門市集17:30〜22:00、Seoul Light '
-                '光化門18:00〜23:00、清溪川燈節18:00〜23:00、首爾廣場溜冰場10:00〜00:30。Onion 聖水今日起週末也是08:00〜22:00。'],
+                '週四營業時間：國立中央博物館09:30〜17:30（入場17:00）、MMCA Seoul 10:00〜18:00（美術館官方；Kakao 首位是別處）、Coffee Hanyakbang '
+                '10:00〜22:00、N首爾塔10:00〜23:00（官方平日22:30；纜車今晚到24:00）、首爾天空10:30〜22:00、COEX 水族館10:00〜20:00（入場19:00）、DDP '
+                '10:00〜20:00（媒體外牆最後一天）、The Hyundai Seoul 10:30〜20:00（官方平日）、通仁市場07:00〜21:00（便當咖啡11:00〜15:00）、光化門市集17:30〜22:00、Seoul '
+                'Light 光化門18:00〜23:00、清溪川燈節18:00〜23:00、首爾廣場溜冰場10:00〜00:30。Onion 聖水今日起週末也是08:00〜22:00。'],
                ['今日釜山・濟州',
                 '札嘎其市場生魚片中心（#22）營業（下次休1月5日）；太宗臺05:00〜24:00開放，循環巴士今日行駛（週三〜日，本公告最後一天）。廣安里無人機×雷射秀今晚23:50（「2027倒數」，3,000台＋雷射；交通管制23:00〜01:00）。姊妹麵條（#101）今日09:00〜18:00重開（休息14:30〜16:10、最後點餐17:50；下次休1月6日）。萬丈窟09:00〜17:00（1月6日週三休）、城山日出峰06:00〜18:00（售票到17:00；1月4日週一休）、Del '
                 'Mondo '
                 '06:00〜24:00。第34屆城山日出祭今日開幕：新年煙火提前至今晚18:00開幕式之後、1月1日08:00年糕湯分享取消、1月1日06:10迎日出登山遇強風可能取消。濟州陸上無生效氣象特報，但特報第12-354號（06:00發布、08:00生效）對濟州島東南外海・西南外海發布風浪注意報（預計3日解除），預備特報第12-69號（04:00）對今日18:00〜24:00發布強風預備特報。濟州機場無機場特報；今日運航看板（韓國機場公社，06:52 '
-                'KST 讀取）顯示國際線5班預先取消，全為春秋航空（9C）— 出發：9C7048 揚州14:40、9C8568 上海/浦東22:20；抵達：9C7047 揚州13:40、9C6171 '
-                '寧波22:25、9C8573 上海/浦東22:40。國內線無預先取消（國內線出發210・抵達210、國際線出發34・抵達31）。'],
+                'KST 讀取）顯示國際線5班預先取消，全為春秋航空（9C）— 出發：9C7048 揚州14:40、9C8568 上海/浦東22:20；抵達：9C7047 揚州13:40、9C6171 寧波22:25、9C8573 '
+                '上海/浦東22:40。國內線無預先取消（國內線出發210・抵達210、國際線出發34・抵達31）。'],
                ['確認來源',
-                '宮殿參觀規則（royal.khs.go.kr）、Kakao '
-                '店家面板、濟州休館名冊、氣象廳特報（weather.go.kr）、機場氣象（amo.kma.go.kr）、濟州機場運航資訊（airport.co.kr/jeju）— '
+                '宮殿參觀規則（royal.khs.go.kr）、Kakao 店家面板、濟州休館名冊、氣象廳特報（weather.go.kr）、機場氣象（amo.kma.go.kr）、濟州機場運航資訊（airport.co.kr/jeju）— '
                 '各來源連結在本頁末尾。']],
         'wx_h': '今日首爾：雪，3/−9°C，降水機率62%',
         'wx_b': '{time} '
@@ -3063,32 +3020,28 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                  '氣象廳特報現況：陸上首爾、仁川、釜山、濟州無生效特報；江原東海岸・蔚珍乾燥注意報。氣象廳特報第12-354號（今日06:00發布、08:00生效）對南海東部外海、濟州島東南外海、濟州島西南外海3處外海發布風浪注意報（1日00:00〜06:00前後可能升為風浪警報；不含陸上）。預備特報第12-69號（今日04:00發布）強風預備特報：今日12:00〜18:00白翎島・大青島與黑山島・紅島；18:00〜24:00京畿（安山・始興・金浦・平澤・華城）、仁川、濟州道、西海5島（延坪島・隅島）、忠清南道、全北、光州全南、鬱陵島・獨島；1月1日00:00〜06:00江原（東海・三陟）、慶北、慶南、釜山、蔚山。不含首爾。大雪預備特報為今日12:00〜18:00京畿（漣川・抱川・加平）與江原（鐵原・華川・麟蹄山區）。僅為預備特報，注意報尚未發布。首爾：陰天，{time} '
                  '−1°C，高3°C・低−9°C，雪62%。'],
                 ['今日首爾',
-                 '109處全數開放。景福宮09:00〜17:00（入場16:00）、德壽宮09:00〜21:00、國立中央博物館09:30〜17:30（入場17:00）、MMCA Seoul '
-                 '10:00〜18:00、宗廟僅定時導覽（韓語09:20〜16:20共8場）、N首爾塔10:00〜23:00（纜車到24:00）、COEX 水族館10:00〜20:00、Coffee '
-                 'Hanyakbang 10:00〜22:00、首爾天空10:30〜22:00、DDP 10:00〜20:00、通仁市場與便當咖啡（11:00〜15:00）開放。'],
+                 '105/109已核對（營業99・公告6），無休息。景福宮09:00〜17:00（入場16:00）、德壽宮09:00〜21:00、國立中央博物館09:30〜17:30（入場17:00）、MMCA Seoul '
+                 '10:00〜18:00、宗廟僅定時導覽（韓語09:20〜16:20共8場）、N首爾塔10:00〜23:00（纜車到24:00）、COEX 水族館10:00〜20:00、Coffee Hanyakbang '
+                 '10:00〜22:00、首爾天空10:30〜22:00、DDP 10:00〜20:00、通仁市場與便當咖啡（11:00〜15:00）開放。'],
                 ['今晚與明日（五）',
-                 '今晚：廣安里倒數23:50（交通管制23:00〜01:00）、普信閣敲鐘23:15〜00:25、末班車02:00。明日1月1日6處休息（DDP、The Hyundai '
-                 'Seoul、真珠屋、國立中央博物館、Leeum、MMCA Seoul）＋白淺灘服務中心；N首爾塔展望台1月1日〜3月31日關閉。晴冷−6/−13°C。'],
+                 '今晚：廣安里倒數23:50（交通管制23:00〜01:00）、普信閣敲鐘23:15〜00:25、末班車02:00。明日1月1日6處休息（DDP、The Hyundai Seoul、真珠屋、國立中央博物館、Leeum、MMCA '
+                 'Seoul）＋白淺灘服務中心；N首爾塔展望台1月1日〜3月31日關閉。晴冷−6/−13°C。'],
                 ['濟州・釜山',
                  '姊妹麵條（#101）今日09:00〜18:00重開。札嘎其市場生魚片中心營業（下次休1月5日）。太宗臺循環巴士今日（週三〜日）行駛，公園05:00〜24:00。廣安里無人機×雷射秀今晚23:50。濟州：陸上無生效特報，今日18:00〜24:00強風預備特報（12-69）與濟州島東南・西南外海風浪注意報（12-354，08:00生效）。濟州機場無機場特報，國際線5班預先取消（春秋航空 '
                  '9C7048 揚州14:40出發・9C8568 上海/浦東22:20出發；9C7047 揚州13:40抵達・9C6171 寧波22:25抵達・9C8573 '
                  '上海/浦東22:40抵達），國內線無預先取消（國內線出發210・抵達210、國際線34・31），無兩小時內最新實測則不列延誤班次。']],
-        'faq': [['姊妹麵條今天有開嗎？',
-                 '有。濟州姊妹麵條（#101）在週三定休後，今日12月31日（四）09:00〜18:00營業（休息14:30〜16:10、最後點餐17:50）。下次休息為1月6日（三）。'],
+        'faq': [['姊妹麵條今天有開嗎？', '有。濟州姊妹麵條（#101）在週三定休後，今日12月31日（四）09:00〜18:00營業（休息14:30〜16:10、最後點餐17:50）。下次休息為1月6日（三）。'],
                 ['今天有休息的地方嗎？',
-                 '沒有。核對的109處在今日12月31日（四）沒有任何休息。明天1月1日（五）有6處休息：DDP（#13）、The Hyundai '
-                 'Seoul（#17）、真珠屋（#53）、國立中央博物館（#66）、Leeum（#78）、MMCA '
-                 'Seoul（#81），另有白淺灘服務中心；N首爾塔展望台自明日起至3月31日關閉。'],
+                 '沒有。核對的105/109處在今日12月31日（四）沒有任何休息（其餘4處每週核對）。明天1月1日（五）有6處休息：DDP（#13）、The Hyundai '
+                 'Seoul（#17）、真珠屋（#53）、國立中央博物館（#66）、Leeum（#78）、MMCA Seoul（#81），另有白淺灘服務中心；N首爾塔展望台自明日起至3月31日關閉。'],
                 ['城山日出祭的煙火是幾點？',
                  '今日12月31日（跨年夜）18:00，不是1月1日00:00。12月29日20:23 '
                  'KST的天候公告將新年煙火由1月1日00:00提前到12月31日18:00開幕式之後（表演16:00〜21:00、農樂巡遊11:00）。1月1日08:00希望年糕湯分享取消，06:10迎日出登山遇強風可能取消。'],
                 ['仁川機場今天擠嗎？',
-                 '仁川機場官方擁擠度預估公布在 airport.kr（每日17:00更新）；本頁沒有今早實測就不列乘客人數。即時出發・抵達看板請查 airport.kr（仁川）與 '
-                 'airport.co.kr（金海）。'],
+                 '仁川機場官方擁擠度預估公布在 airport.kr（每日17:00更新）；本頁沒有今早實測就不列乘客人數。即時出發・抵達看板請查 airport.kr（仁川）與 airport.co.kr（金海）。'],
                 ['明天（12月31日）有氣象特報嗎？',
                  '今天就是12月31日：陸上首爾、仁川、釜山、濟州無生效特報（江原東海岸・蔚珍仍有乾燥注意報）；氣象廳特報第12-354號（06:00發布、08:00生效）對南海東部外海、濟州島東南外海、濟州島西南外海3處外海發布風浪注意報（不含陸上）。預備特報第12-69號（今日04:00發布）對今日18:00〜24:00仁川、京畿（安山・始興・金浦・平澤・華城）、濟州發布強風預備特報，今日12:00〜18:00京畿（漣川・抱川・加平）與江原（鐵原・華川・麟蹄山區）發布大雪預備特報。預備特報代表注意報可能發布、尚未發布；不含首爾。']],
-        'city': [['What to wear',
-                  '−1°C（體感0°C），今日有雪，高3°C・低−9°C，降水機率62%：請備保暖大衣、手套、圍巾與防滑鞋。1月1日（五）晴但明顯轉冷，−6/−13°C。']],
+        'city': [['What to wear', '−1°C（體感0°C），今日有雪，高3°C・低−9°C，降水機率62%：請備保暖大衣、手套、圍巾與防滑鞋。1月1日（五）晴但明顯轉冷，−6/−13°C。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
@@ -3096,12 +3049,12 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                   '首爾今日預報：雪，高3°C・低−9°C，降水機率62%，{time} −1°C；1月1日（五）晴−6/−13°C']]]},
  'cn': {'for': '2026-12-31',
         'calm': False,
-        'title': '12/31(周四)：无休园·109处全开，跨年夜',
-        'desc': '核对的109处在12/31(周四)无休息，全部开放。今晚广安里倒数23:50、N首尔塔缆车到24:00、宗庙定时导览。1/1有6处休息。',
-        'h1': '首尔，{cjk_day}：跨年夜无休息 — 109处全部开放，今晚倒数',
-        'badge': '今日 — 无休园·109处全开 · 跨年夜：广安里倒数23:50 · N首尔塔缆车24:00 · 宗庙定时导览 · 今晚18:00〜24:00强风预备特报（仁川・京畿・济州）',
+        'title': '12/31(周四)：无休园·105/109已核对，跨年夜',
+        'desc': '核对105/109处（4处每周核对）在12/31(周四)无休息，全部开放。今晚广安里倒数23:50、N首尔塔缆车到24:00、宗庙定时导览。1/1有6处休息。',
+        'h1': '首尔，{cjk_day}：跨年夜无休息 — 105/109已核对，今晚倒数',
+        'badge': '今日 — 无休园·105/109已核对（4处每周） · 跨年夜：广安里倒数23:50 · N首尔塔缆车24:00 · 宗庙定时导览 · 今晚18:00〜24:00强风预备特报（仁川・京畿・济州）',
         'sub': '2026年12月31日（周四），{time} KST '
-               '核对。核对的109处今天（周四）没有休息，全部开放。今晚是跨年夜：广安里M无人机×激光秀23:50只演出1场“2027倒数”（3,000台无人机＋激光，30分钟；广安里周边交通管制23:00〜01:00、公共Wi-Fi '
+               '核对。今天（周四）核对105/109处，没有休息：营业99、有公告6；其余4处为每周核对的街边点位。今晚是跨年夜：广安里M无人机×激光秀23:50只演出1场“2027倒数”（3,000台无人机＋激光，30分钟；广安里周边交通管制23:00〜01:00、公共Wi-Fi '
                '21:00〜01:00中断、YouTube“水营区TV”直播、天气不佳可能取消或延后、釜山地铁路1号线延长90分钟）。N首尔塔缆车今晚开到24:00（展望台按 Kakao '
                '为10:00〜23:00，官方平日10:00〜22:30），展望台明天1月1日起至3月31日暂停开放（1月1日缆车06:00〜23:00）。宗庙今天为定时导览日（韩语09:20〜16:20，50分钟・每场200人的8场；英语10:00、12:00、14:00、16:00）。DDP '
                '媒体外墙秀与纛岛夜间三温暖今天最后一天。普信阁跨年敲钟23:15〜00:25，钟路18:00〜07:00封闭、钟阁站23:00起不停靠、末班车延至02:00。明天1月1日（周五・元旦）有6处休息：DDP（#13）、The '
@@ -3109,18 +3062,16 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                'Seoul（#81）；白浅滩（#24）服务中心休息、村落开放，N首尔塔展望台关闭。1月1日开放：景福宫09:00〜17:00（入场16:00）、德寿宫09:00〜21:00、宗庙一般参观09:00〜17:30（入场16:30）、Coffee '
                'Hanyakbang 11:00〜20:00、大成排骨11:00〜21:00、通仁市场与便当咖啡11:00〜16:00、Onion 安国09:00〜22:00、Del Mondo '
                '06:00〜24:00、首尔天空10:30〜23:00、COEX '
-               '水族馆10:00〜20:00。济州城山日出峰方面，第34届城山日出节今天开幕，新年烟火提前到今晚18:00开幕式之后（1月1日08:00年糕汤分享取消、06:10迎日出登山遇强风可能取消）。天气：{time} '
-               'KST '
+               '水族馆10:00〜20:00。济州城山日出峰方面，第34届城山日出节今天开幕，新年烟火提前到今晚18:00开幕式之后（1月1日08:00年糕汤分享取消、06:10迎日出登山遇强风可能取消）。天气：{time} KST '
                '气象厅特报现况显示，陆上首尔、仁川、釜山、济州无生效特报，江原东海岸与蔚珍仍有干燥注意报；气象厅特报第12-354号（今日06:00发布、08:00生效）对南海东部外海、济州岛东南外海、济州岛西南外海3处外海发布风浪注意报（不含陆上）。预备特报第12-69号（今日04:00发布）对今日18:00〜24:00发布强风预备特报：仁川、京畿（安山、始兴、金浦、平泽、华城）、济州、西海5岛（延坪岛・隅岛）、忠清南道、全北、光州全南（除谷城、求礼平地、黑山岛・红岛）、郁陵岛・独岛，12:00〜18:00为白翎岛・大青岛与黑山岛・红岛，1月1日00:00〜06:00为江原（东海・三陟）、庆北、庆南、釜山、蔚山。风浪预备特报涵盖今日全国海域（12-69），大雪预备特报为今日12:00〜18:00京畿（涟川、抱川、加平）与江原（铁原、华川、麟蹄山区）。均为预备特报，注意报尚未发布，不含首尔。首尔阴天，{time} '
                '−1°C（体感0°C），东风微弱；今日有雪，高3°C、低−9°C，降水概率62%；1月1日晴冷−6/−13°C。',
-        'status_b': '今天12月31日（周四）核对的109处没有休息，全部开放。今晚：广安里无人机×激光“2027倒数”23:50（交通管制23:00〜01:00，天气不佳可能取消）、N首尔塔缆车到24:00、宗庙定时导览、DDP '
+        'status_b': '今天12月31日（周四）核对105/109处，没有休息（营业99、有公告6）；其余4处每周核对。今晚：广安里无人机×激光“2027倒数”23:50（交通管制23:00〜01:00，天气不佳可能取消）、N首尔塔缆车到24:00、宗庙定时导览、DDP '
                     '媒体外墙与纛岛夜间三温暖最后一天、普信阁跨年敲钟（钟路18:00〜07:00封闭、末班车02:00）。明天1月1日（周五）6处休息：DDP（#13）、The Hyundai '
                     'Seoul（#17）、真珠屋（#53）、国立中央博物馆（#66）、Leeum（#78）、MMCA '
                     'Seoul（#81），另有白浅滩服务中心；N首尔塔展望台1月1日〜3月31日关闭。天气：首尔、仁川、釜山、济州陆上无生效特报；江原东海岸・蔚珍干燥注意报。气象厅特报第12-354号（06:00发布、08:00生效）对南海东部外海、济州岛东南外海、济州岛西南外海3处外海发布风浪注意报（不含陆上）。预备特报第12-69号（04:00）对今日18:00〜24:00仁川、京畿5市、济州发布强风预备特报（不含首尔），今日12:00〜18:00京畿北部与江原内陆有大雪预备特报。首尔有雪，高3°C、低−9°C，降水概率62%。',
         'status_rows': [['今日 12/31（周四）',
-                         '今日12/31（周四）：无休园 — 核对的109处全部开放。今晚：广安里倒数23:50、N首尔塔缆车24:00、宗庙定时导览09:20〜16:20、DDP '
-                         '媒体外墙最后一天、普信阁敲钟（末班车02:00）。首尔陆上无生效特报（08:00起3处外海风浪注意报 '
-                         '第12-354号／今晚18:00〜24:00强风预备特报：仁川・京畿・济州）。'],
+                         '今日12/31（周四）：无休园 — 105/109已核对（营业99·公告6），4处每周。今晚：广安里倒数23:50、N首尔塔缆车24:00、宗庙定时导览09:20〜16:20、DDP '
+                         '媒体外墙最后一天、普信阁敲钟（末班车02:00）。首尔陆上无生效特报（08:00起3处外海风浪注意报 第12-354号／今晚18:00〜24:00强风预备特报：仁川・京畿・济州）。'],
                         ['明日 1/1（周五）',
                          '6处休息：DDP・The Hyundai Seoul・真珠屋・国立中央博物馆・Leeum・MMCA '
                          'Seoul；白浅滩服务中心休息；N首尔塔展望台今日起至3月31日关闭（缆车06:00〜23:00）。开放：景福宫09:00〜17:00、德寿宫09:00〜21:00、宗庙09:00〜17:30、Coffee '
@@ -3129,9 +3080,9 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                         ['12/31（周四）〜1/6（周三）',
                          '1月1日（周五）：6处休息（#13·17·53·66·78·81）＋白浅滩服务中心＋N首尔塔展望台开始休止。1月3日（周日）：周日定休6处。1月4日（周一）：#35·41·61·78＋通仁市场便当咖啡。1月5日（周二）：#14·22·67。1月6日（周三）：#96·101。']],
         'go_h': '今日营业时间与本周预告',
-        'go_lead': '12月31日（周四）：核对的109处没有休息。今晚是跨年夜 — 广安里倒数23:50、N首尔塔缆车24:00、宗庙定时导览。明天6处休息。',
+        'go_lead': '12月31日（周四）：核对的105/109处没有休息（4处每周核对）。今晚是跨年夜 — 广安里倒数23:50、N首尔塔缆车24:00、宗庙定时导览。明天6处休息。',
         'go': [['今日12月31日（周四）',
-                '周四定休 0，109处全部营业。今晚：广安里M无人机×激光“2027倒数”23:50（无人机3,000台＋激光，30分钟；交通管制23:00〜01:00、公共Wi-Fi '
+                '周四定休 0，核对105/109处全部营业（营业99、有公告6；4处每周核对）。今晚：广安里M无人机×激光“2027倒数”23:50（无人机3,000台＋激光，30分钟；交通管制23:00〜01:00、公共Wi-Fi '
                 '21:00〜01:00中断、YouTube“水营区TV”直播、天气不佳可能取消或延后、釜山1号线延长90分钟）、N首尔塔缆车到24:00（展望台10:00〜23:00）、宗庙定时导览（韩语09:20〜16:20共8场，英语10:00・12:00・14:00・16:00）、DDP '
                 '媒体外墙与纛岛夜间三温暖最后一天、普信阁敲钟23:15〜00:25（钟路18:00〜07:00封闭、末班车02:00）。万善Hof（#38）12:00〜05:00营业。'],
                ['首都圈与全国：特报现况',
@@ -3141,25 +3092,22 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                 '1月1日（周五・元旦）：DDP、The Hyundai Seoul、真珠屋、国立中央博物馆、Leeum、MMCA Seoul '
                 '休息（6处）；白浅滩服务中心休息、N首尔塔展望台至3月31日暂停开放（缆车06:00〜23:00）；宗庙公休日一般参观09:00〜17:30、景福宫09:00〜17:00、德寿宫09:00〜21:00开放。1月3日（周日）：周日定休6处（#1・10・39・49・53・102）。1月4日（周一）：肉脍姐妹家、德寿宫、Leeum、通仁市场便当咖啡、城山日出峰（第一个周一休）。1月5日（周二）：景福宫、宗庙、札嘎其市场。1月6日（周三）：万丈窟、姊妹面条。'],
                ['宫殿的周四：宗庙定时导览',
-                '宗庙的一般参观日为周末、公休日与文化日（每周三）：11〜1月09:00〜17:30（入场16:30）。周一、周四、周五为定时导览：韩语09:20〜16:20（8场、50分钟、每场200人 '
-                '— '
+                '宗庙的一般参观日为周末、公休日与文化日（每周三）：11〜1月09:00〜17:30（入场16:30）。周一、周四、周五为定时导览：韩语09:20〜16:20（8场、50分钟、每场200人 — '
                 '网络100＋现场100）、英语10:00・12:00・14:00・16:00、日语09:40・11:40・13:40・15:40、中文11:00・15:00。今天周四适用定时导览，周二公休。明天（公休日）为一般参观日09:00〜17:30（入场16:30）— '
                 '不用 Kakao 的09:00〜18:00。景福宫周二休，今日09:00〜17:00（入场16:00）；德寿宫周一休，今日09:00〜21:00（入场20:00）。'],
                ['今日首尔',
-                '周四营业时间：国立中央博物馆09:30〜17:30（入场17:00）、MMCA Seoul 10:00〜18:00（美术馆官方；Kakao 首位是别处）、Coffee '
-                'Hanyakbang 10:00〜22:00、N首尔塔10:00〜23:00（官方平日22:30；缆车今晚到24:00）、首尔天空10:30〜22:00、COEX '
-                '水族馆10:00〜20:00（入场19:00）、DDP 10:00〜20:00（媒体外墙最后一天）、The Hyundai Seoul '
-                '10:30〜20:00（官方平日）、通仁市场07:00〜21:00（便当咖啡11:00〜15:00）、光化门市集17:30〜22:00、Seoul Light '
-                '光化门18:00〜23:00、清溪川灯节18:00〜23:00、首尔广场溜冰场10:00〜00:30。Onion 圣水今日起周末也是08:00〜22:00。'],
+                '周四营业时间：国立中央博物馆09:30〜17:30（入场17:00）、MMCA Seoul 10:00〜18:00（美术馆官方；Kakao 首位是别处）、Coffee Hanyakbang '
+                '10:00〜22:00、N首尔塔10:00〜23:00（官方平日22:30；缆车今晚到24:00）、首尔天空10:30〜22:00、COEX 水族馆10:00〜20:00（入场19:00）、DDP '
+                '10:00〜20:00（媒体外墙最后一天）、The Hyundai Seoul 10:30〜20:00（官方平日）、通仁市场07:00〜21:00（便当咖啡11:00〜15:00）、光化门市集17:30〜22:00、Seoul '
+                'Light 光化门18:00〜23:00、清溪川灯节18:00〜23:00、首尔广场溜冰场10:00〜00:30。Onion 圣水今日起周末也是08:00〜22:00。'],
                ['今日釜山・济州',
                 '札嘎其市场生鱼片中心（#22）营业（下次休1月5日）；太宗台05:00〜24:00开放，循环巴士今日运行（周三〜日，本公告最后一天）。广安里无人机×激光秀今晚23:50（“2027倒数”，3,000台＋激光；交通管制23:00〜01:00）。姊妹面条（#101）今日09:00〜18:00重开（休息14:30〜16:10、最后点餐17:50；下次休1月6日）。万丈窟09:00〜17:00（1月6日周三休）、城山日出峰06:00〜18:00（售票到17:00；1月4日周一休）、Del '
                 'Mondo '
                 '06:00〜24:00。第34届城山日出节今日开幕：新年烟火提前至今晚18:00开幕式之后、1月1日08:00年糕汤分享取消、1月1日06:10迎日出登山遇强风可能取消。济州陆上无生效气象特报，但特报第12-354号（06:00发布、08:00生效）对济州岛东南外海・西南外海发布风浪注意报（预计3日解除），预备特报第12-69号（04:00）对今日18:00〜24:00发布强风预备特报。济州机场无机场特报；今日运航看板（韩国机场公社，06:52 '
-                'KST 读取）显示国际线5班预先取消，全为春秋航空（9C）— 出发：9C7048 扬州14:40、9C8568 上海/浦东22:20；到达：9C7047 扬州13:40、9C6171 '
-                '宁波22:25、9C8573 上海/浦东22:40。国内线无预先取消（国内线出发210・到达210、国际线出发34・到达31）。'],
+                'KST 读取）显示国际线5班预先取消，全为春秋航空（9C）— 出发：9C7048 扬州14:40、9C8568 上海/浦东22:20；到达：9C7047 扬州13:40、9C6171 宁波22:25、9C8573 '
+                '上海/浦东22:40。国内线无预先取消（国内线出发210・到达210、国际线出发34・到达31）。'],
                ['确认来源',
-                '宫殿参观规则（royal.khs.go.kr）、Kakao '
-                '店家面板、济州休馆名册、气象厅特报（weather.go.kr）、机场气象（amo.kma.go.kr）、济州机场运航信息（airport.co.kr/jeju）— '
+                '宫殿参观规则（royal.khs.go.kr）、Kakao 店家面板、济州休馆名册、气象厅特报（weather.go.kr）、机场气象（amo.kma.go.kr）、济州机场运航信息（airport.co.kr/jeju）— '
                 '各来源链接在本页末尾。']],
         'wx_h': '今日首尔：雪，3/−9°C，降水概率62%',
         'wx_b': '{time} '
@@ -3169,32 +3117,28 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                  '气象厅特报现况：陆上首尔、仁川、釜山、济州无生效特报；江原东海岸・蔚珍干燥注意报。气象厅特报第12-354号（今日06:00发布、08:00生效）对南海东部外海、济州岛东南外海、济州岛西南外海3处外海发布风浪注意报（1日00:00〜06:00前后可能升为风浪警报；不含陆上）。预备特报第12-69号（今日04:00发布）强风预备特报：今日12:00〜18:00白翎岛・大青岛与黑山岛・红岛；18:00〜24:00京畿（安山・始兴・金浦・平泽・华城）、仁川、济州道、西海5岛（延坪岛・隅岛）、忠清南道、全北、光州全南、郁陵岛・独岛；1月1日00:00〜06:00江原（东海・三陟）、庆北、庆南、釜山、蔚山。不含首尔。大雪预备特报为今日12:00〜18:00京畿（涟川・抱川・加平）与江原（铁原・华川・麟蹄山区）。仅为预备特报，注意报尚未发布。首尔：阴天，{time} '
                  '−1°C，高3°C・低−9°C，雪62%。'],
                 ['今日首尔',
-                 '109处全部开放。景福宫09:00〜17:00（入场16:00）、德寿宫09:00〜21:00、国立中央博物馆09:30〜17:30（入场17:00）、MMCA Seoul '
-                 '10:00〜18:00、宗庙仅定时导览（韩语09:20〜16:20共8场）、N首尔塔10:00〜23:00（缆车到24:00）、COEX 水族馆10:00〜20:00、Coffee '
-                 'Hanyakbang 10:00〜22:00、首尔天空10:30〜22:00、DDP 10:00〜20:00、通仁市场与便当咖啡（11:00〜15:00）开放。'],
+                 '105/109已核对（营业99·公告6），无休息。景福宫09:00〜17:00（入场16:00）、德寿宫09:00〜21:00、国立中央博物馆09:30〜17:30（入场17:00）、MMCA Seoul '
+                 '10:00〜18:00、宗庙仅定时导览（韩语09:20〜16:20共8场）、N首尔塔10:00〜23:00（缆车到24:00）、COEX 水族馆10:00〜20:00、Coffee Hanyakbang '
+                 '10:00〜22:00、首尔天空10:30〜22:00、DDP 10:00〜20:00、通仁市场与便当咖啡（11:00〜15:00）开放。'],
                 ['今晚与明日（周五）',
-                 '今晚：广安里倒数23:50（交通管制23:00〜01:00）、普信阁敲钟23:15〜00:25、末班车02:00。明日1月1日6处休息（DDP、The Hyundai '
-                 'Seoul、真珠屋、国立中央博物馆、Leeum、MMCA Seoul）＋白浅滩服务中心；N首尔塔展望台1月1日〜3月31日关闭。晴冷−6/−13°C。'],
+                 '今晚：广安里倒数23:50（交通管制23:00〜01:00）、普信阁敲钟23:15〜00:25、末班车02:00。明日1月1日6处休息（DDP、The Hyundai Seoul、真珠屋、国立中央博物馆、Leeum、MMCA '
+                 'Seoul）＋白浅滩服务中心；N首尔塔展望台1月1日〜3月31日关闭。晴冷−6/−13°C。'],
                 ['济州・釜山',
                  '姊妹面条（#101）今日09:00〜18:00重开。札嘎其市场生鱼片中心营业（下次休1月5日）。太宗台循环巴士今日（周三〜日）运行，公园05:00〜24:00。广安里无人机×激光秀今晚23:50。济州：陆上无生效特报，今日18:00〜24:00强风预备特报（12-69）与济州岛东南・西南外海风浪注意报（12-354，08:00生效）。济州机场无机场特报，国际线5班预先取消（春秋航空 '
                  '9C7048 扬州14:40出发・9C8568 上海/浦东22:20出发；9C7047 扬州13:40到达・9C6171 宁波22:25到达・9C8573 '
                  '上海/浦东22:40到达），国内线无预先取消（国内线出发210・到达210、国际线34・31），无两小时内最新实测则不列延误班次。']],
-        'faq': [['姊妹面条今天有开吗？',
-                 '有。济州姊妹面条（#101）在周三定休后，今日12月31日（周四）09:00〜18:00营业（休息14:30〜16:10、最后点餐17:50）。下次休息为1月6日（周三）。'],
+        'faq': [['姊妹面条今天有开吗？', '有。济州姊妹面条（#101）在周三定休后，今日12月31日（周四）09:00〜18:00营业（休息14:30〜16:10、最后点餐17:50）。下次休息为1月6日（周三）。'],
                 ['今天有休息的地方吗？',
-                 '没有。核对的109处在今日12月31日（周四）没有任何休息。明天1月1日（周五）有6处休息：DDP（#13）、The Hyundai '
-                 'Seoul（#17）、真珠屋（#53）、国立中央博物馆（#66）、Leeum（#78）、MMCA '
-                 'Seoul（#81），另有白浅滩服务中心；N首尔塔展望台自明日起至3月31日关闭。'],
+                 '没有。核对的105/109处在今日12月31日（周四）没有任何休息（其余4处每周核对）。明天1月1日（周五）有6处休息：DDP（#13）、The Hyundai '
+                 'Seoul（#17）、真珠屋（#53）、国立中央博物馆（#66）、Leeum（#78）、MMCA Seoul（#81），另有白浅滩服务中心；N首尔塔展望台自明日起至3月31日关闭。'],
                 ['城山日出节的烟火是几点？',
                  '今日12月31日（跨年夜）18:00，不是1月1日00:00。12月29日20:23 '
                  'KST的天气公告将新年烟火由1月1日00:00提前到12月31日18:00开幕式之后（表演16:00〜21:00、农乐巡游11:00）。1月1日08:00希望年糕汤分享取消，06:10迎日出登山遇强风可能取消。'],
                 ['仁川机场今天挤吗？',
-                 '仁川机场官方拥挤度预估公布在 airport.kr（每日17:00更新）；本页没有今早实测就不列乘客人數。即时出发・到达看板请查 airport.kr（仁川）与 '
-                 'airport.co.kr（金海）。'],
+                 '仁川机场官方拥挤度预估公布在 airport.kr（每日17:00更新）；本页没有今早实测就不列乘客人數。即时出发・到达看板请查 airport.kr（仁川）与 airport.co.kr（金海）。'],
                 ['明天（12月31日）有气象特报吗？',
                  '今天就是12月31日：陆上首尔、仁川、釜山、济州无生效特报（江原东海岸・蔚珍仍有干燥注意报）；气象厅特报第12-354号（06:00发布、08:00生效）对南海东部外海、济州岛东南外海、济州岛西南外海3处外海发布风浪注意报（不含陆上）。预备特报第12-69号（今日04:00发布）对今日18:00〜24:00仁川、京畿（安山・始兴・金浦・平泽・华城）、济州发布强风预备特报，今日12:00〜18:00京畿（涟川・抱川・加平）与江原（铁原・华川・麟蹄山区）发布大雪预备特报。预备特报代表注意报可能发布、尚未发布；不含首尔。']],
-        'city': [['What to wear',
-                  '−1°C（体感0°C），今日有雪，高3°C・低−9°C，降水概率62%：请备保暖大衣、手套、围巾与防滑鞋。1月1日（周五）晴但明显转冷，−6/−13°C。']],
+        'city': [['What to wear', '−1°C（体感0°C），今日有雪，高3°C・低−9°C，降水概率62%：请备保暖大衣、手套、围巾与防滑鞋。1月1日（周五）晴但明显转冷，−6/−13°C。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
@@ -3202,269 +3146,226 @@ DAY_COPY = {'en': {'for': '2026-12-31',
                   '首尔今日预报：雪，高3°C・低−9°C，降水概率62%，{time} −1°C；1月1日（周五）晴−6/−13°C']]]},
  'es': {'for': '2026-12-31',
         'calm': False,
-        'title': 'Jue 31 dic: sin cierres; 109 abiertos, nochevieja',
-        'desc': 'Ninguno de los 109 revisados cierra el jue 31 dic. Hoy: cuenta atrás de Gwangalli 23:50, '
-                'cable de N Seoul Tower a 24:00, turnos de Jongmyo. 1 ene: 6 cierran.',
-        'h1': 'Seúl, {es_day}: sin cierres en Nochevieja — los 109 abiertos, cuenta atrás esta noche',
-        'badge': 'HOY — SIN CIERRES · 109 DE 109 ABIERTOS · NOCHEVIEJA: CUENTA ATRÁS DE GWANGALLI 23:50 · '
-                 'CABLE DE N SEOUL TOWER HASTA 24:00 · TURNOS DE JONGMYO · AVISO PRELIMINAR DE VIENTO FUERTE '
-                 'HOY 18:00–24:00 (INCHEON·GYEONGGI·JEJU)',
-        'sub': 'Revisado el {es_long}, {time} KST. Ninguno de los 109 lugares revisados cierra hoy, jueves '
-               '31 de diciembre: los 109 están abiertos. Esta noche es Nochevieja: el espectáculo de drones '
-               'y láser de Gwangalli hace su única función «Cuenta atrás 2027» a las 23:50 (3.000 drones más '
-               'láser, 30 minutos; cortes de tráfico 23:00–01:00 en Gwangalli; wifi público cortado '
-               '21:00–01:00; en directo en YouTube «Suyeong-gu TV»; puede cancelarse o retrasarse por el '
-               'tiempo; la línea 1 del metro de Busan circula 90 minutos más tarde). El teleférico de N '
-               'Seoul Tower funciona hoy hasta las 24:00 (el observatorio, según Kakao, 10:00–23:00; horario '
-               'oficial entre semana 10:00–22:30) y el observatorio cierra mañana, 1 de enero a 31 de marzo '
-               '(teleférico 06:00–23:00 el 1 de enero). Jongmyo tiene hoy visitas por turnos (coreano '
-               '09:20–16:20, ocho turnos de 50 minutos, 200 personas cada uno; inglés 10:00, 12:00, 14:00 y '
-               '16:00). Los espectáculos de fachada del DDP y la sauna nocturna de Ttukseom viven hoy su '
-               'último día. La campana de Bosingak suena de 23:15 a 00:25 con Jongno cortado 18:00–07:00, la '
-               'estación Jonggak cerrada desde las 23:00 y últimos trenes a las 02:00. Mañana, viernes 1 de '
-               'enero (Año Nuevo): cierran seis lugares — DDP (#13), The Hyundai Seoul (#17), Jinju-jip '
-               '(#53), el Museo Nacional (#66), Leeum (#78) y MMCA Seoul (#81) —, el centro de información '
-               'de Heuinyeoul (#24) cierra mientras la aldea sigue abierta, y el observatorio de N Seoul '
-               'Tower permanece cerrado. Abiertos el 1 de enero: Gyeongbokgung 09:00–17:00 (última entrada '
-               '16:00), Deoksugung 09:00–21:00, Jongmyo visita general 09:00–17:30 (última entrada 16:30), '
-               'Coffee Hanyakbang 11:00–20:00, Daeseong Galbi 11:00–21:00, Tongin Market con su cafetería de '
-               'fiambreras 11:00–16:00, Onion Anguk 09:00–22:00, Del Mondo 06:00–24:00, Seoul Sky '
-               '10:30–23:00, Coex Aquarium 10:00–20:00. En Seongsan Ilchulbong (Jeju), el 34.º Festival '
-               'Seongsan Ilchul abre hoy, con los fuegos de Año Nuevo trasladados a las 18:00 de hoy, tras '
-               'la ceremonia de apertura de las 18:00; el reparto de tteokguk del 1 de enero a las 08:00 '
-               'queda cancelado y la subida al amanecer de las 06:10 se celebra salvo que el viento fuerte '
-               'la cancele. Tiempo: la tabla de avisos de la KMA a las {time} KST no tiene ningún aviso '
-               'terrestre en vigor para Seúl, Incheon, Busan ni Jeju; sigue un aviso de sequedad en la costa '
-               'este de Gangwon y Uljin, y el boletín especial 12-354 de la KMA (emitido a las 06:00, en '
-               'vigor desde las 08:00) pone un aviso de oleaje en tres zonas marítimas exteriores — el mar '
-               'exterior del este del mar del Sur, el mar exterior sureste de Jeju y el mar exterior '
-               'suroeste de Jeju (ninguna zona terrestre está incluida). El boletín preliminar 12-69 de la '
-               'KMA (emitido hoy a las 04:00) da un aviso preliminar de viento fuerte para hoy 18:00–24:00 '
-               'en Incheon, Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong), Jeju, las cinco islas '
-               'del mar del Oeste (Yeonpyeong·Udo), Chungnam, Jeonbuk, Gwangju·Jeonnam (salvo Gokseong, la '
-               'llanura de Gurye y Heuksan·Hongdo) y Ulleung·Dokdo, y 12:00–18:00 para Baengnyeong·Daecheong '
-               'y Heuksan·Hongdo; 00:00–06:00 del 1 de enero para Gangwon (Donghae, Samcheok), Gyeongbuk, '
-               'Gyeongnam, Busan y Ulsan. Un aviso preliminar de oleaje cubre los mares de Corea hoy y un '
-               'aviso preliminar de nevadas cubre Gyeonggi (Yeoncheon, Pocheon, Gapyeong) y Gangwon '
-               '(Cheorwon, Hwacheon, Inje montaña) esta tarde 12:00–18:00. Todos son avisos preliminares: no '
-               'se ha emitido aviso, y Seúl no está incluida. Seúl está mayormente nublado, −1 °C a las '
-               '{time} (sensación 0 °C), viento flojo del este; hoy nieve, máxima 3 °C y mínima −9 °C, 62% '
-               'de precipitación; el 1 de enero despejado y más frío, −6/−13 °C.',
-        'status_b': 'Ninguno de los 109 revisados cierra hoy, jueves 31 de diciembre: los 109 están '
-                    'abiertos. Esta noche: los drones y láser de Gwangalli «Cuenta atrás 2027» a las 23:50 '
-                    '(calles cortadas 23:00–01:00; se cancela si el tiempo empeora), el teleférico de N '
-                    'Seoul Tower hasta las 24:00, las visitas por turnos de Jongmyo, el último día de la '
-                    'fachada del DDP y de la sauna nocturna de Ttukseom, y la campana de Bosingak con Jongno '
-                    'cortado 18:00–07:00 y últimos trenes a las 02:00. Mañana, viernes 1 de enero: cierran '
-                    'seis — DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), el Museo Nacional (#66), '
-                    'Leeum (#78) y MMCA Seoul (#81) — más el centro de información de Heuinyeoul; el '
-                    'observatorio de N Seoul Tower cierra del 1 de enero al 31 de marzo. Tiempo: sin aviso '
-                    'terrestre en Seúl, Incheon, Busan ni Jeju; sigue el aviso de sequedad en la costa este '
-                    'de Gangwon y Uljin; el boletín especial 12-354 (emitido a las 06:00, en vigor desde las '
-                    '08:00) pone un aviso de oleaje en tres zonas marítimas exteriores — el mar exterior del '
-                    'este del mar del Sur y los mares exteriores sureste y suroeste de Jeju (ninguna zona '
-                    'terrestre); el boletín preliminar 12-69 (04:00) da aviso preliminar de viento fuerte '
-                    'hoy 18:00–24:00 en Incheon, cinco ciudades de Gyeonggi y Jeju (no Seúl) y aviso '
-                    'preliminar de nevadas para el norte de Gyeonggi y el interior de Gangwon esta tarde. '
-                    'Seúl: nieve, máxima 3 °C, mínima −9 °C, 62%.',
+        'title': 'Jue 31 dic: sin cierres; 105/109 confirmados, nochevieja',
+        'desc': '105/109 confirmados (4 semanales) sin cierre el jue 31 dic. Gwangalli 23:50, cable N Seoul Tower 24:00, turnos '
+                'Jongmyo. 1 ene: 6 cierran.',
+        'h1': 'Seúl, {es_day}: sin cierres en Nochevieja — 105/109 confirmados, cuenta atrás esta noche',
+        'badge': 'HOY — SIN CIERRES · 105/109 CONFIRMADOS (4 SEMANAL) · NOCHEVIEJA: CUENTA ATRÁS DE GWANGALLI 23:50 · CABLE DE N '
+                 'SEOUL TOWER HASTA 24:00 · TURNOS DE JONGMYO · AVISO PRELIMINAR DE VIENTO FUERTE HOY 18:00–24:00 '
+                 '(INCHEON·GYEONGGI·JEJU)',
+        'sub': 'Revisado el {es_long}, {time} KST. Hoy, jueves 31 de diciembre, están confirmados 105 de los 109 (105/109): 99 '
+               'abiertos, 6 abiertos con aviso y ninguno cerrado; los otros 4 son puntos de calle con revisión semanal. Esta noche '
+               'es Nochevieja: el espectáculo de drones y láser de Gwangalli hace su única función «Cuenta atrás 2027» a las 23:50 '
+               '(3.000 drones más láser, 30 minutos; cortes de tráfico 23:00–01:00 en Gwangalli; wifi público cortado 21:00–01:00; '
+               'en directo en YouTube «Suyeong-gu TV»; puede cancelarse o retrasarse por el tiempo; la línea 1 del metro de Busan '
+               'circula 90 minutos más tarde). El teleférico de N Seoul Tower funciona hoy hasta las 24:00 (el observatorio, según '
+               'Kakao, 10:00–23:00; horario oficial entre semana 10:00–22:30) y el observatorio cierra mañana, 1 de enero a 31 de '
+               'marzo (teleférico 06:00–23:00 el 1 de enero). Jongmyo tiene hoy visitas por turnos (coreano 09:20–16:20, ocho '
+               'turnos de 50 minutos, 200 personas cada uno; inglés 10:00, 12:00, 14:00 y 16:00). Los espectáculos de fachada del '
+               'DDP y la sauna nocturna de Ttukseom viven hoy su último día. La campana de Bosingak suena de 23:15 a 00:25 con '
+               'Jongno cortado 18:00–07:00, la estación Jonggak cerrada desde las 23:00 y últimos trenes a las 02:00. Mañana, '
+               'viernes 1 de enero (Año Nuevo): cierran seis lugares — DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), el '
+               'Museo Nacional (#66), Leeum (#78) y MMCA Seoul (#81) —, el centro de información de Heuinyeoul (#24) cierra '
+               'mientras la aldea sigue abierta, y el observatorio de N Seoul Tower permanece cerrado. Abiertos el 1 de enero: '
+               'Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung 09:00–21:00, Jongmyo visita general 09:00–17:30 '
+               '(última entrada 16:30), Coffee Hanyakbang 11:00–20:00, Daeseong Galbi 11:00–21:00, Tongin Market con su cafetería '
+               'de fiambreras 11:00–16:00, Onion Anguk 09:00–22:00, Del Mondo 06:00–24:00, Seoul Sky 10:30–23:00, Coex Aquarium '
+               '10:00–20:00. En Seongsan Ilchulbong (Jeju), el 34.º Festival Seongsan Ilchul abre hoy, con los fuegos de Año Nuevo '
+               'trasladados a las 18:00 de hoy, tras la ceremonia de apertura de las 18:00; el reparto de tteokguk del 1 de enero '
+               'a las 08:00 queda cancelado y la subida al amanecer de las 06:10 se celebra salvo que el viento fuerte la cancele. '
+               'Tiempo: la tabla de avisos de la KMA a las {time} KST no tiene ningún aviso terrestre en vigor para Seúl, Incheon, '
+               'Busan ni Jeju; sigue un aviso de sequedad en la costa este de Gangwon y Uljin, y el boletín especial 12-354 de la '
+               'KMA (emitido a las 06:00, en vigor desde las 08:00) pone un aviso de oleaje en tres zonas marítimas exteriores — '
+               'el mar exterior del este del mar del Sur, el mar exterior sureste de Jeju y el mar exterior suroeste de Jeju '
+               '(ninguna zona terrestre está incluida). El boletín preliminar 12-69 de la KMA (emitido hoy a las 04:00) da un '
+               'aviso preliminar de viento fuerte para hoy 18:00–24:00 en Incheon, Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, '
+               'Hwaseong), Jeju, las cinco islas del mar del Oeste (Yeonpyeong·Udo), Chungnam, Jeonbuk, Gwangju·Jeonnam (salvo '
+               'Gokseong, la llanura de Gurye y Heuksan·Hongdo) y Ulleung·Dokdo, y 12:00–18:00 para Baengnyeong·Daecheong y '
+               'Heuksan·Hongdo; 00:00–06:00 del 1 de enero para Gangwon (Donghae, Samcheok), Gyeongbuk, Gyeongnam, Busan y Ulsan. '
+               'Un aviso preliminar de oleaje cubre los mares de Corea hoy y un aviso preliminar de nevadas cubre Gyeonggi '
+               '(Yeoncheon, Pocheon, Gapyeong) y Gangwon (Cheorwon, Hwacheon, Inje montaña) esta tarde 12:00–18:00. Todos son '
+               'avisos preliminares: no se ha emitido aviso, y Seúl no está incluida. Seúl está mayormente nublado, −1 °C a las '
+               '{time} (sensación 0 °C), viento flojo del este; hoy nieve, máxima 3 °C y mínima −9 °C, 62% de precipitación; el 1 '
+               'de enero despejado y más frío, −6/−13 °C.',
+        'status_b': 'Hoy, jueves 31 de diciembre, están confirmados 105 de los 109 (105/109): 99 abiertos, 6 abiertos con aviso y '
+                    'ninguno cerrado; los otros 4 son puntos de calle con revisión semanal. Esta noche: los drones y láser de '
+                    'Gwangalli «Cuenta atrás 2027» a las 23:50 (calles cortadas 23:00–01:00; se cancela si el tiempo empeora), el '
+                    'teleférico de N Seoul Tower hasta las 24:00, las visitas por turnos de Jongmyo, el último día de la fachada '
+                    'del DDP y de la sauna nocturna de Ttukseom, y la campana de Bosingak con Jongno cortado 18:00–07:00 y últimos '
+                    'trenes a las 02:00. Mañana, viernes 1 de enero: cierran seis — DDP (#13), The Hyundai Seoul (#17), Jinju-jip '
+                    '(#53), el Museo Nacional (#66), Leeum (#78) y MMCA Seoul (#81) — más el centro de información de Heuinyeoul; '
+                    'el observatorio de N Seoul Tower cierra del 1 de enero al 31 de marzo. Tiempo: sin aviso terrestre en Seúl, '
+                    'Incheon, Busan ni Jeju; sigue el aviso de sequedad en la costa este de Gangwon y Uljin; el boletín especial '
+                    '12-354 (emitido a las 06:00, en vigor desde las 08:00) pone un aviso de oleaje en tres zonas marítimas '
+                    'exteriores — el mar exterior del este del mar del Sur y los mares exteriores sureste y suroeste de Jeju '
+                    '(ninguna zona terrestre); el boletín preliminar 12-69 (04:00) da aviso preliminar de viento fuerte hoy '
+                    '18:00–24:00 en Incheon, cinco ciudades de Gyeonggi y Jeju (no Seúl) y aviso preliminar de nevadas para el '
+                    'norte de Gyeonggi y el interior de Gangwon esta tarde. Seúl: nieve, máxima 3 °C, mínima −9 °C, 62%.',
         'status_rows': [['Hoy, jue 31 dic',
-                         'Hoy, jue 31 dic: sin cierres — los 109 de los 109 revisados están abiertos. Esta '
-                         'noche: cuenta atrás de Gwangalli 23:50, teleférico de N Seoul Tower hasta 24:00, '
-                         'turnos de Jongmyo 09:20–16:20, último día de la fachada del DDP, campana de '
-                         'Bosingak con últimos trenes a las 02:00. Sin aviso terrestre en Seúl; aviso de '
-                         'oleaje en tres zonas marítimas exteriores desde las 08:00 (KMA 12-354, 06:00); '
-                         'aviso preliminar de viento fuerte hoy 18:00–24:00 (Incheon·Gyeonggi·Jeju).'],
+                         'Hoy, jue 31 dic: sin cierres — 105/109 confirmados hoy (99 abiertos, 6 con aviso), 4 semanales. Esta '
+                         'noche: cuenta atrás de Gwangalli 23:50, teleférico de N Seoul Tower hasta 24:00, turnos de Jongmyo '
+                         '09:20–16:20, último día de la fachada del DDP, campana de Bosingak con últimos trenes a las 02:00. Sin '
+                         'aviso terrestre en Seúl; aviso de oleaje en tres zonas marítimas exteriores desde las 08:00 (KMA 12-354, '
+                         '06:00); aviso preliminar de viento fuerte hoy 18:00–24:00 (Incheon·Gyeonggi·Jeju).'],
                         ['Mañana, vie 1 ene',
-                         'Seis cerrados: DDP · The Hyundai Seoul · Jinju-jip · Museo Nacional · Leeum · MMCA '
-                         'Seoul; centro de información de Heuinyeoul cerrado; observatorio de N Seoul Tower '
-                         'cerrado desde hoy hasta el 31 mar (teleférico 06:00–23:00). Abiertos: '
-                         'Gyeongbokgung 09:00–17:00, Deoksugung 09:00–21:00, Jongmyo 09:00–17:30, Coffee '
-                         'Hanyakbang 11:00–20:00. Despejado, −6/−13 °C'],
+                         'Seis cerrados: DDP · The Hyundai Seoul · Jinju-jip · Museo Nacional · Leeum · MMCA Seoul; centro de '
+                         'información de Heuinyeoul cerrado; observatorio de N Seoul Tower cerrado desde hoy hasta el 31 mar '
+                         '(teleférico 06:00–23:00). Abiertos: Gyeongbokgung 09:00–17:00, Deoksugung 09:00–21:00, Jongmyo '
+                         '09:00–17:30, Coffee Hanyakbang 11:00–20:00. Despejado, −6/−13 °C'],
                         ['Seúl hoy',
-                         'Seúl hoy: nieve, −1 °C a las {time}, máxima 3 °C y mínima −9 °C, 62% de '
-                         'precipitación; amanecer 07:46, puesta 17:23'],
+                         'Seúl hoy: nieve, −1 °C a las {time}, máxima 3 °C y mínima −9 °C, 62% de precipitación; amanecer 07:46, '
+                         'puesta 17:23'],
                         ['Jue 31 dic – mié 6 ene',
-                         'Vie 1 ene: seis cerrados (#13·17·53·66·78·81) + centro de Heuinyeoul + '
-                         'observatorio de N Seoul Tower desde el 1 ene. Dom 3 ene: seis cierres dominicales. '
-                         'Lun 4 ene: #35·41·61·78 + cafetería de Tongin. Mar 5 ene: #14·22·67. Mié 6 ene: '
-                         '#96·101.']],
+                         'Vie 1 ene: seis cerrados (#13·17·53·66·78·81) + centro de Heuinyeoul + observatorio de N Seoul Tower '
+                         'desde el 1 ene. Dom 3 ene: seis cierres dominicales. Lun 4 ene: #35·41·61·78 + cafetería de Tongin. Mar '
+                         '5 ene: #14·22·67. Mié 6 ene: #96·101.']],
         'go_h': 'Horario de hoy y la semana',
-        'go_lead': 'Jueves 31 de diciembre: ninguno de los 109 revisados cierra. Esta noche es Nochevieja — '
-                   'cuenta atrás de Gwangalli 23:50, teleférico de N Seoul Tower hasta 24:00, turnos de '
-                   'Jongmyo. Mañana cierran seis.',
+        'go_lead': 'Jueves 31 de diciembre: ninguno de los 105 confirmados hoy (105/109) cierra. Esta noche es Nochevieja — cuenta '
+                   'atrás de Gwangalli 23:50, teleférico de N Seoul Tower hasta 24:00, turnos de Jongmyo. Mañana cierran seis.',
         'go': [['Hoy, jueves 31 de diciembre',
-                'Ninguno de los 109 revisados cierra su jueves: los 109 están abiertos. Esta noche: el '
-                'espectáculo de drones y láser de Gwangalli «Cuenta atrás 2027» a las 23:50 (3.000 drones '
-                'más láser, 30 minutos; corte de tráfico 23:00–01:00; wifi público cortado 21:00–01:00; en '
-                'directo en YouTube «Suyeong-gu TV»; puede cancelarse o retrasarse por el tiempo; línea 1 '
-                'del metro de Busan 90 minutos más tarde); teleférico de N Seoul Tower hasta las 24:00 '
-                '(observatorio 10:00–23:00); turnos de Jongmyo (coreano 09:20–16:20, 8 turnos; inglés 10:00, '
-                '12:00, 14:00, 16:00); último día de la fachada del DDP y de la sauna nocturna de Ttukseom; '
-                'y la campana de Bosingak 23:15–00:25 con Jongno cerrado 18:00–07:00 y últimos trenes a las '
-                '02:00. Manseon Hof (#38) abre 12:00–05:00.'],
+                'Ninguno de los 105 confirmados hoy (105/109; 4 puntos de calle con revisión semanal) cierra su jueves: 99 '
+                'abiertos, 6 abiertos con aviso. Esta noche: el espectáculo de drones y láser de Gwangalli «Cuenta atrás 2027» a '
+                'las 23:50 (3.000 drones más láser, 30 minutos; corte de tráfico 23:00–01:00; wifi público cortado 21:00–01:00; en '
+                'directo en YouTube «Suyeong-gu TV»; puede cancelarse o retrasarse por el tiempo; línea 1 del metro de Busan 90 '
+                'minutos más tarde); teleférico de N Seoul Tower hasta las 24:00 (observatorio 10:00–23:00); turnos de Jongmyo '
+                '(coreano 09:20–16:20, 8 turnos; inglés 10:00, 12:00, 14:00, 16:00); último día de la fachada del DDP y de la '
+                'sauna nocturna de Ttukseom; y la campana de Bosingak 23:15–00:25 con Jongno cerrado 18:00–07:00 y últimos trenes '
+                'a las 02:00. Manseon Hof (#38) abre 12:00–05:00.'],
                ['Área capital y Corea: qué dicen los avisos ahora',
-                'A las {time} KST la tabla de avisos de la KMA (weather.go.kr) no tiene fila terrestre para '
-                'Seúl, Incheon, Busan ni Jeju: el único aviso terrestre en vigor es el de sequedad de la '
-                'costa este de Gangwon (Donghae, Samcheok, Sokcho, Goseong, Yangyang, Gangneung) y Uljin '
-                '(Gyeongbuk). El boletín especial 12-354 de la KMA (emitido a las 06:00, en vigor desde las '
-                '08:00) pone un aviso de oleaje en tres zonas marítimas exteriores — el mar exterior del '
-                'este del mar del Sur, el mar exterior sureste de Jeju y el mar exterior suroeste de Jeju '
-                '(se espera levantarlo el 3 de enero por la tarde para los dos primeros y el 3 de enero por '
-                'la mañana para el suroeste de Jeju; posible aviso de ola fuerte alrededor del 1 de enero '
-                '00:00–06:00); ninguna zona terrestre está incluida. Los avisos de ola de frío se levantaron '
-                'el 30 de diciembre (12-353) y los de viento fuerte y oleaje de ayer, con el 12-351 y el '
-                '12-352. El boletín preliminar 12-69 de la KMA (emitido hoy a las 04:00) da un aviso '
-                'preliminar de viento fuerte: hoy 12:00–18:00 Baengnyeong·Daecheong y Heuksan·Hongdo; hoy '
-                '18:00–24:00 Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong), las cinco islas del mar '
-                'del Oeste (Yeonpyeong·Udo), Chungnam, Jeonbuk, la isla de Jeju, Incheon, Gwangju·Jeonnam '
-                '(salvo Gokseong, la llanura de Gurye y Heuksan·Hongdo) y Ulleung·Dokdo; 1 de enero '
-                '00:00–06:00 Gangwon (Donghae, Samcheok), Gyeongbuk, Gyeongnam, Busan y Ulsan. Seúl no está '
-                'incluida. Un aviso preliminar de oleaje cubre los mares hoy y el 1 de enero (12-69) y uno '
-                'de nevadas cubre Gyeonggi (Yeoncheon, Pocheon, Gapyeong) y Gangwon (Cheorwon, Hwacheon, '
-                'Inje montaña) hoy 12:00–18:00. Un aviso preliminar significa que se espera un aviso; no se '
-                'ha emitido. Jeju no tiene aviso terrestre en vigor.'],
+                'A las {time} KST la tabla de avisos de la KMA (weather.go.kr) no tiene fila terrestre para Seúl, Incheon, Busan '
+                'ni Jeju: el único aviso terrestre en vigor es el de sequedad de la costa este de Gangwon (Donghae, Samcheok, '
+                'Sokcho, Goseong, Yangyang, Gangneung) y Uljin (Gyeongbuk). El boletín especial 12-354 de la KMA (emitido a las '
+                '06:00, en vigor desde las 08:00) pone un aviso de oleaje en tres zonas marítimas exteriores — el mar exterior del '
+                'este del mar del Sur, el mar exterior sureste de Jeju y el mar exterior suroeste de Jeju (se espera levantarlo el '
+                '3 de enero por la tarde para los dos primeros y el 3 de enero por la mañana para el suroeste de Jeju; posible '
+                'aviso de ola fuerte alrededor del 1 de enero 00:00–06:00); ninguna zona terrestre está incluida. Los avisos de '
+                'ola de frío se levantaron el 30 de diciembre (12-353) y los de viento fuerte y oleaje de ayer, con el 12-351 y el '
+                '12-352. El boletín preliminar 12-69 de la KMA (emitido hoy a las 04:00) da un aviso preliminar de viento fuerte: '
+                'hoy 12:00–18:00 Baengnyeong·Daecheong y Heuksan·Hongdo; hoy 18:00–24:00 Gyeonggi (Ansan, Siheung, Gimpo, '
+                'Pyeongtaek, Hwaseong), las cinco islas del mar del Oeste (Yeonpyeong·Udo), Chungnam, Jeonbuk, la isla de Jeju, '
+                'Incheon, Gwangju·Jeonnam (salvo Gokseong, la llanura de Gurye y Heuksan·Hongdo) y Ulleung·Dokdo; 1 de enero '
+                '00:00–06:00 Gangwon (Donghae, Samcheok), Gyeongbuk, Gyeongnam, Busan y Ulsan. Seúl no está incluida. Un aviso '
+                'preliminar de oleaje cubre los mares hoy y el 1 de enero (12-69) y uno de nevadas cubre Gyeonggi (Yeoncheon, '
+                'Pocheon, Gapyeong) y Gangwon (Cheorwon, Hwacheon, Inje montaña) hoy 12:00–18:00. Un aviso preliminar significa '
+                'que se espera un aviso; no se ha emitido. Jeju no tiene aviso terrestre en vigor.'],
                ['La semana',
-                'Viernes 1 de enero (Año Nuevo): cierran DDP, The Hyundai Seoul, Jinju-jip, el Museo '
-                'Nacional, Leeum y MMCA Seoul (6); cierra el centro de Heuinyeoul y empieza el cierre del '
-                'observatorio de N Seoul Tower hasta el 31 de marzo (teleférico 06:00–23:00); Jongmyo abre '
-                'como día de visita general 09:00–17:30, Gyeongbokgung 09:00–17:00, Deoksugung 09:00–21:00. '
-                'Domingo 3 de enero: seis cierres dominicales (#1, #10, #39, #49, #53, #102). Lunes 4 de '
-                'enero: Yukhoe Jamaejip, Deoksugung, Leeum, la cafetería de Tongin y Seongsan Ilchulbong '
-                '(primer lunes). Martes 5 de enero: Gyeongbokgung, Jongmyo y Jagalchi Market. Miércoles 6 de '
-                'enero: Manjanggul y Jamae Guksu.'],
+                'Viernes 1 de enero (Año Nuevo): cierran DDP, The Hyundai Seoul, Jinju-jip, el Museo Nacional, Leeum y MMCA Seoul '
+                '(6); cierra el centro de Heuinyeoul y empieza el cierre del observatorio de N Seoul Tower hasta el 31 de marzo '
+                '(teleférico 06:00–23:00); Jongmyo abre como día de visita general 09:00–17:30, Gyeongbokgung 09:00–17:00, '
+                'Deoksugung 09:00–21:00. Domingo 3 de enero: seis cierres dominicales (#1, #10, #39, #49, #53, #102). Lunes 4 de '
+                'enero: Yukhoe Jamaejip, Deoksugung, Leeum, la cafetería de Tongin y Seongsan Ilchulbong (primer lunes). Martes 5 '
+                'de enero: Gyeongbokgung, Jongmyo y Jagalchi Market. Miércoles 6 de enero: Manjanggul y Jamae Guksu.'],
                ['Jueves de palacio: turnos de Jongmyo',
-                'Los días de visita general de Jongmyo son fines de semana, festivos y el Día de la Cultura '
-                '(cada miércoles): 09:00–17:30, última entrada 16:30, de noviembre a enero. Los lunes, '
-                'jueves y viernes hay turnos: coreano 09:20–16:20 (8 turnos, 50 minutos, 200 personas — 100 '
-                'en línea y 100 en taquilla), inglés 10:00, 12:00, 14:00, 16:00, japonés 09:40, 11:40, '
-                '13:40, 15:40, chino 11:00, 15:00. Hoy es jueves, así que aplican los turnos; cierra los '
-                'martes. Mañana (festivo) es día de visita general 09:00–17:30 (última entrada 16:30) — no '
-                'se usa el 09:00–18:00 de Kakao. Gyeongbokgung cierra los martes y hoy abre 09:00–17:00 '
-                '(última entrada 16:00); Deoksugung cierra los lunes y hoy abre 09:00–21:00 (última entrada '
-                '20:00).'],
+                'Los días de visita general de Jongmyo son fines de semana, festivos y el Día de la Cultura (cada miércoles): '
+                '09:00–17:30, última entrada 16:30, de noviembre a enero. Los lunes, jueves y viernes hay turnos: coreano '
+                '09:20–16:20 (8 turnos, 50 minutos, 200 personas — 100 en línea y 100 en taquilla), inglés 10:00, 12:00, 14:00, '
+                '16:00, japonés 09:40, 11:40, 13:40, 15:40, chino 11:00, 15:00. Hoy es jueves, así que aplican los turnos; cierra '
+                'los martes. Mañana (festivo) es día de visita general 09:00–17:30 (última entrada 16:30) — no se usa el '
+                '09:00–18:00 de Kakao. Gyeongbokgung cierra los martes y hoy abre 09:00–17:00 (última entrada 16:00); Deoksugung '
+                'cierra los lunes y hoy abre 09:00–21:00 (última entrada 20:00).'],
                ['Hoy en Seúl',
-                'Horario del jueves: Museo Nacional de Corea 09:30–17:30 (última entrada 17:00), MMCA Seoul '
-                '10:00–18:00 (horario propio del museo; el primer resultado de Kakao es otro lugar), Coffee '
-                'Hanyakbang 10:00–22:00, N Seoul Tower 10:00–23:00 (oficial entre semana 22:30; teleférico '
-                'hasta las 24:00 esta noche), Seoul Sky 10:30–22:00, Coex Aquarium 10:00–20:00 (última '
-                'entrada 19:00), DDP 10:00–20:00 (último día de la fachada), The Hyundai Seoul 10:30–20:00 '
-                '(oficial entre semana), Tongin Market 07:00–21:00 con su cafetería 11:00–15:00, mercado de '
-                'Gwanghwamun 17:30–22:00, Seoul Light Gwanghwamun 18:00–23:00, farolillos de Cheonggyecheon '
-                '18:00–23:00, pista de hielo de la plaza de Seúl 10:00–00:30. Onion Seongsu abre también los '
-                'fines de semana 08:00–22:00 desde hoy.'],
+                'Horario del jueves: Museo Nacional de Corea 09:30–17:30 (última entrada 17:00), MMCA Seoul 10:00–18:00 (horario '
+                'propio del museo; el primer resultado de Kakao es otro lugar), Coffee Hanyakbang 10:00–22:00, N Seoul Tower '
+                '10:00–23:00 (oficial entre semana 22:30; teleférico hasta las 24:00 esta noche), Seoul Sky 10:30–22:00, Coex '
+                'Aquarium 10:00–20:00 (última entrada 19:00), DDP 10:00–20:00 (último día de la fachada), The Hyundai Seoul '
+                '10:30–20:00 (oficial entre semana), Tongin Market 07:00–21:00 con su cafetería 11:00–15:00, mercado de '
+                'Gwanghwamun 17:30–22:00, Seoul Light Gwanghwamun 18:00–23:00, farolillos de Cheonggyecheon 18:00–23:00, pista de '
+                'hielo de la plaza de Seúl 10:00–00:30. Onion Seongsu abre también los fines de semana 08:00–22:00 desde hoy.'],
                ['Hoy en Busan y Jeju',
-                'El centro de pescado de Jagalchi (#22) está abierto (próximo cierre 5 de enero); el parque '
-                'Taejongdae 05:00–24:00 y su autobús circular circula hoy (miércoles–domingo, último día de '
-                'este aviso). El espectáculo de drones y láser de Gwangalli es hoy a las 23:50 («Cuenta '
-                'atrás 2027», 3.000 drones más láser; calles cortadas 23:00–01:00). Jamae Guksu (#101) '
-                'vuelve hoy 09:00–18:00 (descanso 14:30–16:10, último pedido 17:50; próximo cierre 6 de '
-                'enero). Manjanggul 09:00–17:00 (primer miércoles 6 de enero de 2027), Seongsan Ilchulbong '
-                '06:00–18:00 (billetes hasta 17:00; primer lunes 4 de enero), Del Mondo 06:00–24:00. El 34.º '
-                'Festival Seongsan Ilchul abre hoy: fuegos de Año Nuevo trasladados a las 18:00 de hoy tras '
-                'la ceremonia; reparto de tteokguk del 1 de enero 08:00 cancelado; subida al amanecer del 1 '
-                'de enero 06:10 puede cancelarse por viento fuerte. Jeju no tiene aviso terrestre en vigor; '
-                'el boletín especial 12-354 (emitido a las 06:00, en vigor desde las 08:00) pone un aviso de '
-                'oleaje en los mares exteriores sureste y suroeste de Jeju (se espera levantarlo el 3 de '
-                'enero), y el boletín preliminar 12-69 (04:00) pone Jeju en aviso preliminar de viento '
-                'fuerte hoy 18:00–24:00. El aeropuerto de Jeju no tiene aviso aeronáutico; el panel de hoy '
-                '(Korea Airports Corporation, leído a las 06:52 KST) muestra 5 vuelos internacionales '
-                'precancelados, todos de Spring Airlines (9C) — salidas 9C7048 a Yangzhou 14:40 y 9C8568 a '
-                'Shanghái/Pudong 22:20; llegadas 9C7047 de Yangzhou 13:40, 9C6171 de Ningbo 22:25 y 9C8573 '
-                'de Shanghái/Pudong 22:40 — y ningún vuelo nacional precancelado (210 salidas y 210 llegadas '
-                'nacionales, 34 salidas y 31 llegadas internacionales).'],
+                'El centro de pescado de Jagalchi (#22) está abierto (próximo cierre 5 de enero); el parque Taejongdae 05:00–24:00 '
+                'y su autobús circular circula hoy (miércoles–domingo, último día de este aviso). El espectáculo de drones y láser '
+                'de Gwangalli es hoy a las 23:50 («Cuenta atrás 2027», 3.000 drones más láser; calles cortadas 23:00–01:00). Jamae '
+                'Guksu (#101) vuelve hoy 09:00–18:00 (descanso 14:30–16:10, último pedido 17:50; próximo cierre 6 de enero). '
+                'Manjanggul 09:00–17:00 (primer miércoles 6 de enero de 2027), Seongsan Ilchulbong 06:00–18:00 (billetes hasta '
+                '17:00; primer lunes 4 de enero), Del Mondo 06:00–24:00. El 34.º Festival Seongsan Ilchul abre hoy: fuegos de Año '
+                'Nuevo trasladados a las 18:00 de hoy tras la ceremonia; reparto de tteokguk del 1 de enero 08:00 cancelado; '
+                'subida al amanecer del 1 de enero 06:10 puede cancelarse por viento fuerte. Jeju no tiene aviso terrestre en '
+                'vigor; el boletín especial 12-354 (emitido a las 06:00, en vigor desde las 08:00) pone un aviso de oleaje en los '
+                'mares exteriores sureste y suroeste de Jeju (se espera levantarlo el 3 de enero), y el boletín preliminar 12-69 '
+                '(04:00) pone Jeju en aviso preliminar de viento fuerte hoy 18:00–24:00. El aeropuerto de Jeju no tiene aviso '
+                'aeronáutico; el panel de hoy (Korea Airports Corporation, leído a las 06:52 KST) muestra 5 vuelos internacionales '
+                'precancelados, todos de Spring Airlines (9C) — salidas 9C7048 a Yangzhou 14:40 y 9C8568 a Shanghái/Pudong 22:20; '
+                'llegadas 9C7047 de Yangzhou 13:40, 9C6171 de Ningbo 22:25 y 9C8573 de Shanghái/Pudong 22:40 — y ningún vuelo '
+                'nacional precancelado (210 salidas y 210 llegadas nacionales, 34 salidas y 31 llegadas internacionales).'],
                ['Dónde consultar',
-                'La regla de palacios (royal.khs.go.kr), el panel de Kakao, el registro de cierres de Jeju, '
-                'los boletines de la KMA (weather.go.kr), el tiempo aeronáutico en amo.kma.go.kr y las '
-                'operaciones del aeropuerto de Jeju en airport.co.kr/jeju — cada fila enlaza su fuente al '
-                'pie de esta página.']],
+                'La regla de palacios (royal.khs.go.kr), el panel de Kakao, el registro de cierres de Jeju, los boletines de la '
+                'KMA (weather.go.kr), el tiempo aeronáutico en amo.kma.go.kr y las operaciones del aeropuerto de Jeju en '
+                'airport.co.kr/jeju — cada fila enlaza su fuente al pie de esta página.']],
         'wx_h': 'Seúl hoy: nieve, 3/−9 °C, 62% de precipitación',
-        'wx_b': 'Mayormente nublado a las {time}, −1 °C (sensación 0 °C), viento flojo del este (3 km/h). '
-                'Hoy nieve, máxima 3 °C y mínima −9 °C, 62% de precipitación. Viernes 1 de enero despejado '
-                '−6/−13 °C; sábado parcialmente nublado −3/−9 °C; domingo parcialmente nublado −2/−11 °C '
-                '(24%); lunes chubascos de nieve 0/−5 °C (50%). Amanecer 07:46, puesta 17:23.',
+        'wx_b': 'Mayormente nublado a las {time}, −1 °C (sensación 0 °C), viento flojo del este (3 km/h). Hoy nieve, máxima 3 °C y '
+                'mínima −9 °C, 62% de precipitación. Viernes 1 de enero despejado −6/−13 °C; sábado parcialmente nublado −3/−9 °C; '
+                'domingo parcialmente nublado −2/−11 °C (24%); lunes chubascos de nieve 0/−5 °C (50%). Amanecer 07:46, puesta '
+                '17:23.',
         'act': [['Tiempo en Seúl, Incheon y Gyeonggi',
-                 'A las {time} KST la tabla de avisos de la KMA (weather.go.kr) no tiene fila terrestre para '
-                 'Seúl, Incheon, Busan ni Jeju; el único aviso terrestre en vigor es el de sequedad de la '
-                 'costa este de Gangwon y Uljin. El boletín especial 12-354 (emitido hoy a las 06:00, en '
-                 'vigor desde las 08:00) pone un aviso de oleaje en tres zonas marítimas exteriores — el mar '
-                 'exterior del este del mar del Sur y los mares exteriores sureste y suroeste de Jeju '
-                 '(posible aviso de ola fuerte alrededor del 1 de enero 00:00–06:00); ninguna zona terrestre '
-                 'está incluida. El boletín preliminar 12-69 (emitido hoy a las 04:00) da un aviso '
-                 'preliminar de viento fuerte para hoy: 12:00–18:00 Baengnyeong·Daecheong y Heuksan·Hongdo; '
-                 '18:00–24:00 Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong), Incheon, isla de Jeju, '
-                 'cinco islas del mar del Oeste (Yeonpyeong·Udo), Chungnam, Jeonbuk, Gwangju·Jeonnam y '
-                 'Ulleung·Dokdo; 1 de enero 00:00–06:00 Gangwon (Donghae, Samcheok), Gyeongbuk, Gyeongnam, '
-                 'Busan y Ulsan. Seúl no está incluida. Un aviso preliminar de nevadas cubre Gyeonggi '
-                 '(Yeoncheon, Pocheon, Gapyeong) y Gangwon (Cheorwon, Hwacheon, Inje montaña) hoy '
-                 '12:00–18:00. Solo preliminares: no se ha emitido aviso. Seúl: mayormente nublado, −1 °C a '
-                 'las {time}, máxima 3 °C, mínima −9 °C, nieve 62%.'],
+                 'A las {time} KST la tabla de avisos de la KMA (weather.go.kr) no tiene fila terrestre para Seúl, Incheon, Busan '
+                 'ni Jeju; el único aviso terrestre en vigor es el de sequedad de la costa este de Gangwon y Uljin. El boletín '
+                 'especial 12-354 (emitido hoy a las 06:00, en vigor desde las 08:00) pone un aviso de oleaje en tres zonas '
+                 'marítimas exteriores — el mar exterior del este del mar del Sur y los mares exteriores sureste y suroeste de '
+                 'Jeju (posible aviso de ola fuerte alrededor del 1 de enero 00:00–06:00); ninguna zona terrestre está incluida. '
+                 'El boletín preliminar 12-69 (emitido hoy a las 04:00) da un aviso preliminar de viento fuerte para hoy: '
+                 '12:00–18:00 Baengnyeong·Daecheong y Heuksan·Hongdo; 18:00–24:00 Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, '
+                 'Hwaseong), Incheon, isla de Jeju, cinco islas del mar del Oeste (Yeonpyeong·Udo), Chungnam, Jeonbuk, '
+                 'Gwangju·Jeonnam y Ulleung·Dokdo; 1 de enero 00:00–06:00 Gangwon (Donghae, Samcheok), Gyeongbuk, Gyeongnam, Busan '
+                 'y Ulsan. Seúl no está incluida. Un aviso preliminar de nevadas cubre Gyeonggi (Yeoncheon, Pocheon, Gapyeong) y '
+                 'Gangwon (Cheorwon, Hwacheon, Inje montaña) hoy 12:00–18:00. Solo preliminares: no se ha emitido aviso. Seúl: '
+                 'mayormente nublado, −1 °C a las {time}, máxima 3 °C, mínima −9 °C, nieve 62%.'],
                 ['Hoy en Seúl',
-                 'Los 109 lugares están abiertos. Gyeongbokgung 09:00–17:00 (última entrada 16:00); '
-                 'Deoksugung 09:00–21:00; Museo Nacional 09:30–17:30 (última entrada 17:00); MMCA Seoul '
-                 '10:00–18:00; Jongmyo solo turnos (coreano 09:20–16:20, 8 turnos); N Seoul Tower '
-                 '10:00–23:00 con teleférico hasta las 24:00; Coex Aquarium 10:00–20:00; Coffee Hanyakbang '
-                 '10:00–22:00; Seoul Sky 10:30–22:00; DDP 10:00–20:00; Tongin Market y su cafetería abiertos '
-                 '(cafetería 11:00–15:00).'],
+                 '105/109 confirmados hoy (99 abiertos, 6 con aviso), ninguno cerrado. Gyeongbokgung 09:00–17:00 (última entrada '
+                 '16:00); Deoksugung 09:00–21:00; Museo Nacional 09:30–17:30 (última entrada 17:00); MMCA Seoul 10:00–18:00; '
+                 'Jongmyo solo turnos (coreano 09:20–16:20, 8 turnos); N Seoul Tower 10:00–23:00 con teleférico hasta las 24:00; '
+                 'Coex Aquarium 10:00–20:00; Coffee Hanyakbang 10:00–22:00; Seoul Sky 10:30–22:00; DDP 10:00–20:00; Tongin Market '
+                 'y su cafetería abiertos (cafetería 11:00–15:00).'],
                 ['Esta noche y mañana, viernes',
-                 'Esta noche: cuenta atrás de Gwangalli 23:50 (calles cortadas 23:00–01:00), campana de '
-                 'Bosingak 23:15–00:25, últimos trenes a las 02:00. Mañana 1 de enero cierran seis (DDP, The '
-                 'Hyundai Seoul, Jinju-jip, Museo Nacional, Leeum, MMCA Seoul) más el centro de Heuinyeoul; '
-                 'el observatorio de N Seoul Tower cierra del 1 de enero al 31 de marzo. Despejado y frío '
-                 '−6/−13 °C.'],
+                 'Esta noche: cuenta atrás de Gwangalli 23:50 (calles cortadas 23:00–01:00), campana de Bosingak 23:15–00:25, '
+                 'últimos trenes a las 02:00. Mañana 1 de enero cierran seis (DDP, The Hyundai Seoul, Jinju-jip, Museo Nacional, '
+                 'Leeum, MMCA Seoul) más el centro de Heuinyeoul; el observatorio de N Seoul Tower cierra del 1 de enero al 31 de '
+                 'marzo. Despejado y frío −6/−13 °C.'],
                 ['Jeju y Busan',
-                 'Jamae Guksu (#101) vuelve hoy 09:00–18:00. El centro de pescado de Jagalchi está abierto '
-                 '(próximo cierre 5 de enero). El autobús circular de Taejongdae circula hoy '
-                 '(miércoles–domingo); el parque 05:00–24:00. El espectáculo de drones y láser de Gwangalli '
-                 'es hoy a las 23:50. Jeju: sin aviso terrestre, aviso preliminar de viento fuerte hoy '
-                 '18:00–24:00 (12-69) y aviso de oleaje en los mares exteriores sureste y suroeste de Jeju '
-                 'desde las 08:00 (12-354); el aeropuerto de Jeju sin aviso aeronáutico y con 5 vuelos '
-                 'internacionales precancelados hoy — Spring Airlines 9C7048 (Yangzhou 14:40) y 9C8568 '
-                 '(Shanghái/Pudong 22:20) de salida, 9C7047 (Yangzhou 13:40), 9C6171 (Ningbo 22:25) y 9C8573 '
-                 '(Shanghái/Pudong 22:40) de llegada —, ninguno nacional (nacionales 210 salidas/210 '
-                 'llegadas, internacionales 34 salidas/31 llegadas); sin recuento de retrasos sin lectura en '
-                 'vivo.']],
+                 'Jamae Guksu (#101) vuelve hoy 09:00–18:00. El centro de pescado de Jagalchi está abierto (próximo cierre 5 de '
+                 'enero). El autobús circular de Taejongdae circula hoy (miércoles–domingo); el parque 05:00–24:00. El espectáculo '
+                 'de drones y láser de Gwangalli es hoy a las 23:50. Jeju: sin aviso terrestre, aviso preliminar de viento fuerte '
+                 'hoy 18:00–24:00 (12-69) y aviso de oleaje en los mares exteriores sureste y suroeste de Jeju desde las 08:00 '
+                 '(12-354); el aeropuerto de Jeju sin aviso aeronáutico y con 5 vuelos internacionales precancelados hoy — Spring '
+                 'Airlines 9C7048 (Yangzhou 14:40) y 9C8568 (Shanghái/Pudong 22:20) de salida, 9C7047 (Yangzhou 13:40), 9C6171 '
+                 '(Ningbo 22:25) y 9C8573 (Shanghái/Pudong 22:40) de llegada —, ninguno nacional (nacionales 210 salidas/210 '
+                 'llegadas, internacionales 34 salidas/31 llegadas); sin recuento de retrasos sin lectura en vivo.']],
         'faq': [['¿Jamae Guksu está abierto hoy?',
-                 'Sí. Jamae Guksu (#101) en Jeju abre hoy, jueves 31 de diciembre, 09:00–18:00 (descanso '
-                 '14:30–16:10, último pedido 17:50) tras su día de cierre semanal del miércoles; vuelve a '
-                 'cerrar el miércoles 6 de enero.'],
+                 'Sí. Jamae Guksu (#101) en Jeju abre hoy, jueves 31 de diciembre, 09:00–18:00 (descanso 14:30–16:10, último '
+                 'pedido 17:50) tras su día de cierre semanal del miércoles; vuelve a cerrar el miércoles 6 de enero.'],
                 ['¿Hay algo cerrado hoy?',
-                 'No. Ninguno de los 109 revisados cierra hoy, jueves 31 de diciembre. Mañana, viernes 1 de '
-                 'enero: cierran seis — DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), el Museo '
-                 'Nacional (#66), Leeum (#78) y MMCA Seoul (#81) — y el centro de Heuinyeoul; el '
-                 'observatorio de N Seoul Tower empieza su cierre hasta el 31 de marzo.'],
+                 'No. Ninguno de los 105 confirmados hoy (105/109; 4 puntos de calle con revisión semanal) cierra hoy, jueves 31 '
+                 'de diciembre. Mañana, viernes 1 de enero: cierran seis — DDP (#13), The Hyundai Seoul (#17), Jinju-jip (#53), el '
+                 'Museo Nacional (#66), Leeum (#78) y MMCA Seoul (#81) — y el centro de Heuinyeoul; el observatorio de N Seoul '
+                 'Tower empieza su cierre hasta el 31 de marzo.'],
                 ['¿A qué hora son los fuegos del Festival Seongsan Ilchul?',
-                 'A las 18:00 de hoy, 31 de diciembre (víspera), no a medianoche del 1 de enero. El aviso '
-                 'del festival del 29 de diciembre 20:23 KST trasladó los fuegos de Año Nuevo del 1 de enero '
-                 '00:00 al 31 de diciembre 18:00, tras la ceremonia de apertura de las 18:00 (espectáculos '
-                 '16:00–21:00, gilteugi 11:00). El reparto de tteokguk del 1 de enero 08:00 está cancelado y '
-                 'la subida al amanecer de las 06:10 puede cancelarse por viento fuerte (10 m/s o más '
+                 'A las 18:00 de hoy, 31 de diciembre (víspera), no a medianoche del 1 de enero. El aviso del festival del 29 de '
+                 'diciembre 20:23 KST trasladó los fuegos de Año Nuevo del 1 de enero 00:00 al 31 de diciembre 18:00, tras la '
+                 'ceremonia de apertura de las 18:00 (espectáculos 16:00–21:00, gilteugi 11:00). El reparto de tteokguk del 1 de '
+                 'enero 08:00 está cancelado y la subida al amanecer de las 06:10 puede cancelarse por viento fuerte (10 m/s o más '
                  'restringe los programas al aire libre; 16 m/s o más los aplaza o cancela).'],
                 ['¿Está muy lleno el aeropuerto de Incheon hoy?',
-                 'El aeropuerto de Incheon publica su previsión oficial de congestión de salidas en '
-                 'airport.kr (actualizada cada día a las 17:00); esta página no cita número de pasajeros sin '
-                 'una lectura de esta mañana. Los paneles en vivo están en airport.kr (Incheon) y '
-                 'airport.co.kr (Gimhae).'],
+                 'El aeropuerto de Incheon publica su previsión oficial de congestión de salidas en airport.kr (actualizada cada '
+                 'día a las 17:00); esta página no cita número de pasajeros sin una lectura de esta mañana. Los paneles en vivo '
+                 'están en airport.kr (Incheon) y airport.co.kr (Gimhae).'],
                 ['¿Hay aviso meteorológico para mañana (31 de diciembre)?',
-                 'Hoy es 31 de diciembre: no hay aviso terrestre en vigor en Seúl, Incheon, Busan ni Jeju '
-                 '(sigue el aviso de sequedad en la costa este de Gangwon y Uljin); el boletín especial '
-                 '12-354 (emitido a las 06:00, en vigor desde las 08:00) pone un aviso de oleaje en tres '
-                 'zonas marítimas exteriores — el mar exterior del este del mar del Sur y los mares '
-                 'exteriores sureste y suroeste de Jeju —, sin zona terrestre incluida. El boletín '
-                 'preliminar 12-69 (emitido hoy a las 04:00) da aviso preliminar de viento fuerte hoy '
-                 '18:00–24:00 en Incheon, Gyeonggi (Ansan, Siheung, Gimpo, Pyeongtaek, Hwaseong) y Jeju, y '
-                 'aviso preliminar de nevadas en Gyeonggi (Yeoncheon, Pocheon, Gapyeong) y Gangwon '
-                 '(Cheorwon, Hwacheon, Inje montaña) 12:00–18:00. Un aviso preliminar significa que se '
-                 'espera un aviso, no emitido todavía; Seúl no está incluida.']],
+                 'Hoy es 31 de diciembre: no hay aviso terrestre en vigor en Seúl, Incheon, Busan ni Jeju (sigue el aviso de '
+                 'sequedad en la costa este de Gangwon y Uljin); el boletín especial 12-354 (emitido a las 06:00, en vigor desde '
+                 'las 08:00) pone un aviso de oleaje en tres zonas marítimas exteriores — el mar exterior del este del mar del Sur '
+                 'y los mares exteriores sureste y suroeste de Jeju —, sin zona terrestre incluida. El boletín preliminar 12-69 '
+                 '(emitido hoy a las 04:00) da aviso preliminar de viento fuerte hoy 18:00–24:00 en Incheon, Gyeonggi (Ansan, '
+                 'Siheung, Gimpo, Pyeongtaek, Hwaseong) y Jeju, y aviso preliminar de nevadas en Gyeonggi (Yeoncheon, Pocheon, '
+                 'Gapyeong) y Gangwon (Cheorwon, Hwacheon, Inje montaña) 12:00–18:00. Un aviso preliminar significa que se espera '
+                 'un aviso, no emitido todavía; Seúl no está incluida.']],
         'city': [['What to wear',
-                  '−1 °C a las {time} (sensación 0 °C) con nieve hoy, máxima 3 °C y mínima −9 °C, 62% de '
-                  'precipitación: abrigo de invierno, guantes, bufanda y calzado con agarre para hielo y '
-                  'nieve. El viernes 1 de enero despejado pero mucho más frío, −6/−13 °C.']],
+                  '−1 °C a las {time} (sensación 0 °C) con nieve hoy, máxima 3 °C y mínima −9 °C, 62% de precipitación: abrigo de '
+                  'invierno, guantes, bufanda y calzado con agarre para hielo y nieve. El viernes 1 de enero despejado pero mucho '
+                  'más frío, −6/−13 °C.']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  'previsión de Seúl para hoy: nieve, máxima 3 °C y mínima −9 °C, 62% de precipitación; '
-                  'ahora −1 °C a las {time}; viernes 1 de enero despejado −6/−13 °C']]]}}
+                  'previsión de Seúl para hoy: nieve, máxima 3 °C y mínima −9 °C, 62% de precipitación; ahora −1 °C a las {time}; '
+                  'viernes 1 de enero despejado −6/−13 °C']]]}}
 
 # The day copy replaces whole fields, and only the named rows of the lists, so a
 # row that does not exist fails loudly here instead of shipping the old fact.
@@ -4131,6 +4032,7 @@ header p{margin:0;font-size:13.4px;line-height:1.5;color:var(--ink2)}
 main{padding:14px 0 26px}
 section{margin:0 0 15px}
 h2{font-size:16.5px;line-height:1.35;margin:0 0 8px;display:flex;gap:8px;align-items:baseline}
+h2 .ht{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
 h2 .n{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;
 background:var(--brand);color:#fff;font-size:11.5px;font-weight:800}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px}
@@ -4204,6 +4106,8 @@ footer .stamp{display:block;margin:0 0 6px;font-weight:800;color:#14563a}
   .row{grid-template-columns:5.9em minmax(0,1fr);font-size:12.8px}
   .list .tx,.act .tx{font-size:12.9px}
 }
+.cl-link{margin:0 0 12px;font-size:13px}
+.cl-link a{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700}
 """
 
 GA4 = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
@@ -4241,6 +4145,16 @@ def esc(s):
 def plain(s):
     """Copy carries <b> in a few places; keep it, escape only quotes."""
     return fill(s).replace('"', '&quot;')
+
+
+# 2026-12-31: one-line link to the public verified change log near the top (5 editions).
+CL_LINK = {
+    'en': ('/changelog/', "See today's and this week's changes and corrections →"),
+    'ja': ('/ja/changelog/', '本日・今週の変更・訂正の記録を見る →'),
+    'tw': ('/tw/changelog/', '看今日與本週的變更與更正紀錄 →'),
+    'cn': ('/cn/changelog/', '查看今日与本周的变更与更正记录 →'),
+    'es': ('/es/changelog/', 'Ver los cambios y correcciones de hoy y de esta semana →'),
+}
 
 
 def build_page(lang):
@@ -4310,10 +4224,12 @@ def build_page(lang):
     b.append(f'  <p>{esc(fill(p["sub"]))}</p>')
     b.append('</div></header>')
     b.append('<main class="wrap">')
+    _cl_href, _cl_text = CL_LINK[lang]
+    b.append(f'  <p class="cl-link"><a href="{_cl_href}">{esc(_cl_text)}</a></p>')
     # 2026-12-27 10:00: the capital area — cold wave lifted, heavy snow prelim tonight
     if p.get('metro_rows'):
         b.append('<section class="eac urgent">')
-        b.append(f'  <h2>🌨️ {esc(p["metro_h"])}</h2>')
+        b.append(f'  <h2>🌨️ <span class="ht">{esc(p["metro_h"])}</span></h2>')
         b.append('  <div class="card"><ul class="list aff">')
         for nm, tx in p['metro_rows']:
             b.append(f'    <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
@@ -4324,7 +4240,7 @@ def build_page(lang):
     # cancellations, above the status box in all five editions.
     if p.get('jeju_rows'):
         b.append('<section class="eac urgent">')
-        b.append(f'  <h2>❄️ {esc(p["jeju_h"])}</h2>')
+        b.append(f'  <h2>❄️ <span class="ht">{esc(p["jeju_h"])}</span></h2>')
         b.append('  <div class="card"><ul class="list aff">')
         for nm, tx in p['jeju_rows']:
             b.append(f'    <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
@@ -4334,7 +4250,7 @@ def build_page(lang):
     # 2026-12-27 13:30: live airport status — Incheon (ICN), Gimhae (PUS), Jeju (CJU)
     if p.get('airport_rows'):
         b.append('<section class="eac urgent">')
-        b.append(f'  <h2>✈️ {esc(p["airport_h"])}</h2>')
+        b.append(f'  <h2>✈️ <span class="ht">{esc(p["airport_h"])}</span></h2>')
         b.append('  <div class="card"><ul class="list aff">')
         for nm, tx in p['airport_rows']:
             b.append(f'    <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
@@ -4344,7 +4260,7 @@ def build_page(lang):
     # 2026-12-30 06:05: Seongsan Ilchul Festival weather change
     if p.get('fest_rows'):
         b.append('<section class="eac urgent">')
-        b.append(f'  <h2>🎆 {esc(p["fest_h"])}</h2>')
+        b.append(f'  <h2>🎆 <span class="ht">{esc(p["fest_h"])}</span></h2>')
         b.append('  <div class="card"><ul class="list aff">')
         for nm, tx in p['fest_rows']:
             b.append(f'    <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
@@ -4364,26 +4280,26 @@ def build_page(lang):
     # the e-Arrival Card outage, above everything else on the page (2026-12-16)
     if p.get('eac_b'):
         b.append('<section class="eac">')
-        b.append(f'  <h2>⚠️ {esc(p["eac_h"])}</h2>')
+        b.append(f'  <h2>⚠️ <span class="ht">{esc(p["eac_h"])}</span></h2>')
         b.append(f'  <div class="card"><p class="lead">{esc(p["eac_b"])}</p></div>')
         b.append('</section>')
 
     # instruction 800: New Year's Eve bell plan + KDCA Q1 2027 quarantine
     if p.get('bell_b'):
         b.append('<section class="eac">')
-        b.append(f'  <h2>🔔 {esc(p["bell_h"])}</h2>')
+        b.append(f'  <h2>🔔 <span class="ht">{esc(p["bell_h"])}</span></h2>')
         b.append(f'  <div class="card"><p class="lead">{esc(p["bell_b"])}</p></div>')
         b.append('</section>')
     if p.get('kdca_b'):
         b.append('<section class="eac">')
-        b.append(f'  <h2>🛂 {esc(p["kdca_h"])}</h2>')
+        b.append(f'  <h2>🛂 <span class="ht">{esc(p["kdca_h"])}</span></h2>')
         b.append(f'  <div class="card"><p class="lead">{esc(p["kdca_b"])}</p></div>')
         b.append('</section>')
 
     # the disruption, station by station — only the issues that carry one
     if p.get('go'):
         b.append('<section>')
-        b.append(f'  <h2>🚉 {esc(p["go_h"])}</h2>')
+        b.append(f'  <h2>🚉 <span class="ht">{esc(p["go_h"])}</span></h2>')
         b.append('  <div class="card">')
         b.append(f'    <p class="lead">{plain(p["go_lead"])}</p>')
         b.append('    <ul class="list aff">')
@@ -4395,7 +4311,7 @@ def build_page(lang):
 
     # timeline
     b.append('<section>')
-    b.append(f'  <h2><span class="n">1</span>{esc(p["tl_h"])}</h2>')
+    b.append(f'  <h2><span class="n">1</span><span class="ht">{esc(p["tl_h"])}</span></h2>')
     b.append('  <ul class="tl">')
     for d, t in p['tl']:
         b.append(f'    <li><span class="d">{esc(d)}</span><span class="t">{plain(t)}</span></li>')
@@ -4404,7 +4320,7 @@ def build_page(lang):
 
     # affected
     b.append('<section>')
-    b.append(f'  <h2><span class="n">2</span>{esc(p["aff_h"])}</h2>')
+    b.append(f'  <h2><span class="n">2</span><span class="ht">{esc(p["aff_h"])}</span></h2>')
     b.append('  <div class="card">')
     b.append(f'    <p class="lead">{plain(p["aff_lead"])}</p>')
     b.append('    <ul class="list aff">')
@@ -4416,7 +4332,7 @@ def build_page(lang):
 
     # normal
     b.append('<section>')
-    b.append(f'  <h2><span class="n">3</span>{esc(p["ok_h"])}</h2>')
+    b.append(f'  <h2><span class="n">3</span><span class="ht">{esc(p["ok_h"])}</span></h2>')
     b.append('  <div class="card">')
     b.append('    <ul class="list ok">')
     for nm, tx in p['ok']:
@@ -4427,7 +4343,7 @@ def build_page(lang):
 
     # what the city adds
     b.append('<section>')
-    b.append(f'  <h2>🏙 {esc(p["city_h"])}</h2>')
+    b.append(f'  <h2>🏙 <span class="ht">{esc(p["city_h"])}</span></h2>')
     b.append('  <div class="card">')
     b.append(f'    <p class="lead">{plain(p["city_lead"])}</p>')
     b.append('    <ul class="list ok">')
@@ -4439,14 +4355,14 @@ def build_page(lang):
 
     # weather
     b.append('<section class="wx">')
-    b.append(f'  <h2>☔ {esc(p["wx_h"])}</h2>')
+    b.append(f'  <h2>☔ <span class="ht">{esc(p["wx_h"])}</span></h2>')
     b.append(f'  <p>{plain(p["wx_b"])}</p>')
     b.append(f'  <span class="attr">{WX_ATTR}</span>')
     b.append('</section>')
 
     # actions
     b.append('<section>')
-    b.append(f'  <h2><span class="n">4</span>{esc(p["act_h"])}</h2>')
+    b.append(f'  <h2><span class="n">4</span><span class="ht">{esc(p["act_h"])}</span></h2>')
     b.append('  <ol class="act">')
     for nm, tx in p['act']:
         b.append(f'    <li><span class="nm">{esc(nm)}</span><span class="tx">{plain(tx)}</span></li>')
@@ -4455,7 +4371,7 @@ def build_page(lang):
 
     # free
     b.append('<section>')
-    b.append(f'  <h2><span class="n">5</span>{esc(p["free_h"])}</h2>')
+    b.append(f'  <h2><span class="n">5</span><span class="ht">{esc(p["free_h"])}</span></h2>')
     b.append(f'  <p class="lead">{plain(p["free_lead"])}</p>')
     b.append('  <div class="links">')
     for label, href in p['free']:
@@ -4465,7 +4381,7 @@ def build_page(lang):
 
     # check
     b.append('<section>')
-    b.append(f'  <h2>{esc(p["chk_h"])}</h2>')
+    b.append(f'  <h2><span class="ht">{esc(p["chk_h"])}</span></h2>')
     b.append('  <div class="card">')
     b.append('    <ul class="chk">')
     for label, href, tx in p['chk']:
@@ -4477,14 +4393,14 @@ def build_page(lang):
 
     # faq
     b.append('<section>')
-    b.append(f'  <h2>{esc(p["faq_h"])}</h2>')
+    b.append(f'  <h2><span class="ht">{esc(p["faq_h"])}</span></h2>')
     for q, a in p['faq']:
         b.append(f'  <details><summary>{esc(q)}</summary><p>{plain(a)}</p></details>')
     b.append('</section>')
 
     # sources
     b.append('<section>')
-    b.append(f'  <h2>{esc(p["src_h"])}</h2>')
+    b.append(f'  <h2><span class="ht">{esc(p["src_h"])}</span></h2>')
     b.append('  <ul class="src">')
     for d, name, url, tx in p['src']:
         b.append(f'    <li><span class="d">{esc(fill(d))}</span><a href="{esc(url)}" rel="noopener">{esc(name)}</a>'

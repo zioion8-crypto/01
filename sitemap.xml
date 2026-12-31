@@ -1389,4 +1389,52 @@
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://koreatravelbible.com/changelog/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/changelog/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/ja/changelog/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/changelog/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/tw/changelog/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/changelog/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/es/changelog/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/changelog/"/>
+  </url>
 </urlset>
