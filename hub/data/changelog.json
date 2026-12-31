@@ -38,6 +38,29 @@
  },
  "items": [
   {
+   "id": "2026-12-31-kma-12-71-preliminary",
+   "date": "2026-12-31",
+   "time": "16:00 KST",
+   "type": "warning",
+   "text": {
+    "en": "KMA preliminary report 12-71 (issued 16:00): a snow preliminary notice for 1 January 00:00–06:00 in Jeju City mid-mountain and Seogwipo mid-mountain (also Chungnam, Jeonbuk, Gwangju·Jeonnam and Ulleungdo·Dokdo); the snow preliminary notice for the Jeju highlands stays tonight 18:00–24:00; the snow preliminary notice for Gyeonggi (Yeoncheon, Pocheon, Gapyeong) and Gangwon (Cheorwon, Hwacheon, Inje mountain) is lifted as the chance fell. Strong-wind preliminary notices stay for tonight 18:00–24:00 (Incheon, Gyeonggi 5 cities, Jeju and others) and 1 January 00:00–06:00 (Gangwon, Gyeongbuk, Gyeongnam, Busan, Ulsan). The Jeju Airport board was re-read at 16:03 KST: 9 international flights cancelled (5 pre-cancelled Spring Airlines, 4 Juneyao) and 4 domestic cancelled.",
+    "ja": "気象庁 予備特報 第12-71号（16:00発表）：1月1日00:00〜06:00の大雪予備特報を済州市中山間・西帰浦市中山間（あわせて忠清南道・全北・光州全南・鬱陵島・独島）に発出。済州道山間の大雪予備特報は今夜18:00〜24:00から継続。京畿（連川・抱川・加平）と江原（鉄原・華川・麟蹄山間）の大雪予備特報は発表の可能性が低くなったため解除。強風予備特報は今夜18:00〜24:00（仁川・京畿5市・済州など）と1月1日00:00〜06:00（江原・慶北・慶南・釜山・蔚山）で継続。済州空港の運航ボードは16:03 KSTに再確認：国際線9便が欠航（春秋航空5便が事前欠航、吉祥航空4便）、国内線4便欠航。",
+    "tw": "氣象廳預備特報第12-71號（16:00發布）：新增1月1日00:00〜06:00濟州市中山間・西歸浦市中山間大雪預備特報（另含忠清南道・全北・光州全南・鬱陵島・獨島）；濟州島山區大雪預備特報今晚18:00〜24:00持續；京畿（漣川・抱川・加平）與江原（鐵原・華川・麟蹄山區）大雪預備特報因可能性降低而解除。強風預備特報持續於今晚18:00〜24:00（仁川・京畿5市・濟州等）與1月1日00:00〜06:00（江原・慶北・慶南・釜山・蔚山）。濟州機場運航看板於16:03 KST 再確認：國際線9班取消（春秋航空5班預先取消、吉祥航空4班）、國內線4班取消。",
+    "cn": "气象厅预备特报第12-71号（16:00发布）：新增1月1日00:00〜06:00济州市中山间・西归浦市中山间大雪预备特报（另含忠清南道・全北・光州全南・郁陵岛・独岛）；济州岛山区大雪预备特报今晚18:00〜24:00持续；京畿（涟川・抱川・加平）与江原（铁原・华川・麟蹄山区）大雪预备特报因可能性降低而解除。强风预备特报持续于今晚18:00〜24:00（仁川・京畿5市・济州等）与1月1日00:00〜06:00（江原・庆北・庆南・釜山・蔚山）。济州机场运航看板于16:03 KST 再确认：国际线9班取消（春秋航空5班预先取消、吉祥航空4班）、国内线4班取消。",
+    "es": "Boletín preliminar 12-71 de la KMA (emitido a las 16:00): aviso preliminar de nevadas para el 1 de enero 00:00–06:00 en la media montaña de Jeju-si y Seogwipo (también Chungnam, Jeonbuk, Gwangju·Jeonnam y Ulleungdo·Dokdo); el aviso preliminar de nevadas para la montaña de Jeju sigue esta noche 18:00–24:00; se levanta el de Gyeonggi (Yeoncheon, Pocheon, Gapyeong) y Gangwon (Cheorwon, Hwacheon, Inje montaña) porque bajó la probabilidad. Siguen los avisos preliminares de viento fuerte para esta noche 18:00–24:00 (Incheon, cinco ciudades de Gyeonggi, Jeju y otros) y el 1 de enero 00:00–06:00 (Gangwon, Gyeongbuk, Gyeongnam, Busan, Ulsan). El panel del aeropuerto de Jeju se releyó a las 16:03 KST: 9 vuelos internacionales cancelados (5 precancelados de Spring Airlines, 4 de Juneyao) y 4 nacionales cancelados."
+   },
+   "source": {
+    "label": {
+     "en": "KMA — preliminary report 12-71",
+     "ja": "気象庁 — 予備特報 第12-71号",
+     "tw": "氣象廳 — 預備特報第12-71號",
+     "cn": "气象厅 — 预备特报第12-71号",
+     "es": "KMA — boletín preliminar 12-71"
+    },
+    "url": "https://www.weather.go.kr/w/special-report/list.do"
+   }
+  },
+  {
    "id": "2026-12-31-kr-uschinaren-citation",
    "date": "2026-12-31",
    "time": "15:55 KST",
