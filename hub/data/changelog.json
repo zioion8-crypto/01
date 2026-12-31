@@ -38,6 +38,29 @@
  },
  "items": [
   {
+   "id": "2026-12-31-kr-uschinaren-citation",
+   "date": "2026-12-31",
+   "time": "16:00 KST",
+   "type": "new",
+   "text": {
+    "en": "The Chinese-language news outlet 韩国华人网 (kr.uschinaren.com) published an article on 31 December 2026 — 仁川机场31日预计出入境约21万人 傍晚起强风预告覆盖仁川济州 — and lists Korea Travel Bible (koreatravelbible.com/alerts/) among its sources (来源), next to LK Limo Incheon.",
+    "ja": "中国語ニュースメディア「韩国华人网」（kr.uschinaren.com）が2026年12月31日に掲載した記事「仁川机场31日预计出入境约21万人 傍晚起强风预告覆盖仁川济州」が、出典（来源）の一つに Korea Travel Bible（koreatravelbible.com/alerts/）を LK Limo Incheon と並べて挙げています。",
+    "tw": "中文新聞媒體「韩国华人网」（kr.uschinaren.com）於 2026 年 12 月 31 日刊登的報導〈仁川机场31日预计出入境约21万人 傍晚起强风预告覆盖仁川济州〉，在來源中與 LK Limo Incheon 並列列出 Korea Travel Bible（koreatravelbible.com/alerts/）。",
+    "cn": "中文新闻媒体「韩国华人网」（kr.uschinaren.com）于 2026 年 12 月 31 日刊登的报道〈仁川机场31日预计出入境约21万人 傍晚起强风预告覆盖仁川济州〉，在来源中与 LK Limo Incheon 并列列出 Korea Travel Bible（koreatravelbible.com/alerts/）。",
+    "es": "El medio informativo en chino 韩国华人网 (kr.uschinaren.com) publicó el 31 de diciembre de 2026 el artículo «仁川机场31日预计出入境约21万人 傍晚起强风预告覆盖仁川济州», que cita a Korea Travel Bible (koreatravelbible.com/alerts/) entre sus fuentes (来源), junto a LK Limo Incheon."
+   },
+   "source": {
+    "label": {
+     "en": "韩国华人网 (kr.uschinaren.com) — article, 31 Dec 2026",
+     "ja": "韩国华人网（kr.uschinaren.com）— 記事（2026年12月31日）",
+     "tw": "韩国华人网（kr.uschinaren.com）— 報導（2026-12-31）",
+     "cn": "韩国华人网（kr.uschinaren.com）— 报道（2026-12-31）",
+     "es": "韩国华人网 (kr.uschinaren.com) — artículo, 31 dic 2026"
+    },
+    "url": "https://kr.uschinaren.com/news/kr-incheon-airport-dec31-passengers-wind-20261231/"
+   }
+  },
+  {
    "id": "2026-12-31-seoulmetro-hyehwa-protest",
    "date": "2026-12-31",
    "time": "11:05 KST",
