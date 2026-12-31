@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  /* ?qa=1 — a test load (390 px checks, screenshots) must not land in GA4 */
+  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fcfaf7">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Stay one-page: today's open places, alerts, print card</title>
+<meta name="description" content="Enter a stay name and area: a free page with today's open places nearby, live alerts, maps, a check-in message in EN, ZH and JA, and an A4 print card.">
+<link rel="canonical" href="https://koreatravelbible.com/stay/">
+<meta property="og:title" content="Stay one-page: today's open places, alerts, print card">
+<meta property="og:description" content="Type your stay name and area and get a free one-page guide: today's open places nearby, live alerts, maps, a check-in message for guests and an A4 welcome card to print.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://koreatravelbible.com/stay/">
+<meta property="og:site_name" content="Korea Travel Bible">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Stay one-page: today's open places, alerts, print card">
+<meta name="twitter:description" content="Type your stay name and area and get a free one-page guide: today's open places nearby, live alerts, maps, a check-in message for guests and an A4 welcome card to print.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Stay one-page generator — Korea Travel Bible","url":"https://koreatravelbible.com/stay/","description":"Enter a stay name and area: a free page with today's open places nearby, live alerts, maps, a check-in message in EN, ZH and JA, and an A4 print card.","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","inLanguage":["en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-31","publisher":{"@type":"Organization","name":"Korea Travel Bible"},"featureList":["One-page stay guide from a stay name and an area (?h=&area= in the link only)","Today's open places nearby from the daily check — 105 of the 109 places checked daily, 4 weekly","Live alerts from today-alerts.json with the checked time","Google Maps and Naver Map searches for a convenience store and pharmacy","One-tap check-in message in English, Simplified Chinese and Japanese","A4 welcome card to print: Wi-Fi blanks, QR space and the live link (no cost, no account)"]}</script>
+<style>
+:root{--ink:#2b2620;--ink2:#5c5348;--ink3:#83786a;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167;--sage:#f2f7f3;--action:#f0643c;--warn:#8c3f18;--warnbg:#fff4ec;--red:#9b2c20;--redbg:#fdeeea;--amber:#7a5400;--amberbg:#fff6d9;--grey:#5c5348;--greybg:#f1ede6;--ok:#2f5744;--okbg:#eaf1ec;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:620px;margin:0 auto;padding:0 14px}
+.top{padding:10px 0 2px;font-size:12.5px}
+.top a{color:var(--brand);text-decoration:none;font-weight:700}
+header{background:linear-gradient(168deg,#fdf9f3 0%,#faf1e5 58%,#f6e9d8 100%);border-bottom:1px solid #f0e4d3;padding:16px 0 15px;margin-top:8px}
+.brandrow{display:flex;align-items:center;gap:9px;margin:0 0 10px}
+.brandrow a{display:block;line-height:0}
+.brandrow img{display:block;border-radius:9px}
+.kicker{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a9512c;font-weight:800;margin:0}
+h1{font-size:22px;line-height:1.28;margin:5px 0 6px;letter-spacing:-.01em}
+header p.lede{margin:0;font-size:13.5px;color:var(--ink2);max-width:38em}
+main{padding:14px 0 26px}
+h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:0 0 14px}
+.box-warn{border:2px solid var(--action);background:#fff7f2}
+.box-ok{border:2px solid #9cc2ab;background:var(--sage)}
+.box-err{border:2px solid #e2b4a6;background:var(--redbg)}
+.hint{margin:4px 0 0;font-size:13px;line-height:1.5;color:var(--ink2)}
+.stamp{margin:0;font-size:12px;color:var(--ink3);font-weight:700}
+.fld-l{display:block;font-size:13px;font-weight:800;color:var(--ink);margin:10px 0 5px}
+.fld{display:block;width:100%;max-width:100%;min-height:48px;padding:10px 12px;border-radius:12px;border:1.5px solid #e6d3c6;background:#fffdfb;color:var(--ink);font-family:inherit;font-weight:700;font-size:16px;line-height:1.25}
+.fld:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.go,.shareb,.printbtn,.msgbtn{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;border:0;border-radius:14px;font-family:inherit;font-weight:800;font-size:15px;line-height:1.2;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.go{margin-top:14px;background:var(--brand);color:#fff;box-shadow:0 2px 8px rgba(63,107,85,.18)}
+.go:active,.shareb:active{background:#35604b}
+.err{margin:10px 0 0;padding:8px 10px;border-radius:10px;background:var(--amberbg);border:1px solid #ead595;color:var(--amber);font-size:12.5px;font-weight:700}
+.samples{display:grid;gap:9px;margin:10px 0 0}
+.samples a{display:block;padding:12px 13px;border:1px solid #dfd2bf;border-radius:13px;background:#fffdfa;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;line-height:1.35;-webkit-tap-highlight-color:transparent}
+.samples a:active{background:#fbf1e3}
+.samples small{display:block;margin-top:3px;font-size:12px;font-weight:600;color:var(--ink2)}
+.tagn{display:inline-block;margin-right:5px;font-size:11px;font-weight:800;color:#a9512c;letter-spacing:.03em;text-transform:uppercase}
+.areagrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 0}
+.areagrid a{display:block;padding:10px 11px;border:1px solid #dfd2bf;border-radius:12px;background:#fffdfa;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.3;font-weight:800;-webkit-tap-highlight-color:transparent}
+.areagrid a:active{background:#fbf1e3}
+.areagrid small{display:block;margin-top:3px;font-size:11.5px;font-weight:600;color:var(--ink2)}
+.how{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--ink2)}
+.how li{margin:3px 0}
+.how code{font-family:var(--mono);font-size:11.5px;background:#f6f1e8;border-radius:5px;padding:1px 4px}
+.how a,.fine a,.errp a,.errlinks a{color:var(--brand);font-weight:700}
+.stayname{font-size:23px;line-height:1.22;margin:2px 0 4px;letter-spacing:-.01em}
+.acts{margin:10px 0 0}
+.shareb{min-height:48px;background:var(--brand);color:#fff;box-shadow:0 2px 8px rgba(63,107,85,.18)}
+.copynote{margin:8px 0 0;font-size:12.5px;font-weight:700;color:var(--ok);text-align:center}
+.copynote.bad{color:var(--warn)}
+.urld{margin:8px 0 0}
+.urld summary,.msgprev summary{font-size:11.5px;font-weight:700;color:var(--ink3);cursor:pointer;padding:2px 0}
+.urld input{display:block;width:100%;margin:5px 0 0;font-family:var(--mono);font-size:11.5px;color:var(--ink2);background:#fff;border:1px solid #e6dbc9;border-radius:9px;padding:8px 9px;min-height:38px}
+.sum-line{margin:8px 0 0;font-size:13px;color:var(--ink2)}
+.lag{margin:8px 0 0;padding:7px 9px;border-radius:9px;background:var(--amberbg);border:1px solid #ead595;color:var(--amber);font-size:12.5px;font-weight:700}
+.weather{margin:8px 0 0;font-size:12.5px;line-height:1.45;color:var(--ink2)}
+.badge{display:inline-block;flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.02em;border-radius:999px;padding:2px 8px;line-height:1.5;white-space:nowrap;margin-top:2px}
+.b-closed{color:var(--red);background:var(--redbg);border:1px solid #f0c2b8}
+.b-notice{color:var(--amber);background:var(--amberbg);border:1px solid #ead595}
+.b-open{color:var(--ok);background:var(--okbg);border:1px solid #cfe0d6}
+.b-unknown{color:var(--grey);background:var(--greybg);border:1px solid #ddd6ca}
+.spots{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.spot{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px;box-shadow:0 1px 1px rgba(35,30,24,.03)}
+.spot-h{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap}
+.spot h3{margin:0;font-size:15px;line-height:1.32;letter-spacing:-.005em;flex:1 1 200px;min-width:0}
+.spot .cat{margin:2px 0 0;font-size:12px;color:var(--ink3);font-weight:700}
+.spot .hrs,.spot .det{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:var(--ink2)}
+.spot .lk{margin:6px 0 0;font-size:12px;font-weight:700}
+.spot .lk a{color:var(--brand);text-decoration:none;margin-right:10px}
+.tomorrow{margin:10px 0 0;padding:8px 10px;border-radius:10px;background:#f7f4ee;border:1px dashed #d9cdb9;font-size:12.5px;line-height:1.45;color:var(--ink2)}
+.fine{margin:12px 0 0;font-size:12px;line-height:1.5;color:var(--ink3)}
+.fine a{color:var(--brand);font-weight:700}
+.ok-line{margin:8px 0 0;font-size:14.5px;line-height:1.5;font-weight:700;color:var(--ok)}
+.alertlist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.alertlist li{padding:9px 10px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.alertlist .abrief{margin:0;font-size:13.5px;line-height:1.45}
+.alertlist .awhen{margin:4px 0 0;font-size:12px;line-height:1.45;color:var(--ink3)}
+.alertlist a{color:var(--brand);font-weight:700;text-decoration:none}
+.quickgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 0}
+.qbtn{display:block;padding:10px 11px;border:1px solid #cfe0d6;border-radius:12px;background:var(--sage);text-decoration:none;color:var(--ink);font-size:13px;font-weight:800;line-height:1.3;-webkit-tap-highlight-color:transparent}
+.qbtn b{display:block;margin-top:3px;font-size:11.5px;font-weight:700;color:var(--brand)}
+.msgs{display:grid;gap:8px;margin:10px 0 0}
+.msgbtn{min-height:46px;border:1px solid #cfe0d6;border-radius:12px;background:#fff;color:var(--brand);font-size:14px}
+.msgbtn:active{background:var(--sage)}
+.msgprev{margin:8px 0 0}
+.msgprev pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.5;color:var(--ink2);background:#fffdf9;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0 0;font-family:inherit}
+.printbtn{margin-top:12px;background:var(--action);color:#fff;box-shadow:0 2px 8px rgba(240,100,60,.18)}
+.printbtn:active{background:#d9532f}
+.printcard{margin:0 0 14px;padding:16px;border:1.5px dashed #b9a98f;border-radius:14px;background:#fff;color:#1f1a15}
+.pchead{margin:14px 0 6px;font-size:13px;font-weight:800;color:var(--ink2)}
+.pc-brand{margin:0;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#a9512c}
+.pc-k{margin:8px 0 0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#8a7a66}
+.pc-stay{margin:1px 0 2px;font-size:26px;line-height:1.15;letter-spacing:-.02em}
+.pc-area{margin:0;font-size:12.5px;color:#5c5348;font-weight:700}
+.pc-cols{display:flex;gap:14px;align-items:flex-start;margin-top:14px}
+.pc-left{flex:1;min-width:0}
+.pc-l{display:flex;align-items:baseline;gap:8px;margin:0 0 11px;font-size:12.5px;font-weight:800;color:#2b2620}
+.pc-l span{flex:0 0 96px;font-size:11.5px;letter-spacing:.02em;color:#5c5348}
+.pc-l .blank{flex:1;border-bottom:1.5px solid #b9a98f;height:18px}
+.pc-qr{flex:0 0 92px;width:92px;height:92px}
+.qrbox{display:flex;flex-direction:column;align-items:center;justify-content:center;width:92px;height:92px;border:1.5px dashed #b9a98f;border-radius:8px;background:#faf7f1;text-align:center}
+.qrbox b{font-size:22px;line-height:1;color:#b9a98f;letter-spacing:.05em}
+.qrbox small{display:block;font-size:8px;line-height:1.25;color:#8a7a66;padding:0 5px;margin-top:4px}
+.pc-live{margin-top:12px;padding-top:10px;border-top:1.5px solid #e0d5c3}
+.pc-liveh{margin:0 0 2px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#a9512c}
+.pc-url{margin:0;font-size:14px;font-weight:800;line-height:1.3;overflow-wrap:anywhere}
+.pc-check{margin:2px 0 0;font-size:11.5px;color:#5c5348;font-weight:700}
+.pc-near{margin:8px 0 0;font-size:12px;line-height:1.4;color:#2b2620}
+.pc-foot{margin:10px 0 0;font-size:10.5px;color:#8a7a66}
+.loading{margin:14px 0;font-size:14px;color:var(--ink2);text-align:center}
+.foot{padding:0 14px 26px;font-size:11.5px;line-height:1.55;color:var(--ink3)}
+.foot a{color:var(--brand);font-weight:700;text-decoration:none}
+.ktb-sr{--ktb-sr-c:#2a8a66;display:flex;align-items:center;gap:11px;margin:0 0 12px;padding:9px 13px 9px 10px;border:1px solid #cfe7d9;border-radius:14px;background:#f4faf6;color:#2b2620;max-width:100%}
+.ktb-sr-ph{position:relative;display:block;flex:0 0 56px;width:56px;height:56px}
+.ktb-sr-img{display:block;width:56px;height:56px;border-radius:50%;object-fit:cover;border:2.5px solid var(--ktb-sr-c);box-sizing:border-box;background:#fff}
+.ktb-sr-dot{position:absolute;right:-2px;bottom:-2px;display:flex;align-items:center;justify-content:center;width:21px;height:21px;border-radius:50%;background:var(--ktb-sr-c);border:2px solid #fff;box-sizing:border-box;color:#fff;font-size:12px;font-weight:900;line-height:1;padding-bottom:1px}
+.ktb-sr-txt{display:flex;flex-direction:column;min-width:0;gap:1px}
+.ktb-sr-main{font-size:14.5px;font-weight:800;line-height:1.3}
+.ktb-sr-sub{font-size:12px;line-height:1.4;color:#5c5348;overflow-wrap:anywhere}
+.ktb-sr-when{white-space:nowrap}
+.ktb-sr-ai{font-size:10px;line-height:1.3;color:#8a8175}
+.ktb-sr--checked{--ktb-sr-c:#2a8a66;border-color:#cfe7d9;background:#f4faf6}
+.ktb-sr--alert{--ktb-sr-c:#c2701f;border-color:#f2d3ba;background:#fef6ee}
+.ktb-sr--corrected{--ktb-sr-c:#356a9e;border-color:#cddced;background:#f3f8fd}
+.ktb-sr--unknown{--ktb-sr-c:#8d867b;border-color:#c9c3b8;border-style:dashed;background:#f6f4f0}
+.ktb-sr--unknown .ktb-sr-img{filter:grayscale(.85) opacity(.75);border-color:#a9a196;border-style:dashed}
+@media (prefers-color-scheme:dark){
+.ktb-sr{background:#16231d;border-color:#264a3a;color:#f1ece4}
+.ktb-sr-sub{color:#bdb5a8}.ktb-sr-ai{color:#938b7f}
+.ktb-sr--checked{background:#16231d;border-color:#264a3a;--ktb-sr-c:#59c795}
+.ktb-sr--alert{background:#241b14;border-color:#54371f;--ktb-sr-c:#f0a05a}
+.ktb-sr--corrected{background:#151e2a;border-color:#2a415a;--ktb-sr-c:#82b3e3}
+.ktb-sr--unknown{background:#1d1c1a;border-color:#3a3833;--ktb-sr-c:#a9a196}
+.ktb-sr--unknown .ktb-sr-img{border-color:#6f6a62}
+}
+@media (prefers-reduced-motion:no-preference){
+.ktb-sr-ph{animation:ktb-sr-in .24s ease-out}
+@keyframes ktb-sr-in{from{transform:scale(1.18);opacity:0}to{transform:scale(1);opacity:1}}
+}
+@media (max-width:359px){
+.ktb-sr-ph{flex-basis:48px;width:48px;height:48px}
+.ktb-sr-img{width:48px;height:48px}
+}
+@media (max-width:359px){
+.pc-cols{flex-wrap:wrap}
+.pc-qr{flex-basis:auto}
+.areagrid,.quickgrid{grid-template-columns:1fr}
+}
+@media print{
+  @page{size:A4 portrait;margin:12mm}
+  body{background:#fff}
+  .top,header,footer,.foot,#stateLoading,#stateIntro,#stateError,#stateStay>:not(#printCard){display:none!important}
+  main{padding:0}
+  .wrap{max-width:none;padding:0}
+  #printCard{display:block!important;margin:0;padding:18px 20px;border:2px solid #1f1a15;border-radius:0;page-break-inside:avoid}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap top"><a href="/">Korea Travel Bible</a> › Stay one-page</div>
+<header>
+  <div class="wrap">
+    <div class="brandrow">
+      <a href="/" aria-label="Korea Travel Bible"><img src="/assets/seori-logo.png" alt="" width="42" height="42" decoding="async"></a>
+      <div class="kicker">Korea Travel Bible · stay one-page · EN pilot</div>
+    </div>
+    <div class="ktb-sr ktb-sr--alert" role="img" aria-label="Seori checked — alerts active today. 13 active notices · Checked 2026-12-31 09:40 KST. Stylized AI-assisted mascot badge."><span class="ktb-sr-ph"><img class="ktb-sr-img" src="/assets/seori-badge.webp" width="56" height="56" alt="Seori mascot" decoding="async"><span class="ktb-sr-dot" aria-hidden="true">!</span></span><span class="ktb-sr-txt"><strong class="ktb-sr-main">Seori checked — alerts active today.</strong><span class="ktb-sr-sub"><span>13 active notices</span> <span class="ktb-sr-when">· Checked 2026-12-31 09:40 KST</span></span><span class="ktb-sr-ai">AI-assisted mascot</span></span></div>
+    <h1>One page for your guests: what is open near your stay today</h1>
+    <p class="lede">Type a stay name and an area. The page shows today's open places nearby, live alerts, maps for the nearest convenience store and pharmacy, a one-tap check-in message in English, Chinese and Japanese, and an A4 welcome card to print.</p>
+  </div>
+</header>
+<main class="wrap">
+
+  <p class="loading" id="stateLoading" hidden>Loading today's check…</p>
+
+  <!-- no area yet: the generator + two pilot cards + six areas + how it works -->
+  <section id="stateIntro" hidden>
+    <div class="box">
+      <h2>Make your stay page</h2>
+      <p class="hint">Free, no sign-up. Nothing you type is stored — the stay name and the area live only in the link.</p>
+      <form id="makerForm" novalidate>
+        <label class="fld-l" for="stayName">Stay name</label>
+        <input class="fld" id="stayName" name="h" type="text" maxlength="60" placeholder="e.g. Hongdae Stay No.1" autocomplete="off">
+        <label class="fld-l" for="areaSel">Area or nearest station</label>
+        <select class="fld" id="areaSel">
+          <option value="hongdae">Hongdae &amp; Mapo — Hongik Univ. Station (Line 2 · AREX · Gyeongui–Jungang)</option>
+          <option value="myeongdong">Myeongdong &amp; Namdaemun — Myeongdong Station (Line 4)</option>
+          <option value="euljiro">Euljiro — Euljiro 3-ga Station (Line 2 · Line 3)</option>
+          <option value="seongsu">Seongsu — Seongsu Station (Line 2)</option>
+          <option value="haeundae">Haeundae &amp; Suyeong — Haeundae Station (Busan Line 2)</option>
+          <option value="jeju">Jeju City — Jeju City Hall / Jeju International Airport</option>
+        </select>
+        <button class="go" type="submit" id="makeBtn">Make my one-page</button>
+      </form>
+      <p class="err" id="introBad" hidden>This pilot covers six areas only. Pick one of the six areas below.</p>
+    </div>
+
+    <div class="box">
+      <h2>Pilot cards — Hongdae No.1 and Myeongdong No.1</h2>
+      <p class="hint">Two finished cards from the pilot. Open one to see exactly what a guest sees.</p>
+      <div class="samples">
+        <a href="/stay/?h=Hongdae%20Stay%20No.1&amp;area=hongdae"><span class="tagn">Hongdae No.1</span>Hongdae Stay No.1<small>Hongdae &amp; Mapo · 8 places · Hongik Univ. Station</small></a>
+        <a href="/stay/?h=Myeongdong%20Stay%20No.1&amp;area=myeongdong"><span class="tagn">Myeongdong No.1</span>Myeongdong Stay No.1<small>Myeongdong &amp; Namdaemun · 4 places · Myeongdong Station</small></a>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Six pilot areas</h2>
+      <p class="hint">Open a card straight away, or pick an area above and add your stay name.</p>
+      <div class="areagrid">
+        <a href="/stay/?area=hongdae"><b>Hongdae &amp; Mapo</b><small>Hongik Univ. Station · 8 places</small></a>
+        <a href="/stay/?area=myeongdong"><b>Myeongdong &amp; Namdaemun</b><small>Myeongdong Station · 4 places</small></a>
+        <a href="/stay/?area=euljiro"><b>Euljiro</b><small>Euljiro 3-ga Station · 8 places</small></a>
+        <a href="/stay/?area=seongsu"><b>Seongsu</b><small>Seongsu Station · 10 places</small></a>
+        <a href="/stay/?area=haeundae"><b>Haeundae &amp; Suyeong</b><small>Haeundae Station · 4 places</small></a>
+        <a href="/stay/?area=jeju"><b>Jeju City</b><small>Jeju City Hall / Jeju International Airport · 8 places</small></a>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>How it works</h2>
+      <ol class="how">
+        <li>Type a stay name and pick the area or nearest station. The page is made at once: the name and area travel in the link (<code>?h=&amp;area=</code>) — no account, no database, no cost.</li>
+        <li>It reads the same morning check as <a href="/open-today/">Open today</a> and <a href="/en/alerts/">Travel alerts</a>: nearby places open today, any notice, the weekly-checked ones, today's live notices, and map searches for a convenience store and pharmacy.</li>
+        <li>Hosts can copy a one-line check-in message in English, Simplified Chinese or Japanese, and print an A4 welcome card with Wi-Fi blanks, a QR space and the live link.</li>
+      </ol>
+      <p class="fine">Pilot: English only, six areas — Hongdae, Myeongdong, Euljiro, Seongsu, Haeundae and Jeju City. Also on Korea Travel Bible: <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a></p>
+    </div>
+  </section>
+
+  <!-- the daily files could not be loaded -->
+  <section id="stateError" hidden>
+    <div class="box box-err">
+      <h2>Today's check could not load</h2>
+      <p class="hint errp">This page reads the daily check files when it opens. The network blocked them just now — open the live pages instead, or try this link again in a minute:</p>
+      <p class="errlinks"><a href="/open-today/">Open today &amp; tomorrow — 109 places ↗</a><br><a href="/en/alerts/">Today's alerts and changes ↗</a></p>
+    </div>
+  </section>
+
+  <!-- the generated stay page -->
+  <section id="stateStay" hidden>
+    <div class="box" id="stayHead">
+      <p class="kicker">Stay one-page</p>
+      <h2 class="stayname" id="stayTitle"></h2>
+      <p class="stamp" id="stayArea"></p>
+      <p class="stamp" id="stayDate"></p>
+      <div class="acts">
+        <button type="button" class="shareb" id="copyLinkBtn"><span aria-hidden="true">📋</span><span>Copy this page's link</span></button>
+        <p class="copynote" id="copyNote" hidden aria-live="polite"></p>
+        <details class="urld"><summary>Or copy this link:</summary><input type="text" id="urlBox" readonly aria-label="This stay page's link"></details>
+      </div>
+    </div>
+
+    <div class="box" id="todayBox">
+      <h2>Open near you today</h2>
+      <p class="stamp" id="todayStamp"></p>
+      <p class="sum-line" id="todaySum"></p>
+      <p class="lag" id="todayLag" hidden></p>
+      <p class="weather" id="weatherLine" hidden></p>
+      <ul class="spots" id="spotList"></ul>
+      <p class="tomorrow" id="tomorrowLine" hidden></p>
+      <p class="fine" id="moreLinks"></p>
+    </div>
+
+    <div class="box" id="alertBox">
+      <h2>Alerts today</h2>
+      <p class="stamp" id="alertStamp"></p>
+      <ul class="alertlist" id="alertList"></ul>
+      <p class="fine"><a id="alertAll" href="/en/alerts/">All today's alerts and sources ↗</a></p>
+    </div>
+
+    <div class="box" id="quickBox">
+      <h2>Around your stay</h2>
+      <p class="hint" id="quickHint"></p>
+      <div class="quickgrid" id="quickGrid"></div>
+      <p class="fine" id="quickFine"></p>
+    </div>
+
+    <div class="box" id="hostBox">
+      <h2>For the host</h2>
+      <p class="hint">One-tap check-in messages — your stay name and this page's live link are already inside.</p>
+      <div class="msgs">
+        <button type="button" class="msgbtn" data-lang="en">Copy English message</button>
+        <button type="button" class="msgbtn" data-lang="zh">复制中文消息</button>
+        <button type="button" class="msgbtn" data-lang="ja">日本語メッセージをコピー</button>
+      </div>
+      <p class="copynote" id="msgNote" hidden aria-live="polite"></p>
+      <details class="msgprev"><summary>Preview the check-in messages</summary><pre id="msgPreview"></pre></details>
+      <button type="button" class="printbtn" id="printBtn"><span aria-hidden="true">🖨</span><span>Print the A4 welcome card</span></button>
+      <p class="fine">In the print dialog choose A4 and turn “headers and footers” off.</p>
+    </div>
+
+    <p class="pchead" id="pcHead">A4 welcome card — print preview</p>
+    <div class="printcard" id="printCard">
+      <p class="pc-brand">Korea Travel Bible · stay one-page</p>
+      <p class="pc-k">Welcome</p>
+      <h2 class="pc-stay" id="pcStay"></h2>
+      <p class="pc-area" id="pcArea"></p>
+      <div class="pc-cols">
+        <div class="pc-left">
+          <p class="pc-l"><span>Wi-Fi name</span><i class="blank"></i></p>
+          <p class="pc-l"><span>Wi-Fi password</span><i class="blank"></i></p>
+          <p class="pc-l"><span>Check-out</span><i class="blank"></i></p>
+          <p class="pc-l"><span>Host contact</span><i class="blank"></i></p>
+        </div>
+        <div class="pc-qr"><div class="qrbox"><b>QR</b><small>place your stay-page QR here</small></div></div>
+      </div>
+      <div class="pc-live">
+        <p class="pc-liveh">Live today — open places, alerts and maps</p>
+        <p class="pc-url" id="pcUrl"></p>
+        <p class="pc-check" id="pcChecked"></p>
+      </div>
+      <p class="pc-near" id="pcNear"></p>
+      <p class="pc-foot">Free, no account · checked every morning by Korea Travel Bible</p>
+    </div>
+
+    <p class="fine"><a href="/stay/">Make another stay page ↻</a> · <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a></p>
+  </section>
+</main>
+<footer class="wrap foot">
+  <p>Korea Travel Bible — free, no account. This page reads the same public daily files as <a href="/open-today/">Open today</a> and <a href="/en/alerts/">Travel alerts</a>: spots.json, spot-status.json, spot-closures.json and today-alerts.json. 105 of the 109 places are checked daily; 4 street-level anchors weekly. Nothing you type is stored — the stay name and area stay in the link.</p>
+</footer>
+
+<script defer src="/assets/ktb-analytics.js?v=20261231a"></script>
+<script>
+(function () {
+  'use strict';
+  var DATA = '/hub/data/';
+  var HREF_ALERTS = '/en/alerts/';
+  var WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var CAT = { food: 'Eat & Drink', cafe: 'Cafe', beauty: 'Beauty', transit: 'Transit', culture: 'Sights & culture', kpop: 'K-pop', market: 'Market', indoor: 'Rain-proof indoors' };
+  var AREAS = {"hongdae":{"key":"hongdae","name":"Hongdae & Mapo","short":"Hongdae","city":"Seoul","group":"Hongdae & Mapo","station":"Hongik Univ. Station (Line 2 \u00b7 AREX \u00b7 Gyeongui\u2013Jungang)","anchorEn":"Hongik Univ. Station, Seoul","defaultStay":"My Hongdae stay","count":8,"near":"/near/seoul/hongdae-mapo/","night":"/near/seoul/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Hongik%20Univ.%20Station%2C%20Seoul","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Hongik%20Univ.%20Station%2C%20Seoul","naverStore":"https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%ED%99%8D%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"myeongdong":{"key":"myeongdong","name":"Myeongdong & Namdaemun","short":"Myeongdong","city":"Seoul","group":"Myeongdong & Namdaemun","station":"Myeongdong Station (Line 4)","anchorEn":"Myeongdong Station, Seoul","defaultStay":"My Myeongdong stay","count":4,"near":"/near/seoul/myeongdong-namdaemun/","night":"/near/seoul/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Myeongdong%20Station%2C%20Seoul","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Myeongdong%20Station%2C%20Seoul","naverStore":"https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%EB%AA%85%EB%8F%99%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"euljiro":{"key":"euljiro","name":"Euljiro","short":"Euljiro","city":"Seoul","group":"Euljiro","station":"Euljiro 3-ga Station (Line 2 \u00b7 Line 3)","anchorEn":"Euljiro 3-ga Station, Seoul","defaultStay":"My Euljiro stay","count":8,"near":"/near/seoul/euljiro/","night":"/near/seoul/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Euljiro%203-ga%20Station%2C%20Seoul","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Euljiro%203-ga%20Station%2C%20Seoul","naverStore":"https://map.naver.com/p/search/%EC%9D%84%EC%A7%80%EB%A1%9C3%EA%B0%80%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%EC%9D%84%EC%A7%80%EB%A1%9C3%EA%B0%80%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"seongsu":{"key":"seongsu","name":"Seongsu","short":"Seongsu","city":"Seoul","group":"Seongsu","station":"Seongsu Station (Line 2)","anchorEn":"Seongsu Station, Seoul","defaultStay":"My Seongsu stay","count":10,"near":"/near/seoul/seongsu/","night":"/near/seoul/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Seongsu%20Station%2C%20Seoul","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Seongsu%20Station%2C%20Seoul","naverStore":"https://map.naver.com/p/search/%EC%84%B1%EC%88%98%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%EC%84%B1%EC%88%98%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"haeundae":{"key":"haeundae","name":"Haeundae & Suyeong","short":"Haeundae","city":"Busan","group":"Haeundae & Suyeong","station":"Haeundae Station (Busan Line 2)","anchorEn":"Haeundae Station, Busan","defaultStay":"My Haeundae stay","count":4,"near":"/near/busan/haeundae-suyeong/","night":"/near/busan/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Haeundae%20Station%2C%20Busan","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Haeundae%20Station%2C%20Busan","naverStore":"https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EC%97%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%ED%95%B4%EC%9A%B4%EB%8C%80%EC%97%AD%20%EC%95%BD%EA%B5%AD"},"jeju":{"key":"jeju","name":"Jeju City","short":"Jeju City","city":"Jeju","group":"Jeju City","station":"Jeju City Hall / Jeju International Airport","anchorEn":"Jeju City Hall, Jeju","defaultStay":"My Jeju City stay","count":8,"near":"/near/jeju/jeju-city/","night":"/near/jeju/night/","googleStore":"https://www.google.com/maps/search/?api=1&query=convenience%20store%20near%20Jeju%20City%20Hall%2C%20Jeju","googlePharm":"https://www.google.com/maps/search/?api=1&query=pharmacy%20near%20Jeju%20City%20Hall%2C%20Jeju","naverStore":"https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%8B%9C%EC%B2%AD%20%ED%8E%B8%EC%9D%98%EC%A0%90","naverPharm":"https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%8B%9C%EC%B2%AD%20%EC%95%BD%EA%B5%AD"}};
+
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function clean(s, n) {
+    return String(s == null ? '' : s).replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n);
+  }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function parseYmd(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+    return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+  }
+  function ymd(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function shiftDay(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  function nthOfMonth(d) { return Math.floor((d.getDate() - 1) / 7) + 1; }
+  function kstToday() {
+    try {
+      var p = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' })
+        .formatToParts(new Date()).reduce(function (o, x) { o[x.type] = x.value; return o; }, {});
+      return p.year + '-' + p.month + '-' + p.day;
+    } catch (e) { return ymd(new Date()); }
+  }
+  function fmtLong(ds) {
+    var d = parseYmd(ds); if (!d) return ds;
+    try { return new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }).format(d); }
+    catch (e) { return ds; }
+  }
+  function fmtShort(ds) {
+    var d = parseYmd(ds); if (!d) return ds || '';
+    try { return new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }).format(d); }
+    catch (e) { return ds; }
+  }
+  function stampText(checkedAt, dataDate) {
+    var m = /^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})/.exec(checkedAt || '');
+    if (m) return m[1] + ' ' + m[2] + ' KST';
+    return (dataDate || '') + ' KST';
+  }
+  function firstSentence(txt, max) {
+    txt = String(txt || '').replace(/\s+/g, ' ').trim();
+    if (!txt) return '';
+    var m = txt.match(/^.*?[.!?](\s|$)/);
+    var s = m ? m[0].trim() : txt;
+    if (s.length > max) s = s.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
+    return s;
+  }
+  function clip(txt, max) {
+    var t = String(txt || '').replace(/\s+/g, ' ').trim();
+    if (t.length <= max) return t;
+    var cut = t.slice(0, max - 1);
+    var sp = cut.lastIndexOf(' ');
+    if (sp > max * 0.6) cut = cut.slice(0, sp);
+    return cut.replace(/[\s,.;:]+$/, '') + '…';
+  }
+
+  /* ---- closing-day rules (same file and rule as /hub/nearby/ and /route/) ---- */
+  var CLOS = null;
+  function holidayOf(ds) {
+    var a = (CLOS && CLOS.holidays) || [];
+    for (var i = 0; i < a.length; i++) if (a[i].date === ds) return a[i];
+    return null;
+  }
+  function holMatch(list, h) {
+    if (!list || !h) return false;
+    for (var i = 0; i < list.length; i++) {
+      var k = list[i];
+      if (k === 'ph') return true;
+      if (k === 'lunar' && h.kind.indexOf('lunar') === 0) return true;
+      if (k === h.kind) return true;
+    }
+    return false;
+  }
+  function spotClos(no) { return (CLOS && CLOS.spots && CLOS.spots[String(no)]) || null; }
+  function shiftedTo(c, d) {
+    if (!c.w) return false;
+    for (var k = 1; k <= 6; k++) {
+      var h = shiftDay(d, -k);
+      if (!holidayOf(ymd(h))) continue;
+      if (c.w.indexOf(h.getDay()) === -1) continue;
+      if (c.nth && c.nth.indexOf(nthOfMonth(h)) === -1) continue;
+      var all = true;
+      for (var j = 1; j < k; j++) { if (!holidayOf(ymd(shiftDay(d, -j)))) { all = false; break; } }
+      return all;
+    }
+    return false;
+  }
+  function closureOf(no, ds) {
+    var c = spotClos(no); if (!c) return null;
+    var d = parseYmd(ds); if (!d) return null;
+    var wd = d.getDay(), h = holidayOf(ds);
+    if (h && holMatch(c.hol, h)) return { k: 'hol', h: h };
+    if (c.w && c.w.indexOf(wd) !== -1 && (!c.nth || c.nth.indexOf(nthOfMonth(d)) !== -1)) {
+      if (c.shift && h) return null;
+      return { k: 'wk', wd: wd };
+    }
+    if (c.shift && !h && shiftedTo(c, d)) return { k: 'wk', wd: wd, moved: true };
+    return null;
+  }
+  function holNameByKind(kind) {
+    var a = (CLOS && CLOS.holidays) || [];
+    for (var i = 0; i < a.length; i++) if (a[i].kind === kind) return (a[i].n && a[i].n.en) || kind;
+    return kind;
+  }
+  function noticeActive(n, ds) {
+    if (!n) return false;
+    var f = n.from, t = n.to;
+    if (f && ds < f) return false;
+    if (t && ds > t) return false;
+    return !!(f || t);
+  }
+  function reasonText(r) {
+    if (!r) return '';
+    if (r === 'hours_change') return 'Hours changed';
+    if (r === 'notice') return 'Has a notice';
+    if (r.indexOf('holiday_') === 0) return 'Public holiday: ' + holNameByKind(r.slice(8));
+    if (r.indexOf('regular_') === 0) {
+      var w = r.slice(8);
+      if (/_shift$/.test(w)) return 'Regular closing day moved by a public holiday (' + w.replace('_shift', '') + ')';
+      return 'Regular closing day (' + w + ')';
+    }
+    return '';
+  }
+  function alertForSpot(no, target, alerts) {
+    for (var i = 0; i < alerts.length; i++) {
+      var a = alerts[i];
+      if (a.spotNo !== no) continue;
+      if (a.from && target < a.from) continue;
+      if (a.to && target > a.to) continue;
+      return a;
+    }
+    return null;
+  }
+
+  /* ---- URL parameters: ?h= (stay name) and ?area= (pilot area key) ---- */
+  var qs = new URLSearchParams(location.search);
+  var RAW_H = clean(qs.get('h'), 60);
+  var RAW_AREA = clean(qs.get('area'), 40).toLowerCase();
+  var AREA_ALIAS = {
+    'hongik univ': 'hongdae', 'hongik univ station': 'hongdae', 'hongik univ. station': 'hongdae',
+    'hongik univ. station, seoul': 'hongdae', 'hongik university': 'hongdae', 'hongik univ. station (line 2 · arex · gyeongui–jungang)': 'hongdae',
+    'hongdae station': 'hongdae', 'mapo': 'hongdae', 'yeonnam': 'hongdae', 'mangwon': 'hongdae',
+    'myeongdong station': 'myeongdong', 'myeong-dong': 'myeongdong', 'namdaemun': 'myeongdong', 'namdaemun market': 'myeongdong',
+    'euljiro 1-ga': 'euljiro', 'euljiro 1-ga station': 'euljiro', 'euljiro 3-ga': 'euljiro', 'euljiro 3-ga station': 'euljiro', 'euljiro station': 'euljiro',
+    'seongsu station': 'seongsu', 'seongsu-dong': 'seongsu',
+    'haeundae station': 'haeundae', 'suyeong': 'haeundae', 'gwangalli': 'haeundae', 'busan': 'haeundae',
+    'jeju city hall': 'jeju', 'jeju airport': 'jeju', 'jeju international airport': 'jeju', 'jeju island': 'jeju'
+  };
+  function resolveArea(s) {
+    if (!s) return null;
+    if (Object.prototype.hasOwnProperty.call(AREAS, s)) return s;
+    if (Object.prototype.hasOwnProperty.call(AREA_ALIAS, s)) return AREA_ALIAS[s];
+    for (var k in AREAS) {
+      if (!Object.prototype.hasOwnProperty.call(AREAS, k)) continue;
+      var a = AREAS[k];
+      if (String(a.group).toLowerCase() === s || String(a.name).toLowerCase() === s || String(a.short).toLowerCase() === s) return k;
+    }
+    return null;
+  }
+  var AREA_KEY = resolveArea(RAW_AREA);
+  var STAY_URL = '';
+  function buildStayUrl() {
+    var u = location.origin + '/stay/?';
+    if (RAW_H) u += 'h=' + encodeURIComponent(RAW_H) + '&';
+    return u + 'area=' + AREA_KEY;
+  }
+
+  function show(id, on) { var el = $(id); if (el) el.hidden = !on; }
+  function copyText(txt, done) {
+    function legacy() {
+      var i = document.createElement('textarea');
+      i.value = txt; i.setAttribute('readonly', '');
+      i.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0';
+      document.body.appendChild(i); i.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(i);
+      return ok;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () { done(true); }, function () { done(legacy()); });
+    } else { done(legacy()); }
+  }
+
+  function render(docs) {
+    var spotsDoc = docs[0], stDoc = docs[1], closDoc = docs[2], alDoc = docs[3];
+    CLOS = closDoc;
+    var area = AREAS[AREA_KEY];
+    var spots = (spotsDoc.spots || []).filter(function (s) { return s.grp === area.group; });
+    var stAll = stDoc.spots || {};
+    var meta = stDoc.meta || {};
+    var dataDate = meta.updated || (spotsDoc.meta || {}).verifiedDate || '';
+    var checkedAt = meta.checkedAt || '';
+    var stamp = stampText(checkedAt, dataDate);
+    var todayK = kstToday();
+    var isToday = dataDate === todayK;
+    var stayName = RAW_H || area.defaultStay;
+    var alerts = (alDoc && alDoc.alerts) || [];
+
+    /* ---- nearby places for today (spot-status is the morning synthesis of closures + notices) ---- */
+    var ROWS = spots.map(function (s) {
+      var st = stAll[String(s.no)] || {};
+      var row = { s: s, state: 'open', label: 'Open today', detail: '' };
+      if (st.status === 'closed_today') {
+        row.state = 'closed'; row.label = 'Closed today';
+        row.detail = reasonText(st.reason) || 'Published closing day';
+      } else if (st.status === 'notice') {
+        row.state = 'notice';
+        row.label = (st.reason === 'hours_change') ? 'Hours changed' : 'Notice';
+        var n = s.notice;
+        if (n && noticeActive(n, dataDate)) row.detail = firstSentence(n.en, 170);
+        else { var al = alertForSpot(s.no, dataDate, alerts); if (al) row.detail = firstSentence(al.brief && al.brief.en, 170); }
+      } else if (st.status === 'unknown') {
+        row.state = 'unknown'; row.label = 'Checked weekly';
+        row.detail = 'Last checked ' + fmtShort(st.verified || s.verified || '') + ' — re-check before you go';
+      }
+      return row;
+    });
+    var n = { open: 0, notice: 0, unknown: 0, closed: 0 };
+    ROWS.forEach(function (r) { n[r.state]++; });
+    var counts = [];
+    if (n.open) counts.push(n.open + ' open today');
+    if (n.notice) counts.push(n.notice + ' with a notice');
+    if (n.closed) counts.push(n.closed + ' closed today');
+    if (n.unknown) counts.push(n.unknown + ' checked weekly');
+
+    /* ---- stay head ---- */
+    STAY_URL = buildStayUrl();
+    $('stayTitle').textContent = stayName;
+    $('stayArea').textContent = 'Area: ' + area.name + ' · ' + area.city + ' · ' + area.station;
+    $('stayDate').textContent = 'Today is ' + fmtLong(todayK) + ' (KST). Checked ' + stamp + '.';
+    $('urlBox').value = STAY_URL;
+
+    /* ---- open near you today ---- */
+    $('todayStamp').textContent = 'Checked ' + stamp + ' · ' + ROWS.length + ' place' + (ROWS.length === 1 ? '' : 's') + ' in ' + area.name;
+    $('todaySum').textContent = (counts.length ? counts.join(' · ') : 'No place in this area is in the daily check yet') + '.';
+    if (!isToday) {
+      show('todayLag', true);
+      $('todayLag').textContent = "Today's morning check has not been published yet — the latest list is dated " + fmtShort(dataDate) + '. This card shows that check.';
+    }
+    var w = alDoc && alDoc.weather;
+    if (w && w.today && area.city === 'Seoul') {
+      var ww = (w.today.word && w.today.word.en) || w.today.condition || '';
+      if (ww) ww = ww.charAt(0).toUpperCase() + ww.slice(1);
+      var wline = 'Seoul weather today: ' + ww;
+      if (w.today.high != null) wline += ' · high ' + w.today.high + '°C';
+      if (w.today.low != null) wline += ', low ' + w.today.low + '°C';
+      var fm = /T(\d{2}:\d{2})/.exec(w.fetched || '');
+      if (fm) wline += ' (fetched ' + fm[1] + ' KST)';
+      show('weatherLine', true);
+      $('weatherLine').textContent = wline;
+    }
+    $('spotList').innerHTML = ROWS.map(function (r) {
+      var s = r.s;
+      var cat = [CAT[s.cat] || '', s.area || ''].filter(Boolean).join(' · ');
+      var hrs = (s.hours && s.hours.en) || '';
+      var links = '';
+      if (s.google) links += '<a href="' + esc(s.google) + '" target="_blank" rel="noopener">Google Maps ↗</a>';
+      if (s.naver) links += '<a href="' + esc(s.naver) + '" target="_blank" rel="noopener">Naver Map ↗</a>';
+      links += '<a href="/open-today/#spot-' + s.no + '">Details ↗</a>';
+      return '<li class="spot"><div class="spot-h"><span class="badge b-' + r.state + '">' + esc(r.label) + '</span>' +
+        '<h3>' + esc(s.en) + '</h3></div>' +
+        (cat ? '<p class="cat">' + esc(cat) + '</p>' : '') +
+        (hrs ? '<p class="hrs">' + esc(hrs) + '</p>' : '') +
+        (r.detail ? '<p class="det">' + esc(r.detail) + '</p>' : '') +
+        '<p class="lk">' + links + '</p></li>';
+    }).join('');
+
+    /* tomorrow: spot-closures.json closes the next day early for guests checking in tonight */
+    var td = parseYmd(dataDate) || new Date();
+    var tds = ymd(shiftDay(td, 1));
+    var closedT = ROWS.filter(function (r) { return !!closureOf(r.s.no, tds); });
+    var holT = holidayOf(tds);
+    var tlabel = fmtShort(tds) + (holT && holT.n && holT.n.en ? ' (' + holT.n.en + ')' : '');
+    show('tomorrowLine', true);
+    if (closedT.length) {
+      $('tomorrowLine').textContent = 'Tomorrow, ' + tlabel + ': ' + closedT.length + ' closed — ' +
+        closedT.map(function (r) { return r.s.en; }).join(', ') + '. Closing days follow each operator\'s published rule.';
+    } else {
+      $('tomorrowLine').textContent = 'Tomorrow, ' + tlabel + ': no published closing day among these ' + ROWS.length +
+        ' places (closing days follow each operator\'s published rule — reopened on the day for the morning check).';
+    }
+    $('moreLinks').innerHTML = 'More: <a href="' + esc(area.near) + '">' + esc(area.name) + ' nearby guide ↗</a> · ' +
+      '<a href="/open-today/">Open today page ↗</a> · <a href="/hub/nearby/">109-place list ↗</a>';
+
+    /* ---- alerts live today (today-alerts.json) ---- */
+    var active = alerts.filter(function (a) {
+      return (!a.from || a.from <= dataDate) && (!a.to || dataDate <= a.to);
+    }).sort(function (p, q2) { return (p.priority || 0) - (q2.priority || 0); });
+    var top = active.slice(0, 4);
+    if (active.length) {
+      $('alertBox').className = 'box box-warn';
+      $('alertStamp').textContent = 'Live on ' + dataDate + ' · ' + active.length + ' notice' + (active.length === 1 ? '' : 's') +
+        (active.length > top.length ? ' — top ' + top.length + ' shown' : '');
+      $('alertList').innerHTML = top.map(function (a) {
+        var brief = clip((a.brief && a.brief.en) || (a.title && a.title.en) || '', 260);
+        var when = (a.when && a.when.en) || '';
+        var href = (a.href && (a.href.en || a.href)) || HREF_ALERTS;
+        if (typeof href !== 'string') href = HREF_ALERTS;
+        var lt = (a.linkText && a.linkText.en) || 'details';
+        return '<li><p class="abrief">' + esc(brief) + '</p><p class="awhen">' + esc(when) + (when ? ' · ' : '') +
+          '<a href="' + esc(href) + '">' + esc(lt) + ' ↗</a></p></li>';
+      }).join('');
+      $('alertAll').textContent = "All today's alerts and sources (" + active.length + ') ↗';
+    } else {
+      $('alertBox').className = 'box box-ok';
+      $('alertStamp').textContent = 'Checked ' + stamp;
+      $('alertList').innerHTML = '<li><p class="abrief">No dated alert is active today.</p></li>';
+      $('alertAll').textContent = "Today's alerts and changes ↗";
+    }
+    $('alertAll').setAttribute('href', HREF_ALERTS);
+
+    /* ---- around your stay: Google / Naver map searches for a convenience store and pharmacy ---- */
+    $('quickHint').textContent = 'Map searches near ' + area.anchorEn + '. They open in your map app and use your current location.';
+    $('quickGrid').innerHTML =
+      '<a class="qbtn" href="' + esc(area.googleStore) + '" target="_blank" rel="noopener">Convenience store<b>Google Maps ↗</b></a>' +
+      '<a class="qbtn" href="' + esc(area.naverStore) + '" target="_blank" rel="noopener">Convenience store<b>Naver Map ↗</b></a>' +
+      '<a class="qbtn" href="' + esc(area.googlePharm) + '" target="_blank" rel="noopener">Pharmacy<b>Google Maps ↗</b></a>' +
+      '<a class="qbtn" href="' + esc(area.naverPharm) + '" target="_blank" rel="noopener">Pharmacy<b>Naver Map ↗</b></a>';
+    $('quickFine').innerHTML = 'More: <a href="' + esc(area.night) + '">Places open late ↗</a> · ' +
+      '<a href="/hub/nearby/">109-place map list ↗</a>';
+
+    /* ---- host: one-line check-in messages (EN · ZH · JA) ---- */
+    var MSGS = {
+      en: 'Welcome to ' + stayName + '! What is open near us today, live alerts and maps: ' + STAY_URL + ' (updated every morning, free)',
+      zh: '欢迎入住' + stayName + '！附近今日营业情况、实时提醒和地图都在这里：' + STAY_URL + '（每天早上更新，免费）',
+      ja: 'ようこそ ' + stayName + ' へ！近くの今日の営業状況・注意報・地図はこちら：' + STAY_URL + '（毎朝更新・無料）'
+    };
+    var MSG_LABEL = { en: 'English', zh: 'Chinese', ja: 'Japanese' };
+    $('msgPreview').textContent = MSGS.en + '\n\n' + MSGS.zh + '\n\n' + MSGS.ja;
+
+    /* ---- print card ---- */
+    $('pcStay').textContent = stayName;
+    $('pcArea').textContent = area.name + ' · ' + area.city;
+    $('pcUrl').textContent = STAY_URL.replace(/^https?:\/\//, '');
+    $('pcChecked').textContent = 'Checked ' + stamp;
+    var openNames = ROWS.filter(function (r) { return r.state === 'open'; }).map(function (r) { return r.s.en; });
+    $('pcNear').textContent = openNames.length
+      ? 'Open near you today: ' + openNames.slice(0, 4).join(' · ') + (openNames.length > 4 ? ' and ' + (openNames.length - 4) + ' more' : '') + '.'
+      : 'See the link for today\'s open places.';
+
+    /* ---- buttons ---- */
+    $('copyLinkBtn').addEventListener('click', function () {
+      copyText(STAY_URL, function (ok) {
+        var note = $('copyNote'); note.hidden = false;
+        note.className = 'copynote' + (ok ? '' : ' bad');
+        note.textContent = ok ? 'Link copied — send it to your guests.' : 'Copy the link from the box below.';
+      });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.msgbtn'), function (b) {
+      b.addEventListener('click', function () {
+        var lg = b.getAttribute('data-lang');
+        copyText(MSGS[lg], function (ok) {
+          var note = $('msgNote'); note.hidden = false;
+          note.className = 'copynote' + (ok ? '' : ' bad');
+          note.textContent = ok ? ('Copied the ' + MSG_LABEL[lg] + ' check-in message.') : 'Copy failed — select the message in the preview and copy it.';
+        });
+      });
+    });
+    $('printBtn').addEventListener('click', function () { window.print(); });
+
+    show('stateLoading', false); show('stateIntro', false); show('stateError', false); show('stateStay', true);
+  }
+
+  function fail() {
+    show('stateLoading', false); show('stateStay', false); show('stateIntro', false); show('stateError', true);
+  }
+
+  function init() {
+    var form = $('makerForm');
+    if (form) form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var nm = clean($('stayName').value, 60);
+      var k = $('areaSel').value;
+      var u = location.origin + '/stay/?';
+      if (nm) u += 'h=' + encodeURIComponent(nm) + '&';
+      u += 'area=' + encodeURIComponent(k);
+      location.href = u;
+    });
+    if (!AREA_KEY) {
+      show('stateLoading', false);
+      show('stateIntro', true);
+      if (RAW_AREA) show('introBad', true);
+      if ($('stayName') && RAW_H) $('stayName').value = RAW_H;
+      return;
+    }
+    if ($('areaSel')) $('areaSel').value = AREA_KEY;
+    if ($('stayName') && RAW_H) $('stayName').value = RAW_H;
+    show('stateLoading', true);
+    var v = kstToday().replace(/-/g, '');
+    Promise.all([
+      fetch(DATA + 'spots.json?v=' + v).then(okJson),
+      fetch(DATA + 'spot-status.json?v=' + v).then(okJson),
+      fetch(DATA + 'spot-closures.json?v=' + v).then(okJson),
+      fetch(DATA + 'today-alerts.json?v=' + v).then(okJson)
+    ]).then(function (docs) { render(docs); }).catch(fail);
+  }
+
+  function okJson(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body>
+</html>
