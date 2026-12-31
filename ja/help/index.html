@@ -61,6 +61,14 @@ td a{word-break:break-all}
 footer{border-top:1px solid var(--line);margin:26px 0 0;padding:12px 0 30px;font-size:12.5px;color:var(--mut)}
 footer p{font-size:12.5px}
 nav.foot a{display:inline-block;margin:4px 10px 0 0;font-weight:700}
+@media(max-width:560px){
+thead{display:none}
+table,tbody,tr,td{display:block;width:100%}
+tr{border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:6px 8px;background:#fff}
+td{border:0;padding:2px 0;font-size:13px}
+td:before{content:attr(data-l);display:block;font-size:11px;font-weight:800;color:var(--ink);letter-spacing:.01em}
+td[data-l=""]:before{display:none}
+}
 @media(max-width:360px){.num b{font-size:29px}.ko{font-size:21px}}</style>
 </head>
 <body>
@@ -80,11 +88,11 @@ nav.foot a{display:inline-block;margin:4px 10px 0 0;font-weight:700}
   <p class="warn">注意：110・120は海外の番号です（日本・中国・台湾の警察は110、中国の救急車は120）。韓国では警察が112、救急車と消防が119です。</p>
 </section>
 <h3>その他の番号</h3>
-<div class="box"><table>
-<tr><td><b>1330</b></td><td>韓国観光公社 1330 観光通訳案内（+82-2-1330）。公式資料の営業時間は07:00〜24:00 KST（変更の可能性あり）で、24時間・緊急用ではありません。夜間の緊急時はまず119・112へ。</td></tr>
-<tr><td><b>1339</b></td><td>感染症相談ホットライン（疾病管理庁）専用 — 一般の医療相談ではありません。</td></tr>
-<tr><td><b>+82-2-182</b></td><td>LOST112 遺失物センター（lost112.go.kr）。</td></tr>
-</table></div>
+<div class="box"><table><tbody>
+<tr><td data-l=""><b>1330</b></td><td data-l="">韓国観光公社 1330 観光通訳案内（+82-2-1330）。公式資料の営業時間は07:00〜24:00 KST（変更の可能性あり）で、24時間・緊急用ではありません。夜間の緊急時はまず119・112へ。</td></tr>
+<tr><td data-l=""><b>1339</b></td><td data-l="">感染症相談ホットライン（疾病管理庁）専用 — 一般の医療相談ではありません。</td></tr>
+<tr><td data-l=""><b>+82-2-182</b></td><td data-l="">LOST112 遺失物センター（lost112.go.kr）。</td></tr>
+</tbody></table></div>
 <h2 id="situation">今の状況から選ぶ</h2>
 <ol class="tri">
 <li><h3>軽い — 頭痛・風邪・消化不良</h3><p>24時間のコンビニで안전상비의약품（安全常備医薬品13種：風邪薬・鎮痛剤・胃腸薬など）を買えます。12歳未満は販売制限があり、在庫は店ごとに違います。棚になければ下の深夜薬局へ。</p></li>
@@ -95,46 +103,46 @@ nav.foot a{display:inline-block;margin:4px 10px 0 0;font-weight:700}
 <p>公共深夜薬局は22:00以降も薬剤師がいます。営業日は変わることがあり、早く閉まる店もあるので、まず電話で確認を。店の看板の韓国語「약국（ヤックク）」が目印です。コンビニやオリーブヤングは薬局ではありません（ドラッグストア≠薬局）。処方薬は薬局で。</p>
 <h3>ソウル — 公共深夜薬局39か所、22:00〜01:00（ソウル特別市）</h3>
 <p>観光地の近くの3か所（住所・電話・時間・営業日は市の一覧どおり）：</p>
-<table><tr><th>薬局</th><th>地域</th><th>住所（韓国語）</th><th>電話</th><th>時間</th><th>営業日</th></tr>
-<tr><td><b>대풍약국 Daepung</b></td><td>Myeongdong · Jung-gu</td><td>중구 동호로11길 43</td><td><a href="tel:02-2252-3944">02-2252-3944</a></td><td>22:00–01:00</td><td>Mon · Sat · Sun</td></tr>
-<tr><td><b>셀약국 Cell</b></td><td>Hongdae · Mapo-gu</td><td>마포구 양화로72 118호</td><td><a href="tel:02-337-7959">02-337-7959</a></td><td>22:00–01:00</td><td>Daily</td></tr>
-<tr><td><b>새인선약국 Saeinseon</b></td><td>Seongsu · Seongdong-gu</td><td>성동구 광나루로11길 41-1</td><td><a href="tel:02-466-4159">02-466-4159</a></td><td>22:00–01:00</td><td>Daily</td></tr>
-</table>
+<table><thead><tr><th>薬局</th><th>地域</th><th>住所（韓国語）</th><th>電話</th><th>時間</th><th>営業日</th></tr></thead><tbody>
+<tr><td data-l="薬局"><b>대풍약국 Daepung</b></td><td data-l="地域">Myeongdong · Jung-gu</td><td data-l="住所（韓国語）">중구 동호로11길 43</td><td data-l="電話"><a href="tel:02-2252-3944">02-2252-3944</a></td><td data-l="時間">22:00–01:00</td><td data-l="営業日">Mon · Sat · Sun</td></tr>
+<tr><td data-l="薬局"><b>셀약국 Cell</b></td><td data-l="地域">Hongdae · Mapo-gu</td><td data-l="住所（韓国語）">마포구 양화로72 118호</td><td data-l="電話"><a href="tel:02-337-7959">02-337-7959</a></td><td data-l="時間">22:00–01:00</td><td data-l="営業日">Daily</td></tr>
+<tr><td data-l="薬局"><b>새인선약국 Saeinseon</b></td><td data-l="地域">Seongsu · Seongdong-gu</td><td data-l="住所（韓国語）">성동구 광나루로11길 41-1</td><td data-l="電話"><a href="tel:02-466-4159">02-466-4159</a></td><td data-l="時間">22:00–01:00</td><td data-l="営業日">Daily</td></tr>
+</tbody></table>
 <p><a href="https://news.seoul.go.kr/welfare/archives/567003" rel="noopener">ソウル特別市 — 公共深夜薬局（韓国語）↗</a></p>
 <h3>釜山 — 公共深夜薬局18か所（21:00〜24:00 または 22:00〜01:00）</h3>
 <p>海雲台：365 하나약국 — 달맞이길 30, 포디움동 2013–2014호 · 051-741-2301 · 21:00〜24:00。市の告知（2026年2月14日）に18か所の一覧があり、訪問前の電話確認を求めています。</p>
 <p><a href="https://www.busan.go.kr/news/snsbusan04/view?dataNo=72417&amp;gugun=Prev" rel="noopener">釜山広域市 — 公共深夜薬局の告知（韓国語）↗</a></p>
 <h3>済州 — 2026年 指定公共深夜薬局6か所（中心部ではなく邑・面）</h3>
 <p>済州道の一覧より（定休は日曜。세화・태양は日曜営業・土曜休み）：</p>
-<table><tr><th>薬局</th><th>住所（韓国語）</th><th>電話</th><th>時間</th><th>休み</th></tr>
-<tr><td><b>현재약국 Hyeonjae</b></td><td>한림읍 한림로 650</td><td><a href="tel:064-796-9333">064-796-9333</a></td><td>20:00–23:00</td><td>Sun closed</td></tr>
-<tr><td><b>영재약국 Yeongjae</b></td><td>조천읍 신북로 510-1</td><td><a href="tel:064-783-1959">064-783-1959</a></td><td>20:00–23:00</td><td>Sun closed</td></tr>
-<tr><td><b>세화약국 Sehwa</b></td><td>구좌읍 세화10길 1</td><td><a href="tel:064-784-8442">064-784-8442</a></td><td>20:00–23:00</td><td>Sat closed · Sun open</td></tr>
-<tr><td><b>국민약국 Gukmin</b></td><td>천제연로 209 (중문동)</td><td><a href="tel:064-738-8575">064-738-8575</a></td><td>21:00–24:00</td><td>Sun closed</td></tr>
-<tr><td><b>시계탑약국 Sigyetap</b></td><td>대정읍 신영로 115</td><td><a href="tel:064-794-1763">064-794-1763</a></td><td>20:00–23:00</td><td>Sun closed</td></tr>
-<tr><td><b>태양약국 Taeyang</b></td><td>성산읍 고성오조로 67</td><td><a href="tel:064-784-7817">064-784-7817</a></td><td>20:00–23:00</td><td>Sat closed · Sun open</td></tr>
-</table>
+<table><thead><tr><th>薬局</th><th>住所（韓国語）</th><th>電話</th><th>時間</th><th>休み</th></tr></thead><tbody>
+<tr><td data-l="薬局"><b>현재약국 Hyeonjae</b></td><td data-l="住所（韓国語）">한림읍 한림로 650</td><td data-l="電話"><a href="tel:064-796-9333">064-796-9333</a></td><td data-l="時間">20:00–23:00</td><td data-l="休み">Sun closed</td></tr>
+<tr><td data-l="薬局"><b>영재약국 Yeongjae</b></td><td data-l="住所（韓国語）">조천읍 신북로 510-1</td><td data-l="電話"><a href="tel:064-783-1959">064-783-1959</a></td><td data-l="時間">20:00–23:00</td><td data-l="休み">Sun closed</td></tr>
+<tr><td data-l="薬局"><b>세화약국 Sehwa</b></td><td data-l="住所（韓国語）">구좌읍 세화10길 1</td><td data-l="電話"><a href="tel:064-784-8442">064-784-8442</a></td><td data-l="時間">20:00–23:00</td><td data-l="休み">Sat closed · Sun open</td></tr>
+<tr><td data-l="薬局"><b>국민약국 Gukmin</b></td><td data-l="住所（韓国語）">천제연로 209 (중문동)</td><td data-l="電話"><a href="tel:064-738-8575">064-738-8575</a></td><td data-l="時間">21:00–24:00</td><td data-l="休み">Sun closed</td></tr>
+<tr><td data-l="薬局"><b>시계탑약국 Sigyetap</b></td><td data-l="住所（韓国語）">대정읍 신영로 115</td><td data-l="電話"><a href="tel:064-794-1763">064-794-1763</a></td><td data-l="時間">20:00–23:00</td><td data-l="休み">Sun closed</td></tr>
+<tr><td data-l="薬局"><b>태양약국 Taeyang</b></td><td data-l="住所（韓国語）">성산읍 고성오조로 67</td><td data-l="電話"><a href="tel:064-784-7817">064-784-7817</a></td><td data-l="時間">20:00–23:00</td><td data-l="休み">Sat closed · Sun open</td></tr>
+</tbody></table>
 <p><a href="https://www.jeju.go.kr/safe/healthCare/healthCareInfo/nightPharmacy.htm" rel="noopener">済州特別自治道 — 2026年 公共深夜薬局（韓国語）↗</a></p>
 <h3>その他の地域</h3>
 <p>遅くまで・休日に開いている薬局は pharm114.or.kr（휴일지킴이약국、韓国語）で探すか、ホテルのフロントに聞いてください。1330で通訳できます。コンビニは安全常備医薬品のみです。</p>
 <p><a href="https://www.pharm114.or.kr/" rel="noopener">pharm114.or.kr — 休日・深夜薬局検索（韓国語）↗</a></p>
 <h2 id="clinics">外国語対応のクリニック・病院</h2>
 <p>大病院の国際診療センターは、予約から診療後のフォローまで通訳が付きます。外来は平日のみ（土日・祝日休み）。必要な言語と時間を電話で確認してください。夜間の急な症状は救急外来か119へ — 外来の時間を待たないでください。</p>
-<table><tr><th>病院</th><th>住所</th><th>電話</th><th>対応言語</th><th>外来時間</th></tr>
-<tr><td><b><a href="https://snuh.org/global/en/find/findDeptView.do?dp_code=IHC&amp;hsp_cd=1" rel="noopener">Seoul National University Hospital</a></b></td><td>101 Daehak-ro, Jongno-gu, Seoul</td><td><a href="tel:+82-2-2072-0505">+82-2-2072-0505</a></td><td>English, Chinese, Russian, Arabic, Mongolian</td><td>Mon–Fri 09:00–17:30</td></tr>
-<tr><td><b>Severance Hospital (Sinchon)</b></td><td>50-1 Yonsei-ro, Seodaemun-gu, Seoul</td><td><a href="tel:+82-2-2228-5800">+82-2-2228-5800</a></td><td>English, Japanese, Chinese, Russian, Arabic</td><td>Mon–Fri 08:30–17:30</td></tr>
-<tr><td><b>Seoul Asan Medical Center</b></td><td>88 Olympic-ro 43-gil, Songpa-gu, Seoul</td><td><a href="tel:+82-2-3010-5001">+82-2-3010-5001</a></td><td>English (also Chinese, Russian, Arabic, Mongolian, Vietnamese)</td><td>Mon–Fri 08:30–17:30</td></tr>
-<tr><td><b>Samsung Medical Center</b></td><td>81 Irwon-ro, Gangnam-gu, Seoul</td><td><a href="tel:+82-2-3410-0200">+82-2-3410-0200</a></td><td>English, Chinese, Mongolian, Arabic</td><td>Mon–Fri 08:00–17:00</td></tr>
-<tr><td><b>Catholic Univ. of Korea Seoul St. Mary's Hospital</b></td><td>222 Banpo-daero, Seocho-gu, Seoul</td><td><a href="tel:+82-2-2258-5745">+82-2-2258-5745</a></td><td>English, Japanese, Chinese, Russian, Arabic</td><td>Mon–Fri 08:30–17:00</td></tr>
-<tr><td><b>Korea University Medical Center (Anam)</b></td><td>73 Goryeodae-ro, Seongbuk-gu, Seoul</td><td><a href="tel:+82-2-920-5677">+82-2-920-5677</a></td><td>English (also Russian, Mongolian, Arabic)</td><td>Mon–Fri 08:30–17:30</td></tr>
-<tr><td><b>Kyung Hee University Medical Center</b></td><td>23 Kyungheedae-ro, Dongdaemun-gu, Seoul</td><td><a href="tel:+82-2-958-9644">+82-2-958-9644</a></td><td>English, Japanese, Chinese, Russian</td><td>Mon–Fri 08:30–12:00, 13:30–16:30</td></tr>
-<tr><td><b><a href="https://seoul.hyumc.com/eng/conts/105004001000000.do" rel="noopener">Hanyang University Medical Center (Seongsu)</a></b></td><td>222-1 Wangsimni-ro, Seongdong-gu, Seoul</td><td><a href="tel:+82-2-2290-9553">+82-2-2290-9553</a></td><td>English</td><td>Mon–Fri 08:30–17:30</td></tr>
-<tr><td><b><a href="https://www.paik.ac.kr/haeundae_eng/user/contents/view.do?menuNo=600021" rel="noopener">Inje University Paik Hospital (Haeundae, Busan)</a></b></td><td>875 Haeun-daero, Haeundae-gu, Busan</td><td><a href="tel:+82-51-797-0566">+82-51-797-0566</a></td><td>English, Japanese, Chinese, Russian</td><td>Mon–Fri 08:30–17:00</td></tr>
-<tr><td><b>Inha University Hospital (Incheon)</b></td><td>27 Inhang-ro, Jung-gu, Incheon</td><td><a href="tel:+82-32-890-2080">+82-32-890-2080</a></td><td>English, Chinese</td><td>Mon–Fri 08:30–12:00, 13:00–16:30</td></tr>
-<tr><td><b>Gachon University Gil Medical Center (Incheon)</b></td><td>21 Namdong-daero 774beon-gil, Namdong-gu, Incheon</td><td><a href="tel:+82-32-460-3213">+82-32-460-3213</a></td><td>English, Mongolian</td><td>Mon–Fri 08:00–17:00</td></tr>
-<tr><td><b>Kyungpook National University Hospital (Daegu)</b></td><td>130 Dongdeok-ro, Jung-gu, Daegu</td><td><a href="tel:+82-53-200-6114">+82-53-200-6114</a></td><td>English</td><td>Mon–Fri 08:30–17:30</td></tr>
-<tr><td><b><a href="https://www.medicalkorea.or.kr/en/mostvisitedmedicalinstitutions/view?medicalProviderNo=57&amp;curPage=10" rel="noopener">Jeju National University Hospital (Jeju)</a></b></td><td>15 Aran 13-gil, Jeju-si, Jeju</td><td><a href="tel:+82-64-717-1942">+82-64-717-1942</a></td><td>English, Chinese, Japanese (interpretation)</td><td>Call to confirm</td></tr>
-</table>
+<table><thead><tr><th>病院</th><th>住所</th><th>電話</th><th>対応言語</th><th>外来時間</th></tr></thead><tbody>
+<tr><td data-l="病院"><b><a href="https://snuh.org/global/en/find/findDeptView.do?dp_code=IHC&amp;hsp_cd=1" rel="noopener">Seoul National University Hospital</a></b></td><td data-l="住所">101 Daehak-ro, Jongno-gu, Seoul</td><td data-l="電話"><a href="tel:+82-2-2072-0505">+82-2-2072-0505</a></td><td data-l="対応言語">English, Chinese, Russian, Arabic, Mongolian</td><td data-l="外来時間">Mon–Fri 09:00–17:30</td></tr>
+<tr><td data-l="病院"><b>Severance Hospital (Sinchon)</b></td><td data-l="住所">50-1 Yonsei-ro, Seodaemun-gu, Seoul</td><td data-l="電話"><a href="tel:+82-2-2228-5800">+82-2-2228-5800</a></td><td data-l="対応言語">English, Japanese, Chinese, Russian, Arabic</td><td data-l="外来時間">Mon–Fri 08:30–17:30</td></tr>
+<tr><td data-l="病院"><b>Seoul Asan Medical Center</b></td><td data-l="住所">88 Olympic-ro 43-gil, Songpa-gu, Seoul</td><td data-l="電話"><a href="tel:+82-2-3010-5001">+82-2-3010-5001</a></td><td data-l="対応言語">English (also Chinese, Russian, Arabic, Mongolian, Vietnamese)</td><td data-l="外来時間">Mon–Fri 08:30–17:30</td></tr>
+<tr><td data-l="病院"><b>Samsung Medical Center</b></td><td data-l="住所">81 Irwon-ro, Gangnam-gu, Seoul</td><td data-l="電話"><a href="tel:+82-2-3410-0200">+82-2-3410-0200</a></td><td data-l="対応言語">English, Chinese, Mongolian, Arabic</td><td data-l="外来時間">Mon–Fri 08:00–17:00</td></tr>
+<tr><td data-l="病院"><b>Catholic Univ. of Korea Seoul St. Mary's Hospital</b></td><td data-l="住所">222 Banpo-daero, Seocho-gu, Seoul</td><td data-l="電話"><a href="tel:+82-2-2258-5745">+82-2-2258-5745</a></td><td data-l="対応言語">English, Japanese, Chinese, Russian, Arabic</td><td data-l="外来時間">Mon–Fri 08:30–17:00</td></tr>
+<tr><td data-l="病院"><b>Korea University Medical Center (Anam)</b></td><td data-l="住所">73 Goryeodae-ro, Seongbuk-gu, Seoul</td><td data-l="電話"><a href="tel:+82-2-920-5677">+82-2-920-5677</a></td><td data-l="対応言語">English (also Russian, Mongolian, Arabic)</td><td data-l="外来時間">Mon–Fri 08:30–17:30</td></tr>
+<tr><td data-l="病院"><b>Kyung Hee University Medical Center</b></td><td data-l="住所">23 Kyungheedae-ro, Dongdaemun-gu, Seoul</td><td data-l="電話"><a href="tel:+82-2-958-9644">+82-2-958-9644</a></td><td data-l="対応言語">English, Japanese, Chinese, Russian</td><td data-l="外来時間">Mon–Fri 08:30–12:00, 13:30–16:30</td></tr>
+<tr><td data-l="病院"><b><a href="https://seoul.hyumc.com/eng/conts/105004001000000.do" rel="noopener">Hanyang University Medical Center (Seongsu)</a></b></td><td data-l="住所">222-1 Wangsimni-ro, Seongdong-gu, Seoul</td><td data-l="電話"><a href="tel:+82-2-2290-9553">+82-2-2290-9553</a></td><td data-l="対応言語">English</td><td data-l="外来時間">Mon–Fri 08:30–17:30</td></tr>
+<tr><td data-l="病院"><b><a href="https://www.paik.ac.kr/haeundae_eng/user/contents/view.do?menuNo=600021" rel="noopener">Inje University Paik Hospital (Haeundae, Busan)</a></b></td><td data-l="住所">875 Haeun-daero, Haeundae-gu, Busan</td><td data-l="電話"><a href="tel:+82-51-797-0566">+82-51-797-0566</a></td><td data-l="対応言語">English, Japanese, Chinese, Russian</td><td data-l="外来時間">Mon–Fri 08:30–17:00</td></tr>
+<tr><td data-l="病院"><b>Inha University Hospital (Incheon)</b></td><td data-l="住所">27 Inhang-ro, Jung-gu, Incheon</td><td data-l="電話"><a href="tel:+82-32-890-2080">+82-32-890-2080</a></td><td data-l="対応言語">English, Chinese</td><td data-l="外来時間">Mon–Fri 08:30–12:00, 13:00–16:30</td></tr>
+<tr><td data-l="病院"><b>Gachon University Gil Medical Center (Incheon)</b></td><td data-l="住所">21 Namdong-daero 774beon-gil, Namdong-gu, Incheon</td><td data-l="電話"><a href="tel:+82-32-460-3213">+82-32-460-3213</a></td><td data-l="対応言語">English, Mongolian</td><td data-l="外来時間">Mon–Fri 08:00–17:00</td></tr>
+<tr><td data-l="病院"><b>Kyungpook National University Hospital (Daegu)</b></td><td data-l="住所">130 Dongdeok-ro, Jung-gu, Daegu</td><td data-l="電話"><a href="tel:+82-53-200-6114">+82-53-200-6114</a></td><td data-l="対応言語">English</td><td data-l="外来時間">Mon–Fri 08:30–17:30</td></tr>
+<tr><td data-l="病院"><b><a href="https://www.medicalkorea.or.kr/en/mostvisitedmedicalinstitutions/view?medicalProviderNo=57&amp;curPage=10" rel="noopener">Jeju National University Hospital (Jeju)</a></b></td><td data-l="住所">15 Aran 13-gil, Jeju-si, Jeju</td><td data-l="電話"><a href="tel:+82-64-717-1942">+82-64-717-1942</a></td><td data-l="対応言語">English, Chinese, Japanese (interpretation)</td><td data-l="外来時間">Call to confirm</td></tr>
+</tbody></table>
 <p>ソウル大学病院 国際診療センターは救急連絡先 +82-10-8831-2890 も案内しています（VISITKOREA）。 <a href="https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140042" rel="noopener">出典：VISITKOREA「Emergency Situations」（2026年9月11日更新）と各病院の公式ページ — 2026-12-31確認。</a></p>
 <h2 id="card">そのまま見せるカード — 韓国語の大きな文字</h2>
 <div class="cards">

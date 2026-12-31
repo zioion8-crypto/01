@@ -467,6 +467,14 @@ td a{word-break:break-all}
 footer{border-top:1px solid var(--line);margin:26px 0 0;padding:12px 0 30px;font-size:12.5px;color:var(--mut)}
 footer p{font-size:12.5px}
 nav.foot a{display:inline-block;margin:4px 10px 0 0;font-weight:700}
+@media(max-width:560px){
+thead{display:none}
+table,tbody,tr,td{display:block;width:100%}
+tr{border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:6px 8px;background:#fff}
+td{border:0;padding:2px 0;font-size:13px}
+td:before{content:attr(data-l);display:block;font-size:11px;font-weight:800;color:var(--ink);letter-spacing:.01em}
+td[data-l=""]:before{display:none}
+}
 @media(max-width:360px){.num b{font-size:29px}.ko{font-size:21px}}
 """
 
@@ -536,10 +544,10 @@ def build_page(lang: str) -> str:
     out.append(f'  <p class="warn">{esc(d["num_warn"])}</p>')
     out.append('</section>')
     out.append(f'<h3>{esc(d["aux_h"])}</h3>')
-    out.append('<div class="box"><table>')
+    out.append('<div class="box"><table><tbody>')
     for num, tx in d["aux_rows"]:
-        out.append(f'<tr><td><b>{esc(num)}</b></td><td>{esc(tx)}</td></tr>')
-    out.append('</table></div>')
+        out.append(f'<tr><td data-l=""><b>{esc(num)}</b></td><td data-l="">{esc(tx)}</td></tr>')
+    out.append('</tbody></table></div>')
     # ---- situation ----
     out.append(f'<h2 id="situation">{esc(d["sit_h"])}</h2>')
     out.append('<ol class="tri">')
@@ -551,22 +559,27 @@ def build_page(lang: str) -> str:
     out.append(f'<p>{esc(d["pharm_intro"])}</p>')
     out.append(f'<h3>{esc(d["pharm_seoul_h"])}</h3>')
     out.append(f'<p>{esc(d["pharm_seoul_intro"])}</p>')
-    out.append('<table><tr>' + ''.join(f'<th>{esc(x)}</th>' for x in d["th_pharm"]) + '</tr>')
+    th_ = d["th_pharm"]
+    out.append('<table><thead><tr>' + ''.join(f'<th>{esc(x)}</th>' for x in th_) + '</tr></thead><tbody>')
     for nm, area, addr, tel, hrs, days in SEOUL_PHARMACIES:
-        out.append(f'<tr><td><b>{esc(nm)}</b></td><td>{esc(area)}</td><td>{esc(addr)}</td>'
-                   f'<td><a href="tel:{esc(tel)}">{esc(tel)}</a></td><td>{esc(hrs)}</td><td>{esc(days)}</td></tr>')
-    out.append('</table>')
+        out.append(f'<tr><td data-l="{esc(th_[0])}"><b>{esc(nm)}</b></td><td data-l="{esc(th_[1])}">{esc(area)}</td>'
+                   f'<td data-l="{esc(th_[2])}">{esc(addr)}</td>'
+                   f'<td data-l="{esc(th_[3])}"><a href="tel:{esc(tel)}">{esc(tel)}</a></td>'
+                   f'<td data-l="{esc(th_[4])}">{esc(hrs)}</td><td data-l="{esc(th_[5])}">{esc(days)}</td></tr>')
+    out.append('</tbody></table>')
     out.append(f'<p><a href="https://news.seoul.go.kr/welfare/archives/567003" rel="noopener">{esc(d["link_seoul"])}</a></p>')
     out.append(f'<h3>{esc(d["pharm_busan_h"])}</h3>')
     out.append(f'<p>{esc(d["pharm_busan_intro"])}</p>')
     out.append(f'<p><a href="https://www.busan.go.kr/news/snsbusan04/view?dataNo=72417&amp;gugun=Prev" rel="noopener">{esc(d["link_busan"])}</a></p>')
     out.append(f'<h3>{esc(d["pharm_jeju_h"])}</h3>')
     out.append(f'<p>{esc(d["pharm_jeju_intro"])}</p>')
-    out.append('<table><tr>' + ''.join(f'<th>{esc(x)}</th>' for x in d["th_jeju"]) + '</tr>')
+    th_j = d["th_jeju"]
+    out.append('<table><thead><tr>' + ''.join(f'<th>{esc(x)}</th>' for x in th_j) + '</tr></thead><tbody>')
     for nm, addr, tel, hrs, closed in JEJU_PHARMACIES:
-        out.append(f'<tr><td><b>{esc(nm)}</b></td><td>{esc(addr)}</td>'
-                   f'<td><a href="tel:{esc(tel)}">{esc(tel)}</a></td><td>{esc(hrs)}</td><td>{esc(closed)}</td></tr>')
-    out.append('</table>')
+        out.append(f'<tr><td data-l="{esc(th_j[0])}"><b>{esc(nm)}</b></td><td data-l="{esc(th_j[1])}">{esc(addr)}</td>'
+                   f'<td data-l="{esc(th_j[2])}"><a href="tel:{esc(tel)}">{esc(tel)}</a></td>'
+                   f'<td data-l="{esc(th_j[3])}">{esc(hrs)}</td><td data-l="{esc(th_j[4])}">{esc(closed)}</td></tr>')
+    out.append('</tbody></table>')
     out.append(f'<p><a href="https://www.jeju.go.kr/safe/healthCare/healthCareInfo/nightPharmacy.htm" rel="noopener">{esc(d["link_jeju"])}</a></p>')
     out.append(f'<h3>{esc(d["pharm_other_h"])}</h3>')
     out.append(f'<p>{esc(d["pharm_other"])}</p>')
@@ -574,15 +587,16 @@ def build_page(lang: str) -> str:
     # ---- clinics ----
     out.append(f'<h2 id="clinics">{esc(d["clin_h"])}</h2>')
     out.append(f'<p>{esc(d["clin_intro"])}</p>')
-    out.append('<table><tr>' + ''.join(f'<th>{esc(x)}</th>' for x in d["th_clinic"]) + '</tr>')
+    th_c = d["th_clinic"]
+    out.append('<table><thead><tr>' + ''.join(f'<th>{esc(x)}</th>' for x in th_c) + '</tr></thead><tbody>')
     for nm, addr, tel, langs, hrs, link in CLINICS:
         nm_html = esc(nm)
         if link:
             nm_html = f'<a href="{esc(link)}" rel="noopener">{esc(nm)}</a>'
-        out.append(f'<tr><td><b>{nm_html}</b></td><td>{esc(addr)}</td>'
-                   f'<td><a href="tel:{esc(tel.replace(" ", ""))}">{esc(tel)}</a></td>'
-                   f'<td>{esc(langs)}</td><td>{esc(hrs)}</td></tr>')
-    out.append('</table>')
+        out.append(f'<tr><td data-l="{esc(th_c[0])}"><b>{nm_html}</b></td><td data-l="{esc(th_c[1])}">{esc(addr)}</td>'
+                   f'<td data-l="{esc(th_c[2])}"><a href="tel:{esc(tel.replace(" ", ""))}">{esc(tel)}</a></td>'
+                   f'<td data-l="{esc(th_c[3])}">{esc(langs)}</td><td data-l="{esc(th_c[4])}">{esc(hrs)}</td></tr>')
+    out.append('</tbody></table>')
     out.append(f'<p>{esc(d["clin_note"])} <a href="https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140042" rel="noopener">{esc(d["clin_source"])}</a></p>')
     # ---- Korean card ----
     out.append(f'<h2 id="card">{esc(d["card_h"])}</h2>')
