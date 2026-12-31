@@ -24,7 +24,7 @@
 - Every line is one URL: `[title](url)` — what the page answers, then `(updated
   YYYY-MM-DD)`, the date the site's sitemap gives as its last change (<lastmod>). That is
   a change date, not a verification date: the day the facts were checked is stated inside
-  each page and in the "Last verified" line above. 438 URLs in total.
+  each page and in the "Last verified" line above. 439 URLs in total.
 - Language: the English page is listed for the main domain; the same path under
   /ja/, /tw/ or /es/ is the same facts in Japanese, Traditional Chinese or Spanish,
   and the same path on https://cn.koreatravelbible.com/ is the Simplified Chinese
@@ -655,12 +655,13 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [sitemap.xml](https://koreatravelbible.com/sitemap.xml)
 - [Terms of Service · Korea Travel Bible](https://koreatravelbible.com/terms.html) — Terms of Service for Korea Travel Bible: everything on the site is free, no checkout is open, and the rules for an earlier pass or file still apply. (updated 2026-12-23)
 
-## Other pages (24)
+## Other pages (25)
 
 - [Beyond Seoul: 17 provinces by KTX, fares checked](https://koreatravelbible.com/beyond-seoul/) — KTX and SRT unified from 1 Sep 2026: Seoul to Busan ₩54,400, booking opens 2 months ahead at 07:00 KST. All 17 provinces, gateway stations, free. (updated 2026-12-26)
 - [Verified change log — what changed, what we fixed](https://koreatravelbible.com/changelog/) — Every change and correction we made in the last 7 days, with the time (KST) and the official source — only what we verified, no guesses. (updated 2026-12-31)
 - [Korea departure checklist: 3 days before you fly (free)](https://koreatravelbible.com/checklist/) — Free 12-point checklist for the 3 days before Korea: K-ETA, eSIM, cards, T-money, hotel address in Korean, airport transfer. No sign-up. (updated 2026-12-14)
 - [Korea 109 places: open today, tomorrow & hours (2026)](https://koreatravelbible.com/open-today/) — Checked 2026-12-31 (105/109): 99 open today, 0 closed, 6 notice, 4 not confirmed; 6 closed tomorrow. Hours for all 109 places. (updated 2026-12-31)
+- [Verified Korea eSIM & Stay — Korea Travel Bible](https://koreatravelbible.com/partners/) — Korea eSIM, SIM, Wi-Fi and stays picked for international travelers: 18 independent listings in six areas, checked 2026-12-31 KST. Free, no paid placement. (updated 2026-12-31)
 - [Picked by Koreans: 72 of 109 places in the 100x100 vote](https://koreatravelbible.com/picks/koreans-100x100/) — 72 of our 109 checked places in Seoul, Busan and Jeju were picked in Korea's 100x100 public vote (2026). See which are open today, with solo checks. (updated 2026-12-20)
 - [韩国人票选：109个地点中72个入选100×100投票](https://koreatravelbible.com/picks/koreans-100x100/cn/) — 首尔、釜山、济州109个每日核查地点中，72个入选2026年韩国100×100公众投票。查看今日是否休息、一人用餐是否方便，全部免费，无需注册。 (updated 2026-12-18)
 - [Elegidos por coreanos: 72 de 109 en la votación 100×100](https://koreatravelbible.com/picks/koreans-100x100/es/) — 72 de nuestros 109 lugares en Seúl, Busan y Jeju salieron en la votación 100×100 de Corea (2026). Mira si abren hoy y si puedes ir sola. Gratis, sin registro. (updated 2026-12-18)

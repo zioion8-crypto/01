@@ -340,7 +340,7 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
         <li>It reads the same morning check as <a href="/open-today/">Open today</a> and <a href="/en/alerts/">Travel alerts</a>: nearby places open today, any notice, the weekly-checked ones, today's live notices, and map searches for a convenience store and pharmacy.</li>
         <li>Hosts can copy a one-line check-in message in English, Simplified Chinese or Japanese, and print an A4 welcome card with Wi-Fi blanks, a QR space and the live link.</li>
       </ol>
-      <p class="fine">Pilot: English only, six areas — Hongdae, Myeongdong, Euljiro, Seongsu, Haeundae and Jeju City. Also on Korea Travel Bible: <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a> · <a href="/changelog/">Changelog &amp; corrections</a></p>
+      <p class="fine">Pilot: English only, six areas — Hongdae, Myeongdong, Euljiro, Seongsu, Haeundae and Jeju City. Also on Korea Travel Bible: <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a> · <a href="/changelog/">Changelog &amp; corrections</a> · <a href="/partners/">Verified eSIM &amp; Stay</a></p>
     </div>
   </section>
 
@@ -443,7 +443,7 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
       <p class="pc-foot">Free, no account · checked every morning by Korea Travel Bible</p>
     </div>
 
-    <p class="fine"><a href="/stay/">Make another stay page ↻</a> · <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a> · <a href="/changelog/">Changelog &amp; corrections</a></p>
+    <p class="fine"><a href="/stay/">Make another stay page ↻</a> · <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a> · <a href="/changelog/">Changelog &amp; corrections</a> · <a href="/partners/">Verified eSIM &amp; Stay</a></p>
   </section>
 </main>
 <footer class="wrap foot">

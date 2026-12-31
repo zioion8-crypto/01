@@ -1456,6 +1456,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://koreatravelbible.com/partners/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://koreatravelbible.com/en/help/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>

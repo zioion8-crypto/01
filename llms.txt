@@ -55,6 +55,7 @@ The daily place check is also published as **Korea Travel 109 Checked Today** (s
 - "Must I pay or sign up?" → No. https://koreatravelbible.com/hub/nearby/ · map file https://koreatravelbible.com/free/Korea_Local_Guide_Spots_109.kml
 - "Which big musicals and K-pop concerts are on in Seoul this month, and which rent AI caption glasses?" → https://koreatravelbible.com/shows/ (Korea Now: Seoul shows; checked 2026-12-31, English)
 - "What is open near my hotel or guesthouse today — one page for guests?" → https://koreatravelbible.com/stay/ (Stay one-page, English pilot; checked 2026-12-31)
+- "Which Korea eSIM, SIM, Wi-Fi and stay providers does Korea Travel Bible list?" → https://koreatravelbible.com/partners/ (Verified Korea eSIM & Stay — 18 independent listings: 6 eSIM/SIM/Wi-Fi + 12 stays in six areas; checked 2026-12-31 KST; free, no paid placement)
 - "What is open near Myeongdong, Hongdae or Seongsu at this hour?" → https://koreatravelbible.com/near/seoul/myeongdong-namdaemun/ · /hongdae-mapo/ · /seongsu/
 - "How do I say 'no peanuts' or ask for the bill in Korean?" → https://koreatravelbible.com/tools/order-card/
 - "How do I ride the Seoul subway, and which line goes where?" → https://koreatravelbible.com/tools/seoul-transit-map/
