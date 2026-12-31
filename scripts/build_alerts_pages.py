@@ -4661,6 +4661,8 @@ def build_page(lang):
              f'<img src="../../assets/seori-logo.png" alt="" width="46" height="46" decoding="async"></a>'
              f'<div class="kicker">{esc(p["kicker"])}</div></div>')
     b.append(f'  <h1>{esc(fill(p["h1"]))}</h1>')
+    # 서리 확인 도장 (2026-12-31 v2): first screen, right under the title (was above the status box at the very bottom)
+    b.append('  ' + _sr_html)
     b.append(f'  <p>{esc(fill(p["sub"]))}</p>')
     b.append('</div></header>')
     b.append('<main class="wrap">')
@@ -4709,8 +4711,7 @@ def build_page(lang):
         b.append('  </ul></div>')
         b.append('</section>')
 
-    # status — 서리 확인 도장 (2026-12-31) sits right above the status box
-    b.append(_sr_html)
+    # status — 서리 확인 도장 was moved up under the <h1> (2026-12-31 v2)
     b.append('<section class="status%s">' % (' calm' if p.get('calm') else ''))
     b.append(f'  <p class="badge">{esc(p["badge"])}</p>')
     b.append(f'  <p class="sb">{plain(p["status_b"])}</p>')
