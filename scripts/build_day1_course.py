@@ -472,6 +472,11 @@ def section_html(lang, base_url):
         A('    <details class="d1-urld"><summary>' + esc(c["urlLabel"]) + '</summary>'
           '<input type="text" readonly value="' + esc(url) + '" aria-label="'
           + esc(c["urlLabel"]) + '"></details>')
+        if lang == "en":
+            # Live companion link pilot (2026-12-31, EN only): the same 7 stop numbers
+            # in /route/?s=… so the link reloads today's closures and notices.
+            A('    <a class="d1-live" href="/route/?s=' + ",".join(str(n) for n in ROUTE) + '">'
+              '🔗 Live companion link — see what changed on this route today →</a>')
         A('  </div>')
 
     share_block("top")

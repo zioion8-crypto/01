@@ -117,6 +117,7 @@ L = {
         openn='{n} of 109', openn_static='109 checked',
         route_saved='{n} saved', route_sub='Free · no sign-up', route_btn="Make tonight's route",
         sheet_h="Tonight's route", sheet_copy='Copy share link', sheet_nearby='Open in the map list',
+        sheet_live='Live companion link — today\'s changes',
         nav_note=('Opens a Naver Map search result — start walking directions with the Directions '
                   'button inside the Naver Map app.'),
     ),
@@ -404,6 +405,8 @@ def build_feed(d: dict, spots: dict, rich: dict, ops: dict) -> str:
 
 
 def build_route(d: dict) -> str:
+    # Live companion link (2026-12-31, EN only): the sheet's saved list as /route/?s=…
+    live = ('<a href="/route/" data-p2-live>' + d['sheet_live'] + '</a>') if d.get('sheet_live') else ''
     return f'''<div class="p2-route" id="p2-routebar" hidden>
   <span class="p2-route-c"><b>{d['route_saved'].replace('{n}', '<span data-p2-savedn>0</span>')}</b><span>{d['route_sub']}</span></span>
   <button type="button" class="p2-route-btn" data-p2-route>{d['route_btn']} <span aria-hidden="true">{ARROW}</span></button>
@@ -413,7 +416,7 @@ def build_route(d: dict) -> str:
     <div class="p2-sheet-hd"><h2 id="p2-sheet-h">{d['sheet_h']}</h2><button type="button" class="p2-sheet-x" data-p2-close aria-label="Close">✕</button></div>
     <ol class="p2-stops" data-p2-stops></ol>
     <p class="p2-nav-note">{esc(d['nav_note'])}</p>
-    <div class="p2-sheet-acts"><a class="p2-primary" href="{d['speak']}">{d['tile3']}</a><a href="{d['order']}">{d['order_s']}</a><button type="button" data-p2-share>{d['sheet_copy']}</button><a href="{d['nearby']}?saved=1" data-p2-nearby>{d['sheet_nearby']}</a></div>
+    <div class="p2-sheet-acts"><a class="p2-primary" href="{d['speak']}">{d['tile3']}</a><a href="{d['order']}">{d['order_s']}</a><button type="button" data-p2-share>{d['sheet_copy']}</button>{live}<a href="{d['nearby']}?saved=1" data-p2-nearby>{d['sheet_nearby']}</a></div>
   </div>
 </div>'''
 
@@ -445,6 +448,7 @@ L_EN_EDITION = dict(
     openn='{n} of 109', openn_static='109 checked',
     route_saved='{n} saved', route_sub='Free · no sign-up', route_btn="Make tonight's route",
     sheet_h="Tonight's route", sheet_copy='Copy share link', sheet_nearby='Open in the map list',
+    sheet_live='Live companion link — today\'s changes',
     nav_note=('Opens a Naver Map search result — start walking directions with the Directions '
               'button inside the Naver Map app.'),
 )

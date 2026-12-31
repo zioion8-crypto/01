@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) — GA4 stream "Korea Travel Bible (koreatravelbible.com)" -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  /* ?qa=1 — a test load (390 px checks, screenshots) must not land in GA4 */
+  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fcfaf7">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Live companion link: what changed on your route today</title>
+<meta name="description" content="A free link that carries only place numbers. Open it any day and see which stops on the route are closed or changed, with the time of the check.">
+<link rel="canonical" href="https://koreatravelbible.com/route/">
+<meta property="og:title" content="Live companion link: what changed on your route today">
+<meta property="og:description" content="Open the link and see which stops on the route are closed, have a notice or changed hours — with the time the list was checked.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://koreatravelbible.com/route/">
+<meta property="og:site_name" content="Korea Travel Bible">
+<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Live companion link: what changed on your route today">
+<meta name="twitter:description" content="Open the link and see which stops on the route are closed, have a notice or changed hours — with the time the list was checked.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<style>
+:root{--ink:#2b2620;--ink2:#5c5348;--ink3:#83786a;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167;--sage:#f2f7f3;--action:#f0643c;--warn:#8c3f18;--warnbg:#fff4ec;--red:#9b2c20;--redbg:#fdeeea;--amber:#7a5400;--amberbg:#fff6d9;--grey:#5c5348;--greybg:#f1ede6;--ok:#2f5744;--okbg:#eaf1ec;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+.wrap{max-width:620px;margin:0 auto;padding:0 14px}
+.top{padding:10px 0 2px;font-size:12.5px}
+.top a{color:var(--brand);text-decoration:none;font-weight:700}
+header{background:linear-gradient(168deg,#fdf9f3 0%,#faf1e5 58%,#f6e9d8 100%);border-bottom:1px solid #f0e4d3;padding:16px 0 15px;margin-top:8px}
+.kicker{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a9512c;font-weight:800;margin:0}
+h1{font-size:22px;line-height:1.28;margin:5px 0 6px;letter-spacing:-.01em}
+header p.lede{margin:0;font-size:13.5px;color:var(--ink2);max-width:38em}
+main{padding:14px 0 26px}
+h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:0 0 14px}
+.box-warn{border:2px solid var(--action);background:#fff7f2}
+.box-ok{border:2px solid #9cc2ab;background:var(--sage)}
+.box-err{border:2px solid #e2b4a6;background:var(--redbg)}
+.stamp{margin:0;font-size:12px;color:var(--ink3);font-weight:700}
+.stamp b{color:var(--ink2)}
+.chg-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.chg-list li{display:flex;gap:8px;align-items:flex-start;padding:9px 10px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.chg-list .tx{flex:1;min-width:0}
+.chg-list b{display:block;font-size:14.5px;line-height:1.32}
+.chg-list small{display:block;margin-top:2px;font-size:12.5px;line-height:1.45;color:var(--ink2)}
+.chg-list a{color:var(--brand);font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap}
+.badge{display:inline-block;flex:0 0 auto;font-size:11px;font-weight:800;letter-spacing:.02em;border-radius:999px;padding:2px 8px;line-height:1.5;white-space:nowrap}
+.b-closed{color:var(--red);background:var(--redbg);border:1px solid #f0c2b8}
+.b-notice{color:var(--amber);background:var(--amberbg);border:1px solid #ead595}
+.b-open{color:var(--ok);background:var(--okbg);border:1px solid #cfe0d6}
+.b-unknown{color:var(--grey);background:var(--greybg);border:1px solid #ddd6ca}
+.ok-line{margin:8px 0 0;font-size:14.5px;line-height:1.5;font-weight:700;color:var(--ok)}
+.sum-line{margin:8px 0 0;font-size:13px;color:var(--ink2)}
+.lag{margin:8px 0 0;padding:7px 9px;border-radius:9px;background:var(--amberbg);border:1px solid #ead595;color:var(--amber);font-size:12.5px;font-weight:700}
+.sub-h{margin:12px 0 0;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3);font-weight:800}
+.sub-list{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px}
+.sub-list li{font-size:13px;line-height:1.45;color:var(--ink2);padding:7px 9px;border:1px dashed #d9cdb9;border-radius:10px;background:#fffdf9}
+.sub-list a{color:var(--brand);font-weight:700;text-decoration:none}
+.acts{margin:0 0 12px}
+.shareb{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:50px;
+border:0;border-radius:14px;background:var(--brand);color:#fff;font:800 15px/1.2 inherit;cursor:pointer;
+box-shadow:0 2px 8px rgba(63,107,85,.18);-webkit-tap-highlight-color:transparent}
+.shareb:active{background:#35604b}
+.copynote{margin:8px 0 0;font-size:12.5px;font-weight:700;color:var(--ok);text-align:center}
+.copynote.bad{color:var(--warn)}
+.urld{margin:8px 0 0}
+.urld summary{font-size:11.5px;font-weight:700;color:var(--ink3);cursor:pointer;padding:2px 0}
+.urld input{display:block;width:100%;margin:5px 0 0;font-family:var(--mono);font-size:11.5px;color:var(--ink2);
+background:#fff;border:1px solid #e6dbc9;border-radius:9px;padding:8px 9px;min-height:38px}
+.stops{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.stop{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px;box-shadow:0 1px 1px rgba(35,30,24,.03)}
+.stop-h{display:flex;gap:9px;align-items:flex-start}
+.no{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--brand);color:#fff;font-size:12px;font-weight:800;margin-top:1px}
+.stop-b{flex:1;min-width:0}
+.stop h3{margin:0;font-size:15px;line-height:1.32;letter-spacing:-.005em}
+.stop .area{margin:2px 0 0;font-size:12px;color:var(--ink3);font-weight:600}
+.stop .hrs{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:var(--ink2)}
+.stop .st-row{margin:6px 0 0;display:flex;gap:7px;align-items:flex-start;font-size:12.5px;line-height:1.45;color:var(--ink2)}
+.stop .st-row .badge{margin-top:1px}
+.stop .lk{margin:6px 0 0;font-size:12px;font-weight:700}
+.stop .lk a{color:var(--brand);text-decoration:none;margin-right:10px}
+.fine{margin:12px 0 0;font-size:12px;line-height:1.5;color:var(--ink3)}
+.fine a{color:var(--brand);font-weight:700}
+.samples{display:grid;gap:9px;margin:10px 0 0}
+.samples a{display:block;padding:12px 13px;border:1px solid #dfd2bf;border-radius:13px;background:#fffdfa;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;line-height:1.35;-webkit-tap-highlight-color:transparent}
+.samples a:active{background:#fbf1e3}
+.samples small{display:block;margin-top:3px;font-size:12px;font-weight:600;color:var(--ink2)}
+.samples .tagn{display:inline-block;margin-right:5px;font-size:11px;font-weight:800;color:#a9512c;letter-spacing:.03em;text-transform:uppercase}
+.how{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--ink2)}
+.how li{margin:3px 0}
+.loading{margin:14px 0;font-size:14px;color:var(--ink2);text-align:center}
+</style>
+<link rel="stylesheet" href="/assets/ktb-install.css?v=20261231a">
+</head>
+<body>
+<div class="wrap top"><a href="/">Korea Travel Bible</a> › Live companion link</div>
+<header>
+  <div class="wrap">
+    <p class="kicker">Live companion link · EN pilot</p>
+    <h1>One link that shows what changed on your route today</h1>
+    <p class="lede">Send your route to whoever travels with you. The link carries only place numbers (1–109) and an optional date — each time it opens, it reads today's checked list and puts closures, notices and alerts at the top.</p>
+  </div>
+</header>
+<main class="wrap">
+  <p class="loading" id="stateLoading">Loading today's check…</p>
+
+  <!-- the link has no place numbers yet: introduce the tool + two samples -->
+  <section id="stateIntro" hidden>
+    <div class="box">
+      <h2>What is a live companion link?</h2>
+      <p style="margin:6px 0 0;font-size:13.5px;line-height:1.55;color:#5c5348">It is this page with place numbers in the address, like <b>/route/?s=13,17,45&amp;d=2027-01-01</b>. Nothing is stored on a server: your browser reads the same daily data files that power the live at-a-glance pages, then shows a “What changed on this route” card with the time the list was checked.</p>
+      <ol class="how">
+        <li>Pick places from <a href="/hub/nearby/" style="color:#3f6b55;font-weight:700">the 109-place map list</a> and tap a saved-places share button — or build a link with numbers as above.</li>
+        <li>Open it any day. Closures, notices and city alerts for that date come first.</li>
+        <li>Send the same link again tomorrow: it reloads the check by itself.</li>
+      </ol>
+    </div>
+    <div class="box">
+      <h2>Try a sample route</h2>
+      <div class="samples">
+        <a href="/route/?s=10,4,9,16,74,15,70"><span class="tagn">Today</span>Seoul day-1 route · 7 stops<small>Namdaemun → Myeongdong → Namsan → Hongdae · opens with today's status</small></a>
+        <a href="/route/?s=13,17,16,45,67&amp;d=2027-01-01"><span class="tagn">New Year's Day</span>What changes on 1 Jan 2027<small>DDP and The Hyundai Seoul are closed · N Seoul Tower observatory has a notice</small></a>
+      </div>
+      <p class="fine">Samples use real place numbers from the 109-place list. The second one also shows a future date: closing rules come from the operators' own published closing days, and every morning's re-check is reflected the next time the link opens.</p>
+    </div>
+    <div class="box" id="introBad" hidden>
+      <p class="ok-line" style="color:#8c3f18">That link carried no valid place numbers (1–109). Pick a sample above, or open the <a href="/hub/nearby/" style="color:#3f6b55">109-place list</a> and share from there.</p>
+    </div>
+  </section>
+
+  <!-- the daily files could not be loaded: say so and hand over the official live pages -->
+  <section id="stateError" hidden>
+    <div class="box box-err">
+      <h2>Today's check could not load</h2>
+      <p style="margin:6px 0 0;font-size:13.5px;line-height:1.55;color:#5c5348">This page reads the daily check files when it opens. The network blocked them just now — open the live pages instead, or try this link again in a minute:</p>
+      <p style="margin:10px 0 0;font-size:14px;font-weight:700"><a href="/open-today/" style="color:#3f6b55">Open today &amp; tomorrow — 109 places ↗</a><br><a href="/en/alerts/" style="color:#3f6b55">Today's alerts and changes ↗</a></p>
+    </div>
+  </section>
+
+  <!-- the live route -->
+  <section id="stateRoute" hidden>
+    <div class="box box-warn" id="changeBox" role="status" aria-live="polite"></div>
+    <div class="acts">
+      <button type="button" class="shareb" id="shareBtn"><span aria-hidden="true">📤</span><span>Send this link to a travel buddy</span></button>
+      <p class="copynote" id="shareNote" hidden aria-live="polite"></p>
+      <details class="urld"><summary>Or copy this link:</summary><input type="text" id="urlBox" readonly aria-label="This route's live companion link"></details>
+    </div>
+    <h2 id="listHead">Your stops</h2>
+    <p class="stamp" id="listStamp"></p>
+    <ol class="stops" id="stopList"></ol>
+    <p class="fine">This link carries only the place numbers and the date — no name, account or location. Status comes from the same checked files as <a href="/open-today/">Open today</a> and <a href="/en/alerts/">Today's alerts</a>. <a href="/route/">Make another companion link</a></p>
+  </section>
+</main>
+
+<script defer src="/assets/ktb-analytics.js?v=20261231a"></script>
+<script defer src="/assets/ktb-install.js?v=20261231a"></script>
+<script>
+(function () {
+  'use strict';
+  var DATA = '/hub/data/';
+  var WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var HREF_ALERTS = '/en/alerts/';
+  var params = new URLSearchParams(location.search);
+  var raw = params.get('s') || '';
+  var nums = [];
+  raw.split(',').forEach(function (x) {
+    var n = parseInt(x, 10);
+    if (n >= 1 && n <= 109 && nums.indexOf(n) < 0) nums.push(n);
+  });
+  if (nums.length > 20) nums = nums.slice(0, 20);
+  var hadParam = raw.length > 0;
+  var dparam = /^\d{4}-\d{2}-\d{2}$/.test(params.get('d') || '') ? params.get('d') : null;
+  var $ = function (id) { return document.getElementById(id); };
+  var CLOS = null, AL = null, ROWS = [];
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function parseYmd(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+    return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null;
+  }
+  function ymd(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function shiftDay(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  function nthOfMonth(d) { return Math.floor((d.getDate() - 1) / 7) + 1; }
+  function kstToday() {
+    try {
+      var p = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' })
+        .formatToParts(new Date()).reduce(function (o, x) { o[x.type] = x.value; return o; }, {});
+      return p.year + '-' + p.month + '-' + p.day;
+    } catch (e) { return ymd(new Date()); }
+  }
+  function fmtLong(ds) {
+    var d = parseYmd(ds); if (!d) return ds;
+    try { return new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }).format(d); }
+    catch (e) { return ds; }
+  }
+  function fmtShort(ds) {
+    var d = parseYmd(ds); if (!d) return ds || '';
+    try { return new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }).format(d); }
+    catch (e) { return ds; }
+  }
+  function stampText(checkedAt, dataDate) {
+    var m = /^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})/.exec(checkedAt || '');
+    if (m) return m[1] + ' ' + m[2] + ' KST';
+    return (dataDate || '') + ' KST';
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function track(name, p) {
+    try {
+      if (typeof window.ktbTrack === 'function') window.ktbTrack(name, p || {});
+      else if (typeof window.gtag === 'function') window.gtag('event', name, p || {});
+    } catch (e) {}
+  }
+  function firstSentence(txt, max) {
+    txt = String(txt || '').replace(/\s+/g, ' ').trim();
+    if (!txt) return '';
+    var m = txt.match(/^.*?[.!?](\s|$)/);
+    var s = m ? m[0].trim() : txt;
+    if (s.length > max) s = s.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
+    return s;
+  }
+
+  /* ---- closing-day rules (same file and rule as /hub/nearby/'s date filter) ---- */
+  function holidayOf(ds) {
+    var a = (CLOS && CLOS.holidays) || [];
+    for (var i = 0; i < a.length; i++) if (a[i].date === ds) return a[i];
+    return null;
+  }
+  function holMatch(list, h) {
+    if (!list || !h) return false;
+    for (var i = 0; i < list.length; i++) {
+      var k = list[i];
+      if (k === 'ph') return true;
+      if (k === 'lunar' && h.kind.indexOf('lunar') === 0) return true;
+      if (k === h.kind) return true;
+    }
+    return false;
+  }
+  function spotClos(no) { return (CLOS && CLOS.spots && CLOS.spots[String(no)]) || null; }
+  function shiftedTo(c, d) {
+    if (!c.w) return false;
+    for (var k = 1; k <= 6; k++) {
+      var h = shiftDay(d, -k);
+      if (!holidayOf(ymd(h))) continue;
+      if (c.w.indexOf(h.getDay()) === -1) continue;
+      if (c.nth && c.nth.indexOf(nthOfMonth(h)) === -1) continue;
+      var all = true;
+      for (var j = 1; j < k; j++) { if (!holidayOf(ymd(shiftDay(d, -j)))) { all = false; break; } }
+      return all;
+    }
+    return false;
+  }
+  function closureOf(no, ds) {
+    var c = spotClos(no); if (!c) return null;
+    var d = parseYmd(ds); if (!d) return null;
+    var wd = d.getDay(), h = holidayOf(ds);
+    if (h && holMatch(c.hol, h)) return { k: 'hol', h: h };
+    if (c.w && c.w.indexOf(wd) !== -1 && (!c.nth || c.nth.indexOf(nthOfMonth(d)) !== -1)) {
+      if (c.shift && h) return null;
+      return { k: 'wk', wd: wd };
+    }
+    if (c.shift && !h && shiftedTo(c, d)) return { k: 'wk', wd: wd, moved: true };
+    return null;
+  }
+  function noticeActive(n, ds) {
+    if (!n) return false;
+    var f = n.from, t = n.to;
+    if (f && ds < f) return false;
+    if (t && ds > t) return false;
+    return !!(f || t);
+  }
+  function holNameByKind(kind) {
+    var a = (CLOS && CLOS.holidays) || [];
+    for (var i = 0; i < a.length; i++) {
+      if (a[i].kind === kind) return (a[i].n && a[i].n.en) || kind;
+    }
+    return kind;
+  }
+  function reasonText(r) {
+    if (!r) return '';
+    if (r === 'hours_change') return 'Hours changed';
+    if (r === 'notice') return 'Has a notice';
+    if (r.indexOf('holiday_') === 0) return 'Public holiday: ' + holNameByKind(r.slice(8));
+    if (r.indexOf('regular_') === 0) {
+      var w = r.slice(8);
+      if (/_shift$/.test(w)) return 'Regular closing day moved by a public holiday (' + w.replace('_shift', '') + ')';
+      return 'Regular closing day (' + w + ')';
+    }
+    return '';
+  }
+  function alertForSpot(no, target) {
+    var a = (AL && AL.alerts) || [];
+    for (var i = 0; i < a.length; i++) {
+      if (a[i].spotNo !== no) continue;
+      if (a[i].from && target < a[i].from) continue;
+      if (a[i].to && target > a[i].to) continue;
+      return a[i];
+    }
+    return null;
+  }
+  function relevantAlerts(target) {
+    var a = (AL && AL.alerts) || [];
+    var out = a.filter(function (x) {
+      if (x.from && target < x.from) return false;
+      if (x.to && target > x.to) return false;
+      if (typeof x.priority === 'number' && x.priority <= 0) return true;
+      if (typeof x.spotNo === 'number' && nums.indexOf(x.spotNo) >= 0) return true;
+      var b = ((x.brief && x.brief.en) || ((x.title && x.title.en) || '')).toLowerCase();
+      for (var i = 0; i < ROWS.length; i++) {
+        var nm = ROWS[i].name.toLowerCase();
+        if (nm.length >= 10 && b.indexOf(nm) >= 0) return true;
+      }
+      return false;
+    });
+    out.sort(function (p, q) { return (p.priority || 0) - (q.priority || 0); });
+    return out.slice(0, 3);
+  }
+
+  function show(id, on) { var el = $(id); if (el) el.hidden = !on; }
+
+  function render(docs) {
+    var spotsDoc = docs[0], stDoc = docs[1], closDoc = docs[2], alDoc = docs[3];
+    CLOS = closDoc; AL = alDoc;
+    var byNo = {};
+    (spotsDoc.spots || []).forEach(function (s) { byNo[s.no] = s; });
+    var meta = stDoc.meta || {};
+    var dataDate = meta.updated || (spotsDoc.meta || {}).verifiedDate || '';
+    var checkedAt = meta.checkedAt || '';
+    var stamp = stampText(checkedAt, dataDate);
+    var todayK = kstToday();
+    var target = dparam || todayK;
+    var isToday = target === dataDate;
+
+    ROWS = nums.map(function (no) {
+      var s = byNo[no] || null;
+      var st = (stDoc.spots || {})[String(no)] || null;
+      var name = (s && s.en) || (st && st.name && st.name.en) || ('Place #' + no);
+      var grp = (st && st.grp) || (s && s.grp) || '';
+      var city = (st && st.city) || (s && s.city) || '';
+      var row = {
+        no: no, s: s, name: name,
+        area: [grp, city].filter(Boolean).join(' · '),
+        hours: (s && s.hours && s.hours.en) || '',
+        state: 'open', label: '', detail: ''
+      };
+      if (isToday && st) {
+        if (st.status === 'closed_today') {
+          row.state = 'closed'; row.label = 'Closed today';
+          row.detail = reasonText(st.reason) || 'Published closing day';
+        } else if (st.status === 'notice') {
+          row.state = 'notice';
+          row.label = st.reason === 'hours_change' ? 'Hours changed' : 'Notice';
+          var n = s && s.notice;
+          if (n && noticeActive(n, target)) row.detail = firstSentence(n.en, 150);
+          else { var al = alertForSpot(no, target); if (al) row.detail = firstSentence(al.brief && al.brief.en, 150); }
+        } else if (st.status === 'unknown') {
+          row.state = 'unknown'; row.label = 'Checked weekly';
+          row.detail = 'Last checked ' + fmtShort(st.verified || '');
+        } else {
+          row.state = 'open'; row.label = 'Open';
+        }
+      } else {
+        var cl = closureOf(no, target);
+        var n2 = s && s.notice;
+        if (cl) {
+          row.state = 'closed';
+          row.label = 'Closed ' + fmtShort(target).replace(/ \d{4}$/, '');
+          row.detail = cl.k === 'hol' ? ((cl.h.n && cl.h.n.en) || 'Public holiday') : ('Regular closing day (' + WD[cl.wd] + ')');
+        } else if (n2 && noticeActive(n2, target)) {
+          row.state = 'notice'; row.label = 'Notice';
+          row.detail = firstSentence(n2.en, 150);
+        } else {
+          row.state = 'open'; row.label = 'No closure listed';
+        }
+      }
+      return row;
+    });
+
+    var closed = ROWS.filter(function (r) { return r.state === 'closed'; });
+    var noticed = ROWS.filter(function (r) { return r.state === 'notice'; });
+    var unknown = ROWS.filter(function (r) { return r.state === 'unknown'; });
+    var changed = closed.concat(noticed);
+    var alerts = relevantAlerts(target);
+
+    /* ---- top box: "What changed on this route today" ---- */
+    var box = $('changeBox');
+    var head = isToday ? 'What changed on this route today' : 'What changes on this route on ' + fmtLong(target);
+    var h = '<h2>' + esc(head) + '</h2>' +
+      '<p class="stamp">Checked <b>' + esc(stamp) + '</b> · ' + ROWS.length + ' stop' + (ROWS.length === 1 ? '' : 's') +
+      (dparam ? ' · date ' + esc(fmtShort(target)) : '') + '</p>';
+    if (isToday && dataDate < todayK) {
+      h += '<p class="lag">Today\'s morning check has not been published yet — the latest list is dated ' + esc(fmtShort(dataDate)) + '. This card shows that check.</p>';
+    }
+    if (changed.length) {
+      h += '<p class="sum-line"><b>' + closed.length + '</b> closed · <b>' + noticed.length + '</b> with a notice</p>';
+      h += '<ul class="chg-list">' + changed.map(function (r) {
+        var badge = r.state === 'closed' ? 'b-closed' : 'b-notice';
+        return '<li><span class="badge ' + badge + '">' + esc(r.state === 'closed' ? 'Closed' : 'Notice') + '</span>' +
+          '<span class="tx"><b>' + esc(r.name) + '</b>' +
+          (r.detail ? '<small>' + esc(r.detail) + '</small>' : '') + '</span></li>';
+      }).join('') + '</ul>';
+    } else if (isToday) {
+      if (!unknown.length) {
+        h += '<p class="ok-line">All ' + ROWS.length + ' saved stops on this route are open as checked (' + esc(dataDate) + ' KST).</p>';
+      } else {
+        h += '<p class="ok-line">No closures or notices among the ' + (ROWS.length - unknown.length) + ' stops checked today. ' +
+          unknown.length + ' stop' + (unknown.length === 1 ? ' is' : 's are') + ' checked weekly.</p>';
+      }
+    } else {
+      h += '<p class="ok-line">No closure published for ' + esc(fmtShort(target)) + ' among these ' + ROWS.length + ' stops. Closing days follow each operator\'s published rule — reopen this link on the day for the morning check.</p>';
+    }
+    if (unknown.length) {
+      h += '<p class="sub-h">Checked weekly — not re-checked today</p>' +
+        '<ul class="sub-list">' + unknown.map(function (r) {
+          return '<li><b>' + esc(r.name) + '</b> — ' + esc(r.detail || 'checked weekly') + '</li>';
+        }).join('') + '</ul>';
+    }
+    if (alerts.length) {
+      h += '<p class="sub-h">Alerts for this date (city-wide)</p><ul class="sub-list">' + alerts.map(function (a) {
+        var brief = (a.brief && a.brief.en) || (a.title && a.title.en) || '';
+        var href = (a.href && (a.href.en || a.href)) || HREF_ALERTS;
+        var lt = (a.linkText && a.linkText.en) || 'details';
+        return '<li>' + esc(brief) + ' <a href="' + esc(typeof href === 'string' ? href : HREF_ALERTS) + '">' + esc(lt) + ' ↗</a></li>';
+      }).join('') + '</ul>';
+    }
+    box.innerHTML = h;
+    box.className = 'box ' + (changed.length ? 'box-warn' : 'box-ok');
+
+    /* ---- route list ---- */
+    $('listHead').textContent = 'Your stops (' + ROWS.length + ')';
+    $('listStamp').textContent = 'Status for ' + (isToday ? 'today, ' : fmtShort(target) + ', ') + 'as checked ' + stamp;
+    $('stopList').innerHTML = ROWS.map(function (r, i) {
+      var bcls = 'b-' + r.state;
+      var openPage = '/open-today/#spot-' + r.no;
+      var gmap = (r.s && r.s.google) || '';
+      return '<li class="stop"><div class="stop-h"><span class="no" aria-hidden="true">' + (i + 1) + '</span>' +
+        '<div class="stop-b"><h3>' + esc(r.name) + '</h3>' +
+        (r.area ? '<p class="area">' + esc(r.area) + '</p>' : '') +
+        (r.hours ? '<p class="hrs">' + esc(r.hours) + '</p>' : '') +
+        '<p class="st-row"><span class="badge ' + bcls + '">' + esc(r.label) + '</span>' +
+        (r.detail ? '<span>' + esc(r.detail) + '</span>' : '') + '</p>' +
+        '<p class="lk"><a href="' + openPage + '">Open today page ↗</a>' +
+        (gmap ? '<a href="' + esc(gmap) + '" target="_blank" rel="noopener">Google Maps ↗</a>' : '') +
+        '</p></div></div></li>';
+    }).join('');
+
+    var url = routeUrl();
+    $('urlBox').value = url;
+    show('stateLoading', false); show('stateIntro', false); show('stateError', false); show('stateRoute', true);
+
+    var offset = isToday ? 0 : (target === ymd(shiftDay(parseYmd(dataDate) || new Date(), 1)) ? 1 : 2);
+    track('companion_open', { stops: ROWS.length, changed: changed.length, date_offset: offset, has_date: dparam ? 1 : 0 });
+  }
+
+  function routeUrl() {
+    return location.origin + '/route/?s=' + nums.join(',') + (dparam ? '&d=' + dparam : '');
+  }
+
+  function copyText(url, method) {
+    var note = $('shareNote');
+    function ok(m) {
+      note.hidden = false; note.className = 'copynote';
+      note.textContent = 'Link copied — send it to whoever travels with you.';
+      track('companion_share', { method: m, stops: nums.length });
+    }
+    function legacy() {
+      var i = document.createElement('textarea');
+      i.value = url; i.setAttribute('readonly', '');
+      i.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0';
+      document.body.appendChild(i); i.select();
+      var done = false;
+      try { done = document.execCommand('copy'); } catch (e) { done = false; }
+      document.body.removeChild(i);
+      if (done) ok('exec_copy');
+      else { note.hidden = false; note.className = 'copynote bad'; note.textContent = 'Copy the link from the box below and send it.'; track('companion_share', { method: 'manual', stops: nums.length }); }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () { ok('clipboard'); }, legacy);
+    } else legacy();
+  }
+
+  function doShare() {
+    var url = routeUrl();
+    if (navigator.share) {
+      navigator.share({
+        title: 'My Korea route — what changed today',
+        text: 'Our route of ' + nums.length + ' stops, re-checked every morning. Closures and notices sit at the top of the link.',
+        url: url
+      }).then(function () {
+        track('companion_share', { method: 'web_share', stops: nums.length });
+      }).catch(function (err) {
+        if (err && err.name === 'AbortError') return;
+        copyText(url, 'clipboard');
+      });
+      return;
+    }
+    copyText(url, 'clipboard');
+  }
+
+  function fail() {
+    show('stateLoading', false); show('stateRoute', false); show('stateIntro', false); show('stateError', true);
+  }
+
+  function init() {
+    if (!nums.length) {
+      show('stateLoading', false);
+      show('stateIntro', true);
+      if (hadParam) show('introBad', true);
+      return;
+    }
+    $('shareBtn').addEventListener('click', doShare);
+    var box = $('urlBox');
+    box.addEventListener('focus', function () { this.select(); });
+    box.addEventListener('click', function () { this.select(); });
+    var v = kstToday().replace(/-/g, '');
+    Promise.all([
+      fetch(DATA + 'spots.json?v=' + v).then(okJson),
+      fetch(DATA + 'spot-status.json?v=' + v).then(okJson),
+      fetch(DATA + 'spot-closures.json?v=' + v).then(okJson),
+      fetch(DATA + 'today-alerts.json?v=' + v).then(okJson)
+    ]).then(function (docs) { render(docs); }).catch(fail);
+  }
+  function okJson(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body>
+</html>

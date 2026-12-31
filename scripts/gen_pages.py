@@ -2506,6 +2506,15 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
                     "".join(cards)))
     prose_html = ('<div class="ds-prose">%s%s%s%s</div>'
                   % (brief_html, walk_html, qa_html, sib))
+    # Live companion link pilot (2026-12-31, EN only): the listed place numbers
+    # open as /route/?s=… so a reader can send the list as a link that reloads
+    # today's closures and notices.
+    if lang == "en" and spots:
+        _live_nos = ",".join(str(s["no"]) for s in spots[:20])
+        _live_line = ('<p class="ds-live"><b>Live companion link.</b> Send this list as one link that '
+                      'shows what changed today: <a href="/route/?s=%s">open %d places as a live route &rarr;</a></p>'
+                      % (_live_nos, min(len(spots), 20)))
+        prose_html = prose_html.replace('<div class="ds-prose">', '<div class="ds-prose">' + _live_line, 1)
     kml_line = ('<a class="ds-kml" href="%s" download="Korea_Local_Guide_Spots_109.kml">'
                 '<i aria-hidden="true">\U0001F5FA\uFE0F</i><span>%s</span></a>'
                 % (E(KML_URL), E(DS_T[lang]["kml"])))
@@ -2839,6 +2848,11 @@ def idx_page(lang, defs, hol_defs, npages, d, n_places, data):
     top = near_body_html("/near/", lang) + ('<section class="idx">%s%s</section>'
            % (sib_row(t["hol"], top_hol), sib_row(t["clos"], top_clos))
            if top_hol or top_clos else "")
+    if lang == "en":
+        top = ('<section class="idx"><p class="sib"><b>Live companion link</b> '
+               '<a href="/route/?s=10,4,9,16,74,15,70">Seoul day 1 &middot; 7 stops</a> &middot; '
+               '<a href="/route/?s=13,17,16,45,67&amp;d=2027-01-01">1 Jan 2027 sample</a> '
+               '&mdash; one link that shows what changed on the route today.</p></section>') + top
     bottom = ('<p class="sib"><a href="%s">%s</a> · <a href="%s">%s</a></p>'
               % (E(HUB[lang]), E(t["map"]), E(TOOLS[lang]), E(t["tools"])))
     ld = ""

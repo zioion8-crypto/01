@@ -500,7 +500,7 @@ var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hi
     <div class="p2-sheet-hd"><h2 id="p2-sheet-h">Tonight's route</h2><button type="button" class="p2-sheet-x" data-p2-close aria-label="Close">✕</button></div>
     <ol class="p2-stops" data-p2-stops></ol>
     <p class="p2-nav-note">Opens a Naver Map search result — start walking directions with the Directions button inside the Naver Map app.</p>
-    <div class="p2-sheet-acts"><a class="p2-primary" data-lang="en" href="/hub/speak/">What to say</a><a data-lang="en" href="/tools/order-card/">Order card</a><button type="button" data-p2-share>Copy share link</button><a href="/hub/nearby/?saved=1" data-p2-nearby>Open in the map list</a></div>
+    <div class="p2-sheet-acts"><a class="p2-primary" data-lang="en" href="/hub/speak/">What to say</a><a data-lang="en" href="/tools/order-card/">Order card</a><button type="button" data-p2-share>Copy share link</button><a href="/route/" data-p2-live>Live companion link — today's changes</a><a href="/hub/nearby/?saved=1" data-p2-nearby>Open in the map list</a></div>
   </div>
 </div>
 <!-- KTB-P2:FEED-END -->
@@ -565,8 +565,11 @@ var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hi
 .ktb-d1row .ic{font-size:19px;line-height:1.2;flex:0 0 auto}
 .ktb-d1row b{display:block;font-size:14px;line-height:1.35;letter-spacing:-.005em}
 .ktb-d1row small{display:block;margin-top:3px;font-size:12px;line-height:1.45;color:#5c5348}
+.ktb-d1live{display:block;margin:6px 0 0;padding:9px 12px;border:1px solid #cfe0d6;border-radius:12px;background:#eaf1ec;color:#2f5744;font-size:12.5px;font-weight:800;line-height:1.4;text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.ktb-d1live:active{background:#dcebe1}
 </style>
 <a class="ktb-d1row" href="/hub/nearby/#day1"><span class="ic" aria-hidden="true">🗺️</span><span><b>Seoul day-1 route — 7 stops, hours &amp; prices, all free</b><small>Namdaemun → Myeongdong → Namsan → Hongdae · one button sends it to whoever travels with you →</small></span></a>
+<a class="ktb-d1live" href="/route/?s=10,4,9,16,74,15,70">🔗 Live companion link — see what changed on this route today →</a>
 
 <style>
 /* KTB-PLUS-ROW (2026-12-04) — the paid option as one quiet row under the free 1·2·3,

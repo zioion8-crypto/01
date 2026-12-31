@@ -315,6 +315,10 @@
     if (h) h.textContent = shared ? (t.title + ' · ' + nums.length) : t.title;
     var copy = sheet.querySelector('[data-p2-share]');
     if (copy) copy.textContent = t.copy;
+    /* Live companion link (2026-12-31): the saved numbers go into /route/?s=… so
+       the link reloads today's closures and notices each time it opens. */
+    var live = sheet.querySelector('[data-p2-live]');
+    if (live) live.href = '/route/?s=' + nums.join(',');
     var nb = sheet.querySelector('[data-p2-nearby]');
     if (nb) nb.textContent = t.nearby;
     sheet.hidden = false;
