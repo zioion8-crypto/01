@@ -1,6 +1,6 @@
 # Pillar 1 1회 설정 체크리스트 (회장님 복붙용 · 2026-12-31)
 
-1. Google Sheets **KTB_마스터_운영대장**(`14BVZHW2EAM3oc4FOys6QsbTyhlFC2sb2OhSHjnYs1Js`) → 메뉴 **Extensions › Apps Script**.
+1. Google Sheets **KTB_마스터_운영대장**을 연 상태에서 메뉴 **Extensions › Apps Script**.
 2. `ops/apps_script_bridge.gs` **전체 복사 → 붙여넣고 저장**(프로젝트 이름 예: `KTB-Pillar1-Bridge`).
 3. 왼쪽 **Project Settings › Script properties**에 아래 5개를 **Add script property**로 한 줄씩 추가.
 
@@ -10,7 +10,7 @@
    | `GH_REPO` | `01` |
    | `GH_PAT` | GitHub Fine-grained PAT — **Issues: Read/Write + Contents: Read** 만 (저장소 `zioion8-crypto/01` 한정) |
    | `WEBHOOK_SHARED_SECRET` | 임의의 길고 복잡한 문자열(비밀번호 생성기 32자+) |
-   | `LEDGER_SHEET_ID` | `14BVZHW2EAM3oc4FOys6QsbTyhlFC2sb2OhSHjnYs1Js` |
+   | `LEDGER_SHEET_ID` | 운영대장 시트 ID — 시트 주소 `docs.google.com/spreadsheets/d/<ID>/edit` 의 `<ID>` |
 
 4. 함수 드롭다운에서 `syncRecentGitHubIssues` 선택 → **Run** 1회 → 권한 승인. 운영대장에 **`자동동기화_감사미러`** 탭이 새로 생기고 최근 Issue가 보이면 성공.
 5. 왼쪽 **Triggers › Add Trigger**: `syncRecentGitHubIssues` · Time-driven · Minutes timer · **Every 15 minutes** → 저장.

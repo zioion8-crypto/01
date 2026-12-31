@@ -24,7 +24,7 @@
  *   GH_REPO=01
  *   GH_PAT=<Fine-grained PAT — Issues: Read/Write, Contents: Read>
  *   WEBHOOK_SHARED_SECRET=<임의의 긴 문자열 — doPost 호출자가 payload.secret 으로 보냄>
- *   LEDGER_SHEET_ID=14BVZHW2EAM3oc4FOys6QsbTyhlFC2sb2OhSHjnYs1Js
+ *   LEDGER_SHEET_ID=<운영대장 스프레드시트 ID — 시트 주소 /spreadsheets/d/<ID>/edit 의 <ID>>
  */
 
 const MIRROR_TAB = '자동동기화_감사미러';
