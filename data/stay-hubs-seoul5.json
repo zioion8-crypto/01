@@ -1,0 +1,203 @@
+{
+ "meta": {
+  "order": "myeongdong-euljiro > hongdae-yeonnam > jongno-insadong-ikseon > gangnam-yeoksam > samseong-coex",
+  "basis": "operating ledger row 1422 design pack",
+  "hotel_anchor_note": "170-hotel list not yet received in Drive as of 2027-01-01 01:52 KST; anchors are area-level only, no hotel names, prices or check-in times asserted. Insert names into #stay-near-hotels FAQ only after list receipt.",
+  "uniqueness_gate": 0.6
+ },
+ "hubs": [
+  {
+   "order": 1,
+   "hub_id": "seoul-myeongdong-euljiro",
+   "slug": "myeongdong-namdaemun",
+   "mode": "inject",
+   "stay_preset": "myeongdong",
+   "names": {
+    "en": "Myeongdong & Euljiro",
+    "ja": "明洞・乙支路",
+    "tw": "明洞・乙支路",
+    "cn": "明洞·乙支路",
+    "es": "Myeongdong y Euljiro"
+   },
+   "taxi": "명동역 (4호선) · 서울특별시 중구 퇴계로 126",
+   "transfer": {
+    "en": "Rail: AREX to Seoul Station, then Line 4. Bus: airport limousine 6015/6001 (separate timetable).",
+    "ja": "鉄道：AREXでソウル駅、4号線へ乗換。バス：空港リムジン6015・6001（時刻表は別）。",
+    "tw": "鐵路：AREX至首爾站轉4號線。巴士：機場巴士6015・6001（時刻表分開確認）。",
+    "cn": "铁路：AREX到首尔站换乘4号线。巴士：机场巴士6015·6001（时刻表分开确认）。",
+    "es": "Tren: AREX a la estación de Seúl y línea 4. Autobús: limusina aeroportuaria 6015/6001 (horario separado)."
+   },
+   "spots": {
+    "restaurants": [
+     4,
+     44,
+     37,
+     38
+    ],
+    "coffee_shops": [
+     40
+    ],
+    "attractions": [
+     10,
+     9,
+     43
+    ],
+    "walking_trails": []
+   },
+   "faq_focus": "shopping and central sights on foot, with Euljiro food alleys for the evening"
+  },
+  {
+   "order": 2,
+   "hub_id": "seoul-hongdae-yeonnam",
+   "slug": "hongdae-mapo",
+   "mode": "inject",
+   "stay_preset": "hongdae",
+   "names": {
+    "en": "Hongdae & Yeonnam",
+    "ja": "弘大・延南",
+    "tw": "弘大・延南",
+    "cn": "弘大·延南",
+    "es": "Hongdae y Yeonnam"
+   },
+   "taxi": "홍대입구역 (2호선·공항철도) · 서울특별시 마포구 양화로 160",
+   "transfer": {
+    "en": "Rail: AREX local train direct from Incheon Airport to Hongik University Station. Bus: night bus N6002 (separate timetable).",
+    "ja": "鉄道：仁川空港からAREX一般列車で弘大入口駅へ直通。バス：深夜バスN6002（時刻表は別）。",
+    "tw": "鐵路：仁川機場搭AREX一般列車直達弘大入口站。巴士：深夜巴士N6002（時刻表分開確認）。",
+    "cn": "铁路：仁川机场乘AREX普通列车直达弘大入口站。巴士：夜间巴士N6002（时刻表分开确认）。",
+    "es": "Tren: AREX local directo desde Incheon a Hongik University. Autobús: nocturno N6002 (horario separado)."
+   },
+   "spots": {
+    "restaurants": [
+     74,
+     71
+    ],
+    "coffee_shops": [
+     73,
+     76
+    ],
+    "attractions": [
+     15,
+     75,
+     72
+    ],
+    "walking_trails": [
+     70
+    ]
+   },
+   "faq_focus": "direct AREX access and late-evening streets, with Yeonnam for a calmer morning"
+  },
+  {
+   "order": 3,
+   "hub_id": "seoul-jongno-insadong",
+   "slug": "jongno-gwanghwamun",
+   "mode": "inject",
+   "stay_preset": "euljiro",
+   "names": {
+    "en": "Jongno, Insadong & Ikseon",
+    "ja": "鍾路・仁寺洞・益善洞",
+    "tw": "鐘路・仁寺洞・益善洞",
+    "cn": "钟路·仁寺洞·益善洞",
+    "es": "Jongno, Insadong e Ikseon"
+   },
+   "taxi": "종각역 (1호선) · 서울특별시 종로구 종로 51",
+   "transfer": {
+    "en": "Rail: AREX to Seoul Station, then Line 1 to Jonggak. Bus: airport limousine 6002/6015 (separate timetable).",
+    "ja": "鉄道：AREXでソウル駅、1号線で鍾閣へ。バス：空港リムジン6002・6015（時刻表は別）。",
+    "tw": "鐵路：AREX至首爾站轉1號線到鐘閣。巴士：機場巴士6002・6015（時刻表分開確認）。",
+    "cn": "铁路：AREX到首尔站换乘1号线到钟阁。巴士：机场巴士6002·6015（时刻表分开确认）。",
+    "es": "Tren: AREX a Seúl y línea 1 a Jonggak. Autobús: limusina 6002/6015 (horario separado)."
+   },
+   "spots": {
+    "restaurants": [
+     2,
+     64,
+     65
+    ],
+    "coffee_shops": [
+     6,
+     63,
+     69
+    ],
+    "attractions": [
+     59,
+     61,
+     67,
+     68,
+     14
+    ],
+    "walking_trails": [
+     68
+    ]
+   },
+   "faq_focus": "palaces, Insadong and Ikseon alleys, with Monday/Tuesday palace closures checked before you go"
+  },
+  {
+   "order": 4,
+   "hub_id": "seoul-gangnam-yeoksam",
+   "slug": "gangnam",
+   "mode": "inject",
+   "stay_preset": "gangnam",
+   "names": {
+    "en": "Gangnam Station & Yeoksam",
+    "ja": "江南駅・駅三",
+    "tw": "江南站・驛三",
+    "cn": "江南站·驿三",
+    "es": "Estación Gangnam y Yeoksam"
+   },
+   "taxi": "강남역 (2호선·신분당선) · 서울특별시 강남구 강남대로 396",
+   "transfer": {
+    "en": "Rail: Line 2 / Shinbundang to Gangnam Station. Bus: airport limousine 6009/6006 (separate timetable).",
+    "ja": "鉄道：2号線・新盆唐線で江南駅。バス：空港リムジン6009・6006（時刻表は別）。",
+    "tw": "鐵路：2號線·新盆唐線至江南站。巴士：機場巴士6009・6006（時刻表分開確認）。",
+    "cn": "铁路：2号线·新盆唐线到江南站。巴士：机场巴士6009·6006（时刻表分开确认）。",
+    "es": "Tren: línea 2 / Shinbundang a Gangnam. Autobús: limusina 6009/6006 (horario separado)."
+   },
+   "spots": {
+    "restaurants": [
+     19
+    ],
+    "coffee_shops": [],
+    "attractions": [],
+    "walking_trails": []
+   },
+   "faq_focus": "business, clinics and late transport on Line 2; verified food density here is thinner, so check solo conditions first"
+  },
+  {
+   "order": 5,
+   "hub_id": "seoul-samseong-coex",
+   "slug": "samseong-coex",
+   "mode": "new",
+   "stay_preset": "gangnam",
+   "names": {
+    "en": "Samseong & COEX",
+    "ja": "三成・COEX",
+    "tw": "三成・COEX",
+    "cn": "三成·COEX",
+    "es": "Samseong y COEX"
+   },
+   "taxi": "삼성역 (2호선) · 서울특별시 강남구 테헤란로 538",
+   "transfer": {
+    "en": "Rail: Line 2 to Samseong Station for COEX. Bus: airport limousine 6103 to COEX (separate timetable).",
+    "ja": "鉄道：2号線で三成駅、COEXへ。バス：空港リムジン6103でCOEX（時刻表は別）。",
+    "tw": "鐵路：2號線至三成站前往COEX。巴士：機場巴士6103至COEX（時刻表分開確認）。",
+    "cn": "铁路：2号线到三成站前往COEX。巴士：机场巴士6103到COEX（时刻表分开确认）。",
+    "es": "Tren: línea 2 a Samseong para COEX. Autobús: limusina 6103 a COEX (horario separado)."
+   },
+   "spots": {
+    "restaurants": [],
+    "coffee_shops": [
+     8
+    ],
+    "attractions": [
+     80,
+     11
+    ],
+    "walking_trails": [
+     11
+    ]
+   },
+   "faq_focus": "COEX events and indoor backup on Line 2, with the river park as the outdoor option"
+  }
+ ]
+}

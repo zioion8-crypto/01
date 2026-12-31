@@ -2091,13 +2091,13 @@ def agoda_near_card(lang, path, area):
         '<p class="ds-bk-t">%s</p>'
         '<p class="ds-bk-s">%s</p>'
         '<a class="ds-bk-go" href="%s" target="_blank" rel="sponsored noopener" '
-        'data-partner="agoda" data-category="hotel" data-lang="%s" '
+        'data-partner="agoda" data-category="hotel" %s'
         'data-placement="near-%s-agoda">%s</a>'
         '</li></ul>'
         '<p class="ds-bk-note">%s</p>'
         '</section>'
     ) % (E(title), E(t["aff"]), E(t["chk"]), E(title), E(t["sub"].format(area=area)),
-         E(href), lang, E(key), E(t["cta"]), E(t["note"]))
+         E(href), ("" if lang == "cn" else 'data-lang="%s" ' % lang), E(key), E(t["cta"]), E(t["note"]))
 
 
 HEART_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
@@ -2139,7 +2139,49 @@ def _attr_json(o):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose, idx_lbl=None, stay=""):
+# ---------------------------------------------------------------------------
+# 2027-01-01: stay-hub modules for the five Seoul stay bases (지뮤 patch pack
+# v2, data/stay-hubs-seoul5.json). The four bases that already have an area
+# page (myeongdong-namdaemun, hongdae-mapo, jongno-gwanghwamun, gangnam) get
+# the module inside that page; samseong-coex is rendered as its own area page
+# (see main). The module is emitted here, not hand-patched, so the 04:40 daily
+# rebuild keeps it (same reason as NEXT_STEP above).
+# ---------------------------------------------------------------------------
+_STAY_HUB = {}
+
+
+def _stay_hub_state():
+    if _STAY_HUB:
+        return _STAY_HUB
+    root = os.path.abspath(os.path.join(HERE, ".."))
+    try:
+        _here = os.path.dirname(os.path.abspath(__file__))
+        if _here not in sys.path:
+            sys.path.insert(0, _here)
+        import build_stay_hub_solutions as _sh
+        d = _sh.load_hubs(root)
+        spots = {s["no"]: s for s in json.load(open(os.path.join(root, "hub", "data", "spots.json"), encoding="utf-8"))["spots"]}
+        st = json.load(open(os.path.join(root, "hub", "data", "spot-status.json"), encoding="utf-8"))
+        _STAY_HUB.update(sh=_sh, hubs={"/near/seoul/%s/" % h["slug"]: h for h in d["hubs"]},
+                         spots=spots, status=st.get("spots", {}),
+                         checked=st.get("meta", {}).get("updated", ""))
+    except Exception as exc:      # a broken pack must not stop the /near/ build
+        _STAY_HUB["error"] = repr(exc)
+        print("stay-hub pack skipped:", exc, file=sys.stderr)
+    return _STAY_HUB
+
+
+def stay_hub_module(path, lang):
+    st = _stay_hub_state()
+    hub = (st.get("hubs") or {}).get(path)
+    if not hub:
+        return ""
+    # The page already carries its own FAQPage JSON-LD in four languages, so the
+    # module adds visible Q&A only there; cn pages stay script-free either way.
+    return st["sh"].module(hub, lang, st["spots"], st["status"], st["checked"], with_ld=False)
+
+
+def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose, idx_lbl=None, stay="", stay_hub=""):
     """The document every /near/ page is made of (stage 1, 2026-12-15).
 
     head (title · description · canonical · hreflang · og · JSON-LD · the one
@@ -2170,7 +2212,7 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 <p class="ds-crumb"><a href="%(home)s">%(brand)s</a> &#8250; <a href="%(idx)s">%(idx_lbl)s</a></p>
 </div>
 %(hero)s
-%(feed)s%(stay)s
+%(feed)s%(stay)s%(stay_hub)s
 %(prose)s
 <a class="ds-cta" href="%(hub)s">%(cta)s</a>
 <a class="ds-cta ds-cta--ghost" href="%(hub)s">%(cta2)s</a>
@@ -2178,7 +2220,7 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 <p class="ds-foot"><a href="%(pack)s">%(packline)s</a></p>
 """ % dict(home=E(HOME[lang]), logo=E(logo), brand=E(BRAND[lang]), langbar=langbar,
            idx=E(BASE[lang] + "/near/"), idx_lbl=E(idx_lbl or STR_EXTRA[lang]["near"]),
-           hero=hero, feed=feed, stay=("\n" + stay if stay else ""), prose=prose, hub=E(HUB[lang]), cta=E(t["cta"]),
+           hero=hero, feed=feed, stay=("\n" + stay if stay else ""), stay_hub=("\n" + stay_hub if stay_hub else ""), prose=prose, hub=E(HUB[lang]), cta=E(t["cta"]),
            cta2=E(t["cta2"]), aside=NEXT_STEP[lang], pack=E(PACK[lang]),
            packline=E(t["pack"]))
     return ("""<!doctype html><html lang="%s"><head><meta charset="utf-8">
@@ -2552,7 +2594,8 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
             ("/near/jeju/", JEJU_HUB[lang]["h1"])])
         prose_html = ('<div class="ds-prose"><p>%s</p></div>' % _links) + prose_html
     return ds_shell(lang, path, title, desc, url, alts, og, ld, hero,
-                    feed_html, prose_html, idx_lbl=ac["idx"], stay=stay_html)
+                    feed_html, prose_html, idx_lbl=ac["idx"], stay=stay_html,
+                    stay_hub=stay_hub_module(path, lang))
 
 
 # The tools index is one English page; the query-string per-language view is
@@ -2979,6 +3022,29 @@ def main():
     for c, L in early_by.items():
         if len(L) >= MIN_SPOTS:
             defs["/near/%s/open-early/" % slug(c)] = ("early", dict(c=c), L)
+
+    # 2027-01-01: the stay-hub pack's fifth base (samseong-coex) is rendered as
+    # its own area page; the other four bases already have an area page and get
+    # the module injected inside it (see stay_hub_module).
+    _shs = _stay_hub_state()
+    if _shs.get("hubs"):
+        _by_no = {s["no"]: s for s in spots}
+        for _path, _hub in sorted(_shs["hubs"].items()):
+            if _hub.get("mode") != "new":
+                continue
+            _list, _seen = [], set()
+            for _k in ("restaurants", "coffee_shops", "attractions", "walking_trails"):
+                for _no in _hub["spots"].get(_k, []):
+                    if _no in _seen or _no not in _by_no:
+                        continue
+                    _seen.add(_no)
+                    _list.append(_by_no[_no])
+            if len(_list) < MIN_SPOTS:
+                continue
+            _g = _hub["names"]["en"]
+            for _gk, _lk in (("groupsJa", "ja"), ("groupsZh", "tw"), ("groupsCn", "cn")):
+                data.setdefault(_gk, {}).setdefault("Seoul", {}).setdefault(_g, _hub["names"][_lk])
+            defs[_path] = ("area", dict(c="Seoul", g=_g), _list)
 
     # Closing-day pages: "Gyeongbokgung closed Tuesday, what to do instead".
     clos = json.load(open(CLOSURES, encoding="utf-8")) if os.path.exists(CLOSURES) else {}

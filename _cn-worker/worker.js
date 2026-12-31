@@ -411,6 +411,8 @@ const CN_PAGES = [
   { path: '/seoul-where-to-stay-5areas/', lastmod: '2026-12-27', priority: '0.85' },
   { path: '/seoul-winter-january/', lastmod: '2026-12-26', priority: '0.85' },
   { path: '/hub/nearby/cn/', lastmod: '2026-12-11', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2027-01-01 (지뮤 숙소거점 서울 5 패치팩 v2): the new stay-hub area page /near/seoul/samseong-coex/ (5 languages, zh-Hans canonical on this host). Needs a Worker deploy before it shows in this host's sitemap. */
+  { path: '/near/seoul/samseong-coex/', lastmod: '2027-01-01', priority: '0.8', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/arrival/', lastmod: '2026-12-20', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/checklist/', lastmod: '2026-12-12', priority: '0.8', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] }, /* 2098 lead magnet; needs Worker redeploy */
   /* 2026-12-09: the issue-timeline alert page (/cn/alerts/, the KORAIL strike notice
@@ -496,6 +498,7 @@ const CN_PAGES = [
 ];
 
 const LANG_PATH = {
+  '/near/seoul/samseong-coex/': { en: '/near/seoul/samseong-coex/', ja: '/ja/near/seoul/samseong-coex/', 'zh-Hant': '/tw/near/seoul/samseong-coex/', 'zh-Hans': '/near/seoul/samseong-coex/', es: '/es/near/seoul/samseong-coex/' },
   '/beyond-seoul/': { en: '/beyond-seoul/', ja: '/ja/beyond-seoul/', 'zh-Hant': '/tw/beyond-seoul/', 'zh-Hans': '/beyond-seoul/', es: '/es/beyond-seoul/' },
   '/cheat-sheet/': { en: '/cheat-sheet/', 'zh-Hans': '/cheat-sheet/', es: '/es/cheat-sheet/' },
   '/': { en: '/en/', ja: '/ja/', 'zh-Hant': '/tw/', 'zh-Hans': '/', es: '/es/' },

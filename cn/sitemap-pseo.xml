@@ -409,6 +409,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/near/seoul/rainy-day/"/>
   </url>
   <url>
+    <loc>https://cn.koreatravelbible.com/near/seoul/samseong-coex/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/near/seoul/samseong-coex/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/near/seoul/samseong-coex/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/near/seoul/samseong-coex/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/near/seoul/samseong-coex/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/near/seoul/samseong-coex/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/near/seoul/samseong-coex/"/>
+  </url>
+  <url>
     <loc>https://cn.koreatravelbible.com/near/seoul/seongsu/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
