@@ -154,6 +154,10 @@ function originCandidates(p) {
   if (CN_TOOL_PATHS.has(p.replace(/\/index\.html$/, '').replace(/\/$/, '') + '/')) {
     return ['/cn' + p.replace(/\/index\.html$/, '').replace(/\/$/, '') + '/'];
   }
+  // 2026-12-31 (지하 CN 색인 점검 P0): /tools/ on this host is the static Simplified
+  // Chinese tools hub at origin /cn/tools/ (self-canonical on cn.), not the shared
+  // English page whose canonical pointed at koreatravelbible.com/tools/.
+  if (p === '/tools/' || p === '/tools' || p === '/tools/index.html') return ['/cn/tools/', '/tools/'];
   // 819: root /cheat-sheet/ is English now; Chinese cheat sheet lives at /cn/cheat-sheet/.
   if (p === '/cheat-sheet/' || p === '/cheat-sheet') return ['/cn/cheat-sheet/'];
   if (isRootPath(p)) return [p, '/cn' + p];
@@ -462,6 +466,9 @@ const CN_PAGES = [
      spot-status pass, so its lastmod follows the spot pass like / and /hub/nearby/cn/
      (live: 'spots') instead of staying on the literal date it was first written. */
   { path: '/open-today/', lastmod: '2026-12-22', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2026-12-31 (지하 CN 색인 P0): the Simplified Chinese tools hub at /tools/ is now a
+     static zh-CN page of its own (origin /cn/tools/, self-canonical on this host). */
+  { path: '/tools/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'es', 'zh-Hans'] },
   /* 2026-12-21 (769): zh-Hans tool editions at /tools/<slug>/ on this host.
      2026-12-31 (트랙1 · P2-CN-TOOLS-EN-TITLE): all five are static zh-CN pages at
      origin /cn/tools/<slug>/ now (title·h1·og:title Chinese), so their lastmod moves. */
@@ -511,6 +518,7 @@ const LANG_PATH = {
     'zh-Hans': '/hub/shop/cn/',
     es: '/hub/shop/es/',
   },
+  '/tools/': { en: '/tools/', es: '/es/tools/', 'zh-Hans': '/tools/' },
   '/tools/map-bridge/': {
     en: '/tools/map-bridge/',
     ja: '/ja/tools/map-bridge/',

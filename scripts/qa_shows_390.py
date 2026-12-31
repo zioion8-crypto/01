@@ -117,7 +117,7 @@ def main():
         for raw in r["ld"]:
             doc = json.loads(raw)
             for node in doc.get("@graph", [doc]):
-                if node.get("@type") == "Event":
+                if node.get("@type") in ("Event", "TheaterEvent", "MusicEvent", "PerformingArtsEvent"):
                     events.append(node)
         ev_ok = all(e.get("startDate") and e.get("endDate") and (e.get("location") or {}).get("name") for e in events)
         print("JSON-LD events:", len(events), "· all dated + located:", ev_ok)

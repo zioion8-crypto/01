@@ -570,6 +570,20 @@ var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hi
 </style>
 <a class="ktb-d1row" href="/hub/nearby/#day1"><span class="ic" aria-hidden="true">🗺️</span><span><b>Seoul day-1 route — 7 stops, hours &amp; prices, all free</b><small>Namdaemun → Myeongdong → Namsan → Hongdae · one button sends it to whoever travels with you →</small></span></a>
 <a class="ktb-d1live" href="/route/?s=10,4,9,16,74,15,70">🔗 Live companion link — see what changed on this route today →</a>
+<!-- KTB-KN-BAND (2026-12-31): Korea Now — Shows & Stay one-page (internal links L1·L2) -->
+<style id="ktb-kn-css">
+.ktb-kn{margin:10px 0 0;padding:0;display:grid;gap:8px}
+.ktb-kn a{display:block;padding:11px 13px;border:1px solid #e2d6c3;border-radius:14px;background:linear-gradient(180deg,#fffdfa,#fdf6ec);text-decoration:none;color:#2b2620;-webkit-tap-highlight-color:transparent}
+.ktb-kn a:active{background:#fbf1e3}
+.ktb-kn .k{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#a9512c;margin:0 0 2px}
+.ktb-kn b{display:block;font-size:14.5px;line-height:1.35}
+.ktb-kn small{display:block;margin-top:3px;font-size:12px;line-height:1.45;color:#5c5348}
+@media(min-width:560px){.ktb-kn{grid-template-columns:1fr 1fr}}
+</style>
+<nav class="ktb-kn" aria-label="Korea Now — shows and stay one-page">
+  <a href="/shows/"><span class="k">Korea Now · Shows</span><b>Seoul shows this month — checked today</b><small>January's big musicals and K-pop concerts: dates, theatres, caption glasses, last trains.</small></a>
+  <a href="/stay/"><span class="k">Stay one-page · for hosts</span><b>One page for your guests (hosts)</b><small>What is open near your stay today, live alerts and an A4 welcome card.</small></a>
+</nav>
 
 <style>
 /* KTB-PLUS-ROW (2026-12-04) — the paid option as one quiet row under the free 1·2·3,

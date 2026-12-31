@@ -5358,8 +5358,11 @@ def build_page(lang):
     b.append('  </ul>')
     b.append('</section>')
 
+    _shows_pill = ('<a href="/shows/#getting-home">Going to a show tonight? Venues &amp; last trains</a>'
+                   if lang == 'en' else '')  # 지하 L3 (2026-12-31)
     b.append(f'<div class="more"><a href="{L(lang, "home")}">Korea Travel Bible</a>'
              f'<a href="{L(lang, "nearby")}">109 verified places</a>'
+             + _shows_pill +
              f'<a href="{BASE}/alerts/feed.xml">RSS</a></div>')
     b.append('<footer>')
     b.append(f'  <span class="stamp">{STAMP_DATE} {STAMP_TIME} KST</span>')

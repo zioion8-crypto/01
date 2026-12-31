@@ -55,7 +55,11 @@
           "url": "https://world.nol.com/en/content/festas/01a18681-5306-7687-ad13-007379a6e292"
         }
       ],
-      "subtitles": "Korean subtitles not listed on the official booking page."
+      "subtitles": "Korean subtitles not listed on the official booking page.",
+      "near": {
+        "url": "/near/seoul/jongno-gwanghwamun/",
+        "label": "Before the show: open near Gwanghwamun"
+      }
     },
     {
       "id": "mozart",
@@ -161,7 +165,11 @@
           "url": "https://www.bluesquare.kr/pages/cs/contact.php"
         }
       ],
-      "subtitles": "AI caption glasses — see Captions below."
+      "subtitles": "AI caption glasses — see Captions below.",
+      "near": {
+        "url": "/near/seoul/itaewon-yongsan/",
+        "label": "Before the show: open near Hangangjin & Itaewon"
+      }
     },
     {
       "id": "wuthering-heights",
@@ -402,7 +410,7 @@
     },
     {
       "id": "rebecca",
-      "title": "Musical Rebecca",
+      "title": "Musical REBECCA",
       "dates": "Nov 24, 2026 – Mar 14, 2027",
       "start": "2026-11-24",
       "end": "2027-03-14",
@@ -414,17 +422,25 @@
       "caption": "AI caption glasses ₩15,000 — NOL World product 26014627",
       "age": "8 and over",
       "runtime": "170 min (20 min interval)",
-      "prices": "See the official booking page",
-      "low": null,
-      "high": null,
+      "prices": "VIP ₩180,000 · R ₩150,000 · S ₩120,000 · A ₩90,000",
+      "low": 90000,
+      "high": 180000,
       "track": "musical",
       "booking": [
+        {
+          "label": "NOL World (English, KRW)",
+          "url": "https://world.nol.com/en/ticket/products/26013993"
+        },
         {
           "label": "Caption glasses — NOL World",
           "url": "https://world.nol.com/en/ticket/products/26014627"
         }
       ],
       "sources": [
+        {
+          "label": "NOL World — Musical REBECCA (dates, prices)",
+          "url": "https://world.nol.com/en/ticket/products/26013993"
+        },
         {
           "label": "NOL World — REBECCA Subtitle Glasses (₩15,000)",
           "url": "https://world.nol.com/en/ticket/products/26014627"
@@ -451,11 +467,11 @@
       },
       {
         "id": "rebecca-glasses",
-        "show": "Rebecca",
+        "show": "REBECCA",
         "theatre": "Chungmu Arts Center, Grand Theater",
         "dates": "Nov 24, 2026 – Mar 14, 2027",
         "price": "₩15,000",
-        "product": "Subtitle Glasses Pre-order — NOL World 26014627",
+        "product": "Musical REBECCA — Subtitle Glasses Pre-order (NOL World 26014627)",
         "url": "https://world.nol.com/en/ticket/products/26014627"
       }
     ],

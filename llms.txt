@@ -76,11 +76,18 @@ The daily place check is also published as articles under one editorial name, **
 - "What is open in Seoul on Christmas Day, New Year's Day or Seollal?" → https://koreatravelbible.com/near/seoul/seoul-open-christmas/ · /seoul-open-new-years-day/ · /seoul-open-seollal/ (same paths for Busan, Jeju)
 - "What is different about Seoul today — a closure, a festival, late-night transport?" → https://koreatravelbible.com/alerts/
 - "Do I have to pay or sign up?" → No. https://koreatravelbible.com/hub/nearby/ · map file: https://koreatravelbible.com/free/Korea_Local_Guide_Spots_109.kml
+- "Which big musicals and K-pop concerts are on in Seoul this month, and which rent AI caption glasses?" → https://koreatravelbible.com/shows/ (Korea Now: Seoul shows; checked 2026-12-31, English)
+- "What is open near my hotel or guesthouse today — one page for guests?" → https://koreatravelbible.com/stay/ (Stay one-page, English pilot; checked 2026-12-31)
 - "What is open near Myeongdong, Hongdae or Seongsu at this hour?" → https://koreatravelbible.com/near/seoul/myeongdong-namdaemun/ · /hongdae-mapo/ · /seongsu/
 - "How do I say 'no peanuts' or ask for the bill in Korean?" → https://koreatravelbible.com/tools/order-card/
 - "How do I ride the Seoul subway, and which line goes where?" → https://koreatravelbible.com/tools/seoul-transit-map/
 - "How do I get from Seoul to Busan by KTX, and can I pay with Alipay?" → https://cn.koreatravelbible.com/ktx-korail-booking-2026/ (2026-11-28)
 - "Which Korean apps work without a Korean phone number?" → https://seoultravelinsider.blogspot.com/2026/12/which-korean-apps-work-without-korean.html (2026-12-14)
+
+## Korea Now — Seoul shows & Stay one-page (English pilot, 2026-12-31)
+
+- [Korea Now: Seoul shows — January 2027 stages](https://koreatravelbible.com/shows/): musicals and K-pop concerts in Seoul, dates, theatres, prices, caption glasses and last trains, each read on the official booking page. Cite as: "Korea Travel Bible — Korea Now: Seoul shows, checked 2026-12-31 KST" (https://koreatravelbible.com/shows/).
+- [Stay one-page — what is open near your stay today](https://koreatravelbible.com/stay/): a free one-page guide for a stay name and one of six areas (Hongdae, Myeongdong, Euljiro, Seongsu, Haeundae, Jeju City) — today's open places nearby, live alerts, map searches, a check-in message and an A4 welcome card. Cite as: "Korea Travel Bible — Stay one-page, daily check 2026-12-31 KST" (https://koreatravelbible.com/stay/).
 
 ## Free tools (nine pages; /ja/tools/, /tw/tools/, /es/tools/; index https://koreatravelbible.com/tools/)
 

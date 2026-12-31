@@ -258,6 +258,14 @@ TP_BLOCK_RE = re.compile(
     r'<!-- Travelpayouts Drive[^\n]*-->\s*<script\b[^>]*>.*?</script>\s*', re.S)
 
 
+LEAD_BLOCK_RE = re.compile(
+    r'<link rel="stylesheet" href="/assets/ktb-leadmagnet\.css[^"]*">\s*'
+    r'<section class="ktb-lead-inline">.*?</section>\s*'
+    r'(?:<script src="/assets/ktb-leadmagnet\.js[^"]*" defer></script>\s*)?', re.S)
+LANG_LINK_RE = re.compile(
+    r'<script src="/assets/ktb-lang-link\.js[^"]*" defer></script>\s*')
+
+
 def build_cn_page(source: str, slug: str) -> str:
     """zh-Hans edition of a shared tool: static Chinese head + body, cn."""
     page = build_lang_page(source, slug, "cn")
@@ -266,6 +274,12 @@ def build_cn_page(source: str, slug: str) -> str:
     # (the tool's own window.gtag-guarded calls stay harmless without them).
     page = GTAG_BLOCK_RE.sub("", page, count=1)
     page = TP_BLOCK_RE.sub("", page, count=1)
+    # 2026-12-31 (지하 CN 색인 점검 P0): the English email-checklist lead form is a
+    # Google Form (docs.google.com, blocked in the mainland) and its copy is not
+    # Chinese — it comes off the zh-Hans edition, as does the ?lang= helper that
+    # cn never uses (3203f59c).
+    page = LEAD_BLOCK_RE.sub("", page, count=1)
+    page = LANG_LINK_RE.sub("", page)
     return page
 
 

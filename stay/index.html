@@ -31,7 +31,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Stay one-page generator — Korea Travel Bible","url":"https://koreatravelbible.com/stay/","description":"Enter a stay name and area: a free page with today's open places nearby, live alerts, maps, a check-in message in EN, ZH and JA, and an A4 print card.","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","inLanguage":["en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-31","publisher":{"@type":"Organization","name":"Korea Travel Bible"},"featureList":["One-page stay guide from a stay name and an area (?h=&area= in the link only)","Today's open places nearby from the daily check — 105 of the 109 places checked daily, 4 weekly","Live alerts from today-alerts.json with the checked time","Google Maps and Naver Map searches for a convenience store and pharmacy","One-tap check-in message in English, Simplified Chinese and Japanese","A4 welcome card to print: Wi-Fi blanks, QR space and the live link (no cost, no account)"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Stay one-page generator — Korea Travel Bible","url":"https://koreatravelbible.com/stay/","description":"Enter a stay name and area: a free page with today's open places nearby, live alerts, maps, a check-in message in EN, ZH and JA, and an A4 print card.","applicationCategory":"TravelApplication","operatingSystem":"Any (web browser)","inLanguage":["en"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"dateModified":"2026-12-31T09:40:00+09:00","isBasedOn":["https://koreatravelbible.com/open-today/","https://koreatravelbible.com/en/alerts/"],"publisher":{"@type":"Organization","name":"Korea Travel Bible"},"featureList":["One-page stay guide from a stay name and an area (?h=&area= in the link only)","Today's open places nearby from the daily check — 109 places checked every morning, with the checked time shown","Live alerts from today-alerts.json with the checked time","Google Maps and Naver Map searches for a convenience store and pharmacy","One-tap check-in message in English, Simplified Chinese and Japanese","A4 welcome card to print: Wi-Fi blanks, QR space and the live link (no cost, no account)"]}</script>
 <style>
 :root{--ink:#2b2620;--ink2:#5c5348;--ink3:#83786a;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--brand2:#4f8167;--sage:#f2f7f3;--action:#f0643c;--warn:#8c3f18;--warnbg:#fff4ec;--red:#9b2c20;--redbg:#fdeeea;--amber:#7a5400;--amberbg:#fff6d9;--grey:#5c5348;--greybg:#f1ede6;--ok:#2f5744;--okbg:#eaf1ec;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
@@ -73,6 +73,8 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
 .areagrid a{display:block;padding:10px 11px;border:1px solid #dfd2bf;border-radius:12px;background:#fffdfa;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.3;font-weight:800;-webkit-tap-highlight-color:transparent}
 .areagrid a:active{background:#fbf1e3}
 .areagrid small{display:block;margin-top:3px;font-size:11.5px;font-weight:600;color:var(--ink2)}
+.areagrid .acard{display:flex;flex-direction:column;gap:4px;min-width:0}
+.areagrid a.anear{display:block;padding:0 2px;border:0;border-radius:0;background:none;text-decoration:underline;font-size:11.5px;font-weight:700;color:var(--brand);line-height:1.3}
 .how{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--ink2)}
 .how li{margin:3px 0}
 .how code{font-family:var(--mono);font-size:11.5px;background:#f6f1e8;border-radius:5px;padding:1px 4px}
@@ -243,12 +245,12 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
       <h2>Six pilot areas</h2>
       <p class="hint">Open a card straight away, or pick an area above and add your stay name.</p>
       <div class="areagrid">
-        <a href="/stay/?area=hongdae"><b>Hongdae &amp; Mapo</b><small>Hongik Univ. Station · 8 places</small></a>
-        <a href="/stay/?area=myeongdong"><b>Myeongdong &amp; Namdaemun</b><small>Myeongdong Station · 4 places</small></a>
-        <a href="/stay/?area=euljiro"><b>Euljiro</b><small>Euljiro 3-ga Station · 8 places</small></a>
-        <a href="/stay/?area=seongsu"><b>Seongsu</b><small>Seongsu Station · 10 places</small></a>
-        <a href="/stay/?area=haeundae"><b>Haeundae &amp; Suyeong</b><small>Haeundae Station · 4 places</small></a>
-        <a href="/stay/?area=jeju"><b>Jeju City</b><small>Jeju City Hall / Jeju International Airport · 8 places</small></a>
+        <div class="acard"><a href="/stay/?area=hongdae"><b>Hongdae &amp; Mapo</b><small>Hongik Univ. Station · 8 places</small></a><a class="anear" href="/near/seoul/hongdae-mapo/">More open places in Hongdae &amp; Mapo →</a></div>
+        <div class="acard"><a href="/stay/?area=myeongdong"><b>Myeongdong &amp; Namdaemun</b><small>Myeongdong Station · 4 places</small></a><a class="anear" href="/near/seoul/myeongdong-namdaemun/">More open places in Myeongdong &amp; Namdaemun →</a></div>
+        <div class="acard"><a href="/stay/?area=euljiro"><b>Euljiro</b><small>Euljiro 3-ga Station · 8 places</small></a><a class="anear" href="/near/seoul/euljiro/">More open places in Euljiro →</a></div>
+        <div class="acard"><a href="/stay/?area=seongsu"><b>Seongsu</b><small>Seongsu Station · 10 places</small></a><a class="anear" href="/near/seoul/seongsu/">More open places in Seongsu →</a></div>
+        <div class="acard"><a href="/stay/?area=haeundae"><b>Haeundae &amp; Suyeong</b><small>Haeundae Station · 4 places</small></a><a class="anear" href="/near/busan/haeundae-suyeong/">More open places in Haeundae &amp; Suyeong →</a></div>
+        <div class="acard"><a href="/stay/?area=jeju"><b>Jeju City</b><small>Jeju City Hall / Jeju International Airport · 8 places</small></a><a class="anear" href="/near/jeju/jeju-city/">More open places in Jeju City →</a></div>
       </div>
     </div>
 
@@ -259,7 +261,7 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
         <li>It reads the same morning check as <a href="/open-today/">Open today</a> and <a href="/en/alerts/">Travel alerts</a>: nearby places open today, any notice, the weekly-checked ones, today's live notices, and map searches for a convenience store and pharmacy.</li>
         <li>Hosts can copy a one-line check-in message in English, Simplified Chinese or Japanese, and print an A4 welcome card with Wi-Fi blanks, a QR space and the live link.</li>
       </ol>
-      <p class="fine">Pilot: English only, six areas — Hongdae, Myeongdong, Euljiro, Seongsu, Haeundae and Jeju City. Also on Korea Travel Bible: <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a></p>
+      <p class="fine">Pilot: English only, six areas — Hongdae, Myeongdong, Euljiro, Seongsu, Haeundae and Jeju City. Also on Korea Travel Bible: <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a> · <a href="/changelog/">Changelog &amp; corrections</a></p>
     </div>
   </section>
 
@@ -349,7 +351,7 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
       <p class="pc-foot">Free, no account · checked every morning by Korea Travel Bible</p>
     </div>
 
-    <p class="fine"><a href="/stay/">Make another stay page ↻</a> · <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a></p>
+    <p class="fine"><a href="/stay/">Make another stay page ↻</a> · <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a> · <a href="/changelog/">Changelog &amp; corrections</a></p>
   </section>
 </main>
 <footer class="wrap foot">

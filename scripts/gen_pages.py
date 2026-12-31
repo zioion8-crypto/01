@@ -790,6 +790,16 @@ AREACOPY = {
 }
 
 
+NEAR_STAY_LINKS = {
+    "/near/seoul/hongdae-mapo/",
+    "/near/seoul/myeongdong-namdaemun/",
+    "/near/seoul/euljiro/",
+    "/near/seoul/seongsu/",
+    "/near/busan/haeundae-suyeong/",
+    "/near/jeju/jeju-city/",
+}
+
+
 def list_facts(spots):
     """The numbers a list page can state about itself, from its own rows."""
     n = len(spots)
@@ -2515,6 +2525,12 @@ def page(lang, path, spots, data, kinds, siblings, closed=None, hol=None, near=N
                       'shows what changed today: <a href="/route/?s=%s">open %d places as a live route &rarr;</a></p>'
                       % (_live_nos, min(len(spots), 20)))
         prose_html = prose_html.replace('<div class="ds-prose">', '<div class="ds-prose">' + _live_line, 1)
+    # 2026-12-31 (지하 L6): the six pilot area pages point back to /stay/ so the
+    # area list and the stay one-page link both ways (EN pilot only).
+    if lang == "en" and path in NEAR_STAY_LINKS:
+        _stay_line = ('<p class="ds-stay"><b>Hosting guests here?</b> Make a one-page guide for your stay: '
+                      '<a href="/stay/">stay one-page &mdash; what is open near your stay today &rarr;</a></p>')
+        prose_html = prose_html.replace('<div class="ds-prose">', '<div class="ds-prose">' + _stay_line, 1)
     kml_line = ('<a class="ds-kml" href="%s" download="Korea_Local_Guide_Spots_109.kml">'
                 '<i aria-hidden="true">\U0001F5FA\uFE0F</i><span>%s</span></a>'
                 % (E(KML_URL), E(DS_T[lang]["kml"])))

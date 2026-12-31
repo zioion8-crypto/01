@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -44,16 +45,44 @@ def pence(n) -> str:
     return f"₩{int(n):,}"
 
 
+# schema.org place type by venue (지하 2026-12-31 실측 처방 R2): theatres are
+# PerformingArtsTheater, the two arenas are StadiumOrArena — not MusicVenue.
+VENUE_TYPES = {
+    "Gocheok Sky Dome": "StadiumOrArena",
+    "KSPO DOME (Olympic Gymnastics Arena)": "StadiumOrArena",
+}
+
+
+def venue_type(venue: str) -> str:
+    return VENUE_TYPES.get(venue, "PerformingArtsTheater")
+
+
+def event_language(ev: dict):
+    """The language of the performance itself (not the page).
+
+    R1 (2026-12-31): the page is English, but Event.inLanguage is the show's own
+    language — Hamilton is performed in English, the nine Korean musicals are in
+    Korean, and the K-pop concerts have no confirmed language, so the field is
+    left out for them.
+    """
+    lang = (ev.get("language") or "").strip().lower()
+    if lang.startswith("korean"):
+        return "ko"
+    if lang.startswith("english"):
+        return "en"
+    return None
+
+
 def event_jsonld(ev: dict, kind: str) -> dict:
     node = {
-        "@type": "Event",
+        "@type": "TheaterEvent" if kind == "musical" else "MusicEvent",
         "name": ev["title"],
         "startDate": ev["start"],
         "endDate": ev["end"],
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "location": {
-            "@type": "MusicVenue",
+            "@type": venue_type(ev["venue"]),
             "name": ev["venue"],
             "address": {
                 "@type": "PostalAddress",
@@ -65,9 +94,11 @@ def event_jsonld(ev: dict, kind: str) -> dict:
         "url": PAGE_URL + "#" + ev["id"],
         "description": f"{ev['dates']} at {ev['venue']}. "
                        f"Age: {ev['age']}. Tickets: {ev['prices']}.",
-        "inLanguage": "en",
         "isAccessibleForFree": False,
     }
+    lang = event_language(ev)
+    if lang:
+        node["inLanguage"] = lang
     low, high = ev.get("low"), ev.get("high")
     if low and high and ev.get("booking"):
         node["offers"] = {
@@ -116,13 +147,16 @@ def show_card(ev: dict) -> str:
         facts.append(row("Age", esc(ev["age"])))
     facts.append(row("Tickets", esc(ev["prices"])))
     sub = f'<p class="csub">{esc(ev["sub"])}</p>' if ev.get("sub") else ""
+    near = ev.get("near")
+    near_html = (f'<p class="cnear"><a class="lnk" href="{esc(near["url"])}">'
+                 f'{esc(near["label"])} ↗</a></p>') if near else ""
     return (
         f'<article class="card card--{kind}" id="{esc(ev["id"])}">'
         f'<div class="ctop"><span class="chip">{chip}</span>'
         f'<span class="date">{esc(ev["dates"])}</span></div>'
         f'<h3>{esc(ev["title"])}</h3>{sub}'
         f'<dl class="facts">{"".join(facts)}</dl>'
-        + booking_links(ev) + "</article>"
+        + booking_links(ev) + near_html + "</article>"
     )
 
 
@@ -146,11 +180,25 @@ def build() -> str:
     else:
         stamp_date = checked_iso
         stamp_time = meta.get("checkedTime") or ""
+        if not stamp_time:
+            _mk = re.search(r"(\d{2}:\d{2})", meta.get("checkedKst", ""))
+            stamp_time = _mk.group(1) if _mk else ""
     stamp = f"{stamp_date} {stamp_time} KST" if stamp_time else f"{stamp_date} KST"
+    # 지하 §1.5: one check time for the visible stamp, dateModified and lastReviewed
+    # — W3C datetime with the KST offset, never a bare date.
+    checked_at = f"{stamp_date}T{stamp_time or '00:00'}:00+09:00"
     badge = seori_stamp.render("en", state, stamp_date, stamp_time or None,
                                sub=f"{total} runs · official pages only")
 
     # ── JSON-LD: WebPage + BreadcrumbList + one Event per verified run ─────
+    official_sources = []
+    for ev in musicals + long_runs + concerts:
+        for s in ev.get("sources", []):
+            if s["url"] not in official_sources:
+                official_sources.append(s["url"])
+    for c in captions["items"]:
+        if c["url"] not in official_sources:
+            official_sources.append(c["url"])
     graph = [
         {
             "@type": "WebPage",
@@ -159,8 +207,12 @@ def build() -> str:
             "name": TITLE,
             "description": DESC,
             "inLanguage": "en",
-            "dateModified": checked_iso,
+            "dateModified": checked_at,
+            "lastReviewed": checked_at,
+            "creditText": "Korea Travel Bible — Korea Now: Seoul shows",
+            "isBasedOn": official_sources,
             "isPartOf": {"@type": "WebSite", "name": "Korea Travel Bible", "url": SITE + "/"},
+            "publisher": {"@type": "Organization", "name": "Korea Travel Bible", "url": SITE + "/"},
         },
         {
             "@type": "BreadcrumbList",
@@ -363,6 +415,7 @@ h2{{font-family:Georgia,"Times New Roman",serif;font-size:22px;line-height:1.2;m
 .frow dd strong{{font-weight:800}}
 .muted{{display:block;color:var(--ink2);font-size:12.5px;line-height:1.4;margin-top:2px}}
 .clinks{{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}}
+.cnear{{margin:9px 0 0;font-size:13px;line-height:1.4}}
 .btn{{display:inline-block;font-size:13px;font-weight:800;text-decoration:none;padding:8px 11px;border-radius:8px;background:var(--ink);color:#fff;line-height:1.2;max-width:100%;overflow-wrap:anywhere}}
 .btn--ghost{{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}}
 .btn--blue{{background:var(--blue)}}
@@ -445,13 +498,14 @@ details.srcbox h4{{margin:12px 0 4px;font-size:12.5px;letter-spacing:.01em}}
   <section id="getting-home">
     <div class="sech"><span class="secnum">05</span><h2>After the show: getting home</h2></div>
     <p class="secd">Seoul's last trains leave central stations at about midnight, and the exact minute differs by line, direction and day of the week. The station and exit for each venue are below — check your last train before the show, and leave a bag in a locker if you are heading on straight after.</p>
+    <p class="secd">After the encore: <a class="lnk" href="/near/seoul/night/">late-night places still open in Seoul ↗</a></p>
     {v_cards}
     <div class="toolgrid">{tool_html}</div>
   </section>
 
   <section id="sources">
     <div class="sech"><span class="secnum">06</span><h2>Sources and what we could not confirm</h2></div>
-    <p class="secd">Every date, venue, price and product below was read on the official page on 31 December 2026 (KST). {esc(meta["aiDisclosure"])}</p>
+    <p class="secd">Every date, venue, price and product below was read on the official page on 31 December 2026 (KST). {esc(meta["aiDisclosure"])} Corrections are logged with their time in the <a class="lnk" href="/changelog/">changelog — what changed &amp; corrections ↗</a></p>
     <div class="caution">
       <h3>Left open on purpose</h3>
       <ul>
@@ -466,7 +520,7 @@ details.srcbox h4{{margin:12px 0 4px;font-size:12.5px;letter-spacing:.01em}}
 
   <footer class="foot">
     <p><strong>Korea Travel Bible</strong> · Korea Now — Shows (English pilot). Free to read, no login, no ads. Written and checked on 31 December 2026 (KST). Times, prices and line-ups change by announcement — the official booking page is the final word.</p>
-    <p><a href="/">Korea Travel Bible home</a> · <a href="/tools/">Free travel tools</a> · <a href="/alerts/">Today's travel alerts</a></p>
+    <p><a href="/">Korea Travel Bible home</a> · <a href="/tools/">Free travel tools</a> · <a href="/en/alerts/">Today's travel alerts</a> · <a href="/changelog/">Changelog &amp; corrections</a></p>
   </footer>
 </main>
 </body>

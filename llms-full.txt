@@ -24,7 +24,7 @@
 - Every line is one URL: `[title](url)` — what the page answers, then `(updated
   YYYY-MM-DD)`, the date the site's sitemap gives as its last change (<lastmod>). That is
   a change date, not a verification date: the day the facts were checked is stated inside
-  each page and in the "Last verified" line above. 426 URLs in total.
+  each page and in the "Last verified" line above. 433 URLs in total.
 - Language: the English page is listed for the main domain; the same path under
   /ja/, /tw/ or /es/ is the same facts in Japanese, Traditional Chinese or Spanish,
   and the same path on https://cn.koreatravelbible.com/ is the Simplified Chinese
@@ -157,12 +157,13 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - No accounts and no login. An email address is collected only where the reader chooses to give it: the optional free-checklist form on the home and checklist pages (a Google Form). It is used for that delivery only and deleted on request at support@koreatravelbible.com. The only contact address published anywhere on the site is support@koreatravelbible.com. Two third-party scripts run on the main domain: the Google Analytics 4 tag, which counts visits and free-PDF downloads in aggregate; and a Travelpayouts partner-link script (tp-em.com), kept for the affiliate links we build by hand and for click measurement, with automatic link switching, banners, targeted offers and smart previews all switched off in our account, so no link on any page is rewritten. The Simplified Chinese pages (/cn/, /hub/nearby/cn/ and /cheat-sheet/) carry the Google Analytics 4 tag only, requested after the page has gone idle, and no advertising or affiliate script. No advertising network runs on the site, so no ad cookie is set and there is nothing to opt out of (the AdSense script left every page on 2026-12-13); cookies and the remaining scripts are described in /privacy.html (effective 2026-12-13), and affiliate links are disclosed in the footer of every page.
 - No personal data of any individual is published, the publisher's included: no real name, employer or bio, and the one contact point is support@koreatravelbible.com.
 
-## Editions, cheat sheet and editorial pages (61)
+## Editions, cheat sheet and editorial pages (64)
 
 - [Korea Cheat Sheet 2026 — Subway, Payment, Tax Refund](https://koreatravelbible.com/cheat-sheet/) — Korea essentials on one page: arrival, subway, payment, tax refund and the 109 checked spots. Free, no login. (updated 2026-12-26)
 - [Korea Travel Guide 2027: Seoul, Busan & Jeju Live Map](https://koreatravelbible.com/en/) — Incheon Airport to Seoul four ways, T-money vs the Climate Card, the ₩15,000 tax refund and what to try when a card fails. Free, no sign-up. Korea Travel Bible. (updated 2026-12-31)
 - [Guía de Corea del Sur 2027: Seúl, Busan y Jeju, mapa en vivo](https://koreatravelbible.com/es/) — Guía gratis de Corea del Sur 2026: K-ETA exenta hasta 2027, tarjeta de llegada gratis, Climate Card frente a T-money, y mapas, tarifas y frases. (updated 2026-12-31)
 - [Más allá de Seúl: 17 provincias en KTX](https://koreatravelbible.com/es/beyond-seoul/) — KTX y SRT unificados desde el 1 sep 2026: Seúl a Busan ₩54.400, reserva 2 meses antes a las 07:00 KST. Las 17 provincias, gratis. (updated 2026-12-26)
+- [Registro de cambios y correcciones](https://koreatravelbible.com/es/changelog/) — Cada cambio y corrección de los últimos 7 días, con la hora (KST) y la fuente oficial: solo lo verificado, sin suposiciones. (updated 2026-12-31)
 - [Guía rápida de Corea en español](https://koreatravelbible.com/es/cheat-sheet/) — Lo esencial de Corea en una página: llegada, transporte, dinero y los 109 lugares comprobados. (updated 2026-12-26)
 - [Lista para Corea: 3 días antes de volar (gratis)](https://koreatravelbible.com/es/checklist/) — Lista gratis de 12 puntos para los 3 días antes de Corea: K-ETA, eSIM, tarjetas, T-money, medicamentos, hotel en coreano, traslado. Sin registro. (updated 2026-12-12)
 - [Corea 109 lugares: ¿abierto hoy y mañana? Horarios (2026)](https://koreatravelbible.com/es/open-today/) — Comprobado el 2026-12-31 (105/109): hoy 99 abiertos, 0 cerrados, 6 avisos, 4 sin confirmar; mañana cierran 6. Horarios de los 109. (updated 2026-12-31)
@@ -182,6 +183,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [釜山・金海空港から市内へ｜軽電鉄・空港バス・タクシー3つの行き方（2026冬）](https://koreatravelbible.com/ja/arrive/gimhae/) — 金海空港(PUS)から西面・釜山駅・海雲台へ。金海軽電鉄＋地下鉄、空港バス1・2号、307番、タクシーの時間・運賃・終電。2026-12-29確認、冬季時刻は2027-03-27まで。 (updated 2026-12-30)
 - [済州空港から市内へ｜空港バス600・市内バス・タクシー3つの行き方（2026冬）](https://koreatravelbible.com/ja/arrive/jeju/) — 済州空港(CJU)から済州市街・中文観光団地・西帰浦へ。市内バス、空港バス600・601、深夜バス3001・1009・800-1、タクシーの時間・運賃・終電。2026-12-29確認、冬季時刻は2027-03-27まで。 (updated 2026-12-30)
 - [ソウル以外へ：17の広域自治体とKTX運賃](https://koreatravelbible.com/ja/beyond-seoul/) — 2026年9月1日からKTXとSRTが統合。ソウル→釜山54,400ウォン、予約は2か月前7時開始。17の広域自治体の玄関駅を無料で。 (updated 2026-12-26)
+- [検証・訂正の記録（過去7日）](https://koreatravelbible.com/ja/changelog/) — 過去7日間の変更・訂正を、時刻（KST）と公式出典つきで記録。推測ではなく公式発表・実測で確認したものだけ。 (updated 2026-12-31)
 - [韓国出発3日前チェックリスト（無料12項目）](https://koreatravelbible.com/ja/checklist/) — 韓国出発の3日前に確認する12項目：K-ETA、eSIM、決済カード、T-money、変換プラグ、常備薬、ホテル住所の韓国語保存、空港移動、休業日チェック。登録不要。 (updated 2026-12-12)
 - [仁川空港 深夜到着2026｜最終列車22:48・深夜バス](https://koreatravelbible.com/ja/incheon-midnight-transport-2026/) — 仁川空港に22時以降に着いたときの全選択肢：AREX最終T1 22:48・各駅停車T2 23:32／T1 23:38、深夜バスN4路線の時刻と料金、タクシー公式乗り場と深夜割増。確認日 2026-11-28。 (updated 2026-12-23)
 - [韓国109スポット：今日・明日開いてる？営業時間（2026）](https://koreatravelbible.com/ja/open-today/) — 確認2026-12-31（105/109）。今日は営業99・休み0・告知6・未確認4。明日の定休は6/109。109スポットの営業時間。 (updated 2026-12-31)
@@ -204,6 +206,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [釜山金海機場到市區｜輕軌・機場巴士・計程車3種走法（2026冬）](https://koreatravelbible.com/tw/arrive/gimhae/) — 金海機場(PUS)到釜山站・西面・海雲台怎麼去？輕軌＋地鐵、機場巴士1/2、307路、計程車的車程、票價、末班車，2026-12-29依官方資料核對，冬季時刻至2027-03-27。 (updated 2026-12-30)
 - [濟州國際機場到市區｜機場巴士600·市區巴士·計程車3種走法（2026冬）](https://koreatravelbible.com/tw/arrive/jeju/) — 濟州機場(CJU)到濟州市區·中文旅遊區·西歸浦怎麼去？市區巴士、機場巴士600/601、深夜巴士3001、計程車的耗時、票價、首末班，2026-12-29按官方資料核對，冬季時刻至2027-03-27。 (updated 2026-12-30)
 - [首爾以外：17 個行政區與 KTX 票價](https://koreatravelbible.com/tw/beyond-seoul/) — 2026年9月1日起 KTX 與 SRT 整合。首爾→釜山 54,400 韓元，訂票於出發前 2 個月 07:00 開放。17 個行政區門戶站，免費。 (updated 2026-12-26)
+- [查證與更正紀錄（近 7 天）](https://koreatravelbible.com/tw/changelog/) — 記錄過去 7 天的每一項變更與更正，附上時間（KST）與官方來源——只寫以官方公告、實測核對過的內容。 (updated 2026-12-31)
 - [出發韓國前3天檢查清單（免費12項）| 首爾攻略 Korea Travel Bible](https://koreatravelbible.com/tw/checklist/) — 出發韓國前3天要確認的12件事：K-ETA、eSIM、付款卡、T-money、轉接頭、常備藥、韓文飯店地址、機場交通、公休日檢查。不需註冊，不需信用卡。 (updated 2026-12-12)
 - [2026 仁川機場深夜到首爾：AREX末班＋深夜巴士](https://koreatravelbible.com/tw/incheon-midnight-transport-2026/) — 紅眼班機、深夜抵達仁川機場怎麼辦？AREX 末班車（直達 T1 22:48／普通 T1 23:38）、N6000・N6002・N6701・N6703 四條深夜巴士的 T1 發車時刻與票價（₩17,000～18,000）、02:10～03:40 的空窗、計程車夜間加價與指定乘車處。2026-11-28 核對。 (updated 2026-12-23)
 - [2026 韓國行動支付：TWQR・LINE Pay・Alipay+](https://koreatravelbible.com/tw/korea-mobile-payment-2026/) — 台灣旅客去韓國怎麼用手機付款？TWQR 約 30 萬家 Paybooc 加盟店、台灣 LINE Pay 約 13 萬個據點、Alipay+ 韓國 200 萬家以上，三種工具的付款方向、手續費與不能用的地方，一張表看完。2026-11-28 核對。 (updated 2026-12-23)
@@ -260,11 +263,11 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ## Travel alerts — the dated issue timeline (5)
 
-- [12/31(周四)：无休园·109处全开，跨年夜](https://cn.koreatravelbible.com/alerts/) — 核对的109处在12/31(周四)无休息，全部开放。今晚广安里倒数23:50、N首尔塔缆车到24:00、宗庙定时导览。1/1有6处休息。 (updated 2026-12-31)
-- [Thu 31 Dec: no closure; 109 open, countdown night](https://koreatravelbible.com/en/alerts/) — No place of the checked 109 closes on Thu 31 Dec. Tonight Gwangalli countdown 23:50, N Seoul Tower cable car to 24:00, Jongmyo timed tours. 1 Jan: 6 close. (updated 2026-12-31)
-- [Jue 31 dic: sin cierres; 109 abiertos, nochevieja](https://koreatravelbible.com/es/alerts/) — Ninguno de los 109 revisados cierra el jue 31 dic. Hoy: cuenta atrás de Gwangalli 23:50, cable de N Seoul Tower a 24:00, turnos de Jongmyo. 1 ene: 6 cierran. (updated 2026-12-31)
-- [31日(木): 休みゼロ・109か所全開、カウントダウン](https://koreatravelbible.com/ja/alerts/) — 確認した109か所は12/31(木)休みゼロで全開。今夜は広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00、宗廟時間制観覧。1/1は6か所休み。 (updated 2026-12-31)
-- [12/31(四)：休園0・109處全開，跨年倒數夜](https://koreatravelbible.com/tw/alerts/) — 核對的109處在12/31(四)無休息，全數開放。今晚廣安里倒數23:50、N首爾塔纜車到24:00、宗廟定時導覽。1/1有6處休息。 (updated 2026-12-31)
+- [12/31(周四)：无休园·105/109已核对，跨年夜](https://cn.koreatravelbible.com/alerts/) — 核对105/109处（4处每周核对）在12/31(周四)无休息，全部开放。今晚广安里倒数23:50、N首尔塔缆车到24:00、宗庙定时导览。1/1有6处休息。 (updated 2026-12-31)
+- [Thu 31 Dec: no closure; 105/109 checked, countdown night](https://koreatravelbible.com/en/alerts/) — 105/109 confirmed (4 checked weekly): no closure Thu 31 Dec. Tonight Gwangalli countdown 23:50, N Seoul Tower cable car to 24:00, Jongmyo tours. 1 Jan: 6 close. (updated 2026-12-31)
+- [Jue 31 dic: sin cierres; 105/109 confirmados, nochevieja](https://koreatravelbible.com/es/alerts/) — 105/109 confirmados (4 semanales) sin cierre el jue 31 dic. Gwangalli 23:50, cable N Seoul Tower 24:00, turnos Jongmyo. 1 ene: 6 cierran. (updated 2026-12-31)
+- [31日(木): 休みゼロ・105/109確認、カウントダウン](https://koreatravelbible.com/ja/alerts/) — 確認した105/109か所（4か所は週次確認）は12/31(木)休みゼロ。今夜は広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00、宗廟時間制観覧。1/1は6か所休み。 (updated 2026-12-31)
+- [12/31(四)：休園0・105/109已核對，跨年倒數夜](https://koreatravelbible.com/tw/alerts/) — 核對105/109處（4處每週核對）在12/31(四)無休息，全數開放。今晚廣安里倒數23:50、N首爾塔纜車到24:00、宗廟定時導覽。1/1有6處休息。 (updated 2026-12-31)
 
 ## Arrival guides in five languages (8)
 
@@ -632,7 +635,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ## Legal pages, feeds, data files and sitemaps (15)
 
-- [About · Korea Travel Bible](https://koreatravelbible.com/about.html) — Korea Travel Bible is an independent Korea guide: free browser tools, dated transit and tax-refund notes, and 109 checked places in Seoul, Busan and Jeju. (updated 2026-12-28)
+- [About · Korea Travel Bible](https://koreatravelbible.com/about.html) — Korea Travel Bible is an independent Korea guide: free browser tools, dated transit and tax-refund notes, and 109 checked places in Seoul, Busan and Jeju. (updated 2026-12-31)
 - [Korea Travel Bible — travel alerts](https://koreatravelbible.com/alerts/feed.xml)
 - [Contact · Korea Travel Bible](https://koreatravelbible.com/contact.html) — How to reach Korea Travel Bible: support@koreatravelbible.com for corrections, orders and refunds, data requests and partnerships. Answers in 1–3 business days. (updated 2026-12-23)
 - [korea-es-army-1pager.pdf](https://koreatravelbible.com/es/korea-es-army-1pager.pdf)
@@ -648,9 +651,10 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [sitemap.xml](https://koreatravelbible.com/sitemap.xml)
 - [Terms of Service · Korea Travel Bible](https://koreatravelbible.com/terms.html) — Terms of Service for Korea Travel Bible: everything on the site is free, no checkout is open, and the rules for an earlier pass or file still apply. (updated 2026-12-23)
 
-## Other pages (19)
+## Other pages (23)
 
 - [Beyond Seoul: 17 provinces by KTX, fares checked](https://koreatravelbible.com/beyond-seoul/) — KTX and SRT unified from 1 Sep 2026: Seoul to Busan ₩54,400, booking opens 2 months ahead at 07:00 KST. All 17 provinces, gateway stations, free. (updated 2026-12-26)
+- [Verified change log — what changed, what we fixed](https://koreatravelbible.com/changelog/) — Every change and correction we made in the last 7 days, with the time (KST) and the official source — only what we verified, no guesses. (updated 2026-12-31)
 - [Korea departure checklist: 3 days before you fly (free)](https://koreatravelbible.com/checklist/) — Free 12-point checklist for the 3 days before Korea: K-ETA, eSIM, cards, T-money, hotel address in Korean, airport transfer. No sign-up. (updated 2026-12-14)
 - [Korea 109 places: open today, tomorrow & hours (2026)](https://koreatravelbible.com/open-today/) — Checked 2026-12-31 (105/109): 99 open today, 0 closed, 6 notice, 4 not confirmed; 6 closed tomorrow. Hours for all 109 places. (updated 2026-12-31)
 - [Picked by Koreans: 72 of 109 places in the 100x100 vote](https://koreatravelbible.com/picks/koreans-100x100/) — 72 of our 109 checked places in Seoul, Busan and Jeju were picked in Korea's 100x100 public vote (2026). See which are open today, with solo checks. (updated 2026-12-20)
@@ -658,17 +662,20 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [Elegidos por coreanos: 72 de 109 en la votación 100×100](https://koreatravelbible.com/picks/koreans-100x100/es/) — 72 de nuestros 109 lugares en Seúl, Busan y Jeju salieron en la votación 100×100 de Corea (2026). Mira si abren hoy y si puedes ir sola. Gratis, sin registro. (updated 2026-12-18)
 - [韓国人が選んだ場所：109か所中72か所が100×100投票に選出](https://koreatravelbible.com/picks/koreans-100x100/ja/) — ソウル・釜山・済州で毎日確認する109か所のうち72か所が、2026年の韓国100×100国民投票に選ばれました。今日の定休日と一人での利用可否も確認できます。すべて無料、登録不要。 (updated 2026-12-18)
 - [韓國人票選：109個地點中72個入選100×100投票](https://koreatravelbible.com/picks/koreans-100x100/tw/) — 首爾、釜山、濟州109個每日核查地點中，72個入選2026年韓國100×100公眾投票。查看今日是否休息、一人用餐是否方便，全部免費，無需註冊。 (updated 2026-12-18)
+- [Live companion link: what changed on your route today](https://koreatravelbible.com/route/) — A free link that carries only place numbers. Open it any day and see which stops on the route are closed or changed, with the time of the check. (updated 2026-12-31)
+- [Seoul shows Jan 2027: Hamilton, Phantom, K-pop — Korea Now](https://koreatravelbible.com/shows/) — Checked 31 Dec 2026: Hamilton from Jan 21 at Sejong Center, Phantom's ₩15,000 caption glasses, six K-pop concerts. Official links, free. (updated 2026-12-31)
 - [Is Deoksugung Palace & Jeongdong-gil open today?](https://koreatravelbible.com/spot/deoksugung-palace-jeongdong-gil/) — Yes — Deoksugung Palace & Jeongdong-gil was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
 - [Is Gamcheon Culture Village open today?](https://koreatravelbible.com/spot/gamcheon-culture-village/) — Yes — Gamcheon Culture Village was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
 - [Is Gyeongbokgung Palace open today?](https://koreatravelbible.com/spot/gyeongbokgung-palace/) — Yes — Gyeongbokgung Palace was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
 - [Is Haeundae Blueline Park open today?](https://koreatravelbible.com/spot/haeundae-blueline-park/) — Yes — Haeundae Blueline Park was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
 - [Is Jongmyo Royal Shrine open today?](https://koreatravelbible.com/spot/jongmyo-royal-shrine/) — Yes — Jongmyo Royal Shrine was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
 - [Is Manjanggul Lava Tube open today?](https://koreatravelbible.com/spot/manjanggul-lava-tube/) — Yes — Manjanggul Lava Tube was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
-- [Is N Seoul Tower & Namsan Cable Car open today?](https://koreatravelbible.com/spot/n-seoul-tower-namsan-cable-car/) — Yes — N Seoul Tower & Namsan Cable Car was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
+- [Is N Seoul Tower (YTN Seoul Tower) & Namsan Cable Car open?](https://koreatravelbible.com/spot/n-seoul-tower-namsan-cable-car/) — Yes — N Seoul Tower (YTN Seoul Tower) & Namsan Cable Car was open on Thursday 31 December 2026. Observatory closed 1 Jan–Mar 2027. Checked 2026-12-31 KST. (updated 2026-12-31)
 - [Is Namdaemun Market open today?](https://koreatravelbible.com/spot/namdaemun-market/) — Yes — Namdaemun Market was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
 - [Is Osulloc Tea Museum open today?](https://koreatravelbible.com/spot/osulloc-tea-museum/) — Yes — Osulloc Tea Museum was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
 - [Is Seongsan Ilchulbong Peak open today?](https://koreatravelbible.com/spot/seongsan-ilchulbong-peak/) — Yes — Seongsan Ilchulbong Peak was open on Thursday 31 December 2026. Hours, closing days and price, checked 2026-12-31 KST — with the official source. (updated 2026-12-31)
 - [Korea closing days & solo dining: 109 places in numbers](https://koreatravelbible.com/stats/) — Only 12 of 109 checked places in Seoul, Busan and Jeju close the same weekday weekly. Solo dining: 38 of 40 checked accept one person. Checked 2026-12-28. (updated 2026-12-23)
+- [Stay one-page: today's open places, alerts, print card](https://koreatravelbible.com/stay/) — Enter a stay name and area: a free page with today's open places nearby, live alerts, maps, a check-in message in EN, ZH and JA, and an A4 print card. (updated 2026-12-31)
 
 ## Not in this file
 

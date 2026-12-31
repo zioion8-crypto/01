@@ -189,6 +189,8 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
 .areagrid a{display:block;padding:10px 11px;border:1px solid #dfd2bf;border-radius:12px;background:#fffdfa;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.3;font-weight:800;-webkit-tap-highlight-color:transparent}
 .areagrid a:active{background:#fbf1e3}
 .areagrid small{display:block;margin-top:3px;font-size:11.5px;font-weight:600;color:var(--ink2)}
+.areagrid .acard{display:flex;flex-direction:column;gap:4px;min-width:0}
+.areagrid a.anear{display:block;padding:0 2px;border:0;border-radius:0;background:none;text-decoration:underline;font-size:11.5px;font-weight:700;color:var(--brand);line-height:1.3}
 .how{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55;color:var(--ink2)}
 .how li{margin:3px 0}
 .how code{font-family:var(--mono);font-size:11.5px;background:#f6f1e8;border-radius:5px;padding:1px 4px}
@@ -334,7 +336,7 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
         <li>It reads the same morning check as <a href="/open-today/">Open today</a> and <a href="/en/alerts/">Travel alerts</a>: nearby places open today, any notice, the weekly-checked ones, today's live notices, and map searches for a convenience store and pharmacy.</li>
         <li>Hosts can copy a one-line check-in message in English, Simplified Chinese or Japanese, and print an A4 welcome card with Wi-Fi blanks, a QR space and the live link.</li>
       </ol>
-      <p class="fine">Pilot: English only, six areas — Hongdae, Myeongdong, Euljiro, Seongsu, Haeundae and Jeju City. Also on Korea Travel Bible: <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a></p>
+      <p class="fine">Pilot: English only, six areas — Hongdae, Myeongdong, Euljiro, Seongsu, Haeundae and Jeju City. Also on Korea Travel Bible: <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a> · <a href="/changelog/">Changelog &amp; corrections</a></p>
     </div>
   </section>
 
@@ -424,7 +426,7 @@ h2{font-size:17px;line-height:1.3;margin:0 0 4px;letter-spacing:-.005em}
       <p class="pc-foot">Free, no account · checked every morning by Korea Travel Bible</p>
     </div>
 
-    <p class="fine"><a href="/stay/">Make another stay page ↻</a> · <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a></p>
+    <p class="fine"><a href="/stay/">Make another stay page ↻</a> · <a href="/open-today/">Open today</a> · <a href="/en/alerts/">Travel alerts</a> · <a href="/hub/nearby/">109-place list</a> · <a href="/route/">Live companion link</a> · <a href="/changelog/">Changelog &amp; corrections</a></p>
   </section>
 </main>
 <footer class="wrap foot">
@@ -897,8 +899,9 @@ def main() -> int:
         }
         opts.append(f'          <option value="{a["key"]}">{esc(a["name"])} — {esc(a["station"])}</option>')
         cards.append(
-            f'        <a href="/stay/?area={a["key"]}"><b>{esc(a["name"])}</b>'
+            f'        <div class="acard"><a href="/stay/?area={a["key"]}"><b>{esc(a["name"])}</b>'
             f'<small>{esc(a["station"].split(" (")[0])} · {cnt} place{"s" if cnt != 1 else ""}</small></a>'
+            f'<a class="anear" href="{esc(a["near"])}">More open places in {esc(a["name"])} →</a></div>'
         )
 
     pilot_cards = []
@@ -922,11 +925,13 @@ def main() -> int:
         'inLanguage': ['en'],
         'isAccessibleForFree': True,
         'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'KRW'},
-        'dateModified': data_date,
+        'dateModified': (re.sub(r'(T\d{2}:\d{2})(?!:)', r'\1:00', checked_at)
+                         if checked_at else data_date),
+        'isBasedOn': ['https://koreatravelbible.com/open-today/', 'https://koreatravelbible.com/en/alerts/'],
         'publisher': {'@type': 'Organization', 'name': 'Korea Travel Bible'},
         'featureList': [
             'One-page stay guide from a stay name and an area (?h=&area= in the link only)',
-            'Today\'s open places nearby from the daily check — 105 of the 109 places checked daily, 4 weekly',
+            'Today\'s open places nearby from the daily check — 109 places checked every morning, with the checked time shown',
             'Live alerts from today-alerts.json with the checked time',
             'Google Maps and Naver Map searches for a convenience store and pharmacy',
             'One-tap check-in message in English, Simplified Chinese and Japanese',

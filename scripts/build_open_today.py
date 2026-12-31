@@ -276,6 +276,7 @@ for lg,cfg in L.items():
       f'<a href="{esc(KLOOK_AREX[lg])}" target="_blank" rel="sponsored noopener" data-ktb-partner="klook"><b>{esc(PC[lg]["c3b"])}</b><span>{esc(PC[lg]["c3s"])}</span></a>'
       f'</div><p class="ktb-pc-ref">{esc(PC[lg]["ref"])}</p></section>')
  _tp='' if lg=='cn' else TP_SCRIPT+'\n'
+ _stay=' · <a href="/stay/">Hosts: put today\'s check on one page</a>' if lg=='en' else ''  # 지하 L4 (2026-12-31)
  _qa=qa_section(lg,cfg)
  _gtag='' if lg=='cn' else '<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag(\'js\',new Date());gtag(\'config\',\'G-LZJCQWM2YS\');</script>'
  # 836 google-zero removes gtag on cn only; first-party /assets/ktb-*.js stays on every language (838 regression fix).
@@ -312,7 +313,7 @@ for lg,cfg in L.items():
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">
 <div class="tw"><table><thead><tr>{''.join(f'<th>{esc(h)}</th>' for h in cfg['heads'])}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 {_qa}{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
-<p><a href="/stats/">{esc(X[lg]['stats'])}</a> · <a href="{X[lg]['nb']}">{esc(X[lg]['nbl'])}</a> · <a href="{_bk}">{esc(CTA[lg]['book'])}</a></p>
+<p><a href="/stats/">{esc(X[lg]['stats'])}</a> · <a href="{X[lg]['nb']}">{esc(X[lg]['nbl'])}</a> · <a href="{_bk}">{esc(CTA[lg]['book'])}</a>{_stay}</p>
 <script>document.getElementById('q').addEventListener('input',function(e){{var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){{r.style.display=r.dataset.search.includes(q)?'':'none'}})}});</script>
 <script>(function(){{var d=new URLSearchParams(location.search).get('day');if(!d)return;var days=['sun','mon','tue','wed','thu','fri','sat'];var i=days.indexOf(d.toLowerCase().slice(0,3));if(i<0)return;var wd=new Intl.DateTimeFormat('en-US',{{timeZone:'Asia/Seoul',weekday:'short'}}).format(new Date()).toLowerCase();var today=days.indexOf(wd);var col=i===today?3:(i===(today+1)%7?4:0);var t=document.querySelector('table');if(!t)return;t.setAttribute('data-day-selected',days[i]);if(col){{t.querySelectorAll('tr').forEach(function(r){{var c=r.children[col-1];if(c){{c.style.background='#ffe9d6';c.style.fontWeight='700';}}}});}}}})();</script>
 </body></html>'''
