@@ -275,6 +275,9 @@ for lg,cfg in L.items():
  _gtag='' if lg=='cn' else '<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag(\'js\',new Date());gtag(\'config\',\'G-LZJCQWM2YS\');</script>'
  # 836 google-zero removes gtag on cn only; first-party /assets/ktb-*.js stays on every language (838 regression fix).
  _ext=f'<script defer src="/assets/ktb-analytics.js?v={VER}"></script><script defer src="/assets/ktb-share.js?v={VER}"></script><script defer src="/assets/ktb-save-bundle.js?v={VER}"></script>'
+ # 2026-12-31 (1332·1336·1337·1338): fact-type 1-tap pilot mount (4 languages; cn stays without it)
+ _fv_mount='' if lg=='cn' else '<div data-ktb-fact-vote="open-today"></div>'
+ _fv_script='' if lg=='cn' else f'<script defer src="/assets/ktb-fact-vote.js?v={VER}"></script>'
  _ld=json.dumps({"@context":"https://schema.org","@graph":[
    {"@type":"WebPage","name":cfg['title'],"url":canon,"inLanguage":cfg['lang'],"dateModified":checked,
     "isPartOf":{"@type":"WebSite","name":"Korea Travel Bible","alternateName":["首尔攻略","首尔自由行攻略"],"url":"https://koreatravelbible.com/"}},
@@ -288,9 +291,9 @@ for lg,cfg in L.items():
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
 {_gtag}<link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
-{_tp}{_ext}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}.ktb-cl-link a{{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700;font-size:13.5px}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}{QA_CSS}</style></head>
+{_tp}{_ext}{_fv_script}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}.ktb-cl-link a{{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700;font-size:13.5px}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}{QA_CSS}</style></head>
 <body><p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
-<h1>{esc(cfg['h1'])}</h1><p class="ktb-cl-link"><a href="{CL_LINK[lg][0]}">{esc(CL_LINK[lg][1])}</a></p><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}
+<h1>{esc(cfg['h1'])}</h1><p class="ktb-cl-link"><a href="{CL_LINK[lg][0]}">{esc(CL_LINK[lg][1])}</a></p><p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}{_fv_mount}
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">
 <div class="tw"><table><thead><tr>{''.join(f'<th>{esc(h)}</th>' for h in cfg['heads'])}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 {_qa}{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>

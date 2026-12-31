@@ -51,6 +51,35 @@ function uaFamily(ua) {
  * Submissions accepted only 2026-12-31..2027-01-02 KST for 2027-01-01. */
 const REPORT_PILOT = new Set([14, 61, 67, 13, 66, 2, 10, 17, 9, 8]);
 const REPORT_ANSWERS = new Set(['open', 'closed', 'different']);
+/* 2026-12-31 (1332·1336·1337·1338): fact-type 1-tap on /alerts/ and /open-today/.
+ * POST /__ktb/report {topic, answer:'match'|'diff'} -> D1 fact_votes.
+ * GET  /__ktb/report?topic=... -> last-48h counts, but the server sends NO numbers
+ *      while the 48h total is below 5 (hidden:true, never 0/0).
+ * One vote per topic per rotating daily hash (salt+date+IP+UA; raw IP not stored),
+ * no free text, no cookie, rate limit in isolate memory only. */
+const FACT_TOPICS = new Set(['alerts-today', 'open-today']);
+const FACT_ANSWERS = new Set(['match', 'diff']);
+const FACT_MIN_SAMPLE = 5;
+const FACT_WINDOW_HOURS = 48;
+function kstStampMinusHours(hours) {
+  const k = new Date(Date.now() + 9 * 3600 * 1000 - hours * 3600 * 1000);
+  const p = (n) => String(n).padStart(2, '0');
+  return `${k.getUTCFullYear()}-${p(k.getUTCMonth() + 1)}-${p(k.getUTCDate())} ${p(k.getUTCHours())}:${p(k.getUTCMinutes())}:${p(k.getUTCSeconds())}`;
+}
+async function factCounts(env, topic) {
+  const cutoff = kstStampMinusHours(FACT_WINDOW_HOURS);
+  const res = await env.DB.prepare(
+    `SELECT answer, COUNT(*) AS n FROM fact_votes WHERE topic = ? AND created_at >= ? GROUP BY answer`
+  ).bind(topic, cutoff).all();
+  let match = 0, diff = 0;
+  for (const r of (res.results || [])) {
+    if (r.answer === 'match') match = Number(r.n) || 0;
+    else if (r.answer === 'diff') diff = Number(r.n) || 0;
+  }
+  const total = match + diff;
+  if (total < FACT_MIN_SAMPLE) return { hidden: true };
+  return { hidden: false, total, match, diff };
+}
 const reportHits = new Map(); // ip -> [timestamps], memory only, not stored
 function reportRateLimited(ip) {
   const now = Date.now();
@@ -63,6 +92,17 @@ function reportRateLimited(ip) {
 async function handleReport(request, env) {
   const json = (obj, status) => new Response(JSON.stringify(obj),
     { status, headers: { ...CORS, 'Content-Type': 'application/json' } });
+  if (request.method === 'GET') {
+    const topic = new URL(request.url).searchParams.get('topic') || '';
+    if (!FACT_TOPICS.has(topic)) return json({ ok: false }, 400);
+    try {
+      const c = await factCounts(env, topic);
+      return json(c.hidden ? { ok: true, hidden: true } : { ok: true, hidden: false, total: c.total, match: c.match, diff: c.diff }, 200);
+    } catch {
+      // no table yet or a D1 hiccup: hide (never send a number the server cannot stand behind)
+      return json({ ok: true, hidden: true }, 200);
+    }
+  }
   if (request.method !== 'POST') return json({ ok: false }, 400);
   if (!/application\/json/.test(request.headers.get('content-type') || ''))
     return json({ ok: false }, 400);
@@ -71,6 +111,35 @@ async function handleReport(request, env) {
   let body;
   try { body = JSON.parse(raw); } catch { return json({ ok: false }, 400); }
   const kst = kstParts(new Date());
+  // 2026-12-31: fact-vote pilot (topic-keyed). The 2027-01-01 spot pilot stays below, unchanged.
+  if (body.topic !== undefined) {
+    if (!FACT_TOPICS.has(body.topic)) return json({ ok: false }, 400);
+    const ans = (body.answer === 'match' || body.answer === 'diff') ? body.answer
+      : ((body.choice === 'match' || body.choice === 'diff') ? body.choice : null);
+    if (!ans) return json({ ok: false }, 400);
+    if (reportRateLimited(request.headers.get('cf-connecting-ip') || ''))
+      return json({ ok: false }, 429);
+    const ua = request.headers.get('user-agent') || '';
+    const ip = request.headers.get('cf-connecting-ip') || '';
+    const voter = await sha16(`${env.SALT || 'ktb'}|vote|${kst.date}|${ip}|${ua}`);
+    try {
+      await env.DB.prepare(
+        `CREATE TABLE IF NOT EXISTS fact_votes (
+           id INTEGER PRIMARY KEY AUTOINCREMENT,
+           topic TEXT NOT NULL, answer TEXT NOT NULL,
+           day_kst TEXT NOT NULL, voter_hash TEXT NOT NULL, created_at TEXT NOT NULL)`).run();
+      await env.DB.prepare(
+        `CREATE UNIQUE INDEX IF NOT EXISTS idx_fact_votes_dedupe ON fact_votes(topic, day_kst, voter_hash)`).run();
+      await env.DB.prepare(
+        `INSERT OR IGNORE INTO fact_votes (topic, answer, day_kst, voter_hash, created_at)
+         VALUES (?, ?, ?, ?, ?)`).bind(body.topic, ans, kst.date, voter, kst.ts).run();
+      const c = await factCounts(env, body.topic);
+      return json(c.hidden ? { ok: true, hidden: true, thanks: true }
+        : { ok: true, hidden: false, thanks: true, total: c.total, match: c.match, diff: c.diff }, 200);
+    } catch {
+      return json({ ok: false }, 500);
+    }
+  }
   if (body.date !== '2027-01-01' || kst.date < '2026-12-31' || kst.date > '2027-01-02')
     return json({ ok: false }, 400);
   if (!REPORT_PILOT.has(body.spot) || !REPORT_ANSWERS.has(body.answer))
@@ -90,7 +159,7 @@ async function handleReport(request, env) {
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Methods': 'POST, OPTIONS',
+  'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type',
   'Cache-Control': 'no-store'
 };

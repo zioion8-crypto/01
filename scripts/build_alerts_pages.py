@@ -416,6 +416,8 @@ ANALYTICS_TAG = f'<script defer src="/assets/ktb-analytics.js?v={VER}"></script>
 # 809 share recovery: alerts carry no ktb-install loader, so load the share
 # module directly (cn stays script-free apart from the shared analytics tag).
 SHARE_TAG = f'<script defer src="/assets/ktb-share.js?v={VER}"></script>'
+# 2026-12-31 (1332·1336·1337·1338): fact-type 1-tap pilot (/alerts/ x4; cn stays script-free).
+FACT_VOTE_TAG = f'<script defer src="/assets/ktb-fact-vote.js?v={VER}"></script>'
 
 # --------------------------------------------------------------- the check stamp
 # One value, every surface. Until 14 December the date was four hand-edited
@@ -4212,6 +4214,7 @@ def build_page(lang):
     head.append(ANALYTICS_TAG)
     if lang != 'cn':
         head.append(SHARE_TAG)
+        head.append(FACT_VOTE_TAG)
     head.append('</head>')
 
     b = []
@@ -4226,6 +4229,8 @@ def build_page(lang):
     b.append('<main class="wrap">')
     _cl_href, _cl_text = CL_LINK[lang]
     b.append(f'  <p class="cl-link"><a href="{_cl_href}">{esc(_cl_text)}</a></p>')
+    if lang != 'cn':
+        b.append('  <div data-ktb-fact-vote="alerts-today"></div>')
     # 2026-12-27 10:00: the capital area — cold wave lifted, heavy snow prelim tonight
     if p.get('metro_rows'):
         b.append('<section class="eac urgent">')

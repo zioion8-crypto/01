@@ -50,3 +50,23 @@ Cloudflare API D1 query로 조회한다. 공개 통계 엔드포인트는 두지
 - 해외 실사용자: bot=0 AND internal=0 AND country<>'KR' AND lang<>'ko'
 저장률 북극성: save_spot 고유 visitor_hash ÷ page_view 고유 visitor_hash
 (같은 분리 기준, 7일 이동평균 판정)
+
+## /__ktb/report — 2026-12-31 사실형 1탭 파일럿 (1332·1336·1337·1338)
+
+기존 `POST /__ktb/report`(841 장소 1탭 제보, D1 `spot_reports`)에 **주제(topic)형 사실 1탭**을
+같은 라우트·같은 Worker에 추가했다(새 Worker·새 시크릿 없음). 배포: Cloudflare API PUT
+(`bindings`에 D1 `DB`만 명시, `SALT` 비밀은 업로드 시 보존됨).
+
+- `GET /__ktb/report?topic=alerts-today|open-today` — 최근 48시간 `fact_votes` 집계.
+  **총 표본 5표 미만이면 숫자를 내려보내지 않는다**: `{"ok":true,"hidden":true}`
+  (0/0 노출 금지, 서버 측 이중 방어). 5표 이상이면 `{ok:true,hidden:false,total,match,diff}`.
+  표가 아직 없거나 D1 오류일 때도 `hidden:true`로 응답한다.
+- `POST /__ktb/report` `{"topic":"alerts-today","answer":"match"|"diff"}` — `fact_votes`에
+  1행 저장(`INSERT OR IGNORE`, UNIQUE `(topic, day_kst, voter_hash)`로 같은 날 재투표 무시).
+  `voter_hash = sha16(SALT|'vote'|KST날짜|CF-Connecting-IP|UA)` — 일일 회전, IP 원본 미저장.
+  레이트리밋은 isolate 메모리(IP당 분당 20회)이며 저장하지 않는다. 응답은 GET과 같은 형식 +
+  `thanks:true`.
+- 기존 841 장소 제보(`{spot, answer, date}`)는 변경 없이 그대로 동작한다.
+- 클라이언트: `assets/ktb-fact-vote.js` — `/alerts/` x4(en·ja·tw·es)에 `data-ktb-fact-vote="alerts-today"`,
+  `/open-today/` x4에 `data-ktb-fact-vote="open-today"` 마운트. cn 에디션은 스크립트 없는 정책 유지로 제외.
+  localStorage는 같은 브라우저 중복 탭 방지용이며, 투표 후에는 "확인 감사해요" 문구만 보여준다.
