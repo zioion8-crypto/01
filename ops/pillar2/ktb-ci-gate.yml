@@ -1,0 +1,101 @@
+# KTB 결정론적 CI 게이트 — Pillar 2 현실화 (2026-12-31)
+# 설계팩 20261231_지제_KTB_무인자동화_4대고도화_설계및적용팩_v1 의 ktb-ci-gate.yml +
+# validate_ktb.py 를 이 저장소의 실제 라이브 가드에 맞춰 현실화한 것.
+#
+# 하는 일 (모두 표준 라이브러리, 외부 의존성 0, 유료 러너·시크릿 0):
+#   1) 추적 중인 .py 전체 문법 검사 (py_compile)
+#   2) .github/scripts/seo_check.py — 사이트맵·canonical·hreflang·title/desc
+#   3) scripts/ktb_eval_suite.py — Pillar 4 실패 사례 회귀 세트 (P0 100% 요구)
+#   4) scripts/self_check_deploy.py — 배포 직후 자체 점검. 단, 날짜에 묶인 신선도 줄
+#      (spot-status today · trending asOf today · trending * spots>=5)은 이 게이트에서
+#      advisory로 둔다: 그 줄은 daily-data.yml(04:40 KST) 레인이 소유하고, 코드 푸시 게이트가
+#      날짜가 넘어갔다는 이유만으로 빨갛게 되면 밤사이 무인 커밋이 모두 실패로 보인다.
+#      나머지 FAIL, 그리고 FAIL 없이 비정상 종료한 경우는 그대로 차단한다.
+#
+# 하지 않는 일: 배포하지 않는다. 이 저장소의 Pages는 브랜치 배포(main → 빌트인
+# pages-build-deployment)라 이 워크플로가 페이지 게시 자체를 막지는 못한다. 대신 pull_request
+# 와 push마다 녹/빨강 커밋 상태를 남겨 머지 전 차단 신호가 된다. daily-data.yml과 독립이라
+# 충돌·무한루프 없음(이 워크플로는 커밋·push를 하지 않는다).
+name: ktb-ci-gate
+
+on:
+  pull_request:
+    branches: [ main ]
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ktb-ci-gate-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    name: Static · Policy · Consistency · Eval gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2          # self_check_deploy 의 sitemap HEAD~1 회귀 비교용
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Python syntax check (tracked *.py)
+        run: |
+          git ls-files '*.py' | xargs -r python3 -m py_compile
+          echo "py_compile: $(git ls-files '*.py' | wc -l) files OK"
+
+      - name: SEO signal check (sitemap · canonical · hreflang · title/desc)
+        run: python3 .github/scripts/seo_check.py
+
+      - name: Eval regression suite (Pillar 4 · P0 must be 100%)
+        run: python3 scripts/ktb_eval_suite.py
+
+      - name: Self-check deploy (date-bound freshness lines advisory)
+        run: |
+          set +e
+          python3 scripts/self_check_deploy.py > /tmp/self-check.txt 2>&1
+          rc=$?
+          set -e
+          cat /tmp/self-check.txt
+          {
+            echo "## ktb-ci-gate · self_check_deploy (exit $rc)"
+            echo '```'
+            grep -E '^(FAIL|RESULT|SKIP)' /tmp/self-check.txt || echo "no FAIL lines"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          blocking="$(grep '^FAIL ' /tmp/self-check.txt \
+            | grep -v '^FAIL spot-status today ' \
+            | grep -v '^FAIL trending asOf today' \
+            | grep -vE '^FAIL trending [^ ]+ spots>=5' || true)"
+          if [ -n "$blocking" ]; then
+            echo "::error::blocking self-check failures:"
+            echo "$blocking"
+            exit 1
+          fi
+          if [ "$rc" -ne 0 ] && ! grep -q '^FAIL ' /tmp/self-check.txt; then
+            echo "::error::self_check_deploy exited $rc without FAIL lines (crash?)"
+            exit 1
+          fi
+          echo "self_check_deploy: no blocking failures (date-bound freshness lines advisory in CI)"
+
+      - name: Experiment registry status (Pillar 3 · report only, never blocks)
+        run: |
+          python3 scripts/experiment_status.py | tee -a "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Gate summary
+        if: always()
+        run: |
+          {
+            echo "## ktb-ci-gate summary"
+            echo "- ref: \`${{ github.ref }}\` · event: \`${{ github.event_name }}\` · sha: \`${{ github.sha }}\`"
+            echo "- gates: py_compile · seo_check.py · ktb_eval_suite.py · self_check_deploy.py"
+          } >> "$GITHUB_STEP_SUMMARY"

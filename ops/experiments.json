@@ -1,0 +1,94 @@
+{
+  "version": "1.0.0",
+  "updated_kst": "2026-12-31",
+  "title": "KTB 진행 중 실험 레지스트리 — Pillar 3 실측 데이터 폐루프 프레임(토큰 없이 즉시 작동)",
+  "origin": "20261231_지제_KTB_무인자동화_4대고도화_설계및적용팩_v1 Pillar 3 현실화. 설계팩의 14일 자동 판정·롤백(ktb-closed-loop.yml)은 GA4/GSC/Cloudflare 시크릿 연동이 전제라, 그 전까지는 이 레지스트리(ops/experiments.json)와 scripts/experiment_status.py 로 D-day·판정 도래 건을 자동 리포트한다.",
+  "decision_rule_defaults": {
+    "winner": "CTR_delta >= +0.5%p 또는 clicks_delta >= +20% (단, 평균순위 악화 3계단 미만) → 유지",
+    "loser": "CTR_delta < -0.2%p 또는 clicks_delta < -10% 또는 평균순위 3계단 이상 하락 → 원복(수동 revert PR)",
+    "inconclusive": "판정 창 노출 < 100 이면 같은 창 1회 연장 후 재판정",
+    "note": "임계치는 설계팩 Pillar 3.4 초안이다. 실험별 실제 판정 기준은 각 항목의 success_criteria·decision_rule 이 우선한다."
+  },
+  "experiments": [
+    {
+      "id": "EXP-2026-1231-ROUTE-EN",
+      "title": "살아있는 동행자 링크(Live Companion Link) EN 파일럿 — /route/",
+      "status": "running",
+      "surfaces": ["/route/", "/hub/nearby/ (Day1 공유 블록)", "/ (EN 홈 저장 시트)", "/en/"],
+      "start_kst": "2026-12-31",
+      "judge_kst": "2027-01-14",
+      "window_days": 14,
+      "metric": "GA4 companion_share / companion_open 비율(공유 클릭률) · session 기준 2회 이상 재방문 비율",
+      "success_criteria": "2주 동안 companion_open 대비 companion_share 비율과 2회 이상 재방문(session 기준) 비율을 첫 실측(착수 시 0)과 비교한다. 성공 임계 수치는 회장님 승인 시 확정(임시: 공유 클릭률 ≥ 3%, 재방문 비율 ≥ 5%).",
+      "decision_rule": "유지: 공유가 실제로 발생(share/open > 0)하고 재방문이 붙음 · 원복/보류: 2주간 companion_open < 30 또는 share = 0",
+      "measurement": {
+        "source": "GA4 이벤트 companion_open · companion_share (assets/ktb-analytics.js ktbTrack, PII 0) + 자체 측정 D1(_measure-worker) session_hash",
+        "auto": false,
+        "how": "GA4 탐색/실시간 리포트 또는 Cloudflare D1 조회로 수동 확인(시크릿 미연결)"
+      },
+      "canonical_ref": "commit 943749bf (2026-12-31 11:55 KST) · 운영대장 1342행 · Pages run 52889975929",
+      "owner": "지피",
+      "next_action": "2027-01-14 판정: GA4 companion_open/share 14일 누적 + 재방문 비율 실측 → 유지/확장(JA·TW·ES)/원복 결정"
+    },
+    {
+      "id": "EXP-2026-1231-FACT-VOTE-1TAP",
+      "title": "사실형 1탭 파일럿 [Matched]/[Different] — /alerts/ + /open-today/ ×4개 언어 (cn 제외)",
+      "status": "running",
+      "surfaces": ["/en/alerts/", "/ja/alerts/", "/tw/alerts/", "/es/alerts/", "/open-today/", "/ja/open-today/", "/tw/open-today/", "/es/open-today/"],
+      "start_kst": "2026-12-31",
+      "judge_kst": "2027-01-14",
+      "window_days": 14,
+      "metric": "alerts-today·open-today 주제별 fact_votes 표본이 5표(서버 숨김 임계)를 넘는 빈도 · fact_votes 행 수",
+      "success_criteria": "14일간 두 주제의 최근 48시간 표본이 5표를 넘는 날의 비율과 누적 fact_votes 행 수를 D1 조회로 판정. 표본이 계속 5표 미만이면 숫자는 노출되지 않는 설계(의도)이며, 그 자체가 판정 결과가 된다.",
+      "decision_rule": "유지·확장: 14일 중 절반 이상의 날에 표본 ≥ 5표 · 원복/보류: 표본 5표 미달이 지속",
+      "measurement": {
+        "source": "Cloudflare D1 ktb-measure 테이블 fact_votes · GET /__ktb/report?topic=alerts-today|open-today (5표 미만은 hidden:true)",
+        "auto": false,
+        "how": "Cloudflare D1 query 또는 공개 GET 엔드포인트 확인(시크릿 미연결)"
+      },
+      "canonical_ref": "commit 834462d3 (2026-12-31 10:18 KST) · _measure-worker/README.md · 운영대장 1339행",
+      "owner": "지피",
+      "next_action": "2027-01-14 판정: fact_votes 주제별 누적·5표 초과 일수 실측 → 유지/확장(다른 페이지)/원복 결정"
+    },
+    {
+      "id": "EXP-2026-1229-AFF-2PAGE-TW",
+      "title": "제휴 동선 2면 파일럿 — /tw/arrival/ (Airalo eSIM) + /tw/arrive/gimhae/ (Klook 김해 셔틀)",
+      "status": "running",
+      "surfaces": ["/tw/arrival/", "/tw/arrive/gimhae/"],
+      "start_kst": "2026-12-29",
+      "judge_kst": "2027-01-05",
+      "window_days": 7,
+      "metric": "2면의 아웃바운드 제휴 클릭 수 / 면 방문 수 (착수 시 기준선 0)",
+      "success_criteria": "7일 동안 두 면의 제휴 아웃바운드 클릭(affiliate_click) 수와 면 방문 수 대비 클릭률을 기준선 0과 비교한다. 비침해 1줄(rel=\"sponsored\") 원칙 위반·신뢰 훼손 신호가 있으면 클릭이 있어도 중단.",
+      "decision_rule": "확장: 클릭 발생 + 방문 대비 클릭률 양호 → 다른 arrival/arrive 면으로 확대 · 보류: 클릭 0 또는 신뢰 우려 → 원복",
+      "measurement": {
+        "source": "자체 측정 D1(_measure-worker) affiliate_click · page_view + GA4 outbound_affiliate",
+        "auto": false,
+        "how": "Cloudflare D1 query / GA4 탐색으로 수동 확인(시크릿 미연결)"
+      },
+      "canonical_ref": "commit 5e99c755 (2026-12-29 19:50 KST) · 지하 제안서 1pxfqrFn71G0Q_fv3Ol6mxHErxc8EoTl9YEnPJSzPMa0 · 회장님 ①번 승인",
+      "owner": "지피",
+      "next_action": "2027-01-05 판정: 2면 affiliate_click·page_view 실측 → 확장/원복 결정"
+    },
+    {
+      "id": "EXP-2026-1230-IMAGE-SITEMAP-28D",
+      "title": "이미지 검색 입구 실험 A안 — 이미지 사이트맵(sitemap-images.xml) + GSC 제출",
+      "status": "running",
+      "surfaces": ["/sitemap-images.xml", "robots.txt"],
+      "start_kst": "2026-12-30",
+      "judge_kst": "2027-01-27",
+      "window_days": 28,
+      "metric": "GSC 검색유형=이미지 노출·클릭·CTR·평균순위 (323페이지 / 2,265 이미지)",
+      "success_criteria": "28일 동안 GSC 이미지 검색 노출·클릭·CTR·평균순위를 착수 기준선(34노출 · 0클릭 · 평위 47.6, 12-30 마감 스냅샷)과 비교한다.",
+      "decision_rule": "유지: 이미지 노출·클릭이 기준선 대비 상승 → 확장(이미지 alt·용량 보강) · 원복/보류: 기준선과 유의차 없음",
+      "measurement": {
+        "source": "Google Search Console — 검색 실적 › 검색 유형: 이미지 (zioion8@gmail.com 속성)",
+        "auto": false,
+        "how": "GSC 웹 UI 수동 조회(시크릿 미연결)"
+      },
+      "canonical_ref": "commit a8ac2353 (2026-12-30 09:41 KST) · 운영대장 1295→1298행 · GSC 제출 완료",
+      "owner": "지피",
+      "next_action": "2027-01-27 판정: GSC 이미지 검색 28일 실적 → 유지/확장/원복 결정"
+    }
+  ]
+}

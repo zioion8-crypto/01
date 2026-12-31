@@ -1,0 +1,286 @@
+{
+  "version": "1.0.0",
+  "updated_kst": "2026-12-31",
+  "title": "KTB Eval 회귀 테스트 세트 — Pillar 4 현실화 (실제 라이브 사고 기반)",
+  "origin": "20261231_지제_KTB_무인자동화_4대고도화_설계및적용팩_v1 · Pillar 4. 설계팩의 evals/ktb_regression_cases.json + run_evals.py 를 이 저장소의 실제 정책·가드에 맞춰 현실화한 세트(tests/eval_cases.json + scripts/ktb_eval_suite.py).",
+  "p0_pass_threshold_pct": 100,
+  "policy_notes": [
+    "모든 케이스는 날짜에 의존하지 않는 불변식만 본다(오늘 날짜 하드코딩 0). 날짜 신선도(spot-status 오늘 등)는 self_check_deploy.py · build_* --check-fresh 가 소유한다.",
+    "설계팩의 반각 틸드(U+007E) 전면 금지는 라이브 정책과 다르다 — 라이브 카피 1,241곳이 CJK 수량 범위(1~8호선, 10,000~15,000원)와 근사(약 ~02:00)에 ~를 정상 사용한다. 그래서 틸드 금지는 '날짜 범위 구분자' 한정으로 좁혀 오탐 0을 유지한다.",
+    "설계팩의 구 프로젝트 약어 G-2-N 금지는 하이픈 표기(G-2-N)만 차단한다 — 라이브 제품명 'G2N Transfer'(/tools/map-bridge/)는 정상 표기라 오탐이 된다.",
+    "설계팩 EVAL-005(₩500 WOWPASS→T-money 이동 수수료 금지)와 EVAL-006(open-today '2026-12-13' 금지)과 37/38호 영업시간 동일성은 라이브와 맞지 않아 넣지 않았다: ₩500 문구는 4언어×2툴 8면에 정본으로 게시 중이고, 2026-12-13은 주간 점검 4곳(#23·#29·#52·#76)의 정당한 확인일이며, spots.json에는 37/38 open_hours 필드가 없다.",
+    "seo_check.py(사이트맵·canonical·hreflang·title/desc)와 self_check_deploy.py(배포 직후 정합성)와 역할이 겹치지 않게, 이 세트는 사고 재발 방지 불변식(플레이스홀더·제주 알림 정합·금지 표기·정본 수치·cn. 스크립트프리·fact-vote 마운트 범위·핵심 정적 경로)만 본다."
+  ],
+  "cases": [
+    {
+      "id": "KTB-EVAL-001",
+      "priority": "P0",
+      "category": "alerts_copy",
+      "title": "/alerts/ 5개 언어 본문에 미치환 복사 플레이스홀더({time} 등) 리터럴 잔존",
+      "incident": "ad513a04 (2026-12-31 06:21 KST, P1-ALERTS-TIME-LITERAL) — 04:30 빌드가 {time}을 5개 언어 /alerts/ 56곳에 그대로 출력",
+      "detector": "unfilled_placeholder",
+      "params": {
+        "regex": "\\{[a-z_]+\\}"
+      },
+      "fixtures": {
+        "bad": [
+          "Today's alert — checked at {time} KST",
+          "済州空港より最新 — {en_day} {time} 確認"
+        ],
+        "good": [
+          "Today's alert — checked at 11:29 KST (2026-12-31)",
+          "제12-355호 한파주의보 · 확인 11:15 KST"
+        ]
+      },
+      "live": {
+        "kind": "visible_text",
+        "files": [
+          "alerts/index.html",
+          "en/alerts/index.html",
+          "ja/alerts/index.html",
+          "tw/alerts/index.html",
+          "es/alerts/index.html",
+          "cn/alerts/index.html"
+        ],
+        "note": "보이는 본문만(script/style/noscript 제외). JSON-LD·CSS 안의 중괄호는 스크립트가 아니라서 잘못 잡지 않는다."
+      }
+    },
+    {
+      "id": "KTB-EVAL-002",
+      "priority": "P0",
+      "category": "cross_locale_consistency",
+      "title": "/near/jeju/ 15면(EN·JA·TW·ES·CN × 3면) 제주 알림 섹션의 기상청 특보 번호가 모두 같은 최신 정본인지",
+      "incident": "43f5a1f4 (2026-12-31 12:47 KST, P2-PSEO-JEJU-LOCALE-STALE) — JA·TW·ES·CN 12면이 06:52 빌드 값(12-69·06:52·10.7℃)에 머묾",
+      "detector": "jeju_alert_consistency",
+      "params": {
+        "lang_prefixes": ["", "ja/", "tw/", "es/", "cn/"],
+        "slugs": ["", "jeju-city/", "seogwipo-jungmun/"],
+        "base": "near/jeju/",
+        "section_regex": "<section class=\"ds-prose\" aria-label=\"Jeju alert\">(.*?)</section>",
+        "issue_regex": "(?<![0-9-])12-\\d{2,3}(?![0-9])",
+        "canonical_file": "hub/data/today-alerts.json",
+        "expect_pages": 15
+      }
+    },
+    {
+      "id": "KTB-EVAL-003",
+      "priority": "P0",
+      "category": "brand_policy",
+      "title": "배포물 본문 금지 표기 — 단독 약어(3글자), 종교 오인 2자 한자, 구 프로젝트 약어(하이픈형)",
+      "incident": "12-06 풀네임 원칙(brand-tone-standard: 대외 표기에 KTB 약칭 금지) · 12-13 중문 首尔攻略 통일 · 설계팩 EVAL-010(금지 브랜드 토큰) 현실화",
+      "detector": "brand_token",
+      "params": {
+        "patterns": [
+          {"code": "STANDALONE_ABBR", "regex": "(?<![A-Za-z0-9_/-])KTB(?![A-Za-z0-9_/-])"},
+          {"code": "BANNED_RELIGIOUS_HANZI", "regex": "圣经|聖經"},
+          {"code": "OLD_PROJECT_CODE", "regex": "(?<![A-Za-z0-9])G-2-N(?![A-Za-z0-9])"}
+        ]
+      },
+      "fixtures": {
+        "bad": [
+          "Welcome to KTB — your free Seoul guide",
+          "圣经 首尔攻略 — 免费指南",
+          "Use the old G-2-N sheet to copy spots",
+          "香港聖經景點"
+        ],
+        "good": [
+          "Korea Travel Bible — free Seoul guide",
+          "首尔攻略 · Korea Travel Bible",
+          "G2N Transfer — Google Maps to Naver Map (live product name)",
+          "KTB-DAY1 is an internal comment token, not copy"
+        ]
+      },
+      "live": {
+        "kind": "visible_text",
+        "glob": "**/*.html",
+        "exclude_prefixes": ["deliverables/", ".git/", "_cn-worker/", "_measure-worker/", "_shortlink-worker/"],
+        "note": "서빙되는 정적 HTML의 보이는 본문만. G2N Transfer 는 하이픈이 없어 패턴에 걸리지 않는다(오탐 0 검증용)."
+      }
+    },
+    {
+      "id": "KTB-EVAL-004",
+      "priority": "P0",
+      "category": "typography",
+      "title": "알림·제주 알림 카피에서 반각 틸드(U+007E)를 날짜 범위 구분자로 쓰지 않았는지",
+      "incident": "설계팩 EVAL-011(반각 틸드 금지)의 현실화 — 전면 금지는 라이브 카피(CJK 범위 표기·근사 ~02:00)와 충돌. 범위: /alerts/ 5개 언어 + /near/jeju/ 15면",
+      "detector": "tilde_date_range",
+      "params": {
+        "regex": "\\d{1,4}-\\d{1,2}-\\d{1,2}\\s*~\\s*\\d{1,4}-\\d{1,2}-\\d{1,2}|\\d{1,2}/\\d{1,2}\\s*~\\s*\\d{1,2}/\\d{1,2}"
+      },
+      "fixtures": {
+        "bad": [
+          "2026-12-30 ~ 2027-01-01",
+          "6/19~8/30 pool season"
+        ],
+        "good": [
+          "2026-12-30 – 2027-01-01",
+          "44 routes passing the venue last bus ~02:00 on 1 Jan",
+          "1~8호선 · ₩10,000~15,000"
+        ]
+      },
+      "live": {
+        "kind": "visible_text",
+        "files": [
+          "en/alerts/index.html",
+          "ja/alerts/index.html",
+          "tw/alerts/index.html",
+          "es/alerts/index.html",
+          "cn/alerts/index.html",
+          "near/jeju/index.html",
+          "near/jeju/jeju-city/index.html",
+          "near/jeju/seogwipo-jungmun/index.html",
+          "ja/near/jeju/index.html",
+          "ja/near/jeju/jeju-city/index.html",
+          "ja/near/jeju/seogwipo-jungmun/index.html",
+          "tw/near/jeju/index.html",
+          "tw/near/jeju/jeju-city/index.html",
+          "tw/near/jeju/seogwipo-jungmun/index.html",
+          "es/near/jeju/index.html",
+          "es/near/jeju/jeju-city/index.html",
+          "es/near/jeju/seogwipo-jungmun/index.html",
+          "cn/near/jeju/index.html",
+          "cn/near/jeju/jeju-city/index.html",
+          "cn/near/jeju/seogwipo-jungmun/index.html"
+        ]
+      }
+    },
+    {
+      "id": "KTB-EVAL-005",
+      "priority": "P0",
+      "category": "canonical_counts",
+      "title": "정본 수치 불변식 — 105 daily + 4 weekly = 109 total (spot-status.json · spots.json)",
+      "incident": "설계팩 EVAL-008 / 12월 정본 수치 — 105 daily + 4 weekly = 109 total 고정",
+      "detector": "canonical_counts",
+      "params": {
+        "spot_status": "hub/data/spot-status.json",
+        "spots": "hub/data/spots.json",
+        "daily": 105,
+        "weekly": 4,
+        "total": 109
+      }
+    },
+    {
+      "id": "KTB-EVAL-006",
+      "priority": "P0",
+      "category": "canonical_counts",
+      "title": "'109곳 매일 확인' 식 오표기(105 daily + 4 weekly를 뭉갠 문구) 0건",
+      "incident": "설계팩 EVAL-008 — 'We verify all 109 spots daily' 는 정본(105 daily + 4 weekly) 위반. 라이브의 '105 of the 109 places daily, 4 weekly' 와 'daily/weekly' 는 정상이라 오탐 제외",
+      "detector": "stale_109_daily",
+      "params": {
+        "regex": "109\\s+(?:spots|places|곳)(?:\\s+(?:are|is|all|spots|places|곳|checked|verified|open)){0,3}\\s+(?:checked\\s+|verified\\s+)?daily\\b",
+        "allow_context_regex": "105\\s+of\\s+the|105\\s+daily|weekly",
+        "context_window": 40
+      },
+      "fixtures": {
+        "bad": [
+          "We verify all 109 spots daily for free.",
+          "All 109 places checked daily by our team."
+        ],
+        "good": [
+          "That is the part we check — 105 of the 109 places daily, 4 weekly.",
+          "Plus the 109 spots checked daily/weekly. 100% free, no login."
+        ]
+      },
+      "live": {
+        "kind": "visible_text",
+        "glob": "**/*.html",
+        "exclude_prefixes": ["deliverables/", ".git/", "_cn-worker/", "_measure-worker/", "_shortlink-worker/"]
+      }
+    },
+    {
+      "id": "KTB-EVAL-007",
+      "priority": "P0",
+      "category": "cn_script_free",
+      "title": "cn. 무스크립트 정책 — cn/alerts 는 공용 analytics 태그 1개 외 script 0, cn 경로에 data-lang=\"cn\" 라벨 0",
+      "incident": "strip_lang_links.py SCRIPT_FREE(cn/, _cn-worker/, hub/nearby/cn/) · build_alerts_pages.check() cn 규칙 · 43f5a1f4 직전 gen_pages.py 재생성이 cn 16면에 data-lang=\"cn\" 재부착",
+      "detector": "cn_script_free",
+      "params": {
+        "cn_alerts_page": "cn/alerts/index.html",
+        "allowed_script_regex": "<script defer src=\"/assets/ktb-analytics\\.js\\?v=[^\"]+\"></script>",
+        "forbidden_attr": "data-lang=\"cn\"",
+        "attr_scan_dirs": ["cn/", "hub/nearby/cn/"]
+      }
+    },
+    {
+      "id": "KTB-EVAL-008",
+      "priority": "P0",
+      "category": "fact_vote_scope",
+      "title": "fact-vote 1탭 위젯은 EN·JA·TW·ES 4개 언어(/alerts/ + /open-today/)에만 마운트, cn. 제외",
+      "incident": "834462d3 (2026-12-31 10:18 KST, feat(fact-vote)) — 4개 언어 마운트 · cn 은 스크립트 금지·국경 fetch 리스크로 제외",
+      "detector": "fact_vote_scope",
+      "params": {
+        "asset": "assets/ktb-fact-vote.js",
+        "mounted": [
+          {"page": "en/alerts/index.html", "topic": "alerts-today"},
+          {"page": "ja/alerts/index.html", "topic": "alerts-today"},
+          {"page": "tw/alerts/index.html", "topic": "alerts-today"},
+          {"page": "es/alerts/index.html", "topic": "alerts-today"},
+          {"page": "open-today/index.html", "topic": "open-today"},
+          {"page": "ja/open-today/index.html", "topic": "open-today"},
+          {"page": "tw/open-today/index.html", "topic": "open-today"},
+          {"page": "es/open-today/index.html", "topic": "open-today"}
+        ],
+        "excluded": [
+          "cn/alerts/index.html",
+          "cn/open-today/index.html"
+        ]
+      }
+    },
+    {
+      "id": "KTB-EVAL-009",
+      "priority": "P1",
+      "category": "core_routes",
+      "title": "/route/ · /changelog/ · /alerts/ 핵심 정적 파일 존재",
+      "incident": "핵심 정적 진입면 회귀 감시 — /route/(EN 파일럿 943749bf) · /changelog/ x5(4f1d49c8) · /alerts/ x6",
+      "detector": "files_exist",
+      "params": {
+        "min_bytes": 500,
+        "files": [
+          "route/index.html",
+          "changelog/index.html",
+          "ja/changelog/index.html",
+          "tw/changelog/index.html",
+          "es/changelog/index.html",
+          "cn/changelog/index.html",
+          "alerts/index.html",
+          "en/alerts/index.html",
+          "ja/alerts/index.html",
+          "tw/alerts/index.html",
+          "es/alerts/index.html",
+          "cn/alerts/index.html",
+          "alerts/feed.xml"
+        ]
+      }
+    },
+    {
+      "id": "KTB-EVAL-010",
+      "priority": "P1",
+      "category": "brand_policy",
+      "title": "head 메타(<title>·<meta content>)에도 금지 표기 0건",
+      "incident": "KTB-EVAL-003 과 같은 정책을 검색 결과에 직접 보이는 head 메타에 적용(HTML 주석·style·script 제외)",
+      "detector": "head_token",
+      "params": {
+        "patterns": [
+          {"code": "STANDALONE_ABBR", "regex": "(?<![A-Za-z0-9_/-])KTB(?![A-Za-z0-9_/-])"},
+          {"code": "BANNED_RELIGIOUS_HANZI", "regex": "圣经|聖經"},
+          {"code": "OLD_PROJECT_CODE", "regex": "(?<![A-Za-z0-9])G-2-N(?![A-Za-z0-9])"}
+        ]
+      },
+      "fixtures": {
+        "bad": [
+          "<title>KTB Seoul guide</title>",
+          "<meta name=\"description\" content=\"圣经 首尔攻略\">"
+        ],
+        "good": [
+          "<title>Korea Travel Bible — free Seoul guide</title>",
+          "<meta name=\"description\" content=\"首尔攻略 · Korea Travel Bible\">"
+        ]
+      },
+      "live": {
+        "kind": "head_text",
+        "glob": "**/*.html",
+        "exclude_prefixes": ["deliverables/", ".git/", "_cn-worker/", "_measure-worker/", "_shortlink-worker/"]
+      }
+    }
+  ]
+}
