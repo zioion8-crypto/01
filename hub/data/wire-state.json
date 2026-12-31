@@ -39,34 +39,34 @@
   },
   "eac-portal-maintenance-2026-12-16": {
    "en": {
-    "hash": "sha256:c35f24fda4e221e1a506c89b8fb27f70edc6ef518bb3a05529a97e02f57c604a",
+    "hash": "sha256:1bd622f37b5c8170ab800482c707607cde7559ffd0cac32b429caeef871f06a1",
     "published": "2026-12-17T00:00:00+09:00",
-    "modified": "2026-12-17T00:00:00+09:00",
-    "rev": 1
+    "modified": "2027-01-01T06:11:51+09:00",
+    "rev": 2
    },
    "ja": {
-    "hash": "sha256:082a1c52c9eecb63fe3fde8af3d1daebb10a00ca1c6680b7a3830c5c5ed50299",
+    "hash": "sha256:37eaa868b391d2c23805ae6772b091ef712a1c98f5d05374d15cf1d0bf30c98c",
     "published": "2026-12-17T00:00:00+09:00",
-    "modified": "2026-12-17T00:00:00+09:00",
-    "rev": 1
+    "modified": "2027-01-01T06:11:51+09:00",
+    "rev": 2
    },
    "tw": {
-    "hash": "sha256:52b36766e8f4952f46c650366244d007898b3c57818d6dafff45528e11bd4a91",
+    "hash": "sha256:24c4a7efb0c718a38f32b656fffbb143ea9ef8c66810f833379f51c802a1bbdc",
     "published": "2026-12-17T00:00:00+09:00",
-    "modified": "2026-12-17T00:00:00+09:00",
-    "rev": 1
+    "modified": "2027-01-01T06:11:51+09:00",
+    "rev": 2
    },
    "cn": {
-    "hash": "sha256:618dd32a5a1ef970c4fd51fec4102f1c6cfbfc3f5e044e0690132d827ee77f2f",
+    "hash": "sha256:01488a236688c4a25b684afa31e76eff6e804d5ebb507d837df5e17ddbd19aac",
     "published": "2026-12-17T00:00:00+09:00",
-    "modified": "2026-12-17T00:00:00+09:00",
-    "rev": 1
+    "modified": "2027-01-01T06:11:51+09:00",
+    "rev": 2
    },
    "es": {
-    "hash": "sha256:416752d89cdc7a68a76dcc3ca664a3a51605545edf1c53461960964c9ae17691",
+    "hash": "sha256:72f2b1980c93895e026a93a2ae87be59a72bc2055f89a66cf272d74c20f92d57",
     "published": "2026-12-17T00:00:00+09:00",
-    "modified": "2026-12-17T00:00:00+09:00",
-    "rev": 1
+    "modified": "2027-01-01T06:11:51+09:00",
+    "rev": 2
    }
   },
   "2026-12-31-kma-12-355-cold-wave": {

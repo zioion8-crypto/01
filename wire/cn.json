@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "cn",
     "canonical": "https://cn.koreatravelbible.com/alerts/",
-    "updated": "2027-01-01T04:25:46+09:00",
+    "updated": "2027-01-01T06:11:51+09:00",
     "checked": "2027-01-01T04:26:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -54,6 +54,49 @@
     }
   },
   "items": [
+    {
+      "id": "tag:koreatravelbible.com,2026:wire/eac-portal-maintenance-2026-12-16/cn",
+      "url": "https://cn.koreatravelbible.com/alerts/#eac-portal-maintenance-2026-12-16",
+      "title": "电子入境卡暂停至1/25：请在机上或入境时填写纸本入境卡",
+      "summary": "电子入境卡（e-Arrival Card）网站因系统维护，自2026年12月14日21:30起暂停至2027年1月25日（KST，时间可能变动），之前请填写纸本入境卡。",
+      "content_text": "电子入境卡暂停至1/25：请在机上或入境时填写纸本入境卡\n来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-01 04:26 KST 核对）https://cn.koreatravelbible.com/alerts/#eac-portal-maintenance-2026-12-16",
+      "date_published": "2026-12-17T00:00:00+09:00",
+      "date_modified": "2027-01-01T06:11:51+09:00",
+      "language": "zh-Hans-CN",
+      "tags": [
+        "entry"
+      ],
+      "glance": "电子入境卡暂停至1/25·改用纸本",
+      "speak": "电子入境卡网站暂停到一月二十五日。请填写纸本入境卡。",
+      "_wire": {
+        "eventId": "eac-portal-maintenance-2026-12-16",
+        "flashId": "eac-portal-maintenance-2026-12-16",
+        "kind": "change",
+        "axis": "entry",
+        "asOf": "2027-01-01T06:05:00+09:00",
+        "validFrom": "2026-12-14",
+        "validTo": "2027-01-25",
+        "status": "active",
+        "verification": "confirmed",
+        "verificationNote": "The Korean notice gives the hours and the 25 Jan end date; the English notice shows the date only, no hour, and the time may change.",
+        "sources": [
+          {
+            "name": "Ministry of Justice — e-Arrival Card",
+            "url": "https://www.e-arrivalcard.go.kr/",
+            "ref": "Maintenance notice (/err/503_eac.html), re-read 1 Jan 2027: '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon) KST (English notice: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST))",
+            "checkedAt": "2027-01-01T06:05:00+09:00",
+            "official": true
+          }
+        ],
+        "citation": {
+          "short": "来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-01 04:26 KST 核对）https://cn.koreatravelbible.com/alerts/#eac-portal-maintenance-2026-12-16",
+          "long": "电子入境卡（e-Arrival Card）网站因系统维护，自2026年12月14日21:30起暂停至2027年1月25日（KST，时间可能变动），之前请填写纸本入境卡。 官方来源：Ministry of Justice — e-Arrival Card・Maintenance notice (/err/503_eac.html), re-read 1 Jan 2027: '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon) KST (English notice: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST))（2027-01-01 06:05 KST）。首尔攻略（Korea Travel Bible · Korea Now）于 2027-01-01 04:26 KST 核对：https://cn.koreatravelbible.com/alerts/#eac-portal-maintenance-2026-12-16"
+        },
+        "corrections": [],
+        "rev": 2,
+        "contentHash": "sha256:01488a236688c4a25b684afa31e76eff6e804d5ebb507d837df5e17ddbd19aac"
+      }
+    },
     {
       "id": "tag:koreatravelbible.com,2027:wire/mappack-closures-2027-01-01/cn",
       "url": "https://cn.koreatravelbible.com/alerts/#mappack-closures-2027-01-01",
@@ -403,49 +446,6 @@
         "corrections": [],
         "rev": 1,
         "contentHash": "sha256:a2f915fa5f5bf16359814f21731a352d97161e12e341be451b3d7f5ec5dc7f9f"
-      }
-    },
-    {
-      "id": "tag:koreatravelbible.com,2026:wire/eac-portal-maintenance-2026-12-16/cn",
-      "url": "https://cn.koreatravelbible.com/alerts/#eac-portal-maintenance-2026-12-16",
-      "title": "电子入境卡暂停至1/6：请在机上或入境时填写纸本入境卡",
-      "summary": "电子入境卡（e-Arrival Card）网站因系统维护，自2026年12月14日21:30起暂停至2027年1月6日（KST，时间可能变动），之前请填写纸本入境卡。",
-      "content_text": "电子入境卡暂停至1/6：请在机上或入境时填写纸本入境卡\n来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-01 04:26 KST 核对）https://cn.koreatravelbible.com/alerts/#eac-portal-maintenance-2026-12-16",
-      "date_published": "2026-12-17T00:00:00+09:00",
-      "date_modified": "2026-12-17T00:00:00+09:00",
-      "language": "zh-Hans-CN",
-      "tags": [
-        "entry"
-      ],
-      "glance": "电子入境卡暂停至1/6·改用纸本",
-      "speak": "电子入境卡网站暂停到一月六日。请填写纸本入境卡。",
-      "_wire": {
-        "eventId": "eac-portal-maintenance-2026-12-16",
-        "flashId": "eac-portal-maintenance-2026-12-16",
-        "kind": "change",
-        "axis": "entry",
-        "asOf": "2026-12-17T00:00:00+09:00",
-        "validFrom": "2026-12-14",
-        "validTo": "2027-01-06",
-        "status": "active",
-        "verification": "confirmed",
-        "verificationNote": "The Korean notice gives the hours; the English notice shows no hour and the time may change.",
-        "sources": [
-          {
-            "name": "Ministry of Justice — e-Arrival Card",
-            "url": "https://www.e-arrivalcard.go.kr/",
-            "ref": "First-screen maintenance notice (re-read 17 Dec 2026)",
-            "checkedAt": "2026-12-17T00:00:00+09:00",
-            "official": true
-          }
-        ],
-        "citation": {
-          "short": "来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-01 04:26 KST 核对）https://cn.koreatravelbible.com/alerts/#eac-portal-maintenance-2026-12-16",
-          "long": "电子入境卡（e-Arrival Card）网站因系统维护，自2026年12月14日21:30起暂停至2027年1月6日（KST，时间可能变动），之前请填写纸本入境卡。 官方来源：Ministry of Justice — e-Arrival Card・First-screen maintenance notice (re-read 17 Dec 2026)（2026-12-17 00:00 KST）。首尔攻略（Korea Travel Bible · Korea Now）于 2027-01-01 04:26 KST 核对：https://cn.koreatravelbible.com/alerts/#eac-portal-maintenance-2026-12-16"
-        },
-        "corrections": [],
-        "rev": 1,
-        "contentHash": "sha256:618dd32a5a1ef970c4fd51fec4102f1c6cfbfc3f5e044e0690132d827ee77f2f"
       }
     },
     {

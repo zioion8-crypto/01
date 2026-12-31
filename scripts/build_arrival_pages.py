@@ -160,7 +160,7 @@ PAGES = [
             ('Can I fill it in at the airport instead?',
              'There are paper forms on the plane and at the airport, but that is the queue the online '
              'form exists to skip. File it from home, three days out, and keep the confirmation. '
-             'Right now the portal is closed for maintenance (to 6 January 2027), so the paper card '
+             'Right now the portal is closed for maintenance (to 25 January 2027), so the paper card '
              'is the only way in — the notice at the top of this page has the details.'),
             ('Is this the same as the arrival card handed out on the plane?',
              'Yes — the same declaration, filed before you land instead of in the cabin. You do not '
@@ -283,7 +283,7 @@ PAGES = [
              'いいえ。有効な K-ETA か外国人登録があれば提出は不要です。'),
             ('空港で書いてもいいですか？',
              '紙の用紙は機内と空港にもありますが、その列を避けるためのオンラインフォームです。'
-             '自宅で3日前に出して、控えを残してください。いまはポータルがメンテナンス中（2027年1月6日まで）'
+             '自宅で3日前に出して、控えを残してください。いまはポータルがメンテナンス中（2027年1月25日まで）'
              'なので紙のカードが唯一の手段です。詳しくはこのページ冒頭の案内に。'),
             ('機内で配る入国カードと同じものですか？',
              '同じ申告です。機内ではなく着陸前に出すだけで、二度書くことはありません。'),
@@ -400,7 +400,7 @@ PAGES = [
              '不用。有效的 K-ETA 或外國人登錄就取代它，沒有東西要填。'),
             ('可以在機場再寫嗎？',
              '機上和機場都有紙本，但那正是線上表單要幫你避開的隊伍。出發前 3 天在家填好，'
-             '把確認畫面留著。目前入口網站在維護（至 2027 年 1 月 6 日），紙本卡是唯一的方式；'
+             '把確認畫面留著。目前入口網站在維護（至 2027 年 1 月 25 日），紙本卡是唯一的方式；'
              '詳見本頁最上方的說明。'),
             ('和飛機上發的入境卡是同一張嗎？',
              '是同一份申報，只是改成落地前送出，不會被要求寫兩次。'),
@@ -517,7 +517,7 @@ PAGES = [
              '不用。有效的 K-ETA 或外国人登录就取代它，没有东西要填。'),
             ('可以在机场再写吗？',
              '机上和机场都有纸质表格，但那正是线上表单要帮你避开的队伍。出发前 3 天在家填好，'
-             '把确认页面留着。目前网站在维护（至 2027 年 1 月 6 日），纸质卡是唯一方式；'
+             '把确认页面留着。目前网站在维护（至 2027 年 1 月 25 日），纸质卡是唯一方式；'
              '详见本页最上方的说明。'),
             ('和飞机上发的入境卡是同一张吗？',
              '是同一份申报，只是改成落地前提交，不会被要求写两次。'),
@@ -644,7 +644,7 @@ PAGES = [
             ('¿Puedo rellenarla en el aeropuerto?',
              'Hay formularios en papel en el avión y en el aeropuerto, pero la cola es justo lo que evita '
              'el formulario online. Hazlo en casa, tres días antes, y guarda la confirmación. Ahora el '
-             'portal está en mantenimiento (hasta el 6 de enero de 2027), así que la tarjeta en papel es '
+             'portal está en mantenimiento (hasta el 25 de enero de 2027), así que la tarjeta en papel es '
              'la única vía; el aviso del principio de esta página lo explica.'),
             ('¿Es la misma tarjeta que reparten en el avión?',
              'Es la misma declaración, enviada antes de aterrizar en lugar de en cabina: no se rellena dos veces.'),
@@ -789,7 +789,7 @@ font-size:11px;font-weight:800}}
 
 # ---------------------------------------------------------------- 2026-12-16
 # The e-Arrival Card portal went down for maintenance on 14 December (21:30) and
-# reopens on 6 January 2027. These pages exist for the three days before landing,
+# reopens on 25 January 2027 (extended from 6 January, re-read 2027-01-01). These pages exist for the three days before landing,
 # so the one screen a reader opens then must say the online form is closed — the
 # CTA on the page points at e-arrivalcard.go.kr and will not open until then.
 # The banner is written per page language, sits above the install box, and the
@@ -797,43 +797,43 @@ font-size:11px;font-weight:800}}
 # breach of 14 December is drawn. Delete EAC_BANNER and the render block when the
 # portal is back.
 EAC_BANNER = {
-    'en': ('The e-Arrival Card is offline to 6 January 2027',
+    'en': ('The e-Arrival Card is offline to 25 January 2027',
            'The official portal (e-arrivalcard.go.kr) closed for maintenance at 21:30 on 14 '
-           'December 2026 (Korea time; the schedule may change) and reopens on 6 January 2027, so the button below that opens the '
-           'official form will not work until then. If you land before 6 January, fill in the '
+           'December 2026 (Korea time; the schedule may change) and reopens on 25 January 2027, so the button below that opens the '
+           'official form will not work until then. If you land before 25 January, fill in the '
            'paper arrival card on the plane or at the airport: bring a pen, your address in '
            'Korean or English, and a phone number. A valid K-ETA or a Korean residence card '
            'needs neither form. The K-ETA itself and the exemption to 31 December 2027 are '
            'unchanged.'),
-    'ja': ('電子入国申告は2027年1月6日まで停止中',
-           '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日21:30（韓国時間）からメンテナンスで閉じています（時間は状況により変動することがあります）。2027年1月6日に再開します。'
-           'そのため下の「公式フォームを開く」はそれまで開きません。1月6日より前に到着する人は、機内か空港で紙の'
+    'ja': ('電子入国申告は2027年1月25日まで停止中',
+           '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日21:30（韓国時間）からメンテナンスで閉じています（時間は状況により変動することがあります）。2027年1月25日に再開します。'
+           'そのため下の「公式フォームを開く」はそれまで開きません。1月25日より前に到着する人は、機内か空港で紙の'
            '入国申告書を記入します。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号。有効な K-ETA か'
            '韓国の居留カードがあればどちらの書式も不要です。K-ETA 制度と2027年12月31日までの一時免除は変わっていません。'),
-    'zh-Hant': ('電子入境卡暫停至 2027 年 1 月 6 日',
-                '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系統維護（韓國時間，時間可能變動），2027 年 1 月 6 日重新開放，'
-                '所以下方「開啟官方表格」的按鈕在那之前不會打開。1 月 6 日前落地的人，請在飛機上或機場填寫紙本入境申報表：'
+    'zh-Hant': ('電子入境卡暫停至 2027 年 1 月 25 日',
+                '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系統維護（韓國時間，時間可能變動），2027 年 1 月 25 日重新開放，'
+                '所以下方「開啟官方表格」的按鈕在那之前不會打開。1 月 25 日前落地的人，請在飛機上或機場填寫紙本入境申報表：'
                 '帶一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或韓國居留卡的人兩種表格都不需要。'
                 'K-ETA 制度與到 2027 年 12 月 31 日的臨時豁免沒有變化。'),
-    'zh-Hans': ('电子入境卡暂停至 2027 年 1 月 6 日',
-                '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系统维护（韩国时间，时间可能变动），2027 年 1 月 6 日重新开放，'
-                '所以下方“打开官方表格”的按钮在那之前不会打开。1 月 6 日前落地的人，请在飞机上或机场填写纸本入境申报表：'
+    'zh-Hans': ('电子入境卡暂停至 2027 年 1 月 25 日',
+                '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系统维护（韩国时间，时间可能变动），2027 年 1 月 25 日重新开放，'
+                '所以下方“打开官方表格”的按钮在那之前不会打开。1 月 25 日前落地的人，请在飞机上或机场填写纸本入境申报表：'
                 '带一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或韩国居留卡的人两种表格都不需要。'
                 'K-ETA 制度与到 2027 年 12 月 31 日的临时豁免没有变化。'),
-    'es': ('La tarjeta de llegada está fuera de servicio hasta el 6 de enero de 2027',
+    'es': ('La tarjeta de llegada está fuera de servicio hasta el 25 de enero de 2027',
            'El portal oficial (e-arrivalcard.go.kr) cerró por mantenimiento a las 21:30 del 14 de diciembre de 2026 (hora de Corea; el horario puede variar) y '
-           'reabre el 6 de enero de 2027, así que el botón de abajo que abre el formulario oficial no funcionará hasta '
-           'entonces. Si aterrizas antes del 6 de enero, rellena la tarjeta en papel en el avión o en el aeropuerto: '
+           'reabre el 25 de enero de 2027, así que el botón de abajo que abre el formulario oficial no funcionará hasta '
+           'entonces. Si aterrizas antes del 25 de enero, rellena la tarjeta en papel en el avión o en el aeropuerto: '
            'bolígrafo, dirección en coreano o inglés y un teléfono. Una K-ETA válida o una tarjeta de residencia eximen '
            'de ambos formularios. La K-ETA y la exención hasta el 31 de diciembre de 2027 no cambian.'),
 }
 
 EAC_ICS = {
-    'en': ' While the portal is under maintenance (14 December 2026 – 6 January 2027) the paper card is used instead.',
-    'ja': ' ポータルのメンテナンス期間（2026年12月14日〜2027年1月6日）は紙のカードになります。',
-    'zh-Hant': ' 入口網站維護期間（2026 年 12 月 14 日至 2027 年 1 月 6 日）改填紙本。',
-    'zh-Hans': ' 网站维护期间（2026 年 12 月 14 日至 2027 年 1 月 6 日）改填纸本。',
-    'es': ' Mientras el portal esté en mantenimiento (14 de diciembre de 2026 – 6 de enero de 2027) se usa la tarjeta en papel.',
+    'en': ' While the portal is under maintenance (14 December 2026 – 25 January 2027) the paper card is used instead.',
+    'ja': ' ポータルのメンテナンス期間（2026年12月14日〜2027年1月25日）は紙のカードになります。',
+    'zh-Hant': ' 入口網站維護期間（2026 年 12 月 14 日至 2027 年 1 月 25 日）改填紙本。',
+    'zh-Hans': ' 网站维护期间（2026 年 12 月 14 日至 2027 年 1 月 25 日）改填纸本。',
+    'es': ' Mientras el portal esté en mantenimiento (14 de diciembre de 2026 – 25 de enero de 2027) se usa la tarjeta en papel.',
 }
 
 for _p in PAGES:
@@ -842,7 +842,7 @@ for _p in PAGES:
 
 
 # All five banners quote the official portal's one maintenance clock
-# ('26. 12. 14.(Mon) 21:30 ~ '27. 1. 6.(Wed)); the guard keeps a partial edit of
+# ('26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon)); the guard keeps a partial edit of
 # one language from shipping, as happened on 19-21 December (P1-ALERTS-EAC-TIME).
 EAC_PORTAL_CLOCK = '21:30'
 

@@ -648,7 +648,7 @@ PAGES['en'] = {
             'The temporary exemption now runs to 31 December 2027 (Justice Ministry, '
             '23 November). Entering without one still means an e-Arrival card in the '
             'three days before you land — except while the portal is under maintenance '
-            '(14 December 2026 – 6 January 2027), when the paper card is used instead.'
+            '(14 December 2026 – 25 January 2027), when the paper card is used instead.'
             )
         ),
         ('Lights', '11 Dec – 10 Jan, every night 18:00–23:00, free'),
@@ -1240,7 +1240,7 @@ PAGES['ja'] = {
             (
             '一時免除は2027年12月31日まで延長（法務部、11月23日）。K-ETAなしで入国する'
             '場合は、到着前3日以内のe-Arrival Cardが必要です。ただしポータルの'
-            'メンテナンス期間（2026年12月14日〜2027年1月6日）は、機内か空港で紙の'
+            'メンテナンス期間（2026年12月14日〜2027年1月25日）は、機内か空港で紙の'
             'カードを書きます。'
             )
         ),
@@ -1548,7 +1548,7 @@ PAGES['tw'] = {
             'Pickup」指示牌上。優惠券可能提早用完。'
             )
         ),
-        ('K-ETA', '暫時免簽延長至 2027 年 12 月 31 日（法務部，11 月 23 日）。免簽入境者仍須在抵達前 3 天內提交 e-Arrival Card — 但入口網站維護期間（2026 年 12 月 14 日至 2027 年 1 月 6 日）改在機上或機場填紙本。'),
+        ('K-ETA', '暫時免簽延長至 2027 年 12 月 31 日（法務部，11 月 23 日）。免簽入境者仍須在抵達前 3 天內提交 e-Arrival Card — 但入口網站維護期間（2026 年 12 月 14 日至 2027 年 1 月 25 日）改在機上或機場填紙本。'),
         ('燈光', '12/11–1/10 每晚 18:00–23:00，免費'),
         ('光雕', '光化門每 30 分鐘一場，18:00 起每晚 10 場，最後一場 22:30 — 僅到 1/3'),
         ('市集', '廣場南側，開到 22:00（週五、六 22:30），到 1/10'),
@@ -1830,7 +1830,7 @@ PAGES['cn'] = {
             'Pickup」指示牌上。优惠券可能提前用完。'
             )
         ),
-        ('K-ETA', '暂时免签延长至 2027 年 12 月 31 日（法务部，11 月 23 日）。免签入境者仍须在抵达前 3 天内提交 e-Arrival Card — 但入口网站维护期间（2026 年 12 月 14 日至 2027 年 1 月 6 日）改为机上或机场填纸本。'),
+        ('K-ETA', '暂时免签延长至 2027 年 12 月 31 日（法务部，11 月 23 日）。免签入境者仍须在抵达前 3 天内提交 e-Arrival Card — 但入口网站维护期间（2026 年 12 月 14 日至 2027 年 1 月 25 日）改为机上或机场填纸本。'),
         ('灯光', '12/11–1/10 每晚 18:00–23:00，免费'),
         ('光雕', '光化门每 30 分钟一场，18:00 起每晚 10 场，最后一场 22:30 — 仅到 1/3'),
         ('市集', '广场南侧，开到 22:00（周五、六 22:30），到 1/10'),
@@ -2147,7 +2147,7 @@ PAGES['es'] = {
             'La exención temporal llega ahora al 31 de diciembre de 2027 (Ministerio de '
             'Justicia, 23 de noviembre). Entrar sin ella sigue exigiendo una e-Arrival '
             'card en los tres días previos a la llegada — salvo mientras el portal esté '
-            'en mantenimiento (14 de diciembre de 2026 – 6 de enero de 2027), cuando se '
+            'en mantenimiento (14 de diciembre de 2026 – 25 de enero de 2027), cuando se '
             'usa la tarjeta en papel.'
             )
         ),
@@ -3485,18 +3485,18 @@ for _lg, _fields in DAY_COPY.items():
 
 # ---------------------------------------------------------------- 2026-12-16
 # The e-Arrival Card portal went down for maintenance on 14 December (21:30) and
-# stays down to 6 January 2027, so the online arrival card cannot be filed and the
+# stays down to 25 January 2027 (extended from 6 January, re-read 2027-01-01), so the online arrival card cannot be filed and the
 # paper card is back. The notice sits under the status block on every edition, in
 # each language, and keeps today's stamp. There is no official link between this
 # outage and the K-ETA portal breach reported on 14 December, so none is implied.
 # Delete this dict and the render block in build_page when the portal reopens.
 EAC_NOTICE = {
     'en': (
-        'e-Arrival Card offline to 6 January 2027 — paper card instead',
+        'e-Arrival Card offline to 25 January 2027 — paper card instead',
         'The official portal (e-arrivalcard.go.kr) closed for maintenance at 21:30 on '
-        '14 December 2026 (Korea time; the schedule may change) and reopens on 6 January 2027. '
+        '14 December 2026 (Korea time; the schedule may change) and reopens on 25 January 2027. '
         'Nobody can file the e-Arrival Card online in that window, so anyone landing '
-        'before 6 January writes the paper arrival card on the plane or at the '
+        'before 25 January writes the paper arrival card on the plane or at the '
         'airport. Bring three things: a pen, your accommodation address in Korean or '
         'English, and a phone number. A valid K-ETA or a Korean residence card means '
         'neither form is needed; an SES automatic-gate registration usually covers it '
@@ -3505,10 +3505,10 @@ EAC_NOTICE = {
         'unchanged, the exemption to 31 December 2027 included. Check the portal on '
         'the day you fly: the dates can move.'),
     'ja': (
-        '電子入国申告（e-Arrival Card）は2027年1月6日まで停止中 — 紙のカードで入国',
+        '電子入国申告（e-Arrival Card）は2027年1月25日まで停止中 — 紙のカードで入国',
         '公式ポータル（e-arrivalcard.go.kr）が2026年12月14日21:30（韓国時間）からメンテナンスで閉じています（時間は状況により変動することがあります）。'
-        '2027年1月6日に再開します。この期間はオンラインで'
-        '入国申告を出せないため、1月6日より前に到着する人は機内か空港で紙の入国申告書を'
+        '2027年1月25日に再開します。この期間はオンラインで'
+        '入国申告を出せないため、1月25日より前に到着する人は機内か空港で紙の入国申告書を'
         '記入します。持って行くのはペン、滞在先の住所（韓国語または英語）、電話番号の3つ。'
         '有効な K-ETA か韓国の居留カードがあればどちらの書式も不要です。SES 自動ゲートの'
         '登録者は通常不要ですが、ゲートで有人窓口に回されたとき、または新しい登録での'
@@ -3516,29 +3516,29 @@ EAC_NOTICE = {
         '一時免除は変わっていません。出発当日にポータルを確認してください（日程は'
         '動くことがあります）。'),
     'tw': (
-        '電子入境卡暫停至 2027 年 1 月 6 日 — 改填紙本入境卡',
+        '電子入境卡暫停至 2027 年 1 月 25 日 — 改填紙本入境卡',
         '官方入口網站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系統維護（韓國時間，時間可能變動），'
-        '2027 年 1 月 6 日重新開放。這段期間無法線上提交電子入境卡，'
-        '所以 1 月 6 日前落地的人要在飛機上或機場填寫紙本入境申報表。請準備三樣：'
+        '2027 年 1 月 25 日重新開放。這段期間無法線上提交電子入境卡，'
+        '所以 1 月 25 日前落地的人要在飛機上或機場填寫紙本入境申報表。請準備三樣：'
         '一支筆、住宿地址（韓文或英文）、電話號碼。持有效 K-ETA 或韓國居留卡的人兩種'
         '表格都不需要；SES 自動通關登錄者原則上也不需要，但若在閘門被引導到人工櫃檯，'
         '或新登錄後的首次入境，就要填紙本。K-ETA 制度本身沒有變化，包括到 2027 年 '
         '12 月 31 日的臨時豁免。出發當天請再確認入口網站，日期可能調整。'),
     'cn': (
-        '电子入境卡暂停至 2027 年 1 月 6 日 — 改填纸本入境卡',
+        '电子入境卡暂停至 2027 年 1 月 25 日 — 改填纸本入境卡',
         '官方网站（e-arrivalcard.go.kr）自 2026 年 12 月 14 日 21:30 起系统维护（韩国时间，时间可能变动），'
-        '2027 年 1 月 6 日重新开放。这段时间无法在线提交电子入境卡，'
-        '所以 1 月 6 日前落地的人要在飞机上或机场填写纸本入境申报表。请准备三样：'
+        '2027 年 1 月 25 日重新开放。这段时间无法在线提交电子入境卡，'
+        '所以 1 月 25 日前落地的人要在飞机上或机场填写纸本入境申报表。请准备三样：'
         '一支笔、住宿地址（韩文或英文）、电话号码。持有效 K-ETA 或韩国居留卡的人两种'
         '表格都不需要；SES 自动通关登记者原则上也不需要，但若在闸机被引导到人工柜台，'
         '或新登记后的首次入境，就要填纸本。K-ETA 制度本身没有变化，包括到 2027 年 '
         '12 月 31 日的临时豁免。出发当天请再确认网站，日期可能调整。'),
     'es': (
-        'La tarjeta de llegada está fuera de servicio hasta el 6 de enero de 2027 — se usa la tarjeta en papel',
+        'La tarjeta de llegada está fuera de servicio hasta el 25 de enero de 2027 — se usa la tarjeta en papel',
         'El portal oficial (e-arrivalcard.go.kr) cerró por mantenimiento a las 21:30 del '
-        '14 de diciembre de 2026 (hora de Corea; el horario puede variar) y vuelve a abrir el 6 de enero de 2027. '
+        '14 de diciembre de 2026 (hora de Corea; el horario puede variar) y vuelve a abrir el 25 de enero de 2027. '
         'En ese periodo nadie puede enviar la tarjeta de llegada en línea, '
-        'así que quien aterrice antes del 6 de enero rellena la tarjeta en papel en el '
+        'así que quien aterrice antes del 25 de enero rellena la tarjeta en papel en el '
         'avión o en el aeropuerto. Lleva tres cosas: bolígrafo, la dirección del '
         'alojamiento en coreano o inglés y un número de teléfono. Una K-ETA válida o '
         'una tarjeta de residencia coreana eximen de los dos formularios; el registro '
@@ -4159,7 +4159,7 @@ for _lang, _rows in FEST_SRC.items():
     PAGES[_lang]['src'] = [list(_r) for _r in _rows] + list(PAGES[_lang]['src'])
     DAY_COPY[_lang]['src'] = [list(_r) for _r in _rows] + list(DAY_COPY[_lang]['src'])
 
-# The official portal notice reads '26. 12. 14.(Mon) 21:30 ~ '27. 1. 6.(Wed); all
+# The official portal notice reads '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon); all
 # five editions quote one clock. On 21 December (P1-ALERTS-EAC-TIME) a hand patch
 # fixed only the ja/tw/cn HTML back to 21:30 while this source still said 22:30, so
 # the next 04:10 rebuild brought 22:30 back on those three pages. This guard fails

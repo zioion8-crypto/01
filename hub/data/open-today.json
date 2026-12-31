@@ -3,7 +3,7 @@
   "title": "Korea Travel Bible — 109 places open today",
   "source": "https://koreatravelbible.com/open-today/",
   "updated": "2027-01-01",
-  "checkedAt": "2027-01-01T04:24+09:00",
+  "checkedAt": "2027-01-01T06:15+09:00",
   "timezone": "Asia/Seoul",
   "total": 109,
   "coverage": {
@@ -889,20 +889,20 @@
     "es": "Playa Gwangalli y espectáculo de drones"
    },
    "statusToday": "open",
-   "statusTomorrow": "open",
+   "statusTomorrow": "notice",
    "hours": {
-    "en": "Every Saturday Oct–Feb 19:00·21:00 / Mar–Sep 20:00·22:00 (about 12 minutes per show) · Sat 26 Dec 19:00·21:00 'Santa and Friends, Mission Clear!' · Thu 31 Dec 23:50 '2027 Countdown', one show",
-    "ja": "毎週土曜日10~2月19:00・21:00 / 3~9月20:00・22:00（1回約12分）・12月26日（土）19:00・21:00「サンタと友だち、ミッションクリア！」・12月31日（木）23:50「2027カウントダウン」1回",
-    "zh": "每週六10~2月19:00・21:00 / 3~9月20:00・22:00（每場約12分鐘）・12月26日（週六）19:00・21:00「聖誕老人與朋友們，任務完成！」・12月31日（週四）23:50「2027跨年倒數」一場",
-    "cn": "每周六10~2月19:00・21:00 / 3~9月20:00・22:00（每场约12分钟）・12月26日（周六）19:00・21:00「圣诞老人与朋友们，任务完成！」・12月31日（周四）23:50「2027跨年倒数」一场",
-    "es": "Cada sábado oct–feb 19:00·21:00 / mar–sep 20:00·22:00 (unos 12 minutos por función) · Sáb. 26 dic. 19:00·21:00 «Santa y sus amigos, ¡misión cumplida!» · Jue. 31 dic. 23:50 «Cuenta atrás 2027», una función"
+    "en": "Every Saturday Oct–Feb 19:00·21:00 / Mar–Sep 20:00·22:00 (about 12 minutes per show) · January 2027: Sat 2 Jan 'Wish Express Delivery' · Sat 9 Jan 'Hello, Gwangalli' · Sat 16 Jan 'Secret of the Blue Deep' · Sat 23 Jan 'Draw Your Dream' · Sat 30 Jan 'Gap of the Seasons'",
+    "ja": "毎週土曜日10~2月19:00・21:00 / 3~9月20:00・22:00（1回約12分）・2027年1月：1月2日（土）「願いごと特急便」・1月9日（土）「こんにちは、広安里」・1月16日（土）「青い深海の秘密」・1月23日（土）「君の夢を描いてみて」・1月30日（土）「季節のあいだ」",
+    "zh": "每週六10~2月19:00・21:00 / 3~9月20:00・22:00（每場約12分鐘）・2027年1月：1月2日（週六）「心願特急快遞」・1月9日（週六）「哈囉，廣安里」・1月16日（週六）「藍色深海的秘密」・1月23日（週六）「畫下你的夢」・1月30日（週六）「季節的縫隙」",
+    "cn": "每周六10~2月19:00・21:00 / 3~9月20:00・22:00（每场约12分钟）・2027年1月：1月2日（周六）「心愿特急快递」・1月9日（周六）「哈啰，广安里」・1月16日（周六）「蓝色深海的秘密」・1月23日（周六）「画出你的梦」・1月30日（周六）「季节的缝隙」",
+    "es": "Cada sábado oct–feb 19:00·21:00 / mar–sep 20:00·22:00 (unos 12 minutos por función) · Enero de 2027: sáb. 2 ene «Entrega exprés de deseos» · sáb. 9 ene «Hola, Gwangalli» · sáb. 16 ene «El secreto del mar profundo azul» · sáb. 23 ene «Dibuja tu sueño» · sáb. 30 ene «El hueco de las estaciones»"
    },
    "closed": {
-    "en": "Saturday regular shows plus one special countdown show Thu 31 Dec 23:50 · may be cancelled the day before or same day due to rain, strong wind or communications issues",
-    "ja": "土曜の通常公演に加え、12月31日（木）23:50にカウントダウン特別公演1回・雨・強風・通信事情により前日または当日取消の場合あり",
-    "zh": "除週六常規演出外，12月31日（週四）23:50另有跨年倒數特別場一場・因雨、強風、通訊問題可能前一天或當天取消",
-    "cn": "除周六常规演出外，12月31日（周四）23:50另有跨年倒数特别场一场・因雨、强风、通讯问题可能前一天或当天取消",
-    "es": "Funciones regulares los sábados más una especial de cuenta atrás el jue. 31 dic. 23:50 · puede cancelarse el día anterior o el mismo día por lluvia, viento fuerte o problemas de comunicación"
+    "en": "Regular shows on Saturdays (2, 9, 16, 23 and 30 January 2027) · may be cancelled the day before or same day due to rain, strong wind or communications issues",
+    "ja": "土曜の通常公演（2027年1月2・9・16・23・30日）・雨・強風・通信事情により前日または当日取消の場合あり",
+    "zh": "週六常規演出（2027年1月2、9、16、23、30日）・因雨、強風、通訊問題可能前一天或當天取消",
+    "cn": "周六常规演出（2027年1月2、9、16、23、30日）・因雨、强风、通讯问题可能前一天或当天取消",
+    "es": "Funciones regulares los sábados (2, 9, 16, 23 y 30 de enero de 2027) · puede cancelarse el día anterior o el mismo día por lluvia, viento fuerte o problemas de comunicación"
    },
    "verified": "2027-01-01",
    "sourceUrl": "https://www.gwangallimdrone.co.kr/",

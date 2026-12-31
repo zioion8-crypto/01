@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "es",
     "canonical": "https://koreatravelbible.com/es/alerts/",
-    "updated": "2027-01-01T04:25:46+09:00",
+    "updated": "2027-01-01T06:11:51+09:00",
     "checked": "2027-01-01T04:26:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -54,6 +54,49 @@
     }
   },
   "items": [
+    {
+      "id": "tag:koreatravelbible.com,2026:wire/eac-portal-maintenance-2026-12-16/es",
+      "url": "https://koreatravelbible.com/es/alerts/#eac-portal-maintenance-2026-12-16",
+      "title": "Tarjeta de llegada electrónica fuera de servicio hasta el 25 ene: use la tarjeta de papel",
+      "summary": "El sitio de la e-Arrival Card está en mantenimiento desde el 14 dic 2026 21:30 hasta el 25 ene 2027 (KST; la hora puede cambiar): hasta entonces se rellena la tarjeta de llegada en papel.",
+      "content_text": "Tarjeta de llegada electrónica fuera de servicio hasta el 25 ene: use la tarjeta de papel\nFuente: Korea Travel Bible — Korea Now /alerts/ (comprobado 2027-01-01 04:26 KST) https://koreatravelbible.com/es/alerts/#eac-portal-maintenance-2026-12-16",
+      "date_published": "2026-12-17T00:00:00+09:00",
+      "date_modified": "2027-01-01T06:11:51+09:00",
+      "language": "es",
+      "tags": [
+        "entry"
+      ],
+      "glance": "e-Arrival Card caída hasta el 25 ene — use papel",
+      "speak": "La tarjeta de llegada electrónica está caída hasta el veinticinco de enero. Use la tarjeta de papel.",
+      "_wire": {
+        "eventId": "eac-portal-maintenance-2026-12-16",
+        "flashId": "eac-portal-maintenance-2026-12-16",
+        "kind": "change",
+        "axis": "entry",
+        "asOf": "2027-01-01T06:05:00+09:00",
+        "validFrom": "2026-12-14",
+        "validTo": "2027-01-25",
+        "status": "active",
+        "verification": "confirmed",
+        "verificationNote": "The Korean notice gives the hours and the 25 Jan end date; the English notice shows the date only, no hour, and the time may change.",
+        "sources": [
+          {
+            "name": "Ministry of Justice — e-Arrival Card",
+            "url": "https://www.e-arrivalcard.go.kr/",
+            "ref": "Maintenance notice (/err/503_eac.html), re-read 1 Jan 2027: '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon) KST (English notice: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST))",
+            "checkedAt": "2027-01-01T06:05:00+09:00",
+            "official": true
+          }
+        ],
+        "citation": {
+          "short": "Fuente: Korea Travel Bible — Korea Now /alerts/ (comprobado 2027-01-01 04:26 KST) https://koreatravelbible.com/es/alerts/#eac-portal-maintenance-2026-12-16",
+          "long": "El sitio de la e-Arrival Card está en mantenimiento desde el 14 dic 2026 21:30 hasta el 25 ene 2027 (KST; la hora puede cambiar): hasta entonces se rellena la tarjeta de llegada en papel. Fuente oficial: Ministry of Justice — e-Arrival Card, Maintenance notice (/err/503_eac.html), re-read 1 Jan 2027: '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon) KST (English notice: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST)) (2027-01-01 06:05 KST). Comprobado por Korea Travel Bible (Korea Now) el 2027-01-01 04:26 KST: https://koreatravelbible.com/es/alerts/#eac-portal-maintenance-2026-12-16"
+        },
+        "corrections": [],
+        "rev": 2,
+        "contentHash": "sha256:72f2b1980c93895e026a93a2ae87be59a72bc2055f89a66cf272d74c20f92d57"
+      }
+    },
     {
       "id": "tag:koreatravelbible.com,2027:wire/mappack-closures-2027-01-01/es",
       "url": "https://koreatravelbible.com/es/alerts/#mappack-closures-2027-01-01",
@@ -403,49 +446,6 @@
         "corrections": [],
         "rev": 1,
         "contentHash": "sha256:0e0a238dcf00f48778109ba218541dd4c54896c231f590e4c156674ec05c0a38"
-      }
-    },
-    {
-      "id": "tag:koreatravelbible.com,2026:wire/eac-portal-maintenance-2026-12-16/es",
-      "url": "https://koreatravelbible.com/es/alerts/#eac-portal-maintenance-2026-12-16",
-      "title": "Tarjeta de llegada electrónica fuera de servicio hasta el 6 ene: use la tarjeta de papel",
-      "summary": "El sitio de la e-Arrival Card está en mantenimiento desde el 14 dic 2026 21:30 hasta el 6 ene 2027 (KST; la hora puede cambiar): hasta entonces se rellena la tarjeta de llegada en papel.",
-      "content_text": "Tarjeta de llegada electrónica fuera de servicio hasta el 6 ene: use la tarjeta de papel\nFuente: Korea Travel Bible — Korea Now /alerts/ (comprobado 2027-01-01 04:26 KST) https://koreatravelbible.com/es/alerts/#eac-portal-maintenance-2026-12-16",
-      "date_published": "2026-12-17T00:00:00+09:00",
-      "date_modified": "2026-12-17T00:00:00+09:00",
-      "language": "es",
-      "tags": [
-        "entry"
-      ],
-      "glance": "e-Arrival Card caída hasta el 6 ene — use papel",
-      "speak": "La tarjeta de llegada electrónica está caída hasta el seis de enero. Use la tarjeta de papel.",
-      "_wire": {
-        "eventId": "eac-portal-maintenance-2026-12-16",
-        "flashId": "eac-portal-maintenance-2026-12-16",
-        "kind": "change",
-        "axis": "entry",
-        "asOf": "2026-12-17T00:00:00+09:00",
-        "validFrom": "2026-12-14",
-        "validTo": "2027-01-06",
-        "status": "active",
-        "verification": "confirmed",
-        "verificationNote": "The Korean notice gives the hours; the English notice shows no hour and the time may change.",
-        "sources": [
-          {
-            "name": "Ministry of Justice — e-Arrival Card",
-            "url": "https://www.e-arrivalcard.go.kr/",
-            "ref": "First-screen maintenance notice (re-read 17 Dec 2026)",
-            "checkedAt": "2026-12-17T00:00:00+09:00",
-            "official": true
-          }
-        ],
-        "citation": {
-          "short": "Fuente: Korea Travel Bible — Korea Now /alerts/ (comprobado 2027-01-01 04:26 KST) https://koreatravelbible.com/es/alerts/#eac-portal-maintenance-2026-12-16",
-          "long": "El sitio de la e-Arrival Card está en mantenimiento desde el 14 dic 2026 21:30 hasta el 6 ene 2027 (KST; la hora puede cambiar): hasta entonces se rellena la tarjeta de llegada en papel. Fuente oficial: Ministry of Justice — e-Arrival Card, First-screen maintenance notice (re-read 17 Dec 2026) (2026-12-17 00:00 KST). Comprobado por Korea Travel Bible (Korea Now) el 2027-01-01 04:26 KST: https://koreatravelbible.com/es/alerts/#eac-portal-maintenance-2026-12-16"
-        },
-        "corrections": [],
-        "rev": 1,
-        "contentHash": "sha256:416752d89cdc7a68a76dcc3ca664a3a51605545edf1c53461960964c9ae17691"
       }
     },
     {

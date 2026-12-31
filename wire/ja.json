@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "ja",
     "canonical": "https://koreatravelbible.com/ja/alerts/",
-    "updated": "2027-01-01T04:25:46+09:00",
+    "updated": "2027-01-01T06:11:51+09:00",
     "checked": "2027-01-01T04:26:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -54,6 +54,49 @@
     }
   },
   "items": [
+    {
+      "id": "tag:koreatravelbible.com,2026:wire/eac-portal-maintenance-2026-12-16/ja",
+      "url": "https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
+      "title": "電子入国申告が停止中：1/25まで紙の入国カードを使う（システム保守）",
+      "summary": "電子入国申告（e-Arrival Card）は2026年12月14日21:30から2027年1月25日までシステム保守で停止中です（時間は変わる場合があります）。航空機内または入国時に紙のカードを記入してください。",
+      "content_text": "電子入国申告が停止中：1/25まで紙の入国カードを使う（システム保守）\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 04:26 KST確認）https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
+      "date_published": "2026-12-17T00:00:00+09:00",
+      "date_modified": "2027-01-01T06:11:51+09:00",
+      "language": "ja",
+      "tags": [
+        "entry"
+      ],
+      "glance": "電子入国申告停止中・1/25まで紙のカード",
+      "speak": "電子入国申告サイトは1月25日まで停止中です。紙の入国カードを使ってください。",
+      "_wire": {
+        "eventId": "eac-portal-maintenance-2026-12-16",
+        "flashId": "eac-portal-maintenance-2026-12-16",
+        "kind": "change",
+        "axis": "entry",
+        "asOf": "2027-01-01T06:05:00+09:00",
+        "validFrom": "2026-12-14",
+        "validTo": "2027-01-25",
+        "status": "active",
+        "verification": "confirmed",
+        "verificationNote": "The Korean notice gives the hours and the 25 Jan end date; the English notice shows the date only, no hour, and the time may change.",
+        "sources": [
+          {
+            "name": "Ministry of Justice — e-Arrival Card",
+            "url": "https://www.e-arrivalcard.go.kr/",
+            "ref": "Maintenance notice (/err/503_eac.html), re-read 1 Jan 2027: '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon) KST (English notice: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST))",
+            "checkedAt": "2027-01-01T06:05:00+09:00",
+            "official": true
+          }
+        ],
+        "citation": {
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 04:26 KST確認）https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
+          "long": "電子入国申告（e-Arrival Card）は2026年12月14日21:30から2027年1月25日までシステム保守で停止中です（時間は変わる場合があります）。航空機内または入国時に紙のカードを記入してください。 公式出典：Ministry of Justice — e-Arrival Card・Maintenance notice (/err/503_eac.html), re-read 1 Jan 2027: '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon) KST (English notice: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST))（2027-01-01 06:05 KST）。Korea Travel Bible（Korea Now）が2027-01-01 04:26 KSTに確認：https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16"
+        },
+        "corrections": [],
+        "rev": 2,
+        "contentHash": "sha256:37eaa868b391d2c23805ae6772b091ef712a1c98f5d05374d15cf1d0bf30c98c"
+      }
+    },
     {
       "id": "tag:koreatravelbible.com,2027:wire/mappack-closures-2027-01-01/ja",
       "url": "https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-01",
@@ -403,49 +446,6 @@
         "corrections": [],
         "rev": 1,
         "contentHash": "sha256:33a032291884e84492b11c708b675f31d89bdd022371a2ef34b7ffad86ad293b"
-      }
-    },
-    {
-      "id": "tag:koreatravelbible.com,2026:wire/eac-portal-maintenance-2026-12-16/ja",
-      "url": "https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
-      "title": "電子入国申告が停止中：1/6まで紙の入国カードを使う（システム保守）",
-      "summary": "電子入国申告（e-Arrival Card）は2026年12月14日21:30から2027年1月6日までシステム保守で停止中です（時間は変わる場合があります）。航空機内または入国時に紙のカードを記入してください。",
-      "content_text": "電子入国申告が停止中：1/6まで紙の入国カードを使う（システム保守）\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 04:26 KST確認）https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
-      "date_published": "2026-12-17T00:00:00+09:00",
-      "date_modified": "2026-12-17T00:00:00+09:00",
-      "language": "ja",
-      "tags": [
-        "entry"
-      ],
-      "glance": "電子入国申告停止中・1/6まで紙のカード",
-      "speak": "電子入国申告サイトは1月6日まで停止中です。紙の入国カードを使ってください。",
-      "_wire": {
-        "eventId": "eac-portal-maintenance-2026-12-16",
-        "flashId": "eac-portal-maintenance-2026-12-16",
-        "kind": "change",
-        "axis": "entry",
-        "asOf": "2026-12-17T00:00:00+09:00",
-        "validFrom": "2026-12-14",
-        "validTo": "2027-01-06",
-        "status": "active",
-        "verification": "confirmed",
-        "verificationNote": "The Korean notice gives the hours; the English notice shows no hour and the time may change.",
-        "sources": [
-          {
-            "name": "Ministry of Justice — e-Arrival Card",
-            "url": "https://www.e-arrivalcard.go.kr/",
-            "ref": "First-screen maintenance notice (re-read 17 Dec 2026)",
-            "checkedAt": "2026-12-17T00:00:00+09:00",
-            "official": true
-          }
-        ],
-        "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 04:26 KST確認）https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
-          "long": "電子入国申告（e-Arrival Card）は2026年12月14日21:30から2027年1月6日までシステム保守で停止中です（時間は変わる場合があります）。航空機内または入国時に紙のカードを記入してください。 公式出典：Ministry of Justice — e-Arrival Card・First-screen maintenance notice (re-read 17 Dec 2026)（2026-12-17 00:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 04:26 KSTに確認：https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16"
-        },
-        "corrections": [],
-        "rev": 1,
-        "contentHash": "sha256:082a1c52c9eecb63fe3fde8af3d1daebb10a00ca1c6680b7a3830c5c5ed50299"
       }
     },
     {

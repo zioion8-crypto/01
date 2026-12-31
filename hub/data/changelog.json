@@ -38,6 +38,52 @@
  },
  "items": [
   {
+   "id": "2027-01-01-eac-maintenance-extended-25-jan",
+   "date": "2027-01-01",
+   "time": "06:20 KST",
+   "type": "change",
+   "text": {
+    "en": "The e-Arrival Card portal's maintenance window now runs to 25 January 2027: the official notice (e-arrivalcard.go.kr, re-read 1 January 06:05 KST) reads '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon) KST (English: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST)). Until it reopens, arrivals fill in the paper arrival card on the plane or at the airport; a valid K-ETA or residence card needs neither. The previous notice ended on 6 January.",
+    "ja": "電子入国申告（e-Arrival Card）のポータル停止期間が2027年1月25日までに延長されました。公式告知（e-arrivalcard.go.kr、1月1日06:05 KSTに再確認）は「'26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon)」（英語表記：Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST)）。再開まで、到着者は機内または空港で紙の入国申告書を記入します。有効なK-ETAや居留カードがあればどちらの書式も不要です。以前の告知は1月6日まででした。",
+    "tw": "電子入境卡（e-Arrival Card）網站維護延長至2027年1月25日：官方公告（e-arrivalcard.go.kr，1月1日06:05 KST再確認）為「'26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon)」（英文：Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST)）。恢復前，抵達者在機上或機場填寫紙本入境申報表；持有效K-ETA或居留卡者兩者皆免。先前公告的結束日為1月6日。",
+    "cn": "电子入境卡（e-Arrival Card）网站维护延长至2027年1月25日：官方公告（e-arrivalcard.go.kr，1月1日06:05 KST再确认）为“'26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon)”（英文：Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST)）。恢复前，抵达者在机上或机场填写纸本入境申报表；持有效K-ETA或居留卡者两者皆免。此前公告的结束日为1月6日。",
+    "es": "El mantenimiento del portal de la e-Arrival Card se extiende hasta el 25 de enero de 2027: el aviso oficial (e-arrivalcard.go.kr, releído el 1 de enero a las 06:05 KST) dice «'26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon)» (inglés: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST)). Hasta que reabra, los viajeros rellenan la tarjeta de llegada en papel en el avión o en el aeropuerto; una K-ETA válida o una tarjeta de residencia eximen de ambos formularios. El aviso anterior terminaba el 6 de enero."
+   },
+   "source": {
+    "label": {
+     "en": "e-Arrival Card maintenance notice (e-arrivalcard.go.kr)",
+     "ja": "電子入国申告 メンテナンス告知（e-arrivalcard.go.kr）",
+     "tw": "電子入境卡維護公告（e-arrivalcard.go.kr）",
+     "cn": "电子入境卡维护公告（e-arrivalcard.go.kr）",
+     "es": "Aviso de mantenimiento de la e-Arrival Card (e-arrivalcard.go.kr)"
+    },
+    "url": "https://www.e-arrivalcard.go.kr/err/503_eac.html"
+   }
+  },
+  {
+   "id": "2027-01-01-gwangalli-january-schedule",
+   "date": "2027-01-01",
+   "time": "06:20 KST",
+   "type": "change",
+   "text": {
+    "en": "Gwangalli Beach M Drone Light Show — January 2027 regular programme confirmed on the official site: every Saturday 19:00 and 21:00 (about 12 minutes, 1,100 drones, free) — 2 Jan 'Wish Express Delivery', 9 Jan 'Hello, Gwangalli', 16 Jan 'Secret of the Blue Deep', 23 Jan 'Draw Your Dream', 30 Jan 'Gap of the Seasons'. The drone-plus-laser show is on the first and third Saturdays (2 and 16 January). No January cancellation or change notice was posted as of 1 January 06:00 KST; rain or strong wind can cancel a show the day before or on the day.",
+    "ja": "広安里Mドローンライトショー — 2027年1月の定期公演を公式サイトで確認：毎週土曜19:00・21:00（各約12分、ドローン1,100機、無料）— 1月2日「願いごと特急便」、9日「こんにちは、広安里」、16日「青い深海の秘密」、23日「君の夢を描いてみて」、30日「季節のあいだ」。ドローン×レーザーショーは第1・第3土曜（1月2日・16日）。1月1日06:00 KST時点で1月の中止・変更告知はありません。雨や強風で前日または当日に中止になる場合があります。",
+    "tw": "廣安里M無人機燈光秀 — 官網確認2027年1月定期演出：每週六19:00、21:00（每場約12分鐘、1,100架無人機、免費）— 1月2日「心願特急快遞」、9日「哈囉，廣安里」、16日「藍色深海的秘密」、23日「畫下你的夢」、30日「季節的縫隙」。無人機×雷射秀在每月第一、第三個週六（1月2日、16日）。截至1月1日06:00 KST，1月無取消或變更公告。遇雨或強風可能前一天或當天取消。",
+    "cn": "广安里M无人机灯光秀 — 官网确认2027年1月定期演出：每周六19:00、21:00（每场约12分钟、1,100架无人机、免费）— 1月2日「心愿特急快递」、9日「哈啰，广安里」、16日「蓝色深海的秘密」、23日「画出你的梦」、30日「季节的缝隙」。无人机×激光秀在每月第一、第三个周六（1月2日、16日）。截至1月1日06:00 KST，1月无取消或变更公告。遇雨或强风可能前一天或当天取消。",
+    "es": "Espectáculo de drones de Gwangalli — programa regular de enero de 2027 confirmado en la web oficial: cada sábado 19:00 y 21:00 (unos 12 minutos, 1.100 drones, gratis) — 2 ene «Entrega exprés de deseos», 9 ene «Hola, Gwangalli», 16 ene «El secreto del mar profundo azul», 23 ene «Dibuja tu sueño», 30 ene «El hueco de las estaciones». El espectáculo con láser se celebra el primer y tercer sábado (2 y 16 de enero). Hasta el 1 de enero 06:00 KST no hay aviso de cancelación ni cambio para enero; la lluvia o el viento fuerte pueden cancelarlo el día anterior o el mismo día."
+   },
+   "source": {
+    "label": {
+     "en": "Gwangalli M Drone Light Show — show information (gwangallimdrone.co.kr)",
+     "ja": "広安里Mドローンライトショー 公演案内（gwangallimdrone.co.kr）",
+     "tw": "廣安里M無人機燈光秀 演出資訊（gwangallimdrone.co.kr）",
+     "cn": "广安里M无人机灯光秀 演出信息（gwangallimdrone.co.kr）",
+     "es": "Espectáculo de drones de Gwangalli — información (gwangallimdrone.co.kr)"
+    },
+    "url": "https://www.gwangallimdrone.co.kr/information"
+   }
+  },
+  {
    "id": "2027-01-01-kma-01-9-jeju-midmountain-heavy-snow",
    "date": "2027-01-01",
    "time": "03:30 KST",
