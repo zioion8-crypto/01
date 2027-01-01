@@ -129,6 +129,7 @@ CNY = {
         closed="国立中央博物馆 · Leeum · MMCA 首尔 · DDP · 南大门市场 等 7 处",
         url=("cn.koreatravelbible.com", "/near/seoul/seoul-open-seollal/"),
         ai="AI 辅助整理 · 已核对官方公告 · 2027-01-01 KST",
+        unit="处", open_k="开放", closed_k="休馆",
     ),
     "tw": dict(
         logo=LOGO, pill="2027 春節", kick="2027 春節 · 首爾", h1="春節來首爾<br>哪天開門？",
@@ -140,11 +141,12 @@ CNY = {
             ("2/10 景福宮·宗廟休館", "", "<span class='s'>2/11 起照常開放</span>"),
         ],
         fh="2月7日（舊正月當天）首爾開放",
-        fs="已查證 66 處中：9 處開放 · 7 處休息",
+        fs="已查證 66 處中：9 處開放 · 7 處休館",
         open="景福宮 · 宗廟 · 德壽宮 · 廣藏市場 · 星院圖書館 等 9 處",
         closed="國立中央博物館 · Leeum · MMCA 首爾 · DDP · 南大門市場 等 7 處",
         url=("koreatravelbible.com", "/tw/near/seoul/seoul-open-seollal/"),
         ai="AI 輔助整理 · 已核對官方公告 · 2027-01-01 KST",
+        unit="處", open_k="開放", closed_k="休館",
     ),
 }
 
@@ -177,11 +179,11 @@ def cny_html(lang):
         rows.append("<div class='%s'><span class='l'>%s</span>%s</div>" % (cls, l, right + extra))
     body = (HEAD % (LOGO, "首尔攻略" if lang == "cn" else "首爾攻略", y["pill"], y["kick"], y["h1"], y["lead"])
             + "<div class='bar'>" + "".join(rows) + "</div>"
-            + "<div class='fact'><div class='num'><b>9</b><i>处</i></div>"
-              "<div><div class='ft'>%s</div><div class='fs'>%s</div></div></div>" % (y["fh"], y["fs"])
+            + "<div class='fact'><div class='num'><b>9</b><i>%s</i></div>"
+              "<div><div class='ft'>%s</div><div class='fs'>%s</div></div></div>" % (y["unit"], y["fh"], y["fs"])
             + "<div class='lists'>"
-              "<div class='open'><span class='k'>开放</span><span>%s</span></div>" % y["open"]
-            + "<div class='closed'><span class='k'>休馆</span><span>%s</span></div>" % y["closed"]
+              "<div class='open'><span class='k'>%s</span><span>%s</span></div>" % (y["open_k"], y["open"])
+            + "<div class='closed'><span class='k'>%s</span><span>%s</span></div>" % (y["closed_k"], y["closed"])
             + "</div>"
             + FOOT % (y["url"][0], y["url"][1], y["ai"]))
     return ("<!doctype html><html lang='%s'><head><meta charset='utf-8'><style>%s</style></head><body>%s</body></html>"
@@ -204,7 +206,7 @@ def cju_html():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=OUT_DIR)
-    ap.add_argument("--only", default=None, help="cny-cn | cny-tw | cju-cn")
+    ap.add_argument("--only", default=None, help="job-name suffix: seoul-cn | seoul-tw | jeju-cn")
     a = ap.parse_args()
 
     def serve():
