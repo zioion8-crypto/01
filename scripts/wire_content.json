@@ -94,44 +94,44 @@
    "axis": "weather",
    "flashId": "2027-01-01-kma-01-9-jeju-midmountain-heavy-snow",
    "kind": "warning",
-   "asOf": "2027-01-01T18:50:00+09:00",
+   "asOf": "2027-01-01T19:30:00+09:00",
    "verification": "confirmed",
    "verificationNote": null,
    "sources": [
     {
      "name": "Korea Meteorological Administration (KMA)",
      "url": "https://www.weather.go.kr/w/special-report/list.do",
-     "ref": "Special report 01-9 (03:30) heavy snow Jeju City·Seogwipo mid-mountain; 01-5 (01:40) strong-wind warning Jeju City north, heavy snow Ulleungdo·Dokdo; 01-16 (06:40), 01-15 (06:00), 01-14 (05:30), 01-13 (05:10), 01-11 (04:50), 01-10 (04:30), 01-8 (03:00), 01-7 (02:40), 01-6 (02:30), 01-20 (08:30), 01-21 (09:00), 01-22 (09:30), 01-23 (10:00), 01-24 (10:10), 01-25 (11:00), 01-26 (12:00), 01-27 (13:00); 12-363·12-362·12-361·12-360; 01-28 (14:00) Ulleungdo·Dokdo heavy-snow warning lowered to advisory; 01-29 (16:00) last strong-wind warning (Jeju City west·east·Seogwipo west) lowered to strong-wind advisory — no strong-wind warning in Korea; strong-wind advisory lifted Chungnam (Asan·Yesan·Taean·Dangjin·Seosan·Seocheon·Boryeong·Hongseong); wind-wave warning Jeju south-east inner sea lowered to advisory; preliminary 01-3 (16:00) snow Chungnam (Taean·Dangjin·Seosan·Seocheon·Boryeong·Hongseong west)·Jeonbuk (Gimje·Gunsan) tonight 18:00–24:00, and for 2 January dawn·morning; 01-30 (17:00) strong-wind advisory lifted Busan (east·central·west)·Gyeongnam (Changwon·Tongyeong·Sacheon·Geoje·Goseong·Namhae)·Jeonnam·Gwangju (Boseong·Gwangyang·Suncheon·Jangheung·Gangjin·Goheung north) at 17:00, wind-wave advisory changes (East Sea south·central inshore 17:00; South Sea·Jeju south-west 19:00); 01-31 (18:00) Jeju highlands·Chuja-do·Seogwipo south·east·mid-mountain advisory lifted, Chungnam (Boryeong islands) heavy-snow; 01-32 (18:30) Jeonnam·Gwangju heavy-snow lifted; 01-33 (18:50) Chungnam (Taian) heavy-snow",
-     "checkedAt": "2027-01-01T19:00:00+09:00"
+     "ref": "Special report 01-9 (03:30) heavy snow Jeju City·Seogwipo mid-mountain; 01-5 (01:40) strong-wind warning Jeju City north, heavy snow Ulleungdo·Dokdo; 01-16 (06:40), 01-15 (06:00), 01-14 (05:30), 01-13 (05:10), 01-11 (04:50), 01-10 (04:30), 01-8 (03:00), 01-7 (02:40), 01-6 (02:30), 01-20 (08:30), 01-21 (09:00), 01-22 (09:30), 01-23 (10:00), 01-24 (10:10), 01-25 (11:00), 01-26 (12:00), 01-27 (13:00); 12-363·12-362·12-361·12-360; 01-28 (14:00) Ulleungdo·Dokdo heavy-snow warning lowered to advisory; 01-29 (16:00) last strong-wind warning (Jeju City west·east·Seogwipo west) lowered to strong-wind advisory — no strong-wind warning in Korea; strong-wind advisory lifted Chungnam (Asan·Yesan·Taean·Dangjin·Seosan·Seocheon·Boryeong·Hongseong); wind-wave warning Jeju south-east inner sea lowered to advisory; preliminary 01-3 (16:00) snow Chungnam (Taean·Dangjin·Seosan·Seocheon·Boryeong·Hongseong west)·Jeonbuk (Gimje·Gunsan) tonight 18:00–24:00, and for 2 January dawn·morning; 01-30 (17:00) strong-wind advisory lifted Busan (east·central·west)·Gyeongnam (Changwon·Tongyeong·Sacheon·Geoje·Goseong·Namhae)·Jeonnam·Gwangju (Boseong·Gwangyang·Suncheon·Jangheung·Gangjin·Goheung north) at 17:00, wind-wave advisory changes (East Sea south·central inshore 17:00; South Sea·Jeju south-west 19:00); 01-31 (18:00) Jeju highlands·Chuja-do·Seogwipo south·east·mid-mountain advisory lifted, Chungnam (Boryeong islands) heavy-snow; 01-32 (18:30) Jeonnam·Gwangju heavy-snow lifted; 01-33 (18:50) Chungnam (Taian) heavy-snow; 01-34 (19:30) Gangwon (Sokcho·Goseong·Yangyang·Pyeongchang·Gangneung·Jeongseon·Hongcheon·Inje) strong-wind advisory, Chungnam (Seocheon, Boryeong except islands) heavy-snow advisory",
+     "checkedAt": "2027-01-01T20:20:00+09:00"
     }
    ],
    "title": {
-    "en": "KMA 01-31 (18:00): Jeju advisory lifted in part; heavy snow Chungnam (Taian·Boryeong)",
-    "ja": "気象庁第01-31号：済州の強風注意報一部解除・忠南に大雪注意報",
-    "tw": "氣象廳第01-31號：濟州強風注意報部分解除·忠南發布大雪注意報",
-    "es": "KMA 01-31 (18:00): aviso de Jeju levantado en parte; nieve Chungnam",
-    "cn": "气象厅第01-31号：济州强风注意报部分解除·忠南发布大雪注意报"
+    "en": "KMA 01-34 (19:30): Gangwon strong-wind advisory; Chungnam (Seocheon·Boryeong) heavy snow",
+    "ja": "気象庁第01-34号：江原に強風注意報・忠南（舒川・保寧）に大雪注意報",
+    "tw": "氣象廳第01-34號：江原發布強風注意報·忠南（舒川·保寧）發布大雪注意報",
+    "es": "KMA 01-34 (19:30): viento fuerte Gangwon; nieve Chungnam (Seocheon·Boryeong)",
+    "cn": "气象厅第01-34号：江原发布强风注意报·忠南（舒川·保宁）发布大雪注意报"
    },
    "summary": {
-    "en": "KMA special report 01-31 (issued 18:00, met:202701011800:31) lifted the strong-wind advisory at 18:00 for the Jeju highlands, Chuja-do and Seogwipo south·east·mid-mountain, issued a heavy-snow advisory for Chungnam (Boryeong islands) and changed wind-wave advisories for the Jeju south-east outer sea (18:00; lift 3 January afternoon 15:00–18:00) and the Jeju south-west outer sea (lift 3 January morning 09:00–12:00) and South Sea east outer sea (lift 3 January afternoon 15:00–18:00) at 20:00. Report 01-32 (18:30) lifted the heavy-snow advisory for Jeonnam·Gwangju (Yeongam, Hampyeong, Mokpo, Sinan except Heuksan-myeon, Yeonggwang except Nakwol-myeon, Yeonggwang Nakwol-myeon, Haenam north, Muan north·south); report 01-33 (18:50) issued a heavy-snow advisory for Chungnam (Taian) and took Taian off the snow preliminary. Preliminary 01-4 (18:40) covers tonight–2 January morning in Chungnam·Jeonbuk·Chungbuk (Okcheon·Yeongdong)·Daejeon·Sejong·Jeonnam·Gwangju. A strong-wind advisory remains for Jeju City west·north·east·mid-mountain and Seogwipo west (lift 2 January night 21:00–24:00), Ulsan, Gangwon (Donghae·Samcheok), Gyeongbuk, Jeonbuk, the rest of Jeonnam·Gwangju, the West Sea islands (Baengnyeong·Daecheong) and Ulleungdo·Dokdo; a heavy-snow advisory covers Chungnam (Taian·Boryeong islands), the Jeju highlands·Jeju City mid-mountain·Seogwipo mid-mountain and Ulleungdo·Dokdo; a cold-wave advisory covers Seoul·Incheon (except Ongjin)·Gyeonggi·parts of Gangwon·Chungnam (Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong north (12-355) with a cold-wave warning for the Gangwon and Bonghwa mountains; a dry advisory covers the Gangwon east coast and Gyeongbuk (Yeongdeok·Pohang·Uljin). No strong-wind warning remains anywhere in Korea (since 16:00, 01-29); the Busan·Gyeongnam·Jeonnam advisory lift of 17:00 (01-30) stays.",
-    "ja": "気象庁特報第01-31号（18:00発表、met:202701011800:31）は18:00付で済州山間・楸子島・西帰浦市南部・東部・中山間の強風注意報を解除し、忠南（保寧島嶼）に大雪注意報を発表、風浪注意報を済州道南東側外側遠海（18:00、解除予想3日午後15:00〜18:00）と済州道南西側外側遠海（解除予想3日午前09:00〜12:00）・南海東部外側遠海（解除予想3日午後15:00〜18:00、20:00付）に変更しました。第01-32号（18:30）は全南光州（霊岩・咸平・木浦・新安(黒山面を除く)・霊光(落月面を除く)・霊光落月面・海南北部・務安北部・南部）の大雪注意報を解除、第01-33号（18:50）は忠南（泰安）に大雪注意報を発表し、大雪予備特報から泰安を外しました。予備特報第01-4号（18:40）は今夜〜2日午前、忠南・全北・忠北（沃川・永同）・大田・世宗・全南光州が対象。強風注意報は済州市西部・北部・東部・中山間、西帰浦市西部（2日夜21:00〜24:00解除予想）、蔚山、江原（東海・三陟）、慶北、全北、全南光州（解除地域を除く）、西海5島（白翎島・大青島）、鬱陵島・独島で継続。大雪注意報は忠南（泰安・保寧島嶼）、済州山間・済州市中山間・西帰浦市中山間、鬱陵島・独島。寒波注意報はソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部（第12-355号）、寒波警報は江原山間部・奉化山間部、乾燥注意報は江原東海岸・慶北（英徳・浦項・蔚珍）。全国に強風警報はありません（16:00の第01-29号以降）。17:00の第01-30号による釜山・慶南・全南光州の解除は継続。",
-    "tw": "氣象廳特報第01-31號（18:00發布，met:202701011800:31）於18:00解除濟州山區·楸子島·西歸浦市南部·東部·中山間強風注意報，忠南（保寧島嶼）發布大雪注意報，並將風浪注意報變更為濟州島東南側外側遠海（18:00，預計3日午後15:00〜18:00解除）與濟州島南西側外側遠海（預計3日上午09:00〜12:00解除）·南海東部外側遠海（預計3日午後15:00〜18:00解除，20:00起）。第01-32號（18:30）解除全南光州（靈岩·咸平·木浦·新安(除黑山面)·靈光(除落月面)·靈光落月面·海南北部·務安北部·南部）大雪注意報；第01-33號（18:50）對忠南（泰安）發布大雪注意報，並將泰安移出大雪預備特報。預備特報第01-4號（18:40）範圍為今夜〜2日上午的忠南·全北·忠北（沃川·永同）·大田·世宗·全南光州。強風注意報持續於濟州市西部·北部·東部·中山間、西歸浦市西部（預計2日夜21:00〜24:00解除）、蔚山、江原（東海·三陟）、慶北、全北、全南光州（除解除地區）、西海5島（白翎島·大青島）、鬱陵島·獨島。大雪注意報為忠南（泰安·保寧島嶼）、濟州山區·濟州市中山間·西歸浦市中山間、鬱陵島·獨島。寒流注意報為首爾·仁川（除甕津）·京畿·江原·忠南（天安·鷄龍）·忠北·慶北·世宗北部（第12-355號），寒流警報為江原山區·奉化山區，乾燥注意報為江原東海岸·慶北（英德·浦項·蔚珍）。全國無強風警報（16:00第01-29號起）。17:00第01-30號的釜山·慶南·全南光州解除維持。",
-    "es": "El boletín especial 01-31 de la KMA (emitido a las 18:00, met:202701011800:31) levantó a las 18:00 el aviso de viento fuerte para la montaña de Jeju, Chuja-do y Seogwipo sur·este·media montaña, emitió un aviso de nevadas fuertes para Chungnam (islas Boryeong) y cambió los avisos de oleaje del mar exterior sureste de Jeju (18:00; levantamiento 3 de enero tarde 15:00–18:00) y, a las 20:00, del mar exterior suroeste de Jeju (levantamiento 3 de enero mañana 09:00–12:00) y el mar exterior este del mar del Sur (levantamiento 3 de enero tarde 15:00–18:00). El boletín 01-32 (18:30) levantó el aviso de nevadas fuertes de Jeonnam·Gwangju (Yeongam, Hampyeong, Mokpo, Sinan salvo Heuksan-myeon, Yeonggwang salvo Nakwol-myeon, Yeonggwang Nakwol-myeon, Haenam norte, Muan norte·sur); el 01-33 (18:50) emitió un aviso de nevadas fuertes para Chungnam (Taian) y sacó a Taian del aviso preliminar de nieve. El preliminar 01-4 (18:40) cubre esta noche–2 de enero mañana en Chungnam·Jeonbuk·Chungbuk (Okcheon·Yeongdong)·Daejeon·Sejong·Jeonnam·Gwangju. Sigue el aviso de viento fuerte para Jeju-si oeste·norte·este·media montaña y Seogwipo oeste (levantamiento 2 de enero noche 21:00–24:00), Ulsan, Gangwon (Donghae·Samcheok), Gyeongbuk, Jeonbuk, el resto de Jeonnam·Gwangju, las islas del mar del Oeste (Baengnyeong·Daecheong) y Ulleungdo·Dokdo; el aviso de nevadas fuertes cubre Chungnam (Taian·islas Boryeong), la montaña de Jeju·Jeju-si media montaña·Seogwipo media montaña y Ulleungdo·Dokdo; el aviso de ola de frío cubre Seúl·Incheon (salvo Ongjin)·Gyeonggi·partes de Gangwon·Chungnam (Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong norte (12-355) con alerta de ola de frío en las montañas de Gangwon y Bonghwa; aviso de sequedad en la costa este de Gangwon y Gyeongbuk (Yeongdeok·Pohang·Uljin). No queda ninguna alerta de viento fuerte en Corea (desde las 16:00, 01-29); sigue el levantamiento de Busan·Gyeongnam·Jeonnam de las 17:00 (01-30).",
-    "cn": "气象厅特报第01-31号（18:00发布，met:202701011800:31）于18:00解除济州山区·楸子岛·西归浦市南部·东部·中山间强风注意报，忠南（保宁岛屿）发布大雪注意报，并将风浪注意报变更为济州岛东南侧外侧远海（18:00，预计3日午后15:00〜18:00解除）与济州岛南西侧外侧远海（预计3日上午09:00〜12:00解除）·南海东部外侧远海（预计3日午后15:00〜18:00解除，20:00起）。第01-32号（18:30）解除全南光州（灵岩·咸平·木浦·新安(除黑山面)·灵光(除落月面)·灵光落月面·海南北部·务安北部·南部）大雪注意报；第01-33号（18:50）对忠南（泰安）发布大雪注意报，并将泰安移出大雪预备特报。预备特报第01-4号（18:40）范围为今夜〜2日上午的忠南·全北·忠北（沃川·永同）·大田·世宗·全南光州。强风注意报持续于济州市西部·北部·东部·中山间、西归浦市西部（预计2日夜21:00〜24:00解除）、蔚山、江原（东海·三陟）、庆北、全北、全南光州（除解除地区）、西海5岛（白翎岛·大青岛）、郁陵岛·独岛。大雪注意报为忠南（泰安·保宁岛屿）、济州山区·济州市中山间·西归浦市中山间、郁陵岛·独岛。寒潮注意报为首尔·仁川（除瓮津）·京畿·江原·忠南（天安·鸡龙）·忠北·庆北·世宗北部（第12-355号），寒潮警报为江原山区·奉化山区，干燥注意报为江原东海岸·庆北（英德·浦项·蔚珍）。全国无强风警报（16:00第01-29号起）。17:00第01-30号的釜山·庆南·全南光州解除维持。"
+    "en": "KMA special report 01-34 (issued 19:30, met:202701011930:34; effective 19:30, KMA board from 20:00) issued a strong-wind advisory for Gangwon (Sokcho·Goseong·Yangyang plains and mountains, Pyeongchang·Jeongseon·Hongcheon·Inje·Gangneung mountains and Gangneung plains; lift 2 January afternoon 15:00–18:00) and a heavy-snow advisory for Chungnam (Seocheon, Boryeong except islands). Seocheon and Boryeong except islands came off the snow preliminary (Taian came off at 18:50 by 01-33); the snow preliminary covers Chungnam (Dangjin·Seosan·Hongseong west) and Jeonbuk (Gimje·Gunsan except Okdo-myeon) tonight 18:00–24:00, Chungnam·Chungbuk·Jeonbuk·Daejeon·Sejong for 2 January dawn·morning, and Jeonnam·Gwangju (Hampyeong·Yeonggwang except Nakwol-myeon·Muan north·south)·Jeonbuk (Gochang·Jeongeup·Buan except Wido-myeon)·Jeonnam·Gwangju (Jangseong) for 2 January morning. A strong-wind advisory remains for Jeju City west·north·east·mid-mountain and Seogwipo west (lift 2 January night 21:00–24:00), Ulsan (lift 2 January dawn 03:00–06:00), Gangwon (incl. the new areas), Gyeongbuk, Jeonbuk, the rest of Jeonnam·Gwangju, the West Sea islands (Baengnyeong·Daecheong) and Ulleungdo·Dokdo; a heavy-snow advisory covers Chungnam (Taian·Seocheon·Boryeong except islands·Boryeong islands), the Jeju highlands·Jeju City mid-mountain·Seogwipo mid-mountain and Ulleungdo·Dokdo; a cold-wave advisory covers Seoul·Incheon (except Ongjin)·Gyeonggi·parts of Gangwon·Chungnam (Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong north (12-355) with a cold-wave warning for the Gangwon and Bonghwa mountains; a dry advisory covers the Gangwon east coast and Gyeongbuk (Yeongdeok·Pohang·Uljin). No strong-wind warning remains anywhere in Korea (since 16:00, 01-29); the Busan·Gyeongnam·Jeonnam advisory lift of 17:00 (01-30) stays.",
+    "ja": "気象庁特報第01-34号（19:30発表、met:202701011930:34。19:30発効、特報現況は20:00以降）は江原（束草・高城・襄陽の平地・山間、平昌・旌善・洪川・麟蹄・江陵の山間、江陵平地。解除予想2日午後15:00〜18:00）に強風注意報、忠南（舒川、保寧(島嶼を除く)）に大雪注意報を発表しました。舒川・保寧(島嶼を除く)は大雪予備特報から外れ（泰安は18:50の第01-33号）、大雪予備特報は今夜18:00〜24:00が忠南（唐津・瑞山・洪城西部）・全北（金堤・群山(玉島面を除く)）、2日未明・午前が忠南・忠北・全北・大田・世宗、2日午前に全南光州（咸平・霊光(落月面を除く)・務安北部・南部）・全北（高敞・井邑・扶安(位島面を除く)）・全南光州（長城）です。強風注意報は済州市西部・北部・東部・中山間、西帰浦市西部（2日夜21:00〜24:00解除予想）、蔚山（2日未明03:00〜06:00解除予想）、江原（追加地域を含む）、慶北、全北、全南光州（解除地域を除く）、西海5島（白翎島・大青島）、鬱陵島・独島で継続。大雪注意報は忠南（泰安・舒川・保寧(島嶼を除く)・保寧島嶼）、済州山間・済州市中山間・西帰浦市中山間、鬱陵島・独島。寒波注意報はソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部（第12-355号）、寒波警報は江原山間部・奉化山間部、乾燥注意報は江原東海岸・慶北（英徳・浦項・蔚珍）。全国に強風警報はありません（16:00の第01-29号以降）。17:00の第01-30号による釜山・慶南・全南光州の解除は継続。",
+    "tw": "氣象廳特報第01-34號（19:30發布，met:202701011930:34；19:30生效，特報現況20:00起）對江原（束草·高城·襄陽平地·山區，平昌·旌善·洪川·麟蹄·江陵山區，江陵平地；預計2日午後15:00〜18:00解除）發布強風注意報、忠南（舒川、保寧(除島嶼)）發布大雪注意報。舒川·保寧(除島嶼)移出大雪預備特報（泰安已於18:50第01-33號移出），大雪預備特報今夜18:00〜24:00為忠南（唐津·瑞山·洪城西部）·全北（金堤·群山(除玉島面)），2日清晨·上午為忠南·忠北·全北·大田·世宗，2日上午另含全南光州（咸平·靈光(除落月面)·務安北部·南部）·全北（高敞·井邑·扶安(除位島面)）·全南光州（長城）。強風注意報持續於濟州市西部·北部·東部·中山間、西歸浦市西部（預計2日夜21:00〜24:00解除）、蔚山（預計2日清晨03:00〜06:00解除）、江原（含新增區域）、慶北、全北、全南光州（除解除地區）、西海5島（白翎島·大青島）、鬱陵島·獨島。大雪注意報為忠南（泰安·舒川·保寧(除島嶼)·保寧島嶼）、濟州山區·濟州市中山間·西歸浦市中山間、鬱陵島·獨島。寒流注意報為首爾·仁川（除甕津）·京畿·江原·忠南（天安·鷄龍）·忠北·慶北·世宗北部（第12-355號），寒流警報為江原山區·奉化山區，乾燥注意報為江原東海岸·慶北（英德·浦項·蔚珍）。全國無強風警報（16:00第01-29號起）。17:00第01-30號的釜山·慶南·全南光州解除維持。",
+    "es": "El boletín especial 01-34 de la KMA (emitido a las 19:30, met:202701011930:34; en vigor 19:30, tabla desde las 20:00) emitió un aviso de viento fuerte para Gangwon (Sokcho·Goseong·Yangyang llanura y montaña, Pyeongchang·Jeongseon·Hongcheon·Inje·Gangneung montaña y llanura de Gangneung; levantamiento 2 de enero tarde 15:00–18:00) y un aviso de nevadas fuertes para Chungnam (Seocheon, Boryeong salvo islas). Seocheon y Boryeong salvo islas salen del aviso preliminar de nieve (Taian salió a las 18:50 por el 01-33); el aviso preliminar cubre Chungnam (Dangjin·Seosan·Hongseong oeste) y Jeonbuk (Gimje·Gunsan salvo Okdo-myeon) esta noche 18:00–24:00, Chungnam·Chungbuk·Jeonbuk·Daejeon·Sejong para el 2 de enero madrugada·mañana, y Jeonnam·Gwangju (Hampyeong·Yeonggwang salvo Nakwol-myeon·Muan norte·sur)·Jeonbuk (Gochang·Jeongeup·Buan salvo Wido-myeon)·Jeonnam·Gwangju (Jangseong) para el 2 de enero mañana. Sigue el aviso de viento fuerte para Jeju-si oeste·norte·este·media montaña y Seogwipo oeste (levantamiento 2 de enero noche 21:00–24:00), Ulsan (levantamiento 2 de enero amanecer 03:00–06:00), Gangwon (incluidas las zonas nuevas), Gyeongbuk, Jeonbuk, el resto de Jeonnam·Gwangju, las islas del mar del Oeste (Baengnyeong·Daecheong) y Ulleungdo·Dokdo; el aviso de nevadas fuertes cubre Chungnam (Taian·Seocheon·Boryeong salvo islas·islas Boryeong), la montaña de Jeju·Jeju-si media montaña·Seogwipo media montaña y Ulleungdo·Dokdo; el aviso de ola de frío cubre Seúl·Incheon (salvo Ongjin)·Gyeonggi·partes de Gangwon·Chungnam (Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong norte (12-355) con alerta de ola de frío en las montañas de Gangwon y Bonghwa; aviso de sequedad en la costa este de Gangwon y Gyeongbuk (Yeongdeok·Pohang·Uljin). No queda ninguna alerta de viento fuerte en Corea (desde las 16:00, 01-29); sigue el levantamiento de Busan·Gyeongnam·Jeonnam de las 17:00 (01-30).",
+    "cn": "气象厅特报第01-34号（19:30发布，met:202701011930:34；19:30生效，特报现况20:00起）对江原（束草·高城·襄阳平地·山区，平昌·旌善·洪川·麟蹄·江陵山区，江陵平地；预计2日午后15:00〜18:00解除）发布强风注意报、忠南（舒川、保宁(除岛屿)）发布大雪注意报。舒川·保宁(除岛屿)移出大雪预备特报（泰安已于18:50第01-33号移出），大雪预备特报今夜18:00〜24:00为忠南（唐津·瑞山·洪城西部）·全北（金堤·群山(除玉岛面)），2日清晨·上午为忠南·忠北·全北·大田·世宗，2日上午另含全南光州（咸平·灵光(除落月面)·务安北部·南部）·全北（高敞·井邑·扶安(除位岛面)）·全南光州（长城）。强风注意报持续于济州市西部·北部·东部·中山间、西归浦市西部（预计2日夜21:00〜24:00解除）、蔚山（预计2日清晨03:00〜06:00解除）、江原（含新增区域）、庆北、全北、全南光州（除解除地区）、西海5岛（白翎岛·大青岛）、郁陵岛·独岛。大雪注意报为忠南（泰安·舒川·保宁(除岛屿)·保宁岛屿）、济州山区·济州市中山间·西归浦市中山间、郁陵岛·独岛。寒潮注意报为首尔·仁川（除瓮津）·京畿·江原·忠南（天安·鸡龙）·忠北·庆北·世宗北部（第12-355号），寒潮警报为江原山区·奉化山区，干燥注意报为江原东海岸·庆北（英德·浦项·蔚珍）。全国无强风警报（16:00第01-29号起）。17:00第01-30号的釜山·庆南·全南光州解除维持。"
    },
    "glance": {
-    "en": "KMA 01-31: Jeju advisory partly lifted; Taian snow",
-    "ja": "第01-31号：済州の強風注意報一部解除・泰安大雪",
-    "tw": "第01-31號：濟州強風注意報部分解除·泰安大雪",
-    "es": "KMA 01-31: aviso de Jeju parcial; nieve en Taian",
-    "cn": "第01-31号：济州强风注意报部分解除·泰安大雪"
+    "en": "KMA 01-34: Gangwon wind, Chungnam snow advisory",
+    "ja": "第01-34号：江原に強風注意報・忠南に大雪注意報",
+    "tw": "第01-34號：江原強風注意報·忠南大雪注意報",
+    "es": "KMA 01-34: viento Gangwon; nieve Chungnam (Seocheon)",
+    "cn": "第01-34号：江原强风注意报·忠南大雪注意报"
    },
    "speak": {
-    "en": "The weather agency lifted the strong wind advisory for part of Jeju at six p.m. and issued a heavy snow advisory for Taian.",
-    "ja": "気象庁は午後6時、済州の一部の強風注意報を解除し、泰安に大雪注意報を発表しました。",
-    "tw": "氣象廳下午六點解除濟州部分地區的強風注意報，並對泰安發布大雪注意報。",
-    "es": "La agencia meteorológica levantó a las seis de la tarde parte del aviso de viento fuerte en Jeju y emitió un aviso de nevadas fuertes para Taian.",
-    "cn": "气象厅下午六点解除济州部分地区的强风注意报，并对泰安发布大雪注意报。"
+    "en": "The weather agency issued a strong wind advisory for Gangwon and a heavy snow advisory for Seocheon and Boryeong in Chungnam at seven thirty tonight.",
+    "ja": "気象庁は午後7時30分、江原に強風注意報、忠南の舒川・保寧に大雪注意報を発表しました。",
+    "tw": "氣象廳晚間七點三十分對江原發布強風注意報，並對忠南舒川、保寧發布大雪注意報。",
+    "es": "La agencia meteorológica emitió a las siete y media de la noche un aviso de viento fuerte para Gangwon y un aviso de nevadas fuertes para Seocheon y Boryeong, en Chungnam.",
+    "cn": "气象厅晚间七点三十分对江原发布强风注意报，并对忠南舒川、保宁发布大雪注意报。"
    }
   },
   "seoul-bosingak-bell-2026-12-31": {
@@ -638,50 +638,50 @@
    "axis": "transport",
    "flashId": "2027-01-01-jeju-airport-0400",
    "kind": "change",
-   "asOf": "2027-01-01T18:43:00+09:00",
+   "asOf": "2027-01-01T20:20:00+09:00",
    "verification": "confirmed",
    "verificationNote": null,
    "sources": [
     {
      "name": "Korea Airports Corporation — Jeju Airport",
      "url": "https://www.airport.co.kr/jeju/",
-     "ref": "Flight board, read 18:43 KST (79 domestic + 4 international cancelled, 18 delayed; codeshares counted once)",
-     "checkedAt": "2027-01-01T18:43:00+09:00"
+     "ref": "Flight board, read 20:20 KST (79 domestic + 4 international cancelled, 16 delayed; codeshares counted once)",
+     "checkedAt": "2027-01-01T20:20:00+09:00"
     },
     {
      "name": "Aviation Meteorological Office (AMO)",
      "url": "https://global.amo.go.kr/control/metar-metreport.do",
-     "ref": "METAR RKPC 010900Z (18:00 KST); AMO 18:00 observation; 3 airport advisories in effect for Jeju until 21:00 (wind shear takeoff·landing direction, strong wind); none at Incheon·Gimhae",
-     "checkedAt": "2027-01-01T18:47:00+09:00"
+     "ref": "METAR RKPC 011100Z (20:00 KST); AMO 20:00 observation; 3 airport advisories in effect for Jeju until 21:00 (wind shear takeoff·landing direction, strong wind); none at Incheon·Gimhae",
+     "checkedAt": "2027-01-01T20:27:00+09:00"
     }
    ],
    "title": {
-    "en": "Jeju Airport: 83 flights cancelled — 79 domestic, 4 international, 18 delayed; 18:00 snow; 3 AMO advisories",
-    "ja": "済州空港：83便欠航・18便遅延、18:00弱雪・空港特報3件",
-    "tw": "濟州機場：83班取消·18班延誤，18:00弱雪·機場特報3件",
-    "es": "Aeropuerto de Jeju: 83 vuelos cancelados, 18 con retraso; 3 avisos AMO",
-    "cn": "济州机场：83班取消·18班延误，18:00弱雪·机场特报3件"
+    "en": "Jeju Airport: 83 flights cancelled — 79 domestic, 4 international, 16 delayed; 20:00 snow; 3 AMO advisories",
+    "ja": "済州空港：83便欠航・16便遅延、20:00弱雪・空港特報3件",
+    "tw": "濟州機場：83班取消·16班延誤，20:00弱雪·機場特報3件",
+    "es": "Aeropuerto de Jeju: 83 vuelos cancelados, 16 con retraso; 3 avisos AMO",
+    "cn": "济州机场：83班取消·16班延误，20:00弱雪·机场特报3件"
    },
    "summary": {
-    "en": "Jeju Airport at 18:00 KST (METAR RKPC 010900Z): light snow showers, 3 °C, wind 320° 18 kt gust 32 kt, visibility 9,999 m, wind shear all runways. The AMO lists 3 airport advisories in effect for Jeju until 21:00 — wind shear (takeoff direction) and (landing direction) from 22:02 on 31 December, strong wind from 21:00 on 31 December; none at Incheon or Gimhae. The KAC Jeju board at 18:43 KST showed 83 flights cancelled — 79 domestic (37 departures, 42 arrivals; 40 pre-cancelled — 22 departures, 16 arrivals — and 43 cancelled today — 15 departures, 27 arrivals) and 4 international (Spring Airlines 9C and Eastar Jet ZE) — with 18 delayed (15 domestic, 3 international). Incheon at 18:30: 320° 9 kt, 9,999 m, FEW 3,000 ft, −7 °C. Gimhae at 18:00: 320° 10 kt, CAVOK, −1 °C. Hallasan Snow Bus 1100·1100-1 is suspended (1100 road closed, Jeju bus notice 716); route 240 via Pyeonghwa-ro.",
-    "ja": "済州空港18:00 KST（METAR RKPC 010900Z）：弱い雪、3℃、風320°18kt（瞬間32kt）、視程9,999m、全滑走路ウィンドシアー。航空気象庁の空港特報が済州に3件発効中（1日21:00まで：ウィンドシアー離陸方向・着陸方向は12月31日22:02から、強風は12月31日21:00から）。仁川・金海は発効なし。韓国空港公社の済州空港ボード（18:43 KST読み取り）は83便が欠航 — 国内79便（出発37・到着42。事前欠航40便＝出発22・到着16、本日欠航43便＝出発15・到着27）・国際4便（春秋航空9C・イースター航空ZE）、遅延18便（国内15・国際3）。仁川18:30：320°9kt、視程9,999m、FEW 3,000ft、−7℃。金海18:00：320°10kt、CAVOK、−1℃。漢拏雪花バス1100・1100-1は運休（1100道路規制、済州バス告知716）、240番は平和路へ迂回。",
-    "tw": "濟州機場18:00 KST（METAR RKPC 010900Z）：弱雪、3°C、風320°18kt（陣風32kt）、能見度9,999m、全跑道風切。航空氣象廳機場特報在濟州生效中3件（至1日21:00：風切起飛方向·降落方向自12月31日22:02起、強風自12月31日21:00起）。仁川·金海無特報。韓國機場公社濟州機場看板（18:43 KST讀取）：83班取消 — 國內79班（出發37·到達42；預先取消40班＝出發22·到達16，今日取消43班＝出發15·到達27）·國際4班（春秋航空9C·易斯達航空ZE），延誤18班（國內15·國際3）。仁川18:30：320°9kt、能見度9,999m、FEW 3,000ft、−7°C。金海18:00：320°10kt、CAVOK、−1°C。漢拏雪花巴士1100·1100-1停駛（1100道路交通管制、濟州巴士公告716）、240號改道和平路。",
-    "es": "Aeropuerto de Jeju a las 18:00 KST (METAR RKPC 010900Z): nieve débil, 3 °C, viento 320° 18 kt racha 32 kt, visibilidad 9.999 m, cizalladura todas las pistas. La AMO lista 3 avisos aeronáuticos en vigor para Jeju hasta las 21:00 — cizalladura (dirección de despegue) y (dirección de aterrizaje) desde las 22:02 del 31 de diciembre, viento fuerte desde las 21:00 del 31 de diciembre; ninguno en Incheon ni Gimhae. El panel de KAC de Jeju a las 18:43 KST mostró 83 vuelos cancelados — 79 nacionales (37 salidas, 42 llegadas; 40 precancelados — 22 salidas, 16 llegadas — y 43 cancelados hoy — 15 salidas, 27 llegadas) y 4 internacionales (Spring Airlines 9C y Eastar Jet ZE) — con 18 con retraso (15 nacionales, 3 internacionales). Incheon a las 18:30: 320° 9 kt, 9.999 m, FEW 3.000 ft, −7 °C. Gimhae a las 18:00: 320° 10 kt, CAVOK, −1 °C. El Hallasan Snow Bus 1100·1100-1 está suspendido (carretera 1100 cortada, aviso 716 del bus de Jeju); la ruta 240 va por Pyeonghwa-ro.",
-    "cn": "济州机场18:00 KST（METAR RKPC 010900Z）：弱雪、3°C、风320°18kt（阵风32kt）、能见度9,999m、全跑道风切。航空气象厅机场特报在济州生效中3件（至1日21:00：风切起飞方向·降落方向自12月31日22:02起、强风自12月31日21:00起）。仁川·金海无特报。韩国机场公社济州机场看板（18:43 KST读取）：83班取消 — 国内79班（出发37·到达42；预先取消40班＝出发22·到达16，今日取消43班＝出发15·到达27）·国际4班（春秋航空9C·易斯达航空ZE），延误18班（国内15·国际3）。仁川18:30：320°9kt、能见度9,999m、FEW 3,000ft、−7°C。金海18:00：320°10kt、CAVOK、−1°C。汉拏雪花巴士1100·1100-1停驶（1100道路交通管制、济州巴士公告716）、240号改道和平路。"
+    "en": "Jeju Airport at 20:00 KST (METAR RKPC 011100Z): light snow showers, 3 °C, wind 310° 18 kt gust 31 kt, visibility 9,999 m, wind shear runways 07·25. The AMO lists 3 airport advisories in effect for Jeju until 21:00 — wind shear (takeoff direction) and (landing direction) from 22:02 on 31 December, strong wind from 21:00 on 31 December; none at Incheon or Gimhae. The KAC Jeju board at 20:20 KST showed 83 flights cancelled — 79 domestic (37 departures, 42 arrivals; 40 pre-cancelled — 22 departures, 16 arrivals — and 43 cancelled today — 15 departures, 27 arrivals) and 4 international (Spring Airlines 9C and Eastar Jet ZE) — with 16 delayed (14 domestic, 2 international). Incheon at 20:00: 080° 3 kt, 9,999 m, FEW 4,500 ft, −7 °C. Gimhae at 20:00: 310° 7 kt, CAVOK, −2 °C. Hallasan Snow Bus 1100·1100-1 is suspended (1100 road closed, Jeju bus notice 716); route 240 via Pyeonghwa-ro.",
+    "ja": "済州空港20:00 KST（METAR RKPC 011100Z）：弱い雪、3℃、風310°18kt（瞬間31kt）、視程9,999m、滑走路07・25ウィンドシアー。航空気象庁の空港特報が済州に3件発効中（1日21:00まで：ウィンドシアー離陸方向・着陸方向は12月31日22:02から、強風は12月31日21:00から）。仁川・金海は発効なし。韓国空港公社の済州空港ボード（20:20 KST読み取り）は83便が欠航 — 国内79便（出発37・到着42。事前欠航40便＝出発22・到着16、本日欠航43便＝出発15・到着27）・国際4便（春秋航空9C・イースター航空ZE）、遅延16便（国内14・国際2）。仁川20:00：080°3kt、視程9,999m、FEW 4,500ft、−7℃。金海20:00：310°7kt、CAVOK、−2℃。漢拏雪花バス1100・1100-1は運休（1100道路規制、済州バス告知716）、240番は平和路へ迂回。",
+    "tw": "濟州機場20:00 KST（METAR RKPC 011100Z）：弱雪、3°C、風310°18kt（陣風31kt）、能見度9,999m、跑道07·25風切。航空氣象廳機場特報在濟州生效中3件（至1日21:00：風切起飛方向·降落方向自12月31日22:02起、強風自12月31日21:00起）。仁川·金海無特報。韓國機場公社濟州機場看板（20:20 KST讀取）：83班取消 — 國內79班（出發37·到達42；預先取消40班＝出發22·到達16，今日取消43班＝出發15·到達27）·國際4班（春秋航空9C·易斯達航空ZE），延誤16班（國內14·國際2）。仁川20:00：080°3kt、能見度9,999m、FEW 4,500ft、−7°C。金海20:00：310°7kt、CAVOK、−2°C。漢拏雪花巴士1100·1100-1停駛（1100道路交通管制、濟州巴士公告716）、240號改道和平路。",
+    "es": "Aeropuerto de Jeju a las 20:00 KST (METAR RKPC 011100Z): nieve débil, 3 °C, viento 310° 18 kt racha 31 kt, visibilidad 9.999 m, cizalladura pistas 07·25. La AMO lista 3 avisos aeronáuticos en vigor para Jeju hasta las 21:00 — cizalladura (dirección de despegue) y (dirección de aterrizaje) desde las 22:02 del 31 de diciembre, viento fuerte desde las 21:00 del 31 de diciembre; ninguno en Incheon ni Gimhae. El panel de KAC de Jeju a las 20:20 KST mostró 83 vuelos cancelados — 79 nacionales (37 salidas, 42 llegadas; 40 precancelados — 22 salidas, 16 llegadas — y 43 cancelados hoy — 15 salidas, 27 llegadas) y 4 internacionales (Spring Airlines 9C y Eastar Jet ZE) — con 16 con retraso (14 nacionales, 2 internacionales). Incheon a las 20:00: 080° 3 kt, 9.999 m, FEW 4.500 ft, −7 °C. Gimhae a las 20:00: 310° 7 kt, CAVOK, −2 °C. El Hallasan Snow Bus 1100·1100-1 está suspendido (carretera 1100 cortada, aviso 716 del bus de Jeju); la ruta 240 va por Pyeonghwa-ro.",
+    "cn": "济州机场20:00 KST（METAR RKPC 011100Z）：弱雪、3°C、风310°18kt（阵风31kt）、能见度9,999m、跑道07·25风切。航空气象厅机场特报在济州生效中3件（至1日21:00：风切起飞方向·降落方向自12月31日22:02起、强风自12月31日21:00起）。仁川·金海无特报。韩国机场公社济州机场看板（20:20 KST读取）：83班取消 — 国内79班（出发37·到达42；预先取消40班＝出发22·到达16，今日取消43班＝出发15·到达27）·国际4班（春秋航空9C·易斯达航空ZE），延误16班（国内14·国际2）。仁川20:00：080°3kt、能见度9,999m、FEW 4,500ft、−7°C。金海20:00：310°7kt、CAVOK、−2°C。汉拏雪花巴士1100·1100-1停驶（1100道路交通管制、济州巴士公告716）、240号改道和平路。"
    },
    "glance": {
-    "en": "Jeju Airport: 83 cancelled, 18 delayed; 3 AMO advisories",
-    "ja": "済州空港：83便欠航・18便遅延・空港特報3件",
-    "tw": "濟州機場：83班取消·18班延誤·機場特報3件",
-    "es": "Jeju: 83 cancelados, 18 retraso; 3 avisos AMO",
-    "cn": "济州机场：83班取消·18班延误·机场特报3件"
+    "en": "Jeju Airport: 83 cancelled, 16 delayed; 3 AMO advisories",
+    "ja": "済州空港：83便欠航・16便遅延・空港特報3件",
+    "tw": "濟州機場：83班取消·16班延誤·機場特報3件",
+    "es": "Jeju: 83 cancelados, 16 retraso; 3 avisos AMO",
+    "cn": "济州机场：83班取消·16班延误·机场特报3件"
    },
    "speak": {
-    "en": "Jeju Airport has 83 flights cancelled and 18 delayed, with airport advisories for wind shear and strong wind until nine tonight.",
-    "ja": "済州空港は83便が欠航し18便が遅延、ウィンドシアーと強風の空港特報が今夜9時まで発効中です。",
-    "tw": "濟州機場有83班取消、18班延誤，風切與強風的機場特報生效至今晚九點。",
-    "es": "El aeropuerto de Jeju tiene 83 vuelos cancelados y 18 con retraso, con avisos de cizalladura y viento fuerte hasta las nueve de la noche.",
-    "cn": "济州机场有83班取消、18班延误，风切与强风的机场特报生效至今晚九点。"
+    "en": "Jeju Airport has 83 flights cancelled and 16 delayed, with airport advisories for wind shear and strong wind until nine tonight.",
+    "ja": "済州空港は83便が欠航し16便が遅延、ウィンドシアーと強風の空港特報が今夜9時まで発効中です。",
+    "tw": "濟州機場有83班取消、16班延誤，風切與強風的機場特報生效至今晚九點。",
+    "es": "El aeropuerto de Jeju tiene 83 vuelos cancelados y 16 con retraso, con avisos de cizalladura y viento fuerte hasta las nueve de la noche.",
+    "cn": "济州机场有83班取消、16班延误，风切与强风的机场特报生效至今晚九点。"
    }
   }
  }
