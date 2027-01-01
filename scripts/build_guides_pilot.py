@@ -163,8 +163,8 @@ def head(lang_html: str, title: str, desc: str, canonical: str, locale: str,
             "  if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');",
             "</script>",
         ]
-    elif analytics == "analytics-js":
-        out.append('<script defer src="/assets/ktb-analytics.js?v=20261231a"></script>')
+    if analytics in ("gtag", "analytics-js"):
+        out.append('<script defer src="/assets/ktb-analytics.js?v=20270101a"></script>')
     out.append("<style>")
     out.append(CSS)
     out.append("</style>")
