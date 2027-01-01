@@ -481,6 +481,8 @@ td a{word-break:break-all}
 footer{border-top:1px solid var(--line);margin:26px 0 0;padding:12px 0 30px;font-size:12.5px;color:var(--mut)}
 footer p{font-size:12.5px}
 nav.foot a{display:inline-block;margin:4px 10px 0 0;font-weight:700}
+footer p.pn{margin:8px 0 0;font-size:12.5px}
+footer p.pn a{font-weight:700}
 @media(max-width:560px){
 thead{display:none}
 table,tbody,tr,td{display:block;width:100%}
@@ -651,6 +653,9 @@ def build_page(lang: str) -> str:
              f'<a href="{OPEN_TODAY_LINK[lang]}">{esc(d["foot_links"][2])}</a>']
     out.append('  <nav class="foot">' + ''.join(links) + '</nav>')
     out.append(f'  <p class="stamp">{esc(d["checked_label"])} {CHECKED} KST</p>')
+    if lang == "en":
+        # Red Team 2026-12-31 §1-1(3): /partners/ entry at the bottom of /en/help/ (no CTA, just the directory)
+        out.append('  <p class="pn"><a href="/partners/">Backup eSIM &amp; airport pickup directory \u2192</a></p>')
     out.append('</footer>')
     out.append('</main>')
     out.append('</body>')
@@ -665,7 +670,7 @@ def redirect_page() -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,follow">
+<meta name="robots" content="noindex, follow">
 <title>Help — night pharmacies, clinics, 119 — Korea Travel Bible</title>
 <link rel="canonical" href="https://koreatravelbible.com/en/help/">
 {alts}
@@ -675,6 +680,7 @@ body{{margin:0;background:#fcfaf7;color:#2b2620;font-family:-apple-system,BlinkM
 main{{max-width:520px;margin:0 auto;padding:48px 18px}}
 h1{{font-size:20px;line-height:1.35;margin:0 0 8px}}
 p{{color:#5c5348;font-size:14px;margin:0 0 16px}}
+p.em{{color:#7a2a10;font-weight:800;font-size:14px;margin:0 0 18px;padding:10px 12px;border:1px solid #f3c9b3;border-left:5px solid #d9481f;border-radius:10px;background:#fff7f1;overflow-wrap:anywhere}}
 ul{{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}}
 a{{display:inline-block;padding:10px 15px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700;font-size:14px}}
 </style>
@@ -682,6 +688,7 @@ a{{display:inline-block;padding:10px 15px;border-radius:999px;background:#fff;bo
 <body>
 <main>
 <h1>Korea Travel Bible — help after 10 PM: night pharmacies, clinics, 119</h1>
+<p class="em">119 Fire/EMS · 112 Police · 1330 Korea Travel Helpline (07:00–24:00 KST)</p>
 <p>Taking you to the English page. Other languages:</p>
 <ul>
 <li><a href="/ja/help/">日本語</a></li>

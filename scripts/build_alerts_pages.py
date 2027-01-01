@@ -3650,7 +3650,10 @@ footer .stamp{display:block;margin:0 0 6px;font-weight:800;color:#14563a}
 .cl-link a{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700}
 """
 
-CSS = CSS + seori_stamp.CSS + cju_cancel_card.CSS
+CSS = CSS + seori_stamp.CSS + cju_cancel_card.CSS + """
+.cju-pn{margin:-6px 0 14px;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.cju-pn a{font-weight:800;color:#14563a}
+"""
 
 GA4 = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-LZJCQWM2YS"></script>
 <script>
@@ -3803,6 +3806,9 @@ def build_page(lang):
     # of all five editions, on the first screen under the check stamp and above the
     # day's summary paragraph (chairman approved: "아 그럼 추천대로해").
     b.append('  ' + cju_cancel_card.render(lang, cju_cancel_card.HELP_REL[lang]))
+    if lang == 'en':
+        # Red Team 2026-12-31 §1-1(3): /partners/ entry under the cancellation box on /en/alerts/
+        b.append('  <p class="cju-pn"><a href="/partners/">Need an eSIM or stay backup? Browse verified partners \u2192</a></p>')
     b.append(f'  <p>{esc(fill(p["sub"]))}</p>')
     b.append('</div></header>')
     b.append('<main class="wrap">')

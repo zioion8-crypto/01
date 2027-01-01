@@ -160,7 +160,7 @@ def show_card(ev: dict) -> str:
     )
 
 
-def build() -> str:
+def build(now: datetime | None = None) -> str:
     data = json.loads((ROOT / "hub" / "data" / "shows.json").read_text(encoding="utf-8"))
     meta = data["meta"]
     musicals = data["musicals"]
@@ -171,7 +171,7 @@ def build() -> str:
     tools = data["tools"]
     total = len(musicals) + len(long_runs) + len(concerts)
 
-    now = datetime.now(KST)
+    now = now or datetime.now(KST)
     today = now.date().isoformat()
     checked_iso = meta["checkedISO"]
     state = seori_stamp.resolve("checked", checked_iso, today)
@@ -276,6 +276,7 @@ def build() -> str:
             + row("Getting in", esc(v["access"]))
             + row("After the show", esc(v["returns"]))
             + "</dl>"
+            f'<p class="vlk"><a class="lnk" href="/tools/locker-fit/">Luggage lockers near Seoul stations — will your bag fit? →</a></p>'
             f'<p class="vsrc muted">Source: <a class="lnk" href="{esc(v["source"]["url"])}" rel="noopener">'
             f'{esc(v["source"]["label"])} ↗</a></p></article>'
         )
@@ -427,6 +428,7 @@ h2{{font-family:Georgia,"Times New Roman",serif;font-size:22px;line-height:1.2;m
 .caution li{{margin:4px 0}}
 .lnk{{color:var(--accent);font-weight:700;overflow-wrap:anywhere}}
 .vcard .vsrc{{margin:9px 0 0}}
+.vcard .vlk{{margin:9px 0 0;font-size:13px;line-height:1.45;overflow-wrap:anywhere}}
 .toolgrid{{display:grid;grid-template-columns:1fr;gap:8px;margin-top:11px}}
 .tool{{display:block;text-decoration:none;background:#fff;border:1px solid var(--rule2);border-left:4px solid var(--teal);padding:10px 12px;border-radius:6px}}
 .tool b{{display:block;font-size:14px;line-height:1.3}}
@@ -531,7 +533,12 @@ details.srcbox h4{{margin:12px 0 4px;font-size:12.5px;letter-spacing:.01em}}
 
 
 def main() -> int:
-    page = build()
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--now", help="pin the check time (ISO, e.g. 2027-01-01T10:50:00+09:00)")
+    args = ap.parse_args()
+    now = datetime.fromisoformat(args.now) if args.now else None
+    page = build(now)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(page, encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)} — {len(page.encode('utf-8')):,} bytes")

@@ -67,7 +67,7 @@ a{color:var(--acc)}
   <li><code>speak</code> — a 3-second spoken sentence (earphones, voice assistant).</li>
   <li><code>title</code> · <code>summary</code> · <code>content_text</code> — the same fact as text.</li>
   <li><code>url</code> — the language <code>/alerts/</code> page plus the event's permanent <code>#eventId</code>.</li>
-  <li><code>_wire</code> — <code>eventId</code> (same in all five languages), <code>flashId</code>, <code>kind</code> (change · warning · correction · new), <code>axis</code> (weather · transport · entry · event · venue …), <code>asOf</code> (when the fact applies), <code>validFrom</code>/<code>validTo</code>, <code>status</code>, <code>verification</code> (confirmed · estimate · unconfirmed), <code>sources[]</code> (official name, URL, notice number, checkedAt), <code>citation</code> (short + long), <code>corrections[]</code>, <code>rev</code>, <code>contentHash</code>.</li>
+  <li><code>_wire</code> — <code>eventId</code> (same in all five languages), <code>flashId</code>, <code>kind</code> (change · warning · correction · new), <code>axis</code> (weather · transport · entry · event · venue …), <code>asOf</code> (when the fact applies), <code>validFrom</code>/<code>validTo</code>, <code>status</code>, <code>verification</code> (confirmed · estimate · unconfirmed), <code>sources[]</code> (official name, URL, notice number, checkedAt), <code>citation</code> (short + long), <code>next</code> (the one internal link that ends <code>content_text</code>: the live board anchor for this event, today's open list, or the free KTX tool), <code>corrections[]</code>, <code>rev</code>, <code>contentHash</code>.</li>
   <li><code>date_published</code> / <code>date_modified</code> — <code>date_modified</code> moves only when the content hash moves. A check that finds no change only moves <code>_wire.checked</code>.</li>
 </ul>
 <pre>{&quot;eventId&quot;: &quot;…&quot;, &quot;glance&quot;: &quot;…&quot;, &quot;speak&quot;: &quot;…&quot;}</pre>
@@ -89,6 +89,7 @@ a{color:var(--acc)}
   &quot;speak&quot;: &quot;The weather agency lifted the strong wind advisory for part of Jeju at six p.m. and issued a heavy snow advisory for Taian.&quot;,
   &quot;title&quot;: &quot;KMA 01-31 (18:00): Jeju advisory lifted in part; heavy snow Chungnam (Taian·Boryeong)&quot;,
   &quot;url&quot;: &quot;https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31&quot;,
+  &quot;next&quot;: &quot;https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31&quot;,
   &quot;sources&quot;: [
     {
       &quot;name&quot;: &quot;Korea Meteorological Administration (KMA)&quot;,
@@ -96,6 +97,18 @@ a{color:var(--acc)}
     }
   ]
 }</pre>
+
+<h2 id="cite-this-feed">Cite this feed — copy-paste credit line</h2>
+<p>Writing about Korea today? Paste the line for your language and link the feed. Each line names the official sources and the daily check.</p>
+<table>
+  <tr><th>Language</th><th>Credit line (copy)</th></tr>
+    <tr><td>English</td><td><code>Source: Korea Travel Bible — Korea Now Wire (checked daily against KMA, KAC &amp; official notices). Feed: https://koreatravelbible.com/wire/en.json</code></td></tr>
+    <tr><td>日本語</td><td><code>出典：Korea Travel Bible「Korea Now Wire」（韓国気象庁・空港公社・公式告知を毎日確認）. Feed: https://koreatravelbible.com/wire/ja.json</code></td></tr>
+    <tr><td>繁體中文</td><td><code>資料來源：Korea Travel Bible（Korea Now Wire，每日核對韓國氣象廳、機場公社與官方公告）. Feed: https://koreatravelbible.com/wire/tw.json</code></td></tr>
+    <tr><td>简体中文</td><td><code>来源：首尔攻略（Korea Travel Bible）Korea Now Wire（每日核对韩国气象厅、机场公社及官方公告）. Feed: https://cn.koreatravelbible.com/wire/cn.json</code></td></tr>
+    <tr><td>Español</td><td><code>Fuente: Korea Travel Bible — Korea Now Wire (verificado diariamente con avisos oficiales de Corea). Feed: https://koreatravelbible.com/wire/es.json</code></td></tr>
+</table>
+<p><a href="/partners/">Verified local stays &amp; connectivity directory</a> — independent eSIM, Wi-Fi and stay listings, checked daily.</p>
 
 <h2>Rules the feed keeps</h2>
 <ul>

@@ -101,6 +101,42 @@ LONG_TPL = {
 
 POLICY = ["unknown is not open", "updated changes only when content changes", "corrections stay; see changelog"]
 
+# Citation → visit path (Red Team 2026-12-31 §1-2(1)): each wire item ends with one
+# internal link to the page that answers "what do I do now", in the item's language.
+NEXT_LABEL = {"live": "Live board", "open": "Today's open list", "ktx": "Free tool"}
+NEXT_TPL = {
+    "live": {
+        "en": "→ Live board: {url}",
+        "ja": "→ ライブボード：{url}",
+        "tw": "→ 即時看板：{url}",
+        "cn": "→ 实时看板：{url}",
+        "es": "→ Panel en vivo: {url}",
+    },
+    "open": {
+        "en": "→ Today's open list: {url}",
+        "ja": "→ 今日の営業リスト：{url}",
+        "tw": "→ 今日營業清單：{url}",
+        "cn": "→ 今日营业清单：{url}",
+        "es": "→ Lista de abiertos hoy: {url}",
+    },
+    "ktx": {
+        "en": "→ Free tool: {url}",
+        "ja": "→ 無料ツール：{url}",
+        "tw": "→ 免費工具：{url}",
+        "cn": "→ 免费工具：{url}",
+        "es": "→ Herramienta gratis: {url}",
+    },
+}
+
+# "Cite this feed" — the copy-paste credit line media and AI may reuse (Red Team §1-2(2)).
+CITE_FEED = {
+    "en": "Source: Korea Travel Bible — Korea Now Wire (checked daily against KMA, KAC & official notices). Feed: {feed}",
+    "ja": "出典：Korea Travel Bible「Korea Now Wire」（韓国気象庁・空港公社・公式告知を毎日確認）. Feed: {feed}",
+    "tw": "資料來源：Korea Travel Bible（Korea Now Wire，每日核對韓國氣象廳、機場公社與官方公告）. Feed: {feed}",
+    "cn": "来源：首尔攻略（Korea Travel Bible）Korea Now Wire（每日核对韩国气象厅、机场公社及官方公告）. Feed: {feed}",
+    "es": "Fuente: Korea Travel Bible — Korea Now Wire (verificado diariamente con avisos oficiales de Corea). Feed: {feed}",
+}
+
 # Official domains the fallback may quote when a new alert has no curated content.
 FALLBACK_DOMAINS = {
     "www.weather.go.kr": "Korea Meteorological Administration (KMA)",
@@ -209,6 +245,41 @@ def changelog_url(lang: str) -> str:
 
 def item_url(lang: str, event_id: str) -> str:
     return home_url(lang) + "#" + event_id
+
+
+def open_today_url(lang: str) -> str:
+    if lang == "cn":
+        return CN_HOST + "/open-today/"
+    if lang == "en":
+        return BASE + "/open-today/"
+    return f"{BASE}/{lang}/open-today/"
+
+
+def ktx_tool_url(lang: str) -> str:
+    # es has no localized KTX tool yet, so it points at the English tool page.
+    if lang == "cn":
+        return CN_HOST + "/tools/ktx-open/"
+    if lang in ("ja", "tw"):
+        return f"{BASE}/{lang}/tools/ktx-open/"
+    return BASE + "/tools/ktx-open/"
+
+
+def next_link(lang: str, ev: dict) -> dict:
+    """The one internal link at the end of an item (Red Team §1-2(1)).
+
+    weather / airport / cancellation -> the live board anchor for this eventId;
+    closures and opening changes (axis venue) -> today's open list;
+    KTX / booking / calculator -> the free KTX tool; anything else -> the live board.
+    """
+    eid = ev["eventId"]
+    axis = ev.get("axis") or "other"
+    if "ktx" in eid.lower() or "korail" in eid.lower():
+        kind, url = "ktx", ktx_tool_url(lang)
+    elif axis == "venue":
+        kind, url = "open", open_today_url(lang)
+    else:
+        kind, url = "live", item_url(lang, eid)
+    return {"label": NEXT_LABEL[kind], "url": url, "line": NEXT_TPL[kind][lang].format(url=url)}
 
 
 def alt_json(lang: str) -> str:
@@ -417,12 +488,13 @@ def main() -> int:
                 errors.append(f"R3 {eid}/{lg}: kind=correction needs corrections[] with reason + changelog link")
 
             year = published[:4] if re.match(r"^\d{4}", published or "") else "2026"
+            nxt = next_link(lg, ev)
             item = {
                 "id": f"tag:koreatravelbible.com,{year}:wire/{fid}/{lg}",
                 "url": url,
                 "title": title,
                 "summary": summary,
-                "content_text": title + "\n" + citation["short"],
+                "content_text": title + "\n" + citation["short"] + "\n" + nxt["line"],
                 "date_published": published,
                 "date_modified": modified,
                 "language": BCP47[lg],
@@ -444,6 +516,7 @@ def main() -> int:
                                  "checkedAt": s.get("checkedAt") or issue_checked, "official": True}
                                 for s in ev["sources"]],
                     "citation": citation,
+                    "next": nxt,
                     "corrections": corrections,
                     "rev": rev,
                     "contentHash": h,
@@ -587,6 +660,8 @@ def build_rss(feed: dict) -> str:
     for it in feed["items"]:
         iw = it["_wire"]
         desc = it["summary"] + "\n" + iw["citation"]["short"]
+        if iw.get("next", {}).get("line"):
+            desc += "\n" + iw["next"]["line"]
         out += ['    <item>',
                 f'      <title>{xml_escape(it["title"])}</title>',
                 f'      <link>{xml_escape(it["url"])}</link>',
@@ -622,6 +697,10 @@ def build_policy_page(feeds: dict, checked_iso: str, day: str) -> str:
         sample_url = item_url(lg, "eventId")
         tpl = xml_escape(SHORT_TPL[lg].replace("{t}", t_label(checked_iso)).replace("{url}", sample_url))
         cit_rows.append(f'    <tr><td>{label}</td><td><code>{tpl}</code></td></tr>')
+    cite_rows = []
+    for lg, label in (("en", "English"), ("ja", "日本語"), ("tw", "繁體中文"), ("cn", "简体中文"), ("es", "Español")):
+        line = xml_escape(CITE_FEED[lg].format(feed=feed_url(lg)))
+        cite_rows.append(f'    <tr><td>{label}</td><td><code>{line}</code></td></tr>')
     sample_block = ""
     if sample:
         iw = sample["_wire"]
@@ -629,6 +708,7 @@ def build_policy_page(feeds: dict, checked_iso: str, day: str) -> str:
             '<pre>' + xml_escape(json.dumps({
                 "eventId": iw["eventId"], "glance": sample["glance"], "speak": sample["speak"],
                 "title": sample["title"], "url": sample["url"],
+                "next": (iw.get("next") or {}).get("url"),
                 "sources": [{"name": iw["sources"][0]["name"], "url": iw["sources"][0]["url"]}],
             }, ensure_ascii=False, indent=2)) + '</pre>')
     return f"""<!DOCTYPE html>
@@ -696,7 +776,7 @@ a{{color:var(--acc)}}
   <li><code>speak</code> — a 3-second spoken sentence (earphones, voice assistant).</li>
   <li><code>title</code> · <code>summary</code> · <code>content_text</code> — the same fact as text.</li>
   <li><code>url</code> — the language <code>/alerts/</code> page plus the event's permanent <code>#eventId</code>.</li>
-  <li><code>_wire</code> — <code>eventId</code> (same in all five languages), <code>flashId</code>, <code>kind</code> (change · warning · correction · new), <code>axis</code> (weather · transport · entry · event · venue …), <code>asOf</code> (when the fact applies), <code>validFrom</code>/<code>validTo</code>, <code>status</code>, <code>verification</code> (confirmed · estimate · unconfirmed), <code>sources[]</code> (official name, URL, notice number, checkedAt), <code>citation</code> (short + long), <code>corrections[]</code>, <code>rev</code>, <code>contentHash</code>.</li>
+  <li><code>_wire</code> — <code>eventId</code> (same in all five languages), <code>flashId</code>, <code>kind</code> (change · warning · correction · new), <code>axis</code> (weather · transport · entry · event · venue …), <code>asOf</code> (when the fact applies), <code>validFrom</code>/<code>validTo</code>, <code>status</code>, <code>verification</code> (confirmed · estimate · unconfirmed), <code>sources[]</code> (official name, URL, notice number, checkedAt), <code>citation</code> (short + long), <code>next</code> (the one internal link that ends <code>content_text</code>: the live board anchor for this event, today's open list, or the free KTX tool), <code>corrections[]</code>, <code>rev</code>, <code>contentHash</code>.</li>
   <li><code>date_published</code> / <code>date_modified</code> — <code>date_modified</code> moves only when the content hash moves. A check that finds no change only moves <code>_wire.checked</code>.</li>
 </ul>
 <pre>{xml_escape('{"eventId": "…", "glance": "…", "speak": "…"}')}</pre>
@@ -709,6 +789,14 @@ a{{color:var(--acc)}}
 </table>
 <p>Worked example from today's feed:</p>
 {sample_block}
+
+<h2 id="cite-this-feed">Cite this feed — copy-paste credit line</h2>
+<p>Writing about Korea today? Paste the line for your language and link the feed. Each line names the official sources and the daily check.</p>
+<table>
+  <tr><th>Language</th><th>Credit line (copy)</th></tr>
+{chr(10).join(cite_rows)}
+</table>
+<p><a href="/partners/">Verified local stays &amp; connectivity directory</a> — independent eSIM, Wi-Fi and stay listings, checked daily.</p>
 
 <h2>Rules the feed keeps</h2>
 <ul>
