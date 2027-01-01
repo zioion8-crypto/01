@@ -117,7 +117,7 @@ COPY = {
 
 # local links per edition (cn links stay under /cn/; the Worker makes them root-relative on cn.)
 LINKS = {
-    'en': {'home': '/en/', 'open': '/open-today/', 'alerts': '/en/alerts/'},
+    'en': {'home': '/', 'open': '/open-today/', 'alerts': '/en/alerts/'},
     'ja': {'home': '/ja/', 'open': '/ja/open-today/', 'alerts': '/ja/alerts/'},
     'tw': {'home': '/tw/', 'open': '/tw/open-today/', 'alerts': '/tw/alerts/'},
     'cn': {'home': '/cn/', 'open': '/cn/open-today/', 'alerts': '/cn/alerts/'},

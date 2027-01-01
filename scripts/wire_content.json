@@ -683,6 +683,100 @@
     "es": "El aeropuerto de Jeju tiene 83 vuelos cancelados y 13 con retraso, con avisos de cizalladura y viento fuerte prorrogados hasta las ocho de la tarde del 2 de enero.",
     "cn": "济州机场有83班取消、13班延误，风切与强风的机场特报延长至1月2日晚间八点。"
    }
+  },
+  "mappack-closures-2027-01-02": {
+   "axis": "venue",
+   "flashId": null,
+   "kind": "change",
+   "asOf": "2027-01-02T00:30:00+09:00",
+   "verification": "confirmed",
+   "verificationNote": null,
+   "sources": [
+    {
+     "name": "Korea Travel Bible — Open Today (109 places, daily check)",
+     "url": "https://koreatravelbible.com/open-today/",
+     "ref": "Daily check, 105/109 confirmed, 1 Jan 2027; weekly closing-day rules show no Saturday closure for 2 Jan 2027",
+     "checkedAt": "2027-01-02T00:30:00+09:00"
+    }
+   ],
+   "title": {
+    "en": "Today, 2 Jan: none of the 109 places closes — every one of the 109 is open (105/109 confirmed on 1 Jan)",
+    "ja": "本日1/2：109か所に休業なし — すべて営業（1月1日は105/109確認）",
+    "tw": "今日1/2：109處無休館 — 全部營業（1月1日確認105/109）",
+    "cn": "今日1/2：109处无休馆 — 全部营业（1月1日确认105/109）",
+    "es": "Hoy, 2 ene: no cierra ninguno de los 109 — todos abiertos (105/109 confirmados el 1 ene)"
+   },
+   "summary": {
+    "en": "On Saturday 2 January 2027 none of the checked 109 places closes on its regular day off — every one of the 109 is open. The daily check confirmed 105 of 109 on 1 January (93 open, 6 open with a notice, 6 closed for New Year's Day); the four street-level anchors are checked weekly. Saturday hours include the National Museum of Korea 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing 09:00–17:30 and Gyeongbokgung 09:00–17:00; the N Seoul Tower observatory is closed 1 January–31 March (cable car 06:00–23:00). Sunday 3 January closes six places (#1·10·39·49·53·102).",
+    "ja": "2027年1月2日（土）、確認済み109か所のうち定期休業で閉まる場所はなく、109か所すべてが営業しています。1月1日の毎日確認は105/109（営業93、お知らせ付き6、元日の休業6）で、4か所は毎週確認です。土曜日の時間は国立中央博物館09:30–21:00、MMCAソウル10:00–21:00、宗廟一般観覧09:00–17:30、景福宮09:00–17:00。Nソウルタワー展望台は1月1日〜3月31日休館（ケーブルカー06:00–23:00）。1月3日（日）は6か所（#1·10·39·49·53·102）が休みです。",
+    "tw": "2027年1月2日（六），已核對的109處沒有定期休館的店，109處全部營業。1月1日的每日核對為105/109（營業93、有公告6、元旦休館6），4處街邊點位每週核對。週六時間包括國立中央博物館09:30–21:00、MMCA首爾10:00–21:00、宗廟一般參觀09:00–17:30、景福宮09:00–17:00；N首爾塔觀景台1月1日至3月31日休館（纜車06:00–23:00）。1月3日（日）有六處（#1·10·39·49·53·102）休息。",
+    "cn": "2027年1月2日（周六），已核对的109处没有定期休馆的店，109处全部营业。1月1日的每日核对为105/109（营业93、有公告6、元旦休馆6），4处街边点位每周核对。周六时间包括国立中央博物馆09:30–21:00、MMCA首尔10:00–21:00、宗庙一般参观09:00–17:30、景福宫09:00–17:00；N首尔塔观景台1月1日至3月31日休馆（缆车06:00–23:00）。1月3日（周日）有六处（#1·10·39·49·53·102）休息。",
+    "es": "El sábado 2 de enero de 2027 ninguno de los 109 lugares comprobados cierra por su día libre habitual: los 109 están abiertos. La comprobación diaria confirmó 105 de 109 el 1 de enero (93 abiertos, 6 abiertos con aviso, 6 cerrados por Año Nuevo); los cuatro puntos de calle se comprueban cada semana. El horario del sábado incluye Museo Nacional de Corea 09:30–21:00, MMCA Seúl 10:00–21:00, visita general de Jongmyo 09:00–17:30 y Gyeongbokgung 09:00–17:00; el observatorio de N Seoul Tower está cerrado del 1 de enero al 31 de marzo (teleférico 06:00–23:00). El domingo 3 de enero cierran seis lugares (#1·10·39·49·53·102)."
+   },
+   "glance": {
+    "en": "Today: no closures; 109 of 109 open (105/109 checked 1 Jan)",
+    "ja": "本日：休業なし・109か所すべて営業（1日は105/109確認）",
+    "tw": "今日：無休館·109處全部營業（1日確認105/109）",
+    "cn": "今日：无休馆·109处全部营业（1日确认105/109）",
+    "es": "Hoy: sin cierres; los 109 abiertos (105/109 el 1 ene)"
+   },
+   "speak": {
+    "en": "No place closes today, Saturday the second of January. All one hundred nine are open.",
+    "ja": "今日、1月2日土曜日は休みの場所はありません。109か所すべて営業しています。",
+    "tw": "今天一月二日星期六沒有店家休息。一百零九處全部營業。",
+    "cn": "今天一月二日周六没有店家休息。一百零九处全部营业。",
+    "es": "Hoy, sábado dos de enero, no cierra ningún lugar. Los ciento nueve están abiertos."
+   }
+  },
+  "jeju-airport-2027-01-02": {
+   "axis": "transport",
+   "flashId": "2027-01-02-jeju-airport-0030",
+   "kind": "change",
+   "asOf": "2027-01-02T00:30:00+09:00",
+   "verification": "confirmed",
+   "verificationNote": null,
+   "sources": [
+    {
+     "name": "Korea Airports Corporation — Jeju Airport",
+     "url": "https://www.airport.co.kr/jeju/",
+     "ref": "Flight board for 2 Jan 2027, read 00:30 KST (212 domestic departures, 211 domestic arrivals, 35 international departures, 35 international arrivals; 1 pre-cancelled BX8686, none delayed; codeshares counted once)",
+     "checkedAt": "2027-01-02T00:30:00+09:00"
+    },
+    {
+     "name": "Aviation Meteorological Office (AMO)",
+     "url": "https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC",
+     "ref": "METAR RKPC 011500Z (00:00 KST); AMO 00:00 observation; 3 airport advisories in effect for Jeju to 20:00 on 2 Jan (wind shear takeoff·landing direction, strong wind); none at Incheon·Gimhae",
+     "checkedAt": "2027-01-02T00:30:00+09:00"
+    }
+   ],
+   "title": {
+    "en": "Jeju Airport: 1 flight pre-cancelled, none delayed; 00:00 rain-snow; AMO advisories to 2 Jan 20:00",
+    "ja": "済州空港：事前欠航1便・遅延なし、00:00雨雪・空港特報2日20:00まで",
+    "tw": "濟州機場：事前取消1班·無延誤，00:00雨夾雪·機場特報至2日20:00",
+    "cn": "济州机场：事前取消1班·无延误，00:00雨夹雪·机场特报至2日20:00",
+    "es": "Aeropuerto de Jeju: 1 vuelo precancelado, sin retrasos; avisos AMO hasta 20:00 del 2 ene"
+   },
+   "summary": {
+    "en": "Jeju Airport at 00:00 KST (METAR RKPC 011500Z): light rain-snow showers, 4 °C, wind 300° 17 kt gust 29 kt (varying 270°–340°), visibility 9,999 m, FEW 2,000 ft·BKN 3,000 ft, wind shear all runways. AMO 00:00 observation: sleet, 4.3 °C, west-north-west 17 kt, ceiling 2,000 ft. Three AMO airport advisories remain in effect for Jeju to 20:00 on 2 January — wind shear (takeoff direction) and (landing direction) from 22:02 on 31 December, strong wind from 21:00 on 31 December; none at Incheon or Gimhae. The KAC board for 2 January, read 00:30 KST, lists 212 domestic departures and 211 domestic arrivals plus 35 international departures and 35 arrivals: one flight pre-cancelled (Air Busan BX8686, 08:50 to Gimhae) and none delayed. Incheon at 00:00: 020° 8 kt, 9,999 m, BKN 2,500 ft·BKN 6,000 ft, −7 °C. Gimhae at 00:00: 080° 1 kt, CAVOK, −5 °C.",
+    "ja": "済州空港00:00 KST（METAR RKPC 011500Z）：弱い雨と雪、4℃、風300°17kt（瞬間29kt、270°〜340°）、視程9,999m、雲FEW 2,000ft·BKN 3,000ft、全滑走路ウインドシアー。航空気象庁00:00観測：みぞれ、4.3℃、西北西17kt、雲底2,000ft。航空気象庁の空港特報は済州に3件、2日20:00まで発効中（ウインドシアー離陸方向・着陸方向は12月31日22:02から、強風は12月31日21:00から）。仁川・金海は発効なし。韓国空港公社の2日ボード（00:30 KST読み取り）は国内出発212便・国内到着211便、国際出発35便・国際到着35便で、事前欠航1便（エア釜山 BX8686、08:50 金海行き）、遅延なし。仁川00:00：020°8kt、視程9,999m、BKN 2,500ft·BKN 6,000ft、−7℃。金海00:00：080°1kt、CAVOK、−5℃。",
+    "tw": "濟州機場00:00 KST（METAR RKPC 011500Z）：微弱雨夾雪、4°C、風300°17kt（陣風29kt、270°〜340°）、能見度9,999m、雲FEW 2,000ft·BKN 3,000ft、全跑道風切。航空氣象廳00:00觀測：雨夾雪、4.3°C、西北西17kt、雲底2,000ft。航空氣象廳機場特報在濟州3件生效中，至2日20:00（風切起飛方向·降落方向自12月31日22:02起，強風自12月31日21:00起）。仁川·金海無特報。韓國機場公社2日看板（00:30 KST讀取）為國內出發212班·國內到達211班，國際出發35班·國際到達35班，事前取消1班（釜山航空BX8686，08:50往金海）、無延誤。仁川00:00：020°8kt、能見度9,999m、BKN 2,500ft·BKN 6,000ft、−7°C。金海00:00：080°1kt、CAVOK、−5°C。",
+    "cn": "济州机场00:00 KST（METAR RKPC 011500Z）：微弱雨夹雪、4°C、风300°17kt（阵风29kt、270°〜340°）、能见度9,999m、云FEW 2,000ft·BKN 3,000ft、全跑道风切。航空气象厅00:00观测：雨夹雪、4.3°C、西北西17kt、云底2,000ft。航空气象厅机场特报在济州3件生效中，至2日20:00（风切起飞方向·降落方向自12月31日22:02起，强风自12月31日21:00起）。仁川·金海无特报。韩国机场公社2日看板（00:30 KST读取）为国内出发212班·国内到达211班，国际出发35班·国际到达35班，事前取消1班（釜山航空BX8686，08:50往金海）、无延误。仁川00:00：020°8kt、能见度9,999m、BKN 2,500ft·BKN 6,000ft、−7°C。金海00:00：080°1kt、CAVOK、−5°C。",
+    "es": "Aeropuerto de Jeju a las 00:00 KST (METAR RKPC 011500Z): lluvia y nieve débil, 4 °C, viento 300° 17 kt racha 29 kt (variable 270°–340°), visibilidad 9.999 m, FEW 2.000 ft·BKN 3.000 ft, cizalladura en todas las pistas. Observación de la AMO 00:00: aguanieve, 4,3 °C, oeste-noroeste 17 kt, techo 2.000 ft. Tres avisos aeronáuticos de la AMO siguen en vigor en Jeju hasta las 20:00 del 2 de enero — cizalladura (dirección de despegue) y (dirección de aterrizaje) desde las 22:02 del 31 de diciembre, viento fuerte desde las 21:00 del 31 de diciembre; ninguno en Incheon ni Gimhae. El panel de la KAC para el 2 de enero, leído a las 00:30 KST, lista 212 salidas y 211 llegadas nacionales más 35 salidas y 35 llegadas internacionales: un vuelo precancelado (Air Busan BX8686, 08:50 a Gimhae) y ninguno retrasado. Incheon a las 00:00: 020° 8 kt, 9.999 m, BKN 2.500 ft·BKN 6.000 ft, −7 °C. Gimhae a las 00:00: 080° 1 kt, CAVOK, −5 °C."
+   },
+   "glance": {
+    "en": "Jeju: 1 pre-cancelled, no delays; wind shear all runways",
+    "ja": "済州：事前欠航1便・遅延なし、全滑走路ウインドシアー",
+    "tw": "濟州：事前取消1班·無延誤，全跑道風切",
+    "cn": "济州：事前取消1班·无延误，全跑道风切",
+    "es": "Jeju: 1 vuelo precancelado, sin retrasos; cizalladura"
+   },
+   "speak": {
+    "en": "Jeju Airport has one flight pre-cancelled for today and no delays. Wind shear is reported on all runways.",
+    "ja": "済州空港は本日、事前欠航が1便、遅延はありません。全滑走路でウインドシアーが観測されています。",
+    "tw": "濟州機場今天有一班事前取消，沒有延誤。全跑道都有風切。",
+    "cn": "济州机场今天有一班事前取消，没有延误。全跑道都有风切。",
+    "es": "El aeropuerto de Jeju tiene hoy un vuelo precancelado y ningún retraso. Hay cizalladura en todas las pistas."
+   }
   }
  }
 }

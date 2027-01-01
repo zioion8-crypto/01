@@ -14,7 +14,7 @@ BASE = "https://koreatravelbible.com"
 CNBASE = "https://cn.koreatravelbible.com"
 
 LANGS = {
- "en": dict(html_lang="en", path="/tools/map-bridge/", home="/en/",
+ "en": dict(html_lang="en", path="/tools/map-bridge/", home="/",
    official="Korea Google Maps → Naver Map Transfer",
    title="Korea Google Maps → Naver Map Transfer (Free CSV)",
    desc="Move Google Maps saved places to Naver Map in bulk: drop a Takeout CSV and get Naver, Kakao, Amap and Baidu buttons. Free, no login.",

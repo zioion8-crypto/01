@@ -174,7 +174,7 @@ PAGES = [
                 'announcement: immigration.go.kr and e-arrivalcard.go.kr are the final word. No ads on '
                 'this page; Google Analytics 4 counts visits anonymously, and what you type in the '
                 'calendar box never leaves your phone.',
-        'nav': [('/en/', 'The Korea travel guide'), ('/tools/', 'All free tools'),
+        'nav': [('/', 'The Korea travel guide'), ('/tools/', 'All free tools'),
                 ('/free/', 'Free 109-place map'), ('/hub/nearby/?lang=en', 'Nearby: 109 places')],
         'tools_link': ('/tools/arrival-checklist/?lang=en', 'The interactive arrival checklist ↗'),
     },

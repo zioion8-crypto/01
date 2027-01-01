@@ -147,11 +147,11 @@ AREAS = {
 
 # Tax-refund guide: only pages that exist. ES has no Spanish guide -> the EN hub section.
 TAX_LINK = {
-    "en": ("/en/#refund", "The full tax-refund table and the brackets →"),
+    "en": ("/#refund", "The full tax-refund table and the brackets →"),
     "ja": ("/ja/tax-refund-korea-2026/", "税還付の表と区分はこちら →"),
     "tw": ("/tw/tax-refund-emart-oliveyoung-2026/", "完整退稅表與級距 →"),
     "cn": ("/cn/seoul-tax-refund-myeongdong-seongsu-2026/", "完整退税表与级距 →"),
-    "es": ("/en/#refund", "La tabla completa de devoluciones (en inglés) →"),
+    "es": ("/#refund", "La tabla completa de devoluciones (en inglés) →"),
 }
 
 # The house banner (109 places, free) — same wording the site ships per language.

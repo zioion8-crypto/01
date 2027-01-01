@@ -38,6 +38,29 @@
  },
  "items": [
   {
+   "id": "2027-01-01-en-guide-merged-into-home",
+   "date": "2027-01-01",
+   "time": "21:40 KST",
+   "type": "change",
+   "text": {
+    "en": "The English guide that lived at /en/ is now the home page: https://koreatravelbible.com/ carries the guide's sections and its FAQ guide (#ktb-faq-guide), and /en/ now redirects there and tells search engines to index the home page instead (noindex, canonical to /). The sitemap lists 464 URLs after the change, and links that pointed to /en/ now go to the home page.",
+    "ja": "英語ガイドの /en/ は本サイトのトップページに統合されました。https://koreatravelbible.com/ がガイドの各セクションとFAQガイド（#ktb-faq-guide）をそのまま載せ、/en/ はそこへ転送し、検索エンジンにはトップページをインデックスするよう伝えます（noindex、canonicalは /）。変更後のサイトマップは464 URLで、/en/ を指していたリンクはトップページへ向けました。",
+    "tw": "原位於 /en/ 的英文指南已整合進首頁：https://koreatravelbible.com/ 直接收錄指南各節與FAQ指南（#ktb-faq-guide），/en/ 改為轉址至首頁，並告訴搜尋引擎改收錄首頁（noindex、canonical 指向 /）。變更後網站地圖為 464 個網址，原本指向 /en/ 的連結已改指首頁。",
+    "cn": "原位于 /en/ 的英文指南已整合进首页：https://koreatravelbible.com/ 直接收录指南各节与FAQ指南（#ktb-faq-guide），/en/ 改为跳转至首页，并告诉搜索引擎改收录首页（noindex、canonical 指向 /）。变更后网站地图为 464 个网址，原本指向 /en/ 的链接已改指首页。",
+    "es": "La guía en inglés que estaba en /en/ ahora es la página de inicio: https://koreatravelbible.com/ reúne sus secciones y su guía de preguntas frecuentes (#ktb-faq-guide), y /en/ redirige allí e indica a los buscadores que indexen la página de inicio (noindex, canonical a /). Tras el cambio el mapa del sitio tiene 464 URL y los enlaces que apuntaban a /en/ llevan ahora a la página de inicio."
+   },
+   "source": {
+    "label": {
+     "en": "Korea Travel Bible — English guide (home page)",
+     "ja": "Korea Travel Bible — 英語ガイド（トップページ）",
+     "tw": "Korea Travel Bible — 英文指南（首頁）",
+     "cn": "Korea Travel Bible — 英文指南（首页）",
+     "es": "Korea Travel Bible — guía en inglés (página de inicio)"
+    },
+    "url": "https://koreatravelbible.com/"
+   }
+  },
+  {
    "id": "2027-01-01-eac-maintenance-extended-25-jan",
    "date": "2027-01-01",
    "time": "06:20 KST",
