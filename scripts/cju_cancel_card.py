@@ -47,6 +47,13 @@ HELP_ABS = {
     "es": "https://koreatravelbible.com/es/help/",
 }
 
+# 1-card group-chat share (2027-01-01): the four non-cn editions load the
+# canvas card module, which mounts its button right under this box. The cn.
+# edition stays script-free: it links the pre-rendered static PNG instead.
+SHARE_SCRIPT = '<script src="/assets/ktb-onecard-share.js?v=20270101a" defer></script>'
+SHARE_PNG_CN = "https://cn.koreatravelbible.com/assets/share-cards/cju-jeju-cn.png"
+SHARE_LABEL_CN = "保存一图版 · 发给同行朋友"
+
 CSS = """
 .cju3{margin:0 0 14px;padding:13px 14px 12px;border:1.5px solid #f3c9b3;border-left:6px solid #d9481f;
   border-radius:16px;background:#fff7f1;color:#3a2b22;box-shadow:0 2px 10px rgba(120,60,30,.08);
@@ -69,6 +76,15 @@ CSS = """
   background:#fff;border:1px solid #cfe3d6;color:#14563a;font-size:12.4px;font-weight:800;
   line-height:1.35;text-decoration:none}
 .cju3 .cju3-a:hover{text-decoration:underline}
+.cju3-sh{margin:-4px 0 14px;padding:0}
+.cju3-sha{display:inline-flex;align-items:center;gap:7px;max-width:100%;padding:9px 15px;border-radius:16px;
+  border:1.5px solid #f0a984;background:#fff;color:#b3401a;font-size:13.4px;font-weight:800;
+  line-height:1.4;text-decoration:none}
+.cju3-sha:hover{background:#fff3ea}
+@media (prefers-color-scheme:dark){
+  .cju3-sha{background:#2a211c;border-color:#8a5a3d;color:#ffb893}
+  .cju3-sha:hover{background:#352922}
+}
 @media (max-width:400px){
   .cju3{padding:12px 12px 11px}
   .cju3 .cju3-h{font-size:15.4px}
@@ -203,9 +219,15 @@ def render(lang, help_href, kac_url=KAC_URL):
             '<li><span class="cju3-n" aria-hidden="true">%d</span>'
             '<div class="cju3-b"><span class="cju3-t">%s</span>'
             '<p class="cju3-x">%s</p>%s</div></li>' % (i, _e(t), _e(x), anchor))
+    if lang == "cn":
+        tail = ('<p class="cju3-sh"><a class="cju3-sha" href="%s" download="cju-jeju-cn.png">'
+                '<span aria-hidden="true">\U0001F5BC\uFE0F</span> %s</a></p>'
+                % (_e(SHARE_PNG_CN), _e(SHARE_LABEL_CN)))
+    else:
+        tail = SHARE_SCRIPT
     return (
         '<section class="cju3" id="cju-cancel-3step" aria-labelledby="cju3-h">'
         '<span class="cju3-k">%s</span>'
         '<h2 class="cju3-h" id="cju3-h">%s</h2>'
         '<ol class="cju3-steps">%s</ol>'
-        '</section>' % (_e(c["kicker"]), _e(c["h"]), "".join(items)))
+        '</section>%s' % (_e(c["kicker"]), _e(c["h"]), "".join(items), tail))

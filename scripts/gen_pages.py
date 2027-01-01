@@ -1310,6 +1310,8 @@ CNY = {
         bar_kr="<b>韩国连休</b> 2/6–9（4天）",
         bar_back="<b>2/10–13 韩国恢复平日</b>",
         bar_shut="景福宫·宗庙 2/10休馆",
+        card_png=("https://cn.koreatravelbible.com/assets/share-cards/cny-2027-seoul-cn.png", "cny-2027-seoul-cn.png"),
+        card_label="保存一图版 · 发给同行朋友",
         week_h="春节连休结束：2/10–13 韩国恢复平日",
         week_p="中国春节假期一直到2月13日（周六），韩国春节连休（2月6日–9日）在2月9日就结束了。2月10日（周三）起，韩国回到平日节奏：百货商店、大型超市、银行、政府机关和大部分店铺按平日时间营业。各门店的休假安排不同，出发前请再看一眼门店公告。",
         week_dept="<b>百货商店・免税店・银行</b>：2/10（周三）起恢复正常营业；个别门店的休业日与营业时间不同，请以门店公告为准。",
@@ -1351,6 +1353,8 @@ CNY = {
         bar_kr="<b>韓國連休</b> 2/6–9（4天）",
         bar_back="<b>2/10–13 韓國恢復平日</b>",
         bar_shut="景福宮·宗廟 2/10休館",
+        card_png=("https://koreatravelbible.com/assets/share-cards/cny-2027-seoul-tw.png", "cny-2027-seoul-tw.png"),
+        card_label="儲存一圖版 · 傳給同行朋友",
         week_h="春節連休結束：2/10–13 韓國恢復平日",
         week_p="中國春節假期一直到2月13日（週六），韓國春節連休（2月6日–9日）在2月9日就結束了。2月10日（週三）起，韓國回到平日節奏：百貨公司、大型超市、銀行、政府機關和大部分店家按平日時間營業。各店家的休假安排不同，出發前請再看一眼店家公告。",
         week_dept="<b>百貨公司・免稅店・銀行</b>：2/10（週三）起恢復正常營業；個別店家的休館日與營業時間不同，請以店家公告為準。",
@@ -1399,7 +1403,14 @@ CNY_CSS = (
     ".ktb-cny-week li b{color:var(--ds-ink)}"
     ".ktb-cny-week a{font-weight:700}"
     ".ktb-cny-week .cny-src{margin:8px 0 0;font-size:11.5px;line-height:1.5;color:var(--ds-ink-2)}"
+    ".ktb-cny-cardp{margin:8px 0 0}"
+    ".ktb-cny-card{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:8px 13px;"
+    "border:1px solid #ffd9c9;border-radius:16px;background:#fff8f4;font-size:12.5px;font-weight:800;"
+    "line-height:1.35;color:#b3401a;text-decoration:none}"
+    ".ktb-cny-card:hover{background:#fff1e8}"
     "@media(prefers-color-scheme:dark){"
+    ".ktb-cny-card{background:#221c18;border-color:#3c2f27;color:#f0b69e}"
+    ".ktb-cny-card:hover{background:#2e2520}"
     ".ktb-cny-bar{background:#221c18;border-color:#3c2f27;color:#f1e6de}"
     ".ktb-cny-bar .cny-i--shut,.ktb-cny-bar .cny-i--shut b{color:#f0b69e}"
     ".ktb-cny-week{background:#221c18;border-color:#3c2f27}"
@@ -1418,8 +1429,15 @@ def cny_bar(lang, city):
              '<span class="cny-i">%s</span>' % y["bar_back"]]
     if city == "Seoul":
         items.append('<span class="cny-i cny-i--shut">%s</span>' % y["bar_shut"])
-    return ('<div class="ktb-cny-bar" role="note" aria-label="%s">%s</div>'
-            % (E(y["bar_aria"]), "".join(items)))
+    bar = ('<div class="ktb-cny-bar" role="note" aria-label="%s">%s</div>'
+           % (E(y["bar_aria"]), "".join(items)))
+    if city == "Seoul" and y.get("card_png"):
+        # 2027-01-01: the 1-card PNG for group chats (static image, script-free).
+        href, fname = y["card_png"]
+        bar += ('<p class="ktb-cny-cardp"><a class="ktb-cny-card" href="%s" download="%s">'
+                '<span aria-hidden="true">\U0001F5BC\uFE0F</span> %s</a></p>'
+                % (E(href), E(fname), E(y["card_label"])))
+    return bar
 
 
 def cny_week_block(lang, city):
