@@ -323,6 +323,140 @@ li{margin:4px 0}
     <p data-i18n="f3a">No. The K-ETA is an entry approval decided before you fly; the e-Arrival Card is the arrival form you hand in when you land, and it can be submitted online or on paper. The online version is free, opens no earlier than 3 days before arrival, and is not needed by travellers holding a valid K-ETA or by registered residents.</p>
   </details>
 
+<!-- 下次再來韓國卡（Creatrip teardown pilot, 2027-01-01）— 只在這一台手機的瀏覽器
+     （localStorage）儲存：不上傳、不用註冊、不收個資。.ics 提醒由瀏覽器即時產生。 -->
+<style>
+#ntcCard{max-width:100%;background:#fff;border:1.5px solid #cfe3d6;border-radius:16px;padding:14px 14px 12px;margin:26px 0 10px;color:#2b2620;line-height:1.55;overflow-wrap:anywhere}
+#ntcCard *{box-sizing:border-box}
+#ntcCard .ntc-k{margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.04em;color:#14563a}
+#ntcCard h2{margin:0 0 6px;font-size:19px;line-height:1.3;color:#2b2620}
+#ntcCard .ntc-lead{margin:0 0 10px;font-size:14px;color:#5c5348}
+#ntcCard .ntc-cap{margin:10px 0 6px;font-size:12.5px;font-weight:700;color:#2b2620}
+#ntcCard .ntc-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+#ntcCard .ntc-tags button{appearance:none;-webkit-appearance:none;border:1.5px solid #b9d3c2;background:#f3f8f4;color:#14563a;font-size:13px;font-weight:700;border-radius:999px;padding:7px 11px;line-height:1.25;cursor:pointer;font-family:inherit}
+#ntcCard .ntc-tags button:active{background:#dcebe2}
+#ntcCard .ntc-row{display:flex;gap:6px;margin:0 0 4px}
+#ntcCard #ntcInput{flex:1 1 auto;min-width:0;font-size:14px;font-family:inherit;padding:9px 10px;border:1.5px solid #d8cdbb;border-radius:10px;background:#fff;color:#2b2620}
+#ntcCard #ntcAdd{flex:0 0 auto;appearance:none;-webkit-appearance:none;border:0;background:#14563a;color:#fff;font-size:14px;font-weight:800;padding:9px 14px;border-radius:10px;cursor:pointer;font-family:inherit}
+#ntcCard .ntc-msg{min-height:18px;margin:2px 0 4px;font-size:12.5px;font-weight:700;color:#14563a}
+#ntcCard .ntc-empty{margin:4px 0 8px;font-size:13px;color:#5c5348}
+#ntcCard .ntc-list{list-style:none;margin:4px 0 8px;padding:0;display:flex;flex-direction:column;gap:6px}
+#ntcCard .ntc-list li{display:flex;align-items:center;gap:8px;background:#f8f4ec;border:1px solid #e6dccb;border-radius:10px;padding:8px 10px;font-size:14px;color:#2b2620}
+#ntcCard .ntc-list li span{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+#ntcCard .ntc-list li button{flex:0 0 auto;appearance:none;-webkit-appearance:none;border:1px solid #d8b6a6;background:#fff;color:#a23b1e;font-size:12px;font-weight:700;border-radius:8px;padding:5px 8px;cursor:pointer;font-family:inherit}
+#ntcCard .ntc-actions{display:flex;flex-direction:column;gap:8px;margin:6px 0 6px}
+#ntcCard #ntcIcs{appearance:none;-webkit-appearance:none;width:100%;border:0;background:#14563a;color:#fff;font-size:15px;font-weight:800;border-radius:12px;padding:12px 12px;cursor:pointer;font-family:inherit;line-height:1.3}
+#ntcCard .ntc-link{display:block;text-align:center;font-size:13.5px;font-weight:700;color:#14563a;text-decoration:underline;text-underline-offset:2px;padding:4px 0}
+#ntcCard .ntc-note{margin:4px 0 0;font-size:11.5px;color:#5c5348}
+@media(max-width:360px){#ntcCard{padding:12px 11px 10px}#ntcCard h2{font-size:17.5px}}
+</style>
+<section id="ntcCard" aria-labelledby="ntcTitle">
+  <p class="ntc-k">下次再來韓國卡</p>
+  <h2 id="ntcTitle">這次沒玩到的，10 個月後再提醒你</h2>
+  <p class="ntc-lead">把這次沒吃、沒去、沒買的記在這裡。只存在這台手機的瀏覽器（localStorage），不上傳、不用註冊、不收個資。</p>
+  <p class="ntc-cap">點一個加入，或自己寫一句（最多 30 字）</p>
+  <div class="ntc-tags" id="ntcTags" role="group" aria-label="快速加入">
+    <button type="button" data-t="沒去成的咖啡廳">沒去成的咖啡廳</button>
+    <button type="button" data-t="想吃的餐廳">想吃的餐廳</button>
+    <button type="button" data-t="想去的海邊">想去的海邊</button>
+    <button type="button" data-t="想爬的山">想爬的山</button>
+    <button type="button" data-t="想看的夜景">想看的夜景</button>
+    <button type="button" data-t="想逛的市場">想逛的市場</button>
+    <button type="button" data-t="想去的宮殿">想去的宮殿</button>
+    <button type="button" data-t="想買的化妝品">想買的化妝品</button>
+    <button type="button" data-t="想泡的汗蒸幕">想泡的汗蒸幕</button>
+    <button type="button" data-t="想吃的路邊攤">想吃的路邊攤</button>
+  </div>
+  <div class="ntc-row">
+    <input id="ntcInput" type="text" maxlength="30" autocomplete="off" enterkeyhint="done" placeholder="例：聖水洞那家麵包店" aria-label="自己寫一句">
+    <button type="button" id="ntcAdd">加入</button>
+  </div>
+  <p class="ntc-msg" id="ntcMsg" role="status" aria-live="polite"></p>
+  <p class="ntc-empty" id="ntcEmpty">清單還是空的 — 點上面的標籤，或自己寫一句。</p>
+  <ul class="ntc-list" id="ntcList" aria-label="下次再來清單"></ul>
+  <div class="ntc-actions">
+    <button type="button" id="ntcIcs">下載 10 個月後的提醒（.ics）</button>
+    <a class="ntc-link" href="/tw/open-today/">先看今天哪些景點有開 →</a>
+  </div>
+  <p class="ntc-note">日曆提醒：下載日起 10 個月後的上午 9:00，內容是「規劃下一趟韓國旅行 — 出發前看今天哪些景點有開：koreatravelbible.com/tw/open-today/」。.ics 檔只在你的瀏覽器產生。</p>
+</section>
+<script>
+(function(){
+"use strict";
+var KEY="ktb_tw_next_trip_v1",MAX=20;
+var list=[],memOnly=false;
+var elList=document.getElementById("ntcList"),elEmpty=document.getElementById("ntcEmpty"),
+    elMsg=document.getElementById("ntcMsg"),elIn=document.getElementById("ntcInput");
+if(!elList||!elIn)return;
+function load(){try{var r=localStorage.getItem(KEY);var a=r?JSON.parse(r):[];return (a&&a.length)?a:[]}catch(e){memOnly=true;return[]}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(list))}catch(e){memOnly=true}}
+function say(t){if(elMsg)elMsg.textContent=t||""}
+function pad2(n){return (n<10?"0":"")+n}
+function escIcs(s){return String(s).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n")}
+function render(){
+  elList.innerHTML="";
+  for(var i=0;i<list.length;i++){
+    var li=document.createElement("li"),sp=document.createElement("span"),b=document.createElement("button");
+    sp.textContent=list[i];b.type="button";b.textContent="刪除";
+    b.setAttribute("aria-label","刪除 "+list[i]);
+    (function(idx){b.addEventListener("click",function(){list.splice(idx,1);save();render();say("已刪除");});})(i);
+    li.appendChild(sp);li.appendChild(b);elList.appendChild(li);
+  }
+  if(elEmpty)elEmpty.hidden=list.length>0;
+}
+function add(t){
+  t=String(t||"").replace(/\s+/g," ").trim();
+  if(!t){say("先寫一句或點上面的標籤");return}
+  if(t.length>30)t=t.slice(0,30);
+  if(list.indexOf(t)>=0){say("清單裡已經有了");return}
+  if(list.length>=MAX){say("最多 "+MAX+" 項 — 先刪掉一項");return}
+  list.push(t);save();render();say("已加入："+t);
+}
+list=load();render();
+if(memOnly)say("此瀏覽器不允許本機儲存 — 清單只能暫存，重新整理後會清空");
+var tg=document.getElementById("ntcTags");
+if(tg)tg.addEventListener("click",function(ev){var b=ev.target.closest?ev.target.closest("button"):null;if(b&&b.getAttribute("data-t"))add(b.getAttribute("data-t"));});
+var addBtn=document.getElementById("ntcAdd");
+if(addBtn)addBtn.addEventListener("click",function(){add(elIn.value);elIn.value="";});
+elIn.addEventListener("keydown",function(ev){if(ev.key==="Enter"){ev.preventDefault();add(elIn.value);elIn.value="";}});
+function nextDate(){
+  var n=new Date();
+  var t=new Date(n.getFullYear(),n.getMonth()+10,n.getDate());
+  return {y:t.getFullYear(),m:t.getMonth()+1,d:t.getDate()};
+}
+function utcStamp(n){
+  return n.getUTCFullYear()+pad2(n.getUTCMonth()+1)+pad2(n.getUTCDate())+"T"+pad2(n.getUTCHours())+pad2(n.getUTCMinutes())+pad2(n.getUTCSeconds())+"Z";
+}
+var icsBtn=document.getElementById("ntcIcs");
+if(icsBtn)icsBtn.addEventListener("click",function(){
+  var t=nextDate(),ds=""+t.y+pad2(t.m)+pad2(t.d);
+  var title="下次再來韓國：規劃下一趟旅行";
+  var url="https://koreatravelbible.com/tw/open-today/";
+  var desc="規劃下一趟韓國旅行 — 出發前看今天哪些景點有開："+url;
+  if(list.length){desc+="\n\n這次記下的清單：\n"+list.map(function(x){return "・"+x}).join("\n");}
+  var lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Korea Travel Bible//next korea trip//ZH-TW",
+    "CALSCALE:GREGORIAN","METHOD:PUBLISH","X-WR-CALNAME:下次再來韓國",
+    "BEGIN:VEVENT",
+    "UID:ktb-next-korea-"+ds+"@koreatravelbible.com",
+    "DTSTAMP:"+utcStamp(new Date()),
+    "DTSTART:"+ds+"T090000","DTEND:"+ds+"T093000",
+    "SUMMARY:"+escIcs(title),"DESCRIPTION:"+escIcs(desc),"URL:"+escIcs(url),
+    "TRANSP:TRANSPARENT",
+    "BEGIN:VALARM","TRIGGER:PT0S","ACTION:DISPLAY","DESCRIPTION:"+escIcs(title),"END:VALARM",
+    "END:VEVENT","END:VCALENDAR",""];
+  var txt=lines.join("\r\n");
+  try{
+    var blob=new Blob([txt],{type:"text/calendar;charset=utf-8"});
+    var a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);a.download="ktb-next-korea-"+ds+".ics";a.rel="noopener";
+    document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href);if(a.parentNode)a.parentNode.removeChild(a);},4000);
+    say("已下載提醒（"+t.y+"-"+pad2(t.m)+"-"+pad2(t.d)+" 上午 9:00）— 用日曆 App 打開即可加入");
+    if(window.gtag){try{gtag("event","next_trip_ics",{item_id:"tw-next-korea-card",items_count:list.length});}catch(e){}}
+  }catch(e){say("這個瀏覽器不支援下載 — 請用 Chrome 或 Safari 再試一次");}
+});
+})();
+</script>
   <footer>
     <div class="links">
       <a href="/tools/" data-i18n="allTools">All free tools</a>

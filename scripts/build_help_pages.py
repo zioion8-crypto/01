@@ -225,6 +225,10 @@ L["ja"] = dict(
     lost_p="112（警察）へ電話、または最寄りの交番（파출소）へ。遺失物は LOST112（+82-2-182、lost112.go.kr）。銀行のカードはアプリで停止し、パスポートは警察に紛失届を出して大使館・領事館に緊急渡航文書を相談してください。",
     cost_h="費用と保険の書類",
     cost_p="短期旅行者は韓国の国民健康保険の対象外です。病院では一般（非給付）料金になり、窓口で支払います。旅行保険の請求用に、明細付きの領収書（진료비 영수증）と診断書または所見書（진단서 / 소견서）をもらってください。救急外来も無料ではありません。",
+    guide_h="韓国のあかすり（セシン）の入り方",
+    guide_p="銭湯・サウナで垢すりを頼むときの流れと注意、指さし韓国語。",
+    guide_link_text="セシンガイドを見る →",
+    guide_url="/ja/guide/seshin/",
     foot_disc="一般的な旅行情報であり、診断・治療・処方ではありません。公式の政府情報でもありません。営業日や対応言語は変わることがあるので、行く前に電話で確認してください。このページと施設の案内が違う場合は施設の案内が正しいです。",
     foot_links=["今日のアラート", "変更履歴", "今日の営業"],
     other_lang="他の言語",
@@ -290,6 +294,10 @@ L["tw"] = dict(
     lost_p="打112（警察）或到最近的派出所（파출소）。遺失物：LOST112，+82-2-182，lost112.go.kr。先在銀行App停卡，護照遺失請向警方報案並聯繫駐韓代表處申請緊急旅行文件。",
     cost_h="費用與保險文件",
     cost_p="短期旅客不適用韓國國民健康保險：醫院以一般（非給付）費率收費，在櫃檯付款。請索取明細收據（진료비 영수증）與診斷書或意見書（진단서 / 소견서）以供旅遊保險理賠。急診也不是免費。",
+    guide_h="藥局怎麼用 — 症狀韓文卡・營業時間・退稅",
+    guide_p="白天想自己走進藥局買藥（不是深夜、也不是急診）：感冒、頭痛、腸胃、OK繃、水泡貼的韓文指向卡，以及 Olive Young 退稅。",
+    guide_link_text="韓國藥局使用指南 →",
+    guide_url="/tw/guide/pharmacy/",
     foot_disc="僅為一般旅遊資訊，不是醫療診斷、治療或處方，也不是政府官方資料。營業日與支援語言可能變動，出發前請電話確認。本頁與院所公告不同時，以院所為準。",
     foot_links=["今日警示", "變更紀錄", "今日營業"],
     other_lang="其他語言",
@@ -355,6 +363,10 @@ L["cn"] = dict(
     lost_p="打112（警察）或到最近的派出所（파출소）。失物：LOST112，+82-2-182，lost112.go.kr。先在银行App停卡，护照丢失请向警方报案并联系中国驻韩使领馆申请紧急旅行证件。",
     cost_h="费用与保险文件",
     cost_p="短期旅客不适用韩国国民健康保险：医院按一般（非给付）费率收费，在柜台付款。请索取明细收据（진료비 영수증）与诊断书或意见书（진단서 / 소견서）供旅行保险理赔。急诊也不免费。",
+    guide_h="药店怎么用 — 症状韩文卡、营业时间、退税",
+    guide_p="白天想自己走进药店买药（不是深夜、也不是急诊）：感冒、头痛、肠胃、创可贴、水泡贴的韩文指向卡，以及 Olive Young 退税。",
+    guide_link_text="韩国药店使用指南 →",
+    guide_url="https://cn.koreatravelbible.com/guide/pharmacy/",
     foot_disc="仅为一般旅行信息，不是医疗诊断、治疗或处方，也不是政府官方资料。营业日与支持语言可能变动，出发前请电话确认。本页与机构公告不同时，以机构为准。",
     foot_links=["今日警报", "变更记录", "今日营业"],
     other_lang="其他语言",
@@ -465,6 +477,7 @@ td a{word-break:break-all}
 .tri h3{margin:0 0 4px;font-size:15.5px;color:var(--ink)}
 .tri p{margin:0}
 .box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}
+.box.guide h3{margin:0 0 4px;font-size:15.5px;color:var(--ink)}
 footer{border-top:1px solid var(--line);margin:26px 0 0;padding:12px 0 30px;font-size:12.5px;color:var(--mut)}
 footer p{font-size:12.5px}
 nav.foot a{display:inline-block;margin:4px 10px 0 0;font-weight:700}
@@ -628,6 +641,9 @@ def build_page(lang: str) -> str:
     out.append(f'<p>{esc(d["lost_p"])}</p>')
     out.append(f'<h2 id="cost">{esc(d["cost_h"])}</h2>')
     out.append(f'<p>{esc(d["cost_p"])}</p>')
+    if d.get("guide_url"):
+        out.append(f'<div class="box guide" id="guide"><h3>{esc(d["guide_h"])}</h3>'
+                   f'<p>{esc(d["guide_p"])} <a href="{d["guide_url"]}">{esc(d["guide_link_text"])}</a></p></div>')
     out.append('<footer>')
     out.append(f'  <p>{esc(d["foot_disc"])}</p>')
     links = [f'<a href="{ALERTS_LINK[lang]}">{esc(d["foot_links"][0])}</a>',

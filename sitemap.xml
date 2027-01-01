@@ -1510,6 +1510,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/en/help/"/>
   </url>
   <url>
+    <loc>https://koreatravelbible.com/tw/guide/pharmacy/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/guide/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tw/guide/pharmacy/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/ja/guide/seshin/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/guide/seshin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/ja/guide/seshin/"/>
+  </url>
+  <url>
     <loc>https://koreatravelbible.com/wire/</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>

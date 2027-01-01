@@ -432,6 +432,8 @@ const CN_PAGES = [
   { path: '/alerts/', lastmod: '2026-12-11', live: 'alerts', priority: '0.95', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-31: /help/ — night pharmacies, foreign-language clinics, 112/119 (origin /cn/help/, script-free, 5 languages). */
   { path: '/help/', lastmod: '2026-12-31', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  /* 2027-01-01 (Creatrip teardown pilot): neutral pharmacy guide, script-free Simplified Chinese. */
+  { path: '/guide/pharmacy/', lastmod: '2027-01-01', priority: '0.85' },
   /* 2026-12-09: the airport-to-hotel fare table (A-plan #1), static and script-free.
      Its Simplified Chinese edition is the canonical one for zh-Hans, so it belongs
      in this list; the English page it mirrors is on the main domain. */
