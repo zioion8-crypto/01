@@ -11,7 +11,7 @@ recommended three steps after the 1 January 2027 Jeju cancellations:
   2. rebook, and ask the airline for a Flight Cancellation Certificate
      (결항확인서) when no same-day alternative is left — it is what a hotel,
      an insurer or a cancellation desk asks for;
-  3. getting into the city and the weather — strong-wind warning and
+  3. getting into the city and the weather — strong-wind advisory and
      mid-mountain heavy-snow advisory in effect; 119 · 112 · 1330, linked to
      /help/.
 
@@ -95,7 +95,7 @@ COPY = {
              "extend your stay or waive a cancellation fee, or when you claim on travel insurance.",
              None, None),
             ("Getting into the city, and the weather",
-             "A strong-wind warning and a mid-mountain heavy-snow advisory are in effect: take care on "
+             "A strong-wind advisory and a mid-mountain heavy-snow advisory are in effect: take care on "
              "Hallasan and mid-mountain roads. In the city, take the bus or Kakao T. Emergency numbers: "
              "119 (ambulance\u00b7fire), 112 (police), 1330 (tourist interpretation, 07:00\u201324:00).",
              "help", "Emergency help \u2014 night pharmacies, 119 \u2192"),
@@ -115,7 +115,7 @@ COPY = {
              "提示できます。",
              None, None),
             ("市内への移動と天気",
-             "強風警報と中山間大雪注意報が発令中です。漢拏山・中山間の道路は注意してください。市内は"
+             "強風注意報と中山間大雪注意報が発令中です。漢拏山・中山間の道路は注意してください。市内は"
              "バスか Kakao T をご利用ください。緊急番号：119（救急・消防）、112（警察）、1330"
              "（観光通訳 07:00〜24:00）。",
              "help", "緊急時の案内（夜間の薬局・119） \u2192"),
@@ -134,7 +134,7 @@ COPY = {
              "與飯店協商延住或免除取消費，以及申請旅遊保險理賠時都可出示。",
              None, None),
             ("前往市區與天氣注意",
-             "強風警報與中山間大雪注意報發布中：漢拏山與中山間道路請小心。市區可搭公車或 Kakao T。"
+             "強風注意報與中山間大雪注意報發布中：漢拏山與中山間道路請小心。市區可搭公車或 Kakao T。"
              "緊急電話：119（救護・消防）、112（警察）、1330（旅遊翻譯 07:00〜24:00）。",
              "help", "緊急求助（夜間藥局・119） \u2192"),
         ],
@@ -152,7 +152,7 @@ COPY = {
              "与酒店协商延住或免除取消费，以及申请旅游保险理赔时都可出示。",
              None, None),
             ("前往市区与天气注意",
-             "强风警报与中山间大雪注意报发布中：汉拏山与中山间道路请小心。市区可乘公交或 Kakao T、"
+             "强风注意报与中山间大雪注意报发布中：汉拏山与中山间道路请小心。市区可乘公交或 Kakao T、"
              "支付宝。紧急电话：119（急救・消防）、112（警察）、1330（旅游翻译 07:00〜24:00）。",
              "help", "紧急求助（夜间药店・119） \u2192"),
         ],
@@ -172,7 +172,7 @@ COPY = {
              "una noche más o que te perdonen la penalización, o al reclamar al seguro de viaje.",
              None, None),
             ("Ir a la ciudad y el tiempo",
-             "Hay alerta de viento fuerte y aviso de nevadas fuertes en la media montaña: precaución en "
+             "Hay aviso de viento fuerte y aviso de nevadas fuertes en la media montaña: precaución en "
              "las carreteras del Hallasan y de la media montaña. En la ciudad, usa el autobús o Kakao T. "
              "Emergencias: 119 (ambulancia\u00b7bomberos), 112 (policía), 1330 (interpretación "
              "turística, 07:00\u201324:00).",
