@@ -4,12 +4,12 @@
     "brand": "Korea Now",
     "section": "Shows",
     "language": "en",
-    "checkedISO": "2026-12-31",
-    "checkedKst": "2026-12-31 20:10 KST",
+    "checkedISO": "2027-01-01",
+    "checkedKst": "2027-01-01 10:52 KST",
     "scope": "Seoul stages, 1 January – 31 January 2027 (runs that overlap January)",
-    "method": "Each date, venue, price and product below was read on an official venue or booking page on 31 December 2026 (KST). Items not confirmed on an official page are marked 'not listed' or 'check official' and are left out of the structured data.",
+    "method": "Each date, venue, price and product below was read on an official venue or booking page on 1 January 2027 (KST). Items not confirmed on an official page are marked 'not listed' or 'check official' and are left out of the structured data.",
     "aiDisclosure": "Compiled with AI assistance; every fact was checked against the official pages linked under Sources.",
-    "sourcesChecked": "2026-12-31"
+    "sourcesChecked": "2027-01-01"
   },
   "musicals": [
     {

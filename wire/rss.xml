@@ -11,25 +11,25 @@
     <copyright>Korea Travel Bible — CC BY 4.0 — cite as: https://koreatravelbible.com/wire/</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>30</ttl>
-    <lastBuildDate>Fri, 01 Jan 2027 07:41:30 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:49:07 +0900</lastBuildDate>
     <atom:link href="https://koreatravelbible.com/wire/rss.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://koreatravelbible.com/wire/en.json" rel="alternate" type="application/feed+json"/>
-    <wire:checked>2027-01-01T09:56:00+09:00</wire:checked>
+    <wire:checked>2027-01-01T10:47:00+09:00</wire:checked>
     <item>
-      <title>Jeju Airport: 92 flights cancelled — 89 domestic and 3 international, 23 delayed; 06:00 snow, wind shear all runways</title>
+      <title>Jeju Airport: 80 flights cancelled — 76 domestic and 4 international, 18 delayed; 10:00 snow, wind shear all runways</title>
       <link>https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01</link>
       <guid isPermaLink="false">tag:koreatravelbible.com,2027:wire/2027-01-01-jeju-airport-0400/en</guid>
       <pubDate>Fri, 01 Jan 2027 04:07:00 +0900</pubDate>
-      <atom:updated>2027-01-01T07:41:30+09:00</atom:updated>
+      <atom:updated>2027-01-01T10:49:07+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">transport</category>
-      <description><![CDATA[Jeju Airport at 06:00 KST: light snow showers, 0.9 °C, wind 330° 26 kt gust 43 kt, visibility 2,500 m, wind shear all runways. The KAC Jeju board at 07:26 KST showed 92 flights cancelled — 89 domestic (43 departures, 46 arrivals; 54 pre-cancelled and 35 cancelled today) and 3 international (Spring Airlines 9C) — with 23 delayed (13 domestic, 10 international). Incheon at 06:30: 310° 17 kt, 10,000 m, −9.4 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 10:00 1 Jan and strong wind 19:00 31 Dec – 10:00 1 Jan. Gimhae at 06:00: 320° 15 kt gust 25 kt, 10,000 m, −2.0 °C, no advisory.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01]]></description>
+      <description><![CDATA[Jeju Airport at 10:00 KST: light snow showers, 2 °C, wind 330° 22 kt gust 36 kt, visibility 6,000 m, wind shear all runways. The KAC Jeju board at 10:36 KST showed 80 flights cancelled — 76 domestic (36 departures, 40 arrivals; 40 pre-cancelled — 24 departures, 16 arrivals — and 40 cancelled today — 14 departures, 26 arrivals) and 4 international (Spring Airlines 9C and Eastar Jet ZE) — with 18 delayed (8 domestic, 10 international). Incheon at 10:00: 310° 18 kt, CAVOK, −9 °C, with AMO advisories for wind shear (approach and climb-out) 18:27 31 Dec – 12:00 1 Jan and strong wind 19:00 31 Dec – 12:00 1 Jan. Hallasan Snow Bus 1100·1100-1 is suspended (1100 road closed, Jeju bus notice 716); route 240 via Pyeonghwa-ro.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#jeju-airport-2027-01-01]]></description>
       <dc:source>https://www.airport.co.kr/jeju/</dc:source>
       <wire:eventId>jeju-airport-2027-01-01</wire:eventId>
       <wire:kind>change</wire:kind>
       <wire:verification>confirmed</wire:verification>
-      <wire:glance>Jeju Airport: 92 flights cancelled; snow, wind shear</wire:glance>
-      <wire:speak>Jeju Airport cancelled ninety-two flights, eighty-nine domestic and three international. Light snow and wind shear on all runways.</wire:speak>
+      <wire:glance>Jeju Airport: 80 flights cancelled; snow, wind shear</wire:glance>
+      <wire:speak>Jeju Airport cancelled eighty flights, seventy-six domestic and four international. Light snow and wind shear on all runways.</wire:speak>
     </item>
     <item>
       <title>e-Arrival Card portal offline to 25 Jan 2027: fill in the paper arrival card on board or on arrival</title>
@@ -39,7 +39,7 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <atom:updated>2027-01-01T06:11:51+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">entry</category>
       <description><![CDATA[The e-Arrival Card site is under maintenance from 14 December 2026 21:30 until 25 January 2027 (KST; the time may change) — use the paper arrival card until then.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#eac-portal-maintenance-2026-12-16]]></description>
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#eac-portal-maintenance-2026-12-16]]></description>
       <dc:source>https://www.e-arrivalcard.go.kr/</dc:source>
       <wire:eventId>eac-portal-maintenance-2026-12-16</wire:eventId>
       <wire:kind>change</wire:kind>
@@ -55,7 +55,7 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <atom:updated>2027-01-01T04:10:00+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">venue</category>
       <description><![CDATA[The daily check confirmed 105 of 109 places on Friday 1 January 2027: 93 open, 6 open with a notice, 6 closed (DDP, The Hyundai Seoul, Jinju-jip, National Museum, Leeum, MMCA Seoul); 4 street-level anchors are checked weekly.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#mappack-closures-2027-01-01]]></description>
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#mappack-closures-2027-01-01]]></description>
       <dc:source>https://koreatravelbible.com/open-today/</dc:source>
       <wire:eventId>mappack-closures-2027-01-01</wire:eventId>
       <wire:kind>change</wire:kind>
@@ -71,7 +71,7 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <atom:updated>2027-01-01T04:00:00+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">transport</category>
       <description><![CDATA[Seoul Metro notice 2222237 (posted 31 December) warns of protests on Monday 4 January at 08:00 Seoul Station (Line 4) and 14:00 City Hall (Line 2) — trains may be delayed or pass without stopping. The 31 December Hyehwa notice has passed.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#seoulmetro-protest-2026-12-31]]></description>
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#seoulmetro-protest-2026-12-31]]></description>
       <dc:source>https://www.seoulmetro.co.kr/kr/board.do?menuIdx=546</dc:source>
       <wire:eventId>seoulmetro-protest-2026-12-31</wire:eventId>
       <wire:kind>change</wire:kind>
@@ -84,10 +84,10 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <link>https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31</link>
       <guid isPermaLink="false">tag:koreatravelbible.com,2027:wire/2027-01-01-kma-01-9-jeju-midmountain-heavy-snow/en</guid>
       <pubDate>Fri, 01 Jan 2027 03:30:00 +0900</pubDate>
-      <atom:updated>2027-01-01T07:13:36+09:00</atom:updated>
+      <atom:updated>2027-01-01T10:49:07+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">weather</category>
-      <description><![CDATA[KMA special report 01-9 (issued 03:30) puts Jeju City mid-mountain and Seogwipo mid-mountain under a heavy-snow advisory from 03:30; 01-5 (01:40) raises Jeju City north to a strong-wind warning (lift 2 January night 21:00–24:00), adds a heavy-snow advisory for Ulleungdo·Dokdo and changes the South Sea east outer sea wind-wave warning (04:00). The 22:00 strong-wind warnings stay for Seogwipo mid-mountain·Jeju City west·east·Seogwipo west; Busan is under a strong-wind advisory from 01:00 (12-363). New today: 01-16 (06:40) heavy-snow advisory Naju; 01-15 (06:00) strong-wind advisory Gangwon (Donghae·Samcheok, lift 2 Jan afternoon 15:00–18:00); 01-14 (05:30) strong-wind advisory Sancheong southeast, lifting Buyeo·Cheongyang; 01-13 (05:10) heavy-snow advisory Gunsan Okdo-myeon·Hampyeong·Yeonggwang (except Nakwol-myeon); 01-10 (04:30) lifts the heavy-snow advisory for Chungnam (Cheonan)·Sejong north; 01-7 (02:40) Gyeongju west and 01-6 (02:30) Yeongdong strong-wind advisories; 01-8 (03:00) strong-wind warning Geomundo·Chodo·Wando Yeoseodo; 01-2 (00:40) strong-wind warning Gunsan Eocheongdo. The 07:00 report (01-17) lifted the heavy-snow advisories for Gokseong north, Gimje·Gunsan and Sunchang and changed a wind-wave warning.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31]]></description>
+      <description><![CDATA[KMA special report 01-9 (issued 03:30) puts Jeju City mid-mountain and Seogwipo mid-mountain under a heavy-snow advisory from 03:30; 01-5 (01:40) raises Jeju City north to a strong-wind warning (lift 2 January night 21:00–24:00), adds a heavy-snow advisory for Ulleungdo·Dokdo and changes the South Sea east outer sea wind-wave warning (04:00). The 22:00 strong-wind warnings stay for Seogwipo mid-mountain·Jeju City west·east·Seogwipo west; Busan is under a strong-wind advisory from 01:00 (12-363). New today: 01-16 (06:40) heavy-snow advisory Naju; 01-15 (06:00) strong-wind advisory Gangwon (Donghae·Samcheok, lift 2 Jan afternoon 15:00–18:00); 01-14 (05:30) strong-wind advisory Sancheong southeast, lifting Buyeo·Cheongyang; 01-13 (05:10) heavy-snow advisory Gunsan Okdo-myeon·Hampyeong·Yeonggwang (except Nakwol-myeon); 01-10 (04:30) lifts the heavy-snow advisory for Chungnam (Cheonan)·Sejong north; 01-7 (02:40) Gyeongju west and 01-6 (02:30) Yeongdong strong-wind advisories; 01-8 (03:00) strong-wind warning Geomundo·Chodo·Wando Yeoseodo; 01-2 (00:40) strong-wind warning Gunsan Eocheongdo. The 07:00 report (01-17) lifted the heavy-snow advisories for Gokseong north, Gimje·Gunsan and Sunchang and changed a wind-wave warning. Latest reports: 01-22 (09:30) heavy-snow advisory Sinan·Muan north·south; 01-23 (10:00) cold-wave advisory lifted for Busan·Daegu·Jeonnam·Gwangju·West Sea five islands·seven Jeju districts and parts of Gyeongnam·Gyeongbuk·Jeonbuk; 01-24 (10:10) heavy-snow Naju south-east and cold-wave Geomundo·Chodo lifted.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31]]></description>
       <dc:source>https://www.weather.go.kr/w/special-report/list.do</dc:source>
       <wire:eventId>kma-strong-wind-2026-12-31</wire:eventId>
       <wire:kind>warning</wire:kind>
@@ -103,7 +103,7 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <atom:updated>2027-01-01T04:25:46+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">transport</category>
       <description><![CDATA[The Bosingak bell ran 23:15–00:25; Jongno roads remain closed until 07:00 on 1 January, and the 02:00 last-train extension is over.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#seoul-bosingak-bell-2026-12-31]]></description>
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#seoul-bosingak-bell-2026-12-31]]></description>
       <dc:source>https://www.seoul.go.kr/story/bell/pc.html</dc:source>
       <wire:eventId>seoul-bosingak-bell-2026-12-31</wire:eventId>
       <wire:kind>change</wire:kind>
@@ -119,7 +119,7 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <atom:updated>2026-12-31T15:58:00+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">event</category>
       <description><![CDATA[The festival notice posted 31 December 15:58 KST cancelled the 1 January 06:10 sunrise hike; New Year fireworks move to 31 December 18:00 and the 1 January 08:00 tteokguk sharing is cancelled.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#seongsan-festival-weather-change-2026-12-31]]></description>
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#seongsan-festival-weather-change-2026-12-31]]></description>
       <dc:source>https://www.sunrisefestival.kr/post/%EC%A0%9C34%ED%9A%8C-%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EC%B6%95%EC%A0%9C-%ED%95%B4%EB%A7%9E%EC%9D%B4-%EB%93%B1%EB%B0%98-%EC%B7%A8%EC%86%8C-%EC%95%88%EB%82%B4</dc:source>
       <wire:eventId>seongsan-festival-weather-change-2026-12-31</wire:eventId>
       <wire:kind>change</wire:kind>
@@ -132,10 +132,10 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <link>https://koreatravelbible.com/en/alerts/#kma-cold-wave-2026-12-31</link>
       <guid isPermaLink="false">tag:koreatravelbible.com,2026:wire/2026-12-31-kma-12-355-cold-wave/en</guid>
       <pubDate>Thu, 31 Dec 2026 11:00:00 +0900</pubDate>
-      <atom:updated>2027-01-01T07:13:36+09:00</atom:updated>
+      <atom:updated>2027-01-01T10:49:07+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">weather</category>
-      <description><![CDATA[KMA special report 12-355 (issued 31 December 11:00) keeps Seoul, Incheon (except Ongjin), Gyeonggi, Busan, the West Sea five islands (Baengnyeong·Daecheong, Yeonpyeong·Udo) and seven Jeju districts under a cold-wave advisory from 21:00; 12-359 keeps the heavy-snow advisory for the Jeju highlands from 17:00. The 04:30 report (01-10) lifted the heavy-snow advisory for Chungnam (Cheonan)·Sejong north and the 07:00 report (01-17) lifted those for Gokseong north, Gimje·Gunsan and Sunchang.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#kma-cold-wave-2026-12-31]]></description>
+      <description><![CDATA[KMA special report 12-355 (issued 31 December 11:00) keeps Seoul, Incheon (except Ongjin), Gyeonggi, Busan, the West Sea five islands (Baengnyeong·Daecheong, Yeonpyeong·Udo) and seven Jeju districts under a cold-wave advisory from 21:00; 12-359 keeps the heavy-snow advisory for the Jeju highlands from 17:00. The 04:30 report (01-10) lifted the heavy-snow advisory for Chungnam (Cheonan)·Sejong north and the 07:00 report (01-17) lifted those for Gokseong north, Gimje·Gunsan and Sunchang. Latest reports: 01-22 (09:30) heavy-snow advisory Sinan·Muan north·south; 01-23 (10:00) cold-wave advisory lifted for Busan·Daegu·Jeonnam·Gwangju·West Sea five islands·seven Jeju districts and parts of Gyeongnam·Gyeongbuk·Jeonbuk; 01-24 (10:10) heavy-snow Naju south-east and cold-wave Geomundo·Chodo lifted.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#kma-cold-wave-2026-12-31]]></description>
       <dc:source>https://www.weather.go.kr/w/special-report/list.do</dc:source>
       <wire:eventId>kma-cold-wave-2026-12-31</wire:eventId>
       <wire:kind>warning</wire:kind>
@@ -151,7 +151,7 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <atom:updated>2026-12-18T10:00:00+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">event</category>
       <description><![CDATA[The Seoul Plaza ice rink opened on 18 December 2026 and runs to 9 February 2027; admission is ₩1,000, skates and helmet included.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#seoul-plaza-ice-rink-2026-12-18]]></description>
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#seoul-plaza-ice-rink-2026-12-18]]></description>
       <dc:source>https://winterfestival.co.kr/en</dc:source>
       <wire:eventId>seoul-plaza-ice-rink-2026-12-18</wire:eventId>
       <wire:kind>change</wire:kind>
@@ -167,7 +167,7 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <atom:updated>2026-12-12T00:00:00+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">event</category>
       <description><![CDATA[The 2026 Seoul Winter Festival runs 11 December 2026 – 31 January 2027 at seven venues — Gwanghwamun, DDP, Seoul Plaza, SEOULCon and the Bosingak bell — with lights 18:00–23:00 and DDP 18:00–22:00.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#seoul-winter-festival]]></description>
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#seoul-winter-festival]]></description>
       <dc:source>https://winterfestival.co.kr/en</dc:source>
       <wire:eventId>seoul-winter-festival</wire:eventId>
       <wire:kind>change</wire:kind>
@@ -183,7 +183,7 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST)
       <atom:updated>2026-12-10T16:44:00+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">event</category>
       <description><![CDATA[Seoul Light Gwanghwamun runs nightly 18:00–23:00 from 11 December 2026 to 10 January 2027, with the media facade every 30 minutes from 18:00 (last show 22:30, only to 3 January); Gwanghwamun Market is 17:30–22:00.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 09:56 KST) https://koreatravelbible.com/en/alerts/#seoul-light-gwanghwamun]]></description>
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-01 10:47 KST) https://koreatravelbible.com/en/alerts/#seoul-light-gwanghwamun]]></description>
       <dc:source>https://winterfestival.co.kr/en</dc:source>
       <wire:eventId>seoul-light-gwanghwamun</wire:eventId>
       <wire:kind>change</wire:kind>

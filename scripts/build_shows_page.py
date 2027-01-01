@@ -33,7 +33,7 @@ OG_IMAGE = SITE + "/assets/og/ktb-og-en-1200x630.png"
 OUT = ROOT / "shows" / "index.html"
 
 TITLE = "Seoul shows Jan 2027: Hamilton, Phantom, K-pop — Korea Now"
-DESC = ("Checked 31 Dec 2026: Hamilton from Jan 21 at Sejong Center, Phantom's "
+DESC = ("Checked 1 Jan 2027: Hamilton from Jan 21 at Sejong Center, Phantom's "
         "₩15,000 caption glasses, six K-pop concerts. Official links, free.")
 
 
@@ -516,11 +516,11 @@ details.srcbox h4{{margin:12px 0 4px;font-size:12.5px;letter-spacing:.01em}}
         <li>Inspire Arena shuttle times are from the arena and resort notices read on 31 December 2026 — confirm them on your event notice.</li>
       </ul>
     </div>
-    <details class="srcbox"><summary>Official sources — {src_count} links, checked 31 December 2026</summary>{src_html}</details>
+    <details class="srcbox"><summary>Official sources — {src_count} links, checked 1 January 2027</summary>{src_html}</details>
   </section>
 
   <footer class="foot">
-    <p><strong>Korea Travel Bible</strong> · Korea Now — Shows (English pilot). Free to read, no login, no ads. Written and checked on 31 December 2026 (KST). Times, prices and line-ups change by announcement — the official booking page is the final word.</p>
+    <p><strong>Korea Travel Bible</strong> · Korea Now — Shows (English pilot). Free to read, no login, no ads. Written and checked on 1 January 2027 (KST). Times, prices and line-ups change by announcement — the official booking page is the final word.</p>
     <p><a href="/">Korea Travel Bible home</a> · <a href="/tools/">Free travel tools</a> · <a href="/en/alerts/">Today's travel alerts</a> · <a href="/changelog/">Changelog &amp; corrections</a></p>
   </footer>
 </main>
