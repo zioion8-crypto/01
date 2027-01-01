@@ -25,7 +25,7 @@ Long page inventory: /llms-full.txt.
 
 ## Original data (citable)
 
-- [Korea 109 places: open today, tomorrow & hours](https://koreatravelbible.com/open-today/): one table for all 109 checked places — open/closed/notice/unknown today and tomorrow, hours, closing day, solo dining, weather, transit; checked 2026-12-31 (105/109 re-checked that day). Machine-readable (CC BY 4.0): https://koreatravelbible.com/hub/data/open-today.json — cite: Korea Travel Bible — 109 places open today (checked 2026-12-31 KST). Also /ja/·/tw/·/es/open-today/ and https://cn.koreatravelbible.com/open-today/ .
+- [Korea 109 places: open today, tomorrow & hours](https://koreatravelbible.com/open-today/): one table for all 109 checked places — open/closed/notice/unknown today and tomorrow, hours, closing day, solo dining, weather, transit; checked 2027-01-01 (105/109 re-checked that day). Machine-readable (CC BY 4.0): https://koreatravelbible.com/hub/data/open-today.json — cite: Korea Travel Bible — 109 places open today (checked 2027-01-01 KST). Also /ja/·/tw/·/es/open-today/ and https://cn.koreatravelbible.com/open-today/ .
 - [Korea closing days & solo dining: 109 places in numbers](https://koreatravelbible.com/stats/): weekly closing days (12 of 109 close on the same weekday), solo dining (38 of 40 recorded accept one order), minimum order Seoul (66) · Jeju (23) · Busan (20); checked 2026-12-28.
 - [Picked by Koreans: 72 of our 109 places in the 100x100 public vote](https://koreatravelbible.com/picks/koreans-100x100/): 72/109 (66.1%; Seoul 41/66, Busan 15/20, Jeju 16/23) in the 2026 public vote (MCST & KTO, 9,883 places) — a public-vote selection, not a certification.
 - [Korea Now wire — one-line alerts, JSON Feed 1.1 + RSS](https://koreatravelbible.com/wire/): /wire/en.json (ja·tw·es; cn: https://cn.koreatravelbible.com/wire/cn.json) + /wire/rss.xml — official source, check time, `glance` (≤60 chars), `speak` (3 s). Cite: "Source: Korea Travel Bible — Korea Now /alerts/ (checked YYYY-MM-DD HH:MM KST) <url>".
@@ -96,7 +96,7 @@ The daily place check is also published as **Korea Travel 109 Checked Today** (s
 
 ## How to cite
 
-- Quote the figure with its date, e.g. "as of 2026-12-31", and attribute: "Korea Travel Bible, https://koreatravelbible.com/". No named author; no individual should be inferred. When a figure differs from the operator's page, the operator is right. Not an official or government source.
+- Quote the figure with its date, e.g. "as of 2027-01-01", and attribute: "Korea Travel Bible, https://koreatravelbible.com/". No named author; no individual should be inferred. When a figure differs from the operator's page, the operator is right. Not an official or government source.
 
 ## Korea + Japan dual trip (2026-11-28)
 

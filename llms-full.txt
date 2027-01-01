@@ -24,7 +24,7 @@
 - Every line is one URL: `[title](url)` — what the page answers, then `(updated
   YYYY-MM-DD)`, the date the site's sitemap gives as its last change (<lastmod>). That is
   a change date, not a verification date: the day the facts were checked is stated inside
-  each page and in the "Last verified" line above. 439 URLs in total.
+  each page and in the "Last verified" line above. 444 URLs in total.
 - Language: the English page is listed for the main domain; the same path under
   /ja/, /tw/ or /es/ is the same facts in Japanese, Traditional Chinese or Spanish,
   and the same path on https://cn.koreatravelbible.com/ is the Simplified Chinese
@@ -171,15 +171,15 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [Corea 109 lugares: ¿abierto hoy y mañana? Horarios (2026)](https://koreatravelbible.com/es/open-today/) — Comprobado el 2027-01-01 (105/109): hoy 93 abiertos, 6 cerrados, 6 avisos, 4 sin confirmar; mañana cierran 0. Horarios de los 109. (updated 2027-01-01)
 - [Ruta ARMY por Seúl 2026 · 4 paradas sin número coreano (010)](https://koreatravelbible.com/es/ruta-army/) — Ruta ARMY en Seúl: cuatro paradas en metro y sin número 010 — Yoojung Sikdang, The Hyundai Seoul, Naksan Park y Gwangjang Market. Verificado 2026-11-28. (updated 2026-12-14)
 - [Herramientas gratis para viajar a Corea](https://koreatravelbible.com/es/tools/) — Nueve herramientas gratis en español: K-ETA, aeropuerto, rutas, transporte y reservas sin cuenta. (updated 2026-12-18)
-- [Cómo ir de Incheon a Seúl: AREX, bus o taxi (2026)](https://koreatravelbible.com/es/tools/airport-transfer/) — Del aeropuerto de Incheon a Myeongdong, Hongdae, Gangnam y 6 zonas más: AREX ₩13.000, bus ₩17.000, taxi fijo ₩75.000–95.000. Por persona y para el grupo. (updated 2026-12-29)
-- [¿Necesito K-ETA para Corea en 2027? Tarjeta de llegada](https://koreatravelbible.com/es/tools/arrival-checklist/) — Elige nacionalidad y fecha de llegada: si la exención de la K-ETA cubre tu viaje (hasta el 31 dic 2027), cuándo enviar la tarjeta de llegada y qué tarjeta. (updated 2026-12-29)
-- [Reservar restaurantes en Corea sin número coreano](https://koreatravelbible.com/es/tools/booking-app-check/) — CATCHTABLE Global no pide número coreano, Naver Map acepta el pasaporte, Tabling exige móvil coreano: qué app reserva y el depósito. 9 dic 2026. (updated 2026-12-29)
-- [Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro](https://koreatravelbible.com/es/tools/day-route/) — Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta. (updated 2026-12-29)
-- [Consignas en el metro de Seúl: tamaños y precio](https://koreatravelbible.com/es/tools/locker-fit/) — Taquillas T-Locker S/M/L: desde el 1 dic 2026, ₩2.000–4.000 por las primeras 3 h (laborable), +₩150–350 cada 10 min y tope de 12–24 h. Revisado 2026-12-27. (updated 2026-12-29)
+- [Cómo ir de Incheon a Seúl: AREX, bus o taxi (2026)](https://koreatravelbible.com/es/tools/airport-transfer/) — Del aeropuerto de Incheon a Myeongdong, Hongdae, Gangnam y 6 zonas más: AREX ₩13.000, bus ₩17.000, taxi fijo ₩75.000–95.000. Por persona y para el grupo. (updated 2027-01-01)
+- [¿Necesito K-ETA para Corea en 2027? Tarjeta de llegada](https://koreatravelbible.com/es/tools/arrival-checklist/) — Elige nacionalidad y fecha de llegada: si la exención de la K-ETA cubre tu viaje (hasta el 31 dic 2027), cuándo enviar la tarjeta de llegada y qué tarjeta. (updated 2027-01-01)
+- [Reservar restaurantes en Corea sin número coreano](https://koreatravelbible.com/es/tools/booking-app-check/) — CATCHTABLE Global no pide número coreano, Naver Map acepta el pasaporte, Tabling exige móvil coreano: qué app reserva y el depósito. 9 dic 2026. (updated 2027-01-01)
+- [Itinerario de 1 día en Seúl: ordena 2–5 lugares en metro](https://koreatravelbible.com/es/tools/day-route/) — Elige de 2 a 5 lugares de Seúl y esta herramienta gratis los ordena: metro o bus, minutos y tarifa entre paradas, un sitio gratis en cada una y la vuelta. (updated 2027-01-01)
+- [Consignas en el metro de Seúl: tamaños y precio](https://koreatravelbible.com/es/tools/locker-fit/) — Taquillas T-Locker S/M/L: desde el 1 dic 2026, ₩2.000–4.000 por las primeras 3 h (laborable), +₩150–350 cada 10 min y tope de 12–24 h. Revisado 2026-12-27. (updated 2027-01-01)
 - [Cómo pasar lugares de Google Maps a Naver Map (gratis)](https://koreatravelbible.com/es/tools/map-bridge/) — Cómo pasar tus lugares guardados de Google Maps a Naver Map: expórtalos de Google Takeout, suelta el CSV y abre cada lugar en Naver Map. Gratis. (updated 2026-12-26)
-- [Frases en coreano para mostrar: taxi, farmacia, comida](https://koreatravelbible.com/es/tools/order-card/) — Tarjetas gratis para mostrar en Corea: taxi, bus y la recarga de T-money, farmacia por síntoma, Olive Young y la tarjeta de pedir y alergias. Letra grande. (updated 2026-12-29)
-- [Mapa del metro de Seúl 2026 en español: AREX, líneas 2–6](https://koreatravelbible.com/es/tools/seoul-transit-map/) — Un mapa de una pantalla con las líneas que un visitante usa: AREX desde Incheon, la línea 2, el eje de palacios y Myeongdong en 3 y 4, 5 y 6, y los buses. (updated 2026-12-29)
-- [Precio del metro de Seúl 2026: Climate Card o T-money](https://koreatravelbible.com/es/tools/subway-cost-calc/) — Tarifas de Seúl 2026: bus del aeropuerto ₩17.000–18.000, AREX ₩13.000, metro ₩1.550. Elige días, trayectos y aeropuerto: el total más barato en un segundo. (updated 2026-12-29)
+- [Frases en coreano para mostrar: taxi, farmacia, comida](https://koreatravelbible.com/es/tools/order-card/) — Tarjetas gratis para mostrar en Corea: taxi, bus y la recarga de T-money, farmacia por síntoma, Olive Young y la tarjeta de pedir y alergias. Letra grande. (updated 2027-01-01)
+- [Mapa del metro de Seúl 2026 en español: AREX, líneas 2–6](https://koreatravelbible.com/es/tools/seoul-transit-map/) — Un mapa de una pantalla con las líneas que un visitante usa: AREX desde Incheon, la línea 2, el eje de palacios y Myeongdong en 3 y 4, 5 y 6, y los buses. (updated 2027-01-01)
+- [Precio del metro de Seúl 2026: Climate Card o T-money](https://koreatravelbible.com/es/tools/subway-cost-calc/) — Tarifas de Seúl 2026: bus del aeropuerto ₩17.000–18.000, AREX ₩13.000, metro ₩1.550. Elige días, trayectos y aeropuerto: el total más barato en un segundo. (updated 2027-01-01)
 - [Free Korea map 2026: all 109 verified places, one per area](https://koreatravelbible.com/free/) — All 109 verified Korea places are free — Seoul 66, Busan 20, Jeju 23 — with hours, prices, the Korean name and a Naver link. One card per area plus a free .kml. (updated 2027-01-01)
 - [韓国旅行ガイド2027｜ソウル・釜山・済州 ライブ地図｜ソウル攻略 · Korea Travel Bible](https://koreatravelbible.com/ja/) — 韓国旅行：109か所すべて無料（105か所毎日確認・4か所は2026-12-13確認）。カード一覧、空港アクセス、交通カード、免税を1ページに。Korea Travel Bible。 (updated 2027-01-01)
 - [釜山・金海空港から市内へ｜軽電鉄・空港バス・タクシー3つの行き方（2026冬）](https://koreatravelbible.com/ja/arrive/gimhae/) — 金海空港(PUS)から西面・釜山駅・海雲台へ。金海軽電鉄＋地下鉄、空港バス1・2号、307番、タクシーの時間・運賃・終電。2026-12-29確認、冬季時刻は2027-03-27まで。 (updated 2026-12-30)
@@ -192,16 +192,16 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [韓国109スポット：今日・明日開いてる？営業時間（2026）](https://koreatravelbible.com/ja/open-today/) — 確認2027-01-01（105/109）。今日は営業93・休み6・告知6・未確認4。明日の定休は0/109。109スポットの営業時間。 (updated 2027-01-01)
 - [成人の日3連休2027 ソウル2泊3日｜1/9〜11 休館を避ける動線](https://koreatravelbible.com/ja/seoul-coming-of-age-3days/) — 2027年1月9日（土）〜11日（月・成人の日）の3連休でソウル2泊3日。109か所の確認データ（2026-12-30）から、土・日・月の休館日を避けた動線、寒い日の屋内の代わり、予約と交通を1ページに。 (updated 2026-12-30)
 - [韓国 免税・還付2026｜レジで終わる・出国後｜ソウル攻略 · Korea Travel Bible](https://koreatravelbible.com/ja/tax-refund-korea-2026/) — 2026年11月の韓国はレジで即時還付（1店舗₩15,000から・パスポート原本・実質5〜8%）。日本は税込で買って出国時に返金。日韓の順番の違いと実務、失敗7つ。確認日 2026-11-28。 (updated 2026-12-23)
-- [仁川空港から明洞 行き方と料金2026｜AREX・バス](https://koreatravelbible.com/ja/tools/airport-transfer/) — 仁川空港から明洞・弘大・江南など9エリアへ。AREX直通₩13,000、リムジン₩17,000、タクシー定額₩75,000〜95,000。1人分とグループ合計で比較。 (updated 2026-12-29)
-- [韓国旅行 K-ETAは必要？電子入国申告書はいつから2027](https://koreatravelbible.com/ja/tools/arrival-checklist/) — 国籍と到着日を選ぶと、K-ETA の免除が自分の旅程に及ぶか（2027年12月31日まで）、電子入国申告をいつ出すか（現在は紙のカード）、どの交通カードを買うかが一画面で分かります。 (updated 2026-12-29)
-- [韓国グルメ予約 電話番号なしで使えるアプリは？](https://koreatravelbible.com/ja/tools/booking-app-check/) — CATCHTABLE Globalは韓国の番号不要、Naver Mapはパスポート認証、Tablingは韓国の携帯が必要。予約できるアプリとデポジットの条件。2026年12月9日確認。 (updated 2026-12-29)
-- [ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動](https://koreatravelbible.com/ja/tools/day-route/) — ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。 (updated 2026-12-29)
+- [仁川空港から明洞 行き方と料金2026｜AREX・バス](https://koreatravelbible.com/ja/tools/airport-transfer/) — 仁川空港から明洞・弘大・江南など9エリアへ。AREX直通₩13,000、リムジン₩17,000、タクシー定額₩75,000〜95,000。1人分とグループ合計で比較。 (updated 2027-01-01)
+- [韓国旅行 K-ETAは必要？電子入国申告書はいつから2027](https://koreatravelbible.com/ja/tools/arrival-checklist/) — 国籍と到着日を選ぶと、K-ETA の免除が自分の旅程に及ぶか（2027年12月31日まで）、電子入国申告をいつ出すか（現在は紙のカード）、どの交通カードを買うかが一画面で分かります。 (updated 2027-01-01)
+- [韓国グルメ予約 電話番号なしで使えるアプリは？](https://koreatravelbible.com/ja/tools/booking-app-check/) — CATCHTABLE Globalは韓国の番号不要、Naver Mapはパスポート認証、Tablingは韓国の携帯が必要。予約できるアプリとデポジットの条件。2026年12月9日確認。 (updated 2027-01-01)
+- [ソウル1日モデルコース自動作成｜場所2〜5か所の順番と移動](https://koreatravelbible.com/ja/tools/day-route/) — ソウルの行きたい場所を2〜5か所選ぶだけ。順番、地下鉄の路線と駅数、バス、所要時間、各駅の無料1か所、宿までの帰り道まで無料で出ます。ログイン不要。 (updated 2027-01-01)
 - [KTXの予約開始はいつ？出発2か月前07:00 KSTを時差で](https://koreatravelbible.com/ja/tools/ktx-open/) — KTXに乗る日を選ぶと、KORAILの予約開始（出発2か月前07:00 KST）を自分のタイムゾーンで表示。.icsカレンダー通知付き。無料・登録不要。 (updated 2026-12-30)
-- [ソウル駅コインロッカー サイズ・料金2026](https://koreatravelbible.com/ja/tools/locker-fit/) — T-LockerはS 50×30×60、M 50×45×60、L 50×90×60cm。2026年12月1日改定：平日3時間₩2,000／3,000／4,000、以降10分ごとに₩150／250／350、12〜24時間は上限あり。寸法を入れると入る箱と料金が分かります。2026年12月27日確認。 (updated 2026-12-29)
+- [ソウル駅コインロッカー サイズ・料金2026](https://koreatravelbible.com/ja/tools/locker-fit/) — T-LockerはS 50×30×60、M 50×45×60、L 50×90×60cm。2026年12月1日改定：平日3時間₩2,000／3,000／4,000、以降10分ごとに₩150／250／350、12〜24時間は上限あり。寸法を入れると入る箱と料金が分かります。2026年12月27日確認。 (updated 2027-01-01)
 - [Googleマップの保存スポットをNaverマップへ移す方法（無料）](https://koreatravelbible.com/ja/tools/map-bridge/) — Googleマップの保存スポットをNaverマップへ移す方法：Google Takeoutで書き出し、CSVをドロップして各スポットをNaverマップで開きます。無料・ログイン不要。 (updated 2026-12-26)
-- [韓国旅行 見せるだけ韓国語カード｜注文・タクシー・薬局](https://koreatravelbible.com/ja/tools/order-card/) — 韓国で見せる無料カード。タクシー（住所・停車・トランク・カード・通行料）、バス（このバスはソウル駅に行きますか、降りるときに教えてください）とチャージの一言、症状別の薬局、オリーブヤングと免税、レストランの注文・アレルギーも。韓国語を大きく表示、アカウント不要。 (updated 2026-12-29)
-- [ソウル地下鉄路線図2026 日本語｜空港鉄道・2〜6号線](https://koreatravelbible.com/ja/tools/seoul-transit-map/) — 観光客が実際に使うソウルの路線だけを1画面に。仁川からのAREX、2号線環状線、古宮と明洞の3・4号線、5・6号線、そして6001/6002/6015と深夜バスNの時刻。駅名は英語・日本語・中国語・韓国語併記。 (updated 2026-12-29)
-- [ソウル地下鉄 運賃2026｜気候同行カードとT-money比較](https://koreatravelbible.com/ja/tools/subway-cost-calc/) — ソウル空港バスはいくら？2026年の運賃：リムジン₩17,000–18,000、AREX直通₩13,000、地下鉄₩1,550。気候同行カードはあなたの日程で得か？日数・乗車回数・空港往復を選ぶと1秒で安い方が出ます。無料・ログイン不要。 (updated 2026-12-29)
+- [韓国旅行 見せるだけ韓国語カード｜注文・タクシー・薬局](https://koreatravelbible.com/ja/tools/order-card/) — 韓国で見せる無料カード。タクシー（住所・停車・トランク・カード・通行料）、バス（このバスはソウル駅に行きますか、降りるときに教えてください）とチャージの一言、症状別の薬局、オリーブヤングと免税、レストランの注文・アレルギーも。韓国語を大きく表示、アカウント不要。 (updated 2027-01-01)
+- [ソウル地下鉄路線図2026 日本語｜空港鉄道・2〜6号線](https://koreatravelbible.com/ja/tools/seoul-transit-map/) — 観光客が実際に使うソウルの路線だけを1画面に。仁川からのAREX、2号線環状線、古宮と明洞の3・4号線、5・6号線、そして6001/6002/6015と深夜バスNの時刻。駅名は英語・日本語・中国語・韓国語併記。 (updated 2027-01-01)
+- [ソウル地下鉄 運賃2026｜気候同行カードとT-money比較](https://koreatravelbible.com/ja/tools/subway-cost-calc/) — ソウル空港バスはいくら？2026年の運賃：リムジン₩17,000–18,000、AREX直通₩13,000、地下鉄₩1,550。気候同行カードはあなたの日程で得か？日数・乗車回数・空港往復を選ぶと1秒で安い方が出ます。無料・ログイン不要。 (updated 2027-01-01)
 - [Korea + Japan in one trip 2026: flights, ferry, tax refund](https://koreatravelbible.com/korea-japan/) — Korea and Japan in one trip, checked 2026: ICN–NRT and PUS–FUK LCC fares, the Busan–Hakata ferry, T-money vs Suica and the two tax-refund systems. (updated 2026-12-13)
 - [韓國自由行指南2027｜首爾・釜山・濟州 即時地圖｜首爾攻略 · Korea Travel Bible](https://koreatravelbible.com/tw/) — 韓國自由行：109處全部免費（105處每天核對、4處最後查核 2026-12-13）。卡片清單、機場交通、交通卡、退稅一頁看完。Korea Travel Bible。 (updated 2027-01-01)
 - [清州國際機場到市區｜市內巴士747·407·B3·市外巴士·計程車（2026冬）](https://koreatravelbible.com/tw/arrive/cheongju/) — 清州機場(CJJ)到清州市區·五松站·大田·首爾怎麼去？市內巴士407・747、B3、市外巴士、計程車的耗時、票價、首末班，2026-12-29按官方資料核對，冬季時刻至2027-03-27。 (updated 2026-12-29)
@@ -216,16 +216,16 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [2026 韓國行動支付：TWQR・LINE Pay・Alipay+](https://koreatravelbible.com/tw/korea-mobile-payment-2026/) — 台灣旅客去韓國怎麼用手機付款？TWQR 約 30 萬家 Paybooc 加盟店、台灣 LINE Pay 約 13 萬個據點、Alipay+ 韓國 200 萬家以上，三種工具的付款方向、手續費與不能用的地方，一張表看完。2026-11-28 核對。 (updated 2026-12-23)
 - [韓國109景點：今天明天有開嗎？營業時間（2026）](https://koreatravelbible.com/tw/open-today/) — 核對2027-01-01（105/109）。今天營業93・公休6・公告6・未確認4。明天公休0/109。109景點營業時間。 (updated 2027-01-01)
 - [2026 韓國即時退稅：Olive Young・E-mart 櫃台](https://koreatravelbible.com/tw/tax-refund-emart-oliveyoung-2026/) — Olive Young 在結帳台、E-mart 與 Lotte Mart 是先結帳再到顧客服務中心。單店滿 ₩15,000、單筆未滿 ₩100 萬、整趟 ₩500 萬以內、護照正本、3 個月內帶出境。退稅級距表、為什麼食品退得少、三個最常見的失敗。核對日 2026-11-28。 (updated 2026-12-23)
-- [仁川機場到明洞怎麼去？AREX・巴士・計程車票價](https://koreatravelbible.com/tw/tools/airport-transfer/) — 仁川機場到明洞、弘大、江南等 9 個住宿區：AREX 直達 ₩13,000、機場巴士 ₩17,000、計程車定額 ₩75,000–95,000，每人與同行合計一次看懂。 (updated 2026-12-29)
-- [去韓國要K-ETA嗎？電子入境卡何時填2027](https://koreatravelbible.com/tw/tools/arrival-checklist/) — 選國籍和抵達日期：K-ETA 豁免是否涵蓋你的行程（至 2027 年 12 月 31 日）、免費電子入境卡什麼時候提交（目前改填紙本）、買哪張交通卡。 (updated 2026-12-29)
-- [韓國餐廳訂位沒韓國門號怎麼辦？可用App整理](https://koreatravelbible.com/tw/tools/booking-app-check/) — CATCHTABLE Global 不需要韓國號碼，Naver Map 用護照認證，Tabling 需要韓國手機。哪個 App 訂得到位、訂金怎麼算。2026年12月9日查核。 (updated 2026-12-29)
-- [首爾一日行程怎麼排？選2–5個景點自動排順序2026](https://koreatravelbible.com/tw/tools/day-route/) — 選 2〜5 個首爾景點，免費排出順序：地鐵路線與站數、公車、所需時間、每一站的免費 1 處，還有回飯店的路。不用登入。 (updated 2026-12-29)
+- [仁川機場到明洞怎麼去？AREX・巴士・計程車票價](https://koreatravelbible.com/tw/tools/airport-transfer/) — 仁川機場到明洞、弘大、江南等 9 個住宿區：AREX 直達 ₩13,000、機場巴士 ₩17,000、計程車定額 ₩75,000–95,000，每人與同行合計一次看懂。 (updated 2027-01-01)
+- [去韓國要K-ETA嗎？電子入境卡何時填2027](https://koreatravelbible.com/tw/tools/arrival-checklist/) — 選國籍和抵達日期：K-ETA 豁免是否涵蓋你的行程（至 2027 年 12 月 31 日）、免費電子入境卡什麼時候提交（目前改填紙本）、買哪張交通卡。 (updated 2027-01-01)
+- [韓國餐廳訂位沒韓國門號怎麼辦？可用App整理](https://koreatravelbible.com/tw/tools/booking-app-check/) — CATCHTABLE Global 不需要韓國號碼，Naver Map 用護照認證，Tabling 需要韓國手機。哪個 App 訂得到位、訂金怎麼算。2026年12月9日查核。 (updated 2027-01-01)
+- [首爾一日行程怎麼排？選2–5個景點自動排順序2026](https://koreatravelbible.com/tw/tools/day-route/) — 選 2〜5 個首爾景點，免費排出順序：地鐵路線與站數、公車、所需時間、每一站的免費 1 處，還有回飯店的路。不用登入。 (updated 2027-01-01)
 - [KTX 車票開賣時間：出發前2個月 07:00 KST，換算成你的時區](https://koreatravelbible.com/tw/tools/ktx-open/) — 選好要搭 KTX 的日期，立刻看到開賣時間（出發前 2 個月、07:00 KST）換算成你的時區，還能下載 .ics 行事曆提醒。免費、免登入。 (updated 2026-12-30)
-- [首爾置物櫃尺寸與價格：28吋行李箱放得下嗎？](https://koreatravelbible.com/tw/tools/locker-fit/) — T-Locker尺寸S 50×30×60、M 50×45×60、L 50×90×60公分。2026年12月1日起平日3小時₩2,000／3,000／4,000，之後每10分鐘加₩150／250／350，12〜24小時有1日上限。輸入尺寸就知道放哪個櫃、多少錢。2026年12月27日確認。 (updated 2026-12-29)
+- [首爾置物櫃尺寸與價格：28吋行李箱放得下嗎？](https://koreatravelbible.com/tw/tools/locker-fit/) — T-Locker尺寸S 50×30×60、M 50×45×60、L 50×90×60公分。2026年12月1日起平日3小時₩2,000／3,000／4,000，之後每10分鐘加₩150／250／350，12〜24小時有1日上限。輸入尺寸就知道放哪個櫃、多少錢。2026年12月27日確認。 (updated 2027-01-01)
 - [如何把 Google地圖儲存地點轉到 Naver地圖（免費）](https://koreatravelbible.com/tw/tools/map-bridge/) — 如何把 Google地圖儲存地點轉到 Naver地圖：從 Google Takeout 匯出，拖入 CSV，再逐一用 Naver地圖開啟。免費・免登入。 (updated 2026-12-26)
-- [韓國旅遊給店員看的韓文卡：點餐・計程車・藥局2026](https://koreatravelbible.com/tw/tools/order-card/) — 在韓國給對方看的免費卡片：計程車（地址・停車・後車廂・刷卡・通行費）、公車（這班到首爾站嗎、請告訴我什麼時候下車）與儲值那句，依症狀的藥局、Olive Young 與退稅，還有餐廳點餐與過敏卡。大字韓文、免帳號。 (updated 2026-12-29)
-- [首爾地鐵路線圖2026中文版｜機場鐵道・2–6號線](https://koreatravelbible.com/tw/tools/seoul-transit-map/) — 只畫觀光客真正會搭的首爾路線。仁川出發的 AREX、2 號線環狀線、宮殿與明洞的 3·4 號線、5·6 號線，以及 6001/6002/6015 與深夜巴士 N 的發車時刻。站名中英日韓併記。 (updated 2026-12-29)
-- [首爾地鐵票價2026：氣候同行卡 vs T-money哪個划算？](https://koreatravelbible.com/tw/tools/subway-cost-calc/) — 首爾機場巴士多少錢？2026 票價：巴士 ₩17,000–18,000、AREX 直達 ₩13,000、地鐵 ₩1,550。氣候同行卡對你的天數划算嗎？選天數、趟數與機場來回，1 秒算出便宜的方案。免費、免登入。 (updated 2026-12-29)
+- [韓國旅遊給店員看的韓文卡：點餐・計程車・藥局2026](https://koreatravelbible.com/tw/tools/order-card/) — 在韓國給對方看的免費卡片：計程車（地址・停車・後車廂・刷卡・通行費）、公車（這班到首爾站嗎、請告訴我什麼時候下車）與儲值那句，依症狀的藥局、Olive Young 與退稅，還有餐廳點餐與過敏卡。大字韓文、免帳號。 (updated 2027-01-01)
+- [首爾地鐵路線圖2026中文版｜機場鐵道・2–6號線](https://koreatravelbible.com/tw/tools/seoul-transit-map/) — 只畫觀光客真正會搭的首爾路線。仁川出發的 AREX、2 號線環狀線、宮殿與明洞的 3·4 號線、5·6 號線，以及 6001/6002/6015 與深夜巴士 N 的發車時刻。站名中英日韓併記。 (updated 2027-01-01)
+- [首爾地鐵票價2026：氣候同行卡 vs T-money哪個划算？](https://koreatravelbible.com/tw/tools/subway-cost-calc/) — 首爾機場巴士多少錢？2026 票價：巴士 ₩17,000–18,000、AREX 直達 ₩13,000、地鐵 ₩1,550。氣候同行卡對你的天數划算嗎？選天數、趟數與機場來回，1 秒算出便宜的方案。免費、免登入。 (updated 2027-01-01)
 - [2026 韓國掃碼付款：TWQR・LINE Pay 哪裡能付](https://koreatravelbible.com/tw/twqr-linepay-korea-2026/) — 韓國店家的 QR 有三條軌道：TWQR（台灣Pay・悠遊付・icash Pay 走 Paybooc）、ZeroPay／HIVEX（全支付主掃）、LINE Pay 合作店。三個錢包各自認哪張貼紙、手續費、綁定與切換國家、刷不過的 5 個原因與 30 秒處置、現金與 WOWPASS 保底。核對日 2026-11-28。 (updated 2026-12-23)
 
 ## Free tools (nine) and the embeddable widget (14)
@@ -267,29 +267,29 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ## Travel alerts — the dated issue timeline (5)
 
-- [12/31(周四)：无休园·105/109已核对，跨年夜](https://cn.koreatravelbible.com/alerts/) — 核对105/109处（4处每周核对）在12/31(周四)无休息，全部开放。今晚广安里倒数23:50、N首尔塔缆车到24:00、宗庙定时导览。1/1有6处休息。 (updated 2026-12-31)
-- [Thu 31 Dec: no closure; 105/109 checked, countdown night](https://koreatravelbible.com/en/alerts/) — 105/109 confirmed (4 checked weekly): no closure Thu 31 Dec. Tonight Gwangalli countdown 23:50, N Seoul Tower cable car to 24:00, Jongmyo tours. 1 Jan: 6 close. (updated 2026-12-31)
-- [Jue 31 dic: sin cierres; 105/109 confirmados, nochevieja](https://koreatravelbible.com/es/alerts/) — 105/109 confirmados (4 semanales) sin cierre el jue 31 dic. Gwangalli 23:50, cable N Seoul Tower 24:00, turnos Jongmyo. 1 ene: 6 cierran. (updated 2026-12-31)
-- [31日(木): 休みゼロ・105/109確認、カウントダウン](https://koreatravelbible.com/ja/alerts/) — 確認した105/109か所（4か所は週次確認）は12/31(木)休みゼロ。今夜は広安里カウントダウン23:50、Nソウルタワーケーブルカー24:00、宗廟時間制観覧。1/1は6か所休み。 (updated 2026-12-31)
-- [12/31(四)：休園0・105/109已核對，跨年倒數夜](https://koreatravelbible.com/tw/alerts/) — 核對105/109處（4處每週核對）在12/31(四)無休息，全數開放。今晚廣安里倒數23:50、N首爾塔纜車到24:00、宗廟定時導覽。1/1有6處休息。 (updated 2026-12-31)
+- [1/1(周五)元旦：6处休息·105/109已核对，济州大雪强风](https://cn.koreatravelbible.com/alerts/) — 元旦1月1日（周五）：核对的105/109处有6处休息（DDP、现代首尔、真珠屋、国立中央博物馆、Leeum、MMCA首尔），93处营业、6处有公告。济州中山间大雪注意报03:30。 (updated 2027-01-01)
+- [Fri 1 Jan: six closed on New Year's Day; 105/109 checked](https://koreatravelbible.com/en/alerts/) — New Year's Day, Fri 1 Jan: 6 of the 109 closed (DDP, Hyundai Seoul, Jinju-jip, Leeum, MMCA Seoul); 93 open, 6 notice. Jeju mid-mountain snow advisory 03:30. (updated 2027-01-01)
+- [Vie 1 ene: cierran 6 en Año Nuevo; 105/109 confirmados](https://koreatravelbible.com/es/alerts/) — Año Nuevo, vie 1 ene: 6 de los 109 cerrados (DDP, Hyundai Seoul, Leeum, MMCA Seúl); 93 abiertos, 6 con aviso. Nevada fuerte en la media montaña de Jeju 03:30. (updated 2027-01-01)
+- [1日(金)元日：6か所休み、105/109・済州大雪](https://koreatravelbible.com/ja/alerts/) — 元日の1月1日（金）：確認した105/109か所のうち6か所が休み（DDP・ザ・現代ソウル・真珠屋・国立中央博物館・リーウム・MMCAソウル）、営業93・告知あり6。済州中山間大雪注意報03:30。 (updated 2027-01-01)
+- [1/1(五)元旦：6處休息・105/109已核對，濟州大雪強風](https://koreatravelbible.com/tw/alerts/) — 元旦1月1日（五）：核對的105/109處有6處休息（DDP、現代首爾、真珠屋、國立中央博物館、Leeum、MMCA首爾），93處營業、6處有公告。濟州中山間大雪注意報03:30。 (updated 2027-01-01)
 
 ## Arrival guides in five languages (8)
 
 - [韩国电子入境卡 e-Arrival 2026｜入境前72小时填・免费免打印（首尔攻略）](https://cn.koreatravelbible.com/arrival/) — 电子入境卡在落地前3天开放、免费、提交后72小时有效。K-ETA、eSIM、AREX，还有在韩国真能用的地图 — 以及把这页放进手机主屏幕的按钮。 (updated 2026-12-25)
 - [Korea e-Arrival Card 2026: file it 3 days before you land](https://koreatravelbible.com/en/arrival/) — The free e-Arrival Card opens 3 days before arrival and is valid 72 hours. K-ETA, eSIM, AREX and the map that works in Korea, plus a home-screen button. (updated 2026-12-20)
 - [Tarjeta de llegada a Corea 2026: gratis, 3 días antes](https://koreatravelbible.com/es/arrival/) — La tarjeta de llegada electrónica se abre 3 días antes de aterrizar, es gratis y vale 72 horas. K-ETA, eSIM, AREX y el mapa que sí funciona en Corea. (updated 2026-12-20)
-- [Llegar de madrugada a Incheon: tren o bus nocturno](https://koreatravelbible.com/es/tools/night-arrival/) — Último AREX 22:48 T1 / 22:40 T2; buses nocturnos hasta las 02:10 en T1 y las 01:50 en T2, sin bus hasta las 03:40 / 03:20 y taxi por zona. Revisado 2026-12-09. (updated 2026-12-31)
+- [Llegar de madrugada a Incheon: tren o bus nocturno](https://koreatravelbible.com/es/tools/night-arrival/) — Último AREX 22:48 T1 / 22:40 T2; buses nocturnos hasta las 02:10 en T1 y las 01:50 en T2, sin bus hasta las 03:40 / 03:20 y taxi por zona. Revisado 2026-12-09. (updated 2027-01-01)
 - [韓国 電子入国申告書（e-Arrival Card）2026｜到着3日前から・無料・72時間有効](https://koreatravelbible.com/ja/arrival/) — 電子入国申告書は到着の3日前から無料で提出でき、提出後72時間有効。K-ETA・eSIM・AREX・韓国で動く地図 — そして、このページをホーム画面に置くボタンまで。 (updated 2026-12-20)
-- [仁川空港 深夜 明洞への行き方｜終電・深夜バス](https://koreatravelbible.com/ja/tools/night-arrival/) — 仁川空港の終電はT1 22:48・T2 22:40、ソウル駅行き各駅停車は23:38・23:32。そのあとの深夜バスはT1 02:10・T2 01:50まで、T1は03:40・T2は03:20まで空白、その後タクシー。2026年12月9日確認。 (updated 2026-12-31)
+- [仁川空港 深夜 明洞への行き方｜終電・深夜バス](https://koreatravelbible.com/ja/tools/night-arrival/) — 仁川空港の終電はT1 22:48・T2 22:40、ソウル駅行き各駅停車は23:38・23:32。そのあとの深夜バスはT1 02:10・T2 01:50まで、T1は03:40・T2は03:20まで空白、その後タクシー。2026年12月9日確認。 (updated 2027-01-01)
 - [韓國電子入境卡 e-Arrival Card 2026｜落地前3天填寫・免費・72小時有效](https://koreatravelbible.com/tw/arrival/) — 電子入境卡在落地前3天開放、免費、送出後72小時有效。K-ETA、eSIM、AREX，還有在韓國真的能用的地圖 — 以及把這頁放進手機主畫面的按鈕。 (updated 2026-12-20)
-- [仁川機場半夜到首爾怎麼去？末班車・深夜巴士](https://koreatravelbible.com/tw/tools/night-arrival/) — 仁川機場末班車：T1 22:48、T2 22:40；往首爾站普通車 23:38、23:32。之後深夜巴士開到 T1 02:10、T2 01:50，接著 T1 空到 03:40、T2 空到 03:20，再來只能計程車。2026 年 12 月 9 日確認。 (updated 2026-12-31)
+- [仁川機場半夜到首爾怎麼去？末班車・深夜巴士](https://koreatravelbible.com/tw/tools/night-arrival/) — 仁川機場末班車：T1 22:48、T2 22:40；往首爾站普通車 23:38、23:32。之後深夜巴士開到 T1 02:10、T2 01:50，接著 T1 空到 03:40、T2 空到 03:20，再來只能計程車。2026 年 12 月 9 日確認。 (updated 2027-01-01)
 
-## Long-tail pages under /near/ (areas, closing days, public holidays) (280)
+## Long-tail pages under /near/ (areas, closing days, public holidays) (285)
 
 
 ### English · other
 
-- [Area guides: Seoul, Busan, Jeju](https://koreatravelbible.com/near/) — 54 verified place lists for Seoul, Busan and Jeju, re-checked on 2027-01-01: areas, rainy-day and evening plans, public holidays and weekly closing days. (updated 2027-01-01)
+- [Area guides: Seoul, Busan, Jeju](https://koreatravelbible.com/near/) — 55 verified place lists for Seoul, Busan and Jeju, re-checked on 2027-01-01: areas, rainy-day and evening plans, public holidays and weekly closing days. (updated 2027-01-01)
 
 ### English · Busan
 
@@ -343,6 +343,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [23 night spots · Seoul](https://koreatravelbible.com/near/seoul/night/) — 23 places open into the night in Seoul, re-checked on 2027-01-01: name, address and a map link. Hours and prices are open free. (updated 2027-01-01)
 - [Open early in Seoul: 4 places by 9am, checked](https://koreatravelbible.com/near/seoul/open-early/) — 4 food and cafe places in Seoul open by 9am, checked 2027-01-01: opening time, address and map link. All free. (updated 2027-01-01)
 - [23 rainy-day places · Seoul](https://koreatravelbible.com/near/seoul/rainy-day/) — 23 rainy-day places in Seoul, re-checked on 2027-01-01: name, address and a map link. Hours and prices are open free. (updated 2027-01-01)
+- [3 checked places · Samseong & COEX, Seoul](https://koreatravelbible.com/near/seoul/samseong-coex/) — 3 places in Samseong & COEX, Seoul, each re-checked on 2027-01-01: name, address and a map link. Hours, prices and tips are open free. (updated 2027-01-01)
 - [Seongsu-dong, Seoul: 10 places, hours & prices — free](https://koreatravelbible.com/near/seoul/seongsu/) — Seongsu-dong, Seoul: Seoul Forest, Daelim Changgo, Yeonmujang-gil. 10 checked on 2027-01-01: hours, prices, 4 solo-OK, 3 rain-proof. All 109 free. (updated 2027-01-01)
 - [3 cafes · Seongsu, Seoul](https://koreatravelbible.com/near/seoul/seongsu/cafe/) — 3 cafes in Seongsu, Seoul, checked 2027-01-01: name, address, map link; hours, prices and tips open free. (updated 2027-01-01)
 - [4 palaces & views · Seongsu, Seoul](https://koreatravelbible.com/near/seoul/seongsu/culture/) — 4 palaces, views & culture in Seongsu, Seoul, checked 2027-01-01: name, address, map link; hours, prices and tips open free. (updated 2027-01-01)
@@ -357,7 +358,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ### 日本語 · other
 
-- [エリア別リスト：ソウル・釜山・済州](https://koreatravelbible.com/ja/near/) — 54本の確認済みリスト（2027-01-01時点）。エリア別、雨の日・夜、祝日の営業、定休日をソウル・釜山・済州でまとめています。 (updated 2027-01-01)
+- [エリア別リスト：ソウル・釜山・済州](https://koreatravelbible.com/ja/near/) — 55本の確認済みリスト（2027-01-01時点）。エリア別、雨の日・夜、祝日の営業、定休日をソウル・釜山・済州でまとめています。 (updated 2027-01-01)
 
 ### 日本語 · Busan
 
@@ -411,6 +412,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [ソウルの夜も楽しめるスポット23選｜ソウル攻略](https://koreatravelbible.com/ja/near/seoul/night/) — ソウルの夜23か所を2027-01-01に照合。名称・住所・地図リンクのみ。営業時間・料金も無料で読めます。 (updated 2027-01-01)
 - [ソウル 朝早く開く4選・9時まで｜ソウル攻略](https://koreatravelbible.com/ja/near/seoul/open-early/) — ソウルで朝9時までに開く飲食4か所を2027-01-01に照合。開店時間・住所・地図つき。すべて無料。 (updated 2027-01-01)
 - [ソウルの雨の日スポット23選｜ソウル攻略](https://koreatravelbible.com/ja/near/seoul/rainy-day/) — ソウルの雨の日23か所を2027-01-01に照合。名称・住所・地図リンクのみ。営業時間・料金も無料で読めます。 (updated 2027-01-01)
+- [ソウル・三成・COEXの確認済みスポット3選](https://koreatravelbible.com/ja/near/seoul/samseong-coex/) — ソウル・三成・COEXの3か所を2027-01-01に運営者の公開情報と照合。名称・住所・地図リンクのみ。営業時間・料金・コツも無料で読めます。 (updated 2027-01-01)
 - [聖水洞10か所・料金と時間｜無料｜ソウル攻略](https://koreatravelbible.com/ja/near/seoul/seongsu/) — ソウル・聖水洞の10か所。ソウルの森・大林倉庫・練武場通りなど、すべて2027-01-01に運営者の公開情報と照合済み。営業時間・料金・お一人様4か所・雨の日3か所も無料で読めます。 (updated 2027-01-01)
 - [ソウル・聖水のカフェ3選（確認済み）｜ソウル攻略](https://koreatravelbible.com/ja/near/seoul/seongsu/cafe/) — ソウル・聖水のカフェ3か所を2027-01-01に照合。名称・住所・地図リンクのみ。営業時間・料金・コツも無料で読めます。 (updated 2027-01-01)
 - [ソウル・聖水の王宮・景色4選（確認済み）](https://koreatravelbible.com/ja/near/seoul/seongsu/culture/) — ソウル・聖水の王宮・景色・文化4か所を2027-01-01に照合。名称・住所・地図リンクのみ。営業時間・料金・コツも無料で読めます。 (updated 2027-01-01)
@@ -425,7 +427,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ### 繁體中文 · other
 
-- [分區清單：首爾・釜山・濟州](https://koreatravelbible.com/tw/near/) — 54份已查證清單（2027-01-01）：分區、雨天與夜間、國定假日營業、每週公休，涵蓋首爾・釜山・濟州。 (updated 2027-01-01)
+- [分區清單：首爾・釜山・濟州](https://koreatravelbible.com/tw/near/) — 55份已查證清單（2027-01-01）：分區、雨天與夜間、國定假日營業、每週公休，涵蓋首爾・釜山・濟州。 (updated 2027-01-01)
 
 ### 繁體中文 · Busan
 
@@ -479,6 +481,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [首爾夜間可去景點23選](https://koreatravelbible.com/tw/near/seoul/night/) — 首爾夜間23處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格全部免費。 (updated 2027-01-01)
 - [首爾一早開門4處・9點前](https://koreatravelbible.com/tw/near/seoul/open-early/) — 首爾早上9點前就開的餐飲4處於2027-01-01查證。開門時間、地址與地圖連結，全部免費。 (updated 2027-01-01)
 - [首爾雨天景點23選](https://koreatravelbible.com/tw/near/seoul/rainy-day/) — 首爾雨天23處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格全部免費。 (updated 2027-01-01)
+- [首爾・三成・COEX已查證景點3選](https://koreatravelbible.com/tw/near/seoul/samseong-coex/) — 首爾・三成・COEX3處地點於2027-01-01對照業者公開資訊查證。只列名稱、地址與地圖連結；營業時間、價格與小撇步全部免費。 (updated 2027-01-01)
 - [聖水洞10處·營業時間與價格｜免費](https://koreatravelbible.com/tw/near/seoul/seongsu/) — 首爾・聖水洞的10處：首爾林、大林倉庫、練兵場街等，全部於2027-01-01對照業者公開資訊查證。營業時間、價格、一人用餐4處、雨天3處全部免費。 (updated 2027-01-01)
 - [首爾・聖水咖啡3選（已查證）](https://koreatravelbible.com/tw/near/seoul/seongsu/cafe/) — 首爾・聖水咖啡廳3處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格與小撇步全部免費。 (updated 2027-01-01)
 - [首爾・聖水宮殿・景觀4選（已查證）](https://koreatravelbible.com/tw/near/seoul/seongsu/culture/) — 首爾・聖水宮殿・景觀・文化4處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格與小撇步全部免費。 (updated 2027-01-01)
@@ -493,7 +496,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ### Español · other
 
-- [Guías por zona: Seúl, Busan y Jeju](https://koreatravelbible.com/es/near/) — 54 listas de lugares verificados en Seúl, Busan y Jeju, revisadas el 2027-01-01: zonas, lluvia y noche, festivos y cierres semanales. (updated 2027-01-01)
+- [Guías por zona: Seúl, Busan y Jeju](https://koreatravelbible.com/es/near/) — 55 listas de lugares verificados en Seúl, Busan y Jeju, revisadas el 2027-01-01: zonas, lluvia y noche, festivos y cierres semanales. (updated 2027-01-01)
 
 ### Español · Busan
 
@@ -547,6 +550,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [23 lugares abiertos de noche · Seúl](https://koreatravelbible.com/es/near/seoul/night/) — 23 lugares abiertos de noche en Seúl, revisados el 2027-01-01: nombre y mapa. Horarios y precios, gratis. (updated 2027-01-01)
 - [Abierto temprano en Seúl: 4 lugares antes de las 9](https://koreatravelbible.com/es/near/seoul/open-early/) — 4 lugares de comida en Seúl abiertos antes de las 9, revisados el 2027-01-01: hora, dirección y mapa. Gratis. (updated 2027-01-01)
 - [23 planes para días de lluvia · Seúl](https://koreatravelbible.com/es/near/seoul/rainy-day/) — 23 planes para días de lluvia en Seúl, revisados el 2027-01-01: nombre y mapa. Horarios y precios, gratis. (updated 2027-01-01)
+- [3 lugares verificados · Samseong & COEX, Seúl](https://koreatravelbible.com/es/near/seoul/samseong-coex/) — 3 lugares en Samseong & COEX, Seúl, revisados el 2027-01-01: nombre, dirección y enlace al mapa. Horarios, precios y consejos, gratis. (updated 2027-01-01)
 - [Seongsu-dong, Seúl: 10 lugares, gratis](https://koreatravelbible.com/es/near/seoul/seongsu/) — Seongsu-dong, Seúl: el parque Seoul Forest, Daelim Changgo y Yeonmujang-gil. 10 lugares (2027-01-01): horario, precio, 4 para uno, 3 bajo techo. Gratis. (updated 2027-01-01)
 - [3 cafeterías · Seongsu, Seúl](https://koreatravelbible.com/es/near/seoul/seongsu/cafe/) — 3 lugares de cafeterías en Seongsu, Seúl, revisados el 2027-01-01: nombre y mapa. Horarios y precios, gratis. (updated 2027-01-01)
 - [4 palacios y vistas · Seongsu, Seúl](https://koreatravelbible.com/es/near/seoul/seongsu/culture/) — 4 lugares de palacios, vistas y cultura en Seongsu, Seúl, revisados el 2027-01-01: nombre y mapa. Horarios y precios, gratis. (updated 2027-01-01)
@@ -561,7 +565,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 ### 简体中文 · other
 
-- [分区清单：首尔・釜山・济州](https://cn.koreatravelbible.com/near/) — 54份已核实清单（2027-01-01）：分区、雨天与夜间、休息日营业、每周闭馆，覆盖首尔・釜山・济州。 (updated 2027-01-01)
+- [分区清单：首尔・釜山・济州](https://cn.koreatravelbible.com/near/) — 55份已核实清单（2027-01-01）：分区、雨天与夜间、休息日营业、每周闭馆，覆盖首尔・釜山・济州。 (updated 2027-01-01)
 
 ### 简体中文 · Busan
 
@@ -615,6 +619,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [首尔夜间可去地点23个](https://cn.koreatravelbible.com/near/seoul/night/) — 首尔夜间23个地点均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。 (updated 2027-01-01)
 - [首尔一早开门4个・9点前](https://cn.koreatravelbible.com/near/seoul/open-early/) — 首尔早上9点前就开的餐饮4个均于2027-01-01核实。开门时间、地址和地图链接，全部免费。 (updated 2027-01-01)
 - [首尔雨天去处23个](https://cn.koreatravelbible.com/near/seoul/rainy-day/) — 首尔雨天23个去处均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格全部免费。 (updated 2027-01-01)
+- [首尔・三成·COEX已核实地点3个](https://cn.koreatravelbible.com/near/seoul/samseong-coex/) — 首尔・三成·COEX3个地点均于2027-01-01对照运营方公开信息核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。 (updated 2027-01-01)
 - [圣水洞10处·营业时间与价格｜免费](https://cn.koreatravelbible.com/near/seoul/seongsu/) — 首尔・圣水洞的10处：首尔林、大林仓库、练兵场街等，全部于2027-01-01对照运营方公开信息核实。营业时间、价格、一个人吃饭4处、雨天3处全部免费。 (updated 2027-01-01)
 - [首尔・圣水咖啡3个（已核实）](https://cn.koreatravelbible.com/near/seoul/seongsu/cafe/) — 首尔・圣水咖啡馆3个均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。 (updated 2027-01-01)
 - [首尔・圣水宫殿・景观4个（已核实）](https://cn.koreatravelbible.com/near/seoul/seongsu/culture/) — 首尔・圣水宫殿・景观・文化4个均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。 (updated 2027-01-01)
@@ -681,7 +686,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [Is Seongsan Ilchulbong Peak open today?](https://koreatravelbible.com/spot/seongsan-ilchulbong-peak/) — Yes — Seongsan Ilchulbong Peak was open on Friday 1 January 2027. Hours, closing days and price, checked 2027-01-01 KST — with the official source. (updated 2027-01-01)
 - [Korea closing days & solo dining: 109 places in numbers](https://koreatravelbible.com/stats/) — Only 12 of 109 checked places in Seoul, Busan and Jeju close the same weekday weekly. Solo dining: 38 of 40 checked accept one person. Checked 2026-12-28. (updated 2026-12-23)
 - [Stay one-page: today's open places, alerts, print card](https://koreatravelbible.com/stay/) — Enter a stay name and area: a free page with today's open places nearby, live alerts, maps, a check-in message in EN, ZH and JA, and an A4 print card. (updated 2026-12-31)
-- [Korea Now wire — JSON feed and citation rules](https://koreatravelbible.com/wire/) — Korea Travel Bible's Korea Now wire: one-line Korea travel alerts as JSON Feed 1.1 and RSS, in five languages, with official sources, glance and speak fields. (updated 2026-12-31)
+- [Korea Now wire — JSON feed and citation rules](https://koreatravelbible.com/wire/) — Korea Travel Bible's Korea Now wire: one-line Korea travel alerts as JSON Feed 1.1 and RSS, in five languages, with official sources, glance and speak fields. (updated 2027-01-01)
 
 ## Not in this file
 
