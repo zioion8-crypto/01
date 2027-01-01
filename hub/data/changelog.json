@@ -2,7 +2,7 @@
  "meta": {
   "id": "ktb-changelog",
   "title": "Korea Travel Bible — verified change log",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "windowDays": 7,
   "rule": "Every entry is a fact checked against an official notice, the repository data or a live reading, with its KST time and source link. Corrections stay after the fact is fixed; nothing is edited out. No speculation, no third-party blog links, no personal data.",
   "types": {
@@ -37,6 +37,29 @@
   }
  },
  "items": [
+  {
+   "id": "2027-01-02-wire-alerts-105-of-109",
+   "date": "2027-01-02",
+   "time": "08:18 KST",
+   "type": "correction",
+   "text": {
+    "en": "Our /wire/ feeds and /alerts/ pages in all five languages said every one of the 109 places was open on 2 January. That overstated it: 98 are open, 7 open with a notice and 4 street-level anchors are unconfirmed (checked weekly), with no regular closure. Corrected in all five languages of the wire, the alerts pages, the home banner and the feed.",
+    "ja": "5言語の /wire/ と /alerts/ が1月2日を「109か所すべて営業」と表記していました。正しくは定休なし・98か所営業・7か所お知らせ付き・4か所未確認（週次確認）です。ワイヤー、アラートページ、ホームの見出し、フィードの5言語版を訂正しました。",
+    "tw": "五種語言的 /wire/ 與 /alerts/ 版把 1 月 2 日寫成「109 處全開」。正確是無定期休館：98 處營業、7 處有公告、4 處未確認（每週核對）。已更正五種語言的 wire、警示頁、首頁標題與 RSS。",
+    "cn": "五个语言版本的 /wire/ 与 /alerts/ 版把 1 月 2 日写成“109 处全开”。正确的是无定期休馆：98 处营业、7 处有公告、4 处未确认（每周核对）。已更正五种语言的 wire、警示页、首页标题与 RSS。",
+    "es": "Los feeds /wire/ y las páginas /alerts/ en los cinco idiomas decían «los 109 abiertos» para el 2 de enero. Lo correcto: sin cierre habitual, 98 abiertos, 7 con aviso y 4 puntos de calle sin confirmar (cada semana). Corregido en los cinco idiomas del wire, las páginas de avisos, la cabecera de portada y el RSS."
+   },
+   "source": {
+    "label": {
+     "en": "Open Today — 105/109 checked (98 open, 7 notice, 4 unconfirmed)",
+     "ja": "今日の109スポット（105/109確認：営業98・お知らせ付き7・未確認4）",
+     "tw": "今日 109 處清單（105/109 已核對：營業 98、公告 7、未確認 4）",
+     "cn": "今日 109 个地点（105/109 已核对：营业 98、公告 7、未确认 4）",
+     "es": "Open Today — 105/109 comprobados (98 abiertos, 7 aviso, 4 sin confirmar)"
+    },
+    "url": "https://koreatravelbible.com/open-today/"
+   }
+  },
   {
    "id": "2027-01-01-en-guide-merged-into-home",
    "date": "2027-01-01",

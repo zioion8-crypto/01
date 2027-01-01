@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "ja",
     "canonical": "https://koreatravelbible.com/ja/alerts/",
-    "updated": "2027-01-02T06:55:50+09:00",
+    "updated": "2027-01-02T08:18:39+09:00",
     "checked": "2027-01-02T06:20:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -57,17 +57,17 @@
     {
       "id": "tag:koreatravelbible.com,2027:wire/mappack-closures-2027-01-02/ja",
       "url": "https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-02",
-      "title": "本日1/2：109か所に休業なし — すべて営業（1月1日は105/109確認）",
-      "summary": "2027年1月2日（土）、確認済み109か所のうち定期休業で閉まる場所はなく、109か所すべてが営業しています。1月1日の毎日確認は105/109（営業93、お知らせ付き6、元日の休業6）で、4か所は毎週確認です。土曜日の時間は国立中央博物館09:30–21:00、MMCAソウル10:00–21:00、宗廟一般観覧09:00–17:30、景福宮09:00–17:00。Nソウルタワー展望台は1月1日〜3月31日休館（ケーブルカー06:00–23:00）。1月3日（日）は6か所（#1·10·39·49·53·102）が休みです。",
-      "content_text": "本日1/2：109か所に休業なし — すべて営業（1月1日は105/109確認）\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-02 06:20 KST確認）https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-02\n→ 今日の営業リスト：https://koreatravelbible.com/ja/open-today/",
+      "title": "ソウル109スポット（1/2）：定休0 — 98営業・注意7・未確認4",
+      "summary": "2027年1月2日（土）、確認済みの109か所のうち定期休業で閉まる場所はありません。98か所が営業、7か所がお知らせ付きで営業（Nソウルタワー展望台の1月1日〜3月31日休館を含む）、4か所の街頭アンカーは週次確認のため未確認です。2日の毎日確認は105/109を確認（営業98、お知らせ付き7）。土曜日の時間は国立中央博物館09:30–21:00、MMCAソウル10:00–21:00、宗廟一般観覧09:00–17:30、景福宮09:00–17:00。Nソウルタワー展望台は1月1日〜3月31日休館（ケーブルカー06:00–23:00）。1月3日（日）は6か所（#1·10·39·49·53·102）が休みです。",
+      "content_text": "ソウル109スポット（1/2）：定休0 — 98営業・注意7・未確認4\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-02 06:20 KST確認）https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-02\n→ 今日の営業リスト：https://koreatravelbible.com/ja/open-today/",
       "date_published": "2027-01-02T00:30:00+09:00",
-      "date_modified": "2027-01-02T00:30:00+09:00",
+      "date_modified": "2027-01-02T08:18:39+09:00",
       "language": "ja",
       "tags": [
         "venue"
       ],
-      "glance": "本日：休業なし・109か所すべて営業（1日は105/109確認）",
-      "speak": "今日、1月2日土曜日は休みの場所はありません。109か所すべて営業しています。",
+      "glance": "本日：定休0 — 98営業・注意7・未確認4",
+      "speak": "今日、1月2日土曜日は定期休業の場所はありません。98か所が営業、7か所がお知らせ付き、4か所は未確認です。",
       "_wire": {
         "eventId": "mappack-closures-2027-01-02",
         "flashId": "mappack-closures-2027-01-02",
@@ -83,23 +83,29 @@
           {
             "name": "Korea Travel Bible — Open Today (109 places, daily check)",
             "url": "https://koreatravelbible.com/open-today/",
-            "ref": "Daily check, 105/109 confirmed, 1 Jan 2027; weekly closing-day rules show no Saturday closure for 2 Jan 2027",
+            "ref": "Daily check, 105/109 confirmed, 2 Jan 2027 (98 open, 7 notice, 4 weekly); weekly closing-day rules show no Saturday closure for 2 Jan 2027",
             "checkedAt": "2027-01-02T06:20:00+09:00",
             "official": true
           }
         ],
         "citation": {
           "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-02 06:20 KST確認）https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-02",
-          "long": "2027年1月2日（土）、確認済み109か所のうち定期休業で閉まる場所はなく、109か所すべてが営業しています。1月1日の毎日確認は105/109（営業93、お知らせ付き6、元日の休業6）で、4か所は毎週確認です。土曜日の時間は国立中央博物館09:30–21:00、MMCAソウル10:00–21:00、宗廟一般観覧09:00–17:30、景福宮09:00–17:00。Nソウルタワー展望台は1月1日〜3月31日休館（ケーブルカー06:00–23:00）。1月3日（日）は6か所（#1·10·39·49·53·102）が休みです。 公式出典：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 1 Jan 2027; weekly closing-day rules show no Saturday closure for 2 Jan 2027（2027-01-02 06:20 KST）。Korea Travel Bible（Korea Now）が2027-01-02 06:20 KSTに確認：https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-02"
+          "long": "2027年1月2日（土）、確認済みの109か所のうち定期休業で閉まる場所はありません。98か所が営業、7か所がお知らせ付きで営業（Nソウルタワー展望台の1月1日〜3月31日休館を含む）、4か所の街頭アンカーは週次確認のため未確認です。2日の毎日確認は105/109を確認（営業98、お知らせ付き7）。土曜日の時間は国立中央博物館09:30–21:00、MMCAソウル10:00–21:00、宗廟一般観覧09:00–17:30、景福宮09:00–17:00。Nソウルタワー展望台は1月1日〜3月31日休館（ケーブルカー06:00–23:00）。1月3日（日）は6か所（#1·10·39·49·53·102）が休みです。 公式出典：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 2 Jan 2027 (98 open, 7 notice, 4 weekly); weekly closing-day rules show no Saturday closure for 2 Jan 2027（2027-01-02 06:20 KST）。Korea Travel Bible（Korea Now）が2027-01-02 06:20 KSTに確認：https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-02"
         },
         "next": {
           "label": "Today's open list",
           "url": "https://koreatravelbible.com/ja/open-today/",
           "line": "→ 今日の営業リスト：https://koreatravelbible.com/ja/open-today/"
         },
-        "corrections": [],
-        "rev": 1,
-        "contentHash": "sha256:6635e5e8dbf9978c4d3abd4dd932d67c71858e5dee9716b2ee9e1b352acb4409"
+        "corrections": [
+          {
+            "at": "2027-01-02T08:18:00+09:00",
+            "reason": "5言語の /wire/ と /alerts/ が1月2日を「109か所すべて営業」と表記していました。正しくは定休なし・98か所営業・7か所お知らせ付き・4か所未確認（週次確認）です。ワイヤー、アラートページ、ホームの見出し、フィードの5言語版を訂正しました。",
+            "changelog": "https://koreatravelbible.com/changelog/#2027-01-02-wire-alerts-105-of-109"
+          }
+        ],
+        "rev": 2,
+        "contentHash": "sha256:17d5f081ebfe0e918feb168519af94757af003d1f8a868af72a728e5ece03695"
       }
     },
     {

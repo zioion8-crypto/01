@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "cn",
     "canonical": "https://cn.koreatravelbible.com/alerts/",
-    "updated": "2027-01-02T06:55:50+09:00",
+    "updated": "2027-01-02T08:18:39+09:00",
     "checked": "2027-01-02T06:20:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -57,17 +57,17 @@
     {
       "id": "tag:koreatravelbible.com,2027:wire/mappack-closures-2027-01-02/cn",
       "url": "https://cn.koreatravelbible.com/alerts/#mappack-closures-2027-01-02",
-      "title": "今日1/2：109处无休馆 — 全部营业（1月1日确认105/109）",
-      "summary": "2027年1月2日（周六），已核对的109处没有定期休馆的店，109处全部营业。1月1日的每日核对为105/109（营业93、有公告6、元旦休馆6），4处街边点位每周核对。周六时间包括国立中央博物馆09:30–21:00、MMCA首尔10:00–21:00、宗庙一般参观09:00–17:30、景福宫09:00–17:00；N首尔塔观景台1月1日至3月31日休馆（缆车06:00–23:00）。1月3日（周日）有六处（#1·10·39·49·53·102）休息。",
-      "content_text": "今日1/2：109处无休馆 — 全部营业（1月1日确认105/109）\n来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-02 06:20 KST 核对）https://cn.koreatravelbible.com/alerts/#mappack-closures-2027-01-02\n→ 今日营业清单：https://cn.koreatravelbible.com/open-today/",
+      "title": "首尔109景点（1/2）：公休0 — 98营业・注意7・未确认4",
+      "summary": "2027年1月2日（周六），已核对的109处没有定期休馆的店：98处营业、7处有公告（含N首尔塔观景台1月1日至3月31日休馆）、4处街边点位未确认（每周核对）。2日的每日核对确认105/109（营业98、有公告7）。周六时间包括国立中央博物馆09:30–21:00、MMCA首尔10:00–21:00、宗庙一般参观09:00–17:30、景福宫09:00–17:00；N首尔塔观景台1月1日至3月31日休馆（缆车06:00–23:00）。1月3日（周日）有六处（#1·10·39·49·53·102）休息。",
+      "content_text": "首尔109景点（1/2）：公休0 — 98营业・注意7・未确认4\n来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-02 06:20 KST 核对）https://cn.koreatravelbible.com/alerts/#mappack-closures-2027-01-02\n→ 今日营业清单：https://cn.koreatravelbible.com/open-today/",
       "date_published": "2027-01-02T00:30:00+09:00",
-      "date_modified": "2027-01-02T00:30:00+09:00",
+      "date_modified": "2027-01-02T08:18:39+09:00",
       "language": "zh-Hans-CN",
       "tags": [
         "venue"
       ],
-      "glance": "今日：无休馆·109处全部营业（1日确认105/109）",
-      "speak": "今天一月二日周六没有店家休息。一百零九处全部营业。",
+      "glance": "今日：公休0 — 98营业・注意7・未确认4",
+      "speak": "今天一月二日周六没有定期休馆的店。98处营业、7处有公告、4处未确认。",
       "_wire": {
         "eventId": "mappack-closures-2027-01-02",
         "flashId": "mappack-closures-2027-01-02",
@@ -83,23 +83,29 @@
           {
             "name": "Korea Travel Bible — Open Today (109 places, daily check)",
             "url": "https://koreatravelbible.com/open-today/",
-            "ref": "Daily check, 105/109 confirmed, 1 Jan 2027; weekly closing-day rules show no Saturday closure for 2 Jan 2027",
+            "ref": "Daily check, 105/109 confirmed, 2 Jan 2027 (98 open, 7 notice, 4 weekly); weekly closing-day rules show no Saturday closure for 2 Jan 2027",
             "checkedAt": "2027-01-02T06:20:00+09:00",
             "official": true
           }
         ],
         "citation": {
           "short": "来源：首尔攻略（Korea Travel Bible）— Korea Now /alerts/（2027-01-02 06:20 KST 核对）https://cn.koreatravelbible.com/alerts/#mappack-closures-2027-01-02",
-          "long": "2027年1月2日（周六），已核对的109处没有定期休馆的店，109处全部营业。1月1日的每日核对为105/109（营业93、有公告6、元旦休馆6），4处街边点位每周核对。周六时间包括国立中央博物馆09:30–21:00、MMCA首尔10:00–21:00、宗庙一般参观09:00–17:30、景福宫09:00–17:00；N首尔塔观景台1月1日至3月31日休馆（缆车06:00–23:00）。1月3日（周日）有六处（#1·10·39·49·53·102）休息。 官方来源：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 1 Jan 2027; weekly closing-day rules show no Saturday closure for 2 Jan 2027（2027-01-02 06:20 KST）。首尔攻略（Korea Travel Bible · Korea Now）于 2027-01-02 06:20 KST 核对：https://cn.koreatravelbible.com/alerts/#mappack-closures-2027-01-02"
+          "long": "2027年1月2日（周六），已核对的109处没有定期休馆的店：98处营业、7处有公告（含N首尔塔观景台1月1日至3月31日休馆）、4处街边点位未确认（每周核对）。2日的每日核对确认105/109（营业98、有公告7）。周六时间包括国立中央博物馆09:30–21:00、MMCA首尔10:00–21:00、宗庙一般参观09:00–17:30、景福宫09:00–17:00；N首尔塔观景台1月1日至3月31日休馆（缆车06:00–23:00）。1月3日（周日）有六处（#1·10·39·49·53·102）休息。 官方来源：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 2 Jan 2027 (98 open, 7 notice, 4 weekly); weekly closing-day rules show no Saturday closure for 2 Jan 2027（2027-01-02 06:20 KST）。首尔攻略（Korea Travel Bible · Korea Now）于 2027-01-02 06:20 KST 核对：https://cn.koreatravelbible.com/alerts/#mappack-closures-2027-01-02"
         },
         "next": {
           "label": "Today's open list",
           "url": "https://cn.koreatravelbible.com/open-today/",
           "line": "→ 今日营业清单：https://cn.koreatravelbible.com/open-today/"
         },
-        "corrections": [],
-        "rev": 1,
-        "contentHash": "sha256:dd5baab2459c8a511990fcb75ca59b9dab93d677e877e016c405fb343e507360"
+        "corrections": [
+          {
+            "at": "2027-01-02T08:18:00+09:00",
+            "reason": "五个语言版本的 /wire/ 与 /alerts/ 版把 1 月 2 日写成“109 处全开”。正确的是无定期休馆：98 处营业、7 处有公告、4 处未确认（每周核对）。已更正五种语言的 wire、警示页、首页标题与 RSS。",
+            "changelog": "https://koreatravelbible.com/changelog/#2027-01-02-wire-alerts-105-of-109"
+          }
+        ],
+        "rev": 2,
+        "contentHash": "sha256:317a49d454c09557a0f404e834f828b80e58a18a84c77922e2f2900ed1df7a92"
       }
     },
     {

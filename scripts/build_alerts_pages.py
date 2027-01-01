@@ -2683,7 +2683,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'desc': 'Saturday 2 Jan: none of the 109 closes. Heavy-snow advisory Jeonbuk·Jeonnam·Gyeongnam·Jeju '
                 'highlands·Ulleungdo; Chungnam lifted; wind warning Ulleungdo.',
         'h1': 'Seoul, {en_day}: nobody closes, and the snow advisories pull back from Chungnam and most of Jeju',
-        'badge': 'TODAY — NO CLOSURE: ALL 109 OPEN · HEAVY-SNOW ADVISORY JEONBUK (BUAN WIDO-MYEON 06:20 01-56; GOCHANG '
+        'badge': 'TODAY — NO REGULAR CLOSURE: 98 OPEN · 7 NOTICE · 4 UNCONFIRMED · HEAVY-SNOW ADVISORY JEONBUK (BUAN WIDO-MYEON 06:20 01-56; GOCHANG '
                  '06:00 01-55; GIMJE·JEONGEUP·BUAN EXCEPT WIDO-MYEON 04:40 01-52; JANGSU·IMSIL 04:00 01-51; SUNCHANG '
                  '23:10 01-41), JEONNAM·GWANGJU (GWANGJU WEST·EAST·DAMYANG·JANGSEONG·HWASUN·HAMPYEONG·YEONGGWANG EXCEPT '
                  'NAKWOL-MYEON·NAJU SOUTH-EAST·NORTH-WEST·GOKSEONG NORTH·MUAN NORTH·SOUTH 06:00 01-55), GYEONGNAM '
@@ -2692,9 +2692,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'GANGWON·GYEONGBUK·JEJU·JEONNAM ISLANDS · COLD-WAVE ADVISORY SEOUL·INCHEON·GYEONGGI · JEJU AIRPORT 1 '
                  'PRE-CANCELLED·2 CANCELLED·2 DELAYED',
         'sub': 'Checked {en_long}, {time} KST. Today is Saturday 2 January 2027, the first weekend of the year, and none '
-               'of the checked 109 closes today on a regular day off: all 109 are open. The last daily re-check was on 1 '
-               "January — 105 of the 109 confirmed (93 open, 6 open with a notice, 6 closed for New Year's Day), the "
-               "other four are street-level anchors checked weekly — and today's check runs this morning. Saturday "
+               'of the checked 109 closes today on a regular day off: 98 are open, 7 open with a notice and the other '
+               "four are street-level anchors not yet confirmed (checked weekly). Today's daily check confirmed 105 "
+               'of the 109 — 98 open, 7 open with a notice. Saturday '
                'hours: Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, Jongmyo general viewing '
                '09:00–17:30 (last entry 16:30; Saturday is not a timed-tour day), the National Museum of Korea '
                '09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, '
@@ -2755,9 +2755,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '20:35 to Cheongju; Jin Air LJ942 06:05 from Taipei). Incheon: 360° 4 kt, CAVOK, −7 °C (AMO clear at '
                '06:30, −7.5 °C, north 4 kt, no advisory); Gimhae: 260° 5 kt, 9,999 m, SCT 5,000 ft, −2 °C (AMO partly '
                'cloudy at 06:00, −2.0 °C, west 5 kt, no advisory).',
-        'status_b': 'Today, Saturday 2 January: none of the checked 109 closes — all 109 are open. The last daily '
-                    "re-check was 1 January (105/109 confirmed: 93 open, 6 open with a notice, 6 closed for New Year's "
-                    'Day); the four street-level anchors are checked weekly. Saturday hours: Gyeongbokgung 09:00–17:00 '
+        'status_b': 'Today, Saturday 2 January: none of the checked 109 closes on a regular day off — 98 open, 7 open '
+                    'with a notice, 4 unconfirmed (checked weekly). The daily check on 2 January confirmed 105/109 '
+                    '(98 open, 7 open with a notice). Saturday hours: Gyeongbokgung 09:00–17:00 '
                     '(last entry 16:00), Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), '
                     'the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00, Leeum '
                     '10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00, DDP 10:00–20:00. The N Seoul Tower '
@@ -2779,7 +2779,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     'cancelled (LJ7824 07:55 to Gunsan, LJ7825 10:40 from Gunsan) and 2 delayed; Incheon and Gimhae have '
                     'no advisory.',
         'status_rows': [['Today, Sat 2 Jan',
-                         'No regular closure: all 109 open (105/109 confirmed on 1 Jan, 4 checked weekly). Saturday '
+                         'No regular closure: 98 open, 7 notice, 4 unconfirmed (105/109 checked 2 Jan). Saturday '
                          'hours: National Museum 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing '
                          '09:00–17:30, Gyeongbokgung 09:00–17:00. N Seoul Tower observatory closed 1 Jan–31 Mar. '
                          'Heavy-snow advisory Jeonbuk·Jeonnam·Gyeongnam·Jeju highlands·Ulleungdo; strong-wind warning '
@@ -2795,11 +2795,11 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          'Mon 4: #35·41·61·78 + Tongin lunchbox cafe (Seoul Metro protest 08:00 Seoul Station, 14:00 '
                          'City Hall). Tue 5: #14·22·67. Wed 6: #96·101. Thu 7: no closures.']],
         'go_h': "Today's hours, and the week ahead",
-        'go_lead': 'Saturday 2 January: nobody closes — all 109 are open, Chungnam and the Jeju mid-mountain are lifted, '
+        'go_lead': 'Saturday 2 January: nobody closes on a regular day off — 98 open, 7 notice, 4 unconfirmed; Chungnam and the Jeju mid-mountain are lifted, '
                    'and the only strong-wind warning is Ulleungdo·Dokdo.',
         'go': [['Today, Saturday 2 January',
-                'No regular closure: all 109 are open. 105 of the 109 were re-checked on 1 January; the four '
-                'street-level anchors are checked weekly. Saturday hours: Gyeongbokgung 09:00–17:00 (last entry 16:00), '
+                'No regular closure: 98 open, 7 open with a notice, 4 unconfirmed. The daily check on 2 January confirmed '
+                '105 of the 109; the four street-level anchors are checked weekly. Saturday hours: Gyeongbokgung 09:00–17:00 (last entry 16:00), '
                 'Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30 — Saturday is not a '
                 'timed-tour day), the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul '
                 '10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (last entry 19:00), '
@@ -2887,7 +2887,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '(Yeongdeok·Pohang·Uljin). Seoul: mostly clear, −9 °C at {time} (feels −9 °C), high −3 °C, low −10 °C, '
                  'partly cloudy 0%.'],
                 ['In Seoul today',
-                 'No closures: all 109 are open. Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, '
+                 'No regular closure: 98 open, 7 open with a notice, 4 unconfirmed. Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, '
                  'Jongmyo general viewing 09:00–17:30 (last entry 16:30), National Museum of Korea 09:30–21:00, MMCA '
                  'Seoul 10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. N Seoul Tower cable car '
                  '06:00–23:00 (observatory closed 1 Jan–31 Mar). Seoul Plaza rink 10:00–00:30, Seoul Light Gwanghwamun '
@@ -2908,9 +2908,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '09:00–18:00, with a break from 14:30 to 16:10 and the last order at 17:50; its next Wednesday closure '
                  'is 6 January. The queue is shortest outside the lunch hour.'],
                 ['Is anything closed today?',
-                 'No. None of the checked 109 closes today, Saturday 2 January — all 109 are open. The last daily '
-                 're-check was 1 January (105/109 confirmed: 93 open, 6 open with a notice, 6 closed for New Year’s '
-                 'Day); the other four are street-level anchors checked weekly, and today’s check runs this morning. '
+                 'No. None of the checked 109 closes today on a regular day off — 98 open, 7 open with a notice, 4 '
+                 'unconfirmed (street-level anchors checked weekly). Today’s daily check confirmed 105 of the 109 '
+                 '(98 open, 7 open with a notice). '
                  'Saturday hours: the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul '
                  '10:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), Gyeongbokgung 09:00–17:00 (last '
                  'entry 16:00), Deoksugung 09:00–21:00. The N Seoul Tower observatory is closed 1 January–31 March (the '
@@ -2960,13 +2960,13 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'title': '1/2（土）：休業なし・忠南大雪解除・済州山間のみ',
         'desc': '1月2日（土）、確認済み109か所に定期休業はありません。大雪注意報は全北・全南光州・慶南・済州山間・鬱陵島・独島（忠南・済州中山間は解除）。強風警報は鬱陵島・独島のみ。晴れ時々曇り−3/−10℃。',
         'h1': 'ソウル、{cjk_day}：休業はなく、大雪注意報は忠南と済州の大半から後退',
-        'badge': '本日 — 休業なし：109か所すべて営業 · 大雪注意報 全北（扶安蝟島面 06:20 第01-56号／高敞 06:00 第01-55号／金堤·井邑·扶安(蝟島面を除く) 04:40 '
+        'badge': '本日 — 定休なし：98営業・注意7・未確認4 · 大雪注意報 全北（扶安蝟島面 06:20 第01-56号／高敞 06:00 第01-55号／金堤·井邑·扶安(蝟島面を除く) 04:40 '
                  '第01-52号／長水·任実 04:00 第01-51号／淳昌 23:10 '
                  '第01-41号）·全南光州（光州西部·東部·潭陽·長城·和順·咸平·霊光(落月面を除く)·羅州東南部·西北部·谷城北部·務安北部·南部 06:00 第01-55号）·慶南（咸陽西北部 05:50 '
                  '第01-54号）·鬱陵島·独島 03:00 第01-49号 · 済州山間のみ（中山間は06:00解除 第01-55号）· 強風警報 鬱陵島·独島（3日夜解除予想）· 強風注意報 江原·慶北·済州·全南島嶼 '
                  '· 寒波注意報 ソウル·仁川·京畿 · 済州空港 事前欠航1·欠航2·遅延2',
         'sub': '確認 {es_long} {time} '
-               'KST。今日は2027年1月2日（土）、年の最初の週末で、確認済み109か所のうち定期休業で閉まる場所はありません：109か所すべて営業しています。直近の毎日確認は1月1日で、109か所のうち105か所を確認（営業93・お知らせ付き営業6・元日の休業6）、残り4か所は毎週確認する路上の目印です。今日の確認は今朝行います。土曜日の時間：景福宮 '
+               'KST。今日は2027年1月2日（土）、年の最初の週末で、確認済み109か所のうち定期休業で閉まる場所はありません：98か所が営業、7か所がお知らせ付きで営業、4か所は未確認です。本日の毎日確認で105/109を確認（営業98・お知らせ付き7）、残り4か所は毎週確認する路上の目印です。土曜日の時間：景福宮 '
                '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟の一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 '
                '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                '10:00–20:00（最終入場19:00）、DDP '
@@ -2987,7 +2987,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '金海行き）、欠航2便（ジンエアー LJ7824 07:55 群山行き — 大韓航空 KE5256 共同運航 — とジンエアー LJ7825 10:40 群山上り）、遅延2便（エアロK RF614 20:35 '
                '清州行き、ジンエアー LJ942 06:05 台北発）。仁川：360°4kt、CAVOK、−7℃（AMO 06:30晴れ−7.5℃·北4kt·特報なし）、金海：260°5kt、9,999m、SCT '
                '5,000ft、−2℃（AMO 06:00晴れ時々曇り−2.0℃·西5kt·特報なし）。',
-        'status_b': '本日1月2日（土）：確認済み109か所に定期休業はなく、109か所すべて営業中です。直近の毎日確認は1月1日（105/109確認：営業93·お知らせ付き6·元日の休業6）、路上の4か所は毎週確認です。土曜日の時間：景福宮 '
+        'status_b': '本日1月2日（土）：確認済み109か所に定期休業はなく、98か所が営業・7か所がお知らせ付き・4か所は未確認です。本日の毎日確認は105/109確認（営業98·お知らせ付き7）、残り4か所は毎週確認です。土曜日の時間：景福宮 '
                     '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30）、国立中央博物館 '
                     '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                     '10:00–20:00、DDP '
@@ -2998,7 +2998,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     '06:00：弱い雨と雪、5℃、風310°18kt瞬間30kt、滑走路13·31にウインドシアー。AMO特報3件は2日20:00まで。2日ボード（06:37 KST）は事前欠航1便（BX8686 金海 '
                     '08:50）·欠航2便（LJ7824 07:55 群山行き、LJ7825 10:40 群山上り）·遅延2便。仁川·金海は特報なし。',
         'status_rows': [['本日 1/2（土）',
-                         '定期休業なし：109か所すべて営業（1月1日は105/109確認、4か所は毎週）。土曜日の時間：国立中央博物館 09:30–21:00、MMCAソウル 10:00–21:00、宗廟一般観覧 '
+                         '定期休業なし：98営業・お知らせ付き7・未確認4（2日105/109確認）。土曜日の時間：国立中央博物館 09:30–21:00、MMCAソウル 10:00–21:00、宗廟一般観覧 '
                          '09:00–17:30、景福宮 09:00–17:00。Nソウルタワー展望台は1/1–3/31休館。大雪注意報 全北·全南光州·慶南·済州山間·鬱陵島·独島、強風警報 '
                          '鬱陵島·独島、忠南·済州中山間は解除。'],
                         ['明日 1/3（日）',
@@ -3009,9 +3009,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          '月4日：#35·41·61·78 + 通仁のランチボックスカフェ（ソウル交通公社の集会 08:00 ソウル駅、14:00 '
                          '市庁）。火5日：#14·22·67。水6日：#96·101。木7日：休業なし。']],
         'go_h': '本日の時間と一週間の予定',
-        'go_lead': '1月2日（土）：休業はなく109か所すべて営業。忠南と済州中山間の大雪注意報は解除され、強風警報は鬱陵島·独島だけです。',
+        'go_lead': '1月2日（土）：定休はなく98営業・お知らせ付き7・未確認4。忠南と済州中山間の大雪注意報は解除され、強風警報は鬱陵島·独島だけです。',
         'go': [['本日1月2日（土）',
-                '定期休業はなく109か所すべて営業しています。109か所のうち105か所を1月1日に再確認、路上の4か所は毎週確認です。土曜日の時間：景福宮 09:00–17:00（最終入場16:00）、徳寿宮 '
+                '定期休業はなく、98か所が営業・7か所がお知らせ付き・4か所は未確認です。本日の毎日確認で105か所を確認、残り4か所は毎週確認です。土曜日の時間：景福宮 09:00–17:00（最終入場16:00）、徳寿宮 '
                 '09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 09:30–21:00（土曜夜間開館）、MMCAソウル '
                 '10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 10:00–20:00（最終入場19:00）、DDP '
                 '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー06:00–23:00）。太宗台の無料シャトルは09:30–17:30（水–日）、チャガルチ市場は営業中（次の休みは1月5日火曜）。'],
@@ -3057,7 +3057,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'ソウル·仁川（甕津を除く）·京畿·江原の一部·忠南（天安·鶏龍）·忠北·慶北·世宗北部。乾燥注意報 '
                  '江原東海岸·慶北（盈徳·浦項·蔚珍）。ソウル：おおむね晴れ、{time}時点−9℃（体感−9℃）、最高−3℃、最低−10℃、晴れ時々曇り0%。'],
                 ['本日のソウル',
-                 '休業なし：109か所すべて営業。景福宮 09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30）、国立中央博物館 '
+                 '定休なし：98営業・お知らせ付き7・未確認4。景福宮 09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30）、国立中央博物館 '
                  '09:30–21:00、MMCAソウル 10:00–21:00、ソウルスカイ 10:30–23:00、コエックス水族館 10:00–20:00。Nソウルタワー '
                  'ケーブルカー06:00–23:00（展望台は1/1–3/31休館）。ソウル広場スケートリンク '
                  '10:00–00:30、ソウルライト光化門18:00–23:00、光化門マーケット17:30–22:30、清渓川ランタン18:00–23:00。'],
@@ -3072,7 +3072,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'faq': [['チャメグクスは今日開いていますか？',
                  'はい。済州市のチャメグクスは毎週水曜休みのため、本日1月2日（土）は09:00–18:00（14:30〜16:10休憩、ラストオーダー17:50）で営業しています。次の水曜休みは1月6日です。昼の時間帯を外すと列が短くなります。'],
                 ['今日休みの場所はありますか？',
-                 'いいえ。確認済み109か所のうち本日1月2日（土）に定期休業で閉まる場所はなく、109か所すべて営業しています。直近の毎日確認は1月1日（105/109確認：営業93、お知らせ付き6、元日の休業6）で、他の4か所は毎週確認する路上の目印、本日の確認は今朝行います。土曜日の時間：国立中央博物館 '
+                 'いいえ。確認済み109か所のうち本日1月2日（土）に定期休業で閉まる場所はなく、98か所が営業・7か所がお知らせ付き・4か所は未確認です。本日の毎日確認は105/109確認（営業98、お知らせ付き7）で、他の4か所は毎週確認する路上の目印です。土曜日の時間：国立中央博物館 '
                  '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30）、景福宮 09:00–17:00（最終入場16:00）、徳寿宮 '
                  '09:00–21:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー06:00–23:00）。一覧は無料でアカウントも不要です。'],
                 ['城山日出祭の花火は何時ですか？',
@@ -3102,12 +3102,11 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'title': '1/2（六）：無休館・忠南大雪解除・濟州僅山區',
         'desc': '1 月 2 日（週六）已核對的 109 處沒有定期休館。大雪注意報為全北·全南光州·慶南·濟州山區·鬱陵島·獨島（忠南·濟州中山間已解除）；強風警報僅鬱陵島·獨島。晴時多雲 −3/−10°C。',
         'h1': '首爾，{cjk_day}：無人休館，大雪注意報自忠南與濟州大半退去',
-        'badge': '今日 — 無休館：109 處全部營業 · 大雪注意報 全北（扶安蝟島面 06:20 第01-56號／高敞 06:00 第01-55號／金堤·井邑·扶安(除蝟島面) 04:40 第01-52號／長水·任實 '
+        'badge': '今日 — 無定期休館：98 處營業・7 處有公告・4 處未確認 · 大雪注意報 全北（扶安蝟島面 06:20 第01-56號／高敞 06:00 第01-55號／金堤·井邑·扶安(除蝟島面) 04:40 第01-52號／長水·任實 '
                  '04:00 第01-51號／淳昌 23:10 第01-41號）·全南光州（光州西部·東部·潭陽·長城·和順·咸平·靈光(除落月面)·羅州東南部·西北部·谷城北部·務安北部·南部 06:00 '
                  '第01-55號）·慶南（咸陽西北部 05:50 第01-54號）·鬱陵島·獨島 03:00 第01-49號 · 濟州僅山區（中山間 06:00 解除 第01-55號）· 強風警報 鬱陵島·獨島（預計 3 '
                  '日夜間解除）· 強風注意報 江原·慶北·濟州·全南島嶼 · 寒流注意報 首爾·仁川·京畿 · 濟州機場 事前取消 1·取消 2·延誤 2',
-        'sub': '核對於 {es_long} {time} KST。今天是 2027 年 1 月 2 日（週六），一年的第一個週末，已核對的 109 處今天沒有定期休館的店：109 處全部營業。上一次每日核對是 1 月 1 日 '
-               '— 109 處中確認 105 處（營業 93、有公告 6、元旦休館 6），其餘 4 處是每週核對的街邊點位；今天的核對將在上午進行。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
+        'sub': '核對於 {es_long} {time} KST。今天是 2027 年 1 月 2 日（週六），一年的第一個週末，已核對的 109 處今天沒有定期休館的店：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109 處（營業 98、有公告 7），其餘 4 處是每週核對的街邊點位。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
                '09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30；週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
                '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。N '
                '首爾塔觀景台自 1 月 1 日至 3 月 31 日休館（纜車 06:00–23:00）。首爾廣場滑冰場 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化門 '
@@ -3138,7 +3137,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                'BX8686 08:50 往金海）、取消 2 班（真航空 LJ7824 07:55 往群山 — 大韓航空 KE5256 共用航班 — 與真航空 LJ7825 10:40 群山起飛）、延誤 2 班（Aero K '
                'RF614 20:35 往清州、真航空 LJ942 06:05 台北起飛）。仁川：360° 4kt、CAVOK、−7°C（AMO 06:30 晴 −7.5°C·北 4kt·無特報）；金海：260° '
                '5kt、9,999m、SCT 5,000ft、−2°C（AMO 06:00 晴時多雲 −2.0°C·西 5kt·無特報）。',
-        'status_b': '今日 1 月 2 日（週六）：已核對的 109 處沒有定期休館 — 109 處全部營業。上一次每日核對為 1 月 1 日（105/109 確認：營業 93、有公告 6、元旦休館 6），4 '
+        'status_b': '今日 1 月 2 日（週六）：已核對的 109 處沒有定期休館；98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），4 '
                     '處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、國立中央博物館 '
                     '09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 '
                     '10:00–20:00、DDP 10:00–20:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 06:00–23:00）。首爾廣場滑冰場 '
@@ -3151,7 +3150,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     '06:00：微弱雨夾雪、5°C、風 310° 18kt 陣風 30kt、跑道 13·31 風切；AMO 特報 3 件至 2 日 20:00；2 日看板（06:37 KST）列出事前取消 1 '
                     '班（BX8686 金海 08:50）、取消 2 班（LJ7824 07:55 往群山、LJ7825 10:40 群山起飛）、延誤 2 班；仁川、金海無特報。',
         'status_rows': [['今日 1/2（六）',
-                         '無定期休館：109 處全部營業（1 月 1 日確認 105/109，4 處每週核對）。週六時間：國立中央博物館 09:30–21:00、MMCA 首爾 10:00–21:00、宗廟一般參觀 '
+                         '無定期休館：98 營業・7 公告・4 未確認（2 日確認 105/109）。週六時間：國立中央博物館 09:30–21:00、MMCA 首爾 10:00–21:00、宗廟一般參觀 '
                          '09:00–17:30、景福宮 09:00–17:00。N 首爾塔觀景台 1/1–3/31 休館。大雪注意報 全北·全南光州·慶南·濟州山區·鬱陵島·獨島，強風警報 '
                          '鬱陵島·獨島，忠南·濟州中山間已解除。'],
                         ['明日 1/3（日）',
@@ -3163,9 +3162,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          '1 月 4 日：#35·41·61·78 + 通仁便當咖啡廳（首爾交通公社集會 08:00 首爾站、14:00 市廳）。1 月 5 日：#14·22·67。1 月 6 '
                          '日：#96·101。1 月 7 日：無休館。']],
         'go_h': '今日時間與本週預定',
-        'go_lead': '1 月 2 日（週六）：無人休館 — 109 處全部營業，忠南與濟州中山間的大雪注意報已解除，強風警報僅鬱陵島·獨島。',
+        'go_lead': '1 月 2 日（週六）：無定期休館 — 98 營業・7 公告・4 未確認，忠南與濟州中山間的大雪注意報已解除，強風警報僅鬱陵島·獨島。',
         'go': [['今日 1 月 2 日（週六）',
-                '無定期休館：109 處全部營業。109 處中有 105 處於 1 月 1 日再核對，4 處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
+                '無定期休館：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），4 處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
                 '09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30，週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
                 '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。N '
                 '首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 06:00–23:00）。太宗臺免費接駁車 09:30–17:30（週三至週日）；札嘎其市場營業中（下次休市為 1 月 5 日週二）。'],
@@ -3215,7 +3214,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '日夜間）·巨文島·草島·莞島麗瑞島·黑山島·紅島（3 日清晨）。蔚山於 03:00 解除。寒流注意報 首爾·仁川（除甕津）·京畿·江原部分·忠南（天安·鷄龍）·忠北·慶北·世宗北部。乾燥注意報 '
                  '江原東海岸·慶北（盈德·浦項·蔚珍）。首爾：大致晴朗，{time} 時 −9°C（體感 −9°C），最高 −3°C、最低 −10°C，晴時多雲 0%。'],
                 ['今日首爾',
-                 '無休館：109 處全部營業。景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、國立中央博物館 '
+                 '無定期休館：98 處營業・7 處有公告・4 處未確認。景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、國立中央博物館 '
                  '09:30–21:00、MMCA 首爾 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00。N 首爾塔纜車 06:00–23:00（觀景台 '
                  '1/1–3/31 休館）。首爾廣場滑冰場 10:00–00:30、Seoul Light 光化門 18:00–23:00、光化門市集 17:30–22:30、清溪川燈節 18:00–23:00。'],
                 ['今日濟州機場',
@@ -3229,8 +3228,8 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'faq': [['姊妹麵條今天有開嗎？',
                  '有。濟州市的姊妹麵條每週三休息，所以今天 1 月 2 日（週六）營業 09:00–18:00（14:30〜16:10 休息，最後點餐 17:50），下次週三休息是 1 月 6 日。避開午餐時間排隊較短。'],
                 ['今天有休息的地方嗎？',
-                 '沒有。已核對的 109 處今天 1 月 2 日（週六）沒有定期休館的店，109 處全部營業。上一次每日核對為 1 月 1 日（105/109 確認：營業 93、有公告 6、元旦休館 6），其餘 4 '
-                 '處是每週核對的街邊點位，今天的核對在上午進行。週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 '
+                 '沒有。已核對的 109 處今天 1 月 2 日（週六）沒有定期休館的店：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），其餘 4 '
+                 '處是每週核對的街邊點位。週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 '
                  '16:30）、景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 '
                  '06:00–23:00）。清單免費、不需帳號。'],
                 ['城山日出祭的煙火是幾點？',
@@ -3260,12 +3259,11 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'title': '1/2（周六）：无休馆·忠南大雪解除·济州仅山区',
         'desc': '1 月 2 日（周六）已核对的 109 处没有定期休馆。大雪注意报为全北·全南光州·庆南·济州山区·郁陵岛·独岛（忠南·济州中山间已解除）；强风警报仅郁陵岛·独岛。晴间多云 −3/−10°C。',
         'h1': '首尔，{cjk_day}：无人休馆，大雪注意报自忠南与济州大半退去',
-        'badge': '今日 — 无休馆：109 处全部营业 · 大雪注意报 全北（扶安蝟岛面 06:20 第01-56号／高敞 06:00 第01-55号／金堤·井邑·扶安(除蝟岛面) 04:40 第01-52号／长水·任实 '
+        'badge': '今日 — 无定期休馆：98 处营业・7 处有公告・4 处未确认 · 大雪注意报 全北（扶安蝟岛面 06:20 第01-56号／高敞 06:00 第01-55号／金堤·井邑·扶安(除蝟岛面) 04:40 第01-52号／长水·任实 '
                  '04:00 第01-51号／淳昌 23:10 第01-41号）·全南光州（光州西部·东部·潭阳·长城·和顺·咸平·灵光(除落月面)·罗州东南部·西北部·谷城北部·务安北部·南部 06:00 '
                  '第01-55号）·庆南（咸阳西北部 05:50 第01-54号）·郁陵岛·独岛 03:00 第01-49号 · 济州仅山区（中山间 06:00 解除 第01-55号）· 强风警报 郁陵岛·独岛（预计 3 '
                  '日夜间解除）· 强风注意报 江原·庆北·济州·全南岛屿 · 寒潮注意报 首尔·仁川·京畿 · 济州机场 事前取消 1·取消 2·延误 2',
-        'sub': '核对于 {es_long} {time} KST。今天是 2027 年 1 月 2 日（周六），一年的第一个周末，已核对的 109 处今天没有定期休馆的店：109 处全部营业。上一次每日核对是 1 月 1 日 '
-               '— 109 处中确认 105 处（营业 93、有公告 6、元旦休馆 6），其余 4 处是每周核对的街边点位；今天的核对将在上午进行。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
+        'sub': '核对于 {es_long} {time} KST。今天是 2027 年 1 月 2 日（周六），一年的第一个周末，已核对的 109 处今天没有定期休馆的店：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109 处（营业 98、有公告 7），其余 4 处是每周核对的街边点位。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
                '09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30；周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
                '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。N '
                '首尔塔观景台自 1 月 1 日至 3 月 31 日休馆（缆车 06:00–23:00）。首尔广场滑冰场 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化门 '
@@ -3297,7 +3295,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                'BX8686 08:50 往金海）、取消 2 班（真航空 LJ7824 07:55 往群山 — 大韩航空 KE5256 共用航班 — 与真航空 LJ7825 10:40 群山起飞）、延误 2 班（Aero K '
                'RF614 20:35 往清州、真航空 LJ942 06:05 台北起飞）。仁川：360° 4kt、CAVOK、−7°C（AMO 06:30 晴 −7.5°C·北 4kt·无特报）；金海：260° '
                '5kt、9,999m、SCT 5,000ft、−2°C（AMO 06:00 晴间多云 −2.0°C·西 5kt·无特报）。',
-        'status_b': '今日 1 月 2 日（周六）：已核对的 109 处没有定期休馆 — 109 处全部营业。上一次每日核对为 1 月 1 日（105/109 确认：营业 93、有公告 6、元旦休馆 6），4 '
+        'status_b': '今日 1 月 2 日（周六）：已核对的 109 处没有定期休馆；98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），4 '
                     '处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、国立中央博物馆 '
                     '09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 '
                     '10:00–20:00、DDP 10:00–20:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 06:00–23:00）。首尔广场滑冰场 '
@@ -3310,7 +3308,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     '06:00：微弱雨夹雪、5°C、风 310° 18kt 阵风 30kt、跑道 13·31 风切；AMO 特报 3 件至 2 日 20:00；2 日看板（06:37 KST）列出事前取消 1 '
                     '班（BX8686 金海 08:50）、取消 2 班（LJ7824 07:55 往群山、LJ7825 10:40 群山起飞）、延误 2 班；仁川、金海无特报。',
         'status_rows': [['今日 1/2（周六）',
-                         '无定期休馆：109 处全部营业（1 月 1 日确认 105/109，4 处每周核对）。周六时间：国立中央博物馆 09:30–21:00、MMCA 首尔 10:00–21:00、宗庙一般参观 '
+                         '无定期休馆：98 营业・7 公告・4 未确认（2 日确认 105/109）。周六时间：国立中央博物馆 09:30–21:00、MMCA 首尔 10:00–21:00、宗庙一般参观 '
                          '09:00–17:30、景福宫 09:00–17:00。N 首尔塔观景台 1/1–3/31 休馆。大雪注意报 全北·全南光州·庆南·济州山区·郁陵岛·独岛，强风警报 '
                          '郁陵岛·独岛，忠南·济州中山间已解除。'],
                         ['明日 1/3（周日）',
@@ -3322,9 +3320,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          '1 月 4 日：#35·41·61·78 + 通仁便当咖啡厅（首尔交通公社集会 08:00 首尔站、14:00 市厅）。1 月 5 日：#14·22·67。1 月 6 '
                          '日：#96·101。1 月 7 日：无休馆。']],
         'go_h': '今日时间与本周预告',
-        'go_lead': '1 月 2 日（周六）：无人休馆 — 109 处全部营业，忠南与济州中山间的大雪注意报已解除，强风警报仅郁陵岛·独岛。',
+        'go_lead': '1 月 2 日（周六）：无定期休馆 — 98 营业・7 公告・4 未确认，忠南与济州中山间的大雪注意报已解除，强风警报仅郁陵岛·独岛。',
         'go': [['今日 1 月 2 日（周六）',
-                '无定期休馆：109 处全部营业。109 处中有 105 处于 1 月 1 日再核对，4 处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
+                '无定期休馆：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），4 处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
                 '09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30，周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
                 '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。N '
                 '首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 06:00–23:00）。太宗台免费接驳车 09:30–17:30（周三至周日）；札嘎其市场营业中（下次休市为 1 月 5 日周二）。'],
@@ -3374,7 +3372,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '日夜间）·巨文岛·草岛·莞岛丽瑞岛·黑山岛·红岛（3 日清晨）。蔚山于 03:00 解除。寒潮注意报 首尔·仁川（除瓮津）·京畿·江原部分·忠南（天安·鸡龙）·忠北·庆北·世宗北部。干燥注意报 '
                  '江原东海岸·庆北（盈德·浦项·蔚珍）。首尔：大致晴朗，{time} 时 −9°C（体感 −9°C），最高 −3°C、最低 −10°C，晴间多云 0%。'],
                 ['今日首尔',
-                 '无休馆：109 处全部营业。景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、国立中央博物馆 '
+                 '无定期休馆：98 处营业・7 处有公告・4 处未确认。景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、国立中央博物馆 '
                  '09:30–21:00、MMCA 首尔 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00。N 首尔塔缆车 06:00–23:00（观景台 '
                  '1/1–3/31 休馆）。首尔广场滑冰场 10:00–00:30、Seoul Light 光化门 18:00–23:00、光化门市集 17:30–22:30、清溪川灯节 18:00–23:00。'],
                 ['今日济州机场',
@@ -3388,8 +3386,8 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'faq': [['姊妹面条今天有开吗？',
                  '有。济州市的姊妹面条每周三休息，所以今天 1 月 2 日（周六）营业 09:00–18:00（14:30〜16:10 休息，最后点餐 17:50），下次周三休息是 1 月 6 日。避开午餐时间排队较短。'],
                 ['今天有休息的地方吗？',
-                 '没有。已核对的 109 处今天 1 月 2 日（周六）没有定期休馆的店，109 处全部营业。上一次每日核对为 1 月 1 日（105/109 确认：营业 93、有公告 6、元旦休馆 6），其余 4 '
-                 '处是每周核对的街边点位，今天的核对在上午进行。周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、宗庙一般参观 09:00–17:30（最后入场 '
+                 '没有。已核对的 109 处今天 1 月 2 日（周六）没有定期休馆的店：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），其余 4 '
+                 '处是每周核对的街边点位。周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、宗庙一般参观 09:00–17:30（最后入场 '
                  '16:30）、景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 '
                  '06:00–23:00）。清单免费、无需账号。'],
                 ['城山日出节的烟火是几点？',
@@ -3420,7 +3418,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'desc': 'Sábado 2 de enero: no cierra ninguno de los 109. Avisos de nieve Jeonbuk·Jeonnam·Gyeongnam·montaña de '
                 'Jeju·Ulleungdo; Chungnam y Jeju medio levantados.',
         'h1': 'Seúl, {en_day}: no cierra nadie y los avisos de nieve retroceden de Chungnam y de casi todo Jeju',
-        'badge': 'HOY — SIN CIERRES: LOS 109 ABIERTOS · AVISO DE NEVADAS FUERTES JEONBUK (BUAN WIDO-MYEON 06:20 01-56; '
+        'badge': 'HOY — SIN CIERRE HABITUAL: 98 ABIERTOS · 7 CON AVISO · 4 SIN CONFIRMAR · AVISO DE NEVADAS FUERTES JEONBUK (BUAN WIDO-MYEON 06:20 01-56; '
                  'GOCHANG 06:00 01-55; GIMJE·JEONGEUP·BUAN SALVO WIDO-MYEON 04:40 01-52; JANGSU·IMSIL 04:00 01-51; '
                  'SUNCHANG 23:10 01-41), JEONNAM·GWANGJU (GWANGJU '
                  'OESTE·ESTE·DAMYANG·JANGSEONG·HWASUN·HAMPYEONG·YEONGGWANG SALVO NAKWOL-MYEON·NAJU '
@@ -3430,10 +3428,10 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'JEONNAM · AVISO DE OLA DE FRÍO SEÚL·INCHEON·GYEONGGI · AEROPUERTO DE JEJU: 1 PRECANCELADO·2 '
                  'CANCELADOS·2 RETRASADOS',
         'sub': 'Comprobado el {es_long}, {time} KST. Hoy es sábado 2 de enero de 2027, el primer fin de semana del año, '
-               'y ninguno de los 109 lugares comprobados cierra hoy por su día libre habitual: los 109 están abiertos. '
-               'La última comprobación diaria fue el 1 de enero — 105 de los 109 confirmados (93 abiertos, 6 abiertos '
-               'con aviso, 6 cerrados por Año Nuevo); los otros cuatro son puntos de calle que se comprueban cada semana '
-               '— y la comprobación de hoy se hace esta mañana. Horario del sábado: Gyeongbokgung 09:00–17:00 (última '
+               'y ninguno de los 109 lugares comprobados cierra hoy por su día libre habitual: 98 abiertos, 7 abiertos '
+               'con aviso y 4 puntos de calle sin confirmar (se comprueban cada semana). La comprobación diaria de hoy '
+               'confirmó 105 de los 109 (98 abiertos, 7 abiertos con aviso). '
+               'Horario del sábado: Gyeongbokgung 09:00–17:00 (última '
                'entrada 16:00), Deoksugung 09:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada 16:30; el '
                'sábado no es día de visita guiada), Museo Nacional de Corea 09:30–21:00 (apertura nocturna del sábado), '
                'MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (última '
@@ -3498,9 +3496,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                'Incheon: 360° 4 kt, CAVOK, −7 °C (AMO despejado a las 06:30, −7,5 °C, norte 4 kt, sin aviso); Gimhae: '
                '260° 5 kt, 9.999 m, SCT 5.000 ft, −2 °C (AMO parcialmente nublado a las 06:00, −2,0 °C, oeste 5 kt, sin '
                'aviso).',
-        'status_b': 'Hoy, sábado 2 de enero: no cierra ninguno de los 109 comprobados — los 109 están abiertos. La '
-                    'última comprobación diaria fue el 1 de enero (105/109 confirmados: 93 abiertos, 6 abiertos con '
-                    'aviso, 6 cerrados por Año Nuevo); los cuatro puntos de calle se comprueban cada semana. Horario del '
+        'status_b': 'Hoy, sábado 2 de enero: no cierra ninguno de los 109 comprobados — 98 abiertos, 7 abiertos con '
+                    'aviso y 4 puntos de calle sin confirmar (se comprueban cada semana). La comprobación diaria de hoy '
+                    'confirmó 105/109 (98 abiertos, 7 abiertos con aviso). Horario del '
                     'sábado: Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung 09:00–21:00, visita general de '
                     'Jongmyo 09:00–17:30 (última entrada 16:30), Museo Nacional de Corea 09:30–21:00 (apertura nocturna '
                     'del sábado), MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium '
@@ -3523,7 +3521,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     'Gimhae 08:50), 2 cancelados (LJ7824 07:55 a Gunsan, LJ7825 10:40 desde Gunsan) y 2 retrasados; '
                     'Incheon y Gimhae sin aviso.',
         'status_rows': [['Hoy, sáb 2 ene',
-                         'Sin cierre habitual: los 109 abiertos (105/109 confirmados el 1 de enero; 4 semanales). '
+                         'Sin cierre habitual: 98 abiertos, 7 con aviso, 4 sin confirmar (105/109 el 2 de enero). '
                          'Horario del sábado: Museo Nacional 09:30–21:00, MMCA Seúl 10:00–21:00, Jongmyo visita general '
                          '09:00–17:30, Gyeongbokgung 09:00–17:00. Observatorio de N Seoul Tower cerrado 1 ene–31 mar. '
                          'Aviso de nevadas Jeonbuk·Jeonnam·Gyeongnam·montaña de Jeju·Ulleungdo; alerta de viento '
@@ -3540,11 +3538,11 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          'Lun 4: #35·41·61·78 + cafetería Tongin (protesta Seoul Metro 08:00 estación de Seúl, 14:00 '
                          'City Hall). Mar 5: #14·22·67. Mié 6: #96·101. Jue 7: sin cierres.']],
         'go_h': 'Horario de hoy y la semana',
-        'go_lead': 'Sábado 2 de enero: no cierra nadie — los 109 están abiertos, Chungnam y la media montaña de Jeju se '
+        'go_lead': 'Sábado 2 de enero: no cierra nadie — 98 abiertos, 7 con aviso, 4 sin confirmar; Chungnam y la media montaña de Jeju se '
                    'han levantado y la única alerta de viento fuerte es Ulleungdo·Dokdo.',
         'go': [['Hoy, sábado 2 de enero',
-                'Sin cierre habitual: los 109 están abiertos. 105 de los 109 se volvieron a comprobar el 1 de enero; los '
-                'cuatro puntos de calle se comprueban cada semana. Horario del sábado: Gyeongbokgung 09:00–17:00 (última '
+                'Sin cierre habitual: 98 abiertos, 7 con aviso, 4 sin confirmar. La comprobación diaria del 2 de enero '
+                'confirmó 105 de los 109; los cuatro puntos de calle se comprueban cada semana. Horario del sábado: Gyeongbokgung 09:00–17:00 (última '
                 'entrada 16:00), Deoksugung 09:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada 16:30 — '
                 'el sábado no es día de visita guiada), Museo Nacional de Corea 09:30–21:00 (apertura nocturna del '
                 'sábado), MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 '
@@ -3636,7 +3634,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '(Yeongdeok·Pohang·Uljin). Seúl: mayormente despejado, −9 °C a las {time} (sensación −9 °C), máxima −3 '
                  '°C, mínima −10 °C, parcialmente nublado 0 %.'],
                 ['Hoy en Seúl',
-                 'Sin cierres: los 109 están abiertos. Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung '
+                 'Sin cierre habitual: 98 abiertos, 7 con aviso, 4 sin confirmar. Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung '
                  '09:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada 16:30), Museo Nacional de Corea '
                  '09:30–21:00, MMCA Seúl 10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. Teleférico de N '
                  'Seoul Tower 06:00–23:00 (observatorio cerrado 1 ene–31 mar). Pista de la Plaza de Seúl 10:00–00:30, '
@@ -3658,10 +3656,10 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'abre 09:00–18:00, con una pausa de 14:30 a 16:10 y el último pedido a las 17:50; su próximo cierre es '
                  'el miércoles 6 de enero. La cola es más corta fuera de la hora del almuerzo.'],
                 ['¿Hay algún cierre hoy?',
-                 'No. Ninguno de los 109 lugares comprobados cierra hoy, sábado 2 de enero — los 109 están abiertos. La '
-                 'última comprobación diaria fue el 1 de enero (105/109 confirmados: 93 abiertos, 6 abiertos con aviso, '
-                 '6 cerrados por Año Nuevo); los otros cuatro son puntos de calle que se comprueban cada semana, y la '
-                 'comprobación de hoy se hace esta mañana. Horario del sábado: Museo Nacional de Corea 09:30–21:00 '
+                 'No. Ninguno de los 109 lugares comprobados cierra hoy por su día libre habitual: 98 abiertos, 7 '
+                 'abiertos con aviso y 4 puntos de calle sin confirmar (se comprueban cada semana). La comprobación '
+                 'diaria de hoy confirmó 105/109 (98 abiertos, 7 abiertos con aviso). '
+                 'Horario del sábado: Museo Nacional de Corea 09:30–21:00 '
                  '(apertura nocturna), MMCA Seúl 10:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada '
                  '16:30), Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung 09:00–21:00. El observatorio de N '
                  'Seoul Tower está cerrado del 1 de enero al 31 de marzo (el teleférico funciona 06:00–23:00). La lista '

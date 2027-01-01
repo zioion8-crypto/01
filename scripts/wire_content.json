@@ -695,38 +695,41 @@
     {
      "name": "Korea Travel Bible — Open Today (109 places, daily check)",
      "url": "https://koreatravelbible.com/open-today/",
-     "ref": "Daily check, 105/109 confirmed, 1 Jan 2027; weekly closing-day rules show no Saturday closure for 2 Jan 2027",
+     "ref": "Daily check, 105/109 confirmed, 2 Jan 2027 (98 open, 7 notice, 4 weekly); weekly closing-day rules show no Saturday closure for 2 Jan 2027",
      "checkedAt": "2027-01-02T06:20:00+09:00"
     }
    ],
    "title": {
-    "en": "Today, 2 Jan: none of the 109 places closes — every one of the 109 is open (105/109 confirmed on 1 Jan)",
-    "ja": "本日1/2：109か所に休業なし — すべて営業（1月1日は105/109確認）",
-    "tw": "今日1/2：109處無休館 — 全部營業（1月1日確認105/109）",
-    "cn": "今日1/2：109处无休馆 — 全部营业（1月1日确认105/109）",
-    "es": "Hoy, 2 ene: no cierra ninguno de los 109 — todos abiertos (105/109 confirmados el 1 ene)"
+    "en": "Seoul 109 spots (Jan 2): 0 regular closures — 98 open, 7 notice, 4 unconfirmed",
+    "ja": "ソウル109スポット（1/2）：定休0 — 98営業・注意7・未確認4",
+    "tw": "首爾109景點（1/2）：公休0 — 98營業・注意7・未確認4",
+    "cn": "首尔109景点（1/2）：公休0 — 98营业・注意7・未确认4",
+    "es": "Seúl 109 sitios (2 ene): 0 cierres regulares — 98 abiertos, 7 aviso, 4 sin confirmar"
    },
    "summary": {
-    "en": "On Saturday 2 January 2027 none of the checked 109 places closes on its regular day off — every one of the 109 is open. The daily check confirmed 105 of 109 on 1 January (93 open, 6 open with a notice, 6 closed for New Year's Day); the four street-level anchors are checked weekly. Saturday hours include the National Museum of Korea 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing 09:00–17:30 and Gyeongbokgung 09:00–17:00; the N Seoul Tower observatory is closed 1 January–31 March (cable car 06:00–23:00). Sunday 3 January closes six places (#1·10·39·49·53·102).",
-    "ja": "2027年1月2日（土）、確認済み109か所のうち定期休業で閉まる場所はなく、109か所すべてが営業しています。1月1日の毎日確認は105/109（営業93、お知らせ付き6、元日の休業6）で、4か所は毎週確認です。土曜日の時間は国立中央博物館09:30–21:00、MMCAソウル10:00–21:00、宗廟一般観覧09:00–17:30、景福宮09:00–17:00。Nソウルタワー展望台は1月1日〜3月31日休館（ケーブルカー06:00–23:00）。1月3日（日）は6か所（#1·10·39·49·53·102）が休みです。",
-    "tw": "2027年1月2日（六），已核對的109處沒有定期休館的店，109處全部營業。1月1日的每日核對為105/109（營業93、有公告6、元旦休館6），4處街邊點位每週核對。週六時間包括國立中央博物館09:30–21:00、MMCA首爾10:00–21:00、宗廟一般參觀09:00–17:30、景福宮09:00–17:00；N首爾塔觀景台1月1日至3月31日休館（纜車06:00–23:00）。1月3日（日）有六處（#1·10·39·49·53·102）休息。",
-    "cn": "2027年1月2日（周六），已核对的109处没有定期休馆的店，109处全部营业。1月1日的每日核对为105/109（营业93、有公告6、元旦休馆6），4处街边点位每周核对。周六时间包括国立中央博物馆09:30–21:00、MMCA首尔10:00–21:00、宗庙一般参观09:00–17:30、景福宫09:00–17:00；N首尔塔观景台1月1日至3月31日休馆（缆车06:00–23:00）。1月3日（周日）有六处（#1·10·39·49·53·102）休息。",
-    "es": "El sábado 2 de enero de 2027 ninguno de los 109 lugares comprobados cierra por su día libre habitual: los 109 están abiertos. La comprobación diaria confirmó 105 de 109 el 1 de enero (93 abiertos, 6 abiertos con aviso, 6 cerrados por Año Nuevo); los cuatro puntos de calle se comprueban cada semana. El horario del sábado incluye Museo Nacional de Corea 09:30–21:00, MMCA Seúl 10:00–21:00, visita general de Jongmyo 09:00–17:30 y Gyeongbokgung 09:00–17:00; el observatorio de N Seoul Tower está cerrado del 1 de enero al 31 de marzo (teleférico 06:00–23:00). El domingo 3 de enero cierran seis lugares (#1·10·39·49·53·102)."
+    "en": "On Saturday 2 January 2027 none of the checked 109 places closes on its regular day off: 98 are open, 7 open with a notice (including the N Seoul Tower observatory, closed 1 January–31 March) and 4 street-level anchors are unconfirmed (checked weekly). The daily check on 2 January confirmed 105 of 109 — 98 open, 7 open with a notice. Saturday hours include the National Museum of Korea 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing 09:00–17:30 and Gyeongbokgung 09:00–17:00; the N Seoul Tower observatory is closed 1 January–31 March (cable car 06:00–23:00). Sunday 3 January closes six places (#1·10·39·49·53·102).",
+    "ja": "2027年1月2日（土）、確認済みの109か所のうち定期休業で閉まる場所はありません。98か所が営業、7か所がお知らせ付きで営業（Nソウルタワー展望台の1月1日〜3月31日休館を含む）、4か所の街頭アンカーは週次確認のため未確認です。2日の毎日確認は105/109を確認（営業98、お知らせ付き7）。土曜日の時間は国立中央博物館09:30–21:00、MMCAソウル10:00–21:00、宗廟一般観覧09:00–17:30、景福宮09:00–17:00。Nソウルタワー展望台は1月1日〜3月31日休館（ケーブルカー06:00–23:00）。1月3日（日）は6か所（#1·10·39·49·53·102）が休みです。",
+    "tw": "2027年1月2日（六），已核對的109處沒有定期休館的店：98處營業、7處有公告（含N首爾塔觀景台1月1日至3月31日休館）、4處街邊點位未確認（每週核對）。2日的每日核對確認105/109（營業98、有公告7）。週六時間包括國立中央博物館09:30–21:00、MMCA首爾10:00–21:00、宗廟一般參觀09:00–17:30、景福宮09:00–17:00；N首爾塔觀景台1月1日至3月31日休館（纜車06:00–23:00）。1月3日（日）有六處（#1·10·39·49·53·102）休息。",
+    "cn": "2027年1月2日（周六），已核对的109处没有定期休馆的店：98处营业、7处有公告（含N首尔塔观景台1月1日至3月31日休馆）、4处街边点位未确认（每周核对）。2日的每日核对确认105/109（营业98、有公告7）。周六时间包括国立中央博物馆09:30–21:00、MMCA首尔10:00–21:00、宗庙一般参观09:00–17:30、景福宫09:00–17:00；N首尔塔观景台1月1日至3月31日休馆（缆车06:00–23:00）。1月3日（周日）有六处（#1·10·39·49·53·102）休息。",
+    "es": "El sábado 2 de enero de 2027 ninguno de los 109 lugares comprobados cierra por su día libre habitual: 98 están abiertos, 7 abiertos con aviso (incluido el observatorio de N Seoul Tower, cerrado del 1 de enero al 31 de marzo) y 4 puntos de calle sin confirmar (se comprueban cada semana). La comprobación diaria del 2 de enero confirmó 105 de 109: 98 abiertos, 7 abiertos con aviso. El horario del sábado incluye Museo Nacional de Corea 09:30–21:00, MMCA Seúl 10:00–21:00, visita general de Jongmyo 09:00–17:30 y Gyeongbokgung 09:00–17:00; el observatorio de N Seoul Tower está cerrado del 1 de enero al 31 de marzo (teleférico 06:00–23:00). El domingo 3 de enero cierran seis lugares (#1·10·39·49·53·102)."
    },
    "glance": {
-    "en": "Today: no closures; 109 of 109 open (105/109 checked 1 Jan)",
-    "ja": "本日：休業なし・109か所すべて営業（1日は105/109確認）",
-    "tw": "今日：無休館·109處全部營業（1日確認105/109）",
-    "cn": "今日：无休馆·109处全部营业（1日确认105/109）",
-    "es": "Hoy: sin cierres; los 109 abiertos (105/109 el 1 ene)"
+    "en": "0 regular closures: 98 open, 7 notice, 4 unconfirmed",
+    "ja": "本日：定休0 — 98営業・注意7・未確認4",
+    "tw": "今日：公休0 — 98營業・注意7・未確認4",
+    "cn": "今日：公休0 — 98营业・注意7・未确认4",
+    "es": "Hoy: 0 cierres — 98 abiertos, 7 aviso, 4 sin confirmar"
    },
    "speak": {
-    "en": "No place closes today, Saturday the second of January. All one hundred nine are open.",
-    "ja": "今日、1月2日土曜日は休みの場所はありません。109か所すべて営業しています。",
-    "tw": "今天一月二日星期六沒有店家休息。一百零九處全部營業。",
-    "cn": "今天一月二日周六没有店家休息。一百零九处全部营业。",
-    "es": "Hoy, sábado dos de enero, no cierra ningún lugar. Los ciento nueve están abiertos."
-   }
+    "en": "No place closes on its regular day off today, Saturday the second of January. 98 places are open, 7 open with a notice, and 4 are unconfirmed.",
+    "ja": "今日、1月2日土曜日は定期休業の場所はありません。98か所が営業、7か所がお知らせ付き、4か所は未確認です。",
+    "tw": "今天一月二日星期六沒有定期休館的店。98處營業、7處有公告、4處未確認。",
+    "cn": "今天一月二日周六没有定期休馆的店。98处营业、7处有公告、4处未确认。",
+    "es": "Hoy, sábado dos de enero, ningún lugar cierra por su día libre habitual. 98 están abiertos, 7 con aviso y 4 sin confirmar."
+   },
+   "correctionIds": [
+    "2027-01-02-wire-alerts-105-of-109"
+   ]
   },
   "jeju-airport-2027-01-02": {
    "axis": "transport",
