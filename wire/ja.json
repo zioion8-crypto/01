@@ -15,8 +15,8 @@
     "schemaVersion": "1.0",
     "lang": "ja",
     "canonical": "https://koreatravelbible.com/ja/alerts/",
-    "updated": "2027-01-01T12:53:00+09:00",
-    "checked": "2027-01-01T12:51:00+09:00",
+    "updated": "2027-01-01T13:13:11+09:00",
+    "checked": "2027-01-01T13:13:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
     "updateFrequency": "Daily morning check plus breaking updates (KST)",
@@ -55,11 +55,54 @@
   },
   "items": [
     {
+      "id": "tag:koreatravelbible.com,2027:wire/2027-01-01-kma-01-9-jeju-midmountain-heavy-snow/ja",
+      "url": "https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
+      "title": "気象庁第01-27号：済州の強風警報を注意報に変更、済州市西部・東部・西帰浦市西部は継続",
+      "summary": "気象庁特報第01-27号（13:00発表、met:202701011300:27、13:00発効・風浪注意報変更は15:00）が、済州山間・済州市北部・済州市中山間・西帰浦市中山間（解除予想1日21:00〜24:00／2日21:00〜24:00）と全南光州南部海岸（麗水、巨文島・草島、莞島麗瑞島、黒山島・紅島。解除予想3日未明03:00〜06:00）の強風警報を強風注意報に変更しました。強風警報は済州市西部・東部・西帰浦市西部（12月31日22:00から、解除予想2日21:00〜24:00）のみ継続。慶北（英州）・慶南（河東南部、山清北部・南西部・南東部、陜川北西部・南部）の強風注意報、全北（高敞）・全南光州（羅州西北部）の大雪注意報を解除。継続中：強風注意報 釜山・蔚山、江原（東海・三陟）、慶北（英徳・浦項・英陽山間・奉化山間・蔚珍、慶州）、慶南（昌原・統営・泗川・巨済・固城・南海）、全北、全南光州、忠南（1日15:00〜18:00解除予想）、西海5島（白翎島・大青島、11:00から）、鬱陵島・独島。大雪警報 鬱陵島・独島（11:00から）。大雪注意報 済州山間・済州市中山間・西帰浦市中山間、全南光州（木浦・霊光落月面・海南北部、新安・務安北部・南部、霊岩・咸平・霊光）。大雪予備特報 忠南（舒川・保寧）今夜18:00〜24:00。寒波警報 江原山間部・奉化山間部、寒波注意報 ソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部。乾燥注意報 江原東海岸・慶北（英徳・浦項・蔚珍）。15:00から西海南部北側内側遠海・南側内側遠海・南側外側遠海、南西海西部遠海、済州道前海（北部・東部・西部前海）の風浪注意報を変更（解除予想3日未明03:00〜06:00）。",
+      "content_text": "気象庁第01-27号：済州の強風警報を注意報に変更、済州市西部・東部・西帰浦市西部は継続\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
+      "date_published": "2027-01-01T03:30:00+09:00",
+      "date_modified": "2027-01-01T13:13:11+09:00",
+      "language": "ja",
+      "tags": [
+        "weather"
+      ],
+      "glance": "第01-27号：済州の強風警報を注意報に、3地区は継続",
+      "speak": "気象庁は午後1時、済州の強風警報を注意報に変更しました。済州市西部・東部と西帰浦市西部は警報が続きます。",
+      "_wire": {
+        "eventId": "kma-strong-wind-2026-12-31",
+        "flashId": "2027-01-01-kma-01-9-jeju-midmountain-heavy-snow",
+        "kind": "warning",
+        "axis": "weather",
+        "asOf": "2027-01-01T13:00:00+09:00",
+        "validFrom": "2026-12-31",
+        "validTo": "2027-01-02",
+        "status": "active",
+        "verification": "confirmed",
+        "verificationNote": null,
+        "sources": [
+          {
+            "name": "Korea Meteorological Administration (KMA)",
+            "url": "https://www.weather.go.kr/w/special-report/list.do",
+            "ref": "Special report 01-9 (03:30) heavy snow Jeju City·Seogwipo mid-mountain; 01-5 (01:40) strong-wind warning Jeju City north, heavy snow Ulleungdo·Dokdo; 01-16 (06:40), 01-15 (06:00), 01-14 (05:30), 01-13 (05:10), 01-11 (04:50), 01-10 (04:30), 01-8 (03:00), 01-7 (02:40), 01-6 (02:30), 01-2 (00:40), 01-17 (07:00); 12-363·12-362·12-361·12-360; 01-25 (11:00), 01-26 (12:00) ; 01-27 (13:00) strong-wind warning lowered to advisory Jeju highlands·Jeju City north·Jeju City mid-mountain·Seogwipo mid-mountain and Yeosu·Geomundo·Chodo·Wando Yeoseodo·Heuksando·Hongdo; warning now only Jeju City west·east·Seogwipo west; advisory lifted Gyeongbuk Yeongju·Gyeongnam Hadong·Sancheong·Hapcheon; heavy-snow lifted Gochang·Naju north-west",
+            "checkedAt": "2027-01-01T13:00:00+09:00",
+            "official": true
+          }
+        ],
+        "citation": {
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
+          "long": "気象庁特報第01-27号（13:00発表、met:202701011300:27、13:00発効・風浪注意報変更は15:00）が、済州山間・済州市北部・済州市中山間・西帰浦市中山間（解除予想1日21:00〜24:00／2日21:00〜24:00）と全南光州南部海岸（麗水、巨文島・草島、莞島麗瑞島、黒山島・紅島。解除予想3日未明03:00〜06:00）の強風警報を強風注意報に変更しました。強風警報は済州市西部・東部・西帰浦市西部（12月31日22:00から、解除予想2日21:00〜24:00）のみ継続。慶北（英州）・慶南（河東南部、山清北部・南西部・南東部、陜川北西部・南部）の強風注意報、全北（高敞）・全南光州（羅州西北部）の大雪注意報を解除。継続中：強風注意報 釜山・蔚山、江原（東海・三陟）、慶北（英徳・浦項・英陽山間・奉化山間・蔚珍、慶州）、慶南（昌原・統営・泗川・巨済・固城・南海）、全北、全南光州、忠南（1日15:00〜18:00解除予想）、西海5島（白翎島・大青島、11:00から）、鬱陵島・独島。大雪警報 鬱陵島・独島（11:00から）。大雪注意報 済州山間・済州市中山間・西帰浦市中山間、全南光州（木浦・霊光落月面・海南北部、新安・務安北部・南部、霊岩・咸平・霊光）。大雪予備特報 忠南（舒川・保寧）今夜18:00〜24:00。寒波警報 江原山間部・奉化山間部、寒波注意報 ソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部。乾燥注意報 江原東海岸・慶北（英徳・浦項・蔚珍）。15:00から西海南部北側内側遠海・南側内側遠海・南側外側遠海、南西海西部遠海、済州道前海（北部・東部・西部前海）の風浪注意報を変更（解除予想3日未明03:00〜06:00）。 公式出典：Korea Meteorological Administration (KMA)・Special report 01-9 (03:30) heavy snow Jeju City·Seogwipo mid-mountain; 01-5 (01:40) strong-wind warning Jeju City north, heavy snow Ulleungdo·Dokdo; 01-16 (06:40), 01-15 (06:00), 01-14 (05:30), 01-13 (05:10), 01-11 (04:50), 01-10 (04:30), 01-8 (03:00), 01-7 (02:40), 01-6 (02:30), 01-2 (00:40), 01-17 (07:00); 12-363·12-362·12-361·12-360; 01-25 (11:00), 01-26 (12:00) ; 01-27 (13:00) strong-wind warning lowered to advisory Jeju highlands·Jeju City north·Jeju City mid-mountain·Seogwipo mid-mountain and Yeosu·Geomundo·Chodo·Wando Yeoseodo·Heuksando·Hongdo; warning now only Jeju City west·east·Seogwipo west; advisory lifted Gyeongbuk Yeongju·Gyeongnam Hadong·Sancheong·Hapcheon; heavy-snow lifted Gochang·Naju north-west（2027-01-01 13:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31"
+        },
+        "corrections": [],
+        "rev": 5,
+        "contentHash": "sha256:b1c122b462de463acbd4fa971d22b981e2c09d5da18fffa4fc245bc9356f4766"
+      }
+    },
+    {
       "id": "tag:koreatravelbible.com,2027:wire/2027-01-01-jeju-airport-0400/ja",
       "url": "https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01",
       "title": "済州空港：81便欠航（国内77・国際4）・16便遅延、12:13弱い雪・滑走路13/31ウィンドシアー、仁川AMOは12:00終了",
       "summary": "済州空港12:13 KST（SPECI RKPC 010313Z）：弱い雪、2℃、風340°17kt（瞬間27kt）、視程4,000m、滑走路13/31ウィンドシアー。12:00のMETARは320°18kt（瞬間32kt）、視程9,999m。KACボード12:36 KSTでは81便が欠航 — 国内77便（出発37・到着40。事前欠航37便・本日欠航40便）と国際4便（春秋航空9C・イースター航空ZE）—、16便が遅延（国内7・国際9）。仁川12:30：300°12kt、CAVOK、−7℃ — 航空気象庁の空港特報は発効していません（ウィンドシアー・強風特報は12:00に終了）。金海12:00：320°15kt（瞬間25kt）、CAVOK、−1℃。漢拏雪花バス1100・1100-1は運休（1100道路規制、済州バス告知716）、240番は平和路経由。",
-      "content_text": "済州空港：81便欠航（国内77・国際4）・16便遅延、12:13弱い雪・滑走路13/31ウィンドシアー、仁川AMOは12:00終了\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01",
+      "content_text": "済州空港：81便欠航（国内77・国際4）・16便遅延、12:13弱い雪・滑走路13/31ウィンドシアー、仁川AMOは12:00終了\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01",
       "date_published": "2027-01-01T04:07:00+09:00",
       "date_modified": "2027-01-01T12:53:00+09:00",
       "language": "ja",
@@ -96,8 +139,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01",
-          "long": "済州空港12:13 KST（SPECI RKPC 010313Z）：弱い雪、2℃、風340°17kt（瞬間27kt）、視程4,000m、滑走路13/31ウィンドシアー。12:00のMETARは320°18kt（瞬間32kt）、視程9,999m。KACボード12:36 KSTでは81便が欠航 — 国内77便（出発37・到着40。事前欠航37便・本日欠航40便）と国際4便（春秋航空9C・イースター航空ZE）—、16便が遅延（国内7・国際9）。仁川12:30：300°12kt、CAVOK、−7℃ — 航空気象庁の空港特報は発効していません（ウィンドシアー・強風特報は12:00に終了）。金海12:00：320°15kt（瞬間25kt）、CAVOK、−1℃。漢拏雪花バス1100・1100-1は運休（1100道路規制、済州バス告知716）、240番は平和路経由。 公式出典：Korea Airports Corporation — Jeju Airport・Flight board, read 12:36 KST (77 domestic + 4 international cancelled, 16 delayed; codeshares counted once)（2027-01-01 12:36 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01",
+          "long": "済州空港12:13 KST（SPECI RKPC 010313Z）：弱い雪、2℃、風340°17kt（瞬間27kt）、視程4,000m、滑走路13/31ウィンドシアー。12:00のMETARは320°18kt（瞬間32kt）、視程9,999m。KACボード12:36 KSTでは81便が欠航 — 国内77便（出発37・到着40。事前欠航37便・本日欠航40便）と国際4便（春秋航空9C・イースター航空ZE）—、16便が遅延（国内7・国際9）。仁川12:30：300°12kt、CAVOK、−7℃ — 航空気象庁の空港特報は発効していません（ウィンドシアー・強風特報は12:00に終了）。金海12:00：320°15kt（瞬間25kt）、CAVOK、−1℃。漢拏雪花バス1100・1100-1は運休（1100道路規制、済州バス告知716）、240番は平和路経由。 公式出典：Korea Airports Corporation — Jeju Airport・Flight board, read 12:36 KST (77 domestic + 4 international cancelled, 16 delayed; codeshares counted once)（2027-01-01 12:36 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#jeju-airport-2027-01-01"
         },
         "corrections": [],
         "rev": 5,
@@ -109,7 +152,7 @@
       "url": "https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
       "title": "電子入国申告が停止中：1/25まで紙の入国カードを使う（システム保守）",
       "summary": "電子入国申告（e-Arrival Card）は2026年12月14日21:30から2027年1月25日までシステム保守で停止中です（時間は変わる場合があります）。航空機内または入国時に紙のカードを記入してください。",
-      "content_text": "電子入国申告が停止中：1/25まで紙の入国カードを使う（システム保守）\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
+      "content_text": "電子入国申告が停止中：1/25まで紙の入国カードを使う（システム保守）\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
       "date_published": "2026-12-17T00:00:00+09:00",
       "date_modified": "2027-01-01T06:11:51+09:00",
       "language": "ja",
@@ -139,8 +182,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
-          "long": "電子入国申告（e-Arrival Card）は2026年12月14日21:30から2027年1月25日までシステム保守で停止中です（時間は変わる場合があります）。航空機内または入国時に紙のカードを記入してください。 公式出典：Ministry of Justice — e-Arrival Card・Maintenance notice (/err/503_eac.html), re-read 1 Jan 2027: '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon) KST (English notice: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST))（2027-01-01 06:05 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16",
+          "long": "電子入国申告（e-Arrival Card）は2026年12月14日21:30から2027年1月25日までシステム保守で停止中です（時間は変わる場合があります）。航空機内または入国時に紙のカードを記入してください。 公式出典：Ministry of Justice — e-Arrival Card・Maintenance notice (/err/503_eac.html), re-read 1 Jan 2027: '26. 12. 14.(Mon) 21:30 ~ '27. 1. 25.(Mon) KST (English notice: Dec. 14, 2026 (KST) - Jan. 25, 2027 (KST))（2027-01-01 06:05 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#eac-portal-maintenance-2026-12-16"
         },
         "corrections": [],
         "rev": 2,
@@ -152,7 +195,7 @@
       "url": "https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-01",
       "title": "本日1/1：105/109確認 — 営業93・告知6・休み6",
       "summary": "2027年1月1日（金）の毎日確認では109か所中105か所を確認：営業93、告知あり6、休み6（DDP・ザ・現代ソウル・真珠屋・国立中央博物館・リーウム・MMCAソウル）。残り4か所は毎週確認です。",
-      "content_text": "本日1/1：105/109確認 — 営業93・告知6・休み6\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-01",
+      "content_text": "本日1/1：105/109確認 — 営業93・告知6・休み6\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-01",
       "date_published": "2027-01-01T04:10:00+09:00",
       "date_modified": "2027-01-01T04:10:00+09:00",
       "language": "ja",
@@ -182,8 +225,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-01",
-          "long": "2027年1月1日（金）の毎日確認では109か所中105か所を確認：営業93、告知あり6、休み6（DDP・ザ・現代ソウル・真珠屋・国立中央博物館・リーウム・MMCAソウル）。残り4か所は毎週確認です。 公式出典：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 1 Jan 2027（2027-01-01 04:10 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-01"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-01",
+          "long": "2027年1月1日（金）の毎日確認では109か所中105か所を確認：営業93、告知あり6、休み6（DDP・ザ・現代ソウル・真珠屋・国立中央博物館・リーウム・MMCAソウル）。残り4か所は毎週確認です。 公式出典：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 1 Jan 2027（2027-01-01 04:10 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-01"
         },
         "corrections": [],
         "rev": 1,
@@ -195,7 +238,7 @@
       "url": "https://koreatravelbible.com/ja/alerts/#seoulmetro-protest-2026-12-31",
       "title": "ソウル交通公社：1月4日 ソウル駅（4号線）08:00・市庁（2号線）14:00で集会",
       "summary": "ソウル交通公社 告知2222237（12月31日掲載）は1月4日（月）08:00ソウル駅（4号線）・14:00市庁（2号線）の集会で遅延・無停車の可能性があると告知。12月31日の恵化駅の告知は終了しました。",
-      "content_text": "ソウル交通公社：1月4日 ソウル駅（4号線）08:00・市庁（2号線）14:00で集会\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoulmetro-protest-2026-12-31",
+      "content_text": "ソウル交通公社：1月4日 ソウル駅（4号線）08:00・市庁（2号線）14:00で集会\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoulmetro-protest-2026-12-31",
       "date_published": "2027-01-01T04:00:00+09:00",
       "date_modified": "2027-01-01T04:00:00+09:00",
       "language": "ja",
@@ -225,8 +268,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoulmetro-protest-2026-12-31",
-          "long": "ソウル交通公社 告知2222237（12月31日掲載）は1月4日（月）08:00ソウル駅（4号線）・14:00市庁（2号線）の集会で遅延・無停車の可能性があると告知。12月31日の恵化駅の告知は終了しました。 公式出典：Seoul Metro・Notices 2222236 and 2222237（2027-01-01 04:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoulmetro-protest-2026-12-31"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoulmetro-protest-2026-12-31",
+          "long": "ソウル交通公社 告知2222237（12月31日掲載）は1月4日（月）08:00ソウル駅（4号線）・14:00市庁（2号線）の集会で遅延・無停車の可能性があると告知。12月31日の恵化駅の告知は終了しました。 公式出典：Seoul Metro・Notices 2222236 and 2222237（2027-01-01 04:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoulmetro-protest-2026-12-31"
         },
         "corrections": [],
         "rev": 1,
@@ -234,54 +277,11 @@
       }
     },
     {
-      "id": "tag:koreatravelbible.com,2027:wire/2027-01-01-kma-01-9-jeju-midmountain-heavy-snow/ja",
-      "url": "https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
-      "title": "気象庁 第01-9号：03:30から済州中山間大雪注意報、第01-5号：済州市北部強風警報",
-      "summary": "気象庁特報第01-9号（03:30発表）は済州市中山間・西帰浦市中山間を03:30から大雪注意報に、第01-5号（01:40）は済州市北部を強風警報に変更（解除予想2日21:00〜24:00）、鬱陵島・独島を大雪注意報に、南海東部外側遠海を04:00から風浪警報に変更しました。22:00の強風警報は西帰浦市中山間・済州市西部・東部・西帰浦市西部で継続、釜山は01:00から強風注意報（第12-363号）。 本日追加：第01-16号（06:40）羅州大雪注意報、第01-15号（06:00）江原（東海・三陟、解除予想2日午後15:00〜18:00）強風注意報、第01-14号（05:30）山清東南部強風注意報（忠南扶餘・青陽の強風注意報は解除）、第01-13号（05:10）群山玉島面・咸平・霊光（落月面を除く）大雪注意報、第01-10号（04:30）忠南（天安）・世宗北部大雪注意報解除、第01-7号（02:40）慶州西部・第01-6号（02:30）永同強風注意報、第01-8号（03:00）巨文島・草島・莞島麗瑞島強風警報、第01-2号（00:40）群山於青島強風警報。第01-17号（07:00）で谷城北部・金堤・群山・淳昌の大雪注意報を解除し風浪警報を変更しました。 最新：第01-22号（09:30）新安・務安北部・務安南部大雪注意報、第01-23号（10:00）釜山・大邱・全南光州・西海5島・済州7地区・慶南・慶北・全北の一部の寒波注意報を解除、第01-24号（10:10）羅州東南部大雪注意報・巨文島・草島寒波注意報を解除。 最新（12:00 KST）：第01-25号（11:00）鬱陵島・独島大雪警報、西海5島（白翎島・大青島）・群山於青島強風注意報、慶北（英徳・浦項・蔚珍山間）乾燥注意報、西海中部外側遠海風浪注意報変更。第01-26号（12:00、met:202701011200:26）仁川・京畿（安山・始興・金浦・平沢・華城）・西海5島（延坪島・隅島）・忠北（永同）・全南光州各郡の強風注意報を解除 — 忠南（1日15:00〜18:00解除予想）・白翎島・大青島（11:00から強風注意報）は継続、木浦・霊光落月面・海南北部大雪注意報、全北（扶安、位島面を除く）大雪注意報解除、13:00西海中部前海風浪注意報解除、14:00東海南部前海・東海中部前海風浪警報変更。寒波注意報はソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部の一部に発効中（釜山・大邱・西海5島・済州7地区は第01-23号10:00で解除）。",
-      "content_text": "気象庁 第01-9号：03:30から済州中山間大雪注意報、第01-5号：済州市北部強風警報\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
-      "date_published": "2027-01-01T03:30:00+09:00",
-      "date_modified": "2027-01-01T12:53:00+09:00",
-      "language": "ja",
-      "tags": [
-        "weather"
-      ],
-      "glance": "済州中山間大雪注意報 03:30・済州市北部強風警報",
-      "speak": "済州中山間は3時30分から大雪注意報、済州市北部は強風警報です。",
-      "_wire": {
-        "eventId": "kma-strong-wind-2026-12-31",
-        "flashId": "2027-01-01-kma-01-9-jeju-midmountain-heavy-snow",
-        "kind": "warning",
-        "axis": "weather",
-        "asOf": "2027-01-01T03:30:00+09:00",
-        "validFrom": "2026-12-31",
-        "validTo": "2027-01-02",
-        "status": "active",
-        "verification": "confirmed",
-        "verificationNote": null,
-        "sources": [
-          {
-            "name": "Korea Meteorological Administration (KMA)",
-            "url": "https://www.weather.go.kr/w/special-report/list.do",
-            "ref": "Special report 01-9 (03:30) heavy snow Jeju City·Seogwipo mid-mountain; 01-5 (01:40) strong-wind warning Jeju City north, heavy snow Ulleungdo·Dokdo; 01-16 (06:40), 01-15 (06:00), 01-14 (05:30), 01-13 (05:10), 01-11 (04:50), 01-10 (04:30), 01-8 (03:00), 01-7 (02:40), 01-6 (02:30), 01-2 (00:40), 01-17 (07:00); 12-363·12-362·12-361·12-360; 01-25 (11:00), 01-26 (12:00)",
-            "checkedAt": "2027-01-01T12:00:00+09:00",
-            "official": true
-          }
-        ],
-        "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
-          "long": "気象庁特報第01-9号（03:30発表）は済州市中山間・西帰浦市中山間を03:30から大雪注意報に、第01-5号（01:40）は済州市北部を強風警報に変更（解除予想2日21:00〜24:00）、鬱陵島・独島を大雪注意報に、南海東部外側遠海を04:00から風浪警報に変更しました。22:00の強風警報は西帰浦市中山間・済州市西部・東部・西帰浦市西部で継続、釜山は01:00から強風注意報（第12-363号）。 本日追加：第01-16号（06:40）羅州大雪注意報、第01-15号（06:00）江原（東海・三陟、解除予想2日午後15:00〜18:00）強風注意報、第01-14号（05:30）山清東南部強風注意報（忠南扶餘・青陽の強風注意報は解除）、第01-13号（05:10）群山玉島面・咸平・霊光（落月面を除く）大雪注意報、第01-10号（04:30）忠南（天安）・世宗北部大雪注意報解除、第01-7号（02:40）慶州西部・第01-6号（02:30）永同強風注意報、第01-8号（03:00）巨文島・草島・莞島麗瑞島強風警報、第01-2号（00:40）群山於青島強風警報。第01-17号（07:00）で谷城北部・金堤・群山・淳昌の大雪注意報を解除し風浪警報を変更しました。 最新：第01-22号（09:30）新安・務安北部・務安南部大雪注意報、第01-23号（10:00）釜山・大邱・全南光州・西海5島・済州7地区・慶南・慶北・全北の一部の寒波注意報を解除、第01-24号（10:10）羅州東南部大雪注意報・巨文島・草島寒波注意報を解除。 最新（12:00 KST）：第01-25号（11:00）鬱陵島・独島大雪警報、西海5島（白翎島・大青島）・群山於青島強風注意報、慶北（英徳・浦項・蔚珍山間）乾燥注意報、西海中部外側遠海風浪注意報変更。第01-26号（12:00、met:202701011200:26）仁川・京畿（安山・始興・金浦・平沢・華城）・西海5島（延坪島・隅島）・忠北（永同）・全南光州各郡の強風注意報を解除 — 忠南（1日15:00〜18:00解除予想）・白翎島・大青島（11:00から強風注意報）は継続、木浦・霊光落月面・海南北部大雪注意報、全北（扶安、位島面を除く）大雪注意報解除、13:00西海中部前海風浪注意報解除、14:00東海南部前海・東海中部前海風浪警報変更。寒波注意報はソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部の一部に発効中（釜山・大邱・西海5島・済州7地区は第01-23号10:00で解除）。 公式出典：Korea Meteorological Administration (KMA)・Special report 01-9 (03:30) heavy snow Jeju City·Seogwipo mid-mountain; 01-5 (01:40) strong-wind warning Jeju City north, heavy snow Ulleungdo·Dokdo; 01-16 (06:40), 01-15 (06:00), 01-14 (05:30), 01-13 (05:10), 01-11 (04:50), 01-10 (04:30), 01-8 (03:00), 01-7 (02:40), 01-6 (02:30), 01-2 (00:40), 01-17 (07:00); 12-363·12-362·12-361·12-360; 01-25 (11:00), 01-26 (12:00)（2027-01-01 03:30 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31"
-        },
-        "corrections": [],
-        "rev": 4,
-        "contentHash": "sha256:89cc763003bcb1aff05014a52136f2b39a6d25a01ac1378b4fd19d584c3ebd41"
-      }
-    },
-    {
       "id": "tag:koreatravelbible.com,2026:wire/seoul-bosingak-bell-2026-12-31/ja",
       "url": "https://koreatravelbible.com/ja/alerts/#seoul-bosingak-bell-2026-12-31",
       "title": "普信閣の鐘は終了：鍾路の通行止めは1月1日07:00まで",
       "summary": "普信閣の除夜の鐘は23:15〜00:25に終了。鍾路の通行止めは1月1日07:00まで続き、終電の02:00延長は終わりました。",
-      "content_text": "普信閣の鐘は終了：鍾路の通行止めは1月1日07:00まで\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-bosingak-bell-2026-12-31",
+      "content_text": "普信閣の鐘は終了：鍾路の通行止めは1月1日07:00まで\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-bosingak-bell-2026-12-31",
       "date_published": "2026-12-27T12:50:00+09:00",
       "date_modified": "2027-01-01T04:25:46+09:00",
       "language": "ja",
@@ -311,8 +311,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-bosingak-bell-2026-12-31",
-          "long": "普信閣の除夜の鐘は23:15〜00:25に終了。鍾路の通行止めは1月1日07:00まで続き、終電の02:00延長は終わりました。 公式出典：Seoul Metropolitan Government・2026 Bosingak New Year's Eve bell traffic plan（2027-01-01 00:25 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoul-bosingak-bell-2026-12-31"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-bosingak-bell-2026-12-31",
+          "long": "普信閣の除夜の鐘は23:15〜00:25に終了。鍾路の通行止めは1月1日07:00まで続き、終電の02:00延長は終わりました。 公式出典：Seoul Metropolitan Government・2026 Bosingak New Year's Eve bell traffic plan（2027-01-01 00:25 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoul-bosingak-bell-2026-12-31"
         },
         "corrections": [],
         "rev": 2,
@@ -324,7 +324,7 @@
       "url": "https://koreatravelbible.com/ja/alerts/#seongsan-festival-weather-change-2026-12-31",
       "title": "城山日出祭：新年花火を12/31 18:00に前倒し、1/1 06:10登山と08:00トックク配布は中止",
       "summary": "城山日出祭の告知（12/31 15:58 KST）で1/1 06:10の日の出登山が中止、花火は12/31 18:00に変更、1/1 08:00のトックク配布も中止です。",
-      "content_text": "城山日出祭：新年花火を12/31 18:00に前倒し、1/1 06:10登山と08:00トックク配布は中止\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seongsan-festival-weather-change-2026-12-31",
+      "content_text": "城山日出祭：新年花火を12/31 18:00に前倒し、1/1 06:10登山と08:00トックク配布は中止\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seongsan-festival-weather-change-2026-12-31",
       "date_published": "2026-12-31T15:58:00+09:00",
       "date_modified": "2026-12-31T15:58:00+09:00",
       "language": "ja",
@@ -354,8 +354,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seongsan-festival-weather-change-2026-12-31",
-          "long": "城山日出祭の告知（12/31 15:58 KST）で1/1 06:10の日の出登山が中止、花火は12/31 18:00に変更、1/1 08:00のトックク配布も中止です。 公式出典：Seongsan Ilchul Festival・Official notice, 31 Dec 15:58 KST (schedule change posted 29 Dec 20:23, updated 21:25)（2026-12-31 15:58 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#seongsan-festival-weather-change-2026-12-31"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seongsan-festival-weather-change-2026-12-31",
+          "long": "城山日出祭の告知（12/31 15:58 KST）で1/1 06:10の日の出登山が中止、花火は12/31 18:00に変更、1/1 08:00のトックク配布も中止です。 公式出典：Seongsan Ilchul Festival・Official notice, 31 Dec 15:58 KST (schedule change posted 29 Dec 20:23, updated 21:25)（2026-12-31 15:58 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#seongsan-festival-weather-change-2026-12-31"
         },
         "corrections": [],
         "rev": 1,
@@ -367,7 +367,7 @@
       "url": "https://koreatravelbible.com/ja/alerts/#kma-cold-wave-2026-12-31",
       "title": "気象庁 第12-355号：寒波注意報 ソウル・仁川・京畿・江原・忠北の一部（釜山・済州は解除）、済州山間大雪注意報",
       "summary": "気象庁特報第12-355号（12月31日11:00発表）はソウル・仁川（甕津を除く）・京畿・釜山・西海5島（白翎島・大青島・延坪島・隅島）・済州7地区の寒波注意報（21:00から）を継続。第12-359号は済州道山間の大雪注意報（17:00から）を継続します。 04:30の第01-10号で忠南（天安）・世宗北部、07:00の第01-17号で谷城北部・金堤・群山・淳昌の大雪注意報が解除されました。 最新：第01-22号（09:30）新安・務安北部・務安南部大雪注意報、第01-23号（10:00）釜山・大邱・全南光州・西海5島・済州7地区・慶南・慶北・全北の一部の寒波注意報を解除、第01-24号（10:10）羅州東南部大雪注意報・巨文島・草島寒波注意報を解除。 最新（12:00 KST）：第01-25号（11:00）鬱陵島・独島大雪警報、西海5島（白翎島・大青島）・群山於青島強風注意報、慶北（英徳・浦項・蔚珍山間）乾燥注意報、西海中部外側遠海風浪注意報変更。第01-26号（12:00、met:202701011200:26）仁川・京畿（安山・始興・金浦・平沢・華城）・西海5島（延坪島・隅島）・忠北（永同）・全南光州各郡の強風注意報を解除 — 忠南（1日15:00〜18:00解除予想）・白翎島・大青島（11:00から強風注意報）は継続、木浦・霊光落月面・海南北部大雪注意報、全北（扶安、位島面を除く）大雪注意報解除、13:00西海中部前海風浪注意報解除、14:00東海南部前海・東海中部前海風浪警報変更。寒波注意報はソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部の一部に発効中（釜山・大邱・西海5島・済州7地区は第01-23号10:00で解除）。",
-      "content_text": "気象庁 第12-355号：寒波注意報 ソウル・仁川・京畿・江原・忠北の一部（釜山・済州は解除）、済州山間大雪注意報\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#kma-cold-wave-2026-12-31",
+      "content_text": "気象庁 第12-355号：寒波注意報 ソウル・仁川・京畿・江原・忠北の一部（釜山・済州は解除）、済州山間大雪注意報\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#kma-cold-wave-2026-12-31",
       "date_published": "2026-12-31T11:00:00+09:00",
       "date_modified": "2027-01-01T12:53:00+09:00",
       "language": "ja",
@@ -397,8 +397,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#kma-cold-wave-2026-12-31",
-          "long": "気象庁特報第12-355号（12月31日11:00発表）はソウル・仁川（甕津を除く）・京畿・釜山・西海5島（白翎島・大青島・延坪島・隅島）・済州7地区の寒波注意報（21:00から）を継続。第12-359号は済州道山間の大雪注意報（17:00から）を継続します。 04:30の第01-10号で忠南（天安）・世宗北部、07:00の第01-17号で谷城北部・金堤・群山・淳昌の大雪注意報が解除されました。 最新：第01-22号（09:30）新安・務安北部・務安南部大雪注意報、第01-23号（10:00）釜山・大邱・全南光州・西海5島・済州7地区・慶南・慶北・全北の一部の寒波注意報を解除、第01-24号（10:10）羅州東南部大雪注意報・巨文島・草島寒波注意報を解除。 最新（12:00 KST）：第01-25号（11:00）鬱陵島・独島大雪警報、西海5島（白翎島・大青島）・群山於青島強風注意報、慶北（英徳・浦項・蔚珍山間）乾燥注意報、西海中部外側遠海風浪注意報変更。第01-26号（12:00、met:202701011200:26）仁川・京畿（安山・始興・金浦・平沢・華城）・西海5島（延坪島・隅島）・忠北（永同）・全南光州各郡の強風注意報を解除 — 忠南（1日15:00〜18:00解除予想）・白翎島・大青島（11:00から強風注意報）は継続、木浦・霊光落月面・海南北部大雪注意報、全北（扶安、位島面を除く）大雪注意報解除、13:00西海中部前海風浪注意報解除、14:00東海南部前海・東海中部前海風浪警報変更。寒波注意報はソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部の一部に発効中（釜山・大邱・西海5島・済州7地区は第01-23号10:00で解除）。 公式出典：Korea Meteorological Administration (KMA)・Special report 12-355 (11:00) cold-wave advisory incl. West Sea five islands; 12-359 (17:00) heavy snow, Jeju highlands; 01-25 (11:00), 01-26 (12:00)（2026-12-31 11:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#kma-cold-wave-2026-12-31"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#kma-cold-wave-2026-12-31",
+          "long": "気象庁特報第12-355号（12月31日11:00発表）はソウル・仁川（甕津を除く）・京畿・釜山・西海5島（白翎島・大青島・延坪島・隅島）・済州7地区の寒波注意報（21:00から）を継続。第12-359号は済州道山間の大雪注意報（17:00から）を継続します。 04:30の第01-10号で忠南（天安）・世宗北部、07:00の第01-17号で谷城北部・金堤・群山・淳昌の大雪注意報が解除されました。 最新：第01-22号（09:30）新安・務安北部・務安南部大雪注意報、第01-23号（10:00）釜山・大邱・全南光州・西海5島・済州7地区・慶南・慶北・全北の一部の寒波注意報を解除、第01-24号（10:10）羅州東南部大雪注意報・巨文島・草島寒波注意報を解除。 最新（12:00 KST）：第01-25号（11:00）鬱陵島・独島大雪警報、西海5島（白翎島・大青島）・群山於青島強風注意報、慶北（英徳・浦項・蔚珍山間）乾燥注意報、西海中部外側遠海風浪注意報変更。第01-26号（12:00、met:202701011200:26）仁川・京畿（安山・始興・金浦・平沢・華城）・西海5島（延坪島・隅島）・忠北（永同）・全南光州各郡の強風注意報を解除 — 忠南（1日15:00〜18:00解除予想）・白翎島・大青島（11:00から強風注意報）は継続、木浦・霊光落月面・海南北部大雪注意報、全北（扶安、位島面を除く）大雪注意報解除、13:00西海中部前海風浪注意報解除、14:00東海南部前海・東海中部前海風浪警報変更。寒波注意報はソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部の一部に発効中（釜山・大邱・西海5島・済州7地区は第01-23号10:00で解除）。 公式出典：Korea Meteorological Administration (KMA)・Special report 12-355 (11:00) cold-wave advisory incl. West Sea five islands; 12-359 (17:00) heavy snow, Jeju highlands; 01-25 (11:00), 01-26 (12:00)（2026-12-31 11:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#kma-cold-wave-2026-12-31"
         },
         "corrections": [],
         "rev": 5,
@@ -410,7 +410,7 @@
       "url": "https://koreatravelbible.com/ja/alerts/#seoul-plaza-ice-rink-2026-12-18",
       "title": "ソウル広場スケートリンク営業中：2/9まで・₩1,000（スケート靴とヘルメット込み）",
       "summary": "ソウル広場のスケートリンクは2026年12月18日から2027年2月9日まで営業中。料金は₩1,000で、スケート靴とヘルメットが含まれます。",
-      "content_text": "ソウル広場スケートリンク営業中：2/9まで・₩1,000（スケート靴とヘルメット込み）\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-plaza-ice-rink-2026-12-18",
+      "content_text": "ソウル広場スケートリンク営業中：2/9まで・₩1,000（スケート靴とヘルメット込み）\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-plaza-ice-rink-2026-12-18",
       "date_published": "2026-12-18T10:00:00+09:00",
       "date_modified": "2026-12-18T10:00:00+09:00",
       "language": "ja",
@@ -440,8 +440,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-plaza-ice-rink-2026-12-18",
-          "long": "ソウル広場のスケートリンクは2026年12月18日から2027年2月9日まで営業中。料金は₩1,000で、スケート靴とヘルメットが含まれます。 公式出典：Seoul Metropolitan Government — Seoul Plaza ice rink notice・Seoul Plaza ice rink, 18 Dec 2026 – 9 Feb 2027, ₩1,000（2026-12-18 10:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoul-plaza-ice-rink-2026-12-18"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-plaza-ice-rink-2026-12-18",
+          "long": "ソウル広場のスケートリンクは2026年12月18日から2027年2月9日まで営業中。料金は₩1,000で、スケート靴とヘルメットが含まれます。 公式出典：Seoul Metropolitan Government — Seoul Plaza ice rink notice・Seoul Plaza ice rink, 18 Dec 2026 – 9 Feb 2027, ₩1,000（2026-12-18 10:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoul-plaza-ice-rink-2026-12-18"
         },
         "corrections": [],
         "rev": 1,
@@ -453,7 +453,7 @@
       "url": "https://koreatravelbible.com/ja/alerts/#seoul-winter-festival",
       "title": "ソウルウィンターフェスティバル 2026–27：7会場、12/11〜1/31、ライトは18:00〜23:00",
       "summary": "2026ソウルウィンターフェスティバルは2026年12月11日〜2027年1月31日、7会場（光化門、DDP、ソウル広場、SEOULCon、普信閣など）で開催。ライトは18:00〜23:00、DDPは18:00〜22:00です。",
-      "content_text": "ソウルウィンターフェスティバル 2026–27：7会場、12/11〜1/31、ライトは18:00〜23:00\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-winter-festival",
+      "content_text": "ソウルウィンターフェスティバル 2026–27：7会場、12/11〜1/31、ライトは18:00〜23:00\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-winter-festival",
       "date_published": "2026-12-12T00:00:00+09:00",
       "date_modified": "2026-12-12T00:00:00+09:00",
       "language": "ja",
@@ -483,8 +483,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-winter-festival",
-          "long": "2026ソウルウィンターフェスティバルは2026年12月11日〜2027年1月31日、7会場（光化門、DDP、ソウル広場、SEOULCon、普信閣など）で開催。ライトは18:00〜23:00、DDPは18:00〜22:00です。 公式出典：Seoul Metropolitan Government — Seoul Winter Festival・2026 Seoul Winter Festival, 11 Dec 2026 – 31 Jan 2027, seven venues（2026-12-12 00:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoul-winter-festival"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-winter-festival",
+          "long": "2026ソウルウィンターフェスティバルは2026年12月11日〜2027年1月31日、7会場（光化門、DDP、ソウル広場、SEOULCon、普信閣など）で開催。ライトは18:00〜23:00、DDPは18:00〜22:00です。 公式出典：Seoul Metropolitan Government — Seoul Winter Festival・2026 Seoul Winter Festival, 11 Dec 2026 – 31 Jan 2027, seven venues（2026-12-12 00:00 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoul-winter-festival"
         },
         "corrections": [],
         "rev": 1,
@@ -496,7 +496,7 @@
       "url": "https://koreatravelbible.com/ja/alerts/#seoul-light-gwanghwamun",
       "title": "光化門ライト：1/10まで毎夜18:00〜23:00、メディアファサードは1/3まで",
       "summary": "ソウルライト光化門は2026年12月11日〜2027年1月10日、毎夜18:00〜23:00。メディアファサードは18:00から30分ごと（最終22:30、1月3日まで）。光化門マーケットは17:30〜22:00です。",
-      "content_text": "光化門ライト：1/10まで毎夜18:00〜23:00、メディアファサードは1/3まで\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-light-gwanghwamun",
+      "content_text": "光化門ライト：1/10まで毎夜18:00〜23:00、メディアファサードは1/3まで\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-light-gwanghwamun",
       "date_published": "2026-12-10T16:44:00+09:00",
       "date_modified": "2026-12-10T16:44:00+09:00",
       "language": "ja",
@@ -533,8 +533,8 @@
           }
         ],
         "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 12:51 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-light-gwanghwamun",
-          "long": "ソウルライト光化門は2026年12月11日〜2027年1月10日、毎夜18:00〜23:00。メディアファサードは18:00から30分ごと（最終22:30、1月3日まで）。光化門マーケットは17:30〜22:00です。 公式出典：Seoul Metropolitan Government — Seoul Winter Festival・Seoul Light Gwanghwamun, 11 Dec 2026 – 10 Jan 2027, 18:00–23:00（2026-12-10 16:44 KST）。Korea Travel Bible（Korea Now）が2027-01-01 12:51 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoul-light-gwanghwamun"
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-01 13:13 KST確認）https://koreatravelbible.com/ja/alerts/#seoul-light-gwanghwamun",
+          "long": "ソウルライト光化門は2026年12月11日〜2027年1月10日、毎夜18:00〜23:00。メディアファサードは18:00から30分ごと（最終22:30、1月3日まで）。光化門マーケットは17:30〜22:00です。 公式出典：Seoul Metropolitan Government — Seoul Winter Festival・Seoul Light Gwanghwamun, 11 Dec 2026 – 10 Jan 2027, 18:00–23:00（2026-12-10 16:44 KST）。Korea Travel Bible（Korea Now）が2027-01-01 13:13 KSTに確認：https://koreatravelbible.com/ja/alerts/#seoul-light-gwanghwamun"
         },
         "corrections": [],
         "rev": 1,
