@@ -1288,6 +1288,157 @@ HOLNAME = {  # fallback names when the holidays file carries none in that langua
     "es": {"christmas": "Navidad", "newyear": "Año Nuevo", "seollal": "Seollal"},
 }
 
+# ---------------------------------------------------------------------------
+# 2027-01-01: China's Spring Festival holiday runs 5–13 Feb 2027 (9 days, State
+# Council notice 国办发明电〔2026〕10号) while Korea's Seollal break is 6–9 Feb
+# 2027 (KASA 2027 calendar) — Chinese visitors stay on through 10–13 Feb, when
+# Korea is back at weekday work and the Seoul palaces take 10 Feb as their
+# substitute closing day. The six CN/TW Seollal pages carry a date bar in the
+# first screen and a "back to weekdays" block at the bottom; the older
+# Korean-adjacent name 旧正月 stays in the page body (notes · FAQ) only.
+# ---------------------------------------------------------------------------
+CNY = {
+    "cn": dict(
+        kicker="2027春节",
+        title="韩国春节2027：2月5–13日{c}哪里开门？",
+        title_short="韩国春节2027：{c}哪里开门？",
+        h1="韩国春节2027：2月5日–13日{c}哪里开门？当天开放{n}处",
+        desc="2027年中国春节2月5–13日放假9天，韩国连休只到2月9日。{c}在2月7日旧正月当天有{n}处照常开放（已核实{d}），并列出{k}处闭馆地点；附2月10日恢复平日后的宫殿休馆与退税提示。",
+        desc_none="2027年中国春节2月5–13日放假9天，韩国连休只到2月9日。{c}在2月7日旧正月当天有{n}处照常开放（已核实{d}），没有地点公告当天闭馆；附2月10日恢复平日后的购物退税与出行提示。",
+        bar_aria="2027年春节日期对比",
+        bar_cn="<b>中国春节放假</b> 2/5–13（9天）",
+        bar_kr="<b>韩国连休</b> 2/6–9（4天）",
+        bar_back="<b>2/10–13 韩国恢复平日</b>",
+        bar_shut="景福宫·宗庙 2/10休馆",
+        week_h="春节连休结束：2/10–13 韩国恢复平日",
+        week_p="中国春节假期一直到2月13日（周六），韩国春节连休（2月6日–9日）在2月9日就结束了。2月10日（周三）起，韩国回到平日节奏：百货商店、大型超市、银行、政府机关和大部分店铺按平日时间营业。各门店的休假安排不同，出发前请再看一眼门店公告。",
+        week_dept="<b>百货商店・免税店・银行</b>：2/10（周三）起恢复正常营业；个别门店的休业日与营业时间不同，请以门店公告为准。",
+        week_palace="<b>宫殿（首尔）</b>：景福宫、宗庙、德寿宫的每周闭馆日遇上春节连休，改在2/10（周三）休馆（替代休馆），2/11（周四）起照常开放。",
+        week_free="<b>2027年春节宫殿免费开放</b>：官方尚未公布（2026年春节曾免费开放四大宫与宗庙5天）——请以官方公告为准。",
+        week_temp="<b>临时公休日</b>：韩国政府尚未公布2027年春节是否指定临时公休日——请以官方公告为准。",
+        week_links="<b>恢复平日后的实用链接</b>：%s",
+        week_src="日期依据：%s · %s",
+        src_cn='<a href="https://www.gov.cn/zhengce/content/202611/content_7085101.htm" rel="nofollow noopener">中国政府网《国务院办公厅关于2027年部分节假日安排的通知》（国办发明电〔2026〕10号）</a>',
+        src_kr='<a href="https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=431" rel="nofollow noopener">韩国宇宙航空厅（KASA）《2027年月历要项》</a>',
+        faq_q="2027年春节连休结束后，韩国什么时候恢复平日？",
+        faq_a="韩国春节连休为2月6日–9日，2月10日（周三）起百货商店、银行、政府机关等恢复正常平日营业。",
+        faq_a_palace="首尔的景福宫、宗庙、德寿宫因每周闭馆日遇上连休，改在2月10日替代休馆，2月11日（周四）起照常开放。",
+        links={
+            "Seoul": [(BASE["cn"] + "/seoul-tax-refund-myeongdong-seongsu-2026/", "明洞・圣水・Olive Young 现场退税指南"),
+                      (HUB["cn"] + "#spot-9", "Olive Young 明洞城旗舰店"),
+                      (BASE["cn"] + "/tools/seoul-transit-map/", "首尔地铁线路图"),
+                      (BASE["cn"] + "/tools/day-route/", "首尔一日游路线规划"),
+                      (BASE["cn"] + "/open-today/", "今天的开放地点")],
+            "Busan": [(BASE["cn"] + "/seoul-tax-refund-myeongdong-seongsu-2026/", "退税指南（明洞・圣水・Olive Young）"),
+                      (BASE["cn"] + "/tools/ktx-open/", "KTX 车票开卖时间"),
+                      (BASE["cn"] + "/tools/order-card/", "给店员看的韩语卡"),
+                      (BASE["cn"] + "/open-today/", "今天的开放地点")],
+            "Jeju": [(BASE["cn"] + "/seoul-tax-refund-myeongdong-seongsu-2026/", "退税指南（明洞・圣水・Olive Young）"),
+                     (BASE["cn"] + "/tools/arrival-checklist/", "电子入境卡（K-ETA・e-Arrival Card）"),
+                     (BASE["cn"] + "/tools/order-card/", "给店员看的韩语卡"),
+                     (BASE["cn"] + "/open-today/", "今天的开放地点")],
+        },
+    ),
+    "tw": dict(
+        kicker="2027春節",
+        title="韓國春節／農曆新年2027：{c}2月5–13日哪裡開放？",
+        title_short="韓國春節／農曆新年2027：{c}哪裡開放？",
+        h1="韓國春節／農曆新年2027：2月5–13日{c}哪裡開放？當天開放{n}處",
+        desc="2027年中國春節2月5–13日放假9天，韓國連休只到2月9日。{c}在2月7日舊正月當天有{n}處照常開放（已核實{d}），並列出{k}處休館地點；附2月10日恢復平日後的宮殿休館與退稅提示。",
+        desc_none="2027年中國春節2月5–13日放假9天，韓國連休只到2月9日。{c}在2月7日舊正月當天有{n}處照常開放（已核實{d}），沒有地點公告當天休館；附2月10日恢復平日後的購物退稅與出行提示。",
+        bar_aria="2027年春節日期對比",
+        bar_cn="<b>中國春節假期</b> 2/5–13（9天）",
+        bar_kr="<b>韓國連休</b> 2/6–9（4天）",
+        bar_back="<b>2/10–13 韓國恢復平日</b>",
+        bar_shut="景福宮·宗廟 2/10休館",
+        week_h="春節連休結束：2/10–13 韓國恢復平日",
+        week_p="中國春節假期一直到2月13日（週六），韓國春節連休（2月6日–9日）在2月9日就結束了。2月10日（週三）起，韓國回到平日節奏：百貨公司、大型超市、銀行、政府機關和大部分店家按平日時間營業。各店家的休假安排不同，出發前請再看一眼店家公告。",
+        week_dept="<b>百貨公司・免稅店・銀行</b>：2/10（週三）起恢復正常營業；個別店家的休館日與營業時間不同，請以店家公告為準。",
+        week_palace="<b>宮殿（首爾）</b>：景福宮、宗廟、德壽宮的每週休館日遇上春節連休，改在2/10（週三）休館（替代休館），2/11（週四）起照常開放。",
+        week_free="<b>2027年春節宮殿免費開放</b>：官方尚未公布（2026年春節曾免費開放四大宮與宗廟5天）——請以官方公告為準。",
+        week_temp="<b>臨時公休日</b>：韓國政府尚未公布2027年春節是否指定臨時公休日——請以官方公告為準。",
+        week_links="<b>恢復平日後的實用連結</b>：%s",
+        week_src="日期依據：%s · %s",
+        src_cn='<a href="https://www.gov.cn/zhengce/content/202611/content_7085101.htm" rel="nofollow noopener">中國政府網《國務院辦公廳關於2027年部分節假日安排的通知》（國辦發明電〔2026〕10號）</a>',
+        src_kr='<a href="https://www.kasa.go.kr/prog/plcyBrf/brief/kor/sub01_01_04/view.do?plcyBrfNo=431" rel="nofollow noopener">韓國宇宙航空廳（KASA）《2027年月曆要項》</a>',
+        faq_q="2027年春節連休結束後，韓國什麼時候恢復平日？",
+        faq_a="韓國春節連休為2月6日–9日，2月10日（週三）起百貨公司、銀行、政府機關等恢復正常平日營業。",
+        faq_a_palace="首爾的景福宮、宗廟、德壽宮因每週休館日遇上連休，改在2月10日替代休館，2月11日（週四）起照常開放。",
+        links={
+            "Seoul": [(BASE["tw"] + "/tax-refund-emart-oliveyoung-2026/", "Olive Young・E-mart 即時退稅"),
+                      (HUB["tw"] + "#spot-9", "Olive Young 明洞城旗艦店"),
+                      (BASE["tw"] + "/tools/seoul-transit-map/", "首爾地鐵路線圖"),
+                      (BASE["tw"] + "/tools/day-route/", "首爾一日行程規劃"),
+                      (BASE["tw"] + "/open-today/", "今天的開放地點")],
+            "Busan": [(BASE["tw"] + "/tax-refund-emart-oliveyoung-2026/", "即時退稅（Olive Young・E-mart）"),
+                      (BASE["tw"] + "/tools/ktx-open/", "KTX 車票開賣時間"),
+                      (BASE["tw"] + "/tools/order-card/", "給店員看的韓文卡"),
+                      (BASE["tw"] + "/open-today/", "今天的開放地點")],
+            "Jeju": [(BASE["tw"] + "/tax-refund-emart-oliveyoung-2026/", "即時退稅（Olive Young・E-mart）"),
+                     (BASE["tw"] + "/tools/arrival-checklist/", "電子入境卡（K-ETA・e-Arrival Card）"),
+                     (BASE["tw"] + "/tools/order-card/", "給店員看的韓文卡"),
+                     (BASE["tw"] + "/open-today/", "今天的開放地點")],
+        },
+    ),
+}
+
+CNY_CSS = (
+    "<style>"
+    ".ktb-cny-bar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin:10px 0 0;"
+    "padding:7px 12px;border:1px solid var(--ds-line);border-radius:14px;background:#fffdfc;"
+    "font-size:12px;font-weight:700;line-height:1.5;color:var(--ds-ink)}"
+    ".ktb-cny-bar .cny-i{display:inline-block;max-width:100%;overflow-wrap:anywhere}"
+    ".ktb-cny-bar .cny-i+.cny-i::before{content:'·';margin:0 6px;color:var(--ds-ink-2);font-weight:800}"
+    ".ktb-cny-bar b{font-weight:800}"
+    ".ktb-cny-bar .cny-i--shut,.ktb-cny-bar .cny-i--shut b{color:var(--ds-amber-ink)}"
+    ".ktb-cny-week{margin:22px 0 0;padding:14px 14px 10px;border:1px solid #ffd9c9;border-radius:16px;background:#fff8f4}"
+    ".ktb-cny-week h2{margin:0 0 8px;font-size:16px;font-weight:800;line-height:1.32;letter-spacing:-.01em;color:var(--ds-ink)}"
+    ".ktb-cny-week p{margin:0 0 8px;font-size:13px;line-height:1.62;color:#473a30}"
+    ".ktb-cny-week ul{margin:0 0 8px;padding-left:18px}"
+    ".ktb-cny-week li{margin:0 0 6px;font-size:13px;line-height:1.6;color:#473a30}"
+    ".ktb-cny-week li b{color:var(--ds-ink)}"
+    ".ktb-cny-week a{font-weight:700}"
+    ".ktb-cny-week .cny-src{margin:8px 0 0;font-size:11.5px;line-height:1.5;color:var(--ds-ink-2)}"
+    "@media(prefers-color-scheme:dark){"
+    ".ktb-cny-bar{background:#221c18;border-color:#3c2f27;color:#f1e6de}"
+    ".ktb-cny-bar .cny-i--shut,.ktb-cny-bar .cny-i--shut b{color:#f0b69e}"
+    ".ktb-cny-week{background:#221c18;border-color:#3c2f27}"
+    ".ktb-cny-week h2{color:#f3ece3}"
+    ".ktb-cny-week p,.ktb-cny-week li{color:#d8cdc0}"
+    ".ktb-cny-week li b{color:#f6ece5}"
+    "}</style>"
+)
+
+
+def cny_bar(lang, city):
+    """First-screen date bar for the CN/TW Seollal pages (2027 Spring Festival)."""
+    y = CNY[lang]
+    items = ['<span class="cny-i">%s</span>' % y["bar_cn"],
+             '<span class="cny-i">%s</span>' % y["bar_kr"],
+             '<span class="cny-i">%s</span>' % y["bar_back"]]
+    if city == "Seoul":
+        items.append('<span class="cny-i cny-i--shut">%s</span>' % y["bar_shut"])
+    return ('<div class="ktb-cny-bar" role="note" aria-label="%s">%s</div>'
+            % (E(y["bar_aria"]), "".join(items)))
+
+
+def cny_week_block(lang, city):
+    """Bottom block: Korea's weekdays resume 10–13 Feb after its Seollal break."""
+    y = CNY[lang]
+    lis = [y["week_dept"]]
+    if city == "Seoul":
+        lis.append(y["week_palace"])
+        lis.append(y["week_free"])
+    lis.append(y["week_temp"])
+    links = " · ".join('<a href="%s">%s</a>' % (E(u), E(t)) for u, t in y["links"][city])
+    lis.append(y["week_links"] % links)
+    return ('<section class="ktb-cny-week" aria-labelledby="cny-week-h">'
+            '<h2 id="cny-week-h">%s</h2><p>%s</p><ul>%s</ul>'
+            '<p class="cny-src">%s</p></section>'
+            % (E(y["week_h"]), E(y["week_p"]),
+               "".join("<li>%s</li>" % x for x in lis),
+               y["week_src"] % (y["src_cn"], y["src_kr"])))
+
 
 def holiday_windows(clos, order):
     """{key: {day, first, last, names}} from the holiday list spot-closures.json holds."""
@@ -1383,15 +1534,23 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
     # 841 §3 pilot: EN Seoul Seollal only — question H1/title, city-pattern
     # first answer. Every other language/city/holiday is untouched.
     seollal_en = (lang == "en" and key == "seollal" and city == "Seoul")
+    # 2027-01-01: the six CN/TW Seollal pages speak of China's Spring Festival
+    # (春节 / 春節) and its 5–13 Feb 9-day break; 旧正月 stays in the body.
+    cny = (lang in ("cn", "tw") and key == "seollal" and city in CNY[lang]["links"])
     h1_text = "Is Seoul open on Seollal 2027?" if seollal_en else c["h1"].format(**fill)
     t_full = c["title"].format(**fill)
     t_short = c["title_short"].format(**fill)
+    desc = c["desc"].format(**fill)
+    if cny:
+        h1_text = CNY[lang]["h1"].format(**fill)
+        t_full = CNY[lang]["title"].format(**fill)
+        t_short = CNY[lang]["title_short"].format(**fill)
+        desc = (CNY[lang]["desc"] if k else CNY[lang]["desc_none"]).format(**fill)
     title = fit_title([t_full + "｜" + BRAND[lang], t_full,
                        t_short + "｜" + BRAND[lang], t_short])
     if seollal_en:
         title = fit_title(["Is Seoul open on Seollal 2027?｜" + BRAND[lang],
                            "Is Seoul open on Seollal 2027?"])
-    desc = c["desc"].format(**fill)
     palaces = [(_s.get(NAMEKEY[lang]) or _s["en"]) for _r, _s, _st, _e in p["opens"]
                if _st.get("why") == "palace"]
     lead = (c["lead"] if palaces else c["lead_np"]).format(
@@ -1458,6 +1617,9 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
     faqs.append((c["q_closed"].format(**fill),
                  c["a_closed"].format(names=names_closed, **fill) if k
                  else c["a_closed_none"].format(**fill)))
+    if cny:
+        _a = CNY[lang]["faq_a"] + (CNY[lang]["faq_a_palace"] if city == "Seoul" else "")
+        faqs.append((CNY[lang]["faq_q"], _a))
     faq_html = "".join('<p class="q">%s</p><p class="a">%s</p>' % (E(q), E(a)) for q, a in faqs)
 
     # sources actually used on this page, once each
@@ -1504,6 +1666,7 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
             "@context": "https://schema.org",
             "@graph": [
                 {"@type": "WebPage", "name": h1_text, "url": url,
+                 **({"headline": h1_text} if cny else {}),
                  "dateModified": d, "inLanguage": HREFLANG[lang]},
                 {"@type": "BreadcrumbList", "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": BRAND[lang], "item": HOME[lang]},
@@ -1534,6 +1697,8 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
                   % (notes_html, E(c["faqh"]),
                      "".join("<dt>%s</dt><dd>%s</dd>" % (E(q), E(a)) for q, a in faqs),
                      sib, E(c["sources_h"]), srcs_html))
+    if cny:
+        prose_html += cny_week_block(lang, city)
     feed_html = ('<section class="ktb-ds-feed" aria-labelledby="ds-feed-h">'
                  '<div class="ds-feed-h"><div><h2 id="ds-feed-h">%s</h2>'
                  '<p>%s</p></div></div>'
@@ -1606,13 +1771,15 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
     hero = ('<header class="ds-hero">'
             '<span class="ds-hero-k">%s &#183; %s</span>'
             '<h1 class="ds-hero-h">%s</h1>%s'
-            '<p class="ds-hero-sub">%s</p>'
+            '<p class="ds-hero-sub">%s</p>%s'
             '<a class="ds-kml" href="%s" download="Korea_Local_Guide_Spots_109.kml">'
             '<i aria-hidden="true">\U0001F5FA\uFE0F</i><span>%s</span></a></header>'
-            % (E(CITY[lang][city]), E(hol), E(h1_text),
-               ds_stats(lang, n, n_solo), E("" if seollal_en else lead), E(KML_URL), E(DS_T[lang]["kml"]))) + qa_html
+            % (E(CITY[lang][city]), E(CNY[lang]["kicker"].format(**fill) if cny else hol),
+               E(h1_text), ds_stats(lang, n, n_solo), E("" if seollal_en else lead),
+               cny_bar(lang, city) if cny else "", E(KML_URL), E(DS_T[lang]["kml"]))) + qa_html
     return ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero,
-                    feed_html, prose_html, idx_lbl=STR_EXTRA[lang]["near"])
+                    feed_html, prose_html, idx_lbl=STR_EXTRA[lang]["near"],
+                    style=CNY_CSS if cny else "")
 
 
 def hol_name(lang, q):
@@ -2183,7 +2350,7 @@ def stay_hub_module(path, lang):
     return st["sh"].module(hub, lang, st["spots"], st["status"], st["checked"], with_ld=False)
 
 
-def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose, idx_lbl=None, stay="", stay_hub=""):
+def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose, idx_lbl=None, stay="", stay_hub="", style=""):
     """The document every /near/ page is made of (stage 1, 2026-12-15).
 
     head (title · description · canonical · hreflang · og · JSON-LD · the one
@@ -2235,8 +2402,8 @@ def ds_shell(lang, path, title, desc, url, alts_line, og, ld, hero, feed, prose,
 %s%s
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=%s">%s
-<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s"><script defer src="/assets/ktb-analytics.js?v=%s"></script><script defer src="/assets/ktb-save-bundle.js?v=%s"></script></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=%s" defer></script></body></html>"""
-            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, man, apptitle, INSTALL_VER, ASSET_VER, ASSET_VER, body, INSTALL_VER))
+<link rel="manifest" href="%s"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="%s"><meta name="mobile-web-app-capable" content="yes"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/ktb-install.css?v=%s">%s<script defer src="/assets/ktb-analytics.js?v=%s"></script><script defer src="/assets/ktb-save-bundle.js?v=%s"></script></head><body class="ds-page ds-near"><div class="ds-wrap">%s</div><script src="/assets/ktb-install.js?v=%s" defer></script></body></html>"""
+            % (HREFLANG[lang], E(title), E(desc), url, alts_line, og, ld, DS_CSS_VER, script, man, apptitle, INSTALL_VER, style, ASSET_VER, ASSET_VER, body, INSTALL_VER))
 
 
 def ds_stats(lang, n, n_solo):
