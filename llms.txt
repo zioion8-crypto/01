@@ -17,11 +17,11 @@ Long page inventory: /llms-full.txt.
 
 ## Editions (same facts, five languages)
 
-- [English — 2026 Korea Transit, Tax-Free & Payment Cheat Sheet](https://koreatravelbible.com/en/): airport rail, transit cards (Climate Card, T-money, WOWPASS, Apple Wallet), tax refunds, card acceptance, eSIM limits.
-- [日本語 — 2026 韓国旅行 交通・免税・決済チートシート](https://koreatravelbible.com/ja/): 同じ数字の日本語版。日韓免税対照表、予約4分類。
-- [繁體中文 — 2026 韓國自由行 交通・退稅・付款速查表](https://koreatravelbible.com/tw/): 同一批數字；退稅級距、地方機場、Kakao T 備援、快閃 3 日動線。
+- [English — 2027 Korea Transit, Tax-Free & Payment Cheat Sheet](https://koreatravelbible.com/en/): airport rail, transit cards (Climate Card, T-money, WOWPASS, Apple Wallet), tax refunds, card acceptance, eSIM limits.
+- [日本語 — 2027 韓国旅行 交通・免税・決済チートシート](https://koreatravelbible.com/ja/): 同じ数字の日本語版。日韓免税対照表、予約4分類。
+- [繁體中文 — 2027 韓國自由行 交通・退稅・付款速查表](https://koreatravelbible.com/tw/): 同一批數字；退稅級距、地方機場、Kakao T 備援、快閃 3 日動線。
 - [简体中文 — 首尔攻略 简体专题索引](https://cn.koreatravelbible.com/): 简体版 canonical 域 cn.koreatravelbible.com（主域 /cn/ 为镜像）；[一页通](https://koreatravelbible.com/cheat-sheet/)。
-- [Español — Guía de Viaje a Corea 2026](https://koreatravelbible.com/es/): K-ETA, e-Arrival Card, AREX, transit cards; [Ruta ARMY por Seúl 2026](https://koreatravelbible.com/es/ruta-army/).
+- [Español — Guía de Viaje a Corea 2027](https://koreatravelbible.com/es/): K-ETA, e-Arrival Card, AREX, transit cards; [Ruta ARMY por Seúl 2026](https://koreatravelbible.com/es/ruta-army/).
 
 ## Original data (citable)
 
@@ -104,6 +104,6 @@ The daily place check is also published as **Korea Travel 109 Checked Today** (s
 
 ## Copyright, licence, limits
 
-- © 2026 Korea Travel Bible. All rights reserved (see LICENSE). Index, cite and quote with the attribution and check date kept; do not mirror or resell. Facts belong to the operator.
+- © 2027 Korea Travel Bible. All rights reserved (see LICENSE). Index, cite and quote with the attribution and check date kept; do not mirror or resell. Facts belong to the operator.
 - No booking, ticketing, visa or immigration service, and no medical, legal or tax advice. No reproduction of Google Maps imagery, reviews or Local Guide badges.
 - No accounts and no login. An email address is collected only where the reader chooses to give it (optional) and deleted on request at support@koreatravelbible.com. No advertising network, no ad cookie. No personal data of any individual is published.

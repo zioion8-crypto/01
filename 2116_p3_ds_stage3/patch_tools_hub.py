@@ -85,7 +85,7 @@ T = {
         "bookGo": "Open the booking hub",
         "bible": "Korea Travel Bible", "freeMap": "The 109 places & map file (free)",
         "esHub": "Guía en español", "kj": "Korea + Japan trip",
-        "foot": "Korea Travel Bible · © 2026. Facts dated 2026-11-28."
+        "foot": "Korea Travel Bible · © 2027. Facts dated 2026-11-28."
     },
     "es": {
         "kicker": "Korea Travel Bible · herramientas gratis",
@@ -117,7 +117,7 @@ T = {
         "bookGo": "Abrir el centro de reservas",
         "bible": "Korea Travel Bible", "freeMap": "Los 109 lugares y el mapa (gratis)",
         "esHub": "Guía en español", "kj": "Corea + Japón en un viaje",
-        "foot": "Korea Travel Bible · © 2026. Datos del 2026-11-28."
+        "foot": "Korea Travel Bible · © 2027. Datos del 2026-11-28."
     },
     "ja": {
         "kicker": "Korea Travel Bible · 無料ツール",
@@ -149,7 +149,7 @@ T = {
         "bookGo": "予約ハブを開く",
         "bible": "Korea Travel Bible", "freeMap": "109か所と地図ファイル（無料）",
         "esHub": "Guía en español", "kj": "韓国＋日本 一つの旅",
-        "foot": "Korea Travel Bible · © 2026. 情報確認 2026-11-28"
+        "foot": "Korea Travel Bible · © 2027. 情報確認 2026-11-28"
     },
     "tw": {
         "kicker": "Korea Travel Bible · 免費工具",
@@ -181,7 +181,7 @@ T = {
         "bookGo": "打開預訂中心",
         "bible": "Korea Travel Bible", "freeMap": "109 處與地圖檔（免費）",
         "esHub": "Guía en español", "kj": "韓日雙城一旅",
-        "foot": "Korea Travel Bible · © 2026. 資料核對 2026-11-28"
+        "foot": "Korea Travel Bible · © 2027. 資料核對 2026-11-28"
     },
     "cn": {
         "kicker": "Korea Travel Bible · 免费工具",
@@ -213,7 +213,7 @@ T = {
         "bookGo": "打开预订中心",
         "bible": "Korea Travel Bible", "freeMap": "109 处与地图文件（免费）",
         "esHub": "Guía en español", "kj": "韩日双城一旅",
-        "foot": "Korea Travel Bible · © 2026. 资料核对 2026-11-28"
+        "foot": "Korea Travel Bible · © 2027. 资料核对 2026-11-28"
     },
 }
 
@@ -338,7 +338,7 @@ BODY = f'''<body class="ds-page ds-hub">
       <a href="/es/" hreflang="es" data-i18n="esHub">Guía en español</a>
       <a href="/korea-japan/" data-i18n="kj">Korea + Japan trip</a>
     </div>
-    <p data-i18n="foot">Korea Travel Bible · © 2026. Facts dated 2026-11-28.</p>
+    <p data-i18n="foot">Korea Travel Bible · © 2027. Facts dated 2026-11-28.</p>
   </footer>
 </main>
 

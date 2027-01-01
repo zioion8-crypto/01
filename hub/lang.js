@@ -68,7 +68,7 @@ window.KTB_I18N = {
     'home.f2': '<b>Places:</b> 109 of 109 pins verified — 105 re-checked 2026-12-27, the other 4 street-level anchors last checked 2026-12-13. Hours and prices change; check the operator or the map link before you go.',
     'home.f3': 'More from Korea Travel Bible: <a href="../hub/nearby/">All 109 places</a> · <a href="../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../tools/order-card/">Korean order &amp; allergy card</a> · <a href="../en/">Transit, tax &amp; payment cheat sheet</a> · <a href="https://seoultravelinsider.blogspot.com/" target="_blank" rel="noopener">The weekly English blog ↗</a>',
     'home.brand': 'Korea Travel Bible Hub also runs a Simplified Chinese edition on Xiaohongshu, with the same checked places. <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">Xiaohongshu profile ↗</a> · <a href="/cn/">Simplified Chinese edition →</a>',
-    'home.f4': '© 2026 Korea Travel Bible. Places are chosen by first collecting what travel books and communities in each region (Chinese, Japanese, English, Spanish) actually recommend, then checking each one against the operator\'s official page — hours, closing days, fares — and re-checking daily. No place pays to be listed.',
+    'home.f4': '© 2027 Korea Travel Bible. Places are chosen by first collecting what travel books and communities in each region (Chinese, Japanese, English, Spanish) actually recommend, then checking each one against the operator\'s official page — hours, closing days, fares — and re-checking daily. No place pays to be listed.',
 
     'nb.kicker': 'Korea Travel Bible Hub · Find nearby',
     'lk.k': 'Free to read',
@@ -177,7 +177,7 @@ window.KTB_I18N = {
     'nb.st2r': 'The price is per car — compare it with the AREX and taxi fares for your group.',
     'nb.stRef': 'Affiliate links (Trip.com): the price you pay is the same.',
     'nb.f3': '<b>Distance</b> is a straight line (“as the crow flies”), not a walking route — a river or a hill can make it longer.',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">All 109 places</a> · <a href="../../tools/subway-cost-calc/">Transit calculator</a>',
+    'nb.f4': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">All 109 places</a> · <a href="../../tools/subway-cost-calc/">Transit calculator</a>',
 
     'cat.all': 'All', 'cat.food': 'Eat & Drink', 'cat.cafe': 'Cafes', 'cat.market': 'Markets',
     'cat.culture': 'Culture', 'cat.indoor': 'Rain-proof', 'cat.beauty': 'Beauty', 'cat.kpop': 'K-Pop', 'cat.transit': 'Transit',
@@ -219,7 +219,7 @@ window.KTB_I18N = {
     'ar.noteNaverSearch': 'Naver Map links open the destination search only. Choose your starting point and transport mode inside Naver Map.',
     'ar.f1': '<b>What this page does not do.</b> No route calculation, no live vehicle positions, no ticket sales. The route buttons hand your two place names to Google Maps or Naver Map, which do the routing.',
     'ar.f2': '<b>Privacy.</b> Visits are counted with Google Analytics 4 (aggregate only, no names). Location is read only when you press a location button, is used on the device, and is never saved to the browser or added to a link. <a href="/privacy.html">Privacy policy</a>.',
-    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../../tools/arrival-checklist/">Arrival checklist</a>',
+    'ar.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../../tools/arrival-checklist/">Arrival checklist</a>',
 
     'sp.kicker': 'Korea Travel Bible Hub · Speak & show',
     'sp.h1': 'Speak & Show',
@@ -236,7 +236,7 @@ window.KTB_I18N = {
     'sp.meanLabel': 'Meaning',
     'sp.f1': '<b>Not a translation service.</b> These are fixed, reviewed lines — there is no machine translation here. For anything outside them, the free order card builds more sentences.',
     'sp.f2': '<b>A card lowers the risk of a misunderstanding; it does not remove it.</b> For a serious allergy, show the line before you order, and use a translation app for anything medical.',
-    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">Korean order &amp; allergy card</a>',
+    'sp.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">Korean order &amp; allergy card</a>',
     'sp.g.restaurant': 'Restaurant', 'sp.g.allergy': 'Allergy & diet', 'sp.g.taxi': 'Taxi', 'sp.g.hotel': 'Hotel',
     'sp.g.pharmacy': 'Pharmacy & health', 'sp.g.pay': 'Pay & shop', 'sp.g.emergency': 'Emergency & help',
     'lf.navA': 'Site information',
@@ -318,7 +318,7 @@ window.KTB_I18N = {
     'home.f2': '<b>場所：</b>109ピンは109/109確認済み（2027-01-01に105か所を再確認、残り4か所の通り単位スポットは2026-12-13が直近の確認）。営業時間や価格は変わります。出かける前に営業元か地図リンクで確認してください。',
     'home.f3': 'Korea Travel Bible のほか: <a href="../hub/nearby/">109か所すべて</a> · <a href="../tools/subway-cost-calc/">交通費計算</a> · <a href="../tools/order-card/">韓国語の注文・アレルギーカード</a> · <a href="../ja/">交通・免税・支払いのチートシート</a>',
     'home.brand': 'Korea Travel Bible Hub は Xiaohongshu（小红书）でも <b lang="zh-Hans">首尔攻略</b> として、同じ内容を簡体字中国語で出しています。 <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">小红书のプロフィール ↗</a> · <a href="./?lang=cn">简体中文版 →</a>',
-    'home.f4': '© 2026 Korea Travel Bible. 掲載地点は「中国語・日本語・英語の旅行書とコミュニティで実際に挙がっている場所 → 韓国の公式・運営ページで営業時間・定休日・運賃を照合 → 毎日更新」の順で選んでいます。掲載にお金はかかりません。',
+    'home.f4': '© 2027 Korea Travel Bible. 掲載地点は「中国語・日本語・英語の旅行書とコミュニティで実際に挙がっている場所 → 韓国の公式・運営ページで営業時間・定休日・運賃を照合 → 毎日更新」の順で選んでいます。掲載にお金はかかりません。',
 
     'nb.kicker': 'Korea Travel Bible Hub · 近くを探す',
     'lk.k': '無料で読めます',
@@ -426,7 +426,7 @@ window.KTB_I18N = {
     'nb.st2r': '1台あたりの料金です。人数分のAREX・タクシー運賃と比べてみてください。',
     'nb.stRef': 'アフィリエイトリンク（Trip.com）：支払額は変わりません。',
     'nb.f3': '<b>距離</b>は直線距離で、徒歩ルートではありません。川や坂があると実際はもっと遠くなります。',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">109か所すべて</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a>',
+    'nb.f4': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">109か所すべて</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a>',
 
     'cat.all': 'すべて', 'cat.food': '食事', 'cat.cafe': 'カフェ', 'cat.market': '市場',
     'cat.culture': '文化', 'cat.indoor': '雨の日', 'cat.beauty': 'コスメ', 'cat.kpop': 'K-POP', 'cat.transit': '交通',
@@ -468,7 +468,7 @@ window.KTB_I18N = {
     'ar.noteNaverSearch': 'NaverマップはURLで出発地・交通手段を指定できないため、目的地の検索画面が開きます。出発地と交通手段はNaverマップ内で選んでください。',
     'ar.f1': '<b>このページがしないこと。</b>ルート計算・リアルタイムの運行情報・切符の販売はしません。ボタンは2つの地名をGoogleマップかNaverマップに渡し、経路はそちらが計算します。',
     'ar.f2': '<b>プライバシー。</b>訪問数は Google Analytics 4 で集計します（集計のみ、氏名なし）。位置情報は位置ボタンを押したときだけ読み、端末内で使い、ブラウザにもリンクにも残しません。<a href="/privacy.html">プライバシーポリシー</a>。',
-    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a> · <a href="../../tools/arrival-checklist/">入国チェックリスト</a>',
+    'ar.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a> · <a href="../../tools/arrival-checklist/">入国チェックリスト</a>',
 
     'sp.kicker': 'Korea Travel Bible Hub · 言葉',
     'sp.h1': '見せて話す',
@@ -485,7 +485,7 @@ window.KTB_I18N = {
     'sp.meanLabel': '意味',
     'sp.f1': '<b>翻訳サービスではありません。</b>固定の確認済みフレーズのみで、機械翻訳は使いません。ここにない用件は、無料の注文カードで文を組み立てられます。',
     'sp.f2': '<b>カードは誤解のリスクを下げますが、なくしはしません。</b>重いアレルギーなら注文前に見せ、医療の話は翻訳アプリも併用してください。',
-    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韓国語 注文・アレルギーカード</a>',
+    'sp.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韓国語 注文・アレルギーカード</a>',
     'sp.g.restaurant': 'レストラン', 'sp.g.allergy': 'アレルギー・食事制限', 'sp.g.taxi': 'タクシー', 'sp.g.hotel': 'ホテル',
     'sp.g.pharmacy': '薬局・体調', 'sp.g.pay': '支払い・買い物', 'sp.g.emergency': '緊急・助け',
     'lf.navA': 'サイト情報',
@@ -567,7 +567,7 @@ window.KTB_I18N = {
     'home.f2': '<b>景點：</b>109 個定位點全部核對完成（109/109）：2027-01-01 重新核對 105 處，其餘 4 處街區型地點最後查核 2026-12-13。營業時間與價格會變，出發前請看店家或地圖連結。',
     'home.f3': 'Korea Travel Bible 其他內容：<a href="../hub/nearby/">109 處全部</a> · <a href="../tools/subway-cost-calc/">車資計算</a> · <a href="../tools/order-card/">韓語點餐與過敏卡</a> · <a href="../tw/">交通・退稅・付款小抄</a>',
     'home.brand': 'Korea Travel Bible Hub 在小紅書（小红书）也叫做「<b lang="zh-Hans">首尔攻略</b>」，簡體中文版內容相同。 <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">小紅書主頁 ↗</a> · <a href="./?lang=cn">简体中文版 →</a>',
-    'home.f4': '© 2026 Korea Travel Bible. 地點選取：先收集中文・日文・英文旅遊書與社群真的推薦的地方，再到韓國官方與營運頁面核對營業時間・公休日・票價，每天複核。上榜不收費。',
+    'home.f4': '© 2027 Korea Travel Bible. 地點選取：先收集中文・日文・英文旅遊書與社群真的推薦的地方，再到韓國官方與營運頁面核對營業時間・公休日・票價，每天複核。上榜不收費。',
 
     'nb.kicker': 'Korea Travel Bible Hub · 找附近',
     'lk.k': '免費閱讀',
@@ -675,7 +675,7 @@ window.KTB_I18N = {
     'nb.st2r': '價格以每車計算，建議與同行人數的 AREX、計程車票價比一比。',
     'nb.stRef': '聯盟連結（Trip.com）：你付的價格不變。',
     'nb.f3': '<b>距離</b>是直線距離，不是步行路線 — 有河或坡地時實際會更遠。',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">109 處全部</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a>',
+    'nb.f4': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">109 處全部</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a>',
 
     'cat.all': '全部', 'cat.food': '餐飲', 'cat.cafe': '咖啡', 'cat.market': '市場',
     'cat.culture': '文化', 'cat.indoor': '雨天', 'cat.beauty': '美妝', 'cat.kpop': 'K-POP', 'cat.transit': '交通',
@@ -717,7 +717,7 @@ window.KTB_I18N = {
     'ar.noteNaverSearch': 'Naver地圖連結僅能開啟目的地搜尋，出發地與交通方式請於Naver地圖內選擇。',
     'ar.f1': '<b>本頁不做的事。</b>不計算路線、不提供即時車況、不售票。按鈕只是把兩個地名交給 Google 地圖或 Naver 地圖，路線由它們計算。',
     'ar.f2': '<b>隱私。</b>瀏覽次數以 Google Analytics 4 統計（僅彙總、不含姓名）。位置只在你按下位置按鈕時讀取、在裝置上使用，不會存進瀏覽器，也不會加進連結。<a href="/privacy.html">隱私權政策</a>。',
-    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a> · <a href="../../tools/arrival-checklist/">入境檢查表</a>',
+    'ar.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">交通費計算機</a> · <a href="../../tools/arrival-checklist/">入境檢查表</a>',
 
     'sp.kicker': 'Korea Travel Bible Hub · 說與出示',
     'sp.h1': '說與出示',
@@ -734,7 +734,7 @@ window.KTB_I18N = {
     'sp.meanLabel': '意思',
     'sp.f1': '<b>這不是翻譯服務。</b>只有固定的審過句子，沒有機器翻譯。這些以外的需求，可用免費點餐卡組句。',
     'sp.f2': '<b>卡片能降低誤解的風險，但不能消除。</b>嚴重過敏請在點餐前出示；醫療問題請搭配翻譯 App。',
-    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韓語點餐・過敏卡</a>',
+    'sp.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韓語點餐・過敏卡</a>',
     'sp.g.restaurant': '餐廳', 'sp.g.allergy': '過敏・飲食限制', 'sp.g.taxi': '計程車', 'sp.g.hotel': '飯店',
     'sp.g.pharmacy': '藥局・身體', 'sp.g.pay': '付款・購物', 'sp.g.emergency': '緊急・求助',
     'lf.navA': '網站資訊',
@@ -816,7 +816,7 @@ window.KTB_I18N = {
     'home.f2': '<b>景点：</b>109 个地点全部核对完成（109/109）：2027-01-01 重新核对 105 处，其余 4 处街区型地点最后核对 2027-01-01。营业时间与价格会变，出发前请看店家或地图链接。',
     'home.f3': 'Korea Travel Bible 其他内容：<a href="../hub/nearby/">109 处全部</a> · <a href="../tools/subway-cost-calc/">车费计算</a> · <a href="../tools/order-card/">韩语点餐与过敏卡</a> · <a href="../cn/">交通・退税・付款小抄</a>',
     'home.brand': '小红书同名账号：<b>首尔攻略</b> <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">→ 打开小红书</a>（小编现场核对 109 处，简体中文）。这里的简体中文版内容相同。',
-    'home.f4': '© 2026 Korea Travel Bible. 地点选取：先收集中文・日文・英文旅行书与社区真的推荐的地方，再到韩国官方与运营方页面核对营业时间・休息日・票价，每天复核。上榜不收费。',
+    'home.f4': '© 2027 Korea Travel Bible. 地点选取：先收集中文・日文・英文旅行书与社区真的推荐的地方，再到韩国官方与运营方页面核对营业时间・休息日・票价，每天复核。上榜不收费。',
 
     'nb.kicker': 'Korea Travel Bible Hub · 找附近',
     'lk.k': '免费阅读',
@@ -924,7 +924,7 @@ window.KTB_I18N = {
     'nb.st2r': '价格按每车计算，建议和同行人数的 AREX、出租车票价比一比。',
     'nb.stRef': '联盟链接（Trip.com）：你付的价格不变。',
     'nb.f3': '<b>距离</b>是直线距离，不是步行路线 — 有河或坡地时实际会更远。',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">109 处全部</a> · <a href="../../tools/subway-cost-calc/">交通费计算器</a>',
+    'nb.f4': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">109 处全部</a> · <a href="../../tools/subway-cost-calc/">交通费计算器</a>',
 
     'cat.all': '全部', 'cat.food': '餐饮', 'cat.cafe': '咖啡', 'cat.market': '市场',
     'cat.culture': '文化', 'cat.indoor': '雨天', 'cat.beauty': '美妆', 'cat.kpop': 'K-POP', 'cat.transit': '交通',
@@ -966,7 +966,7 @@ window.KTB_I18N = {
     'ar.noteNaverSearch': 'Naver 地图链接仅支持打开目的地搜索，请在地图内选择出发地和交通方式。',
     'ar.f1': '<b>本页不做的事。</b>不计算路线、不提供实时车况、不售票。按钮只是把两个地名交给 Google 地图或 Naver 地图，路线由它们计算。',
     'ar.f2': '<b>隐私。</b>浏览次数用 Google Analytics 4 统计（仅汇总、不含姓名）。位置只在你按下位置按钮时读取、在设备上使用，不会存进浏览器，也不会加进链接。<a href="/privacy.html">隐私政策</a>。',
-    'ar.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">交通费计算器</a> · <a href="../../tools/arrival-checklist/">入境检查表</a>',
+    'ar.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">交通费计算器</a> · <a href="../../tools/arrival-checklist/">入境检查表</a>',
 
     'sp.kicker': 'Korea Travel Bible Hub · 说与出示',
     'sp.h1': '说与出示',
@@ -983,7 +983,7 @@ window.KTB_I18N = {
     'sp.meanLabel': '意思',
     'sp.f1': '<b>这不是翻译服务。</b>只有固定、审核过的句子，没有机器翻译。这些以外的需求，可用免费点餐卡组句。',
     'sp.f2': '<b>卡片能降低误解的风险，但不能消除。</b>严重过敏请在点餐前出示；医疗问题请搭配翻译 App。',
-    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韩语点餐・过敏卡</a>',
+    'sp.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">韩语点餐・过敏卡</a>',
     'sp.g.restaurant': '餐厅', 'sp.g.allergy': '过敏・饮食限制', 'sp.g.taxi': '出租车', 'sp.g.hotel': '酒店',
     'sp.g.pharmacy': '药店・身体不适', 'sp.g.pay': '付款・购物', 'sp.g.emergency': '紧急・求助',
     'lf.navA': '网站信息',
@@ -1019,7 +1019,7 @@ window.KTB_I18N = {
     'sp.meanLabel': 'Significado',
     'sp.f1': '<b>No es un servicio de traducción.</b> Son frases fijas y revisadas: aquí no hay traducción automática. Para lo que quede fuera, la tarjeta de pedidos gratis construye más frases.',
     'sp.f2': '<b>Una tarjeta baja el riesgo de un malentendido; no lo elimina.</b> Si la alergia es grave, enseña la frase antes de pedir y usa una app de traducción para cualquier tema médico.',
-    'sp.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">Tarjeta coreana para pedir y alergias</a>',
+    'sp.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/order-card/">Tarjeta coreana para pedir y alergias</a>',
     'sp.g.restaurant': 'Restaurante',
     'sp.g.allergy': 'Alergia y dieta',
     'sp.g.taxi': 'Taxi',
@@ -1177,7 +1177,7 @@ window.KTB_I18N = {
     'nb.st2r': 'El precio es por coche: conviene compararlo con las tarifas del AREX y del taxi para tu grupo.',
     'nb.stRef': 'Enlaces de afiliado (Trip.com): pagas el mismo precio.',
     'nb.f3': '<b>La distancia</b> es en línea recta, no una ruta a pie: un río o una colina pueden alargarla.',
-    'nb.f4': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">Los 109 lugares</a> · <a href="../../tools/subway-cost-calc/">Calculadora de tarifas</a>',
+    'nb.f4': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../hub/nearby/">Los 109 lugares</a> · <a href="../../tools/subway-cost-calc/">Calculadora de tarifas</a>',
 
     'cat.all': 'Todos', 'cat.food': 'Comer y beber', 'cat.cafe': 'Cafeterías', 'cat.market': 'Mercados',
     'cat.culture': 'Cultura', 'cat.indoor': 'Con lluvia', 'cat.beauty': 'Belleza', 'cat.kpop': 'K-Pop', 'cat.transit': 'Transporte',
@@ -1279,7 +1279,7 @@ window.KTB_I18N = {
       'home.f2': '<b>Lugares:</b> 109 de 109 puntos verificados: 105 revisados el 2027-01-01 y los otros 4 puntos de calle, por última vez el 2026-12-13. Los horarios y los precios cambian; mira la página del operador o el enlace al mapa antes de ir.',
       'home.f3': 'Más de Korea Travel Bible: <a href="../hub/nearby/">Los 109 lugares</a> · <a href="../tools/subway-cost-calc/">Calculadora de coste del transporte</a> · <a href="../tools/order-card/">Tarjeta coreana para pedir y alergias</a> · <a href="../es/">Chuleta de transporte, IVA y pago</a> · <a href="https://seoultravelinsider.blogspot.com/" target="_blank" rel="noopener">El blog semanal en inglés ↗</a>',
       'home.brand': 'Korea Travel Bible Hub también publica una edición en chino simplificado en Xiaohongshu, con los mismos lugares comprobados. <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">Perfil de Xiaohongshu ↗</a> · <a href="/cn/">Edición en chino simplificado →</a>',
-      'home.f4': '© 2026 Korea Travel Bible. Los lugares se eligen primero reuniendo lo que de verdad recomiendan los libros y las comunidades de viaje de cada región (china, japonesa, inglesa y española) y después comprobando cada uno en la página oficial del operador —horario, días de cierre, tarifas— y revisándolo a diario. Ningún lugar paga por aparecer.',
+      'home.f4': '© 2027 Korea Travel Bible. Los lugares se eligen primero reuniendo lo que de verdad recomiendan los libros y las comunidades de viaje de cada región (china, japonesa, inglesa y española) y después comprobando cada uno en la página oficial del operador —horario, días de cierre, tarifas— y revisándolo a diario. Ningún lugar paga por aparecer.',
       'jn.esim.cs': 'Sin tienda de SIM y sin cola. La eSIM de solo datos de Klook cuesta unos US$3–5 según los días y los datos. En KKday la eSIM SKT empieza en unos US$4 (solo datos); el número coreano 010 (SMS y colas de los restaurantes) solo viene con 2 días o más, desde unos US$8.',
       'jn.esim.b': 'eSIM SKT de KKday, datos o datos + 010',
       'jn.esim.v': 'datos unos US$4 · 010 unos US$8 · KKday',
@@ -1343,7 +1343,7 @@ window.KTB_I18N = {
       'ar.noteNaverSearch': 'Naver Map no permite indicar el origen ni el medio de transporte desde un enlace: se abrirá la búsqueda del destino. Elige el origen y el transporte dentro de Naver Map.',
       'ar.f1': '<b>Lo que esta página no hace.</b> No calcula rutas, no muestra la posición de los vehículos y no vende billetes. Los botones de ruta entregan tus dos nombres de lugar a Google Maps o Naver Map, que sí calculan la ruta.',
       'ar.f2': '<b>Privacidad.</b> Las visitas se cuentan con Google Analytics 4 (solo datos agregados, sin nombres). La ubicación se lee solo al pulsar un botón de ubicación, se usa en el dispositivo y nunca se guarda en el navegador ni se añade a un enlace. <a href="/privacy.html">Política de privacidad</a>.',
-      'ar.f3': '© 2026 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">Calculadora de coste del transporte</a> · <a href="../../tools/arrival-checklist/">Checklist de llegada</a>'
+      'ar.f3': '© 2027 Korea Travel Bible. <a href="/">Korea Travel Bible Hub</a> · <a href="../../tools/subway-cost-calc/">Calculadora de coste del transporte</a> · <a href="../../tools/arrival-checklist/">Checklist de llegada</a>'
     }
   };
 
