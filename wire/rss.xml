@@ -11,10 +11,27 @@
     <copyright>Korea Travel Bible — CC BY 4.0 — cite as: https://koreatravelbible.com/wire/</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>30</ttl>
-    <lastBuildDate>Sat, 02 Jan 2027 00:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:26:34 +0900</lastBuildDate>
     <atom:link href="https://koreatravelbible.com/wire/rss.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://koreatravelbible.com/wire/en.json" rel="alternate" type="application/feed+json"/>
     <wire:checked>2027-01-02T00:30:00+09:00</wire:checked>
+    <item>
+      <title>KMA 01-51 (04:00): heavy snow Jeonbuk·Chungnam·Jeju; Ulleungdo wind warning</title>
+      <link>https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31</link>
+      <guid isPermaLink="false">tag:koreatravelbible.com,2027:wire/2027-01-01-kma-01-9-jeju-midmountain-heavy-snow/en</guid>
+      <pubDate>Fri, 01 Jan 2027 03:30:00 +0900</pubDate>
+      <atom:updated>2027-01-02T04:26:34+09:00</atom:updated>
+      <category domain="https://koreatravelbible.com/wire/#axis">weather</category>
+      <description><![CDATA[KMA special report 01-51 (issued 04:00, met:202701020400:51) issued a heavy-snow advisory for Jeonbuk (Jangsu·Imsil·Jeonju); 01-50 (03:40) lifted the heavy-snow warning and advisories; 01-49 (03:00) changed the strong-wind warning (Ulleungdo·Dokdo) and issued a heavy-snow advisory; 01-44 to 01-48 (01:20–02:50) changed the heavy-snow warning and issued and lifted heavy-snow advisories. The 04:00 warning table (effective 05:00): strong-wind warning Ulleungdo·Dokdo (lift 3 Jan night); strong-wind advisory Gangwon east coast and mountains, Gyeongbuk (Yeongdeok·Pohang·Uljin·Gyeongju), Jeju (Jeju City west·north·east·mid-mountain, Seogwipo west), Jeonnam·Gwangju islands (Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo); wind-wave warning East Sea outer seas, wind-wave advisory including the Jeju sea; heavy-snow advisory Chungnam (Nonsan·Geumsan·Buyeo·Seocheon·Boryeong except islands·Boryeong islands), Jeonbuk (Wanju·Jinan·Muju·Jangsu·Imsil·Sunchang·Iksan·Jeonju·Gunsan except Okdo-myeon), Jeju highlands·mid-mountain and Ulleungdo·Dokdo; cold-wave warning Gangwon·Gyeongbuk mountains and cold-wave advisory Seoul·Incheon (except Ongjin)·Gyeonggi·parts of Gangwon·Chungnam (Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong north; dry advisory Gangwon east coast and Gyeongbuk (Yeongdeok·Pohang·Uljin); snow preliminary for 2 January morning (06:00–12:00) in Jeonbuk (Gochang·Jeongeup·Buan except Wido-myeon) and Jeonnam·Gwangju (Jangseong·Hampyeong·Yeonggwang except Nakwol-myeon·Muan north·south). Seoul, Incheon, Gyeonggi and Busan have no heavy-snow or strong-wind advisory.
+Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-02 00:30 KST) https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31
+→ Live board: https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31]]></description>
+      <dc:source>https://www.weather.go.kr/w/special-report/list.do</dc:source>
+      <wire:eventId>kma-strong-wind-2026-12-31</wire:eventId>
+      <wire:kind>warning</wire:kind>
+      <wire:verification>confirmed</wire:verification>
+      <wire:glance>01-51: snow Jeonbuk·Chungnam·Jeju; wind Ulleungdo</wire:glance>
+      <wire:speak>The weather agency issued a heavy snow advisory for parts of Jeonbuk at four this morning, as heavy snow advisories remain for Chungnam and Jeju.</wire:speak>
+    </item>
     <item>
       <title>Today, 2 Jan: none of the 109 places closes — every one of the 109 is open (105/109 confirmed on 1 Jan)</title>
       <link>https://koreatravelbible.com/en/alerts/#mappack-closures-2027-01-02</link>
@@ -48,23 +65,6 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-02 00:30 KST)
       <wire:verification>confirmed</wire:verification>
       <wire:glance>Jeju: 1 pre-cancelled, no delays; wind shear all runways</wire:glance>
       <wire:speak>Jeju Airport has one flight pre-cancelled for today and no delays. Wind shear is reported on all runways.</wire:speak>
-    </item>
-    <item>
-      <title>KMA 01-36 (20:50): Hongseong west·01-35 (20:30) Ongjin heavy snow; Gangwon wind</title>
-      <link>https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31</link>
-      <guid isPermaLink="false">tag:koreatravelbible.com,2027:wire/2027-01-01-kma-01-9-jeju-midmountain-heavy-snow/en</guid>
-      <pubDate>Fri, 01 Jan 2027 03:30:00 +0900</pubDate>
-      <atom:updated>2027-01-01T21:10:46+09:00</atom:updated>
-      <category domain="https://koreatravelbible.com/wire/#axis">weather</category>
-      <description><![CDATA[KMA special report 01-35 (issued 20:30, met:202701012030:35) issued a heavy-snow advisory for Incheon (Ongjin) and 01-36 (issued 20:50, met:202701012050:36) a heavy-snow advisory for Chungnam (Hongseong west); both effective at issue. Hongseong west came off the snow preliminary, which now covers Chungnam (Dangjin·Seosan) and Jeonbuk (Gimje·Gunsan except Okdo-myeon) tonight 18:00–24:00, Chungnam (Cheonan·Gongju·Asan·Nonsan·Geumsan·Buyeo·Cheongyang·Yesan·Gyeryong·Hongseong east)·Chungbuk (Okcheon·Yeongdong)·Jeonbuk (Wanju·Jinan·Muju·Jangsu·Iksan·Jeonju)·Daejeon·Sejong for 2 January dawn, and Jeonbuk (Gochang·Jeongeup·Buan except Wido-myeon)·Jeonnam·Gwangju (Jangseong·Hampyeong·Yeonggwang except Nakwol-myeon·Muan north·south) for 2 January morning. A heavy-snow advisory remains for the Jeju highlands·Jeju City mid-mountain·Seogwipo mid-mountain, Ulleungdo·Dokdo, Chungnam (Taian·Seocheon·Boryeong except islands·Boryeong islands·Hongseong west) and Incheon (Ongjin). A strong-wind advisory remains for Jeju City west·north·east·mid-mountain and Seogwipo west (lift 2 January night 21:00–24:00), Ulsan (lift 2 January dawn 03:00–06:00), Gangwon (incl. the 19:30 areas by 01-34), Gyeongbuk, Jeonbuk, the rest of Jeonnam·Gwangju, the West Sea islands (Baengnyeong·Daecheong) and Ulleungdo·Dokdo; no strong-wind warning remains anywhere (since 16:00, 01-29); the cold-wave advisory for Seoul·Incheon (except Ongjin)·Gyeonggi and parts of Gangwon·Chungnam·Chungbuk·Gyeongbuk remains.
-Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-02 00:30 KST) https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31
-→ Live board: https://koreatravelbible.com/en/alerts/#kma-strong-wind-2026-12-31]]></description>
-      <dc:source>https://www.weather.go.kr/w/special-report/list.do</dc:source>
-      <wire:eventId>kma-strong-wind-2026-12-31</wire:eventId>
-      <wire:kind>warning</wire:kind>
-      <wire:verification>confirmed</wire:verification>
-      <wire:glance>01-36: Hongseong west·01-35 Ongjin heavy-snow advisory</wire:glance>
-      <wire:speak>The weather agency issued a heavy snow advisory for Ongjin in Incheon at eight thirty and for Hongseong west in Chungnam at eight fifty tonight.</wire:speak>
     </item>
     <item>
       <title>e-Arrival Card portal offline to 25 Jan 2027: fill in the paper arrival card on board or on arrival</title>

@@ -506,20 +506,20 @@
   ],
   "weather": {
     "for": "2027-01-02",
-    "fetched": "2027-01-02T01:12+09:00",
+    "fetched": "2027-01-02T04:22+09:00",
     "source": "weather CLI 'Seoul, South Korea' — Apple Weather",
     "today": {
       "date": "2027-01-02",
-      "condition": "Flurries",
-      "icon": "🌨",
+      "condition": "Mostly Clear",
+      "icon": "🌤",
       "high": -4,
       "low": -10,
       "word": {
-        "en": "flurries",
-        "ja": "小雪",
-        "tw": "陣雪",
-        "cn": "阵雪",
-        "es": "copos"
+        "en": "mostly clear",
+        "ja": "おおむね晴れ",
+        "tw": "大致晴朗",
+        "cn": "大致晴朗",
+        "es": "mayormente despejado"
       }
     },
     "tomorrow": {
@@ -527,7 +527,7 @@
       "condition": "Mostly Cloudy",
       "icon": "☁️",
       "high": -2,
-      "low": -12,
+      "low": -11,
       "word": {
         "en": "mostly cloudy",
         "ja": "くもり時々晴れ",

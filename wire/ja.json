@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "ja",
     "canonical": "https://koreatravelbible.com/ja/alerts/",
-    "updated": "2027-01-02T00:30:00+09:00",
+    "updated": "2027-01-02T04:26:34+09:00",
     "checked": "2027-01-02T00:30:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -54,6 +54,54 @@
     }
   },
   "items": [
+    {
+      "id": "tag:koreatravelbible.com,2027:wire/2027-01-01-kma-01-9-jeju-midmountain-heavy-snow/ja",
+      "url": "https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
+      "title": "気象庁第01-51号：全北・忠南・済州に大雪注意報、鬱陵島・独島に強風警報",
+      "summary": "気象庁特報第01-51号（04:00発表、met:202701020400:51）は全北（長水・任実・全州）に大雪注意報を発表しました。第01-50号（03:40）は大雪警報・注意報を解除、第01-49号（03:00）は強風警報を変更（鬱陵島・独島）し大雪注意報を発表、第01-44号〜第01-48号（01:20〜02:50）は大雪警報の変更と大雪注意報の発表・解除を行いました。04:00現在（05:00以降発効）：強風警報 鬱陵島・独島（3日夜解除予想）／強風注意報 江原東海岸・山間、慶北（盈徳・浦項・蔚珍・慶州）、済州（済州市西部・北部・東部・中山間、西帰浦市西部）、全南光州の島嶼（巨文島・草島、莞島麗瑞島、黒山島・洪島）／風浪警報 東海の外海、風浪注意報は済州海上を含む／大雪注意報 忠南（論山・錦山・扶余・舒川・保寧(島嶼を除く)・保寧島嶼）、全北（完州・鎮安・茂朱・長水・任実・淳昌・益山・全州・群山(玉島面を除く)）、済州山間・中山間、鬱陵島・独島／寒波警報 江原・慶北の山間、寒波注意報 ソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部の一部／乾燥注意報 江原東海岸・慶北（盈徳・浦項・蔚珍）／2日午前（06:00〜12:00）大雪予備特報 全北（高敞・井邑・扶安(位島面を除く)）・全南光州（長城・咸平・霊光(落月面を除く)・務安北部・南部）。ソウル・仁川・京畿・釜山に大雪・強風注意報はありません。",
+      "content_text": "気象庁第01-51号：全北・忠南・済州に大雪注意報、鬱陵島・独島に強風警報\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-02 00:30 KST確認）https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31\n→ ライブボード：https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
+      "date_published": "2027-01-01T03:30:00+09:00",
+      "date_modified": "2027-01-02T04:26:34+09:00",
+      "language": "ja",
+      "tags": [
+        "weather"
+      ],
+      "glance": "第01-51号：全北・忠南・済州に大雪注意報",
+      "speak": "気象庁は午前4時に全北の一部へ大雪注意報を発表し、忠南と済州にも大雪注意報が続いています。",
+      "_wire": {
+        "eventId": "kma-strong-wind-2026-12-31",
+        "flashId": "2027-01-01-kma-01-9-jeju-midmountain-heavy-snow",
+        "kind": "warning",
+        "axis": "weather",
+        "asOf": "2027-01-02T04:00:00+09:00",
+        "validFrom": "2026-12-31",
+        "validTo": "2027-01-02",
+        "status": "active",
+        "verification": "confirmed",
+        "verificationNote": null,
+        "sources": [
+          {
+            "name": "Korea Meteorological Administration (KMA)",
+            "url": "https://www.weather.go.kr/w/special-report/list.do",
+            "ref": "Special report 01-51 (04:00) heavy-snow advisory Jeonbuk (Jangsu·Imsil·Jeonju); 01-50 (03:40) heavy-snow warning·advisory lifted; 01-49 (03:00) strong-wind warning change (Ulleungdo·Dokdo), strong-wind·wind-wave advisories lifted/changed, heavy-snow advisory; 01-48 (02:50)·01-47 (02:40) heavy-snow advisories; 01-46 (02:30) heavy-snow advisory lifted; 01-45 (02:20) heavy-snow advisory; 01-44 (01:20) heavy-snow warning change; 01-43 (00:30) Incheon (Ongjin) heavy-snow advisory lifted; 01-42 (00:00) heavy-snow advisory Chungnam (Gongju·Nonsan·Gyeryong), strong-wind advisory lifted West Sea islands (Baengnyeong·Daecheong)·Jeonbuk (Jeongeup)·Jeonnam·Gwangju; 01-37~01-41; 01-36 (20:50) Hongseong west; 01-35 (20:30) Ongjin; 01-34 (19:30) Gangwon strong-wind·Chungnam heavy-snow; 01-33 (18:50) Taean; 01-31 (18:00); 01-30 (17:00); 01-29 (16:00) last strong-wind warning lowered to advisory; 01-9 (03:30) heavy snow Jeju mid-mountain",
+            "checkedAt": "2027-01-02T04:20:00+09:00",
+            "official": true
+          }
+        ],
+        "citation": {
+          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-02 00:30 KST確認）https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
+          "long": "気象庁特報第01-51号（04:00発表、met:202701020400:51）は全北（長水・任実・全州）に大雪注意報を発表しました。第01-50号（03:40）は大雪警報・注意報を解除、第01-49号（03:00）は強風警報を変更（鬱陵島・独島）し大雪注意報を発表、第01-44号〜第01-48号（01:20〜02:50）は大雪警報の変更と大雪注意報の発表・解除を行いました。04:00現在（05:00以降発効）：強風警報 鬱陵島・独島（3日夜解除予想）／強風注意報 江原東海岸・山間、慶北（盈徳・浦項・蔚珍・慶州）、済州（済州市西部・北部・東部・中山間、西帰浦市西部）、全南光州の島嶼（巨文島・草島、莞島麗瑞島、黒山島・洪島）／風浪警報 東海の外海、風浪注意報は済州海上を含む／大雪注意報 忠南（論山・錦山・扶余・舒川・保寧(島嶼を除く)・保寧島嶼）、全北（完州・鎮安・茂朱・長水・任実・淳昌・益山・全州・群山(玉島面を除く)）、済州山間・中山間、鬱陵島・独島／寒波警報 江原・慶北の山間、寒波注意報 ソウル・仁川（甕津を除く）・京畿・江原・忠南（天安・鶏龍）・忠北・慶北・世宗北部の一部／乾燥注意報 江原東海岸・慶北（盈徳・浦項・蔚珍）／2日午前（06:00〜12:00）大雪予備特報 全北（高敞・井邑・扶安(位島面を除く)）・全南光州（長城・咸平・霊光(落月面を除く)・務安北部・南部）。ソウル・仁川・京畿・釜山に大雪・強風注意報はありません。 公式出典：Korea Meteorological Administration (KMA)・Special report 01-51 (04:00) heavy-snow advisory Jeonbuk (Jangsu·Imsil·Jeonju); 01-50 (03:40) heavy-snow warning·advisory lifted; 01-49 (03:00) strong-wind warning change (Ulleungdo·Dokdo), strong-wind·wind-wave advisories lifted/changed, heavy-snow advisory; 01-48 (02:50)·01-47 (02:40) heavy-snow advisories; 01-46 (02:30) heavy-snow advisory lifted; 01-45 (02:20) heavy-snow advisory; 01-44 (01:20) heavy-snow warning change; 01-43 (00:30) Incheon (Ongjin) heavy-snow advisory lifted; 01-42 (00:00) heavy-snow advisory Chungnam (Gongju·Nonsan·Gyeryong), strong-wind advisory lifted West Sea islands (Baengnyeong·Daecheong)·Jeonbuk (Jeongeup)·Jeonnam·Gwangju; 01-37~01-41; 01-36 (20:50) Hongseong west; 01-35 (20:30) Ongjin; 01-34 (19:30) Gangwon strong-wind·Chungnam heavy-snow; 01-33 (18:50) Taean; 01-31 (18:00); 01-30 (17:00); 01-29 (16:00) last strong-wind warning lowered to advisory; 01-9 (03:30) heavy snow Jeju mid-mountain（2027-01-02 04:00 KST）。Korea Travel Bible（Korea Now）が2027-01-02 00:30 KSTに確認：https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31"
+        },
+        "next": {
+          "label": "Live board",
+          "url": "https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
+          "line": "→ ライブボード：https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31"
+        },
+        "corrections": [],
+        "rev": 11,
+        "contentHash": "sha256:647ef0ffb7d70ec8c73b1fae5e7f67979b3077cad2373fdb9aff3f18377851b8"
+      }
+    },
     {
       "id": "tag:koreatravelbible.com,2027:wire/mappack-closures-2027-01-02/ja",
       "url": "https://koreatravelbible.com/ja/alerts/#mappack-closures-2027-01-02",
@@ -155,54 +203,6 @@
         "corrections": [],
         "rev": 1,
         "contentHash": "sha256:5241a903cc3f3fee58981bef0bb975388ee2ef514730924a4721e422a1da8d76"
-      }
-    },
-    {
-      "id": "tag:koreatravelbible.com,2027:wire/2027-01-01-kma-01-9-jeju-midmountain-heavy-snow/ja",
-      "url": "https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
-      "title": "気象庁第01-36号：忠南洪城西部・仁川甕津に大雪注意報、江原強風注意報",
-      "summary": "気象庁特報第01-35号（20:30発表、met:202701012030:35）は仁川（甕津）に、第01-36号（20:50発表、met:202701012050:36）は忠南（洪城西部）に大雪注意報を発表しました（いずれも発表と同時に発効）。洪城西部は大雪予備特報から外れ、予備特報は今夜18:00〜24:00が忠南（唐津・瑞山）・全北（金堤・群山(玉島面を除く)）、2日未明（00:00〜06:00）が忠南（天安・公州・牙山・論山・錦山・扶余・青陽・礼山・鶏龍・洪城東部）・忠北（沃川・永同）・全北（完州・鎮安・茂朱・長水・益山・全州）・大田・世宗、2日午前（06:00〜12:00）が全北（高敞・井邑・扶安(位島面を除く)）・全南光州（長城・咸平・霊光(落月面を除く)・務安北部・南部）です。大雪注意報は済州山間・済州市中山間・西帰浦市中山間、鬱陵島・独島、忠南（泰安・舒川・保寧(島嶼を除く)・保寧島嶼・洪城西部）、仁川（甕津）で継続。強風注意報は済州市西部・北部・東部・中山間、西帰浦市西部（2日夜21:00〜24:00解除予想）、蔚山（2日未明03:00〜06:00解除予想）、江原（第01-34号の19:30追加地域を含む）、慶北、全北、全南光州（解除地域を除く）、西海5島、鬱陵島・独島で継続。全国に強風警報はありません（16:00以降）。寒波注意報はソウル・仁川（甕津を除く）・京畿・江原・忠南・忠北・慶北の一部で継続。",
-      "content_text": "気象庁第01-36号：忠南洪城西部・仁川甕津に大雪注意報、江原強風注意報\n出典：Korea Travel Bible — Korea Now /alerts/（2027-01-02 00:30 KST確認）https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31\n→ ライブボード：https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
-      "date_published": "2027-01-01T03:30:00+09:00",
-      "date_modified": "2027-01-01T21:10:46+09:00",
-      "language": "ja",
-      "tags": [
-        "weather"
-      ],
-      "glance": "第01-36号：洪城西部・甕津大雪注意報",
-      "speak": "気象庁は午後8時30分に仁川甕津、午後8時50分に忠南洪城西部へ大雪注意報を発表しました。",
-      "_wire": {
-        "eventId": "kma-strong-wind-2026-12-31",
-        "flashId": "2027-01-01-kma-01-9-jeju-midmountain-heavy-snow",
-        "kind": "warning",
-        "axis": "weather",
-        "asOf": "2027-01-01T20:50:00+09:00",
-        "validFrom": "2026-12-31",
-        "validTo": "2027-01-02",
-        "status": "active",
-        "verification": "confirmed",
-        "verificationNote": null,
-        "sources": [
-          {
-            "name": "Korea Meteorological Administration (KMA)",
-            "url": "https://www.weather.go.kr/w/special-report/list.do",
-            "ref": "Special report 01-9 (03:30) heavy snow Jeju City·Seogwipo mid-mountain; 01-5 (01:40) strong-wind warning Jeju City north, heavy snow Ulleungdo·Dokdo; 01-16 (06:40), 01-15 (06:00), 01-14 (05:30), 01-13 (05:10), 01-11 (04:50), 01-10 (04:30), 01-8 (03:00), 01-7 (02:40), 01-6 (02:30), 01-20 (08:30), 01-21 (09:00), 01-22 (09:30), 01-23 (10:00), 01-24 (10:10), 01-25 (11:00), 01-26 (12:00), 01-27 (13:00); 12-363·12-362·12-361·12-360; 01-28 (14:00) Ulleungdo·Dokdo heavy-snow warning lowered to advisory; 01-29 (16:00) last strong-wind warning (Jeju City west·east·Seogwipo west) lowered to strong-wind advisory — no strong-wind warning in Korea; strong-wind advisory lifted Chungnam (Asan·Yesan·Taean·Dangjin·Seosan·Seocheon·Boryeong·Hongseong); wind-wave warning Jeju south-east inner sea lowered to advisory; preliminary 01-3 (16:00) snow Chungnam (Taean·Dangjin·Seosan·Seocheon·Boryeong·Hongseong west)·Jeonbuk (Gimje·Gunsan) tonight 18:00–24:00, and for 2 January dawn·morning; 01-30 (17:00) strong-wind advisory lifted Busan (east·central·west)·Gyeongnam (Changwon·Tongyeong·Sacheon·Geoje·Goseong·Namhae)·Jeonnam·Gwangju (Boseong·Gwangyang·Suncheon·Jangheung·Gangjin·Goheung north) at 17:00, wind-wave advisory changes (East Sea south·central inshore 17:00; South Sea·Jeju south-west 19:00); 01-31 (18:00) Jeju highlands·Chuja-do·Seogwipo south·east·mid-mountain advisory lifted, Chungnam (Boryeong islands) heavy-snow; 01-32 (18:30) Jeonnam·Gwangju heavy-snow lifted; 01-33 (18:50) Chungnam (Taian) heavy-snow; 01-34 (19:30) Gangwon (Sokcho·Goseong·Yangyang·Pyeongchang·Gangneung·Jeongseon·Hongcheon·Inje) strong-wind advisory, Chungnam (Seocheon, Boryeong except islands) heavy-snow advisory; 01-35 (20:30) Incheon (Ongjin) heavy-snow advisory; 01-36 (20:50) Chungnam (Hongseong west) heavy-snow advisory",
-            "checkedAt": "2027-01-01T21:01:00+09:00",
-            "official": true
-          }
-        ],
-        "citation": {
-          "short": "出典：Korea Travel Bible — Korea Now /alerts/（2027-01-02 00:30 KST確認）https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
-          "long": "気象庁特報第01-35号（20:30発表、met:202701012030:35）は仁川（甕津）に、第01-36号（20:50発表、met:202701012050:36）は忠南（洪城西部）に大雪注意報を発表しました（いずれも発表と同時に発効）。洪城西部は大雪予備特報から外れ、予備特報は今夜18:00〜24:00が忠南（唐津・瑞山）・全北（金堤・群山(玉島面を除く)）、2日未明（00:00〜06:00）が忠南（天安・公州・牙山・論山・錦山・扶余・青陽・礼山・鶏龍・洪城東部）・忠北（沃川・永同）・全北（完州・鎮安・茂朱・長水・益山・全州）・大田・世宗、2日午前（06:00〜12:00）が全北（高敞・井邑・扶安(位島面を除く)）・全南光州（長城・咸平・霊光(落月面を除く)・務安北部・南部）です。大雪注意報は済州山間・済州市中山間・西帰浦市中山間、鬱陵島・独島、忠南（泰安・舒川・保寧(島嶼を除く)・保寧島嶼・洪城西部）、仁川（甕津）で継続。強風注意報は済州市西部・北部・東部・中山間、西帰浦市西部（2日夜21:00〜24:00解除予想）、蔚山（2日未明03:00〜06:00解除予想）、江原（第01-34号の19:30追加地域を含む）、慶北、全北、全南光州（解除地域を除く）、西海5島、鬱陵島・独島で継続。全国に強風警報はありません（16:00以降）。寒波注意報はソウル・仁川（甕津を除く）・京畿・江原・忠南・忠北・慶北の一部で継続。 公式出典：Korea Meteorological Administration (KMA)・Special report 01-9 (03:30) heavy snow Jeju City·Seogwipo mid-mountain; 01-5 (01:40) strong-wind warning Jeju City north, heavy snow Ulleungdo·Dokdo; 01-16 (06:40), 01-15 (06:00), 01-14 (05:30), 01-13 (05:10), 01-11 (04:50), 01-10 (04:30), 01-8 (03:00), 01-7 (02:40), 01-6 (02:30), 01-20 (08:30), 01-21 (09:00), 01-22 (09:30), 01-23 (10:00), 01-24 (10:10), 01-25 (11:00), 01-26 (12:00), 01-27 (13:00); 12-363·12-362·12-361·12-360; 01-28 (14:00) Ulleungdo·Dokdo heavy-snow warning lowered to advisory; 01-29 (16:00) last strong-wind warning (Jeju City west·east·Seogwipo west) lowered to strong-wind advisory — no strong-wind warning in Korea; strong-wind advisory lifted Chungnam (Asan·Yesan·Taean·Dangjin·Seosan·Seocheon·Boryeong·Hongseong); wind-wave warning Jeju south-east inner sea lowered to advisory; preliminary 01-3 (16:00) snow Chungnam (Taean·Dangjin·Seosan·Seocheon·Boryeong·Hongseong west)·Jeonbuk (Gimje·Gunsan) tonight 18:00–24:00, and for 2 January dawn·morning; 01-30 (17:00) strong-wind advisory lifted Busan (east·central·west)·Gyeongnam (Changwon·Tongyeong·Sacheon·Geoje·Goseong·Namhae)·Jeonnam·Gwangju (Boseong·Gwangyang·Suncheon·Jangheung·Gangjin·Goheung north) at 17:00, wind-wave advisory changes (East Sea south·central inshore 17:00; South Sea·Jeju south-west 19:00); 01-31 (18:00) Jeju highlands·Chuja-do·Seogwipo south·east·mid-mountain advisory lifted, Chungnam (Boryeong islands) heavy-snow; 01-32 (18:30) Jeonnam·Gwangju heavy-snow lifted; 01-33 (18:50) Chungnam (Taian) heavy-snow; 01-34 (19:30) Gangwon (Sokcho·Goseong·Yangyang·Pyeongchang·Gangneung·Jeongseon·Hongcheon·Inje) strong-wind advisory, Chungnam (Seocheon, Boryeong except islands) heavy-snow advisory; 01-35 (20:30) Incheon (Ongjin) heavy-snow advisory; 01-36 (20:50) Chungnam (Hongseong west) heavy-snow advisory（2027-01-01 20:50 KST）。Korea Travel Bible（Korea Now）が2027-01-02 00:30 KSTに確認：https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31"
-        },
-        "next": {
-          "label": "Live board",
-          "url": "https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31",
-          "line": "→ ライブボード：https://koreatravelbible.com/ja/alerts/#kma-strong-wind-2026-12-31"
-        },
-        "corrections": [],
-        "rev": 10,
-        "contentHash": "sha256:e498d00fc68ad122d340ff968a929c860fe0244a32260e65b14f819556123e7f"
       }
     },
     {
