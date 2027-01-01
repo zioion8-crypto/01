@@ -3,8 +3,10 @@
 
 회장님 2026-12-14 #111566 · #111583 · 시안 B (지뮤·지큐 선택, 해피 보완 4건).
 
-Writes into / · /ja/ · /tw/ · /cn/ · /es/ (and /en/ when it already carries the
-markers), between the two comments KTB-P2:HOME-START / KTB-P2:HOME-END:
+Writes into / · /ja/ · /tw/ · /cn/ · /es/, between the two comments
+KTB-P2:HOME-START / KTB-P2:HOME-END. 2027-01-01 (index optimisation step 1):
+/ is the English canonical home; /en/ was merged into it and this script now
+writes en/index.html as a noindex redirect stub (EN_REDIRECT) instead of a home.
 
   <header class="kh-top">   date line · "N places open right now" · the 혼밥 OK
                             switch · the three free-work tiles · the search ·
@@ -421,38 +423,6 @@ def build_route(d: dict) -> str:
 </div>'''
 
 
-L_EN_EDITION = dict(
-    file='en/index.html', lang='en', home='/en/', nearby='/hub/nearby/', speak='/hub/speak/?lang=en',
-    pcgt='Visiting a spot? Make a travel photo postcard',
-    transit='/tools/seoul-transit-map/?lang=en', alerts='/en/alerts/',
-    order='/tools/order-card/?lang=en', order_s='Order card',
-    date='SEOUL · 14 DEC', h1tpl='{n} places open right now', h1static='Places open right now',
-    h1k='Seoul, without the guesswork — 109 checked places, all free',
-    basis=('Open now = the hours each place publishes &mdash; re-read every morning for 105 places; '
-           'the 4 street anchors were last checked 13 Dec 2026. Times are Seoul time<span data-p2-clockwrap hidden>, read at '
-           '<b data-p2-clock style="font-weight:700;color:#5a5346">—</b></span>.'),
-    solo_b='Solo OK', solo_s='Counter seats · one person can order',
-    tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
-    ph='Where to today?', search='Search',
-    rail_saved='Saved', rail_saved_a='Saved places',
-    rail=['First time here|#p-first', 'Travelling solo|#p-solo', 'Been before|#p-return',
-          'Rainy day|/hub/nearby/?flag=rain', 'Open late|/hub/nearby/?flag=night',
-          'Eat &amp; Drink|/hub/nearby/?cat=food', 'Cafes|/hub/nearby/?cat=cafe',
-          'Markets|/hub/nearby/?cat=market', 'K-Pop|/hub/nearby/?cat=kpop',
-          'Arrival|/en/arrival/', 'Checklist|/checklist/', "Today's changes|/en/alerts/"],
-    feed_h="Today's checked picks", feed_p='109 places · all open free',
-    viewall='See all 109', checked='Checked 14 Dec', save='Save: ',
-    open_in='Open {} in the nearby list', credit_rep='Representative photo', credit_ill='Illustration',
-    open_spot="Open {} — hours, price and today's status",
-    solo_note='Showing the places one person can order at.',
-    openn='{n} of 109', openn_static='109 checked',
-    route_saved='{n} saved', route_sub='Free · no sign-up', route_btn="Make tonight's route",
-    sheet_h="Tonight's route", sheet_copy='Copy share link', sheet_nearby='Open in the map list',
-    sheet_live='Live companion link — today\'s changes',
-    nav_note=('Opens a Naver Map search result — start walking directions with the Directions '
-              'button inside the Naver Map app.'),
-)
-
 TAG = {
     'en': dict(solo='Solo OK', photo='Photo spot', night='Night OK', rain='Rain proof',
                closed='Observatory closed Jan–Mar 2027'),
@@ -539,53 +509,44 @@ def patch(path: Path, d: dict, spots: dict, rich: dict, ops: dict) -> str:
     return f'{path.relative_to(ROOT)}: {len(s)} chars'
 
 
-def patch_en(path: Path, d: dict, spots: dict, rich: dict, ops: dict) -> str:
-    """The English edition (/en/) carries the same first screen.
+# 2027-01-01 (index optimisation step 1): /en/ is no longer a home. Its long-form
+# FAQ guide moved to / (#ktb-faq-guide) and this stub sends every old bookmark,
+# hreflang target and external link to the English root immediately, keeping the
+# ?query and #hash. GitHub Pages cannot answer a 301, so the stub carries
+# noindex, follow + canonical / + meta refresh + location.replace (the same
+# pattern as /ja/hub/nearby/).
+EN_REDIRECT = """<!DOCTYPE html>
+<!-- 2027-01-01 (index optimisation step 1): /en/ was the English edition home and
+     is now merged into the English root / — the long-form FAQ guide it carried
+     (K-ETA, airport, transit cards, tax refund, cards that fail, eSIM, maps,
+     booking, winter) lives on / inside #ktb-faq-guide. GitHub Pages cannot send
+     a 301, so this file is a redirect doorway only: noindex, canonical to /, an
+     instant refresh that keeps the ?query and #hash, and the link below for a
+     reader with neither meta refresh nor JavaScript. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>Korea Travel Guide 2027: Seoul, Busan &amp; Jeju Live Map</title>
+<link rel="canonical" href="https://koreatravelbible.com/">
+<meta http-equiv="refresh" content="0;url=https://koreatravelbible.com/">
+<script>location.replace("https://koreatravelbible.com/"+location.search+location.hash);</script>
+<script defer src="/assets/ktb-analytics.js?v=20270101a"></script>
+</head>
+<body>
+<h1>Korea Travel Guide 2027: Seoul, Busan &amp; Jeju Live Map</h1>
+<p>This page has moved to the English home of <a href="https://koreatravelbible.com/">Korea Travel Bible</a>. Other languages: <a href="/ja/">日本語</a> · <a href="/tw/">繁體中文</a> · <a href="https://cn.koreatravelbible.com/">简体中文</a> · <a href="/es/">Español</a></p>
+</body>
+</html>
+"""
 
-    Its old hero still said "Free Previews" — a P1 leftover that contradicts the
-    paywall coming down — and its feed was the pre-12-13 markup. The long-form body
-    under it (the free/109 section, trip prep, the FAQ) is untouched.
-    """
-    s = path.read_text(encoding='utf-8')
-    head_block = f'{START}\n{build_header(d, spots, rich)}\n{END}'
-    feed_block = f'{FSTART}\n{build_feed(d, spots, rich, ops)}\n{build_route(d)}\n{FEND}'
-    if START in s and END in s:
-        s = re.sub(re.escape(START) + r'.*?' + re.escape(END), lambda m: head_block, s, count=1, flags=re.S)
-        if FSTART in s and FEND in s:
-            s = re.sub(re.escape(FSTART) + r'.*?' + re.escape(FEND), lambda m: feed_block, s, count=1, flags=re.S)
-    else:
-        m = re.search(r'<header>.*?</header>', s, re.S)
-        assert m, path
-        s = s[:m.start()] + head_block + s[m.end():]
-        s = re.sub(r'\n*<form class="ktb-searchbar"[\s\S]*?</form>\n*', '\n', s, count=1)
-        s = re.sub(r'\n*<nav class="ktb-pers"[\s\S]*?</nav>\n*', '\n', s, count=1)
-        s = re.sub(r'\n*<nav class="ktb-sitchips"[\s\S]*?</nav>\n*', '\n', s, count=1)
-        m = re.search(r'<section class="ktb-feed"[\s\S]*?</section>', s)
-        assert m, path
-        s = s[:m.start()] + feed_block + s[m.end():]
-    m = re.search(r'<body([^>]*)>', s)
-    b = m.group(1)
-    if 'p2-home' not in b:
-        b = b.replace('class="', 'class="p2-home ', 1) if 'class="' in b else b + ' class="p2-home"'
-    if 'data-p2-lang' not in b:
-        b += f' data-p2-lang="{d["lang"]}"'
-    s = s[:m.start()] + f'<body{b}>' + s[m.end():]
-    # /en/ is the one home that never loaded the 12-13 header sheet; the P2 header,
-    # language pill and search take their base rules from it
-    if 'ktb-home-2026.css' not in s:
-        s = s.replace('</head>', '<link rel="stylesheet" href="/assets/ktb-home-2026.css?v=20261214a">\n</head>', 1)
-    if 'ktb-home-p2.css' not in s:
-        s = s.replace('</head>', f'<link rel="stylesheet" href="/assets/ktb-home-p2.css?v={VER}">\n</head>', 1)
-    else:
-        s = re.sub(r'(ktb-home-p2\.css\?v=)[0-9a-z]+', r'\g<1>' + VER, s)
-    if 'ktb-home-p2.js' not in s:
-        s = s.replace('</body>', f'<script src="/assets/ktb-home-p2.js?v={VER}" defer></script>\n</body>', 1)
-    else:
-        s = re.sub(r'(ktb-home-p2\.js\?v=)[0-9a-z]+', r'\g<1>' + VER, s)
-    if 'ktb-pc-guide.css' not in s:
-        s = s.replace('</head>', '<link rel="stylesheet" href="/assets/ktb-pc-guide.css?v=20261216b">\n</head>', 1)
-    path.write_text(s, encoding='utf-8')
-    return f'{path.relative_to(ROOT)}: {len(s)} chars'
+
+def write_en_redirect(path: Path) -> str:
+    """Write the /en/ -> / redirect stub (idempotent)."""
+    if not path.exists() or path.read_text(encoding='utf-8') != EN_REDIRECT:
+        path.write_text(EN_REDIRECT, encoding='utf-8')
+    return f'{path.relative_to(ROOT)}: redirect stub -> /'
 
 
 def main():
@@ -594,10 +555,7 @@ def main():
         d['date'] = date_chip(d.get('lang', '')) or d['date']
         p = ROOT / d['file']
         print(patch(p, d, spots, rich, ops))
-    en = ROOT / 'en/index.html'
-    if en.exists():
-        L_EN_EDITION['date'] = date_chip('en') or L_EN_EDITION['date']
-        print(patch_en(en, L_EN_EDITION, spots, rich, ops))
+    print(write_en_redirect(ROOT / 'en/index.html'))
 
 
 if __name__ == '__main__':

@@ -56,10 +56,14 @@
 <meta name="keywords" content="Korea travel tools, Seoul places nearby, Incheon airport fares, Korea Travel Bible Hub, Korea Travel Bible">
 <link rel="canonical" href="https://koreatravelbible.com/">
 <meta name="author" content="Korea Travel Bible">
-<!-- Root is the English hub and its own page: en + x-default point here. The language
-     editions (/en/, /ja/, /tw/, /cn/, /es/) form their own cluster and declare it
-     from their own pages, so the root is not claimed as their English twin. -->
+<!-- 2027-01-01 index step 1: / is the English canonical of the five-language cluster
+     (/en/ was merged into it and now redirects). Every edition home declares the same
+     six links and x-default is the English root. -->
 <link rel="alternate" hreflang="en" href="https://koreatravelbible.com/">
+<link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/">
+<link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/">
+<link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/">
+<link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/">
 <link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/">
 <meta property="og:title" content="Korea Travel Guide 2027: Seoul, Busan &amp; Jeju Live Map | Korea Travel Bible">
 <meta property="og:description" content="Seoul, Busan and Jeju: all 109 checked places free — hours, prices, map links — plus 2026 fares and 39 Korean phrases.">
@@ -249,6 +253,38 @@ header.top{padding-bottom:18px;margin-bottom:14px}
 <link rel="stylesheet" href="/assets/ktb-ds.css?v=20270101a">
 <link rel="stylesheet" href="/assets/ktb-home-p2.css?v=20270101a">
 <link rel="stylesheet" href="/assets/ktb-pc-guide.css?v=20270101a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "K-ETA — do I need one for 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, if your passport is from one of the 22 exempt countries and regions: the temporary exemption runs to 2027-12-31 (Ministry of Justice, 2026-11-23). Travellers 17 or under and 65 or over never need one. Mainland China, India, the Philippines and other visa-required passports need a Korean visa instead and cannot use the K-ETA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "e-Arrival Card — when do I file it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Free at e-arrivalcard.go.kr, no earlier than 3 days before arrival; the paper form at the airport works too. A valid K-ETA or a resident card means you do not file one. Sites that charge for the same form are look-alikes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I pay the subway with a foreign card?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, but only at the new machines: 1–8 lines, 273 stations, 440 machines take Visa/Mastercard with about a 3.7% surcharge, plus KakaoPay and NaverPay. Gates themselves never take a card or a QR code."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="p2-home ktb-landing" data-p2-lang="en">
 <!-- Without JavaScript the redirect above cannot run and the language bar below is drawn by
@@ -570,6 +606,8 @@ var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hi
 </style>
 <a class="ktb-d1row" href="/hub/nearby/#day1"><span class="ic" aria-hidden="true">🗺️</span><span><b>Seoul day-1 route — 7 stops, hours &amp; prices, all free</b><small>Namdaemun → Myeongdong → Namsan → Hongdae · one button sends it to whoever travels with you →</small></span></a>
 <a class="ktb-d1live" href="/route/?s=10,4,9,16,74,15,70">🔗 Live companion link — see what changed on this route today →</a>
+<!-- 2027-01-01 index step 1: the EN KTX booking-open calculator (was 0 links from the home) -->
+<a class="ktb-d1row" href="/tools/ktx-open/"><span class="ic" aria-hidden="true">🚄</span><span><b>KTX tickets open two months ahead at 07:00 KST — when does your date open?</b><small>Pick a travel date: the booking-open moment in your timezone, with a calendar (.ics) reminder · free</small></span></a>
 <!-- KTB-KN-BAND (2026-12-31): Korea Now — Shows & Stay one-page (internal links L1·L2) -->
 <style id="ktb-kn-css">
 .ktb-kn{margin:10px 0 0;padding:0;display:grid;gap:8px}
@@ -585,7 +623,7 @@ var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hi
 <nav class="ktb-kn" aria-label="Korea Now — shows and stay one-page">
   <a href="/shows/"><span class="k">Korea Now · Shows</span><b>Seoul shows this month — checked today</b><small>January's big musicals and K-pop concerts: dates, theatres, caption glasses, last trains.</small></a>
   <a href="/stay/"><span class="k">Stay one-page · for hosts</span><b>One page for your guests (hosts)</b><small>What is open near your stay today, live alerts and an A4 welcome card.</small></a>
-  <a href="/help/"><span class="k">Help · after 10 PM</span><b>Unwell tonight? Night pharmacies, clinics &amp; 119</b><small>Late-night public pharmacies, foreign-language clinics, 112 / 119 and Korean phrases to show — five languages.</small></a>
+  <a href="/en/help/"><span class="k">Help · after 10 PM</span><b>Unwell tonight? Night pharmacies, clinics &amp; 119</b><small>Late-night public pharmacies, foreign-language clinics, 112 / 119 and Korean phrases to show — five languages.</small></a>
   <a href="/wire/"><span class="k">Korea Now · Wire</span><b>Korea Now wire — one-line alerts as JSON &amp; RSS</b><small>Live alerts for people, phones and AI, in five languages, with official sources and the check time.</small></a>
   <a href="/partners/"><span class="k">Verified · eSIM &amp; stay</span><b>18 verified eSIM, Wi-Fi and stay listings</b><small>Independent listings picked for travelers — no paid placement, checked today.</small></a>
 </nav>
@@ -810,7 +848,7 @@ var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hi
     <li><a href="/free/"><span class="ktb-dd-niche">Places</span><span class="ktb-dd-name">All 109 places</span><span class="ktb-dd-desc">Seoul 66 · Busan 20 · Jeju 23, each with hours, prices and both map links — all free.</span><span class="ktb-dd-tag">Free&nbsp;↗</span></a></li>
     <li><a href="/korea-japan/"><span class="ktb-dd-niche">Two countries</span><span class="ktb-dd-name">Korea + Japan in one trip</span><span class="ktb-dd-desc">10–14 days across both: flights vs ferry, the cards that work in each, tax refunds.</span><span class="ktb-dd-tag">Free A4 one-pager&nbsp;↗</span></a></li>
   </ul>
-  <p class="ktb-dd-note">The long-form English guide — airport rail, T-money vs the Climate Card, the tax-refund threshold, what to do when a card fails: <a href="/en/">Korea Travel &amp; Seoul Travel 2027 →</a> · the same topics written out week by week: <a href="https://seoultravelinsider.blogspot.com/" target="_blank" rel="noopener">the English blog ↗</a></p>
+  <p class="ktb-dd-note">The long-form English guide — airport rail, T-money vs the Climate Card, the tax-refund threshold, what to do when a card fails: <a href="/#answer">Korea Travel &amp; Seoul Travel 2027 →</a> · the same topics written out week by week: <a href="https://seoultravelinsider.blogspot.com/" target="_blank" rel="noopener">the English blog ↗</a></p>
 </section>
 <!-- KTB-DEEPDIVE:END -->
     </details>
@@ -831,13 +869,337 @@ var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hi
         <li><a href="/hub/nearby/">Find nearby</a> — all 109 places, free, filtered by food, cafés, markets and area, each opening its full entry</li>
         <li><a data-lang="en" href="/hub/around/">Get around</a> — airport fares (AREX express ₩13,000 / all-stop ₩4,750) and point-to-point routes</li>
         <li><a data-lang="en" href="/hub/speak/">Speak &amp; Show</a> — all 39 checked Korean phrases in large type, free</li>
-        <li><a href="/hub/nearby/">All 109 places</a> · <a href="/en/">The English Korea travel guide</a> · <a data-lang="en" href="/tools/arrival-checklist/">K-ETA &amp; e-Arrival Card check</a></li>
+        <li><a href="/hub/nearby/">All 109 places</a> · <a href="/#answer">The English Korea travel guide</a> · <a data-lang="en" href="/tools/arrival-checklist/">K-ETA &amp; e-Arrival Card check</a></li>
       </ul>
     </section>
   </noscript>
 
   <!-- KTB pass mounts (2093/2094) now sit under the feed; #free-guides is aliased there
        so the 52 generated /near/ pages that link /#free-guides still land on a pass. -->
+
+<!-- KTB-FAQ-GUIDE · 2027-01-01 index step 1 — the /en/ long-form FAQ moved to / (English canonical); /en/ is now a redirect stub. CSS is scoped to #ktb-faq-guide. -->
+<style id="ktbFaqGuideCss">
+#ktb-faq-guide .wrap {max-width:760px;margin:0 auto;padding:0 14px 40px}#ktb-faq-guide header {background:linear-gradient(168deg,#fdf9f3 0%,#faf1e5 58%,#f6e9d8 100%);color:var(--ink);border-bottom:1px solid #f0e4d3;padding:22px 14px 18px;margin:0 -14px 16px}#ktb-faq-guide header .h {max-width:760px;margin:0 auto}#ktb-faq-guide .kicker {font-size:12px;letter-spacing:.10em;color:#a9512c;font-weight:700;text-transform:uppercase}#ktb-faq-guide h1 {font-size:24px;line-height:1.28;margin:6px 0 8px;letter-spacing:.005em}#ktb-faq-guide .sub {font-size:13.5px;color:var(--ink2);margin:0}#ktb-faq-guide .sub b {background:#fff3e2;color:#43362a;padding:1px 6px;border-radius:5px;font-weight:600}#ktb-faq-guide nav.chips {display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 14px}#ktb-faq-guide nav.chips a {font-size:12.5px;text-decoration:none;color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:5px 10px;border-radius:999px;white-space:normal;max-width:100%;overflow-wrap:break-word}#ktb-faq-guide nav.chips a:hover {background:var(--okbg)}#ktb-faq-guide section {margin:0 0 26px;scroll-margin-top:12px}#ktb-faq-guide h2 {font-size:18px;line-height:1.35;margin:0 0 8px;padding-bottom:6px;border-bottom:2px solid var(--okbg)}#ktb-faq-guide h2 .n {display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;font-size:13px;
+  background:var(--brand);color:#fff;border-radius:7px;margin-right:8px;vertical-align:2px}#ktb-faq-guide h3 {font-size:15px;margin:16px 0 6px}#ktb-faq-guide p {margin:0 0 10px}#ktb-faq-guide .lead {color:var(--ink2);font-size:14.5px}#ktb-faq-guide table {width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;
+  font-size:14px;box-shadow:0 1px 2px rgba(43,38,32,.06);margin:8px 0 10px;display:table}#ktb-faq-guide th, #ktb-faq-guide td {padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}#ktb-faq-guide th {background:#f8f2e7;font-size:12.5px;letter-spacing:.02em;color:var(--ink2);font-weight:700}#ktb-faq-guide tr:last-child td {border-bottom:none}#ktb-faq-guide td.c, #ktb-faq-guide th.c {text-align:center;white-space:nowrap}#ktb-faq-guide td.num {font-family:var(--mono);white-space:nowrap}#ktb-faq-guide .o {color:var(--ok);font-weight:700}#ktb-faq-guide .x {color:#b3261e;font-weight:700}#ktb-faq-guide .d {color:#8f6a1f;font-weight:700}#ktb-faq-guide .note {font-size:13px;color:var(--ink2);background:#fff;border-left:3px solid var(--brand2);padding:9px 11px;border-radius:0 8px 8px 0;margin:10px 0}#ktb-faq-guide .warn {background:var(--warnbg);border-left:3px solid var(--warn);color:#6d2f10;padding:10px 12px;border-radius:0 8px 8px 0;margin:10px 0;font-size:14px}#ktb-faq-guide .ok {background:var(--okbg);border-left:3px solid var(--ok);color:#134a30;padding:10px 12px;border-radius:0 8px 8px 0;margin:10px 0;font-size:14px}#ktb-faq-guide .aff {font-size:12.5px;color:#7a6f60;background:#f1f5f4;border:1px dashed #c9d6d2;border-radius:8px;padding:8px 10px;margin:10px 0}#ktb-faq-guide ol.steps {margin:8px 0 10px;padding-left:22px}#ktb-faq-guide ol.steps li {margin-bottom:8px}#ktb-faq-guide .deals {display:grid;gap:10px;margin:10px 0}#ktb-faq-guide .deal {display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);
+  border-radius:11px;padding:12px 13px;box-shadow:0 1px 2px rgba(43,38,32,.05)}#ktb-faq-guide .deal:hover {border-color:var(--brand2)}#ktb-faq-guide .deal .t {font-weight:700;font-size:14.5px;margin-bottom:4px;color:var(--brand)}#ktb-faq-guide .deal .m {font-size:13px;color:var(--ink2)}#ktb-faq-guide .deal .p {font-size:12.5px;font-family:var(--mono);color:var(--ink);margin-top:6px}#ktb-faq-guide .kr {display:grid;gap:6px;margin:8px 0}#ktb-faq-guide .kr span {display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);
+  border-radius:8px;padding:7px 10px;font-size:13.5px}#ktb-faq-guide .kr span i {font-style:normal;color:#7b8a86;font-size:12.5px}#ktb-faq-guide .kr button {font:inherit;font-size:12px;border:1px solid var(--brand);background:#fff;color:var(--brand);
+  border-radius:7px;padding:3px 9px;cursor:pointer;flex:none}#ktb-faq-guide footer {border-top:1px solid var(--line);margin-top:30px;padding:16px 2px 0;font-size:12.5px;color:#7a6f60}#ktb-faq-guide footer p {margin:0 0 8px}#ktb-faq-guide footer a {color:var(--brand)}#ktb-faq-guide .small {font-size:12.5px;color:#7a6f60}#ktb-faq-guide .two {display:grid;gap:10px}
+@media(min-width:620px){
+#ktb-faq-guide .two {grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+#ktb-faq-guide th, #ktb-faq-guide td {padding:8px 8px}
+#ktb-faq-guide th.c, #ktb-faq-guide td.c, #ktb-faq-guide td.num {white-space:normal;word-break:break-word}
+}
+/* 2026-12-04 — that rule let the airport tables' fare and time cells shrink to one
+   character per line at 390px (₩13,000 read straight down). Those cells hold short
+   fixed values, so in #airport they keep one line. */
+@media(max-width:560px){
+#ktb-faq-guide #airport table th.c, #ktb-faq-guide #airport table td.c, #ktb-faq-guide #airport table td.num {white-space:normal;word-break:normal;overflow-wrap:normal}
+}#ktb-faq-guide #airport p.note a {color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:2px}#ktb-faq-guide .leadcta {display:grid;gap:9px;margin:0 0 16px;padding:14px;border:1px solid var(--line);border-left:5px solid var(--ok);border-radius:12px;background:var(--card)}#ktb-faq-guide .leadcta .lb {font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--ok);text-transform:uppercase}#ktb-faq-guide .leadcta a.big {display:block;text-decoration:none;background:#3f6b55;color:#fff;border-radius:10px;padding:13px 15px;font-weight:800;font-size:16px;line-height:1.35}#ktb-faq-guide .leadcta a.big span {display:block;font-weight:500;font-size:12.5px;opacity:.93;margin-top:5px}#ktb-faq-guide .leadcta p.up {margin:0;font-size:12.5px;color:var(--ink2);line-height:1.55}#ktb-faq-guide .leadcta p.up a {color:var(--brand2);font-weight:700}#ktb-faq-guide .grp {font-size:12px;font-weight:800;letter-spacing:.05em;color:#8f6a1f;margin:16px 0 0;text-transform:uppercase}#ktb-faq-guide .install {margin:0 0 16px;padding:11px 13px;border:1px dashed var(--line);border-radius:11px;background:var(--card)}#ktb-faq-guide .install .t {font-size:13.5px;font-weight:800;margin:0 0 5px;color:var(--brand)}#ktb-faq-guide .install ul {margin:0;padding-left:17px;font-size:12.5px;color:var(--ink2)}#ktb-faq-guide .install li {margin:3px 0}#ktb-faq-guide .install .n {font-size:11.5px;color:var(--ink2);margin:6px 0 0;line-height:1.5}#ktb-faq-guide .ktb-near-season {margin:12px 2px 14px;line-height:1.55;color:#4a4238}#ktb-faq-guide .ktb-near-season a {color:#3f6b55;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+#ktb-faq-guide .kmc {margin:0 0 26px}#ktb-faq-guide .kmc .mc-lgd {font-size:13px;color:var(--ink2);margin:0 0 10px;line-height:1.55}#ktb-faq-guide .kmc .mc-card {background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 13px 11px;box-shadow:0 1px 2px rgba(16,40,34,.06)}#ktb-faq-guide .kmc .mc-hd {border-bottom:1px solid var(--line);padding-bottom:9px;margin-bottom:2px}#ktb-faq-guide .kmc .mc-kick {display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--brand2)}#ktb-faq-guide .kmc .mc-name {display:block;font-size:15.5px;font-weight:800;line-height:1.35;margin:2px 0 3px}#ktb-faq-guide .kmc .mc-meta {display:block;font-size:12px;color:var(--ink2);line-height:1.5}#ktb-faq-guide .kmc .mc-day {font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin:12px 0 2px}#ktb-faq-guide .kmc ol {list-style:none;margin:0;padding:0}#ktb-faq-guide .kmc li {display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line)}#ktb-faq-guide .kmc li.mc-first {border-top:0}#ktb-faq-guide .kmc .mc-t {flex:0 0 42px;font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--brand2);padding-top:2px}#ktb-faq-guide .kmc .mc-b {flex:1;min-width:0}#ktb-faq-guide .kmc .mc-p {font-size:14.5px;font-weight:800;line-height:1.35;color:var(--ink)}#ktb-faq-guide .kmc .mc-ko {font-weight:600;font-size:12.5px;color:var(--ink2);margin-left:4px;word-break:keep-all}#ktb-faq-guide .kmc .mc-bg {display:inline-block;font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;margin-left:5px;vertical-align:2px;line-height:1.5}#ktb-faq-guide .kmc .mc-gc {background:#eef4f2;color:#0b5d4f;border:1px solid #cfdfda}#ktb-faq-guide .kmc .mc-lp {background:#fdf1e9;color:#a4451a;border:1px solid #f0d3bf}#ktb-faq-guide .kmc .mc-s {display:block;font-size:12.5px;color:var(--ink2);line-height:1.55;margin-top:3px}#ktb-faq-guide .kmc .mc-why {display:block;font-size:12.5px;color:#134a30;background:var(--okbg);border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}#ktb-faq-guide .kmc .mc-w {display:block;font-size:12.5px;color:#7a4a12;background:#fdf3e6;border:1px solid #f0dcc2;border-radius:7px;padding:6px 9px;margin-top:5px;line-height:1.55}#ktb-faq-guide .kmc .mc-l {display:block;font-size:12.5px;color:#33475b;background:#eef2f7;border:1px solid #d7e0ea;border-radius:7px;padding:6px 9px;margin-top:4px;line-height:1.55}#ktb-faq-guide .kmc .mc-why b {color:#0b5d4f}#ktb-faq-guide .kmc .mc-warn {background:var(--warnbg);border-left:3px solid var(--warn);color:#6d2f10;padding:9px 11px;border-radius:0 8px 8px 0;font-size:13px;line-height:1.55;margin:11px 0 0}#ktb-faq-guide .kmc .mc-ft {font-size:11.5px;color:var(--ink2);line-height:1.55;margin:9px 0 0;padding-top:8px;border-top:1px dashed var(--line)}#ktb-faq-guide nav.chips a.mc-chip {background:#fdf1e9;border-color:#f0d3bf;color:#a4451a;font-weight:700}#ktb-faq-guide nav.chips a.mc-chip .mc-chip-b {font-size:11px}
+@media (max-width:430px){
+#ktb-faq-guide .kmc .mc-t {flex:0 0 38px;font-size:12px}
+#ktb-faq-guide .kmc .mc-p {font-size:14px}
+}
+</style>
+<div id="ktb-faq-guide" class="ktb-faq-guide">
+<!-- KTB-MIXCOURSE:START -->
+<section id="mixcourse" class="kmc">
+  <h2><span class="n">🔥</span>Where should I eat in Seoul, and how do I order without speaking Korean?</h2>
+  <p class="mc-lgd"><b>Guide Consensus</b> = at least two sources in this language already name it (two here), and a Korean source confirms it. <b>[🔥 Korean Local Pick]</b> = not in those lists; a place Seoul people use, checked in the daily 109-spot pass on 2027-01-01. The two are kept apart on purpose: the badge decides which list a stop came from.</p>
+  <div class="mc-card">
+    <div class="mc-hd">
+      <span class="mc-kick">EN · Historic Seoul (walkable)</span>
+      <span class="mc-name">Gyeongbokgung → Bukchon → Insadong, in one day</span>
+      <span class="mc-meta">5 stops · 1 day · 2 English sources + Korean check · curation status: PARTIAL</span>
+    </div>
+    <ol>
+    <div class="mc-day">Day 1 · Gwanghwamun → Bukchon → Insadong</div>
+    <li class="mc-first"><div class="mc-t">09:00</div><div class="mc-b"><div class="mc-p">Gyeongbokgung<span class="mc-ko">경복궁</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Closed Tuesdays. 09:00–17:00, last entry 16:00 (Nov–Feb; Mar–May and Sep–Oct to 18:00, last entry 17:00; Jun–Aug to 18:30, last entry 17:30). ₩3,000; free in hanbok. 12 min walk to Bukchon.</span></div></li>
+    <li><div class="mc-t">10:30</div><div class="mc-b"><div class="mc-p">Bukchon Hanok Village<span class="mc-ko">북촌한옥마을</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Free, 10:00–17:00. It is a residential street — the quiet is the visit, and tour-bus hours (10:00–16:00) are the worst.</span></div></li>
+    <li><div class="mc-t">12:00</div><div class="mc-b"><div class="mc-p">Mijin<span class="mc-ko">광화문 미진</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> Why locals go: since 1954 this kitchen has made buckwheat noodles and nothing else, and takes no bookings — you write your name and wait, so Gwanghwamun office workers come at 11:00 or after 14:00.</span><span class="mc-s">10:30–21:00 daily · cold buckwheat noodles ₩12,000 · bossam set ₩12,000 · one order arrives as two bowls · 21 min walk (1.3 km)</span><span class="mc-w">⏱️ Peak wait 30–120 min at lunch (worst Sat–Sun 12:00–15:00; weekday 11:30–13:30 30–90 min) · quietest 10:30–11:00 and after 14:00 · no booking: Tableing on-site kiosk only, no remote queue</span><span class="mc-l">🕒 Open 10:30–21:00 daily, no break · last order 20:30 · a team clears in about a minute, so 60 teams in the queue is about an hour</span></div></li>
+    <li><div class="mc-t">14:00</div><div class="mc-b"><div class="mc-p">Insadong · Ssamzigil<span class="mc-ko">인사동 쌈지길</span><span class="mc-bg mc-gc">Guide Consensus</span></div><span class="mc-s">Free entry, 10:30–20:30 daily. 10 min walk (603 m) from the noodle shop.</span></div></li>
+    <li><div class="mc-t">15:30</div><div class="mc-b"><div class="mc-p">Jongmyo Shrine<span class="mc-ko">종묘</span><span class="mc-bg mc-lp">[🔥 Korean Local Pick]</span></div><span class="mc-why"><b></b> Why locals go: a ₩1,000 shrine behind Changdeokgung, and the 101-metre stone path is why Seoul people bring visitors here. Mon/Wed/Thu/Fri entry is by guided tour only (English 10:00, 12:00, 14:00, 16:00, about 50 min, 200 people); Sat, Sun, public holidays and the last Wednesday of the month are free entry.</span><span class="mc-s">Closed Tuesdays · 09:00–17:30, last entry 16:30 (Nov–Jan; Jun–Aug to 18:30, last entry 17:30) · ₩1,000, free under 25 and over 65 · 13 min walk (786 m)</span></div></li>
+    </ol>
+    <div class="mc-warn">Tuesday: Gyeongbokgung and Jongmyo are both closed, so this course does not run on Tuesday. Swap in Changdeokgung and Deoksugung that day.</div>
+    <p class="mc-ft">Hours and prices are the published values from the daily 109-spot check on 2027-01-01 — prices were not re-observed today. Local picks are marked as locally verified spots; no review counts are claimed. Curation status PARTIAL: the English source consensus is under eight places, so the course stays at five instead of being padded from our own catalogue.</p>
+  </div>
+</section>
+<!-- KTB-MIXCOURSE:END -->
+
+<nav class="chips">
+  <a class="mc-chip" href="#mixcourse"><span class="mc-chip-b">🔥</span> <span>Course + local picks</span></a>
+  <a href="#answer">K-ETA &amp; e-Arrival</a>
+  <a href="#airport">① Airport → city</a>
+  <a href="#cards">② Transit cards</a>
+  <a href="#refund">③ Tax refund</a>
+  <a href="#fail">④ Where cards fail</a>
+  <a href="#esim">⑤ eSIM &amp; the 010 wall</a>
+  <a href="#maps">⑥ Maps</a>
+  <a href="#book">⑦ Book ahead</a>
+  <a href="#winter">⑧ Winter in Seoul</a>
+</nav>
+
+<section id="answer">
+  <h2><span class="n">✓</span>Do I need a K-ETA or an e-Arrival Card for Korea in 2027?</h2>
+  <p class="lead">The paperwork answer first, then the fares and cards that the rest of this page is about.</p>
+  <table>
+    <thead><tr><th>Question</th><th>Answer (checked 2026-11-30; transit cards 2026-12-12)</th></tr></thead>
+    <tbody>
+      <tr><td><b>K-ETA — do I need one for 2027?</b></td><td><b>No, if your passport is from one of the 22 exempt countries and regions</b>: the temporary exemption runs to <b>2027-12-31</b> (Ministry of Justice, 2026-11-23). Travellers 17 or under and 65 or over never need one. Mainland China, India, the Philippines and other visa-required passports need a <b>Korean visa</b> instead and cannot use the K-ETA.</td></tr>
+      <tr><td><b>e-Arrival Card — when do I file it?</b></td><td><b>Free at e-arrivalcard.go.kr, no earlier than 3 days before arrival</b>; the paper form at the airport works too. A valid K-ETA or a resident card means you do not file one. Sites that charge for the same form are look-alikes.</td></tr>
+      <tr><td>Fastest airport train</td><td><b>AREX Express ₩13,000</b> — Incheon T1 ↔ Seoul Station, 43 min, non-stop, assigned seat, free city check-in at Seoul Station.</td></tr>
+      <tr><td>Cheapest airport train</td><td><b>AREX all-stop ₩4,750</b> (from T2 <b>₩5,350</b>) — 59 min, subway rules: tap a transit card or buy a single ticket for ₩100 more and take the ₩500 deposit back at the exit gate.</td></tr>
+      <tr><td>Best card for 3–5 days of heavy subway use</td><td><b>Climate Card short-term pass</b> — 5 days <b>₩15,000</b> plus a <b>₩3,000</b> plastic card. Unlimited Seoul subway and Seoul-licensed city buses. Excludes GTX A/B/C, the Shinbundang Line, AREX outside Gimpo Airport–Seoul Station, airport limousine and red/express intercity buses, and buses licensed outside Seoul.</td></tr>
+      <tr><td>Best card if you also shop</td><td><b>WOWPASS</b> — a prepaid card with two separate pockets: a chip-and-pay wallet and a T-money wallet. Issue fee ₩6,000 (₩5,500 if pre-booked).</td></tr>
+      <tr><td>Tax refund, quickest route</td><td><b>At the till, from ₩15,000 per store</b>. Passport original only. Under ₩1,000,000 per purchase, ₩5,000,000 total per stay.</td></tr>
+      <tr><td>Can I pay the subway with a foreign card?</td><td><b>Yes, but only at the new machines</b>: 1–8 lines, 273 stations, <b>440 machines</b> take Visa/Mastercard with about a <b>3.7%</b> surcharge, plus KakaoPay and NaverPay. Gates themselves never take a card or a QR code.</td></tr>
+      <tr><td>What a data eSIM cannot do</td><td>It gives you internet, <b>not a Korean 010 number</b> — so no phone-verified reservations, no Korean delivery apps, no Kakao T sign-up in most cases.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Every figure on this page was read off the operator's own page on <b>2026-11-30</b>, except the transit-card rules and the Apple Wallet top-up line, re-read on <b>2026-12-12</b>. Where a scheme has an official page, it is linked. Nothing here is rounded up to look like a bigger discount — the point of the page is that the numbers are right.</p>
+</section>
+
+<section id="airport">
+  <h2><span class="n">1</span>How do I get from Incheon Airport to Seoul — and which option is worth it?</h2>
+  <p class="lead">Incheon is 50 km out. Which door you take decides the first hour of the trip, and one of the three is a trap the first time you meet it.</p>
+
+  <h3>AREX, two different trains on the same line</h3>
+  <table>
+    <thead><tr><th>Train</th><th class="c">Fare</th><th class="c">T1 ↔ Seoul Stn</th><th>What it is</th></tr></thead>
+    <tbody>
+      <tr><td><b>Express</b> (직통)</td><td class="c num">₩13,000</td><td class="c">43 min</td><td>Non-stop, assigned seat, luggage racks, free use of the Seoul Station city airport terminal. Departs every 20–40 min. Buy at the counter, the machine, or online in advance.</td></tr>
+      <tr><td><b>All-stop</b> (일반)</td><td class="c num">₩4,750<br><span class="small">T2 ₩5,350</span></td><td class="c">59 min</td><td>Same platforms as the subway, 13 stops. Tap a T-money/WOWPASS transit card, or buy a single ticket: ₩100 more, and the ₩500 deposit comes back at the exit gate.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">The ₩8,250 difference buys you 16 minutes and a guaranteed seat. If you land between 06:00 and 22:00 with luggage and a hotel near Seoul Station or Hongdae, the express is worth it. If you are staying in Myeongdong, the all-stop to Seoul Station plus one taxi ride is usually cheaper than the express plus a taxi. Run your own days and rides through the <a data-lang="en" href="/tools/subway-cost-calc/">airport bus vs AREX cost calculator</a> — bus ₩17,000–18,000, express ₩13,000, all-stop ₩4,750, and the Climate Card total for your stay.</p>
+
+  <h3>Airport limousine — no app, no Korean number</h3>
+  <table>
+    <thead><tr><th>Route</th><th class="c">Fare</th><th>Reaches</th></tr></thead>
+    <tbody>
+      <tr><td>6001 / 6015</td><td class="c num">₩17,000</td><td>Myeongdong, Seoul Station, Gongdeok, City Hall</td></tr>
+      <tr><td>6701</td><td class="c num">₩18,000</td><td>Gwanghwamun, Jongno, Insadong hotels</td></tr>
+      <tr><td>N6000 / N6002 (night)</td><td class="c num">₩17,000</td><td>Late landings; night buses run until about 04:00</td></tr>
+      <tr><td>N6701 / N6703 (night)</td><td class="c num">₩18,000</td><td>Same, city-hall side</td></tr>
+    </tbody>
+  </table>
+  <p>Buy at the booth or the machine in the arrivals hall. No reservation, no app, no Korean phone number — this is the door to take if your phone is dead or your eSIM has not activated yet.</p>
+
+  <div class="warn"><b>The trap:</b> a Climate Card <b>cannot be used to board</b> at Incheon T1/T2 — those stations sit outside the Seoul network. The card covers AREX only between Gimpo Airport and Seoul Station: you may <i>exit</i> at Incheon T1/T2 on it if you boarded inside Seoul, but you cannot start your trip from the airport with one. Take AREX or the bus into the city first, then load the pass.</div>
+</section>
+
+<section id="cards">
+  <h2><span class="n">2</span>Which transit card should I buy in Korea: T-money or the Climate Card?</h2>
+  <table>
+    <thead><tr><th>Card</th><th>Cost</th><th>Choose it when</th></tr></thead>
+    <tbody>
+      <tr><td><b>T-money</b> (the default)</td><td>Card <b>₩3,000–5,000</b> (design and shop vary) + whatever you load</td><td>You want zero friction. Works on every subway in the country, every city bus, AREX all-stop, taxis, convenience stores and museum ticket windows. No expiry. Base subway fare <b>₩1,550</b> with a card (₩1,650 single ticket), and subway↔bus transfers are free within 30 minutes.</td></tr>
+      <tr><td><b>Climate Card</b> short-term pass</td><td>1 day ₩5,000 · 2 days ₩8,000 · 3 days ₩10,000 · <b>5 days ₩15,000</b> · 7 days ₩20,000, plus a <b>₩3,000</b> reusable card</td><td>You will ride 4+ times a day inside Seoul. The 1-day pass (₩5,000) pays off at 4 rides that day; the 5-day pass (₩15,000) at 10 rides over the five days — 2 a day. Unlimited Seoul subway + city buses on the days you choose.</td></tr>
+      <tr><td><b>WOWPASS</b></td><td>Issue ₩6,000 (₩5,500 pre-booked) · T-money pocket: cash top-up free, app top-up from WOWPASS balance ₩500 · cash-out ₩1,000 (max ₩100,000)</td><td>You want one card for shopping and transit. Foreign passports only; load cash at a kiosk with no fee and pay by chip anywhere that takes a Korean card.</td></tr>
+      <tr><td><b>Apple Wallet T-money</b></td><td>No plastic card needed</td><td>You have an iPhone or Apple Watch. Apple Pay T-money has run nationwide since <b>2025-07-22</b>; inside the Wallet app a <b>Korean-issued card</b> is needed to top it up, but the Mobile Tmoney iOS app's <b>Foreigner</b> mode tops it up with an overseas Mastercard, Amex or UnionPay (since 2026-03-18) or JCB (since 2026-07-01) — <b>Visa still not supported</b> (checked 2026-12-12). If that setup is more trouble than it is worth, buy the plastic card. Android: Mobile Tmoney or Samsung Wallet.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="warn"><b>Four things the Climate Card does not cover</b> — this is where most refunds of goodwill are lost:
+    <br>① <b>GTX A / B / C</b> — separate fare on every section, the gate will not open.
+    <br>② <b>Shinbundang Line</b> (Gangnam ↔ Pangyo/Suwon) — privately run, separate fare.
+    <br>③ <b>Red intercity buses and airport limousine buses</b> (Nami Island, Everland, Suwon, the 6001/6015 airport buses) — the card stops working the moment you leave the city, and only Seoul-licensed buses are covered.
+    <br>④ <b>Boarding at Incheon T1/T2, and AREX beyond Gimpo Airport–Seoul Station</b> — exit only at the airport stations; you may get off there if you boarded inside Seoul.
+  </div>
+
+  <h3>The 440 machines that take a foreign card</h3>
+  <p>Since <b>2026-03-17</b>, ticket machines on lines 1–8 — <b>273 stations, 440 machines</b> — accept foreign-issued <b>Visa and Mastercard</b> with an average <b>3.7%</b> surcharge, plus <b>KakaoPay</b> and <b>NaverPay</b>. On those machines you can buy a single ticket, buy the ₩3,000 Climate Card, and load the 1/2/3/5/7-day pass.</p>
+  <p>Everywhere else, the rule is still the old one: <b>loading a transit card means cash in won.</b> Station machines and convenience stores take won notes, not your card. Plan one ATM stop, not five.</p>
+  <div class="ok"><b>Tap out, always.</b> Touch the card for a full half-second on the way out too. If you only tap in, the missed exit is recorded and the <b>base fare (₩1,550 for adults)</b> is added automatically on your next ride — the rule Seoul Metro has enforced across the capital-area network since <b>2026-03-07</b> — and your transfer discount is gone. To empty a T-money card at the end of a trip, any convenience store refunds a balance up to <b>₩20,000</b> for a <b>₩500</b> fee.</div>
+</section>
+
+<section id="refund">
+  <h2><span class="n">3</span>How do I get my tax refund in Korea — at the counter or at the airport?</h2>
+  <p class="lead">Korea refunds VAT at the counter, not at the airport. That is the whole difference from Japan, where the refund moved to after departure on 2026-11-01. If you only learn one thing: <b>ask at the till</b>.</p>
+
+  <h3>Door 1 — instant refund at the till</h3>
+  <ol class="steps">
+    <li><b>Minimum ₩15,000 per store</b>, under <b>₩1,000,000 per purchase</b>, and no more than <b>₩5,000,000</b> across your whole stay.</li>
+    <li>Hand over your <b>passport original</b> — a photo on your phone is refused. The VAT comes off the bill immediately: no airport queue, no form.</li>
+    <li>Look for the <b>Tax Free</b> sticker, and remember registration is <b>per branch</b>: the same brand can refund in Myeongdong and not in a mall outlet. Ask before you queue at the register.</li>
+  </ol>
+
+  <h3>Door 2 — claim it later</h3>
+  <table>
+    <thead><tr><th>Where</th><th>Limit</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Airport kiosk (before check-in)</td><td>—</td><td>Keep the receipt and the passport and <b>allow plenty of time before departure</b> — Incheon can be busy, so check the refund items and the customs procedure at check-in and baggage drop. Kiosks at Incheon run around the clock.</td></tr>
+      <tr><td>Downtown refund desk</td><td>Up to <b>₩6,000,000 per receipt</b></td><td>Faster than the airport on a busy Sunday; the money comes back in cash or to a card.</td></tr>
+      <tr><td>Condition</td><td>—</td><td>Goods must leave Korea <b>unopened and within 3 months</b>.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>The bracket table — where ₩1,000 costs you ₩2,000</h3>
+  <p class="small">One table, two doors: the same scale applies at the till and at the refund desks. The ₩1,000,000 row is the one the till cannot handle — an instant refund needs a purchase <b>under ₩1,000,000</b> — so that receipt is claimed at an airport kiosk or a downtown desk (up to ₩6,000,000 per receipt).</p>
+  <table>
+    <thead><tr><th class="num">Purchase (₩)</th><th class="num">Refund (₩)</th><th class="num">Purchase (₩)</th><th class="num">Refund (₩)</th></tr></thead>
+    <tbody>
+      <tr><td class="num">15,000</td><td class="num">1,000</td><td class="num">100,000</td><td class="num">7,000</td></tr>
+      <tr><td class="num">30,000</td><td class="num">2,000</td><td class="num">300,000</td><td class="num">19,000</td></tr>
+      <tr><td class="num">50,000</td><td class="num">3,000</td><td class="num">500,000</td><td class="num">35,000</td></tr>
+      <tr><td class="num">75,000</td><td class="num">5,000</td><td class="num">1,000,000</td><td class="num">75,000</td></tr>
+    </tbody>
+  </table>
+  <div class="warn"><b>The ₩1,000 trap:</b> a ₩75,000 purchase refunds ₩5,000. A ₩74,000 purchase refunds ₩3,000. One thousand won less spent, two thousand won less back. If you are at ₩73,000 and there is anything you actually need, add it — and never split one shopping run into two receipts at the same store.</div>
+  <p class="small">Beauty procedures: the VAT refund on cosmetic procedures ended for supplies from 2025-12-31. Any page still saying "dermatology is refundable" is out of date. Hotel refunds are under a 2027-06-30 sunset proposal — treat as not available today.</p>
+</section>
+
+<section id="fail">
+  <h2><span class="n">4</span>Why was my card declined in Korea, and what do I try next?</h2>
+  <p class="lead">Korea is close to cashless, but the failures cluster in predictable places. Learn the ladder once: <b>card → another terminal → cash → a person</b>.</p>
+  <table>
+    <thead><tr><th>Place</th><th>What happens</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td>Unmanned kiosks, self-checkout, photo booths, lockers</td><td>The most common refusal in the country. They want a Korean card or coins.</td><td>Have ₩5,000 in coins/notes, or find the staffed counter. Never stand there re-tapping.</td></tr>
+      <tr><td>Small shops under ₩10,000</td><td>Card minimum, or "cash only" after 21:00.</td><td>Cash. Keep small notes.</td></tr>
+      <tr><td>Subway gates</td><td>No card, no QR, no phone tap unless it is a transit card itself.</td><td>T-money, Apple Wallet T-money, WOWPASS transit pocket, or a single ticket from the machine.</td></tr>
+      <tr><td>Taxi</td><td>Most take cards; some late-night drivers prefer cash. Foreign cards sometimes fail in the terminal.</td><td>Cash, or the app you booked with.</td></tr>
+      <tr><td>KTX / train booking</td><td>3D Secure rejected, or your name spelled differently from the passport.</td><td>Buy on the Korail English site, try another card, or buy at the station window with cash.</td></tr>
+      <tr><td>Kakao T (taxi app)</td><td>Foreign card registration fails with a generic error — very common.</td><td>Use <b>k.ride</b> (accepts foreign cards, PayPal, Alipay+; about 10% fee), or hail a taxi and pay the driver directly.</td></tr>
+      <tr><td>Restaurant reservation apps</td><td>Catchtable's Korean app and Tabling verify by Korean phone number.</td><td><b>Catchtable GLOBAL</b> works with a Google/Apple/email login, 20 languages, deposit by foreign card. Restaurants' deposit refund rules differ per store — read the listing, not the blog.</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>No tipping.</b> Not in restaurants, not in taxis, not in hotels. The price on the menu is the price you pay. If a receipt shows a service charge at a large restaurant, that is the house's, not yours to add to.</div>
+</section>
+
+<section id="esim">
+  <h2><span class="n">5</span>Is a data-only eSIM enough in Korea, or do I need a Korean number?</h2>
+  <p class="lead">A travel eSIM solves data in five minutes. It does not solve identity — and in Korea, identity is a phone number.</p>
+  <table>
+    <thead><tr><th>You get</th><th>You do not get</th></tr></thead>
+    <tbody>
+      <tr><td>Mobile data from the moment you land, hotspot sharing, no shop visit, keeps your own number active via dual SIM.</td><td>A <b>Korean 010 number</b>. That number is what unlocks: Tabling reservations, most Korean restaurant queues, delivery apps (Baemin, Coupang Eats), loyalty sign-ups, and in many cases Kakao T.</td></tr>
+    </tbody>
+  </table>
+  <h3>If you want to book a restaurant without a Korean number</h3>
+  <ol class="steps">
+    <li><b>Catchtable GLOBAL</b> — same restaurant list, sign in with Google/Apple/email, deposit paid by foreign card. The safest route.</li>
+    <li><b>Naver reservation</b> — opened to passport holders in June 2026; you upload the passport and reserve without a 010.</li>
+    <li><b>Walk in early</b>, or ask your hotel front desk to call. Front desks do this all day.</li>
+    <li>If you truly need a number, buy a <b>voice eSIM or SIM with an 010 number</b> — data-only plans never have one.</li>
+  </ol>
+  <p class="note">One practical consequence: if a guide or a booking page promises "we will reserve it for you", that is a travel-agency service in Korea and needs a licence. What is sold legitimately is <b>information and the sentence to say at the counter</b> — which is what the guides below are.</p>
+</section>
+
+<section id="maps">
+  <h2><span class="n">6</span>Can I use Google Maps in Korea — and what should I use instead?</h2>
+  <p>As of <b>November 2026</b>, Google Maps has no walking or driving directions in Korea. The government's conditional approval of the map-data export was confirmed on <b>2026-11-13</b>, with full routing targeted for <b>Q1 2027</b>. Until then — and afterwards, for the last 300 m — the key to the map is the <b>Korean name</b>.</p>
+  <ol class="steps">
+    <li>Install <b>Naver Map</b>, set the language to English in settings.</li>
+    <li>Copy the Korean name below and paste it into search. <b>Do not search in English</b> — it will land on a different branch, or a closed one.</li>
+    <li>Choose walk or transit; the exit number appears in the first step of the route.</li>
+  </ol>
+  <div class="kr" id="kr">
+    <span data-kr="성수동 카페거리"><b>성수동 카페거리</b><i>Seongsu café street</i></span>
+    <span data-kr="을지로 노가리골목"><b>을지로 노가리골목</b><i>Euljiro alley bars</i></span>
+    <span data-kr="광장시장 먹자골목"><b>광장시장 먹자골목</b><i>Gwangjang food alley</i></span>
+    <span data-kr="명동교자 본점"><b>명동교자 본점</b><i>Myeongdong Kyoja</i></span>
+    <span data-kr="북촌한옥마을"><b>북촌한옥마을</b><i>Bukchon hanok village</i></span>
+    <span data-kr="올리브영 명동 타운"><b>올리브영 명동 타운</b><i>Olive Young Myeongdong</i></span>
+    <span data-kr="반포한강공원"><b>반포한강공원</b><i>Banpo Hangang Park</i></span>
+    <span data-kr="해운대 해수욕장"><b>해운대 해수욕장</b><i>Haeundae beach</i></span>
+  </div>
+  <p class="small">Tip: the Korean name is also what you show a taxi driver. A screenshot of the Naver pin works better than an English address.</p>
+</section>
+
+<section id="book">
+  <h2><span class="n">7</span>How do I book a table or a train in Korea without a Korean phone number?</h2>
+  <p class="lead">Two of these are queues you can skip, one is a data handover you want to finish while you still have airport wifi. First, the two bookings that need no Korean number.</p>
+  <p><b>Train:</b> Korail's English booking site takes a foreign card and does not ask for a Korean number — the KTX Seoul–Busan fare and the booking window are on the <a href="/cn/ktx-korail-booking-2026/">KTX page</a> (it is written in Simplified Chinese; the fare table and the dates read the same). <b>Table:</b> <b>Catchtable GLOBAL</b> signs you in with Google, Apple or email and takes a deposit by foreign card; <b>Tabling</b> queues are joined at the kiosk in the shop, so no app and no number. A restaurant that keeps a paper list simply wants your name in Latin letters — stay within earshot.</p>
+  <div class="deals">
+    <a class="deal" href="https://klook.tp.st/Sk58hvPT" rel="noopener sponsored" target="_blank">
+      <div class="t">AREX Express ticket · Incheon → Seoul Station</div>
+      <div class="m">43 minutes non-stop. Activate in the Klook app and board without a counter queue. Rated 4.8 (81.9K reviews), 2M+ booked.</div>
+      <div class="p">~$8–9 · checked 2026-12-23</div>
+    </a>
+    <a class="deal" href="https://radicalstorage.tp.st/t9WlSEgQ" rel="noopener sponsored" target="_blank">
+      <div class="t">Leave the bags · 68 storage spots in Seoul</div>
+      <div class="m">On checkout day, drop the suitcase at a shop by the station and walk away: free cancellation, ₩15,000,000 cover, booked in a minute.</div>
+      <div class="p">from ₩2,500 a day</div>
+      <!--P5-SF:storage--><div class="ktb-sf">Solo female friendly — leave the bag at a shop counter and walk out hands-free after checkout.</div><!--/P5-SF:storage-->
+    </a>
+    <a class="deal" href="https://klook.tp.st/6tnZ3KWJ" rel="noopener sponsored" target="_blank">
+      <div class="t">South Korea 5G eSIM (SKT) · QR or in-app install</div>
+      <div class="m">Data only — no Korean number (see §5). Install before you fly; validity starts when it connects abroad. Rated 4.6 (33K+ reviews).</div>
+      <div class="p">price on page, plans by days and data · 2026-11-30</div>
+    </a>
+  </div>
+  <p class="aff"><b>Affiliate disclosure:</b> the links above are affiliate links (Klook, KKday, Airalo, Welcome Pickups, Radical Storage). If you book through them we may earn a small commission, at no extra cost to you — the price you pay is the same. Every number in this page is written independently and is true whether you click or not.</p>
+  <p class="ktb-body-alternatives">KKday alternatives: <a href="https://kkday.tp.st/AIDiHV68" target="_blank" rel="noopener sponsored">View AREX tickets</a> · <a href="https://kkday.tp.st/q4JXjrY0" target="_blank" rel="noopener sponsored">View eSIM plans</a></p>
+</section>
+
+<section id="winter">
+  <h2><span class="n">8</span>What's open in Seoul in winter — and how do I stay warm between stops?</h2>
+  <p class="lead">Seoul in January sits a few degrees either side of freezing, and a cold snap goes well below −10 °C. On the bridges and in the Han River parks the wind does the rest. Almost nothing closes for the season — the question is how you move between the places you came for.</p>
+
+  <h3>Build the day along the subway, not along the map</h3>
+  <p>The winter trick in Seoul is that the big indoor stops sit on top of, or under, a station: <b>Samseong</b> (Starfield COEX Mall and its library), <b>Dongdaemun History &amp; Culture Park</b> (DDP, with the malls next door), <b>Jamsil</b> (Lotte World Mall), <b>Yeongdeungpo</b> (Times Square), <b>Express Bus Terminal</b> (the underground Goto Mall) and <b>Myeongdong</b> (the underground shopping centre). Two or three of those in a day, with a palace or a market in the warmest hours, is a winter day that does not end at 17:00 when the sun goes.</p>
+
+  <h3>What still runs outdoors</h3>
+  <p>Palaces, markets, Namsan and the Han River parks stay open through the winter. Gyeongbokgung, for example, is closed on Tuesdays and closes earlier in winter than in summer, so check the day's closing time before you go. A morning outdoors and an afternoon indoors beats the other way round: both the light and the warmth are gone by 17:00.</p>
+
+  <div class="warn"><b>One 2027 exception:</b> the N Seoul Tower observatory is temporarily closed <b>January–March 2027</b> — YTN Seoul Tower's notice of 22 December 2026 gives months, not exact dates, and reopening is planned for April 2027. Klook and KKday list the blocked range as 1 January–31 March 2027, and GetYourGuide blocks January–May without a closure note. The Namsan cable car is running as usual. If the tower is on your list, check the date before buying — most platform tickets are non-refundable.</div>
+
+  <h3>Staying warm between stops</h3>
+  <ol class="steps">
+    <li><b>Ride one stop instead of walking 15 minutes.</b> A T-money card charges ₩1,550 a ride (₩1,650 on a single ticket); the 1-day Climate Card pays off from about four rides that day, the 5-day pass from 10 rides over five days.</li>
+    <li><b>Layer, and carry a heat pack.</b> Indoors is heated to shirt-sleeve temperature and outdoors can be −10 °C, so you will take a jacket off every 20 minutes.</li>
+    <li><b>Hot drinks are everywhere</b> — cafés, convenience stores and market stalls. A convenience store is also the free place to warm up while you decide the next stop.</li>
+    <li><b>A jimjilbang</b> (Korean sauna) is open late, takes no booking and charges one entry fee — the cheapest two warm hours in the city.</li>
+  </ol>
+  <p class="small">Winter hours move with the season and with holidays: check the place's own page or Naver Map on the morning you go, not a blog. Of the 109 places this site tracks, 105 are re-read every morning and the 4 street anchors were last checked 13 Dec 2026.</p>
+</section>
+
+<section id="guides">
+  <p class="grp">Free: the 109-place map</p>
+  <p class="lead">The map needs no account: one checked place per area, with the Korean name and a one-tap Naver link.</p>
+  <div class="deals">
+    <a class="deal" href="/free/">
+      <div class="t">109-place map · all 109 places free, day-1 route + Busan·Jeju</div>
+      <div class="m">One checked place per area with the Korean name and a one-tap Naver link. All 109 places are free in full — hours, prices, both map links.</div>
+      <div class="p">the 109 places · free · no email, no sign-up</div>
+    </a>
+
+    <a class="deal" href="/hub/nearby/" rel="noopener">
+      <div class="t">Korea Travel Bible Hub — all 109 places free, fares, Korean phrases</div>
+      <div class="m">All 109 checked places, the airport leg and what your days cost, and 39 Korean phrases in large type to show staff. No sign-up, no install, no payment.</div>
+      <div class="p">free · opens on this site</div>
+    </a>
+    <a class="deal" href="/korea-japan/" rel="noopener">
+      <div class="t">Korea + Japan in one trip · new for 2026/27</div>
+      <div class="m">Adding Japan to a Korea trip? Flights vs the overnight Busan–Hakata ferry (all fees), T-money vs Welcome Suica, AREX vs Skyliner, and the two tax-refund systems that now run in opposite directions. One page, English, Spanish and Chinese.</div>
+      <div class="p">free · facts checked 2026-11-28</div>
+    </a>
+    <a class="deal" href="https://seoultravelinsider.blogspot.com/" rel="noopener" target="_blank">
+      <div class="t">The English blog · a new post every week</div>
+      <div class="m">The long-form version of what this page only summarises: the tax-refund threshold, T-money vs the Climate Card, arriving at a regional airport, and what to do when a card fails on Kakao T. Every number carries the date it was checked.</div>
+      <div class="p">free to read · seoultravelinsider.blogspot.com</div>
+    </a>
+  </div>
+  
+</section>
+
+  <span id="ktb-week20" class="ktb-anchor" aria-hidden="true"></span>
+<!-- KTB pass mounts (2093/2094): empty while PASS_MODE='off' -->
+
+<section>
+  <h2><span class="n">＋</span>How to use this page</h2>
+  <ol class="steps">
+    <li><b>Save it offline</b> — browser menu → save page, or a screenshot. It is plain HTML in one file (only the analytics, ad and partner-link scripts and the Trip.com dates box are external), so a saved copy reads without a connection (the map links still need one).</li>
+    <li><b>Do three things on landing</b>: buy a T-money card and load cash → install Naver Map and set English → remember that gates never take a QR code.</li>
+    <li><b>Share it</b> with your travel group. Please do not edit the numbers and pass it on — a wrong price is worse than no page.</li>
+  </ol>
+</section>
+</div>
 
 <section class="ktb-lead-inline ktb-lead-quiet" id="free-checklist"><h2>Free Korea trip checklist</h2><p>One page, by email: the order to do things after landing, the T-money question and the first evening in Seoul. No card, no account.</p><form class="ktb-lead" data-ktb-lead data-lang="en" data-source="home" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSc3NbemYvs4oG5bzvqFNlpZLbuSsyHwe9itAVM5fRjaI7xfAg/viewform">
 <label class="ktb-lead-email"><span>Your email address</span><input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@example.com"></label>
@@ -850,7 +1212,7 @@ var el=document.getElementById('ktb-ext-trending');el.innerHTML=h+'</div>';el.hi
     <p class="ktb-foot-aff"><b>Affiliate links:</b> booking through some of the links on this page can earn us a small commission, and the price you pay stays the same as on the operator's own site.</p>
     <p data-i18n="home.f1"><b>Privacy:</b> visits are counted with Google Analytics 4 (aggregate only — no names, no accounts; GA4 may set its own cookies, _ga and _ga_*) and no advertising network is loaded, so no ad cookie is set. Your location is only read after you press the location button, used on the device for straight-line distance, and never saved to the browser or the link. Your saved places and last filters stay in this browser — with a button that clears them. <a href="/privacy.html">Privacy policy</a>.</p>
     <p data-i18n="home.f2"><b>Data updated 2027-01-01:</b> 109 of 109 places verified — 105 re-checked against the operator's own page, the other 4 street-level anchors last checked 13 Dec 2026. Hours and prices change; check the operator or the map link before you go.</p>
-    <p data-i18n="home.f3">More from Korea Travel Bible: <a href="/near/">Area guides — 49 verified lists</a> · <a href="../hub/nearby/">All 109 places</a> · <a href="../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../tools/order-card/">Korean order &amp; allergy card</a> · <a href="../en/">Transit, tax &amp; payment cheat sheet</a> · <a href="https://seoultravelinsider.blogspot.com/" target="_blank" rel="noopener">The weekly English blog ↗</a></p>
+    <p data-i18n="home.f3">More from Korea Travel Bible: <a href="/near/">Area guides — 49 verified lists</a> · <a href="../hub/nearby/">All 109 places</a> · <a href="../tools/subway-cost-calc/">Transit cost calculator</a> · <a href="../tools/order-card/">Korean order &amp; allergy card</a> · <a href="/#answer">Transit, tax &amp; payment cheat sheet</a> · <a href="/en/help/">Help after 10 PM — night pharmacies, clinics &amp; 119</a> · <a href="https://seoultravelinsider.blogspot.com/" target="_blank" rel="noopener">The weekly English blog ↗</a></p>
     <p class="brandline" data-i18n="home.brand">Korea Travel Bible Hub also runs a Simplified Chinese edition on Xiaohongshu, with the same checked places. <a href="https://www.xiaohongshu.com/user/profile/18488621939" target="_blank" rel="noopener">Xiaohongshu profile ↗</a> · <a href="/cn/">Simplified Chinese edition →</a></p>
     <p data-i18n="home.f4">© 2027 Korea Travel Bible. Places are chosen by first collecting what travel books and communities in each region (Chinese, Japanese, English, Spanish) actually recommend, then checking each one against the operator's official page — hours, closing days, fares — and re-checking them daily: the 105 pins with a single operating record every morning, the other 4 street-level anchors last checked 13 Dec 2026. No place pays to be listed.</p>
   </footer>
@@ -922,5 +1284,6 @@ if('serviceWorker' in navigator){window.addEventListener('load',function(){navig
 <script src="/assets/ktb-lang-link.js?v=20270101a" defer></script>
 <script src="/assets/ktb-saved-alerts.js?v=20270101a" defer></script>
 <script src="/assets/ktb-14day.js?v=20270101a" defer></script>
+<section id="g2n-home-card" style="max-width:760px;margin:24px auto;padding:0 16px"><a href="/tools/map-bridge/" onclick="if(window.gtag&amp;&amp;!/[?&amp;]qa=1/.test(location.search))gtag('event','cta_click',{placement:'g2n_home_card',destination:'map_bridge',lang:'en'})" style="display:block;min-height:44px;background:#fff3ec;border:1px solid #ffd9c9;border-radius:18px;padding:18px;color:#241d16;text-decoration:none"><span style="display:inline-block;background:#ff5a3c;color:#fff;font-weight:700;border-radius:999px;padding:2px 10px;font-size:13px">G2N Transfer</span><strong style="display:block;font-size:20px;margin:8px 0 4px">Korea Google Maps → Naver Map Transfer</strong><span style="font-size:16px">Move your Google saved places to Naver in bulk — free CSV converter, zero upload.</span></a></section>
 </body>
 </html>

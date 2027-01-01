@@ -56,7 +56,8 @@ try:
         _regressed = [u for u, d in _old.items() if u in _entries and _entries[u] < d]
         check("sitemap lastmod regression 0 vs HEAD~1", not _regressed, ",".join(_regressed[:5]))
         _removed = [u for u in _old if u not in _entries
-                    and u != "https://koreatravelbible.com/cn/open-today/"]
+                    and u not in {"https://koreatravelbible.com/cn/open-today/",
+                                  "https://koreatravelbible.com/en/"}]  # 2027-01-01: /en/ merged into /
         check("sitemap URL removal only intentional", not _removed, ",".join(_removed[:5]))
     else:
         print("SKIP sitemap HEAD~1 comparison (git history unavailable)")
@@ -153,8 +154,8 @@ for _lf in ["en/alerts/index.html", "ja/alerts/index.html", "tw/alerts/index.htm
             "cn/alerts/index.html", "es/alerts/index.html"]:
     _ph = sorted(set(re.findall(r"\{[a-z_]+\}", _html_text((ROOT/_lf).read_text()))))
     check(_lf + " no unfilled copy placeholder", not _ph, ",".join(_ph[:5]))
-for _hf in ["index.html", "en/index.html", "ja/index.html", "tw/index.html",
-            "cn/index.html", "es/index.html"]:
+for _hf in ["index.html", "ja/index.html", "tw/index.html",
+            "cn/index.html", "es/index.html"]:  # 2027-01-01: /en/ is a redirect stub, no longer a home
     _ht = (ROOT/_hf).read_text()
     _hm = re.search(r"<!-- KTB-ALERTS:START.*?<!-- KTB-ALERTS:END.*?-->", _ht, re.S)
     if not _hm:
@@ -248,6 +249,88 @@ check("sitemap spot(10) lastmod>=spot-status date",
       f"{len(_spot_slugs)} spot pages, updated={status['meta']['updated']}" if not _spot_stale
       else ",".join(_spot_stale[:5]))
 print("SKIP 390px overflow (needs browser; run check_pages_390.py)")
+
+# ── 2027-01-01 index optimisation step 1 guards ─────────────────────────────
+# / is the English canonical home (6 hreflang links, x-default /); /en/ is a
+# noindex redirect stub to / (GitHub Pages cannot send a 301) and left the
+# sitemap; the /en/ long-form FAQ guide now lives on / inside #ktb-faq-guide.
+_home_txt = (ROOT / "index.html").read_text(encoding="utf-8")
+_alts = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', _home_txt))
+_want_alts = {"en": "https://koreatravelbible.com/", "ja": "https://koreatravelbible.com/ja/",
+              "zh-Hant": "https://koreatravelbible.com/tw/", "zh-Hans": "https://cn.koreatravelbible.com/",
+              "es": "https://koreatravelbible.com/es/", "x-default": "https://koreatravelbible.com/"}
+check("/ hreflang 6 (en root, x-default /)", _alts == _want_alts, str(_alts))
+check("sitemap no longer lists /en/", "https://koreatravelbible.com/en/" not in _entries)
+for _lf in ("ja/index.html", "tw/index.html", "es/index.html", "cn/index.html"):
+    _lt = (ROOT / _lf).read_text(encoding="utf-8")
+    check(_lf + " hreflang en+x-default -> /",
+          '<link rel="alternate" hreflang="en" href="https://koreatravelbible.com/">' in _lt
+          and '<link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/">' in _lt)
+_en_stub = (ROOT / "en/index.html").read_text(encoding="utf-8")
+check("/en/ stub noindex + canonical / + refresh -> /",
+      'content="noindex,follow"' in _en_stub
+      and '<link rel="canonical" href="https://koreatravelbible.com/">' in _en_stub
+      and 'url=https://koreatravelbible.com/' in _en_stub
+      and len(_en_stub) < 4000, f"{len(_en_stub)} chars")
+_faq_ids = ("answer", "airport", "cards", "refund", "fail", "esim", "maps", "book", "winter")
+check("/ keeps the 9 FAQ answers + #ktb-faq-guide",
+      'id="ktb-faq-guide"' in _home_txt and all(f'<section id="{i}">' in _home_txt for i in _faq_ids))
+
+# robots.txt 2027-01-01: the query-param Disallows stop the CSA crawl waste
+# (237 ?spot=/?cat=… URLs) and must not block a normal HTML page for any of
+# Googlebot / Bingbot / * (they must still fetch /, /en/alerts/, the tools…).
+# The site's own CSS/JS carry ?v= too, so ?v= is scoped to /hub/data/*?v=.
+_rob = (ROOT / "robots.txt").read_text(encoding="utf-8")
+
+def _rob_groups(text):
+    groups, cur = [], None
+    for ln in text.splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith("#"):
+            continue
+        if ln.lower().startswith("user-agent:"):
+            if cur is None or cur["rules"]:
+                cur = {"ua": [], "rules": []}; groups.append(cur)
+            cur["ua"].append(ln.split(":", 1)[1].strip())
+        elif cur is not None and ":" in ln:
+            k, v = ln.split(":", 1); cur["rules"].append((k.strip().lower(), v.strip()))
+    return groups
+
+def _rob_match(pat, path):
+    if pat.endswith("$"):
+        rx = "^" + re.escape(pat[:-1]).replace(r"\*", ".*") + "$"
+    else:
+        rx = "^" + re.escape(pat).replace(r"\*", ".*") 
+    return re.match(rx, path) is not None
+
+def _rob_ok(ua, path, groups):
+    sel = [g for g in groups if any(a == "*" or a.lower() in ua.lower() for a in g["ua"])]
+    best = (0, None)
+    for g in sel:
+        for k, v in g["rules"]:
+            if v and _rob_match(v, path):
+                n = len(v.replace("*", ""))
+                if n > best[0] or (n == best[0] and k == "allow" and best[1] != "allow"):
+                    best = (n, k)
+    return best[1] != "disallow"
+
+_rg = _rob_groups(_rob)
+_rob_allow = ["/", "/en/alerts/", "/ja/alerts/", "/tw/alerts/", "/es/alerts/", "/tools/ktx-open/",
+              "/ja/tools/ktx-open/", "/en/help/", "/ja/help/", "/open-today/", "/wire/", "/ja/", "/tw/",
+              "/es/", "/cn/", "/hub/nearby/", "/near/seoul/seoul-open-seollal/",
+              "/tw/near/seoul/seoul-open-seollal/", "/assets/ktb-home-p2.css?v=20270101a",
+              "/hub/hub.css?v=20270101a", "/hub/data/spots.json"]
+_rob_deny = ["/hub/nearby/?spot=12", "/hub/nearby/?cat=food", "/hub/nearby/?flag=rain",
+             "/tools/order-card/?spot=35&tab=taxi&name=x", "/tools/day-route/?mode=saved&days=3",
+             "/hub/nearby/?saved=1", "/tools/airport-transfer/?area=myeongdong",
+             "/hub/data/home-open.json?v=20261220a"]
+_rb = [f"{ua}:{p}" for ua in ("*", "Googlebot", "Bingbot", "GPTBot") for p in _rob_allow
+       if not _rob_ok(ua, p, _rg)]
+check("robots allows normal HTML pages (Googlebot/Bingbot/*)", not _rb, ",".join(_rb[:5]))
+_rn = [f"{ua}:{p}" for ua in ("*", "Googlebot", "Bingbot", "GPTBot") for p in _rob_deny
+       if _rob_ok(ua, p, _rg)]
+check("robots blocks ?spot=/?cat=/?flag=/?tab=/?mode=/?days=/?saved=/?area=/?v=", not _rn,
+      ",".join(_rn[:5]))
 if "--live" in sys.argv:
     for url in ["https://koreatravelbible.com/open-today/",
                 "https://cn.koreatravelbible.com/open-today/",

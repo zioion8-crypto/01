@@ -15,11 +15,13 @@ Runs on every push and fails the run when the signals Google reads drift apart:
 
 Two hosts, two clusters (2026-12-02 onwards):
 
-  * the apex root / is the English hub page and its own single-language group
-    (en + x-default point at itself), so / and /en/ never compete as two English twins
-  * /en/, /ja/, /tw/ and /es/, with the cn. host as their zh-Hans member, are the
+  * 2027-01-01 (index optimisation step 1): the apex root / is the English canonical
+    home and the "en" member of the five-language cluster — /en/ was merged into /
+    and is only a noindex redirect stub now, so en and x-default of every edition
+    home point at https://koreatravelbible.com/
+  * / /ja/, /tw/ and /es/, with the cn. host as their zh-Hans member, are the
     five-language edition cluster; https://cn.koreatravelbible.com/ is the canonical
-    home of the Chinese edition and the cluster's x-default is /en/
+    home of the Chinese edition and the cluster's x-default is the English root /
 
 A URL on cn.koreatravelbible.com is not a separate file tree: the Cloudflare Worker
 serves the Chinese pages from /cn/ on the origin, and serves a shared path (/hub/,
@@ -50,25 +52,19 @@ CN = "https://cn.koreatravelbible.com"
 # The five-language edition cluster: every one of these roots declares the same set,
 # in both its HTML and its sitemap entry. zh-Hans lives on its own host, the canonical
 # home of the Chinese edition, so the apex /cn/ directory is never the zh-Hans URL.
+# 2027-01-01: the English root is / (the old /en/ is a noindex redirect stub and is no
+# longer listed in sitemap.xml or part of any cluster).
 LANG_ROOT_SET = {
-    "en": SITE + "/en/",
+    "en": SITE + "/",
     "ja": SITE + "/ja/",
     "zh-Hant": SITE + "/tw/",
     "zh-Hans": CN + "/",
     "es": SITE + "/es/",
-    "x-default": SITE + "/en/",
-}
-
-# The apex root is the English hub page and not the English twin of /en/ (the
-# 2026-11-30 GSC conflict): it declares itself and nothing else.
-APEX_ROOT_SET = {
-    "en": SITE + "/",
     "x-default": SITE + "/",
 }
 
-CLUSTERS = {SITE + path: LANG_ROOT_SET for path in ("/en/", "/ja/", "/tw/", "/es/")}
+CLUSTERS = {SITE + path: LANG_ROOT_SET for path in ("/", "/ja/", "/tw/", "/es/")}
 CLUSTERS[CN + "/"] = LANG_ROOT_SET
-CLUSTERS[SITE + "/"] = APEX_ROOT_SET
 
 # Paths the cn. host serves from the same file as the apex (worker ROOT_DIRS).
 CN_SHARED_PREFIXES = ("/hub/", "/tools/", "/free/", "/cheat-sheet/", "/assets/",

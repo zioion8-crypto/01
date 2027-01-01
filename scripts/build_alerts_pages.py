@@ -520,7 +520,8 @@ def L(lang, kind):
         return {'en': '/hub/nearby/', 'ja': '/hub/nearby/ja/', 'tw': '/hub/nearby/tw/',
                 'cn': '/hub/nearby/cn/', 'es': '/hub/nearby/es/'}[lang]
     if kind == 'home':
-        return {'en': '/en/', 'ja': '/ja/', 'tw': '/tw/', 'cn': '/cn/', 'es': '/es/'}[lang]
+        # 2027-01-01: / is the English canonical home; /en/ is a redirect stub to it
+        return {'en': '/', 'ja': '/ja/', 'tw': '/tw/', 'cn': '/cn/', 'es': '/es/'}[lang]
     raise KeyError(kind)
 
 
@@ -866,6 +867,8 @@ PAGES['en'] = {
         ('Airport transit fare calculator', L('en', 'calc')),
         ('Where Seoul stays open at night', L('en', 'night')),
         ('What is open near you now — 109 verified places', L('en', 'nearby')),
+        # 2027-01-01 index step 1: the EN KTX booking-open calculator (0 links from the alerts page before)
+        ('KTX / train tickets — when booking opens (2 months ahead, 07:00 KST)', '/tools/ktx-open/'),
     ],
     'chk_h': 'Check it yourself',
     'chk': [
@@ -1676,6 +1679,10 @@ PAGES['tw'] = {
         ('機場到飯店：時間與票價', L('tw', 'calc')),
         ('首爾夜裡還開著的地方', L('tw', 'night')),
         ('你附近現在有開的 — 已核對 109 處', L('tw', 'nearby')),
+        # 2027-01-01 index step 1: Seollal (Feb 5–13) Seoul / Busan / Jeju — the TW alerts page had 0 links to them
+        ('春節（2月5–13日）首爾哪裡有開', '/tw/near/seoul/seoul-open-seollal/'),
+        ('春節（2月5–13日）釜山哪裡有開', '/tw/near/busan/busan-open-seollal/'),
+        ('春節（2月5–13日）濟州哪裡有開', '/tw/near/jeju/jeju-open-seollal/'),
     ],
     'chk_h': '自己確認',
     'chk': [
@@ -1958,6 +1965,11 @@ PAGES['cn'] = {
         ('机场到酒店：时间与票价', L('cn', 'calc')),
         ('首尔夜里还开着的地方', L('cn', 'night')),
         ('你附近现在有开的 — 已核对 109 处', L('cn', 'nearby')),
+        # 2027-01-01 index step 1: Seollal (Feb 5–13) Seoul / Busan / Jeju + the CN KTX booking-open calculator
+        ('2027年春节（2月5–13日）首尔哪里开门', '/cn/near/seoul/seoul-open-seollal/'),
+        ('2027年春节（2月5–13日）釜山哪里开门', '/cn/near/busan/busan-open-seollal/'),
+        ('2027年春节（2月5–13日）济州哪里开门', '/cn/near/jeju/jeju-open-seollal/'),
+        ('KTX 车票开售时间计算器（出发前 2 个月 07:00 KST）', '/tools/ktx-open/'),
     ],
     'chk_h': '自己确认',
     'chk': [

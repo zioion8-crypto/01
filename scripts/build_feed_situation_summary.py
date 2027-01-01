@@ -10,7 +10,8 @@ index the extracted text, so that gap is an indexing loss (design
 This script inserts one VISIBLE static summary block (never hidden text,
 never noscript) into each of the 16 feed surfaces:
 
-  homes   /, /en/, /ja/, /tw/, /cn/, /es/          before the feed grid
+  homes   /, /ja/, /tw/, /cn/, /es/              before the feed grid (/en/ was merged
+          into / on 2027-01-01 and is only a redirect stub, so it has no feed grid)
   nearby  /hub/nearby/ + ja/tw/cn/es editions      before <ul id="list">
   picks   /picks/koreans-100x100/ + ja/tw/cn/es    before the first city <h2>
 
@@ -48,7 +49,7 @@ END = "<!--/KTB-FEED-SITUATION-->"
 # (tw names live under "zh" in spot-status.json).
 PAGES = [
     ("index.html", "en", "home"),
-    ("en/index.html", "en", "home"),
+    # 2027-01-01: /en/ merged into / (redirect stub) — no feed grid to anchor any more
     ("ja/index.html", "ja", "home"),
     ("tw/index.html", "tw", "home"),
     ("cn/index.html", "cn", "home"),

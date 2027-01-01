@@ -17,7 +17,7 @@ Long page inventory: /llms-full.txt.
 
 ## Editions (same facts, five languages)
 
-- [English — 2027 Korea Transit, Tax-Free & Payment Cheat Sheet](https://koreatravelbible.com/en/): airport rail, transit cards (Climate Card, T-money, WOWPASS, Apple Wallet), tax refunds, card acceptance, eSIM limits.
+- [English — Korea Travel Bible 2027: live map, 109 places, airport · transit cards · tax refund FAQ](https://koreatravelbible.com/): airport rail, transit cards (Climate Card, T-money, WOWPASS, Apple Wallet), tax refunds, card acceptance, eSIM limits (the old /en/ guide now lives on the English home).
 - [日本語 — 2027 韓国旅行 交通・免税・決済チートシート](https://koreatravelbible.com/ja/): 同じ数字の日本語版。日韓免税対照表、予約4分類。
 - [繁體中文 — 2027 韓國自由行 交通・退稅・付款速查表](https://koreatravelbible.com/tw/): 同一批數字；退稅級距、地方機場、Kakao T 備援、快閃 3 日動線。
 - [简体中文 — 首尔攻略 简体专题索引](https://cn.koreatravelbible.com/): 简体版 canonical 域 cn.koreatravelbible.com（主域 /cn/ 为镜像）；[一页通](https://koreatravelbible.com/cheat-sheet/)。

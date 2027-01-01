@@ -14,7 +14,7 @@ import sys
 from datetime import date
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-HOMES = {'index.html': 'en', 'en/index.html': 'en', 'ja/index.html': 'ja',
+HOMES = {'index.html': 'en', 'ja/index.html': 'ja',
          'tw/index.html': 'tw', 'cn/index.html': 'cn', 'es/index.html': 'es'}
 MONTHS = {'Jan': 1, 'Feb': 2, 'Mar': 3, 'Apr': 4, 'May': 5, 'Jun': 6, 'Jul': 7,
           'Aug': 8, 'Sep': 9, 'Oct': 10, 'Nov': 11, 'Dec': 12,
@@ -46,8 +46,8 @@ def main():
     updated = date.fromisoformat(data['meta']['updated'])
     errors = []
     blocks = {p: block(p) for p in HOMES}
-    if blocks['index.html'] != blocks['en/index.html']:
-        errors.append('root and /en/ KTB-ALERTS blocks differ')
+    # 2027-01-01: /en/ was merged into / and is a redirect stub — it no longer carries
+    # a KTB-ALERTS block, so there is no root-vs-/en/ pair to compare any more.
     for path, blk in blocks.items():
         if not blk:
             errors.append(f'{path}: no KTB-ALERTS block')
@@ -71,7 +71,7 @@ def main():
         for e in errors:
             print(' -', e)
         return 1
-    print(f'home alerts sync OK: 6 homes, footer {updated}, top-3 '
+    print(f'home alerts sync OK: {len(HOMES)} homes, footer {updated}, top-3 '
           + ', '.join(a['id'] for a in top3))
     return 0
 

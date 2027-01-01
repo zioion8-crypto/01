@@ -61,7 +61,7 @@ REPO = HERE.parent
 
 HOMES = [
     ("index.html", "en"),
-    ("en/index.html", "en"),
+    # 2027-01-01: /en/ merged into / (noindex redirect stub) — no feed cards to roll
     ("ja/index.html", "ja"),
     ("tw/index.html", "tw"),
     ("cn/index.html", "cn"),
@@ -261,8 +261,6 @@ NOTE_RULES = [
     # the same page's news line said the anchors were last checked on 13 Dec.
     ('index.html', r'(109 of 109 verified — )(\d+)( re-checked daily, the other )(\d+)'
                    r'( street-level anchors last checked )([^.<]+)(\.)', 'note_en'),
-    ('en/index.html', r'(109 of 109 verified — )(\d+)( re-checked daily, the other )(\d+)'
-                      r'( street-level anchors last checked )([^.<]+)(\.)', 'note_en'),
     ('ja/index.html', r'(\d+)(か所は毎日、残り)(\d+)(か所の路上アンカーは)'
                       r'(\d{4}年\d{2}月\d{2}日)(が直近の確認)', 'note_ja'),
     ('tw/index.html', r'(\d+)( 處每日、其餘 )(\d+)( 處街邊點位最後查核為 )'
@@ -273,7 +271,7 @@ NOTE_RULES = [
                       r'comprobados por última vez el )(\d{1,2} [a-z]{3} \d{4})(\.)', 'note_es'),
     # /en/ — "105 re-checked daily, the other 4 last checked 13 Dec 2026" (the numbers move with the pass;
     # the pair was 101 + 8 until 14 Dec 2026, and this line explains the pattern, not the values)
-    ('en/index.html', r'(\d+)( re-checked daily, the other )(\d+)( last checked )([^<]+)(</li>)', 'note_en_counts'),
+    # 2027-01-01: dropped — /en/ is a redirect stub now (the long-form FAQ lives on /)
     # / — its no-JS line repeats both numbers and the weekly anchors' own date
     ('index.html', r'(Last checked )(\d{4}-\d{2}-\d{2})( \()(\d+)( places daily, the other )'
                    r'(\d+)( last checked )([^)]+)(\))', 'meta_en'),
@@ -478,7 +476,6 @@ def sync_coverage_sentences(iso, dry=False):
 # same canonical date (spot-status.json meta.updated) as every other rule.
 P2_DATE_RULES = [
     ('index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'en'),
-    ('en/index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'en'),
     ('ja/index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'ja'),
     ('tw/index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'tw'),
     ('cn/index.html', r'(data-p2-date>[^<]*·\s*)(?P<t>[^<]*)(</span>)', 'cn'),
@@ -486,7 +483,6 @@ P2_DATE_RULES = [
 ]
 JN_CHECK_RULES = [
     ('index.html', r'(<span class="ktb-jn-v">free · checked )(?P<d>\d{4}-\d{2}-\d{2})'),
-    ('en/index.html', r'(<span class="ktb-jn-v">free · checked )(?P<d>\d{4}-\d{2}-\d{2})'),
     ('ja/index.html', r'(<span class="ktb-jn-v">無料 · )(?P<d>\d{4}-\d{2}-\d{2})( 確認)'),
     ('tw/index.html', r'(<span class="ktb-jn-v">免費 · )(?P<d>\d{4}-\d{2}-\d{2})( 核對)'),
     ('cn/index.html', r'(<span class="ktb-jn-v">免费 · )(?P<d>\d{4}-\d{2}-\d{2})( 核对)'),

@@ -24,7 +24,7 @@
 - Every line is one URL: `[title](url)` — what the page answers, then `(updated
   YYYY-MM-DD)`, the date the site's sitemap gives as its last change (<lastmod>). That is
   a change date, not a verification date: the day the facts were checked is stated inside
-  each page and in the "Last verified" line above. 444 URLs in total.
+  each page and in the "Last verified" line above. 445 URLs in total.
 - Language: the English page is listed for the main domain; the same path under
   /ja/, /tw/ or /es/ is the same facts in Japanese, Traditional Chinese or Spanish,
   and the same path on https://cn.koreatravelbible.com/ is the Simplified Chinese
@@ -157,10 +157,9 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - No accounts and no login. An email address is collected only where the reader chooses to give it: the optional free-checklist form on the home and checklist pages (a Google Form). It is used for that delivery only and deleted on request at support@koreatravelbible.com. The only contact address published anywhere on the site is support@koreatravelbible.com. Two third-party scripts run on the main domain: the Google Analytics 4 tag, which counts visits and free-PDF downloads in aggregate; and a Travelpayouts partner-link script (tp-em.com), kept for the affiliate links we build by hand and for click measurement, with automatic link switching, banners, targeted offers and smart previews all switched off in our account, so no link on any page is rewritten. The Simplified Chinese pages (/cn/, /hub/nearby/cn/ and /cheat-sheet/) carry the Google Analytics 4 tag only, requested after the page has gone idle, and no advertising or affiliate script. No advertising network runs on the site, so no ad cookie is set and there is nothing to opt out of (the AdSense script left every page on 2026-12-13); cookies and the remaining scripts are described in /privacy.html (effective 2026-12-13), and affiliate links are disclosed in the footer of every page.
 - No personal data of any individual is published, the publisher's included: no real name, employer or bio, and the one contact point is support@koreatravelbible.com.
 
-## Editions, cheat sheet and editorial pages (68)
+## Editions, cheat sheet and editorial pages (69)
 
 - [Korea Cheat Sheet 2026 — Subway, Payment, Tax Refund](https://koreatravelbible.com/cheat-sheet/) — Korea essentials on one page: arrival, subway, payment, tax refund and the 109 checked spots. Free, no login. (updated 2026-12-26)
-- [Korea Travel Guide 2027: Seoul, Busan & Jeju Live Map](https://koreatravelbible.com/en/) — Incheon Airport to Seoul four ways, T-money vs the Climate Card, the ₩15,000 tax refund and what to try when a card fails. Free, no sign-up. Korea Travel Bible. (updated 2027-01-01)
 - [Night pharmacies, clinics and 119 — Korea after 10 PM](https://koreatravelbible.com/en/help/) — Late-night public pharmacies, foreign-language clinics and 112 / 119 in Korea, in one card: Korean phrases to show, call before you go. Checked 2026-12-31. (updated 2026-12-31)
 - [Guía de Corea del Sur 2027: Seúl, Busan y Jeju, mapa en vivo](https://koreatravelbible.com/es/) — Guía gratis de Corea del Sur 2026: K-ETA exenta hasta 2027, tarjeta de llegada gratis, Climate Card frente a T-money, y mapas, tarifas y frases. (updated 2027-01-01)
 - [Más allá de Seúl: 17 provincias en KTX](https://koreatravelbible.com/es/beyond-seoul/) — KTX y SRT unificados desde el 1 sep 2026: Seúl a Busan ₩54.400, reserva 2 meses antes a las 07:00 KST. Las 17 provincias, gratis. (updated 2026-12-26)
@@ -187,6 +186,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [ソウル以外へ：17の広域自治体とKTX運賃](https://koreatravelbible.com/ja/beyond-seoul/) — 2026年9月1日からKTXとSRTが統合。ソウル→釜山54,400ウォン、予約は2か月前7時開始。17の広域自治体の玄関駅を無料で。 (updated 2026-12-26)
 - [検証・訂正の記録（過去7日）](https://koreatravelbible.com/ja/changelog/) — 過去7日間の変更・訂正を、時刻（KST）と公式出典つきで記録。推測ではなく公式発表・実測で確認したものだけ。 (updated 2027-01-01)
 - [韓国出発3日前チェックリスト（無料12項目）](https://koreatravelbible.com/ja/checklist/) — 韓国出発の3日前に確認する12項目：K-ETA、eSIM、決済カード、T-money、変換プラグ、常備薬、ホテル住所の韓国語保存、空港移動、休業日チェック。登録不要。 (updated 2026-12-12)
+- [韓国・あかすり（セシン）の入り方 — 流れ・注意・指さし韓国語](https://koreatravelbible.com/ja/guide/seshin/) — 韓国の銭湯・サウナのあかすり（セシン）を初めて頼むときの流れ：下足箱→体を洗う→湯船→垢すり→会計。指さし韓国語、日焼け・傷・飲酒後の注意、料金は施設ごとに変わる点まで。広告・提携なし。 (updated 2027-01-01)
 - [夜10時以降に体調不良 — 深夜薬局・外国語診療・119](https://koreatravelbible.com/ja/help/) — 夜10時以降に困ったときの1枚ガイド。韓国の公共深夜薬局、外国語対応の病院、112・119の電話番号、そのまま見せる韓国語カード。2026-12-31確認。 (updated 2026-12-31)
 - [仁川空港 深夜到着2026｜最終列車22:48・深夜バス](https://koreatravelbible.com/ja/incheon-midnight-transport-2026/) — 仁川空港に22時以降に着いたときの全選択肢：AREX最終T1 22:48・各駅停車T2 23:32／T1 23:38、深夜バスN4路線の時刻と料金、タクシー公式乗り場と深夜割増。確認日 2026-11-28。 (updated 2026-12-23)
 - [韓国109スポット：今日・明日開いてる？営業時間（2027）](https://koreatravelbible.com/ja/open-today/) — 確認2027-01-01（105/109）。今日は営業93・休み6・告知6・未確認4。明日の定休は0/109。109スポットの営業時間。 (updated 2027-01-01)
@@ -211,6 +211,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [首爾以外：17 個行政區與 KTX 票價](https://koreatravelbible.com/tw/beyond-seoul/) — 2026年9月1日起 KTX 與 SRT 整合。首爾→釜山 54,400 韓元，訂票於出發前 2 個月 07:00 開放。17 個行政區門戶站，免費。 (updated 2026-12-26)
 - [查證與更正紀錄（近 7 天）](https://koreatravelbible.com/tw/changelog/) — 記錄過去 7 天的每一項變更與更正，附上時間（KST）與官方來源——只寫以官方公告、實測核對過的內容。 (updated 2027-01-01)
 - [出發韓國前3天檢查清單（免費12項）| 首爾攻略 Korea Travel Bible](https://koreatravelbible.com/tw/checklist/) — 出發韓國前3天要確認的12件事：K-ETA、eSIM、付款卡、T-money、轉接頭、常備藥、韓文飯店地址、機場交通、公休日檢查。不需註冊，不需信用卡。 (updated 2026-12-12)
+- [韓國藥局怎麼用 — 症狀韓文卡・營業時間・退稅](https://koreatravelbible.com/tw/guide/pharmacy/) — 走進韓國藥局怎麼說、怎麼買：感冒、頭痛、腸胃、OK繃、水泡貼的韓文指向卡與讀音、營業時間訣竅、深夜藥局連結、Olive Young 退稅。無廣告、無業配，不能取代藥師或醫生的建議。 (updated 2027-01-01)
 - [晚上10點後不適 — 深夜藥局·外語診所·119](https://koreatravelbible.com/tw/help/) — 晚上10點後身體不適或遇突發狀況時先看這頁：韓國公共深夜藥局、外語診所、112與119，以及可直接出示的韓語字卡。2026-12-31核對。 (updated 2026-12-31)
 - [2026 仁川機場深夜到首爾：AREX末班＋深夜巴士](https://koreatravelbible.com/tw/incheon-midnight-transport-2026/) — 紅眼班機、深夜抵達仁川機場怎麼辦？AREX 末班車（直達 T1 22:48／普通 T1 23:38）、N6000・N6002・N6701・N6703 四條深夜巴士的 T1 發車時刻與票價（₩17,000～18,000）、02:10～03:40 的空窗、計程車夜間加價與指定乘車處。2026-11-28 核對。 (updated 2026-12-23)
 - [2026 韓國行動支付：TWQR・LINE Pay・Alipay+](https://koreatravelbible.com/tw/korea-mobile-payment-2026/) — 台灣旅客去韓國怎麼用手機付款？TWQR 約 30 萬家 Paybooc 加盟店、台灣 LINE Pay 約 13 萬個據點、Alipay+ 韓國 200 萬家以上，三種工具的付款方向、手續費與不能用的地方，一張表看完。2026-11-28 核對。 (updated 2026-12-23)
@@ -433,7 +434,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 - [釜山・聖誕節當天開放5處](https://koreatravelbible.com/tw/near/busan/busan-open-christmas/) — 釜山在聖誕節（2026年12月25日）由業者公告照常開放的5處，已於2027-01-01核對，並列出當天休息的地點。只列名稱、地址與地圖。 (updated 2027-01-01)
 - [釜山・元旦當天開放5處](https://koreatravelbible.com/tw/near/busan/busan-open-new-years-day/) — 釜山在元旦（2027年1月1日）由業者公告照常開放的5處，已於2027-01-01核對，並列出當天休息的地點。只列名稱、地址與地圖。 (updated 2027-01-01)
-- [釜山・舊正月當天開放5處](https://koreatravelbible.com/tw/near/busan/busan-open-seollal/) — 釜山在舊正月（2027年2月7日）由業者公告照常開放的5處，已於2027-01-01核對，並列出當天休息的地點。只列名稱、地址與地圖。 (updated 2027-01-01)
+- [韓國春節／農曆新年2027：釜山2月5–13日哪裡開放？](https://koreatravelbible.com/tw/near/busan/busan-open-seollal/) — 2027年中國春節2月5–13日放假9天，韓國連休只到2月9日。釜山在2月7日舊正月當天有5處照常開放（已核實2027-01-01），沒有地點公告當天休館；附2月10日恢復平日後的購物退稅與出行提示。 (updated 2027-01-01)
 - [海雲臺區4處·營業時間與價格｜免費](https://koreatravelbible.com/tw/near/busan/haeundae-suyeong/) — 釜山・海雲臺區的4處：海雲臺 Blue Line Park、廣安里、海雲臺傳統市場等，全部於2027-01-01對照業者公開資訊查證。營業時間、價格、一人用餐2處、雨天1處全部免費。 (updated 2027-01-01)
 - [南浦洞3處·營業時間與價格｜免費](https://koreatravelbible.com/tw/near/busan/nampo-jung/) — 釜山・南浦洞的3處：札嘎其市場、國際市場、BIFF廣場等，全部於2027-01-01對照業者公開資訊查證。營業時間、價格、一人用餐3處全部免費。 (updated 2027-01-01)
 - [釜山夜間可去景點9選](https://koreatravelbible.com/tw/near/busan/night/) — 釜山夜間9處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格全部免費。 (updated 2027-01-01)
@@ -452,7 +453,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [濟州・濟州市在地美食4選（已查證）](https://koreatravelbible.com/tw/near/jeju/jeju-city/food/) — 濟州・濟州市在地美食4處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格與小撇步全部免費。 (updated 2027-01-01)
 - [濟州・聖誕節當天開放6處](https://koreatravelbible.com/tw/near/jeju/jeju-open-christmas/) — 濟州在聖誕節（2026年12月25日）由業者公告照常開放的6處，已於2027-01-01核對，並列出當天休息的地點。只列名稱、地址與地圖。 (updated 2027-01-01)
 - [濟州・元旦當天開放5處](https://koreatravelbible.com/tw/near/jeju/jeju-open-new-years-day/) — 濟州在元旦（2027年1月1日）由業者公告照常開放的5處，已於2027-01-01核對，並列出當天休息的地點。只列名稱、地址與地圖。 (updated 2027-01-01)
-- [濟州・舊正月當天開放5處](https://koreatravelbible.com/tw/near/jeju/jeju-open-seollal/) — 濟州在舊正月（2027年2月7日）由業者公告照常開放的5處，已於2027-01-01核對，並列出當天休息的地點。只列名稱、地址與地圖。 (updated 2027-01-01)
+- [韓國春節／農曆新年2027：濟州2月5–13日哪裡開放？](https://koreatravelbible.com/tw/near/jeju/jeju-open-seollal/) — 2027年中國春節2月5–13日放假9天，韓國連休只到2月9日。濟州在2月7日舊正月當天有5處照常開放（已核實2027-01-01），沒有地點公告當天休館；附2月10日恢復平日後的購物退稅與出行提示。 (updated 2027-01-01)
 - [濟州夜間可去景點3選](https://koreatravelbible.com/tw/near/jeju/night/) — 濟州夜間3處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格全部免費。 (updated 2027-01-01)
 - [濟州一早開門4處・9點前](https://koreatravelbible.com/tw/near/jeju/open-early/) — 濟州早上9點前就開的餐飲4處於2027-01-01查證。開門時間、地址與地圖連結，全部免費。 (updated 2027-01-01)
 - [濟州雨天景點7選](https://koreatravelbible.com/tw/near/jeju/rainy-day/) — 濟州雨天7處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格全部免費。 (updated 2027-01-01)
@@ -488,7 +489,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [首爾・聖水在地美食3選（已查證）](https://koreatravelbible.com/tw/near/seoul/seongsu/food/) — 首爾・聖水在地美食3處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格與小撇步全部免費。 (updated 2027-01-01)
 - [首爾・聖誕節當天開放20處](https://koreatravelbible.com/tw/near/seoul/seoul-open-christmas/) — 首爾在聖誕節（2026年12月25日）由業者公告照常開放的20處，已於2027-01-01核對，並列出當天休息的地點。只列名稱、地址與地圖。 (updated 2027-01-01)
 - [首爾・元旦當天開放14處](https://koreatravelbible.com/tw/near/seoul/seoul-open-new-years-day/) — 首爾在元旦（2027年1月1日）由業者公告照常開放的14處，已於2027-01-01核對，並列出當天休息的地點。只列名稱、地址與地圖。 (updated 2027-01-01)
-- [首爾・舊正月當天開放9處](https://koreatravelbible.com/tw/near/seoul/seoul-open-seollal/) — 首爾在舊正月（2027年2月7日）由業者公告照常開放的9處，已於2027-01-01核對，並列出當天休息的地點。只列名稱、地址與地圖。 (updated 2027-01-01)
+- [韓國春節／農曆新年2027：首爾2月5–13日哪裡開放？](https://koreatravelbible.com/tw/near/seoul/seoul-open-seollal/) — 2027年中國春節2月5–13日放假9天，韓國連休只到2月9日。首爾在2月7日舊正月當天有9處照常開放（已核實2027-01-01），並列出7處休館地點；附2月10日恢復平日後的宮殿休館與退稅提示。 (updated 2027-01-01)
 - [首爾一個人吃飯21處・最低消費](https://koreatravelbible.com/tw/near/seoul/solo-dining/) — 首爾一個人也能點餐的21處於2027-01-01查證。最低消費、營業時間與地圖連結，全部免費。 (updated 2027-01-01)
 - [汝矣島7處·營業時間與價格｜免費](https://koreatravelbible.com/tw/near/seoul/yeouido/) — 首爾・汝矣島的7處：The Hyundai Seoul、IFC Mall、汝矣島細江生態公園等，全部於2027-01-01對照業者公開資訊查證。營業時間、價格、一人用餐3處、雨天3處全部免費。 (updated 2027-01-01)
 - [首爾・汝矣島宮殿・景觀3選（已查證）](https://koreatravelbible.com/tw/near/seoul/yeouido/culture/) — 首爾・汝矣島宮殿・景觀・文化3處於2027-01-01查證。只列名稱、地址與地圖連結；營業時間、價格與小撇步全部免費。 (updated 2027-01-01)
@@ -571,7 +572,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 
 - [釜山・圣诞节当天开放5个](https://cn.koreatravelbible.com/near/busan/busan-open-christmas/) — 釜山在圣诞节（2026年12月25日）由运营方公告照常开放的5个地点，已于2027-01-01核实，并列出当天闭馆的地方。只列名称、地址和地图。 (updated 2027-01-01)
 - [釜山・元旦当天开放5个](https://cn.koreatravelbible.com/near/busan/busan-open-new-years-day/) — 釜山在元旦（2027年1月1日）由运营方公告照常开放的5个地点，已于2027-01-01核实，并列出当天闭馆的地方。只列名称、地址和地图。 (updated 2027-01-01)
-- [釜山・旧正月当天开放5个](https://cn.koreatravelbible.com/near/busan/busan-open-seollal/) — 釜山在旧正月（2027年2月7日）由运营方公告照常开放的5个地点，已于2027-01-01核实，并列出当天闭馆的地方。只列名称、地址和地图。 (updated 2027-01-01)
+- [韩国春节2027：2月5–13日釜山哪里开门？](https://cn.koreatravelbible.com/near/busan/busan-open-seollal/) — 2027年中国春节2月5–13日放假9天，韩国连休只到2月9日。釜山在2月7日旧正月当天有5处照常开放（已核实2027-01-01），没有地点公告当天闭馆；附2月10日恢复平日后的购物退税与出行提示。 (updated 2027-01-01)
 - [海云台区4处·营业时间与价格｜免费](https://cn.koreatravelbible.com/near/busan/haeundae-suyeong/) — 釜山・海云台区的4处：海云台 Blue Line Park、广安里、海云台传统市场等，全部于2027-01-01对照运营方公开信息核实。营业时间、价格、一个人吃饭2处、雨天1处全部免费。 (updated 2027-01-01)
 - [南浦洞3处·营业时间与价格｜免费](https://cn.koreatravelbible.com/near/busan/nampo-jung/) — 釜山・南浦洞的3处：札嘎其市场、国际市场、BIFF广场等，全部于2027-01-01对照运营方公开信息核实。营业时间、价格、一个人吃饭3处全部免费。 (updated 2027-01-01)
 - [釜山夜间可去地点9个](https://cn.koreatravelbible.com/near/busan/night/) — 釜山夜间9个地点均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。 (updated 2027-01-01)
@@ -590,7 +591,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [济州・济州市本地美食4个（已核实）](https://cn.koreatravelbible.com/near/jeju/jeju-city/food/) — 济州・济州市本地美食4个均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。 (updated 2027-01-01)
 - [济州・圣诞节当天开放6个](https://cn.koreatravelbible.com/near/jeju/jeju-open-christmas/) — 济州在圣诞节（2026年12月25日）由运营方公告照常开放的6个地点，已于2027-01-01核实，并列出当天闭馆的地方。只列名称、地址和地图。 (updated 2027-01-01)
 - [济州・元旦当天开放5个](https://cn.koreatravelbible.com/near/jeju/jeju-open-new-years-day/) — 济州在元旦（2027年1月1日）由运营方公告照常开放的5个地点，已于2027-01-01核实，并列出当天闭馆的地方。只列名称、地址和地图。 (updated 2027-01-01)
-- [济州・旧正月当天开放5个](https://cn.koreatravelbible.com/near/jeju/jeju-open-seollal/) — 济州在旧正月（2027年2月7日）由运营方公告照常开放的5个地点，已于2027-01-01核实，并列出当天闭馆的地方。只列名称、地址和地图。 (updated 2027-01-01)
+- [韩国春节2027：2月5–13日济州哪里开门？](https://cn.koreatravelbible.com/near/jeju/jeju-open-seollal/) — 2027年中国春节2月5–13日放假9天，韩国连休只到2月9日。济州在2月7日旧正月当天有5处照常开放（已核实2027-01-01），没有地点公告当天闭馆；附2月10日恢复平日后的购物退税与出行提示。 (updated 2027-01-01)
 - [济州夜间可去地点3个](https://cn.koreatravelbible.com/near/jeju/night/) — 济州夜间3个地点均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。 (updated 2027-01-01)
 - [济州一早开门4个・9点前](https://cn.koreatravelbible.com/near/jeju/open-early/) — 济州早上9点前就开的餐饮4个均于2027-01-01核实。开门时间、地址和地图链接，全部免费。 (updated 2027-01-01)
 - [济州雨天去处7个](https://cn.koreatravelbible.com/near/jeju/rainy-day/) — 济州雨天7个去处均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格全部免费。 (updated 2027-01-01)
@@ -626,7 +627,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [首尔・圣水本地美食3个（已核实）](https://cn.koreatravelbible.com/near/seoul/seongsu/food/) — 首尔・圣水本地美食3个均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。 (updated 2027-01-01)
 - [首尔・圣诞节当天开放20个](https://cn.koreatravelbible.com/near/seoul/seoul-open-christmas/) — 首尔在圣诞节（2026年12月25日）由运营方公告照常开放的20个地点，已于2027-01-01核实，并列出当天闭馆的地方。只列名称、地址和地图。 (updated 2027-01-01)
 - [首尔・元旦当天开放14个](https://cn.koreatravelbible.com/near/seoul/seoul-open-new-years-day/) — 首尔在元旦（2027年1月1日）由运营方公告照常开放的14个地点，已于2027-01-01核实，并列出当天闭馆的地方。只列名称、地址和地图。 (updated 2027-01-01)
-- [首尔・旧正月当天开放9个](https://cn.koreatravelbible.com/near/seoul/seoul-open-seollal/) — 首尔在旧正月（2027年2月7日）由运营方公告照常开放的9个地点，已于2027-01-01核实，并列出当天闭馆的地方。只列名称、地址和地图。 (updated 2027-01-01)
+- [韩国春节2027：2月5–13日首尔哪里开门？](https://cn.koreatravelbible.com/near/seoul/seoul-open-seollal/) — 2027年中国春节2月5–13日放假9天，韩国连休只到2月9日。首尔在2月7日旧正月当天有9处照常开放（已核实2027-01-01），并列出7处闭馆地点；附2月10日恢复平日后的宫殿休馆与退税提示。 (updated 2027-01-01)
 - [首尔一个人吃饭21个・最低消费](https://cn.koreatravelbible.com/near/seoul/solo-dining/) — 首尔一个人也能点餐的21个均于2027-01-01核实。最低消费、营业时间和地图链接，全部免费。 (updated 2027-01-01)
 - [汝矣岛7处·营业时间与价格｜免费](https://cn.koreatravelbible.com/near/seoul/yeouido/) — 首尔・汝矣岛的7处：The Hyundai Seoul、IFC Mall、汝矣岛细江生态公园等，全部于2027-01-01对照运营方公开信息核实。营业时间、价格、一个人吃饭3处、雨天3处全部免费。 (updated 2027-01-01)
 - [首尔・汝矣岛宫殿・景观3个（已核实）](https://cn.koreatravelbible.com/near/seoul/yeouido/culture/) — 首尔・汝矣岛宫殿・景观・文化3个均于2027-01-01核实。只列名称、地址和Naver地图链接；营业时间、价格与攻略全部免费。 (updated 2027-01-01)
@@ -673,7 +674,7 @@ Publisher's own guides, one per language — English and 繁體中文 on Blogger
 - [韓国人が選んだ場所：109か所中72か所が100×100投票に選出](https://koreatravelbible.com/picks/koreans-100x100/ja/) — ソウル・釜山・済州で毎日確認する109か所のうち72か所が、2026年の韓国100×100国民投票に選ばれました。今日の定休日と一人での利用可否も確認できます。すべて無料、登録不要。 (updated 2026-12-18)
 - [韓國人票選：109個地點中72個入選100×100投票](https://koreatravelbible.com/picks/koreans-100x100/tw/) — 首爾、釜山、濟州109個每日核查地點中，72個入選2026年韓國100×100公眾投票。查看今日是否休息、一人用餐是否方便，全部免費，無需註冊。 (updated 2026-12-18)
 - [Live companion link: what changed on your route today](https://koreatravelbible.com/route/) — A free link that carries only place numbers. Open it any day and see which stops on the route are closed or changed, with the time of the check. (updated 2026-12-31)
-- [Seoul shows Jan 2027: Hamilton, Phantom, K-pop — Korea Now](https://koreatravelbible.com/shows/) — Checked 31 Dec 2026: Hamilton from Jan 21 at Sejong Center, Phantom's ₩15,000 caption glasses, six K-pop concerts. Official links, free. (updated 2026-12-31)
+- [Seoul shows Jan 2027: Hamilton, Phantom, K-pop — Korea Now](https://koreatravelbible.com/shows/) — Checked 1 Jan 2027: Hamilton from Jan 21 at Sejong Center, Phantom's ₩15,000 caption glasses, six K-pop concerts. Official links, free. (updated 2026-12-31)
 - [Is Deoksugung Palace & Jeongdong-gil open today?](https://koreatravelbible.com/spot/deoksugung-palace-jeongdong-gil/) — Yes — Deoksugung Palace & Jeongdong-gil was open on Friday 1 January 2027. Hours, closing days and price, checked 2027-01-01 KST — with the official source. (updated 2027-01-01)
 - [Is Gamcheon Culture Village open today?](https://koreatravelbible.com/spot/gamcheon-culture-village/) — Yes — Gamcheon Culture Village was open on Friday 1 January 2027. Hours, closing days and price, checked 2027-01-01 KST — with the official source. (updated 2027-01-01)
 - [Is Gyeongbokgung Palace open today?](https://koreatravelbible.com/spot/gyeongbokgung-palace/) — Yes — Gyeongbokgung Palace was open on Friday 1 January 2027. Hours, closing days and price, checked 2027-01-01 KST — with the official source. (updated 2027-01-01)

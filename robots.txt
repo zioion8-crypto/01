@@ -4,6 +4,14 @@
 # One URL, one page: ?lang=, ?course=, ?utm_… and ?discount_code= only change how a
 # page is shown. Every page carries <link rel="canonical"> to the same URL without
 # the query, so crawlers are asked to fetch that canonical URL only (2026-12-08).
+# 2027-01-01 (index audit, CSA 254): the tools also build share/preview URLs with
+# ?spot=, ?cat=, ?flag=, ?name=, ?tab=, ?mode=, ?days=, ?saved= and ?area= (order-card,
+# nearby filters, day-route, airport-transfer). Search Console listed 237 of them as
+# "alternate page with proper canonical tag" — never indexed, but crawled — so the
+# query strings are disallowed here and the canonical URL is the only one fetched.
+# ?v= is the cache-buster on the data files the app reads (/hub/data/*.json?v=…);
+# it is scoped to /hub/data/ on purpose, because the site's own CSS and JS also
+# carry ?v= and Googlebot needs those to render the pages.
 # The /near/ pages in the two long-tail sitemaps (49 pages — 35 areas, 5
 # closing-day and 9 public-holiday — in five languages, plus the /near/ index in
 # each) are plain static URLs and carry no query at all. Every page on the site is
@@ -20,6 +28,16 @@ Disallow: /*?lang=
 Disallow: /*?course=
 Disallow: /*?utm_
 Disallow: /*?discount_code=
+Disallow: /*?spot=
+Disallow: /*?cat=
+Disallow: /*?flag=
+Disallow: /*?name=
+Disallow: /*?tab=
+Disallow: /*?mode=
+Disallow: /*?days=
+Disallow: /*?saved=
+Disallow: /*?area=
+Disallow: /hub/data/*?v=
 
 # AI assistants and search crawlers are welcome to read and cite the pages.
 # One group, so every agent below reads exactly the same rules as " * " and nothing
@@ -59,6 +77,16 @@ Disallow: /*?lang=
 Disallow: /*?course=
 Disallow: /*?utm_
 Disallow: /*?discount_code=
+Disallow: /*?spot=
+Disallow: /*?cat=
+Disallow: /*?flag=
+Disallow: /*?name=
+Disallow: /*?tab=
+Disallow: /*?mode=
+Disallow: /*?days=
+Disallow: /*?saved=
+Disallow: /*?area=
+Disallow: /hub/data/*?v=
 
 Sitemap: https://koreatravelbible.com/sitemap.xml
 Sitemap: https://koreatravelbible.com/sitemap-pseo.xml
