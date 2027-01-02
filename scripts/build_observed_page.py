@@ -23,12 +23,33 @@ def fmt_day(iso):
     return d.strftime("%-d %B %Y")
 
 
+def search_title(doc):
+    """<title> text: 842 Part 2 copy, inside seo_check's 60-character limit."""
+    m = doc["meta"]; date = m["date"]; hol = (m.get("holiday") or {}).get("name")
+    short_day = datetime.fromisoformat(date).strftime("%-d %b %Y")
+    return (f"{hol} {date[:4]}: {m['total']} Places | Korea Travel Bible" if hol
+            else f"{m['total']} places checked on {short_day} | Korea Travel Bible")
+
+
+def search_desc(doc):
+    """<meta name="description">: 842 Part 2 copy, inside seo_check's 160-character limit."""
+    m = doc["meta"]; rows = doc["rows"]; date = m["date"]
+    hol = (m.get("holiday") or {}).get("name")
+    short_day = datetime.fromisoformat(date).strftime("%-d %b %Y")
+    cities = [c for c in CITIES if any(r["city"] == c for r in rows)]
+    joined = (", ".join(cities[:-1]) + ", and " + cities[-1]) if len(cities) > 1 \
+        else (cities[0] if cities else "Korea")
+    return (f"We checked {m['total']} places across {joined} on {short_day} and compared "
+            f"official {'holiday ' if hol else ''}rules against what was visible online that day.")
+
+
 def build(doc, lang="en"):
     m = doc["meta"]; rows = doc["rows"]; cov = m["coverage"]
     date = m["date"]; day = fmt_day(date)
     hol = (m.get("holiday") or {}).get("name")
     title_q = (f"What was open in Seoul on {hol} {date[:4]}? We checked {m['total']} places"
                if hol else f"What was open in Korea on {day}? We checked {m['total']} places")
+    seo_title = search_title(doc); desc = search_desc(doc)
     url = f"https://koreatravelbible.com/observed/{date}/"
     first = (f"On {day} we checked {m['total']} places (105 daily + 4 weekly): "
              f"{cov['open']} open, {cov['closed']} closed, {cov['notice']} with a notice, "
@@ -101,12 +122,12 @@ def build(doc, lang="en"):
         ]}, ensure_ascii=False)
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title_q)}｜Korea Travel Bible</title>
-<meta name="description" content="{E(first[:155])}">
+<title>{E(seo_title)}</title>
+<meta name="description" content="{E(desc)}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article"><meta property="og:title" content="{E(title_q)}">
-<meta property="og:description" content="{E(first[:155])}"><meta property="og:url" content="{url}">
+<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:site_name" content="Korea Travel Bible">
 <meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-en-1200x630.png">
 <script type="application/ld+json">{ld}</script>
@@ -170,6 +191,11 @@ def main():
     doc = json.loads(data_path.read_text(encoding="utf-8"))
     if doc["meta"]["date"] != a.date:
         print("date mismatch; not publishing", file=sys.stderr)
+        return 2
+    seo_title = search_title(doc); desc = search_desc(doc)
+    if len(seo_title) > 60 or len(desc) > 160:
+        print(f"seo limit: title {len(seo_title)} (max 60), description {len(desc)} "
+              "(max 160); not publishing", file=sys.stderr)
         return 2
     out_dir = Path(a.out) if a.out else ROOT / "observed" / a.date
     out_dir.mkdir(parents=True, exist_ok=True)
