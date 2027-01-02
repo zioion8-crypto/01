@@ -70,7 +70,10 @@ def build(doc, lang="en"):
             if chk.get("reason"):
                 chk_txt += f" ({chk['reason']})"
             diff = r["difference"] or "—"
-            mark = " <b>Differed</b>" if r["difference"] and "Not observed" not in r["difference"] else ""
+            mark = ""
+            if r["difference"] and "Not observed" not in r["difference"]:
+                diff = diff.rstrip(".")
+                mark = " <b>Differed</b>"
             trs.append(
                 f'<tr id="spot-{r["no"]}"><th scope="row">'
                 f'<a href="/open-today/#spot-{r["no"]}">{E(r["name"]["en"] or "")}</a> '
