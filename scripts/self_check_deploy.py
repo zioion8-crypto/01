@@ -365,6 +365,26 @@ _rn = [f"{ua}:{p}" for ua in ("*", "Googlebot", "Bingbot", "GPTBot") for p in _r
        if _rob_ok(ua, p, _rg)]
 check("robots blocks ?spot=/?cat=/?flag=/?tab=/?mode=/?days=/?saved=/?area=/?v=", not _rn,
       ",".join(_rn[:5]))
+# ── 2027-01-02: /s/ short-link client wiring (798 stage 2 follow-up) ───────
+# The long share link is the default; only the explicit "Short link" chip / panel
+# button posts to /s/api/create, via assets/ktb-shortlink.js. A regression that
+# drops the helper, the hooks, or the long-share path is caught here.
+_sl_helper = ROOT / "assets/ktb-shortlink.js"
+_sl_share = (ROOT / "assets/ktb-share.js").read_text(encoding="utf-8")
+_sl_route = (ROOT / "assets/ktb-route-share.js").read_text(encoding="utf-8")
+check("shortlink client: helper + share/route hooks present",
+      _sl_helper.exists()
+      and "/s/api/create" in _sl_helper.read_text(encoding="utf-8")
+      and "ktb-shortlink.js" in _sl_share and "data-ktb-short" in _sl_share
+      and "ktb-shortlink.js" in _sl_route and "rs-short" in _sl_route)
+_sl_share_nc = re.sub(r"/\*.*?\*/", "", _sl_share, flags=re.S)
+_sl_route_nc = re.sub(r"/\*.*?\*/", "", _sl_route, flags=re.S)
+check("shortlink client: API only via explicit short option, long share intact",
+      _sl_share_nc.count("/s/api/create") == 0 and _sl_route_nc.count("/s/api/create") == 0
+      and "navigator.share({ title: title, text: text, url: url })" in _sl_share
+      and "function doShare(p)" in _sl_route
+      and "'#r=1.' + b64uEnc(p)" in _sl_route)
+
 if "--live" in sys.argv:
     for url in ["https://koreatravelbible.com/open-today/",
                 "https://cn.koreatravelbible.com/open-today/",

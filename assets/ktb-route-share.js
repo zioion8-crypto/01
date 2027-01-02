@@ -37,11 +37,11 @@
 
   /* 798 stage 2 copy: fork editor + route card. */
   var FL = {
-    en: { fork:'Edit & resend', forkShare:'Share my version', forkNote:'Your edit makes a new link. The original stays as sent.', remove:'Remove', up:'Up', down:'Down', addSaved:'Add from my saved places', card45:'Route card 4:5', card916:'Route card 9:16', badge:'Korea Travel Bible', head:'{d}-day Korea route · {n} places', trust:'109 places checked daily (105) + weekly (4). Free, no sign-up.', more:'+{n} more places', checked:'Checked {date} KST' },
-    ja: { fork:'直して送り直す', forkShare:'私の版を共有', forkNote:'編集すると新しいリンクになります。元のリンクはそのままです。', remove:'外す', up:'上へ', down:'下へ', addSaved:'保存した場所から追加', card45:'ルートカード 4:5', card916:'ルートカード 9:16', badge:'Korea Travel Bible', head:'韓国{d}日間ルート · {n}か所', trust:'109か所を毎日105・毎週4確認。無料・登録不要。', more:'ほか{n}か所', checked:'{date} KST 確認' },
-    tw: { fork:'改一改再傳', forkShare:'分享我的版本', forkNote:'修改後會產生新連結，原連結不變。', remove:'移除', up:'上移', down:'下移', addSaved:'從我儲存的地點加入', card45:'路線卡 4:5', card916:'路線卡 9:16', badge:'Korea Travel Bible', head:'韓國{d}天路線 · {n}處', trust:'109處每日核對105・每週4。免費免註冊。', more:'還有{n}處', checked:'{date} KST 核對' },
-    cn: { fork:'改一改再发', forkShare:'分享我的版本', forkNote:'修改后会生成新链接，原链接不变。', remove:'移除', up:'上移', down:'下移', addSaved:'从我保存的地点加入', card45:'路线卡 4:5', card916:'路线卡 9:16', badge:'首尔攻略 · Korea Travel Bible', head:'韩国{d}天路线 · {n}处', trust:'109处每日核对105·每周4。免费免注册。', more:'还有{n}处', checked:'{date} KST 核对' },
-    es: { fork:'Editar y reenviar', forkShare:'Compartir mi versión', forkNote:'Tu edición crea un enlace nuevo. El original queda como se envió.', remove:'Quitar', up:'Subir', down:'Bajar', addSaved:'Añadir de mis guardados', card45:'Tarjeta 4:5', card916:'Tarjeta 9:16', badge:'Korea Travel Bible', head:'Ruta de {d} días · {n} lugares', trust:'109 lugares: 105 revisados a diario y 4 cada semana. Gratis, sin registro.', more:'+{n} lugares más', checked:'Revisado {date} KST' }
+    en: { fork:'Edit & resend', forkShare:'Share my version', forkNote:'Your edit makes a new link. The original stays as sent.', remove:'Remove', up:'Up', down:'Down', addSaved:'Add from my saved places', card45:'Route card 4:5', card916:'Route card 9:16', badge:'Korea Travel Bible', head:'{d}-day Korea route · {n} places', trust:'109 places checked daily (105) + weekly (4). Free, no sign-up.', more:'+{n} more places', checked:'Checked {date} KST', short:'Short link', shortNote:'A short link keeps only the route info on our server for up to 180 days. No personal info, no account.', shortCopied:'Short link copied · saved up to 180 days (route only, no personal info)', shortFallback:'Short link unavailable — copied the full route link instead' },
+    ja: { fork:'直して送り直す', forkShare:'私の版を共有', forkNote:'編集すると新しいリンクになります。元のリンクはそのままです。', remove:'外す', up:'上へ', down:'下へ', addSaved:'保存した場所から追加', card45:'ルートカード 4:5', card916:'ルートカード 9:16', badge:'Korea Travel Bible', head:'韓国{d}日間ルート · {n}か所', trust:'109か所を毎日105・毎週4確認。無料・登録不要。', more:'ほか{n}か所', checked:'{date} KST 確認', short:'短いリンク', shortNote:'短いリンクはルート情報のみサーバーに最大180日保存します。個人情報・アカウントはありません。', shortCopied:'短いリンクをコピーしました · 最大180日保存（ルート情報のみ・個人情報なし）', shortFallback:'短いリンクを利用できません — 通常のルートリンクをコピーしました' },
+    tw: { fork:'改一改再傳', forkShare:'分享我的版本', forkNote:'修改後會產生新連結，原連結不變。', remove:'移除', up:'上移', down:'下移', addSaved:'從我儲存的地點加入', card45:'路線卡 4:5', card916:'路線卡 9:16', badge:'Korea Travel Bible', head:'韓國{d}天路線 · {n}處', trust:'109處每日核對105・每週4。免費免註冊。', more:'還有{n}處', checked:'{date} KST 核對', short:'短連結', shortNote:'短連結只會把路線資料保存在伺服器最多180天，不含個人資訊，也免帳號。', shortCopied:'已複製短連結 · 最多保存180天（僅路線資料，無個人資訊）', shortFallback:'短連結暫時無法使用 — 已改為複製完整路線連結' },
+    cn: { fork:'改一改再发', forkShare:'分享我的版本', forkNote:'修改后会生成新链接，原链接不变。', remove:'移除', up:'上移', down:'下移', addSaved:'从我保存的地点加入', card45:'路线卡 4:5', card916:'路线卡 9:16', badge:'首尔攻略 · Korea Travel Bible', head:'韩国{d}天路线 · {n}处', trust:'109处每日核对105·每周4。免费免注册。', more:'还有{n}处', checked:'{date} KST 核对', short:'短链接', shortNote:'短链接只把路线信息保存在服务器最多180天，不含个人信息，也无需账号。', shortCopied:'已复制短链接 · 最多保存180天（仅路线信息，无个人信息）', shortFallback:'短链接暂时不可用 — 已改为复制完整路线链接' },
+    es: { fork:'Editar y reenviar', forkShare:'Compartir mi versión', forkNote:'Tu edición crea un enlace nuevo. El original queda como se envió.', remove:'Quitar', up:'Subir', down:'Bajar', addSaved:'Añadir de mis guardados', card45:'Tarjeta 4:5', card916:'Tarjeta 9:16', badge:'Korea Travel Bible', head:'Ruta de {d} días · {n} lugares', trust:'109 lugares: 105 revisados a diario y 4 cada semana. Gratis, sin registro.', more:'+{n} lugares más', checked:'Revisado {date} KST', short:'Enlace corto', shortNote:'El enlace corto guarda solo los datos de la ruta en el servidor hasta 180 días. Sin datos personales ni cuenta.', shortCopied:'Enlace corto copiado · se guarda hasta 180 días (solo la ruta, sin datos personales)', shortFallback:'Enlace corto no disponible: se copió el enlace completo de la ruta' }
   };
   function ft(k, o) { var v = (FL[lang] && FL[lang][k]) || FL.en[k] || k; if (o) for (var i in o) v = v.replace('{' + i + '}', o[i]); return v; }
   var SPOTS = {}, CHECKED = '';
@@ -116,6 +116,46 @@
     else if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { ok('clipboard'); alert(t('copied')); });
     else { prompt(t('share'), url); ok('manual'); }
   }
+  /* 2027-01-02: /s/ short link option (instruction 798 stage 2 follow-up).
+     Only a tap on .rs-short calls /s/api/create; the long route link above
+     (shareLink / doShare / route cards) is untouched. Main host only — the cn
+     host cannot reach the Worker (no CORS headers on /s/api/create). */
+  var shortQ = null;
+  function withShortLink(cb) {
+    if (window.ktbShortLink) { cb(window.ktbShortLink); return; }
+    if (!shortQ) {
+      shortQ = [];
+      var s = document.createElement('script');
+      s.src = '/assets/ktb-shortlink.js?v=20270102b';
+      s.async = true;
+      s.onload = function () { var q = shortQ; shortQ = null; (q || []).forEach(function (f) { try { f(window.ktbShortLink || null); } catch (e) {} }); };
+      s.onerror = function () { var q = shortQ; shortQ = null; (q || []).forEach(function (f) { try { f(null); } catch (e) {} }); };
+      document.head.appendChild(s);
+    }
+    if (shortQ) shortQ.push(cb); else cb(window.ktbShortLink || null);
+  }
+  function shortEligible() { return location.hostname === 'koreatravelbible.com' && lang !== 'cn'; }
+  function shortPayloadFor(p) {
+    if (!shortEligible()) return null;
+    var hash = '#r=1.' + b64uEnc(p);
+    if (!/^#r=1\.[A-Za-z0-9_-]{1,1800}$/.test(hash)) return null;
+    var stops = 0; p.d.forEach(function (d) { stops += d.length; });
+    return { type: 'day-route', targetPath: lp + '/tools/day-route/', host: 'main', hash: hash, lang: lang, spotsCount: Math.min(84, stops), query: {} };
+  }
+  function copyRaw(text, cb) {
+    function legacy() {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;top:-1000px;left:0;opacity:0';
+        document.body.appendChild(ta); ta.select();
+        var ok = document.execCommand('copy'); ta.remove(); cb(!!ok);
+      } catch (e) { cb(false); }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { cb(true); }, legacy);
+    } else legacy();
+  }
   function loadArr(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a:[];}catch(e){return[];}}
   function recordBuy(code){if(!BUYL[code])return;var a=loadArr(BUY).filter(function(x){return x&&x[0]!==code;});var old=loadArr(BUY).filter(function(x){return x&&x[0]===code;})[0];a.push([code,old&&old[1]===2?2:1]);try{localStorage.setItem(BUY,JSON.stringify(a.slice(-12)));}catch(e){}}
   function apply(p, mode) {
@@ -144,7 +184,9 @@
     '#ktbRouteShare .rs-chip{display:flex;align-items:center;gap:6px;margin:6px 0;font-size:15px}' +
     '#ktbRouteShare .rs-chip span{flex:1}' +
     '#ktbRouteShare .rs-chip button{margin:0;padding:6px 10px;font-size:13px}' +
-    '#ktbRouteShare select{max-width:100%;padding:10px;border-radius:10px;margin:6px 0}';
+    '#ktbRouteShare select{max-width:100%;padding:10px;border-radius:10px;margin:6px 0}' +
+    '#ktbRouteShare .rs-shortrow{margin:4px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px}' +
+    '#ktbRouteShare .rs-snote{margin:0;font-size:12px;line-height:1.45;color:#8a5a36;flex:1 1 220px}';
   function mount(html) {
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     var box = document.createElement('section'); box.id = 'ktbRouteShare'; box.innerHTML = html;
@@ -168,6 +210,7 @@
       '<button type="button" class="rs-sub rs-fork">' + esc(ft('fork')) + '</button>' +
       '<button type="button" class="rs-sub rs-card45">' + esc(ft('card45')) + '</button>' +
       '<button type="button" class="rs-sub rs-card916">' + esc(ft('card916')) + '</button></div>' +
+      (shortEligible() ? '<div class="rs-shortrow"><button type="button" class="rs-sub rs-short">' + esc(ft('short')) + '</button><p class="rs-snote">' + esc(ft('shortNote')) + '</p></div>' : '') +
       '<div class="rs-editor" hidden></div>' +
       '<div class="rs-msg" role="status"></div><small>' + esc(t('src', { src: p.src })) + '</small>');
     box.querySelectorAll('[data-kit]').forEach(function (a) {
@@ -176,6 +219,42 @@
     box.querySelector('.rs-share').addEventListener('click', function () { doShare(p); });
     box.querySelector('.rs-share-day').addEventListener('click', function () { doShare({ d: [p.d[0]], k: p.k, b: p.b, u: p.u, t: p.t, src: p.src }); });
     box.querySelector('.rs-share-spot').addEventListener('click', function () { doShare({ d: [[p.d[0][0]]], k: [], b: [], u: [], t: p.t, src: p.src }); });
+    var shortBtn = box.querySelector('.rs-short');
+    if (shortBtn) {
+      shortBtn.setAttribute('title', ft('shortNote'));
+      shortBtn.addEventListener('click', function () {
+        var longUrl = shareLink(p);
+        var stops = p.d.reduce(function (a, d) { return a + d.length; }, 0);
+        var msgEl = box.querySelector('.rs-msg');
+        function say(m) { if (msgEl) msgEl.textContent = m; }
+        function fb() {
+          copyRaw(longUrl, function (ok) { if (!ok) { try { prompt(ft('short'), longUrl); } catch (e) {} } });
+          say(ft('shortFallback'));
+          track('share_complete', { placement: 'day_route', method: 'shortlink_fallback', lang: lang, page_path: path, stops: stops });
+          track('route_share', { method: 'shortlink_fallback', days: p.d.length, stops: stops, lang: lang, src: p.src || '' });
+        }
+        track('share_click', { placement: 'day_route', method: 'shortlink', lang: lang, page_path: path, stops: stops });
+        var payload = shortPayloadFor(p);
+        if (!payload) { fb(); return; }
+        shortBtn.disabled = true;
+        withShortLink(function (SL) {
+          if (!SL) { shortBtn.disabled = false; fb(); return; }
+          SL.create(payload).then(function (res) {
+            shortBtn.disabled = false;
+            SL.copyText(res.shortUrl).then(function (ok) {
+              if (!ok) { try { prompt(ft('short'), res.shortUrl); } catch (e) {} }
+            });
+            say(ft('shortCopied'));
+            track('share_complete', { placement: 'day_route', method: 'shortlink', lang: lang, page_path: path, stops: stops });
+            track('route_share', { method: 'shortlink', days: p.d.length, stops: stops, lang: lang, src: p.src || '' });
+          }, function () {
+            shortBtn.disabled = false;
+            fb();
+          });
+        });
+      });
+      withShortLink(function () {});
+    }
 
     box.querySelector('.rs-card45').addEventListener('click', function () { routeCard(p, '4:5'); });
     box.querySelector('.rs-card916').addEventListener('click', function () { routeCard(p, '9:16'); });

@@ -31,6 +31,16 @@ PUT https://api.cloudflare.com/client/v4/accounts/{account_id}/workers/scripts/k
 라우트·Rate Limiting 규칙은 토큰에 zone 권한이 없어 Cloudflare 대시보드에서 관리한다
 (Workers Routes / Security rules → Rate limiting rules).
 
-## 후속
+## 후속 (2027-01-02 2차 연동 완료)
 - 클라이언트 공유 버튼에서 `/s/api/create` 호출(짧은 링크 선택지) 2차 연동 — 기본 공유는 긴 링크 유지,
   짧은 링크는 사용자 명시 선택 시에만 생성(해시 KV 180일 저장 고지 문구 동반).
+  - `assets/ktb-shortlink.js`: URL→요청 변환(Worker의 PATH_RE/HASH_RE와 동일 규칙)·`POST /s/api/create`·복사.
+  - `assets/ktb-route-share.js`: 동선 패널에 `Short link` 버튼 + 180일 고지 상시 표시(메인 호스트·en/ja/tw/es).
+  - `assets/ktb-share.js`: `near`(같은 줄 칩)·`order-card`·`subway-cost-calc`에 `Short link` 칩 → 180일 고지 시트 확인 후 생성.
+  - 대상 타입: `day-route`·`order-card`·`transit-calc`·`near`만. `/open-today/`는 PATH_RE에는 있지만
+    맞는 OG 타입이 없어 의도적으로 제외.
+  - 실패(오프라인·429·4xx/5xx·타임아웃) 시 즉시 긴 링크 복사로 폴백하고 토스트/패널 문구로 알림(무음 오류 없음).
+    이벤트: `share_click`/`share_complete`(method `shortlink`/`shortlink_fallback`), 동선은 `route_share`도 기록.
+  - **cn 호스트 미제공**: `cn.koreatravelbible.com`은 이 Worker 라우트(`koreatravelbible.com/s/*`) 밖이고
+    `/s/api/create` 응답에 CORS 헤더가 없어(OPTIONS도 405) cn 페이지에서는 호출해도 읽을 수 없다.
+    cn 지원은 Worker에 CORS 헤더/OPTIONS + cn 라우트 추가 배포가 선행돼야 한다.
