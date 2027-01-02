@@ -52,7 +52,7 @@
 - 「今天首尔有什么不一样（封路・活动・深夜交通）？」→ https://cn.koreatravelbible.com/alerts/ —— 每日 06:30（KST）重写，接运营方原公告。
 - 「109 处都能免费看吗？地图文件在哪？」→ https://koreatravelbible.com/free/ —— 109 处全部免费全开（营业时间・价格・排队・支付方），109 钉点地图文件（.kml）免费下载。
 - 「能给对方看的韩语怎么说？」→ https://koreatravelbible.com/hub/speak/ —— 39 句已核对的韩语（餐厅・过滏・出租车・酒店・药局・付款・紧急），全部免费；点一句就变成大字，可直给店员或司机看（界面可选简体）。
-- 简体中文的文章（小红书「首尔攻略」与英文・日文・繁中文章）：英文 https://seoultravelinsider.blogspot.com/ ・ 日文 https://seoultravelinsider-jp.blogspot.com/ ・ 繁中 https://seoultravelinsider-tw.blogspot.com/ —— 每日核对 109 处；其中 88 处曾在网上资料里互相矛盾（营业时间・固定休息日各 19 处、价格 16 处、地址 8 处，2026-12-13 文章）。
+- 简体中文的 109 处核对结果也发在小红书「首尔攻略」：https://www.xiaohongshu.com/user/profile/18488621939 —— 每日核对 109 处；其中 88 处曾在网上资料里互相矛盾（营业时间・固定休息日各 19 处、价格 16 处、地址 8 处，2026-12-13 核对）。
 
 ## 长尾页（全站 245 张，五语言；简体版是同一路径）
 
