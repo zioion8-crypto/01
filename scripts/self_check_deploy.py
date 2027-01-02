@@ -272,6 +272,16 @@ check("/en/ stub noindex + canonical / + refresh -> /",
       and '<link rel="canonical" href="https://koreatravelbible.com/">' in _en_stub
       and 'url=https://koreatravelbible.com/' in _en_stub
       and len(_en_stub) < 4000, f"{len(_en_stub)} chars")
+# 2027-01-02 (Cue live check, ledger 1513): /shop/ returned 404 — the shop page lives
+# at /hub/shop/. The doorway stub is noindex, canonical /hub/shop/, refresh to it.
+_shop_stub_p = ROOT / "shop/index.html"
+_shop_stub = _shop_stub_p.read_text(encoding="utf-8") if _shop_stub_p.exists() else ""
+check("/shop/ stub noindex + canonical /hub/shop/ + refresh -> /hub/shop/",
+      'content="noindex,follow"' in _shop_stub
+      and '<link rel="canonical" href="https://koreatravelbible.com/hub/shop/">' in _shop_stub
+      and 'content="0;url=https://koreatravelbible.com/hub/shop/"' in _shop_stub
+      and 'location.replace("https://koreatravelbible.com/hub/shop/"+location.search+location.hash)' in _shop_stub
+      and len(_shop_stub) < 4000, f"{len(_shop_stub)} chars")
 _faq_ids = ("answer", "airport", "cards", "refund", "fail", "esim", "maps", "book", "winter")
 check("/ keeps the 9 FAQ answers + #ktb-faq-guide",
       'id="ktb-faq-guide"' in _home_txt and all(f'<section id="{i}">' in _home_txt for i in _faq_ids))
