@@ -51,6 +51,7 @@ place the sentence appears, in each language's own wording.
 Usage: python3 scripts/sync_home_feed_dates.py [--dry-run]
 """
 import argparse
+import datetime
 import json
 import pathlib
 import re
@@ -264,9 +265,9 @@ NOTE_RULES = [
     ('ja/index.html', r'(\d+)(か所は毎日、残り)(\d+)(か所の路上アンカーは)'
                       r'(\d{4}年\d{2}月\d{2}日)(が直近の確認)', 'note_ja'),
     ('tw/index.html', r'(\d+)( 處每日、其餘 )(\d+)( 處街邊點位最後查核為 )'
-                      r'(\d{4}年\d{2}月\d{2}日)(。)', 'note_tw'),
+                      r'(\d{4}年\d{2}月\d{2}日)(?:（\d+ ?天前）)?(。)', 'note_tw'),
     ('cn/index.html', r'(\d+)( 处每日、其余 )(\d+)( 处街边点位最后核对于 )'
-                      r'(\d{4}年\d{2}月\d{2}日)(。)', 'note_cn'),
+                      r'(\d{4}年\d{2}月\d{2}日)(?:（\d+ ?天前）)?(。)', 'note_cn'),
     ('es/index.html', r'(\d+)( revisados a diario y los otros )(\d+)( puntos de calle, '
                       r'comprobados por última vez el )(\d{1,2} [a-z]{3} \d{4})(\.)', 'note_es'),
     # /en/ — "105 re-checked daily, the other 4 last checked 13 Dec 2026" (the numbers move with the pass;
@@ -500,6 +501,64 @@ def p2_date_text(lang, iso):
     return f'{m}月{d}日'
 
 
+# ------------------------------------------------------------------ 2027-01-02
+# 지하 1528행 (데이터 해자 정합성): the first-screen "Open now = …" basis line named
+# the 4 street anchors' last-checked date but never how old it was. The date is
+# still rolled from the anchors' own `verified` date and the age (days since) is
+# written beside it in each page's wording. Idempotent: an existing age is
+# replaced. The line lives inside build_home_p2.py's template too, so a future P2
+# rebuild is picked up by the same rule on the next morning.
+BASIS_RULES = [
+    ('index.html', 'en', re.compile(r'(the 4 street anchors were last checked )([0-9]{1,2} [A-Z][a-z]{2} [0-9]{4})(?: \([0-9]+ days? ago\))?(\.)')),
+    ('ja/index.html', 'ja', re.compile(r'(路上アンカー4か所は)(\d{4}年\d{1,2}月\d{1,2}日)(?:（\d+日前）)?(が直近の確認)')),
+    ('tw/index.html', 'tw', re.compile(r'(街邊點位最後查核為 )(\d{4}年\d{1,2}月\d{1,2}日)(?:（\d+ ?天前）)?(。)')),
+    ('cn/index.html', 'cn', re.compile(r'(街边点位最后核对[于为] )(\d{4}年\d{1,2}月\d{1,2}日)(?:（\d+ ?天前）)?(。)')),
+    # es: anchored on "se releen cada mañana y" so the alerts ticker's same phrase is never touched
+    ('es/index.html', 'es', re.compile(r'(se releen cada mañana y los otros 4 puntos de calle se comprobaron por última vez el )([0-9]{1,2} [a-z]{3} [0-9]{4})(?: \(hace [0-9]+ días?\))?(\.)')),
+]
+
+
+def basis_repl(lang, wiso, age):
+    """(date text, age text) in the page's own wording."""
+    y, m, d = (int(x) for x in wiso.split('-'))
+    if lang == 'en':
+        return (f'{d} {MONTH_EN_SHORT[m - 1]} {y}', f'{age} days ago' if age != 1 else '1 day ago')
+    if lang == 'es':
+        return (f'{d} {MONTH_ES_SHORT[m - 1]} {y}', f'hace {age} días' if age != 1 else 'hace 1 día')
+    if lang == 'ja':
+        return (f'{y}年{m:02d}月{d:02d}日', f'{age}日前')
+    return (f'{y}年{m:02d}月{d:02d}日', f'{age} 天前')  # tw / cn
+
+
+def sync_basis_age(iso, dry=False):
+    """Write the anchors' date + days elapsed into the home first-screen basis line."""
+    data = json.loads((REPO / 'hub' / 'data' / 'spots.public.json').read_text(encoding='utf-8'))
+    wiso = weekly_date(data) or iso
+    age = (datetime.date.fromisoformat(iso) - datetime.date.fromisoformat(wiso)).days
+    miss = []
+    for rel, lang, pat in BASIS_RULES:
+        p = REPO / rel
+        if not p.exists():
+            miss.append((rel, 'MISSING'))
+            continue
+        text = p.read_text(encoding='utf-8')
+        dt, at = basis_repl(lang, wiso, age)
+        if lang in ('en', 'es'):
+            new, n = pat.subn(lambda m: m.group(1) + dt + f' ({at})' + m.group(3), text)
+        else:
+            new, n = pat.subn(lambda m: m.group(1) + dt + f'（{at}）' + m.group(3), text)
+        if n == 0:
+            miss.append((rel, pat.pattern[:40]))
+            continue
+        if new == text:
+            print(f"  {rel}: {n} basis age(s) already {wiso} / {age}d")
+            continue
+        if not dry:
+            p.write_text(new, encoding='utf-8')
+        print(f"  {rel}: {n} basis age(s) -> {wiso} ({age}d)")
+    return miss
+
+
 def sync_p2_dates(iso, dry=False):
     """Roll the p2 header date chip and the ktb-jn "checked" label. Returns misses."""
     miss = []
@@ -677,6 +736,10 @@ def main():
     # the p2 header date chip and the ktb-jn "checked" label (2026-12-28)
     for rel, why in sync_p2_dates(iso, dry=args.dry_run):
         print(f"  {rel}: no p2 date/label matched {why}", file=sys.stderr)
+
+    # the anchors' date + days elapsed in the home basis line (2027-01-02, 지하 1528행)
+    for rel, why in sync_basis_age(iso, dry=args.dry_run):
+        print(f"  {rel}: no basis age matched {why}", file=sys.stderr)
 
     if bad:
         for rel, why in bad:

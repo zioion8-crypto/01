@@ -31,7 +31,9 @@
      52,
      76
     ],
-    "note": "Street-level anchors with no single operator: re-checked weekly, so their own date can stay behind the daily stamp."
+    "note": "Street-level anchors with no single operator: planned as a weekly check, but as of 2027-01-02 4 of 9 are behind the daily stamp — last checked 2026-12-13 (20 days ago). They keep that date (it is never rolled up to today's date) and /open-today/ shows them as Not confirmed with the last-checked date and days elapsed; their hours are labelled source hours (not re-checked today).",
+    "behindLastChecked": "2026-12-13",
+    "behindDays": 20
    }
   },
   "updated": "2027-01-02"

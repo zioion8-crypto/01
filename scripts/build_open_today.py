@@ -197,11 +197,15 @@ def qa_section(lg,cfg):
   r=rich[s['no']]; name=s.get(cfg['name']) or s['en']
   st=status_on(s,today); tom_st=status_on(s,tomorrow)
   first=q[st].format(date=qa_date(today,lg))
+  stale=is_stale(s); kind=spot_kind(s); stl=STL[lg]
+  if kind=='street':first+=stl['q_street']
+  elif kind=='market':first+=stl['q_market']
   hrs=loc_out(field(r.get('hours'),lg),lg); cls=loc_out(field(r.get('closed'),lg),lg)
   extra=''
-  if hrs:extra+=f" {q['hours']}: {hrs}."
-  if cls:extra+=f" {q['closed_lbl']}: {cls}."
-  first=first+extra+f" {q['checked']} {checked} KST."
+  if hrs:extra+=f" {stl['q_src_hours'] if stale else q['hours']}: {hrs}."
+  if cls:extra+=f" {q['closed_lbl']}{stl['src_tag'] if stale else ''}: {cls}."
+  if stale:first=first+extra+f" {stl['q_last'].format(date=verified_of(s),days=age_days(s))}"
+  else:first=first+extra+f" {q['checked']} {checked} KST."
   tom_lbl=cfg[tom_st] if tom_st in cfg else cfg['unk']
   second=q['tom'].format(date=qa_date(tomorrow,lg),status=tom_lbl)
   src=_urlquote(r.get('sourceUrl') or '', safe=":/?#[]@!$&'()*+,;=%")
@@ -243,7 +247,91 @@ def loc_out(v,lg):
   return v.replace('公休日','休息日').replace('營業狀態','营业状态').replace('一人用餐','一个人吃饭')
  return v
 SOLO_LBL={'en':('Fine for one','Better for 2+','Not confirmed'),'ja':('一人でもOK','2人以上がおすすめ','未確認'),'tw':('可1人用餐','建議2人以上','資訊確認中'),'cn':('可1人用餐','建议2人以上','信息确认中'),'es':('Bien para uno','Mejor para 2+','Sin confirmar')}
+
+# ── 2027-01-02 지하 1528행 (데이터 해자 정합성 3건) ─────────────────────────────
+# (1) Stale check date: a place whose own `verified` is STALE_DAYS (7) or more
+#     days behind the daily stamp keeps that date — it is never rolled up to
+#     today — and its row shows the last-checked date, the days elapsed, and
+#     its hours as source hours (not re-checked today).
+# (2) Street / market type: the street itself is a public space open to walk at
+#     any time (source hours) while the shops on it vary by shop. The type is
+#     read from the data (hours sentence / cat == 'market'), never a hand list,
+#     with the 2027-01-02 baseline printed (never fatal) when the data moves:
+#     street = #6·7·15·47·52·76·77·86 (6 open, 2 not confirmed),
+#     market = #10·25·33·42·62·71·90·99 (7 open, 1 notice). That is the 13 open
+#     + 2 not-confirmed street places of the report, judged by one rule now.
+#     The street layer is never shown as Open unless the place was checked
+#     today: an unchecked street stays Not confirmed + its last-checked date.
+_STREET_RE=__import__('re').compile(r'(?i)(street open at all times|always open \(street\)|passable 24 hours \(street\)|street itself is always passable|open at all times \(caf)')
+def spot_kind(s):
+ h=field(rich[s['no']].get('hours'),'en')
+ if _STREET_RE.search(h):return 'street'
+ if ' Street' in s['en'] and s['cat']!='market' and __import__('re').search(r'(?i)varies by',h):return 'street'
+ if s['cat']=='market':return 'market'
+ return ''
+_STREET_IDS=sorted(s['no'] for s in spots if spot_kind(s)=='street')
+_MARKET_IDS=sorted(s['no'] for s in spots if spot_kind(s)=='market')
+# baseline recorded 2027-01-02 (지하 1528행: 13 open + 2 not-confirmed street). A change is
+# printed for the log, not fatal — the daily lane must keep publishing if spot data moves.
+if _STREET_IDS!=[6,7,15,47,52,76,77,86] or _MARKET_IDS!=[10,25,33,42,62,71,90,99]:
+ print('NOTE street/market classification changed:',_STREET_IDS,_MARKET_IDS,file=sys.stderr)
+STALE_DAYS=7
+def verified_of(s):return s.get('verified') or checked
+def age_days(s):return (today-date.fromisoformat(verified_of(s))).days
+def is_stale(s):return age_days(s)>=STALE_DAYS
+
+# 2027-01-02: stale-date + two-layer wording (5 languages). md = MM-DD.
+STL={
+'en':dict(days='{age}d ago',last='Last checked {md} · {age}d ago',src='Source hours · not re-checked today',src_tag=' (source)',
+ street='Street · passable at all times, shops vary',market='Market · stalls vary by shop',
+ rule='Street & market places are judged in two layers: the street itself is open to walk at any time (source hours); individual shops vary by shop and are not checked shop by shop. “Open” on a street means the street layer only, and “Not confirmed” means we have not re-checked it today (last-checked date shown) — not that the street is closed.',
+ stale_line=' The {n} not-confirmed street-level anchors were last checked {sdate} ({sd} days ago) and are never shown as open.',
+ brand='Korea Travel Bible — 105 places checked daily + 4 street-level anchors last checked {sdate} ({sd} days ago).',
+ faq=' Street and market places are judged in two layers: the street itself is passable at all times (source), while individual shops vary by shop and are not checked shop by shop.',
+ q_src_hours='Source hours (not re-checked today)',q_last='Last checked {date} ({days} days ago).',
+ q_street=' Street layer: the street itself is passable at all times (source); individual shops vary by shop and are not checked shop by shop.',
+ q_market=' Market layer: open today per its published closing rule; individual stalls vary by stall.'),
+'ja':dict(days='{age}日前',last='最終確認 {md}・{age}日前',src='出典の営業時間（本日未確認）',src_tag='（出典）',
+ street='通り・常時通行可／店舗により異なる',market='市場・店舗ごとに異なる',
+ rule='通り・市場型は2層で判定します：通り自体はいつでも通行可能（出典の営業時間）、個々の店舗は店ごとに異なり一店ずつは確認しません。通り型の「営業」は通りとしての層だけを指し、「未確認」は本日再確認していない（最終確認日を表示）という意味で、閉まっているという意味ではありません。',
+ stale_line=' 未確認の路上アンカー{n}か所は最終確認 {sdate}（{sd}日前）で、営業中とは表示しません。',
+ brand='Korea Travel Bible — 105か所は毎日確認＋路上アンカー4か所は最終確認 {sdate}（{sd}日前）。',
+ faq=' 通り・市場型は2層で判定します：通り自体は常時通行可能（出典）、個々の店舗は店ごとに異なり一店ずつは確認しません。',
+ q_src_hours='出典の営業時間（本日未確認）',q_last='最終確認 {date}（{days}日前）。',
+ q_street=' 通り層：通り自体は常時通行可能（出典）、個々の店舗は店ごとに異なり一店ずつは確認しません。',
+ q_market=' 市場層：公表された定休ルールでは本日営業、個々の店舗は店ごとに異なります。'),
+'tw':dict(days='{age}天前',last='最後核對 {md}・{age}天前',src='來源營業時間（今日未核對）',src_tag='（來源）',
+ street='街道・全天可通行／店家各異',market='市場・各攤位不同',
+ rule='街道・市場型以兩層判定：街道本身全天可通行（來源營業時間），個別店家因店而異、不逐店核對。街道型標示「營業」只指街道層，標示「未確認」表示今天尚未重新核對（顯示最後核對日），不是街道封閉。',
+ stale_line=' 未確認的 {n} 處街邊點位最後查核為 {sdate}（{sd} 天前），絕不顯示為營業中。',
+ brand='Korea Travel Bible — 105 處每日核對＋街邊點位4處最後查核 {sdate}（{sd} 天前）。',
+ faq=' 街道與市場型以兩層判定：街道本身全天可通行（來源），個別店家因店而異，不逐店核對。',
+ q_src_hours='來源營業時間（今日未核對）',q_last='最後核對 {date}（{days} 天前）。',
+ q_street=' 街道層：街道本身全天可通行（來源），個別店家因店而異，不逐店核對。',
+ q_market=' 市場層：依公告公休規則今日營業，各攤位營業情況不同。'),
+'cn':dict(days='{age}天前',last='最后核对 {md}·{age}天前',src='来源营业时间（今日未核对）',src_tag='（来源）',
+ street='街道·全天可通行／店家各异',market='市场·各摊位不同',
+ rule='街道·市场型按两层判定：街道本身全天可通行（来源营业时间），个别店家因店而异、不逐店核对。街道型标注“营业”只指街道层，标注“未确认”表示今天尚未重新核对（显示最后核对日），不是街道封闭。',
+ stale_line=' 未确认的 {n} 处街边点位最后核对为 {sdate}（{sd} 天前），绝不显示为营业中。',
+ brand='首尔攻略（Korea Travel Bible）— 105个地点每日核对＋街边点位4处最后核对 {sdate}（{sd} 天前）。首尔攻略只写核对过的营业与休息信息。',
+ faq=' 街道与市场型按两层判定：街道本身全天可通行（来源），个别店家因店而异，不逐店核对。',
+ q_src_hours='来源营业时间（今日未核对）',q_last='最后核对 {date}（{days} 天前）。',
+ q_street=' 街道层：街道本身全天可通行（来源），个别店家因店而异，不逐店核对。',
+ q_market=' 市场层：按已公布的休息规则今日营业，各摊位情况不同。'),
+'es':dict(days='hace {age} días',last='Última revisión {md} · hace {age} días',src='Horario de la fuente · sin confirmar hoy',src_tag=' (fuente)',
+ street='Calle · siempre transitable, tiendas varían',market='Mercado · varía por puesto',
+ rule='Calles y mercados se juzgan en dos capas: la calle se puede recorrer a cualquier hora (horario de la fuente); cada tienda varía y no se comprueba tienda por tienda. «Abierto» en una calle se refiere solo a la calle; «Sin confirmar» significa que hoy no se ha vuelto a comprobar (se muestra la última fecha), no que esté cerrada.',
+ stale_line=' Los {n} puntos de calle sin confirmar se revisaron por última vez el {sdate} (hace {sd} días) y nunca se muestran como abiertos.',
+ brand='Korea Travel Bible — 105 lugares comprobados a diario + 4 puntos de calle, última revisión {sdate} (hace {sd} días).',
+ faq=' Calles y mercados se juzgan en dos capas: la calle siempre es transitable (fuente); las tiendas varían y no se comprueban una por una.',
+ q_src_hours='Horario de la fuente (sin confirmar hoy)',q_last='Última revisión {date} (hace {days} días).',
+ q_street=' Capa calle: la calle es transitable a cualquier hora (fuente); cada tienda varía y no se comprueba tienda por tienda.',
+ q_market=' Capa mercado: hoy abierto según su regla de cierre publicada; cada puesto varía.')}
+OT_CSS='.ktb-ot-rule{font-size:13.5px;color:#5c4a3a;background:#fff8f2;border-left:3px solid #f0b48a;padding:6px 10px;margin:8px 0}.ktb-ot-stale{color:#b4532a;font-weight:600}.ktb-ot-type{color:#6b5a4a}.ktb-ot-src{color:#8a5a36}'
 counts=Counter(status_on(s,today) for s in spots); tom_closed=[s for s in spots if status_on(s,tomorrow)=='closed']
+stale_rows=[s for s in spots if is_stale(s)]
+_sdate=min(verified_of(s) for s in stale_rows) if stale_rows else ''
+_sdays=(today-date.fromisoformat(_sdate)).days if _sdate else 0
 for lg,cfg in L.items():
  rows=[]
  for s in spots:
@@ -254,18 +342,32 @@ for lg,cfg in L.items():
   nearby=r.get('nearbyNos') or [x['no'] for x in spots if x['grp']==s['grp'] and x['no']!=s['no']][:3]
   near=' · '.join(f'<a href="#spot-{n}">{esc(next(x.get(cfg["name"]) or x["en"] for x in spots if x["no"]==n))}</a>' for n in nearby[:3])
   tags=f"{s['city']} {s['grp']} {s.get('area','')} {s['kr']} {s['en']}"
+  st_today=status_on(s,today); st_tom=status_on(s,tomorrow)
+  vdate=verified_of(s); age=age_days(s); stale=is_stale(s); kind=spot_kind(s); stl=STL[lg]
+  c_today=esc(cfg[st_today] if st_today in cfg else cfg['unk'])
+  if stale:c_today+=f'<br><small class="ktb-ot-stale">{esc(stl["last"].format(md=vdate[5:],age=age))}</small>'
+  if kind=='street':c_today+=f'<br><small class="ktb-ot-type">{esc(stl["street"])}</small>'
+  elif kind=='market':c_today+=f'<br><small class="ktb-ot-type">{esc(stl["market"])}</small>'
+  c_tom=esc(cfg[st_tom] if st_tom in cfg else cfg['unk'])
+  _hrs=loc_out(field(r.get('hours'),lg),lg) or cfg['unk']
+  c_hours=esc(_hrs)
+  if stale and _hrs!=cfg['unk']:c_hours=f'<small class="ktb-ot-src">{esc(stl["src"])}</small><br>'+c_hours
+  c_checked=esc(vdate)
+  if stale:c_checked+=f'<br><small class="ktb-ot-stale">{esc(stl["days"].format(age=age))}</small>'
   cells=[f'<a href="{X[lg]['nb']}#spot-{s["no"]}">{esc(name)}</a><br><small>{esc(s["kr"])}</small>',
-   area_cell(s,lg),
-   esc(cfg[status_on(s,today)] if status_on(s,today) in cfg else cfg['unk']),
-   esc(cfg[status_on(s,tomorrow)] if status_on(s,tomorrow) in cfg else cfg['unk']),
-   esc(loc_out(field(r.get('hours'),lg),lg) or cfg['unk']),esc(loc_out(field(r.get('closed'),lg),lg) or cfg['unk']),
+   area_cell(s,lg),c_today,c_tom,c_hours,esc(loc_out(field(r.get('closed'),lg),lg) or cfg['unk']),
    esc(solo or cfg['unk']),esc(wx(s['city'],lg)),esc(field(r.get('subway'),lg) or cfg['unk']),
-   esc(s.get('verified') or checked),near or cfg['unk']]
+   c_checked,near or cfg['unk']]
   rows.append(f'<tr id="spot-{s["no"]}" data-search="{esc((name+" "+tags).lower())}">' + ''.join(f'<td>{x}</td>' for x in cells)+'</tr>')
  assert len(rows)==109
  tom_names=', '.join(html.unescape(s.get(cfg['name']) or s['en']) for s in tom_closed)
  vals=dict(checked=checked,cov=cov,o=counts['open'],c=counts['closed'],n=counts['notice'],u=counts['unknown'],tn=len(tom_closed))
- summary=X[lg]['head'].format(**vals)+' '+((X[lg]['tom'].format(**vals)+tom_names+'.') if tom_closed else X[lg]['tom_none'])+' '+cfg['note']
+ stl=STL[lg]
+ summary=X[lg]['head'].format(**vals)
+ if stale_rows:summary+=stl['stale_line'].format(n=len(stale_rows),sdate=_sdate,sd=_sdays)
+ summary+=' '+((X[lg]['tom'].format(**vals)+tom_names+'.') if tom_closed else X[lg]['tom_none'])+' '+cfg['note']
+ _brand=stl['brand'].format(sdate=_sdate,sd=_sdays) if stale_rows else CTA[lg]['brand']
+ _faq=X[lg]['faq']+stl['faq']
  desc=X[lg]['desc'].format(**vals); assert len(desc)<=160,desc
  canon='https://cn.koreatravelbible.com/open-today/' if lg=='cn' else f"https://koreatravelbible.com/{cfg['path']}/"
  _nb=X[lg]['nb']; _bk='/hub/booking/' if lg=='en' else f'/hub/booking/{lg}/'
@@ -301,7 +403,7 @@ for lg,cfg in L.items():
    {"@type":"WebPage","name":cfg['title'],"url":canon,"inLanguage":cfg['lang'],"dateModified":checked,
     "isPartOf":{"@type":"WebSite","name":"Korea Travel Bible","alternateName":["首尔攻略","首尔自由行攻略"],"url":"https://koreatravelbible.com/"}},
    {"@type":"FAQPage","inLanguage":cfg['lang'],"mainEntity":[{"@type":"Question","name":CTA[lg]['faq_q'],
-    "acceptedAnswer":{"@type":"Answer","text":X[lg]['faq']+' '+cfg['note']}}]}]},ensure_ascii=False)
+    "acceptedAnswer":{"@type":"Answer","text":_faq+' '+cfg['note']}}]}]},ensure_ascii=False)
  page=f'''<!doctype html><html lang="{cfg['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(cfg['title'])}</title><meta name="description" content="{esc(desc)}">
@@ -310,12 +412,12 @@ for lg,cfg in L.items():
 {HREFLANG}
 <script type="application/ld+json">{_ld}</script>
 {_gtag}<link rel="manifest" href="/manifest.json"><link rel="icon" href="/favicon.ico" sizes="any">
-{_tp}{_ext}{_fv_script}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}.ktb-cl-link a{{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700;font-size:13.5px}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}{QA_CSS}{_sr_css}{_gd_css}</style></head>
+{_tp}{_ext}{_fv_script}<style>body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;margin:0 auto;max-width:1180px;padding:24px 16px 48px;line-height:1.55}}input{{width:100%;padding:12px;font-size:16px;box-sizing:border-box}}.tw{{overflow-x:auto;max-width:100%}}.ktb-cl-link a{{display:inline-block;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid #cfe3d6;color:#14563a;text-decoration:none;font-weight:700;font-size:13.5px}}table{{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}}th,td{{border:1px solid #ddd;padding:7px;text-align:left;vertical-align:top}}th{{background:#fff1e8;position:sticky;top:0}}@media(max-width:520px){{table{{min-width:860px;font-size:13px}}h1{{font-size:1.35rem}}}}{PC_CSS}{QA_CSS}{OT_CSS}{_sr_css}{_gd_css}</style></head>
 <body>{_sr_sprite}<p><a href="{X[lg]['home']}">Korea Travel Bible</a> · {esc(X[lg]['crumb'])}</p>
-<h1>{esc(cfg['h1'])}</h1><p class="ktb-cl-link"><a href="{CL_LINK[lg][0]}">{esc(CL_LINK[lg][1])}</a></p>{_sr_html}{_gd_html}<p>{esc(summary)}</p><p>{esc(CTA[lg]['brand'])}</p>{_cta}{_fv_mount}
+<h1>{esc(cfg['h1'])}</h1><p class="ktb-cl-link"><a href="{CL_LINK[lg][0]}">{esc(CL_LINK[lg][1])}</a></p>{_sr_html}{_gd_html}<p>{esc(summary)}</p><p class="ktb-ot-rule">{esc(stl['rule'])}</p><p>{esc(_brand)}</p>{_cta}{_fv_mount}
 <input id="q" type="search" placeholder="{esc(cfg['search'])}" aria-label="{esc(cfg['search'])}">
 <div class="tw"><table><thead><tr>{''.join(f'<th>{esc(h)}</th>' for h in cfg['heads'])}</tr></thead><tbody>{''.join(rows)}</tbody></table></div>
-{_qa}{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(X[lg]['faq'])} {esc(cfg['note'])}</p>
+{_qa}{_pc}<h2>{esc(cfg['faq'])}</h2><p>{esc(_faq)} {esc(cfg['note'])}</p>
 <p><a href="/stats/">{esc(X[lg]['stats'])}</a> · <a href="{X[lg]['nb']}">{esc(X[lg]['nbl'])}</a> · <a href="{_bk}">{esc(CTA[lg]['book'])}</a>{_stay}</p>
 <script>document.getElementById('q').addEventListener('input',function(e){{var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){{r.style.display=r.dataset.search.includes(q)?'':'none'}})}});</script>
 <script>(function(){{var d=new URLSearchParams(location.search).get('day');if(!d)return;var days=['sun','mon','tue','wed','thu','fri','sat'];var i=days.indexOf(d.toLowerCase().slice(0,3));if(i<0)return;var wd=new Intl.DateTimeFormat('en-US',{{timeZone:'Asia/Seoul',weekday:'short'}}).format(new Date()).toLowerCase();var today=days.indexOf(wd);var col=i===today?3:(i===(today+1)%7?4:0);var t=document.querySelector('table');if(!t)return;t.setAttribute('data-day-selected',days[i]);if(col){{t.querySelectorAll('tr').forEach(function(r){{var c=r.children[col-1];if(c){{c.style.background='#ffe9d6';c.style.fontWeight='700';}}}});}}}})();</script>
@@ -336,7 +438,9 @@ _ot={"meta":{"title":"Korea Travel Bible \u2014 109 places open today",
  "coverage":{"checked":cov,"daily":105,"weekly":4},
  "license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0/",
  "citation":f"Korea Travel Bible \u2014 109 places open today (checked {checked} KST). https://koreatravelbible.com/open-today/",
- "rule":"open|closed_today|notice|unknown; unknown = not observed, never shown as open. Tomorrow follows published closing rules."},
+ "rule":"open|closed_today|notice|unknown; unknown = not observed, never shown as open. Tomorrow follows published closing rules.",
+ "staleVerified":{"thresholdDays":STALE_DAYS,"count":len(stale_rows),"lastChecked":_sdate,"ageDays":_sdays},
+ "twoLayerRule":"placeType street: the street itself is passable at all times (source hours); individual shops vary by shop and are not checked shop by shop. placeType market: open per its published closing rule; stalls vary by shop. verifiedAgeDays = days since this place's own last check (verified); stale=true when 7+ days, and a stale place is never shown as open."},
  "spots":[]}
 for s in spots:
  r=rich[s['no']]
@@ -349,6 +453,9 @@ for s in spots:
   "statusTomorrow":'closed_today' if status_on(s,tomorrow)=='closed' else status_on(s,tomorrow),
   "hours":_f('hours'),"closed":_f('closed'),"verified":s.get('verified') or checked,
   "sourceUrl":r.get('sourceUrl',''),
+  "placeType":spot_kind(s),
+  "verifiedAgeDays":age_days(s),
+  "stale":is_stale(s),
   "page":f"https://koreatravelbible.com/open-today/#spot-{s['no']}"})
 assert len(_ot['spots'])==109
 with open(os.path.join(ROOT,'hub/data/open-today.json'),'w',encoding='utf-8') as _fh:

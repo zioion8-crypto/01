@@ -233,6 +233,58 @@ def complete_notice(notice, spot, run_date):
     return out
 
 
+def roll_weekly_status(doc, run_date):
+    """2027-01-02 (지하 1528행): keep the weekly-anchor metadata honest.
+
+    The anchors behind the daily stamp keep their own `verified` date (never
+    rolled up to today). This records how old that date is (behindLastChecked,
+    behindDays) and rewrites the note and meta.source from the real dates, so
+    the file never claims a weekly cadence it did not keep. The canonical
+    substring '105 checked daily + 4 checked weekly' stays (KTB-EVAL-005).
+    """
+    meta = doc.setdefault("meta", {})
+    vc = meta.setdefault("verifiedCoverage", {})
+    wk = vc.setdefault("weekly", {})
+    spots = doc.get("spots", [])
+    by_no = {s.get("no"): s for s in spots}
+    week_nos = wk.get("spots") or []
+    behind = wk.get("behind") or []
+    week_dates = [(by_no.get(n) or {}).get("verified") for n in week_nos]
+    week_dates = [v for v in week_dates if v]
+    if week_dates:
+        wk["lastChecked"] = max(week_dates)
+    ver = {n: (by_no.get(n) or {}).get("verified") for n in behind}
+    ver = {n: v for n, v in ver.items() if v}
+    if ver:
+        oldest = min(ver.values())
+        days = (date.fromisoformat(run_date) - date.fromisoformat(oldest)).days
+        wk["behindLastChecked"] = oldest
+        wk["behindDays"] = days
+        wk["note"] = (
+            f"Street-level anchors with no single operator: planned as a weekly check, "
+            f"but as of {run_date} {len(ver)} of {len(week_nos) or len(ver)} are behind the daily stamp — "
+            f"last checked {oldest} ({days} days ago). They keep that date (it is never rolled up to "
+            f"today's date) and /open-today/ shows them as Not confirmed with the last-checked date "
+            f"and days elapsed; their hours are labelled source hours (not re-checked today)."
+        )
+        meta["source"] = (
+            f"Korea Travel Bible — 109 verified places (105 checked daily + 4 checked weekly; "
+            f"as of {run_date} the {len(ver)} weekly anchors behind were last checked {oldest}, "
+            f"{days} days ago)"
+        )
+    else:
+        wk["behindLastChecked"] = None
+        wk["behindDays"] = 0
+        wk["note"] = (
+            f"Street-level anchors with no single operator: planned as a weekly check; "
+            f"as of {run_date} every one of the {len(week_nos) or 'weekly'} anchors carries the daily stamp."
+        )
+        meta["source"] = (
+            f"Korea Travel Bible — 109 verified places (105 checked daily + 4 checked weekly; "
+            f"all weekly anchors carry the {run_date} daily stamp)"
+        )
+
+
 def main(path):
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     run_date = data["date"]
@@ -249,6 +301,7 @@ def main(path):
     weekly = vc.setdefault("weekly", {})
     if cov.get("unknown") is not None:
         weekly["behind"] = sorted(cov["unknown"])
+    roll_weekly_status(spots_doc, run_date)
 
     by_no = {s.get("no"): s for s in spots_doc.get("spots", [])}
     # Clear single-day notices this lane stamped on a past morning

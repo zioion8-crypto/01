@@ -4,8 +4,8 @@
   "count": 109,
   "verifiedDate": "2027-01-02",
   "updated": "2027-01-02",
-  "source": "Korea Travel Bible — 109 verified places (105 checked daily + 4 checked weekly)",
-  "fields": "Place name, area, category, address, map links, hours, prices, the Korean name, the local tip and the last verification date — the same fields for all 109 places, public with no account.",
+  "source": "Korea Travel Bible — 109 verified places (105 checked daily + 4 checked weekly; as of 2027-01-02 the 4 weekly anchors behind were last checked 2026-12-13, 20 days ago)",
+  "fields": "What this file holds for every one of the 109 places: number, city, area, group, category, name (en/kr/zh/cn/ja), English address, Korean address addrKo (addrKoStatus verified 109/109; addrKoConfidence high 92, medium 17), latitude and longitude, Naver and Google map links, Kakao/Amap/Baidu links, night and rain flags, photoUrl/photoCredit/photoLicense (109), photoNote/photoKind (66), photoTip (52), photoAuthor (41), photoSourceUrl (40), Spanish name es (40), and the last verification date verified (109). The checked detail record (hours, closed days, price range, payment, queue tip, local tip, source URL) is inlined here for 9 of the 109 places; for all 109 it is published as hub/data/rich/{no}.json. Counts measured from this file on 2027-01-02.",
   "zhNames": "Chinese names, addresses and area labels added 2026-11-24 (Simplified written, Traditional converted).",
   "jaNames": "Japanese place names and area labels added 2026-12-01 for the Japanese tab of /hub/nearby/ (kanji for historic places, katakana for shop names).",
   "verifiedCoverage": {
@@ -33,7 +33,9 @@
      52,
      76
     ],
-    "note": "Street-level anchors with no single operator: re-checked weekly, so their own date can stay behind the daily stamp."
+    "note": "Street-level anchors with no single operator: planned as a weekly check, but as of 2027-01-02 4 of 9 are behind the daily stamp — last checked 2026-12-13 (20 days ago). They keep that date (it is never rolled up to today's date) and /open-today/ shows them as Not confirmed with the last-checked date and days elapsed; their hours are labelled source hours (not re-checked today).",
+    "behindLastChecked": "2026-12-13",
+    "behindDays": 20
    }
   },
   "notices": "A dated operational alert on a place — a closure, a suspended service, a season that has ended. Rendered on the place card in the reader's language; 'asOf' is the day the operator's notice was checked and removed once the alert is over. Hours and tips for the normal week are public on every place page. A festival a place hosts uses kind 'event': the card says the festival is on and the reader gets the dates, not a closure warning (Seoul Light Gwanghwamun, spot 59, from 2026-12-11).",

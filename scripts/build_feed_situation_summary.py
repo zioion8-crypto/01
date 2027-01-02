@@ -90,7 +90,7 @@ COPY = {
         "q": "Which of the {total} checked places were open on {date}, and which need a check first?",
         "q_picks": "Of the {picked} Korean-picked places ({picked}/{total}), which need a check before you go?",
         "body": "Checked {date}: {open}/{total} marked open, {notice}/{total} with a notice to check, "
-                "{unknown}/{total} unconfirmed (street-level anchors last checked {wdate}), and {closed} marked closed that day. "
+                "{unknown}/{total} unconfirmed (street-level anchors last checked {wdate}, {wage_txt}), and {closed} marked closed that day. "
                 "{checked} of {total} were re-checked on {date}; the other {weekly} were last checked on {wdate}. "
                 "The full list expands with the filters on this page; this summary is the static verdict "
                 "readers and search engines see first.",
@@ -104,7 +104,7 @@ COPY = {
         "q": "{total}か所のうち、{date}に営業中だったのは何か所で、事前確認が必要なのはどこですか？",
         "q_picks": "韓国人が選んだ{picked}か所（{picked}/{total}）のうち、出かける前に確認すべき場所はどこですか？",
         "body": "{date}確認：営業中{open}/{total}、注意・変更の確認が必要{notice}/{total}、"
-                "未確認{unknown}/{total}（路上アンカー、直近の確認は{wdate}）、その日に休業と表示された場所は{closed}か所でした。"
+                "未確認{unknown}/{total}（路上アンカー、直近の確認は{wdate}、{wage_txt}）、その日に休業と表示された場所は{closed}か所でした。"
                 "{total}か所中{checked}か所を{date}に再確認し、残り{weekly}か所は{wdate}が直近の確認です。"
                 "一覧全体はこのページの絞り込みで広がり、この要約が読者と検索エンジンが最初に見る静的な判定です。",
         "city": "都市別：ソウル{seoul}・釜山{busan}・済州{jeju}。",
@@ -117,7 +117,7 @@ COPY = {
         "q": "{total}個地點中，{date}有開的是幾處，哪些要先確認？",
         "q_picks": "韓國人票選的{picked}處（{picked}/{total}）中，出發前要先確認哪些？",
         "body": "{date}查核：標示營業中{open}/{total}、有注意事項要確認{notice}/{total}、"
-                "未確認{unknown}/{total}（街邊點位，最後查核 {wdate}），當天被標示休息的有{closed}處。"
+                "未確認{unknown}/{total}（街邊點位，最後查核 {wdate}，{wage_txt}），當天被標示休息的有{closed}處。"
                 "{total}處中有{checked}處在{date}重新查核，其餘{weekly}處最後查核 {wdate}。"
                 "完整清單可用本頁篩選展開，這段摘要是讀者與搜尋引擎先看到的靜態判定。",
         "city": "依城市：首爾{seoul}・釜山{busan}・濟州{jeju}。",
@@ -130,7 +130,7 @@ COPY = {
         "q": "{total}个地点中，{date}营业的是几处，哪些要先确认？",
         "q_picks": "韩国人票选的{picked}处（{picked}/{total}）中，出发前要先确认哪些？",
         "body": "{date}核验：标示营业中{open}/{total}、有注意事项要确认{notice}/{total}、"
-                "未确认{unknown}/{total}（街边点位，最后核对 {wdate}），当天被标示休息的有{closed}处。"
+                "未确认{unknown}/{total}（街边点位，最后核对 {wdate}，{wage_txt}），当天被标示休息的有{closed}处。"
                 "{total}处中有{checked}处在{date}重新核验，其余{weekly}处最后核验 {wdate}。"
                 "完整列表可用本页筛选展开，这段摘要是读者与搜索引擎先看到的静态判定。",
         "city": "按城市：首尔{seoul}・釜山{busan}・济州{jeju}。",
@@ -143,7 +143,7 @@ COPY = {
         "q": "¿Cuáles de los {total} lugares comprobados estaban abiertos el {date} y cuáles hay que revisar antes de ir?",
         "q_picks": "¿Cuáles de los {picked} lugares elegidos por coreanos ({picked}/{total}) hay que revisar antes de ir?",
         "body": "Comprobado el {date}: {open}/{total} marcados abiertos, {notice}/{total} con un aviso por revisar, "
-                "{unknown}/{total} sin confirmar (puntos de calle, última revisión {wdate}) y {closed} marcados cerrados ese día. "
+                "{unknown}/{total} sin confirmar (puntos de calle, última revisión {wdate}, {wage_txt}) y {closed} marcados cerrados ese día. "
                 "{checked} de {total} se volvieron a comprobar el {date}; los otros {weekly} se comprobaron por última vez el {wdate}. "
                 "La lista completa se amplía con los filtros de esta página; este resumen es el veredicto estático "
                 "que ven primero lectores y buscadores.",
@@ -170,6 +170,8 @@ def load(rel):
 
 def build_block(lang, surface, facts):
     c = COPY[lang]
+    # wage_txt is per language ("20 days ago" / "20日前" / "20 天前" …)
+    facts = dict(facts, wage_txt=(facts.get("wage_txt") or {}).get(lang, ""))
     q = (c["q_picks"] if surface == "picks" else c["q"]).format(**facts)
     body = (c["city"].format(**facts) if surface == "picks" else "") + c["body"].format(**facts)
     notice_items = "".join(
@@ -216,9 +218,21 @@ def main():
     behind_dates = sorted(v.get("verified") for v in status["spots"].values()
                           if v.get("status") == "unknown" and v.get("verified"))
     wdate = behind_dates[-1] if behind_dates else ""
+    # 2027-01-02 (지하 1528행): show the age of the anchors' own date, not just the date.
+    from datetime import date as _date
+    _d = status["meta"]["updated"]
+    wage = (_date.fromisoformat(_d) - _date.fromisoformat(wdate)).days if wdate else 0
+    wage_txt = {
+        "en": f"{wage} days ago" if wage != 1 else "1 day ago",
+        "ja": f"{wage}日前",
+        "tw": f"{wage} 天前",
+        "cn": f"{wage} 天前",
+        "es": f"hace {wage} días" if wage != 1 else "hace 1 día",
+    }
     facts = {
         "date": status["meta"]["updated"],
         "wdate": wdate,
+        "wage_txt": wage_txt,
         "total": total, "checked": checked, "weekly": total - checked,
         "open": counts.get("open", 0), "notice": counts.get("notice", 0),
         "unknown": counts.get("unknown", 0), "closed": counts.get("closed_today", 0),

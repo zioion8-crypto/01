@@ -14,7 +14,14 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "citation": "Korea Travel Bible — 109 places open today (checked 2027-01-02 KST). https://koreatravelbible.com/open-today/",
-  "rule": "open|closed_today|notice|unknown; unknown = not observed, never shown as open. Tomorrow follows published closing rules."
+  "rule": "open|closed_today|notice|unknown; unknown = not observed, never shown as open. Tomorrow follows published closing rules.",
+  "staleVerified": {
+   "thresholdDays": 7,
+   "count": 4,
+   "lastChecked": "2026-12-13",
+   "ageDays": 20
+  },
+  "twoLayerRule": "placeType street: the street itself is passable at all times (source hours); individual shops vary by shop and are not checked shop by shop. placeType market: open per its published closing rule; stalls vary by shop. verifiedAgeDays = days since this place's own last check (verified); stale=true when 7+ days, and a stale place is never shown as open."
  },
  "spots": [
   {
@@ -48,6 +55,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://food.lovizu.com/posts/meogeultende-euljiro-sansugapsan/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-1"
   },
   {
@@ -81,6 +91,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/Tourist-Attractions-list1/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5/KOP000286",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-2"
   },
   {
@@ -114,6 +127,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://culture.seoul.go.kr/night/sub/viewSpot/view.do?viewId=44&pageIndex=1&listType=list",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-3"
   },
   {
@@ -147,6 +163,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "http://www.mdkj.co.kr/restaurant/head.php",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-4"
   },
   {
@@ -180,6 +199,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112805",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-5"
   },
   {
@@ -213,6 +235,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/editorspicks/2026-seoulnight/KON3bjkpz",
+   "placeType": "street",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-6"
   },
   {
@@ -246,6 +271,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korearian.com/en/seongsu-cafe-street/",
+   "placeType": "street",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-7"
   },
   {
@@ -279,6 +307,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/editorspicks/‘몰캉스-투어’로-여름나기_/31266",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-8"
   },
   {
@@ -312,6 +343,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://myeongdongtown.oliveyoung.com/ko/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-9"
   },
   {
@@ -345,6 +379,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.namdaemunmarket.co.kr/01_int/04.php",
+   "placeType": "market",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-10"
   },
   {
@@ -378,6 +415,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-11"
   },
   {
@@ -411,6 +451,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://koreatravelatlas.com/seoul/bukchon-hanok-village/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-12"
   },
   {
@@ -444,6 +487,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://ddp.or.kr/?menuno=340",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-13"
   },
   {
@@ -477,6 +523,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-14"
   },
   {
@@ -510,6 +559,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/attractions/%ED%99%8D%EB%8C%80%EA%B1%B7%EA%B3%A0%EC%8B%B6%EC%9D%80%EA%B1%B0%EB%A6%AC/KON033071",
+   "placeType": "street",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-15"
   },
   {
@@ -543,6 +595,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.seoultower.co.kr/intro/faq",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-16"
   },
   {
@@ -576,6 +631,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://thehyundaiseoul.ehyundai.com/iconic/sounds-forest",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-17"
   },
   {
@@ -609,6 +667,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/nature/%EC%84%9C%EC%9A%B8-%EB%8F%84%EB%B3%B4%EA%B4%80%EA%B4%91-%EC%86%8C%EA%B0%9C-%EB%82%99%EC%82%B0%EA%B3%B5%EC%9B%90-%EA%B1%B7%EA%B8%B0_/31917",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-18"
   },
   {
@@ -642,6 +703,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=199571",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-19"
   },
   {
@@ -675,6 +739,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.airport.kr/ap_en/1511/subview.do",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-20"
   },
   {
@@ -708,6 +775,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://english.seoul.go.kr/service/movement/public-transportation/subway-storage-facilities/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-21"
   },
   {
@@ -741,6 +811,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201003001000&uc_seq=412&lang_cd=en",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-22"
   },
   {
@@ -774,6 +847,9 @@
    },
    "verified": "2026-12-13",
    "sourceUrl": "https://asiaseat.com/food/seomyeon/",
+   "placeType": "",
+   "verifiedAgeDays": 20,
+   "stale": true,
    "page": "https://koreatravelbible.com/open-today/#spot-23"
   },
   {
@@ -807,6 +883,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=32037",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-24"
   },
   {
@@ -840,6 +919,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=96189",
+   "placeType": "market",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-25"
   },
   {
@@ -873,6 +955,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.gamcheon.or.kr/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-26"
   },
   {
@@ -906,6 +991,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.gwangallimdrone.co.kr/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-27"
   },
   {
@@ -939,6 +1027,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.bluelinepark.com/eng/fare.do",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-28"
   },
   {
@@ -972,6 +1063,9 @@
    },
    "verified": "2026-12-13",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/locIntrdnList.do?vcontsId=86091",
+   "placeType": "",
+   "verifiedAgeDays": 20,
+   "stale": true,
    "page": "https://koreatravelbible.com/open-today/#spot-29"
   },
   {
@@ -1005,6 +1099,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.guide-korea.com/jeju/aewol/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-30"
   },
   {
@@ -1038,6 +1135,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.osulloc.com/kr/ko/store-introduction/2",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-31"
   },
   {
@@ -1071,6 +1171,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.iccjeju.co.kr/eng/guide/01.php",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-32"
   },
   {
@@ -1104,6 +1207,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://koreatravelatlas.com/jeju/dongmun-market/",
+   "placeType": "market",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-33"
   },
   {
@@ -1137,6 +1243,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://koreatravellist.com/en/travel/jeju/jeju-west-three-what-the-clock-measures",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-34"
   },
   {
@@ -1170,6 +1279,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://koreatravelatlas.com/jeju/seongsan-ilchulbong/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-35"
   },
   {
@@ -1203,6 +1315,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://encykorea.aks.ac.kr/Article/E0074985",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-36"
   },
   {
@@ -1236,6 +1351,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=2579",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-37"
   },
   {
@@ -1269,6 +1387,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=47089",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-38"
   },
   {
@@ -1302,6 +1423,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://kr.trip.com/blog/euljiro-restaurants/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-39"
   },
   {
@@ -1335,6 +1459,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/restaurants/coffeehanyakbang/KOPyiaqhs",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-40"
   },
   {
@@ -1368,6 +1495,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://gajaseoul.com/ko/store/yukhoe_jamaejip_bonjeom",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-41"
   },
   {
@@ -1401,6 +1531,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://japanese.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=73337",
+   "placeType": "market",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-42"
   },
   {
@@ -1434,6 +1567,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://english.visitseoul.net/nature/CheonggyecheonStream/ENP000034",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-43"
   },
   {
@@ -1467,6 +1603,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/restaurants/%EB%AF%B8%EC%84%B1%EC%98%A5/KOP002876",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-44"
   },
   {
@@ -1500,6 +1639,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/area/%EC%B9%B4%ED%8E%98-%EC%96%B4%EB%8B%88%EC%96%B8/KOP020587",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-45"
   },
   {
@@ -1533,6 +1675,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/area/SeongsuGamjatang/KOPlceoxk",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-46"
   },
   {
@@ -1566,6 +1711,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://english.visitseoul.net/other/Seongsu-Handmade-Shoes-Street/ENP027649",
+   "placeType": "street",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-47"
   },
   {
@@ -1599,6 +1747,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://seoulforest.or.kr/english",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-48"
   },
   {
@@ -1632,6 +1783,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://hongsi.io/place/p/48daf4ac-b1fc-453c-bd1d-be4731d12a07",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-49"
   },
   {
@@ -1665,6 +1819,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://hangang.seoul.go.kr/www/contents/654.do?mid=449",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-50"
   },
   {
@@ -1698,6 +1855,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "http://www.seoulbrewery.com/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-51"
   },
   {
@@ -1731,6 +1891,9 @@
    },
    "verified": "2026-12-13",
    "sourceUrl": "https://korean.visitseoul.net/area/Yeonmujang-gil/KOP7u7jrk",
+   "placeType": "street",
+   "verifiedAgeDays": 20,
+   "stale": true,
    "page": "https://koreatravelbible.com/open-today/#spot-52"
   },
   {
@@ -1764,6 +1927,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/restaurants/%EC%A7%84%EC%A3%BC%EC%A7%91/KOP005413",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-53"
   },
   {
@@ -1797,6 +1963,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.sohojung.kr/default/franchise/franchise1.php?com_board_category_code=c4",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-54"
   },
   {
@@ -1830,6 +1999,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.ifcmallseoul.com/kr/visit/location",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-55"
   },
   {
@@ -1863,6 +2035,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.ijongno.co.kr/www/125",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-56"
   },
   {
@@ -1896,6 +2071,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/yongsan-yeouido/%EC%97%AC%EC%9D%98%EB%8F%84%EC%83%9B%EA%B0%95%EC%83%9C%ED%83%9C%EA%B3%B5%EC%9B%90/KOP005032",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-57"
   },
   {
@@ -1929,6 +2107,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://mediahub.seoul.go.kr/archives/2017319",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-58"
   },
   {
@@ -1962,6 +2143,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://gwanghwamun.seoul.go.kr/ghm/main.do",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-59"
   },
   {
@@ -1995,6 +2179,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://store.kyobobook.co.kr/store-info/001",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-60"
   },
   {
@@ -2028,6 +2215,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=dsg",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-61"
   },
   {
@@ -2061,6 +2251,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/attractions/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5/KOP000281",
+   "placeType": "market",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-62"
   },
   {
@@ -2094,6 +2287,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/palace/%EB%8C%80%EC%98%A4%EC%84%9C%EC%A0%9D/KOP010928",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-63"
   },
   {
@@ -2127,6 +2323,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/restaurants/TosokchonSamgyetang/KOPywjsmm",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-64"
   },
   {
@@ -2160,6 +2359,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.tabling.co.kr/restaurant/ocfpx4r9ge8ikmupdb5ru",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-65"
   },
   {
@@ -2193,6 +2395,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do?menuId=facilities",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-66"
   },
   {
@@ -2226,6 +2431,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=jms",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-67"
   },
   {
@@ -2259,6 +2467,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://ssamzi-gil.com/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-68"
   },
   {
@@ -2292,6 +2503,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://m.place.naver.com/restaurant/1240190178/home",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-69"
   },
   {
@@ -2325,6 +2539,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://parks.seoul.go.kr/content.do?key=2604300008",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-70"
   },
   {
@@ -2358,6 +2575,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.mangwonmarket.com/",
+   "placeType": "market",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-71"
   },
   {
@@ -2391,6 +2611,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://hangang.seoul.go.kr/www/contents/666.do?mid=468",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-72"
   },
   {
@@ -2424,6 +2647,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://anthracitecoffee.com/216",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-73"
   },
   {
@@ -2457,6 +2683,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://maps.google.com/?cid=11726693871265592580",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-74"
   },
   {
@@ -2490,6 +2719,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://parks.seoul.go.kr/park/detailView.do?pIdx=6",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-75"
   },
   {
@@ -2523,6 +2755,9 @@
    },
    "verified": "2026-12-13",
    "sourceUrl": "https://www.mapo.go.kr/site/culture/tour/culture_onstop_tour_list",
+   "placeType": "street",
+   "verifiedAgeDays": 20,
+   "stale": true,
    "page": "https://koreatravelbible.com/open-today/#spot-76"
   },
   {
@@ -2556,6 +2791,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://korean.visitseoul.net/area/%EA%B2%BD%EB%A6%AC%EB%8B%A8%EA%B8%B8/KOP041784",
+   "placeType": "street",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-77"
   },
   {
@@ -2589,6 +2827,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.leeumhoam.org/leeum/info/visit",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-78"
   },
   {
@@ -2622,6 +2863,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://seoulsky.lotteworld.com/price/info/ticket",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-79"
   },
   {
@@ -2655,6 +2899,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitsealife.com/coex-seoul/plan-your-visit/before-you-visit/opening-hours/",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-80"
   },
   {
@@ -2688,6 +2935,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://mmca.go.kr/seoul/viewingInfo/information.do",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-81"
   },
   {
@@ -2721,6 +2971,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://bto.or.kr/kor/CMS/Contents/Contents.do?mCode=MN030",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-82"
   },
   {
@@ -2754,6 +3007,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.yeongdo.go.kr/00000/00007/00008.web?amode=view&gcode=1025&idx=330905",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-83"
   },
   {
@@ -2787,6 +3043,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.busanaircruise.co.kr/info/time?rank=2",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-84"
   },
   {
@@ -2820,6 +3079,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000202003001000&uc_seq=324",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-85"
   },
   {
@@ -2853,6 +3115,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.busanjin.go.kr/index.busanjin?menuCd=DOM_000001004001003000",
+   "placeType": "street",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-86"
   },
   {
@@ -2886,6 +3151,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.samjinfood.com/service/store_view.php?store=30",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-87"
   },
   {
@@ -2919,6 +3187,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "http://www.busanjin.go.kr/tour/index.busanjin?menuCd=DOM_000001002004001000",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-88"
   },
   {
@@ -2952,6 +3223,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.citizenpark.or.kr/03_com/com03.asp",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-89"
   },
   {
@@ -2985,6 +3259,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201003001000&uc_seq=294",
+   "placeType": "market",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-90"
   },
   {
@@ -3018,6 +3295,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201002001000&uc_seq=2370",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-91"
   },
   {
@@ -3051,6 +3331,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://m.blog.naver.com/korailblog/223266844645",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-92"
   },
   {
@@ -3084,6 +3367,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=47",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-93"
   },
   {
@@ -3117,6 +3403,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.siksinhot.com/P/448863",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-94"
   },
   {
@@ -3150,6 +3439,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500693",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-95"
   },
   {
@@ -3183,6 +3475,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.jeju.go.kr/jejuwnh/heritage/lavatube/manjanggul.htm",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-96"
   },
   {
@@ -3216,6 +3511,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500281",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-97"
   },
   {
@@ -3249,6 +3547,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://visitjeju.net/kr/detail/view?contentsid=CONT_000000000500466",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-98"
   },
   {
@@ -3282,6 +3583,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.seogwipo-maeilollemarket.com/",
+   "placeType": "market",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-99"
   },
   {
@@ -3315,6 +3619,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://eticket.seogwipo.go.kr/contents?bmcode=cheonjiyeon",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-100"
   },
   {
@@ -3348,6 +3655,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://wingsh.tistory.com/453",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-101"
   },
   {
@@ -3381,6 +3691,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000020142",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-102"
   },
   {
@@ -3414,6 +3727,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000018375",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-103"
   },
   {
@@ -3447,6 +3763,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001501",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-104"
   },
   {
@@ -3480,6 +3799,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500083",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-105"
   },
   {
@@ -3513,6 +3835,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500270&menuId=DOM_000001718000000000",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-106"
   },
   {
@@ -3546,6 +3871,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://www.airport.co.kr/jeju/index.do",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-107"
   },
   {
@@ -3579,6 +3907,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://visitjeju.net/kr/detail/view?contentsid=CONT_000000000500118",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-108"
   },
   {
@@ -3612,6 +3943,9 @@
    },
    "verified": "2027-01-02",
    "sourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=90866",
+   "placeType": "",
+   "verifiedAgeDays": 0,
+   "stale": false,
    "page": "https://koreatravelbible.com/open-today/#spot-109"
   }
  ]

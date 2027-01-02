@@ -6,7 +6,7 @@ Exit 1 on any failure so a scheduler/CI step can alert.
 390px overflow needs a real browser and is reported as SKIP here.
 """
 import ast, json, re, sys, urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KST = timezone(timedelta(hours=9))
@@ -17,6 +17,30 @@ def check(name, ok, detail=""):
 today = datetime.now(KST).date().isoformat()
 status = json.loads((ROOT/"hub/data/spot-status.json").read_text())
 check("spot-status today", status["meta"]["updated"] == today, status["meta"]["updated"])
+# 2027-01-02 (지하 1528행): a place whose own verified date is 7+ days behind the
+# stamp must show its last-checked date and elapsed days on /open-today/ — never a
+# bare status — and spots.json must carry the lag (weekly.behindDays).
+_sp_doc = json.loads((ROOT/"hub/data/spots.json").read_text())
+_sp = {s["no"]: s for s in _sp_doc["spots"]}
+_stamp = status["meta"]["updated"]
+_stale = [n for n, s in _sp.items() if s.get("verified")
+          and (date.fromisoformat(_stamp) - date.fromisoformat(s["verified"])).days >= 7]
+for f in ["open-today/index.html","ja/open-today/index.html","tw/open-today/index.html",
+          "es/open-today/index.html","cn/open-today/index.html"]:
+    t = (ROOT/f).read_text()
+    _miss = []
+    for n in _stale:
+        row = re.search(r'<tr id="spot-%d".*?</tr>' % n, t, re.S)
+        if not row or 'ktb-ot-stale' not in row.group(0):
+            _miss.append(str(n))
+    check(f + " stale rows carry days-ago", not _miss, ",".join(_miss[:5]))
+_wk = ((_sp_doc.get("meta") or {}).get("verifiedCoverage") or {}).get("weekly") or {}
+_want = max([(date.fromisoformat(_stamp) - date.fromisoformat(_sp[n]["verified"])).days
+             for n in _stale] or [0])
+check("spots.json weekly.behindDays matches verified dates", _wk.get("behindDays") == _want,
+      f"behindDays={_wk.get('behindDays')} want={_want}")
+check("spots.json meta.fields not overstated", "same fields for all 109" not in str((_sp_doc.get("meta") or {}).get("fields", "")),
+      "")
 for f in ["open-today/index.html","ja/open-today/index.html","tw/open-today/index.html",
           "es/open-today/index.html","cn/open-today/index.html"]:
     t = (ROOT/f).read_text()
