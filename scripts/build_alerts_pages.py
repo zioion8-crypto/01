@@ -2681,7 +2681,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'calm': False,
         'title': 'Sat 2 Jan: no closures; west-coast snow; Jeju flights hit',
         'desc': 'Saturday 2 Jan: none of the 109 closes. Heavy-snow warning Buan Wido-myeon; advisory west '
-                'coast·Jeju highlands; Jeju Airport 13 cancelled, 13 delayed.',
+                'coast·Jeju highlands; Jeju Airport 14 cancelled, 19 delayed.',
         'h1': 'Seoul, {en_day}: nobody closes, and the snow advisories move to the west coast as Jeju flights pile '
               'up',
         'badge': 'TODAY — NO REGULAR CLOSURE: 98 OPEN · 7 NOTICE · 4 UNCONFIRMED · HEAVY-SNOW WARNING JEONBUK (BUAN '
@@ -2695,7 +2695,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'NAKWOL-MYEON·HAENAM NORTH·SOUTH·WANDO EXCEPT YEOSEODO·MUAN NORTH 13:30 01-69; YEOSU 15:00 '
                  '01-71)·JEJU·ULLEUNGDO·DOKDO·GYEONGBUK (LIFT 21:00 01-76) · COLD-WAVE WARNING GANGWON '
                  '(CHEORWON)·BONGHWA MOUNTAIN · COLD-WAVE ADVISORY SEOUL·INCHEON·GYEONGGI · DRY ADVISORY BUSAN·ULSAN '
-                 '10:00 01-61 · JEJU AIRPORT 1 PRE-CANCELLED·13 CANCELLED·13 DELAYED (CODESHARE EXCLUDED) · INCHEON '
+                 '10:00 01-61 · JEJU AIRPORT 1 PRE-CANCELLED·14 CANCELLED·19 DELAYED (CODESHARE EXCLUDED) · INCHEON '
                  'WIND SHEAR 16:02–21:00 (2)',
         'sub': 'Checked {en_long}, {time} KST. Today is Saturday 2 January 2027, the first weekend of the year, and '
                'none of the checked 109 closes today on a regular day off: 98 are open, 7 open with a notice and the '
@@ -2713,25 +2713,25 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                'Galbi (#49), Jinju-jip (#53) and Kim Hee-seon Jeju Momguk (#102). The e-Arrival Card portal stays '
                'offline to 25 January 2027 — write the paper arrival card on the plane; Seoul Metro lists a protest '
                'at Seoul Station (Line 4) at 08:00 and at City Hall (Line 2) at 14:00 on Monday 4 January. Weather: '
-               'Weather: the KMA warning table at {time} KST (latest report 01-76, issued 18:00 today) has no '
-               'strong-wind warning in effect. A strong-wind advisory covers Seohaedo (Baengnyeongdo·Daecheongdo, '
-               'from 12:30, 01-66; lift 2 January night 21:00–24:00), Chungbuk (Danyang, from 15:30, 01-72; lift 3 '
-               'January dawn 03:00–06:00), Jeonbuk (Gunsan Eocheongdo from 14:30, 01-70; lift 21:00–24:00), '
-               'Jeonnam·Gwangju (Mokpo, Jindo, Yeonggwang Nakwol-myeon, Haenam north·south, Wando except Yeoseodo '
-               'and Muan north from 13:30, 01-69; Yeosu from 15:00, 01-71; lift 21:00–24:00 — Sinan except '
-               'Heuksan-myeon from 11:50, 01-65; Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo; lift 3 January '
-               'dawn 03:00–06:00), Jeju City west·north·east·mid-mountain and Seogwipo west (lift 21:00–24:00), '
-               'Ulleungdo·Dokdo (lift 3 January night 21:00–24:00) and Gyeongbuk (Yeongdeok·Pohang·Yeongyang '
-               'mountain·Bonghwa mountain·Uljin plains and mountain·Gyeongju mid-north·east·south·west; lifted at '
-               '21:00 by 01-76); the Gangwon advisory was lifted at 18:00 (01-76). A heavy-snow warning covers '
-               'Jeonbuk (Buan Wido-myeon, raised at 11:30, 01-64). A heavy-snow advisory covers Chungnam (Seocheon '
-               'from 16:10, 01-74; Boryeong islands from 11:10, 01-63), Jeonbuk (Gimje·Gunsan except Okdo-myeon from '
-               '17:30, 01-75; Gochang, Buan except Wido-myeon from 04:40, 01-52; Gunsan Okdo-myeon except Eocheongdo '
-               'from 08:30, 01-58; Gunsan Eocheongdo from 10:10, 01-62), Jeonnam·Gwangju (Yeonggwang Nakwol-myeon '
-               'from 09:30, 01-60; Hampyeong, Yeonggwang except Nakwol-myeon, Muan north·south from 06:00, 01-55) '
-               'and the Jeju highlands (from 17:00 on 31 December, 12-359); a preliminary heavy-snow advisory was '
-               'issued for Ulleungdo·Dokdo at 16:10 (01-7) for 21:00–24:00 tonight. Lifted today: Gimje·Jangsu at '
-               '07:00 (01-57); Imsil·Sunchang and Hamyang north-west at 08:30 (01-58); Gwangju west·east, Damyang, '
+               'the KMA warning table at {time} KST (latest report 01-76, issued 18:00 today) has no strong-wind '
+               'warning in effect. A strong-wind advisory covers Seohaedo (Baengnyeongdo·Daecheongdo, from 12:30, '
+               '01-66; lift 2 January night 21:00–24:00), Chungbuk (Danyang, from 15:30, 01-72; lift 3 January dawn '
+               '03:00–06:00), Jeonbuk (Gunsan Eocheongdo from 14:30, 01-70; lift 21:00–24:00), Jeonnam·Gwangju '
+               '(Mokpo, Jindo, Yeonggwang Nakwol-myeon, Haenam north·south, Wando except Yeoseodo and Muan north '
+               'from 13:30, 01-69; Yeosu from 15:00, 01-71; lift 21:00–24:00 — Sinan except Heuksan-myeon from '
+               '11:50, 01-65; Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo; lift 3 January dawn 03:00–06:00), '
+               'Jeju City west·north·east·mid-mountain and Seogwipo west (lift 21:00–24:00), Ulleungdo·Dokdo (lift 3 '
+               'January night 21:00–24:00) and Gyeongbuk (Yeongdeok·Pohang·Yeongyang mountain·Bonghwa mountain·Uljin '
+               'plains and mountain·Gyeongju mid-north·east·south·west; lifted at 21:00 by 01-76); the Gangwon '
+               'advisory was lifted at 18:00 (01-76). A heavy-snow warning covers Jeonbuk (Buan Wido-myeon, raised '
+               'at 11:30, 01-64). A heavy-snow advisory covers Chungnam (Seocheon from 16:10, 01-74; Boryeong '
+               'islands from 11:10, 01-63), Jeonbuk (Gimje·Gunsan except Okdo-myeon from 17:30, 01-75; Gochang, Buan '
+               'except Wido-myeon from 04:40, 01-52; Gunsan Okdo-myeon except Eocheongdo from 08:30, 01-58; Gunsan '
+               'Eocheongdo from 10:10, 01-62), Jeonnam·Gwangju (Yeonggwang Nakwol-myeon from 09:30, 01-60; '
+               'Hampyeong, Yeonggwang except Nakwol-myeon, Muan north·south from 06:00, 01-55) and the Jeju '
+               'highlands (from 17:00 on 31 December, 12-359); a preliminary heavy-snow advisory was issued for '
+               'Ulleungdo·Dokdo at 16:10 (01-7) for 21:00–24:00 tonight. Lifted today: Gimje·Jangsu at 07:00 '
+               '(01-57); Imsil·Sunchang and Hamyang north-west at 08:30 (01-58); Gwangju west·east, Damyang, '
                'Jangseong and Gokseong north at 09:30 (01-60); Seohaedo at 10:00 (01-61, issued 08:50, 01-59); '
                'Jeongeup at 13:00 (01-68); Hwasun, Naju south-east·north-west and Ulleungdo·Dokdo at 16:00 (01-73); '
                'Taean and Seosan at 16:10 (01-74). A cold-wave warning covers Gangwon (Cheorwon, taking effect at '
@@ -2744,37 +2744,40 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '(Sangju·Mungyeong·Yecheon·Yeongju·Uiseong·Cheongsong·Andong north·east-south·west, Yeongyang '
                'plain·mountain, Bonghwa plain, Uljin mountain) and Sejong north. A dry advisory covers the Gangwon '
                'east coast, Gyeongbuk (Yeongdeok·Pohang·Uljin mountain) and, from 10:00 (01-61), Busan and Ulsan. '
-               'Seoul is clear, −7 °C at {time} (feels −12 °C), north-west wind 13 km/h, humidity 51%; today mostly '
-               'clear, high −4 °C and low −10 °C, 0% precipitation; Sunday flurries at −1/−11 °C (36%), Monday '
-               'flurries 0/−6 °C (53%). Airports at 18:00 KST: Jeju showers, 3.9 °C (feels −0.7 °C), '
-               'north-north-west 19 kt, visibility 10 km or more, ceiling 2,500 ft (AMO 18:00) — AMO airport '
-               'advisories in effect at Jeju (3) to 20:00 on 2 January: wind shear (takeoff·landing direction) and '
-               'strong wind. The Korea Airports Corporation board for 2 January (read 18:28 KST; codeshare '
-               'duplicates excluded) lists 1 flight pre-cancelled (Air Busan BX8686 to Gimhae, 08:50 departure), 13 '
-               'cancelled (departures: Korean Air KE1604 07:50, Jin Air LJ7824 07:55, Jeju Air 7C302 08:20, Korean '
-               "Air KE1610 09:00 and T'way TW902 10:35 to Gwangju, Jin Air LJ7826 12:40 to Gunsan and LJ7918 16:00 "
-               "to Yeosu; arrivals: T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00 and Korean Air "
-               'KE1605 11:30 from Gwangju, Jin Air LJ7825 10:40 and LJ7827 15:20 from Gunsan) and 13 delayed '
-               "(departures: Jin Air LJ7590 17:40 and T'way TW810 19:15 to Daegu, Korean Air KE1276 18:30 and KE1284 "
-               '18:40 to Gimpo, Air Busan BX8962 18:55, Jeju Air 7C512 19:00 and Air Busan BX8970 19:50 to Gimhae; '
-               'arrivals: Korean Air KE1161 17:50 from Gimpo, Air Busan BX8961 18:15 from Gimhae and BX8159 19:10 '
-               'from Ulsan, Jin Air LJ7587 19:20 from Daegu, Korean Air KE1625 19:35 from Gwangju and Jeju Air 7C227 '
-               '20:25 from Cheongju). Counting every board row including codeshare duplicates, 16 flights are '
-               "cancelled (1 pre-cancelled) and 18 delayed. Gimhae's board (read 18:28 KST; codeshare duplicates "
-               'excluded) lists 5 flights pre-cancelled (Air Busan BX8056 14:50 and BX8064 18:20 to Gimpo, BX8686 '
-               '10:00 from Jeju, BX8053 17:45 and BX8059 21:15 from Gimpo), no cancellations and 10 delayed '
-               '(international departures: Air Busan BX515 17:55 to Fukuoka, Jin Air LJ531 20:40 to Guam and LJ763 '
-               '21:15 to Da Nang; domestic arrivals: Air Busan BX8962 19:55 and BX8970 21:05 from Jeju; '
-               'international arrivals: Korean Air KE1405 17:45 from Incheon, Jin Air LJ722 18:50 from Narita, LJ586 '
-               '19:35 from Taichung, LJ528 19:55 from Sapporo and Korean Air KE1409 20:45 from Incheon); counting '
-               'every row, 10 pre-cancelled and 22 delayed. Incheon: AMO 18:30: clear, −5.8 °C, feels −13.5 °C, '
-               'north-west 14 kt, visibility 10 km or more, no ceiling; AMO airport advisories in effect (2): wind '
-               'shear (landing direction) and wind shear (takeoff direction), 16:02–21:00 on 2 January. Its '
-               'departure board at airport.kr (updated 18:29 KST) lists 8 delayed departures — Eastar Jet ZE649 '
-               "18:40 (was 18:15) to Fukuoka, T'way TW249 18:55 (18:15) to Narita, Jeju Air 7C2623 18:55 (18:10) to "
-               'Singapore, Korean Air KE689 19:20 (18:50) to Phnom Penh (Delta DL7871 codeshare), Korean Air KE623 '
-               '19:35 (18:55) to Manila and KE735 19:35 (18:45) to Osaka Kansai (Delta DL7731 codeshare) — and no '
-               'cancellation (no full-day count is quoted).',
+               'Seoul is clear, −8 °C at {time} (feels −12 °C), north-west wind 11 km/h, humidity 56%; today mostly '
+               'clear, high −4 °C and low −10 °C, 0% precipitation; Sunday snow at −1/−11 °C (36%), Monday flurries '
+               '−1/−7 °C (46%). Airports at 20:00 KST: Jeju showers, 4.1 °C (feels −1.2 °C), north-north-west 19 kt, '
+               'visibility 10 km or more, ceiling 2,500 ft (AMO 20:00) — AMO airport advisories in effect at Jeju '
+               '(3): wind shear (takeoff·landing direction) to 06:00 on 3 January and strong wind to 02:00 on 3 '
+               'January. The Korea Airports Corporation board for 2 January (read 20:28 KST; codeshare duplicates '
+               'excluded) lists 1 flight pre-cancelled (Air Busan BX8686 to Gimhae, 08:50 departure), 14 cancelled '
+               '(departures: Korean Air KE1604 07:50, Jin Air LJ7824 07:55, Jeju Air 7C302 08:20, Korean Air KE1610 '
+               "09:00 and T'way TW902 10:35 to Gwangju, Jin Air LJ7826 12:40 to Gunsan and LJ7918 16:00 to Yeosu; "
+               "arrivals: T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00 and Korean Air KE1605 "
+               '11:30 from Gwangju, Jin Air LJ7825 10:40 and LJ7827 15:20 from Gunsan, and Korean Air KE1161 17:50 '
+               'from Gimpo) and 19 delayed (departures: Air Busan BX8970 19:50 and Korean Air KE1562 21:05 to '
+               'Gimhae, Aero K RF614 20:35 and Eastar Jet ZE716 21:45 to Cheongju, Korean Air KE1326 20:40, KE1334 '
+               "20:45, KE1342 20:50 and KE1284 21:10, Jeju Air 7C138 20:55 and 7C140 21:00, T'way TW730 21:05 and "
+               'Parata Air WE6504 21:10 to Gimpo, Korean Air KE2067 22:00 to Beijing; arrivals: Jeju Air 7C227 20:25 '
+               'from Cheongju, Jeju Air 7C139 20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 21:55 and KE1235 '
+               '22:15 from Gimpo, Korean Air KE1629 20:55 from Gwangju). Counting every board row including '
+               "codeshare duplicates, 17 flights are cancelled (1 pre-cancelled) and 20 delayed. Gimhae's board "
+               '(read 20:28 KST; codeshare duplicates excluded) lists 5 flights pre-cancelled (Air Busan BX8056 '
+               '14:50 and BX8064 18:20 to Gimpo, BX8686 10:00 from Jeju, BX8053 17:45 and BX8059 21:15 from Gimpo), '
+               'no cancellations and 6 delayed (international departures: Tigerair Taiwan IT607 21:00 to Taipei; '
+               'domestic arrivals: Air Busan BX8970 21:05 and Korean Air KE1562 22:05 from Jeju; international '
+               'arrivals: Jin Air LJ586 19:35 from Taichung, LJ528 19:55 from Sapporo and Korean Air KE1409 20:45 '
+               'from Incheon); counting every row, 10 pre-cancelled and 11 delayed. Incheon: AMO 20:30: clear, −6.4 '
+               '°C, feels −13.6 °C, north-west 12 kt, visibility 10 km or more, no ceiling; AMO airport advisories '
+               'in effect (2): wind shear (landing direction) and wind shear (takeoff direction), 16:02–21:00 on 2 '
+               'January. Its departure board at airport.kr (read 20:30 KST) lists 15 delayed departure rows (10 '
+               "flights) — Korean Air KE625 20:25 (was 20:05) to Manila, T'way TW033 20:35 (20:10) to Nha Trang, "
+               'Korean Air KE145 20:40 (20:20) to Changsha (Xiamen MF9082 and China Eastern MU8944 codeshares), Air '
+               'Seoul RS905 20:40 (20:10) to Guam, Eastar Jet ZE561 21:10 (20:50) to Nha Trang, Korean Air KE751 '
+               '21:20 (20:40) to Tokyo Haneda (Japan Airlines JL5256, Air France AF5366 and Virgin Atlantic VS5529 '
+               "codeshares), T'way TW307 21:40 (20:20) to Osaka Kansai, Korean Air KE403 22:00 (20:00) to Sydney, "
+               'Air Seoul RS095 22:25 (20:55) to Da Nang and Philippine Airlines PR403 23:00 (20:30) to Manila — and '
+               'no cancellation (no full-day count is quoted).',
         'status_b': 'Today, Saturday 2 January: none of the checked 109 closes on a regular day off — 98 open, 7 '
                     'open with a notice, 4 unconfirmed (checked weekly). The daily check on 2 January confirmed '
                     '105/109 (98 open, 7 open with a notice). Saturday hours: Gyeongbokgung 09:00–17:00 (last entry '
@@ -2783,10 +2786,10 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     '10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00, DDP 10:00–20:00. The N Seoul '
                     'Tower observatory is closed 1 January–31 March (cable car 10:00–23:00). Seoul Plaza ice rink '
                     '10:00–00:30 (₩1,000, to 9 February); Seoul Light Gwanghwamun 18:00–23:00 and Gwanghwamun Market '
-                    '17:30–22:30 (to 10 January); Cheonggyecheon lanterns 18:00–23:00 (to 31 January). Weather: '
-                    "Weather: no strong-wind warning is in effect — Gangwon's advisory was lifted at 18:00 and "
-                    "Gyeongbuk's lifts at 21:00 (01-76). A strong-wind advisory covers Seohaedo (12:30, 01-66), "
-                    'Chungbuk (Danyang 15:30, 01-72), Jeonbuk (Gunsan Eocheongdo 14:30, 01-70), Jeonnam·Gwangju '
+                    '17:30–22:30 (to 10 January); Cheonggyecheon lanterns 18:00–23:00 (to 31 January). Weather: no '
+                    "strong-wind warning is in effect — Gangwon's advisory was lifted at 18:00 and Gyeongbuk's lifts "
+                    'at 21:00 (01-76). A strong-wind advisory covers Seohaedo (12:30, 01-66), Chungbuk (Danyang '
+                    '15:30, 01-72), Jeonbuk (Gunsan Eocheongdo 14:30, 01-70), Jeonnam·Gwangju '
                     '(Mokpo·Jindo·Yeonggwang Nakwol-myeon·Haenam north·south·Wando except Yeoseodo·Muan north 13:30, '
                     '01-69; Yeosu 15:00, 01-71; Sinan except Heuksan-myeon 11:50, 01-65), Jeju (lift 21:00–24:00), '
                     'Ulleungdo·Dokdo and Gyeongbuk (lift 21:00). A heavy-snow warning covers Jeonbuk (Buan '
@@ -2799,12 +2802,12 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     'Samcheok·Goseong·Hongcheon·Yanggu mountains) and Bonghwa mountain; a cold-wave advisory covers '
                     'Seoul·Incheon (except Ongjin)·Gyeonggi and parts of Gangwon·Chungnam (Cheonan·Gyeryong; '
                     'Gongju·Cheongyang·Hongseong from 21:00)·Chungbuk·Gyeongbuk·Sejong north; a dry advisory covers '
-                    'Busan·Ulsan, the Gangwon east coast and Gyeongbuk. Jeju Airport 18:00: showers, 3.9 °C, '
-                    'north-north-west 19 kt, ceiling 2,500 ft; AMO advisories (3) to 20:00 on 2 January; the board '
-                    'for 2 January (18:28 KST, codeshare duplicates excluded) lists 1 flight pre-cancelled (BX8686 '
-                    'to Gimhae 08:50), 13 cancelled and 13 delayed (16 cancelled and 18 delayed counting every row); '
-                    'Gimhae 5 pre-cancelled·10 delayed; Incheon has 2 wind-shear advisories (16:02–21:00) and its '
-                    'departure board (18:29 KST) lists 8 delayed.',
+                    'Busan·Ulsan, the Gangwon east coast and Gyeongbuk. Jeju Airport 20:00: showers, 4.1 °C, '
+                    'north-north-west 19 kt, ceiling 2,500 ft; AMO advisories (3) to 06:00 on 3 January; the board '
+                    'for 2 January (20:28 KST, codeshare duplicates excluded) lists 1 flight pre-cancelled (BX8686 '
+                    'to Gimhae 08:50), 14 cancelled and 19 delayed (17 cancelled and 20 delayed counting every row); '
+                    'Gimhae 5 pre-cancelled·6 delayed; Incheon has 2 wind-shear advisories (16:02–21:00) and its '
+                    'departure board (read 20:30 KST) lists 15 delayed departure rows (10 flights).',
         'status_rows': [['Today, Sat 2 Jan',
                          'No regular closure: 98 open, 7 notice, 4 unconfirmed (105/109 checked 2 Jan). Saturday '
                          'hours: National Museum 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing '
@@ -2812,11 +2815,11 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          'Heavy-snow warning Buan Wido-myeon; advisory west coast·Jeju highlands; strong-wind '
                          'advisory Seohaedo·Danyang·Jeonnam coast·Jeju·Ulleungdo·Gyeongbuk.'],
                         ['Tomorrow, Sun 3 Jan',
-                         'Six Sunday closers shut (#1·10·39·49·53·102); Tongin Market open 11:00–16:00; flurries '
-                         '−1/−11 °C (36%). Jeju strong-wind advisories lift 2 Jan night 21:00–24:00; Gyeongbuk lifts '
-                         '21:00; Gangwon lifted 18:00.'],
+                         'Six Sunday closers shut (#1·10·39·49·53·102); Tongin Market open 11:00–16:00; snow −1/−11 '
+                         '°C (36%). Jeju strong-wind advisories lift 2 Jan night 21:00–24:00; Gyeongbuk lifts 21:00; '
+                         'Gangwon lifted 18:00.'],
                         ['Seoul today',
-                         'Clear, −7 °C at {time} (feels −12 °C), north-west wind 13 km/h, humidity 51%; today mostly '
+                         'Clear, −8 °C at {time} (feels −12 °C), north-west wind 11 km/h, humidity 56%; today mostly '
                          'clear, high −4 °C and low −10 °C, 0% precipitation; sunrise 07:46, sunset 17:24'],
                         ['Mon 4 – Thu 7 Jan',
                          'Mon 4: #35·41·61·78 + Tongin lunchbox cafe (Seoul Metro protest 08:00 Seoul Station, 14:00 '
@@ -2824,7 +2827,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'go_h': "Today's hours, and the week ahead",
         'go_lead': 'Saturday 2 January: nobody closes on a regular day off — 98 open, 7 notice, 4 unconfirmed; a '
                    'heavy-snow warning covers Buan Wido-myeon, a heavy-snow advisory covers Seocheon·Boryeong '
-                   'islands and Jeonbuk, and Jeju Airport has 13 cancelled and 13 delayed.',
+                   'islands and Jeonbuk, and Jeju Airport has 14 cancelled and 19 delayed.',
         'go': [['Today, Saturday 2 January',
                 'No regular closure: 98 open, 7 open with a notice, 4 unconfirmed. The daily check on 2 January '
                 'confirmed 105 of the 109; the four street-level anchors are checked weekly. Saturday hours: '
@@ -2859,8 +2862,8 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 'Seoul, Incheon (except Ongjin), Gyeonggi, parts of Gangwon, Chungnam (Cheonan·Gyeryong; '
                 'Gongju·Cheongyang·Hongseong east·west from 21:00 today by 01-61), Chungbuk, Gyeongbuk, Sejong '
                 'north. Dry advisory: Gangwon east coast, Gyeongbuk, Busan and Ulsan (from 10:00 by 01-61). Seoul: '
-                'clear, −7 °C at {time} (feels −12 °C), north-west 13 km/h, humidity 51%; today mostly clear −4/−10 '
-                '°C, 0%; Sunday flurries −1/−11 °C (36%).'],
+                'clear, −8 °C at {time} (feels −12 °C), north-west 11 km/h, humidity 56%; today mostly clear −4/−10 '
+                '°C, 0%; Sunday snow −1/−11 °C (36%).'],
                ['The week ahead',
                 'Sunday 3 January: six Sunday closers shut — Euljiro Golden Pork Belly Alley (#1), Namdaemun Market '
                 '(#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) and Kim Hee-seon Jeju Momguk (#102); '
@@ -2870,35 +2873,39 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 'Jagalchi Market close. Wednesday 6 January: Manjanggul and Jamae Guksu close. Thursday 7 January: '
                 'no closures.'],
                ['Jeju Airport and the airports today',
-                'Jeju at 18:00 KST: showers, 3.9 °C (feels −0.7 °C), north-north-west 19 kt, visibility 10 km or '
-                'more, ceiling 2,500 ft (AMO 18:00 observation). AMO airport advisories in effect at Jeju (re-read '
+                'Jeju at 20:00 KST: showers, 4.1 °C (feels −1.2 °C), north-north-west 19 kt, visibility 10 km or '
+                'more, ceiling 2,500 ft (AMO 20:00 observation). AMO airport advisories in effect at Jeju (re-read '
                 '{time} KST): 3 — wind shear (takeoff direction) and wind shear (landing direction) 22:02 on 31 '
-                'December – 20:00 on 2 January; strong wind 21:00 on 31 December – 20:00 on 2 January. Flights for 2 '
-                'January (Korea Airports Corporation board, read 18:28 KST; codeshare duplicates excluded): 1 flight '
-                'pre-cancelled (Air Busan BX8686, 08:50 to Gimhae); 13 cancelled (to Gwangju: Korean Air KE1604 '
+                'December – 06:00 on 3 January; strong wind 21:00 on 31 December – 02:00 on 3 January. Flights for 2 '
+                'January (Korea Airports Corporation board, read 20:28 KST; codeshare duplicates excluded): 1 flight '
+                'pre-cancelled (Air Busan BX8686, 08:50 to Gimhae); 14 cancelled (to Gwangju: Korean Air KE1604 '
                 "07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; to Gunsan: Jin Air LJ7824 "
                 "07:55, LJ7826 12:40; to Yeosu: Jin Air LJ7918 16:00; from Gwangju: T'way TW901 09:55, Korean Air "
                 'KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; from Gunsan: Jin Air LJ7825 10:40, '
-                "LJ7827 15:20) and 13 delayed (to Daegu: Jin Air LJ7590 17:40, T'way TW810 19:15; to Gimpo: Korean "
-                'Air KE1276 18:30, KE1284 18:40; to Gimhae: Air Busan BX8962 18:55, Jeju Air 7C512 19:00, Air Busan '
-                'BX8970 19:50; from Gimpo: Korean Air KE1161 17:50; from Gimhae: Air Busan BX8961 18:15; from Ulsan: '
-                'Air Busan BX8159 19:10; from Daegu: Jin Air LJ7587 19:20; from Gwangju: Korean Air KE1625 19:35; '
-                'from Cheongju: Jeju Air 7C227 20:25). Counting every board row including codeshare duplicates: 16 '
-                'cancelled (1 pre-cancelled) and 18 delayed. Incheon at 18:30 (AMO): clear, −5.8 °C, feels −13.5 °C, '
-                'north-west 14 kt, visibility 10 km or more, no ceiling; AMO airport advisories in effect (2): wind '
-                'shear (landing·takeoff direction) 16:02–21:00 on 2 January. Its departure board (airport.kr, '
-                'updated 18:29 KST) lists 8 delayed — ZE649 18:40 (was 18:15) to Fukuoka, TW249 18:55 (18:15) to '
-                'Narita, 7C2623 18:55 (18:10) to Singapore, KE689 19:20 (18:50) to Phnom Penh and its Delta '
-                'codeshare DL7871, KE623 19:35 (18:55) to Manila, KE735 19:35 (18:45) to Osaka Kansai and its Delta '
-                'codeshare DL7731 — and no cancellation. Gimhae at 18:00: partly cloudy, 1.0 °C (feels −5.4 °C), '
-                'north-west 14 kt, visibility 10 km or more, ceiling 5,000 ft (AMO 18:00), no advisory; its board '
-                '(read 18:28 KST; codeshare duplicates excluded) lists 5 flights pre-cancelled — Air Busan BX8056 '
-                '14:50 and BX8064 18:20 to Gimpo, BX8686 10:00 from Jeju, BX8053 17:45 and BX8059 21:15 from Gimpo — '
-                'no cancellations and 10 delayed — international departures: Air Busan BX515 17:55 to Fukuoka, Jin '
-                'Air LJ531 20:40 to Guam, LJ763 21:15 to Da Nang; domestic arrivals: Air Busan BX8962 19:55 and '
-                'BX8970 21:05 from Jeju; international arrivals: Korean Air KE1405 17:45 from Incheon, Jin Air LJ722 '
-                '18:50 from Narita, LJ586 19:35 from Taichung, LJ528 19:55 from Sapporo, Korean Air KE1409 20:45 '
-                'from Incheon. Counting every row: 10 pre-cancelled and 22 delayed.'],
+                'LJ7827 15:20; from Gimpo: Korean Air KE1161 17:50) and 19 delayed (to Gimhae: Air Busan BX8970 '
+                '19:50, Korean Air KE1562 21:05; to Cheongju: Aero K RF614 20:35, Eastar Jet ZE716 21:45; to Gimpo: '
+                "Korean Air KE1326 20:40, KE1334 20:45, KE1342 20:50, Jeju Air 7C138 20:55, 7C140 21:00, T'way TW730 "
+                '21:05, Parata Air WE6504 21:10, Korean Air KE1284 21:10; to Beijing: Korean Air KE2067 22:00; from '
+                'Cheongju: Jeju Air 7C227 20:25; from Gimpo: Jeju Air 7C139 20:40, Eastar Jet ZE225 21:10, Korean '
+                'Air KE1223 21:55, KE1235 22:15; from Gwangju: Korean Air KE1629 20:55). Counting every board row '
+                'including codeshare duplicates: 17 cancelled (1 pre-cancelled) and 20 delayed. Incheon at 20:30 '
+                '(AMO): clear, −6.4 °C, feels −13.6 °C, north-west 12 kt, visibility 10 km or more, no ceiling; AMO '
+                'airport advisories in effect (2): wind shear (landing·takeoff direction) 16:02–21:00 on 2 January. '
+                'Its departure board (airport.kr, read 20:30 KST) lists 15 delayed departure rows (10 flights) — '
+                "Korean Air KE625 20:25 (was 20:05) to Manila, T'way TW033 20:35 (20:10) to Nha Trang, Korean Air "
+                'KE145 20:40 (20:20) to Changsha (Xiamen MF9082 and China Eastern MU8944 codeshares), Air Seoul '
+                'RS905 20:40 (20:10) to Guam, Eastar Jet ZE561 21:10 (20:50) to Nha Trang, Korean Air KE751 21:20 '
+                '(20:40) to Tokyo Haneda (Japan Airlines JL5256, Air France AF5366 and Virgin Atlantic VS5529 '
+                "codeshares), T'way TW307 21:40 (20:20) to Osaka Kansai, Korean Air KE403 22:00 (20:00) to Sydney, "
+                'Air Seoul RS095 22:25 (20:55) to Da Nang and Philippine Airlines PR403 23:00 (20:30) to Manila — '
+                'and no cancellation. Gimhae at 20:00: clear, −1.0 °C (feels −6.2 °C), north-west 7 kt, visibility '
+                '10 km or more, ceiling 5,000 ft (AMO 20:00), no advisory; its board (read 20:28 KST; codeshare '
+                'duplicates excluded) lists 5 flights pre-cancelled — Air Busan BX8056 14:50 and BX8064 18:20 to '
+                'Gimpo, BX8686 10:00 from Jeju, BX8053 17:45 and BX8059 21:15 from Gimpo — no cancellations and 6 '
+                'delayed — international departures: Tigerair Taiwan IT607 21:00 to Taipei; domestic arrivals: Air '
+                'Busan BX8970 21:05 and Korean Air KE1562 22:05 from Jeju; international arrivals: Jin Air LJ586 '
+                '19:35 from Taichung, LJ528 19:55 from Sapporo, Korean Air KE1409 20:45 from Incheon. Counting every '
+                'row: 10 pre-cancelled and 11 delayed.'],
                ['Today in Seoul',
                 'Saturday hours: the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul '
                 '10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (last entry 19:00), DDP 10:00–20:00, '
@@ -2912,10 +2919,10 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '(amo.kma.go.kr), the Jeju flight board (airport.co.kr/jeju) and the palace rule — each row links '
                 'its source at the foot of this page.']],
         'wx_h': 'Seoul today: mostly clear, −4/−10 °C, 0% precipitation',
-        'wx_b': '{time} is clear, −7 °C (feels −12 °C), north-west wind 13 km/h, humidity 51%. Today (2 January) is '
-                'mostly clear — high −4 °C, low −10 °C, 0% chance of precipitation. Sunday flurries −1/−11 °C (36%); '
-                'Monday flurries 0/−6 °C (53%); Tuesday clear −2/−9 °C (25%); Wednesday snow −1/−9 °C (59%); '
-                'Thursday clear −5/−14 °C (0%). Sunrise 07:46, sunset 17:24.',
+        'wx_b': '{time} is clear, −8 °C (feels −12 °C), north-west wind 11 km/h, humidity 56%. Today (2 January) is '
+                'mostly clear — high −4 °C, low −10 °C, 0% chance of precipitation. Sunday snow −1/−11 °C (36%); '
+                'Monday flurries −1/−7 °C (46%); Tuesday clear −2/−9 °C (29%); Wednesday snow 0/−9 °C (61%); '
+                'Thursday clear −6/−13 °C (0%). Sunrise 07:46, sunset 17:24.',
         'act': [['Seoul, Incheon and Gyeonggi weather',
                  'KMA warning table at {time} KST (latest report 01-76, 18:00): no strong-wind warning in effect '
                  '(Gangwon lifted 18:00, Gyeongbuk lifts 21:00 by 01-76); strong-wind advisory Seohaedo (12:30, '
@@ -2941,19 +2948,21 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'rink 10:00–00:30, Seoul Light Gwanghwamun 18:00–23:00, Gwanghwamun Market 17:30–22:30, '
                  'Cheonggyecheon lanterns 18:00–23:00.'],
                 ['Jeju Airport today',
-                 'Jeju at 18:00: showers, 3.9 °C (feels −0.7 °C), north-north-west 19 kt, ceiling 2,500 ft (AMO '
-                 '18:00); AMO advisories 3 to 20:00 on 2 January — wind shear (takeoff·landing direction) and strong '
-                 'wind. KAC board for 2 January (read 18:28 KST; codeshare duplicates excluded): 1 flight '
-                 'pre-cancelled (Air Busan BX8686, 08:50 to Gimhae), 13 cancelled (to Gwangju: Korean Air KE1604 '
-                 "07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; to Gunsan: Jin Air LJ7824 "
-                 "07:55, LJ7826 12:40; to Yeosu: Jin Air LJ7918 16:00; from Gwangju: T'way TW901 09:55, Korean Air "
-                 'KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; from Gunsan: Jin Air LJ7825 10:40, '
-                 "LJ7827 15:20) and 13 delayed (to Daegu: Jin Air LJ7590 17:40, T'way TW810 19:15; to Gimpo: Korean "
-                 'Air KE1276 18:30, KE1284 18:40; to Gimhae: Air Busan BX8962 18:55, Jeju Air 7C512 19:00, Air Busan '
-                 'BX8970 19:50; from Gimpo: Korean Air KE1161 17:50; from Gimhae: Air Busan BX8961 18:15; from '
-                 'Ulsan: Air Busan BX8159 19:10; from Daegu: Jin Air LJ7587 19:20; from Gwangju: Korean Air KE1625 '
-                 '19:35; from Cheongju: Jeju Air 7C227 20:25). Counting every board row including codeshare '
-                 'duplicates: 16 cancelled and 18 delayed. Check the airline before leaving.'],
+                 'Jeju at 20:00: showers, 4.1 °C (feels −1.2 °C), north-north-west 19 kt, ceiling 2,500 ft (AMO '
+                 '20:00); AMO advisories 3 — wind shear (takeoff·landing direction) to 06:00 on 3 January and strong '
+                 'wind to 02:00 on 3 January. KAC board for 2 January (read 20:28 KST; codeshare duplicates '
+                 'excluded): 1 flight pre-cancelled (Air Busan BX8686, 08:50 to Gimhae), 14 cancelled (to Gwangju: '
+                 "Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; to "
+                 "Gunsan: Jin Air LJ7824 07:55, LJ7826 12:40; to Yeosu: Jin Air LJ7918 16:00; from Gwangju: T'way "
+                 'TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; from Gunsan: '
+                 'Jin Air LJ7825 10:40, LJ7827 15:20; from Gimpo: Korean Air KE1161 17:50) and 19 delayed (to '
+                 'Gimhae: Air Busan BX8970 19:50, Korean Air KE1562 21:05; to Cheongju: Aero K RF614 20:35, Eastar '
+                 'Jet ZE716 21:45; to Gimpo: Korean Air KE1326 20:40, KE1334 20:45, KE1342 20:50, Jeju Air 7C138 '
+                 "20:55, 7C140 21:00, T'way TW730 21:05, Parata Air WE6504 21:10, Korean Air KE1284 21:10; to "
+                 'Beijing: Korean Air KE2067 22:00; from Cheongju: Jeju Air 7C227 20:25; from Gimpo: Jeju Air 7C139 '
+                 '20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 21:55, KE1235 22:15; from Gwangju: Korean Air '
+                 'KE1629 20:55). Counting every board row including codeshare duplicates: 17 cancelled and 20 '
+                 'delayed. Check the airline before leaving.'],
                 ['Tomorrow, Sunday',
                  'Six places close for their Sunday day off — Euljiro Golden Pork Belly Alley (#1), Namdaemun Market '
                  '(#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) and Kim Hee-seon Jeju Momguk '
@@ -2978,13 +2987,14 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '06:00–18:00 daily and closes on the first Monday of the month (next 5 January).'],
                 ['How busy is Incheon Airport today?',
                  'No crowding forecast is quoted for today — the live departure and arrival boards are at '
-                 'airport.kr. Incheon at 18:30 KST (AMO): clear, −5.8 °C (feels −13.5 °C), north-west 14 kt, '
+                 'airport.kr. Incheon at 20:30 KST (AMO): clear, −6.4 °C (feels −13.6 °C), north-west 12 kt, '
                  'visibility 10 km or more; AMO airport advisories in effect (2): wind shear (landing·takeoff '
-                 'direction) 16:02–21:00. Its departure board (airport.kr, updated 18:29 KST) lists 8 delayed '
-                 'flights — ZE649 to Fukuoka, TW249 to Narita, 7C2623 to Singapore, KE689 to Phnom Penh (DL7871), '
-                 'KE623 to Manila, KE735 to Osaka Kansai (DL7731) — and no cancellation. Gimhae at 18:00: partly '
-                 'cloudy, 1.0 °C, north-west 14 kt, no advisory; its board (18:28 KST) lists 5 pre-cancelled·10 '
-                 'delayed and no cancellation.'],
+                 'direction) 16:02–21:00. Its departure board (airport.kr, read 20:30 KST) lists 15 delayed '
+                 'departure rows for 10 flights — KE625 to Manila, TW033 to Nha Trang, KE145 to Changsha '
+                 '(MF9082·MU8944), RS905 to Guam, ZE561 to Nha Trang, KE751 to Tokyo Haneda (JL5256·AF5366·VS5529), '
+                 'TW307 to Osaka Kansai, KE403 to Sydney, RS095 to Da Nang, PR403 to Manila — and no cancellation. '
+                 'Gimhae at 20:00: clear, −1.0 °C, north-west 7 kt, no advisory; its board (20:28 KST) lists 5 '
+                 'pre-cancelled·6 delayed and no cancellation.'],
                 ['Is there a weather warning today?',
                  'No warning — only advisories. The KMA table at {time} KST (latest report 01-76, 18:00) has no '
                  "strong-wind warning; Gangwon's advisory was lifted at 18:00 and Gyeongbuk's lifts at 21:00 "
@@ -3007,36 +3017,38 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'city·Damyang·Jangseong·Gokseong north 09:30, Seohaedo 10:00, Jeongeup 13:00, Hwasun·Naju '
                  'south-east·north-west·Ulleungdo·Dokdo 16:00, Taean·Seosan 16:10, Gangwon strong wind 18:00.'],
                 ['Are Jeju Airport flights back to normal today?',
-                 'No — 13 flights are cancelled and 13 delayed. The Korea Airports Corporation board for 2 January '
-                 '(read 18:28 KST; codeshare duplicates excluded) lists 1 flight pre-cancelled — Air Busan BX8686, '
-                 '08:50 to Gimhae — 13 cancelled (to Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean '
+                 'No — 13 flights are cancelled and 19 delayed. The Korea Airports Corporation board for 2 January '
+                 '(read 20:28 KST; codeshare duplicates excluded) lists 1 flight pre-cancelled — Air Busan BX8686, '
+                 '08:50 to Gimhae — 14 cancelled (to Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean '
                  "Air KE1610 09:00, T'way TW902 10:35; to Gunsan: Jin Air LJ7824 07:55, LJ7826 12:40; to Yeosu: Jin "
                  "Air LJ7918 16:00; from Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, "
-                 'Korean Air KE1605 11:30; from Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20) and 13 delayed (to '
-                 "Daegu: Jin Air LJ7590 17:40, T'way TW810 19:15; to Gimpo: Korean Air KE1276 18:30, KE1284 18:40; "
-                 'to Gimhae: Air Busan BX8962 18:55, Jeju Air 7C512 19:00, Air Busan BX8970 19:50; from Gimpo: '
-                 'Korean Air KE1161 17:50; from Gimhae: Air Busan BX8961 18:15; from Ulsan: Air Busan BX8159 19:10; '
-                 'from Daegu: Jin Air LJ7587 19:20; from Gwangju: Korean Air KE1625 19:35; from Cheongju: Jeju Air '
-                 '7C227 20:25). Counting every board row including codeshare duplicates: 16 cancelled and 18 '
-                 'delayed. AMO airport advisories for Jeju (3) run to 20:00 on 2 January — wind shear '
-                 '(takeoff·landing direction) and strong wind — and the 18:00 observation is showers, 3.9 °C, '
-                 'north-north-west 19 kt. Check the airline before leaving.']],
+                 'Korean Air KE1605 11:30; from Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20; from Gimpo: Korean Air '
+                 'KE1161 17:50) and 19 delayed (to Gimhae: Air Busan BX8970 19:50, Korean Air KE1562 21:05; to '
+                 'Cheongju: Aero K RF614 20:35, Eastar Jet ZE716 21:45; to Gimpo: Korean Air KE1326 20:40, KE1334 '
+                 "20:45, KE1342 20:50, Jeju Air 7C138 20:55, 7C140 21:00, T'way TW730 21:05, Parata Air WE6504 "
+                 '21:10, Korean Air KE1284 21:10; to Beijing: Korean Air KE2067 22:00; from Cheongju: Jeju Air 7C227 '
+                 '20:25; from Gimpo: Jeju Air 7C139 20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 21:55, KE1235 '
+                 '22:15; from Gwangju: Korean Air KE1629 20:55). Counting every board row including codeshare '
+                 'duplicates: 17 cancelled and 20 delayed. AMO airport advisories for Jeju (3) run to 06:00 on 3 '
+                 'January for wind shear (takeoff·landing direction) and to 02:00 on 3 January for strong wind — and '
+                 'the 20:00 observation is showers, 4.1 °C, north-north-west 19 kt. Check the airline before '
+                 'leaving.']],
         'city': [['What to wear',
                   'About −4 °C at its warmest and −10 °C at night, mostly clear with a north-west wind: a warm '
-                  'winter coat, gloves, a scarf and shoes with grip for ice. Sunday brings flurries at −1/−11 °C '
-                  '(36%), so keep the gloves.']],
+                  'winter coat, gloves, a scarf and shoes with grip for ice. Sunday brings snow at −1/−11 °C (36%), '
+                  'so keep the gloves.']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   'the Seoul forecast for today, 2 January: mostly clear, −4 °C high and −10 °C low, 0% chance of '
-                  'precipitation; clear at {time}, −7 °C (feels −12 °C), north-west wind 13 km/h, humidity 51%; '
-                  'Sunday flurries −1/−11 °C (36%)']]]},
+                  'precipitation; clear at {time}, −8 °C (feels −12 °C), north-west wind 11 km/h, humidity 56%; '
+                  'Sunday snow −1/−11 °C (36%)']]]},
  'ja': {'for': '2027-01-02',
         'calm': False,
         'title': '1/2（土）：休業なし・西海岸大雪警報・済州便乱れ',
         'desc': '1月2日（土）、確認済み109か所に定期休業はありません。大雪警報 扶安蝟島面、大雪注意報 忠南·全北·全南光州·済州山間、強風注意報 '
-                '西海5島·全南·済州。済州空港は事前欠航1·欠航13·遅延13便。',
+                '西海5島·全南·済州。済州空港は事前欠航1·欠航14·遅延19便。',
         'h1': 'ソウル、{cjk_day}：休業はなく、大雪注意報は西海岸へ移り、済州の便が乱れています',
         'badge': '本日 — 定期休業なし：98営業 · 7お知らせ · 4未確認 · 大雪警報 全北（扶安蝟島面 11:30 第01-64号）· 大雪注意報 忠南（舒川 16:10 第01-74号／保寧島嶼 '
                  '11:10 第01-63号）、全北（金堤·群山(玉島面を除く) 17:30 第01-75号、高敞·扶安(蝟島面を除く) 04:40 第01-52号、群山玉島面(於青島を除く) 08:30 '
@@ -3044,7 +3056,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '大雪予備特報 鬱陵島·独島 21:00–24:00（第01-7号）· 強風警報なし · 強風注意報 西海5島 12:30（第01-66号）·忠北丹陽 15:30（第01-72号）·全北群山於青島 '
                  '14:30（第01-70号）·全南光州（木浦·珍島·霊光落月面·海南北部·南部·莞島(麗瑞島を除く)·務安北部 13:30 第01-69号、麗水 15:00 '
                  '第01-71号）·済州·鬱陵島·独島·慶北（21:00解除 第01-76号）· 寒波警報 江原（鉄原）·奉化山間 · 寒波注意報 ソウル·仁川·京畿 · 乾燥注意報 釜山·蔚山 10:00 '
-                 '第01-61号 · 済州空港 事前欠航1·欠航13·遅延13（共同運航の重複を除く）· 仁川ウインドシアー 16:02–21:00（2件）',
+                 '第01-61号 · 済州空港 事前欠航1·欠航14·遅延19（共同運航の重複を除く）· 仁川ウインドシアー 16:02–21:00（2件）',
         'sub': '確認 {es_long} {time} '
                'KST。今日は2027年1月2日（土）、年の最初の週末で、確認済み109か所のうち定期休業で閉まる場所はありません：98か所が営業、7か所がお知らせ付きで営業、4か所は未確認です。本日の毎日確認で105/109を確認（営業98・お知らせ付き7）、残り4か所は毎週確認する路上の目印です。土曜日の時間：景福宮 '
                '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟の一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 '
@@ -3054,7 +3066,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '— '
                '乙支路サンスカプサン＆路地サムギョプサル（#1）、南大門市場（#10）、ヤンデジャン（#39）、デソンカルビ（#49）、ジンジュチプ（#53）、キム・ヒソン済州モムグク（#102）。e-Arrival '
                'Card（電子入国申告）のポータルは2027年1月25日まで停止中です — '
-               '機内で紙の入国申告書を記入してください。ソウル交通公社は1月4日（月）08:00にソウル駅（4号線）、14:00に市庁（2号線）での集会を告知しています。天気：天気：{time} '
+               '機内で紙の入国申告書を記入してください。ソウル交通公社は1月4日（月）08:00にソウル駅（4号線）、14:00に市庁（2号線）での集会を告知しています。天気：{time} '
                'KST時点の気象庁特報現況（最新は本日18:00発表の第01-76号）で強風警報は発効していません。強風注意報は西海5島（白翎島·大青島、12:30 第01-66号。解除予想 '
                '2日夜21:00–24:00）、忠北（丹陽、15:30 第01-72号。解除予想 3日未明03:00–06:00）、全北（群山於青島、14:30 第01-70号。解除予想 '
                '21:00–24:00）、全南光州（木浦·珍島·霊光落月面·海南北部·南部·莞島(麗瑞島を除く)·務安北部 13:30 第01-69号、麗水 15:00 第01-71号。解除予想 '
@@ -3069,30 +3081,32 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '第01-61号）、全北（井邑）13:00（第01-68号）、全南光州（和順·羅州東南部·西北部）と鬱陵島·独島 '
                '16:00（第01-73号）、忠南（泰安·瑞山）16:10（第01-74号）。寒波警報は江原（鉄原 — 本日21:00発効 '
                '第01-61号、三陟山間·高城山間·洪川山間·楊口山間）と奉化山間（慶北）。寒波注意報はソウル、仁川（甕津を除く）、京畿、江原の一部（太白·寧越·横城·原州·華川·春川、東海·束草·襄陽山間、平昌平地·山間、江陵山間、旌善平地·山間、洪川·楊口·麟蹄平地、麟蹄山間）、忠南（天安·鶏龍、公州·青陽·洪城東部·西部は本日21:00から '
-               '第01-61号）、忠北、慶北（尚州·聞慶·醴泉·栄州·義城·青松·安東北部·東南部·西部、英陽平地·山間、奉化平地、蔚珍山間）、世宗北部。乾燥注意報は江原東海岸、慶北（盈徳·浦項·蔚珍山間）、そして10:00から釜山·蔚山（第01-61号）です。ソウルは晴れ、{time}時点−7℃（体感−12℃）、北西の風13km/h、湿度51%。本日は晴れ '
-               '— 最高−4℃·最低−10℃、降水0%。日曜は雪 −1/−11℃（36%）、月曜は雪 0/−6℃（53%）。空港 18:00 '
-               'KST：済州は通り雨、3.9℃（体感−0.7℃）、北北西19kt、視程10km以上、雲底2,500ft（AMO '
-               '18:00）。航空気象庁の空港特報は済州に3件、2日20:00まで発効中（ウインドシアー離陸·着陸方向、強風）。韓国空港公社の2日ボード（18:28 '
-               'KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 08:50 金海行き）、欠航13便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 '
+               '第01-61号）、忠北、慶北（尚州·聞慶·醴泉·栄州·義城·青松·安東北部·東南部·西部、英陽平地·山間、奉化平地、蔚珍山間）、世宗北部。乾燥注意報は江原東海岸、慶北（盈徳·浦項·蔚珍山間）、そして10:00から釜山·蔚山（第01-61号）です。ソウルは晴れ、{time}時点−8℃（体感−12℃）、北西の風11km/h、湿度56%。本日は晴れ '
+               '— 最高−4℃·最低−10℃、降水0%。日曜は雪 −1/−11℃（36%）、月曜は雪 −1/−7℃（46%）。空港 20:00 '
+               'KST：済州は通り雨、4.1℃（体感−1.2℃）、北北西19kt、視程10km以上、雲底2,500ft（AMO '
+               '20:00）。航空気象庁の空港特報は済州に3件発効中（ウインドシアー離陸·着陸方向は1月3日06:00まで、強風は1月3日02:00まで）。韓国空港公社の2日ボード（20:28 '
+               'KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 08:50 金海行き）、欠航14便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 '
                '08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 10:35／群山行き：ジンエアー LJ7824 07:55、LJ7826 12:40／麗水行き：ジンエアー LJ7918 '
                '16:00／光州発：ティーウェイ TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30／群山発：ジンエアー LJ7825 '
-               '10:40、LJ7827 15:20）、遅延13便（大邱行き：ジンエアー LJ7590 17:40、ティーウェイ TW810 19:15／金浦行き：大韓航空 KE1276 18:30、KE1284 '
-               '18:40／金海行き：エア釜山 BX8962 18:55、チェジュ航空 7C512 19:00、エア釜山 BX8970 19:50／金浦発：大韓航空 KE1161 17:50／金海発：エア釜山 '
-               'BX8961 18:15／蔚山発：エア釜山 BX8159 19:10／大邱発：ジンエアー LJ7587 19:20／光州発：大韓航空 KE1625 19:35／清州発：チェジュ航空 7C227 '
-               '20:25）。共同運航の重複も含めた全行では欠航16便（事前欠航1を含む）·遅延18便。金海ボード（18:28 KST読み取り、共同運航の重複を除く）は事前欠航5便（エア釜山 BX8056 '
-               '14:50·BX8064 18:20 金浦行き、BX8686 10:00 済州発、BX8053 17:45·BX8059 21:15 金浦発）、欠航なし、遅延10便（国際線出発：エア釜山 BX515 '
-               '17:55 福岡行き、ジンエアー LJ531 20:40 グアム行き、LJ763 21:15 ダナン行き／国内線到着：エア釜山 BX8962 19:55·BX8970 21:05 '
-               '済州発／国際線到着：大韓航空 KE1405 17:45 仁川発、ジンエアー LJ722 18:50 成田発、LJ586 19:35 台中発、LJ528 19:55 札幌発、大韓航空 KE1409 '
-               '20:45 仁川発）。全行では事前欠航10便·遅延22便。仁川：AMO '
-               '18:30：晴れ、−5.8℃（体感−13.5℃）、北西14kt、視程10km以上、雲底なし。AMO空港特報が2件発効中（ウインドシアー着陸方向·離陸方向、16:02–21:00）。仁川の出発ボード（airport.kr、18:29 '
-               'KST更新）は遅延8便 — イースター航空 ZE649 18:40（旧18:15）福岡行き、ティーウェイ TW249 18:55（旧18:15）成田行き、チェジュ航空 7C2623 '
-               '18:55（旧18:10）シンガポール行き、大韓航空 KE689 19:20（旧18:50）プノンペン行き（デルタ DL7871 共同運航）、大韓航空 KE623 '
-               '19:35（旧18:55）マニラ行き、KE735 19:35（旧18:45）大阪関西行き（デルタ DL7731 共同運航）— で、欠航はありません（終日の集計は引用しません）。',
+               '10:40、LJ7827 15:20／金浦発：大韓航空 KE1161 17:50）、遅延19便（金海行き：エア釜山 BX8970 19:50、大韓航空 KE1562 21:05／清州行き：エアロK '
+               'RF614 20:35、イースター航空 ZE716 21:45／金浦行き：大韓航空 KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、チェジュ航空 '
+               '7C138 20:55、7C140 21:00、ティーウェイ TW730 21:05、パラタ航空 WE6504 21:10／北京行き：大韓航空 KE2067 22:00／清州発：チェジュ航空 '
+               '7C227 20:25／金浦発：チェジュ航空 7C139 20:40、イースター航空 ZE225 21:10、大韓航空 KE1223 21:55、KE1235 22:15／光州発：大韓航空 '
+               'KE1629 20:55）。共同運航の重複も含めた全行では欠航17便（事前欠航1を含む）·遅延20便。金海ボード（20:28 KST読み取り、共同運航の重複を除く）は事前欠航5便（エア釜山 '
+               'BX8056 14:50·BX8064 18:20 金浦行き、BX8686 10:00 済州発、BX8053 17:45·BX8059 21:15 '
+               '金浦発）、欠航なし、遅延6便（国際線出発：タイガーエア台湾 IT607 21:00 台北行き／国内線到着：エア釜山 BX8970 21:05·大韓航空 KE1562 22:05 '
+               '済州発／国際線到着：ジンエアー LJ586 19:35 台中発、LJ528 19:55 札幌発、大韓航空 KE1409 20:45 仁川発）。全行では事前欠航10便·遅延11便。仁川：AMO '
+               '20:30：晴れ、−6.4℃（体感−13.6℃）、北西12kt、視程10km以上、雲底なし。AMO空港特報が2件発効中（ウインドシアー着陸方向·離陸方向、16:02–21:00）。仁川の出発ボード（airport.kr、20:30 '
+               'KST読み取り）は遅延15便（10便） — 大韓航空 KE625 20:25（旧20:05）マニラ行き、ティーウェイ TW033 20:35（旧20:10）ニャチャン行き、大韓航空 KE145 '
+               '20:40（旧20:20）長沙行き（廈門航空 MF9082·中国東方航空 MU8944 共同運航）、エアソウル RS905 20:40（旧20:10）グアム行き、イースター航空 ZE561 '
+               '21:10（旧20:50）ニャチャン行き、大韓航空 KE751 21:20（旧20:40）東京·羽田行き（日本航空 JL5256·エールフランス AF5366·ヴァージン・アトランティック航空 '
+               'VS5529 共同運航）、ティーウェイ TW307 21:40（旧20:20）大阪関西行き、大韓航空 KE403 22:00（旧20:00）シドニー行き、エアソウル RS095 '
+               '22:25（旧20:55）ダナン行き、フィリピン航空 PR403 23:00（旧20:30）マニラ行き — で、欠航はありません（終日の集計は引用しません）。',
         'status_b': '本日1月2日（土）：確認済み109か所に定期休業はなく、98か所が営業・7か所がお知らせ付き・4か所は未確認です。本日の毎日確認は105/109確認（営業98·お知らせ付き7）、残り4か所は毎週確認です。土曜日の時間：景福宮 '
                     '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30）、国立中央博物館 '
                     '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                     '10:00–20:00、DDP '
-                    '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー10:00–23:00）。ソウル広場スケートリンク10:00–00:30（₩1,000、2月9日まで）、ソウルライト光化門18:00–23:00と光化門マーケット17:30–22:30（1月10日まで）、清渓川ランタン18:00–23:00（1月31日まで）。天気：天気：強風警報は発効していません '
+                    '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー10:00–23:00）。ソウル広場スケートリンク10:00–00:30（₩1,000、2月9日まで）、ソウルライト光化門18:00–23:00と光化門マーケット17:30–22:30（1月10日まで）、清渓川ランタン18:00–23:00（1月31日まで）。天気：強風警報は発効していません '
                     '— 江原の注意報は18:00に、慶北は21:00に解除されます（第01-76号）。強風注意報は西海5島（12:30 第01-66号）、忠北（丹陽 15:30 '
                     '第01-72号）、全北（群山於青島 14:30 第01-70号）、全南光州（木浦·珍島·霊光落月面·海南北部·南部·莞島(麗瑞島を除く)·務安北部 13:30 第01-69号、麗水 '
                     '15:00 第01-71号、新安(黒山面を除く) 11:50 第01-65号）、済州（21:00–24:00解除）、鬱陵島·独島、慶北（21:00解除）。大雪警報は全北（扶安蝟島面 '
@@ -3101,9 +3115,10 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     '21:00–24:00（第01-7号）。寒波警報は江原（鉄原 '
                     '本日21:00から、三陟·高城·洪川·楊口山間）と奉化山間、寒波注意報はソウル·仁川（甕津を除く）·京畿と江原·忠南（天安·鶏龍、公州·青陽·洪城 '
                     '21:00から）·忠北·慶北·世宗北部の一部。乾燥注意報は釜山·蔚山、江原東海岸、慶北。済州空港 '
-                    '18:00：通り雨、3.9℃、北北西19kt、雲底2,500ft。AMO特報3件は2日20:00まで。2日ボード（18:28 KST、共同運航の重複を除く）は事前欠航1便（BX8686 金海 '
-                    '08:50）·欠航13便·遅延13便（全行では欠航16·遅延18）。金海は事前欠航5·遅延10。仁川はウインドシアー特報2件（16:02–21:00）で、出発ボード（18:29 '
-                    'KST）は遅延8便です。',
+                    '20:00：通り雨、4.1℃、北北西19kt、雲底2,500ft。AMO特報3件は1月3日06:00（強風は02:00）まで。2日ボード（20:28 '
+                    'KST、共同運航の重複を除く）は事前欠航1便（BX8686 金海 '
+                    '08:50）·欠航14便·遅延19便（全行では欠航16·遅延18）。金海は事前欠航5·遅延6。仁川はウインドシアー特報2件（16:02–21:00）で、出発ボード（20:30 '
+                    'KST）は遅延15便（10便）です。',
         'status_rows': [['本日 1/2（土）',
                          '定期休業なし：98営業・お知らせ付き7・未確認4（2日105/109確認）。土曜日の時間：国立中央博物館 09:30–21:00、MMCAソウル '
                          '10:00–21:00、宗廟一般観覧 09:00–17:30、景福宮 09:00–17:00。Nソウルタワー展望台は1/1–3/31休館。大雪警報 扶安蝟島面、大雪注意報 '
@@ -3112,12 +3127,12 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          '日曜休業の6か所が休み（#1·10·39·49·53·102）。通仁市場は11:00–16:00営業。雪 '
                          '−1/−11℃（36%）。済州の強風注意報は2日夜21:00–24:00に解除、慶北は21:00、江原は18:00に解除。'],
                         ['ソウル天気',
-                         '晴れ、{time}時点−7℃（体感−12℃）、北西の風13km/h、湿度51%。本日は晴れ、最高−4℃·最低−10℃、降水0%。日の出07:46、日の入り17:24'],
+                         '晴れ、{time}時点−8℃（体感−12℃）、北西の風11km/h、湿度56%。本日は晴れ、最高−4℃·最低−10℃、降水0%。日の出07:46、日の入り17:24'],
                         ['1/4（月）〜1/7（木）',
                          '月4日：#35·41·61·78 + 通仁のランチボックスカフェ（ソウル交通公社の集会 08:00 ソウル駅、14:00 '
                          '市庁）。火5日：#14·22·67。水6日：#96·101。木7日：休業なし。']],
         'go_h': '本日の時間と一週間の予定',
-        'go_lead': '1月2日（土）：定休はなく98営業・お知らせ付き7・未確認4。扶安蝟島面は大雪警報、舒川·保寧島嶼と全北は大雪注意報、済州空港は欠航13·遅延13便です。',
+        'go_lead': '1月2日（土）：定休はなく98営業・お知らせ付き7・未確認4。扶安蝟島面は大雪警報、舒川·保寧島嶼と全北は大雪注意報、済州空港は欠航14·遅延19便です。',
         'go': [['本日1月2日（土）',
                 '定期休業はなく、98か所が営業・7か所がお知らせ付き・4か所は未確認です。本日の毎日確認で105か所を確認、残り4か所は毎週確認です。土曜日の時間：景福宮 '
                 '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 '
@@ -3138,30 +3153,32 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '18:00（第01-76号）。寒波警報：江原（鉄原 本日21:00から '
                 '第01-61号、三陟·高城·洪川·楊口山間）、奉化山間。寒波注意報：ソウル、仁川（甕津を除く）、京畿、江原の一部、忠南（天安·鶏龍、公州·青陽·洪城東部·西部 本日21:00から '
                 '第01-61号）、忠北、慶北、世宗北部。乾燥注意報：江原東海岸、慶北、釜山·蔚山（10:00から '
-                '第01-61号）。ソウル：晴れ、{time}時点−7℃（体感−12℃）、北西13km/h、湿度51%。本日は晴れ −4/−10℃、0%。日曜は雪 −1/−11℃（36%）。'],
+                '第01-61号）。ソウル：晴れ、{time}時点−8℃（体感−12℃）、北西11km/h、湿度56%。本日は晴れ −4/−10℃、0%。日曜は雪 −1/−11℃（36%）。'],
                ['今週の予定',
                 '1月3日（日）：日曜休業の6か所 — '
                 '乙支路サンスカプサン＆路地サムギョプサル（#1）、南大門市場（#10）、ヤンデジャン（#39）、デソンカルビ（#49）、ジンジュチプ（#53）、キム・ヒソン済州モムグク（#102）。通仁市場は11:00–16:00営業。1月4日（月）：城山日出峰、ユッケ・チャメジプ、徳寿宮、リーウムが休み、通仁のランチボックスカフェも休み。ソウル交通公社の集会告知 '
                 'ソウル駅（4号線）08:00、市庁（2号線）14:00。1月5日（火）：景福宮、宗廟、チャガルチ市場。1月6日（水）：万丈窟、チャメグクス。1月7日（木）：休業なし。'],
                ['今日の済州空港と各空港',
-                '済州 18:00 KST：通り雨、3.9℃（体感−0.7℃）、北北西19kt、視程10km以上、雲底2,500ft（AMO 18:00観測）。航空気象庁の空港特報が済州に発効中（{time} '
-                'KST再確認）：3件 — ウインドシアー（離陸方向）と（着陸方向）12月31日22:02〜1月2日20:00、強風12月31日21:00〜1月2日20:00。2日の便（韓国空港公社ボード、18:28 '
-                'KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 08:50 金海行き）、欠航13便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 '
+                '済州 20:00 KST：通り雨、4.1℃（体感−1.2℃）、北北西19kt、視程10km以上、雲底2,500ft（AMO 20:00観測）。航空気象庁の空港特報が済州に発効中（{time} '
+                'KST再確認）：3件 — ウインドシアー（離陸方向）と（着陸方向）12月31日22:02〜1月3日06:00、強風12月31日21:00〜1月3日02:00。2日の便（韓国空港公社ボード、20:28 '
+                'KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 08:50 金海行き）、欠航14便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 '
                 '08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 10:35／群山行き：ジンエアー LJ7824 07:55、LJ7826 12:40／麗水行き：ジンエアー LJ7918 '
                 '16:00／光州発：ティーウェイ TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30／群山発：ジンエアー '
-                'LJ7825 10:40、LJ7827 15:20）、遅延13便（大邱行き：ジンエアー LJ7590 17:40、ティーウェイ TW810 19:15／金浦行き：大韓航空 KE1276 '
-                '18:30、KE1284 18:40／金海行き：エア釜山 BX8962 18:55、チェジュ航空 7C512 19:00、エア釜山 BX8970 19:50／金浦発：大韓航空 KE1161 '
-                '17:50／金海発：エア釜山 BX8961 18:15／蔚山発：エア釜山 BX8159 19:10／大邱発：ジンエアー LJ7587 19:20／光州発：大韓航空 KE1625 '
-                '19:35／清州発：チェジュ航空 7C227 20:25）。共同運航の重複も含めた全行では欠航16便（事前欠航1）·遅延18便。仁川 '
-                '18:30（AMO）：晴れ、−5.8℃（体感−13.5℃）、北西14kt、視程10km以上、雲底なし。AMO空港特報2件（ウインドシアー着陸·離陸方向 '
-                '16:02–21:00）。仁川の出発ボード（airport.kr、18:29 KST更新）は遅延8便 — ZE649 18:40（旧18:15）福岡行き、TW249 '
-                '18:55（旧18:15）成田行き、7C2623 18:55（旧18:10）シンガポール行き、KE689 19:20（旧18:50）プノンペン行きとデルタ共同運航 DL7871、KE623 '
-                '19:35（旧18:55）マニラ行き、KE735 19:35（旧18:45）大阪関西行きとデルタ共同運航 DL7731 — で欠航なし。金海 '
-                '18:00：晴れ時々曇り、1.0℃（体感−5.4℃）、北西14kt、視程10km以上、雲底5,000ft（AMO 18:00）、特報なし。金海ボード（18:28 '
+                'LJ7825 10:40、LJ7827 15:20／金浦発：大韓航空 KE1161 17:50）、遅延19便（金海行き：エア釜山 BX8970 19:50、大韓航空 KE1562 '
+                '21:05／清州行き：エアロK RF614 20:35、イースター航空 ZE716 21:45／金浦行き：大韓航空 KE1326 20:40、KE1334 20:45、KE1342 '
+                '20:50、KE1284 21:10、チェジュ航空 7C138 20:55、7C140 21:00、ティーウェイ TW730 21:05、パラタ航空 WE6504 21:10／北京行き：大韓航空 '
+                'KE2067 22:00／清州発：チェジュ航空 7C227 20:25／金浦発：チェジュ航空 7C139 20:40、イースター航空 ZE225 21:10、大韓航空 KE1223 '
+                '21:55、KE1235 22:15／光州発：大韓航空 KE1629 20:55）。共同運航の重複も含めた全行では欠航17便（事前欠航1）·遅延20便。仁川 '
+                '20:30（AMO）：晴れ、−6.4℃（体感−13.6℃）、北西12kt、視程10km以上、雲底なし。AMO空港特報2件（ウインドシアー着陸·離陸方向 '
+                '16:02–21:00）。仁川の出発ボード（airport.kr、20:30 KST読み取り）は遅延15便（10便） — 大韓航空 KE625 20:25（旧20:05）マニラ行き、ティーウェイ '
+                'TW033 20:35（旧20:10）ニャチャン行き、大韓航空 KE145 20:40（旧20:20）長沙行き（廈門航空 MF9082·中国東方航空 MU8944 共同運航）、エアソウル RS905 '
+                '20:40（旧20:10）グアム行き、イースター航空 ZE561 21:10（旧20:50）ニャチャン行き、大韓航空 KE751 21:20（旧20:40）東京·羽田行き（日本航空 '
+                'JL5256·エールフランス AF5366·ヴァージン・アトランティック航空 VS5529 共同運航）、ティーウェイ TW307 21:40（旧20:20）大阪関西行き、大韓航空 KE403 '
+                '22:00（旧20:00）シドニー行き、エアソウル RS095 22:25（旧20:55）ダナン行き、フィリピン航空 PR403 23:00（旧20:30）マニラ行き — で欠航なし。金海 '
+                '20:00：晴れ、−1.0℃（体感−6.2℃）、北西7kt、視程10km以上、雲底5,000ft（AMO 20:00）、特報なし。金海ボード（20:28 '
                 'KST読み取り、共同運航の重複を除く）は事前欠航5便（エア釜山 BX8056 14:50·BX8064 18:20 金浦行き、BX8686 10:00 済州発、BX8053 17:45·BX8059 '
-                '21:15 金浦発）、欠航なし、遅延10便（国際線出発：エア釜山 BX515 17:55 福岡行き、ジンエアー LJ531 20:40 グアム行き、LJ763 21:15 '
-                'ダナン行き／国内線到着：エア釜山 BX8962 19:55·BX8970 21:05 済州発／国際線到着：大韓航空 KE1405 17:45 仁川発、ジンエアー LJ722 18:50 '
-                '成田発、LJ586 19:35 台中発、LJ528 19:55 札幌発、大韓航空 KE1409 20:45 仁川発）。全行では事前欠航10便·遅延22便。'],
+                '21:15 金浦発）、欠航なし、遅延6便（国際線出発：タイガーエア台湾 IT607 21:00 台北行き／国内線到着：エア釜山 BX8970 21:05·大韓航空 KE1562 22:05 '
+                '済州発／国際線到着：ジンエアー LJ586 19:35 台中発、LJ528 19:55 札幌発、大韓航空 KE1409 20:45 仁川発）。全行では事前欠航10便·遅延11便。'],
                ['本日のソウル',
                 '土曜日の時間：国立中央博物館 09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                 '10:00–20:00（最終入場19:00）、DDP 10:00–20:00、徳寿宮 09:00–21:00、景福宮 09:00–17:00（最終入場16:00）、宗廟一般観覧 '
@@ -3170,8 +3187,8 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '気象庁の特報と特報現況（weather.go.kr）、航空気象庁の空港気象と空港特報（amo.kma.go.kr）、済州の運航ボード（airport.co.kr/jeju）、宮殿の休館ルール — '
                 '各項目の出典はこのページの末尾にリンクしています。']],
         'wx_h': 'ソウル本日：晴れ、−4/−10℃、降水0%',
-        'wx_b': '{time}時点は晴れ、−7℃（体感−12℃）、北西の風13km/h、湿度51%。本日（1月2日）は晴れ — 最高−4℃、最低−10℃、降水確率0%。日曜は雪 −1/−11℃（36%）、月曜は雪 '
-                '0/−6℃（53%）、火曜は晴れ −2/−9℃（25%）、水曜は雪 −1/−9℃（59%）、木曜は晴れ −5/−14℃（0%）。日の出07:46、日の入り17:24。',
+        'wx_b': '{time}時点は晴れ、−8℃（体感−12℃）、北西の風11km/h、湿度56%。本日（1月2日）は晴れ — 最高−4℃、最低−10℃、降水確率0%。日曜は雪 −1/−11℃（36%）、月曜は雪 '
+                '−1/−7℃（46%）、火曜は晴れ −2/−9℃（29%）、水曜は雪 0/−9℃（61%）、木曜は晴れ −6/−13℃（0%）。日の出07:46、日の入り17:24。',
         'act': [['ソウル・仁川・京畿の天気',
                  '{time} KSTの気象庁特報現況（最新は18:00の第01-76号）：強風警報なし（江原は18:00、慶北は21:00に解除 第01-76号）。強風注意報 西海5島（12:30 '
                  '第01-66号）·忠北丹陽（15:30 第01-72号）·全北群山於青島（14:30 第01-70号）·全南光州（木浦·珍島·霊光落月面·海南北部·南部·莞島(麗瑞島を除く)·務安北部 13:30 '
@@ -3189,15 +3206,16 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '10:00–20:00。Nソウルタワー ケーブルカー10:00–23:00（展望台は1/1–3/31休館）。ソウル広場スケートリンク '
                  '10:00–00:30、ソウルライト光化門18:00–23:00、光化門マーケット17:30–22:30、清渓川ランタン18:00–23:00。'],
                 ['今日の済州空港',
-                 '済州 18:00：通り雨、3.9℃（体感−0.7℃）、北北西19kt、雲底2,500ft（AMO 18:00）。AMO特報3件は2日20:00まで — '
-                 'ウインドシアー（離陸·着陸方向）と強風。KAC 2日ボード（18:28 KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 08:50 '
-                 '金海行き）、欠航13便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 '
+                 '済州 20:00：通り雨、4.1℃（体感−1.2℃）、北北西19kt、雲底2,500ft（AMO 20:00）。AMO特報3件 — '
+                 'ウインドシアー（離陸·着陸方向）は1月3日06:00まで、強風は1月3日02:00まで。KAC 2日ボード（20:28 KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 '
+                 '08:50 金海行き）、欠航14便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 '
                  '10:35／群山行き：ジンエアー LJ7824 07:55、LJ7826 12:40／麗水行き：ジンエアー LJ7918 16:00／光州発：ティーウェイ TW901 09:55、大韓航空 '
-                 'KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30／群山発：ジンエアー LJ7825 10:40、LJ7827 '
-                 '15:20）、遅延13便（大邱行き：ジンエアー LJ7590 17:40、ティーウェイ TW810 19:15／金浦行き：大韓航空 KE1276 18:30、KE1284 '
-                 '18:40／金海行き：エア釜山 BX8962 18:55、チェジュ航空 7C512 19:00、エア釜山 BX8970 19:50／金浦発：大韓航空 KE1161 17:50／金海発：エア釜山 '
-                 'BX8961 18:15／蔚山発：エア釜山 BX8159 19:10／大邱発：ジンエアー LJ7587 19:20／光州発：大韓航空 KE1625 19:35／清州発：チェジュ航空 7C227 '
-                 '20:25）。共同運航の重複も含む全行で欠航16便·遅延18便。出発前に航空会社へ確認を。'],
+                 'KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30／群山発：ジンエアー LJ7825 10:40、LJ7827 15:20／金浦発：大韓航空 '
+                 'KE1161 17:50）、遅延19便（金海行き：エア釜山 BX8970 19:50、大韓航空 KE1562 21:05／清州行き：エアロK RF614 20:35、イースター航空 ZE716 '
+                 '21:45／金浦行き：大韓航空 KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、チェジュ航空 7C138 20:55、7C140 '
+                 '21:00、ティーウェイ TW730 21:05、パラタ航空 WE6504 21:10／北京行き：大韓航空 KE2067 22:00／清州発：チェジュ航空 7C227 '
+                 '20:25／金浦発：チェジュ航空 7C139 20:40、イースター航空 ZE225 21:10、大韓航空 KE1223 21:55、KE1235 22:15／光州発：大韓航空 KE1629 '
+                 '20:55）。共同運航の重複も含む全行で欠航17便·遅延20便。出発前に航空会社へ確認を。'],
                 ['明日（日）',
                  '日曜休業の6か所が休み — '
                  '乙支路サンスカプサン＆路地サムギョプサル（#1）、南大門市場（#10）、ヤンデジャン（#39）、デソンカルビ（#49）、ジンジュチプ（#53）、キム・ヒソン済州モムグク（#102）。通仁市場は11:00–16:00営業。雪 '
@@ -3212,11 +3230,14 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 ['城山日出祭の花火は何時ですか？',
                  '第34回城山日出祭（済州·西帰浦の城山日出峰、12月31日〜1月1日）は終了しました。新年の花火は祭りの12月29日の天候告知により1月1日00:00から12月31日18:00（前夜）に変更され、その夜に実施されました。1月1日06:10の日の出登山と08:00のトックク配布は中止となりました。城山日出峰は毎日06:00–18:00で開いており、毎月第1月曜（次は1月5日）が休みです。'],
                 ['仁川空港は今日混んでいますか？',
-                 '本日の混雑予想は引用しません — ライブの出発·到着ボードは airport.kr です。仁川 18:30 '
-                 'KST（AMO）：晴れ、−5.8℃（体感−13.5℃）、北西14kt、視程10km以上。AMO空港特報2件（ウインドシアー着陸·離陸方向 '
-                 '16:02–21:00）。仁川の出発ボード（airport.kr、18:29 KST更新）は遅延8便 — ZE649 福岡行き、TW249 成田行き、7C2623 シンガポール行き、KE689 '
-                 'プノンペン行き（DL7871）、KE623 マニラ行き、KE735 大阪関西行き（DL7731）— で欠航なし。金海 '
-                 '18:00：晴れ時々曇り、1.0℃、北西14kt、特報なし。金海ボード（18:28 KST）は事前欠航5便·遅延10便·欠航なし。'],
+                 '本日の混雑予想は引用しません — ライブの出発·到着ボードは airport.kr です。仁川 20:30 '
+                 'KST（AMO）：晴れ、−6.4℃（体感−13.6℃）、北西12kt、視程10km以上。AMO空港特報2件（ウインドシアー着陸·離陸方向 '
+                 '16:02–21:00）。仁川の出発ボード（airport.kr、20:30 KST読み取り）は遅延15便（10便） — 大韓航空 KE625 20:25（旧20:05）マニラ行き、ティーウェイ '
+                 'TW033 20:35（旧20:10）ニャチャン行き、大韓航空 KE145 20:40（旧20:20）長沙行き（廈門航空 MF9082·中国東方航空 MU8944 共同運航）、エアソウル '
+                 'RS905 20:40（旧20:10）グアム行き、イースター航空 ZE561 21:10（旧20:50）ニャチャン行き、大韓航空 KE751 21:20（旧20:40）東京·羽田行き（日本航空 '
+                 'JL5256·エールフランス AF5366·ヴァージン・アトランティック航空 VS5529 共同運航）、ティーウェイ TW307 21:40（旧20:20）大阪関西行き、大韓航空 KE403 '
+                 '22:00（旧20:00）シドニー行き、エアソウル RS095 22:25（旧20:55）ダナン行き、フィリピン航空 PR403 23:00（旧20:30）マニラ行き — で欠航なし。金海 '
+                 '20:00：晴れ、−1.0℃、北西7kt、特報なし。金海ボード（20:28 KST）は事前欠航5便·遅延6便·欠航なし。'],
                 ['今日の気象特報はありますか？',
                  'いいえ — 警報はなく注意報だけです。{time} '
                  'KSTの気象庁特報現況（最新は18:00の第01-76号）に強風警報はありません。江原の注意報は18:00に、慶北は21:00に解除（第01-76号）。大雪警報は全北（扶安蝟島面 11:30 '
@@ -3230,27 +3251,28 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '16:10）。本日解除：金堤·長水 07:00、任実·淳昌·咸陽西北部 08:30、光州市街地·潭陽·長城·谷城北部 09:30、西海5島 10:00、井邑 '
                  '13:00、和順·羅州東南部·西北部·鬱陵島·独島 16:00、泰安·瑞山 16:10、江原の強風 18:00。'],
                 ['済州空港の便は今日平常に戻っていますか？',
-                 'いいえ — 欠航13便·遅延13便です。韓国空港公社の2日ボード（18:28 KST読み取り、共同運航の重複を除く）は、事前欠航1便（エア釜山 BX8686 08:50 '
-                 '金海行き）、欠航13便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 '
+                 'いいえ — 欠航14便·遅延19便です。韓国空港公社の2日ボード（20:28 KST読み取り、共同運航の重複を除く）は、事前欠航1便（エア釜山 BX8686 08:50 '
+                 '金海行き）、欠航14便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 '
                  '10:35／群山行き：ジンエアー LJ7824 07:55、LJ7826 12:40／麗水行き：ジンエアー LJ7918 16:00／光州発：ティーウェイ TW901 09:55、大韓航空 '
-                 'KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30／群山発：ジンエアー LJ7825 10:40、LJ7827 '
-                 '15:20）、遅延13便（大邱行き：ジンエアー LJ7590 17:40、ティーウェイ TW810 19:15／金浦行き：大韓航空 KE1276 18:30、KE1284 '
-                 '18:40／金海行き：エア釜山 BX8962 18:55、チェジュ航空 7C512 19:00、エア釜山 BX8970 19:50／金浦発：大韓航空 KE1161 17:50／金海発：エア釜山 '
-                 'BX8961 18:15／蔚山発：エア釜山 BX8159 19:10／大邱発：ジンエアー LJ7587 19:20／光州発：大韓航空 KE1625 19:35／清州発：チェジュ航空 7C227 '
-                 '20:25）。共同運航の重複も含む全行では欠航16便·遅延18便。航空気象庁の済州空港特報（3件）は2日20:00まで — ウインドシアー（離陸·着陸方向）と強風 — '
-                 'で、18:00観測は通り雨、3.9℃、北北西19kt。出発前に航空会社へ確認を。']],
+                 'KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30／群山発：ジンエアー LJ7825 10:40、LJ7827 15:20／金浦発：大韓航空 '
+                 'KE1161 17:50）、遅延19便（金海行き：エア釜山 BX8970 19:50、大韓航空 KE1562 21:05／清州行き：エアロK RF614 20:35、イースター航空 ZE716 '
+                 '21:45／金浦行き：大韓航空 KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、チェジュ航空 7C138 20:55、7C140 '
+                 '21:00、ティーウェイ TW730 21:05、パラタ航空 WE6504 21:10／北京行き：大韓航空 KE2067 22:00／清州発：チェジュ航空 7C227 '
+                 '20:25／金浦発：チェジュ航空 7C139 20:40、イースター航空 ZE225 21:10、大韓航空 KE1223 21:55、KE1235 22:15／光州発：大韓航空 KE1629 '
+                 '20:55）。共同運航の重複も含む全行では欠航17便·遅延20便。航空気象庁の済州空港特報（3件）は1月3日06:00まで（ウインドシアー離陸·着陸方向、強風は1月3日02:00まで）— '
+                 'で、20:00観測は通り雨、4.1℃、北北西19kt。出発前に航空会社へ確認を。']],
         'city': [['What to wear', '最高でも約−4℃、夜は−10℃の晴れ、北西の風：冬のコート、手袋、マフラー、氷でも滑りにくい靴を。日曜は雪 −1/−11℃（36%）なので手袋は手放せません。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  'ソウルの本日1月2日の予報：晴れ、最高−4℃·最低−10℃、降水確率0%。{time}時点晴れ −7℃（体感−12℃）、北西の風13km/h、湿度51%。日曜は雪 '
+                  'ソウルの本日1月2日の予報：晴れ、最高−4℃·最低−10℃、降水確率0%。{time}時点晴れ −8℃（体感−12℃）、北西の風11km/h、湿度56%。日曜は雪 '
                   '−1/−11℃（36%）']]]},
  'tw': {'for': '2027-01-02',
         'calm': False,
         'title': '1/2（六）：無休館・西海岸大雪警報・濟州航班亂',
-        'desc': '1 月 2 日（週六）已核對的 109 處沒有定期休館。大雪警報 扶安蝟島面，大雪注意報 忠南·全北·全南光州·濟州山區，強風注意報 西海5島·全南·濟州。濟州機場 事前取消 1·取消 13·延誤 '
-                '13 班。',
+        'desc': '1 月 2 日（週六）已核對的 109 處沒有定期休館。大雪警報 扶安蝟島面，大雪注意報 忠南·全北·全南光州·濟州山區，強風注意報 西海5島·全南·濟州。濟州機場 事前取消 1·取消 14·延誤 '
+                '19 班。',
         'h1': '首爾，{cjk_day}：無人休館，大雪注意報移向西海岸，濟州航班大亂',
         'badge': '今日 — 無定期休館：98 營業 · 7 公告 · 4 未確認 · 大雪警報 全北（扶安蝟島面 11:30 第01-64號）· 大雪注意報 忠南（舒川 16:10 第01-74號／保寧島嶼 '
                  '11:10 第01-63號）、全北（金堤·群山(除玉島面) 17:30 第01-75號、高敞·扶安(除蝟島面) 04:40 第01-52號、群山玉島面(除於青島) 08:30 '
@@ -3258,7 +3280,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '大雪預備特報 鬱陵島·獨島 21:00–24:00（第01-7號）· 無強風警報 · 強風注意報 西海5島 12:30（第01-66號）·忠北丹陽 15:30（第01-72號）·全北群山於青島 '
                  '14:30（第01-70號）·全南光州（木浦·珍島·靈光落月面·海南北部·南部·莞島(除麗瑞島)·務安北部 13:30 第01-69號、麗水 15:00 '
                  '第01-71號）·濟州·鬱陵島·獨島·慶北（21:00 解除 第01-76號）· 寒流警報 江原（鐵原）·奉化山區 · 寒流注意報 首爾·仁川·京畿 · 乾燥注意報 釜山·蔚山 10:00 '
-                 '第01-61號 · 濟州機場 事前取消1·取消13·延誤13（不計共用航班重複）· 仁川風切 16:02–21:00（2 件）',
+                 '第01-61號 · 濟州機場 事前取消1·取消14·延誤19（不計共用航班重複）· 仁川風切 16:02–21:00（2 件）',
         'sub': '核對於 {es_long} {time} KST。今天是 2027 年 1 月 2 日（週六），一年的第一個週末，已核對的 109 處今天沒有定期休館的店：98 處營業、7 處有公告、4 '
                '處未確認。本日每日核對確認 105/109 處（營業 98、有公告 7），其餘 4 處是每週核對的街邊點位。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
                '09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30；週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
@@ -3267,7 +3289,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '日）；Seoul Light 光化門 18:00–23:00 與光化門市集 17:30–22:30（至 1 月 10 日）；清溪川首爾燈節 18:00–23:00（至 1 月 31 '
                '日）；首爾冬季慶典至 1 月 31 日。明天 1 月 3 日（日），六處週日休館的店休息 — 乙支路 山水甲山 & '
                '小巷五花肉（#1）、南大門市場（#10）、楊大將（#39）、大成排骨（#49）、珍珠家（#53）、金熙善濟州海女湯（#102）。e-Arrival Card 網站維護至 2027 年 1 月 25 日 '
-               '— 請在機上填寫紙本入境卡；首爾交通公社公告 1 月 4 日（一）08:00 首爾站（4 號線）與 14:00 市廳（2 號線）有集會。天氣：天氣：{time} KST 氣象廳特報現況（最新為今日 '
+               '— 請在機上填寫紙本入境卡；首爾交通公社公告 1 月 4 日（一）08:00 首爾站（4 號線）與 14:00 市廳（2 號線）有集會。天氣：{time} KST 氣象廳特報現況（最新為今日 '
                '18:00 發布的第 01-76 號）沒有生效中的強風警報。強風注意報涵蓋西海5島（白翎島·大青島，12:30 第01-66號；預計 21:00–24:00 解除）、忠北（丹陽，15:30 '
                '第01-72號；預計 3 日清晨 03:00–06:00 解除）、全北（群山於青島，14:30 第01-70號；預計 21:00–24:00 '
                '解除）、全南光州（木浦·珍島·靈光落月面·海南北部·南部·莞島(除麗瑞島)·務安北部 13:30 第01-69號，麗水 15:00 第01-71號；預計 21:00–24:00 解除 — '
@@ -3284,29 +3306,31 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '生效，第01-61號；三陟山區·高城山區·洪川山區·楊口山區）與奉化山區（慶北）；寒流注意報涵蓋首爾、仁川（除甕津）、京畿、江原部分（太白·寧越·橫城·原州·華川·春川、東海·束草·襄陽山區、平昌平地·山區、江陵山區、旌善平地·山區、洪川·楊口·麟蹄平地、麟蹄山區）、忠南（天安·鷄龍；公州·青陽·洪城東部·西部今日 '
                '21:00 '
                '起，第01-61號）、忠北、慶北（尚州·聞慶·醴泉·榮州·義城·青松·安東北部·東南部·西部、英陽平地·山區、奉化平地、蔚珍山區）、世宗北部。乾燥注意報涵蓋江原東海岸、慶北（盈德·浦項·蔚珍山區），以及 '
-               '10:00 起的釜山·蔚山（第01-61號）。首爾晴，{time} 時 −7°C（體感 −12°C），西北風 13km/h，濕度 51%；今日大致晴朗，最高 −4°C、最低 −10°C，降水 '
-               '0%；週日雪 −1/−11°C（36%），週一雪 0/−6°C（53%）。機場 18:00 KST：濟州陣雨，3.9°C（體感 −0.7°C），北北西 19kt，能見度 10km 以上，雲底 '
-               '2,500ft（AMO 18:00）— 航空氣象廳機場特報在濟州 3 件生效中，至 2 日 20:00：風切（起飛·降落方向）與強風。韓國機場公社 2 日看板（18:28 KST '
-               '讀取，不計共用航班重複）列 1 班事前取消（釜山航空 BX8686 08:50 往金海）、13 班取消（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 '
-               'KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 07:55、LJ7826 12:40；往麗水：真航空 LJ7918 16:00；光州起飛：德威航空 TW901 '
-               '09:55、大韓航空 KE1603 10:30、濟州航空 7C301 11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40、LJ7827 15:20）與 13 '
-               '班延誤（往大邱：真航空 LJ7590 17:40、德威航空 TW810 19:15；往金浦：大韓航空 KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 '
-               '18:55、濟州航空 7C512 19:00、釜山航空 BX8970 19:50；金浦起飛：大韓航空 KE1161 17:50；金海起飛：釜山航空 BX8961 18:15；蔚山起飛：釜山航空 '
-               'BX8159 19:10；大邱起飛：真航空 LJ7587 19:20；光州起飛：大韓航空 KE1625 19:35；清州起飛：濟州航空 7C227 20:25）。若連共用航班重複的每一行都計，取消 '
-               '16 班（含事前取消 1）、延誤 18 班。金海看板（18:28 KST 讀取，不計共用航班重複）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 18:20 往金浦；BX8686 '
-               '10:00 濟州起飛；BX8053 17:45、BX8059 21:15 金浦起飛）、無取消、10 班延誤（國際線出發：釜山航空 BX515 17:55 往福岡、真航空 LJ531 20:40 '
-               '往關島、LJ763 21:15 往峴港；國內線抵達：釜山航空 BX8962 19:55、BX8970 21:05 濟州起飛；國際線抵達：大韓航空 KE1405 17:45 仁川起飛、真航空 LJ722 '
-               '18:50 成田起飛、LJ586 19:35 台中起飛、LJ528 19:55 札幌起飛、大韓航空 KE1409 20:45 仁川起飛）。若每行都計：事前取消 10、延誤 22。仁川：AMO '
-               '18:30：晴，−5.8°C，體感 −13.5°C，西北風 14kt，能見度 10km 以上，無雲底；AMO 機場特報 2 件生效中（風切 降落方向·起飛方向，16:02–21:00）。仁川 '
-               'airport.kr 出發看板（18:29 KST 更新）列 8 班延誤 — 易斯達航空 ZE649 18:40（原 18:15）往福岡、德威航空 TW249 18:55（原 '
-               '18:15）往成田、濟州航空 7C2623 18:55（原 18:10）往新加坡、大韓航空 KE689 19:20（原 18:50）往金邊（達美 DL7871 共用）、大韓航空 KE623 '
-               '19:35（原 18:55）往馬尼拉、KE735 19:35（原 18:45）往大阪關西（達美 DL7731 共用）— 無取消（不引用全日總數）。',
+               '10:00 起的釜山·蔚山（第01-61號）。首爾晴，{time} 時 −8°C（體感 −12°C），西北風 11km/h，濕度 56%；今日大致晴朗，最高 −4°C、最低 −10°C，降水 '
+               '0%；週日雪 −1/−11°C（36%），週一雪 −1/−7°C（46%）。機場 20:00 KST：濟州陣雨，4.1°C（體感 −1.2°C），北北西 19kt，能見度 10km 以上，雲底 '
+               '2,500ft（AMO 20:00）— 航空氣象廳機場特報在濟州 3 件生效中：風切（起飛·降落方向）至 1 月 3 日 06:00、強風至 1 月 3 日 02:00。韓國機場公社 2 '
+               '日看板（20:28 KST 讀取，不計共用航班重複）列 1 班事前取消（釜山航空 BX8686 08:50 往金海）、14 班取消（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 '
+               '08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 07:55、LJ7826 12:40；往麗水：真航空 LJ7918 '
+               '16:00；光州起飛：德威航空 TW901 09:55、大韓航空 KE1603 10:30、濟州航空 7C301 11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 '
+               '10:40、LJ7827 15:20；金浦起飛：大韓航空 KE1161 17:50）與 19 班延誤（往大邱：真航空 LJ7590 17:40、德威航空 TW810 19:15；往金浦：大韓航空 '
+               'KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、濟州航空 7C512 19:00、釜山航空 BX8970 19:50；金浦起飛：大韓航空 KE1161 '
+               '17:50；金海起飛：釜山航空 BX8961 18:15；蔚山起飛：釜山航空 BX8159 19:10；大邱起飛：真航空 LJ7587 19:20；光州起飛：大韓航空 KE1625 '
+               '19:35；清州起飛：濟州航空 7C227 20:25）。若連共用航班重複的每一行都計，取消 17 班（含事前取消 1）、延誤 20 班。金海看板（20:28 KST 讀取，不計共用航班重複）列 5 '
+               '班事前取消（釜山航空 BX8056 14:50、BX8064 18:20 往金浦；BX8686 10:00 濟州起飛；BX8053 17:45、BX8059 21:15 金浦起飛）、無取消、6 '
+               '班延誤（國際線出發：台灣虎航 IT607 21:00 往台北；國內線抵達：釜山航空 BX8970 21:05、大韓航空 KE1562 22:05 濟州起飛；國際線抵達：真航空 LJ586 19:35 '
+               '台中起飛、LJ528 19:55 札幌起飛、大韓航空 KE1409 20:45 仁川起飛）。若每行都計：事前取消 10、延誤 11。仁川：AMO 20:30：晴，−6.4°C，體感 '
+               '−13.6°C，西北風 12kt，能見度 10km 以上，無雲底；AMO 機場特報 2 件生效中（風切 降落方向·起飛方向，16:02–21:00）。仁川 airport.kr 出發看板（20:30 '
+               'KST 讀取）15 班延誤（10 班） — 大韓航空 KE625 20:25（原 20:05）往馬尼拉、德威航空 TW033 20:35（原 20:10）往芽莊、大韓航空 KE145 20:40（原 '
+               '20:20）往長沙（廈門航空 MF9082·中國東方航空 MU8944 共用）、首爾航空 RS905 20:40（原 20:10）往關島、Eastar Jet ZE561 21:10（原 '
+               '20:50）往芽莊、大韓航空 KE751 21:20（原 20:40）往東京羽田（日本航空 JL5256·法國航空 AF5366·維珍航空 VS5529 共用）、德威航空 TW307 21:40（原 '
+               '20:20）往大阪關西、大韓航空 KE403 22:00（原 20:00）往雪梨、首爾航空 RS095 22:25（原 20:55）往峴港、菲律賓航空 PR403 23:00（原 20:30）往馬尼拉 '
+               '— 無取消（不引用全日總數）。',
         'status_b': '今日 1 月 2 日（週六）：已核對的 109 處沒有定期休館；98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），4 '
                     '處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 '
                     '16:30）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、Leeum 10:00–18:00、Seoul Sky '
                     '10:30–23:00、Coex 水族館 10:00–20:00、DDP 10:00–20:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 '
                     '10:00–23:00）。首爾廣場滑冰場 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化門 18:00–23:00、光化門市集 '
-                    '17:30–22:30（至 1 月 10 日）；清溪川燈節 18:00–23:00（至 1 月 31 日）。天氣：天氣：沒有生效中的強風警報 — 江原的注意報已於 18:00 解除，慶北將於 '
+                    '17:30–22:30（至 1 月 10 日）；清溪川燈節 18:00–23:00（至 1 月 31 日）。天氣：沒有生效中的強風警報 — 江原的注意報已於 18:00 解除，慶北將於 '
                     '21:00 解除（第01-76號）。強風注意報涵蓋西海5島（12:30 第01-66號）、忠北（丹陽 15:30 第01-72號）、全北（群山於青島 14:30 '
                     '第01-70號）、全南光州（木浦·珍島·靈光落月面·海南北部·南部·莞島(除麗瑞島)·務安北部 13:30 第01-69號；麗水 15:00 第01-71號；新安(除黑山面) 11:50 '
                     '第01-65號）、濟州（21:00–24:00 解除）、鬱陵島·獨島、慶北（21:00 解除）。大雪警報涵蓋全北（扶安蝟島面 11:30 第01-64號）；大雪注意報涵蓋忠南（舒川 '
@@ -3314,9 +3338,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     '第01-75號；高敞·扶安(除蝟島面)；群山玉島面(除於青島)；群山於青島）、全南光州（靈光落月面；咸平；靈光(除落月面)；務安北部·南部）、濟州山區；大雪預備特報涵蓋鬱陵島·獨島 '
                     '21:00–24:00（第01-7號）。寒流警報涵蓋江原（鐵原今日 21:00 '
                     '起、三陟·高城·洪川·楊口山區）與奉化山區；寒流注意報涵蓋首爾·仁川（除甕津）·京畿與江原·忠南（天安·鷄龍；公州·青陽·洪城 21:00 '
-                    '起）·忠北·慶北·世宗北部部分；乾燥注意報涵蓋釜山·蔚山、江原東海岸、慶北。濟州機場 18:00：陣雨，3.9°C，北北西 19kt，雲底 2,500ft；AMO 特報 3 件至 2 日 '
-                    '20:00；2 日看板（18:28 KST，不計共用航班重複）列事前取消 1 班（BX8686 金海 08:50）、取消 13 班、延誤 13 班（每行都計則取消 16、延誤 18）；金海 '
-                    '事前取消 5·延誤 10；仁川有風切特報 2 件（16:02–21:00），出發看板（18:29 KST）列 8 班延誤。',
+                    '起）·忠北·慶北·世宗北部部分；乾燥注意報涵蓋釜山·蔚山、江原東海岸、慶北。濟州機場 20:00：陣雨，4.1°C，北北西 19kt，雲底 2,500ft；AMO 特報 3 件至 1 月 3 '
+                    '日 06:00（強風至 02:00）；2 日看板（20:28 KST，不計共用航班重複）列事前取消 1 班（BX8686 金海 08:50）、取消 14 班、延誤 19 班（每行都計則取消 '
+                    '17、延誤 20）；金海 事前取消 5·延誤 6；仁川有風切特報 2 件（16:02–21:00），出發看板（20:30 KST）列 15 班延誤（10 班）。',
         'status_rows': [['今日 1/2（六）',
                          '無定期休館：98 營業・7 公告・4 未確認（2 日確認 105/109）。週六時間：國立中央博物館 09:30–21:00、MMCA 首爾 10:00–21:00、宗廟一般參觀 '
                          '09:00–17:30、景福宮 09:00–17:00。N 首爾塔觀景台 1/1–3/31 休館。大雪警報 扶安蝟島面；大雪注意報 西海岸·濟州山區；強風注意報 '
@@ -3325,13 +3349,13 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          '六處週日休館店休息（#1·10·39·49·53·102）；通仁市場 11:00–16:00 營業；雪 −1/−11°C（36%）。濟州強風注意報將於 2 日夜間 '
                          '21:00–24:00 解除；慶北 21:00、江原 18:00 已解除。'],
                         ['首爾天氣',
-                         '晴，{time} 時 −7°C（體感 −12°C），西北風 13km/h，濕度 51%；今日大致晴朗，最高 −4°C、最低 −10°C，降水 0%；日出 07:46、日落 '
+                         '晴，{time} 時 −8°C（體感 −12°C），西北風 11km/h，濕度 56%；今日大致晴朗，最高 −4°C、最低 −10°C，降水 0%；日出 07:46、日落 '
                          '17:24'],
                         ['1/4（一）〜1/7（四）',
                          '1 月 4 日：#35·41·61·78 + 通仁便當咖啡廳（首爾交通公社集會 08:00 首爾站、14:00 市廳）。1 月 5 日：#14·22·67。1 月 6 '
                          '日：#96·101。1 月 7 日：無休館。']],
         'go_h': '今日時間與本週預定',
-        'go_lead': '1 月 2 日（週六）：無定期休館 — 98 營業・7 公告・4 未確認，扶安蝟島面為大雪警報，舒川·保寧島嶼與全北為大雪注意報，濟州機場取消 13 班、延誤 13 班。',
+        'go_lead': '1 月 2 日（週六）：無定期休館 — 98 營業・7 公告・4 未確認，扶安蝟島面為大雪警報，舒川·保寧島嶼與全北為大雪注意報，濟州機場取消 14 班、延誤 19 班。',
         'go': [['今日 1 月 2 日（週六）',
                 '無定期休館：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），4 處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 '
                 '16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30，週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
@@ -3352,32 +3376,34 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '13:00（第01-68號）；和順·羅州東南部·西北部·鬱陵島·獨島 16:00（第01-73號）；泰安·瑞山 16:10（第01-74號）；江原強風 '
                 '18:00（第01-76號）。寒流警報：江原（鐵原今日 21:00 起 '
                 '第01-61號；三陟·高城·洪川·楊口山區）、奉化山區。寒流注意報：首爾、仁川（除甕津）、京畿、江原部分、忠南（天安·鷄龍；公州·青陽·洪城東部·西部今日 21:00 起 '
-                '第01-61號）、忠北、慶北、世宗北部。乾燥注意報：江原東海岸、慶北、釜山·蔚山（10:00 起 第01-61號）。首爾：晴，{time} 時 −7°C（體感 −12°C），西北風 '
-                '13km/h，濕度 51%；今日大致晴朗 −4/−10°C、0%；週日雪 −1/−11°C（36%）。'],
+                '第01-61號）、忠北、慶北、世宗北部。乾燥注意報：江原東海岸、慶北、釜山·蔚山（10:00 起 第01-61號）。首爾：晴，{time} 時 −8°C（體感 −12°C），西北風 '
+                '11km/h，濕度 56%；今日大致晴朗 −4/−10°C、0%；週日雪 −1/−11°C（36%）。'],
                ['本週預定',
                 '1 月 3 日（日）：六處週日休館店 — 乙支路 山水甲山 & '
                 '小巷五花肉（#1）、南大門市場（#10）、楊大將（#39）、大成排骨（#49）、珍珠家（#53）、金熙善濟州海女湯（#102）；通仁市場 11:00–16:00 營業。1 月 4 '
                 '日（一）：城山日出峰、生拌牛肉姊妹家、德壽宮、Leeum 休館，通仁便當咖啡廳也休息；首爾交通公社集會公告 首爾站（4 號線）08:00、市廳（2 號線）14:00。1 月 5 '
                 '日（二）：景福宮、宗廟、札嘎其市場。1 月 6 日（三）：萬丈窟、姊妹麵條。1 月 7 日（四）：無休館。'],
                ['今日濟州機場與各機場',
-                '濟州 18:00 KST：陣雨，3.9°C（體感 −0.7°C），北北西 19kt，能見度 10km 以上，雲底 2,500ft（AMO 18:00 '
-                '觀測）。航空氣象廳機場特報在濟州生效中（{time} KST 再確認）：3 件 — 風切（起飛方向）與（降落方向）12 月 31 日 22:02 – 1 月 2 日 20:00；強風 12 月 31 '
-                '日 21:00 – 1 月 2 日 20:00。2 日班機（韓國機場公社看板，18:28 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 13 '
+                '濟州 20:00 KST：陣雨，4.1°C（體感 −1.2°C），北北西 19kt，能見度 10km 以上，雲底 2,500ft（AMO 20:00 '
+                '觀測）。航空氣象廳機場特報在濟州生效中（{time} KST 再確認）：3 件 — 風切（起飛方向）與（降落方向）12 月 31 日 22:02 – 1 月 3 日 06:00；強風 12 月 31 '
+                '日 21:00 – 1 月 3 日 02:00。2 日班機（韓國機場公社看板，20:28 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 14 '
                 '班（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 '
                 '07:55、LJ7826 12:40；往麗水：真航空 LJ7918 16:00；光州起飛：德威航空 TW901 09:55、大韓航空 KE1603 10:30、濟州航空 7C301 '
-                '11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40、LJ7827 15:20）、延誤 13 班（往大邱：真航空 LJ7590 17:40、德威航空 TW810 '
-                '19:15；往金浦：大韓航空 KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、濟州航空 7C512 19:00、釜山航空 BX8970 '
-                '19:50；金浦起飛：大韓航空 KE1161 17:50；金海起飛：釜山航空 BX8961 18:15；蔚山起飛：釜山航空 BX8159 19:10；大邱起飛：真航空 LJ7587 '
-                '19:20；光州起飛：大韓航空 KE1625 19:35；清州起飛：濟州航空 7C227 20:25）。若每行都計（含共用航班重複）：取消 16 班（含事前取消 1）、延誤 18 班。仁川 '
-                '18:30（AMO）：晴，−5.8°C，體感 −13.5°C，西北風 14kt，能見度 10km 以上，無雲底；AMO 機場特報 2 件（風切 降落·起飛方向 '
-                '16:02–21:00）。仁川出發看板（airport.kr，18:29 KST 更新）列 8 班延誤 — ZE649 18:40（原 18:15）往福岡、TW249 18:55（原 '
-                '18:15）往成田、7C2623 18:55（原 18:10）往新加坡、KE689 19:20（原 18:50）往金邊與達美共用 DL7871、KE623 19:35（原 '
-                '18:55）往馬尼拉、KE735 19:35（原 18:45）往大阪關西與達美共用 DL7731 — 無取消。金海 18:00：晴時多雲，1.0°C（體感 −5.4°C），西北風 14kt，能見度 '
-                '10km 以上，雲底 5,000ft（AMO 18:00），無特報；金海看板（18:28 KST 讀取，不計共用航班重複）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 '
-                '18:20 往金浦；BX8686 10:00 濟州起飛；BX8053 17:45、BX8059 21:15 金浦起飛）、無取消、10 班延誤（國際線出發：釜山航空 BX515 17:55 '
-                '往福岡、真航空 LJ531 20:40 往關島、LJ763 21:15 往峴港；國內線抵達：釜山航空 BX8962 19:55、BX8970 21:05 濟州起飛；國際線抵達：大韓航空 KE1405 '
-                '17:45 仁川起飛、真航空 LJ722 18:50 成田起飛、LJ586 19:35 台中起飛、LJ528 19:55 札幌起飛、大韓航空 KE1409 20:45 '
-                '仁川起飛）。若每行都計：事前取消 10、延誤 22。'],
+                '11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40、LJ7827 15:20；金浦起飛：大韓航空 KE1161 17:50）、延誤 19 班（往金海：釜山航空 '
+                'BX8970 19:50、大韓航空 KE1562 21:05；往清州：可依航空 RF614 20:35、Eastar Jet ZE716 21:45；往金浦：大韓航空 KE1326 '
+                '20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、濟州航空 7C138 20:55、7C140 21:00、德威航空 TW730 21:05、帕拉塔航空 '
+                'WE6504 21:10；往北京：大韓航空 KE2067 22:00；清州起飛：濟州航空 7C227 20:25；金浦起飛：濟州航空 7C139 20:40、Eastar Jet ZE225 '
+                '21:10、大韓航空 KE1223 21:55、KE1235 22:15；光州起飛：大韓航空 KE1629 20:55）。若每行都計（含共用航班重複）：取消 17 班（含事前取消 1）、延誤 20 '
+                '班。仁川 20:30（AMO）：晴，−6.4°C，體感 −13.6°C，西北風 12kt，能見度 10km 以上，無雲底；AMO 機場特報 2 件（風切 降落·起飛方向 '
+                '16:02–21:00）。仁川出發看板（airport.kr，20:30 KST 讀取）15 班延誤（10 班） — 大韓航空 KE625 20:25（原 20:05）往馬尼拉、德威航空 TW033 '
+                '20:35（原 20:10）往芽莊、大韓航空 KE145 20:40（原 20:20）往長沙（廈門航空 MF9082·中國東方航空 MU8944 共用）、首爾航空 RS905 20:40（原 '
+                '20:10）往關島、Eastar Jet ZE561 21:10（原 20:50）往芽莊、大韓航空 KE751 21:20（原 20:40）往東京羽田（日本航空 JL5256·法國航空 '
+                'AF5366·維珍航空 VS5529 共用）、德威航空 TW307 21:40（原 20:20）往大阪關西、大韓航空 KE403 22:00（原 20:00）往雪梨、首爾航空 RS095 '
+                '22:25（原 20:55）往峴港、菲律賓航空 PR403 23:00（原 20:30）往馬尼拉 — 無取消。金海 20:00：晴，−1.0°C（體感 −6.2°C），西北風 7kt，能見度 '
+                '10km 以上，雲底 5,000ft（AMO 20:00），無特報；金海看板（20:28 KST 讀取，不計共用航班重複）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 '
+                '18:20 往金浦；BX8686 10:00 濟州起飛；BX8053 17:45、BX8059 21:15 金浦起飛）、無取消、6 班延誤（國際線出發：台灣虎航 IT607 21:00 '
+                '往台北；國內線抵達：釜山航空 BX8970 21:05、大韓航空 KE1562 22:05 濟州起飛；國際線抵達：真航空 LJ586 19:35 台中起飛、LJ528 19:55 札幌起飛、大韓航空 '
+                'KE1409 20:45 仁川起飛）。若每行都計：事前取消 10、延誤 11。'],
                ['今日首爾',
                 '週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族館 '
                 '10:00–20:00（最後入場 19:00）、DDP 10:00–20:00、德壽宮 09:00–21:00、景福宮 09:00–17:00（最後入場 16:00）、宗廟一般參觀 '
@@ -3387,8 +3413,8 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '氣象廳特報與特報現況（weather.go.kr）、航空氣象廳空港氣象與空港特報（amo.kma.go.kr）、濟州運航看板（airport.co.kr/jeju）、宮殿休館規則 — '
                 '各項目的出處連結在本頁末尾。']],
         'wx_h': '首爾今日：大致晴朗，−4/−10°C，降水 0%',
-        'wx_b': '{time} 時晴，−7°C（體感 −12°C），西北風 13km/h，濕度 51%。今日（1 月 2 日）大致晴朗 — 最高 −4°C、最低 −10°C、降水機率 0%。週日雪 '
-                '−1/−11°C（36%），週一雪 0/−6°C（53%），週二晴 −2/−9°C（25%），週三雪 −1/−9°C（59%），週四晴 −5/−14°C（0%）。日出 07:46、日落 17:24。',
+        'wx_b': '{time} 時晴，−8°C（體感 −12°C），西北風 11km/h，濕度 56%。今日（1 月 2 日）大致晴朗 — 最高 −4°C、最低 −10°C、降水機率 0%。週日雪 '
+                '−1/−11°C（36%），週一雪 −1/−7°C（46%），週二晴 −2/−9°C（29%），週三雪 0/−9°C（61%），週四晴 −6/−13°C（0%）。日出 07:46、日落 17:24。',
         'act': [['首爾・仁川・京畿天氣',
                  '{time} KST 氣象廳特報現況（最新為 18:00 的第 01-76 號）：無強風警報（江原 18:00、慶北 21:00 解除 第01-76號）。強風注意報 西海5島（12:30 '
                  '第01-66號）·忠北丹陽（15:30 第01-72號）·全北群山於青島（14:30 第01-70號）·全南光州（木浦·珍島·靈光落月面·海南北部·南部·莞島(除麗瑞島)·務安北部 13:30 '
@@ -3404,14 +3430,16 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '10:00–23:00（觀景台 1/1–3/31 休館）。首爾廣場滑冰場 10:00–00:30、Seoul Light 光化門 18:00–23:00、光化門市集 '
                  '17:30–22:30、清溪川燈節 18:00–23:00。'],
                 ['今日濟州機場',
-                 '濟州 18:00：陣雨，3.9°C（體感 −0.7°C），北北西 19kt，雲底 2,500ft（AMO 18:00）；AMO 特報 3 件至 2 日 20:00 — '
-                 '風切（起飛·降落方向）與強風。KAC 2 日看板（18:28 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 BX8686 08:50 往金海）、取消 13 班（往光州：大韓航空 '
-                 'KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 07:55、LJ7826 '
-                 '12:40；往麗水：真航空 LJ7918 16:00；光州起飛：德威航空 TW901 09:55、大韓航空 KE1603 10:30、濟州航空 7C301 11:00、大韓航空 KE1605 '
-                 '11:30；群山起飛：真航空 LJ7825 10:40、LJ7827 15:20）、延誤 13 班（往大邱：真航空 LJ7590 17:40、德威航空 TW810 19:15；往金浦：大韓航空 '
-                 'KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、濟州航空 7C512 19:00、釜山航空 BX8970 19:50；金浦起飛：大韓航空 '
-                 'KE1161 17:50；金海起飛：釜山航空 BX8961 18:15；蔚山起飛：釜山航空 BX8159 19:10；大邱起飛：真航空 LJ7587 19:20；光州起飛：大韓航空 KE1625 '
-                 '19:35；清州起飛：濟州航空 7C227 20:25）。若每行都計（含共用航班重複）：取消 16 班、延誤 18 班。出發前請向航空公司確認。'],
+                 '濟州 20:00：陣雨，4.1°C（體感 −1.2°C），北北西 19kt，雲底 2,500ft（AMO 20:00）；AMO 特報 3 件 — 風切（起飛·降落方向）至 1 月 3 日 '
+                 '06:00、強風至 1 月 3 日 02:00。KAC 2 日看板（20:28 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 BX8686 08:50 往金海）、取消 14 '
+                 '班（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 '
+                 '07:55、LJ7826 12:40；往麗水：真航空 LJ7918 16:00；光州起飛：德威航空 TW901 09:55、大韓航空 KE1603 10:30、濟州航空 7C301 '
+                 '11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40、LJ7827 15:20；金浦起飛：大韓航空 KE1161 17:50）、延誤 19 '
+                 '班（往金海：釜山航空 BX8970 19:50、大韓航空 KE1562 21:05；往清州：可依航空 RF614 20:35、Eastar Jet ZE716 21:45；往金浦：大韓航空 '
+                 'KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、濟州航空 7C138 20:55、7C140 21:00、德威航空 TW730 '
+                 '21:05、帕拉塔航空 WE6504 21:10；往北京：大韓航空 KE2067 22:00；清州起飛：濟州航空 7C227 20:25；金浦起飛：濟州航空 7C139 20:40、Eastar '
+                 'Jet ZE225 21:10、大韓航空 KE1223 21:55、KE1235 22:15；光州起飛：大韓航空 KE1629 20:55）。若每行都計（含共用航班重複）：取消 17 班、延誤 '
+                 '20 班。出發前請向航空公司確認。'],
                 ['明日（日）',
                  '六處週日休館店休息 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大門市場（#10）、楊大將（#39）、大成排骨（#49）、珍珠家（#53）、金熙善濟州海女湯（#102）；通仁市場 '
                  '11:00–16:00 營業。雪 −1/−11°C（36%）。']],
@@ -3427,10 +3455,13 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '第 34 屆城山日出祭（濟州西歸浦城山日出峰，12 月 31 日至 1 月 1 日）已結束。新年煙火依祭典 12 月 29 日的天氣公告由 1 月 1 日 00:00 改至 12 月 31 日 '
                  '18:00（前夜）並於當晚施放；1 月 1 日 06:10 迎日出登山與 08:00 年糕湯分享取消。城山日出峰每日 06:00–18:00 開放，每月第一個週一休（下次 1 月 5 日）。'],
                 ['仁川機場今天擠嗎？',
-                 '今日不引用擁擠預報 — 即時出發·抵達看板在 airport.kr。仁川 18:30 KST（AMO）：晴，−5.8°C（體感 −13.5°C），西北風 14kt，能見度 10km 以上；AMO '
-                 '機場特報 2 件（風切 降落·起飛方向 16:02–21:00）。仁川出發看板（airport.kr，18:29 KST 更新）列 8 班延誤 — ZE649 往福岡、TW249 '
-                 '往成田、7C2623 往新加坡、KE689 往金邊（DL7871）、KE623 往馬尼拉、KE735 往大阪關西（DL7731）— 無取消。金海 18:00：晴時多雲，1.0°C，西北風 '
-                 '14kt，無特報；金海看板（18:28 KST）列事前取消 5 班·延誤 10 班·無取消。'],
+                 '今日不引用擁擠預報 — 即時出發·抵達看板在 airport.kr。仁川 20:30 KST（AMO）：晴，−6.4°C（體感 −13.6°C），西北風 12kt，能見度 10km 以上；AMO '
+                 '機場特報 2 件（風切 降落·起飛方向 16:02–21:00）。仁川出發看板（airport.kr，20:30 KST 讀取）15 班延誤（10 班） — 大韓航空 KE625 20:25（原 '
+                 '20:05）往馬尼拉、德威航空 TW033 20:35（原 20:10）往芽莊、大韓航空 KE145 20:40（原 20:20）往長沙（廈門航空 MF9082·中國東方航空 MU8944 '
+                 '共用）、首爾航空 RS905 20:40（原 20:10）往關島、Eastar Jet ZE561 21:10（原 20:50）往芽莊、大韓航空 KE751 21:20（原 '
+                 '20:40）往東京羽田（日本航空 JL5256·法國航空 AF5366·維珍航空 VS5529 共用）、德威航空 TW307 21:40（原 20:20）往大阪關西、大韓航空 KE403 '
+                 '22:00（原 20:00）往雪梨、首爾航空 RS095 22:25（原 20:55）往峴港、菲律賓航空 PR403 23:00（原 20:30）往馬尼拉 — 無取消。金海 '
+                 '20:00：晴，−1.0°C，西北風 7kt，無特報；金海看板（20:28 KST）列事前取消 5 班·延誤 6 班·無取消。'],
                 ['今天有氣象特報嗎？',
                  '沒有 — 只有注意報，沒有警報。{time} KST 氣象廳特報現況（最新為 18:00 的第 01-76 號）沒有強風警報；江原的注意報已於 18:00 解除，慶北將於 21:00 '
                  '解除（第01-76號）。大雪警報涵蓋全北（扶安蝟島面 11:30 第01-64號），大雪注意報涵蓋忠南（舒川 16:10 第01-74號；保寧島嶼 11:10 '
@@ -3443,26 +3474,28 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '16:10）。今日解除：金堤·長水 07:00、任實·淳昌·咸陽西北部 08:30、光州市區·潭陽·長城·谷城北部 09:30、西海5島 10:00、井邑 '
                  '13:00、和順·羅州東南部·西北部·鬱陵島·獨島 16:00、泰安·瑞山 16:10、江原強風 18:00。'],
                 ['濟州機場的班機今天恢復正常了嗎？',
-                 '沒有 — 取消 13 班、延誤 13 班。韓國機場公社 2 日看板（18:28 KST 讀取，不計共用航班重複）列事前取消 1 班（釜山航空 BX8686 08:50 往金海）、取消 13 '
+                 '沒有 — 取消 14 班、延誤 19 班。韓國機場公社 2 日看板（20:28 KST 讀取，不計共用航班重複）列事前取消 1 班（釜山航空 BX8686 08:50 往金海）、取消 14 '
                  '班（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 '
                  '07:55、LJ7826 12:40；往麗水：真航空 LJ7918 16:00；光州起飛：德威航空 TW901 09:55、大韓航空 KE1603 10:30、濟州航空 7C301 '
-                 '11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40、LJ7827 15:20）、延誤 13 班（往大邱：真航空 LJ7590 17:40、德威航空 '
-                 'TW810 19:15；往金浦：大韓航空 KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、濟州航空 7C512 19:00、釜山航空 BX8970 '
-                 '19:50；金浦起飛：大韓航空 KE1161 17:50；金海起飛：釜山航空 BX8961 18:15；蔚山起飛：釜山航空 BX8159 19:10；大邱起飛：真航空 LJ7587 '
-                 '19:20；光州起飛：大韓航空 KE1625 19:35；清州起飛：濟州航空 7C227 20:25）。若每行都計（含共用航班重複）：取消 16 班、延誤 18 班。航空氣象廳濟州機場特報 3 '
-                 '件至 2 日 20:00 — 風切（起飛·降落方向）與強風 — 18:00 觀測為陣雨，3.9°C，北北西 19kt。出發前請向航空公司確認。']],
+                 '11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40、LJ7827 15:20；金浦起飛：大韓航空 KE1161 17:50）、延誤 19 '
+                 '班（往金海：釜山航空 BX8970 19:50、大韓航空 KE1562 21:05；往清州：可依航空 RF614 20:35、Eastar Jet ZE716 21:45；往金浦：大韓航空 '
+                 'KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、濟州航空 7C138 20:55、7C140 21:00、德威航空 TW730 '
+                 '21:05、帕拉塔航空 WE6504 21:10；往北京：大韓航空 KE2067 22:00；清州起飛：濟州航空 7C227 20:25；金浦起飛：濟州航空 7C139 20:40、Eastar '
+                 'Jet ZE225 21:10、大韓航空 KE1223 21:55、KE1235 22:15；光州起飛：大韓航空 KE1629 20:55）。若每行都計（含共用航班重複）：取消 17 班、延誤 '
+                 '20 班。航空氣象廳濟州機場特報 3 件至 1 月 3 日 06:00（風切起飛·降落方向，強風至 1 月 3 日 02:00）— 20:00 觀測為陣雨，4.1°C，北北西 '
+                 '19kt。出發前請向航空公司確認。']],
         'city': [['What to wear', '最高約 −4°C、夜間 −10°C 的晴天，西北風：冬季大衣、手套、圍巾與防滑鞋。週日有雪 −1/−11°C（36%），手套別收。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '首爾今日 1 月 2 日預報：大致晴朗，最高 −4°C·最低 −10°C，降水機率 0%；{time} 時晴 −7°C（體感 −12°C），西北風 13km/h，濕度 51%；週日雪 '
+                  '首爾今日 1 月 2 日預報：大致晴朗，最高 −4°C·最低 −10°C，降水機率 0%；{time} 時晴 −8°C（體感 −12°C），西北風 11km/h，濕度 56%；週日雪 '
                   '−1/−11°C（36%）']]]},
  'cn': {'for': '2027-01-02',
         'calm': False,
         'title': '1/2（周六）：无休馆·西海岸大雪警报·济州航班乱',
-        'desc': '1 月 2 日（周六）已核对的 109 处没有定期休馆。大雪警报 扶安猬岛面，大雪注意报 忠南·全北·全南光州·济州山区，强风注意报 西海5岛·全南·济州。济州机场 事前取消 1·取消 13·延误 '
-                '13 班。',
+        'desc': '1 月 2 日（周六）已核对的 109 处没有定期休馆。大雪警报 扶安猬岛面，大雪注意报 忠南·全北·全南光州·济州山区，强风注意报 西海5岛·全南·济州。济州机场 事前取消 1·取消 14·延误 '
+                '19 班。',
         'h1': '首尔，{cjk_day}：无人休馆，大雪注意报移向西海岸，济州航班大乱',
         'badge': '今日 — 无定期休馆：98 营业 · 7 公告 · 4 未确认 · 大雪警报 全北（扶安猬岛面 11:30 第01-64号）· 大雪注意报 忠南（舒川 16:10 第01-74号／保宁岛屿 '
                  '11:10 第01-63号）、全北（金堤·群山(除玉岛面) 17:30 第01-75号、高敞·扶安(除猬岛面) 04:40 第01-52号、群山玉岛面(除于青岛) 08:30 '
@@ -3470,7 +3503,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '大雪预备特报 郁陵岛·独岛 21:00–24:00（第01-7号）· 无强风警报 · 强风注意报 西海5岛 12:30（第01-66号）·忠北丹阳 15:30（第01-72号）·全北群山于青岛 '
                  '14:30（第01-70号）·全南光州（木浦·珍岛·灵光落月面·海南北部·南部·莞岛(除丽瑞岛)·务安北部 13:30 第01-69号、丽水 15:00 '
                  '第01-71号）·济州·郁陵岛·独岛·庆北（21:00 解除 第01-76号）· 寒流警报 江原（铁原）·奉化山区 · 寒流注意报 首尔·仁川·京畿 · 干燥注意报 釜山·蔚山 10:00 '
-                 '第01-61号 · 济州机场 事前取消1·取消13·延误13（不计共用航班重复）· 仁川风切 16:02–21:00（2 件）',
+                 '第01-61号 · 济州机场 事前取消1·取消14·延误19（不计共用航班重复）· 仁川风切 16:02–21:00（2 件）',
         'sub': '核对于 {es_long} {time} KST。今天是 2027 年 1 月 2 日（周六），一年的第一个周末，已核对的 109 处今天没有定期休馆的店：98 处营业、7 处有公告、4 '
                '处未确认。本日每日核对确认 105/109 处（营业 98、有公告 7），其余 4 处是每周核对的街边点位。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
                '09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30；周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
@@ -3479,7 +3512,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '日）；Seoul Light 光化门 18:00–23:00 与光化门市集 17:30–22:30（至 1 月 10 日）；清溪川首尔灯节 18:00–23:00（至 1 月 31 '
                '日）；首尔冬季庆典至 1 月 31 日。明天 1 月 3 日（周日），六处周日休馆的店休息 — 乙支路 山水甲山 & '
                '小巷五花肉（#1）、南大门市场（#10）、杨大将（#39）、大成排骨（#49）、珍珠家（#53）、金熙善济州海女汤（#102）。e-Arrival Card 网站维护至 2027 年 1 月 25 日 '
-               '— 请在机上填写纸质入境卡；首尔交通公社公告 1 月 4 日（周一）08:00 首尔站（4 号线）与 14:00 市厅（2 号线）有集会。天气：天气：{time} KST 气象厅特报现况（最新为今日 '
+               '— 请在机上填写纸质入境卡；首尔交通公社公告 1 月 4 日（周一）08:00 首尔站（4 号线）与 14:00 市厅（2 号线）有集会。天气：{time} KST 气象厅特报现况（最新为今日 '
                '18:00 发布的第 01-76 号）没有生效中的强风警报。强风注意报涵盖西海5岛（白翎岛·大青岛，12:30 第01-66号；预计 21:00–24:00 解除）、忠北（丹阳，15:30 '
                '第01-72号；预计 3 日清晨 03:00–06:00 解除）、全北（群山于青岛，14:30 第01-70号；预计 21:00–24:00 '
                '解除）、全南光州（木浦·珍岛·灵光落月面·海南北部·南部·莞岛(除丽瑞岛)·务安北部 13:30 第01-69号，丽水 15:00 第01-71号；预计 21:00–24:00 解除 — '
@@ -3496,29 +3529,31 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '生效，第01-61号；三陟山区·高城山区·洪川山区·杨口山区）与奉化山区（庆北）；寒流注意报涵盖首尔、仁川（除瓮津）、京畿、江原部分（太白·宁越·横城·原州·华川·春川、东海·束草·襄阳山区、平昌平地·山区、江陵山区、旌善平地·山区、洪川·杨口·麟蹄平地、麟蹄山区）、忠南（天安·鸡龙；公州·青阳·洪城东部·西部今日 '
                '21:00 '
                '起，第01-61号）、忠北、庆北（尚州·闻庆·醴泉·荣州·义城·青松·安东北部·东南部·西部、英阳平地·山区、奉化平地、蔚珍山区）、世宗北部。干燥注意报涵盖江原东海岸、庆北（盈德·浦项·蔚珍山区），以及 '
-               '10:00 起的釜山·蔚山（第01-61号）。首尔晴，{time} 时 −7°C（体感 −12°C），西北风 13km/h，湿度 51%；今日大致晴朗，最高 −4°C、最低 −10°C，降水 '
-               '0%；周日雪 −1/−11°C（36%），周一雪 0/−6°C（53%）。机场 18:00 KST：济州阵雨，3.9°C（体感 −0.7°C），北北西 19kt，能见度 10km 以上，云底 '
-               '2,500ft（AMO 18:00）— 航空气象厅机场特报在济州 3 件生效中，至 2 日 20:00：风切（起飞·降落方向）与强风。韩国机场公社 2 日看板（18:28 KST '
-               '读取，不计共用航班重复）列 1 班事前取消（釜山航空 BX8686 08:50 往金海）、13 班取消（往光州：大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 '
-               'KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 07:55、LJ7826 12:40；往丽水：真航空 LJ7918 16:00；光州起飞：德威航空 TW901 '
-               '09:55、大韩航空 KE1603 10:30、济州航空 7C301 11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40、LJ7827 15:20）与 13 '
-               '班延误（往大邱：真航空 LJ7590 17:40、德威航空 TW810 19:15；往金浦：大韩航空 KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 '
-               '18:55、济州航空 7C512 19:00、釜山航空 BX8970 19:50；金浦起飞：大韩航空 KE1161 17:50；金海起飞：釜山航空 BX8961 18:15；蔚山起飞：釜山航空 '
-               'BX8159 19:10；大邱起飞：真航空 LJ7587 19:20；光州起飞：大韩航空 KE1625 19:35；清州起飞：济州航空 7C227 20:25）。若连共用航班重复的每一行都计，取消 '
-               '16 班（含事前取消 1）、延误 18 班。金海看板（18:28 KST 读取，不计共用航班重复）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 18:20 往金浦；BX8686 '
-               '10:00 济州起飞；BX8053 17:45、BX8059 21:15 金浦起飞）、无取消、10 班延误（国际线出发：釜山航空 BX515 17:55 往福冈、真航空 LJ531 20:40 '
-               '往关岛、LJ763 21:15 往岘港；国内线抵达：釜山航空 BX8962 19:55、BX8970 21:05 济州起飞；国际线抵达：大韩航空 KE1405 17:45 仁川起飞、真航空 LJ722 '
-               '18:50 成田起飞、LJ586 19:35 台中起飞、LJ528 19:55 札幌起飞、大韩航空 KE1409 20:45 仁川起飞）。若每行都计：事前取消 10、延误 22。仁川：AMO '
-               '18:30：晴，−5.8°C，体感 −13.5°C，西北风 14kt，能见度 10km 以上，无云底；AMO 机场特报 2 件生效中（风切 降落方向·起飞方向，16:02–21:00）。仁川 '
-               'airport.kr 出发看板（18:29 KST 更新）列 8 班延误 — 易斯达航空 ZE649 18:40（原 18:15）往福冈、德威航空 TW249 18:55（原 '
-               '18:15）往成田、济州航空 7C2623 18:55（原 18:10）往新加坡、大韩航空 KE689 19:20（原 18:50）往金边（达美 DL7871 共用）、大韩航空 KE623 '
-               '19:35（原 18:55）往马尼拉、KE735 19:35（原 18:45）往大阪关西（达美 DL7731 共用）— 无取消（不引用全日总数）。',
+               '10:00 起的釜山·蔚山（第01-61号）。首尔晴，{time} 时 −8°C（体感 −12°C），西北风 11km/h，湿度 56%；今日大致晴朗，最高 −4°C、最低 −10°C，降水 '
+               '0%；周日雪 −1/−11°C（36%），周一雪 −1/−7°C（46%）。机场 20:00 KST：济州阵雨，4.1°C（体感 −1.2°C），北北西 19kt，能见度 10km 以上，云底 '
+               '2,500ft（AMO 20:00）— 航空气象厅机场特报在济州 3 件生效中：风切（起飞·降落方向）至 1 月 3 日 06:00、强风至 1 月 3 日 02:00。韩国机场公社 2 '
+               '日看板（20:28 KST 读取，不计共用航班重复）列 1 班事前取消（釜山航空 BX8686 08:50 往金海）、14 班取消（往光州：大韩航空 KE1604 07:50、济州航空 7C302 '
+               '08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 07:55、LJ7826 12:40；往丽水：真航空 LJ7918 '
+               '16:00；光州起飞：德威航空 TW901 09:55、大韩航空 KE1603 10:30、济州航空 7C301 11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 '
+               '10:40、LJ7827 15:20；金浦起飞：大韩航空 KE1161 17:50）与 19 班延误（往大邱：真航空 LJ7590 17:40、德威航空 TW810 19:15；往金浦：大韩航空 '
+               'KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、济州航空 7C512 19:00、釜山航空 BX8970 19:50；金浦起飞：大韩航空 KE1161 '
+               '17:50；金海起飞：釜山航空 BX8961 18:15；蔚山起飞：釜山航空 BX8159 19:10；大邱起飞：真航空 LJ7587 19:20；光州起飞：大韩航空 KE1625 '
+               '19:35；清州起飞：济州航空 7C227 20:25）。若连共用航班重复的每一行都计，取消 17 班（含事前取消 1）、延误 20 班。金海看板（20:28 KST 读取，不计共用航班重复）列 5 '
+               '班事前取消（釜山航空 BX8056 14:50、BX8064 18:20 往金浦；BX8686 10:00 济州起飞；BX8053 17:45、BX8059 21:15 金浦起飞）、无取消、6 '
+               '班延误（国际线出发：台湾虎航 IT607 21:00 往台北；国内线抵达：釜山航空 BX8970 21:05、大韩航空 KE1562 22:05 济州起飞；国际线抵达：真航空 LJ586 19:35 '
+               '台中起飞、LJ528 19:55 札幌起飞、大韩航空 KE1409 20:45 仁川起飞）。若每行都计：事前取消 10、延误 11。仁川：AMO 20:30：晴，−6.4°C，体感 '
+               '−13.6°C，西北风 12kt，能见度 10km 以上，无云底；AMO 机场特报 2 件生效中（风切 降落方向·起飞方向，16:02–21:00）。仁川 airport.kr 出发看板（20:30 '
+               'KST 读取）15 班延误（10 班） — 大韩航空 KE625 20:25（原 20:05）往马尼拉、德威航空 TW033 20:35（原 20:10）往芽庄、大韩航空 KE145 20:40（原 '
+               '20:20）往长沙（厦门航空 MF9082·中国东方航空 MU8944 共用）、首尔航空 RS905 20:40（原 20:10）往关岛、Eastar Jet ZE561 21:10（原 '
+               '20:50）往芽庄、大韩航空 KE751 21:20（原 20:40）往东京羽田（日本航空 JL5256·法国航空 AF5366·维珍航空 VS5529 共用）、德威航空 TW307 21:40（原 '
+               '20:20）往大阪关西、大韩航空 KE403 22:00（原 20:00）往雪梨、首尔航空 RS095 22:25（原 20:55）往岘港、菲律宾航空 PR403 23:00（原 20:30）往马尼拉 '
+               '— 无取消（不引用全日总数）。',
         'status_b': '今日 1 月 2 日（周六）：已核对的 109 处没有定期休馆；98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），4 '
                     '处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 '
                     '16:30）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、Leeum 10:00–18:00、Seoul Sky '
                     '10:30–23:00、Coex 水族馆 10:00–20:00、DDP 10:00–20:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 '
                     '10:00–23:00）。首尔广场滑冰场 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化门 18:00–23:00、光化门市集 '
-                    '17:30–22:30（至 1 月 10 日）；清溪川灯节 18:00–23:00（至 1 月 31 日）。天气：天气：没有生效中的强风警报 — 江原的注意报已于 18:00 解除，庆北将于 '
+                    '17:30–22:30（至 1 月 10 日）；清溪川灯节 18:00–23:00（至 1 月 31 日）。天气：没有生效中的强风警报 — 江原的注意报已于 18:00 解除，庆北将于 '
                     '21:00 解除（第01-76号）。强风注意报涵盖西海5岛（12:30 第01-66号）、忠北（丹阳 15:30 第01-72号）、全北（群山于青岛 14:30 '
                     '第01-70号）、全南光州（木浦·珍岛·灵光落月面·海南北部·南部·莞岛(除丽瑞岛)·务安北部 13:30 第01-69号；丽水 15:00 第01-71号；新安(除黑山面) 11:50 '
                     '第01-65号）、济州（21:00–24:00 解除）、郁陵岛·独岛、庆北（21:00 解除）。大雪警报涵盖全北（扶安猬岛面 11:30 第01-64号）；大雪注意报涵盖忠南（舒川 '
@@ -3526,9 +3561,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     '第01-75号；高敞·扶安(除猬岛面)；群山玉岛面(除于青岛)；群山于青岛）、全南光州（灵光落月面；咸平；灵光(除落月面)；务安北部·南部）、济州山区；大雪预备特报涵盖郁陵岛·独岛 '
                     '21:00–24:00（第01-7号）。寒流警报涵盖江原（铁原今日 21:00 '
                     '起、三陟·高城·洪川·杨口山区）与奉化山区；寒流注意报涵盖首尔·仁川（除瓮津）·京畿与江原·忠南（天安·鸡龙；公州·青阳·洪城 21:00 '
-                    '起）·忠北·庆北·世宗北部部分；干燥注意报涵盖釜山·蔚山、江原东海岸、庆北。济州机场 18:00：阵雨，3.9°C，北北西 19kt，云底 2,500ft；AMO 特报 3 件至 2 日 '
-                    '20:00；2 日看板（18:28 KST，不计共用航班重复）列事前取消 1 班（BX8686 金海 08:50）、取消 13 班、延误 13 班（每行都计则取消 16、延误 18）；金海 '
-                    '事前取消 5·延误 10；仁川有风切特报 2 件（16:02–21:00），出发看板（18:29 KST）列 8 班延误。',
+                    '起）·忠北·庆北·世宗北部部分；干燥注意报涵盖釜山·蔚山、江原东海岸、庆北。济州机场 20:00：阵雨，4.1°C，北北西 19kt，云底 2,500ft；AMO 特报 3 件至 1 月 3 '
+                    '日 06:00（强风至 02:00）；2 日看板（20:28 KST，不计共用航班重复）列事前取消 1 班（BX8686 金海 08:50）、取消 14 班、延误 19 班（每行都计则取消 '
+                    '17、延误 20）；金海 事前取消 5·延误 6；仁川有风切特报 2 件（16:02–21:00），出发看板（20:30 KST）列 15 班延误（10 班）。',
         'status_rows': [['今日 1/2（六）',
                          '无定期休馆：98 营业・7 公告・4 未确认（2 日确认 105/109）。周六时间：国立中央博物馆 09:30–21:00、MMCA 首尔 10:00–21:00、宗庙一般参观 '
                          '09:00–17:30、景福宫 09:00–17:00。N 首尔塔观景台 1/1–3/31 休馆。大雪警报 扶安猬岛面；大雪注意报 西海岸·济州山区；强风注意报 '
@@ -3537,13 +3572,13 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          '六处周日休馆店休息（#1·10·39·49·53·102）；通仁市场 11:00–16:00 营业；雪 −1/−11°C（36%）。济州强风注意报将于 2 日夜间 '
                          '21:00–24:00 解除；庆北 21:00、江原 18:00 已解除。'],
                         ['首尔天气',
-                         '晴，{time} 时 −7°C（体感 −12°C），西北风 13km/h，湿度 51%；今日大致晴朗，最高 −4°C、最低 −10°C，降水 0%；日出 07:46、日落 '
+                         '晴，{time} 时 −8°C（体感 −12°C），西北风 11km/h，湿度 56%；今日大致晴朗，最高 −4°C、最低 −10°C，降水 0%；日出 07:46、日落 '
                          '17:24'],
                         ['1/4（一）〜1/7（四）',
                          '1 月 4 日：#35·41·61·78 + 通仁便当咖啡厅（首尔交通公社集会 08:00 首尔站、14:00 市厅）。1 月 5 日：#14·22·67。1 月 6 '
                          '日：#96·101。1 月 7 日：无休馆。']],
         'go_h': '今日时间与本周预告',
-        'go_lead': '1 月 2 日（周六）：无定期休馆 — 98 营业・7 公告・4 未确认，扶安猬岛面为大雪警报，舒川·保宁岛屿与全北为大雪注意报，济州机场取消 13 班、延误 13 班。',
+        'go_lead': '1 月 2 日（周六）：无定期休馆 — 98 营业・7 公告・4 未确认，扶安猬岛面为大雪警报，舒川·保宁岛屿与全北为大雪注意报，济州机场取消 14 班、延误 19 班。',
         'go': [['今日 1 月 2 日（周六）',
                 '无定期休馆：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），4 处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 '
                 '16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30，周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
@@ -3564,32 +3599,34 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '13:00（第01-68号）；和顺·罗州东南部·西北部·郁陵岛·独岛 16:00（第01-73号）；泰安·瑞山 16:10（第01-74号）；江原强风 '
                 '18:00（第01-76号）。寒流警报：江原（铁原今日 21:00 起 '
                 '第01-61号；三陟·高城·洪川·杨口山区）、奉化山区。寒流注意报：首尔、仁川（除瓮津）、京畿、江原部分、忠南（天安·鸡龙；公州·青阳·洪城东部·西部今日 21:00 起 '
-                '第01-61号）、忠北、庆北、世宗北部。干燥注意报：江原东海岸、庆北、釜山·蔚山（10:00 起 第01-61号）。首尔：晴，{time} 时 −7°C（体感 −12°C），西北风 '
-                '13km/h，湿度 51%；今日大致晴朗 −4/−10°C、0%；周日雪 −1/−11°C（36%）。'],
+                '第01-61号）、忠北、庆北、世宗北部。干燥注意报：江原东海岸、庆北、釜山·蔚山（10:00 起 第01-61号）。首尔：晴，{time} 时 −8°C（体感 −12°C），西北风 '
+                '11km/h，湿度 56%；今日大致晴朗 −4/−10°C、0%；周日雪 −1/−11°C（36%）。'],
                ['本周预告',
                 '1 月 3 日（周日）：六处周日休馆店 — 乙支路 山水甲山 & '
                 '小巷五花肉（#1）、南大门市场（#10）、杨大将（#39）、大成排骨（#49）、珍珠家（#53）、金熙善济州海女汤（#102）；通仁市场 11:00–16:00 营业。1 月 4 '
                 '日（周一）：城山日出峰、生拌牛肉姊妹家、德寿宫、Leeum 休馆，通仁便当咖啡厅也休息；首尔交通公社集会公告 首尔站（4 号线）08:00、市厅（2 号线）14:00。1 月 5 '
                 '日（周二）：景福宫、宗庙、札嘎其市场。1 月 6 日（周三）：万丈窟、姊妹面条。1 月 7 日（周四）：无休馆。'],
                ['今日济州机场与各机场',
-                '济州 18:00 KST：阵雨，3.9°C（体感 −0.7°C），北北西 19kt，能见度 10km 以上，云底 2,500ft（AMO 18:00 '
-                '观测）。航空气象厅机场特报在济州生效中（{time} KST 再确认）：3 件 — 风切（起飞方向）与（降落方向）12 月 31 日 22:02 – 1 月 2 日 20:00；强风 12 月 31 '
-                '日 21:00 – 1 月 2 日 20:00。2 日班机（韩国机场公社看板，18:28 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 13 '
+                '济州 20:00 KST：阵雨，4.1°C（体感 −1.2°C），北北西 19kt，能见度 10km 以上，云底 2,500ft（AMO 20:00 '
+                '观测）。航空气象厅机场特报在济州生效中（{time} KST 再确认）：3 件 — 风切（起飞方向）与（降落方向）12 月 31 日 22:02 – 1 月 3 日 06:00；强风 12 月 31 '
+                '日 21:00 – 1 月 3 日 02:00。2 日班机（韩国机场公社看板，20:28 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 14 '
                 '班（往光州：大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 '
                 '07:55、LJ7826 12:40；往丽水：真航空 LJ7918 16:00；光州起飞：德威航空 TW901 09:55、大韩航空 KE1603 10:30、济州航空 7C301 '
-                '11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40、LJ7827 15:20）、延误 13 班（往大邱：真航空 LJ7590 17:40、德威航空 TW810 '
-                '19:15；往金浦：大韩航空 KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、济州航空 7C512 19:00、釜山航空 BX8970 '
-                '19:50；金浦起飞：大韩航空 KE1161 17:50；金海起飞：釜山航空 BX8961 18:15；蔚山起飞：釜山航空 BX8159 19:10；大邱起飞：真航空 LJ7587 '
-                '19:20；光州起飞：大韩航空 KE1625 19:35；清州起飞：济州航空 7C227 20:25）。若每行都计（含共用航班重复）：取消 16 班（含事前取消 1）、延误 18 班。仁川 '
-                '18:30（AMO）：晴，−5.8°C，体感 −13.5°C，西北风 14kt，能见度 10km 以上，无云底；AMO 机场特报 2 件（风切 降落·起飞方向 '
-                '16:02–21:00）。仁川出发看板（airport.kr，18:29 KST 更新）列 8 班延误 — ZE649 18:40（原 18:15）往福冈、TW249 18:55（原 '
-                '18:15）往成田、7C2623 18:55（原 18:10）往新加坡、KE689 19:20（原 18:50）往金边与达美共用 DL7871、KE623 19:35（原 '
-                '18:55）往马尼拉、KE735 19:35（原 18:45）往大阪关西与达美共用 DL7731 — 无取消。金海 18:00：晴时多云，1.0°C（体感 −5.4°C），西北风 14kt，能见度 '
-                '10km 以上，云底 5,000ft（AMO 18:00），无特报；金海看板（18:28 KST 读取，不计共用航班重复）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 '
-                '18:20 往金浦；BX8686 10:00 济州起飞；BX8053 17:45、BX8059 21:15 金浦起飞）、无取消、10 班延误（国际线出发：釜山航空 BX515 17:55 '
-                '往福冈、真航空 LJ531 20:40 往关岛、LJ763 21:15 往岘港；国内线抵达：釜山航空 BX8962 19:55、BX8970 21:05 济州起飞；国际线抵达：大韩航空 KE1405 '
-                '17:45 仁川起飞、真航空 LJ722 18:50 成田起飞、LJ586 19:35 台中起飞、LJ528 19:55 札幌起飞、大韩航空 KE1409 20:45 '
-                '仁川起飞）。若每行都计：事前取消 10、延误 22。'],
+                '11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40、LJ7827 15:20；金浦起飞：大韩航空 KE1161 17:50）、延误 19 班（往金海：釜山航空 '
+                'BX8970 19:50、大韩航空 KE1562 21:05；往清州：可依航空 RF614 20:35、Eastar Jet ZE716 21:45；往金浦：大韩航空 KE1326 '
+                '20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、济州航空 7C138 20:55、7C140 21:00、德威航空 TW730 21:05、帕拉塔航空 '
+                'WE6504 21:10；往北京：大韩航空 KE2067 22:00；清州起飞：济州航空 7C227 20:25；金浦起飞：济州航空 7C139 20:40、Eastar Jet ZE225 '
+                '21:10、大韩航空 KE1223 21:55、KE1235 22:15；光州起飞：大韩航空 KE1629 20:55）。若每行都计（含共用航班重复）：取消 17 班（含事前取消 1）、延误 20 '
+                '班。仁川 20:30（AMO）：晴，−6.4°C，体感 −13.6°C，西北风 12kt，能见度 10km 以上，无云底；AMO 机场特报 2 件（风切 降落·起飞方向 '
+                '16:02–21:00）。仁川出发看板（airport.kr，20:30 KST 读取）15 班延误（10 班） — 大韩航空 KE625 20:25（原 20:05）往马尼拉、德威航空 TW033 '
+                '20:35（原 20:10）往芽庄、大韩航空 KE145 20:40（原 20:20）往长沙（厦门航空 MF9082·中国东方航空 MU8944 共用）、首尔航空 RS905 20:40（原 '
+                '20:10）往关岛、Eastar Jet ZE561 21:10（原 20:50）往芽庄、大韩航空 KE751 21:20（原 20:40）往东京羽田（日本航空 JL5256·法国航空 '
+                'AF5366·维珍航空 VS5529 共用）、德威航空 TW307 21:40（原 20:20）往大阪关西、大韩航空 KE403 22:00（原 20:00）往雪梨、首尔航空 RS095 '
+                '22:25（原 20:55）往岘港、菲律宾航空 PR403 23:00（原 20:30）往马尼拉 — 无取消。金海 20:00：晴，−1.0°C（体感 −6.2°C），西北风 7kt，能见度 '
+                '10km 以上，云底 5,000ft（AMO 20:00），无特报；金海看板（20:28 KST 读取，不计共用航班重复）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 '
+                '18:20 往金浦；BX8686 10:00 济州起飞；BX8053 17:45、BX8059 21:15 金浦起飞）、无取消、6 班延误（国际线出发：台湾虎航 IT607 21:00 '
+                '往台北；国内线抵达：釜山航空 BX8970 21:05、大韩航空 KE1562 22:05 济州起飞；国际线抵达：真航空 LJ586 19:35 台中起飞、LJ528 19:55 札幌起飞、大韩航空 '
+                'KE1409 20:45 仁川起飞）。若每行都计：事前取消 10、延误 11。'],
                ['今日首尔',
                 '周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族馆 '
                 '10:00–20:00（最后入场 19:00）、DDP 10:00–20:00、德寿宫 09:00–21:00、景福宫 09:00–17:00（最后入场 16:00）、宗庙一般参观 '
@@ -3599,8 +3636,8 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '气象厅特报与特报现况（weather.go.kr）、航空气象厅空港气象与空港特报（amo.kma.go.kr）、济州运航看板（airport.co.kr/jeju）、宫殿休馆规则 — '
                 '各项目的出处链接在本页末尾。']],
         'wx_h': '首尔今日：大致晴朗，−4/−10°C，降水 0%',
-        'wx_b': '{time} 时晴，−7°C（体感 −12°C），西北风 13km/h，湿度 51%。今日（1 月 2 日）大致晴朗 — 最高 −4°C、最低 −10°C、降水机率 0%。周日雪 '
-                '−1/−11°C（36%），周一雪 0/−6°C（53%），周二晴 −2/−9°C（25%），周三雪 −1/−9°C（59%），周四晴 −5/−14°C（0%）。日出 07:46、日落 17:24。',
+        'wx_b': '{time} 时晴，−8°C（体感 −12°C），西北风 11km/h，湿度 56%。今日（1 月 2 日）大致晴朗 — 最高 −4°C、最低 −10°C、降水机率 0%。周日雪 '
+                '−1/−11°C（36%），周一雪 −1/−7°C（46%），周二晴 −2/−9°C（29%），周三雪 0/−9°C（61%），周四晴 −6/−13°C（0%）。日出 07:46、日落 17:24。',
         'act': [['首尔・仁川・京畿天气',
                  '{time} KST 气象厅特报现况（最新为 18:00 的第 01-76 号）：无强风警报（江原 18:00、庆北 21:00 解除 第01-76号）。强风注意报 西海5岛（12:30 '
                  '第01-66号）·忠北丹阳（15:30 第01-72号）·全北群山于青岛（14:30 第01-70号）·全南光州（木浦·珍岛·灵光落月面·海南北部·南部·莞岛(除丽瑞岛)·务安北部 13:30 '
@@ -3616,14 +3653,16 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '10:00–23:00（观景台 1/1–3/31 休馆）。首尔广场滑冰场 10:00–00:30、Seoul Light 光化门 18:00–23:00、光化门市集 '
                  '17:30–22:30、清溪川灯节 18:00–23:00。'],
                 ['今日济州机场',
-                 '济州 18:00：阵雨，3.9°C（体感 −0.7°C），北北西 19kt，云底 2,500ft（AMO 18:00）；AMO 特报 3 件至 2 日 20:00 — '
-                 '风切（起飞·降落方向）与强风。KAC 2 日看板（18:28 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 BX8686 08:50 往金海）、取消 13 班（往光州：大韩航空 '
-                 'KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 07:55、LJ7826 '
-                 '12:40；往丽水：真航空 LJ7918 16:00；光州起飞：德威航空 TW901 09:55、大韩航空 KE1603 10:30、济州航空 7C301 11:00、大韩航空 KE1605 '
-                 '11:30；群山起飞：真航空 LJ7825 10:40、LJ7827 15:20）、延误 13 班（往大邱：真航空 LJ7590 17:40、德威航空 TW810 19:15；往金浦：大韩航空 '
-                 'KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、济州航空 7C512 19:00、釜山航空 BX8970 19:50；金浦起飞：大韩航空 '
-                 'KE1161 17:50；金海起飞：釜山航空 BX8961 18:15；蔚山起飞：釜山航空 BX8159 19:10；大邱起飞：真航空 LJ7587 19:20；光州起飞：大韩航空 KE1625 '
-                 '19:35；清州起飞：济州航空 7C227 20:25）。若每行都计（含共用航班重复）：取消 16 班、延误 18 班。出发前请向航空公司确认。'],
+                 '济州 20:00：阵雨，4.1°C（体感 −1.2°C），北北西 19kt，云底 2,500ft（AMO 20:00）；AMO 特报 3 件 — 风切（起飞·降落方向）至 1 月 3 日 '
+                 '06:00、强风至 1 月 3 日 02:00。KAC 2 日看板（20:28 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 BX8686 08:50 往金海）、取消 14 '
+                 '班（往光州：大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 '
+                 '07:55、LJ7826 12:40；往丽水：真航空 LJ7918 16:00；光州起飞：德威航空 TW901 09:55、大韩航空 KE1603 10:30、济州航空 7C301 '
+                 '11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40、LJ7827 15:20；金浦起飞：大韩航空 KE1161 17:50）、延误 19 '
+                 '班（往金海：釜山航空 BX8970 19:50、大韩航空 KE1562 21:05；往清州：可依航空 RF614 20:35、Eastar Jet ZE716 21:45；往金浦：大韩航空 '
+                 'KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、济州航空 7C138 20:55、7C140 21:00、德威航空 TW730 '
+                 '21:05、帕拉塔航空 WE6504 21:10；往北京：大韩航空 KE2067 22:00；清州起飞：济州航空 7C227 20:25；金浦起飞：济州航空 7C139 20:40、Eastar '
+                 'Jet ZE225 21:10、大韩航空 KE1223 21:55、KE1235 22:15；光州起飞：大韩航空 KE1629 20:55）。若每行都计（含共用航班重复）：取消 17 班、延误 '
+                 '20 班。出发前请向航空公司确认。'],
                 ['明日（周日）',
                  '六处周日休馆店休息 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大门市场（#10）、杨大将（#39）、大成排骨（#49）、珍珠家（#53）、金熙善济州海女汤（#102）；通仁市场 '
                  '11:00–16:00 营业。雪 −1/−11°C（36%）。']],
@@ -3639,10 +3678,13 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '第 34 届城山日出节（济州西归浦城山日出峰，12 月 31 日至 1 月 1 日）已结束。新年烟火依节庆 12 月 29 日的天气公告由 1 月 1 日 00:00 改至 12 月 31 日 '
                  '18:00（前夜）并于当晚施放；1 月 1 日 06:10 迎日出登山与 08:00 年糕汤分享取消。城山日出峰每日 06:00–18:00 开放，每月第一个周一休息（下次 1 月 5 日）。'],
                 ['仁川机场今天挤吗？',
-                 '今日不引用拥挤预报 — 即时出发·抵达看板在 airport.kr。仁川 18:30 KST（AMO）：晴，−5.8°C（体感 −13.5°C），西北风 14kt，能见度 10km 以上；AMO '
-                 '机场特报 2 件（风切 降落·起飞方向 16:02–21:00）。仁川出发看板（airport.kr，18:29 KST 更新）列 8 班延误 — ZE649 往福冈、TW249 '
-                 '往成田、7C2623 往新加坡、KE689 往金边（DL7871）、KE623 往马尼拉、KE735 往大阪关西（DL7731）— 无取消。金海 18:00：晴时多云，1.0°C，西北风 '
-                 '14kt，无特报；金海看板（18:28 KST）列事前取消 5 班·延误 10 班·无取消。'],
+                 '今日不引用拥挤预报 — 即时出发·抵达看板在 airport.kr。仁川 20:30 KST（AMO）：晴，−6.4°C（体感 −13.6°C），西北风 12kt，能见度 10km 以上；AMO '
+                 '机场特报 2 件（风切 降落·起飞方向 16:02–21:00）。仁川出发看板（airport.kr，20:30 KST 读取）15 班延误（10 班） — 大韩航空 KE625 20:25（原 '
+                 '20:05）往马尼拉、德威航空 TW033 20:35（原 20:10）往芽庄、大韩航空 KE145 20:40（原 20:20）往长沙（厦门航空 MF9082·中国东方航空 MU8944 '
+                 '共用）、首尔航空 RS905 20:40（原 20:10）往关岛、Eastar Jet ZE561 21:10（原 20:50）往芽庄、大韩航空 KE751 21:20（原 '
+                 '20:40）往东京羽田（日本航空 JL5256·法国航空 AF5366·维珍航空 VS5529 共用）、德威航空 TW307 21:40（原 20:20）往大阪关西、大韩航空 KE403 '
+                 '22:00（原 20:00）往雪梨、首尔航空 RS095 22:25（原 20:55）往岘港、菲律宾航空 PR403 23:00（原 20:30）往马尼拉 — 无取消。金海 '
+                 '20:00：晴，−1.0°C，西北风 7kt，无特报；金海看板（20:28 KST）列事前取消 5 班·延误 6 班·无取消。'],
                 ['今天有气象特报吗？',
                  '没有 — 只有注意报，没有警报。{time} KST 气象厅特报现况（最新为 18:00 的第 01-76 号）没有强风警报；江原的注意报已于 18:00 解除，庆北将于 21:00 '
                  '解除（第01-76号）。大雪警报涵盖全北（扶安猬岛面 11:30 第01-64号），大雪注意报涵盖忠南（舒川 16:10 第01-74号；保宁岛屿 11:10 '
@@ -3655,26 +3697,28 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '16:10）。今日解除：金堤·长水 07:00、任实·淳昌·咸阳西北部 08:30、光州市区·潭阳·长城·谷城北部 09:30、西海5岛 10:00、井邑 '
                  '13:00、和顺·罗州东南部·西北部·郁陵岛·独岛 16:00、泰安·瑞山 16:10、江原强风 18:00。'],
                 ['济州机场的班机今天恢复正常了吗？',
-                 '没有 — 取消 13 班、延误 13 班。韩国机场公社 2 日看板（18:28 KST 读取，不计共用航班重复）列事前取消 1 班（釜山航空 BX8686 08:50 往金海）、取消 13 '
+                 '没有 — 取消 14 班、延误 19 班。韩国机场公社 2 日看板（20:28 KST 读取，不计共用航班重复）列事前取消 1 班（釜山航空 BX8686 08:50 往金海）、取消 14 '
                  '班（往光州：大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 '
                  '07:55、LJ7826 12:40；往丽水：真航空 LJ7918 16:00；光州起飞：德威航空 TW901 09:55、大韩航空 KE1603 10:30、济州航空 7C301 '
-                 '11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40、LJ7827 15:20）、延误 13 班（往大邱：真航空 LJ7590 17:40、德威航空 '
-                 'TW810 19:15；往金浦：大韩航空 KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、济州航空 7C512 19:00、釜山航空 BX8970 '
-                 '19:50；金浦起飞：大韩航空 KE1161 17:50；金海起飞：釜山航空 BX8961 18:15；蔚山起飞：釜山航空 BX8159 19:10；大邱起飞：真航空 LJ7587 '
-                 '19:20；光州起飞：大韩航空 KE1625 19:35；清州起飞：济州航空 7C227 20:25）。若每行都计（含共用航班重复）：取消 16 班、延误 18 班。航空气象厅济州机场特报 3 '
-                 '件至 2 日 20:00 — 风切（起飞·降落方向）与强风 — 18:00 观测为阵雨，3.9°C，北北西 19kt。出发前请向航空公司确认。']],
+                 '11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40、LJ7827 15:20；金浦起飞：大韩航空 KE1161 17:50）、延误 19 '
+                 '班（往金海：釜山航空 BX8970 19:50、大韩航空 KE1562 21:05；往清州：可依航空 RF614 20:35、Eastar Jet ZE716 21:45；往金浦：大韩航空 '
+                 'KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、济州航空 7C138 20:55、7C140 21:00、德威航空 TW730 '
+                 '21:05、帕拉塔航空 WE6504 21:10；往北京：大韩航空 KE2067 22:00；清州起飞：济州航空 7C227 20:25；金浦起飞：济州航空 7C139 20:40、Eastar '
+                 'Jet ZE225 21:10、大韩航空 KE1223 21:55、KE1235 22:15；光州起飞：大韩航空 KE1629 20:55）。若每行都计（含共用航班重复）：取消 17 班、延误 '
+                 '20 班。航空气象厅济州机场特报 3 件至 1 月 3 日 06:00（风切起飞·降落方向，强风至 1 月 3 日 02:00）— 20:00 观测为阵雨，4.1°C，北北西 '
+                 '19kt。出发前请向航空公司确认。']],
         'city': [['What to wear', '最高约 −4°C、夜间 −10°C 的晴天，西北风：冬季大衣、手套、围巾与防滑鞋。周日有雪 −1/−11°C（36%），手套别收。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '首尔今日 1 月 2 日预报：大致晴朗，最高 −4°C·最低 −10°C，降水机率 0%；{time} 时晴 −7°C（体感 −12°C），西北风 13km/h，湿度 51%；周日雪 '
+                  '首尔今日 1 月 2 日预报：大致晴朗，最高 −4°C·最低 −10°C，降水机率 0%；{time} 时晴 −8°C（体感 −12°C），西北风 11km/h，湿度 56%；周日雪 '
                   '−1/−11°C（36%）']]]},
  'es': {'for': '2027-01-02',
         'calm': False,
-        'title': 'Sáb 2 ene: sin cierres; nieve oeste; Jeju 13 cancelados',
+        'title': 'Sáb 2 ene: sin cierres; nieve oeste; Jeju 14 cancelados',
         'desc': 'Sábado 2 ene: no cierra ninguno de los 109. Alerta de nevadas Buan Wido-myeon; aviso costa '
-                'oeste·Jeju; Jeju 13 cancelados, 13 retrasados.',
+                'oeste·Jeju; Jeju 14 cancelados, 19 retrasados.',
         'h1': 'Seúl, {en_day}: no cierra nadie y los avisos de nieve se mueven a la costa oeste mientras los vuelos '
               'de Jeju se acumulan',
         'badge': 'HOY — SIN CIERRE HABITUAL: 98 ABIERTOS · 7 AVISO · 4 SIN CONFIRMAR · ALERTA DE NEVADAS JEONBUK '
@@ -3707,9 +3751,9 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                'Galbi (#49), Jinju-jip (#53) y Kim Hee-seon Jeju Momguk (#102). El portal de la e-Arrival Card sigue '
                'fuera de servicio hasta el 25 de enero de 2027 — rellena la tarjeta de llegada en papel en el avión; '
                'Seoul Metro anuncia una protesta en la estación de Seúl (línea 4) a las 08:00 y en City Hall (línea '
-               '2) a las 14:00 del lunes 4 de enero. Tiempo: Tiempo: la tabla de avisos de la KMA a las {time} KST '
-               '(último boletín 01-76, emitido a las 18:00 de hoy) no tiene ninguna alerta de viento fuerte en '
-               'vigor. Un aviso de viento fuerte cubre Seohaedo (Baengnyeongdo·Daecheongdo, desde las 12:30, 01-66; '
+               '2) a las 14:00 del lunes 4 de enero. Tiempo: la tabla de avisos de la KMA a las {time} KST (último '
+               'boletín 01-76, emitido a las 18:00 de hoy) no tiene ninguna alerta de viento fuerte en vigor. Un '
+               'aviso de viento fuerte cubre Seohaedo (Baengnyeongdo·Daecheongdo, desde las 12:30, 01-66; '
                'levantamiento 21:00–24:00), Chungbuk (Danyang, desde las 15:30, 01-72; levantamiento 3 de enero '
                'madrugada 03:00–06:00), Jeonbuk (Gunsan Eocheongdo desde las 14:30, 01-70; levantamiento '
                '21:00–24:00), Jeonnam·Gwangju (Mokpo, Jindo, Yeonggwang Nakwol-myeon, Haenam norte·sur, Wando salvo '
@@ -3741,37 +3785,41 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '(Sangju·Mungyeong·Yecheon·Yeongju·Uiseong·Cheongsong·Andong norte·este-sur·oeste, llanura y montaña '
                'de Yeongyang, llanura de Bonghwa, montaña de Uljin) y Sejong norte. Un aviso de sequedad cubre la '
                'costa este de Gangwon, Gyeongbuk (Yeongdeok·Pohang·montaña de Uljin) y, desde las 10:00 (01-61), '
-               'Busan y Ulsan. Seúl está despejado, −7 °C a las {time} (sensación −12 °C), viento noroeste 13 km/h, '
-               'humedad 51 %; hoy mayormente despejado, máxima −4 °C y mínima −10 °C, 0 % de precipitación; domingo '
-               'copos −1/−11 °C (36 %), lunes copos 0/−6 °C (53 %). Aeropuertos a las 18:00 KST: Jeju chubascos, 3,9 '
-               '°C (sensación −0,7 °C), nornoroeste 19 kt, visibilidad 10 km o más, techo 2.500 ft (AMO 18:00) — '
-               'avisos aeronáuticos de la AMO en vigor en Jeju (3) hasta las 20:00 del 2 de enero: cizalladura '
-               '(dirección de despegue·aterrizaje) y viento fuerte. El panel de Korea Airports Corporation para el 2 '
-               'de enero (leído 18:28 KST; sin duplicados de código compartido) lista 1 vuelo precancelado (Air '
-               'Busan BX8686 a Gimhae, salida 08:50), 13 cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air '
-               "7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; a Gunsan: Jin Air LJ7824 07:55, LJ7826 "
-               "12:40; a Yeosu: Jin Air LJ7918 16:00; desde Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, "
-               'Jeju Air 7C301 11:00, Korean Air KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20) y '
-               "13 retrasados (a Daegu: Jin Air LJ7590 17:40, T'way TW810 19:15; a Gimpo: Korean Air KE1276 18:30, "
-               'KE1284 18:40; a Gimhae: Air Busan BX8962 18:55, Jeju Air 7C512 19:00, Air Busan BX8970 19:50; desde '
-               'Gimpo: Korean Air KE1161 17:50; desde Gimhae: Air Busan BX8961 18:15; desde Ulsan: Air Busan BX8159 '
-               '19:10; desde Daegu: Jin Air LJ7587 19:20; desde Gwangju: Korean Air KE1625 19:35; desde Cheongju: '
-               'Jeju Air 7C227 20:25). Contando todas las filas del panel incluidas las duplicadas por código '
-               'compartido: 16 cancelados (1 precancelado) y 18 retrasados. El panel de Gimhae (leído 18:28 KST; sin '
-               'duplicados de código compartido) lista 5 vuelos precancelados (Air Busan BX8056 14:50 y BX8064 18:20 '
-               'a Gimpo, BX8686 10:00 desde Jeju, BX8053 17:45 y BX8059 21:15 desde Gimpo), ninguna cancelación y 10 '
-               'retrasados (salidas internacionales: Air Busan BX515 17:55 a Fukuoka, Jin Air LJ531 20:40 a Guam y '
-               'LJ763 21:15 a Da Nang; llegadas nacionales: Air Busan BX8962 19:55 y BX8970 21:05 desde Jeju; '
-               'llegadas internacionales: Korean Air KE1405 17:45 desde Incheon, Jin Air LJ722 18:50 desde Narita, '
-               'LJ586 19:35 desde Taichung, LJ528 19:55 desde Sapporo y Korean Air KE1409 20:45 desde Incheon); '
-               'contando cada fila, 10 precancelados y 22 retrasados. Incheon: AMO 18:30: despejado, −5,8 °C, '
-               'sensación −13,5 °C, noroeste 14 kt, visibilidad 10 km o más, sin techo; avisos aeronáuticos de la '
-               'AMO en vigor (2): cizalladura (dirección de aterrizaje) y cizalladura (dirección de despegue), '
-               '16:02–21:00 del 2 de enero. Su panel de salidas en airport.kr (actualizado 18:29 KST) lista 8 '
-               "salidas retrasadas — Eastar Jet ZE649 18:40 (antes 18:15) a Fukuoka, T'way TW249 18:55 (18:15) a "
-               'Narita, Jeju Air 7C2623 18:55 (18:10) a Singapur, Korean Air KE689 19:20 (18:50) a Phnom Penh (Delta '
-               'DL7871 código compartido), Korean Air KE623 19:35 (18:55) a Manila y KE735 19:35 (18:45) a Osaka '
-               'Kansai (Delta DL7731 código compartido) — y ninguna cancelación (no se cita un total del día).',
+               'Busan y Ulsan. Seúl está despejado, −8 °C a las {time} (sensación −12 °C), viento noroeste 11 km/h, '
+               'humedad 56 %; hoy mayormente despejado, máxima −4 °C y mínima −10 °C, 0 % de precipitación; domingo '
+               'nieve −1/−11 °C (36 %), lunes nieve −1/−7 °C (46 %). Aeropuertos a las 20:00 KST: Jeju chubascos, '
+               '4,1 °C (sensación −1,2 °C), nornoroeste 19 kt, visibilidad 10 km o más, techo 2.500 ft (AMO 20:00) — '
+               'avisos aeronáuticos de la AMO en vigor en Jeju (3) hasta las 06:00 del 3 de enero para cizalladura '
+               '(dirección de despegue·aterrizaje) y hasta las 02:00 del 3 de enero para viento fuerte. El panel de '
+               'Korea Airports Corporation para el 2 de enero (leído 20:28 KST; sin duplicados de código compartido) '
+               'lista 1 vuelo precancelado (Air Busan BX8686 a Gimhae, salida 08:50), 14 cancelados (a Gwangju: '
+               "Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; a Gunsan: "
+               "Jin Air LJ7824 07:55, LJ7826 12:40; a Yeosu: Jin Air LJ7918 16:00; desde Gwangju: T'way TW901 09:55, "
+               'Korean Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; desde Gunsan: Jin Air LJ7825 '
+               '10:40, LJ7827 15:20; desde Gimpo: Korean Air KE1161 17:50) y 19 retrasados (a Gimhae: Air Busan '
+               'BX8970 19:50, Korean Air KE1562 21:05; a Cheongju: Aero K RF614 20:35, Eastar Jet ZE716 21:45; a '
+               "Gimpo: Korean Air KE1326 20:40, KE1334 20:45, KE1342 20:50, Jeju Air 7C138 20:55, 7C140 21:00, T'way "
+               'TW730 21:05, Parata Air WE6504 21:10, Korean Air KE1284 21:10; a Beijing: Korean Air KE2067 22:00; '
+               'desde Cheongju: Jeju Air 7C227 20:25; desde Gimpo: Jeju Air 7C139 20:40, Eastar Jet ZE225 21:10, '
+               'Korean Air KE1223 21:55, KE1235 22:15; desde Gwangju: Korean Air KE1629 20:55). Contando todas las '
+               'filas del panel incluidas las duplicadas por código compartido: 17 cancelados (1 precancelado) y 20 '
+               'retrasados. El panel de Gimhae (leído 20:28 KST; sin duplicados de código compartido) lista 5 vuelos '
+               'precancelados (Air Busan BX8056 14:50 y BX8064 18:20 a Gimpo, BX8686 10:00 desde Jeju, BX8053 17:45 '
+               'y BX8059 21:15 desde Gimpo), ninguna cancelación y 6 retrasados (salidas internacionales: Tigerair '
+               'Taiwan IT607 21:00 a Taipei; llegadas nacionales: Air Busan BX8970 21:05 y Korean Air KE1562 22:05 '
+               'desde Jeju; llegadas internacionales: Jin Air LJ586 19:35 desde Taichung, LJ528 19:55 desde Sapporo, '
+               'Korean Air KE1409 20:45 desde Incheon); contando cada fila, 10 precancelados y 11 retrasados. '
+               'Incheon: AMO 20:30: despejado, −6,4 °C, sensación −13,6 °C, noroeste 12 kt, visibilidad 10 km o más, '
+               'sin techo; avisos aeronáuticos de la AMO en vigor (2): cizalladura (dirección de aterrizaje) y '
+               'cizalladura (dirección de despegue), 16:02–21:00 del 2 de enero. Su panel de salidas en airport.kr '
+               '(leído 20:30 KST) lista 15 salidas retrasadas (10 vuelos) — Korean Air KE625 20:25 (antes 20:05) a '
+               "Manila, T'way TW033 20:35 (antes 20:10) a Nha Trang, Korean Air KE145 20:40 (antes 20:20) a Changsha "
+               '(Xiamen MF9082 y China Eastern MU8944 códigos compartidos), Air Seoul RS905 20:40 (antes 20:10) a '
+               'Guam, Eastar Jet ZE561 21:10 (antes 20:50) a Nha Trang, Korean Air KE751 21:20 (antes 20:40) a Tokio '
+               'Haneda (Japan Airlines JL5256, Air France AF5366 y Virgin Atlantic VS5529 códigos compartidos), '
+               "T'way TW307 21:40 (antes 20:20) a Osaka Kansai, Korean Air KE403 22:00 (antes 20:00) a Sídney, Air "
+               'Seoul RS095 22:25 (antes 20:55) a Da Nang y Philippine Airlines PR403 23:00 (antes 20:30) a Manila — '
+               'y ninguna cancelación (no se cita un total del día).',
         'status_b': 'Hoy, sábado 2 de enero: no cierra ninguno de los 109 comprobados — 98 abiertos, 7 abiertos con '
                     'aviso y 4 puntos de calle sin confirmar (se comprueban cada semana). La comprobación diaria de '
                     'hoy confirmó 105/109 (98 abiertos, 7 abiertos con aviso). Horario del sábado: Gyeongbokgung '
@@ -3782,28 +3830,28 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     '31 de marzo (teleférico 10:00–23:00). Pista de hielo de la Plaza de Seúl 10:00–00:30 (₩1.000, '
                     'hasta el 9 de febrero); Seoul Light Gwanghwamun 18:00–23:00 y mercado de Gwanghwamun '
                     '17:30–22:30 (hasta el 10 de enero); farolillos de Cheonggyecheon 18:00–23:00 (hasta el 31 de '
-                    'enero). Tiempo: Tiempo: no hay alerta de viento fuerte en vigor — el aviso de Gangwon se '
-                    'levantó a las 18:00 y el de Gyeongbuk se levanta a las 21:00 (01-76). Un aviso de viento fuerte '
-                    'cubre Seohaedo (12:30, 01-66), Chungbuk (Danyang 15:30, 01-72), Jeonbuk (Gunsan Eocheongdo '
-                    '14:30, 01-70), Jeonnam·Gwangju (Mokpo·Jindo·Yeonggwang Nakwol-myeon·Haenam norte·sur·Wando '
-                    'salvo Yeoseodo·Muan norte 13:30, 01-69; Yeosu 15:00, 01-71; Sinan salvo Heuksan-myeon 11:50, '
-                    '01-65), Jeju (levantamiento 21:00–24:00), Ulleungdo·Dokdo y Gyeongbuk (levantamiento 21:00). '
-                    'Una alerta de nevadas cubre Jeonbuk (Buan Wido-myeon, 11:30, 01-64); un aviso de nevadas cubre '
-                    'Chungnam (Seocheon 16:10, 01-74; islas Boryeong 11:10, 01-63), Jeonbuk (Gimje·Gunsan salvo '
-                    'Okdo-myeon 17:30, 01-75; Gochang·Buan salvo Wido-myeon; Gunsan Okdo-myeon salvo Eocheongdo; '
-                    'Gunsan Eocheongdo), Jeonnam·Gwangju (Yeonggwang Nakwol-myeon, Hampyeong, Yeonggwang salvo '
+                    'enero). Tiempo: no hay alerta de viento fuerte en vigor — el aviso de Gangwon se levantó a las '
+                    '18:00 y el de Gyeongbuk se levanta a las 21:00 (01-76). Un aviso de viento fuerte cubre '
+                    'Seohaedo (12:30, 01-66), Chungbuk (Danyang 15:30, 01-72), Jeonbuk (Gunsan Eocheongdo 14:30, '
+                    '01-70), Jeonnam·Gwangju (Mokpo·Jindo·Yeonggwang Nakwol-myeon·Haenam norte·sur·Wando salvo '
+                    'Yeoseodo·Muan norte 13:30, 01-69; Yeosu 15:00, 01-71; Sinan salvo Heuksan-myeon 11:50, 01-65), '
+                    'Jeju (levantamiento 21:00–24:00), Ulleungdo·Dokdo y Gyeongbuk (levantamiento 21:00). Una alerta '
+                    'de nevadas cubre Jeonbuk (Buan Wido-myeon, 11:30, 01-64); un aviso de nevadas cubre Chungnam '
+                    '(Seocheon 16:10, 01-74; islas Boryeong 11:10, 01-63), Jeonbuk (Gimje·Gunsan salvo Okdo-myeon '
+                    '17:30, 01-75; Gochang·Buan salvo Wido-myeon; Gunsan Okdo-myeon salvo Eocheongdo; Gunsan '
+                    'Eocheongdo), Jeonnam·Gwangju (Yeonggwang Nakwol-myeon, Hampyeong, Yeonggwang salvo '
                     'Nakwol-myeon, Muan norte·sur) y la montaña de Jeju; un aviso preliminar de nevadas cubre '
                     'Ulleungdo·Dokdo para las 21:00–24:00 (01-7). Una alerta de ola de frío cubre Gangwon (Cheorwon '
                     'desde las 21:00 de hoy, montaña de Samcheok·Goseong·Hongcheon·Yanggu) y la montaña de Bonghwa; '
                     'un aviso de ola de frío cubre Seúl·Incheon (salvo Ongjin)·Gyeonggi y partes de Gangwon·Chungnam '
                     '(Cheonan·Gyeryong; Gongju·Cheongyang·Hongseong desde las 21:00)·Chungbuk·Gyeongbuk·Sejong '
                     'norte; un aviso de sequedad cubre Busan·Ulsan, la costa este de Gangwon y Gyeongbuk. Aeropuerto '
-                    'de Jeju 18:00: chubascos, 3,9 °C, nornoroeste 19 kt, techo 2.500 ft; avisos de la AMO (3) hasta '
-                    'las 20:00 del 2 de enero; el panel del 2 de enero (18:28 KST, sin duplicados de código '
-                    'compartido) lista 1 vuelo precancelado (BX8686 a Gimhae 08:50), 13 cancelados y 13 retrasados '
-                    '(16 cancelados y 18 retrasados contando cada fila); Gimhae 5 precancelados·10 retrasados; '
-                    'Incheon tiene 2 avisos de cizalladura (16:02–21:00) y su panel de salidas (18:29 KST) lista 8 '
-                    'retrasados.',
+                    'de Jeju 20:00: chubascos, 4,1 °C, nornoroeste 19 kt, techo 2.500 ft; avisos de la AMO (3) hasta '
+                    'las 06:00 del 3 de enero; el panel del 2 de enero (20:28 KST, sin duplicados de código '
+                    'compartido) lista 1 vuelo precancelado (BX8686 a Gimhae 08:50), 14 cancelados y 19 retrasados '
+                    '(17 cancelados y 20 retrasados contando cada fila); Gimhae 5 precancelados·6 retrasados; '
+                    'Incheon tiene 2 avisos de cizalladura (16:02–21:00) y su panel de salidas (leído 20:30 KST) '
+                    'lista 15 salidas retrasadas (10 vuelos).',
         'status_rows': [['Hoy, sáb 2 ene',
                          'Sin cierre habitual: 98 abiertos, 7 aviso, 4 sin confirmar (105/109 comprobados el 2 ene). '
                          'Horario del sábado: Museo Nacional 09:30–21:00, MMCA Seúl 10:00–21:00, visita general de '
@@ -3812,10 +3860,10 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                          'viento Seohaedo·Danyang·costa de Jeonnam·Jeju·Ulleungdo·Gyeongbuk.'],
                         ['Mañana, dom 3 ene',
                          'Cierran seis por día libre dominical (#1·10·39·49·53·102); Tongin Market abierto '
-                         '11:00–16:00; copos −1/−11 °C (36 %). Los avisos de viento de Jeju se levantan el 2 ene '
+                         '11:00–16:00; nieve −1/−11 °C (36 %). Los avisos de viento de Jeju se levantan el 2 ene '
                          'noche 21:00–24:00; Gyeongbuk a las 21:00; Gangwon se levantó a las 18:00.'],
                         ['Seúl hoy',
-                         'Despejado, −7 °C a las {time} (sensación −12 °C), viento noroeste 13 km/h, humedad 51 %; '
+                         'Despejado, −8 °C a las {time} (sensación −12 °C), viento noroeste 11 km/h, humedad 56 %; '
                          'hoy mayormente despejado, máxima −4 °C y mínima −10 °C, 0 % de precipitación; amanecer '
                          '07:46, atardecer 17:24'],
                         ['Lun 4 – jue 7 ene',
@@ -3825,7 +3873,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'go_h': 'Horario de hoy y la semana',
         'go_lead': 'Sábado 2 de enero: no cierra ninguno por su día libre — 98 abiertos, 7 aviso, 4 sin confirmar; '
                    'una alerta de nevadas cubre Buan Wido-myeon, un aviso de nevadas cubre Seocheon·islas Boryeong y '
-                   'Jeonbuk, y el aeropuerto de Jeju tiene 13 cancelados y 13 retrasados.',
+                   'Jeonbuk, y el aeropuerto de Jeju tiene 14 cancelados y 19 retrasados.',
         'go': [['Hoy, sábado 2 de enero',
                 'Sin cierre habitual: 98 abiertos, 7 con aviso, 4 sin confirmar. La comprobación diaria del 2 de '
                 'enero confirmó 105 de los 109; los cuatro puntos de calle se comprueban cada semana. Horario del '
@@ -3862,8 +3910,8 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 'aviso de ola de frío: Seúl, Incheon (salvo Ongjin), Gyeonggi, partes de Gangwon, Chungnam '
                 '(Cheonan·Gyeryong; Gongju·Cheongyang·Hongseong este·oeste desde las 21:00 de hoy por 01-61), '
                 'Chungbuk, Gyeongbuk, Sejong norte. Aviso de sequedad: costa este de Gangwon, Gyeongbuk, Busan y '
-                'Ulsan (desde las 10:00 por 01-61). Seúl: despejado, −7 °C a las {time} (sensación −12 °C), noroeste '
-                '13 km/h, humedad 51 %; hoy mayormente despejado −4/−10 °C, 0 %; domingo copos −1/−11 °C (36 %).'],
+                'Ulsan (desde las 10:00 por 01-61). Seúl: despejado, −8 °C a las {time} (sensación −12 °C), noroeste '
+                '11 km/h, humedad 56 %; hoy mayormente despejado −4/−10 °C, 0 %; domingo nieve −1/−11 °C (36 %).'],
                ['La semana',
                 'Domingo 3 de enero: cierran los seis que cierran el domingo — Euljiro Golden Pork Belly Alley (#1), '
                 'Namdaemun Market (#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) y Kim Hee-seon Jeju '
@@ -3872,37 +3920,42 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 'estación de Seúl (línea 4) 08:00 y City Hall (línea 2) 14:00. Martes 5: cierran Gyeongbokgung, '
                 'Jongmyo y Jagalchi Market. Miércoles 6: cierran Manjanggul y Jamae Guksu. Jueves 7: sin cierres.'],
                ['El aeropuerto de Jeju y los aeropuertos hoy',
-                'Jeju a las 18:00 KST: chubascos, 3,9 °C (sensación −0,7 °C), nornoroeste 19 kt, visibilidad 10 km o '
-                'más, techo 2.500 ft (observación AMO 18:00). Avisos aeronáuticos de la AMO en vigor en Jeju '
+                'Jeju a las 20:00 KST: chubascos, 4,1 °C (sensación −1,2 °C), nornoroeste 19 kt, visibilidad 10 km o '
+                'más, techo 2.500 ft (observación AMO 20:00). Avisos aeronáuticos de la AMO en vigor en Jeju '
                 '(releído {time} KST): 3 — cizalladura (dirección de despegue) y cizalladura (dirección de '
-                'aterrizaje) 22:02 del 31 de diciembre – 20:00 del 2 de enero; viento fuerte 21:00 del 31 de '
-                'diciembre – 20:00 del 2 de enero. Vuelos del 2 de enero (panel de Korea Airports Corporation, leído '
-                '18:28 KST; sin duplicados de código compartido): 1 vuelo precancelado (Air Busan BX8686, 08:50 a '
-                'Gimhae); 13 cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 '
+                'aterrizaje) 22:02 del 31 de diciembre – 06:00 del 3 de enero; viento fuerte 21:00 del 31 de '
+                'diciembre – 02:00 del 3 de enero. Vuelos del 2 de enero (panel de Korea Airports Corporation, leído '
+                '20:28 KST; sin duplicados de código compartido): 1 vuelo precancelado (Air Busan BX8686, 08:50 a '
+                'Gimhae); 14 cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 '
                 "09:00, T'way TW902 10:35; a Gunsan: Jin Air LJ7824 07:55, LJ7826 12:40; a Yeosu: Jin Air LJ7918 "
                 "16:00; desde Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air "
-                'KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20) y 13 retrasados (a Daegu: Jin Air '
-                "LJ7590 17:40, T'way TW810 19:15; a Gimpo: Korean Air KE1276 18:30, KE1284 18:40; a Gimhae: Air "
-                'Busan BX8962 18:55, Jeju Air 7C512 19:00, Air Busan BX8970 19:50; desde Gimpo: Korean Air KE1161 '
-                '17:50; desde Gimhae: Air Busan BX8961 18:15; desde Ulsan: Air Busan BX8159 19:10; desde Daegu: Jin '
-                'Air LJ7587 19:20; desde Gwangju: Korean Air KE1625 19:35; desde Cheongju: Jeju Air 7C227 20:25). '
-                'Contando todas las filas del panel incluidas las duplicadas por código compartido: 16 cancelados (1 '
-                'precancelado) y 18 retrasados. Incheon a las 18:30 (AMO): despejado, −5,8 °C, sensación −13,5 °C, '
-                'noroeste 14 kt, visibilidad 10 km o más, sin techo; avisos aeronáuticos de la AMO en vigor (2): '
-                'cizalladura (aterrizaje·despegue) 16:02–21:00 del 2 de enero. Su panel de salidas (airport.kr, '
-                'actualizado 18:29 KST) lista 8 retrasados — ZE649 18:40 (antes 18:15) a Fukuoka, TW249 18:55 (antes '
-                '18:15) a Narita, 7C2623 18:55 (antes 18:10) a Singapur, KE689 19:20 (antes 18:50) a Phnom Penh y su '
-                'código compartido Delta DL7871, KE623 19:35 (antes 18:55) a Manila, KE735 19:35 (antes 18:45) a '
-                'Osaka Kansai y su código compartido Delta DL7731 — y ninguna cancelación. Gimhae a las 18:00: '
-                'parcialmente nublado, 1,0 °C (sensación −5,4 °C), noroeste 14 kt, visibilidad 10 km o más, techo '
-                '5.000 ft (AMO 18:00), sin aviso; su panel (leído 18:28 KST; sin duplicados de código compartido) '
-                'lista 5 vuelos precancelados — Air Busan BX8056 14:50 y BX8064 18:20 a Gimpo, BX8686 10:00 desde '
-                'Jeju, BX8053 17:45 y BX8059 21:15 desde Gimpo — ninguna cancelación y 10 retrasados — salidas '
-                'internacionales: Air Busan BX515 17:55 a Fukuoka, Jin Air LJ531 20:40 a Guam, LJ763 21:15 a Da '
-                'Nang; llegadas nacionales: Air Busan BX8962 19:55 y BX8970 21:05 desde Jeju; llegadas '
-                'internacionales: Korean Air KE1405 17:45 desde Incheon, Jin Air LJ722 18:50 desde Narita, LJ586 '
-                '19:35 desde Taichung, LJ528 19:55 desde Sapporo, Korean Air KE1409 20:45 desde Incheon. Contando '
-                'cada fila: 10 precancelados y 22 retrasados.'],
+                'KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20; desde Gimpo: Korean Air KE1161 '
+                '17:50) y 19 retrasados (a Gimhae: Air Busan BX8970 19:50, Korean Air KE1562 21:05; a Cheongju: Aero '
+                'K RF614 20:35, Eastar Jet ZE716 21:45; a Gimpo: Korean Air KE1326 20:40, KE1334 20:45, KE1342 '
+                "20:50, Jeju Air 7C138 20:55, 7C140 21:00, T'way TW730 21:05, Parata Air WE6504 21:10, Korean Air "
+                'KE1284 21:10; a Beijing: Korean Air KE2067 22:00; desde Cheongju: Jeju Air 7C227 20:25; desde '
+                'Gimpo: Jeju Air 7C139 20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 21:55, KE1235 22:15; desde '
+                'Gwangju: Korean Air KE1629 20:55). Contando todas las filas del panel incluidas las duplicadas por '
+                'código compartido: 17 cancelados (1 precancelado) y 20 retrasados. Incheon a las 20:30 (AMO): '
+                'despejado, −6,4 °C, sensación −13,6 °C, noroeste 12 kt, visibilidad 10 km o más, sin techo; avisos '
+                'aeronáuticos de la AMO en vigor (2): cizalladura (aterrizaje·despegue) 16:02–21:00 del 2 de enero. '
+                'Su panel de salidas (airport.kr, leído 20:30 KST) lista 15 salidas retrasadas (10 vuelos) — Korean '
+                "Air KE625 20:25 (antes 20:05) a Manila, T'way TW033 20:35 (antes 20:10) a Nha Trang, Korean Air "
+                'KE145 20:40 (antes 20:20) a Changsha (Xiamen MF9082 y China Eastern MU8944 códigos compartidos), '
+                'Air Seoul RS905 20:40 (antes 20:10) a Guam, Eastar Jet ZE561 21:10 (antes 20:50) a Nha Trang, '
+                'Korean Air KE751 21:20 (antes 20:40) a Tokio Haneda (Japan Airlines JL5256, Air France AF5366 y '
+                "Virgin Atlantic VS5529 códigos compartidos), T'way TW307 21:40 (antes 20:20) a Osaka Kansai, Korean "
+                'Air KE403 22:00 (antes 20:00) a Sídney, Air Seoul RS095 22:25 (antes 20:55) a Da Nang y Philippine '
+                'Airlines PR403 23:00 (antes 20:30) a Manila — y ninguna cancelación. Gimhae a las 20:00: despejado, '
+                '−1,0 °C (sensación −6,2 °C), noroeste 7 kt, visibilidad 10 km o más, techo 5.000 ft (AMO 20:00), '
+                'sin aviso; su panel (leído 20:28 KST; sin duplicados de código compartido) lista 5 vuelos '
+                'precancelados — Air Busan BX8056 14:50 y BX8064 18:20 a Gimpo, BX8686 10:00 desde Jeju, BX8053 '
+                '17:45 y BX8059 21:15 desde Gimpo — ninguna cancelación y 6 retrasados — salidas internacionales: '
+                'Air Busan BX515 17:55 a Fukuoka, Jin Air LJ531 20:40 a Guam, LJ763 21:15 a Da Nang; llegadas '
+                'nacionales: Air Busan BX8962 19:55 y BX8970 21:05 desde Jeju; llegadas internacionales: Korean Air '
+                'KE1405 17:45 desde Incheon, Jin Air LJ722 18:50 desde Narita, LJ586 19:35 desde Taichung, LJ528 '
+                '19:55 desde Sapporo, Korean Air KE1409 20:45 desde Incheon. Contando cada fila: 10 precancelados y '
+                '11 retrasados.'],
                ['Hoy en Seúl',
                 'Horario del sábado: Museo Nacional de Corea 09:30–21:00 (apertura nocturna del sábado), MMCA Seúl '
                 '10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (última entrada 19:00), DDP '
@@ -3917,10 +3970,10 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 'aeronáuticos de la AMO (amo.kma.go.kr), el panel de vuelos de Jeju (airport.co.kr/jeju) y la regla '
                 'de los palacios — cada fila enlaza su fuente al pie de esta página.']],
         'wx_h': 'Seúl hoy: mayormente despejado, −4/−10 °C, 0 % precipitación',
-        'wx_b': '{time} está despejado, −7 °C (sensación −12 °C), viento noroeste 13 km/h, humedad 51 %. Hoy (2 de '
-                'enero) está mayormente despejado — máxima −4 °C, mínima −10 °C, 0 % de precipitación. Domingo copos '
-                '−1/−11 °C (36 %); lunes copos 0/−6 °C (53 %); martes despejado −2/−9 °C (25 %); miércoles nieve '
-                '−1/−9 °C (59 %); jueves despejado −5/−14 °C (0 %). Amanecer 07:46, atardecer 17:24.',
+        'wx_b': '{time} está despejado, −8 °C (sensación −12 °C), viento noroeste 11 km/h, humedad 56 %. Hoy (2 de '
+                'enero) está mayormente despejado — máxima −4 °C, mínima −10 °C, 0 % de precipitación. Domingo nieve '
+                '−1/−11 °C (36 %); lunes nieve −1/−7 °C (46 %); martes despejado −2/−9 °C (29 %); miércoles nieve '
+                '0/−9 °C (61 %); jueves despejado −6/−13 °C (0 %). Amanecer 07:46, atardecer 17:24.',
         'act': [['Tiempo en Seúl, Incheon y Gyeonggi',
                  'Tabla de avisos de la KMA a las {time} KST (último boletín 01-76, 18:00): sin alerta de viento '
                  'fuerte (Gangwon levantado 18:00, Gyeongbuk se levanta 21:00 por 01-76); aviso de viento Seohaedo '
@@ -3946,20 +3999,21 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'Pista de la Plaza de Seúl 10:00–00:30, Seoul Light Gwanghwamun 18:00–23:00, mercado de Gwanghwamun '
                  '17:30–22:30, farolillos de Cheonggyecheon 18:00–23:00.'],
                 ['Aeropuerto de Jeju hoy',
-                 'Jeju a las 18:00: chubascos, 3,9 °C (sensación −0,7 °C), nornoroeste 19 kt, techo 2.500 ft (AMO '
-                 '18:00); avisos de la AMO 3 hasta las 20:00 del 2 de enero — cizalladura (despegue·aterrizaje) y '
-                 'viento fuerte. Panel de la KAC del 2 de enero (leído 18:28 KST; sin duplicados de código '
-                 'compartido): 1 vuelo precancelado (Air Busan BX8686, 08:50 a Gimhae), 13 cancelados (a Gwangju: '
-                 "Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; a "
-                 "Gunsan: Jin Air LJ7824 07:55, LJ7826 12:40; a Yeosu: Jin Air LJ7918 16:00; desde Gwangju: T'way "
-                 'TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; desde Gunsan: '
-                 "Jin Air LJ7825 10:40, LJ7827 15:20) y 13 retrasados (a Daegu: Jin Air LJ7590 17:40, T'way TW810 "
-                 '19:15; a Gimpo: Korean Air KE1276 18:30, KE1284 18:40; a Gimhae: Air Busan BX8962 18:55, Jeju Air '
-                 '7C512 19:00, Air Busan BX8970 19:50; desde Gimpo: Korean Air KE1161 17:50; desde Gimhae: Air Busan '
-                 'BX8961 18:15; desde Ulsan: Air Busan BX8159 19:10; desde Daegu: Jin Air LJ7587 19:20; desde '
-                 'Gwangju: Korean Air KE1625 19:35; desde Cheongju: Jeju Air 7C227 20:25). Contando cada fila del '
-                 'panel incluidas las duplicadas por código compartido: 16 cancelados y 18 retrasados. Consulta a la '
-                 'aerolínea antes de salir.'],
+                 'Jeju a las 20:00: chubascos, 4,1 °C (sensación −1,2 °C), nornoroeste 19 kt, techo 2.500 ft (AMO '
+                 '20:00); avisos de la AMO 3 — cizalladura (despegue·aterrizaje) hasta las 06:00 del 3 de enero y '
+                 'viento fuerte hasta las 02:00 del 3 de enero. Panel de la KAC del 2 de enero (leído 20:28 KST; sin '
+                 'duplicados de código compartido): 1 vuelo precancelado (Air Busan BX8686, 08:50 a Gimhae), 14 '
+                 'cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, '
+                 "T'way TW902 10:35; a Gunsan: Jin Air LJ7824 07:55, LJ7826 12:40; a Yeosu: Jin Air LJ7918 16:00; "
+                 "desde Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 "
+                 '11:30; desde Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20; desde Gimpo: Korean Air KE1161 17:50) y '
+                 '19 retrasados (a Gimhae: Air Busan BX8970 19:50, Korean Air KE1562 21:05; a Cheongju: Aero K RF614 '
+                 '20:35, Eastar Jet ZE716 21:45; a Gimpo: Korean Air KE1326 20:40, KE1334 20:45, KE1342 20:50, Jeju '
+                 "Air 7C138 20:55, 7C140 21:00, T'way TW730 21:05, Parata Air WE6504 21:10, Korean Air KE1284 21:10; "
+                 'a Beijing: Korean Air KE2067 22:00; desde Cheongju: Jeju Air 7C227 20:25; desde Gimpo: Jeju Air '
+                 '7C139 20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 21:55, KE1235 22:15; desde Gwangju: Korean '
+                 'Air KE1629 20:55). Contando cada fila del panel incluidas las duplicadas por código compartido: 17 '
+                 'cancelados y 20 retrasados. Consulta a la aerolínea antes de salir.'],
                 ['Mañana, domingo',
                  'Cierran seis lugares por su día libre dominical — Euljiro Golden Pork Belly Alley (#1), Namdaemun '
                  'Market (#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) y Kim Hee-seon Jeju Momguk '
@@ -3985,13 +4039,18 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'primer lunes de cada mes (próximo, 5 de enero).'],
                 ['¿Está muy lleno el aeropuerto de Incheon hoy?',
                  'Hoy no se cita pronóstico de congestión — los paneles en vivo de salidas y llegadas están en '
-                 'airport.kr. Incheon a las 18:30 KST (AMO): despejado, −5,8 °C (sensación −13,5 °C), noroeste 14 '
+                 'airport.kr. Incheon a las 20:30 KST (AMO): despejado, −6,4 °C (sensación −13,6 °C), noroeste 12 '
                  'kt, visibilidad 10 km o más; avisos aeronáuticos de la AMO en vigor (2): cizalladura '
-                 '(aterrizaje·despegue) 16:02–21:00. Su panel de salidas (airport.kr, actualizado 18:29 KST) lista 8 '
-                 'vuelos retrasados — ZE649 a Fukuoka, TW249 a Narita, 7C2623 a Singapur, KE689 a Phnom Penh '
-                 '(DL7871), KE623 a Manila, KE735 a Osaka Kansai (DL7731) — y ninguna cancelación. Gimhae a las '
-                 '18:00: parcialmente nublado, 1,0 °C, noroeste 14 kt, sin aviso; su panel (18:28 KST) lista 5 '
-                 'precancelados·10 retrasados y ninguna cancelación.'],
+                 '(aterrizaje·despegue) 16:02–21:00. Su panel de salidas (airport.kr, leído 20:30 KST) lista 15 '
+                 "salidas retrasadas (10 vuelos) — Korean Air KE625 20:25 (antes 20:05) a Manila, T'way TW033 20:35 "
+                 '(antes 20:10) a Nha Trang, Korean Air KE145 20:40 (antes 20:20) a Changsha (Xiamen MF9082 y China '
+                 'Eastern MU8944 códigos compartidos), Air Seoul RS905 20:40 (antes 20:10) a Guam, Eastar Jet ZE561 '
+                 '21:10 (antes 20:50) a Nha Trang, Korean Air KE751 21:20 (antes 20:40) a Tokio Haneda (Japan '
+                 "Airlines JL5256, Air France AF5366 y Virgin Atlantic VS5529 códigos compartidos), T'way TW307 "
+                 '21:40 (antes 20:20) a Osaka Kansai, Korean Air KE403 22:00 (antes 20:00) a Sídney, Air Seoul RS095 '
+                 '22:25 (antes 20:55) a Da Nang y Philippine Airlines PR403 23:00 (antes 20:30) a Manila — y ninguna '
+                 'cancelación. Gimhae a las 20:00: despejado, −1,0 °C, noroeste 7 kt, sin aviso; su panel (20:28 '
+                 'KST) lista 5 precancelados·6 retrasados y ninguna cancelación.'],
                 ['¿Hay aviso meteorológico hoy?',
                  'No — solo avisos, sin alertas. La tabla de la KMA a las {time} KST (último boletín 01-76, 18:00) '
                  'no tiene alerta de viento fuerte; el aviso de Gangwon se levantó a las 18:00 y el de Gyeongbuk se '
@@ -4014,32 +4073,34 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'ciudad·Damyang·Jangseong·Gokseong norte 09:30, Seohaedo 10:00, Jeongeup 13:00, Hwasun·Naju '
                  'sureste·noroeste·Ulleungdo·Dokdo 16:00, Taean·Seosan 16:10, viento de Gangwon 18:00.'],
                 ['¿Los vuelos del aeropuerto de Jeju vuelven a la normalidad hoy?',
-                 'No — hay 13 vuelos cancelados y 13 retrasados. El panel de Korea Airports Corporation del 2 de '
-                 'enero (leído 18:28 KST; sin duplicados de código compartido) lista 1 vuelo precancelado — Air '
-                 'Busan BX8686, 08:50 a Gimhae — 13 cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 '
+                 'No — hay 13 vuelos cancelados y 19 retrasados. El panel de Korea Airports Corporation del 2 de '
+                 'enero (leído 20:28 KST; sin duplicados de código compartido) lista 1 vuelo precancelado — Air '
+                 'Busan BX8686, 08:50 a Gimhae — 14 cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 '
                  "08:20, Korean Air KE1610 09:00, T'way TW902 10:35; a Gunsan: Jin Air LJ7824 07:55, LJ7826 12:40; a "
                  "Yeosu: Jin Air LJ7918 16:00; desde Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air "
-                 '7C301 11:00, Korean Air KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20) y 13 '
-                 "retrasados (a Daegu: Jin Air LJ7590 17:40, T'way TW810 19:15; a Gimpo: Korean Air KE1276 18:30, "
-                 'KE1284 18:40; a Gimhae: Air Busan BX8962 18:55, Jeju Air 7C512 19:00, Air Busan BX8970 19:50; '
-                 'desde Gimpo: Korean Air KE1161 17:50; desde Gimhae: Air Busan BX8961 18:15; desde Ulsan: Air Busan '
-                 'BX8159 19:10; desde Daegu: Jin Air LJ7587 19:20; desde Gwangju: Korean Air KE1625 19:35; desde '
-                 'Cheongju: Jeju Air 7C227 20:25). Contando cada fila del panel incluidas las duplicadas por código '
-                 'compartido: 16 cancelados y 18 retrasados. Los avisos aeronáuticos de la AMO para Jeju (3) rigen '
-                 'hasta las 20:00 del 2 de enero — cizalladura (despegue·aterrizaje) y viento fuerte — y la '
-                 'observación de las 18:00 es chubascos, 3,9 °C, nornoroeste 19 kt. Consulta a la aerolínea antes de '
-                 'salir.']],
+                 '7C301 11:00, Korean Air KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20; desde '
+                 'Gimpo: Korean Air KE1161 17:50) y 19 retrasados (a Gimhae: Air Busan BX8970 19:50, Korean Air '
+                 'KE1562 21:05; a Cheongju: Aero K RF614 20:35, Eastar Jet ZE716 21:45; a Gimpo: Korean Air KE1326 '
+                 "20:40, KE1334 20:45, KE1342 20:50, Jeju Air 7C138 20:55, 7C140 21:00, T'way TW730 21:05, Parata "
+                 'Air WE6504 21:10, Korean Air KE1284 21:10; a Beijing: Korean Air KE2067 22:00; desde Cheongju: '
+                 'Jeju Air 7C227 20:25; desde Gimpo: Jeju Air 7C139 20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 '
+                 '21:55, KE1235 22:15; desde Gwangju: Korean Air KE1629 20:55). Contando cada fila del panel '
+                 'incluidas las duplicadas por código compartido: 17 cancelados y 20 retrasados. Los avisos '
+                 'aeronáuticos de la AMO para Jeju (3) rigen hasta las 06:00 del 3 de enero para cizalladura '
+                 '(despegue·aterrizaje) y hasta las 02:00 del 3 de enero para viento fuerte — y la observación de '
+                 'las 20:00 es chubascos, 4,1 °C, nornoroeste 19 kt. Consulta a la aerolínea antes de salir.']],
         'city': [['What to wear',
                   'Unos −4 °C de máxima y −10 °C de noche, mayormente despejado con viento noroeste: abrigo de '
-                  'invierno, guantes, bufanda y calzado con agarre para el hielo. El domingo trae copos a −1/−11 °C '
+                  'invierno, guantes, bufanda y calzado con agarre para el hielo. El domingo trae nieve a −1/−11 °C '
                   '(36 %), así que guarda los guantes.']],
         'src': [['Apple Weather',
                  ['{src_short_es}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
                   'previsión de Seúl para hoy, 2 de enero: mayormente despejado, máxima −4 °C y mínima −10 °C, 0 % '
-                  'de probabilidad de precipitación; despejado a las {time}, −7 °C (sensación −12 °C), viento '
-                  'noroeste 13 km/h, humedad 51 %; domingo copos −1/−11 °C (36 %)']]]}}
+                  'de probabilidad de precipitación; despejado a las {time}, −8 °C (sensación −12 °C), viento '
+                  'noroeste 11 km/h, humedad 56 %; domingo nieve −1/−11 °C (36 %)']]]}}
+
 
 
 # The day copy replaces whole fields, and only the named rows of the lists, so a
@@ -4209,8 +4270,8 @@ METRO_NOTICES = {'en': ['Capital area and Korea: no strong-wind warning · heavy
           'Ongjin)·Gyeonggi·parts of Gangwon·Chungnam (Cheonan·Gyeryong; Gongju·Cheongyang·Hongseong east·west from '
           '21:00)·Chungbuk·Gyeongbuk·Sejong north; dry advisory Busan·Ulsan, Gangwon east coast, Gyeongbuk.'],
          ['Seoul today',
-          'Seoul: clear, −7 °C at {time} (feels −12 °C), north-west wind 13 km/h, humidity 51%; today mostly clear, '
-          'high −4 °C and low −10 °C, 0% precipitation; Sunday flurries −1/−11 °C (36%).']]],
+          'Seoul: clear, −8 °C at {time} (feels −12 °C), north-west wind 11 km/h, humidity 56%; today mostly clear, '
+          'high −4 °C and low −10 °C, 0% precipitation; Sunday snow −1/−11 °C (36%).']]],
  'ja': ['首都圏・全国：強風警報なし · 大雪警報 全北（扶安蝟島面）· 大雪注意報 忠南·全北·全南光州·済州山間 · 大雪予備特報 鬱陵島·独島 21:00–24:00 · 強風注意報 '
         '西海5島·丹陽·全南海岸·済州·鬱陵島·慶北 · 寒波警報 江原（鉄原）·奉化山間 21:00から · 乾燥注意報 釜山·蔚山 · 寒波注意報 ソウル·仁川·京畿',
         [['気象庁特報 第01-66号（12:30）〜第01-76号（18:00）と特報現況',
@@ -4218,7 +4279,7 @@ METRO_NOTICES = {'en': ['Capital area and Korea: no strong-wind warning · heavy
           'KSTの特報現況：強風警報なし。強風注意報は西海5島·丹陽·群山於青島·全南光州（木浦·珍島·霊光落月面·海南北部·南部·莞島(麗瑞島を除く)·務安北部、麗水、新安(黒山面を除く)、巨文島·草島·莞島麗瑞島·黒山島·紅島）·済州（21:00–24:00解除）·鬱陵島·独島（3日夜解除）·慶北（21:00解除）。大雪警報は全北（扶安蝟島面）。大雪注意報は忠南（舒川·保寧島嶼）·全北（金堤·群山(玉島面を除く)、高敞·扶安(蝟島面を除く)、群山玉島面(於青島を除く)、群山於青島）·全南光州（霊光落月面、咸平·霊光(落月面を除く)、務安北部·南部）·済州山間。大雪予備特報 '
           '鬱陵島·独島 21:00–24:00。寒波警報 江原（鉄原 21:00から、三陟·高城·洪川·楊口山間）·奉化山間、寒波注意報 ソウル·仁川（甕津を除く）·京畿·江原の一部·忠南（天安·鶏龍、公州·青陽·洪城 '
           '21:00から）·忠北·慶北·世宗北部、乾燥注意報 釜山·蔚山（10:00から 第01-61号）·江原東海岸·慶北。'],
-         ['本日のソウル', 'ソウル：晴れ、{time}時点−7℃（体感−12℃）、北西の風13km/h、湿度51%。本日は晴れ、最高−4℃·最低−10℃、降水0%。日曜は雪 −1/−11℃（36%）。']]],
+         ['本日のソウル', 'ソウル：晴れ、{time}時点−8℃（体感−12℃）、北西の風11km/h、湿度56%。本日は晴れ、最高−4℃·最低−10℃、降水0%。日曜は雪 −1/−11℃（36%）。']]],
  'tw': ['首都圈與全國：無強風警報 · 大雪警報 全北（扶安蝟島面）· 大雪注意報 忠南·全北·全南光州·濟州山區 · 大雪預備特報 鬱陵島·獨島 21:00–24:00 · 強風注意報 '
         '西海5島·丹陽·全南海岸·濟州·鬱陵島·慶北 · 寒流警報 江原（鐵原）·奉化山區 21:00 起 · 乾燥注意報 釜山·蔚山 · 寒流注意報 首爾·仁川·京畿',
         [['氣象廳特報 第 01-66 號（12:30）至第 01-76 號（18:00）與特報現況',
@@ -4234,7 +4295,7 @@ METRO_NOTICES = {'en': ['Capital area and Korea: no strong-wind warning · heavy
           '鬱陵島·獨島 21:00–24:00。寒流警報 江原（鐵原 21:00 起、三陟·高城·洪川·楊口山區）·奉化山區，寒流注意報 首爾·仁川（除甕津）·京畿·江原部分·忠南（天安·鷄龍、公州·青陽·洪城 '
           '21:00 起）·忠北·慶北·世宗北部，乾燥注意報 釜山·蔚山（10:00 起 第01-61號）·江原東海岸·慶北。'],
          ['今日首爾',
-          '首爾：晴，{time} 時 −7°C（體感 −12°C），西北風 13km/h，濕度 51%。今日大致晴朗，最高 −4°C·最低 −10°C，降水 0%。週日雪 −1/−11°C（36%）。']]],
+          '首爾：晴，{time} 時 −8°C（體感 −12°C），西北風 11km/h，濕度 56%。今日大致晴朗，最高 −4°C·最低 −10°C，降水 0%。週日雪 −1/−11°C（36%）。']]],
  'cn': ['首都圈与全国：无强风警报 · 大雪警报 全北（扶安猬岛面）· 大雪注意报 忠南·全北·全南光州·济州山区 · 大雪预备特报 郁陵岛·独岛 21:00–24:00 · 强风注意报 '
         '西海5岛·丹阳·全南海岸·济州·郁陵岛·庆北 · 寒流警报 江原（铁原）·奉化山区 21:00 起 · 干燥注意报 釜山·蔚山 · 寒流注意报 首尔·仁川·京畿',
         [['气象厅特报 第 01-66 号（12:30）至第 01-76 号（18:00）与特报现况',
@@ -4250,7 +4311,7 @@ METRO_NOTICES = {'en': ['Capital area and Korea: no strong-wind warning · heavy
           '郁陵岛·独岛 21:00–24:00。寒流警报 江原（铁原 21:00 起、三陟·高城·洪川·杨口山区）·奉化山区，寒流注意报 首尔·仁川（除瓮津）·京畿·江原部分·忠南（天安·鸡龙、公州·青阳·洪城 '
           '21:00 起）·忠北·庆北·世宗北部，干燥注意报 釜山·蔚山（10:00 起 第01-61号）·江原东海岸·庆北。'],
          ['今日首尔',
-          '首尔：晴，{time} 时 −7°C（体感 −12°C），西北风 13km/h，湿度 51%。今日大致晴朗，最高 −4°C·最低 −10°C，降水 0%。周日雪 −1/−11°C（36%）。']]],
+          '首尔：晴，{time} 时 −8°C（体感 −12°C），西北风 11km/h，湿度 56%。今日大致晴朗，最高 −4°C·最低 −10°C，降水 0%。周日雪 −1/−11°C（36%）。']]],
  'es': ['Área capital y Corea: sin alerta de viento fuerte · alerta de nevadas Jeonbuk (Buan Wido-myeon) · aviso de '
         'nevadas Chungnam·Jeonbuk·Jeonnam·montaña de Jeju · aviso preliminar de nieve Ulleungdo·Dokdo 21:00–24:00 · '
         'aviso de viento Seohaedo·Danyang·costa de Jeonnam·Jeju·Ulleungdo·Gyeongbuk · alerta de ola de frío Gangwon '
@@ -4281,9 +4342,10 @@ METRO_NOTICES = {'en': ['Capital area and Korea: no strong-wind warning · heavy
           'desde las 21:00)·Chungbuk·Gyeongbuk·Sejong norte; aviso de sequedad Busan·Ulsan, costa este de Gangwon, '
           'Gyeongbuk.'],
          ['Seúl hoy',
-          'Seúl: despejado, −7 °C a las {time} (sensación −12 °C), viento noroeste 13 km/h, humedad 51 %; hoy '
-          'mayormente despejado, máxima −4 °C y mínima −10 °C, 0 % de precipitación; domingo copos −1/−11 °C (36 '
+          'Seúl: despejado, −8 °C a las {time} (sensación −12 °C), viento noroeste 11 km/h, humedad 56 %; hoy '
+          'mayormente despejado, máxima −4 °C y mínima −10 °C, 0 % de precipitación; domingo nieve −1/−11 °C (36 '
           '%).']]]}
+
 
 
 for _lang, _pair in METRO_NOTICES.items():
@@ -4374,305 +4436,340 @@ METRO_SRC = {'en': [['KMA special reports — capital area',
           'Busan·Ulsan (desde las 10:00, 01-61)·costa este de Gangwon·Gyeongbuk.']]]}
 
 
+
 for _lang, _rows in METRO_SRC.items():
     PAGES[_lang]['src'] = [list(_r) for _n, _r in _rows] + list(PAGES[_lang]['src'])
     DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
 
-AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju (CJU): observations from 18:00 KST (AMO 18:00; '
-        'Incheon 18:30); Jeju 1 flight pre-cancelled·13 cancelled·13 delayed on the 2 January board (KAC board 18:28 '
-        'KST, codeshare duplicates excluded); Gimhae 5 pre-cancelled·10 delayed (18:28 KST); AMO airport advisories '
-        'at Jeju (3) to 20:00 on 2 January and at Incheon (2: wind shear) 16:02–21:00; none at Gimhae',
-        [['Jeju (CJU) — 18:00 KST',
-          'Showers, 3.9 °C (feels −0.7 °C), north-north-west 19 kt, visibility 10 km or more, ceiling 2,500 ft (AMO '
-          '18:00 observation). AMO airport advisories in effect at Jeju: 3 — wind shear (takeoff direction) and wind '
-          'shear (landing direction) 22:02 on 31 December – 20:00 on 2 January; strong wind 21:00 on 31 December – '
-          '20:00 on 2 January. Korea Airports Corporation flight board for 2 January (read 18:28 KST; codeshare '
-          'duplicates excluded): 1 flight pre-cancelled (Air Busan BX8686, 08:50 to Gimhae); 13 cancelled (to '
+AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju (CJU): observations from 20:00 KST (AMO 20:00; '
+        'Incheon 20:30); Jeju 1 flight pre-cancelled·14 cancelled·19 delayed on the 2 January board (KAC board 20:28 '
+        'KST, codeshare duplicates excluded); Gimhae 5 pre-cancelled·6 delayed (20:28 KST); AMO airport advisories '
+        'at Jeju (3: wind shear to 06:00 on 3 January, strong wind to 02:00 on 3 January) and at Incheon (2: wind '
+        'shear) 16:02–21:00; none at Gimhae',
+        [['Jeju (CJU) — 20:00 KST',
+          'Showers, 4.1 °C (feels −1.2 °C), north-north-west 19 kt, visibility 10 km or more, ceiling 2,500 ft (AMO '
+          '20:00 observation). AMO airport advisories in effect at Jeju: 3 — wind shear (takeoff direction) and wind '
+          'shear (landing direction) 22:02 on 31 December – 06:00 on 3 January; strong wind 21:00 on 31 December – '
+          '02:00 on 3 January. Korea Airports Corporation flight board for 2 January (read 20:28 KST; codeshare '
+          'duplicates excluded): 1 flight pre-cancelled (Air Busan BX8686, 08:50 to Gimhae); 14 cancelled (to '
           "Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; to "
           "Gunsan: Jin Air LJ7824 07:55, LJ7826 12:40; to Yeosu: Jin Air LJ7918 16:00; from Gwangju: T'way TW901 "
           '09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; from Gunsan: Jin Air '
-          "LJ7825 10:40, LJ7827 15:20); 13 delayed (to Daegu: Jin Air LJ7590 17:40, T'way TW810 19:15; to Gimpo: "
-          'Korean Air KE1276 18:30, KE1284 18:40; to Gimhae: Air Busan BX8962 18:55, Jeju Air 7C512 19:00, Air Busan '
-          'BX8970 19:50; from Gimpo: Korean Air KE1161 17:50; from Gimhae: Air Busan BX8961 18:15; from Ulsan: Air '
-          'Busan BX8159 19:10; from Daegu: Jin Air LJ7587 19:20; from Gwangju: Korean Air KE1625 19:35; from '
-          'Cheongju: Jeju Air 7C227 20:25). Counting every board row including codeshare duplicates: 16 cancelled (1 '
-          'pre-cancelled) and 18 delayed.'],
+          'LJ7825 10:40, LJ7827 15:20; from Gimpo: Korean Air KE1161 17:50); 19 delayed (to Gimhae: Air Busan BX8970 '
+          '19:50, Korean Air KE1562 21:05; to Cheongju: Aero K RF614 20:35, Eastar Jet ZE716 21:45; to Gimpo: Korean '
+          "Air KE1326 20:40, KE1334 20:45, KE1342 20:50, Jeju Air 7C138 20:55, 7C140 21:00, T'way TW730 21:05, "
+          'Parata Air WE6504 21:10, Korean Air KE1284 21:10; to Beijing: Korean Air KE2067 22:00; from Cheongju: '
+          'Jeju Air 7C227 20:25; from Gimpo: Jeju Air 7C139 20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 21:55, '
+          'KE1235 22:15; from Gwangju: Korean Air KE1629 20:55). Counting every board row including codeshare '
+          'duplicates: 17 cancelled (1 pre-cancelled) and 20 delayed.'],
          ['Incheon (ICN) and Gimhae (PUS)',
-          'Incheon at AMO 18:30: clear, −5.8 °C (feels −13.5 °C), north-west 14 kt, visibility 10 km or more, no '
+          'Incheon at AMO 20:30: clear, −6.4 °C (feels −13.6 °C), north-west 12 kt, visibility 10 km or more, no '
           'ceiling; AMO airport advisories in effect (2): wind shear (landing direction) and wind shear (takeoff '
-          'direction), 16:02–21:00 on 2 January. Its departure board at airport.kr (updated 18:29 KST) lists 8 '
-          "delayed departures — Eastar Jet ZE649 18:40 (was 18:15) to Fukuoka, T'way TW249 18:55 (was 18:15) to "
-          'Narita, Jeju Air 7C2623 18:55 (was 18:10) to Singapore, Korean Air KE689 19:20 (was 18:50) to Phnom Penh '
-          '(Delta DL7871 codeshare), Korean Air KE623 19:35 (was 18:55) to Manila and KE735 19:35 (was 18:45) to '
-          'Osaka Kansai (Delta DL7731 codeshare) — and no cancellation (no full-day count is quoted). Gimhae at AMO '
-          '18:00: partly cloudy, 1.0 °C (feels −5.4 °C), north-west 14 kt, visibility 10 km or more, ceiling 5,000 '
-          'ft; no AMO advisory; its board (read 18:28 KST; codeshare duplicates excluded) lists 5 flights '
-          'pre-cancelled (Air Busan BX8056 14:50 and BX8064 18:20 to Gimpo, BX8686 10:00 from Jeju, BX8053 17:45 and '
-          'BX8059 21:15 from Gimpo), no cancellations and 10 delayed (international departures: Air Busan BX515 '
-          '17:55 to Fukuoka, Jin Air LJ531 20:40 to Guam, LJ763 21:15 to Da Nang; domestic arrivals: Air Busan '
-          'BX8962 19:55 and BX8970 21:05 from Jeju; international arrivals: Korean Air KE1405 17:45 from Incheon, '
-          'Jin Air LJ722 18:50 from Narita, LJ586 19:35 from Taichung, LJ528 19:55 from Sapporo, Korean Air KE1409 '
-          '20:45 from Incheon); counting every row, 10 pre-cancelled and 22 delayed.']]],
- 'ja': ['空港状況 — 仁川（ICN）·金海（PUS）·済州（CJU）：18:00 KST観測（AMO 18:00、仁川は18:30）。済州は2日ボード（KAC 18:28 '
-        'KST、共同運航の重複を除く）で事前欠航1·欠航13·遅延13便、金海は事前欠航5·遅延10便（18:28 '
-        'KST）。AMO空港特報は済州3件（2日20:00まで）と仁川2件（ウインドシアー、16:02–21:00）、金海なし。',
-        [['済州（CJU）— 18:00 KST',
-          '通り雨、3.9℃（体感−0.7℃）、北北西19kt、視程10km以上、雲底2,500ft（AMO 18:00観測）。航空気象庁の空港特報が済州に発効中：3件 — '
-          'ウインドシアー（離陸方向）と（着陸方向）12月31日22:02〜1月2日20:00、強風12月31日21:00〜1月2日20:00。韓国空港公社の2日ボード（18:28 '
-          'KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 08:50 金海行き）、欠航13便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 '
+          'direction), 16:02–21:00 on 2 January. Its departure board at airport.kr (read 20:30 KST) lists 15 delayed '
+          "departure rows (10 flights) — Korean Air KE625 20:25 (was 20:05) to Manila, T'way TW033 20:35 (was 20:10) "
+          'to Nha Trang, Korean Air KE145 20:40 (was 20:20) to Changsha (Xiamen MF9082 and China Eastern MU8944 '
+          'codeshares), Air Seoul RS905 20:40 (was 20:10) to Guam, Eastar Jet ZE561 21:10 (was 20:50) to Nha Trang, '
+          'Korean Air KE751 21:20 (was 20:40) to Tokyo Haneda (Japan Airlines JL5256, Air France AF5366 and Virgin '
+          "Atlantic VS5529 codeshares), T'way TW307 21:40 (was 20:20) to Osaka Kansai, Korean Air KE403 22:00 (was "
+          '20:00) to Sydney, Air Seoul RS095 22:25 (was 20:55) to Da Nang and Philippine Airlines PR403 23:00 (was '
+          '20:30) to Manila — and no cancellation (no full-day count is quoted). Gimhae at AMO 20:00: clear, −1.0 °C '
+          '(feels −6.2 °C), north-west 7 kt, visibility 10 km or more, ceiling 5,000 ft; no AMO advisory; its board '
+          '(read 20:28 KST; codeshare duplicates excluded) lists 5 flights pre-cancelled (Air Busan BX8056 14:50 and '
+          'BX8064 18:20 to Gimpo, BX8686 10:00 from Jeju, BX8053 17:45 and BX8059 21:15 from Gimpo), no '
+          'cancellations and 6 delayed (international departures: Air Busan BX515 17:55 to Fukuoka, Jin Air LJ531 '
+          '20:40 to Guam, LJ763 21:15 to Da Nang; domestic arrivals: Air Busan BX8962 19:55 and BX8970 21:05 from '
+          'Jeju; international arrivals: Korean Air KE1405 17:45 from Incheon, Jin Air LJ722 18:50 from Narita, '
+          'LJ586 19:35 from Taichung, LJ528 19:55 from Sapporo, Korean Air KE1409 20:45 from Incheon); counting '
+          'every row, 10 pre-cancelled and 11 delayed.']]],
+ 'ja': ['空港状況 — 仁川（ICN）·金海（PUS）·済州（CJU）：20:00 KST観測（AMO 20:00、仁川は20:30）。済州は2日ボード（KAC 20:28 '
+        'KST、共同運航の重複を除く）で事前欠航1·欠航14·遅延19便、金海は事前欠航5·遅延6便（20:28 '
+        'KST）。AMO空港特報は済州3件（ウインドシアー1月3日06:00まで、強風1月3日02:00まで）と仁川2件（ウインドシアー、16:02–21:00）、金海なし。',
+        [['済州（CJU）— 20:00 KST',
+          '通り雨、4.1℃（体感−1.2℃）、北北西19kt、視程10km以上、雲底2,500ft（AMO 20:00観測）。航空気象庁の空港特報が済州に発効中：3件 — '
+          'ウインドシアー（離陸方向）と（着陸方向）12月31日22:02〜1月3日06:00、強風12月31日21:00〜1月3日02:00。韓国空港公社の2日ボード（20:28 '
+          'KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 08:50 金海行き）、欠航14便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 '
           'KE1610 09:00、ティーウェイ TW902 10:35／群山行き：ジンエアー LJ7824 07:55、LJ7826 12:40／麗水行き：ジンエアー LJ7918 16:00／光州発：ティーウェイ '
           'TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30／群山発：ジンエアー LJ7825 10:40、LJ7827 '
-          '15:20）、遅延13便（大邱行き：ジンエアー LJ7590 17:40、ティーウェイ TW810 19:15／金浦行き：大韓航空 KE1276 18:30、KE1284 18:40／金海行き：エア釜山 '
-          'BX8962 18:55、チェジュ航空 7C512 19:00、エア釜山 BX8970 19:50／金浦発：大韓航空 KE1161 17:50／金海発：エア釜山 BX8961 18:15／蔚山発：エア釜山 '
-          'BX8159 19:10／大邱発：ジンエアー LJ7587 19:20／光州発：大韓航空 KE1625 19:35／清州発：チェジュ航空 7C227 '
-          '20:25）。共同運航の重複も含む全行では欠航16便（事前欠航1）·遅延18便。'],
+          '15:20／金浦発：大韓航空 KE1161 17:50）、遅延19便（金海行き：エア釜山 BX8970 19:50、大韓航空 KE1562 21:05／清州行き：エアロK RF614 20:35、イースター航空 '
+          'ZE716 21:45／金浦行き：大韓航空 KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、チェジュ航空 7C138 20:55、7C140 '
+          '21:00、ティーウェイ TW730 21:05、パラタ航空 WE6504 21:10／北京行き：大韓航空 KE2067 22:00／清州発：チェジュ航空 7C227 20:25／金浦発：チェジュ航空 '
+          '7C139 20:40、イースター航空 ZE225 21:10、大韓航空 KE1223 21:55、KE1235 22:15／光州発：大韓航空 KE1629 '
+          '20:55）。共同運航の重複も含む全行では欠航17便（事前欠航1）·遅延20便。'],
          ['仁川（ICN）・金海（PUS）',
           '仁川 AMO '
-          '18:30：晴れ、−5.8℃（体感−13.5℃）、北西14kt、視程10km以上、雲底なし。AMO空港特報2件（ウインドシアー着陸方向·離陸方向、16:02–21:00）。仁川の出発ボード（airport.kr、18:29 '
-          'KST更新）は遅延8便 — イースター航空 ZE649 18:40（旧18:15）福岡行き、ティーウェイ TW249 18:55（旧18:15）成田行き、チェジュ航空 7C2623 '
-          '18:55（旧18:10）シンガポール行き、大韓航空 KE689 19:20（旧18:50）プノンペン行き（デルタ DL7871 共同運航）、大韓航空 KE623 '
-          '19:35（旧18:55）マニラ行き、KE735 19:35（旧18:45）大阪関西行き（デルタ DL7731 共同運航）— で欠航なし（終日の集計は引用しません）。金海 AMO '
-          '18:00：晴れ時々曇り、1.0℃（体感−5.4℃）、北西14kt、視程10km以上、雲底5,000ft、特報なし。金海ボード（18:28 KST読み取り、共同運航の重複を除く）は事前欠航5便（エア釜山 '
-          'BX8056 14:50·BX8064 18:20 金浦行き、BX8686 10:00 済州発、BX8053 17:45·BX8059 21:15 金浦発）、欠航なし、遅延10便（国際線出発：エア釜山 '
-          'BX515 17:55 福岡行き、ジンエアー LJ531 20:40 グアム行き、LJ763 21:15 ダナン行き／国内線到着：エア釜山 BX8962 19:55·BX8970 21:05 '
-          '済州発／国際線到着：大韓航空 KE1405 17:45 仁川発、ジンエアー LJ722 18:50 成田発、LJ586 19:35 台中発、LJ528 19:55 札幌発、大韓航空 KE1409 20:45 '
-          '仁川発）。全行では事前欠航10便·遅延22便。']]],
- 'tw': ['機場狀況 — 仁川（ICN）·金海（PUS）·濟州（CJU）：18:00 KST 觀測（AMO 18:00、仁川 18:30）。濟州 2 日看板（KAC 18:28 KST，不計共用航班重複）事前取消 1·取消 '
-        '13·延誤 13 班；金海 事前取消 5·延誤 10 班（18:28 KST）；AMO 機場特報濟州 3 件（至 2 日 20:00）、仁川 2 件（風切，16:02–21:00）、金海無。',
-        [['濟州（CJU）— 18:00 KST',
-          '陣雨，3.9°C（體感 −0.7°C），北北西 19kt，能見度 10km 以上，雲底 2,500ft（AMO 18:00 觀測）。航空氣象廳機場特報在濟州生效中：3 件 — 風切（起飛方向）與（降落方向）12 '
-          '月 31 日 22:02 – 1 月 2 日 20:00；強風 12 月 31 日 21:00 – 1 月 2 日 20:00。韓國機場公社 2 日看板（18:28 KST 讀取，不計共用航班重複）：事前取消 '
-          '1 班（釜山航空 BX8686，08:50 往金海）、取消 13 班（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 '
+          '20:30：晴れ、−6.4℃（体感−13.6℃）、北西12kt、視程10km以上、雲底なし。AMO空港特報2件（ウインドシアー着陸方向·離陸方向、16:02–21:00）。仁川の出発ボード（airport.kr、20:30 '
+          'KST読み取り）は遅延15便（10便） — 大韓航空 KE625 20:25（旧20:05）マニラ行き、ティーウェイ TW033 20:35（旧20:10）ニャチャン行き、大韓航空 KE145 '
+          '20:40（旧20:20）長沙行き（廈門航空 MF9082·中国東方航空 MU8944 共同運航）、エアソウル RS905 20:40（旧20:10）グアム行き、イースター航空 ZE561 '
+          '21:10（旧20:50）ニャチャン行き、大韓航空 KE751 21:20（旧20:40）東京·羽田行き（日本航空 JL5256·エールフランス AF5366·ヴァージン・アトランティック航空 VS5529 '
+          '共同運航）、ティーウェイ TW307 21:40（旧20:20）大阪関西行き、大韓航空 KE403 22:00（旧20:00）シドニー行き、エアソウル RS095 '
+          '22:25（旧20:55）ダナン行き、フィリピン航空 PR403 23:00（旧20:30）マニラ行き — で欠航なし（終日の集計は引用しません）。金海 AMO '
+          '20:00：晴れ、−1.0℃（体感−6.2℃）、北西7kt、視程10km以上、雲底5,000ft、特報なし。金海ボード（20:28 KST読み取り、共同運航の重複を除く）は事前欠航5便（エア釜山 BX8056 '
+          '14:50·BX8064 18:20 金浦行き、BX8686 10:00 済州発、BX8053 17:45·BX8059 21:15 金浦発）、欠航なし、遅延6便（国際線出発：タイガーエア台湾 IT607 '
+          '21:00 台北行き／国内線到着：エア釜山 BX8970 21:05·大韓航空 KE1562 22:05 済州発／国際線到着：ジンエアー LJ586 19:35 台中発、LJ528 19:55 札幌発、大韓航空 '
+          'KE1409 20:45 仁川発）。全行では事前欠航10便·遅延11便。']]],
+ 'tw': ['機場狀況 — 仁川（ICN）·金海（PUS）·濟州（CJU）：20:00 KST 觀測（AMO 20:00、仁川 20:30）。濟州 2 日看板（KAC 20:28 KST，不計共用航班重複）事前取消 1·取消 '
+        '14·延誤 19 班；金海 事前取消 5·延誤 6 班（20:28 KST）；AMO 機場特報濟州 3 件（風切至 1 月 3 日 06:00、強風至 1 月 3 日 02:00）、仁川 2 '
+        '件（風切，16:02–21:00）、金海無。',
+        [['濟州（CJU）— 20:00 KST',
+          '陣雨，4.1°C（體感 −1.2°C），北北西 19kt，能見度 10km 以上，雲底 2,500ft（AMO 20:00 觀測）。航空氣象廳機場特報在濟州生效中：3 件 — 風切（起飛方向）與（降落方向）12 '
+          '月 31 日 22:02 – 1 月 3 日 06:00；強風 12 月 31 日 21:00 – 1 月 3 日 02:00。韓國機場公社 2 日看板（20:28 KST 讀取，不計共用航班重複）：事前取消 '
+          '1 班（釜山航空 BX8686，08:50 往金海）、取消 14 班（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 '
           '10:35；往群山：真航空 LJ7824 07:55、LJ7826 12:40；往麗水：真航空 LJ7918 16:00；光州起飛：德威航空 TW901 09:55、大韓航空 KE1603 10:30、濟州航空 '
-          '7C301 11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40、LJ7827 15:20）、延誤 13 班（往大邱：真航空 LJ7590 17:40、德威航空 TW810 '
-          '19:15；往金浦：大韓航空 KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、濟州航空 7C512 19:00、釜山航空 BX8970 '
-          '19:50；金浦起飛：大韓航空 KE1161 17:50；金海起飛：釜山航空 BX8961 18:15；蔚山起飛：釜山航空 BX8159 19:10；大邱起飛：真航空 LJ7587 '
-          '19:20；光州起飛：大韓航空 KE1625 19:35；清州起飛：濟州航空 7C227 20:25）。若每行都計（含共用航班重複）：取消 16 班（含事前取消 1）、延誤 18 班。'],
+          '7C301 11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40、LJ7827 15:20；金浦起飛：大韓航空 KE1161 17:50）、延誤 19 班（往金海：釜山航空 '
+          'BX8970 19:50、大韓航空 KE1562 21:05；往清州：可依航空 RF614 20:35、Eastar Jet ZE716 21:45；往金浦：大韓航空 KE1326 20:40、KE1334 '
+          '20:45、KE1342 20:50、KE1284 21:10、濟州航空 7C138 20:55、7C140 21:00、德威航空 TW730 21:05、帕拉塔航空 WE6504 21:10；往北京：大韓航空 '
+          'KE2067 22:00；清州起飛：濟州航空 7C227 20:25；金浦起飛：濟州航空 7C139 20:40、Eastar Jet ZE225 21:10、大韓航空 KE1223 21:55、KE1235 '
+          '22:15；光州起飛：大韓航空 KE1629 20:55）。若每行都計（含共用航班重複）：取消 17 班（含事前取消 1）、延誤 20 班。'],
          ['仁川（ICN）與金海（PUS）',
-          '仁川 AMO 18:30：晴，−5.8°C（體感 −13.5°C），西北風 14kt，能見度 10km 以上，無雲底；AMO 機場特報 2 件（風切 '
-          '降落方向·起飛方向，16:02–21:00）。仁川出發看板（airport.kr，18:29 KST 更新）列 8 班延誤 — 易斯達航空 ZE649 18:40（原 18:15）往福岡、德威航空 TW249 '
-          '18:55（原 18:15）往成田、濟州航空 7C2623 18:55（原 18:10）往新加坡、大韓航空 KE689 19:20（原 18:50）往金邊（達美 DL7871 共用）、大韓航空 KE623 '
-          '19:35（原 18:55）往馬尼拉、KE735 19:35（原 18:45）往大阪關西（達美 DL7731 共用）— 無取消（不引用全日總數）。金海 AMO 18:00：晴時多雲，1.0°C（體感 '
-          '−5.4°C），西北風 14kt，能見度 10km 以上，雲底 5,000ft；無 AMO 特報。金海看板（18:28 KST 讀取，不計共用航班重複）列 5 班事前取消（釜山航空 BX8056 '
-          '14:50、BX8064 18:20 往金浦；BX8686 10:00 濟州起飛；BX8053 17:45、BX8059 21:15 金浦起飛）、無取消、10 班延誤（國際線出發：釜山航空 BX515 '
-          '17:55 往福岡、真航空 LJ531 20:40 往關島、LJ763 21:15 往峴港；國內線抵達：釜山航空 BX8962 19:55、BX8970 21:05 濟州起飛；國際線抵達：大韓航空 KE1405 '
-          '17:45 仁川起飛、真航空 LJ722 18:50 成田起飛、LJ586 19:35 台中起飛、LJ528 19:55 札幌起飛、大韓航空 KE1409 20:45 仁川起飛）。若每行都計：事前取消 '
-          '10、延誤 22。']]],
- 'cn': ['机场状况 — 仁川（ICN）·金海（PUS）·济州（CJU）：18:00 KST 观测（AMO 18:00、仁川 18:30）。济州 2 日看板（KAC 18:28 KST，不计共用航班重复）事前取消 1·取消 '
-        '13·延误 13 班；金海 事前取消 5·延误 10 班（18:28 KST）；AMO 机场特报济州 3 件（至 2 日 20:00）、仁川 2 件（风切，16:02–21:00）、金海无。',
-        [['济州（CJU）— 18:00 KST',
-          '阵雨，3.9°C（体感 −0.7°C），北北西 19kt，能见度 10km 以上，云底 2,500ft（AMO 18:00 观测）。航空气象厅机场特报在济州生效中：3 件 — 风切（起飞方向）与（降落方向）12 '
-          '月 31 日 22:02 – 1 月 2 日 20:00；强风 12 月 31 日 21:00 – 1 月 2 日 20:00。韩国机场公社 2 日看板（18:28 KST 读取，不计共用航班重复）：事前取消 '
-          '1 班（釜山航空 BX8686，08:50 往金海）、取消 13 班（往光州：大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 '
+          '仁川 AMO 20:30：晴，−6.4°C（體感 −13.6°C），西北風 12kt，能見度 10km 以上，無雲底；AMO 機場特報 2 件（風切 '
+          '降落方向·起飛方向，16:02–21:00）。仁川出發看板（airport.kr，20:30 KST 讀取）15 班延誤（10 班） — 大韓航空 KE625 20:25（原 20:05）往馬尼拉、德威航空 '
+          'TW033 20:35（原 20:10）往芽莊、大韓航空 KE145 20:40（原 20:20）往長沙（廈門航空 MF9082·中國東方航空 MU8944 共用）、首爾航空 RS905 20:40（原 '
+          '20:10）往關島、Eastar Jet ZE561 21:10（原 20:50）往芽莊、大韓航空 KE751 21:20（原 20:40）往東京羽田（日本航空 JL5256·法國航空 AF5366·維珍航空 '
+          'VS5529 共用）、德威航空 TW307 21:40（原 20:20）往大阪關西、大韓航空 KE403 22:00（原 20:00）往雪梨、首爾航空 RS095 22:25（原 20:55）往峴港、菲律賓航空 '
+          'PR403 23:00（原 20:30）往馬尼拉 — 無取消（不引用全日總數）。金海 AMO 20:00：晴，−1.0°C（體感 −6.2°C），西北風 7kt，能見度 10km 以上，雲底 5,000ft；無 '
+          'AMO 特報。金海看板（20:28 KST 讀取，不計共用航班重複）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 18:20 往金浦；BX8686 10:00 濟州起飛；BX8053 '
+          '17:45、BX8059 21:15 金浦起飛）、無取消、6 班延誤（國際線出發：台灣虎航 IT607 21:00 往台北；國內線抵達：釜山航空 BX8970 21:05、大韓航空 KE1562 22:05 '
+          '濟州起飛；國際線抵達：真航空 LJ586 19:35 台中起飛、LJ528 19:55 札幌起飛、大韓航空 KE1409 20:45 仁川起飛）。若每行都計：事前取消 10、延誤 11。']]],
+ 'cn': ['机场状况 — 仁川（ICN）·金海（PUS）·济州（CJU）：20:00 KST 观测（AMO 20:00、仁川 20:30）。济州 2 日看板（KAC 20:28 KST，不计共用航班重复）事前取消 1·取消 '
+        '14·延误 19 班；金海 事前取消 5·延误 6 班（20:28 KST）；AMO 机场特报济州 3 件（风切至 1 月 3 日 06:00、强风至 1 月 3 日 02:00）、仁川 2 '
+        '件（风切，16:02–21:00）、金海无。',
+        [['济州（CJU）— 20:00 KST',
+          '阵雨，4.1°C（体感 −1.2°C），北北西 19kt，能见度 10km 以上，云底 2,500ft（AMO 20:00 观测）。航空气象厅机场特报在济州生效中：3 件 — 风切（起飞方向）与（降落方向）12 '
+          '月 31 日 22:02 – 1 月 3 日 06:00；强风 12 月 31 日 21:00 – 1 月 3 日 02:00。韩国机场公社 2 日看板（20:28 KST 读取，不计共用航班重复）：事前取消 '
+          '1 班（釜山航空 BX8686，08:50 往金海）、取消 14 班（往光州：大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 '
           '10:35；往群山：真航空 LJ7824 07:55、LJ7826 12:40；往丽水：真航空 LJ7918 16:00；光州起飞：德威航空 TW901 09:55、大韩航空 KE1603 10:30、济州航空 '
-          '7C301 11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40、LJ7827 15:20）、延误 13 班（往大邱：真航空 LJ7590 17:40、德威航空 TW810 '
-          '19:15；往金浦：大韩航空 KE1276 18:30、KE1284 18:40；往金海：釜山航空 BX8962 18:55、济州航空 7C512 19:00、釜山航空 BX8970 '
-          '19:50；金浦起飞：大韩航空 KE1161 17:50；金海起飞：釜山航空 BX8961 18:15；蔚山起飞：釜山航空 BX8159 19:10；大邱起飞：真航空 LJ7587 '
-          '19:20；光州起飞：大韩航空 KE1625 19:35；清州起飞：济州航空 7C227 20:25）。若每行都计（含共用航班重复）：取消 16 班（含事前取消 1）、延误 18 班。'],
+          '7C301 11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40、LJ7827 15:20；金浦起飞：大韩航空 KE1161 17:50）、延误 19 班（往金海：釜山航空 '
+          'BX8970 19:50、大韩航空 KE1562 21:05；往清州：可依航空 RF614 20:35、Eastar Jet ZE716 21:45；往金浦：大韩航空 KE1326 20:40、KE1334 '
+          '20:45、KE1342 20:50、KE1284 21:10、济州航空 7C138 20:55、7C140 21:00、德威航空 TW730 21:05、帕拉塔航空 WE6504 21:10；往北京：大韩航空 '
+          'KE2067 22:00；清州起飞：济州航空 7C227 20:25；金浦起飞：济州航空 7C139 20:40、Eastar Jet ZE225 21:10、大韩航空 KE1223 21:55、KE1235 '
+          '22:15；光州起飞：大韩航空 KE1629 20:55）。若每行都计（含共用航班重复）：取消 17 班（含事前取消 1）、延误 20 班。'],
          ['仁川（ICN）与金海（PUS）',
-          '仁川 AMO 18:30：晴，−5.8°C（体感 −13.5°C），西北风 14kt，能见度 10km 以上，无云底；AMO 机场特报 2 件（风切 '
-          '降落方向·起飞方向，16:02–21:00）。仁川出发看板（airport.kr，18:29 KST 更新）列 8 班延误 — 易斯达航空 ZE649 18:40（原 18:15）往福冈、德威航空 TW249 '
-          '18:55（原 18:15）往成田、济州航空 7C2623 18:55（原 18:10）往新加坡、大韩航空 KE689 19:20（原 18:50）往金边（达美 DL7871 共用）、大韩航空 KE623 '
-          '19:35（原 18:55）往马尼拉、KE735 19:35（原 18:45）往大阪关西（达美 DL7731 共用）— 无取消（不引用全日总数）。金海 AMO 18:00：晴时多云，1.0°C（体感 '
-          '−5.4°C），西北风 14kt，能见度 10km 以上，云底 5,000ft；无 AMO 特报。金海看板（18:28 KST 读取，不计共用航班重复）列 5 班事前取消（釜山航空 BX8056 '
-          '14:50、BX8064 18:20 往金浦；BX8686 10:00 济州起飞；BX8053 17:45、BX8059 21:15 金浦起飞）、无取消、10 班延误（国际线出发：釜山航空 BX515 '
-          '17:55 往福冈、真航空 LJ531 20:40 往关岛、LJ763 21:15 往岘港；国内线抵达：釜山航空 BX8962 19:55、BX8970 21:05 济州起飞；国际线抵达：大韩航空 KE1405 '
-          '17:45 仁川起飞、真航空 LJ722 18:50 成田起飞、LJ586 19:35 台中起飞、LJ528 19:55 札幌起飞、大韩航空 KE1409 20:45 仁川起飞）。若每行都计：事前取消 '
-          '10、延误 22。']]],
- 'es': ['Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): observaciones de las 18:00 KST (AMO '
-        '18:00; Incheon 18:30); Jeju 1 vuelo precancelado·13 cancelados·13 retrasados en el panel del 2 de enero '
-        '(panel KAC 18:28 KST, sin duplicados de código compartido); Gimhae 5 precancelados·10 retrasados (18:28 '
-        'KST); avisos aeronáuticos de la AMO en Jeju (3) hasta las 20:00 del 2 de enero y en Incheon (2: '
-        'cizalladura) 16:02–21:00; ninguno en Gimhae',
-        [['Jeju (CJU) — 18:00 KST',
-          'Chubascos, 3,9 °C (sensación −0,7 °C), nornoroeste 19 kt, visibilidad 10 km o más, techo 2.500 ft '
-          '(observación AMO 18:00). Avisos aeronáuticos de la AMO en vigor en Jeju: 3 — cizalladura (dirección de '
-          'despegue) y cizalladura (dirección de aterrizaje) 22:02 del 31 de diciembre – 20:00 del 2 de enero; '
-          'viento fuerte 21:00 del 31 de diciembre – 20:00 del 2 de enero. Panel de vuelos de Korea Airports '
-          'Corporation del 2 de enero (leído 18:28 KST; sin duplicados de código compartido): 1 vuelo precancelado '
-          '(Air Busan BX8686, 08:50 a Gimhae); 13 cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 '
+          '仁川 AMO 20:30：晴，−6.4°C（体感 −13.6°C），西北风 12kt，能见度 10km 以上，无云底；AMO 机场特报 2 件（风切 '
+          '降落方向·起飞方向，16:02–21:00）。仁川出发看板（airport.kr，20:30 KST 读取）15 班延误（10 班） — 大韩航空 KE625 20:25（原 20:05）往马尼拉、德威航空 '
+          'TW033 20:35（原 20:10）往芽庄、大韩航空 KE145 20:40（原 20:20）往长沙（厦门航空 MF9082·中国东方航空 MU8944 共用）、首尔航空 RS905 20:40（原 '
+          '20:10）往关岛、Eastar Jet ZE561 21:10（原 20:50）往芽庄、大韩航空 KE751 21:20（原 20:40）往东京羽田（日本航空 JL5256·法国航空 AF5366·维珍航空 '
+          'VS5529 共用）、德威航空 TW307 21:40（原 20:20）往大阪关西、大韩航空 KE403 22:00（原 20:00）往雪梨、首尔航空 RS095 22:25（原 20:55）往岘港、菲律宾航空 '
+          'PR403 23:00（原 20:30）往马尼拉 — 无取消（不引用全日总数）。金海 AMO 20:00：晴，−1.0°C（体感 −6.2°C），西北风 7kt，能见度 10km 以上，云底 5,000ft；无 '
+          'AMO 特报。金海看板（20:28 KST 读取，不计共用航班重复）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 18:20 往金浦；BX8686 10:00 济州起飞；BX8053 '
+          '17:45、BX8059 21:15 金浦起飞）、无取消、6 班延误（国际线出发：台湾虎航 IT607 21:00 往台北；国内线抵达：釜山航空 BX8970 21:05、大韩航空 KE1562 22:05 '
+          '济州起飞；国际线抵达：真航空 LJ586 19:35 台中起飞、LJ528 19:55 札幌起飞、大韩航空 KE1409 20:45 仁川起飞）。若每行都计：事前取消 10、延误 11。']]],
+ 'es': ['Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): observaciones de las 20:00 KST (AMO '
+        '20:00; Incheon 20:30); Jeju 1 vuelo precancelado·14 cancelados·19 retrasados en el panel del 2 de enero '
+        '(panel KAC 20:28 KST, sin duplicados de código compartido); Gimhae 5 precancelados·6 retrasados (20:28 '
+        'KST); avisos aeronáuticos de la AMO en Jeju (3: cizalladura hasta las 06:00 del 3 de enero, viento fuerte '
+        'hasta las 02:00 del 3 de enero) y en Incheon (2: cizalladura) 16:02–21:00; ninguno en Gimhae',
+        [['Jeju (CJU) — 20:00 KST',
+          'Chubascos, 4,1 °C (sensación −1,2 °C), nornoroeste 19 kt, visibilidad 10 km o más, techo 2.500 ft '
+          '(observación AMO 20:00). Avisos aeronáuticos de la AMO en vigor en Jeju: 3 — cizalladura (dirección de '
+          'despegue) y cizalladura (dirección de aterrizaje) 22:02 del 31 de diciembre – 06:00 del 3 de enero; '
+          'viento fuerte 21:00 del 31 de diciembre – 02:00 del 3 de enero. Panel de vuelos de Korea Airports '
+          'Corporation del 2 de enero (leído 20:28 KST; sin duplicados de código compartido): 1 vuelo precancelado '
+          '(Air Busan BX8686, 08:50 a Gimhae); 14 cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 '
           "08:20, Korean Air KE1610 09:00, T'way TW902 10:35; a Gunsan: Jin Air LJ7824 07:55, LJ7826 12:40; a Yeosu: "
           "Jin Air LJ7918 16:00; desde Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, "
-          'Korean Air KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20); 13 retrasados (a Daegu: Jin '
-          "Air LJ7590 17:40, T'way TW810 19:15; a Gimpo: Korean Air KE1276 18:30, KE1284 18:40; a Gimhae: Air Busan "
-          'BX8962 18:55, Jeju Air 7C512 19:00, Air Busan BX8970 19:50; desde Gimpo: Korean Air KE1161 17:50; desde '
-          'Gimhae: Air Busan BX8961 18:15; desde Ulsan: Air Busan BX8159 19:10; desde Daegu: Jin Air LJ7587 19:20; '
-          'desde Gwangju: Korean Air KE1625 19:35; desde Cheongju: Jeju Air 7C227 20:25). Contando todas las filas '
-          'del panel incluidas las duplicadas por código compartido: 16 cancelados (1 precancelado) y 18 '
-          'retrasados.'],
+          'Korean Air KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20; desde Gimpo: Korean Air KE1161 '
+          '17:50); 19 retrasados (a Gimhae: Air Busan BX8970 19:50, Korean Air KE1562 21:05; a Cheongju: Aero K '
+          'RF614 20:35, Eastar Jet ZE716 21:45; a Gimpo: Korean Air KE1326 20:40, KE1334 20:45, KE1342 20:50, Jeju '
+          "Air 7C138 20:55, 7C140 21:00, T'way TW730 21:05, Parata Air WE6504 21:10, Korean Air KE1284 21:10; a "
+          'Beijing: Korean Air KE2067 22:00; desde Cheongju: Jeju Air 7C227 20:25; desde Gimpo: Jeju Air 7C139 '
+          '20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 21:55, KE1235 22:15; desde Gwangju: Korean Air KE1629 '
+          '20:55). Contando todas las filas del panel incluidas las duplicadas por código compartido: 17 cancelados '
+          '(1 precancelado) y 20 retrasados.'],
          ['Incheon (ICN) y Gimhae (PUS)',
-          'Incheon a las AMO 18:30: despejado, −5,8 °C (sensación −13,5 °C), noroeste 14 kt, visibilidad 10 km o '
+          'Incheon a las AMO 20:30: despejado, −6,4 °C (sensación −13,6 °C), noroeste 12 kt, visibilidad 10 km o '
           'más, sin techo; avisos aeronáuticos de la AMO en vigor (2): cizalladura (dirección de aterrizaje) y '
-          'cizalladura (dirección de despegue), 16:02–21:00 del 2 de enero. Su panel de salidas en airport.kr '
-          '(actualizado 18:29 KST) lista 8 salidas retrasadas — Eastar Jet ZE649 18:40 (antes 18:15) a Fukuoka, '
-          "T'way TW249 18:55 (antes 18:15) a Narita, Jeju Air 7C2623 18:55 (antes 18:10) a Singapur, Korean Air "
-          'KE689 19:20 (antes 18:50) a Phnom Penh (Delta DL7871 código compartido), Korean Air KE623 19:35 (antes '
-          '18:55) a Manila y KE735 19:35 (antes 18:45) a Osaka Kansai (Delta DL7731 código compartido) — y ninguna '
-          'cancelación (no se cita un total del día). Gimhae a las AMO 18:00: parcialmente nublado, 1,0 °C '
-          '(sensación −5,4 °C), noroeste 14 kt, visibilidad 10 km o más, techo 5.000 ft; sin aviso de la AMO; su '
-          'panel (leído 18:28 KST; sin duplicados de código compartido) lista 5 vuelos precancelados (Air Busan '
-          'BX8056 14:50 y BX8064 18:20 a Gimpo, BX8686 10:00 desde Jeju, BX8053 17:45 y BX8059 21:15 desde Gimpo), '
-          'ninguna cancelación y 10 retrasados (salidas internacionales: Air Busan BX515 17:55 a Fukuoka, Jin Air '
-          'LJ531 20:40 a Guam, LJ763 21:15 a Da Nang; llegadas nacionales: Air Busan BX8962 19:55 y BX8970 21:05 '
-          'desde Jeju; llegadas internacionales: Korean Air KE1405 17:45 desde Incheon, Jin Air LJ722 18:50 desde '
-          'Narita, LJ586 19:35 desde Taichung, LJ528 19:55 desde Sapporo, Korean Air KE1409 20:45 desde Incheon); '
-          'contando cada fila, 10 precancelados y 22 retrasados.']]]}
+          'cizalladura (dirección de despegue), 16:02–21:00 del 2 de enero. Su panel de salidas en airport.kr (leído '
+          "20:30 KST) lista 15 salidas retrasadas (10 vuelos) — Korean Air KE625 20:25 (antes 20:05) a Manila, T'way "
+          'TW033 20:35 (antes 20:10) a Nha Trang, Korean Air KE145 20:40 (antes 20:20) a Changsha (Xiamen MF9082 y '
+          'China Eastern MU8944 códigos compartidos), Air Seoul RS905 20:40 (antes 20:10) a Guam, Eastar Jet ZE561 '
+          '21:10 (antes 20:50) a Nha Trang, Korean Air KE751 21:20 (antes 20:40) a Tokio Haneda (Japan Airlines '
+          "JL5256, Air France AF5366 y Virgin Atlantic VS5529 códigos compartidos), T'way TW307 21:40 (antes 20:20) "
+          'a Osaka Kansai, Korean Air KE403 22:00 (antes 20:00) a Sídney, Air Seoul RS095 22:25 (antes 20:55) a Da '
+          'Nang y Philippine Airlines PR403 23:00 (antes 20:30) a Manila — y ninguna cancelación (no se cita un '
+          'total del día). Gimhae a las AMO 20:00: despejado, −1,0 °C (sensación −6,2 °C), noroeste 7 kt, '
+          'visibilidad 10 km o más, techo 5.000 ft; sin aviso de la AMO; su panel (leído 20:28 KST; sin duplicados '
+          'de código compartido) lista 5 vuelos precancelados (Air Busan BX8056 14:50 y BX8064 18:20 a Gimpo, BX8686 '
+          '10:00 desde Jeju, BX8053 17:45 y BX8059 21:15 desde Gimpo), ninguna cancelación y 6 retrasados (salidas '
+          'internacionales: Tigerair Taiwan IT607 21:00 a Taipei; llegadas nacionales: Air Busan BX8970 21:05 y '
+          'Korean Air KE1562 22:05 desde Jeju; llegadas internacionales: Jin Air LJ586 19:35 desde Taichung, LJ528 '
+          '19:55 desde Sapporo, Korean Air KE1409 20:45 desde Incheon); contando cada fila, 10 precancelados y 11 '
+          'retrasados.']]]}
+
 
 
 for _lang, _pair in AIRPORT_LIVE.items():
     PAGES[_lang]['airport_h'], PAGES[_lang]['airport_rows'] = _pair
 
 AIRPORT_SRC = {'en': [['Airport weather — Jeju',
-         ['18:00 KST',
+         ['20:00 KST',
           'KMA Aviation Meteorological Office (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'AMO airport weather for RKPC, re-read {time} KST: 2 January 18:00 observation — showers, 3.9 °C (feels '
-          '−0.7 °C), north-north-west 19 kt, visibility 10 km or more, ceiling 2,500 ft; airport advisories in '
-          'effect: 3 — wind shear (takeoff) 31 Dec 22:02 – 2 Jan 20:00, wind shear (landing) 31 Dec 22:02 – 2 Jan '
-          '20:00, strong wind 31 Dec 21:00 – 2 Jan 20:00.']],
+          'AMO airport weather for RKPC, re-read {time} KST: 2 January 20:00 observation — showers, 4.1 °C (feels '
+          '−1.2 °C), north-north-west 19 kt, visibility 10 km or more, ceiling 2,500 ft; airport advisories in '
+          'effect: 3 — wind shear (takeoff) 31 Dec 22:02 – 3 Jan 06:00, wind shear (landing) 31 Dec 22:02 – 3 Jan '
+          '06:00, strong wind 31 Dec 21:00 – 3 Jan 02:00.']],
         ['KAC Jeju operations — 2 Jan',
          ['{src_short}, {time} KST',
           'Korea Airports Corporation — Jeju Airport (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          'Jeju Airport departure and arrival board for 2 January, read 18:28 KST, codeshare duplicates excluded: 1 '
-          'flight pre-cancelled (Air Busan BX8686, 08:50 to Gimhae); 13 cancelled (to Gwangju: Korean Air KE1604 '
+          'Jeju Airport departure and arrival board for 2 January, read 20:28 KST, codeshare duplicates excluded: 1 '
+          'flight pre-cancelled (Air Busan BX8686, 08:50 to Gimhae); 14 cancelled (to Gwangju: Korean Air KE1604 '
           "07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; to Gunsan: Jin Air LJ7824 07:55, "
           "LJ7826 12:40; to Yeosu: Jin Air LJ7918 16:00; from Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, "
-          'Jeju Air 7C301 11:00, Korean Air KE1605 11:30; from Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20); 13 '
-          "delayed (to Daegu: Jin Air LJ7590 17:40, T'way TW810 19:15; to Gimpo: Korean Air KE1276 18:30, KE1284 "
-          '18:40; to Gimhae: Air Busan BX8962 18:55, Jeju Air 7C512 19:00, Air Busan BX8970 19:50; from Gimpo: '
-          'Korean Air KE1161 17:50; from Gimhae: Air Busan BX8961 18:15; from Ulsan: Air Busan BX8159 19:10; from '
-          'Daegu: Jin Air LJ7587 19:20; from Gwangju: Korean Air KE1625 19:35; from Cheongju: Jeju Air 7C227 20:25). '
-          'Counting every board row including codeshare duplicates: 16 cancelled (1 pre-cancelled) and 18 delayed.']],
+          'Jeju Air 7C301 11:00, Korean Air KE1605 11:30; from Gunsan: Jin Air LJ7825 10:40, LJ7827 15:20; from '
+          'Gimpo: Korean Air KE1161 17:50); 19 delayed (to Gimhae: Air Busan BX8970 19:50, Korean Air KE1562 21:05; '
+          'to Cheongju: Aero K RF614 20:35, Eastar Jet ZE716 21:45; to Gimpo: Korean Air KE1326 20:40, KE1334 20:45, '
+          "KE1342 20:50, Jeju Air 7C138 20:55, 7C140 21:00, T'way TW730 21:05, Parata Air WE6504 21:10, Korean Air "
+          'KE1284 21:10; to Beijing: Korean Air KE2067 22:00; from Cheongju: Jeju Air 7C227 20:25; from Gimpo: Jeju '
+          'Air 7C139 20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 21:55, KE1235 22:15; from Gwangju: Korean Air '
+          'KE1629 20:55). Counting every board row including codeshare duplicates: 17 cancelled (1 pre-cancelled) '
+          'and 20 delayed.']],
         ['Airport boards — Incheon·Gimhae',
          ['{src_short}',
           'Incheon (airport.kr) · Gimhae (airport.co.kr)',
           'https://www.airport.kr/',
           'live departure and arrival boards — no delay or cancellation count is quoted without a reading two hours '
-          'old or less; read at {time} KST: Incheon departure board (airport.kr, updated 18:29 KST) lists 8 delayed '
-          '— ZE649 18:40 (was 18:15) to Fukuoka, TW249 18:55 (was 18:15) to Narita, 7C2623 18:55 (was 18:10) to '
-          'Singapore, KE689 19:20 (was 18:50) to Phnom Penh (DL7871), KE623 19:35 (was 18:55) to Manila, KE735 19:35 '
-          '(was 18:45) to Osaka Kansai (DL7731) — and no cancellation; Gimhae board (Korea Airports Corporation, '
-          'read 18:28 KST, codeshare excluded) lists 5 pre-cancelled and 10 delayed (no cancellation). AMO airport '
-          'weather: RKSI (18:30: clear, −5.8 °C, feels −13.5 °C, north-west 14 kt, wind shear landing·takeoff '
-          '16:02–21:00, 2 advisories) and RKPK (18:00: partly cloudy, 1.0 °C, north-west 14 kt, no advisory).']]],
+          'old or less; read at {time} KST: Incheon departure board (airport.kr, read 20:30 KST) lists 15 delayed '
+          'departure rows, 10 flights — KE625 20:25 (was 20:05) to Manila, TW033 20:35 (20:10) to Nha Trang, KE145 '
+          '20:40 (20:20) to Changsha (MF9082, MU8944), RS905 20:40 (20:10) to Guam, ZE561 21:10 (20:50) to Nha '
+          'Trang, KE751 21:20 (20:40) to Tokyo Haneda (JL5256, AF5366, VS5529), TW307 21:40 (20:20) to Osaka Kansai, '
+          'KE403 22:00 (20:00) to Sydney, RS095 22:25 (20:55) to Da Nang, PR403 23:00 (20:30) to Manila — and no '
+          'cancellation; Gimhae board (Korea Airports Corporation, read 20:28 KST, codeshare excluded) lists 5 '
+          'pre-cancelled and 6 delayed (no cancellation). AMO airport weather: RKSI (20:30: clear, −6.4 °C, feels '
+          '−13.6 °C, north-west 12 kt, wind shear landing·takeoff 16:02–21:00, 2 advisories) and RKPK (20:00: clear, '
+          '−1.0 °C, north-west 7 kt, no advisory).']]],
  'ja': [['空港気象 — 済州',
-         ['18:00 KST',
+         ['20:00 KST',
           '気象庁 航空気象 (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'RKPCの航空気象庁空港気象を{time} KSTに再確認：1月2日18:00観測 — 通り雨、3.9℃（体感−0.7℃）、北北西19kt、視程10km以上、雲底2,500ft。発効中の空港特報：3件 — '
-          'ウインドシアー（離陸）12月31日22:02〜1月2日20:00、ウインドシアー（着陸）12月31日22:02〜1月2日20:00、強風12月31日21:00〜1月2日20:00。']],
+          'RKPCの航空気象庁空港気象を{time} KSTに再確認：1月2日20:00観測 — 通り雨、4.1℃（体感−1.2℃）、北北西19kt、視程10km以上、雲底2,500ft。発効中の空港特報：3件 — '
+          'ウインドシアー（離陸）12月31日22:02〜1月3日06:00、ウインドシアー（着陸）12月31日22:02〜1月3日06:00、強風12月31日21:00〜1月3日02:00。']],
         ['済州空港 運航情報 — 1月2日',
          ['{src_short}, {time} KST',
           '韓国空港公社 — 済州空港 (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          '済州空港の1月2日の出発·到着ボード（18:28 KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686、08:50 金海行き）、欠航13便（光州行き：大韓航空 KE1604 '
+          '済州空港の1月2日の出発·到着ボード（20:28 KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686、08:50 金海行き）、欠航14便（光州行き：大韓航空 KE1604 '
           '07:50、チェジュ航空 7C302 08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 10:35／群山行き：ジンエアー LJ7824 07:55、LJ7826 '
           '12:40／麗水行き：ジンエアー LJ7918 16:00／光州発：ティーウェイ TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 '
-          '11:30／群山発：ジンエアー LJ7825 10:40、LJ7827 15:20）、遅延13便（大邱行き：ジンエアー LJ7590 17:40、ティーウェイ TW810 19:15／金浦行き：大韓航空 '
-          'KE1276 18:30、KE1284 18:40／金海行き：エア釜山 BX8962 18:55、チェジュ航空 7C512 19:00、エア釜山 BX8970 19:50／金浦発：大韓航空 KE1161 '
-          '17:50／金海発：エア釜山 BX8961 18:15／蔚山発：エア釜山 BX8159 19:10／大邱発：ジンエアー LJ7587 19:20／光州発：大韓航空 KE1625 19:35／清州発：チェジュ航空 '
-          '7C227 20:25）。共同運航の重複も含む全行では欠航16便（事前欠航1）·遅延18便。']],
+          '11:30／群山発：ジンエアー LJ7825 10:40、LJ7827 15:20／金浦発：大韓航空 KE1161 17:50）、遅延19便（金海行き：エア釜山 BX8970 19:50、大韓航空 KE1562 '
+          '21:05／清州行き：エアロK RF614 20:35、イースター航空 ZE716 21:45／金浦行き：大韓航空 KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 '
+          '21:10、チェジュ航空 7C138 20:55、7C140 21:00、ティーウェイ TW730 21:05、パラタ航空 WE6504 21:10／北京行き：大韓航空 KE2067 '
+          '22:00／清州発：チェジュ航空 7C227 20:25／金浦発：チェジュ航空 7C139 20:40、イースター航空 ZE225 21:10、大韓航空 KE1223 21:55、KE1235 '
+          '22:15／光州発：大韓航空 KE1629 20:55）。共同運航の重複も含む全行では欠航17便（事前欠航1）·遅延20便。']],
         ['空港ボード — 仁川・金海',
          ['{src_short}',
           '仁川 (airport.kr) · 金海 (airport.co.kr)',
           'https://www.airport.kr/',
-          '出発·到着のライブボード — 2時間以内の実測なしに遅延·欠航の数は引用しません。{time} KSTに確認：仁川の出発ボード（airport.kr、18:29 KST更新）は遅延8便 — ZE649 '
-          '18:40（旧18:15）福岡行き、TW249 18:55（旧18:15）成田行き、7C2623 18:55（旧18:10）シンガポール行き、KE689 '
-          '19:20（旧18:50）プノンペン行き（DL7871）、KE623 19:35（旧18:55）マニラ行き、KE735 19:35（旧18:45）大阪関西行き（DL7731）— '
-          'で欠航なし。金海ボード（韓国空港公社、18:28 '
-          'KST読み取り、共同運航を除く）は事前欠航5便·遅延10便（欠航なし）。AMO空港気象：RKSI（18:30：晴れ、−5.8℃、体感−13.5℃、北西14kt、ウインドシアー着陸·離陸 '
-          '16:02–21:00、特報2件）、RKPK（18:00：晴れ時々曇り、1.0℃、北西14kt、特報なし）。']]],
+          '出発·到着のライブボード — 2時間以内の実測なしに遅延·欠航の数は引用しません。{time} KSTに確認：仁川の出発ボード（airport.kr、20:30 KST読み取り）は遅延15便（10便） — '
+          '大韓航空 KE625 20:25（旧20:05）マニラ行き、ティーウェイ TW033 20:35（旧20:10）ニャチャン行き、大韓航空 KE145 20:40（旧20:20）長沙行き（廈門航空 '
+          'MF9082·中国東方航空 MU8944 共同運航）、エアソウル RS905 20:40（旧20:10）グアム行き、イースター航空 ZE561 21:10（旧20:50）ニャチャン行き、大韓航空 KE751 '
+          '21:20（旧20:40）東京·羽田行き（日本航空 JL5256·エールフランス AF5366·ヴァージン・アトランティック航空 VS5529 共同運航）、ティーウェイ TW307 '
+          '21:40（旧20:20）大阪関西行き、大韓航空 KE403 22:00（旧20:00）シドニー行き、エアソウル RS095 22:25（旧20:55）ダナン行き、フィリピン航空 PR403 '
+          '23:00（旧20:30）マニラ行き — で欠航なし。金海ボード（韓国空港公社、20:28 '
+          'KST読み取り、共同運航を除く）は事前欠航5便·遅延6便（欠航なし）。AMO空港気象：RKSI（20:30：晴れ、−6.4℃、体感−13.6℃、北西12kt、ウインドシアー着陸·離陸 '
+          '16:02–21:00、特報2件）、RKPK（20:00：晴れ、−1.0℃、北西7kt、特報なし）。']]],
  'tw': [['機場氣象 — 濟州',
-         ['18:00 KST',
+         ['20:00 KST',
           '氣象廳 航空氣象 (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'RKPC 的航空氣象廳機場氣象於 {time} KST 再確認：1 月 2 日 18:00 觀測 — 陣雨，3.9°C（體感 −0.7°C），北北西 19kt，能見度 10km 以上，雲底 '
-          '2,500ft。生效中的機場特報：3 件 — 風切（起飛）12 月 31 日 22:02 – 1 月 2 日 20:00、風切（降落）12 月 31 日 22:02 – 1 月 2 日 20:00、強風 12 '
-          '月 31 日 21:00 – 1 月 2 日 20:00。']],
+          'RKPC 的航空氣象廳機場氣象於 {time} KST 再確認：1 月 2 日 20:00 觀測 — 陣雨，4.1°C（體感 −1.2°C），北北西 19kt，能見度 10km 以上，雲底 '
+          '2,500ft。生效中的機場特報：3 件 — 風切（起飛）12 月 31 日 22:02 – 1 月 3 日 06:00、風切（降落）12 月 31 日 22:02 – 1 月 3 日 06:00、強風 12 '
+          '月 31 日 21:00 – 1 月 3 日 02:00。']],
         ['濟州機場 運航資訊 — 1月2日',
          ['{src_short}, {time} KST',
           '韓國機場公社 — 濟州機場 (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          '濟州機場 1 月 2 日出發·抵達看板（18:28 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 13 班（往光州：大韓航空 KE1604 '
+          '濟州機場 1 月 2 日出發·抵達看板（20:28 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 14 班（往光州：大韓航空 KE1604 '
           '07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 07:55、LJ7826 12:40；往麗水：真航空 '
           'LJ7918 16:00；光州起飛：德威航空 TW901 09:55、大韓航空 KE1603 10:30、濟州航空 7C301 11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 '
-          '10:40、LJ7827 15:20）、延誤 13 班（往大邱：真航空 LJ7590 17:40、德威航空 TW810 19:15；往金浦：大韓航空 KE1276 18:30、KE1284 '
-          '18:40；往金海：釜山航空 BX8962 18:55、濟州航空 7C512 19:00、釜山航空 BX8970 19:50；金浦起飛：大韓航空 KE1161 17:50；金海起飛：釜山航空 BX8961 '
-          '18:15；蔚山起飛：釜山航空 BX8159 19:10；大邱起飛：真航空 LJ7587 19:20；光州起飛：大韓航空 KE1625 19:35；清州起飛：濟州航空 7C227 '
-          '20:25）。若每行都計（含共用航班重複）：取消 16 班（含事前取消 1）、延誤 18 班。']],
+          '10:40、LJ7827 15:20；金浦起飛：大韓航空 KE1161 17:50）、延誤 19 班（往金海：釜山航空 BX8970 19:50、大韓航空 KE1562 21:05；往清州：可依航空 RF614 '
+          '20:35、Eastar Jet ZE716 21:45；往金浦：大韓航空 KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、濟州航空 7C138 '
+          '20:55、7C140 21:00、德威航空 TW730 21:05、帕拉塔航空 WE6504 21:10；往北京：大韓航空 KE2067 22:00；清州起飛：濟州航空 7C227 '
+          '20:25；金浦起飛：濟州航空 7C139 20:40、Eastar Jet ZE225 21:10、大韓航空 KE1223 21:55、KE1235 22:15；光州起飛：大韓航空 KE1629 '
+          '20:55）。若每行都計（含共用航班重複）：取消 17 班（含事前取消 1）、延誤 20 班。']],
         ['機場看板 — 仁川・金海',
          ['{src_short}',
           '仁川 (airport.kr) · 金海 (airport.co.kr)',
           'https://www.airport.kr/',
-          '即時出發·抵達看板 — 兩小時以內的實測才引用延誤·取消數字。{time} KST 確認：仁川出發看板（airport.kr，18:29 KST 更新）列 8 班延誤 — ZE649 18:40（原 '
-          '18:15）往福岡、TW249 18:55（原 18:15）往成田、7C2623 18:55（原 18:10）往新加坡、KE689 19:20（原 18:50）往金邊（DL7871）、KE623 19:35（原 '
-          '18:55）往馬尼拉、KE735 19:35（原 18:45）往大阪關西（DL7731）— 無取消。金海看板（韓國機場公社，18:28 KST 讀取，不含共用航班）列事前取消 5 班·延誤 10 '
-          '班（無取消）。AMO 機場氣象：RKSI（18:30：晴，−5.8°C，體感 −13.5°C，西北風 14kt，風切 降落·起飛 16:02–21:00，特報 2 '
-          '件）、RKPK（18:00：晴時多雲，1.0°C，西北風 14kt，無特報）。']]],
+          '即時出發·抵達看板 — 兩小時以內的實測才引用延誤·取消數字。{time} KST 確認：仁川出發看板（airport.kr，20:30 KST 讀取）15 班延誤（10 班） — 大韓航空 KE625 '
+          '20:25（原 20:05）往馬尼拉、德威航空 TW033 20:35（原 20:10）往芽莊、大韓航空 KE145 20:40（原 20:20）往長沙（廈門航空 MF9082·中國東方航空 MU8944 '
+          '共用）、首爾航空 RS905 20:40（原 20:10）往關島、Eastar Jet ZE561 21:10（原 20:50）往芽莊、大韓航空 KE751 21:20（原 20:40）往東京羽田（日本航空 '
+          'JL5256·法國航空 AF5366·維珍航空 VS5529 共用）、德威航空 TW307 21:40（原 20:20）往大阪關西、大韓航空 KE403 22:00（原 20:00）往雪梨、首爾航空 RS095 '
+          '22:25（原 20:55）往峴港、菲律賓航空 PR403 23:00（原 20:30）往馬尼拉 — 無取消。金海看板（韓國機場公社，20:28 KST 讀取，不含共用航班）列事前取消 5 班·延誤 6 '
+          '班（無取消）。AMO 機場氣象：RKSI（20:30：晴，−6.4°C，體感 −13.6°C，西北風 12kt，風切 降落·起飛 16:02–21:00，特報 2 '
+          '件）、RKPK（20:00：晴，−1.0°C，西北風 7kt，無特報）。']]],
  'cn': [['机场气象 — 济州',
-         ['18:00 KST',
+         ['20:00 KST',
           '气象厅 航空气象 (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'RKPC 的航空气象厅机场气象于 {time} KST 再确认：1 月 2 日 18:00 观测 — 阵雨，3.9°C（体感 −0.7°C），北北西 19kt，能见度 10km 以上，云底 '
-          '2,500ft。生效中的机场特报：3 件 — 风切（起飞）12 月 31 日 22:02 – 1 月 2 日 20:00、风切（降落）12 月 31 日 22:02 – 1 月 2 日 20:00、强风 12 '
-          '月 31 日 21:00 – 1 月 2 日 20:00。']],
+          'RKPC 的航空气象厅机场气象于 {time} KST 再确认：1 月 2 日 20:00 观测 — 阵雨，4.1°C（体感 −1.2°C），北北西 19kt，能见度 10km 以上，云底 '
+          '2,500ft。生效中的机场特报：3 件 — 风切（起飞）12 月 31 日 22:02 – 1 月 3 日 06:00、风切（降落）12 月 31 日 22:02 – 1 月 3 日 06:00、强风 12 '
+          '月 31 日 21:00 – 1 月 3 日 02:00。']],
         ['济州机场 运航资讯 — 1月2日',
          ['{src_short}, {time} KST',
           '韩国机场公社 — 济州机场 (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          '济州机场 1 月 2 日出发·抵达看板（18:28 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 13 班（往光州：大韩航空 KE1604 '
+          '济州机场 1 月 2 日出发·抵达看板（20:28 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 14 班（往光州：大韩航空 KE1604 '
           '07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；往群山：真航空 LJ7824 07:55、LJ7826 12:40；往丽水：真航空 '
           'LJ7918 16:00；光州起飞：德威航空 TW901 09:55、大韩航空 KE1603 10:30、济州航空 7C301 11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 '
-          '10:40、LJ7827 15:20）、延误 13 班（往大邱：真航空 LJ7590 17:40、德威航空 TW810 19:15；往金浦：大韩航空 KE1276 18:30、KE1284 '
-          '18:40；往金海：釜山航空 BX8962 18:55、济州航空 7C512 19:00、釜山航空 BX8970 19:50；金浦起飞：大韩航空 KE1161 17:50；金海起飞：釜山航空 BX8961 '
-          '18:15；蔚山起飞：釜山航空 BX8159 19:10；大邱起飞：真航空 LJ7587 19:20；光州起飞：大韩航空 KE1625 19:35；清州起飞：济州航空 7C227 '
-          '20:25）。若每行都计（含共用航班重复）：取消 16 班（含事前取消 1）、延误 18 班。']],
+          '10:40、LJ7827 15:20；金浦起飞：大韩航空 KE1161 17:50）、延误 19 班（往金海：釜山航空 BX8970 19:50、大韩航空 KE1562 21:05；往清州：可依航空 RF614 '
+          '20:35、Eastar Jet ZE716 21:45；往金浦：大韩航空 KE1326 20:40、KE1334 20:45、KE1342 20:50、KE1284 21:10、济州航空 7C138 '
+          '20:55、7C140 21:00、德威航空 TW730 21:05、帕拉塔航空 WE6504 21:10；往北京：大韩航空 KE2067 22:00；清州起飞：济州航空 7C227 '
+          '20:25；金浦起飞：济州航空 7C139 20:40、Eastar Jet ZE225 21:10、大韩航空 KE1223 21:55、KE1235 22:15；光州起飞：大韩航空 KE1629 '
+          '20:55）。若每行都计（含共用航班重复）：取消 17 班（含事前取消 1）、延误 20 班。']],
         ['机场看板 — 仁川・金海',
          ['{src_short}',
           '仁川 (airport.kr) · 金海 (airport.co.kr)',
           'https://www.airport.kr/',
-          '即时出发·抵达看板 — 两小时以内的实测才引用延误·取消数字。{time} KST 确认：仁川出发看板（airport.kr，18:29 KST 更新）列 8 班延误 — ZE649 18:40（原 '
-          '18:15）往福冈、TW249 18:55（原 18:15）往成田、7C2623 18:55（原 18:10）往新加坡、KE689 19:20（原 18:50）往金边（DL7871）、KE623 19:35（原 '
-          '18:55）往马尼拉、KE735 19:35（原 18:45）往大阪关西（DL7731）— 无取消。金海看板（韩国机场公社，18:28 KST 读取，不含共用航班）列事前取消 5 班·延误 10 '
-          '班（无取消）。AMO 机场气象：RKSI（18:30：晴，−5.8°C，体感 −13.5°C，西北风 14kt，风切 降落·起飞 16:02–21:00，特报 2 '
-          '件）、RKPK（18:00：晴时多云，1.0°C，西北风 14kt，无特报）。']]],
+          '即时出发·抵达看板 — 两小时以内的实测才引用延误·取消数字。{time} KST 确认：仁川出发看板（airport.kr，20:30 KST 读取）15 班延误（10 班） — 大韩航空 KE625 '
+          '20:25（原 20:05）往马尼拉、德威航空 TW033 20:35（原 20:10）往芽庄、大韩航空 KE145 20:40（原 20:20）往长沙（厦门航空 MF9082·中国东方航空 MU8944 '
+          '共用）、首尔航空 RS905 20:40（原 20:10）往关岛、Eastar Jet ZE561 21:10（原 20:50）往芽庄、大韩航空 KE751 21:20（原 20:40）往东京羽田（日本航空 '
+          'JL5256·法国航空 AF5366·维珍航空 VS5529 共用）、德威航空 TW307 21:40（原 20:20）往大阪关西、大韩航空 KE403 22:00（原 20:00）往雪梨、首尔航空 RS095 '
+          '22:25（原 20:55）往岘港、菲律宾航空 PR403 23:00（原 20:30）往马尼拉 — 无取消。金海看板（韩国机场公社，20:28 KST 读取，不含共用航班）列事前取消 5 班·延误 6 '
+          '班（无取消）。AMO 机场气象：RKSI（20:30：晴，−6.4°C，体感 −13.6°C，西北风 12kt，风切 降落·起飞 16:02–21:00，特报 2 '
+          '件）、RKPK（20:00：晴，−1.0°C，西北风 7kt，无特报）。']]],
  'es': [['Meteorología aeronáutica — Jeju',
-         ['18:00 KST',
+         ['20:00 KST',
           'Oficina Meteorológica Aeronáutica de la KMA (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'Meteorología aeronáutica de la AMO para RKPC, releída {time} KST: observación del 2 de enero 18:00 — '
-          'chubascos, 3,9 °C (sensación −0,7 °C), nornoroeste 19 kt, visibilidad 10 km o más, techo 2.500 ft; avisos '
-          'aeronáuticos en vigor: 3 — cizalladura (despegue) 31 dic 22:02 – 2 ene 20:00, cizalladura (aterrizaje) 31 '
-          'dic 22:02 – 2 ene 20:00, viento fuerte 31 dic 21:00 – 2 ene 20:00.']],
+          'Meteorología aeronáutica de la AMO para RKPC, releída {time} KST: observación del 2 de enero 20:00 — '
+          'chubascos, 4,1 °C (sensación −1,2 °C), nornoroeste 19 kt, visibilidad 10 km o más, techo 2.500 ft; avisos '
+          'aeronáuticos en vigor: 3 — cizalladura (despegue) 31 dic 22:02 – 3 ene 06:00, cizalladura (aterrizaje) 31 '
+          'dic 22:02 – 3 ene 06:00, viento fuerte 31 dic 21:00 – 3 ene 02:00.']],
         ['Operaciones de Jeju — 2 ene',
          ['{src_short}, {time} KST',
           'Korea Airports Corporation — Aeropuerto de Jeju (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          'Panel de salidas y llegadas del aeropuerto de Jeju para el 2 de enero, leído 18:28 KST, sin duplicados de '
-          'código compartido: 1 vuelo precancelado (Air Busan BX8686, 08:50 a Gimhae); 13 cancelados (a Gwangju: '
+          'Panel de salidas y llegadas del aeropuerto de Jeju para el 2 de enero, leído 20:28 KST, sin duplicados de '
+          'código compartido: 1 vuelo precancelado (Air Busan BX8686, 08:50 a Gimhae); 14 cancelados (a Gwangju: '
           "Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; a Gunsan: Jin "
           "Air LJ7824 07:55, LJ7826 12:40; a Yeosu: Jin Air LJ7918 16:00; desde Gwangju: T'way TW901 09:55, Korean "
           'Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40, '
-          "LJ7827 15:20); 13 retrasados (a Daegu: Jin Air LJ7590 17:40, T'way TW810 19:15; a Gimpo: Korean Air "
-          'KE1276 18:30, KE1284 18:40; a Gimhae: Air Busan BX8962 18:55, Jeju Air 7C512 19:00, Air Busan BX8970 '
-          '19:50; desde Gimpo: Korean Air KE1161 17:50; desde Gimhae: Air Busan BX8961 18:15; desde Ulsan: Air Busan '
-          'BX8159 19:10; desde Daegu: Jin Air LJ7587 19:20; desde Gwangju: Korean Air KE1625 19:35; desde Cheongju: '
-          'Jeju Air 7C227 20:25). Contando todas las filas del panel incluidas las duplicadas por código compartido: '
-          '16 cancelados (1 precancelado) y 18 retrasados.']],
+          'LJ7827 15:20; desde Gimpo: Korean Air KE1161 17:50); 19 retrasados (a Gimhae: Air Busan BX8970 19:50, '
+          'Korean Air KE1562 21:05; a Cheongju: Aero K RF614 20:35, Eastar Jet ZE716 21:45; a Gimpo: Korean Air '
+          "KE1326 20:40, KE1334 20:45, KE1342 20:50, Jeju Air 7C138 20:55, 7C140 21:00, T'way TW730 21:05, Parata "
+          'Air WE6504 21:10, Korean Air KE1284 21:10; a Beijing: Korean Air KE2067 22:00; desde Cheongju: Jeju Air '
+          '7C227 20:25; desde Gimpo: Jeju Air 7C139 20:40, Eastar Jet ZE225 21:10, Korean Air KE1223 21:55, KE1235 '
+          '22:15; desde Gwangju: Korean Air KE1629 20:55). Contando todas las filas del panel incluidas las '
+          'duplicadas por código compartido: 17 cancelados (1 precancelado) y 20 retrasados.']],
         ['Paneles de aeropuerto — Incheon·Gimhae',
          ['{src_short}',
           'Incheon (airport.kr) · Gimhae (airport.co.kr)',
           'https://www.airport.kr/',
           'paneles en vivo de salidas y llegadas — no se cita un recuento de retrasos o cancelaciones sin una '
-          'lectura de dos horas o menos; leído a las {time} KST: panel de salidas de Incheon (airport.kr, '
-          'actualizado 18:29 KST) lista 8 retrasados — ZE649 18:40 (antes 18:15) a Fukuoka, TW249 18:55 (antes '
-          '18:15) a Narita, 7C2623 18:55 (antes 18:10) a Singapur, KE689 19:20 (antes 18:50) a Phnom Penh (DL7871), '
-          'KE623 19:35 (antes 18:55) a Manila, KE735 19:35 (antes 18:45) a Osaka Kansai (DL7731) — y ninguna '
-          'cancelación; panel de Gimhae (Korea Airports Corporation, leído 18:28 KST, sin códigos compartidos) lista '
-          '5 precancelados y 10 retrasados (ninguna cancelación). Meteorología aeronáutica de la AMO: RKSI (18:30: '
-          'despejado, −5,8 °C, sensación −13,5 °C, noroeste 14 kt, cizalladura aterrizaje·despegue 16:02–21:00, 2 '
-          'avisos) y RKPK (18:00: parcialmente nublado, 1,0 °C, noroeste 14 kt, sin aviso).']]]}
+          'lectura de dos horas o menos; leído a las {time} KST: panel de salidas de Incheon (airport.kr, leído '
+          "20:30 KST) lista 15 salidas retrasadas (10 vuelos) — Korean Air KE625 20:25 (antes 20:05) a Manila, T'way "
+          'TW033 20:35 (antes 20:10) a Nha Trang, Korean Air KE145 20:40 (antes 20:20) a Changsha (Xiamen MF9082 y '
+          'China Eastern MU8944 códigos compartidos), Air Seoul RS905 20:40 (antes 20:10) a Guam, Eastar Jet ZE561 '
+          '21:10 (antes 20:50) a Nha Trang, Korean Air KE751 21:20 (antes 20:40) a Tokio Haneda (Japan Airlines '
+          "JL5256, Air France AF5366 y Virgin Atlantic VS5529 códigos compartidos), T'way TW307 21:40 (antes 20:20) "
+          'a Osaka Kansai, Korean Air KE403 22:00 (antes 20:00) a Sídney, Air Seoul RS095 22:25 (antes 20:55) a Da '
+          'Nang y Philippine Airlines PR403 23:00 (antes 20:30) a Manila — y ninguna cancelación; panel de Gimhae '
+          '(Korea Airports Corporation, leído 20:28 KST, sin códigos compartidos) lista 5 precancelados y 6 '
+          'retrasados (ninguna cancelación). Meteorología aeronáutica de la AMO: RKSI (20:30: despejado, −6,4 °C, '
+          'sensación −13,6 °C, noroeste 12 kt, cizalladura aterrizaje·despegue 16:02–21:00, 2 avisos) y RKPK (20:00: '
+          'despejado, −1,0 °C, noroeste 7 kt, sin aviso).']]]}
+
 
 
 for _lang, _rows in AIRPORT_SRC.items():
