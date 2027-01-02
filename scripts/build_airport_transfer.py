@@ -18,12 +18,18 @@ Rules carried from the 2026-12-09 SEO brief:
 Usage: python3 scripts/build_airport_transfer.py [--dry-run]
 """
 import argparse
+import datetime
 import json
 import os
 import statistics
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
 ROOT = os.path.join(HERE, "..")
+import cn_tool_schema  # noqa: E402  (GEO-First P0 #2: JSON-LD for the zh-Hans static page)
+from build_tool_lang_pages import fill_airport_blocks  # noqa: E402  (GEO-First P0 #4: static default answer)
 DATA = os.path.join(ROOT, "hub", "data", "airport-transfer.json")
 BASE = "https://koreatravelbible.com"
 CN_BASE = "https://cn.koreatravelbible.com"
@@ -31,6 +37,7 @@ TOOL = "/tools/airport-transfer/"
 EMBED = "/embed/airport-transfer/"
 CNPAGE = "/airport-transfer/"
 CHECKED = "2026-12-09"
+VER = datetime.date.today().strftime("%Y%m%d") + "a"
 
 AREA_NAMES = {
     "myeongdong": ["Myeongdong", "明洞", "明洞", "明洞", "Myeongdong"],
@@ -853,6 +860,23 @@ draw();
 """
 
 
+# 2027-01-02 (GEO-First P0 #2): the zh-Hans static page had no FAQ and no JSON-LD.
+# Four questions answered from the page's own table (same figures as the cards:
+# Myeongdong meter ₩56,000–₩63,000, fixed zone C ₩85,000/₩120,000, Hongdae all-stop
+# ₩4,650 T1 / ₩5,250 T2, limousine ₩17,000, subway base ₩1,550), shown on the page
+# and emitted as FAQPage next to a WebPage + BreadcrumbList for its canonical.
+CN_FAQ = [
+    ("从仁川机场到明洞坐出租车多少钱？",
+     "机场↔首尔 C 区（明洞、首尔站、钟路、龙山）的定额出租车，中型 ₩85,000、大型・模范 ₩120,000，含通行费。打表约 ₩56,000–₩63,000，另加通行费；夜间 22–23、02–04 加 20%，23–02 加 40%。"),
+    ("从仁川机场到弘大最便宜怎么走？",
+     "AREX 普通车：T1 ₩4,650、T2 ₩5,250，列车停弘大入口站，不用换乘。机场大巴 6002 是 ₩17,000，出租车定额中型 ₩75,000。"),
+    ("坐 AREX 直达还要换乘吗？",
+     "只有酒店不在首尔站或弘大时才需要。直达列车终点在首尔站；从首尔站到明洞是地铁 4 号线两站，东大门约 12 分钟，江南约 30 分钟。需要换乘的区域，表里才加上地铁基本票价 ₩1,550。"),
+    ("机场大巴能刷 T-money 吗？",
+     "可以。机场大巴收 T-money 和现金，但不能用气候同行卡；外国信用卡不能在大巴上刷。从 T1 进首尔时，6001、6002、6015 在有空位时也接受现场上车。"),
+]
+
+
 def cn_page(data):
     def won(v):
         return "₩{:,}".format(v)
@@ -878,6 +902,14 @@ def cn_page(data):
         zz = data["taxi"]["zones"][z]
         zones.append('<div class="zr"><b>%s 区</b><span>%s</span><span>中型 %s</span><span>大型 %s</span></div>'
                      % (z, zz["districts"], won(zz["mid"]), won(zz["deluxe"])))
+    faq_html = "\n".join("<li><b>%s</b><br>%s</li>" % (q, a) for q, a in CN_FAQ)
+    cn_ld = cn_tool_schema.script_tag(
+        canon=CN_BASE + CNPAGE,
+        name="仁川机场到酒店：每种交通到底多少钱",
+        desc="仁川机场到明洞、首尔站、弘大、江南等 9 个住宿区的交通费静态对照：AREX 直达 ₩13,000、普通车 ₩4,750、机场大巴 ₩17,000、出租车定额 ₩75,000–95,000，含计算方式。",
+        faqs=CN_FAQ,
+        crumbs=[("首尔攻略", CN_BASE + "/"), ("免费工具", CN_BASE + "/tools/"),
+                ("仁川机场到酒店交通费", CN_BASE + CNPAGE)])
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -903,6 +935,7 @@ def cn_page(data):
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="仁川机场到酒店 交通费对照（2026）">
 <meta name="twitter:description" content="9 个住宿区 × AREX・机场大巴・出租车，票价来自运营方 2026 年公布价格，另附计算方式。">
+{cn_ld}
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--gold:#a9791c}}
 *{{box-sizing:border-box}}html{{-webkit-text-size-adjust:100%}}
@@ -934,7 +967,7 @@ a{{color:#2f5d8a}}
 footer{{margin-top:22px;font-size:.76rem;color:var(--ink2);border-top:1px solid var(--line);padding-top:12px}}
 @media(min-width:620px){{.acgrid{{grid-template-columns:1fr 1fr}}}}
 </style>
-<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
+<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v={VER}"><script defer src="/assets/ktb-analytics.js?v={VER}"></script></head>
 <body>
 <div class="wrap">
 <div class="kicker">仁川机场 → 酒店 · 2026 年票价 · 2026 年 12 月 9 日核对 · 简体中文静态版</div>
@@ -969,6 +1002,13 @@ footer{{margin-top:22px;font-size:.76rem;color:var(--ink2);border-top:1px solid 
 <div class="panel">
 <h2>末班车之后抵达</h2>
 <p style="margin:0">AREX 直达末班：T1 22:48、T2 22:40；去首尔站的普通车末班：T1 23:38、T2 23:32。之后可坐深夜大巴 N6002、N6701（₩17,000–18,000），或打表加夜间加成的出租车。</p>
+</div>
+
+<div class="panel">
+<h2>常见问题</h2>
+<ul class="calc">
+{faq_html}
+</ul>
 </div>
 
 <div class="panel">
@@ -1018,7 +1058,8 @@ def main():
     data = json.load(open(DATA, encoding="utf-8"))
     check_meta()
     files = [
-        (os.path.join(ROOT, "tools", "airport-transfer", "index.html"), sanitize_inline_js(tool_page(data))),
+        (os.path.join(ROOT, "tools", "airport-transfer", "index.html"),
+         fill_airport_blocks(sanitize_inline_js(tool_page(data)), "en")),
         (os.path.join(ROOT, "embed", "airport-transfer", "index.html"), sanitize_inline_js(embed_page(data))),
         (os.path.join(ROOT, "cn", "airport-transfer", "index.html"), cn_page(data)),
     ]

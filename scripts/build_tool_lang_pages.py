@@ -442,8 +442,16 @@ def build_lang_page(source: str, slug: str, lang: str) -> str:
     if slug == "arrival-checklist" and lang == "tw":
         page = inject_tw_next_trip(page)
     page = inject_checked(page, slug, lang)
+    # GEO-First P0 #4 (2027-01-02): the static first answer for this language,
+    # written from the page's own dictionary (see the P0 #4 block below).
     if slug == "airport-transfer" and lang == "ja":
         page = localize_ja_airport_static(page)
+    elif slug == "airport-transfer":
+        page = fill_airport_blocks(page, lang)
+    elif slug == "arrival-checklist":
+        page = fill_arrival_static(page, lang)
+    elif slug == "day-route":
+        page = fill_day_route_static(page, lang)
     return page
 
 
@@ -547,13 +555,51 @@ def _ja_rep(s: str, o: dict) -> str:
     return re.sub(r"\{(\w+)\}", lambda m: str(o.get(m.group(1), m.group(0))), s)
 
 
-def _airport_ja_state(D: dict, ja: dict) -> dict:
-    """What build() paints for the default state: myeongdong · T1 · 2 · day."""
-    stop = JA_AIRPORT_STOP
-    for a in D["areas"]:
-        for name in [a["arex"]["station"]] + [b["stop"] for b in a["bus"]]:
-            if name not in stop:
-                raise SystemExit(f"airport-transfer ja: no Japanese name for stop: {name}")
+# ── 2027-01-02 (GEO-First P0 #4): static first answer for the blank result blocks ──
+# /tools/airport-transfer/ (en/tw/es), /tools/arrival-checklist/ (5 languages) and
+# /tools/day-route/ (5 languages) shipped their result blocks EMPTY in the static
+# HTML and filled them only from JS, so a reader that does not run JS (AI crawler,
+# curl) saw "— —", "Your answer —" or "0/5".  Each page now carries the same first
+# answer in its initial DOM, computed by the very formula its JS uses for the state
+# the tool opens on, and the JS repaints it on load exactly as before.  No number is
+# typed in here: airport-transfer reads its D / T objects out of the page, and the
+# output was compared byte for byte with what the live page's JS paints
+# (koreatravelbible.com, 2027-01-02: en/tw/es/ja airport-transfer default state).
+
+
+def _airport_won(v, lang: str) -> str:
+    """The page's won(): en/tw group thousands with ','; es-ES (CLDR,
+    minimumGroupingDigits=2) leaves a 4-digit number ungrouped and uses '.' above
+    that — 6300 -> ₩6300, 14550 -> ₩14.550, as the browser renders it."""
+    v = int(round(v))
+    if lang == "es":
+        if abs(v) >= 10000:
+            return "₩" + format(v, ",").replace(",", ".")
+        return "₩" + str(v)
+    return "₩" + format(v, ",")
+
+
+def _airport_rep(s: str, o: dict) -> str:
+    return re.sub(r"\{(\w+)\}", lambda m: str(o.get(m.group(1), m.group(0))), s)
+
+
+def airport_static_blocks(D: dict, T: dict, lang: str, stop_names: dict | None = None) -> dict:
+    """What the airport-transfer page's build() paints for myeongdong · T1 · 2 · day."""
+    def t(k):
+        return (T.get(lang) or {}).get(k) or T["en"].get(k) or ""
+
+    if stop_names is not None:
+        for a0 in D["areas"]:
+            for name in [a0["arex"]["station"]] + [b["stop"] for b in a0["bus"]]:
+                if name not in stop_names:
+                    raise SystemExit(f"airport-transfer {lang}: no local name for stop: {name}")
+
+    def stn(name):
+        return stop_names[name] if (stop_names is not None and name in stop_names) else name
+
+    def won(v):
+        return _airport_won(v, lang)
+
     a = next(x for x in D["areas"] if x["id"] == "myeongdong")
     n, car_n, T1 = 2, 1, True
     z = a["zone"]
@@ -561,6 +607,8 @@ def _airport_ja_state(D: dict, ja: dict) -> dict:
     x = tx["mid"]
     dist = max(0.0, a["km"] * 1000 - x["base_km"] * 1000)
     df = math.ceil(dist / x["per_m"]) * x["per_won"]
+    # The page's JS writes Math.round(lo, -3): Math.round takes one argument, so
+    # the -3 is ignored and the meter is NOT rounded to ₩1,000 (verified live).
     mlo = x["base"] + df + int(tx["slow_min_low"] * 60 / x["time_sec"]) * x["per_won"]
     mhi = x["base"] + df + int(tx["slow_min_high"] * 60 / x["time_sec"]) * x["per_won"]
     exp_to_station = a["arex"]["station"] == "Seoul Station"
@@ -574,24 +622,24 @@ def _airport_ja_state(D: dict, ja: dict) -> dict:
     else:
         all_fare = (D["arex"]["allstop"]["t1_seoul"] if T1 else D["arex"]["allstop"]["t2_seoul"]) + a["arex"]["extra"]
         all_min = (D["arex"]["allstop"]["t1_min"] if T1 else D["arex"]["allstop"]["t2_min"]) + a["arex"]["extra_min"]
-    bus = sorted(a["bus"], key=lambda b: (b["fare"], int(b["min"])))[0]
+    bus = sorted(a["bus"], key=lambda b: (b["fare"], float(b["min"])))[0]
 
-    def sub(p):
-        return _ja_rep(ja["plusSubway"], {"p": _ja_won(p)})
+    def plus(p):
+        return _airport_rep(t("plusSubway"), {"p": won(p)})
 
     if exp_to_station:
-        exp_door = stop["Seoul Station"] + " " + (sub(a["arex"]["extra"]) if a["arex"]["extra"] else " · " + ja["noTransfer"])
+        exp_door = stn("Seoul Station") + " " + (plus(a["arex"]["extra"]) if a["arex"]["extra"] else " · " + t("noTransfer"))
     else:
-        exp_door = stop["Seoul Station"] + " " + sub(exp_extra)
-    all_door = stop[a["arex"]["station"]] + (sub(a["arex"]["extra"]) if a["arex"]["extra"] else " · " + ja["noTransfer"])
-    car_door = ja["perCar"] + (" · " + _ja_rep(ja["cars"], {"n": car_n}) if car_n > 1 else "")
+        exp_door = stn("Seoul Station") + " " + plus(exp_extra)
+    all_door = stn(a["arex"]["station"]) + (plus(a["arex"]["extra"]) if a["arex"]["extra"] else " · " + t("noTransfer"))
+    car_door = t("perCar") + (" · " + _airport_rep(t("cars"), {"n": car_n}) if car_n > 1 else "")
     rows = [
         {"id": "exp", "k": "mExp", "ks": "mExpS", "each": exp_fare, "total": exp_fare * n,
          "time": "≈" + str(exp_min) + "′", "door": exp_door},
         {"id": "all", "k": "mAll", "ks": "mAllS", "each": all_fare, "total": all_fare * n,
          "time": "≈" + str(all_min) + "′", "door": all_door},
         {"id": "bus", "k": "mLim", "ks": "mLimS", "each": bus["fare"], "total": bus["fare"] * n,
-         "time": "≈" + bus["min"] + "′", "door": stop[bus["stop"]] + " · " + bus["no"]},
+         "time": "≈" + str(bus["min"]) + "′", "door": stn(bus["stop"]) + " · " + bus["no"]},
         {"id": "fix", "k": "mFix", "ks": "mFixS", "each": tx["zones"][z]["mid"],
          "total": tx["zones"][z]["mid"] * car_n, "time": "≈" + a["drive"] + "′", "door": car_door},
         {"id": "meter", "k": "mMeter", "ks": "mMeterS", "each": None, "total": None,
@@ -607,65 +655,90 @@ def _airport_ja_state(D: dict, ja: dict) -> dict:
 
     def group_of(r):
         if r["id"] == "meter":
-            return _ja_won(mlo * car_n) + "–" + _ja_won(mhi * car_n)
+            return won(mlo * car_n) + "–" + won(mhi * car_n)
         if r["id"] == "fix":
-            return _ja_won(tx["zones"][z]["mid"] * car_n)
-        return _ja_won(r["total"])
+            return won(tx["zones"][z]["mid"] * car_n)
+        return won(r["total"])
 
     per = [per_of(r) for r in rows]
     min_per = min(per)
     cards = []
     for i, r in enumerate(rows):
         best_each = per[i] == min_per
-        each = _ja_won(r["each"]) if r["each"] is not None else _ja_won(mlo) + "–" + _ja_won(mhi)
+        each = won(r["each"]) if r["each"] is not None else won(mlo) + "–" + won(mhi)
         cards.append(
             '<div class="mode' + (" best" if best_each else "") + '">'
             '<div class="top"><div class="nm">'
-            + ('<span class="badge">' + ja["cheapestEach"] + '</span>' if best_each else "")
-            + ja[r["k"]] + "<small>" + ja[r["ks"]] + "</small></div>"
-            '<div class="pr">' + each + ('<small>' + ja["perCar"] + '</small>' if r["id"] == "fix" else "") + "</div></div>"
-            '<div class="meta"><span>' + ja["thGroup"] + ": <b>" + group_of(r) + "</b></span>"
-            "<span>" + ja["thTime"] + ": " + r["time"] + "</span>"
-            "<span>" + ja["thDoor"] + ": " + r["door"] + "</span></div></div>"
+            + ('<span class="badge">' + t("cheapestEach") + "</span>" if best_each else "")
+            + t(r["k"]) + "<small>" + t(r["ks"]) + "</small></div>"
+            '<div class="pr">' + each + ("<small>" + t("perCar") + "</small>" if r["id"] == "fix" else "") + "</div></div>"
+            '<div class="meta"><span>' + t("thGroup") + ": <b>" + group_of(r) + "</b></span>"
+            "<span>" + t("thTime") + ": " + r["time"] + "</span>"
+            "<span>" + t("thDoor") + ": " + r["door"] + "</span></div></div>"
         )
     best = rows[per.index(min_per)]
     if best["id"] == "meter":
-        big_val = _ja_won(mlo) + "–" + _ja_won(mhi)
+        big_val = won(mlo) + "–" + won(mhi)
     else:
-        big_val = _ja_won(best["each"])
-    big_name = ja[best["k"]] + " · " + ja[best["ks"]]
+        big_val = won(best["each"])
+    big_name = t(best["k"]) + " · " + t(best["ks"])
     if best["id"] == "fix":
-        big_group = _ja_won(tx["zones"][z]["mid"] * car_n)
+        big_group = won(tx["zones"][z]["mid"] * car_n)
     elif best["id"] == "meter":
-        big_group = _ja_won(mlo * car_n) + "–" + _ja_won(mhi * car_n)
+        big_group = won(mlo * car_n) + "–" + won(mhi * car_n)
     else:
-        big_group = _ja_won(best["total"])
+        big_group = won(best["total"])
     gvals = [((mlo + mhi) / 2 * car_n if r["id"] == "meter" else
               (tx["zones"][z]["mid"] * car_n if r["id"] == "fix" else r["total"])) for r in rows]
-    g_idx = gvals.index(min(gvals))
-    bus_kv = "<br>".join(b["no"] + " · " + _ja_won(b["fare"]) + " · " + stop[b["stop"]] for b in a["bus"])
-    arex_line = stop[a["arex"]["station"]] + (" · " + sub(a["arex"]["extra"]) if a["arex"]["extra"] else " · " + ja["noTransfer"])
-    taxi_line = _ja_rep(ja["taxiZone"], {"z": z, "mid": _ja_won(tx["zones"][z]["mid"]),
-                                           "dlx": _ja_won(tx["zones"][z]["deluxe"]),
-                                           "lo": _ja_won(mlo), "hi": _ja_won(mhi)})
+    g_idx = 0
+    for i in range(1, len(gvals)):
+        if gvals[i] < gvals[g_idx]:
+            g_idx = i
+    bus_kv = "<br>".join(b["no"] + " · " + won(b["fare"]) + " · " + stn(b["stop"]) for b in a["bus"])
+    arex_line = stn(a["arex"]["station"]) + (" · " + plus(a["arex"]["extra"]) if a["arex"]["extra"] else " · " + t("noTransfer"))
+    taxi_line = _airport_rep(t("taxiZone"), {"z": z, "mid": won(tx["zones"][z]["mid"]),
+                                             "dlx": won(tx["zones"][z]["deluxe"]),
+                                             "lo": won(mlo), "hi": won(mhi)})
     km = a["km"]
     return {
         "modes": "".join(cards),
         "big_val": big_val,
         "big_name": big_name,
         "big_group": big_group,
-        "big_group_name": ja[rows[g_idx]["k"]],
-        "group_label": ja["thGroup"] + " · " + _ja_rep(ja["paxN"], {"n": n}),
-        "area_h": _ja_rep(ja["areaH"], {"a": D["names"][a["id"]]["ja"]}),
-        "area_kv": ("<b>" + ja["areaBusH"] + "</b><span>" + bus_kv + "</span>"
-                    + "<b>" + ja["areaArexH"] + "</b><span>" + arex_line + "</span>"
-                    + "<b>" + ja["areaTaxiH"] + "</b><span>" + taxi_line + "</span>"),
-        "area_tip": D["tips"][a["id"]]["ja"],
+        "big_group_name": t(rows[g_idx]["k"]),
+        "group_label": t("thGroup") + " · " + _airport_rep(t("paxN"), {"n": n}),
+        "area_h": _airport_rep(t("areaH"), {"a": D["names"][a["id"]][lang]}),
+        "area_kv": ("<b>" + t("areaBusH") + "</b><span>" + bus_kv + "</span>"
+                    + "<b>" + t("areaArexH") + "</b><span>" + arex_line + "</span>"
+                    + "<b>" + t("areaTaxiH") + "</b><span>" + taxi_line + "</span>"),
+        "area_tip": D["tips"][a["id"]][lang],
         "km": str(int(km)) if float(km).is_integer() else str(km),
-        "embed": ('<iframe src="' + AIRPORT_EMBED + "?area=" + a["id"] + '&lang=ja"'
-                  ' width="100%" height="380" style="border:0;max-width:560px" title="'
-                  + ja["embedT"] + '" loading="lazy"></iframe>'),
     }
+
+
+AIRPORT_BLOCK_RE = [
+    (r'(<div class="v" id="bigVal">)[^<]*(</div>)', "big_val", True),
+    (r'(<div class="n" id="bigName">)[^<]*(</div>)', "big_name", True),
+    (r'(<span data-i18n="thGroup">)[^<]*(</span>)', "group_label", True),
+    (r'(<b id="bigGroup">)[^<]*(</b>)', "big_group", True),
+    (r'(<b id="bigGroupName">)[^<]*(</b>)', "big_group_name", True),
+    (r'(<h2 id="areaH">)[^<]*(</h2>)', "area_h", True),
+    (r'(<div class="kv" id="areaKv">).*?(</div>)', "area_kv", False),
+    (r'(<p class="tip" id="areaTip">).*?(</p>)', "area_tip", True),
+    (r'(<div class="modes" id="modes">).*?(</div>\s*</section>)', "modes", False),
+]
+
+
+def fill_airport_blocks(page: str, lang: str, stop_names: dict | None = None) -> str:
+    """Write the default-state result into the static DOM of an airport-transfer page."""
+    _i, _k, _k2, _k3, D, T, _M = _airport_js_globals(page)
+    st = airport_static_blocks(D, T, lang, stop_names)
+    for pat, key, text in AIRPORT_BLOCK_RE:
+        val = html_mod.escape(st[key], quote=False) if text else st[key]
+        page, n = re.subn(pat, lambda m, v=val: m.group(1) + v + m.group(2), page, count=1, flags=re.S)
+        if n != 1:
+            raise SystemExit(f"airport-transfer {lang}: block {key} not found exactly once")
+    return page
 
 
 def localize_ja_airport_static(page: str) -> str:
@@ -689,7 +762,9 @@ def localize_ja_airport_static(page: str) -> str:
     page = page[:k] + ", T=" + json.dumps(T, ensure_ascii=False) + page[k2:]
     ja = dict(T["ja"])
     ja.update(ja_extra)
-    st = _airport_ja_state(D, ja)
+    _a0 = next(x for x in D["areas"] if x["id"] == "myeongdong")
+    _km = _a0["km"]
+    km_s = str(int(_km)) if float(_km).is_integer() else str(_km)
 
     # 2) add the data-i18n hooks the static copy was missing, plus the
     #    Japanese-only labels the JS never touches.
@@ -726,7 +801,7 @@ def localize_ja_airport_static(page: str) -> str:
             raise SystemExit(f"airport-transfer ja: no dictionary string for data-i18n={key}")
         val = ja[key]
         if "{km}" in val:
-            val = val.replace("{km}", st["km"])
+            val = val.replace("{km}", km_s)
         hit.append(key)
         return mm.group("open") + html_mod.escape(val, quote=False) + mm.group("close")
 
@@ -734,29 +809,17 @@ def localize_ja_airport_static(page: str) -> str:
     if n < 37:
         raise SystemExit(f"airport-transfer ja: only {n} data-i18n elements matched")
 
-    # 4) the blocks build() fills: default state, identical to the JS paint.
-    page = _ja_sub_once(page, '<div class="modes" id="modes"></div>',
-                        '<div class="modes" id="modes">' + st["modes"] + '</div>', "modes box")
-    page = _ja_sub_once(page, '<div class="v" id="bigVal">—</div>',
-                        '<div class="v" id="bigVal">' + esc_attr(st["big_val"]) + '</div>', "bigVal")
-    page = _ja_sub_once(page, '<div class="n" id="bigName">—</div>',
-                        '<div class="n" id="bigName">' + esc_attr(st["big_name"]) + '</div>', "bigName")
-    page = _ja_sub_once(page, '<span data-i18n="thGroup">' + html_mod.escape(ja["thGroup"], quote=False) + '</span>',
-                        '<span data-i18n="thGroup">' + html_mod.escape(st["group_label"], quote=False) + '</span>', "group label")
-    page = _ja_sub_once(page, '<b id="bigGroup">—</b>',
-                        '<b id="bigGroup">' + esc_attr(st["big_group"]) + '</b>', "bigGroup")
-    page = _ja_sub_once(page, '<b id="bigGroupName">—</b>',
-                        '<b id="bigGroupName">' + esc_attr(st["big_group_name"]) + '</b>', "bigGroupName")
-    page = _ja_sub_once(page, '<h2 id="areaH">—</h2>',
-                        '<h2 id="areaH">' + html_mod.escape(st["area_h"], quote=False) + '</h2>', "areaH")
-    page = _ja_sub_once(page, '<div class="kv" id="areaKv"></div>',
-                        '<div class="kv" id="areaKv">' + st["area_kv"] + '</div>', "areaKv")
-    page = _ja_sub_once(page, '<p class="tip" id="areaTip"></p>',
-                        '<p class="tip" id="areaTip">' + html_mod.escape(st["area_tip"], quote=False) + '</p>', "areaTip")
+    # 4) the blocks build() fills: default state, identical to the JS paint — the
+    #    shared generic fill (same one the en/tw/es pages use), with the Japanese
+    #    station / bus-stop names.
+    page = fill_airport_blocks(page, "ja", stop_names=JA_AIRPORT_STOP)
+    embed = ('<iframe src="' + AIRPORT_EMBED + "?area=" + _a0["id"] + '&lang=ja"'
+             ' width="100%" height="380" style="border:0;max-width:560px" title="'
+             + ja["embedT"] + '" loading="lazy"></iframe>')
     page = re.sub(r'(<textarea id="embedCode"[^>]*>)&lt;iframe.*?&lt;/iframe&gt;(</textarea>)',
-                  lambda mm: mm.group(1) + html_mod.escape(st["embed"], quote=False) + mm.group(2),
+                  lambda mm: mm.group(1) + html_mod.escape(embed, quote=False) + mm.group(2),
                   page, count=1, flags=re.S)
-    if html_mod.escape(st["embed"], quote=False) not in page:
+    if html_mod.escape(embed, quote=False) not in page:
         raise SystemExit("airport-transfer ja: embed textarea not replaced")
 
     # 5) JS: station / bus-stop names in Japanese, and the iframe title from
@@ -779,6 +842,206 @@ def localize_ja_airport_static(page: str) -> str:
                         ' title="Incheon Airport to hotel fare calculator — Korea Travel Bible" loading="lazy"></iframe>\';',
                         ' title="\'+t("embedT")+\'" loading="lazy"></iframe>\';', "embed title")
     return page
+
+
+def _js_brace_block(src: str, i: int) -> str:
+    """The {...} literal starting at src[i] == '{' (string literals respected)."""
+    depth, j, quote, esc = 0, i, None, False
+    while j < len(src):
+        c = src[j]
+        if quote:
+            if esc:
+                esc = False
+            elif c == "\\":
+                esc = True
+            elif c == quote:
+                quote = None
+        else:
+            if c in "\"'`":
+                quote = c
+            elif c == "{":
+                depth += 1
+            elif c == "}":
+                depth -= 1
+                if depth == 0:
+                    return src[i:j + 1]
+        j += 1
+    raise SystemExit("unbalanced JS object literal")
+
+
+def _js_lang_blocks(src: str, start: int) -> dict:
+    """Split the {en:{…}, ja:{…}, …} object at src[start] into lang -> block text."""
+    text = _js_brace_block(src, start)
+    out = {}
+    i = 1
+    key_re = re.compile(r'["\']?([A-Za-z]{2})["\']?\s*:\s*\{')
+    while i < len(text) - 1:
+        m = key_re.match(text, i)
+        if not m:
+            i += 1
+            continue
+        b = _js_brace_block(text, m.end() - 1)
+        out[m.group(1)] = b
+        i = m.end() - 1 + len(b)
+        while i < len(text) and text[i] in " ,\n\t":
+            i += 1
+    return out
+
+
+def _js_str_keys(block: str) -> dict:
+    out = {}
+    for m in re.finditer(r'([A-Za-z0-9_]+)\s*:\s*"((?:[^"\\]|\\.)*)"', block):
+        try:
+            out[m.group(1)] = json.loads('"' + m.group(2) + '"')
+        except json.JSONDecodeError:
+            out[m.group(1)] = m.group(2)
+    return out
+
+
+# arrival-checklist: the static answer card is a worked example — the strings the
+# page's own paintVerdict() writes for a Japanese passport, adult, landing on
+# 15 Mar 2027 (after the e-Arrival portal reopens on 25 Jan 2027, inside the
+# K-ETA exemption to 31 Dec 2027): tagOk · vdHok · "from 12 March 2027 (3 days
+# before)".  JS repaints the card on load, so the tool behaves as before.
+ARRIVAL_EXAMPLE_NOTE = {"en": "example", "es": "ejemplo", "cn": "示例", "tw": "範例", "ja": "例"}
+ARRIVAL_EXAMPLE_DATES = {
+    "en": ("15 March 2027", "12 March 2027"),
+    "es": ("15 de marzo de 2027", "12 de marzo de 2027"),
+    "cn": ("2027年3月15日", "2027年3月12日"),
+    "tw": ("2027年3月15日", "2027年3月12日"),
+    "ja": ("2027年3月15日", "2027年3月12日"),
+}
+
+
+def fill_arrival_static(page: str, lang: str) -> str:
+    """Write the worked example answer into the arrival-checklist result card."""
+    vd_i = page.find("var VD=")
+    t_i = page.find("var T=")
+    if vd_i < 0 or t_i < 0:
+        raise SystemExit("arrival-checklist: var VD= / var T= not found")
+    vd = _js_str_keys(_js_lang_blocks(page, page.find("{", vd_i))[lang])
+    tt = _js_str_keys(_js_lang_blocks(page, page.find("{", t_i))[lang])
+    note = ARRIVAL_EXAMPLE_NOTE[lang]
+    passport = tt["optJP"] + (" (" + note + ")" if lang in ("en", "es") else "（" + note + "）")
+    d_arr, d_d3 = ARRIVAL_EXAMPLE_DATES[lang]
+    values = {
+        "vdTag": (r'(<span class="ds-vd-tag" id="vdTag">)[^<]*(</span>)', vd["tagOk"]),
+        "vdH": (r'(<p class="ds-vd-h" id="vdH">)[^<]*(</p>)', vd["vdHok"]),
+        "vdPassport": (r'(<span id="vdPassport">)[^<]*(</span>)', passport),
+        "vdArrive": (r'(<span id="vdArrive">)[^<]*(</span>)', d_arr),
+        "vdEarr": (r'(<span id="vdEarr">)[^<]*(</span>)', vd["vdEarrD3"].replace("{d}", d_d3)),
+    }
+    for key, (pat, text) in values.items():
+        val = html_mod.escape(text, quote=False)
+        page, n = re.subn(pat, lambda m, v=val: m.group(1) + v + m.group(2), page, count=1)
+        if n != 1:
+            raise SystemExit(f"arrival-checklist {lang}: {key} not replaced exactly once")
+    return page
+
+
+# day-route: the static example is the "First day" preset route (p1 = namdaemun ·
+# myeongdong · namsan, stay myeongdong) exactly as the live planner renders it —
+# read from the live page on 2027-01-02: 3 stops · 39 min moving, Myeongdong
+# (start) -> Namdaemun Market (01A, 11 min) -> N Seoul Tower (01A/402, 14 min)
+# -> back to Myeongdong (01A/01B, 14 min).  The total is the sum of the three
+# legs and the places are the anchors of tools/day-route/route-data.js.
+DAY_ROUTE_ANCHORS = {"start": "myeongdong", "a": "namdaemun", "b": "namsan", "stay": "myeongdong"}
+DAY_ROUTE_LEGS = [("a", "01A", 11), ("b", "01A/402", 14)]
+DAY_ROUTE_HOME = ("01A/01B", 14)
+DAY_ROUTE_TOTAL = 39
+DAY_ROUTE_TITLE = {
+    "en": "Example route — First day",
+    "ja": "モデルコース例 — 初日",
+    "tw": "範例路線 — 第一天",
+    "cn": "示例路线 — 第一天",
+    "es": "Ruta de ejemplo — Primer día",
+}
+DAY_ROUTE_CSS = (
+    "#staticRoute{background:#fff;border:1px solid var(--line);border-radius:14px;"
+    "padding:13px 14px;margin:0 0 14px;font-size:14px;line-height:1.55}"
+    "#staticRoute h2{font-size:15px;margin:0 0 6px}"
+    "#staticRoute .sx-sum{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin:0 0 8px}"
+    "#staticRoute .sx-sum b{font-size:15px}"
+    "#staticRoute .sx-sum small{color:#7a6f60;font-weight:600;font-size:12px}"
+    "#staticRoute ol{margin:0;padding-left:20px}"
+    "#staticRoute li{margin:3px 0}"
+    "#staticRoute li small{color:#5c5348}"
+    "#staticRoute .sx-foot{margin:8px 0 0;font-size:12px;color:#7a6f60}"
+)
+
+
+def _day_route_anchor_names() -> dict:
+    """Anchor names (n) straight from tools/day-route/route-data.js."""
+    f = ROOT / "tools" / "day-route" / "route-data.js"
+    raw = f.read_text(encoding="utf-8")
+    k = raw.find("window.KTB_ROUTE=")
+    if k < 0:
+        raise SystemExit("day-route: window.KTB_ROUTE not found in route-data.js")
+    data = json.loads(raw[k + len("window.KTB_ROUTE="):].strip().rstrip(";"))
+    return {a["id"]: a["n"] for a in data["anchors"]}
+
+
+def fill_day_route_static(page: str, lang: str) -> str:
+    """Add the static example route (First day preset) after the #empty box."""
+    if 'id="staticRoute"' in page:
+        return page
+    t_i = page.find("var T = {")
+    if t_i < 0:
+        raise SystemExit("day-route: var T = { not found")
+    blocks = _js_lang_blocks(page, page.find("{", t_i))
+    T = _js_str_keys(blocks["en"])
+    Tl = _js_str_keys(blocks.get(lang) or "{}")
+
+    def t(k):
+        return Tl.get(k) or T.get(k) or ""
+
+    def rep(s, o):
+        return re.sub(r"\{(\w+)\}", lambda m: str(o.get(m.group(1), m.group(0))), s)
+
+    def dur(m):
+        if lang == "ja":
+            return str(m) + "分"
+        if lang == "tw":
+            return str(m) + "分"
+        if lang == "cn":
+            return str(m) + "分钟"
+        return str(m) + " min"
+
+    names = _day_route_anchor_names()
+
+    def nm(aid):
+        n = names[aid]
+        return n.get(lang) or n.get("en") or aid
+
+    ex = DAY_ROUTE_ANCHORS
+    total = sum(x[2] for x in DAY_ROUTE_LEGS) + DAY_ROUTE_HOME[1]
+    if total != DAY_ROUTE_TOTAL:
+        raise SystemExit("day-route: example legs no longer sum to the recorded total")
+    sumline = rep(t("sum"), {"n": len(DAY_ROUTE_LEGS) + 1, "t": dur(total)})
+    steps = ['<li><b>%s</b> <small>— %s</small></li>' % (html_mod.escape(nm(ex["start"]), quote=False),
+                                                        html_mod.escape(t("start"), quote=False))]
+    for key, bus, mins in DAY_ROUTE_LEGS:
+        steps.append('<li><b>%s</b> <small>— 🚌 %s · %s</small></li>'
+                     % (html_mod.escape(nm(ex[key]), quote=False), bus, dur(mins)))
+    steps.append('<li><b>%s</b> <small>— 🚌 %s · %s · %s</small></li>'
+                 % (html_mod.escape(rep(t("home"), {"name": nm(ex["stay"])}), quote=False),
+                    DAY_ROUTE_HOME[0], dur(DAY_ROUTE_HOME[1]),
+                    html_mod.escape(t("lastTrainLbl"), quote=False)))
+    block = (
+        '<style id="static-ex-css">' + DAY_ROUTE_CSS + '</style>\n'
+        '<section id="staticRoute" aria-label="' + html_mod.escape(DAY_ROUTE_TITLE[lang], quote=True) + '">\n'
+        '  <h2>' + html_mod.escape(DAY_ROUTE_TITLE[lang], quote=False) + '</h2>\n'
+        '  <p class="sx-sum"><b>' + html_mod.escape(sumline, quote=False) + '</b> <small>'
+        + html_mod.escape(t("sumSub"), quote=False) + '</small></p>\n'
+        '  <ol>\n    ' + "\n    ".join(steps) + '\n  </ol>\n'
+        '  <p class="sx-foot">' + html_mod.escape(t("note"), quote=False).replace("{date}", "2026-12-22")
+        + '</p>\n'
+        '</section>\n\n'
+    )
+    anchor = '  <section id="result" hidden>'
+    if page.count(anchor) != 1:
+        raise SystemExit("day-route: #result anchor found %d times" % page.count(anchor))
+    return page.replace(anchor, '  ' + block + anchor, 1)
 
 
 # ── Creatrip teardown pilot (2027-01-01): 「下次再來韓國卡」 — the 351-day return hook ──
@@ -1021,6 +1284,12 @@ def planned() -> dict[Path, str]:
             out[ROOT / lang / "tools" / slug / "index.html"] = build_lang_page(
                 source, slug, lang)
         en_page = inject_date_modified(set_hreflang(source, slug), slug)
+        if slug == "airport-transfer":
+            en_page = fill_airport_blocks(en_page, "en")
+        elif slug == "arrival-checklist":
+            en_page = fill_arrival_static(en_page, "en")
+        elif slug == "day-route":
+            en_page = fill_day_route_static(en_page, "en")
         out[en_path] = inject_checked(en_page, slug, "en")
         if slug in CN_MIRRORS:
             cn_path = ROOT / "cn" / slug / "index.html"
@@ -1038,12 +1307,21 @@ def main() -> int:
                     help="exit 1 and list files that would change; write nothing")
     ap.add_argument("--only-cn", action="store_true",
                     help="write only the zh-Hans cn/tools/<slug>/ pages (leave ja/tw/es/en and sitemap alone)")
+    ap.add_argument("--slugs", default="",
+                    help="comma-separated tool slugs to rebuild (default: all nine + sitemap); "
+                         "with --slugs the sitemap is left alone (stamp it with scripts/sitemap_stamp.py)")
     args = ap.parse_args()
     cn_prefix = (ROOT / "cn" / "tools").as_posix() + "/"
+    only = {s.strip() for s in args.slugs.split(",") if s.strip()}
     changed = []
     for path, content in planned().items():
         if args.only_cn and not path.as_posix().startswith(cn_prefix):
             continue
+        if only:
+            parts = path.relative_to(ROOT).as_posix().split("/")
+            if (len(parts) < 3 or parts[-1] != "index.html" or "tools" not in parts
+                    or parts[parts.index("tools") + 1] not in only):
+                continue
         old = path.read_text(encoding="utf-8") if path.exists() else None
         if old == content:
             continue

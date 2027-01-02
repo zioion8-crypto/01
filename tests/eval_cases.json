@@ -223,7 +223,7 @@
       "id": "KTB-EVAL-007",
       "priority": "P0",
       "category": "cn_script_free",
-      "title": "cn. 무스크립트 정책 — cn/alerts 는 공용 analytics 태그 1개 외 script 0, cn 경로에 data-lang=\"cn\" 라벨 0",
+      "title": "cn. 무스크립트 정책 — cn/alerts 는 공용 analytics 태그 1개 + JSON-LD(데이터) 외 script 0, cn 경로에 data-lang=\"cn\" 라벨 0",
       "incident": "strip_lang_links.py SCRIPT_FREE(cn/, _cn-worker/, hub/nearby/cn/) · build_alerts_pages.check() cn 규칙 · 43f5a1f4 직전 gen_pages.py 재생성이 cn 16면에 data-lang=\"cn\" 재부착",
       "detector": "cn_script_free",
       "params": {

@@ -23,6 +23,7 @@ from night_arrival_data import (  # noqa: E402
 )
 from night_arrival_text_en import TEXT as EN  # noqa: E402
 from night_arrival_text_ja_tw_cn_es import TEXT as OTHER  # noqa: E402
+import cn_tool_schema  # noqa: E402  (GEO-First P0 #2: zh-Hans JSON-LD)
 
 T = {"en": EN["en"]}
 T.update(OTHER)
@@ -798,6 +799,15 @@ def build_cn():
             '<div class="rl"><span>T2</span><b>%s</b></div><div class="rs">%s</div></div>'
             % (r["no"], s[ROUTE_TERMINUS[r["no"]]], won(r["fare"]), won(r["child"]),
                " · ".join(r["t1"]), " · ".join(r["t2"]), stops))
+    # 2027-01-02 (GEO-First P0 #2): the FAQ this page renders is now also JSON-LD
+    # (FAQPage + WebPage + BreadcrumbList for its cn. canonical) — it had none.
+    cn_faqs = [(c["q%d" % i], c["a%d" % i]) for i in range(1, 6)]
+    cn_ld = cn_tool_schema.script_tag(
+        canon="https://cn.koreatravelbible.com/night-arrival/",
+        name=c["title"], desc=c["desc"], faqs=cn_faqs,
+        crumbs=[("首尔攻略", "https://cn.koreatravelbible.com/"),
+                ("免费工具", "https://cn.koreatravelbible.com/tools/"),
+                ("仁川机场末班车之后", "https://cn.koreatravelbible.com/night-arrival/")])
     html = f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -821,6 +831,7 @@ def build_cn():
 <meta property="og:url" content="https://cn.koreatravelbible.com/night-arrival/">
 <meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
 <meta property="og:locale" content="zh_CN">
+{cn_ld}
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--warn:#a9512c;--warnbg:#fbeee6}}
 *{{box-sizing:border-box}}

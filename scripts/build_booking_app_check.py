@@ -9,6 +9,7 @@ English is written into the HTML so the page says something without JavaScript;
 the ja/tw/cn/es editions are swapped in by the page script from the same copy
 table, the way /tools/locker-fit/ does it.
 """
+import datetime
 import json
 import os
 import sys
@@ -22,6 +23,8 @@ from booking_app_data import (  # noqa: E402
 )
 from booking_app_text_en import TEXT as EN  # noqa: E402
 from booking_app_text_ja_tw_cn_es import TEXT as OTHER  # noqa: E402
+import cn_tool_schema  # noqa: E402  (GEO-First P0 #2: zh-Hans JSON-LD)
+VER = datetime.date.today().strftime("%Y%m%d") + "a"
 
 T = {"en": EN["en"]}
 T.update(OTHER)
@@ -477,6 +480,15 @@ def build_cn():
     ask_items = "\n".join("<li>%s</li>" % c["ask%d" % i] for i in range(1, 6))
     faq_items = "\n".join("<li><b>%s</b><br>%s</li>" % (c["fq%d" % i], c["fa%d" % i]) for i in range(1, 6))
     src_items = "\n".join("<li>%s</li>" % c["src%d" % i] for i in range(1, 8))
+    # 2027-01-02 (GEO-First P0 #2): the page's own five FAQ pairs become FAQPage
+    # JSON-LD next to a WebPage + BreadcrumbList for its cn. canonical.
+    cn_ld = cn_tool_schema.script_tag(
+        canon="https://cn.koreatravelbible.com/booking-app-check/",
+        name=c["title"], desc=c["desc"],
+        faqs=[(c["fq%d" % i], c["fa%d" % i]) for i in range(1, 6)],
+        crumbs=[("首尔攻略", "https://cn.koreatravelbible.com/"),
+                ("免费工具", "https://cn.koreatravelbible.com/tools/"),
+                ("韩国餐厅订位App", "https://cn.koreatravelbible.com/booking-app-check/")])
 
     html = f"""<!DOCTYPE html>
 <html lang="zh-CN">
@@ -501,6 +513,7 @@ def build_cn():
 <meta property="og:url" content="https://cn.koreatravelbible.com/booking-app-check/">
 <meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-cn-1200x630.png">
 <meta property="og:locale" content="zh_CN">
+{cn_ld}
 <style>
 :root{{--ink:#2b2620;--ink2:#5c5348;--line:#ece3d7;--bg:#fcfaf7;--card:#fff;--brand:#3f6b55;--gold:#a9791c;--warn:#a9512c;--warnbg:#fbeee6;--ok:#2f5544;--okbg:#e4efe7}}
 *{{box-sizing:border-box}}
@@ -536,7 +549,7 @@ li{{margin:6px 0}}
 .rel a{{display:inline-block;margin:4px 10px 0 0;font-size:.82rem;color:var(--brand)}}
 footer{{font-size:.74rem;color:var(--ink2);line-height:1.55}}
 </style>
-<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v=20261217a"></head>
+<link rel="manifest" href="/cn/manifest-cn.json"><link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-title" content="首尔攻略"><meta name="mobile-web-app-capable" content="yes"><link rel="stylesheet" href="/assets/ktb-install.css?v={VER}"><meta name="twitter:card" content="summary_large_image"><script defer src="/assets/ktb-analytics.js?v={VER}"></script></head>
 <body>
 <div class="wrap">
 <div class="kicker">{c["kick"]}</div>

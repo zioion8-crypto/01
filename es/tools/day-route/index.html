@@ -269,7 +269,7 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
   </details>
 
   <section id="s1">
-    <h2><span class="n">1</span><span data-t="s1">Where today?</span><span class="cnt" id="cnt">0/5</span></h2>
+    <h2><span class="n">1</span><span data-t="s1">Where today?</span><span class="cnt" id="cnt"></span></h2>
     <p class="hint" id="hint1" data-t="s1hint">Tap 2 to 5 places.</p>
     <div id="picked" class="picked" hidden></div>
     <div id="gridwrap">
@@ -289,6 +289,19 @@ border:1px solid #e2d6c4;border-radius:12px;background:#fffdfa;color:var(--ink);
   </section>
 
   <div id="empty" class="empty" data-t="empty">Tap two places and the route shows up here.</div>
+
+  <style id="static-ex-css">#staticRoute{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin:0 0 14px;font-size:14px;line-height:1.55}#staticRoute h2{font-size:15px;margin:0 0 6px}#staticRoute .sx-sum{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin:0 0 8px}#staticRoute .sx-sum b{font-size:15px}#staticRoute .sx-sum small{color:#7a6f60;font-weight:600;font-size:12px}#staticRoute ol{margin:0;padding-left:20px}#staticRoute li{margin:3px 0}#staticRoute li small{color:#5c5348}#staticRoute .sx-foot{margin:8px 0 0;font-size:12px;color:#7a6f60}</style>
+<section id="staticRoute" aria-label="Example route — First day">
+  <h2>Example route — First day</h2>
+  <p class="sx-sum"><b>3 stops · 39 min moving</b> <small>door to door, waits included</small></p>
+  <ol>
+    <li><b>Myeongdong</b> <small>— Start of the day</small></li>
+    <li><b>Namdaemun Market</b> <small>— 🚌 01A · 11 min</small></li>
+    <li><b>N Seoul Tower</b> <small>— 🚌 01A/402 · 14 min</small></li>
+    <li><b>Back to Myeongdong</b> <small>— 🚌 01A/01B · 14 min · Last bus / train</small></li>
+  </ol>
+  <p class="sx-foot">Times are door-to-door estimates for a weekday, the wait for a train included. Places come from the 109-spot list checked 2026-12-22; fares and hours change by announcement.</p>
+</section>
 
   <section id="result" hidden>
     <div class="sum"><b id="sumLine"></b><small id="sumSub"></small></div>
@@ -1133,8 +1146,8 @@ function areaCardHTML(a){
 function paintCount(){
   /* one place writes the stop counter and the hint, and it runs before either
      branch of paintPick: a paint that only swaps the picked chips (a preset tap,
-     a chip removed) used to leave the "0/5" the HTML shipped with on screen
-     (2026-12-16, the Japanese 初日 preset read 0/5 right after the tap). */
+     a chip removed) used to leave the zero counter the HTML shipped with on screen
+     (2026-12-16, the Japanese 初日 preset read zero of five right after the tap). */
   var cnt = $('#cnt');
   if (cnt) cnt.textContent = S.sel.length + '/5';
   var hint = $('#hint1');
@@ -1146,7 +1159,7 @@ function paintCount(){
 /* The three example routes are built once per language and only their labels are
    rewritten afterwards. They used to be re-created on every paint, and a tap that
    landed while the spots list was still arriving was dispatched to the button that
-   had just been thrown away, so nothing changed and the counter stayed at 0/5. */
+   had just been thrown away, so nothing changed and the counter stayed at zero. */
 function paintPresets(){
   var pr = $('#presets');
   if (!pr) return;

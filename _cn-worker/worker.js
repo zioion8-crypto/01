@@ -122,6 +122,21 @@ const NON_CN_PREFIXES = [
 ];
 const NON_CN_EXACT = new Set(['/ja', '/tw', '/es', '/en', '/korea-japan', '/korea-japan/index.html']);
 
+/*
+ * 2027-01-02 (GEO-First P0 #2): the four tools whose zh-Hans edition is a static
+ * page at the ROOT of this host (/airport-transfer/, /night-arrival/,
+ * /locker-fit/, /booking-app-check/, canonical on this host) have no Chinese
+ * edition under /tools/<slug>/ — that path used to fall through to the shared
+ * ENGLISH page at origin /tools/<slug>/ (canonical on koreatravelbible.com,
+ * index,follow), which the GEO audit listed as four orphan duplicates on the CN
+ * host.  One URL, one canonical: 301 straight to the zh-Hans page.  The origin
+ * /cn/tools/<slug>/ stubs (noindex + meta refresh to the same URL) still serve
+ * the koreatravelbible.com/cn/ mirror; this host never reaches them.
+ */
+const CN_ROOT_TOOL_PATHS = new Set([
+  '/tools/airport-transfer', '/tools/night-arrival', '/tools/locker-fit', '/tools/booking-app-check',
+]);
+
 function isNonChinesePath(p) {
   return NON_CN_EXACT.has(p) || NON_CN_PREFIXES.some((d) => p.startsWith(d));
 }
@@ -437,20 +452,20 @@ const CN_PAGES = [
   /* 2026-12-09: the airport-to-hotel fare table (A-plan #1), static and script-free.
      Its Simplified Chinese edition is the canonical one for zh-Hans, so it belongs
      in this list; the English page it mirrors is on the main domain. */
-  { path: '/airport-transfer/', lastmod: '2026-12-09', priority: '0.85' },
+  { path: '/airport-transfer/', lastmod: '2027-01-02', priority: '0.85' } /* 2027-01-02: FAQ + JSON-LD (P0 #2) */,
   /* 2026-12-09: the after-last-train page (A-plan Top 1), static and script-free.
      Its Simplified Chinese edition is the canonical zh-Hans page; the interactive
      five-language tool it mirrors is /tools/night-arrival/ on the main domain. */
-  { path: '/night-arrival/', lastmod: '2026-12-09', priority: '0.9' },
+  { path: '/night-arrival/', lastmod: '2027-01-02', priority: '0.9' } /* 2027-01-02: FAQ JSON-LD (P0 #2) */,
   /* 2026-12-09: the suitcase-to-locker size page (A-plan Top 2), static and
      script-free. Its Simplified Chinese edition is the canonical zh-Hans page;
      the interactive five-language tool is /tools/locker-fit/ on the main domain. */
-  { path: '/locker-fit/', lastmod: '2026-12-27', priority: '0.9' }, /* fares checked 2026-12-27 */
+  { path: '/locker-fit/', lastmod: '2027-01-02', priority: '0.9' }, /* fares checked 2026-12-27; FAQ JSON-LD 2027-01-02 */
   /* 2026-12-09: the restaurant booking-app page (A-plan Top 3), static and
      script-free in its Chinese edition. Which app books a Korean table without
      a Korean phone number; the interactive five-language checker is
      /tools/booking-app-check/ on the main domain. */
-  { path: '/booking-app-check/', lastmod: '2026-12-09', priority: '0.9' },
+  { path: '/booking-app-check/', lastmod: '2027-01-02', priority: '0.9' } /* 2027-01-02: FAQ JSON-LD (P0 #2) */,
   /* 2026-12-15: the booking hub's Simplified Chinese edition (Red Team P0-2). It is
      a static page of its own — /hub/booking/cn/ on the origin, written by
      scripts/build_booking.py — and this host is its canonical home, like
@@ -478,8 +493,8 @@ const CN_PAGES = [
   /* 2026-12-21 (769): zh-Hans tool editions at /tools/<slug>/ on this host.
      2026-12-31 (트랙1 · P2-CN-TOOLS-EN-TITLE): all five are static zh-CN pages at
      origin /cn/tools/<slug>/ now (title·h1·og:title Chinese), so their lastmod moves. */
-  { path: '/tools/arrival-checklist/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
-  { path: '/tools/day-route/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/arrival-checklist/', lastmod: '2027-01-02', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
+  { path: '/tools/day-route/', lastmod: '2027-01-02', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/order-card/', lastmod: '2027-01-02', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/seoul-transit-map/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   { path: '/tools/subway-cost-calc/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
@@ -722,6 +737,16 @@ export default {
     }
     if (p === '/sitemap.xml') return sitemap(request);
     if (p === '/llms.txt') return cnLlms(request);
+    {
+      /* 2027-01-02 (GEO-First P0 #2): /tools/<4 zh-Hans root tools>/ on this host -> the
+         zh-Hans page at the root, never the shared English page. /cn/tools/<slug>/ is the
+         same path after the /cn/ strip, so both resolve in one hop. */
+      const bare = p.replace(/\/index\.html$/, '').replace(/\/$/, '');
+      const cnPath = (bare.startsWith('/cn/tools/') ? bare.slice(3) : bare);
+      if (CN_ROOT_TOOL_PATHS.has(cnPath)) {
+        return Response.redirect(SITE + cnPath.slice('/tools'.length) + '/' + url.search, 301);
+      }
+    }
     if (p.startsWith('/cn/') || p === '/cn') {
       const rest = p.slice(3) || '/';
       return Response.redirect(SITE + rest + url.search, 301);

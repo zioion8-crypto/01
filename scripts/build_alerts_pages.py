@@ -5049,27 +5049,30 @@ def build_page(lang):
     head.append(f'<meta property="og:locale" content="{p["locale"]}">')
     head.append(f'<meta property="og:image" content="https://koreatravelbible.com/assets/og/ktb-og-{lang}-1200x630.png">')
     head.append('<meta name="twitter:card" content="summary">')
-    if lang != 'cn':
-        import json as _json
-        ld = {
-            '@context': 'https://schema.org',
-            '@graph': [
-                {'@type': 'WebPage', 'name': p['title'], 'url': canon,
-                 'description': p['desc'], 'inLanguage': p['lang_attr'],
-                 'datePublished': PUB_DATE, 'dateModified': STAMP_DATE,
-                 'isAccessibleForFree': True,
-                 'publisher': {'@type': 'Organization', 'name': 'Korea Travel Bible'},
-                 'about': ['Seoul Light Gwanghwamun', 'Gwanghwamun Market',
-                           'Seoul late-night buses and taxis']},
-                {'@type': 'FAQPage', 'inLanguage': p['lang_attr'],
-                 'mainEntity': [{'@type': 'Question', 'name': fill(q),
-                                 'acceptedAnswer': {'@type': 'Answer', 'text': fill(a)}}
-                                for q, a in p['faq']]},
-            ],
-        }
-        head.append('<script type="application/ld+json">')
-        head.append(_json.dumps(ld, ensure_ascii=False, indent=1))
-        head.append('</script>')
+    # 2027-01-02 (GEO-First P0 #2): the zh-CN /alerts/ page carried no JSON-LD at all
+    # (the other four editions have had WebPage + FAQPage since the start).  JSON-LD
+    # is data, not a script, so it goes on the script-free cn edition too; the CN
+    # FAQ list is its own 18 questions (PAGES['cn']['faq']).
+    import json as _json
+    ld = {
+        '@context': 'https://schema.org',
+        '@graph': [
+            {'@type': 'WebPage', 'name': p['title'], 'url': canon,
+             'description': p['desc'], 'inLanguage': p['lang_attr'],
+             'datePublished': PUB_DATE, 'dateModified': STAMP_DATE,
+             'isAccessibleForFree': True,
+             'publisher': {'@type': 'Organization', 'name': 'Korea Travel Bible'},
+             'about': ['Seoul Light Gwanghwamun', 'Gwanghwamun Market',
+                       'Seoul late-night buses and taxis']},
+            {'@type': 'FAQPage', 'inLanguage': p['lang_attr'],
+             'mainEntity': [{'@type': 'Question', 'name': fill(q),
+                             'acceptedAnswer': {'@type': 'Answer', 'text': fill(a)}}
+                            for q, a in p['faq']]},
+        ],
+    }
+    head.append('<script type="application/ld+json">')
+    head.append(_json.dumps(ld, ensure_ascii=False, indent=1))
+    head.append('</script>')
     head.append('<style>' + CSS.strip() + '</style>')
     # 780 P2: fixed in the template so daily regeneration keeps unified events
     head.append(ANALYTICS_TAG)
@@ -5572,7 +5575,9 @@ def check(lang, html):
     if lang == 'cn':
         # 2026-12-22 unified analytics (GA4 + Cloudflare beacon) is the one shared
         # tag every page carries, cn included; anything else stays out of cn.
+        # 2027-01-02 (GEO-First P0 #2): JSON-LD is data, not a script — it is allowed.
         rest = html.replace(ANALYTICS_TAG, '')
+        rest = re.sub(r'<script type="application/ld\+json">.*?</script>', '', rest, flags=re.S)
         n = rest.count('<script')
         if n:
             errs.append(f'cn: {n} <script> tags, must be 0 (only the shared analytics tag)')

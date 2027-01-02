@@ -265,14 +265,17 @@ def check_canonical_counts(root: Path, params: dict) -> tuple[list[str], str]:
 
 
 def check_cn_script_free(root: Path, params: dict) -> tuple[list[str], str]:
-    """cn. 무스크립트 정책: cn/alerts 는 공용 analytics 태그 1개 외 script 0, cn 경로에 data-lang="cn" 라벨 0."""
+    """cn. 무스크립트 정책: cn/alerts 는 공용 analytics 태그 1개 외 script 0(JSON-LD 데이터 제외), cn 경로에 data-lang="cn" 라벨 0."""
     viol: list[str] = []
     page = root / params["cn_alerts_page"]
     if not page.is_file():
         viol.append(f"missing {params['cn_alerts_page']}")
     else:
         t = page.read_text(encoding="utf-8", errors="ignore")
-        rest = re.sub(params["allowed_script_regex"], "", t)
+        # 2027-01-02 (GEO-First P0 #2): JSON-LD is data, not a script — the same
+        # allowance EVAL-106 makes; only executable <script> tags are counted here.
+        rest = re.sub(r'<script\b[^>]*type="application/ld\+json"[^>]*>.*?</script>', " ", t, flags=re.S | re.I)
+        rest = re.sub(params["allowed_script_regex"], "", rest)
         n = rest.count("<script")
         if n:
             viol.append(f"{params['cn_alerts_page']}: {n} <script> outside the single shared analytics tag")
