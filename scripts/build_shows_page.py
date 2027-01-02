@@ -95,19 +95,39 @@ def event_jsonld(ev: dict, kind: str) -> dict:
         "description": f"{ev['dates']} at {ev['venue']}. "
                        f"Age: {ev['age']}. Tickets: {ev['prices']}.",
         "isAccessibleForFree": False,
+        # GSC 2027-01-02 recommended fields: image is the site's own OG asset
+        # (HTTP 200 live), never a hotlinked or invented poster.
+        "image": OG_IMAGE,
     }
     lang = event_language(ev)
     if lang:
         node["inLanguage"] = lang
+    # organizer / performer / offers.validFrom / offers.availability come from
+    # each show's official venue or booking page (stored in hub/data/shows.json).
+    # A show whose official page names no fixed performer (cast announced on the
+    # day, e.g. Hamilton) leaves the field out on purpose.
+    organizers = ev.get("organizers") or []
+    if len(organizers) == 1:
+        node["organizer"] = {"@type": "Organization", "name": organizers[0]}
+    elif organizers:
+        node["organizer"] = [{"@type": "Organization", "name": n} for n in organizers]
+    performer = (ev.get("performer") or "").strip()
+    if performer:
+        node["performer"] = {"@type": "PerformingGroup", "name": performer}
     low, high = ev.get("low"), ev.get("high")
     if low and high and ev.get("booking"):
-        node["offers"] = {
+        offers = {
             "@type": "AggregateOffer",
             "priceCurrency": "KRW",
             "lowPrice": low,
             "highPrice": high,
             "url": ev["booking"][0]["url"],
         }
+        if ev.get("availability"):
+            offers["availability"] = ev["availability"]
+        if ev.get("validFrom"):
+            offers["validFrom"] = ev["validFrom"]
+        node["offers"] = offers
     return node
 
 
@@ -344,7 +364,7 @@ def build(now: datetime | None = None) -> str:
   gtag('js', new Date());
   if (!/[?&]qa=1(?:&|$)/.test(location.search)) gtag('config', 'G-LZJCQWM2YS');
 </script>
-<script defer src="/assets/ktb-analytics.js?v=20261231a"></script>
+<script defer src="/assets/ktb-analytics.js?v=20270102a"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f7f4ee">
 <meta name="robots" content="index,follow,max-image-preview:large">
