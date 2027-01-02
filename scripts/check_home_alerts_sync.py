@@ -21,6 +21,28 @@ MONTHS = {'Jan': 1, 'Feb': 2, 'Mar': 3, 'Apr': 4, 'May': 5, 'Jun': 6, 'Jul': 7,
           'ene': 1, 'feb': 2, 'mar': 3, 'abr': 4, 'may': 5, 'jun': 6,
           'jul': 7, 'ago': 8, 'sep': 9, 'oct': 10, 'nov': 11, 'dic': 12}
 
+# 2027-01-02: the home banner drops the weather office's internal notice numbers
+# (12-355, 01-61 …) — the same scrub sync_today_alerts.py applies before rendering
+# (global/digital-products/map-pack/sync_today_alerts.py · strip_notice_numbers).
+# The data keeps its numbers; the banner compares against the scrubbed brief.
+NOTICE_NO_RE = re.compile(r'(?<![\d\-])\d{1,2}-\d{1,3}(?![\d\-])')
+NOTICE_KO_RE = re.compile(r'第\s*\d{1,2}-\d{1,3}\s*[号號]')
+
+
+def strip_notice_numbers(s):
+    s = NOTICE_KO_RE.sub('', s)
+    s = NOTICE_NO_RE.sub('', s)
+    s = re.sub(r'[（(]\s*[、,;·・/，；：]?\s*[)）]', '', s)
+    s = re.sub(r'([（(])\s*[,;·、，；：]\s*', r'\1', s)
+    s = re.sub(r'([（(])\s+', r'\1', s)
+    s = re.sub(r'\s+(?=[)）])', '', s)
+    s = re.sub(r'[,;·、，；：]\s*(?=[)）])', '', s)
+    s = re.sub(r'\s+(?=[,.;:!?。、，；：])', '', s)
+    s = re.sub(r'([,;·、，；：])(?:\s*[,;·、，；：])+', r'\1', s)
+    s = re.sub(r'[;·、，；：]\s*(?=[.。])', '', s)
+    s = re.sub(r'\s{2,}', ' ', s)
+    return s.strip()
+
 
 def block(path):
     s = open(os.path.join(ROOT, path), encoding='utf-8').read()
@@ -64,7 +86,7 @@ def main():
     top3 = sorted(live, key=lambda a: a['priority'])[:3]
     for path, lang in HOMES.items():
         for a in top3:
-            if a['brief'][lang] not in blocks[path]:
+            if strip_notice_numbers(a['brief'][lang]) not in blocks[path]:
                 errors.append(f"{path}: summary missing top-3 brief {a['id']}")
     if errors:
         print('HOME ALERTS SYNC FAIL')

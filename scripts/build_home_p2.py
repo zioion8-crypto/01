@@ -33,7 +33,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VER = '20261227b'
+VER = '20270102b'
 
 START = '<!-- KTB-P2:HOME-START · 시안 B · 지금 문 연 곳 + 혼밥 OK + 3대 작업 -->'
 END = '<!-- KTB-P2:HOME-END -->'
@@ -106,6 +106,8 @@ L = {
         solo_b='Solo OK', solo_s='Counter seats · one person can order',
         tile1='Open now', tile2='How to go', tile3='What to say', tile2s='Transit map', tile3s='39 phrases',
         ph='Where to today?', search='Search',
+        cities=['Seoul|seoul', 'Busan|busan', 'Jeju|jeju'], city_aria='City switch',
+        installtip='No app install — tap Share / Menu → Add to Home Screen for instant access.',
         rail_saved='Saved', rail_saved_a='Saved places', rail=['First time here|#p-first', 'Travelling solo|#p-solo', 'Been before|#p-return',
                                   'Rainy day|/hub/nearby/?flag=rain', 'Open late|/hub/nearby/?flag=night',
                                   'Eat &amp; Drink|/hub/nearby/?cat=food', 'Cafes|/hub/nearby/?cat=cafe',
@@ -135,6 +137,8 @@ L = {
         solo_b='お一人様OK', solo_s='カウンター席・1人で注文できます',
         tile1='いま営業中', tile2='行き方', tile3='話し方', tile2s='路線図', tile3s='39フレーズ',
         ph='今日はどこへ行きますか？', search='検索',
+        cities=['ソウル|seoul', '釜山|busan', '済州|jeju'], city_aria='都市を切り替え',
+        installtip='アプリのインストール不要 — 共有／メニュー →「ホーム画面に追加」ですぐ使えます。',
         rail_saved='保存', rail_saved_a='保存した場所', rail=['初めて|#p-first', '一人旅|#p-solo', '2回目|#p-return',
                                  '雨の日|/hub/nearby/ja/?flag=rain', '夜も営業|/hub/nearby/ja/?flag=night',
                                  '食事|/hub/nearby/ja/?cat=food', 'カフェ|/hub/nearby/ja/?cat=cafe',
@@ -163,6 +167,8 @@ L = {
         solo_b='一人也可', solo_s='吧台座位・一個人也能點',
         tile1='現在營業', tile2='怎麼去', tile3='怎麼說', tile2s='路線圖', tile3s='39 句',
         ph='今天想去哪裡？', search='搜尋',
+        cities=['首爾|seoul', '釜山|busan', '濟州|jeju'], city_aria='切換城市',
+        installtip='免安裝 App — 點分享／選單 →「加入主畫面」即可立即使用。',
         rail_saved='收藏', rail_saved_a='已收藏的地點', rail=['第一次來|#p-first', '獨自旅行|#p-solo', '再次到訪|#p-return',
                                  '雨天|/hub/nearby/tw/?flag=rain', '營業到深夜|/hub/nearby/tw/?flag=night',
                                  '餐飲|/hub/nearby/tw/?cat=food', '咖啡|/hub/nearby/tw/?cat=cafe',
@@ -190,6 +196,8 @@ L = {
         solo_b='一人也能吃', solo_s='吧台座位・一个人也能点',
         tile1='现在营业', tile2='怎么去', tile3='怎么说', tile2s='线路图', tile3s='39 句',
         ph='今天想去哪里？', search='搜索',
+        cities=['首尔|seoul', '釜山|busan', '济州|jeju'], city_aria='切换城市',
+        installtip='免安装 App — 点分享／菜单 →「添加到主屏幕」即可立即使用。',
         rail_saved='收藏', rail_saved_a='已收藏的地点', rail=['第一次来|#p-first', '独自旅行|#p-solo', '再次到访|#p-return',
                                  '雨天|/hub/nearby/cn/?flag=rain', '营业到深夜|/hub/nearby/cn/?flag=night',
                                  '餐饮|/hub/nearby/cn/?cat=food', '咖啡|/hub/nearby/cn/?cat=cafe',
@@ -217,6 +225,8 @@ L = {
         solo_b='Para uno', solo_s='Barra · puedes pedir solo',
         tile1='Abierto ahora', tile2='Cómo llegar', tile3='Qué decir', tile2s='Mapa', tile3s='39 frases',
         ph='¿Adónde vamos hoy?', search='Buscar',
+        cities=['Seúl|seoul', 'Busan|busan', 'Jeju|jeju'], city_aria='Cambiar de ciudad',
+        installtip='Sin instalar app — toca Compartir / Menú → Añadir a pantalla de inicio y úsalo al instante.',
         rail_saved='Guardados', rail_saved_a='Lugares guardados', rail=['Primera vez|#p-first', 'Solo|#p-solo', 'Ya estuve|#p-return',
                                       'Lluvia|/hub/nearby/es/?flag=rain', 'Hasta tarde|/hub/nearby/es/?flag=night',
                                       'Comer|/hub/nearby/es/?cat=food', 'Cafés|/hub/nearby/es/?cat=cafe',
@@ -286,6 +296,10 @@ def build_header(d: dict, spots: dict, rich: dict) -> str:
         f'<a href="{d["speak"]}"><span class="p2-ti" aria-hidden="true">💬</span>'
         f'<b>{d["tile3"]}</b><span>{d["tile3s"]}</span></a>'
     )
+    city_nav = ('<nav class="p2-cities" aria-label="%s">%s</nav>' % (
+        esc(d['city_aria']),
+        ''.join('<a href="%s?city=%s">%s</a>' % (d['nearby'], item.split('|')[1], esc(item.split('|')[0]))
+                for item in d['cities'])))
     return f'''<header class="kh-top">
   <div class="kh-head">
     <a class="kh-brand" href="{d['home']}" aria-label="Korea Travel Bible — home"><img class="kh-logo" src="/assets/seori-logo.png" alt="Seori — Korea Travel Bible" width="30" height="30" decoding="async"><span class="kh-name">Korea Travel Bible</span></a>
@@ -296,20 +310,22 @@ def build_header(d: dict, spots: dict, rich: dict) -> str:
     <a class="p2-hbtn" href="#p2-routebar" id="p2-savedbtn" aria-label="{esc(d['rail_saved_a'])}"><span aria-hidden="true">{HEART}</span><b data-p2-savedn>0</b></a>
   </div>
   <h1 class="p2-h1"><span data-p2-h1 data-p2-h1tpl="{esc(d['h1tpl'])}">{esc(d['h1static'])}</span><span class="p2-h1k">{esc(d['h1k'])}</span></h1>
+  {city_nav}
   <div class="p2-solo">
     <span class="p2-solo-emo" aria-hidden="true">💖</span>
     <span class="p2-solo-t"><b>{d['solo_b']}</b><span>{d['solo_s']}</span></span>
     <button type="button" class="p2-sw" role="switch" aria-checked="false" aria-label="{esc(d['solo_b'])}" data-p2-solo></button>
   </div>
   <nav class="p2-tiles" aria-label="{esc(d['tile1'])} · {esc(d['tile2'])} · {esc(d['tile3'])}">{tiles}</nav>
+  <p class="p2-installtip">{esc(d['installtip'])}</p>
   <p class="p2-basis" style="margin:7px 0 0;font-size:11.6px;line-height:1.45;color:#7a6f60">{d['basis']}</p>
   <form class="kh-search" action="{d['nearby']}" method="get" role="search">
     <span class="kh-s-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4 4"/></svg></span>
     <input type="search" name="q" id="ktbQ" placeholder="{esc(d['ph'])}" aria-label="{esc(d['ph'])}" autocomplete="off">
     <button type="submit" aria-label="{esc(d['search'])}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.2"/><path d="m15.6 15.6 4 4"/></svg></button>
   </form>
-  <a class="ktb-pcg" href="{d['nearby']}?postcard=1" data-pc-guide="1"><span class="ktb-pcg-ic" aria-hidden="true">📸</span><span class="ktb-pcg-t">{esc(d['pcgt'])}</span><span class="ktb-pcg-go" aria-hidden="true">→</span></a>
   <nav class="p2-rail" aria-label="{esc(d['rail_saved'])} · {' · '.join(esc(x.split('|')[0]) for x in d['rail'][:3])}">{''.join(rail)}</nav>
+  <a class="ktb-pcg" href="{d['nearby']}?postcard=1" data-pc-guide="1"><span class="ktb-pcg-ic" aria-hidden="true">📸</span><span class="ktb-pcg-t">{esc(d['pcgt'])}</span><span class="ktb-pcg-go" aria-hidden="true">→</span></a>
 </header>
 <div id="ktb-install-slot"></div>'''
 

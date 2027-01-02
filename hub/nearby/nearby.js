@@ -697,6 +697,13 @@
     var flag = p.get('flag');
     if (flag === 'rain' || flag === 'night') st.flag = flag;
     if (p.get('saved') === '1') { st.savedOnly = true; paintSaved(); }
+    /* 2027-01-02: the home city chips land here — ?city=seoul|busan|jeju wins over
+       the saved city filter for this visit (same pattern as cat/flag/q). */
+    var cityParam = (p.get('city') || '').toLowerCase();
+    var CITY_BY_KEY = { seoul: 'Seoul', busan: 'Busan', jeju: 'Jeju' };
+    if (cityParam && CITY_BY_KEY[cityParam] && st.groups[CITY_BY_KEY[cityParam]]) {
+      st.city = CITY_BY_KEY[cityParam]; el.city.value = st.city; st.grp = ''; st.shown = 12; buildAreas();
+    }
     var grp = p.get('grp');
     if (grp) {
       var foundCity = '';

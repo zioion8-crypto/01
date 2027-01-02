@@ -317,3 +317,18 @@ body.p2-home .p2-toast.show{opacity:1;transform:translate(-50%,0)}
   body.p2-home .p2-tag--rain{background:#1f2f3d;color:#9dc6e6}
   body.p2-home .p2-tag--closed{background:#4a221a;color:#ffb4a1}
 }
+
+/* ---------- 12 · 2027-01-02 on-the-ground quick row --------------------- */
+/* City one-tap switch (links to /hub/nearby/?city=…) + the single no-install line. */
+body.p2-home .p2-cities{display:flex;align-items:center;gap:6px;margin:7px 0 0}
+body.p2-home .p2-cities a{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;min-height:32px;
+  padding:0 10px;border:1px solid #f3ddd2;border-radius:999px;background:#fffdfc;color:#6b4d43;
+  font-family:inherit;font-size:12.5px;font-weight:800;line-height:1;text-decoration:none;white-space:nowrap;
+  -webkit-tap-highlight-color:transparent}
+body.p2-home .p2-cities a:active{background:#fff1e9}
+body.p2-home .p2-cities a:focus-visible{outline:2px solid var(--p2-coral);outline-offset:2px}
+body.p2-home .p2-installtip{margin:7px 0 0;font-size:11.6px;line-height:1.45;color:#7a6f60;font-weight:600}
+@media (prefers-color-scheme:dark){
+  body.p2-home .p2-cities a{background:#221c18;border-color:#3c2f27;color:#f1e6de}
+  body.p2-home .p2-installtip{color:#b7ab98}
+}

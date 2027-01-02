@@ -29,6 +29,7 @@ Generators (build_spots_public.py etc.) run after this in the workflow.
     does not linger on the spot. Curated notices are never auto-cleared.
 """
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -36,6 +37,30 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ALERT_LANGS = ("en", "ja", "tw", "cn", "es")
 NOTICE_LANGS = ("en", "ja", "zh", "cn", "es", "kr")
+# 2027-01-02: the home banner does not print the weather office's internal notice
+# numbers (12-355, 01-61 …). A link to /alerts/ whose label carries a number is
+# stored as the generic full-alerts wording; sync_today_alerts.py applies the same
+# rule when it renders the banner (strip_notice_numbers / ALERTS_LINK).
+NOTICE_NO_RE = re.compile(r"(?<![\d\-])\d{1,2}-\d{1,3}(?![\d\-])")
+ALERTS_LINK = {
+    "en": "See full alerts & official notice numbers →",
+    "ja": "特報の全文と公式発表番号 →",
+    "tw": "完整警報與官方通報編號 →",
+    "cn": "完整警报与官方通报编号 →",
+    "es": "Ver alertas completas y números oficiales →",
+}
+
+
+def clean_link_text(href, link_text):
+    """Swap an alerts-page link label that carries a notice number for the generic wording."""
+    if not isinstance(link_text, dict) or not href:
+        return link_text
+    hrefs = href.values() if isinstance(href, dict) else [href]
+    if not any("/alerts/" in str(h) for h in hrefs):
+        return link_text
+    if not any(NOTICE_NO_RE.search(str(v)) for v in link_text.values()):
+        return link_text
+    return dict(ALERTS_LINK)
 # spots.json name keys per output language (no Spanish name is recorded;
 # the English proper noun is what spot-status.json already falls back to).
 NAME_KEY = {"en": "en", "ja": "ja", "tw": "zh", "zh": "zh",
@@ -373,7 +398,7 @@ def main(path):
         }
         if a.get("href") and a.get("linkText"):
             row["href"] = a["href"]
-            row["linkText"] = a["linkText"]
+            row["linkText"] = clean_link_text(a["href"], a["linkText"])
         if a.get("spotNo") is not None:
             row["spotNo"] = a["spotNo"]
         if row["id"] in ids:
@@ -381,6 +406,9 @@ def main(path):
         else:
             ids[row["id"]] = len(existing)
             existing.append(row)
+    for row in existing:
+        if row.get("href") and row.get("linkText"):
+            row["linkText"] = clean_link_text(row["href"], row["linkText"])
     save("hub/data/today-alerts.json", alerts_doc)
 
     supply = data.get("trendingSupply") or []
