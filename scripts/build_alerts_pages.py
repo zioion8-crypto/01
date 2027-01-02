@@ -2701,7 +2701,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                'timed-tour day), the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul '
                '10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (last entry 19:00) and '
                'DDP 10:00–20:00. The N Seoul Tower observatory is closed from 1 January to 31 March (the cable car runs '
-               '06:00–23:00). The Seoul Plaza ice rink runs 10:00–00:30 at ₩1,000 (to 9 February); Seoul Light '
+               '10:00–23:00). The Seoul Plaza ice rink runs 10:00–00:30 at ₩1,000 (to 9 February); Seoul Light '
                'Gwanghwamun 18:00–23:00 and the Gwanghwamun Market 17:30–22:30 (to 10 January); the Seoul Lantern '
                'Festival on Cheonggyecheon 18:00–23:00 (to 31 January); the Seoul Winter Festival runs to 31 January. '
                'Tomorrow, Sunday 3 January, six places close for their Sunday day off — Euljiro Golden Pork Belly Alley '
@@ -2765,7 +2765,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     'Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), the National Museum '
                     'of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00, Leeum 10:00–18:00, Seoul Sky '
                     '10:30–23:00, Coex Aquarium 10:00–20:00, DDP 10:00–20:00. The N Seoul Tower observatory is closed 1 '
-                    'January–31 March (cable car 06:00–23:00). Seoul Plaza ice rink 10:00–00:30 (₩1,000, to 9 February); '
+                    'January–31 March (cable car 10:00–23:00). Seoul Plaza ice rink 10:00–00:30 (₩1,000, to 9 February); '
                     'Seoul Light Gwanghwamun 18:00–23:00 and Gwanghwamun Market 17:30–22:30 (to 10 January); '
                     'Cheonggyecheon lanterns 18:00–23:00 (to 31 January). Weather: no strong-wind warning is in effect — '
                     'Ulleungdo·Dokdo was lowered to an advisory at 10:00 (01-61). A strong-wind advisory covers '
@@ -2811,7 +2811,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '09:00–17:30 (last entry 16:30 — Saturday is not a timed-tour day), the National Museum of Korea '
                 '09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, '
                 'Coex Aquarium 10:00–20:00 (last entry 19:00), DDP 10:00–20:00. The N Seoul Tower observatory is closed '
-                '1 January–31 March (cable car 06:00–23:00). Taejongdae’s free shuttle runs 09:30–17:30 '
+                '1 January–31 March (cable car 10:00–23:00). Taejongdae’s free shuttle runs 09:30–17:30 '
                 '(Wednesday–Sunday); Jagalchi Market is open (next closure Tuesday 5 January).'],
                ['Capital area and Korea: what the warning table says now',
                 'At {time} KST the KMA warning table (latest report 01-65, issued 11:50) has no strong-wind warning in '
@@ -2875,7 +2875,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 'Deoksugung 09:00–21:00, Gyeongbokgung 09:00–17:00 (last entry 16:00), Jongmyo general viewing '
                 '09:00–17:30 (last entry 16:30). Seoul Plaza ice rink 10:00–00:30 at ₩1,000. Seoul Light Gwanghwamun '
                 '18:00–23:00 with the Gwanghwamun Market 17:30–22:30 today; the Seoul Lantern Festival on Cheonggyecheon '
-                '18:00–23:00. Sunset 17:24. The N Seoul Tower cable car runs 06:00–23:00 (the observatory is closed to '
+                '18:00–23:00. Sunset 17:24. The N Seoul Tower cable car runs 10:00–23:00 (the observatory is closed to '
                 '31 March).'],
                ['Where to check',
                 'The KMA special reports and warning table (weather.go.kr), the AMO airport weather and advisories '
@@ -2905,7 +2905,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'No regular closure: 98 open, 7 open with a notice, 4 unconfirmed. Gyeongbokgung 09:00–17:00 (last '
                  'entry 16:00), Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), National '
                  'Museum of Korea 09:30–21:00, MMCA Seoul 10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. '
-                 'N Seoul Tower cable car 06:00–23:00 (observatory closed 1 Jan–31 Mar). Seoul Plaza rink 10:00–00:30, '
+                 'N Seoul Tower cable car 10:00–23:00 (observatory closed 1 Jan–31 Mar). Seoul Plaza rink 10:00–00:30, '
                  'Seoul Light Gwanghwamun 18:00–23:00, Gwanghwamun Market 17:30–22:30, Cheonggyecheon lanterns '
                  '18:00–23:00.'],
                 ['Jeju Airport today',
@@ -2934,7 +2934,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'open, 7 open with a notice). Saturday hours: the National Museum of Korea 09:30–21:00 (Saturday night '
                  'opening), MMCA Seoul 10:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), '
                  'Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00. The N Seoul Tower observatory is '
-                 'closed 1 January–31 March (the cable car runs 06:00–23:00). The list is free and needs no account.'],
+                 'closed 1 January–31 March (the cable car runs 10:00–23:00). The list is free and needs no account.'],
                 ['What time are the Seongsan Ilchul Festival fireworks?',
                  'The 34th Seongsan Ilchul Festival (Seongsan Ilchulbong, Seogwipo, Jeju; 31 December – 1 January) has '
                  'ended. Its New Year fireworks were moved from 1 January 00:00 to 31 December 18:00 (the eve) by the '
@@ -3003,7 +3003,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟の一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 '
                '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                '10:00–20:00（最終入場19:00）、DDP '
-               '10:00–20:00。Nソウルタワー展望台は1月1日から3月31日まで休館です（ケーブルカーは06:00–23:00）。ソウル広場のスケートリンクは10:00–00:30（₩1,000、2月9日まで）、ソウルライト光化門は18:00–23:00と光化門マーケット17:30–22:30（1月10日まで）、清渓川のソウルランタンフェスティバルは18:00–23:00（1月31日まで）、ソウルウィンターフェスティバルは1月31日までです。明日1月3日（日）は、日曜休業の6か所が閉まります '
+               '10:00–20:00。Nソウルタワー展望台は1月1日から3月31日まで休館です（ケーブルカーは10:00–23:00）。ソウル広場のスケートリンクは10:00–00:30（₩1,000、2月9日まで）、ソウルライト光化門は18:00–23:00と光化門マーケット17:30–22:30（1月10日まで）、清渓川のソウルランタンフェスティバルは18:00–23:00（1月31日まで）、ソウルウィンターフェスティバルは1月31日までです。明日1月3日（日）は、日曜休業の6か所が閉まります '
                '— 乙支路サンスカプサン＆路地サムギョプサル（#1）、南大門市場（#10）、ヤンデジャン（#39）、デソンカルビ（#49）、ジンジュチプ（#53）、キム・ヒソン済州モムグク（#102）。e-Arrival '
                'Card（電子入国申告）のポータルは2027年1月25日まで停止中です — '
                '機内で紙の入国申告書を記入してください。ソウル交通公社は1月4日（月）08:00にソウル駅（4号線）、14:00に市庁（2号線）での集会を告知しています。天気：{time} '
@@ -3037,7 +3037,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30）、国立中央博物館 '
                     '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                     '10:00–20:00、DDP '
-                    '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー06:00–23:00）。ソウル広場スケートリンク10:00–00:30（₩1,000、2月9日まで）、ソウルライト光化門18:00–23:00と光化門マーケット17:30–22:30（1月10日まで）、清渓川ランタン18:00–23:00（1月31日まで）。天気：強風警報は発効していません '
+                    '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー10:00–23:00）。ソウル広場スケートリンク10:00–00:30（₩1,000、2月9日まで）、ソウルライト光化門18:00–23:00と光化門マーケット17:30–22:30（1月10日まで）、清渓川ランタン18:00–23:00（1月31日まで）。天気：強風警報は発効していません '
                     '— 鬱陵島·独島は10:00に注意報へ下がりました（第01-61号）。強風注意報は江原·慶北·済州·全南南部海岸と島嶼（新安(黒山面を除く) 11:50 '
                     '第01-65号）、鬱陵島·独島。大雪警報は全北（扶安蝟島面 11:30 第01-64号）、大雪注意報は忠南（泰安 11:30、保寧島嶼 '
                     '11:10）、全北（高敞、井邑、扶安(蝟島面を除く)、群山玉島面(於青島を除く)、群山於青島）、全南光州（和順、咸平、霊光(落月面を除く)、霊光落月面、羅州東南部·西北部、務安北部·南部）、鬱陵島·独島、済州山間。寒波警報は江原（鉄原 '
@@ -3064,7 +3064,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 '
                 '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                 '10:00–20:00（最終入場19:00）、DDP '
-                '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー06:00–23:00）。太宗台の無料シャトルは09:30–17:30（水–日）、チャガルチ市場は営業中（次の休みは1月5日火曜）。'],
+                '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー10:00–23:00）。太宗台の無料シャトルは09:30–17:30（水–日）、チャガルチ市場は営業中（次の休みは1月5日火曜）。'],
                ['首都圏・全国：特報現況のいま',
                 '{time} '
                 'KST時点の気象庁特報現況（最新は11:50発表の第01-65号）で強風警報は発効していません。強風注意報：江原（東海·三陟·束草·高城·襄陽の平地·山間、平昌·江陵·旌善·洪川·麟蹄山間、江陵平地。解除予想 '
@@ -3103,7 +3103,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                ['本日のソウル',
                 '土曜日の時間：国立中央博物館 09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                 '10:00–20:00（最終入場19:00）、DDP 10:00–20:00、徳寿宮 09:00–21:00、景福宮 09:00–17:00（最終入場16:00）、宗廟一般観覧 '
-                '09:00–17:30（最終入場16:30）。ソウル広場のスケートリンク10:00–00:30（₩1,000）。ソウルライト光化門18:00–23:00と光化門マーケット17:30–22:30、清渓川のソウルランタンフェスティバル18:00–23:00。日の入り17:24。Nソウルタワーのケーブルカーは06:00–23:00（展望台は3月31日まで休館）。'],
+                '09:00–17:30（最終入場16:30）。ソウル広場のスケートリンク10:00–00:30（₩1,000）。ソウルライト光化門18:00–23:00と光化門マーケット17:30–22:30、清渓川のソウルランタンフェスティバル18:00–23:00。日の入り17:24。Nソウルタワーのケーブルカーは10:00–23:00（展望台は3月31日まで休館）。'],
                ['確認先',
                 '気象庁の特報と特報現況（weather.go.kr）、航空気象庁の空港気象と空港特報（amo.kma.go.kr）、済州の運航ボード（airport.co.kr/jeju）、宮殿の休館ルール — '
                 '各項目の出典はこのページの末尾にリンクしています。']],
@@ -3120,7 +3120,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 ['本日のソウル',
                  '定休なし：98営業・お知らせ付き7・未確認4。景福宮 09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 '
                  '09:00–17:30（最終入場16:30）、国立中央博物館 09:30–21:00、MMCAソウル 10:00–21:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
-                 '10:00–20:00。Nソウルタワー ケーブルカー06:00–23:00（展望台は1/1–3/31休館）。ソウル広場スケートリンク '
+                 '10:00–20:00。Nソウルタワー ケーブルカー10:00–23:00（展望台は1/1–3/31休館）。ソウル広場スケートリンク '
                  '10:00–00:30、ソウルライト光化門18:00–23:00、光化門マーケット17:30–22:30、清渓川ランタン18:00–23:00。'],
                 ['今日の済州空港',
                  '済州 12:00：曇りがち、6℃、風310°18kt瞬間33kt、全滑走路ウインドシアー（METAR RKPC 020300Z）。AMO特報3件は2日20:00まで — '
@@ -3139,7 +3139,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 ['今日休みの場所はありますか？',
                  'いいえ。確認済み109か所のうち本日1月2日（土）に定期休業で閉まる場所はなく、98か所が営業・7か所がお知らせ付き・4か所は未確認です。本日の毎日確認は105/109確認（営業98、お知らせ付き7）で、他の4か所は毎週確認する路上の目印です。土曜日の時間：国立中央博物館 '
                  '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30）、景福宮 09:00–17:00（最終入場16:00）、徳寿宮 '
-                 '09:00–21:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー06:00–23:00）。一覧は無料でアカウントも不要です。'],
+                 '09:00–21:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー10:00–23:00）。一覧は無料でアカウントも不要です。'],
                 ['城山日出祭の花火は何時ですか？',
                  '第34回城山日出祭（済州·西帰浦の城山日出峰、12月31日〜1月1日）は終了しました。新年の花火は祭りの12月29日の天候告知により1月1日00:00から12月31日18:00（前夜）に変更され、その夜に実施されました。1月1日06:10の日の出登山と08:00のトックク配布は中止となりました。城山日出峰は毎日06:00–18:00で開いており、毎月第1月曜（次は1月5日）が休みです。'],
                 ['仁川空港は今日混んでいますか？',
@@ -3186,7 +3186,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '處未確認。本日每日核對確認 105/109 處（營業 98、有公告 7），其餘 4 處是每週核對的街邊點位。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
                '09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30；週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
                '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。N '
-               '首爾塔觀景台自 1 月 1 日至 3 月 31 日休館（纜車 06:00–23:00）。首爾廣場滑冰場 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化門 '
+               '首爾塔觀景台自 1 月 1 日至 3 月 31 日休館（纜車 10:00–23:00）。首爾廣場滑冰場 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化門 '
                '18:00–23:00 與光化門市集 17:30–22:30（至 1 月 10 日）；清溪川首爾燈節 18:00–23:00（至 1 月 31 日）；首爾冬季慶典至 1 月 31 日。明天 1 月 3 '
                '日（日），六處週日休館的店休息 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大門市場（#10）、楊大將（#39）、大成排骨（#49）、珍珠家（#53）、金熙善濟州海女湯（#102）。e-Arrival '
                'Card 網站維護至 2027 年 1 月 25 日 — 請在機上填寫紙本入境卡；首爾交通公社公告 1 月 4 日（一）08:00 首爾站（4 號線）與 14:00 市廳（2 號線）有集會。天氣：{time} '
@@ -3220,7 +3220,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'status_b': '今日 1 月 2 日（週六）：已核對的 109 處沒有定期休館；98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），4 '
                     '處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、國立中央博物館 '
                     '09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 '
-                    '10:00–20:00、DDP 10:00–20:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 06:00–23:00）。首爾廣場滑冰場 '
+                    '10:00–20:00、DDP 10:00–20:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 10:00–23:00）。首爾廣場滑冰場 '
                     '10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化門 18:00–23:00、光化門市集 17:30–22:30（至 1 月 10 日）；清溪川燈節 '
                     '18:00–23:00（至 1 月 31 日）。天氣：沒有生效中的強風警報 — 鬱陵島·獨島於 10:00 降為注意報（第 01-61 '
                     '號）。強風注意報涵蓋江原·慶北·濟州·全南南部海岸與島嶼（新安(除黑山面) 11:50 第 01-65 號）、鬱陵島·獨島；大雪警報涵蓋全北（扶安蝟島面 11:30 第 01-64 '
@@ -3248,7 +3248,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '無定期休館：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），4 處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 '
                 '16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30，週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
                 '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。N '
-                '首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 06:00–23:00）。太宗臺免費接駁車 09:30–17:30（週三至週日）；札嘎其市場營業中（下次休市為 1 月 5 日週二）。'],
+                '首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 10:00–23:00）。太宗臺免費接駁車 09:30–17:30（週三至週日）；札嘎其市場營業中（下次休市為 1 月 5 日週二）。'],
                ['首都圈與全國：特報現況',
                 '{time} KST 氣象廳特報現況（最新為 11:50 發布的第 01-65 '
                 '號）沒有生效中的強風警報。強風注意報：江原（東海·三陟·束草·高城·襄陽平地·山區、平昌·江陵·旌善·洪川·麟蹄山區、江陵平地；預計 2 日下午 15:00–18:00 '
@@ -3286,7 +3286,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00（最後入場 '
                 '19:00）、DDP 10:00–20:00、德壽宮 09:00–21:00、景福宮 09:00–17:00（最後入場 16:00）、宗廟一般參觀 09:00–17:30（最後入場 '
                 '16:30）。首爾廣場滑冰場 10:00–00:30（₩1,000）。Seoul Light 光化門 18:00–23:00 與光化門市集 17:30–22:30、清溪川首爾燈節 '
-                '18:00–23:00。日落 17:24。N 首爾塔纜車 06:00–23:00（觀景台至 3 月 31 日休館）。'],
+                '18:00–23:00。日落 17:24。N 首爾塔纜車 10:00–23:00（觀景台至 3 月 31 日休館）。'],
                ['確認來源',
                 '氣象廳特報與特報現況（weather.go.kr）、航空氣象廳空港氣象與空港特報（amo.kma.go.kr）、濟州運航看板（airport.co.kr/jeju）、宮殿休館規則 — '
                 '各項目的出處連結在本頁末尾。']],
@@ -3303,7 +3303,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 ['今日首爾',
                  '無定期休館：98 處營業・7 處有公告・4 處未確認。景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 '
                  '16:30）、國立中央博物館 09:30–21:00、MMCA 首爾 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00。N 首爾塔纜車 '
-                 '06:00–23:00（觀景台 1/1–3/31 休館）。首爾廣場滑冰場 10:00–00:30、Seoul Light 光化門 18:00–23:00、光化門市集 17:30–22:30、清溪川燈節 '
+                 '10:00–23:00（觀景台 1/1–3/31 休館）。首爾廣場滑冰場 10:00–00:30、Seoul Light 光化門 18:00–23:00、光化門市集 17:30–22:30、清溪川燈節 '
                  '18:00–23:00。'],
                 ['今日濟州機場',
                  '濟州 12:00：多雲，6°C，風 310° 18kt 陣風 33kt，所有跑道風切（METAR RKPC 020300Z）；AMO 特報 3 件至 2 日 20:00 — '
@@ -3321,7 +3321,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 ['今天有休息的地方嗎？',
                  '沒有。已核對的 109 處今天 1 月 2 日（週六）沒有定期休館的店：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），其餘 4 '
                  '處是每週核對的街邊點位。週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、景福宮 '
-                 '09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 06:00–23:00）。清單免費、不需帳號。'],
+                 '09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 10:00–23:00）。清單免費、不需帳號。'],
                 ['城山日出祭的煙火是幾點？',
                  '第 34 屆城山日出祭（濟州西歸浦城山日出峰，12 月 31 日至 1 月 1 日）已結束。新年煙火依祭典 12 月 29 日的天氣公告由 1 月 1 日 00:00 改至 12 月 31 日 '
                  '18:00（前夜）並於當晚施放；1 月 1 日 06:10 迎日出登山與 08:00 年糕湯分享取消。城山日出峰每日 06:00–18:00 開放，每月第一個週一休（下次 1 月 5 日）。'],
@@ -3366,7 +3366,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '处未确认。本日每日核对确认 105/109 处（营业 98、有公告 7），其余 4 处是每周核对的街边点位。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
                '09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30；周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
                '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。N '
-               '首尔塔观景台自 1 月 1 日至 3 月 31 日休馆（缆车 06:00–23:00）。首尔广场滑冰场 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化门 '
+               '首尔塔观景台自 1 月 1 日至 3 月 31 日休馆（缆车 10:00–23:00）。首尔广场滑冰场 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化门 '
                '18:00–23:00 与光化门市集 17:30–22:30（至 1 月 10 日）；清溪川首尔灯节 18:00–23:00（至 1 月 31 日）；首尔冬季庆典至 1 月 31 日。明天 1 月 3 '
                '日（周日），六处周日休馆的店休息 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大门市场（#10）、杨大将（#39）、大成排骨（#49）、珍珠家（#53）、金熙善济州海女汤（#102）。e-Arrival '
                'Card 网站维护至 2027 年 1 月 25 日 — 请在机上填写纸质入境卡；首尔交通公社公告 1 月 4 日（周一）08:00 首尔站（4 号线）与 14:00 市厅（2 '
@@ -3400,7 +3400,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'status_b': '今日 1 月 2 日（周六）：已核对的 109 处没有定期休馆；98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），4 '
                     '处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、国立中央博物馆 '
                     '09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 '
-                    '10:00–20:00、DDP 10:00–20:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 06:00–23:00）。首尔广场滑冰场 '
+                    '10:00–20:00、DDP 10:00–20:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 10:00–23:00）。首尔广场滑冰场 '
                     '10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化门 18:00–23:00、光化门市集 17:30–22:30（至 1 月 10 日）；清溪川灯节 '
                     '18:00–23:00（至 1 月 31 日）。天气：没有生效中的强风警报 — 郁陵岛·独岛于 10:00 降为注意报（第 01-61 '
                     '号）。强风注意报涵盖江原·庆北·济州·全南南部海岸与岛屿（新安(除黑山面) 11:50 第 01-65 号）、郁陵岛·独岛；大雪警报涵盖全北（扶安蝟岛面 11:30 第 01-64 '
@@ -3428,7 +3428,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '无定期休馆：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），4 处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 '
                 '16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30，周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
                 '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。N '
-                '首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 06:00–23:00）。太宗台免费接驳车 09:30–17:30（周三至周日）；札嘎其市场营业中（下次休市为 1 月 5 日周二）。'],
+                '首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 10:00–23:00）。太宗台免费接驳车 09:30–17:30（周三至周日）；札嘎其市场营业中（下次休市为 1 月 5 日周二）。'],
                ['首都圈与全国：特报现况',
                 '{time} KST 气象厅特报现况（最新为 11:50 发布的第 01-65 '
                 '号）没有生效中的强风警报。强风注意报：江原（东海·三陟·束草·高城·襄阳平地·山区、平昌·江陵·旌善·洪川·麟蹄山区、江陵平地；预计 2 日下午 15:00–18:00 '
@@ -3466,7 +3466,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00（最后入场 '
                 '19:00）、DDP 10:00–20:00、德寿宫 09:00–21:00、景福宫 09:00–17:00（最后入场 16:00）、宗庙一般参观 09:00–17:30（最后入场 '
                 '16:30）。首尔广场滑冰场 10:00–00:30（₩1,000）。Seoul Light 光化门 18:00–23:00 与光化门市集 17:30–22:30、清溪川首尔灯节 '
-                '18:00–23:00。日落 17:24。N 首尔塔缆车 06:00–23:00（观景台至 3 月 31 日休馆）。'],
+                '18:00–23:00。日落 17:24。N 首尔塔缆车 10:00–23:00（观景台至 3 月 31 日休馆）。'],
                ['确认来源',
                 '气象厅特报与特报现况（weather.go.kr）、航空气象厅空港气象与空港特报（amo.kma.go.kr）、济州运航看板（airport.co.kr/jeju）、宫殿休馆规则 — '
                 '各项目的出处链接在本页末尾。']],
@@ -3483,7 +3483,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 ['今日首尔',
                  '无定期休馆：98 处营业・7 处有公告・4 处未确认。景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 '
                  '16:30）、国立中央博物馆 09:30–21:00、MMCA 首尔 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00。N 首尔塔缆车 '
-                 '06:00–23:00（观景台 1/1–3/31 休馆）。首尔广场滑冰场 10:00–00:30、Seoul Light 光化门 18:00–23:00、光化门市集 17:30–22:30、清溪川灯节 '
+                 '10:00–23:00（观景台 1/1–3/31 休馆）。首尔广场滑冰场 10:00–00:30、Seoul Light 光化门 18:00–23:00、光化门市集 17:30–22:30、清溪川灯节 '
                  '18:00–23:00。'],
                 ['今日济州机场',
                  '济州 12:00：多云，6°C，风 310° 18kt 阵风 33kt，所有跑道风切（METAR RKPC 020300Z）；AMO 特报 3 件至 2 日 20:00 — '
@@ -3501,7 +3501,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 ['今天有休息的地方吗？',
                  '没有。已核对的 109 处今天 1 月 2 日（周六）没有定期休馆的店：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），其余 4 '
                  '处是每周核对的街边点位。周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、景福宫 '
-                 '09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 06:00–23:00）。清单免费、无需账号。'],
+                 '09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 10:00–23:00）。清单免费、无需账号。'],
                 ['城山日出节的烟火是几点？',
                  '第 34 届城山日出节（济州西归浦城山日出峰，12 月 31 日至 1 月 1 日）已结束。新年烟火依节庆 12 月 29 日的天气公告由 1 月 1 日 00:00 改至 12 月 31 日 '
                  '18:00（前夜）并于当晚施放；1 月 1 日 06:10 迎日出登山与 08:00 年糕汤分享取消。城山日出峰每日 06:00–18:00 开放，每月第一个周一休息（下次 1 月 5 日）。'],
@@ -3557,7 +3557,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '(última entrada 16:30; el sábado no es día de visita guiada), Museo Nacional de Corea 09:30–21:00 '
                '(apertura nocturna del sábado), MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex '
                'Aquarium 10:00–20:00 (última entrada 19:00) y DDP 10:00–20:00. El observatorio de N Seoul Tower está '
-               'cerrado del 1 de enero al 31 de marzo (el teleférico funciona 06:00–23:00). La pista de hielo de la '
+               'cerrado del 1 de enero al 31 de marzo (el teleférico funciona 10:00–23:00). La pista de hielo de la '
                'Plaza de Seúl abre 10:00–00:30 por ₩1,000 (hasta el 9 de febrero); Seoul Light Gwanghwamun 18:00–23:00 y '
                'el mercado de Gwanghwamun 17:30–22:30 (hasta el 10 de enero); el Festival de Farolillos de Seúl en '
                'Cheonggyecheon 18:00–23:00 (hasta el 31 de enero); el Seoul Winter Festival sigue hasta el 31 de enero. '
@@ -3625,7 +3625,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                     'entrada 16:30), Museo Nacional de Corea 09:30–21:00 (apertura nocturna del sábado), MMCA Seúl '
                     '10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00, DDP 10:00–20:00. '
                     'El observatorio de N Seoul Tower está cerrado del 1 de enero al 31 de marzo (teleférico '
-                    '06:00–23:00). Pista de hielo de la Plaza de Seúl 10:00–00:30 (₩1.000, hasta el 9 de febrero); Seoul '
+                    '10:00–23:00). Pista de hielo de la Plaza de Seúl 10:00–00:30 (₩1.000, hasta el 9 de febrero); Seoul '
                     'Light Gwanghwamun 18:00–23:00 y mercado de Gwanghwamun 17:30–22:30 (hasta el 10 de enero); '
                     'farolillos de Cheonggyecheon 18:00–23:00 (hasta el 31 de enero). Tiempo: no hay alerta de viento '
                     'fuerte en vigor — Ulleungdo·Dokdo bajó a aviso a las 10:00 (01-61). Un aviso de viento fuerte cubre '
@@ -3672,7 +3672,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '09:00–17:30 (última entrada 16:30 — el sábado no es día de visita guiada), Museo Nacional de Corea '
                 '09:30–21:00 (apertura nocturna del sábado), MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky '
                 '10:30–23:00, Coex Aquarium 10:00–20:00 (última entrada 19:00), DDP 10:00–20:00. El observatorio de N '
-                'Seoul Tower está cerrado del 1 de enero al 31 de marzo (teleférico 06:00–23:00). El autobús gratuito de '
+                'Seoul Tower está cerrado del 1 de enero al 31 de marzo (teleférico 10:00–23:00). El autobús gratuito de '
                 'Taejongdae funciona 09:30–17:30 (miércoles a domingo); Jagalchi Market está abierto (próximo cierre, '
                 'martes 5 de enero).'],
                ['Área capital y Corea: qué dice la tabla de avisos ahora',
@@ -3740,7 +3740,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '09:00–17:30 (última entrada 16:30). Pista de hielo de la Plaza de Seúl 10:00–00:30 por ₩1.000. Seoul '
                 'Light Gwanghwamun 18:00–23:00 con el mercado de Gwanghwamun 17:30–22:30 hoy; Festival de Farolillos de '
                 'Seúl en Cheonggyecheon 18:00–23:00. Puesta del sol 17:24. El teleférico de N Seoul Tower funciona '
-                '06:00–23:00 (el observatorio está cerrado hasta el 31 de marzo).'],
+                '10:00–23:00 (el observatorio está cerrado hasta el 31 de marzo).'],
                ['Dónde consultar',
                 'Los boletines especiales y la tabla de avisos de la KMA (weather.go.kr), el tiempo y los avisos '
                 'aeronáuticos de la AMO (amo.kma.go.kr), el panel de vuelos de Jeju (airport.co.kr/jeju) y la regla de '
@@ -3770,7 +3770,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'Sin cierre habitual: 98 abiertos, 7 con aviso, 4 sin confirmar. Gyeongbokgung 09:00–17:00 (última '
                  'entrada 16:00), Deoksugung 09:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada 16:30), '
                  'Museo Nacional de Corea 09:30–21:00, MMCA Seúl 10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium '
-                 '10:00–20:00. Teleférico de N Seoul Tower 06:00–23:00 (observatorio cerrado 1 ene–31 mar). Pista de la '
+                 '10:00–20:00. Teleférico de N Seoul Tower 10:00–23:00 (observatorio cerrado 1 ene–31 mar). Pista de la '
                  'Plaza de Seúl 10:00–00:30, Seoul Light Gwanghwamun 18:00–23:00, mercado de Gwanghwamun 17:30–22:30, '
                  'farolillos de Cheonggyecheon 18:00–23:00.'],
                 ['Aeropuerto de Jeju hoy',
@@ -3801,7 +3801,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'de Corea 09:30–21:00 (apertura nocturna), MMCA Seúl 10:00–21:00, visita general de Jongmyo 09:00–17:30 '
                  '(última entrada 16:30), Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung 09:00–21:00. El '
                  'observatorio de N Seoul Tower está cerrado del 1 de enero al 31 de marzo (el teleférico funciona '
-                 '06:00–23:00). La lista es gratis y no pide cuenta.'],
+                 '10:00–23:00). La lista es gratis y no pide cuenta.'],
                 ['¿A qué hora son los fuegos del Festival Seongsan Ilchul?',
                  'El 34.º Festival Seongsan Ilchul (Seongsan Ilchulbong, Seogwipo, Jeju; 31 de diciembre – 1 de enero) '
                  'ha terminado. Sus fuegos de Año Nuevo se trasladaron del 1 de enero 00:00 al 31 de diciembre 18:00 (la '

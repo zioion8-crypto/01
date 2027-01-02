@@ -15,7 +15,7 @@
     "schemaVersion": "1.0",
     "lang": "tw",
     "canonical": "https://koreatravelbible.com/tw/alerts/",
-    "updated": "2027-01-02T12:45:23+09:00",
+    "updated": "2027-01-02T15:01:33+09:00",
     "checked": "2027-01-02T12:46:00+09:00",
     "timezone": "Asia/Seoul",
     "ttlMinutes": 30,
@@ -113,10 +113,10 @@
       "id": "tag:koreatravelbible.com,2027:wire/mappack-closures-2027-01-02/tw",
       "url": "https://koreatravelbible.com/tw/alerts/#mappack-closures-2027-01-02",
       "title": "首爾109景點（1/2）：公休0 — 98營業・注意7・未確認4",
-      "summary": "2027年1月2日（六），已核對的109處沒有定期休館的店：98處營業、7處有公告（含N首爾塔觀景台1月1日至3月31日休館）、4處街邊點位未確認（每週核對）。2日的每日核對確認105/109（營業98、有公告7）。週六時間包括國立中央博物館09:30–21:00、MMCA首爾10:00–21:00、宗廟一般參觀09:00–17:30、景福宮09:00–17:00；N首爾塔觀景台1月1日至3月31日休館（纜車06:00–23:00）。1月3日（日）有六處（#1·10·39·49·53·102）休息。",
+      "summary": "2027年1月2日（六），已核對的109處沒有定期休館的店：98處營業、7處有公告（含N首爾塔觀景台1月1日至3月31日休館）、4處街邊點位未確認（每週核對）。2日的每日核對確認105/109（營業98、有公告7）。週六時間包括國立中央博物館09:30–21:00、MMCA首爾10:00–21:00、宗廟一般參觀09:00–17:30、景福宮09:00–17:00；N首爾塔觀景台1月1日至3月31日休館（纜車10:00–23:00）。1月3日（日）有六處（#1·10·39·49·53·102）休息。",
       "content_text": "首爾109景點（1/2）：公休0 — 98營業・注意7・未確認4\n來源：Korea Travel Bible — Korea Now /alerts/（2027-01-02 12:46 KST 核對）https://koreatravelbible.com/tw/alerts/#mappack-closures-2027-01-02\n→ 今日營業清單：https://koreatravelbible.com/tw/open-today/",
       "date_published": "2027-01-02T00:30:00+09:00",
-      "date_modified": "2027-01-02T08:18:39+09:00",
+      "date_modified": "2027-01-02T15:01:33+09:00",
       "language": "zh-Hant-TW",
       "tags": [
         "venue"
@@ -145,7 +145,7 @@
         ],
         "citation": {
           "short": "來源：Korea Travel Bible — Korea Now /alerts/（2027-01-02 12:46 KST 核對）https://koreatravelbible.com/tw/alerts/#mappack-closures-2027-01-02",
-          "long": "2027年1月2日（六），已核對的109處沒有定期休館的店：98處營業、7處有公告（含N首爾塔觀景台1月1日至3月31日休館）、4處街邊點位未確認（每週核對）。2日的每日核對確認105/109（營業98、有公告7）。週六時間包括國立中央博物館09:30–21:00、MMCA首爾10:00–21:00、宗廟一般參觀09:00–17:30、景福宮09:00–17:00；N首爾塔觀景台1月1日至3月31日休館（纜車06:00–23:00）。1月3日（日）有六處（#1·10·39·49·53·102）休息。 官方來源：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 2 Jan 2027 (98 open, 7 notice, 4 weekly); weekly closing-day rules show no Saturday closure for 2 Jan 2027（2027-01-02 11:50 KST）。Korea Travel Bible（Korea Now）於 2027-01-02 12:46 KST 核對：https://koreatravelbible.com/tw/alerts/#mappack-closures-2027-01-02"
+          "long": "2027年1月2日（六），已核對的109處沒有定期休館的店：98處營業、7處有公告（含N首爾塔觀景台1月1日至3月31日休館）、4處街邊點位未確認（每週核對）。2日的每日核對確認105/109（營業98、有公告7）。週六時間包括國立中央博物館09:30–21:00、MMCA首爾10:00–21:00、宗廟一般參觀09:00–17:30、景福宮09:00–17:00；N首爾塔觀景台1月1日至3月31日休館（纜車10:00–23:00）。1月3日（日）有六處（#1·10·39·49·53·102）休息。 官方來源：Korea Travel Bible — Open Today (109 places, daily check)・Daily check, 105/109 confirmed, 2 Jan 2027 (98 open, 7 notice, 4 weekly); weekly closing-day rules show no Saturday closure for 2 Jan 2027（2027-01-02 11:50 KST）。Korea Travel Bible（Korea Now）於 2027-01-02 12:46 KST 核對：https://koreatravelbible.com/tw/alerts/#mappack-closures-2027-01-02"
         },
         "next": {
           "label": "Today's open list",
@@ -159,8 +159,8 @@
             "changelog": "https://koreatravelbible.com/changelog/#2027-01-02-wire-alerts-105-of-109"
           }
         ],
-        "rev": 2,
-        "contentHash": "sha256:735ac1b06c61c5d5141e43c7b1aee5819c493a25085a2418f13da0e71346e282"
+        "rev": 3,
+        "contentHash": "sha256:c4a08ae244e9054a4bb3220dc96debc78e330ef2ec5a5936a5b4caa2329c6e15"
       }
     },
     {

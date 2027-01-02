@@ -103,34 +103,34 @@
   },
   "mappack-closures-2027-01-02": {
    "en": {
-    "hash": "sha256:4b40c1f13ddbab97161274c1b07f880339c714aac205076fe4b58206e6ea9ee2",
+    "hash": "sha256:3ac20c6eb3103d90d346fd81f4e63fd007d183101bb1d7343b6e0d2693757717",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T08:18:39+09:00",
-    "rev": 2
+    "modified": "2027-01-02T15:01:33+09:00",
+    "rev": 3
    },
    "ja": {
-    "hash": "sha256:17d5f081ebfe0e918feb168519af94757af003d1f8a868af72a728e5ece03695",
+    "hash": "sha256:d91596b3df27d379cd2f1ea432db7174dc4aba1f5db123e78c2fc0c5c8219b8e",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T08:18:39+09:00",
-    "rev": 2
+    "modified": "2027-01-02T15:01:33+09:00",
+    "rev": 3
    },
    "tw": {
-    "hash": "sha256:735ac1b06c61c5d5141e43c7b1aee5819c493a25085a2418f13da0e71346e282",
+    "hash": "sha256:c4a08ae244e9054a4bb3220dc96debc78e330ef2ec5a5936a5b4caa2329c6e15",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T08:18:39+09:00",
-    "rev": 2
+    "modified": "2027-01-02T15:01:33+09:00",
+    "rev": 3
    },
    "cn": {
-    "hash": "sha256:317a49d454c09557a0f404e834f828b80e58a18a84c77922e2f2900ed1df7a92",
+    "hash": "sha256:0e4551686425dfb678dd1b2811665dcf9d9e7a5bc694c9e4c503e1ddcf4f6ae6",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T08:18:39+09:00",
-    "rev": 2
+    "modified": "2027-01-02T15:01:33+09:00",
+    "rev": 3
    },
    "es": {
-    "hash": "sha256:3a72928de5da2548acbccf6716d5d9397cf172be66f359f087b8c8f503f400d7",
+    "hash": "sha256:c3664740be25c3f0214026fd237a1123d0c02b9f0bc1aeff31bb876e764611d6",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T08:18:39+09:00",
-    "rev": 2
+    "modified": "2027-01-02T15:01:33+09:00",
+    "rev": 3
    }
   },
   "2027-01-01-seoulmetro-4jan-protest": {

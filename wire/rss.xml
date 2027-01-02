@@ -11,7 +11,7 @@
     <copyright>Korea Travel Bible — CC BY 4.0 — cite as: https://koreatravelbible.com/wire/</copyright>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>30</ttl>
-    <lastBuildDate>Sat, 02 Jan 2027 12:45:23 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:01:33 +0900</lastBuildDate>
     <atom:link href="https://koreatravelbible.com/wire/rss.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://koreatravelbible.com/wire/en.json" rel="alternate" type="application/feed+json"/>
     <wire:checked>2027-01-02T12:46:00+09:00</wire:checked>
@@ -37,9 +37,9 @@ Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-02 12:46 KST)
       <link>https://koreatravelbible.com/en/alerts/#mappack-closures-2027-01-02</link>
       <guid isPermaLink="false">tag:koreatravelbible.com,2027:wire/mappack-closures-2027-01-02/en</guid>
       <pubDate>Sat, 02 Jan 2027 00:30:00 +0900</pubDate>
-      <atom:updated>2027-01-02T08:18:39+09:00</atom:updated>
+      <atom:updated>2027-01-02T15:01:33+09:00</atom:updated>
       <category domain="https://koreatravelbible.com/wire/#axis">venue</category>
-      <description><![CDATA[On Saturday 2 January 2027 none of the checked 109 places closes on its regular day off: 98 are open, 7 open with a notice (including the N Seoul Tower observatory, closed 1 January–31 March) and 4 street-level anchors are unconfirmed (checked weekly). The daily check on 2 January confirmed 105 of 109 — 98 open, 7 open with a notice. Saturday hours include the National Museum of Korea 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing 09:00–17:30 and Gyeongbokgung 09:00–17:00; the N Seoul Tower observatory is closed 1 January–31 March (cable car 06:00–23:00). Sunday 3 January closes six places (#1·10·39·49·53·102).
+      <description><![CDATA[On Saturday 2 January 2027 none of the checked 109 places closes on its regular day off: 98 are open, 7 open with a notice (including the N Seoul Tower observatory, closed 1 January–31 March) and 4 street-level anchors are unconfirmed (checked weekly). The daily check on 2 January confirmed 105 of 109 — 98 open, 7 open with a notice. Saturday hours include the National Museum of Korea 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing 09:00–17:30 and Gyeongbokgung 09:00–17:00; the N Seoul Tower observatory is closed 1 January–31 March (cable car 10:00–23:00). Sunday 3 January closes six places (#1·10·39·49·53·102).
 Source: Korea Travel Bible — Korea Now /alerts/ (checked 2027-01-02 12:46 KST) https://koreatravelbible.com/en/alerts/#mappack-closures-2027-01-02
 → Today's open list: https://koreatravelbible.com/open-today/]]></description>
       <dc:source>https://koreatravelbible.com/open-today/</dc:source>
