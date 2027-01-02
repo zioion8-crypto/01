@@ -439,6 +439,8 @@ MONTH_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
 MONTH_EN_SHORT = [m[:3] for m in MONTH_EN]
 WEEKDAY_EN_SHORT = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 WEEKDAY_ES = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo']
+WEEKDAY_JA = ['月', '火', '水', '木', '金', '土', '日']
+WEEKDAY_ZH = ['一', '二', '三', '四', '五', '六', '日']
 MONTH_ES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio',
             'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 MONTH_ES_SHORT = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct',
@@ -471,6 +473,12 @@ def set_stamp(when=None):
         'es_long': '%s %d de %s de %d' % (WEEKDAY_ES[d.weekday()], d.day,
                                           MONTH_ES[m_idx], d.year),
         'es_day': '%d de %s' % (d.day, MONTH_ES[m_idx]),
+        # 2027-01-02 P0: JA/TW/CN alerts copy carried {es_long} (the Spanish
+        # weekday date "sábado 2 de enero de 2027") — each edition now has its
+        # own long date with weekday, built from the same stamp.
+        'ja_long': '%d年%d月%d日（%s）' % (d.year, d.month, d.day, WEEKDAY_JA[d.weekday()]),
+        'tw_long': '%d 年 %d 月 %d 日（週%s）' % (d.year, d.month, d.day, WEEKDAY_ZH[d.weekday()]),
+        'cn_long': '%d 年 %d 月 %d 日（周%s）' % (d.year, d.month, d.day, WEEKDAY_ZH[d.weekday()]),
         'src_short': '%d %s' % (d.day, MONTH_EN_SHORT[m_idx]),       # 14 Dec
         'src_short_es': '%d %s' % (d.day, MONTH_ES_SHORT[m_idx]),    # 14 dic
         'cjk_day': '%d月%d日' % (d.month, d.day),                  # 12月14日
@@ -3057,7 +3065,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '14:30（第01-70号）·全南光州（木浦·珍島·霊光落月面·海南北部·南部·莞島(麗瑞島を除く)·務安北部 13:30 第01-69号、麗水 15:00 '
                  '第01-71号）·済州·鬱陵島·独島·慶北（21:00解除 第01-76号）· 寒波警報 江原（鉄原）·奉化山間 · 寒波注意報 ソウル·仁川·京畿 · 乾燥注意報 釜山·蔚山 10:00 '
                  '第01-61号 · 済州空港 事前欠航1·欠航14·遅延19（共同運航の重複を除く）· 仁川ウインドシアー 16:02–21:00（2件）',
-        'sub': '確認 {es_long} {time} '
+        'sub': '確認 {ja_long} {time} '
                'KST。今日は2027年1月2日（土）、年の最初の週末で、確認済み109か所のうち定期休業で閉まる場所はありません：98か所が営業、7か所がお知らせ付きで営業、4か所は未確認です。本日の毎日確認で105/109を確認（営業98・お知らせ付き7）、残り4か所は毎週確認する路上の目印です。土曜日の時間：景福宮 '
                '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟の一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 '
                '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
@@ -3281,7 +3289,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '14:30（第01-70號）·全南光州（木浦·珍島·靈光落月面·海南北部·南部·莞島(除麗瑞島)·務安北部 13:30 第01-69號、麗水 15:00 '
                  '第01-71號）·濟州·鬱陵島·獨島·慶北（21:00 解除 第01-76號）· 寒流警報 江原（鐵原）·奉化山區 · 寒流注意報 首爾·仁川·京畿 · 乾燥注意報 釜山·蔚山 10:00 '
                  '第01-61號 · 濟州機場 事前取消1·取消14·延誤19（不計共用航班重複）· 仁川風切 16:02–21:00（2 件）',
-        'sub': '核對於 {es_long} {time} KST。今天是 2027 年 1 月 2 日（週六），一年的第一個週末，已核對的 109 處今天沒有定期休館的店：98 處營業、7 處有公告、4 '
+        'sub': '核對於 {tw_long} {time} KST。今天是 2027 年 1 月 2 日（週六），一年的第一個週末，已核對的 109 處今天沒有定期休館的店：98 處營業、7 處有公告、4 '
                '處未確認。本日每日核對確認 105/109 處（營業 98、有公告 7），其餘 4 處是每週核對的街邊點位。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
                '09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30；週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
                '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00（最後入場 19:00）、DDP '
@@ -3504,7 +3512,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  '14:30（第01-70号）·全南光州（木浦·珍岛·灵光落月面·海南北部·南部·莞岛(除丽瑞岛)·务安北部 13:30 第01-69号、丽水 15:00 '
                  '第01-71号）·济州·郁陵岛·独岛·庆北（21:00 解除 第01-76号）· 寒流警报 江原（铁原）·奉化山区 · 寒流注意报 首尔·仁川·京畿 · 干燥注意报 釜山·蔚山 10:00 '
                  '第01-61号 · 济州机场 事前取消1·取消14·延误19（不计共用航班重复）· 仁川风切 16:02–21:00（2 件）',
-        'sub': '核对于 {es_long} {time} KST。今天是 2027 年 1 月 2 日（周六），一年的第一个周末，已核对的 109 处今天没有定期休馆的店：98 处营业、7 处有公告、4 '
+        'sub': '核对于 {cn_long} {time} KST。今天是 2027 年 1 月 2 日（周六），一年的第一个周末，已核对的 109 处今天没有定期休馆的店：98 处营业、7 处有公告、4 '
                '处未确认。本日每日核对确认 105/109 处（营业 98、有公告 7），其余 4 处是每周核对的街边点位。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
                '09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30；周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
                '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00（最后入场 19:00）、DDP '
@@ -3719,7 +3727,7 @@ DAY_COPY = {'en': {'for': '2027-01-02',
         'title': 'Sáb 2 ene: sin cierres; nieve oeste; Jeju 14 cancelados',
         'desc': 'Sábado 2 ene: no cierra ninguno de los 109. Alerta de nevadas Buan Wido-myeon; aviso costa '
                 'oeste·Jeju; Jeju 14 cancelados, 19 retrasados.',
-        'h1': 'Seúl, {en_day}: no cierra nadie y los avisos de nieve se mueven a la costa oeste mientras los vuelos '
+        'h1': 'Seúl, {es_day}: no cierra nadie y los avisos de nieve se mueven a la costa oeste mientras los vuelos '
               'de Jeju se acumulan',
         'badge': 'HOY — SIN CIERRE HABITUAL: 98 ABIERTOS · 7 AVISO · 4 SIN CONFIRMAR · ALERTA DE NEVADAS JEONBUK '
                  '(BUAN WIDO-MYEON 11:30 01-64) · AVISO DE NEVADAS CHUNGNAM (SEOCHEON 16:10 01-74; ISLAS BORYEONG '

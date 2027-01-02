@@ -159,11 +159,14 @@
 
   <url>
     <loc>https://koreatravelbible.com/tools/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/"/>
   </url>
 
@@ -1069,12 +1072,39 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/cheat-sheet/"/>
   </url>
   <url>
+    <loc>https://koreatravelbible.com/ja/tools/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/"/>
+  </url>
+  <url>
+    <loc>https://koreatravelbible.com/tw/tools/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/"/>
+  </url>
+  <url>
     <loc>https://koreatravelbible.com/es/tools/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://koreatravelbible.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://koreatravelbible.com/ja/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://koreatravelbible.com/tw/tools/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://koreatravelbible.com/es/tools/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cn.koreatravelbible.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://koreatravelbible.com/tools/"/>
   </url>
   <url>

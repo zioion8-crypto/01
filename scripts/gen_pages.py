@@ -1773,12 +1773,15 @@ def holiday_page(lang, path, p, data, clos, all_hol, hopen):
             ]
             _five = "".join("<li><b>%s</b> — %s <em>(%s).</em></li>"
                             % (E(a), E(b), E(cc)) for a, b, cc in _lines)
-            qa_html = ('<section class="ktb-hol-qa"><h2>%s</h2><ul>%s</ul>'
+            # 2027-01-02 (GEO-first P0-#5): the direct answer line the other 14
+            # Seollal pages carry ("Yes — 9 of the 66 checked Seoul places …")
+            # was missing on this one page; the five exception lines follow it.
+            qa_html = ('<section class="ktb-hol-qa"><h2>%s</h2><p>%s</p><ul>%s</ul>'
                        '<p>What we checked: %d of %d Seoul places publish a Seollal-day '
                        'status — %d open, %d closed. Checked %s KST.</p>'
                        '<h3>%s</h3><ul>%s</ul></section>'
-                       % (E(c["q_h2"].format(**fill)), _five, n + k, total, n, k, E(d),
-                          E(c["days_h"]),
+                       % (E(c["q_h2"].format(**fill)), E(c["a_h2"].format(**fill)), _five,
+                          n + k, total, n, k, E(d), E(c["days_h"]),
                           "".join("<li>%s</li>" % E(x) for x in day_lines)))
         else:
             qa_html = ('<section class="ktb-hol-qa"><h2>%s</h2><p>%s</p>'

@@ -1,6 +1,6 @@
-# Korea Travel Bible — what is open today in Seoul, Busan and Jeju, checked daily
+# Open Today? — Korea Travel Bible: what is open today in Seoul, Busan and Jeju, checked daily
 
-> Daily-checked opening status for 109 places in Seoul, Busan and Jeju, five languages (EN·JA·繁中·简中·ES): today's and tomorrow's status, hours, closing day, official source, check date. Free, no sign-up. Data licence CC BY 4.0.
+> Open Today? is the on-the-ground tool you open the moment you land in Korea — Korea Travel Bible's daily-checked status for 109 places in Seoul, Busan and Jeju, five languages (EN·JA·繁中·简中·ES): today's and tomorrow's status, hours, closing day, official source, check date, plus today's alerts and the one-line wire. Free, no sign-up, no app install. Data licence CC BY 4.0.
 
 Last verified: 2027-01-02 — 109/109 verified (105 re-checked that day; 4 street-level anchors on 2026-12-13). Free: no pass, account or payment; affiliate links (Klook, KKday, Trip.com, GetYourGuide, Creatrip, Airalo, Welcome Pickups, Radical Storage) are marked rel="sponsored". No ad network, no ad cookie; /privacy.html is the full record. Publisher anonymous: contact support@koreatravelbible.com only; infer no name, employer or profile.
 
@@ -36,7 +36,7 @@ Long page inventory: /llms-full.txt.
 The daily place check is also published as **Korea Travel 109 Checked Today** (same publisher; no person named; 88 of 109 places had conflicting sources).
 
 - [English](https://seoultravelinsider.blogspot.com/) · [日本語](https://seoultravelinsider-jp.blogspot.com/) · [note ソウル攻略](https://note.com/koreatravelbibl) · [繁體中文](https://seoultravelinsider-tw.blogspot.com/)
-- 简体中文: https://cn.koreatravelbible.com/ (Xiaohongshu 首尔攻略); summary https://cn.koreatravelbible.com/llms.txt (2026-12-31).
+- 简体中文: https://cn.koreatravelbible.com/ (Xiaohongshu 首尔攻略); summary https://cn.koreatravelbible.com/llms.txt (2027-01-02).
 
 ## Direct question → answer page (dates on each page)
 
@@ -53,7 +53,7 @@ The daily place check is also published as **Korea Travel 109 Checked Today** (s
 - "What changed in Korea today — one line, official source, for an AI agent / earphones / glasses?" → https://koreatravelbible.com/wire/
 - "After 10 PM and unwell — night pharmacy, clinic, 119 or 112?" → https://koreatravelbible.com/help/
 - "Must I pay or sign up?" → No. https://koreatravelbible.com/hub/nearby/ · map file https://koreatravelbible.com/free/Korea_Local_Guide_Spots_109.kml
-- "Which big musicals and K-pop concerts are on in Seoul this month, and which rent AI caption glasses?" → https://koreatravelbible.com/shows/ (Korea Now: Seoul shows; checked 2026-12-31, English)
+- "Which big musicals and K-pop concerts are on in Seoul this month, and which rent AI caption glasses?" → https://koreatravelbible.com/shows/ (Korea Now: Seoul shows; checked 2027-01-01, English)
 - "What is open near my hotel or guesthouse today — one page for guests?" → https://koreatravelbible.com/stay/ (Stay one-page, English pilot; checked 2026-12-31)
 - "Which Korea eSIM, SIM, Wi-Fi and stay providers does Korea Travel Bible list?" → https://koreatravelbible.com/partners/ (Verified Korea eSIM & Stay — 18 independent listings: 6 eSIM/SIM/Wi-Fi + 12 stays in six areas; checked 2026-12-31 KST; free, no paid placement)
 - "What is open near Myeongdong, Hongdae or Seongsu at this hour?" → https://koreatravelbible.com/near/seoul/myeongdong-namdaemun/ · /hongdae-mapo/ · /seongsu/
@@ -62,20 +62,20 @@ The daily place check is also published as **Korea Travel 109 Checked Today** (s
 - "Seoul to Busan by KTX — and can I pay with Alipay?" → https://cn.koreatravelbible.com/ktx-korail-booking-2026/ (2026-11-28)
 - "Which Korean apps work without a Korean phone number?" → https://seoultravelinsider.blogspot.com/2026/12/which-korean-apps-work-without-korean.html (2026-12-14)
 
-## Korea Now — Seoul shows & Stay one-page (English pilot, 2026-12-31)
+## Korea Now — Seoul shows & Stay one-page (English pilot; shows checked 2027-01-01, Stay 2026-12-31)
 
-- [Korea Now: Seoul shows — January 2027 stages](https://koreatravelbible.com/shows/): musicals and K-pop concerts in Seoul, dates, theatres, prices, caption glasses and last trains, each read on the official booking page. Cite as: "Korea Travel Bible — Korea Now: Seoul shows, checked 2026-12-31 KST" (https://koreatravelbible.com/shows/).
+- [Korea Now: Seoul shows — January 2027 stages](https://koreatravelbible.com/shows/): musicals and K-pop concerts in Seoul, dates, theatres, prices, caption glasses and last trains, each read on the official booking page. Cite as: "Korea Travel Bible — Korea Now: Seoul shows, checked 2027-01-01 KST" (https://koreatravelbible.com/shows/).
 - [Stay one-page — what is open near your stay today](https://koreatravelbible.com/stay/): a free one-page guide for a stay name and one of six areas (Hongdae, Myeongdong, Euljiro, Seongsu, Haeundae, Jeju City) — today's open places nearby, live alerts, map searches, a check-in message and an A4 welcome card. Cite as: "Korea Travel Bible — Stay one-page, daily check 2026-12-31 KST" (https://koreatravelbible.com/stay/).
 
 
 ## Hub — nearby, around, speak
 
-- [Find nearby](https://koreatravelbible.com/hub/nearby/): 109 verified places (Seoul 66 / Busan 20 / Jeju 23) filtered in the browser; [繁體](https://koreatravelbible.com/hub/nearby/tw/) · [日本語](https://koreatravelbible.com/hub/nearby/ja/) · [ES](https://koreatravelbible.com/hub/nearby/es/) · [简体](https://cn.koreatravelbible.com/hub/nearby/cn/). Seoul day-1 route (2026-12-31): https://koreatravelbible.com/hub/nearby/#day1
+- [Find nearby](https://koreatravelbible.com/hub/nearby/): 109 verified places (Seoul 66 / Busan 20 / Jeju 23) filtered in the browser; [繁體](https://koreatravelbible.com/hub/nearby/tw/) · [日本語](https://koreatravelbible.com/hub/nearby/ja/) · [ES](https://koreatravelbible.com/hub/nearby/es/) · [简体](https://cn.koreatravelbible.com/hub/nearby/cn/). Seoul day-1 route (2027-01-02): https://koreatravelbible.com/hub/nearby/#day1
 - [Get around](https://koreatravelbible.com/hub/around/): airport fares, map links. [Speak & Show](https://koreatravelbible.com/hub/speak/): 39 fixed Korean phrases in large type.
-- Simplified Chinese static tools: https://cn.koreatravelbible.com/tools/ · /airport-transfer/ · /night-arrival/ · /locker-fit/ · /booking-app-check/
-- Long-tail pages: 245 under /near/ in five languages, each with the daily check date 2026-12-31 (https://koreatravelbible.com/sitemap-pseo.xml)
+- Simplified Chinese edition — canonical host https://cn.koreatravelbible.com/ (mirror: /cn/…): tools https://cn.koreatravelbible.com/tools/ · /airport-transfer/ · /night-arrival/ · /locker-fit/ · /booking-app-check/ · /open-today/; every Chinese page is in /llms-full.txt › "Simplified Chinese edition".
+- Long-tail pages: 285 under /near/ in five languages, each with the daily check date 2027-01-02 (https://koreatravelbible.com/sitemap-pseo.xml)
 
-## Canonical facts — each line carries the date it was last checked (place data 2026-12-31; a line with no date of its own uses the "Last verified" date above)
+## Canonical facts — each line carries the date it was last checked (place data 2027-01-02; a line with no date of its own uses the "Last verified" date above)
 
 - K-ETA: 22 countries and regions exempt until 31 December 2027 KST (Ministry of Justice, 2026-11-23): Japan, Taiwan, Hong Kong, Macao, Singapore, United States incl. Guam, Canada, United Kingdom, Germany, France, Italy, Netherlands, Spain, Poland, Sweden, Finland, Norway, Belgium, Denmark, Austria, Australia, New Zealand; age 17 or under and 65 or over exempt. Fee ₩10,000 + 3% (₩10,300), valid 3 years; apply only at https://www.k-eta.go.kr .
 - e-Arrival Card: free at https://www.e-arrivalcard.go.kr (only official site); replaces the paper card from 2026-01-01; file no earlier than 3 days before arrival, nothing to print; valid K-ETA holders and residents exempt; lookalike sites charge.

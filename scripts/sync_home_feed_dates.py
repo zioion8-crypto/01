@@ -115,6 +115,9 @@ DATE_RULES = [
     ('llms.txt', r'^(Last verified: )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
     ('llms.txt', r'(the place data behind this page is )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
     ('llms.txt', r'(each carries the daily check date, )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
+    # 2027-01-02: the long-tail line is worded "each with the daily check date YYYY-MM-DD"
+    # (no comma), so the rule above never matched and the date sat at 2026-12-31.
+    ('llms.txt', r'(each with the daily check date )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
     ('llms.txt', r'(public fields, verifiedDate )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
     ('llms.txt', r'(open in full with no pass? \()\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),
     ('llms.txt', r'(与关键数字，核对日 )\d{4}-\d{2}-\d{2}', r'\g<1>{d}'),

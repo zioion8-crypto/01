@@ -474,7 +474,7 @@ const CN_PAGES = [
   { path: '/open-today/', lastmod: '2026-12-22', live: 'spots', priority: '0.9', langs: ['en', 'ja', 'zh-Hant', 'zh-Hans', 'es'] },
   /* 2026-12-31 (지하 CN 색인 P0): the Simplified Chinese tools hub at /tools/ is now a
      static zh-CN page of its own (origin /cn/tools/, self-canonical on this host). */
-  { path: '/tools/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'es', 'zh-Hans'] },
+  { path: '/tools/', lastmod: '2026-12-31', priority: '0.85', langs: ['en', 'ja', 'zh-Hant', 'es', 'zh-Hans'] },
   /* 2026-12-21 (769): zh-Hans tool editions at /tools/<slug>/ on this host.
      2026-12-31 (트랙1 · P2-CN-TOOLS-EN-TITLE): all five are static zh-CN pages at
      origin /cn/tools/<slug>/ now (title·h1·og:title Chinese), so their lastmod moves. */
@@ -525,7 +525,7 @@ const LANG_PATH = {
     'zh-Hans': '/hub/shop/cn/',
     es: '/hub/shop/es/',
   },
-  '/tools/': { en: '/tools/', es: '/es/tools/', 'zh-Hans': '/tools/' },
+  '/tools/': { en: '/tools/', ja: '/ja/tools/', 'zh-Hant': '/tw/tools/', es: '/es/tools/', 'zh-Hans': '/tools/' },
   '/tools/map-bridge/': {
     en: '/tools/map-bridge/',
     ja: '/ja/tools/map-bridge/',
