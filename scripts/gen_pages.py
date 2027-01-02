@@ -348,7 +348,7 @@ DISTRICT = {
         "en": dict(
             gq="Mapo District",
             land="Hongdae, Mangwon Market, Haneul Park",
-            title=["{gq}, {c}: {n} places, hours & prices — free",
+            title=["{gq} (Hongdae), {c}: {n} places & prices — free",
                    "{gq}, {c}: {n} checked places, free"],
             desc=("{gq}, {c}: {land}. {n} places, each checked on {d} — "
                   "hours, prices, solo dining at {solo} of the {n}. All 109 free."),
@@ -405,7 +405,7 @@ DISTRICT = {
         "en": dict(
             gq="Yongsan District",
             land="N Seoul Tower, Leeum, the National Museum",
-            title=["{gq}, {c}: {n} places, hours & prices — free",
+            title=["{gq} (Itaewon), {c}: {n} places & prices",
                    "{gq}, {c}: {n} checked places, free"],
             desc=("{gq}, {c}: {land}. {n} places checked on {d} — hours, prices, "
                   "{rain} indoors when it rains. All 109 free."),
