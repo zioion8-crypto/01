@@ -71,34 +71,34 @@
   },
   "2027-01-01-kma-01-9-jeju-midmountain-heavy-snow": {
    "en": {
-    "hash": "sha256:e97c1896856a7f6090cb4e74e38af62315558a4063b21a515244a9b5cfccb627",
+    "hash": "sha256:70a25b23c266ebdf83da8d6afa138e61500ec62cbd6af10577d360919fd94465",
     "published": "2027-01-01T03:30:00+09:00",
-    "modified": "2027-01-02T06:57:06+09:00",
-    "rev": 13
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 14
    },
    "ja": {
-    "hash": "sha256:09ec6c6d50df9c6f0f3e786bb64a62e80dd6631e2b7e0ce10de04ce2a265066d",
+    "hash": "sha256:3ab543f46cd062b96bdc8c1fdcc91f3b651827655a7bd1e622942170fdaa3e65",
     "published": "2027-01-01T03:30:00+09:00",
-    "modified": "2027-01-02T06:55:50+09:00",
-    "rev": 12
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 13
    },
    "tw": {
-    "hash": "sha256:fcff17a6281a9eb0b73c2658f45339844cdf701774d364dd90203b565ae05fe8",
+    "hash": "sha256:6738cc461d60b2b3b8654c3ada1f927680370315733ba4c450fd2cde67a0e112",
     "published": "2027-01-01T03:30:00+09:00",
-    "modified": "2027-01-02T06:55:50+09:00",
-    "rev": 12
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 13
    },
    "cn": {
-    "hash": "sha256:5eef0efb2a64b0139ed9623cef4209982a4aa0df163b9e66bc94f0de8d36e80b",
+    "hash": "sha256:5fe90f64dc7b3630147065b558edd58991a3fdd5845c7d53ecd69048cc04a963",
     "published": "2027-01-01T03:30:00+09:00",
-    "modified": "2027-01-02T06:55:50+09:00",
-    "rev": 12
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 13
    },
    "es": {
-    "hash": "sha256:3ed1a6a7ac3ea4e686dcca78d47be90f134d5ccab12a9e5cc66742b2b7adc82c",
+    "hash": "sha256:c30c86d3683de8750305278f23de30db3f7ffd7b3d6bd95486c47e44abf10c1d",
     "published": "2027-01-01T03:30:00+09:00",
-    "modified": "2027-01-02T06:55:50+09:00",
-    "rev": 12
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 13
    }
   },
   "mappack-closures-2027-01-02": {
@@ -199,34 +199,34 @@
   },
   "2027-01-02-jeju-airport-0030": {
    "en": {
-    "hash": "sha256:d65edecf7970e4031c940969bb7871e2fac0eea9f9cac2797e3f96bc0d9e5ca4",
+    "hash": "sha256:0cdec084cd15ff048ee83179985e9bc62b8f640db2c4bcd1eac482d204a04c8b",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T06:55:50+09:00",
-    "rev": 2
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 3
    },
    "ja": {
-    "hash": "sha256:b01c11ba1e5201717a1158ac9e50fcbd8bb6fc5142753945c42568f3b086c84a",
+    "hash": "sha256:53d0b778103802042fd8f9d6ba1964d1c01b94080287aebe40d303d8fc7555fb",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T06:55:50+09:00",
-    "rev": 2
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 3
    },
    "tw": {
-    "hash": "sha256:5523510ce270a96fdb9eff53ecbdcbcd2820933c779398f1c588cf7c287ac51e",
+    "hash": "sha256:0f3b081926fc99584bbaa532553bb3bda8328687e332281f3cff2c62eae5dc43",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T06:55:50+09:00",
-    "rev": 2
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 3
    },
    "cn": {
-    "hash": "sha256:b01dae9363a5499bef3450acb8cb2bcb21755f8398dc7f1f89a84251ac718b0b",
+    "hash": "sha256:a27a55e231c0d4596a44dccc54dc5cc25dd9b0ac769eb8fb962385e6513b1533",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T06:55:50+09:00",
-    "rev": 2
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 3
    },
    "es": {
-    "hash": "sha256:49f1a0403a1f7d48c78bcf44559d5a9049668ef6846055da7f0c1c9ffb363cb3",
+    "hash": "sha256:9fde68ae24937074761cf06446fdf6ebc35efd6bedf6d5d55cfb30317a28b7d8",
     "published": "2027-01-02T00:30:00+09:00",
-    "modified": "2027-01-02T06:55:50+09:00",
-    "rev": 2
+    "modified": "2027-01-02T12:45:23+09:00",
+    "rev": 3
    }
   },
   "seoul-light-gwanghwamun": {

@@ -2679,160 +2679,164 @@ def _day_row(rows, name, col=0):
 
 DAY_COPY = {'en': {'for': '2027-01-02',
         'calm': False,
-        'title': 'Sat 2 Jan: no closures; Chungnam snow lifts; Jeju highlands',
-        'desc': 'Saturday 2 Jan: none of the 109 closes. Heavy-snow advisory Jeonbuk·Jeonnam·Gyeongnam·Jeju '
-                'highlands·Ulleungdo; Chungnam lifted; wind warning Ulleungdo.',
-        'h1': 'Seoul, {en_day}: nobody closes, and the snow advisories pull back from Chungnam and most of Jeju',
-        'badge': 'TODAY — NO REGULAR CLOSURE: 98 OPEN · 7 NOTICE · 4 UNCONFIRMED · HEAVY-SNOW ADVISORY JEONBUK (BUAN WIDO-MYEON 06:20 01-56; GOCHANG '
-                 '06:00 01-55; GIMJE·JEONGEUP·BUAN EXCEPT WIDO-MYEON 04:40 01-52; JANGSU·IMSIL 04:00 01-51; SUNCHANG '
-                 '23:10 01-41), JEONNAM·GWANGJU (GWANGJU WEST·EAST·DAMYANG·JANGSEONG·HWASUN·HAMPYEONG·YEONGGWANG EXCEPT '
-                 'NAKWOL-MYEON·NAJU SOUTH-EAST·NORTH-WEST·GOKSEONG NORTH·MUAN NORTH·SOUTH 06:00 01-55), GYEONGNAM '
-                 '(HAMYANG NORTH-WEST 05:50 01-54), ULLEUNGDO·DOKDO 03:00 01-49 · JEJU HIGHLANDS ONLY (MID-MOUNTAIN '
-                 'LIFTED 06:00 01-55) · STRONG-WIND WARNING ULLEUNGDO·DOKDO (LIFT 3 JAN NIGHT) · STRONG-WIND ADVISORY '
-                 'GANGWON·GYEONGBUK·JEJU·JEONNAM ISLANDS · COLD-WAVE ADVISORY SEOUL·INCHEON·GYEONGGI · JEJU AIRPORT 1 '
-                 'PRE-CANCELLED·2 CANCELLED·2 DELAYED',
+        'title': 'Sat 2 Jan: no closures; west-coast snow; Jeju flights hit',
+        'desc': 'Saturday 2 Jan: none of the 109 closes. Heavy-snow warning Buan Wido-myeon; advisory west coast·Jeju '
+                'highlands; Jeju Airport 9 cancelled, 10 delayed.',
+        'h1': 'Seoul, {en_day}: nobody closes, and the snow advisories move to the west coast as Jeju flights pile up',
+        'badge': 'TODAY — NO REGULAR CLOSURE: 98 OPEN · 7 NOTICE · 4 UNCONFIRMED · HEAVY-SNOW WARNING JEONBUK (BUAN '
+                 'WIDO-MYEON 11:30 01-64) · HEAVY-SNOW ADVISORY CHUNGNAM (TAEAN 11:30 01-64; BORYEONG ISLANDS 11:10 '
+                 '01-63), JEONBUK (GOCHANG·JEONGEUP·BUAN EXCEPT WIDO-MYEON·GUNSAN OKDO-MYEON EXCEPT EOCHEONGDO·GUNSAN '
+                 'EOCHEONGDO 10:10 01-62), JEONNAM·GWANGJU (HWASUN·HAMPYEONG·YEONGGWANG EXCEPT NAKWOL-MYEON·NAJU '
+                 'SOUTH-EAST·NORTH-WEST·MUAN NORTH·SOUTH; YEONGGWANG NAKWOL-MYEON 09:30 01-60), JEJU '
+                 'HIGHLANDS·ULLEUNGDO·DOKDO · NO STRONG-WIND WARNING (ULLEUNGDO·DOKDO DOWNGRADED 10:00 01-61) · '
+                 'STRONG-WIND ADVISORY GANGWON·GYEONGBUK·JEJU·JEONNAM ISLANDS (SINAN 11:50 01-65) · COLD-WAVE WARNING '
+                 'GANGWON (CHEORWON)·BONGHWA MOUNTAIN · COLD-WAVE ADVISORY SEOUL·INCHEON·GYEONGGI · DRY ADVISORY '
+                 'BUSAN·ULSAN 10:00 01-61 · JEJU AIRPORT 1 PRE-CANCELLED·9 CANCELLED·10 DELAYED (CODESHARE DUPLICATES '
+                 'EXCLUDED)',
         'sub': 'Checked {en_long}, {time} KST. Today is Saturday 2 January 2027, the first weekend of the year, and none '
                'of the checked 109 closes today on a regular day off: 98 are open, 7 open with a notice and the other '
-               "four are street-level anchors not yet confirmed (checked weekly). Today's daily check confirmed 105 "
-               'of the 109 — 98 open, 7 open with a notice. Saturday '
-               'hours: Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, Jongmyo general viewing '
-               '09:00–17:30 (last entry 16:30; Saturday is not a timed-tour day), the National Museum of Korea '
-               '09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, '
-               'Coex Aquarium 10:00–20:00 (last entry 19:00) and DDP 10:00–20:00. The N Seoul Tower observatory is '
-               'closed from 1 January to 31 March (the cable car runs 06:00–23:00). The Seoul Plaza ice rink runs '
-               '10:00–00:30 at ₩1,000 (to 9 February); Seoul Light Gwanghwamun 18:00–23:00 and the Gwanghwamun Market '
-               '17:30–22:30 (to 10 January); the Seoul Lantern Festival on Cheonggyecheon 18:00–23:00 (to 31 January); '
-               'the Seoul Winter Festival runs to 31 January. Tomorrow, Sunday 3 January, six places close for their '
-               'Sunday day off — Euljiro Golden Pork Belly Alley (#1), Namdaemun Market (#10), Yangdaejang (#39), '
-               'Daesong Galbi (#49), Jinju-jip (#53) and Kim Hee-seon Jeju Momguk (#102). The e-Arrival Card portal '
-               'stays offline to 25 January 2027 — write the paper arrival card on the plane; Seoul Metro lists a '
-               'protest at Seoul Station (Line 4) at 08:00 and at City Hall (Line 2) at 14:00 on Monday 4 January. '
-               'Weather: the KMA warning table at {time} KST (latest report 01-56, issued 06:20 today) shows a '
-               'strong-wind warning for Ulleungdo·Dokdo only (from 03:00, lift 3 January night 21:00–24:00). A '
-               'heavy-snow advisory covers Jeonbuk — Buan Wido-myeon from 06:20 (01-56), Gochang from 06:00 (01-55), '
-               'Gimje·Jeongeup·Buan except Wido-myeon from 04:40 (01-52), Jangsu·Imsil from 04:00 (01-51) and Sunchang '
-               'from 23:10 (01-41) — Jeonnam·Gwangju (Gwangju west·east, Damyang, Jangseong, Hwasun, Hampyeong, '
-               'Yeonggwang except Nakwol-myeon, Naju south-east·north-west, Gokseong north, Muan north·south from 06:00, '
-               '01-55), Gyeongnam (Hamyang north-west from 05:50, 01-54), Ulleungdo·Dokdo (from 03:00, 01-49) and the '
-               'Jeju highlands (from 17:00 on 31 December, 12-359). The Jeju City·Seogwipo mid-mountain advisory was '
-               'lifted at 06:00 (01-55) — issued at 03:30 on 1 January (01-9) — together with the Jeonbuk ones for '
-               'Wanju·Jinan·Muju·Iksan·Jeonju·Gunsan except Okdo-myeon (01-55). The Chungnam and Daejeon advisories were '
-               'lifted through the night: Chungnam (Nonsan·Geumsan·Buyeo·Seocheon·Boryeong except islands·Boryeong '
-               'islands) at 05:10 (01-53), Chungnam (Gongju·Cheongyang·Gyeryong·Hongseong east) and Daejeon at 03:40 '
-               '(01-50) together with the heavy-snow warning for Chungnam (Taean·Hongseong west) raised at 01:20 '
-               '(01-44), and Chungnam (Dangjin·Seosan) at 02:30 (01-46). 01-45 (02:20), 01-47 (02:40) and 01-48 (02:50) '
-               'issued Daejeon, Chungnam (Geumsan) and Jeonbuk (Wanju·Jinan·Muju·Iksan); 01-49 (03:00) lifted the '
-               'strong-wind advisory for Ulsan, raised Ulleungdo·Dokdo to a strong-wind warning (lift 3 January night '
-               '21:00–24:00) with a heavy-snow advisory, lifted the wind-wave advisory for the Busan sea (from 04:00) '
-               'and changed the East Sea inner far-sea advisory; 01-51 (04:00) issued Jeonbuk (Jangsu·Imsil·Jeonju), '
-               '01-52 (04:40) Jeonbuk (Gimje·Jeongeup·Buan except Wido-myeon) and 01-54 (05:50) Gyeongnam (Hamyang '
-               'north-west). The Jeonbuk strong-wind advisory lifted at 03:00 as scheduled (01-42). A strong-wind '
-               'advisory remains for Gangwon (Sokcho·Goseong·Yangyang plains and mountains, '
-               'Pyeongchang·Jeongseon·Hongcheon·Inje·Gangneung mountains, Gangneung plains from 19:30 on 1 January; '
-               'Donghae·Samcheok plains and mountains from 06:00; lift 2 January afternoon 15:00–18:00), Gyeongbuk '
-               '(Yeongdeok·Pohang·Yeongyang·Bonghwa mountains, Uljin plains·mountains, Gyeongju mid-north·east·south '
-               'from 01:00 and Gyeongju west from 02:40 on 1 January; lift 2 January afternoon), Jeju City west·east and '
-               'Seogwipo west (from 16:00 on 1 January) and Jeju City north·Jeju City mid-mountain (from 13:00 on 1 '
-               'January) (lift 2 January night 21:00–24:00) and Jeonnam·Gwangju (Geomundo·Chodo, Wando Yeoseodo, '
-               'Heuksando·Hongdo from 13:00 on 1 January; lift 3 January dawn 03:00–06:00). A cold-wave warning covers '
-               'the Gangwon mountains (Samcheok·Goseong·Hongcheon·Yanggu) and Bonghwa mountain (Gyeongbuk); a cold-wave '
-               'advisory covers Seoul, Incheon (except Ongjin), Gyeonggi, parts of Gangwon (Yangyang mountain added '
-               '10:00 on 1 January, 01-23), Chungnam (Cheonan·Gyeryong), Chungbuk, Gyeongbuk and Sejong north (12-355; '
-               'lifted on 1 January for Busan·Daegu·the West Sea five islands·seven Jeju districts and parts of '
-               'Gyeongnam·Gyeongbuk·Jeonbuk); a dry advisory covers the Gangwon east coast and Gyeongbuk '
-               '(Yeongdeok·Pohang·Uljin mountains, Uljin plains). The 04:00 snow preliminary (01-6) for 06:00–12:00 '
-               'named Jeonbuk (Gochang·Jeongeup·Buan except Wido-myeon) and Jeonnam·Gwangju '
-               '(Jangseong·Hampyeong·Yeonggwang except Nakwol-myeon·Muan north·south) — all under the advisory by 06:00 '
-               '— while Chungbuk (Okcheon·Yeongdong) was dropped. Seoul is mostly clear, −9 °C at {time} (feels −9 °C), '
-               'north-west wind 5 km/h, humidity 65%; today brings partly cloudy skies, high −3 °C and low −10 °C, 0% '
-               'precipitation; Sunday flurries at −2/−11 °C (33%), Monday snow 0/−6 °C (53%). Airports at 06:00 KST: '
-               'Jeju light rain-snow showers, 5 °C, wind 310° 18 kt gust 30 kt (varying 280°–350°), wind shear runways '
-               '13·31 (METAR RKPC 012100Z; AMO sleet, 5.2 °C, feels 0.5 °C, north-west 18 kt, ceiling 2,000 ft) — AMO '
+               "four are street-level anchors not yet confirmed (checked weekly). Today's daily check confirmed 105 of "
+               'the 109 — 98 open, 7 open with a notice. Saturday hours: Gyeongbokgung 09:00–17:00 (last entry 16:00), '
+               'Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30; Saturday is not a '
+               'timed-tour day), the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul '
+               '10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (last entry 19:00) and '
+               'DDP 10:00–20:00. The N Seoul Tower observatory is closed from 1 January to 31 March (the cable car runs '
+               '06:00–23:00). The Seoul Plaza ice rink runs 10:00–00:30 at ₩1,000 (to 9 February); Seoul Light '
+               'Gwanghwamun 18:00–23:00 and the Gwanghwamun Market 17:30–22:30 (to 10 January); the Seoul Lantern '
+               'Festival on Cheonggyecheon 18:00–23:00 (to 31 January); the Seoul Winter Festival runs to 31 January. '
+               'Tomorrow, Sunday 3 January, six places close for their Sunday day off — Euljiro Golden Pork Belly Alley '
+               '(#1), Namdaemun Market (#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) and Kim Hee-seon '
+               'Jeju Momguk (#102). The e-Arrival Card portal stays offline to 25 January 2027 — write the paper arrival '
+               'card on the plane; Seoul Metro lists a protest at Seoul Station (Line 4) at 08:00 and at City Hall (Line '
+               '2) at 14:00 on Monday 4 January. Weather: the KMA warning table at {time} KST (latest report 01-65, '
+               'issued 11:50 today) has no strong-wind warning in effect — Ulleungdo·Dokdo was lowered from a warning to '
+               'an advisory at 10:00 (01-61). A strong-wind advisory covers Gangwon '
+               '(Donghae·Samcheok·Sokcho·Goseong·Yangyang plains and mountains, Pyeongchang mountain, Gangneung plains '
+               'and mountain, Jeongseon mountain, Hongcheon mountain, Inje mountain; lift 2 January late afternoon '
+               '15:00–18:00), Gyeongbuk (Yeongdeok·Pohang·Yeongyang mountain·Bonghwa mountain·Uljin plains and '
+               'mountain·Gyeongju mid-north·east·south·west; lift 2 January late afternoon), Jeju City '
+               'west·north·east·mid-mountain and Seogwipo west (lift 2 January night 21:00–24:00), Jeonnam·Gwangju '
+               '(Sinan except Heuksan-myeon from 11:50, 01-65; Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo; lift 3 '
+               'January dawn 03:00–06:00) and Ulleungdo·Dokdo (lift 3 January night 21:00–24:00). A heavy-snow warning '
+               'covers Jeonbuk (Buan Wido-myeon, raised at 11:30, 01-64). A heavy-snow advisory covers Chungnam (Taean '
+               'from 11:30, 01-64; Boryeong islands from 11:10, 01-63), Jeonbuk (Gochang; Jeongeup·Buan except '
+               'Wido-myeon; Gunsan Okdo-myeon except Eocheongdo from 08:30, 01-58; Gunsan Eocheongdo from 10:10, 01-62), '
+               'Jeonnam·Gwangju (Hwasun, Hampyeong, Yeonggwang except Nakwol-myeon, Naju south-east·north-west, Muan '
+               'north·south from 06:00, 01-55; Yeonggwang Nakwol-myeon from 09:30, 01-60), Ulleungdo·Dokdo (from 03:00, '
+               '01-49) and the Jeju highlands (from 17:00 on 31 December, 12-359). Lifted since 06:20: Jeonbuk '
+               '(Gimje·Jangsu) at 07:00 (01-57); Jeonbuk (Imsil·Sunchang) and Gyeongnam (Hamyang north-west) at 08:30 '
+               '(01-58); the Seohaedo (Baengnyeongdo·Daecheongdo) advisory, issued at 08:50 (01-59), at 10:00 (01-61); '
+               'Gwangju west·east, Damyang, Jangseong and Gokseong north at 09:30 (01-60). A cold-wave warning covers '
+               'Gangwon (Cheorwon, changed at 10:00 to take effect at 21:00 today, 01-61; Samcheok mountain, Goseong '
+               'mountain, Hongcheon mountain, Yanggu mountain) and Bonghwa mountain (Gyeongbuk); a cold-wave advisory '
+               'covers Seoul, Incheon (except Ongjin), Gyeonggi, parts of Gangwon '
+               '(Taebaek·Yeongwol·Hoengseong·Wonju·Hwacheon·Chuncheon, Donghae·Sokcho·Yangyang mountains, Pyeongchang '
+               'plain·mountain, Gangneung mountain, Jeongseon plain·mountain, Hongcheon·Yanggu·Inje plains, Inje '
+               'mountain), Chungnam (Cheonan·Gyeryong; Gongju·Cheongyang·Hongseong east·west from 21:00 today, 01-61), '
+               'Chungbuk, Gyeongbuk (Sangju·Mungyeong·Yecheon·Yeongju·Uiseong·Cheongsong·Andong north·east-south·west, '
+               'Yeongyang plain·mountain, Bonghwa plain, Uljin mountain) and Sejong north. A dry advisory covers the '
+               'Gangwon east coast, Gyeongbuk (Yeongdeok·Pohang·Uljin) and, from 10:00 (01-61), Busan and Ulsan. No '
+               'preliminary advisory is in effect. Seoul is partly cloudy, −5 °C at {time} (feels −9 °C), north-west '
+               'wind 15 km/h, humidity 52%; today mostly clear, high −3 °C and low −10 °C, 0% precipitation; Sunday '
+               'partly cloudy at −2/−11 °C (35%), Monday flurries −1/−7 °C (56%). Airports at 12:00 KST: Jeju mostly '
+               'cloudy, 6 °C, wind 310° 18 kt gust 33 kt (varying 260°–350°), wind shear all runways (METAR RKPC '
+               '020300Z; AMO 12:00: mostly cloudy, 6.0 °C, feels 1.1 °C, north-west 18 kt, ceiling 2,000 ft) — AMO '
                'airport advisories in effect at Jeju (3) to 20:00 on 2 January: wind shear (takeoff·landing direction) '
-               'and strong wind. The Korea Airports Corporation board for 2 January (read 06:37 KST) lists 1 flight '
-               'pre-cancelled (Air Busan BX8686 to Gimhae, 08:50 departure), 2 cancelled (Jin Air LJ7824 07:55 to Gunsan '
-               '— also sold as Korean Air KE5256 — and Jin Air LJ7825 10:40 from Gunsan) and 2 delayed (Aero K RF614 '
-               '20:35 to Cheongju; Jin Air LJ942 06:05 from Taipei). Incheon: 360° 4 kt, CAVOK, −7 °C (AMO clear at '
-               '06:30, −7.5 °C, north 4 kt, no advisory); Gimhae: 260° 5 kt, 9,999 m, SCT 5,000 ft, −2 °C (AMO partly '
-               'cloudy at 06:00, −2.0 °C, west 5 kt, no advisory).',
+               'and strong wind. The Korea Airports Corporation board for 2 January (read 12:25 KST; codeshare '
+               'duplicates excluded) lists 1 flight pre-cancelled (Air Busan BX8686 to Gimhae, 08:50 departure), 9 '
+               "cancelled (departures: Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00 and T'way "
+               "TW902 10:35 to Gwangju; arrivals: T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00 and "
+               "Korean Air KE1605 11:30 from Gwangju, Jin Air LJ7825 10:40 from Gunsan) and 10 delayed (T'way TW710 "
+               '11:50, TW714 12:35 and Eastar Jet ZE274 13:15 to Gimpo; Korean Air KE1075 12:25, Eastar Jet ZE273 12:35 '
+               'and Jeju Air 7C117 13:10 from Gimpo, Korean Air KE1607 12:55 from Gwangju, Korean Air KE1567 12:55 from '
+               "Daegu and Jin Air LJ6327 15:10 from Gimpo; T'way TW687 12:05 to Taipei). Counting every board row "
+               "including codeshare duplicates, 15 flights are cancelled (1 pre-cancelled) and 20 delayed. Gimhae's "
+               'board (read 12:26 KST) lists 5 flights pre-cancelled (Air Busan BX8056 14:50 and BX8064 18:20 to Gimpo, '
+               'BX8686 10:00 from Jeju, BX8053 17:45 and BX8059 21:15 from Gimpo) and 6 delayed (Jin Air LJ721 13:30 to '
+               'Narita and LJ585 14:00 to Chiang Mai; VietJet VJ956 13:30 from Hanoi; Jin Air LJ504 11:55 from Fukuoka; '
+               'Korean Air KE1409 20:45 from Incheon; Air Busan BX8970 21:05 from Jeju). Incheon: 320° 14 kt, 9,999 m, '
+               'FEW 4,500 ft, −4 °C, QNH 1025 hPa (METAR RKSI 020300Z; AMO 12:30: few clouds, −3.4 °C, feels −10.5 °C, '
+               'north-west 14 kt, no advisory); its departure board at airport.kr (read 12:28 KST) showed delays in the '
+               '12:00–12:59 hour — AK621 07:35 to Kuala Lumpur, ZE631 11:25 and TW281 11:50 to Okinawa, KE927 12:15 to '
+               'Milan, ZE647 12:40 to Fukuoka — and no cancellation in that hour (no full-day count is quoted).',
         'status_b': 'Today, Saturday 2 January: none of the checked 109 closes on a regular day off — 98 open, 7 open '
-                    'with a notice, 4 unconfirmed (checked weekly). The daily check on 2 January confirmed 105/109 '
-                    '(98 open, 7 open with a notice). Saturday hours: Gyeongbokgung 09:00–17:00 '
-                    '(last entry 16:00), Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), '
-                    'the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00, Leeum '
-                    '10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00, DDP 10:00–20:00. The N Seoul Tower '
-                    'observatory is closed 1 January–31 March (cable car 06:00–23:00). Seoul Plaza ice rink 10:00–00:30 '
-                    '(₩1,000, to 9 February); Seoul Light Gwanghwamun 18:00–23:00 and Gwanghwamun Market 17:30–22:30 (to '
-                    '10 January); Cheonggyecheon lanterns 18:00–23:00 (to 31 January). Weather: a strong-wind warning '
-                    'covers Ulleungdo·Dokdo only (from 03:00, lift 3 January night); a heavy-snow advisory covers '
-                    'Jeonbuk (Buan Wido-myeon from 06:20 by 01-56; Gochang from 06:00; Gimje·Jeongeup·Buan except '
-                    'Wido-myeon 04:40; Jangsu·Imsil 04:00; Sunchang 23:10), Jeonnam·Gwangju (Gwangju '
-                    'west·east·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang except Nakwol-myeon·Naju '
-                    'south-east·north-west·Gokseong north·Muan north·south 06:00), Gyeongnam (Hamyang north-west 05:50), '
-                    'Ulleungdo·Dokdo and the Jeju highlands only (Jeju City·Seogwipo mid-mountain lifted 06:00 by 01-55; '
-                    'Chungnam·Daejeon·Incheon Ongjin·Jeonbuk Gunsan lifted); a strong-wind advisory remains for '
-                    'Gangwon·Gyeongbuk·Jeju·the southern Jeonnam coast and islands; a cold-wave advisory covers '
-                    'Seoul·Incheon (except Ongjin)·Gyeonggi and parts of Gangwon·Chungnam '
-                    '(Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong north. Jeju Airport 06:00: light rain-snow showers, 5 '
-                    '°C, wind 310° 18 kt gust 30 kt, wind shear runways 13·31; AMO advisories (3) to 20:00 on 2 January; '
-                    'the board for 2 January (06:37 KST) lists 1 flight pre-cancelled (BX8686 to Gimhae 08:50), 2 '
-                    'cancelled (LJ7824 07:55 to Gunsan, LJ7825 10:40 from Gunsan) and 2 delayed; Incheon and Gimhae have '
-                    'no advisory.',
+                    'with a notice, 4 unconfirmed (checked weekly). The daily check on 2 January confirmed 105/109 (98 '
+                    'open, 7 open with a notice). Saturday hours: Gyeongbokgung 09:00–17:00 (last entry 16:00), '
+                    'Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), the National Museum '
+                    'of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00, Leeum 10:00–18:00, Seoul Sky '
+                    '10:30–23:00, Coex Aquarium 10:00–20:00, DDP 10:00–20:00. The N Seoul Tower observatory is closed 1 '
+                    'January–31 March (cable car 06:00–23:00). Seoul Plaza ice rink 10:00–00:30 (₩1,000, to 9 February); '
+                    'Seoul Light Gwanghwamun 18:00–23:00 and Gwanghwamun Market 17:30–22:30 (to 10 January); '
+                    'Cheonggyecheon lanterns 18:00–23:00 (to 31 January). Weather: no strong-wind warning is in effect — '
+                    'Ulleungdo·Dokdo was lowered to an advisory at 10:00 (01-61). A strong-wind advisory covers '
+                    'Gangwon·Gyeongbuk·Jeju·the southern Jeonnam coast and islands (Sinan except Heuksan-myeon from '
+                    '11:50, 01-65) and Ulleungdo·Dokdo; a heavy-snow warning covers Jeonbuk (Buan Wido-myeon, 11:30, '
+                    '01-64); a heavy-snow advisory covers Chungnam (Taean 11:30, Boryeong islands 11:10), Jeonbuk '
+                    '(Gochang, Jeongeup, Buan except Wido-myeon, Gunsan Okdo-myeon except Eocheongdo, Gunsan '
+                    'Eocheongdo), Jeonnam·Gwangju (Hwasun, Hampyeong, Yeonggwang except Nakwol-myeon, Yeonggwang '
+                    'Nakwol-myeon, Naju south-east·north-west, Muan north·south), Ulleungdo·Dokdo and the Jeju '
+                    'highlands; a cold-wave warning covers Gangwon (Cheorwon from 21:00 today, '
+                    'Samcheok·Goseong·Hongcheon·Yanggu mountains) and Bonghwa mountain; a cold-wave advisory covers '
+                    'Seoul·Incheon (except Ongjin)·Gyeonggi and parts of Gangwon·Chungnam (Cheonan·Gyeryong; '
+                    'Gongju·Cheongyang·Hongseong from 21:00)·Chungbuk·Gyeongbuk·Sejong north; a dry advisory covers '
+                    'Busan·Ulsan (from 10:00, 01-61), the Gangwon east coast and Gyeongbuk. Jeju Airport 12:00: mostly '
+                    'cloudy, 6 °C, wind 310° 18 kt gust 33 kt, wind shear all runways; AMO advisories (3) to 20:00 on 2 '
+                    'January; the board for 2 January (12:25 KST, codeshare duplicates excluded) lists 1 flight '
+                    'pre-cancelled (BX8686 to Gimhae 08:50), 9 cancelled and 10 delayed (15 cancelled and 20 delayed '
+                    'counting every row); Gimhae 5 pre-cancelled·6 delayed; Incheon and Gimhae have no advisory.',
         'status_rows': [['Today, Sat 2 Jan',
-                         'No regular closure: 98 open, 7 notice, 4 unconfirmed (105/109 checked 2 Jan). Saturday '
-                         'hours: National Museum 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing '
-                         '09:00–17:30, Gyeongbokgung 09:00–17:00. N Seoul Tower observatory closed 1 Jan–31 Mar. '
-                         'Heavy-snow advisory Jeonbuk·Jeonnam·Gyeongnam·Jeju highlands·Ulleungdo; strong-wind warning '
-                         'Ulleungdo·Dokdo; Chungnam·Jeju mid-mountain lifted.'],
+                         'No regular closure: 98 open, 7 notice, 4 unconfirmed (105/109 checked 2 Jan). Saturday hours: '
+                         'National Museum 09:30–21:00, MMCA Seoul 10:00–21:00, Jongmyo general viewing 09:00–17:30, '
+                         'Gyeongbokgung 09:00–17:00. N Seoul Tower observatory closed 1 Jan–31 Mar. Heavy-snow warning '
+                         'Buan Wido-myeon; advisory west coast·Jeju highlands·Ulleungdo; strong-wind advisory '
+                         'Gangwon·Gyeongbuk·Jeju.'],
                         ['Tomorrow, Sun 3 Jan',
-                         'Six Sunday closers shut (#1·10·39·49·53·102); Tongin Market open 11:00–16:00; flurries −2/−11 '
-                         '°C (33%). Jeju strong-wind advisories lift 2 Jan night 21:00–24:00; Gangwon·Gyeongbuk lift 2 '
-                         'Jan afternoon.'],
+                         'Six Sunday closers shut (#1·10·39·49·53·102); Tongin Market open 11:00–16:00; partly cloudy '
+                         '−2/−11 °C (35%). Jeju strong-wind advisories lift 2 Jan night 21:00–24:00; Gangwon·Gyeongbuk '
+                         'lift 2 Jan afternoon.'],
                         ['Seoul today',
-                         'Mostly clear, −9 °C at {time} (feels −9 °C), north-west wind 5 km/h, humidity 65%; today '
-                         'partly cloudy, high −3 °C and low −10 °C, 0% precipitation; sunrise 07:47, sunset 17:24'],
+                         'Partly cloudy, −5 °C at {time} (feels −9 °C), north-west wind 15 km/h, humidity 52%; today '
+                         'mostly clear, high −3 °C and low −10 °C, 0% precipitation; sunrise 07:47, sunset 17:24'],
                         ['Mon 4 – Thu 7 Jan',
                          'Mon 4: #35·41·61·78 + Tongin lunchbox cafe (Seoul Metro protest 08:00 Seoul Station, 14:00 '
                          'City Hall). Tue 5: #14·22·67. Wed 6: #96·101. Thu 7: no closures.']],
         'go_h': "Today's hours, and the week ahead",
-        'go_lead': 'Saturday 2 January: nobody closes on a regular day off — 98 open, 7 notice, 4 unconfirmed; Chungnam and the Jeju mid-mountain are lifted, '
-                   'and the only strong-wind warning is Ulleungdo·Dokdo.',
+        'go_lead': 'Saturday 2 January: nobody closes on a regular day off — 98 open, 7 notice, 4 unconfirmed; a '
+                   'heavy-snow warning covers Buan Wido-myeon, the strong-wind warning for Ulleungdo·Dokdo is lowered to '
+                   'an advisory, and Jeju Airport has 9 cancelled and 10 delayed.',
         'go': [['Today, Saturday 2 January',
-                'No regular closure: 98 open, 7 open with a notice, 4 unconfirmed. The daily check on 2 January confirmed '
-                '105 of the 109; the four street-level anchors are checked weekly. Saturday hours: Gyeongbokgung 09:00–17:00 (last entry 16:00), '
-                'Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30 — Saturday is not a '
-                'timed-tour day), the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul '
-                '10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (last entry 19:00), '
-                'DDP 10:00–20:00. The N Seoul Tower observatory is closed 1 January–31 March (cable car 06:00–23:00). '
-                'Taejongdae’s free shuttle runs 09:30–17:30 (Wednesday–Sunday); Jagalchi Market is open (next closure '
-                'Tuesday 5 January).'],
+                'No regular closure: 98 open, 7 open with a notice, 4 unconfirmed. The daily check on 2 January '
+                'confirmed 105 of the 109; the four street-level anchors are checked weekly. Saturday hours: '
+                'Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, Jongmyo general viewing '
+                '09:00–17:30 (last entry 16:30 — Saturday is not a timed-tour day), the National Museum of Korea '
+                '09:30–21:00 (Saturday night opening), MMCA Seoul 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, '
+                'Coex Aquarium 10:00–20:00 (last entry 19:00), DDP 10:00–20:00. The N Seoul Tower observatory is closed '
+                '1 January–31 March (cable car 06:00–23:00). Taejongdae’s free shuttle runs 09:30–17:30 '
+                '(Wednesday–Sunday); Jagalchi Market is open (next closure Tuesday 5 January).'],
                ['Capital area and Korea: what the warning table says now',
-                'At {time} KST the KMA warning table (latest report 01-56, issued 06:20) shows a strong-wind warning for '
-                'Ulleungdo·Dokdo only (from 03:00, lift 3 January night 21:00–24:00). Heavy-snow advisory: Jeonbuk (Buan '
-                'Wido-myeon from 06:20 by 01-56; Gochang from 06:00 by 01-55; Gimje·Jeongeup·Buan except Wido-myeon from '
-                '04:40 by 01-52; Jangsu·Imsil from 04:00 by 01-51; Sunchang from 23:10 by 01-41), Jeonnam·Gwangju '
-                '(Gwangju west·east·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang except Nakwol-myeon·Naju '
-                'south-east·north-west·Gokseong north·Muan north·south from 06:00 by 01-55), Gyeongnam (Hamyang '
-                'north-west from 05:50 by 01-54), Ulleungdo·Dokdo (from 03:00 by 01-49) and the Jeju highlands (from '
-                '17:00 on 31 December, 12-359). Lifted: the Jeju City·Seogwipo mid-mountain advisory and the Jeonbuk '
-                'ones for Wanju·Jinan·Muju·Iksan·Jeonju·Gunsan except Okdo-myeon at 06:00 (01-55); Chungnam '
-                '(Nonsan·Geumsan·Buyeo·Seocheon·Boryeong except islands·Boryeong islands) at 05:10 (01-53); Chungnam '
-                '(Gongju·Cheongyang·Gyeryong·Hongseong east) and Daejeon at 03:40 (01-50), with the heavy-snow warning '
-                'for Chungnam (Taean·Hongseong west) raised at 01:20 (01-44); Chungnam (Dangjin·Seosan) at 02:30 '
-                '(01-46); the Ulsan strong-wind advisory at 03:00 (01-49). Strong-wind advisory: Gangwon '
-                '(Sokcho·Goseong·Yangyang plains and mountains, Pyeongchang·Jeongseon·Hongcheon·Inje·Gangneung '
-                'mountains, Gangneung plains from 19:30 on 1 January; Donghae·Samcheok from 06:00; lift 2 January '
-                'afternoon 15:00–18:00), Gyeongbuk (Yeongdeok·Pohang·Yeongyang·Bonghwa mountains, Uljin '
-                'plains·mountains, Gyeongju mid-north·east·south from 01:00 and Gyeongju west from 02:40; lift 2 January '
-                'afternoon), Jeju City west·east and Seogwipo west (16:00) and Jeju City north·Jeju City mid-mountain '
-                '(13:00) (lift 2 January night 21:00–24:00) and Jeonnam·Gwangju (Geomundo·Chodo, Wando Yeoseodo, '
-                'Heuksando·Hongdo from 13:00; lift 3 January dawn 03:00–06:00). Cold-wave warning: Gangwon '
-                'mountains·Bonghwa mountain; cold-wave advisory: Seoul·Incheon (except Ongjin)·Gyeonggi·parts of '
-                'Gangwon·Chungnam (Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong north (12-355). Dry advisory: Gangwon '
-                'east coast·Gyeongbuk (Yeongdeok·Pohang·Uljin mountains, Uljin plains). The 04:00 snow preliminary '
-                '(01-6) for 06:00–12:00 named Jeonbuk (Gochang·Jeongeup·Buan except Wido-myeon) and Jeonnam·Gwangju '
-                '(Jangseong·Hampyeong·Yeonggwang except Nakwol-myeon·Muan north·south), all under the advisory by '
-                '06:00.'],
+                'At {time} KST the KMA warning table (latest report 01-65, issued 11:50) has no strong-wind warning in '
+                'effect. Strong-wind advisory: Gangwon (Donghae·Samcheok·Sokcho·Goseong·Yangyang plains and mountains, '
+                'Pyeongchang·Gangneung·Jeongseon·Hongcheon·Inje mountains, Gangneung plains; lift 2 January late '
+                'afternoon 15:00–18:00), Gyeongbuk (Yeongdeok·Pohang·Yeongyang mountain·Bonghwa mountain·Uljin plains '
+                'and mountain·Gyeongju mid-north·east·south·west; lift 2 January late afternoon), Jeju City '
+                'west·north·east·mid-mountain and Seogwipo west (lift 2 January night 21:00–24:00), Jeonnam·Gwangju '
+                '(Sinan except Heuksan-myeon from 11:50 by 01-65; Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo; lift '
+                '3 January dawn) and Ulleungdo·Dokdo (lowered from a warning at 10:00 by 01-61; lift 3 January night). '
+                'Heavy-snow warning: Jeonbuk (Buan Wido-myeon, raised at 11:30 by 01-64). Heavy-snow advisory: Chungnam '
+                '(Taean from 11:30 by 01-64; Boryeong islands from 11:10 by 01-63), Jeonbuk (Gochang, Jeongeup, Buan '
+                'except Wido-myeon, Gunsan Okdo-myeon except Eocheongdo from 08:30 by 01-58, Gunsan Eocheongdo from '
+                '10:10 by 01-62), Jeonnam·Gwangju (Hwasun, Hampyeong, Yeonggwang except Nakwol-myeon, Naju '
+                'south-east·north-west, Muan north·south from 06:00 by 01-55; Yeonggwang Nakwol-myeon from 09:30 by '
+                '01-60), Ulleungdo·Dokdo (from 03:00 by 01-49) and the Jeju highlands (from 17:00 on 31 December, '
+                '12-359). Lifted today: Jeonbuk (Gimje·Jangsu) 07:00 (01-57); Jeonbuk (Imsil·Sunchang) and Gyeongnam '
+                '(Hamyang north-west) 08:30 (01-58); Seohaedo (Baengnyeongdo·Daecheongdo), issued 08:50 (01-59), lifted '
+                '10:00 (01-61); Gwangju west·east, Damyang, Jangseong and Gokseong north 09:30 (01-60). Cold-wave '
+                'warning: Gangwon (Cheorwon from 21:00 today by 01-61; Samcheok·Goseong·Hongcheon·Yanggu mountains) and '
+                'Bonghwa mountain; cold-wave advisory: Seoul, Incheon (except Ongjin), Gyeonggi, parts of Gangwon, '
+                'Chungnam (Cheonan·Gyeryong; Gongju·Cheongyang·Hongseong east·west from 21:00 today by 01-61), Chungbuk, '
+                'Gyeongbuk, Sejong north. Dry advisory: Gangwon east coast, Gyeongbuk, Busan and Ulsan (from 10:00 by '
+                '01-61). No preliminary advisory. Seoul: partly cloudy, −5 °C at {time} (feels −9 °C), north-west 15 '
+                'km/h, humidity 52%; today mostly clear −3/−10 °C, 0%; Sunday partly cloudy −2/−11 °C (35%).'],
                ['The week ahead',
                 'Sunday 3 January: six Sunday closers shut — Euljiro Golden Pork Belly Alley (#1), Namdaemun Market '
                 '(#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) and Kim Hee-seon Jeju Momguk (#102); '
@@ -2841,20 +2845,30 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 '08:00 and City Hall (Line 2) 14:00. Tuesday 5 January: Gyeongbokgung, Jongmyo and Jagalchi Market '
                 'close. Wednesday 6 January: Manjanggul and Jamae Guksu close. Thursday 7 January: no closures.'],
                ['Jeju Airport and the airports today',
-                'Jeju at 06:00 KST: light rain-snow showers, 5 °C, wind 310° 18 kt gust 30 kt (varying 280°–350°), '
-                'visibility 9,999 m, FEW 2,000 ft·BKN 3,500 ft, QNH 1024 hPa, wind shear runways 13·31 (METAR RKPC '
-                '012100Z; NOSIG). AMO 06:00 observation: sleet, 5.2 °C (feels 0.5 °C), north-west 18 kt, visibility 10 '
-                'km or more, ceiling 2,000 ft. AMO airport advisories in effect at Jeju (re-read {time} KST): 3 — wind '
-                'shear (takeoff direction) and wind shear (landing direction) 22:02 on 31 December – 20:00 on 2 January; '
+                'Jeju at 12:00 KST: mostly cloudy, 6 °C, wind 310° 18 kt gust 33 kt (varying 260°–350°), visibility '
+                '9,999 m, FEW 2,000 ft·BKN 4,000 ft, QNH 1025 hPa, wind shear all runways (METAR RKPC 020300Z; NOSIG). '
+                'AMO 12:00 observation: mostly cloudy, 6.0 °C (feels 1.1 °C), north-west 18 kt, visibility 10 km or '
+                'more, ceiling 2,000 ft. AMO airport advisories in effect at Jeju (re-read {time} KST): 3 — wind shear '
+                '(takeoff direction) and wind shear (landing direction) 22:02 on 31 December – 20:00 on 2 January; '
                 'strong wind 21:00 on 31 December – 20:00 on 2 January. Flights for 2 January (Korea Airports '
-                'Corporation board, read 06:37 KST): 1 flight pre-cancelled (Air Busan BX8686, departure 08:50 to '
-                'Gimhae), 2 cancelled (Jin Air LJ7824 07:55 to Gunsan — also sold as Korean Air KE5256 — and Jin Air '
-                'LJ7825 10:40 from Gunsan) and 2 delayed (Aero K RF614 20:35 to Cheongju; Jin Air LJ942 06:05 from '
-                'Taipei). Incheon at 06:00: 360° 4 kt, CAVOK, −7 °C, QNH 1023 hPa (METAR RKSI 012100Z; AMO clear at '
-                '06:30, −7.5 °C, feels −10.9 °C, north 4 kt), no AMO advisory. Gimhae at 06:00: 260° 5 kt, 9,999 m, SCT '
-                '5,000 ft, −2 °C, QNH 1020 hPa (METAR RKPK 012100Z; AMO partly cloudy at 06:00, −2.0 °C, feels −7.8 °C, '
-                'west 5 kt, ceiling 5,000 ft), no advisory. No delay or cancellation count for Incheon or Gimhae is '
-                'quoted without a live reading two hours old or less — check airport.kr and airport.co.kr.'],
+                'Corporation board, read 12:25 KST; codeshare duplicates excluded): 1 flight pre-cancelled (Air Busan '
+                'BX8686, departure 08:50 to Gimhae), 9 cancelled (to Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 '
+                "08:20, Korean Air KE1610 09:00, T'way TW902 10:35; from Gwangju: T'way TW901 09:55, Korean Air KE1603 "
+                '10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; from Gunsan: Jin Air LJ7825 10:40) and 10 delayed '
+                "(to Gimpo: T'way TW710 11:50, TW714 12:35, Eastar Jet ZE274 13:15; from Gimpo: Korean Air KE1075 12:25, "
+                'Eastar Jet ZE273 12:35, Jeju Air 7C117 13:10, Jin Air LJ6327 15:10; from Gwangju: Korean Air KE1607 '
+                "12:55; from Daegu: Korean Air KE1567 12:55; to Taipei: T'way TW687 12:05). Counting every board row "
+                'including codeshare duplicates: 15 cancelled (1 pre-cancelled) and 20 delayed. Incheon at 12:00: 320° '
+                '14 kt, 9,999 m, FEW 4,500 ft, −4 °C, QNH 1025 hPa (METAR RKSI 020300Z; AMO 12:30: few clouds, −3.4 °C, '
+                'feels −10.5 °C, north-west 14 kt), no AMO advisory; its departure board (airport.kr, read 12:28 KST) '
+                'showed delays in the 12:00–12:59 hour (AK621 to Kuala Lumpur, ZE631 and TW281 to Okinawa, KE927 to '
+                'Milan, ZE647 to Fukuoka) and no cancellation in that hour. Gimhae at 12:00: 310° 8 kt, 9,999 m, SCT '
+                '5,000 ft, 2 °C, QNH 1022 hPa (METAR RKPK 020300Z; AMO 12:00: few clouds, 2.0 °C, feels −2.0 °C, '
+                'north-west 8 kt), no advisory; its board (read 12:26 KST) lists 5 flights pre-cancelled — Air Busan '
+                'BX8056 14:50 and BX8064 18:20 to Gimpo, BX8686 10:00 from Jeju, BX8053 17:45 and BX8059 21:15 from '
+                'Gimpo — and 6 delayed — Jin Air LJ721 13:30 to Narita, LJ585 14:00 to Chiang Mai, LJ504 11:55 from '
+                'Fukuoka; VietJet VJ956 13:30 from Hanoi; Korean Air KE1409 20:45 from Incheon; Air Busan BX8970 21:05 '
+                'from Jeju.'],
                ['Today in Seoul',
                 'Saturday hours: the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul '
                 '10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (last entry 19:00), DDP 10:00–20:00, '
@@ -2867,54 +2881,60 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 'The KMA special reports and warning table (weather.go.kr), the AMO airport weather and advisories '
                 '(amo.kma.go.kr), the Jeju flight board (airport.co.kr/jeju) and the palace rule — each row links its '
                 'source at the foot of this page.']],
-        'wx_h': 'Seoul today: partly cloudy, −3/−10 °C, 0% precipitation',
-        'wx_b': 'Mostly clear at {time}, −9 °C (feels −9 °C), north-west wind 5 km/h, humidity 65%. Today (2 January) is '
-                'partly cloudy — high −3 °C, low −10 °C, 0% chance of precipitation. Sunday flurries −2/−11 °C (33%); '
-                'Monday snow 0/−6 °C (53%); Tuesday clear −2/−9 °C (0%); Wednesday snow −1/−8 °C (50%); Thursday clear '
-                '−4/−12 °C (0%). Sunrise 07:47, sunset 17:24.',
+        'wx_h': 'Seoul today: mostly clear, −3/−10 °C, 0% precipitation',
+        'wx_b': '{time} is partly cloudy, −5 °C (feels −9 °C), north-west wind 15 km/h, humidity 52%. Today (2 January) '
+                'is mostly clear — high −3 °C, low −10 °C, 0% chance of precipitation. Sunday partly cloudy −2/−11 °C '
+                '(35%); Monday flurries −1/−7 °C (56%); Tuesday clear −2/−9 °C (0%); Wednesday snow −1/−8 °C (53%); '
+                'Thursday clear −4/−12 °C (0%). Sunrise 07:47, sunset 17:24.',
         'act': [['Seoul, Incheon and Gyeonggi weather',
-                 'KMA warning table at {time} KST (latest report 01-56, 06:20): strong-wind warning Ulleungdo·Dokdo only '
-                 '(lift 3 Jan night); heavy-snow advisory Jeonbuk (Buan Wido-myeon 06:20 by 01-56; Gochang 06:00; '
-                 'Gimje·Jeongeup·Buan except Wido-myeon 04:40; Jangsu·Imsil 04:00; Sunchang 23:10)·Jeonnam·Gwangju '
-                 '(Gwangju west·east·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang except Nakwol-myeon·Naju '
-                 'south-east·north-west·Gokseong north·Muan north·south 06:00)·Gyeongnam (Hamyang north-west '
-                 '05:50)·Ulleungdo·Dokdo·Jeju highlands (mid-mountain lifted 06:00 by 01-55; Chungnam·Daejeon·Jeonbuk '
-                 'Gunsan·Incheon Ongjin lifted); strong-wind advisory Gangwon (lift 2 Jan afternoon)·Gyeongbuk (lift 2 '
-                 'Jan afternoon)·Jeju City west·east·north·mid-mountain and Seogwipo west (lift 2 Jan '
-                 'night)·Geomundo·Chodo·Wando Yeoseodo·Heuksando·Hongdo (lift 3 Jan dawn); Ulsan lifted at 03:00. '
-                 'Cold-wave advisory Seoul·Incheon (except Ongjin)·Gyeonggi·parts of Gangwon·Chungnam '
-                 '(Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong north. Dry advisory Gangwon east coast·Gyeongbuk '
-                 '(Yeongdeok·Pohang·Uljin). Seoul: mostly clear, −9 °C at {time} (feels −9 °C), high −3 °C, low −10 °C, '
-                 'partly cloudy 0%.'],
+                 'KMA warning table at {time} KST (latest report 01-65, 11:50): no strong-wind warning in effect '
+                 '(Ulleungdo·Dokdo lowered to an advisory at 10:00 by 01-61); strong-wind advisory Gangwon·Gyeongbuk '
+                 '(lift 2 Jan afternoon)·Jeju City west·north·east·mid-mountain and Seogwipo west (lift 2 Jan '
+                 'night)·Jeonnam islands incl. Sinan except Heuksan-myeon (11:50, 01-65)·Ulleungdo·Dokdo (lift 3 Jan '
+                 'night); heavy-snow warning Jeonbuk (Buan Wido-myeon 11:30, 01-64); heavy-snow advisory Chungnam (Taean '
+                 '11:30; Boryeong islands 11:10)·Jeonbuk (Gochang·Jeongeup·Buan except Wido-myeon·Gunsan Okdo-myeon '
+                 'except Eocheongdo·Gunsan Eocheongdo 10:10, 01-62)·Jeonnam·Gwangju (Hwasun·Hampyeong·Yeonggwang except '
+                 'Nakwol-myeon·Naju south-east·north-west·Muan north·south; Yeonggwang Nakwol-myeon 09:30, '
+                 '01-60)·Ulleungdo·Dokdo·Jeju highlands (lifted: Gimje·Jangsu 07:00, Imsil·Sunchang·Hamyang north-west '
+                 '08:30, Seohaedo 10:00, Gwangju city·Damyang·Jangseong·Gokseong north 09:30); cold-wave warning Gangwon '
+                 '(Cheorwon from 21:00)·Bonghwa mountain; cold-wave advisory Seoul·Incheon (except '
+                 'Ongjin)·Gyeonggi·Gangwon parts·Chungnam (Cheonan·Gyeryong; Gongju·Cheongyang·Hongseong from '
+                 '21:00)·Chungbuk·Gyeongbuk·Sejong north; dry advisory Gangwon east coast·Gyeongbuk·Busan·Ulsan (from '
+                 '10:00, 01-61).'],
                 ['In Seoul today',
-                 'No regular closure: 98 open, 7 open with a notice, 4 unconfirmed. Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00, '
-                 'Jongmyo general viewing 09:00–17:30 (last entry 16:30), National Museum of Korea 09:30–21:00, MMCA '
-                 'Seoul 10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. N Seoul Tower cable car '
-                 '06:00–23:00 (observatory closed 1 Jan–31 Mar). Seoul Plaza rink 10:00–00:30, Seoul Light Gwanghwamun '
-                 '18:00–23:00, Gwanghwamun Market 17:30–22:30, Cheonggyecheon lanterns 18:00–23:00.'],
+                 'No regular closure: 98 open, 7 open with a notice, 4 unconfirmed. Gyeongbokgung 09:00–17:00 (last '
+                 'entry 16:00), Deoksugung 09:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), National '
+                 'Museum of Korea 09:30–21:00, MMCA Seoul 10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. '
+                 'N Seoul Tower cable car 06:00–23:00 (observatory closed 1 Jan–31 Mar). Seoul Plaza rink 10:00–00:30, '
+                 'Seoul Light Gwanghwamun 18:00–23:00, Gwanghwamun Market 17:30–22:30, Cheonggyecheon lanterns '
+                 '18:00–23:00.'],
                 ['Jeju Airport today',
-                 'Jeju at 06:00: light rain-snow showers, 5 °C, wind 310° 18 kt gust 30 kt, wind shear runways 13·31 '
-                 '(METAR RKPC 012100Z); AMO advisories 3 to 20:00 on 2 January — wind shear (takeoff·landing direction) '
-                 'and strong wind (AMO 06:00: sleet, 5.2 °C, north-west 18 kt). KAC board for 2 January (read 06:37 '
-                 'KST): 1 flight pre-cancelled (Air Busan BX8686, 08:50 to Gimhae), 2 cancelled (Jin Air LJ7824 07:55 to '
-                 'Gunsan, LJ7825 10:40 from Gunsan) and 2 delayed (Aero K RF614 20:35 to Cheongju; Jin Air LJ942 06:05 '
-                 'from Taipei). Check the airline before leaving.'],
+                 'Jeju at 12:00: mostly cloudy, 6 °C, wind 310° 18 kt gust 33 kt, wind shear all runways (METAR RKPC '
+                 '020300Z); AMO advisories 3 to 20:00 on 2 January — wind shear (takeoff·landing direction) and strong '
+                 'wind (AMO 12:00: mostly cloudy, 6.0 °C, north-west 18 kt). KAC board for 2 January (read 12:25 KST; '
+                 'codeshare duplicates excluded): 1 flight pre-cancelled (Air Busan BX8686, 08:50 to Gimhae), 9 '
+                 "cancelled (Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35 "
+                 "to Gwangju; T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30 "
+                 "from Gwangju; Jin Air LJ7825 10:40 from Gunsan) and 10 delayed (T'way TW710 11:50, TW714 12:35, Eastar "
+                 'Jet ZE274 13:15 to Gimpo; Korean Air KE1075 12:25, Eastar Jet ZE273 12:35, Jeju Air 7C117 13:10, Jin '
+                 "Air LJ6327 15:10 from Gimpo; Korean Air KE1607 12:55 from Gwangju, KE1567 12:55 from Daegu; T'way "
+                 'TW687 12:05 to Taipei). Counting every board row including codeshare duplicates: 15 cancelled and 20 '
+                 'delayed. Check the airline before leaving.'],
                 ['Tomorrow, Sunday',
                  'Six places close for their Sunday day off — Euljiro Golden Pork Belly Alley (#1), Namdaemun Market '
                  '(#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) and Kim Hee-seon Jeju Momguk (#102); '
-                 'Tongin Market is open 11:00–16:00. Flurries −2/−11 °C (33%).']],
+                 'Tongin Market is open 11:00–16:00. Partly cloudy −2/−11 °C (35%).']],
         'faq': [['Is Jamae Guksu open today?',
                  'Yes. Jamae Guksu in Jeju City closes every Wednesday, so it is open today, Saturday 2 January, '
                  '09:00–18:00, with a break from 14:30 to 16:10 and the last order at 17:50; its next Wednesday closure '
                  'is 6 January. The queue is shortest outside the lunch hour.'],
                 ['Is anything closed today?',
                  'No. None of the checked 109 closes today on a regular day off — 98 open, 7 open with a notice, 4 '
-                 'unconfirmed (street-level anchors checked weekly). Today’s daily check confirmed 105 of the 109 '
-                 '(98 open, 7 open with a notice). '
-                 'Saturday hours: the National Museum of Korea 09:30–21:00 (Saturday night opening), MMCA Seoul '
-                 '10:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), Gyeongbokgung 09:00–17:00 (last '
-                 'entry 16:00), Deoksugung 09:00–21:00. The N Seoul Tower observatory is closed 1 January–31 March (the '
-                 'cable car runs 06:00–23:00). The list is free and needs no account.'],
+                 'unconfirmed (street-level anchors checked weekly). Today’s daily check confirmed 105 of the 109 (98 '
+                 'open, 7 open with a notice). Saturday hours: the National Museum of Korea 09:30–21:00 (Saturday night '
+                 'opening), MMCA Seoul 10:00–21:00, Jongmyo general viewing 09:00–17:30 (last entry 16:30), '
+                 'Gyeongbokgung 09:00–17:00 (last entry 16:00), Deoksugung 09:00–21:00. The N Seoul Tower observatory is '
+                 'closed 1 January–31 March (the cable car runs 06:00–23:00). The list is free and needs no account.'],
                 ['What time are the Seongsan Ilchul Festival fireworks?',
                  'The 34th Seongsan Ilchul Festival (Seongsan Ilchulbong, Seogwipo, Jeju; 31 December – 1 January) has '
                  'ended. Its New Year fireworks were moved from 1 January 00:00 to 31 December 18:00 (the eve) by the '
@@ -2923,48 +2943,61 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'on the first Monday of the month (next 5 January).'],
                 ['How busy is Incheon Airport today?',
                  'No crowding forecast is quoted for today — the live departure and arrival boards are at airport.kr. '
-                 'Incheon at 06:00 KST: wind 360° 4 kt, CAVOK (10 km or more), −7 °C, QNH 1023 hPa (METAR RKSI 012100Z; '
-                 'AMO clear at 06:30, −7.5 °C, north 4 kt) and no AMO airport advisory. Gimhae at 06:00: wind 260° 5 kt, '
-                 '9,999 m, SCT 5,000 ft, −2 °C (AMO partly cloudy −2.0 °C, west 5 kt), no advisory.'],
+                 'Incheon at 12:00 KST: wind 320° 14 kt, 9,999 m, FEW 4,500 ft, −4 °C, QNH 1025 hPa (METAR RKSI 020300Z; '
+                 'AMO 12:30: few clouds, −3.4 °C, north-west 14 kt) and no AMO airport advisory; its departure board '
+                 'read 12:28 KST showed delays in the 12:00–12:59 hour (AK621 to Kuala Lumpur, ZE631 and TW281 to '
+                 'Okinawa, KE927 to Milan, ZE647 to Fukuoka). Gimhae at 12:00: wind 310° 8 kt, 9,999 m, SCT 5,000 ft, 2 '
+                 '°C, QNH 1022 hPa (AMO 12:00: few clouds, 2.0 °C, north-west 8 kt), no advisory; its board read 12:26 '
+                 'KST lists 5 flights pre-cancelled and 6 delayed.'],
                 ['Is there a weather warning today?',
-                 'Yes — advisories and one warning. The KMA table at {time} KST (latest report 01-56, 06:20) has a '
-                 'strong-wind warning for Ulleungdo·Dokdo only (from 03:00, lift 3 January night). A heavy-snow advisory '
-                 'covers Jeonbuk (Buan Wido-myeon, Gochang, Gimje·Jeongeup·Buan except Wido-myeon, Jangsu·Imsil, '
-                 'Sunchang), Jeonnam·Gwangju (Gwangju west·east, Damyang, Jangseong, Hwasun, Hampyeong, Yeonggwang '
-                 'except Nakwol-myeon, Naju south-east·north-west, Gokseong north, Muan north·south), Gyeongnam (Hamyang '
-                 'north-west), Ulleungdo·Dokdo and the Jeju highlands. Chungnam, Daejeon, Incheon Ongjin and the Jeju '
-                 'City·Seogwipo mid-mountain were lifted today. A strong-wind advisory covers Gangwon, Gyeongbuk, Jeju '
-                 'City west·east·north·mid-mountain and Seogwipo west, Geomundo·Chodo·Wando Yeoseodo·Heuksando·Hongdo — '
-                 'the Gangwon·Gyeongbuk ones lift this afternoon. Seoul is under a cold-wave advisory (12-355).'],
+                 'Yes — no warning, only advisories. The KMA table at {time} KST (latest report 01-65, 11:50) has no '
+                 'strong-wind warning; Ulleungdo·Dokdo was lowered to an advisory at 10:00 (01-61). A heavy-snow warning '
+                 'covers Jeonbuk (Buan Wido-myeon, 11:30, 01-64) and a heavy-snow advisory covers Chungnam (Taean, '
+                 'Boryeong islands), Jeonbuk (Gochang, Jeongeup, Buan except Wido-myeon, Gunsan Okdo-myeon except '
+                 'Eocheongdo, Gunsan Eocheongdo), Jeonnam·Gwangju (Hwasun, Hampyeong, Yeonggwang except Nakwol-myeon, '
+                 'Yeonggwang Nakwol-myeon, Naju south-east·north-west, Muan north·south), Ulleungdo·Dokdo and the Jeju '
+                 'highlands. A strong-wind advisory covers Gangwon, Gyeongbuk, Jeju City west·north·east·mid-mountain '
+                 'and Seogwipo west, the Jeonnam islands (Sinan except Heuksan-myeon from 11:50, 01-65) and '
+                 'Ulleungdo·Dokdo. A cold-wave warning covers Gangwon (Cheorwon from 21:00 today, '
+                 'Samcheok·Goseong·Hongcheon·Yanggu mountains) and Bonghwa mountain; a cold-wave advisory covers Seoul, '
+                 'Incheon (except Ongjin), Gyeonggi, parts of Gangwon, Chungnam (Cheonan·Gyeryong; '
+                 'Gongju·Cheongyang·Hongseong from 21:00), Chungbuk, Gyeongbuk and Sejong north; a dry advisory covers '
+                 'Busan·Ulsan (from 10:00, 01-61), the Gangwon east coast and Gyeongbuk. Lifted today: Gimje·Jangsu '
+                 '07:00, Imsil·Sunchang·Hamyang north-west 08:30, Seohaedo 10:00, Gwangju '
+                 'city·Damyang·Jangseong·Gokseong north 09:30. No preliminary advisory is in effect.'],
                 ['Are Jeju Airport flights back to normal today?',
-                 'Mostly. The Korea Airports Corporation board for 2 January (read 06:37 KST) lists 1 flight '
-                 'pre-cancelled — Air Busan BX8686, 08:50 to Gimhae — 2 cancelled (Jin Air LJ7824 07:55 to Gunsan, also '
-                 'sold as Korean Air KE5256, and Jin Air LJ7825 10:40 from Gunsan) and 2 delayed (Aero K RF614 20:35 to '
-                 'Cheongju; Jin Air LJ942 06:05 from Taipei). Yesterday’s 83 cancellations were 1 January’s. AMO airport '
-                 'advisories for Jeju (3) run to 20:00 on 2 January — wind shear (takeoff·landing direction) and strong '
-                 'wind — and the 06:00 observation is sleet, 5.2 °C, north-west 18 kt. Check the airline before '
-                 'leaving.']],
+                 'No longer quiet: 9 flights are cancelled and 10 delayed. The Korea Airports Corporation board for 2 '
+                 'January (read 12:25 KST; codeshare duplicates excluded) lists 1 flight pre-cancelled — Air Busan '
+                 'BX8686, 08:50 to Gimhae — 9 cancelled (to Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 08:20, '
+                 "Korean Air KE1610 09:00, T'way TW902 10:35; from Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, "
+                 'Jeju Air 7C301 11:00, Korean Air KE1605 11:30; from Gunsan: Jin Air LJ7825 10:40) and 10 delayed '
+                 "(T'way TW710 11:50, TW714 12:35, Eastar Jet ZE274 13:15 to Gimpo; Korean Air KE1075 12:25, Eastar Jet "
+                 'ZE273 12:35, Jeju Air 7C117 13:10, Jin Air LJ6327 15:10 from Gimpo; Korean Air KE1607 12:55 from '
+                 "Gwangju, KE1567 12:55 from Daegu; T'way TW687 12:05 to Taipei). Counting every board row including "
+                 'codeshare duplicates: 15 cancelled and 20 delayed. AMO airport advisories for Jeju (3) run to 20:00 on '
+                 '2 January — wind shear (takeoff·landing direction) and strong wind — and the 12:00 observation is '
+                 'mostly cloudy, 6.0 °C, north-west 18 kt. Check the airline before leaving.']],
         'city': [['What to wear',
-                  'About −3 °C at its warmest and −10 °C at night, partly cloudy with a light north-west wind: a warm '
-                  'winter coat, gloves, a scarf and shoes with grip for ice. Sunday brings flurries at −2/−11 °C (33%), '
-                  'so keep the gloves.']],
+                  'About −3 °C at its warmest and −10 °C at night, mostly clear with a north-west wind: a warm winter '
+                  'coat, gloves, a scarf and shoes with grip for ice. Sunday brings partly cloudy skies at −2/−11 °C '
+                  '(35%), so keep the gloves.']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  'the Seoul forecast for today, 2 January: partly cloudy, −3 °C high and −10 °C low, 0% chance of '
-                  'precipitation; mostly clear at {time}, −9 °C (feels −9 °C), north-west wind 5 km/h, humidity 65%; '
-                  'Sunday flurries −2/−11 °C (33%)']]]},
+                  'the Seoul forecast for today, 2 January: mostly clear, −3 °C high and −10 °C low, 0% chance of '
+                  'precipitation; partly cloudy at {time}, −5 °C (feels −9 °C), north-west wind 15 km/h, humidity 52%; '
+                  'Sunday partly cloudy −2/−11 °C (35%)']]]},
  'ja': {'for': '2027-01-02',
         'calm': False,
-        'title': '1/2（土）：休業なし・忠南大雪解除・済州山間のみ',
-        'desc': '1月2日（土）、確認済み109か所に定期休業はありません。大雪注意報は全北・全南光州・慶南・済州山間・鬱陵島・独島（忠南・済州中山間は解除）。強風警報は鬱陵島・独島のみ。晴れ時々曇り−3/−10℃。',
-        'h1': 'ソウル、{cjk_day}：休業はなく、大雪注意報は忠南と済州の大半から後退',
-        'badge': '本日 — 定休なし：98営業・注意7・未確認4 · 大雪注意報 全北（扶安蝟島面 06:20 第01-56号／高敞 06:00 第01-55号／金堤·井邑·扶安(蝟島面を除く) 04:40 '
-                 '第01-52号／長水·任実 04:00 第01-51号／淳昌 23:10 '
-                 '第01-41号）·全南光州（光州西部·東部·潭陽·長城·和順·咸平·霊光(落月面を除く)·羅州東南部·西北部·谷城北部·務安北部·南部 06:00 第01-55号）·慶南（咸陽西北部 05:50 '
-                 '第01-54号）·鬱陵島·独島 03:00 第01-49号 · 済州山間のみ（中山間は06:00解除 第01-55号）· 強風警報 鬱陵島·独島（3日夜解除予想）· 強風注意報 江原·慶北·済州·全南島嶼 '
-                 '· 寒波注意報 ソウル·仁川·京畿 · 済州空港 事前欠航1·欠航2·遅延2',
+        'title': '1/2（土）：休業なし・西海岸大雪警報・済州便乱れ',
+        'desc': '1月2日（土）、確認済み109か所に定期休業はありません。大雪警報 扶安蝟島面、大雪注意報 忠南・全北・全南光州・済州山間、強風注意報 江原・慶北・済州。済州空港は事前欠航1·欠航9·遅延10便。',
+        'h1': 'ソウル、{cjk_day}：休業はなく、大雪注意報は西海岸へ移り、済州の便が乱れています',
+        'badge': '本日 — 定期休業なし：98営業 · 7お知らせ · 4未確認 · 大雪警報 全北（扶安蝟島面 11:30 第01-64号）· 大雪注意報 忠南（泰安 11:30 第01-64号／保寧島嶼 11:10 '
+                 '第01-63号）、全北（高敞·井邑·扶安(蝟島面を除く)·群山玉島面(於青島を除く)·群山於青島 10:10 '
+                 '第01-62号）、全南光州（和順·咸平·霊光(落月面を除く)·羅州東南部·西北部·務安北部·南部；霊光落月面 09:30 第01-60号）、済州山間·鬱陵島·独島 · '
+                 '強風警報なし（鬱陵島·独島は10:00に警報→注意報 第01-61号）· 強風注意報 江原·慶北·済州·全南島嶼（新安 11:50 第01-65号）· 寒波警報 江原（鉄原）·奉化山間 · 寒波注意報 '
+                 'ソウル·仁川·京畿 · 乾燥注意報 釜山·蔚山 10:00 第01-61号 · 済州空港 事前欠航1·欠航9·遅延10（共同運航の重複を除く）',
         'sub': '確認 {es_long} {time} '
                'KST。今日は2027年1月2日（土）、年の最初の週末で、確認済み109か所のうち定期休業で閉まる場所はありません：98か所が営業、7か所がお知らせ付きで営業、4か所は未確認です。本日の毎日確認で105/109を確認（営業98・お知らせ付き7）、残り4か所は毎週確認する路上の目印です。土曜日の時間：景福宮 '
                '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟の一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 '
@@ -2974,70 +3007,99 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                '— 乙支路サンスカプサン＆路地サムギョプサル（#1）、南大門市場（#10）、ヤンデジャン（#39）、デソンカルビ（#49）、ジンジュチプ（#53）、キム・ヒソン済州モムグク（#102）。e-Arrival '
                'Card（電子入国申告）のポータルは2027年1月25日まで停止中です — '
                '機内で紙の入国申告書を記入してください。ソウル交通公社は1月4日（月）08:00にソウル駅（4号線）、14:00に市庁（2号線）での集会を告知しています。天気：{time} '
-               'KST時点の気象庁特報現況（最新は本日06:20発表の第01-56号）では強風警報は鬱陵島·独島のみ（03:00から、解除予想3日夜21:00–24:00）。大雪注意報は全北 — '
-               '扶安蝟島面が06:20から（第01-56号）、高敞が06:00から（第01-55号）、金堤·井邑·扶安（蝟島面を除く）が04:40から（第01-52号）、長水·任実が04:00から（第01-51号）、淳昌が23:10から（第01-41号）— '
-               '全南光州（光州西部·東部、潭陽、長城、和順、咸平、霊光（落月面を除く）、羅州東南部·西北部、谷城北部、務安北部·南部 06:00·第01-55号）、慶南（咸陽西北部 '
-               '05:50·第01-54号）、鬱陵島·独島（03:00·第01-49号）、済州山間（12月31日17:00から·第12-359号）です。済州市中山間·西帰浦市中山間の大雪注意報は06:00に解除され（第01-55号、1月1日03:30発表·第01-9号）、同時に全北（完州·鎮安·茂朱·益山·全州·群山（玉島面を除く））も解除されました。忠南と大田の大雪注意報は夜のうちに解除：忠南（論山·錦山·扶余·舒川·保寧（島嶼を除く）·保寧島嶼）が05:10（第01-53号）、忠南（公州·青陽·鶏龍·洪城東部）と大田が03:40（第01-50号、01:20に大雪警報へ変更された忠南（泰安·洪城西部）·第01-44号も同時に解除）、忠南（唐津·瑞山）が02:30（第01-46号）。第01-45号（02:20）大田、第01-47号（02:40）忠南（錦山）、第01-48号（02:50）全北（完州·鎮安·茂朱·益山）を発表。第01-49号（03:00）は蔚山の強風注意報を解除し、鬱陵島·独島を強風警報（解除予想3日夜21:00–24:00）と大雪注意報に、釜山沖の風浪注意報を解除（04:00から）、東海内側遠海の風浪注意報を変更。第01-51号（04:00）全北（長水·任実·全州）、第01-52号（04:40）全北（金堤·井邑·扶安（蝟島面を除く））、第01-54号（05:50）慶南（咸陽西北部）を発表。全北の強風注意報は予定どおり03:00に解除（第01-42号）。強風注意報は江原（束草·高城·襄陽の平地·山間、平昌·旌善·洪川·麟蹄·江陵の山間、江陵平地 '
-               '1月1日19:30から、東海·三陟 06:00から、解除予想2日午後15:00–18:00）、慶北（盈徳·浦項·英陽·奉化の山間、蔚珍の平地·山間、慶州中北部·東部·南部 01:00から、慶州西部 '
-               '02:40から、解除予想2日午後）、済州市西部·東部·西帰浦市西部（1月1日16:00から）、済州市北部·済州市中山間（13:00から）（解除予想2日夜21:00–24:00）、全南光州（巨文島·草島、莞島麗瑞島、黒山島·紅島 '
-               '13:00から、解除予想3日未明03:00–06:00）に継続中です。寒波警報は江原の山間（三陟·高城·洪川·楊口）と慶北奉化山間、寒波注意報はソウル、仁川（甕津を除く）、京畿、江原の一部（楊陽山間を1日10:00に追加·第01-23号）、忠南（天安·鶏龍）、忠北、慶北、世宗北部です（第12-355号、1月1日に釜山·大邱·西海5島·済州7地区と慶南·慶北·全北の一部を解除）。乾燥注意報は江原東海岸と慶北（盈徳·浦項·蔚珍の山間、蔚珍平地）。04:00の大雪予備特報（第01-6号）は06:00–12:00に全北（高敞·井邑·扶安（蝟島面を除く））、全南光州（長城·咸平·霊光（落月面を除く）·務安北部·南部）を対象としましたが、06:00までにすべて注意報に切り替わりました（忠北（沃川·永同）は解除）。ソウルはおおむね晴れ、{time}時点−9℃（体感−9℃）、北西の風5km/h、湿度65%。本日は晴れ時々曇り、最高−3℃·最低−10℃、降水0%。日曜は小雪 '
-               '−2/−11℃（33%）、月曜は雪0/−6℃（53%）。空港 06:00 KST：済州は弱い雨と雪、5℃、風310°18kt瞬間30kt（280°–350°）、滑走路13·31にウインドシアー（METAR '
-               'RKPC 012100Z、AMO：みぞれ5.2℃·体感0.5℃·北西18kt·雲底2,000ft）— '
-               '航空気象庁の空港特報が済州に3件、2日20:00まで発効中（ウインドシアー離陸·着陸方向、強風）。韓国空港公社の2日ボード（06:37 KST読み取り）：事前欠航1便（エア釜山 BX8686 08:50 '
-               '金海行き）、欠航2便（ジンエアー LJ7824 07:55 群山行き — 大韓航空 KE5256 共同運航 — とジンエアー LJ7825 10:40 群山上り）、遅延2便（エアロK RF614 20:35 '
-               '清州行き、ジンエアー LJ942 06:05 台北発）。仁川：360°4kt、CAVOK、−7℃（AMO 06:30晴れ−7.5℃·北4kt·特報なし）、金海：260°5kt、9,999m、SCT '
-               '5,000ft、−2℃（AMO 06:00晴れ時々曇り−2.0℃·西5kt·特報なし）。',
+               'KST時点の気象庁特報現況（最新は本日11:50発表の第01-65号）で強風警報は発効していません — '
+               '鬱陵島·独島は10:00に警報から注意報へ下がりました（第01-61号）。強風注意報は江原（東海·三陟·束草·高城·襄陽の平地·山間、平昌山間、江陵平地·山間、旌善山間、洪川山間、麟蹄山間。解除予想 '
+               '2日午後15:00–18:00）、慶北（盈徳·浦項·英陽山間·奉化山間·蔚珍平地·山間·慶州中北部·東部·南部·西部。解除予想 2日午後）、済州市西部·北部·東部·中山間と西帰浦市西部（解除予想 '
+               '2日夜21:00–24:00）、全南光州（新安(黒山面を除く) 11:50 第01-65号、巨文島·草島、莞島麗瑞島、黒山島·紅島。解除予想 3日未明03:00–06:00）、鬱陵島·独島（解除予想 '
+               '3日夜21:00–24:00）。大雪警報は全北（扶安蝟島面、11:30に警報へ 第01-64号）。大雪注意報は忠南（泰安 11:30 第01-64号、保寧島嶼 11:10 '
+               '第01-63号）、全北（高敞、井邑·扶安(蝟島面を除く)、群山玉島面(於青島を除く) 08:30 第01-58号、群山於青島 10:10 '
+               '第01-62号）、全南光州（和順·咸平·霊光(落月面を除く)·羅州東南部·西北部·務安北部·南部 06:00 第01-55号、霊光落月面 09:30 第01-60号）、鬱陵島·独島（03:00 '
+               '第01-49号）、済州山間（12月31日17:00から '
+               '第12-359号）。06:20以降に解除：全北（金堤·長水）07:00（第01-57号）、全北（任実·淳昌）と慶南（咸陽西北部）08:30（第01-58号）、西海5島（白翎島·大青島）は08:50発表（第01-59号）ののち10:00解除（第01-61号）、光州西部·東部·潭陽·長城·谷城北部 '
+               '09:30（第01-60号）。寒波警報は江原（鉄原 — 10:00に変更、本日21:00発効 '
+               '第01-61号、三陟山間·高城山間·洪川山間·楊口山間）と奉化山間。寒波注意報はソウル·仁川（甕津を除く）·京畿·江原の一部（太白·寧越·横城·原州·華川·春川、東海·束草·襄陽山間、平昌平地·山間、江陵山間、旌善平地·山間、洪川·楊口·麟蹄平地、麟蹄山間）、忠南（天安·鶏龍、公州·青陽·洪城東部·西部は本日21:00から '
+               '第01-61号）、忠北、慶北（尚州·聞慶·醴泉·栄州·義城·青松·安東北部·東南部·西部、英陽平地·山間、奉化平地、蔚珍山間）、世宗北部。乾燥注意報は江原東海岸·慶北（盈徳·浦項·蔚珍）、そして10:00から釜山·蔚山（第01-61号）。予備特報はありません。ソウルは晴れ時々曇り、{time}時点−5℃（体感−9℃）、北西の風15km/h、湿度52%。本日は晴れ '
+               '— 最高−3℃·最低−10℃、降水0%。日曜は晴れ時々曇り −2/−11℃（35%）、月曜は小雪 −1/−7℃（56%）。空港 12:00 '
+               'KST：済州は曇りがち、6℃、風310°18kt瞬間33kt（260°–350°）、全滑走路ウインドシアー（METAR RKPC 020300Z、AMO '
+               '12:00：曇りがち、6.0℃、体感1.1℃、北西18kt、雲底2,000ft）。航空気象庁の空港特報は済州に3件、2日20:00まで発効中（ウインドシアー離陸·着陸方向、強風）。韓国空港公社の2日ボード（12:25 '
+               'KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 08:50 金海行き）、欠航9便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 '
+               'KE1610 09:00、ティーウェイ TW902 10:35／光州発：ティーウェイ TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 '
+               '11:30／群山発：ジンエアー LJ7825 10:40）、遅延10便（金浦行き：ティーウェイ TW710 11:50、TW714 12:35、イースター航空 ZE274 13:15／金浦発：大韓航空 '
+               'KE1075 12:25、イースター航空 ZE273 12:35、チェジュ航空 7C117 13:10、ジンエアー LJ6327 15:10／光州発：大韓航空 KE1607 12:55／大邱発：大韓航空 '
+               'KE1567 12:55／台北行き：ティーウェイ TW687 12:05）。共同運航の重複も含めた全行では欠航15便（事前欠航1を含む）·遅延20便。金海ボード（12:26 '
+               'KST読み取り）は事前欠航5便（エア釜山 BX8056 14:50·BX8064 18:20 金浦行き、BX8686 10:00 済州発、BX8053 17:45·BX8059 21:15 '
+               '金浦発）·遅延6便（ジンエアー LJ721 13:30 成田行き、LJ585 14:00 チェンマイ行き、LJ504 11:55 福岡発、ベトジェット VJ956 13:30 ハノイ発、大韓航空 KE1409 '
+               '20:45 仁川発、エア釜山 BX8970 21:05 済州発）。仁川：320°14kt、9,999m、FEW 4,500ft、−4℃、QNH 1025hPa（METAR RKSI 020300Z、AMO '
+               '12:30：晴れ時々曇り、−3.4℃、体感−10.5℃、北西14kt、特報なし）。仁川の出発ボード（airport.kr、12:28 KST読み取り）では12:00–12:59の時間帯に遅延 — AK621 '
+               '07:35 クアラルンプール行き、ZE631 11:25·TW281 11:50 沖縄行き、KE927 12:15 ミラノ行き、ZE647 12:40 福岡行き — '
+               'があり、その時間帯に欠航はありません（終日の集計は引用しません）。',
         'status_b': '本日1月2日（土）：確認済み109か所に定期休業はなく、98か所が営業・7か所がお知らせ付き・4か所は未確認です。本日の毎日確認は105/109確認（営業98·お知らせ付き7）、残り4か所は毎週確認です。土曜日の時間：景福宮 '
                     '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30）、国立中央博物館 '
                     '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                     '10:00–20:00、DDP '
-                    '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー06:00–23:00）。ソウル広場スケートリンク10:00–00:30（₩1,000、2月9日まで）、ソウルライト光化門18:00–23:00と光化門マーケット17:30–22:30（1月10日まで）、清渓川ランタン18:00–23:00（1月31日まで）。天気：強風警報は鬱陵島·独島のみ（03:00から、解除予想3日夜）。大雪注意報は全北（扶安蝟島面 '
-                    '06:20·第01-56号、高敞 06:00、金堤·井邑·扶安（蝟島面を除く）04:40、長水·任実 04:00、淳昌 '
-                    '23:10）、全南光州（光州西部·東部·潭陽·長城·和順·咸平·霊光（落月面を除く）·羅州東南部·西北部·谷城北部·務安北部·南部 06:00）、慶南（咸陽西北部 '
-                    '05:50）、鬱陵島·独島、済州山間のみ（済州市中山間·西帰浦市中山間は06:00に解除·第01-55号、忠南·大田·仁川甕津·全北群山は解除）。強風注意報は江原·慶北·済州·全南南部海岸と島嶼に継続。寒波注意報はソウル·仁川（甕津を除く）·京畿と江原·忠南（天安·鶏龍）·忠北·慶北·世宗北部の一部。済州空港 '
-                    '06:00：弱い雨と雪、5℃、風310°18kt瞬間30kt、滑走路13·31にウインドシアー。AMO特報3件は2日20:00まで。2日ボード（06:37 KST）は事前欠航1便（BX8686 金海 '
-                    '08:50）·欠航2便（LJ7824 07:55 群山行き、LJ7825 10:40 群山上り）·遅延2便。仁川·金海は特報なし。',
+                    '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー06:00–23:00）。ソウル広場スケートリンク10:00–00:30（₩1,000、2月9日まで）、ソウルライト光化門18:00–23:00と光化門マーケット17:30–22:30（1月10日まで）、清渓川ランタン18:00–23:00（1月31日まで）。天気：強風警報は発効していません '
+                    '— 鬱陵島·独島は10:00に注意報へ下がりました（第01-61号）。強風注意報は江原·慶北·済州·全南南部海岸と島嶼（新安(黒山面を除く) 11:50 '
+                    '第01-65号）、鬱陵島·独島。大雪警報は全北（扶安蝟島面 11:30 第01-64号）、大雪注意報は忠南（泰安 11:30、保寧島嶼 '
+                    '11:10）、全北（高敞、井邑、扶安(蝟島面を除く)、群山玉島面(於青島を除く)、群山於青島）、全南光州（和順、咸平、霊光(落月面を除く)、霊光落月面、羅州東南部·西北部、務安北部·南部）、鬱陵島·独島、済州山間。寒波警報は江原（鉄原 '
+                    '本日21:00から、三陟·高城·洪川·楊口山間）と奉化山間、寒波注意報はソウル·仁川（甕津を除く）·京畿と江原·忠南（天安·鶏龍、公州·青陽·洪城 '
+                    '21:00から）·忠北·慶北·世宗北部の一部。乾燥注意報は釜山·蔚山（10:00 第01-61号）·江原東海岸·慶北。済州空港 '
+                    '12:00：曇りがち、6℃、風310°18kt瞬間33kt、全滑走路ウインドシアー。AMO特報3件は2日20:00まで。2日ボード（12:25 '
+                    'KST、共同運航の重複を除く）は事前欠航1便（BX8686 金海 08:50）·欠航9便·遅延10便（全行では欠航15·遅延20）。金海は事前欠航5·遅延6。仁川·金海は特報なし。',
         'status_rows': [['本日 1/2（土）',
                          '定期休業なし：98営業・お知らせ付き7・未確認4（2日105/109確認）。土曜日の時間：国立中央博物館 09:30–21:00、MMCAソウル 10:00–21:00、宗廟一般観覧 '
-                         '09:00–17:30、景福宮 09:00–17:00。Nソウルタワー展望台は1/1–3/31休館。大雪注意報 全北·全南光州·慶南·済州山間·鬱陵島·独島、強風警報 '
-                         '鬱陵島·独島、忠南·済州中山間は解除。'],
+                         '09:00–17:30、景福宮 09:00–17:00。Nソウルタワー展望台は1/1–3/31休館。大雪警報 扶安蝟島面、大雪注意報 西海岸·済州山間·鬱陵島、強風注意報 '
+                         '江原·慶北·済州。'],
                         ['明日 1/3（日）',
-                         '日曜休業の6か所が休み（#1·10·39·49·53·102）。通仁市場は11:00–16:00営業。小雪−2/−11℃（33%）。済州の強風注意報は2日夜21:00–24:00に解除、江原·慶北は2日午後に解除。'],
+                         '日曜休業の6か所が休み（#1·10·39·49·53·102）。通仁市場は11:00–16:00営業。晴れ時々曇り '
+                         '−2/−11℃（35%）。済州の強風注意報は2日夜21:00–24:00に解除、江原·慶北は2日午後に解除。'],
                         ['ソウル天気',
-                         'おおむね晴れ、{time}時点−9℃（体感−9℃）、北西の風5km/h、湿度65%。本日は晴れ時々曇り、最高−3℃·最低−10℃、降水0%。日の出07:47、日の入り17:24'],
+                         '晴れ時々曇り、{time}時点−5℃（体感−9℃）、北西の風15km/h、湿度52%。本日は晴れ、最高−3℃·最低−10℃、降水0%。日の出07:47、日の入り17:24'],
                         ['1/4（月）〜1/7（木）',
                          '月4日：#35·41·61·78 + 通仁のランチボックスカフェ（ソウル交通公社の集会 08:00 ソウル駅、14:00 '
                          '市庁）。火5日：#14·22·67。水6日：#96·101。木7日：休業なし。']],
         'go_h': '本日の時間と一週間の予定',
-        'go_lead': '1月2日（土）：定休はなく98営業・お知らせ付き7・未確認4。忠南と済州中山間の大雪注意報は解除され、強風警報は鬱陵島·独島だけです。',
+        'go_lead': '1月2日（土）：定休はなく98営業・お知らせ付き7・未確認4。扶安蝟島面は大雪警報に、鬱陵島·独島の強風警報は注意報に下がり、済州空港は欠航9·遅延10便です。',
         'go': [['本日1月2日（土）',
-                '定期休業はなく、98か所が営業・7か所がお知らせ付き・4か所は未確認です。本日の毎日確認で105か所を確認、残り4か所は毎週確認です。土曜日の時間：景福宮 09:00–17:00（最終入場16:00）、徳寿宮 '
-                '09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 09:30–21:00（土曜夜間開館）、MMCAソウル '
-                '10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 10:00–20:00（最終入場19:00）、DDP '
+                '定期休業はなく、98か所が営業・7か所がお知らせ付き・4か所は未確認です。本日の毎日確認で105か所を確認、残り4か所は毎週確認です。土曜日の時間：景福宮 '
+                '09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30、土曜は時間指定ツアーの日ではありません）、国立中央博物館 '
+                '09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、リーウム 10:00–18:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
+                '10:00–20:00（最終入場19:00）、DDP '
                 '10:00–20:00。Nソウルタワー展望台は1月1日–3月31日休館（ケーブルカー06:00–23:00）。太宗台の無料シャトルは09:30–17:30（水–日）、チャガルチ市場は営業中（次の休みは1月5日火曜）。'],
                ['首都圏・全国：特報現況のいま',
-                '{time} KST時点の気象庁特報現況（最新は06:20発表の第01-56号）：強風警報は鬱陵島·独島のみ（03:00から、解除予想3日夜21:00–24:00）。大雪注意報：全北（扶安蝟島面 '
-                '06:20·第01-56号、高敞 06:00·第01-55号、金堤·井邑·扶安（蝟島面を除く）04:40·第01-52号、長水·任実 04:00·第01-51号、淳昌 '
-                '23:10·第01-41号）、全南光州（光州西部·東部·潭陽·長城·和順·咸平·霊光（落月面を除く）·羅州東南部·西北部·谷城北部·務安北部·南部 06:00·第01-55号）、慶南（咸陽西北部 '
-                '05:50·第01-54号）、鬱陵島·独島（03:00·第01-49号）、済州山間（12月31日17:00から·第12-359号）。解除：済州市中山間·西帰浦市中山間と全北（完州·鎮安·茂朱·益山·全州·群山（玉島面を除く））が06:00（第01-55号）、忠南（論山·錦山·扶余·舒川·保寧（島嶼を除く）·保寧島嶼）が05:10（第01-53号）、忠南（公州·青陽·鶏龍·洪城東部）と大田が03:40（第01-50号、忠南（泰安·洪城西部）の大雪警報は01:20·第01-44号で発表）、忠南（唐津·瑞山）が02:30（第01-46号）、蔚山の強風注意報が03:00（第01-49号）。強風注意報：江原（束草·高城·襄陽の平地·山間、平昌·旌善·洪川·麟蹄·江陵の山間、江陵平地 '
-                '1月1日19:30から、東海·三陟 06:00から、解除予想2日午後15:00–18:00）、慶北（盈徳·浦項·英陽·奉化の山間、蔚珍の平地·山間、慶州中北部·東部·南部 01:00から、慶州西部 '
-                '02:40から、解除予想2日午後）、済州市西部·東部·西帰浦市西部（16:00）·済州市北部·中山間（13:00）（解除予想2日夜21:00–24:00）、全南光州（巨文島·草島、莞島麗瑞島、黒山島·紅島 '
-                '13:00から、解除予想3日未明03:00–06:00）。寒波警報：江原山間·奉化山間。寒波注意報：ソウル·仁川（甕津を除く）·京畿·江原の一部·忠南（天安·鶏龍）·忠北·慶北·世宗北部（第12-355号）。乾燥注意報：江原東海岸·慶北（盈徳·浦項·蔚珍の山間、蔚珍平地）。04:00の大雪予備特報（第01-6号）は06:00–12:00に全北（高敞·井邑·扶安（蝟島面を除く））と全南光州（長城·咸平·霊光（落月面を除く）·務安北部·南部）を対象とし、06:00までにすべて注意報に切り替わりました。'],
+                '{time} '
+                'KST時点の気象庁特報現況（最新は11:50発表の第01-65号）で強風警報は発効していません。強風注意報：江原（東海·三陟·束草·高城·襄陽の平地·山間、平昌·江陵·旌善·洪川·麟蹄山間、江陵平地。解除予想 '
+                '2日午後15:00–18:00）、慶北（盈徳·浦項·英陽山間·奉化山間·蔚珍平地·山間·慶州中北部·東部·南部·西部。解除予想 2日午後）、済州市西部·北部·東部·中山間と西帰浦市西部（解除予想 '
+                '2日夜21:00–24:00）、全南光州（新安(黒山面を除く) 11:50 第01-65号、巨文島·草島、莞島麗瑞島、黒山島·紅島。解除予想 3日未明）、鬱陵島·独島（10:00に警報から注意報へ '
+                '第01-61号。解除予想 3日夜）。大雪警報：全北（扶安蝟島面 11:30 第01-64号）。大雪注意報：忠南（泰安 11:30 第01-64号、保寧島嶼 11:10 '
+                '第01-63号）、全北（高敞、井邑、扶安(蝟島面を除く)、群山玉島面(於青島を除く) 08:30 第01-58号、群山於青島 10:10 '
+                '第01-62号）、全南光州（和順、咸平、霊光(落月面を除く)、羅州東南部·西北部、務安北部·南部 06:00 第01-55号、霊光落月面 09:30 第01-60号）、鬱陵島·独島（03:00 '
+                '第01-49号）、済州山間（12月31日17:00から '
+                '第12-359号）。本日の解除：全北（金堤·長水）07:00（第01-57号）、全北（任実·淳昌）と慶南（咸陽西北部）08:30（第01-58号）、西海5島（白翎島·大青島）は08:50発表（第01-59号）ののち10:00解除（第01-61号）、光州西部·東部·潭陽·長城·谷城北部 '
+                '09:30（第01-60号）。寒波警報：江原（鉄原 本日21:00から '
+                '第01-61号、三陟·高城·洪川·楊口山間）、奉化山間。寒波注意報：ソウル、仁川（甕津を除く）、京畿、江原の一部、忠南（天安·鶏龍、公州·青陽·洪城東部·西部 本日21:00から '
+                '第01-61号）、忠北、慶北、世宗北部。乾燥注意報：江原東海岸、慶北、釜山·蔚山（10:00から '
+                '第01-61号）。予備特報なし。ソウル：晴れ時々曇り、{time}時点−5℃（体感−9℃）、北西15km/h、湿度52%。本日は晴れ −3/−10℃、0%。日曜は晴れ時々曇り −2/−11℃（35%）。'],
                ['今週の予定',
                 '1月3日（日）：日曜休業の6か所 — '
                 '乙支路サンスカプサン＆路地サムギョプサル（#1）、南大門市場（#10）、ヤンデジャン（#39）、デソンカルビ（#49）、ジンジュチプ（#53）、キム・ヒソン済州モムグク（#102）。通仁市場は11:00–16:00営業。1月4日（月）：城山日出峰、ユッケ・チャメジプ、徳寿宮、リーウムが休み、通仁のランチボックスカフェも休み。ソウル交通公社の集会告知 '
                 'ソウル駅（4号線）08:00、市庁（2号線）14:00。1月5日（火）：景福宮、宗廟、チャガルチ市場。1月6日（水）：万丈窟、チャメグクス。1月7日（木）：休業なし。'],
                ['今日の済州空港と各空港',
-                '済州 06:00 KST：弱い雨と雪、5℃、風310°18kt瞬間30kt（280°–350°）、視程9,999m、FEW 2,000ft·BKN 3,500ft、QNH '
-                '1024hPa、滑走路13·31にウインドシアー（METAR RKPC 012100Z、NOSIG）。AMO '
-                '06:00観測：みぞれ、5.2℃（体感0.5℃）、北西18kt、視程10km以上、雲底2,000ft。航空気象庁の空港特報が済州に発効中（{time} KST再確認）：3件 — '
-                'ウインドシアー（離陸方向）とウインドシアー（着陸方向）12月31日22:02〜1月2日20:00、強風12月31日21:00〜1月2日20:00。2日の便（韓国空港公社ボード、06:37 '
-                'KST読み取り）：事前欠航1便（エア釜山 BX8686、08:50発 金海行き）、欠航2便（ジンエアー LJ7824 07:55 群山行き — 大韓航空 KE5256 共同運航 —、ジンエアー LJ7825 '
-                '10:40 群山上り）、遅延2便（エアロK RF614 20:35 清州行き、ジンエアー LJ942 06:05 台北発）。仁川 06:00：360°4kt、CAVOK、−7℃、QNH '
-                '1023hPa（METAR RKSI 012100Z、AMO 06:30晴れ、−7.5℃、体感−10.9℃、北4kt）、AMO特報なし。金海 06:00：260°5kt、9,999m、SCT '
-                '5,000ft、−2℃、QNH 1020hPa（METAR RKPK 012100Z、AMO '
-                '06:00晴れ時々曇り、−2.0℃、体感−7.8℃、西5kt、雲底5,000ft）、特報なし。仁川と金海の遅延·欠航の数は、2時間以内の実測なしには書きません — airport.kr と '
-                'airport.co.kr で確認してください。'],
+                '済州 12:00 KST：曇りがち、6℃、風310°18kt瞬間33kt（260°–350°）、視程9,999m、雲FEW 2,000ft·BKN 4,000ft、QNH '
+                '1025hPa、全滑走路ウインドシアー（METAR RKPC 020300Z、NOSIG）。AMO '
+                '12:00観測：曇りがち、6.0℃（体感1.1℃）、北西18kt、視程10km以上、雲底2,000ft。航空気象庁の空港特報が済州に発効中（{time} KST再確認）：3件 — '
+                'ウインドシアー（離陸方向）と（着陸方向）12月31日22:02〜1月2日20:00、強風12月31日21:00〜1月2日20:00。2日の便（韓国空港公社ボード、12:25 '
+                'KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 08:50 金海行き）、欠航9便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 '
+                'KE1610 09:00、ティーウェイ TW902 10:35／光州発：ティーウェイ TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 '
+                '11:30／群山発：ジンエアー LJ7825 10:40）、遅延10便（金浦行き：ティーウェイ TW710 11:50、TW714 12:35、イースター航空 ZE274 13:15／金浦発：大韓航空 '
+                'KE1075 12:25、イースター航空 ZE273 12:35、チェジュ航空 7C117 13:10、ジンエアー LJ6327 15:10／光州発：大韓航空 KE1607 12:55／大邱発：大韓航空 '
+                'KE1567 12:55／台北行き：ティーウェイ TW687 12:05）。共同運航の重複も含めた全行では欠航15便（事前欠航1）·遅延20便。仁川 12:00：320°14kt、9,999m、FEW '
+                '4,500ft、−4℃、QNH 1025hPa（METAR RKSI 020300Z、AMO '
+                '12:30：晴れ時々曇り、−3.4℃、体感−10.5℃、北西14kt）、AMO特報なし。仁川の出発ボード（airport.kr、12:28 KST読み取り）は12:00–12:59の時間帯に遅延（AK621 '
+                'クアラルンプール行き、ZE631·TW281 沖縄行き、KE927 ミラノ行き、ZE647 福岡行き）があり、その時間帯の欠航はありません。金海 12:00：310°8kt、9,999m、SCT '
+                '5,000ft、2℃、QNH 1022hPa（METAR RKPK 020300Z、AMO 12:00：晴れ時々曇り、2.0℃、体感−2.0℃、北西8kt）、特報なし。金海ボード（12:26 '
+                'KST読み取り）は事前欠航5便（エア釜山 BX8056 14:50·BX8064 18:20 金浦行き、BX8686 10:00 済州発、BX8053 17:45·BX8059 21:15 '
+                '金浦発）·遅延6便（ジンエアー LJ721 13:30 成田行き、LJ585 14:00 チェンマイ行き、LJ504 11:55 福岡発、ベトジェット VJ956 13:30 ハノイ発、大韓航空 '
+                'KE1409 20:45 仁川発、エア釜山 BX8970 21:05 済州発）。'],
                ['本日のソウル',
                 '土曜日の時間：国立中央博物館 09:30–21:00（土曜夜間開館）、MMCAソウル 10:00–21:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
                 '10:00–20:00（最終入場19:00）、DDP 10:00–20:00、徳寿宮 09:00–21:00、景福宮 09:00–17:00（最終入場16:00）、宗廟一般観覧 '
@@ -3045,30 +3107,33 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                ['確認先',
                 '気象庁の特報と特報現況（weather.go.kr）、航空気象庁の空港気象と空港特報（amo.kma.go.kr）、済州の運航ボード（airport.co.kr/jeju）、宮殿の休館ルール — '
                 '各項目の出典はこのページの末尾にリンクしています。']],
-        'wx_h': 'ソウル本日：晴れ時々曇り、−3/−10℃、降水0%',
-        'wx_b': '{time}時点はおおむね晴れ、−9℃（体感−9℃）、北西の風5km/h、湿度65%。本日（1月2日）は晴れ時々曇り — '
-                '最高−3℃、最低−10℃、降水確率0%。日曜は小雪−2/−11℃（33%）、月曜は雪0/−6℃（53%）、火曜は晴れ−2/−9℃（0%）、水曜は雪−1/−8℃（50%）、木曜は晴れ−4/−12℃（0%）。日の出07:47、日の入り17:24。',
+        'wx_h': 'ソウル本日：晴れ、−3/−10℃、降水0%',
+        'wx_b': '{time}時点は晴れ時々曇り、−5℃（体感−9℃）、北西の風15km/h、湿度52%。本日（1月2日）は晴れ — 最高−3℃、最低−10℃、降水確率0%。日曜は晴れ時々曇り '
+                '−2/−11℃（35%）、月曜は小雪 −1/−7℃（56%）、火曜は晴れ −2/−9℃（0%）、水曜は雪 −1/−8℃（53%）、木曜は晴れ −4/−12℃（0%）。日の出07:47、日の入り17:24。',
         'act': [['ソウル・仁川・京畿の天気',
-                 '{time} KSTの気象庁特報現況（最新は06:20の第01-56号）：強風警報 鬱陵島·独島のみ（3日夜解除予想）。大雪注意報 全北（扶安蝟島面 06:20·第01-56号、高敞 '
-                 '06:00、金堤·井邑·扶安（蝟島面を除く）04:40、長水·任実 04:00、淳昌 '
-                 '23:10）·全南光州（光州西部·東部·潭陽·長城·和順·咸平·霊光（落月面を除く）·羅州東南部·西北部·谷城北部·務安北部·南部 06:00）·慶南（咸陽西北部 '
-                 '05:50）·鬱陵島·独島·済州山間（中山間は06:00解除·第01-55号、忠南·大田·全北群山·仁川甕津は解除）。強風注意報 '
-                 '江原（2日午後解除）·慶北（2日午後）·済州市西部·東部·北部·中山間と西帰浦市西部（2日夜）·巨文島·草島·莞島麗瑞島·黒山島·紅島（3日未明）。蔚山は03:00に解除。寒波注意報 '
-                 'ソウル·仁川（甕津を除く）·京畿·江原の一部·忠南（天安·鶏龍）·忠北·慶北·世宗北部。乾燥注意報 '
-                 '江原東海岸·慶北（盈徳·浦項·蔚珍）。ソウル：おおむね晴れ、{time}時点−9℃（体感−9℃）、最高−3℃、最低−10℃、晴れ時々曇り0%。'],
+                 '{time} KSTの気象庁特報現況（最新は11:50の第01-65号）：強風警報なし（鬱陵島·独島は10:00に注意報へ 第01-61号）。強風注意報 '
+                 '江原·慶北（2日午後解除）·済州市西部·北部·東部·中山間と西帰浦市西部（2日夜解除）·全南島嶼（新安(黒山面を除く) 11:50 第01-65号を含む）·鬱陵島·独島（3日夜解除）。大雪警報 '
+                 '全北（扶安蝟島面 11:30 第01-64号）。大雪注意報 忠南（泰安 11:30、保寧島嶼 11:10）·全北（高敞·井邑·扶安(蝟島面を除く)·群山玉島面(於青島を除く)·群山於青島 10:10 '
+                 '第01-62号）·全南光州（和順·咸平·霊光(落月面を除く)·羅州東南部·西北部·務安北部·南部；霊光落月面 09:30 第01-60号）·鬱陵島·独島·済州山間（解除：金堤·長水 '
+                 '07:00、任実·淳昌·咸陽西北部 08:30、西海5島 10:00、光州市街地·潭陽·長城·谷城北部 09:30）。寒波警報 江原（鉄原 21:00から）·奉化山間、寒波注意報 '
+                 'ソウル·仁川（甕津を除く）·京畿·江原の一部·忠南（天安·鶏龍、公州·青陽·洪城 21:00から）·忠北·慶北·世宗北部、乾燥注意報 江原東海岸·慶北·釜山·蔚山（10:00から 第01-61号）。'],
                 ['本日のソウル',
-                 '定休なし：98営業・お知らせ付き7・未確認4。景福宮 09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 09:00–17:30（最終入場16:30）、国立中央博物館 '
-                 '09:30–21:00、MMCAソウル 10:00–21:00、ソウルスカイ 10:30–23:00、コエックス水族館 10:00–20:00。Nソウルタワー '
-                 'ケーブルカー06:00–23:00（展望台は1/1–3/31休館）。ソウル広場スケートリンク '
+                 '定休なし：98営業・お知らせ付き7・未確認4。景福宮 09:00–17:00（最終入場16:00）、徳寿宮 09:00–21:00、宗廟一般観覧 '
+                 '09:00–17:30（最終入場16:30）、国立中央博物館 09:30–21:00、MMCAソウル 10:00–21:00、ソウルスカイ 10:30–23:00、コエックス水族館 '
+                 '10:00–20:00。Nソウルタワー ケーブルカー06:00–23:00（展望台は1/1–3/31休館）。ソウル広場スケートリンク '
                  '10:00–00:30、ソウルライト光化門18:00–23:00、光化門マーケット17:30–22:30、清渓川ランタン18:00–23:00。'],
                 ['今日の済州空港',
-                 '済州 06:00：弱い雨と雪、5℃、風310°18kt瞬間30kt、滑走路13·31にウインドシアー（METAR RKPC 012100Z）。AMO特報3件は2日20:00まで — '
-                 'ウインドシアー（離陸·着陸方向）と強風（AMO 06:00：みぞれ5.2℃、北西18kt）。2日ボード（06:37 KST読み取り）：事前欠航1便（エア釜山 BX8686、08:50 '
-                 '金海行き）、欠航2便（ジンエアー LJ7824 07:55 群山行き、LJ7825 10:40 群山上り）、遅延2便（エアロK RF614 20:35 清州行き、ジンエアー LJ942 06:05 '
-                 '台北発）。出発前に航空会社へ確認を。'],
+                 '済州 12:00：曇りがち、6℃、風310°18kt瞬間33kt、全滑走路ウインドシアー（METAR RKPC 020300Z）。AMO特報3件は2日20:00まで — '
+                 'ウインドシアー（離陸·着陸方向）と強風（AMO 12:00：曇りがち、6.0℃、北西18kt）。KAC 2日ボード（12:25 KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686 '
+                 '08:50 金海行き）、欠航9便（大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 10:35 光州行き／ティーウェイ '
+                 'TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30 光州発／ジンエアー LJ7825 10:40 '
+                 '群山発）、遅延10便（ティーウェイ TW710 11:50、TW714 12:35、イースター航空 ZE274 13:15 金浦行き／大韓航空 KE1075 12:25、イースター航空 ZE273 '
+                 '12:35、チェジュ航空 7C117 13:10、ジンエアー LJ6327 15:10 金浦発／大韓航空 KE1607 12:55 光州発、KE1567 12:55 大邱発／ティーウェイ TW687 '
+                 '12:05 台北行き）。共同運航の重複も含む全行で欠航15便·遅延20便。出発前に航空会社へ確認を。'],
                 ['明日（日）',
                  '日曜休業の6か所が休み — '
-                 '乙支路サンスカプサン＆路地サムギョプサル（#1）、南大門市場（#10）、ヤンデジャン（#39）、デソンカルビ（#49）、ジンジュチプ（#53）、キム・ヒソン済州モムグク（#102）。通仁市場は11:00–16:00営業。小雪−2/−11℃（33%）。']],
+                 '乙支路サンスカプサン＆路地サムギョプサル（#1）、南大門市場（#10）、ヤンデジャン（#39）、デソンカルビ（#49）、ジンジュチプ（#53）、キム・ヒソン済州モムグク（#102）。通仁市場は11:00–16:00営業。晴れ時々曇り '
+                 '−2/−11℃（35%）。']],
         'faq': [['チャメグクスは今日開いていますか？',
                  'はい。済州市のチャメグクスは毎週水曜休みのため、本日1月2日（土）は09:00–18:00（14:30〜16:10休憩、ラストオーダー17:50）で営業しています。次の水曜休みは1月6日です。昼の時間帯を外すと列が短くなります。'],
                 ['今日休みの場所はありますか？',
@@ -3078,123 +3143,145 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 ['城山日出祭の花火は何時ですか？',
                  '第34回城山日出祭（済州·西帰浦の城山日出峰、12月31日〜1月1日）は終了しました。新年の花火は祭りの12月29日の天候告知により1月1日00:00から12月31日18:00（前夜）に変更され、その夜に実施されました。1月1日06:10の日の出登山と08:00のトックク配布は中止となりました。城山日出峰は毎日06:00–18:00で開いており、毎月第1月曜（次は1月5日）が休みです。'],
                 ['仁川空港は今日混んでいますか？',
-                 '本日の混雑予想は引用していません — 出発·到着のライブボードは airport.kr にあります。仁川 06:00 KST：風360°4kt、CAVOK（10km以上）、−7℃、QNH '
-                 '1023hPa（METAR RKSI 012100Z、AMO 06:30晴れ、−7.5℃、北4kt）で、AMOの空港特報はありません。金海 06:00：風260°5kt、9,999m、SCT '
-                 '5,000ft、−2℃（AMO 晴れ時々曇り −2.0℃、西5kt）、特報なし。'],
+                 '本日の混雑予想は引用しません — ライブの出発·到着ボードは airport.kr です。仁川 12:00 KST：風320°14kt、9,999m、FEW 4,500ft、−4℃、QNH '
+                 '1025hPa（METAR RKSI 020300Z、AMO 12:30：晴れ時々曇り、−3.4℃、北西14kt）、AMO空港特報なし。仁川の出発ボード（12:28 '
+                 'KST読み取り）は12:00–12:59の時間帯に遅延（AK621 クアラルンプール行き、ZE631·TW281 沖縄行き、KE927 ミラノ行き、ZE647 '
+                 '福岡行き）があり、その時間帯の欠航はありません。金海 12:00：風310°8kt、9,999m、SCT 5,000ft、2℃、QNH 1022hPa（AMO '
+                 '12:00：晴れ時々曇り、2.0℃、北西8kt）、特報なし。金海ボード（12:26 KST読み取り）は事前欠航5便·遅延6便です。'],
                 ['今日の気象特報はありますか？',
-                 'はい — 注意報と1件の警報です。{time} '
-                 'KSTの気象庁特報現況（最新は06:20の第01-56号）では強風警報は鬱陵島·独島のみ（03:00から、解除予想3日夜）。大雪注意報は全北（扶安蝟島面、高敞、金堤·井邑·扶安（蝟島面を除く）、長水·任実、淳昌）、全南光州（光州西部·東部、潭陽、長城、和順、咸平、霊光（落月面を除く）、羅州東南部·西北部、谷城北部、務安北部·南部）、慶南（咸陽西北部）、鬱陵島·独島、済州山間です。忠南、大田、仁川甕津、済州市中山間·西帰浦市中山間は本日解除されました。強風注意報は江原、慶北、済州市西部·東部·北部·中山間と西帰浦市西部、巨文島·草島·莞島麗瑞島·黒山島·紅島 '
-                 '— 江原·慶北は今日の午後に解除されます。ソウルは寒波注意報（第12-355号）が出ています。'],
+                 'はい — 警報はなく注意報だけです。{time} '
+                 'KSTの気象庁特報現況（最新は11:50の第01-65号）に強風警報はありません。鬱陵島·独島は10:00に注意報へ下がりました（第01-61号）。大雪警報は全北（扶安蝟島面 11:30 '
+                 '第01-64号）、大雪注意報は忠南（泰安、保寧島嶼）、全北（高敞、井邑、扶安(蝟島面を除く)、群山玉島面(於青島を除く)、群山於青島）、全南光州（和順、咸平、霊光(落月面を除く)、霊光落月面、羅州東南部·西北部、務安北部·南部）、鬱陵島·独島、済州山間。強風注意報は江原、慶北、済州市西部·北部·東部·中山間と西帰浦市西部、全南島嶼（新安(黒山面を除く) '
+                 '11:50 第01-65号）、鬱陵島·独島。寒波警報は江原（鉄原 '
+                 '本日21:00から、三陟·高城·洪川·楊口山間）と奉化山間、寒波注意報はソウル、仁川（甕津を除く）、京畿、江原の一部、忠南（天安·鶏龍、公州·青陽·洪城 '
+                 '21:00から）、忠北、慶北、世宗北部。乾燥注意報は釜山·蔚山（10:00から 第01-61号）、江原東海岸、慶北。本日解除：金堤·長水 07:00、任実·淳昌·咸陽西北部 08:30、西海5島 '
+                 '10:00、光州市街地·潭陽·長城·谷城北部 09:30。予備特報はありません。'],
                 ['済州空港の便は今日平常に戻っていますか？',
-                 'ほぼ戻っています。韓国空港公社の2日ボード（06:37 KST読み取り）は、事前欠航1便（エア釜山 BX8686、08:50 金海行き）、欠航2便（ジンエアー LJ7824 07:55 群山行き — '
-                 '大韓航空 KE5256 共同運航 —、ジンエアー LJ7825 10:40 群山上り）、遅延2便（エアロK RF614 20:35 清州行き、ジンエアー LJ942 06:05 '
-                 '台北発）です。昨日の83便欠航は1月1日の分です。AMOの済州空港特報3件は2日20:00まで — ウインドシアー（離陸·着陸方向）と強風 — '
-                 'で、06:00観測はみぞれ5.2℃、北西18kt。出発前に航空会社へ確認してください。']],
+                 '落ち着いてはいません — 欠航9便·遅延10便です。韓国空港公社の2日ボード（12:25 KST読み取り、共同運航の重複を除く）は、事前欠航1便（エア釜山 BX8686 08:50 '
+                 '金海行き）、欠航9便（光州行き：大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 10:35／光州発：ティーウェイ '
+                 'TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30／群山発：ジンエアー LJ7825 '
+                 '10:40）、遅延10便（ティーウェイ TW710 11:50、TW714 12:35、イースター航空 ZE274 13:15 金浦行き／大韓航空 KE1075 12:25、イースター航空 ZE273 '
+                 '12:35、チェジュ航空 7C117 13:10、ジンエアー LJ6327 15:10 金浦発／大韓航空 KE1607 12:55 光州発、KE1567 12:55 大邱発／ティーウェイ TW687 '
+                 '12:05 台北行き）。共同運航の重複も含む全行では欠航15便·遅延20便。航空気象庁の済州空港特報（3件）は2日20:00まで — ウインドシアー（離陸·着陸方向）と強風 — '
+                 'で、12:00観測は曇りがち、6.0℃、北西18kt。出発前に航空会社へ確認を。']],
         'city': [['What to wear',
-                  '最高でも約−3℃、夜は−10℃で晴れ時々曇り、弱い北西の風：冬のコート、手袋、マフラー、氷でも滑りにくい靴を。日曜は小雪−2/−11℃（33%）なので手袋は手放せません。']],
+                  '最高でも約−3℃、夜は−10℃の晴れ、北西の風：冬のコート、手袋、マフラー、氷でも滑りにくい靴を。日曜は晴れ時々曇り −2/−11℃（35%）なので手袋は手放せません。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  'ソウルの本日1月2日の予報：晴れ時々曇り、最高−3℃·最低−10℃、降水確率0%。{time}時点おおむね晴れ−9℃（体感−9℃）、北西の風5km/h、湿度65%。日曜は小雪−2/−11℃（33%）']]]},
+                  'ソウルの本日1月2日の予報：晴れ、最高−3℃·最低−10℃、降水確率0%。{time}時点晴れ時々曇り −5℃（体感−9℃）、北西の風15km/h、湿度52%。日曜は晴れ時々曇り '
+                  '−2/−11℃（35%）']]]},
  'tw': {'for': '2027-01-02',
         'calm': False,
-        'title': '1/2（六）：無休館・忠南大雪解除・濟州僅山區',
-        'desc': '1 月 2 日（週六）已核對的 109 處沒有定期休館。大雪注意報為全北·全南光州·慶南·濟州山區·鬱陵島·獨島（忠南·濟州中山間已解除）；強風警報僅鬱陵島·獨島。晴時多雲 −3/−10°C。',
-        'h1': '首爾，{cjk_day}：無人休館，大雪注意報自忠南與濟州大半退去',
-        'badge': '今日 — 無定期休館：98 處營業・7 處有公告・4 處未確認 · 大雪注意報 全北（扶安蝟島面 06:20 第01-56號／高敞 06:00 第01-55號／金堤·井邑·扶安(除蝟島面) 04:40 第01-52號／長水·任實 '
-                 '04:00 第01-51號／淳昌 23:10 第01-41號）·全南光州（光州西部·東部·潭陽·長城·和順·咸平·靈光(除落月面)·羅州東南部·西北部·谷城北部·務安北部·南部 06:00 '
-                 '第01-55號）·慶南（咸陽西北部 05:50 第01-54號）·鬱陵島·獨島 03:00 第01-49號 · 濟州僅山區（中山間 06:00 解除 第01-55號）· 強風警報 鬱陵島·獨島（預計 3 '
-                 '日夜間解除）· 強風注意報 江原·慶北·濟州·全南島嶼 · 寒流注意報 首爾·仁川·京畿 · 濟州機場 事前取消 1·取消 2·延誤 2',
-        'sub': '核對於 {es_long} {time} KST。今天是 2027 年 1 月 2 日（週六），一年的第一個週末，已核對的 109 處今天沒有定期休館的店：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109 處（營業 98、有公告 7），其餘 4 處是每週核對的街邊點位。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
+        'title': '1/2（六）：無休館・西海岸大雪警報・濟州航班亂',
+        'desc': '1 月 2 日（週六）已核對的 109 處沒有定期休館。大雪警報 扶安蝟島面，大雪注意報 忠南·全北·全南光州·濟州山區，強風注意報 江原·慶北·濟州。濟州機場 事前取消 1·取消 9·延誤 10 班。',
+        'h1': '首爾，{cjk_day}：無人休館，大雪注意報移向西海岸，濟州航班大亂',
+        'badge': '今日 — 無定期休館：98 營業 · 7 公告 · 4 未確認 · 大雪警報 全北（扶安蝟島面 11:30 第01-64號）· 大雪注意報 忠南（泰安 11:30 第01-64號／保寧島嶼 11:10 '
+                 '第01-63號）、全北（高敞·井邑·扶安(除蝟島面)·群山玉島面(除於青島)·群山於青島 10:10 '
+                 '第01-62號）、全南光州（和順·咸平·靈光(除落月面)·羅州東南部·西北部·務安北部·南部；靈光落月面 09:30 第01-60號）、濟州山區·鬱陵島·獨島 · 無強風警報（鬱陵島·獨島 10:00 '
+                 '由警報降為注意報 第01-61號）· 強風注意報 江原·慶北·濟州·全南島嶼（新安 11:50 第01-65號）· 寒流警報 江原（鐵原）·奉化山區 · 寒流注意報 首爾·仁川·京畿 · 乾燥注意報 '
+                 '釜山·蔚山 10:00 第01-61號 · 濟州機場 事前取消1·取消9·延誤10（不計共用航班重複）',
+        'sub': '核對於 {es_long} {time} KST。今天是 2027 年 1 月 2 日（週六），一年的第一個週末，已核對的 109 處今天沒有定期休館的店：98 處營業、7 處有公告、4 '
+               '處未確認。本日每日核對確認 105/109 處（營業 98、有公告 7），其餘 4 處是每週核對的街邊點位。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
                '09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30；週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
                '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。N '
                '首爾塔觀景台自 1 月 1 日至 3 月 31 日休館（纜車 06:00–23:00）。首爾廣場滑冰場 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化門 '
                '18:00–23:00 與光化門市集 17:30–22:30（至 1 月 10 日）；清溪川首爾燈節 18:00–23:00（至 1 月 31 日）；首爾冬季慶典至 1 月 31 日。明天 1 月 3 '
                '日（日），六處週日休館的店休息 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大門市場（#10）、楊大將（#39）、大成排骨（#49）、珍珠家（#53）、金熙善濟州海女湯（#102）。e-Arrival '
                'Card 網站維護至 2027 年 1 月 25 日 — 請在機上填寫紙本入境卡；首爾交通公社公告 1 月 4 日（一）08:00 首爾站（4 號線）與 14:00 市廳（2 號線）有集會。天氣：{time} '
-               'KST 氣象廳特報現況（最新為今日 06:20 發布的第 01-56 號）顯示強風警報僅鬱陵島·獨島（03:00 起，預計 3 日夜間 21:00–24:00 解除）。大雪注意報涵蓋全北 — 扶安蝟島面自 '
-               '06:20 起（第 01-56 號）、高敞自 06:00 起（第 01-55 號）、金堤·井邑·扶安（除蝟島面）自 04:40 起（第 01-52 號）、長水·任實自 04:00 起（第 01-51 '
-               '號）、淳昌自 23:10 起（第 01-41 號）— 全南光州（光州西部·東部、潭陽、長城、和順、咸平、靈光（除落月面）、羅州東南部·西北部、谷城北部、務安北部·南部 06:00·第 01-55 '
-               '號）、慶南（咸陽西北部 05:50·第 01-54 號）、鬱陵島·獨島（03:00·第 01-49 號）、濟州山區（12 月 31 日 17:00 起·第 12-359 '
-               '號）。濟州市中山間·西歸浦市中山間的大雪注意報於 06:00 解除（第 01-55 號，1 月 1 日 03:30 發布·第 '
-               '01-9號），同時全北（完州·鎮安·茂朱·益山·全州·群山（除玉島面））也解除。忠南與大田的大雪注意報在夜間陸續解除：忠南（論山·錦山·扶餘·舒川·保寧（除島嶼）·保寧島嶼）05:10（第 01-53 '
-               '號）、忠南（公州·青陽·鷄龍·洪城東部）與大田 03:40（第 01-50 號，01:20 升為大雪警報的忠南（泰安·洪城西部）·第 01-44 號同時解除）、忠南（唐津·瑞山）02:30（第 01-46 '
-               '號）。第 01-45 號（02:20）大田、第 01-47 號（02:40）忠南（錦山）、第 01-48 號（02:50）全北（完州·鎮安·茂朱·益山）發布。第 01-49 '
-               '號（03:00）解除蔚山強風注意報，將鬱陵島·獨島升為強風警報（預計 3 日夜間 21:00–24:00）並發布大雪注意報，解除釜山外海風浪注意報（04:00 起），變更東海內側遠海風浪注意報。第 01-51 '
-               '號（04:00）全北（長水·任實·全州）、第 01-52 號（04:40）全北（金堤·井邑·扶安（除蝟島面））、第 01-54 號（05:50）慶南（咸陽西北部）發布。全北強風注意報如期於 03:00 '
-               '解除（第 01-42 號）。強風注意報持續於江原（束草·高城·襄陽平地·山區、平昌·旌善·洪川·麟蹄·江陵山區、江陵平地自 1 月 1 日 19:30 起，東海·三陟自 06:00 起；預計 2 日下午 '
-               '15:00–18:00 解除）、慶北（盈德·浦項·英陽·奉化山區、蔚珍平地·山區、慶州中北部·東部·南部自 01:00 起、慶州西部自 02:40 起；預計 2 '
-               '日下午解除）、濟州市西部·東部·西歸浦市西部（1 月 1 日 16:00 起）、濟州市北部·濟州市中山間（13:00 起）（預計 2 日夜間 21:00–24:00 '
-               '解除）、全南光州（巨文島·草島、莞島麗瑞島、黑山島·紅島自 13:00 起；預計 3 日清晨 03:00–06:00 '
-               '解除）。寒流警報涵蓋江原山區（三陟·高城·洪川·楊口）與慶北奉化山區；寒流注意報涵蓋首爾、仁川（除甕津）、京畿、江原部分地區（楊陽山區 1 日 10:00 追加·第 01-23 '
-               '號）、忠南（天安·鷄龍）、忠北、慶北、世宗北部（第 12-355 號；1 月 1 日已解除釜山·大邱·西海 5 島·濟州 7 '
-               '地區與慶南·慶北·全北部分）；乾燥注意報為江原東海岸與慶北（盈德·浦項·蔚珍山區、蔚珍平地）。04:00 的大雪預備特報（第 01-6 號）針對 06:00–12:00 '
-               '全北（高敞·井邑·扶安（除蝟島面））、全南光州（長城·咸平·靈光（除落月面）·務安北部·南部），06:00 前已全部轉為注意報（忠北（沃川·永同）解除）。首爾大致晴朗，{time} 時 −9°C（體感 '
-               '−9°C）、北西風 5km/h、濕度 65%；今日晴時多雲，最高 −3°C、最低 −10°C，降水 0%；週日陣雪 −2/−11°C（33%），週一雪 0/−6°C（53%）。機場 06:00 KST：濟州 '
-               '微弱雨夾雪、5°C、風 310° 18kt 陣風 30kt（280°–350°）、跑道 13·31 風切（METAR RKPC 012100Z；AMO：雨夾雪 5.2°C、體感 0.5°C、北西 '
-               '18kt、雲底 2,000ft）— 航空氣象廳機場特報在濟州生效中 3 件，至 2 日 20:00（風切起飛·降落方向、強風）。韓國機場公社 2 日看板（06:37 KST 讀取）：事前取消 1 班（釜山航空 '
-               'BX8686 08:50 往金海）、取消 2 班（真航空 LJ7824 07:55 往群山 — 大韓航空 KE5256 共用航班 — 與真航空 LJ7825 10:40 群山起飛）、延誤 2 班（Aero K '
-               'RF614 20:35 往清州、真航空 LJ942 06:05 台北起飛）。仁川：360° 4kt、CAVOK、−7°C（AMO 06:30 晴 −7.5°C·北 4kt·無特報）；金海：260° '
-               '5kt、9,999m、SCT 5,000ft、−2°C（AMO 06:00 晴時多雲 −2.0°C·西 5kt·無特報）。',
+               'KST 氣象廳特報現況（最新為今日 11:50 發布的第 01-65 號）沒有生效中的強風警報 — 鬱陵島·獨島於 10:00 由警報降為注意報（第 01-61 '
+               '號）。強風注意報涵蓋江原（東海·三陟·束草·高城·襄陽平地·山區、平昌山區、江陵平地·山區、旌善山區、洪川山區、麟蹄山區；預計 2 日下午 15:00–18:00 '
+               '解除）、慶北（盈德·浦項·英陽山區·奉化山區·蔚珍平地·山區·慶州中北部·東部·南部·西部；預計 2 日下午解除）、濟州市西部·北部·東部·中山間與西歸浦市西部（預計 2 日夜間 21:00–24:00 '
+               '解除）、全南光州（新安(除黑山面) 11:50 第 01-65 號；巨文島·草島、莞島麗瑞島、黑山島·紅島；預計 3 日清晨 03:00–06:00 解除）、鬱陵島·獨島（預計 3 日夜間 '
+               '21:00–24:00 解除）。大雪警報涵蓋全北（扶安蝟島面，11:30 升為警報，第 01-64 號）。大雪注意報涵蓋忠南（泰安 11:30 第 01-64 號；保寧島嶼 11:10 第 01-63 '
+               '號）、全北（高敞；井邑·扶安(除蝟島面)；群山玉島面(除於青島) 08:30 第 01-58 號；群山於青島 10:10 第 01-62 '
+               '號）、全南光州（和順、咸平、靈光(除落月面)、羅州東南部·西北部、務安北部·南部 06:00 第 01-55 號；靈光落月面 09:30 第 01-60 號）、鬱陵島·獨島（03:00 第 01-49 '
+               '號）、濟州山區（12 月 31 日 17:00 起·第 12-359 號）。06:20 之後解除：全北（金堤·長水）07:00（第 01-57 號）；全北（任實·淳昌）與慶南（咸陽西北部）08:30（第 '
+               '01-58 號）；西海5島（白翎島·大青島）08:50 發布（第 01-59 號）後於 10:00 解除（第 01-61 號）；光州西部·東部、潭陽、長城、谷城北部 09:30（第 01-60 '
+               '號）。寒流警報涵蓋江原（鐵原，10:00 變更，今日 21:00 生效，第 01-61 '
+               '號；三陟山區·高城山區·洪川山區·楊口山區）與奉化山區（慶北）；寒流注意報涵蓋首爾、仁川（除甕津）、京畿、江原部分（太白·寧越·橫城·原州·華川·春川、東海·束草·襄陽山區、平昌平地·山區、江陵山區、旌善平地·山區、洪川·楊口·麟蹄平地、麟蹄山區）、忠南（天安·鷄龍；公州·青陽·洪城東部·西部今日 '
+               '21:00 起，第 01-61 '
+               '號）、忠北、慶北（尚州·聞慶·醴泉·榮州·義城·青松·安東北部·東南部·西部、英陽平地·山區、奉化平地、蔚珍山區）、世宗北部。乾燥注意報涵蓋江原東海岸、慶北（盈德·浦項·蔚珍），以及 10:00 '
+               '起的釜山·蔚山（第 01-61 號）。沒有預備特報。首爾晴時多雲，{time} 時 −5°C（體感 −9°C），北西風 15km/h，濕度 52%；今日大致晴朗，最高 −3°C、最低 −10°C，降水 '
+               '0%；週日晴時多雲 −2/−11°C（35%），週一小雪 −1/−7°C（56%）。機場 12:00 KST：濟州多雲，6°C，風 310° 18kt 陣風 '
+               '33kt（260°–350°），所有跑道風切（METAR RKPC 020300Z；AMO 12:00：多雲，6.0°C，體感 1.1°C，北西 18kt，雲底 2,000ft）— 航空氣象廳機場特報在濟州 '
+               '3 件生效中，至 2 日 20:00：風切（起飛·降落方向）與強風。韓國機場公社 2 日看板（12:25 KST 讀取，不計共用航班重複）列 1 班事前取消（釜山航空 BX8686 08:50 往金海）、9 '
+               '班取消（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；光州起飛：德威航空 TW901 09:55、大韓航空 '
+               'KE1603 10:30、濟州航空 7C301 11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40）與 10 班延誤（往金浦：德威航空 TW710 '
+               '11:50、TW714 12:35、易斯達航空 ZE274 13:15；金浦起飛：大韓航空 KE1075 12:25、易斯達航空 ZE273 12:35、濟州航空 7C117 13:10、真航空 LJ6327 '
+               '15:10；光州起飛：大韓航空 KE1607 12:55；大邱起飛：大韓航空 KE1567 12:55；往台北：德威航空 TW687 12:05）。若連共用航班重複的每一行都計，取消 15 班（含事前取消 '
+               '1）、延誤 20 班。金海看板（12:26 KST 讀取）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 18:20 往金浦；BX8686 10:00 濟州起飛；BX8053 '
+               '17:45、BX8059 21:15 金浦起飛）與 6 班延誤（真航空 LJ721 13:30 往成田、LJ585 14:00 往清邁；越捷航空 VJ956 13:30 河內起飛；真航空 LJ504 '
+               '11:55 福岡起飛；大韓航空 KE1409 20:45 仁川起飛；釜山航空 BX8970 21:05 濟州起飛）。仁川：320° 14kt、9,999m、FEW 4,500ft、−4°C、QNH '
+               '1025hPa（METAR RKSI 020300Z；AMO 12:30：晴時多雲，−3.4°C，體感 −10.5°C，北西 14kt，無特報）；仁川 airport.kr 出發看板（12:28 KST '
+               '讀取）在 12:00–12:59 時段顯示延誤 — AK621 07:35 往吉隆坡、ZE631 11:25 與 TW281 11:50 往沖繩、KE927 12:15 往米蘭、ZE647 12:40 往福岡 '
+               '— 該時段無取消（不引用全日總數）。',
         'status_b': '今日 1 月 2 日（週六）：已核對的 109 處沒有定期休館；98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），4 '
                     '處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、國立中央博物館 '
                     '09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 '
                     '10:00–20:00、DDP 10:00–20:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 06:00–23:00）。首爾廣場滑冰場 '
                     '10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化門 18:00–23:00、光化門市集 17:30–22:30（至 1 月 10 日）；清溪川燈節 '
-                    '18:00–23:00（至 1 月 31 日）。天氣：強風警報僅鬱陵島·獨島（03:00 起，預計 3 日夜間解除）；大雪注意報涵蓋全北（扶安蝟島面 06:20·第 01-56 號、高敞 '
-                    '06:00、金堤·井邑·扶安（除蝟島面）04:40、長水·任實 04:00、淳昌 '
-                    '23:10）、全南光州（光州西部·東部·潭陽·長城·和順·咸平·靈光（除落月面）·羅州東南部·西北部·谷城北部·務安北部·南部 06:00）、慶南（咸陽西北部 '
-                    '05:50）、鬱陵島·獨島、僅濟州山區（濟州市中山間·西歸浦市中山間 06:00 解除·第 01-55 '
-                    '號；忠南·大田·仁川甕津·全北群山已解除）；強風注意報持續於江原·慶北·濟州·全南南部海岸與島嶼；寒流注意報涵蓋首爾·仁川（除甕津）·京畿與江原·忠南（天安·鷄龍）·忠北·慶北·世宗北部部分地區。濟州機場 '
-                    '06:00：微弱雨夾雪、5°C、風 310° 18kt 陣風 30kt、跑道 13·31 風切；AMO 特報 3 件至 2 日 20:00；2 日看板（06:37 KST）列出事前取消 1 '
-                    '班（BX8686 金海 08:50）、取消 2 班（LJ7824 07:55 往群山、LJ7825 10:40 群山起飛）、延誤 2 班；仁川、金海無特報。',
+                    '18:00–23:00（至 1 月 31 日）。天氣：沒有生效中的強風警報 — 鬱陵島·獨島於 10:00 降為注意報（第 01-61 '
+                    '號）。強風注意報涵蓋江原·慶北·濟州·全南南部海岸與島嶼（新安(除黑山面) 11:50 第 01-65 號）、鬱陵島·獨島；大雪警報涵蓋全北（扶安蝟島面 11:30 第 01-64 '
+                    '號）；大雪注意報涵蓋忠南（泰安 11:30、保寧島嶼 '
+                    '11:10）、全北（高敞、井邑、扶安(除蝟島面)、群山玉島面(除於青島)、群山於青島）、全南光州（和順、咸平、靈光(除落月面)、靈光落月面、羅州東南部·西北部、務安北部·南部）、鬱陵島·獨島、濟州山區；寒流警報涵蓋江原（鐵原今日 '
+                    '21:00 起、三陟·高城·洪川·楊口山區）與奉化山區；寒流注意報涵蓋首爾·仁川（除甕津）·京畿與江原·忠南（天安·鷄龍；公州·青陽·洪城 21:00 '
+                    '起）·忠北·慶北·世宗北部部分；乾燥注意報涵蓋釜山·蔚山（10:00 第 01-61 號）、江原東海岸、慶北。濟州機場 12:00：多雲，6°C，風 310° 18kt 陣風 '
+                    '33kt，所有跑道風切；AMO 特報 3 件至 2 日 20:00；2 日看板（12:25 KST，不計共用航班重複）列事前取消 1 班（BX8686 金海 08:50）、取消 9 班、延誤 10 '
+                    '班（每行都計則取消 15、延誤 20）；金海 事前取消 5·延誤 6；仁川與金海無特報。',
         'status_rows': [['今日 1/2（六）',
                          '無定期休館：98 營業・7 公告・4 未確認（2 日確認 105/109）。週六時間：國立中央博物館 09:30–21:00、MMCA 首爾 10:00–21:00、宗廟一般參觀 '
-                         '09:00–17:30、景福宮 09:00–17:00。N 首爾塔觀景台 1/1–3/31 休館。大雪注意報 全北·全南光州·慶南·濟州山區·鬱陵島·獨島，強風警報 '
-                         '鬱陵島·獨島，忠南·濟州中山間已解除。'],
+                         '09:00–17:30、景福宮 09:00–17:00。N 首爾塔觀景台 1/1–3/31 休館。大雪警報 扶安蝟島面；大雪注意報 西海岸·濟州山區·鬱陵島；強風注意報 '
+                         '江原·慶北·濟州。'],
                         ['明日 1/3（日）',
-                         '六處週日休館店休息（#1·10·39·49·53·102）；通仁市場 11:00–16:00 營業；陣雪 −2/−11°C（33%）。濟州強風注意報將於 2 日夜間 21:00–24:00 '
-                         '解除；江原·慶北於 2 日下午解除。'],
+                         '六處週日休館店休息（#1·10·39·49·53·102）；通仁市場 11:00–16:00 營業；晴時多雲 −2/−11°C（35%）。濟州強風注意報將於 2 日夜間 '
+                         '21:00–24:00 解除；江原·慶北於 2 日下午解除。'],
                         ['首爾天氣',
-                         '大致晴朗，{time} 時 −9°C（體感 −9°C），北西風 5km/h，濕度 65%；今日晴時多雲，最高 −3°C、最低 −10°C，降水 0%；日出 07:47、日落 17:24'],
+                         '晴時多雲，{time} 時 −5°C（體感 −9°C），北西風 15km/h，濕度 52%；今日大致晴朗，最高 −3°C、最低 −10°C，降水 0%；日出 07:47、日落 17:24'],
                         ['1/4（一）〜1/7（四）',
                          '1 月 4 日：#35·41·61·78 + 通仁便當咖啡廳（首爾交通公社集會 08:00 首爾站、14:00 市廳）。1 月 5 日：#14·22·67。1 月 6 '
                          '日：#96·101。1 月 7 日：無休館。']],
         'go_h': '今日時間與本週預定',
-        'go_lead': '1 月 2 日（週六）：無定期休館 — 98 營業・7 公告・4 未確認，忠南與濟州中山間的大雪注意報已解除，強風警報僅鬱陵島·獨島。',
+        'go_lead': '1 月 2 日（週六）：無定期休館 — 98 營業・7 公告・4 未確認，扶安蝟島面升為大雪警報，鬱陵島·獨島強風警報降為注意報，濟州機場取消 9 班、延誤 10 班。',
         'go': [['今日 1 月 2 日（週六）',
-                '無定期休館：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），4 處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 16:00）、德壽宮 '
-                '09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30，週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
+                '無定期休館：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），4 處街邊點位每週核對。週六時間：景福宮 09:00–17:00（最後入場 '
+                '16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30，週六不是定時導覽日）、國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 '
                 '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00（最後入場 19:00）、DDP 10:00–20:00。N '
                 '首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 06:00–23:00）。太宗臺免費接駁車 09:30–17:30（週三至週日）；札嘎其市場營業中（下次休市為 1 月 5 日週二）。'],
                ['首都圈與全國：特報現況',
-                '{time} KST 氣象廳特報現況（最新為 06:20 發布的第 01-56 號）：強風警報僅鬱陵島·獨島（03:00 起，預計 3 日夜間 21:00–24:00 解除）。大雪注意報：全北（扶安蝟島面 '
-                '06:20·第 01-56 號、高敞 06:00·第 01-55 號、金堤·井邑·扶安（除蝟島面）04:40·第 01-52 號、長水·任實 04:00·第 01-51 號、淳昌 23:10·第 01-41 '
-                '號）、全南光州（光州西部·東部·潭陽·長城·和順·咸平·靈光（除落月面）·羅州東南部·西北部·谷城北部·務安北部·南部 06:00·第 01-55 號）、慶南（咸陽西北部 05:50·第 01-54 '
-                '號）、鬱陵島·獨島（03:00·第 01-49 號）、濟州山區（12 月 31 日 17:00 起·第 12-359 '
-                '號）。解除：濟州市中山間·西歸浦市中山間與全北（完州·鎮安·茂朱·益山·全州·群山（除玉島面））06:00（第 01-55 號）、忠南（論山·錦山·扶餘·舒川·保寧（除島嶼）·保寧島嶼）05:10（第 '
-                '01-53 號）、忠南（公州·青陽·鷄龍·洪城東部）與大田 03:40（第 01-50 號，忠南（泰安·洪城西部）大雪警報於 01:20·第 01-44 號發布）、忠南（唐津·瑞山）02:30（第 '
-                '01-46 號）、蔚山強風注意報 03:00（第 01-49 號）。強風注意報：江原（束草·高城·襄陽平地·山區、平昌·旌善·洪川·麟蹄·江陵山區、江陵平地 1 月 1 日 19:30 起、東海·三陟 '
-                '06:00 起；預計 2 日下午 15:00–18:00 解除）、慶北（盈德·浦項·英陽·奉化山區、蔚珍平地·山區、慶州中北部·東部·南部 01:00 起、慶州西部 02:40 起；預計 2 '
-                '日下午解除）、濟州市西部·東部·西歸浦市西部（16:00）·濟州市北部·中山間（13:00）（預計 2 日夜間 21:00–24:00 解除）、全南光州（巨文島·草島、莞島麗瑞島、黑山島·紅島 13:00 '
-                '起；預計 3 日清晨 03:00–06:00 解除）。寒流警報：江原山區·奉化山區。寒流注意報：首爾·仁川（除甕津）·京畿·江原部分·忠南（天安·鷄龍）·忠北·慶北·世宗北部（第 12-355 '
-                '號）。乾燥注意報：江原東海岸·慶北（盈德·浦項·蔚珍山區、蔚珍平地）。04:00 的大雪預備特報（第 01-6 號）針對 06:00–12:00 '
-                '全北（高敞·井邑·扶安（除蝟島面））與全南光州（長城·咸平·靈光（除落月面）·務安北部·南部），06:00 前已全部轉為注意報。'],
+                '{time} KST 氣象廳特報現況（最新為 11:50 發布的第 01-65 '
+                '號）沒有生效中的強風警報。強風注意報：江原（東海·三陟·束草·高城·襄陽平地·山區、平昌·江陵·旌善·洪川·麟蹄山區、江陵平地；預計 2 日下午 15:00–18:00 '
+                '解除）、慶北（盈德·浦項·英陽山區·奉化山區·蔚珍平地·山區·慶州中北部·東部·南部·西部；預計 2 日下午解除）、濟州市西部·北部·東部·中山間與西歸浦市西部（預計 2 日夜間 21:00–24:00 '
+                '解除）、全南光州（新安(除黑山面) 11:50 第 01-65 號；巨文島·草島、莞島麗瑞島、黑山島·紅島；預計 3 日清晨解除）、鬱陵島·獨島（10:00 由警報降為注意報 第 01-61 號；預計 3 '
+                '日夜間解除）。大雪警報：全北（扶安蝟島面 11:30 第 01-64 號）。大雪注意報：忠南（泰安 11:30 第 01-64 號；保寧島嶼 11:10 第 01-63 '
+                '號）、全北（高敞、井邑、扶安(除蝟島面)、群山玉島面(除於青島) 08:30 第 01-58 號、群山於青島 10:10 第 01-62 '
+                '號）、全南光州（和順、咸平、靈光(除落月面)、羅州東南部·西北部、務安北部·南部 06:00 第 01-55 號；靈光落月面 09:30 第 01-60 號）、鬱陵島·獨島（03:00 第 01-49 '
+                '號）、濟州山區（12 月 31 日 17:00 起 第 12-359 號）。今日解除：全北（金堤·長水）07:00（第 01-57 號）；全北（任實·淳昌）與慶南（咸陽西北部）08:30（第 01-58 '
+                '號）；西海5島（白翎島·大青島）08:50 發布（第 01-59 號）後 10:00 解除（第 01-61 號）；光州西部·東部、潭陽、長城、谷城北部 09:30（第 01-60 '
+                '號）。寒流警報：江原（鐵原今日 21:00 起 第 01-61 號；三陟·高城·洪川·楊口山區）、奉化山區。寒流注意報：首爾、仁川（除甕津）、京畿、江原部分、忠南（天安·鷄龍；公州·青陽·洪城東部·西部今日 '
+                '21:00 起 第 01-61 號）、忠北、慶北、世宗北部。乾燥注意報：江原東海岸、慶北、釜山·蔚山（10:00 起 第 01-61 號）。無預備特報。首爾：晴時多雲，{time} 時 −5°C（體感 '
+                '−9°C），北西 15km/h，濕度 52%；今日大致晴朗 −3/−10°C、0%；週日晴時多雲 −2/−11°C（35%）。'],
                ['本週預定',
                 '1 月 3 日（日）：六處週日休館店 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大門市場（#10）、楊大將（#39）、大成排骨（#49）、珍珠家（#53）、金熙善濟州海女湯（#102）；通仁市場 '
                 '11:00–16:00 營業。1 月 4 日（一）：城山日出峰、生拌牛肉姊妹家、德壽宮、Leeum 休館，通仁便當咖啡廳也休息；首爾交通公社集會公告 首爾站（4 號線）08:00、市廳（2 '
                 '號線）14:00。1 月 5 日（二）：景福宮、宗廟、札嘎其市場。1 月 6 日（三）：萬丈窟、姊妹麵條。1 月 7 日（四）：無休館。'],
                ['今日濟州機場與各機場',
-                '濟州 06:00 KST：微弱雨夾雪、5°C、風 310° 18kt 陣風 30kt（280°–350°）、能見度 9,999m、FEW 2,000ft·BKN 3,500ft、QNH 1024hPa、跑道 '
-                '13·31 風切（METAR RKPC 012100Z，NOSIG）。AMO 06:00 觀測：雨夾雪、5.2°C（體感 0.5°C）、北西 18kt、能見度 10km 以上、雲底 '
-                '2,000ft。航空氣象廳機場特報在濟州生效中（{time} KST 再確認）：3 件 — 風切（起飛方向）與風切（降落方向）12 月 31 日 22:02〜1 月 2 日 20:00、強風 12 月 31 '
-                '日 21:00〜1 月 2 日 20:00。2 日班機（韓國機場公社看板，06:37 KST 讀取）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 2 班（真航空 LJ7824 '
-                '07:55 往群山 — 大韓航空 KE5256 共用航班 —、真航空 LJ7825 10:40 群山起飛）、延誤 2 班（Aero K RF614 20:35 往清州、真航空 LJ942 06:05 '
-                '台北起飛）。仁川 06:00：360° 4kt、CAVOK、−7°C、QNH 1023hPa（METAR RKSI 012100Z、AMO 06:30 晴、−7.5°C、體感 −10.9°C、北 '
-                '4kt），無 AMO 特報。金海 06:00：260° 5kt、9,999m、SCT 5,000ft、−2°C、QNH 1020hPa（METAR RKPK 012100Z、AMO 06:00 '
-                '晴時多雲、−2.0°C、體感 −7.8°C、西 5kt、雲底 5,000ft），無特報。仁川與金海的延誤·取消數字，若無 2 小時內的實測就不引用 — 請看 airport.kr 與 '
-                'airport.co.kr。'],
+                '濟州 12:00 KST：多雲，6°C，風 310° 18kt 陣風 33kt（260°–350°），能見度 9,999m，雲 FEW 2,000ft·BKN 4,000ft，QNH '
+                '1025hPa，所有跑道風切（METAR RKPC 020300Z；NOSIG）。AMO 12:00 觀測：多雲，6.0°C（體感 1.1°C），北西 18kt，能見度 10km 以上，雲底 '
+                '2,000ft。航空氣象廳機場特報在濟州生效中（{time} KST 再確認）：3 件 — 風切（起飛方向）與（降落方向）12 月 31 日 22:02 – 1 月 2 日 20:00；強風 12 月 31 '
+                '日 21:00 – 1 月 2 日 20:00。2 日班機（韓國機場公社看板，12:25 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 9 '
+                '班（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；光州起飛：德威航空 TW901 09:55、大韓航空 '
+                'KE1603 10:30、濟州航空 7C301 11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40）、延誤 10 班（往金浦：德威航空 TW710 '
+                '11:50、TW714 12:35、易斯達航空 ZE274 13:15；金浦起飛：大韓航空 KE1075 12:25、易斯達航空 ZE273 12:35、濟州航空 7C117 13:10、真航空 '
+                'LJ6327 15:10；光州起飛：大韓航空 KE1607 12:55；大邱起飛：大韓航空 KE1567 12:55；往台北：德威航空 TW687 12:05）。若每行都計（含共用航班重複）：取消 15 '
+                '班（含事前取消 1）、延誤 20 班。仁川 12:00：320° 14kt、9,999m、FEW 4,500ft、−4°C、QNH 1025hPa（METAR RKSI 020300Z；AMO '
+                '12:30：晴時多雲，−3.4°C，體感 −10.5°C，北西 14kt），無 AMO 特報；仁川出發看板（airport.kr，12:28 KST 讀取）在 12:00–12:59 '
+                '時段顯示延誤（AK621 往吉隆坡、ZE631 與 TW281 往沖繩、KE927 往米蘭、ZE647 往福岡），該時段無取消。金海 12:00：310° 8kt、9,999m、SCT '
+                '5,000ft、2°C、QNH 1022hPa（METAR RKPK 020300Z；AMO 12:00：晴時多雲，2.0°C，體感 −2.0°C，北西 8kt），無特報；金海看板（12:26 KST '
+                '讀取）列 5 班事前取消 — 釜山航空 BX8056 14:50 與 BX8064 18:20 往金浦、BX8686 10:00 濟州起飛、BX8053 17:45 與 BX8059 21:15 金浦起飛 '
+                '— 與 6 班延誤 — 真航空 LJ721 13:30 往成田、LJ585 14:00 往清邁、LJ504 11:55 福岡起飛；越捷航空 VJ956 13:30 河內起飛；大韓航空 KE1409 '
+                '20:45 仁川起飛；釜山航空 BX8970 21:05 濟州起飛。'],
                ['今日首爾',
                 '週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00（最後入場 '
                 '19:00）、DDP 10:00–20:00、德壽宮 09:00–21:00、景福宮 09:00–17:00（最後入場 16:00）、宗廟一般參觀 09:00–17:30（最後入場 '
@@ -3203,156 +3290,178 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                ['確認來源',
                 '氣象廳特報與特報現況（weather.go.kr）、航空氣象廳空港氣象與空港特報（amo.kma.go.kr）、濟州運航看板（airport.co.kr/jeju）、宮殿休館規則 — '
                 '各項目的出處連結在本頁末尾。']],
-        'wx_h': '首爾今日：晴時多雲，−3/−10°C，降水 0%',
-        'wx_b': '{time} 時大致晴朗，−9°C（體感 −9°C），北西風 5km/h，濕度 65%。今日（1 月 2 日）晴時多雲 — 最高 −3°C、最低 −10°C、降水機率 0%。週日陣雪 '
-                '−2/−11°C（33%），週一雪 0/−6°C（53%），週二晴 −2/−9°C（0%），週三雪 −1/−8°C（50%），週四晴 −4/−12°C（0%）。日出 07:47、日落 17:24。',
+        'wx_h': '首爾今日：大致晴朗，−3/−10°C，降水 0%',
+        'wx_b': '{time} 時晴時多雲，−5°C（體感 −9°C），北西風 15km/h，濕度 52%。今日（1 月 2 日）大致晴朗 — 最高 −3°C、最低 −10°C、降水機率 0%。週日晴時多雲 '
+                '−2/−11°C（35%），週一小雪 −1/−7°C（56%），週二晴 −2/−9°C（0%），週三雪 −1/−8°C（53%），週四晴 −4/−12°C（0%）。日出 07:47、日落 17:24。',
         'act': [['首爾・仁川・京畿天氣',
-                 '{time} KST 氣象廳特報現況（最新為 06:20 第 01-56 號）：強風警報僅鬱陵島·獨島（預計 3 日夜間解除）。大雪注意報 全北（扶安蝟島面 06:20·第 01-56 號、高敞 '
-                 '06:00、金堤·井邑·扶安（除蝟島面）04:40、長水·任實 04:00、淳昌 '
-                 '23:10）·全南光州（光州西部·東部·潭陽·長城·和順·咸平·靈光（除落月面）·羅州東南部·西北部·谷城北部·務安北部·南部 06:00）·慶南（咸陽西北部 05:50）·鬱陵島·獨島·濟州山區（中山間 '
-                 '06:00 解除·第 01-55 號；忠南·大田·全北群山·仁川甕津已解除）。強風注意報 江原（2 日下午解除）·慶北（2 日下午）·濟州市西部·東部·北部·中山間與西歸浦市西部（2 '
-                 '日夜間）·巨文島·草島·莞島麗瑞島·黑山島·紅島（3 日清晨）。蔚山於 03:00 解除。寒流注意報 首爾·仁川（除甕津）·京畿·江原部分·忠南（天安·鷄龍）·忠北·慶北·世宗北部。乾燥注意報 '
-                 '江原東海岸·慶北（盈德·浦項·蔚珍）。首爾：大致晴朗，{time} 時 −9°C（體感 −9°C），最高 −3°C、最低 −10°C，晴時多雲 0%。'],
+                 '{time} KST 氣象廳特報現況（最新為 11:50 的第 01-65 號）：無強風警報（鬱陵島·獨島 10:00 降為注意報 第 01-61 號）。強風注意報 江原·慶北（2 '
+                 '日下午解除）·濟州市西部·北部·東部·中山間與西歸浦市西部（2 日夜間解除）·全南島嶼（含新安(除黑山面) 11:50 第 01-65 號）·鬱陵島·獨島（3 日夜間解除）。大雪警報 全北（扶安蝟島面 '
+                 '11:30 第 01-64 號）。大雪注意報 忠南（泰安 11:30、保寧島嶼 11:10）·全北（高敞·井邑·扶安(除蝟島面)·群山玉島面(除於青島)·群山於青島 10:10 第 01-62 '
+                 '號）·全南光州（和順·咸平·靈光(除落月面)·羅州東南部·西北部·務安北部·南部；靈光落月面 09:30 第 01-60 號）·鬱陵島·獨島·濟州山區（解除：金堤·長水 07:00、任實·淳昌·咸陽西北部 '
+                 '08:30、西海5島 10:00、光州市區·潭陽·長城·谷城北部 09:30）。寒流警報 江原（鐵原 21:00 起）·奉化山區，寒流注意報 '
+                 '首爾·仁川（除甕津）·京畿·江原部分·忠南（天安·鷄龍；公州·青陽·洪城 21:00 起）·忠北·慶北·世宗北部，乾燥注意報 江原東海岸·慶北·釜山·蔚山（10:00 起 第 01-61 號）。'],
                 ['今日首爾',
-                 '無定期休館：98 處營業・7 處有公告・4 處未確認。景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、國立中央博物館 '
-                 '09:30–21:00、MMCA 首爾 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00。N 首爾塔纜車 06:00–23:00（觀景台 '
-                 '1/1–3/31 休館）。首爾廣場滑冰場 10:00–00:30、Seoul Light 光化門 18:00–23:00、光化門市集 17:30–22:30、清溪川燈節 18:00–23:00。'],
+                 '無定期休館：98 處營業・7 處有公告・4 處未確認。景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 '
+                 '16:30）、國立中央博物館 09:30–21:00、MMCA 首爾 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族館 10:00–20:00。N 首爾塔纜車 '
+                 '06:00–23:00（觀景台 1/1–3/31 休館）。首爾廣場滑冰場 10:00–00:30、Seoul Light 光化門 18:00–23:00、光化門市集 17:30–22:30、清溪川燈節 '
+                 '18:00–23:00。'],
                 ['今日濟州機場',
-                 '濟州 06:00：微弱雨夾雪、5°C、風 310° 18kt 陣風 30kt、跑道 13·31 風切（METAR RKPC 012100Z）。AMO 特報 3 件至 2 日 20:00 — '
-                 '風切（起飛·降落方向）與強風（AMO 06:00：雨夾雪 5.2°C、北西 18kt）。2 日看板（06:37 KST 讀取）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 2 '
-                 '班（真航空 LJ7824 07:55 往群山、LJ7825 10:40 群山起飛）、延誤 2 班（Aero K RF614 20:35 往清州、真航空 LJ942 06:05 '
-                 '台北起飛）。出發前請向航空公司確認。'],
+                 '濟州 12:00：多雲，6°C，風 310° 18kt 陣風 33kt，所有跑道風切（METAR RKPC 020300Z）；AMO 特報 3 件至 2 日 20:00 — '
+                 '風切（起飛·降落方向）與強風（AMO 12:00：多雲，6.0°C，北西 18kt）。KAC 2 日看板（12:25 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 BX8686 08:50 '
+                 '往金海）、取消 9 班（大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35 往光州；德威航空 TW901 '
+                 '09:55、大韓航空 KE1603 10:30、濟州航空 7C301 11:00、大韓航空 KE1605 11:30 光州起飛；真航空 LJ7825 10:40 群山起飛）、延誤 10 班（德威航空 '
+                 'TW710 11:50、TW714 12:35、易斯達航空 ZE274 13:15 往金浦；大韓航空 KE1075 12:25、易斯達航空 ZE273 12:35、濟州航空 7C117 13:10、真航空 '
+                 'LJ6327 15:10 金浦起飛；大韓航空 KE1607 12:55 光州起飛、KE1567 12:55 大邱起飛；德威航空 TW687 12:05 往台北）。若每行都計（含共用航班重複）：取消 15 '
+                 '班、延誤 20 班。出發前請向航空公司確認。'],
                 ['明日（日）',
                  '六處週日休館店休息 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大門市場（#10）、楊大將（#39）、大成排骨（#49）、珍珠家（#53）、金熙善濟州海女湯（#102）。通仁市場 '
-                 '11:00–16:00 營業。陣雪 −2/−11°C（33%）。']],
+                 '11:00–16:00 營業。晴時多雲 −2/−11°C（35%）。']],
         'faq': [['姊妹麵條今天有開嗎？',
                  '有。濟州市的姊妹麵條每週三休息，所以今天 1 月 2 日（週六）營業 09:00–18:00（14:30〜16:10 休息，最後點餐 17:50），下次週三休息是 1 月 6 日。避開午餐時間排隊較短。'],
                 ['今天有休息的地方嗎？',
                  '沒有。已核對的 109 處今天 1 月 2 日（週六）沒有定期休館的店：98 處營業、7 處有公告、4 處未確認。本日每日核對確認 105/109（營業 98、有公告 7），其餘 4 '
-                 '處是每週核對的街邊點位。週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 '
-                 '16:30）、景福宮 09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 '
-                 '06:00–23:00）。清單免費、不需帳號。'],
+                 '處是每週核對的街邊點位。週六時間：國立中央博物館 09:30–21:00（週六夜間開放）、MMCA 首爾 10:00–21:00、宗廟一般參觀 09:00–17:30（最後入場 16:30）、景福宮 '
+                 '09:00–17:00（最後入場 16:00）、德壽宮 09:00–21:00。N 首爾塔觀景台 1 月 1 日–3 月 31 日休館（纜車 06:00–23:00）。清單免費、不需帳號。'],
                 ['城山日出祭的煙火是幾點？',
                  '第 34 屆城山日出祭（濟州西歸浦城山日出峰，12 月 31 日至 1 月 1 日）已結束。新年煙火依祭典 12 月 29 日的天氣公告由 1 月 1 日 00:00 改至 12 月 31 日 '
                  '18:00（前夜）並於當晚施放；1 月 1 日 06:10 迎日出登山與 08:00 年糕湯分享取消。城山日出峰每日 06:00–18:00 開放，每月第一個週一休（下次 1 月 5 日）。'],
                 ['仁川機場今天擠嗎？',
-                 '我們不引用今天的擁擠預測 — 出發·到達即時看板在 airport.kr。仁川 06:00 KST：風 360° 4kt、CAVOK（10km 以上）、−7°C、QNH 1023hPa（METAR '
-                 'RKSI 012100Z、AMO 06:30 晴、−7.5°C、北 4kt），無 AMO 機場特報。金海 06:00：風 260° 5kt、9,999m、SCT 5,000ft、−2°C（AMO 晴時多雲 '
-                 '−2.0°C、西 5kt），無特報。'],
+                 '今日不引用擁擠預測 — 即時出發·到達看板在 airport.kr。仁川 12:00 KST：風 320° 14kt、9,999m、FEW 4,500ft、−4°C、QNH 1025hPa（METAR '
+                 'RKSI 020300Z；AMO 12:30：晴時多雲，−3.4°C，北西 14kt），無 AMO 機場特報；仁川出發看板（12:28 KST 讀取）在 12:00–12:59 時段顯示延誤（AK621 '
+                 '往吉隆坡、ZE631 與 TW281 往沖繩、KE927 往米蘭、ZE647 往福岡）。金海 12:00：風 310° 8kt、9,999m、SCT 5,000ft、2°C、QNH 1022hPa（AMO '
+                 '12:00：晴時多雲，2.0°C，北西 8kt），無特報；金海看板（12:26 KST 讀取）列 5 班事前取消、6 班延誤。'],
                 ['今天有氣象特報嗎？',
-                 '有 — 注意報與 1 件警報。{time} KST 氣象廳特報現況（最新為 06:20 第 01-56 號）強風警報僅鬱陵島·獨島（03:00 起，預計 3 '
-                 '日夜間解除）。大雪注意報涵蓋全北（扶安蝟島面、高敞、金堤·井邑·扶安（除蝟島面）、長水·任實、淳昌）、全南光州（光州西部·東部、潭陽、長城、和順、咸平、靈光（除落月面）、羅州東南部·西北部、谷城北部、務安北部·南部）、慶南（咸陽西北部）、鬱陵島·獨島、濟州山區。忠南、大田、仁川甕津、濟州市中山間·西歸浦市中山間今日已解除。強風注意報涵蓋江原、慶北、濟州市西部·東部·北部·中山間與西歸浦市西部、巨文島·草島·莞島麗瑞島·黑山島·紅島 '
-                 '— 江原·慶北於今日下午解除。首爾有寒流注意報（第 12-355 號）。'],
+                 '有 — 沒有警報，只有注意報。{time} KST 氣象廳特報現況（最新為 11:50 的第 01-65 號）沒有強風警報；鬱陵島·獨島於 10:00 降為注意報（第 01-61 '
+                 '號）。大雪警報涵蓋全北（扶安蝟島面 11:30 第 01-64 '
+                 '號），大雪注意報涵蓋忠南（泰安、保寧島嶼）、全北（高敞、井邑、扶安(除蝟島面)、群山玉島面(除於青島)、群山於青島）、全南光州（和順、咸平、靈光(除落月面)、靈光落月面、羅州東南部·西北部、務安北部·南部）、鬱陵島·獨島、濟州山區。強風注意報涵蓋江原、慶北、濟州市西部·北部·東部·中山間與西歸浦市西部、全南島嶼（新安(除黑山面) '
+                 '11:50 第 01-65 號）、鬱陵島·獨島。寒流警報涵蓋江原（鐵原今日 21:00 '
+                 '起、三陟·高城·洪川·楊口山區）與奉化山區；寒流注意報涵蓋首爾、仁川（除甕津）、京畿、江原部分、忠南（天安·鷄龍；公州·青陽·洪城 21:00 '
+                 '起）、忠北、慶北、世宗北部；乾燥注意報涵蓋釜山·蔚山（10:00 起 第 01-61 號）、江原東海岸、慶北。今日解除：金堤·長水 07:00、任實·淳昌·咸陽西北部 08:30、西海5島 '
+                 '10:00、光州市區·潭陽·長城·谷城北部 09:30。無預備特報。'],
                 ['濟州機場的班機今天恢復正常了嗎？',
-                 '大致恢復。韓國機場公社 2 日看板（06:37 KST 讀取）列出事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 2 班（真航空 LJ7824 07:55 往群山 — 大韓航空 '
-                 'KE5256 共用航班 —、真航空 LJ7825 10:40 群山起飛）、延誤 2 班（Aero K RF614 20:35 往清州、真航空 LJ942 06:05 台北起飛）。昨天的 83 班取消是 1 '
-                 '月 1 日的。AMO 濟州機場特報 3 件至 2 日 20:00 — 風切（起飛·降落方向）與強風 — 06:00 觀測為雨夾雪 5.2°C、北西 18kt。出發前請向航空公司確認。']],
-        'city': [['What to wear', '最高約 −3°C、夜間 −10°C，晴時多雲與微弱北西風：請備冬季外套、手套、圍巾與防滑鞋。週日陣雪 −2/−11°C（33%），手套先別收。']],
+                 '已不安靜：取消 9 班、延誤 10 班。韓國機場公社 2 日看板（12:25 KST 讀取，不計共用航班重複）列 1 班事前取消 — 釜山航空 BX8686，08:50 往金海 — 9 '
+                 '班取消（往光州：大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；光州起飛：德威航空 TW901 '
+                 '09:55、大韓航空 KE1603 10:30、濟州航空 7C301 11:00、大韓航空 KE1605 11:30；群山起飛：真航空 LJ7825 10:40）與 10 班延誤（德威航空 TW710 '
+                 '11:50、TW714 12:35、易斯達航空 ZE274 13:15 往金浦；大韓航空 KE1075 12:25、易斯達航空 ZE273 12:35、濟州航空 7C117 13:10、真航空 '
+                 'LJ6327 15:10 金浦起飛；大韓航空 KE1607 12:55 光州起飛、KE1567 12:55 大邱起飛；德威航空 TW687 12:05 往台北）。若每行都計（含共用航班重複）：取消 15 '
+                 '班、延誤 20 班。航空氣象廳濟州機場特報（3 件）至 2 日 20:00 — 風切（起飛·降落方向）與強風 — 12:00 觀測為多雲，6.0°C，北西 18kt。出發前請向航空公司確認。']],
+        'city': [['What to wear', '最高約 −3°C、夜間 −10°C，大致晴朗與北西風：請備冬季外套、手套、圍巾與防滑鞋。週日晴時多雲 −2/−11°C（35%），手套先別收。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '首爾今日 1 月 2 日預報：晴時多雲，最高 −3°C、最低 −10°C，降水機率 0%；{time} 時大致晴朗 −9°C（體感 −9°C），北西風 5km/h，濕度 65%；週日陣雪 '
-                  '−2/−11°C（33%）']]]},
+                  '首爾今日 1 月 2 日預報：大致晴朗，最高 −3°C、最低 −10°C，降水機率 0%；{time} 時晴時多雲 −5°C（體感 −9°C），北西風 15km/h，濕度 52%；週日晴時多雲 '
+                  '−2/−11°C（35%）']]]},
  'cn': {'for': '2027-01-02',
         'calm': False,
-        'title': '1/2（周六）：无休馆·忠南大雪解除·济州仅山区',
-        'desc': '1 月 2 日（周六）已核对的 109 处没有定期休馆。大雪注意报为全北·全南光州·庆南·济州山区·郁陵岛·独岛（忠南·济州中山间已解除）；强风警报仅郁陵岛·独岛。晴间多云 −3/−10°C。',
-        'h1': '首尔，{cjk_day}：无人休馆，大雪注意报自忠南与济州大半退去',
-        'badge': '今日 — 无定期休馆：98 处营业・7 处有公告・4 处未确认 · 大雪注意报 全北（扶安蝟岛面 06:20 第01-56号／高敞 06:00 第01-55号／金堤·井邑·扶安(除蝟岛面) 04:40 第01-52号／长水·任实 '
-                 '04:00 第01-51号／淳昌 23:10 第01-41号）·全南光州（光州西部·东部·潭阳·长城·和顺·咸平·灵光(除落月面)·罗州东南部·西北部·谷城北部·务安北部·南部 06:00 '
-                 '第01-55号）·庆南（咸阳西北部 05:50 第01-54号）·郁陵岛·独岛 03:00 第01-49号 · 济州仅山区（中山间 06:00 解除 第01-55号）· 强风警报 郁陵岛·独岛（预计 3 '
-                 '日夜间解除）· 强风注意报 江原·庆北·济州·全南岛屿 · 寒潮注意报 首尔·仁川·京畿 · 济州机场 事前取消 1·取消 2·延误 2',
-        'sub': '核对于 {es_long} {time} KST。今天是 2027 年 1 月 2 日（周六），一年的第一个周末，已核对的 109 处今天没有定期休馆的店：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109 处（营业 98、有公告 7），其余 4 处是每周核对的街边点位。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
+        'title': '1/2（周六）：无休馆·西海岸大雪警报·济州航班乱',
+        'desc': '1 月 2 日（周六）已核对的 109 处没有定期休馆。大雪警报 扶安蝟岛面，大雪注意报 忠南·全北·全南光州·济州山区，强风注意报 江原·庆北·济州。济州机场 事前取消 1·取消 9·延误 10 班。',
+        'h1': '首尔，{cjk_day}：无人休馆，大雪注意报移向西海岸，济州航班大乱',
+        'badge': '今日 — 无定期休馆：98 营业 · 7 公告 · 4 未确认 · 大雪警报 全北（扶安蝟岛面 11:30 第01-64号）· 大雪注意报 忠南（泰安 11:30 第01-64号／保宁岛屿 11:10 '
+                 '第01-63号）、全北（高敞·井邑·扶安(除蝟岛面)·群山玉岛面(除於青岛)·群山於青岛 10:10 '
+                 '第01-62号）、全南光州（和顺·咸平·灵光(除落月面)·罗州东南部·西北部·务安北部·南部；灵光落月面 09:30 第01-60号）、济州山区·郁陵岛·独岛 · 无强风警报（郁陵岛·独岛 10:00 '
+                 '由警报降为注意报 第01-61号）· 强风注意报 江原·庆北·济州·全南岛屿（新安 11:50 第01-65号）· 寒潮警报 江原（铁原）·奉化山区 · 寒潮注意报 首尔·仁川·京畿 · 干燥注意报 '
+                 '釜山·蔚山 10:00 第01-61号 · 济州机场 事前取消1·取消9·延误10（不计共用航班重复）',
+        'sub': '核对于 {es_long} {time} KST。今天是 2027 年 1 月 2 日（周六），一年的第一个周末，已核对的 109 处今天没有定期休馆的店：98 处营业、7 处有公告、4 '
+               '处未确认。本日每日核对确认 105/109 处（营业 98、有公告 7），其余 4 处是每周核对的街边点位。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
                '09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30；周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
                '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。N '
                '首尔塔观景台自 1 月 1 日至 3 月 31 日休馆（缆车 06:00–23:00）。首尔广场滑冰场 10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化门 '
                '18:00–23:00 与光化门市集 17:30–22:30（至 1 月 10 日）；清溪川首尔灯节 18:00–23:00（至 1 月 31 日）；首尔冬季庆典至 1 月 31 日。明天 1 月 3 '
                '日（周日），六处周日休馆的店休息 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大门市场（#10）、杨大将（#39）、大成排骨（#49）、珍珠家（#53）、金熙善济州海女汤（#102）。e-Arrival '
                'Card 网站维护至 2027 年 1 月 25 日 — 请在机上填写纸质入境卡；首尔交通公社公告 1 月 4 日（周一）08:00 首尔站（4 号线）与 14:00 市厅（2 '
-               '号线）有集会。天气：{time} KST 气象厅特报现况（最新为今日 06:20 发布的第 01-56 号）显示强风警报仅郁陵岛·独岛（03:00 起，预计 3 日夜间 21:00–24:00 '
-               '解除）。大雪注意报涵盖全北 — 扶安蝟岛面自 06:20 起（第 01-56 号）、高敞自 06:00 起（第 01-55 号）、金堤·井邑·扶安（除蝟岛面）自 04:40 起（第 01-52 '
-               '号）、长水·任实自 04:00 起（第 01-51 号）、淳昌自 23:10 起（第 01-41 号）— '
-               '全南光州（光州西部·东部、潭阳、长城、和顺、咸平、灵光（除落月面）、罗州东南部·西北部、谷城北部、务安北部·南部 06:00·第 01-55 号）、庆南（咸阳西北部 05:50·第 01-54 '
-               '号）、郁陵岛·独岛（03:00·第 01-49 号）、济州山区（12 月 31 日 17:00 起·第 12-359 号）。济州市中山间·西归浦市中山间的大雪注意报于 06:00 解除（第 01-55 号，1 '
-               '月 1 日 03:30 发布·第 '
-               '01-9号），同时全北（完州·镇安·茂朱·益山·全州·群山（除玉岛面））也解除。忠南与大田的大雪注意报在夜间陆续解除：忠南（论山·锦山·扶余·舒川·保宁（除岛屿）·保宁岛屿）05:10（第 01-53 '
-               '号）、忠南（公州·青阳·鸡龙·洪城东部）与大田 03:40（第 01-50 号，01:20 升为大雪警报的忠南（泰安·洪城西部）·第 01-44 号同时解除）、忠南（唐津·瑞山）02:30（第 01-46 '
-               '号）。第 01-45 号（02:20）大田、第 01-47 号（02:40）忠南（锦山）、第 01-48 号（02:50）全北（完州·镇安·茂朱·益山）发布。第 01-49 '
-               '号（03:00）解除蔚山强风注意报，将郁陵岛·独岛升为强风警报（预计 3 日夜间 21:00–24:00）并发布大雪注意报，解除釜山外海风浪注意报（04:00 起），变更东海内侧远海风浪注意报。第 01-51 '
-               '号（04:00）全北（长水·任实·全州）、第 01-52 号（04:40）全北（金堤·井邑·扶安（除蝟岛面））、第 01-54 号（05:50）庆南（咸阳西北部）发布。全北强风注意报如期于 03:00 '
-               '解除（第 01-42 号）。强风注意报持续于江原（束草·高城·襄阳平地·山区、平昌·旌善·洪川·麟蹄·江陵山区、江陵平地自 1 月 1 日 19:30 起，东海·三陟自 06:00 起；预计 2 日下午 '
-               '15:00–18:00 解除）、庆北（盈德·浦项·英阳·奉化山区、蔚珍平地·山区、庆州中北部·东部·南部自 01:00 起、庆州西部自 02:40 起；预计 2 '
-               '日下午解除）、济州市西部·东部·西归浦市西部（1 月 1 日 16:00 起）、济州市北部·济州市中山间（13:00 起）（预计 2 日夜间 21:00–24:00 '
-               '解除）、全南光州（巨文岛·草岛、莞岛丽瑞岛、黑山岛·红岛自 13:00 起；预计 3 日清晨 03:00–06:00 '
-               '解除）。寒潮警报涵盖江原山区（三陟·高城·洪川·杨口）与庆北奉化山区；寒潮注意报涵盖首尔、仁川（除瓮津）、京畿、江原部分地区（杨阳山区 1 日 10:00 追加·第 01-23 '
-               '号）、忠南（天安·鸡龙）、忠北、庆北、世宗北部（第 12-355 号；1 月 1 日已解除釜山·大邱·西海 5 岛·济州 7 '
-               '个地区与庆南·庆北·全北部分）；干燥注意报为江原东海岸与庆北（盈德·浦项·蔚珍山区、蔚珍平地）。04:00 的大雪预备特报（第 01-6 号）针对 06:00–12:00 '
-               '全北（高敞·井邑·扶安（除蝟岛面））、全南光州（长城·咸平·灵光（除落月面）·务安北部·南部），06:00 前已全部转为注意报（忠北（沃川·永同）解除）。首尔大致晴朗，{time} 时 −9°C（体感 '
-               '−9°C）、西北风 5km/h、湿度 65%；今日晴间多云，最高 −3°C、最低 −10°C，降水 0%；周日阵雪 −2/−11°C（33%），周一雪 0/−6°C（53%）。机场 06:00 KST：济州 '
-               '微弱雨夹雪、5°C、风 310° 18kt 阵风 30kt（280°–350°）、跑道 13·31 风切（METAR RKPC 012100Z；AMO：雨夹雪 5.2°C、体感 0.5°C、西北风 '
-               '18kt、云底 2,000ft）— 航空气象厅机场特报在济州生效中 3 件，至 2 日 20:00（风切起飞·降落方向、强风）。韩国机场公社 2 日看板（06:37 KST 读取）：事前取消 1 班（釜山航空 '
-               'BX8686 08:50 往金海）、取消 2 班（真航空 LJ7824 07:55 往群山 — 大韩航空 KE5256 共用航班 — 与真航空 LJ7825 10:40 群山起飞）、延误 2 班（Aero K '
-               'RF614 20:35 往清州、真航空 LJ942 06:05 台北起飞）。仁川：360° 4kt、CAVOK、−7°C（AMO 06:30 晴 −7.5°C·北 4kt·无特报）；金海：260° '
-               '5kt、9,999m、SCT 5,000ft、−2°C（AMO 06:00 晴间多云 −2.0°C·西 5kt·无特报）。',
+               '号线）有集会。天气：{time} KST 气象厅特报现况（最新为今日 11:50 发布的第 01-65 号）没有生效中的强风警报 — 郁陵岛·独岛于 10:00 由警报降为注意报（第 01-61 '
+               '号）。强风注意报涵盖江原（东海·三陟·束草·高城·襄阳平地·山区、平昌山区、江陵平地·山区、旌善山区、洪川山区、麟蹄山区；预计 2 日下午 15:00–18:00 '
+               '解除）、庆北（盈德·浦项·英阳山区·奉化山区·蔚珍平地·山区·庆州中北部·东部·南部·西部；预计 2 日下午解除）、济州市西部·北部·东部·中山间与西归浦市西部（预计 2 日夜间 21:00–24:00 '
+               '解除）、全南光州（新安(除黑山面) 11:50 第 01-65 号；巨文岛·草岛、莞岛丽瑞岛、黑山岛·红岛；预计 3 日清晨 03:00–06:00 解除）、郁陵岛·独岛（预计 3 日夜间 '
+               '21:00–24:00 解除）。大雪警报涵盖全北（扶安蝟岛面，11:30 升为警报，第 01-64 号）。大雪注意报涵盖忠南（泰安 11:30 第 01-64 号；保宁岛屿 11:10 第 01-63 '
+               '号）、全北（高敞；井邑·扶安(除蝟岛面)；群山玉岛面(除於青岛) 08:30 第 01-58 号；群山於青岛 10:10 第 01-62 '
+               '号）、全南光州（和顺、咸平、灵光(除落月面)、罗州东南部·西北部、务安北部·南部 06:00 第 01-55 号；灵光落月面 09:30 第 01-60 号）、郁陵岛·独岛（03:00 第 01-49 '
+               '号）、济州山区（12 月 31 日 17:00 起·第 12-359 号）。06:20 之后解除：全北（金堤·长水）07:00（第 01-57 号）；全北（任实·淳昌）与庆南（咸阳西北部）08:30（第 '
+               '01-58 号）；西海5岛（白翎岛·大青岛）08:50 发布（第 01-59 号）后于 10:00 解除（第 01-61 号）；光州西部·东部、潭阳、长城、谷城北部 09:30（第 01-60 '
+               '号）。寒潮警报涵盖江原（铁原，10:00 变更，今日 21:00 生效，第 01-61 '
+               '号；三陟山区·高城山区·洪川山区·杨口山区）与奉化山区（庆北）；寒潮注意报涵盖首尔、仁川（除瓮津）、京畿、江原部分（太白·宁越·横城·原州·华川·春川、东海·束草·襄阳山区、平昌平地·山区、江陵山区、旌善平地·山区、洪川·杨口·麟蹄平地、麟蹄山区）、忠南（天安·鸡龙；公州·青阳·洪城东部·西部今日 '
+               '21:00 起，第 01-61 '
+               '号）、忠北、庆北（尚州·闻庆·醴泉·荣州·义城·青松·安东北部·东南部·西部、英阳平地·山区、奉化平地、蔚珍山区）、世宗北部。干燥注意报涵盖江原东海岸、庆北（盈德·浦项·蔚珍），以及 10:00 '
+               '起的釜山·蔚山（第 01-61 号）。没有预备特报。首尔晴间多云，{time} 时 −5°C（体感 −9°C），西北风 15km/h，湿度 52%；今日大致晴朗，最高 −3°C、最低 −10°C，降水 '
+               '0%；周日晴间多云 −2/−11°C（35%），周一阵雪 −1/−7°C（56%）。机场 12:00 KST：济州多云，6°C，风 310° 18kt 阵风 '
+               '33kt（260°–350°），所有跑道风切（METAR RKPC 020300Z；AMO 12:00：多云，6.0°C，体感 1.1°C，西北风 18kt，云底 2,000ft）— 航空气象厅机场特报在济州 '
+               '3 件生效中，至 2 日 20:00：风切（起飞·降落方向）与强风。韩国机场公社 2 日看板（12:25 KST 读取，不计共用航班重复）列 1 班事前取消（釜山航空 BX8686 08:50 往金海）、9 '
+               '班取消（往光州：大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；光州起飞：德威航空 TW901 09:55、大韩航空 '
+               'KE1603 10:30、济州航空 7C301 11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40）与 10 班延误（往金浦：德威航空 TW710 '
+               '11:50、TW714 12:35、易斯达航空 ZE274 13:15；金浦起飞：大韩航空 KE1075 12:25、易斯达航空 ZE273 12:35、济州航空 7C117 13:10、真航空 LJ6327 '
+               '15:10；光州起飞：大韩航空 KE1607 12:55；大邱起飞：大韩航空 KE1567 12:55；往台北：德威航空 TW687 12:05）。若连共用航班重复的每一行都计，取消 15 班（含事前取消 '
+               '1）、延误 20 班。金海看板（12:26 KST 读取）列 5 班事前取消（釜山航空 BX8056 14:50、BX8064 18:20 往金浦；BX8686 10:00 济州起飞；BX8053 '
+               '17:45、BX8059 21:15 金浦起飞）与 6 班延误（真航空 LJ721 13:30 往成田、LJ585 14:00 往清迈；越捷航空 VJ956 13:30 河内起飞；真航空 LJ504 '
+               '11:55 福冈起飞；大韩航空 KE1409 20:45 仁川起飞；釜山航空 BX8970 21:05 济州起飞）。仁川：320° 14kt、9,999m、FEW 4,500ft、−4°C、QNH '
+               '1025hPa（METAR RKSI 020300Z；AMO 12:30：晴间多云，−3.4°C，体感 −10.5°C，西北风 14kt，无特报）；仁川 airport.kr 出发看板（12:28 KST '
+               '读取）在 12:00–12:59 时段显示延误 — AK621 07:35 往吉隆坡、ZE631 11:25 与 TW281 11:50 往冲绳、KE927 12:15 往米兰、ZE647 12:40 往福冈 '
+               '— 该时段无取消（不引用全日总数）。',
         'status_b': '今日 1 月 2 日（周六）：已核对的 109 处没有定期休馆；98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），4 '
                     '处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、国立中央博物馆 '
                     '09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 '
                     '10:00–20:00、DDP 10:00–20:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 06:00–23:00）。首尔广场滑冰场 '
                     '10:00–00:30（₩1,000，至 2 月 9 日）；Seoul Light 光化门 18:00–23:00、光化门市集 17:30–22:30（至 1 月 10 日）；清溪川灯节 '
-                    '18:00–23:00（至 1 月 31 日）。天气：强风警报仅郁陵岛·独岛（03:00 起，预计 3 日夜间解除）；大雪注意报涵盖全北（扶安蝟岛面 06:20·第 01-56 号、高敞 '
-                    '06:00、金堤·井邑·扶安（除蝟岛面）04:40、长水·任实 04:00、淳昌 '
-                    '23:10）、全南光州（光州西部·东部·潭阳·长城·和顺·咸平·灵光（除落月面）·罗州东南部·西北部·谷城北部·务安北部·南部 06:00）、庆南（咸阳西北部 '
-                    '05:50）、郁陵岛·独岛、仅济州山区（济州市中山间·西归浦市中山间 06:00 解除·第 01-55 '
-                    '号；忠南·大田·仁川瓮津·全北群山已解除）；强风注意报持续于江原·庆北·济州·全南南部海岸与岛屿；寒潮注意报涵盖首尔·仁川（除瓮津）·京畿与江原·忠南（天安·鸡龙）·忠北·庆北·世宗北部部分地区。济州机场 '
-                    '06:00：微弱雨夹雪、5°C、风 310° 18kt 阵风 30kt、跑道 13·31 风切；AMO 特报 3 件至 2 日 20:00；2 日看板（06:37 KST）列出事前取消 1 '
-                    '班（BX8686 金海 08:50）、取消 2 班（LJ7824 07:55 往群山、LJ7825 10:40 群山起飞）、延误 2 班；仁川、金海无特报。',
+                    '18:00–23:00（至 1 月 31 日）。天气：没有生效中的强风警报 — 郁陵岛·独岛于 10:00 降为注意报（第 01-61 '
+                    '号）。强风注意报涵盖江原·庆北·济州·全南南部海岸与岛屿（新安(除黑山面) 11:50 第 01-65 号）、郁陵岛·独岛；大雪警报涵盖全北（扶安蝟岛面 11:30 第 01-64 '
+                    '号）；大雪注意报涵盖忠南（泰安 11:30、保宁岛屿 '
+                    '11:10）、全北（高敞、井邑、扶安(除蝟岛面)、群山玉岛面(除於青岛)、群山於青岛）、全南光州（和顺、咸平、灵光(除落月面)、灵光落月面、罗州东南部·西北部、务安北部·南部）、郁陵岛·独岛、济州山区；寒潮警报涵盖江原（铁原今日 '
+                    '21:00 起、三陟·高城·洪川·杨口山区）与奉化山区；寒潮注意报涵盖首尔·仁川（除瓮津）·京畿与江原·忠南（天安·鸡龙；公州·青阳·洪城 21:00 '
+                    '起）·忠北·庆北·世宗北部部分；干燥注意报涵盖釜山·蔚山（10:00 第 01-61 号）、江原东海岸、庆北。济州机场 12:00：多云，6°C，风 310° 18kt 阵风 '
+                    '33kt，所有跑道风切；AMO 特报 3 件至 2 日 20:00；2 日看板（12:25 KST，不计共用航班重复）列事前取消 1 班（BX8686 金海 08:50）、取消 9 班、延误 10 '
+                    '班（每行都计则取消 15、延误 20）；金海 事前取消 5·延误 6；仁川与金海无特报。',
         'status_rows': [['今日 1/2（周六）',
                          '无定期休馆：98 营业・7 公告・4 未确认（2 日确认 105/109）。周六时间：国立中央博物馆 09:30–21:00、MMCA 首尔 10:00–21:00、宗庙一般参观 '
-                         '09:00–17:30、景福宫 09:00–17:00。N 首尔塔观景台 1/1–3/31 休馆。大雪注意报 全北·全南光州·庆南·济州山区·郁陵岛·独岛，强风警报 '
-                         '郁陵岛·独岛，忠南·济州中山间已解除。'],
+                         '09:00–17:30、景福宫 09:00–17:00。N 首尔塔观景台 1/1–3/31 休馆。大雪警报 扶安蝟岛面；大雪注意报 西海岸·济州山区·郁陵岛；强风注意报 '
+                         '江原·庆北·济州。'],
                         ['明日 1/3（周日）',
-                         '六处周日休馆店休息（#1·10·39·49·53·102）；通仁市场 11:00–16:00 营业；阵雪 −2/−11°C（33%）。济州强风注意报将于 2 日夜间 21:00–24:00 '
-                         '解除；江原·庆北于 2 日下午解除。'],
+                         '六处周日休馆店休息（#1·10·39·49·53·102）；通仁市场 11:00–16:00 营业；晴间多云 −2/−11°C（35%）。济州强风注意报将于 2 日夜间 '
+                         '21:00–24:00 解除；江原·庆北于 2 日下午解除。'],
                         ['首尔天气',
-                         '大致晴朗，{time} 时 −9°C（体感 −9°C），西北风 5km/h，湿度 65%；今日晴间多云，最高 −3°C、最低 −10°C，降水 0%；日出 07:47、日落 17:24'],
+                         '晴间多云，{time} 时 −5°C（体感 −9°C），西北风 15km/h，湿度 52%；今日大致晴朗，最高 −3°C、最低 −10°C，降水 0%；日出 07:47、日落 17:24'],
                         ['1/4（周一）〜1/7（周四）',
                          '1 月 4 日：#35·41·61·78 + 通仁便当咖啡厅（首尔交通公社集会 08:00 首尔站、14:00 市厅）。1 月 5 日：#14·22·67。1 月 6 '
                          '日：#96·101。1 月 7 日：无休馆。']],
         'go_h': '今日时间与本周预告',
-        'go_lead': '1 月 2 日（周六）：无定期休馆 — 98 营业・7 公告・4 未确认，忠南与济州中山间的大雪注意报已解除，强风警报仅郁陵岛·独岛。',
+        'go_lead': '1 月 2 日（周六）：无定期休馆 — 98 营业・7 公告・4 未确认，扶安蝟岛面升为大雪警报，郁陵岛·独岛强风警报降为注意报，济州机场取消 9 班、延误 10 班。',
         'go': [['今日 1 月 2 日（周六）',
-                '无定期休馆：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），4 处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 16:00）、德寿宫 '
-                '09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30，周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
+                '无定期休馆：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），4 处街边点位每周核对。周六时间：景福宫 09:00–17:00（最后入场 '
+                '16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30，周六不是定时讲解日）、国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 '
                 '10:00–21:00、Leeum 10:00–18:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00（最后入场 19:00）、DDP 10:00–20:00。N '
                 '首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 06:00–23:00）。太宗台免费接驳车 09:30–17:30（周三至周日）；札嘎其市场营业中（下次休市为 1 月 5 日周二）。'],
                ['首都圈与全国：特报现况',
-                '{time} KST 气象厅特报现况（最新为 06:20 发布的第 01-56 号）：强风警报仅郁陵岛·独岛（03:00 起，预计 3 日夜间 21:00–24:00 解除）。大雪注意报：全北（扶安蝟岛面 '
-                '06:20·第 01-56 号、高敞 06:00·第 01-55 号、金堤·井邑·扶安（除蝟岛面）04:40·第 01-52 号、长水·任实 04:00·第 01-51 号、淳昌 23:10·第 01-41 '
-                '号）、全南光州（光州西部·东部·潭阳·长城·和顺·咸平·灵光（除落月面）·罗州东南部·西北部·谷城北部·务安北部·南部 06:00·第 01-55 号）、庆南（咸阳西北部 05:50·第 01-54 '
-                '号）、郁陵岛·独岛（03:00·第 01-49 号）、济州山区（12 月 31 日 17:00 起·第 12-359 '
-                '号）。解除：济州市中山间·西归浦市中山间与全北（完州·镇安·茂朱·益山·全州·群山（除玉岛面））06:00（第 01-55 号）、忠南（论山·锦山·扶余·舒川·保宁（除岛屿）·保宁岛屿）05:10（第 '
-                '01-53 号）、忠南（公州·青阳·鸡龙·洪城东部）与大田 03:40（第 01-50 号，忠南（泰安·洪城西部）大雪警报于 01:20·第 01-44 号发布）、忠南（唐津·瑞山）02:30（第 '
-                '01-46 号）、蔚山强风注意报 03:00（第 01-49 号）。强风注意报：江原（束草·高城·襄阳平地·山区、平昌·旌善·洪川·麟蹄·江陵山区、江陵平地 1 月 1 日 19:30 起、东海·三陟 '
-                '06:00 起；预计 2 日下午 15:00–18:00 解除）、庆北（盈德·浦项·英阳·奉化山区、蔚珍平地·山区、庆州中北部·东部·南部 01:00 起、庆州西部 02:40 起；预计 2 '
-                '日下午解除）、济州市西部·东部·西归浦市西部（16:00）·济州市北部·中山间（13:00）（预计 2 日夜间 21:00–24:00 解除）、全南光州（巨文岛·草岛、莞岛丽瑞岛、黑山岛·红岛 13:00 '
-                '起；预计 3 日清晨 03:00–06:00 解除）。寒潮警报：江原山区·奉化山区。寒潮注意报：首尔·仁川（除瓮津）·京畿·江原部分·忠南（天安·鸡龙）·忠北·庆北·世宗北部（第 12-355 '
-                '号）。干燥注意报：江原东海岸·庆北（盈德·浦项·蔚珍山区、蔚珍平地）。04:00 的大雪预备特报（第 01-6 号）针对 06:00–12:00 '
-                '全北（高敞·井邑·扶安（除蝟岛面））与全南光州（长城·咸平·灵光（除落月面）·务安北部·南部），06:00 前已全部转为注意报。'],
+                '{time} KST 气象厅特报现况（最新为 11:50 发布的第 01-65 '
+                '号）没有生效中的强风警报。强风注意报：江原（东海·三陟·束草·高城·襄阳平地·山区、平昌·江陵·旌善·洪川·麟蹄山区、江陵平地；预计 2 日下午 15:00–18:00 '
+                '解除）、庆北（盈德·浦项·英阳山区·奉化山区·蔚珍平地·山区·庆州中北部·东部·南部·西部；预计 2 日下午解除）、济州市西部·北部·东部·中山间与西归浦市西部（预计 2 日夜间 21:00–24:00 '
+                '解除）、全南光州（新安(除黑山面) 11:50 第 01-65 号；巨文岛·草岛、莞岛丽瑞岛、黑山岛·红岛；预计 3 日清晨解除）、郁陵岛·独岛（10:00 由警报降为注意报 第 01-61 号；预计 3 '
+                '日夜间解除）。大雪警报：全北（扶安蝟岛面 11:30 第 01-64 号）。大雪注意报：忠南（泰安 11:30 第 01-64 号；保宁岛屿 11:10 第 01-63 '
+                '号）、全北（高敞、井邑、扶安(除蝟岛面)、群山玉岛面(除於青岛) 08:30 第 01-58 号、群山於青岛 10:10 第 01-62 '
+                '号）、全南光州（和顺、咸平、灵光(除落月面)、罗州东南部·西北部、务安北部·南部 06:00 第 01-55 号；灵光落月面 09:30 第 01-60 号）、郁陵岛·独岛（03:00 第 01-49 '
+                '号）、济州山区（12 月 31 日 17:00 起 第 12-359 号）。今日解除：全北（金堤·长水）07:00（第 01-57 号）；全北（任实·淳昌）与庆南（咸阳西北部）08:30（第 01-58 '
+                '号）；西海5岛（白翎岛·大青岛）08:50 发布（第 01-59 号）后 10:00 解除（第 01-61 号）；光州西部·东部、潭阳、长城、谷城北部 09:30（第 01-60 '
+                '号）。寒潮警报：江原（铁原今日 21:00 起 第 01-61 号；三陟·高城·洪川·杨口山区）、奉化山区。寒潮注意报：首尔、仁川（除瓮津）、京畿、江原部分、忠南（天安·鸡龙；公州·青阳·洪城东部·西部今日 '
+                '21:00 起 第 01-61 号）、忠北、庆北、世宗北部。干燥注意报：江原东海岸、庆北、釜山·蔚山（10:00 起 第 01-61 号）。无预备特报。首尔：晴间多云，{time} 时 −5°C（体感 '
+                '−9°C），西北风 15km/h，湿度 52%；今日大致晴朗 −3/−10°C、0%；周日晴间多云 −2/−11°C（35%）。'],
                ['本周预告',
                 '1 月 3 日（周日）：六处周日休馆店 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大门市场（#10）、杨大将（#39）、大成排骨（#49）、珍珠家（#53）、金熙善济州海女汤（#102）；通仁市场 '
                 '11:00–16:00 营业。1 月 4 日（周一）：城山日出峰、生拌牛肉姊妹家、德寿宫、Leeum 休馆，通仁便当咖啡厅也休息；首尔交通公社集会公告 首尔站（4 号线）08:00、市厅（2 '
                 '号线）14:00。1 月 5 日（周二）：景福宫、宗庙、札嘎其市场。1 月 6 日（周三）：万丈窟、姊妹面条。1 月 7 日（周四）：无休馆。'],
                ['今日济州机场与各机场',
-                '济州 06:00 KST：微弱雨夹雪、5°C、风 310° 18kt 阵风 30kt（280°–350°）、能见度 9,999m、FEW 2,000ft·BKN 3,500ft、QNH 1024hPa、跑道 '
-                '13·31 风切（METAR RKPC 012100Z，NOSIG）。AMO 06:00 观测：雨夹雪、5.2°C（体感 0.5°C）、西北风 18kt、能见度 10km 以上、云底 '
-                '2,000ft。航空气象厅机场特报在济州生效中（{time} KST 再确认）：3 件 — 风切（起飞方向）与风切（降落方向）12 月 31 日 22:02〜1 月 2 日 20:00、强风 12 月 31 '
-                '日 21:00〜1 月 2 日 20:00。2 日班机（韩国机场公社看板，06:37 KST 读取）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 2 班（真航空 LJ7824 '
-                '07:55 往群山 — 大韩航空 KE5256 共用航班 —、真航空 LJ7825 10:40 群山起飞）、延误 2 班（Aero K RF614 20:35 往清州、真航空 LJ942 06:05 '
-                '台北起飞）。仁川 06:00：360° 4kt、CAVOK、−7°C、QNH 1023hPa（METAR RKSI 012100Z、AMO 06:30 晴、−7.5°C、体感 −10.9°C、北 '
-                '4kt），无 AMO 特报。金海 06:00：260° 5kt、9,999m、SCT 5,000ft、−2°C、QNH 1020hPa（METAR RKPK 012100Z、AMO 06:00 '
-                '晴间多云、−2.0°C、体感 −7.8°C、西 5kt、云底 5,000ft），无特报。仁川与金海的延误·取消数字，若无 2 小时内的实测就不引用 — 请看 airport.kr 与 '
-                'airport.co.kr。'],
+                '济州 12:00 KST：多云，6°C，风 310° 18kt 阵风 33kt（260°–350°），能见度 9,999m，云 FEW 2,000ft·BKN 4,000ft，QNH '
+                '1025hPa，所有跑道风切（METAR RKPC 020300Z；NOSIG）。AMO 12:00 观测：多云，6.0°C（体感 1.1°C），西北风 18kt，能见度 10km 以上，云底 '
+                '2,000ft。航空气象厅机场特报在济州生效中（{time} KST 再确认）：3 件 — 风切（起飞方向）与（降落方向）12 月 31 日 22:02 – 1 月 2 日 20:00；强风 12 月 31 '
+                '日 21:00 – 1 月 2 日 20:00。2 日班机（韩国机场公社看板，12:25 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 9 '
+                '班（往光州：大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；光州起飞：德威航空 TW901 09:55、大韩航空 '
+                'KE1603 10:30、济州航空 7C301 11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40）、延误 10 班（往金浦：德威航空 TW710 '
+                '11:50、TW714 12:35、易斯达航空 ZE274 13:15；金浦起飞：大韩航空 KE1075 12:25、易斯达航空 ZE273 12:35、济州航空 7C117 13:10、真航空 '
+                'LJ6327 15:10；光州起飞：大韩航空 KE1607 12:55；大邱起飞：大韩航空 KE1567 12:55；往台北：德威航空 TW687 12:05）。若每行都计（含共用航班重复）：取消 15 '
+                '班（含事前取消 1）、延误 20 班。仁川 12:00：320° 14kt、9,999m、FEW 4,500ft、−4°C、QNH 1025hPa（METAR RKSI 020300Z；AMO '
+                '12:30：晴间多云，−3.4°C，体感 −10.5°C，西北风 14kt），无 AMO 特报；仁川出发看板（airport.kr，12:28 KST 读取）在 12:00–12:59 '
+                '时段显示延误（AK621 往吉隆坡、ZE631 与 TW281 往冲绳、KE927 往米兰、ZE647 往福冈），该时段无取消。金海 12:00：310° 8kt、9,999m、SCT '
+                '5,000ft、2°C、QNH 1022hPa（METAR RKPK 020300Z；AMO 12:00：晴间多云，2.0°C，体感 −2.0°C，西北风 8kt），无特报；金海看板（12:26 KST '
+                '读取）列 5 班事前取消 — 釜山航空 BX8056 14:50 与 BX8064 18:20 往金浦、BX8686 10:00 济州起飞、BX8053 17:45 与 BX8059 21:15 金浦起飞 '
+                '— 与 6 班延误 — 真航空 LJ721 13:30 往成田、LJ585 14:00 往清迈、LJ504 11:55 福冈起飞；越捷航空 VJ956 13:30 河内起飞；大韩航空 KE1409 '
+                '20:45 仁川起飞；釜山航空 BX8970 21:05 济州起飞。'],
                ['今日首尔',
                 '周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00（最后入场 '
                 '19:00）、DDP 10:00–20:00、德寿宫 09:00–21:00、景福宫 09:00–17:00（最后入场 16:00）、宗庙一般参观 09:00–17:30（最后入场 '
@@ -3361,223 +3470,237 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                ['确认来源',
                 '气象厅特报与特报现况（weather.go.kr）、航空气象厅空港气象与空港特报（amo.kma.go.kr）、济州运航看板（airport.co.kr/jeju）、宫殿休馆规则 — '
                 '各项目的出处链接在本页末尾。']],
-        'wx_h': '首尔今日：晴间多云，−3/−10°C，降水 0%',
-        'wx_b': '{time} 时大致晴朗，−9°C（体感 −9°C），西北风 5km/h，湿度 65%。今日（1 月 2 日）晴间多云 — 最高 −3°C、最低 −10°C、降水概率 0%。周日阵雪 '
-                '−2/−11°C（33%），周一雪 0/−6°C（53%），周二晴 −2/−9°C（0%），周三雪 −1/−8°C（50%），周四晴 −4/−12°C（0%）。日出 07:47、日落 17:24。',
+        'wx_h': '首尔今日：大致晴朗，−3/−10°C，降水 0%',
+        'wx_b': '{time} 时晴间多云，−5°C（体感 −9°C），西北风 15km/h，湿度 52%。今日（1 月 2 日）大致晴朗 — 最高 −3°C、最低 −10°C、降水概率 0%。周日晴间多云 '
+                '−2/−11°C（35%），周一阵雪 −1/−7°C（56%），周二晴 −2/−9°C（0%），周三雪 −1/−8°C（53%），周四晴 −4/−12°C（0%）。日出 07:47、日落 17:24。',
         'act': [['首尔・仁川・京畿天气',
-                 '{time} KST 气象厅特报现况（最新为 06:20 第 01-56 号）：强风警报仅郁陵岛·独岛（预计 3 日夜间解除）。大雪注意报 全北（扶安蝟岛面 06:20·第 01-56 号、高敞 '
-                 '06:00、金堤·井邑·扶安（除蝟岛面）04:40、长水·任实 04:00、淳昌 '
-                 '23:10）·全南光州（光州西部·东部·潭阳·长城·和顺·咸平·灵光（除落月面）·罗州东南部·西北部·谷城北部·务安北部·南部 06:00）·庆南（咸阳西北部 05:50）·郁陵岛·独岛·济州山区（中山间 '
-                 '06:00 解除·第 01-55 号；忠南·大田·全北群山·仁川瓮津已解除）。强风注意报 江原（2 日下午解除）·庆北（2 日下午）·济州市西部·东部·北部·中山间与西归浦市西部（2 '
-                 '日夜间）·巨文岛·草岛·莞岛丽瑞岛·黑山岛·红岛（3 日清晨）。蔚山于 03:00 解除。寒潮注意报 首尔·仁川（除瓮津）·京畿·江原部分·忠南（天安·鸡龙）·忠北·庆北·世宗北部。干燥注意报 '
-                 '江原东海岸·庆北（盈德·浦项·蔚珍）。首尔：大致晴朗，{time} 时 −9°C（体感 −9°C），最高 −3°C、最低 −10°C，晴间多云 0%。'],
+                 '{time} KST 气象厅特报现况（最新为 11:50 的第 01-65 号）：无强风警报（郁陵岛·独岛 10:00 降为注意报 第 01-61 号）。强风注意报 江原·庆北（2 '
+                 '日下午解除）·济州市西部·北部·东部·中山间与西归浦市西部（2 日夜间解除）·全南岛屿（含新安(除黑山面) 11:50 第 01-65 号）·郁陵岛·独岛（3 日夜间解除）。大雪警报 全北（扶安蝟岛面 '
+                 '11:30 第 01-64 号）。大雪注意报 忠南（泰安 11:30、保宁岛屿 11:10）·全北（高敞·井邑·扶安(除蝟岛面)·群山玉岛面(除於青岛)·群山於青岛 10:10 第 01-62 '
+                 '号）·全南光州（和顺·咸平·灵光(除落月面)·罗州东南部·西北部·务安北部·南部；灵光落月面 09:30 第 01-60 号）·郁陵岛·独岛·济州山区（解除：金堤·长水 07:00、任实·淳昌·咸阳西北部 '
+                 '08:30、西海5岛 10:00、光州市区·潭阳·长城·谷城北部 09:30）。寒潮警报 江原（铁原 21:00 起）·奉化山区，寒潮注意报 '
+                 '首尔·仁川（除瓮津）·京畿·江原部分·忠南（天安·鸡龙；公州·青阳·洪城 21:00 起）·忠北·庆北·世宗北部，干燥注意报 江原东海岸·庆北·釜山·蔚山（10:00 起 第 01-61 号）。'],
                 ['今日首尔',
-                 '无定期休馆：98 处营业・7 处有公告・4 处未确认。景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、国立中央博物馆 '
-                 '09:30–21:00、MMCA 首尔 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00。N 首尔塔缆车 06:00–23:00（观景台 '
-                 '1/1–3/31 休馆）。首尔广场滑冰场 10:00–00:30、Seoul Light 光化门 18:00–23:00、光化门市集 17:30–22:30、清溪川灯节 18:00–23:00。'],
+                 '无定期休馆：98 处营业・7 处有公告・4 处未确认。景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00、宗庙一般参观 09:00–17:30（最后入场 '
+                 '16:30）、国立中央博物馆 09:30–21:00、MMCA 首尔 10:00–21:00、Seoul Sky 10:30–23:00、Coex 水族馆 10:00–20:00。N 首尔塔缆车 '
+                 '06:00–23:00（观景台 1/1–3/31 休馆）。首尔广场滑冰场 10:00–00:30、Seoul Light 光化门 18:00–23:00、光化门市集 17:30–22:30、清溪川灯节 '
+                 '18:00–23:00。'],
                 ['今日济州机场',
-                 '济州 06:00：微弱雨夹雪、5°C、风 310° 18kt 阵风 30kt、跑道 13·31 风切（METAR RKPC 012100Z）。AMO 特报 3 件至 2 日 20:00 — '
-                 '风切（起飞·降落方向）与强风（AMO 06:00：雨夹雪 5.2°C、西北风 18kt）。2 日看板（06:37 KST 读取）：事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 2 '
-                 '班（真航空 LJ7824 07:55 往群山、LJ7825 10:40 群山起飞）、延误 2 班（Aero K RF614 20:35 往清州、真航空 LJ942 06:05 '
-                 '台北起飞）。出发前请向航空公司确认。'],
+                 '济州 12:00：多云，6°C，风 310° 18kt 阵风 33kt，所有跑道风切（METAR RKPC 020300Z）；AMO 特报 3 件至 2 日 20:00 — '
+                 '风切（起飞·降落方向）与强风（AMO 12:00：多云，6.0°C，西北风 18kt）。KAC 2 日看板（12:25 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 BX8686 '
+                 '08:50 往金海）、取消 9 班（大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35 往光州；德威航空 TW901 '
+                 '09:55、大韩航空 KE1603 10:30、济州航空 7C301 11:00、大韩航空 KE1605 11:30 光州起飞；真航空 LJ7825 10:40 群山起飞）、延误 10 班（德威航空 '
+                 'TW710 11:50、TW714 12:35、易斯达航空 ZE274 13:15 往金浦；大韩航空 KE1075 12:25、易斯达航空 ZE273 12:35、济州航空 7C117 13:10、真航空 '
+                 'LJ6327 15:10 金浦起飞；大韩航空 KE1607 12:55 光州起飞、KE1567 12:55 大邱起飞；德威航空 TW687 12:05 往台北）。若每行都计（含共用航班重复）：取消 15 '
+                 '班、延误 20 班。出发前请向航空公司确认。'],
                 ['明日（周日）',
                  '六处周日休馆店休息 — 乙支路 山水甲山 & 小巷五花肉（#1）、南大门市场（#10）、杨大将（#39）、大成排骨（#49）、珍珠家（#53）、金熙善济州海女汤（#102）。通仁市场 '
-                 '11:00–16:00 营业。阵雪 −2/−11°C（33%）。']],
+                 '11:00–16:00 营业。晴间多云 −2/−11°C（35%）。']],
         'faq': [['姊妹面条今天有开吗？',
                  '有。济州市的姊妹面条每周三休息，所以今天 1 月 2 日（周六）营业 09:00–18:00（14:30〜16:10 休息，最后点餐 17:50），下次周三休息是 1 月 6 日。避开午餐时间排队较短。'],
                 ['今天有休息的地方吗？',
                  '没有。已核对的 109 处今天 1 月 2 日（周六）没有定期休馆的店：98 处营业、7 处有公告、4 处未确认。本日每日核对确认 105/109（营业 98、有公告 7），其余 4 '
-                 '处是每周核对的街边点位。周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、宗庙一般参观 09:00–17:30（最后入场 '
-                 '16:30）、景福宫 09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 '
-                 '06:00–23:00）。清单免费、无需账号。'],
+                 '处是每周核对的街边点位。周六时间：国立中央博物馆 09:30–21:00（周六夜间开放）、MMCA 首尔 10:00–21:00、宗庙一般参观 09:00–17:30（最后入场 16:30）、景福宫 '
+                 '09:00–17:00（最后入场 16:00）、德寿宫 09:00–21:00。N 首尔塔观景台 1 月 1 日–3 月 31 日休馆（缆车 06:00–23:00）。清单免费、无需账号。'],
                 ['城山日出节的烟火是几点？',
                  '第 34 届城山日出节（济州西归浦城山日出峰，12 月 31 日至 1 月 1 日）已结束。新年烟火依节庆 12 月 29 日的天气公告由 1 月 1 日 00:00 改至 12 月 31 日 '
                  '18:00（前夜）并于当晚施放；1 月 1 日 06:10 迎日出登山与 08:00 年糕汤分享取消。城山日出峰每日 06:00–18:00 开放，每月第一个周一休息（下次 1 月 5 日）。'],
                 ['仁川机场今天挤吗？',
-                 '我们不引用今天的拥挤预测 — 出发·到达实时看板在 airport.kr。仁川 06:00 KST：风 360° 4kt、CAVOK（10km 以上）、−7°C、QNH 1023hPa（METAR '
-                 'RKSI 012100Z、AMO 06:30 晴、−7.5°C、北 4kt），无 AMO 机场特报。金海 06:00：风 260° 5kt、9,999m、SCT 5,000ft、−2°C（AMO 晴间多云 '
-                 '−2.0°C、西 5kt），无特报。'],
+                 '今日不引用拥挤预测 — 实时出发·到达看板在 airport.kr。仁川 12:00 KST：风 320° 14kt、9,999m、FEW 4,500ft、−4°C、QNH 1025hPa（METAR '
+                 'RKSI 020300Z；AMO 12:30：晴间多云，−3.4°C，西北风 14kt），无 AMO 机场特报；仁川出发看板（12:28 KST 读取）在 12:00–12:59 时段显示延误（AK621 '
+                 '往吉隆坡、ZE631 与 TW281 往冲绳、KE927 往米兰、ZE647 往福冈）。金海 12:00：风 310° 8kt、9,999m、SCT 5,000ft、2°C、QNH 1022hPa（AMO '
+                 '12:00：晴间多云，2.0°C，西北风 8kt），无特报；金海看板（12:26 KST 读取）列 5 班事前取消、6 班延误。'],
                 ['今天有气象特报吗？',
-                 '有 — 注意报与 1 件警报。{time} KST 气象厅特报现况（最新为 06:20 第 01-56 号）强风警报仅郁陵岛·独岛（03:00 起，预计 3 '
-                 '日夜间解除）。大雪注意报涵盖全北（扶安蝟岛面、高敞、金堤·井邑·扶安（除蝟岛面）、长水·任实、淳昌）、全南光州（光州西部·东部、潭阳、长城、和顺、咸平、灵光（除落月面）、罗州东南部·西北部、谷城北部、务安北部·南部）、庆南（咸阳西北部）、郁陵岛·独岛、济州山区。忠南、大田、仁川瓮津、济州市中山间·西归浦市中山间今日已解除。强风注意报涵盖江原、庆北、济州市西部·东部·北部·中山间与西归浦市西部、巨文岛·草岛·莞岛丽瑞岛·黑山岛·红岛 '
-                 '— 江原·庆北于今日下午解除。首尔有寒潮注意报（第 12-355 号）。'],
+                 '有 — 没有警报，只有注意报。{time} KST 气象厅特报现况（最新为 11:50 的第 01-65 号）没有强风警报；郁陵岛·独岛于 10:00 降为注意报（第 01-61 '
+                 '号）。大雪警报涵盖全北（扶安蝟岛面 11:30 第 01-64 '
+                 '号），大雪注意报涵盖忠南（泰安、保宁岛屿）、全北（高敞、井邑、扶安(除蝟岛面)、群山玉岛面(除於青岛)、群山於青岛）、全南光州（和顺、咸平、灵光(除落月面)、灵光落月面、罗州东南部·西北部、务安北部·南部）、郁陵岛·独岛、济州山区。强风注意报涵盖江原、庆北、济州市西部·北部·东部·中山间与西归浦市西部、全南岛屿（新安(除黑山面) '
+                 '11:50 第 01-65 号）、郁陵岛·独岛。寒潮警报涵盖江原（铁原今日 21:00 '
+                 '起、三陟·高城·洪川·杨口山区）与奉化山区；寒潮注意报涵盖首尔、仁川（除瓮津）、京畿、江原部分、忠南（天安·鸡龙；公州·青阳·洪城 21:00 '
+                 '起）、忠北、庆北、世宗北部；干燥注意报涵盖釜山·蔚山（10:00 起 第 01-61 号）、江原东海岸、庆北。今日解除：金堤·长水 07:00、任实·淳昌·咸阳西北部 08:30、西海5岛 '
+                 '10:00、光州市区·潭阳·长城·谷城北部 09:30。无预备特报。'],
                 ['济州机场的班机今天恢复正常了吗？',
-                 '大致恢复。韩国机场公社 2 日看板（06:37 KST 读取）列出事前取消 1 班（釜山航空 BX8686，08:50 往金海）、取消 2 班（真航空 LJ7824 07:55 往群山 — 大韩航空 '
-                 'KE5256 共用航班 —、真航空 LJ7825 10:40 群山起飞）、延误 2 班（Aero K RF614 20:35 往清州、真航空 LJ942 06:05 台北起飞）。昨天的 83 班取消是 1 '
-                 '月 1 日的。AMO 济州机场特报 3 件至 2 日 20:00 — 风切（起飞·降落方向）与强风 — 06:00 观测为雨夹雪 5.2°C、西北风 18kt。出发前请向航空公司确认。']],
-        'city': [['What to wear', '最高约 −3°C、夜间 −10°C，晴间多云与微弱西北风：请备冬季外套、手套、围巾与防滑鞋。周日阵雪 −2/−11°C（33%），手套先别收。']],
+                 '已不安宁：取消 9 班、延误 10 班。韩国机场公社 2 日看板（12:25 KST 读取，不计共用航班重复）列 1 班事前取消 — 釜山航空 BX8686，08:50 往金海 — 9 '
+                 '班取消（往光州：大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；光州起飞：德威航空 TW901 '
+                 '09:55、大韩航空 KE1603 10:30、济州航空 7C301 11:00、大韩航空 KE1605 11:30；群山起飞：真航空 LJ7825 10:40）与 10 班延误（德威航空 TW710 '
+                 '11:50、TW714 12:35、易斯达航空 ZE274 13:15 往金浦；大韩航空 KE1075 12:25、易斯达航空 ZE273 12:35、济州航空 7C117 13:10、真航空 '
+                 'LJ6327 15:10 金浦起飞；大韩航空 KE1607 12:55 光州起飞、KE1567 12:55 大邱起飞；德威航空 TW687 12:05 往台北）。若每行都计（含共用航班重复）：取消 15 '
+                 '班、延误 20 班。航空气象厅济州机场特报（3 件）至 2 日 20:00 — 风切（起飞·降落方向）与强风 — 12:00 观测为多云，6.0°C，西北风 18kt。出发前请向航空公司确认。']],
+        'city': [['What to wear', '最高约 −3°C、夜间 −10°C，大致晴朗与西北风：请备冬季外套、手套、围巾与防滑鞋。周日晴间多云 −2/−11°C（35%），手套先别收。']],
         'src': [['Apple Weather',
                  ['{src_short}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  '首尔今日 1 月 2 日预报：晴间多云，最高 −3°C、最低 −10°C，降水概率 0%；{time} 时大致晴朗 −9°C（体感 −9°C），西北风 5km/h，湿度 65%；周日阵雪 '
-                  '−2/−11°C（33%）']]]},
+                  '首尔今日 1 月 2 日预报：大致晴朗，最高 −3°C、最低 −10°C，降水概率 0%；{time} 时晴间多云 −5°C（体感 −9°C），西北风 15km/h，湿度 52%；周日晴间多云 '
+                  '−2/−11°C（35%）']]]},
  'es': {'for': '2027-01-02',
         'calm': False,
-        'title': 'Sáb 2 ene: sin cierres; nieve se retira de Chungnam y Jeju',
-        'desc': 'Sábado 2 de enero: no cierra ninguno de los 109. Avisos de nieve Jeonbuk·Jeonnam·Gyeongnam·montaña de '
-                'Jeju·Ulleungdo; Chungnam y Jeju medio levantados.',
-        'h1': 'Seúl, {en_day}: no cierra nadie y los avisos de nieve retroceden de Chungnam y de casi todo Jeju',
-        'badge': 'HOY — SIN CIERRE HABITUAL: 98 ABIERTOS · 7 CON AVISO · 4 SIN CONFIRMAR · AVISO DE NEVADAS FUERTES JEONBUK (BUAN WIDO-MYEON 06:20 01-56; '
-                 'GOCHANG 06:00 01-55; GIMJE·JEONGEUP·BUAN SALVO WIDO-MYEON 04:40 01-52; JANGSU·IMSIL 04:00 01-51; '
-                 'SUNCHANG 23:10 01-41), JEONNAM·GWANGJU (GWANGJU '
-                 'OESTE·ESTE·DAMYANG·JANGSEONG·HWASUN·HAMPYEONG·YEONGGWANG SALVO NAKWOL-MYEON·NAJU '
-                 'SURESTE·NOROESTE·GOKSEONG NORTE·MUAN NORTE·SUR 06:00 01-55), GYEONGNAM (HAMYANG NOROESTE 05:50 01-54), '
-                 'ULLEUNGDO·DOKDO 03:00 01-49 · SOLO MONTAÑA DE JEJU (MEDIA MONTAÑA LEVANTADA 06:00 01-55) · ALERTA DE '
-                 'VIENTO ULLEUNGDO·DOKDO (LEVANTAMIENTO 3 ENE NOCHE) · AVISO DE VIENTO GANGWON·GYEONGBUK·JEJU·ISLAS DE '
-                 'JEONNAM · AVISO DE OLA DE FRÍO SEÚL·INCHEON·GYEONGGI · AEROPUERTO DE JEJU: 1 PRECANCELADO·2 '
-                 'CANCELADOS·2 RETRASADOS',
+        'title': 'Sáb 2 ene: sin cierres; nieve oeste; Jeju 10 cancelados',
+        'desc': 'Sábado 2 de enero: no cierra ninguno de los 109. Alerta de nevadas Buan Wido-myeon; aviso costa '
+                'oeste·montaña de Jeju; Jeju 9 cancelados, 10 retrasados.',
+        'h1': 'Seúl, {en_day}: no cierra nadie y los avisos de nieve se mueven a la costa oeste mientras los vuelos de '
+              'Jeju se acumulan',
+        'badge': 'HOY — SIN CIERRE HABITUAL: 98 ABIERTOS · 7 AVISO · 4 SIN CONFIRMAR · ALERTA DE NEVADAS JEONBUK (BUAN '
+                 'WIDO-MYEON 11:30 01-64) · AVISO DE NEVADAS CHUNGNAM (TAEAN 11:30 01-64; ISLAS BORYEONG 11:10 01-63), '
+                 'JEONBUK (GOCHANG·JEONGEUP·BUAN SALVO WIDO-MYEON·GUNSAN OKDO-MYEON SALVO EOCHEONGDO·GUNSAN EOCHEONGDO '
+                 '10:10 01-62), JEONNAM·GWANGJU (HWASUN·HAMPYEONG·YEONGGWANG SALVO NAKWOL-MYEON·NAJU '
+                 'SURESTE·NOROESTE·MUAN NORTE·SUR; YEONGGWANG NAKWOL-MYEON 09:30 01-60), MONTAÑA DE JEJU·ULLEUNGDO·DOKDO '
+                 '· SIN ALERTA DE VIENTO (ULLEUNGDO·DOKDO BAJADO 10:00 01-61) · AVISO DE VIENTO '
+                 'GANGWON·GYEONGBUK·JEJU·ISLAS DE JEONNAM (SINAN 11:50 01-65) · ALERTA DE OLA DE FRÍO GANGWON '
+                 '(CHEORWON)·MONTAÑA DE BONGHWA · AVISO DE OLA DE FRÍO SEÚL·INCHEON·GYEONGGI · AVISO DE SEQUEDAD '
+                 'BUSAN·ULSAN 10:00 01-61 · JEJU 1 PRECANCELADO·9 CANCELADOS·10 RETRASADOS (SIN DUPLICADOS DE CÓDIGO '
+                 'COMPARTIDO)',
         'sub': 'Comprobado el {es_long}, {time} KST. Hoy es sábado 2 de enero de 2027, el primer fin de semana del año, '
                'y ninguno de los 109 lugares comprobados cierra hoy por su día libre habitual: 98 abiertos, 7 abiertos '
                'con aviso y 4 puntos de calle sin confirmar (se comprueban cada semana). La comprobación diaria de hoy '
-               'confirmó 105 de los 109 (98 abiertos, 7 abiertos con aviso). '
-               'Horario del sábado: Gyeongbokgung 09:00–17:00 (última '
-               'entrada 16:00), Deoksugung 09:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada 16:30; el '
-               'sábado no es día de visita guiada), Museo Nacional de Corea 09:30–21:00 (apertura nocturna del sábado), '
-               'MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (última '
-               'entrada 19:00) y DDP 10:00–20:00. El observatorio de N Seoul Tower está cerrado del 1 de enero al 31 de '
-               'marzo (el teleférico funciona 06:00–23:00). La pista de hielo de la Plaza de Seúl abre 10:00–00:30 por '
-               '₩1,000 (hasta el 9 de febrero); Seoul Light Gwanghwamun 18:00–23:00 y el mercado de Gwanghwamun '
-               '17:30–22:30 (hasta el 10 de enero); el Festival de Farolillos de Seúl en Cheonggyecheon 18:00–23:00 '
-               '(hasta el 31 de enero); el Seoul Winter Festival sigue hasta el 31 de enero. Mañana, domingo 3 de enero, '
-               'cierran seis lugares por su día libre dominical — Euljiro Golden Pork Belly Alley (#1), Namdaemun Market '
-               '(#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) y Kim Hee-seon Jeju Momguk (#102). El '
-               'portal de la e-Arrival Card sigue fuera de servicio hasta el 25 de enero de 2027 — rellena la tarjeta de '
-               'llegada en papel en el avión; Seoul Metro anuncia una protesta en la estación de Seúl (línea 4) a las '
-               '08:00 y en City Hall (línea 2) a las 14:00 del lunes 4 de enero. Tiempo: la tabla de avisos de la KMA a '
-               'las {time} KST (último boletín 01-56, emitido a las 06:20 de hoy) muestra una alerta de viento fuerte '
-               'solo en Ulleungdo·Dokdo (desde las 03:00, levantamiento 3 de enero noche 21:00–24:00). Un aviso de '
-               'nevadas fuertes cubre Jeonbuk — Buan Wido-myeon desde las 06:20 (01-56), Gochang desde las 06:00 '
-               '(01-55), Gimje·Jeongeup·Buan salvo Wido-myeon desde las 04:40 (01-52), Jangsu·Imsil desde las 04:00 '
-               '(01-51) y Sunchang desde las 23:10 (01-41) — Jeonnam·Gwangju (Gwangju oeste·este, Damyang, Jangseong, '
-               'Hwasun, Hampyeong, Yeonggwang salvo Nakwol-myeon, Naju sureste·noroeste, Gokseong norte, Muan norte·sur '
-               'desde las 06:00, 01-55), Gyeongnam (Hamyang noroeste desde las 05:50, 01-54), Ulleungdo·Dokdo (desde las '
-               '03:00, 01-49) y la montaña de Jeju (desde las 17:00 del 31 de diciembre, 12-359). El aviso de la media '
-               'montaña de Jeju-si·Seogwipo se levantó a las 06:00 (01-55) — emitido a las 03:30 del 1 de enero (01-9) — '
-               'junto con los de Jeonbuk (Wanju·Jinan·Muju·Iksan·Jeonju·Gunsan salvo Okdo-myeon, 01-55). Los avisos de '
-               'Chungnam y Daejeon se levantaron durante la noche: Chungnam (Nonsan·Geumsan·Buyeo·Seocheon·Boryeong '
-               'salvo islas·islas Boryeong) a las 05:10 (01-53), Chungnam (Gongju·Cheongyang·Gyeryong·Hongseong este) y '
-               'Daejeon a las 03:40 (01-50) junto con la alerta de nevadas fuertes de Chungnam (Taean·Hongseong oeste) '
-               'emitida a las 01:20 (01-44), y Chungnam (Dangjin·Seosan) a las 02:30 (01-46). 01-45 (02:20), 01-47 '
-               '(02:40) y 01-48 (02:50) emitieron Daejeon, Chungnam (Geumsan) y Jeonbuk (Wanju·Jinan·Muju·Iksan); 01-49 '
-               '(03:00) levantó el aviso de viento fuerte de Ulsan, elevó Ulleungdo·Dokdo a alerta de viento fuerte '
-               '(levantamiento 3 de enero noche 21:00–24:00) con aviso de nevadas fuertes, levantó el aviso de oleaje '
-               'del mar de Busan (desde las 04:00) y cambió el aviso de oleaje del mar exterior interior del mar del '
-               'Este; 01-51 (04:00) emitió Jeonbuk (Jangsu·Imsil·Jeonju), 01-52 (04:40) Jeonbuk (Gimje·Jeongeup·Buan '
-               'salvo Wido-myeon) y 01-54 (05:50) Gyeongnam (Hamyang noroeste). El aviso de viento fuerte de Jeonbuk se '
-               'levantó a las 03:00 como estaba previsto (01-42). Sigue un aviso de viento fuerte para Gangwon (llanura '
-               'y montaña de Sokcho·Goseong·Yangyang, montaña de Pyeongchang·Jeongseon·Hongcheon·Inje·Gangneung, llanura '
-               'de Gangneung desde las 19:30 del 1 de enero; llanura y montaña de Donghae·Samcheok desde las 06:00; '
-               'levantamiento 2 de enero tarde 15:00–18:00), Gyeongbuk (montaña de Yeongdeok·Pohang·Yeongyang·Bonghwa, '
-               'llanura y montaña de Uljin, Gyeongju centro-norte·este·sur desde la 01:00 y Gyeongju oeste desde las '
-               '02:40 del 1 de enero; levantamiento 2 de enero tarde), Jeju-si oeste·este y Seogwipo oeste (desde las '
-               '16:00 del 1 de enero) y Jeju-si norte·media montaña de Jeju-si (desde las 13:00 del 1 de enero) '
-               '(levantamiento 2 de enero noche 21:00–24:00) y Jeonnam·Gwangju (Geomundo·Chodo, Wando Yeoseodo, '
-               'Heuksando·Hongdo desde las 13:00 del 1 de enero; levantamiento 3 de enero madrugada 03:00–06:00). Una '
-               'alerta de ola de frío cubre las montañas de Gangwon (Samcheok·Goseong·Hongcheon·Yanggu) y la montaña de '
-               'Bonghwa (Gyeongbuk); un aviso de ola de frío cubre Seúl, Incheon (salvo Ongjin), Gyeonggi, partes de '
-               'Gangwon (montaña de Yangyang añadida a las 10:00 del 1 de enero, 01-23), Chungnam (Cheonan·Gyeryong), '
-               'Chungbuk, Gyeongbuk y Sejong norte (12-355; levantado el 1 de enero para Busan·Daegu·las cinco islas del '
-               'mar del Oeste·siete distritos de Jeju y partes de Gyeongnam·Gyeongbuk·Jeonbuk); un aviso de sequedad '
-               'cubre la costa este de Gangwon y Gyeongbuk (montaña de Yeongdeok·Pohang·Uljin, llanura de Uljin). El '
-               'aviso preliminar de nieve de las 04:00 (01-6) para las 06:00–12:00 nombró a Jeonbuk '
-               '(Gochang·Jeongeup·Buan salvo Wido-myeon) y Jeonnam·Gwangju (Jangseong·Hampyeong·Yeonggwang salvo '
-               'Nakwol-myeon·Muan norte·sur) — todos bajo aviso a las 06:00 — mientras que Chungbuk (Okcheon·Yeongdong) '
-               'quedó fuera. Seúl está mayormente despejado, −9 °C a las {time} (sensación −9 °C), viento noroeste 5 '
-               'km/h, humedad 65%; hoy estará parcialmente nublado, máxima −3 °C y mínima −10 °C, 0 % de precipitación; '
-               'el domingo, copos −2/−11 °C (33 %); el lunes, nieve 0/−6 °C (53 %). Aeropuertos a las 06:00 KST: Jeju, '
-               'lluvia y nieve débil, 5 °C, viento 310° 18 kt racha 30 kt (variable 280°–350°), cizalladura en las '
-               'pistas 13·31 (METAR RKPC 012100Z; AMO: aguanieve, 5,2 °C, sensación 0,5 °C, noroeste 18 kt, techo 2.000 '
-               'ft) — avisos aeronáuticos de la AMO en vigor en Jeju (3) hasta las 20:00 del 2 de enero: cizalladura '
+               'confirmó 105 de los 109 (98 abiertos, 7 abiertos con aviso). Horario del sábado: Gyeongbokgung '
+               '09:00–17:00 (última entrada 16:00), Deoksugung 09:00–21:00, visita general de Jongmyo 09:00–17:30 '
+               '(última entrada 16:30; el sábado no es día de visita guiada), Museo Nacional de Corea 09:30–21:00 '
+               '(apertura nocturna del sábado), MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex '
+               'Aquarium 10:00–20:00 (última entrada 19:00) y DDP 10:00–20:00. El observatorio de N Seoul Tower está '
+               'cerrado del 1 de enero al 31 de marzo (el teleférico funciona 06:00–23:00). La pista de hielo de la '
+               'Plaza de Seúl abre 10:00–00:30 por ₩1,000 (hasta el 9 de febrero); Seoul Light Gwanghwamun 18:00–23:00 y '
+               'el mercado de Gwanghwamun 17:30–22:30 (hasta el 10 de enero); el Festival de Farolillos de Seúl en '
+               'Cheonggyecheon 18:00–23:00 (hasta el 31 de enero); el Seoul Winter Festival sigue hasta el 31 de enero. '
+               'Mañana, domingo 3 de enero, cierran seis lugares por su día libre dominical — Euljiro Golden Pork Belly '
+               'Alley (#1), Namdaemun Market (#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) y Kim '
+               'Hee-seon Jeju Momguk (#102). El portal de la e-Arrival Card sigue fuera de servicio hasta el 25 de enero '
+               'de 2027 — rellena la tarjeta de llegada en papel en el avión; Seoul Metro anuncia una protesta en la '
+               'estación de Seúl (línea 4) a las 08:00 y en City Hall (línea 2) a las 14:00 del lunes 4 de enero. '
+               'Tiempo: la tabla de avisos de la KMA a las {time} KST (último boletín 01-65, emitido a las 11:50 de hoy) '
+               'no tiene ninguna alerta de viento fuerte en vigor — Ulleungdo·Dokdo bajó de alerta a aviso a las 10:00 '
+               '(01-61). Un aviso de viento fuerte cubre Gangwon (llanura y montaña de '
+               'Donghae·Samcheok·Sokcho·Goseong·Yangyang, montaña de Pyeongchang, llanura y montaña de Gangneung, '
+               'montaña de Jeongseon·Hongcheon·Inje; levantamiento 2 de enero tarde 15:00–18:00), Gyeongbuk (montaña de '
+               'Yeongdeok·Pohang·Yeongyang·Bonghwa, llanura y montaña de Uljin, Gyeongju centro-norte·este·sur·oeste; '
+               'levantamiento 2 de enero tarde), Jeju-si oeste·norte·este·media montaña y Seogwipo oeste (levantamiento '
+               '2 de enero noche 21:00–24:00), Jeonnam·Gwangju (Sinan salvo Heuksan-myeon desde las 11:50, 01-65; '
+               'Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo; levantamiento 3 de enero madrugada 03:00–06:00) y '
+               'Ulleungdo·Dokdo (levantamiento 3 de enero noche 21:00–24:00). Una alerta de nevadas fuertes cubre '
+               'Jeonbuk (Buan Wido-myeon, elevada a las 11:30, 01-64). Un aviso de nevadas cubre Chungnam (Taean desde '
+               'las 11:30, 01-64; islas Boryeong desde las 11:10, 01-63), Jeonbuk (Gochang; Jeongeup·Buan salvo '
+               'Wido-myeon; Gunsan Okdo-myeon salvo Eocheongdo desde las 08:30, 01-58; Gunsan Eocheongdo desde las '
+               '10:10, 01-62), Jeonnam·Gwangju (Hwasun, Hampyeong, Yeonggwang salvo Nakwol-myeon, Naju sureste·noroeste, '
+               'Muan norte·sur desde las 06:00, 01-55; Yeonggwang Nakwol-myeon desde las 09:30, 01-60), Ulleungdo·Dokdo '
+               '(desde las 03:00, 01-49) y la montaña de Jeju (desde las 17:00 del 31 de diciembre, 12-359). Levantados '
+               'desde las 06:20: Jeonbuk (Gimje·Jangsu) a las 07:00 (01-57); Jeonbuk (Imsil·Sunchang) y Gyeongnam '
+               '(Hamyang noroeste) a las 08:30 (01-58); el aviso de Seohaedo (Baengnyeongdo·Daecheongdo), emitido a las '
+               '08:50 (01-59), a las 10:00 (01-61); Gwangju oeste·este, Damyang, Jangseong y Gokseong norte a las 09:30 '
+               '(01-60). Una alerta de ola de frío cubre Gangwon (Cheorwon, cambiada a las 10:00 con efecto a las 21:00 '
+               'de hoy, 01-61; montaña de Samcheok·Goseong·Hongcheon·Yanggu) y la montaña de Bonghwa (Gyeongbuk); un '
+               'aviso de ola de frío cubre Seúl, Incheon (salvo Ongjin), Gyeonggi, partes de Gangwon '
+               '(Taebaek·Yeongwol·Hoengseong·Wonju·Hwacheon·Chuncheon, montaña de Donghae·Sokcho·Yangyang, llanura y '
+               'montaña de Pyeongchang, montaña de Gangneung, llanura y montaña de Jeongseon, llanura de '
+               'Hongcheon·Yanggu·Inje, montaña de Inje), Chungnam (Cheonan·Gyeryong; Gongju·Cheongyang·Hongseong '
+               'este·oeste desde las 21:00 de hoy, 01-61), Chungbuk, Gyeongbuk '
+               '(Sangju·Mungyeong·Yecheon·Yeongju·Uiseong·Cheongsong·Andong norte·este-sur·oeste, llanura y montaña de '
+               'Yeongyang, llanura de Bonghwa, montaña de Uljin) y Sejong norte. Un aviso de sequedad cubre la costa '
+               'este de Gangwon, Gyeongbuk (Yeongdeok·Pohang·Uljin) y, desde las 10:00 (01-61), Busan y Ulsan. No hay '
+               'aviso preliminar. Seúl está parcialmente nublado, −5 °C a las {time} (sensación −9 °C), viento noroeste '
+               '15 km/h, humedad 52 %; hoy mayormente despejado, máxima −3 °C y mínima −10 °C, 0 % de precipitación; '
+               'domingo parcialmente nublado −2/−11 °C (35 %), lunes copos −1/−7 °C (56 %). Aeropuertos a las 12:00 KST: '
+               'Jeju nublado, 6 °C, viento 310° 18 kt racha 33 kt (variable 260°–350°), cizalladura en todas las pistas '
+               '(METAR RKPC 020300Z; AMO 12:00: nublado, 6,0 °C, sensación 1,1 °C, noroeste 18 kt, techo 2.000 ft) — '
+               'avisos aeronáuticos de la AMO en vigor en Jeju (3) hasta las 20:00 del 2 de enero: cizalladura '
                '(dirección de despegue·aterrizaje) y viento fuerte. El panel de Korea Airports Corporation para el 2 de '
-               'enero (leído a las 06:37 KST) lista 1 vuelo precancelado (Air Busan BX8686 a Gimhae, salida 08:50), 2 '
-               'cancelados (Jin Air LJ7824 07:55 a Gunsan — también vendido como Korean Air KE5256 — y Jin Air LJ7825 '
-               '10:40 desde Gunsan) y 2 retrasados (Aero K RF614 20:35 a Cheongju; Jin Air LJ942 06:05 desde Taipéi). '
-               'Incheon: 360° 4 kt, CAVOK, −7 °C (AMO despejado a las 06:30, −7,5 °C, norte 4 kt, sin aviso); Gimhae: '
-               '260° 5 kt, 9.999 m, SCT 5.000 ft, −2 °C (AMO parcialmente nublado a las 06:00, −2,0 °C, oeste 5 kt, sin '
-               'aviso).',
+               'enero (leído 12:25 KST; sin duplicados de código compartido) lista 1 vuelo precancelado (Air Busan '
+               'BX8686 a Gimhae, salida 08:50), 9 cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 08:20, '
+               "Korean Air KE1610 09:00, T'way TW902 10:35; desde Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, "
+               'Jeju Air 7C301 11:00, Korean Air KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40) y 10 retrasados (a '
+               "Gimpo: T'way TW710 11:50, TW714 12:35, Eastar Jet ZE274 13:15; desde Gimpo: Korean Air KE1075 12:25, "
+               'Eastar Jet ZE273 12:35, Jeju Air 7C117 13:10, Jin Air LJ6327 15:10; desde Gwangju: Korean Air KE1607 '
+               "12:55; desde Daegu: Korean Air KE1567 12:55; a Taipéi: T'way TW687 12:05). Contando todas las filas del "
+               'panel incluidas las duplicadas por código compartido: 15 cancelados (1 precancelado) y 20 retrasados. El '
+               'panel de Gimhae (leído 12:26 KST) lista 5 vuelos precancelados (Air Busan BX8056 14:50 y BX8064 18:20 a '
+               'Gimpo, BX8686 10:00 desde Jeju, BX8053 17:45 y BX8059 21:15 desde Gimpo) y 6 retrasados (Jin Air LJ721 '
+               '13:30 a Narita, LJ585 14:00 a Chiang Mai, LJ504 11:55 desde Fukuoka; VietJet VJ956 13:30 desde Hanói; '
+               'Korean Air KE1409 20:45 desde Incheon; Air Busan BX8970 21:05 desde Jeju). Incheon: 320° 14 kt, 9.999 m, '
+               'FEW 4.500 ft, −4 °C, QNH 1025 hPa (METAR RKSI 020300Z; AMO 12:30: pocas nubes, −3,4 °C, sensación −10,5 '
+               '°C, noroeste 14 kt, sin aviso); su panel de salidas en airport.kr (leído 12:28 KST) mostró retrasos en '
+               'la hora 12:00–12:59 — AK621 07:35 a Kuala Lumpur, ZE631 11:25 y TW281 11:50 a Okinawa, KE927 12:15 a '
+               'Milán, ZE647 12:40 a Fukuoka — y ninguna cancelación en esa hora (no se cita un total del día).',
         'status_b': 'Hoy, sábado 2 de enero: no cierra ninguno de los 109 comprobados — 98 abiertos, 7 abiertos con '
                     'aviso y 4 puntos de calle sin confirmar (se comprueban cada semana). La comprobación diaria de hoy '
-                    'confirmó 105/109 (98 abiertos, 7 abiertos con aviso). Horario del '
-                    'sábado: Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung 09:00–21:00, visita general de '
-                    'Jongmyo 09:00–17:30 (última entrada 16:30), Museo Nacional de Corea 09:30–21:00 (apertura nocturna '
-                    'del sábado), MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium '
-                    '10:00–20:00, DDP 10:00–20:00. El observatorio de N Seoul Tower está cerrado del 1 de enero al 31 de '
-                    'marzo (teleférico 06:00–23:00). Pista de hielo de la Plaza de Seúl 10:00–00:30 (₩1.000, hasta el 9 '
-                    'de febrero); Seoul Light Gwanghwamun 18:00–23:00 y mercado de Gwanghwamun 17:30–22:30 (hasta el 10 '
-                    'de enero); farolillos de Cheonggyecheon 18:00–23:00 (hasta el 31 de enero). Tiempo: una alerta de '
-                    'viento fuerte cubre solo Ulleungdo·Dokdo (desde las 03:00, levantamiento 3 de enero noche); un '
-                    'aviso de nevadas fuertes cubre Jeonbuk (Buan Wido-myeon desde las 06:20 por 01-56; Gochang desde '
-                    'las 06:00; Gimje·Jeongeup·Buan salvo Wido-myeon 04:40; Jangsu·Imsil 04:00; Sunchang 23:10), '
-                    'Jeonnam·Gwangju (Gwangju oeste·este·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang salvo '
-                    'Nakwol-myeon·Naju sureste·noroeste·Gokseong norte·Muan norte·sur 06:00), Gyeongnam (Hamyang '
-                    'noroeste 05:50), Ulleungdo·Dokdo y solo la montaña de Jeju (media montaña de Jeju-si·Seogwipo '
-                    'levantada a las 06:00 por 01-55; Chungnam·Daejeon·Incheon Ongjin·Jeonbuk Gunsan levantados); sigue '
-                    'un aviso de viento fuerte para Gangwon·Gyeongbuk·Jeju·la costa e islas del sur de Jeonnam; un aviso '
-                    'de ola de frío cubre Seúl·Incheon (salvo Ongjin)·Gyeonggi y partes de Gangwon·Chungnam '
-                    '(Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong norte. Aeropuerto de Jeju 06:00: lluvia y nieve débil, '
-                    '5 °C, viento 310° 18 kt racha 30 kt, cizalladura en las pistas 13·31; avisos de la AMO (3) hasta '
-                    'las 20:00 del 2 de enero; el panel del 2 de enero (06:37 KST) lista 1 vuelo precancelado (BX8686 a '
-                    'Gimhae 08:50), 2 cancelados (LJ7824 07:55 a Gunsan, LJ7825 10:40 desde Gunsan) y 2 retrasados; '
-                    'Incheon y Gimhae sin aviso.',
+                    'confirmó 105/109 (98 abiertos, 7 abiertos con aviso). Horario del sábado: Gyeongbokgung 09:00–17:00 '
+                    '(última entrada 16:00), Deoksugung 09:00–21:00, visita general de Jongmyo 09:00–17:30 (última '
+                    'entrada 16:30), Museo Nacional de Corea 09:30–21:00 (apertura nocturna del sábado), MMCA Seúl '
+                    '10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00, DDP 10:00–20:00. '
+                    'El observatorio de N Seoul Tower está cerrado del 1 de enero al 31 de marzo (teleférico '
+                    '06:00–23:00). Pista de hielo de la Plaza de Seúl 10:00–00:30 (₩1.000, hasta el 9 de febrero); Seoul '
+                    'Light Gwanghwamun 18:00–23:00 y mercado de Gwanghwamun 17:30–22:30 (hasta el 10 de enero); '
+                    'farolillos de Cheonggyecheon 18:00–23:00 (hasta el 31 de enero). Tiempo: no hay alerta de viento '
+                    'fuerte en vigor — Ulleungdo·Dokdo bajó a aviso a las 10:00 (01-61). Un aviso de viento fuerte cubre '
+                    'Gangwon·Gyeongbuk·Jeju·la costa sur de Jeonnam y sus islas (Sinan salvo Heuksan-myeon desde las '
+                    '11:50, 01-65) y Ulleungdo·Dokdo; una alerta de nevadas cubre Jeonbuk (Buan Wido-myeon, 11:30, '
+                    '01-64); un aviso de nevadas cubre Chungnam (Taean 11:30, islas Boryeong 11:10), Jeonbuk (Gochang, '
+                    'Jeongeup, Buan salvo Wido-myeon, Gunsan Okdo-myeon salvo Eocheongdo, Gunsan Eocheongdo), '
+                    'Jeonnam·Gwangju (Hwasun, Hampyeong, Yeonggwang salvo Nakwol-myeon, Yeonggwang Nakwol-myeon, Naju '
+                    'sureste·noroeste, Muan norte·sur), Ulleungdo·Dokdo y la montaña de Jeju; una alerta de ola de frío '
+                    'cubre Gangwon (Cheorwon desde las 21:00 de hoy, montaña de Samcheok·Goseong·Hongcheon·Yanggu) y la '
+                    'montaña de Bonghwa; un aviso de ola de frío cubre Seúl·Incheon (salvo Ongjin)·Gyeonggi y partes de '
+                    'Gangwon·Chungnam (Cheonan·Gyeryong; Gongju·Cheongyang·Hongseong desde las '
+                    '21:00)·Chungbuk·Gyeongbuk·Sejong norte; un aviso de sequedad cubre Busan·Ulsan (desde las 10:00, '
+                    '01-61), la costa este de Gangwon y Gyeongbuk. Aeropuerto de Jeju 12:00: nublado, 6 °C, viento 310° '
+                    '18 kt racha 33 kt, cizalladura en todas las pistas; avisos de la AMO (3) hasta las 20:00 del 2 de '
+                    'enero; el panel del 2 de enero (12:25 KST, sin duplicados de código compartido) lista 1 vuelo '
+                    'precancelado (BX8686 a Gimhae 08:50), 9 cancelados y 10 retrasados (15 cancelados y 20 retrasados '
+                    'contando cada fila); Gimhae 5 precancelados·6 retrasados; Incheon y Gimhae no tienen aviso.',
         'status_rows': [['Hoy, sáb 2 ene',
                          'Sin cierre habitual: 98 abiertos, 7 con aviso, 4 sin confirmar (105/109 el 2 de enero). '
                          'Horario del sábado: Museo Nacional 09:30–21:00, MMCA Seúl 10:00–21:00, Jongmyo visita general '
                          '09:00–17:30, Gyeongbokgung 09:00–17:00. Observatorio de N Seoul Tower cerrado 1 ene–31 mar. '
-                         'Aviso de nevadas Jeonbuk·Jeonnam·Gyeongnam·montaña de Jeju·Ulleungdo; alerta de viento '
-                         'Ulleungdo·Dokdo; Chungnam·media montaña de Jeju levantados.'],
+                         'Alerta de nevadas Buan Wido-myeon; aviso costa oeste·montaña de Jeju·Ulleungdo; aviso de '
+                         'viento Gangwon·Gyeongbuk·Jeju.'],
                         ['Mañana, dom 3 ene',
                          'Cierran los seis que cierran el domingo (#1·10·39·49·53·102); Tongin Market abierto '
-                         '11:00–16:00; copos −2/−11 °C (33 %). Los avisos de viento fuerte de Jeju se levantan la noche '
-                         'del 2 (21:00–24:00); Gangwon·Gyeongbuk, la tarde del 2.'],
+                         '11:00–16:00; parcialmente nublado −2/−11 °C (35 %). Los avisos de viento fuerte de Jeju se '
+                         'levantan la noche del 2 (21:00–24:00); Gangwon·Gyeongbuk, la tarde del 2.'],
                         ['Seúl hoy',
-                         'Mayormente despejado, −9 °C a las {time} (sensación −9 °C), viento noroeste 5 km/h, humedad '
-                         '65%; hoy parcialmente nublado, máxima −3 °C y mínima −10 °C, 0 % de precipitación; salida del '
+                         'Parcialmente nublado, −5 °C a las {time} (sensación −9 °C), viento noroeste 15 km/h, humedad '
+                         '52 %; hoy mayormente despejado, máxima −3 °C y mínima −10 °C, 0 % de precipitación; salida del '
                          'sol 07:47, puesta 17:24'],
                         ['Lun 4 – jue 7 ene',
                          'Lun 4: #35·41·61·78 + cafetería Tongin (protesta Seoul Metro 08:00 estación de Seúl, 14:00 '
                          'City Hall). Mar 5: #14·22·67. Mié 6: #96·101. Jue 7: sin cierres.']],
         'go_h': 'Horario de hoy y la semana',
-        'go_lead': 'Sábado 2 de enero: no cierra nadie — 98 abiertos, 7 con aviso, 4 sin confirmar; Chungnam y la media montaña de Jeju se '
-                   'han levantado y la única alerta de viento fuerte es Ulleungdo·Dokdo.',
+        'go_lead': 'Sábado 2 de enero: no cierra nadie por día libre habitual — 98 abiertos, 7 con aviso, 4 sin '
+                   'confirmar; una alerta de nevadas cubre Buan Wido-myeon, la alerta de viento de Ulleungdo·Dokdo baja '
+                   'a aviso y el aeropuerto de Jeju tiene 9 cancelados y 10 retrasados.',
         'go': [['Hoy, sábado 2 de enero',
                 'Sin cierre habitual: 98 abiertos, 7 con aviso, 4 sin confirmar. La comprobación diaria del 2 de enero '
-                'confirmó 105 de los 109; los cuatro puntos de calle se comprueban cada semana. Horario del sábado: Gyeongbokgung 09:00–17:00 (última '
-                'entrada 16:00), Deoksugung 09:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada 16:30 — '
-                'el sábado no es día de visita guiada), Museo Nacional de Corea 09:30–21:00 (apertura nocturna del '
-                'sábado), MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 '
-                '(última entrada 19:00), DDP 10:00–20:00. El observatorio de N Seoul Tower está cerrado del 1 de enero '
-                'al 31 de marzo (teleférico 06:00–23:00). El autobús gratuito de Taejongdae funciona 09:30–17:30 '
-                '(miércoles a domingo); Jagalchi Market está abierto (próximo cierre, martes 5 de enero).'],
+                'confirmó 105 de los 109; los cuatro puntos de calle se comprueban cada semana. Horario del sábado: '
+                'Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung 09:00–21:00, visita general de Jongmyo '
+                '09:00–17:30 (última entrada 16:30 — el sábado no es día de visita guiada), Museo Nacional de Corea '
+                '09:30–21:00 (apertura nocturna del sábado), MMCA Seúl 10:00–21:00, Leeum 10:00–18:00, Seoul Sky '
+                '10:30–23:00, Coex Aquarium 10:00–20:00 (última entrada 19:00), DDP 10:00–20:00. El observatorio de N '
+                'Seoul Tower está cerrado del 1 de enero al 31 de marzo (teleférico 06:00–23:00). El autobús gratuito de '
+                'Taejongdae funciona 09:30–17:30 (miércoles a domingo); Jagalchi Market está abierto (próximo cierre, '
+                'martes 5 de enero).'],
                ['Área capital y Corea: qué dice la tabla de avisos ahora',
-                'A las {time} KST la tabla de avisos de la KMA (último boletín 01-56, emitido a las 06:20) muestra una '
-                'alerta de viento fuerte solo en Ulleungdo·Dokdo (desde las 03:00, levantamiento 3 de enero noche '
-                '21:00–24:00). Aviso de nevadas fuertes: Jeonbuk (Buan Wido-myeon desde las 06:20 por 01-56; Gochang '
-                'desde las 06:00 por 01-55; Gimje·Jeongeup·Buan salvo Wido-myeon desde las 04:40 por 01-52; Jangsu·Imsil '
-                'desde las 04:00 por 01-51; Sunchang desde las 23:10 por 01-41), Jeonnam·Gwangju (Gwangju '
-                'oeste·este·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang salvo Nakwol-myeon·Naju '
-                'sureste·noroeste·Gokseong norte·Muan norte·sur desde las 06:00 por 01-55), Gyeongnam (Hamyang noroeste '
-                'desde las 05:50 por 01-54), Ulleungdo·Dokdo (desde las 03:00 por 01-49) y la montaña de Jeju (desde las '
-                '17:00 del 31 de diciembre, 12-359). Levantados: el aviso de la media montaña de Jeju-si·Seogwipo y los '
-                'de Jeonbuk (Wanju·Jinan·Muju·Iksan·Jeonju·Gunsan salvo Okdo-myeon) a las 06:00 (01-55); Chungnam '
-                '(Nonsan·Geumsan·Buyeo·Seocheon·Boryeong salvo islas·islas Boryeong) a las 05:10 (01-53); Chungnam '
-                '(Gongju·Cheongyang·Gyeryong·Hongseong este) y Daejeon a las 03:40 (01-50), con la alerta de nevadas '
-                'fuertes de Chungnam (Taean·Hongseong oeste) emitida a las 01:20 (01-44); Chungnam (Dangjin·Seosan) a '
-                'las 02:30 (01-46); el aviso de viento fuerte de Ulsan a las 03:00 (01-49). Aviso de viento fuerte: '
-                'Gangwon (llanura y montaña de Sokcho·Goseong·Yangyang, montaña de '
-                'Pyeongchang·Jeongseon·Hongcheon·Inje·Gangneung, llanura de Gangneung desde las 19:30 del 1 de enero; '
-                'Donghae·Samcheok desde las 06:00; levantamiento 2 de enero tarde 15:00–18:00), Gyeongbuk (montaña de '
-                'Yeongdeok·Pohang·Yeongyang·Bonghwa, llanura y montaña de Uljin, Gyeongju centro-norte·este·sur desde la '
-                '01:00 y Gyeongju oeste desde las 02:40; levantamiento 2 de enero tarde), Jeju-si oeste·este y Seogwipo '
-                'oeste (16:00) y Jeju-si norte·media montaña de Jeju-si (13:00) (levantamiento 2 de enero noche '
-                '21:00–24:00) y Jeonnam·Gwangju (Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo desde las 13:00; '
-                'levantamiento 3 de enero madrugada 03:00–06:00). Alerta de ola de frío: montañas de Gangwon·montaña de '
-                'Bonghwa; aviso de ola de frío: Seúl·Incheon (salvo Ongjin)·Gyeonggi·partes de Gangwon·Chungnam '
-                '(Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong norte (12-355). Aviso de sequedad: costa este de '
-                'Gangwon·Gyeongbuk (montaña de Yeongdeok·Pohang·Uljin, llanura de Uljin). El aviso preliminar de nieve '
-                'de las 04:00 (01-6) para las 06:00–12:00 nombró a Jeonbuk (Gochang·Jeongeup·Buan salvo Wido-myeon) y '
-                'Jeonnam·Gwangju (Jangseong·Hampyeong·Yeonggwang salvo Nakwol-myeon·Muan norte·sur), todos bajo aviso a '
-                'las 06:00.'],
+                'A las {time} KST la tabla de avisos de la KMA (último boletín 01-65, emitido 11:50) no tiene ninguna '
+                'alerta de viento fuerte en vigor. Aviso de viento fuerte: Gangwon (llanura y montaña de '
+                'Donghae·Samcheok·Sokcho·Goseong·Yangyang, montaña de Pyeongchang·Gangneung·Jeongseon·Hongcheon·Inje, '
+                'llanura de Gangneung; levantamiento 2 de enero tarde 15:00–18:00), Gyeongbuk (montaña de '
+                'Yeongdeok·Pohang·Yeongyang·Bonghwa, llanura y montaña de Uljin, Gyeongju centro-norte·este·sur·oeste; '
+                'levantamiento 2 de enero tarde), Jeju-si oeste·norte·este·media montaña y Seogwipo oeste (levantamiento '
+                '2 de enero noche 21:00–24:00), Jeonnam·Gwangju (Sinan salvo Heuksan-myeon desde las 11:50 por 01-65; '
+                'Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo; levantamiento 3 de enero madrugada) y Ulleungdo·Dokdo '
+                '(bajada de alerta a las 10:00 por 01-61; levantamiento 3 de enero noche). Alerta de nevadas: Jeonbuk '
+                '(Buan Wido-myeon, elevada a las 11:30 por 01-64). Aviso de nevadas: Chungnam (Taean desde las 11:30 por '
+                '01-64; islas Boryeong desde las 11:10 por 01-63), Jeonbuk (Gochang, Jeongeup, Buan salvo Wido-myeon, '
+                'Gunsan Okdo-myeon salvo Eocheongdo desde las 08:30 por 01-58, Gunsan Eocheongdo desde las 10:10 por '
+                '01-62), Jeonnam·Gwangju (Hwasun, Hampyeong, Yeonggwang salvo Nakwol-myeon, Naju sureste·noroeste, Muan '
+                'norte·sur desde las 06:00 por 01-55; Yeonggwang Nakwol-myeon desde las 09:30 por 01-60), '
+                'Ulleungdo·Dokdo (desde las 03:00 por 01-49) y la montaña de Jeju (desde las 17:00 del 31 de diciembre, '
+                '12-359). Levantados hoy: Jeonbuk (Gimje·Jangsu) 07:00 (01-57); Jeonbuk (Imsil·Sunchang) y Gyeongnam '
+                '(Hamyang noroeste) 08:30 (01-58); Seohaedo (Baengnyeongdo·Daecheongdo), emitido 08:50 (01-59), '
+                'levantado 10:00 (01-61); Gwangju oeste·este, Damyang, Jangseong y Gokseong norte 09:30 (01-60). Alerta '
+                'de ola de frío: Gangwon (Cheorwon desde las 21:00 de hoy por 01-61; montaña de '
+                'Samcheok·Goseong·Hongcheon·Yanggu) y montaña de Bonghwa; aviso de ola de frío: Seúl, Incheon (salvo '
+                'Ongjin), Gyeonggi, partes de Gangwon, Chungnam (Cheonan·Gyeryong; Gongju·Cheongyang·Hongseong '
+                'este·oeste desde las 21:00 de hoy por 01-61), Chungbuk, Gyeongbuk, Sejong norte. Aviso de sequedad: '
+                'costa este de Gangwon, Gyeongbuk, Busan y Ulsan (desde las 10:00 por 01-61). Sin aviso preliminar. '
+                'Seúl: parcialmente nublado, −5 °C a las {time} (sensación −9 °C), noroeste 15 km/h, humedad 52 %; hoy '
+                'mayormente despejado −3/−10 °C, 0 %; domingo parcialmente nublado −2/−11 °C (35 %).'],
                ['La semana',
                 'Domingo 3 de enero: cierran los seis que cierran el domingo — Euljiro Golden Pork Belly Alley (#1), '
                 'Namdaemun Market (#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) y Kim Hee-seon Jeju '
@@ -3586,21 +3709,30 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 'Seúl (línea 4) 08:00 y City Hall (línea 2) 14:00. Martes 5: cierran Gyeongbokgung, Jongmyo y Jagalchi '
                 'Market. Miércoles 6: cierran Manjanggul y Jamae Guksu. Jueves 7: sin cierres.'],
                ['El aeropuerto de Jeju y los aeropuertos hoy',
-                'Jeju a las 06:00 KST: lluvia y nieve débil, 5 °C, viento 310° 18 kt racha 30 kt (variable 280°–350°), '
-                'visibilidad 9.999 m, FEW 2.000 ft·BKN 3.500 ft, QNH 1024 hPa, cizalladura en las pistas 13·31 (METAR '
-                'RKPC 012100Z; NOSIG). Observación de la AMO 06:00: aguanieve, 5,2 °C (sensación 0,5 °C), noroeste 18 '
-                'kt, visibilidad 10 km o más, techo 2.000 ft. Avisos aeronáuticos de la AMO en vigor en Jeju (releído '
+                'Jeju a las 12:00 KST: nublado, 6 °C, viento 310° 18 kt racha 33 kt (variable 260°–350°), visibilidad '
+                '9.999 m, FEW 2.000 ft·BKN 4.000 ft, QNH 1025 hPa, cizalladura en todas las pistas (METAR RKPC 020300Z; '
+                'NOSIG). Observación de la AMO de las 12:00: nublado, 6,0 °C (sensación 1,1 °C), noroeste 18 kt, '
+                'visibilidad 10 km o más, techo 2.000 ft. Avisos aeronáuticos de la AMO en vigor en Jeju (releídos '
                 '{time} KST): 3 — cizalladura (dirección de despegue) y cizalladura (dirección de aterrizaje) 22:02 del '
                 '31 de diciembre – 20:00 del 2 de enero; viento fuerte 21:00 del 31 de diciembre – 20:00 del 2 de enero. '
-                'Vuelos del 2 de enero (panel de Korea Airports Corporation, leído 06:37 KST): 1 vuelo precancelado (Air '
-                'Busan BX8686, salida 08:50 a Gimhae), 2 cancelados (Jin Air LJ7824 07:55 a Gunsan — también vendido '
-                'como Korean Air KE5256 — y Jin Air LJ7825 10:40 desde Gunsan) y 2 retrasados (Aero K RF614 20:35 a '
-                'Cheongju; Jin Air LJ942 06:05 desde Taipéi). Incheon a las 06:00: 360° 4 kt, CAVOK, −7 °C, QNH 1023 hPa '
-                '(METAR RKSI 012100Z; AMO despejado a las 06:30, −7,5 °C, sensación −10,9 °C, norte 4 kt), sin aviso de '
-                'la AMO. Gimhae a las 06:00: 260° 5 kt, 9.999 m, SCT 5.000 ft, −2 °C, QNH 1020 hPa (METAR RKPK 012100Z; '
-                'AMO parcialmente nublado a las 06:00, −2,0 °C, sensación −7,8 °C, oeste 5 kt, techo 5.000 ft), sin '
-                'aviso. No citamos recuento de retrasos o cancelaciones de Incheon o Gimhae sin una lectura en vivo de '
-                'dos horas o menos — consulta airport.kr y airport.co.kr.'],
+                'Vuelos del 2 de enero (panel de Korea Airports Corporation, leído 12:25 KST; sin duplicados de código '
+                'compartido): 1 vuelo precancelado (Air Busan BX8686, salida 08:50 a Gimhae), 9 cancelados (a Gwangju: '
+                "Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; desde "
+                "Gwangju: T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; "
+                "desde Gunsan: Jin Air LJ7825 10:40) y 10 retrasados (a Gimpo: T'way TW710 11:50, TW714 12:35, Eastar "
+                'Jet ZE274 13:15; desde Gimpo: Korean Air KE1075 12:25, Eastar Jet ZE273 12:35, Jeju Air 7C117 13:10, '
+                'Jin Air LJ6327 15:10; desde Gwangju: Korean Air KE1607 12:55; desde Daegu: Korean Air KE1567 12:55; a '
+                "Taipéi: T'way TW687 12:05). Contando todas las filas incluidas las duplicadas por código compartido: 15 "
+                'cancelados (1 precancelado) y 20 retrasados. Incheon a las 12:00: 320° 14 kt, 9.999 m, FEW 4.500 ft, −4 '
+                '°C, QNH 1025 hPa (METAR RKSI 020300Z; AMO 12:30: pocas nubes, −3,4 °C, sensación −10,5 °C, noroeste 14 '
+                'kt), sin aviso de la AMO; su panel de salidas (airport.kr, leído 12:28 KST) mostró retrasos en la hora '
+                '12:00–12:59 (AK621 a Kuala Lumpur, ZE631 y TW281 a Okinawa, KE927 a Milán, ZE647 a Fukuoka) y ninguna '
+                'cancelación en esa hora. Gimhae a las 12:00: 310° 8 kt, 9.999 m, SCT 5.000 ft, 2 °C, QNH 1022 hPa '
+                '(METAR RKPK 020300Z; AMO 12:00: pocas nubes, 2,0 °C, sensación −2,0 °C, noroeste 8 kt), sin aviso; su '
+                'panel (leído 12:26 KST) lista 5 vuelos precancelados — Air Busan BX8056 14:50 y BX8064 18:20 a Gimpo, '
+                'BX8686 10:00 desde Jeju, BX8053 17:45 y BX8059 21:15 desde Gimpo — y 6 retrasados — Jin Air LJ721 13:30 '
+                'a Narita, LJ585 14:00 a Chiang Mai, LJ504 11:55 desde Fukuoka; VietJet VJ956 13:30 desde Hanói; Korean '
+                'Air KE1409 20:45 desde Incheon; Air Busan BX8970 21:05 desde Jeju.'],
                ['Hoy en Seúl',
                 'Horario del sábado: Museo Nacional de Corea 09:30–21:00 (apertura nocturna del sábado), MMCA Seúl '
                 '10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00 (última entrada 19:00), DDP 10:00–20:00, '
@@ -3613,44 +3745,51 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 'Los boletines especiales y la tabla de avisos de la KMA (weather.go.kr), el tiempo y los avisos '
                 'aeronáuticos de la AMO (amo.kma.go.kr), el panel de vuelos de Jeju (airport.co.kr/jeju) y la regla de '
                 'los palacios — cada fila enlaza su fuente al pie de esta página.']],
-        'wx_h': 'Seúl hoy: parcialmente nublado, −3/−10 °C, 0 % de precipitación',
-        'wx_b': 'Mayormente despejado a las {time}, −9 °C (sensación −9 °C), viento noroeste 5 km/h, humedad 65%. Hoy (2 '
-                'de enero) estará parcialmente nublado — máxima −3 °C, mínima −10 °C, 0 % de probabilidad de '
-                'precipitación. Domingo copos −2/−11 °C (33 %); lunes nieve 0/−6 °C (53 %); martes despejado −2/−9 °C (0 '
-                '%); miércoles nieve −1/−8 °C (50 %); jueves despejado −4/−12 °C (0 %). Salida del sol 07:47, puesta '
-                '17:24.',
+        'wx_h': 'Seúl hoy: mayormente despejado, −3/−10 °C, 0 % de precipitación',
+        'wx_b': 'A las {time} está parcialmente nublado, −5 °C (sensación −9 °C), viento noroeste 15 km/h, humedad 52 %. '
+                'Hoy (2 de enero) estará mayormente despejado — máxima −3 °C, mínima −10 °C, 0 % de probabilidad de '
+                'precipitación. Domingo parcialmente nublado −2/−11 °C (35 %); lunes copos −1/−7 °C (56 %); martes '
+                'despejado −2/−9 °C (0 %); miércoles nieve −1/−8 °C (53 %); jueves despejado −4/−12 °C (0 %). Salida del '
+                'sol 07:47, puesta 17:24.',
         'act': [['Tiempo en Seúl, Incheon y Gyeonggi',
-                 'Tabla de avisos de la KMA a las {time} KST (último boletín 01-56, 06:20): alerta de viento fuerte solo '
-                 'Ulleungdo·Dokdo (levantamiento 3 ene noche); aviso de nevadas fuertes Jeonbuk (Buan Wido-myeon 06:20 '
-                 'por 01-56; Gochang 06:00; Gimje·Jeongeup·Buan salvo Wido-myeon 04:40; Jangsu·Imsil 04:00; Sunchang '
-                 '23:10)·Jeonnam·Gwangju (Gwangju oeste·este·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang salvo '
-                 'Nakwol-myeon·Naju sureste·noroeste·Gokseong norte·Muan norte·sur 06:00)·Gyeongnam (Hamyang noroeste '
-                 '05:50)·Ulleungdo·Dokdo·montaña de Jeju (media montaña levantada 06:00 por 01-55; '
-                 'Chungnam·Daejeon·Jeonbuk Gunsan·Incheon Ongjin levantados); aviso de viento fuerte Gangwon (se levanta '
-                 'el 2 tarde)·Gyeongbuk (2 tarde)·Jeju-si oeste·este·norte·media montaña y Seogwipo oeste (2 '
-                 'noche)·Geomundo·Chodo·Wando Yeoseodo·Heuksando·Hongdo (3 madrugada); Ulsan se levantó a las 03:00. '
-                 'Aviso de ola de frío Seúl·Incheon (salvo Ongjin)·Gyeonggi·partes de Gangwon·Chungnam '
-                 '(Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong norte. Aviso de sequedad costa este de Gangwon·Gyeongbuk '
-                 '(Yeongdeok·Pohang·Uljin). Seúl: mayormente despejado, −9 °C a las {time} (sensación −9 °C), máxima −3 '
-                 '°C, mínima −10 °C, parcialmente nublado 0 %.'],
+                 'Tabla de avisos de la KMA a las {time} KST (último boletín 01-65, 11:50): sin alerta de viento fuerte '
+                 'en vigor (Ulleungdo·Dokdo bajado a aviso a las 10:00 por 01-61); aviso de viento fuerte '
+                 'Gangwon·Gyeongbuk (levantamiento 2 de enero tarde)·Jeju-si oeste·norte·este·media montaña y Seogwipo '
+                 'oeste (2 de enero noche)·islas de Jeonnam incl. Sinan salvo Heuksan-myeon (11:50, '
+                 '01-65)·Ulleungdo·Dokdo (3 de enero noche); alerta de nevadas Jeonbuk (Buan Wido-myeon 11:30, 01-64); '
+                 'aviso de nevadas Chungnam (Taean 11:30; islas Boryeong 11:10)·Jeonbuk (Gochang·Jeongeup·Buan salvo '
+                 'Wido-myeon·Gunsan Okdo-myeon salvo Eocheongdo·Gunsan Eocheongdo 10:10, 01-62)·Jeonnam·Gwangju '
+                 '(Hwasun·Hampyeong·Yeonggwang salvo Nakwol-myeon·Naju sureste·noroeste·Muan norte·sur; Yeonggwang '
+                 'Nakwol-myeon 09:30, 01-60)·Ulleungdo·Dokdo·montaña de Jeju (levantados: Gimje·Jangsu 07:00, '
+                 'Imsil·Sunchang·Hamyang noroeste 08:30, Seohaedo 10:00, ciudad de Gwangju·Damyang·Jangseong·Gokseong '
+                 'norte 09:30); alerta de ola de frío Gangwon (Cheorwon desde las 21:00)·montaña de Bonghwa; aviso de '
+                 'ola de frío Seúl·Incheon (salvo Ongjin)·Gyeonggi·partes de Gangwon·Chungnam (Cheonan·Gyeryong; '
+                 'Gongju·Cheongyang·Hongseong desde las 21:00)·Chungbuk·Gyeongbuk·Sejong norte; aviso de sequedad costa '
+                 'este de Gangwon·Gyeongbuk·Busan·Ulsan (desde las 10:00, 01-61).'],
                 ['Hoy en Seúl',
-                 'Sin cierre habitual: 98 abiertos, 7 con aviso, 4 sin confirmar. Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung '
-                 '09:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada 16:30), Museo Nacional de Corea '
-                 '09:30–21:00, MMCA Seúl 10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium 10:00–20:00. Teleférico de N '
-                 'Seoul Tower 06:00–23:00 (observatorio cerrado 1 ene–31 mar). Pista de la Plaza de Seúl 10:00–00:30, '
-                 'Seoul Light Gwanghwamun 18:00–23:00, mercado de Gwanghwamun 17:30–22:30, farolillos de Cheonggyecheon '
-                 '18:00–23:00.'],
+                 'Sin cierre habitual: 98 abiertos, 7 con aviso, 4 sin confirmar. Gyeongbokgung 09:00–17:00 (última '
+                 'entrada 16:00), Deoksugung 09:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada 16:30), '
+                 'Museo Nacional de Corea 09:30–21:00, MMCA Seúl 10:00–21:00, Seoul Sky 10:30–23:00, Coex Aquarium '
+                 '10:00–20:00. Teleférico de N Seoul Tower 06:00–23:00 (observatorio cerrado 1 ene–31 mar). Pista de la '
+                 'Plaza de Seúl 10:00–00:30, Seoul Light Gwanghwamun 18:00–23:00, mercado de Gwanghwamun 17:30–22:30, '
+                 'farolillos de Cheonggyecheon 18:00–23:00.'],
                 ['Aeropuerto de Jeju hoy',
-                 'Jeju a las 06:00: lluvia y nieve débil, 5 °C, viento 310° 18 kt racha 30 kt, cizalladura en las pistas '
-                 '13·31 (METAR RKPC 012100Z); avisos de la AMO 3 hasta las 20:00 del 2 de enero — cizalladura (dirección '
-                 'de despegue·aterrizaje) y viento fuerte (AMO 06:00: aguanieve, 5,2 °C, noroeste 18 kt). Panel de la '
-                 'KAC para el 2 de enero (leído 06:37 KST): 1 vuelo precancelado (Air Busan BX8686, 08:50 a Gimhae), 2 '
-                 'cancelados (Jin Air LJ7824 07:55 a Gunsan, LJ7825 10:40 desde Gunsan) y 2 retrasados (Aero K RF614 '
-                 '20:35 a Cheongju; Jin Air LJ942 06:05 desde Taipéi). Consulta con la aerolínea antes de salir.'],
+                 'Jeju a las 12:00: nublado, 6 °C, viento 310° 18 kt racha 33 kt, cizalladura en todas las pistas (METAR '
+                 'RKPC 020300Z); avisos de la AMO 3 hasta las 20:00 del 2 de enero — cizalladura (dirección de '
+                 'despegue·aterrizaje) y viento fuerte (AMO 12:00: nublado, 6,0 °C, noroeste 18 kt). Panel de la KAC '
+                 'para el 2 de enero (leído 12:25 KST; sin duplicados de código compartido): 1 vuelo precancelado (Air '
+                 'Busan BX8686, 08:50 a Gimhae), 9 cancelados (Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air '
+                 "KE1610 09:00, T'way TW902 10:35 a Gwangju; T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 "
+                 '11:00, Korean Air KE1605 11:30 desde Gwangju; Jin Air LJ7825 10:40 desde Gunsan) y 10 retrasados '
+                 "(T'way TW710 11:50, TW714 12:35, Eastar Jet ZE274 13:15 a Gimpo; Korean Air KE1075 12:25, Eastar Jet "
+                 'ZE273 12:35, Jeju Air 7C117 13:10, Jin Air LJ6327 15:10 desde Gimpo; Korean Air KE1607 12:55 desde '
+                 "Gwangju, KE1567 12:55 desde Daegu; T'way TW687 12:05 a Taipéi). Contando todas las filas incluidas las "
+                 'duplicadas por código compartido: 15 cancelados y 20 retrasados. Consulta con la aerolínea antes de '
+                 'salir.'],
                 ['Mañana, domingo',
                  'Cierran seis lugares por su día libre dominical — Euljiro Golden Pork Belly Alley (#1), Namdaemun '
                  'Market (#10), Yangdaejang (#39), Daesong Galbi (#49), Jinju-jip (#53) y Kim Hee-seon Jeju Momguk '
-                 '(#102); Tongin Market abre 11:00–16:00. Copos −2/−11 °C (33 %).']],
+                 '(#102); Tongin Market abre 11:00–16:00. Parcialmente nublado −2/−11 °C (35 %).']],
         'faq': [['¿Jamae Guksu está abierto hoy?',
                  'Sí. Jamae Guksu, en la ciudad de Jeju, cierra todos los miércoles, así que hoy, sábado 2 de enero, '
                  'abre 09:00–18:00, con una pausa de 14:30 a 16:10 y el último pedido a las 17:50; su próximo cierre es '
@@ -3658,12 +3797,11 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                 ['¿Hay algún cierre hoy?',
                  'No. Ninguno de los 109 lugares comprobados cierra hoy por su día libre habitual: 98 abiertos, 7 '
                  'abiertos con aviso y 4 puntos de calle sin confirmar (se comprueban cada semana). La comprobación '
-                 'diaria de hoy confirmó 105/109 (98 abiertos, 7 abiertos con aviso). '
-                 'Horario del sábado: Museo Nacional de Corea 09:30–21:00 '
-                 '(apertura nocturna), MMCA Seúl 10:00–21:00, visita general de Jongmyo 09:00–17:30 (última entrada '
-                 '16:30), Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung 09:00–21:00. El observatorio de N '
-                 'Seoul Tower está cerrado del 1 de enero al 31 de marzo (el teleférico funciona 06:00–23:00). La lista '
-                 'es gratis y no pide cuenta.'],
+                 'diaria de hoy confirmó 105/109 (98 abiertos, 7 abiertos con aviso). Horario del sábado: Museo Nacional '
+                 'de Corea 09:30–21:00 (apertura nocturna), MMCA Seúl 10:00–21:00, visita general de Jongmyo 09:00–17:30 '
+                 '(última entrada 16:30), Gyeongbokgung 09:00–17:00 (última entrada 16:00), Deoksugung 09:00–21:00. El '
+                 'observatorio de N Seoul Tower está cerrado del 1 de enero al 31 de marzo (el teleférico funciona '
+                 '06:00–23:00). La lista es gratis y no pide cuenta.'],
                 ['¿A qué hora son los fuegos del Festival Seongsan Ilchul?',
                  'El 34.º Festival Seongsan Ilchul (Seongsan Ilchulbong, Seogwipo, Jeju; 31 de diciembre – 1 de enero) '
                  'ha terminado. Sus fuegos de Año Nuevo se trasladaron del 1 de enero 00:00 al 31 de diciembre 18:00 (la '
@@ -3673,40 +3811,52 @@ DAY_COPY = {'en': {'for': '2027-01-02',
                  'de enero).'],
                 ['¿Está muy lleno el aeropuerto de Incheon hoy?',
                  'No citamos previsión de afluencia para hoy — los paneles en vivo de salidas y llegadas están en '
-                 'airport.kr. Incheon a las 06:00 KST: viento 360° 4 kt, CAVOK (10 km o más), −7 °C, QNH 1023 hPa (METAR '
-                 'RKSI 012100Z; AMO despejado a las 06:30, −7,5 °C, norte 4 kt) y sin aviso aeronáutico de la AMO. '
-                 'Gimhae a las 06:00: viento 260° 5 kt, 9.999 m, SCT 5.000 ft, −2 °C (AMO parcialmente nublado −2,0 °C, '
-                 'oeste 5 kt), sin aviso.'],
+                 'airport.kr. Incheon a las 12:00 KST: viento 320° 14 kt, 9.999 m, FEW 4.500 ft, −4 °C, QNH 1025 hPa '
+                 '(METAR RKSI 020300Z; AMO 12:30: pocas nubes, −3,4 °C, noroeste 14 kt) y sin aviso aeronáutico de la '
+                 'AMO; su panel de salidas leído 12:28 KST mostró retrasos en la hora 12:00–12:59 (AK621 a Kuala Lumpur, '
+                 'ZE631 y TW281 a Okinawa, KE927 a Milán, ZE647 a Fukuoka). Gimhae a las 12:00: viento 310° 8 kt, 9.999 '
+                 'm, SCT 5.000 ft, 2 °C, QNH 1022 hPa (AMO 12:00: pocas nubes, 2,0 °C, noroeste 8 kt), sin aviso; su '
+                 'panel leído 12:26 KST lista 5 vuelos precancelados y 6 retrasados.'],
                 ['¿Hay aviso meteorológico hoy?',
-                 'Sí — avisos y una alerta. La tabla de la KMA a las {time} KST (último boletín 01-56, 06:20) tiene una '
-                 'alerta de viento fuerte solo en Ulleungdo·Dokdo (desde las 03:00, levantamiento 3 de enero noche). Un '
-                 'aviso de nevadas fuertes cubre Jeonbuk (Buan Wido-myeon, Gochang, Gimje·Jeongeup·Buan salvo '
-                 'Wido-myeon, Jangsu·Imsil, Sunchang), Jeonnam·Gwangju (Gwangju oeste·este, Damyang, Jangseong, Hwasun, '
-                 'Hampyeong, Yeonggwang salvo Nakwol-myeon, Naju sureste·noroeste, Gokseong norte, Muan norte·sur), '
-                 'Gyeongnam (Hamyang noroeste), Ulleungdo·Dokdo y la montaña de Jeju. Chungnam, Daejeon, Incheon Ongjin '
-                 'y la media montaña de Jeju-si·Seogwipo se levantaron hoy. Un aviso de viento fuerte cubre Gangwon, '
-                 'Gyeongbuk, Jeju-si oeste·este·norte·media montaña y Seogwipo oeste, Geomundo·Chodo·Wando '
-                 'Yeoseodo·Heuksando·Hongdo — los de Gangwon·Gyeongbuk se levantan esta tarde. Seúl está bajo aviso de '
-                 'ola de frío (12-355).'],
+                 'Sí — ninguna alerta, solo avisos. La tabla de la KMA a las {time} KST (último boletín 01-65, 11:50) no '
+                 'tiene alerta de viento fuerte; Ulleungdo·Dokdo bajó a aviso a las 10:00 (01-61). Una alerta de nevadas '
+                 'cubre Jeonbuk (Buan Wido-myeon, 11:30, 01-64) y un aviso de nevadas cubre Chungnam (Taean, islas '
+                 'Boryeong), Jeonbuk (Gochang, Jeongeup, Buan salvo Wido-myeon, Gunsan Okdo-myeon salvo Eocheongdo, '
+                 'Gunsan Eocheongdo), Jeonnam·Gwangju (Hwasun, Hampyeong, Yeonggwang salvo Nakwol-myeon, Yeonggwang '
+                 'Nakwol-myeon, Naju sureste·noroeste, Muan norte·sur), Ulleungdo·Dokdo y la montaña de Jeju. Un aviso '
+                 'de viento fuerte cubre Gangwon, Gyeongbuk, Jeju-si oeste·norte·este·media montaña y Seogwipo oeste, '
+                 'las islas de Jeonnam (Sinan salvo Heuksan-myeon desde las 11:50, 01-65) y Ulleungdo·Dokdo. Una alerta '
+                 'de ola de frío cubre Gangwon (Cheorwon desde las 21:00 de hoy, montaña de '
+                 'Samcheok·Goseong·Hongcheon·Yanggu) y la montaña de Bonghwa; un aviso de ola de frío cubre Seúl, '
+                 'Incheon (salvo Ongjin), Gyeonggi, partes de Gangwon, Chungnam (Cheonan·Gyeryong; '
+                 'Gongju·Cheongyang·Hongseong desde las 21:00), Chungbuk, Gyeongbuk y Sejong norte; un aviso de sequedad '
+                 'cubre Busan·Ulsan (desde las 10:00, 01-61), la costa este de Gangwon y Gyeongbuk. Levantados hoy: '
+                 'Gimje·Jangsu 07:00, Imsil·Sunchang·Hamyang noroeste 08:30, Seohaedo 10:00, ciudad de '
+                 'Gwangju·Damyang·Jangseong·Gokseong norte 09:30. No hay aviso preliminar en vigor.'],
                 ['¿Los vuelos del aeropuerto de Jeju vuelven a la normalidad hoy?',
-                 'Casi. El panel de Korea Airports Corporation para el 2 de enero (leído 06:37 KST) lista 1 vuelo '
-                 'precancelado — Air Busan BX8686, 08:50 a Gimhae —, 2 cancelados (Jin Air LJ7824 07:55 a Gunsan, '
-                 'también vendido como Korean Air KE5256, y Jin Air LJ7825 10:40 desde Gunsan) y 2 retrasados (Aero K '
-                 'RF614 20:35 a Cheongju; Jin Air LJ942 06:05 desde Taipéi). Las 83 cancelaciones de ayer eran del 1 de '
-                 'enero. Los avisos aeronáuticos de la AMO para Jeju (3) van hasta las 20:00 del 2 de enero — '
-                 'cizalladura (dirección de despegue·aterrizaje) y viento fuerte — y la observación de las 06:00 es '
-                 'aguanieve, 5,2 °C, noroeste 18 kt. Consulta con la aerolínea antes de salir.']],
+                 'Ya no está tranquilo: 9 vuelos cancelados y 10 retrasados. El panel de Korea Airports Corporation para '
+                 'el 2 de enero (leído 12:25 KST; sin duplicados de código compartido) lista 1 vuelo precancelado — Air '
+                 'Busan BX8686, 08:50 a Gimhae —, 9 cancelados (a Gwangju: Korean Air KE1604 07:50, Jeju Air 7C302 '
+                 "08:20, Korean Air KE1610 09:00, T'way TW902 10:35; desde Gwangju: T'way TW901 09:55, Korean Air KE1603 "
+                 '10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; desde Gunsan: Jin Air LJ7825 10:40) y 10 '
+                 "retrasados (T'way TW710 11:50, TW714 12:35, Eastar Jet ZE274 13:15 a Gimpo; Korean Air KE1075 12:25, "
+                 'Eastar Jet ZE273 12:35, Jeju Air 7C117 13:10, Jin Air LJ6327 15:10 desde Gimpo; Korean Air KE1607 '
+                 "12:55 desde Gwangju, KE1567 12:55 desde Daegu; T'way TW687 12:05 a Taipéi). Contando todas las filas "
+                 'incluidas las duplicadas por código compartido: 15 cancelados y 20 retrasados. Los avisos aeronáuticos '
+                 'de la AMO para Jeju (3) siguen hasta las 20:00 del 2 de enero — cizalladura (dirección de '
+                 'despegue·aterrizaje) y viento fuerte — y la observación de las 12:00 es nublado, 6,0 °C, noroeste 18 '
+                 'kt. Consulta con la aerolínea antes de salir.']],
         'city': [['What to wear',
-                  'Unos −3 °C de máxima y −10 °C de noche, parcialmente nublado con viento noroeste flojo: abrigo de '
-                  'invierno, guantes, bufanda y calzado con agarre para el hielo. El domingo trae copos a −2/−11 °C (33 '
-                  '%), así que guarda los guantes.']],
+                  'Unos −3 °C de máxima y −10 °C de noche, mayormente despejado con viento noroeste: abrigo de invierno, '
+                  'guantes, bufanda y calzado con agarre para el hielo. El domingo trae cielos parcialmente nublados a '
+                  '−2/−11 °C (35 %), así que guarda los guantes.']],
         'src': [['Apple Weather',
                  ['{src_short_es}, {time}',
                   'Apple Weather',
                   'https://developer.apple.com/weatherkit/data-source-attribution/',
-                  'previsión de Seúl para hoy, 2 de enero: parcialmente nublado, máxima −3 °C y mínima −10 °C, 0 % de '
-                  'probabilidad de precipitación; mayormente despejado a las {time}, −9 °C (sensación −9 °C), viento '
-                  'noroeste 5 km/h, humedad 65 %; domingo copos −2/−11 °C (33 %)']]]}}
+                  'previsión de Seúl para hoy, 2 de enero: mayormente despejado, máxima −3 °C y mínima −10 °C, 0 % de '
+                  'probabilidad de precipitación; parcialmente nublado a las {time}, −5 °C (sensación −9 °C), viento '
+                  'noroeste 15 km/h, humedad 52 %; domingo parcialmente nublado −2/−11 °C (35 %)']]]}}
 
 # The day copy replaces whole fields, and only the named rows of the lists, so a
 # row that does not exist fails loudly here instead of shipping the old fact.
@@ -3846,129 +3996,123 @@ for _lang, _row in BELL_SRC.items():
 # Air Busan Gimhae 2), none international. ICN/PUS carry links only (2 h TTL).
 JEJU_NOTICES = {}
 JEJU_SRC = {}
-METRO_NOTICES = {'en': ['Capital area and Korea: strong-wind warning Ulleungdo·Dokdo only · heavy-snow advisory '
-        'Jeonbuk·Jeonnam·Gyeongnam·Jeju highlands·Ulleungdo · Chungnam·Daejeon·Jeju mid-mountain·Incheon Ongjin·Ulsan '
-        'wind lifted · cold-wave advisory Seoul·Incheon·Gyeonggi',
-        [['KMA special reports 01-44 (01:20) to 01-56 (06:20) and the warning table',
-          'KMA special report 01-56 (issued 06:20 on 2 January) put Jeonbuk (Buan Wido-myeon) under a heavy-snow '
-          'advisory from 06:20. 01-55 (06:00) issued one for Jeonbuk (Gochang) and Jeonnam·Gwangju (Gwangju west·east, '
-          'Damyang, Jangseong, Hwasun, Hampyeong, Yeonggwang except Nakwol-myeon, Naju south-east·north-west, Gokseong '
-          'north, Muan north·south), lifted at 06:00 those for Jeonbuk (Wanju·Jinan·Muju·Iksan·Jeonju·Gunsan except '
-          'Okdo-myeon) and Jeju (Jeju City·Seogwipo mid-mountain), and lifted the wind-wave advisory for the Ulsan sea '
-          'from 07:00. 01-54 (05:50) issued Gyeongnam (Hamyang north-west); 01-53 (05:10) lifted Chungnam '
-          '(Nonsan·Geumsan·Buyeo·Seocheon·Boryeong except islands·Boryeong islands); 01-52 (04:40) issued Jeonbuk '
-          '(Gimje·Jeongeup·Buan except Wido-myeon); 01-51 (04:00) Jeonbuk (Jangsu·Imsil·Jeonju); 01-50 (03:40) lifted '
-          'the heavy-snow warning for Chungnam (Taean·Hongseong west) and the advisories for Chungnam '
-          '(Gongju·Cheongyang·Gyeryong·Hongseong east) and Daejeon; 01-49 (03:00) lifted the strong-wind advisory for '
-          'Ulsan, raised Ulleungdo·Dokdo to a strong-wind warning (lift 3 January night 21:00–24:00) with a heavy-snow '
-          'advisory, and lifted the wind-wave advisory for the Busan sea (from 04:00); 01-48 (02:50) Jeonbuk '
-          '(Wanju·Jinan·Muju·Iksan); 01-47 (02:40) Chungnam (Geumsan); 01-46 (02:30) lifted Chungnam (Dangjin·Seosan); '
-          '01-45 (02:20) Daejeon; 01-44 (01:20) heavy-snow warning changed for Chungnam (Taean·Hongseong west); 01-43 '
-          '(00:30) lifted Incheon (Ongjin); 01-42 (00:00) Chungnam (Gongju·Nonsan·Gyeryong). The table at {time} KST '
-          'therefore has a strong-wind warning for Ulleungdo·Dokdo only; a heavy-snow advisory covers Jeonbuk (Buan '
-          'Wido-myeon·Gochang·Gimje·Jeongeup·Buan except Wido-myeon·Jangsu·Imsil·Sunchang), Jeonnam·Gwangju (Gwangju '
-          'west·east·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang except Nakwol-myeon·Naju '
-          'south-east·north-west·Gokseong north·Muan north·south), Gyeongnam (Hamyang north-west), Ulleungdo·Dokdo and '
-          'the Jeju highlands (from 17:00 on 31 December, 12-359); a strong-wind advisory remains for Gangwon '
-          '(Sokcho·Goseong·Yangyang plains·mountains, Pyeongchang·Jeongseon·Hongcheon·Inje·Gangneung mountains, '
-          'Gangneung plains from 19:30; Donghae·Samcheok from 06:00; lift 2 January afternoon 15:00–18:00), Gyeongbuk '
-          '(Yeongdeok·Pohang·Yeongyang·Bonghwa mountains, Uljin plains·mountains, Gyeongju mid-north·east·south from '
-          '01:00, Gyeongju west from 02:40; lift 2 January afternoon), Jeju City west·east·Seogwipo west (16:00) and '
-          'Jeju City north·mid-mountain (13:00) (lift 2 January night 21:00–24:00) and Jeonnam·Gwangju (Geomundo·Chodo, '
-          'Wando Yeoseodo, Heuksando·Hongdo; lift 3 January dawn 03:00–06:00); a cold-wave warning covers the Gangwon '
-          'mountains (Samcheok·Goseong·Hongcheon·Yanggu) and Bonghwa mountain; a cold-wave advisory covers Seoul, '
-          'Incheon (except Ongjin), Gyeonggi, parts of Gangwon (Yangyang mountain added 10:00), Chungnam '
-          '(Cheonan·Gyeryong), Chungbuk, Gyeongbuk and Sejong north (12-355); a dry advisory covers the Gangwon east '
-          'coast and Gyeongbuk (Yeongdeok·Pohang·Uljin mountains, Uljin plains). The 04:00 snow preliminary (01-6) for '
-          '06:00–12:00 named Jeonbuk (Gochang·Jeongeup·Buan except Wido-myeon) and Jeonnam·Gwangju '
-          '(Jangseong·Hampyeong·Yeonggwang except Nakwol-myeon·Muan north·south), all under the advisory by 06:00.'],
+METRO_NOTICES = {'en': ['Capital area and Korea: no strong-wind warning · heavy-snow warning Jeonbuk (Buan Wido-myeon) · heavy-snow '
+        'advisory Chungnam·Jeonbuk·Jeonnam·Jeju highlands·Ulleungdo · strong-wind advisory '
+        'Gangwon·Gyeongbuk·Jeju·Jeonnam islands · cold-wave warning Gangwon (Cheorwon)·Bonghwa mountain from 21:00 · dry '
+        'advisory Busan·Ulsan · cold-wave advisory Seoul·Incheon·Gyeonggi',
+        [['KMA special reports 01-57 (07:00) to 01-65 (11:50) and the warning table',
+          'KMA special report 01-65 (issued 11:50 on 2 January) put Jeonnam·Gwangju (Sinan except Heuksan-myeon) under a '
+          'strong-wind advisory, lift 2 January night 21:00–24:00. 01-64 (11:30) raised Jeonbuk (Buan Wido-myeon) to a '
+          'heavy-snow warning and issued Chungnam (Taean); 01-63 (11:10) issued Chungnam (Boryeong islands); 01-62 '
+          '(10:10) Jeonbuk (Gunsan Eocheongdo); 01-61 (10:00) lowered Ulleungdo·Dokdo from a strong-wind warning to an '
+          'advisory, lifted the heavy-snow advisory for Seohaedo (Baengnyeongdo·Daecheongdo), issued a dry advisory for '
+          'Busan and Ulsan and, from 21:00, a cold-wave advisory for Chungnam (Gongju·Cheongyang·Hongseong east·west) '
+          'and a changed cold-wave warning for Gangwon (Cheorwon); 01-60 (09:30) issued Jeonnam·Gwangju (Yeonggwang '
+          'Nakwol-myeon) and lifted Gwangju west·east, Damyang, Jangseong, Gokseong north; 01-59 (08:50) issued Seohaedo '
+          '(Baengnyeongdo·Daecheongdo); 01-58 (08:30) issued Jeonbuk (Gunsan Okdo-myeon except Eocheongdo) and lifted '
+          'Jeonbuk (Imsil·Sunchang) and Gyeongnam (Hamyang north-west); 01-57 (07:00) lifted Jeonbuk (Gimje·Jangsu). The '
+          'table at {time} KST therefore has no strong-wind warning. A strong-wind advisory covers Gangwon '
+          '(Donghae·Samcheok·Sokcho·Goseong·Yangyang plains and mountains, '
+          'Pyeongchang·Gangneung·Jeongseon·Hongcheon·Inje mountains, Gangneung plains; lift 2 January late afternoon '
+          '15:00–18:00), Gyeongbuk (Yeongdeok·Pohang·Yeongyang mountain·Bonghwa mountain·Uljin plains and '
+          'mountain·Gyeongju mid-north·east·south·west; lift 2 January late afternoon), Jeju City '
+          'west·north·east·mid-mountain and Seogwipo west (lift 2 January night 21:00–24:00), Jeonnam·Gwangju (Sinan '
+          'except Heuksan-myeon, Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo; lift 3 January dawn) and '
+          'Ulleungdo·Dokdo (lift 3 January night 21:00–24:00). A heavy-snow warning covers Jeonbuk (Buan Wido-myeon); a '
+          'heavy-snow advisory covers Chungnam (Taean, Boryeong islands), Jeonbuk (Gochang, Jeongeup, Buan except '
+          'Wido-myeon, Gunsan Okdo-myeon except Eocheongdo, Gunsan Eocheongdo), Jeonnam·Gwangju (Hwasun, Hampyeong, '
+          'Yeonggwang except Nakwol-myeon, Yeonggwang Nakwol-myeon, Naju south-east·north-west, Muan north·south), '
+          'Ulleungdo·Dokdo and the Jeju highlands (from 17:00 on 31 December, 12-359). A cold-wave warning covers '
+          'Gangwon (Cheorwon, Samcheok·Goseong·Hongcheon·Yanggu mountains) and Bonghwa mountain; a cold-wave advisory '
+          'covers Seoul, Incheon (except Ongjin), Gyeonggi, parts of Gangwon '
+          '(Taebaek·Yeongwol·Hoengseong·Wonju·Hwacheon·Chuncheon, Donghae·Sokcho·Yangyang mountains, Pyeongchang '
+          'plain·mountain, Gangneung mountain, Jeongseon plain·mountain, Hongcheon·Yanggu·Inje plains, Inje mountain), '
+          'Chungnam (Cheonan·Gyeryong·Gongju·Cheongyang·Hongseong), Chungbuk, Gyeongbuk '
+          '(Sangju·Mungyeong·Yecheon·Yeongju·Uiseong·Cheongsong·Andong north·east-south·west, Yeongyang plain·mountain, '
+          'Bonghwa plain, Uljin mountain) and Sejong north; a dry advisory covers Busan and Ulsan, the Gangwon east '
+          'coast and Gyeongbuk. No preliminary advisory is in effect.'],
          ['Seoul today',
-          'Seoul: mostly clear, −9 °C at {time} (feels −9 °C), north-west wind 5 km/h, humidity 65%; today partly '
-          'cloudy, high −3 °C and low −10 °C, 0% precipitation.']]],
- 'ja': ['首都圏・全国：強風警報 鬱陵島·独島のみ · 大雪注意報 全北·全南光州·慶南·済州山間·鬱陵島·独島 · 忠南·大田·済州中山間·仁川甕津·蔚山強風解除 · 寒波注意報 ソウル·仁川·京畿',
-        [['気象庁特報 第01-44号（01:20）〜第01-56号（06:20）と特報現況',
-          '気象庁特報第01-56号（1月2日06:20発表）は全北（扶安蝟島面）に06:20から大雪注意報を発表しました。第01-55号（06:00）は全北（高敞）と全南光州（光州西部·東部、潭陽、長城、和順、咸平、霊光（落月面を除く）、羅州東南部·西北部、谷城北部、務安北部·南部）に発表し、06:00付で全北（完州·鎮安·茂朱·益山·全州·群山（玉島面を除く））と済州（済州市中山間·西帰浦市中山間）を解除、東海南部前海（蔚山前海）の風浪注意報を07:00付で解除しました。第01-54号（05:50）は慶南（咸陽西北部）、第01-53号（05:10）は忠南（論山·錦山·扶余·舒川·保寧（島嶼を除く）·保寧島嶼）を解除、第01-52号（04:40）は全北（金堤·井邑·扶安（蝟島面を除く））、第01-51号（04:00）は全北（長水·任実·全州）に発表。第01-50号（03:40）は忠南（泰安·洪城西部）の大雪警報と忠南（公州·青陽·鶏龍·洪城東部）·大田の大雪注意報を解除。第01-49号（03:00）は蔚山の強風注意報を解除し、鬱陵島·独島を強風警報（解除予想3日夜21:00–24:00）にして大雪注意報を発表、釜山沖の風浪注意報を解除（04:00付）。第01-48号（02:50）全北（完州·鎮安·茂朱·益山）、第01-47号（02:40）忠南（錦山）、第01-46号（02:30）は忠南（唐津·瑞山）を解除、第01-45号（02:20）大田、第01-44号（01:20）は忠南（泰安·洪城西部）の大雪警報変更、第01-43号（00:30）は仁川（甕津）を解除、第01-42号（00:00）は忠南（公州·論山·鶏龍）に発表。したがって{time} '
-          'KSTの特報現況の強風警報は鬱陵島·独島のみで、大雪注意報は全北（扶安蝟島面·高敞·金堤·井邑·扶安（蝟島面を除く）·長水·任実·淳昌）、全南光州（光州西部·東部·潭陽·長城·和順·咸平·霊光（落月面を除く）·羅州東南部·西北部·谷城北部·務安北部·南部）、慶南（咸陽西北部）、鬱陵島·独島、済州山間（12月31日17:00から·第12-359号）です。強風注意報は江原（束草·高城·襄陽の平地·山間、平昌·旌善·洪川·麟蹄·江陵の山間、江陵平地 '
-          '19:30から、東海·三陟 06:00から、解除予想2日午後15:00–18:00）、慶北（盈徳·浦項·英陽·奉化の山間、蔚珍の平地·山間、慶州中北部·東部·南部 01:00から、慶州西部 '
-          '02:40から、解除予想2日午後）、済州市西部·東部·西帰浦市西部（16:00）·済州市北部·中山間（13:00）（解除予想2日夜21:00–24:00）、全南光州（巨文島·草島、莞島麗瑞島、黒山島·紅島、解除予想3日未明03:00–06:00）。寒波警報は江原山間（三陟·高城·洪川·楊口）と奉化山間、寒波注意報はソウル、仁川（甕津を除く）、京畿、江原の一部（楊陽山間を10:00追加）、忠南（天安·鶏龍）、忠北、慶北、世宗北部（第12-355号）。乾燥注意報は江原東海岸と慶北（盈徳·浦項·蔚珍の山間、蔚珍平地）。04:00の大雪予備特報（第01-6号）は06:00–12:00に全北（高敞·井邑·扶安（蝟島面を除く））、全南光州（長城·咸平·霊光（落月面を除く）·務安北部·南部）を対象とし、06:00までにすべて注意報に切り替わりました。'],
-         ['本日のソウル', 'ソウル：おおむね晴れ、{time}時点−9℃（体感−9℃）、北西の風5km/h、湿度65%。本日は晴れ時々曇り、最高−3℃·最低−10℃、降水0%。']]],
- 'tw': ['首都圈與全國：強風警報僅鬱陵島·獨島 · 大雪注意報 全北·全南光州·慶南·濟州山區·鬱陵島·獨島 · 忠南·大田·濟州中山間·仁川甕津·蔚山強風解除 · 寒流注意報 首爾·仁川·京畿',
-        [['氣象廳特報 第 01-44 號（01:20）至第 01-56 號（06:20）與特報現況',
-          '氣象廳特報第 01-56 號（1 月 2 日 06:20 發布）對全北（扶安蝟島面）自 06:20 起發布大雪注意報。第 01-55 '
-          '號（06:00）對全北（高敞）與全南光州（光州西部·東部、潭陽、長城、和順、咸平、靈光（除落月面）、羅州東南部·西北部、谷城北部、務安北部·南部）發布，06:00 '
-          '解除全北（完州·鎮安·茂朱·益山·全州·群山（除玉島面））與濟州（濟州市中山間·西歸浦市中山間），並自 07:00 起解除東海南部前海（蔚山前海）風浪注意報。第 01-54 號（05:50）慶南（咸陽西北部）；第 '
-          '01-53 號（05:10）解除忠南（論山·錦山·扶餘·舒川·保寧（除島嶼）·保寧島嶼）；第 01-52 號（04:40）全北（金堤·井邑·扶安（除蝟島面））；第 01-51 '
-          '號（04:00）全北（長水·任實·全州）；第 01-50 號（03:40）解除忠南（泰安·洪城西部）大雪警報與忠南（公州·青陽·鷄龍·洪城東部）·大田大雪注意報；第 01-49 '
-          '號（03:00）解除蔚山強風注意報，將鬱陵島·獨島升為強風警報（預計 3 日夜間 21:00–24:00）並發布大雪注意報，解除釜山外海風浪注意報（04:00 起）；第 01-48 '
-          '號（02:50）全北（完州·鎮安·茂朱·益山）；第 01-47 號（02:40）忠南（錦山）；第 01-46 號（02:30）解除忠南（唐津·瑞山）；第 01-45 號（02:20）大田；第 01-44 '
-          '號（01:20）忠南（泰安·洪城西部）大雪警報變更；第 01-43 號（00:30）解除仁川（甕津）；第 01-42 號（00:00）忠南（公州·論山·鷄龍）。因此 {time} KST '
-          '特報現況的強風警報僅鬱陵島·獨島；大雪注意報涵蓋全北（扶安蝟島面·高敞·金堤·井邑·扶安（除蝟島面）·長水·任實·淳昌）、全南光州（光州西部·東部·潭陽·長城·和順·咸平·靈光（除落月面）·羅州東南部·西北部·谷城北部·務安北部·南部）、慶南（咸陽西北部）、鬱陵島·獨島、濟州山區（12 '
-          '月 31 日 17:00 起·第 12-359 號）；強風注意報持續於江原（束草·高城·襄陽平地·山區、平昌·旌善·洪川·麟蹄·江陵山區、江陵平地 19:30 起，東海·三陟 06:00 起，預計 2 日下午 '
-          '15:00–18:00 解除）、慶北（盈德·浦項·英陽·奉化山區、蔚珍平地·山區、慶州中北部·東部·南部 01:00 起、慶州西部 02:40 起，預計 2 '
-          '日下午解除）、濟州市西部·東部·西歸浦市西部（16:00）·濟州市北部·中山間（13:00）（預計 2 日夜間 21:00–24:00 解除）、全南光州（巨文島·草島、莞島麗瑞島、黑山島·紅島，預計 3 日清晨 '
-          '03:00–06:00 解除）。寒流警報為江原山區（三陟·高城·洪川·楊口）與奉化山區；寒流注意報為首爾、仁川（除甕津）、京畿、江原部分（楊陽山區 10:00 追加）、忠南（天安·鷄龍）、忠北、慶北、世宗北部（第 '
-          '12-355 號）。乾燥注意報為江原東海岸與慶北（盈德·浦項·蔚珍山區、蔚珍平地）。04:00 的大雪預備特報（第 01-6 號）針對 06:00–12:00 '
-          '全北（高敞·井邑·扶安（除蝟島面））、全南光州（長城·咸平·靈光（除落月面）·務安北部·南部），06:00 前已全部轉為注意報。'],
-         ['今日首爾', '首爾：大致晴朗，{time} 時 −9°C（體感 −9°C），北西風 5km/h，濕度 65%。今日晴時多雲，最高 −3°C、最低 −10°C，降水 0%。']]],
- 'cn': ['首都圈与全国：强风警报仅郁陵岛·独岛 · 大雪注意报 全北·全南光州·庆南·济州山区·郁陵岛·独岛 · 忠南·大田·济州中山间·仁川瓮津·蔚山强风解除 · 寒潮注意报 首尔·仁川·京畿',
-        [['气象厅特报 第 01-44 号（01:20）至第 01-56 号（06:20）与特报现况',
-          '气象厅特报第 01-56 号（1 月 2 日 06:20 发布）对全北（扶安蝟岛面）自 06:20 起发布大雪注意报。第 01-55 '
-          '号（06:00）对全北（高敞）与全南光州（光州西部·东部、潭阳、长城、和顺、咸平、灵光（除落月面）、罗州东南部·西北部、谷城北部、务安北部·南部）发布，06:00 '
-          '解除全北（完州·镇安·茂朱·益山·全州·群山（除玉岛面））与济州（济州市中山间·西归浦市中山间），并自 07:00 起解除东海南部前海（蔚山前海）风浪注意报。第 01-54 号（05:50）庆南（咸阳西北部）；第 '
-          '01-53 号（05:10）解除忠南（论山·锦山·扶余·舒川·保宁（除岛屿）·保宁岛屿）；第 01-52 号（04:40）全北（金堤·井邑·扶安（除蝟岛面））；第 01-51 '
-          '号（04:00）全北（长水·任实·全州）；第 01-50 号（03:40）解除忠南（泰安·洪城西部）大雪警报与忠南（公州·青阳·鸡龙·洪城东部）·大田大雪注意报；第 01-49 '
-          '号（03:00）解除蔚山强风注意报，将郁陵岛·独岛升为强风警报（预计 3 日夜间 21:00–24:00）并发布大雪注意报，解除釜山外海风浪注意报（04:00 起）；第 01-48 '
-          '号（02:50）全北（完州·镇安·茂朱·益山）；第 01-47 号（02:40）忠南（锦山）；第 01-46 号（02:30）解除忠南（唐津·瑞山）；第 01-45 号（02:20）大田；第 01-44 '
-          '号（01:20）忠南（泰安·洪城西部）大雪警报变更；第 01-43 号（00:30）解除仁川（瓮津）；第 01-42 号（00:00）忠南（公州·论山·鸡龙）。因此 {time} KST '
-          '特报现况的强风警报仅郁陵岛·独岛；大雪注意报涵盖全北（扶安蝟岛面·高敞·金堤·井邑·扶安（除蝟岛面）·长水·任实·淳昌）、全南光州（光州西部·东部·潭阳·长城·和顺·咸平·灵光（除落月面）·罗州东南部·西北部·谷城北部·务安北部·南部）、庆南（咸阳西北部）、郁陵岛·独岛、济州山区（12 '
-          '月 31 日 17:00 起·第 12-359 号）；强风注意报持续于江原（束草·高城·襄阳平地·山区、平昌·旌善·洪川·麟蹄·江陵山区、江陵平地 19:30 起，东海·三陟 06:00 起，预计 2 日下午 '
-          '15:00–18:00 解除）、庆北（盈德·浦项·英阳·奉化山区、蔚珍平地·山区、庆州中北部·东部·南部 01:00 起、庆州西部 02:40 起，预计 2 '
-          '日下午解除）、济州市西部·东部·西归浦市西部（16:00）·济州市北部·中山间（13:00）（预计 2 日夜间 21:00–24:00 解除）、全南光州（巨文岛·草岛、莞岛丽瑞岛、黑山岛·红岛，预计 3 日清晨 '
-          '03:00–06:00 解除）。寒潮警报为江原山区（三陟·高城·洪川·杨口）与奉化山区；寒潮注意报为首尔、仁川（除瓮津）、京畿、江原部分（杨阳山区 10:00 追加）、忠南（天安·鸡龙）、忠北、庆北、世宗北部（第 '
-          '12-355 号）。干燥注意报为江原东海岸与庆北（盈德·浦项·蔚珍山区、蔚珍平地）。04:00 的大雪预备特报（第 01-6 号）针对 06:00–12:00 '
-          '全北（高敞·井邑·扶安（除蝟岛面））、全南光州（长城·咸平·灵光（除落月面）·务安北部·南部），06:00 前已全部转为注意报。'],
-         ['今日首尔', '首尔：大致晴朗，{time} 时 −9°C（体感 −9°C），西北风 5km/h，湿度 65%。今日晴间多云，最高 −3°C、最低 −10°C，降水 0%。']]],
- 'es': ['Área capital y Corea: alerta de viento fuerte solo Ulleungdo·Dokdo · aviso de nevadas fuertes '
-        'Jeonbuk·Jeonnam·Gyeongnam·montaña de Jeju·Ulleungdo · Chungnam·Daejeon·media montaña de Jeju·Incheon '
-        'Ongjin·viento de Ulsan levantados · aviso de ola de frío Seúl·Incheon·Gyeonggi',
-        [['Boletines especiales 01-44 (01:20) a 01-56 (06:20) y tabla de avisos de la KMA',
-          'El boletín especial 01-56 de la KMA (emitido el 2 de enero a las 06:20) puso a Jeonbuk (Buan Wido-myeon) bajo '
-          'aviso de nevadas fuertes desde las 06:20. El 01-55 (06:00) lo emitió para Jeonbuk (Gochang) y Jeonnam·Gwangju '
-          '(Gwangju oeste·este, Damyang, Jangseong, Hwasun, Hampyeong, Yeonggwang salvo Nakwol-myeon, Naju '
-          'sureste·noroeste, Gokseong norte, Muan norte·sur), levantó a las 06:00 los de Jeonbuk '
-          '(Wanju·Jinan·Muju·Iksan·Jeonju·Gunsan salvo Okdo-myeon) y Jeju (media montaña de Jeju-si·Seogwipo), y levantó '
-          'el aviso de oleaje del mar de Ulsan desde las 07:00. El 01-54 (05:50) emitió Gyeongnam (Hamyang noroeste); el '
-          '01-53 (05:10) levantó Chungnam (Nonsan·Geumsan·Buyeo·Seocheon·Boryeong salvo islas·islas Boryeong); el 01-52 '
-          '(04:40) emitió Jeonbuk (Gimje·Jeongeup·Buan salvo Wido-myeon); el 01-51 (04:00) Jeonbuk '
-          '(Jangsu·Imsil·Jeonju); el 01-50 (03:40) levantó la alerta de nevadas fuertes de Chungnam (Taean·Hongseong '
-          'oeste) y los avisos de Chungnam (Gongju·Cheongyang·Gyeryong·Hongseong este) y Daejeon; el 01-49 (03:00) '
-          'levantó el aviso de viento fuerte de Ulsan, elevó Ulleungdo·Dokdo a alerta de viento fuerte (levantamiento 3 '
-          'de enero noche 21:00–24:00) con aviso de nevadas fuertes, y levantó el aviso de oleaje del mar de Busan '
-          '(desde las 04:00); el 01-48 (02:50) Jeonbuk (Wanju·Jinan·Muju·Iksan); el 01-47 (02:40) Chungnam (Geumsan); el '
-          '01-46 (02:30) levantó Chungnam (Dangjin·Seosan); el 01-45 (02:20) Daejeon; el 01-44 (01:20) cambió la alerta '
-          'de nevadas fuertes de Chungnam (Taean·Hongseong oeste); el 01-43 (00:30) levantó Incheon (Ongjin); el 01-42 '
-          '(00:00) Chungnam (Gongju·Nonsan·Gyeryong). La tabla a las {time} KST tiene por tanto una alerta de viento '
-          'fuerte solo en Ulleungdo·Dokdo; un aviso de nevadas fuertes cubre Jeonbuk (Buan '
-          'Wido-myeon·Gochang·Gimje·Jeongeup·Buan salvo Wido-myeon·Jangsu·Imsil·Sunchang), Jeonnam·Gwangju (Gwangju '
-          'oeste·este·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang salvo Nakwol-myeon·Naju sureste·noroeste·Gokseong '
-          'norte·Muan norte·sur), Gyeongnam (Hamyang noroeste), Ulleungdo·Dokdo y la montaña de Jeju (desde las 17:00 '
-          'del 31 de diciembre, 12-359); sigue un aviso de viento fuerte para Gangwon (llanura y montaña de '
-          'Sokcho·Goseong·Yangyang, montaña de Pyeongchang·Jeongseon·Hongcheon·Inje·Gangneung, llanura de Gangneung '
-          'desde las 19:30; Donghae·Samcheok desde las 06:00; levantamiento 2 de enero tarde 15:00–18:00), Gyeongbuk '
-          '(montaña de Yeongdeok·Pohang·Yeongyang·Bonghwa, llanura y montaña de Uljin, Gyeongju centro-norte·este·sur '
-          'desde la 01:00, Gyeongju oeste desde las 02:40; levantamiento 2 de enero tarde), Jeju-si oeste·este·Seogwipo '
-          'oeste (16:00) y Jeju-si norte·media montaña (13:00) (levantamiento 2 de enero noche 21:00–24:00) y '
-          'Jeonnam·Gwangju (Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo; levantamiento 3 de enero madrugada '
-          '03:00–06:00); una alerta de ola de frío cubre las montañas de Gangwon (Samcheok·Goseong·Hongcheon·Yanggu) y '
-          'la montaña de Bonghwa; un aviso de ola de frío cubre Seúl, Incheon (salvo Ongjin), Gyeonggi, partes de '
-          'Gangwon (montaña de Yangyang añadida a las 10:00), Chungnam (Cheonan·Gyeryong), Chungbuk, Gyeongbuk y Sejong '
-          'norte (12-355); un aviso de sequedad cubre la costa este de Gangwon y Gyeongbuk (montaña de '
-          'Yeongdeok·Pohang·Uljin, llanura de Uljin). El aviso preliminar de nieve de las 04:00 (01-6) para las '
-          '06:00–12:00 nombró a Jeonbuk (Gochang·Jeongeup·Buan salvo Wido-myeon) y Jeonnam·Gwangju '
-          '(Jangseong·Hampyeong·Yeonggwang salvo Nakwol-myeon·Muan norte·sur), todos bajo aviso a las 06:00.'],
+          'Seoul: partly cloudy, −5 °C at {time} (feels −9 °C), north-west wind 15 km/h, humidity 52%; today mostly '
+          'clear, high −3 °C and low −10 °C, 0% precipitation.']]],
+ 'ja': ['首都圏・全国：強風警報なし · 大雪警報 全北（扶安蝟島面）· 大雪注意報 忠南·全北·全南光州·済州山間·鬱陵島 · 強風注意報 江原·慶北·済州·全南島嶼 · 寒波警報 江原（鉄原）·奉化山間 21:00から · '
+        '乾燥注意報 釜山·蔚山 · 寒波注意報 ソウル·仁川·京畿',
+        [['気象庁特報 第01-57号（07:00）〜第01-65号（11:50）と特報現況',
+          '気象庁特報第01-65号（1月2日11:50発表）は全南光州（新安(黒山面を除く)）に強風注意報を発表しました（解除予想 '
+          '2日夜21:00–24:00）。第01-64号（11:30）は全北（扶安蝟島面）を大雪警報に変更し忠南（泰安）に大雪注意報、第01-63号（11:10）は忠南（保寧島嶼）、第01-62号（10:10）は全北（群山於青島）、第01-61号（10:00）は鬱陵島·独島を強風警報から注意報へ下げ、西海5島（白翎島·大青島）の大雪注意報を解除し、釜山·蔚山に乾燥注意報、21:00から忠南（公州·青陽·洪城東部·西部）に寒波注意報・江原（鉄原）の寒波警報変更を発表しました。第01-60号（09:30）は全南光州（霊光落月面）に発表し光州西部·東部·潭陽·長城·谷城北部を解除、第01-59号（08:50）は西海5島（白翎島·大青島）に発表、第01-58号（08:30）は全北（群山玉島面(於青島を除く)）に発表し全北（任実·淳昌）·慶南（咸陽西北部）を解除、第01-57号（07:00）は全北（金堤·長水）を解除しました。{time} '
+          'KSTの特報現況に強風警報はありません。強風注意報は江原（東海·三陟·束草·高城·襄陽の平地·山間、平昌·江陵·旌善·洪川·麟蹄山間、江陵平地。解除予想 '
+          '2日午後15:00–18:00）、慶北（盈徳·浦項·英陽山間·奉化山間·蔚珍平地·山間·慶州中北部·東部·南部·西部。解除予想 2日午後）、済州市西部·北部·東部·中山間と西帰浦市西部（解除予想 '
+          '2日夜21:00–24:00）、全南光州（新安(黒山面を除く)·巨文島·草島·莞島麗瑞島·黒山島·紅島。解除予想 3日未明）、鬱陵島·独島（解除予想 '
+          '3日夜21:00–24:00）。大雪警報は全北（扶安蝟島面）。大雪注意報は忠南（泰安·保寧島嶼）、全北（高敞·井邑·扶安(蝟島面を除く)·群山玉島面(於青島を除く)·群山於青島）、全南光州（和順·咸平·霊光(落月面を除く)·霊光落月面·羅州東南部·西北部·務安北部·南部）、鬱陵島·独島、済州山間（12月31日17:00から '
+          '第12-359号）。寒波警報は江原（鉄原·三陟·高城·洪川·楊口山間）と奉化山間、寒波注意報はソウル·仁川（甕津を除く）·京畿·江原の一部（太白·寧越·横城·原州·華川·春川、東海·束草·襄陽山間、平昌平地·山間、江陵山間、旌善平地·山間、洪川·楊口·麟蹄平地、麟蹄山間）·忠南（天安·鶏龍·公州·青陽·洪城）·忠北·慶北（尚州·聞慶·醴泉·栄州·義城·青松·安東北部·東南部·西部、英陽平地·山間、奉化平地、蔚珍山間）·世宗北部。乾燥注意報は釜山·蔚山·江原東海岸·慶北。予備特報はありません。'],
+         ['本日のソウル', 'ソウル：晴れ時々曇り、{time}時点−5℃（体感−9℃）、北西の風15km/h、湿度52%。本日は晴れ、最高−3℃·最低−10℃、降水0%。']]],
+ 'tw': ['首都圈與全國：無強風警報 · 大雪警報 全北（扶安蝟島面）· 大雪注意報 忠南·全北·全南光州·濟州山區·鬱陵島 · 強風注意報 江原·慶北·濟州·全南島嶼 · 寒流警報 江原（鐵原）·奉化山區 21:00 起 · '
+        '乾燥注意報 釜山·蔚山 · 寒流注意報 首爾·仁川·京畿',
+        [['氣象廳特報 第 01-57 號（07:00）至第 01-65 號（11:50）與特報現況',
+          '氣象廳特報第 01-65 號（1 月 2 日 11:50 發布）對全南光州（新安(除黑山面)）發布強風注意報（預計 2 日夜間 21:00–24:00 解除）。第 01-64 '
+          '號（11:30）將全北（扶安蝟島面）升為大雪警報並對忠南（泰安）發布大雪注意報，第 01-63 號（11:10）忠南（保寧島嶼），第 01-62 號（10:10）全北（群山於青島），第 01-61 '
+          '號（10:00）將鬱陵島·獨島由強風警報降為注意報、解除西海5島（白翎島·大青島）大雪注意報、對釜山·蔚山發布乾燥注意報，並自 21:00 '
+          '起對忠南（公州·青陽·洪城東部·西部）發布寒流注意報、變更江原（鐵原）寒流警報。第 01-60 號（09:30）全南光州（靈光落月面）並解除光州西部·東部·潭陽·長城·谷城北部；第 01-59 '
+          '號（08:50）西海5島（白翎島·大青島）；第 01-58 號（08:30）全北（群山玉島面(除於青島)）並解除全北（任實·淳昌）·慶南（咸陽西北部）；第 01-57 '
+          '號（07:00）解除全北（金堤·長水）。{time} KST 特報現況沒有強風警報。強風注意報涵蓋江原（東海·三陟·束草·高城·襄陽平地·山區、平昌·江陵·旌善·洪川·麟蹄山區、江陵平地；預計 2 日下午 '
+          '15:00–18:00 解除）、慶北（盈德·浦項·英陽山區·奉化山區·蔚珍平地·山區·慶州中北部·東部·南部·西部；預計 2 日下午解除）、濟州市西部·北部·東部·中山間與西歸浦市西部（預計 2 日夜間 '
+          '21:00–24:00 解除）、全南光州（新安(除黑山面)·巨文島·草島·莞島麗瑞島·黑山島·紅島；預計 3 日清晨解除）、鬱陵島·獨島（預計 3 日夜間 21:00–24:00 '
+          '解除）。大雪警報涵蓋全北（扶安蝟島面）。大雪注意報涵蓋忠南（泰安·保寧島嶼）、全北（高敞·井邑·扶安(除蝟島面)·群山玉島面(除於青島)·群山於青島）、全南光州（和順·咸平·靈光(除落月面)·靈光落月面·羅州東南部·西北部·務安北部·南部）、鬱陵島·獨島、濟州山區（12 '
+          '月 31 日 17:00 起 第 12-359 '
+          '號）。寒流警報涵蓋江原（鐵原·三陟·高城·洪川·楊口山區）與奉化山區；寒流注意報涵蓋首爾·仁川（除甕津）·京畿·江原部分（太白·寧越·橫城·原州·華川·春川、東海·束草·襄陽山區、平昌平地·山區、江陵山區、旌善平地·山區、洪川·楊口·麟蹄平地、麟蹄山區）·忠南（天安·鷄龍·公州·青陽·洪城）·忠北·慶北（尚州·聞慶·醴泉·榮州·義城·青松·安東北部·東南部·西部、英陽平地·山區、奉化平地、蔚珍山區）·世宗北部。乾燥注意報涵蓋釜山·蔚山·江原東海岸·慶北。無預備特報。'],
+         ['今日首爾', '首爾：晴時多雲，{time} 時 −5°C（體感 −9°C），北西風 15km/h，濕度 52%。今日大致晴朗，最高 −3°C·最低 −10°C，降水 0%。']]],
+ 'cn': ['首都圈与全国：无强风警报 · 大雪警报 全北（扶安蝟岛面）· 大雪注意报 忠南·全北·全南光州·济州山区·郁陵岛 · 强风注意报 江原·庆北·济州·全南岛屿 · 寒潮警报 江原（铁原）·奉化山区 21:00 起 · '
+        '干燥注意报 釜山·蔚山 · 寒潮注意报 首尔·仁川·京畿',
+        [['气象厅特报 第 01-57 号（07:00）至第 01-65 号（11:50）与特报现况',
+          '气象厅特报第 01-65 号（1 月 2 日 11:50 发布）对全南光州（新安(除黑山面)）发布强风注意报（预计 2 日夜间 21:00–24:00 解除）。第 01-64 '
+          '号（11:30）将全北（扶安蝟岛面）升为大雪警报并对忠南（泰安）发布大雪注意报，第 01-63 号（11:10）忠南（保宁岛屿），第 01-62 号（10:10）全北（群山於青岛），第 01-61 '
+          '号（10:00）将郁陵岛·独岛由强风警报降为注意报、解除西海5岛（白翎岛·大青岛）大雪注意报、对釜山·蔚山发布干燥注意报，并自 21:00 '
+          '起对忠南（公州·青阳·洪城东部·西部）发布寒潮注意报、变更江原（铁原）寒潮警报。第 01-60 号（09:30）全南光州（灵光落月面）并解除光州西部·东部·潭阳·长城·谷城北部；第 01-59 '
+          '号（08:50）西海5岛（白翎岛·大青岛）；第 01-58 号（08:30）全北（群山玉岛面(除於青岛)）并解除全北（任实·淳昌）·庆南（咸阳西北部）；第 01-57 '
+          '号（07:00）解除全北（金堤·长水）。{time} KST 特报现况没有强风警报。强风注意报涵盖江原（东海·三陟·束草·高城·襄阳平地·山区、平昌·江陵·旌善·洪川·麟蹄山区、江陵平地；预计 2 日下午 '
+          '15:00–18:00 解除）、庆北（盈德·浦项·英阳山区·奉化山区·蔚珍平地·山区·庆州中北部·东部·南部·西部；预计 2 日下午解除）、济州市西部·北部·东部·中山间与西归浦市西部（预计 2 日夜间 '
+          '21:00–24:00 解除）、全南光州（新安(除黑山面)·巨文岛·草岛·莞岛丽瑞岛·黑山岛·红岛；预计 3 日清晨解除）、郁陵岛·独岛（预计 3 日夜间 21:00–24:00 '
+          '解除）。大雪警报涵盖全北（扶安蝟岛面）。大雪注意报涵盖忠南（泰安·保宁岛屿）、全北（高敞·井邑·扶安(除蝟岛面)·群山玉岛面(除於青岛)·群山於青岛）、全南光州（和顺·咸平·灵光(除落月面)·灵光落月面·罗州东南部·西北部·务安北部·南部）、郁陵岛·独岛、济州山区（12 '
+          '月 31 日 17:00 起 第 12-359 '
+          '号）。寒潮警报涵盖江原（铁原·三陟·高城·洪川·杨口山区）与奉化山区；寒潮注意报涵盖首尔·仁川（除瓮津）·京畿·江原部分（太白·宁越·横城·原州·华川·春川、东海·束草·襄阳山区、平昌平地·山区、江陵山区、旌善平地·山区、洪川·杨口·麟蹄平地、麟蹄山区）·忠南（天安·鸡龙·公州·青阳·洪城）·忠北·庆北（尚州·闻庆·醴泉·荣州·义城·青松·安东北部·东南部·西部、英阳平地·山区、奉化平地、蔚珍山区）·世宗北部。干燥注意报涵盖釜山·蔚山·江原东海岸·庆北。无预备特报。'],
+         ['今日首尔', '首尔：晴间多云，{time} 时 −5°C（体感 −9°C），西北风 15km/h，湿度 52%。今日大致晴朗，最高 −3°C·最低 −10°C，降水 0%。']]],
+ 'es': ['Área capital y Corea: sin alerta de viento fuerte · alerta de nevadas Jeonbuk (Buan Wido-myeon) · aviso de '
+        'nevadas Chungnam·Jeonbuk·Jeonnam·montaña de Jeju·Ulleungdo · aviso de viento Gangwon·Gyeongbuk·Jeju·islas de '
+        'Jeonnam · alerta de ola de frío Gangwon (Cheorwon)·montaña de Bonghwa desde las 21:00 · aviso de sequedad '
+        'Busan·Ulsan · aviso de ola de frío Seúl·Incheon·Gyeonggi',
+        [['Boletines especiales 01-57 (07:00) a 01-65 (11:50) y tabla de avisos de la KMA',
+          'El boletín especial 01-65 de la KMA (emitido 11:50 del 2 de enero) puso a Jeonnam·Gwangju (Sinan salvo '
+          'Heuksan-myeon) bajo aviso de viento fuerte, levantamiento 2 de enero noche 21:00–24:00. El 01-64 (11:30) '
+          'elevó Jeonbuk (Buan Wido-myeon) a alerta de nevadas e emitió Chungnam (Taean); el 01-63 (11:10) Chungnam '
+          '(islas Boryeong); el 01-62 (10:10) Jeonbuk (Gunsan Eocheongdo); el 01-61 (10:00) bajó Ulleungdo·Dokdo de '
+          'alerta a aviso de viento fuerte, levantó el aviso de nevadas de Seohaedo (Baengnyeongdo·Daecheongdo), emitió '
+          'aviso de sequedad para Busan y Ulsan y, desde las 21:00, aviso de ola de frío para Chungnam '
+          '(Gongju·Cheongyang·Hongseong este·oeste) y cambio de la alerta de ola de frío de Gangwon (Cheorwon); el 01-60 '
+          '(09:30) emitió Jeonnam·Gwangju (Yeonggwang Nakwol-myeon) y levantó Gwangju oeste·este, Damyang, Jangseong, '
+          'Gokseong norte; el 01-59 (08:50) emitió Seohaedo (Baengnyeongdo·Daecheongdo); el 01-58 (08:30) emitió Jeonbuk '
+          '(Gunsan Okdo-myeon salvo Eocheongdo) y levantó Jeonbuk (Imsil·Sunchang) y Gyeongnam (Hamyang noroeste); el '
+          '01-57 (07:00) levantó Jeonbuk (Gimje·Jangsu). La tabla a las {time} KST no tiene alerta de viento fuerte. Un '
+          'aviso de viento fuerte cubre Gangwon (llanura y montaña de Donghae·Samcheok·Sokcho·Goseong·Yangyang, montañas '
+          'de Pyeongchang·Gangneung·Jeongseon·Hongcheon·Inje, llanura de Gangneung; levantamiento 2 de enero tarde '
+          '15:00–18:00), Gyeongbuk (montaña de Yeongdeok·Pohang·Yeongyang·Bonghwa, llanura y montaña de Uljin, Gyeongju '
+          'centro-norte·este·sur·oeste; levantamiento 2 de enero tarde), Jeju-si oeste·norte·este·media montaña y '
+          'Seogwipo oeste (levantamiento 2 de enero noche 21:00–24:00), Jeonnam·Gwangju (Sinan salvo Heuksan-myeon, '
+          'Geomundo·Chodo, Wando Yeoseodo, Heuksando·Hongdo; levantamiento 3 de enero madrugada) y Ulleungdo·Dokdo '
+          '(levantamiento 3 de enero noche 21:00–24:00). Una alerta de nevadas cubre Jeonbuk (Buan Wido-myeon); un aviso '
+          'de nevadas cubre Chungnam (Taean, islas Boryeong), Jeonbuk (Gochang, Jeongeup, Buan salvo Wido-myeon, Gunsan '
+          'Okdo-myeon salvo Eocheongdo, Gunsan Eocheongdo), Jeonnam·Gwangju (Hwasun, Hampyeong, Yeonggwang salvo '
+          'Nakwol-myeon, Yeonggwang Nakwol-myeon, Naju sureste·noroeste, Muan norte·sur), Ulleungdo·Dokdo y la montaña '
+          'de Jeju (desde las 17:00 del 31 de diciembre, 12-359). Una alerta de ola de frío cubre Gangwon (Cheorwon, '
+          'montañas de Samcheok·Goseong·Hongcheon·Yanggu) y la montaña de Bonghwa; un aviso de ola de frío cubre Seúl, '
+          'Incheon (salvo Ongjin), Gyeonggi, partes de Gangwon (Taebaek·Yeongwol·Hoengseong·Wonju·Hwacheon·Chuncheon, '
+          'montañas de Donghae·Sokcho·Yangyang, llanura y montaña de Pyeongchang, montaña de Gangneung, llanura y '
+          'montaña de Jeongseon, llanuras de Hongcheon·Yanggu·Inje, montaña de Inje), Chungnam '
+          '(Cheonan·Gyeryong·Gongju·Cheongyang·Hongseong), Chungbuk, Gyeongbuk '
+          '(Sangju·Mungyeong·Yecheon·Yeongju·Uiseong·Cheongsong·Andong norte·este-sur·oeste, llanura y montaña de '
+          'Yeongyang, llanura de Bonghwa, montaña de Uljin) y Sejong norte; un aviso de sequedad cubre Busan y Ulsan, la '
+          'costa este de Gangwon y Gyeongbuk. Sin aviso preliminar.'],
          ['Seúl hoy',
-          'Seúl: mayormente despejado, −9 °C a las {time} (sensación −9 °C), viento noroeste 5 km/h, humedad 65%; hoy '
-          'parcialmente nublado, máxima −3 °C y mínima −10 °C, 0 % de precipitación.']]]}
+          'Seúl: parcialmente nublado, −5 °C a las {time} (sensación −9 °C), viento noroeste 15 km/h, humedad 52 %; hoy '
+          'mayormente despejado, máxima −3 °C y mínima −10 °C, 0 % de precipitación.']]]}
 
 for _lang, _pair in METRO_NOTICES.items():
     PAGES[_lang]['metro_h'], PAGES[_lang]['metro_rows'] = _pair
@@ -3977,310 +4121,365 @@ METRO_SRC = {'en': [['KMA special reports — capital area',
          ['{src_short}, {time} KST',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          'KMA warning table and special reports (weather.go.kr), re-read {time} KST: latest report 01-56 (issued 2 '
-          'January 06:20) — heavy-snow advisory Jeonbuk (Buan Wido-myeon); 01-55 (06:00) — heavy-snow advisory Jeonbuk '
-          '(Gochang) and Jeonnam·Gwangju (Gwangju west·east, Damyang, Jangseong, Hwasun, Hampyeong, Yeonggwang except '
-          'Nakwol-myeon, Naju south-east·north-west, Gokseong north, Muan north·south), lifted at 06:00 for Jeonbuk '
-          '(Wanju·Jinan·Muju·Iksan·Jeonju·Gunsan except Okdo-myeon) and Jeju (Jeju City·Seogwipo mid-mountain), '
-          'wind-wave advisory lifted for the Ulsan sea from 07:00; 01-54 (05:50) Gyeongnam (Hamyang north-west); 01-53 '
-          '(05:10) lifted Chungnam (Nonsan·Geumsan·Buyeo·Seocheon·Boryeong except islands·Boryeong islands); 01-52 '
-          '(04:40) Jeonbuk (Gimje·Jeongeup·Buan except Wido-myeon); 01-51 (04:00) Jeonbuk (Jangsu·Imsil·Jeonju); 01-50 '
-          '(03:40) lifted the heavy-snow warning for Chungnam (Taean·Hongseong west) and the advisories for Chungnam '
-          '(Gongju·Cheongyang·Gyeryong·Hongseong east) and Daejeon; 01-49 (03:00) lifted the strong-wind advisory for '
-          'Ulsan, raised the strong-wind warning for Ulleungdo·Dokdo (lift 3 January night 21:00–24:00) with a '
-          'heavy-snow advisory, lifted the wind-wave advisory for the Busan sea (from 04:00); 01-48 (02:50) Jeonbuk '
-          '(Wanju·Jinan·Muju·Iksan); 01-47 (02:40) Chungnam (Geumsan); 01-46 (02:30) lifted Chungnam (Dangjin·Seosan); '
-          '01-45 (02:20) Daejeon; 01-44 (01:20) heavy-snow warning changed for Chungnam (Taean·Hongseong west); 01-43 '
-          '(00:30) lifted Incheon (Ongjin); 01-42 (00:00) Chungnam (Gongju·Nonsan·Gyeryong). Table at {time} KST: '
-          'strong-wind warning Ulleungdo·Dokdo only; heavy-snow advisory Jeonbuk (Buan '
-          'Wido-myeon·Gochang·Gimje·Jeongeup·Buan except Wido-myeon·Jangsu·Imsil·Sunchang), Jeonnam·Gwangju (Gwangju '
-          'west·east·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang except Nakwol-myeon·Naju '
-          'south-east·north-west·Gokseong north·Muan north·south), Gyeongnam (Hamyang north-west), Ulleungdo·Dokdo, Jeju '
-          'highlands; strong-wind advisory Gangwon, Gyeongbuk, Jeju City west·east·north·mid-mountain and Seogwipo west, '
-          'Geomundo·Chodo·Wando Yeoseodo·Heuksando·Hongdo; cold-wave warning Gangwon mountains·Bonghwa mountain; '
-          'cold-wave advisory Seoul·Incheon (except Ongjin)·Gyeonggi·parts of Gangwon·Chungnam '
-          '(Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong north (12-355); dry advisory Gangwon east coast·Gyeongbuk '
-          '(Yeongdeok·Pohang·Uljin); snow preliminary (04:00, 01-6) for 06:00–12:00 named Jeonbuk (Gochang·Jeongeup·Buan '
-          'except Wido-myeon) and Jeonnam·Gwangju (Jangseong·Hampyeong·Yeonggwang except Nakwol-myeon·Muan '
-          'north·south).']]],
+          'KMA warning table and special reports (weather.go.kr), re-read {time} KST: latest report 01-65 (issued 2 '
+          'January 11:50) — strong-wind advisory Jeonnam·Gwangju (Sinan except Heuksan-myeon), lift 2 Jan night; 01-64 '
+          '(11:30) — heavy-snow warning Jeonbuk (Buan Wido-myeon), heavy-snow advisory Chungnam (Taean); 01-63 (11:10) — '
+          'Chungnam (Boryeong islands); 01-62 (10:10) — Jeonbuk (Gunsan Eocheongdo); 01-61 (10:00) — Ulleungdo·Dokdo '
+          'lowered to a strong-wind advisory, Seohaedo lifted, dry advisory Busan·Ulsan, cold-wave advisory Chungnam '
+          '(Gongju·Cheongyang·Hongseong) and cold-wave warning Gangwon (Cheorwon) from 21:00; 01-60 (09:30) — Yeonggwang '
+          'Nakwol-myeon, lifted Gwangju city·Damyang·Jangseong·Gokseong north; 01-59 (08:50) — Seohaedo; 01-58 (08:30) — '
+          'Gunsan Okdo-myeon except Eocheongdo, lifted Imsil·Sunchang·Hamyang north-west; 01-57 (07:00) — lifted '
+          'Gimje·Jangsu. Table at {time} KST: no strong-wind warning; strong-wind advisory Gangwon·Gyeongbuk (lift 2 Jan '
+          'afternoon), Jeju City west·north·east·mid-mountain and Seogwipo west (lift 2 Jan night), Jeonnam·Gwangju '
+          '(Sinan except Heuksan-myeon, Geomundo·Chodo·Wando Yeoseodo·Heuksando·Hongdo; lift 3 Jan dawn), '
+          'Ulleungdo·Dokdo (lift 3 Jan night); heavy-snow warning Jeonbuk (Buan Wido-myeon); heavy-snow advisory '
+          'Chungnam (Taean·Boryeong islands), Jeonbuk (Gochang·Jeongeup·Buan except Wido-myeon·Gunsan Okdo-myeon except '
+          'Eocheongdo·Gunsan Eocheongdo), Jeonnam·Gwangju (Hwasun·Hampyeong·Yeonggwang except Nakwol-myeon·Yeonggwang '
+          'Nakwol-myeon·Naju south-east·north-west·Muan north·south), Ulleungdo·Dokdo, Jeju highlands; cold-wave warning '
+          'Gangwon (Cheorwon·Samcheok·Goseong·Hongcheon·Yanggu mountains)·Bonghwa mountain; cold-wave advisory '
+          'Seoul·Incheon (except Ongjin)·Gyeonggi·parts of Gangwon·Chungnam '
+          '(Cheonan·Gyeryong·Gongju·Cheongyang·Hongseong)·Chungbuk·Gyeongbuk·Sejong north (12-355); dry advisory '
+          'Busan·Ulsan (from 10:00, 01-61)·Gangwon east coast·Gyeongbuk.']]],
  'ja': [['気象庁特報 — 首都圏',
          ['{src_short}, {time} KST',
           '気象庁 (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          '気象庁特報現況·通報文（weather.go.kr）を{time} KSTに再確認：最新は第01-56号（1月2日06:20発表）— 全北（扶安蝟島面）に大雪注意報。第01-55号（06:00）— '
-          '全北（高敞）と全南光州（光州西部·東部、潭陽、長城、和順、咸平、霊光（落月面を除く）、羅州東南部·西北部、谷城北部、務安北部·南部）に大雪注意報、06:00付で全北（完州·鎮安·茂朱·益山·全州·群山（玉島面を除く））と済州（済州市中山間·西帰浦市中山間）を解除、蔚山沖の風浪注意報を07:00付で解除。第01-54号（05:50）慶南（咸陽西北部）、第01-53号（05:10）忠南（論山·錦山·扶余·舒川·保寧（島嶼を除く）·保寧島嶼）解除、第01-52号（04:40）全北（金堤·井邑·扶安（蝟島面を除く））、第01-51号（04:00）全北（長水·任実·全州）発表、第01-50号（03:40）忠南（泰安·洪城西部）大雪警報と忠南（公州·青陽·鶏龍·洪城東部）·大田の大雪注意報を解除、第01-49号（03:00）蔚山強風注意報解除、鬱陵島·独島を強風警報（解除予想3日夜21:00–24:00）と大雪注意報に、釜山沖の風浪注意報を04:00付で解除、第01-48号（02:50）全北（完州·鎮安·茂朱·益山）、第01-47号（02:40）忠南（錦山）、第01-46号（02:30）忠南（唐津·瑞山）解除、第01-45号（02:20）大田、第01-44号（01:20）忠南（泰安·洪城西部）大雪警報変更、第01-43号（00:30）仁川（甕津）解除、第01-42号（00:00）忠南（公州·論山·鶏龍）。{time} '
-          'KST現況：強風警報は鬱陵島·独島のみ、大雪注意報は全北（扶安蝟島面·高敞·金堤·井邑·扶安（蝟島面を除く）·長水·任実·淳昌）、全南光州（光州西部·東部·潭陽·長城·和順·咸平·霊光（落月面を除く）·羅州東南部·西北部·谷城北部·務安北部·南部）、慶南（咸陽西北部）、鬱陵島·独島、済州山間、強風注意報は江原·慶北·済州市西部·東部·北部·中山間と西帰浦市西部·巨文島·草島·莞島麗瑞島·黒山島·紅島、寒波警報は江原山間·奉化山間、寒波注意報はソウル·仁川（甕津を除く）·京畿·江原の一部·忠南（天安·鶏龍）·忠北·慶北·世宗北部（第12-355号）、乾燥注意報は江原東海岸·慶北（盈徳·浦項·蔚珍）、04:00の大雪予備特報（第01-6号）は06:00–12:00に全北（高敞·井邑·扶安（蝟島面を除く））と全南光州（長城·咸平·霊光（落月面を除く）·務安北部·南部）。']]],
+          '気象庁特報現況·通報文（weather.go.kr）を{time} KSTに再確認：最新は第01-65号（1月2日11:50発表）— 全南光州（新安(黒山面を除く)）に強風注意報。第01-64号（11:30）— '
+          '全北（扶安蝟島面）大雪警報、忠南（泰安）大雪注意報。第01-63号（11:10）— 忠南（保寧島嶼）。第01-62号（10:10）— 全北（群山於青島）。第01-61号（10:00）— '
+          '鬱陵島·独島を強風注意報へ、西海5島解除、釜山·蔚山乾燥注意報、21:00から忠南（公州·青陽·洪城）寒波注意報·江原（鉄原）寒波警報変更。第01-60号（09:30）— '
+          '霊光落月面、光州西部·東部·潭陽·長城·谷城北部解除。第01-59号（08:50）— 西海5島。第01-58号（08:30）— 群山玉島面(於青島を除く)、任実·淳昌·咸陽西北部解除。第01-57号（07:00）— '
+          '金堤·長水解除。{time} KSTの特報現況：強風警報なし。強風注意報 '
+          '江原·慶北（2日午後解除）·済州市西部·北部·東部·中山間と西帰浦市西部（2日夜解除）·全南光州（新安(黒山面を除く)·巨文島·草島·莞島麗瑞島·黒山島·紅島、3日未明解除）·鬱陵島·独島（3日夜解除）。大雪警報 '
+          '全北（扶安蝟島面）。大雪注意報 '
+          '忠南（泰安·保寧島嶼）·全北（高敞·井邑·扶安(蝟島面を除く)·群山玉島面(於青島を除く)·群山於青島）·全南光州（和順·咸平·霊光(落月面を除く)·霊光落月面·羅州東南部·西北部·務安北部·南部）·鬱陵島·独島·済州山間。寒波警報 '
+          '江原（鉄原·三陟·高城·洪川·楊口山間）·奉化山間、寒波注意報 ソウル·仁川（甕津を除く）·京畿·江原の一部·忠南（天安·鶏龍·公州·青陽·洪城）·忠北·慶北·世宗北部（第12-355号）、乾燥注意報 '
+          '釜山·蔚山（10:00から 第01-61号）·江原東海岸·慶北。']]],
  'tw': [['氣象廳特報 — 首都圈',
          ['{src_short}, {time} KST',
           '氣象廳 (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          '氣象廳特報現況與通報文（weather.go.kr）於 {time} KST 再確認：最新為第 01-56 號（1 月 2 日 06:20 發布）— 全北（扶安蝟島面）大雪注意報。第 01-55 號（06:00）— '
-          '全北（高敞）與全南光州（光州西部·東部、潭陽、長城、和順、咸平、靈光（除落月面）、羅州東南部·西北部、谷城北部、務安北部·南部）大雪注意報，06:00 '
-          '解除全北（完州·鎮安·茂朱·益山·全州·群山（除玉島面））與濟州（濟州市中山間·西歸浦市中山間），07:00 解除蔚山前海風浪注意報。第 01-54 號（05:50）慶南（咸陽西北部）、第 01-53 '
-          '號（05:10）解除忠南（論山·錦山·扶餘·舒川·保寧（除島嶼）·保寧島嶼）、第 01-52 號（04:40）全北（金堤·井邑·扶安（除蝟島面））、第 01-51 號（04:00）全北（長水·任實·全州）發布、第 '
-          '01-50 號（03:40）解除忠南（泰安·洪城西部）大雪警報與忠南（公州·青陽·鷄龍·洪城東部）·大田大雪注意報、第 01-49 號（03:00）解除蔚山強風注意報，鬱陵島·獨島升為強風警報（預計 3 日夜間 '
-          '21:00–24:00）並發布大雪注意報，04:00 解除釜山外海風浪注意報、第 01-48 號（02:50）全北（完州·鎮安·茂朱·益山）、第 01-47 號（02:40）忠南（錦山）、第 01-46 '
-          '號（02:30）解除忠南（唐津·瑞山）、第 01-45 號（02:20）大田、第 01-44 號（01:20）忠南（泰安·洪城西部）大雪警報變更、第 01-43 號（00:30）解除仁川（甕津）、第 01-42 '
-          '號（00:00）忠南（公州·論山·鷄龍）。{time} KST 現況：強風警報僅鬱陵島·獨島，大雪注意報 '
-          '全北（扶安蝟島面·高敞·金堤·井邑·扶安（除蝟島面）·長水·任實·淳昌）、全南光州（光州西部·東部·潭陽·長城·和順·咸平·靈光（除落月面）·羅州東南部·西北部·谷城北部·務安北部·南部）、慶南（咸陽西北部）、鬱陵島·獨島、濟州山區，強風注意報 '
-          '江原·慶北·濟州市西部·東部·北部·中山間與西歸浦市西部·巨文島·草島·莞島麗瑞島·黑山島·紅島，寒流警報 江原山區·奉化山區，寒流注意報 '
-          '首爾·仁川（除甕津）·京畿·江原部分·忠南（天安·鷄龍）·忠北·慶北·世宗北部（第 12-355 號），乾燥注意報 江原東海岸·慶北（盈德·浦項·蔚珍），大雪預備特報（04:00·第 01-6 '
-          '號）06:00–12:00 全北（高敞·井邑·扶安（除蝟島面））與全南光州（長城·咸平·靈光（除落月面）·務安北部·南部）。']]],
+          '氣象廳特報現況與通報文（weather.go.kr）於 {time} KST 再確認：最新為第 01-65 號（1 月 2 日 11:50 發布）— 全南光州（新安(除黑山面)）強風注意報。第 01-64 '
+          '號（11:30）— 全北（扶安蝟島面）大雪警報、忠南（泰安）大雪注意報。第 01-63 號（11:10）— 忠南（保寧島嶼）。第 01-62 號（10:10）— 全北（群山於青島）。第 01-61 號（10:00）— '
+          '鬱陵島·獨島降為強風注意報、解除西海5島、釜山·蔚山乾燥注意報、21:00 起忠南（公州·青陽·洪城）寒流注意報·江原（鐵原）寒流警報變更。第 01-60 號（09:30）— '
+          '靈光落月面，解除光州西部·東部·潭陽·長城·谷城北部。第 01-59 號（08:50）— 西海5島。第 01-58 號（08:30）— 群山玉島面(除於青島)，解除任實·淳昌·咸陽西北部。第 01-57 '
+          '號（07:00）— 解除金堤·長水。{time} KST 特報現況：無強風警報。強風注意報 江原·慶北（2 日下午解除）·濟州市西部·北部·東部·中山間與西歸浦市西部（2 '
+          '日夜間解除）·全南光州（新安(除黑山面)·巨文島·草島·莞島麗瑞島·黑山島·紅島，3 日清晨解除）·鬱陵島·獨島（3 日夜間解除）。大雪警報 全北（扶安蝟島面）。大雪注意報 '
+          '忠南（泰安·保寧島嶼）·全北（高敞·井邑·扶安(除蝟島面)·群山玉島面(除於青島)·群山於青島）·全南光州（和順·咸平·靈光(除落月面)·靈光落月面·羅州東南部·西北部·務安北部·南部）·鬱陵島·獨島·濟州山區。寒流警報 '
+          '江原（鐵原·三陟·高城·洪川·楊口山區）·奉化山區，寒流注意報 首爾·仁川（除甕津）·京畿·江原部分·忠南（天安·鷄龍·公州·青陽·洪城）·忠北·慶北·世宗北部（第 12-355 號），乾燥注意報 '
+          '釜山·蔚山（10:00 起 第 01-61 號）·江原東海岸·慶北。']]],
  'cn': [['气象厅特报 — 首都圈',
          ['{src_short}, {time} KST',
           '气象厅 (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
-          '气象厅特报现况与通报文（weather.go.kr）于 {time} KST 再核对：最新为第 01-56 号（1 月 2 日 06:20 发布）— 全北（扶安蝟岛面）大雪注意报。第 01-55 号（06:00）— '
-          '全北（高敞）与全南光州（光州西部·东部、潭阳、长城、和顺、咸平、灵光（除落月面）、罗州东南部·西北部、谷城北部、务安北部·南部）大雪注意报，06:00 '
-          '解除全北（完州·镇安·茂朱·益山·全州·群山（除玉岛面））与济州（济州市中山间·西归浦市中山间），07:00 解除蔚山前海风浪注意报。第 01-54 号（05:50）庆南（咸阳西北部）、第 01-53 '
-          '号（05:10）解除忠南（论山·锦山·扶余·舒川·保宁（除岛屿）·保宁岛屿）、第 01-52 号（04:40）全北（金堤·井邑·扶安（除蝟岛面））、第 01-51 号（04:00）全北（长水·任实·全州）发布、第 '
-          '01-50 号（03:40）解除忠南（泰安·洪城西部）大雪警报与忠南（公州·青阳·鸡龙·洪城东部）·大田大雪注意报、第 01-49 号（03:00）解除蔚山强风注意报，郁陵岛·独岛升为强风警报（预计 3 日夜间 '
-          '21:00–24:00）并发布大雪注意报，04:00 解除釜山外海风浪注意报、第 01-48 号（02:50）全北（完州·镇安·茂朱·益山）、第 01-47 号（02:40）忠南（锦山）、第 01-46 '
-          '号（02:30）解除忠南（唐津·瑞山）、第 01-45 号（02:20）大田、第 01-44 号（01:20）忠南（泰安·洪城西部）大雪警报变更、第 01-43 号（00:30）解除仁川（瓮津）、第 01-42 '
-          '号（00:00）忠南（公州·论山·鸡龙）。{time} KST 现况：强风警报仅郁陵岛·独岛，大雪注意报 '
-          '全北（扶安蝟岛面·高敞·金堤·井邑·扶安（除蝟岛面）·长水·任实·淳昌）、全南光州（光州西部·东部·潭阳·长城·和顺·咸平·灵光（除落月面）·罗州东南部·西北部·谷城北部·务安北部·南部）、庆南（咸阳西北部）、郁陵岛·独岛、济州山区，强风注意报 '
-          '江原·庆北·济州市西部·东部·北部·中山间与西归浦市西部·巨文岛·草岛·莞岛丽瑞岛·黑山岛·红岛，寒潮警报 江原山区·奉化山区，寒潮注意报 '
-          '首尔·仁川（除瓮津）·京畿·江原部分·忠南（天安·鸡龙）·忠北·庆北·世宗北部（第 12-355 号），干燥注意报 江原东海岸·庆北（盈德·浦项·蔚珍），大雪预备特报（04:00·第 01-6 '
-          '号）06:00–12:00 全北（高敞·井邑·扶安（除蝟岛面））与全南光州（长城·咸平·灵光（除落月面）·务安北部·南部）。']]],
+          '气象厅特报现况与通报文（weather.go.kr）于 {time} KST 再核对：最新为第 01-65 号（1 月 2 日 11:50 发布）— 全南光州（新安(除黑山面)）强风注意报。第 01-64 '
+          '号（11:30）— 全北（扶安蝟岛面）大雪警报、忠南（泰安）大雪注意报。第 01-63 号（11:10）— 忠南（保宁岛屿）。第 01-62 号（10:10）— 全北（群山於青岛）。第 01-61 号（10:00）— '
+          '郁陵岛·独岛降为强风注意报、解除西海5岛、釜山·蔚山干燥注意报、21:00 起忠南（公州·青阳·洪城）寒潮注意报·江原（铁原）寒潮警报变更。第 01-60 号（09:30）— '
+          '灵光落月面，解除光州西部·东部·潭阳·长城·谷城北部。第 01-59 号（08:50）— 西海5岛。第 01-58 号（08:30）— 群山玉岛面(除於青岛)，解除任实·淳昌·咸阳西北部。第 01-57 '
+          '号（07:00）— 解除金堤·长水。{time} KST 特报现况：无强风警报。强风注意报 江原·庆北（2 日下午解除）·济州市西部·北部·东部·中山间与西归浦市西部（2 '
+          '日夜间解除）·全南光州（新安(除黑山面)·巨文岛·草岛·莞岛丽瑞岛·黑山岛·红岛，3 日清晨解除）·郁陵岛·独岛（3 日夜间解除）。大雪警报 全北（扶安蝟岛面）。大雪注意报 '
+          '忠南（泰安·保宁岛屿）·全北（高敞·井邑·扶安(除蝟岛面)·群山玉岛面(除於青岛)·群山於青岛）·全南光州（和顺·咸平·灵光(除落月面)·灵光落月面·罗州东南部·西北部·务安北部·南部）·郁陵岛·独岛·济州山区。寒潮警报 '
+          '江原（铁原·三陟·高城·洪川·杨口山区）·奉化山区，寒潮注意报 首尔·仁川（除瓮津）·京畿·江原部分·忠南（天安·鸡龙·公州·青阳·洪城）·忠北·庆北·世宗北部（第 12-355 号），干燥注意报 '
+          '釜山·蔚山（10:00 起 第 01-61 号）·江原东海岸·庆北。']]],
  'es': [['Boletines KMA — área capital',
          ['{src_short}, {time} KST',
           'KMA (weather.go.kr)',
           'https://www.weather.go.kr/w/wnuri-fct2021/weather/warning.do',
           'Tabla de avisos y boletines especiales de la KMA (weather.go.kr), releídos a las {time} KST: último boletín '
-          '01-56 (emitido el 2 de enero a las 06:20) — aviso de nevadas fuertes Jeonbuk (Buan Wido-myeon); 01-55 (06:00) '
-          '— aviso de nevadas fuertes Jeonbuk (Gochang) y Jeonnam·Gwangju (Gwangju oeste·este, Damyang, Jangseong, '
-          'Hwasun, Hampyeong, Yeonggwang salvo Nakwol-myeon, Naju sureste·noroeste, Gokseong norte, Muan norte·sur), '
-          'levantado a las 06:00 para Jeonbuk (Wanju·Jinan·Muju·Iksan·Jeonju·Gunsan salvo Okdo-myeon) y Jeju (media '
-          'montaña de Jeju-si·Seogwipo), aviso de oleaje levantado para el mar de Ulsan desde las 07:00; 01-54 (05:50) '
-          'Gyeongnam (Hamyang noroeste); 01-53 (05:10) levantó Chungnam (Nonsan·Geumsan·Buyeo·Seocheon·Boryeong salvo '
-          'islas·islas Boryeong); 01-52 (04:40) Jeonbuk (Gimje·Jeongeup·Buan salvo Wido-myeon); 01-51 (04:00) Jeonbuk '
-          '(Jangsu·Imsil·Jeonju); 01-50 (03:40) levantó la alerta de nevadas fuertes de Chungnam (Taean·Hongseong oeste) '
-          'y los avisos de Chungnam (Gongju·Cheongyang·Gyeryong·Hongseong este) y Daejeon; 01-49 (03:00) levantó el '
-          'aviso de viento fuerte de Ulsan, elevó la alerta de viento fuerte de Ulleungdo·Dokdo (levantamiento 3 de '
-          'enero noche 21:00–24:00) con aviso de nevadas fuertes, levantó el aviso de oleaje del mar de Busan (desde las '
-          '04:00); 01-48 (02:50) Jeonbuk (Wanju·Jinan·Muju·Iksan); 01-47 (02:40) Chungnam (Geumsan); 01-46 (02:30) '
-          'levantó Chungnam (Dangjin·Seosan); 01-45 (02:20) Daejeon; 01-44 (01:20) alerta de nevadas fuertes cambiada '
-          'para Chungnam (Taean·Hongseong oeste); 01-43 (00:30) levantó Incheon (Ongjin); 01-42 (00:00) Chungnam '
-          '(Gongju·Nonsan·Gyeryong). Tabla a las {time} KST: alerta de viento fuerte solo Ulleungdo·Dokdo; aviso de '
-          'nevadas fuertes Jeonbuk (Buan Wido-myeon·Gochang·Gimje·Jeongeup·Buan salvo Wido-myeon·Jangsu·Imsil·Sunchang), '
-          'Jeonnam·Gwangju (Gwangju oeste·este·Damyang·Jangseong·Hwasun·Hampyeong·Yeonggwang salvo Nakwol-myeon·Naju '
-          'sureste·noroeste·Gokseong norte·Muan norte·sur), Gyeongnam (Hamyang noroeste), Ulleungdo·Dokdo, montaña de '
-          'Jeju; aviso de viento fuerte Gangwon, Gyeongbuk, Jeju-si oeste·este·norte·media montaña y Seogwipo oeste, '
-          'Geomundo·Chodo·Wando Yeoseodo·Heuksando·Hongdo; alerta de ola de frío montañas de Gangwon·montaña de Bonghwa; '
-          'aviso de ola de frío Seúl·Incheon (salvo Ongjin)·Gyeonggi·partes de Gangwon·Chungnam '
-          '(Cheonan·Gyeryong)·Chungbuk·Gyeongbuk·Sejong norte (12-355); aviso de sequedad costa este de '
-          'Gangwon·Gyeongbuk (Yeongdeok·Pohang·Uljin); aviso preliminar de nieve (04:00, 01-6) para las 06:00–12:00 '
-          'nombró a Jeonbuk (Gochang·Jeongeup·Buan salvo Wido-myeon) y Jeonnam·Gwangju (Jangseong·Hampyeong·Yeonggwang '
-          'salvo Nakwol-myeon·Muan norte·sur).']]]}
+          '01-65 (emitido el 2 de enero a las 11:50) — aviso de viento fuerte Jeonnam·Gwangju (Sinan salvo '
+          'Heuksan-myeon), levantamiento 2 ene noche; 01-64 (11:30) — alerta de nevadas Jeonbuk (Buan Wido-myeon), aviso '
+          'de nevadas Chungnam (Taean); 01-63 (11:10) — Chungnam (islas Boryeong); 01-62 (10:10) — Jeonbuk (Gunsan '
+          'Eocheongdo); 01-61 (10:00) — Ulleungdo·Dokdo a aviso de viento fuerte, Seohaedo levantado, aviso de sequedad '
+          'Busan·Ulsan, aviso de ola de frío Chungnam (Gongju·Cheongyang·Hongseong) y alerta de ola de frío Gangwon '
+          '(Cheorwon) desde las 21:00; 01-60 (09:30) — Yeonggwang Nakwol-myeon, levantado Gwangju '
+          'ciudad·Damyang·Jangseong·Gokseong norte; 01-59 (08:50) — Seohaedo; 01-58 (08:30) — Gunsan Okdo-myeon salvo '
+          'Eocheongdo, levantado Imsil·Sunchang·Hamyang noroeste; 01-57 (07:00) — levantado Gimje·Jangsu. Tabla a las '
+          '{time} KST: sin alerta de viento fuerte; aviso de viento fuerte Gangwon·Gyeongbuk (levantamiento 2 ene '
+          'tarde), Jeju-si oeste·norte·este·media montaña y Seogwipo oeste (2 ene noche), Jeonnam·Gwangju (Sinan salvo '
+          'Heuksan-myeon, Geomundo·Chodo·Wando Yeoseodo·Heuksando·Hongdo; 3 ene madrugada), Ulleungdo·Dokdo (3 ene '
+          'noche); alerta de nevadas Jeonbuk (Buan Wido-myeon); aviso de nevadas Chungnam (Taean·islas Boryeong), '
+          'Jeonbuk (Gochang·Jeongeup·Buan salvo Wido-myeon·Gunsan Okdo-myeon salvo Eocheongdo·Gunsan Eocheongdo), '
+          'Jeonnam·Gwangju (Hwasun·Hampyeong·Yeonggwang salvo Nakwol-myeon·Yeonggwang Nakwol-myeon·Naju '
+          'sureste·noroeste·Muan norte·sur), Ulleungdo·Dokdo, montaña de Jeju; alerta de ola de frío Gangwon '
+          '(Cheorwon·Samcheok·Goseong·Hongcheon·Yanggu)·montaña de Bonghwa; aviso de ola de frío Seúl·Incheon (salvo '
+          'Ongjin)·Gyeonggi·partes de Gangwon·Chungnam '
+          '(Cheonan·Gyeryong·Gongju·Cheongyang·Hongseong)·Chungbuk·Gyeongbuk·Sejong norte (12-355); aviso de sequedad '
+          'Busan·Ulsan (desde las 10:00, 01-61)·costa este de Gangwon·Gyeongbuk.']]]}
 
 for _lang, _rows in METRO_SRC.items():
     PAGES[_lang]['src'] = [list(_r) for _n, _r in _rows] + list(PAGES[_lang]['src'])
     DAY_COPY[_lang]['src'] = _rows + list(DAY_COPY[_lang]['src'])
 
-AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju (CJU): observations 06:00 KST (METAR 21:00 UTC); Jeju 1 '
-        'flight pre-cancelled·2 cancelled·2 delayed on the 2 January board (KAC board 06:37 KST); AMO airport advisories '
-        'at Jeju (3) to 20:00 on 2 January; none at Incheon or Gimhae',
-        [['Jeju (CJU) — 06:00 KST',
-          'Light rain-snow showers, 5 °C at 06:00 (05/M04), wind 310° 18 kt gust 30 kt (varying 280°–350°), visibility '
-          '9,999 m, clouds FEW 2,000 ft·BKN 3,500 ft, QNH 1024 hPa, wind shear runways 13·31 (WS R13 R31; METAR RKPC '
-          '012100Z; NOSIG); AMO 06:00 observation: sleet, 5.2 °C (feels 0.5 °C), north-west 18 kt, visibility 10 km or '
+AIRPORT_LIVE = {'en': ['Airport status — Incheon (ICN), Gimhae (PUS) and Jeju (CJU): observations from 12:00 KST (METAR 03:00 UTC); '
+        'Jeju 1 flight pre-cancelled·9 cancelled·10 delayed on the 2 January board (KAC board 12:25 KST, codeshare '
+        'duplicates excluded); Gimhae 5 pre-cancelled·6 delayed (12:26 KST); AMO airport advisories at Jeju (3) to 20:00 '
+        'on 2 January; none at Incheon or Gimhae',
+        [['Jeju (CJU) — 12:00 KST',
+          'Mostly cloudy, 6 °C at 12:00 (06/M03), wind 310° 18 kt gust 33 kt (varying 260°–350°), visibility 9,999 m, '
+          'clouds FEW 2,000 ft·BKN 4,000 ft, QNH 1025 hPa, wind shear all runways (WS ALL RWY; METAR RKPC 020300Z; '
+          'NOSIG); AMO 12:00 observation: mostly cloudy, 6.0 °C (feels 1.1 °C), north-west 18 kt, visibility 10 km or '
           'more, ceiling 2,000 ft. AMO airport advisories in effect for Jeju (re-read {time} KST): 3 — wind shear '
           '(takeoff direction) 22:02 on 31 December – 20:00 on 2 January; wind shear (landing direction) 22:02 on 31 '
           'December – 20:00 on 2 January; strong wind 21:00 on 31 December – 20:00 on 2 January. Flights for 2 January '
-          '(Korea Airports Corporation flight board, read 06:37 KST): 1 flight pre-cancelled (Air Busan BX8686, 08:50 to '
-          'Gimhae), 2 cancelled (Jin Air LJ7824, 07:55 to Gunsan — also sold as Korean Air KE5256 — and Jin Air LJ7825, '
-          '10:40 from Gunsan) and 2 delayed (Aero K RF614, 20:35 to Cheongju; Jin Air LJ942, 06:05 from Taipei). '
-          'Yesterday, 1 January, closed with 83 cancellations and 13 delays. Jeju weather: heavy-snow advisory for the '
-          'Jeju highlands only (from 17:00 on 31 December, 12-359; Jeju City·Seogwipo mid-mountain lifted at 06:00, '
-          '01-55); strong-wind advisory for Jeju City west·east·north·mid-mountain and Seogwipo west (lift 2 January '
+          '(Korea Airports Corporation flight board, read 12:25 KST; codeshare duplicates excluded): 1 flight '
+          'pre-cancelled (Air Busan BX8686, 08:50 to Gimhae), 9 cancelled (Korean Air KE1604 07:50, Jeju Air 7C302 '
+          "08:20, Korean Air KE1610 09:00 and T'way TW902 10:35 to Gwangju; T'way TW901 09:55, Korean Air KE1603 10:30, "
+          'Jeju Air 7C301 11:00 and Korean Air KE1605 11:30 from Gwangju; Jin Air LJ7825 10:40 from Gunsan) and 10 '
+          "delayed (T'way TW710 11:50, TW714 12:35 and Eastar Jet ZE274 13:15 to Gimpo; Korean Air KE1075 12:25, Eastar "
+          'Jet ZE273 12:35, Jeju Air 7C117 13:10 and Jin Air LJ6327 15:10 from Gimpo; Korean Air KE1607 12:55 from '
+          "Gwangju, KE1567 12:55 from Daegu; T'way TW687 12:05 to Taipei). Counting every board row including codeshare "
+          'duplicates: 15 cancelled (1 pre-cancelled) and 20 delayed. Yesterday, 1 January, closed with 83 cancellations '
+          'and 13 delays. Jeju weather: heavy-snow advisory for the Jeju highlands only (from 17:00 on 31 December, '
+          '12-359); strong-wind advisory for Jeju City west·east·north·mid-mountain and Seogwipo west (lift 2 January '
           'night 21:00–24:00). Check the airline before heading to the airport.'],
          ['Incheon (ICN) and Gimhae (PUS)',
-          'Incheon at 06:00: 360° 4 kt, CAVOK (10 km or more), −7 °C, QNH 1023 hPa (METAR RKSI 012100Z; AMO 06:30: '
-          'clear, −7.5 °C, feels −10.9 °C, north 4 kt); no AMO airport advisory. Gimhae at 06:00: 260° 5 kt, 9,999 m, '
-          'SCT 5,000 ft, −2 °C, QNH 1020 hPa (METAR RKPK 012100Z; AMO 06:00: partly cloudy, −2.0 °C, feels −7.8 °C, west '
-          '5 kt, ceiling 5,000 ft); no advisory. No delay or cancellation count for these two is quoted without a live '
-          'reading two hours old or less — check the official boards: Incheon at airport.kr, Gimhae at airport.co.kr.']]],
- 'ja': ['空港状況 — 仁川（ICN）·金海（PUS）·済州（CJU）：06:00 KST観測（METAR 21:00 UTC）。済州は2日ボードで事前欠航1便·欠航2便·遅延2便（KAC 06:37 '
-        'KST）。航空気象庁の空港特報は済州に3件、2日20:00まで。仁川·金海は特報なし',
-        [['済州（CJU）— 06:00 KST',
-          '弱い雨と雪、06:00時点5℃（05/M04）、風310°18kt瞬間30kt（280°–350°）、視程9,999m、雲FEW 2,000ft·BKN 3,500ft、QNH '
-          '1024hPa、滑走路13·31にウインドシアー（WS R13 R31、METAR RKPC 012100Z、NOSIG）。AMO '
-          '06:00観測：みぞれ、5.2℃（体感0.5℃）、北西18kt、視程10km以上、雲底2,000ft。航空気象庁の空港特報が済州に発効中（{time} KST再確認）：3件 — '
-          'ウインドシアー（離陸方向）12月31日22:02〜1月2日20:00、ウインドシアー（着陸方向）12月31日22:02〜1月2日20:00、強風12月31日21:00〜1月2日20:00。2日の便（韓国空港公社ボード、06:37 '
-          'KST読み取り）：事前欠航1便（エア釜山 BX8686、08:50 金海行き）、欠航2便（ジンエアー LJ7824、07:55 群山行き — 大韓航空 KE5256 共同運航 —、ジンエアー LJ7825、10:40 '
-          '群山上り）、遅延2便（エアロK RF614、20:35 清州行き、ジンエアー LJ942、06:05 '
-          '台北発）。昨日1月1日は83便欠航·13便遅延で終わりました。済州の天気：大雪注意報は済州山間のみ（12月31日17:00から·第12-359号、済州市中山間·西帰浦市中山間は06:00に解除·第01-55号）、済州市西部·東部·北部·中山間と西帰浦市西部は強風注意報（解除予想2日夜21:00–24:00）。空港へ向かう前に航空会社の案内を確認してください。'],
+          'Incheon at 12:00: 320° 14 kt, 9,999 m, FEW 4,500 ft, −4 °C, QNH 1025 hPa (METAR RKSI 020300Z; AMO 12:30: few '
+          "clouds, −3.4 °C, feels −10.5 °C, north-west 14 kt); no AMO airport advisory. Incheon's departure board at "
+          'airport.kr (read 12:28 KST) showed delays in the 12:00–12:59 hour — AK621 07:35 to Kuala Lumpur, ZE631 11:25 '
+          'and TW281 11:50 to Okinawa, KE927 12:15 to Milan, ZE647 12:40 to Fukuoka — and no cancellation in that hour; '
+          'no full-day count is quoted. Gimhae at 12:00: 310° 8 kt, 9,999 m, SCT 5,000 ft, 2 °C, QNH 1022 hPa (METAR '
+          "RKPK 020300Z; AMO 12:00: few clouds, 2.0 °C, feels −2.0 °C, north-west 8 kt); no advisory. Gimhae's board for "
+          '2 January (Korea Airports Corporation, read 12:26 KST; codeshare master counted once) lists 5 flights '
+          'pre-cancelled (Air Busan BX8056 14:50 and BX8064 18:20 to Gimpo, BX8686 10:00 from Jeju, BX8053 17:45 and '
+          'BX8059 21:15 from Gimpo) and 6 delayed (Jin Air LJ721 13:30 to Narita, LJ585 14:00 to Chiang Mai, LJ504 11:55 '
+          'from Fukuoka; VietJet VJ956 13:30 from Hanoi; Korean Air KE1409 20:45 from Incheon; Air Busan BX8970 21:05 '
+          'from Jeju).']]],
+ 'ja': ['空港状況 — 仁川（ICN）·金海（PUS）·済州（CJU）：12:00 KST観測（METAR 03:00 UTC）。済州は2日ボードで事前欠航1便·欠航9便·遅延10便（KAC 12:25 '
+        'KST、共同運航の重複を除く）、金海は事前欠航5便·遅延6便（12:26 KST）。航空気象庁の空港特報は済州に3件、2日20:00まで。仁川·金海は特報なし',
+        [['済州（CJU）— 12:00 KST',
+          '曇りがち、12:00時点6℃（06/M03）、風310°18kt瞬間33kt（260°–350°）、視程9,999m、雲FEW 2,000ft·BKN 4,000ft、QNH '
+          '1025hPa、全滑走路にウインドシアー（WS ALL RWY、METAR RKPC 020300Z、NOSIG）。AMO '
+          '12:00観測：曇りがち、6.0℃（体感1.1℃）、北西18kt、視程10km以上、雲底2,000ft。航空気象庁の空港特報が済州に発効中（{time} KST再確認）：3件 — '
+          'ウインドシアー（離陸方向）12月31日22:02〜1月2日20:00、ウインドシアー（着陸方向）12月31日22:02〜1月2日20:00、強風12月31日21:00〜1月2日20:00。2日の便（韓国空港公社ボード、12:25 '
+          'KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686、08:50 金海行き）、欠航9便（大韓航空 KE1604 07:50、チェジュ航空 7C302 08:20、大韓航空 KE1610 '
+          '09:00、ティーウェイ TW902 10:35 光州行き／ティーウェイ TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 7C301 11:00、大韓航空 KE1605 11:30 '
+          '光州発／ジンエアー LJ7825 10:40 群山発）、遅延10便（ティーウェイ TW710 11:50、TW714 12:35、イースター航空 ZE274 13:15 金浦行き／大韓航空 KE1075 '
+          '12:25、イースター航空 ZE273 12:35、チェジュ航空 7C117 13:10、ジンエアー LJ6327 15:10 金浦発／大韓航空 KE1607 12:55 光州発、KE1567 12:55 '
+          '大邱発／ティーウェイ TW687 12:05 '
+          '台北行き）。共同運航の重複も含む全行では欠航15便（事前欠航1を含む）·遅延20便。昨日1月1日は83便欠航·13便遅延で終わりました。済州の天気：大雪注意報は済州山間のみ（12月31日17:00から·第12-359号）、済州市西部·東部·北部·中山間と西帰浦市西部は強風注意報（解除予想2日夜21:00–24:00）。空港へ向かう前に航空会社の案内を確認してください。'],
          ['仁川（ICN）・金海（PUS）',
-          '仁川 06:00：360°4kt、CAVOK（10km以上）、−7℃、QNH 1023hPa（METAR RKSI 012100Z、AMO '
-          '06:30：晴れ、−7.5℃、体感−10.9℃、北4kt）、AMO空港特報なし。金海 06:00：260°5kt、9,999m、SCT 5,000ft、−2℃、QNH 1020hPa（METAR RKPK '
-          '012100Z、AMO 06:00：晴れ時々曇り、−2.0℃、体感−7.8℃、西5kt、雲底5,000ft）、特報なし。この2空港の遅延·欠航の数は、2時間以内の実測なしには書きません — 公式ボード（仁川 '
-          'airport.kr、金海 airport.co.kr）で確認してください。']]],
- 'tw': ['機場狀況 — 仁川（ICN）·金海（PUS）·濟州（CJU）：06:00 KST 觀測（METAR 21:00 UTC）。濟州於 2 日看板事前取消 1 班·取消 2 班·延誤 2 班（KAC 06:37 '
-        'KST）。航空氣象廳機場特報在濟州 3 件至 2 日 20:00；仁川·金海無特報',
-        [['濟州（CJU）— 06:00 KST',
-          '微弱雨夾雪，06:00 時 5°C（05/M04），風 310° 18kt 陣風 30kt（280°–350°），能見度 9,999m，雲 FEW 2,000ft·BKN 3,500ft，QNH 1024hPa，跑道 '
-          '13·31 風切（WS R13 R31；METAR RKPC 012100Z；NOSIG）。AMO 06:00 觀測：雨夾雪，5.2°C（體感 0.5°C），北西 18kt，能見度 10km 以上，雲底 '
+          '仁川 12:00：320°14kt、9,999m、FEW 4,500ft、−4℃、QNH 1025hPa（METAR RKSI 020300Z、AMO '
+          '12:30：晴れ時々曇り、−3.4℃、体感−10.5℃、北西14kt）、AMO空港特報なし。仁川の出発ボード（airport.kr、12:28 KST読み取り）は12:00–12:59の時間帯に遅延 — AK621 '
+          '07:35 クアラルンプール行き、ZE631 11:25·TW281 11:50 沖縄行き、KE927 12:15 ミラノ行き、ZE647 12:40 福岡行き — '
+          'があり、その時間帯に欠航はありません（終日の集計は引用しません）。金海 12:00：310°8kt、9,999m、SCT 5,000ft、2℃、QNH 1022hPa（METAR RKPK 020300Z、AMO '
+          '12:00：晴れ時々曇り、2.0℃、体感−2.0℃、北西8kt）、特報なし。金海の2日ボード（韓国空港公社、12:26 KST読み取り、共同運航はマスター便を1回だけ計上）は事前欠航5便（エア釜山 BX8056 '
+          '14:50·BX8064 18:20 金浦行き、BX8686 10:00 済州発、BX8053 17:45·BX8059 21:15 金浦発）、遅延6便（ジンエアー LJ721 13:30 成田行き、LJ585 '
+          '14:00 チェンマイ行き、LJ504 11:55 福岡発、ベトジェット VJ956 13:30 ハノイ発、大韓航空 KE1409 20:45 仁川発、エア釜山 BX8970 21:05 済州発）。']]],
+ 'tw': ['機場狀況 — 仁川（ICN）·金海（PUS）·濟州（CJU）：12:00 KST 觀測（METAR 03:00 UTC）。濟州於 2 日看板事前取消 1 班·取消 9 班·延誤 10 班（KAC 12:25 '
+        'KST，不計共用航班重複）；金海事前取消 5·延誤 6（12:26 KST）。航空氣象廳機場特報在濟州 3 件至 2 日 20:00；仁川·金海無特報',
+        [['濟州（CJU）— 12:00 KST',
+          '多雲，12:00 時 6°C（06/M03），風 310° 18kt 陣風 33kt（260°–350°），能見度 9,999m，雲 FEW 2,000ft·BKN 4,000ft，QNH '
+          '1025hPa，所有跑道風切（WS ALL RWY；METAR RKPC 020300Z；NOSIG）。AMO 12:00 觀測：多雲，6.0°C（體感 1.1°C），北西 18kt，能見度 10km 以上，雲底 '
           '2,000ft。航空氣象廳機場特報在濟州生效中（{time} KST 再確認）：3 件 — 風切（起飛方向）12 月 31 日 22:02 – 1 月 2 日 20:00；風切（降落方向）12 月 31 日 22:02 '
-          '– 1 月 2 日 20:00；強風 12 月 31 日 21:00 – 1 月 2 日 20:00。2 日班機（韓國機場公社看板，06:37 KST 讀取）：事前取消 1 班（釜山航空 BX8686，08:50 '
-          '往金海）、取消 2 班（真航空 LJ7824，07:55 往群山 — 大韓航空 KE5256 共用航班 — 與真航空 LJ7825，10:40 群山起飛）、延誤 2 班（Aero K RF614，20:35 '
-          '往清州；真航空 LJ942，06:05 台北起飛）。昨天 1 月 1 日以 83 班取消、13 班延誤結束。濟州天氣：大雪注意報僅濟州山區（12 月 31 日 17:00 起·第 12-359 '
-          '號；濟州市中山間·西歸浦市中山間 06:00 解除·第 01-55 號）；濟州市西部·東部·北部·中山間與西歸浦市西部為強風注意報（預計 2 日夜間 21:00–24:00 解除）。前往機場前請向航空公司確認。'],
+          '– 1 月 2 日 20:00；強風 12 月 31 日 21:00 – 1 月 2 日 20:00。2 日班機（韓國機場公社看板，12:25 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 '
+          'BX8686，08:50 往金海）、取消 9 班（大韓航空 KE1604 07:50、濟州航空 7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35 往光州；德威航空 TW901 '
+          '09:55、大韓航空 KE1603 10:30、濟州航空 7C301 11:00、大韓航空 KE1605 11:30 光州起飛；真航空 LJ7825 10:40 群山起飛）、延誤 10 班（德威航空 TW710 '
+          '11:50、TW714 12:35、易斯達航空 ZE274 13:15 往金浦；大韓航空 KE1075 12:25、易斯達航空 ZE273 12:35、濟州航空 7C117 13:10、真航空 LJ6327 15:10 '
+          '金浦起飛；大韓航空 KE1607 12:55 光州起飛、KE1567 12:55 大邱起飛；德威航空 TW687 12:05 往台北）。若每行都計（含共用航班重複）：取消 15 班（含事前取消 1）、延誤 20 '
+          '班。昨天 1 月 1 日以 83 班取消、13 班延誤結束。濟州天氣：大雪注意報僅濟州山區（12 月 31 日 17:00 起·第 12-359 號）；濟州市西部·東部·北部·中山間與西歸浦市西部為強風注意報（預計 2 '
+          '日夜間 21:00–24:00 解除）。前往機場前請向航空公司確認。'],
          ['仁川（ICN）與金海（PUS）',
-          '仁川 06:00：360° 4kt，CAVOK（10km 以上），−7°C，QNH 1023hPa（METAR RKSI 012100Z；AMO 06:30：晴，−7.5°C，體感 −10.9°C，北 4kt），無 '
-          'AMO 機場特報。金海 06:00：260° 5kt，9,999m，SCT 5,000ft，−2°C，QNH 1020hPa（METAR RKPK 012100Z；AMO 06:00：晴時多雲，−2.0°C，體感 '
-          '−7.8°C，西 5kt，雲底 5,000ft），無特報。這兩座機場的延誤·取消數字，若無 2 小時內的實測就不引用 — 請看官方看板：仁川 airport.kr、金海 airport.co.kr。']]],
- 'cn': ['机场状况 — 仁川（ICN）·金海（PUS）·济州（CJU）：06:00 KST 观测（METAR 21:00 UTC）。济州于 2 日看板事前取消 1 班·取消 2 班·延误 2 班（KAC 06:37 '
-        'KST）。航空气象厅机场特报在济州 3 件至 2 日 20:00；仁川·金海无特报',
-        [['济州（CJU）— 06:00 KST',
-          '微弱雨夹雪，06:00 时 5°C（05/M04），风 310° 18kt 阵风 30kt（280°–350°），能见度 9,999m，云 FEW 2,000ft·BKN 3,500ft，QNH 1024hPa，跑道 '
-          '13·31 风切（WS R13 R31；METAR RKPC 012100Z；NOSIG）。AMO 06:00 观测：雨夹雪，5.2°C（体感 0.5°C），西北风 18kt，能见度 10km 以上，云底 '
+          '仁川 12:00：320° 14kt、9,999m、FEW 4,500ft、−4°C、QNH 1025hPa（METAR RKSI 020300Z；AMO 12:30：晴時多雲，−3.4°C，體感 −10.5°C，北西 '
+          '14kt），無 AMO 機場特報。仁川出發看板（airport.kr，12:28 KST 讀取）在 12:00–12:59 時段顯示延誤 — AK621 07:35 往吉隆坡、ZE631 11:25 與 TW281 '
+          '11:50 往沖繩、KE927 12:15 往米蘭、ZE647 12:40 往福岡 — 該時段無取消（不引用全日總數）。金海 12:00：310° 8kt、9,999m、SCT 5,000ft、2°C、QNH '
+          '1022hPa（METAR RKPK 020300Z；AMO 12:00：晴時多雲，2.0°C，體感 −2.0°C，北西 8kt），無特報。金海 2 日看板（韓國機場公社，12:26 KST '
+          '讀取，共用航班只計主航班一次）列 5 班事前取消（釜山航空 BX8056 14:50 與 BX8064 18:20 往金浦、BX8686 10:00 濟州起飛、BX8053 17:45 與 BX8059 21:15 '
+          '金浦起飛）與 6 班延誤（真航空 LJ721 13:30 往成田、LJ585 14:00 往清邁、LJ504 11:55 福岡起飛；越捷航空 VJ956 13:30 河內起飛；大韓航空 KE1409 20:45 '
+          '仁川起飛；釜山航空 BX8970 21:05 濟州起飛）。']]],
+ 'cn': ['机场状况 — 仁川（ICN）·金海（PUS）·济州（CJU）：12:00 KST 观测（METAR 03:00 UTC）。济州于 2 日看板事前取消 1 班·取消 9 班·延误 10 班（KAC 12:25 '
+        'KST，不计共用航班重复）；金海事前取消 5·延误 6（12:26 KST）。航空气象厅机场特报在济州 3 件至 2 日 20:00；仁川·金海无特报',
+        [['济州（CJU）— 12:00 KST',
+          '多云，12:00 时 6°C（06/M03），风 310° 18kt 阵风 33kt（260°–350°），能见度 9,999m，云 FEW 2,000ft·BKN 4,000ft，QNH '
+          '1025hPa，所有跑道风切（WS ALL RWY；METAR RKPC 020300Z；NOSIG）。AMO 12:00 观测：多云，6.0°C（体感 1.1°C），西北风 18kt，能见度 10km 以上，云底 '
           '2,000ft。航空气象厅机场特报在济州生效中（{time} KST 再确认）：3 件 — 风切（起飞方向）12 月 31 日 22:02 – 1 月 2 日 20:00；风切（降落方向）12 月 31 日 22:02 '
-          '– 1 月 2 日 20:00；强风 12 月 31 日 21:00 – 1 月 2 日 20:00。2 日班机（韩国机场公社看板，06:37 KST 读取）：事前取消 1 班（釜山航空 BX8686，08:50 '
-          '往金海）、取消 2 班（真航空 LJ7824，07:55 往群山 — 大韩航空 KE5256 共用航班 — 与真航空 LJ7825，10:40 群山起飞）、延误 2 班（Aero K RF614，20:35 '
-          '往清州；真航空 LJ942，06:05 台北起飞）。昨天 1 月 1 日以 83 班取消、13 班延误结束。济州天气：大雪注意报仅济州山区（12 月 31 日 17:00 起·第 12-359 '
-          '号；济州市中山间·西归浦市中山间 06:00 解除·第 01-55 号）；济州市西部·东部·北部·中山间与西归浦市西部为强风注意报（预计 2 日夜间 21:00–24:00 解除）。前往机场前请向航空公司确认。'],
+          '– 1 月 2 日 20:00；强风 12 月 31 日 21:00 – 1 月 2 日 20:00。2 日班机（韩国机场公社看板，12:25 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 '
+          'BX8686，08:50 往金海）、取消 9 班（大韩航空 KE1604 07:50、济州航空 7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35 往光州；德威航空 TW901 '
+          '09:55、大韩航空 KE1603 10:30、济州航空 7C301 11:00、大韩航空 KE1605 11:30 光州起飞；真航空 LJ7825 10:40 群山起飞）、延误 10 班（德威航空 TW710 '
+          '11:50、TW714 12:35、易斯达航空 ZE274 13:15 往金浦；大韩航空 KE1075 12:25、易斯达航空 ZE273 12:35、济州航空 7C117 13:10、真航空 LJ6327 15:10 '
+          '金浦起飞；大韩航空 KE1607 12:55 光州起飞、KE1567 12:55 大邱起飞；德威航空 TW687 12:05 往台北）。若每行都计（含共用航班重复）：取消 15 班（含事前取消 1）、延误 20 '
+          '班。昨天 1 月 1 日以 83 班取消、13 班延误结束。济州天气：大雪注意报仅济州山区（12 月 31 日 17:00 起·第 12-359 号）；济州市西部·东部·北部·中山间与西归浦市西部为强风注意报（预计 2 '
+          '日夜间 21:00–24:00 解除）。前往机场前请向航空公司确认。'],
          ['仁川（ICN）与金海（PUS）',
-          '仁川 06:00：360° 4kt，CAVOK（10km 以上），−7°C，QNH 1023hPa（METAR RKSI 012100Z；AMO 06:30：晴，−7.5°C，体感 −10.9°C，北 4kt），无 '
-          'AMO 机场特报。金海 06:00：260° 5kt，9,999m，SCT 5,000ft，−2°C，QNH 1020hPa（METAR RKPK 012100Z；AMO 06:00：晴间多云，−2.0°C，体感 '
-          '−7.8°C，西 5kt，云底 5,000ft），无特报。这两座机场的延误·取消数字，若无 2 小时内的实测就不引用 — 请看官方看板：仁川 airport.kr、金海 airport.co.kr。']]],
- 'es': ['Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): observaciones 06:00 KST (METAR 21:00 '
-        'UTC); Jeju, 1 vuelo precancelado·2 cancelados·2 retrasados en el panel del 2 de enero (KAC leído 06:37 KST); '
-        'avisos aeronáuticos de la AMO en Jeju (3) hasta las 20:00 del 2 de enero; ninguno en Incheon ni Gimhae',
-        [['Jeju (CJU) — 06:00 KST',
-          'Lluvia y nieve débil, 5 °C a las 06:00 (05/M04), viento 310° 18 kt racha 30 kt (variable 280°–350°), '
-          'visibilidad 9.999 m, nubes FEW 2.000 ft·BKN 3.500 ft, QNH 1024 hPa, cizalladura en las pistas 13·31 (WS R13 '
-          'R31; METAR RKPC 012100Z; NOSIG); observación de la AMO 06:00: aguanieve, 5,2 °C (sensación 0,5 °C), noroeste '
-          '18 kt, visibilidad 10 km o más, techo 2.000 ft. Avisos aeronáuticos de la AMO en vigor para Jeju (releído '
-          '{time} KST): 3 — cizalladura (dirección de despegue) 22:02 del 31 de diciembre – 20:00 del 2 de enero; '
-          'cizalladura (dirección de aterrizaje) 22:02 del 31 de diciembre – 20:00 del 2 de enero; viento fuerte 21:00 '
-          'del 31 de diciembre – 20:00 del 2 de enero. Vuelos del 2 de enero (panel de Korea Airports Corporation, leído '
-          '06:37 KST): 1 vuelo precancelado (Air Busan BX8686, 08:50 a Gimhae), 2 cancelados (Jin Air LJ7824, 07:55 a '
-          'Gunsan — también vendido como Korean Air KE5256 — y Jin Air LJ7825, 10:40 desde Gunsan) y 2 retrasados (Aero '
-          'K RF614, 20:35 a Cheongju; Jin Air LJ942, 06:05 desde Taipéi). Ayer, 1 de enero, cerró con 83 cancelaciones y '
-          '13 retrasos. Tiempo en Jeju: aviso de nevadas fuertes solo para la montaña de Jeju (desde las 17:00 del 31 de '
-          'diciembre, 12-359; media montaña de Jeju-si·Seogwipo levantada a las 06:00, 01-55); aviso de viento fuerte '
-          'para Jeju-si oeste·este·norte·media montaña y Seogwipo oeste (levantamiento 2 de enero noche 21:00–24:00). '
-          'Consulta con la aerolínea antes de ir al aeropuerto.'],
+          '仁川 12:00：320° 14kt、9,999m、FEW 4,500ft、−4°C、QNH 1025hPa（METAR RKSI 020300Z；AMO 12:30：晴间多云，−3.4°C，体感 '
+          '−10.5°C，西北风 14kt），无 AMO 机场特报。仁川出发看板（airport.kr，12:28 KST 读取）在 12:00–12:59 时段显示延误 — AK621 07:35 往吉隆坡、ZE631 '
+          '11:25 与 TW281 11:50 往冲绳、KE927 12:15 往米兰、ZE647 12:40 往福冈 — 该时段无取消（不引用全日总数）。金海 12:00：310° 8kt、9,999m、SCT '
+          '5,000ft、2°C、QNH 1022hPa（METAR RKPK 020300Z；AMO 12:00：晴间多云，2.0°C，体感 −2.0°C，西北风 8kt），无特报。金海 2 日看板（韩国机场公社，12:26 '
+          'KST 读取，共用航班只计主航班一次）列 5 班事前取消（釜山航空 BX8056 14:50 与 BX8064 18:20 往金浦、BX8686 10:00 济州起飞、BX8053 17:45 与 BX8059 '
+          '21:15 金浦起飞）与 6 班延误（真航空 LJ721 13:30 往成田、LJ585 14:00 往清迈、LJ504 11:55 福冈起飞；越捷航空 VJ956 13:30 河内起飞；大韩航空 KE1409 '
+          '20:45 仁川起飞；釜山航空 BX8970 21:05 济州起飞）。']]],
+ 'es': ['Estado de los aeropuertos — Incheon (ICN), Gimhae (PUS) y Jeju (CJU): observaciones de las 12:00 KST (METAR '
+        '03:00 UTC); Jeju 1 vuelo precancelado·9 cancelados·10 retrasados en el panel del 2 de enero (KAC 12:25 KST, sin '
+        'duplicados de código compartido); Gimhae 5 precancelados·6 retrasados (12:26 KST); avisos aeronáuticos de la '
+        'AMO en Jeju (3) hasta las 20:00 del 2 de enero; ninguno en Incheon ni Gimhae',
+        [['Jeju (CJU) — 12:00 KST',
+          'Nublado, 6 °C a las 12:00 (06/M03), viento 310° 18 kt racha 33 kt (variable 260°–350°), visibilidad 9.999 m, '
+          'nubes FEW 2.000 ft·BKN 4.000 ft, QNH 1025 hPa, cizalladura en todas las pistas (WS ALL RWY; METAR RKPC '
+          '020300Z; NOSIG); observación de la AMO de las 12:00: nublado, 6,0 °C (sensación 1,1 °C), noroeste 18 kt, '
+          'visibilidad 10 km o más, techo 2.000 ft. Avisos aeronáuticos de la AMO en vigor para Jeju (releídos {time} '
+          'KST): 3 — cizalladura (dirección de despegue) 22:02 del 31 de diciembre – 20:00 del 2 de enero; cizalladura '
+          '(dirección de aterrizaje) 22:02 del 31 de diciembre – 20:00 del 2 de enero; viento fuerte 21:00 del 31 de '
+          'diciembre – 20:00 del 2 de enero. Vuelos del 2 de enero (panel de Korea Airports Corporation, leído 12:25 '
+          'KST; sin duplicados de código compartido): 1 vuelo precancelado (Air Busan BX8686, 08:50 a Gimhae), 9 '
+          "cancelados (Korean Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00 y T'way TW902 10:35 a "
+          "Gwangju; T'way TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00 y Korean Air KE1605 11:30 desde "
+          "Gwangju; Jin Air LJ7825 10:40 desde Gunsan) y 10 retrasados (T'way TW710 11:50, TW714 12:35 y Eastar Jet "
+          'ZE274 13:15 a Gimpo; Korean Air KE1075 12:25, Eastar Jet ZE273 12:35, Jeju Air 7C117 13:10 y Jin Air LJ6327 '
+          "15:10 desde Gimpo; Korean Air KE1607 12:55 desde Gwangju, KE1567 12:55 desde Daegu; T'way TW687 12:05 a "
+          'Taipéi). Contando todas las filas del panel incluidas las duplicadas por código compartido: 15 cancelados (1 '
+          'precancelado) y 20 retrasados. Ayer, 1 de enero, cerró con 83 cancelaciones y 13 retrasos. Tiempo de Jeju: '
+          'aviso de nevadas solo en la montaña de Jeju (desde las 17:00 del 31 de diciembre, 12-359); aviso de viento '
+          'fuerte para Jeju-si oeste·este·norte·media montaña y Seogwipo oeste (levantamiento 2 de enero noche '
+          '21:00–24:00). Consulta con la aerolínea antes de ir al aeropuerto.'],
          ['Incheon (ICN) y Gimhae (PUS)',
-          'Incheon a las 06:00: 360° 4 kt, CAVOK (10 km o más), −7 °C, QNH 1023 hPa (METAR RKSI 012100Z; AMO 06:30: '
-          'despejado, −7,5 °C, sensación −10,9 °C, norte 4 kt); sin aviso aeronáutico de la AMO. Gimhae a las 06:00: '
-          '260° 5 kt, 9.999 m, SCT 5.000 ft, −2 °C, QNH 1020 hPa (METAR RKPK 012100Z; AMO 06:00: parcialmente nublado, '
-          '−2,0 °C, sensación −7,8 °C, oeste 5 kt, techo 5.000 ft); sin aviso. No citamos recuento de retrasos o '
-          'cancelaciones de estos dos sin una lectura en vivo de dos horas o menos — consulta los paneles oficiales: '
-          'Incheon en airport.kr, Gimhae en airport.co.kr.']]]}
+          'Incheon a las 12:00: 320° 14 kt, 9.999 m, FEW 4.500 ft, −4 °C, QNH 1025 hPa (METAR RKSI 020300Z; AMO 12:30: '
+          'pocas nubes, −3,4 °C, sensación −10,5 °C, noroeste 14 kt); sin aviso aeronáutico de la AMO. El panel de '
+          'salidas de Incheon en airport.kr (leído 12:28 KST) mostró retrasos en la hora 12:00–12:59 — AK621 07:35 a '
+          'Kuala Lumpur, ZE631 11:25 y TW281 11:50 a Okinawa, KE927 12:15 a Milán, ZE647 12:40 a Fukuoka — y ninguna '
+          'cancelación en esa hora; no se cita un total del día. Gimhae a las 12:00: 310° 8 kt, 9.999 m, SCT 5.000 ft, 2 '
+          '°C, QNH 1022 hPa (METAR RKPK 020300Z; AMO 12:00: pocas nubes, 2,0 °C, sensación −2,0 °C, noroeste 8 kt); sin '
+          'aviso. El panel de Gimhae para el 2 de enero (Korea Airports Corporation, leído 12:26 KST; código compartido '
+          'contado una vez) lista 5 vuelos precancelados (Air Busan BX8056 14:50 y BX8064 18:20 a Gimpo, BX8686 10:00 '
+          'desde Jeju, BX8053 17:45 y BX8059 21:15 desde Gimpo) y 6 retrasados (Jin Air LJ721 13:30 a Narita, LJ585 '
+          '14:00 a Chiang Mai, LJ504 11:55 desde Fukuoka; VietJet VJ956 13:30 desde Hanói; Korean Air KE1409 20:45 desde '
+          'Incheon; Air Busan BX8970 21:05 desde Jeju).']]]}
 
 for _lang, _pair in AIRPORT_LIVE.items():
     PAGES[_lang]['airport_h'], PAGES[_lang]['airport_rows'] = _pair
 
 AIRPORT_SRC = {'en': [['Airport weather — Jeju',
-         ['06:00 KST',
+         ['12:00 KST',
           'KMA Aviation Meteorological Office — METAR (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'AMO airport weather for RKPC, re-read {time} KST: 2 January 06:00 observation — sleet, 5.2 °C (feels 0.5 °C), '
-          'north-west 18 kt, visibility 10 km or more, ceiling 2,000 ft; airport advisories in effect: 3 — wind shear '
-          '(takeoff) 31 Dec 22:02 – 2 Jan 20:00, wind shear (landing) 31 Dec 22:02 – 2 Jan 20:00, strong wind 31 Dec '
-          '21:00 – 2 Jan 20:00. METAR RKPC 012100Z (21:00 UTC): 310° 18 kt gust 30 kt (variable 280°–350°), 9,999 m, '
-          'light rain-snow showers, FEW 2,000 ft·BKN 3,500 ft, 05/M04, Q1024, wind shear runways 13·31.']],
+          'AMO airport weather for RKPC, re-read {time} KST: 2 January 12:00 observation — mostly cloudy, 6.0 °C (feels '
+          '1.1 °C), north-west 18 kt, visibility 10 km or more, ceiling 2,000 ft; airport advisories in effect: 3 — wind '
+          'shear (takeoff) 31 Dec 22:02 – 2 Jan 20:00, wind shear (landing) 31 Dec 22:02 – 2 Jan 20:00, strong wind 31 '
+          'Dec 21:00 – 2 Jan 20:00. METAR RKPC 020300Z (03:00 UTC): 310° 18 kt gust 33 kt (variable 260°–350°), 9,999 m, '
+          'mostly cloudy, FEW 2,000 ft·BKN 4,000 ft, 06/M03, Q1025, wind shear all runways.']],
         ['KAC Jeju operations — 2 Jan',
          ['{src_short}, {time} KST',
           'Korea Airports Corporation — Jeju Airport (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          'Jeju Airport departure and arrival board for 2 January, read 06:37 KST: 1 flight pre-cancelled (Air Busan '
-          'BX8686, 08:50 to Gimhae), 2 cancelled (Jin Air LJ7824, 07:55 to Gunsan — also sold as Korean Air KE5256 — and '
-          'Jin Air LJ7825, 10:40 from Gunsan), 2 delayed (Aero K RF614, 20:35 to Cheongju; Jin Air LJ942, 06:05 from '
-          'Taipei).']],
+          'Jeju Airport departure and arrival board for 2 January, read 12:25 KST, codeshare duplicates excluded: 1 '
+          'flight pre-cancelled (Air Busan BX8686, 08:50 to Gimhae), 9 cancelled (to Gwangju: Korean Air KE1604 07:50, '
+          "Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; from Gwangju: T'way TW901 09:55, Korean Air "
+          'KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; from Gunsan: Jin Air LJ7825 10:40), 10 delayed '
+          "(T'way TW710 11:50, TW714 12:35, Eastar Jet ZE274 13:15 to Gimpo; Korean Air KE1075 12:25, Eastar Jet ZE273 "
+          '12:35, Jeju Air 7C117 13:10, Jin Air LJ6327 15:10 from Gimpo; Korean Air KE1607 12:55 from Gwangju, KE1567 '
+          "12:55 from Daegu; T'way TW687 12:05 to Taipei). Counting every board row including codeshare duplicates: 15 "
+          'cancelled (1 pre-cancelled) and 20 delayed.']],
         ['Airport boards — Incheon·Gimhae',
          ['{src_short}',
           'Incheon (airport.kr) · Gimhae (airport.co.kr)',
           'https://www.airport.kr/',
           'live departure and arrival boards — no delay or cancellation count is quoted without a reading two hours old '
-          'or less; AMO airport weather for RKSI (06:30: clear, −7.5 °C, north 4 kt) and RKPK (06:00: partly cloudy, '
-          '−2.0 °C, west 5 kt) read at {time} KST shows no airport advisory.']]],
+          'or less; boarded at {time} KST: Incheon departure board (airport.kr, read 12:28 KST) showed delays in the '
+          '12:00–12:59 hour (AK621 to Kuala Lumpur, ZE631 and TW281 to Okinawa, KE927 to Milan, ZE647 to Fukuoka) and no '
+          'cancellation in that hour; Gimhae board (Korea Airports Corporation, read 12:26 KST) lists 5 flights '
+          'pre-cancelled and 6 delayed. AMO airport weather for RKSI (12:30: few clouds, −3.4 °C, north-west 14 kt) and '
+          'RKPK (12:00: few clouds, 2.0 °C, north-west 8 kt) read at {time} KST shows no airport advisory.']]],
  'ja': [['空港気象 — 済州',
-         ['06:00 KST',
+         ['12:00 KST',
           '気象庁 航空気象 — METAR (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'RKPCの航空気象庁空港気象を{time} KSTに再確認：1月2日06:00観測 — みぞれ、5.2℃（体感0.5℃）、北西18kt、視程10km以上、雲底2,000ft。発効中の空港特報：3件 — '
+          'RKPCの航空気象庁空港気象を{time} KSTに再確認：1月2日12:00観測 — 曇りがち、6.0℃（体感1.1℃）、北西18kt、視程10km以上、雲底2,000ft。発効中の空港特報：3件 — '
           'ウインドシアー（離陸）12月31日22:02〜1月2日20:00、ウインドシアー（着陸）12月31日22:02〜1月2日20:00、強風12月31日21:00〜1月2日20:00。METAR RKPC '
-          '012100Z（21:00 UTC）：310°18kt瞬間30kt（280°–350°）、9,999m、弱い雨と雪、FEW 2,000ft·BKN '
-          '3,500ft、05/M04、Q1024、滑走路13·31にウインドシアー。']],
+          '020300Z（03:00 UTC）：310°18kt瞬間33kt（260°–350°）、9,999m、曇りがち、FEW 2,000ft·BKN 4,000ft、06/M03、Q1025、全滑走路にウインドシアー。']],
         ['済州空港 運航情報 — 1月2日',
          ['{src_short}, {time} KST',
           '韓国空港公社 — 済州空港 (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          '済州空港の1月2日の出発·到着ボード（06:37 KST読み取り）：事前欠航1便（エア釜山 BX8686、08:50 金海行き）、欠航2便（ジンエアー LJ7824、07:55 群山行き — 大韓航空 KE5256 '
-          '共同運航 —、ジンエアー LJ7825、10:40 群山上り）、遅延2便（エアロK RF614、20:35 清州行き、ジンエアー LJ942、06:05 台北発）。']],
+          '済州空港の1月2日の出発·到着ボード（12:25 KST読み取り、共同運航の重複を除く）：事前欠航1便（エア釜山 BX8686、08:50 金海行き）、欠航9便（光州行き：大韓航空 KE1604 '
+          '07:50、チェジュ航空 7C302 08:20、大韓航空 KE1610 09:00、ティーウェイ TW902 10:35／光州発：ティーウェイ TW901 09:55、大韓航空 KE1603 10:30、チェジュ航空 '
+          '7C301 11:00、大韓航空 KE1605 11:30／群山発：ジンエアー LJ7825 10:40）、遅延10便（ティーウェイ TW710 11:50、TW714 12:35、イースター航空 ZE274 '
+          '13:15 金浦行き／大韓航空 KE1075 12:25、イースター航空 ZE273 12:35、チェジュ航空 7C117 13:10、ジンエアー LJ6327 15:10 金浦発／大韓航空 KE1607 12:55 '
+          '光州発、KE1567 12:55 大邱発／ティーウェイ TW687 12:05 台北行き）。共同運航の重複も含む全行では欠航15便·遅延20便。']],
         ['空港ボード — 仁川・金海',
          ['{src_short}',
           '仁川 (airport.kr) · 金海 (airport.co.kr)',
           'https://www.airport.kr/',
-          '出発·到着のライブボード — 2時間以内の実測なしに遅延·欠航の数は引用しません。{time} '
-          'KSTに読んだRKSI（06:30：晴れ、−7.5℃、北4kt）·RKPK（06:00：晴れ時々曇り、−2.0℃、西5kt）の航空気象庁空港気象に空港特報はありません。']]],
+          '出発·到着のライブボード — 2時間以内の実測なしに遅延·欠航の数は引用しません。{time} KSTに確認：仁川の出発ボード（airport.kr、12:28 '
+          'KST読み取り）は12:00–12:59の時間帯に遅延（AK621 クアラルンプール行き、ZE631·TW281 沖縄行き、KE927 ミラノ行き、ZE647 '
+          '福岡行き）があり、その時間帯の欠航はありません。金海ボード（韓国空港公社、12:26 KST読み取り）は事前欠航5便·遅延6便。{time} '
+          'KSTに読んだRKSI（12:30：晴れ時々曇り、−3.4℃、北西14kt）·RKPK（12:00：晴れ時々曇り、2.0℃、北西8kt）の航空気象庁空港気象に空港特報はありません。']]],
  'tw': [['機場氣象 — 濟州',
-         ['06:00 KST',
+         ['12:00 KST',
           '氣象廳 航空氣象 — METAR (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'RKPC 航空氣象廳機場氣象於 {time} KST 再確認：1 月 2 日 06:00 觀測 — 雨夾雪，5.2°C（體感 0.5°C），北西 18kt，能見度 10km 以上，雲底 '
-          '2,000ft；生效中機場特報：3 件 — 風切（起飛）12 月 31 日 22:02 – 1 月 2 日 20:00、風切（降落）12 月 31 日 22:02 – 1 月 2 日 20:00、強風 12 月 31 '
-          '日 21:00 – 1 月 2 日 20:00。METAR RKPC 012100Z（21:00 UTC）：310° 18kt 陣風 30kt（280°–350°），9,999m，微弱雨夾雪，FEW '
-          '2,000ft·BKN 3,500ft，05/M04，Q1024，跑道 13·31 風切。']],
+          'RKPC 航空氣象廳機場氣象於 {time} KST 再確認：1 月 2 日 12:00 觀測 — 多雲，6.0°C（體感 1.1°C），北西 18kt，能見度 10km 以上，雲底 2,000ft；生效中機場特報：3 '
+          '件 — 風切（起飛）12 月 31 日 22:02 – 1 月 2 日 20:00、風切（降落）12 月 31 日 22:02 – 1 月 2 日 20:00、強風 12 月 31 日 21:00 – 1 月 2 日 '
+          '20:00。METAR RKPC 020300Z（03:00 UTC）：310° 18kt 陣風 33kt（260°–350°），9,999m，多雲，FEW 2,000ft·BKN '
+          '4,000ft，06/M03，Q1025，所有跑道風切。']],
         ['濟州機場 運航資訊 — 1月2日',
          ['{src_short}, {time} KST',
           '韓國機場公社 — 濟州機場 (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          '濟州機場 1 月 2 日出發·到達看板（06:37 KST 讀取）：事前取消 1 班（釜山航空 BX8686，08:50 往金海），取消 2 班（真航空 LJ7824，07:55 往群山 — 大韓航空 KE5256 '
-          '共用航班 —；真航空 LJ7825，10:40 群山起飛），延誤 2 班（Aero K RF614，20:35 往清州；真航空 LJ942，06:05 台北起飛）。']],
+          '濟州機場 1 月 2 日出發·到達看板（12:25 KST 讀取，不計共用航班重複）：事前取消 1 班（釜山航空 BX8686，08:50 往金海），取消 9 班（往光州：大韓航空 KE1604 07:50、濟州航空 '
+          '7C302 08:20、大韓航空 KE1610 09:00、德威航空 TW902 10:35；光州起飛：德威航空 TW901 09:55、大韓航空 KE1603 10:30、濟州航空 7C301 11:00、大韓航空 '
+          'KE1605 11:30；群山起飛：真航空 LJ7825 10:40），延誤 10 班（往金浦：德威航空 TW710 11:50、TW714 12:35、易斯達航空 ZE274 13:15；金浦起飛：大韓航空 '
+          'KE1075 12:25、易斯達航空 ZE273 12:35、濟州航空 7C117 13:10、真航空 LJ6327 15:10；光州起飛：大韓航空 KE1607 12:55；大邱起飛：大韓航空 KE1567 '
+          '12:55；往台北：德威航空 TW687 12:05）。若每行都計（含共用航班重複）：取消 15 班（含事前取消 1）、延誤 20 班。']],
         ['機場看板 — 仁川・金海',
          ['{src_short}',
           '仁川 (airport.kr) · 金海 (airport.co.kr)',
           'https://www.airport.kr/',
-          '出發·到達即時看板 — 若無 2 小時內的實測就不引用延誤·取消數字；{time} KST 讀取的 RKSI（06:30：晴，−7.5°C，北 4kt）·RKPK（06:00：晴時多雲，−2.0°C，西 '
-          '5kt）航空氣象廳機場氣象沒有機場特報。']]],
+          '出發·到達即時看板 — 若無 2 小時內的實測就不引用延誤·取消數字；{time} KST 確認：仁川出發看板（airport.kr，12:28 KST 讀取）在 12:00–12:59 時段顯示延誤（AK621 '
+          '往吉隆坡、ZE631 與 TW281 往沖繩、KE927 往米蘭、ZE647 往福岡），該時段無取消；金海看板（韓國機場公社，12:26 KST 讀取）列 5 班事前取消、6 班延誤。{time} KST 讀取的 '
+          'RKSI（12:30：晴時多雲，−3.4°C，北西 14kt）·RKPK（12:00：晴時多雲，2.0°C，北西 8kt）航空氣象廳機場氣象沒有機場特報。']]],
  'cn': [['机场气象 — 济州',
-         ['06:00 KST',
+         ['12:00 KST',
           '气象厅 航空气象 — METAR (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'RKPC 航空气象厅机场气象于 {time} KST 再确认：1 月 2 日 06:00 观测 — 雨夹雪，5.2°C（体感 0.5°C），西北风 18kt，能见度 10km 以上，云底 '
+          'RKPC 航空气象厅机场气象于 {time} KST 再确认：1 月 2 日 12:00 观测 — 多云，6.0°C（体感 1.1°C），西北风 18kt，能见度 10km 以上，云底 '
           '2,000ft；生效中机场特报：3 件 — 风切（起飞）12 月 31 日 22:02 – 1 月 2 日 20:00、风切（降落）12 月 31 日 22:02 – 1 月 2 日 20:00、强风 12 月 31 '
-          '日 21:00 – 1 月 2 日 20:00。METAR RKPC 012100Z（21:00 UTC）：310° 18kt 阵风 30kt（280°–350°），9,999m，微弱雨夹雪，FEW '
-          '2,000ft·BKN 3,500ft，05/M04，Q1024，跑道 13·31 风切。']],
+          '日 21:00 – 1 月 2 日 20:00。METAR RKPC 020300Z（03:00 UTC）：310° 18kt 阵风 33kt（260°–350°），9,999m，多云，FEW 2,000ft·BKN '
+          '4,000ft，06/M03，Q1025，所有跑道风切。']],
         ['济州机场 运航资讯 — 1月2日',
          ['{src_short}, {time} KST',
           '韩国机场公社 — 济州机场 (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          '济州机场 1 月 2 日出发·到达看板（06:37 KST 读取）：事前取消 1 班（釜山航空 BX8686，08:50 往金海），取消 2 班（真航空 LJ7824，07:55 往群山 — 大韩航空 KE5256 '
-          '共用航班 —；真航空 LJ7825，10:40 群山起飞），延误 2 班（Aero K RF614，20:35 往清州；真航空 LJ942，06:05 台北起飞）。']],
+          '济州机场 1 月 2 日出发·到达看板（12:25 KST 读取，不计共用航班重复）：事前取消 1 班（釜山航空 BX8686，08:50 往金海），取消 9 班（往光州：大韩航空 KE1604 07:50、济州航空 '
+          '7C302 08:20、大韩航空 KE1610 09:00、德威航空 TW902 10:35；光州起飞：德威航空 TW901 09:55、大韩航空 KE1603 10:30、济州航空 7C301 11:00、大韩航空 '
+          'KE1605 11:30；群山起飞：真航空 LJ7825 10:40），延误 10 班（往金浦：德威航空 TW710 11:50、TW714 12:35、易斯达航空 ZE274 13:15；金浦起飞：大韩航空 '
+          'KE1075 12:25、易斯达航空 ZE273 12:35、济州航空 7C117 13:10、真航空 LJ6327 15:10；光州起飞：大韩航空 KE1607 12:55；大邱起飞：大韩航空 KE1567 '
+          '12:55；往台北：德威航空 TW687 12:05）。若每行都计（含共用航班重复）：取消 15 班（含事前取消 1）、延误 20 班。']],
         ['机场看板 — 仁川・金海',
          ['{src_short}',
           '仁川 (airport.kr) · 金海 (airport.co.kr)',
           'https://www.airport.kr/',
-          '出发·到达实时看板 — 若无 2 小时内的实测就不引用延误·取消数字；{time} KST 读取的 RKSI（06:30：晴，−7.5°C，北 4kt）·RKPK（06:00：晴间多云，−2.0°C，西 '
-          '5kt）航空气象厅机场气象没有机场特报。']]],
+          '出发·到达实时看板 — 若无 2 小时内的实测就不引用延误·取消数字；{time} KST 确认：仁川出发看板（airport.kr，12:28 KST 读取）在 12:00–12:59 时段显示延误（AK621 '
+          '往吉隆坡、ZE631 与 TW281 往冲绳、KE927 往米兰、ZE647 往福冈），该时段无取消；金海看板（韩国机场公社，12:26 KST 读取）列 5 班事前取消、6 班延误。{time} KST 读取的 '
+          'RKSI（12:30：晴间多云，−3.4°C，西北风 14kt）·RKPK（12:00：晴间多云，2.0°C，西北风 8kt）航空气象厅机场气象没有机场特报。']]],
  'es': [['Meteorología aeronáutica — Jeju',
-         ['06:00 KST',
+         ['12:00 KST',
           'Oficina Meteorológica Aeronáutica de la KMA — METAR (amo.kma.go.kr)',
           'https://amo.kma.go.kr/weather/airport.do?icaoCode=RKPC',
-          'tiempo del aeropuerto de la AMO para RKPC, releído {time} KST: observación 2 de enero 06:00 — aguanieve, 5,2 '
-          '°C (sensación 0,5 °C), noroeste 18 kt, visibilidad 10 km o más, techo 2.000 ft; avisos aeronáuticos en vigor: '
-          '3 — cizalladura (despegue) 31 dic 22:02 – 2 ene 20:00, cizalladura (aterrizaje) 31 dic 22:02 – 2 ene 20:00, '
-          'viento fuerte 31 dic 21:00 – 2 ene 20:00. METAR RKPC 012100Z (21:00 UTC): 310° 18 kt racha 30 kt (variable '
-          '280°–350°), 9.999 m, lluvia y nieve débil, FEW 2.000 ft·BKN 3.500 ft, 05/M04, Q1024, cizalladura en las '
-          'pistas 13·31.']],
+          'tiempo del aeropuerto de la AMO para RKPC, releído {time} KST: observación 2 de enero 12:00 — nublado, 6,0 °C '
+          '(sensación 1,1 °C), noroeste 18 kt, visibilidad 10 km o más, techo 2.000 ft; avisos aeronáuticos en vigor: 3 '
+          '— cizalladura (despegue) 31 dic 22:02 – 2 ene 20:00, cizalladura (aterrizaje) 31 dic 22:02 – 2 ene 20:00, '
+          'viento fuerte 31 dic 21:00 – 2 ene 20:00. METAR RKPC 020300Z (03:00 UTC): 310° 18 kt racha 33 kt (variable '
+          '260°–350°), 9.999 m, nublado, FEW 2.000 ft·BKN 4.000 ft, 06/M03, Q1025, cizalladura en todas las pistas.']],
         ['Operaciones de Jeju — 2 ene',
          ['{src_short}, {time} KST',
           'Korea Airports Corporation — Aeropuerto de Jeju (airport.co.kr/jeju)',
           'https://www.airport.co.kr/jeju/',
-          'panel de salidas y llegadas del aeropuerto de Jeju para el 2 de enero, leído 06:37 KST: 1 vuelo precancelado '
-          '(Air Busan BX8686, 08:50 a Gimhae), 2 cancelados (Jin Air LJ7824, 07:55 a Gunsan — también vendido como '
-          'Korean Air KE5256 — y Jin Air LJ7825, 10:40 desde Gunsan), 2 retrasados (Aero K RF614, 20:35 a Cheongju; Jin '
-          'Air LJ942, 06:05 desde Taipéi).']],
+          'Panel de salidas y llegadas del aeropuerto de Jeju para el 2 de enero, leído 12:25 KST, sin duplicados de '
+          'código compartido: 1 vuelo precancelado (Air Busan BX8686, 08:50 a Gimhae), 9 cancelados (a Gwangju: Korean '
+          "Air KE1604 07:50, Jeju Air 7C302 08:20, Korean Air KE1610 09:00, T'way TW902 10:35; desde Gwangju: T'way "
+          'TW901 09:55, Korean Air KE1603 10:30, Jeju Air 7C301 11:00, Korean Air KE1605 11:30; desde Gunsan: Jin Air '
+          "LJ7825 10:40), 10 retrasados (T'way TW710 11:50, TW714 12:35, Eastar Jet ZE274 13:15 a Gimpo; Korean Air "
+          'KE1075 12:25, Eastar Jet ZE273 12:35, Jeju Air 7C117 13:10, Jin Air LJ6327 15:10 desde Gimpo; Korean Air '
+          "KE1607 12:55 desde Gwangju, KE1567 12:55 desde Daegu; T'way TW687 12:05 a Taipéi). Contando todas las filas "
+          'incluidas las duplicadas por código compartido: 15 cancelados (1 precancelado) y 20 retrasados.']],
         ['Paneles de aeropuerto — Incheon·Gimhae',
          ['{src_short}',
           'Incheon (airport.kr) · Gimhae (airport.co.kr)',
           'https://www.airport.kr/',
-          'paneles en vivo de salidas y llegadas — no citamos recuento de retrasos o cancelaciones sin una lectura de '
-          'dos horas o menos; el tiempo aeronáutico de la AMO para RKSI (06:30: despejado, −7,5 °C, norte 4 kt) y RKPK '
-          '(06:00: parcialmente nublado, −2,0 °C, oeste 5 kt) leído a las {time} KST no muestra aviso aeronáutico.']]]}
+          'paneles en vivo de salidas y llegadas — no se cita ningún recuento de retrasos o cancelaciones sin una '
+          'lectura de dos horas o menos; consultado a las {time} KST: el panel de salidas de Incheon (airport.kr, leído '
+          '12:28 KST) mostró retrasos en la hora 12:00–12:59 (AK621 a Kuala Lumpur, ZE631 y TW281 a Okinawa, KE927 a '
+          'Milán, ZE647 a Fukuoka) y ninguna cancelación en esa hora; el panel de Gimhae (Korea Airports Corporation, '
+          'leído 12:26 KST) lista 5 vuelos precancelados y 6 retrasados. El tiempo del aeropuerto de la AMO para RKSI '
+          '(12:30: pocas nubes, −3,4 °C, noroeste 14 kt) y RKPK (12:00: pocas nubes, 2,0 °C, noroeste 8 kt) leído a las '
+          '{time} KST no muestra aviso aeronáutico.']]]}
 
 for _lang, _rows in AIRPORT_SRC.items():
     PAGES[_lang]['src'] = [list(_r) for _n, _r in _rows] + list(PAGES[_lang]['src'])
